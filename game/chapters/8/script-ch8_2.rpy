@@ -15,7 +15,7 @@ label ch8_2:
     # [SE se0 play=+59]
     $ se_fx("se59")
     # [SPRITE lay8 hide] [SPRITE lay5 hide] [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx(None)
     # [EVENT_CG event image=+267 level=80]
     $ dissolve_fx("id(267)", type="cg")
@@ -39,7 +39,7 @@ label ch8_2:
     th "(Now, just when I thought she was pressing in on me, a warm soft sensation… Her lips…!?)"
     # JA: （今、詰め寄られたかと思ったら、暖かくて柔らかい感触が……。お姫さまの唇が……っ！？）
     # [SPRITE lay8 hide] [SPRITE lay5 hide] [BG stage hide] [EVENT_CG event hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx(None)
     # [BG stage image=+42 level=200 → id(42)]
     $ fade_fx("id(42)")
@@ -66,7 +66,7 @@ label ch8_2:
     # [BG stage image=+42 level=200 → id(42)]
     $ fade_fx("id(42)")
     # [SPRITE lay8 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay8 image=+786 level=160 dir=1C → h 2]
     $ show_sprites(("h 2",))
     # [SPRITE lay5 image=+427 level=160 dir=2A → s 3]
@@ -110,7 +110,7 @@ label ch8_2:
     s "Hah!? There's a killing intent behind me! {#ch8_s_062}"
     # JA[13621]: はッ！？背後にものすごい殺気が！
     # [SPRITE lay1 hide] [SPRITE lay5 hide] [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx(None)
     # [EVENT_CG event image=+213 level=80]
     $ dissolve_fx("ready_to_blow", type="cg")
@@ -142,7 +142,7 @@ label ch8_2:
     # [SPRITE lay1 hide, reset]
     # [SPRITE lay8 hide, reset]
     # [SPRITE lay5 hide, reset]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx(None)
     # [LAYER white image=+2 level=0]
     $ flash_fx("white")
@@ -390,7 +390,7 @@ label ch8_2:
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay8 hide] [SPRITE lay1 hide] [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx(None)
     # → next scene 421
 
@@ -438,7 +438,7 @@ label ch8_2:
     t "Same here. {#ch8_t_001}"
     # JA[15811]: 右に同じ。
     # [SPRITE lay6 hide] [LAYER lay0 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay1 image=+304 level=160 dir=1A → l 1]
     $ show_sprites(("l 1",))
     # ルイズ：ありがとう。  [voice 7448]
@@ -446,7 +446,7 @@ label ch8_2:
     l "Thank you. {#ch8_l_042}"
     # JA[7448]: ありがとう。
     # [SPRITE lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay2 image=+528 level=160 dir=2A → si 2]
     $ show_sprites(("si 2",))
     # シエスタ：皆さん、やっぱり戦いに行っちゃうんですね。  [voice 15174]
@@ -481,7 +481,7 @@ label ch8_2:
     # [SPRITE lay2 hide]
     $ show_sprites(("s 3",))
     # [SPRITE lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay1 image=+302 level=160 dir=1A → l 1]
     $ show_sprites(("l 1",))
     # ルイズ：それじゃあ、作戦を説明するわ。わたしとサイトが城の高台に移動するの。皆には……。  [voice 7449]
@@ -520,7 +520,7 @@ label ch8_2:
     th "(I can't tell anyone about Void Magic…)"
     # JA: （虚無のことは誰にも言えないからな……）
     # [SPRITE lay1 hide] [SPRITE lay4 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay6 image=+676 level=160 dir=1A → k 1]
     $ show_sprites(("k 1",))
     # キュルケ：まあいいわ。  [voice 3865]
@@ -547,7 +547,7 @@ label ch8_2:
     t "The critical moment. {#ch8_t_002}"
     # JA[15812]: 正念場。
     # [SPRITE lay6 hide] [LAYER lay0 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay5 image=+390 level=160 dir=1A → s 1]
     $ show_sprites(("s 1",))
     # サイト：よし。そうと決まったら、明朝が勝負だな……。  [voice 13635]
@@ -555,7 +555,7 @@ label ch8_2:
     s "Good. If that's decided, tomorrow is the battle… {#ch8_s_076}"
     # JA[13635]: よし。そうと決まったら、明朝が勝負だな……。
     # [SPRITE lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay8 image=+775 level=160 dir=1B → h 2]
     $ show_sprites(("h 2",))
     # アンリエッタ：皆様、集まっていますか。  [voice 902]

@@ -82,7 +82,7 @@ label ch4_5:
     s "Yeah, I know."
 
     stop music fadeout 1.0
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx("id(36)", new_music="t9")
 
     # [BG hide][BG +36 (заглушка id(36))][TRANS 1000][BGM +10 → t9][lay8 +766 (h 1 happy)]
@@ -92,7 +92,7 @@ label ch4_5:
     h "Ah, it's been so long! Louise Françoise."
 
     # [lay8 hide][EVENT_CG +206 (заглушка id(206))][TRANS 1000]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx("id(206)", type="cg")
 
     voice "ch4.5_l_005"
@@ -174,7 +174,7 @@ label ch4_5:
     voice "ch4.5_h_009"
     h "Very well, Louise. I will listen to your confession with an open heart."
 
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide] (пустой тайм-скип: 3 строки канона) [BG hide][BG +36 (заглушка id(36))][TRANS]
     $ fade_fx("black")
     th "………………{#ch4.5_null_a}"
@@ -252,7 +252,7 @@ label ch4_5:
     voice "ch4.5_s_005"
     s "Yeah, I guess so.{#ch4.5_d041}"
 
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx("id(36)")
 
     # ==== SCENE 256 (продолжение) ==== (BG hide → BG +36 (заглушка id(36)), TRANS 1000;
@@ -317,7 +317,7 @@ label ch4_5:
     th "Haruna seemed a bit anxious, but the two of them bowed deeply and left the audience chamber, escorted by the attendants."
 
     stop music fadeout 1.0
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx("id(36)", new_music="t27")
 
     # ==== SCENE 256 (завершение) ==== (BGM +28 → t27)
@@ -658,6 +658,6 @@ label ch4_5_260:
 
     # [SE se1 stop][BGM stop=1000] — SE не портируется
     stop music fadeout 1.0
-    $ show_sprites()
+    $ show_sprites(None)
     # → next scene 261
     jump ch4_6

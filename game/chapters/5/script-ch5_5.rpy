@@ -35,7 +35,7 @@ label ch5_5:
 
     # ==== SCENE 320 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +89 → sky_evening]
     $ fade_fx("sky_evening", new_music="t18")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -168,13 +168,13 @@ label ch5_5:
     # [lay19 hide]
     $ show_sprites(("s 1 sad"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
     # ==== SCENE 321 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +53 → id(53)]
     $ fade_fx("id(53)", new_music="t18")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -273,7 +273,7 @@ label ch5_5:
             # ==== SCENE 322 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
@@ -330,7 +330,7 @@ label ch5_5:
             # ==== SCENE 323 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
@@ -370,7 +370,7 @@ label ch5_5:
             # ==== SCENE 324 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
@@ -400,7 +400,7 @@ label ch5_5:
     # ==== SCENE 325 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     # [lay5 +394 → s 1 angry]
@@ -456,7 +456,7 @@ label ch5_5:
     # [lay20 hide]
     $ show_sprites(("l 6 angry"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay6 +689 → k 2 happy]
     $ show_sprites(("k 2 happy"))
     voice "ch5.5_k_001"
@@ -515,7 +515,7 @@ label ch5_5:
             # ==== SCENE 326 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1067 → w 1 sad]
             $ show_sprites(("w 1 sad"))
             # [lay6 +687 → k 2]
@@ -562,7 +562,7 @@ label ch5_5:
             # [lay1 hide]
             $ show_sprites(("s 3 sad"))
             # [lay5 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1061 → w 1]
             $ show_sprites(("w 1"))
         "Don't underestimate us!":
@@ -570,7 +570,7 @@ label ch5_5:
             # ==== SCENE 327 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1067 → w 1 sad]
             $ show_sprites(("w 1 sad"))
             # [lay6 +687 → k 2]
@@ -594,7 +594,7 @@ label ch5_5:
             # [lay6 hide]
             $ show_sprites(("s 1 happy"))
             # [lay5 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1061 → w 1]
             $ show_sprites(("w 1"))
         "Could my role be swapped too?":
@@ -602,7 +602,7 @@ label ch5_5:
             # ==== SCENE 328 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1067 → w 1 sad]
             $ show_sprites(("w 1 sad"))
             # [lay6 +687 → k 2]
@@ -632,7 +632,7 @@ label ch5_5:
     # ==== SCENE 329 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     play music t4 fadein 1.0
@@ -647,7 +647,7 @@ label ch5_5:
     w "Now, work hard at rehearsal. Dismissed!"
     # JA[15990]: では稽古に精を出すように。 / 解散！
     # [lay20 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BG +88 → sky]
@@ -663,7 +663,7 @@ label ch5_5:
 
     # ==== SCENE 330 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +54 → id(54)]
     $ fade_fx("id(54)", new_music="t18")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -731,7 +731,7 @@ label ch5_5:
             # ==== SCENE 331 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             # [lay6 +687 → k 2]
@@ -756,7 +756,7 @@ label ch5_5:
             # ==== SCENE 332 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             # [lay6 +687 → k 2]
@@ -785,7 +785,7 @@ label ch5_5:
             # ==== SCENE 333 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             # [lay6 +687 → k 2]
@@ -811,7 +811,7 @@ label ch5_5:
     # ==== SCENE 334 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("s 1 sad"))
     # [lay6 +689 → k 2 happy]
@@ -891,7 +891,7 @@ label ch5_5:
     # [lay5 hide]
     $ show_sprites(("k 2 happy"))
     # [lay6 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 

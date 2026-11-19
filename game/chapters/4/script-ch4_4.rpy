@@ -313,7 +313,7 @@ label ch4_4_251:
     ha "Yes… Thank you, everyone."
 
     # [SE se1 stop=1 — SE не портируется][lay1 hide][lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
 
     th "With the audience with the princess still a while away…"
 

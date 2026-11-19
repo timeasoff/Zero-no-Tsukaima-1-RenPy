@@ -43,7 +43,7 @@ label ch9:
     # [BG stage image=+12] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
     play music t18 fadein 1.0
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay5 image=+423 → s 3]
     $ show_sprites(("s 3"))
     # サイト：ふう……。 / あれからしばらく経つのに、 / まだ根に持ってるな、ルイズのやつ。  [voice 8128]
@@ -220,7 +220,7 @@ label ch9:
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+28 → yard_night] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20 → t19]
     play music t19 fadein 1.0
@@ -267,7 +267,7 @@ label ch9:
     stop music fadeout 1.0
     # [SPRITE lay4 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [EVENT_CG event image=+296 → id(296)] — колодец, CG
     $ dissolve_fx("id(296)", type="cg")
     # [TRANS trans("crossfade", 1000)] — fade_fx
@@ -388,7 +388,7 @@ label ch9:
     # [EVENT_CG event hide]
     # [SPRITE lay4 hide]
     # [SPRITE lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ fade_fx("sky")
     # サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）  [null]
@@ -402,8 +402,8 @@ label ch9:
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
-    syssave()
+    $ show_sprites(None)
+    # [SYSSAVE] — не переносится (система системных сохранений PS2 не реализована)
 
 
     # ==== SCENE 430 ====
@@ -417,7 +417,7 @@ label ch9:
     # JA[9304]: サイト：えっ、自立するってどういうことだよ？
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+58 → town_square] [TRANS trans("crossfade", 1000)]
     $ fade_fx("town_square")
     # [SPRITE lay7 image=+951 → ha 1]
@@ -525,7 +525,7 @@ label ch9:
     # [SPRITE lay5 hide]
     # [SPRITE lay7 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ fade_fx("sky")
     # サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）  [null]
@@ -541,7 +541,7 @@ label ch9:
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+35 → id(35)] [TRANS trans("crossfade", 1000)]
     $ fade_fx("id(35)")
     # [BGM bgm play=+22 → t21]
@@ -629,7 +629,7 @@ label ch9:
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [EVENT_CG event image=+268 → id(268)] — колодец, CG
     $ dissolve_fx("id(268)", type="cg")
     # [TRANS trans("crossfade", 1000)] — fade_fx
@@ -643,7 +643,7 @@ label ch9:
     s "(What in the world is this soft thing…) {#ch9_s_056}"
     # JA[null]: サイト：（このやわらかいものは一体……）
     # [SPRITE lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # サイト：（ええい、こうなったら……）  [null]
     s "(Screw it, if it's come to this…) {#ch9_s_057}"
     # JA[null]: サイト：（ええい、こうなったら……）
@@ -661,7 +661,7 @@ label ch9:
     # [SPRITE lay1 hide]
     # [BG stage hide]
     # [EVENT_CG event hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+35 → id(35)] [TRANS trans("crossfade", 1000)]
     $ fade_fx("id(35)")
     # [SPRITE lay8 image=+805 → h 2]
@@ -709,7 +709,7 @@ label ch9:
     # JA[9319]: サイト：うわ待てちょっとルイズやめれ！
     # [SPRITE lay5 hide]
     # [SPRITE lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay1 image=+373, level=140, dir=3A → l 3 angry]
     $ show_sprites(("l 3 angry"))
     # ルイズ：問答無用！  [voice 4892]
@@ -717,7 +717,7 @@ label ch9:
     l "No questions asked! {#ch9_l_008}"
     # JA[4892]: ルイズ：問答無用！
     # [SPRITE lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SE se0 play=+95] — не переносится
     # [BG stage vibrate=14] — flash_fx("white")
     # [EVENT_CG event vibrate=14] — flash_fx("white")
@@ -731,19 +731,19 @@ label ch9:
     # WAIT waitTime(1100, true) — pause
     pause(1.1)
     # [BG stage show=1,reset=1] — reset layers
-    $ show_sprites()
+    $ show_sprites(None)
     # [EVENT_CG event show=0,reset=1] — reset event
     $ dissolve_fx("id(268)", type="cg")
     # [SPRITE lay8 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay5 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay19 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay1 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay7 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # WAIT waitTime(0, true)
     # サイト：おあーっ！  [voice 9320]
     voice "ch9_s_051"
@@ -790,7 +790,7 @@ label ch9:
     # JA[1222]: デルフリンガー：やれやれ。 / 相棒も難儀だねえ。
     # [SPRITE lay8 hide]
     # [SPRITE lay19 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay1 image=+306 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     # [SPRITE lay5 image=+396 → s 1 sad]
@@ -813,19 +813,19 @@ label ch9:
     # WAIT waitTime(800, true) — pause
     pause(0.8)
     # [BG stage show=1,reset=1] — reset layers
-    $ show_sprites()
+    $ show_sprites(None)
     # [EVENT_CG event show=0,reset=1] — reset event
     $ dissolve_fx("id(294)", type="cg")
     # [SPRITE lay8 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay5 show=1,reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay19 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay1 show=1,reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay7 hide, reset=1] — reset layer
-    $ show_sprites()
+    $ show_sprites(None)
     # WAIT waitTime(0, true)
     # [SPRITE lay5 image=+394 → s 1 angry]
     $ show_sprites(("s 1 angry", "l 1 angry"))
@@ -839,7 +839,7 @@ label ch9:
     # [SPRITE lay5 hide]
     # [SPRITE lay1 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [EVENT_CG event image=+296 → id(296)]
     $ dissolve_fx("id(296)", type="cg")
     # → next scene 430 — глава окончена (конец chapter 9 = chapter_10)

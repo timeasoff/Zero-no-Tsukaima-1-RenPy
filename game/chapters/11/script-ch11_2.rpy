@@ -28,7 +28,7 @@ label ch11_2:
     # [BGM bgm play=+28 → t27]
     $ fade_fx("kitchen")
     play music t27 fadein 1.0
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay5 image=+394, level=160, dir=1A]
     # サイト：（……駄目だ。 / どこにもいない）
     s "No good. / She's nowhere.{#ch11_s_013}"

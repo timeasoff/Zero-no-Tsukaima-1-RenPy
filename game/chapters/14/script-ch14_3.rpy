@@ -3,7 +3,7 @@
 
 label ch14_3:
     $ tndl(None)
-    $ show_sprites()
+    $ show_sprites(None)
 
     # → next scene 582
     jump ch14_4

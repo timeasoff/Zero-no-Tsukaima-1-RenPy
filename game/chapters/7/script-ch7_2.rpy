@@ -40,7 +40,7 @@ label ch7_2:
     # ==== SCENE 389 ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +440 → s 4 sad]
     $ show_sprites(("s 4 sad"))
     # [lay1 +339 → l 3 angry]
@@ -51,7 +51,7 @@ label ch7_2:
     $ fade_fx("id(54)")
     # [lay1 hide]
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     voice "ch7.2_w_001"
@@ -71,7 +71,7 @@ label ch7_2:
     # [WAIT       waitTime(1000, true)] — не портируется
     # [lay8 hide]
     # [lay20 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay11 +1105 → mage]
     $ show_sprites(("mage"))
     # [lay12 +1105 → mage]
@@ -115,7 +115,7 @@ label ch7_2:
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [WAIT       waitTime(1000, true)] — не портируется
@@ -128,7 +128,7 @@ label ch7_2:
 
     # ==== SCENE 390 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BACK       back()] — не портируется
     # [BG +54 → id(54)]
     $ fade_fx("id(54)", new_music="t24")
@@ -203,7 +203,7 @@ label ch7_2:
             # JA: ウェザリーがそっちに？
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad"))
             # [lay1 +302 → l 1]
@@ -232,7 +232,7 @@ label ch7_2:
             # JA: 何かトラップでも？
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad"))
             # [lay1 +302 → l 1]
@@ -269,7 +269,7 @@ label ch7_2:
             # JA: またケンカでもしたのか
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad"))
             # [lay1 +302 → l 1]
@@ -301,7 +301,7 @@ label ch7_2:
     # ==== SCENE 394 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay4 +561 → g 1 sad]
     $ show_sprites(("g 1 sad"))
     # [lay5 +405 → s 2 angry]
@@ -312,7 +312,7 @@ label ch7_2:
     $ fade_fx("id(54)")
     # [lay5 hide]
     # [lay4 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay8 y=416,x=464]
     # [lay3 +856 → m 1 angry]
     $ show_sprites(("m 1 angry"))
@@ -429,7 +429,7 @@ label ch7_2:
 
     # ==== SCENE 395 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BACK       back()] — не портируется
     # [BG +52 → id(52)]
     $ fade_fx("id(52)")
@@ -456,7 +456,7 @@ label ch7_2:
     # [MSGOFF     msgoff()] — не портируется
     # [lay1 hide]
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [WAIT       waitAction(null, true)] — не портируется
@@ -520,7 +520,7 @@ label ch7_2:
             # JA: お前、本当に春奈なのか？
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
@@ -551,7 +551,7 @@ label ch7_2:
             # JA: なんであいつらの味方をするんだ？
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
@@ -575,7 +575,7 @@ label ch7_2:
             # JA: 誰かが変身してるんだ！
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
@@ -603,7 +603,7 @@ label ch7_2:
     # ==== SCENE 399 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay21 +1019] — спрайт Акины: файла в медиа нет, не показывается
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry"))
@@ -652,7 +652,7 @@ label ch7_2:
     # JA[16159]: あははっ！ / 驚いてもらえたようだね！
     # [lay21 hide]
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay14 +1111] — спрайт серого солдата: файла в медиа нет, не показывается
     # [lay22 +1111] — спрайт серого солдата: файла в медиа нет, не показывается
     # [lay20 +1061 → w 1 (level 147)]
@@ -733,7 +733,7 @@ label ch7_2:
     # JA[13544]: くそっ！ / 追いかけて止めなきゃ！
     # [lay1 hide]
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay14 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 149)
     # [lay22 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 148)
     voice "ch7.2_w_009"
@@ -749,7 +749,7 @@ label ch7_2:
     # [lay3 hide]
     # [lay14 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 149)
     # [lay22 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 148)
-    $ show_sprites()
+    $ show_sprites(None)
     voice "ch7.2_es_001"
     es "You shall not pass from here. You will die right where you stand.{#ch7.2_es_001}"
     # JA[1409]: 貴様らを進ませるわけにはいかん。 / ここで死んでもらおう。

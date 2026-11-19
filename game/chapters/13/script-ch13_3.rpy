@@ -3,7 +3,7 @@
 
 label ch13_3:
     $ tndl(None)
-    $ show_sprites()
+    $ show_sprites(None)
 
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")

@@ -31,7 +31,7 @@ label ch5_2:
 
     # ==== SCENE 285 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +90 → sky_night]
     $ fade_fx("sky_night", new_music="t19")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -185,7 +185,7 @@ label ch5_2:
             # ==== SCENE 286 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("s 1 sad"))
             # [lay7 +966 → ha 2 angry]
@@ -210,7 +210,7 @@ label ch5_2:
             # ==== SCENE 287 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("s 1 sad"))
             # [lay7 +966 → ha 2 angry]
@@ -248,7 +248,7 @@ label ch5_2:
             # ==== SCENE 288 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("s 1 sad"))
             # [lay7 +966 → ha 2 angry]
@@ -284,7 +284,7 @@ label ch5_2:
     # ==== SCENE 289 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay7 +970 → ha 2 shy]
     $ show_sprites(("ha 2 shy"))
     # [lay5 +390 → s 1]
@@ -315,7 +315,7 @@ label ch5_2:
     # [lay6 hide]
     $ show_sprites(("t 1"))
     # [lay0 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay3 +852 → m 1]
     $ show_sprites(("m 1"))
     # [lay4 +561 → g 1 sad]
@@ -331,7 +331,7 @@ label ch5_2:
     # [lay3 hide]
     $ show_sprites(("g 2 angry"))
     # [lay4 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay2 +506 → si 2 sad]
     $ show_sprites(("si 2 sad"))
     voice "ch5.2_si_005"
@@ -351,14 +351,14 @@ label ch5_2:
     # [lay2 hide]
     $ show_sprites(("s 1"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay7 +963 → ha 2]
     $ show_sprites(("ha 2"))
     voice "ch5.2_ha_009"
     ha "Everyone. Thank you."
     # JA[2351]: みなさん。 / ありがとうございます。
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay7 +962 → ha 2]
     $ show_sprites(("ha 2"))
     # [lay1 +310 → l 1 shy]
@@ -371,13 +371,13 @@ label ch5_2:
     # [lay1 hide]
     $ show_sprites(("ha 2"))
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
     # ==== SCENE 290 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +52 → id(52)]
     $ fade_fx("id(52)", new_music="t27")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -402,7 +402,7 @@ label ch5_2:
             # ==== SCENE 291 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             # [lay6 +676 → k 1]
@@ -449,13 +449,13 @@ label ch5_2:
             # [lay6 hide]
             $ show_sprites(("s 3 sad"))
             # [lay5 hide]
-            $ show_sprites()
+            $ show_sprites(None)
         "Give it up.":
             # JA: あきらめる
             # ==== SCENE 292 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             # [lay6 +676 → k 1]
@@ -497,13 +497,13 @@ label ch5_2:
             # [lay6 hide]
             $ show_sprites(("s 1 sad"))
             # [lay5 hide]
-            $ show_sprites()
+            $ show_sprites(None)
         "Break the door down.":
             # JA: 扉を破壊する
             # ==== SCENE 293 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay6 +676 → k 1]
             $ show_sprites(("k 1"))
             # [lay5 +390 → s 1]
@@ -525,7 +525,7 @@ label ch5_2:
             # [lay5 hide]
             $ show_sprites(("k 1"))
             # [lay6 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay1 +302 → l 1]
             $ show_sprites(("l 1"))
             voice "ch5.2_l_007"
@@ -557,12 +557,12 @@ label ch5_2:
             # [lay1 hide]
             $ show_sprites(("k 1 happy"))
             # [lay6 hide]
-            $ show_sprites()
+            $ show_sprites(None)
 
     # ==== SCENE 294 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     play music t27 fadein 1.0
     # [BG +52 → id(52)]
     $ fade_fx("id(52)")
@@ -572,7 +572,7 @@ label ch5_2:
     t "…Quietly."
     # JA[15575]: ……静かに。
     # [lay0 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay6 +678 → k 1 happy]
     $ show_sprites(("k 1 happy"))
     voice "ch5.2_k_013"
@@ -587,7 +587,7 @@ label ch5_2:
     # [lay6 hide]
     $ show_sprites(("s 3 happy"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +309 → l 1 sad]
     $ show_sprites(("l 1 sad"))
     voice "ch5.2_l_010"
@@ -596,13 +596,13 @@ label ch5_2:
     # [SET        set("se1", {stop = 1})] — SE не портируется
     stop music fadeout 1.0
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
     # ==== SCENE 295 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +54 → id(54)]
     $ fade_fx("id(54)")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -616,7 +616,7 @@ label ch5_2:
     w "…Ah, my beloved. How greatly I have loved you."
     # JA[15896]: ……ああ、愛しい人よ。 / 僕がどれほどきみを愛したことか。
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1"))
     # [lay5 +390 → s 1]
@@ -627,7 +627,7 @@ label ch5_2:
     # [lay5 hide]
     $ show_sprites(("l 1"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
     # [EVENT_CG +131 → id(131)]
     $ fade_fx("id(131)", type="cg")
@@ -696,7 +696,7 @@ label ch5_2:
             # ==== SCENE 296 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay7 +966 → ha 2 angry]
@@ -721,7 +721,7 @@ label ch5_2:
             # ==== SCENE 297 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay7 +966 → ha 2 angry]
@@ -751,7 +751,7 @@ label ch5_2:
             # ==== SCENE 298 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay7 +966 → ha 2 angry]
@@ -784,7 +784,7 @@ label ch5_2:
     # ==== SCENE 299 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1067 → w 1 sad]
     $ show_sprites(("w 1 sad"))
     # [lay5 +390 → s 1]
@@ -917,14 +917,14 @@ label ch5_2:
     # [lay0 hide]
     $ show_sprites(("k 1"))
     # [lay6 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +307 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     voice "ch5.2_l_016"
     l "Fine, do as you please!"
     # JA[6207]: もう、勝手にしなさい！
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     voice "ch5.2_w_025"
@@ -1014,7 +1014,7 @@ label ch5_2:
     # [lay20 hide]
     $ show_sprites(("ha 2 sad"))
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 hide]
     # [BG hide]
     $ fade_fx("black")

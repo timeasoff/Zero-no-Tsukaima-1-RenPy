@@ -3,7 +3,7 @@
 
 label ch21_2:
     $ tndl(None)
-    $ show_sprites()
+    $ show_sprites(None)
 
     # [TITLE title("サイトのメイド")]
     # [BG       stage    image=+88, level=200]

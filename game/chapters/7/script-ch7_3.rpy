@@ -46,7 +46,7 @@ label ch7_3:
 
     # ==== SCENE 400 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +52 → id(52)]
     $ fade_fx("id(52)")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -65,7 +65,7 @@ label ch7_3:
     # JA[7394]: 無事じゃないわよ！
     # [lay5 hide]
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay4 +561 → g 1 sad]
     $ show_sprites(("g 1 sad",))
     voice "ch7.3_g_001"
@@ -84,7 +84,7 @@ label ch7_3:
     # JA[4170]: 頑張ったのは知ってるから、 / 無理に見栄はらないで。
     # [lay4 hide]
     # [lay3 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay8 +779 → h 3 angry — PROVISIONAL]
     $ show_sprites(("h 3 angry",))
     voice "ch7.3_h_001"
@@ -115,7 +115,7 @@ label ch7_3:
     # [MSGOFF     msgoff()] — не портируется
     # [lay1 hide]
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     # [BG +60 → town_square_night]
     $ fade_fx("town_square_night")
@@ -170,7 +170,7 @@ label ch7_3:
             # JA: 俺達が帰ってきたからもう大丈夫だ
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay2 +495 → si 1 sad]
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
@@ -220,7 +220,7 @@ label ch7_3:
             # JA: 春奈のことは、気にするな
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay2 +495 → si 1 sad]
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
@@ -271,7 +271,7 @@ label ch7_3:
             # JA: 今は俺の胸でお泣き
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay2 +495 → si 1 sad]
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
@@ -314,7 +314,7 @@ label ch7_3:
     # ==== SCENE 404 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [LAYER     lay0     image=+588, level=160, dir=1A] → t 1
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("t 1", "l 1 angry"))
@@ -326,7 +326,7 @@ label ch7_3:
     # [LAYER     lay0     hide]
     # [lay5 y=416,x=464] — offstage-позиция не портируется
     # [lay8 y=416,x=144] — offstage-позиция не портируется
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay6 +676 → k 1]
     $ show_sprites(("k 1",))
     voice "ch7.3_k_002"
@@ -424,7 +424,7 @@ label ch7_3:
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [WAIT       waitTime(1000, true)] — не портируется
@@ -450,7 +450,7 @@ label ch7_3:
 label ch7_3_s1169:
     # ==== SCENE 1169 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BACK       back()] — не портируется
     # [BG +90 → sky_night]
     $ fade_fx("sky_night")
@@ -465,7 +465,7 @@ label ch7_3_s1169:
     # [MSGOFF     msgoff()] — не портируется
     # [lay5 hide]
     # [BG hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [WAIT       waitAction(null, true)] — не портируется
     # [BACK       back()] — не портируется
     # [BG +43 → id(43)]
@@ -522,7 +522,7 @@ label ch7_3_s1169:
             # JA: 自分を大切にしてください
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay8 +792 → h 2 sad — PROVISIONAL]
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
@@ -562,7 +562,7 @@ label ch7_3_s1169:
             # JA: 余計なことを考えるだけ無駄
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay8 +792 → h 2 sad — PROVISIONAL]
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
@@ -609,7 +609,7 @@ label ch7_3_s1169:
             # JA: 食べないとご飯がもったいない
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay8 +792 → h 2 sad — PROVISIONAL]
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
@@ -638,7 +638,7 @@ label ch7_3_s1169:
     # ==== SCENE 1173 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay8 +792 → h 2 sad — PROVISIONAL]
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("h 2 sad", "s 1 sad"))
@@ -717,7 +717,7 @@ label ch7_3_s1169:
     stop music fadeout 1.0
     # [lay8 hide]
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [WAIT       waitTime(1000, true)] — не портируется

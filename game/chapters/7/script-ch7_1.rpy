@@ -46,7 +46,7 @@ label ch7:
 
     # ==== SCENE 375 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [TITLE      title("失望のお姫さま")] — титульная карточка → overlay_screen
     # [SKIP       beginSkip()] — не портируется
     # [MSGOFF     msgoff()] — не портируется
@@ -106,7 +106,7 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(("s 3 sad"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay6 +676 → k 1]
     $ show_sprites(("k 1"))
     voice "ch7_k_001"
@@ -213,7 +213,7 @@ label ch7:
             # JA: キュルケが適役だったから
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             # [lay1 +306 → l 1 angry]
@@ -257,7 +257,7 @@ label ch7:
             # JA: ルイズに任せるのは不安だったから
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             # [lay1 +306 → l 1 angry]
@@ -301,7 +301,7 @@ label ch7:
             # JA: なんとなく
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             # [lay1 +306 → l 1 angry]
@@ -340,7 +340,7 @@ label ch7:
     # ==== SCENE 379 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     # [lay6 +676 → k 1]
@@ -372,7 +372,7 @@ label ch7:
     # [lay8 hide]
     $ show_sprites(("l 1"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay6 +676 → k 1]
     $ show_sprites(("k 1"))
     voice "ch7_k_011"
@@ -407,7 +407,7 @@ label ch7:
     # [lay6 hide]
     $ show_sprites(("l 1"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay8 +781 → h 3 sad]
     $ show_sprites(("h 3 sad"))
     voice "ch7_h_002"
@@ -429,7 +429,7 @@ label ch7:
     # [lay8 hide]
     $ show_sprites(("s 1 sad"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [WAIT       waitTime(1000, true)] — не портируется
@@ -437,7 +437,7 @@ label ch7:
 
     # ==== SCENE 380 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BACK       back()] — не портируется
     # [BG +41 → id(41)]
     $ fade_fx("id(41)", new_music="t18")
@@ -488,7 +488,7 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(("h 3 sad"))
     # [lay8 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay0 +588 → t 1]
     $ show_sprites(("t 1"))
     voice "ch7_t_001"
@@ -553,7 +553,7 @@ label ch7:
     # [lay6 hide]
     $ show_sprites(("t 1"))
     # [lay0 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay3 +852 → m 1]
     $ show_sprites(("m 1"))
     # [lay4 +555 → g 1]
@@ -574,7 +574,7 @@ label ch7:
     # [lay4 hide]
     $ show_sprites(("m 4 sad"))
     # [lay3 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("l 1 sad"))
     voice "ch7_l_023"
@@ -596,7 +596,7 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(("s 1"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay2 +495 → si 1 sad]
     $ show_sprites(("si 1 sad"))
     voice "ch7_si_002"
@@ -623,7 +623,7 @@ label ch7:
     # [lay7 hide]
     $ show_sprites(("s 1"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay8 +779 → h 3 angry]
     $ show_sprites(("h 3 angry"))
     voice "ch7_h_008"
@@ -657,7 +657,7 @@ label ch7:
             # JA: 無理はしないと約束してください
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay8 +775 → h 3]
             $ show_sprites(("h 3"))
             # [lay1 +302 → l 1]
@@ -669,7 +669,7 @@ label ch7:
             # [lay1 hide]
             $ show_sprites(("h 3"))
             # [lay8 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             voice "ch7_s_019"
@@ -699,7 +699,7 @@ label ch7:
             # JA: お姫さまは俺が守ります
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay8 +775 → h 3]
             $ show_sprites(("h 3"))
             # [lay1 +302 → l 1]
@@ -711,7 +711,7 @@ label ch7:
             # [lay1 hide]
             $ show_sprites(("h 3"))
             # [lay8 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             voice "ch7_s_021"
@@ -747,7 +747,7 @@ label ch7:
             # JA: おとなしく待っててください
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay8 +775 → h 3]
             $ show_sprites(("h 3"))
             # [lay1 +302 → l 1]
@@ -759,7 +759,7 @@ label ch7:
             # [lay1 hide]
             $ show_sprites(("h 3"))
             # [lay8 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +394 → s 1 angry]
             $ show_sprites(("s 1 angry"))
             voice "ch7_s_023"
@@ -798,7 +798,7 @@ label ch7:
     # ==== SCENE 384 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
     # [lay1 +306 → l 1 angry]
@@ -827,7 +827,7 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(("h 3"))
     # [lay8 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("s 1 angry"))
     voice "ch7_s_026"
@@ -838,7 +838,7 @@ label ch7:
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [WAIT       waitTime(1000, true)] — не портируется
@@ -846,7 +846,7 @@ label ch7:
 
     # ==== SCENE 385 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BACK       back()] — не портируется
     # [BG +53 → id(53)]
     $ fade_fx("id(53)", new_music="t19")
@@ -878,7 +878,7 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(("h 3 sad"))
     # [lay8 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     voice "ch7_w_001"
@@ -900,7 +900,7 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(("s 2 angry"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     voice "ch7_w_002"
@@ -941,7 +941,7 @@ label ch7:
     # [lay20 hide]
     $ show_sprites(("s 2 angry"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [WAIT       waitAction(null, true)] — не портируется
@@ -1024,7 +1024,7 @@ label ch7:
             # JA: 分かる気がする
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay5 +407 → s 2 sad]
@@ -1059,7 +1059,7 @@ label ch7:
             # JA: だからって犯罪は許さない
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay5 +407 → s 2 sad]
@@ -1087,7 +1087,7 @@ label ch7:
             # JA: そんなこと知るか
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay5 +407 → s 2 sad]

@@ -35,7 +35,7 @@ label ch8:
     # ==== SCENE 405 ====
     # [TITLE title("決意のお姫さま")] — входит в титульный монтаж overlay_screen
     # [BG +2/+1145/+1168/+1145/+2/+41 —タイトルモンターж → fade_fx]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay5 image=+412 → s 5]
     $ show_sprites(("s 5"))
     # サイト：朝になっちまったな。 / お姫さま、大丈夫かな……。  [voice 13560]
@@ -52,7 +52,7 @@ label ch8:
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+41 → id(41)]
     $ fade_fx("id(41)")
     # [TRANS trans("crossfade", 1000)] → fade_fx
@@ -313,7 +313,7 @@ label ch8:
     # JA: （ど、どうしよう。 / 女の子が泣いちゃったら、 / 一体どうすればいいんだ？）
     # [SPRITE lay5 hide]
     # [SPRITE lay8 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay1 image=+304 dir=1A → l 1 happy]
     $ show_sprites(("l 1 happy"))
     # ルイズ：おはようございます、姫さま。 / お加減は……。 / って、姫さまっ！？  [voice 7407]
@@ -347,8 +347,7 @@ label ch8:
     # [SPRITE lay1 hide]
     $ show_sprites(("s 1 angry"))
     # [SPRITE lay5 x=64, y=0]
-    # [SE se0 play=+62]
-    play sound se_62
+    # [SE se0 play=+62] — не переносится (SE se_62 не зарегистрирован, файла нет)
     # [BG stage vibrate=14] → flash_fx("white")
     $ flash_fx("white")
     # [EVENT_CG event vibrate=14] → flash_fx("white")
@@ -365,13 +364,12 @@ label ch8:
     voice "ch8_s_023"
     s "Uwaaah!{#ch8_s_023}"
     # JA[13582]: うぎゃー。
-    # [SE se1 stop=1]
-    stop sound se_61
+    # [SE se1 stop=1] — не переносится
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx("black")
     # → next scene 410
 
@@ -399,8 +397,7 @@ label ch8:
     voice "ch8_l_003"
     l "There've been so many big incidents these past few months. / And being a queen is already such a heavy responsibility…{#ch8_l_003}"
     # JA[7409]: この数ヶ月、大事件が立て続きに起きてたしね。 / 女王ってだけでも、大変な責務だって / いうのに……。
-    # [SE se0 play=+64]
-    play sound se_64
+    # [SE se0 play=+64] — не переносится (SE se_64 не зарегистрирован, файла нет)
     # [BG stage vibrate=14] → flash_fx("white")
     $ flash_fx("white")
     # [EVENT_CG event vibrate=14]
@@ -462,7 +459,7 @@ label ch8:
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
     # [SPRITE lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage hide]
     # [BG stage image=+41 → id(41)]
     $ fade_fx("id(41)")
@@ -532,7 +529,7 @@ label ch8:
     # JA[7416]: どうすればいいの……。
     # [SPRITE lay5 hide]
     # [SPRITE lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay2 image=+489 dir=1A → si 1]
     $ show_sprites(("si 1"))
     # シエスタ：あの、みなさん。  [voice 15167]
@@ -632,20 +629,19 @@ label ch8:
     # JA[7420]: じゃあ、解散ね。
     # [SPRITE lay1 hide]
     # [SPRITE lay6 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
     $ show_sprites(("s 1 sad"))
     # サイト：ふう……。 / お姫さまを城まで送って、その後か……。 / 一体どうなるんだろう。  [voice 13592]
     voice "ch8_s_033"
     s "Phew… / Take the Princess to the castle, and then… / What will happen, I wonder.{#ch8_s_033}"
     # JA[13592]: ふう……。 / お姫さまを城まで送って、その後か……。 / 一体どうなるんだろう。
-    # [SE se1 stop=1]
-    stop sound se_61
+    # [SE se1 stop=1] — не переносится
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx("black")
     # → next scene 411
 
@@ -656,19 +652,17 @@ label ch8:
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+22 → t21]
     play music t21 fadein 1.0
-    # [SE se0 play=+55]
-    play sound se_55
+    # [SE se0 play=+55] — не переносится (SE se_55 не зарегистрирован, файла нет)
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
     $ show_sprites(("s 1 sad"))
     # サイト：お姫さま……？  [voice 13593]
     voice "ch8_s_034"
     s "Princess…?{#ch8_s_034}"
     # JA[13593]: お姫さま……？.
-    # [SE se0 play=+56]
-    play sound se_56
+    # [SE se0 play=+56] — не переносится (SE se_56 не зарегистрирован, файла нет)
     # [SPRITE lay5 hide]
     # [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [EVENT_CG event image=+265 level=80]
     $ fade_fx("id(265)")
     # [TRANS trans("crossfade", 1000)]
@@ -697,15 +691,14 @@ label ch8:
     voice "ch8_s_038"
     s "If only I could be even a little bit useful to the Princess…{#ch8_s_038}"
     # JA[13597]: せめて、少しでもお姫さまのお役に立つことが / あればいいのにな……。
-    # [SE se1 stop=1]
-    stop sound se_61
+    # [SE se1 stop=1] — не переносится
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
     # [BG stage hide]
     # [EVENT_CG event hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx("black")
     # → next scene 412
 
@@ -733,7 +726,7 @@ label ch8:
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
     # [EVENT_CG event hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG stage image=+42 → id(42)]
     $ fade_fx("id(42)")
     # [TRANS trans("crossfade", 1000)]

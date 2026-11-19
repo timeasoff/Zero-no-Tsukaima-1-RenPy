@@ -16,7 +16,7 @@ label ch8_3:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide] [SPRITE   lay5     hide] [BG stage hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx(None)
     # [SPRITE   lay5     image=+426, level=140, dir=2A]
     $ show_sprites(("s 3",))
@@ -30,7 +30,7 @@ label ch8_3:
     # サイト：俺についてこい！
     # [voice 13641] — продолжение той же реплики.
     # [SPRITE   lay5     hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # [BGM      bgm      play=+28 → t27]
@@ -53,7 +53,7 @@ label ch8_3:
     # JA[13642]: サイト：え、あ、お、おい……。 / 冗談だってば……。
     # [SPRITE   lay1     hide] [SPRITE   lay5     hide] [BG stage hide]
     # [EVENT_CG event    hide]
-    $ show_sprites()
+    $ show_sprites(None)
     $ fade_fx(None)
     # [BG       stage    image=+90, level=200]
     # [TRANS trans("crossfade", 1000)]
@@ -224,7 +224,7 @@ label ch8_3_425:
     l "The Princess and Siesta, everyone is safe. {#ch8_l_057}"
     # JA[7463]: ルイズ：姫さまも、シエスタも、みんな無事。
     # [SPRITE   lay5     hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：敵は全員、撃退したわね。  [voice 3871]
     voice "ch8_k_014"
@@ -236,7 +236,7 @@ label ch8_3_425:
     l "This is getting out of hand. We have to hurry! {#ch8_l_058}"
     # JA[7464]: ルイズ：こうなった以上、のんびりしてられないわ。 / 急がなくちゃ！
     # [SPRITE   lay6     hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：シエスタは、ここで待っててくれ。 / 本当は学院のほうが安全だけど、 / そんな時間もない。  [voice 13650]
@@ -470,6 +470,10 @@ label ch8_3_425:
     voice "ch8_w_009"
     w "I'll just finish this here on the rooftop. It's fortunate that the Princess is here. {#ch8_w_009}"
     # JA[16174]: ウェザリー：このまま屋上で始末してあげるよ。 / ちょうどお姫様もいるようだしね。
+    # サイト：（ウェザリーは、まだ虚無の力について / 　あまりよく分かっていないみたいだ。 / 　まだ、隙はある……）
+    # [no voice — thought]
+    th "(Weatherby doesn't seem to understand the power of the Void very well yet. / There's still an opening…){#ch8_3_thought_5}"
+    # JA: （ウェザリーは、まだ虚無の力について / 　あまりよく分かっていないみたいだ。 / 　まだ、隙はある……）
     # ルイズ：おあいにくさま。 / だったらわたし達が、 / あなた達を倒してみせるわ。  [voice 7472]
     voice "ch8_l_066"
     l "Sorry to disappoint you. If you won't stop, then we'll defeat you. {#ch8_l_066}"
@@ -555,7 +559,9 @@ label ch8_3_425:
     w "Why… how did you know?! Did you attack my village… my clan, and force them to tell you? {#ch8_w_016}"
     # JA[16181]: ウェザリー：お前、なぜ……どうやって知った！？ / まさか、村を……一族を襲って / むりやり聞き出したのか！？
     # サイト：（村？ / 　ウェザリーの生まれた村が、 / 　この技を伝えていたのか？）
-    # → no voice; internal thought.
+    # [no voice — thought]
+    th "(A village? / So the village Weatherby was born in passed down this technique?){#ch8_3_thought_6}"
+    # JA: （村？ / 　ウェザリーの生まれた村が、 / 　この技を伝えていたのか？）
     # アンリエッタ：ミス・ウェザリー、 / あなたが貴族の身分を剥奪されたのは、 / あなたの出自とは関係ありません。  [voice 931]
     voice "ch8_h_079"
     h "Miss Weatherby, your loss of nobility was not because of your origins. {#ch8_h_079}"
@@ -731,7 +737,9 @@ label ch8_3_425:
     s "Whoa. What's wrong with Louise? She just collapsed? {#ch8_s_113}"
     # JA[13675]: サイト：うわっ。 / ルイズ、突然倒れてどうしたんだよ。
     # サイト：（そっか、虚無の魔法は、 / 　精神力をめちゃくちゃ消費するんだっけ……）
-    # → no voice; internal thought.
+    # [no voice — thought]
+    th "(Right, Void magic really drains mental energy like crazy, doesn't it…){#ch8_3_thought_7}"
+    # JA: （そっか、虚無の魔法は、 / 　精神力をめちゃくちゃ消費するんだっけ……）
     # サイト：ルイズ、お疲れ様。 / 後のことは任せて、少し休めよ。  [voice 13676]
     voice "ch8_s_114"
     s "Louise, you're exhausted. Rest now; the rest is on us. {#ch8_s_114}"

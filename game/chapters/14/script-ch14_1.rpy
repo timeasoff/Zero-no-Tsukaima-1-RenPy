@@ -3,7 +3,7 @@
 
 label ch14:
     $ tndl(None)
-    $ show_sprites()
+    $ show_sprites(None)
 
 label ch14_1_scene_578:
 

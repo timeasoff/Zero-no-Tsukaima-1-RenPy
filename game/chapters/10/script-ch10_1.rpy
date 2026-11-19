@@ -33,7 +33,7 @@ label ch10:
     # [TITLE title("突然のスカウト")] — входит в титульный монтаж overlay_screen
     # [BG stage image=+88] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+5 → t4]
-    $ show_sprites()
+    $ show_sprites(None)
     play music t4 fadein 1.0
     # サイト：（演劇が終わってから、かれこれ数日。 / いきなり、爆弾使いが現れなく / なってしまった）
     s "(A few days since the play ended. / The bomb user suddenly vanished…){#ch10_s_001}"
@@ -251,7 +251,7 @@ label ch10:
     label ch10_435:
         $ show_sprites(("s 1", "h 2"))
         play music t18 fadein 1.0
-        $ show_sprites()
+        $ show_sprites(None)
         # [BG stage image=+10] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay7 image=+953 → h 2 happy] [SPRITE lay5 image=+390 → s 1]
         $ fade_fx("classroom")
@@ -326,7 +326,7 @@ label ch10:
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay7 hide] [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # → next scene 436
         jump ch10_436
 
@@ -374,7 +374,7 @@ label ch10:
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [SPRITE lay7 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # [BG stage image=+29] [TRANS trans("crossfade", 1000)]
         # [BGM bgm play=+32 → t31]
         # [SPRITE lay10 image=+918 → o 1]
@@ -509,7 +509,7 @@ label ch10:
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # → next scene 441
         jump ch10_441
 
@@ -548,7 +548,7 @@ label ch10:
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [SPRITE lay1 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # → next scene 441
         jump ch10_441
 
@@ -587,7 +587,7 @@ label ch10:
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay7 hide] [SPRITE lay1 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # → next scene 441
         jump ch10_441
 
@@ -603,7 +603,7 @@ label ch10:
         play music t31 fadein 1.0
         $ fade_fx("council_room")
         stop music fadeout 1.0
-        $ show_sprites()
+        $ show_sprites(None)
         # → next scene 441
         jump ch10_441
 
@@ -699,7 +699,7 @@ label ch10:
         ha "Yes! {#ch10_h_037}"
         # JA[2491]: ハルナ：はーい。
         # [SPRITE lay7 hide] [SPRITE lay2 hide] [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # [BG stage image=+32] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay2 image=+489 → si 1] [SPRITE lay7 image=+951 → h 2]
         $ fade_fx("kitchen")
@@ -747,7 +747,7 @@ label ch10:
         s "What? No problem. / See you later. {#ch10_s_033}"
         # JA[13157]: サイト：なーに、いいって。 / じゃ、後で。
         # [SPRITE lay7 hide] [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # [BG stage image=+88] [TRANS trans("crossfade", 1000)]
         # null：………。 / ……。 / …。
         $ fade_fx("sky")
@@ -755,7 +755,7 @@ label ch10:
         s "(Phew, finally done hanging the laundry… / I wonder if Haruna's done too? / Let me go check.){#ch10_s_034}"
         # JA[null]: サイト：（ふぅ、やっと干し終わった……。 / 春奈の方もそろそろ終わってるかな？ / ちょっと、行ってみるか）
         # [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # [BG stage image=+32] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay2 image=+489 → si 1] [SPRITE lay7 image=+951 → h 2]
         $ fade_fx("kitchen")
@@ -875,7 +875,7 @@ label ch10:
         si "M-maybe the kitchen work was too soon. / I-is there any other work? {#ch10_si_019}"
         # JA[15096]: シエスタ：ち、ちょっと厨房は早かったかもしれませんね。 / べ、別のお仕事はなかったかしら。
         # [SPRITE lay7 hide] [SPRITE lay2 hide] [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # [BG stage image=+20] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay2 image=+489 → si 1] [SPRITE lay7 image=+951 → h 2]
         $ fade_fx("corridor")
@@ -908,7 +908,7 @@ label ch10:
         s "(Siesta… / Sorry, really sorry){#ch10_s_041}"
         # JA[null]: サイト：（シエスタ……。 / すまん、ほんとにすまん）
         # [SPRITE lay2 hide] [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # [BG stage image=+26] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay2 image=+495 → si 1] [SPRITE lay7 image=+951 → h 2]
         $ fade_fx("yard")
@@ -1194,7 +1194,7 @@ label ch10:
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [SPRITE lay7 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # → next scene 446
         jump ch10_446
 
@@ -1225,7 +1225,7 @@ label ch10:
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [BG stage hide]
-        $ show_sprites()
+        $ show_sprites(None)
         # 【移動】図書館 → scene 588  ((0x01000000 +1449))
         # 【移動】学院長室 → scene 918  ((0x01000000 +1454))
         # 【移動】厨房 → scene 489  ((0x01000000 +1459))

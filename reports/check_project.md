@@ -8,9 +8,8 @@
 
 - нет
 
-## WARNING (1200)
+## WARNING (1198)
 
-- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_thoughs.rpy:23: (虚無のことは誰にも言えないからな……) {#ch8_3_thought_4}
 - W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:1965: ......。
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -142,7 +141,7 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:419: Wind Moon Slash
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:424: Wing
 - W1 stale old in tl/japanese at game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:465: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
+- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:463: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
 - W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:602: Zero reaction, huh... Now's not the time to back down.
 - W1 stale old in tl/japanese at game/tl/japanese/ch26_4_choises.rpy:3: [[ch26_4 has no choices]]
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:77: empty slot
@@ -291,7 +290,6 @@
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:157: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:160: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:151: {size=+14}You've reached the end of the available content!{/size}
-- W1 stale old in tl/russian at game/tl/russian/ch8_3_thoughs.rpy:23: （虚無のことは誰にも言えないからな……）
 - W2 27 ogg not referenced by any script
 - I1 ch0: 16 script strings > 15 source talk
 - I1 ch1: 1313 script strings > 1244 source talk
@@ -301,7 +299,7 @@
 - I1 ch5: 1569 script strings > 1470 source talk
 - I1 ch6: 465 script strings > 431 source talk
 - I1 ch7: 358 script strings > 336 source talk
-- I1 ch8: 381 script strings > 378 source talk
+- I1 ch8: 384 script strings > 378 source talk
 - I1 ch12: 466 script strings > 450 source talk
 - I1 ch13: 424 script strings > 396 source talk
 - I1 ch15: 421 script strings > 407 source talk
@@ -1224,5 +1222,5 @@
 - I1 ch18: strings=548 source_talk=589 (gap expected)
 - I1 ch20: strings=162 source_talk=162
 - image map: ids=313 named=148 open=165 | placeholders=2377 in 93 file(s)
-- labels=1444 rpy=165 strings(strict=17567) tl_old=japanese:18077,russian:18104
+- labels=1444 rpy=165 strings(strict=17570) tl_old=japanese:18079,russian:18106
 

@@ -89,7 +89,7 @@ label ch4_6:
     # [lay1 hide]
     $ show_sprites(("s 4 sad"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
     # [EVENT_CG +102 → id(102)]
     $ fade_fx("id(102)", type="cg")
@@ -173,7 +173,7 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(("l 1 angry"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay21 +1028] — спрайт Акины: файла в медиа нет, не показывается
     voice "ch4.6_ak_002"
     unk_ak "…Heh."
@@ -211,7 +211,7 @@ label ch4_6:
     # JA[11567]: ルイズっ、爆弾だ！ / 隠れろっ！！
     # [lay21 hide]
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [VIBRATE    vibrate(3)] — SE не портируется
     # [EVENT_CG hide]
     $ fade_fx("black")
@@ -262,7 +262,7 @@ label ch4_6:
     l "Youu! She got away when I almost had her!! Next time I see her, I won't let her escape!"
     # JA[6145]: もおっ！ / あと少しで捕まえられたのにぃ！！ / 今度会ったときは、絶対に逃がさないんだから！
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +307 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     voice "ch4.6_l_011"
@@ -272,7 +272,7 @@ label ch4_6:
     l "When I do catch her, I'll repay the humiliation I suffered a hundredfold over!!!"
     # JA[6147]: 捕まえた暁には、 / わたしが受けた屈辱を何百倍にもして / 返してあげるんだから！！！
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     # [lay5 +407 → s 2 sad]
@@ -338,7 +338,7 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(("l 3 shy"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
@@ -413,7 +413,7 @@ label ch4_6:
     # [lay8 hide]
     $ show_sprites(("l 1"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BG +70 → id(70)]
@@ -433,7 +433,7 @@ label ch4_6:
     # [lay2 hide]
     $ show_sprites(("ha 2 happy"))
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +401 → s 2]
     $ show_sprites(("s 2"))
     voice "ch4.6_s_020"
@@ -460,7 +460,7 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(("ha 2"))
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay1 +304 → l 1 happy]
     $ show_sprites(("l 1 happy"))
     voice "ch4.6_l_020"
@@ -545,7 +545,7 @@ label ch4_6:
     # [lay7 hide]
     $ show_sprites(("s 2 sad"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay2 +491 → si 1 happy]
     $ show_sprites(("si 1 happy"))
     voice "ch4.6_si_004"
@@ -566,7 +566,7 @@ label ch4_6:
     th "Let me imagine it… Haruna in a maid outfit!!{#ch4.6_th_006}"
     # JA: （想像してみよう……。 / 　春奈のメイド服姿をっ！！）
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     th "….{#ch4.6_th_007}"
@@ -600,7 +600,7 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(("l 3 angry"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("ha 2 sad"))
     voice "ch4.6_ha_005"
@@ -626,7 +626,7 @@ label ch4_6:
     # [lay2 hide]
     $ show_sprites(("ha 2 happy"))
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
@@ -646,7 +646,7 @@ label ch4_6:
     # JA: （あれ？ / 　みんなどこに行ったんだろう。 / 　ちょっと出歩いてみるとしますか）
     stop music fadeout 1.0
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [DATE       dateItem("ルイズ", (0x01000000 +1084))] — не портируется
@@ -708,7 +708,7 @@ label date_louise_ch4_6:
     s "Louise! You in there?"
     # JA[8548]: ルイズー、いるかー。
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
     # [EVENT_CG +201 → id(201)]
     $ fade_fx("id(201)", type="cg")
@@ -895,7 +895,7 @@ label date_louise_ch4_6:
     # [lay1 hide]
     $ show_sprites(("s 1 sad"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)
@@ -933,7 +933,7 @@ label date_siesta_ch4_6:
     # [lay2 hide]
     $ show_sprites(("s 5"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BG +70 → id(70)]
@@ -1173,7 +1173,7 @@ label date_siesta_ch4_6:
     # [lay2 hide]
     $ show_sprites(("s 5"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)
@@ -1454,7 +1454,7 @@ label date_haruna_ch4_6:
     # [lay7 hide]
     $ show_sprites(("s 5 happy"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)
@@ -1507,7 +1507,7 @@ label date_henrietta_ch4_6:
     # [lay5 hide]
     $ show_sprites(("d 1 happy"))
     # [lay19 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     stop music fadeout 1.0
     play music t9 fadein 1.0
     voice "ch4.6_h_008"
@@ -1580,7 +1580,7 @@ label date_henrietta_ch4_6:
     # [lay8 hide]
     $ show_sprites(("s 5"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BG +90 → sky_night]
@@ -1833,7 +1833,7 @@ label date_henrietta_ch4_6:
     # [lay8 hide]
     $ show_sprites(("s 5"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)

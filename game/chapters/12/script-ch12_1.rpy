@@ -6,7 +6,7 @@ label ch12:
     $ tndl(None)
     call overlay_screen("overlay", "Chapter Twelve: 'Another Haruna'{#ch12_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_19
     pause(2)
-    $ show_sprites()
+    $ show_sprites(None)
 
 label ch12_1_scene_510:
 

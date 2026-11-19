@@ -31,7 +31,7 @@ label ch5_3:
 
     # ==== SCENE 300 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +90 → sky_night]
     $ fade_fx("sky_night", new_music="t29")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -147,7 +147,7 @@ label ch5_3:
             # ==== SCENE 301 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             # [lay7 +968 → ha 2 sad]
@@ -187,7 +187,7 @@ label ch5_3:
             # ==== SCENE 302 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad"))
             # [lay5 +429 → s 3 sad]
@@ -226,7 +226,7 @@ label ch5_3:
             # ==== SCENE 303 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad"))
             # [lay5 +429 → s 3 sad]
@@ -264,7 +264,7 @@ label ch5_3:
     # ==== SCENE 304 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
     play music t29 fadein 1.0
@@ -365,7 +365,7 @@ label ch5_3:
     # [lay4 hide]
     $ show_sprites(("m 1 angry"))
     # [lay3 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay7 +962 → ha 2]
     $ show_sprites(("ha 2"))
     voice "ch5.3_ha_002"
@@ -382,13 +382,13 @@ label ch5_3:
     # [lay1 hide]
     $ show_sprites(("ha 2"))
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
     # ==== SCENE 305 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +88 → sky]
     $ fade_fx("sky", new_music="t18")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -448,7 +448,7 @@ label ch5_3:
     # [lay20 hide]
     $ show_sprites(("si 2 sad"))
     # [lay2 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BG +88 → sky]
@@ -558,7 +558,7 @@ label ch5_3:
     # [lay20 hide]
     $ show_sprites(("l 6 sad"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
     # [EVENT_CG +256 → id(256)]
     $ fade_fx("id(256)", type="cg", new_music="t29")
@@ -615,7 +615,7 @@ label ch5_3:
             # ==== SCENE 306 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             play music t29 fadein 1.0
             # [EVENT_CG +256 → id(256)]
             $ fade_fx("id(256)", type="cg")
@@ -643,7 +643,7 @@ label ch5_3:
             # ==== SCENE 307 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             play music t29 fadein 1.0
             # [EVENT_CG +256 → id(256)]
             $ fade_fx("id(256)", type="cg")
@@ -673,7 +673,7 @@ label ch5_3:
             # ==== SCENE 308 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             play music t29 fadein 1.0
             # [EVENT_CG +256 → id(256)]
             $ fade_fx("id(256)", type="cg")
@@ -704,7 +704,7 @@ label ch5_3:
 
     # ==== SCENE 310 (переход после вариантов) ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +54 → id(54)]
     $ fade_fx("id(54)", new_music="t22")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -822,7 +822,7 @@ label ch5_3:
             # ==== SCENE 311 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay3 +869 → m 2 sad]
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
@@ -833,7 +833,7 @@ label ch5_3:
             # [lay2 hide]
             $ show_sprites(("m 2 sad"))
             # [lay3 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             voice "ch5.3_s_023"
@@ -861,13 +861,13 @@ label ch5_3:
             # [lay5 hide]
             $ show_sprites(("t 5"))
             # [lay0 hide]
-            $ show_sprites()
+            $ show_sprites(None)
         "Stop Montmorency":
             # JA: モンモンを止める
             # ==== SCENE 312 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay3 +869 → m 2 sad]
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
@@ -905,13 +905,13 @@ label ch5_3:
             # [lay5 hide]
             $ show_sprites(("m 2"))
             # [lay3 hide]
-            $ show_sprites()
+            $ show_sprites(None)
         "Don't chase after those who leave":
             # JA: 去るものは追わない
             # ==== SCENE 313 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay3 +869 → m 2 sad]
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
@@ -922,7 +922,7 @@ label ch5_3:
             # [lay2 hide]
             $ show_sprites(("m 2 sad"))
             # [lay3 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("s 1 sad"))
             th "Well, they say don't chase after those who leave, but…{#ch5_3_th_020}"
@@ -930,12 +930,12 @@ label ch5_3:
             th "This is bad…{#ch5_3_th_021}"
             # JA: （ヤバイよなあ……）
             # [lay5 hide]
-            $ show_sprites()
+            $ show_sprites(None)
 
     # ==== SCENE 314 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     play music t29 fadein 1.0
     # [BG +54 → id(54)]
     $ fade_fx("id(54)")
@@ -958,7 +958,7 @@ label ch5_3:
     # [lay1 hide]
     $ show_sprites(("k 2 angry"))
     # [lay6 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BG +54 → id(54)]
@@ -973,7 +973,7 @@ label ch5_3:
     # [SET        set("se1", {stop = 1})] — SE не портируется
     stop music fadeout 1.0
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [MOVEINIT   moveInit((0x01000000 +320),(0x02000000 +53),3,(0x03000000 +4))] — не портируется
@@ -993,7 +993,7 @@ label ch5_3_sc309:
     #   дублируются финалом веток. Текста нет.
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     play music t29 fadein 1.0
     # [EVENT_CG +256 → id(256)]
     $ fade_fx("id(256)", type="cg")

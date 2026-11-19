@@ -29,7 +29,7 @@ label ch11:
     # [TITLE title("ハルナの決意")] — входит в титульный монтаж overlay_screen
     # [BG stage image=+88] [TRANS trans("crossfade", 500)]
     # [BGM bgm play=+5 → t4]
-    $ show_sprites()
+    $ show_sprites(None)
     play music t4 fadein 1.0
     # シエスタ：サイトさん、ミス・ヴァリエール。
     # おはようございます！  [voice 15120]

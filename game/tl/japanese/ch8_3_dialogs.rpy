@@ -287,9 +287,7 @@ translate japanese strings:
     new "状況はどうなっていますか。"
 
     old "Your magic, 'Brainwash Howling,' doesn't work here. {#ch8_h_075}"
-    new "あなたの魔法
-「ブレインウォッシュ・ハウリング」は、
-ここでは通用しません。"
+    new "あなたの魔法「ブレインウォッシュ・ハウリング」は、ここでは通用しません。"
 
     old "As long as I am here, it's absolutely impossible. {#ch8_h_076}"
     new "わたくしがいる限り、絶対に。"

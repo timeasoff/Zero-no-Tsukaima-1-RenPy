@@ -6375,3 +6375,52 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   `T20261119-065520-ad9e` → `reports/tasks/T20261119-065520-ad9e/`.
   Задача `ad9e` на доске остаётся open: её рабочая директория (worktree) удалена,
   субтаски со статусом running де-факто оборваны — вопрос закрытия за оркестратором.
+
+- SDK-аудит и полировка проекта (2026-11-19, сессия polish):
+  **DETECT**: `renpy game compile` (SDK 8.5.2, обязательная проверка по §6) нашёл 13
+  синтаксических ошибок, которые не ловит `check_project.py`/`check_renpy_syntax.py`.
+  **INVESTIGATE/COMPARE**: все 13 локализованы и классифицированы.
+  **FIX** (classification ERROR → disposition FIXED):
+  1) ch8_1: 3× `stop sound se_61` — невалидный синтаксис → удалены, помечены
+     «не переносится» (по конвенции ch9_1);
+  2) ch9_1: `syssave()` — не определена → заменена комментарием «не переносится,
+     система сохранений PS2 не реализована»;
+  3) tl/{japanese,russian}/ch19_3_choises.rpy — пустые `translate strings:` блоки
+     (ch19_3 не содержит menu) → файлы удалены (git, восстановимы);
+  4) tl/russian: 3 строки с отступом 2 пробела вместо 4 (ch5_6_dialogs:293,
+     dialogs:822/1869/2484, thoughs:218) → отступы исправлены;
+  5) tl/japanese: 130 многострочных JA-`new` (ch8_3_dialogs:290, dialogs.rpy хвост
+     ch6) → склеены в одну строку (переносы склеены, конвенция dialogs — прямая
+     склейка);
+  6) **главная находка — ch8_3 без 3 мыслей Сайто** (source chapter_09:1329/1406/1548):
+     в скрипте отсутствовали, tl ch8_3_thoughs (ja/ru) были битыми (old=JA-канон,
+     7 записей, 4 дубликата). Восстановлено: 3 `th "(...)"` вставлены в
+     script-ch8_3.rpy (EN написан, теги {#ch8_3_thought_5/6/7}), оба tl пересобраны
+     (old=EN дословно; JA из источника, « / » по образцу ch8_1; RU переведено заново
+     с опорой на спасённый черновик битого файла). Строки: 17885 → 17888.
+  7) ch8_1: 4× `play sound se_55/56/62/64` — SE не зарегистрированы (файла нет,
+     `audio.se_*` не определён) → убраны, помечены «не переносится» (lint
+     «unable to evaluate filename»; незарегистрированные сущности — §5).
+  **Runtime-класс ошибок**: `$ show_sprites()` без обязательного аргумента `chars`
+  (TypeError при запуске, класс из RUNTIME-round6 для гл. 22–28) найден ещё **404
+  вызова в 53 файлах глав 5–19** → все заменены на `$ show_sprites(None)` (эталон
+  ch2_1). Итого 24+404 = 428 вызовов исправлено.
+  **RECHECK**: compile rc=0; lint — 0 фатальных (остаток: медиа вне контейнера
+  [junction ZnT1_MEDIA], unreachable-страховки, экраны battle_* из ch1_1, дубли
+  define шрифтов options/gui — отдельно не правились, существующий код);
+  check_project OK (errors=0, strings=17888, voices=15136); GUI smoke (Xvfb
+  скриншот) — дисклеймер RU/EN/JA отрисован корректно.
+  **RECORD**: настоящий журнал + reports/check_project.md.
+  Открытым остаётся lint-пункт «Новая папка» с non-ASCII именами в
+  game/gui/system/portraits (медиа-junction, вне git) — решать владельцу медиа.
+
+- Уборка репозитория (2026-11-19, решение пользователя «отполируй проект»):
+  удалены (git rm, восстановимы из истории): 45 корневых одноразовых
+  скриптов/дампов (.tmp_*, _*, add_p4_manifest*, check_p4_manifest,
+  check_p5_voices, check_tl_end); 270 одноразовых скриптов tools/ — оставлен
+  документированный набор AGENTS.md §6/§7 + skills (17 скриптов + media/,
+  transitive-imports проверен анализом AST). Удалены без git (не tracked):
+  agent_prompt.md, game/errors.txt, game/log.txt, .kilo/, __pycache__, 342 файла
+  .tmp-скретча (сохранены .tmp/opencode и .tmp/renpy_gui). prompts/ и
+  EXTRACTION_METHOD.md оставлены (ссылки из log.md). После уборки: compile rc=0,
+  check_project RESULT: OK.

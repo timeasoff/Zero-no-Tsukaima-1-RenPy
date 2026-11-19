@@ -45,7 +45,7 @@ label ch5:
 
     # ==== SCENE 269 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [TITLE      title("本当の想い")] — титульная карточка → overlay_screen
     # [BG +2 — титульный монтаж → overlay_screen]
     # [TRANS   trans("crossfade", 500)] — переход выполняется fade_fx
@@ -134,13 +134,13 @@ label ch5:
     # [SET        set("se1", {stop = 1})] — SE не портируется
     stop music fadeout 1.0
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
     # ==== SCENE 270 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +44 → cafe]
     $ fade_fx("cafe", new_music="t30")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -173,7 +173,7 @@ label ch5:
             # ==== SCENE 271 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             # [lay1 +306 → l 1 angry]
@@ -205,7 +205,7 @@ label ch5:
             # ==== SCENE 272 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             # [lay1 +306 → l 1 angry]
@@ -226,7 +226,7 @@ label ch5:
             # ==== SCENE 273 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
             # [lay1 +306 → l 1 angry]
@@ -255,7 +255,7 @@ label ch5:
     # ==== SCENE 274 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("s 1 angry"))
     # [lay1 +306 → l 1 angry]
@@ -355,7 +355,7 @@ label ch5:
     # [lay2 hide]
     $ show_sprites(("l 1"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("s 1 angry"))
     voice "ch5_s_014"
@@ -382,7 +382,7 @@ label ch5:
     # [lay1 hide]
     $ show_sprites(("s 3 sad"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay2 +506 → si 2 sad]
     $ show_sprites(("si 2 sad"))
     voice "ch5_si_006"
@@ -392,13 +392,13 @@ label ch5:
     stop music fadeout 1.0
     # [lay7 hide]
     # [lay2 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 
     # ==== SCENE 275 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +58 → town_square]
     $ fade_fx("town_square", new_music="t29")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -443,7 +443,7 @@ label ch5:
     s "W-wait! Haruna!"
     # JA[11602]: ま、待てって！ / 春奈っ！
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BG +88 → sky]
@@ -478,7 +478,7 @@ label ch5:
     # [lay1 hide]
     $ show_sprites(("d 1 angry"))
     # [lay19 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay11 +1105 → mage]
     $ show_sprites(("mage"))
     # [lay12 +1105 → mage]
@@ -496,7 +496,7 @@ label ch5:
             # ==== SCENE 276 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay12 +1105 → mage]
             $ show_sprites(("mage"))
             # [lay11 +1105 → mage]
@@ -512,7 +512,7 @@ label ch5:
             # ==== SCENE 277 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay12 +1105 → mage]
             $ show_sprites(("mage"))
             # [lay11 +1105 → mage]
@@ -528,7 +528,7 @@ label ch5:
             # ==== SCENE 278 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay12 +1105 → mage]
             $ show_sprites(("mage"))
             # [lay11 +1105 → mage]
@@ -543,7 +543,7 @@ label ch5:
     # ==== SCENE 279 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay12 +1105 → mage]
     $ show_sprites(("mage"))
     # [lay11 +1105 → mage]
@@ -552,7 +552,7 @@ label ch5:
     $ fade_fx("cafe_entrance")
     # [lay11 hide]
     # [lay12 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay19 +940 → d 1]
     $ show_sprites(("d 1"))
     # [lay1 +306 → l 1 angry]
@@ -575,7 +575,7 @@ label ch5:
     # [lay19 hide]
     $ show_sprites(("s 1 angry"))
     # [lay5 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
     # [EVENT_CG +130 → id(130)]
     $ fade_fx("id(130)", type="cg")
@@ -661,7 +661,7 @@ label ch5:
     # [lay6 hide]
     $ show_sprites(("t 7"))
     # [lay0 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     # [BATTLE battleInit battleInit((0x02000000 +47))] — система боя не реализована, вызов не переносится
@@ -675,7 +675,7 @@ label ch5:
 
     # ==== SCENE 280 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG +47 → cafe_entrance]
     $ fade_fx("cafe_entrance", new_music="t24")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -685,7 +685,7 @@ label ch5:
     l "Honestly, what is wrong with them! All of them!"
     # JA[6185]: まったく、なんだっていうのよ！ / 連中は！
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay6 +682 → k 1 sad]
     $ show_sprites(("k 1 sad"))
     voice "ch5_k_006"
@@ -709,7 +709,7 @@ label ch5:
     # [lay5 hide]
     $ show_sprites(("k 1"))
     # [lay6 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
     th "……. ……. ….{#ch5_th_012}"
@@ -723,7 +723,7 @@ label ch5:
     m "Oh my, in front of the theater. This is the city opera house. Traveling troupes often perform here."
     # JA[4072]: あら、劇場の前ね。 / ここは市街歌劇場よ。 / よく旅回りの劇団が演劇をしてるわ。
     # [lay3 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("ha 2 sad"))
     voice "ch5_ha_018"
@@ -772,7 +772,7 @@ label ch5:
     # [lay7 hide]
     $ show_sprites(("l 1"))
     # [lay1 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     voice "ch5_w_001"
@@ -845,7 +845,7 @@ label ch5:
             # ==== SCENE 281 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay7 +968 → ha 2 sad]
@@ -858,7 +858,7 @@ label ch5:
             # [lay20 hide]
             $ show_sprites(("ha 2 sad"))
             # [lay7 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay1 +307 → l 1 angry]
             $ show_sprites(("l 1 angry"))
             voice "ch5_l_028"
@@ -866,7 +866,7 @@ label ch5:
             $ tndl(-30)
             # JA[6191]: ……ちょっと、サイト。 / なにボーっと見てるのよ！ / 助けてあげたらどうなの？
             # [lay1 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry"))
             # [lay5 +429 → s 3 sad]
@@ -883,7 +883,7 @@ label ch5:
             # ==== SCENE 282 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay7 +968 → ha 2 sad]
@@ -896,7 +896,7 @@ label ch5:
             # [lay7 hide]
             $ show_sprites(("w 1 angry"))
             # [lay20 hide]
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("s 1 sad"))
             voice "ch5_s_027"
@@ -918,7 +918,7 @@ label ch5:
             # ==== SCENE 283 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
-            $ show_sprites()
+            $ show_sprites(None)
             # [lay20 +1065 → w 1 angry]
             $ show_sprites(("w 1 angry"))
             # [lay7 +968 → ha 2 sad]
@@ -948,7 +948,7 @@ label ch5:
     # ==== SCENE 284 (переход после вариантов) ====
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites()
+    $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     # [lay5 +429 → s 3 sad]
@@ -988,7 +988,7 @@ label ch5:
     # [lay5 hide]
     $ show_sprites(("ha 2 sad"))
     # [lay7 hide]
-    $ show_sprites()
+    $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
 

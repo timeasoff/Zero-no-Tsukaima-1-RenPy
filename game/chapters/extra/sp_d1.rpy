@@ -3,7 +3,7 @@
 
 label sp_d1:
     $ tndl(None)
-    $ show_sprites()
+    $ show_sprites(None)
 
 label sp_d1_scene_1700:
 
