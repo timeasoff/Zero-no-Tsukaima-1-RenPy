@@ -366,6 +366,7 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 |---|---|
 | `ps2-source` | парсер `ps2_source/{chapters,events_full}/*.txt`, CP932-подвохи, две сигнатуры `talk()`, таблица глав, порядок обхода, резка на части, `extra scenes:` |
 | `renpy-remaster-api` | таблица PS2 → Ren'Py (`references/ps2_to_renpy.csv`), сигнатуры `*_fx` / `show_sprites` / `update_sympathy` / `overlay_screen` / `*_choice`, уникальность `from _call_overlay_screen_K`, что **не** переносится |
+| `renpy-qa` | runtime / functional QA: автоматическое прохождение веток (встроенные Ren'Py testcases SDK 8.5+), route coverage matrix, проверка UI/сохранений/языков/ресурсов, визуальные baseline. Отчёты — `reports/qa/YYYY-MM-DD_<scope>.md`. Дополняет, а не заменяет `project-checks` (статика), compile/lint и smoke-скриншот |
 | `voice-workflow` | `[voice N]` → id → строка `voice` → манифест `references/voice_id_map.csv` → финальный `audio_converter.py` (`.ogg`), `wav_source/`, `transcriptions_ja_ru.csv`, таблица говорящих, правило «идти по id, а не по тексту» |
 | `tl-en-ru` | EN-база в сценарии + `old/new` в `tl/{japanese,russian}`, бакеты, дословный `old`, правила `game/PROMTS.md` |
 | `assets` | BGM `t{K-1}`, политика SE, `references/image_id_map.csv` (генератор `tools/build_image_id_map.py`, заглушки `id(K)` и `tools/replace_bg_placeholders.py`), где лежат оригиналы PNG/STV, `unused_resourses/` (PNG→webp, WAV→ogg, переименование) |
@@ -453,13 +454,16 @@ self-review           → самопроверка ПЕРЕД каждой за�
 save-progress         → запись + журнал
 semantic-audit-a      → аудит A (лексика, оттенки, эмоции), evidence → reports/sma/ch<N>/<part>/a/
 pragmatic-audit       → прагматика реплики (C), evidence → reports/sma/ch<N>/<part>/c/
+project-checks        → автопроверки + чек-лист приёмки → отчёт reports/ch<N>/<part>.md
+renpy-qa              → runtime/functional QA (тестcase-прогоны веток, UI, языков,
+                         сохранений) — по запросу на проверку/тестирование игры,
+                         отчёт → reports/qa/YYYY-MM-DD_<scope>.md
 semantic-analyzer     → Фаза 1 (blind) → Фаза 2 (evidence review),
                          решения → reports/sma/ch<N>/<part>/analysis/
 russian-humanizer     → машинность / translationese / AI-штампы (RU)
 russian-prose-rules   → оформление русской прозы
 russian-grammar-control → грамматика/падежи/актанты/залог
 russian-style-audit   → тавтология/повторы/кальки/избыточность
-project-checks        → автопроверки + чек-лист приёмки → отчёт reports/ch<N>/<part>.md
 ```
 
 Слои независимы: каждый ищет свой класс ошибок и не подменяет соседний. Механические
@@ -474,6 +478,7 @@ project-checks        → автопроверки + чек-лист приём�
 reports/log.md                  # общий журнал решений (дополняется, не переписывается)
 reports/ch<N>/<part>.md         # отчёт по части script-ch<N>_<M>.rpy
 reports/check_project.md        # последний прогон tools/check_project.py
+reports/qa/                     # отчёты runtime-QA (скилл renpy-qa): YYYY-MM-DD_<scope>.md
 reports/translation_plan.md     # ЕДИНАЯ сводка статуса перевода всех глав (обязательно обновлять)
 reports/voice_check.md          # последний audio_converter.py check (голоса)
 reports/voice_convert.md        # последняя конвертация голосов (финальный этап части)

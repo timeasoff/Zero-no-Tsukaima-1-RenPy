@@ -5936,6 +5936,19 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - RECHECK: `check_renpy_syntax.py` OK, `check_project.py` RESULT: OK errors=0; `check_typography.py --lang ru` по затронутым главам — новых ошибок нет (ч9/ч10 — предсуществующие); UTF-8 без U+FFFD; JA `new` и число пар old/new не менялись.
 - Отчёт: `reports/sma/ch6-21-humanizer.md`, разделы в отчётах затронутых частей.
 
+## 2026-11-19 — Регистрация скилла `renpy-qa`
+
+- Добавлен новый скилл `.agents/skills/renpy-qa/`: runtime / functional QA для игры
+  (автоматическое прохождение веток встроенными Ren'Py testcases SDK 8.5+,
+  route coverage matrix, проверка UI / сохранений / языков / ресурсов, визуальные
+  baseline, отчёт в `reports/qa/YYYY-MM-DD_<scope>.md`).
+- Скилл **дополняет**, а не заменяет `project-checks` (статика), compile/lint и
+  smoke-скриншот; подключается при запросах «проверь/протестируй главу, часть,
+  маршрут, выбор, экран или механику», «воспроизведи баг», «добавь тесты Ren'Py».
+- Упомянут в `AGENTS.md` §7 (таблица скиллов), §8 (каталог отчётов) и в порядке слоёв
+  проверки. Временные артефакты QA-прогонов — в `.tmp/renpy_qa/` (saves изолируются
+  через `RENPY_PATH_TO_SAVES`, пользовательские сохранения не затрагиваются).
+
 ## 2026-11-19 — Грамматика и оформление русских реплик, главы 6–21
 
 - Ветка `review/ch6-21`. Аудит по `russian-grammar-control` + `russian-prose-rules`; `check_typography.py --chapter N --lang ru` как предфильтр (16 проходов, сплошной разбор RU new). Смысл сверен по JA; «звучит по-русски» не было аргументом.
