@@ -10,7 +10,7 @@ label sp_d1:
 label sp_d1_scene_1700:
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("id(214)")
+    $ dissolve_fx("ready_to_blow_2")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -46,7 +46,7 @@ label sp_d1_scene_1725:
     play music t3 fadein 1.0
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("id(214)")
+    $ dissolve_fx("ready_to_blow_2")
     # 分かったよ、仕方ないな。
     voice "sp_d1_d_004"
     s "All right, fine.{#sp_d1_d_004}"
@@ -84,7 +84,7 @@ label sp_d1_scene_1726:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("id(214)")
+    $ dissolve_fx("ready_to_blow_2")
     # お供します、ご主人様。
     voice "sp_d1_d_011"
     s "I'll accompany you, mistress.{#sp_d1_d_011}"
@@ -123,7 +123,7 @@ label sp_d1_scene_1727:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("id(214)")
+    $ dissolve_fx("ready_to_blow_2")
     # 断固断る。
     voice "sp_d1_d_018"
     s "I refuse, absolutely.{#sp_d1_d_018}"
@@ -171,12 +171,12 @@ label sp_d1_scene_1728:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("id(214)")
+    $ dissolve_fx("ready_to_blow_2")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -235,7 +235,7 @@ label sp_d1_scene_1728:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # [TRANS trans("crossfade", 1000)]
     # はい、あーん。
     voice "sp_d1_d_039"
@@ -269,13 +269,13 @@ label sp_d1_scene_1729:
     play music t3 fadein 1.0
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # だって恥ずかしいじゃん。
     voice "sp_d1_d_043"
     s "Because it's embarrassing!{#sp_d1_d_043}"
 
     # [EVENT_CG event    image=+180, level=80]
-    $ dissolve_fx("id(180)")
+    $ dissolve_fx("l_feed_2")
     # なっ！ななななな……。
     voice "sp_d1_d_044"
     l "Wha—! N-No, no, no…{#sp_d1_d_044}"
@@ -305,7 +305,7 @@ label sp_d1_scene_1729:
     s "A-Ahh…{#sp_d1_d_050}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # → next scene 1732
     jump sp_d1_scene_1732
     return
@@ -316,13 +316,13 @@ label sp_d1_scene_1730:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # イヤだっ！！
     voice "sp_d1_d_051"
     s "No!!{#sp_d1_d_051}"
 
     # [EVENT_CG event    image=+181, level=80]
-    $ dissolve_fx("id(181)")
+    $ dissolve_fx("l_feed_3")
     # なんですって！人の厚意を受け取れないって言うのっ！
     voice "sp_d1_d_052"
     l "What? You're saying you can't accept someone's kindness?{#sp_d1_d_052}"
@@ -343,7 +343,7 @@ label sp_d1_scene_1730:
     s "O-Okay! I'll eat it! I'll eat it! Let's dig in!{#sp_d1_d_056}"
 
     # [EVENT_CG event    image=+180, level=80]
-    $ dissolve_fx("id(180)")
+    $ dissolve_fx("l_feed_2")
     # まったく……。最初からそういえばいいのよ。
     voice "sp_d1_d_057"
     l "Honestly… You should've just said so from the start.{#sp_d1_d_057}"
@@ -357,7 +357,7 @@ label sp_d1_scene_1730:
     s "…Aahn.{#sp_d1_d_059}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # → next scene 1732
     jump sp_d1_scene_1732
     return
@@ -368,7 +368,7 @@ label sp_d1_scene_1731:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # あ、あーん。
     voice "sp_d1_d_060"
     s "A-Ahh.{#sp_d1_d_060}"
@@ -390,7 +390,7 @@ label sp_d1_scene_1732:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # もぐもぐもぐ……。
     voice "sp_d1_d_063"
     s "Munch munch munch…{#sp_d1_d_063}"
@@ -412,7 +412,7 @@ label sp_d1_scene_1732:
     s "…Eh?{#sp_d1_d_067}"
 
     # [EVENT_CG event    image=+180, level=80]
-    $ dissolve_fx("id(180)")
+    $ dissolve_fx("l_feed_2")
     # もう一回！
     voice "sp_d1_d_068"
     l "Once more!{#sp_d1_d_068}"
@@ -422,7 +422,7 @@ label sp_d1_scene_1732:
     s "O-Okay… Aahn.{#sp_d1_d_069}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # よく出来ました。はい、あーん。
     voice "sp_d1_d_070"
     l "Very good. Here—open up.{#sp_d1_d_070}"
@@ -432,7 +432,7 @@ label sp_d1_scene_1732:
     s "E… Again?{#sp_d1_d_071}"
 
     # [EVENT_CG event    image=+181, level=80]
-    $ dissolve_fx("id(181)")
+    $ dissolve_fx("l_feed_3")
     # あ、あたりまえでしょ！わたしの気が済む……こ、こほん、わたしがいいって言うまでさせるんだから。
     voice "sp_d1_d_072"
     l "O-Of course! I won't stop until I'm satisfied—ahem, until I say so!{#sp_d1_d_072}"
@@ -450,7 +450,7 @@ label sp_d1_scene_1732:
     s "N-No, that's not it, but…{#sp_d1_d_075}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("id(179)")
+    $ dissolve_fx("l_feed")
     # ほらっ、あーん。
     voice "sp_d1_d_076"
     l "Here—open up.{#sp_d1_d_076}"

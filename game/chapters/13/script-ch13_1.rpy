@@ -9,7 +9,7 @@ label ch13_1_scene_549:
 
     # [TITLE title("炎の予感")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -32,7 +32,7 @@ label ch13_1_scene_549:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1158, level=200]
-    $ fade_fx("id(1158)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -108,7 +108,7 @@ label ch13_1_scene_549:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+112, level=80]
-    $ dissolve_fx("id(112)")
+    $ dissolve_fx("l_k_fight_3")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：むっ、なによ！  [voice 3618]
     voice "ch13_k_004"
@@ -123,7 +123,7 @@ label ch13_1_scene_549:
     k "Getting worked up won't help! At this rate you'll never catch them.{#ch13_k_005}"
 
     # [EVENT_CG event    image=+113, level=80]
-    $ dissolve_fx("id(113)")
+    $ dissolve_fx("l_k_fight_4")
     # ルイズ：な、なんですって！  [voice 6972]
     voice "ch13_l_006"
     l "W-What did you say!?{#ch13_l_006}"
@@ -665,7 +665,7 @@ label ch13_1_scene_558:
 label ch13_1_scene_559:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0

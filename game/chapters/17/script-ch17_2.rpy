@@ -271,7 +271,7 @@ label ch17_2_scene_689:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("id(213)")
+    $ dissolve_fx("ready_to_blow")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
@@ -297,7 +297,7 @@ label ch17_2_scene_689:
     h "Fufufu… I'm relieved. If you two are this close… Surely, it'll be all right.{#ch17_h_034}"
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("id(214)")
+    $ dissolve_fx("ready_to_blow_2")
     # ルイズ：あう……。  [voice 6306]
     voice "ch17_l_045"
     l "Ugh…{#ch17_l_045}"
@@ -320,7 +320,7 @@ label ch17_2_scene_689:
 label ch17_2_scene_690:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -574,7 +574,7 @@ label ch17_2_scene_695:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（……だめだ、眠れない）
     s "(No… I can't sleep.){#ch17_s_080}"

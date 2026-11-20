@@ -9,7 +9,7 @@
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL.
 #   398 → s 1 shy (есть в справочнике sprite_id_map.csv).
 #   787 → id(787) (НЕТ в sprite_id_map.csv — placeholder).
-# Фоны: id(2)=white, id(41)=..., id(42)=..., id(90)=... — некоторые пустые filenames
+# Фоны: white=white, id(41)=..., id(42)=..., sky_night=... — некоторые пустые filenames
 #   в image_id_map.csv (заглушки id(K), требуют решения человека).
 # CG: 265, 266, 267 — в справочнике (каждое по одной сцене).
 # Меню 【選択肢】: две развилки по три варианта (сцены 405 и 412) —

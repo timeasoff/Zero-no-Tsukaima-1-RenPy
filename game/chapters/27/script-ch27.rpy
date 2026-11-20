@@ -12,7 +12,7 @@ label ch27_1_scene_972:
 
     # [TITLE title("ハルナの秘密")]
     # [EVENT_CG event    image=+98, level=80]
-    $ dissolve_fx("id(98)")
+    $ dissolve_fx("terrorist3")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
@@ -81,7 +81,7 @@ label ch27_1_scene_972:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1156, level=200]
-    $ fade_fx("id(1156)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")

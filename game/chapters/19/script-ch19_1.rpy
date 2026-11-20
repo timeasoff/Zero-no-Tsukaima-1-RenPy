@@ -9,7 +9,7 @@ label ch19_1_scene_739:
 
     # [TITLE title("小悪魔と春風の協奏曲")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ついに作戦開始の朝が来てしまった）
     s "(The morning of the operation has finally arrived.){#ch19_s_248}"
@@ -22,7 +22,7 @@ label ch19_1_scene_739:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1135, level=200]
-    $ fade_fx("id(1135)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -31,7 +31,7 @@ label ch19_1_scene_739:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("id(82)")
+    $ fade_fx("library_table")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
@@ -172,7 +172,7 @@ label ch19_1_scene_740:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("id(82)")
+    $ fade_fx("library_table")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：俺とルイズは、どうあっても別行動を
     voice "ch19_s_252"
@@ -197,7 +197,7 @@ label ch19_1_scene_741:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("id(82)")
+    $ fade_fx("library_table")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：キュルケやタバサと合流できれば、
     voice "ch19_s_254"
@@ -222,7 +222,7 @@ label ch19_1_scene_742:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("id(82)")
+    $ fade_fx("library_table")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：一体、どちらを先にすればいいんだ……？  [voice 11923]
     voice "ch19_s_255"
@@ -248,7 +248,7 @@ label ch19_1_scene_743:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("id(82)")
+    $ fade_fx("library_table")
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：ああ……。
     voice "ch19_c_094"
@@ -338,7 +338,7 @@ label ch19_1_scene_743:
 label ch19_1_scene_744:
 
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -382,7 +382,7 @@ label ch19_1_scene_745:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # サイト：ウェザリーは、確かにそうかも
     voice "ch19_s_262"
     s "Weatherly may be, but…{#ch19_s_262}"
@@ -417,7 +417,7 @@ label ch19_1_scene_746:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：彼女達にだって、やむにやまれぬ事情が
     voice "ch19_s_265"
@@ -443,7 +443,7 @@ label ch19_1_scene_747:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # サイト：春奈は元に戻らないのかな……。  [voice 11935]
     voice "ch19_s_267"
     s "I wonder if Haruna will ever come back…{#ch19_s_267}"
@@ -472,7 +472,7 @@ label ch19_1_scene_748:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：俺は、春奈を絶対に元に戻してあげたいんだ。
     voice "ch19_s_269"
@@ -610,7 +610,7 @@ label ch19_1_scene_748:
 label ch19_1_scene_749:
 
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -683,7 +683,7 @@ label ch19_1_scene_749:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [SPRITE   lay6     image=+682, level=154, dir=1A]

@@ -15,7 +15,7 @@ label ch20_scene_769:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1136, level=200]
-    $ fade_fx("id(1136)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -24,7 +24,7 @@ label ch20_scene_769:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+80, level=200]
-    $ fade_fx("id(80)")
+    $ fade_fx("si_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+7]
     play music t6 fadein 1.0
@@ -120,7 +120,7 @@ label ch20_scene_769:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("id(213)")
+    $ dissolve_fx("ready_to_blow")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：逃がさないわよサイト！  [voice 4518]
     voice "ch20_l_003"
@@ -203,7 +203,7 @@ label ch20_scene_769:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（しかし……。
@@ -404,7 +404,7 @@ label ch20_scene_769:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：あー、気持ちいい。
     voice "ch20_l_034"
@@ -481,7 +481,7 @@ label ch20_scene_770:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9189]
     voice "ch20_s_048"
@@ -491,7 +491,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -585,7 +585,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーの協力もあり、
     s "(With Weatherly's help, Haruna was completely back to her old self.){#ch20_s_057}"
@@ -607,7 +607,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -836,7 +836,7 @@ label ch20_scene_770:
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]

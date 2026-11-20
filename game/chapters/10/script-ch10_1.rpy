@@ -11,8 +11,8 @@
 #   c: 1201-1203 (3)
 #   PS2 voice IDs: s=13136-13169; h=2456-2518; si=15078-15108; l=7142-7149; o=4500-4505; c=1201-1203
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL для не подтверждённых.
-# Фоны: id(2)=white, id(10)=classroom, id(20)=corridor, id(26)=yard, id(29)=council_room,
-#   id(32)=kitchen, id(88)=sky, id(1145)=overlay, id(1170)=overlay.
+# Фоны: white=white, louise_room=classroom, dining_hall=corridor, yard=yard, osman_cabinet=council_room,
+#   kitchen=kitchen, sky=sky, overlay=overlay, overlay=overlay.
 # CG: id(K) — заглушки, требуют решения человека.
 # BGM: bgm play=+5→t4, +19→t18, +29→t28, +32→t31 — все есть.
 # SE: se0 play=+57; se1 stop=1 — не переносятся (SE заглушка).

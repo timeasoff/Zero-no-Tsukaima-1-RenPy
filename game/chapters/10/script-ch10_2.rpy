@@ -16,9 +16,9 @@
 # PS2 voice IDs: s=13170..13215; h=2519..2558; si=15109..15119; l=7150..7159;
 #   o=4506..4510; c=1203; w=16073..16080; k=3813; m=4157.
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL для не подтверждённых.
-# Фоны: id(12)=classroom2, id(11)=classroom, id(90)=nightsky, id(28)=courtyard,
-#   id(23)=corridor, id(29)=council_room, id(26)=yard, id(19)=dorm, id(88)=sky.
-# CG: id(273)=ha_moon — сцена с двумя лунами.
+# Фоны: louise_room_night=classroom2, louise_room_evening=classroom, sky_night=nightsky, yard_night=courtyard,
+#   classroom=corridor, osman_cabinet=council_room, yard=yard, hallway_down_night=dorm, sky=sky.
+# CG: ha_moon=ha_moon — сцена с двумя лунами.
 # BGM: bgm play=+19→t18, +17→t16, +20→t19, +32→t31 — все есть.
 # SE: не переносятся (SE-заглушка, по решению проекта).
 # Не переносятся: MOVIE, beginSkip/endSkip, waitSEStop/waitLoad/waitAction/waitTime.

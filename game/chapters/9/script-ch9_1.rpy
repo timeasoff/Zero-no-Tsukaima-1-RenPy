@@ -14,8 +14,8 @@
 #   PS2 voice IDs: s=8128-8161,9304-9321; h=261-271,449-458; l=4601-4602,4885-4893;
 #     g=1410-1411; ha=1826-1836; d=1221-1222
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL для не подтверждённых.
-# Фоны: id(2)=white, id(12)=louise_room_night, id(28)=yard_night, id(35)=id(35) (ПУСТО),
-#   id(58)=town_square, id(88)=sky, id(1145)=overlay, id(1169)=overlay.
+# Фоны: white=white, louise_room_night=louise_room_night, yard_night=yard_night, id(35)=id(35) (ПУСТО),
+#   town_square=town_square, sky=sky, overlay=overlay, overlay=overlay.
 # CG: id(268)=id(268), id(293)=id(293), id(294)=id(294), id(295)=id(295), id(296)=id(296)
 #   (все ПУСТЫ в image_id_map.csv — заглушки id(K), требуют решения человека).
 # BGM: bgm play=+19→t18, +10→t9, +20→t19, +22→t21, +17→t16, +30→t29, +4→t3 — все есть.

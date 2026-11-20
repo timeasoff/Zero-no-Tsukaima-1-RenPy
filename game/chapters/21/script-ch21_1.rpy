@@ -9,7 +9,7 @@ label ch21_1_scene_771:
 
     # [TITLE title("サイトのメイド")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -32,7 +32,7 @@ label ch21_1_scene_771:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1162, level=200]
-    $ fade_fx("id(1162)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -41,7 +41,7 @@ label ch21_1_scene_771:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -125,7 +125,7 @@ label ch21_1_scene_771:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+19]
@@ -477,7 +477,7 @@ label ch21_1_scene_772:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：キュルケんとこのメイドになるってのはどう？  [voice 12018]
     voice "ch21_s_027"
@@ -518,7 +518,7 @@ label ch21_1_scene_773:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：タバサんとこのメイドになるってのはどう？  [voice 12021]
     voice "ch21_s_030"
@@ -568,7 +568,7 @@ label ch21_1_scene_774:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ギーシュんとこのメイドになるってのはどう？  [voice 12024]
     voice "ch21_s_033"
@@ -611,7 +611,7 @@ label ch21_1_scene_775:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
@@ -675,7 +675,7 @@ label ch21_1_scene_775:
 label ch21_1_scene_776:
 
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -685,7 +685,7 @@ label ch21_1_scene_776:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：ふんふふんふーん♪  [voice 14844]
@@ -753,7 +753,7 @@ label ch21_1_scene_776:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+57]
     # [BGM      bgm      play=+32]
@@ -898,7 +898,7 @@ label ch21_1_scene_777:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：シエスタが来る前は俺が洗濯してたわけで……。
     voice "ch21_s_048"
@@ -925,7 +925,7 @@ label ch21_1_scene_778:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：もしかして、ルイズって意外と洗濯好き？  [voice 12036]
     voice "ch21_s_049"
@@ -971,7 +971,7 @@ label ch21_1_scene_779:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：シエスタが元の仕事に戻ったら、
     voice "ch21_s_053"

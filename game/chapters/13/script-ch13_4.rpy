@@ -270,7 +270,7 @@ label ch13_4_scene_1185:
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：み、見ちゃダメだ！  [voice 9064]
     voice "ch13_s_154"

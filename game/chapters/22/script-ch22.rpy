@@ -15,7 +15,7 @@ label ch22_1_scene_806:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1163, level=200]
-    $ fade_fx("id(1163)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -24,7 +24,7 @@ label ch22_1_scene_806:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -43,7 +43,7 @@ label ch22_1_scene_806:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("id(215)")
+    $ dissolve_fx("si_wakeup")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [SE       se0      play=+69]
@@ -70,14 +70,14 @@ label ch22_1_scene_806:
     si "It's time to wake Miss Valliere.{#ch22_si_005}"
 
     # [EVENT_CG event    image=+216, level=80]
-    $ dissolve_fx("id(216)")
+    $ dissolve_fx("si_wakeup_2")
     # [TRANS trans("crossfade", 1000)]
     # サイト：ああ、そんな時間か……。
     voice "ch22_s_003"
     s "Ah, so it's that time… Thanks, Siesta.{#ch22_s_003}"
 
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("id(215)")
+    $ dissolve_fx("si_wakeup")
     # シエスタ：いいえ、サイトさん。
     voice "ch22_si_006"
     si "Not at all, Saito-san. I'm glad I could be of help.{#ch22_si_006}"
@@ -93,7 +93,7 @@ label ch22_1_scene_806:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：オーケー。  [voice 12128]
@@ -114,7 +114,7 @@ label ch22_1_scene_807:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：（いつものように布団を引っぺがしてやるか。
     s "(I'll just yank the blanket off like usual. Louise won't wake up otherwise.){#ch22_s_006}"
@@ -154,7 +154,7 @@ label ch22_1_scene_808:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+445, level=160, dir=2C]
     # サイト：シエスタ。
     voice "ch22_s_010"
@@ -221,7 +221,7 @@ label ch22_1_scene_809:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：今日は新しい方法を試してみよう。  [voice 12136]
     voice "ch22_s_014"
@@ -274,7 +274,7 @@ label ch22_1_scene_810:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+329, level=140, dir=1C]
@@ -312,7 +312,7 @@ label ch22_1_scene_810:
 label ch22_1_scene_811:
 
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -441,7 +441,7 @@ label ch22_1_scene_811:
 label ch22_1_scene_812:
 
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -530,7 +530,7 @@ label ch22_1_scene_812:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：それじゃあ、ルールを説明するわ。  [voice 3415]
@@ -610,7 +610,7 @@ label ch22_1_scene_813:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：秘伝の料理かぁ……早く食べてみたいなぁ。
     voice "ch22_s_025"
@@ -675,7 +675,7 @@ label ch22_1_scene_814:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：シエスタはいいとして……。
     voice "ch22_s_028"
@@ -716,7 +716,7 @@ label ch22_1_scene_815:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：頑張るのはいいけど、
     voice "ch22_s_031"
@@ -782,7 +782,7 @@ label ch22_1_scene_816:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     x=144, y=416]

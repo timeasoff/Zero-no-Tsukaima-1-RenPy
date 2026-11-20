@@ -18,7 +18,7 @@ label ch28_1_scene_999:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1157, level=200]
-    $ fade_fx("id(1157)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -27,7 +27,7 @@ label ch28_1_scene_999:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -168,7 +168,7 @@ label ch28_1_scene_999:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("id(16)")
+    $ fade_fx("hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
@@ -191,7 +191,7 @@ label ch28_1_scene_999:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("id(96)")
+    $ fade_fx("room_night")
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -268,7 +268,7 @@ label ch28_1_scene_1000:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("id(96)")
+    $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなに俺には教えたくないの？  [voice 8038]
     voice "ch28_s_022"
@@ -294,7 +294,7 @@ label ch28_1_scene_1001:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("id(96)")
+    $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：人に言えないことやってるの？  [voice 8040]
     voice "ch28_s_024"
@@ -330,7 +330,7 @@ label ch28_1_scene_1002:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("id(96)")
+    $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ひょっとして、俺のこと嫌い？  [voice 8043]
     voice "ch28_s_027"
@@ -363,7 +363,7 @@ label ch28_1_scene_1003:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("id(96)")
+    $ fade_fx("room_night")
     # サイト：……。  [voice 8045]
     voice "ch28_s_031"
     s "…{#ch28_s_031}"
@@ -401,7 +401,7 @@ label ch28_1_scene_1003:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
@@ -490,7 +490,7 @@ label ch28_1_scene_1003:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("id(16)")
+    $ fade_fx("hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うう、早く寝ちゃったら、
@@ -572,7 +572,7 @@ label ch28_1_scene_1004:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("id(16)")
+    $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("id(287)")
     # サイト：ケーキ作りを趣味にしたんだ？  [voice 8063]
@@ -617,7 +617,7 @@ label ch28_1_scene_1005:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("id(16)")
+    $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("id(287)")
     # サイト：俺のために作ってくれてたんだ？  [voice 8067]
@@ -647,7 +647,7 @@ label ch28_1_scene_1006:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("id(16)")
+    $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("id(287)")
     # サイト：人体実験の一環なんだ？  [voice 8069]
@@ -697,7 +697,7 @@ label ch28_1_scene_1007:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("id(16)")
+    $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+288, level=80]
     $ dissolve_fx("id(288)")
     # [EVENT_CG event    image=+287, level=80]
@@ -774,7 +774,7 @@ label ch28_1_scene_1007:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（タバサが作ったこのケーキ……。
     s "(This cake Tabitha made… Word of its taste will spread from the academy kitchen to the town…){#ch28_s_068}"

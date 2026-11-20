@@ -12,7 +12,7 @@ label ch18_3_scene_714:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("id(17)")
+    $ fade_fx("hallway_down")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
@@ -36,7 +36,7 @@ label ch18_3_scene_715:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("id(17)")
+    $ fade_fx("hallway_down")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
@@ -65,7 +65,7 @@ label ch18_3_scene_716:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("id(17)")
+    $ fade_fx("hallway_down")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
@@ -94,7 +94,7 @@ label ch18_3_scene_717:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("id(17)")
+    $ fade_fx("hallway_down")
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # ルイズ：キュルケ！
     voice "ch18_l_116"
@@ -274,7 +274,7 @@ label ch18_3_scene_722:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay14    image=+1111, level=160, dir=1A]
     # 兵士ＭＳ：誰だ、そこにいるのは誰だ！  [voice 4236]
@@ -304,7 +304,7 @@ label ch18_3_scene_722:
 label ch18_3_scene_723:
 
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0

@@ -8,7 +8,7 @@ label ch22_5:
 label ch22_5_scene_1209:
 
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("id(28)")
+    $ fade_fx("yard_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
@@ -118,7 +118,7 @@ label ch22_5_scene_1210:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("id(28)")
+    $ fade_fx("yard_night")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：うん、行くよ。  [voice 8973]
     voice "ch22_s_180"
@@ -139,7 +139,7 @@ label ch22_5_scene_1211:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("id(28)")
+    $ fade_fx("yard_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：いや、行かない。  [voice 8974]
     voice "ch22_s_181"
@@ -180,7 +180,7 @@ label ch22_5_scene_1212:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("id(28)")
+    $ fade_fx("yard_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うーん、どうしようかなぁ？  [voice 8977]
     voice "ch22_s_184"
@@ -221,18 +221,18 @@ label ch22_5_scene_1213:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("id(28)")
+    $ fade_fx("yard_night")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # null：………。
     th "… … …{#ch22_th_001}"
 
     # [BG       stage    image=+34, level=200]
-    $ fade_fx("id(34)")
+    $ fade_fx("kitchen_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：はい、どうぞ。
@@ -344,7 +344,7 @@ label ch22_5_scene_1213:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+34, level=200]
-    $ fade_fx("id(34)")
+    $ fade_fx("kitchen_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：えへへっ！

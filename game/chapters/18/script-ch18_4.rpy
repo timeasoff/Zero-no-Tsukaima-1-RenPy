@@ -12,7 +12,7 @@ label ch18_4_scene_724:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：よし、なんとかして先生の研究室まで
     voice "ch18_s_184"
@@ -38,7 +38,7 @@ label ch18_4_scene_725:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：一旦退却するしかないか。  [voice 11862]
     voice "ch18_s_186"
@@ -64,7 +64,7 @@ label ch18_4_scene_726:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：くそぉ……。
     voice "ch18_s_188"
@@ -90,7 +90,7 @@ label ch18_4_scene_727:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：そもそもゼロ戦を動かすには、
     voice "ch18_s_190"
@@ -297,7 +297,7 @@ label ch18_4_scene_727:
 label ch18_4_scene_728:
 
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -416,7 +416,7 @@ label ch18_4_scene_729:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：今の学院に、そんな場所があるんですか？
@@ -445,7 +445,7 @@ label ch18_4_scene_730:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：もしかして、ルイズの部屋ですか？  [voice 11889]
@@ -479,7 +479,7 @@ label ch18_4_scene_731:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：まさか、先生の研究室ですか？  [voice 11891]
@@ -507,7 +507,7 @@ label ch18_4_scene_732:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("id(75)")
+    $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：え、でもコルベール先生の研究室って校舎の中
     voice "ch18_s_216"
@@ -535,7 +535,7 @@ label ch18_4_scene_732:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("id(74)")
+    $ fade_fx("dungeon")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -588,7 +588,7 @@ label ch18_4_scene_732:
 label ch18_4_scene_733:
 
     # [BG       stage    image=+83, level=200]
-    $ fade_fx("id(83)")
+    $ fade_fx("library_table_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
@@ -705,7 +705,7 @@ label ch18_4_scene_733:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+83, level=200]
-    $ fade_fx("id(83)")
+    $ fade_fx("library_table_evening")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # [BGM      bgm      play=+32]
@@ -854,7 +854,7 @@ label ch18_4_scene_734:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+83, level=200]
-    $ fade_fx("id(83)")
+    $ fade_fx("library_table_evening")
     # [SPRITE   lay9     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：いや、ルイズのアレは……。
@@ -881,7 +881,7 @@ label ch18_4_scene_735:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+83, level=200]
-    $ fade_fx("id(83)")
+    $ fade_fx("library_table_evening")
     # [SPRITE   lay9     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ルイズ、おまえ……。
@@ -898,7 +898,7 @@ label ch18_4_scene_736:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+83, level=200]
-    $ fade_fx("id(83)")
+    $ fade_fx("library_table_evening")
     # [SPRITE   lay9     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：お、俺にも分からないんだけど。  [voice 11904]
@@ -925,7 +925,7 @@ label ch18_4_scene_737:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+83, level=200]
-    $ fade_fx("id(83)")
+    $ fade_fx("library_table_evening")
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：あんた、まさかわたしがエクスプロージョンを
     voice "ch18_l_181"
@@ -1099,7 +1099,7 @@ label ch18_4_scene_737:
 label ch18_4_scene_738:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0

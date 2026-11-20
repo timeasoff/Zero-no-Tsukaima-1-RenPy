@@ -15,7 +15,7 @@ label ch15_1_scene_619:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1160, level=200]
-    $ fade_fx("id(1160)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -24,7 +24,7 @@ label ch15_1_scene_619:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -262,7 +262,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+62]
     # [BG       stage    vibrate=7]
@@ -464,22 +464,22 @@ label ch15_1_scene_623:
 label ch15_1_scene_624:
 
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1150, level=200]
-    $ fade_fx("id(1150)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1141, level=200]
-    $ fade_fx("id(1141)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1150, level=200]
-    $ fade_fx("id(1150)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 750)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
@@ -585,7 +585,7 @@ label ch15_1_scene_625:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：最初から、お、俺達を騙していたのか？  [voice 13048]
     voice "ch15_s_032"
@@ -611,7 +611,7 @@ label ch15_1_scene_626:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：嘘だ、ニセモノだ！
     voice "ch15_s_033"
@@ -637,7 +637,7 @@ label ch15_1_scene_627:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：な、なんだよそれ？
     voice "ch15_s_034"
@@ -668,7 +668,7 @@ label ch15_1_scene_628:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]

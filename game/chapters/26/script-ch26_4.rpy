@@ -12,7 +12,7 @@ label ch26_4_scene_965:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # タバサ：これが本当の任務の目的……。  [voice 15715]
     voice "ch26_t_047"
     t "So that was the real purpose of the mission…{#ch26_t_047}"
@@ -188,7 +188,7 @@ label ch26_4_scene_965:
 label ch26_4_scene_966:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0

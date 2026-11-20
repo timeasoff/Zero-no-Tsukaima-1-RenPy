@@ -17,7 +17,7 @@
 
 | Проблема | Масштаб | Статус |
 |---|---|---|
-| Заглушки `id(K)` без имени в `references/image_id_map.csv` | 148 id без filename; **1 484** использования в скриптах; 895 — с заполненным именем, но ещё не заменены | OPEN — `reports/bg_placeholders.md`, `tools/replace_bg_placeholders.py --apply` |
+| Заглушки `id(K)` без имени в `references/image_id_map.csv` | 148 id без filename; **1 484** использования в скриптах; 895 с заполненным именем заменены 2026-11-20 | **FIXED 895** (`replace_bg_placeholders.py --apply`): warnings 1198→303, qa_routes 57/57 PASS; остальные 1484 — без доказанного имени, остаются `id(K)` |
 | Отсутствующие эмоции спрайтов (`l 3 angry`, `l 6*`, `g 2*`, `h 1..3`, `k 4*`, `w 1*`, `ha 1*`) | 54 identifier | PARTIAL — деградация на базовую позу + лог `[QA][SPRITE-FALLBACK]`; нужны оригиналы SCENEDAT |
 | Голоса без `.ogg` | 77 NO AUDIO в sp91 | OPEN — `reports/extra/no_audio_ch91.md` |
 | `transcriptions_ja_ru.csv`: 8 811 использованных голосов не помечены | 1 warning | OPEN — `tools/check_assets.py` |

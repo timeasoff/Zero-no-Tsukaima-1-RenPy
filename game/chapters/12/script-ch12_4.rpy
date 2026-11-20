@@ -9,7 +9,7 @@ label ch12_4_scene_544:
 
     # [MOVIE movie(1)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -286,7 +286,7 @@ label ch12_4_scene_548:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice — пропущено по образцу ch11_2)
     # [BG       stage    image=+62, level=200]

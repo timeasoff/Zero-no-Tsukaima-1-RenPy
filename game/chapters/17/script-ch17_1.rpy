@@ -9,7 +9,7 @@ label ch17_1_scene_670:
 
     # [TITLE title("女王の決断")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -32,7 +32,7 @@ label ch17_1_scene_670:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1133, level=200]
-    $ fade_fx("id(1133)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -41,7 +41,7 @@ label ch17_1_scene_670:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("id(23)")
+    $ fade_fx("classroom")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -86,7 +86,7 @@ label ch17_1_scene_671:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("id(23)")
+    $ fade_fx("classroom")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ルイズ、いい加減にしろよ。
@@ -117,7 +117,7 @@ label ch17_1_scene_672:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("id(23)")
+    $ fade_fx("classroom")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：なあ、キュルケ。
@@ -144,7 +144,7 @@ label ch17_1_scene_673:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("id(23)")
+    $ fade_fx("classroom")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：タバサ、２人を止めてくれよ。  [voice 11710]
@@ -176,7 +176,7 @@ label ch17_1_scene_674:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("id(23)")
+    $ fade_fx("classroom")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     x=144, y=416]
     # [LAYER    lay0     x=304, y=416]
@@ -269,7 +269,7 @@ label ch17_1_scene_674:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("id(17)")
+    $ fade_fx("hallway_down")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
@@ -303,11 +303,11 @@ label ch17_1_scene_674:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    hide]
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("id(82)")
+    $ fade_fx("library_table")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -419,7 +419,7 @@ label ch17_1_scene_674:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("id(29)")
+    $ fade_fx("osman_cabinet")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]

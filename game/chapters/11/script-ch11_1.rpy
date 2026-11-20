@@ -7,8 +7,8 @@
 #   s: 13216-13227 (12)
 #   l: 7160-7167 (8)
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL для не подтверждённых.
-# Фоны: id(2)=white, id(10)=louise_room/classroom, id(20)=corridor, id(26)=yard,
-#   id(29)=council_room, id(32)=kitchen, id(85)=forest, id(88)=sky, id(1145)=overlay, id(1171)=overlay.
+# Фоны: white=white, louise_room=louise_room/classroom, dining_hall=corridor, yard=yard,
+#   osman_cabinet=council_room, kitchen=kitchen, forest=forest, sky=sky, overlay=overlay, overlay=overlay.
 # CG: id(K) — заглушки, требуют решения человека.
 # BGM: bgm play=+30→t29, +19→t18, +5→t4 — все есть.
 # SE: se0 play=+57; se1 stop=1 — не переносятся (SE заглушка).

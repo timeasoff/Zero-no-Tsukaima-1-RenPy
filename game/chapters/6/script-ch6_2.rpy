@@ -4,7 +4,7 @@
 
 label ch6_2:
     # Source scene 360
-    $ fade_fx("id(38)", new_music="t30")
+    $ fade_fx("town", new_music="t30")
     voice "ch6.2_h_001"
     h "This place is even livelier than anywhere we've been so far."
     voice "ch6.2_s_001"
@@ -66,7 +66,7 @@ label ch6_2:
 
 label ch6_2_s361:
     # Source scene 361
-    $ fade_fx("id(58)", new_music="t30")
+    $ fade_fx("town_square", new_music="t30")
     voice "ch6.2_s_010"
     s "Don't let it get to you."
     voice "ch6.2_h_011"
@@ -83,7 +83,7 @@ label ch6_2_s361:
 
 label ch6_2_s362:
     # Source scene 362
-    $ fade_fx("id(58)", new_music="t30")
+    $ fade_fx("town_square", new_music="t30")
     voice "ch6.2_s_014"
     s "What matters is what you do from here on."
     voice "ch6.2_h_013"
@@ -105,7 +105,7 @@ label ch6_2_s362:
 
 label ch6_2_s363:
     # Source scene 363
-    $ fade_fx("id(58)", new_music="t30")
+    $ fade_fx("town_square", new_music="t30")
     voice "ch6.2_s_018"
     s "There are all kinds of people in the world."
     voice "ch6.2_h_017"
@@ -126,7 +126,7 @@ label ch6_2_s363:
 
 label ch6_2_s364:
     # Source scene 364
-    $ fade_fx("id(58)", new_music="t30")
+    $ fade_fx("town_square", new_music="t30")
     voice "ch6.2_h_020"
     h "In any case, I still have a long way to go as queen, don't I...?"
     voice "ch6.2_s_023"
@@ -137,7 +137,7 @@ label ch6_2_s364:
 
 label ch6_2_s365:
     # Source scene 365
-    $ fade_fx("id(44)", new_music="t20")
+    $ fade_fx("cafe", new_music="t20")
     voice "ch6.2_h_022"
     h "Is this the place that is supposed to cheer me up...? This is a dining hall, isn't it?"
     voice "ch6.2_s_024"
@@ -193,7 +193,7 @@ label ch6_2_s365:
 
 label ch6_2_s366:
     # Source scene 366
-    $ fade_fx("id(44)", new_music="t20")
+    $ fade_fx("cafe", new_music="t20")
     voice "ch6.2_s_035"
     s "It is a world without kings."
     voice "ch6.2_h_032"
@@ -206,7 +206,7 @@ label ch6_2_s366:
 
 label ch6_2_s367:
     # Source scene 367
-    $ fade_fx("id(44)", new_music="t20")
+    $ fade_fx("cafe", new_music="t20")
     voice "ch6.2_s_037"
     s "It is a world without magic."
     voice "ch6.2_h_034"
@@ -219,7 +219,7 @@ label ch6_2_s367:
 
 label ch6_2_s368:
     # Source scene 368
-    $ fade_fx("id(44)", new_music="t20")
+    $ fade_fx("cafe", new_music="t20")
     voice "ch6.2_s_039"
     s "A world without night, so to speak."
     voice "ch6.2_h_036"
@@ -240,7 +240,7 @@ label ch6_2_s368:
 
 label ch6_2_s369:
     # Source scene 369
-    $ fade_fx("id(44)", new_music="t20")
+    $ fade_fx("cafe", new_music="t20")
     voice "ch6.2_h_040"
     h "Who rules your world?"
     voice "ch6.2_s_043"
@@ -263,7 +263,7 @@ label ch6_2_s369:
 
 label ch6_2_s370:
     # Source scene 370
-    $ fade_fx("id(60)", new_music="t19")
+    $ fade_fx("town_square_night", new_music="t19")
     voice "ch6.2_h_044"
     h "This was supposed to be a morning walk, but it has become quite dark."
     voice "ch6.2_s_048"

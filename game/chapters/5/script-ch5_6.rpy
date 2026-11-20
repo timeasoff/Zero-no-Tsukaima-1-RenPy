@@ -38,7 +38,7 @@
 #     PS2 не реализован;
 #   - SE (se1) — не переносится.
 #
-# Фоны: bg 58 = stage (stub, id(58)), bg 54 = stage2 (stub id(54)),
+# Фоны: bg 58 = stage (stub, town_square), bg 54 = stage2 (stub id(54)),
 #   bg 53/57/55/50/38/41/90 — имена пусты в image_id_map.csv (заглушки id(K));
 #   имена заполняет человек через tools/build_image_id_map.py +
 #   tools/replace_bg_placeholders.py --apply.

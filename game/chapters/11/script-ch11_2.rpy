@@ -13,7 +13,7 @@
 #   g: 1538 (1)          — ch11_g_001
 #   m: 4158 (1)          — ch11_m_001
 #   o: 4511-4512 (2)     — ch11_o_001..002
-# Фоны: id(32)=kitchen, id(23)=classroom, id(26)=yard, id(88)=sky, id(85)=forest, id(54)=theater_backstage, id(2)=white.
+# Фоны: kitchen=kitchen, classroom=classroom, yard=yard, sky=sky, forest=forest, id(54)=theater_backstage, white=white.
 # CG: id(297-299) — заглушки id(K), требуют решения человека.
 # BGM: bgm play=+28→t27, +17→t16, +19→t18, +23→t22, +31→t30, +22→t21.
 # SE: se1 stop=1, se0 play=+94 — не переносятся (SE заглушка).

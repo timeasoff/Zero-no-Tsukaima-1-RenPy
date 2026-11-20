@@ -11,7 +11,7 @@ label ch28_2_scene_1008:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9244]
     voice "ch28_s_070"
@@ -20,7 +20,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -116,7 +116,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -127,7 +127,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -245,7 +245,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（結局のところ、春奈の別人格であるアキナは
     s "(In the end, Akina—Haruna's other personality—still seems to linger a little.){#ch28_s_093}"
@@ -261,7 +261,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
@@ -276,7 +276,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+340, level=140, dir=2A]
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("id(23)")
+    $ fade_fx("classroom")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：もうっ！
@@ -393,7 +393,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]

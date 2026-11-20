@@ -59,7 +59,7 @@ label ch14_3:
 label ch14_3_scene_599:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -234,7 +234,7 @@ label ch14_3_scene_603:
 label ch14_3_scene_604:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -275,7 +275,7 @@ label ch14_3_scene_604:
     # [SPRITE   lay6     x=304, y=416]
     # [LAYER    lay0     x=304, y=416]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+251, level=80]
@@ -324,7 +324,7 @@ label ch14_3_scene_604:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：……。
@@ -416,7 +416,7 @@ label ch14_3_scene_604:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：お？  [voice 7019]
@@ -473,7 +473,7 @@ label ch14_3_scene_604:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：お、おい、キュルケ。
@@ -521,7 +521,7 @@ label ch14_3_scene_605:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：キ、キュルケは俺の妹だったらしい……。  [voice 12987]
     voice "ch14_s_102"
@@ -549,7 +549,7 @@ label ch14_3_scene_606:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：な、なにかの間違いだ！
     voice "ch14_s_103"
@@ -594,7 +594,7 @@ label ch14_3_scene_607:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：みんなの聞き間違いだよ。  [voice 12991]
     voice "ch14_s_106"
@@ -619,7 +619,7 @@ label ch14_3_scene_607:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -641,7 +641,7 @@ label ch14_3_scene_608:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：ま、待てルイズ。
     voice "ch14_s_109"
@@ -729,7 +729,7 @@ label ch14_3_scene_608:
     jump ch14_4
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+43, level=200]
@@ -879,7 +879,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4
@@ -901,7 +901,7 @@ label ch14_3_scene_608:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4
@@ -925,7 +925,7 @@ label ch14_3_scene_608:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4
@@ -933,7 +933,7 @@ label ch14_3_scene_608:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -969,7 +969,7 @@ label ch14_3_scene_608:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se1      stop=1]
     # [BGM      bgm      stop=1000]
@@ -977,7 +977,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
@@ -1043,7 +1043,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]
@@ -1092,7 +1092,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -1114,7 +1114,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -1132,7 +1132,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -1180,7 +1180,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -1205,7 +1205,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -1233,7 +1233,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

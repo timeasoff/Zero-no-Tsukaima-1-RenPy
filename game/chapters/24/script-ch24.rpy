@@ -18,7 +18,7 @@ label ch24_1_scene_894:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1165, level=200]
-    $ fade_fx("id(1165)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -27,7 +27,7 @@ label ch24_1_scene_894:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+7]
     play music t6 fadein 1.0
@@ -199,7 +199,7 @@ label ch24_1_scene_894:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("id(213)")
+    $ dissolve_fx("ready_to_blow")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -277,7 +277,7 @@ label ch24_1_scene_895:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("id(213)")
+    $ dissolve_fx("ready_to_blow")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：なにか、言ったかしら？  [voice 4561]
     voice "ch24_l_005"
@@ -295,7 +295,7 @@ label ch24_1_scene_895:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+62]
     # [BG       stage    vibrate=14]
@@ -332,7 +332,7 @@ label ch24_1_scene_895:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
@@ -355,7 +355,7 @@ label ch24_1_scene_896:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("id(213)")
+    $ dissolve_fx("ready_to_blow")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ふんっ……。
     voice "ch24_l_007"
@@ -371,7 +371,7 @@ label ch24_1_scene_896:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
@@ -394,7 +394,7 @@ label ch24_1_scene_897:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("id(213)")
+    $ dissolve_fx("ready_to_blow")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：は？
     voice "ch24_l_008"
@@ -414,7 +414,7 @@ label ch24_1_scene_897:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
@@ -428,7 +428,7 @@ label ch24_1_scene_898:
     # [BGM      bgm      play=+7]
     play music t6 fadein 1.0
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # シエスタ：サイトさん……。
     voice "ch24_si_018"
     si "Saito-san… Please pull yourself together.{#ch24_si_018}"
@@ -479,7 +479,7 @@ label ch24_1_scene_899:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9216]
     voice "ch24_s_031"
@@ -585,7 +585,7 @@ label ch24_1_scene_899:
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーは逃げ惑う兵隊達の中に
     s "(I hear Weatherly was caught while trying to blend in with the panicked soldiers.){#ch24_s_040}"

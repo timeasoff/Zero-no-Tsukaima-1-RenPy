@@ -8,7 +8,7 @@ label ch14_4:
 label ch14_4_scene_609:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（お兄ちゃんと連呼するキュルケを
     s "(We dragged Kirche, who kept calling me 'big brother', back to the inn…){#ch14_s_112}"
@@ -431,7 +431,7 @@ label ch14_4_scene_615:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4_scene_618
@@ -470,7 +470,7 @@ label ch14_4_scene_616:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4_scene_618
@@ -517,7 +517,7 @@ label ch14_4_scene_617:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4_scene_618
@@ -527,7 +527,7 @@ label ch14_4_scene_618:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
@@ -623,7 +623,7 @@ label ch14_4_scene_618:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（はぁ……。
     s "(Sigh… What am I supposed to do? At this rate, I won't last…){#ch14_s_142}"

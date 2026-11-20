@@ -413,7 +413,7 @@ label ch25_4_scene_1522:
 label ch25_4_scene_1523:
 
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
@@ -487,7 +487,7 @@ label ch25_4_scene_1524:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # サイト：俺、未成年だから……。  [voice 10082]
     voice "ch25_s_206"
     s "I'm underage back home…{#ch25_s_206}"
@@ -524,7 +524,7 @@ label ch25_4_scene_1525:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # サイト：ひょっとして、昼間からお酒を？  [voice 10085]
     voice "ch25_s_209"
     s "Could it be you're drinking from morning?{#ch25_s_209}"
@@ -552,7 +552,7 @@ label ch25_4_scene_1526:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：お酒よりも普通のものが飲みたいなぁ。  [voice 10087]
     voice "ch25_s_211"
@@ -594,7 +594,7 @@ label ch25_4_scene_1527:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # タバサ：ごめんなさい。  [voice 15514]
     voice "ch25_t_116"
@@ -644,7 +644,7 @@ label ch25_4_scene_1527:
 label ch25_4_scene_1528:
 
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("id(85)")
+    $ fade_fx("forest")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
@@ -712,7 +712,7 @@ label ch25_4_scene_1529:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("id(85)")
+    $ fade_fx("forest")
     # サイト：さすがキュルケだな。
     voice "ch25_s_225"
     s "As expected of Kirche. It really suits you, Tabitha.{#ch25_s_225}"
@@ -745,7 +745,7 @@ label ch25_4_scene_1530:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("id(85)")
+    $ fade_fx("forest")
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：今度は、タバサが選んだ服も見たいな。  [voice 10103]
     voice "ch25_s_228"
@@ -766,7 +766,7 @@ label ch25_4_scene_1531:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("id(85)")
+    $ fade_fx("forest")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：キュルケも心配性だな。  [voice 10104]
     voice "ch25_s_229"
@@ -814,7 +814,7 @@ label ch25_4_scene_1532:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("id(85)")
+    $ fade_fx("forest")
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：でも……。
     voice "ch25_t_132"

@@ -683,7 +683,7 @@ label ch27_2_scene_992:
 label ch27_2_scene_993:
 
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

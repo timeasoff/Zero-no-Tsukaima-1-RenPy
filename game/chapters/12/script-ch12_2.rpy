@@ -369,12 +369,12 @@ label ch12_2_scene_527:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # null：………。  (no voice — пропущено по образцу ch11_2)
     # [BG       stage    hide]
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：くそっ、アキナを取り逃がしちまうなんて。
@@ -506,7 +506,7 @@ label ch12_2_scene_528:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
     # サイト：よし、ルイズに……、ご主人様に任せたぜ！  [voice 13351]
     voice "ch12_s_052"
@@ -527,7 +527,7 @@ label ch12_2_scene_529:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+396, level=155, dir=1A]
     # サイト：（……でも、ルイズだしなあ？）
     s "(But… it is Louise, isn't it…?){#ch12_s_053}"
@@ -557,7 +557,7 @@ label ch12_2_scene_530:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
     # サイト：分かったよ！
     voice "ch12_s_055"
@@ -578,7 +578,7 @@ label ch12_2_scene_531:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # サイト：それで、魔法はどこで仕掛けるんだ？
     voice "ch12_s_056"
@@ -606,7 +606,7 @@ label ch12_2_scene_531:
 label ch12_2_scene_532:
 
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("id(47)")
+    $ fade_fx("cafe_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0

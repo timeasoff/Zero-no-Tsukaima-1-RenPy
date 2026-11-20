@@ -12,7 +12,7 @@ label ch19_3_scene_764:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("id(29)")
+    $ fade_fx("osman_cabinet")
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
@@ -196,7 +196,7 @@ label ch19_3_scene_764:
 label ch19_3_scene_765:
 
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("id(29)")
+    $ fade_fx("osman_cabinet")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -474,7 +474,7 @@ label ch19_3_scene_766:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("id(29)")
+    $ fade_fx("osman_cabinet")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
@@ -585,7 +585,7 @@ label ch19_3_scene_767:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("id(29)")
+    $ fade_fx("osman_cabinet")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
@@ -640,7 +640,7 @@ label ch19_3_scene_768:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("id(29)")
+    $ fade_fx("osman_cabinet")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：あら、タバサ。
@@ -732,7 +732,7 @@ label ch19_3_scene_768:
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：サイトのバカー！  [voice 6539]

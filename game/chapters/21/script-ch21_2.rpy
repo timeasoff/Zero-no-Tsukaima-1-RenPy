@@ -7,7 +7,7 @@ label ch21_2:
 
     # [TITLE title("サイトのメイド")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -21,7 +21,7 @@ label ch21_2:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1162, level=200]
-    $ fade_fx("id(1162)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -30,7 +30,7 @@ label ch21_2:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -74,7 +74,7 @@ label ch21_2:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+19]
@@ -196,7 +196,7 @@ label ch21_2:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -208,7 +208,7 @@ label ch21_2:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay5     hide]
@@ -225,7 +225,7 @@ label ch21_2:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -239,7 +239,7 @@ label ch21_2:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
@@ -263,14 +263,14 @@ label ch21_2:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
@@ -295,7 +295,7 @@ label ch21_2:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+57]
     # [BGM      bgm      play=+32]
@@ -339,7 +339,7 @@ label ch21_2:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -349,7 +349,7 @@ label ch21_2:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -362,7 +362,7 @@ label ch21_2:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -376,7 +376,7 @@ label ch21_2_scene_780:
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     x=464, y=416]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
@@ -532,7 +532,7 @@ label ch21_2_scene_780:
 label ch21_2_scene_781:
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -736,7 +736,7 @@ label ch21_2_scene_782:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # サイト：いったい何をするつもりなんだよ、キュルケ？  [voice 12059]
@@ -776,7 +776,7 @@ label ch21_2_scene_783:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ちょっと落ち着いてくれよ、ルイズ。
@@ -814,7 +814,7 @@ label ch21_2_scene_784:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：お願いだ、タバサっ！
@@ -841,7 +841,7 @@ label ch21_2_scene_785:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("id(94)")
+    $ fade_fx("room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（こいつはきっとしばらくの間、
     s "(Looks like this is going to get really ugly over Siesta for a while.){#ch21_s_080}"
@@ -857,7 +857,7 @@ label ch21_2_scene_785:
 label ch21_2_scene_786:
 
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("id(14)")
+    $ fade_fx("hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -870,7 +870,7 @@ label ch21_2_scene_786:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：あっ、おかえりなさい。  [voice 14848]
@@ -1043,7 +1043,7 @@ label ch21_2_scene_787:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：なあ、ルイズ。
     voice "ch21_s_087"
@@ -1079,7 +1079,7 @@ label ch21_2_scene_788:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：料理対決なら、シエスタの得意分野だな！  [voice 12076]
     voice "ch21_s_090"
@@ -1142,7 +1142,7 @@ label ch21_2_scene_789:
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：却下だ！
     voice "ch21_s_093"

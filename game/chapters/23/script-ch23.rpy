@@ -18,7 +18,7 @@ label ch23_1_scene_849:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1164, level=200]
-    $ fade_fx("id(1164)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -27,7 +27,7 @@ label ch23_1_scene_849:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -46,7 +46,7 @@ label ch23_1_scene_849:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：サイトったら……。
@@ -86,7 +86,7 @@ label ch23_1_scene_850:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：ご、ごめんルイズ！！
@@ -116,7 +116,7 @@ label ch23_1_scene_851:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：うううっ、おはようルイズっ。
@@ -146,7 +146,7 @@ label ch23_1_scene_852:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+447, level=160, dir=2C]
     # サイト：ひ、平賀　才人は留守でーす。  [voice 12268]
@@ -168,7 +168,7 @@ label ch23_1_scene_853:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：姫さまのお城が爆弾使いに襲われてるのよ！  [voice 6673]
     voice "ch23_l_009"
@@ -227,7 +227,7 @@ label ch23_1_scene_853:
 label ch23_1_scene_854:
 
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
@@ -547,7 +547,7 @@ label ch23_1_scene_864:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
@@ -660,7 +660,7 @@ label ch23_1_scene_866:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+67]
     # [SE       se0      play=+66]
@@ -694,7 +694,7 @@ label ch23_1_scene_866:
 label ch23_1_scene_867:
 
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -848,22 +848,22 @@ label ch23_1_scene_867:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1150, level=200]
-    $ fade_fx("id(1150)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1141, level=200]
-    $ fade_fx("id(1141)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1150, level=200]
-    $ fade_fx("id(1150)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 750)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0

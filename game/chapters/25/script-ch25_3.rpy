@@ -8,7 +8,7 @@ label ch25_3:
 label ch25_3_scene_933:
 
     # [BG       stage    image=+45, level=200]
-    $ fade_fx("id(45)")
+    $ fade_fx("cafe_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
@@ -152,7 +152,7 @@ label ch25_3_scene_933:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("id(89)")
+    $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
     # null：………。
     th "… … …{#ch25_th_006}"
@@ -161,7 +161,7 @@ label ch25_3_scene_933:
     stop music fadeout 1.0
     # [BG       stage    hide]
     # [BG       stage    image=+45, level=200]
-    $ fade_fx("id(45)")
+    $ fade_fx("cafe_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
@@ -447,7 +447,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("id(89)")
+    $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（と言ったものの……。
     s "(Even as I said it… What on earth is going on? Why would Gallia want Haruna…?){#ch25_s_135}"
@@ -463,7 +463,7 @@ label ch25_3_scene_933:
 label ch25_3_scene_1214:
 
     # [BG       stage    image=+87, level=200]
-    $ fade_fx("id(87)")
+    $ fade_fx("forest_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
@@ -664,7 +664,7 @@ label ch25_3_scene_1218:
     # [LAYER    lay0     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+87, level=200]
-    $ fade_fx("id(87)")
+    $ fade_fx("forest_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：それにしても……。  [voice 9010]

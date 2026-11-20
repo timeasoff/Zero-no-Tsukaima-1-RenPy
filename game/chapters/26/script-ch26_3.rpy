@@ -133,7 +133,7 @@ label ch26_3_scene_955:
 label ch26_3_scene_956:
 
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
@@ -184,7 +184,7 @@ label ch26_3_scene_956:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+98, level=80]
-    $ dissolve_fx("id(98)")
+    $ dissolve_fx("terrorist3")
     # [SPRITE   lay21    x=304, y=416]
     # [SPRITE   lay19    x=304, y=416]
     # [SPRITE   lay1     x=304, y=416]
@@ -202,7 +202,7 @@ label ch26_3_scene_956:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
@@ -252,7 +252,7 @@ label ch26_3_scene_956:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：あら、サイトまで来たんだ？  [voice 129]
@@ -349,7 +349,7 @@ label ch26_3_scene_957:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ボーっと見てるわけにはいかないだろ。  [voice 12615]
     voice "ch26_s_105"
@@ -374,7 +374,7 @@ label ch26_3_scene_958:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：こんな春奈を放っておけるかよ。  [voice 12617]
     voice "ch26_s_107"
@@ -409,7 +409,7 @@ label ch26_3_scene_959:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：お前だけが戦うのを見過ごせるかよ。  [voice 12620]
     voice "ch26_s_110"
@@ -440,7 +440,7 @@ label ch26_3_scene_960:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # サイト：（それにしても……。
     s "(That aside… What on earth happened to Haruna?){#ch26_s_112}"
 
@@ -511,7 +511,7 @@ label ch26_3_scene_960:
 label ch26_3_scene_961:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -620,7 +620,7 @@ label ch26_3_scene_962:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ウェザリーって……。  [voice 12636]
     voice "ch26_s_127"
@@ -655,7 +655,7 @@ label ch26_3_scene_963:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：別人格って……。  [voice 12640]
     voice "ch26_s_131"
@@ -698,7 +698,7 @@ label ch26_3_scene_964:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：爆弾使いの正体って……。  [voice 12645]
     voice "ch26_s_136"

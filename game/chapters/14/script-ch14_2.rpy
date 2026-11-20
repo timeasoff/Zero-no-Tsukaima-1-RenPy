@@ -52,7 +52,7 @@ label ch14_2_scene_1485:
 label ch14_2_scene_1486:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -108,7 +108,7 @@ label ch14_2_scene_1486:
 label ch14_2_scene_1487:
 
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -156,7 +156,7 @@ label ch14_2_scene_1487:
 label ch14_2_scene_1488:
 
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -260,7 +260,7 @@ label ch14_2_scene_1488:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -285,7 +285,7 @@ label ch14_2_scene_1488:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("id(49)")
+    $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -313,7 +313,7 @@ label ch14_2_scene_1488:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

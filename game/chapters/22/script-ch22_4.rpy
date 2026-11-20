@@ -13,7 +13,7 @@ label ch22_4:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1163, level=200]
-    $ fade_fx("id(1163)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -22,14 +22,14 @@ label ch22_4:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("id(215)")
+    $ dissolve_fx("si_wakeup")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [SE       se0      play=+69]
@@ -40,22 +40,22 @@ label ch22_4:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # [EVENT_CG event    image=+216, level=80]
-    $ dissolve_fx("id(216)")
+    $ dissolve_fx("si_wakeup_2")
     # [TRANS trans("crossfade", 1000)]
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("id(215)")
+    $ dissolve_fx("si_wakeup")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # [SE       se0      play=+67]
@@ -67,7 +67,7 @@ label ch22_4:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+445, level=160, dir=2C]
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -89,7 +89,7 @@ label ch22_4:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -105,7 +105,7 @@ label ch22_4:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+329, level=140, dir=1C]
@@ -130,7 +130,7 @@ label ch22_4:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("id(10)")
+    $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -175,7 +175,7 @@ label ch22_4:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -208,7 +208,7 @@ label ch22_4:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
@@ -234,7 +234,7 @@ label ch22_4:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
@@ -275,7 +275,7 @@ label ch22_4:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -287,7 +287,7 @@ label ch22_4:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
@@ -328,7 +328,7 @@ label ch22_4:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     x=144, y=416]
@@ -348,7 +348,7 @@ label ch22_4:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -356,7 +356,7 @@ label ch22_4:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+32, level=200]
-    $ fade_fx("id(32)")
+    $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -372,7 +372,7 @@ label ch22_4:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+32, level=200]
-    $ fade_fx("id(32)")
+    $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     hide]
@@ -448,7 +448,7 @@ label ch22_4:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+32, level=200]
-    $ fade_fx("id(32)")
+    $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SE       se0      play=+88]
@@ -494,7 +494,7 @@ label ch22_4:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+32, level=200]
-    $ fade_fx("id(32)")
+    $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     hide]
@@ -506,7 +506,7 @@ label ch22_4:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+32, level=200]
-    $ fade_fx("id(32)")
+    $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     hide]
@@ -517,7 +517,7 @@ label ch22_4:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+32, level=200]
-    $ fade_fx("id(32)")
+    $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
@@ -529,14 +529,14 @@ label ch22_4:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+32, level=200]
-    $ fade_fx("id(32)")
+    $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     x=304, y=416]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -585,7 +585,7 @@ label ch22_4:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -605,7 +605,7 @@ label ch22_4:
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -618,7 +618,7 @@ label ch22_4:
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -630,12 +630,12 @@ label ch22_4:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+1, level=200]
-    $ fade_fx("id(1)")
+    $ fade_fx("black")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -647,13 +647,13 @@ label ch22_4:
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay6     x=464, y=416]
@@ -683,11 +683,11 @@ label ch22_4:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+1, level=200]
-    $ fade_fx("id(1)")
+    $ fade_fx("black")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -716,7 +716,7 @@ label ch22_4:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+11]
@@ -755,7 +755,7 @@ label ch22_4:
     # [BGM      bgm      play=+11]
     play music t10 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -775,7 +775,7 @@ label ch22_4:
     # [BGM      bgm      play=+11]
     play music t10 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -795,7 +795,7 @@ label ch22_4:
     # [BGM      bgm      play=+11]
     play music t10 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -813,7 +813,7 @@ label ch22_4:
     # [BGM      bgm      play=+11]
     play music t10 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SE       se1      stop=1]
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -822,7 +822,7 @@ label ch22_4:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
@@ -839,7 +839,7 @@ label ch22_4:
     # [BGM      bgm      play=+6]
     play music t5 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -854,7 +854,7 @@ label ch22_4:
     # [BGM      bgm      play=+6]
     play music t5 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay5     x=224, y=0]
@@ -871,7 +871,7 @@ label ch22_4:
     # [BGM      bgm      play=+6]
     play music t5 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -884,7 +884,7 @@ label ch22_4:
     # [BGM      bgm      play=+6]
     play music t5 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     x=304, y=416]
@@ -915,7 +915,7 @@ label ch22_4:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+7]
@@ -952,7 +952,7 @@ label ch22_4:
     # [BGM      bgm      play=+7]
     play music t6 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
@@ -961,7 +961,7 @@ label ch22_4:
     # [BGM      bgm      play=+7]
     play music t6 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -973,7 +973,7 @@ label ch22_4:
     # [BGM      bgm      play=+7]
     play music t6 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -989,7 +989,7 @@ label ch22_4_scene_838:
     # [BGM      bgm      play=+7]
     play music t6 fadein 1.0
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("id(20)")
+    $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：ありがとう、シエスタ。
     voice "ch22_s_137"
@@ -1033,7 +1033,7 @@ label ch22_4_scene_838:
 label ch22_4_scene_839:
 
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
@@ -1198,7 +1198,7 @@ label ch22_4_scene_840:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：どうだシエスタ、うまいだろ？  [voice 12240]
     voice "ch22_s_145"
@@ -1229,7 +1229,7 @@ label ch22_4_scene_841:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ガキの頃からよく食べていたよ。  [voice 12242]
     voice "ch22_s_147"
@@ -1255,7 +1255,7 @@ label ch22_4_scene_842:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：昔は、給食にでてきてさ、
     voice "ch22_s_149"
@@ -1291,7 +1291,7 @@ label ch22_4_scene_843:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
@@ -1317,7 +1317,7 @@ label ch22_4_scene_843:
 label ch22_4_scene_844:
 
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -1374,7 +1374,7 @@ label ch22_4_scene_844:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("id(89)")
+    $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -1385,7 +1385,7 @@ label ch22_4_scene_844:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：優勝者は……。  [voice 1189]
@@ -1490,7 +1490,7 @@ label ch22_4_scene_845:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：もちろん、カレーが一番美味かったよ。
     voice "ch22_s_157"
@@ -1516,7 +1516,7 @@ label ch22_4_scene_846:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：ううーん、
     voice "ch22_s_159"
@@ -1542,7 +1542,7 @@ label ch22_4_scene_847:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：いやいや、はじめはびくびくしていたけど、
     voice "ch22_s_161"
@@ -1567,7 +1567,7 @@ label ch22_4_scene_848:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [BG       stage    image=+21, level=200]
-    $ fade_fx("id(21)")
+    $ fade_fx("dining_hall_evening")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：シエスタ、どうしたの？
     voice "ch22_s_163"

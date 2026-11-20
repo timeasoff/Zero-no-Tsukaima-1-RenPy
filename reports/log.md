@@ -6785,3 +6785,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: compile rc=0; qa_routes 57/57 PASSED, 26 assertions (canon_full.log).
   RECORD: reports/qa/2026-11-20_open_issues.md, routes.md §8 планируется.
   Коммит выполняется.
+
+- Замена заглушек id(K) (2026-11-20, по приоритету open issues): применён
+  tools/replace_bg_placeholders.py --apply -> 895 замен в 59 файлах
+  (только для id с заполненным filename в справочнике). RECHECK: UTF-8 без
+  U+FFFD, compile rc=0, check_project errors=0 warnings 1198->303,
+  qa_routes 57/57 PASSED (after_placeholders.log). Оставшиеся 1484 заглушки —
+  без доказанного имени, не подгонялись. RECORD: open_issues.md обновлён.
+  Коммит выполняется.

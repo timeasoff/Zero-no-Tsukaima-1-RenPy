@@ -18,7 +18,7 @@ label ch26_1_scene_934:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1155, level=200]
-    $ fade_fx("id(1155)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -27,7 +27,7 @@ label ch26_1_scene_934:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("id(88)")
+    $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+69]
     # [BGM      bgm      play=+5]
@@ -654,22 +654,22 @@ label ch26_1_scene_939:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1150, level=200]
-    $ fade_fx("id(1150)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1141, level=200]
-    $ fade_fx("id(1141)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1150, level=200]
-    $ fade_fx("id(1150)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 750)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+63]
     # [BG       stage    vibrate=14]

@@ -15,7 +15,7 @@ label ch16_1_scene_660:
     $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1161, level=200]
-    $ fade_fx("id(1161)")
+    $ fade_fx("overlay")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -24,7 +24,7 @@ label ch16_1_scene_660:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("id(26)")
+    $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -119,14 +119,14 @@ label ch16_1_scene_660:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("id(16)")
+    $ fade_fx("hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # キュルケ：（うふふ。
@@ -140,7 +140,7 @@ label ch16_1_scene_660:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [SE       se0      play=+57]
     # [SPRITE   lay6     image=+700, level=160, dir=1C]
@@ -231,7 +231,7 @@ label ch16_1_scene_660:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -312,7 +312,7 @@ label ch16_1_scene_661:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # サイト：（か、神さま……。
     s "(G-God… Have I done something wrong?){#ch16_s_010}"
 
@@ -350,7 +350,7 @@ label ch16_1_scene_662:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
@@ -394,7 +394,7 @@ label ch16_1_scene_663:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("id(12)")
+    $ fade_fx("louise_room_night")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
@@ -464,7 +464,7 @@ label ch16_1_scene_665:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("id(89)")
+    $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9272]
     voice "ch16_s_017"
@@ -473,7 +473,7 @@ label ch16_1_scene_665:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+59, level=200]
-    $ fade_fx("id(59)")
+    $ fade_fx("town_square_evening")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -675,7 +675,7 @@ label ch16_1_scene_665:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay7     image=+986, level=160, dir=2A]
     # ハルナ：まあ、預けるだけですけどね。
@@ -709,12 +709,12 @@ label ch16_1_scene_665:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("id(90)")
+    $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -764,7 +764,7 @@ label ch16_1_scene_666:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（も、もちろん良かったんだけどね！
     s "(O-Of course it was good! Though that imbalance was something else…){#ch16_s_034}"
@@ -788,7 +788,7 @@ label ch16_1_scene_667:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # サイト：（うれしいような寂しいような……。
     s "(Happy and sad… Mixed feelings. And that imbalance was exquisite…){#ch16_s_036}"
 
@@ -807,7 +807,7 @@ label ch16_1_scene_668:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：……あっちのほうが良かったかも？  [voice 9289]
     voice "ch16_s_037"
@@ -838,7 +838,7 @@ label ch16_1_scene_669:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("id(60)")
+    $ fade_fx("town_square_night")
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：もう、ダーリンったら、
     voice "ch16_k_046"
@@ -848,7 +848,7 @@ label ch16_1_scene_669:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("id(119)")
+    $ dissolve_fx("k_hug_3")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]

@@ -8,7 +8,7 @@ label ch27_3:
 label ch27_3_scene_994:
 
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -65,7 +65,7 @@ label ch27_3_scene_994:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -130,7 +130,7 @@ label ch27_3_scene_994:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
@@ -208,7 +208,7 @@ label ch27_3_scene_995:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：ガリア王国には引き渡さないでくれないか。  [voice 12831]
     voice "ch27_s_134"
@@ -249,7 +249,7 @@ label ch27_3_scene_996:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # サイト：……タバサの判断に任せるよ。  [voice 12836]
     voice "ch27_s_138"
@@ -289,7 +289,7 @@ label ch27_3_scene_997:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：春奈には罪はないけど、アキナにはな……。  [voice 12838]
     voice "ch27_s_141"
@@ -314,7 +314,7 @@ label ch27_3_scene_998:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("id(61)")
+    $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
     # サイト：ん？
     voice "ch27_s_143"

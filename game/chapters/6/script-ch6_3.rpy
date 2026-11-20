@@ -82,7 +82,7 @@ label ch6_3_s1164:
     th "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday."
     # [SPRITE hide][BG stage hide][WAIT waitAction skipped]
     # [BG stage image=+40][TRANS][SE se1 play=+37 skipped][SPRITE lay8 +810]
-    $ fade_fx("id(40)")
+    $ fade_fx("town_night")
     voice "ch6.3_h_010"
     h "My…!{#ch6_3_d003}"
     # [SPRITE lay5 +390]
@@ -123,7 +123,7 @@ label ch6_3_s1164:
 label ch6_3_s1165:
     # Source scene 1165 (src L1263-1278): "I'll buy it for you" branch.
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
-    $ fade_fx("id(40)", new_music="t9")
+    $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_011"
     s "I'll buy it for you."
     voice "ch6.3_h_015"
@@ -138,7 +138,7 @@ label ch6_3_s1165:
 label ch6_3_s1166:
     # Source scene 1166 (src L1280-1299): "You must have better ones" branch.
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
-    $ fade_fx("id(40)", new_music="t9")
+    $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_013"
     s "You must have better ones at home?"
     voice "ch6.3_h_017"
@@ -155,7 +155,7 @@ label ch6_3_s1166:
 label ch6_3_s1167:
     # Source scene 1167 (src L1301-1318): "See other shops" branch.
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
-    $ fade_fx("id(40)", new_music="t9")
+    $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_015"
     s "Wouldn't you like to see other shops too?{#ch6_3_d007}"
     voice "ch6.3_h_020"
@@ -169,7 +169,7 @@ label ch6_3_s1167:
 label ch6_3_s1168:
     # Source scene 1168 (src L1320-1360): buying the ring, CG, tail of the date.
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
-    $ fade_fx("id(40)", new_music="t9")
+    $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_017"
     s "Dad, give me this ring. Is this enough?"
     voice "ch6.3_h_021"
