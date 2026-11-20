@@ -6793,3 +6793,16 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   qa_routes 57/57 PASSED (after_placeholders.log). Оставшиеся 1484 заглушки —
   без доказанного имени, не подгонялись. RECORD: open_issues.md обновлён.
   Коммит выполняется.
+
+- Голоса sp_l1 (2026-11-20): расследование «почему без манифеста» —
+  77 voice-строк и 77 ogg на месте; `audio_converter check` RESULT: OK, потому
+  что классификация ok_ogg проверяется раньше unmapped. Причина отсутствия пар:
+  wav_source/ и метаданные ogg недоступны, JA-текст сцены 1699 не совпадает с
+  портом, поэтому по правилу «по id, не по тексту» пары не восстанавливаются.
+  Status: BLOCKED: NO SOURCE (не дефект движка). RECORD.
+
+- Выборочная ревалидация после 895 замен id(K) (2026-11-20):
+  qa_routes 57/57 PASSED; i18n_russian/japanese i18n_0000 PASS;
+  choice_matrix cv_0050/cv_0300/cv_0700 PASS; compile rc=0.
+  Полные 2.5-часовые прогоны choice/i18n не запускались (по заданию).
+  RECORD.

@@ -15,6 +15,8 @@
 
 ## B. Ассеты
 
+(2026-11-20) 895 заглушек id(K) заменены — см. коммит a042ea5; warnings 1198→303.
+
 | Проблема | Масштаб | Статус |
 |---|---|---|
 | Заглушки `id(K)` без имени в `references/image_id_map.csv` | 148 id без filename; **1 484** использования в скриптах; 895 с заполненным именем заменены 2026-11-20 | **FIXED 895** (`replace_bg_placeholders.py --apply`): warnings 1198→303, qa_routes 57/57 PASS; остальные 1484 — без доказанного имени, остаются `id(K)` |
@@ -41,7 +43,7 @@
 | Какой блок — тундэре, какой дэре: `README.txt` против контента глав 90/91 | PROVISIONAL/??? (§8 №10) |
 | `tndlEnd()`Scenario 1664 утеряна (NUL-порча в источнике — реально `tndl^@^@`) | **FIXED 2026-11-20** — хелпер `tndlEnd()` + `zero_tndl_done` добавлены; в порте возврат из extra делается `return` (эквивалент) |
 | Достижимость главы 21 | **FIXED** — route 4 → `ch21`, тест `route_endpoint_r4_ch21` PASS; старый ??? устарел |
-| `sp_l1` без пар `voice_name,voice_id` (77 строк) | OPEN — `wav_source/` нет в контейнере, voice_id доказательно не вывести; `audio_converter check` RESULT: OK (Entity check не считает extra) |
+| `sp_l1` без пар `voice_name,voice_id` (77 строк) | **BLOCKED: NO SOURCE** — wav_source/ и метаданные ogg отсутствуют, JA-текст сцены 1699 не совпадает с портом (правило «по id, не по тексту» запрещает сопоставление). 77 ogg на месте, игра работает; `audio_converter check` OK |
 | Инвентарь `routes.md` §5: нет таблиц глав 7–9 | PRESERVED — REFERENCE; детальная карта в `reports/qa/2026-11-20_route_map.md` |
 
 ## E. Уже исправлено в этой сессии (не проблемы)
