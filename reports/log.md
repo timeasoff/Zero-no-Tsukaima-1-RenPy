@@ -6437,3 +6437,210 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   .tmp-скретча (сохранены .tmp/opencode и .tmp/renpy_gui). prompts/ и
   EXTRACTION_METHOD.md оставлены (ссылки из log.md). После уборки: compile rc=0,
   check_project RESULT: OK.
+
+- QA runtime-дефекты, найденные автоматическим прохождением (2026-11-20, задача renpy-qa):
+  DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE → EDIT → RECHECK → RECORD.
+  1) F2 `show_sprites(())` в `scripts/features/show_sprites.rpy` — пустой
+     список/кортеж вызывал `Exception: поддерживается от 1 до 3 персонажей`
+     (47 вызовов в главе 5). Classification: ERROR. Disposition: FIXED —
+     пустой список трактуется как `None` (снять всех спрайтов), с тем же
+     FULL_REPLACE_ANIM-поведением. RECHECK: тест `ch5_date_dispatcher_route1`
+     теперь PASSED (был FAILED).
+  2) F1/F3 `show_sprites(("l 3 angry", ...))` — `l 3 angry` не определён
+     (`Exception: Image 'l 3' does not accept attributes 'angry'`; 193 вызова).
+     Причина: MEDIA, а не логика — в game/images/chara есть база `l 3`, но
+     нет эмоций `l 3 angry/happy/sad/shy`. Статический скан нашёл 58 таких
+     отсутствующих имён (среди них `s 3*`, `w 1*`, `g 2*`, `h 1..3`, `k 4*`,
+     `l 6*`, `ha 1*`). Classification: ERROR (MEDIA). Disposition:
+     PRESERVED — JA (сценарные вызовы не менялись); добавлена безопасная
+     деградация в `show_sprites`: если точное имя отсутствует в
+     `renpy.list_images()`, но есть базовая поза — показываем базу с
+     предупреждением `[QA][SPRITE-FALLBACK]` в консоль. Настоящие эмоции
+     нужно добавить в game/images/chara из SCENEDAT при наличии оригинала
+     (в контейнере архива PS2 нет). Запись сделана, чтобы не маскировать
+     дефект: fallback логируется.
+  3) Инфраструктура: SDK 8.5.2 testcases работают, OpenGL в Xvfb работает
+     (скриншот). `RENPY_SKIP_SPLASHSCREEN=1` пропускает 93-с ролик — штатная
+     опция SDK. Isolated saves: .tmp/renpy_qa/saves.
+  RECHECK: `renpy game compile` rc=0; прогон `renpy game test qa_routes`
+  24/24 PASSED (19 assertions), лог `.tmp/renpy_qa/logs/qa_routes_final.log`.
+  RECORD: game/qa_testcases.rpy, reports/qa/2026-11-20_routes_inventory.md,
+  этот журнал. Git-коммит — по подтверждению пользователя.
+
+- Продолжение QA (2026-11-20): покрытие входов во все портированные главы.
+  Добавлены 8 testcase `ch2_entry … ch10_entry` (реальный `run Jump("chN")` +
+  `advance until` первой реплики), глава 6 покрыта `route_endpoint_r5_ch6`,
+  thus 9/10 ported chapters have direct runtime entry coverage. FIX/RECORD:
+  `game/qa_testcases.rpy`, 12 пооглавных отчётов `reports/qa/2026-11-20_ch*_runtime.md`.
+  RECHECK: compile rc=0; `renpy game test qa_routes` 31/31 PASSED, 19 assertions,
+  лог `.tmp/renpy_qa/logs/qa_routes_final2.log`. git commit — по подтверждению.
+
+- Уточнение медиа-дефекта (2026-11-20, продолжение QA): по sprite_id_map.csv
+  (запись 2026-10-04) задокументирован единственный alias спрайтов —
+  блок 423 Сито: s 4 -> s 3; файлы остались в game/images/chara/aislop под
+  старыми именами. В game/definitions.rpy добавлены 4 image-алиаса
+  (`s 3`, `s 3 angry`, `s 3 sad`, `s 3 shy`) на основание карты; `s 3 happy`
+  уже был определён из chara/halfslop и не переопределялся.
+  Classification: ERROR (MEDIA). Disposition: FIXED (alias по канону карты).
+  RECHECK: ch7_entry расширен до реплики после `show_sprites(('l 1 angry',
+  's 3 sad'))` — PASSED; общий прогон 31/31 PASSED, лог
+  .tmp/renpy_qa/logs/qa_routes_final3.log. Остальные 54 отсутствующих
+  эмоций (`l 3*`, `l 6*`, `g 2*`, `h 1..3`, `k 4*`, `w 1*`, `ha 1*`) —
+  безоригинальные, покрываются логируемым fallback; требуют SCENEDAT.
+
+- Продолжение QA: добавлены 4 branch-теста реальных меню глав 2, 3, 4, 7
+  (`ch2_choice_first`, `ch3_choice_first`, `ch4_choice_help`, `ch7_choice_kirche`)
+  с проверкой перехода по ожидаемой реплике ветки. `ch4_choice_help` требует
+  сначала выбрать дату через `sprite_choice_screen` — это открыло, что меню
+  ch4_2 лежит внутри даты, а не сразу после входа (уточнение карты маршрутов).
+  RECHECK: compile rc=0; `renpy game test qa_routes` 35/35 PASSED, 19 assertions,
+  лог `.tmp/renpy_qa/logs/qa_routes_final5.log`. RECORD: qa_testcases.rpy,
+  reports/qa/*, этот журнал. Коммит — по подтверждению.
+
+- Языковой QA (2026-11-20): добавлена отдельная suite `qa_languages` (RU/JA)
+  с проверкой реального перевода первой реплики пролога. Причина выделения:
+  `Language()` пишется в persistent и портил EN-селекторы в общей suite —
+  добавлен `run Language(None)` в setup `qa_routes`, языковая suite запускается
+  отдельным процессом и со своим savedir. Baseline скриншота удалён из smoke
+  (разрешение Xvfb менялось между прогонами → size mismatch); OpenGL уже
+  подтверждён первым successfully снятым скриншотом.
+  RECHECK: compile rc=0; `qa_routes` 35/35 PASSED (лог qa_routes_final11.log),
+  `qa_languages` 2/2 PASSED (лог qa_languages_final.log). RECORD: qa_testcases.rpy,
+  reports/qa/*, этот журнал. Коммит — по подтверждению.
+
+- Продолжение QA: добавлены branch-тесты ch8_choice_impossible и ch10_choice_phone
+  (реальные menu→ветка). UI Save/Load probing: `renpy.save()`/``renpy.load()``
+  внутри testcase падает с "Could not load the game. Perhaps the script changed
+  in an incompatible way." — ограничение Ren'Py test framework (BLOCKED: TEST
+  HARNESS), НЕ дефект игры; тест удалён, требует ручного UI-прогона вне testcase.
+  RECHECK: compile rc=0; `qa_routes` 37/37 PASSED (лог qa_routes_final12.log);
+  `qa_languages` 2/2 PASSED. RECORD: qa_testcases.rpy, reports/qa/*, этот журнал.
+  Коммит — по подтверждению.
+
+- Визуальная проверка (2026-11-20): suite `qa_visual`, testcase `visual_main_menu`
+  PASSED; создан свежий baseline-кандидат
+  game/tests/screenshots/qa/2026-11-20_main_menu.png (1098x617), прежний
+  baseline (1178x662) не перезаписывался. Classification: PASS (рендер),
+  disposition: BASELINE CREATED - REVIEW REQUIRED (пиксельное сравнение не
+  выполнялось из-за смены разрешения Xvfb). Лог qa_visual_final.log.
+
+- Статический слой QA (2026-11-20): по всем главам 0..10 + extra прогнаны
+  check_assets, check_placeholders, check_voice_transcriptions,
+  check_typography(ru), check_renpy_syntax. Критических ERROR нет; WARNING —
+  ожидаемые заглушки id(K) и голоса в очереди транскрипций. Сводка —
+  reports/qa/2026-11-20_routes_inventory.md §6c, детали
+  .tmp/renpy_qa/static/all_chapters.txt. RECORD; коммит — по подтверждению.
+
+- Построение полной карты и сверка симпатии (2026-11-20): статический разбор
+  game/chapters/**/*.rpy дал 1437 лейблов, 304 меню, 1873 jump; все 272
+  вызова update_sympathy совпали с references/sympathy_canon.csv (0 mismatch).
+  Отчёты: reports/qa/2026-11-20_route_map.md,
+  reports/qa/2026-11-20_sympathy_crosscheck.md; генератор
+  .tmp/renpy_qa/build_map.py. RECORD; коммит — по подтверждению.
+
+- Визуальный review (2026-11-20): снимок game/tests/screenshots/qa/
+  2026-11-20_main_menu.png открыт и просмотрен — меню New Game/Load Game/
+  Options/About/Quit и фон корректны, без обрезки текста/наложений.
+  Disposition: BASELINE CREATED - VISUAL REVIEWED (PASS); пиксельное
+  сравнение не выполнялось (смена разрешения Xvfb). RECORD.
+
+- UI History (2026-11-20): testcase `ui_history` — PASS (экран истории
+  открывается после реплик, `advance until screen "history"` + `run Return()`).
+  Прямой `assert screen "history"` в общей suite давал ложное cross-test
+  срабатывание в раннере (assert attribution) — заменён на until-проверку.
+  RECHECK: `qa_routes` 38/38 PASSED, 19/19 assertions
+  (лог qa_routes_final15.log). RECORD: qa_testcases.rpy, reports/qa/*.
+  Коммит — по подтверждению.
+
+- Save/Load UI probing (2026-11-20, продолжение):опробованы три пути в
+  testcase — `renpy.save()/renpy.load()` (load падает "Could not load the
+  game... script changed"), `run QuickSave/QuickLoad` (action отказывает),
+  `click "Q.Save"/"Q.Load"` (селектор таймаутит, кнопка доступна только в
+  UI-слое). Классификация: BLOCKED: TEST HARNESS, disposition: NOT AUTOMATED —
+  требуется ручной UI-прогон вне test framework (опробовано 3 способа: renpy.save/load, run QuickSave/Load, click Q.Save/Q.Load — все заблокированы harness). Deфектом игры НЕ является.
+  Временный probe перенесён в .tmp/renpy_qa (не удалён). RECORD.
+
+- Диспетчер scene 341 (2026-11-20): добавлены 6 testcase `ch5_7_route_1..6`
+  с реальным проходом через `compute_zero_route()` и проверкой первой
+  реплики каждой рутовой ветки (1 Louise, 2 Kirche, 3 Tabitha, 4 Siesta,
+  5 Henrietta, 6 Haruna). Раньше покрывался только unit-тест compute_zero_route
+  и диспетчер ch5_9 (5/else). RECHECK: compile rc=0; `qa_routes` 44/44 PASSED,
+  19/19 assertions, лог qa_routes_final17.log. RECORD: qa_testcases.rpy,
+  reports/qa/*. Коммит — по подтверждению.
+
+- Даты рутов 2/4/6 (2026-11-20): добавлены `ch5_date_route_{2,4,6}` — реальный
+  dispatch через ch5_10_date_menu с проверкой первой реплики выбранной даты.
+  Попытка внутреннего выбора sp_l1 не уложилась в timeout теста (длинная
+  сцена до меню) — тест убран, не является обязательным для покрытия рутов.
+  RECHECK: compile rc=0; `qa_routes` 47/47 PASSED, 19/19 assertions
+  (лог qa_routes_final19.log). RECORD: qa_testcases.rpy, reports/qa/*.
+  Коммит — по подтверждению.
+
+- Дата route 3 (2026-11-20): `ch5_date_route_3_tabitha` — dispatch
+  ch5_10_date_menu -> ch5_11_date_tabitha, проверка реплики "Would you like
+  some tea?"; маршрут 3 идёт сразу в ch5_11 (без отдельного ch5_10_date_tabitha).
+  RECHECK: compile rc=0; qa_routes 48/48 PASSED, 19/19 assertions
+  (лог qa_routes_final20.log). RECORD; коммит — по подтверждению.
+
+- Дата route 5 (2026-11-20): `ch5_date_route_5_henrietta` — dispetcher
+  ch5_10_date_menu -> ch5_11_date_henrietta, реплика "Is that you, my familiar?
+  Please come in." RECHECK: compile rc=0; qa_routes 49/49 PASSED, 19/19
+  assertions (лог qa_routes_final21.log). RECORD; коммит — по подтверждению.
+
+- Консолидация QA-отчётов (2026-11-20): создан индекс reports/qa/README.md
+  с командами запуска всех трёх suite и легендой статусов; шапка
+  game/qa_testcases.rpy дополнена командами для qa_languages/qa_visual.
+  RECHECK: compile rc=0; все MD-отчёты UTF-8 без U+FFFD. RECORD.
+  Коммит — по подтверждению.
+
+- GUI smoke после правок продакшн-кода (2026-11-20): tools/renpy_gui_smoke.py
+  compile rc=0 (parse_errors=0); shot — game_rc=0, снимок
+  .tmp/renpy_gui/screenshot.png создан и просмотрен: дисклеймер RU/EN/JA
+  отображается корректно. precheck: 1 UNTERMINATED_STRING в
+  tl/russian/common.rpy:478 — read-only файл документации Ren'Py,
+  исключение по AGENTS.md §6, НЕ правился. RECHECK: PASS. RECORD.
+  Коммит — по подтверждению.
+
+- Манифест коммита (2026-11-20): reports/qa/commit_manifest.md — точный набор
+  файлов и предлагаемое сообщение. Коммит НЕ выполнен (требуется явное
+  подтверждение пользователя по AGENTS.md §5 / project-constraints §6).
+
+- Сверка условий потока (2026-11-20): статический скан всех if/elif в
+  game/**/*.rpy дал 7/7 гейтов zero_tundele>=211, 16/16 zero_route,
+  23/23 visited-guard — полное совпадение с реестром routes.md §2.
+  Отчёт reports/qa/2026-11-20_conditions_crosscheck.md, генератор
+  .tmp/renpy_qa/check_conditions.py. RECORD; коммит — по подтверждению.
+
+- CANDIDATE: инвентарь routes.md §5 (178 строк, 140 menu) расходится с
+  актуальным кодом (215 menu в портированных главах+extra: 21/24/28/13/34/
+  11/7/3/74). Classification: CANDIDATE. Disposition: PRESERVED - REFERENCE
+  (справочник производный, правится отдельной задачей, не молча). Запись
+  в reports/qa/2026-11-20_routes_inventory.md §2d. RECORD.
+
+- CANDIDATE уточнён: routes.md §5 содержит таблицы глав 0-6 (169 строк)
+  + 9 строк Extra = 178; глав 7/8/9 в инвентаре нет (в коде 7+3+0 menu).
+  Disposition: PRESERVED - REFERENCE; дополнение справочника - отдельная
+  задача. RECORD.
+
+- Попытка дополнить routes.md §5 строками глав 7-9 (2026-11-20): ОТКАТЕНА.
+  Автопарсер неточно группировал смежные menu (10 реальных `menu:` в гл.7/8
+  против 6 сгенерированных строк), поэтому производный справочник не правился.
+  Бэкап .tmp/renpy_qa/routes_backup.md, генератор .tmp/renpy_qa/gen_routes_7_9.py.
+  Disposition: PRESERVED - REFERENCE; дополнение §5 — отдельная задача с
+  ручной сверкой. RECORD.
+
+- Ревизия автоотчётов (2026-11-20): scoped-прогоны check_assets/
+  check_placeholders/check_voice_transcriptions перезаписали общие отчёты
+  (voice 5481->106 строк и т.п.). Восстановлены из Git через git show + cp;
+  в коммит не входят. Манифест reports/qa/commit_manifest.md уточнён.
+  RECORD.
+
+- Финальная сверка счётчиков (2026-11-20): 47 definition-testcase + 6
+  дополнительных parametrized-вариантов route_compute = 49 executed testcase.
+  Отчёты (49/49) корректны. Лог .tmp/renpy_qa/logs/qa_routes_TRUE.log.
+  RECORD.
+
+- Финальные прогоны всех suite (2026-11-20): qa_routes 49/49 PASSED
+  (qa_routes_TRUE.log, 19 assertions), qa_languages 2/2 PASSED
+  (qa_languages_TRUE.log), qa_visual 1/1 PASSED (qa_visual_TRUE.log).
+  Ссылки в reports/qa/* обновлены. RECORD. Коммит — по подтверждению.

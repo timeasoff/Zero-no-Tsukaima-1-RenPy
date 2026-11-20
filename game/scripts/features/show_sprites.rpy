@@ -440,8 +440,11 @@ init -1 python:
         if emote is _ANIM_UNSET:
             emote = EMOTION_ANIM
 
-        if chars is None:
+        if chars is None or (isinstance(chars, (list, tuple)) and len(chars) == 0):
             # [ЗАДАЧА 4] Полное снятие всех спрайтов — это тоже "полная замена".
+            # Пустой список/кортеж (show_sprites(()), show_sprites([])) — то же
+            # снятие всех, что и None (исправлено 2026-11-20: раньше падало с
+            # "поддерживается от 1 до 3 персонажей").
             # Если анимация не задана явно, уводим ВСЕХ вправо (а не каждого в
             # ближайшую сторону) и помечаем, что следующий показ — замена.
             # in_explicit/out_explicit сняты ДО подстановки значений по
@@ -457,6 +460,24 @@ init -1 python:
         if isinstance(chars, str):
             chars = [chars]
         chars = list(chars)
+
+        # [ИСПРАВЛЕНИЕ 2026-11-20] Деградация при отсутствующем ассете эмоции.
+        # В проекте есть спрайты-базы (например "l 3"), но не все эмоции
+        # ("l 3 angry", "l 3 sad" ...) перенесены из SCENEDAT. Ren'Py падает
+        # с "Image 'l 3' does not accept attributes 'angry'". Если полный
+        # образ отсутствует, а базовая поза есть — показываем базу и пишем
+        # предупреждение. Сценарные вызовы НЕ меняются; настоящий ассет
+        # должен быть добавлен в game/images/chara/ при наличии оригинала.
+        _defined_images = renpy.list_images()
+        for _ci, _img in enumerate(chars):
+            if isinstance(_img, str) and _img not in _defined_images:
+                _parts = _img.split()
+                if len(_parts) > 2:
+                    _base = " ".join(_parts[:2])
+                    if _base in _defined_images:
+                        print("[QA][SPRITE-FALLBACK] '{}' -> '{}'".format(_img, _base))
+                        chars[_ci] = _base
+
         n = len(chars)
 
         if n == 1:

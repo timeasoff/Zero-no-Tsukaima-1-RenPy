@@ -241,3 +241,12 @@ define audio.close_door = "audio/sfx/close_door.ogg"
 define audio.open_door = "audio/sfx/open_door.ogg"
 define audio.read = "audio/sfx/read.ogg"
 
+
+# ==== ALIAS SPRITE: блок 423 (Saito) s 4 -> s 3 ====
+# По sprite_id_map.csv (2026-10-04) блок 423 переименован s 4 -> s 3,
+# но файлы в game/images/chara/aislop/ остались под старыми именами.
+# `s 3 happy` уже определён из chara/halfslop — не переопределяем.
+image s 3 = "chara/aislop/s 4.webp"
+image s 3 angry = "chara/aislop/s 4 angry.webp"
+image s 3 sad = "chara/aislop/s 4 sad.webp"
+image s 3 shy = "chara/aislop/s 4 shy.webp"

@@ -1221,6 +1221,6 @@
 - I1 ch17: strings=239 source_talk=282 (gap expected)
 - I1 ch18: strings=548 source_talk=589 (gap expected)
 - I1 ch20: strings=162 source_talk=162
-- image map: ids=313 named=148 open=165 | placeholders=2377 in 93 file(s)
-- labels=1444 rpy=165 strings(strict=17570) tl_old=japanese:18079,russian:18106
+- image map: ids=313 named=148 open=165 | placeholders=2379 in 94 file(s)
+- labels=1444 rpy=166 strings(strict=17570) tl_old=japanese:18079,russian:18106
 
