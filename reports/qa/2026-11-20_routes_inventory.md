@@ -151,7 +151,7 @@ WARNING — ожидаемые: незаполненные `id(K)`-заглуш�
 ## 7. Не проверено / ограничения
 
 - Руты 1,2,3,4,6 — подключены к главам 17/13/25/21/10 (2026-11-20) и покрыты real endpoint-тестами; температуры и даты пройдены.
-- Extra chapter_90 (тундэре) и слоты 1–5 chapter_91 (дэре) — OPEN (не подключены к гейтам; в коде есть `sp90.rpy`/`sp91.rpy`/`sp_d1.rpy`).
+- Extra chapter_90 (тундэре) и слоты 1–5 chapter_91 (дэре) — подключены к 7 гейтам 2026-11-20 (`tndl_call_extra`); покрыто тестами `ch1_extra_slot1_dere`, `ch1_extra_tun_slot0`.
 - RU/JA-перевод проверены отдельной suite `qa_languages` (2/2 PASS). Звук (sdl dummy) не проверялся; визуальный baseline создан, требует ручного просмотра.
 - Save/Load в runtime-тесте — BLOCKED: TEST HARNESS (`renpy.load()`.after save in testcase → "Could not load the game"); нужен ручной UI-прогон.
 

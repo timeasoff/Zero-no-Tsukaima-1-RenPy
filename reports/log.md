@@ -6764,3 +6764,9 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   7 assertions (лог i18n_live2.log). Негативный probe (EN-assert в RU-режиме)
   FAIL — EN-фолбэк не происходит. RECORD: reports/qa/2026-11-20_i18n_live_check.md.
   Коммит выполняется.
+
+- Аудит остаточных проблем (2026-11-20): reports/qa/2026-11-20_open_issues.md.
+  Главные: 25494/31796 диалогов и 741/989 вариантов без tl-пары (EN-fallback),
+  148 id без filename / 1484 заглушек, 77 NO AUDIO, 8811 неотмеченных голосов,
+  Save/Load BLOCKED, звук/пиксель не проверены, канонные OPEN из routes.md §8.
+  Исправлены устаревшие формулировки про extra-гейты в 3 QA-отчётах. RECORD.
