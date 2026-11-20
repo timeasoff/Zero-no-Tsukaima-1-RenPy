@@ -6828,3 +6828,19 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   Classification: ERROR (MEDIA mapping). Disposition: OPEN — ждём реальное имя
   комнаты от пользователя, затем правка CSV + повторный apply. RECORD:
   reports/qa/2026-11-20_id65_error.md.
+
+- Визуальная перепроверка image id (2026-11-20): id 85 (оригинал
+  ps2_source/IMAGES/by_id/85.png) — комната со столом и красным полом, НЕ forest.
+  Ложное соответствие убрано из by_id.md (85 -> ""). id 16 (round table/fireside)
+  совпадает с bg/room.webp — верно. id 65/67 — спальня (ложное library), уже
+  помечено в reports/qa/2026-11-20_id65_error.md. Старая пиксельная сверка в
+  image_id_map.csv ненадёжна — требуется визуальная проверка пользователя.
+  RECORD.
+
+- КОРРЕКЦИЯ i18n-аудита (2026-11-20): прежняя цифра «25 494 диалога и 741
+  вариант без tl-пары» была ошибкой парсера (voice "…" считался диалогом).
+  По методу tools/check_project.py (E4/E5) + подсчёту по объявленным
+  говорящим: 17 513 переводимых строк, RU 17 513/17 513, JA 17 513/17 513,
+  E4/E5 = 0. W1 = 303 stale keys (не блокируют). Live-тест qa_i18n_live 4/4 PASS.
+  Отчёты 2026-11-20_i18n_coverage.md, _i18n_dialog_coverage.md и open_issues.md
+  переписаны. RECORD; коммит выполняется.
