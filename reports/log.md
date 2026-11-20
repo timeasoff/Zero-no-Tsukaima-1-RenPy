@@ -6684,3 +6684,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   переведены на game_end. RECHECK: compile rc=0; qa_routes 53/53 PASSED
   (routes_fixed.log), qa_languages 2/2, qa_visual 1/1; grep 'jump attention'
   = 1 вхождение. RECORD. Коммит выполняется по прямому указанию пользователя.
+
+- Актуализация references/routes.md (2026-11-20, по запросу пользователя):
+  §0 — все главы 0–28 помечены ✅ портировано (вместо «⬜ пусто»); §3.2 —
+  dispetcher ch5_11_scene_343 подключён к ch17/ch13/ch25/ch21/ch6/ch10,
+  добавлено описание единого game_end→attention; §5/§6/§7 заголовки и
+  TOC — про ported статус; §8 п.5 FIXED, добавлен п.12.
+  Бэкап .tmp/renpy_qa/routes_before_actualize.md, генератор
+  .tmp/renpy_qa/update_routes.py. RECORD; коммит выполняется.
