@@ -6749,3 +6749,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   (EN-fallback). Negative probe подтвердил, что assert переведённого текста
   корректно ловит расхождение языка. RECHECK: compile rc=0; i18n_0000 RU/JA PASS.
   RECORD; коммит выполняется.
+
+- i18n-проверка ВСЕХ диалогов (2026-11-20): tools/qa_generate_i18n_dialogs.py
+  (scan/gen) — 31796 диалоговых строк, 6302 с tl-парой RU/JA, 25494 без пары
+  (EN-fallback). Сгенерировано 62 файла по главам × 2 языка (qa_i18n_dialog_<lang>_ch<N>),
+  6302 testcase на язык. Каждый: run Language -> Jump(label) -> advance until
+  переведённого текста -> assert перевода. Негативный probe (JA-текст в RU)
+  FAIL — тест различает язык. RECHECK: compile rc=0; d_0000 RU/JA PASS.
+  Stale-файл chattention.rpy.rpy перенесён в .tmp. RECORD; коммит выполняется.
