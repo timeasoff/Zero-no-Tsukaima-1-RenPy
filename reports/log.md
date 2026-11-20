@@ -6806,3 +6806,9 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   choice_matrix cv_0050/cv_0300/cv_0700 PASS; compile rc=0.
   Полные 2.5-часовые прогоны choice/i18n не запускались (по заданию).
   RECORD.
+
+- Список неизвестных image id (2026-11-20): reports/qa/2026-11-20_unknown_image_ids.md
+  — 156 id без filename, реально используемых в скриптах: 21 bg (709 uses),
+  135 cg (775 uses), 1 chara (id 787, 7 uses); топ: id 54/41/43/35/50 bg.
+  Сопоставление требует PS2-оригинала (вне контейнера) — не подбиралось.
+  RECORD.
