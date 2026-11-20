@@ -6812,3 +6812,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   135 cg (775 uses), 1 chara (id 787, 7 uses); топ: id 54/41/43/35/50 bg.
   Сопоставление требует PS2-оригинала (вне контейнера) — не подбиралось.
   RECORD.
+
+- Полная копия оригиналов (2026-11-20): все 1038 PNG из ps2_source/IMAGES
+  скопированы в ps2_source/IMAGES/by_id/<decimal_id>.png (медиа, не в git).
+  Ранее было 64 — пропуск из-за фильтра только по CSV. Полный список
+  неопределённых id: reports/qa/2026-11-20_all_unknown_ids.md — 153 id,
+  55 с PNG. id 161/190/182/43 физически отсутствуют в ps2_source/IMAGES
+  (проверено по hex 0xA1/0xBE/0xB6/0x2B) — для них только jump-лейблы.
+  RECORD.
