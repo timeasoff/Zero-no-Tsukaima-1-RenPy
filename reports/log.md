@@ -6820,3 +6820,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   55 с PNG. id 161/190/182/43 физически отсутствуют в ps2_source/IMAGES
   (проверено по hex 0xA1/0xBE/0xB6/0x2B) — для них только jump-лейблы.
   RECORD.
+
+- Ошибка справочника image_id_map (2026-11-20, по визуальной проверке
+  пользователя): id 65/66/67 — спальня с кроватью (три варианта света), а не
+  library/library_night. Строки 65/67 в CSV неверны (ложная пиксельная сверка).
+  Original PNG: ps2_source/IMAGES/by_id/65.png,66.png,67.png.
+  Classification: ERROR (MEDIA mapping). Disposition: OPEN — ждём реальное имя
+  комнаты от пользователя, затем правка CSV + повторный apply. RECORD:
+  reports/qa/2026-11-20_id65_error.md.
