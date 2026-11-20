@@ -167,7 +167,7 @@ label yard_ch2_4:
 
 label classroom_ch2_4:
     # ==== SCENE 1271 ====
-    $ fade_fx("classroom_evening", new_music="t8", sprites="s 2")
+    $ fade_fx("classroom_evening", new_music="t8", sprites=("s 2",))
 
     voice "ch2.5_s_069"
     s "Looks like there's no particular damage here. ...Hey, Tabitha's here."

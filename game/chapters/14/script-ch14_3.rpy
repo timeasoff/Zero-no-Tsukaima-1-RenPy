@@ -1069,7 +1069,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     # → next scene 619
     jump ch14_4
 

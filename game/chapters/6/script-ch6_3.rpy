@@ -201,7 +201,7 @@ label ch6_3_s1168:
     # [SE stop][BGM stop=1000][SPRITE/BG hide][EVENT_CG hide][WAIT waitTime skipped]
     stop music fadeout 1.0
     # [COFFEE → $ pause(1.0), AGENTS.md §6; not ported literally]
-    $ pause(1.0)
+    pause 1.0
     # 【デート進行】→ next scene 375 = chapter_08 core (chapter 7): хук на
     # script-ch7_1.rpy (label ch7), установлен при портировании части 3 главы 7.
     jump ch7

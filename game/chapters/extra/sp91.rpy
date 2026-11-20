@@ -1651,7 +1651,7 @@ label sp91_scene_1740:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1741:
@@ -1887,7 +1887,7 @@ label sp91_scene_1748:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1749:
@@ -2151,7 +2151,7 @@ label sp91_scene_1756:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1757:
@@ -2401,7 +2401,7 @@ label sp91_scene_1764:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1765:
@@ -2691,7 +2691,7 @@ label sp91_scene_1772:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1773:
@@ -2987,7 +2987,7 @@ label sp91_scene_1780:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1781:
@@ -3300,7 +3300,7 @@ label sp91_scene_1788:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1789:
@@ -3696,7 +3696,7 @@ label sp91_scene_1796:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1797:
@@ -4042,7 +4042,7 @@ label sp91_scene_1804:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1805:
@@ -4457,7 +4457,7 @@ label sp91_scene_1812:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1813:
@@ -4778,7 +4778,7 @@ label sp91_scene_1820:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1821:
@@ -5135,7 +5135,7 @@ label sp91_scene_1828:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1829:
@@ -5548,7 +5548,7 @@ label sp91_scene_1836:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1837:
@@ -5830,7 +5830,7 @@ label sp91_scene_1844:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1845:
@@ -6126,7 +6126,7 @@ label sp91_scene_1852:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     return
 
 label sp91_scene_1853:

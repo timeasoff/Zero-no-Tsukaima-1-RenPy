@@ -901,7 +901,7 @@ label date_louise_ch4_6:
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)
-    $ pause(1.0)
+    pause 1.0
 
     # [移動] → next(269): сцена 269 — глава 5, НЕ портируется
     return
@@ -1179,7 +1179,7 @@ label date_siesta_ch4_6:
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)
-    $ pause(1.0)
+    pause 1.0
 
     # [移動] → next(269): сцена 269 — глава 5, НЕ портируется
     return
@@ -1460,7 +1460,7 @@ label date_haruna_ch4_6:
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)
-    $ pause(1.0)
+    pause 1.0
 
     # [移動] → next(269): сцена 269 — глава 5, НЕ портируется
     return
@@ -1839,7 +1839,7 @@ label date_henrietta_ch4_6:
     # [BG hide]
     $ fade_fx("black")
     # [COFFEE] → pause(1.0)
-    $ pause(1.0)
+    pause 1.0
 
     # [移動] → next(269): сцена 269 — глава 5, НЕ портируется
     return

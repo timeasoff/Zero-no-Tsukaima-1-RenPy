@@ -338,7 +338,7 @@ label ch26_5_scene_1223:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     # → next scene 972
     jump ch27
 

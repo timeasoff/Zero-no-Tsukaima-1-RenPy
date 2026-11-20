@@ -4,7 +4,7 @@
 
 label ch2_2:
     # ==== SCENE 76 ====
-    $ fade_fx("classroom", sprites="c 1")
+    $ fade_fx("classroom", sprites=("c 1",))
 
     voice "ch2.2_c_001"
     c "Now then, let's begin today's lesson. Hmm, now where was it we left off last time?"
@@ -150,7 +150,7 @@ label hallway_ch2_2:
 
 label l_room_ch2_2:
     # ==== SCENE 82 ====
-    $ fade_fx("hallway", new_music="t10", sprites="s 1")
+    $ fade_fx("hallway", new_music="t10", sprites=("s 1",))
 
     play sound knock_door
     pause(1)
@@ -253,7 +253,7 @@ label l_room_ch2_2:
 
     play sound open_door
 
-    $ fade_fx("louise_room", new_music="t29", sprites="si 1 angry")
+    $ fade_fx("louise_room", new_music="t29", sprites=("si 1 angry",))
     voice "ch2.2_si_002"
     si "Haruna-san, how are you feeling? W-wait, why on earth is Saito-san here!?"
 
@@ -403,7 +403,7 @@ label derf_ch2_2:
     # дверь: Сайто уходит от Харуны — open_door
     call open_door("left") from _call_open_door_7
 
-    $ fade_fx("hallway", sprites="s 3 sad")
+    $ fade_fx("hallway", sprites=("s 3 sad",))
     th "I ended up taking quite a while. This might be more than just skipping a meal."
 
     jump back_class_ch2_2

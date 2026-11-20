@@ -739,7 +739,7 @@ label ch25_3_scene_1218:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     # → next scene 934
     jump ch26
 

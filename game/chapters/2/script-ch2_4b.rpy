@@ -176,7 +176,7 @@ label hallway_ch2_4:
 
 label kitchen_ch2_4:
     # ==== SCENE 1261 ====
-    $ fade_fx("kitchen_evening", new_music="t6", sprites="s 2")
+    $ fade_fx("kitchen_evening", new_music="t6", sprites=("s 2",))
 
     voice "ch2.5_s_022"
     s "Looks like there's nothing particularly wrong here..."

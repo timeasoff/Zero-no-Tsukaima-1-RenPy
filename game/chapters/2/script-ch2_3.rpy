@@ -5,7 +5,7 @@
 
 label ch2_3:
     # ==== SCENE 90 ====
-    $ fade_fx("classroom", sprites="c 1")
+    $ fade_fx("classroom", sprites=("c 1",))
 
     voice "ch2.3_c_001"
     c "Now then, let's get back to our discussion."
@@ -393,7 +393,7 @@ label ch2_3_after:
     voice "ch2.3_s_021"
     s "Looks like that explosion just now was this one's doing."
 
-    $ fade_fx("yard", sprites="k 1 angry")
+    $ fade_fx("yard", sprites=("k 1 angry",))
     voice "ch2.3_k_028"
     k "I doubt she's one of Louise's kind, so I'd say she's a Fire user."
 

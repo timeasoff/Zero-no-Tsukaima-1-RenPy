@@ -1066,7 +1066,7 @@ label ch21_3_scene_1208:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     # → next scene 806
     jump ch22
 

@@ -138,7 +138,7 @@ label l_room_ch2_5:
 
 label kirche_room_ch2_5:
     # ==== SCENE 1286 ====
-    $ fade_fx("hallway_night", new_music="t7", sprites="s 1")
+    $ fade_fx("hallway_night", new_music="t7", sprites=("s 1",))
     play sound knock_door
 
     voice "ch2.5_s_129"
@@ -155,7 +155,7 @@ label kirche_room_ch2_5:
 
     play sound open_door
 
-    $ fade_fx("bg kirche_room_night", sprites="k 3")
+    $ fade_fx("bg kirche_room_night", sprites=("k 3",))
 
     play sound close_door
 
@@ -321,7 +321,7 @@ label kirche_room_ch2_5:
 
     play sound open_door
 
-    $ fade_fx("hallway_night", sprites="s 1 sad")
+    $ fade_fx("hallway_night", sprites=("s 1 sad",))
 
     play sound close_door
 
@@ -333,7 +333,7 @@ label kirche_room_ch2_5:
 
 label tabitha_room_ch2_5:
     # ==== SCENE 1291 ====
-    $ fade_fx("hallway_night", new_music="t8", sprites="s 1")
+    $ fade_fx("hallway_night", new_music="t8", sprites=("s 1",))
     play sound knock_door
 
     voice "ch2.5_s_150"
@@ -353,7 +353,7 @@ label tabitha_room_ch2_5:
 
     play sound open_door
 
-    $ fade_fx("bg tabitha_room_night", sprites="t 3")
+    $ fade_fx("bg tabitha_room_night", sprites=("t 3",))
 
     play sound close_door
 
@@ -513,7 +513,7 @@ label tabitha_room_ch2_5:
 
     play sound open_door
 
-    $ fade_fx("hallway_night", sprites="s 3 sad")
+    $ fade_fx("hallway_night", sprites=("s 3 sad",))
 
     play sound close_door
 

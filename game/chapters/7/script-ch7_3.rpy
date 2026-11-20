@@ -724,6 +724,6 @@ label ch7_3_s1169:
     $ fade_fx("black")
     # [WAIT       waitTime(1000, true)] — не портируется
     # [COFFEE     coffee()] — не реализована → пауза
-    $ pause(1.0)
+    pause 1.0
     # [移動] → next(405) — сцена 405 = начало главы 8 (script-ch8_1.rpy).
     jump ch8

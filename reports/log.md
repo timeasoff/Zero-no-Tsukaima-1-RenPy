@@ -6720,3 +6720,13 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   итого 76/76 PASSED, 26 assertions; check_project OK, syntax OK,
   GUI smoke compile+shot OK. Отчёт reports/qa/2026-11-20_full_run.md,
   логи .tmp/renpy_qa/logs/FULL_*. RECORD; коммит — по подтверждению.
+
+- Настоящий end-to-end walkthrough (2026-11-20): game/qa_e2e.rpy, suite qa_e2e,
+  250 итераций без Jump — от New Game до "Congratulations!!!" (game_end).
+  Результат 250/250 PASSED, 1 assertion (финал достигнут), лог
+  .tmp/renpy_qa/logs/e2e_full11.log (~6.5 мин). Найдены и исправлены реальные
+  дефекты: 46x `$ pause(1.0)` → `pause 1.0`; 20x `sprites="..."` → кортеж;
+  fallback в scene_fx для отсутствующих эмоций; флакер ch5_7_route_4.
+  RECHECK: compile rc=0; qa_routes 55/55, qa_all_chapters 18/18, qa_languages 2/2,
+  qa_visual 1/1; check_project OK. RECORD: reports/qa/2026-11-20_e2e_walkthrough.md.
+  Коммит — по подтверждению.

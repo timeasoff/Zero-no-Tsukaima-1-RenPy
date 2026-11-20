@@ -256,8 +256,17 @@ init -1 python:
             return 1
 
         new_state = {}
+        _defined_images = renpy.list_images()
         for s in sorted(layout.keys(), key=_order_key):
             img = layout[s]
+            # Деградация при отсутствующей эмоции (как в show_sprites):
+            # "l 3 angry" -> "l 3", если базовая поза определена.
+            if isinstance(img, str) and img not in _defined_images:
+                _parts = img.split()
+                if len(_parts) > 2 and " ".join(_parts[:2]) in _defined_images:
+                    img = " ".join(_parts[:2])
+                    layout[s] = img
+                    bt = img.split()[0]
             bt = base_tags[s]
             tag = bt if tag_counts[bt] == 1 else (bt + "__" + s)
             store._sprite_z += 1

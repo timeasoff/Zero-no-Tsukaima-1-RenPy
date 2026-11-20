@@ -12,7 +12,7 @@ label ch2_4:
     $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t17")
     $ fade_fx("ak_appear", type="cg", duration=1.0, window_hide=False)
     $ fade_fx("ak_sky", type="cg", duration=1.0, window_hide=False)
-    $ fade_fx("yard", new_music="t26", sprites="s 4 angry")
+    $ fade_fx("yard", new_music="t26", sprites=("s 4 angry",))
 
     voice "ch2.4_s_001"
     s "Damn it! The bomb user got away...!? Nowhere in sight."
@@ -106,7 +106,7 @@ label ch2_4:
     voice "ch2.4_l_008"
     l "What!? Wait, a patrol, what?"
 
-    $ fade_fx("hallway_down_evening", sprites="s 1")
+    $ fade_fx("hallway_down_evening", sprites=("s 1",))
     th "Now then. Even if I patrol, where should I start?"
 
     # Выбор локации (【移動】, сцена 100): карта-цикл. Контент локаций —
@@ -416,7 +416,7 @@ label ch2_4_dinner:
     voice "ch2.4_si_011"
     si "...!?"
 
-    $ fade_fx("louise_room_night", new_music="t29", sprites="l 3 angry")
+    $ fade_fx("louise_room_night", new_music="t29", sprites=("l 3 angry",))
     voice "ch2.4_l_026"
     l "W-wait a minute!? Saito! What do you think you're doing!?"
 

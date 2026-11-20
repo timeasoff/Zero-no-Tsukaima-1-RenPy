@@ -10,7 +10,7 @@ default ch2_5_visited = set()
 
 label ch2_5:
     # ==== SCENE 115 ====
-    $ fade_fx("louise_room_night", new_music="t19", sprites="s 1 sad")
+    $ fade_fx("louise_room_night", new_music="t19", sprites=("s 1 sad",))
 
     voice "ch2.5_s_176"
     s "Louise... What happened, anyway?"
@@ -422,7 +422,7 @@ label ch2_5_after:
     voice "ch2.5_ha_046"
     ha "...Sigh. Why is Hiraga-kun so kind to everyone, anyway?"
 
-    $ fade_fx("hallway_night", new_music="t19", sprites="s 1")
+    $ fade_fx("hallway_night", new_music="t19", sprites=("s 1",))
 
     th "Well then. I said all that, but where did Louise run off to?"
 

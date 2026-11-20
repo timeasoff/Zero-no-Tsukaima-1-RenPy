@@ -302,7 +302,7 @@ label ch2:
     voice "ch2_ha_005"
     ha "Hiraga-kun...{#hiraga}"
 
-    $ fade_fx("louise_room", sprites="m 3 sad")
+    $ fade_fx("louise_room", sprites=("m 3 sad",))
     $ show_sprites("m 3 sad")
     voice "ch2_m_006"
     m "You're the lowest..."
