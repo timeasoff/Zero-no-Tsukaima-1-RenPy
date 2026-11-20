@@ -4,6 +4,8 @@
 label sp_d1:
     $ tndl(None)
     $ show_sprites(None)
+    return
+
 
 label sp_d1_scene_1700:
 
@@ -36,6 +38,8 @@ label sp_d1_scene_1700:
             jump sp_d1_scene_1726
         "I refuse, absolutely.{#sp_d1_c_1700_1727}":
             jump sp_d1_scene_1727
+    return
+
 label sp_d1_scene_1725:
 
     # [BGM      bgm      play=+4]
@@ -72,6 +76,8 @@ label sp_d1_scene_1725:
 
     # → next scene 1728
     jump sp_d1_scene_1728
+    return
+
 
 label sp_d1_scene_1726:
 
@@ -109,6 +115,8 @@ label sp_d1_scene_1726:
 
     # → next scene 1728
     jump sp_d1_scene_1728
+    return
+
 
 label sp_d1_scene_1727:
 
@@ -155,6 +163,8 @@ label sp_d1_scene_1727:
 
     # → next scene 1728
     jump sp_d1_scene_1728
+    return
+
 
 label sp_d1_scene_1728:
 
@@ -251,6 +261,8 @@ label sp_d1_scene_1728:
             jump sp_d1_scene_1730
         "A-Ahh, aaahn!{#sp_d1_c_1728_1731}":
             jump sp_d1_scene_1731
+    return
+
 label sp_d1_scene_1729:
 
     # [BGM      bgm      play=+4]
@@ -296,6 +308,8 @@ label sp_d1_scene_1729:
     $ dissolve_fx("id(179)")
     # → next scene 1732
     jump sp_d1_scene_1732
+    return
+
 
 label sp_d1_scene_1730:
 
@@ -346,6 +360,8 @@ label sp_d1_scene_1730:
     $ dissolve_fx("id(179)")
     # → next scene 1732
     jump sp_d1_scene_1732
+    return
+
 
 label sp_d1_scene_1731:
 
@@ -366,6 +382,8 @@ label sp_d1_scene_1731:
 
     # → next scene 1732
     jump sp_d1_scene_1732
+    return
+
 
 label sp_d1_scene_1732:
 

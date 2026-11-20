@@ -636,3 +636,56 @@ init python:
             return renpy.random.choice(level1)
         return None
 # ============================================
+
+# =============================================================================
+#  ВЫЗОВ EXTRA-СЦЕНЫ ПО СЛОТУ (2026-11-20)
+#  Канон PS2: getTunDeleScene() — SCENE_0003.txt:2485-2529;
+#  сцена = base + 2 + slot*3 + event[slot]; date() — :2550-2585:
+#    zero_tundele < 40   -> getTunScene()  (тундэре, base 1533 = chapter_90)
+#    zero_tundele >= 211 -> getDeleScene() (дэре,   base 1697 = chapter_91)
+#  base из ps2_source/README.txt:85-86. Слот 0 дэре = 1699 = sp_l1 (кормёжка).
+# =============================================================================
+init python:
+    DELE_SCENES = {
+        0: "sp_l1",              # 1699 — уже подключён в 7 гейтах
+        1: "sp91_scene_1702",    # 1697 + 2 + 1*3 + 0
+        2: "sp91_scene_1705",
+        3: "sp91_scene_1708",
+        4: "sp91_scene_1711",
+        5: "sp91_scene_1714",
+    }
+    TUN_SCENES = {
+        0: "sp90_scene_1535",    # 1533 + 2 + 0*3 + 0
+        1: "sp90_scene_1538",
+        2: "sp90_scene_1541",
+        3: "sp90_scene_1544",
+        4: "sp90_scene_1547",
+        5: "sp90_scene_1550",
+    }
+
+    def tndl_scene_label(is_tun, slot, event_value=0):
+        """Лейбл extra-сцены по канону: base + 2 + slot*3 + event[slot]."""
+        base = 1533 if is_tun else 1697
+        scene_id = base + 2 + slot * 3 + event_value
+        if is_tun:
+            return "sp90_scene_" + str(scene_id)
+        # Слот 0 дэре — кормёжка (sp_l1, сцена 1699), уже подключён в гейтах.
+        # event[0]==2 (приоритетный уровень) не меняет базовую сцену слота 0.
+        if slot == 0:
+            return "sp_l1"
+        return "sp91_scene_" + str(scene_id)
+
+    def tndl_call_extra(is_tun, events, counter_kind="count"):
+        """Выбрать слот и показать extra-сцену; вернуть True, если показана."""
+        slot = tndl_pick(events)
+        if slot is None:
+            return False
+        label = tndl_scene_label(is_tun, slot, events[slot])
+
+        if is_tun:
+            store.zero_tun_event[slot] += 1
+        else:
+            store.zero_dele_event[slot] += 1
+        store.zero_tundele_count += 1
+        renpy.call(label)
+        return True

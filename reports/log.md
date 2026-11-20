@@ -6702,3 +6702,15 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   conditions/routes_inventory). translation_plan.md: блок extra — sp90/sp91/
   sp_d1 отмечены портированными, OPEN оставлен только по call-site гейтам.
   Исторические evidence/tasks/sma НЕ правились (снимки на момент). RECORD.
+
+- Подключение call-site extra (2026-11-20, решение пользователя):
+  Сцены sp90/sp91/sp_d1 превращены в независимые entry-точки (return после
+  каждой сцены). В sympathy.rpy добавлены DELE_SCENES/TUN_SCENES,
+  tndl_scene_label() (канон base+2+slot*3+event, base 1697/1533) и
+  tndl_call_extra(). 7 гейтов дат-меню: слот 0 → sp_l1; слоты 1..5 →
+  sp91_scene_1702/1705/1708/1711/1714; zero_tundele<40 → sp90_scene_1535..1550.
+  Слот 0 дэре зафиксирован на sp_l1 независимо от event[0]==2.
+  RECHECK: compile rc=0; qa_routes 55/55 PASSED, 23 assertions, лог
+  .tmp/renpy_qa/logs/extra_final.log; qa_all_chapters 18/18, qa_languages 2/2,
+  qa_visual 1/1. RECORD: references/routes.md, translation_plan.md,
+  reports/log.md. Коммит выполняется.

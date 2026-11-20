@@ -89,6 +89,8 @@ label sp90_scene_1535:
             jump sp90_scene_1554
         "Let's be nonviolent here……{#sp90_c_1535_1555}":
             jump sp90_scene_1555
+    return
+
 
 label sp90_scene_1536:
 
@@ -170,6 +172,8 @@ label sp90_scene_1536:
             jump sp90_scene_1562
         "Surrender!{#sp90_c_1536_1563}":
             jump sp90_scene_1563
+    return
+
 
 label sp90_scene_1537:
 
@@ -264,6 +268,8 @@ label sp90_scene_1537:
             jump sp90_scene_1570
         "…Faint!{#sp90_c_1537_1571}":
             jump sp90_scene_1571
+    return
+
 
 label sp90_scene_1538:
 
@@ -304,6 +310,8 @@ label sp90_scene_1538:
             jump sp90_scene_1578
         "Aren't I already living like a dog?!{#sp90_c_1538_1579}":
             jump sp90_scene_1579
+    return
+
 
 label sp90_scene_1539:
 
@@ -354,6 +362,8 @@ label sp90_scene_1539:
             jump sp90_scene_1586
         "Please don't go to so much trouble.{#sp90_c_1539_1587}":
             jump sp90_scene_1587
+    return
+
 
 label sp90_scene_1540:
 
@@ -404,6 +414,8 @@ label sp90_scene_1540:
             jump sp90_scene_1594
         "O-One of these days, Louise……{#sp90_c_1540_1595}":
             jump sp90_scene_1595
+    return
+
 
 label sp90_scene_1541:
 
@@ -439,6 +451,8 @@ label sp90_scene_1541:
             jump sp90_scene_1602
         "Really, it's a waste of effort……{#sp90_c_1541_1603}":
             jump sp90_scene_1603
+    return
+
 
 label sp90_scene_1542:
 
@@ -467,6 +481,8 @@ label sp90_scene_1542:
             jump sp90_scene_1610
         "Training is such a waste of effort……{#sp90_c_1542_1611}":
             jump sp90_scene_1611
+    return
+
 
 label sp90_scene_1543:
 
@@ -545,6 +561,8 @@ label sp90_scene_1543:
             jump sp90_scene_1618
         "……I have a bad feeling about this.{#sp90_c_1543_1619}":
             jump sp90_scene_1619
+    return
+
 
 label sp90_scene_1544:
 
@@ -565,6 +583,8 @@ label sp90_scene_1544:
             jump sp90_scene_1626
         "Call her a cute master!{#sp90_c_1544_1627}":
             jump sp90_scene_1627
+    return
+
 
 label sp90_scene_1545:
 
@@ -641,6 +661,8 @@ label sp90_scene_1545:
             jump sp90_scene_1634
         "Hurriedly pull away from Kirche{#sp90_c_1545_1635}":
             jump sp90_scene_1635
+    return
+
 
 label sp90_scene_1546:
 
@@ -715,6 +737,8 @@ label sp90_scene_1546:
             jump sp90_scene_1642
         "To a girl's place……{#sp90_c_1546_1643}":
             jump sp90_scene_1643
+    return
+
 
 label sp90_scene_1547:
 
@@ -789,6 +813,8 @@ label sp90_scene_1547:
             jump sp90_scene_1650
         "H-Huh, is this me?{#sp90_c_1547_1651}":
             jump sp90_scene_1651
+    return
+
 
 label sp90_scene_1548:
 
@@ -831,6 +857,8 @@ label sp90_scene_1548:
             jump sp90_scene_1658
         "I'm all dirty. She got me all dirty.{#sp90_c_1548_1659}":
             jump sp90_scene_1659
+    return
+
 
 label sp90_scene_1549:
 
@@ -1025,6 +1053,8 @@ label sp90_scene_1549:
             jump sp90_scene_1666
         "…W-What's with this atmosphere!{#sp90_c_1549_1667}":
             jump sp90_scene_1667
+    return
+
 
 label sp90_scene_1550:
 
@@ -1079,6 +1109,8 @@ label sp90_scene_1550:
             jump sp90_scene_1674
         "I didn't do anything wrong!{#sp90_c_1550_1675}":
             jump sp90_scene_1675
+    return
+
 
 label sp90_scene_1551:
 
@@ -1127,6 +1159,8 @@ label sp90_scene_1551:
             jump sp90_scene_1682
         "The various attitudes of a rude Master…{#sp90_c_1551_1683}":
             jump sp90_scene_1683
+    return
+
 
 label sp90_scene_1552:
 
@@ -1175,6 +1209,8 @@ label sp90_scene_1552:
             jump sp90_scene_1690
         "Play dumb!{#sp90_c_1552_1691}":
             jump sp90_scene_1691
+    return
+
 
 label sp90_scene_1553:
 
@@ -1207,6 +1243,8 @@ label sp90_scene_1553:
 
     # → next scene 1556
     jump sp90_scene_1556
+    return
+
 
 label sp90_scene_1554:
 
@@ -1239,6 +1277,8 @@ label sp90_scene_1554:
 
     # → next scene 1556
     jump sp90_scene_1556
+    return
+
 
 label sp90_scene_1555:
 
@@ -1286,6 +1326,8 @@ label sp90_scene_1555:
 
     # → next scene 1556
     jump sp90_scene_1556
+    return
+
 
 label sp90_scene_1556:
 
@@ -1392,6 +1434,8 @@ label sp90_scene_1556:
             jump sp90_scene_1558
         "The violent and flat-chested Louise-sama.{#sp90_c_1556_1559}":
             jump sp90_scene_1559
+    return
+
 
 label sp90_scene_1557:
 
@@ -1427,6 +1471,8 @@ label sp90_scene_1557:
 
     # （ほっ……。助かった……）→ next scene 1560
     s "(Phew… I made it…){#sp90_s1557_009}"
+    return
+
 
 label sp90_scene_1558:
 
@@ -1454,6 +1500,8 @@ label sp90_scene_1558:
 
     # → next scene 1560
     jump sp90_scene_1560
+    return
+
 
 label sp90_scene_1559:
 
@@ -1514,6 +1562,8 @@ label sp90_scene_1559:
 
     # → next scene 1560
     jump sp90_scene_1560
+    return
+
 
 label sp90_scene_1560:
 
@@ -1529,6 +1579,8 @@ label sp90_scene_1560:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1561:
 
     # [BGM      bgm      play=+30]
@@ -1560,6 +1612,8 @@ label sp90_scene_1561:
 
     # → next scene 1564
     jump sp90_scene_1564
+    return
+
 
 label sp90_scene_1562:
 
@@ -1592,6 +1646,8 @@ label sp90_scene_1562:
 
     # → next scene 1564
     jump sp90_scene_1564
+    return
+
 
 label sp90_scene_1563:
 
@@ -1648,6 +1704,8 @@ label sp90_scene_1563:
 
     # → next scene 1564
     jump sp90_scene_1564
+    return
+
 
 label sp90_scene_1564:
 
@@ -1726,6 +1784,8 @@ label sp90_scene_1564:
             jump sp90_scene_1566
         "My unreasonable mistress!{#sp90_c_1564_1567}":
             jump sp90_scene_1567
+    return
+
 
 label sp90_scene_1565:
 
@@ -1773,6 +1833,8 @@ label sp90_scene_1565:
 
     # → next scene 1568
     jump sp90_scene_1568
+    return
+
 
 label sp90_scene_1566:
 
@@ -1810,6 +1872,8 @@ label sp90_scene_1566:
 
     # → next scene 1568
     jump sp90_scene_1568
+    return
+
 
 label sp90_scene_1567:
 
@@ -1880,6 +1944,8 @@ label sp90_scene_1567:
 
     # → next scene 1568
     jump sp90_scene_1568
+    return
+
 
 label sp90_scene_1568:
 
@@ -1895,6 +1961,8 @@ label sp90_scene_1568:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1569:
 
     # [BGM      bgm      play=+30]
@@ -1929,6 +1997,8 @@ label sp90_scene_1569:
 
     # → next scene 1572
     jump sp90_scene_1572
+    return
+
 
 label sp90_scene_1570:
 
@@ -1972,6 +2042,8 @@ label sp90_scene_1570:
 
     # → next scene 1572
     jump sp90_scene_1572
+    return
+
 
 label sp90_scene_1571:
 
@@ -2016,6 +2088,8 @@ label sp90_scene_1571:
 
     # → next scene 1572
     jump sp90_scene_1572
+    return
+
 
 label sp90_scene_1572:
 
@@ -2130,6 +2204,8 @@ label sp90_scene_1572:
             jump sp90_scene_1574
         "Lovely queen!{#sp90_c_1572_1575}":
             jump sp90_scene_1575
+    return
+
 
 label sp90_scene_1573:
 
@@ -2157,6 +2233,8 @@ label sp90_scene_1573:
 
     # → next scene 1576
     jump sp90_scene_1576
+    return
+
 
 label sp90_scene_1574:
 
@@ -2204,6 +2282,8 @@ label sp90_scene_1574:
 
     # → next scene 1576
     jump sp90_scene_1576
+    return
+
 
 label sp90_scene_1575:
 
@@ -2264,6 +2344,8 @@ label sp90_scene_1575:
 
     # → next scene 1576
     jump sp90_scene_1576
+    return
+
 
 label sp90_scene_1576:
 
@@ -2279,6 +2361,8 @@ label sp90_scene_1576:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1577:
 
     # [BGM      bgm      play=+30]
@@ -2310,6 +2394,8 @@ label sp90_scene_1577:
 
     # → next scene 1580
     jump sp90_scene_1580
+    return
+
 
 label sp90_scene_1578:
 
@@ -2339,6 +2425,8 @@ label sp90_scene_1578:
 
     # → next scene 1580
     jump sp90_scene_1580
+    return
+
 
 label sp90_scene_1579:
 
@@ -2360,6 +2448,8 @@ label sp90_scene_1579:
 
     # → next scene 1580
     jump sp90_scene_1580
+    return
+
 
 label sp90_scene_1580:
 
@@ -2463,6 +2553,8 @@ label sp90_scene_1580:
             jump sp90_scene_1582
         "Master! I need the bathroom!{#sp90_c_1580_1583}":
             jump sp90_scene_1583
+    return
+
 
 label sp90_scene_1581:
 
@@ -2488,6 +2580,8 @@ label sp90_scene_1581:
 
     # → next scene 1584
     jump sp90_scene_1584
+    return
+
 
 label sp90_scene_1582:
 
@@ -2518,6 +2612,8 @@ label sp90_scene_1582:
 
     # → next scene 1584
     jump sp90_scene_1584
+    return
+
 
 label sp90_scene_1583:
 
@@ -2561,6 +2657,8 @@ label sp90_scene_1583:
 
     # → next scene 1584
     jump sp90_scene_1584
+    return
+
 
 label sp90_scene_1584:
 
@@ -2614,6 +2712,8 @@ label sp90_scene_1584:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1585:
 
     # [BGM      bgm      play=+30]
@@ -2654,6 +2754,8 @@ label sp90_scene_1585:
 
     # → next scene 1588
     jump sp90_scene_1588
+    return
+
 
 label sp90_scene_1586:
 
@@ -2675,6 +2777,8 @@ label sp90_scene_1586:
 
     # → next scene 1588
     jump sp90_scene_1588
+    return
+
 
 label sp90_scene_1587:
 
@@ -2708,6 +2812,8 @@ label sp90_scene_1587:
 
     # → next scene 1588
     jump sp90_scene_1588
+    return
+
 
 label sp90_scene_1588:
 
@@ -2743,6 +2849,8 @@ label sp90_scene_1588:
             jump sp90_scene_1590
         "'Spin three times and woof!'{#sp90_c_1588_1591}":
             jump sp90_scene_1591
+    return
+
 
 label sp90_scene_1589:
 
@@ -2810,6 +2918,8 @@ label sp90_scene_1589:
 
     # → next scene 1592
     jump sp90_scene_1592
+    return
+
 
 label sp90_scene_1590:
 
@@ -2859,6 +2969,8 @@ label sp90_scene_1590:
 
     # → next scene 1592
     jump sp90_scene_1592
+    return
+
 
 label sp90_scene_1591:
 
@@ -2920,6 +3032,8 @@ label sp90_scene_1591:
 
     # → next scene 1592
     jump sp90_scene_1592
+    return
+
 
 label sp90_scene_1592:
 
@@ -2935,6 +3049,8 @@ label sp90_scene_1592:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1593:
 
     # [BGM      bgm      play=+30]
@@ -2968,6 +3084,8 @@ label sp90_scene_1593:
 
     # → next scene 1596
     jump sp90_scene_1596
+    return
+
 
 label sp90_scene_1594:
 
@@ -2985,6 +3103,8 @@ label sp90_scene_1594:
 
     # → next scene 1596
     jump sp90_scene_1596
+    return
+
 
 label sp90_scene_1595:
 
@@ -3042,6 +3162,8 @@ label sp90_scene_1595:
     $ dissolve_fx("id(165)")
     # → next scene 1596
     jump sp90_scene_1596
+    return
+
 
 label sp90_scene_1596:
 
@@ -3085,6 +3207,8 @@ label sp90_scene_1596:
             jump sp90_scene_1598
         "I-If my friends hear about this……{#sp90_c_1596_1599}":
             jump sp90_scene_1599
+    return
+
 
 label sp90_scene_1597:
 
@@ -3109,6 +3233,8 @@ label sp90_scene_1597:
 
     # → next scene 1600
     jump sp90_scene_1600
+    return
+
 
 label sp90_scene_1598:
 
@@ -3153,6 +3279,8 @@ label sp90_scene_1598:
 
     # → next scene 1600
     jump sp90_scene_1600
+    return
+
 
 label sp90_scene_1599:
 
@@ -3170,6 +3298,8 @@ label sp90_scene_1599:
 
     # → next scene 1600
     jump sp90_scene_1600
+    return
+
 
 label sp90_scene_1600:
 
@@ -3307,6 +3437,8 @@ label sp90_scene_1600:
     # [BG       stage    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1601:
 
     # [BGM      bgm      play=+30]
@@ -3327,6 +3459,8 @@ label sp90_scene_1601:
 
     # → next scene 1604
     jump sp90_scene_1604
+    return
+
 
 label sp90_scene_1602:
 
@@ -3364,6 +3498,8 @@ label sp90_scene_1602:
 
     # → next scene 1604
     jump sp90_scene_1604
+    return
+
 
 label sp90_scene_1603:
 
@@ -3403,6 +3539,8 @@ label sp90_scene_1603:
 
     # → next scene 1604
     jump sp90_scene_1604
+    return
+
 
 label sp90_scene_1604:
 
@@ -3494,6 +3632,8 @@ label sp90_scene_1604:
             jump sp90_scene_1606
         "Try trusting Louise?{#sp90_c_1604_1607}":
             jump sp90_scene_1607
+    return
+
 
 label sp90_scene_1605:
 
@@ -3529,6 +3669,8 @@ label sp90_scene_1605:
 
     # → next scene 1608
     jump sp90_scene_1608
+    return
+
 
 label sp90_scene_1606:
 
@@ -3564,6 +3706,8 @@ label sp90_scene_1606:
 
     # → next scene 1608
     jump sp90_scene_1608
+    return
+
 
 label sp90_scene_1607:
 
@@ -3599,6 +3743,8 @@ label sp90_scene_1607:
 
     # → next scene 1608
     jump sp90_scene_1608
+    return
+
 
 label sp90_scene_1608:
 
@@ -3649,6 +3795,8 @@ label sp90_scene_1608:
 
     # （そ、そこまで自信のない魔法の練習台にされたのか……俺は……）[SE       se1      stop=
     s "(S-So I was made a practice dummy for magic she wasn't even sure of… Me…){#sp90_s1608_015}"
+    return
+
 
 label sp90_scene_1609:
 
@@ -3670,6 +3818,8 @@ label sp90_scene_1609:
 
     # → next scene 1612
     jump sp90_scene_1612
+    return
+
 
 label sp90_scene_1610:
 
@@ -3695,6 +3845,8 @@ label sp90_scene_1610:
 
     # → next scene 1612
     jump sp90_scene_1612
+    return
+
 
 label sp90_scene_1611:
 
@@ -3724,6 +3876,8 @@ label sp90_scene_1611:
 
     # → next scene 1612
     jump sp90_scene_1612
+    return
+
 
 label sp90_scene_1612:
 
@@ -3767,6 +3921,8 @@ label sp90_scene_1612:
             jump sp90_scene_1614
         "Damn it! Go ahead and shoot!{#sp90_c_1612_1615}":
             jump sp90_scene_1615
+    return
+
 
 label sp90_scene_1613:
 
@@ -3800,6 +3956,8 @@ label sp90_scene_1613:
 
     # → next scene 1616
     jump sp90_scene_1616
+    return
+
 
 label sp90_scene_1614:
 
@@ -3841,6 +3999,8 @@ label sp90_scene_1614:
 
     # → next scene 1616
     jump sp90_scene_1616
+    return
+
 
 label sp90_scene_1615:
 
@@ -3862,6 +4022,8 @@ label sp90_scene_1615:
 
     # → next scene 1616
     jump sp90_scene_1616
+    return
+
 
 label sp90_scene_1616:
 
@@ -3905,6 +4067,8 @@ label sp90_scene_1616:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1617:
 
     # [BGM      bgm      play=+30]
@@ -3929,6 +4093,8 @@ label sp90_scene_1617:
 
     # （……ヤ、ヤバイっ！なんか、今日のルイズのノリはぜったいまずい気がするぞぉぉっ！）→ next scene 1
     s "(…Y-You've got to be kidding! Louise is in a terrible mood today!){#sp90_s1617_007}"
+    return
+
 
 label sp90_scene_1618:
 
@@ -3992,6 +4158,8 @@ label sp90_scene_1618:
 
     # → next scene 1620
     jump sp90_scene_1620
+    return
+
 
 label sp90_scene_1619:
 
@@ -4023,6 +4191,8 @@ label sp90_scene_1619:
 
     # → next scene 1620
     jump sp90_scene_1620
+    return
+
 
 label sp90_scene_1620:
 
@@ -4068,6 +4238,8 @@ label sp90_scene_1620:
             jump sp90_scene_1622
         "Give up and pray to God?{#sp90_c_1620_1623}":
             jump sp90_scene_1623
+    return
+
 
 label sp90_scene_1621:
 
@@ -4101,6 +4273,8 @@ label sp90_scene_1621:
 
     # （そもそも、つい最近まで自分がどう呼ばれてたのか忘れたのかよーーっ！）→ next scene 1624
     s "(First of all, did you already forget how you were calling me just a moment ago——!?){#sp90_s1621_008}"
+    return
+
 
 label sp90_scene_1622:
 
@@ -4126,6 +4300,8 @@ label sp90_scene_1622:
 
     # → next scene 1624
     jump sp90_scene_1624
+    return
+
 
 label sp90_scene_1623:
 
@@ -4155,6 +4331,8 @@ label sp90_scene_1623:
 
     # → next scene 1624
     jump sp90_scene_1624
+    return
+
 
 label sp90_scene_1624:
 
@@ -4251,6 +4429,8 @@ label sp90_scene_1624:
     # [BG       stage    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1625:
 
     # [BGM      bgm      play=+30]
@@ -4267,6 +4447,8 @@ label sp90_scene_1625:
 
     # → next scene 1628
     jump sp90_scene_1628
+    return
+
 
 label sp90_scene_1626:
 
@@ -4287,6 +4469,8 @@ label sp90_scene_1626:
 
     # → next scene 1628
     jump sp90_scene_1628
+    return
+
 
 label sp90_scene_1627:
 
@@ -4304,6 +4488,8 @@ label sp90_scene_1627:
 
     # → next scene 1628
     jump sp90_scene_1628
+    return
+
 
 label sp90_scene_1628:
 
@@ -4338,6 +4524,8 @@ label sp90_scene_1628:
             jump sp90_scene_1630
         "H-Hey! I'm not a dog!{#sp90_c_1628_1631}":
             jump sp90_scene_1631
+    return
+
 
 label sp90_scene_1629:
 
@@ -4371,6 +4559,8 @@ label sp90_scene_1629:
 
     # → next scene 1632
     jump sp90_scene_1632
+    return
+
 
 label sp90_scene_1630:
 
@@ -4392,6 +4582,8 @@ label sp90_scene_1630:
 
     # → next scene 1632
     jump sp90_scene_1632
+    return
+
 
 label sp90_scene_1631:
 
@@ -4421,6 +4613,8 @@ label sp90_scene_1631:
 
     # → next scene 1632
     jump sp90_scene_1632
+    return
+
 
 label sp90_scene_1632:
 
@@ -4493,6 +4687,8 @@ label sp90_scene_1632:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1633:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -4517,6 +4713,8 @@ label sp90_scene_1633:
 
     # → next scene 1636
     jump sp90_scene_1636
+    return
+
 
 label sp90_scene_1634:
 
@@ -4546,6 +4744,8 @@ label sp90_scene_1634:
 
     # → next scene 1636
     jump sp90_scene_1636
+    return
+
 
 label sp90_scene_1635:
 
@@ -4583,6 +4783,8 @@ label sp90_scene_1635:
 
     # → next scene 1636
     jump sp90_scene_1636
+    return
+
 
 label sp90_scene_1636:
 
@@ -4602,6 +4804,8 @@ label sp90_scene_1636:
             jump sp90_scene_1638
         "What should I do?{#sp90_c_1636_1639}":
             jump sp90_scene_1639
+    return
+
 
 label sp90_scene_1637:
 
@@ -4656,6 +4860,8 @@ label sp90_scene_1637:
 
     # → next scene 1640
     jump sp90_scene_1640
+    return
+
 
 label sp90_scene_1638:
 
@@ -4727,6 +4933,8 @@ label sp90_scene_1638:
 
     # → next scene 1640
     jump sp90_scene_1640
+    return
+
 
 label sp90_scene_1639:
 
@@ -4796,6 +5004,8 @@ label sp90_scene_1639:
 
     # → next scene 1640
     jump sp90_scene_1640
+    return
+
 
 label sp90_scene_1640:
 
@@ -4812,6 +5022,8 @@ label sp90_scene_1640:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1641:
 
     # [BGM      bgm      play=+30]
@@ -4838,6 +5050,8 @@ label sp90_scene_1641:
 
     # → next scene 1644
     jump sp90_scene_1644
+    return
+
 
 label sp90_scene_1642:
 
@@ -4865,6 +5079,8 @@ label sp90_scene_1642:
 
     # → next scene 1644
     jump sp90_scene_1644
+    return
+
 
 label sp90_scene_1643:
 
@@ -4893,6 +5109,8 @@ label sp90_scene_1643:
 
     # （……はぁ、日本に帰りたい）→ next scene 1644
     s "(……Haaah. I want to go back to Japan.){#sp90_s1643_007}"
+    return
+
 
 label sp90_scene_1644:
 
@@ -4933,6 +5151,8 @@ label sp90_scene_1644:
             jump sp90_scene_1646
         "This place is nice too, but……{#sp90_c_1644_1647}":
             jump sp90_scene_1647
+    return
+
 
 label sp90_scene_1645:
 
@@ -4958,6 +5178,8 @@ label sp90_scene_1645:
 
     # → next scene 1648
     jump sp90_scene_1648
+    return
+
 
 label sp90_scene_1646:
 
@@ -4991,6 +5213,8 @@ label sp90_scene_1646:
 
     # → next scene 1648
     jump sp90_scene_1648
+    return
+
 
 label sp90_scene_1647:
 
@@ -5016,6 +5240,8 @@ label sp90_scene_1647:
 
     # → next scene 1648
     jump sp90_scene_1648
+    return
+
 
 label sp90_scene_1648:
 
@@ -5082,6 +5308,8 @@ label sp90_scene_1648:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1649:
 
     # [BGM      bgm      play=+30]
@@ -5114,6 +5342,8 @@ label sp90_scene_1649:
 
     # → next scene 1652
     jump sp90_scene_1652
+    return
+
 
 label sp90_scene_1650:
 
@@ -5138,6 +5368,8 @@ label sp90_scene_1650:
 
     # （な、何か大切なものを失った気がする……）→ next scene 1652
     s "(I-I feel like I've lost something important……){#sp90_s1650_006}"
+    return
+
 
 label sp90_scene_1651:
 
@@ -5167,6 +5399,8 @@ label sp90_scene_1651:
 
     # → next scene 1652
     jump sp90_scene_1652
+    return
+
 
 label sp90_scene_1652:
 
@@ -5217,6 +5451,8 @@ label sp90_scene_1652:
             jump sp90_scene_1654
         "Could it be that my chest is bigger?{#sp90_c_1652_1655}":
             jump sp90_scene_1655
+    return
+
 
 label sp90_scene_1653:
 
@@ -5269,6 +5505,8 @@ label sp90_scene_1653:
 
     # → next scene 1656
     jump sp90_scene_1656
+    return
+
 
 label sp90_scene_1654:
 
@@ -5309,6 +5547,8 @@ label sp90_scene_1654:
 
     # → next scene 1656
     jump sp90_scene_1656
+    return
+
 
 label sp90_scene_1655:
 
@@ -5349,6 +5589,8 @@ label sp90_scene_1655:
 
     # → next scene 1656
     jump sp90_scene_1656
+    return
+
 
 label sp90_scene_1656:
 
@@ -5364,6 +5606,8 @@ label sp90_scene_1656:
     stop music fadeout 1.0
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1657:
 
     # [BGM      bgm      play=+30]
@@ -5390,6 +5634,8 @@ label sp90_scene_1657:
 
     # → next scene 1660
     jump sp90_scene_1660
+    return
+
 
 label sp90_scene_1658:
 
@@ -5417,6 +5663,8 @@ label sp90_scene_1658:
 
     # → next scene 1660
     jump sp90_scene_1660
+    return
+
 
 label sp90_scene_1659:
 
@@ -5436,6 +5684,8 @@ label sp90_scene_1659:
 
     # → next scene 1660
     jump sp90_scene_1660
+    return
+
 
 label sp90_scene_1660:
 
@@ -5516,6 +5766,8 @@ label sp90_scene_1660:
             jump sp90_scene_1662
         "D-Do you want to see?{#sp90_c_1660_1663}":
             jump sp90_scene_1663
+    return
+
 
 label sp90_scene_1661:
 
@@ -5549,6 +5801,8 @@ label sp90_scene_1661:
     # [EVENT_CG event    hide]
     # → next scene 1664
     jump sp90_scene_1664
+    return
+
 
 label sp90_scene_1662:
 
@@ -5589,6 +5843,8 @@ label sp90_scene_1662:
 
     # （ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm 
     s "(D-Damn iiit~~!!){#sp90_s1662_011}"
+    return
+
 
 label sp90_scene_1663:
 
@@ -5626,6 +5882,8 @@ label sp90_scene_1663:
     # [EVENT_CG event    hide]
     # → next scene 1664
     jump sp90_scene_1664
+    return
+
 
 label sp90_scene_1664:
 
@@ -5635,6 +5893,8 @@ label sp90_scene_1664:
     # [BG       stage    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1665:
 
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
@@ -5676,6 +5936,8 @@ label sp90_scene_1665:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # → next scene 1668
     jump sp90_scene_1668
+    return
+
 
 label sp90_scene_1666:
 
@@ -5711,6 +5973,8 @@ label sp90_scene_1666:
 
     # → next scene 1668
     jump sp90_scene_1668
+    return
+
 
 label sp90_scene_1667:
 
@@ -5742,6 +6006,8 @@ label sp90_scene_1667:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # → next scene 1668
     jump sp90_scene_1668
+    return
+
 
 label sp90_scene_1668:
 
@@ -5806,6 +6072,8 @@ label sp90_scene_1668:
             jump sp90_scene_1670
         "I-I'm not happy…{#sp90_c_1668_1671}":
             jump sp90_scene_1671
+    return
+
 
 label sp90_scene_1669:
 
@@ -5867,6 +6135,8 @@ label sp90_scene_1669:
     $ flash_fx("white")
     # → next scene 1672
     jump sp90_scene_1672
+    return
+
 
 label sp90_scene_1670:
 
@@ -5922,6 +6192,8 @@ label sp90_scene_1670:
     $ flash_fx("white")
     # → next scene 1672
     jump sp90_scene_1672
+    return
+
 
 label sp90_scene_1671:
 
@@ -5979,6 +6251,8 @@ label sp90_scene_1671:
     $ flash_fx("white")
     # → next scene 1672
     jump sp90_scene_1672
+    return
+
 
 label sp90_scene_1672:
 
@@ -5999,6 +6273,8 @@ label sp90_scene_1672:
     # [BG       stage    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1673:
 
     # [BGM      bgm      play=+30]
@@ -6036,6 +6312,8 @@ label sp90_scene_1673:
 
     # → next scene 1676
     jump sp90_scene_1676
+    return
+
 
 label sp90_scene_1674:
 
@@ -6067,6 +6345,8 @@ label sp90_scene_1674:
 
     # → next scene 1676
     jump sp90_scene_1676
+    return
+
 
 label sp90_scene_1675:
 
@@ -6113,6 +6393,8 @@ label sp90_scene_1675:
 
     # → next scene 1676
     jump sp90_scene_1676
+    return
+
 
 label sp90_scene_1676:
 
@@ -6183,6 +6465,8 @@ label sp90_scene_1676:
             jump sp90_scene_1678
         "Woof! Master!{#sp90_c_1676_1679}":
             jump sp90_scene_1679
+    return
+
 
 label sp90_scene_1677:
 
@@ -6219,6 +6503,8 @@ label sp90_scene_1677:
 
     # → next scene 1680
     jump sp90_scene_1680
+    return
+
 
 label sp90_scene_1678:
 
@@ -6263,6 +6549,8 @@ label sp90_scene_1678:
 
     # → next scene 1680
     jump sp90_scene_1680
+    return
+
 
 label sp90_scene_1679:
 
@@ -6293,6 +6581,8 @@ label sp90_scene_1679:
 
     # → next scene 1680
     jump sp90_scene_1680
+    return
+
 
 label sp90_scene_1680:
 
@@ -6308,6 +6598,8 @@ label sp90_scene_1680:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1681:
 
     # [BGM      bgm      play=+30]
@@ -6331,6 +6623,8 @@ label sp90_scene_1681:
 
     # → next scene 1684
     jump sp90_scene_1684
+    return
+
 
 label sp90_scene_1682:
 
@@ -6375,6 +6669,8 @@ label sp90_scene_1682:
     $ dissolve_fx("id(176)")
     # → next scene 1684
     jump sp90_scene_1684
+    return
+
 
 label sp90_scene_1683:
 
@@ -6423,6 +6719,8 @@ label sp90_scene_1683:
     $ dissolve_fx("id(176)")
     # → next scene 1684
     jump sp90_scene_1684
+    return
+
 
 label sp90_scene_1684:
 
@@ -6489,6 +6787,8 @@ label sp90_scene_1684:
             jump sp90_scene_1686
         "What about Louise's repentance?{#sp90_c_1684_1687}":
             jump sp90_scene_1687
+    return
+
 
 label sp90_scene_1685:
 
@@ -6520,6 +6820,8 @@ label sp90_scene_1685:
 
     # → next scene 1688
     jump sp90_scene_1688
+    return
+
 
 label sp90_scene_1686:
 
@@ -6562,6 +6864,8 @@ label sp90_scene_1686:
     # [SPRITE   lay5     hide, reset]
     # → next scene 1688
     jump sp90_scene_1688
+    return
+
 
 label sp90_scene_1687:
 
@@ -6591,6 +6895,8 @@ label sp90_scene_1687:
 
     # → next scene 1688
     jump sp90_scene_1688
+    return
+
 
 label sp90_scene_1688:
 
@@ -6606,6 +6912,8 @@ label sp90_scene_1688:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp90_scene_1689:
 
     # [BGM      bgm      play=+30]
@@ -6642,6 +6950,8 @@ label sp90_scene_1689:
     # [SPRITE   lay5     hide, reset]
     # → next scene 1692
     jump sp90_scene_1692
+    return
+
 
 label sp90_scene_1690:
 
@@ -6688,6 +6998,8 @@ label sp90_scene_1690:
     # [SPRITE   lay5     hide, reset]
     # → next scene 1692
     jump sp90_scene_1692
+    return
+
 
 label sp90_scene_1691:
 
@@ -6726,6 +7038,8 @@ label sp90_scene_1691:
     # [SPRITE   lay5     hide, reset]
     # → next scene 1692
     jump sp90_scene_1692
+    return
+
 
 label sp90_scene_1692:
 
@@ -6767,6 +7081,8 @@ label sp90_scene_1692:
             jump sp90_scene_1694
         "It's a dream! It's a dream! It's a dream!{#sp90_c_1692_1695}":
             jump sp90_scene_1695
+    return
+
 
 label sp90_scene_1693:
 
@@ -6849,6 +7165,8 @@ label sp90_scene_1693:
 
     # → next scene 1696
     jump sp90_scene_1696
+    return
+
 
 label sp90_scene_1694:
 
@@ -6917,6 +7235,8 @@ label sp90_scene_1694:
 
     # → next scene 1696
     jump sp90_scene_1696
+    return
+
 
 label sp90_scene_1695:
 
@@ -6962,6 +7282,8 @@ label sp90_scene_1695:
 
     # → next scene 1696
     jump sp90_scene_1696
+    return
+
 
 label sp90_scene_1696:
 

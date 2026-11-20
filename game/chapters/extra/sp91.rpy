@@ -32,6 +32,8 @@ label sp91_scene_1699:
             jump sp91_scene_1718
         "Definitely not hungry.{#sp91_c_1699_1719}":
             jump sp91_scene_1719
+    return
+
 
 label sp91_scene_1701:
 
@@ -56,6 +58,8 @@ label sp91_scene_1701:
             jump sp91_scene_1734
         "Well then, that's settled.{#sp91_c_1701_1735}":
             jump sp91_scene_1735
+    return
+
 
 label sp91_scene_1702:
 
@@ -98,6 +102,8 @@ label sp91_scene_1702:
             jump sp91_scene_1742
         "O-oh, the wolf-san inside me is…!{#sp91_c_1702_1743}":
             jump sp91_scene_1743
+    return
+
 
 label sp91_scene_1703:
 
@@ -138,6 +144,8 @@ label sp91_scene_1703:
             jump sp91_scene_1750
         "H-heh, stay calm! Stay calm!{#sp91_c_1703_1751}":
             jump sp91_scene_1751
+    return
+
 
 label sp91_scene_1704:
 
@@ -183,6 +191,8 @@ label sp91_scene_1704:
             jump sp91_scene_1758
         "S-So soft…{#sp91_c_1704_1759}":
             jump sp91_scene_1759
+    return
+
 
 label sp91_scene_1705:
 
@@ -247,6 +257,8 @@ label sp91_scene_1705:
             jump sp91_scene_1766
         "…Maybe I should sleep too.{#sp91_c_1705_1767}":
             jump sp91_scene_1767
+    return
+
 
 label sp91_scene_1706:
 
@@ -310,6 +322,8 @@ label sp91_scene_1706:
             jump sp91_scene_1774
         "Refuse!{#sp91_c_1706_1775}":
             jump sp91_scene_1775
+    return
+
 
 label sp91_scene_1707:
 
@@ -381,6 +395,8 @@ label sp91_scene_1707:
             jump sp91_scene_1782
         "Laugh it off.{#sp91_c_1707_1783}":
             jump sp91_scene_1783
+    return
+
 
 label sp91_scene_1708:
 
@@ -425,6 +441,8 @@ label sp91_scene_1708:
             jump sp91_scene_1790
         "Then, please do.{#sp91_c_1708_1791}":
             jump sp91_scene_1791
+    return
+
 
 label sp91_scene_1709:
 
@@ -462,6 +480,8 @@ label sp91_scene_1709:
             jump sp91_scene_1798
         "I'm so excited I could dance!{#sp91_c_1709_1799}":
             jump sp91_scene_1799
+    return
+
 
 label sp91_scene_1710:
 
@@ -516,6 +536,8 @@ label sp91_scene_1710:
             jump sp91_scene_1806
         "M-maybe it's impossible, though?{#sp91_c_1710_1807}":
             jump sp91_scene_1807
+    return
+
 
 label sp91_scene_1711:
 
@@ -566,6 +588,8 @@ label sp91_scene_1711:
             jump sp91_scene_1814
         "But, she's flat-chested…{#sp91_c_1711_1815}":
             jump sp91_scene_1815
+    return
+
 
 label sp91_scene_1712:
 
@@ -635,6 +659,8 @@ label sp91_scene_1712:
             jump sp91_scene_1822
         "Should I do it like Gishe?{#sp91_c_1712_1823}":
             jump sp91_scene_1823
+    return
+
 
 label sp91_scene_1713:
 
@@ -667,6 +693,8 @@ label sp91_scene_1713:
             jump sp91_scene_1830
         "What's that even supposed to mean?{#sp91_c_1713_1831}":
             jump sp91_scene_1831
+    return
+
 
 label sp91_scene_1714:
 
@@ -727,6 +755,8 @@ label sp91_scene_1714:
             jump sp91_scene_1838
         "…With our feet?{#sp91_c_1714_1839}":
             jump sp91_scene_1839
+    return
+
 
 label sp91_scene_1715:
 
@@ -763,6 +793,8 @@ label sp91_scene_1715:
             jump sp91_scene_1846
         "P-Please, spare me.{#sp91_c_1715_1847}":
             jump sp91_scene_1847
+    return
+
 
 label sp91_scene_1716:
 
@@ -811,6 +843,8 @@ label sp91_scene_1716:
             jump sp91_scene_1854
         "……M-Marvelous.{#sp91_c_1716_1855}":
             jump sp91_scene_1855
+    return
+
 
 label sp91_scene_1717:
 
@@ -839,6 +873,8 @@ label sp91_scene_1717:
 
     # → next scene 1720
     jump sp91_scene_1720
+    return
+
 
 label sp91_scene_1718:
 
@@ -858,6 +894,8 @@ label sp91_scene_1718:
 
     # → next scene 1720
     jump sp91_scene_1720
+    return
+
 
 label sp91_scene_1719:
 
@@ -900,6 +938,8 @@ label sp91_scene_1719:
 
     # → next scene 1720
     jump sp91_scene_1720
+    return
+
 
 label sp91_scene_1720:
 
@@ -1007,6 +1047,8 @@ label sp91_scene_1720:
             jump sp91_scene_1722
         "'Ahh'.{#sp91_c_1720_1723}":
             jump sp91_scene_1723
+    return
+
 
 label sp91_scene_1721:
 
@@ -1041,6 +1083,8 @@ label sp91_scene_1721:
     $ dissolve_fx("id(179)")
     # → next scene 1724
     jump sp91_scene_1724
+    return
+
 
 label sp91_scene_1722:
 
@@ -1075,6 +1119,8 @@ label sp91_scene_1722:
     $ dissolve_fx("id(179)")
     # → next scene 1724
     jump sp91_scene_1724
+    return
+
 
 label sp91_scene_1723:
 
@@ -1093,6 +1139,8 @@ label sp91_scene_1723:
 
     # → next scene 1724
     jump sp91_scene_1724
+    return
+
 
 label sp91_scene_1724:
 
@@ -1170,6 +1218,8 @@ label sp91_scene_1724:
 
     # （何怒ってるんだよ、変な奴……）[SE       se1      stop=1][BGM      bgm
     s "(Why is she so angry? She's such a weirdo…){#sp91_s1724_029}"
+    return
+
 
 label sp91_scene_1733:
 
@@ -1195,6 +1245,8 @@ label sp91_scene_1733:
 
     # → next scene 1736
     jump sp91_scene_1736
+    return
+
 
 label sp91_scene_1734:
 
@@ -1228,6 +1280,8 @@ label sp91_scene_1734:
 
     # → next scene 1736
     jump sp91_scene_1736
+    return
+
 
 label sp91_scene_1735:
 
@@ -1265,6 +1319,8 @@ label sp91_scene_1735:
 
     # → next scene 1736
     jump sp91_scene_1736
+    return
+
 
 label sp91_scene_1736:
 
@@ -1429,6 +1485,8 @@ label sp91_scene_1736:
             jump sp91_scene_1738
         "It's awful!!{#sp91_c_1736_1739}":
             jump sp91_scene_1739
+    return
+
 
 label sp91_scene_1737:
 
@@ -1450,6 +1508,8 @@ label sp91_scene_1737:
 
     # （料理ってか……、これはもはや兵器のような……）→ next scene 1740
     s "(Cooking, my eye… This is practically a weapon…) → next scene 1740{#sp91_s1737_005}"
+    return
+
 
 label sp91_scene_1738:
 
@@ -1483,6 +1543,8 @@ label sp91_scene_1738:
 
     # → next scene 1740
     jump sp91_scene_1740
+    return
+
 
 label sp91_scene_1739:
 
@@ -1525,6 +1587,8 @@ label sp91_scene_1739:
     $ dissolve_fx("id(179)")
     # → next scene 1740
     jump sp91_scene_1740
+    return
+
 
 label sp91_scene_1740:
 
@@ -1588,6 +1652,8 @@ label sp91_scene_1740:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1741:
 
     # [BGM      bgm      play=+4]
@@ -1604,6 +1670,8 @@ label sp91_scene_1741:
 
     # → next scene 1744
     jump sp91_scene_1744
+    return
+
 
 label sp91_scene_1742:
 
@@ -1621,6 +1689,8 @@ label sp91_scene_1742:
 
     # → next scene 1744
     jump sp91_scene_1744
+    return
+
 
 label sp91_scene_1743:
 
@@ -1640,6 +1710,8 @@ label sp91_scene_1743:
 
     # → next scene 1744
     jump sp91_scene_1744
+    return
+
 
 label sp91_scene_1744:
 
@@ -1698,6 +1770,8 @@ label sp91_scene_1744:
             jump sp91_scene_1746
         "But I can't hold back!{#sp91_c_1744_1747}":
             jump sp91_scene_1747
+    return
+
 
 label sp91_scene_1745:
 
@@ -1719,6 +1793,8 @@ label sp91_scene_1745:
 
     # → next scene 1748
     jump sp91_scene_1748
+    return
+
 
 label sp91_scene_1746:
 
@@ -1756,6 +1832,8 @@ label sp91_scene_1746:
 
     # → next scene 1748
     jump sp91_scene_1748
+    return
+
 
 label sp91_scene_1747:
 
@@ -1793,6 +1871,8 @@ label sp91_scene_1747:
 
     # → next scene 1748
     jump sp91_scene_1748
+    return
+
 
 label sp91_scene_1748:
 
@@ -1808,6 +1888,8 @@ label sp91_scene_1748:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1749:
 
     # [BGM      bgm      play=+4]
@@ -1844,6 +1926,8 @@ label sp91_scene_1749:
 
     # → next scene 1752
     jump sp91_scene_1752
+    return
+
 
 label sp91_scene_1750:
 
@@ -1869,6 +1953,8 @@ label sp91_scene_1750:
     $ dissolve_fx("id(182)")
     # → next scene 1752
     jump sp91_scene_1752
+    return
+
 
 label sp91_scene_1751:
 
@@ -1892,6 +1978,8 @@ label sp91_scene_1751:
 
     # → next scene 1752
     jump sp91_scene_1752
+    return
+
 
 label sp91_scene_1752:
 
@@ -1926,6 +2014,8 @@ label sp91_scene_1752:
             jump sp91_scene_1754
         "My reason is at its limit!{#sp91_c_1752_1755}":
             jump sp91_scene_1755
+    return
+
 
 label sp91_scene_1753:
 
@@ -1967,6 +2057,8 @@ label sp91_scene_1753:
 
     # → next scene 1756
     jump sp91_scene_1756
+    return
+
 
 label sp91_scene_1754:
 
@@ -1996,6 +2088,8 @@ label sp91_scene_1754:
 
     # → next scene 1756
     jump sp91_scene_1756
+    return
+
 
 label sp91_scene_1755:
 
@@ -2041,6 +2135,8 @@ label sp91_scene_1755:
 
     # → next scene 1756
     jump sp91_scene_1756
+    return
+
 
 label sp91_scene_1756:
 
@@ -2056,6 +2152,8 @@ label sp91_scene_1756:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1757:
 
     # [BGM      bgm      play=+4]
@@ -2079,6 +2177,8 @@ label sp91_scene_1757:
 
     # → next scene 1760
     jump sp91_scene_1760
+    return
+
 
 label sp91_scene_1758:
 
@@ -2099,6 +2199,8 @@ label sp91_scene_1758:
 
     # → next scene 1760
     jump sp91_scene_1760
+    return
+
 
 label sp91_scene_1759:
 
@@ -2123,6 +2225,8 @@ label sp91_scene_1759:
 
     # → next scene 1760
     jump sp91_scene_1760
+    return
+
 
 label sp91_scene_1760:
 
@@ -2164,6 +2268,8 @@ label sp91_scene_1760:
             jump sp91_scene_1762
         "M-More!?{#sp91_c_1760_1763}":
             jump sp91_scene_1763
+    return
+
 
 label sp91_scene_1761:
 
@@ -2197,6 +2303,8 @@ label sp91_scene_1761:
 
     # → next scene 1764
     jump sp91_scene_1764
+    return
+
 
 label sp91_scene_1762:
 
@@ -2236,6 +2344,8 @@ label sp91_scene_1762:
     $ dissolve_fx("id(182)")
     # → next scene 1764
     jump sp91_scene_1764
+    return
+
 
 label sp91_scene_1763:
 
@@ -2263,6 +2373,8 @@ label sp91_scene_1763:
     $ dissolve_fx("id(182)")
     # → next scene 1764
     jump sp91_scene_1764
+    return
+
 
 label sp91_scene_1764:
 
@@ -2290,6 +2402,8 @@ label sp91_scene_1764:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1765:
 
     # [BGM      bgm      play=+4]
@@ -2311,6 +2425,8 @@ label sp91_scene_1765:
 
     # （やばい……ドキドキしてきたぞ……）→ next scene 1768
     s "(This is bad… my heart's starting to race…){#sp91_s1765_006}"
+    return
+
 
 label sp91_scene_1766:
 
@@ -2343,6 +2459,8 @@ label sp91_scene_1766:
 
     # （やばい……ドキドキしてきたぞ……）→ next scene 1768
     s "(This is bad… my heart's starting to race…){#sp91_s1766_009}"
+    return
+
 
 label sp91_scene_1767:
 
@@ -2365,6 +2483,8 @@ label sp91_scene_1767:
 
     # （……だ、ダメだ。眠れないって！）→ next scene 1768
     s "(…N-No good. I can't sleep!){#sp91_s1767_006}"
+    return
+
 
 label sp91_scene_1768:
 
@@ -2393,6 +2513,8 @@ label sp91_scene_1768:
             jump sp91_scene_1770
         "What if I let myself go wild?{#sp91_c_1768_1771}":
             jump sp91_scene_1771
+    return
+
 
 label sp91_scene_1769:
 
@@ -2443,6 +2565,8 @@ label sp91_scene_1769:
 
     # → next scene 1772
     jump sp91_scene_1772
+    return
+
 
 label sp91_scene_1770:
 
@@ -2502,6 +2626,8 @@ label sp91_scene_1770:
 
     # → next scene 1772
     jump sp91_scene_1772
+    return
+
 
 label sp91_scene_1771:
 
@@ -2549,6 +2675,8 @@ label sp91_scene_1771:
 
     # → next scene 1772
     jump sp91_scene_1772
+    return
+
 
 label sp91_scene_1772:
 
@@ -2564,6 +2692,8 @@ label sp91_scene_1772:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1773:
 
     # [BGM      bgm      play=+4]
@@ -2580,6 +2710,8 @@ label sp91_scene_1773:
 
     # → next scene 1776
     jump sp91_scene_1776
+    return
+
 
 label sp91_scene_1774:
 
@@ -2605,6 +2737,8 @@ label sp91_scene_1774:
 
     # → next scene 1776
     jump sp91_scene_1776
+    return
+
 
 label sp91_scene_1775:
 
@@ -2646,6 +2780,8 @@ label sp91_scene_1775:
 
     # → next scene 1776
     jump sp91_scene_1776
+    return
+
 
 label sp91_scene_1776:
 
@@ -2727,6 +2863,8 @@ label sp91_scene_1776:
             jump sp91_scene_1778
         "Wake Louise up…{#sp91_c_1776_1779}":
             jump sp91_scene_1779
+    return
+
 
 label sp91_scene_1777:
 
@@ -2768,6 +2906,8 @@ label sp91_scene_1777:
 
     # （いつもこんな感じだったら、かわいくていいのになぁ）→ next scene 1780
     s "(If it was always like this, it'd be so cute……){#sp91_s1777_011}"
+    return
+
 
 label sp91_scene_1778:
 
@@ -2795,6 +2935,8 @@ label sp91_scene_1778:
 
     # （はぁ、痺れても仕方ないか……）→ next scene 1780
     s "(Haa, I guess there's no help for it even if it's numb……){#sp91_s1778_007}"
+    return
+
 
 label sp91_scene_1779:
 
@@ -2829,6 +2971,8 @@ label sp91_scene_1779:
 
     # （はぁ、我慢するか。おやすみ、ルイズ……）→ next scene 1780
     s "(Haa, I'll just put up with it. Good night, Louise……){#sp91_s1779_009}"
+    return
+
 
 label sp91_scene_1780:
 
@@ -2844,6 +2988,8 @@ label sp91_scene_1780:
     # [BG       stage    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1781:
 
     # [BGM      bgm      play=+4]
@@ -2876,6 +3022,8 @@ label sp91_scene_1781:
 
     # → next scene 1784
     jump sp91_scene_1784
+    return
+
 
 label sp91_scene_1782:
 
@@ -2916,6 +3064,8 @@ label sp91_scene_1782:
 
     # （が、頑張るんだぞ。ルイズ）→ next scene 1784
     s "(But hang in there, Louise.){#sp91_s1782_010}"
+    return
+
 
 label sp91_scene_1783:
 
@@ -2956,6 +3106,8 @@ label sp91_scene_1783:
 
     # → next scene 1784
     jump sp91_scene_1784
+    return
+
 
 label sp91_scene_1784:
 
@@ -2993,6 +3145,8 @@ label sp91_scene_1784:
             jump sp91_scene_1786
         "I'll accept the punishment willingly.{#sp91_c_1784_1787}":
             jump sp91_scene_1787
+    return
+
 
 label sp91_scene_1785:
 
@@ -3036,6 +3190,8 @@ label sp91_scene_1785:
 
     # → next scene 1788
     jump sp91_scene_1788
+    return
+
 
 label sp91_scene_1786:
 
@@ -3089,6 +3245,8 @@ label sp91_scene_1786:
 
     # → next scene 1788
     jump sp91_scene_1788
+    return
+
 
 label sp91_scene_1787:
 
@@ -3126,6 +3284,8 @@ label sp91_scene_1787:
 
     # → next scene 1788
     jump sp91_scene_1788
+    return
+
 
 label sp91_scene_1788:
 
@@ -3141,6 +3301,8 @@ label sp91_scene_1788:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1789:
 
     # [BGM      bgm      play=+4]
@@ -3177,6 +3339,8 @@ label sp91_scene_1789:
 
     # → next scene 1792
     jump sp91_scene_1792
+    return
+
 
 label sp91_scene_1790:
 
@@ -3214,6 +3378,8 @@ label sp91_scene_1790:
 
     # → next scene 1792
     jump sp91_scene_1792
+    return
+
 
 label sp91_scene_1791:
 
@@ -3247,6 +3413,8 @@ label sp91_scene_1791:
 
     # → next scene 1792
     jump sp91_scene_1792
+    return
+
 
 label sp91_scene_1792:
 
@@ -3348,6 +3516,8 @@ label sp91_scene_1792:
             jump sp91_scene_1794
         "Let's switch!{#sp91_c_1792_1795}":
             jump sp91_scene_1795
+    return
+
 
 label sp91_scene_1793:
 
@@ -3395,6 +3565,8 @@ label sp91_scene_1793:
     $ dissolve_fx("id(187)")
     # → next scene 1796
     jump sp91_scene_1796
+    return
+
 
 label sp91_scene_1794:
 
@@ -3441,6 +3613,8 @@ label sp91_scene_1794:
 
     # → next scene 1796
     jump sp91_scene_1796
+    return
+
 
 label sp91_scene_1795:
 
@@ -3488,6 +3662,8 @@ label sp91_scene_1795:
     $ dissolve_fx("id(187)")
     # → next scene 1796
     jump sp91_scene_1796
+    return
+
 
 label sp91_scene_1796:
 
@@ -3521,6 +3697,8 @@ label sp91_scene_1796:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1797:
 
     # [BGM      bgm      play=+4]
@@ -3555,6 +3733,8 @@ label sp91_scene_1797:
 
     # → next scene 1800
     jump sp91_scene_1800
+    return
+
 
 label sp91_scene_1798:
 
@@ -3580,6 +3760,8 @@ label sp91_scene_1798:
 
     # → next scene 1800
     jump sp91_scene_1800
+    return
+
 
 label sp91_scene_1799:
 
@@ -3605,6 +3787,8 @@ label sp91_scene_1799:
 
     # → next scene 1800
     jump sp91_scene_1800
+    return
+
 
 label sp91_scene_1800:
 
@@ -3673,6 +3857,8 @@ label sp91_scene_1800:
             jump sp91_scene_1802
         "I was just thinking about when I was a kid…{#sp91_c_1800_1803}":
             jump sp91_scene_1803
+    return
+
 
 label sp91_scene_1801:
 
@@ -3722,6 +3908,8 @@ label sp91_scene_1801:
 
     # → next scene 1804
     jump sp91_scene_1804
+    return
+
 
 label sp91_scene_1802:
 
@@ -3749,6 +3937,8 @@ label sp91_scene_1802:
 
     # → next scene 1804
     jump sp91_scene_1804
+    return
+
 
 label sp91_scene_1803:
 
@@ -3792,6 +3982,8 @@ label sp91_scene_1803:
 
     # → next scene 1804
     jump sp91_scene_1804
+    return
+
 
 label sp91_scene_1804:
 
@@ -3851,6 +4043,8 @@ label sp91_scene_1804:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1805:
 
     # [BGM      bgm      play=+4]
@@ -3892,6 +4086,8 @@ label sp91_scene_1805:
 
     # → next scene 1808
     jump sp91_scene_1808
+    return
+
 
 label sp91_scene_1806:
 
@@ -3927,6 +4123,8 @@ label sp91_scene_1806:
 
     # → next scene 1808
     jump sp91_scene_1808
+    return
+
 
 label sp91_scene_1807:
 
@@ -3970,6 +4168,8 @@ label sp91_scene_1807:
 
     # → next scene 1808
     jump sp91_scene_1808
+    return
+
 
 label sp91_scene_1808:
 
@@ -4085,6 +4285,8 @@ label sp91_scene_1808:
             jump sp91_scene_1810
         "Ask boldly{#sp91_c_1808_1811}":
             jump sp91_scene_1811
+    return
+
 
 label sp91_scene_1809:
 
@@ -4130,6 +4332,8 @@ label sp91_scene_1809:
 
     # → next scene 1812
     jump sp91_scene_1812
+    return
+
 
 label sp91_scene_1810:
 
@@ -4169,6 +4373,8 @@ label sp91_scene_1810:
 
     # → next scene 1812
     jump sp91_scene_1812
+    return
+
 
 label sp91_scene_1811:
 
@@ -4209,6 +4415,8 @@ label sp91_scene_1811:
 
     # → next scene 1812
     jump sp91_scene_1812
+    return
+
 
 label sp91_scene_1812:
 
@@ -4250,6 +4458,8 @@ label sp91_scene_1812:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1813:
 
     # [BGM      bgm      play=+4]
@@ -4293,6 +4503,8 @@ label sp91_scene_1813:
 
     # → next scene 1816
     jump sp91_scene_1816
+    return
+
 
 label sp91_scene_1814:
 
@@ -4332,6 +4544,8 @@ label sp91_scene_1814:
     $ dissolve_fx("id(190)")
     # → next scene 1816
     jump sp91_scene_1816
+    return
+
 
 label sp91_scene_1815:
 
@@ -4363,6 +4577,8 @@ label sp91_scene_1815:
     $ dissolve_fx("id(190)")
     # → next scene 1816
     jump sp91_scene_1816
+    return
+
 
 label sp91_scene_1816:
 
@@ -4409,6 +4625,8 @@ label sp91_scene_1816:
             jump sp91_scene_1818
         "Master, it's moe-moe!{#sp91_c_1816_1819}":
             jump sp91_scene_1819
+    return
+
 
 label sp91_scene_1817:
 
@@ -4446,6 +4664,8 @@ label sp91_scene_1817:
 
     # → next scene 1820
     jump sp91_scene_1820
+    return
+
 
 label sp91_scene_1818:
 
@@ -4480,6 +4700,8 @@ label sp91_scene_1818:
 
     # → next scene 1820
     jump sp91_scene_1820
+    return
+
 
 label sp91_scene_1819:
 
@@ -4522,6 +4744,8 @@ label sp91_scene_1819:
 
     # → next scene 1820
     jump sp91_scene_1820
+    return
+
 
 label sp91_scene_1820:
 
@@ -4555,6 +4779,8 @@ label sp91_scene_1820:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1821:
 
     # [BGM      bgm      play=+4]
@@ -4589,6 +4815,8 @@ label sp91_scene_1821:
 
     # → next scene 1824
     jump sp91_scene_1824
+    return
+
 
 label sp91_scene_1822:
 
@@ -4616,6 +4844,8 @@ label sp91_scene_1822:
 
     # → next scene 1824
     jump sp91_scene_1824
+    return
+
 
 label sp91_scene_1823:
 
@@ -4647,6 +4877,8 @@ label sp91_scene_1823:
     $ dissolve_fx("id(190)")
     # → next scene 1824
     jump sp91_scene_1824
+    return
+
 
 label sp91_scene_1824:
 
@@ -4722,6 +4954,8 @@ label sp91_scene_1824:
             jump sp91_scene_1826
         "Acting cool{#sp91_c_1824_1827}":
             jump sp91_scene_1827
+    return
+
 
 label sp91_scene_1825:
 
@@ -4775,6 +5009,8 @@ label sp91_scene_1825:
 
     # → next scene 1828
     jump sp91_scene_1828
+    return
+
 
 label sp91_scene_1826:
 
@@ -4832,6 +5068,8 @@ label sp91_scene_1826:
 
     # → next scene 1828
     jump sp91_scene_1828
+    return
+
 
 label sp91_scene_1827:
 
@@ -4881,6 +5119,8 @@ label sp91_scene_1827:
 
     # → next scene 1828
     jump sp91_scene_1828
+    return
+
 
 label sp91_scene_1828:
 
@@ -4896,6 +5136,8 @@ label sp91_scene_1828:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1829:
 
     # [BGM      bgm      play=+4]
@@ -4924,6 +5166,8 @@ label sp91_scene_1829:
     $ dissolve_fx("id(190)")
     # → next scene 1832
     jump sp91_scene_1832
+    return
+
 
 label sp91_scene_1830:
 
@@ -4953,6 +5197,8 @@ label sp91_scene_1830:
 
     # → next scene 1832
     jump sp91_scene_1832
+    return
+
 
 label sp91_scene_1831:
 
@@ -4990,6 +5236,8 @@ label sp91_scene_1831:
 
     # → next scene 1832
     jump sp91_scene_1832
+    return
+
 
 label sp91_scene_1832:
 
@@ -5075,6 +5323,8 @@ label sp91_scene_1832:
             jump sp91_scene_1834
         "Recklessly…{#sp91_c_1832_1835}":
             jump sp91_scene_1835
+    return
+
 
 label sp91_scene_1833:
 
@@ -5143,6 +5393,8 @@ label sp91_scene_1833:
 
     # （なんか、複雑……）→ next scene 1836
     s "Somehow, it's all rather complicated… → next scene 1836{#sp91_s1833_018}"
+    return
+
 
 label sp91_scene_1834:
 
@@ -5199,6 +5451,8 @@ label sp91_scene_1834:
 
     # → next scene 1836
     jump sp91_scene_1836
+    return
+
 
 label sp91_scene_1835:
 
@@ -5277,6 +5531,8 @@ label sp91_scene_1835:
 
     # → next scene 1836
     jump sp91_scene_1836
+    return
+
 
 label sp91_scene_1836:
 
@@ -5293,6 +5549,8 @@ label sp91_scene_1836:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1837:
 
     # [BGM      bgm      play=+4]
@@ -5321,6 +5579,8 @@ label sp91_scene_1837:
 
     # → next scene 1840
     jump sp91_scene_1840
+    return
+
 
 label sp91_scene_1838:
 
@@ -5342,6 +5602,8 @@ label sp91_scene_1838:
 
     # （や、やっぱりーーっ！）→ next scene 1840
     s "N-No way——! → next scene 1840{#sp91_s1838_005}"
+    return
+
 
 label sp91_scene_1839:
 
@@ -5370,6 +5632,8 @@ label sp91_scene_1839:
 
     # → next scene 1840
     jump sp91_scene_1840
+    return
+
 
 label sp91_scene_1840:
 
@@ -5428,6 +5692,8 @@ label sp91_scene_1840:
             jump sp91_scene_1842
         "Suicide charge!{#sp91_c_1840_1843}":
             jump sp91_scene_1843
+    return
+
 
 label sp91_scene_1841:
 
@@ -5457,6 +5723,8 @@ label sp91_scene_1841:
 
     # → next scene 1844
     jump sp91_scene_1844
+    return
+
 
 label sp91_scene_1842:
 
@@ -5493,6 +5761,8 @@ label sp91_scene_1842:
 
     # → next scene 1844
     jump sp91_scene_1844
+    return
+
 
 label sp91_scene_1843:
 
@@ -5540,6 +5810,8 @@ label sp91_scene_1843:
 
     # → next scene 1844
     jump sp91_scene_1844
+    return
+
 
 label sp91_scene_1844:
 
@@ -5559,6 +5831,8 @@ label sp91_scene_1844:
     # [EVENT_CG event    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1845:
 
     # [BGM      bgm      play=+4]
@@ -5587,6 +5861,8 @@ label sp91_scene_1845:
 
     # → next scene 1848
     jump sp91_scene_1848
+    return
+
 
 label sp91_scene_1846:
 
@@ -5616,6 +5892,8 @@ label sp91_scene_1846:
 
     # → next scene 1848
     jump sp91_scene_1848
+    return
+
 
 label sp91_scene_1847:
 
@@ -5649,6 +5927,8 @@ label sp91_scene_1847:
 
     # → next scene 1848
     jump sp91_scene_1848
+    return
+
 
 label sp91_scene_1848:
 
@@ -5687,6 +5967,8 @@ label sp91_scene_1848:
             jump sp91_scene_1850
         "Settle it in one go…{#sp91_c_1848_1851}":
             jump sp91_scene_1851
+    return
+
 
 label sp91_scene_1849:
 
@@ -5723,6 +6005,8 @@ label sp91_scene_1849:
 
     # → next scene 1852
     jump sp91_scene_1852
+    return
+
 
 label sp91_scene_1850:
 
@@ -5772,6 +6056,8 @@ label sp91_scene_1850:
 
     # → next scene 1852
     jump sp91_scene_1852
+    return
+
 
 label sp91_scene_1851:
 
@@ -5825,6 +6111,8 @@ label sp91_scene_1851:
 
     # → next scene 1852
     jump sp91_scene_1852
+    return
+
 
 label sp91_scene_1852:
 
@@ -5839,6 +6127,8 @@ label sp91_scene_1852:
     # [BG       stage    hide]
     # [COFFEE]
     $ pause(1.0)
+    return
+
 label sp91_scene_1853:
 
     # [BGM      bgm      play=+4]
@@ -5877,6 +6167,8 @@ label sp91_scene_1853:
 
     # → next scene 1856
     jump sp91_scene_1856
+    return
+
 
 label sp91_scene_1854:
 
@@ -5918,6 +6210,8 @@ label sp91_scene_1854:
 
     # → next scene 1856
     jump sp91_scene_1856
+    return
+
 
 label sp91_scene_1855:
 
@@ -5943,6 +6237,8 @@ label sp91_scene_1855:
 
     # → next scene 1856
     jump sp91_scene_1856
+    return
+
 
 label sp91_scene_1856:
 
@@ -6024,6 +6320,8 @@ label sp91_scene_1856:
             jump sp91_scene_1858
         "Hold back and pull away.{#sp91_c_1856_1859}":
             jump sp91_scene_1859
+    return
+
 
 label sp91_scene_1857:
 
@@ -6099,6 +6397,8 @@ label sp91_scene_1857:
     # [TRANS trans("crossfade", 1000)]
     # → next scene 1860
     jump sp91_scene_1860
+    return
+
 
 label sp91_scene_1858:
 
@@ -6147,6 +6447,8 @@ label sp91_scene_1858:
 
     # → next scene 1860
     jump sp91_scene_1860
+    return
+
 
 label sp91_scene_1859:
 
@@ -6199,6 +6501,8 @@ label sp91_scene_1859:
     # [EVENT_CG event    hide]
     # → next scene 1860
     jump sp91_scene_1860
+    return
+
 
 label sp91_scene_1860:
 

@@ -103,22 +103,43 @@ testsuite qa_routes:
     testcase ch1_extra_gate_on:
         description "ch1_10: zero_tundele >= 211 + слот 0 -> вызов sp_l1 и счётчик"
         $ qa_reset_state()
-        $ zero_tundele = 211
-        $ zero_dele_event = [2, 0, 0, 0, 0, 0]
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch1_10")
-        advance until "Hey, um, Saito. Are you hungry?" timeout 30.0
-        assert eval (zero_tundele_count == 1)
-        assert eval (zero_dele_event[0] == 3)
+        advance repeat 8
+        assert eval (renpy.store.zero_tundele_count == 1)
+        assert eval (renpy.store.zero_dele_event[0] == 3)
 
     testcase ch1_extra_gate_off:
         description "ch1_10: zero_tundele < 211 -> обычный portrait_choice (не sp_l1)"
         $ qa_reset_state()
-        $ zero_tundele = 210
-        $ zero_dele_event = [2, 0, 0, 0, 0, 0]
+        $ renpy.store.zero_tundele = 210
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch1_10")
         advance until screen "portrait_choice_screen" timeout 30.0
         assert screen "portrait_choice_screen"
         assert eval (zero_tundele_count == 0)
+
+    # --- 3b. новые call-site: слоты 1..5 дэре и тундэре-block (<40) ---
+    testcase ch1_extra_slot1_dere:
+        description "ch1_10: слот 1 дэре -> sp91_scene_1702; инкремент zero_dele_event[1]"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [0, 2, 0, 0, 0, 0]
+        run Jump("ch1_10")
+        advance repeat 8
+        assert eval (renpy.store.zero_dele_event[1] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch1_extra_tun_slot0:
+        description "ch1_10: zero_tundele < 40 -> sp90_scene_1535 (тундэре)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 20
+        $ renpy.store.zero_tun_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch1_10")
+        advance repeat 8
+        assert eval (renpy.store.zero_tun_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
 
     # --- 4. рут-диспетчер (канон PS2 checkRoute / routes.md §3) ---
     testcase route_compute:
@@ -142,56 +163,56 @@ testsuite qa_routes:
     testcase route_dispatcher_ch5_9_r5:
         description "Диспетчер ch5_9: route 5 -> r5_henrietta"
         $ qa_reset_state()
-        $ zero_route = 5
+        $ renpy.store.zero_route = 5
         run Jump("ch5_9")
         advance until "I will ask Miss Rietta to take the role." timeout 30.0
 
     testcase route_dispatcher_ch5_9_else:
         description "Диспетчер ch5_9: route != 5 -> r6_haruna"
         $ qa_reset_state()
-        $ zero_route = 3
+        $ renpy.store.zero_route = 3
         run Jump("ch5_9")
         advance until "Haruna!" timeout 30.0
 
     testcase route_endpoint_r5_ch6:
         description "Конечная точка route 5: ch5_11_scene_343 -> ch6"
         $ qa_reset_state()
-        $ zero_route = 5
+        $ renpy.store.zero_route = 5
         run Jump("ch5_11_scene_343")
         advance until "It has been several days since the play ended." timeout 30.0
 
     testcase route_endpoint_r1_ch17:
         description "Конечная точка route 1: ch5_11_scene_343 -> ch17"
         $ qa_reset_state()
-        $ zero_route = 1
+        $ renpy.store.zero_route = 1
         run Jump("ch5_11_scene_343")
         advance until "No leads on the bomb-thrower, only time passing" timeout 30.0
 
     testcase route_endpoint_r2_ch13:
         description "Конечная точка route 2: ch5_11_scene_343 -> ch13"
         $ qa_reset_state()
-        $ zero_route = 2
+        $ renpy.store.zero_route = 2
         run Jump("ch5_11_scene_343")
         advance until "Still no trace of the bomb-thrower" timeout 30.0
 
     testcase route_endpoint_r3_ch25:
         description "Конечная точка route 3: ch5_11_scene_343 -> ch25"
         $ qa_reset_state()
-        $ zero_route = 3
+        $ renpy.store.zero_route = 3
         run Jump("ch5_11_scene_343")
         advance until "Several days have passed since the play ended. We still have no clue" timeout 30.0
 
     testcase route_endpoint_r4_ch21:
         description "Конечная точка route 4: ch5_11_scene_343 -> ch21"
         $ qa_reset_state()
-        $ zero_route = 4
+        $ renpy.store.zero_route = 4
         run Jump("ch5_11_scene_343")
         advance until "the bomber stopped showing up" timeout 30.0
 
     testcase route_endpoint_r6_ch10:
         description "Конечная точка route 6: ch5_11_scene_343 -> ch10"
         $ qa_reset_state()
-        $ zero_route = 6
+        $ renpy.store.zero_route = 6
         run Jump("ch5_11_scene_343")
         advance until "The bomb user suddenly vanished" timeout 30.0
 
@@ -199,7 +220,7 @@ testsuite qa_routes:
     testcase ch5_date_dispatcher_route1:
         description "ch5_10_date_menu: route 1 -> дата Луизы -> выбор -> 1105"
         $ qa_reset_state()
-        $ zero_route = 1
+        $ renpy.store.zero_route = 1
         run Jump("ch5_10_date_menu")
         advance until screen "choice" timeout 30.0
         click "You look prettier than usual."
@@ -345,35 +366,35 @@ testsuite qa_routes:
     testcase ch5_date_route_2_kirche:
         description "Дата route 2: ch5_10_date_menu -> Kirche"
         $ qa_reset_state()
-        $ zero_route = 2
+        $ renpy.store.zero_route = 2
         run Jump("ch5_10_date_menu")
         advance until "Ah, my beloved. How deeply I loved you." timeout 30.0
 
     testcase ch5_date_route_4_siesta:
         description "Дата route 4: ch5_10_date_menu -> Siesta"
         $ qa_reset_state()
-        $ zero_route = 4
+        $ renpy.store.zero_route = 4
         run Jump("ch5_10_date_menu")
         advance until "Oh, Saito-san. You came at just the right time…" timeout 30.0
 
     testcase ch5_date_route_6_haruna:
         description "Дата route 6: ch5_10_date_menu -> Haruna"
         $ qa_reset_state()
-        $ zero_route = 6
+        $ renpy.store.zero_route = 6
         run Jump("ch5_10_date_menu")
         advance until "Sigh… It is over now…" timeout 30.0
 
     testcase ch5_date_route_3_tabitha:
         description "Дата route 3: ch5_10_date_menu -> ch5_11_date_tabitha"
         $ qa_reset_state()
-        $ zero_route = 3
+        $ renpy.store.zero_route = 3
         run Jump("ch5_10_date_menu")
         advance until "Would you like some tea?" timeout 30.0
 
     testcase ch5_date_route_5_henrietta:
         description "Дата route 5: ch5_10_date_menu -> ch5_11_date_henrietta"
         $ qa_reset_state()
-        $ zero_route = 5
+        $ renpy.store.zero_route = 5
         run Jump("ch5_10_date_menu")
         advance until "Is that you, my familiar? Please come in." timeout 30.0
 

@@ -973,7 +973,7 @@
 - [x] `chapters/extra/sp_l1.rpy` — портирована ✅ (первая тундэре-сцена, "A tsundere event occurred!")
 - [x] `chapters/extra/sp90.rpy` — портирована ✅ (164 сцены, 966 голосов; `reports/extra/ch90.md`)
 - [x] `chapters/extra/sp91.rpy` + `sp_d1.rpy` — портированы ✅ (164 сцены, 879 голосов; 77 NO AUDIO — `reports/extra/no_audio_ch91.md`)
-- [ ] Гейты вызова extra (`zero_tundele >= 211 / < 40`) в главах 0–21 — **OPEN** (код сцен есть, call-site не подключён)
+- [x] Гейты вызова extra (`zero_tundele >= 211 / < 40`) в главах 1–7 — подключены 2026-11-20 через `tndl_call_extra()` (слоты 0..5 дэре и тундэре-block)
 - [x] Источник: `ps2_source/chapters/chapter_90_*.txt` и `chapter_91_*.txt` — сверен
 - [x] chapter_90: 164 сцены, 1040 голосовых, 53 choice
 - [x] chapter_91: 164 сцены, 1149 голосовых, 58 choice

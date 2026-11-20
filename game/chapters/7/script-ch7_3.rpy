@@ -434,16 +434,18 @@ label ch7_3:
     # script-ch5_10.rpy): zero_tundele >= 211 → tndl_pick() (dére, chapter_91);
     # слот 0 дере — ухаживание (sp_l1), K=12; остальные дере-слоты 1..5 и весь
     # тундере-блок (chapter_90) не портированы → fallthrough в дату.
+    # Тундэре-ветка (PS2 date(): zero_tundele < 40 → getTunScene()).
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
     if zero_tundele >= 211:
         $ zero_tndl_no = tndl_pick(zero_dele_event)
-        if zero_tndl_no == 0:
-            $ zero_dele_event[0] += 1
-            $ zero_tundele_count += 1
-            call sp_l1 from _call_sp_l1_12
-            $ fade_fx("black")
-            stop music fadeout 1.0
-            # Постдата +405 = начало главы 8 (script-ch8_1.rpy).
-            jump ch8
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        # Постдата +405 = начало главы 8 (script-ch8_1.rpy).
+        jump ch8
 
     jump ch7_3_s1169
 

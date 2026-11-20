@@ -53,15 +53,17 @@ label ch5_10_date_menu:
     # Остальные дэре-слоты 1..5 и весь тундэре-блок (chapter_90, <40) не
     # портированы → fallthrough в маршрутизацию по zero_route; порт extra-глав
     # 90/91 — обязательный следующий шаг (reports/translation_plan.md).
+    # Тундэре-ветка (PS2 date(): zero_tundele < 40 → getTunScene()).
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
     if zero_tundele >= 211:
         $ zero_tndl_no = tndl_pick(zero_dele_event)
-        if zero_tndl_no == 0:
-            $ zero_dele_event[0] += 1
-            $ zero_tundele_count += 1
-            call sp_l1 from _call_sp_l1_10
-            $ fade_fx("black")
-            stop music fadeout 1.0
-            jump ch5_11_scene_343
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch5_11_scene_343
 
     if zero_route == 1:
         jump ch5_10_date_louise

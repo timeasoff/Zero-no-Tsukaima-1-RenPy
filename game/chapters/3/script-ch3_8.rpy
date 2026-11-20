@@ -412,15 +412,17 @@ label ch3_8_213:
     # блок (chapter_90, <40) не портированы → при их выпадении дата идёт обычной
     # линией (fallthrough); порт extra-глав 90/91 — обязательный следующий шаг
     # (reports/translation_plan.md).
+    # Тундэре-ветка (PS2 date(): zero_tundele < 40 → getTunScene()).
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
     if zero_tundele >= 211:
         $ zero_tndl_no = tndl_pick(zero_dele_event)
-        if zero_tndl_no == 0:
-            $ zero_dele_event[0] += 1
-            $ zero_tundele_count += 1
-            call sp_l1 from _call_sp_l1_8
-            $ fade_fx("black")
-            stop music fadeout 1.0
-            jump ch4
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch4
 
     $ portrait_choice([
         {"char": "louise",   "text": "Go on a date with Louise",  "target": "date_louise_ch3_8"},
