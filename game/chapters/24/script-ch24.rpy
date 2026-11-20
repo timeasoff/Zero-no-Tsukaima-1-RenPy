@@ -722,7 +722,10 @@ label ch24_1_scene_899:
     s "Eh!?{#ch24_s_052}"
 
     # → next scene 900
-    jump ch24_1_scene_900
+    $ check_kiss()
+    if zero_kiss:
+        jump ch24_1_scene_900
+    jump ch24_1_scene_901
 
     # checkKiss(): ветка 900/901 — zero_kiss не портирован; идём по ветке zero_kiss (900), как в гл.12
 label ch24_1_scene_900:

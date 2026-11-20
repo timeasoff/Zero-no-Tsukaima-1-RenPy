@@ -508,7 +508,10 @@ label ch27_2_scene_990:
     t "…{#ch27_t_020}"
 
     # → next scene 991
-    jump ch27_2_scene_991
+    $ check_kiss()
+    if zero_kiss:
+        jump ch27_2_scene_991
+    jump ch27_2_scene_992
 
     # checkKiss(): ветка 991/992 — zero_kiss не портирован; идём по ветке zero_kiss (991), как в гл.12
 label ch27_2_scene_991:

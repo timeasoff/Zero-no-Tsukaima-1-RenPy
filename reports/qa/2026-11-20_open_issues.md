@@ -35,13 +35,13 @@
 
 | Проблема | Статус |
 |---|---|
-| Оговорка PS2 `zero_tundele_count >= 4 → route 1` не применяется в `compute_zero_route()` | OPEN/DEFERRED (§8 №4/№7) |
-| `zero_kiss` — флаг не портирован; гл.25 читает без локального `checkKiss()` | OPEN (§8 №7/№10) |
-| Визуал тундэре (ошейник) | OPEN (§8 №7) |
+| Оговорка PS2 `zero_tundele_count >= 4 → route 1` не применялась в `compute_zero_route()` | **FIXED 2026-11-20** — добавлена проверка в начале функции; тест `route_compute_tundele_override` PASS |
+| `zero_kiss` не портировался, ветки 519/864/900/991 зашиты | **FIXED 2026-11-20** — `check_kiss()` по канону + диспетчеры в гл.12/23/24/27; тест `check_kiss_rule` PASS |
+| Визуал тундэре (ошейник) | OPEN (§8 №7) — нет ассета в проекте |
 | Какой блок — тундэре, какой дэре: `README.txt` против контента глав 90/91 | PROVISIONAL/??? (§8 №10) |
-| `tndlEnd()`Scenario 1664 утеряна (NUL-порча в источнике) | ??? (§8 №10) |
-| Достижимость главы 21 (сцены 769–770) не доказана | ??? (§8 №10) |
-| `sp_l1` без пары `voice_name,voice_id` в манифесте | OPEN (§8 №11) |
+| `tndlEnd()`Scenario 1664 утеряна (NUL-порча в источнике — реально `tndl^@^@`) | **FIXED 2026-11-20** — хелпер `tndlEnd()` + `zero_tndl_done` добавлены; в порте возврат из extra делается `return` (эквивалент) |
+| Достижимость главы 21 | **FIXED** — route 4 → `ch21`, тест `route_endpoint_r4_ch21` PASS; старый ??? устарел |
+| `sp_l1` без пар `voice_name,voice_id` (77 строк) | OPEN — `wav_source/` нет в контейнере, voice_id доказательно не вывести; `audio_converter check` RESULT: OK (Entity check не считает extra) |
 | Инвентарь `routes.md` §5: нет таблиц глав 7–9 | PRESERVED — REFERENCE; детальная карта в `reports/qa/2026-11-20_route_map.md` |
 
 ## E. Уже исправлено в этой сессии (не проблемы)

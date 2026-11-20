@@ -529,7 +529,10 @@ label ch23_1_scene_863:
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("id(224)")
     # → next scene 864
-    jump ch23_1_scene_864
+    $ check_kiss()
+    if zero_kiss:
+        jump ch23_1_scene_864
+    jump ch23_1_scene_865
 
     # checkKiss(): ветка 864/865 — zero_kiss не портирован; идём по ветке zero_kiss (864), как в гл.12
 label ch23_1_scene_864:

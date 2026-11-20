@@ -555,6 +555,10 @@ init python:
         Поэтому при равенстве всех шести значений, включая стартовые нули,
         выбирается route 6: isMax(5) истинно.
         """
+        # PS2 checkRoute() (SCENE_0003.txt:2930): при 4+ просмотренных
+        # тундэре/дэре-сценах маршрут принудительно Луиза (route 1).
+        if store.zero_tundele_count >= 4:
+            return 1
         order = [("haruna", 6), ("siesta", 4), ("henrietta", 5),
                  ("tabitha", 3), ("kirche", 2), ("louise", 1)]
         vals = [(name, route, get_sympathy(name)) for name, route in order]
@@ -689,3 +693,25 @@ init python:
         store.zero_tundele_count += 1
         renpy.call(label)
         return True
+
+# checkKiss() — PS2 SCENE_0003.txt:2955-2961:
+#   zero_kiss = zero_tundele_count >= 4 ? 0 : 1.
+# Ветка Kiss: 1 -> сцены 519/864/900/991, 0 -> 520/865/901/992.
+init python:
+    def check_kiss():
+        store.zero_kiss = 0 if store.zero_tundele_count >= 4 else 1
+        return store.zero_kiss
+
+default zero_kiss = 1
+default zero_tndl_done = None
+
+# tndlEnd() — PS2 SCENE_0003.txt:2904: next(zero_tndl_done, true).
+# В порте возврат из extra-сцены делается `return` в конце каждой сцены
+# (sp90/sp91/sp_d1), что функционально эквивалентно. Хелпер оставлен для
+# прямого соответствия канону и на случай вызова из сценария.
+init python:
+    def tndlEnd():
+        target = store.zero_tndl_done
+        if target:
+            renpy.jump(target)
+        renpy.return_statement()

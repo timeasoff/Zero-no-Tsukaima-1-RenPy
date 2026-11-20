@@ -149,6 +149,21 @@ testsuite qa_routes:
         $ set_sympathy(ch, 50)
         assert eval (compute_zero_route() == expected)
 
+    testcase route_compute_tundele_override:
+        description "PS2 checkRoute: zero_tundele_count >= 4 принудительно route 1 (Louise)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele_count = 4
+        $ set_sympathy("haruna", 100)
+        assert eval (compute_zero_route() == 1)
+
+    testcase check_kiss_rule:
+        description "PS2 checkKiss: zero_kiss = 0 при count>=4, иначе 1"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele_count = 3
+        assert eval (check_kiss() == 1)
+        $ renpy.store.zero_tundele_count = 4
+        assert eval (check_kiss() == 0)
+
     testcase route_compute_tie:
         description "compute_zero_route: полное равенство -> route 6 (Haruna, приоритет проверки)"
         $ qa_reset_state()

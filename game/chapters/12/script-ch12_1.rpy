@@ -708,7 +708,10 @@ label ch12_1_scene_518:
     s "…Eh!?{#ch12_s_020}"
 
     # → next scene 519
-    jump ch12_1_scene_519
+    $ check_kiss()
+    if zero_kiss:
+        jump ch12_1_scene_519
+    jump ch12_1_scene_520
 
     # checkKiss(): ветка 519/520. Флаг поцелуя не портирован — идём по ветке без поцелуя (520).
 label ch12_1_scene_519:

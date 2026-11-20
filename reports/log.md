@@ -6770,3 +6770,18 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   148 id без filename / 1484 заглушек, 77 NO AUDIO, 8811 неотмеченных голосов,
   Save/Load BLOCKED, звук/пиксель не проверены, канонные OPEN из routes.md §8.
   Исправлены устаревшие формулировки про extra-гейты в 3 QA-отчётах. RECORD.
+
+- Исправление канонных OPEN (2026-11-20, по запросу «почему» + приоритет):
+  1) compute_zero_route(): добавлена оговорка PS2 zero_tundele_count>=4 -> route 1
+     (была описана, но не реализована) — тест route_compute_tundele_override PASS.
+  2) check_kiss(): реализован по PS2 (0 при count>=4, иначе 1), ветки 519/864/
+     900/991 диспетчеризуются в 520/865/901/992 в гл.12/23/24/27 — тест
+     check_kiss_rule PASS.
+  3) tndlEnd(): NUL-порча в SCENE_1664.txt (`tndl^@^@`) подтверждена; добавлен
+     хелпер + zero_tndl_done, возврат из extra = return (эквивалент).
+  4) Глава 21 достижима (route 4 -> ch21, endpoint-тест PASS) — ??? снят.
+  5) sp_l1: 77 voices, 77 .ogg на месте, но voice_id в манифесте нет; wav_source
+     недоступен, id доказательно не выводится — оставлено OPEN с причиной.
+  RECHECK: compile rc=0; qa_routes 57/57 PASSED, 26 assertions (canon_full.log).
+  RECORD: reports/qa/2026-11-20_open_issues.md, routes.md §8 планируется.
+  Коммит выполняется.
