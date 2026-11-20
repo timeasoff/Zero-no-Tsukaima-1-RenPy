@@ -6692,3 +6692,13 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   TOC — про ported статус; §8 п.5 FIXED, добавлен п.12.
   Бэкап .tmp/renpy_qa/routes_before_actualize.md, генератор
   .tmp/renpy_qa/update_routes.py. RECORD; коммит выполняется.
+
+- Актуализация отчётов (2026-11-20, чтобы агенты не путались): в 7 исторических
+  сводках (FINAL_ACCEPTANCE, flow_sympathy_ch22_to_end, assets_media_fx,
+  image_id_map, tndl_port_fix, qa_review_ch6-9, task_board.md) добавлена шапка
+  «АКТУАЛИЗАЦИЯ 2026-11-20»: все главы 0-28 портированы, руты подключены,
+  единый game_end/attention, актуальная карта references/routes.md.
+  QA-отчёты: исправлены устаревшие пометки «не портированы» (ch4/ch5/extra/
+  conditions/routes_inventory). translation_plan.md: блок extra — sp90/sp91/
+  sp_d1 отмечены портированными, OPEN оставлен только по call-site гейтам.
+  Исторические evidence/tasks/sma НЕ правились (снимки на момент). RECORD.
