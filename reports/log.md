@@ -6714,3 +6714,9 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   .tmp/renpy_qa/logs/extra_final.log; qa_all_chapters 18/18, qa_languages 2/2,
   qa_visual 1/1. RECORD: references/routes.md, translation_plan.md,
   reports/log.md. Коммит выполняется.
+
+- Полный прогон игры через тесты (2026-11-20): compile rc=0;
+  qa_routes 55/55, qa_all_chapters 18/18, qa_languages 2/2, qa_visual 1/1 —
+  итого 76/76 PASSED, 26 assertions; check_project OK, syntax OK,
+  GUI smoke compile+shot OK. Отчёт reports/qa/2026-11-20_full_run.md,
+  логи .tmp/renpy_qa/logs/FULL_*. RECORD; коммит — по подтверждению.
