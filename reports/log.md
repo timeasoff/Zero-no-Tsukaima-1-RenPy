@@ -6738,3 +6738,14 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   (skip fast). Полный прогон ~2.5 ч_allowed как финальная проверка.
   RECHECK: compile rc=0; cv_0000 PASSED. RECORD:
   reports/qa/2026-11-20_choice_matrix.md. Коммит выполняется.
+
+- i18n-проверка в модульной choice-системе (2026-11-20): tools/qa_generate_i18n_tests.py
+  (scan/gen): tl old->new для RU/JA; сгенерированы game/qa_i18n_russian.rpy
+  и qa_i18n_japanese.rpy (248 testcase каждый). Каждый testcase:
+  run Language(lang) -> run Jump(label) -> advance до choice ->
+  assert переведённого текста -> click перевода -> assert закрытия меню.
+  Если tl-пары нет, тест не генерируется, а вариант попадает в отчёт
+  reports/qa/2026-11-20_i18n_coverage.md: 248/989 переведено, 741 без tl-пары
+  (EN-fallback). Negative probe подтвердил, что assert переведённого текста
+  корректно ловит расхождение языка. RECHECK: compile rc=0; i18n_0000 RU/JA PASS.
+  RECORD; коммит выполняется.
