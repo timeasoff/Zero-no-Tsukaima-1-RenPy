@@ -634,15 +634,15 @@ label ch14_4_scene_618:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
 label ch14_4_scene_1489:
-    jump attention
+    jump game_end
     return
 
 label ch14_4_scene_1490:
-    jump attention
+    jump game_end
     return
 
 label ch14_4_scene_1491:
-    jump attention
+    jump game_end
     return
 
     # ==== КОНЕЦ ГЛАВЫ 14 ====

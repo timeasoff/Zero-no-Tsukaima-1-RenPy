@@ -15,5 +15,5 @@ label splashscreen:
 
 label start:
     jump ch0
-    jump attention
+    jump game_end
     return

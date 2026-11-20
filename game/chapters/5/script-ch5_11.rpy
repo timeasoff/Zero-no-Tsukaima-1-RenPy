@@ -360,18 +360,20 @@ label ch5_11_date_henrietta_1133:
     jump ch5_11_scene_343
 
 label ch5_11_scene_343:
+    # Маршруты подключены к портированным рутовым главам (2026-11-20).
+    # Единая конечная точка — game_end (attention).
     if zero_route == 1:
-        jump attention
+        jump ch17
     elif zero_route == 2:
-        jump attention
+        jump ch13
     elif zero_route == 3:
-        jump attention
+        jump ch25
     elif zero_route == 4:
-        jump attention
+        jump ch21
     elif zero_route == 5:
         jump ch6
     else:
-        jump attention
+        jump ch10
 
 label ch5_11_date_louise_1105:
     $ fade_fx("id(204)", new_music="t21")

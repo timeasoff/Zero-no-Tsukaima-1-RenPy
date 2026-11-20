@@ -6,7 +6,7 @@
 # Источник: ps2_source/chapters/chapter_08_失望のお姫さま.txt (src L1094-1490).
 # Точные аргументы: ps2_source/events_full/chapter_08_失望のお姫さま.txt (L1010-1379).
 #
-# Вход — jump ch7_3 из script-ch7_2.rpy (конец сцены 399); выход — jump attention
+# Вход — jump ch7_3 из script-ch7_2.rpy (конец сцены 399); выход — game_end
 #   (PROVISIONAL: постдата +405 = глава 9, не портирована; постдата гейта даты
 #   и финал сцены 1173 → next(405)).
 #

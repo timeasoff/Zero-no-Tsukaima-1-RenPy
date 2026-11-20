@@ -1127,6 +1127,6 @@ label ch18_4_scene_738:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # ==== КОНЕЦ ГЛАВЫ 18 ====
-    jump attention
+    jump game_end
     return
 

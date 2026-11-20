@@ -1,3 +1,7 @@
+label game_end:
+    # Единственная точка входа в финальный экран: все руты сходятся сюда.
+    jump attention
+
 label attention:
 
     $ fade_fx("black", new_music="t32")

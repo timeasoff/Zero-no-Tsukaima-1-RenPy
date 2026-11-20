@@ -789,6 +789,6 @@ label ch10_2:
         # JA[2558]: ハルナ：うん。 / そうするね。
         # 【デート】ハルナ → scene 1174
         # 【デート進行】 → scene 467
-        # → jump attention (конец части 2 / главы 10)
-        jump attention
+        # → jump game_end (конец части 2 / главы 10)
+        jump game_end
         return

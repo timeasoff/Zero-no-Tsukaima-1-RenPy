@@ -2,5 +2,5 @@
 # в script-ch13_1.rpy (часть 1), этот файл метку не определяет.
 
 label ch13_stub:
-    jump attention
+    jump game_end
     return

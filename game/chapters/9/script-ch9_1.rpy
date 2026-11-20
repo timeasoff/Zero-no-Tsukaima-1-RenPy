@@ -843,5 +843,5 @@ label ch9:
     # [EVENT_CG event image=+296 → id(296)]
     $ dissolve_fx("id(296)", type="cg")
     # → next scene 430 — глава окончена (конец chapter 9 = chapter_10)
-    # → jump attention (конец игры/главы)
-    jump attention
+    # → jump game_end (конец игры/главы)
+    jump game_end

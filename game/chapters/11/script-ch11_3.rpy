@@ -1075,6 +1075,6 @@ label ch11_3_scene_499:
     jump ch11_4
 
     # ==== КОНЕЦ ГЛАВЫ 11, ЧАСТИ 3 ====
-    jump attention
+    jump game_end
     return
 

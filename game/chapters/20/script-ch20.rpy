@@ -855,6 +855,6 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # ==== КОНЕЦ ГЛАВЫ 20 ====
-    jump attention
+    jump game_end
     return
 

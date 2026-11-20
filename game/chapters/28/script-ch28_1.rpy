@@ -412,6 +412,6 @@ label ch28_2_scene_1008:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # ==== КОНЕЦ ПРОЕКТА ====
-    jump attention
+    jump game_end
     return
 
