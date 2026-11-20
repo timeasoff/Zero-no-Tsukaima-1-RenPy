@@ -6757,3 +6757,10 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   переведённого текста -> assert перевода. Негативный probe (JA-текст в RU)
   FAIL — тест различает язык. RECHECK: compile rc=0; d_0000 RU/JA PASS.
   Stale-файл chattention.rpy.rpy перенесён в .tmp. RECORD; коммит выполняется.
+
+- Прямая проверка перевода в игре (2026-11-20): game/qa_i18n_live.rpy (suite
+  qa_i18n_live, 4 testcase). EN/RU/JA-реплики пролога + qa_tl_pair() сверка
+  old/new в game/tl/ + cross-check уникальности RU/JA пар. Результат 4/4 PASSED,
+  7 assertions (лог i18n_live2.log). Негативный probe (EN-assert в RU-режиме)
+  FAIL — EN-фолбэк не происходит. RECORD: reports/qa/2026-11-20_i18n_live_check.md.
+  Коммит выполняется.
