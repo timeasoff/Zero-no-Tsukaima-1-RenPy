@@ -6730,3 +6730,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: compile rc=0; qa_routes 55/55, qa_all_chapters 18/18, qa_languages 2/2,
   qa_visual 1/1; check_project OK. RECORD: reports/qa/2026-11-20_e2e_walkthrough.md.
   Коммит — по подтверждению.
+
+- Модульная система покрытия выборов (2026-11-20): tools/qa_generate_choice_matrix.py
+  (scan/full/fast) + реестр .tmp/renpy_qa/choice_registry_full.json:
+  326 точек menu:, 989 вариантов. Генератор создаёт по testcase на вариант:
+  game/qa_choice_matrix.rpy (advance, надёжно) и qa_choice_matrix_fast.rpy
+  (skip fast). Полный прогон ~2.5 ч_allowed как финальная проверка.
+  RECHECK: compile rc=0; cv_0000 PASSED. RECORD:
+  reports/qa/2026-11-20_choice_matrix.md. Коммит выполняется.
