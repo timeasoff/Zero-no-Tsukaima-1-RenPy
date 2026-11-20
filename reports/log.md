@@ -6844,3 +6844,13 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   E4/E5 = 0. W1 = 303 stale keys (не блокируют). Live-тест qa_i18n_live 4/4 PASS.
   Отчёты 2026-11-20_i18n_coverage.md, _i18n_dialog_coverage.md и open_issues.md
   переписаны. RECORD; коммит выполняется.
+
+- Исправлены битые короткие голоса (2026-11-20/21): MFAudio криво декодировал
+  четкие короткие реплики (ZC 0.2-0.29 вместо нормы 0.04-0.09, урезанная
+  длительность; пример ch2.5_ha_008 / id 1857). Найдено 225 таких ogg.
+  Решение: ffmpeg Sony PS2 VAG decoder (-f vag) + перезапись WAV-заголовка
+  22050 Hz mono + lowpass 3000 Hz для 16 упрямых файлов. Инструмент
+  tools/media/fix_broken_voices.py (scan / fix --apply), отчёт
+  reports/voice_fix_broken.md. RECHECK: rescan 0 broken; ch2.5_ha_008 ZC 0.075;
+  audio_converter check OK, check_project OK, compile rc=0. Медиа (ogg) в git
+  не коммитятся. RECORD.
