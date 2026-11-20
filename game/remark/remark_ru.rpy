@@ -1286,4 +1286,168 @@ translate russian strings:
     
     old "{size=-2}And now — back to Halkeginia.{/size}{#r}"
     new "{size=-2}А теперь — обратно в Халкегинию.{/size}"
-    
+
+translate russian strings:
+
+    old "So, where was I?{#r}"
+    new "Так, на чём я остановился?"
+
+    old "Oh, right. Two chapters. Four months. By hand.{#r}"
+    new "А, точно. Две главы. Четыре месяца. Вручную."
+
+    old "And then I thought — what if I don't do the rest myself?{#r}"
+    new "А потом я подумал — а что, если остальное делать не самому?"
+
+    old "I called in the agents.{#r}"
+    new "Я позвал агентов."
+
+    old "One reads the original Japanese.{#r}"
+    new "Один читает оригинал на японском."
+
+    old "Another writes English.{#r}"
+    new "Другой пишет по-английски."
+
+    old "A third makes Russian.{#r}"
+    new "Третий делает русский."
+
+    old "And a fourth just sits there and argues with the others.{#r}"
+    new "А четвёртый просто сидит и спорит с остальными."
+
+    old "They argued. A lot.{#r}"
+    new "Они спорили. Много."
+
+    old "One says 'she smiled', another says 'she forced a smile'.{#r}"
+    new "Один говорит «она улыбнулась», другой — «она выдавила улыбку»."
+
+    old "For a normal person it's the same thing.{#r}"
+    new "Для нормального человека это одно и то же."
+
+    old "For an agent it's a whole investigation.{#r}"
+    new "Для агента — целое расследование."
+
+    old "I didn't sleep. Well, they didn't sleep.{#r}"
+    new "Я не спал. Ну, они не спали."
+
+    old "I just watched the logs scroll by.{#r}"
+    new "Я просто смотрел, как бегут логи."
+
+    old "Twenty-nine chapters.{#r}"
+    new "Двадцать девять глав."
+
+    old "All of them. Translated, checked, re-checked and checked again.{#r}"
+    new "Все. Переведено, проверено, перепроверено и ещё раз проверено."
+
+    old "Seventeen thousand five hundred lines.{#r}"
+    new "Семнадцать с половиной тысяч строк."
+
+    old "A person would need years.{#r}"
+    new "Человеку нужны были бы годы."
+
+    old "The agents needed a week.{#r}"
+    new "Агентам понадобилась неделя."
+
+    old "But that's not even the funniest part.{#r}"
+    new "Но это ещё не самое смешное."
+
+    old "The audio.{#r}"
+    new "Аудио."
+
+    old "Sixteen thousand voice clips pulled out of the PS2 archive.{#r}"
+    new "Шестнадцать тысяч голосовых файлов, вытащенных из архива PS2."
+
+    old "I decoded them with an old utility from two thousand two.{#r}"
+    new "Я декодировал их старой утилитой двухтысяч второго года."
+
+    old "And most of it worked.{#r}"
+    new "И большинство завелось."
+
+    old "But the short lines...{#r}"
+    new "Но короткие реплики..."
+
+    old "'Eh?' 'Hmm?' 'Ah?'{#r}"
+    new "«Э?», «Хм?», «А?»"
+
+    old "They came out sounding like a bag of gravel.{#r}"
+    new "Получилось как мешок щебёнки."
+
+    old "I spent evenings on it.{#r}"
+    new "Я убил на это вечера."
+
+    old "Tried one decoder. Tried another.{#r}"
+    new "Пробовал один декодер. Потом другой."
+
+    old "Then the agents found a different one — straight from ffmpeg.{#r}"
+    new "Потом агенты нашли другой — прямо в ffmpeg."
+
+    old "Two hundred and twenty-five broken clips.{#r}"
+    new "Двести двадцать пять битых файлов."
+
+    old "Fixed. All of them.{#r}"
+    new "Починено. Все."
+
+    old "'Eh?' now actually sounds like 'eh?'.{#r}"
+    new "«Э?» теперь звучит как «Э?»."
+
+    old "Machines are weird.{#r}"
+    new "Машины — странные штуки."
+
+    old "But they work.{#r}"
+    new "Но они работают."
+
+    old "So here we are.{#r}"
+    new "И вот мы здесь."
+
+    old "The whole game. In three languages. With working voices.{#r}"
+    new "Вся игра. На трёх языках. С работающими голосами."
+
+    old "And a story about how four months of work turned into one week.{#r}"
+    new "И история о том, как четыре месяца работы превратились в неделю."
+
+    old "Thanks, agents.{#r}"
+    new "Спасибо, агенты."
+
+    old "The agents finished the job{#r}"
+    new "Агенты довели дело до конца"
+
+    old "A week later...{#r}"
+    new "Неделю спустя..."
+
+translate russian strings:
+
+    old "A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}"
+    new "Число, которое показывает, как часто колебания меняют направление. Слишком высокое — это шум, а не речь."
+
+    old "A stuttering, hissing mess instead of a human voice.{#r}"
+    new "Заикающаяся шипящая каша вместо человеческого голоса."
+
+    old "An auditor. Its job is to say 'no, that's not what was said'.{#r}"
+    new "Аудитор. Его работа — говорить «нет, было сказано не это»."
+
+    old "Can't hear the difference? Lucky you. The agents can.{#r}"
+    new "Не слышите разницы? Вам повезло. Агенты слышат."
+
+    old "Dialogue, choices, thoughts, menus. Everything the player can read.{#r}"
+    new "Реплики, выборы, мысли, меню. Всё, что игрок может прочесть."
+
+    old "It knows the old PlayStation audio format. The very same one the game used.{#r}"
+    new "Он знает старый аудиоформат PlayStation. Тот самый, что использовала игра."
+
+    old "Not bad for a bunch of text-hungry programs.{#r}"
+    new "Неплохо для кучки программ, жадных до текста."
+
+
+    old "Programs that can read, write and check text. A whole crowd of them.{#r}"
+    new "Программы, которые умеют читать, писать и проверять текст. Целая толпа."
+
+    old "The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}"
+    new "Первые две. Пролог и первая глава. Автор сделал их сам, медленно, строку за строкой."
+
+    old "They check every line against the Japanese source. Every single one.{#r}"
+    new "Они сверяют каждую строку с японским оригиналом. Абсолютно каждую."
+
+    old "They measured it. Something called zero crossings.{#r}"
+    new "Они это измерили. Что-то под названием «переходы через ноль»."
+
+    old "{size=+14}A week later...{/size}{#r}"
+    new "{size=+14}Неделю спустя...{/size}"
+

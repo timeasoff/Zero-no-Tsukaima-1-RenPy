@@ -1285,3 +1285,168 @@ translate japanese strings:
 
     old "{size=-2}And now — back to Halkeginia.{/size}{#r}"
     new "{size=-2}それでは――ハルケギニアへ戻ろう。{/size}"
+
+translate japanese strings:
+
+    old "So, where was I?{#r}"
+    new "えーと、どこまで話したっけ？"
+
+    old "Oh, right. Two chapters. Four months. By hand.{#r}"
+    new "あ、そうだ。二章。四ヶ月。手作業でね。"
+
+    old "And then I thought — what if I don't do the rest myself?{#r}"
+    new "で、思ったんだ。残りを自分でやらなくてもいいんじゃないか？って。"
+
+    old "I called in the agents.{#r}"
+    new "エージェントを呼んだよ。"
+
+    old "One reads the original Japanese.{#r}"
+    new "一人は日本語の原典を読む。"
+
+    old "Another writes English.{#r}"
+    new "もう一人は英語を書く。"
+
+    old "A third makes Russian.{#r}"
+    new "三人目はロシア語を作る。"
+
+    old "And a fourth just sits there and argues with the others.{#r}"
+    new "四人目はただ座って、みんなと喧嘩してる。"
+
+    old "They argued. A lot.{#r}"
+    new "喧嘩したよ。かなり。"
+
+    old "One says 'she smiled', another says 'she forced a smile'.{#r}"
+    new "「彼女は笑った」と言う子と、「笑おうとした」と言う子がいて。"
+
+    old "For a normal person it's the same thing.{#r}"
+    new "普通の人には同じに見える。"
+
+    old "For an agent it's a whole investigation.{#r}"
+    new "エージェントにとっては大規模な調査だ。"
+
+    old "I didn't sleep. Well, they didn't sleep.{#r}"
+    new "寝てないよ。まあ、彼らが寝てないだけだけど。"
+
+    old "I just watched the logs scroll by.{#r}"
+    new "ログが流れるのを眺めてただけさ。"
+
+    old "Twenty-nine chapters.{#r}"
+    new "二十九章。"
+
+    old "All of them. Translated, checked, re-checked and checked again.{#r}"
+    new "全部だ。翻訳して、確認して、再確認して、また確認。"
+
+    old "Seventeen thousand five hundred lines.{#r}"
+    new "一万七千五百行。"
+
+    old "A person would need years.{#r}"
+    new "人間なら何年もかかる。"
+
+    old "The agents needed a week.{#r}"
+    new "エージェントは一週間で終わらせた。"
+
+    old "But that's not even the funniest part.{#r}"
+    new "でも、一番面白いのはまだ先だ。"
+
+    old "The audio.{#r}"
+    new "音声だ。"
+
+    old "Sixteen thousand voice clips pulled out of the PS2 archive.{#r}"
+    new "PS2のアーカイブから取り出した一万六千のボイス。"
+
+    old "I decoded them with an old utility from two thousand two.{#r}"
+    new "二千二年の古いツールでデコードしたんだ。"
+
+    old "And most of it worked.{#r}"
+    new "だいたいは上手くいった。"
+
+    old "But the short lines...{#r}"
+    new "でも短いセリフは……"
+
+    old "'Eh?' 'Hmm?' 'Ah?'{#r}"
+    new "「え？」「ん？」「あ？」"
+
+    old "They came out sounding like a bag of gravel.{#r}"
+    new "砂利の袋みたいな音になったよ。"
+
+    old "I spent evenings on it.{#r}"
+    new "夜を何晩も潰した。"
+
+    old "Tried one decoder. Tried another.{#r}"
+    new "デコーダを替えてみたり、別のにしてみたり。"
+
+    old "Then the agents found a different one — straight from ffmpeg.{#r}"
+    new "そこでエージェントが見つけたんだ。ffmpegの中に直接あるやつを。"
+
+    old "Two hundred and twenty-five broken clips.{#r}"
+    new "二百二十五個の壊れたファイル。"
+
+    old "Fixed. All of them.{#r}"
+    new "直った。全部ね。"
+
+    old "'Eh?' now actually sounds like 'eh?'.{#r}"
+    new "「え？」がちゃんと「え？」って聞こえるようになった。"
+
+    old "Machines are weird.{#r}"
+    new "機械って変だよね。"
+
+    old "But they work.{#r}"
+    new "でも働くんだよな。"
+
+    old "So here we are.{#r}"
+    new "で、今ここにいる。"
+
+    old "The whole game. In three languages. With working voices.{#r}"
+    new "ゲーム全部。三言語で。音声もちゃんと動いて。"
+
+    old "And a story about how four months of work turned into one week.{#r}"
+    new "四ヶ月の作業が一週間になった、っていう話もね。"
+
+    old "Thanks, agents.{#r}"
+    new "ありがとな、エージェントたち。"
+
+    old "The agents finished the job{#r}"
+    new "エージェントが仕上げた話"
+
+    old "A week later...{#r}"
+    new "一週間後……"
+
+translate japanese strings:
+
+    old "A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}"
+    new "音の波がどれくらい頻繁に反転するかを示す数値。高すぎると音声じゃなくてノイズだ。"
+
+    old "A stuttering, hissing mess instead of a human voice.{#r}"
+    new "人間の声の代わりに、吃ってシューシュー言うグチャグチャな音。"
+
+    old "An auditor. Its job is to say 'no, that's not what was said'.{#r}"
+    new "監査役だ。仕事は「いや、そうは言ってない」と言うこと。"
+
+    old "Can't hear the difference? Lucky you. The agents can.{#r}"
+    new "違いが聞こえない？　ラッキーだな。エージェントには聞こえてるよ。"
+
+    old "Dialogue, choices, thoughts, menus. Everything the player can read.{#r}"
+    new "セリフ、選択肢、思考、メニュー。プレイヤーが読めるものは全部だ。"
+
+    old "It knows the old PlayStation audio format. The very same one the game used.{#r}"
+    new "古いPlayStationの音声形式を知ってる。ゲームが使ってたのと同じやつね。"
+
+    old "Not bad for a bunch of text-hungry programs.{#r}"
+    new "文字を食いがるプログラムの集まりにしては上出来だ。"
+
+
+    old "Programs that can read, write and check text. A whole crowd of them.{#r}"
+    new "読んで、書いて、確認できるプログラム。一大勢力だよ。"
+
+    old "The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}"
+    new "最初の二つ。プロローグと一章だ。作者が自分で、ゆっくり一行ずつやった。"
+
+    old "They check every line against the Japanese source. Every single one.{#r}"
+    new "すべての行を日本語の原典と照合する。一行残らずね。"
+
+    old "They measured it. Something called zero crossings.{#r}"
+    new "測定したんだ。「ゼロ交差」っていうやつで。"
+
+    old "{size=+14}A week later...{/size}{#r}"
+    new "{size=+14}一週間後……{/size}"
+

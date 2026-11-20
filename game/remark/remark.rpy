@@ -311,6 +311,9 @@ label remark_menu:
 
             jump remark_future
 
+        "The agents finished the job{#r}":
+            jump remark_continuation
+
         "✨ Thanks{#r}":
             jump remark_thanks_menu
 
@@ -1580,6 +1583,140 @@ label remark_future:
     tms "Get back to the game.{#r}"
 
     tms "I've already gotten ahead of myself here.{#r}"
+
+    jump remark_return
+
+
+# ============================================================
+# ПРОДОЛЖЕНИЕ — КАК АГЕНТЫ ДОЖАЛИ ПЕРЕВОД
+# ============================================================
+
+label remark_continuation:
+
+    $ fade_fx("cr1", bg_position="default")
+
+    tms "So, where was I?{#r}"
+
+    tms "Oh, right. Two chapters. Four months. By hand.{#r}"
+
+    th_tms "The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}"
+
+    tms "And then I thought — what if I don't do the rest myself?{#r}"
+
+    call show_hacker from _call_show_hacker_cont
+
+    tms "I called in the agents.{#r}"
+
+    th_tms "Programs that can read, write and check text. A whole crowd of them.{#r}"
+
+    tms "One reads the original Japanese.{#r}"
+
+    tms "Another writes English.{#r}"
+
+    tms "A third makes Russian.{#r}"
+
+    tms "And a fourth just sits there and argues with the others.{#r}"
+
+    th_tms "An auditor. Its job is to say 'no, that's not what was said'.{#r}"
+
+    tms "They argued. A lot.{#r}"
+
+    tms "One says 'she smiled', another says 'she forced a smile'.{#r}"
+
+    tms "For a normal person it's the same thing.{#r}"
+
+    tms "For an agent it's a whole investigation.{#r}"
+
+    th_tms "They check every line against the Japanese source. Every single one.{#r}"
+
+    tms "I didn't sleep. Well, they didn't sleep.{#r}"
+
+    tms "I just watched the logs scroll by.{#r}"
+
+    scene black
+    centered "{size=+14}A week later...{/size}{#r}"
+
+    $ fade_fx("cr4", bg_position="default")
+
+    tms "Twenty-nine chapters.{#r}"
+
+    tms "All of them. Translated, checked, re-checked and checked again.{#r}"
+
+    tms "Seventeen thousand five hundred lines.{#r}"
+
+    th_tms "Dialogue, choices, thoughts, menus. Everything the player can read.{#r}"
+
+    tms "A person would need years.{#r}"
+
+    tms "The agents needed a week.{#r}"
+
+    "＼(＾▽＾)／"
+
+    play sound win2
+
+    pause(0.6)
+
+    tms "But that's not even the funniest part.{#r}"
+
+    $ fade_fx("cr2", bg_position="default")
+
+    tms "The audio.{#r}"
+
+    th_tms "Sixteen thousand voice clips pulled out of the PS2 archive.{#r}"
+
+    tms "I decoded them with an old utility from two thousand two.{#r}"
+
+    tms "And most of it worked.{#r}"
+
+    tms "But the short lines...{#r}"
+
+    tms "'Eh?' 'Hmm?' 'Ah?'{#r}"
+
+    tms "They came out sounding like a bag of gravel.{#r}"
+
+    th_tms "A stuttering, hissing mess instead of a human voice.{#r}"
+
+    call show_hacker from _call_show_hacker_cont2
+
+    tms "I spent evenings on it.{#r}"
+
+    tms "Tried one decoder. Tried another.{#r}"
+
+    tms "Then the agents found a different one — straight from ffmpeg.{#r}"
+
+    th_tms "It knows the old PlayStation audio format. The very same one the game used.{#r}"
+
+    tms "Two hundred and twenty-five broken clips.{#r}"
+
+    tms "Fixed. All of them.{#r}"
+
+    tms "'Eh?' now actually sounds like 'eh?'.{#r}"
+
+    th_tms "Can't hear the difference? Lucky you. The agents can.{#r}"
+
+    tms "They measured it. Something called zero crossings.{#r}"
+
+    th_tms "A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}"
+
+    tms "Machines are weird.{#r}"
+
+    tms "But they work.{#r}"
+
+    call hide_hacker from _call_hide_hacker_cont
+
+    $ fade_fx("cr5", bg_position="default")
+
+    tms "So here we are.{#r}"
+
+    tms "The whole game. In three languages. With working voices.{#r}"
+
+    tms "And a story about how four months of work turned into one week.{#r}"
+
+    th_tms "Not bad for a bunch of text-hungry programs.{#r}"
+
+    tms "Thanks, agents.{#r}"
+
+    pause(0.7)
 
     jump remark_return
 

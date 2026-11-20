@@ -6854,3 +6854,12 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   reports/voice_fix_broken.md. RECHECK: rescan 0 broken; ch2.5_ha_008 ZC 0.075;
   audio_converter check OK, check_project OK, compile rc=0. Медиа (ogg) в git
   не коммитятся. RECORD.
+
+- Remark: добавлен раздел «Продолжение» (label remark_continuation) — живой
+  рассказ от первого лица в стиле существующей ремарки: как агенты за неделю
+  перевели 29 глав / 17 513 строк, которые человек делал 4 месяца на двух
+  главах; как аудитор спорил с переводчиками из-за «улыбнулась/выдавила
+  улыбку»; как чинились 225 битых коротких голосов через ffmpeg VAG decoder.
+  Пункт добавлен в меню remark; 51 новая {#r}-строка переведена на RU/JA.
+  RECHECK: compile rc=0, check_project OK, 0 missing / 0 duplicate old.
+  RECORD; коммит выполняется.
