@@ -6863,3 +6863,8 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   Пункт добавлен в меню remark; 51 новая {#r}-строка переведена на RU/JA.
   RECHECK: compile rc=0, check_project OK, 0 missing / 0 duplicate old.
   RECORD; коммит выполняется.
+
+- Обновлён список открытых проблем (2026-11-20): перевод CLOSED (17513/17513),
+  225 битых голосов FIXED (VAG), приоритет смещён на неизвестные id(K)
+  (156 штук, by_id.md), спрайты-эмоции, 77 NO AUDIO, Save/Load, канон §8.
+  RECORD.
