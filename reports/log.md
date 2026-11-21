@@ -6868,3 +6868,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   225 битых голосов FIXED (VAG), приоритет смещён на неизвестные id(K)
   (156 штук, by_id.md), спрайты-эмоции, 77 NO AUDIO, Save/Load, канон §8.
   RECORD.
+
+- 77 NO AUDIO в sp91 РЕШЕНО (2026-11-21): все STV нашлись в
+  ps2_source/VOICE_ID.BIN (их просто не конвертировали). Инструмент
+  tools/media/fix_missing_audio.py: ffmpeg -f vag + lowpass 3000 Hz -> ogg.
+  Создано 80 ogg (77 sp91 + 3 других), ZC max 0.106 (норма).
+  RECHECK: audio_converter check нет_аудио=0 OK; check_project OK; compile rc=0.
+  RECORD: reports/voice_missing_fix.md, reports/extra/no_audio_ch91.md.
+  Коммит выполняется.
