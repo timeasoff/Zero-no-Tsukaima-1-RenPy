@@ -348,7 +348,7 @@ label sp90_scene_1539:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # [TRANS trans("crossfade", 1000)]
     # うふふふふふ……。新しい首輪、よく似合うわよ。……選ぶの苦労したんだからね？
     voice "sp90_s1539_014"
@@ -396,7 +396,7 @@ label sp90_scene_1540:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # [TRANS trans("crossfade", 1000)]
     # ……うううっ。なんでこんなことに。
     voice "sp90_s1540_013"
@@ -2461,7 +2461,7 @@ label sp90_scene_1580:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # [TRANS trans("crossfade", 1000)]
     # ジャラ……ジャラララ……。
     th "Jingle… jingle-jingle-jingle…{#sp90_s1580_007}"
@@ -2594,7 +2594,7 @@ label sp90_scene_1582:
     s "Woof woof woof!{#sp90_s1582_002}"
 
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # ……あ～ら、よくできたわね。バカ犬にしては上出来よ？
     voice "sp90_s1582_004"
     l "……Oh my, well done. Not bad for a stupid dog, hmm?{#sp90_s1582_004}"
@@ -2719,7 +2719,7 @@ label sp90_scene_1585:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # ……わ、わん！
     voice "sp90_s1585_002"
     s "……W-Woof!{#sp90_s1585_002}"
@@ -2743,7 +2743,7 @@ label sp90_scene_1585:
     s "……Huh?{#sp90_s1585_007}"
 
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # 返事は『わん』でしょ！
     voice "sp90_s1585_009"
     l "Your answer is 'woof', isn't it!{#sp90_s1585_009}"
@@ -2762,7 +2762,7 @@ label sp90_scene_1586:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # ……あ、ありがとうございます。
     voice "sp90_s1586_002"
     s "……Ah, thank you.{#sp90_s1586_002}"
@@ -2785,7 +2785,7 @@ label sp90_scene_1587:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # そ、そんな労力は使わないでください。
     voice "sp90_s1587_002"
     s "P-Please don't go to so much trouble.{#sp90_s1587_002}"
@@ -2820,7 +2820,7 @@ label sp90_scene_1588:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # ふんっ！それでいいのよっ！
     voice "sp90_s1588_002"
     l "Hmph! That's more like it!{#sp90_s1588_002}"
@@ -2857,7 +2857,7 @@ label sp90_scene_1589:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # （し、仕方ない。やってやる！やってやるよぉっ！）
     s "(F-Fine. I'll do it! I'll do it, I tell you!){#sp90_s1589_002}"
 
@@ -2926,7 +2926,7 @@ label sp90_scene_1590:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # お、俺にもプライドってものが……。
     voice "sp90_s1590_002"
     s "I-I've got my pride too, you know…{#sp90_s1590_002}"
@@ -2977,7 +2977,7 @@ label sp90_scene_1591:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # ……３回まわってワン！
     voice "sp90_s1591_002"
     s "……Spin three times and woof!{#sp90_s1591_002}"
@@ -3056,7 +3056,7 @@ label sp90_scene_1593:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # お、俺は犬じゃないっ！
     voice "sp90_s1593_002"
     s "Oh, I'm not a dog!{#sp90_s1593_002}"
@@ -3092,7 +3092,7 @@ label sp90_scene_1594:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # も、文句はないです……ワン！
     voice "sp90_s1594_002"
     s "N-No complaints…… Woof!{#sp90_s1594_002}"
@@ -3111,7 +3111,7 @@ label sp90_scene_1595:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # ち、ちくしょう！い、いつかはルイズに……逆に……。
     voice "sp90_s1595_002"
     s "D-Damn it! S-Someday I'll turn the tables on Louise……{#sp90_s1595_002}"
@@ -3159,7 +3159,7 @@ label sp90_scene_1595:
     s "Kya-in, kya-in!{#sp90_s1595_024}"
 
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # → next scene 1596
     jump sp90_scene_1596
     return
@@ -3170,7 +3170,7 @@ label sp90_scene_1596:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # そう、ね……。
     voice "sp90_s1596_002"
     l "Yes……{#sp90_s1596_002}"
@@ -3215,7 +3215,7 @@ label sp90_scene_1597:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # ……う、うれしいですワン！
     voice "sp90_s1597_002"
     s "……I-I'm happy, woof!{#sp90_s1597_002}"
@@ -3241,7 +3241,7 @@ label sp90_scene_1598:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # あ、あれ？
     voice "sp90_s1598_002"
     s "H-Huh?{#sp90_s1598_002}"
@@ -3272,7 +3272,7 @@ label sp90_scene_1598:
     s "H-Huh? It suddenly feels better…… woof.{#sp90_s1598_009}"
 
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # そう？……それでいいのよ。
     voice "sp90_s1598_011"
     l "Oh?…… That's fine, then.{#sp90_s1598_011}"
@@ -3287,7 +3287,7 @@ label sp90_scene_1599:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # と、友達に噂されると恥ずかしいし……。
     voice "sp90_s1599_002"
     s "B-Besides, it'd be embarrassing if my friends heard about it……{#sp90_s1599_002}"
@@ -3306,7 +3306,7 @@ label sp90_scene_1600:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("id(165)")
+    $ dissolve_fx("s_dog")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

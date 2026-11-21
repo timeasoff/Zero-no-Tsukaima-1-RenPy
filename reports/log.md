@@ -6876,3 +6876,13 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: audio_converter check нет_аудио=0 OK; check_project OK; compile rc=0.
   RECORD: reports/voice_missing_fix.md, reports/extra/no_audio_ch91.md.
   Коммит выполняется.
+
+- Канон routes.md §8 — закрыты ещё 2 вопроса (2026-11-21):
+  1) Визуал ошейника: CG 165 = s_dog.webp (Сайто в ошейнике с цепью);
+     id 213 = ready_to_blow (Луиза с кнутом), НЕ ошейник. Записано в
+     image_id_map.csv, 22 вызова id(165) заменены на s_dog.
+  2) Подписи слотов ２…７: отладочное меню SCENE_1867/1868 кодирует
+     tdtest_type=0..5 как индекс слота +2;не имеет отношения к likeNameMap/nameMap/
+     zero_route. RESOLVED в routes.md §7.6 п.4 и §8 п.10.
+  Остальные §8 вопросы (tndlEnd, гл.21, гл.25) уже статус FIXED/OPEN.
+  RECHECK: compile rc=0, check_project OK. RECORD.

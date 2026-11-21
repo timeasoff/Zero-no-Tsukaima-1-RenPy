@@ -193,7 +193,7 @@ image_id,kind,filename,source,notes,uses,chapters
 161,cg,,90 [EVENT_CG event image=+161],,21,90
 162,cg,,90 [EVENT_CG event image=+162],,6,90
 163,cg,,90 [EVENT_CG event image=+163],,10,90
-165,cg,,90 [EVENT_CG event image=+165],,23,90
+165,cg,s_dog,90 [EVENT_CG event image=+165],визуальная сверка 2026-11-21: SCENE 1539 (надевание ошейника) = cg/s_dog.webp; CG 213 = ready_to_blow (луиза с кнутом) — не ошейник,23,90
 166,cg,,90 [EVENT_CG event image=+166],,6,90
 167,cg,,90 [EVENT_CG event image=+167],,10,90
 168,cg,,90 [EVENT_CG event image=+168],,19,90
