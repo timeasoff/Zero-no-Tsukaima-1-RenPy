@@ -117,7 +117,9 @@ define PORTRAIT_ROW_YALIGN = 0.30
 # --- СПРАЙТ СБОКУ (sprite_choice) ---
 # Спрайт показывается ровно так же, как в игре (zoom как у обычных персонажей),
 # чтобы не был огромным. Значения совпадают с normal_right из show_sprites.rpy.
-define SPRITE_CHOICE_ZOOM   = 0.55
+# 0.55 / 0.70: источник спрайта ужат в 0.70 раза (2201x1920 -> 1541x1344),
+# zoom скомпенсирован — размер на экране и траектория прежние.
+define SPRITE_CHOICE_ZOOM   = 0.7857142857142857
 define SPRITE_CHOICE_XALIGN = 1.0
 define SPRITE_CHOICE_YALIGN = 1.0
 # Длительность плавной смены спрайта при наведении

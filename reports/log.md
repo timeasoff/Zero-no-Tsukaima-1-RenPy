@@ -6886,3 +6886,16 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
      zero_route. RESOLVED в routes.md §7.6 п.4 и §8 п.10.
   Остальные §8 вопросы (tndlEnd, гл.21, гл.25) уже статус FIXED/OPEN.
   RECHECK: compile rc=0, check_project OK. RECORD.
+
+- Даунскейл ассетов без потери качества (2026-11-23): источники x4-апскейла
+  (спрайты 2201x1920 / tall 3360x2336, CG 2560x1792) ужаты до 1541x1344 /
+  1848x1285 / 1920x1344; zoom скомпенсирован (0.55->0.7857143, 0.70/0.55tall->1.0,
+  0.60->0.8571429, CG 0.65->0.8666667 через новый cg_vignette) так, что
+  source*zoom = размер на экране сохранён с точностью до 0.3 px — все xalign-слайды
+  и chara_move не изменились. DETECT->INVESTIGATE->CLASSIFY WARNING->FIXED.
+  RECHECK: PSNR 44-47 dB после webp q95, кроп 1:1 без видимой разницы; 557/557 файлов,
+  0 битых; cg 497.4->49.1 MB, chara 309.9->48.2 MB (итого -88%); BG не трогался.
+  check_renpy_syntax OK, check_project OK (0 errors). compile SDK недоступен на хосте.
+  RECORD: reports/assets_downscale_2026-11-23.md. Медиа вне git; бэкап пользователя.
+  ??? : definitions.rpy:249-252 ссылается на chara/aislop/, файлы лежат в chara/grok/
+  (старое расхождение, не вызвано этим патчем). Медиа не коммитится.

@@ -35,6 +35,13 @@ transform bg_vignette:
     xalign 0.5
     yalign 0.5
 
+transform cg_vignette:
+    # CG ужат 2560x1792 -> 1920x1344 (x0.75).
+    # 0.65 / 0.75 сохраняет прежний размер на экране: 1664x1165.
+    zoom 0.8666666666666667
+    xalign 0.5
+    yalign 0.5
+
 transform color_cover:
     zoom 2.0
     xalign 0.5
@@ -288,7 +295,7 @@ init -1 python:
             zorder=-100
         )
         if type == "cg":
-            bg_position = "vignette"
+            bg_position = "cg_vignette"
 
         # По умолчанию перекрывающие эффекты (fade/flash) убирают персонажей,
         # тряска (hit/blow) — оставляет.
@@ -357,6 +364,9 @@ init -1 python:
                 elif bg_position == "vignette":
                     _show_vignette()
                     position = bg_vignette
+                elif bg_position == "cg_vignette":
+                    _show_vignette()
+                    position = cg_vignette
                 elif bg_position == "fullscreen":
                     position = fullscreen
                 elif bg_position == "cover":

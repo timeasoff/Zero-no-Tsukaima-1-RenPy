@@ -1,77 +1,77 @@
 # chara position
 transform normal_center:
-    zoom 0.55  
+    zoom 0.7857142857142857  
     xalign 0.5
     yalign 1.0
 
 transform normal_right:
-    zoom 0.55     
+    zoom 0.7857142857142857     
     xalign 1.2  
     yalign 1.0    
 
 transform normal_left:
-    zoom 0.55 
+    zoom 0.7857142857142857 
     xalign -0.2
     yalign 1.0        
 
 transform close_center:
-    zoom 0.70  
+    zoom 1.0
     xalign 0.5
     yalign 0.15
 
 transform close_left_npc:
-    zoom 0.60 
+    zoom 0.8571428571428571
     xalign -0.3
     yalign 1.0        
 
 transform close_right_npc:
-    zoom 0.60 
+    zoom 0.8571428571428571
     xalign 1.9
     yalign 0.95    
 
 
 # slide
 transform slide_left_out_generic:
-    yalign 1.0 zoom 0.55 alpha 1.0
+    yalign 1.0 zoom 0.7857142857142857 alpha 1.0
     ease 0.4 xalign -0.3 alpha 0
 
 transform slide_right_out_generic:
-    yalign 1.0 zoom 0.55 alpha 1.0
+    yalign 1.0 zoom 0.7857142857142857 alpha 1.0
     ease 0.4 xalign 1.3 alpha 0
 
 # === LEFT SLIDES ===
 transform slide_left_in:
-    xalign -0.3 yalign 1.0 zoom 0.55 alpha 0.1
+    xalign -0.3 yalign 1.0 zoom 0.7857142857142857 alpha 0.1
     ease 0.4 xalign 0.05 alpha 1.0
 
 transform slide_left_out:
-    xalign 0.05 yalign 1.0 zoom 0.55 alpha 1.0
+    xalign 0.05 yalign 1.0 zoom 0.7857142857142857 alpha 1.0
     ease 0.4 xalign -0.3 alpha 0
 
 transform slide_left_to_center_in:
-    xalign -0.3 yalign 1.0 zoom 0.55 alpha 0.1
+    xalign -0.3 yalign 1.0 zoom 0.7857142857142857 alpha 0.1
     ease 0.4 xalign 0.5 alpha 1.0    
 
 # === RIGHT SLIDES ===
 transform slide_right_in:
-    xalign 1.3 yalign 1.0 zoom 0.55 alpha 0.1
+    xalign 1.3 yalign 1.0 zoom 0.7857142857142857 alpha 0.1
     ease 0.4 xalign 0.95 alpha 1.0
 
 transform slide_right_out:
-    xalign 0.95 yalign 1.0 zoom 0.55 alpha 1.0
+    xalign 0.95 yalign 1.0 zoom 0.7857142857142857 alpha 1.0
     ease 0.4 xalign 1.3 alpha 0
 
 transform slide_center_to_right_out:
-    xalign 0.5 yalign 1.0 zoom 0.55 alpha 1.0
+    xalign 0.5 yalign 1.0 zoom 0.7857142857142857 alpha 1.0
     ease 0.4 xalign 1.3 alpha 0  
 
 # === CENTER TO SIDE SLIDES ===
 transform slide_center_to_left:
-    xalign 0.5 yalign 1.0 zoom 0.55 alpha 1.0
+    xalign 0.5 yalign 1.0 zoom 0.7857142857142857 alpha 1.0
     ease 0.4 xalign -0.2 alpha 1.0
 
 transform slide_center_to_right:
-    xalign 0.5 yalign 1.0 zoom 0.55 alpha 1.0
+    xalign 0.5 yalign 1.0 zoom 0.7857142857142857 alpha 1.0
     ease 0.4 xalign 1.2 alpha 1.0
 
 
@@ -81,21 +81,26 @@ transform slide_center_to_right:
 init -1 python:
     import math  # [FIX] вынесен в начало, а не внутрь _slide_dur
 
+    # === ДАУНСКЕЙЛ ИСТОЧНИКОВ (2026-11-23) ===
+    # Спрайты ужаты: 2201x1920 -> 1541x1344 (x0.70),
+    # tall 3360x2336 -> 1848x1285 (x0.55). zoom увеличен обратно, чтобы
+    # source*zoom (размер на экране) не изменился — все xalign-траектории
+    # слайдов и интерполяция zoom в chara_move остаются прежними.
     CHARA_GEOM = {
-        ("normal", "left"):   (0.55, -0.20, 1.00),
-        ("normal", "center"): (0.55,  0.50, 1.00),
-        ("normal", "right"):  (0.55,  1.20, 1.00),
+        ("normal", "left"):   (0.7857142857142857, -0.20, 1.00),
+        ("normal", "center"): (0.7857142857142857,  0.50, 1.00),
+        ("normal", "right"):  (0.7857142857142857,  1.20, 1.00),
 
-        ("big",    "left"):   (0.70, -0.30, 1.00),
-        ("big",    "center"): (0.70,  0.50, 0.15),
-        ("big",    "right"):  (0.70,  1.40, 0.95),
+        ("big",    "left"):   (1.0, -0.30, 1.00),
+        ("big",    "center"): (1.0,  0.50, 0.15),
+        ("big",    "right"):  (1.0,  1.40, 0.95),
 
-        # soldier и др. высокие спрайты (~2336px против ~1720px):
-        # тот же zoom (та же высота на экране), но слоты разнесены шире,
-        # чтобы высокие спрайты не слипались друг с другом
-        ("tall",   "left"):   (0.55, -3.65, 1.00),
-        ("tall",   "center"): (0.55,  0.50, 1.00),
-        ("tall",   "right"):  (0.55,  8.65, 1.00),
+        # soldier и др. высокие спрайты (1848x1285 после даунскейла):
+        # та же высота на экране (source*zoom = константа), но слоты разнесены
+        # шире, чтобы высокие спрайты не слипались друг с другом
+        ("tall",   "left"):   (1.0, -3.65, 1.00),
+        ("tall",   "center"): (1.0,  0.50, 1.00),
+        ("tall",   "right"):  (1.0,  8.65, 1.00),
     }
 
     def _geom(mode, side):
