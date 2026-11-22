@@ -6899,3 +6899,17 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECORD: reports/assets_downscale_2026-11-23.md. Медиа вне git; бэкап пользователя.
   ??? : definitions.rpy:249-252 ссылается на chara/aislop/, файлы лежат в chara/grok/
   (старое расхождение, не вызвано этим патчем). Медиа не коммитится.
+
+- Hotfix даунскейла ассетов (2026-11-23, продолжение): DETECT от пользователя в игре —
+  (1) fade_fx("sky", type="cg") выходил за рамки, (2) mage в show_sprites(("mage","s 1 angry"))
+  стал меньше, (3) s 7 angry показался меньше. INVESTIGATE: sky/sky_night/sky_evening
+  определены как image bg, но не были уменьшены — через cg_vignette 0.867 давали 2218x1553
+  вместо 1664x1165; tall-спрайты (mage/soldier/knight, 3360x2336) были сжаты в 0.55,
+  но показываются через mode="normal" (zoom 0.7857143) -> 1452x1010 вместо 1848x1285;
+  s7_display PSNR архив-vs-новый 47.74 dB, меч в обоих случаях у верхнего края кадра —
+  НЕ изменился. CLASSIFY ERROR (1,2) / FALSE POSITIVE (3). DISPOSITION FIXED (1,2) /
+  PRESERVED — FUNCTIONAL (3). EDIT: sky* -> 1920x1344; 8 tall-спрайтов восстановлены из
+  materials/archive/ZnT1_MEDIA/images/ и пережаты в 0.70 -> 2352x1635; CHARA_GEOM tall zoom
+  возвращён к 0.7857143. RECHECK: геометрия 5 режимов в норме (0.4 px), check_renpy_syntax OK,
+  check_project OK, docker `renpy /workspace/game compile` RC=0. RECORD:
+  reports/assets_downscale_2026-11-23.md обновлён.
