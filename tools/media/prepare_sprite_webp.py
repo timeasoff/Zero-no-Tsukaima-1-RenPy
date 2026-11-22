@@ -19,7 +19,8 @@
 
     <путь>           файл или папка (сканируется рекурсивно)
 
-    --out DIR        куда писать .webp (по умолчанию — рядом с исходником)
+    --out DIR        куда писать .webp (по умолчанию — в подпапку webp_copy)
+    --inplace        писать рядом с исходником вместо подпапки webp_copy
     --size WxH       явно задать целевой размер вместо авто-определения
     --quality N      качество WebP (по умолчанию 95)
     --method N       метод WebP 0..6 (по умолчанию 6, максимум сжатия)
@@ -27,7 +28,11 @@
 
 Примеры:
 
+    # по умолчанию результат попадёт в ./webp_copy/
     python tools/media/prepare_sprite_webp.py "s 7 angry.png" --apply
+
+    # записать прямо рядом с PNG / в нужную папку
+    python tools/media/prepare_sprite_webp.py "s 7 angry.png" --apply --inplace
     python tools/media/prepare_sprite_webp.py D:\\art\\sprites --out D:\\game\\images\\chara\\grok --apply
     python tools/media/prepare_sprite_webp.py foo.png --size 1541x1344 --apply
 
@@ -46,6 +51,9 @@ except ImportError:
 
 
 SUPPORTED = {".png", ".jpg", ".jpeg", ".webp", ".bmp", ".tiff", ".tif"}
+
+# Как и в png_to_webp.py: по умолчанию результат уходит в подпапку, а не поверх исходника
+DEFAULT_OUTPUT_FOLDER = "webp_copy"
 
 # исходный размер -> целевой размер (source * 0.70 для спрайтов, * 0.75 для CG)
 TARGETS = {
@@ -101,6 +109,8 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("path", type=Path, help="файл или папка с изображениями")
     ap.add_argument("--out", type=Path, default=None, help="папка назначения")
+    ap.add_argument("--inplace", action="store_true",
+                    help="писать рядом с исходником вместо подпапки webp_copy")
     ap.add_argument("--size", default=None, help="целевой размер WxH (вместо авто)")
     ap.add_argument("--quality", type=int, default=95)
     ap.add_argument("--method", type=int, default=6)
@@ -134,8 +144,10 @@ def main():
             continue
         if args.out:
             dst = args.out / (src.stem + ".webp")
-        else:
+        elif args.inplace:
             dst = src.with_suffix(".webp")
+        else:
+            dst = src.parent / DEFAULT_OUTPUT_FOLDER / (src.stem + ".webp")
         if dst.resolve() == src.resolve():
             print(f"  {src.name}: выход совпадает с исходником — укажите --out")
             skipped += 1
