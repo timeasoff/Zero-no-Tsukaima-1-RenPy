@@ -6913,3 +6913,15 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   возвращён к 0.7857143. RECHECK: геометрия 5 режимов в норме (0.4 px), check_renpy_syntax OK,
   check_project OK, docker `renpy /workspace/game compile` RC=0. RECORD:
   reports/assets_downscale_2026-11-23.md обновлён.
+
+- Сдвиг mage и утилита сжатия (2026-11-23): DETECT от пользователя — mage после
+  восстановления размера стоит слишком близко к центру. CLASSIFY ERROR (visual).
+  DISPOSITION FIXED: в definitions.rpy добавлен `image mage = Transform("chara/grok/mage.webp",
+  xoffset=-150)` (~-118 px на экране после zoom 0.7857143), остальные спрайты и
+  CHARA_GEOM не тронуты. s 7 angry пользователь правит вручную (USER DECISION).
+  NEW TOOL: tools/media/prepare_sprite_webp.py — тот же пайплайн Lanczos -> WebP q95/m6
+  с авто-таблицей 2201x1920->1541x1344, 3360x2336->2352x1635, 2560x1792->1920x1344;
+  dry-run по умолчанию, --apply для записи. Pillow добавлен в .devcontainer/Dockerfile
+  и в acceptance-проверку. RECHECK: утилита прогнана на тестовом PNG 2201x1920 ->
+  1541x1344 RGBA; docker `renpy /workspace/game compile` RC=0 (с новым image mage);
+  check_renpy_syntax OK, check_project OK. RECORD.

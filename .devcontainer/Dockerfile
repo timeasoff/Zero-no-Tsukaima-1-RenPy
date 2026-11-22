@@ -68,8 +68,9 @@ RUN printf '%s\n' \
     > /usr/local/bin/renpy \
     && chmod +x /usr/local/bin/renpy
 
-# Python helper used by tools/convert_voices_soundfile.py.
-RUN pip install --no-cache-dir soundfile
+# Python helpers: soundfile for tools/media/audio_converter.py,
+# Pillow for tools/media/prepare_sprite_webp.py (Lanczos -> WebP).
+RUN pip install --no-cache-dir soundfile Pillow
 
 # Install the pinned OpenCode version. curl is installed in the system
 # dependencies above.
@@ -82,7 +83,7 @@ RUN git --version \
     && ffmpeg -version | head -n 1 \
     && cwebp -version \
     && rg --version | head -n 1 \
-    && python -c "import soundfile; print('soundfile', soundfile.__version__)" \
+    && python -c "import soundfile, PIL; print('soundfile', soundfile.__version__, 'Pillow', PIL.__version__)" \
     && renpy --version \
     && opencode --version
 

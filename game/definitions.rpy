@@ -250,3 +250,11 @@ image s 3 = "chara/aislop/s 4.webp"
 image s 3 angry = "chara/aislop/s 4 angry.webp"
 image s 3 sad = "chara/aislop/s 4 sad.webp"
 image s 3 shy = "chara/aislop/s 4 shy.webp"
+
+# ==== MAGE: сдвиг к краю кадра (2026-11-23) ====
+# Mage — высокий спрайт (2352x1635), в show_sprites идёт через обычный
+# mode="normal", поэтому при xalign -0.20 его видимая часть оказывается
+# близко к центру. Небольшой отрицательный xoffset прижимает его к левому
+# краю, не затрагивая геометрию остальных персонажей и слайдов.
+# -150 px внутри спрайта => около -118 px на экране после zoom 0.7857143.
+image mage = Transform("chara/grok/mage.webp", xoffset=-150)
