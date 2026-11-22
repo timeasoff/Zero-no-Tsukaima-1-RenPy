@@ -108,6 +108,32 @@ init -1 python:
     def _geom(mode, side):
         return CHARA_GEOM.get((mode, side), CHARA_GEOM[("normal", "center")])
 
+    # Пиксельный сдвиг ОТДЕЛЬНЫХ персонажей в конкретном слоте.
+    # mage — высокий спрайт (2352x1635); в левом слоте он стоит почти
+    # вплотную к центру, поэтому его надо прижать к краю. Раньше это
+    # делалось image-уровневым xoffset=-215, из-за чего mage уезжал
+    # влево также в центре и справа. Здесь сдвиг привязан к слоту.
+    # Значение в экранных пикселях: -215 (в пространстве спрайта) *
+    # 0.7857143 (zoom) ~= -169.
+    SPRITE_XOFFSET = {
+        ("mage", "left"): -169,
+    }
+
+    def _xo_for(img, slot):
+        if not isinstance(img, str):
+            return 0
+        tag = _tag_of(img)
+        # при двух одинаковых персонажах тег имеет вид "mage__left" —
+        # снимаем суффикс слота, чтобы сдвиг работал и в этом случае
+        if "__" in tag:
+            tag = tag.split("__", 1)[0]
+        return SPRITE_XOFFSET.get((tag, slot), 0)
+
+    def _geom_for(img, mode, side):
+        """(zoom, xalign, yalign, xoffset) с учётом персонального сдвига."""
+        z, xa, ya = _geom(mode, side)
+        return z, xa, ya, _xo_for(img, side)
+
     def _off(side, direction, mode="normal"):
         # для tall (высокие спрайты) слоты разнесены шире, чтобы не слипались
         if mode == "tall":
@@ -293,32 +319,37 @@ define EMOTION_ANIM = "dissolve"
 #  ПАРАМЕТРИЧЕСКИЕ ТРАНСФОРМЫ
 # =============================================================================
 
-transform chara_at(z, xa, ya):
+transform chara_at(z, xa, ya, xo=0):
     zoom z
     xalign xa
     yalign ya
+    xoffset xo
     alpha 1.0
 
-transform chara_slide_in(z, xa, ya, sx, dur=0.4):
+transform chara_slide_in(z, xa, ya, sx, dur=0.4, xo=0):
     zoom z
     yalign ya
     xalign sx
+    xoffset xo
     alpha 0.0
     easein dur xalign xa alpha 1.0
 
-transform chara_slide_out(z, xa, ya, ex, dur=0.4):
+transform chara_slide_out(z, xa, ya, ex, dur=0.4, xo=0):
     zoom z
     yalign ya
     xalign xa
+    xoffset xo
     alpha 1.0
     easeout dur xalign ex alpha 0.0
 
-transform chara_move(z0, xa0, ya0, z1, xa1, ya1, dur=0.4):
+transform chara_move(z0, xa0, ya0, z1, xa1, ya1, dur=0.4,
+                     xo0=0, xo1=0):
     zoom z0
     xalign xa0
     yalign ya0
+    xoffset xo0
     alpha 1.0
-    ease dur zoom z1 xalign xa1 yalign ya1
+    ease dur zoom z1 xalign xa1 yalign ya1 xoffset xo1
 
 
 # =============================================================================
@@ -368,10 +399,10 @@ init -1 python:
 
         _max_dur = 0.0
         for s, (tag, img, m, z) in slots.items():
-            zoom_, xa, ya = _geom(m, s)
+            zoom_, xa, ya, xo = _geom_for(img, m, s)
             ex, d = _slide_out_geom(s, dir_of(s), xa, m)   # [ЗАДАЧА 1]
             _max_dur = max(_max_dur, d)
-            renpy.show(img, at_list=[chara_slide_out(zoom_, xa, ya, ex, d)],
+            renpy.show(img, at_list=[chara_slide_out(zoom_, xa, ya, ex, d, xo)],
                        tag=tag, zorder=z)
         renpy.with_statement(None)
         renpy.pause(_max_dur)
@@ -588,8 +619,8 @@ init -1 python:
                 else:
                     store._sprite_z += 1
                     slot_z[s] = store._sprite_z
-                z, xa, ya = _geom(mode, s)
-                renpy.show(nimg, at_list=[chara_at(z, xa, ya)],
+                z, xa, ya, xo = _geom_for(nimg, mode, s)
+                renpy.show(nimg, at_list=[chara_at(z, xa, ya, xo)],
                            tag=tag, zorder=slot_z[s])
             renpy.with_statement(None)
 
@@ -643,7 +674,7 @@ init -1 python:
             for i in range(k):
                 os_, otag, oimg, om, oz = rem_old[i]
                 ns_, ntag, nimg = rem_new[i]
-                movers.append((os_, ns_, otag, ntag, nimg, om))
+                movers.append((os_, ns_, otag, ntag, oimg, nimg, om))
 
             for i in range(k, len(rem_old)):
                 os_, otag, oimg, om, oz = rem_old[i]
@@ -680,10 +711,10 @@ init -1 python:
             if slide_out:
                 _max_dur = 0.0
                 for s, tag, oimg, om in leavers:
-                    z, xa, ya = _geom(om, s)
+                    z, xa, ya, xo = _geom_for(oimg, om, s)
                     ex, d = _slide_out_geom(s, dir_out.get(s), xa, om)   # [ЗАДАЧА 1]
                     _max_dur = max(_max_dur, d)
-                    renpy.show(oimg, at_list=[chara_slide_out(z, xa, ya, ex, d)],
+                    renpy.show(oimg, at_list=[chara_slide_out(z, xa, ya, ex, d, xo)],
                                tag=tag, zorder=old_z_by_slot.get(s, 20))
                 renpy.with_statement(None)
                 renpy.pause(_max_dur)
@@ -697,15 +728,16 @@ init -1 python:
 
         # ---- 2) ПЕРЕЕЗЖАЮЩИЕ ----
         if movers:
-            for os_, ns_, otag, ntag, nimg, om in movers:
-                z1, xa1, ya1 = _geom(mode, ns_)
+            for os_, ns_, otag, ntag, oimg, nimg, om in movers:
+                z1, xa1, ya1, xo1 = _geom_for(nimg, mode, ns_)
                 if noanim_in:
-                    renpy.show(nimg, at_list=[chara_at(z1, xa1, ya1)],
+                    renpy.show(nimg, at_list=[chara_at(z1, xa1, ya1, xo1)],
                                tag=ntag, zorder=slot_z[ns_])
                 else:
-                    z0, xa0, ya0 = _geom(om, os_)
+                    z0, xa0, ya0, xo0 = _geom_for(oimg, om, os_)
                     d = _slide_dur(xa0, xa1)
-                    renpy.show(nimg, at_list=[chara_move(z0, xa0, ya0, z1, xa1, ya1, d)],
+                    renpy.show(nimg, at_list=[chara_move(
+                        z0, xa0, ya0, z1, xa1, ya1, d, xo0, xo1)],
                                tag=ntag, zorder=slot_z[ns_])
                 if otag != ntag and otag not in new_tags_set:
                     renpy.hide(otag)
@@ -714,14 +746,15 @@ init -1 python:
         # ---- 3a) СМЕНА РАЗМЕРА ----
         if resizes:
             for s, otag, ntag, nimg, om in resizes:
-                z1, xa1, ya1 = _geom(mode, s)
+                z1, xa1, ya1, xo1 = _geom_for(nimg, mode, s)
                 if noanim_in:
-                    renpy.show(nimg, at_list=[chara_at(z1, xa1, ya1)],
+                    renpy.show(nimg, at_list=[chara_at(z1, xa1, ya1, xo1)],
                                tag=ntag, zorder=slot_z[s])
                 else:
-                    z0, xa0, ya0 = _geom(om, s)
+                    z0, xa0, ya0, xo0 = _geom_for(nimg, om, s)
                     d = _SLIDE_DUR / max(SLIDE_SPEED, 0.01)
-                    renpy.show(nimg, at_list=[chara_move(z0, xa0, ya0, z1, xa1, ya1, d)],
+                    renpy.show(nimg, at_list=[chara_move(
+                        z0, xa0, ya0, z1, xa1, ya1, d, xo0, xo1)],
                                tag=ntag, zorder=slot_z[s])
                 if otag != ntag and otag not in new_tags_set:
                     renpy.hide(otag)
@@ -730,8 +763,8 @@ init -1 python:
         # ---- 3b) СМЕНА ЭМОЦИИ ----  [ЗАДАЧА 3]
         if emotions:
             for s, otag, ntag, nimg in emotions:
-                z, xa, ya = _geom(mode, s)
-                renpy.show(nimg, at_list=[chara_at(z, xa, ya)],
+                z, xa, ya, xo = _geom_for(nimg, mode, s)
+                renpy.show(nimg, at_list=[chara_at(z, xa, ya, xo)],
                            tag=ntag, zorder=slot_z[s])
                 if otag != ntag and otag not in new_tags_set:
                     renpy.hide(otag)
@@ -756,10 +789,10 @@ init -1 python:
             if slide_in:
                 _max_dur = 0.0
                 for s, tag, nimg in entrants:
-                    z, xa, ya = _geom(mode, s)
+                    z, xa, ya, xo = _geom_for(nimg, mode, s)
                     sx, d = _slide_in_geom(s, dir_in.get(s), xa, mode)   # [ЗАДАЧА 1]
                     _max_dur = max(_max_dur, d)
-                    renpy.show(nimg, at_list=[chara_slide_in(z, xa, ya, sx, d)],
+                    renpy.show(nimg, at_list=[chara_slide_in(z, xa, ya, sx, d, xo)],
                                tag=tag, zorder=slot_z[s])
                 renpy.with_statement(None)
                 renpy.pause(_max_dur)
@@ -769,8 +802,8 @@ init -1 python:
                 # из-за пересоздания дисплея на лету.
             else:
                 for s, tag, nimg in entrants:
-                    z, xa, ya = _geom(mode, s)
-                    renpy.show(nimg, at_list=[chara_at(z, xa, ya)],
+                    z, xa, ya, xo = _geom_for(nimg, mode, s)
+                    renpy.show(nimg, at_list=[chara_at(z, xa, ya, xo)],
                                tag=tag, zorder=slot_z[s])
                 renpy.with_statement(None if noanim_in else dissolve)
 

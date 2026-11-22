@@ -6925,3 +6925,13 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   и в acceptance-проверку. RECHECK: утилита прогнана на тестовом PNG 2201x1920 ->
   1541x1344 RGBA; docker `renpy /workspace/game compile` RC=0 (с новым image mage);
   check_renpy_syntax OK, check_project OK. RECORD.
+
+- Сдвиг mage по слоту (2026-11-23): DETECT от пользователя — image-уровневый
+  `Transform(..., xoffset=-215)` сдвигал mage также в центре и справа.
+  CLASSIFY ERROR. DISPOSITION FIXED. EDIT: убран image-уровневый Transform из
+  definitions.rpy; в show_sprites.rpy добавлен SPRITE_XOFFSET = {("mage","left"): -169}
+  (эквивалент -215 в пространстве спрайта * zoom 0.7857143) и хелпер _geom_for(img,...).
+  chara_at/chara_slide_in/chara_slide_out/chara_move получили параметр xoffset (по
+  умолчанию 0), все точки показа переведены на _geom_for; то же в
+  _stage_sprites_instant (sf_effect.rpy). Обработаны дубли тегов вида mage__left.
+  RECHECK: check_renpy_syntax OK, check_project OK, docker compile RC=0. RECORD.

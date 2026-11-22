@@ -277,8 +277,8 @@ init -1 python:
             bt = base_tags[s]
             tag = bt if tag_counts[bt] == 1 else (bt + "__" + s)
             store._sprite_z += 1
-            z, xa, ya = _geom(mode, s)
-            renpy.show(img, at_list=[chara_at(z, xa, ya)],
+            z, xa, ya, xo = _geom_for(img, mode, s)
+            renpy.show(img, at_list=[chara_at(z, xa, ya, xo)],
                        tag=tag, zorder=store._sprite_z)
             new_state[s] = (tag, img, mode, store._sprite_z)
         store._sprite_slots = new_state
