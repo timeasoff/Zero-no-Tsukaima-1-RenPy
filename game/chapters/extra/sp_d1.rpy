@@ -462,6 +462,7 @@ label sp_d1_scene_1732:
     # （なんだこの、気恥ずかしいやら痒いやら、複雑な気分は……）
     s "(What's this weird feeling—embarrassing and itchy all at once…){#sp_d1_d_078}"
 
+    stop sound
     # （なんの罰ゲームっすか……）[SE       se1      stop=1][BGM      bgm      s
     s "(What kind of penalty game is this…?){#sp_d1_d_079}"
 

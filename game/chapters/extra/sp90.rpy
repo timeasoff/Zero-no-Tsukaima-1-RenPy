@@ -2681,9 +2681,11 @@ label sp90_scene_1584:
     # [EVENT_CG event    reset]
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay5     hide, reset]
+    play sound sfx_0071
     # パシィィィンっっ！[SE       se0      play=+71][BG       stage   
     th "Smack!!{#sp90_s1584_013}"
 
+    play sound sfx_0071
     # パシィィィィィィンっっ！[SE       se0      play=+71][BG       stage
     th "Smack!!{#sp90_s1584_014}"
 
@@ -4961,6 +4963,7 @@ label sp90_scene_1639:
     voice "sp90_s1639_006"
     k "Come on, now. It's fine, isn't it? Let's get warm together.{#sp90_s1639_006}"
 
+    play sound sfx_0057
     # （う、ううっ、このまま流されたい……）[SE       se0      play=+57][SPRITE 
     s "(U-Ugh…… I want to just let myself be swept away……){#sp90_s1639_007}"
 
@@ -5841,6 +5844,7 @@ label sp90_scene_1662:
     voice "sp90_s1662_010"
     l "Haa~~, no, no… Okay, once more!{#sp90_s1662_010}"
 
+    stop sound
     # （ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm 
     s "(D-Damn iiit~~!!){#sp90_s1662_011}"
     return

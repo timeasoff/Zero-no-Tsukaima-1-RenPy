@@ -1216,6 +1216,7 @@ label sp91_scene_1724:
     # あ……。行っちゃった。
     s "Ah… She left.{#sp91_s1724_028}"
 
+    stop sound
     # （何怒ってるんだよ、変な奴……）[SE       se1      stop=1][BGM      bgm
     s "(Why is she so angry? She's such a weirdo…){#sp91_s1724_029}"
     return
@@ -2641,6 +2642,7 @@ label sp91_scene_1771:
     # （な、なんというか体がいうことを聞かないような……）
     s "(I-It's like my body won't listen to me…){#sp91_s1771_003}"
 
+    play sound sfx_0061
     # （お、俺の中の獣がぁぁぁっ！）[SE       se0      play=+61][BG       st
     s "(T-The beast inside meeee!){#sp91_s1771_004}"
 

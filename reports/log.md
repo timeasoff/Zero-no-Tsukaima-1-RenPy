@@ -7021,3 +7021,12 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   алиасов. PRESERVED — FUNCTIONAL: 7 мест с подряд одинаковыми play (из
   исходника), тайминг не меняли. ??? . RECHECK: syntax OK, check_project OK,
   docker compile RC=0. RECORD: reports/sfx_insert.md.
+
+- Исправление пропуска звуков в extra (2026-11-24): DETECT пользователь —
+  sp90.rpy: `# [SE se0 play=+61]` перед shake_fx остался без вызова в игре.
+  INVESTIGATE: два бага — sync_main.py и сканер встроенных [SE] фильтровали
+  только script-*.rpy, а файлы extra называются sp*.rpy. CLASSIFY ERROR.
+  DISPOSITION FIXED: glob -> *.rpy, вставлено 7 событий (sp90 +4, sp91 +2,
+  sp_d1 +1). RECHECK: ворктри/игра 393 play + 334 stop побайтово совпадают;
+  63 shake без звука проверены по ps2_source — это [VIBRATE] без [SE], канон.
+  syntax OK, check_project OK, docker compile RC=0. RECORD: reports/sfx_insert.md.

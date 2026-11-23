@@ -2,6 +2,8 @@ label ch0:
     $ tndl(None)
     stop music fadeout 2.0
     call overlay_screen("town_square_night", "Tristania") from _call_overlay_screen
+    # [SE se0 play=+63] — взрыв в прологе; source: chapter_01, сцена 5
+    play sound sfx_0063
     $ blow_fx(new_music="t23", music_fadein=2)
     #$ scene_fx(effect="blow", duration=1, sound="blow", new_music="t23", music_fadein=2)
     pause(0.5)
