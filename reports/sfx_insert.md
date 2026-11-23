@@ -176,3 +176,29 @@ define audio.sfx_0057 = "audio/sfx/sfx_0057.ogg"
 
 Проверки: `check_renpy_syntax.py` OK, `check_project.py` `RESULT: OK`,
 docker `renpy compile` **RC=0**.
+
+## Уменьшение дублей SFX (2026-11-24)
+
+В папке `audio/sfx/` были два набора: 30 старых именных `.ogg` и 91 новый
+`sfx_<ID>.ogg`. По решению пользователя оставлены **новый набор (91)** и
+**8 старых**, у которых нет аналогов среди ID:
+
+`blow`, `blow_2`, `close_door`, `knock_door`, `open_door`, `punch`, `read`,
+`take_sword`.
+
+Удалены 22 неиспользуемых файла: `battle`, `blow_3`, `boiling`, `cart`,
+`cart2`, `choise`, `choise-menu`, `door`, `forest`, `kitchen`, `menu`,
+`sparring`, `spell`, `tavern`, `town`, `water`, `water2`, `waves`, `wind`,
+`wind_spell`, `wind_spell_2`, `wound`.
+
+- Перед удалением проверено: нет ни одного `play sound`, `sound="..."`,
+  `audio.X` или `"X.ogg"` для этих имён; все 22 файла есть в бэкапе
+  `materials/archive/ZnT1_MEDIA/audio/sfx/`.
+- Из `definitions.rpy` удалена одна ставшая мёртвой строка
+  `define audio.door = "audio/sfx/door.ogg"`.
+- Проверки: `check_renpy_syntax.py` OK, `check_project.py` `RESULT: OK`,
+  docker `renpy compile` **RC=0**.
+
+`reports/sfx_reference_map.md` — исторический отчёт о подборе параметров;
+упомянутые там старые файлы использовались только как эталон и сейчас
+удалены, ID-звуки лежат в `sfx_<ID>.ogg`.

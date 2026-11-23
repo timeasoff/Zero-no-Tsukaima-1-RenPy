@@ -7030,3 +7030,9 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   sp_d1 +1). RECHECK: ворктри/игра 393 play + 334 stop побайтово совпадают;
   63 shake без звука проверены по ps2_source — это [VIBRATE] без [SE], канон.
   syntax OK, check_project OK, docker compile RC=0. RECORD: reports/sfx_insert.md.
+
+- Устранение дублей SFX (2026-11-24): DETECT — два набора звуков (30 старых
+  именных + 91 новый ID). USER DECISION: оставить новый + 8 старых без аналогов.
+  DISPOSITION FIXED: удалено 22 неиспользуемых .ogg (все есть в materials/archive),
+  убрана мёртвая define audio.door. RECHECK: 8 старых + 91 новых на месте,
+  syntax OK, check_project OK, docker compile RC=0. RECORD: reports/sfx_insert.md.
