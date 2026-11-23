@@ -10937,7 +10937,7 @@
       "created": "2026-11-24 01:03:18",
       "request": "Вставить звуки SE во все портированные главы: заменить комментарии-заглушки [SE ...]/[SET ...] на play sound/stop sound, добавить define audio.sfx_NNNN, проверить синтаксис/компиляцию",
       "target": "",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -11000,16 +11000,20 @@
           "target": "extra",
           "scope": "part",
           "title": "Отчёт и коммит",
-          "status": "pending",
+          "status": "done",
           "created": "2026-11-24 01:03:28",
           "started": null,
-          "finished": null,
+          "finished": "2026-11-24 01:10:39",
           "session": null,
-          "note": "",
-          "evidence": [],
+          "note": "отчёт reports/sfx_insert.md, журнал, коммит eeb1fda",
+          "evidence": [
+            "reports/sfx_insert.md",
+            "reports/log.md"
+          ],
           "manual": "Отчёт reports/sfx_insert.md, запись в reports/log.md, коммит"
         }
-      ]
+      ],
+      "closed": "2026-11-24 01:10:39"
     }
   ]
 }
