@@ -1356,9 +1356,11 @@ label ch21_3_scene_1208:
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
+    # stop перед play: в PS2 stop относился к se1 и не глушил se0,
+    # а в порте оба слота идут через канал sound
+    stop sound
     play sound sfx_0057
     play sound sfx_0058
-    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

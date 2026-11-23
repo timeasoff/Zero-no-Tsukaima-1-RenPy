@@ -7013,3 +7013,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: 0 пропущенных алиасов, check_renpy_syntax OK, check_project OK,
   docker compile RC=0. RECORD: reports/sfx_insert.md. ??? : se0/se1 сведены
   в один канал sound (раздельных каналов не заводили).
+
+- Повторная перепроверка вставки SE (2026-11-24): DETECT — в ch21_3 stop
+  sound шёл сразу после play 0057/0058 и глушил их (слияние se0/se1 в один
+  канал). CLASSIFY ERROR. DISPOSITION FIXED (stop перенесён перед play).
+  STATIC: 0 заглушек, 388 play, 331 stop, 0 ID без ogg/алиаса, 0 лишних
+  алиасов. PRESERVED — FUNCTIONAL: 7 мест с подряд одинаковыми play (из
+  исходника), тайминг не меняли. ??? . RECHECK: syntax OK, check_project OK,
+  docker compile RC=0. RECORD: reports/sfx_insert.md.
