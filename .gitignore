@@ -61,6 +61,9 @@ __pycache__/
 # ps2_source/sounds: исходный SOUND_ID.BIN и раскодированные WAV — внешние медиа
 /ps2_source/sounds/decoded/
 
+# Скомпилированный декодер (собирается из psx_adpcm.c)
+/tools/media/psx_adpcm.exe
+
 # ps2_source/images: в git только каркас папок (.gitkeep), исходные картинки — нет
 /ps2_source/images/bg/*
 /ps2_source/images/cg/*

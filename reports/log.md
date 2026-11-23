@@ -6948,3 +6948,16 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: тест на ID 2/3 (RMS 692/3173, не тишина); WAV скопированы в рабочую игру.
   RECORD: reports/sfx_decode.md, reports/sfx_usage.md. Следующий шаг — конвертация
   в ogg и расстановка вызовов по сценам (USER DECISION, ждём просмотра).
+
+- Исправление декодирования звуков (2026-11-23): DETECT от пользователя — все
+  ранее декодированные WAV «сломанные и заикающиеся». INVESTIGATE: использован
+  эталон — рабочие t*.ogg в game/audio/bgm и sfx. Выяснено, что `.stv.txth`
+  (interleave=0x800, 48000 Гц) неверен, а ffmpeg -f vag ждёт 128-байтовые кадры,
+  тогда как здесь PSX ADPCM с 16-байтовыми кадрами. CLASSIFY ERROR.
+  DISPOSITION FIXED. EDIT: новый tools/media/psx_adpcm.c (точный алгоритм
+  vgmstream decode_psx: shift=20-header, младший полубайт первым, фильтр ×256),
+  interleave=0x1000, rate=44100, короткие файлы (<2*0x1000) как моно с дублированием
+  в стерео; tools/media/decode_sfx_stv.py переписан под C-декодер. RECHECK:
+  корреляция с рабочими BGM 0.9966-0.9997 (ID2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7),
+  91/91 WAV, короткий SE id57 — гладкий сигнал; рабочие audio/sfx и audio/bgm
+  НЕ трогались. RECORD: reports/sfx_decode.md обновлён.
