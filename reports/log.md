@@ -6995,3 +6995,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   104:11025}. RECHECK: 91/91 WAV, длительности 50/104 выросли 0.50->0.99 c,
   77 уменьшилась 1.84->0.92 c; остальные файлы пересобраны детерминированно
   и не изменились. RECORD: reports/sfx_decode.md.
+
+- Конвертация SE в OGG (2026-11-23): NEW TOOL tools/media/wav_to_ogg.py
+  (WAV -> libvorbis -q:a 5, без аргументов конвертирует все sfx_<ID>.wav из
+  ps2_source/sounds/decoded в game/audio/sfx рабочей игры, существующие .ogg
+  не перезаписывает, есть --ids/--force/--dry-run/--out/--src).
+  RECHECK: 91 OGG создано, 30 рабочих файлов (menu.ogg, blow.ogg, t*.ogg и т.д.)
+  не тронуты; 502.8 MB WAV -> 57.6 MB OGG (-89%); ogg-vs-wav корреляция
+  0.9977-0.9994 (ID 48/63/77/91). RECORD: отчёт по размеру в консоли инструмента.
