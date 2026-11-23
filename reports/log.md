@@ -7036,3 +7036,10 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   DISPOSITION FIXED: удалено 22 неиспользуемых .ogg (все есть в materials/archive),
   убрана мёртвая define audio.door. RECHECK: 8 старых + 91 новых на месте,
   syntax OK, check_project OK, docker compile RC=0. RECORD: reports/sfx_insert.md.
+
+- Финальный аудит звуков (2026-11-24): 404 play + 334 stop в ворктри и игре,
+  0 необработанных SE (кроме RESET), 0 play->stop, 0 битых define.
+  door.ogg восстановлен из бэкапа (прямых вызовов нет, дверь через
+  open_door/close_door/knock_door). ??? / OPEN: в remark.rpy 4 звука без
+  файлов (wink, nu_naher, thats_me, nostalgy) — ни в game/remark/sfx, ни
+  в бэкапе; источника нет, не трогали. RECORD: reports/sfx_insert.md.
