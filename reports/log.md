@@ -6968,3 +6968,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   ID 33+ (SE) 22050 Гц (как у голосов). RECHECK: 91/91 WAV перезаписаны,
   sfx_0002 = 44100 Гц, sfx_0057 = 22050 Гц, длительности SE выросли вдвое.
   RECORD: reports/sfx_decode.md (добавлена колонка частоты).
+
+- SE в моно (2026-11-23): DETECT от пользователя — эффекты звучат как стерео
+  и резко обрываются. CLASSIFY ERROR. DISPOSITION FIXED. EDIT: в
+  tools/media/decode_sfx_stv.py raw_to_wav() получил mono=(sid>32): эффекты
+  сводятся в 1-канал (L+R)/2 и получают 8 мс fade-out против щелчка на конце;
+  музыка осталась стерео 44100. RECHECK: 91/91 WAV, sfx_0057 ch=1/22050,
+  sfx_0002 ch=2/44100, корреляция BGM с t*.ogg прежняя 0.9966-0.9997.
+  RECORD: reports/sfx_decode.md.

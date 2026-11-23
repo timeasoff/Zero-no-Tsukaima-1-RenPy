@@ -6,7 +6,8 @@
     PSX ADPCM (Sony SPU), 16-байтовые кадры, 28 сэмплов на кадр,
     scale = 20 - shift_from_header, младший полубайт первым,
     стерео interleave = 0x1000 байт.
-    sample_rate: 44100 Гц для музыки (ID 2..32), 22050 Гц для эффектов (ID 33+).
+    sample_rate: 44100 Гц стерео для музыки (ID 2..32),
+                 22050 Гц моно (L+R)/2 + 8 мс fade-out для эффектов (ID 33+).
 
     ВАЖНО: в .stv.txth указаны interleave=0x800 и 48000 Гц — это НЕВЕРНО.
     ffmpeg -f vag тоже не подходит (он ждёт 128-байтовые кадры) — отсюда
@@ -68,18 +69,38 @@ def build_decoder():
     return exe
 
 
-def raw_to_wav(raw_path: Path, dst: Path, rate: int):
+def raw_to_wav(raw_path: Path, dst: Path, rate: int, mono: bool):
+    """raw = интерливированный s16le стерео. SE пишем моно (L+R)/2."""
     pcm = raw_path.read_bytes()
-    n = len(pcm) // 4
+    pairs = struct.unpack("<%dh" % (len(pcm) // 2), pcm)
+    n = len(pairs) // 2
+
+    if mono:
+        # Сводим стерео в моно. Короткие файлы уже дублированы декодером —
+        # усреднение ничего не меняет; настоящие стерео звуки становятся
+        # центрированными, как и должно быть у SE.
+        samples = [(pairs[2 * i] + pairs[2 * i + 1]) // 2 for i in range(n)]
+        channels = 1
+    else:
+        samples = list(pairs)
+        channels = 2
+
+    # Короткий fade-out (8 мс), чтобы убрать щелчок на обрыве звука.
+    fade = max(1, int(rate * 0.008))
+    fade = min(fade, len(samples))
+    for i in range(fade):
+        k = fade - 1 - i
+        samples[len(samples) - 1 - i] = (samples[len(samples) - 1 - i] * k) // fade
+
     dst.parent.mkdir(parents=True, exist_ok=True)
     tmp = dst.with_name(dst.name + ".tmp")
     with wave.open(str(tmp), "wb") as w:
-        w.setnchannels(2)
+        w.setnchannels(channels)
         w.setsampwidth(2)
         w.setframerate(rate)
         chunk = bytearray()
-        for i in range(n):
-            chunk += pcm[i * 4:i * 4 + 4]
+        for s in samples:
+            chunk += struct.pack("<h", s)
             if len(chunk) >= 4_000_000:
                 w.writeframes(chunk)
                 chunk = bytearray()
@@ -87,9 +108,8 @@ def raw_to_wav(raw_path: Path, dst: Path, rate: int):
             w.writeframes(chunk)
     os.replace(tmp, dst)
     # RMS по началу — чтобы отличать тишину от звука
-    step = max(1, n // 100000)
-    vals = struct.unpack("<%dh" % min(100000, n),
-                         pcm[:min(100000, n) * 2])
+    step = max(1, len(samples) // 100000)
+    vals = samples[:min(100000, len(samples)):step]
     return n, math.sqrt(sum(v * v for v in vals) / max(1, len(vals)))
 
 
@@ -137,7 +157,8 @@ def main():
         "Параметры: PSX ADPCM, interleave 0x1000, стерео. "
         "Музыка (ID 2..32) 44100 Гц — проверено по рабочим t*.ogg: "
         "correlation 0.997–0.9997 (2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7). "
-        "Эффекты (ID 33+) 22050 Гц — на 44100 играли вдвое быстрее.",
+        "Эффекты (ID 33+) 22050 Гц, МОНО (L+R)/2 с 8 мс fade-out — "
+        "на 44100 играли вдвое быстрее и звучали как стерео.",
         "Выход: `%s`" % args.out,
         "",
         "| id | STV | WAV | размер STV | частота | сэмплов/канал | длительность | RMS |",
@@ -155,7 +176,7 @@ def main():
             continue
         dst = args.out / ("sfx_%04d.wav" % sid)
         rate = rate_for(sid)
-        n, rms = raw_to_wav(raw, dst, rate)
+        n, rms = raw_to_wav(raw, dst, rate, mono=(sid > 32))
         raw.unlink()
         ok += 1
         print("  %04d -> %s  %d Hz  %.2f c  RMS %.0f" %
