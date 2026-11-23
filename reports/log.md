@@ -6976,3 +6976,14 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   музыка осталась стерео 44100. RECHECK: 91/91 WAV, sfx_0057 ch=1/22050,
   sfx_0002 ch=2/44100, корреляция BGM с t*.ogg прежняя 0.9966-0.9997.
   RECORD: reports/sfx_decode.md.
+
+- Финальные параметры SE (2026-11-23): DETECT от пользователя — «двоится»,
+  «заглушенно», «затухает в конце», sfx_0048 слишком быстрый. CLASSIFY ERROR.
+  DISPOSITION FIXED. INVESTIGATE: усреднение L/R давало фазинг/заглушение, 8 мс
+  fade-out давало затухание, стерео-сплит коротких файлов — «двоение».
+  EDIT: psx_adpcm.c получил mono_force (весь файл одним потоком); в
+  decode_sfx_stv.py для ID>32 передаётся mono=1, fade-out убран.
+  RECHECK: перекрёстная корреляция с рабочими звуками — sfx_0048↔menu.ogg 0.9928,
+  sfx_0063↔blow.ogg 0.9955, sfx_0064↔blow_3.ogg 0.9984, ещё 11 пар 0.76-0.99.
+  BGM по-прежнему 0.9966-0.9997. RECORD: reports/sfx_reference_map.md,
+  reports/sfx_decode.md. Рабочие audio/sfx и audio/bgm не трогались.

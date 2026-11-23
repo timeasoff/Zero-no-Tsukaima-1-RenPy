@@ -7,7 +7,7 @@
     scale = 20 - shift_from_header, младший полубайт первым,
     стерео interleave = 0x1000 байт.
     sample_rate: 44100 Гц стерео для музыки (ID 2..32),
-                 22050 Гц моно (L+R)/2 + 8 мс fade-out для эффектов (ID 33+).
+                 22050 Гц, один моно-поток (без стерео, без fade-out) для эффектов (ID 33+).
 
     ВАЖНО: в .stv.txth указаны interleave=0x800 и 48000 Гц — это НЕВЕРНО.
     ffmpeg -f vag тоже не подходит (он ждёт 128-байтовые кадры) — отсюда
@@ -85,12 +85,7 @@ def raw_to_wav(raw_path: Path, dst: Path, rate: int, mono: bool):
         samples = list(pairs)
         channels = 2
 
-    # Короткий fade-out (8 мс), чтобы убрать щелчок на обрыве звука.
-    fade = max(1, int(rate * 0.008))
-    fade = min(fade, len(samples))
-    for i in range(fade):
-        k = fade - 1 - i
-        samples[len(samples) - 1 - i] = (samples[len(samples) - 1 - i] * k) // fade
+    # Fade-out НЕ применяем: на коротких SE он слышен как затухание/обрыв.
 
     dst.parent.mkdir(parents=True, exist_ok=True)
     tmp = dst.with_name(dst.name + ".tmp")
@@ -157,8 +152,8 @@ def main():
         "Параметры: PSX ADPCM, interleave 0x1000, стерео. "
         "Музыка (ID 2..32) 44100 Гц — проверено по рабочим t*.ogg: "
         "correlation 0.997–0.9997 (2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7). "
-        "Эффекты (ID 33+) 22050 Гц, МОНО (L+R)/2 с 8 мс fade-out — "
-        "на 44100 играли вдвое быстрее и звучали как стерео.",
+        "Эффекты (ID 33+) 22050 Гц, один моно-поток без fade-out — "
+        "на 44100 играли вдвое быстрее, стерео давало «двоение» и затухание.",
         "Выход: `%s`" % args.out,
         "",
         "| id | STV | WAV | размер STV | частота | сэмплов/канал | длительность | RMS |",
@@ -167,8 +162,10 @@ def main():
     ok = 0
     for sid, p in files:
         raw = tmpdir / ("s%d.raw" % sid)
-        r = subprocess.run([str(exe), str(p), str(raw), str(BLOCK)],
-                           capture_output=True, text=True)
+        cmd = [str(exe), str(p), str(raw), str(BLOCK)]
+        if sid > 32:
+            cmd.append("1")   # SE: один моно-поток, без стерео interleave
+        r = subprocess.run(cmd, capture_output=True, text=True)
         if r.returncode or not raw.exists():
             print("  %04d ОШИБКА декодирования" % sid)
             lines.append("| %d | %s | — | %d | — | — | — | error |" %

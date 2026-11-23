@@ -8,7 +8,7 @@
  *   sample = (n << scale) + coef[pred][0]*hist1 + coef[pred][1]*hist2  (all >> 8)
  *   stereo interleave = 0x1000 bytes, sample rate = 44100 Hz
  *
- * usage: psx_adpcm in.stv out.raw [interleave=4096]
+ * usage: psx_adpcm in.stv out.raw [interleave=4096] [mono_force=0]
  *
  * Build: gcc -O2 -o psx_adpcm psx_adpcm.c
  */
@@ -59,6 +59,7 @@ int main(int argc, char **argv) {
         return 1;
     }
     int il = (argc > 3) ? atoi(argv[3]) : 0x1000;
+    int mono_force = (argc > 4) ? atoi(argv[4]) : 0;
     FILE *f = fopen(argv[1], "rb");
     if (!f) { perror("open"); return 1; }
     fseek(f, 0, SEEK_END);
@@ -72,7 +73,7 @@ int main(int argc, char **argv) {
     int16_t *p[2] = {(int16_t *)malloc(sz * 4 + 64), (int16_t *)malloc(sz * 4 + 64)};
     size_t pn[2] = {0, 0};
 
-    if (sz < il * 2) {
+    if (mono_force || sz < il * 2) {
         /* Короткий файл — моно. Декодируем один поток и дублируем в стерео. */
         pn[0] = decode_channel(buf, sz, p[0]);
         memcpy(p[1], p[0], pn[0] * sizeof(int16_t));
