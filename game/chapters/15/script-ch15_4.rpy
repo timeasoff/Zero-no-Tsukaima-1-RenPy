@@ -93,7 +93,7 @@ label ch15_4_scene_654:
     voice "ch15_s_107"
     s "Whoa!{#ch15_s_107}"
 
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay3     vibrate=21]
@@ -207,13 +207,13 @@ label ch15_4_scene_654:
     # [BG       stage    image=+71, level=200]
     $ fade_fx("id(71)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay5     image=+472, level=134, dir=3B]
     # サイト：いくぜ！
     voice "ch15_s_109"
     s "Here I go! I won't let them interfere with Louise!{#ch15_s_109}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -491,7 +491,7 @@ label ch15_4_scene_659:
     voice "ch15_l_093"
     l "Mm…{#ch15_l_093}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=4000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

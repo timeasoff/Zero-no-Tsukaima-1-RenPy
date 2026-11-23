@@ -553,7 +553,7 @@ label ch15_3_scene_653:
     voice "ch15_m_015"
     m "Right, here I go.{#ch15_m_015}"
 
-    # [SE       se0      play=+94]
+    play sound sfx_0094
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [SPRITE   lay16    x=304, y=416]
@@ -594,7 +594,7 @@ label ch15_3_scene_653:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
@@ -635,7 +635,7 @@ label ch15_3_scene_653:
     voice "ch15_l_083"
     l "Fine. I'll make that Weatherly regret this.{#ch15_l_083}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay4     hide]

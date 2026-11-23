@@ -171,7 +171,7 @@ label ch23_3_scene_883:
     voice "ch23_s_092"
     s "Right!{#ch23_s_092}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -247,7 +247,7 @@ label ch23_3_scene_884:
     l "Kyaaa!!{#ch23_l_074}"
 
     # [SPRITE   lay1     hide]
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay21    vibrate=21]
@@ -529,7 +529,7 @@ label ch23_3_scene_888:
     play music t17 fadein 1.0
     # [BG       stage    image=+71, level=200]
     $ fade_fx("id(71)")
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay5     image=+471, level=156, dir=3B]
     # サイト：行くぜ、ルイズ！  [voice 12367]
     voice "ch23_s_111"
@@ -540,7 +540,7 @@ label ch23_3_scene_888:
     voice "ch23_l_082"
     l "Yes, I understand.{#ch23_l_082}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -853,7 +853,7 @@ label ch23_3_scene_893:
     # サイト：（シエスタ、約束は守ったよ）
     s "(Siesta, I kept my promise.){#ch23_s_135}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=4000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -31,7 +31,7 @@ label ch12_1_scene_510:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -53,10 +53,10 @@ label ch12_1_scene_510:
     voice "ch12_l_001"
     l "No! How rude! The explosion was outside!{#ch12_l_001}"
 
-    # [SE       se0      play=+82]
-    # [SE       se0      play=+82]
-    # [SE       se0      play=+82]
-    # [SE       se0      play=+82]
+    play sound sfx_0082
+    play sound sfx_0082
+    play sound sfx_0082
+    play sound sfx_0082
     # null：ドンドンドン！！！
     th "Bang, bang, bang!!!{#ch12_th_001}"
 
@@ -150,7 +150,7 @@ label ch12_1_scene_511:
     voice "ch12_l_009"
     l "Come on, what are you dawdling for! Go already.{#ch12_l_009}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -191,7 +191,7 @@ label ch12_1_scene_512:
     voice "ch12_l_012"
     l "Don't tell me what to do! You be careful!{#ch12_l_012}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -228,7 +228,7 @@ label ch12_1_scene_513:
     voice "ch12_l_014"
     l "Good. Now get going!{#ch12_l_014}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -245,7 +245,7 @@ label ch12_1_scene_514:
     play music t27 fadein 1.0
     # [BG       stage    image=+41, level=200]
     $ fade_fx("id(41)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -295,14 +295,14 @@ label ch12_1_scene_515:
     voice "ch12_s_016"
     s "Damn, so these are the Reconquista soldiers the innkeeper was talking about!{#ch12_s_016}"
 
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay5     hide]
     # [SPRITE   lay5     image=+472, level=140, dir=3B]
     # サイト：てめえらそこをどけぇぇぇっ！  [voice 13321]
     voice "ch12_s_017"
     s "Get out of my wayyy!{#ch12_s_017}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -315,7 +315,7 @@ label ch12_1_scene_516:
     # [BG       stage    image=+62, level=200]
     $ fade_fx("id(62)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay15    vibrate=14]
@@ -337,7 +337,7 @@ label ch12_1_scene_516:
     voice "ch12_l_016"
     l "This is ridiculous! Why is the shelling reaching all the way here!? They couldn't possibly reach from outside the capital!{#ch12_l_016}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay15    vibrate=14]
@@ -380,7 +380,7 @@ label ch12_1_scene_516:
     voice "ch12_soldier_004"
     soldier "Our duty is not to be flexible, but to enforce the rules.{#ch12_soldier_004}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay15    vibrate=21]
@@ -446,7 +446,7 @@ label ch12_1_scene_517:
     # [BG       stage    image=+35, level=200]
     $ fade_fx("id(35)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay15    vibrate=14]
@@ -668,7 +668,7 @@ label ch12_1_scene_517:
     voice "ch12_l_032"
     l "…{#ch12_l_032}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]

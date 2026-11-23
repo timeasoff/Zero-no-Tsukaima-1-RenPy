@@ -347,7 +347,7 @@ label ch8:
     # [SPRITE lay1 hide]
     $ show_sprites(("s 1 angry"))
     # [SPRITE lay5 x=64, y=0]
-    # [SE se0 play=+62] — не переносится (SE se_62 не зарегистрирован, файла нет)
+    play sound sfx_0062
     # [BG stage vibrate=14] → flash_fx("white")
     $ flash_fx("white")
     # [EVENT_CG event vibrate=14] → flash_fx("white")
@@ -364,7 +364,7 @@ label ch8:
     voice "ch8_s_023"
     s "Uwaaah!{#ch8_s_023}"
     # JA[13582]: うぎゃー。
-    # [SE se1 stop=1] — не переносится
+    stop sound
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
@@ -397,7 +397,7 @@ label ch8:
     voice "ch8_l_003"
     l "There've been so many big incidents these past few months. / And being a queen is already such a heavy responsibility…{#ch8_l_003}"
     # JA[7409]: この数ヶ月、大事件が立て続きに起きてたしね。 / 女王ってだけでも、大変な責務だって / いうのに……。
-    # [SE se0 play=+64] — не переносится (SE se_64 не зарегистрирован, файла нет)
+    play sound sfx_0064
     # [BG stage vibrate=14] → flash_fx("white")
     $ flash_fx("white")
     # [EVENT_CG event vibrate=14]
@@ -636,7 +636,7 @@ label ch8:
     voice "ch8_s_033"
     s "Phew… / Take the Princess to the castle, and then… / What will happen, I wonder.{#ch8_s_033}"
     # JA[13592]: ふう……。 / お姫さまを城まで送って、その後か……。 / 一体どうなるんだろう。
-    # [SE se1 stop=1] — не переносится
+    stop sound
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
@@ -652,14 +652,14 @@ label ch8:
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+22 → t21]
     play music t21 fadein 1.0
-    # [SE se0 play=+55] — не переносится (SE se_55 не зарегистрирован, файла нет)
+    play sound sfx_0055
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
     $ show_sprites(("s 1 sad"))
     # サイト：お姫さま……？  [voice 13593]
     voice "ch8_s_034"
     s "Princess…?{#ch8_s_034}"
     # JA[13593]: お姫さま……？.
-    # [SE se0 play=+56] — не переносится (SE se_56 не зарегистрирован, файла нет)
+    play sound sfx_0056
     # [SPRITE lay5 hide]
     # [BG stage hide]
     $ show_sprites(None)
@@ -691,7 +691,7 @@ label ch8:
     voice "ch8_s_038"
     s "If only I could be even a little bit useful to the Princess…{#ch8_s_038}"
     # JA[13597]: せめて、少しでもお姫さまのお役に立つことが / あればいいのにな……。
-    # [SE se1 stop=1] — не переносится
+    stop sound
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay8 hide]

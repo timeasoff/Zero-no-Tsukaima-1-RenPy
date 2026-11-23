@@ -490,7 +490,7 @@ label ch4_5_258:
     voice "ch4.5_s_014"
     s "Explosions and a chest. The only one who fits these conditions in all of Tristania is Louise."
 
-    # [SE se0 play=+61][BG vibrate=14] — SE не портируется
+    play sound sfx_0061
     $ shake_fx()
 
     $ show_sprites(("s 2 sad",))
@@ -635,7 +635,7 @@ label ch4_5_260:
     voice "ch4.5_s_021"
     s "Derflinger, from here on it's our turn."
 
-    # [SE se0 play=+65] — SE не портируется
+    play sound sfx_0065
     $ show_sprites(("s 8 angry", "d 1"))
 
     voice "ch4.5_d_001"
@@ -656,7 +656,7 @@ label ch4_5_260:
     voice "ch4.5_l_033"
     l "Gh… Just you wait, Bomb User. I will definitely catch you!!"
 
-    # [SE se1 stop][BGM stop=1000] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     $ show_sprites(None)
     # → next scene 261

@@ -12,7 +12,7 @@ label ch8_2:
     $ fade_fx("id(42)")
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
-    # [SE se0 play=+59]
+    play sound sfx_0059
     $ se_fx("se59")
     # [SPRITE lay8 hide] [SPRITE lay5 hide] [BG stage hide]
     $ show_sprites(None)
@@ -129,7 +129,7 @@ label ch8_2:
     voice "ch8_l_017"
     l "You… stupid familiar～!! {#ch8_l_017}"
     # JA[7423]: この……バカ使い魔ぁーっ！！
-    # [SE se0 play=+95]
+    play sound sfx_0095
     $ se_fx("se95")
     # [BG stage vibrate=14]
     # [EVENT_CG event vibrate=14]
@@ -385,7 +385,7 @@ label ch8_2:
     voice "ch8_l_040"
     l "Yes! {#ch8_l_040}"
     # JA[7446]: はいっ！
-    # [SE se1 stop=1]
+    stop sound
     $ se_fx("se1_stop")
     # [BGM bgm stop=1000]
     stop music fadeout 1.0

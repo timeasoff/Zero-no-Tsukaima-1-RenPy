@@ -423,6 +423,7 @@ label ch4_3_240:
     # возможность переутверждена веткой) — мысль Сайто, затем остановки.
     th "Well, and that's how it went… In the end, the three of us — Louise, Haruna, and Siesta — set off for the royal palace."
 
+    stop sound
     # [SE se1 stop ×2 — SE не портируются][BGM stop=1000][lay5 hide][BG hide]
     stop music fadeout 1.0
 
@@ -683,6 +684,7 @@ label ch4_3_245:
 
     th "………………{#ch4.3_null_b}"
 
+    stop sound
     # [SE se1 stop ×2 — SE не портируются][BGM stop=1000][BG stage hide]
     stop music fadeout 1.0
 

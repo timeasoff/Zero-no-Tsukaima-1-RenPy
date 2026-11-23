@@ -103,7 +103,7 @@ label ch7_2:
     voice "ch7.2_s_002"
     s "We have to hurry after her… is what I'd like to say, but first we have to deal with this lot.{#ch7.2_s_002}"
     # JA[13515]: 早く追いかけなきゃ……と言いたいが、 / その前にこいつらを片づけないとな。
-    # [SE se0 play=+65] — SE не портируется
+    play sound sfx_0065
     # [lay1 hide]
     # [lay5 +471 → s 8 angry — PROVISIONAL]
     $ show_sprites(("s 8 angry"))
@@ -111,7 +111,7 @@ label ch7_2:
     s "They're coming! Both of you, watch out!{#ch7.2_s_003}"
     # JA[13516]: 来るぞ！ / ２人とも気をつけろ！
     # [MSGOFF     msgoff()] — не портируется
-    # [SET       set("se1", {stop = 1})] — SE не портируется
+    stop sound
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]
@@ -389,7 +389,7 @@ label ch7_2:
     voice "ch7.2_l_009"
     l "Hm? What do you mean by…{#ch7.2_l_009}"
     # JA[7386]: え？ / それって、どういう……。
-    # [SE se0 play=+64] — SE не портируется
+    play sound sfx_0064
     # [VIBRATE vibrate(2)] — тряска (SE +64)
     $ shake_fx(duration=0.8)
     # [BG/EVENT_CG/sprites reset — сброс вибрации]
@@ -417,7 +417,7 @@ label ch7_2:
     l "Let's go and see!{#ch7.2_l_011}"
     # JA[7388]: 行ってみましょう！
     # [MSGOFF     msgoff()] — не портируется
-    # [SET       set("se1", {stop = 1})] — SE не портируется
+    stop sound
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay4 hide]
@@ -434,7 +434,7 @@ label ch7_2:
     # [BG +52 → id(52)]
     $ fade_fx("id(52)")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [SE se0 play=+63] — SE не портируется
+    play sound sfx_0063
     # [VIBRATE vibrate(2)] — тряска (SE +63)
     $ shake_fx(duration=0.8)
     # [BGM play=+27 → t26] — музыка входит после фона и тряски
@@ -773,7 +773,7 @@ label ch7_2:
     l "We'll sweep them aside in short order. All right?{#ch7.2_l_016}"
     # JA[7393]: さっさと蹴散らすわよ、いいわね！
     # [MSGOFF     msgoff()] — не портируется
-    # [SET       set("se1", {stop = 1})] — SE не портируется
+    stop sound
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay20 hide]

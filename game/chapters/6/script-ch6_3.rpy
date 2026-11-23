@@ -198,7 +198,7 @@ label ch6_3_s1168:
     s "Hm?{#ch6_3_d008}"
     voice "ch6.3_h_025"
     h "Nothing at all. Heh heh."
-    # [SE stop][BGM stop=1000][SPRITE/BG hide][EVENT_CG hide][WAIT waitTime skipped]
+    stop sound
     stop music fadeout 1.0
     # [COFFEE → $ pause(1.0), AGENTS.md §6; not ported literally]
     pause 1.0

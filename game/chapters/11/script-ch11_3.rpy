@@ -251,7 +251,7 @@ label ch11_3_scene_482:
     voice "ch11_l_025"
     l "F-Fine! I don't care anymore!{#ch11_l_025}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -341,7 +341,7 @@ label ch11_3_scene_483:
     # ウェザリー：……。
     w "…{#ch11_w_018}"
 
-    # [SE       se0      play=+94]
+    play sound sfx_0094
     # [SPRITE   lay7     image=+990, level=160, dir=2A]
     # ハルナ：（……な、なに……？
     voice "ch11_ha_039"
@@ -399,7 +399,7 @@ label ch11_3_scene_483:
     voice "ch11_ha_044"
     ha "Help me! Hiragan-kun!{#ch11_ha_044}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
@@ -512,7 +512,7 @@ label ch11_3_scene_484:
     voice "ch11_w_028"
     w "Could she have the legendary power too?{#ch11_w_028}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -772,7 +772,7 @@ label ch11_3_scene_489:
     voice "ch11_si_033"
     si "…If I could get one, I'd carry it around too…{#ch11_si_033}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -833,7 +833,7 @@ label ch11_3_scene_491:
     # サイト：（……この手帳を届けないと）
     s "…I have to return this notebook.{#ch11_s_083}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -851,7 +851,7 @@ label ch11_3_scene_492:
     # サイト：（春奈に逢いたい。
     s "I want to see Haruna. No matter what.{#ch11_s_084}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -872,7 +872,7 @@ label ch11_3_scene_493:
     # サイト：（誤解とかだと情けないけど……、
     s "I'd be embarrassed if it were a misunderstanding, but… I want to be sure.{#ch11_s_086}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -887,7 +887,7 @@ label ch11_3_scene_494:
     play music t29 fadein 1.0
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -984,7 +984,7 @@ label ch11_3_scene_496:
     voice "ch11_s_093"
     s "K-Kyah!{#ch11_s_093}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1021,7 +1021,7 @@ label ch11_3_scene_497:
     voice "ch11_l_034"
     l "Be quiet and do as I say. Stupid dog!{#ch11_l_034}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1048,7 +1048,7 @@ label ch11_3_scene_498:
     voice "ch11_l_035"
     l "Good, now you understand!{#ch11_l_035}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1065,7 +1065,7 @@ label ch11_3_scene_499:
     play music t18 fadein 1.0
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

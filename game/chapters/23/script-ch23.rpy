@@ -31,7 +31,7 @@ label ch23_1_scene_849:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
-    # [SE       se0      play=+69]
+    play sound sfx_0069
     # サイト：……。  [voice 12262]
     voice "ch23_s_001"
     s "…{#ch23_s_001}"
@@ -209,14 +209,14 @@ label ch23_1_scene_853:
     voice "ch23_s_014"
     s "…Damn it!!{#ch23_s_014}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ちょっとぉ！！
     voice "ch23_l_013"
     l "Hey!! Where are you going!? Wait!!{#ch23_l_013}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -411,7 +411,7 @@ label ch23_1_scene_858:
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+227, level=80]
     $ dissolve_fx("id(227)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -662,8 +662,8 @@ label ch23_1_scene_866:
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+67]
-    # [SE       se0      play=+66]
+    play sound sfx_0067
+    play sound sfx_0066
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：この声は、シルフィード！？  [voice 12305]
     voice "ch23_s_046"
@@ -675,7 +675,7 @@ label ch23_1_scene_866:
     voice "ch23_si_035"
     si "That's Miss Tabitha's…{#ch23_si_035}"
 
-    # [SE       se0      play=+66]
+    play sound sfx_0066
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
@@ -683,7 +683,7 @@ label ch23_1_scene_866:
     voice "ch23_l_014"
     l "There you are! We're taking Tabitha's Sylphid to the castle!{#ch23_l_014}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -698,7 +698,7 @@ label ch23_1_scene_867:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
-    # [SE       se0      play=+67]
+    play sound sfx_0067
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：乗って。  [voice 15646]
     voice "ch23_t_001"
@@ -820,14 +820,14 @@ label ch23_1_scene_867:
     voice "ch23_t_003"
     t "Tristain. Hurry.{#ch23_t_003}"
 
-    # [SE       se0      play=+66]
+    play sound sfx_0066
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+130, level=80]
     $ dissolve_fx("id(130)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+67]
+    play sound sfx_0067
     # サイト：（俺達を乗せたシルフィードが、
     s "(Sylphid, carrying us, flapped her wings wider.){#ch23_s_054}"
 
@@ -909,7 +909,7 @@ label ch23_1_scene_867:
     voice "ch23_l_021"
     l "Let's go to the castle! I'm worried about the princess!{#ch23_l_021}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

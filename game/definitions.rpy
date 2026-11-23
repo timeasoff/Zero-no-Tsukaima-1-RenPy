@@ -256,3 +256,36 @@ image s 3 shy = "chara/aislop/s 4 shy.webp"
 # оффсет применялся в ЛЮБОЙ позиции — mage уезжал влево и в центре, и справа.
 # Перенёс сдвиг в show_sprites.rpy, где известен слот (только "left").
 # Явный image оставлять не нужно — mage берётся авто-поиском по mage.webp.
+
+# ==== SE: алиасы звуков из SOUND_ID.BIN (автоматически) ====
+# Создано tools/media/insert_se_events.py — не редактировать вручную.
+# Файлы: game/audio/sfx/sfx_<ID>.ogg
+define audio.sfx_0037 = "audio/sfx/sfx_0037.ogg"
+define audio.sfx_0039 = "audio/sfx/sfx_0039.ogg"
+define audio.sfx_0044 = "audio/sfx/sfx_0044.ogg"
+define audio.sfx_0053 = "audio/sfx/sfx_0053.ogg"
+define audio.sfx_0055 = "audio/sfx/sfx_0055.ogg"
+define audio.sfx_0056 = "audio/sfx/sfx_0056.ogg"
+define audio.sfx_0057 = "audio/sfx/sfx_0057.ogg"
+define audio.sfx_0058 = "audio/sfx/sfx_0058.ogg"
+define audio.sfx_0059 = "audio/sfx/sfx_0059.ogg"
+define audio.sfx_0061 = "audio/sfx/sfx_0061.ogg"
+define audio.sfx_0062 = "audio/sfx/sfx_0062.ogg"
+define audio.sfx_0063 = "audio/sfx/sfx_0063.ogg"
+define audio.sfx_0064 = "audio/sfx/sfx_0064.ogg"
+define audio.sfx_0065 = "audio/sfx/sfx_0065.ogg"
+define audio.sfx_0066 = "audio/sfx/sfx_0066.ogg"
+define audio.sfx_0067 = "audio/sfx/sfx_0067.ogg"
+define audio.sfx_0068 = "audio/sfx/sfx_0068.ogg"
+define audio.sfx_0069 = "audio/sfx/sfx_0069.ogg"
+define audio.sfx_0071 = "audio/sfx/sfx_0071.ogg"
+define audio.sfx_0072 = "audio/sfx/sfx_0072.ogg"
+define audio.sfx_0075 = "audio/sfx/sfx_0075.ogg"
+define audio.sfx_0080 = "audio/sfx/sfx_0080.ogg"
+define audio.sfx_0081 = "audio/sfx/sfx_0081.ogg"
+define audio.sfx_0082 = "audio/sfx/sfx_0082.ogg"
+define audio.sfx_0085 = "audio/sfx/sfx_0085.ogg"
+define audio.sfx_0088 = "audio/sfx/sfx_0088.ogg"
+define audio.sfx_0094 = "audio/sfx/sfx_0094.ogg"
+define audio.sfx_0095 = "audio/sfx/sfx_0095.ogg"
+# ==== /SE ====

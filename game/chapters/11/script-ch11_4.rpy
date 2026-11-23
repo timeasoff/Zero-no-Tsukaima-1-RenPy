@@ -15,7 +15,7 @@ label ch11_4_scene_500:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ふぅ、やっとトリスタニアについたな。  [voice 13289]
@@ -170,7 +170,7 @@ label ch11_4_scene_501:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay1     hide]
@@ -194,7 +194,7 @@ label ch11_4_scene_502:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay1     hide]
@@ -226,7 +226,7 @@ label ch11_4_scene_503:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay1     hide]
@@ -257,7 +257,7 @@ label ch11_4_scene_504:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay5     hide]
@@ -305,7 +305,7 @@ label ch11_4_scene_504:
     # ハルナ：……。
     ha "…{#ch11_ha_058}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [LAYER    white    image=+2, level=0]
@@ -353,7 +353,7 @@ label ch11_4_scene_504:
     # アキナ：……。
     ak "…{#ch11_ak_005}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -454,7 +454,7 @@ label ch11_4_scene_506:
     voice "ch11_l_058"
     l "For now, let's investigate again starting tomorrow.{#ch11_l_058}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -486,7 +486,7 @@ label ch11_4_scene_507:
     voice "ch11_l_060"
     l "Maybe I'm just tired. I…{#ch11_l_060}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -519,7 +519,7 @@ label ch11_4_scene_508:
     voice "ch11_l_062"
     l "For now, let's carefully investigate again starting tomorrow.{#ch11_l_062}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -537,7 +537,7 @@ label ch11_4_scene_509:
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
     $ fade_fx("id(43)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

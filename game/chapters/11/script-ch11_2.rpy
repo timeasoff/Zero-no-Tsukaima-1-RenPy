@@ -217,7 +217,7 @@ label ch11_2:
     voice "ch11_s_029"
     s "Y-yeah. / Siesta's gonna be furious!{#ch11_s_029}"
     # JA[13241]: サイト：そ、そうだな。シエスタがカンカンだぞ！
-    # [SE se1 stop=1] [BGM bgm stop=1000] [SPRITE hide] [EVENT_CG hide]
+    stop sound
     # → next scene 473
 
     # ==== SCENE 473 ====
@@ -527,7 +527,7 @@ label ch11_2_scene_477:
     voice "ch11_s_038"
     s "Haruna…{#ch11_s_038}"
     # JA[13250]: サイト：春奈…。
-    # [SE se1 stop=1] [BGM bgm stop=1000] [SPRITE lay5 hide] [BG stage hide]
+    stop sound
     # → next scene 478
     jump ch11_3
 

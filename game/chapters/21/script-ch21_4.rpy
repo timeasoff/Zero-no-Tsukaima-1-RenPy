@@ -16,7 +16,7 @@ label ch21_4_scene_1493:
     # サイト：（タバサってどんな料理を
     s "(I wonder what Tabitha's planning to cook…){#ch21_s_168}"
 
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # タバサ：誰？  [voice 15471]
     voice "ch21_t_052"
     t "Who is it?{#ch21_t_052}"
@@ -35,7 +35,7 @@ label ch21_4_scene_1493:
     voice "ch21_s_170"
     s "Sorry to intrude.{#ch21_s_170}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
@@ -43,7 +43,7 @@ label ch21_4_scene_1493:
     $ fade_fx("room")
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # タバサ：偵察に来たのなら、無駄。  [voice 15473]
     voice "ch21_t_054"
     t "If you're here to scout, don't bother.{#ch21_t_054}"
@@ -54,7 +54,7 @@ label ch21_4_scene_1493:
     voice "ch21_s_171"
     s "Ah, I'm found out?{#ch21_s_171}"
 
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：今読んでるその本って、
     voice "ch21_s_172"
@@ -102,7 +102,7 @@ label ch21_4_scene_1494:
     s "I don't want to see it at all~.{#ch21_s_176}"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # タバサ：……。
     t "…{#ch21_t_057}"
 
@@ -111,7 +111,7 @@ label ch21_4_scene_1494:
     voice "ch21_s_177"
     s "I don't want to see it, really.{#ch21_s_177}"
 
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # タバサ：……。
     t "…{#ch21_t_058}"
 
@@ -197,7 +197,7 @@ label ch21_4_scene_1496:
     s "Sulk, sulk, sulk…{#ch21_s_185}"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # タバサ：……。
     t "…{#ch21_t_062}"
 
@@ -205,7 +205,7 @@ label ch21_4_scene_1496:
     voice "ch21_s_186"
     s "Sulk, sulk, sulk…{#ch21_s_186}"
 
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # タバサ：……。
     t "…{#ch21_t_063}"
 
@@ -264,7 +264,7 @@ label ch21_4_scene_1497:
     # サイト：（そこまで秘密にしなきゃだめなものって
     s "(What on earth could be so secret that she'd go this far?){#ch21_s_191}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -532,7 +532,7 @@ label ch21_4_scene_1502:
     # サイト：（って、薬草のこと聞けてねー！）
     s "(Wait—I never found out about the herbs!){#ch21_s_209}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -544,7 +544,7 @@ label ch21_4_scene_1503:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+6]
     play music t5 fadein 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：むぅ。  [voice 5001]
     voice "ch21_l_064"
@@ -722,13 +722,13 @@ label ch21_4_scene_1507:
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
-    # [SE       se0      play=+57]
-    # [SE       se0      play=+58]
+    play sound sfx_0057
+    play sound sfx_0058
     # サイト：うわ、部屋を出て行っちゃったよ。
     voice "ch21_s_225"
     s "Whoa, she left the room… What's going to become of me…{#ch21_s_225}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -966,7 +966,7 @@ label ch21_4_scene_1512:
     # サイト：（春奈……。
     s "(Haruna… What are they going to teach you…){#ch21_s_242}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

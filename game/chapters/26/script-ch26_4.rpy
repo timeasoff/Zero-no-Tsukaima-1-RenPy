@@ -68,7 +68,7 @@ label ch26_4_scene_965:
     t "Saito…!!{#ch26_t_050}"
 
     # [LAYER    lay0     hide]
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay21    vibrate=21]
@@ -176,7 +176,7 @@ label ch26_4_scene_965:
     voice "ch26_s_153"
     s "Using Haruna's body like that… What a horrible thing to do!{#ch26_s_153}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -272,7 +272,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     x=64, y=0]
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 12668]
     voice "ch26_s_163"
@@ -462,12 +462,12 @@ label ch26_4_scene_966:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # [BG       stage    image=+43, level=200]
     $ fade_fx("id(43)")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # キュルケ：入るわよ？
     voice "ch26_k_032"
     k "I'm coming in. How's Tabitha?{#ch26_k_032}"
@@ -616,7 +616,7 @@ label ch26_4_scene_966:
     # サイト：（これじゃあ、春奈をガリア王国へ
     s "(Then I can't tell her to stop taking Haruna to Gallia…){#ch26_s_197}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

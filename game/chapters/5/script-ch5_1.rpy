@@ -64,7 +64,7 @@ label ch5:
     # [BG +88 → sky]
     $ fade_fx("sky", new_music="t4")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [SET        set("se0", {play = (0x03000000 +69)})] — SE не портируется
+    play sound sfx_0069
     th "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}"
     # JA: （あれから、街の宿に拠点を移した俺たちは、 / 　爆弾使いの調査の準備に数日追われることに / 　なった……）
     # [lay5 hide]
@@ -131,7 +131,7 @@ label ch5:
     voice "ch5_ha_010"
     ha "I-I'm not going to lose! Tomorrow I will definitely sleep next to Hiraga-kun! …if I can muster the courage."
     # JA[2324]: ま、負けないもん。 / 明日こそは平賀くんの隣に寝てみるんだから！ / ……勇気が出たらね。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay7 hide]
     $ show_sprites(None)
@@ -388,7 +388,7 @@ label ch5:
     voice "ch5_si_006"
     si "Y-yes… Understood."
     # JA[14771]: は、はい……。 / 分かりました。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay7 hide]
     # [lay2 hide]
@@ -580,7 +580,7 @@ label ch5:
     # [EVENT_CG +130 → id(130)]
     $ fade_fx("id(130)", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [SET        set("se0", {play = (0x03000000 +67)})] — SE не портируется
+    play sound sfx_0067
     th "The shadow just now…?{#ch5_th_011}"
     # JA: （い、いまの影は？）
     # [lay5 hide]
@@ -592,7 +592,7 @@ label ch5:
     # [EVENT_CG +129 → id(129)]
     $ fade_fx("id(129)", type="cg", new_music="t4")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [SET        set("se0", {play = (0x03000000 +67)})] — SE не портируется
+    play sound sfx_0067
     voice "ch5_k_001"
     unk_k "Oh-ho. It does look like something interesting is happening, doesn't it?"
     # JA[3239]: あーら。 / やっぱり、面白そうなことになってるじゃない！
@@ -656,7 +656,7 @@ label ch5:
     voice "ch5_t_002"
     t "Watch this. Sylphid."
     # JA[15574]: いくよ。 / シルフィード。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay6 hide]
     $ show_sprites(("t 7"))
@@ -983,7 +983,7 @@ label ch5:
     voice "ch5_ha_028"
     ha "Y-yeah…"
     # JA[2342]: う、うん……。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(("ha 2 sad"))

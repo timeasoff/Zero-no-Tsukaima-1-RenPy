@@ -346,7 +346,7 @@ label ch27_3_scene_998:
     # サイト：（春奈のこと……。
     s "(Haruna… What are you planning to do…?){#ch27_s_146}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=4000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

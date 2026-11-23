@@ -31,7 +31,7 @@ label ch12_2_scene_525:
     voice "ch12_ak_013"
     ak "Who cares? She'll just disappear, that's all.{#ch12_ak_013}"
 
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：な、なんだとぉ！  [voice 13332]
     voice "ch12_s_032"
@@ -80,7 +80,7 @@ label ch12_2_scene_525:
     voice "ch12_ak_016"
     ak "…! What's this presence!?{#ch12_ak_016}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay21    hide]
@@ -96,7 +96,7 @@ label ch12_2_scene_526:
     # [BG       stage    image=+50, level=200]
     $ fade_fx("id(50)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay21    vibrate=21]
@@ -202,7 +202,7 @@ label ch12_2_scene_526:
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay21    vibrate=14]
@@ -290,7 +290,7 @@ label ch12_2_scene_526:
     voice "ch12_s_041"
     s "D-Damn it!{#ch12_s_041}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -404,7 +404,7 @@ label ch12_2_scene_527:
     voice "ch12_s_046"
     s "Unbelievable… Haruna…{#ch12_s_046}"
 
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay21    vibrate=14]
@@ -594,7 +594,7 @@ label ch12_2_scene_531:
     voice "ch12_l_063"
     l "The very top of the palace!{#ch12_l_063}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -728,7 +728,7 @@ label ch12_2_scene_532:
     voice "ch12_ha_019"
     ha "(No, no… it isn't like that!){#ch12_ha_019}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
@@ -782,7 +782,7 @@ label ch12_2_scene_533:
     voice "ch12_d_004"
     d "Careful, partner!{#ch12_d_004}"
 
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay21    vibrate=21]

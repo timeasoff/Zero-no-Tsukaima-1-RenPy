@@ -28,7 +28,7 @@ label ch3_2:
     voice "ch3.2_si_002"
     si "Then, if you'll excuse me."
 
-    # [SE se0 play=+57] — дверь открывается
+    play sound sfx_0057
     play sound open_door
     $ show_sprites(("l 1 happy", "si 1", "s 1"))
 
@@ -46,7 +46,7 @@ label ch3_2:
     voice "ch3.2_si_004"
     si "Yes, I will. Well then."
 
-    # [SE se0 play=+56] — дверь закрывается, Сиеста уходит
+    play sound sfx_0056
     play sound close_door
     $ show_sprites(("l 1", "s 1"))
 
@@ -252,7 +252,7 @@ label ch3_151:
 
 label ch3_152:
     # ==== SCENE 152 ====
-    # [SE se1 stop] / [BGM stop=1000] / [BG stage hide] сведены в переход;
+    stop sound
     # [BG stage image=+32] kitchen, [BGM play=+30] → t29
     $ fade_fx("kitchen", new_music="t29")
     $ show_sprites(("l 1 angry", "si 1"))
@@ -338,7 +338,7 @@ label ch3_152:
 
 label ch3_153:
     # ==== SCENE 153 ====
-    # [SE se1 stop] / [BGM stop=1000] / [BG stage hide] сведены в переход;
+    stop sound
     # [BG stage image=+23] classroom, [BGM play=+32] → t31
     $ fade_fx("classroom", new_music="t31")
 

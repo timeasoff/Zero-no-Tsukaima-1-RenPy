@@ -258,7 +258,7 @@ label ch4_2:
     voice "ch4.2_si_010"
     si "Well then, I have my work to attend to as well. If you'll excuse me."
 
-    # [SE se0 +56 — SE не портируется][lay2 hide][lay5 hide][lay1 +335 (l 3)]
+    play sound sfx_0056
     $ show_sprites(("l 3",))
 
     voice "ch4.2_l_019"
@@ -281,6 +281,7 @@ label ch4_2:
 
     th "Now then, what should I do…{#ch4.2_th_225}"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][BG hide]
     stop music fadeout 1.0
 
@@ -561,6 +562,7 @@ label ch4_2_l_1346:
 
     th "What on earth's gotten into her?"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay1 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("louise_room")
@@ -895,6 +897,7 @@ label ch4_2_235:
 
     th "And so, at last, we set out from the Academy of Magic."
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay10 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
 

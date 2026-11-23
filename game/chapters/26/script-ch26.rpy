@@ -29,7 +29,7 @@ label ch26_1_scene_934:
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+69]
+    play sound sfx_0069
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # サイト：……。  [voice 12514]
@@ -407,7 +407,7 @@ label ch26_1_scene_938:
     voice "ch26_s_030"
     s "I see… This is bad…{#ch26_s_030}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -428,12 +428,12 @@ label ch26_1_scene_939:
     voice "ch26_s_031"
     s "Hmm, what should we do…{#ch26_s_031}"
 
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # シエスタ：サイトさんっ！  [voice 15054]
     voice "ch26_si_007"
     si "Saito-san!{#ch26_si_007}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+504, level=160, dir=1B]
     # サイト：シエスタどうしたんだ？  [voice 12544]
@@ -497,7 +497,7 @@ label ch26_1_scene_939:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
     # [SPRITE   lay15    vibrate=7]
@@ -543,7 +543,7 @@ label ch26_1_scene_939:
     voice "ch26_s_036"
     s "What!? Is it the bomber at a time like this!?{#ch26_s_036}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay15    vibrate=14]
@@ -573,7 +573,7 @@ label ch26_1_scene_939:
     voice "ch26_si_012"
     si "Saito-san…{#ch26_si_012}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay15    vibrate=14]
@@ -594,7 +594,7 @@ label ch26_1_scene_939:
     # [SPRITE   lay5     reset]
     # [SPRITE   lay6     hide, reset]
     # [LAYER    lay0     hide, reset]
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
@@ -671,7 +671,7 @@ label ch26_1_scene_939:
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay15    vibrate=14]
@@ -708,7 +708,7 @@ label ch26_1_scene_939:
     voice "ch26_si_014"
     si "Yes, Miss Valliere!{#ch26_si_014}"
 
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay2     vibrate=14]
@@ -752,7 +752,7 @@ label ch26_1_scene_939:
     voice "ch26_t_017"
     t "Mm.{#ch26_t_017}"
 
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：こっちは急いでるってのに！
@@ -771,7 +771,7 @@ label ch26_1_scene_939:
     voice "ch26_th_002"
     th "Understood, partner. I thought I'd end up unable to speak at this rate.{#ch26_th_002}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

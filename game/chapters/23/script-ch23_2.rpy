@@ -292,7 +292,7 @@ label ch23_2_scene_872:
     voice "ch23_s_069"
     s "Well, I suppose so.{#ch23_s_069}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -303,7 +303,7 @@ label ch23_2_scene_872:
 
 label ch23_2_scene_873:
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [BG       stage    image=+35, level=200]
     $ fade_fx("id(35)")
     # [TRANS trans("crossfade", 1000)]
@@ -489,7 +489,7 @@ label ch23_2_scene_873:
     voice "ch23_l_051"
     l "Understood.{#ch23_l_051}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -684,7 +684,7 @@ label ch23_2_scene_878:
     voice "ch23_h_029"
     h "Of me? What is it?{#ch23_h_029}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]

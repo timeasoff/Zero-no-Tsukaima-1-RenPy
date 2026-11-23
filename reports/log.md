@@ -7003,3 +7003,13 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: 91 OGG создано, 30 рабочих файлов (menu.ogg, blow.ogg, t*.ogg и т.д.)
   не тронуты; 502.8 MB WAV -> 57.6 MB OGG (-89%); ogg-vs-wav корреляция
   0.9977-0.9994 (ID 48/63/77/91). RECORD: отчёт по размеру в консоли инструмента.
+
+- Вставка звуков SE во все портированные главы (2026-11-24): DETECT —
+  в скриптах оставались комментарии-заглушки [SE ...] / [SET ...] с ID
+  звуков. DISPOSITION FIXED. NEW TOOL tools/media/insert_se_events.py.
+  Заменено 379 play + 330 stop = 709 операторов в 87 script-*.rpy;
+  28 алиасов define audio.sfx_NNNN в definitions.rpy; комбинированные
+  комментарии сохранены как документация (вызов вставлен перед ними).
+  RECHECK: 0 пропущенных алиасов, check_renpy_syntax OK, check_project OK,
+  docker compile RC=0. RECORD: reports/sfx_insert.md. ??? : se0/se1 сведены
+  в один канал sound (раздельных каналов не заводили).

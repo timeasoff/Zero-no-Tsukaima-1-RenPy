@@ -54,7 +54,7 @@ label ch11:
     voice "ch11_s_002"
     s "Yeah, yeah…….{#ch11_s_002}"
     # JA[13217]: サイト：へいへい……。
-    #  [SE se0 play=+57] — не переносится
+    play sound sfx_0057
     #  [SPRITE lay2 hide]
     #  [SPRITE lay5 hide]
     #  [SPRITE lay1 hide]
@@ -67,7 +67,7 @@ label ch11:
     voice "ch11_s_003"
     s "Fwaa…… who's here this early?{#ch11_s_003}"
     # JA[13218]: サイト：ふぁい……。 / こんな朝っぱらから誰？
-    #  [SE se0 play=+56]
+    play sound sfx_0056
     #  [SPRITE lay5 x=224, y=0]
     #  [SPRITE lay2 image=+495, level=160, dir=1A]
     # シエスタ：朝早くから申し訳ありませんっ！  [voice 15121]

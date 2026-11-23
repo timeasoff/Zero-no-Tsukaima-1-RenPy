@@ -136,6 +136,7 @@ label ch3_5_173:
     # [BG stage=+10] louise_room, [TRANS crossfade 1000], [BGM play=+21] → t20
     $ dissolve_fx("louise_room", duration=1.0, new_music="t20")
 
+    play sound sfx_0059
     # [SE se0 play=+59/+55] — не портируется (см. отчёт)
     th "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down."
 
@@ -336,7 +337,7 @@ label ch3_5_177:
     voice "ch3.5_l_017"
     l "Oh, I intend to."
 
-    # [SE se0 +57/+58] дверь, [VIBRATE vibrate(1)] → shake_fx; луиза уходит,
+    play sound sfx_0057
     # спрайт сайто меняется на s 3 sad (один в кадре)
     $ shake_fx(duration=1.0)
     $ show_sprites("s 3 sad")
@@ -371,7 +372,7 @@ label ch3_5_178:
     voice "ch3.5_l_020"
     l "Shut up! I'm coming in!!"
 
-    # [SE se0 +57] дверь; [BG stage hide] → [BG stage=+91] room, crossfade
+    play sound sfx_0057
     $ dissolve_fx("room", duration=1.0)
     $ show_sprites(("si 1", "l 1"))
 
@@ -688,7 +689,7 @@ label ch3_5_1326:
     voice "ch3.5_ha_012"
     ha "…Hiraga-kun, you idiot."
 
-    # [SE se1 stop], [BGM stop=1000], спрайты и фон скрываются
+    stop sound
     stop music fadeout 1.0
     $ show_sprites(None)
 
@@ -981,7 +982,7 @@ label ch3_5_1336:
 label ch3_5_1337:
     # ==== SCENE 1337 ====
     # [BG stage=+32] kitchen, crossfade, [BGM play=+19] → t18
-    # [SE se1 play=+44] — не портируется (см. отчёт)
+    play sound sfx_0044
     $ dissolve_fx("kitchen", duration=1.0, new_music="t18")
 
     th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?{#ch3.5_th_1337}"

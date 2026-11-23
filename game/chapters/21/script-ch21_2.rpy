@@ -48,7 +48,7 @@ label ch21_2:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+373, level=140, dir=3A]
     # [SPRITE   lay1     hide]
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -256,7 +256,7 @@ label ch21_2:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -297,7 +297,7 @@ label ch21_2:
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -465,7 +465,7 @@ label ch21_2_scene_780:
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -488,7 +488,7 @@ label ch21_2_scene_780:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay7     hide, reset]
     # [SPRITE   lay6     hide, reset]
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -520,7 +520,7 @@ label ch21_2_scene_780:
     voice "ch21_t_004"
     t "Temporary suspension.{#ch21_t_004}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -846,7 +846,7 @@ label ch21_2_scene_785:
     # サイト：（こいつはきっとしばらくの間、
     s "(Looks like this is going to get really ugly over Siesta for a while.){#ch21_s_080}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -866,7 +866,7 @@ label ch21_2_scene_786:
     voice "ch21_l_048"
     l "Siesta. I'm back.{#ch21_l_048}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]

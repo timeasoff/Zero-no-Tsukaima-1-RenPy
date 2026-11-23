@@ -91,7 +91,7 @@ label ch12_3_scene_537:
     voice "ch12_ha_020"
     ha "E-Eii…!{#ch12_ha_020}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # ウェザリー：きゃぁぁぁぁっ！  [voice 16126]
     voice "ch12_w_007"
     w "Kyaaaa!{#ch12_w_007}"
@@ -160,7 +160,7 @@ label ch12_3_scene_537:
     w "I'll put a stronger spell on Haruna later. One that keeps her consciousness under forever…{#ch12_w_011}"
 
     # [SPRITE   lay21    hide]
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay20    level=152]
     # [SPRITE   lay5     image=+471, level=150, dir=3B]
     # サイト：させるか！  [voice 13369]
@@ -174,7 +174,7 @@ label ch12_3_scene_537:
     voice "ch12_w_012"
     w "You two… brace yourselves!{#ch12_w_012}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -324,7 +324,7 @@ label ch12_3_scene_538:
     voice "ch12_s_084"
     s "Good work… Louise.{#ch12_s_084}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=4000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -355,7 +355,7 @@ label ch12_3_scene_539:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はあ、どうもお城の中っていうのは
     voice "ch12_s_085"
@@ -381,7 +381,7 @@ label ch12_3_scene_539:
     s "(Even the Princess, who laughed at first, is said to be clutching her head lately…){#ch12_s_090}"
 
     # [SPRITE   lay5     hide]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+11]
@@ -829,7 +829,7 @@ label ch12_3_scene_543:
     voice "ch12_s_134"
     s "Spare me…{#ch12_s_134}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

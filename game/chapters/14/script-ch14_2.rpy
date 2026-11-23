@@ -43,7 +43,7 @@ label ch14_2_scene_1485:
     voice "ch14_s_063"
     s "Y-Yes, I guess…{#ch14_s_063}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -56,7 +56,7 @@ label ch14_2_scene_1486:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ここには、ウェザリーはいないみたい……。  [voice 3076]
     voice "ch14_k_054"
@@ -98,8 +98,8 @@ label ch14_2_scene_1486:
     voice "ch14_s_067"
     s "Phew…{#ch14_s_067}"
 
-    # [SE       se1      stop=1]
-    # [SE       se1      stop=1]
+    stop sound
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -147,7 +147,7 @@ label ch14_2_scene_1487:
     voice "ch14_k_062"
     k "Yeah…{#ch14_k_062}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -229,7 +229,7 @@ label ch14_2_scene_1488:
     voice "ch14_k_070"
     k "Come on, darling. Let's try the next place. Next!{#ch14_k_070}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -253,7 +253,7 @@ label ch14_2_scene_1488:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -278,7 +278,7 @@ label ch14_2_scene_1488:
     # [LAYER    lay0     hide]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -306,7 +306,7 @@ label ch14_2_scene_1488:
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay7     image=+966, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
@@ -320,7 +320,7 @@ label ch14_2_scene_1488:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

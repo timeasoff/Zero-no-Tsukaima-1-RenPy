@@ -494,7 +494,7 @@ label sp91_scene_1710:
     voice "sp91_s1710_003"
     l "…S-Saito, you idiot! So mean! Are other girls really that good!?{#sp91_s1710_003}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     hide, vibrate=14]
@@ -1644,7 +1644,7 @@ label sp91_scene_1740:
     voice "sp91_s1740_014"
     s "Y-Yes… I understand…{#sp91_s1740_014}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1880,7 +1880,7 @@ label sp91_scene_1748:
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("id(182)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2144,7 +2144,7 @@ label sp91_scene_1756:
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("id(182)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2394,7 +2394,7 @@ label sp91_scene_1764:
     voice "sp91_s1764_005"
     s "O-Oof!{#sp91_s1764_005}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2684,7 +2684,7 @@ label sp91_scene_1772:
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("id(185)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2789,7 +2789,7 @@ label sp91_scene_1776:
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("id(185)")
-    # [SE       se0      play=+59]
+    play sound sfx_0059
     # [EVENT_CG event    image=+186, level=80]
     $ dissolve_fx("id(186)")
     # こ、これでいい？
@@ -2980,7 +2980,7 @@ label sp91_scene_1780:
     play music t3 fadein 1.0
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -3293,7 +3293,7 @@ label sp91_scene_1788:
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("id(185)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -3689,7 +3689,7 @@ label sp91_scene_1796:
     voice "sp91_s1796_006"
     l "…Honestly, you're such a mess!{#sp91_s1796_006}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -4035,7 +4035,7 @@ label sp91_scene_1804:
     voice "sp91_s1804_014"
     l "Ufufu. It can't be helped, I suppose.{#sp91_s1804_014}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -4449,7 +4449,7 @@ label sp91_scene_1812:
     voice "sp91_s1812_010"
     l "…W-What!? You ended up making a huge fuss! I-I was embarrassed too, you know!{#sp91_s1812_010}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -4771,7 +4771,7 @@ label sp91_scene_1820:
     voice "sp91_s1820_006"
     l "A wonderful boy praises a girl, you know. Remember that!{#sp91_s1820_006}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5128,7 +5128,7 @@ label sp91_scene_1828:
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("id(190)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5540,7 +5540,7 @@ label sp91_scene_1836:
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("id(192)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]
@@ -5823,7 +5823,7 @@ label sp91_scene_1844:
     voice "sp91_s1844_002"
     l "I-I'm not nervous at all!{#sp91_s1844_002}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5995,7 +5995,7 @@ label sp91_scene_1849:
 
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
-    # [SE       se0      play=+58]
+    play sound sfx_0058
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
@@ -6024,7 +6024,7 @@ label sp91_scene_1850:
     voice "sp91_s1850_004"
     l "K-Kyaaaaah!!{#sp91_s1850_004}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     hide, vibrate=14]
@@ -6046,7 +6046,7 @@ label sp91_scene_1850:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
-    # [SE       se0      play=+58]
+    play sound sfx_0058
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
@@ -6084,7 +6084,7 @@ label sp91_scene_1851:
     voice "sp91_s1851_007"
     l "K-Kyaaaaah!!{#sp91_s1851_007}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     hide, vibrate=14]
@@ -6101,7 +6101,7 @@ label sp91_scene_1851:
 
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
-    # [SE       se0      play=+58]
+    play sound sfx_0058
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
@@ -6120,7 +6120,7 @@ label sp91_scene_1852:
     play music t3 fadein 1.0
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -6378,7 +6378,7 @@ label sp91_scene_1857:
     voice "sp91_s1857_020"
     s "I-I'm soooo sorry!{#sp91_s1857_020}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay19    vibrate=14]
@@ -6424,7 +6424,7 @@ label sp91_scene_1858:
     voice "sp91_s1858_006"
     l "…N-No! I can't take it anymore! I can't hold back!{#sp91_s1858_006}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay19    vibrate=14]
@@ -6474,7 +6474,7 @@ label sp91_scene_1859:
     voice "sp91_s1859_006"
     l "K-Kyaaaaah!! Too close—!{#sp91_s1859_006}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay19    vibrate=14]

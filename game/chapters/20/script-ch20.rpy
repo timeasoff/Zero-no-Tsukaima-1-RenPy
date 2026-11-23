@@ -469,7 +469,7 @@ label ch20_scene_769:
     voice "ch20_l_041"
     l "Open your eyes! Saito, Saito, Saitooooooo!!!!{#ch20_l_041}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -675,7 +675,7 @@ label ch20_scene_770:
     voice "ch20_s_067"
     s "A… No…{#ch20_s_067}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -758,7 +758,7 @@ label ch20_scene_770:
     voice "ch20_l_056"
     l "You stupid dog!{#ch20_l_056}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -849,7 +849,7 @@ label ch20_scene_770:
     # サイト：（結局、今日も俺はルイズの使い魔なのです）
     s "(After all, today too I am Louise's familiar.){#ch20_s_082}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

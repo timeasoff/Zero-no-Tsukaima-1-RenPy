@@ -60,12 +60,12 @@ label ch8_3:
     # null：………。
     # ……。
     # …。
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [SPRITE   lay1     hide] [SPRITE   lay5     hide] [SPRITE   lay3 vibrate=14]
     # ...  [VIBRATE vibrate(2)]
     # [BG       stage    reset]
     # ... reset commands
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # ... reset commands
     # [BG       stage    image=+43, level=200]
     # [TRANS trans("crossfade", 1000)]

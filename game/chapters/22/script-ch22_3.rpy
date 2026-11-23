@@ -32,7 +32,7 @@ label ch22_3:
     $ dissolve_fx("si_wakeup")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
-    # [SE       se0      play=+69]
+    play sound sfx_0069
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -58,7 +58,7 @@ label ch22_3:
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
-    # [SE       se0      play=+67]
+    play sound sfx_0067
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+330, level=160, dir=1C]
     # [SPRITE   lay5     image=+414, level=160, dir=1C]
@@ -111,7 +111,7 @@ label ch22_3:
     # [SPRITE   lay1     image=+329, level=140, dir=1C]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay2     vibrate=14]
@@ -124,7 +124,7 @@ label ch22_3:
     # [SPRITE   lay2     hide, reset]
     # [SPRITE   lay5     reset]
     # [SPRITE   lay1     hide, reset]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -148,7 +148,7 @@ label ch22_3:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [SPRITE   lay1     hide]
@@ -168,7 +168,7 @@ label ch22_3:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -179,7 +179,7 @@ label ch22_3:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
-    # [SE       se1      play=+39]
+    play sound sfx_0039
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -203,7 +203,7 @@ label ch22_3:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
-    # [SE       se1      stop=1]
+    stop sound
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -240,7 +240,7 @@ label ch22_3:
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay10    vibrate=14]
@@ -293,7 +293,7 @@ label ch22_3:
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -340,7 +340,7 @@ label ch22_3:
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
     # [SPRITE   lay10    x=224, y=0]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]
@@ -377,8 +377,8 @@ label ch22_3:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
-    # [SE       se0      play=+85]
-    # [SE       se0      play=+88]
+    play sound sfx_0085
+    play sound sfx_0088
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay10    vibrate=14]
@@ -419,8 +419,8 @@ label ch22_3:
     # [EVENT_CG event    image=+223, level=80]
     $ dissolve_fx("id(223)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+81]
-    # [SE       se0      play=+71]
+    play sound sfx_0081
+    play sound sfx_0071
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
     # [SPRITE   lay10    vibrate=7]
@@ -451,7 +451,7 @@ label ch22_3:
     $ fade_fx("kitchen")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
-    # [SE       se0      play=+88]
+    play sound sfx_0088
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
     # [SPRITE   lay10    vibrate=7]
@@ -499,7 +499,7 @@ label ch22_3:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [SPRITE   lay7     image=+955, level=160, dir=1A]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # [SPRITE   lay7     hide]
@@ -511,8 +511,8 @@ label ch22_3:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+72]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
+    play sound sfx_0072
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -521,7 +521,7 @@ label ch22_3:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]
@@ -540,7 +540,7 @@ label ch22_3:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     x=304, y=416]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay6     x=224, y=0]
@@ -577,7 +577,7 @@ label ch22_3:
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [SPRITE   lay9     x=224, y=0]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -709,7 +709,7 @@ label ch22_3:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1000,7 +1000,7 @@ label ch22_3_scene_828:
     # サイト：（コルベール先生と、オスマン学院長は
     s "(Colbert-sen and Headmaster Osmond are eating it properly. Fearsome, this fantasy world.){#ch22_s_109}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]
@@ -1294,7 +1294,7 @@ label ch22_3_scene_833:
     # サイト：（まぁ、ルイズのイメージからすれば、
     s "(Well, judging by Louise's standards, that was better than expected. Still, she looks dissatisfied…){#ch22_s_123}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]
@@ -1318,7 +1318,7 @@ label ch22_3_scene_834:
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay2     image=+494, level=140, dir=1A]
-    # [SE       se0      play=+53]
+    play sound sfx_0053
     # シエスタ：これまで発表された料理を食べた限りでは、
     voice "ch22_si_047"
     si "Judging by what's been served so far, none of you know anything at all!!{#ch22_si_047}"

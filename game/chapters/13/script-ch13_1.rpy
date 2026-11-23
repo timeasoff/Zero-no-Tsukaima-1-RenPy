@@ -45,13 +45,13 @@ label ch13_1_scene_549:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：お帰りなさいませ。
     voice "ch13_si_001"
     si "Welcome home, Miss Valliere. Saito-san.{#ch13_si_001}"
 
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # [SPRITE   lay2     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：はぁ……、ダメね。
@@ -65,7 +65,7 @@ label ch13_1_scene_549:
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     hide]
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：今、戻ったわ。  [voice 3615]
     voice "ch13_k_001"
@@ -77,7 +77,7 @@ label ch13_1_scene_549:
     voice "ch13_t_001"
     t "I'm home.{#ch13_t_001}"
 
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そっちはどう？  [voice 6968]
@@ -426,10 +426,10 @@ label ch13_1_scene_553:
     voice "ch13_t_004"
     t "Goodbye.{#ch13_t_004}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     hide]
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 12852]
     voice "ch13_s_017"
@@ -455,7 +455,7 @@ label ch13_1_scene_553:
     voice "ch13_s_020"
     s "Really…?{#ch13_s_020}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -652,7 +652,7 @@ label ch13_1_scene_558:
     voice "ch13_k_031"
     k "Oh, what a pity.{#ch13_k_031}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -961,7 +961,7 @@ label ch13_1_scene_563:
         "The main street{#ch13_1_c_563_4}":
             jump ch13_2_scene_1480
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

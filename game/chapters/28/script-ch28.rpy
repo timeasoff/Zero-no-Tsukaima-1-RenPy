@@ -177,7 +177,7 @@ label ch28_1_scene_999:
     voice "ch28_s_013"
     s "Honestly… I wonder what everyone's so worried about.{#ch28_s_013}"
 
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # サイト：えーっと、サイトだけど……。  [voice 8031]
     voice "ch28_s_014"
     s "Um—this is Saito…{#ch28_s_014}"
@@ -186,7 +186,7 @@ label ch28_1_scene_999:
     voice "ch28_t_001"
     t "Come in.{#ch28_t_001}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
@@ -195,7 +195,7 @@ label ch28_1_scene_999:
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # タバサ：……なに？  [voice 15187]
     voice "ch28_t_002"
     t "…What is it?{#ch28_t_002}"
@@ -393,10 +393,10 @@ label ch28_1_scene_1003:
     voice "ch28_s_034"
     s "Well then—{#ch28_s_034}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
@@ -406,8 +406,8 @@ label ch28_1_scene_1003:
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
-    # [SE       se0      play=+57]
-    # [SE       se0      play=+56]
+    play sound sfx_0057
+    play sound sfx_0056
     # キュルケ：どうだった、ダーリン？  [voice 2661]
     voice "ch28_k_011"
     k "How did it go, darling?{#ch28_k_011}"
@@ -451,7 +451,7 @@ label ch28_1_scene_1003:
     s "Then, excuse me…{#ch28_s_038}"
 
     # [SPRITE   lay5     hide]
-    # [SE       se0      play=+59]
+    play sound sfx_0059
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：こら、サイト！
@@ -501,7 +501,7 @@ label ch28_1_scene_1003:
     voice "ch28_s_042"
     s "Huh? The kitchen light's still on. It's not time for prep yet…{#ch28_s_042}"
 
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # タバサ：あっ。  [voice 15195]
     voice "ch28_t_016"
     t "Ah.{#ch28_t_016}"
@@ -510,7 +510,7 @@ label ch28_1_scene_1003:
     voice "ch28_s_043"
     s "That voice—Tabitha?{#ch28_s_043}"
 
-    # [SE       se0      play=+55]
+    play sound sfx_0055
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+287, level=80]
@@ -782,7 +782,7 @@ label ch28_1_scene_1007:
     # サイト：（国中に一大ケーキブームを
     s "(…and spark a cake craze across the country. But that's another story.){#ch28_s_069}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

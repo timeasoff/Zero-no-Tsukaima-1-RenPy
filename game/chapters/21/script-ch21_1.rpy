@@ -95,7 +95,7 @@ label ch21_1_scene_771:
     l "Don't you dare hug Saito in the confusion!{#ch21_l_005}"
 
     # [SPRITE   lay1     hide]
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -663,7 +663,7 @@ label ch21_1_scene_775:
     # サイト：（こうしてシエスタは、ルイズの給仕を
     s "(And so, Siesta began serving Louise.){#ch21_s_038}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -755,7 +755,7 @@ label ch21_1_scene_776:
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [BGM      bgm      play=+32]
     play music t31 fadein 1.0
     # [SPRITE   lay1     image=+302, level=160, dir=1A]

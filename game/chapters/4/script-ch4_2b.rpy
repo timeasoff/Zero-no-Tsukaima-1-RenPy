@@ -202,6 +202,7 @@ label ch4_2b_siesta_1351:
     voice "ch4.2_s_054"
     s "Well, if you say so…"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay2 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("kitchen")
@@ -385,6 +386,7 @@ label ch4_2b_kirche_1356:
     voice "ch4.2_s_066"
     s "H-have mercy on me…"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][lay6 hide][BG hide][EVENT_CG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("yard")
@@ -425,7 +427,7 @@ label date_tabitha_ch4_2:
     voice "ch4.2_t_008"
     t "I'll lend it to you."
 
-    # [SE se0 +72 — SE не портируется]
+    play sound sfx_0072
     th "Flipping through the pages, I found pictures of a noble-looking man's life from morning to night."
     th "There's writing as well, but… what kind of book is this?"
 
@@ -607,6 +609,7 @@ label ch4_2b_tabitha_1361:
 
     th "Hmm, but when did I ever tell Tabitha that I'd be meeting a noble?"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][lay0 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("hallway")
@@ -615,7 +618,7 @@ label ch4_2b_tabitha_1361:
 
 label date_haruna_ch4_2:
     # ==== SCENE 1362 (комната Луизы) ====
-    # [SE se0 +57 — SE не портируется][BG +10 (louise_room)][TRANS]
+    play sound sfx_0057
     # [BGM play=+11 → t10][lay7 +964 (ha 2 happy) dir=1B]
     $ fade_fx("louise_room", new_music="t10", sprites=("ha 2 happy",))
 
@@ -625,7 +628,7 @@ label date_haruna_ch4_2:
     # 【好感度】ハルナ 20
     $ update_sympathy(20, char_key="haruna")
 
-    # [SE se0 +56 — SE не портируется][lay7 x=-96 — сдвиг][lay5 +429 (s 3 sad)]
+    play sound sfx_0056
     $ show_sprites(("ha 2 happy", "s 3 sad"))
 
     voice "ch4.2_s_080"
@@ -844,6 +847,7 @@ label ch4_2b_haruna_1366:
     voice "ch4.2_s_094"
     s "N-no, spare me that…"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay7 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("h_room")

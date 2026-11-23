@@ -281,8 +281,8 @@ label ch17_1_scene_674:
     # サイト：（ほとぼりが冷めるまで、
     s "(I'll ask him to hide me until things cool down…){#ch17_s_016}"
 
-    # [SE       se0      play=+82]
-    # [SE       se0      play=+57]
+    play sound sfx_0082
+    play sound sfx_0057
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：おや、サイトくん。
@@ -443,7 +443,7 @@ label ch17_1_scene_674:
     voice "ch17_s_029"
     s "I've got a bad feeling about this…{#ch17_s_029}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -814,7 +814,7 @@ label ch17_1_scene_679:
     voice "ch17_h_017"
     h "Yes. Investigate the craftsmen at once. It may already be too late…{#ch17_h_017}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay16    vibrate=14]
@@ -845,7 +845,7 @@ label ch17_1_scene_679:
     voice "ch17_commander_011"
     commander "W-What was that!?{#ch17_commander_011}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay18    hide]

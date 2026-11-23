@@ -152,7 +152,7 @@ label ch25_1_scene_903:
     # サイト：（なんだかんだ言ったって、みんな手がかりが
     s "(Whatever you say, they're all just frustrated about having no clues…){#ch25_s_012}"
 
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -456,13 +456,13 @@ label ch25_1_scene_907:
     voice "ch25_s_032"
     s "Ah, Tabitha…{#ch25_s_032}"
 
-    # [SE       se0      play=+57]
-    # [SE       se0      play=+56]
+    play sound sfx_0057
+    play sound sfx_0056
     # サイト：出てっちゃったよ……。  [voice 12414]
     voice "ch25_s_033"
     s "She left…{#ch25_s_033}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -682,7 +682,7 @@ label ch25_1_scene_912:
     voice "ch25_s_042"
     s "Yes, yes…{#ch25_s_042}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -882,7 +882,7 @@ label ch25_1_scene_917:
     voice "ch25_s_064"
     s "Wait—and she walked off somewhere!!{#ch25_s_064}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

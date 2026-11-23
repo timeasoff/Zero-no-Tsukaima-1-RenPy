@@ -20,7 +20,7 @@ label ch27_1_scene_972:
     voice "ch27_ak_001"
     ak "A-ha-ha-ha-ha! Burn, break, crumble away!{#ch27_ak_001}"
 
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -47,7 +47,7 @@ label ch27_1_scene_972:
     voice "ch27_ak_002"
     ak "Ahh ha ha ha ha!{#ch27_ak_002}"
 
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -94,8 +94,8 @@ label ch27_1_scene_972:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
-    # [SE       se0      play=+82]
-    # [SE       se0      play=+57]
+    play sound sfx_0082
+    play sound sfx_0057
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：おはよう……。
     voice "ch27_k_001"
@@ -183,7 +183,7 @@ label ch27_1_scene_972:
     # タバサ：……。
     t "…{#ch27_t_002}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay4     image=+559, level=160, dir=1A]
@@ -706,7 +706,7 @@ label ch27_1_scene_980:
     voice "ch27_l_026"
     l "Obviously—to the castle. We need the princess's permission.{#ch27_l_026}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

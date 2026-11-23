@@ -106,7 +106,7 @@ label ch13_2_scene_1469:
     # サイト：（お母さん、男性は悲しい生き物です）
     s "(Mom, men are sad creatures.){#ch13_s_055}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -341,7 +341,7 @@ label ch13_2_scene_1474:
     voice "ch13_s_074"
     s "Really?{#ch13_s_074}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -533,7 +533,7 @@ label ch13_2_scene_1479:
     voice "ch13_k_075"
     k "Shall we look around a bit more?{#ch13_k_075}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -546,7 +546,7 @@ label ch13_2_scene_1480:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：こんな時間なのに、結構、人がいるわね。  [voice 3060]
     voice "ch13_k_076"
@@ -602,7 +602,7 @@ label ch13_2_scene_1481:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -644,7 +644,7 @@ label ch13_2_scene_1482:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -680,7 +680,7 @@ label ch13_2_scene_1483:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -732,15 +732,15 @@ label ch13_2_scene_1484:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # サイト：（本当に大丈夫かな……？）
     s "(Is it really all right…?){#ch13_s_099}"
 
-    # [SE       se1      stop=1]
-    # [SE       se1      stop=1]
+    stop sound
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -75,7 +75,7 @@ label ch19_3_scene_764:
     voice "ch19_w_010"
     w "I'll just use my magic. Take this!{#ch19_w_010}"
 
-    # [SE       se0      play=+94]
+    play sound sfx_0094
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
@@ -184,7 +184,7 @@ label ch19_3_scene_764:
     voice "ch19_t_046"
     t "They're coming.{#ch19_t_046}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -692,7 +692,7 @@ label ch19_3_scene_768:
     voice "ch19_l_277"
     l "I see. You've got nerve.{#ch19_l_277}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay10    vibrate=21]
@@ -739,8 +739,8 @@ label ch19_3_scene_768:
     voice "ch19_l_278"
     l "Saito, you idiot!{#ch19_l_278}"
 
-    # [SE       se0      play=+62]
-    # [SE       se0      play=+61]
+    play sound sfx_0062
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay10    vibrate=14]
@@ -771,7 +771,7 @@ label ch19_3_scene_768:
     voice "ch19_s_336"
     s "Gyaaah!!!{#ch19_s_336}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=4000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

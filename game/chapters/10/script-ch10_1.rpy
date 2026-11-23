@@ -110,7 +110,7 @@ label ch10:
     voice "ch10_h_010"
     ha "What was I expecting? / I'm such an idiot. {#ch10_h_010}"
     # JA[2465]: ハルナ：なに期待してたんだろ。 / バカみたい。
-    # [SE se0 play=+57] — не переносится
+    play sound sfx_0057
     # [SPRITE lay7 x=-96, y=0]
     # [SPRITE lay5 image=+390 → s 1]
     $ show_sprites(("s 1", "h 2"))
@@ -322,7 +322,7 @@ label ch10:
         voice "ch10_s_017"
         s "How about learning to be a maid / at Siesta's place, for starters? {#ch10_s_017}"
         # JA[13148]: サイト：とりあえず、シエスタのところで / メイドの仕事を覚えてみるとか、どうかな？
-        # [SE se1 stop=1] — не переносится
+        stop sound
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay7 hide] [SPRITE lay5 hide] [BG stage hide]
@@ -505,7 +505,7 @@ label ch10:
         # サイト：（なんで、肝心なときにファンタジー要素が / 薄いんだよ）
         s "(Why is the fantasy element / so thin at the crucial moment){#ch10_s_024}"
         # JA[null]: サイト：（なんで、肝心なときにファンタジー要素が / 薄いんだよ）
-        # [SE se1 stop=1] — не переносится
+        stop sound
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [BG stage hide]
@@ -544,7 +544,7 @@ label ch10:
         voice "ch10_l_006"
         l "Hmph. {#ch10_l_006}"
         # JA[7147]: ルイズ：ふーん。
-        # [SE se1 stop=1] — не переносится
+        stop sound
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [SPRITE lay1 hide] [BG stage hide]
@@ -583,7 +583,7 @@ label ch10:
         voice "ch10_l_008"
         l "Just those two. / Without a doubt. {#ch10_l_008}"
         # JA[7149]: ルイズ：この２人だけよ。 / 間違いなく。
-        # [SE se1 stop=1] — не переносится
+        stop sound
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay7 hide] [SPRITE lay1 hide] [BG stage hide]
@@ -596,7 +596,7 @@ label ch10:
     # [SPRITE lay5 image=+396 → s 1]
     # [BGM bgm play=+32 → t31]
     # [BG stage image=+29]
-    # [SE se1 stop=1] [BGM bgm stop=1000] [SPRITE lay5 hide] [BG stage hide]
+    stop sound
     # → next scene 441
     label ch10_440:
         $ show_sprites(("s 1"))
@@ -1190,7 +1190,7 @@ label ch10:
         voice "ch10_s_058"
         s "Do your best, Haruna. {#ch10_s_058}"
         # JA[13169]: サイト：頑張れよ、春奈。
-        # [SE se1 stop=1] — не переносится
+        stop sound
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [SPRITE lay7 hide] [BG stage hide]
@@ -1221,7 +1221,7 @@ label ch10:
         # サイト：（心配になってきた。 / ちょっと様子を見てこよう！）
         s "(I'm getting worried. / Let me go check on her!){#ch10_s_062}"
         # JA[null]: サイト：（心配になってきた。 / ちょっと様子を見てこよう！）
-        # [SE se1 stop=1] — не переносится
+        stop sound
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [BG stage hide]

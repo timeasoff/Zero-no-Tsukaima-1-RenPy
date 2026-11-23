@@ -75,7 +75,7 @@ label ch5_6:
     $ show_sprites(("s 1"))
     th "It's a rare day off... what should I do?{#ch5.6_th_004}"
     # JA: （せっかくの休みだけど、どうしよ？）
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)
@@ -304,7 +304,7 @@ label ch5_6:
             voice "ch5.6_ha_007"
             ha "Yes...{#ch5_6_v1955}"
             # JA[1955]: はい……。
-            # [SET        set("se1", {stop = 1})] — SE не портируется
+            stop sound
             stop music fadeout 1.0
             # [lay7 hide]
             $ show_sprites(("k 2 happy"))
@@ -447,7 +447,7 @@ label ch5_6:
                     $ fade_fx("id(50)")
                     th "Eat this, Guiche!{#ch5.6_th_009}"
                     # JA: （喰らえ、ギーシュ！）
-                    # [SET        set("se0", {play = (0x03000000 +62)})] — SE не портируется
+                    play sound sfx_0062
                     # [VIBRATE    vibrate(1)] — SE не портируется
                     # [EVENT_CG hide]
                     $ fade_fx("black")
@@ -552,7 +552,7 @@ label ch5_6:
             voice "ch5.6_s_021"
             s "H-haaai! Your ladyship!{#ch5_6_v9952}"
             # JA[9952]: は、は～～い！ / ご主人様！
-            # [SET        set("se1", {stop = 1})] — SE не портируется
+            stop sound
             stop music fadeout 1.0
             # [lay1 hide]
             $ show_sprites(("s 1"))
@@ -754,7 +754,7 @@ label ch5_6:
             voice "ch5.6_s_029"
             s "Mmm, let's go with that.{#ch5_6_v9960}"
             # JA[9960]: まぁ、そういうことにしておきますか。
-            # [SET        set("se1", {stop = 1})] — SE не портируется
+            stop sound
             stop music fadeout 1.0
             # [lay2 hide]
             $ show_sprites(("s 1"))
@@ -1073,7 +1073,7 @@ label ch5_6:
             t "Yes.{#ch5_6_v15470}"
             # JA[15470]: うん。
             $ update_sympathy(30, char_key="tabitha")
-            # [SET        set("se1", {stop = 1})] — SE не портируется
+            stop sound
             stop music fadeout 1.0
             # [lay5 hide]
             $ show_sprites(("t 5 happy"))
@@ -1176,7 +1176,7 @@ label ch5_6:
             voice "ch5.6_w_009"
             w "I think I talked too much. I'll go rest over there...{#ch5_6_v15882}"
             # JA[15882]: 少し話しすぎたみたいだな。 / わたしは奥で休んでることにしよう……。
-            # [SET        set("se1", {stop = 1})] — SE не портируется
+            stop sound
             stop music fadeout 1.0
             # [lay20 hide]
             $ show_sprites(("s 1 sad"))

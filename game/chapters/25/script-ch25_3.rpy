@@ -234,7 +234,7 @@ label ch25_3_scene_933:
     voice "ch25_k_038"
     k "As expected of darling. So understanding. Then I'll read it on everyone's behalf.{#ch25_k_038}"
 
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ふんふん……。  [voice 3487]
     voice "ch25_k_039"
@@ -455,7 +455,7 @@ label ch25_3_scene_933:
     # サイト：（きっとタバサも、相当悩んじゃってるん
     s "(Tabitha must be worrying a lot, too… I want to help somehow…){#ch25_s_136}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -732,7 +732,7 @@ label ch25_3_scene_1218:
     voice "ch25_t_077"
     t "Mm.{#ch25_t_077}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

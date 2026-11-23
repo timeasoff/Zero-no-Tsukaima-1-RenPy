@@ -66,11 +66,11 @@ label ch14_1_scene_578:
     voice "ch14_s_005"
     s "A-Anyway, we need to prepare for the night search…{#ch14_s_005}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # ルイズ：もうっ、バカ犬。  [voice 7007]
     voice "ch14_l_004"
     l "Really, you stupid dog.{#ch14_l_004}"
@@ -237,7 +237,7 @@ label ch14_1_scene_582:
     # サイト：（いったい、トリスタニアで何が
     s "(What's about to happen in Tristain…?){#ch14_s_017}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -454,7 +454,7 @@ label ch14_1_scene_587:
     voice "ch14_k_021"
     k "Ohohoho!{#ch14_k_021}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -569,7 +569,7 @@ label ch14_1_scene_588:
         "The street{#ch14_1_c_588_4}":
             jump ch14_2_scene_1488
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -778,7 +778,7 @@ label ch14_1_scene_593:
     voice "ch14_w_008"
     w "Because you two will be disposed of right here.{#ch14_w_008}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -968,7 +968,7 @@ label ch14_1_scene_598:
     voice "ch14_k_049"
     k "I'll show you what the true magic of 'fire' is—Kirche with a slight fever!{#ch14_k_049}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay20    vibrate=21]
@@ -1012,7 +1012,7 @@ label ch14_1_scene_598:
     voice "ch14_s_060"
     s "Got it!{#ch14_s_060}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -130,7 +130,7 @@ label ch7_3:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+26 → t25]
     play music t25 fadein 1.0
-    # [SE        se0      play=+57] — не портируется (система SE)
+    play sound sfx_0057
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry",))
     voice "ch7.3_s_004"
@@ -293,7 +293,7 @@ label ch7_3:
             voice "ch7.3_l_008"
             l "Don't get carried away!{#ch7.3_l_008}"
             # JA[7401]: 調子に乗るなっ！
-            # [SE        se0      play=+62] — не портируется (система SE)
+            play sound sfx_0062
             # [VIBRATE vibrate(2)] — не портируется; дрожание экрана → shake_fx
             $ shake_fx(duration=0.8)
             # [stage/event/lay* hide, reset] — спрайты восстанавливаются на месте
@@ -420,7 +420,7 @@ label ch7_3:
     th "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     # JA: （お姫さま……真面目なだけに、 / 　こういうときは辛いんだろうな……）
     # [MSGOFF     msgoff()] — не портируется
-    # [SE        se1      stop=1] — не портируется (система SE)
+    stop sound
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]
@@ -459,11 +459,11 @@ label ch7_3_s1169:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+16 → t15]
     play music t15 fadein 1.0
-    # [SE        se0      play=+82] — не портируется (система SE)
+    play sound sfx_0082
     voice "ch7.3_s_015"
     s "Princess? I'm coming in.{#ch7.3_s_015}"
     # JA[9167]: お姫さま？ / 入りますよ？
-    # [SE        se0      play=+55] — не портируется (система SE)
+    play sound sfx_0055
     # [MSGOFF     msgoff()] — не портируется
     # [lay5 hide]
     # [BG hide]
@@ -473,7 +473,7 @@ label ch7_3_s1169:
     # [BG +43 → id(43)]
     $ fade_fx("id(43)")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [SE        se0      play=+56] — не портируется (система SE)
+    play sound sfx_0056
     # [lay8 +792 → h 2 sad — PROVISIONAL]
     $ show_sprites(("h 2 sad",))
     # [MSGON      msgon()] — не портируется
@@ -714,7 +714,7 @@ label ch7_3_s1169:
     s "Good night, Princess…{#ch7.3_s_036}"
     # JA[9188]: おやすみなさい、お姫さま……。
     # [MSGOFF     msgoff()] — не портируется
-    # [SE        se1      stop=1] — не портируется (система SE)
+    stop sound
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay8 hide]

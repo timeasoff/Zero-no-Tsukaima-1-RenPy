@@ -151,7 +151,7 @@ label ch18_3_scene_717:
     voice "ch18_s_170"
     s "O-Okay…{#ch18_s_170}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -262,7 +262,7 @@ label ch18_3_scene_722:
     voice "ch18_s_177"
     s "Right. Okay…{#ch18_s_177}"
 
-    # [SE       se0      play=+75]
+    play sound sfx_0075
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ルイズ：もう、バカサイト！  [voice 6388]
@@ -282,7 +282,7 @@ label ch18_3_scene_722:
     soldier "Who's there! Who is it!?{#ch18_soldier_011}"
 
     # [SPRITE   lay14    hide]
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：行くぞ！
     voice "ch18_s_178"
@@ -292,7 +292,7 @@ label ch18_3_scene_722:
     voice "ch18_d_025"
     d "Well, here we go.{#ch18_d_025}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

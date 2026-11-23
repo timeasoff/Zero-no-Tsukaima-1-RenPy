@@ -142,7 +142,7 @@ label ch16_1_scene_660:
     # [BG       stage    image=+12, level=200]
     $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay6     image=+700, level=160, dir=1C]
     # キュルケ：ダーリンは……？
     voice "ch16_k_010"
@@ -166,7 +166,7 @@ label ch16_1_scene_660:
     voice "ch16_k_012"
     k "Today I'm going to make you mine, darling.{#ch16_k_012}"
 
-    # [SE       se0      play=+59]
+    play sound sfx_0059
     # ルイズ：ん……。  [voice 4580]
     voice "ch16_l_006"
     l "Mm…{#ch16_l_006}"
@@ -333,7 +333,7 @@ label ch16_1_scene_661:
     # サイト：（……た、助けて。
     s "(…H-Help me, God!){#ch16_s_011}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -378,7 +378,7 @@ label ch16_1_scene_662:
     voice "ch16_k_024"
     k "Gladly! Come outside!{#ch16_k_024}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -447,7 +447,7 @@ label ch16_1_scene_663:
     voice "ch16_l_024"
     l "…such an idiot.{#ch16_l_024}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -631,7 +631,7 @@ label ch16_1_scene_665:
     # [EVENT_CG event    image=+290, level=80]
     $ dissolve_fx("id(290)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # ハルナ：花火だ。  [voice 1816]
@@ -902,7 +902,7 @@ label ch16_1_scene_669:
     voice "ch16_k_049"
     k "Ufufu!{#ch16_k_049}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -50,7 +50,7 @@ label ch26_3_scene_955:
     voice "ch26_s_092"
     s "I'm sure she's safe…{#ch26_s_092}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay2     vibrate=14]
@@ -92,7 +92,7 @@ label ch26_3_scene_955:
     voice "ch26_t_027"
     t "Mm, I'm fine.{#ch26_t_027}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay2     vibrate=14]
@@ -121,7 +121,7 @@ label ch26_3_scene_955:
     voice "ch26_k_029"
     k "Looks bad. Everyone, get outside!{#ch26_k_029}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -137,7 +137,7 @@ label ch26_3_scene_956:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay21    vibrate=14]
@@ -229,7 +229,7 @@ label ch26_3_scene_956:
     voice "ch26_s_098"
     s "Wait, I'm going, too!{#ch26_s_098}"
 
-    # [SE       se0      play=+67]
+    play sound sfx_0067
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -463,7 +463,7 @@ label ch26_3_scene_960:
     voice "ch26_s_115"
     s "All right, then… Derf, draw!{#ch26_s_115}"
 
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay5     image=+467, level=148, dir=3B]
     # [SPRITE   lay5     level=148]
     # [LAYER    lay0     level=152]
@@ -499,7 +499,7 @@ label ch26_3_scene_960:
     voice "ch26_ak_008"
     ak "Well, has the chat finished? Then, I'm coming!{#ch26_ak_008}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay21    hide]

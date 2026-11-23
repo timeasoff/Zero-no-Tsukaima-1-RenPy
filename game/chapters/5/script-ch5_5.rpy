@@ -42,8 +42,8 @@ label ch5_5:
     voice "ch5.5_l_001"
     l "Hah… practice again today. Practice again tomorrow… Even so, something still feels unresolved."
     # JA[6231]: はぁ、今日も練習。 / 明日も練習……。 / それにしても、なにか釈然としないわね。
-    # [SET        set("se0", {play = (0x03000000 +82)})] — SE не портируется
-    # [SET        set("se0", {play = (0x03000000 +57)})] — SE не портируется
+    play sound sfx_0082
+    play sound sfx_0057
     stop music fadeout 1.0
     # [LAYER white +2] → flash_fx("white")
     $ flash_fx("white")
@@ -163,7 +163,7 @@ label ch5_5:
     voice "ch5.5_s_002"
     s "What's that supposed to mean?{#ch5_5_v11677}"
     # JA[11677]: なんだそりゃ。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay19 hide]
     $ show_sprites(("s 1 sad"))
@@ -655,7 +655,7 @@ label ch5_5:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}"
     # JA: （そして、公演の準備と稽古にあけくれる / 　日々は瞬く間に過ぎていった）
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay5 hide]
     # [BG hide]
@@ -886,7 +886,7 @@ label ch5_5:
     voice "ch5.5_k_020"
     k "Honestly, my darling."
     # JA[3291]: もう、ダーリンったら。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(("k 2 happy"))

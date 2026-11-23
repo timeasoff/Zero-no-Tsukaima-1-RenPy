@@ -388,7 +388,7 @@ label ch12_4_scene_548:
     voice "ch12_s_156"
     s "Sigh… Give me a break already…{#ch12_s_156}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -128,7 +128,7 @@ label ch13_4_scene_1184:
     voice "ch13_s_144"
     s "Like this.{#ch13_s_144}"
 
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：へー。
     voice "ch13_k_135"
@@ -139,7 +139,7 @@ label ch13_4_scene_1184:
     voice "ch13_s_145"
     s "Here we go! Up!{#ch13_s_145}"
 
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # null：ぽ～～ん！
     th "Pon!{#ch13_th_003}"
 
@@ -148,7 +148,7 @@ label ch13_4_scene_1184:
     voice "ch13_k_136"
     k "Eek!{#ch13_k_136}"
 
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # null：ぽ～～ん！
     th "Pon!{#ch13_th_004}"
 
@@ -219,13 +219,13 @@ label ch13_4_scene_1184:
     # [EVENT_CG event    image=+250, level=80]
     $ dissolve_fx("id(250)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # サイト：（さすがキュルケ。
     s "(Kirche's coordination is great… wait!){#ch13_s_150}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # サイト：（な、なんですか、あの……、
@@ -235,7 +235,7 @@ label ch13_4_scene_1184:
     voice "ch13_k_140"
     k "Ahahaha. Quite interesting, isn't it?{#ch13_k_140}"
 
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # null：ぽ～～ん！
     th "Pon!{#ch13_th_005}"
 
@@ -243,11 +243,11 @@ label ch13_4_scene_1184:
     voice "ch13_ha_007"
     ha "There!{#ch13_ha_007}"
 
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # サイト：（……ゆ、揺れる……魔球？
     s "(…A swaying… demonic ball? The charm and the thrill of it…){#ch13_s_152}"
 
-    # [SE       se0      play=+80]
+    play sound sfx_0080
     # サイト：（しまった、この世界は危険だらけで
     s "This world is full of danger!{#ch13_s_153}"
 
@@ -287,7 +287,7 @@ label ch13_4_scene_1185:
     $ fade_fx("town_square")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -350,7 +350,7 @@ label ch13_4_scene_1186:
     $ fade_fx("town_square")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay7     vibrate=14]
@@ -426,7 +426,7 @@ label ch13_4_scene_1187:
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay7     vibrate=14]
@@ -498,7 +498,7 @@ label ch13_4_scene_1188:
     voice "ch13_s_168"
     s "Ahahaha…{#ch13_s_168}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]

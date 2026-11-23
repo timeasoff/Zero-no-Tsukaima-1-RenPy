@@ -10931,6 +10931,85 @@
           "manual": "C-round2 5_11; instructions: reports/tasks/prompts/T20261119-065520-ad9e_S38.md; evidence: reports/sma/ch5/11/c/20261119-c2-43087b.md"
         }
       ]
+    },
+    {
+      "id": "T20261124-010318-6f45",
+      "created": "2026-11-24 01:03:18",
+      "request": "Вставить звуки SE во все портированные главы: заменить комментарии-заглушки [SE ...]/[SET ...] на play sound/stop sound, добавить define audio.sfx_NNNN, проверить синтаксис/компиляцию",
+      "target": "",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Алиасы звуков",
+          "status": "done",
+          "created": "2026-11-24 01:03:28",
+          "started": null,
+          "finished": "2026-11-24 01:10:28",
+          "session": null,
+          "note": "28 алиасов audio.sfx_NNNN в definitions.rpy",
+          "evidence": [
+            "game/definitions.rpy"
+          ],
+          "manual": "Подготовить алиасы audio.sfx_NNNN в definitions.rpy для всех ID, встречающихся в заглушках (37..95)"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Замена заглушек",
+          "status": "done",
+          "created": "2026-11-24 01:03:28",
+          "started": null,
+          "finished": "2026-11-24 01:10:28",
+          "session": null,
+          "note": "379 play + 330 stop в 87 script-*.rpy",
+          "evidence": [
+            "reports/sfx_insert.md"
+          ],
+          "manual": "Скриптом заменить 369 плей-заглушек [SE ... play=+N]/[SET ... +N] на 'play sound sfx_NNNN' и 293 стоп-заглушки на 'stop sound' во всех script-*.rpy"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Проверки",
+          "status": "done",
+          "created": "2026-11-24 01:03:28",
+          "started": null,
+          "finished": "2026-11-24 01:10:28",
+          "session": null,
+          "note": "syntax OK, check_project OK, docker compile RC=0",
+          "evidence": [
+            "reports/check_project.md"
+          ],
+          "manual": "Проверить: 0 оставшихся заглушек, check_renpy_syntax, check_project, docker renpy compile"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Отчёт и коммит",
+          "status": "pending",
+          "created": "2026-11-24 01:03:28",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "Отчёт reports/sfx_insert.md, запись в reports/log.md, коммит"
+        }
+      ]
     }
   ]
 }

@@ -330,7 +330,7 @@ label ch14_4_scene_613:
     voice "ch14_l_045"
     l "Let me think a little… What are they really planning?{#ch14_l_045}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -628,7 +628,7 @@ label ch14_4_scene_618:
     # サイト：（はぁ……。
     s "(Sigh… What am I supposed to do? At this rate, I won't last…){#ch14_s_142}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -70,7 +70,7 @@ label ch9:
     voice "ch9_s_005"
     s "I said I'd keep an eye on her casually… / But she's not someone easy to meet. {#ch9_s_005}"
     # JA[8132]: サイト：俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。
-    # [SE se0 play=+57] — не переносится
+    play sound sfx_0057
     # [SPRITE lay5 image=+423 → s 3]
     $ show_sprites(("s 3"))
     # サイト：あれ、ルイズ。 / なんか忘れ物か？  [voice 8133]
@@ -81,7 +81,7 @@ label ch9:
     stop music fadeout 1.0
     # [BGM bgm play=+10 → t9]
     play music t9 fadein 1.0
-    # [SE se0 play=+56] — не переносится
+    play sound sfx_0056
     # [SPRITE lay5 x=224, y=0]
     # [SPRITE lay8 image=+797 → h 2]
     $ show_sprites(("s 1", "h 2"))
@@ -397,7 +397,7 @@ label ch9:
     # サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）  [null]
     s "(Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.){#ch9_s_039}"
     # JA[null]: サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）
-    # [SE se1 stop=1] — не переносится
+    stop sound
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
@@ -718,7 +718,7 @@ label ch9:
     # JA[4892]: ルイズ：問答無用！
     # [SPRITE lay1 hide]
     $ show_sprites(None)
-    # [SE se0 play=+95] — не переносится
+    play sound sfx_0095
     # [BG stage vibrate=14] — flash_fx("white")
     # [EVENT_CG event vibrate=14] — flash_fx("white")
     # [SPRITE lay8 vibrate=14] — flash_fx("white")
@@ -799,8 +799,8 @@ label ch9:
     voice "ch9_l_011"
     l "This idiot! / This idiot! / This big idiot!! {#ch9_l_009}"
     # JA[4893]: ルイズ：このバカっ！ / このバカっ！ / この大バカっ！！
-    # [SE se0 play=+62] — не переносится
-    # [SE se0 play=+61] — не переносится
+    play sound sfx_0062
+    play sound sfx_0061
     # [BG stage vibrate=14] — flash_fx("white")
     # [EVENT_CG event vibrate=14] — flash_fx("white")
     # [SPRITE lay8 vibrate=14] — flash_fx("white")
@@ -833,7 +833,7 @@ label ch9:
     voice "ch9_s_052"
     s "Oooh! {#ch9_s_062}"
     # JA[9321]: サイト：のおおぉーっ！！！
-    # [SE se1 stop=1] — не переносится
+    stop sound
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [SPRITE lay5 hide]

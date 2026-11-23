@@ -153,8 +153,8 @@ label ch18_1_scene_696:
     voice "ch18_l_071"
     l "If you're my familiar, you should at least… Ah, what's that!?{#ch18_l_071}"
 
-    # [SE       se0      play=+67]
-    # [SE       se0      play=+66]
+    play sound sfx_0067
+    play sound sfx_0066
     # [EVENT_CG event    image=+148, level=80]
     $ dissolve_fx("l_s_forest")
     # サイト：この音は？
@@ -325,10 +325,10 @@ label ch18_1_scene_700:
     voice "ch18_s_103"
     s "O-Okay.{#ch18_s_103}"
 
-    # [SE       se0      play=+67]
+    play sound sfx_0067
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
-    # [SE       se0      play=+66]
+    play sound sfx_0066
     # [EVENT_CG event    image=+130, level=80]
     $ dissolve_fx("id(130)")
     # [TRANS trans("crossfade", 0)]
@@ -336,7 +336,7 @@ label ch18_1_scene_700:
     # サイト：（俺達はタバサのシルフィードに乗って、
     s "(We rode Tabitha's Sylphid to the academy. What on earth happened…?){#ch18_s_104}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -809,7 +809,7 @@ label ch18_1_scene_705:
     ak "I'll keep you from leaving this place. If you don't listen…{#ch18_ak_020}"
 
     # [SPRITE   lay21    hide]
-    # [SE       se0      play=+63]
+    play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay21    vibrate=14]
@@ -894,7 +894,7 @@ label ch18_1_scene_705:
     voice "ch18_l_093"
     l "—no time to waste in a place like this!!{#ch18_l_093}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

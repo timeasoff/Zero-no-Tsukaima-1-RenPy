@@ -206,7 +206,7 @@ label ch25_4_scene_1517:
     voice "ch25_s_181"
     s "Why are you turning red?{#ch25_s_181}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -219,7 +219,7 @@ label ch25_4_scene_1518:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：へぇー、市場はやっぱり活気が違うなぁ。
@@ -281,7 +281,7 @@ label ch25_4_scene_1519:
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -314,7 +314,7 @@ label ch25_4_scene_1520:
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -340,7 +340,7 @@ label ch25_4_scene_1521:
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -373,7 +373,7 @@ label ch25_4_scene_1522:
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -404,7 +404,7 @@ label ch25_4_scene_1522:
     voice "ch25_t_102"
     t "???{#ch25_t_102}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -635,7 +635,7 @@ label ch25_4_scene_1527:
     voice "ch25_t_119"
     t "Mm.{#ch25_t_119}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -834,7 +834,7 @@ label ch25_4_scene_1532:
     voice "ch25_s_234"
     s "O-Of course it is. Ha ha, ha ha…{#ch25_s_234}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -403,7 +403,7 @@ label ch28_2_scene_1008:
     # サイト：（だけど、俺のすぐそばで本を読んでる
     s "(But—watching Tabitha read right beside me, I found myself feeling oddly at ease.){#ch28_s_106}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

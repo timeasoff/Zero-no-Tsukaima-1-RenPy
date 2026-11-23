@@ -191,6 +191,7 @@ label ch3_9_si_1068:
     voice "ch3.9_si_016"
     si "Then I'll knit my heart out!"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay2/lay5 hide — не
     # показаны (всё действие на CG)][EVENT_CG hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0
@@ -367,6 +368,7 @@ label ch3_9_t_1073:
     voice "ch3.9_s_037"
     s "Got it. Thanks."
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide — не
     # показан][LAYER lay0 hide — защитный сброс PS2 (Табита только в CG)]
     # [EVENT_CG hide][COFFEE → pause(1.0)]
@@ -383,6 +385,7 @@ label date_kirche_ch3_9:
     voice "ch3.9_s_038"
     s "Kirche — are you in?"
 
+    play sound sfx_0057
     # [SE se0 play=+57 — SE не портируется][lay5 hide][BG hide][BG +91 (room)]
     # [TRANS][lay6 +720 (k 5)]
     $ fade_fx("room", sprites=("k 5",))
@@ -570,6 +573,7 @@ label ch3_9_k_1078:
     voice "ch3.9_s_050"
     s "Hah-hah-hah-hah…"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5/lay6 hide][BG
     # hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0
@@ -705,6 +709,7 @@ label ch3_9_ha_1083:
     voice "ch3.9_s_065"
     s "…Yeah. That's right.{#ch3.9_s_065}"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay7/lay5 hide — не
     # показаны (действие на CG)][EVENT_CG hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0

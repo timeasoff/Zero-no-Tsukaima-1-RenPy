@@ -323,7 +323,7 @@ label ch25_2_scene_922:
     voice "ch25_s_098"
     s "Um…{#ch25_s_098}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -412,7 +412,7 @@ label ch25_2_scene_927:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：むふふ。
@@ -502,7 +502,7 @@ label ch25_2_scene_927:
     voice "ch25_l_035"
     l "Looks like the tailing is over, too.{#ch25_l_035}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
@@ -641,7 +641,7 @@ label ch25_2_scene_931:
     # タバサ：……。
     t "…{#ch25_t_047}"
 
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay5     image=+460, level=148, dir=3A]
     # [SPRITE   lay5     level=148]
     # [LAYER    lay0     level=149]
@@ -679,7 +679,7 @@ label ch25_2_scene_931:
     # タバサ：……。
     t "…{#ch25_t_048}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -791,7 +791,7 @@ label ch25_2_scene_932:
     voice "ch25_l_042"
     l "Ah ha, ha ha…{#ch25_l_042}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

@@ -23,7 +23,7 @@ label ch17_2_scene_684:
     voice "ch17_l_029"
     l "Princess…?{#ch17_l_029}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]
@@ -255,7 +255,7 @@ label ch17_2_scene_689:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay8     vibrate=21]
@@ -306,7 +306,7 @@ label ch17_2_scene_689:
     voice "ch17_h_035"
     h "Louise, familiar. The future of this country… I entrust it to you.{#ch17_h_035}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]
@@ -347,7 +347,7 @@ label ch17_2_scene_690:
     # [BG       stage    image=+70, level=200]
     $ fade_fx("id(70)")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # ルイズ：サイト……。
     voice "ch17_l_046"
     l "Saito… Are you there?{#ch17_l_046}"
@@ -361,7 +361,7 @@ label ch17_2_scene_690:
     voice "ch17_l_047"
     l "I'm coming in.{#ch17_l_047}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # サイト：どうしたんだルイズ。
@@ -540,8 +540,8 @@ label ch17_2_scene_694:
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     x=64, y=0]
-    # [SE       se0      play=+57]
-    # [SE       se0      play=+56]
+    play sound sfx_0057
+    play sound sfx_0056
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：なんだよ、ちくしょう。  [voice 11766]
     voice "ch17_s_076"
@@ -561,7 +561,7 @@ label ch17_2_scene_694:
     voice "ch17_s_079"
     s "Well, worrying won't help. Let's sleep…{#ch17_s_079}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -585,7 +585,7 @@ label ch17_2_scene_695:
     # サイト：（外じゃ、まだ戦闘が続いているみたいだけど、
     s "(The fighting is still going on outside, but it shouldn't reach here yet. Probably…){#ch17_s_082}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

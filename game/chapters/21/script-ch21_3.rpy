@@ -44,7 +44,7 @@ label ch21_3_scene_790:
     voice "ch21_ha_011"
     ha "All right, I'll do my best!!{#ch21_ha_011}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -238,7 +238,7 @@ label ch21_3_scene_795:
     voice "ch21_s_111"
     s "I'm getting a little worried. Maybe I should go check on them…{#ch21_s_111}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -412,7 +412,7 @@ label ch21_3_scene_800:
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
-    # [SE       se0      play=+59]
+    play sound sfx_0059
     # シエスタ：しょっと……。
     voice "ch21_si_059"
     si "Eep… Heh heh, straw is soft, isn't it?{#ch21_si_059}"
@@ -422,7 +422,7 @@ label ch21_3_scene_800:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -581,7 +581,7 @@ label ch21_3_scene_804:
     voice "ch21_s_131"
     s "Hiiih! Help meee~!!{#ch21_s_131}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay7     hide, vibrate=14]
@@ -596,7 +596,7 @@ label ch21_3_scene_804:
     # [SPRITE   lay2     hide, reset]
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay7     vibrate=14]
@@ -615,7 +615,7 @@ label ch21_3_scene_804:
     voice "ch21_s_132"
     s "Guh… Giiih… Ugh.{#ch21_s_132}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
@@ -687,7 +687,7 @@ label ch21_3_scene_805:
     voice "ch21_s_139"
     s "Well, I guess I'll go for a walk to clear my head…{#ch21_s_139}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]
@@ -1020,7 +1020,7 @@ label ch21_3_scene_1208:
     voice "ch21_s_164"
     s "If it comes to it, I'll protect everyone with this. Right, Derf—I'm counting on you, partner!{#ch21_s_164}"
 
-    # [SE       se0      play=+65]
+    play sound sfx_0065
     # [SPRITE   lay19    image=+944, level=155, dir=1A]
     # [SPRITE   lay2     level=156]
     # [SPRITE   lay5     level=157]
@@ -1059,7 +1059,7 @@ label ch21_3_scene_1208:
     voice "ch21_si_089"
     si "Yes, prince.{#ch21_si_089}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -1076,10 +1076,10 @@ label ch21_3_scene_1208:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
@@ -1087,10 +1087,10 @@ label ch21_3_scene_1208:
     $ fade_fx("room")
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # [LAYER    lay0     x=-96, y=0]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -1102,9 +1102,9 @@ label ch21_3_scene_1208:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -1142,8 +1142,8 @@ label ch21_3_scene_1208:
     $ fade_fx("room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
-    # [SE       se0      play=+72]
-    # [SE       se0      play=+72]
+    play sound sfx_0072
+    play sound sfx_0072
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -1167,7 +1167,7 @@ label ch21_3_scene_1208:
     $ fade_fx("hallway")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1282,7 +1282,7 @@ label ch21_3_scene_1208:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1292,7 +1292,7 @@ label ch21_3_scene_1208:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+6]
     play music t5 fadein 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay1     x=-96, y=0]
@@ -1356,9 +1356,9 @@ label ch21_3_scene_1208:
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
-    # [SE       se0      play=+57]
-    # [SE       se0      play=+58]
-    # [SE       se1      stop=1]
+    play sound sfx_0057
+    play sound sfx_0058
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1451,7 +1451,7 @@ label ch21_3_scene_1208:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

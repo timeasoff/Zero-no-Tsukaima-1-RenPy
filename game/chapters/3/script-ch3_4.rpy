@@ -10,7 +10,7 @@ label ch3_4:
     $ fade_fx("louise_room", new_music="t29")
     $ show_sprites("ha 3")
 
-    # [SE se0 play=+82] — не портируется (см. отчёт)
+    play sound sfx_0082
     voice "ch3.4_si_001"
     si "Haruna-san, pardon me~!"
 
@@ -152,7 +152,7 @@ label ch3_4:
     voice "ch3.4_s_001"
     s "Louise, where the heck did she go off to…"
 
-    # [SE se0 play=+57], затем смена фона: [BG image=+13] louise_room_night, [BGM play=+30]
+    play sound sfx_0057
     $ fade_fx("louise_room_night", new_music="t29")
     $ show_sprites("s 1 angry")
 

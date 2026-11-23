@@ -132,7 +132,7 @@ label ch18_4_scene_727:
     voice "ch18_s_193"
     s "You stupid idiot!{#ch18_s_193}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんで殴るの……？
     voice "ch18_l_140"
@@ -284,7 +284,7 @@ label ch18_4_scene_727:
     voice "ch18_l_158"
     l "…{#ch18_l_158}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -301,7 +301,7 @@ label ch18_4_scene_728:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
-    # [SE       se0      play=+75]
+    play sound sfx_0075
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # [BGM      bgm      play=+18]
@@ -576,7 +576,7 @@ label ch18_4_scene_732:
     voice "ch18_l_168"
     l "Don't ask me.{#ch18_l_168}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -637,7 +637,7 @@ label ch18_4_scene_733:
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
-    # [SE       se0      play=+68]
+    play sound sfx_0068
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
     # [SPRITE   lay5     vibrate=7]
@@ -1087,7 +1087,7 @@ label ch18_4_scene_737:
     voice "ch18_c_074"
     c "Good. Now that we have a countermeasure, let's hold a real strategy meeting.{#ch18_c_074}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1121,7 +1121,7 @@ label ch18_4_scene_738:
     # サイト：（俺ってつくづくワンパターンな行動しか
     s "(I really only ever act the same way, don't I…){#ch18_s_247}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

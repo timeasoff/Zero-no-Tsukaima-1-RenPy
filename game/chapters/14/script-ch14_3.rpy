@@ -194,7 +194,7 @@ label ch14_3_scene_599:
         "The back alley{#ch14_3_c_599_3}":
             jump ch14_4_scene_1491
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -716,7 +716,7 @@ label ch14_3_scene_608:
     voice "ch14_m_009"
     m "I-I'm checking now, wait a moment!{#ch14_m_009}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -838,7 +838,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # [SPRITE   lay3     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -971,7 +971,7 @@ label ch14_3_scene_608:
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1062,7 +1062,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -1085,7 +1085,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1096,7 +1096,7 @@ label ch14_3_scene_608:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
-    # [SE       se1      play=+37]
+    play sound sfx_0037
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -1106,8 +1106,8 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
-    # [SE       se1      stop=1]
-    # [SE       se1      stop=1]
+    stop sound
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1125,7 +1125,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1149,7 +1149,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1173,7 +1173,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1198,7 +1198,7 @@ label ch14_3_scene_608:
     # [LAYER    lay0     hide]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -1226,7 +1226,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay7     image=+966, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
@@ -1240,7 +1240,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

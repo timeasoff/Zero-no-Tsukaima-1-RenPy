@@ -264,7 +264,7 @@ label ch18_2_scene_706:
     voice "ch18_k_015"
     k "…{#ch18_k_015}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -404,7 +404,7 @@ label ch18_2_scene_707:
     voice "ch18_w_015"
     w "Pardon me…!{#ch18_w_015}"
 
-    # [SE       se0      play=+94]
+    play sound sfx_0094
     # [SPRITE   lay10    hide]
     # [SPRITE   lay20    hide]
     # [BG       stage    hide]
@@ -480,7 +480,7 @@ label ch18_2_scene_707:
     voice "ch18_ak_030"
     ak "Yes.{#ch18_ak_030}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay20    vibrate=14]
@@ -551,7 +551,7 @@ label ch18_2_scene_707:
     voice "ch18_w_024"
     w "Then take all the time you need.{#ch18_w_024}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -711,7 +711,7 @@ label ch18_2_scene_708:
     voice "ch18_t_016"
     t "Waste of time.{#ch18_t_016}"
 
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：待ってルイズ。
     voice "ch18_k_026"
@@ -749,7 +749,7 @@ label ch18_2_scene_708:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+55]
+    play sound sfx_0055
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：シエスタ、無事で……わわっ！？  [voice 11824]
@@ -986,7 +986,7 @@ label ch18_2_scene_712:
     voice "ch18_t_018"
     t "Hah.{#ch18_t_018}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # [SPRITE   lay2     image=+528, level=155, dir=2A]
@@ -1072,7 +1072,7 @@ label ch18_2_scene_712:
     voice "ch18_s_160"
     s "Reconquista soldiers, huh…{#ch18_s_160}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

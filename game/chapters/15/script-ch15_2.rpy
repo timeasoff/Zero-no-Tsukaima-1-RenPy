@@ -82,7 +82,7 @@ label ch15_2_scene_633:
     voice "ch15_l_027"
     l "A-Anyway, let's get to the castle! I'm worried about the Princess! Hurry!{#ch15_l_027}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -126,7 +126,7 @@ label ch15_2_scene_634:
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -162,7 +162,7 @@ label ch15_2_scene_634:
     # サイト：（……くそ、冗談じゃないぜ。
     s "(Damn, this is ridiculous. Why is shelling reaching the palace!?){#ch15_s_053}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -202,7 +202,7 @@ label ch15_2_scene_634:
     voice "ch15_soldier_005"
     soldier "P-Please wait a moment!{#ch15_soldier_005}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay15    hide]
@@ -230,7 +230,7 @@ label ch15_2_scene_635:
     voice "ch15_commander_002"
     commander "Since then, continuous shelling of the palace from cannons hidden around the city has been confirmed.{#ch15_commander_002}"
 
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay15    vibrate=14]
@@ -333,7 +333,7 @@ label ch15_2_scene_635:
     voice "ch15_commander_010"
     commander "…Yes.{#ch15_commander_010}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]
@@ -349,7 +349,7 @@ label ch15_2_scene_636:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：姫さま！  [voice 7082]
     voice "ch15_l_034"
@@ -651,7 +651,7 @@ label ch15_2_scene_640:
     voice "ch15_s_058"
     s "Hey, Louise. You've gone quiet—what's wrong?{#ch15_s_058}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -789,7 +789,7 @@ label ch15_2_scene_641:
     voice "ch15_s_068"
     s "Everyone's power?{#ch15_s_068}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

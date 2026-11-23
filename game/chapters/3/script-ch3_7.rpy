@@ -217,17 +217,17 @@ label ch3_7_196:
     voice "ch3.7_l_009"
     l "Hmph! Say all you want while you still can!"
 
-    # [SE se0 +57 дверь][lay1 hide][lay6 hide][SE se0 +56] — SE не портируется
+    play sound sfx_0057
     # [lay2 +493]
     $ show_sprites("si 1 angry")
 
     voice "ch3.7_si_006"
     si "Ah! Please wait, both of you—!"
 
-    # [SE se0 +57][lay2 hide][SE se0 +56] — SE не портируется
+    play sound sfx_0057
     th "Siesta too…{#ch3.7_th_196}"
 
-    # [SE se1 stop][BGM stop=1000] → fade сцены 197
+    stop sound
     stop music fadeout 1.0
 
     jump ch3_7_197
@@ -504,7 +504,7 @@ label ch3_7_201:
     voice "ch3.7_s_038"
     s "Hurry, as in… Oh, right! I have to go stop Louise's duel right now!!"
 
-    # [SE se1 stop][BGM stop=1000] → fade сцены 202
+    stop sound
     stop music fadeout 1.0
 
     jump ch3_7_202
@@ -740,7 +740,7 @@ label ch3_7_206:
     voice "ch3.7_k_002"
     k "Sure~ I'll even give you a handicap. Come at me with everything you've got!"
 
-    # [SE se1 stop][BGM stop=1000]; battleInit((BG +26))/battleAdd(サイト)/battleAdd(ルイズ)/
+    stop sound
     # battleEnemy("中", "敵キュルケ", image +746)/battle() — система боя не реализована,
     # вызовы не портируются (сводка в отчёте части); сцена 207 — часть 8.
     stop music fadeout 1.0

@@ -76,7 +76,7 @@ label ch24_1_scene_894:
     voice "ch24_si_004"
     si "Ah, thank you… I'm so happy…{#ch24_si_004}"
 
-    # [SE       se0      play=+59]
+    play sound sfx_0059
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：これは……水兵さんの……服？  [voice 14154]
     voice "ch24_si_005"
@@ -207,7 +207,7 @@ label ch24_1_scene_894:
     voice "ch24_l_001"
     l "Just what are you looking at!? Idiot!!{#ch24_l_001}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay2     vibrate=21]
@@ -297,7 +297,7 @@ label ch24_1_scene_895:
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -310,7 +310,7 @@ label ch24_1_scene_895:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay2     hide, reset]
     # [SPRITE   lay5     hide, reset]
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay1     vibrate=21]
@@ -467,7 +467,7 @@ label ch24_1_scene_898:
     # サイト：（シエスタ自作のセーラー服に期待を膨らませ
     s "(Even as I looked forward to Siesta's handmade sailor uniform, I felt a little uneasy.){#ch24_s_030}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -781,7 +781,7 @@ label ch24_1_scene_900:
     l "No excuses! I'll beat that shameless, rotten attitude right out of you!{#ch24_l_018}"
 
     # [SPRITE   lay1     hide]
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -829,7 +829,7 @@ label ch24_1_scene_900:
     l "No! Absolutely! No exceptions!!{#ch24_l_021}"
 
     # [SPRITE   lay1     hide]
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay1     vibrate=21]
@@ -926,7 +926,7 @@ label ch24_1_scene_901:
     l "No excuses! I'll beat that shameless, rotten attitude right out of you!{#ch24_l_026}"
 
     # [SPRITE   lay1     hide]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -965,7 +965,7 @@ label ch24_1_scene_902:
     # サイト：（ブルドンネ街の昼下がりに、
     s "(On a summer afternoon in Buldone, my screams, Louise's shouts and Siesta's prayers echoed up to the sky.){#ch24_s_063}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]

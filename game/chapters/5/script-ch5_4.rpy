@@ -324,7 +324,7 @@ label ch5_4_a:
     # JA: （ウェザリーさんは素人に主役を任せるような、 / 　そんなアバウトな事をよしとする人には / 　見えないんだけど……）
     th "Well, fine, I guess.{#ch5_4_th_006}"
     # JA: （まぁ、いいか）
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay20 hide]
     $ show_sprites(("si 2 angry"))
@@ -347,7 +347,7 @@ label ch5_4_b:
     $ show_sprites(("t 5"))
     th "Oh — Tabitha's here.{#ch5_4_th_007}"
     # JA: （あれ、タバサがいる）
-    # [SET        set("se0", {play = (0x03000000 +72)})] — SE не портируется
+    play sound sfx_0072
     th "…….{#ch5_4_th_008}"
     # JA: ……。
     $ update_sympathy(30, char_key="tabitha")
@@ -505,7 +505,7 @@ label ch5_4_b:
     voice "ch5.4_d_001"
     th "…Hey, partner. Aren't you being a bit too simple?"
     # JA[1246]: （……あ、相棒。 / 　ちと、単純すぎねーか？）
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay19 hide]
     $ show_sprites(None)
@@ -784,7 +784,7 @@ label ch5_4_c:
     voice "ch5.4_s_029"
     s "H-help meee!"
     # JA[9901]: た、助けてぇぇぇっ！
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)
@@ -983,7 +983,7 @@ label ch5_4_d:
     voice "ch5.4_s_043"
     s "Ahh, I feel like I've been caught in the smoke."
     # JA[9915]: あ～あ、なんだか煙にまかれちゃったな。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)
@@ -1231,7 +1231,7 @@ label ch5_4_e:
     m "Idiot!"
     # JA[3990]: バカっ！
     stop music fadeout 1.0
-    # [SET        set("se0", {play = (0x03000000 +62)})] — SE не портируется
+    play sound sfx_0062
     # [VIBRATE    vibrate(2)] — SE не портируется
     # [EVENT_CG hide]
     $ fade_fx("black", new_music="t29")
@@ -1280,7 +1280,7 @@ label ch5_4_e:
     voice "ch5.4_s_059"
     s "Ahh! They got away."
     # JA[9931]: ああっ！ / 逃げられた。
-    # [SET        set("se1", {stop = 1})] — SE не портируется
+    stop sound
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)

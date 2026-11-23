@@ -504,6 +504,7 @@ label ch4_1_223:
     voice "ch4_o_017"
     o "…Hmm. Very well. I shall take Miss Montmorency's word."
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay10 hide][lay5 hide
     # — не показан][BG hide]
     stop music fadeout 1.0
@@ -738,6 +739,7 @@ label ch4_1_224:
     voice "ch4_l_020"
     l "Then I'll return to my room to pack for the journey. Excuse me."
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay9 hide][lay1 hide]
     # [BG hide]
     stop music fadeout 1.0

@@ -16,7 +16,7 @@ label sp90_scene_1535:
     voice "sp90_s1535_003"
     l "You stupid dog!{#sp90_s1535_003}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -103,7 +103,7 @@ label sp90_scene_1536:
     voice "sp90_s1536_003"
     l "You stupid dog!{#sp90_s1536_003}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     hide, vibrate=14]
@@ -186,7 +186,7 @@ label sp90_scene_1537:
     voice "sp90_s1537_003"
     l "Really now!! You're a stupid dog who never listens, no matter how many times I tell you!!{#sp90_s1537_003}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -223,7 +223,7 @@ label sp90_scene_1537:
     voice "sp90_s1537_023"
     l "T-Today, of all days——!{#sp90_s1537_023}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     hide, vibrate=14]
@@ -242,7 +242,7 @@ label sp90_scene_1537:
     voice "sp90_s1537_035"
     l "……I'll make sure you can never wag that tail again!{#sp90_s1537_035}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -621,7 +621,7 @@ label sp90_scene_1545:
     voice "sp90_s1545_009"
     s "L-Louise, you're so high-handed!{#sp90_s1545_009}"
 
-    # [SE       se0      play=+56]
+    play sound sfx_0056
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -1226,7 +1226,7 @@ label sp90_scene_1553:
     voice "sp90_s1553_003"
     l "No arguments!{#sp90_s1553_003}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -1260,7 +1260,7 @@ label sp90_scene_1554:
     voice "sp90_s1554_003"
     l "Tyrannical? It's my business how I treat my familiar!{#sp90_s1554_003}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -1309,7 +1309,7 @@ label sp90_scene_1555:
     voice "sp90_s1555_007"
     s "Eh? N-No, I mean, maybe just a little, you know, so…{#sp90_s1555_007}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -1339,7 +1339,7 @@ label sp90_scene_1556:
     voice "sp90_s1556_002"
     l "Idiot! Idiot!{#sp90_s1556_002}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -1358,7 +1358,7 @@ label sp90_scene_1556:
     voice "sp90_s1556_014"
     l "Great big idiot!!{#sp90_s1556_014}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay5     vibrate=21]
@@ -1377,7 +1377,7 @@ label sp90_scene_1556:
     voice "sp90_s1556_026"
     l "Show a little remorse, will you!!{#sp90_s1556_026}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -1545,7 +1545,7 @@ label sp90_scene_1559:
     voice "sp90_s1559_010"
     l "A slow-witted stupid dog like you needs to be thoroughly trained!!{#sp90_s1559_010}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay5     vibrate=21]
@@ -1571,7 +1571,7 @@ label sp90_scene_1560:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+162, level=80]
     $ dissolve_fx("id(162)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1595,7 +1595,7 @@ label sp90_scene_1561:
     voice "sp90_s1561_003"
     l "I won't let you get away!{#sp90_s1561_003}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -1629,7 +1629,7 @@ label sp90_scene_1562:
     voice "sp90_s1562_003"
     l "You have no such right! Don't get cheeky with me, you stupid dog!{#sp90_s1562_003}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -1687,7 +1687,7 @@ label sp90_scene_1563:
     voice "sp90_s1563_009"
     l "…Ready for this?{#sp90_s1563_009}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -1743,7 +1743,7 @@ label sp90_scene_1564:
     voice "sp90_s1564_009"
     s "Hey! Magic is cheating!{#sp90_s1564_009}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -1927,7 +1927,7 @@ label sp90_scene_1567:
     voice "sp90_s1567_013"
     l "Today of all days—I'll train you thoroughly!!{#sp90_s1567_013}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay1     vibrate=21]
@@ -1953,7 +1953,7 @@ label sp90_scene_1568:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+162, level=80]
     $ dissolve_fx("id(162)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1980,7 +1980,7 @@ label sp90_scene_1569:
     voice "sp90_s1569_004"
     l "Where do you think you're going! As if I'd let you go!{#sp90_s1569_004}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2017,7 +2017,7 @@ label sp90_scene_1570:
     voice "sp90_s1570_004"
     l "…D-don't! Stay back!!{#sp90_s1570_004}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2067,7 +2067,7 @@ label sp90_scene_1571:
     voice "sp90_s1571_005"
     l "Even if you pass out like that, I won't forgive you, you know!{#sp90_s1571_005}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2105,7 +2105,7 @@ label sp90_scene_1572:
     voice "sp90_s1572_003"
     l "I'll make sure you never wag it again!{#sp90_s1572_003}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2124,7 +2124,7 @@ label sp90_scene_1572:
     voice "sp90_s1572_015"
     l "I hate it! I hate it! I hate stupid dogs!{#sp90_s1572_015}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2151,7 +2151,7 @@ label sp90_scene_1572:
     voice "sp90_s1572_029"
     l "Who your mistress is—I'll teach it to your body thoroughly!!{#sp90_s1572_029}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2327,7 +2327,7 @@ label sp90_scene_1575:
     voice "sp90_s1575_010"
     l "…C-call me mistress!{#sp90_s1575_010}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay1     vibrate=21]
@@ -2353,7 +2353,7 @@ label sp90_scene_1576:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+162, level=80]
     $ dissolve_fx("id(162)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2377,7 +2377,7 @@ label sp90_scene_1577:
     voice "sp90_s1577_003"
     l "…As if you could ever escape? Do a little learning for once!{#sp90_s1577_003}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2478,7 +2478,7 @@ label sp90_scene_1580:
     voice "sp90_s1580_010"
     l "Shut up! You stupid dog!{#sp90_s1580_010}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     hide, vibrate=14]
@@ -2517,7 +2517,7 @@ label sp90_scene_1580:
     voice "sp90_s1580_027"
     l "Dogs go 'woof', don't they?! Stupid dog! I guess you really do need a punishment, hmm?{#sp90_s1580_027}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -2570,7 +2570,7 @@ label sp90_scene_1581:
     voice "sp90_s1581_003"
     l "Stupid dog! I told you not to talk!{#sp90_s1581_003}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # パシィィィンっっ！[BG       stage    vibrate=14][EVENT_CG event 
     th "Smack!!!{#sp90_s1581_005}"
 
@@ -2637,7 +2637,7 @@ label sp90_scene_1583:
     voice "sp90_s1583_005"
     l "M-M-Master! How dare you talk to me like that?! I-I'm punishing you, you know!{#sp90_s1583_005}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -2670,7 +2670,7 @@ label sp90_scene_1584:
     voice "sp90_s1584_002"
     l "Ei! Ei! Ei!{#sp90_s1584_002}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2704,7 +2704,7 @@ label sp90_scene_1584:
     voice "sp90_s1584_019"
     s "Have mercy… please…{#sp90_s1584_019}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2901,7 +2901,7 @@ label sp90_scene_1589:
     voice "sp90_s1589_019"
     l "H-Hey! Where are you touching?! D-Don't, don't, don't get carried away now!{#sp90_s1589_019}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -2949,7 +2949,7 @@ label sp90_scene_1590:
     voice "sp90_s1590_007"
     l "Guh, shut uuup!{#sp90_s1590_007}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -3008,7 +3008,7 @@ label sp90_scene_1591:
     voice "sp90_s1591_009"
     l "So you're making fun of me, is that it?{#sp90_s1591_009}"
 
-    # [SE       se0      play=+71]
+    play sound sfx_0071
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -3041,7 +3041,7 @@ label sp90_scene_1592:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+166, level=80]
     $ dissolve_fx("id(166)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -3139,7 +3139,7 @@ label sp90_scene_1595:
     voice "sp90_s1595_009"
     l "D-Don't lie to me! What were you thinking about!{#sp90_s1595_009}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -3312,7 +3312,7 @@ label sp90_scene_1600:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # [TRANS trans("crossfade", 1000)]
@@ -3429,7 +3429,7 @@ label sp90_scene_1600:
     voice "sp90_s1600_061"
     l "I-I really was just taking the stupid dog for a walk, you know!{#sp90_s1600_061}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -3522,7 +3522,7 @@ label sp90_scene_1603:
     voice "sp90_s1603_005"
     l "Talking to your master like that…… Are you ready for this?!{#sp90_s1603_005}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -3649,7 +3649,7 @@ label sp90_scene_1605:
     voice "sp90_s1605_003"
     l "Why don't you trust me a little?!{#sp90_s1605_003}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -3686,7 +3686,7 @@ label sp90_scene_1606:
     voice "sp90_s1606_003"
     l "W-What! You're making fun of me!{#sp90_s1606_003}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -3723,7 +3723,7 @@ label sp90_scene_1607:
     voice "sp90_s1607_003"
     l "O-Of course!!{#sp90_s1607_003}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -4031,8 +4031,8 @@ label sp90_scene_1616:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("id(169)")
-    # [SE       se0      play=+95]
-    # [SE       se0      play=+95]
+    play sound sfx_0095
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -4059,7 +4059,7 @@ label sp90_scene_1616:
     voice "sp90_s1616_016"
     s "…I-Is that all you have to say?{#sp90_s1616_016}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -4386,7 +4386,7 @@ label sp90_scene_1624:
     voice "sp90_s1624_013"
     l "K-Kyaaah! Saitooo!!{#sp90_s1624_013}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=21]
     # [EVENT_CG event    vibrate=21]
     # [SPRITE   lay19    hide, vibrate=21]
@@ -4421,7 +4421,7 @@ label sp90_scene_1624:
     voice "sp90_s1624_037"
     s "…Yeah. Maybe.{#sp90_s1624_037}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]
@@ -4652,7 +4652,7 @@ label sp90_scene_1632:
     voice "sp90_s1632_011"
     s "Yeah, tell me about it… Derf.{#sp90_s1632_011}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [EVENT_CG event    image=+171, level=80]
     $ dissolve_fx("id(171)")
     # ……サイト、起きてる？
@@ -4678,7 +4678,7 @@ label sp90_scene_1632:
     voice "sp90_s1632_020"
     l "Really… Honestly!{#sp90_s1632_020}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]
@@ -4821,7 +4821,7 @@ label sp90_scene_1637:
     voice "sp90_s1637_003"
     k "Ufufu, come on in.{#sp90_s1637_003}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
@@ -4885,7 +4885,7 @@ label sp90_scene_1638:
     voice "sp90_s1638_005"
     s "U-Uwah! Don't press your chest against me like that……{#sp90_s1638_005}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
@@ -5013,7 +5013,7 @@ label sp90_scene_1640:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+172, level=80]
     $ dissolve_fx("id(172)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5249,7 +5249,7 @@ label sp90_scene_1648:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+170, level=80]
     $ dissolve_fx("id(170)")
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [EVENT_CG event    image=+171, level=80]
     $ dissolve_fx("id(171)")
     # ……サイト、ちゃんといたのね。
@@ -5299,7 +5299,7 @@ label sp90_scene_1648:
     voice "sp90_s1648_016"
     l "H-Hmph! Then it's fine! Just remember I'm the only master you have!{#sp90_s1648_016}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5488,7 +5488,7 @@ label sp90_scene_1653:
     voice "sp90_s1653_008"
     l "Serves you right!{#sp90_s1653_008}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -5530,7 +5530,7 @@ label sp90_scene_1654:
     voice "sp90_s1654_005"
     l "G-Go die! You stupid dog!{#sp90_s1654_005}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -5568,7 +5568,7 @@ label sp90_scene_1655:
     voice "sp90_s1655_004"
     l "Of all things to say, you stupid dog…! Wh-Wh-What are you saying!?{#sp90_s1655_004}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -5793,7 +5793,7 @@ label sp90_scene_1661:
     voice "sp90_s1661_006"
     s "T-That's not true! Master~!!{#sp90_s1661_006}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5874,7 +5874,7 @@ label sp90_scene_1663:
     voice "sp90_s1663_007"
     l "What a thing to say! You stupid dog! Pervert!{#sp90_s1663_007}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5887,7 +5887,7 @@ label sp90_scene_1663:
 
 label sp90_scene_1664:
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    hide]
@@ -6116,7 +6116,7 @@ label sp90_scene_1669:
     voice "sp90_s1669_015"
     l "Uugh, shut uuup!{#sp90_s1669_015}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -6173,7 +6173,7 @@ label sp90_scene_1670:
     voice "sp90_s1670_012"
     l "Oooh… i-it's pu-ni-sh-me-eent tiiime!{#sp90_s1670_012}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -6232,7 +6232,7 @@ label sp90_scene_1671:
     voice "sp90_s1671_014"
     l "O-obviously!!{#sp90_s1671_014}"
 
-    # [SE       se0      play=+95]
+    play sound sfx_0095
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -6267,7 +6267,7 @@ label sp90_scene_1672:
     # [BG       stage    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    hide]
@@ -6291,7 +6291,7 @@ label sp90_scene_1673:
     voice "sp90_s1673_004"
     l "Don't talk back to me!{#sp90_s1673_004}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6366,7 +6366,7 @@ label sp90_scene_1675:
     voice "sp90_s1675_004"
     s "T-that's completely unreasonable!{#sp90_s1675_004}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6402,7 +6402,7 @@ label sp90_scene_1676:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+178, level=80]
     $ dissolve_fx("id(178)")
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -6423,7 +6423,7 @@ label sp90_scene_1676:
     voice "sp90_s1676_014"
     s "Woof! Understood! Master!{#sp90_s1676_014}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6482,7 +6482,7 @@ label sp90_scene_1677:
     voice "sp90_s1677_003"
     l "Asking the questions is my job! You stupid dog!{#sp90_s1677_003}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6532,7 +6532,7 @@ label sp90_scene_1678:
     voice "sp90_s1678_007"
     l "Shut up! Think for yourself, just a little! You stupid dog!{#sp90_s1678_007}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6590,7 +6590,7 @@ label sp90_scene_1680:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+178, level=80]
     $ dissolve_fx("id(178)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -6650,7 +6650,7 @@ label sp90_scene_1682:
     voice "sp90_s1682_006"
     l "Oh, whatever. …In any case, I'm going to hit you first.{#sp90_s1682_006}"
 
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6700,7 +6700,7 @@ label sp90_scene_1683:
     voice "sp90_s1683_007"
     l "I'll just make that forgetful head of yours a little better!{#sp90_s1683_007}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6851,7 +6851,7 @@ label sp90_scene_1686:
     voice "sp90_s1686_007"
     l "P-Punishment time!{#sp90_s1686_007}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6904,7 +6904,7 @@ label sp90_scene_1688:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+178, level=80]
     $ dissolve_fx("id(178)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -6937,7 +6937,7 @@ label sp90_scene_1689:
     voice "sp90_s1689_006"
     l "As if I'd ever let you get away!{#sp90_s1689_006}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -6985,7 +6985,7 @@ label sp90_scene_1690:
     voice "sp90_s1690_008"
     l "…Is that all you want to say?{#sp90_s1690_008}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -7025,7 +7025,7 @@ label sp90_scene_1691:
     voice "sp90_s1691_006"
     l "W-What kind of world has a custom like that?!{#sp90_s1691_006}"
 
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
@@ -7291,7 +7291,7 @@ label sp90_scene_1696:
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+177, level=80]
     $ dissolve_fx("id(177)")
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

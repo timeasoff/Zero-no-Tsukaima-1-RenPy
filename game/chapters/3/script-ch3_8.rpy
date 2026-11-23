@@ -319,6 +319,7 @@ label ch3_8_211:
     voice "ch3.8_ha_007"
     ha "Everyone… I'm sorry for everything. And… thank you."
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay7 hide][BG hide]
     stop music fadeout 1.0
 
@@ -384,6 +385,7 @@ label ch3_8_212:
     voice "ch3.8_si_004"
     si "N-no! It was nothing, Miss Vallière!"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay2/lay1 hide][BG hide]
     stop music fadeout 1.0
 
@@ -403,6 +405,7 @@ label ch3_8_213:
 
     th "Well then… what should I do now?{#ch3.8_th03}"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][BG hide]
     stop music fadeout 1.0
 
@@ -577,6 +580,7 @@ label ch3_8_l_1060:
     voice "ch3.8_s_038"
     s "Yeah?{#ch3.8_s_038}"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay1/lay5 hide — не показаны]
     # [EVENT_CG hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0
@@ -618,6 +622,7 @@ label ch3_8_l_1061:
     voice "ch3.8_s_042"
     s "I-see…{#ch3.8_s_042}"
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay1/lay5 hide — не показаны]
     # [EVENT_CG hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0
@@ -653,6 +658,7 @@ label ch3_8_l_1062:
     voice "ch3.8_s_047"
     s "Well then — today, I'll just have to keep watch over my princess."
 
+    stop sound
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay1/lay5 hide — не показаны]
     # [EVENT_CG hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0

@@ -46,7 +46,7 @@ label ch22_1_scene_806:
     $ dissolve_fx("si_wakeup")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
-    # [SE       se0      play=+69]
+    play sound sfx_0069
     # シエスタ：おはようございます、サイトさん。  [voice 14874]
     voice "ch22_si_003"
     si "Good morning, Saito-san.{#ch22_si_003}"
@@ -124,7 +124,7 @@ label ch22_1_scene_807:
     voice "ch22_s_007"
     s "Take this!{#ch22_s_007}"
 
-    # [SE       se0      play=+67]
+    play sound sfx_0067
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+330, level=160, dir=1C]
     # ルイズ：ふにゃっ！？  [voice 6603]
@@ -284,7 +284,7 @@ label ch22_1_scene_810:
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay2     vibrate=14]
@@ -301,7 +301,7 @@ label ch22_1_scene_810:
     voice "ch22_s_019"
     s "Gyaaaaaah!{#ch22_s_019}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -361,7 +361,7 @@ label ch22_1_scene_811:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [SPRITE   lay1     hide]
@@ -429,7 +429,7 @@ label ch22_1_scene_811:
     voice "ch22_k_005"
     k "I'll look forward to it. See you then.{#ch22_k_005}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -445,7 +445,7 @@ label ch22_1_scene_812:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
-    # [SE       se1      play=+39]
+    play sound sfx_0039
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：なんだか、おおごとになってしまいましたね。  [voice 14888]
     voice "ch22_si_017"
@@ -525,7 +525,7 @@ label ch22_1_scene_812:
     voice "ch22_s_023"
     s "What's that supposed to mean?{#ch22_s_023}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -627,7 +627,7 @@ label ch22_1_scene_813:
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay10    vibrate=14]
@@ -734,7 +734,7 @@ label ch22_1_scene_815:
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -813,7 +813,7 @@ label ch22_1_scene_816:
     # サイト：（これで料理がまともだったら、
     s "(If the food turns out decent after all, this will be a nice story… I wonder how it'll turn out…){#ch22_s_034}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]

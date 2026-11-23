@@ -99,7 +99,7 @@ label ch26_4b_scene_967:
     voice "ch26_4b_k_011"
     k "Ahaha, don't be so mad.{#ch26_4b_k_011}"
 
-    # [SE       se0      play=+82]
+    play sound sfx_0082
     # キュルケ：あら、誰か来たみたい。
     voice "ch26_4b_k_012"
     k "Oh, someone's here. Come in~{#ch26_4b_k_012}"
@@ -114,7 +114,7 @@ label ch26_4b_scene_967:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あっ、タバサ！？
     voice "ch26_4b_s_001"
@@ -385,7 +385,7 @@ label ch26_4b_scene_971:
     voice "ch26_4b_k_024"
     k "Honestly……{#ch26_4b_k_024}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]

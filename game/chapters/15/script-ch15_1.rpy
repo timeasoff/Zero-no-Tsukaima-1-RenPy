@@ -264,7 +264,7 @@ label ch15_1_scene_623:
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
-    # [SE       se0      play=+62]
+    play sound sfx_0062
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
     # [SPRITE   lay3     vibrate=7]
@@ -279,7 +279,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay6     hide, reset]
-    # [SE       se0      play=+61]
+    play sound sfx_0061
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
     # [SPRITE   lay3     vibrate=7]
@@ -382,7 +382,7 @@ label ch15_1_scene_623:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
-    # [SE       se0      play=+64]
+    play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay3     vibrate=14]
@@ -409,7 +409,7 @@ label ch15_1_scene_623:
     voice "ch15_s_024"
     s "W-What was that!{#ch15_s_024}"
 
-    # [SE       se0      play=+57]
+    play sound sfx_0057
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -452,7 +452,7 @@ label ch15_1_scene_623:
     voice "ch15_s_027"
     s "O-Okay!{#ch15_s_027}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -734,7 +734,7 @@ label ch15_1_scene_628:
     voice "ch15_ak_022"
     ak "Ahahaha, bye bye~~!{#ch15_ak_022}"
 
-    # [SE       se1      stop=1]
+    stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay21    hide]
