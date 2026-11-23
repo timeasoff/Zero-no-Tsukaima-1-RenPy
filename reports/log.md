@@ -6935,3 +6935,16 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   умолчанию 0), все точки показа переведены на _geom_for; то же в
   _stage_sprites_instant (sf_effect.rpy). Обработаны дубли тегов вида mage__left.
   RECHECK: check_renpy_syntax OK, check_project OK, docker compile RC=0. RECORD.
+
+- Раскодировка PS2-звуков (2026-11-23): DETECT — в игре используются только 30
+  готовых sfx, хотя SOUND_ID.BIN содержит ~91 звук; в портировании SE не ставились.
+  CLASSIFY WARNING. DISPOSITION FIXED (первый этап). vgmstream в этом окружении
+  TXTH не применяет (проверено на .pcm/.stv/.raw) — декодируем через ffmpeg -f vag:
+  чётные блоки 0x800 -> L, нечётные -> R, интерливим в стерео 48000 Гц.
+  NEW TOOL tools/media/decode_sfx_stv.py: STV -> sfx_<ID>.wav, --src/--out/--ids/
+  --dry-run. Результат: 88/91 WAV (502.6 MB), ID 47/90/101 — пустые заглушки
+  1-3 КБ. 31 длинный (>30 c, BGM/ambient), 47 коротких (<3 c, SE).
+  Карта вызовов: 554 события [SE ... play=+N], 35 уникальных ID -> reports/sfx_usage.md.
+  RECHECK: тест на ID 2/3 (RMS 692/3173, не тишина); WAV скопированы в рабочую игру.
+  RECORD: reports/sfx_decode.md, reports/sfx_usage.md. Следующий шаг — конвертация
+  в ogg и расстановка вызовов по сценам (USER DECISION, ждём просмотра).
