@@ -5,7 +5,8 @@
 ПАРАМЕТРЫ (подобраны по рабочим звукам игры, correlation 0.997-0.9997):
     PSX ADPCM (Sony SPU), 16-байтовые кадры, 28 сэмплов на кадр,
     scale = 20 - shift_from_header, младший полубайт первым,
-    стерео interleave = 0x1000 байт, sample_rate = 44100 Гц.
+    стерео interleave = 0x1000 байт.
+    sample_rate: 44100 Гц для музыки (ID 2..32), 22050 Гц для эффектов (ID 33+).
 
     ВАЖНО: в .stv.txth указаны interleave=0x800 и 48000 Гц — это НЕВЕРНО.
     ffmpeg -f vag тоже не подходит (он ждёт 128-байтовые кадры) — отсюда
@@ -43,8 +44,14 @@ DEFAULT_OUT = ROOT / "ps2_source" / "sounds" / "decoded"
 REPORT = ROOT / "reports" / "sfx_decode.md"
 
 BLOCK = 0x1000  # реальный interleave, подобран по эталонным звукам
-RATE = 44100
+RATE_BGM = 44100   # ID 2..32 — музыка (совпадает с t*.ogg на 0.997-0.9997)
+RATE_SE  = 22050   # ID 33+  — эффекты: на 44100 играли вдвое быстрее
 STV_RE = re.compile(r"SOUND_ID\.BIN_([0-9A-Fa-f]{8})\.STV$", re.I)
+
+
+def rate_for(sid):
+    """Музыка 44100 Гц, остальные звуки 22050 Гц."""
+    return RATE_BGM if sid <= 32 else RATE_SE
 
 
 def build_decoder():
@@ -112,8 +119,8 @@ def main():
             continue
         files.append((sid, p))
 
-    print("STV: %d  interleave=0x%X  rate=%d  out=%s  %s" %
-          (len(files), BLOCK, RATE, args.out,
+    print("STV: %d  interleave=0x%X  rate=%d/%d (BGM/SE)  out=%s  %s" %
+          (len(files), BLOCK, RATE_BGM, RATE_SE, args.out,
            "DRY-RUN" if args.dry_run else "ЗАПИСЬ"))
     if args.dry_run:
         for sid, p in files:
@@ -127,13 +134,14 @@ def main():
         "# Декодирование SOUND_ID.BIN -> WAV по ID",
         "",
         "Источник: `%s`" % args.src,
-        "Параметры: PSX ADPCM, interleave 0x1000, 44100 Гц, стерео. "
-        "Проверено по рабочим звукам: correlation 0.997–0.9997 "
-        "(ID 2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7).",
+        "Параметры: PSX ADPCM, interleave 0x1000, стерео. "
+        "Музыка (ID 2..32) 44100 Гц — проверено по рабочим t*.ogg: "
+        "correlation 0.997–0.9997 (2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7). "
+        "Эффекты (ID 33+) 22050 Гц — на 44100 играли вдвое быстрее.",
         "Выход: `%s`" % args.out,
         "",
-        "| id | STV | WAV | размер STV | сэмплов/канал | длительность | RMS |",
-        "|---:|---|---|---:|---:|---:|---:|",
+        "| id | STV | WAV | размер STV | частота | сэмплов/канал | длительность | RMS |",
+        "|---:|---|---|---:|---:|---:|---:|---:|",
     ]
     ok = 0
     for sid, p in files:
@@ -142,18 +150,19 @@ def main():
                            capture_output=True, text=True)
         if r.returncode or not raw.exists():
             print("  %04d ОШИБКА декодирования" % sid)
-            lines.append("| %d | %s | — | %d | — | — | error |" %
+            lines.append("| %d | %s | — | %d | — | — | — | error |" %
                          (sid, p.name, p.stat().st_size))
             continue
         dst = args.out / ("sfx_%04d.wav" % sid)
-        n, rms = raw_to_wav(raw, dst, RATE)
+        rate = rate_for(sid)
+        n, rms = raw_to_wav(raw, dst, rate)
         raw.unlink()
         ok += 1
-        print("  %04d -> %s  %.2f c  RMS %.0f" %
-              (sid, dst.name, n / float(RATE), rms))
-        lines.append("| %d | %s | %s | %.1f MB | %d | %.2f c | %.0f |" %
+        print("  %04d -> %s  %d Hz  %.2f c  RMS %.0f" %
+              (sid, dst.name, rate, n / float(rate), rms))
+        lines.append("| %d | %s | %s | %.1f MB | %d Гц | %d | %.2f c | %.0f |" %
                      (sid, p.name, dst.name, p.stat().st_size / 1048576,
-                      n, n / float(RATE), rms))
+                      rate, n, n / float(rate), rms))
     try:
         tmpdir.rmdir()
     except OSError:

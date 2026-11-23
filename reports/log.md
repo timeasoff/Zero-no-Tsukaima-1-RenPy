@@ -6961,3 +6961,10 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   корреляция с рабочими BGM 0.9966-0.9997 (ID2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7),
   91/91 WAV, короткий SE id57 — гладкий сигнал; рабочие audio/sfx и audio/bgm
   НЕ трогались. RECORD: reports/sfx_decode.md обновлён.
+
+- Частота SE (2026-11-23): DETECT от пользователя — музыка нормальная, эффекты
+  играют вдвое быстрее. CLASSIFY ERROR. DISPOSITION FIXED. EDIT: в
+  tools/media/decode_sfx_stv.py добавлено rate_for(sid) — ID 2..32 (BGM) 44100 Гц,
+  ID 33+ (SE) 22050 Гц (как у голосов). RECHECK: 91/91 WAV перезаписаны,
+  sfx_0002 = 44100 Гц, sfx_0057 = 22050 Гц, длительности SE выросли вдвое.
+  RECORD: reports/sfx_decode.md (добавлена колонка частоты).

@@ -1,99 +1,99 @@
 # Декодирование SOUND_ID.BIN -> WAV по ID
 
 Источник: `D:\gameMake\ZnT-1\ZNT_DECODING\PS2_GAME\OriginalFiles\decoding\unpacked\SOUND_ID.BIN`
-Параметры: PSX ADPCM, interleave 0x1000, 44100 Гц, стерео. Проверено по рабочим звукам: correlation 0.997–0.9997 (ID 2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7).
+Параметры: PSX ADPCM, interleave 0x1000, стерео. Музыка (ID 2..32) 44100 Гц — проверено по рабочим t*.ogg: correlation 0.997–0.9997 (2↔t1, 3↔t2, 4↔t3, 5↔t4, 7↔t6, 8↔t7). Эффекты (ID 33+) 22050 Гц — на 44100 играли вдвое быстрее.
 Выход: `C:\Users\user\.local\share\opencode\worktree\44cc87\jolly-knight\ps2_source\sounds\decoded`
 
-| id | STV | WAV | размер STV | сэмплов/канал | длительность | RMS |
-|---:|---|---|---:|---:|---:|---:|
-| 2 | SOUND_ID.BIN_00000002.STV | sfx_0002.wav | 4.4 MB | 3999744 | 90.70 c | 432 |
-| 3 | SOUND_ID.BIN_00000003.STV | sfx_0003.wav | 5.9 MB | 5433344 | 123.21 c | 3363 |
-| 4 | SOUND_ID.BIN_00000004.STV | sfx_0004.wav | 5.1 MB | 4666368 | 105.81 c | 8620 |
-| 5 | SOUND_ID.BIN_00000005.STV | sfx_0005.wav | 6.0 MB | 5483520 | 124.34 c | 2154 |
-| 6 | SOUND_ID.BIN_00000006.STV | sfx_0006.wav | 4.4 MB | 4078592 | 92.49 c | 6217 |
-| 7 | SOUND_ID.BIN_00000007.STV | sfx_0007.wav | 4.0 MB | 3641344 | 82.57 c | 11016 |
-| 8 | SOUND_ID.BIN_00000008.STV | sfx_0008.wav | 4.2 MB | 3870720 | 87.77 c | 5188 |
-| 9 | SOUND_ID.BIN_00000009.STV | sfx_0009.wav | 5.2 MB | 4773888 | 108.25 c | 19 |
-| 10 | SOUND_ID.BIN_0000000A.STV | sfx_0010.wav | 3.8 MB | 3512320 | 79.64 c | 5466 |
-| 11 | SOUND_ID.BIN_0000000B.STV | sfx_0011.wav | 4.1 MB | 3791872 | 85.98 c | 6687 |
-| 12 | SOUND_ID.BIN_0000000C.STV | sfx_0012.wav | 4.5 MB | 4100096 | 92.97 c | 4351 |
-| 13 | SOUND_ID.BIN_0000000D.STV | sfx_0013.wav | 3.5 MB | 3204096 | 72.66 c | 8651 |
-| 14 | SOUND_ID.BIN_0000000E.STV | sfx_0014.wav | 3.7 MB | 3383296 | 76.72 c | 9651 |
-| 15 | SOUND_ID.BIN_0000000F.STV | sfx_0015.wav | 5.2 MB | 4738048 | 107.44 c | 4595 |
-| 16 | SOUND_ID.BIN_00000010.STV | sfx_0016.wav | 4.4 MB | 4014080 | 91.02 c | 8750 |
-| 17 | SOUND_ID.BIN_00000011.STV | sfx_0017.wav | 3.6 MB | 3261440 | 73.96 c | 6570 |
-| 18 | SOUND_ID.BIN_00000012.STV | sfx_0018.wav | 6.2 MB | 5712896 | 129.54 c | 5100 |
-| 19 | SOUND_ID.BIN_00000013.STV | sfx_0019.wav | 5.0 MB | 4566016 | 103.54 c | 1155 |
-| 20 | SOUND_ID.BIN_00000014.STV | sfx_0020.wav | 3.8 MB | 3476480 | 78.83 c | 8269 |
-| 21 | SOUND_ID.BIN_00000015.STV | sfx_0021.wav | 4.5 MB | 4171776 | 94.60 c | 7562 |
-| 22 | SOUND_ID.BIN_00000016.STV | sfx_0022.wav | 4.7 MB | 4350976 | 98.66 c | 3242 |
-| 23 | SOUND_ID.BIN_00000017.STV | sfx_0023.wav | 5.4 MB | 4953088 | 112.31 c | 3568 |
-| 24 | SOUND_ID.BIN_00000018.STV | sfx_0024.wav | 4.4 MB | 4006912 | 90.86 c | 7711 |
-| 25 | SOUND_ID.BIN_00000019.STV | sfx_0025.wav | 4.7 MB | 4300800 | 97.52 c | 3636 |
-| 26 | SOUND_ID.BIN_0000001A.STV | sfx_0026.wav | 3.1 MB | 2874368 | 65.18 c | 4601 |
-| 27 | SOUND_ID.BIN_0000001B.STV | sfx_0027.wav | 4.5 MB | 4092928 | 92.81 c | 6804 |
-| 28 | SOUND_ID.BIN_0000001C.STV | sfx_0028.wav | 3.7 MB | 3354624 | 76.07 c | 5334 |
-| 29 | SOUND_ID.BIN_0000001D.STV | sfx_0029.wav | 3.7 MB | 3411968 | 77.37 c | 7520 |
-| 30 | SOUND_ID.BIN_0000001E.STV | sfx_0030.wav | 3.7 MB | 3426304 | 77.69 c | 8259 |
-| 31 | SOUND_ID.BIN_0000001F.STV | sfx_0031.wav | 4.3 MB | 3963904 | 89.88 c | 4610 |
-| 32 | SOUND_ID.BIN_00000020.STV | sfx_0032.wav | 4.6 MB | 4250624 | 96.39 c | 4925 |
-| 36 | SOUND_ID.BIN_00000024.STV | sfx_0036.wav | 0.5 MB | 444416 | 10.08 c | 499 |
-| 37 | SOUND_ID.BIN_00000025.STV | sfx_0037.wav | 0.4 MB | 379904 | 8.61 c | 162 |
-| 38 | SOUND_ID.BIN_00000026.STV | sfx_0038.wav | 0.5 MB | 430080 | 9.75 c | 108 |
-| 39 | SOUND_ID.BIN_00000027.STV | sfx_0039.wav | 0.5 MB | 437248 | 9.91 c | 326 |
-| 40 | SOUND_ID.BIN_00000028.STV | sfx_0040.wav | 0.5 MB | 430080 | 9.75 c | 1547 |
-| 41 | SOUND_ID.BIN_00000029.STV | sfx_0041.wav | 0.5 MB | 437248 | 9.91 c | 815 |
-| 42 | SOUND_ID.BIN_0000002A.STV | sfx_0042.wav | 0.5 MB | 444416 | 10.08 c | 103 |
-| 43 | SOUND_ID.BIN_0000002B.STV | sfx_0043.wav | 0.5 MB | 444416 | 10.08 c | 174 |
-| 44 | SOUND_ID.BIN_0000002C.STV | sfx_0044.wav | 0.4 MB | 394240 | 8.94 c | 328 |
-| 45 | SOUND_ID.BIN_0000002D.STV | sfx_0045.wav | 0.5 MB | 415744 | 9.43 c | 181 |
-| 47 | SOUND_ID.BIN_0000002F.STV | sfx_0047.wav | 0.0 MB | 2156 | 0.05 c | 4050 |
-| 48 | SOUND_ID.BIN_00000030.STV | sfx_0048.wav | 0.0 MB | 14336 | 0.33 c | 4776 |
-| 49 | SOUND_ID.BIN_00000031.STV | sfx_0049.wav | 0.0 MB | 9688 | 0.22 c | 4363 |
-| 50 | SOUND_ID.BIN_00000032.STV | sfx_0050.wav | 0.0 MB | 10948 | 0.25 c | 2960 |
-| 51 | SOUND_ID.BIN_00000033.STV | sfx_0051.wav | 0.0 MB | 23828 | 0.54 c | 3848 |
-| 52 | SOUND_ID.BIN_00000034.STV | sfx_0052.wav | 0.0 MB | 30380 | 0.69 c | 4752 |
-| 53 | SOUND_ID.BIN_00000035.STV | sfx_0053.wav | 0.0 MB | 21336 | 0.48 c | 4661 |
-| 54 | SOUND_ID.BIN_00000036.STV | sfx_0054.wav | 0.0 MB | 35840 | 0.81 c | 2717 |
-| 55 | SOUND_ID.BIN_00000037.STV | sfx_0055.wav | 0.0 MB | 14336 | 0.33 c | 1101 |
-| 56 | SOUND_ID.BIN_00000038.STV | sfx_0056.wav | 0.0 MB | 12152 | 0.28 c | 2469 |
-| 57 | SOUND_ID.BIN_00000039.STV | sfx_0057.wav | 0.0 MB | 13440 | 0.30 c | 2805 |
-| 58 | SOUND_ID.BIN_0000003A.STV | sfx_0058.wav | 0.0 MB | 12628 | 0.29 c | 6615 |
-| 59 | SOUND_ID.BIN_0000003B.STV | sfx_0059.wav | 0.0 MB | 21504 | 0.49 c | 958 |
-| 60 | SOUND_ID.BIN_0000003C.STV | sfx_0060.wav | 0.0 MB | 9856 | 0.22 c | 9554 |
-| 61 | SOUND_ID.BIN_0000003D.STV | sfx_0061.wav | 0.0 MB | 7168 | 0.16 c | 8191 |
-| 62 | SOUND_ID.BIN_0000003E.STV | sfx_0062.wav | 0.0 MB | 9940 | 0.23 c | 9986 |
-| 63 | SOUND_ID.BIN_0000003F.STV | sfx_0063.wav | 0.0 MB | 35840 | 0.81 c | 6688 |
-| 64 | SOUND_ID.BIN_00000040.STV | sfx_0064.wav | 0.0 MB | 35644 | 0.81 c | 3993 |
-| 65 | SOUND_ID.BIN_00000041.STV | sfx_0065.wav | 0.0 MB | 13104 | 0.30 c | 4949 |
-| 66 | SOUND_ID.BIN_00000042.STV | sfx_0066.wav | 0.0 MB | 7168 | 0.16 c | 7293 |
-| 67 | SOUND_ID.BIN_00000043.STV | sfx_0067.wav | 0.0 MB | 13552 | 0.31 c | 3857 |
-| 68 | SOUND_ID.BIN_00000044.STV | sfx_0068.wav | 0.0 MB | 13076 | 0.30 c | 1390 |
-| 69 | SOUND_ID.BIN_00000045.STV | sfx_0069.wav | 0.0 MB | 8344 | 0.19 c | 1388 |
-| 70 | SOUND_ID.BIN_00000046.STV | sfx_0070.wav | 0.0 MB | 10500 | 0.24 c | 3705 |
-| 71 | SOUND_ID.BIN_00000047.STV | sfx_0071.wav | 0.0 MB | 7168 | 0.16 c | 4380 |
-| 72 | SOUND_ID.BIN_00000048.STV | sfx_0072.wav | 0.0 MB | 13776 | 0.31 c | 1139 |
-| 73 | SOUND_ID.BIN_00000049.STV | sfx_0073.wav | 0.0 MB | 13412 | 0.30 c | 1629 |
-| 74 | SOUND_ID.BIN_0000004A.STV | sfx_0074.wav | 0.0 MB | 7672 | 0.17 c | 2593 |
-| 75 | SOUND_ID.BIN_0000004B.STV | sfx_0075.wav | 0.0 MB | 13524 | 0.31 c | 5091 |
-| 76 | SOUND_ID.BIN_0000004C.STV | sfx_0076.wav | 0.0 MB | 10108 | 0.23 c | 1915 |
-| 77 | SOUND_ID.BIN_0000004D.STV | sfx_0077.wav | 0.0 MB | 18984 | 0.43 c | 3592 |
-| 78 | SOUND_ID.BIN_0000004E.STV | sfx_0078.wav | 0.0 MB | 14336 | 0.33 c | 2460 |
-| 80 | SOUND_ID.BIN_00000050.STV | sfx_0080.wav | 0.0 MB | 11620 | 0.26 c | 2083 |
-| 81 | SOUND_ID.BIN_00000051.STV | sfx_0081.wav | 0.0 MB | 14336 | 0.33 c | 1223 |
-| 82 | SOUND_ID.BIN_00000052.STV | sfx_0082.wav | 0.0 MB | 11088 | 0.25 c | 2525 |
-| 85 | SOUND_ID.BIN_00000055.STV | sfx_0085.wav | 0.0 MB | 11760 | 0.27 c | 4868 |
-| 86 | SOUND_ID.BIN_00000056.STV | sfx_0086.wav | 0.0 MB | 10752 | 0.24 c | 9382 |
-| 87 | SOUND_ID.BIN_00000057.STV | sfx_0087.wav | 0.0 MB | 8176 | 0.19 c | 6884 |
-| 88 | SOUND_ID.BIN_00000058.STV | sfx_0088.wav | 0.0 MB | 10836 | 0.25 c | 5805 |
-| 89 | SOUND_ID.BIN_00000059.STV | sfx_0089.wav | 0.0 MB | 14336 | 0.33 c | 4102 |
-| 90 | SOUND_ID.BIN_0000005A.STV | sfx_0090.wav | 0.0 MB | 5180 | 0.12 c | 11111 |
-| 91 | SOUND_ID.BIN_0000005B.STV | sfx_0091.wav | 0.0 MB | 21504 | 0.49 c | 6936 |
-| 92 | SOUND_ID.BIN_0000005C.STV | sfx_0092.wav | 0.0 MB | 14336 | 0.33 c | 4801 |
-| 93 | SOUND_ID.BIN_0000005D.STV | sfx_0093.wav | 0.0 MB | 20216 | 0.46 c | 5579 |
-| 94 | SOUND_ID.BIN_0000005E.STV | sfx_0094.wav | 0.0 MB | 21504 | 0.49 c | 4781 |
-| 95 | SOUND_ID.BIN_0000005F.STV | sfx_0095.wav | 0.0 MB | 21280 | 0.48 c | 6085 |
-| 101 | SOUND_ID.BIN_00000065.STV | sfx_0101.wav | 0.0 MB | 2156 | 0.05 c | 4050 |
-| 102 | SOUND_ID.BIN_00000066.STV | sfx_0102.wav | 0.0 MB | 14336 | 0.33 c | 4776 |
-| 103 | SOUND_ID.BIN_00000067.STV | sfx_0103.wav | 0.0 MB | 9688 | 0.22 c | 4363 |
-| 104 | SOUND_ID.BIN_00000068.STV | sfx_0104.wav | 0.0 MB | 10948 | 0.25 c | 2960 |
+| id | STV | WAV | размер STV | частота | сэмплов/канал | длительность | RMS |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 2 | SOUND_ID.BIN_00000002.STV | sfx_0002.wav | 4.4 MB | 44100 Гц | 3999744 | 90.70 c | 432 |
+| 3 | SOUND_ID.BIN_00000003.STV | sfx_0003.wav | 5.9 MB | 44100 Гц | 5433344 | 123.21 c | 3363 |
+| 4 | SOUND_ID.BIN_00000004.STV | sfx_0004.wav | 5.1 MB | 44100 Гц | 4666368 | 105.81 c | 8620 |
+| 5 | SOUND_ID.BIN_00000005.STV | sfx_0005.wav | 6.0 MB | 44100 Гц | 5483520 | 124.34 c | 2154 |
+| 6 | SOUND_ID.BIN_00000006.STV | sfx_0006.wav | 4.4 MB | 44100 Гц | 4078592 | 92.49 c | 6217 |
+| 7 | SOUND_ID.BIN_00000007.STV | sfx_0007.wav | 4.0 MB | 44100 Гц | 3641344 | 82.57 c | 11016 |
+| 8 | SOUND_ID.BIN_00000008.STV | sfx_0008.wav | 4.2 MB | 44100 Гц | 3870720 | 87.77 c | 5188 |
+| 9 | SOUND_ID.BIN_00000009.STV | sfx_0009.wav | 5.2 MB | 44100 Гц | 4773888 | 108.25 c | 19 |
+| 10 | SOUND_ID.BIN_0000000A.STV | sfx_0010.wav | 3.8 MB | 44100 Гц | 3512320 | 79.64 c | 5466 |
+| 11 | SOUND_ID.BIN_0000000B.STV | sfx_0011.wav | 4.1 MB | 44100 Гц | 3791872 | 85.98 c | 6687 |
+| 12 | SOUND_ID.BIN_0000000C.STV | sfx_0012.wav | 4.5 MB | 44100 Гц | 4100096 | 92.97 c | 4351 |
+| 13 | SOUND_ID.BIN_0000000D.STV | sfx_0013.wav | 3.5 MB | 44100 Гц | 3204096 | 72.66 c | 8651 |
+| 14 | SOUND_ID.BIN_0000000E.STV | sfx_0014.wav | 3.7 MB | 44100 Гц | 3383296 | 76.72 c | 9651 |
+| 15 | SOUND_ID.BIN_0000000F.STV | sfx_0015.wav | 5.2 MB | 44100 Гц | 4738048 | 107.44 c | 4595 |
+| 16 | SOUND_ID.BIN_00000010.STV | sfx_0016.wav | 4.4 MB | 44100 Гц | 4014080 | 91.02 c | 8750 |
+| 17 | SOUND_ID.BIN_00000011.STV | sfx_0017.wav | 3.6 MB | 44100 Гц | 3261440 | 73.96 c | 6570 |
+| 18 | SOUND_ID.BIN_00000012.STV | sfx_0018.wav | 6.2 MB | 44100 Гц | 5712896 | 129.54 c | 5100 |
+| 19 | SOUND_ID.BIN_00000013.STV | sfx_0019.wav | 5.0 MB | 44100 Гц | 4566016 | 103.54 c | 1155 |
+| 20 | SOUND_ID.BIN_00000014.STV | sfx_0020.wav | 3.8 MB | 44100 Гц | 3476480 | 78.83 c | 8269 |
+| 21 | SOUND_ID.BIN_00000015.STV | sfx_0021.wav | 4.5 MB | 44100 Гц | 4171776 | 94.60 c | 7562 |
+| 22 | SOUND_ID.BIN_00000016.STV | sfx_0022.wav | 4.7 MB | 44100 Гц | 4350976 | 98.66 c | 3242 |
+| 23 | SOUND_ID.BIN_00000017.STV | sfx_0023.wav | 5.4 MB | 44100 Гц | 4953088 | 112.31 c | 3568 |
+| 24 | SOUND_ID.BIN_00000018.STV | sfx_0024.wav | 4.4 MB | 44100 Гц | 4006912 | 90.86 c | 7711 |
+| 25 | SOUND_ID.BIN_00000019.STV | sfx_0025.wav | 4.7 MB | 44100 Гц | 4300800 | 97.52 c | 3636 |
+| 26 | SOUND_ID.BIN_0000001A.STV | sfx_0026.wav | 3.1 MB | 44100 Гц | 2874368 | 65.18 c | 4601 |
+| 27 | SOUND_ID.BIN_0000001B.STV | sfx_0027.wav | 4.5 MB | 44100 Гц | 4092928 | 92.81 c | 6804 |
+| 28 | SOUND_ID.BIN_0000001C.STV | sfx_0028.wav | 3.7 MB | 44100 Гц | 3354624 | 76.07 c | 5334 |
+| 29 | SOUND_ID.BIN_0000001D.STV | sfx_0029.wav | 3.7 MB | 44100 Гц | 3411968 | 77.37 c | 7520 |
+| 30 | SOUND_ID.BIN_0000001E.STV | sfx_0030.wav | 3.7 MB | 44100 Гц | 3426304 | 77.69 c | 8259 |
+| 31 | SOUND_ID.BIN_0000001F.STV | sfx_0031.wav | 4.3 MB | 44100 Гц | 3963904 | 89.88 c | 4610 |
+| 32 | SOUND_ID.BIN_00000020.STV | sfx_0032.wav | 4.6 MB | 44100 Гц | 4250624 | 96.39 c | 4925 |
+| 36 | SOUND_ID.BIN_00000024.STV | sfx_0036.wav | 0.5 MB | 22050 Гц | 444416 | 20.15 c | 499 |
+| 37 | SOUND_ID.BIN_00000025.STV | sfx_0037.wav | 0.4 MB | 22050 Гц | 379904 | 17.23 c | 162 |
+| 38 | SOUND_ID.BIN_00000026.STV | sfx_0038.wav | 0.5 MB | 22050 Гц | 430080 | 19.50 c | 108 |
+| 39 | SOUND_ID.BIN_00000027.STV | sfx_0039.wav | 0.5 MB | 22050 Гц | 437248 | 19.83 c | 326 |
+| 40 | SOUND_ID.BIN_00000028.STV | sfx_0040.wav | 0.5 MB | 22050 Гц | 430080 | 19.50 c | 1547 |
+| 41 | SOUND_ID.BIN_00000029.STV | sfx_0041.wav | 0.5 MB | 22050 Гц | 437248 | 19.83 c | 815 |
+| 42 | SOUND_ID.BIN_0000002A.STV | sfx_0042.wav | 0.5 MB | 22050 Гц | 444416 | 20.15 c | 103 |
+| 43 | SOUND_ID.BIN_0000002B.STV | sfx_0043.wav | 0.5 MB | 22050 Гц | 444416 | 20.15 c | 174 |
+| 44 | SOUND_ID.BIN_0000002C.STV | sfx_0044.wav | 0.4 MB | 22050 Гц | 394240 | 17.88 c | 328 |
+| 45 | SOUND_ID.BIN_0000002D.STV | sfx_0045.wav | 0.5 MB | 22050 Гц | 415744 | 18.85 c | 181 |
+| 47 | SOUND_ID.BIN_0000002F.STV | sfx_0047.wav | 0.0 MB | 22050 Гц | 2156 | 0.10 c | 4050 |
+| 48 | SOUND_ID.BIN_00000030.STV | sfx_0048.wav | 0.0 MB | 22050 Гц | 14336 | 0.65 c | 4776 |
+| 49 | SOUND_ID.BIN_00000031.STV | sfx_0049.wav | 0.0 MB | 22050 Гц | 9688 | 0.44 c | 4363 |
+| 50 | SOUND_ID.BIN_00000032.STV | sfx_0050.wav | 0.0 MB | 22050 Гц | 10948 | 0.50 c | 2960 |
+| 51 | SOUND_ID.BIN_00000033.STV | sfx_0051.wav | 0.0 MB | 22050 Гц | 23828 | 1.08 c | 3848 |
+| 52 | SOUND_ID.BIN_00000034.STV | sfx_0052.wav | 0.0 MB | 22050 Гц | 30380 | 1.38 c | 4752 |
+| 53 | SOUND_ID.BIN_00000035.STV | sfx_0053.wav | 0.0 MB | 22050 Гц | 21336 | 0.97 c | 4661 |
+| 54 | SOUND_ID.BIN_00000036.STV | sfx_0054.wav | 0.0 MB | 22050 Гц | 35840 | 1.63 c | 2717 |
+| 55 | SOUND_ID.BIN_00000037.STV | sfx_0055.wav | 0.0 MB | 22050 Гц | 14336 | 0.65 c | 1101 |
+| 56 | SOUND_ID.BIN_00000038.STV | sfx_0056.wav | 0.0 MB | 22050 Гц | 12152 | 0.55 c | 2469 |
+| 57 | SOUND_ID.BIN_00000039.STV | sfx_0057.wav | 0.0 MB | 22050 Гц | 13440 | 0.61 c | 2805 |
+| 58 | SOUND_ID.BIN_0000003A.STV | sfx_0058.wav | 0.0 MB | 22050 Гц | 12628 | 0.57 c | 6615 |
+| 59 | SOUND_ID.BIN_0000003B.STV | sfx_0059.wav | 0.0 MB | 22050 Гц | 21504 | 0.98 c | 958 |
+| 60 | SOUND_ID.BIN_0000003C.STV | sfx_0060.wav | 0.0 MB | 22050 Гц | 9856 | 0.45 c | 9554 |
+| 61 | SOUND_ID.BIN_0000003D.STV | sfx_0061.wav | 0.0 MB | 22050 Гц | 7168 | 0.33 c | 8191 |
+| 62 | SOUND_ID.BIN_0000003E.STV | sfx_0062.wav | 0.0 MB | 22050 Гц | 9940 | 0.45 c | 9986 |
+| 63 | SOUND_ID.BIN_0000003F.STV | sfx_0063.wav | 0.0 MB | 22050 Гц | 35840 | 1.63 c | 6688 |
+| 64 | SOUND_ID.BIN_00000040.STV | sfx_0064.wav | 0.0 MB | 22050 Гц | 35644 | 1.62 c | 3993 |
+| 65 | SOUND_ID.BIN_00000041.STV | sfx_0065.wav | 0.0 MB | 22050 Гц | 13104 | 0.59 c | 4949 |
+| 66 | SOUND_ID.BIN_00000042.STV | sfx_0066.wav | 0.0 MB | 22050 Гц | 7168 | 0.33 c | 7293 |
+| 67 | SOUND_ID.BIN_00000043.STV | sfx_0067.wav | 0.0 MB | 22050 Гц | 13552 | 0.61 c | 3857 |
+| 68 | SOUND_ID.BIN_00000044.STV | sfx_0068.wav | 0.0 MB | 22050 Гц | 13076 | 0.59 c | 1390 |
+| 69 | SOUND_ID.BIN_00000045.STV | sfx_0069.wav | 0.0 MB | 22050 Гц | 8344 | 0.38 c | 1388 |
+| 70 | SOUND_ID.BIN_00000046.STV | sfx_0070.wav | 0.0 MB | 22050 Гц | 10500 | 0.48 c | 3705 |
+| 71 | SOUND_ID.BIN_00000047.STV | sfx_0071.wav | 0.0 MB | 22050 Гц | 7168 | 0.33 c | 4380 |
+| 72 | SOUND_ID.BIN_00000048.STV | sfx_0072.wav | 0.0 MB | 22050 Гц | 13776 | 0.62 c | 1139 |
+| 73 | SOUND_ID.BIN_00000049.STV | sfx_0073.wav | 0.0 MB | 22050 Гц | 13412 | 0.61 c | 1629 |
+| 74 | SOUND_ID.BIN_0000004A.STV | sfx_0074.wav | 0.0 MB | 22050 Гц | 7672 | 0.35 c | 2593 |
+| 75 | SOUND_ID.BIN_0000004B.STV | sfx_0075.wav | 0.0 MB | 22050 Гц | 13524 | 0.61 c | 5091 |
+| 76 | SOUND_ID.BIN_0000004C.STV | sfx_0076.wav | 0.0 MB | 22050 Гц | 10108 | 0.46 c | 1915 |
+| 77 | SOUND_ID.BIN_0000004D.STV | sfx_0077.wav | 0.0 MB | 22050 Гц | 18984 | 0.86 c | 3592 |
+| 78 | SOUND_ID.BIN_0000004E.STV | sfx_0078.wav | 0.0 MB | 22050 Гц | 14336 | 0.65 c | 2460 |
+| 80 | SOUND_ID.BIN_00000050.STV | sfx_0080.wav | 0.0 MB | 22050 Гц | 11620 | 0.53 c | 2083 |
+| 81 | SOUND_ID.BIN_00000051.STV | sfx_0081.wav | 0.0 MB | 22050 Гц | 14336 | 0.65 c | 1223 |
+| 82 | SOUND_ID.BIN_00000052.STV | sfx_0082.wav | 0.0 MB | 22050 Гц | 11088 | 0.50 c | 2525 |
+| 85 | SOUND_ID.BIN_00000055.STV | sfx_0085.wav | 0.0 MB | 22050 Гц | 11760 | 0.53 c | 4868 |
+| 86 | SOUND_ID.BIN_00000056.STV | sfx_0086.wav | 0.0 MB | 22050 Гц | 10752 | 0.49 c | 9382 |
+| 87 | SOUND_ID.BIN_00000057.STV | sfx_0087.wav | 0.0 MB | 22050 Гц | 8176 | 0.37 c | 6884 |
+| 88 | SOUND_ID.BIN_00000058.STV | sfx_0088.wav | 0.0 MB | 22050 Гц | 10836 | 0.49 c | 5805 |
+| 89 | SOUND_ID.BIN_00000059.STV | sfx_0089.wav | 0.0 MB | 22050 Гц | 14336 | 0.65 c | 4102 |
+| 90 | SOUND_ID.BIN_0000005A.STV | sfx_0090.wav | 0.0 MB | 22050 Гц | 5180 | 0.23 c | 11111 |
+| 91 | SOUND_ID.BIN_0000005B.STV | sfx_0091.wav | 0.0 MB | 22050 Гц | 21504 | 0.98 c | 6936 |
+| 92 | SOUND_ID.BIN_0000005C.STV | sfx_0092.wav | 0.0 MB | 22050 Гц | 14336 | 0.65 c | 4801 |
+| 93 | SOUND_ID.BIN_0000005D.STV | sfx_0093.wav | 0.0 MB | 22050 Гц | 20216 | 0.92 c | 5579 |
+| 94 | SOUND_ID.BIN_0000005E.STV | sfx_0094.wav | 0.0 MB | 22050 Гц | 21504 | 0.98 c | 4781 |
+| 95 | SOUND_ID.BIN_0000005F.STV | sfx_0095.wav | 0.0 MB | 22050 Гц | 21280 | 0.97 c | 6085 |
+| 101 | SOUND_ID.BIN_00000065.STV | sfx_0101.wav | 0.0 MB | 22050 Гц | 2156 | 0.10 c | 4050 |
+| 102 | SOUND_ID.BIN_00000066.STV | sfx_0102.wav | 0.0 MB | 22050 Гц | 14336 | 0.65 c | 4776 |
+| 103 | SOUND_ID.BIN_00000067.STV | sfx_0103.wav | 0.0 MB | 22050 Гц | 9688 | 0.44 c | 4363 |
+| 104 | SOUND_ID.BIN_00000068.STV | sfx_0104.wav | 0.0 MB | 22050 Гц | 10948 | 0.50 c | 2960 |
