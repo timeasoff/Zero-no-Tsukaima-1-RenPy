@@ -30,6 +30,7 @@
 #   259 «Другая информация» → сход на 260.
 
 label ch4_5:
+    stop sound
     # ==== SCENE 256 ==== (RESET: [SE se1 stop][BGM +21 → t20][BG +62
     # (заглушка id(62))][TRANS 500][BG +1151 (заглушка id(1151))][TRANS 500]
     # [BG +1142 (заглушка id(1142))][TRANS 500][BG +1151][TRANS 750]
@@ -579,6 +580,7 @@ label ch4_5_260:
     voice "ch4.5_h_042"
     h "My, how reassuring. I believe in the efforts of Louise and her familiar."
 
+    play sound sfx_0063
     # [BGM stop=1000][SE se0 play=+63][BG vibrate=14] — SE не портируется
     stop music fadeout 1.0
     $ shake_fx()

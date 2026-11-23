@@ -35,6 +35,7 @@ label ch6_3:
 label ch6_3_s1164:
     # Source scene 1164 (src L1165-1261): gate of the inn, night stroll to town,
     # the ring stall, 3-choice menu to scenes 1165-1167.
+    play sound sfx_0055
     # [BG stage image=+43][TRANS][BGM play=+10][SE se0 play=+55 skipped][SPRITE lay8 +810 skipped]
     $ fade_fx("id(43)", new_music="t9")
     voice "ch6.3_h_001"
@@ -81,6 +82,7 @@ label ch6_3_s1164:
     # [SPRITE lay5 +418]
     th "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday."
     # [SPRITE hide][BG stage hide][WAIT waitAction skipped]
+    play sound sfx_0037
     # [BG stage image=+40][TRANS][SE se1 play=+37 skipped][SPRITE lay8 +810]
     $ fade_fx("town_night")
     voice "ch6.3_h_010"
@@ -122,6 +124,7 @@ label ch6_3_s1164:
 
 label ch6_3_s1165:
     # Source scene 1165 (src L1263-1278): "I'll buy it for you" branch.
+    play sound sfx_0037
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_011"
@@ -137,6 +140,7 @@ label ch6_3_s1165:
 
 label ch6_3_s1166:
     # Source scene 1166 (src L1280-1299): "You must have better ones" branch.
+    play sound sfx_0037
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_013"
@@ -154,6 +158,7 @@ label ch6_3_s1166:
 
 label ch6_3_s1167:
     # Source scene 1167 (src L1301-1318): "See other shops" branch.
+    play sound sfx_0037
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_015"
@@ -168,6 +173,7 @@ label ch6_3_s1167:
 
 label ch6_3_s1168:
     # Source scene 1168 (src L1320-1360): buying the ring, CG, tail of the date.
+    play sound sfx_0037
     # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     voice "ch6.3_s_017"

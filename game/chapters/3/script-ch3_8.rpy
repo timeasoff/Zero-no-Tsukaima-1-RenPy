@@ -393,6 +393,7 @@ label ch3_8_212:
 
 label ch3_8_213:
     # ==== SCENE 213 ====
+    play sound sfx_0069
     # [BG +88 (sky)][TRANS][BGM play=+19] → t18; [SE se0 play=+69] — SE не портируется
     $ fade_fx("sky", new_music="t18", type="cg")
 
