@@ -6987,3 +6987,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   sfx_0063↔blow.ogg 0.9955, sfx_0064↔blow_3.ogg 0.9984, ещё 11 пар 0.76-0.99.
   BGM по-прежнему 0.9966-0.9997. RECORD: reports/sfx_reference_map.md,
   reports/sfx_decode.md. Рабочие audio/sfx и audio/bgm не трогались.
+
+- Индивидуальные частоты SE (2026-11-23): DETECT от пользователя — sfx_0050
+  «сломан», sfx_0104 «пищание», sfx_0077 колокол с заниженной частотой;
+  остальное нормально. CLASSIFY ERROR. DISPOSITION FIXED. EDIT: в
+  tools/media/decode_sfx_stv.py добавлен RATE_OVERRIDE {50:11025, 77:44100,
+  104:11025}. RECHECK: 91/91 WAV, длительности 50/104 выросли 0.50->0.99 c,
+  77 уменьшилась 1.84->0.92 c; остальные файлы пересобраны детерминированно
+  и не изменились. RECORD: reports/sfx_decode.md.
