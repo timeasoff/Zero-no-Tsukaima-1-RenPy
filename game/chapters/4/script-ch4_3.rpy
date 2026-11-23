@@ -266,6 +266,7 @@ label ch4_3:
 
 label ch4_3_237:
     # ==== SCENE 237 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
+    play sound sfx_0036
     # уже t29][SE se1 +36 — SE не портируется][BG +123 (интерьер кареты)];
     # далее [lay5 +442 (s 4 shy) dir=2B] перед репликой)
     $ show_sprites(("l 1", "s 4 shy"))
@@ -332,6 +333,7 @@ label ch4_3_237:
 
 label ch4_3_238:
     # ==== SCENE 238 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
+    play sound sfx_0036
     # уже t29][SE se1 +36 — SE не портируется][BG +123];
     # далее [lay5 +401 (s 2) dir=1B] перед репликой)
     $ show_sprites(("l 1", "s 2"))
@@ -366,6 +368,7 @@ label ch4_3_238:
 
 label ch4_3_239:
     # ==== SCENE 239 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
+    play sound sfx_0036
     # уже t29][SE se1 +36 — SE не портируется][BG +123];
     # далее [lay5 +440 (s 4 sad) dir=2B] перед репликой)
     $ show_sprites(("l 1", "s 4 sad"))

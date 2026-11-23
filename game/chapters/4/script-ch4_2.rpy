@@ -320,6 +320,7 @@ label ch4_2_leave:
 
 label date_louise_ch4_2:
     # ==== SCENES 1342–1346 (дата с Луизой, «ルイズの部屋») ====
+    play sound sfx_0057
     # [BG +10 (louise_room)][TRANS][BGM play=+6 → t5][SE se0 +57 — SE не портируется]
     # [waitSEStop — не портируется][lay5 +396 (s 1 sad)]
     $ fade_fx("louise_room", new_music="t5", sprites=("s 1 sad",))

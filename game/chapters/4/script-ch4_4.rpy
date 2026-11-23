@@ -86,6 +86,7 @@ label ch4_4_247:
     # [TRANS 500][BG +1149 (титульный размытый)][500][BG +1140 — титульная
     # карточка «トリスタニア» + подзаголовок «ゼロの使い魔»][750][BG +1149]
     # [TRANS][BG +58][TRANS 2000][BG 58 repeat][BG hide] → [BG +38 (town)]
+    play sound sfx_0037
     # [TRANS 1000][SE se1 +37 loop — SE не портируется])
     # → карточка-титул по прецеденту ch0/ch1 (монтаж сворачивается в
     # overlay_screen; подзаголовок серии в текст карты не переносится)
@@ -158,6 +159,7 @@ label ch4_4_247:
 
 label ch4_4_248:
     # ==== SCENE 248 ==== (начало ветки = конец 247: [lay1 +302][lay7 +968]
+    play sound sfx_0037
     # [BGM +31 re-assert][SE se1 +37][BG +38][lay1 hide][lay5 +401 (s 2) 1B])
     $ show_sprites(("s 2", "ha 2 sad"))
 
@@ -274,6 +276,7 @@ label ch4_4_250:
 
 label ch4_4_251:
     # ==== SCENE 251 ==== (сход веток; RESET: [lay2 +491][lay7 +962][BGM +31
+    play sound sfx_0037
     # re-assert][SE se1 +37][BG +38][lay2 hide][lay1 x=144 y=416 — без x/y
     # копирования][lay5 +401 (s 2) 1B])
     # BGM +31 / SE se1 +37 — re-assert, не дублируются (продолжают звучать).

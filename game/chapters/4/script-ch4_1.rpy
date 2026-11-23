@@ -664,6 +664,7 @@ label ch4_1_224:
     voice "ch4_c_028"
     c "Y-yes.{#ch4_c_028}"
 
+    play sound sfx_0056
     # [lay9 hide][lay10 x=64 — сдвиг][SE se0 play=+56 — SE не портируется]
     $ show_sprites(("o 1",))
 

@@ -25,6 +25,7 @@
 
 label date_siesta_ch4_2:
     # ==== SCENE 1347 (кухня) ====
+    play sound sfx_0044
     # [BG +32 (kitchen)][TRANS][BGM play=+7 → t6][SE se1 +44 — SE не портируется]
     $ fade_fx("kitchen", new_music="t6")
 
@@ -171,7 +172,9 @@ label ch4_2b_siesta_1350:
 
 label ch4_2b_siesta_1351:
     # ==== SCENE 1351 (общее схождение) ====
+    play sound sfx_0044
     # [lay2 +528][lay5 +396][BGM +7][SE se1 +44] — состояние на конец ветки;
+    play sound sfx_0077
     # [lay2 +491 (si 1 happy)][SE se0 +77 — SE не портируется]
     $ show_sprites(("si 1 happy", "s 1 sad"))
 
