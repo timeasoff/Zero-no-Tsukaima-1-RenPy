@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (291)
+## WARNING (287)
 
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -67,7 +67,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:476: Herb
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:402: Heroism
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:200: Hide user interface.
-- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:289: How is the situation?{#ch8_h_069}
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:379: Increases accuracy of 1 ally
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:391: Increases attack power of 1 ally
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:388: Increases defense of 1 ally
@@ -130,7 +129,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:419: Wind Moon Slash
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:424: Wing
 - W1 stale old in tl/japanese at game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:466: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
@@ -199,7 +197,6 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:478: Herb
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:401: Heroism
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:191: Hide user interface.
-- W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:289: How is the situation?{#ch8_h_069}
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:381: Increases accuracy of 1 ally
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:387: Increases attack power of 1 ally
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:393: Increases defense of 1 ally
@@ -262,7 +259,6 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:421: Wind Moon Slash
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:426: Wing
 - W1 stale old in tl/russian at game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:466: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
@@ -310,5 +306,5 @@
 - I1 ch11: strings=438 source_talk=618 (gap expected)
 - I1 ch20: strings=162 source_talk=162
 - image map: ids=313 named=149 open=164 | placeholders=1498 in 85 file(s)
-- labels=1550 rpy=238 strings(strict=18299) tl_old=japanese:18800,russian:18827
+- labels=1550 rpy=238 strings(strict=18299) tl_old=japanese:18798,russian:18825
 

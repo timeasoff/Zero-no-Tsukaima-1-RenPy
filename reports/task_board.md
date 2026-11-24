@@ -1213,3 +1213,10 @@
 | S2 | [-] skipped | `manual` | `extra` | V2 independent |
 | S3 | [-] skipped | `manual` | `extra` | V3 independent |
 
+## T20261124-231414-3245 — [closed] (закрыто 0 из 0)
+
+* Запрос: Финальная сверка: целостность old/new в tl, ogg в рабочей игре, события events_full
+* Цель: `extra`
+* Создана: 2026-11-24 23:14:14
+* Закрыта: 2026-11-24 23:29:04
+

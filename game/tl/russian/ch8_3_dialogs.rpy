@@ -286,9 +286,6 @@ translate russian strings:
     old "Looks like we're all safe, then. {#ch8_k_017}"
     new "Кажется, все в безопасности."
 
-    old "How is the situation?{#ch8_h_069}"
-    new "Как обстановка?"
-
     old "Your magic, 'Brainwash Howling,' doesn't work here. {#ch8_h_075}"
     new "Ваша магия «Брайнвош Хаулинг» здесь не действует."
 
@@ -462,6 +459,3 @@ translate russian strings:
 
     old "How is the situation? {#ch8_h_069}"
     new "Какова обстановка?"
-
-    old "Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}"
-    new "Ваша магия «Брейнвош Хаулинг» здесь не действует."

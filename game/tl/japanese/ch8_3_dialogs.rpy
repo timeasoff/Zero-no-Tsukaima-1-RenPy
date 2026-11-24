@@ -286,9 +286,6 @@ translate japanese strings:
     old "Looks like we're all safe, then. {#ch8_k_017}"
     new "どうやら無事のようね。"
 
-    old "How is the situation?{#ch8_h_069}"
-    new "状況はどうなっていますか。"
-
     old "Your magic, 'Brainwash Howling,' doesn't work here. {#ch8_h_075}"
     new "あなたの魔法「ブレインウォッシュ・ハウリング」は、ここでは通用しません。"
 
@@ -462,6 +459,3 @@ translate japanese strings:
 
     old "How is the situation? {#ch8_h_069}"
     new "状況はどうなっていますか。"
-
-    old "Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}"
-    new "あなたの魔法「ブレインウォッシュ・ハウリング」は、ここでは通用しません。"
