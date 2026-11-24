@@ -34,6 +34,8 @@ label ch5_9_r6_haruna:
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15860}"
     th "……… …… …{#ch5_9_s1154_8}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1154_9}"
+    # [EVENT_CG event image=+147, level=80]
+    $ dissolve_fx("id(147)")
     voice "ch5.9_s_001"
     s "We can buy a little time here.{#ch5_9_v8835}"
     voice "ch5.9_ha_003"
