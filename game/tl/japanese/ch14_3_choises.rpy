@@ -9,6 +9,9 @@ translate japanese strings:
     old "The back alley{#ch14_3_c_599_3}"
     new "裏通り"
 
+    old "In front of the castle{#ch14_3_c_599_4}"
+    new "城前"
+
     old "Kirche apparently is my sister{#ch14_3_c_604_1}"
     new "キュルケは俺の妹だったらしい"
 

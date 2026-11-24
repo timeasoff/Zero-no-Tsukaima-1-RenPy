@@ -137,7 +137,7 @@ label ch14_3_scene_599:
     # サイト：（急がないと……。
     s "(Hurry… Kirche…){#ch14_s_085}"
 
-    # 【移動】廊下/表通り/裏通り → 600/601/602 → extra 1489/1490/1491
+    # 【移動】廊下/表通り/裏通り/城前 → 600/601/602/603 → extra 1489/1490/1491/1492
     # (пустые стабы 600–603 из источника сохранены как узлы перехода)
     menu:
         "Corridor{#ch14_3_c_599_1}":
@@ -146,6 +146,8 @@ label ch14_3_scene_599:
             jump ch14_3_scene_601
         "The back alley{#ch14_3_c_599_3}":
             jump ch14_3_scene_602
+        "In front of the castle{#ch14_3_c_599_4}":
+            jump ch14_3_scene_603
 
     stop sound
     # [BGM      bgm      stop=1000]

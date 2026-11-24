@@ -9,6 +9,9 @@ translate russian strings:
     old "The back alley{#ch14_3_c_599_3}"
     new "Задний переулок"
 
+    old "In front of the castle{#ch14_3_c_599_4}"
+    new "Перед замком"
+
     old "Kirche apparently is my sister{#ch14_3_c_604_1}"
     new "Кирке, оказывается, моя сестра"
 

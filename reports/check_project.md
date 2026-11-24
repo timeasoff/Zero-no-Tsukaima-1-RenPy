@@ -283,7 +283,7 @@
 - I1 ch10: 530 script strings > 492 source talk
 - I1 ch12: 466 script strings > 450 source talk
 - I1 ch13: 424 script strings > 396 source talk
-- I1 ch14: 468 script strings > 444 source talk
+- I1 ch14: 469 script strings > 444 source talk
 - I1 ch15: 424 script strings > 407 source talk
 - I1 ch16: 142 script strings > 138 source talk
 - I1 ch17: 301 script strings > 282 source talk
@@ -306,5 +306,5 @@
 - I1 ch11: strings=438 source_talk=618 (gap expected)
 - I1 ch20: strings=162 source_talk=162
 - image map: ids=313 named=149 open=164 | placeholders=1498 in 85 file(s)
-- labels=1550 rpy=238 strings(strict=18299) tl_old=japanese:18798,russian:18825
+- labels=1550 rpy=238 strings(strict=18300) tl_old=japanese:18799,russian:18826
 
