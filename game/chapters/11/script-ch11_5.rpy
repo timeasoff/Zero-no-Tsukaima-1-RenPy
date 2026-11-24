@@ -13,15 +13,17 @@ label date_haruna_ch11:
     # (chapter_91). Выбор слота/сцены — tndl_call_extra(), 18+18 входов.
     # Шаблон гейта — ch1_10:18.
     if zero_tundele < 40:
-        $ tndl_call_extra(True, zero_tun_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch12
     if zero_tundele >= 211:
-        $ zero_tndl_no = tndl_pick(zero_dele_event)
-        $ tndl_call_extra(False, zero_dele_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
-        jump ch12
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch12
 
 label ch11_5_s1179:
     # ==== SCENE 1179 ====

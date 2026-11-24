@@ -799,15 +799,17 @@ label ch10_2:
         # Выбор слота/сцены — tndl_call_extra() (sympathy.rpy:tndl_scene_label),
         # все 18 тундэре + 18 дэре входов доступны. Шаблон гейта — ch1_10:18.
         if zero_tundele < 40:
-            $ tndl_call_extra(True, zero_tun_event)
-            $ fade_fx("black")
-            stop music fadeout 1.0
+            $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+            if tndl_shown:
+                $ fade_fx("black")
+                stop music fadeout 1.0
+                jump ch11
         if zero_tundele >= 211:
-            $ zero_tndl_no = tndl_pick(zero_dele_event)
-            $ tndl_call_extra(False, zero_dele_event)
-            $ fade_fx("black")
-            stop music fadeout 1.0
-            jump ch11
+            $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+            if tndl_shown:
+                $ fade_fx("black")
+                stop music fadeout 1.0
+                jump ch11
         # 【デート】ハルナ → scene 1174 (date_haruna_ch10 в script-ch10_3.rpy)
         # dateItem-выбор: portrait_choice вызывает target через call,
         # date_haruna_ch10 заканчивается return → управление возвращается сюда.

@@ -55,15 +55,17 @@ label ch5_10_date_menu:
     # 90/91 — обязательный следующий шаг (reports/translation_plan.md).
     # Тундэре-ветка (PS2 date(): zero_tundele < 40 → getTunScene()).
     if zero_tundele < 40:
-        $ tndl_call_extra(True, zero_tun_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch5_11_scene_343
     if zero_tundele >= 211:
-        $ zero_tndl_no = tndl_pick(zero_dele_event)
-        $ tndl_call_extra(False, zero_dele_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
-        jump ch5_11_scene_343
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch5_11_scene_343
 
     if zero_route == 1:
         jump ch5_10_date_louise

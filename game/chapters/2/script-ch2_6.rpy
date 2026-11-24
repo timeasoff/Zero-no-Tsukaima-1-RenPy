@@ -227,15 +227,17 @@ label ch2_6_morning:
     # (reports/translation_plan.md).
     # Тундэре-ветка (PS2 date(): zero_tundele < 40 → getTunScene()).
     if zero_tundele < 40:
-        $ tndl_call_extra(True, zero_tun_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch3
     if zero_tundele >= 211:
-        $ zero_tndl_no = tndl_pick(zero_dele_event)
-        $ tndl_call_extra(False, zero_dele_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
-        jump ch3
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch3
 
     $ portrait_choice([
         {"char": "louise",   "text": "Go on a date with Louise",  "target": "date_louise_ch2_6"},

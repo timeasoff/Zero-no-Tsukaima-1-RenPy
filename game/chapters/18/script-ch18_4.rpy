@@ -1138,15 +1138,17 @@ label ch18_4_scene_738:
     # >= 211 → getDeleScene() (chapter_91). Канон SCENE_0003.txt:2551-2585,
     # 18+18 входов через tndl_call_extra(). Шаблон — ch1_10:18.
     if zero_tundele < 40:
-        $ tndl_call_extra(True, zero_tun_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch19
     if zero_tundele >= 211:
-        $ zero_tndl_no = tndl_pick(zero_dele_event)
-        $ tndl_call_extra(False, zero_dele_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
-        jump ch19
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch19
     $ portrait_choice([
         {"char": "louise", "text": "Go on a date with Louise", "target": "date_louise_ch18_4"},
     ])

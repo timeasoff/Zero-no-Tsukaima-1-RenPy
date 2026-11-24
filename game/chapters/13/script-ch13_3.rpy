@@ -549,15 +549,17 @@ label ch13_3_scene_577:
     # (chapter_91). Канон SCENE_0003.txt:2551-2585; выбор сцены —
     # tndl_call_extra() (sympathy.rpy), 18+18 входов. Шаблон — ch1_10:18.
     if zero_tundele < 40:
-        $ tndl_call_extra(True, zero_tun_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch14
     if zero_tundele >= 211:
-        $ zero_tndl_no = tndl_pick(zero_dele_event)
-        $ tndl_call_extra(False, zero_dele_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
-        jump ch14
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch14
     # ==== КОНЕЦ ЯДРА ГЛАВЫ 13 ====
     jump ch13_4
     return

@@ -17,18 +17,23 @@ label ch6_3:
     # тундére-блок (chapter_90, <40) не портированы → fallthrough в дату.
     # Тундэре-ветка (PS2 date(): zero_tundele < 40 → getTunScene()).
     if zero_tundele < 40:
-        $ tndl_call_extra(True, zero_tun_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            # Postdate +375 = chapter_08 core scene 375 = начало главы 7
+            # (script-ch7_1.rpy, label ch7): хук установлен при портировании
+            # части 3 главы 7 (script-ch7_3.rpy).
+            jump ch7
     if zero_tundele >= 211:
-        $ zero_tndl_no = tndl_pick(zero_dele_event)
-        $ tndl_call_extra(False, zero_dele_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
-        # Postdate +375 = chapter_08 core scene 375 = начало главы 7
-        # (script-ch7_1.rpy, label ch7): хук установлен при портировании
-        # части 3 главы 7 (script-ch7_3.rpy).
-        jump ch7
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            # Postdate +375 = chapter_08 core scene 375 = начало главы 7
+            # (script-ch7_1.rpy, label ch7): хук установлен при портировании
+            # части 3 главы 7 (script-ch7_3.rpy).
+            jump ch7
 
     jump ch6_3_s1164
 

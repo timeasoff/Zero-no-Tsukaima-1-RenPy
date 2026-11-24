@@ -705,15 +705,17 @@ label ch21_3_scene_1204:
     # (chapter_91). Канон SCENE_0003.txt:2551-2585; tndl_call_extra()
     # резолвит 18+18 входов. Шаблон — ch1_10:18.
     if zero_tundele < 40:
-        $ tndl_call_extra(True, zero_tun_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch22
     if zero_tundele >= 211:
-        $ zero_tndl_no = tndl_pick(zero_dele_event)
-        $ tndl_call_extra(False, zero_dele_event)
-        $ fade_fx("black")
-        stop music fadeout 1.0
-        jump ch22
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+        if tndl_shown:
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch22
 
     # [BG       stage    image=+19, level=200]
     $ fade_fx("hallway_down_night")
