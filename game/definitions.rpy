@@ -259,6 +259,7 @@ image s 3 shy = "chara/aislop/s 4 shy.webp"
 # ==== SE: алиасы звуков из SOUND_ID.BIN (автоматически) ====
 # Создано tools/media/insert_se_events.py — не редактировать вручную.
 # Файлы: game/audio/sfx/sfx_<ID>.ogg
+define audio.sfx_0036 = "audio/sfx/sfx_0036.ogg"
 define audio.sfx_0037 = "audio/sfx/sfx_0037.ogg"
 define audio.sfx_0039 = "audio/sfx/sfx_0039.ogg"
 define audio.sfx_0044 = "audio/sfx/sfx_0044.ogg"
@@ -280,6 +281,7 @@ define audio.sfx_0069 = "audio/sfx/sfx_0069.ogg"
 define audio.sfx_0071 = "audio/sfx/sfx_0071.ogg"
 define audio.sfx_0072 = "audio/sfx/sfx_0072.ogg"
 define audio.sfx_0075 = "audio/sfx/sfx_0075.ogg"
+define audio.sfx_0077 = "audio/sfx/sfx_0077.ogg"
 define audio.sfx_0080 = "audio/sfx/sfx_0080.ogg"
 define audio.sfx_0081 = "audio/sfx/sfx_0081.ogg"
 define audio.sfx_0082 = "audio/sfx/sfx_0082.ogg"

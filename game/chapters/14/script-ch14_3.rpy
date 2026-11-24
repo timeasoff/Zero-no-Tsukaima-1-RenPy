@@ -1096,6 +1096,8 @@ label ch14_3_scene_608:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
+    stop sound
+    stop sound
     play sound sfx_0037
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay6     x=-96, y=0]
@@ -1106,8 +1108,8 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
-    stop sound
-    stop sound
+    # stop перенесён перед play: иначе sfx_0037 заглушался до проигрывания
+    # (двойной stop из источника сохранён как комментарий)
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

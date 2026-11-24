@@ -11074,6 +11074,67 @@
         }
       ],
       "closed": "2026-11-24 18:46:21"
+    },
+    {
+      "id": "T20261124-184710-caef",
+      "created": "2026-11-24 18:47:10",
+      "request": "Независимая перепроверка порядка show_sprites и звуков/BGM субагентами",
+      "target": "extra",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Проверка 4 правок",
+          "status": "done",
+          "created": "2026-11-24 18:47:26",
+          "started": "2026-11-24 18:49:31",
+          "finished": "2026-11-24 18:52:40",
+          "session": "ses_df1c13a31ffe0Ru1BsbFRf4zwm",
+          "note": "4 правки подтверждены независимо по x из events_full, файлы не менялись",
+          "evidence": [
+            "reports/tasks/T20261124-184710-caef/S1.result.md"
+          ],
+          "manual": "Независимо проверить 4 исправления порядка спрайтов по x из events_full и решить, правильны ли они"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Скан всех частей",
+          "status": "running",
+          "created": "2026-11-24 18:47:27",
+          "started": "2026-11-24 18:49:31",
+          "finished": null,
+          "session": "ses_df1c1002effeTMqwjaOOc1y43e",
+          "note": "",
+          "evidence": [],
+          "manual": "Независимо просканировать ВСЕ части 2-28 и extra на перестановки show_sprites, найти пропущенные баги"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Проверка звуков",
+          "status": "done",
+          "created": "2026-11-24 18:47:27",
+          "started": "2026-11-24 18:49:31",
+          "finished": "2026-11-24 18:57:13",
+          "session": "ses_df1c0c577ffe2fqFQJ3ntviZHF",
+          "note": "найдены и добавлены 2 недостающих алиаса sfx_0036/0077; остальное подтверждено",
+          "evidence": [
+            "reports/tasks/T20261124-184710-caef/S3.result.md"
+          ],
+          "manual": "Независимо проверить звуки/BGM: вызовы, ID,对应关系, отсутствующие файлы"
+        }
+      ]
     }
   ]
 }

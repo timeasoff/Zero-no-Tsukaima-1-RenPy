@@ -380,6 +380,7 @@ label date_kirche_ch3_9:
     # ==== SCENE 1074 ====
     # [BG +14 (hallway)][TRANS][BGM play=+8] → t7; [lay5 +390][SE se0 play=+82
     # — SE не портируется]
+    play sound sfx_0082
     $ fade_fx("hallway", new_music="t7", sprites=("s 1",))
 
     voice "ch3.9_s_038"
