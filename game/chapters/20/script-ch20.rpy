@@ -3,6 +3,9 @@
 
 label ch20:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=34)
+    call overlay_screen("overlay", "Chapter Twenty: 'Punishment of the Little Devil'{#ch20_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_34
+    pause(2)
     $ show_sprites(None)
 
 label ch20_scene_769:

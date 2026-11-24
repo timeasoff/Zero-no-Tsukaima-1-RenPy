@@ -3,6 +3,9 @@
 
 label ch21:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=35)
+    call overlay_screen("overlay", "Chapter Twenty-One: 'Saito's Maid'{#ch21_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_35
+    pause(2)
     $ show_sprites(None)
 
 label ch21_1_scene_771:

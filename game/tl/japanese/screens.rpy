@@ -339,10 +339,10 @@ translate japanese strings:
 
     # ==== CHARACTERS DESCRIPTION
 
-    old "Magic",
+    old "Magic"
     new "魔法"
 
-    old "Attack",
+    old "Attack"
     new "攻撃"
 
     old "A maid working at Tristain Academy of Magic.\nSince she is a commoner, she cannot use magic.\nShe has feelings for Saito."

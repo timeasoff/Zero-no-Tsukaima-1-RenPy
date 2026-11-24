@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (287)
+## WARNING (292)
 
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -18,6 +18,7 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:334: Agility
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:433: Air Force
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:427: Air Needle
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:345: Attack
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:328: Attack Power
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:371: Attacks a single enemy
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:374: Attacks all enemies
@@ -76,6 +77,7 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:230: Left Trigger\nLeft Bumper
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:360: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:357: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:342: Magic
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:399: Magic Arrow
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:405: Meteor
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:263: Music
@@ -148,6 +150,7 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:334: Agility
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:435: Air Force
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:429: Air Needle
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:345: Attack
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:328: Attack Power
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:373: Attacks a single enemy
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:376: Attacks all enemies
@@ -206,6 +209,7 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:221: Left Trigger\nLeft Bumper
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:361: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:358: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:342: Magic
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:410: Magic Arrow
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:404: Meteor
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:254: Music
@@ -276,21 +280,22 @@
 - I1 ch3: 1175 script strings > 1078 source talk
 - I1 ch4: 1143 script strings > 1072 source talk
 - I1 ch5: 1569 script strings > 1470 source talk
-- I1 ch6: 465 script strings > 431 source talk
+- I1 ch6: 466 script strings > 431 source talk
 - I1 ch7: 358 script strings > 336 source talk
 - I1 ch8: 385 script strings > 378 source talk
 - I1 ch9: 121 script strings > 120 source talk
 - I1 ch10: 530 script strings > 492 source talk
 - I1 ch12: 466 script strings > 450 source talk
-- I1 ch13: 424 script strings > 396 source talk
-- I1 ch14: 469 script strings > 444 source talk
-- I1 ch15: 424 script strings > 407 source talk
-- I1 ch16: 142 script strings > 138 source talk
-- I1 ch17: 301 script strings > 282 source talk
-- I1 ch18: 617 script strings > 589 source talk
-- I1 ch19: 387 script strings > 378 source talk
-- I1 ch21: 578 script strings > 541 source talk
-- I1 ch22: 539 script strings > 512 source talk
+- I1 ch13: 425 script strings > 396 source talk
+- I1 ch14: 470 script strings > 444 source talk
+- I1 ch15: 425 script strings > 407 source talk
+- I1 ch16: 143 script strings > 138 source talk
+- I1 ch17: 302 script strings > 282 source talk
+- I1 ch18: 618 script strings > 589 source talk
+- I1 ch19: 388 script strings > 378 source talk
+- I1 ch20: 163 script strings > 162 source talk
+- I1 ch21: 579 script strings > 541 source talk
+- I1 ch22: 540 script strings > 512 source talk
 - I1 ch23: 379 script strings > 354 source talk
 - I1 ch24: 137 script strings > 133 source talk
 - I1 ch25: 542 script strings > 507 source talk
@@ -298,13 +303,12 @@
 - I1 ch27: 362 script strings > 346 source talk
 - I1 ch28: 213 script strings > 206 source talk
 
-## INFO (7)
+## INFO (6)
 
 - speakers defined: 38
-- overlay K: max=25 used=23 next_free=26
+- overlay K: max=36 used=34 next_free=37
 - voices: refs=15801 ogg check SKIPPED (audio not installed)
 - I1 ch11: strings=438 source_talk=618 (gap expected)
-- I1 ch20: strings=162 source_talk=162
 - image map: ids=313 named=149 open=164 | placeholders=1499 in 85 file(s)
-- labels=1550 rpy=238 strings(strict=18300) tl_old=japanese:18799,russian:18826
+- labels=1550 rpy=238 strings(strict=18311) tl_old=japanese:18812,russian:18839
 

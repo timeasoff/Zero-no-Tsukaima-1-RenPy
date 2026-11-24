@@ -5,6 +5,9 @@
 
 label ch6:
     $ tndl(None)  # TNDL events_full L6 (null, старт главы)
+    # [TITLE] титульная карточка → overlay_screen (K=26)
+    call overlay_screen("overlay", "Chapter Six: 'Princess Who Left a Home'{#ch6_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_26
+    pause(2)
     # Source scene 344
     th "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
     # JA: （演劇が終わってから、かれこれ数日。爆弾使いの手がかりは依然として、得られなかった）

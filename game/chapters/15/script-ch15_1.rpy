@@ -3,6 +3,9 @@
 
 label ch15:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=29)
+    call overlay_screen("overlay", "Chapter Fifteen: 'Magic Potion'{#ch15_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_29
+    pause(2)
     $ show_sprites(None)
 
 label ch15_1_scene_619:

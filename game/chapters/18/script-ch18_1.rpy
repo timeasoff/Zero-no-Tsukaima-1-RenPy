@@ -3,6 +3,9 @@
 
 label ch18:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=32)
+    call overlay_screen("overlay", "Chapter Eighteen: 'Noble's Pride'{#ch18_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_32
+    pause(2)
     $ show_sprites(None)
 
 label ch18_1_scene_696:

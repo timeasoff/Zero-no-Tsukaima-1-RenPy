@@ -3,6 +3,9 @@
 
 label ch19:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=33)
+    call overlay_screen("overlay", "Chapter Nineteen: 'The Little Devil and Spring Breeze Concerto'{#ch19_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_33
+    pause(2)
     $ show_sprites(None)
 
 label ch19_1_scene_739:

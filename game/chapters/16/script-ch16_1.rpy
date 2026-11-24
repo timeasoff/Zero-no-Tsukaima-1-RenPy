@@ -3,6 +3,9 @@
 
 label ch16:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=30)
+    call overlay_screen("overlay", "Chapter Sixteen: 'Master of a Slight Fever'{#ch16_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_30
+    pause(2)
     $ show_sprites(None)
 
 label ch16_1_scene_660:

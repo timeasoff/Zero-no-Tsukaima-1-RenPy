@@ -163,3 +163,39 @@ translate japanese strings:
 translate japanese strings:
     old "Chapter Seven: 'The Disappointed Princess'{#ch7_title}"
     new "七章「失望のお姫さま」"
+
+# ===== missing title cards: ch6, ch13–22 (source chapter_07, chapter_14…23) =====
+# Японский заголовок дословно из [TITLE title("...")] соответствующей главы источника.
+translate japanese strings:
+    old "Chapter Six: 'Princess Who Left a Home'{#ch6_title}"
+    new "第六章「家出のお姫さま」"
+
+    old "Chapter Thirteen: 'Flame Premonition'{#ch13_title}"
+    new "第十三章「炎の予感」"
+
+    old "Chapter Fourteen: 'My Older Brother'{#ch14_title}"
+    new "第十四章「私のお兄ちゃん」"
+
+    old "Chapter Fifteen: 'Magic Potion'{#ch15_title}"
+    new "第十五章「魔法の薬」"
+
+    old "Chapter Sixteen: 'Master of a Slight Fever'{#ch16_title}"
+    new "第十六章「微熱の使い手」"
+
+    old "Chapter Seventeen: 'The Queen's Decision'{#ch17_title}"
+    new "第十七章「女王の決断」"
+
+    old "Chapter Eighteen: 'Noble's Pride'{#ch18_title}"
+    new "第十八章「貴族の意地」"
+
+    old "Chapter Nineteen: 'The Little Devil and Spring Breeze Concerto'{#ch19_title}"
+    new "第十九章「小悪魔と春風の協奏曲」"
+
+    old "Chapter Twenty: 'Punishment of the Little Devil'{#ch20_title}"
+    new "第二十章「小悪魔のおしおき」"
+
+    old "Chapter Twenty-One: 'Saito's Maid'{#ch21_title}"
+    new "第二十一章「サイトのメイド」"
+
+    old "Chapter Twenty-Two: 'Iron Man of Cooking'{#ch22_title}"
+    new "第二十二章「料理の鉄人」"

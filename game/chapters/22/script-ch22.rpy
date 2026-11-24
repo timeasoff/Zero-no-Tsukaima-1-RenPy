@@ -3,6 +3,9 @@
 
 label ch22:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=36)
+    call overlay_screen("overlay", "Chapter Twenty-Two: 'Iron Man of Cooking'{#ch22_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_36
+    pause(2)
     $ show_sprites(None)
 
 label ch22_1_scene_806:

@@ -167,3 +167,38 @@ translate russian strings:
 translate russian strings:
     old "Chapter Seven: 'The Disappointed Princess'{#ch7_title}"
     new "Глава седьмая: «Разочарованная принцесса»"
+
+# ===== missing title cards: ch6, ch13–22 (source chapter_07, chapter_14…23) =====
+translate russian strings:
+    old "Chapter Six: 'Princess Who Left a Home'{#ch6_title}"
+    new "Глава шестая: «Принцесса, покинувшая дом»"
+
+    old "Chapter Thirteen: 'Flame Premonition'{#ch13_title}"
+    new "Глава тринадцатая: «Предчувствие пламени»"
+
+    old "Chapter Fourteen: 'My Older Brother'{#ch14_title}"
+    new "Глава четырнадцатая: «Мой старший брат»"
+
+    old "Chapter Fifteen: 'Magic Potion'{#ch15_title}"
+    new "Глава пятнадцатая: «Магическое зелье»"
+
+    old "Chapter Sixteen: 'Master of a Slight Fever'{#ch16_title}"
+    new "Глава шестнадцатая: «Мастер лёгкого жара»"
+
+    old "Chapter Seventeen: 'The Queen's Decision'{#ch17_title}"
+    new "Глава семнадцатая: «Решение королевы»"
+
+    old "Chapter Eighteen: 'Noble's Pride'{#ch18_title}"
+    new "Глава восемнадцатая: «Гордость аристократа»"
+
+    old "Chapter Nineteen: 'The Little Devil and Spring Breeze Concerto'{#ch19_title}"
+    new "Глава девятнадцатая: «Концерт маленькой чертовки и весеннего бриза»"
+
+    old "Chapter Twenty: 'Punishment of the Little Devil'{#ch20_title}"
+    new "Глава двадцатая: «Расплата маленькой чертовки»"
+
+    old "Chapter Twenty-One: 'Saito's Maid'{#ch21_title}"
+    new "Глава двадцать первая: «Горничная Сайто»"
+
+    old "Chapter Twenty-Two: 'Iron Man of Cooking'{#ch22_title}"
+    new "Глава двадцать вторая: «Железный человек кулинарии»"

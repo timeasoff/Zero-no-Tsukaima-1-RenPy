@@ -339,10 +339,10 @@ translate russian strings:
 
     # ==== CHARACTERS DESCRIPTION
 
-    old "Magic",
+    old "Magic"
     new "Магия"
 
-    old "Attack",
+    old "Attack"
     new "Атака"
 
 

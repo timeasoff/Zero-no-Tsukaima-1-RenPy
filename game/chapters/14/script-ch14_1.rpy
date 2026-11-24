@@ -3,6 +3,9 @@
 
 label ch14:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=28)
+    call overlay_screen("overlay", "Chapter Fourteen: 'My Older Brother'{#ch14_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_28
+    pause(2)
     $ show_sprites(None)
 
 label ch14_1_scene_578:

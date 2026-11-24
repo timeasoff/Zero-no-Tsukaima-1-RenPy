@@ -3,6 +3,9 @@
 
 label ch17:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=31)
+    call overlay_screen("overlay", "Chapter Seventeen: 'The Queen's Decision'{#ch17_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_31
+    pause(2)
     $ show_sprites(None)
 
 label ch17_1_scene_670:

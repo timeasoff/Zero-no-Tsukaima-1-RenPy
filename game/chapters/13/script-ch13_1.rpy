@@ -3,6 +3,9 @@
 
 label ch13:
     $ tndl(None)
+    # [TITLE] титульная карточка → overlay_screen (K=27)
+    call overlay_screen("overlay", "Chapter Thirteen: 'Flame Premonition'{#ch13_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_27
+    pause(2)
     $ show_sprites(None)
 
 label ch13_1_scene_549:
