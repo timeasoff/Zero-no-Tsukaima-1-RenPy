@@ -11677,7 +11677,7 @@
       "created": "2026-11-24 20:52:28",
       "request": "Портировать весь непортированный контент: меню, date-ветки, реплики, tl, голоса",
       "target": "extra",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -11967,7 +11967,90 @@
           ],
           "manual": "Проверить sp91-утечки, stub-лейблы ch7..ch18, входы extra, ch5_9, ch12, ch13 отчёты, sympathy.rpy — корректность и отсутствие регрессий."
         }
-      ]
+      ],
+      "closed": "2026-11-24 21:32:52"
+    },
+    {
+      "id": "T20261124-213431-71fe",
+      "created": "2026-11-24 21:34:31",
+      "request": "Финальная независимая перепроверка порта: все главы и extra, tl, голоса, очерёдность сцен",
+      "target": "extra",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V1 2,3,10,11,14,15",
+          "status": "done",
+          "created": "2026-11-24 21:35:53",
+          "started": "2026-11-24 21:39:21",
+          "finished": "2026-11-24 21:43:13",
+          "session": "ses_df127cb9fffeJU7m45AyyP94Ij",
+          "note": "независимая верификация завершена",
+          "evidence": [
+            "reports/tasks/T20261124-213431-71fe/S1.result.md"
+          ],
+          "manual": "Проверь, что весь новый контент этих глав портирован ПОЛНОСТЬЮ: меню, date-ветки, extra-сцены, реплики. Для каждой новой EN-строки есть old/new в tl/japanese и tl/russian, old дословно = сценарий, JA — из ps2_source. Новые voice have пару в references/voice_id_map.csv. Исправь подтверждённые пропуски."
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V2 17,18,19,21,25,extra",
+          "status": "done",
+          "created": "2026-11-24 21:35:53",
+          "started": "2026-11-24 21:39:21",
+          "finished": "2026-11-24 21:43:13",
+          "session": "ses_df12769a6ffeY3Lu86bfgUNES9",
+          "note": "независимая верификация завершена",
+          "evidence": [
+            "reports/tasks/T20261124-213431-71fe/S2.result.md"
+          ],
+          "manual": "То же для этих глав и extra: menu 713/795/922, date 1194–1198 и 1199–1203, реплики 681–683, zero_kiss в гл.19, утечки sp90/sp91, входы extra. Сверь с JA, добавь пропущенные пары old/new и голоса."
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V3 глобально",
+          "status": "done",
+          "created": "2026-11-24 21:35:53",
+          "started": "2026-11-24 21:39:21",
+          "finished": "2026-11-24 21:44:17",
+          "session": "ses_df1271112ffeUPcQDn1VJESqF3",
+          "note": "независимая верификация завершена",
+          "evidence": [
+            "reports/tasks/T20261124-213431-71fe/S3.result.md"
+          ],
+          "manual": "Прогон tools/check_project.py, tools/check_renpy_syntax.py, tools/check_typography.py (ru), tools/check_placeholders.py, audio_converter check в рабочей игре D:\\gameMake\\ZnT-1\\ZnT1, docker renpy compile. Проверь 0 висячих jump/call, 0 дублей old/new, 0 видимых '→ next scene' в EN/RU/JA, 0 voice без ogg. Исправь найденное."
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V4 покрытие source→port",
+          "status": "done",
+          "created": "2026-11-24 21:35:53",
+          "started": "2026-11-24 21:39:21",
+          "finished": "2026-11-24 21:44:17",
+          "session": "ses_df126824dffeShndUaPSQtXwI2",
+          "note": "независимая верификация завершена",
+          "evidence": [
+            "reports/tasks/T20261124-213431-71fe/S4.result.md"
+          ],
+          "manual": "Сравни ps2_source/chapters/*.txt (все 32 главы) с game/chapters/**/*.rpy по числу сцен и событий '→ next scene'. Найди главы/сцены, которых нет в порте или где адресат перехода неверен. Отличи непортированный контент от осознанных адаптаций (по reports/translation_plan.md и reports/scene_audit_*.md)."
+        }
+      ],
+      "closed": "2026-11-24 21:45:55"
     }
   ]
 }

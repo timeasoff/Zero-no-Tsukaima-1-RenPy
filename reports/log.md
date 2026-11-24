@@ -7152,3 +7152,18 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   audio_converter: 15718 ogg / 0 pending, docker renpy compile RC=0.
   RECORD: reports/tasks/T20261124-205228-cf07/{S1..S16}.result.md,
   reports/ch<N>/*.md, reports/translation_plan.md.
+
+- Финальная независимая верификация порта (2026-11-24): задача
+  T20261124-213431-71fe, 4 субагента со свежим контекстом, 0 правок.
+  V1: 594 новых EN-строк, 473 голоса в гл.2/3/10/11/14/15 — все old/new
+  в обоих tl, JA сверен с ps2_source, расхождений 0.
+  V2: menu 713/795/922, date 1194-1198/1199-1203, zero_kiss гл.19,
+  sp90/sp91 (0 видимых next scene), 18 входов extra — всё на месте.
+  V3: check_project errors=0, syntax OK, typography OK, placeholders OK,
+  audio_converter 15718/15718 ogg, docker compile RC=0, 0 висячих
+  jump/call, 0 дублей old, 0 voice без ogg.
+  V4: все 32 исходные главы против 134 .rpy — ERROR нет, 1402 события
+  next scene covered; пропуски классифицированы PRESERVED — FUNCTIONAL.
+  OPEN: sp_l1.rpy 77 голосов без пар в манифесте; [NO JA] в ch10_2;
+  дубль тега ch10_s_119; W1 stale old=288, W2=107, W6 id(90).
+  RECORD: reports/tasks/T20261124-213431-71fe/{V1..V4}.result.md.

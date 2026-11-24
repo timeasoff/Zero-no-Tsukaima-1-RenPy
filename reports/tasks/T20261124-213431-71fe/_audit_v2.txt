@@ -1,0 +1,161 @@
+=== V1 CORRECTED AUDIT OF NEW CONTENT (commit 8f6f70a), chapters [2, 3, 10, 11, 14, 15] ===
+added rpy lines=2600, added tagged strings=594, added voice lines=473, added labels=96
+tl duplicate old keys: ja=0 ru=0
+
+--- A. missing old/new pair for new EN strings ---
+total=0
+
+--- B. duplicate old key for new EN string ---
+total=0
+
+--- C. JA tl new vs script JA comment (new strings) ---
+total=0
+
+--- D. JA tl new not found in source (new strings) ---
+total=0
+
+--- E. new voice name/id problems ---
+total=0 (checked 473 new voices)
+
+--- F. duplicate tag among added strings ---
+total=0
+
+--- G. counts (tags, voices) per file ---
+2 script-ch2_1.rpy: tags=5 voices=103
+2 script-ch2_2.rpy: tags=4 voices=138
+2 script-ch2_3.rpy: tags=14 voices=126
+2 script-ch2_4.rpy: tags=23 voices=135
+2 script-ch2_4b.rpy: tags=7 voices=93
+2 script-ch2_4c.rpy: tags=33 voices=117
+2 script-ch2_5.rpy: tags=15 voices=100
+2 script-ch2_5b.rpy: tags=34 voices=113
+2 script-ch2_6.rpy: tags=7 voices=123
+2 script-ch2_7.rpy: tags=21 voices=119
+2 script-ch2_8.rpy: tags=10 voices=114
+3 script-ch3_1.rpy: tags=15 voices=96
+3 script-ch3_2.rpy: tags=13 voices=90
+3 script-ch3_3.rpy: tags=34 voices=132
+3 script-ch3_4.rpy: tags=13 voices=93
+3 script-ch3_5.rpy: tags=33 voices=181
+3 script-ch3_6.rpy: tags=22 voices=93
+3 script-ch3_7.rpy: tags=21 voices=112
+3 script-ch3_8.rpy: tags=20 voices=103
+3 script-ch3_9.rpy: tags=27 voices=114
+10 script-ch10_1.rpy: tags=184 voices=144
+10 script-ch10_2.rpy: tags=145 voices=121
+10 script-ch10_3.rpy: tags=195 voices=149
+11 extra/script-ch11_extra.rpy: tags=221 voices=192
+11 script-ch11_1.rpy: tags=40 voices=32
+11 script-ch11_2.rpy: tags=81 voices=77
+11 script-ch11_3.rpy: tags=165 voices=126
+11 script-ch11_4.rpy: tags=82 voices=65
+11 script-ch11_5.rpy: tags=67 voices=57
+14 script-ch14.rpy: tags=0 voices=0
+14 script-ch14_1.rpy: tags=144 voices=118
+14 script-ch14_2.rpy: tags=35 voices=35
+14 script-ch14_3.rpy: tags=101 voices=90
+14 script-ch14_4.rpy: tags=188 voices=148
+15 script-ch15.rpy: tags=0 voices=0
+15 script-ch15_1.rpy: tags=127 voices=117
+15 script-ch15_2.rpy: tags=133 voices=128
+15 script-ch15_3.rpy: tags=93 voices=87
+15 script-ch15_4.rpy: tags=71 voices=64
+
+--- H. added labels ---
+('ch10_3', 'game/chapters/10/script-ch10_3.rpy', 15)
+('ch10_446_map', 'game/chapters/10/script-ch10_3.rpy', 20)
+('ch10_446_leave', 'game/chapters/10/script-ch10_3.rpy', 32)
+('ch10_loc_library', 'game/chapters/10/script-ch10_3.rpy', 38)
+('ch10_447', 'game/chapters/10/script-ch10_3.rpy', 41)
+('ch10_loc_office', 'game/chapters/10/script-ch10_3.rpy', 49)
+('ch10_448', 'game/chapters/10/script-ch10_3.rpy', 52)
+('ch10_loc_kitchen', 'game/chapters/10/script-ch10_3.rpy', 59)
+('ch10_449', 'game/chapters/10/script-ch10_3.rpy', 62)
+('ch10_loc_corridor', 'game/chapters/10/script-ch10_3.rpy', 69)
+('ch10_450', 'game/chapters/10/script-ch10_3.rpy', 72)
+('ch10_1449', 'game/chapters/10/script-ch10_3.rpy', 79)
+('ch10_1450', 'game/chapters/10/script-ch10_3.rpy', 114)
+('ch10_1451', 'game/chapters/10/script-ch10_3.rpy', 139)
+('ch10_1452', 'game/chapters/10/script-ch10_3.rpy', 162)
+('ch10_1453', 'game/chapters/10/script-ch10_3.rpy', 190)
+('ch10_1454', 'game/chapters/10/script-ch10_3.rpy', 217)
+('ch10_1455', 'game/chapters/10/script-ch10_3.rpy', 276)
+('ch10_1456', 'game/chapters/10/script-ch10_3.rpy', 303)
+('ch10_1457', 'game/chapters/10/script-ch10_3.rpy', 337)
+('ch10_1458', 'game/chapters/10/script-ch10_3.rpy', 381)
+('ch10_1459', 'game/chapters/10/script-ch10_3.rpy', 394)
+('ch10_1460', 'game/chapters/10/script-ch10_3.rpy', 455)
+('ch10_1461', 'game/chapters/10/script-ch10_3.rpy', 489)
+('ch10_1462', 'game/chapters/10/script-ch10_3.rpy', 510)
+('ch10_1463', 'game/chapters/10/script-ch10_3.rpy', 542)
+('ch10_1464', 'game/chapters/10/script-ch10_3.rpy', 599)
+('ch10_1465', 'game/chapters/10/script-ch10_3.rpy', 640)
+('ch10_1466', 'game/chapters/10/script-ch10_3.rpy', 662)
+('ch10_1467', 'game/chapters/10/script-ch10_3.rpy', 700)
+('ch10_1468', 'game/chapters/10/script-ch10_3.rpy', 721)
+('date_haruna_ch10', 'game/chapters/10/script-ch10_3.rpy', 756)
+('ch10_1175', 'game/chapters/10/script-ch10_3.rpy', 861)
+('ch10_1176', 'game/chapters/10/script-ch10_3.rpy', 890)
+('ch10_1177', 'game/chapters/10/script-ch10_3.rpy', 912)
+('ch10_1178', 'game/chapters/10/script-ch10_3.rpy', 934)
+('ch11_1_scene_468', 'game/chapters/11/script-ch11_1.rpy', 152)
+('ch11_1_scene_469', 'game/chapters/11/script-ch11_1.rpy', 179)
+('ch11_1_scene_470', 'game/chapters/11/script-ch11_1.rpy', 208)
+('ch11_1_scene_471', 'game/chapters/11/script-ch11_1.rpy', 241)
+('date_haruna_ch11', 'game/chapters/11/script-ch11_5.rpy', 9)
+('ch11_5_s1179', 'game/chapters/11/script-ch11_5.rpy', 11)
+('ch11_5_s1180', 'game/chapters/11/script-ch11_5.rpy', 127)
+('ch11_5_s1181', 'game/chapters/11/script-ch11_5.rpy', 141)
+('ch11_5_s1182', 'game/chapters/11/script-ch11_5.rpy', 153)
+('ch11_5_s1183', 'game/chapters/11/script-ch11_5.rpy', 169)
+('ch14_4_scene_1492', 'game/chapters/14/script-ch14_4.rpy', 863)
+('ch14_4_scene_1189', 'game/chapters/14/script-ch14_4.rpy', 900)
+('ch14_4_scene_1190', 'game/chapters/14/script-ch14_4.rpy', 979)
+('ch14_4_scene_1191', 'game/chapters/14/script-ch14_4.rpy', 1006)
+('ch14_4_scene_1192', 'game/chapters/14/script-ch14_4.rpy', 1041)
+('ch14_4_scene_1193', 'game/chapters/14/script-ch14_4.rpy', 1090)
+('ch3_8_214', 'game/chapters/3/script-ch3_8.rpy', 447)
+('ch3_8_215', 'game/chapters/3/script-ch3_8.rpy', 459)
+('ch3_8_216', 'game/chapters/3/script-ch3_8.rpy', 469)
+('ch3_8_217', 'game/chapters/3/script-ch3_8.rpy', 479)
+('ch3_8_218', 'game/chapters/3/script-ch3_8.rpy', 489)
+('ch11_x_1876', 'game/chapters/extra/script-ch11_extra.rpy', 12)
+('ch11_x_1877', 'game/chapters/extra/script-ch11_extra.rpy', 59)
+('ch11_x_1878', 'game/chapters/extra/script-ch11_extra.rpy', 65)
+('ch11_x_1879', 'game/chapters/extra/script-ch11_extra.rpy', 71)
+('ch11_x_1880', 'game/chapters/extra/script-ch11_extra.rpy', 79)
+('ch11_x_1881', 'game/chapters/extra/script-ch11_extra.rpy', 110)
+('ch11_x_1882', 'game/chapters/extra/script-ch11_extra.rpy', 152)
+('ch11_x_1883', 'game/chapters/extra/script-ch11_extra.rpy', 163)
+('ch11_x_1884', 'game/chapters/extra/script-ch11_extra.rpy', 178)
+('ch11_x_1885', 'game/chapters/extra/script-ch11_extra.rpy', 187)
+('ch11_x_1886', 'game/chapters/extra/script-ch11_extra.rpy', 199)
+('ch11_x_1887', 'game/chapters/extra/script-ch11_extra.rpy', 254)
+('ch11_x_1888', 'game/chapters/extra/script-ch11_extra.rpy', 271)
+('ch11_x_1889', 'game/chapters/extra/script-ch11_extra.rpy', 292)
+('ch11_x_1890', 'game/chapters/extra/script-ch11_extra.rpy', 299)
+('ch11_x_1891', 'game/chapters/extra/script-ch11_extra.rpy', 327)
+('ch11_x_1892', 'game/chapters/extra/script-ch11_extra.rpy', 338)
+('ch11_x_1893', 'game/chapters/extra/script-ch11_extra.rpy', 349)
+('ch11_x_1894', 'game/chapters/extra/script-ch11_extra.rpy', 364)
+('ch11_x_1895', 'game/chapters/extra/script-ch11_extra.rpy', 385)
+('ch11_x_1896', 'game/chapters/extra/script-ch11_extra.rpy', 407)
+('ch11_x_1897', 'game/chapters/extra/script-ch11_extra.rpy', 420)
+('ch11_x_1898', 'game/chapters/extra/script-ch11_extra.rpy', 433)
+('ch11_x_1899', 'game/chapters/extra/script-ch11_extra.rpy', 448)
+('ch11_x_1900', 'game/chapters/extra/script-ch11_extra.rpy', 468)
+('ch11_x_1901', 'game/chapters/extra/script-ch11_extra.rpy', 498)
+('ch11_x_1902', 'game/chapters/extra/script-ch11_extra.rpy', 508)
+('ch11_x_1903', 'game/chapters/extra/script-ch11_extra.rpy', 515)
+('ch11_x_1904', 'game/chapters/extra/script-ch11_extra.rpy', 535)
+('ch11_x_1905', 'game/chapters/extra/script-ch11_extra.rpy', 541)
+('ch11_x_1906', 'game/chapters/extra/script-ch11_extra.rpy', 561)
+('ch11_x_1907', 'game/chapters/extra/script-ch11_extra.rpy', 578)
+('ch11_x_1908', 'game/chapters/extra/script-ch11_extra.rpy', 587)
+('ch11_x_1909', 'game/chapters/extra/script-ch11_extra.rpy', 604)
+('ch11_x_1910', 'game/chapters/extra/script-ch11_extra.rpy', 608)
+('ch11_x_1911', 'game/chapters/extra/script-ch11_extra.rpy', 626)
+('ch11_x_1912', 'game/chapters/extra/script-ch11_extra.rpy', 633)
+('ch11_x_1913', 'game/chapters/extra/script-ch11_extra.rpy', 644)
+('ch11_x_1914', 'game/chapters/extra/script-ch11_extra.rpy', 656)
+total=96
