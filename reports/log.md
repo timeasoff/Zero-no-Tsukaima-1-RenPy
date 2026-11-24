@@ -7062,3 +7062,17 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   ch3_5 (957/966, 1010/1034) и ch10_2 (401/423) — в источнике нет данных
   о сторонах. RECHECK: syntax OK, check_project OK, docker compile RC=0.
   RECORD: reports/sprite_order_audit.md.
+
+- Независимая перепроверка субагентами (2026-11-24): задача
+  T20261124-184710-caef, 3 субагента с fresh context.
+  S1: подтвердил 4 правки порядка спрайтов по x из events_full (файлы не менял).
+  S2: просканировал 119 .rpy (2..28 + extra), 107 исправленных строк в 10
+  файлах, финальный скан 0 reversal-пар; каноничных перестановок нет.
+  Дополнительно по его вопросу исправлены 10_2:353/379/401: h 2 -> ha 1 happy
+  (sprite_id_map: +953 = ha 1 happy, в сцене говорит Харуна).
+  S3: нашёл 2 недостающие алиасы (sfx_0036, sfx_0077) — добавлены; прочее
+  по звукам/BGM подтверждено. Ведущий добавил: ch14_3 stop перед play,
+  ch3_9:381 [SE +82] вставлен, временный файл субагента убран из git.
+  RECHECK: syntax OK, check_project OK, docker compile RC=0.
+  RECORD: reports/sprite_order_audit_s2.md,
+  reports/tasks/T20261124-184710-caef/{S1,S2,S3}.result.md.
