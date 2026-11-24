@@ -244,16 +244,18 @@ label ch21_3_scene_795:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # 【移動】タバサの部屋 → scene 588  ((0x01000000 +1493))
-    th "[Move] Tabitha's room{#ch21_th_001}"
-
     # 【移動】中庭 → scene 676  ((0x01000000 +1498))
-    th "[Move] Courtyard{#ch21_th_002}"
-
     # 【移動】ルイズの部屋 → scene 302  ((0x01000000 +1503))
-    th "[Move] Louise's room{#ch21_th_003}"
-
     # 【移動】中庭 → scene 951  ((0x01000000 +1508))
-    th "[Move] Courtyard{#ch21_th_004}"
+    menu:
+        "Tabitha's room{#ch21_3_c_795_1}":
+            jump ch21_3_scene_796
+        "Courtyard{#ch21_3_c_795_2}":
+            jump ch21_3_scene_797
+        "Louise's room{#ch21_3_c_795_3}":
+            jump ch21_3_scene_798
+        "Courtyard{#ch21_3_c_795_4}":
+            jump ch21_3_scene_799
 
 label ch21_3_scene_796:
 

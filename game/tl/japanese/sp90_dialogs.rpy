@@ -643,7 +643,7 @@ translate japanese strings:
     new "ルイズ：ま、まあ、でも、今日はこんなところでいいかしらね。"
 
     old "(Phew… I made it…){#sp90_s1557_009}"
-    new "サイト：（ほっ……。助かった……）→ next scene 1560"
+    new "サイト：（ほっ……。助かった……）"
 
     old "The wise and forgiving Louise-sama.{#sp90_s1558_002}"
     new "サイト：聡明で寛容なルイズ様です。"
@@ -1753,7 +1753,7 @@ translate japanese strings:
     new "サイト：って、なんですか！そのアブナイ笑い方っ！"
 
     old "(…Y-You've got to be kidding! Louise is in a terrible mood today!){#sp90_s1617_007}"
-    new "サイト：（……ヤ、ヤバイっ！なんか、今日のルイズのノリはぜったいまずい気がするぞぉぉっ！）→ next scene 1620"
+    new "サイト：（……ヤ、ヤバイっ！なんか、今日のルイズのノリはぜったいまずい気がするぞぉぉっ！）"
 
     old "(…I-If it fails, what'll happen?){#sp90_s1618_002}"
     new "サイト：（……し、失敗したらどうなるの？）"
@@ -1849,7 +1849,7 @@ translate japanese strings:
     new "サイト：命乞いでもなんでもいいっスっ！洒落にならないって、それはーーっ！"
 
     old "(First of all, did you already forget how you were calling me just a moment ago——!?){#sp90_s1621_008}"
-    new "サイト：（そもそも、つい最近まで自分がどう呼ばれてたのか忘れたのかよーーっ！）→ next scene 1624"
+    new "サイト：（そもそも、つい最近まで自分がどう呼ばれてたのか忘れたのかよーーっ！）"
 
     old "…{#sp90_s1622_002}"
     new "サイト：……。"
@@ -2218,7 +2218,7 @@ translate japanese strings:
     new "サイト：（……ホント。ご飯を食べるのって大変だよなあ）"
 
     old "(……Haaah. I want to go back to Japan.){#sp90_s1643_007}"
-    new "サイト：（……はぁ、日本に帰りたい）→ next scene 1644"
+    new "サイト：（……はぁ、日本に帰りたい）"
 
     old "………。……。…。{#sp90_s1644_004}"
     new "null：………。……。…。[EVENT_CG event    image=+170, level=80][TRANS trans(\"crossfade\", 1000)]"
@@ -2344,7 +2344,7 @@ translate japanese strings:
     new "サイト：ううっ。お、男の尊厳が……プライドが……。"
 
     old "(I-I feel like I've lost something important……){#sp90_s1650_006}"
-    new "サイト：（な、何か大切なものを失った気がする……）→ next scene 1652"
+    new "サイト：（な、何か大切なものを失った気がする……）"
 
     old "……Th-This is me…?{#sp90_s1651_002}"
     new "サイト：……こ、これが、ボク？"
@@ -2554,7 +2554,7 @@ translate japanese strings:
     new "ルイズ：はあ～～っ、ダメダメ……。はい、もう一度！"
 
     old "(D-Damn iiit~~!!){#sp90_s1662_011}"
-    new "サイト：（ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]→ next scene 1664"
+    new "サイト：（ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]"
 
     old "…U-Um, do you want to see, master?{#sp90_s1663_002}"
     new "サイト：……え、え～と、ご、ご主人様は見たいんですか？"

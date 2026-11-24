@@ -692,6 +692,21 @@ translate russian strings:
     old "………………{#ch3.8_null_1059}"
     new "………………"
 
+    old "Right, today I'll keep my master company for a change!{#ch3.8_th214}"
+    new "Ладно, сегодня я составлю госпоже компанию!"
+
+    old "Right, maybe I'll go see Siesta's face.{#ch3.8_th215}"
+    new "Ладно, пойду посмотрю на Сиесту."
+
+    old "Right, maybe I'll drop by Tabitha's place.{#ch3.8_th216}"
+    new "Ладно, зайду-ка я к Табите."
+
+    old "Right, maybe I'll go see Kirche's face.{#ch3.8_th217}"
+    new "Ладно, пойду посмотрю на Кирхе."
+
+    old "Right, maybe I'll ask Haruna out.{#ch3.8_th218}"
+    new "Ладно, приглашу я Харуну."
+
     old "Hmm… let's see…{#ch3.9_th_1064}"
     new "Хм-м… дай подумать…"
 

@@ -460,10 +460,9 @@ label ch11_4_scene_506:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
-    # 【デートdate】ハルナ → scene 1179 — не портируется (date-гейт, контент в game/chapters/extra/)
-    # → next scene 510 (глава 12) — date-ветка 1179 не портирована
-    jump ch12
-    # 【デートproceed】 → scene 510 — не портируется (date-гейт, контент в game/chapters/extra/)
+    # 【デート】ハルナ → scene 1179; 【デート進行】date() → scene 510
+    # Дата-ветка портирована: script-ch11_5.rpy (1179 → 1183 → ch12).
+    jump date_haruna_ch11
 label ch11_4_scene_507:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -492,10 +491,9 @@ label ch11_4_scene_507:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
-    # 【デートdate】ハルナ → scene 1179 — не портируется (date-гейт, контент в game/chapters/extra/)
-    # → next scene 510 (глава 12) — date-ветка 1179 не портирована
-    jump ch12
-    # 【デートproceed】 → scene 510 — не портируется (date-гейт, контент в game/chapters/extra/)
+    # 【デート】ハルナ → scene 1179; 【デート進行】date() → scene 510
+    # Дата-ветка портирована: script-ch11_5.rpy (1179 → 1183 → ch12).
+    jump date_haruna_ch11
 label ch11_4_scene_508:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -525,10 +523,9 @@ label ch11_4_scene_508:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
-    # 【デートdate】ハルナ → scene 1179 — не портируется (date-гейт, контент в game/chapters/extra/)
-    # → next scene 510 (глава 12) — date-ветка 1179 не портирована
-    jump ch12
-    # 【デートproceed】 → scene 510 — не портируется (date-гейт, контент в game/chapters/extra/)
+    # 【デート】ハルナ → scene 1179; 【デート進行】date() → scene 510
+    # Дата-ветка портирована: script-ch11_5.rpy (1179 → 1183 → ch12).
+    jump date_haruna_ch11
 label ch11_4_scene_509:
 
     # [SPRITE   lay1     image=+302, level=156, dir=1A]
@@ -543,10 +540,9 @@ label ch11_4_scene_509:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
-    # 【デートdate】ハルナ → scene 1179 — не портируется (date-гейт, контент в game/chapters/extra/)
-    # → next scene 510 (глава 12) — date-ветка 1179 не портирована
-    jump ch12
-    # 【デートproceed】 → scene 510 — не портируется (date-гейт, контент в game/chapters/extra/)
+    # 【デート】ハルナ → scene 1179; 【デート進行】date() → scene 510
+    # Дата-ветка портирована: script-ch11_5.rpy (1179 → 1183 → ch12).
+    jump date_haruna_ch11
     # ==== КОНЕЦ ГЛАВЫ 11, ЧАСТИ 4 ====
     jump ch12
     return

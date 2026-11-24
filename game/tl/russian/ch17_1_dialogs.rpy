@@ -420,3 +420,21 @@ translate russian strings:
     old "…{#ch17_l_028}"
     new "…"
 
+    old "Princess, is there anything we can do…?{#ch17_s_083}"
+    new "Принцесса, чем мы можем помочь…?"
+
+    old "Yes! Please, give us an order too!{#ch17_l_061}"
+    new "Да! Дайте и нам какое-нибудь задание!"
+
+    old "Louise, what will you do? I'll follow you, whatever you decide.{#ch17_s_084}"
+    new "Луиза, что ты решишь? Я последую за тобой."
+
+    old "Hmm… What should we do…?{#ch17_l_062}"
+    new "Так… Что же нам делать…?"
+
+    old "The academy's in danger! We have to get back, quickly!{#ch17_s_085}"
+    new "Академия в опасности! Надо срочно возвращаться!"
+
+    old "Y-Yes. We'll leave this to the military and head for the academy…{#ch17_l_063}"
+    new "Д-Да. Оставим это военным, а сами отправимся в академию…"
+

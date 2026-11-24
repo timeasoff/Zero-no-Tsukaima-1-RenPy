@@ -329,17 +329,18 @@ label ch25_2_scene_922:
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
-    # 【移動】劇場 → scene 599  ((0x01000000 +1513))
-    th "[Move] Theater{#ch25_th_002}"
-
-    # 【移動】表通り → scene 599  ((0x01000000 +1518))
-    th "[Move] Main street{#ch25_th_003}"
-
-    # 【移動】裏通り → scene 599  ((0x01000000 +1523))
-    th "[Move] Back street{#ch25_th_004}"
-
-    # 【移動】街道 → scene 599  ((0x01000000 +1528))
-    th "[Move] Highway{#ch25_th_005}"
+    # 【移動】 карта сцены 922 (moveInit → сцена 927): 4 пункта из source / events_full.
+    # 劇場 → 1513 (via ch25_4), 表通り → 1518, 裏通り → 1523, 街道 → 1528.
+    # Возврат из date-событий ch25_4 → ch25_2_scene_927 (move(): back() в source).
+    menu:
+        "Theater{#ch25_2_c_922_1}":
+            jump ch25_2_scene_923
+        "Main street{#ch25_2_c_922_2}":
+            jump ch25_2_scene_924
+        "Back street{#ch25_2_c_922_3}":
+            jump ch25_2_scene_925
+        "Highway{#ch25_2_c_922_4}":
+            jump ch25_2_scene_926
 
 label ch25_2_scene_923:
 

@@ -952,6 +952,14 @@ label ch17_1_scene_681:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
+    # サイト：お姫さま、俺達にできることは……。  [voice 11737]
+    voice "ch17_s_083"
+    s "Princess, is there anything we can do…?{#ch17_s_083}"
+
+    # ルイズ：そうです、わたし達にも何かご命令を！  [voice 6287]
+    voice "ch17_l_061"
+    l "Yes! Please, give us an order too!{#ch17_l_061}"
+
     # [SPRITE   lay5     hide]
     # → next scene 684
     jump ch17_2
@@ -973,7 +981,17 @@ label ch17_1_scene_682:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
+    # サイト：ルイズ、どうする？
+    # 俺はルイズに従うよ。  [voice 11738]
+    voice "ch17_s_084"
+    s "Louise, what will you do? I'll follow you, whatever you decide.{#ch17_s_084}"
+
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
+    # ルイズ：そうね……。
+    # どうしたらいいのかしら……。  [voice 6288]
+    voice "ch17_l_062"
+    l "Hmm… What should we do…?{#ch17_l_062}"
+
     # [SPRITE   lay5     hide]
     # → next scene 684
     jump ch17_2
@@ -995,6 +1013,17 @@ label ch17_1_scene_683:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
+    # サイト：学院が危ない！
+    # 急いで戻らなきゃ！  [voice 11739]
+    voice "ch17_s_085"
+    s "The academy's in danger! We have to get back, quickly!{#ch17_s_085}"
+
+    # ルイズ：そ、そうね。
+    # ここは軍の方達に任せて、
+    # わたし達は学院に……。  [voice 6289]
+    voice "ch17_l_063"
+    l "Y-Yes. We'll leave this to the military and head for the academy…{#ch17_l_063}"
+
     # [SPRITE   lay5     hide]
     # → next scene 684
     jump ch17_2

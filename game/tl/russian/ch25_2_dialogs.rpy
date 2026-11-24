@@ -171,18 +171,6 @@ translate russian strings:
     old "Um…{#ch25_s_098}"
     new "Э-Э…"
 
-    old "[Move] Theater{#ch25_th_002}"
-    new "[Переход] Театр"
-
-    old "[Move] Main street{#ch25_th_003}"
-    new "[Переход] Главная улица"
-
-    old "[Move] Back street{#ch25_th_004}"
-    new "[Переход] Задняя улица"
-
-    old "[Move] Highway{#ch25_th_005}"
-    new "[Переход] Большая дорога"
-
     old "Heh heh. You both seem to be enjoying yourselves, darling and Tabitha.{#ch25_k_020}"
     new "Хи-хи. Вы оба вроде весело проводите время, дорогой и Табита."
 

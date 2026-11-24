@@ -49,6 +49,9 @@ label ch14_2_scene_1485:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    # → next scene 1485 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
+    jump ch14_1_scene_593
+
 label ch14_2_scene_1486:
 
     # [BG       stage    image=+40, level=200]
@@ -105,6 +108,9 @@ label ch14_2_scene_1486:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    # → next scene 1486 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
+    jump ch14_1_scene_593
+
 label ch14_2_scene_1487:
 
     # [BG       stage    image=+49, level=200]
@@ -153,6 +159,9 @@ label ch14_2_scene_1487:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    # → next scene 1487 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
+    jump ch14_1_scene_593
+
 label ch14_2_scene_1488:
 
     # [BG       stage    image=+60, level=200]
@@ -235,6 +244,9 @@ label ch14_2_scene_1488:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    # → next scene 1488 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
+    jump ch14_1_scene_593
+
     # [BG       stage    image=+64, level=200]
     $ fade_fx("id(64)")
     # [TRANS trans("crossfade", 1000)]

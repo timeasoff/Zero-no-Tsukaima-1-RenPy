@@ -5,6 +5,15 @@ label ch15_3:
     $ tndl(None)
     $ show_sprites(None)
 
+    # 【選択肢】 сцена 642 (events_full: selectItem → 643/644/645)
+    menu:
+        "Even so, we have no choice but to do it, huh.{#ch15_3_c_642_1}":
+            jump ch15_3_scene_643
+        "Maybe we shouldn't use Void after all.{#ch15_3_c_642_2}":
+            jump ch15_3_scene_644
+        "Can't Guiche take Kirche's place… no, right?{#ch15_3_c_642_3}":
+            jump ch15_3_scene_645
+
 label ch15_3_scene_643:
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]

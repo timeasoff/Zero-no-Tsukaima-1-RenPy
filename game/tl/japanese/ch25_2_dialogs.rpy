@@ -171,18 +171,6 @@ translate japanese strings:
     old "Um…{#ch25_s_098}"
     new "サイト：えーと……。"
 
-    old "[Move] Theater{#ch25_th_002}"
-    new "【移動】劇場 → scene 599  ((0x01000000 +1513))"
-
-    old "[Move] Main street{#ch25_th_003}"
-    new "【移動】表通り → scene 599  ((0x01000000 +1518))"
-
-    old "[Move] Back street{#ch25_th_004}"
-    new "【移動】裏通り → scene 599  ((0x01000000 +1523))"
-
-    old "[Move] Highway{#ch25_th_005}"
-    new "【移動】街道 → scene 599  ((0x01000000 +1528))"
-
     old "Heh heh. You both seem to be enjoying yourselves, darling and Tabitha.{#ch25_k_020}"
     new "キュルケ：むふふ。結構楽しそうね、ダーリンもタバサも。"
 

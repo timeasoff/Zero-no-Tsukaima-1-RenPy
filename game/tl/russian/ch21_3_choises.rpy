@@ -9,6 +9,18 @@ translate russian strings:
     old "Me{#ch21_3_c_791_3}"
     new "Я"
 
+    old "Tabitha's room{#ch21_3_c_795_1}"
+    new "Комната Табасы"
+
+    old "Courtyard{#ch21_3_c_795_2}"
+    new "Двор"
+
+    old "Louise's room{#ch21_3_c_795_3}"
+    new "Комната Луизы"
+
+    old "Courtyard{#ch21_3_c_795_4}"
+    new "Двор"
+
     old "About the cooking contest{#ch21_3_c_800_1}"
     new "О кулинарном бое"
 

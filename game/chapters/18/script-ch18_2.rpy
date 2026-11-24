@@ -1158,6 +1158,15 @@ label ch18_2_scene_713:
     voice "ch18_k_035"
     k "Now go. And bring reinforcements quickly to help us, my darling.{#ch18_k_035}"
 
+    # 【選択肢】すぐに助けに戻るからな！/でも、俺……/お、俺もここに残って戦う！ → 714/715/716
+    menu:
+        "I'll come back to help right away!{#ch18_2_c_713_1}":
+            jump ch18_3_scene_714
+        "But I…{#ch18_2_c_713_2}":
+            jump ch18_3_scene_715
+        "I'll stay here and fight too!{#ch18_2_c_713_3}":
+            jump ch18_3_scene_716
+
     # ==== КОНЕЦ ЧАСТИ 2 ====
     jump ch18_3
     return

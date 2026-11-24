@@ -768,8 +768,8 @@ translate russian strings:
     old "A-Ahahaha. Maybe so…{#sp91_s1737_004}"
     new "А-Ахахаха. Может, и так…"
 
-    old "(Cooking, my eye… This is practically a weapon…) → next scene 1740{#sp91_s1737_005}"
-    new "Готовка… это уже не еда, а оружие какое-то… → next scene 1740"
+    old "(Cooking, my eye… This is practically a weapon…){#sp91_s1737_005}"
+    new "Готовка… это уже не еда, а оружие какое-то…"
 
     old "Somehow, I got teary-eyed…{#sp91_s1738_002}"
     new "Кажется, у меня выступили слёзы…"
@@ -2688,8 +2688,8 @@ translate russian strings:
     old "Keep striving like that from now on, too.{#sp91_s1833_017}"
     new "И впредь старайся так же."
 
-    old "Somehow, it's all rather complicated… → next scene 1836{#sp91_s1833_018}"
-    new "Как-то… сложно… → next scene 1836"
+    old "Somehow, it's all rather complicated…{#sp91_s1833_018}"
+    new "Как-то… сложно…"
 
     old "For now, just wing it… but what does that even look like?!{#sp91_s1834_002}"
     new "Для начала просто как-нибудь… но как это вообще сделать?!"
@@ -2796,8 +2796,8 @@ translate russian strings:
     old "I mean, I bite this end, and you… from that end, that…{#sp91_s1838_004}"
     new "Я же говорю, я беру этот конец, а ты… с того конца, это…"
 
-    old "N-No way——! → next scene 1840{#sp91_s1838_005}"
-    new "Н-Нет же——! → next scene 1840"
+    old "N-No way——!{#sp91_s1838_005}"
+    new "Н-Нет же——!"
 
     old "Surely not… with your foot?{#sp91_s1839_002}"
     new "Неужели… ногой?"

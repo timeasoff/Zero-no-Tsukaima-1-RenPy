@@ -558,16 +558,17 @@ label ch14_1_scene_588:
     voice "ch14_s_042"
     s "Please. Listen to people.{#ch14_s_042}"
 
-    # 【移動】 → extra 1485/1486/1487/1488
+    # 【移動】城前/表通り/裏通り/街道 → 589/590/591/592 → extra 1485/1486/1487/1488
+    # (пустые стабы 589–592 из источника сохранены как узлы перехода)
     menu:
         "In front of the castle{#ch14_1_c_588_1}":
-            jump ch14_2_scene_1485
+            jump ch14_1_scene_589
         "The main street{#ch14_1_c_588_2}":
-            jump ch14_2_scene_1486
+            jump ch14_1_scene_590
         "The back alley{#ch14_1_c_588_3}":
-            jump ch14_2_scene_1487
+            jump ch14_1_scene_591
         "The street{#ch14_1_c_588_4}":
-            jump ch14_2_scene_1488
+            jump ch14_1_scene_592
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -588,6 +589,9 @@ label ch14_1_scene_589:
     stop music fadeout 1.0
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
+    # → next scene 1485
+    jump ch14_2_scene_1485
+
 label ch14_1_scene_590:
 
     # [BG       stage    image=+60, hide, level=10]
@@ -600,6 +604,9 @@ label ch14_1_scene_590:
     stop music fadeout 1.0
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
+    # → next scene 1486
+    jump ch14_2_scene_1486
+
 label ch14_1_scene_591:
 
     # [BG       stage    image=+60, hide, level=10]
@@ -612,6 +619,9 @@ label ch14_1_scene_591:
     stop music fadeout 1.0
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
+    # → next scene 1487
+    jump ch14_2_scene_1487
+
 label ch14_1_scene_592:
 
     # [BG       stage    image=+60, hide, level=10]
@@ -624,6 +634,9 @@ label ch14_1_scene_592:
     stop music fadeout 1.0
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
+    # → next scene 1488
+    jump ch14_2_scene_1488
+
 label ch14_1_scene_593:
 
     # [BG       stage    image=+60, level=200]
@@ -1017,8 +1030,8 @@ label ch14_1_scene_598:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
-    # → next scene 599
-    jump ch14_2
+    # → next scene 599 (часть 3); прямой переход в ch14_2 зациклил бы 593–598
+    jump ch14_3
 
     # ==== КОНЕЦ ЧАСТИ 1 ====
     jump ch14_2

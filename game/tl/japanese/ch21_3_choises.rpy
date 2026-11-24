@@ -9,6 +9,18 @@ translate japanese strings:
     old "Me{#ch21_3_c_791_3}"
     new "俺"
 
+    old "Tabitha's room{#ch21_3_c_795_1}"
+    new "タバサの部屋"
+
+    old "Courtyard{#ch21_3_c_795_2}"
+    new "中庭"
+
+    old "Louise's room{#ch21_3_c_795_3}"
+    new "ルイズの部屋"
+
+    old "Courtyard{#ch21_3_c_795_4}"
+    new "中庭"
+
     old "About the cooking contest{#ch21_3_c_800_1}"
     new "料理対決について"
 

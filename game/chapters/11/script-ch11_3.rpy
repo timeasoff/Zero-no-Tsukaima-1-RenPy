@@ -404,6 +404,14 @@ label ch11_3_scene_483:
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
+    # 【移動】表通り → 1895; 裏通り → 1900; 街道 → 1905; 劇場 → 1910
+    # (только events_full; sprite_choice вызывает лейбл через renpy.call → return)
+    $ sprite_choice([
+        {"text": "Main street{#ch11_map_483_1}", "target": "ch11_x_1895"},
+        {"text": "Back alley{#ch11_map_483_2}",  "target": "ch11_x_1900"},
+        {"text": "Highway{#ch11_map_483_3}",     "target": "ch11_x_1905"},
+        {"text": "Theater{#ch11_map_483_4}",     "target": "ch11_x_1910"},
+    ], music=None)
 label ch11_3_scene_484:
 
     # [BGM      bgm      play=+27]

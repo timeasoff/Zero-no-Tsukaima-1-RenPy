@@ -713,7 +713,9 @@ label ch12_1_scene_518:
         jump ch12_1_scene_519
     jump ch12_1_scene_520
 
-    # checkKiss(): ветка 519/520. Флаг поцелуя не портирован — идём по ветке без поцелуя (520).
+    # checkKiss(): ветка 519/520. Флаг портирован: check_kiss() определена в
+    # game/scripts/features/sympathy.rpy:701 (zero_kiss = 0 при zero_tundele_count >= 4,
+    # иначе 1). events_full SCENE 0518: next(519, zero_kiss) / next(520, !zero_kiss).
 label ch12_1_scene_519:
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]

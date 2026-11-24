@@ -1,5 +1,9 @@
 # Chapter 5, part 9: Haruna scenes 1154-1158 and Henrietta scenes 1159-1163.
 # Source: chapter_06_本当の想い.txt and events_full; scene 342 continues in S10.
+#
+# Единая точка входа для рутов 5 (Анриетта) и 6/else (Харуна): сюда ведут
+# `elif zero_route == 5` / `else` из ch5_7 (сцена 341). Мёртвым диспетчером
+# больше не является; QA-тесткейсы route_dispatcher_ch5_9_* вызывают его напрямую.
 
 label ch5_9:
     if zero_route == 5:

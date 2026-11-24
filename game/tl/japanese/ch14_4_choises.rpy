@@ -18,3 +18,12 @@ translate japanese strings:
     old "Jealous of Tabitha{#ch14_4_c_614_3}"
     new "タバサにヤキモチ"
 
+    old "Gladly{#ch14_4_c_1189_1}"
+    new "大歓迎"
+
+    old "…Well, all right{#ch14_4_c_1189_2}"
+    new "……はぁ、仕方ないか"
+
+    old "N-No, absolutely not!{#ch14_4_c_1189_3}"
+    new "ぜ、絶対ダメ！"
+

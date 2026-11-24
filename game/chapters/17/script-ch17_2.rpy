@@ -590,6 +590,342 @@ label ch17_2_scene_695:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
+    # 【デート】ルイズ → scene 1194
+    # 【デート進行】 → scene 696 (= глава 18)
+    # Текст пунктов — адаптация интерфейса: в PS2 dateItem задаёт только girl
+    # и сцену, подписей пунктов в источнике нет (см. reports/log.md).
+    menu:
+        "Stay up a little longer with Louise{#ch17_3_c_695_1}":
+            jump date_louise_ch17_3
+        "Go to sleep{#ch17_3_c_695_2}":
+            jump ch18
+
+# ==== extra: дата-ветка 【デート】ルイズ — сцены 1194–1198 ====
+label date_louise_ch17_3:
+
+    # ==== SCENE 1194 ====
+    # [BG       stage    image=+70, level=200]
+    $ fade_fx("id(70)")
+    # [TRANS trans("crossfade", 1000)]
+    # [BGM      bgm      play=+12]
+    play music t11 fadein 1.0
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # [SE       se0      play=+82]
+    play sound sfx_0082
+    # サイト：（こんな時間に誰だろう……）
+    th "(Who could it be at this hour…){#ch17.3_th_001}"
+
+    # [SE       se0      play=+57]
+    play sound sfx_0057
+    # サイト：はーい。
+    # って、ルイズ、またお前かよ。  [voice 8882]
+    voice "ch17.3_s_001"
+    s "Coming… Oh. It's you again, Louise.{#ch17.3_s_001}"
+
+    # [SPRITE   lay5     x=224, y=0]
+    # [SPRITE   lay1     image=+324, level=160, dir=1C]
+    # ルイズ：またお前かよって何よ。
+    # わたしが来ちゃ悪いの？  [voice 4769]
+    voice "ch17.3_l_001"
+    l "What do you mean, 'you again'? Is it strange for me to come?{#ch17.3_l_001}"
+
+    # [SPRITE   lay5     image=+451, level=160, dir=2C]
+    # サイト：い、いや、そんなことないけどさ……。
+    # いったいどうしたの？  [voice 8883]
+    voice "ch17.3_s_002"
+    s "N-No, that's not it… What's wrong?{#ch17.3_s_002}"
+
+    # ルイズ：眠れないの。  [voice 4770]
+    voice "ch17.3_l_002"
+    l "I can't sleep.{#ch17.3_l_002}"
+
+    # [SPRITE   lay5     image=+449, level=160, dir=2C]
+    # サイト：は？  [voice 8884]
+    voice "ch17.3_s_003"
+    s "Huh?{#ch17.3_s_003}"
+
+    # [SPRITE   lay1     image=+330, level=160, dir=1C]
+    # ルイズ：なんだか、眠れないの。
+    # だから、こうして来てあげたのよ。
+    # 使い魔だったら、それくらい分かりなさい。  [voice 4771]
+    voice "ch17.3_l_003"
+    l "Somehow, I just can't sleep. So I came to you. As my familiar, you should understand that much.{#ch17.3_l_003}"
+
+    # [SPRITE   lay5     image=+451, level=160, dir=2C]
+    # サイト：いや、さっぱり分かんねーけど。  [voice 8885]
+    voice "ch17.3_s_004"
+    s "I don't understand at all, though.{#ch17.3_s_004}"
+
+    # [SPRITE   lay1     image=+328, level=160, dir=1C]
+    # ルイズ：もういい、ここで寝るから。
+    # サイトは床で寝なさい！  [voice 4772]
+    voice "ch17.3_l_004"
+    l "Enough. I'm sleeping here. You sleep on the floor!{#ch17.3_l_004}"
+
+    # [SPRITE   lay5     image=+416, level=160, dir=1C]
+    # サイト：お前、何言ってるんだよ！
+    # だったら、頼んで俺は他の部屋に寝るって。  [voice 8886]
+    voice "ch17.3_s_005"
+    s "What are you saying!? Then just tell me to sleep in another room.{#ch17.3_s_005}"
+
+    # ルイズ：駄目！  [voice 4773]
+    voice "ch17.3_l_005"
+    l "No!{#ch17.3_l_005}"
+
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # サイト：駄目って……。  [voice 8887]
+    voice "ch17.3_s_006"
+    s "No, I mean…{#ch17.3_s_006}"
+
+    # [SPRITE   lay1     image=+324, level=160, dir=1C]
+    # ルイズ：ご主人様の命令は絶対なの。
+    # この部屋で寝なさい。
+    # なんなら一緒のベッドでも許してあげる。  [voice 4774]
+    voice "ch17.3_l_006"
+    l "A mistress's orders are absolute. Stay in this room. If you want, I'll even allow you into my bed.{#ch17.3_l_006}"
+
+    # [SPRITE   lay1     hide]
+    # [SPRITE   lay5     hide]
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # [SE       se0      play=+59]
+    play sound sfx_0059
+    # サイト：おいおい。
+    # って、もう布団に入ってるし……。  [voice 8888]
+    voice "ch17.3_s_007"
+    s "Hey, wait. You're already under the covers…{#ch17.3_s_007}"
+
+    # サイト：ったくしょうがねぇなぁ……。  [voice 8889]
+    voice "ch17.3_s_008"
+    s "Good grief…{#ch17.3_s_008}"
+
+    # ルイズ：サイト！  [voice 4775]
+    voice "ch17.3_l_007"
+    l "Saito!{#ch17.3_l_007}"
+
+    # サイト：はいはい。  [voice 8890]
+    voice "ch17.3_s_009"
+    s "Yeah, yeah.{#ch17.3_s_009}"
+
+    # [SE       se0      play=+59]
+    play sound sfx_0059
+    # [SPRITE   lay5     hide]
+    # [SPRITE   lay1     hide]
+    # [BG       stage    hide]
+    # [BG       stage    image=+90, level=200]
+    $ fade_fx("sky_night")
+    # [TRANS trans("crossfade", 1000)]
+    # ルイズ：何かお話して。  [voice 4776]
+    voice "ch17.3_l_008"
+    l "Tell me a story.{#ch17.3_l_008}"
+
+    # サイト：何でだよ！  [voice 8891]
+    voice "ch17.3_s_010"
+    s "Why should I!?{#ch17.3_s_010}"
+
+    # ルイズ：お願い……。
+    # 眠れないの。  [voice 4777]
+    voice "ch17.3_l_009"
+    l "Please… I can't sleep.{#ch17.3_l_009}"
+
+    # サイト：はいはい、分かったよ。  [voice 8892]
+    voice "ch17.3_s_011"
+    s "Fine, fine. I understand.{#ch17.3_s_011}"
+
+    # サイト：（さぁって、何の話をしようか……）
+    th "(Now, what should I talk about…){#ch17.3_th_002}"
+
+    # 【選択肢】うさぎと亀の話をする → scene 1195
+    # 【選択肢】明日のことについて話をする → scene 1196
+    # 【選択肢】自分の国の話をする → scene 1197
+    menu:
+        "Tell the tale of the hare and the tortoise{#ch17_3_c_1194_1}":
+            jump ch17_3_scene_1195
+        "Talk about tomorrow{#ch17_3_c_1194_2}":
+            jump ch17_3_scene_1196
+        "Talk about my home country{#ch17_3_c_1194_3}":
+            jump ch17_3_scene_1197
+
+label ch17_3_scene_1195:
+
+    # [BGM      bgm      play=+12]
+    play music t11 fadein 1.0
+    # [BG       stage    image=+90, level=200]
+    $ fade_fx("sky_night")
+    # サイト：（それじゃ、昔話でもしようかな）
+    th "(I guess I'll tell an old story.){#ch17.3_th_003}"
+
+    # サイト：むかーし、むかし。
+    # うさぎと亀がいました。  [voice 8893]
+    voice "ch17.3_s_012"
+    s "Once upon a time. There lived a hare and a tortoise.{#ch17.3_s_012}"
+
+    # サイト：２人はいつも仲が悪く喧嘩ばかりを
+    # していました。  [voice 8894]
+    voice "ch17.3_s_013"
+    s "The two of them were always at odds, constantly fighting.{#ch17.3_s_013}"
+
+    # ルイズ：何それ？
+    # うさぎと亀って喧嘩をするの？  [voice 4778]
+    voice "ch17.3_l_010"
+    l "What's that? Do hares and tortoises fight?{#ch17.3_l_010}"
+
+    # サイト：いや、童話と言って俺の世界の作り話だよ。  [voice 8895]
+    voice "ch17.3_s_014"
+    s "No, it's a fairy tale—a made-up story from my world.{#ch17.3_s_014}"
+
+    # ルイズ：ふーん。
+    # 続けて。  [voice 4779]
+    voice "ch17.3_l_011"
+    l "Hm. Keep going.{#ch17.3_l_011}"
+
+    # サイト：怒った亀はうさぎと勝負することに
+    # なりました……。  [voice 8896]
+    voice "ch17.3_s_015"
+    s "The angry tortoise decided to challenge the hare to a race…{#ch17.3_s_015}"
+
+    # → next scene 1198
+    jump ch17_3_scene_1198
+
+label ch17_3_scene_1196:
+
+    # [BGM      bgm      play=+12]
+    play music t11 fadein 1.0
+    # [BG       stage    image=+90, level=200]
+    $ fade_fx("sky_night")
+    # サイト：（それじゃ、明日の話でもしようかな？）
+    th "(Maybe I should talk about tomorrow?){#ch17.3_th_004}"
+
+    # サイト：明日のことについて話そうか？  [voice 8897]
+    voice "ch17.3_s_016"
+    s "Shall we talk about tomorrow?{#ch17.3_s_016}"
+
+    # ルイズ：ぶー。  [voice 4780]
+    voice "ch17.3_l_012"
+    l "Boo.{#ch17.3_l_012}"
+
+    # サイト：な、何を怒ってるんだよ。  [voice 8898]
+    voice "ch17.3_s_017"
+    s "W-What are you sulking about?{#ch17.3_s_017}"
+
+    # ルイズ：雰囲気がない。
+    # こういう時は、女の子を楽しませるのが、
+    # 基本でしょ？  [voice 4781]
+    voice "ch17.3_l_013"
+    l "No atmosphere. This is when you're supposed to entertain a girl, isn't it?{#ch17.3_l_013}"
+
+    # サイト：基本でしょって言われても……。
+    # なんでもいいって言ったのはルイズだろ？  [voice 8899]
+    voice "ch17.3_s_018"
+    s "You can't just say 'it's the basics'… You're the one who said anything was fine, Louise.{#ch17.3_s_018}"
+
+    # ルイズ：うるさいうるさい！
+    # サイト、他の話をしなさい！  [voice 4782]
+    voice "ch17.3_l_014"
+    l "Shut up, shut up! Talk about something else!{#ch17.3_l_014}"
+
+    # サイト：へいへい……。  [voice 8900]
+    voice "ch17.3_s_019"
+    s "Yeah, yeah…{#ch17.3_s_019}"
+
+    # → next scene 1198
+    jump ch17_3_scene_1198
+
+label ch17_3_scene_1197:
+
+    # [BGM      bgm      play=+12]
+    play music t11 fadein 1.0
+    # [BG       stage    image=+90, level=200]
+    $ fade_fx("sky_night")
+    # サイト：（それじゃ、俺の国のことについて話すか）
+    th "(Then I'll talk about my country.){#ch17.3_th_005}"
+
+    # サイト：そういえば、俺の国のことって
+    # ルイズに話したことがあったっけ？  [voice 8901]
+    voice "ch17.3_s_020"
+    s "By the way, have I ever told you about my country?{#ch17.3_s_020}"
+
+    # ルイズ：うーん、あまりないような……。  [voice 4783]
+    voice "ch17.3_l_015"
+    l "Hmm, I don't think you have…{#ch17.3_l_015}"
+
+    # サイト：じゃ、ちょうどいいや。
+    # 俺の国のことについて話してやるよ。  [voice 8902]
+    voice "ch17.3_s_021"
+    s "Then this is a good chance. I'll tell you all about my home.{#ch17.3_s_021}"
+
+    # ルイズ：分かった。
+    # お願い。  [voice 4784]
+    voice "ch17.3_l_016"
+    l "All right. Please.{#ch17.3_l_016}"
+
+    # サイト：そうだなぁ。
+    # 電話って機械が俺の国にはあるんだ。  [voice 8903]
+    voice "ch17.3_s_022"
+    s "Let's see. In my country, there's a machine called a telephone.{#ch17.3_s_022}"
+
+    # ルイズ：でんわ？  [voice 4785]
+    voice "ch17.3_l_017"
+    l "A telephone?{#ch17.3_l_017}"
+
+    # サイト：電線っていう情報を通す管をつかって、
+    # 音をやりとりするんだ。
+    # これを使えば世界のどこでも会話ができる。  [voice 8904]
+    voice "ch17.3_s_023"
+    s "It carries sound through wires that transmit information. With it, you can talk to anyone, anywhere in the world.{#ch17.3_s_023}"
+
+    # ルイズ：ふーん。
+    # それって魔法？  [voice 4786]
+    voice "ch17.3_l_018"
+    l "Hm. Is that magic?{#ch17.3_l_018}"
+
+    # サイト：いや、それがな……。  [voice 8905]
+    voice "ch17.3_s_024"
+    s "No, that's the thing…{#ch17.3_s_024}"
+
+    # → next scene 1198
+    jump ch17_3_scene_1198
+
+label ch17_3_scene_1198:
+
+    # [BGM      bgm      play=+12]
+    play music t11 fadein 1.0
+    # [BG       stage    image=+90, level=200]
+    $ fade_fx("sky_night")
+    # [TRANS trans("crossfade", 1000)]
+    # [SPRITE   lay5     hide]
+    # [SPRITE   lay1     hide]
+    # [BG       stage    hide]
+    # [BG       stage    image=+70, level=200]
+    $ fade_fx("id(70)")
+    # [SPRITE   lay5     image=+412, level=160, dir=1C]
+    # ルイズ：すぅ……。  [voice 4787]
+    voice "ch17.3_l_019"
+    l "Zzz…{#ch17.3_l_019}"
+
+    # サイト：ふぅ、やっと寝てくれたか。
+    # やっぱり明日が不安なのかな？  [voice 8906]
+    voice "ch17.3_s_025"
+    s "Phew, she's finally asleep. She must be worried about tomorrow.{#ch17.3_s_025}"
+
+    # サイト：さぁって、俺は床に寝るとしますか。
+    # さすがに同じベッドってわけにも
+    # いかないからな……。  [voice 8907]
+    voice "ch17.3_s_026"
+    s "Now then, I'll sleep on the floor. I can't exactly share her bed…{#ch17.3_s_026}"
+
+    # サイト：（おやすみ、ルイズ）
+    th "(Good night, Louise.){#ch17.3_th_006}"
+
+    # [SE       se1      stop=1]
+    stop sound
+    # [BGM      bgm      stop=1000]
+    stop music fadeout 1.0
+    # [SPRITE   lay5     hide]
+    # [SPRITE   lay1     hide]
+    # [BG       stage    hide]
+    # [COFFEE]
+    $ pause(1.0)
+    # → next scene 696 (= глава 18)
     # ==== КОНЕЦ ГЛАВЫ 17 ====
     jump ch18
     return

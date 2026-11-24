@@ -787,8 +787,14 @@ label ch10_2:
         voice "ch10_h_105"
         ha "Yes. / I will do so. {#ch10_h_105}"
         # JA[2558]: ハルナ：うん。 / そうするね。
-        # 【デート】ハルナ → scene 1174
-        # 【デート進行】 → scene 467
-        # → jump ch11 (следующая глава: 【デート進行】 → scene 467 = chapters/11/)
+        # 【デート】ハルナ → scene 1174 (date_haruna_ch10 в script-ch10_3.rpy)
+        # dateItem-выбор: portrait_choice вызывает target через call,
+        # date_haruna_ch10 заканчивается return → управление возвращается сюда.
+        $ portrait_choice([
+            {"char": "haruna", "text": "Go on a date with Haruna", "target": "date_haruna_ch10"},
+        ])
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        # 【デート進行】 date() → scene 467 = chapters/11/ → jump ch11
         jump ch11
         return

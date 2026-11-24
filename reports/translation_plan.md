@@ -556,12 +556,11 @@
 
 ## 📊 Глава 11 — `chapter_12` (ハルナの決意) ⚠️
 
-**Статус:** ✅ Части 1–4 завершены (ядро 467–509); date-сцены 1179–1914 и глава 12 — вне текущей порции.**
+**Статус:** ✅ Глава 11 полностью: ядро 467–509 + меню сцены 467 + date-ветка 1179–1183 + extra-сцены 1876–1914.**
 
   [цикл ch2-5: **Статус:** ❌ Не начата.]
 
-**🛑 Остановились:** конец `script-ch11_4.rpy` — сцена 509, date-гейты `【デート】ハルナ → 1179` оставлены комментариями; выход изменён на `jump ch12` (сцена 510), чтобы связать порт с главой 12.
-**▶️ Следующий шаг:** порт date-сцен 1179–1914 (`game/chapters/extra/`) — отдельная задача.
+**✅ Закрыто (задача S3, 2026-11-24):** меню сцены 467 (468/469/470) в `ch11_1`; date-гейты 506–509 → `date_haruna_ch11` → 1183 → `ch12`; карта 471 → 1876/1881/1886/1890 и карта 483 → 1895/1900/1905/1910 (`sprite_choice`), extra-сцены в `game/chapters/extra/script-ch11_extra.rpy`. Пары old/new в обоих `tl/`, 249 голосов в манифесте (ogg — внешнее медиа, на хосте каталога нет). Проверки: `check_project.py` RESULT: OK, syntax/typography OK.
 
 - [x] `chapters/11/` — папка создана, `script-ch11_1.rpy`, `script-ch11_2.rpy`, `script-ch11_3.rpy` (стаб)
 - [x] Источник: `ps2_source/chapters/chapter_12_ハルナの決意.txt` (43 ядра + 44 extra, 550 голосовых)
@@ -581,7 +580,10 @@
   - [x] Отчёт: `reports/ch11/2.md`
 - [x] `ch11_3.rpy` — scenes 478–499 ✅ (149 реплик / 126 голосов + 4 menu); EN-база, JA/RU `tl`, голоса в манифесте, `.ogg`, отчёт `reports/ch11/3.md`
 - [x] `ch11_4.rpy` — scenes 500–509 ✅ (76 реплик / 65 голосов + 2 menu); EN-база, JA/RU `tl`, голоса в манифесте, `.ogg`, отчёт `reports/ch11/4.md`
-- [ ] Даты (44 extra scenes) — в `game/chapters/extra/` (вне текущей порции)
+- [x] `script-ch11_5.rpy` — date-ветка 1179→1183→`ch12` ✅ (57 голосов, 3 меню-варианта); `tl/{japanese,russian}/ch11d_{dialogs,choises}.rpy`
+- [x] `game/chapters/extra/script-ch11_extra.rpy` — extra-сцены 1876–1914 ✅ (192 голоса, 8 карт/меню); `tl/{japanese,russian}/ch11_x_{dialogs,choises}.rpy`
+- [x] Меню сцены 467 + карты 471/483 — `tl/{japanese,russian}/ch11_1_choises.rpy`
+- [x] Отчёт: `reports/ch11/5.md`
 - [x] Пройдены все `project-checks` — `check_project.py` RESULT: OK, syntax/typography/placeholders/assets OK, `audio_converter.py check` OK, pre-check 0 кандидатов
 ---
 

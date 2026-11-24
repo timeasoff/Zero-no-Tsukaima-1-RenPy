@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (302)
+## WARNING (315)
 
 - W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:1965: ......。
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
@@ -143,6 +143,10 @@
 - W1 stale old in tl/japanese at game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:463: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
 - W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:602: Zero reaction, huh... Now's not the time to back down.
+- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:96: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/japanese at game/tl/japanese/ch26_4_choises.rpy:3: [[ch26_4 has no choices]]
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:77: empty slot
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:146: {size=+14}Congratulations!!!{/size}
@@ -283,6 +287,10 @@
 - W1 stale old in tl/russian at game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:463: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
 - W1 stale old in tl/russian at game/tl/russian/thoughs.rpy:597: Zero reaction, huh... Now's not the time to back down.
+- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:96: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/russian at game/tl/russian/ch26_4_choises.rpy:3: [[ch26_4 has no choices]]
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:68: empty slot
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:148: {size=+14}Congratulations!!!{/size}
@@ -293,16 +301,20 @@
 - I1 ch0: 16 script strings > 15 source talk
 - I1 ch1: 1313 script strings > 1244 source talk
 - I1 ch2: 1468 script strings > 1382 source talk
-- I1 ch3: 1170 script strings > 1078 source talk
+- I1 ch3: 1175 script strings > 1078 source talk
 - I1 ch4: 1143 script strings > 1072 source talk
 - I1 ch5: 1569 script strings > 1470 source talk
 - I1 ch6: 465 script strings > 431 source talk
 - I1 ch7: 358 script strings > 336 source talk
 - I1 ch8: 384 script strings > 378 source talk
+- I1 ch10: 530 script strings > 492 source talk
 - I1 ch12: 466 script strings > 450 source talk
 - I1 ch13: 424 script strings > 396 source talk
-- I1 ch15: 421 script strings > 407 source talk
+- I1 ch14: 468 script strings > 444 source talk
+- I1 ch15: 424 script strings > 407 source talk
 - I1 ch16: 142 script strings > 138 source talk
+- I1 ch17: 301 script strings > 282 source talk
+- I1 ch18: 617 script strings > 589 source talk
 - I1 ch19: 387 script strings > 378 source talk
 - I1 ch21: 578 script strings > 541 source talk
 - I1 ch22: 539 script strings > 512 source talk
@@ -312,19 +324,16 @@
 - I1 ch26: 637 script strings > 612 source talk
 - I1 ch27: 362 script strings > 346 source talk
 - I1 ch28: 213 script strings > 206 source talk
+- W6 placeholder id(90) has a name in image_id_map.csv at game/chapters/11/script-ch11_5.rpy:7 (run tools/replace_bg_placeholders.py --apply)
 
-## INFO (12)
+## INFO (8)
 
 - speakers defined: 38
 - overlay K: max=25 used=23 next_free=26
-- voices: refs=15136 ogg check SKIPPED (audio not installed)
+- voices: refs=15720 ogg check SKIPPED (audio not installed)
 - I1 ch9: strings=119 source_talk=120 (gap expected)
-- I1 ch10: strings=329 source_talk=492 (gap expected)
-- I1 ch11: strings=360 source_talk=618 (gap expected)
-- I1 ch14: strings=376 source_talk=444 (gap expected)
-- I1 ch17: strings=239 source_talk=282 (gap expected)
-- I1 ch18: strings=548 source_talk=589 (gap expected)
+- I1 ch11: strings=438 source_talk=618 (gap expected)
 - I1 ch20: strings=162 source_talk=162
-- image map: ids=313 named=149 open=164 | placeholders=1462 in 82 file(s)
-- labels=1448 rpy=235 strings(strict=17570) tl_old=japanese:18079,russian:18106
+- image map: ids=313 named=149 open=164 | placeholders=1493 in 85 file(s)
+- labels=1550 rpy=238 strings(strict=18296) tl_old=japanese:18809,russian:18836
 

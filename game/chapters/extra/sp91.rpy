@@ -1508,7 +1508,7 @@ label sp91_scene_1737:
     s "A-Ahahaha. Maybe so…{#sp91_s1737_004}"
 
     # （料理ってか……、これはもはや兵器のような……）→ next scene 1740
-    s "(Cooking, my eye… This is practically a weapon…) → next scene 1740{#sp91_s1737_005}"
+    s "(Cooking, my eye… This is practically a weapon…){#sp91_s1737_005}"
     # → next scene 1740
     jump sp91_scene_1740
     return
@@ -5410,7 +5410,7 @@ label sp91_scene_1833:
     l "Keep striving like that from now on, too.{#sp91_s1833_017}"
 
     # （なんか、複雑……）→ next scene 1836
-    s "Somehow, it's all rather complicated… → next scene 1836{#sp91_s1833_018}"
+    s "Somehow, it's all rather complicated…{#sp91_s1833_018}"
     # → next scene 1836
     jump sp91_scene_1836
     return
@@ -5621,7 +5621,7 @@ label sp91_scene_1838:
     l "I mean, I bite this end, and you… from that end, that…{#sp91_s1838_004}"
 
     # （や、やっぱりーーっ！）→ next scene 1840
-    s "N-No way——! → next scene 1840{#sp91_s1838_005}"
+    s "N-No way——!{#sp91_s1838_005}"
     # → next scene 1840
     jump sp91_scene_1840
     return

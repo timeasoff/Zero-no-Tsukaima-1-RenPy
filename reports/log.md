@@ -7095,3 +7095,60 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: check_renpy_syntax OK, check_project OK, docker compile RC=0,
   0 висячих jump/call (кроме `call screen`). RECORD: reports/scene_audit_*.md,
   reports/tasks/T20261124-193951-8318/{S1..S29}.result.md.
+
+### Подключение входных лейблов extra к гейтам даты (задача S13, 2026-11-24)
+
+- DETECT: `reports/scene_audit_extra.md` §5.2 — входы `sp90`/`sp91`/`sp_d1`
+  помечены как не подключённые к основной линии; в коде 7 гейтов даты уже
+  вызывают `tndl_call_extra()` (ch1_10, ch2_6, ch3_8, ch4_6, ch5_10, ch6_3,
+  ch7_3), но `tndl_scene_label()` для дэре-слота 0 всегда возвращала `sp_l1`.
+- INVESTIGATE / COMPARE: канон `ps2_source/scripts/SCENE_0003.txt:2485-2529`
+  даёт `base + 2 + slot*3 + event[slot]`; для дэре (base 1697) слот 0 при
+  event 0/1/2 = сцены 1699 (`sp_l1`) / 1700 (`sp_d1_scene_1700`) /
+  1701 (`sp91_scene_1701`). В `sp91.rpy` сцены 1700 нет — она лежит в
+  `sp_d1.rpy`. Старый special-case делал 1700 и 1701 недостижимыми.
+- CLASSIFY: ERROR (недостижимый контент, два самостоятельных входа).
+- DECIDE / EDIT: FIXED — `tndl_scene_label()` теперь резолвит все три
+  вариации слота 0 по канону; комментарии в `sympathy.rpy` и `ch7_3.rpy`
+  уточнены. Ничего не удалялось; JA, tl, голоса, главы 0/1 не трогались.
+- RECHECK: собственный прогон реальных функций `tndl_scene_label` /
+  `tndl_call_extra` со стабами renpy: 18/18 тундэре и 18/18 дэре входов
+  резолвятся в существующие лейблы; `sp_d1_scene_1700` и `sp91_scene_1701`
+  вызываются гейтом при event[0] = 1 / 2; все 36 входов достигают `return`;
+  висячих jump/call в extra нет; `check_renpy_syntax.py` OK.
+- DISPOSITION: FIXED. PRESERVED — FUNCTIONAL: пустые стабы 1533/1534 и
+  1697/1698, а также legacy-reset-лейбл `sp_d1` (без диалога) остаются без
+  входящих рёбер; контента не несут, удаление запрещено.
+- OPEN: `renpy` SDK в этой Windows-сессии недоступен (`Get-Command renpy`
+  пусто) — SDK-компиляция не запускалась. Общий `check_project.py` на
+  момент проверки даёт 624 E4/E5 (незакрытые пары tl) и 4 E11 (дубли old)
+  по незавершённым правкам других субагентов; строк про `sympathy.rpy`,
+  `sp90`/`sp91`/`sp_d1` среди ошибок нет.
+
+
+## 2026-11-24 — S5: ports missing-контента гл. 17 (681–683, date 1194–1198) и меню 713
+- статус: PROVISIONAL (только для подписей пунктов menu сцены 695; всё остальное — канон JA)
+- место: `game/chapters/17/script-ch17_1.rpy`, `script-ch17_2.rpy`, `game/tl/{japanese,russian}/ch17_3_*`, `references/voice_id_map.csv`
+- DETECT: в порте гл. 17 отсутствовали 6 реплик сцен 681–683 и вся date-ветка 1194–1198; в гл. 18 отсутствовало меню сцены 713 → 714/715/716 (последнее добавлено параллельной сессией, в S5 только проверено).
+- COMPARE: JA — `ps2_source/chapters/chapter_18_女王の決断.txt:594–652, 1002–1147`; точные аргументы — `ps2_source/events_full/chapter_18_女王の決断.txt`; меню 713 — `chapter_19_貴族の意地.txt:1316–1318`.
+- DECIDE / EDIT: добавлены 6 реплик (voice 11737/6287, 11738/6288, 11739/6289) и полная цепочка 1194–1198 с 45 голосами; 51 voice-пара в манифест, 51 строка CSV помечена `|USED_S5` (удаление строк запрещено условием задачи), 51 .ogg создан во внешнем медиа-архиве (в воркдере нет junction `game/audio`).
+- PROVISIONAL: подписи пунктов `menu` сцены 695 (`Stay up a little longer with Louise` / `Go to sleep`) — в PS2 `dateItem("ルイズ", 1194)` задаёт только героиню и сцену, текста подписей в JA нет; по образцу гл. 4/10 добавлены адаптационные подписи, JA-варианты (`ルイズと少し話す` / `寝る`) не являются каноном. Подписи пунктов сцены 1194 переведены дословно с JA.
+- RECHECK: `check_renpy_syntax.py --chapter 17/18` → OK; `check_typography.py --chapter 17 --lang ru` → OK; `check_project.py` → RESULT: OK (errors=0); 253 voice-строк гл. 17 имеют пару в манифесте и .ogg; проверка пар — 0 пропусков.
+- DISPOSITION: FIXED (утечка реплик и date-ветки); PROVISIONAL (подписи menu 695). Ни один JA-файл не редактировался.
+
+- Порт всего непортированного контента (2026-11-24): снято ограничение на
+  tl/, задача T20261124-205228-cf07, 14 субагентов-портеров + 2 независимых
+  верификатора. DISPOSITION FIXED:
+  гл.3 (сцены 214-218), гл.10 (447-450, 1174-1178, 1449-1468, date 466),
+  гл.11 (menu 467, 4 move-карты, date 1179-1183, extra 1876-1914 — 299 пар
+  old/new, 249 голосов), гл.14 (move 588/599, extra 1489-1492, date 1189-1193),
+  гл.15 (menu 642), гл.17 (681-683, date 1194-1198, menu 713), гл.18
+  (menu 713, date 1199-1203, jump ch19), гл.19 (3 ветки zero_kiss), гл.21
+  (menu 795), гл.25 (menu 922), extra (утечки sp90/sp91, stub-лейблы,
+  входы через tndl_scene_label), прочая мелочь (ch5_9, ch12, ch13 отчёты).
+  V1/V2 подтвердили: 0 пропущенных пар old/new, 0 висячих лейблов,
+  13 утечек next scene в JA-tl исправлены V2.
+  RECHECK: check_project RESULT: OK (errors=0), check_renpy_syntax OK,
+  audio_converter: 15718 ogg / 0 pending, docker renpy compile RC=0.
+  RECORD: reports/tasks/T20261124-205228-cf07/{S1..S16}.result.md,
+  reports/ch<N>/*.md, reports/translation_plan.md.

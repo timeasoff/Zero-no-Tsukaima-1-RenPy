@@ -18,3 +18,12 @@ translate russian strings:
     old "Jealous of Tabitha{#ch14_4_c_614_3}"
     new "Ревновать к Табасе"
 
+    old "Gladly{#ch14_4_c_1189_1}"
+    new "С радостью"
+
+    old "…Well, all right{#ch14_4_c_1189_2}"
+    new "…Ну, ладно"
+
+    old "N-No, absolutely not!{#ch14_4_c_1189_3}"
+    new "Н-Нет, ни в коем случае!"
+

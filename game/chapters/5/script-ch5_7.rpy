@@ -70,9 +70,10 @@ label ch5_7:
     elif zero_route == 4:
         jump ch5_7_r4_siesta
     elif zero_route == 5:
-        jump ch5_9_r5_henrietta
+        # Единая точка входа в ветви 5/6 — диспетчер ch5_9 (см. его заголовок).
+        jump ch5_9
     else:
-        jump ch5_9_r6_haruna
+        jump ch5_9
 
 label ch5_7_r1_louise:
     $ fade_fx("id(54)")  # BG +54

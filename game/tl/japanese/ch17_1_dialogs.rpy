@@ -420,3 +420,21 @@ translate japanese strings:
     old "…{#ch17_l_028}"
     new "ルイズ：……。"
 
+    old "Princess, is there anything we can do…?{#ch17_s_083}"
+    new "サイト：お姫さま、俺達にできることは……。"
+
+    old "Yes! Please, give us an order too!{#ch17_l_061}"
+    new "ルイズ：そうです、わたし達にも何かご命令を！"
+
+    old "Louise, what will you do? I'll follow you, whatever you decide.{#ch17_s_084}"
+    new "サイト：ルイズ、どうする？俺はルイズに従うよ。"
+
+    old "Hmm… What should we do…?{#ch17_l_062}"
+    new "ルイズ：そうね……。どうしたらいいのかしら……。"
+
+    old "The academy's in danger! We have to get back, quickly!{#ch17_s_085}"
+    new "サイト：学院が危ない！急いで戻らなきゃ！"
+
+    old "Y-Yes. We'll leave this to the military and head for the academy…{#ch17_l_063}"
+    new "ルイズ：そ、そうね。ここは軍の方達に任せて、わたし達は学院に……。"
+

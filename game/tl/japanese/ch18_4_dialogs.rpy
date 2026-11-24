@@ -542,3 +542,190 @@ translate japanese strings:
     old "(I really only ever act the same way, don't I…){#ch18_s_247}"
     new "（俺ってつくづくワンパターンな行動しか取れないんだなぁ）"
 
+    # ==== extra SCENE 1199–1203 (date) ====
+    old "Hmm, the forest at night is pretty eerie, isn't it?{#ch18_s_249}"
+    new "サイト：うーん、夜の森ってのは結構不気味だな。"
+
+    old "Still, I don't mind the night air. It's quiet, and kind of calming…{#ch18_s_250}"
+    new "サイト：でも、夜の空気自体は嫌いじゃないな。静かで、なんか落ち着く……"
+
+    old "No way… A Reconquista soldier?{#ch18_s_251}"
+    new "サイト：まさか……。レコン・キスタの兵士？"
+
+    old "Ugh… I think I got lost. That's strange—this place should be familiar…{#ch18_l_188}"
+    new "ルイズ：うー……迷っちゃったかも。おかしいな、普段はお馴染みの場所のはずなのに……"
+
+    old "Louise?{#ch18_s_252}"
+    new "サイト：ルイズ？"
+
+    old "Eek!? M-Mmff!?{#ch18_l_189}"
+    new "ルイズ：うひぃっ！？！む、むぐぅっ？"
+
+    old "Don't shout. If the enemy's patrolling nearby, what are we supposed to do?{#ch18_s_253}"
+    new "サイト：大きな声出すな、敵が見回りでもしてたらどうすんだよ。"
+
+    old "Mm… fight…? Pf, pfft…!{#ch18_l_190}"
+    new "ルイズ：ふぁ、ふぁいと……？ぷ、ぷふぁっ……！"
+
+    old "W-What are you doing?! When you covered my mouth I honestly thought my heart would stop!!{#ch18_l_191}"
+    new "ルイズ：い、いきなり何すんのよ！口をふさがれた時は本気で心臓が止まるかって思ったんだからね！！"
+
+    old "Sorry about that. But if I called out to you, you'd scream at the top of your lungs…{#ch18_s_254}"
+    new "サイト：それは悪かったよ。でも、声かけたら思いきり叫ぶから……。"
+
+    old "If there's anyone who wouldn't jump out of their skin when someone calls their name from behind in an empty forest at night, I'd like to see their face.{#ch18_l_192}"
+    new "ルイズ：誰もいない夜の森の中を歩いてて背後から名前呼ばれて、びっくりしない人間がいたら顔を拝んでみたいわよ。"
+
+    old "Tabitha, for one.{#ch18_s_255}"
+    new "サイト：タバサとか。"
+
+    old "H-Hey, that was instant!{#ch18_l_193}"
+    new "ルイズ：って、即答っ！"
+
+    old "Anyway, why were you wandering around outside at this hour? You know what we're doing tomorrow, don't you?{#ch18_s_256}"
+    new "サイト：ところで、どうしてこんな時間に外をうろついてたんだ？明日は何をやるのか分かってるだろ？"
+
+    old "What about you? What are you doing out here?{#ch18_l_194}"
+    new "ルイズ：あんたこそ、いったいどうしたのよ。"
+
+    old "Answering a question with a question? You don't happen to…{#ch18_s_257}"
+    new "サイト：質問に質問で返してくるか。おまえ、ひょっとして……、"
+
+    old "Did you come out here to cool your head?{#ch18_s_258}"
+    new "サイト：頭でも冷やしに来たのか？"
+
+    old "W-What a casually cruel thing to say. I'm perfectly calm. It's just…{#ch18_l_195}"
+    new "ルイズ：な、なんかさりげなくひどいこと言うわね。わたしはいたって冷静よ。ただ……。"
+
+    old "Just?{#ch18_s_259}"
+    new "サイト：ただ？"
+
+    old "I was thinking about things and got all worked up, so I came out for a bit of night air. That's all.{#ch18_l_196}"
+    new "ルイズ：いろいろ考えてたらモヤモヤしてきて、ちょっと夜風に当たりに来ただけ。"
+
+    old "Did you come to scout the warship?{#ch18_s_260}"
+    new "サイト：軍艦を偵察に来たのか？"
+
+    old "N-No, I didn't! I'm not a soldier—I wouldn't know what I was looking at anyway.{#ch18_l_197}"
+    new "ルイズ：ち、違うわよ！わたしは軍人じゃないんだから、軍艦なんか眺めたってよく分からないし。"
+
+    old "Still, I have to face a warship that big…{#ch18_l_198}"
+    new "ルイズ：でも、こんな大きな軍艦と対峙しなきゃいけないのね……。"
+
+    old "Were you thinking of running away?{#ch18_s_261}"
+    new "サイト：逃げ出すつもりだったとか？"
+
+    old "Yes. I was looking up at the moon, thinking how wonderful it would be if I could.{#ch18_l_199}"
+    new "ルイズ：そうね。そうできたらどんなにいいだろうって、思いながら月を見上げてたわ。"
+
+    old "Are you worried?{#ch18_s_262}"
+    new "サイト：不安、か？"
+
+    old "Anyone who isn't worried in a situation like this… I don't want to be that kind of person.{#ch18_l_200}"
+    new "ルイズ：こんな状況で不安にならない人間なんて……。わたしはそんな人間にはなりたくないわよ。"
+
+    old "…{#ch18_s_263}"
+    new "サイト：……。"
+
+    old "My first use of Void magic. And failure is absolutely not an option…{#ch18_l_201}"
+    new "ルイズ：初めての虚無の魔法。それも失敗は絶対に許されない……。"
+
+    old "Until just recently, I was 'Zero Louise'!{#ch18_l_202}"
+    new "ルイズ：わたし、ちょっと前までは『ゼロのルイズ』だったのよ！"
+
+    old "Louise the zero—good for nothing, with no talent at all.{#ch18_l_203}"
+    new "ルイズ：何にもできない、何の取り柄もないからっぽのルイズ。"
+
+    old "And that zero I used to be is the one whispering to me now.{#ch18_l_204}"
+    new "ルイズ：そんなゼロだった頃のわたしが、わたしがささやくの。"
+
+    old "Asking whether I can save everyone at the academy and Tristain—whether I can stand up to Reconquista.{#ch18_l_205}"
+    new "ルイズ：学院のみんなやトリスタニアを救えるのか、レコン・キスタと渡り合えるのかってね。"
+
+    old "And I'm worried about Her Majesty too… Haaah.{#ch18_l_206}"
+    new "ルイズ：女王陛下のことも気になるし……。はぁ。"
+
+    old "Saito… I feel like I'm being crushed under the weight of it all.{#ch18_l_207}"
+    new "ルイズ：サイト……。わたし、重圧につぶれそうなの。"
+
+    old "Don't overthink it. Things'll work out somehow.{#ch18_s_264}"
+    new "サイト：難しく考えるなよ。なるようになるって。"
+
+    old "What's that supposed to mean! Can't you say something nicer—some real comfort or encouragement?{#ch18_l_208}"
+    new "ルイズ：何よそれ！もうちょっと気の利いたなぐさめとかはげましとか言えないの？"
+
+    old "If it weren't me here, but some guy like the prince from that play the other day, maybe I could say stuff like that.{#ch18_s_265}"
+    new "サイト：今ここにいるのが俺じゃなくて、こないだの劇の王子さまみたいな奴だったら、そーゆーことも言えたかもな。"
+
+    old "My little mistress with hair the color of sunrise. The goddess of victory is always by your side.{#ch18_s_266}"
+    new "サイト：朝焼け色の髪をした、ボクの小さなご主人様。いつでも勝利の女神はきみのそばにひかえているよ。"
+
+    old "After all, your beauty commands everything around you.{#ch18_s_267}"
+    new "サイト：だってほら、きみの美貌はあらゆるものを従えてしまうのだから。"
+
+    old "Even the things that envy your beauty… or something.{#ch18_s_268}"
+    new "サイト：たとえきみの美しさに嫉妬しているものでさえも……って。"
+
+    old "B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}"
+    new "ルイズ：ぶ、ぶはははははははははっ！なよそれなよそれなよそれ～っ！！あははははははっ、ひーっ、ひーっ……。"
+
+    old "See? I knew I'd get laughed at. Coming up with lines like that is mortifying, you know.{#ch18_s_269}"
+    new "サイト：ほら見ろ、やっぱり笑われた。実際死ぬほど恥ずかしいんだぞ、こーゆー台詞考えるの。"
+
+    old "You really have no taste. From now on, embarrassing lines are forbidden.{#ch18_l_210}"
+    new "ルイズ：あんた、やっぱりセンスがないわ。これからは恥ずかしいこと言うの禁止だからね。"
+
+    old "As if I'd say something that stupid.{#ch18_s_270}"
+    new "サイト：言わねえって、こんなアホなこと。"
+
+    old "But… thank you.{#ch18_l_211}"
+    new "ルイズ：でも、ありがと。"
+
+    old "Huh?{#ch18_s_271}"
+    new "サイト：へ？"
+
+    old "Thanks to your silly, embarrassing words, the tension's gone out of my shoulders. Maybe I can get some real sleep now.{#ch18_l_212}"
+    new "ルイズ：あなたの適当な恥ずかしい言葉のおかげで、なんだか肩から力が抜けちゃった。今なら少しはぐっすり眠れそう、かな？"
+
+    old "(Louise laid a hand against my face.){#ch18_s_278}"
+    new "（ルイズが俺の顔に手を添えた）"
+
+    old "What's that? Why are you touching my face…? Did I get something on it?{#ch18_s_272}"
+    new "サイト：なんだよ、俺の顔に手なんか……。なんかついてたか？"
+
+    old "Your face is cold, Saito.{#ch18_l_213}"
+    new "ルイズ：冷たいね、サイトの顔。"
+
+    old "…Huh? Well, it is night.{#ch18_s_273}"
+    new "サイト：……え？そりゃあ夜だし。"
+
+    old "Only for now, though.{#ch18_l_214}"
+    new "ルイズ：今だけなんだからね。"
+
+    old "(Louise went on slowly stroking my cheek just like that.){#ch18_s_279}"
+    new "（ルイズは、そのまま俺の頬をゆっくり撫でていく）"
+
+    old "There. Warmer now, isn't it?{#ch18_l_215}"
+    new "ルイズ：どう、これで少しはあったまったでしょ？"
+
+    old "Mm? …Ah, yeah.{#ch18_s_274}"
+    new "サイト：ん？……あ、うん。"
+
+    old "Come on, Saito. I'll have you escorted to Mr. Colbert's room. You should be honored.{#ch18_l_216}"
+    new "ルイズ：いこ、サイト。ミスタ・コルベールの部屋まで送らせてあげる。光栄に思いなさいよね。"
+
+    old "O-Okay…{#ch18_s_275}"
+    new "サイト：お、おぅ……。"
+
+    old "Saito.{#ch18_l_217}"
+    new "ルイズ：サイト。"
+
+    old "What?{#ch18_s_276}"
+    new "サイト：なんだ？"
+
+    old "We'll win tomorrow. Absolutely.{#ch18_l_218}"
+    new "ルイズ：勝つわよ、明日は絶対。"
+
+    old "Yeah…{#ch18_s_277}"
+    new "サイト：ああ……。"
+

@@ -141,7 +141,15 @@ label ch11:
     #  【選択肢】そんなに慌てなくても → scene 468
     #  【選択肢】すぐに探そう → scene 469
     #  【選択肢】少し待ってみよう → scene 470
+    menu:
+        "You don't need to panic that much.{#ch11_1_c_467_1}":
+            jump ch11_1_scene_468
+        "Let's look right away.{#ch11_1_c_467_2}":
+            jump ch11_1_scene_469
+        "Let's wait a little.{#ch11_1_c_467_3}":
+            jump ch11_1_scene_470
 
+label ch11_1_scene_468:
     # ==== SCENE 468 ====
     # サイト：別に少しいないぐらいで
     # そんなに慌てなくても……。  [voice 13222]
@@ -166,7 +174,9 @@ label ch11:
     s "O-okay! / Anyway, let's go look!{#ch11_s_008}"
     # JA[13223]: サイト：わ、分かった！ / とにかく探しにいこう！
     #  → next scene 471
+    jump ch11_1_scene_471
 
+label ch11_1_scene_469:
     # ==== SCENE 469 ====
     # サイト：な、なんだって！
     # わ、分かった！
@@ -193,7 +203,9 @@ label ch11:
     l "I'm going to look too, / so wait a little!{#ch11_l_006}"
     # JA[7165]: ルイズ：わたしも探しに行くから、 / 少し待って！
     #  → next scene 471
+    jump ch11_1_scene_471
 
+label ch11_1_scene_470:
     # ==== SCENE 470 ====
     # サイト：と、とりあえず、少し待ってみたら……。  [voice 13225]
     voice "ch11_s_010"
@@ -224,7 +236,9 @@ label ch11:
     voice "ch11_s_011"
     s "O-okay, okay! / I'll go look too.{#ch11_s_011}"
     # JA[13226]: サイト：わ、分かったって！ / 俺も探しにいくから。
+    jump ch11_1_scene_471
 
+label ch11_1_scene_471:
     # ==== SCENE 471 ====
     # サイト：（やっぱり春奈は悩んでたんだ）
     # サイト：（春奈を見つけて、俺は何て言えばいいんだろう？）
@@ -232,7 +246,15 @@ label ch11:
     voice "ch11_s_012"
     s "As I thought, Haruna was worrying. / When I find Haruna, / what should I say? / ……{#ch11_s_012}"
     # JA[13227]: サイト：（やっぱり春奈は悩んでたんだ） / （春奈を見つけて、俺は何て言えばいいんだろう？） / ……。
-    #  → jump ch11_2 (scene 472 — поиск, ハルナ発見)
+    #  【移動】廊下 → 1876; 教室 → 1881; 中庭 → 1886; 食堂 → 1890
+    #  ( sprite_choice вызывает лейбл через renpy.call; лейблы extra заканчиваются return )
+    $ sprite_choice([
+        {"char": "saito",       "text": "Corridor{#ch11_map_471_1}",    "target": "ch11_x_1876"},
+        {"char": "tabitha",     "text": "Classroom{#ch11_map_471_2}",   "target": "ch11_x_1881"},
+        {"char": "montmorency", "text": "Courtyard{#ch11_map_471_3}",   "target": "ch11_x_1886"},
+        {"char": "siesta",      "text": "Dining hall{#ch11_map_471_4}", "target": "ch11_x_1890"},
+    ])
+    #  → jump ch11_2 (scene 472 — поиск, ハルナ発見; возврат с карты)
 
     # ==== КОНЕЦ ГЛАВЫ 11, ЧАСТИ 1 ====
     # Дальше — SCENE 472 (ハルナ発見), voice: 2559-2577.

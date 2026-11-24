@@ -303,10 +303,11 @@ label ch19_2_scene_755:
     voice "ch19_l_237"
     l "Honestly, you're such an idiot!{#ch19_l_237}"
 
-    # → next scene 756
-    jump ch19_2_scene_756
-
-    # → next scene 757
+    # checkKiss(): ветка 756/757 (zero_kiss → 756, иначе → 757)
+    # events_full: next(756, zero_kiss); next(757, !zero_kiss)
+    $ check_kiss()
+    if zero_kiss:
+        jump ch19_2_scene_756
     jump ch19_2_scene_757
 
 label ch19_2_scene_756:
@@ -582,10 +583,11 @@ label ch19_2_scene_759:
     voice "ch19_l_252"
     l "Eh… What thing?{#ch19_l_252}"
 
-    # → next scene 760
-    jump ch19_2_scene_760
-
-    # → next scene 761
+    # checkKiss(): ветка 760/761 (zero_kiss → 760, иначе → 761)
+    # events_full: next(760, zero_kiss); next(761, !zero_kiss)
+    $ check_kiss()
+    if zero_kiss:
+        jump ch19_2_scene_760
     jump ch19_2_scene_761
 
 label ch19_2_scene_760:

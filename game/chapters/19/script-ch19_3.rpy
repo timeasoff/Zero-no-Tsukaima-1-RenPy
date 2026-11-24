@@ -461,10 +461,11 @@ label ch19_3_scene_765:
     voice "ch19_l_268"
     l "Mm…{#ch19_l_268}"
 
-    # → next scene 766
-    jump ch19_3_scene_766
-
-    # → next scene 767
+    # checkKiss(): ветка 766/767 (zero_kiss → 766, иначе → 767)
+    # events_full: next(766, zero_kiss); next(767, !zero_kiss)
+    $ check_kiss()
+    if zero_kiss:
+        jump ch19_3_scene_766
     jump ch19_3_scene_767
 
 label ch19_3_scene_766:

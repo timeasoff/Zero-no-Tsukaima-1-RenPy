@@ -11671,6 +11671,303 @@
         }
       ],
       "closed": "2026-11-24 20:12:24"
+    },
+    {
+      "id": "T20261124-205228-cf07",
+      "created": "2026-11-24 20:52:28",
+      "request": "Портировать весь непортированный контент: меню, date-ветки, реплики, tl, голоса",
+      "target": "extra",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S1 Утечки `→ next scene N` в видимый текст sp91 (3 реплики",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 20:56:31",
+          "finished": "2026-11-24 21:01:21",
+          "session": "ses_df14ef2f1ffeYR20F26dEDz3cp",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S1.result.md"
+          ],
+          "manual": "Утечки `→ next scene N` в видимый текст sp91 (3 реплики: sp91_s1737_005, sp91_s1833_018, sp91_s1838_005) + устаревшие шапки глав 7, игнорируемые stub-лейблы (ch16_stub и др.)."
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "3",
+          "scope": "part",
+          "title": "S2 Гл.3: непортированные сцены 214–218 (5 мыслей Сайто пер",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 20:56:31",
+          "finished": "2026-11-24 21:01:21",
+          "session": "ses_df14e9b5dffeSsNylp78Ur547z",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S2.result.md"
+          ],
+          "manual": "Гл.3: непортированные сцены 214–218 (5 мыслей Сайто перед датой) — в порте ch3_8_213 сразу portrait_choice. Добавить реплики по JA-источнику, EN-базу, old/new в оба tl, голоса, если есть в VOICE_ID.BIN."
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "11",
+          "scope": "part",
+          "title": "S3 Гл.11: отсутствует menu сцены 467 (468/469/470), date-в",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 20:56:31",
+          "finished": "2026-11-24 21:19:30",
+          "session": "ses_df14e4938ffe2EdWdzD0VWVuzv",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S3.result.md"
+          ],
+          "manual": "Гл.11: отсутствует menu сцены 467 (468/469/470), date-ветка 1179→1183→510, extra-сцены 1876–1914. Портировать полностью: фразы выбора, реплики, EN/RU/JA, голоса, переходы."
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "15",
+          "scope": "part",
+          "title": "S4 Гл.15: отсутствует menu сцены 642 (варианты → 643/644/6",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 20:56:31",
+          "finished": "2026-11-24 21:01:21",
+          "session": "ses_df14df216ffeVTvOvrDqrqXDCN",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S4.result.md"
+          ],
+          "manual": "Гл.15: отсутствует menu сцены 642 (варианты → 643/644/645), лейблы ch15_3_scene_644/645 недостижимы. Добавить выбор по JA, EN-строки и old/new в tl; проверить ветку checkKiss 646/652."
+        },
+        {
+          "id": "S5",
+          "kind": "manual",
+          "prompt": "",
+          "target": "17",
+          "scope": "part",
+          "title": "S5 Гл.17: отсутствует menu сцены 713 (→714/715/716), date ",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 20:56:31",
+          "finished": "2026-11-24 21:13:25",
+          "session": "ses_df14d9da2ffexAbDjJXKxstsKP",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S5.result.md"
+          ],
+          "manual": "Гл.17: отсутствует menu сцены 713 (→714/715/716), date 1194–1198, 6 утерянных реплик сцен 681–683 (voice 11737/6287, 11738/6288, 11739/6289). Портировать, включая голоса и tl."
+        },
+        {
+          "id": "S6",
+          "kind": "manual",
+          "prompt": "",
+          "target": "18",
+          "scope": "part",
+          "title": "S6 Гл.18: отсутствует menu сцены 713 (→714/715/716), date ",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 20:56:31",
+          "finished": "2026-11-24 21:13:50",
+          "session": "ses_df14d487bffe08fsSomcBGFOmA",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S6.result.md"
+          ],
+          "manual": "Гл.18: отсутствует menu сцены 713 (→714/715/716), date 1199–1203, конец главы jump game_end вместо jump ch19. Портировать menu/date, исправить выход, добавить реплики/голоса/tl."
+        },
+        {
+          "id": "S7",
+          "kind": "manual",
+          "prompt": "",
+          "target": "21",
+          "scope": "part",
+          "title": "S7 Гл.21: непортирована карта 【移動】 сцены 795 — сейчас `th ",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 20:56:31",
+          "finished": "2026-11-24 21:01:42",
+          "session": "ses_df14cf3e8ffe8aSkB1omKXcsO5",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S7.result.md"
+          ],
+          "manual": "Гл.21: непортирована карта 【移動】 сцены 795 — сейчас `th \"[Move] :\"`; нужно menu с вариантами, ведущими в ch21_3_scene_797/798/799. Добавить EN-строки и old/new в tl. Мёртвый хвост 1073–1460 оставить (не удалять без подтверждения)."
+        },
+        {
+          "id": "S8",
+          "kind": "manual",
+          "prompt": "",
+          "target": "25",
+          "scope": "part",
+          "title": "S8 Гл.25: непортирована карта 【移動】 сцены 922 — сейчас `th ",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 21:00:38",
+          "finished": "2026-11-24 21:01:42",
+          "session": "ses_df14be7a8ffe3DC6B3JtOeH8Be",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S8.result.md"
+          ],
+          "manual": "Гл.25: непортирована карта 【移動】 сцены 922 — сейчас `th \"[Move] :\"`; лейблы 923–926 недостижимы. Сделать menu с 4 вариантами и переходами на 1518/1523/1528 и возврат. Добавить EN-строки и old/new в tl."
+        },
+        {
+          "id": "S9",
+          "kind": "manual",
+          "prompt": "",
+          "target": "14",
+          "scope": "part",
+          "title": "S9 Гл.14: move-ветка сцены 588 уводит в часть 2, сцены 593",
+          "status": "done",
+          "created": "2026-11-24 20:53:12",
+          "started": "2026-11-24 21:00:38",
+          "finished": "2026-11-24 21:16:14",
+          "session": "ses_df14ae394ffetycfeXMlSLQGEL",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S9.result.md"
+          ],
+          "manual": "Гл.14: move-ветка сцены 588 уводит в часть 2, сцены 593–598 недостижимы; непортированные реплики 589–592/600–603; extra 1489–1491 сразу game_end; date 1189–1193 не портирована. Портировать по JA."
+        },
+        {
+          "id": "S10",
+          "kind": "manual",
+          "prompt": "",
+          "target": "10",
+          "scope": "part",
+          "title": "S10 Гл.10: непортированные extra-сцены 447–450, 1174–1178, ",
+          "status": "done",
+          "created": "2026-11-24 20:53:13",
+          "started": "2026-11-24 21:00:38",
+          "finished": "2026-11-24 21:22:53",
+          "session": "ses_df14a8b8affed5ZZ1DJbMdpR2e",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S10.result.md"
+          ],
+          "manual": "Гл.10: непортированные extra-сцены 447–450, 1174–1178, 1449–1468 и date-ветка сцены 466. Портировать по JA с голосами и tl; сохранить корректный jump ch11."
+        },
+        {
+          "id": "S11",
+          "kind": "manual",
+          "prompt": "",
+          "target": "26",
+          "scope": "part",
+          "title": "S11 Гл.26: date-ветка 1219–1223 непортирована (сцена 971 ук",
+          "status": "done",
+          "created": "2026-11-24 20:53:13",
+          "started": "2026-11-24 21:00:38",
+          "finished": "2026-11-24 21:02:06",
+          "session": "ses_df14a0f3fffeq8DJlU4iKAJsTg",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S11.result.md"
+          ],
+          "manual": "Гл.26: date-ветка 1219–1223 непортирована (сцена 971 указывает и на 1219, и на 972). Портировать date-сцены по JA, не удаляя существующие переходы; проверить финальный jump ch27."
+        },
+        {
+          "id": "S12",
+          "kind": "manual",
+          "prompt": "",
+          "target": "19",
+          "scope": "part",
+          "title": "S12 Гл.19: три развилки zero_kiss (755→756/757, 759→760/761",
+          "status": "done",
+          "created": "2026-11-24 20:53:13",
+          "started": "2026-11-24 21:00:38",
+          "finished": "2026-11-24 21:02:06",
+          "session": "ses_df149b86affe0jiR2RUo7ZROjy",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S12.result.md"
+          ],
+          "manual": "Гл.19: три развилки zero_kiss (755→756/757, 759→760/761, 765→766/767) сведены к безусловным jump; добавить `$ check_kiss()` и ветвления по шаблону глав 8/12/15/23/24/27. Новые реплики не нужны."
+        },
+        {
+          "id": "S13",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S13 Подключить входные лейблы extra (sp90/sp91/sp_d1) к осн",
+          "status": "done",
+          "created": "2026-11-24 20:53:13",
+          "started": "2026-11-24 21:00:38",
+          "finished": "2026-11-24 21:13:25",
+          "session": "ses_df1495853ffefjNC2vP1H5hSPt",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S13.result.md"
+          ],
+          "manual": "Подключить входные лейблы extra (sp90/sp91/sp_d1) к основной линии по образцу sp_l1 в ch7_3; проверить, что ветки достижимы и return корректны. Ничего не удалять."
+        },
+        {
+          "id": "S14",
+          "kind": "manual",
+          "prompt": "",
+          "target": "5",
+          "scope": "part",
+          "title": "S14 Прочая мелочь: ч5_9 мёртвый диспетчер, устаревший комме",
+          "status": "done",
+          "created": "2026-11-24 20:53:13",
+          "started": "2026-11-24 21:00:38",
+          "finished": "2026-11-24 21:13:25",
+          "session": "ses_df148dba9ffeHsRKzcGWSoMc9r",
+          "note": "порт завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S14.result.md"
+          ],
+          "manual": "Прочая мелочь: ч5_9 мёртвый диспетчер, устаревший комментарий ч5_6 (<сцены 341/342/343>), ч12 проверка check_kiss, ч14/ч21/ч22 решения REPORT_ONLY в отчётах. Привести в соответствие без удаления файлов."
+        },
+        {
+          "id": "S15",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V1 верификация",
+          "status": "done",
+          "created": "2026-11-24 21:15:13",
+          "started": null,
+          "finished": "2026-11-24 21:29:03",
+          "session": null,
+          "note": "независимая верификация завершена",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S15.result.md"
+          ],
+          "manual": "Проверить порт глав 2,3,15,17,18,19,21,25: новые меню и реплики, пары old/new в обоих tl/, голоса, отсутствие дублей old, висячих лейблов. Исправить найденное."
+        },
+        {
+          "id": "S16",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V2 верификация",
+          "status": "done",
+          "created": "2026-11-24 21:15:13",
+          "started": null,
+          "finished": "2026-11-24 21:29:03",
+          "session": null,
+          "note": "независимая верификация завершена",
+          "evidence": [
+            "reports/tasks/T20261124-205228-cf07/S16.result.md"
+          ],
+          "manual": "Проверить sp91-утечки, stub-лейблы ch7..ch18, входы extra, ch5_9, ch12, ch13 отчёты, sympathy.rpy — корректность и отсутствие регрессий."
+        }
+      ]
     }
   ]
 }

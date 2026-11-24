@@ -7,7 +7,8 @@
 # После возврата из даты — jump ch4 (сцена 219 «дата с кем угодно» = глава 4;
 # помимо неё в меню сцены 213 PS2 был 6-й пункт 【デート進行】→ сцена 219 —
 # по эталону ch1/ch2 в portrait_choice входят только 5 девушек).
-# Заглушки переходных сцен 214–218 не портируются.
+# Переходные сцены 214–218 (5 мыслей Сайто перед датой) портированы лейблами
+# ch3_8_214…218 между portrait_choice и date_* (голоса нет — null в source).
 # Источник: ps2_source/chapters/chapter_04_女の戦い.txt (SCENE 207–213, 1059–1062).
 # Точные аргументы: ps2_source/events_full/chapter_04_女の戦い.txt (те же сцены).
 # Голоса: ch3.8_s_001…047, ch3.8_l_001…036, ch3.8_ha_001…010, ch3.8_k_001…004,
@@ -428,17 +429,72 @@ label ch3_8_213:
         stop music fadeout 1.0
         jump ch4
 
+    # Каждая дата в PS2 шла через переходную сцену 214–218: мысль Сайто,
+    # затем → next scene 1059/1064/1069/1074/1079. Переходные лейблы ниже
+    # показывают мысль и call'ют саму дату (date-лейблы заканчиваются return).
     $ portrait_choice([
-        {"char": "louise",   "text": "Go on a date with Louise",  "target": "date_louise_ch3_8"},
-        {"char": "siesta",   "text": "Go on a date with Siesta",  "target": "date_siesta_ch3_9"},
-        {"char": "tabitha",  "text": "Go on a date with Tabitha", "target": "date_tabitha_ch3_9"},
-        {"char": "kirche",   "text": "Go on a date with Kirche",  "target": "date_kirche_ch3_9"},
-        {"char": "haruna",   "text": "Go on a date with Haruna",  "target": "date_haruna_ch3_9"},
+        {"char": "louise",   "text": "Go on a date with Louise",  "target": "ch3_8_214"},
+        {"char": "siesta",   "text": "Go on a date with Siesta",  "target": "ch3_8_215"},
+        {"char": "tabitha",  "text": "Go on a date with Tabitha", "target": "ch3_8_216"},
+        {"char": "kirche",   "text": "Go on a date with Kirche",  "target": "ch3_8_217"},
+        {"char": "haruna",   "text": "Go on a date with Haruna",  "target": "ch3_8_218"},
     ])
 
     $ fade_fx("black")
     stop music fadeout 1.0
     jump ch4
+
+label ch3_8_214:
+    # ==== SCENE 214 ==== (переход к дате Луизы → scene 1059)
+    # [lay5 +390 (s 1)][BG +14 (hallway)][BGM play=+19] → t18
+    $ fade_fx("hallway", new_music="t18", sprites=("s 1",))
+
+    th "Right, today I'll keep my master company for a change!{#ch3.8_th214}"
+
+    # [lay5 hide][BG hide][BGM stop=1000] → next scene 1059
+    stop music fadeout 1.0
+    call date_louise_ch3_8
+    return
+
+label ch3_8_215:
+    # ==== SCENE 215 ==== (переход к дате Сиесты → scene 1064)
+    $ fade_fx("hallway", new_music="t18", sprites=("s 1",))
+
+    th "Right, maybe I'll go see Siesta's face.{#ch3.8_th215}"
+
+    stop music fadeout 1.0
+    call date_siesta_ch3_9
+    return
+
+label ch3_8_216:
+    # ==== SCENE 216 ==== (переход к дате Табиты → scene 1069)
+    $ fade_fx("hallway", new_music="t18", sprites=("s 1",))
+
+    th "Right, maybe I'll drop by Tabitha's place.{#ch3.8_th216}"
+
+    stop music fadeout 1.0
+    call date_tabitha_ch3_9
+    return
+
+label ch3_8_217:
+    # ==== SCENE 217 ==== (переход к дате Кирхе → scene 1074)
+    $ fade_fx("hallway", new_music="t18", sprites=("s 1",))
+
+    th "Right, maybe I'll go see Kirche's face.{#ch3.8_th217}"
+
+    stop music fadeout 1.0
+    call date_kirche_ch3_9
+    return
+
+label ch3_8_218:
+    # ==== SCENE 218 ==== (переход к дате Харуны → scene 1079)
+    $ fade_fx("hallway", new_music="t18", sprites=("s 1",))
+
+    th "Right, maybe I'll ask Haruna out.{#ch3.8_th218}"
+
+    stop music fadeout 1.0
+    call date_haruna_ch3_9
+    return
 
 label date_louise_ch3_8:
     # ==== SCENE 1059 ====

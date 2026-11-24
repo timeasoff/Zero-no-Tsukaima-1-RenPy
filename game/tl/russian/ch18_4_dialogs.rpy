@@ -542,3 +542,190 @@ translate russian strings:
     old "(I really only ever act the same way, don't I…){#ch18_s_247}"
     new "Я и правда всегда действую одинаково, да…"
 
+    # ==== extra SCENE 1199–1203 (date) ====
+    old "Hmm, the forest at night is pretty eerie, isn't it?{#ch18_s_249}"
+    new "Хм, ночью в лесу довольно жутко, правда?"
+
+    old "Still, I don't mind the night air. It's quiet, and kind of calming…{#ch18_s_250}"
+    new "Впрочем, ночной воздух мне нравится. Тишина, и как-то спокойнее…"
+
+    old "No way… A Reconquista soldier?{#ch18_s_251}"
+    new "Не может быть… Солдат Реконкисты?"
+
+    old "Ugh… I think I got lost. That's strange—this place should be familiar…{#ch18_l_188}"
+    new "Ух… Кажется, я заблудилась. Странно — это место должно быть знакомым…"
+
+    old "Louise?{#ch18_s_252}"
+    new "Луиза?"
+
+    old "Eek!? M-Mmff!?{#ch18_l_189}"
+    new "Ай!? М-ммф!?"
+
+    old "Don't shout. If the enemy's patrolling nearby, what are we supposed to do?{#ch18_s_253}"
+    new "Не кричи. Если враг тут патрулирует, что мы будем делать?"
+
+    old "Mm… fight…? Pf, pfft…!{#ch18_l_190}"
+    new "Мм… драться…? Пф, пфф…!"
+
+    old "W-What are you doing?! When you covered my mouth I honestly thought my heart would stop!!{#ch18_l_191}"
+    new "Ч-Что ты делаешь!? Когда ты закрыл мне рот, я и правда подумала, что сердце остановилось!!"
+
+    old "Sorry about that. But if I called out to you, you'd scream at the top of your lungs…{#ch18_s_254}"
+    new "Прости. Но если бы я окликнул тебя, ты бы заорала на весь лес…"
+
+    old "If there's anyone who wouldn't jump out of their skin when someone calls their name from behind in an empty forest at night, I'd like to see their face.{#ch18_l_192}"
+    new "Если найдётся человек, который не вздрогнет, когда его окликнут сзади в пустом лесу ночью, я бы посмотрела на него."
+
+    old "Tabitha, for one.{#ch18_s_255}"
+    new "Например, Табаса."
+
+    old "H-Hey, that was instant!{#ch18_l_193}"
+    new "Э-Эй, ты сразу ответил!"
+
+    old "Anyway, why were you wandering around outside at this hour? You know what we're doing tomorrow, don't you?{#ch18_s_256}"
+    new "И всё же, почему ты бродил в такую пору? Ты же знаешь, что мы делаем завтра?"
+
+    old "What about you? What are you doing out here?{#ch18_l_194}"
+    new "А ты сам? Что ты тут делаешь?"
+
+    old "Answering a question with a question? You don't happen to…{#ch18_s_257}"
+    new "Отвечаешь вопросом на вопрос? Ты случайно не…"
+
+    old "Did you come out here to cool your head?{#ch18_s_258}"
+    new "Ты вышел остыть?"
+
+    old "W-What a casually cruel thing to say. I'm perfectly calm. It's just…{#ch18_l_195}"
+    new "Ч-Что за неожиданно жестокие слова. Я совершенно спокойна. Просто…"
+
+    old "Just?{#ch18_s_259}"
+    new "Просто?"
+
+    old "I was thinking about things and got all worked up, so I came out for a bit of night air. That's all.{#ch18_l_196}"
+    new "Я думала о разном, и мне стало не по себе, вот я и вышла подышать ночным воздухом. И всё."
+
+    old "Did you come to scout the warship?{#ch18_s_260}"
+    new "Ты пришёл разузнать про боевой корабль?"
+
+    old "N-No, I didn't! I'm not a soldier—I wouldn't know what I was looking at anyway.{#ch18_l_197}"
+    new "Н-Нет! Я не солдат — я бы всё равно ничего не поняла, даже если бы посмотрела."
+
+    old "Still, I have to face a warship that big…{#ch18_l_198}"
+    new "Но мне всё равно предстоит встретиться с таким огромным кораблём…"
+
+    old "Were you thinking of running away?{#ch18_s_261}"
+    new "Ты думал сбежать?"
+
+    old "Yes. I was looking up at the moon, thinking how wonderful it would be if I could.{#ch18_l_199}"
+    new "Да. Я смотрела на луну и думала, как было бы хорошо, если бы я могла."
+
+    old "Are you worried?{#ch18_s_262}"
+    new "Ты волнуешься?"
+
+    old "Anyone who isn't worried in a situation like this… I don't want to be that kind of person.{#ch18_l_200}"
+    new "Тот, кто в такой ситуации не волнуется… я не хочу быть таким человеком."
+
+    old "…{#ch18_s_263}"
+    new "……"
+
+    old "My first use of Void magic. And failure is absolutely not an option…{#ch18_l_201}"
+    new "Я впервые применю Пустоту. И ошибка недопустима…"
+
+    old "Until just recently, I was 'Zero Louise'!{#ch18_l_202}"
+    new "Совсем недавно я была «Нулизой»!"
+
+    old "Louise the zero—good for nothing, with no talent at all.{#ch18_l_203}"
+    new "Нулевая Луиза — ни на что не годная, без всяких способностей."
+
+    old "And that zero I used to be is the one whispering to me now.{#ch18_l_204}"
+    new "И вот эта нулевая, какой я была, теперь шепчет мне."
+
+    old "Asking whether I can save everyone at the academy and Tristain—whether I can stand up to Reconquista.{#ch18_l_205}"
+    new "Спросить, смогу ли я спасти всех в академии и Тристейн, смогу ли противостоять Реконкисте."
+
+    old "And I'm worried about Her Majesty too… Haaah.{#ch18_l_206}"
+    new "И ещё я беспокоюсь о Её Величестве… Ах."
+
+    old "Saito… I feel like I'm being crushed under the weight of it all.{#ch18_l_207}"
+    new "Сайто… Мне кажется, меня раздавливает всё это бремя."
+
+    old "Don't overthink it. Things'll work out somehow.{#ch18_s_264}"
+    new "Не усложняй. Всё как-нибудь образуется."
+
+    old "What's that supposed to mean! Can't you say something nicer—some real comfort or encouragement?{#ch18_l_208}"
+    new "Что это значит! Ты не можешь сказать что-то получше — по-настоящему утешить или подбодрить?"
+
+    old "If it weren't me here, but some guy like the prince from that play the other day, maybe I could say stuff like that.{#ch18_s_265}"
+    new "Если бы здесь был не я, а какой-нибудь парень вроде принца из той пьесы, что была на днях, может, я бы и сказал что-то такое."
+
+    old "My little mistress with hair the color of sunrise. The goddess of victory is always by your side.{#ch18_s_266}"
+    new "Моя маленькая госпожа с волосами цвета утренней зари. Богиня победы всегда рядом с тобой."
+
+    old "After all, your beauty commands everything around you.{#ch18_s_267}"
+    new "Ведь твоя красота повелевает всем вокруг."
+
+    old "Even the things that envy your beauty… or something.{#ch18_s_268}"
+    new "Даже те, кто завидуют твоей красоте… или что-то в этом роде."
+
+    old "B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}"
+    new "Б-Ба-ха-ха-ха-ха-ха! Что это, что это, что э-э-то!? А-ха-ха-ха-ха — хи, хи…"
+
+    old "See? I knew I'd get laughed at. Coming up with lines like that is mortifying, you know.{#ch18_s_269}"
+    new "Ну вот? Я знал, что меня рассмеёшь. Придумывать такие реплики — смертельно стыдно, знаешь ли."
+
+    old "You really have no taste. From now on, embarrassing lines are forbidden.{#ch18_l_210}"
+    new "У тебя и правда нет вкуса. Отныне говорить постыдные вещи запрещено."
+
+    old "As if I'd say something that stupid.{#ch18_s_270}"
+    new "Как будто я скажу такую глупость."
+
+    old "But… thank you.{#ch18_l_211}"
+    new "Но… спасибо."
+
+    old "Huh?{#ch18_s_271}"
+    new "Э?"
+
+    old "Thanks to your silly, embarrassing words, the tension's gone out of my shoulders. Maybe I can get some real sleep now.{#ch18_l_212}"
+    new "Благодаря твоим глупым, нелепым словам напряжение ушло из плеч. Может, теперь я и правда смогу уснуть."
+
+    old "(Louise laid a hand against my face.){#ch18_s_278}"
+    new "Луиза положила руку мне на лицо."
+
+    old "What's that? Why are you touching my face…? Did I get something on it?{#ch18_s_272}"
+    new "Что это? Зачем ты трогаешь моё лицо…? Я чем-то испачкался?"
+
+    old "Your face is cold, Saito.{#ch18_l_213}"
+    new "У тебя холодное лицо, Сайто."
+
+    old "…Huh? Well, it is night.{#ch18_s_273}"
+    new "…Э? Ну, ночь же."
+
+    old "Only for now, though.{#ch18_l_214}"
+    new "Но только сейчас."
+
+    old "(Louise went on slowly stroking my cheek just like that.){#ch18_s_279}"
+    new "Луиза всё так же медленно гладила мою щеку."
+
+    old "There. Warmer now, isn't it?{#ch18_l_215}"
+    new "Вот. Тепло стало, да?"
+
+    old "Mm? …Ah, yeah.{#ch18_s_274}"
+    new "Мм? …А, да."
+
+    old "Come on, Saito. I'll have you escorted to Mr. Colbert's room. You should be honored.{#ch18_l_216}"
+    new "Идём, Сайто. Я велю проводить тебя до комнаты профессора Кольбера. Должен быть благодарен."
+
+    old "O-Okay…{#ch18_s_275}"
+    new "Л-Ладно…"
+
+    old "Saito.{#ch18_l_217}"
+    new "Сайто."
+
+    old "What?{#ch18_s_276}"
+    new "Что?"
+
+    old "We'll win tomorrow. Absolutely.{#ch18_l_218}"
+    new "Завтра мы победим. Обязательно."
+
+    old "Yeah…{#ch18_s_277}"
+    new "Ага…"
+

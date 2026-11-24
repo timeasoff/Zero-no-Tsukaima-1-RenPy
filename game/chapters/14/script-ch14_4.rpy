@@ -633,17 +633,587 @@ label ch14_4_scene_618:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
+    # 【デート】キュルケ → scene 1189 (дата после финальной сцены 618).
+    # 【デート進行】 → scene 619 = начало следующей главы (после даты).
+    jump ch14_4_scene_1189
+
+# ---------------------------------------------------------------------------
+# extra 1485–1488 (поиски Уэзерби) портированы в script-ch14_2.rpy.
+# extra 1489–1492 (поиски Кирке) — ветка move-меню сцены 599.
+# ---------------------------------------------------------------------------
+
 label ch14_4_scene_1489:
-    jump game_end
-    return
+
+    # [BG       stage    image=+64, level=200]
+    $ fade_fx("id(64)")
+    # [TRANS trans("crossfade", 1000)]
+    # [BGM      bgm      play=+28]
+    play music t27 fadein 1.0
+    # [SPRITE   lay2     image=+493, level=160, dir=1A]
+    # [SPRITE   lay1     image=+302, level=160, dir=1A]
+    # シエスタ：あ、サイトさん！  [voice 14470]
+    voice "ch14_si_010"
+    si "Oh! Saito-san!{#ch14_si_010}"
+
+    # ルイズ：サイトっ！  [voice 5013]
+    voice "ch14_l_047"
+    l "Saito!{#ch14_l_047}"
+
+    # [SPRITE   lay2     hide]
+    # [SPRITE   lay1     hide]
+    # [SPRITE   lay5     image=+405, level=160, dir=1B]
+    # サイト：キュルケは……いたか？  [voice 10165]
+    voice "ch14_s_143"
+    s "Did you find… Kirche?{#ch14_s_143}"
+
+    # [SPRITE   lay5     x=224, y=0]
+    # [SPRITE   lay1     image=+308, level=160, dir=1A]
+    # ルイズ：だめ、どこにもいないわ。  [voice 5014]
+    voice "ch14_l_048"
+    l "No. She's nowhere.{#ch14_l_048}"
+
+    # [SPRITE   lay1     hide]
+    # [SPRITE   lay2     image=+489, level=160, dir=1A]
+    # シエスタ：警備の兵士さんにもお手伝いを
+    voice "ch14_si_011"
+    si "I asked the guards to help too.{#ch14_si_011}"
+
+    # [SPRITE   lay2     image=+528, level=160, dir=2A]
+    # シエスタ：これで少しは見つかりやすくなったはず
+    voice "ch14_si_012"
+    si "That should make her easier to find… though…{#ch14_si_012}"
+
+    # サイト：そ、そうか……。
+    voice "ch14_s_144"
+    s "I-I see. Then I'll search the other places too!{#ch14_s_144}"
+
+    # [SPRITE   lay2     hide]
+    # [SPRITE   lay1     image=+302, level=160, dir=1A]
+    # ルイズ：サイト、気をつけてね。
+    voice "ch14_l_049"
+    l "Be careful, Saito. The moment you find her, call me right away.{#ch14_l_049}"
+
+    # [SPRITE   lay5     image=+401, level=160, dir=1B]
+    # サイト：ああ、分かった。  [voice 10167]
+    voice "ch14_s_145"
+    s "Yeah, I understand.{#ch14_s_145}"
+
+    stop sound
+    # [BGM      bgm      stop=1000]
+    stop music fadeout 1.0
+    # [SPRITE   lay1     hide]
+    # [SPRITE   lay5     hide]
+    # [BG       stage    hide]
+    # → next scene 1489 (стаб) → продолжение основной линии, сцена 604
+    jump ch14_3_scene_604
 
 label ch14_4_scene_1490:
-    jump game_end
-    return
+
+    # [BG       stage    image=+40, level=200]
+    $ fade_fx("town_night")
+    # [TRANS trans("crossfade", 1000)]
+    # [BGM      bgm      play=+8]
+    play music t7 fadein 1.0
+    play sound sfx_0037
+    # [SPRITE   lay5     image=+405, level=160, dir=1B]
+    # サイト：タバサ！
+    voice "ch14_s_146"
+    s "Tabitha! Montmon!{#ch14_s_146}"
+
+    # サイト：キュルケは見つかった？  [voice 10169]
+    voice "ch14_s_147"
+    s "Did you find Kirche?{#ch14_s_147}"
+
+    # [SPRITE   lay5     hide]
+    # [LAYER    lay0     image=+588, level=160, dir=1A]
+    # タバサ：……。
+    t "…{#ch14_t_019}"
+
+    # [LAYER    lay0     x=224, y=0]
+    # [SPRITE   lay3     image=+858, level=160, dir=1A]
+    # モンモランシー：ダメね。
+    voice "ch14_m_018"
+    m "No luck. We have no leads here either.{#ch14_m_018}"
+
+    # [SPRITE   lay3     hide]
+    # [LAYER    lay0     hide]
+    # [SPRITE   lay5     image=+440, level=160, dir=2B]
+    # サイト：そうか。
+    voice "ch14_s_148"
+    s "I see. I'll check the other places, then.{#ch14_s_148}"
+
+    # [SPRITE   lay5     x=224, y=0]
+    # [LAYER    lay0     image=+594, level=160, dir=1A]
+    # タバサ：キュルケをお願い。  [voice 15526]
+    voice "ch14_t_020"
+    t "Please find Kirche.{#ch14_t_020}"
+
+    # [SPRITE   lay5     image=+401, level=160, dir=1B]
+    # サイト：分かってるって。  [voice 10171]
+    voice "ch14_s_149"
+    s "I know.{#ch14_s_149}"
+
+    # [LAYER    lay0     hide]
+    # [SPRITE   lay3     image=+858, level=160, dir=1A]
+    # モンモランシー：……。  [voice 4012]
+    voice "ch14_m_019"
+    m "…{#ch14_m_019}"
+
+    # [SPRITE   lay5     image=+405, level=160, dir=1B]
+    # サイト：（大丈夫だって。
+    s "(She'll be fine. It's Kirche, after all… Yeah… Kirche will be fine!){#ch14_s_150}"
+
+    stop sound
+    # [BGM      bgm      stop=1000]
+    stop music fadeout 1.0
+    # [SPRITE   lay3     hide]
+    # [SPRITE   lay5     hide]
+    # [BG       stage    hide]
+    # → next scene 1490 (стаб) → продолжение основной линии, сцена 604
+    jump ch14_3_scene_604
 
 label ch14_4_scene_1491:
-    jump game_end
-    return
+
+    # [BG       stage    image=+49, level=200]
+    $ fade_fx("cafe_entrance_night")
+    # [TRANS trans("crossfade", 1000)]
+    # [BGM      bgm      play=+8]
+    play music t7 fadein 1.0
+    # [SPRITE   lay5     image=+407, level=160, dir=1B]
+    # サイト：（この裏路地から分かれたはずだけど、
+    s "(We should have split off from this back alley, but there's no trace of her…){#ch14_s_151}"
+
+    # [SPRITE   lay5     image=+405, level=160, dir=1B]
+    # サイト：ギーシュ！
+    voice "ch14_s_152"
+    s "Guiche! Did you find Kirche?{#ch14_s_152}"
+
+    # [SPRITE   lay5     x=224, y=0]
+    # [SPRITE   lay4     image=+561, level=160, dir=1A]
+    # ギーシュ：ダメだ。
+    voice "ch14_g_001"
+    g "No. How about you?{#ch14_g_001}"
+
+    # [SPRITE   lay5     image=+407, level=160, dir=1B]
+    # サイト：いない……。  [voice 10173]
+    voice "ch14_s_153"
+    s "Not here…{#ch14_s_153}"
+
+    # [SPRITE   lay4     hide]
+    # [SPRITE   lay7     image=+966, level=160, dir=1B]
+    # ハルナ：平賀くん！  [voice 1962]
+    voice "ch14_ha_009"
+    ha "Hiraga-kun!{#ch14_ha_009}"
+
+    # ハルナ：キュルケさんが敵に捕まったって
+    voice "ch14_ha_010"
+    ha "I heard Kirche-san was taken by the enemy!{#ch14_ha_010}"
+
+    # [SPRITE   lay5     image=+405, level=160, dir=1B]
+    # サイト：ウェザリーがあの爆弾使いの
+    voice "ch14_s_154"
+    s "Weatherly was in with that bomb-thrower, it seems.{#ch14_s_154}"
+
+    # [SPRITE   lay5     image=+407, level=160, dir=1B]
+    # サイト：キュルケは俺をかばって……。  [voice 10175]
+    voice "ch14_s_155"
+    s "Kirche shielded me…{#ch14_s_155}"
+
+    # [SPRITE   lay7     image=+968, level=160, dir=1B]
+    # ハルナ：……。  [voice 1964]
+    voice "ch14_ha_011"
+    ha "…{#ch14_ha_011}"
+
+    # [SPRITE   lay5     image=+405, level=160, dir=1B]
+    # サイト：とりあえず他も探してみるよ！
+    voice "ch14_s_156"
+    s "I'll search the other places for now! Guiche, Haruna, I'm counting on you too.{#ch14_s_156}"
+
+    # [SPRITE   lay7     hide]
+    # [SPRITE   lay4     image=+559, level=160, dir=1A]
+    # ギーシュ：あたりまえさ。
+    voice "ch14_g_002"
+    g "Of course. Protecting a beautiful woman is a knight's duty.{#ch14_g_002}"
+
+    # [SPRITE   lay4     hide]
+    # [SPRITE   lay7     image=+962, level=160, dir=1B]
+    # ハルナ：私も探してみるわ。  [voice 1965]
+    voice "ch14_ha_012"
+    ha "I'll look too.{#ch14_ha_012}"
+
+    # [SPRITE   lay5     image=+401, level=160, dir=1B]
+    # サイト：じゃあ。  [voice 10177]
+    voice "ch14_s_157"
+    s "Right.{#ch14_s_157}"
+
+    # [SPRITE   lay7     image=+966, level=160, dir=1B]
+    # ハルナ：平賀くん、頑張ってね！  [voice 1966]
+    voice "ch14_ha_013"
+    ha "Hang in there, Hiraga-kun!{#ch14_ha_013}"
+
+    stop sound
+    # [BGM      bgm      stop=1000]
+    stop music fadeout 1.0
+    # [SPRITE   lay7     hide]
+    # [SPRITE   lay5     hide]
+    # [BG       stage    hide]
+    # → next scene 1491 (стаб) → продолжение основной линии, сцена 604
+    jump ch14_3_scene_604
+
+label ch14_4_scene_1492:
+
+    # [BG       stage    image=+60, level=200]
+    $ fade_fx("town_square_night")
+    # [TRANS trans("crossfade", 1000)]
+    # [BGM      bgm      play=+8]
+    play music t7 fadein 1.0
+    # [SPRITE   lay5     image=+440, level=160, dir=2B]
+    # サイト：（ここにはキュルケはいないみたいだな）
+    s "(Kirche isn't here either…){#ch14_s_158}"
+
+    # サイト：（どこに行っちまったんだよ、
+    s "(Where did you go, Kirche…?){#ch14_s_159}"
+
+    # [SPRITE   lay5     image=+407, level=160, dir=1B]
+    # サイト：……。
+    s "…{#ch14_s_160}"
+
+    # [SPRITE   lay5     image=+405, level=160, dir=1B]
+    # サイト：（ちくしょう、俺のせいだ。
+    s "(Damn it, this is my fault. If I'd been more careful…){#ch14_s_161}"
+
+    # サイト：（無事で待っててくれよ、キュルケ！）
+    s "(Stay safe and wait for me, Kirche!){#ch14_s_162}"
+
+    stop sound
+    # [BGM      bgm      stop=1000]
+    stop music fadeout 1.0
+    # [SPRITE   lay5     hide]
+    # [BG       stage    hide]
+    # → next scene 1492 (стаб) → продолжение основной линии, сцена 604
+    jump ch14_3_scene_604
+
+# ---------------------------------------------------------------------------
+# Дейт Кирке 1189–1193 (源码 SCENE 1189–1193); после него — сцена 619 = ch15.
+# ---------------------------------------------------------------------------
+
+label ch14_4_scene_1189:
+
+    # [BG       stage    image=+90, level=200]
+    $ fade_fx("sky_night")
+    # [TRANS trans("crossfade", 1000)]
+    # [BGM      bgm      play=+14]
+    play music t13 fadein 1.0
+    # サイト：（なんだか今日はいろいろなことがあって、
+    s "(So much happened today… I'm worn out.){#ch14_s_163}"
+
+    # [SPRITE   lay5     hide]
+    # [BG       stage    hide]
+    # [EVENT_CG event    image=+252, level=80]
+    $ dissolve_fx("id(252)")
+    # [TRANS trans("crossfade", 1000)]
+    # [BG       stage    vibrate=14]
+    # [EVENT_CG event    vibrate=14]
+    # [SPRITE   lay5     vibrate=14]
+    # [SPRITE   lay6     vibrate=14]
+    # [VIBRATE vibrate(2)]
+    $ shake_fx(duration=0.8)
+    # [BG       stage    hide, reset]
+    # [EVENT_CG event    reset]
+    # [SPRITE   lay5     hide, reset]
+    # [SPRITE   lay6     hide, reset]
+    # キュルケ：おにいちゃん。  [voice 2859]
+    voice "ch14_k_099"
+    k "Big brother.{#ch14_k_099}"
+
+    # サイト：おわっ、キュルケ！  [voice 9078]
+    voice "ch14_s_164"
+    s "Whoa! Kirche!{#ch14_s_164}"
+
+    # サイト：ど、どうしたんだ？
+    voice "ch14_s_165"
+    s "W-What's wrong? Out here so late at night.{#ch14_s_165}"
+
+    # キュルケ：あ、あのね。
+    voice "ch14_k_100"
+    k "U-Um… Well…{#ch14_k_100}"
+
+    # [EVENT_CG event    image=+253, level=80]
+    $ dissolve_fx("id(253)")
+    # キュルケ：おへやがこわいの……。  [voice 2861]
+    voice "ch14_k_101"
+    k "I'm scared of my room…{#ch14_k_101}"
+
+    # サイト：怖いって……。
+    voice "ch14_s_166"
+    s "Scared? Did something happen?{#ch14_s_166}"
+
+    # キュルケ：くらくて……しずかで……。  [voice 2862]
+    voice "ch14_k_102"
+    k "It's dark… and quiet…{#ch14_k_102}"
+
+    # キュルケ：ね、おにいちゃん。
+    voice "ch14_k_103"
+    k "Hey, big brother. Can I sleep with you…?{#ch14_k_103}"
+
+    # サイト：うっ。  [voice 9081]
+    voice "ch14_s_167"
+    s "Ugh.{#ch14_s_167}"
+
+    # キュルケ：ダメなの？  [voice 2864]
+    voice "ch14_k_104"
+    k "Is that not allowed?{#ch14_k_104}"
+
+    # サイト：ちょ、ちょっと待って！
+    voice "ch14_s_168"
+    s "W-Wait a second! You can't say that looking up at me like that…{#ch14_s_168}"
+
+    menu:
+        "Gladly{#ch14_4_c_1189_1}":
+            jump ch14_4_scene_1190
+        "…Well, all right{#ch14_4_c_1189_2}":
+            jump ch14_4_scene_1191
+        "N-No, absolutely not!{#ch14_4_c_1189_3}":
+            jump ch14_4_scene_1192
+
+label ch14_4_scene_1190:
+
+    # [BGM      bgm      play=+14]
+    play music t13 fadein 1.0
+    # [EVENT_CG event    image=+253, level=80]
+    $ dissolve_fx("id(253)")
+    # サイト：だ、大歓迎……かな？  [voice 9083]
+    voice "ch14_s_169"
+    s "M-More than welcome… I think?{#ch14_s_169}"
+
+    # [EVENT_CG event    image=+252, level=80]
+    $ dissolve_fx("id(252)")
+    # キュルケ：ホント！
+    voice "ch14_k_105"
+    k "Really! Big brother!{#ch14_k_105}"
+
+    # キュルケ：おにいちゃんといっしょ。
+    voice "ch14_k_106"
+    k "With big brother. Together with big brother.{#ch14_k_106}"
+
+    # サイト：ううっ……。
+    voice "ch14_s_170"
+    s "Ugh… Are you sure that was all right?{#ch14_s_170}"
+
+    # → next scene 1193
+    jump ch14_4_scene_1193
+
+label ch14_4_scene_1191:
+
+    # [BGM      bgm      play=+14]
+    play music t13 fadein 1.0
+    # [EVENT_CG event    image=+253, level=80]
+    $ dissolve_fx("id(253)")
+    # サイト：はぁ、仕方ないか。  [voice 9085]
+    voice "ch14_s_171"
+    s "Sigh. All right, then.{#ch14_s_171}"
+
+    # サイト：いいよ、
+    voice "ch14_s_172"
+    s "Fine. You can, Kirche.{#ch14_s_172}"
+
+    # [EVENT_CG event    image=+252, level=80]
+    $ dissolve_fx("id(252)")
+    # キュルケ：ホント！
+    voice "ch14_k_107"
+    k "Really! Big brother!{#ch14_k_107}"
+
+    # サイト：こんなキュルケを放ってはおけないもんな。  [voice 9087]
+    voice "ch14_s_173"
+    s "I can't just leave Kirche like this.{#ch14_s_173}"
+
+    # キュルケ：やった～～！
+    voice "ch14_k_108"
+    k "Yayyy! With big brother! Together!{#ch14_k_108}"
+
+    # サイト：あはは。  [voice 9088]
+    voice "ch14_s_174"
+    s "Ahaha.{#ch14_s_174}"
+
+    # → next scene 1193
+    jump ch14_4_scene_1193
+
+label ch14_4_scene_1192:
+
+    # [BGM      bgm      play=+14]
+    play music t13 fadein 1.0
+    # [EVENT_CG event    image=+253, level=80]
+    $ dissolve_fx("id(253)")
+    # サイト：ダメ！
+    voice "ch14_s_175"
+    s "No! Absolutely not!{#ch14_s_175}"
+
+    # キュルケ：そんな、おにいちゃん！  [voice 2869]
+    voice "ch14_k_109"
+    k "But, big brother!{#ch14_k_109}"
+
+    # サイト：そ、そんなこと言われたって！  [voice 9090]
+    voice "ch14_s_176"
+    s "D-Don't look at me like that!{#ch14_s_176}"
+
+    # キュルケ：うう～～。  [voice 2870]
+    voice "ch14_k_110"
+    k "Booohoo…{#ch14_k_110}"
+
+    # サイト：わ、分かった！
+    voice "ch14_s_177"
+    s "O-All right! I said all right, so don't cry!{#ch14_s_177}"
+
+    # [EVENT_CG event    image=+252, level=80]
+    $ dissolve_fx("id(252)")
+    # [BG       stage    vibrate=14]
+    # [EVENT_CG event    vibrate=14]
+    # [SPRITE   lay5     vibrate=14]
+    # [SPRITE   lay6     vibrate=14]
+    # [VIBRATE vibrate(2)]
+    $ shake_fx(duration=0.8)
+    # [BG       stage    hide, reset]
+    # [EVENT_CG event    reset]
+    # [SPRITE   lay5     hide, reset]
+    # [SPRITE   lay6     hide, reset]
+    # キュルケ：えへへ、おにいちゃん！
+    voice "ch14_k_111"
+    k "Ehehe, big brother! I love you~.{#ch14_k_111}"
+
+    # サイト：だ、抱きつくんじゃないって！  [voice 9092]
+    voice "ch14_s_178"
+    s "D-Don't just hug me!{#ch14_s_178}"
+
+    # → next scene 1193
+    jump ch14_4_scene_1193
+
+label ch14_4_scene_1193:
+
+    # [BGM      bgm      play=+14]
+    play music t13 fadein 1.0
+    # [EVENT_CG event    image=+252, level=80]
+    $ dissolve_fx("id(252)")
+    # サイト：（体は大人、頭は子供……って
+    s "(Body of an adult, mind of a child… What a handful…!){#ch14_s_179}"
+
+    # サイト：（でも、どうやってあやしたらいいんだ？）
+    s "(But how am I supposed to calm her down?){#ch14_s_180}"
+
+    # サイト：そうだ、キュルケ。  [voice 9093]
+    voice "ch14_s_181"
+    s "That's it, Kirche.{#ch14_s_181}"
+
+    # サイト：眠れないんだったら、なにかお話でもして
+    voice "ch14_s_182"
+    s "If you can't sleep, how about a story?{#ch14_s_182}"
+
+    # キュルケ：おはなし？
+    voice "ch14_k_112"
+    k "A story? Yes, tell me, tell me!{#ch14_k_112}"
+
+    # サイト：じゃあ『ウサギとカメ』のお話だな。  [voice 9095]
+    voice "ch14_s_183"
+    s "Then I'll tell you 'The Hare and the Tortoise'.{#ch14_s_183}"
+
+    # キュルケ：うさぎとかめ？  [voice 2873]
+    voice "ch14_k_113"
+    k "The hare and the tortoise?{#ch14_k_113}"
+
+    # サイト：お兄ちゃんの世界の昔話だよ。
+    voice "ch14_s_184"
+    s "It's an old tale from big brother's world. Once upon a time…{#ch14_s_184}"
+
+    # [SPRITE   lay6     hide]
+    # [SPRITE   lay5     hide]
+    # [EVENT_CG event    hide]
+    # [BG       stage    image=+90, level=200]
+    $ fade_fx("sky_night")
+    # [TRANS trans("crossfade", 1000)]
+    # null：………。 (no voice)
+    # [BG       stage    hide]
+    # [BG       stage    image=+43, level=200]
+    $ fade_fx("id(43)")
+    # [TRANS trans("crossfade", 1000)]
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # キュルケ：……スゥ……スゥ。  [voice 2874]
+    voice "ch14_k_114"
+    k "…Suu… Suu.{#ch14_k_114}"
+
+    # サイト：はあ、ようやく眠ってくれたか……。  [voice 9097]
+    voice "ch14_s_185"
+    s "Phew. Finally asleep, I guess…{#ch14_s_185}"
+
+    # [SPRITE   lay5     image=+412, level=160, dir=1C]
+    # サイト：いつものキュルケもいいけど、
+    voice "ch14_s_186"
+    s "The usual Kirche is nice, but this one isn't bad either.{#ch14_s_186}"
+
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # サイト：ん？
+    voice "ch14_s_187"
+    s "Hm? Now that I think about it…{#ch14_s_187}"
+
+    # [SPRITE   lay5     image=+416, level=160, dir=1C]
+    # サイト：どうやってキュルケを部屋まで運べばいいんだ？  [voice 9100]
+    voice "ch14_s_188"
+    s "How am I supposed to carry her back to her room?{#ch14_s_188}"
+
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # サイト：この状態をルイズに見られたら……。  [voice 9101]
+    voice "ch14_s_189"
+    s "If Louise sees me like this…{#ch14_s_189}"
+
+    # [VIBRATE vibrate(1)]
+    $ shake_fx(duration=0.8)
+    # サイト：（がたがたぶるぶる……）
+    s "(Chattering and trembling…){#ch14_s_190}"
+
+    # キュルケ：……スゥ……スゥ。  [voice 2875]
+    voice "ch14_k_115"
+    k "…Suu… Suu.{#ch14_k_115}"
+
+    # [SPRITE   lay5     image=+412, level=160, dir=1C]
+    # サイト：……。  [voice 9102]
+    voice "ch14_s_191"
+    s "…{#ch14_s_191}"
+
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # サイト：しょうがない。
+    voice "ch14_s_192"
+    s "No choice. Might as well brace myself.{#ch14_s_192}"
+
+    # [SPRITE   lay5     image=+416, level=160, dir=1C]
+    # サイト：ルイズなんて、怖くない。
+    voice "ch14_s_193"
+    s "Louise isn't scary. Louise isn't scary.{#ch14_s_193}"
+
+    # [SPRITE   lay5     image=+418, level=160, dir=1C]
+    # [VIBRATE vibrate(1)]
+    $ shake_fx(duration=0.8)
+    # サイト：（がたがたぶるぶる……）
+    s "(Chattering and trembling…){#ch14_s_194}"
+
+    # キュルケ：……んっ、おにいちゃん。  [voice 2876]
+    voice "ch14_k_116"
+    k "…Mm, big brother.{#ch14_k_116}"
+
+    # キュルケ：……だいすき。  [voice 2877]
+    voice "ch14_k_117"
+    k "…I love you.{#ch14_k_117}"
+
+    # サイト：（もう、俺はどうしたらいいんですか！）
+    s "(What am I supposed to do!){#ch14_s_195}"
+
+    stop sound
+    # [BGM      bgm      stop=1000]
+    stop music fadeout 1.0
+    # [SPRITE   lay6     hide]
+    # [SPRITE   lay5     hide]
+    # [BG       stage    hide]
+    # [COFFEE]
+    pause 1.0
+    # → next scene 619 = начало главы 15
+    jump ch15
 
     # ==== КОНЕЦ ГЛАВЫ 14 ====
     jump ch15

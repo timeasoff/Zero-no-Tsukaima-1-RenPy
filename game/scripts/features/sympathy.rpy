@@ -651,7 +651,10 @@ init python:
 # =============================================================================
 init python:
     DELE_SCENES = {
-        0: "sp_l1",              # 1699 — уже подключён в 7 гейтах
+        # Слот 0 имеет три вариации по event[0]: 1699/1700/1701.
+        # 1699 = sp_l1, 1700 = sp_d1_scene_1700, 1701 = sp91_scene_1701 —
+        # все три резолвятся tndl_scene_label() и доступны из 7 гейтов даты.
+        0: "sp_l1",              # 1699 + 0 — уже подключён в 7 гейтах
         1: "sp91_scene_1702",    # 1697 + 2 + 1*3 + 0
         2: "sp91_scene_1705",
         3: "sp91_scene_1708",
@@ -668,15 +671,26 @@ init python:
     }
 
     def tndl_scene_label(is_tun, slot, event_value=0):
-        """Лейбл extra-сцены по канону: base + 2 + slot*3 + event[slot]."""
+        """Лейбл extra-сцены по канону: base + 2 + slot*3 + event[slot].
+
+        Все 6 слотов × 3 значения event — это 18 самостоятельных входов
+        (тундэре: 1535…1552, дэре: 1699…1716). Канон PS2:
+        getTunDeleScene() — SCENE_0003.txt:2485-2529.
+        """
         base = 1533 if is_tun else 1697
         scene_id = base + 2 + slot * 3 + event_value
         if is_tun:
             return "sp90_scene_" + str(scene_id)
-        # Слот 0 дэре — кормёжка (sp_l1, сцена 1699), уже подключён в гейтах.
-        # event[0]==2 (приоритетный уровень) не меняет базовую сцену слота 0.
+        # Дэре, слот 0: event 0/1/2 → сцены 1699/1700/1701 — три разных входа.
+        # 1699 = sp_l1 (кормёжка); 1700 лежит в sp_d1.rpy под префиксом
+        # sp_d1_scene_* (в sp91.rpy сцены 1700 нет); 1701 = sp91_scene_1701.
+        # Раньше любое event[0] давало sp_l1, из-за чего sp_d1 и 1701 были
+        # недостижимы из основной линии (аудит extra, reports/scene_audit_extra.md §5.2).
         if slot == 0:
-            return "sp_l1"
+            if event_value == 0:
+                return "sp_l1"
+            if event_value == 1:
+                return "sp_d1_scene_1700"
         return "sp91_scene_" + str(scene_id)
 
     def tndl_call_extra(is_tun, events, counter_kind="count"):

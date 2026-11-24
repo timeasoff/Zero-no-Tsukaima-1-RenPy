@@ -1126,7 +1126,300 @@ label ch18_4_scene_738:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
+
+    # 【デート】ルイズ → scene 1199 (dateItem), date((0x01000000 +739)) → ch19
+    $ portrait_choice([
+        {"char": "louise", "text": "Go on a date with Louise", "target": "date_louise_ch18_4"},
+    ])
+
     # ==== КОНЕЦ ГЛАВЫ 18 ====
-    jump game_end
+    # Исправление выхода: game_end → ch19 (продолжение — script-ch19_1.rpy)
+    jump ch19
+    return
+
+# ============================================================
+# ДАТА (extra scenes 1199–1203) — вход через portrait_choice сцены 738.
+# PS2: dateItem("ルイズ", 1199) → date(739). Возврат → jump ch19.
+# ============================================================
+label date_louise_ch18_4:
+
+    # ==== SCENE 1199: ночной лес ====
+    # [BG stage image=+87] → forest_night
+    $ fade_fx("forest_night")
+    # [TRANS trans("crossfade", 1000)]
+    # [BGM bgm play=+20]
+    play music t19 fadein 1.0
+    # [SE se1 play=+42, loop]
+    play sound sfx_0042
+    # [SPRITE lay5 image=+401]
+    # サイト：うーん、夜の森ってのは結構不気味だな。  [voice 8908]
+    voice "ch18_s_249"
+    s "Hmm, the forest at night is pretty eerie, isn't it?{#ch18_s_249}"
+    # サイト：でも、夜の空気自体は嫌いじゃないな。静かで、なんか落ち着く……。  [voice 8909]
+    voice "ch18_s_250"
+    s "Still, I don't mind the night air. It's quiet, and kind of calming…{#ch18_s_250}"
+    # [BGM stop=1000] / [SE se0 play=+75] / [BGM play=+18]
+    stop music fadeout 1.0
+    play sound sfx_0075
+    play music t17 fadein 1.0
+    # [SPRITE lay5 image=+405]
+    # サイト：まさか……。レコン・キスタの兵士？  [voice 8910]
+    voice "ch18_s_251"
+    s "No way… A Reconquista soldier?{#ch18_s_251}"
+    # ルイズ：うー……迷っちゃったかも。おかしいな、普段はお馴染みの場所のはずなのに……。  [voice 4788]
+    voice "ch18_l_188"
+    l "Ugh… I think I got lost. That's strange—this place should be familiar…{#ch18_l_188}"
+    # [SPRITE lay5 image=+407]
+    # サイト：ルイズ？  [voice 8911]
+    voice "ch18_s_252"
+    s "Louise?{#ch18_s_252}"
+    # [BGM stop=1000] / [BGM play=+12] / [VIBRATE vibrate(1)]
+    stop music fadeout 1.0
+    play music t11 fadein 1.0
+    $ shake_fx(duration=0.8)
+    # [SPRITE lay5 x=224] / [SPRITE lay1 image=+306]
+    # ルイズ：うひぃっ！？！む、むぐぅっ？  [voice 4789]
+    voice "ch18_l_189"
+    l "Eek!? M-Mmff!?{#ch18_l_189}"
+    # [SPRITE lay5 image=+405]
+    # サイト：大きな声出すな、敵が見回りでもしてたらどうすんだよ。  [voice 8912]
+    voice "ch18_s_253"
+    s "Don't shout. If the enemy's patrolling nearby, what are we supposed to do?{#ch18_s_253}"
+    # ルイズ：ふぁ、ふぁいと……？ぷ、ぷふぁっ……！  [voice 4790]
+    voice "ch18_l_190"
+    l "Mm… fight…? Pf, pfft…!{#ch18_l_190}"
+    # [SPRITE lay1 image=+339]
+    # ルイズ：い、いきなり何すんのよ！口をふさがれた時は本気で心臓が止まるかって思ったんだからね！！  [voice 4791]
+    voice "ch18_l_191"
+    l "W-What are you doing?! When you covered my mouth I honestly thought my heart would stop!!{#ch18_l_191}"
+    # [SPRITE lay5 image=+440]
+    # サイト：それは悪かったよ。でも、声かけたら思いきり叫ぶから……。  [voice 8913]
+    voice "ch18_s_254"
+    s "Sorry about that. But if I called out to you, you'd scream at the top of your lungs…{#ch18_s_254}"
+    # ルイズ：誰もいない夜の森の中を歩いてて背後から名前呼ばれて、びっくりしない人間がいたら顔を拝んでみたいわよ。  [voice 4792]
+    voice "ch18_l_192"
+    l "If there's anyone who wouldn't jump out of their skin when someone calls their name from behind in an empty forest at night, I'd like to see their face.{#ch18_l_192}"
+    # [SPRITE lay5 image=+407]
+    # サイト：タバサとか。  [voice 8914]
+    voice "ch18_s_255"
+    s "Tabitha, for one.{#ch18_s_255}"
+    # [SPRITE lay1 image=+306]
+    # ルイズ：って、即答っ！  [voice 4793]
+    voice "ch18_l_193"
+    l "H-Hey, that was instant!{#ch18_l_193}"
+    # [SPRITE lay5 image=+405]
+    # サイト：ところで、どうしてこんな時間に外をうろついてたんだ？明日は何をやるのか分かってるだろ？  [voice 8915]
+    voice "ch18_s_256"
+    s "Anyway, why were you wandering around outside at this hour? You know what we're doing tomorrow, don't you?{#ch18_s_256}"
+    # [SPRITE lay1 image=+302]
+    # ルイズ：あんたこそ、いったいどうしたのよ。  [voice 4794]
+    voice "ch18_l_194"
+    l "What about you? What are you doing out here?{#ch18_l_194}"
+    # [SPRITE lay5 image=+438]
+    # サイト：質問に質問で返してくるか。おまえ、ひょっとして……、  [voice 8916]
+    voice "ch18_s_257"
+    s "Answering a question with a question? You don't happen to…{#ch18_s_257}"
+
+    # 【選択肢】頭を冷やしに来たのか？/軍艦を偵察に来たのか？/逃げ出すつもりだったとか？ → 1200/1201/1202
+    menu:
+        "Did you come to cool your head?{#ch18_4_c_1199_1}":
+            # ==== SCENE 1200 ====
+            # [BGM play=+12] / [SE se1 play=+42] / [BG +87]
+            play music t11 fadein 1.0
+            play sound sfx_0042
+            $ fade_fx("forest_night")
+            # [SPRITE lay5 image=+440]
+            # サイト：頭でも冷やしに来たのか？  [voice 8917]
+            voice "ch18_s_258"
+            s "Did you come out here to cool your head?{#ch18_s_258}"
+            # [SPRITE lay1 image=+335]
+            # ルイズ：な、なんかさりげなくひどいこと言うわね。わたしはいたって冷静よ。ただ……。  [voice 4795]
+            voice "ch18_l_195"
+            l "W-What a casually cruel thing to say. I'm perfectly calm. It's just…{#ch18_l_195}"
+            # [SPRITE lay5 image=+407]
+            # サイト：ただ？  [voice 8918]
+            voice "ch18_s_259"
+            s "Just?{#ch18_s_259}"
+            # [SPRITE lay1 image=+302]
+            # ルイズ：いろいろ考えてたらモヤモヤしてきて、ちょっと夜風に当たりに来ただけ。  [voice 4796]
+            voice "ch18_l_196"
+            l "I was thinking about things and got all worked up, so I came out for a bit of night air. That's all.{#ch18_l_196}"
+
+        "Did you come to scout the warship?{#ch18_4_c_1199_2}":
+            # ==== SCENE 1201 ====
+            play music t11 fadein 1.0
+            play sound sfx_0042
+            $ fade_fx("forest_night")
+            # [SPRITE lay5 image=+407]
+            # サイト：軍艦を偵察に来たのか？  [voice 8919]
+            voice "ch18_s_260"
+            s "Did you come to scout the warship?{#ch18_s_260}"
+            # [SPRITE lay1 image=+306]
+            # ルイズ：ち、違うわよ！わたしは軍人じゃないんだから、軍艦なんか眺めたってよく分からないし。  [voice 4797]
+            voice "ch18_l_197"
+            l "N-No, I didn't! I'm not a soldier—I wouldn't know what I was looking at anyway.{#ch18_l_197}"
+            # [SPRITE lay1 image=+308]
+            # ルイズ：でも、こんな大きな軍艦と対峙しなきゃいけないのね……。  [voice 4798]
+            voice "ch18_l_198"
+            l "Still, I have to face a warship that big…{#ch18_l_198}"
+
+        "Were you thinking of running away?{#ch18_4_c_1199_3}":
+            # ==== SCENE 1202 ====
+            play music t11 fadein 1.0
+            play sound sfx_0042
+            $ fade_fx("forest_night")
+            # [SPRITE lay5 image=+440]
+            # サイト：逃げ出すつもりだったとか？  [voice 8920]
+            voice "ch18_s_261"
+            s "Were you thinking of running away?{#ch18_s_261}"
+            # [SPRITE lay1 image=+308]
+            # ルイズ：そうね。そうできたらどんなにいいだろうって、思いながら月を見上げてたわ。  [voice 4799]
+            voice "ch18_l_199"
+            l "Yes. I was looking up at the moon, thinking how wonderful it would be if I could.{#ch18_l_199}"
+            # [SPRITE lay5 image=+407]
+            # サイト：不安、か？  [voice 8921]
+            voice "ch18_s_262"
+            s "Are you worried?{#ch18_s_262}"
+            # ルイズ：こんな状況で不安にならない人間なんて……。わたしはそんな人間にはなりたくないわよ。  [voice 4800]
+            voice "ch18_l_200"
+            l "Anyone who isn't worried in a situation like this… I don't want to be that kind of person.{#ch18_l_200}"
+
+    # ==== SCENE 1203 (общая ветка) ====
+    play music t11 fadein 1.0
+    play sound sfx_0042
+    $ fade_fx("forest_night")
+    # [SPRITE lay1 image=+302] / [SPRITE lay5 image=+407]
+    # サイト：……。  [voice 8922]
+    voice "ch18_s_263"
+    s "…{#ch18_s_263}"
+    # ルイズ：初めての虚無の魔法。それも失敗は絶対に許されない……。  [voice 4801]
+    voice "ch18_l_201"
+    l "My first use of Void magic. And failure is absolutely not an option…{#ch18_l_201}"
+    # [SPRITE lay1 image=+308]
+    # ルイズ：わたし、ちょっと前までは『ゼロのルイズ』だったのよ！  [voice 4802]
+    voice "ch18_l_202"
+    l "Until just recently, I was 'Zero Louise'!{#ch18_l_202}"
+    # ルイズ：何にもできない、何の取り柄もないからっぽのルイズ。  [voice 4803]
+    voice "ch18_l_203"
+    l "Louise the zero—good for nothing, with no talent at all.{#ch18_l_203}"
+    # [SPRITE lay1 image=+302]
+    # ルイズ：そんなゼロだった頃のわたしが、わたしがささやくの。  [voice 4804]
+    voice "ch18_l_204"
+    l "And that zero I used to be is the one whispering to me now.{#ch18_l_204}"
+    # [SPRITE lay1 image=+341]
+    # ルイズ：学院のみんなやトリスタニアを救えるのか、レコン・キスタと渡り合えるのかってね。  [voice 4805]
+    voice "ch18_l_205"
+    l "Asking whether I can save everyone at the academy and Tristain—whether I can stand up to Reconquista.{#ch18_l_205}"
+    # ルイズ：女王陛下のことも気になるし……。はぁ。  [voice 4806]
+    voice "ch18_l_206"
+    l "And I'm worried about Her Majesty too… Haaah.{#ch18_l_206}"
+    # [SPRITE lay1 image=+308]
+    # ルイズ：サイト……。わたし、重圧につぶれそうなの。  [voice 4807]
+    voice "ch18_l_207"
+    l "Saito… I feel like I'm being crushed under the weight of it all.{#ch18_l_207}"
+    # [SPRITE lay5 image=+434]
+    # サイト：難しく考えるなよ。なるようになるって。  [voice 8923]
+    voice "ch18_s_264"
+    s "Don't overthink it. Things'll work out somehow.{#ch18_s_264}"
+    # [SPRITE lay1 image=+306]
+    # ルイズ：何よそれ！もうちょっと気の利いたなぐさめとかはげましとか言えないの？  [voice 4808]
+    voice "ch18_l_208"
+    l "What's that supposed to mean! Can't you say something nicer—some real comfort or encouragement?{#ch18_l_208}"
+    # サイト：今ここにいるのが俺じゃなくて、こないだの劇の王子さまみたいな奴だったら、そーゆーことも言えたかもな。  [voice 8924]
+    voice "ch18_s_265"
+    s "If it weren't me here, but some guy like the prince from that play the other day, maybe I could say stuff like that.{#ch18_s_265}"
+    # [SPRITE lay5 image=+402]
+    # サイト：朝焼け色の髪をした、ボクの小さなご主人様。いつでも勝利の女神はきみのそばにひかえているよ。  [voice 8925]
+    voice "ch18_s_266"
+    s "My little mistress with hair the color of sunrise. The goddess of victory is always by your side.{#ch18_s_266}"
+    # [SPRITE lay5 image=+404]
+    # サイト：だってほら、きみの美貌はあらゆるものを従えてしまうのだから。  [voice 8926]
+    voice "ch18_s_267"
+    s "After all, your beauty commands everything around you.{#ch18_s_267}"
+    # サイト：たとえきみの美しさに嫉妬しているものでさえも……って。  [voice 8927]
+    voice "ch18_s_268"
+    s "Even the things that envy your beauty… or something.{#ch18_s_268}"
+    # [SPRITE lay5 image=+403] / [SPRITE lay1 image=+304]
+    # ルイズ：ぶ、ぶはははははははははっ！なよそれなよそれなよそれ～っ！！あははははははっ、ひーっ、ひーっ……。  [voice 4809]
+    voice "ch18_l_209"
+    l "B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}"
+    # [SPRITE lay5 image=+438]
+    # サイト：ほら見ろ、やっぱり笑われた。実際死ぬほど恥ずかしいんだぞ、こーゆー台詞考えるの。  [voice 8928]
+    voice "ch18_s_269"
+    s "See? I knew I'd get laughed at. Coming up with lines like that is mortifying, you know.{#ch18_s_269}"
+    # ルイズ：あんた、やっぱりセンスがないわ。これからは恥ずかしいこと言うの禁止だからね。  [voice 4810]
+    voice "ch18_l_210"
+    l "You really have no taste. From now on, embarrassing lines are forbidden.{#ch18_l_210}"
+    # [SPRITE lay5 image=+401]
+    # サイト：言わねえって、こんなアホなこと。  [voice 8929]
+    voice "ch18_s_270"
+    s "As if I'd say something that stupid.{#ch18_s_270}"
+    # [SPRITE lay1 image=+310]
+    # ルイズ：でも、ありがと。  [voice 4811]
+    voice "ch18_l_211"
+    l "But… thank you.{#ch18_l_211}"
+    # [SPRITE lay5 image=+407]
+    # サイト：へ？  [voice 8930]
+    voice "ch18_s_271"
+    s "Huh?{#ch18_s_271}"
+    # ルイズ：あなたの適当な恥ずかしい言葉のおかげで、なんだか肩から力が抜けちゃった。今なら少しはぐっすり眠れそう、かな？  [voice 4812]
+    voice "ch18_l_212"
+    l "Thanks to your silly, embarrassing words, the tension's gone out of my shoulders. Maybe I can get some real sleep now.{#ch18_l_212}"
+    # サイト：（ルイズが俺の顔に手を添えた）
+    s "(Louise laid a hand against my face.){#ch18_s_278}"
+    # サイト：なんだよ、俺の顔に手なんか……。なんかついてたか？  [voice 8931]
+    voice "ch18_s_272"
+    s "What's that? Why are you touching my face…? Did I get something on it?{#ch18_s_272}"
+    # [SPRITE lay1 image=+308]
+    # ルイズ：冷たいね、サイトの顔。  [voice 4813]
+    voice "ch18_l_213"
+    l "Your face is cold, Saito.{#ch18_l_213}"
+    # サイト：……え？そりゃあ夜だし。  [voice 8932]
+    voice "ch18_s_273"
+    s "…Huh? Well, it is night.{#ch18_s_273}"
+    # [SPRITE lay1 image=+310]
+    # ルイズ：今だけなんだからね。  [voice 4814]
+    voice "ch18_l_214"
+    l "Only for now, though.{#ch18_l_214}"
+    # サイト：（ルイズは、そのまま俺の頬をゆっくり撫でていく）
+    s "(Louise went on slowly stroking my cheek just like that.){#ch18_s_279}"
+    # ルイズ：どう、これで少しはあったまったでしょ？  [voice 4815]
+    voice "ch18_l_215"
+    l "There. Warmer now, isn't it?{#ch18_l_215}"
+    # [SPRITE lay5 image=+409]
+    # サイト：ん？……あ、うん。  [voice 8933]
+    voice "ch18_s_274"
+    s "Mm? …Ah, yeah.{#ch18_s_274}"
+    # [SPRITE lay1 image=+343]
+    # ルイズ：いこ、サイト。ミスタ・コルベールの部屋まで送らせてあげる。光栄に思いなさいよね。  [voice 4816]
+    voice "ch18_l_216"
+    l "Come on, Saito. I'll have you escorted to Mr. Colbert's room. You should be honored.{#ch18_l_216}"
+    # [SPRITE lay5 image=+401]
+    # サイト：お、おぅ……。  [voice 8934]
+    voice "ch18_s_275"
+    s "O-Okay…{#ch18_s_275}"
+    # ルイズ：サイト。  [voice 4817]
+    voice "ch18_l_217"
+    l "Saito.{#ch18_l_217}"
+    # サイト：なんだ？  [voice 8935]
+    voice "ch18_s_276"
+    s "What?{#ch18_s_276}"
+    # [SPRITE lay1 image=+335]
+    # ルイズ：勝つわよ、明日は絶対。  [voice 4818]
+    voice "ch18_l_218"
+    l "We'll win tomorrow. Absolutely.{#ch18_l_218}"
+    # [SPRITE lay5 image=+401]
+    # サイト：ああ……。  [voice 8936]
+    voice "ch18_s_277"
+    s "Yeah…{#ch18_s_277}"
+
+    # [SE se1 stop=1]
+    stop sound
+    # [BGM bgm stop=1000]
+    stop music fadeout 1.0
+    # [SPRITE lay1 hide] / [SPRITE lay5 hide] / [BG hide]
+    # [COFFEE] → $ pause(1.0)
+    $ pause(1.0)
+    # → next scene 739: возврат из date() → jump ch19 в сцене 738
     return
 

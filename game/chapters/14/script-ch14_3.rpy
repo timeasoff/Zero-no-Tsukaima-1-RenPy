@@ -137,14 +137,15 @@ label ch14_3_scene_599:
     # サイト：（急がないと……。
     s "(Hurry… Kirche…){#ch14_s_085}"
 
-    # 【移動】 → extra 1489/1490/1491
+    # 【移動】廊下/表通り/裏通り → 600/601/602 → extra 1489/1490/1491
+    # (пустые стабы 600–603 из источника сохранены как узлы перехода)
     menu:
         "Corridor{#ch14_3_c_599_1}":
-            jump ch14_4_scene_1489
+            jump ch14_3_scene_600
         "The main street{#ch14_3_c_599_2}":
-            jump ch14_4_scene_1490
+            jump ch14_3_scene_601
         "The back alley{#ch14_3_c_599_3}":
-            jump ch14_4_scene_1491
+            jump ch14_3_scene_602
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -159,6 +160,9 @@ label ch14_3_scene_600:
     play music t27 fadein 1.0
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    # → next scene 1489
+    jump ch14_4_scene_1489
+
 label ch14_3_scene_601:
 
     # [BG       stage    image=+43, hide, level=10]
@@ -167,6 +171,9 @@ label ch14_3_scene_601:
     play music t27 fadein 1.0
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    # → next scene 1490
+    jump ch14_4_scene_1490
+
 label ch14_3_scene_602:
 
     # [BG       stage    image=+43, hide, level=10]
@@ -175,6 +182,9 @@ label ch14_3_scene_602:
     play music t27 fadein 1.0
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    # → next scene 1491
+    jump ch14_4_scene_1491
+
 label ch14_3_scene_603:
 
     # [BG       stage    image=+43, hide, level=10]
@@ -183,6 +193,9 @@ label ch14_3_scene_603:
     play music t27 fadein 1.0
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    # → next scene 1492
+    jump ch14_4_scene_1492
+
 label ch14_3_scene_604:
 
     # [BG       stage    image=+40, level=200]

@@ -270,3 +270,272 @@ translate russian strings:
     old "(Sigh… What am I supposed to do? At this rate, I won't last…){#ch14_s_142}"
     new "Фух… Что мне делать? Так я долго не продержусь…"
 
+    # extra 1489–1492 (поиски Кирке)
+    old "Oh! Saito-san!{#ch14_si_010}"
+    new "Ой! Сайто-сан!"
+
+    old "Saito!{#ch14_l_047}"
+    new "Сайто!"
+
+    old "Did you find… Kirche?{#ch14_s_143}"
+    new "Вы нашли… Кирке?"
+
+    old "No. She's nowhere.{#ch14_l_048}"
+    new "Нет. Её нигде нет."
+
+    old "I asked the guards to help too.{#ch14_si_011}"
+    new "Я попросила помочь стражников."
+
+    old "That should make her easier to find… though…{#ch14_si_012}"
+    new "Должно быть, так её легче найти… хотя…"
+
+    old "I-I see. Then I'll search the other places too!{#ch14_s_144}"
+    new "Т-Точно. Тогда поищу в других местах!"
+
+    old "Be careful, Saito. The moment you find her, call me right away.{#ch14_l_049}"
+    new "Сайто, будь осторожен. Как найдёшь Кирке — сразу позови меня."
+
+    old "Yeah, I understand.{#ch14_s_145}"
+    new "Да, понял."
+
+    old "Tabitha! Montmon!{#ch14_s_146}"
+    new "Табаса! Монмон!"
+
+    old "Did you find Kirche?{#ch14_s_147}"
+    new "Вы нашли Кирке?"
+
+    old "…{#ch14_t_019}"
+    new "…"
+
+    old "No luck. We have no leads here either.{#ch14_m_018}"
+    new "Нет. И тут никаких следов."
+
+    old "I see. I'll check the other places, then.{#ch14_s_148}"
+    new "Ясно. Тогда поищу в других местах."
+
+    old "Please find Kirche.{#ch14_t_020}"
+    new "Найди Кирке, пожалуйста."
+
+    old "I know.{#ch14_s_149}"
+    new "Я знаю."
+
+    old "…{#ch14_m_019}"
+    new "…"
+
+    old "(She'll be fine. It's Kirche, after all… Yeah… Kirche will be fine!){#ch14_s_150}"
+    new "Она справится. Всё-таки это Кирке… Да… с Кирке всё будет хорошо!"
+
+    old "(We should have split off from this back alley, but there's no trace of her…){#ch14_s_151}"
+    new "Мы должны были отделиться в этом переулке, но следов не осталось…"
+
+    old "Guiche! Did you find Kirche?{#ch14_s_152}"
+    new "Гиш! Кирке была тут?"
+
+    old "No. How about you?{#ch14_g_001}"
+    new "Нет. А у вас?"
+
+    old "Not here…{#ch14_s_153}"
+    new "Нет…"
+
+    old "Hiraga-kun!{#ch14_ha_009}"
+    new "Хигага-кун!"
+
+    old "I heard Kirche-san was taken by the enemy!{#ch14_ha_010}"
+    new "Я слышала, Кирке-сан схватили враги!"
+
+    old "Weatherly was in with that bomb-thrower, it seems.{#ch14_s_154}"
+    new "Уэзерби была связана с тем бомбистом, похоже."
+
+    old "Kirche shielded me…{#ch14_s_155}"
+    new "Кирке прикрыла меня…"
+
+    old "…{#ch14_ha_011}"
+    new "…"
+
+    old "I'll search the other places for now! Guiche, Haruna, I'm counting on you too.{#ch14_s_156}"
+    new "Пойду поищу в других местах! Гиш, Харуна, и на вас надеюсь."
+
+    old "Of course. Protecting a beautiful woman is a knight's duty.{#ch14_g_002}"
+    new "Само собой. Защищать прекрасных дам — долг рыцаря."
+
+    old "I'll look too.{#ch14_ha_012}"
+    new "Я тоже поищу."
+
+    old "Right.{#ch14_s_157}"
+    new "Ладно."
+
+    old "Hang in there, Hiraga-kun!{#ch14_ha_013}"
+    new "Хигага-кун, не сдавайся!"
+
+    old "(Kirche isn't here either…){#ch14_s_158}"
+    new "Похоже, Кирке здесь нет…"
+
+    old "(Where did you go, Kirche…?){#ch14_s_159}"
+    new "Куда ты пропала, Кирке…?"
+
+    old "…{#ch14_s_160}"
+    new "…"
+
+    old "(Damn it, this is my fault. If I'd been more careful…){#ch14_s_161}"
+    new "Чёрт, это всё из-за меня. Если бы я был повнимательнее…"
+
+    old "(Stay safe and wait for me, Kirche!){#ch14_s_162}"
+    new "Оставайся в безопасности и жди меня, Кирке!"
+
+    # дейт 1189–1193
+    old "(So much happened today… I'm worn out.){#ch14_s_163}"
+    new "Сегодня столько всего случилось… Я совсем вымотался."
+
+    old "Big brother.{#ch14_k_099}"
+    new "Братишка."
+
+    old "Whoa! Kirche!{#ch14_s_164}"
+    new "Ой! Кирке!"
+
+    old "W-What's wrong? Out here so late at night.{#ch14_s_165}"
+    new "Ч-Что случилось? Зачем ты здесь в такую ночь?"
+
+    old "U-Um… Well…{#ch14_k_100}"
+    new "Т-Так… дело в том…"
+
+    old "I'm scared of my room…{#ch14_k_101}"
+    new "Мне страшно в комнате…"
+
+    old "Scared? Did something happen?{#ch14_s_166}"
+    new "Страшно? Что-то случилось?"
+
+    old "It's dark… and quiet…{#ch14_k_102}"
+    new "Там темно… и тихо…"
+
+    old "Hey, big brother. Can I sleep with you…?{#ch14_k_103}"
+    new "Слушай, братишка. Можно я посплю с тобой…?"
+
+    old "Ugh.{#ch14_s_167}"
+    new "Ох."
+
+    old "Is that not allowed?{#ch14_k_104}"
+    new "Нельзя?"
+
+    old "W-Wait a second! You can't say that looking up at me like that…{#ch14_s_168}"
+    new "П-Подожди! Не смотри на меня так снизу вверх…"
+
+    old "M-More than welcome… I think?{#ch14_s_169}"
+    new "М-Можно даже сказать — рад… наверное?"
+
+    old "Really! Big brother!{#ch14_k_105}"
+    new "Правда! Братишка!"
+
+    old "With big brother. Together with big brother.{#ch14_k_106}"
+    new "С братишкой. Вместе с братишкой."
+
+    old "Ugh… Are you sure that was all right?{#ch14_s_170}"
+    new "Ох… Правда всё было нормально?"
+
+    old "Sigh. All right, then.{#ch14_s_171}"
+    new "Вздох. Ладно, ничего не поделаешь."
+
+    old "Fine. You can, Kirche.{#ch14_s_172}"
+    new "Хорошо, можно, Кирке."
+
+    old "Really! Big brother!{#ch14_k_107}"
+    new "Правда! Братишка!"
+
+    old "I can't just leave Kirche like this.{#ch14_s_173}"
+    new "Не могу же я бросить Кирке в таком виде."
+
+    old "Yayyy! With big brother! Together!{#ch14_k_108}"
+    new "Урааа! С братишкой! Вместе!"
+
+    old "Ahaha.{#ch14_s_174}"
+    new "А-ха-ха."
+
+    old "No! Absolutely not!{#ch14_s_175}"
+    new "Нет! Ни в коем случае!"
+
+    old "But, big brother!{#ch14_k_109}"
+    new "Но, братишка!"
+
+    old "D-Don't look at me like that!{#ch14_s_176}"
+    new "Н-Не говори так…"
+
+    old "Booohoo…{#ch14_k_110}"
+    new "Уууу…"
+
+    old "O-All right! I said all right, so don't cry!{#ch14_s_177}"
+    new "Л-Ладно! Я согласен, только не плачь!"
+
+    old "Ehehe, big brother! I love you~.{#ch14_k_111}"
+    new "Хи-хи, братишка! Я тебя люблю~."
+
+    old "D-Don't just hug me!{#ch14_s_178}"
+    new "Н-Не набрасывайся так!"
+
+    old "(Body of an adult, mind of a child… What a handful…!){#ch14_s_179}"
+    new "Тело взрослое, а ум — детский… Какая же это обуза…!"
+
+    old "(But how am I supposed to calm her down?){#ch14_s_180}"
+    new "Но как её уговорить?"
+
+    old "That's it, Kirche.{#ch14_s_181}"
+    new "Точно, Кирке."
+
+    old "If you can't sleep, how about a story?{#ch14_s_182}"
+    new "Если не спится, могу рассказать сказку?"
+
+    old "A story? Yes, tell me, tell me!{#ch14_k_112}"
+    new "Сказку? Да, расскажи, расскажи!"
+
+    old "Then I'll tell you 'The Hare and the Tortoise'.{#ch14_s_183}"
+    new "Тогда послушай «Заяц и черепаха»."
+
+    old "The hare and the tortoise?{#ch14_k_113}"
+    new "Заяц и черепаха?"
+
+    old "It's an old tale from big brother's world. Once upon a time…{#ch14_s_184}"
+    new "Это старая сказка из мира братишки. Жили-были…"
+
+    old "…Suu… Suu.{#ch14_k_114}"
+    new "…Суу… Суу."
+
+    old "Phew. Finally asleep, I guess…{#ch14_s_185}"
+    new "Фух. Кажется, наконец уснула…"
+
+    old "The usual Kirche is nice, but this one isn't bad either.{#ch14_s_186}"
+    new "Обычная Кирке хороша, но и эта не плоха."
+
+    old "Hm? Now that I think about it…{#ch14_s_187}"
+    new "Хм? Кстати…"
+
+    old "How am I supposed to carry her back to her room?{#ch14_s_188}"
+    new "Как мне отнести её в комнату?"
+
+    old "If Louise sees me like this…{#ch14_s_189}"
+    new "Если Луиза меня такой увидит…"
+
+    old "(Chattering and trembling…){#ch14_s_190}"
+    new "Стучат зубы, дрожь…"
+
+    old "…Suu… Suu.{#ch14_k_115}"
+    new "…Суу… Суу."
+
+    old "…{#ch14_s_191}"
+    new "…"
+
+    old "No choice. Might as well brace myself.{#ch14_s_192}"
+    new "Ничего не поделаешь. Надо взять себя в руки."
+
+    old "Louise isn't scary. Louise isn't scary.{#ch14_s_193}"
+    new "Луиза не страшная. Луиза не страшная."
+
+    old "(Chattering and trembling…){#ch14_s_194}"
+    new "Стучат зубы, дрожь…"
+
+    old "…Mm, big brother.{#ch14_k_116}"
+    new "…Мм, братишка."
+
+    old "…I love you.{#ch14_k_117}"
+    new "…Люблю тебя."
+
+    old "(What am I supposed to do!){#ch14_s_195}"
+    new "Ну что мне делать!"
+

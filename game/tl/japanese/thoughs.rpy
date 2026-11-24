@@ -697,6 +697,21 @@ translate japanese strings:
     old "………………{#ch3.8_null_1059}"
     new "………。……。…。"
 
+    old "Right, today I'll keep my master company for a change!{#ch3.8_th214}"
+    new "（そうだな、今日はご主人様に　付き合ってみるとしますか！）"
+
+    old "Right, maybe I'll go see Siesta's face.{#ch3.8_th215}"
+    new "（そうだな、シエスタの顔でも　見に行ってみるか）"
+
+    old "Right, maybe I'll drop by Tabitha's place.{#ch3.8_th216}"
+    new "（そうだな、タバサのところにでも　行ってみよう）"
+
+    old "Right, maybe I'll go see Kirche's face.{#ch3.8_th217}"
+    new "（そうだな、キュルケの顔を　見に行ってみるか）"
+
+    old "Right, maybe I'll ask Haruna out.{#ch3.8_th218}"
+    new "（そうだな、春奈を誘ってみますか）"
+
     old "Hmm… let's see…{#ch3.9_th_1064}"
     new "（ええっと……）"
 

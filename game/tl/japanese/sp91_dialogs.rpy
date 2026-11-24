@@ -768,8 +768,8 @@ translate japanese strings:
     old "A-Ahahaha. Maybe so…{#sp91_s1737_004}"
     new "サイト：あ、あははは。そ、ソウカモネ……。"
 
-    old "(Cooking, my eye… This is practically a weapon…) → next scene 1740{#sp91_s1737_005}"
-    new "サイト：（料理ってか……、これはもはや兵器のような……）→ next scene 1740"
+    old "(Cooking, my eye… This is practically a weapon…){#sp91_s1737_005}"
+    new "サイト：（料理ってか……、これはもはや兵器のような……）"
 
     old "Somehow, I got teary-eyed…{#sp91_s1738_002}"
     new "サイト：なんか、涙が出てきた……。"
@@ -1162,7 +1162,7 @@ translate japanese strings:
     new "ルイズ：……んっ……スゥスゥ……。"
 
     old "(This is bad… my heart's starting to race…){#sp91_s1765_006}"
-    new "サイト：（やばい……ドキドキしてきたぞ……）→ next scene 1768"
+    new "サイト：（やばい……ドキドキしてきたぞ……）"
 
     old "(T-This is bad, these wicked thoughts…){#sp91_s1766_002}"
     new "サイト：（ま、まずい、よこしまな考えが……）"
@@ -1186,7 +1186,7 @@ translate japanese strings:
     new "ルイズ：……んっ……んんっ……。"
 
     old "(This is bad… my heart's starting to race…){#sp91_s1766_009}"
-    new "サイト：（やばい……ドキドキしてきたぞ……）→ next scene 1768"
+    new "サイト：（やばい……ドキドキしてきたぞ……）"
 
     old "(…I should sleep too.){#sp91_s1767_002}"
     new "サイト：（……お、俺も寝よう）"
@@ -1201,7 +1201,7 @@ translate japanese strings:
     new "サイト：（……ルイズの寝息……体温……）"
 
     old "(…N-No good. I can't sleep!){#sp91_s1767_006}"
-    new "サイト：（……だ、ダメだ。眠れないって！）→ next scene 1768"
+    new "サイト：（……だ、ダメだ。眠れないって！）"
 
     old "(Phew… I'm glad she trusts me, but…){#sp91_s1768_002}"
     new "サイト：（はあ～～、信頼してくれてるのは嬉しいけど……）"
@@ -1441,7 +1441,7 @@ translate japanese strings:
     new "サイト：……かわいい寝顔だな。"
 
     old "(If it was always like this, it'd be so cute……){#sp91_s1777_011}"
-    new "サイト：（いつもこんな感じだったら、かわいくていいのになぁ）→ next scene 1780"
+    new "サイト：（いつもこんな感じだったら、かわいくていいのになぁ）"
 
     old "……What a cute sleeping face.{#sp91_s1778_002}"
     new "サイト：……かわいい寝顔だな。"
@@ -1459,7 +1459,7 @@ translate japanese strings:
     new "サイト：……ううっ、我慢するよ！すればいいんだろ！"
 
     old "(Haa, I guess there's no help for it even if it's numb……){#sp91_s1778_007}"
-    new "サイト：（はぁ、痺れても仕方ないか……）→ next scene 1780"
+    new "サイト：（はぁ、痺れても仕方ないか……）"
 
     old "H-Hey, wake up! Louise!{#sp91_s1779_002}"
     new "サイト：ちょ、ちょっと、起きろ！ルイズ！"
@@ -1483,7 +1483,7 @@ translate japanese strings:
     new "サイト：（こんな寝顔をしてる女の子を起こそうなんて奴は、男じゃないよな……）"
 
     old "(Haa, I'll just put up with it. Good night, Louise……){#sp91_s1779_009}"
-    new "サイト：（はぁ、我慢するか。おやすみ、ルイズ……）→ next scene 1780"
+    new "サイト：（はぁ、我慢するか。おやすみ、ルイズ……）"
 
     old "W-What can I say……{#sp91_s1781_002}"
     new "サイト：な、なんというか……。"
@@ -1528,7 +1528,7 @@ translate japanese strings:
     new "サイト：（……やっぱりムネのこと、気にしてるんだ）"
 
     old "(But hang in there, Louise.){#sp91_s1782_010}"
-    new "サイト：（が、頑張るんだぞ。ルイズ）→ next scene 1784"
+    new "サイト：（が、頑張るんだぞ。ルイズ）"
 
     old "Ahaha, ha…… It's nothing.{#sp91_s1783_002}"
     new "サイト：あはは、は……なんでもないです。"
@@ -2688,8 +2688,8 @@ translate japanese strings:
     old "Keep striving like that from now on, too.{#sp91_s1833_017}"
     new "ルイズ：これからも精進しなさい。"
 
-    old "Somehow, it's all rather complicated… → next scene 1836{#sp91_s1833_018}"
-    new "サイト：（なんか、複雑……）→ next scene 1836"
+    old "Somehow, it's all rather complicated…{#sp91_s1833_018}"
+    new "サイト：（なんか、複雑……）"
 
     old "For now, just wing it… but what does that even look like?!{#sp91_s1834_002}"
     new "サイト：（とりあえず適当に……って、どんな感じにすればいいんだよ！）"
@@ -2796,8 +2796,8 @@ translate japanese strings:
     old "I mean, I bite this end, and you… from that end, that…{#sp91_s1838_004}"
     new "ルイズ：だから、わたしがこっちの端を咥えて、サイトが……そっちからその……。"
 
-    old "N-No way——! → next scene 1840{#sp91_s1838_005}"
-    new "サイト：（や、やっぱりーーっ！）→ next scene 1840"
+    old "N-No way——!{#sp91_s1838_005}"
+    new "サイト：（や、やっぱりーーっ！）"
 
     old "Surely not… with your foot?{#sp91_s1839_002}"
     new "サイト：まさか……足で？"
