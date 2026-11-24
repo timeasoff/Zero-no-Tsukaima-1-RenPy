@@ -686,6 +686,7 @@ label ch18_1_scene_702:
     # ルイズ：分かってるわよ！  [voice 6348]
     voice "ch18_l_087"
     l "I know!{#ch18_l_087}"
+    $ tndl(30)
 
     # [SPRITE   lay5     level=150]
     # [SPRITE   lay1     level=156]
@@ -762,6 +763,7 @@ label ch18_1_scene_704:
     # ルイズ：む～～っ！  [voice 6351]
     voice "ch18_l_090"
     l "Grr…{#ch18_l_090}"
+    $ tndl(-30)
 
     # → next scene 705
     jump ch18_1_scene_705

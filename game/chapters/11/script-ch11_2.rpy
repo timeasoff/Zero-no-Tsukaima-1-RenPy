@@ -455,6 +455,7 @@ label ch11_2_scene_475:
     voice "ch11_l_011"
     l "That much, I'll write for you.{#ch11_l_011}"
     # JA[7170]: ルイズ：それくらいは、わたしが書いてあげるわよ。
+    $ tndl(30)
     # [SPRITE lay5 image=+423, level=160, dir=2A]
     # サイト：ルイズ……。 / ありがとう。 [voice 13247]
     voice "ch11_s_035"
@@ -483,6 +484,7 @@ label ch11_2_scene_476:
     voice "ch11_ha_030"
     ha "Right, that's true!{#ch11_ha_030}"
     # JA[2588]: ハルナ：そうね、そうだよね！
+    $ tndl(-30)
     # ハルナ：ピンチの時は助けてね。 / 平賀くん。 [voice 2589]
     voice "ch11_ha_031"
     ha "Help me if I'm in a pinch. / Hiragan-kun.{#ch11_ha_031}"

@@ -97,6 +97,7 @@ label ch10_2:
         voice "ch10_l_009"
         l "Let me know if you need anything, Siesta. / I'm partly responsible too, / so I'll buy replacements if anything's missing. {#ch10_l_009}"
         # JA[7150]: ルイズ：必要なものがあれば言ってね、シエスタ。 / わたしにも少し責任があるから、 / 何かあれば買い足してあげるわ。
+        $ tndl(30)
         # → next scene 455
         jump ch10_455
 
@@ -160,6 +161,7 @@ label ch10_2:
         voice "ch10_l_010"
         l "W-What? / If you apologize there, I look like the villain! {#ch10_l_010}"
         # JA[7151]: ルイズ：な、なによ。 / そこで謝ると、わたしが悪役みたいじゃない！
+        $ tndl(-30)
         # [SPRITE lay5 image=+396 → s 1]
         # サイト：まあ、この場合……悪いのは……。  [voice 13176]
         voice "ch10_s_069"
@@ -359,6 +361,7 @@ label ch10_2:
         voice "ch10_h_075"
         ha "I wonder? {#ch10_h_075}"
         # JA[2530]: ハルナ：そうなのかな？
+        $ tndl(-30)
         # サイト：最近の女の子ってあんな感じじゃないの。  [voice 13193]
         voice "ch10_s_088"
         s "These days girls are like that, aren't they? {#ch10_s_088}"
@@ -385,6 +388,7 @@ label ch10_2:
         voice "ch10_h_077"
         ha "Ugh... / Hiraga-kun thinks so too? {#ch10_h_077}"
         # JA[2532]: ハルナ：うっ……。 / やっぱり平賀くんもそう思う？
+        $ tndl(30)
         # サイト：あ、いや……。  [voice 13195]
         voice "ch10_s_090"
         s "Ah, no... {#ch10_s_090}"
@@ -694,6 +698,7 @@ label ch10_2:
         voice "ch10_s_108"
         s "I also think it's a good offer. {#ch10_s_108}"
         # JA[13211]: サイト：俺もいい話だと思うけど。
+        $ tndl(30)
         # ハルナ：……。  [voice null]
         ha "...... {#ch10_h_100}"
         # JA[null]: ハルナ：……。
@@ -755,6 +760,7 @@ label ch10_2:
         voice "ch10_h_103"
         ha "Yes... that... {#ch10_h_103}"
         # JA[2556]: ハルナ：そ、そう……。
+        $ tndl(-30)
         # サイト：（ちくしょう！ / 俺が何を言えるっていうんだよ。 / ……くそっ！）
         s "(Damn it! / What can I say... / ...damn it!){#ch10_s_117}"
         # JA[null]: サイト：（ちくしょう！ / 俺が何を言えるっていうんだよ。 / ……くそっ！）
@@ -787,6 +793,21 @@ label ch10_2:
         voice "ch10_h_105"
         ha "Yes. / I will do so. {#ch10_h_105}"
         # JA[2558]: ハルナ：うん。 / そうするね。
+        # Дэре/тундэре-событие вместо даты — канон date() SCENE_0003.txt:2551-2585
+        # (restrict=false): zero_tundele < 40 → getTunScene() (chapter_90),
+        # zero_tundele >= 211 → getDeleScene() (chapter_91).
+        # Выбор слота/сцены — tndl_call_extra() (sympathy.rpy:tndl_scene_label),
+        # все 18 тундэре + 18 дэре входов доступны. Шаблон гейта — ch1_10:18.
+        if zero_tundele < 40:
+            $ tndl_call_extra(True, zero_tun_event)
+            $ fade_fx("black")
+            stop music fadeout 1.0
+        if zero_tundele >= 211:
+            $ zero_tndl_no = tndl_pick(zero_dele_event)
+            $ tndl_call_extra(False, zero_dele_event)
+            $ fade_fx("black")
+            stop music fadeout 1.0
+            jump ch11
         # 【デート】ハルナ → scene 1174 (date_haruna_ch10 в script-ch10_3.rpy)
         # dateItem-выбор: portrait_choice вызывает target через call,
         # date_haruna_ch10 заканчивается return → управление возвращается сюда.

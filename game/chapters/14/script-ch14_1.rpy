@@ -183,6 +183,7 @@ label ch14_1_scene_580:
     # サイト：悪いことをしてるわけじゃないだろう？  [voice 12919]
     voice "ch14_s_012"
     s "That doesn't mean she's doing something bad, does it?{#ch14_s_012}"
+    $ tndl(30)
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：ダーリンが信じたいのは分かるけど、
@@ -340,6 +341,7 @@ label ch14_1_scene_584:
     # キュルケ：状況だけをみていれば、そうなるわね。  [voice 3705]
     voice "ch14_k_014"
     k "Judging by the situation, that's how it looks.{#ch14_k_014}"
+    $ tndl(30)
 
     # → next scene 587
     jump ch14_1_scene_587
@@ -387,6 +389,7 @@ label ch14_1_scene_586:
     # キュルケ：その冗談は笑えないわね。  [voice 3707]
     voice "ch14_k_016"
     k "That joke isn't funny.{#ch14_k_016}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：さ、さいですか……。  [voice 12932]
@@ -888,6 +891,7 @@ label ch14_1_scene_595:
     # キュルケ：気をつけてね、ダーリン。
     voice "ch14_k_041"
     k "Be careful, darling. Once you link up with Louise and the others, counterattack at once.{#ch14_k_041}"
+    $ tndl(30)
 
     # サイト：もちろん。
     voice "ch14_s_054"
@@ -909,6 +913,7 @@ label ch14_1_scene_596:
     # キュルケ：うふふ、あたしを誰だと思ってるの？  [voice 3733]
     voice "ch14_k_042"
     k "Ufufu, who do you think I am?{#ch14_k_042}"
+    $ tndl(-30)
 
     # サイト：……。  [voice 12958]
     voice "ch14_s_056"

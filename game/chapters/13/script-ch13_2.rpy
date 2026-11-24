@@ -169,6 +169,7 @@ label ch13_2_scene_1471:
     $ fade_fx("town_square_night")
     # サイト：（か、かわいい。
     s "(C-Cute. So this is a fantasy world!){#ch13_s_060}"
+    $ tndl(-30)
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -280,6 +281,7 @@ label ch13_2_scene_1473:
     # キュルケ：な、なによそれ！
     voice "ch13_k_059"
     k "W-What!? How rude!{#ch13_k_059}"
+    $ tndl(30)
 
     # 猫：ふにゃ～～！！  [voice 958]
     voice "ch13_cat_004"
@@ -453,6 +455,7 @@ label ch13_2_scene_1476:
     # キュルケ：あら、心配してくれてるの？  [voice 3054]
     voice "ch13_k_070"
     k "My, are you worried about me?{#ch13_k_070}"
+    $ tndl(-30)
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：うふふ、大丈夫。  [voice 3055]
@@ -655,6 +658,7 @@ label ch13_2_scene_1482:
     # サイト：果物ひとつでそんな重要な情報を
     voice "ch13_s_093"
     s "Would they really give you important info for one fruit?{#ch13_s_093}"
+    $ tndl(30)
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：うーん。
@@ -692,6 +696,7 @@ label ch13_2_scene_1483:
     # キュルケ：うふふ。
     voice "ch13_k_085"
     k "Ufufu. Eating like this, just the two of us, feels like a date.{#ch13_k_085}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：そ、そういえば……そうだな。  [voice 10147]

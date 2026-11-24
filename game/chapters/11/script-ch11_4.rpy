@@ -212,6 +212,7 @@ label ch11_4_scene_502:
     # ルイズ：ごめんなさい。
     voice "ch11_l_044"
     l "I'm sorry. Weatherly, we're not allowed to talk about this.{#ch11_l_044}"
+    $ tndl(30)
 
     # ルイズ：あなたがいま知ってることも
     voice "ch11_l_045"
@@ -247,6 +248,7 @@ label ch11_4_scene_503:
     # ルイズ：な、何を考えているのよ！
     voice "ch11_l_046"
     l "W-What are you thinking! Stupid dog!{#ch11_l_046}"
+    $ tndl(-30)
 
     # → next scene 504
     jump ch11_4_scene_504
@@ -480,6 +482,7 @@ label ch11_4_scene_507:
     # ルイズ：言われてみればそうなんだけど。  [voice 7217]
     voice "ch11_l_059"
     l "When you put it that way, maybe.{#ch11_l_059}"
+    $ tndl(30)
 
     # ルイズ：やっぱり、疲れてるのかしら。
     voice "ch11_l_060"
@@ -511,6 +514,7 @@ label ch11_4_scene_508:
     # ルイズ：そんなの分かんないわよ！  [voice 7219]
     voice "ch11_l_061"
     l "How would I know!{#ch11_l_061}"
+    $ tndl(-30)
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：とりあえず、明日からもう一度地道に

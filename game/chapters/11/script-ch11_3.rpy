@@ -143,6 +143,7 @@ label ch11_3_scene_479:
     # ルイズ：ご、ご主人様を無視して話を
     voice "ch11_l_020"
     l "D-Don't you ignore your master and talk among yourselves! You stupid dog!{#ch11_l_020}"
+    $ tndl(-30)
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -205,6 +206,7 @@ label ch11_3_scene_481:
     # ルイズ：そうよそうよ！  [voice 7181]
     voice "ch11_l_023"
     l "Exactly, exactly!{#ch11_l_023}"
+    $ tndl(30)
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -986,6 +988,7 @@ label ch11_3_scene_496:
     # ルイズ：黙って言うことを聞きなさい。
     voice "ch11_l_032"
     l "Be quiet and do as I say. Stupid dog!{#ch11_l_032}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：き、きゃいん！  [voice 13285]
@@ -1055,6 +1058,7 @@ label ch11_3_scene_498:
     # ルイズ：分かればよろしいっ！  [voice 7193]
     voice "ch11_l_035"
     l "Good, now you understand!{#ch11_l_035}"
+    $ tndl(30)
 
     stop sound
     # [BGM      bgm      stop=1000]

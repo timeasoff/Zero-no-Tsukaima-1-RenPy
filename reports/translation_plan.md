@@ -20,7 +20,7 @@
   - [x] `sp90.rpy` — все 164 сцены ч.90, 966 голосов, JA/RU tl, отчёт `reports/extra/ch90.md`.
   - [x] `sp91.rpy` — 155 сцен ч.91 + `jump` на 9 сцен `sp_d1`; 808 Voice-строк + 71 = 879; 77 голосов NO AUDIO (`reports/extra/no_audio_ch91.md`).
   - [x] Проверки: `check_project.py` OK, syntax OK, typography OK (в extra), placeholders OK, `audio_converter.py check` OK.
-  - [ ] Dispatch call-site в главах 0–21 (`zero_tundele >= 211 / < 40`) — **OPEN**, чужая зона.
+  - [x] Dispatch call-site в главах 0–21 (`zero_tundele >= 211 / < 40`) — 14/14 дат-меню, 7 недостающих гейтов добавлены 2026-11-25 (ch10_2, ch11_5, ch13_3, ch14_4, ch17_2, ch18_4, ch21_3); OPEN: tndl(±) в гл.10–21 и семантика гейтов (см. `references/routes.md` §4.2).
 - [x] **Промпт 11 — ассеты**: BGM 20/20 по `t{K-1}`, 109 image id в справочнике, FX-сигнатуры валидны, MOVIE×2 not ported, W6-заглушки `id(K)` — PROVISIONAL.
 - [x] **Промпт 10 — литература RU**: 6 вычиток, 35 точечных правок + 248 канонических замен имён; 0 стильных дефектов.
 - [x] **Промпт 09 — аудиты C/Analyzer**: 10 прогонов C, 2 blind-фазы, 21 точечная правка (2 ERROR + 13 WARNING), 1 OPEN по модальности.
@@ -88,7 +88,7 @@
   - [x] `sp90.rpy` — все 164 сцены ч.90, 966 голосов, JA/RU tl, отчёт `reports/extra/ch90.md`.
   - [x] `sp91.rpy` — 155 сцен ч.91 + `jump` на 9 сцен `sp_d1`; 808 Voice-строк + 71 = 879; 77 голосов NO AUDIO (`reports/extra/no_audio_ch91.md`), отчёт `reports/extra/ch91.md`.
   - [x] Проверки: `check_project.py` OK, syntax OK, typography OK (в extra), placeholders OK, `audio_converter.py check` OK.
-  - [ ] Dispatch call-site в главах 0–21 (`zero_tundele >= 211 / < 40`) — **OPEN**, чужая зона.
+  - [x] Dispatch call-site в главах 0–21 (`zero_tundele >= 211 / < 40`) — 14/14 дат-меню, 7 недостающих гейтов добавлены 2026-11-25 (ch10_2, ch11_5, ch13_3, ch14_4, ch17_2, ch18_4, ch21_3); OPEN: tndl(±) в гл.10–21 и семантика гейтов (см. `references/routes.md` §4.2).
 - [x] **Промпт 11 — ассеты**: BGM 20/20 по `t{K-1}`, 109 image id в справочнике, FX-сигнатуры валидны, MOVIE×2 not ported, W6 OPEN. Отчёт `reports/assets_media_fx.md`.
 - [x] **Промпт 10 — литература RU**: 6 вычиток, 35 точечных правок + 248 канонических замен имён; 0 стиль-кандидатов после правок. Отчёт `reports/ru_literary_review.md`.
 - [x] **Промпт 09 — аудиты C/Analyzer**: 10 прогонов C, 2 blind-фазы, 21 точечная правка (2 ERROR + 13 WARNING), 1 OPEN по модальности. Отчёт `reports/semantic_pragmatic_review.md`.
@@ -624,7 +624,7 @@
   - [x] `ch13_2.rpy` — extra scenes 1469–1484 ✅ (111 реплик / 102 голосов + 3 menu); EN-база, JA/RU `tl`, `.ogg`, отчёт `reports/ch13/2.md`
   - [x] `ch13_3.rpy` — scenes 568–577 ✅ (70 реплик / 65 голосов + 2 menu); EN-база, JA/RU `tl`, `.ogg`, отчёт `reports/ch13/3.md`
   - [x] `ch13_4.rpy` — extra scenes 1184–1188 ✅ (72 реплики / 63 голоса + 1 menu); аудиты — отдельный проход
-  - [ ] Остальные extra-сцены (1189+ и 1469+) — при необходимости
+  - [x] Остальные extra-сцены (1189+ и 1469+) ✅ (у chapter_14 только 1184–1188 в `ch13_4` и 1469–1484 в `ch13_2`; сцен 1189+ в chapter_14 нет — они в др. главах и портированы там; пропусков нет)
 - [x] Голоса: `ch13_*` (127 + 102 + 65 + 63 = 357)
 - [x] Перевод EN/RU: `tl/{japanese,russian}/ch13_1..4_*`
 - [x] `project-checks` — RESULT: OK; аудиты частей 1–3 завершены (8+9+7 правок); часть 4 — отдельный проход
@@ -821,7 +821,7 @@
   - [x] `ch21_2.rpy` — scenes ~782–~793
   - [x] `ch21_3.rpy` — scenes ~793–~803
   - [x] `ch21_4.rpy` — scenes ~803–805
-  - [ ] Даты (25 extra scenes) — суб-части
+  - [x] Даты (25 extra scenes) ✅ (1204–1208 в `ch21_3`, 1493–1512 в `ch21_4`; все 25 портированы, пропусков нет)
 - [x] Голоса: `ch21_*`
 - [x] Перевод EN/RU: в `tl/{japanese,russian}/`
 - [x] Пройдены все `project-checks` — к завершении
@@ -975,7 +975,7 @@
 - [x] `chapters/extra/sp_l1.rpy` — портирована ✅ (первая тундэре-сцена, "A tsundere event occurred!")
 - [x] `chapters/extra/sp90.rpy` — портирована ✅ (164 сцены, 966 голосов; `reports/extra/ch90.md`)
 - [x] `chapters/extra/sp91.rpy` + `sp_d1.rpy` — портированы ✅ (164 сцены, 879 голосов; 77 NO AUDIO — `reports/extra/no_audio_ch91.md`)
-- [x] Гейты вызова extra (`zero_tundele >= 211 / < 40`) в главах 1–7 — подключены 2026-11-20 через `tndl_call_extra()` (слоты 0..5 дэре и тундэре-block)
+- [x] Гейты вызова extra (`zero_tundele >= 211 / < 40`) в главах 1–21 (14 дат-меню) — подключены через `tndl_call_extra()` (слоты 0..5 дэре и тундэре-block); главы 1–7 — 2026-11-20, пропущенные главы 10/11/13/14/17/18/21 — 2026-11-25
 - [x] Источник: `ps2_source/chapters/chapter_90_*.txt` и `chapter_91_*.txt` — сверен
 - [x] chapter_90: 164 сцены, 1040 голосовых, 53 choice
 - [x] chapter_91: 164 сцены, 1149 голосовых, 58 choice
@@ -1011,6 +1011,10 @@
 гейты тундэре-шкалы установлены перед **всеми** дат-меню портированных глав —
 `ch1_10`, `ch2_6`, `ch3_8`, `ch4_6`, `ch5_10`, `ch6_3`, `ch7_3` (`if zero_tundele >= 211:` →
 `$ zero_tndl_no = tndl_pick(zero_dele_event)` → слот 0 → `call sp_l1`), но
+  > 2026-11-25 (dispatch call-site): перечень расширен до **14 точек** — добавлены
+  > `ch10_2`, `ch11_5`, `ch13_3`, `ch14_4`, `ch17_2`, `ch18_4`, `ch21_3` по канону
+  > `date(..., false, ...)` из `events_full` гл. 11/12/14/15/18/19/22; все ветки
+  > шкалы (`<40`, слоты 0..5) вызывают `tndl_call_extra()` (см. §4.2 `routes.md`).
 реализован **только слот 0** (кормёжка `sp_l1`). Все прочие ветки шкалы
 (тундэре `<40`, дэре-слоты 1..5) сейчас уходят в **fallthrough** — дата идёт
 обычной линией. Следующий шаг реализации — порт оставшихся экстра-сцен:
@@ -1080,7 +1084,7 @@
 
      - [x] `ch5_11.rpy` — extra 1159-1173 (~115 голосов)
 
-- [ ] `ch5_12.rpy` — остатки extra 1174-1875
+- [x] `ch5_12.rpy` — остатки extra 1174-1875 ✅ (сцены 1383–1428 уже в `ch5_4`/`ch5_6`; 1870–1875 — только меню дат, представлены в `ch5_10`/`ch5_11`; реальных пропусков нет)
 
 - [x] Голоса: обновить voice_id_map.csv для всех новых частей
 - [x] Перевод EN/RU: в `tl/{japanese,russian}/`

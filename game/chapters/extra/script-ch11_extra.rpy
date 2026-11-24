@@ -60,12 +60,14 @@ label ch11_x_1877:
     # ==== SCENE 1877 ====
     voice "ch11x_s_009"
     s "I... I think we should leave it to Haruna's decision.{#ch11x_s_009}"
+    $ tndl(30)
     jump ch11_x_1880
 
 label ch11_x_1878:
     # ==== SCENE 1878 ====
     voice "ch11x_s_010"
     s "I want to stop her. But...{#ch11x_s_010}"
+    $ tndl(-30)
     jump ch11_x_1880
 
 label ch11_x_1879:
@@ -154,6 +156,7 @@ label ch11_x_1882:
     s "I see... You're right, Tabitha.{#ch11x_s_025}"
     voice "ch11x_s_026"
     s "If I don't decide for myself, I'll only regret it, whatever happens. And it wouldn't be fair to Haruna.{#ch11x_s_026}"
+    $ tndl(30)
     voice "ch11x_s_027"
     s "My doubts are gone... Thank you.{#ch11x_s_027}"
     voice "ch11x_t_006"
@@ -163,6 +166,7 @@ label ch11_x_1882:
 label ch11_x_1883:
     voice "ch11x_s_028"
     s "Tabitha, isn't that cold? Couldn't you be a little more sympathetic...?{#ch11x_s_028}"
+    $ tndl(-30)
     voice "ch11x_t_007"
     t "It's easy for me to give an answer. It's not my problem, after all.{#ch11x_t_007}"
     voice "ch11x_t_008"

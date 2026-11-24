@@ -747,6 +747,7 @@ label ch21_2_scene_782:
     # サイト：ルイズのメイドとして働くようになってから、
     voice "ch21_s_073"
     s "Ever since she started working as Louise's maid, she's finally been doing better. Leave Siesta alone.{#ch21_s_073}"
+    $ tndl(30)
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
@@ -787,6 +788,7 @@ label ch21_2_scene_783:
     # ルイズ：シエスタのことなんていいのよ！  [voice 6585]
     voice "ch21_l_046"
     l "I don't care about Siesta!{#ch21_l_046}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：え。  [voice 12063]
@@ -1102,6 +1104,7 @@ label ch21_2_scene_788:
     # ルイズ：わ、わたしだってタダじゃ済ませないんだから！  [voice 6592]
     voice "ch21_l_053"
     l "I-I won't let you win for free, either!{#ch21_l_053}"
+    $ tndl(30)
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     hide]
@@ -1153,6 +1156,7 @@ label ch21_2_scene_789:
     # ルイズ：……。  [voice 6593]
     voice "ch21_l_054"
     l "…{#ch21_l_054}"
+    $ tndl(-30)
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     image=+955, level=160, dir=1A]

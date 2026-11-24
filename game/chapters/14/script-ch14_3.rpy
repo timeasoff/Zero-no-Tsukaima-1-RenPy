@@ -505,6 +505,7 @@ label ch14_3_scene_605:
     # ルイズ：そんなわけあるはずないでしょ！  [voice 7026]
     voice "ch14_l_023"
     l "That can't be true!{#ch14_l_023}"
+    $ tndl(-30)
 
     # → next scene 608
     jump ch14_3_scene_608
@@ -527,6 +528,7 @@ label ch14_3_scene_606:
     # ルイズ：そんなことは分かってるわよ！  [voice 7027]
     voice "ch14_l_024"
     l "We know that!{#ch14_l_024}"
+    $ tndl(30)
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+493, level=160, dir=1A]

@@ -487,6 +487,7 @@ label ch21_1_scene_772:
     # ルイズ：冗談じゃないわっ！！
     voice "ch21_l_008"
     l "Don't be ridiculous!! That's out of the question!{#ch21_l_008}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：な、なんでさ。
@@ -528,6 +529,7 @@ label ch21_1_scene_773:
     # ルイズ：タバサなら、安心できるんじゃない？  [voice 6550]
     voice "ch21_l_011"
     l "Tabitha might be fine, don't you think?{#ch21_l_011}"
+    $ tndl(30)
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -955,6 +957,7 @@ label ch21_1_scene_778:
     # ルイズ：そんなわけないでしょっ！
     voice "ch21_l_030"
     l "That's ridiculous! Are you an idiot!?{#ch21_l_030}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……なんでそんなに怒るんだよ。  [voice 12039]
@@ -981,6 +984,7 @@ label ch21_1_scene_779:
     # ルイズ：い、いいの、それは！  [voice 6570]
     voice "ch21_l_031"
     l "N-No, that's fine!{#ch21_l_031}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：前は普通に洗わせてたくせに。  [voice 12041]

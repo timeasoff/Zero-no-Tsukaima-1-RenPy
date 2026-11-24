@@ -189,6 +189,7 @@ label ch11_1_scene_469:
     voice "ch11_l_004"
     l "Wh-what? / No need to panic so much.{#ch11_l_004}"
     # JA[7163]: ルイズ：な、なによ。 / そんなに慌てなくても。
+    $ tndl(-30)
     # シエスタ：ミス・ヴァリエール……。  [voice 15128]
     voice "ch11_si_009"
     si "Miss Varière……{#ch11_si_009}"
@@ -231,6 +232,7 @@ label ch11_1_scene_470:
     voice "ch11_l_008"
     l "I'm going to look too!{#ch11_l_008}"
     # JA[7167]: ルイズ：わたしも探しに行くわ！
+    $ tndl(30)
     # サイト：わ、分かったって！
     # 俺も探しにいくから。  [voice 13226]
     voice "ch11_s_011"

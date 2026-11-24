@@ -831,6 +831,7 @@ label ch18_2_scene_709:
     # デルフリンガー：そんな呑気なこと言ってる場合じゃねーだろ！  [voice 1319]
     voice "ch18_d_018"
     d "You can't be serious! Now's not the time!{#ch18_d_018}"
+    $ tndl(-30)
 
     # デルフリンガー：何もその娘を殺せって言ってるわけ
     voice "ch18_d_019"
@@ -940,6 +941,7 @@ label ch18_2_scene_711:
     # ルイズ：なに情けない声出してるのよ！
     voice "ch18_l_108"
     l "Why are you whimpering! Somebody, er…{#ch18_l_108}"
+    $ tndl(30)
 
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]

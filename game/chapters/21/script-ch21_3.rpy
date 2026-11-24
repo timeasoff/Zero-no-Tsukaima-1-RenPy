@@ -169,6 +169,7 @@ label ch21_3_scene_793:
     # サイト：あいつ、いざって時にすごいこと
     voice "ch21_s_106"
     s "She does amazing things when push comes to shove. You never know.{#ch21_s_106}"
+    $ tndl(30)
 
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # デルフリンガー：なるほどな。
@@ -215,6 +216,7 @@ label ch21_3_scene_794:
     # サイト：考えてもみろよ。
     voice "ch21_s_110"
     s "Think about it. I'm the one eating what they make, right? Siesta's reassuring, sure, but…{#ch21_s_110}"
+    $ tndl(-30)
 
     # [SPRITE   lay19    image=+946, level=160, dir=1A]
     # デルフリンガー：頑張れ、相棒。  [voice 1346]
@@ -492,6 +494,7 @@ label ch21_3_scene_801:
     # ルイズ：ほほー……。
     voice "ch21_l_060"
     l "Heh heh… You really think that excuse will work?{#ch21_l_060}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ほ、ほんとだって！  [voice 12110]
@@ -544,6 +547,7 @@ label ch21_3_scene_803:
     # ルイズ：な、な、なななな何が柔らかいのよ！
     voice "ch21_l_062"
     l "Wh-Wh-What's soft! Did you touch it! You did, didn't you!{#ch21_l_062}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：誰もそんなこと言ってねーだろっ！
@@ -696,6 +700,20 @@ label ch21_3_scene_805:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
 label ch21_3_scene_1204:
+    # Гейт даты (PS2 chapter_22: dateItem("シエスタ", 1204), date() → 806):
+    # zero_tundele < 40 → getTunScene() (chapter_90), >= 211 → getDeleScene()
+    # (chapter_91). Канон SCENE_0003.txt:2551-2585; tndl_call_extra()
+    # резолвит 18+18 входов. Шаблон — ch1_10:18.
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+    if zero_tundele >= 211:
+        $ zero_tndl_no = tndl_pick(zero_dele_event)
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch22
 
     # [BG       stage    image=+19, level=200]
     $ fade_fx("hallway_down_night")

@@ -382,6 +382,7 @@ label ch21_4_scene_1499:
     # キュルケ：ほんと！？
     voice "ch21_k_035"
     k "Really!? Heh heh! I'm so happy!{#ch21_k_035}"
+    $ tndl(-30)
 
     # サイト：がふっ！
     voice "ch21_s_199"
@@ -425,6 +426,7 @@ label ch21_4_scene_1500:
     # キュルケ：だめなの？  [voice 3018]
     voice "ch21_k_038"
     k "Is it no good?{#ch21_k_038}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：ほ、ほら、ルイズがどこで見てるか、
@@ -613,6 +615,7 @@ label ch21_4_scene_1504:
     # ルイズ：そっ、そこまででもないけどっ！
     voice "ch21_l_068"
     l "N-Not that much! B-But, well, yes, it is one of my, um, specialties!{#ch21_l_068}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ウソだな……）
@@ -663,6 +666,7 @@ label ch21_4_scene_1506:
     # ルイズ：知ってるわよ！
     voice "ch21_l_070"
     l "I know! How rude!{#ch21_l_070}"
+    $ tndl(-30)
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：シチューと言ったらこのわたし。

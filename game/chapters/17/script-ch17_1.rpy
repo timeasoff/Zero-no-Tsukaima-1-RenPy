@@ -97,6 +97,7 @@ label ch17_1_scene_671:
     # ルイズ：ちょっと、サイト！
     voice "ch17_l_003"
     l "Saito! What kind of language is that to use with your mistress?{#ch17_l_003}"
+    $ tndl(-40)
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：もう一度使い魔の立場について、
@@ -129,6 +130,7 @@ label ch17_1_scene_672:
     # キュルケ：ダーリンは黙ってて！
     voice "ch17_k_002"
     k "You stay out of it, darling! This is between me and Louise.{#ch17_k_002}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、それは失礼しました……。  [voice 11709]
@@ -731,6 +733,7 @@ label ch17_1_scene_677:
     # ルイズ：そうだとしたら、今頃、爆破事件のあった
     voice "ch17_l_023"
     l "If so, the bomb sites by now…{#ch17_l_023}"
+    $ tndl(30)
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -765,6 +768,7 @@ label ch17_1_scene_678:
     # ルイズ：ばかっ！
     voice "ch17_l_024"
     l "Idiot! Why would he!{#ch17_l_024}"
+    $ tndl(-40)
 
     # [SPRITE   lay5     image=+429, level=156, dir=2A]
     # サイト：え、ちがうの？  [voice 11736]
@@ -991,6 +995,7 @@ label ch17_1_scene_682:
     # どうしたらいいのかしら……。  [voice 6288]
     voice "ch17_l_062"
     l "Hmm… What should we do…?{#ch17_l_062}"
+    $ tndl(40)
 
     # [SPRITE   lay5     hide]
     # → next scene 684

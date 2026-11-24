@@ -303,6 +303,7 @@ label ch13_1_scene_550:
     # ルイズ：サイト……。
     voice "ch13_l_018"
     l "Saito… You be quiet for now.{#ch13_l_018}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ふぁい。  [voice 12848]
@@ -363,6 +364,7 @@ label ch13_1_scene_552:
 
     # サイト：（いじいじいじいじ）
     s "(Sulk, sulk…){#ch13_s_015}"
+    $ tndl(30)
 
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -749,6 +751,7 @@ label ch13_1_scene_560:
     # サイト：お、おつかれさま……。
     voice "ch13_s_042"
     s "Y-You've all worked hard…{#ch13_s_042}"
+    $ tndl(30)
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -823,6 +826,7 @@ label ch13_1_scene_562:
     # ルイズ：なによ！
     voice "ch13_l_030"
     l "What! You slept the whole time, Saito! Do you even intend to compete!?{#ch13_l_030}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：あ、あるよ……。

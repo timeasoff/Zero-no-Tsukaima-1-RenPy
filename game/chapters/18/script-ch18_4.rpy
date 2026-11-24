@@ -48,6 +48,7 @@ label ch18_4_scene_725:
     # ルイズ：退却って……どこによ？  [voice 6395]
     voice "ch18_l_134"
     l "Retreat… to where?{#ch18_l_134}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：えーと……。
@@ -74,6 +75,7 @@ label ch18_4_scene_726:
     # ルイズ：この場にとどまってるわけにもいかないし、
     voice "ch18_l_135"
     l "We can't just stay here. Is there anywhere still safe?{#ch18_l_135}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：この状況じゃ、それも期待できない……か。  [voice 11865]
@@ -457,6 +459,7 @@ label ch18_4_scene_730:
     # ルイズ：そんなはずないでしょ？
     voice "ch18_l_164"
     l "That can't be. Why would my room be a perfect hiding place?{#ch18_l_164}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ほら、相手の裏をかくというか、
@@ -496,6 +499,7 @@ label ch18_4_scene_731:
     # コルベール：そのとおり。
     voice "ch18_c_026"
     c "Exactly. Correct, Saito-kun.{#ch18_c_026}"
+    $ tndl(30)
 
     # [SPRITE   lay1     hide]
     # → next scene 732
@@ -865,6 +869,7 @@ label ch18_4_scene_734:
     # ルイズ：な、なんですってぇっ……！  [voice 6440]
     voice "ch18_l_179"
     l "W-What was that!?{#ch18_l_179}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：いや、だってあの時もさ……。  [voice 11902]
@@ -909,6 +914,7 @@ label ch18_4_scene_736:
     # ルイズ：大丈夫よ、あの戦艦をバッチリ
     voice "ch18_l_180"
     l "It's fine! I'll take that battleship down perfectly!{#ch18_l_180}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ま、まさかこのあいだのアレを……？  [voice 11905]
@@ -1128,6 +1134,19 @@ label ch18_4_scene_738:
     # [BG       stage    hide]
 
     # 【デート】ルイズ → scene 1199 (dateItem), date((0x01000000 +739)) → ch19
+    # Гейт даты: zero_tundele < 40 → getTunScene() (chapter_90),
+    # >= 211 → getDeleScene() (chapter_91). Канон SCENE_0003.txt:2551-2585,
+    # 18+18 входов через tndl_call_extra(). Шаблон — ch1_10:18.
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+    if zero_tundele >= 211:
+        $ zero_tndl_no = tndl_pick(zero_dele_event)
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch19
     $ portrait_choice([
         {"char": "louise", "text": "Go on a date with Louise", "target": "date_louise_ch18_4"},
     ])

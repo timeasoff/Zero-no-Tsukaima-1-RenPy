@@ -571,6 +571,7 @@ label ch10:
         voice "ch10_l_007"
         l "Why do you say that? / I sense the same aura from you / as from Old Osmond. {#ch10_l_007}"
         # JA[7148]: ルイズ：なぜかしら？ / オールド・オスマンから、サイトと同じ / 雰囲気を感じるわ。
+        $ tndl(-30)
         # [SPRITE lay5 hide] [SPRITE lay7 image=+957 → h 2 sad]
         $ show_sprites(("s 1 angry", "h 2 sad"))
         # ハルナ：男の人ってみんなこうなのかしら。  [voice 2485]

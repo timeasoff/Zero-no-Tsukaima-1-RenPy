@@ -134,6 +134,7 @@ label ch17_2_scene_686:
     # ルイズ：何言ってんのよサイト。
     voice "ch17_l_035"
     l "What are you saying, Saito? The Princess is counting on us. Of course we'll do it.{#ch17_l_035}"
+    $ tndl(30)
 
     # ルイズ：姫さまがここまでおっしゃってるのに、
     voice "ch17_l_036"
@@ -175,6 +176,7 @@ label ch17_2_scene_687:
     # ルイズ：だ、誰が『こんな』なのよっ！  [voice 6299]
     voice "ch17_l_038"
     l "Who are you calling 'such'!{#ch17_l_038}"
+    $ tndl(-40)
 
     # → next scene 689
     jump ch17_2_scene_689
@@ -426,6 +428,7 @@ label ch17_2_scene_691:
     # ルイズ：そりゃ、そうだけどさ……。  [voice 6312]
     voice "ch17_l_051"
     l "Well, yes, but…{#ch17_l_051}"
+    $ tndl(30)
 
     # → next scene 694
     jump ch17_2_scene_694
@@ -447,6 +450,7 @@ label ch17_2_scene_692:
     # ルイズ：な……！
     voice "ch17_l_052"
     l "Wha—! What is this familiar saying to his mistress!?{#ch17_l_052}"
+    $ tndl(-40)
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：だっておまえ、魔法が使えるったって、
@@ -602,6 +606,20 @@ label ch17_2_scene_695:
 
 # ==== extra: дата-ветка 【デート】ルイズ — сцены 1194–1198 ====
 label date_louise_ch17_3:
+    # Гейт даты (PS2 chapter_18: dateItem("ルイズ", 1194), date() → 696):
+    # zero_tundele < 40 → getTunScene() (chapter_90), >= 211 → getDeleScene()
+    # (chapter_91). Канон SCENE_0003.txt:2551-2585; tndl_call_extra()
+    # резолвит 18+18 входов. Шаблон — ch1_10:18.
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+    if zero_tundele >= 211:
+        $ zero_tndl_no = tndl_pick(zero_dele_event)
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch18
 
     # ==== SCENE 1194 ====
     # [BG       stage    image=+70, level=200]

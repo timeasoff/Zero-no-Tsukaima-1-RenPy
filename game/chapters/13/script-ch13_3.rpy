@@ -144,6 +144,7 @@ label ch13_3_scene_570:
     # キュルケ：それでこそ、あたしのダーリン！
     voice "ch13_k_094"
     k "That's my darling! I might just fall for you all over again.{#ch13_k_094}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：勘弁してください。  [voice 12884]
@@ -165,6 +166,7 @@ label ch13_3_scene_571:
     # サイト：キュルケはどうなんだよ。
     voice "ch13_s_106"
     s "What about you, Kirche? Aren't you worried?{#ch13_s_106}"
+    $ tndl(30)
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：不安になんてならないわ。
@@ -418,6 +420,7 @@ label ch13_3_scene_574:
     # サイト：そんなはずはないって！
     voice "ch13_s_126"
     s "That can't be! Weatherly-san a spy…!{#ch13_s_126}"
+    $ tndl(-30)
 
     # キュルケ：信じられない？
     voice "ch13_k_114"
@@ -438,6 +441,7 @@ label ch13_3_scene_575:
     # サイト：言われてみれば。  [voice 12904]
     voice "ch13_s_127"
     s "Now that you mention it…{#ch13_s_127}"
+    $ tndl(30)
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ええ、どうして最初から気づかなかった
@@ -540,6 +544,20 @@ label ch13_3_scene_577:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    # Гейт даты (PS2 chapter_14: dateItem("キュルケ", 1184), date() → 578):
+    # zero_tundele < 40 → getTunScene() (chapter_90), >= 211 → getDeleScene()
+    # (chapter_91). Канон SCENE_0003.txt:2551-2585; выбор сцены —
+    # tndl_call_extra() (sympathy.rpy), 18+18 входов. Шаблон — ch1_10:18.
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+    if zero_tundele >= 211:
+        $ zero_tndl_no = tndl_pick(zero_dele_event)
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch14
     # ==== КОНЕЦ ЯДРА ГЛАВЫ 13 ====
     jump ch13_4
     return

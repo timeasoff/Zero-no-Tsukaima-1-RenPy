@@ -25,6 +25,7 @@ label ch18_3_scene_714:
     # ルイズ：さあ、そうと決まったら急ぐわよ、サイト！  [voice 6374]
     voice "ch18_l_113"
     l "Now that it's settled, let's hurry, Saito!{#ch18_l_113}"
+    $ tndl(30)
 
     # → next scene 717
     jump ch18_3_scene_717
@@ -78,6 +79,7 @@ label ch18_3_scene_716:
     # ルイズ：な、なに言ってんのよサイト！
     voice "ch18_l_115"
     l "What are you saying, Saito! Do you understand what Kirche meant? Let's go!{#ch18_l_115}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：ちょっと待てよ。
@@ -227,6 +229,7 @@ label ch18_3_scene_720:
     # ルイズ：別に誰も焦ってなんかいないでしょ。
     voice "ch18_l_124"
     l "Nobody's rushing. If more enemies come, we'll be in real trouble.{#ch18_l_124}"
+    $ tndl(-30)
 
     # ルイズ：さっさと片付けるわよ……いい？  [voice 6386]
     voice "ch18_l_125"
@@ -248,6 +251,7 @@ label ch18_3_scene_721:
     # ルイズ：わたしもデルフリンガーと同意見ね。
     voice "ch18_l_126"
     l "I agree with Derflinger. Since they haven't noticed us yet, we'll have fewer to fight.{#ch18_l_126}"
+    $ tndl(30)
 
     # → next scene 722
     jump ch18_3_scene_722

@@ -118,6 +118,7 @@ label ch10_1450:
     voice "ch10_s_122"
     s "Sorry. / Haruna isn't used to this kind of work yet. {#ch10_s_122}"
     # JA[10178]: サイト：ごめんな。 / 春奈は、まだこういう仕事慣れてないからさ。
+    $ tndl(-30)
     $ show_sprites(("ha 1 sad",))
     # ハルナ：ご、ごめんなさい。  [voice 1967]
     voice "ch10_h_107"
@@ -147,6 +148,7 @@ label ch10_1451:
     voice "ch10_h_109"
     ha "I-I'm sorry! / But I heard you wash dirt off with water... {#ch10_h_109}"
     # JA[1969]: ハルナ：ご、ごめんなさい！ / だって、汚れは水洗いって聞いた / ものだから……。
+    $ tndl(30)
     # ハルナ：これから気をつけます！  [voice 1970]
     voice "ch10_h_110"
     ha "I'll be careful from now on! {#ch10_h_110}"
@@ -280,6 +282,7 @@ label ch10_1455:
     voice "ch10_s_132"
     s "If it's important documents, we might still make it / if we go look now. / I'll help too. {#ch10_s_132}"
     # JA[10186]: サイト：重要書類なら、まだ探しに行っても / まだ間に合うかもしれません。 / 俺も手伝いますよ。
+    $ tndl(30)
     # オスマン：お、おお。 / そうじゃのう。  [voice 4364]
     voice "ch10_o_017"
     o "O-Oh. / Indeed. {#ch10_o_017}"
@@ -346,6 +349,7 @@ label ch10_1457:
     voice "ch10_h_118"
     ha "Hiraga-kun... {#ch10_h_118}"
     # JA[1978]: ハルナ：平賀くん……。
+    $ tndl(-30)
     $ show_sprites(("o 1 sad",))
     # オスマン：し、仕方がないのう。 / こちらも事情は承知のうえじゃ。  [voice 4368]
     voice "ch10_o_021"
@@ -518,6 +522,7 @@ label ch10_1462:
     voice "ch10_h_123"
     ha "R-Right, right! {#ch10_h_123}"
     # JA[1983]: ハルナ：そ、そうよそうよ！
+    $ tndl(-30)
     $ show_sprites(("si 1 angry",))
     # シエスタ：ですけど……。 / ダメになった食材はしっかりお給金に / 響くわけで……。  [voice 14483]
     voice "ch10_si_053"
@@ -643,6 +648,7 @@ label ch10_1465:
     # （……すいません、めちゃめちゃ興味あります）  [voice null]
     s "(......Sorry, I'm intensely curious.) {#ch10_s_158}"
     # JA[null]: （……すいません、めちゃめちゃ興味あります）
+    $ tndl(-30)
     # キュルケ：う～ん？  [voice 3095]
     voice "ch10_k_004"
     k "Hmm? {#ch10_k_004}"
@@ -668,6 +674,7 @@ label ch10_1466:
     # （耳に入ってきてるだけなのです。 / 神に誓って、そうなのです）  [voice null]
     s "(It's just reaching my ears. / I swear on the gods, that's true.) {#ch10_s_160}"
     # JA[null]: （耳に入ってきてるだけなのです。 / 神に誓って、そうなのです）
+    $ tndl(30)
     # キュルケ：う～ん？  [voice 3097]
     voice "ch10_k_006"
     k "Hmm? {#ch10_k_006}"

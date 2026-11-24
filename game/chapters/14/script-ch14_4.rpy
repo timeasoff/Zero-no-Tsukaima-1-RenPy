@@ -175,6 +175,7 @@ label ch14_4_scene_611:
     # ルイズ：サイト……。  [voice 7039]
     voice "ch14_l_037"
     l "Saito…{#ch14_l_037}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：こんなひどいことをする奴らを……。
@@ -216,6 +217,7 @@ label ch14_4_scene_612:
     # ルイズ：サイト！
     voice "ch14_l_039"
     l "Saito! What are you grinning at while looking at Kirche!?{#ch14_l_039}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：はうっ！
@@ -461,6 +463,7 @@ label ch14_4_scene_616:
     # サイト：いや、キュルケがこうなってから、
     voice "ch14_s_135"
     s "Well, ever since Kirche turned like this, she's been glued to me. It's a relief.{#ch14_s_135}"
+    $ tndl(30)
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：……。
@@ -507,6 +510,7 @@ label ch14_4_scene_617:
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：……。
     t "…{#ch14_t_017}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：い、いやなんでも……。  [voice 13015]
@@ -635,6 +639,19 @@ label ch14_4_scene_618:
     # [BG       stage    hide]
     # 【デート】キュルケ → scene 1189 (дата после финальной сцены 618).
     # 【デート進行】 → scene 619 = начало следующей главы (после даты).
+    # Гейт даты: zero_tundele < 40 → getTunScene(), >= 211 → getDeleScene()
+    # (канон SCENE_0003.txt:2551-2585; 18+18 входов через tndl_call_extra()).
+    # Шаблон — ch1_10:18.
+    if zero_tundele < 40:
+        $ tndl_call_extra(True, zero_tun_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+    if zero_tundele >= 211:
+        $ zero_tndl_no = tndl_pick(zero_dele_event)
+        $ tndl_call_extra(False, zero_dele_event)
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch15
     jump ch14_4_scene_1189
 
 # ---------------------------------------------------------------------------
