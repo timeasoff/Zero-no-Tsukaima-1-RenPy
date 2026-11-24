@@ -8,20 +8,16 @@
 
 - нет
 
-## WARNING (314)
+## WARNING (290)
 
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:1965: ......。
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:337: Accuracy
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:155: Advance dialogue and activate interface.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:161: Advance dialogue without making choices.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:334: Agility
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:2094: Ah well, it's fine.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:433: Air Force
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:427: Air Needle
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:2112: Alright, I'm heading out.
-- W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:593: As always, I can never quite follow what the lesson is about.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:328: Attack Power
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:371: Attacks a single enemy
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:374: Attacks all enemies
@@ -30,7 +26,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:290: Battle Preparation
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:20: Bestow blessings upon this one, and make them my familiar
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:467: Bread
-- W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:599: But Louise seems to be enjoying class today. Did something fun happen?
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:245: Calibration
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:81: Chapter Eight: 'Haruna's Secret'
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:109: Chapter Eight: 'Magic Potion'
@@ -72,8 +67,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:476: Herb
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:402: Heroism
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:200: Hide user interface.
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:12459: Hmph, I don't need you to worry about it.
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:660: How did you know!?
 - W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:286: How is the situation?{#ch8_h_069}
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:379: Increases accuracy of 1 ally
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:391: Increases attack power of 1 ally
@@ -90,8 +83,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:11: My name is Louise Françoise Le Blanc de La Vallière
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:14: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:282: No characters unlocked yet
-- W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:596: Nobles who take classes like this every day have it rough. Though I mo
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:1308: Oh, well. It’s not like I expect you to go home just because I tell yo
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:209: Open accessibility menu.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:363: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:39: Prologue
@@ -106,7 +97,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:191: Roll back to earlier story point.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:197: Roll forward to later story point.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:314: Select a character to view information
-- W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:608: She looks like she has something to say, but what should I do...?
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:98: Side Story: 'Charmed Princess'
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:126: Side Story: 'Genuine Feelings'
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:112: Side Story: 'Master of a Slight Fever'
@@ -120,7 +110,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:305: Start Battle
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:317: Start battle?
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:279: Sympathy level
-- W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:605: Tabitha seems to be in a bad mood — did I do something to upset her?
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:203: Take screenshot.
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:2: The Familiar Zero: The Little Devil and Spring Breeze Concerto
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:8: The Familiar of Zero
@@ -142,7 +131,6 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:424: Wing
 - W1 stale old in tl/japanese at game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:463: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
-- W1 stale old in tl/japanese at game/tl/japanese/thoughs.rpy:602: Zero reaction, huh... Now's not the time to back down.
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
@@ -154,18 +142,14 @@
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:155: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:158: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:149: {size=+14}You've reached the end of the available content!{/size}
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:1973: ......。
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:355: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:349: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:337: Accuracy
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:146: Advance dialogue and activate interface.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:152: Advance dialogue without making choices.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:334: Agility
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:2090: Ah well, it's fine.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:435: Air Force
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:429: Air Needle
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:2150: Alright, I'm heading out.
-- W1 stale old in tl/russian at game/tl/russian/thoughs.rpy:588: As always, I can never quite follow what the lesson is about.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:328: Attack Power
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:373: Attacks a single enemy
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:376: Attacks all enemies
@@ -174,7 +158,6 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:290: Battle Preparation
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:20: Bestow blessings upon this one, and make them my familiar
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:469: Bread
-- W1 stale old in tl/russian at game/tl/russian/thoughs.rpy:594: But Louise seems to be enjoying class today. Did something fun happen?
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:236: Calibration
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:83: Chapter Eight: 'Haruna's Secret'
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:111: Chapter Eight: 'Magic Potion'
@@ -216,8 +199,6 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:478: Herb
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:401: Heroism
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:191: Hide user interface.
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:12465: Hmph, I don't need you to worry about it.
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:662: How did you know!?
 - W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:286: How is the situation?{#ch8_h_069}
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:381: Increases accuracy of 1 ally
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:387: Increases attack power of 1 ally
@@ -234,8 +215,6 @@
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:11: My name is Louise Françoise Le Blanc de La Vallière
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:14: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:282: No characters unlocked yet
-- W1 stale old in tl/russian at game/tl/russian/thoughs.rpy:591: Nobles who take classes like this every day have it rough. Though I mo
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:1313: Oh, well. It’s not like I expect you to go home just because I tell yo
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:200: Open accessibility menu.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:364: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:39: Prologue
@@ -250,7 +229,6 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:182: Roll back to earlier story point.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:188: Roll forward to later story point.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:314: Select a character to view information
-- W1 stale old in tl/russian at game/tl/russian/thoughs.rpy:603: She looks like she has something to say, but what should I do...?
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:100: Side Story: 'Charmed Princess'
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:128: Side Story: 'Genuine Feelings'
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:114: Side Story: 'Master of a Slight Fever'
@@ -264,7 +242,6 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:305: Start Battle
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:317: Start battle?
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:279: Sympathy level
-- W1 stale old in tl/russian at game/tl/russian/thoughs.rpy:600: Tabitha seems to be in a bad mood — did I do something to upset her?
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:194: Take screenshot.
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:2: The Familiar Zero: The Little Devil and Spring Breeze Concerto
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:8: The Familiar of Zero
@@ -286,7 +263,6 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:426: Wing
 - W1 stale old in tl/russian at game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:463: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
-- W1 stale old in tl/russian at game/tl/russian/thoughs.rpy:597: Zero reaction, huh... Now's not the time to back down.
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
@@ -334,5 +310,5 @@
 - I1 ch11: strings=438 source_talk=618 (gap expected)
 - I1 ch20: strings=162 source_talk=162
 - image map: ids=313 named=149 open=164 | placeholders=1492 in 85 file(s)
-- labels=1550 rpy=238 strings(strict=18296) tl_old=japanese:18809,russian:18836
+- labels=1550 rpy=238 strings(strict=18296) tl_old=japanese:18797,russian:18824
 

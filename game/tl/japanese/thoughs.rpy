@@ -590,24 +590,6 @@ translate japanese strings:
     new "（モンモンも同じことを言って、　べらべらしゃべってたんだが……）"
 
 
-    old "As always, I can never quite follow what the lesson is about."
-    new "（相変わらず、授業の内容はなんだか分からない）"
-
-    old "Nobles who take classes like this every day have it rough. Though I mostly sleep through them..."
-    new "（こんな授業を毎日受けてる貴族ってほんと大変なんだな。まぁ、ほとんど俺は寝てるわけだけど……）"
-
-    old "But Louise seems to be enjoying class today. Did something fun happen?"
-    new "（けど、今日のルイズはずいぶん楽しそうに授業を受けてるな。なんか、楽しいことでもあったのか？）"
-
-    old "Zero reaction, huh... Now's not the time to back down."
-    new "（反応ゼロか……。　って、ひるんでる場合じゃないよな）"
-
-    old "Tabitha seems to be in a bad mood — did I do something to upset her?"
-    new "（なんか、タバサの機嫌が悪いけど、　俺、なにかタバサの気に障ることを　したっけ？）"
-
-    old "She looks like she has something to say, but what should I do...?"
-    new "（何か言いたげな様子なんだけど、　どうしたもんかなぁ？）"
-
     old "She's trying to get me to admit I'm not really sick…"
     new "（この人、私が病気じゃないこと白状させようとしてるのね……）"
 

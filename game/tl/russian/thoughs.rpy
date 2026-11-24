@@ -585,24 +585,6 @@ translate russian strings:
     new "Монмон тоже говорила то же самое, а потом болтала без умолку…"
 
 
-    old "As always, I can never quite follow what the lesson is about."
-    new "Похоже, я всё никак не могу понять, о чём этот урок."
-
-    old "Nobles who take classes like this every day have it rough. Though I mostly sleep through them..."
-    new "Дворянам, которые каждый день ходят на такие уроки, приходится тяжело. Хотя я почти всё время сплю…"
-
-    old "But Louise seems to be enjoying class today. Did something fun happen?"
-    new "Но сегодня Луиза явно радуется уроку. Неужели случилось что-то приятное?"
-
-    old "Zero reaction, huh... Now's not the time to back down."
-    new "Реакции ноль… Так, сейчас не время отступать."
-
-    old "Tabitha seems to be in a bad mood — did I do something to upset her?"
-    new "Кажется, Табита не в духе — а я что-нибудь такое наделал, чем её задел?"
-
-    old "She looks like she has something to say, but what should I do...?"
-    new "Похоже, ей есть что сказать… а что мне с этим делать…?"
-
     old "She's trying to get me to admit I'm not really sick…"
     new "Она пытается вырвать у меня признание, что я не больна…"
 

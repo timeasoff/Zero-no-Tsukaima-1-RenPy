@@ -7180,3 +7180,12 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   FIXED (комментарий +90→sky_night в ch11_5:7).
   RECHECK: check_project errors=0 warnings=314 RESULT: OK, syntax OK,
   docker compile RC=0. RECORD: reports/tasks/T20261124-214743-b3a7/{S1,S2,S3}.result.md.
+
+- Закрытие 20 W1 stale old (2026-11-24): задача T20261124-220108-8964,
+  2 субагента. Обновлены old в 6 диалогах (dialogs.rpy) и 6 мыслях
+  (thoughs.rpy) в обоих tl/ по текущим EN-строкам; JA-канон сверен,
+  new не менялся. После обновления возникли 12 E11 (дубли old) —
+  удалены ровно 12 устаревших дублирующих пар (перевод уже представлен
+  в существующих парах); корректные пары и JA не тронуты.
+  RECHECK: check_project errors=0 warnings=290 RESULT: OK, syntax OK,
+  docker compile RC=0. RECORD: reports/tasks/T20261124-220108-8964/{S1,S2}.result.md.

@@ -12057,7 +12057,7 @@
       "created": "2026-11-24 21:47:43",
       "request": "Закрыть OPEN-находки финальной верификации: sp_l1 77 голосов, [NO JA] ch10_2, дубль тега ch10_s_119, W1/W2/W6",
       "target": "extra",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -12112,6 +12112,52 @@
             "reports/tasks/T20261124-214743-b3a7/S3.result.md"
           ],
           "manual": "Предупреждения check_project: W1 stale old=288, W2=107 неиспользуемых ogg, W6 id(90) имеет имя в image_id_map.csv. Классифицируй каждую группу, исправь только безопасные и подтверждённые; остальное — OPEN с обоснованием."
+        }
+      ],
+      "closed": "2026-11-24 21:59:13"
+    },
+    {
+      "id": "T20261124-220108-8964",
+      "created": "2026-11-24 22:01:08",
+      "request": "Закрыть 20 W1 stale old диалоговых пар: обновить old по текущим EN-строкам в dialogs/thoughs",
+      "target": "extra",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S1 W1 dialogs",
+          "status": "done",
+          "created": "2026-11-24 22:02:44",
+          "started": "2026-11-24 22:04:18",
+          "finished": "2026-11-24 22:15:46",
+          "session": "ses_df10f42a3ffePVSCGLbXqTKLyN",
+          "note": "W1 stale old устранены, дубли пар удалены",
+          "evidence": [
+            "reports/tasks/T20261124-220108-8964/S1.result.md"
+          ],
+          "manual": "5 уникальных stale `old` в dialogs.rpy (по 2 языка = 10 warning):\n  '......?', 'Ah well, it's fine.', 'Alright, I'm heading out.',\n  'Hmph, I don't need you to worry about it.', 'How did you know!?',\n  'Oh, well. It's not like I expect you to go home just because I tell you.'\n  Найди CURRENT EN-строки в game/chapters/**/*.rpy (по смыслу и ID-маркерам).\n  Обнови `old` в обеих парах на дословную текущую EN-строку; `new` (JA/RU)\n  сохрань, если перевод всё ещё соответствует JA-канону — сверь с ps2_source.\n  Если строка удалена из сценария — не удаляй пару, пометь в ВОПРОСЫ."
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S2 W1 thoughs",
+          "status": "done",
+          "created": "2026-11-24 22:02:44",
+          "started": "2026-11-24 22:04:18",
+          "finished": "2026-11-24 22:15:46",
+          "session": "ses_df10ee74effeti2OHU9S71H5uf",
+          "note": "W1 stale old устранены, дубли пар удалены",
+          "evidence": [
+            "reports/tasks/T20261124-220108-8964/S2.result.md"
+          ],
+          "manual": "5 уникальных stale `old` в thoughs.rpy (по 2 языка = 10 warning):\n  'As always, I can never quite follow what the lesson is about.',\n  'But Louise seems to be enjoying class today. Did something fun happen?',\n  'Nobles who take classes like this every day have it rough...',\n  'She looks like she has something to say, but what should I do...?',\n  'Tabitha seems to be in a bad mood - did I do something to upset her?',\n  'Zero reaction, huh... Now's not the time to back down.'\n  Найди CURRENT EN-строки в game/chapters/**/*.rpy, обнови `old` в обеих парах,\n  сохранив корректные JA/RU `new` (сверь с ps2_source). Не удаляй пары."
         }
       ]
     }

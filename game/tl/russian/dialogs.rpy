@@ -659,9 +659,6 @@ translate russian strings:
     old "Eh!?"
     new "Э-э!?"
 
-    old "How did you know!?"
-    new "Откуда ты узнала!?"
-
     old "Oh my? So it really was true? I was just trying to fish for a reaction..."
     new "О-о? Значит, это правда? Я лишь хотела немного тебя поддразнить…"
 
@@ -1309,9 +1306,6 @@ translate russian strings:
 
     old "There's nothing fun about it, really."
     new "Да нет тут ничего веселого."
-
-    old "Oh, well. It’s not like I expect you to go home just because I tell you to."
-    new "Ох, ну и пусть. Не жду я, что ты уйдешь, сколько бы я ни просила."
 
     old "Umm…? Excuse me, what on earth am I doing here…?"
     new "Эм…? Простите, что я вообще здесь делаю…?"
@@ -1970,9 +1964,6 @@ translate russian strings:
     old "Oh... She ran off."
     new "Ох… Убежала."
 
-    old "......。"
-    new "…。"
-
     old "By the way, Montmorency... I have a question I'd like to ask you once more."
     new "Кстати, Монморанси… У меня есть к тебе вопрос, который я хотела бы задать повторно."
 
@@ -2087,9 +2078,6 @@ translate russian strings:
     old "Well then, I'll be going."
     new "Тогда я удаляюсь."
 
-    old "Ah well, it's fine."
-    new "Ладно, не суть важно."
-
     old "What the heck is this? I can't make out a single word of what's written here."
     new "Что это? Вообще ничего не могу прочитать."
 
@@ -2146,9 +2134,6 @@ translate russian strings:
 
     old "Maybe I shouldn't have been so persistent... She doesn't seem all that angry, though."
     new "Наверное, зря я так настаивал… Хотя вроде не очень-то она и злится."
-
-    old "Alright, I'm heading out."
-    new "Ладно, не буду мешать."
 
     old "Did she just nod a little?... So she confirmed it?"
     new "Она только что чуть-чуть кивнула?… Значит, она это подтвердила?"
@@ -12461,9 +12446,6 @@ translate russian strings:
 
     old "Gh… Just you wait, Bomb User. I will definitely catch you!!"
     new "Кхх… Этот бомбист… ещё пожалеет! Я его обязательно поймаю!!"
-translate russian strings:
-    old "Hmph, I don't need you to worry about it."
-    new "Хм, мне не нужно, чтобы ты за меня волновался."
 
 translate russian strings:
     old "Damn… Where are you? You're nowhere to be found."

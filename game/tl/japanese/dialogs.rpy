@@ -657,9 +657,6 @@ translate japanese strings:
     old "Eh!?"
     new "えっ!?"
 
-    old "How did you know!?"
-    new "どうして分かったんだ!?"
-
     old "Oh my? So it really was true? I was just trying to fish for a reaction..."
     new "あら、本当にそうだったの?ちょっとカマをかけてみただけだったのに......。"
 
@@ -1304,9 +1301,6 @@ translate japanese strings:
 
     old "There's nothing fun about it, really."
     new "別に楽しいことなんてないわよ。"
-
-    old "Oh, well. It’s not like I expect you to go home just because I tell you to."
-    new "まあ、いいわ。何を言ったところで別に帰るとは思えないし。"
 
     old "Umm…? Excuse me, what on earth am I doing here…?"
     new "ええと......?すみません、私はいったい......?"
@@ -1962,9 +1956,6 @@ translate japanese strings:
     old "Oh... She ran off."
     new "あ......。行っちゃった。"
 
-    old "......。"
-    new "......。"
-
     old "By the way, Montmorency... I have a question I'd like to ask you once more."
     new "ところでモンモランシー?改めて尋ねたいことがあるんだけど。"
 
@@ -2091,9 +2082,6 @@ translate japanese strings:
     old "Did she just nod a little?... So she confirmed it?"
     new "(今、かすかにうなずいたような気が したけど......。 了解したってことなのかな?)"
 
-    old "Ah well, it's fine."
-    new "ま、いいか。"
-
     old "What the heck is this? I can't make out a single word of what's written here."
     new "なんだ、これ?なにが書いてあるのか、さっぱり分からねえ。"
 
@@ -2108,9 +2096,6 @@ translate japanese strings:
 
     old "Now that I think about it, grabbing a book out of someone's hands without warning is pretty rude. Guess I really stepped in it."
     new "(考えたら、いきなり読んでる本を 取り上げたら普通は気分悪くするよなあ。 まずいことしちまったか)"
-
-    old "Alright, I'm heading out."
-    new "じゃ、俺は失礼するよ。"
 
     old "Well, whatever."
     new "ま、いいか。"
@@ -12455,9 +12440,6 @@ translate japanese strings:
 
     old "Gh… Just you wait, Bomb User. I will definitely catch you!!"
     new "くっ……爆弾使いのヤツ、今に見てなさい。絶対に捕まえてやるんだからっ！！"
-translate japanese strings:
-    old "Hmph, I don't need you to worry about it."
-    new "ベツニ、ヨロコンデナンテイマセンヨ。"
 
 translate japanese strings:
     old "Damn… Where are you? You're nowhere to be found."
