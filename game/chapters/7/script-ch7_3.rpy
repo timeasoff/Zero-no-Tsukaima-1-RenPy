@@ -199,7 +199,7 @@ label ch7_3:
             k "Settle down, Louise. You can surely imagine how lonely Siesta must have felt, can't you?{#ch7.3_k_001}"
             # JA[3854]: 落ち着きなさい、ルイズ。 / シエスタがどれだけ心細かったか、 / 分かるでしょ。
             # [lay1 +339 → l 3 angry]
-            $ show_sprites(("k 1 sad", "l 3 angry"))
+            $ show_sprites(("l 3 angry", "k 1 sad"))
             voice "ch7.3_l_005"
             l "I do understand. Even I wouldn't be so boorish as to say otherwise. It's that fool's pathetic, lovesick face that sets me off, that's all!{#ch7.3_l_005}"
             # JA[7398]: 分かってるわよ。 / いくらわたしでも、そこまで野暮じゃないわ。 / あの馬鹿の情けないでれでれ顔が腹立つだけよ！
@@ -210,7 +210,7 @@ label ch7_3:
             t "Jealousy.{#ch7.3_t_001}"
             # JA[15810]: 嫉妬。
             # [lay1 +306 → l 1 angry]
-            $ show_sprites(("t 1", "l 1 angry"))
+            $ show_sprites(("l 1 angry", "t 1"))
             voice "ch7.3_l_006"
             l "It is not!{#ch7.3_l_006}"
             # JA[7399]: そんなんじゃないわ！
@@ -234,7 +234,7 @@ label ch7_3:
             s "Don't worry about Haruna.{#ch7.3_s_008}"
             # JA[13553]: 春奈のことは、気にするな。
             # [lay2 +493 → si 1 angry]
-            $ show_sprites(("s 2", "si 1 angry"))
+            $ show_sprites(("si 1 angry", "s 2"))
             voice "ch7.3_si_006"
             si "But still, but still…!{#ch7.3_si_006}"
             # JA[15164]: だって、だって……！
@@ -242,12 +242,12 @@ label ch7_3:
             s "The truth is, Haruna was being controlled by those bad men through magic. So we're the ones who have to go save her.{#ch7.3_s_009}"
             # JA[13554]: 実は、春奈は、悪いやつらに魔法で / 操られてたんだ。 / だから、俺達で助けないと。
             # [lay5 +403 → s 2 happy]
-            $ show_sprites(("s 2 happy", "si 1 angry"))
+            $ show_sprites(("si 1 angry", "s 2 happy"))
             voice "ch7.3_s_010"
             s "I'm sorry we put you through something that frightening, Siesta.{#ch7.3_s_010}"
             # JA[13555]: シエスタには、怖い思いをさせてしまって / ごめんな。
             # [lay2 +495 → si 1 sad]
-            $ show_sprites(("s 2 happy", "si 1 sad"))
+            $ show_sprites(("si 1 sad", "s 2 happy"))
             voice "ch7.3_si_007"
             si "No, it's not as if you did anything wrong, Saito-san. It's just that I was so startled…{#ch7.3_si_007}"
             # JA[15165]: いいえ、サイトさんが悪いわけじゃないんです。 / ただ、わたしびっくりしてしまって……。
@@ -289,7 +289,7 @@ label ch7_3:
             # JA[15166]: サイトさあん……っ！
             # [lay2 hide]
             # [lay1 +306 → l 1 angry]
-            $ show_sprites(("s 2 shy", "l 1 angry"))
+            $ show_sprites(("l 1 angry", "s 2 shy"))
             voice "ch7.3_l_008"
             l "Don't get carried away!{#ch7.3_l_008}"
             # JA[7401]: 調子に乗るなっ！
@@ -303,7 +303,7 @@ label ch7_3:
             s "Guooh! You just sock me with a fist out of nowhere!?{#ch7.3_s_012}"
             # JA[13557]: ぐおおっ！ / いきなりぐーで殴るかお前っ！？
             # [lay1 +339 → l 3 angry]
-            $ show_sprites(("s 2 angry", "l 3 angry"))
+            $ show_sprites(("l 3 angry", "s 2 angry"))
             voice "ch7.3_l_009"
             l "I understand about comforting Siesta, but a lovesick display like that is not authorized!{#ch7.3_l_009}"
             # JA[7402]: シエスタをなぐさめるのは分かるけど、 / そこでデレデレするあんたは不許可よっ！

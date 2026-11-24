@@ -574,12 +574,12 @@ label ch3_5_1322:
 
 label ch3_5_1323:
     # ==== SCENE 1323 ====
-    $ show_sprites(("s 3", "ha 3"))
+    $ show_sprites(("ha 3", "s 3"))
 
     voice "ch3.5_s_033"
     s "Was it because Haruna took over your room?"
 
-    $ show_sprites(("s 1 sad", "ha 3"))
+    $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.5_s_034"
     s "But if that's the case, I don't get why Siesta would tag along."
@@ -587,14 +587,14 @@ label ch3_5_1323:
     voice "ch3.5_s_035"
     s "If anything, Louise would want to kick Siesta out along with Haruna."
 
-    $ show_sprites(("s 1 sad", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1 sad"))
 
     voice "ch3.5_ha_007"
     ha "Hey, Hiraga-kun. Are you serious right now?"
 
     $ update_sympathy(-10, char_key="haruna")
 
-    $ show_sprites(("s 1", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1"))
 
     voice "ch3.5_s_036"
     s "Pretty much, yeah."
@@ -603,27 +603,27 @@ label ch3_5_1323:
 
 label ch3_5_1324:
     # ==== SCENE 1324 ====
-    $ show_sprites(("s 3 sad", "ha 3"))
+    $ show_sprites(("ha 3", "s 3 sad"))
 
     voice "ch3.5_s_037"
     s "Actually, maybe it was Louise and Siesta's way of nursing her?"
 
-    $ show_sprites(("s 1", "ha 3"))
+    $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_s_038"
     s "Like some kind of treatment—fighting fire with fire, heat with heat?"
 
-    $ show_sprites(("s 1 sad", "ha 3"))
+    $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.5_s_039"
     s "If that's the case, I did something awful to Louise and the others…"
 
-    $ show_sprites(("s 1 sad", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1 sad"))
 
     voice "ch3.5_ha_008"
     ha "You're really kind, Hiraga-kun."
 
-    $ show_sprites(("s 1", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1"))
 
     voice "ch3.5_s_040"
     s "Huh? Why?{#ch3.5_s_040}"
@@ -632,32 +632,32 @@ label ch3_5_1324:
 
 label ch3_5_1325:
     # ==== SCENE 1325 ====
-    $ show_sprites(("s 3 sad", "ha 3"))
+    $ show_sprites(("ha 3", "s 3 sad"))
 
     voice "ch3.5_s_041"
     s "Hmm, I have no idea."
 
-    $ show_sprites(("s 1 sad", "ha 3"))
+    $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.5_s_042"
     s "No matter how hard I try, I just can't imagine why Louise and the others would do that to Haruna."
 
-    $ show_sprites(("s 1 sad", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1 sad"))
 
     voice "ch3.5_ha_009"
     ha "Dense…"
 
-    $ show_sprites(("s 1", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1"))
 
     voice "ch3.5_s_043"
     s "Eh?{#ch3.5_s_043}"
 
-    $ show_sprites(("s 1", "ha 3"))
+    $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_ha_010"
     ha "Never mind."
 
-    $ show_sprites(("s 1 sad", "ha 3"))
+    $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.5_s_044"
     s "Tch."
@@ -666,7 +666,7 @@ label ch3_5_1325:
 
 label ch3_5_1326:
     # ==== SCENE 1326 ====
-    $ show_sprites(("s 1", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1"))
 
     voice "ch3.5_s_045"
     s "Haruna, can you guess why?"
@@ -674,12 +674,12 @@ label ch3_5_1326:
     voice "ch3.5_ha_011"
     ha "Ah, um… I'm sorry. I still don't know…"
 
-    $ show_sprites(("s 1 sad", "ha 3 sad"))
+    $ show_sprites(("ha 3 sad", "s 1 sad"))
 
     voice "ch3.5_s_046"
     s "You don't? Yeah, I figured…"
 
-    $ show_sprites(("s 1", "ha 3"))
+    $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_s_047"
     s "Well, I should be heading out. Take it easy, okay?"
@@ -963,12 +963,12 @@ label ch3_5_1335:
 
 label ch3_5_1336:
     # ==== SCENE 1336 ====
-    $ show_sprites(("s 1", "m 1"))
+    $ show_sprites(("m 1", "s 1"))
 
     voice "ch3.5_s_068"
     s "Well, I've got to go look for Louise, so I'll be off…"
 
-    $ show_sprites(("s 1", "m 4"))
+    $ show_sprites(("m 4", "s 1"))
 
     voice "ch3.5_m_011"
     m "Sorry I couldn't be of help."
@@ -1031,28 +1031,28 @@ label ch3_5_1337:
 
 label ch3_5_1338:
     # ==== SCENE 1338 ====
-    $ show_sprites(("s 1", "g 1"))
+    $ show_sprites(("g 1", "s 1"))
 
     voice "ch3.5_s_072"
     s "It's about Haruna—I wanted some advice…"
     $ tndl(-30)
 
-    $ show_sprites(("s 1", "g 1 sad"))
+    $ show_sprites(("g 1 sad", "s 1"))
 
     voice "ch3.5_g_005"
     g "Advice? What on earth happened?"
 
-    $ show_sprites(("s 3 sad", "g 1 sad"))
+    $ show_sprites(("g 1 sad", "s 3 sad"))
 
     voice "ch3.5_s_073"
     s "N-no, nothing happened. It's not a big deal."
 
-    $ show_sprites(("s 3 sad", "g 1"))
+    $ show_sprites(("g 1", "s 3 sad"))
 
     voice "ch3.5_g_006"
     g "Is that so? All right, then."
 
-    $ show_sprites(("s 1 sad", "g 1"))
+    $ show_sprites(("g 1", "s 1 sad"))
 
     th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right.{#ch3.5_th_1338}"
 
@@ -1060,27 +1060,27 @@ label ch3_5_1338:
 
 label ch3_5_1339:
     # ==== SCENE 1339 ====
-    $ show_sprites(("s 3", "g 1"))
+    $ show_sprites(("g 1", "s 3"))
 
     voice "ch3.5_s_074"
     s "No, never mind."
 
-    $ show_sprites(("s 3", "g 1 sad"))
+    $ show_sprites(("g 1 sad", "s 3"))
 
     voice "ch3.5_g_007"
     g "You're a cold one, you know that? Don't be like that—tell me too, won't you?"
 
-    $ show_sprites(("s 3 sad", "g 1 sad"))
+    $ show_sprites(("g 1 sad", "s 3 sad"))
 
     voice "ch3.5_s_075"
     s "My bad, my bad. It's nothing all that serious. I'll tell you about it some other time."
 
-    $ show_sprites(("s 3 sad", "g 1"))
+    $ show_sprites(("g 1", "s 3 sad"))
 
     voice "ch3.5_g_008"
     g "Is that so? All right, then.{#ch3.5_g_008}"
 
-    $ show_sprites(("s 1 sad", "g 1"))
+    $ show_sprites(("g 1", "s 1 sad"))
 
     th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right.{#ch3.5_th_1339}"
 
@@ -1088,23 +1088,23 @@ label ch3_5_1339:
 
 label ch3_5_1340:
     # ==== SCENE 1340 ====
-    $ show_sprites(("s 3", "g 1"))
+    $ show_sprites(("g 1", "s 3"))
 
     voice "ch3.5_s_076"
     s "Yeah, I just need her for something."
     $ tndl(30)
 
-    $ show_sprites(("s 3", "g 1"))
+    $ show_sprites(("g 1", "s 3"))
 
     voice "ch3.5_g_009"
     g "I see. Doesn't sound like a crisis that needs my intervention."
 
-    $ show_sprites(("s 1", "g 1"))
+    $ show_sprites(("g 1", "s 1"))
 
     voice "ch3.5_s_077"
     s "Something like that."
 
-    $ show_sprites(("s 1 sad", "g 1"))
+    $ show_sprites(("g 1", "s 1 sad"))
 
     th "It'd be a hassle, so I won't bother explaining the situation to Guiche."
 
@@ -1113,12 +1113,12 @@ label ch3_5_1340:
 label ch3_5_1341:
     # ==== SCENE 1341 ====
     # [BGM play=+19] → t18 (уже играет)
-    $ show_sprites(("s 1", "g 1"))
+    $ show_sprites(("g 1", "s 1"))
 
     voice "ch3.5_s_078"
     s "By the way, Guiche—what are you even doing here?"
 
-    $ show_sprites(("s 1", "g 2"))
+    $ show_sprites(("g 2", "s 1"))
 
     voice "ch3.5_g_010"
     g "Me? By visiting the kitchen—a place one rarely gets to see—I've been studying society."
@@ -1126,12 +1126,12 @@ label ch3_5_1341:
     voice "ch3.5_s_079"
     s "I… see. Oh, you've got sauce around your mouth."
 
-    $ show_sprites(("s 1", "g 1 angry"))
+    $ show_sprites(("g 1 angry", "s 1"))
 
     voice "ch3.5_g_011"
     g "W-wha—nonsense!? …Wait, there's nothing there!?"
 
-    $ show_sprites(("s 3 happy", "g 1 angry"))
+    $ show_sprites(("g 1 angry", "s 3 happy"))
 
     voice "ch3.5_s_080"
     s "Just kidding. Field trips to the kitchen are fine, but go easy on the nibbling."
@@ -1139,12 +1139,12 @@ label ch3_5_1341:
     voice "ch3.5_g_012"
     g "What are you talking about! I-I never nibble on anything!"
 
-    $ show_sprites(("s 3", "g 1 angry"))
+    $ show_sprites(("g 1 angry", "s 3"))
 
     voice "ch3.5_s_081"
     s "Sure, sure. If you say so."
 
-    $ show_sprites(("s 1", "g 1"))
+    $ show_sprites(("g 1", "s 1"))
 
     voice "ch3.5_s_082"
     s "Well, see you."

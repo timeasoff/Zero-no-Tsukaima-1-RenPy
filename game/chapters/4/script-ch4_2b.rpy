@@ -496,19 +496,19 @@ label ch4_2b_tabitha_1359:
     $ tndl(30)
 
     # [lay19 +940 (d 1)][lay5 level=157][lay0 level=156] — level не копируется
-    $ show_sprites(("t 1 sad", "s 3", "d 1"))
+    $ show_sprites(("t 1 sad", "d 1", "s 3"))
 
     voice "ch4.2_d_003"
     d "Hey, partner. This is a book showing the manners of noble life."
 
     # [lay5 +429 (s 3 sad)][level 160/156/155 — не копируется]
-    $ show_sprites(("t 1 sad", "s 3 sad", "d 1"))
+    $ show_sprites(("t 1 sad", "d 1", "s 3 sad"))
 
     voice "ch4.2_s_072"
     s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what.{#ch4.2b_s_072}"
 
     # [lay19 +946 (d 1 sad)][lay5 level=157][lay0 level=156] — level не копируется
-    $ show_sprites(("d 1 sad", "t 1 sad", "s 3 sad"))
+    $ show_sprites(("t 1 sad", "d 1 sad", "s 3 sad"))
 
     jump ch4_2b_tabitha_1361
 
@@ -528,19 +528,19 @@ label ch4_2b_tabitha_1360:
     $ update_sympathy(-15, char_key="tabitha")
 
     # [lay19 +940 (d 1)][lay5 level=157][lay0 level=156] — level не копируется
-    $ show_sprites(("t 1", "s 3", "d 1"))
+    $ show_sprites(("t 1", "d 1", "s 3"))
 
     voice "ch4.2_d_004"
     d "Hey, partner. This is a book showing the manners of noble life.{#ch4.2b_d_004}"
 
     # [lay5 +429 (s 3 sad)][level 160/156/155 — не копируется]
-    $ show_sprites(("t 1", "s 3 sad", "d 1"))
+    $ show_sprites(("t 1", "d 1", "s 3 sad"))
 
     voice "ch4.2_s_074"
     s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what.{#ch4.2b_s_074}"
 
     # [lay19 +946 (d 1 sad)][lay5 level=157][lay0 level=156] — level не копируется
-    $ show_sprites(("d 1 sad", "t 1", "s 3 sad"))
+    $ show_sprites(("t 1", "d 1 sad", "s 3 sad"))
 
     jump ch4_2b_tabitha_1361
 
@@ -548,19 +548,19 @@ label ch4_2b_tabitha_1360:
 label ch4_2b_tabitha_1361:
     # ==== SCENE 1361 (общее схождение) ====
     # [lay19 +946 (d 1 sad)][lay5 +429 (s 3 sad)][lay0 +590 (t 1 happy)][BGM +9][BG +14]
-    $ show_sprites(("d 1 sad", "t 1 happy", "s 3 sad"))
+    $ show_sprites(("t 1 happy", "d 1 sad", "s 3 sad"))
 
     voice "ch4.2_d_005"
     d "How pathetic. Partner, you'd better learn to read one of these days."
 
     # [lay19 +940 (d 1)][lay5 +396 (s 1 sad)]
-    $ show_sprites(("d 1", "t 1 happy", "s 1 sad"))
+    $ show_sprites(("t 1 happy", "d 1", "s 1 sad"))
 
     voice "ch4.2_s_075"
     s "Can't help it, right? It's not like I'm staying in this world forever."
 
     # [LAYER lay0 +588 (t 1)]
-    $ show_sprites(("d 1", "t 1", "s 1 sad"))
+    $ show_sprites(("t 1", "d 1", "s 1 sad"))
 
     t "……。{#ch4.2b_t_001}"
 
@@ -569,13 +569,13 @@ label ch4_2b_tabitha_1361:
     d "If it's writing, I can read it. I'll read it to you later."
 
     # [lay5 +423 (s 3)]
-    $ show_sprites(("d 1", "t 1", "s 3"))
+    $ show_sprites(("t 1", "d 1", "s 3"))
 
     voice "ch4.2_s_076"
     s "S-seriously?"
 
     # [lay5 +390 (s 1)]
-    $ show_sprites(("d 1", "t 1", "s 1"))
+    $ show_sprites(("t 1", "d 1", "s 1"))
 
     voice "ch4.2_s_077"
     s "Well, hearing 'manners' makes me nervous, but I suppose it's better to know."

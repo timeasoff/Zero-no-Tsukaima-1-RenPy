@@ -66,11 +66,11 @@ label ch2_4:
     voice "ch2.4_l_003"
     l "...Why is that the only thing you ever notice?"
 
-    $ show_sprites(("s 2", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "s 2"))
     voice "ch2.4_s_005"
     s "Hm? Did you say something?"
 
-    $ show_sprites(("s 2", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 2"))
     voice "ch2.4_l_004"
     l "Nothing at all! Come on, let's head back already!"
 
@@ -269,7 +269,7 @@ label ch2_4_room:
 
         "How are you feeling, Haruna?{#ch2.4_m106c}":
             # ==== SCENE 109 ====
-            $ show_sprites(("s 1", "si 1"))
+            $ show_sprites(("si 1", "s 1"))
             voice "ch2.4_s_021"
             s "How are you feeling, Haruna?{#ch2.4_s_021}"
 

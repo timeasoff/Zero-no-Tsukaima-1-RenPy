@@ -423,13 +423,13 @@ label ch9:
     # [SPRITE lay7 image=+951 → ha 1]
     $ show_sprites(("ha 1"))
     # [SPRITE lay5 image=+394 → s 1 angry]
-    $ show_sprites(("s 1 angry", "ha 1"))
+    $ show_sprites(("ha 1", "s 1 angry"))
     # ハルナ：うん、いつまでもこの学院で……。 / ルイズさん達の世話になってるのも / どうかなって思って。  [voice 1826]
     voice "ch9_ha_001"
     ha "Yeah, staying in this academy forever… / I wonder if being taken care of by Louise and the others / is okay. {#ch9_ha_001}"
     # JA[1826]: ハルナ：うん、いつまでもこの学院で……。 / ルイズさん達の世話になってるのも / どうかなって思って。
     # [SPRITE lay5 image=+429 → s 3 sad]
-    $ show_sprites(("s 3 sad", "ha 1"))
+    $ show_sprites(("ha 1", "s 3 sad"))
     # サイト：そんなこといったら、俺なんかルイズに / 召喚されて以来、なんだかんだでずっと / この学院のお世話になってるんだけど。  [voice 9305]
     voice "ch9_s_036"
     s "Well, since I was summoned by Louise, / I've always been taken care of by this academy. {#ch9_s_041}"
@@ -439,7 +439,7 @@ label ch9:
     ha "But you're Louise's familiar, Saito — of course you're taken care of. But I'm not… {#ch9_ha_002}"
     # JA[1827]: ハルナ：平賀くんはルイズさんの使い魔じゃない。 / お世話になって当然よ。 / でも、私はそうじゃないから……。
     # [SPRITE lay5 image=+390 → s 1]
-    $ show_sprites(("s 1", "ha 1"))
+    $ show_sprites(("ha 1", "s 1"))
     # サイト：そりゃそうなんだけどさ……。 / 俺達、この世界でたぶん２人だけの / 日本人じゃないか。  [voice 9306]
     voice "ch9_s_037"
     s "Well, that's true… / But we're probably the only two Japanese / in this world. {#ch9_s_042}"
@@ -455,7 +455,7 @@ label ch9:
     ha "Hey, Saito… / I got scouted, you know. {#ch9_ha_003}"
     # JA[1828]: ハルナ：あのね、平賀くん……。 / 私、スカウトされちゃったんだ。
     # [SPRITE lay5 image=+396 → s 1 sad]
-    $ show_sprites(("s 1 sad", "ha 1 shy"))
+    $ show_sprites(("ha 1 shy", "s 1 sad"))
     # サイト：ス、スカウトって、なんの？  [voice 9308]
     voice "ch9_s_039"
     s "S-scouted? What's that? {#ch9_s_044}"
@@ -501,7 +501,7 @@ label ch9:
     ha "Maybe I'll find a way back to Japan. {#ch9_ha_009}"
     # JA[1834]: ハルナ：ひょっとすると、日本へ戻るためのきっかけ / だって見つかるかもしれない。
     # [SPRITE lay5 image=+390 → s 1]
-    $ show_sprites(("s 1", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 1"))
     # サイト：そっか、そうだよな。  [voice 9311]
     voice "ch9_s_042"
     s "I see, that's right. {#ch9_s_047}"
@@ -513,7 +513,7 @@ label ch9:
     ha "So, Saito… / If you're willing, please support me. {#ch9_ha_010}"
     # JA[1835]: ハルナ：だから平賀くん……。 / 良かったら、私のこと応援していてね。
     # [SPRITE lay5 image=+392 → s 1 happy]
-    $ show_sprites(("s 1 happy", "ha 1 happy"))
+    $ show_sprites(("ha 1 happy", "s 1 happy"))
     # サイト：ああ、もちろんだとも！ / それから、日本へ帰る方法、 / お互いに頑張って見つけだそうぜ。  [voice 9312]
     voice "ch9_s_043"
     s "Ah, of course! / Let's both do our best / to find a way back to Japan. {#ch9_s_048}"

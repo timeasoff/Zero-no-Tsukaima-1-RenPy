@@ -610,7 +610,7 @@ label ch8_2:
     # [SPRITE lay1 hide]
     $ show_sprites(("h 2",))
     # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
-    $ show_sprites(("h 2", "s 1"))
+    $ show_sprites(("s 1", "h 2"))
     # サイト：そうですよ！俺達が言うのもなんですけど、危険な戦いになるのは確実なんですよ！？  [voice 13637]
     voice "ch8_s_078"
     s "That's right! Even we hesitate to say it, but it'll definitely be a dangerous battle!? {#ch8_s_078}"
@@ -625,7 +625,7 @@ label ch8_2:
         "Stop with all force.{#ch8_c007}":
             # JA: 全力で止める
             # [SPRITE lay8 image=+775 level=160 dir=1B → h 2]
-            $ show_sprites(("h 2", "s 1"))
+            $ show_sprites(("s 1", "h 2"))
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
             play music t27 fadein 1.0
@@ -658,7 +658,7 @@ label ch8_2:
         "Affirm with all force.{#ch8_c008}":
             # JA: 全力で肯定する
             # [SPRITE lay8 image=+775 level=160 dir=1B → h 2]
-            $ show_sprites(("h 2", "s 1"))
+            $ show_sprites(("s 1", "h 2"))
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
             play music t27 fadein 1.0

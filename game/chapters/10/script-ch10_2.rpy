@@ -350,7 +350,7 @@ label ch10_2:
     label ch10_457:
         $ dissolve_fx("ha_moon", type="cg")
         play music t16 fadein 1.0
-        $ show_sprites(("s 1", "h 2"))
+        $ show_sprites(("ha 1 happy", "s 1"))
         # サイト：最初は誰だってそんなものだよ。  [voice 13192]
         voice "ch10_s_087"
         s "At first everyone feels like that. {#ch10_s_087}"
@@ -376,7 +376,7 @@ label ch10_2:
     label ch10_458:
         $ dissolve_fx("ha_moon", type="cg")
         play music t16 fadein 1.0
-        $ show_sprites(("s 1", "h 2"))
+        $ show_sprites(("ha 1 happy", "s 1"))
         # サイト：確かにひどかったよな。  [voice 13194]
         voice "ch10_s_089"
         s "It was indeed terribly bad. {#ch10_s_089}"
@@ -398,7 +398,7 @@ label ch10_2:
     label ch10_459:
         $ dissolve_fx("ha_moon", type="cg")
         play music t16 fadein 1.0
-        $ show_sprites(("s 1", "h 2"))
+        $ show_sprites(("ha 1 happy", "s 1"))
         # サイト：頑張っていたとは思うよ。  [voice 13196]
         voice "ch10_s_091"
         s "I think you tried your best, though. {#ch10_s_091}"

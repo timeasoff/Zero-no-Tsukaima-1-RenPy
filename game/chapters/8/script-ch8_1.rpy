@@ -578,7 +578,7 @@ label ch8:
     l "Siesta?{#ch8_l_011}"
     # JA[7417]: シエスタ？
     # [SPRITE lay2 image=+493 dir=1A → si 1 angry]
-    $ show_sprites(("l 1", "si 1 angry"))
+    $ show_sprites(("si 1 angry", "l 1"))
     # シエスタ：だって、戦争が始まるんですよ？ / 家が焼けて、人がいっぱい死ぬんですよ！？  [voice 15171]
     voice "ch8_si_005"
     si "Because war is starting, right? / Houses will burn and lots of people will die!?{#ch8_si_005}"
@@ -596,7 +596,7 @@ label ch8:
     s "I can't do that. / I can't just leave these people behind. / If there's something I can do, I want to try.{#ch8_s_032}"
     # JA[13591]: それはできないよ。 / この街の人達を放っておいていけないよ。 / 何かできることがあったらしたいと思うんだ。
     # [SPRITE lay2 image=+495 dir=1A → si 1 sad]
-    $ show_sprites(("s 1", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 1"))
     # シエスタ：そうですよね……。 / すみません、変なこと言って。  [voice 15173]
     voice "ch8_si_007"
     si "You're right… / Sorry, I said something stupid.{#ch8_si_007}"
@@ -807,19 +807,19 @@ label ch8:
             # [BG stage image=+42 → id(42)]
             $ fade_fx("id(42)")
             # [SPRITE lay5 image=+398 dir=1A → s 1 shy]
-            $ show_sprites(("s 1 shy", "h 2"))
+            $ show_sprites(("h 2", "s 1 shy"))
             # サイト：だって、お姫さまがかわいかったし……。  [voice 13604]
             voice "ch8_s_045"
             s "Because you're cute, Princess…{#ch8_s_045}"
             # JA[13604]: だって、お姫さまがかわいかったし……。
             # [SPRITE lay8 image=+794 dir=1C → h 2 shy]
-            $ show_sprites(("s 1 shy", "h 2 shy"))
+            $ show_sprites(("h 2 shy", "s 1 shy"))
             # アンリエッタ：えっ。  [voice 882]
             voice "ch8_h_031"
             h "Eh.{#ch8_h_031}"
             # JA[882]: えっ。
             # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
-            $ show_sprites(("s 3 sad", "h 2 shy"))
+            $ show_sprites(("h 2 shy", "s 3 sad"))
             # サイト：い、いや、そういうわけじゃないんですけど、 / なんか、普通の女の子に思えて……。 / それで……。  [voice 13605]
             voice "ch8_s_046"
             s "N-no, that's not it. / You just seem like an ordinary girl to me… / And so…{#ch8_s_046}"
@@ -830,25 +830,25 @@ label ch8:
             # JA: お姫さまも同じ人間だから
             # [SPRITE lay8 image=+786 dir=1C → h 2]
             # [SPRITE lay5 image=+390 dir=1A → s 1]
-            $ show_sprites(("s 1", "h 2"))
+            $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
             play music t15 fadein 1.0
             # [BG stage image=+42 → id(42)]
             $ fade_fx("id(42)")
             # [SPRITE lay5 image=+423 dir=2A → s 3]
-            $ show_sprites(("s 3", "h 2"))
+            $ show_sprites(("h 2", "s 3"))
             # サイト：お姫さまも同じ人間だし。  [voice 13606]
             voice "ch8_s_047"
             s "Because you're human, just like me.{#ch8_s_047}"
             # JA[13606]: お姫さまも同じ人間だから。
             # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
-            $ show_sprites(("s 3", "h 2 sad"))
+            $ show_sprites(("h 2 sad", "s 3"))
             # アンリエッタ：同じ、人間……？  [voice 883]
             voice "ch8_h_032"
             h "Same… human…?{#ch8_h_032}"
             # JA[883]: 同じ、人間……？.
             # [SPRITE lay5 image=+390 dir=1A → s 1]
-            $ show_sprites(("s 1", "h 2 sad"))
+            $ show_sprites(("h 2 sad", "s 1"))
             # サイト：そうですよ。 / お姫さまは、そりゃ女王様で魔法使いですけど、 / 人間なのは同じじゃないですか。  [voice 13607]
             voice "ch8_s_048"
             s "That's right. / You're a queen and a mage, but / you're still human, aren't you?{#ch8_s_048}"
@@ -863,25 +863,25 @@ label ch8:
             # JA: なんとなく普通にしてるだけ
             # [SPRITE lay8 image=+786 dir=1C → h 2]
             # [SPRITE lay5 image=+390 dir=1A → s 1]
-            $ show_sprites(("s 1", "h 2"))
+            $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
             play music t15 fadein 1.0
             # [BG stage image=+42 → id(42)]
             $ fade_fx("id(42)")
             # [SPRITE lay5 image=+423 dir=2A → s 3]
-            $ show_sprites(("s 3", "h 2"))
+            $ show_sprites(("h 2", "s 3"))
             # サイト：なんとなく普通にしてるだけですよ。  [voice 13609]
             voice "ch8_s_050"
             s "I'm just acting normal, that's all.{#ch8_s_050}"
             # JA[13609]: なんとなく普通にしてるだけですよ。
             # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
-            $ show_sprites(("s 3", "h 2 sad"))
+            $ show_sprites(("h 2 sad", "s 3"))
             # アンリエッタ：なんとなく……なのですか？ / もっとこう、考えがあるのではなくて？  [voice 884]
             voice "ch8_h_033"
             h "Just… like that? / You don't have any deeper reason?{#ch8_h_033}"
             # JA[884]: なんとなく……なのですか？ / もっとこう、考えがあるのではなくて？
             # [SPRITE lay5 image=+390 dir=1A → s 1]
-            $ show_sprites(("s 1", "h 2 sad"))
+            $ show_sprites(("h 2 sad", "s 1"))
             # サイト：なーんにも考えてないんです。 / だから、自然と普通の女の子扱い / しちゃうのかな。  [voice 13610]
             voice "ch8_s_051"
             s "I'm not thinking about anything at all. / So I guess I just naturally treat you like an ordinary girl.{#ch8_s_051}"
@@ -892,38 +892,38 @@ label ch8:
     # ==== SCENE 416 (переход после вариантов) ====
     # [SPRITE lay8 image=+794 dir=1C → h 2 shy]
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
-    $ show_sprites(("s 3 sad", "h 2 shy"))
+    $ show_sprites(("h 2 shy", "s 3 sad"))
     # [BGM play=+16 → t15]
     play music t15 fadein 1.0
     # [BG stage image=+42 → id(42)]
     $ fade_fx("id(42)")
     # [SPRITE lay8 image=+786 dir=1C → h 2]
-    $ show_sprites(("s 3 sad", "h 2"))
+    $ show_sprites(("h 2", "s 3 sad"))
     # アンリエッタ：そうでしたね。 / 使い魔さんは他の世界の方でしたね。  [voice 885]
     voice "ch8_h_034"
     h "That's right. / You're from another world, after all.{#ch8_h_034}"
     # JA[885]: そうでしたね。 / 使い魔さんは他の世界の方でしたね。
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
-    $ show_sprites(("s 3 sad", "h 2"))
+    $ show_sprites(("h 2", "s 3 sad"))
     # サイト：あ、だからと言って、別にお姫さまを / 軽んじてるってわけじゃないです。 / むしろ尊敬してます。  [voice 13611]
     voice "ch8_s_052"
     s "Ah, that's not to say I don't respect you. / In fact, I admire you.{#ch8_s_052}"
     # JA[13611]: あ、だからと言って、別にお姫さまを / 軽んじるってわけじゃないです。 / むしろ尊敬してます。
     # [SPRITE lay8 image=+788 dir=1C → h 2 happy]
-    $ show_sprites(("s 3 sad", "h 2 happy"))
+    $ show_sprites(("h 2 happy", "s 3 sad"))
     # アンリエッタ：ありがとうございます。  [voice 886]
     voice "ch8_h_035"
     h "Thank you.{#ch8_h_035}"
     # JA[886]: ありがとうございます。
     # [SPRITE lay5 image=+431 dir=2A → s 3 shy]
-    $ show_sprites(("s 3 shy", "h 2 happy"))
+    $ show_sprites(("h 2 happy", "s 3 shy"))
     # サイト：あ、いえ……。  [voice 13612]
     voice "ch8_s_053"
     s "Ah, no…{#ch8_s_053}"
     # JA[13612]: あ、いえ……。
 
     # [SPRITE lay8 image=+786 dir=1C → h 2]
-    $ show_sprites(("s 3 shy", "h 2"))
+    $ show_sprites(("h 2", "s 3 shy"))
     # アンリエッタ：でも、知っていますか？  [voice 887]
     voice "ch8_h_036"
     h "But did you know?{#ch8_h_036}"
@@ -933,31 +933,31 @@ label ch8:
     h "In Tristain, / watching the Queen sleep like that / is considered extremely rude.{#ch8_h_037}"
     # JA[888]: ここトリステインでは、 / 女王の寝顔をずっと見ていたなど、 / 大変に無礼な行為なのですよ。
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
-    $ show_sprites(("s 3 sad", "h 2"))
+    $ show_sprites(("h 2", "s 3 sad"))
     # サイト：え、あ、はい。  [voice 13613]
     voice "ch8_s_054"
     s "Er, ah, yes.{#ch8_s_054}"
     # JA[13613]: え、あ、はい。
     # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
-    $ show_sprites(("s 3 sad", "h 2 sad"))
+    $ show_sprites(("h 2 sad", "s 3 sad"))
     # アンリエッタ：いくらこの世界の生活習慣を知らないとはいえ、 / 許されることではありません。 / 反省してください。  [voice 889]
     voice "ch8_h_038"
     h "No matter how unfamiliar you are with our customs, / it's not excusable. / Reflect on your behavior.{#ch8_h_038}"
     # JA[889]: いくらこの世界の生活習慣を知らないとはいえ、 / 許されることではありません。 / 反省してください。
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
-    $ show_sprites(("s 1 sad", "h 2 sad"))
+    $ show_sprites(("h 2 sad", "s 1 sad"))
     # サイト：は、はい。 / すみませんでした。  [voice 13614]
     voice "ch8_s_055"
     s "Y-yes. / I'm sorry.{#ch8_s_055}"
     # JA[13614]: は、はい。 / すみませんでした。
     # [SPRITE lay8 image=+788 dir=1C → h 2 happy]
-    $ show_sprites(("s 1 sad", "h 2 happy"))
+    $ show_sprites(("h 2 happy", "s 1 sad"))
     # アンリエッタ：ちゃんと聞いているのですか？  [voice 890]
     voice "ch8_h_039"
     h "Are you really listening?{#ch8_h_039}"
     # JA[890]: ちゃんと聞いているのですか？
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
-    $ show_sprites(("s 3 sad", "h 2 happy"))
+    $ show_sprites(("h 2 happy", "s 3 sad"))
     # サイト：は、はい。 / 聞いてます。  [voice 13615]
     voice "ch8_s_056"
     s "Y-yes. / I'm listening.{#ch8_s_056}"

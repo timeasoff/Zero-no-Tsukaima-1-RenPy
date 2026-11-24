@@ -308,7 +308,7 @@ label ch4:
     l "It's nothing at all!!"
 
     # [lay1 hide][lay7 +955 (ha 1 angry)]
-    $ show_sprites(("s 1 angry", "ha 1 angry"))
+    $ show_sprites(("ha 1 angry", "s 1 angry"))
 
     voice "ch4_ha_013"
     ha "Wh-what, I've never kissed anyone!! And besides… then Hiraga-kun is… wh-what!?"
@@ -448,7 +448,7 @@ label ch4_1_223:
     c "The difference is significant — and it's the most important matter."
 
     # [lay9 hide][lay7 +951 (ha 1)]
-    $ show_sprites(("o 1", "ha 1"))
+    $ show_sprites(("ha 1", "o 1"))
 
     voice "ch4_ha_017"
     ha "Confirming the crest…?"
@@ -460,7 +460,7 @@ label ch4_1_223:
     o "If the crest hasn't been confirmed yet, I could examine her myself…"
 
     # [lay7 hide][lay9 +933 (c 1 angry)]
-    $ show_sprites(("o 1 shy", "c 1 angry"))
+    $ show_sprites(("c 1 angry", "o 1 shy"))
 
     voice "ch4_c_022"
     c "Ahem."
@@ -490,7 +490,7 @@ label ch4_1_223:
     c "I see, Miss Montmorency. There's no mistake in what you say?"
 
     # [lay3 +852 (m 1)]
-    $ show_sprites(("c 1", "m 1"))
+    $ show_sprites(("m 1", "c 1"))
 
     voice "ch4_m_003"
     m "…No. There is no mistake, Professor Colbert."
@@ -602,7 +602,7 @@ label ch4_1_224:
     ha "Um, Louise — nice to meet you too, formally."
 
     # [lay1 +310 (l 1 shy)]
-    $ show_sprites(("ha 1", "l 1 shy"))
+    $ show_sprites(("l 1 shy", "ha 1"))
 
     voice "ch4_l_013"
     l "N-nice to meet you, Haruna."
@@ -693,7 +693,7 @@ label ch4_1_224:
     ha "The Queen?"
 
     # [lay7 hide][lay1 +308 (l 1 sad)]
-    $ show_sprites(("o 1", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "o 1"))
 
     voice "ch4_l_016"
     l "Could it be… has word of Haruna reached the palace?"
@@ -708,7 +708,7 @@ label ch4_1_224:
     o "While I'm at it — forgive the imposition — might I ask you to present Haruna to Her Majesty as well?"
 
     # [lay1 +302 (l 1)]
-    $ show_sprites(("o 1", "l 1"))
+    $ show_sprites(("l 1", "o 1"))
 
     voice "ch4_l_017"
     l "Understood.{#ch4_l_017}"

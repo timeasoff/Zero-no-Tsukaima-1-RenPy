@@ -912,7 +912,7 @@ label ch10:
         # [BG stage image=+26] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay2 image=+495 → si 1] [SPRITE lay7 image=+951 → h 2]
         $ fade_fx("yard")
-        $ show_sprites(("si 1", "h 2"))
+        $ show_sprites(("h 2", "si 1"))
         # シエスタ：は、ハルナさん……次はお洗濯を……。  [voice 15100]
         voice "ch10_si_023"
         si "H-Haruna-san… next is laundry… {#ch10_si_023}"
@@ -922,13 +922,13 @@ label ch10:
         ha "…Hm? / Siesta-san? / There's no washing machine? {#ch10_h_050}"
         # JA[2504]: ハルナ：……あれ？ / シエスタさん？ / 洗濯機がないんですけど？
         # [SPRITE lay2 image=+489 → si 1]
-        $ show_sprites(("si 1", "h 2"))
+        $ show_sprites(("h 2", "si 1"))
         # シエスタ：センタクキ？ / 何ですか、それ？  [voice 15101]
         voice "ch10_si_024"
         si "Washing machine? / What's that? {#ch10_si_024}"
         # JA[15101]: シエスタ：センタクキ？ / 何ですか、それ？
         # [SPRITE lay7 image=+957 → h 2 sad]
-        $ show_sprites(("si 1", "h 2 sad"))
+        $ show_sprites(("h 2 sad", "si 1"))
         # ハルナ：あ、そっか……。 / こっちの世界には……。  [voice 2505]
         voice "ch10_h_051"
         ha "Ah, right… / In this world… {#ch10_h_051}"

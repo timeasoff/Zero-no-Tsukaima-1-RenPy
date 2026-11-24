@@ -11107,13 +11107,16 @@
           "target": "extra",
           "scope": "part",
           "title": "Скан всех частей",
-          "status": "running",
+          "status": "done",
           "created": "2026-11-24 18:47:27",
           "started": "2026-11-24 18:49:31",
-          "finished": null,
+          "finished": "2026-11-24 19:30:07",
           "session": "ses_df1c1002effeTMqwjaOOc1y43e",
-          "note": "",
-          "evidence": [],
+          "note": "107 правок в 10 файлах, финальный скан 0 reversal-пар",
+          "evidence": [
+            "reports/sprite_order_audit_s2.md",
+            "reports/tasks/T20261124-184710-caef/S2.result.md"
+          ],
           "manual": "Независимо просканировать ВСЕ части 2-28 и extra на перестановки show_sprites, найти пропущенные баги"
         },
         {
