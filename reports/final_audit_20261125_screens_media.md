@@ -35,6 +35,15 @@
 и 655 `.webp` через `Pillow.verify()` + `load()`. **Битых файлов 0**, нулевых размеров нет.
 Восстановление не потребовалось, файлы не переименовывались и не удалялись.
 
+## 3.1. Дополнительные находки lint (разобраны)
+- **`sfx_0042` в `script-ch18_4.rpy:1172,1248,1270,1288,1308`** — CLASSIFY ERROR:
+  файл `audio/sfx/sfx_0042.ogg` есть, но не был объявлен в `game/definitions.rpy`,
+  поэтому `play sound sfx_0042` не разрешался. DISPOSITION FIXED — добавлен
+  `define audio.sfx_0042 = "audio/sfx/sfx_0042.ogg"`. Повторный lint запущен.
+- **`script.rpy:8 'disclaimer' is not an image`** — FALSE POSITIVE: `disclaimer.webp`
+  существует в `D:\gameMake\ZnT-1\ZnT1\game\images\`; ворктрив не видит media-junction.
+- `options.rpy` дубли `define gui.*` — унаследованные предупреждения, не-port контент.
+
 ## 4. Титульные карточки (реальный пропуск)
 В источнике 29 `[TITLE title("…")]`; в зоне проектов 6 и 13–22 (chapter_07,
 chapter_14…chapter_23) — **11 карточек, в порте было 0**. Добавлены 11
