@@ -371,7 +371,7 @@ label ch25_2_scene_924:
     $ fade_fx("town_square")
     # → next scene 1518
     # date event → ch25_4
-    jump ch25_4
+    jump ch25_4_scene_1518
 
 label ch25_2_scene_925:
 
@@ -387,7 +387,7 @@ label ch25_2_scene_925:
     $ fade_fx("town_square")
     # → next scene 1523
     # date event → ch25_4
-    jump ch25_4
+    jump ch25_4_scene_1523
 
 label ch25_2_scene_926:
 
@@ -403,7 +403,7 @@ label ch25_2_scene_926:
     $ fade_fx("town_square")
     # → next scene 1528
     # date event → ch25_4
-    jump ch25_4
+    jump ch25_4_scene_1528
 
 label ch25_2_scene_927:
 

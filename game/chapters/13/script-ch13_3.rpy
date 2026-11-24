@@ -4,6 +4,8 @@
 label ch13_3:
     $ tndl(None)
     $ show_sprites(None)
+    # Возврат из extra-маршрутов (сцены 564–567 обработаны в частях 1/2) — в сцену 568.
+    jump ch13_3_scene_568
 
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
@@ -16,7 +18,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
     # → next scene 1469
-    jump ch14
+    jump ch13_2_scene_1469
 
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
@@ -29,7 +31,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
     # → next scene 1470
-    jump ch14
+    jump ch13_2_scene_1470
 
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
@@ -42,7 +44,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
     # → next scene 1475
-    jump ch14
+    jump ch13_2_scene_1475
 
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
@@ -55,7 +57,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("id(43)")
     # → next scene 1480
-    jump ch14
+    jump ch13_2_scene_1480
 
 label ch13_3_scene_568:
 

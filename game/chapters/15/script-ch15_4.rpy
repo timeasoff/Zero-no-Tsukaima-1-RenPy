@@ -323,11 +323,11 @@ label ch15_4_scene_655:
 
     menu:
         "Cut her down?{#ch15_4_c_655_1}":
-            jump ch15_4_scene_659
+            jump ch15_4_scene_656
         "That's irresponsible, isn't it?{#ch15_4_c_655_2}":
-            jump ch15_4_scene_659
+            jump ch15_4_scene_657
         "I still need Weatherly{#ch15_4_c_655_3}":
-            jump ch15_4_scene_659
+            jump ch15_4_scene_658
 
 label ch15_4_scene_656:
 

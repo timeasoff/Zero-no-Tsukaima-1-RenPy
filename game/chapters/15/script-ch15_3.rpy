@@ -210,18 +210,12 @@ label ch15_3_scene_646:
     voice "ch15_k_022"
     k "You see, big brother… Kirche doesn't like medicine…{#ch15_k_022}"
 
-    menu:
-        "Don't be a brat…{#ch15_3_c_646_1}":
-            jump ch15_3_scene_648
-        "…What should I do{#ch15_3_c_646_2}":
-            jump ch15_3_scene_649
-        "If it comes to this!{#ch15_3_c_646_3}":
-            jump ch15_3_scene_650
+    # checkKiss(): ветка 647/652 (zero_kiss → 647, иначе → 652)
+    $ check_kiss()
+    if zero_kiss:
+        jump ch15_3_scene_647
+    jump ch15_3_scene_652
 
-    # → next scene 647
-    jump ch15_3_scene_647
-
-    # → next scene 652 (альтернативная ветка — пропущена)
 label ch15_3_scene_647:
 
     # [SPRITE   lay5     image=+434, level=154, dir=2B]
@@ -230,6 +224,15 @@ label ch15_3_scene_647:
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
     $ fade_fx("id(41)")
+
+    menu:
+        "Don't be a brat…{#ch15_3_c_646_1}":
+            jump ch15_3_scene_648
+        "…What should I do{#ch15_3_c_646_2}":
+            jump ch15_3_scene_649
+        "If it comes to this!{#ch15_3_c_646_3}":
+            jump ch15_3_scene_650
+
 label ch15_3_scene_648:
 
     # [SPRITE   lay5     image=+434, level=154, dir=2B]

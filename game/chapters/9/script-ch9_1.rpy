@@ -842,6 +842,7 @@ label ch9:
     $ show_sprites(None)
     # [EVENT_CG event image=+296 → id(296)]
     $ dissolve_fx("id(296)", type="cg")
-    # → next scene 430 — глава окончена (конец chapter 9 = chapter_10)
-    # → jump game_end (конец игры/главы)
+    # Конец chapter_10: → next scene в источнике нет (setClear()+syssave()).
+    # Вход в сц. 430 — из сц. 428 (гл. 8); сц. 429 — корень без входящих рёбер (??? в routes.md).
+    # jump game_end — единый финал (game_end → attention, см. attention.rpy).
     jump game_end

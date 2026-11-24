@@ -75,6 +75,7 @@ __pycache__/
 # Временные файлы devcontainer-окружения
 /.tmp/
 /.tmp_syntax_check.txt
+/.tmp_*
 .devcontainer
 
 # Ren'Py runtime artifacts в game/ (движок пишет их при запуске/падении)

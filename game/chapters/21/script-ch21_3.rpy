@@ -285,7 +285,7 @@ label ch21_3_scene_797:
     $ fade_fx("hallway")
     # → next scene 1498
     # date event → ch21_4 (extra)
-    jump ch21_4
+    jump ch21_4_scene_1498
 
 label ch21_3_scene_798:
 
@@ -301,7 +301,7 @@ label ch21_3_scene_798:
     $ fade_fx("hallway")
     # → next scene 1503
     # date event → ch21_4 (extra)
-    jump ch21_4
+    jump ch21_4_scene_1503
 
 label ch21_3_scene_799:
 
@@ -317,7 +317,7 @@ label ch21_3_scene_799:
     $ fade_fx("hallway")
     # → next scene 1508
     # date event → ch21_4 (extra)
-    jump ch21_4
+    jump ch21_4_scene_1508
 
 label ch21_3_scene_800:
 

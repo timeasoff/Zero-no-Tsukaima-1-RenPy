@@ -360,11 +360,11 @@ label ch18_3_scene_723:
 
     menu:
         "Let's go to the lab{#ch18_3_c_723_1}":
-            jump ch18_4
+            jump ch18_4_scene_724
         "Maybe we should retreat for now{#ch18_3_c_723_2}":
-            jump ch18_4
+            jump ch18_4_scene_725
         "Let's think{#ch18_3_c_723_3}":
-            jump ch18_4
+            jump ch18_4_scene_726
 
     # ==== КОНЕЦ ЧАСТИ 3 ====
     jump ch18_4

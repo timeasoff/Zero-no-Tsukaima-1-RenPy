@@ -5,54 +5,6 @@ label ch14_3:
     $ tndl(None)
     $ show_sprites(None)
 
-    # → next scene 582
-    jump ch14_4
-
-    # → next scene 582
-    jump ch14_4
-
-    # → next scene 582
-    jump ch14_4
-
-    # → next scene 583
-    jump ch14_4
-
-    # → next scene 587
-    jump ch14_4
-
-    # → next scene 587
-    jump ch14_4
-
-    # → next scene 587
-    jump ch14_4
-
-    # → next scene 588
-    jump ch14_4
-
-    # → next scene 1485
-    jump ch14_4
-
-    # → next scene 1486
-    jump ch14_4
-
-    # → next scene 1487
-    jump ch14_4
-
-    # → next scene 1488
-    jump ch14_4
-
-    # → next scene 594
-    jump ch14_4
-
-    # → next scene 598
-    jump ch14_4
-
-    # → next scene 598
-    jump ch14_4
-
-    # → next scene 598
-    jump ch14_4
-
     # → next scene 599
     jump ch14_3_scene_599
 

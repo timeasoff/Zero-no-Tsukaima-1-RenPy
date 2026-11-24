@@ -1509,6 +1509,8 @@ label sp91_scene_1737:
 
     # （料理ってか……、これはもはや兵器のような……）→ next scene 1740
     s "(Cooking, my eye… This is practically a weapon…) → next scene 1740{#sp91_s1737_005}"
+    # → next scene 1740
+    jump sp91_scene_1740
     return
 
 
@@ -2426,6 +2428,8 @@ label sp91_scene_1765:
 
     # （やばい……ドキドキしてきたぞ……）→ next scene 1768
     s "(This is bad… my heart's starting to race…){#sp91_s1765_006}"
+    # → next scene 1768
+    jump sp91_scene_1768
     return
 
 
@@ -2460,6 +2464,8 @@ label sp91_scene_1766:
 
     # （やばい……ドキドキしてきたぞ……）→ next scene 1768
     s "(This is bad… my heart's starting to race…){#sp91_s1766_009}"
+    # → next scene 1768
+    jump sp91_scene_1768
     return
 
 
@@ -2484,6 +2490,8 @@ label sp91_scene_1767:
 
     # （……だ、ダメだ。眠れないって！）→ next scene 1768
     s "(…N-No good. I can't sleep!){#sp91_s1767_006}"
+    # → next scene 1768
+    jump sp91_scene_1768
     return
 
 
@@ -2908,6 +2916,8 @@ label sp91_scene_1777:
 
     # （いつもこんな感じだったら、かわいくていいのになぁ）→ next scene 1780
     s "(If it was always like this, it'd be so cute……){#sp91_s1777_011}"
+    # → next scene 1780
+    jump sp91_scene_1780
     return
 
 
@@ -2937,6 +2947,8 @@ label sp91_scene_1778:
 
     # （はぁ、痺れても仕方ないか……）→ next scene 1780
     s "(Haa, I guess there's no help for it even if it's numb……){#sp91_s1778_007}"
+    # → next scene 1780
+    jump sp91_scene_1780
     return
 
 
@@ -2973,6 +2985,8 @@ label sp91_scene_1779:
 
     # （はぁ、我慢するか。おやすみ、ルイズ……）→ next scene 1780
     s "(Haa, I'll just put up with it. Good night, Louise……){#sp91_s1779_009}"
+    # → next scene 1780
+    jump sp91_scene_1780
     return
 
 
@@ -3066,6 +3080,8 @@ label sp91_scene_1782:
 
     # （が、頑張るんだぞ。ルイズ）→ next scene 1784
     s "(But hang in there, Louise.){#sp91_s1782_010}"
+    # → next scene 1784
+    jump sp91_scene_1784
     return
 
 
@@ -5395,6 +5411,8 @@ label sp91_scene_1833:
 
     # （なんか、複雑……）→ next scene 1836
     s "Somehow, it's all rather complicated… → next scene 1836{#sp91_s1833_018}"
+    # → next scene 1836
+    jump sp91_scene_1836
     return
 
 
@@ -5604,6 +5622,8 @@ label sp91_scene_1838:
 
     # （や、やっぱりーーっ！）→ next scene 1840
     s "N-No way——! → next scene 1840{#sp91_s1838_005}"
+    # → next scene 1840
+    jump sp91_scene_1840
     return
 
 

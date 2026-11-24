@@ -971,7 +971,7 @@ label ch21_4_scene_1512:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
-    # ==== КОНЕЦ ГЛАВЫ 21 ====
-    jump ch22
+    # ==== возврат в сцену 800 (moveInit в 795) ====
+    jump ch21_3_scene_800
     return
 

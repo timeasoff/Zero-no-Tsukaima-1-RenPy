@@ -327,7 +327,7 @@ label ch13_4_scene_1185:
     s "Eeeh. S-Sorry…{#ch13_s_157}"
 
     # → next scene 1188
-    jump ch14
+    jump ch13_4_scene_1188
 
 label ch13_4_scene_1186:
 
@@ -400,7 +400,7 @@ label ch13_4_scene_1186:
     s "Eeeh. S-Sorry…{#ch13_s_162}"
 
     # → next scene 1188
-    jump ch14
+    jump ch13_4_scene_1188
 
 label ch13_4_scene_1187:
 
@@ -456,7 +456,7 @@ label ch13_4_scene_1187:
     s "Ouch, I mean…{#ch13_s_165}"
 
     # → next scene 1188
-    jump ch14
+    jump ch13_4_scene_1188
 
 label ch13_4_scene_1188:
 

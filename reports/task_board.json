@@ -11139,6 +11139,537 @@
         }
       ],
       "closed": "2026-11-24 19:38:39"
+    },
+    {
+      "id": "T20261124-193951-8318",
+      "created": "2026-11-24 19:39:51",
+      "request": "Проверить корректность смен сцен во всех главах с 2-й включительно и в extra:переходы next scene, лейблы, jump, тупики",
+      "target": "extra",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "2",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 2 (источник chapter_03)",
+          "status": "done",
+          "created": "2026-11-24 19:42:59",
+          "started": "2026-11-24 19:52:54",
+          "finished": "2026-11-24 20:04:54",
+          "session": "ses_df1892f36ffeV3sZjYdpy1SEaC",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S1.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "3",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 3 (источник chapter_04)",
+          "status": "done",
+          "created": "2026-11-24 19:44:07",
+          "started": "2026-11-24 19:52:54",
+          "finished": "2026-11-24 20:04:54",
+          "session": "ses_df188f04fffeLGX6ZK0ajdUIME",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S2.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "3",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 3 (источник chapter_04)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:52:54",
+          "finished": "2026-11-24 20:04:54",
+          "session": "ses_df188b7a2ffexCtAERdDX2Mkr3",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S3.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "4",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 4 (источник chapter_05)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:52:54",
+          "finished": "2026-11-24 20:04:54",
+          "session": "ses_df1886a2affeblhLlNbPzOfySU",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S4.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S5",
+          "kind": "manual",
+          "prompt": "",
+          "target": "5",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 5 (источник chapter_06)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:52:54",
+          "finished": "2026-11-24 20:04:54",
+          "session": "ses_df1882f05ffe0w536lH6kNb9xj",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S5.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S6",
+          "kind": "manual",
+          "prompt": "",
+          "target": "6",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 6 (источник chapter_07)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:52:54",
+          "finished": "2026-11-24 20:04:54",
+          "session": "ses_df1878f61ffe9mlGAAHli0JT9k",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S6.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S7",
+          "kind": "manual",
+          "prompt": "",
+          "target": "7",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 7 (источник chapter_08)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:52:54",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df1870401ffeHreQwHrbr48txt",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S7.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S8",
+          "kind": "manual",
+          "prompt": "",
+          "target": "8",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 8 (источник chapter_09)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:55:07",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df18639c2ffe8gZh7enQ2asHCq",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S8.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S9",
+          "kind": "manual",
+          "prompt": "",
+          "target": "9",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 9 (источник chapter_10)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:55:08",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df185fe0effel1WINpz9M3Og2e",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S9.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S10",
+          "kind": "manual",
+          "prompt": "",
+          "target": "10",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 10 (источник chapter_11)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:55:08",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df185ba5effeHEKy5YZAKdJAAN",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S10.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S11",
+          "kind": "manual",
+          "prompt": "",
+          "target": "11",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 11 (источник chapter_12)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:55:08",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df185784bffeTG8xACd7GUNObX",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S11.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S12",
+          "kind": "manual",
+          "prompt": "",
+          "target": "12",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 12 (источник chapter_13)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:55:08",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df18539c2ffeGZLLODMDV8psje",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S12.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S13",
+          "kind": "manual",
+          "prompt": "",
+          "target": "13",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 13 (источник chapter_14)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:55:08",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df184ee64ffeWkewQkm3IbEaG1",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S13.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S14",
+          "kind": "manual",
+          "prompt": "",
+          "target": "14",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 14 (источник chapter_15)",
+          "status": "done",
+          "created": "2026-11-24 19:44:45",
+          "started": "2026-11-24 19:55:08",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df184af0dffe2Of4EG31baHJlX",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S14.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S15",
+          "kind": "manual",
+          "prompt": "",
+          "target": "15",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 15 (источник chapter_16)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df18421feffepuNM3dKpSzXvjQ",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S15.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S16",
+          "kind": "manual",
+          "prompt": "",
+          "target": "16",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 16 (источник chapter_17)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df183d0b3ffeNDpSV773FDyxca",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S16.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S17",
+          "kind": "manual",
+          "prompt": "",
+          "target": "17",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 17 (источник chapter_18)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:08:03",
+          "session": "ses_df1838192ffe9gQ2rmNn1RGCPf",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S17.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S18",
+          "kind": "manual",
+          "prompt": "",
+          "target": "18",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 18 (источник chapter_19)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df183262affeKwSS4aZ76cKHjm",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S18.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S19",
+          "kind": "manual",
+          "prompt": "",
+          "target": "19",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 19 (источник chapter_20)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df1827780ffemiGLZbzsWF1iZJ",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S19.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S20",
+          "kind": "manual",
+          "prompt": "",
+          "target": "20",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 20 (источник chapter_21)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:08:03",
+          "session": "ses_df182357dffeKyoR9EV2coQ89z",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S20.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S21",
+          "kind": "manual",
+          "prompt": "",
+          "target": "21",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 21 (источник chapter_22)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:04:55",
+          "session": "ses_df181ec8bffeTjrBw8wfDiBJ29",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S21.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S22",
+          "kind": "manual",
+          "prompt": "",
+          "target": "22",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 22 (источник chapter_23)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:32",
+          "finished": "2026-11-24 20:04:56",
+          "session": "ses_df181a727ffeqTJ4fm6P18vOtW",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S22.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S23",
+          "kind": "manual",
+          "prompt": "",
+          "target": "23",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 23 (источник chapter_24)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:33",
+          "finished": "2026-11-24 20:04:56",
+          "session": "ses_df181637dffe4WsQ32BIyYlBJj",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S23.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S24",
+          "kind": "manual",
+          "prompt": "",
+          "target": "24",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 24 (источник chapter_25)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:33",
+          "finished": "2026-11-24 20:08:03",
+          "session": "ses_df1811befffer7WVg3GkfSrZH2",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S24.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S25",
+          "kind": "manual",
+          "prompt": "",
+          "target": "25",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 25 (источник chapter_26)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:33",
+          "finished": "2026-11-24 20:08:03",
+          "session": "ses_df180dd80ffeRwoYtGnwSrDLLx",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S25.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S26",
+          "kind": "manual",
+          "prompt": "",
+          "target": "26",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 26 (источник chapter_27)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:33",
+          "finished": "2026-11-24 20:04:56",
+          "session": "ses_df180a288ffee1XwvzxxgXrtvf",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S26.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S27",
+          "kind": "manual",
+          "prompt": "",
+          "target": "27",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 27 (источник chapter_28)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:33",
+          "finished": "2026-11-24 20:04:56",
+          "session": "ses_df18060c5ffeZqPdDentPc4dLX",
+          "note": "аудит завершён, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S27.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S28",
+          "kind": "manual",
+          "prompt": "",
+          "target": "28",
+          "scope": "part",
+          "title": "Проверить смены сцен: глава 28 (источник chapter_29)",
+          "status": "done",
+          "created": "2026-11-24 19:44:46",
+          "started": "2026-11-24 20:02:33",
+          "finished": "2026-11-24 20:10:10",
+          "session": "ses_df18018e8ffetADhKJCvej5AKt",
+          "note": "аудит extra завершён, 16 ошибок исправлено",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S28.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        },
+        {
+          "id": "S29",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Проверить смены сцен: extra (сцены 1533–1860)",
+          "status": "done",
+          "created": "2026-11-24 19:44:47",
+          "started": null,
+          "finished": "2026-11-24 20:10:10",
+          "session": null,
+          "note": "аудит extra завершён, 16 ошибок исправлено",
+          "evidence": [
+            "reports/tasks/T20261124-193951-8318/S29.result.md"
+          ],
+          "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
+        }
+      ]
     }
   ]
 }

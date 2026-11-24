@@ -3,6 +3,14 @@
 # Граница части: 417–423, след. часть: ch8_3 (сцены 424–427)
 
 label ch8_2:
+    # ==== SCENE 416 → 417/418 (checkKiss: условный переход по zero_kiss) ====
+    # events_full: checkKiss(); next(417, zero_kiss); next(418, !zero_kiss)
+    $ check_kiss()
+    if zero_kiss:
+        jump ch8_2_scene_417
+    jump ch8_2_scene_418
+
+label ch8_2_scene_417:
     # ==== SCENE 417 ====
     # [SPRITE lay8 image=+787 level=140 dir=1C → id(787)]
     $ show_sprites(("id(787)"))
@@ -57,7 +65,9 @@ label ch8_2:
     h "… {#ch8_h_043}"
     # JA[894]: ……。
     # → next scene 419
+    jump ch8_2_scene_419
 
+label ch8_2_scene_418:
     # ==== SCENE 418 ==== (transition, no dialogue)
     # [SPRITE lay8 image=+787 level=140 dir=1C → id(787)]
     $ show_sprites(("id(787)"))
@@ -74,7 +84,9 @@ label ch8_2:
     # [SPRITE lay8 image=+786 level=160 dir=1C → h 2]
     $ show_sprites(("s 3", "h 2"))
     # → next scene 419
+    jump ch8_2_scene_419
 
+label ch8_2_scene_419:
     # ==== SCENE 419 ====
     # [SPRITE lay8 image=+794 level=160 dir=1C → h 2 shy]
     $ show_sprites(("s 3", "h 2 shy"))

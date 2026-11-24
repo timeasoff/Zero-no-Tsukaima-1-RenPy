@@ -1471,6 +1471,8 @@ label sp90_scene_1557:
 
     # （ほっ……。助かった……）→ next scene 1560
     s "(Phew… I made it…){#sp90_s1557_009}"
+    # → next scene 1560
+    jump sp90_scene_1560
     return
 
 
@@ -4095,6 +4097,8 @@ label sp90_scene_1617:
 
     # （……ヤ、ヤバイっ！なんか、今日のルイズのノリはぜったいまずい気がするぞぉぉっ！）→ next scene 1
     s "(…Y-You've got to be kidding! Louise is in a terrible mood today!){#sp90_s1617_007}"
+    # → next scene 1620
+    jump sp90_scene_1620
     return
 
 
@@ -4275,6 +4279,8 @@ label sp90_scene_1621:
 
     # （そもそも、つい最近まで自分がどう呼ばれてたのか忘れたのかよーーっ！）→ next scene 1624
     s "(First of all, did you already forget how you were calling me just a moment ago——!?){#sp90_s1621_008}"
+    # → next scene 1624
+    jump sp90_scene_1624
     return
 
 
@@ -5112,6 +5118,8 @@ label sp90_scene_1643:
 
     # （……はぁ、日本に帰りたい）→ next scene 1644
     s "(……Haaah. I want to go back to Japan.){#sp90_s1643_007}"
+    # → next scene 1644
+    jump sp90_scene_1644
     return
 
 
@@ -5371,6 +5379,8 @@ label sp90_scene_1650:
 
     # （な、何か大切なものを失った気がする……）→ next scene 1652
     s "(I-I feel like I've lost something important……){#sp90_s1650_006}"
+    # → next scene 1652
+    jump sp90_scene_1652
     return
 
 
@@ -5847,6 +5857,8 @@ label sp90_scene_1662:
     stop sound
     # （ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm 
     s "(D-Damn iiit~~!!){#sp90_s1662_011}"
+    # → next scene 1664
+    jump sp90_scene_1664
     return
 
 

@@ -869,7 +869,7 @@ label ch12_2_scene_534:
     s "I absolutely will think of something, so wait for me! Haruna! {#ch12_s_064}"
 
     # → next scene 537
-    jump ch12_3
+    jump ch12_3_scene_537
 
     # ==== КОНЕЦ ЧАСТИ 2 ====
     jump ch12_3
