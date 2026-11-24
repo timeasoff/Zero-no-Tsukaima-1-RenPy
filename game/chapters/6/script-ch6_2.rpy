@@ -156,8 +156,12 @@ label ch6_2_s365:
     s "A-are you going to do that here too?"
     voice "ch6.2_h_025"
     h "Then I shall partake... Munch."
+    # [EVENT_CG event image=+260, level=80]
+    $ dissolve_fx("id(260)")
     voice "ch6.2_s_028"
     s "How is it? How is it?"
+    # [EVENT_CG event image=+261, level=80]
+    $ dissolve_fx("id(261)")
     voice "ch6.2_h_026"
     h "It is delicious!"
     voice "ch6.2_s_029"

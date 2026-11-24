@@ -299,6 +299,8 @@ label ch5_11_date_henrietta:
             jump ch5_11_date_henrietta_1132
 
 label ch5_11_date_henrietta_1130:
+    # [EVENT_CG event image=+258, level=80]
+    $ dissolve_fx("id(258)")
     voice "ch5.11_s_096"
     s "I meant it.{#ch5_11_v8731}"
     voice "ch5.11_h_007"

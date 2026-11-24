@@ -58,6 +58,11 @@ JA/RU `new` непустые. Итог: **6/6 портированы полно�
   **77 voice-строк** в `game/chapters/extra/sp91.rpy` (пары name↔id уже были
   в манифесте). `voices` в `check_project`: 15724 → **15801**. OPEN: 930, 4227, voice 0 —
   ранее классифицированы как FALSE POSITIVE / PRESERVED — NO AUDIO.
+- **V2.result.md — STATUS: DONE** (обновлён после исправления): BGM/SE/спрайты —
+  реальных пропусков нет; найденные 6 пропусков `EVENT_CG` (146, 147, 258, 260, 261, 194)
+  исправлены заглушками `id(K)` в `script-ch5_9.rpy`, `script-ch5_11.rpy`,
+  `script-ch6_2.rpy`, `sp91.rpy`. Замена 205 → 204 — `PRESERVED — ADAPTATION`
+  (требует записи в журнал).
 - **BGM-сверка ведущего**: 30 уникальных `[BGM play=+K]` → 30 ожидаемых `t{K-1}`,
   `expected but absent: 0` (один дополнительный `t32` — не пропуск).
 

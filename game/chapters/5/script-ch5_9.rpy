@@ -175,6 +175,8 @@ label ch5_9_r5_henrietta:
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15864}"
     th "……… …… …{#ch5_9_s1159_64}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1159_65}"
+    # [EVENT_CG event image=+146, level=80]
+    $ dissolve_fx("id(146)")
     voice "ch5.9_s_023"
     s "We can buy a little time here.{#ch5_9_v8857}"
     voice "ch5.9_h_003"

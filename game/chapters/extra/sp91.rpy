@@ -6432,6 +6432,7 @@ label sp91_scene_1857:
     s "(…What kind of face is she making?){#sp91_s1857_002}"
 
     # （そ、そっと目を開いて……）[EVENT_CG event    image=+194, level=80]
+    $ dissolve_fx("id(194)")
     s "(S-Slowly, I open my eyes…){#sp91_s1857_003}"
 
     # うわっ！
