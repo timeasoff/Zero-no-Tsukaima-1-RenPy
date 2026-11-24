@@ -1,0 +1,317 @@
+M0001|ch2|sc38|EXACT|OK|JA=dialogs.rpy:1348|EN=-|RU=dialogs.rpy:1353|3L=Y|r=0.99|g=26
+  SRC: シエスタ：はい。ミス・モンモランシーにはお知らせしましたけど、他の方々には全然……。
+  JAnew: はい。ミス・モンモランシーにはお知らせしましたけど、他の方々は全然......。
+  OLD: Yes. I did let Miss Montmorency know, but as for everyone else, absolutely nothing...
+M0002|ch2|sc63|CONTENT|OK|JA=thoughs.rpy:683|EN=game\chapters\3\script-ch3_8.rpy:452|RU=thoughs.rpy:678|3L=Y|r=0.50|g=7
+  SRC: サイト：（そうだな、放っとくとなにかとうるさいし、ここはご主人様に声かけてみるか）
+  JAnew: （そうだな、今日はご主人様に　付き合ってみるとしますか！）
+  OLD: Right, today I'll keep my master company for a change!{#ch3.8_th214}
+M0003|ch2|sc64|CONTENT|OK|JA=thoughs.rpy:686|EN=game\chapters\3\script-ch3_8.rpy:463|RU=thoughs.rpy:681|3L=Y|r=0.58|g=7
+  SRC: サイト：（そうだな、仕事が休みのようなら、シエスタを誘ってみるか）
+  JAnew: （そうだな、シエスタの顔でも　見に行ってみるか）
+  OLD: Right, maybe I'll go see Siesta's face.{#ch3.8_th215}
+M0004|ch2|sc65|CONTENT|OK|JA=dialogs.rpy:6700|EN=-|RU=dialogs.rpy:6706|3L=Y|r=0.56|g=10
+  SRC: サイト：（そうだな、こんないい天気だし、たまにはタバサも誘って外に出てみようかな）
+  JAnew: なあ、タバサ、今日はいい天気だし、たまには外に出かけないか？
+  OLD: Hey, Tabitha - it's nice out today. Want to go somewhere for once?
+M0005|ch2|sc66|HIGH|OK|JA=thoughs.rpy:692|EN=game\chapters\3\script-ch3_8.rpy:483|RU=thoughs.rpy:687|3L=Y|r=0.65|g=7
+  SRC: サイト：（そうだな、せっかくだからここはキュルケを誘ってみるか）
+  JAnew: （そうだな、キュルケの顔を　見に行ってみるか）
+  OLD: Right, maybe I'll go see Kirche's face.{#ch3.8_th217}
+M0006|ch2|sc67|HIGH|OK|JA=thoughs.rpy:695|EN=game\chapters\3\script-ch3_8.rpy:493|RU=thoughs.rpy:690|3L=Y|r=0.60|g=7
+  SRC: サイト：（そうだな、１人じゃ退屈してるだろうし、春奈を誘ってみるか）
+  JAnew: （そうだな、春奈を誘ってみますか）
+  OLD: Right, maybe I'll ask Haruna out.{#ch3.8_th218}
+M0007|ch2|sc1229|HIGH|OK|JA=ch26_4b_dialogs.rpy:199|EN=game\chapters\26\script-ch26_4b.rpy:374|RU=ch26_4b_dialogs.rpy:199|3L=Y|r=0.62|g=5
+  SRC: サイト：なんだよ。
+  JAnew: サイト：なんだよ、その顔は？
+  OLD: What's with that face?{#ch26_4b_s_023}
+M0008|ch2|sc1238|CONTENT|OK|JA=ch18_4_dialogs.rpy:445|EN=game\chapters\18\script-ch18_4.rpy:961|RU=ch18_4_dialogs.rpy:445|3L=Y|r=0.29|g=4
+  SRC: サイト：信じてるよー。頼みますよー。
+  JAnew: サイト：信じて、いいんだな？
+  OLD: I can trust you, right?{#ch18_s_233}
+M0009|ch3|sc119|EXACT|OK|JA=dialogs.rpy:5660|EN=-|RU=dialogs.rpy:5666|3L=Y|r=0.99|g=32
+  SRC: シエスタ：きっと、わたし達とサイトさんの関係を見て、勝負をしかけてきたと思われます。
+  JAnew: きっと、わたし達とサイトさんの関係を見て勝負をしかけてきたと思われます。
+  OLD: I believe she saw the relationship between us and Saito-san, and decided to make her move.
+M0010|ch3|sc1271|HIGH|OK|JA=dialogs.rpy:5240|EN=-|RU=dialogs.rpy:5246|3L=Y|r=0.67|g=1
+  SRC: （コクリ）
+  JAnew: ……（コクリ）
+  OLD: ...Mm-hm.
+M0011|ch3|sc1283|EXACT|OK|JA=dialogs.rpy:5813|EN=-|RU=dialogs.rpy:5819|3L=Y|r=0.95|g=13
+  SRC: ハルナ：こっ、怖いって言ったら……、ちょっと怖いけど。
+  JAnew: こっ、怖いって言いたら……、ちょっと怖いけど。
+  OLD: S-scared, you say... a little, I guess.
+M0012|ch3|sc1287|EXACT|OK|JA=dialogs.rpy:5906|EN=-|RU=dialogs.rpy:5912|3L=Y|r=0.98|g=37
+  SRC: サイト：でも、どうして俺が春奈の看病をするのが気にさわるんだろう……。やっぱり、俺が使い魔だからかなぁ。
+  JAnew: でも、どうして俺が春奈の看病をするのに気にさわるんだろう……。やっぱり、俺が使い魔だからかなぁ。
+  OLD: But why does it bug her that I'm looking after Haruna...? Maybe it's because I'm a familiar.
+M0013|ch4|sc186|EXACT|OK|JA=dialogs.rpy:9073|EN=-|RU=dialogs.rpy:9079|3L=Y|r=0.86|g=14
+  SRC: サイト：まさか、俺に会いに来たとか？まぁ、そんなわけないか。
+  JAnew: まさか、オレに会いに来たとか…まあ、そんなわけないか。
+  OLD: You came to see me? Pfft, couldn't be.
+M0014|ch6|sc1117|CONTENT|OK|JA=ch17_1_dialogs.rpy:166|EN=game\chapters\17\script-ch17_1.rpy:378|RU=ch17_1_dialogs.rpy:166|3L=Y|r=0.36|g=7
+  SRC: サイト：（やっぱりここは断っては駄目なところだったのか？）
+  JAnew: モンモランシー：サイト。やっぱりここにいたみたいね。
+  OLD: Saito. I thought you'd be here.{#ch17_m_001}
+M0015|ch6|sc1124|HIGH|OK|JA=sp91_dialogs.rpy:2944|EN=game\chapters\extra\sp91.rpy:5986|RU=sp91_dialogs.rpy:2944|3L=Y|r=0.60|g=6
+  SRC: サイト：（え、それって、どんな写真だろ？）
+  JAnew: サイト：え、それって？
+  OLD: Eh? What do you mean?{#sp91_s1846_005}
+M0016|ch6|sc1126|CONTENT|OK|JA=sp90_dialogs.rpy:3058|EN=game\chapters\extra\sp90.rpy:7195|RU=sp90_dialogs.rpy:3058|3L=Y|r=0.38|g=5
+  SRC: サイト：（……だったらスゴく悔しいなあ）
+  JAnew: サイト：だったら最初から洗わせるな！
+  OLD: Then don't make me wash them in the first place!{#sp90_s1694_002}
+M0017|ch6|sc1127|CONTENT|OK|JA=ch14_4_dialogs.rpy:471|EN=game\chapters\14\script-ch14_4.rpy:1085|RU=ch14_4_dialogs.rpy:471|3L=Y|r=0.50|g=4
+  SRC: サイト：（……んな、わきゃないって！）
+  JAnew: サイト：だ、抱きつくんじゃないって！
+  OLD: D-Don't just hug me!{#ch14_s_178}
+M0018|ch6|sc1128|HIGH|OK|JA=ch11_3_dialogs.rpy:362|EN=game\chapters\11\script-ch11_3.rpy:804|RU=ch11_3_dialogs.rpy:362|3L=Y|r=0.65|g=8
+  SRC: サイト：（……ほ、本当かよ。バッグに俺の写真を入れてるなんて）
+  JAnew: （……春奈、手帳に俺の写真を入れてたなんて）
+  OLD: …Haruna had my photo in her notebook.{#ch11_s_077}
+M0019|ch6|sc1128|CONTENT|OK|JA=ch5_11_thoughs.rpy:17|EN=game\chapters\5\script-ch5_11.rpy:245|RU=ch5_11_thoughs.rpy:17|3L=Y|r=0.45|g=9
+  SRC: サイト：（うわっ、今までなんともなかったのに意識しちまったら……。なんだか恥ずかしくなってきちまったな）
+  JAnew: うわ……。前は気にならなかったけど、気づいてみると……恥ずかしくなってきた。
+  OLD: Whoa… It did not bother me before, but now that I have noticed it… I am getting embarrassed.{#ch5_11_th_005}
+M0020|ch6|sc1129|HIGH|OK|JA=ch5_11_thoughs.rpy:20|EN=game\chapters\5\script-ch5_11.rpy:270|RU=ch5_11_thoughs.rpy:20|3L=Y|r=0.79|g=18
+  SRC: サイト：（……おいおい。なんでこんな部屋の中でお姫さまが女王の正装をしてるんだよ！）
+  JAnew: ……っていうか、なんでこんな部屋でお姫さまが女王の正装を着てるんだ！？
+  OLD: …Come on. Why is the princess wearing the queen's formal dress in a room like this?!{#ch5_11_th_006}
+M0021|ch6|sc1129|HIGH|OK|JA=ch5_11_thoughs.rpy:23|EN=game\chapters\5\script-ch5_11.rpy:279|RU=ch5_11_thoughs.rpy:23|3L=Y|r=0.74|g=13
+  SRC: サイト：（……そうだよな。舞台が終わってしまえばお姫さまは城に戻らなきゃならない）
+  JAnew: ……そうだ。劇が終われば、お姫さまは城へ帰らなきゃならない。
+  OLD: …That is right. Once the play is over, the princess has to return to the castle.{#ch5_11_th_007}
+M0022|ch6|sc1129|CONTENT|OK|JA=dialogs.rpy:7294|EN=-|RU=dialogs.rpy:7300|3L=Y|r=0.39|g=9
+  SRC: サイト：（もしかしたら、お姫さまはこの舞台の上での時間を一番尊んでいたのかもしれないな）
+  JAnew: もしかしたら４人にチャレンジできるかもしれないなぁって思ったんだけど……。
+  OLD: I was thinking maybe we could take a crack at four...
+M0023|ch9|sc412|EXACT|OK|JA=ch8_1_dialogs.rpy:289|EN=game\chapters\8\script-ch8_1.rpy:760|RU=ch8_1_dialogs.rpy:289|3L=Y|r=0.94|g=27
+  SRC: サイト：あ、いや、寝てる間に何かしたとか絶対ないですよ。そんなの護衛じゃないし。
+  JAnew: あ、いや、寝てる間に何かしたとか / 絶対ないですよ。 / そんなことは護衛じゃないし。
+  OLD: Ah, no, I absolutely didn't do anything while you were sleeping. / That's not what a guard does.{#ch8_s_041}
+M0024|ch9|sc412|EXACT|OK|JA=ch8_1_dialogs.rpy:292|EN=game\chapters\8\script-ch8_1.rpy:766|RU=ch8_1_dialogs.rpy:292|3L=Y|r=0.97|g=29
+  SRC: サイト：もちろん、寝顔が可愛いなぁ。とか思ったりはしましたけど、まぁ、そういう感じで。
+  JAnew: もちろん、寝顔が可愛いなぁ。 / とか思ったりはしましたけど、 / まあ、そういう感じで。
+  OLD: Of course, I did think your sleeping face was cute. / But, you know, just a thought.{#ch8_s_042}
+M0025|ch9|sc424|HIGH|OK|JA=ch8_3_dialogs.rpy:8|EN=game\chapters\8\script-ch8_3.rpy:28|RU=ch8_3_dialogs.rpy:8|3L=Y|r=0.76|g=10
+  SRC: サイト：よーし、これが青春なんだな！俺についてこい！
+  JAnew: よーし、これが青春なんだな！
+  OLD: Alright, this is youth! {#ch8_s_082}
+M0026|ch9|sc424|HIGH|OK|JA=ch8_3_dialogs.rpy:14|EN=game\chapters\8\script-ch8_3.rpy:46|RU=ch8_3_dialogs.rpy:14|3L=Y|r=0.70|g=12
+  SRC: ルイズ：大丈夫、わたしが直してあげるわ。サイト、ちょっと来なさい。
+  JAnew: 大丈夫、わたしが直してあげるわ。
+  OLD: It's fine. I'll fix it. {#ch8_l_051}
+M0027|ch9|sc426|CONTENT|OK|JA=ch8_3_dialogs.rpy:131|EN=game\chapters\8\script-ch8_3.rpy:256|RU=ch8_3_dialogs.rpy:125|3L=Y|r=0.43|g=10
+  SRC: ルイズ：では、二手に分かれましょう。
+  JAnew: では、二手に分かれましょう。 / わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。
+  OLD: Then let's split up. I'll go with the Princess, Saito, and Kirche to the palace. {#ch8_l_059}
+M0028|ch9|sc427|EXACT|OK|JA=ch8_3_dialogs.rpy:146|EN=game\chapters\8\script-ch8_3.rpy:291|RU=ch8_3_dialogs.rpy:143|3L=Y|r=0.86|g=3
+  SRC: 味方Ａ：陛下！ご無事で！
+  JAnew: 陥下！ご無事で！
+  OLD: Your Majesty! Are you safe!? {#ch8_a_001}
+M0029|ch9|sc427|EXACT|OK|JA=ch8_3_dialogs.rpy:149|EN=game\chapters\8\script-ch8_3.rpy:295|RU=ch8_3_dialogs.rpy:146|3L=Y|r=0.94|g=12
+  SRC: 味方Ａ：陛下が戻られた！これで、我々の勝利だ！
+  JAnew: 陥下が戻られた！ / これで、我々の勝利だ！
+  OLD: Your Majesty has returned! Now, we have won! {#ch8_a_002}
+M0030|ch9|sc427|EXACT|OK|JA=ch8_3_dialogs.rpy:155|EN=game\chapters\8\script-ch8_3.rpy:307|RU=ch8_3_dialogs.rpy:152|3L=Y|r=0.94|g=29
+  SRC: デルフリンガー：王様ってなあそんなもんよ。この人がいれば大丈夫って思わせるのも仕事ってもんだ。
+  JAnew: 王様ってなあそんなもんだよ。 / この人がいれば大丈夫って思させられるのも / 仕事ってもんだ。
+  OLD: That's what being a king is like. Making people think that with her around everything will be all right — that's part of the job. {#ch8_d_001}
+M0031|ch9|sc427|EXACT|OK|JA=ch14_2_dialogs.rpy:25|EN=game\chapters\14\script-ch14_2.rpy:72|RU=ch14_2_dialogs.rpy:25|3L=Y|r=0.86|g=7
+  SRC: サイト：ああ。そうだな。
+  JAnew: サイト：ああ、そうだな。
+  OLD: Yeah, I suppose.{#ch14_s_064}
+M0032|ch9|sc427|EXACT|OK|JA=ch8_3_dialogs.rpy:224|EN=game\chapters\8\script-ch8_3.rpy:442|RU=ch8_3_dialogs.rpy:224|3L=Y|r=0.96|g=35
+  SRC: ウェザリー：ハルナが集めてくれた情報のおかげだよ。もっとも、ハルナは無意識に情報を集めていただけだけどね。
+  JAnew: ハルナが集めてくれた情報のおかげだよ。 / 最も、ハルナは無意識に情報を / 集めていただけだけどね。
+  OLD: It's thanks to the information gathered by Haruna. Though she collected it unconsciously. {#ch8_w_003}
+M0033|ch9|sc427|CONTENT|OK|JA=ch27_1_dialogs.rpy:439|EN=game\chapters\27\script-ch27.rpy:969|RU=ch27_1_dialogs.rpy:439|3L=Y|r=0.39|g=8
+  SRC: アンリエッタ：それが、破れるのですよ。
+  JAnew: アンリエッタ：それに、ルイズはあなたが思っている以上に思慮深い子なのですよ。
+  OLD: And Louise is more thoughtful than you think.{#ch27_h_009}
+M0034|ch9|sc427|EXACT|OK|JA=ch8_3_dialogs.rpy:305|EN=game\chapters\8\script-ch8_3.rpy:550|RU=ch8_3_dialogs.rpy:305|3L=Y|r=0.86|g=33
+  SRC: アンリエッタ：あなたが人には聞くことのできない音で、指示を出しているのは分かっています。
+  JAnew: それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
+  OLD: It can be broken, you see. I know you are giving orders through a sound humans cannot hear. {#ch8_h_077}
+M0035|ch9|sc428|CONTENT|OK|JA=ch8_3_dialogs.rpy:380|EN=game\chapters\8\script-ch8_3.rpy:666|RU=ch8_3_dialogs.rpy:380|3L=Y|r=0.57|g=21
+  SRC: ウェザリー：さあ、敗者に情けは無用。生き恥をさらそうとは思わないわ。ひと思いにとどめを刺しなさい。
+  JAnew: さあ、敗者に情けは無用。 / 生き恥をさらこうとは思わないわ。 / ひ Thought it to the finishing blow.
+  OLD: Come, no mercy for the defeated. I will not live in disgrace. Finish me with one stroke. {#ch8_w_025}
+M0036|ch9|sc428|EXACT|OK|JA=ch8_3_dialogs.rpy:386|EN=game\chapters\8\script-ch8_3.rpy:674|RU=ch8_3_dialogs.rpy:386|3L=Y|r=0.96|g=21
+  SRC: アンリエッタ：ミス・ウェザリー。あなたには、自分の罪を償ってもらいます。
+  JAnew: ミス・ウェザラー。 / あなたには、自分の罪を償ってもらいます。
+  OLD: Miss Weatherby. You will pay for your sins. {#ch8_h_086}
+M0037|ch10|sc429|EXACT|OK|JA=ch9_1_dialogs.rpy:17|EN=game\chapters\9\script-ch9_1.rpy:77|RU=ch9_1_dialogs.rpy:17|3L=Y|r=0.96|g=25
+  SRC: サイト：そういや、お姫さまは今頃どうしてるかな。頑張って仕事をしてるのかな？
+  JAnew: そういえば、お姫さまは今頃どうしてるかな。 / 頑張って仕事をしてるのかな？
+  OLD: Come to think of it, what's the Princess up to now? / Is she working hard? {#ch9_s_003}
+M0038|ch10|sc429|EXACT|OK|JA=ch9_1_dialogs.rpy:53|EN=game\chapters\9\script-ch9_1.rpy:164|RU=ch9_1_dialogs.rpy:53|3L=Y|r=0.96|g=42
+  SRC: サイト：いや、大丈夫じゃないですよ。それにしても、またどうしてこんなところへ？ひょっとして、ルイズになにか用事ですか？
+  JAnew: いや、大丈夫じゃないですよ。 / それでも、またどうしてこんなところへ？ / ひょっとして、ルイズになにか用事ですか？
+  OLD: No, it's not fine at all. / And why are you here again? / Could it be you have business with Louise? {#ch9_s_013}
+M0039|ch10|sc429|EXACT|OK|JA=ch9_1_dialogs.rpy:167|EN=game\chapters\9\script-ch9_1.rpy:375|RU=ch9_1_dialogs.rpy:167|3L=Y|r=0.97|g=22
+  SRC: サイト：それはそのとおりですが、その場合、俺の命がピンチになります。
+  JAnew: それはそのとおりですが、 / その場合、俺の命がピнチになります。
+  OLD: That's true, but / my life would be in danger then. {#ch9_s_035}
+M0040|ch10|sc430|EXACT|OK|JA=ch9_1_dialogs.rpy:323|EN=game\chapters\9\script-ch9_1.rpy:799|RU=ch9_1_dialogs.rpy:323|3L=Y|r=0.90|g=9
+  SRC: アンリエッタ：あら。からかってなどいませんよ？
+  JAnew: あら。 / からкаってなどいませんよ？
+  OLD: Oh. / I wasn't teasing. {#ch9_h_032}
+M0041|ch11|sc456|EXACT|OK|JA=ch10_2_dialogs.rpy:100|EN=game\chapters\10\script-ch10_2.rpy:326|RU=ch10_2_dialogs.rpy:100|3L=Y|r=0.94|g=14
+  SRC: サイト：どうしたんだよ、ため息なんてついて。
+  JAnew: サイト：どうしたのだよ、ため息なんてついて。
+  OLD: What's wrong, sighing like that. {#ch10_s_085}
+M0042|ch12|sc471|CONTENT|OK|JA=ch11_1_dialogs.rpy:66|EN=game\chapters\11\script-ch11_1.rpy:247|RU=ch11_1_dialogs.rpy:66|3L=Y|r=0.50|g=14
+  SRC: サイト：（やっぱり春奈は悩んでたんだ）
+  JAnew: サイト：（やっぱり春奈は悩んでたんだ） / （春奈を見つけて、俺は何て言えばいいんだろう？） / ……。
+  OLD: As I thought, Haruna was worrying. / When I find Haruna, / what should I say? / ……{#ch11_s_012}
+M0043|ch12|sc471|HIGH|OK|JA=ch11_1_dialogs.rpy:66|EN=game\chapters\11\script-ch11_1.rpy:247|RU=ch11_1_dialogs.rpy:66|3L=Y|r=0.70|g=19
+  SRC: サイト：（春奈を見つけて、俺は何て言えばいいんだろう？）
+  JAnew: サイト：（やっぱり春奈は悩んでたんだ） / （春奈を見つけて、俺は何て言えばいいんだろう？） / ……。
+  OLD: As I thought, Haruna was worrying. / When I find Haruna, / what should I say? / ……{#ch11_s_012}
+M0044|ch12|sc472|EXACT|OK|JA=ch11_2_dialogs.rpy:65|EN=game\chapters\11\script-ch11_2.rpy:147|RU=ch11_2_dialogs.rpy:65|3L=Y|r=0.98|g=28
+  SRC: ハルナ：この学院にいる時間は、そんなこと忘れられるくらい、楽しかったわ。
+  JAnew: ハルナ：この学院にいる時間は、そんなことは忘れられるくらい、楽しかったわ。
+  OLD: The time at this academy was / so fun I forgot all that.{#ch11_ha_010}
+M0045|ch12|sc472|EXACT|OK|JA=ch11_2_dialogs.rpy:110|EN=game\chapters\11\script-ch11_2.rpy:214|RU=ch11_2_dialogs.rpy:110|3L=Y|r=0.96|g=25
+  SRC: ハルナ：いけない！みんな心配してくれてるんだよね。戻らないと！
+  JAnew: ハルナ：……。いけない！みんな心配してくれてるんだよね。戻らないと！
+  OLD: … / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_019}
+M0046|ch12|sc473|EXACT|OK|JA=ch11_2_dialogs.rpy:143|EN=game\chapters\11\script-ch11_2.rpy:280|RU=ch11_2_dialogs.rpy:143|3L=Y|r=0.99|g=40
+  SRC: ギーシュ：あんなかわいい子がいなくなるのは残念だなって、イタタ……。つねらないで、モンモランシー！
+  JAnew: ギーシュ：あんなかわいい子がいなくなるのは残念だなって、イタタ…つねらないで、モンモランシー！
+  OLD: It's a shame such a cute girl is leaving / Ow… / Don't pinch me, Montmorency!{#ch11_g_001}
+M0047|ch12|sc473|CONTENT|OK|JA=ch17_1_dialogs.rpy:322|EN=game\chapters\17\script-ch17_1.rpy:693|RU=ch17_1_dialogs.rpy:322|3L=Y|r=0.37|g=9
+  SRC: サイト：（どうしたんだろう？春奈の顔色が悪いみたいだけど）
+  JAnew: サイト：どうした、ルイズ。ひどく落ち込んでるみたいだけど……。もしかして、ちがうの？
+  OLD: What, Louise. You look really depressed… Maybe I'm wrong?{#ch17_s_038}
+M0048|ch19|sc1203|EXACT|OK|JA=ch18_4_dialogs.rpy:670|EN=game\chapters\18\script-ch18_4.rpy:1345|RU=ch18_4_dialogs.rpy:670|3L=Y|r=0.97|g=18
+  SRC: ルイズ：ぶ、ぶはははははははははっ！なによそれなによそれなによそれ～っ！！あははははははっ、ひーっ、ひーっ……。
+  JAnew: ルイズ：ぶ、ぶはははははははははっ！なよそれなよそれなよそれ～っ！！あははははははっ、ひーっ、ひーっ……。
+  OLD: B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}
+M0049|ch90|sc1549|CONTENT|OK|JA=sp90_dialogs.rpy:436|EN=game\chapters\extra\sp90.rpy:988|RU=sp90_dialogs.rpy:436|3L=Y|r=0.31|g=12
+  SRC: サイト：（ひっ、手をとるな！ギーシュ！）
+  JAnew: サイト：（ひっ、手をとるな！ギーシュ！）[SPRITE   lay4     hide][SPRITE   lay1     image=+308, level=160, dir=1A]
+  OLD: (Eep! Don't take her hand, Guiche!){#sp90_s1549_048}
+M0050|ch90|sc1549|CONTENT|OK|JA=sp90_dialogs.rpy:454|EN=game\chapters\extra\sp90.rpy:1015|RU=sp90_dialogs.rpy:454|3L=Y|r=0.52|g=19
+  SRC: サイト：（……ば、バレた。おしまいだ。グッバイ、俺の青春っ！）
+  JAnew: サイト：（……ば、バレた。おしまいだ。グッバイ、俺の青春っ！）[SPRITE   lay4     image=+559, level=160, dir=1A]
+  OLD: (…B-Busted. It's over. Goodbye, my youth!){#sp90_s1549_058}
+M0051|ch90|sc1584|EXACT|OK|JA=sp90_dialogs.rpy:1150|EN=game\chapters\extra\sp90.rpy:2695|RU=sp90_dialogs.rpy:1150|3L=Y|r=0.88|g=6
+  SRC: null：パシィィィィィィンっっ！
+  JAnew: null：パシィィィィィィィィィンっっ！
+  OLD: Smack!!{#sp90_s1584_015}
+M0052|ch90|sc1593|CONTENT|OK|JA=sp90_dialogs.rpy:1312|EN=game\chapters\extra\sp90.rpy:3079|RU=sp90_dialogs.rpy:1312|3L=Y|r=0.21|g=5
+  SRC: サイト：（ぎ、ぎくっ！）
+  JAnew: サイト：（ぎ、ぎくっ！）[EVENT_CG event    image=+165, level=80]
+  OLD: (G-Gasp!){#sp90_s1593_006}
+M0053|ch90|sc1608|CONTENT|OK|JA=sp90_dialogs.rpy:1630|EN=game\chapters\extra\sp90.rpy:3801|RU=sp90_dialogs.rpy:1630|3L=Y|r=0.36|g=25
+  SRC: サイト：（そ、そこまで自信のない魔法の練習台にされたのか……俺は……）
+  JAnew: サイト：（そ、そこまで自信のない魔法の練習台にされたのか……俺は……）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][COFFEE]
+  OLD: (S-So I was made a practice dummy for magic she wasn't even sure of… Me…){#sp90_s1608_015}
+M0054|ch90|sc1613|CONTENT|OK|JA=sp90_dialogs.rpy:1684|EN=game\chapters\extra\sp90.rpy:3938|RU=sp90_dialogs.rpy:1684|3L=Y|r=0.39|g=11
+  SRC: サイト：（に、逃げ出さないと……って……）
+  JAnew: サイト：（に、逃げ出さないと……って……）[EVENT_CG event    image=+168, level=80]
+  OLD: (I-I have to run… but…){#sp90_s1613_002}
+M0055|ch90|sc1616|CONTENT|OK|JA=sp90_dialogs.rpy:1732|EN=game\chapters\extra\sp90.rpy:4052|RU=sp90_dialogs.rpy:1732|3L=Y|r=0.14|g=4
+  SRC: null：ドドォォーン！
+  JAnew: null：ドドォォーン！[LAYER    white    image=+2, level=0][TRANS trans("crossfade", 0)][LAYER    white    hide]
+  OLD: Dodoooon!{#sp90_s1616_013}
+M0056|ch90|sc1618|CONTENT|OK|JA=sp90_dialogs.rpy:1768|EN=game\chapters\extra\sp90.rpy:4122|RU=sp90_dialogs.rpy:1768|3L=Y|r=0.44|g=17
+  SRC: サイト：（……あ、あれ？も、もしかしてボク……死んじゃう？）
+  JAnew: サイト：（……あ、あれ？も、もしかしてボク……死んじゃう？）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]
+  OLD: (…A-Ah? Maybe I… die?){#sp90_s1618_005}
+M0057|ch90|sc1639|CONTENT|OK|JA=sp90_dialogs.rpy:2149|EN=game\chapters\extra\sp90.rpy:4974|RU=sp90_dialogs.rpy:2149|3L=Y|r=0.18|g=14
+  SRC: サイト：（う、ううっ、このまま流されたい……）
+  JAnew: サイト：（う、ううっ、このまま流されたい……）[SE       se0      play=+57][SPRITE   lay5     hide][SPRITE   lay6     hide][EVENT_CG event    hide][EVENT_CG event    image=+171, level=80][TRANS trans("crossfade", 1000)]
+  OLD: (U-Ugh…… I want to just let myself be swept away……){#sp90_s1639_007}
+M0058|ch90|sc1662|CONTENT|OK|JA=sp90_dialogs.rpy:2557|EN=game\chapters\extra\sp90.rpy:5859|RU=sp90_dialogs.rpy:2557|3L=Y|r=0.22|g=10
+  SRC: サイト：（ち、ちくしょうぉぉ～～っ！）
+  JAnew: サイト：（ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]
+  OLD: (D-Damn iiit~~!!){#sp90_s1662_011}
+M0059|ch90|sc1676|HIGH|OK|JA=sp90_dialogs.rpy:1372|EN=game\chapters\extra\sp90.rpy:3228|RU=sp90_dialogs.rpy:1372|3L=Y|r=0.82|g=7
+  SRC: サイト：（ち、ちくしょう……）
+  JAnew: サイト：（ち、ちくしょう～～っ！）
+  OLD: (D-Damn it~~~!){#sp90_s1597_003}
+M0060|ch90|sc1693|CONTENT|OK|JA=sp90_dialogs.rpy:3052|EN=game\chapters\extra\sp90.rpy:7176|RU=sp90_dialogs.rpy:3052|3L=Y|r=0.27|g=7
+  SRC: サイト：（い、陰謀だぁっ！）
+  JAnew: サイト：（い、陰謀だぁっ！）[EVENT_CG event    image=+177, level=80]
+  OLD: I-It's a conspiracy!{#sp90_s1693_020}
+M0061|ch90|sc1694|HIGH|OK|JA=sp90_dialogs.rpy:3094|EN=game\chapters\extra\sp90.rpy:7246|RU=sp90_dialogs.rpy:3094|3L=Y|r=0.63|g=28
+  SRC: サイト：（……ちくしょう、俺か悪いんじゃない！あの悪魔の布キレが……俺をぉぉ……）
+  JAnew: サイト：（……ちくしょう、俺か悪いんじゃない！あの悪魔の布キレが……俺をぉぉ……）[EVENT_CG event    image=+177, level=80]
+  OLD: …Damn it, I'm not the one at fault! That devilish scrap of cloth… it's getting the better of me…{#sp90_s1694_016}
+M0062|ch91|sc1732|CONTENT|OK|JA=sp_d1_dialogs.rpy:259|EN=game\chapters\extra\sp_d1.rpy:467|RU=sp_d1_dialogs.rpy:259|3L=Y|r=0.18|g=11
+  SRC: サイト：（なんの罰ゲームっすか……）
+  JAnew: サイト：（なんの罰ゲームっすか……）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][COFFEE]
+  OLD: (What kind of penalty game is this…?){#sp_d1_d_079}
+M0063|ch91|sc1739|CONTENT|OK|JA=sp91_dialogs.rpy:793|EN=game\chapters\extra\sp91.rpy:1640|RU=sp91_dialogs.rpy:793|3L=Y|r=0.43|g=14
+  SRC: サイト：（なんて、言えるわけないよなあ……）
+  JAnew: サイト：（なんて、言えるわけないよなあ……）[EVENT_CG event    image=+180, level=80]
+  OLD: (I could never say that out loud…){#sp91_s1739_003}
+M0064|ch91|sc1747|CONTENT|OK|JA=sp91_dialogs.rpy:928|EN=game\chapters\extra\sp91.rpy:1928|RU=sp91_dialogs.rpy:928|3L=Y|r=0.33|g=9
+  SRC: サイト：（ルっ、ルイズぅぅっ！）
+  JAnew: サイト：（ルっ、ルイズぅぅっ！）[EVENT_CG event    image=+183, level=80]
+  OLD: (L-Louiseeee…!){#sp91_s1747_003}
+M0065|ch91|sc1769|EXACT|OK|JA=sp91_dialogs.rpy:973|EN=game\chapters\extra\sp91.rpy:2046|RU=sp91_dialogs.rpy:973|3L=Y|r=0.95|g=7
+  SRC: サイト：（……へ、平常心！平常心！）
+  JAnew: サイト：（へ、平常心！平常心！）
+  OLD: (Hah, calm down! Stay calm!){#sp91_s1751_002}
+M0066|ch91|sc1770|CONTENT|OK|JA=sp91_dialogs.rpy:1168|EN=game\chapters\extra\sp91.rpy:2520|RU=sp91_dialogs.rpy:1168|3L=Y|r=0.53|g=5
+  SRC: サイト：（ま、まずい！）
+  JAnew: サイト：（ま、まずい、よこしまな考えが……）
+  OLD: (T-This is bad, these wicked thoughts…){#sp91_s1766_002}
+M0067|ch91|sc1771|CONTENT|OK|JA=sp91_dialogs.rpy:1303|EN=game\chapters\extra\sp91.rpy:2732|RU=sp91_dialogs.rpy:1303|3L=Y|r=0.10|g=12
+  SRC: サイト：（お、俺の中の獣がぁぁぁっ！）
+  JAnew: サイト：（お、俺の中の獣がぁぁぁっ！）[SE       se0      play=+61][BG       stage    vibrate=14][EVENT_CG event    vibrate=14][SPRITE   lay1     vibrate=14][SPRITE   lay5     vibrate=14][VIBRATE vibrate(2)][BG       stage    reset][EVENT_CG event    hide, reset][SPRITE   lay1     hide, reset][SPRITE   lay5     hide, reset]
+  OLD: (T-The beast inside meeee!){#sp91_s1771_004}
+M0068|ch91|sc1776|HIGH|OK|JA=sp91_dialogs.rpy:1405|EN=game\chapters\extra\sp91.rpy:2932|RU=sp91_dialogs.rpy:1405|3L=Y|r=0.65|g=28
+  SRC: サイト：（でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）
+  JAnew: サイト：（でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）[SPRITE   lay5     hide][BG       stage    hide]
+  OLD: (But having a girl's weight in my arms…… isn't bad at all.){#sp91_s1776_020}
+M0069|ch91|sc1798|CONTENT|OK|JA=sp91_dialogs.rpy:1861|EN=game\chapters\extra\sp91.rpy:3850|RU=sp91_dialogs.rpy:1861|3L=Y|r=0.56|g=23
+  SRC: サイト：（……もし他の女の子とかにバレたりしたら大変だよな）
+  JAnew: サイト：（……もし他の女の子とかにバレたりしたら大変だよな）[EVENT_CG event    image=+188, level=80]
+  OLD: …That'd be terrible if another girl found out.{#sp91_s1798_005}
+M0070|ch91|sc1800|CONTENT|OK|JA=sp91_dialogs.rpy:1894|EN=game\chapters\extra\sp91.rpy:3919|RU=sp91_dialogs.rpy:1894|3L=Y|r=0.30|g=8
+  SRC: サイト：（す、スクール水着？）
+  JAnew: サイト：（す、スクール水着？）[EVENT_CG event    image=+187, level=80]
+  OLD: A-A school swimsuit?{#sp91_s1800_009}
+M0071|ch91|sc1816|CONTENT|OK|JA=sp91_dialogs.rpy:2293|EN=game\chapters\extra\sp91.rpy:4689|RU=sp91_dialogs.rpy:2293|3L=Y|r=0.27|g=7
+  SRC: サイト：（そんな、無茶な……）
+  JAnew: サイト：（そんな、無茶な……）[EVENT_CG event    image=+191, level=80]
+  OLD: (That's so unreasonable…){#sp91_s1816_003}
+M0072|ch91|sc1818|CONTENT|OK|JA=sp91_dialogs.rpy:2341|EN=game\chapters\extra\sp91.rpy:4790|RU=sp91_dialogs.rpy:2341|3L=Y|r=0.50|g=18
+  SRC: サイト：（……なんだかギーシュになった気分だなあ）
+  JAnew: サイト：（……なんだかギーシュになった気分だなあ）[EVENT_CG event    image=+192, level=80]
+  OLD: (……Feels like I've become Guiche, somehow.){#sp91_s1818_007}
+M0073|ch91|sc1832|EXACT|OK|JA=ch11d_dialogs.rpy:62|EN=game\chapters\11\script-ch11_5.rpy:61|RU=ch11d_dialogs.rpy:62|3L=Y|r=0.88|g=7
+  SRC: サイト：（……そ、そうなのかな？）
+  JAnew: サイト：そ、そうなのか……。
+  OLD: I-Is that so...{#ch11d_s_012}
+M0074|ch91|sc1841|WEAK|OK|JA=sp91_dialogs.rpy:2857|EN=game\chapters\extra\sp91.rpy:5813|RU=sp91_dialogs.rpy:2857|3L=Y|r=0.12|g=2
+  SRC: null：────ポッキン。
+  JAnew: null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+  OLD: ────Snap.{#sp91_s1841_005}
+M0075|ch91|sc1850|HIGH|OK|JA=sp91_dialogs.rpy:2998|EN=game\chapters\extra\sp91.rpy:6117|RU=sp91_dialogs.rpy:2998|3L=Y|r=0.76|g=30
+  SRC: サイト：（こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）
+  JAnew: サイト：（こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）[VIBRATE vibrate(1)]
+  OLD: (If I finish this pocky stick… then right after that comes Louise's… W-What do I do!){#sp91_s1850_002}
+M0076|ch91|sc1857|CONTENT|OK|JA=sp91_dialogs.rpy:3145|EN=game\chapters\extra\sp91.rpy:6435|RU=sp91_dialogs.rpy:3145|3L=Y|r=0.35|g=10
+  SRC: サイト：（そ、そっと目を開いて……）
+  JAnew: サイト：（そ、そっと目を開いて……）[EVENT_CG event    image=+194, level=80]
+  OLD: (S-Slowly, I open my eyes…){#sp91_s1857_003}
+M0077|ch91|sc1858|CONTENT|OK|JA=sp91_dialogs.rpy:3181|EN=game\chapters\extra\sp91.rpy:6520|RU=sp91_dialogs.rpy:3181|3L=Y|r=0.14|g=11
+  SRC: サイト：（ここは残りを一息にっ！）
+  JAnew: サイト：（ここは残りを一息にっ！）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+  OLD: (Here, finish the rest in one go!){#sp91_s1858_005}
+M0078|ch91|sc1859|CONTENT|OK|JA=sp91_dialogs.rpy:3199|EN=game\chapters\extra\sp91.rpy:6570|RU=sp91_dialogs.rpy:3199|3L=Y|r=0.31|g=24
+  SRC: サイト：（さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）
+  JAnew: サイト：（さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+  OLD: (Pulling back would be rude, I guess… Let me lean in a little…){#sp91_s1859_005}
+M0079|ch91|sc1860|CONTENT|OK|JA=sp91_dialogs.rpy:3208|EN=game\chapters\extra\sp91.rpy:6616|RU=sp91_dialogs.rpy:3208|3L=Y|r=0.39|g=26
+  SRC: サイト：（そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）
+  JAnew: サイト：（そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][BG       stage    hide][COFFEE]
+  OLD: (If it's that embarrassing… you shouldn't have done it in the first place.){#sp91_s1860_004}
+SUMMARY: {'EXACT': 26, 'THREE_OK': 79, 'CONTENT': 37, 'HIGH': 15, 'WEAK': 1}

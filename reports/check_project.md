@@ -306,7 +306,7 @@
 
 - speakers defined: 38
 - overlay K: max=25 used=23 next_free=26
-- voices: refs=15724 ogg check SKIPPED (audio not installed)
+- voices: refs=15801 ogg check SKIPPED (audio not installed)
 - I1 ch11: strings=438 source_talk=618 (gap expected)
 - I1 ch20: strings=162 source_talk=162
 - image map: ids=313 named=149 open=164 | placeholders=1492 in 85 file(s)

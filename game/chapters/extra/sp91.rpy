@@ -13,15 +13,19 @@ label sp91_scene_1699:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # ね、ねえ、サイト。おなか、空いてない？
+    voice "sp91_s1699_003"
     l "Hey, hey, Saito… aren't you hungry?{#sp91_s1699_003}"
 
     # えっ？な、なんだよ、いきなり。
+    voice "sp91_s1699_004"
     s "Huh? W-what's that for, all of a sudden?{#sp91_s1699_004}"
 
     # す・い・て・る・わ・よ・ね？
+    voice "sp91_s1699_005"
     l "You're hu-u-n-g-r-y, aren't you?{#sp91_s1699_005}"
 
     # あ……ええっと……。
+    voice "sp91_s1699_006"
     s "Ah… um…{#sp91_s1699_006}"
 
 
@@ -854,21 +858,26 @@ label sp91_scene_1717:
     $ dissolve_fx("ready_to_blow_2")
     # [SPRITE   lay5     hide]
     # うん！空いてる空いてる！！
+    voice "sp91_s1717_003"
     s "Yeah! Hungry, starving!!{#sp91_s1717_003}"
 
     # （なんかよく分かんないけど……ここはご機嫌とっとくべきだよな）
     s "(I don't really get what's going on… but I should keep her in a good mood.){#sp91_s1717_004}"
 
     # もう俺、腹ぺこぺこ！！
+    voice "sp91_s1717_005"
     s "I'm absolutely starving!!{#sp91_s1717_005}"
 
     # そう。良かった。
+    voice "sp91_s1717_006"
     l "I see. Good.{#sp91_s1717_006}"
 
     # 良かった？
+    voice "sp91_s1717_007"
     s "Good?{#sp91_s1717_007}"
 
     # あ、ううん。なんでもないの。
+    voice "sp91_s1717_008"
     l "Ah, no. It's nothing.{#sp91_s1717_008}"
 
     # → next scene 1720
@@ -884,12 +893,14 @@ label sp91_scene_1718:
     $ dissolve_fx("ready_to_blow_2")
     # [SPRITE   lay5     hide]
     # なんか、空いてる気がしてきた。
+    voice "sp91_s1718_003"
     s "Somehow, I'm starting to feel hungry.{#sp91_s1718_003}"
 
     # （ここは逆らわない方が良さそうだ。怒らせるとやっかいだし）
     s "(Best not to argue with her here. She's a handful when she's angry.){#sp91_s1718_004}"
 
     # うん、そうよね。使い魔だからって、遠慮することはないのよ。
+    voice "sp91_s1718_005"
     l "Mm, that's right. Just because you're my familiar doesn't mean you have to hold back.{#sp91_s1718_005}"
 
     # → next scene 1720
@@ -904,36 +915,44 @@ label sp91_scene_1719:
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2")
     # 断固空いてない。
+    voice "sp91_s1719_002"
     s "Absolutely not hungry.{#sp91_s1719_002}"
 
     # （ここで負けてなるものかっ！）
     s "(I won't lose here!){#sp91_s1719_003}"
 
     # 全然！全く！完璧に！！
+    voice "sp91_s1719_004"
     s "Not at all! Not a bit! Perfectly!!{#sp91_s1719_004}"
 
     # （俺は断固として自分の意志を……）
     s "(I will firmly stick to my own will…){#sp91_s1719_005}"
 
     # ……。
+    voice "sp91_s1719_006"
     l "……{#sp91_s1719_006}"
 
     # （って、なんか怒ってるし！！）
     s "(Wait, she's getting angry!!){#sp91_s1719_007}"
 
     # あ、いや……。やっぱり……空いてるかも……。
+    voice "sp91_s1719_008"
     s "Ah, no… Actually… maybe I am hungry…{#sp91_s1719_008}"
 
     # ホント？
+    voice "sp91_s1719_009"
     l "Really?{#sp91_s1719_009}"
 
     # う、うん。ホントホント。あー、腹減ったなぁ！！
+    voice "sp91_s1719_010"
     s "Y-Yeah. Really, really. Man, I'm hungry!!{#sp91_s1719_010}"
 
     # 良かった。
+    voice "sp91_s1719_011"
     l "Good.{#sp91_s1719_011}"
 
     # へっ？良かったって？何が？
+    voice "sp91_s1719_012"
     s "Huh? Good? What's good?{#sp91_s1719_012}"
 
     # → next scene 1720
@@ -948,15 +967,19 @@ label sp91_scene_1720:
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2")
     # じゃあ、今から食堂に行きましょう！
+    voice "sp91_s1720_002"
     l "Then let's go to the cafeteria now!{#sp91_s1720_002}"
 
     # へっ？
+    voice "sp91_s1720_003"
     s "Huh?{#sp91_s1720_003}"
 
     # ほらっ、早く！行くわよっ！
+    voice "sp91_s1720_004"
     l "Come on, hurry! Let's go!{#sp91_s1720_004}"
 
     # お、おいおい。なんだよ、急に……。
+    voice "sp91_s1720_005"
     s "H-Hey now. What's gotten into you…?{#sp91_s1720_005}"
 
     # [SPRITE   lay1     hide]
@@ -968,57 +991,72 @@ label sp91_scene_1720:
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # ほら……食べなさいよ。
+    voice "sp91_s1720_013"
     l "Here… eat it.{#sp91_s1720_013}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # へっ？なにこれ？
+    voice "sp91_s1720_015"
     s "Huh? What's this?{#sp91_s1720_015}"
 
     # 何って、シチューよ。これが本に見える？
+    voice "sp91_s1720_016"
     l "What do you mean, it's stew. Does this look like a book to you?{#sp91_s1720_016}"
 
     # いや、見えないけど。
+    voice "sp91_s1720_017"
     s "No, it doesn't.{#sp91_s1720_017}"
 
     # でも、どうして？
+    voice "sp91_s1720_018"
     s "But why?{#sp91_s1720_018}"
 
     # （シチューだよな……。どうして俺に？）[SPRITE   lay1     image=+306, level
     s "(It's stew, right…? Why is she giving it to me?){#sp91_s1720_019}"
 
     # あ……え、えっと、か、勘違いしないでよね！
+    voice "sp91_s1720_020"
     l "Ah… um, don't get the wrong idea, okay?!{#sp91_s1720_020}"
 
     # 別にあんたに食べさせようってだけで用意したわけじゃないんだから！！
+    voice "sp91_s1720_021"
     l "I didn't prepare it just to feed you or anything!!{#sp91_s1720_021}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # た、ただ、その……。
+    voice "sp91_s1720_023"
     l "I-It's just, well…{#sp91_s1720_023}"
 
     # ？
+    voice "sp91_s1720_024"
     s "?{#sp91_s1720_024}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # そ、そう！余っちゃったからっ！
+    voice "sp91_s1720_026"
     l "T-That's it! I made too much!{#sp91_s1720_026}"
 
     # あ……うん。分かった分かった。別にそんな、怒んなくても。
+    voice "sp91_s1720_027"
     s "Ah… yeah. Got it, got it. You don't have to get mad about it.{#sp91_s1720_027}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # べ、別に怒ってはないけど。それで……どう？食べる？
+    voice "sp91_s1720_029"
     l "I-I'm not mad or anything. So…? Will you eat it?{#sp91_s1720_029}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # あ、うん。もらう。美味そうだし。
+    voice "sp91_s1720_031"
     s "Ah, yeah. I'll take it. It looks delicious.{#sp91_s1720_031}"
 
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # そ、それじゃあ。
+    voice "sp91_s1720_033"
     l "T-Then…{#sp91_s1720_033}"
 
     # うん。スプーンを。
+    voice "sp91_s1720_034"
     s "Yeah. The spoon.{#sp91_s1720_034}"
 
     # [SPRITE   lay1     hide]
@@ -1028,15 +1066,19 @@ label sp91_scene_1720:
     $ dissolve_fx("l_feed")
     # [TRANS trans("crossfade", 1000)]
     # はい、あーん。
+    voice "sp91_s1720_040"
     l "Here, say 'ahh'.{#sp91_s1720_040}"
 
     # ……は？
+    voice "sp91_s1720_041"
     s "……Huh?{#sp91_s1720_041}"
 
     # だから、あーん。
+    voice "sp91_s1720_042"
     l "I said, say 'ahh'.{#sp91_s1720_042}"
 
     # ……。
+    voice "sp91_s1720_043"
     s "……{#sp91_s1720_043}"
 
 
@@ -1057,26 +1099,33 @@ label sp91_scene_1721:
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed")
     # 何の罰ゲーム？
+    voice "sp91_s1721_002"
     s "What punishment game is this?{#sp91_s1721_002}"
 
     # [EVENT_CG event    image=+181, level=80]
     $ dissolve_fx("l_feed_3")
     # な、なによそれっ！
+    voice "sp91_s1721_004"
     l "W-What's that supposed to mean!{#sp91_s1721_004}"
 
     # いや、だから、キュルケと賭けでもして負けたとか。
+    voice "sp91_s1721_005"
     s "No, I mean, did you bet with Kirche and lose or something?{#sp91_s1721_005}"
 
     # そんなことしないわよっ！馬鹿っ！いいから食べなさいっっ！！
+    voice "sp91_s1721_006"
     l "I would never do that! Idiot! Just eat it!!{#sp91_s1721_006}"
 
     # お、怒んなくてもいいだろ。
+    voice "sp91_s1721_007"
     s "Y-You don't have to get mad, you know.{#sp91_s1721_007}"
 
     # ほらっ！あーんっ！
+    voice "sp91_s1721_008"
     l "Come on! Say 'ahh'!{#sp91_s1721_008}"
 
     # あ、あーん……。
+    voice "sp91_s1721_009"
     s "A-Ahh…{#sp91_s1721_009}"
 
     # [EVENT_CG event    image=+179, level=80]
@@ -1093,26 +1142,33 @@ label sp91_scene_1722:
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed")
     # これ、毒でも入ってる？
+    voice "sp91_s1722_002"
     s "Is there poison in this?{#sp91_s1722_002}"
 
     # [EVENT_CG event    image=+181, level=80]
     $ dissolve_fx("l_feed_3")
     # な、なんてこと言うのよっ！わたしがそんなことするわけないでしょっ！？
+    voice "sp91_s1722_004"
     l "H-How can you say that!? I'd never do something like that!{#sp91_s1722_004}"
 
     # あ、い、いや、ごめん。冗談。
+    voice "sp91_s1722_005"
     s "Ah, I-I'm sorry. It was a joke.{#sp91_s1722_005}"
 
     # まったく、あんたってホント馬鹿。女心を分かってないんだから……。
+    voice "sp91_s1722_006"
     l "Honestly, you're such an idiot. You just don't understand a woman's heart…{#sp91_s1722_006}"
 
     # え？女心って？
+    voice "sp91_s1722_007"
     s "Huh? A woman's heart?{#sp91_s1722_007}"
 
     # なんでもないわよっ！いいから食べなさいっ！！
+    voice "sp91_s1722_008"
     l "It's nothing! Just eat it!!{#sp91_s1722_008}"
 
     # わ、分かったよ。
+    voice "sp91_s1722_009"
     s "I-I got it.{#sp91_s1722_009}"
 
     # [EVENT_CG event    image=+179, level=80]
@@ -1129,12 +1185,14 @@ label sp91_scene_1723:
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed")
     # あーん。
+    voice "sp91_s1723_002"
     s "'Ahh'.{#sp91_s1723_002}"
 
     # （何たくらんでるのか知らないけど……、逆らわない方が身のためだよな）
     s "(I don't know what she's plotting… but it's in my best interest not to argue.){#sp91_s1723_003}"
 
     # あ、あら、今日は素直じゃない。いつもこうだったらいいのに。
+    voice "sp91_s1723_004"
     l "Oh, my, you're being obedient today. If only you were always like this.{#sp91_s1723_004}"
 
     # → next scene 1724
@@ -1149,61 +1207,79 @@ label sp91_scene_1724:
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed")
     # もぐもぐもぐ……。
+    voice "sp91_s1724_002"
     s "Munch munch munch…{#sp91_s1724_002}"
 
     # おいしい？
+    voice "sp91_s1724_003"
     l "Is it good?{#sp91_s1724_003}"
 
     # うん！美味い！！
+    voice "sp91_s1724_004"
     s "Yeah! It's delicious!!{#sp91_s1724_004}"
 
     # ホント！？
+    voice "sp91_s1724_005"
     l "Really!?{#sp91_s1724_005}"
 
     # いやー、やっぱ美味いよなあ、この食堂の料理！
+    voice "sp91_s1724_006"
     s "Man, the food in this cafeteria is always so good!{#sp91_s1724_006}"
 
     # [EVENT_CG event    image=+180, level=80]
     $ dissolve_fx("l_feed_2")
     # ……。
+    voice "sp91_s1724_008"
     l "……{#sp91_s1724_008}"
 
     # いやー、もう、俺のたったひとつの楽しみなんだよなあ、メシ喰うのはっ！！
+    voice "sp91_s1724_009"
     s "Seriously, eating is my one and only pleasure!!{#sp91_s1724_009}"
 
     # ……。
+    voice "sp91_s1724_010"
     l "……{#sp91_s1724_010}"
 
     # って……あれ？どうした？ルイズ？
+    voice "sp91_s1724_011"
     s "Wait… Huh? What's wrong, Louise?{#sp91_s1724_011}"
 
     # ……。
+    voice "sp91_s1724_012"
     l "……{#sp91_s1724_012}"
 
     # もしもーし。ルイズさーん。
+    voice "sp91_s1724_013"
     s "Hellooo. Louise-saaan.{#sp91_s1724_013}"
 
     # [EVENT_CG event    image=+181, level=80]
     $ dissolve_fx("l_feed_3")
     # ……なによ。
+    voice "sp91_s1724_015"
     l "……What?{#sp91_s1724_015}"
 
     # へ？
+    voice "sp91_s1724_016"
     s "Huh?{#sp91_s1724_016}"
 
     # なによなによっ！
+    voice "sp91_s1724_017"
     l "What, what!?{#sp91_s1724_017}"
 
     # いや……何が？
+    voice "sp91_s1724_018"
     s "No… what do you mean?{#sp91_s1724_018}"
 
     # どうせ……、どうせ、わたしなんてっっ！！
+    voice "sp91_s1724_019"
     l "It's not like… it's not like I matter or anything!!{#sp91_s1724_019}"
 
     # い、いや、だから、何が？
+    voice "sp91_s1724_020"
     s "N-No, I'm asking what's wrong?{#sp91_s1724_020}"
 
     # サイトのばかぁぁぁっ！！
+    voice "sp91_s1724_021"
     l "You stupid Saitooo!!{#sp91_s1724_021}"
 
     # [SPRITE   lay1     hide]
@@ -1214,6 +1290,7 @@ label sp91_scene_1724:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # あ……。行っちゃった。
+    voice "sp91_s1724_028"
     s "Ah… She left.{#sp91_s1724_028}"
 
     stop sound
