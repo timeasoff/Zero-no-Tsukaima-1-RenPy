@@ -175,7 +175,7 @@ label ch3_6_187:
     # ==== SCENE 187 ==== RESET веток 184/185/186 упразднён: переход сразу
     # [BGM stop], спрайты/фон скрываются, [EVENT_CG +118], [BGM play=+30] → t29
     # (fade покрывает удаление спрайтов; первый CG серии — через fade)
-    $ fade_fx("cg/k_hug", type="cg", new_music="t29")
+    $ fade_fx("k_hug", type="cg", new_music="t29")
     # [VIBRATE vibrate(1)] → shake_fx
     $ shake_fx(duration=1.0)
 
@@ -189,7 +189,7 @@ label ch3_6_187:
     s "W-wah!? Don't just tackle me out of nowhere!"
 
     # [EVENT_CG +117] imageType=1 — кроссфейд CG
-    $ dissolve_fx("cg/k_hug_2", type="cg")
+    $ dissolve_fx("k_hug_2", type="cg")
 
     voice "ch3.6_l_004"
     l "H-hey! Let go — Saito—!!"

@@ -34,7 +34,7 @@ label ch0:
     voice "ch0_soldier_005"
     commander "Where is he?"
 
-    $ show_sprites(("soldier 1 sad", "soldier 1 angry "), mode="tall")
+    $ show_sprites(("soldier 1 sad", "soldier 1 angry"), mode="tall")
     voice "ch0_soldier_006"
     soldier "Sir, he's on top of that mansion."
 

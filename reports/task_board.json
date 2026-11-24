@@ -12418,6 +12418,15 @@
       "status": "closed",
       "subtasks": [],
       "closed": "2026-11-25 00:23:07"
+    },
+    {
+      "id": "T20261125-002706-2fa1",
+      "created": "2026-11-25 00:27:06",
+      "request": "Повторная сверка ассетов после исправлений и актуальность translation_plan/log",
+      "target": "extra",
+      "status": "closed",
+      "subtasks": [],
+      "closed": "2026-11-25 00:36:30"
     }
   ]
 }

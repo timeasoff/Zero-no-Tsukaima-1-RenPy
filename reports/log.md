@@ -7206,3 +7206,27 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - DECISION: **PRESERVED — FUNCTIONAL**, правок .rpy/tl/манифеста нет (Leave-Unchanged Accuracy).
 - RECHECK: `check_project.py` errors=0 warnings=290 RESULT: OK; `check_renpy_syntax.py` OK.
 - RECORD: `reports/tasks/T20261124-223046-df4e/S4.result.md`.
+
+## 2026-11-25 — Сводка последних исправлений (финальная верификация 100% порта)
+
+- статус: INFO / FIXED (классификация и диспозиция по пунктам ниже)
+- место: `game/chapters/**`, `game/tl/**`, `references/voice_id_map.csv`, `game/images/chara/`
+- DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE/EDIT → RECHECK → RECORD:
+
+  1. **Голоса 13655 / 4280 / 11841 / 3327** (в журнале 2026-11-19 значились как USER DECISION / voice-id mismatch): CLASSIFY ERROR — реплики и пары name↔id есть, `.ogg` нет; DISPOSITION FIXED — 4 дорожки сконвертированы из PS2-архива `wav_files` (`ch8_s_v13655`, `ch11x_rat_001`, `ch18_s_v11841`, `ch18_k_v3327`). Дубль id 5320 (`sp91_s1800_016`/`sp91_s1801_003`) — FALSE POSITIVE, источник переиспользует клип. RECORD: `reports/tasks/T20261124-231414-3245/FINAL_EVIDENCE.md`.
+  2. **Две устаревшие пары old/new** в `ch8_3_dialogs.rpy` (JA и RU; `{#ch8_h_069}`, `{#ch8_h_075}`): ERROR — `old` не совпадал с EN-строкой, перевод молча не применялся; FIXED удалением неработающих дублей при сохранении рабочих пар. Сиротские `[Move] …{#ch21_th_001..004}` — PRESERVED — FUNCTIONAL (мёртвые записи, тегов нет).
+  3. **77 голосовых строк `sp91`** (9 сцен 1699, 1717–1724): DETECT V1 — реплики с тегами `{#sp91_sNNNN_NNN}` были без строк `voice`; CLASSIFY ERROR → FIXED — строки восстановлены, пары name↔id уже были в манифесте; voices 15724 → 15801. RECORD: `reports/tasks/T20261124-230323-09b4/V1.result.md`, `FG_EVIDENCE.md`.
+  4. **6 пропущенных `EVENT_CG`** (id 146, 147, 194, 258, 260, 261 в `ch5_9`, `ch5_11`, `ch6_2`, `sp91`): FIXED заглушками `id(K)` по образцу соседних строк, каждая ровно в одной позиции. Замена `205 → 204` в `ch5_11:379` — PRESERVED — ADAPTATION. RECORD: `reports/tasks/T20261124-230323-09b4/V2_CG_FIX.result.md`.
+  5. **4-й вариант меню сцены 599** (`城前` → 1492): DETECT R3, CLASSIFY ERROR → FIXED — добавлен `"In front of the castle{#ch14_3_c_599_4}"` в `script-ch14_3.rpy` и пары `old/new` `城前` / `Перед замком` в оба `tl/`. RECORD: `reports/tasks/T20261124-232949-5456/FINAL_EVIDENCE.md`.
+  6. **38 ассетных мест в 11 файлах** (+18 спрайтовых): DETECT — имена «на глазок»; FIXED — заменены реальными id из `image_id_map.csv` (`room`, `room_night`, `osman_cabinet`, `dining_hall`, `classroom`, `sky_night`, `yard_night`, `id(54)`) и `sprite_id_map.csv` по точным `image=+K`. RECORD: `reports/asset_audit_20261124.md`.
+  7. **5 импортированных спрайтов**: 401 `s 2`, 403 `s 2 happy`, 528 `si 4 sad`, 880 `m 3 sad`, 889 `m 4 angry` — из `SCENEDAT.BIN/*.PNG` в `game/images/chara/*.webp` (q95 method6, 640×448). PROVISIONAL без правок: 500/526/570/572 (нет PNG в архиве), 768 и ch8_3 lay5 +426 (нет записи в `sprite_id_map.csv`).
+- RECHECK: `check_project.py` RESULT: OK errors=0 warnings=287; `check_renpy_syntax.py` OK; 4 новых `.ogg` на месте. Docker-компиляция в этой среде не подтверждена (таймаут).
+- где использовано: `reports/translation_plan.md`, `reports/check_project.md`, `reports/asset_audit_20261124.md`, `reports/tasks/T20261124-{230323-09b4,231414-3245,232949-5456}/`.
+
+### 2026-11-25 — повторная сверка ассетов и сводных отчётов
+
+- DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE/EDIT → RECHECK → RECORD:
+  1. **`cg/k_hug`, `cg/k_hug_2` в `script-ch3_6.rpy:178,192`** — CLASSIFY ERROR: имена `cg/...` не совпадают с определёнными в `game/definitions.rpy` образами `cg k_hug` / `cg k_hug_2` (как в `ch1_6`), вызовы показывали пустой CG. DISPOSITION FIXED — возвращены `fade_fx("k_hug")`, `dissolve_fx("k_hug_2")`. RECORD: повторный аудит ассетов.
+  2. **`soldier 1 angry ` в эталонном `script-ch0.rpy:37`** — CLASSIFY ERROR: завершающий пробел в имени спрайта, файл `soldier 1 angry.webp` существует, но `show_sprites` не делает `strip()`. DISPOSITION FIXED — пробел удалён (техническая опечатка ресурсной ссылки, текст/механика эталона не изменялись). RECORD: этот раздел журнала.
+  3. **`reports/translation_plan.md`** — CLASSIFY ERROR: главы 10, 11, 13–28 и extra были помечены ❌/🟡 при реально портированных файлах; ~200 чекбоксов `- [ ]`. DISPOSITION FIXED — статусы приведены к фактическому состоянию, OPEN-пункты сохранены.
+- RECHECK: `check_project.py` RESULT OK errors=0 warnings=287; `check_renpy_syntax.py` OK. Повторная сверка ассетов: 5 импортированных спрайтов на месте, выдуманные имена в fx-вызовах отсутствуют; 5 дыр корректно зафиксированы PROVISIONAL (500/526/570/572/768), остальные 3 закрыты правками выше.
