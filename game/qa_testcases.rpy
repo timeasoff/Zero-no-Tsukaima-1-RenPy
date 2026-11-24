@@ -261,7 +261,7 @@ testsuite qa_routes:
         run Jump("ch7_3")
         advance until screen "choice" timeout 30.0
         click "We all came back, so it's all right already."
-        skip fast until "Princess? I'm coming in." timeout 90.0
+        advance until "Princess? I'm coming in." timeout 90.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -304,7 +304,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("date_haruna_ch11")
-        skip fast until "I gave her the notebook, but... she seemed distant. Haruna..." timeout 60.0
+        advance until "I gave her the notebook, but... she seemed distant. Haruna..." timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -324,7 +324,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch13_3_scene_577")
-        skip fast until "Ah, what lovely weather…" timeout 60.0
+        advance until "Ah, what lovely weather…" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -344,7 +344,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch14_4_scene_618")
-        skip fast until "(So much happened today… I'm worn out.)" timeout 60.0
+        advance until "(So much happened today… I'm worn out.)" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -364,7 +364,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("date_louise_ch17_3")
-        skip fast until "(Who could it be at this hour…)" timeout 60.0
+        advance until "(Who could it be at this hour…)" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -405,7 +405,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch21_3_scene_1204")
-        skip fast until "Even at night, it's deserted and a little eerie, isn't it?" timeout 60.0
+        advance until "Even at night, it's deserted and a little eerie, isn't it?" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
