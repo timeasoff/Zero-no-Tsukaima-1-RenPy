@@ -1,0 +1,47 @@
+# QA: анализ покрытия и блокировка окружения (2026-11-25)
+
+## Инвентарь тестов
+70 файлов `game/qa_*.rpy`, 72 suite, 15 157 testcase:
+- `qa_routes` 52 + `qa_languages` 2 + `qa_visual` 1 (`qa_testcases.rpy`) — 55
+- `qa_e2e.walkthrough_full` — 2 (250 шагов E2E)
+- `qa_all_chapters` — 18 (входы ch11…ch28)
+- `qa_choice_matrix` / `_fast` — 989 + 989 (каждый вариант `menu:`)
+- `qa_i18n_{japanese,russian}` — 248 + 248; `qa_i18n_dialog_*` — 6 302 + 6 302
+
+Исторически реально прогонялось (отчёты 2026-11-20): `qa_routes` 55/55,
+`qa_all_chapters` 18/18, `qa_languages` 2/2, `qa_visual` 1/1, `walkthrough_full`
+250/250; choice matrix и i18n — только по выборке (sample PASS, full not run).
+
+## Покрытие развилок
+Покрыты: симпатия/канон, `compute_zero_route`, `check_kiss()` (юнит), 6 рутов,
+даты ch1/ch5, гейт `ch1_10` (4 варианта), меню ch1–ch10, входы ch11–ch28,
+UI History, `id()`-заглушки.
+
+**Не покрыто runtime-тестами:**
+- 13 из 14 тундэре/дэре-гейтов (новые точки ch2_6, ch3_8, …, ch21_3) — после
+  правки `f7cafcf` у них нет ни одного QA-свидетельства.
+- 9 диспетчеров `checkKiss` (ветки `zero_kiss`) — проверен только юнит.
+- 23 guard'а антиповтора локаций, `sprite_choice`/`portrait_choice` (выборочно).
+- Save/Load, звук, pixel baseline — `BLOCKED/N/A` в этой среде.
+
+Все перечисленные ветки покрываются isolated-тестами без правки production-кода
+(через `$ zero_tundele=…`, слоты и `$ zero_tundele_count=…`), но сами тесты ещё не добавлены.
+
+## Блокировка окружения и её устранение
+Первый прогон `renpy /workspace/game test qa_routes` упал:
+`FileNotFoundError: Couldn't find file 'gui/window_icon.png'`. Причина — не отсутствие
+файла, а **media-junction'ы**: `game/{audio,images,gui}` в рабочей игре — симлинки на
+`/mnt/host/d/gameMake/ZnT-1/ZnT1_MEDIA/...`, которого внутри контейнера нет. Поэтому
+Ren'Py не видел ни иконку, ни любые другие медиа-ресурсы; это `BLOCKED: TEST
+ENVIRONMENT`, а не дефект порта. Дополнительно создана копия
+`game/images/gui/window_icon.png` (источник `game/gui/window_icon.png`) — медиа не
+удалялось и не переименовывалось. Прогон повторён с монтированием медиа-каталога
+`D:\gameMake\ZnT-1\ZnT1_MEDIA` по тому же пути `/mnt/host/d/...`, что и в симлинках.
+
+## Статус
+Результат прогона с обоими монтированиями — в basic output сессии; отчёт дополняется
+после завершения.
+
+## Ограничения
+`SDL_AUDIODRIVER=dummy` не подтверждает слышимость; GUI/Xvfb не подтверждает
+визуальную корректность без просмотра скриншотов. `SKIPPED` не входит в покрытие.
