@@ -1200,3 +1200,16 @@
 | S8 | [x] done | `manual` | `extra` | S8 JA-text coverage |
 | S9 | [x] done | `manual` | `extra` | S9 final audio gaps |
 
+## T20261124-230323-09b4 — [closed] (закрыто 3 из 3)
+
+* Запрос: Финальная перепроверка 100% порта: сцены/лейблы, BGM/SE/спрайты, остаточные 79 JA-строк
+* Цель: `extra`
+* Создана: 2026-11-24 23:03:23
+* Закрыта: 2026-11-24 23:08:03
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [-] skipped | `manual` | `extra` | V1 independent |
+| S2 | [-] skipped | `manual` | `extra` | V2 independent |
+| S3 | [-] skipped | `manual` | `extra` | V3 independent |
+

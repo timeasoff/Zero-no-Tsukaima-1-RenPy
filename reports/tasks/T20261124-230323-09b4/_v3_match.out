@@ -1,0 +1,631 @@
+=== M0001 ch=2 scene=38 | conf=EXACT-ish ===
+SRC: シエスタ：はい。ミス・モンモランシーにはお知らせしましたけど、他の方々には全然……。
+  [g=26/33 r=0.99 dialogs.rpy:1348] はい。ミス・モンモランシーにはお知らせしましたけど、他の方々は全然......。
+      OLD: Yes. I did let Miss Montmorency know, but as for everyone else, absolutely nothing...
+  [g=10/33 r=0.34 ch27_1_dialogs.rpy:16] シエスタ：おはようございます。ミス・ツェルプストー、ミス・タバサ。ミス・モンモランシー。
+      OLD: Good morning, Miss Zerbst, Miss Tabitha, Miss Montmorency.{#ch27_si_001}
+  [g=8/33 r=0.42 ch5_6_dialogs.rpy:188] ミス・モンモランシーは筋がいいんですから、\nあと少しだと思いますよ。
+      OLD: Miss Montmorency has natural talent, so I think you're just a little short.{#ch5_6_v14466}
+=== M0002 ch=2 scene=63 | conf=CONTENT ===
+SRC: サイト：（そうだな、放っとくとなにかとうるさいし、ここはご主人様に声かけてみるか）
+  [g=7/34 r=0.50 thoughs.rpy:683] （そうだな、今日はご主人様に　付き合ってみるとしますか！）
+      OLD: Right, today I'll keep my master company for a change!{#ch3.8_th214}
+  [g=5/34 r=0.28 ch10_2_dialogs.rpy:272] サイト：そうだな……。 / 急な話だし、もうちょっと / 考えてみたほうがいいよ。
+      OLD: Yeah... / Sudden talk so a bit more / think it'd be good. {#ch10_s_118}
+  [g=5/34 r=0.25 ch24_1_dialogs.rpy:262] サイト：そうだな。でも、みんなが、俺達の帰りを待っててくれてるよ。
+      OLD: Yeah. But everyone's waiting for us to get back.{#ch24_s_044}
+=== M0003 ch=2 scene=64 | conf=CONTENT ===
+SRC: サイト：（そうだな、仕事が休みのようなら、シエスタを誘ってみるか）
+  [g=7/26 r=0.58 thoughs.rpy:686] （そうだな、シエスタの顔でも　見に行ってみるか）
+      OLD: Right, maybe I'll go see Siesta's face.{#ch3.8_th215}
+  [g=6/26 r=0.38 ch24_1_dialogs.rpy:43] サイト：そうさっ！だから、シエスタにも着てもらいたいんだっ！
+      OLD: That's right! So I want Siesta to wear it, too!{#ch24_s_008}
+  [g=6/26 r=0.36 ch11_2_dialogs.rpy:113] サイト：そ、そうだな。シエスタがカンカンだぞ！
+      OLD: Y-yeah. / Siesta's gonna be furious!{#ch11_s_029}
+=== M0004 ch=2 scene=65 | conf=CONTENT ===
+SRC: サイト：（そうだな、こんないい天気だし、たまにはタバサも誘って外に出てみようかな）
+  [g=10/34 r=0.56 dialogs.rpy:6700] なあ、タバサ、今日はいい天気だし、たまには外に出かけないか？
+      OLD: Hey, Tabitha - it's nice out today. Want to go somewhere for once?
+  [g=7/34 r=0.36 ch26_1_dialogs.rpy:277] サイト：そうだな。タバサもそれでいいか？
+      OLD: Right. Tabitha, is that all right with you?{#ch26_s_039}
+  [g=6/34 r=0.34 ch11_x_dialogs.rpy:161] サイト：そうだな。ごめん、タバサ。
+      OLD: You're right. Sorry, Tabitha.{#ch11x_s_030}
+=== M0005 ch=2 scene=66 | conf=HIGH ===
+SRC: サイト：（そうだな、せっかくだからここはキュルケを誘ってみるか）
+  [g=7/26 r=0.65 thoughs.rpy:692] （そうだな、キュルケの顔を　見に行ってみるか）
+      OLD: Right, maybe I'll go see Kirche's face.{#ch3.8_th217}
+  [g=7/26 r=0.48 thoughs.rpy:969] （せっかくだから、お城の中でも　歩いてみるか……）
+      OLD: Since I'm here anyway, maybe I'll take a walk around the castle…{#ch4.6_th_017}
+  [g=7/26 r=0.14 ch21_4_dialogs.rpy:352] サイト：そうか……。キュルケんとこのフレイムを見る目が、変わりそうだな。
+      OLD: I see… I'll look at Kirche's Flame differently from now on. {#ch21_s_234}
+=== M0006 ch=2 scene=67 | conf=HIGH ===
+SRC: サイト：（そうだな、１人じゃ退屈してるだろうし、春奈を誘ってみるか）
+  [g=7/26 r=0.60 thoughs.rpy:695] （そうだな、春奈を誘ってみますか）
+      OLD: Right, maybe I'll ask Haruna out.{#ch3.8_th218}
+  [g=5/26 r=0.35 ch10_2_dialogs.rpy:272] サイト：そうだな……。 / 急な話だし、もうちょっと / 考えてみたほうがいいよ。
+      OLD: Yeah... / Sudden talk so a bit more / think it'd be good. {#ch10_s_118}
+  [g=5/26 r=0.29 ch18_3_dialogs.rpy:100] サイト：そうだな。よし……。
+      OLD: Right. Okay…{#ch18_s_177}
+=== M0007 ch=2 scene=1229 | conf=CONTENT ===
+SRC: サイト：なんだよ。
+  [g=5/5 r=0.57 ch11_3_dialogs.rpy:377] サイト：なんでなんだよ。春奈……。
+      OLD: Why? Haruna…{#ch11_s_082}
+  [g=5/5 r=0.57 ch17_2_dialogs.rpy:235] サイト：なんだよ、ちくしょう。
+      OLD: What the hell…{#ch17_s_076}
+  [g=5/5 r=0.57 ch23_3_dialogs.rpy:70] サイト：なんで、屋上なんだよ！
+      OLD: Why the roof!?{#ch23_s_093}
+=== M0008 ch=2 scene=1238 | conf=CONTENT ===
+SRC: サイト：信じてるよー。頼みますよー。
+  [g=4/13 r=0.29 ch18_4_dialogs.rpy:445] サイト：信じて、いいんだな？
+      OLD: I can trust you, right?{#ch18_s_233}
+  [g=3/13 r=0.20 ch28_1_dialogs.rpy:367] サイト：信じられないなぁ。
+      OLD: I can't believe it.{#ch28_s_064}
+  [g=2/13 r=0.33 ch8_1_dialogs.rpy:10] お姫さまー、失礼しますよー。
+      OLD: Princess, excuse me!{#ch8_s_003}
+=== M0009 ch=3 scene=119 | conf=EXACT-ish ===
+SRC: シエスタ：きっと、わたし達とサイトさんの関係を見て、勝負をしかけてきたと思われます。
+  [g=32/36 r=0.99 dialogs.rpy:5660] きっと、わたし達とサイトさんの関係を見て勝負をしかけてきたと思われます。
+      OLD: I believe she saw the relationship between us and Saito-san, and decided to make her move.
+  [g=7/36 r=0.41 ch22_5_dialogs.rpy:166] シエスタ：わたし、いつかサイトさんのことだけをお節介したいんです。
+      OLD: I want to be a busybody only for you, Saito-san, someday.{#ch22_si_115}
+  [g=7/36 r=0.38 ch22_4_dialogs.rpy:250] シエスタ：ゴメンなさいっ！！わたしサイトさんの給仕にはなれません！！
+      OLD: I'm sorry!! I can't be your servant, Saito-san!!{#ch22_si_076}
+=== M0010 ch=3 scene=1271 | conf=HIGH ===
+SRC: （コクリ）
+  [g=1/1 r=0.67 dialogs.rpy:5240] ……（コクリ）
+      OLD: ...Mm-hm.
+  [g=1/1 r=0.20 ch22_2_dialogs.rpy:307] シエスタ：ええっ、あの……えーと……。じゃ、す、少しだけっ！……コクリ。
+      OLD: Eh? Um… Well… Just a little! …Gulp.{#ch22_si_038}
+=== M0011 ch=3 scene=1283 | conf=EXACT-ish ===
+SRC: ハルナ：こっ、怖いって言ったら……、ちょっと怖いけど。
+  [g=13/19 r=0.95 dialogs.rpy:5813] こっ、怖いって言いたら……、ちょっと怖いけど。
+      OLD: S-scared, you say... a little, I guess.
+  [g=4/19 r=0.33 ch13_1_dialogs.rpy:370] キュルケ：この美しい星空の下で、男と女が出かける。って言ったら、やることは決まってるでしょ？
+      OLD: Under this beautiful starry sky, a man and a woman go out. Doesn't that pretty much tell you what they'll do?{#ch13_k_034}
+  [g=4/19 r=0.33 ch20_dialogs.rpy:142] ルイズ：サイトが言うことを聞かなかったら、これを使ってくださいって、言ってた。
+      OLD: She said to use it if you didn't listen to me.{#ch20_l_016}
+=== M0012 ch=3 scene=1287 | conf=EXACT-ish ===
+SRC: サイト：でも、どうして俺が春奈の看病をするのが気にさわるんだろう……。やっぱり、俺が使い魔だからかなぁ。
+  [g=37/43 r=0.98 dialogs.rpy:5906] でも、どうして俺が春奈の看病をするのに気にさわるんだろう……。やっぱり、俺が使い魔だからかなぁ。
+      OLD: But why does it bug her that I'm looking after Haruna...? Maybe it's because I'm a familiar.
+  [g=7/43 r=0.35 ch26_5_dialogs.rpy:7] サイト：でも、どうしたんだろ？ずっとうつむいてる……。ちょっと気になってきたぞ……。
+      OLD: But what's wrong? She keeps looking down… Now I'm curious…{#ch26_s_199}
+  [g=7/43 r=0.26 sp91_dialogs.rpy:466] サイト：でも、どうして？
+      OLD: But why?{#sp91_s1720_018}
+=== M0013 ch=4 scene=186 | conf=EXACT-ish ===
+SRC: サイト：まさか、俺に会いに来たとか？まぁ、そんなわけないか。
+  [g=14/23 r=0.86 dialogs.rpy:9073] まさか、オレに会いに来たとか…まあ、そんなわけないか。
+      OLD: You came to see me? Pfft, couldn't be.
+  [g=10/23 r=0.68 choises.rpy:648] まさか、俺に会いに来たとか？
+      OLD: Don't tell me you came to see me?{#ch3_m183c}
+  [g=5/23 r=0.40 ch5_11_thoughs.rpy:11] ……そんなわけないだろ！
+      OLD: …As if that could be it!{#ch5_11_th_003}
+=== M0014 ch=6 scene=1117 | conf=CONTENT ===
+SRC: サイト：（やっぱりここは断っては駄目なところだったのか？）
+  [g=7/23 r=0.36 ch17_1_dialogs.rpy:166] モンモランシー：サイト。やっぱりここにいたみたいね。
+      OLD: Saito. I thought you'd be here.{#ch17_m_001}
+  [g=6/23 r=0.41 ch13_3_dialogs.rpy:130] サイト：やっぱりって。ウェザリーさんがどうかしたのか？
+      OLD: Just as you thought? Did something happen to Weatherly-san?{#ch13_s_120}
+  [g=6/23 r=0.36 ch18_1_dialogs.rpy:91] サイト：やっぱりタバサか。俺達を迎えに来てくれたのか？
+      OLD: So it is Tabitha. Came to pick us up?{#ch18_s_096}
+=== M0015 ch=6 scene=1124 | conf=HIGH ===
+SRC: サイト：（え、それって、どんな写真だろ？）
+  [g=6/13 r=0.60 sp91_dialogs.rpy:2944] サイト：え、それって？
+      OLD: Eh? What do you mean?{#sp91_s1846_005}
+  [g=4/13 r=0.56 dialogs.rpy:17900] え？　それって、どういう……。
+      OLD: Hm? What do you mean by…{#ch7.2_l_009}
+  [g=4/13 r=0.52 ch22_5_dialogs.rpy:169] サイト：ええ？そ、それって……。
+      OLD: Eh? T-That is…{#ch22_s_195}
+=== M0016 ch=6 scene=1126 | conf=CONTENT ===
+SRC: サイト：（……だったらスゴく悔しいなあ）
+  [g=5/13 r=0.38 sp90_dialogs.rpy:3058] サイト：だったら最初から洗わせるな！
+      OLD: Then don't make me wash them in the first place!{#sp90_s1694_002}
+  [g=5/13 r=0.37 ch28_2_dialogs.rpy:85] サイト：だったら、俺にも教えてくれよ！
+      OLD: Then tell me, too!{#ch28_s_083}
+  [g=5/13 r=0.32 ch25_4_dialogs.rpy:40] サイト：だったら、きっと一生の思い出になるんじゃないかな。
+      OLD: Then it's sure to become a memory for life, I think.{#ch25_s_172}
+=== M0017 ch=6 scene=1127 | conf=CONTENT ===
+SRC: サイト：（……んな、わきゃないって！）
+  [g=4/10 r=0.50 ch14_4_dialogs.rpy:471] サイト：だ、抱きつくんじゃないって！
+      OLD: D-Don't just hug me!{#ch14_s_178}
+  [g=4/10 r=0.34 sp90_dialogs.rpy:1840] サイト：し、信用してないってわけじゃないけど……。
+      OLD: I-It's not that I don't trust it, but…{#sp90_s1621_004}
+  [g=4/10 r=0.30 ch19_3_dialogs.rpy:268] サイト：そ、そうだよ。俺がルイズなんかとキスするわきゃないだろ。はは、はははっ……。
+      OLD: R-Right. I'd never kiss Louise. Ha ha, ha ha ha…{#ch19_s_330}
+=== M0018 ch=6 scene=1128 | conf=HIGH ===
+SRC: サイト：（……ほ、本当かよ。バッグに俺の写真を入れてるなんて）
+  [g=8/22 r=0.65 ch11_3_dialogs.rpy:362] （……春奈、手帳に俺の写真を入れてたなんて）
+      OLD: …Haruna had my photo in her notebook.{#ch11_s_077}
+  [g=6/22 r=0.48 ch5_11_thoughs.rpy:14] 本当だ……。春奈は俺の写真をバッグに入れていた。
+      OLD: I-it is true… She kept a picture of me in her bag.{#ch5_11_th_004}
+  [g=4/22 r=0.22 sp90_dialogs.rpy:2005] サイト：ほ、本当に部屋を追い出しやがって。ルイズめ……。
+      OLD: H-She really went and kicked me out. That Louise…{#sp90_s1632_007}
+=== M0019 ch=6 scene=1128 | conf=CONTENT ===
+SRC: サイト：（うわっ、今までなんともなかったのに意識しちまったら……。なんだか恥ずかしくなってきちまったな）
+  [g=9/41 r=0.45 ch5_11_thoughs.rpy:17] うわ……。前は気にならなかったけど、気づいてみると……恥ずかしくなってきた。
+      OLD: Whoa… It did not bother me before, but now that I have noticed it… I am getting embarrassed.{#ch5_11_th_005}
+  [g=6/41 r=0.38 sp90_dialogs.rpy:199] ルイズ：なんだか、急に魔法の特訓をしたくなってきちゃった。
+      OLD: Suddenly I've gotten the urge to do some magic training.{#sp90_s1543_005}
+  [g=6/41 r=0.34 dialogs.rpy:12091] 活気があって、にぎやかで、わたしは好き、ですよ。なんだかこっちが楽しくなってきますよね。
+      OLD: It's lively, it's bustling, and—I love it. Somehow it makes me feel like having fun myself, in a way.
+=== M0020 ch=6 scene=1129 | conf=HIGH ===
+SRC: サイト：（……おいおい。なんでこんな部屋の中でお姫さまが女王の正装をしてるんだよ！）
+  [g=18/33 r=0.79 ch5_11_thoughs.rpy:20] ……っていうか、なんでこんな部屋でお姫さまが女王の正装を着てるんだ！？
+      OLD: …Come on. Why is the princess wearing the queen's formal dress in a room like this?!{#ch5_11_th_006}
+  [g=8/33 r=0.47 thoughs.rpy:1131] （ちょっと待て。　なんで、お姫さまがここに来てるんだよ！）
+      OLD: Hold on. Why is a princess here?!{#ch5_3_th_011}
+  [g=8/33 r=0.43 sp91_dialogs.rpy:1846] サイト：なんでこんな男の価値が試されるイベントになってるんだよ！
+      OLD: Why did this turn into some event that tests a man's worth?!{#sp91_s1797_007}
+=== M0021 ch=6 scene=1129 | conf=HIGH ===
+SRC: サイト：（……そうだよな。舞台が終わってしまえばお姫さまは城に戻らなきゃならない）
+  [g=13/33 r=0.74 ch5_11_thoughs.rpy:23] ……そうだ。劇が終われば、お姫さまは城へ帰らなきゃならない。
+      OLD: …That is right. Once the play is over, the princess has to return to the castle.{#ch5_11_th_007}
+  [g=7/33 r=0.38 ch13_3_dialogs.rpy:109] サイト：劇場か……。公演が終わってしまうと静かなもんだよな。
+      OLD: The theater, huh… It's quiet once the performances end.{#ch13_s_117}
+  [g=6/33 r=0.41 ch10_3_dialogs.rpy:491] サイト：そ、そうだよな！ / 考えたって始まらないよな。
+      OLD: R-Right! / Brooding won't help, will it! {#ch10_s_180}
+=== M0022 ch=6 scene=1129 | conf=CONTENT ===
+SRC: サイト：（もしかしたら、お姫さまはこの舞台の上での時間を一番尊んでいたのかもしれないな）
+  [g=9/38 r=0.39 dialogs.rpy:7294] もしかしたら４人にチャレンジできるかもしれないなぁって思ったんだけど……。
+      OLD: I was thinking maybe we could take a crack at four...
+  [g=8/38 r=0.51 ch18_4_dialogs.rpy:118] ルイズ：もしかしたら、使ったことで死んじゃうかもしれないわ。
+      OLD: Maybe using it will kill me.{#ch18_l_151}
+  [g=8/38 r=0.45 ch5_9_thoughs.rpy:15] （……この劇は、もしかしたらお姫さまには酷すぎるんじゃないのか？）
+      OLD: …Perhaps this play is too cruel for a princess.{#ch5_9_s1159_73}
+=== M0023 ch=9 scene=412 | conf=EXACT-ish ===
+SRC: サイト：あ、いや、寝てる間に何かしたとか絶対ないですよ。そんなの護衛じゃないし。
+  [g=27/33 r=0.94 ch8_1_dialogs.rpy:289] あ、いや、寝てる間に何かしたとか / 絶対ないですよ。 / そんなことは護衛じゃないし。
+      OLD: Ah, no, I absolutely didn't do anything while you were sleeping. / That's not what a guard does.{#ch8_s_041}
+  [g=7/33 r=0.28 dialogs.rpy:18201] そんなの、お姫さまが気に病むこと　じゃないですよ。
+      OLD: None of that is something you need to brood over, Princess.{#ch7.3_s_014}
+  [g=6/33 r=0.37 dialogs.rpy:5094] やだ、そんなたいしたことじゃないですよ。
+      OLD: Oh, stop it. It's nothing that big.
+=== M0024 ch=9 scene=412 | conf=EXACT-ish ===
+SRC: サイト：もちろん、寝顔が可愛いなぁ。とか思ったりはしましたけど、まぁ、そういう感じで。
+  [g=29/35 r=0.97 ch8_1_dialogs.rpy:292] もちろん、寝顔が可愛いなぁ。 / とか思ったりはしましたけど、 / まあ、そういう感じで。
+      OLD: Of course, I did think your sleeping face was cute. / But, you know, just a thought.{#ch8_s_042}
+  [g=5/35 r=0.27 ch22_4_dialogs.rpy:214] サイト：もちろん、カレーが一番美味かったよ。シエスタのカレーがね。
+      OLD: Of course, the curry was the best. Siesta's curry.{#ch22_s_157}
+  [g=5/35 r=0.26 ch25_3_dialogs.rpy:295] サイト：本当の図形じゃないよ。２本の線を結んで子犬ー！とか、ひし形でカラスー！とか、そういう感じだよ。
+      OLD: It's not about real shapes. You draw two lines and go 'a puppy!'—or a diamond and go 'a crow!'—that sort of thing.{#ch25_s_144}
+=== M0025 ch=9 scene=424 | conf=HIGH ===
+SRC: サイト：よーし、これが青春なんだな！俺についてこい！
+  [g=10/20 r=0.76 ch8_3_dialogs.rpy:8] よーし、これが青春なんだな！
+      OLD: Alright, this is youth! {#ch8_s_082}
+  [g=4/20 r=0.32 ch27_3_dialogs.rpy:79] サイト：よーし、捕まえた。まったく、手こずらせやがって。
+      OLD: All right—caught her. Really made me work for it.{#ch27_s_132}
+  [g=3/20 r=0.32 ch18_4_dialogs.rpy:694] サイト：なんだよ、俺の顔に手なんか……。なんかついてたか？
+      OLD: What's that? Why are you touching my face…? Did I get something on it?{#ch18_s_272}
+=== M0026 ch=9 scene=424 | conf=HIGH ===
+SRC: ルイズ：大丈夫、わたしが直してあげるわ。サイト、ちょっと来なさい。
+  [g=12/26 r=0.70 ch8_3_dialogs.rpy:14] 大丈夫、わたしが直してあげるわ。
+      OLD: It's fine. I'll fix it. {#ch8_l_051}
+  [g=7/26 r=0.35 sp90_dialogs.rpy:1717] ルイズ：大丈夫。お墓はちゃんと作ってあげるわ。
+      OLD: Don't worry. I'll make you a nice grave.{#sp90_s1614_008}
+  [g=7/26 r=0.34 ch24_1_dialogs.rpy:337] ルイズ：問答無用よぉ！！その節操のない腐りきった根性を、わたしが今すぐたたき直してあげるからっ！！
+      OLD: No excuses! I'll beat that shameless, rotten attitude right out of you!{#ch24_l_018}
+=== M0027 ch=9 scene=426 | conf=CONTENT ===
+SRC: ルイズ：では、二手に分かれましょう。
+  [g=10/13 r=0.43 ch8_3_dialogs.rpy:131] では、二手に分かれましょう。 / わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。
+      OLD: Then let's split up. I'll go with the Princess, Saito, and Kirche to the palace. {#ch8_l_059}
+  [g=8/13 r=0.48 ch14_1_dialogs.rpy:325] キュルケ：川の水を蒸発させて霧を作るわ。その隙に二手に分かれましょう。
+      OLD: I'll evaporate the river water to make fog. In the confusion, let's split in two.{#ch14_k_038}
+  [g=6/13 r=0.32 ch19_1_dialogs.rpy:133] サイト：そこで俺とルイズは、二手に分かれるってことか。あ、でもこの距離ならほんの目と鼻の先だな。
+      OLD: So Louise and I split up here? Ah, but at this distance it's practically just around the corner. {#ch19_s_257}
+=== M0028 ch=9 scene=427 | conf=EXACT-ish ===
+SRC: 味方Ａ：陛下！ご無事で！
+  [g=3/6 r=0.86 ch8_3_dialogs.rpy:146] 陥下！ご無事で！
+      OLD: Your Majesty! Are you safe!? {#ch8_a_001}
+  [g=2/6 r=0.53 ch23_2_dialogs.rpy:133] ルイズ：姫さまっご無事で！！
+      OLD: Princess! Are you safe!?{#ch23_l_041}
+  [g=2/6 r=0.38 ch23_2_dialogs.rpy:142] ルイズ：姫さま……。ご無事で何よりです。
+      OLD: Princess… I'm glad you're safe.{#ch23_l_042}
+=== M0029 ch=9 scene=427 | conf=EXACT-ish ===
+SRC: 味方Ａ：陛下が戻られた！これで、我々の勝利だ！
+  [g=12/15 r=0.94 ch8_3_dialogs.rpy:149] 陥下が戻られた！ / これで、我々の勝利だ！
+      OLD: Your Majesty has returned! Now, we have won! {#ch8_a_002}
+  [g=2/15 r=0.33 ch8_1_dialogs.rpy:202] 女王陛下が落ち着いて、 / お休みになられたようなので、 / お知らせに……。
+      OLD: Her Majesty seemed to have settled down and gone to rest, / so I came to let you know…{#ch8_si_002}
+  [g=2/15 r=0.27 ch18_2_dialogs.rpy:58] タバサ：魔法を使った。これで中の会話が聞こえる。
+      OLD: I used magic. Now we can hear what's inside.{#ch18_t_010}
+=== M0030 ch=9 scene=427 | conf=EXACT-ish ===
+SRC: デルフリンガー：王様ってなあそんなもんよ。この人がいれば大丈夫って思わせるのも仕事ってもんだ。
+  [g=29/42 r=0.94 ch8_3_dialogs.rpy:155] 王様ってなあそんなもんだよ。 / この人がいれば大丈夫って思させられるのも / 仕事ってもんだ。
+      OLD: That's what being a king is like. Making people think that with her around everything will be all right — that's part of the job. {#ch8_d_001}
+  [g=7/42 r=0.15 sp90_dialogs.rpy:2302] デルフリンガー：……おやおや、全く現金なもんだ。
+      OLD: ……My, my. How mercenary.{#sp90_s1648_010}
+  [g=6/42 r=0.28 ch18_2_dialogs.rpy:403] デルフリンガー：そんな呑気なこと言ってる場合じゃねーだろ！
+      OLD: You can't be serious! Now's not the time!{#ch18_d_018}
+=== M0031 ch=9 scene=427 | conf=EXACT-ish ===
+SRC: サイト：ああ。そうだな。
+  [g=7/7 r=0.86 ch14_2_dialogs.rpy:25] サイト：ああ、そうだな。
+      OLD: Yeah, I suppose.{#ch14_s_064}
+  [g=6/7 r=0.34 ch11_2_dialogs.rpy:101] サイト：ああ、そうだよな。いつでも会えるよ。何があっても大歓迎さ。
+      OLD: Yeah, that's right. / You can visit anytime. / You're always welcome.{#ch11_s_027}
+  [g=4/7 r=0.93 dialogs.rpy:3292] ......ああ。そうだな。
+      OLD: …Yeah. That's right.
+=== M0032 ch=9 scene=427 | conf=EXACT-ish ===
+SRC: ウェザリー：ハルナが集めてくれた情報のおかげだよ。もっとも、ハルナは無意識に情報を集めていただけだけどね。
+  [g=35/45 r=0.96 ch8_3_dialogs.rpy:224] ハルナが集めてくれた情報のおかげだよ。 / 最も、ハルナは無意識に情報を / 集めていただけだけどね。
+      OLD: It's thanks to the information gathered by Haruna. Though she collected it unconsciously. {#ch8_w_003}
+  [g=7/45 r=0.24 ch12_3_dialogs.rpy:79] ウェザリー：ハルナには、後でもっと強力な術をかけてあげるわ。二度と意識が表に出ないくらいの……。
+      OLD: I'll put a stronger spell on Haruna later. One that keeps her consciousness under forever…{#ch12_w_011}
+  [g=6/45 r=0.38 ch8_3_dialogs.rpy:236] もっとも、アキナがやったことは / ハルナは一切覚えていないんだけどね。
+      OLD: Though Haruna doesn't remember any of what Akina did. {#ch8_w_006}
+=== M0033 ch=9 scene=427 | conf=CONTENT ===
+SRC: アンリエッタ：それが、破れるのですよ。
+  [g=8/14 r=0.39 ch27_1_dialogs.rpy:439] アンリエッタ：それに、ルイズはあなたが思っている以上に思慮深い子なのですよ。
+      OLD: And Louise is more thoughtful than you think.{#ch27_h_009}
+  [g=8/14 r=0.37 ch8_3_dialogs.rpy:305] それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
+      OLD: It can be broken, you see. I know you are giving orders through a sound humans cannot hear. {#ch8_h_077}
+  [g=7/14 r=0.32 ch17_1_dialogs.rpy:250] アンリエッタ：それを皆さんに説明し、判断していただきたかったのです。
+      OLD: I wanted to explain it to everyone and have you judge it.{#ch17_h_006}
+=== M0034 ch=9 scene=427 | conf=EXACT-ish ===
+SRC: アンリエッタ：あなたが人には聞くことのできない音で、指示を出しているのは分かっています。
+  [g=33/39 r=0.86 ch8_3_dialogs.rpy:305] それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
+      OLD: It can be broken, you see. I know you are giving orders through a sound humans cannot hear. {#ch8_h_077}
+  [g=10/39 r=0.28 ch17_2_dialogs.rpy:37] アンリエッタ：あなたが持つガンダールヴの力は、契約の主を魔法詠唱の間、外敵から守るためのものであると聞いています。
+      OLD: I hear the power of Gandalf you wield is meant to protect your contract's mistress during spellcasting.{#ch17_h_029}
+  [g=10/39 r=0.27 ch15_2_dialogs.rpy:208] アンリエッタ：あなた達の力はよく承知していますが、今は、その力を貯めておいてほしいのです。
+      OLD: I know your strength well. But now, I want you to save it.{#ch15_h_020}
+=== M0035 ch=9 scene=428 | conf=CONTENT ===
+SRC: ウェザリー：さあ、敗者に情けは無用。生き恥をさらそうとは思わないわ。ひと思いにとどめを刺しなさい。
+  [g=21/42 r=0.57 ch8_3_dialogs.rpy:380] さあ、敗者に情けは無用。 / 生き恥をさらこうとは思わないわ。 / ひ Thought it to the finishing blow.
+      OLD: Come, no mercy for the defeated. I will not live in disgrace. Finish me with one stroke. {#ch8_w_025}
+  [g=20/42 r=0.46 ch19_3_dialogs.rpy:103] ウェザリー：さあ……殺しなさい。わたしも今はレコン・キスタの一員。生き恥をさらそうとは思わないわ。
+      OLD: Come now, kill me. I'm a member of Reconquista now. I won't live in disgrace.{#ch19_w_019}
+  [g=8/42 r=0.20 ch19_3_dialogs.rpy:181] ウェザリー：今更命乞いなどしようとは思わない。だが、サイト、人は名誉のためには戦わなければならない時があるのだ。
+      OLD: I don't intend to beg for my life now. But, Saito, there are times when a person must fight for honor.{#ch19_w_026}
+=== M0036 ch=9 scene=428 | conf=EXACT-ish ===
+SRC: アンリエッタ：ミス・ウェザリー。あなたには、自分の罪を償ってもらいます。
+  [g=21/30 r=0.96 ch8_3_dialogs.rpy:386] ミス・ウェザラー。 / あなたには、自分の罪を償ってもらいます。
+      OLD: Miss Weatherby. You will pay for your sins. {#ch8_h_086}
+  [g=14/30 r=0.42 ch12_4_dialogs.rpy:61] アンリエッタ：ミス・ウェザリーは分かっていなかったのです。あなたにも使っていた人の心を惑わす術がこの国では禁忌であり……、
+      OLD: Miss Weatherly didn't understand. That spell of hers, the one that beguiles the hearts of others, is forbidden in this country…{#ch12_h_021}
+  [g=12/30 r=0.41 ch12_4_dialogs.rpy:46] アンリエッタ：ミス・ウェザリーですか。あれから結局見つからず、生死は不明のようですね。
+      OLD: Miss Weatherly, you say. She was never found after that, I hear. Whether she's alive or dead is unknown.{#ch12_h_020}
+=== M0037 ch=10 scene=429 | conf=EXACT-ish ===
+SRC: サイト：そういや、お姫さまは今頃どうしてるかな。頑張って仕事をしてるのかな？
+  [g=25/31 r=0.96 ch9_1_dialogs.rpy:17] そういえば、お姫さまは今頃どうしてるかな。 / 頑張って仕事をしてるのかな？
+      OLD: Come to think of it, what's the Princess up to now? / Is she working hard? {#ch9_s_003}
+  [g=6/31 r=0.41 dialogs.rpy:12118] お姫さま、元気にしてるかなぁ～。ルイズ、こうして会うのも、なんか久しぶりだよなぁ。
+      OLD: I wonder if the princess is doing well. It's been a while since we last saw each other like this, Louise.
+  [g=5/31 r=0.41 thoughs.rpy:953] （シエスタはどうしてるかな……。　ちょっと様子を見に行くか）
+      OLD: I wonder how Siesta is doing…? Maybe I should go check on her.{#ch4.6_th_013}
+=== M0038 ch=10 scene=429 | conf=EXACT-ish ===
+SRC: サイト：いや、大丈夫じゃないですよ。それにしても、またどうしてこんなところへ？ひょっとして、ルイズになにか用事ですか？
+  [g=42/50 r=0.96 ch9_1_dialogs.rpy:53] いや、大丈夫じゃないですよ。 / それでも、またどうしてこんなところへ？ / ひょっとして、ルイズになにか用事ですか？
+      OLD: No, it's not fine at all. / And why are you here again? / Could it be you have business with Louise? {#ch9_s_013}
+  [g=12/50 r=0.37 dialogs.rpy:9592] サイトさん、遅いですよ。って、ハルナさんじゃないですか？こんなところにいて大丈夫ですか？
+      OLD: Saito-san, you're late. Oh? Haruna — is that you? Is it okay for you to be here?
+  [g=11/50 r=0.34 ch11_2_dialogs.rpy:20] サイト：どうしてこんなところにじゃないよ！
+      OLD: That's not 'why are you here'!{#ch11_s_017}
+=== M0039 ch=10 scene=429 | conf=EXACT-ish ===
+SRC: サイト：それはそのとおりですが、その場合、俺の命がピンチになります。
+  [g=22/28 r=0.97 ch9_1_dialogs.rpy:167] それはそのとおりですが、 / その場合、俺の命がピнチになります。
+      OLD: That's true, but / my life would be in danger then. {#ch9_s_035}
+  [g=5/28 r=0.41 ch17_1_dialogs.rpy:337] アンリエッタ：はい、そのとおりです。
+      OLD: Yes, exactly.{#ch17_h_014}
+  [g=5/28 r=0.38 ch23_2_dialogs.rpy:163] アンリエッタ：そのとおりです、ルイズ。今回のこの騒ぎは、爆弾使いに対してのものではありません。
+      OLD: That's right, Louise. This whole disturbance isn't about the bomber.{#ch23_h_004}
+=== M0040 ch=10 scene=430 | conf=EXACT-ish ===
+SRC: アンリエッタ：あら。からかってなどいませんよ？
+  [g=9/18 r=0.90 ch9_1_dialogs.rpy:323] あら。 / からкаってなどいませんよ？
+      OLD: Oh. / I wasn't teasing. {#ch9_h_032}
+  [g=7/18 r=0.29 ch12_4_dialogs.rpy:79] アンリエッタ：あら、でも城勤めとなると、その言葉遣いだけは直さないとなりませんね。
+      OLD: Oh, but if you're to work at the castle, you'll have to fix that way of speaking of yours.{#ch12_h_024}
+  [g=6/18 r=0.48 ch12_1_dialogs.rpy:176] アンリエッタ：かまいません。
+      OLD: It's all right.{#ch12_h_002}
+=== M0041 ch=11 scene=456 | conf=EXACT-ish ===
+SRC: サイト：どうしたんだよ、ため息なんてついて。
+  [g=14/17 r=0.94 ch10_2_dialogs.rpy:100] サイト：どうしたのだよ、ため息なんてついて。
+      OLD: What's wrong, sighing like that. {#ch10_s_085}
+  [g=8/17 r=0.58 ch11d_dialogs.rpy:41] サイト：ど、どうしたんだよ！いきなり抱きついてきて！
+      OLD: What's wrong with you! Suddenly hugging me!{#ch11d_s_009}
+  [g=7/17 r=0.49 ch14_1_dialogs.rpy:40] サイト：どうしたんだ、キュルケ。眠そうじゃないか？
+      OLD: What's wrong, Kirche? You look sleepy.{#ch14_s_008}
+=== M0042 ch=12 scene=471 | conf=CONTENT ===
+SRC: サイト：（やっぱり春奈は悩んでたんだ）
+  [g=14/14 r=0.50 ch11_1_dialogs.rpy:66] サイト：（やっぱり春奈は悩んでたんだ） / （春奈を見つけて、俺は何て言えばいいんだろう？） / ……。
+      OLD: As I thought, Haruna was worrying. / When I find Haruna, / what should I say? / ……{#ch11_s_012}
+  [g=5/14 r=0.41 ch18_1_dialogs.rpy:331] サイト：断る。今はアキナかもしれないけど、やっぱり春奈なんだ。
+      OLD: I refuse. She may be Akina now, but she's still Haruna.{#ch18_s_122}
+  [g=5/14 r=0.36 ch11_3_dialogs.rpy:293] サイト：やっぱり届けたほうがいいのかな？
+      OLD: Maybe I really should return it after all?{#ch11_s_063}
+=== M0043 ch=12 scene=471 | conf=HIGH ===
+SRC: サイト：（春奈を見つけて、俺は何て言えばいいんだろう？）
+  [g=19/21 r=0.70 ch11_1_dialogs.rpy:66] サイト：（やっぱり春奈は悩んでたんだ） / （春奈を見つけて、俺は何て言えばいいんだろう？） / ……。
+      OLD: As I thought, Haruna was worrying. / When I find Haruna, / what should I say? / ……{#ch11_s_012}
+  [g=8/21 r=0.29 ch26_3_dialogs.rpy:142] サイト：春奈を気絶させればいいんだろ？俺はタバサと春奈、どちらにも怪我してほしくないからな。
+      OLD: We just need to knock Haruna out, right? I don't want either of you hurt.{#ch26_s_106}
+  [g=6/21 r=0.26 ch26_4b_dialogs.rpy:94] サイト：本格的な戦闘が治まるまで、都からは離れた方がいいとは思うんだけど……。まだ、春奈を見つけられないんだ。
+      OLD: I think it'd be better to stay away from the capital until the fighting really settles down…… But I still can't find Haruna.{#ch26_4b_s_005}
+=== M0044 ch=12 scene=472 | conf=EXACT-ish ===
+SRC: ハルナ：この学院にいる時間は、そんなこと忘れられるくらい、楽しかったわ。
+  [g=28/30 r=0.98 ch11_2_dialogs.rpy:65] ハルナ：この学院にいる時間は、そんなことは忘れられるくらい、楽しかったわ。
+      OLD: The time at this academy was / so fun I forgot all that.{#ch11_ha_010}
+  [g=6/30 r=0.34 ch22_4_dialogs.rpy:280] サイト：そんなことないよ、シエスタっ！！シエスタのカレーだって、同じくらい美味しかったさ！
+      OLD: That's not true, Siesta!! Your curry was just as delicious!{#ch22_s_167}
+  [g=6/30 r=0.27 ch14_4_dialogs.rpy:232] ハルナ：平賀くん、日本ではそんなことなかったのに……。でも、隠していただけで実は……。
+      OLD: Hiraga-kun, in Japan you were never like this… But maybe you were just hiding it…{#ch14_ha_005}
+=== M0045 ch=12 scene=472 | conf=EXACT-ish ===
+SRC: ハルナ：いけない！みんな心配してくれてるんだよね。戻らないと！
+  [g=25/25 r=0.96 ch11_2_dialogs.rpy:110] ハルナ：……。いけない！みんな心配してくれてるんだよね。戻らないと！
+      OLD: … / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_019}
+  [g=6/25 r=0.42 ch13_2_dialogs.rpy:223] キュルケ：あら、心配してくれてるの？
+      OLD: My, are you worried about me?{#ch13_k_070}
+  [g=6/25 r=0.27 ch25_4_dialogs.rpy:226] サイト：えーっと、俺の国じゃ、お酒は成人にならないと、飲んじゃいけないことになってるんだ。
+      OLD: Well, where I come from, you're not allowed to drink until you're an adult.{#ch25_s_207}
+=== M0046 ch=12 scene=473 | conf=EXACT-ish ===
+SRC: ギーシュ：あんなかわいい子がいなくなるのは残念だなって、イタタ……。つねらないで、モンモランシー！
+  [g=40/40 r=0.99 ch11_2_dialogs.rpy:143] ギーシュ：あんなかわいい子がいなくなるのは残念だなって、イタタ…つねらないで、モンモランシー！
+      OLD: It's a shame such a cute girl is leaving / Ow… / Don't pinch me, Montmorency!{#ch11_g_001}
+  [g=9/40 r=0.39 dialogs.rpy:15563] ひ、ひっぱらないで。　モンモランシー～～～。
+      OLD: D-don't pull me. Montmorency~~~.
+  [g=8/40 r=0.26 ch11_x_dialogs.rpy:191] ギーシュ：ああ、モンモランシー。愛しい人。ぼくの女神……。
+      OLD: Ah, Montmorency. My beloved. My goddess...{#ch11x_g_001}
+=== M0047 ch=12 scene=473 | conf=CONTENT ===
+SRC: サイト：（どうしたんだろう？春奈の顔色が悪いみたいだけど）
+  [g=9/23 r=0.37 ch17_1_dialogs.rpy:322] サイト：どうした、ルイズ。ひどく落ち込んでるみたいだけど……。もしかして、ちがうの？
+      OLD: What, Louise. You look really depressed… Maybe I'm wrong?{#ch17_s_038}
+  [g=7/23 r=0.50 sp91_dialogs.rpy:2545] サイト：どうしたんだい？俺のかわいいルイズ？
+      OLD: What's wrong? My cute Louise?{#sp91_s1827_008}
+  [g=7/23 r=0.41 ch13_3_dialogs.rpy:115] サイト：どうしたんだ？キュルケ？
+      OLD: What's wrong, Kirche?{#ch13_s_118}
+=== M0048 ch=19 scene=1203 | conf=EXACT-ish ===
+SRC: ルイズ：ぶ、ぶはははははははははっ！なによそれなによそれなによそれ～っ！！あははははははっ、ひーっ、ひーっ……。
+  [g=18/22 r=0.97 ch18_4_dialogs.rpy:670] ルイズ：ぶ、ぶはははははははははっ！なよそれなよそれなよそれ～っ！！あははははははっ、ひーっ、ひーっ……。
+      OLD: B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}
+  [g=6/22 r=0.24 sp90_dialogs.rpy:1960] ルイズ：なっ、なによ！それっ！
+      OLD: W-What? What's that?!{#sp90_s1629_003}
+  [g=5/22 r=0.27 dialogs.rpy:4620] くはっ！？なによ、それ。
+      OLD: Kuh!? What is that?
+=== M0049 ch=90 scene=1549 | conf=CONTENT ===
+SRC: サイト：（ひっ、手をとるな！ギーシュ！）
+  [g=12/12 r=0.31 sp90_dialogs.rpy:436] サイト：（ひっ、手をとるな！ギーシュ！）[SPRITE   lay4     hide][SPRITE   lay1     image=+308, level=160, dir=1A]
+      OLD: (Eep! Don't take her hand, Guiche!){#sp90_s1549_048}
+  [g=3/12 r=0.51 sp90_dialogs.rpy:1444] サイト：ま、まて！妙な誤解をするんじゃない！ギーシュ！
+      OLD: W-Wait! Don't get the wrong idea! Guiche!{#sp90_s1600_039}
+  [g=3/12 r=0.38 ch21_1_dialogs.rpy:265] サイト：確かに、あのギーシュじゃな……。
+      OLD: Well, Guiche would be…{#ch21_s_035}
+=== M0050 ch=90 scene=1549 | conf=CONTENT ===
+SRC: サイト：（……ば、バレた。おしまいだ。グッバイ、俺の青春っ！）
+  [g=19/19 r=0.52 sp90_dialogs.rpy:454] サイト：（……ば、バレた。おしまいだ。グッバイ、俺の青春っ！）[SPRITE   lay4     image=+559, level=160, dir=1A]
+      OLD: (…B-Busted. It's over. Goodbye, my youth!){#sp90_s1549_058}
+  [g=4/19 r=0.33 sp91_dialogs.rpy:2197] サイト：（だ、ダメだ。恥ずかしがったらおしまいだ）
+      OLD: (N-No. If I let myself get embarrassed, it's over.){#sp91_s1811_002}
+  [g=3/19 r=0.46 sp90_dialogs.rpy:1567] サイト：……あ、諦めたらおしまいなんだぁっ！
+      OLD: ……Ah, if you give up, it's all over!{#sp90_s1605_002}
+=== M0051 ch=90 scene=1584 | conf=EXACT-ish ===
+SRC: null：パシィィィィィィンっっ！
+  [g=6/6 r=0.88 sp90_dialogs.rpy:1150] null：パシィィィィィィィィィンっっ！
+      OLD: Smack!!{#sp90_s1584_015}
+  [g=6/6 r=0.84 sp90_dialogs.rpy:1135] null：パシィィィンっっ！
+      OLD: Smack!!!{#sp90_s1583_016}
+  [g=6/6 r=0.84 sp90_dialogs.rpy:1267] null：パシィィィンっっ！
+      OLD: Smack!!!{#sp90_s1590_018}
+=== M0052 ch=90 scene=1593 | conf=CONTENT ===
+SRC: サイト：（ぎ、ぎくっ！）
+  [g=5/5 r=0.21 sp90_dialogs.rpy:1312] サイト：（ぎ、ぎくっ！）[EVENT_CG event    image=+165, level=80]
+      OLD: (G-Gasp!){#sp90_s1593_006}
+  [g=2/5 r=0.50 sp90_dialogs.rpy:97] サイト：ぎゃっ！
+      OLD: Gya!{#sp90_s1537_034}
+  [g=2/5 r=0.40 ch17_2_dialogs.rpy:106] サイト：ぎゃーすっ！
+      OLD: Gyah!{#ch17_s_054}
+=== M0053 ch=90 scene=1608 | conf=CONTENT ===
+SRC: サイト：（そ、そこまで自信のない魔法の練習台にされたのか……俺は……）
+  [g=25/25 r=0.36 sp90_dialogs.rpy:1630] サイト：（そ、そこまで自信のない魔法の練習台にされたのか……俺は……）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][COFFEE]
+      OLD: (S-So I was made a practice dummy for magic she wasn't even sure of… Me…){#sp90_s1608_015}
+  [g=5/25 r=0.34 sp90_dialogs.rpy:1852] サイト：（そもそも、つい最近まで自分がどう呼ばれてたのか忘れたのかよーーっ！）
+      OLD: (First of all, did you already forget how you were calling me just a moment ago——!?){#sp90_s1621_008}
+  [g=4/25 r=0.33 ch28_1_dialogs.rpy:28] サイト：そこまでして俺を悪人にしたいのか。
+      OLD: You're that determined to make me the villain?{#ch28_s_004}
+=== M0054 ch=90 scene=1613 | conf=CONTENT ===
+SRC: サイト：（に、逃げ出さないと……って……）
+  [g=11/11 r=0.39 sp90_dialogs.rpy:1684] サイト：（に、逃げ出さないと……って……）[EVENT_CG event    image=+168, level=80]
+      OLD: (I-I have to run… but…){#sp90_s1613_002}
+  [g=4/11 r=0.50 sp90_dialogs.rpy:1927] サイト：（に、逃げるが勝ちだよなっ！）
+      OLD: (Heh, running away is the winning move, right?!){#sp90_s1626_002}
+  [g=4/11 r=0.33 sp90_dialogs.rpy:1018] サイト：に、逃げるに決まってるだろっ！って、鍵が開かない！！
+      OLD: O-of course I'm going to escape! But the lock won't open!!{#sp90_s1577_002}
+=== M0055 ch=90 scene=1616 | conf=CONTENT ===
+SRC: null：ドドォォーン！
+  [g=4/4 r=0.14 sp90_dialogs.rpy:1732] null：ドドォォーン！[LAYER    white    image=+2, level=0][TRANS trans("crossfade", 0)][LAYER    white    hide]
+      OLD: Dodoooon!{#sp90_s1616_013}
+  [g=1/4 r=0.71 sp90_dialogs.rpy:1573] null：ドゴォォーーーン！
+      OLD: Dogo-o-o-oon!{#sp90_s1605_014}
+  [g=1/4 r=0.71 sp90_dialogs.rpy:1585] null：ドゴォォーーーン！
+      OLD: Dogo-o-o-oon!{#sp90_s1606_014}
+=== M0056 ch=90 scene=1618 | conf=CONTENT ===
+SRC: サイト：（……あ、あれ？も、もしかしてボク……死んじゃう？）
+  [g=17/17 r=0.44 sp90_dialogs.rpy:1768] サイト：（……あ、あれ？も、もしかしてボク……死んじゃう？）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]
+      OLD: (…A-Ah? Maybe I… die?){#sp90_s1618_005}
+  [g=5/17 r=0.39 ch18_4_dialogs.rpy:118] ルイズ：もしかしたら、使ったことで死んじゃうかもしれないわ。
+      OLD: Maybe using it will kill me.{#ch18_l_151}
+  [g=5/17 r=0.29 ch13_2_dialogs.rpy:157] サイト：も、もしかして、ホントにキュルケは猫の言葉が分かるのか？
+      OLD: M-Maybe Kirche really does understand cats…?{#ch13_s_072}
+=== M0057 ch=90 scene=1639 | conf=CONTENT ===
+SRC: サイト：（う、ううっ、このまま流されたい……）
+  [g=14/14 r=0.18 sp90_dialogs.rpy:2149] サイト：（う、ううっ、このまま流されたい……）[SE       se0      play=+57][SPRITE   lay5     hide][SPRITE   lay6     hide][EVENT_CG event    hide][EVENT_CG event    image=+171, level=80][TRANS trans("crossfade", 1000)]
+      OLD: (U-Ugh…… I want to just let myself be swept away……){#sp90_s1639_007}
+  [g=5/14 r=0.43 sp90_dialogs.rpy:1858] サイト：……う、うううっ。分かりました。覚悟決めました。
+      OLD: …U-Ugh. All right. I've steeled myself.{#sp90_s1622_003}
+  [g=5/14 r=0.39 sp91_dialogs.rpy:2482] サイト：ううっ、こっぱずかしいって。これ！
+      OLD: Ugh — this is way too embarrassing! Jeez!{#sp91_s1825_009}
+=== M0058 ch=90 scene=1662 | conf=CONTENT ===
+SRC: サイト：（ち、ちくしょうぉぉ～～っ！）
+  [g=10/10 r=0.22 sp90_dialogs.rpy:2557] サイト：（ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]
+      OLD: (D-Damn iiit~~!!){#sp90_s1662_011}
+  [g=7/10 r=0.91 sp90_dialogs.rpy:1372] サイト：（ち、ちくしょう～～っ！）
+      OLD: (D-Damn it~~~!){#sp90_s1597_003}
+  [g=7/10 r=0.59 sp90_dialogs.rpy:2548] サイト：（ち、ちくしょう。くるって回って……）
+      OLD: (D-Damn it. Spin around…){#sp90_s1662_007}
+=== M0059 ch=90 scene=1676 | conf=HIGH ===
+SRC: サイト：（ち、ちくしょう……）
+  [g=7/7 r=0.82 sp90_dialogs.rpy:1372] サイト：（ち、ちくしょう～～っ！）
+      OLD: (D-Damn it~~~!){#sp90_s1597_003}
+  [g=7/7 r=0.74 sp90_dialogs.rpy:301] サイト：ち、ちくしょう！なんだよ！
+      OLD: D-Damn! What the hell!{#sp90_s1546_017}
+  [g=7/7 r=0.64 sp90_dialogs.rpy:2548] サイト：（ち、ちくしょう。くるって回って……）
+      OLD: (D-Damn it. Spin around…){#sp90_s1662_007}
+=== M0060 ch=90 scene=1693 | conf=CONTENT ===
+SRC: サイト：（い、陰謀だぁっ！）
+  [g=7/7 r=0.27 sp90_dialogs.rpy:3052] サイト：（い、陰謀だぁっ！）[EVENT_CG event    image=+177, level=80]
+      OLD: I-It's a conspiracy!{#sp90_s1693_020}
+  [g=5/7 r=0.83 sp91_dialogs.rpy:2188] サイト：い、陰謀だ！
+      OLD: I-It's a plot!{#sp91_s1810_007}
+  [g=2/7 r=0.35 sp90_dialogs.rpy:1567] サイト：……あ、諦めたらおしまいなんだぁっ！
+      OLD: ……Ah, if you give up, it's all over!{#sp90_s1605_002}
+=== M0061 ch=90 scene=1694 | conf=HIGH ===
+SRC: サイト：（……ちくしょう、俺か悪いんじゃない！あの悪魔の布キレが……俺をぉぉ……）
+  [g=28/28 r=0.63 sp90_dialogs.rpy:3094] サイト：（……ちくしょう、俺か悪いんじゃない！あの悪魔の布キレが……俺をぉぉ……）[EVENT_CG event    image=+177, level=80]
+      OLD: …Damn it, I'm not the one at fault! That devilish scrap of cloth… it's getting the better of me…{#sp90_s1694_016}
+  [g=7/28 r=0.34 sp91_dialogs.rpy:253] ルイズ：さ、サイトが悪いんじゃない！あっちの女の子にふらふら、こっちの女の子にふらふら……。
+      OLD: It's Saito's fault! Drifting to that girl, drifting to this girl…{#sp91_s1711_010}
+  [g=7/28 r=0.34 sp90_dialogs.rpy:1042] サイト：ち、ちくしょうっ！今でも犬の生活じゃないかっ！
+      OLD: D-Damn it! This is still a dog's life!{#sp90_s1579_002}
+=== M0062 ch=91 scene=1732 | conf=CONTENT ===
+SRC: サイト：（なんの罰ゲームっすか……）
+  [g=11/11 r=0.18 sp_d1_dialogs.rpy:259] サイト：（なんの罰ゲームっすか……）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][COFFEE]
+      OLD: (What kind of penalty game is this…?){#sp_d1_d_079}
+  [g=4/11 r=0.62 sp91_dialogs.rpy:514] サイト：何の罰ゲーム？
+      OLD: What punishment game is this?{#sp91_s1721_002}
+  [g=4/11 r=0.33 ch25_3_dialogs.rpy:301] サイト：なんのためって……。そうだなぁ……。
+      OLD: What for… Well, let me see…{#ch25_s_145}
+=== M0063 ch=91 scene=1739 | conf=CONTENT ===
+SRC: サイト：（なんて、言えるわけないよなあ……）
+  [g=14/14 r=0.43 sp91_dialogs.rpy:793] サイト：（なんて、言えるわけないよなあ……）[EVENT_CG event    image=+180, level=80]
+      OLD: (I could never say that out loud…){#sp91_s1739_003}
+  [g=8/14 r=0.37 dialogs.rpy:9835] だって……。わたしハルナにひどいことしちゃったでしょ？熱がでてるなんて言えるわけないじゃない。
+      OLD: Because… I did something awful to Haruna, didn't I? I couldn't exactly go around saying I had a fever.
+  [g=5/14 r=0.50 ch21_3_dialogs.rpy:391] サイト：なーんて、俺にはそんなことできるわけないけど。
+      OLD: I'm kidding. I could never do something like that.{#ch21_s_160}
+=== M0064 ch=91 scene=1747 | conf=CONTENT ===
+SRC: サイト：（ルっ、ルイズぅぅっ！）
+  [g=9/9 r=0.33 sp91_dialogs.rpy:928] サイト：（ルっ、ルイズぅぅっ！）[EVENT_CG event    image=+183, level=80]
+      OLD: (L-Louiseeee…!){#sp91_s1747_003}
+  [g=6/9 r=0.61 sp90_dialogs.rpy:1831] サイト：ま、待てぇぇっ！ルイズぅぅっ！
+      OLD: W-Waiiiit! Louiiise!{#sp90_s1620_009}
+  [g=6/9 r=0.59 sp90_dialogs.rpy:1084] サイト：ちょっ、ちょっと待てっ！ルイズぅぅっ！
+      OLD: W-Wait a second! L-Louise!!{#sp90_s1580_038}
+=== M0065 ch=91 scene=1769 | conf=EXACT-ish ===
+SRC: サイト：（……へ、平常心！平常心！）
+  [g=7/7 r=0.95 sp91_dialogs.rpy:973] サイト：（へ、平常心！平常心！）
+      OLD: (Hah, calm down! Stay calm!){#sp91_s1751_002}
+  [g=7/7 r=0.29 sp91_dialogs.rpy:1240] サイト：（……へ、平常心！平常心！）[SPRITE   lay1     hide][SPRITE   lay5     hide][BG       stage    hide]
+      OLD: (…K-Keep calm! Stay calm!){#sp91_s1769_009}
+  [g=4/7 r=0.95 sp91_choises.rpy:37] へ、平常心！　平常心！
+      OLD: H-heh, stay calm! Stay calm!{#sp91_c_1703_1751}
+=== M0066 ch=91 scene=1770 | conf=CONTENT ===
+SRC: サイト：（ま、まずい！）
+  [g=5/5 r=0.53 sp91_dialogs.rpy:1168] サイト：（ま、まずい、よこしまな考えが……）
+      OLD: (T-This is bad, these wicked thoughts…){#sp91_s1766_002}
+  [g=4/5 r=0.47 ch14_1_dialogs.rpy:7] サイト：ま、まずまずって感じかな。
+      OLD: Well, so-so, I guess.{#ch14_s_001}
+  [g=5/5 r=0.08 sp91_dialogs.rpy:1276] サイト：（ま、まずい！）[SPRITE   lay1     hide][SPRITE   lay5     hide][BG       stage    hide][EVENT_CG event    image=+185, level=80][TRANS trans("crossfade", 1000)]
+      OLD: (T-Trouble!){#sp91_s1770_009}
+=== M0067 ch=91 scene=1771 | conf=CONTENT ===
+SRC: サイト：（お、俺の中の獣がぁぁぁっ！）
+  [g=12/12 r=0.10 sp91_dialogs.rpy:1303] サイト：（お、俺の中の獣がぁぁぁっ！）[SE       se0      play=+61][BG       stage    vibrate=14][EVENT_CG event    vibrate=14][SPRITE   lay1     vibrate=14][SPRITE   lay5     vibrate=14][VIBRATE vibrate(2)][BG       stage    reset][EVENT_CG event    hide, reset][SPRITE   lay1     hide, reset][SPRITE   lay5     hide, reset]
+      OLD: (T-The beast inside meeee!){#sp91_s1771_004}
+  [g=6/12 r=0.64 sp91_dialogs.rpy:862] サイト：（お、俺の中の狼さんが……）
+      OLD: (Oh, the Wolf-san inside me is…){#sp91_s1743_003}
+  [g=4/12 r=0.46 sp91_dialogs.rpy:1075] サイト：（お、俺の心の狼さんが……暴走を……）
+      OLD: (My inner wolf is… running wild…){#sp91_s1758_003}
+=== M0068 ch=91 scene=1776 | conf=HIGH ===
+SRC: サイト：（でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）
+  [g=28/28 r=0.65 sp91_dialogs.rpy:1405] サイト：（でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）[SPRITE   lay5     hide][BG       stage    hide]
+      OLD: (But having a girl's weight in my arms…… isn't bad at all.){#sp91_s1776_020}
+  [g=5/28 r=0.28 ch14_4_dialogs.rpy:504] サイト：いつものキュルケもいいけど、こういうキュルケも悪くないよな。
+      OLD: The usual Kirche is nice, but this one isn't bad either.{#ch14_s_186}
+  [g=4/28 r=0.33 ch25_1_dialogs.rpy:247] サイト：でも、人には人の事情があるわけなんだし。
+      OLD: But, people have their own circumstances…{#ch25_s_035}
+=== M0069 ch=91 scene=1798 | conf=CONTENT ===
+SRC: サイト：（……もし他の女の子とかにバレたりしたら大変だよな）
+  [g=23/23 r=0.56 sp91_dialogs.rpy:1861] サイト：（……もし他の女の子とかにバレたりしたら大変だよな）[EVENT_CG event    image=+188, level=80]
+      OLD: …That'd be terrible if another girl found out.{#sp91_s1798_005}
+  [g=5/23 r=0.34 ch16_1_dialogs.rpy:31] ルイズ：サ、サイトはわたしの使い魔なんだから。他の女の子と口をきいたらダメなの！
+      OLD: S-Saito is my familiar! He can't talk to other girls!{#ch16_l_003}
+  [g=5/23 r=0.34 ch8_1_dialogs.rpy:256] こうしてると、本当にただの女の子だよな。 / でも、彼女が国を背負ってる。 / そりゃ大変だよな。
+      OLD: Looking at her like this, she's really just an ordinary girl. / But she carries a nation on her back. / That's tough, huh.{#ch8_s_036}
+=== M0070 ch=91 scene=1800 | conf=CONTENT ===
+SRC: サイト：（す、スクール水着？）
+  [g=8/8 r=0.30 sp91_dialogs.rpy:1894] サイト：（す、スクール水着？）[EVENT_CG event    image=+187, level=80]
+      OLD: A-A school swimsuit?{#sp91_s1800_009}
+  [g=5/8 r=0.56 sp91_dialogs.rpy:2107] サイト：（だから、そのスクール水着はなんだよ！）
+      OLD: (The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_017}
+  [g=5/8 r=0.40 ch20_dialogs.rpy:133] サイト：しかも、どう見てもスクール水着にしか見えないんですけど……。
+      OLD: And no matter how I look at it, it looks like a school swimsuit…{#ch20_s_025}
+=== M0071 ch=91 scene=1816 | conf=CONTENT ===
+SRC: サイト：（そんな、無茶な……）
+  [g=7/7 r=0.27 sp91_dialogs.rpy:2293] サイト：（そんな、無茶な……）[EVENT_CG event    image=+191, level=80]
+      OLD: (That's so unreasonable…){#sp91_s1816_003}
+  [g=5/7 r=0.71 sp91_dialogs.rpy:2932] サイト：そ、そんな無茶苦茶な！
+      OLD: T-That's completely unreasonable!{#sp91_s1845_006}
+  [g=4/7 r=0.62 ch11_3_dialogs.rpy:86] サイト：そ、そんな無責任な！
+      OLD: T-That's so irresponsible!{#ch11_s_050}
+=== M0072 ch=91 scene=1818 | conf=CONTENT ===
+SRC: サイト：（……なんだかギーシュになった気分だなあ）
+  [g=18/18 r=0.50 sp91_dialogs.rpy:2341] サイト：（……なんだかギーシュになった気分だなあ）[EVENT_CG event    image=+192, level=80]
+      OLD: (……Feels like I've become Guiche, somehow.){#sp91_s1818_007}
+  [g=6/18 r=0.38 ch21_3_dialogs.rpy:94] サイト：なんだか、ちょっと心配になってきたな。様子を見に行ってみるか……。
+      OLD: I'm getting a little worried. Maybe I should go check on them…{#ch21_s_111}
+  [g=5/18 r=0.42 ch15_1_dialogs.rpy:43] サイト：なんだか、変な夢を見た気がする……。
+      OLD: I feel like I had a strange dream…{#ch15_s_007}
+=== M0073 ch=91 scene=1832 | conf=EXACT-ish ===
+SRC: サイト：（……そ、そうなのかな？）
+  [g=7/8 r=0.88 ch11d_dialogs.rpy:62] サイト：そ、そうなのか……。
+      OLD: I-Is that so...{#ch11d_s_012}
+  [g=7/8 r=0.88 ch12_3_dialogs.rpy:370] サイト：そ、そうなのか……。
+      OLD: I-Is that so…{#ch12_s_130}
+  [g=8/8 r=0.33 sp91_dialogs.rpy:2599] サイト：（……そ、そうなのかな？）[EVENT_CG event    image=+192, level=80]
+      OLD: …I-Is that really so, I wonder?{#sp91_s1832_003}
+=== M0074 ch=91 scene=1841 | conf=CONTENT ===
+SRC: null：────ポッキン。
+  [g=2/2 r=0.12 sp91_dialogs.rpy:2857] null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+      OLD: ────Snap.{#sp91_s1841_005}
+  [g=2/2 r=0.12 sp91_dialogs.rpy:2875] null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+      OLD: ────Snap.{#sp91_s1842_006}
+  [g=2/2 r=0.12 sp91_dialogs.rpy:2896] null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+      OLD: ────Snap.{#sp91_s1843_006}
+=== M0075 ch=91 scene=1850 | conf=HIGH ===
+SRC: サイト：（こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）
+  [g=30/30 r=0.76 sp91_dialogs.rpy:2998] サイト：（こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）[VIBRATE vibrate(1)]
+      OLD: (If I finish this pocky stick… then right after that comes Louise's… W-What do I do!){#sp91_s1850_002}
+  [g=8/30 r=0.51 sp91_dialogs.rpy:3016] サイト：（ポッチーはあと半分……その先には……る、ルイズの……が……）
+      OLD: (Half the pocky left… and beyond that is… L-Louise's…){#sp91_s1851_002}
+  [g=6/30 r=0.39 sp91_dialogs.rpy:2887] サイト：（ポッチーなぞはただの小道具！本丸はルイズの……）
+      OLD: The stick is just a prop! The real thing is Louise's…{#sp91_s1843_002}
+=== M0076 ch=91 scene=1857 | conf=CONTENT ===
+SRC: サイト：（そ、そっと目を開いて……）
+  [g=10/10 r=0.35 sp91_dialogs.rpy:3145] サイト：（そ、そっと目を開いて……）[EVENT_CG event    image=+194, level=80]
+      OLD: (S-Slowly, I open my eyes…){#sp91_s1857_003}
+  [g=4/10 r=0.53 ch14_1_dialogs.rpy:190] サイト：そ、そっか？
+      OLD: I-I see?{#ch14_s_035}
+  [g=4/10 r=0.50 ch10_3_dialogs.rpy:500] サイト：そ、そっかな……。
+      OLD: I-Is that so... {#ch10_s_181}
+=== M0077 ch=91 scene=1858 | conf=CONTENT ===
+SRC: サイト：（ここは残りを一息にっ！）
+  [g=11/11 r=0.14 sp91_dialogs.rpy:3181] サイト：（ここは残りを一息にっ！）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+      OLD: (Here, finish the rest in one go!){#sp91_s1858_005}
+  [g=4/11 r=0.75 sp91_choises.rpy:304] 残りを一息に？
+      OLD: Finish the rest in one breath?{#sp91_c_1856_1858}
+  [g=4/11 r=0.38 sp91_dialogs.rpy:3019] サイト：（こ、ここは思い切って一気に勝負に……）
+      OLD: (Here I should just take the plunge and settle it in one go…){#sp91_s1851_003}
+=== M0078 ch=91 scene=1859 | conf=CONTENT ===
+SRC: サイト：（さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）
+  [g=24/24 r=0.31 sp91_dialogs.rpy:3199] サイト：（さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans("crossfade", 1000)]
+      OLD: (Pulling back would be rude, I guess… Let me lean in a little…){#sp91_s1859_005}
+  [g=5/24 r=0.23 ch21_3_dialogs.rpy:259] サイト：さすがに夜ともなると、人気がなくてちょっと不気味だなぁ？
+      OLD: Even at night, it's deserted and a little eerie, isn't it?{#ch21_s_140}
+  [g=4/24 r=0.25 ch22_3_dialogs.rpy:268] サイト：さすがシエスタ。いいこと言う。
+      OLD: As expected of Siesta. Well said.{#ch22_s_125}
+=== M0079 ch=91 scene=1860 | conf=CONTENT ===
+SRC: サイト：（そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）
+  [g=26/26 r=0.39 sp91_dialogs.rpy:3208] サイト：（そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][BG       stage    hide][COFFEE]
+      OLD: (If it's that embarrassing… you shouldn't have done it in the first place.){#sp91_s1860_004}
+  [g=7/26 r=0.38 ch28_1_dialogs.rpy:76] サイト：そんなにタバサが何やってんのか知りたいのなら、直接聞けばいいんじゃないのか？
+      OLD: If you want to know what Tabitha's doing so badly, why not just ask her directly?{#ch28_s_011}
+  [g=5/26 r=0.33 ch14_1_dialogs.rpy:181] サイト：ど、どうしたんだよ。急に体を寄せてきて……。恥ずかしいだろ？
+      OLD: W-What are you doing? Pressing against me… It's embarrassing!{#ch14_s_034}
+SUMMARY: {'EXACT-ish': 26, 'CONTENT': 39, 'HIGH': 14}

@@ -12333,6 +12333,64 @@
         }
       ],
       "closed": "2026-11-24 23:02:41"
+    },
+    {
+      "id": "T20261124-230323-09b4",
+      "created": "2026-11-24 23:03:23",
+      "request": "Финальная перепроверка 100% порта: сцены/лейблы, BGM/SE/спрайты, остаточные 79 JA-строк",
+      "target": "extra",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V1 independent",
+          "status": "skipped",
+          "created": "2026-11-24 23:04:16",
+          "started": "2026-11-24 23:04:37",
+          "finished": "2026-11-24 23:08:03",
+          "session": "ses_df0d729d6ffei4y2Zv40WM8uSH",
+          "note": "scope covered by foreground subagent evidence FG_EVIDENCE.md; session produced no marker",
+          "evidence": [],
+          "manual": "Покрытие сцен и лейблов: каждая ---- SCENE N ---- источника имеет лейбл и переход в порте"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V2 independent",
+          "status": "skipped",
+          "created": "2026-11-24 23:04:16",
+          "started": "2026-11-24 23:04:37",
+          "finished": "2026-11-24 23:08:03",
+          "session": "ses_df0d729d5ffeh6q5g4TKib3BYX",
+          "note": "scope covered by foreground subagent evidence FG_EVIDENCE.md; session produced no marker",
+          "evidence": [],
+          "manual": "Покрытие BGM/SE/BG/EVENT_CG/SPRITE/TRANS/TITLE/LAYER + незарегистрированные сущности"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V3 independent",
+          "status": "skipped",
+          "created": "2026-11-24 23:04:16",
+          "started": "2026-11-24 23:04:37",
+          "finished": "2026-11-24 23:08:03",
+          "session": "ses_df0d729d4ffe2V8BGg3iTxIGK7",
+          "note": "scope covered by foreground subagent evidence FG_EVIDENCE.md; session produced no marker",
+          "evidence": [],
+          "manual": "Доказать по EN/RU каждую из 79 остаточных JA-строк; реальные пропуски портировать"
+        }
+      ],
+      "closed": "2026-11-24 23:08:03"
     }
   ]
 }
