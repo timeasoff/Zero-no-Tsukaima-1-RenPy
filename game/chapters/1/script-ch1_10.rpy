@@ -339,7 +339,7 @@ label date_siesta_1:
     return
 
 label date_tabitha_1:
-    $ fade_fx("bg tabitha_room", new_music="t8", sprites=("s 1"))
+    $ fade_fx("room", new_music="t8", sprites=("s 1"))
 
     voice "ch1.10_s_039"
     s "Yo, Tabitha."
@@ -530,7 +530,7 @@ label date_tabitha_1:
             voice "ch1.10_s_061"
             s "All right! Up you go."
 
-            $ fade_fx("bg tabitha_room")
+            $ fade_fx("room")
             t "..."
 
             voice "ch1.10_s_062"
@@ -574,7 +574,7 @@ label date_tabitha_1:
     return
 
 label date_kirche_1:
-    $ fade_fx("bg kirche_room", new_music="t7", sprites=("s 1"))
+    $ fade_fx("room", new_music="t7", sprites=("s 1"))
     voice "ch1.10_s_065"
     s "Hey, Kirche, are you there?"
 

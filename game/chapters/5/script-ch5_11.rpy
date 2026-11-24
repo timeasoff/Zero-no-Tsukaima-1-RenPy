@@ -19,7 +19,7 @@ label ch5_11_date_tabitha:
     s "How so?{#ch5_11_v8670}"
     voice "ch5.11_t_003"
     t "Using my body and raising my voice so much… It was my first time.{#ch5_11_v15308}"
-    $ show_sprites(("s 2", "t 5"))
+    $ show_sprites(("s 3 sad", "t 5"))
     voice "ch5.11_s_005"
     s "…That does sound hard.{#ch5_11_v8671}"
     voice "ch5.11_t_004"
@@ -37,7 +37,7 @@ label ch5_11_date_tabitha:
     s "Passes, huh…{#ch5_11_v8674}"
     voice "ch5.11_t_007"
     t "In happy times and painful times, what matters is knowing that moment.{#ch5_11_v15312}"
-    $ show_sprites(("s 2", "t 5"))
+    $ show_sprites(("s 3 sad", "t 5"))
     voice "ch5.11_s_009"
     s "Yeah. So today is the end of our special days.{#ch5_11_v8675}"
     voice "ch5.11_t_008"
@@ -50,7 +50,7 @@ label ch5_11_date_tabitha:
     s "Hm?{#ch5_11_v8676}"
     voice "ch5.11_t_011"
     t "About your confession in the play.{#ch5_11_v15316}"
-    $ show_sprites(("s 2", "t 5"))
+    $ show_sprites(("s 3 sad", "t 5"))
     voice "ch5.11_s_011"
     s "Well, that is…{#ch5_11_v8677}"
     voice "ch5.11_t_012"
@@ -64,7 +64,7 @@ label ch5_11_date_tabitha:
     t "I thought that in a play, you put on a visible mask and create a fictional world onstage.{#ch5_11_v15319}"
     voice "ch5.11_t_015"
     t "That is what I thought.{#ch5_11_v15320}"
-    $ show_sprites(("s 2", "t 5"))
+    $ show_sprites(("s 3 sad", "t 5"))
     voice "ch5.11_s_013"
     s "Um… Tabitha?{#ch5_11_v8679}"
     voice "ch5.11_t_016"

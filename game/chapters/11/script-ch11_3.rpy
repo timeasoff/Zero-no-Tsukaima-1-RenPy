@@ -263,7 +263,7 @@ label ch11_3_scene_482:
 label ch11_3_scene_483:
 
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("theater_backstage")
+    $ fade_fx("id(54)")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]

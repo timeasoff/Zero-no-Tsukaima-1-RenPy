@@ -379,7 +379,7 @@ label ch10:
         # [BGM bgm play=+32 → t31]
         # [SPRITE lay10 image=+918 → o 1]
         play music t31 fadein 1.0
-        $ fade_fx("council_room")
+        $ fade_fx("osman_cabinet")
         $ show_sprites(("o 1"))
         # オスマン：ふむふむ。 / 自活のために仕事を覚えたいと……。  [voice 4500]
         voice "ch10_o_001"
@@ -495,7 +495,7 @@ label ch10:
     label ch10_437:
         $ show_sprites(("s 1"))
         play music t31 fadein 1.0
-        $ fade_fx("council_room")
+        $ fade_fx("osman_cabinet")
         $ show_sprites(("s 1 angry"))
         # サイト：（……ちくしょう、学院長！ / なんで肝心な時に不足してるんだよ！ / 普通は余分に用意しておくだろう！）
         s "(…Damn it, Headmaster! / Why is it lacking at the crucial moment! / Normally you'd prepare extra!){#ch10_s_023}"
@@ -521,7 +521,7 @@ label ch10:
     label ch10_438:
         $ show_sprites(("s 1"))
         play music t31 fadein 1.0
-        $ fade_fx("council_room")
+        $ fade_fx("osman_cabinet")
         $ show_sprites(("s 1"))
         # サイト：……。
         s "…{#ch10_s_025}"
@@ -560,7 +560,7 @@ label ch10:
     label ch10_439:
         $ show_sprites(("s 1"))
         play music t31 fadein 1.0
-        $ fade_fx("council_room")
+        $ fade_fx("osman_cabinet")
         $ show_sprites(("s 1 angry"))
         # サイト：（このじいさん……男だぜ……。 / メイド服への愛。 / こいつは本物だ！）
         s "(This old man… he's a man, alright… / Love for maid outfits. / He's the real deal!){#ch10_s_027}"
@@ -601,7 +601,7 @@ label ch10:
     label ch10_440:
         $ show_sprites(("s 1"))
         play music t31 fadein 1.0
-        $ fade_fx("council_room")
+        $ fade_fx("osman_cabinet")
         stop music fadeout 1.0
         $ show_sprites(None)
         # → next scene 441
@@ -613,7 +613,7 @@ label ch10:
     # [BGM bgm play=+19 → t18]
     # [SPRITE lay7 image=+953 → h 2 happy]
     label ch10_441:
-        $ fade_fx("corridor")
+        $ fade_fx("dining_hall")
         play music t18 fadein 1.0
         $ show_sprites(("h 2 happy"))
         # ハルナ：さて、と！ / 準備完了！  [voice 2486]
@@ -878,7 +878,7 @@ label ch10:
         $ show_sprites(None)
         # [BG stage image=+20] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay2 image=+489 → si 1] [SPRITE lay7 image=+951 → h 2]
-        $ fade_fx("corridor")
+        $ fade_fx("dining_hall")
         $ show_sprites(("si 1", "h 2"))
         # シエスタ：それでは、広間の掃除をお願いしますね。  [voice 15097]
         voice "ch10_si_020"

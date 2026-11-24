@@ -314,7 +314,7 @@ label k_room_ch1_8:
     voice "ch1.8_s_024"
     s "Well then, excuse me!"
 
-    call open_door("right", "bg kirche_room_night") from _call_open_door_3
+    call open_door("right", "room") from _call_open_door_3
 
     $ show_sprites(("k 3 happy", "s 1"), anim="slide_right")
 
@@ -392,7 +392,7 @@ label k_room_ch1_8:
             voice "ch1.8_s_034"
             s "Ugh—!? No good, I can't hold back anymore!"
 
-            $ fade_fx("bg kirche_room_night", sprites=("k 3", "s 1 sad"))
+            $ fade_fx("room", sprites=("k 3", "s 1 sad"))
 
         "Take this opportunity to get a good look.":
             th "Th-this is my chance? I should take this moment to enjoy the view... No, wait, observe!"

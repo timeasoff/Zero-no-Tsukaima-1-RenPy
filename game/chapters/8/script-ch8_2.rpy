@@ -460,20 +460,20 @@ label ch8_2_scene_419:
     # [SPRITE lay1 hide]
     $ show_sprites(None)
     # [SPRITE lay2 image=+528 level=160 dir=2A → si 2]
-    $ show_sprites(("si 2",))
+    $ show_sprites(("si 4 sad",))
     # シエスタ：皆さん、やっぱり戦いに行っちゃうんですね。  [voice 15174]
     voice "ch8_si_008"
     si "Everyone, you're really going to fight. {#ch8_si_008}"
     # JA[15174]: 皆さん、やっぱり戦いに行っちゃうんですね。
     # [SPRITE lay2 x=-96 y=0]
     # [SPRITE lay5 image=+396 level=160 dir=1A → s 1 sad]
-    $ show_sprites(("si 2", "s 1 sad"))
+    $ show_sprites(("si 4 sad", "s 1 sad"))
     # サイト：シエスタ……。  [voice 13632]
     voice "ch8_s_073"
     s "Siesta… {#ch8_s_073}"
     # JA[13632]: シエスタ……。
     # [SPRITE lay5 image=+390 level=160 dir=1A → s 1]
-    $ show_sprites(("si 2", "s 1"))
+    $ show_sprites(("si 4 sad", "s 1"))
     # サイト：大丈夫だって。無事に帰ってくる。きみは宿屋に残って、待っててくれ。  [voice 13633]
     voice "ch8_s_074"
     s "It'll be fine. I'll come back safely. You stay at the inn and wait. {#ch8_s_074}"

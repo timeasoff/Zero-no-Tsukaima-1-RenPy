@@ -89,10 +89,10 @@ label ch5_10_date_louise:
     l "Heehee. Since today's performance is the last one, they lent it to me.{#ch5_10_v4733}"
     voice "ch5.10_l_004"
     l "So, let us have dinner. They had the food prepared, too.{#ch5_10_v4734}"
-    $ show_sprites(("l 1", "s 2"))
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch5.10_s_005"
     s "Yeah…{#ch5_10_v8632}"
-    $ show_sprites(("l 2", "s 2"))
+    $ show_sprites(("l 2", "s 1 sad"))
     voice "ch5.10_l_005"
     l "You are so tactless. Escort me properly, will you?{#ch5_10_v4735}"
     $ show_sprites(("l 2", "s 1"))
@@ -134,10 +134,10 @@ label ch5_10_date_siesta:
     s "Huh? Siesta, is something wrong?{#ch5_10_v8647}"
     voice "ch5.10_si_002"
     si "I received my pay for the play today, so I asked Haruna-san and tried to make food from your country.{#ch5_10_v14264}"
-    $ show_sprites(("si 1", "s 2"))
+    $ show_sprites(("si 1", "s 3 happy"))
     voice "ch5.10_s_012"
     s "What? Seriously…{#ch5_10_v8648}"
-    $ show_sprites(("si 2", "s 2"))
+    $ show_sprites(("si 4 sad", "s 3 happy"))
     voice "ch5.10_si_003"
     si "There were many ingredients I could not find or did not understand… Will you try it?{#ch5_10_v14265}"
     voice "ch5.10_s_013"
@@ -217,7 +217,7 @@ label ch5_10_date_kirche:
     $ show_sprites(("k 3", "s 1"))
     voice "ch5.10_k_008"
     k "I had never been surrounded by so many people, so I got nervous.{#ch5_10_v2802}"
-    $ show_sprites(("k 3", "s 2"))
+    $ show_sprites(("k 3", "s 3 sad"))
     voice "ch5.10_s_025"
     s "Really?{#ch5_10_v8697}"
     voice "ch5.10_k_009"
@@ -229,7 +229,7 @@ label ch5_10_date_kirche:
     k "Hey, darling. Shall we perform the climax again?{#ch5_10_v2804}"
     voice "ch5.10_k_011"
     k "On a stage with only the two of us…{#ch5_10_v2805}"
-    $ show_sprites(("k 1", "s 2"))
+    $ show_sprites(("k 1", "s 1 happy"))
     voice "ch5.10_s_027"
     s "Sure, why not.{#ch5_10_v8699}"
     $ show_sprites(("k 1", "s 3"))

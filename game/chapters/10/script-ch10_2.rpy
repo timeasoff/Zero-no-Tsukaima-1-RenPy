@@ -38,7 +38,7 @@ label ch10_2:
     label ch10_451:
         $ show_sprites(("si 1", "l 1"))
         play music t18 fadein 1.0
-        $ fade_fx("classroom2")
+        $ fade_fx("louise_room_night")
         # シエスタ：ミス・ヴァリエール。 / 短い間でしたがお世話になりました。  [voice 15109]
         voice "ch10_si_032"
         si "Miss Varière. / I was in your care for a short time. {#ch10_si_032}"
@@ -64,9 +64,9 @@ label ch10_2:
     # [BGM bgm play=+19 → t18]
     # [BG stage image=+12]
     label ch10_452:
-        $ show_sprites(("si 2", "l 1"))
+        $ show_sprites(("si 1", "l 1"))
         play music t18 fadein 1.0
-        $ show_sprites(("si 2"))
+        $ show_sprites(("si 1"))
         $ show_sprites(("l 1"))
         # サイト：そういえば、シエスタの部屋って。  [voice 13170]
         voice "ch10_s_063"
@@ -137,9 +137,9 @@ label ch10_2:
     # [BGM bgm play=+19 → t18]
     # [BG stage image=+12]
     label ch10_454:
-        $ show_sprites(("si 2", "l 3"))
+        $ show_sprites(("si 1", "l 3"))
         play music t18 fadein 1.0
-        $ show_sprites(("si 2"))
+        $ show_sprites(("si 1"))
         $ show_sprites(("l 3"))
         # サイト：そっか……。 / 部屋が新しくなって良かったよな。  [voice 13174]
         voice "ch10_s_067"
@@ -261,9 +261,9 @@ label ch10_2:
     # [SPRITE lay5 hide] [BG stage hide]
     # [BG stage image=+28]
     label ch10_456:
-        $ fade_fx("nightsky")
+        $ fade_fx("sky_night")
         play music t19 fadein 1.0
-        $ fade_fx("courtyard")
+        $ fade_fx("yard_night")
         $ show_sprites(("s 1"))
         # サイト：……。  [voice 13183]
         voice "ch10_s_076"
@@ -536,8 +536,8 @@ label ch10_2:
     label ch10_461:
         $ fade_fx("sky")
         play music t18 fadein 1.0
-        $ fade_fx("corridor")
-        $ fade_fx("council_room")
+        $ fade_fx("classroom")
+        $ fade_fx("osman_cabinet")
         $ show_sprites(("o 1", "w 1"))
         # サイト：（そして翌日。 / いつものように授業を受けていた休み時間。 / ルイズがひとつの知らせを持ってきた）
         s "(The next day. / During lunch break as usual attending classes. / Louise brought one notice.){#ch10_s_103}"
