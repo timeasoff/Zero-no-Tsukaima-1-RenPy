@@ -1,0 +1,1482 @@
+=== GLOBAL (all chapters incl 90/91) ===
+source voice occurrences: 15730, port mapped voice occurrences: 14567
+GLOBAL missing occurrences: 1163 (unique ids 1163)
+GLOBAL extra occurrences: 0 (unique ids 0)
+port unmapped voice names: 1156
+
+=== GLOBAL MISSING voice ids -> source location ===
+MISSING id=0 (x1) -> src_ch13 scene539 [アキナ] よ、よお、サイト。 | mapped_names=
+MISSING id=53 (x1) -> src_ch1 scene5 [アキナ] ははははははっ。 いつもご苦労だな。 | mapped_names=
+MISSING id=54 (x1) -> src_ch1 scene5 [アキナ] 今日はここまでにしておこう。 とっとと、消火でもしておくんだな。 | mapped_names=
+MISSING id=55 (x1) -> src_ch1 scene5 [アキナ] 目的？ この国のすべてのことわりを破壊することさ！ | mapped_names=
+MISSING id=56 (x1) -> src_ch1 scene5 [アキナ] せいぜい、その時まで、 日々の生活を大切にするんだね。 それじゃ。 | mapped_names=
+MISSING id=930 (x1) -> src_ch9 scene427 [アンリエッタ] わたくしが魔法を使って、 その音を聞こえなくさせているだけです。 | mapped_names=
+MISSING id=1254 (x1) -> src_ch2 scene10 [デルフリンガー] はっはっはー！ 相変わらず尻に敷かれてやがんな、相棒？ | mapped_names=
+MISSING id=1255 (x1) -> src_ch2 scene10 [デルフリンガー] おーおー、仲良しじゃねーか。 いつ、俺っちの出番があるかと思って、 ひやひやしたぜ。 | mapped_names=
+MISSING id=1256 (x1) -> src_ch2 scene10 [デルフリンガー] 魔法使いと使い魔ってのはなぁ、 唯一無二のパートナーなんだからよ。 仲良いのはいいことなんだぜ。 | mapped_names=
+MISSING id=1257 (x1) -> src_ch2 scene10 [デルフリンガー] それに、せっかく貴族の娘っ子が、 相棒のためにオシャレしてくれるって 言ってるんだ。 | mapped_names=
+MISSING id=1258 (x1) -> src_ch2 scene10 [デルフリンガー] 相棒も、せめて優しい言葉のひとつでも かけてやるっていうのが男ってもんだろ？ | mapped_names=
+MISSING id=1259 (x1) -> src_ch2 scene10 [デルフリンガー] おおっ、怖っ！ 相棒、俺っちまた一休みしておくから、 出番が来たら呼んでくれよな！ | mapped_names=
+MISSING id=1260 (x1) -> src_ch2 scene15 [デルフリンガー] へへへっ、やる気だなぁ相棒。 最近暇で暇で刃がなまっちまうかと 思ってたぜ。 | mapped_names=
+MISSING id=1261 (x1) -> src_ch2 scene15 [デルフリンガー] 向こうもそろそろ動くみたいだぜ、相棒。 | mapped_names=
+MISSING id=1262 (x1) -> src_ch2 scene16 [デルフリンガー] おいおい。 逃げられちまったぞ。 | mapped_names=
+MISSING id=1263 (x1) -> src_ch2 scene16 [デルフリンガー] まあ待て、落ち着け。 | mapped_names=
+MISSING id=1264 (x1) -> src_ch2 scene16 [デルフリンガー] 下手に追いかけて、仲間でもいた日にゃ、 返り討ちになる可能性だってあるしな。 ここは、追っ払っただけでよしとしとこうぜ。 | mapped_names=
+MISSING id=1265 (x1) -> src_ch2 scene16 [デルフリンガー] ま、それが常識的な判断だあな。 | mapped_names=
+MISSING id=1266 (x1) -> src_ch2 scene18 [デルフリンガー] ……はぁ。 おーい、生きてるか相棒。 | mapped_names=
+MISSING id=1267 (x1) -> src_ch2 scene32 [デルフリンガー] なんだよ、相棒。 こんな朝っぱらから、俺っちになんの用だい。 | mapped_names=
+MISSING id=1268 (x1) -> src_ch2 scene32 [デルフリンガー] って、なんでえ。 貴族の娘っこの部屋で、村娘と逢い引きかい？ 相棒も相変わらず命知らずだねえ。 | mapped_names=
+MISSING id=1269 (x1) -> src_ch2 scene32 [デルフリンガー] ちぇ、つまらねぇなぁ。 それで？ 実際、なんの用なんだ？ | mapped_names=
+MISSING id=1270 (x1) -> src_ch2 scene32 [デルフリンガー] そりゃ、まあな。 | mapped_names=
+MISSING id=1271 (x1) -> src_ch2 scene32 [デルフリンガー] え？ | mapped_names=
+MISSING id=1272 (x1) -> src_ch2 scene32 [デルフリンガー] なんとまあ。 相変わらず律儀な相棒だねえ。 ま、いいか。 | mapped_names=
+MISSING id=1273 (x1) -> src_ch2 scene32 [デルフリンガー] 貴族の娘っこが、相棒にベッドの使用を 許可したんだよ。 | mapped_names=
+MISSING id=1274 (x1) -> src_ch2 scene32 [デルフリンガー] 隅っこでいいなら一緒にベッドを使わせて あげるってな。 こいつぁ嘘じゃねえ。 | mapped_names=
+MISSING id=1275 (x1) -> src_ch2 scene32 [デルフリンガー] ま、もちろん。 相棒がどんな下心でベッドに入ったのかまでは、 俺の関知するところじゃねえけど。 | mapped_names=
+MISSING id=1461 (x1) -> src_ch2 scene49 [ギーシュ] おや？ ４人そろって、学院長に呼ばれたらしいが、 いったいどうしたんだい？ | mapped_names=
+MISSING id=1462 (x1) -> src_ch2 scene49 [ギーシュ] はっはっは。 相変わらずだなあルイズは。 | mapped_names=
+MISSING id=1463 (x1) -> src_ch2 scene49 [ギーシュ] ところで、例の平民はどこにいるんだい？ このギーシュ。 一度は見てみたいと思ったんだけど。 | mapped_names=
+MISSING id=1464 (x1) -> src_ch2 scene49 [ギーシュ] え、なんで秘密なんだい？ 麗しのモンモランシーがぼくに隠し事をする はずがないじゃないか？ | mapped_names=
+MISSING id=1465 (x1) -> src_ch2 scene49 [ギーシュ] ええ？ ぼくが、きみに何か悪いことをしたのかい！？ | mapped_names=
+MISSING id=1466 (x1) -> src_ch2 scene49 [ギーシュ] えええ！？ みんなして、ぼくが何をしたと言うんだ？ | mapped_names=
+MISSING id=1467 (x1) -> src_ch2 scene49 [ギーシュ] ぼくもだよ。 | mapped_names=
+MISSING id=1468 (x1) -> src_ch2 scene54 [ギーシュ] ふっ、可愛い娘さん。 ぼくの専属の召使いにならないか？ | mapped_names=
+MISSING id=1469 (x1) -> src_ch2 scene54 [ギーシュ] ふふっ、ヤキモチをやいてくれるのかい？ ぼくのモンモランシー。 | mapped_names=
+MISSING id=1470 (x1) -> src_ch2 scene54 [ギーシュ] だが、安心してくれ。 ぼくの心は常にきみを忘れたりはしないから。 | mapped_names=
+MISSING id=1471 (x1) -> src_ch2 scene54 [ギーシュ] 失敬な言い方だな。 ぼくが力を貸してやろうというのに、 その言い方はないだろう。 | mapped_names=
+MISSING id=1472 (x1) -> src_ch2 scene54 [ギーシュ] むむむむむ……。 何だか、屈辱的な言い回しだが、 まぁ、いいだろう……。 | mapped_names=
+MISSING id=1473 (x1) -> src_ch2 scene54 [ギーシュ] 平民を隠し通すなんて、大変なことだろう。 少なくとも、ぼくらの手に負える事態じゃない ような気がするんだが？ | mapped_names=
+MISSING id=1474 (x1) -> src_ch2 scene57 [ギーシュ] でも、サイトと同じニホンってところから 来たのなら、彼女を召喚した主がいるんじゃ ないのか？ | mapped_names=
+MISSING id=1475 (x1) -> src_ch2 scene57 [ギーシュ] ルイズと同じ、召喚した主がいるのかも しれないだろってことだよ。 | mapped_names=
+MISSING id=1476 (x1) -> src_ch2 scene57 [ギーシュ] 襲ってきた連中？ | mapped_names=
+MISSING id=1477 (x1) -> src_ch2 scene59 [ギーシュ] なに、か、体中？ | mapped_names=
+MISSING id=1478 (x1) -> src_ch2 scene59 [ギーシュ] じゃ、じゃあ、モンモランシー、 きみはこの娘の体の隅から隅までをくまなく 見たんだね？ | mapped_names=
+MISSING id=1479 (x1) -> src_ch2 scene59 [ギーシュ] その目で、余すところなく！ | mapped_names=
+MISSING id=1480 (x1) -> src_ch2 scene59 [ギーシュ] むふー。 なんという素敵なシチュエーションじゃないか！ ああ、何故その場にぼくもいなかったのか！ | mapped_names=
+MISSING id=1481 (x1) -> src_ch2 scene60 [ギーシュ] え？ なにがだい？ | mapped_names=
+MISSING id=1591 (x1) -> src_ch2 scene1029 [ハルナ] ふう……。 | mapped_names=
+MISSING id=1592 (x1) -> src_ch2 scene1029 [ハルナ] あ……平賀くん。 | mapped_names=
+MISSING id=1593 (x1) -> src_ch2 scene1029 [ハルナ] ねえ、平賀くん。 | mapped_names=
+MISSING id=1594 (x1) -> src_ch2 scene1029 [ハルナ] 私が何をしてたか、分かる？ | mapped_names=
+MISSING id=1595 (x1) -> src_ch2 scene1030 [ハルナ] そうだね……。 外れじゃない……。 | mapped_names=
+MISSING id=1596 (x1) -> src_ch2 scene1030 [ハルナ] あのね、空を見てたの。 | mapped_names=
+MISSING id=1597 (x1) -> src_ch2 scene1031 [ハルナ] すごい、平賀くんなんで分かったの？ | mapped_names=
+MISSING id=1598 (x1) -> src_ch2 scene1031 [ハルナ] ああ……そうなんだ。 | mapped_names=
+MISSING id=1599 (x1) -> src_ch2 scene1032 [ハルナ] そう、分からないんだ。 | mapped_names=
+MISSING id=1600 (x1) -> src_ch2 scene1032 [ハルナ] あのね、空を見てたの。 | mapped_names=
+MISSING id=1601 (x1) -> src_ch2 scene1032 [ハルナ] そう。 夜空の月を見てたんだ。 | mapped_names=
+MISSING id=1602 (x1) -> src_ch2 scene1033 [ハルナ] ねえ、平賀くん。 この世界には月が２つあるんだね。 | mapped_names=
+MISSING id=1603 (x1) -> src_ch2 scene1033 [ハルナ] 月を見て、それを知ったとき思ったの。 ああ、本当にここは地球じゃないんだ、 別の世界なんだ、って。 | mapped_names=
+MISSING id=1604 (x1) -> src_ch2 scene1033 [ハルナ] そうなんだ……。 | mapped_names=
+MISSING id=1605 (x1) -> src_ch2 scene1033 [ハルナ] うん。 そうだね。 | mapped_names=
+MISSING id=1837 (x1) -> src_ch2 scene1250 [ハルナ] あ……。 | mapped_names=
+MISSING id=1838 (x1) -> src_ch2 scene1250 [ハルナ] ううん、大丈夫。 これくらいなら、特に問題はないみたい。 | mapped_names=
+MISSING id=1839 (x1) -> src_ch2 scene1250 [ハルナ] うん。 | mapped_names=
+MISSING id=1840 (x1) -> src_ch2 scene1250 [ハルナ] え、ええと……。 | mapped_names=
+MISSING id=1841 (x1) -> src_ch2 scene1250 [ハルナ] あ、ごめんなさい。 | mapped_names=
+MISSING id=1842 (x1) -> src_ch2 scene1250 [ハルナ] えと、そんな、平賀くんから。 | mapped_names=
+MISSING id=1843 (x1) -> src_ch2 scene1250 [ハルナ] あ……そ、その……。 たいしたことじゃない、から。 | mapped_names=
+MISSING id=1844 (x1) -> src_ch2 scene1251 [ハルナ] 平賀くん……。 すっかり尻に敷かれちゃって……。 | mapped_names=
+MISSING id=1845 (x1) -> src_ch2 scene1252 [ハルナ] 平賀くん……。 | mapped_names=
+MISSING id=1846 (x1) -> src_ch2 scene1253 [ハルナ] え？ | mapped_names=
+MISSING id=1847 (x1) -> src_ch2 scene1253 [ハルナ] 平賀くん……。 | mapped_names=
+MISSING id=1848 (x1) -> src_ch2 scene1253 [ハルナ] そうです。 ルイズさんの言うとおりです。 | mapped_names=
+MISSING id=1849 (x1) -> src_ch2 scene1253 [ハルナ] はい。 | mapped_names=
+MISSING id=2057 (x1) -> src_ch2 scene34 [ハルナ] はい！？ | mapped_names=
+MISSING id=2058 (x1) -> src_ch2 scene34 [ハルナ] あ、あの、ちょっと待って……。 | mapped_names=
+MISSING id=2059 (x1) -> src_ch2 scene39 [ハルナ] ええと……？ すみません、私はいったい……？ | mapped_names=
+MISSING id=2060 (x1) -> src_ch2 scene39 [ハルナ] あ、そ、そうだったんですか。 すいません、ありがとうございます。 | mapped_names=
+MISSING id=2061 (x1) -> src_ch2 scene39 [ハルナ] は、はい。 私は春奈……『高凪　春奈』と言います。 | mapped_names=
+MISSING id=2062 (x1) -> src_ch2 scene39 [ハルナ] 私のことを知っている？ サイトって、もしかして『平賀　才人』くん？ | mapped_names=
+MISSING id=2063 (x1) -> src_ch2 scene39 [ハルナ] うれしい……。 こんなところで会えるなんて！！ | mapped_names=
+MISSING id=2064 (x1) -> src_ch2 scene39 [ハルナ] はい。 平賀くんと同じクラスで、 クラスの委員長をやってました。 | mapped_names=
+MISSING id=2065 (x1) -> src_ch2 scene39 [ハルナ] どう……と言われましても……。 普通に過ごしていたある日突然、 目の前に丸い鏡のようなものが現れて……。 | mapped_names=
+MISSING id=2066 (x1) -> src_ch2 scene39 [ハルナ] それに触れたとたん、 こっちの世界に来ちゃったみたいで。 | mapped_names=
+MISSING id=2067 (x1) -> src_ch2 scene39 [ハルナ] ここがどこかも分からないし途方に暮れていた ところを、たまたま通りかかった見知らぬ女性 に助けてもらったんですけど。 | mapped_names=
+MISSING id=2068 (x1) -> src_ch2 scene39 [ハルナ] 鍵のかかった部屋に入れられて、 そのまま閉じこめられちゃって。 | mapped_names=
+MISSING id=2069 (x1) -> src_ch2 scene39 [ハルナ] ずっと閉じ込められたままだったんで、 なんとか隙を見て逃げ出したんです。 だけど……。 | mapped_names=
+MISSING id=2070 (x1) -> src_ch2 scene39 [ハルナ] は、はい。 | mapped_names=
+MISSING id=2071 (x1) -> src_ch2 scene39 [ハルナ] うっ……。 平賀くんっ！ | mapped_names=
+MISSING id=2072 (x1) -> src_ch2 scene40 [ハルナ] 使い魔？ 使い魔ってなんですか？ 平賀くんはれっきとした人間です！ | mapped_names=
+MISSING id=2073 (x1) -> src_ch2 scene40 [ハルナ] それを使い魔呼ばわりだなんて、 あなたこそ何者ですか！？ | mapped_names=
+MISSING id=2074 (x1) -> src_ch2 scene40 [ハルナ] ……それは分かりました。 | mapped_names=
+MISSING id=2075 (x1) -> src_ch2 scene40 [ハルナ] 分かりましたけど。 あなたに、私が平賀くんに抱きつくのを 邪魔する権利はありません！ | mapped_names=
+MISSING id=2076 (x1) -> src_ch2 scene40 [ハルナ] 平賀くんは、私がこの世界に来てから 初めて会った、ただ１人の知り合いなんです。 再会を喜んで、なんでいけないんですか！？ | mapped_names=
+MISSING id=2077 (x1) -> src_ch2 scene40 [ハルナ] 抱きつくことのなにがいけないんですか？ 自分の使い魔に誰かが抱きついただけで そんなに怒るなんて、変です！ | mapped_names=
+MISSING id=2078 (x1) -> src_ch2 scene40 [ハルナ] それに私のことは春奈と呼んで くれていいですよ、平賀くん。 | mapped_names=
+MISSING id=2079 (x1) -> src_ch2 scene41 [ハルナ] いやっ！ せっかく平賀くんと会えたのに……！ | mapped_names=
+MISSING id=2080 (x1) -> src_ch2 scene42 [ハルナ] 平賀くん……っ。 | mapped_names=
+MISSING id=2081 (x1) -> src_ch2 scene54 [ハルナ] え、えっと……。 | mapped_names=
+MISSING id=2082 (x1) -> src_ch2 scene57 [ハルナ] ありがとう、平賀くん。 | mapped_names=
+MISSING id=2083 (x1) -> src_ch2 scene60 [ハルナ] うん……、ありがとう、平賀くん。 平賀くんがいてくれるだけで、 私とっても心強いわ。 | mapped_names=
+MISSING id=2730 (x1) -> src_ch2 scene1024 [キュルケ] あら、ダーリンじゃない。 なあに？ デートのお誘い？ | mapped_names=
+MISSING id=2731 (x1) -> src_ch2 scene1024 [キュルケ] もう、煮え切らないダーリンも素敵。 分かったわ！ 今すぐでかけましょう！ | mapped_names=
+MISSING id=2732 (x1) -> src_ch2 scene1024 [キュルケ] それじゃあどこに行こうかしら？ | mapped_names=
+MISSING id=2733 (x1) -> src_ch2 scene1024 [キュルケ] あら、そうなの？ | mapped_names=
+MISSING id=2734 (x1) -> src_ch2 scene1024 [キュルケ] あらら、それは可哀相な話ねえ。 じゃ、今日はあたしが案内してあげよっかな。 | mapped_names=
+MISSING id=2735 (x1) -> src_ch2 scene1024 [キュルケ] 残念。 今日は連れがいるのよ。 また今度ね。 | mapped_names=
+MISSING id=2736 (x1) -> src_ch2 scene1024 [キュルケ] 行きましょ。 | mapped_names=
+MISSING id=2737 (x1) -> src_ch2 scene1024 [キュルケ] ほら、この辺の露店は、 結構いいアクセサリーを扱ってるのよ。 | mapped_names=
+MISSING id=2738 (x1) -> src_ch2 scene1024 [キュルケ] あら、それは光栄ね。 次に巡り会えたとき、ご一緒できたらいいわね。 | mapped_names=
+MISSING id=2739 (x1) -> src_ch2 scene1024 [キュルケ] 行きましょ。 | mapped_names=
+MISSING id=2740 (x1) -> src_ch2 scene1024 [キュルケ] あっちは酒場、この辺の店は昼の間は 普通の飲み物を出すの。 結構いい感じのところもあるわ。 | mapped_names=
+MISSING id=2741 (x1) -> src_ch2 scene1024 [キュルケ] あら、ありがとう。 でも、日の高いうちはお酒は控えてるの。 じゃあね。 | mapped_names=
+MISSING id=2742 (x1) -> src_ch2 scene1024 [キュルケ] 行きましょ。 | mapped_names=
+MISSING id=2743 (x1) -> src_ch2 scene1024 [キュルケ] ふふ、褒め言葉ととっておくわね。 | mapped_names=
+MISSING id=2744 (x1) -> src_ch2 scene1025 [キュルケ] あら、ダーリン。 やっと、あたしを落とす気になったの？ | mapped_names=
+MISSING id=2745 (x1) -> src_ch2 scene1025 [キュルケ] なんだ、残念。 でも、まあ教えてあげてもいいか。 | mapped_names=
+MISSING id=2746 (x1) -> src_ch2 scene1025 [キュルケ] 特別にどんなタイプ……、 って決まってるわけじゃないわね。 しいてあげるなら、たったひとつ。 | mapped_names=
+MISSING id=2747 (x1) -> src_ch2 scene1025 [キュルケ] あたしを惚れさせる男。 それくらいじゃないと、興味がないのよねー。 | mapped_names=
+MISSING id=2748 (x1) -> src_ch2 scene1026 [キュルケ] なに、それ。 あたしが本気で惚れたりしないと思ってるの？ | mapped_names=
+MISSING id=2749 (x1) -> src_ch2 scene1026 [キュルケ] 好きだと言ってくる殿方の相手をしてるときは、 いつも本気よ。 | mapped_names=
+MISSING id=2750 (x1) -> src_ch2 scene1026 [キュルケ] そりゃあね。 あたしが惚れるくらいの男でなければ、 はなから相手になんてならないわ。 | mapped_names=
+MISSING id=2751 (x1) -> src_ch2 scene1026 [キュルケ] そういうものよ。 | mapped_names=
+MISSING id=2752 (x1) -> src_ch2 scene1027 [キュルケ] あら、気になる？ | mapped_names=
+MISSING id=2753 (x1) -> src_ch2 scene1027 [キュルケ] そうね、好きよ。 大好きね。 | mapped_names=
+MISSING id=2754 (x1) -> src_ch2 scene1027 [キュルケ] やあねえ、あたしはいつでも本気よ？ もちろん、ダーリンの気持ち次第だけどね。 | mapped_names=
+MISSING id=2755 (x1) -> src_ch2 scene1028 [キュルケ] それより、今度はあっちの店に 行ってみましょ。 割といい感じの洋服屋があるのよ。 | mapped_names=
+MISSING id=2901 (x1) -> src_ch2 scene1245 [キュルケ] あら、ダーリン？ 鍵は掛けてないわよ。 入るんだったらどうぞ。 | mapped_names=
+MISSING id=2902 (x1) -> src_ch2 scene1245 [キュルケ] いらっしゃい。 珍しいわね、どうしたの？ | mapped_names=
+MISSING id=2903 (x1) -> src_ch2 scene1245 [キュルケ] え？ なに！？ | mapped_names=
+MISSING id=2904 (x1) -> src_ch2 scene1245 [キュルケ] え？ この格好がどうかした？ | mapped_names=
+MISSING id=2905 (x1) -> src_ch2 scene1246 [キュルケ] あら、どうしちゃったのよダーリン。 いきなり目をつぶっちゃって。 | mapped_names=
+MISSING id=2906 (x1) -> src_ch2 scene1246 [キュルケ] あら、そんなこと気にしなくていいのに。 どうせ、部屋にいるときはこのままだし。 | mapped_names=
+MISSING id=2907 (x1) -> src_ch2 scene1246 [キュルケ] あ、もしかして興奮した？ | mapped_names=
+MISSING id=2908 (x1) -> src_ch2 scene1246 [キュルケ] 後って……ああ、ルイズにばれると怖いのね。 | mapped_names=
+MISSING id=2909 (x1) -> src_ch2 scene1246 [キュルケ] ま、いいわ。 それより、いつまで目をつぶってるの？ | mapped_names=
+MISSING id=2910 (x1) -> src_ch2 scene1246 [キュルケ] えい。 | mapped_names=
+MISSING id=2911 (x1) -> src_ch2 scene1246 [キュルケ] うふふ、これでも目を開けないつもりかしら？ | mapped_names=
+MISSING id=2912 (x1) -> src_ch2 scene1247 [キュルケ] ……ふふん？ | mapped_names=
+MISSING id=2913 (x1) -> src_ch2 scene1247 [キュルケ] ふふっ、どうかしら？ 興奮する？ | mapped_names=
+MISSING id=2914 (x1) -> src_ch2 scene1247 [キュルケ] あらん、正直ねえ。 | mapped_names=
+MISSING id=2915 (x1) -> src_ch2 scene1247 [キュルケ] それじゃ、もっと近くで観察してみる？ | mapped_names=
+MISSING id=2916 (x1) -> src_ch2 scene1247 [キュルケ] いやねぇ、冗談よダーリン。 今日はお互いの気持ちを高めるだけに しましょ？ | mapped_names=
+MISSING id=2917 (x1) -> src_ch2 scene1248 [キュルケ] なによー、いいじゃないこれくらい。 | mapped_names=
+MISSING id=2918 (x1) -> src_ch2 scene1248 [キュルケ] いやよ、だって暑いんだもん。 | mapped_names=
+MISSING id=2919 (x1) -> src_ch2 scene1248 [キュルケ] そういうものなの！ | mapped_names=
+MISSING id=2920 (x1) -> src_ch2 scene1249 [キュルケ] もう、ウブなダーリンも素敵。 また、来てね。 | mapped_names=
+MISSING id=3106 (x1) -> src_ch2 scene34 [キュルケ] もう、ダーリン。 女性にいっぺんに質問するなんて、 ぜんぜんダメよ。 | mapped_names=
+MISSING id=3107 (x1) -> src_ch2 scene34 [キュルケ] もっと優しく。 男性が優雅に女性をリードしてあげないとね。 | mapped_names=
+MISSING id=3108 (x1) -> src_ch2 scene34 [キュルケ] やだ、あたしだけじゃないわよ？ ほら。 | mapped_names=
+MISSING id=3109 (x1) -> src_ch2 scene35 [キュルケ] あら、別に大した理由はないわ。 | mapped_names=
+MISSING id=3110 (x1) -> src_ch2 scene35 [キュルケ] あなたとルイズがなにやら面白いことを やってるらしいって聞いたから、 見に来てただけよ。 | mapped_names=
+MISSING id=3111 (x1) -> src_ch2 scene35 [キュルケ] まあまあ。 事情は知らないけど、なにやら楽しい ことになってるようじゃない？ | mapped_names=
+MISSING id=3112 (x1) -> src_ch2 scene37 [キュルケ] まあまあ。 事情は知らないけど、なにやら楽しいことに なってるようじゃない？ | mapped_names=
+MISSING id=3113 (x1) -> src_ch2 scene38 [キュルケ] まあ、いいじゃない。 話によっては、あたし達も手を貸すわよ。 | mapped_names=
+MISSING id=3114 (x1) -> src_ch2 scene39 [キュルケ] その人がこの娘を召喚した魔法使いだろうと、 普通は考えるところなんだけど。 ちょっと確信はないわねえ。 | mapped_names=
+MISSING id=3115 (x1) -> src_ch2 scene40 [キュルケ] ま、普通、人間を使い魔にしてるなんて 思わないわよねえ。 | mapped_names=
+MISSING id=3116 (x1) -> src_ch2 scene40 [キュルケ] そうね、それは正論だわ。 別にダーリンに誰が抱きついてもいいはずよね！ | mapped_names=
+MISSING id=3117 (x1) -> src_ch2 scene40 [キュルケ] ほーら、こんな風に。 | mapped_names=
+MISSING id=3118 (x1) -> src_ch2 scene41 [キュルケ] おほほ、離れられるものなら離れて ご覧なさーい。 ほおら、ほら。 | mapped_names=
+MISSING id=3119 (x1) -> src_ch2 scene42 [キュルケ] ヴァリエール。 あなたの負けね。 今からじゃ抱きつく隙間もないわよ。 | mapped_names=
+MISSING id=3120 (x1) -> src_ch2 scene44 [キュルケ] あ、あたしは見学で。 | mapped_names=
+MISSING id=3121 (x1) -> src_ch2 scene46 [キュルケ] え、あたしの部屋？ | mapped_names=
+MISSING id=3122 (x1) -> src_ch2 scene46 [キュルケ] んー、別に悪くはないけど、 その娘にはちょっと刺激が強いんじゃない？ | mapped_names=
+MISSING id=3123 (x1) -> src_ch2 scene46 [キュルケ] え？ どうしたの、タバサ。 | mapped_names=
+MISSING id=3124 (x1) -> src_ch2 scene46 [キュルケ] あ、そうか。 ごめんなさい。 やっぱりあたしの部屋はまずいわ。 | mapped_names=
+MISSING id=3125 (x1) -> src_ch2 scene46 [キュルケ] あたしの部屋より、 ルイズの部屋の方がこの娘も喜ぶわよねえ？ | mapped_names=
+MISSING id=3126 (x1) -> src_ch2 scene46 [キュルケ] いいの、いいの。 あんたの部屋を壊したの、ルイズだものねえ。 責任とらなきゃいけないわよね。 | mapped_names=
+MISSING id=3127 (x1) -> src_ch2 scene46 [キュルケ] ふふふ、甘いわよルイズ。 このあたしが、あんたの嫌がりそうなことを 前にやめると思う？ | mapped_names=
+MISSING id=3128 (x1) -> src_ch2 scene46 [キュルケ] そういうことで、頑張りなさいよー。 | mapped_names=
+MISSING id=3129 (x1) -> src_ch2 scene49 [キュルケ] そうそう。 ルイズがうっかり、魔法で平民の部屋を 壊しちゃっただけよ。 | mapped_names=
+MISSING id=3130 (x1) -> src_ch2 scene49 [キュルケ] 分かったわ。 | mapped_names=
+MISSING id=3131 (x1) -> src_ch2 scene54 [キュルケ] ええ、集まったわよ。 | mapped_names=
+MISSING id=3132 (x1) -> src_ch2 scene54 [キュルケ] はいはい。 騒ぎもそこまで。 | mapped_names=
+MISSING id=3133 (x1) -> src_ch2 scene54 [キュルケ] まず、どこに居てもらうか……、 それが問題になりそうね。 | mapped_names=
+MISSING id=3134 (x1) -> src_ch2 scene57 [キュルケ] ふーん……。 | mapped_names=
+MISSING id=3135 (x1) -> src_ch2 scene57 [キュルケ] ねぇ、ルイズ？ あなたもしかして、嫉妬してるわけ？ | mapped_names=
+MISSING id=3136 (x1) -> src_ch2 scene57 [キュルケ] サイトが彼女にご執心だから、 そのまま追い出そうとしてるの？ | mapped_names=
+MISSING id=3137 (x1) -> src_ch2 scene57 [キュルケ] だって、かくまうったって この先ずっとってわけじゃないんでしょ？ | mapped_names=
+MISSING id=3138 (x1) -> src_ch2 scene57 [キュルケ] なのにそこまで必死になってるのは、 嫉妬以外なにものでもないじゃない！ | mapped_names=
+MISSING id=3139 (x1) -> src_ch2 scene57 [キュルケ] じゃあ、いいじゃない。 当分の間でいいんでしょ、かくまってあげれば？ | mapped_names=
+MISSING id=3140 (x1) -> src_ch2 scene57 [キュルケ] 決まりね。 | mapped_names=
+MISSING id=3141 (x1) -> src_ch2 scene57 [キュルケ] 確かにそれはいえるかも。 その場合、ダーリンのような特殊能力を 持っている可能性もあるわね。 | mapped_names=
+MISSING id=3142 (x1) -> src_ch2 scene58 [キュルケ] 例えば、召喚されたけど契約を交わす前に 逃げ出したとか、そういう可能性だって あるわけよ。 | mapped_names=
+MISSING id=3143 (x1) -> src_ch2 scene60 [キュルケ] へええ。 これから面白いことになりそうじゃない。 | mapped_names=
+MISSING id=3144 (x1) -> src_ch2 scene60 [キュルケ] いいえ、こっちの話。 | mapped_names=
+MISSING id=3930 (x1) -> src_ch2 scene11 [魔導士] ここにいたか。 | mapped_names=
+MISSING id=3931 (x1) -> src_ch2 scene11 [魔導士] その娘を渡してもらおう。 | mapped_names=
+MISSING id=3932 (x1) -> src_ch2 scene11 [魔導士] 貴様らが知る必要はない。 黙ってここから立ち去れば、 命までは奪わんでおいてやる。 | mapped_names=
+MISSING id=3933 (x1) -> src_ch2 scene15 [魔導士] ふん……愚かな。 平民ごときが、我らを邪魔だてする気か。 ならば、それ相応の報いを受けてもらおう。 | mapped_names=
+MISSING id=3934 (x1) -> src_ch2 scene16 [魔導士] こんな小娘と平民に苦戦するとは……。 引き上げるぞ！ | mapped_names=
+MISSING id=3956 (x1) -> src_ch2 scene1234 [モンモランシー] あら？ こんなところで何をやってるの？ | mapped_names=
+MISSING id=3957 (x1) -> src_ch2 scene1234 [モンモランシー] 今の微妙な間が気になるけど、まあいいわ。 こんな時間にどうしたの？ また、ルイズが騒ぎ出すわよ。 | mapped_names=
+MISSING id=3958 (x1) -> src_ch2 scene1234 [モンモランシー] ふーん。 | mapped_names=
+MISSING id=3959 (x1) -> src_ch2 scene1234 [モンモランシー] 別に、あなたがそこまで頭を下げることじゃ ないでしょ。 | mapped_names=
+MISSING id=3960 (x1) -> src_ch2 scene1234 [モンモランシー] 平民だろうが、貴族だろうが、 あたしは、病人を見捨てたりはしないわ。 | mapped_names=
+MISSING id=3961 (x1) -> src_ch2 scene1234 [モンモランシー] あら～？ | mapped_names=
+MISSING id=3962 (x1) -> src_ch2 scene1234 [モンモランシー] サイト。 あなた……もしかして、 あの娘に惚れた？ | mapped_names=
+MISSING id=3963 (x1) -> src_ch2 scene1235 [モンモランシー] あら、違うの？ あたしのカンは結構当たるんだけどなぁ……。 それともルイズのことが好きとか？ | mapped_names=
+MISSING id=3964 (x1) -> src_ch2 scene1235 [モンモランシー] あら、じゃあ、 あのメイド？ | mapped_names=
+MISSING id=3965 (x1) -> src_ch2 scene1236 [モンモランシー] 本当に偶然なのかしらねえ？ 実は示し合わせて、 学院に引き入れるためのお芝居……とか？ | mapped_names=
+MISSING id=3966 (x1) -> src_ch2 scene1236 [モンモランシー] ふーん？ | mapped_names=
+MISSING id=3967 (x1) -> src_ch2 scene1237 [モンモランシー] あら、本当にそうだったの？ ちょっとカマをかけてみただけだったのに……。 | mapped_names=
+MISSING id=3968 (x1) -> src_ch2 scene1237 [モンモランシー] あらあらあら、本当かしら？ | mapped_names=
+MISSING id=3969 (x1) -> src_ch2 scene1238 [モンモランシー] ふっふーん。 そうね、今日はこれ以上追求しないことに しておくわ。 | mapped_names=
+MISSING id=3970 (x1) -> src_ch2 scene1238 [モンモランシー] 細かいことは気にしないで。 わたし、こう見えても口は固いのよ？ | mapped_names=
+MISSING id=3971 (x1) -> src_ch2 scene1238 [モンモランシー] あの娘のことも、ちゃんと黙っておくから。 それは安心してちょうだいな。 | mapped_names=
+MISSING id=3972 (x1) -> src_ch2 scene1238 [モンモランシー] はいはい。 それじゃあ、わたしは部屋に戻るわ。 おやすみなさいね。 | mapped_names=
+MISSING id=4024 (x1) -> src_ch2 scene20 [モンモランシー] サイト、落ち着きなさい。 軽く診察したけど、特に異常はないわ。 単に疲労がたまってるだけだと思うの。 | mapped_names=
+MISSING id=4025 (x1) -> src_ch2 scene20 [モンモランシー] このまま寝かせておけばいいんじゃないかしら。 | mapped_names=
+MISSING id=4026 (x1) -> src_ch2 scene20 [モンモランシー] わたしの名前はモンモランシー！ 勝手に変な省略しないでって言ってるでしょ。 | mapped_names=
+MISSING id=4027 (x1) -> src_ch2 scene20 [モンモランシー] どういたしまして。 わたしが引き受ける義理なんてないんだけど、 病人を見捨てる真似なんてできないしね。 | mapped_names=
+MISSING id=4028 (x1) -> src_ch2 scene20 [モンモランシー] でも、この娘。 学院じゃ見ない顔よね。 いったいどこの平民を拾ってきたの？ | mapped_names=
+MISSING id=4029 (x1) -> src_ch2 scene20 [モンモランシー] え、じゃないわよ。 わたしだって、学院で働いてる 平民の顔くらいはだいたい覚えてるつもりよ。 | mapped_names=
+MISSING id=4030 (x1) -> src_ch2 scene20 [モンモランシー] ねぇ……サイト。 この娘、いったいどこから連れてきたの？ | mapped_names=
+MISSING id=4031 (x1) -> src_ch2 scene21 [モンモランシー] ふーん。 まあ、確かにひどく疲れてるようだし、 そういうことなら仕方ないわね。 | mapped_names=
+MISSING id=4032 (x1) -> src_ch2 scene22 [モンモランシー] ふーん。 まあ、確かに目の色とかそっくりだし、 親戚ってことならしょうがないわね。 | mapped_names=
+MISSING id=4033 (x1) -> src_ch2 scene23 [モンモランシー] そうなの？ でも、平民をいきなり連れてくるなんて、 非常識ね。 | mapped_names=
+MISSING id=4034 (x1) -> src_ch2 scene23 [モンモランシー] ……。 ま、そういうことにしておいてあげましょ。 | mapped_names=
+MISSING id=4035 (x1) -> src_ch2 scene24 [モンモランシー] とりあえず、当分はこのまま寝かせてあげて。 容態が変わることはまずないと思うけど、 なにかあったら知らせてね。 | mapped_names=
+MISSING id=4036 (x1) -> src_ch2 scene24 [モンモランシー] だから！ わたしはモンモランシーだってば！ | mapped_names=
+MISSING id=4037 (x1) -> src_ch2 scene24 [モンモランシー] なあに？ | mapped_names=
+MISSING id=4038 (x1) -> src_ch2 scene24 [モンモランシー] 秘密？ なんで、わたしがあなたに約束をしなくちゃ ならないのよ！ | mapped_names=
+MISSING id=4039 (x1) -> src_ch2 scene24 [モンモランシー] ……まあ、いいわ。 約束してあげる。 じゃ、わたしは部屋に戻るわね。 | mapped_names=
+MISSING id=4040 (x1) -> src_ch2 scene34 [モンモランシー] ええと……。 ああ、そうそう。 彼女、元気になってるみたいね。 | mapped_names=
+MISSING id=4041 (x1) -> src_ch2 scene35 [モンモランシー] ……おほほほほ。 | mapped_names=
+MISSING id=4042 (x1) -> src_ch2 scene37 [モンモランシー] ……ほほほ。 | mapped_names=
+MISSING id=4043 (x1) -> src_ch2 scene38 [モンモランシー] ……ほほほ。 | mapped_names=
+MISSING id=4044 (x1) -> src_ch2 scene39 [モンモランシー] 疲れてるようだったんで、 そのまま休ませるように言っただけよ。 それ以上はなにもしてないわ。 | mapped_names=
+MISSING id=4045 (x1) -> src_ch2 scene44 [モンモランシー] ……。 | mapped_names=
+MISSING id=4046 (x1) -> src_ch2 scene44 [モンモランシー] は、はい。 | mapped_names=
+MISSING id=4047 (x1) -> src_ch2 scene49 [モンモランシー] ……。 | mapped_names=
+MISSING id=4048 (x1) -> src_ch2 scene49 [モンモランシー] な、なにかしら？ | mapped_names=
+MISSING id=4049 (x1) -> src_ch2 scene49 [モンモランシー] ……いえ、別に。 ちょっと首の体操をしてるだけよ。 | mapped_names=
+MISSING id=4050 (x1) -> src_ch2 scene49 [モンモランシー] あ、あはは……。 ごめんなさい、つい。 | mapped_names=
+MISSING id=4051 (x1) -> src_ch2 scene49 [モンモランシー] ……ごめんなさい、ルイズ。 今初めて話しちゃったことを後悔したわ、 わたし。 | mapped_names=
+MISSING id=4052 (x1) -> src_ch2 scene49 [モンモランシー] まぁ、それはおいておいて。 後でもう一度、彼女の様子を見に行きましょ。 そろそろ検査の必要もあるしね。 | mapped_names=
+MISSING id=4053 (x1) -> src_ch2 scene49 [モンモランシー] わたしは構わないわ。 | mapped_names=
+MISSING id=4054 (x1) -> src_ch2 scene54 [モンモランシー] ギーシュ！ あなた、また見境なく色目を使って！ | mapped_names=
+MISSING id=4055 (x1) -> src_ch2 scene54 [モンモランシー] わたしのことを忘れないだけで、 すぐ他の娘にふらふらと目移りするでしょ！ どこが安心できるのよ。 | mapped_names=
+MISSING id=4056 (x1) -> src_ch2 scene57 [モンモランシー] あ、それについては一応調べたわ。 彼女には、使い魔の契約の証である紋章が どこにも現れていないの。 | mapped_names=
+MISSING id=4057 (x1) -> src_ch2 scene57 [モンモランシー] ええ。 それは確かよ。 | mapped_names=
+MISSING id=4058 (x1) -> src_ch2 scene58 [モンモランシー] その可能性もあるんじゃないかってこと。 少なくとも、彼女は契約された 使い魔じゃないわ。 | mapped_names=
+MISSING id=4059 (x1) -> src_ch2 scene59 [モンモランシー] 失礼ね。 ちゃんと見たわよ、体中。 でも、紋章はどこにもなかったわ。 | mapped_names=
+MISSING id=4060 (x1) -> src_ch2 scene59 [モンモランシー] え、ええ……。 | mapped_names=
+MISSING id=4061 (x1) -> src_ch2 scene59 [モンモランシー] あなたがいたら、部屋から叩き出してるわよ！ | mapped_names=
+MISSING id=4227 (x1) -> src_ch18 scene675 [味方Ａ] は。 | mapped_names=ch17_soldier_002
+MISSING id=4281 (x1) -> src_ch2 scene1024 [男Ａ] おっ、そこのお姉さん、きれいだね。 どう、俺とそこの茶房で……。 | mapped_names=
+MISSING id=4282 (x1) -> src_ch2 scene1024 [男Ａ] え……あ、ちょっと……。 | mapped_names=
+MISSING id=4283 (x1) -> src_ch1 scene5 [兵士Ａ] どこで爆発だ！ | mapped_names=
+MISSING id=4284 (x1) -> src_ch1 scene5 [兵士Ａ] はやく消火班をまわせ。 これ以上被害を増やすな！ | mapped_names=
+MISSING id=4285 (x1) -> src_ch1 scene5 [兵士Ａ] どこだ！ | mapped_names=
+MISSING id=4286 (x1) -> src_ch1 scene5 [兵士Ａ] 貴様、何が目的だ！ | mapped_names=
+MISSING id=4287 (x1) -> src_ch1 scene5 [兵士Ａ] な……！ | mapped_names=
+MISSING id=4288 (x1) -> src_ch1 scene5 [兵士Ａ] お、追え。 今すぐに捕まえろ！ | mapped_names=
+MISSING id=4289 (x1) -> src_ch2 scene1024 [男Ｂ] おお、そこのお嬢さん。 私の指輪が、あなたと共にいたいと 囁いておりますよ。 | mapped_names=
+MISSING id=4290 (x1) -> src_ch2 scene1024 [男Ｂ] おお、なんとつれない……。 | mapped_names=
+MISSING id=4291 (x1) -> src_ch1 scene5 [兵士Ｂ] は、大通りに面した通りで数回、 爆薬による爆発が確認されています。 | mapped_names=
+MISSING id=4292 (x1) -> src_ch1 scene5 [兵士Ｂ] はっ！ | mapped_names=
+MISSING id=4293 (x1) -> src_ch1 scene5 [兵士Ｂ] 隊長、あの屋敷の上にいます。 | mapped_names=
+MISSING id=4294 (x1) -> src_ch1 scene5 [兵士Ｂ] き、消えた。 | mapped_names=
+MISSING id=4295 (x1) -> src_ch1 scene5 [兵士Ｂ] はっ！ | mapped_names=
+MISSING id=4296 (x1) -> src_ch2 scene1024 [男Ｃ] よ、べっぴんさんだねい。 どうだい、俺とあそこで一杯やるってなあ。 お姉ちゃん、おごるぜ。 | mapped_names=
+MISSING id=4297 (x1) -> src_ch2 scene1024 [男Ｃ] お、おい……。 | mapped_names=
+MISSING id=4371 (x1) -> src_ch2 scene44 [オスマン] で？ いったい何があったのかね？ | mapped_names=
+MISSING id=4372 (x1) -> src_ch2 scene44 [オスマン] 離れとはいえ、 部屋がひとつ全壊状態というのは、 ただごとではないのぅ。 | mapped_names=
+MISSING id=4373 (x1) -> src_ch2 scene44 [オスマン] 黙っていては分からんのだがのぅ。 | mapped_names=
+MISSING id=4374 (x1) -> src_ch2 scene44 [オスマン] 部屋の惨状からすると……。 そうじゃの……。 何が起きたのかな、ミス・ヴァリエール？ | mapped_names=
+MISSING id=4375 (x1) -> src_ch2 scene44 [オスマン] ふうむ……実験か。 君達も、それに参加していたと申すのじゃな？ | mapped_names=
+MISSING id=4376 (x1) -> src_ch2 scene44 [オスマン] ああ……。 場所の提供者になってしまったことに ついては無理に説明せんでもよい。 | mapped_names=
+MISSING id=4377 (x1) -> src_ch2 scene44 [オスマン] いったいどんな実験をしていたのか、 実に興味深いんじゃが……。 | mapped_names=
+MISSING id=4378 (x1) -> src_ch2 scene44 [オスマン] しかし、校舎ならまだしも平民の私室を 壊すのは、感心せんのぅ。 | mapped_names=
+MISSING id=4379 (x1) -> src_ch2 scene44 [オスマン] まあよい。 魔法の実験なら、生徒の本分でもある。 | mapped_names=
+MISSING id=4380 (x1) -> src_ch2 scene44 [オスマン] 部屋の修理費については、学院で面倒を見よう。 以後、気をつけるように。 | mapped_names=
+MISSING id=4381 (x1) -> src_ch2 scene44 [オスマン] ふむ？ そうじゃの……。 そこまでは考えてなかったわい。 | mapped_names=
+MISSING id=4382 (x1) -> src_ch2 scene45 [オスマン] そこまでにしなさい。 ミス・ヴァリエール。 | mapped_names=
+MISSING id=4383 (x1) -> src_ch2 scene45 [オスマン] 彼女は行くところがなくて困っておる。 修理が終わるまでは、きみが面倒を見るように。 | mapped_names=
+MISSING id=4384 (x1) -> src_ch2 scene45 [オスマン] まぁ、修理が終わるまでの、 補習と思いなさい。 | mapped_names=
+MISSING id=4385 (x1) -> src_ch2 scene46 [オスマン] そこまでにしなさい。 ミス・ヴァリエール。 | mapped_names=
+MISSING id=4386 (x1) -> src_ch2 scene46 [オスマン] 彼女は行くところがなくて困っておる。 修理が終わるまでは、きみが面倒を見るように。 | mapped_names=
+MISSING id=4387 (x1) -> src_ch2 scene46 [オスマン] まぁ、修理が終わるまでの、 補習と思いなさい。 | mapped_names=
+MISSING id=4388 (x1) -> src_ch2 scene47 [オスマン] ふむ。 そうじゃのう……。 | mapped_names=
+MISSING id=4389 (x1) -> src_ch2 scene47 [オスマン] わしが決めてよいのか？ | mapped_names=
+MISSING id=4390 (x1) -> src_ch2 scene47 [オスマン] ミス・ヴァリエール。 修理が終わるまで、きみの部屋で 彼女の世話をするように。 | mapped_names=
+MISSING id=4391 (x1) -> src_ch2 scene47 [オスマン] ん？ なにか問題があるかの？ | mapped_names=
+MISSING id=4392 (x1) -> src_ch2 scene47 [オスマン] まぁ、修理が終わるまでの、 補習と思いなさい。 | mapped_names=
+MISSING id=4641 (x1) -> src_ch2 scene1009 [ルイズ] なに？ なにか用？ | mapped_names=
+MISSING id=4642 (x1) -> src_ch2 scene1009 [ルイズ] なに？ どうしたのよ。 そんなところで固まって。 | mapped_names=
+MISSING id=4643 (x1) -> src_ch2 scene1009 [ルイズ] ちょっと、サイト！ | mapped_names=
+MISSING id=4644 (x1) -> src_ch2 scene1009 [ルイズ] なに？ じゃないわよ。 なにか言うことはないの？ | mapped_names=
+MISSING id=4645 (x1) -> src_ch2 scene1009 [ルイズ] もう！ | mapped_names=
+MISSING id=4646 (x1) -> src_ch2 scene1009 [ルイズ] 使い魔だったら、ご主人様がいつもと 違った格好してるって気づいたら、 何か意見くらい言いなさいよね！ | mapped_names=
+MISSING id=4647 (x1) -> src_ch2 scene1010 [ルイズ] え？ な、なによ急に……。 | mapped_names=
+MISSING id=4648 (x1) -> src_ch2 scene1010 [ルイズ] しょ、正直に……？ そ、そうなの。 あ……ありがとう。 | mapped_names=
+MISSING id=4649 (x1) -> src_ch2 scene1010 [ルイズ] う……、いいのっ！ あんたは黙ってなさい！ | mapped_names=
+MISSING id=4650 (x1) -> src_ch2 scene1011 [ルイズ] なによそれ！ わたしがこういう服を着ちゃ、 似合わないってこと！？ | mapped_names=
+MISSING id=4651 (x1) -> src_ch2 scene1011 [ルイズ] え、ええと……？ | mapped_names=
+MISSING id=4652 (x1) -> src_ch2 scene1011 [ルイズ] つまり、普段のわたしっぽくないって 言いたいわけ！？ | mapped_names=
+MISSING id=4653 (x1) -> src_ch2 scene1011 [ルイズ] せっかく、新しい服を見せてあげたのに、 そういうことしか言えないの、あんたは！ | mapped_names=
+MISSING id=4654 (x1) -> src_ch2 scene1012 [ルイズ] ……は？ | mapped_names=
+MISSING id=4655 (x1) -> src_ch2 scene1012 [ルイズ] な、なにかあるでしょ。 可愛いとか、きれいとか、似合ってるとか、 そういうのが。 | mapped_names=
+MISSING id=4656 (x1) -> src_ch2 scene1012 [ルイズ] うー……もういいわよ！ この鈍感！ | mapped_names=
+MISSING id=4657 (x1) -> src_ch2 scene1013 [ルイズ] 知らない！ いいから出て行きなさい！ | mapped_names=
+MISSING id=4658 (x1) -> src_ch2 scene1029 [ルイズ] ちょっとサイト！ 何をぼんやりしてるの？ 部屋の掃除がまだ終わってないでしょ？ | mapped_names=
+MISSING id=4659 (x1) -> src_ch2 scene1029 [ルイズ] つべこべ言わずに、さっさと来る！ | mapped_names=
+MISSING id=4894 (x1) -> src_ch2 scene1229 [ルイズ] やれやれじゃないわよ。 あんたが休むのは、仕事を終わらせてからよ！ | mapped_names=
+MISSING id=4895 (x1) -> src_ch2 scene1229 [ルイズ] 誰が奥さんよ！ | mapped_names=
+MISSING id=4896 (x1) -> src_ch2 scene1229 [ルイズ] 服は洗ったの？ 部屋の掃除はした？ 買ってきた物はちゃんとしまった？ | mapped_names=
+MISSING id=4897 (x1) -> src_ch2 scene1229 [ルイズ] だったら、さっさと片づけなさいよ！ 終わるまで休憩なしだからねっ！ | mapped_names=
+MISSING id=4898 (x1) -> src_ch2 scene1229 [ルイズ] 何か文句あるの！？ | mapped_names=
+MISSING id=4899 (x1) -> src_ch2 scene1229 [ルイズ] ……。 | mapped_names=
+MISSING id=4900 (x1) -> src_ch2 scene1229 [ルイズ] あの……あの、ね？ ちょっと、聞こうかなって思ったんだけどね？ | mapped_names=
+MISSING id=4901 (x1) -> src_ch2 scene1229 [ルイズ] サイト……元の世界に帰りたい？ | mapped_names=
+MISSING id=4902 (x1) -> src_ch2 scene1230 [ルイズ] ……そう。 そう、だよね……やっぱり。 | mapped_names=
+MISSING id=4903 (x1) -> src_ch2 scene1230 [ルイズ] なんでもない！ | mapped_names=
+MISSING id=4904 (x1) -> src_ch2 scene1231 [ルイズ] けど？ | mapped_names=
+MISSING id=4905 (x1) -> src_ch2 scene1231 [ルイズ] ふーん。 | mapped_names=
+MISSING id=4906 (x1) -> src_ch2 scene1232 [ルイズ] ……嘘つき。 | mapped_names=
+MISSING id=4907 (x1) -> src_ch2 scene1232 [ルイズ] 元いた世界に帰りたくないだなんて、 そんなの嘘に決まってるじゃない。 | mapped_names=
+MISSING id=4908 (x1) -> src_ch2 scene1232 [ルイズ] すぐばれるような嘘をつくもんじゃないわ。 それって、すごく失礼だって分かるでしょ。 | mapped_names=
+MISSING id=4909 (x1) -> src_ch2 scene1232 [ルイズ] もういいわよ。 | mapped_names=
+MISSING id=4910 (x1) -> src_ch2 scene1233 [ルイズ] さあて、と。 あんたの用事はまだ終わってないんだから、 さっさと始めなさい！ | mapped_names=
+MISSING id=4911 (x1) -> src_ch2 scene1233 [ルイズ] うるさいうるさい！ 早く仕事するの！ | mapped_names=
+MISSING id=4912 (x1) -> src_ch2 scene1250 [ルイズ] なあに？ 何を聞きたいの？ | mapped_names=
+MISSING id=4913 (x1) -> src_ch2 scene1250 [ルイズ] どこかの誰かさんが挙動不審だったから、 気になって部屋に戻ってみたのよ。 戻ってきて正解だったみたいね！ | mapped_names=
+MISSING id=4914 (x1) -> src_ch2 scene1250 [ルイズ] ご主人様が授業に出てる隙に、 いったい何をしようとしていたのかしら？ | mapped_names=
+MISSING id=4915 (x1) -> src_ch2 scene1251 [ルイズ] へー、そうなの？ | mapped_names=
+MISSING id=4916 (x1) -> src_ch2 scene1251 [ルイズ] 使い魔にしては、ずいぶん立派な心がけね。 | mapped_names=
+MISSING id=4917 (x1) -> src_ch2 scene1251 [ルイズ] でも、わたしに黙ってやることでも ないわよねぇ……。 | mapped_names=
+MISSING id=4918 (x1) -> src_ch2 scene1251 [ルイズ] ふーん。 まぁ、今日はそういうことにしてあげる。 | mapped_names=
+MISSING id=4919 (x1) -> src_ch2 scene1252 [ルイズ] ふーん。 で、何を聞きたいわけ？ わたしの目の前で聞いてみなさいよ。 | mapped_names=
+MISSING id=4920 (x1) -> src_ch2 scene1252 [ルイズ] ほら、わたしに聞かれたくないこと、 聞こうと思ってたんでしょ？ | mapped_names=
+MISSING id=4921 (x1) -> src_ch2 scene1252 [ルイズ] 問答無用ー！ | mapped_names=
+MISSING id=4922 (x1) -> src_ch2 scene1253 [ルイズ] は？ | mapped_names=
+MISSING id=4923 (x1) -> src_ch2 scene1253 [ルイズ] なによ、それ。 もう少しまともな理由を考えなさいよ！ | mapped_names=
+MISSING id=4924 (x1) -> src_ch2 scene1253 [ルイズ] はあ……こんなのを相手に本気で怒るのも、 バカみたいだわ。 | mapped_names=
+MISSING id=4925 (x1) -> src_ch2 scene1253 [ルイズ] ねえ？ | mapped_names=
+MISSING id=4926 (x1) -> src_ch2 scene1254 [ルイズ] まあいいわ。 今から授業に戻れないし、 みんなが来るまで、ここで待ちましょう。 | mapped_names=
+MISSING id=4927 (x1) -> src_ch2 scene1254 [ルイズ] 何か文句ある？ | mapped_names=
+MISSING id=5035 (x1) -> src_ch91 scene1699 [ルイズ] ね、ねえ、サイト。 おなか、空いてない？ | mapped_names=sp91_s1699_003
+MISSING id=5036 (x1) -> src_ch91 scene1699 [ルイズ] す・い・て・る・わ・よ・ね？ | mapped_names=sp91_s1699_005
+MISSING id=5037 (x1) -> src_ch91 scene1717 [ルイズ] そう。 良かった。 | mapped_names=sp91_s1717_006
+MISSING id=5038 (x1) -> src_ch91 scene1717 [ルイズ] あ、ううん。 なんでもないの。 | mapped_names=sp91_s1717_008
+MISSING id=5039 (x1) -> src_ch91 scene1718 [ルイズ] うん、そうよね。 使い魔だからって、 遠慮することはないのよ。 | mapped_names=sp91_s1718_005
+MISSING id=5040 (x1) -> src_ch91 scene1719 [ルイズ] ……。 | mapped_names=sp91_s1719_006
+MISSING id=5041 (x1) -> src_ch91 scene1719 [ルイズ] ホント？ | mapped_names=sp91_s1719_009
+MISSING id=5042 (x1) -> src_ch91 scene1719 [ルイズ] 良かった。 | mapped_names=sp91_s1719_011
+MISSING id=5043 (x1) -> src_ch91 scene1720 [ルイズ] じゃあ、今から食堂に行きましょう！ | mapped_names=sp91_s1720_002
+MISSING id=5044 (x1) -> src_ch91 scene1720 [ルイズ] ほらっ、早く！ 行くわよっ！ | mapped_names=sp91_s1720_004
+MISSING id=5045 (x1) -> src_ch91 scene1720 [ルイズ] ほら……食べなさいよ。 | mapped_names=sp91_s1720_013
+MISSING id=5046 (x1) -> src_ch91 scene1720 [ルイズ] 何って、シチューよ。 これが本に見える？ | mapped_names=sp91_s1720_016
+MISSING id=5047 (x1) -> src_ch91 scene1720 [ルイズ] あ……え、えっと、 か、勘違いしないでよね！ | mapped_names=sp91_s1720_020
+MISSING id=5048 (x1) -> src_ch91 scene1720 [ルイズ] 別にあんたに食べさせようってだけで 用意したわけじゃないんだから！！ | mapped_names=sp91_s1720_021
+MISSING id=5049 (x1) -> src_ch91 scene1720 [ルイズ] た、ただ、その……。 | mapped_names=sp91_s1720_023
+MISSING id=5050 (x1) -> src_ch91 scene1720 [ルイズ] そ、そう！ 余っちゃったからっ！ | mapped_names=sp91_s1720_026
+MISSING id=5051 (x1) -> src_ch91 scene1720 [ルイズ] べ、別に怒ってはないけど。 それで……どう？ 食べる？ | mapped_names=sp91_s1720_029
+MISSING id=5052 (x1) -> src_ch91 scene1720 [ルイズ] そ、それじゃあ。 | mapped_names=sp91_s1720_033
+MISSING id=5053 (x1) -> src_ch91 scene1720 [ルイズ] はい、あーん。 | mapped_names=sp91_s1720_040
+MISSING id=5054 (x1) -> src_ch91 scene1720 [ルイズ] だから、あーん。 | mapped_names=sp91_s1720_042
+MISSING id=5055 (x1) -> src_ch91 scene1721 [ルイズ] な、なによそれっ！ | mapped_names=sp91_s1721_004
+MISSING id=5056 (x1) -> src_ch91 scene1721 [ルイズ] そんなことしないわよっ！ 馬鹿っ！ いいから食べなさいっっ！！ | mapped_names=sp91_s1721_006
+MISSING id=5057 (x1) -> src_ch91 scene1721 [ルイズ] ほらっ！ あーんっ！ | mapped_names=sp91_s1721_008
+MISSING id=5058 (x1) -> src_ch91 scene1722 [ルイズ] な、なんてこと言うのよっ！ わたしがそんなことする わけないでしょっ！？ | mapped_names=sp91_s1722_004
+MISSING id=5059 (x1) -> src_ch91 scene1722 [ルイズ] まったく、あんたってホント馬鹿。 女心を分かってないんだから……。 | mapped_names=sp91_s1722_006
+MISSING id=5060 (x1) -> src_ch91 scene1722 [ルイズ] なんでもないわよっ！ いいから食べなさいっ！！ | mapped_names=sp91_s1722_008
+MISSING id=5061 (x1) -> src_ch91 scene1723 [ルイズ] あ、あら、今日は素直じゃない。 いつもこうだったらいいのに。 | mapped_names=sp91_s1723_004
+MISSING id=5062 (x1) -> src_ch91 scene1724 [ルイズ] おいしい？ | mapped_names=sp91_s1724_003
+MISSING id=5063 (x1) -> src_ch91 scene1724 [ルイズ] ホント！？ | mapped_names=sp91_s1724_005
+MISSING id=5064 (x1) -> src_ch91 scene1724 [ルイズ] ……。 | mapped_names=sp91_s1724_008
+MISSING id=5065 (x1) -> src_ch91 scene1724 [ルイズ] ……。 | mapped_names=sp91_s1724_010
+MISSING id=5066 (x1) -> src_ch91 scene1724 [ルイズ] ……。 | mapped_names=sp91_s1724_012
+MISSING id=5067 (x1) -> src_ch91 scene1724 [ルイズ] ……なによ。 | mapped_names=sp91_s1724_015
+MISSING id=5068 (x1) -> src_ch91 scene1724 [ルイズ] なによなによっ！ | mapped_names=sp91_s1724_017
+MISSING id=5069 (x1) -> src_ch91 scene1724 [ルイズ] どうせ……、 どうせ、わたしなんてっっ！！ | mapped_names=sp91_s1724_019
+MISSING id=5070 (x1) -> src_ch91 scene1724 [ルイズ] サイトのばかぁぁぁっ！！ | mapped_names=sp91_s1724_021
+MISSING id=5542 (x1) -> src_ch2 scene6 [ルイズ] ……。 | mapped_names=
+MISSING id=5543 (x1) -> src_ch2 scene6 [ルイズ] なによ。 | mapped_names=
+MISSING id=5544 (x1) -> src_ch2 scene6 [ルイズ] ……言ってごらんなさい。 | mapped_names=
+MISSING id=5545 (x1) -> src_ch2 scene6 [ルイズ] そんなこともあったかしらね。 | mapped_names=
+MISSING id=5546 (x1) -> src_ch2 scene6 [ルイズ] そりゃあ、あんたは楽しかったでしょうね。 そこらじゅうの女の子にデレデレ しちゃって……。 | mapped_names=
+MISSING id=5547 (x1) -> src_ch2 scene6 [ルイズ] もう、みっともないったらありゃしない。 | mapped_names=
+MISSING id=5548 (x1) -> src_ch2 scene6 [ルイズ] ！！！！！ そ、そ、そ、そんなわけないでしょうが。 | mapped_names=
+MISSING id=5549 (x1) -> src_ch2 scene6 [ルイズ] バカ使い魔がそこらじゅうに迷惑をかけたら、 ご主人様が迷惑するからよ！ 別にヤキモチやいてるわけじゃないわよ！ | mapped_names=
+MISSING id=5550 (x1) -> src_ch2 scene6 [ルイズ] そうよ！ | mapped_names=
+MISSING id=5551 (x1) -> src_ch2 scene6 [ルイズ] い、いいじゃない！ わたしがオシャレしたら、なにか悪い！？ | mapped_names=
+MISSING id=5552 (x1) -> src_ch2 scene7 [ルイズ] あ、そ、そう……？ | mapped_names=
+MISSING id=5553 (x1) -> src_ch2 scene10 [ルイズ] うー、なによなによ、さっきから文句ばっかり！ あんた、わたしの使い魔でしょ？ 文句言わないで働きなさいよ！ | mapped_names=
+MISSING id=5554 (x1) -> src_ch2 scene10 [ルイズ] 第一、せっかくわたしが店で服を試着しても、 まともに見ないし感想も言ってくれないし。 | mapped_names=
+MISSING id=5555 (x1) -> src_ch2 scene10 [ルイズ] なんでもないわよ！ 最近は、ちゃんとご飯食べさせてるんだし、 ご主人様の言うことくらい素直に聞きなさい！ | mapped_names=
+MISSING id=5556 (x1) -> src_ch2 scene10 [ルイズ] なにか言った！？ | mapped_names=
+MISSING id=5557 (x1) -> src_ch2 scene10 [ルイズ] 敷いてない！ | mapped_names=
+MISSING id=5558 (x1) -> src_ch2 scene10 [ルイズ] それ以上減らず口叩いたら、 溶かして屑鉄にして学院の裏庭に埋めるからね！ | mapped_names=
+MISSING id=5559 (x1) -> src_ch2 scene11 [ルイズ] ちょっと、サイト？ どうしたの？ | mapped_names=
+MISSING id=5560 (x1) -> src_ch2 scene11 [ルイズ] え？ どこ？ | mapped_names=
+MISSING id=5561 (x1) -> src_ch2 scene11 [ルイズ] あ、ちょっと、サイト！ もうっ、何なのよー。 | mapped_names=
+MISSING id=5562 (x1) -> src_ch2 scene11 [ルイズ] もう、サイト！ ご主人様を置いて何してるのよ！ って、本当に人が倒れてる……。 | mapped_names=
+MISSING id=5563 (x1) -> src_ch2 scene11 [ルイズ] この娘、見慣れない格好をしてるけど、 一体、どこの国の人かしら。 | mapped_names=
+MISSING id=5564 (x1) -> src_ch2 scene11 [ルイズ] ちょっとサイト。 なに、この娘をじーっと見つめてるのよ。 | mapped_names=
+MISSING id=5565 (x1) -> src_ch2 scene11 [ルイズ] サイト、なにやってんのよ！ 女の子の服を脱がそうとするなんて！ | mapped_names=
+MISSING id=5566 (x1) -> src_ch2 scene11 [ルイズ] 全然そうには見えないわよ！ わたしが診るからあんたはあっちに行って。 | mapped_names=
+MISSING id=5567 (x1) -> src_ch2 scene11 [ルイズ] 意識を失ってるだけのようね。 頭に損傷は無いみたい……。 サイト、急いで学院に向かって！ | mapped_names=
+MISSING id=5568 (x1) -> src_ch2 scene11 [ルイズ] 「へっ」じゃないわよ。 わたし達は馬なんだから、倒れてる人を 連れていけるわけないでしょ？ | mapped_names=
+MISSING id=5569 (x1) -> src_ch2 scene11 [ルイズ] 応援を呼んでって意味よ。 まさか、最後まで話さないと 分からないってことはないでしょ？ | mapped_names=
+MISSING id=5570 (x1) -> src_ch2 scene11 [ルイズ] なっ！？ なに、あんた達！ | mapped_names=
+MISSING id=5571 (x1) -> src_ch2 scene12 [ルイズ] サイト……。 | mapped_names=
+MISSING id=5572 (x1) -> src_ch2 scene13 [ルイズ] ちょっとサイト！ どこの誰だか分からない連中にこの娘を 預けちゃうつもり！？ | mapped_names=
+MISSING id=5573 (x1) -> src_ch2 scene13 [ルイズ] ふーん？ | mapped_names=
+MISSING id=5574 (x1) -> src_ch2 scene14 [ルイズ] 何、考えこんでるのよ！ この場合は断固拒否、でしょ！ | mapped_names=
+MISSING id=5575 (x1) -> src_ch2 scene15 [ルイズ] 分かってるわよ！ こんなことに巻き込んで……。 サイト、後で覚えてなさいよ！ | mapped_names=
+MISSING id=5576 (x1) -> src_ch2 scene16 [ルイズ] 逃がすもんですか！ 追うわよ、サイト！ | mapped_names=
+MISSING id=5577 (x1) -> src_ch2 scene16 [ルイズ] ちょっと、あいつらを放っておく気？ | mapped_names=
+MISSING id=5578 (x1) -> src_ch2 scene16 [ルイズ] ……まあ、そうかもしれないけど。 でも、なーんか気分が収まらないわね。 | mapped_names=
+MISSING id=5579 (x1) -> src_ch2 scene16 [ルイズ] しつこい！ | mapped_names=
+MISSING id=5580 (x1) -> src_ch2 scene16 [ルイズ] 今度やったら、本当に割るからね。 それより、サイト。 これからどうするの？ | mapped_names=
+MISSING id=5581 (x1) -> src_ch2 scene16 [ルイズ] あんな連中が狙う理由なり事情があるって ことは、ただの娘じゃないんでしょ？ わたし達の手に負えるとは限らないわ。 | mapped_names=
+MISSING id=5582 (x1) -> src_ch2 scene16 [ルイズ] 一度街まで引き返して、 この娘を保護してもらうって手もあるでしょ？ | mapped_names=
+MISSING id=5583 (x1) -> src_ch2 scene16 [ルイズ] ……なんで、そんなにこの娘にこだわるのよ。 | mapped_names=
+MISSING id=5584 (x1) -> src_ch2 scene16 [ルイズ] あやしい！ サイト。 この娘に何をしたのか、白状しなさい！ | mapped_names=
+MISSING id=5585 (x1) -> src_ch2 scene16 [ルイズ] 初めて会った割にはずいぶんとご執心だし、 大きい胸はあんたの好みだし、 そのうえ、あのメイドと同じ黒い髪だし！ | mapped_names=
+MISSING id=5586 (x1) -> src_ch2 scene16 [ルイズ] さーあ、白状なさい！ この娘にいったい何をしたの！？ | mapped_names=
+MISSING id=5587 (x1) -> src_ch2 scene17 [ルイズ] ……本当に？ じゃあなんでそんなに熱心なのよ。 | mapped_names=
+MISSING id=5588 (x1) -> src_ch2 scene17 [ルイズ] あ……。 | mapped_names=
+MISSING id=5589 (x1) -> src_ch2 scene17 [ルイズ] ……。 | mapped_names=
+MISSING id=5590 (x1) -> src_ch2 scene17 [ルイズ] もうっ、分かったわよ！ 元々そのつもりだったわけだし、 いったん学院に連れて行きましょ。 | mapped_names=
+MISSING id=5591 (x1) -> src_ch2 scene17 [ルイズ] さっきの人達がまた襲ってくるかも しれないし、この娘はわたしの馬に乗せるわ。 こっちにつけてる荷物そっちに移すわね。 | mapped_names=
+MISSING id=5592 (x1) -> src_ch2 scene18 [ルイズ] ……その言い方が、信用できないっていうのよ。 真面目に話す気がないのね。 そうなのね？ | mapped_names=
+MISSING id=5593 (x1) -> src_ch2 scene18 [ルイズ] 問答無用ー！ | mapped_names=
+MISSING id=5594 (x1) -> src_ch2 scene18 [ルイズ] はあ、はあ、はあ……。 | mapped_names=
+MISSING id=5595 (x1) -> src_ch2 scene18 [ルイズ] まあ、いいわ。 元々そのつもりだったわけだし、 いったん学院に連れて行きましょ。 | mapped_names=
+MISSING id=5596 (x1) -> src_ch2 scene18 [ルイズ] あんたのためじゃないわよ。 あんたがこの娘にちょっかい出したら、 今度は手加減なしだからね。 | mapped_names=
+MISSING id=5597 (x1) -> src_ch2 scene18 [ルイズ] さっきの人達がまた襲ってくるかも しれないし、この娘はわたしの馬に乗せるわ。 こっちにつけてる荷物そっちに移すわね。 | mapped_names=
+MISSING id=5598 (x1) -> src_ch2 scene19 [ルイズ] でも、事情が事情だけど、 平民を勝手に学院に入れるのって 先生達に知られるのもまずいわよね、多分。 | mapped_names=
+MISSING id=5599 (x1) -> src_ch2 scene19 [ルイズ] 手当ての必要はあるんだけど、 どうしたらいいのかしら。 | mapped_names=
+MISSING id=5600 (x1) -> src_ch2 scene19 [ルイズ] まったく、なんでわたしがこんなこと……。 | mapped_names=
+MISSING id=5601 (x1) -> src_ch2 scene20 [ルイズ] それより、シエスタ。 いきなり部屋に病人を担ぎ込んじゃって すまなかったわね。 | mapped_names=
+MISSING id=5602 (x1) -> src_ch2 scene20 [ルイズ] ……ほおお。 | mapped_names=
+MISSING id=5603 (x1) -> src_ch2 scene20 [ルイズ] え。 | mapped_names=
+MISSING id=5604 (x1) -> src_ch2 scene21 [ルイズ] ええと、そ、そう！ 今日、街に出たときに会ったんだけど、 どうやらわたしの故郷から来た平民らしいの。 | mapped_names=
+MISSING id=5605 (x1) -> src_ch2 scene21 [ルイズ] 途中で財布を盗られたとかで、 行くところがないって言うから、 しばらくの間面倒を見てあげようと思って。 | mapped_names=
+MISSING id=5606 (x1) -> src_ch2 scene24 [ルイズ] モンモランシー、わたしからもお願い！ 秘密にしてくれないかしら？ | mapped_names=
+MISSING id=5607 (x1) -> src_ch2 scene24 [ルイズ] あとは、彼女が目を覚ましてくれれば いいんだけど……。 どうしたものかしらね？ | mapped_names=
+MISSING id=5608 (x1) -> src_ch2 scene24 [ルイズ] 本当に、サイトのせいで余計な 面倒をかけちゃうけど、よろしくね。 | mapped_names=
+MISSING id=5609 (x1) -> src_ch2 scene24 [ルイズ] ほら、サイト！ せっかくシエスタがああ言って くれてるんだから、部屋に戻るわよ！ | mapped_names=
+MISSING id=5610 (x1) -> src_ch2 scene28 [ルイズ] ちょっとサイト。 なに、部屋の隅に行ってんのよ。 | mapped_names=
+MISSING id=5611 (x1) -> src_ch2 scene28 [ルイズ] す、隅っこでいいなら、 一緒にベッドを使わせてあげるわよ！ | mapped_names=
+MISSING id=5612 (x1) -> src_ch2 scene28 [ルイズ] いいの！ わたしがそう言ってるんだから、 さっさとベッドに入りなさいよ。 | mapped_names=
+MISSING id=5613 (x1) -> src_ch2 scene28 [ルイズ] 何をブツブツ言ってるのよ。 ほら、さっさと寝るわよ！ | mapped_names=
+MISSING id=5614 (x1) -> src_ch2 scene28 [ルイズ] ちょっと……あんまりもぞもぞ動かないでよ。 | mapped_names=
+MISSING id=5615 (x1) -> src_ch2 scene28 [ルイズ] 別に……少しくらい、いいけど。 | mapped_names=
+MISSING id=5616 (x1) -> src_ch2 scene28 [ルイズ] な、なによ……急に変なこと言い出して。 | mapped_names=
+MISSING id=5617 (x1) -> src_ch2 scene28 [ルイズ] そうよ。 当たり前のこと言わないでよ。 | mapped_names=
+MISSING id=5618 (x1) -> src_ch2 scene28 [ルイズ] もう……変なの。 | mapped_names=
+MISSING id=5619 (x1) -> src_ch2 scene28 [ルイズ] ……ねえ、サイト？ 起きてる？ | mapped_names=
+MISSING id=5620 (x1) -> src_ch2 scene28 [ルイズ] 寝ちゃった……の？ | mapped_names=
+MISSING id=5621 (x1) -> src_ch2 scene28 [ルイズ] ……もう！ いいわよ、わたしも寝ちゃうから！ | mapped_names=
+MISSING id=5622 (x1) -> src_ch2 scene30 [ルイズ] ううーん……。 | mapped_names=
+MISSING id=5623 (x1) -> src_ch2 scene30 [ルイズ] ん……ふわああ……。 あれ、サイト……？ | mapped_names=
+MISSING id=5624 (x1) -> src_ch2 scene30 [ルイズ] ……って、ええっ！？ なんでシエスタがわたしの部屋にいるのよっ！ | mapped_names=
+MISSING id=5625 (x1) -> src_ch2 scene31 [ルイズ] ん、んー……。 | mapped_names=
+MISSING id=5626 (x1) -> src_ch2 scene31 [ルイズ] ううーん……。 | mapped_names=
+MISSING id=5627 (x1) -> src_ch2 scene31 [ルイズ] ん……ふわああ……。 あれ、サイト……？ | mapped_names=
+MISSING id=5628 (x1) -> src_ch2 scene31 [ルイズ] ……って、ええっ！？ あんたなんでわたしに抱きついてんのよーっ！ | mapped_names=
+MISSING id=5629 (x1) -> src_ch2 scene31 [ルイズ] もう、そのことはいいでしょ、別に！ それより、なんでシエスタが わたしの部屋にいるのよっ！ | mapped_names=
+MISSING id=5630 (x1) -> src_ch2 scene32 [ルイズ] んん……。 | mapped_names=
+MISSING id=5631 (x1) -> src_ch2 scene32 [ルイズ] ふわああ……。 もう、朝からうるさいわよサイト。 おかげで目が覚めちゃったじゃ……。 | mapped_names=
+MISSING id=5632 (x1) -> src_ch2 scene32 [ルイズ] ……って、ええっ！？ なんでシエスタがわたしの部屋にいるのよっ！ | mapped_names=
+MISSING id=5633 (x1) -> src_ch2 scene33 [ルイズ] え、あ、ちょっとサイト！？ わたしが着替えるまで待ちなさいよ！！ | mapped_names=
+MISSING id=5634 (x1) -> src_ch2 scene34 [ルイズ] なんで、朝からこんなに大勢集まってるのよ！ | mapped_names=
+MISSING id=5635 (x1) -> src_ch2 scene35 [ルイズ] そんなの決まってるじゃない。 ねえ、モンモランシー？ | mapped_names=
+MISSING id=5636 (x1) -> src_ch2 scene35 [ルイズ] 別に楽しいことなんてないわよ。 | mapped_names=
+MISSING id=5637 (x1) -> src_ch2 scene37 [ルイズ] ってことは、答えはひとつよね。 ねえ、モンモランシー？ | mapped_names=
+MISSING id=5638 (x1) -> src_ch2 scene37 [ルイズ] 別に楽しいことなんてないわよ。 | mapped_names=
+MISSING id=5639 (x1) -> src_ch2 scene38 [ルイズ] あんたと一緒に来たわたしに、 そんなこと分かるわけないでしょ！ | mapped_names=
+MISSING id=5640 (x1) -> src_ch2 scene38 [ルイズ] ああ、それはそうね。 でも、原因は分かってるわ。 | mapped_names=
+MISSING id=5641 (x1) -> src_ch2 scene38 [ルイズ] ねえ、シエスタ。 あなたがわたし達を呼びに来る前は、 こんなに賑やかじゃなかったんでしょ？ | mapped_names=
+MISSING id=5642 (x1) -> src_ch2 scene38 [ルイズ] ってことは、答えはひとつよね。 ねえ、モンモランシー？ | mapped_names=
+MISSING id=5643 (x1) -> src_ch2 scene39 [ルイズ] まあ、いいわ。 何を言ったところで別に帰るとは 思えないし。 | mapped_names=
+MISSING id=5644 (x1) -> src_ch2 scene39 [ルイズ] それより、この娘が誰なのかが問題なの。 | mapped_names=
+MISSING id=5645 (x1) -> src_ch2 scene39 [ルイズ] ちなみに、ベッドに寝かせたのはシエスタで、 容態を診たのはモンモランシーよ。 | mapped_names=
+MISSING id=5646 (x1) -> src_ch2 scene39 [ルイズ] で、今度はこちらが聞きたいんだけど。 あなた、どこから来たの？ 名前は？ | mapped_names=
+MISSING id=5647 (x1) -> src_ch2 scene39 [ルイズ] やっぱりサイトが知っている娘 だったんじゃない！ | mapped_names=
+MISSING id=5648 (x1) -> src_ch2 scene39 [ルイズ] まあいいわ。 で、あなたはどうやってここに来たの？ | mapped_names=
+MISSING id=5649 (x1) -> src_ch2 scene39 [ルイズ] けど？ | mapped_names=
+MISSING id=5650 (x1) -> src_ch2 scene39 [ルイズ] ふうん？ ずいぶんと剣呑な話ね。 | mapped_names=
+MISSING id=5651 (x1) -> src_ch2 scene39 [ルイズ] 知ってる人もいないし、行く当てもないし、 そのまま放浪していたら、 倒れちゃったってところかしら。 | mapped_names=
+MISSING id=5653 (x1) -> src_ch2 scene40 [ルイズ] な、なに、なんでいきなりわたしの使い魔に 抱きつくのよ！ 離れなさい！ | mapped_names=
+MISSING id=5654 (x1) -> src_ch2 scene40 [ルイズ] うっ！ | mapped_names=
+MISSING id=5655 (x1) -> src_ch2 scene40 [ルイズ] 外野は黙ってて！ | mapped_names=
+MISSING id=5656 (x1) -> src_ch2 scene40 [ルイズ] ええと、すごーく特別な例なんだけど、 サイトはわたしが使い魔を召喚する魔法で 呼び出して、契約を交わしたの。 | mapped_names=
+MISSING id=5657 (x1) -> src_ch2 scene40 [ルイズ] だから、サイトは人間だけどわたしの 使い魔なの。 ほら、左手に使い魔の印があるでしょ。 | mapped_names=
+MISSING id=5658 (x1) -> src_ch2 scene40 [ルイズ] なんですってえ！？ | mapped_names=
+MISSING id=5659 (x1) -> src_ch2 scene40 [ルイズ] い、いけなくはないけど、 表現方法に問題が……。 | mapped_names=
+MISSING id=5660 (x1) -> src_ch2 scene40 [ルイズ] な……！ | mapped_names=
+MISSING id=5661 (x1) -> src_ch2 scene40 [ルイズ] な、な、な……！？ | mapped_names=
+MISSING id=5662 (x1) -> src_ch2 scene40 [ルイズ] ……サイト。 お願いだから今すぐその女達から離れなさい。 | mapped_names=
+MISSING id=5663 (x1) -> src_ch2 scene41 [ルイズ] ふ、ふふふ、ふふふ……。 そう、サイトはあくまで開き直る つもりなのね？ | mapped_names=
+MISSING id=5664 (x1) -> src_ch2 scene42 [ルイズ] なんですってえ！？ | mapped_names=
+MISSING id=5665 (x1) -> src_ch2 scene42 [ルイズ] ふ、ふふふ、ふふふ……。 そう、サイトはあくまで離れないつもり なのね？ | mapped_names=
+MISSING id=5666 (x1) -> src_ch2 scene43 [ルイズ] 分かった！！！ だったら、力ずくで離してあげるわっ！！ | mapped_names=
+MISSING id=5667 (x1) -> src_ch2 scene43 [ルイズ] 問答無用ー！！ | mapped_names=
+MISSING id=5668 (x1) -> src_ch2 scene44 [ルイズ] ……。 | mapped_names=
+MISSING id=5669 (x1) -> src_ch2 scene44 [ルイズ] は、はい！ ええと、その……。 | mapped_names=
+MISSING id=5670 (x1) -> src_ch2 scene44 [ルイズ] 魔法の実験中、つい魔法が暴走してしまい、 爆発してしまいました。 | mapped_names=
+MISSING id=5671 (x1) -> src_ch2 scene44 [ルイズ] サイト！？ なにか、間違いでも！？ | mapped_names=
+MISSING id=5672 (x1) -> src_ch2 scene44 [ルイズ] す、すみません。 | mapped_names=
+MISSING id=5673 (x1) -> src_ch2 scene44 [ルイズ] は、はい！ ありがとうございます！ | mapped_names=
+MISSING id=5674 (x1) -> src_ch2 scene45 [ルイズ] ちょっとサイト！ 何を言いだすのよ！ | mapped_names=
+MISSING id=5675 (x1) -> src_ch2 scene45 [ルイズ] それとこれとは話が違うでしょ！ だいたい、あんたの部屋じゃなくて わたしの部屋でしょうが！ | mapped_names=
+MISSING id=5676 (x1) -> src_ch2 scene45 [ルイズ] 何を冷静に答えてるのよ！ 部屋の主はわたし！ あんたは使い魔なの！ | mapped_names=
+MISSING id=5677 (x1) -> src_ch2 scene45 [ルイズ] 使い魔が勝手に部屋に仲間を連れこまないで！ | mapped_names=
+MISSING id=5678 (x1) -> src_ch2 scene45 [ルイズ] し、しかし……！ | mapped_names=
+MISSING id=5679 (x1) -> src_ch2 scene45 [ルイズ] ……分かりました。 | mapped_names=
+MISSING id=5680 (x1) -> src_ch2 scene46 [ルイズ] ちょっとキュルケ！ 何を言いだすのよ！ | mapped_names=
+MISSING id=5681 (x1) -> src_ch2 scene46 [ルイズ] それとこれとは話が違うでしょ！ | mapped_names=
+MISSING id=5682 (x1) -> src_ch2 scene46 [ルイズ] 説得力はあるけど、だったら余計にお断りよ！ | mapped_names=
+MISSING id=5683 (x1) -> src_ch2 scene46 [ルイズ] し、しかし……！ | mapped_names=
+MISSING id=5684 (x1) -> src_ch2 scene47 [ルイズ] ちょ、ちょっと、オールド・オスマン！ それはいくらなんでも、そのっ！ | mapped_names=
+MISSING id=5685 (x1) -> src_ch2 scene47 [ルイズ] え、ええと……。 | mapped_names=
+MISSING id=5686 (x1) -> src_ch2 scene47 [ルイズ] ……分かりました。 | mapped_names=
+MISSING id=5687 (x1) -> src_ch2 scene48 [ルイズ] ……。 | mapped_names=
+MISSING id=5688 (x1) -> src_ch2 scene49 [ルイズ] ……ちょっと、ね。 不幸な事故があったの。 | mapped_names=
+MISSING id=5689 (x1) -> src_ch2 scene49 [ルイズ] くっ……！ | mapped_names=
+MISSING id=5690 (x1) -> src_ch2 scene49 [ルイズ] ところでモンモランシー？ 改めて尋ねたいことがあるんだけど。 | mapped_names=
+MISSING id=5691 (x1) -> src_ch2 scene49 [ルイズ] ……なんで目線をそらすのかしら。 | mapped_names=
+MISSING id=5692 (x1) -> src_ch2 scene49 [ルイズ] ちゃんと黙っててって言ったでしょ！ なんでこんなにばれまくってるのよ！ | mapped_names=
+MISSING id=5693 (x1) -> src_ch2 scene49 [ルイズ] つい、じゃないわよ、もう。 秘密って言ったのにこれじゃ、 先が思いやられるわ。 | mapped_names=
+MISSING id=5694 (x1) -> src_ch2 scene49 [ルイズ] モンモランシー。 わたし、同情するわ。 | mapped_names=
+MISSING id=5695 (x1) -> src_ch2 scene49 [ルイズ] そうね。 じゃあ、わたしは授業があるから、 終わったら全員で集合ってことでいい？ | mapped_names=
+MISSING id=5696 (x1) -> src_ch2 scene54 [ルイズ] さて、みんな集まったわね。 | mapped_names=
+MISSING id=5697 (x1) -> src_ch2 scene54 [ルイズ] 仕方ないわよ。 モンモランシーがばらしちゃったんだもの。 この際、手を貸してもらうわ。 | mapped_names=
+MISSING id=5698 (x1) -> src_ch2 scene54 [ルイズ] あら、大丈夫よ。 この娘には、すぐに出てってもらうから。 | mapped_names=
+MISSING id=5699 (x1) -> src_ch2 scene54 [ルイズ] なによ。 | mapped_names=
+MISSING id=5700 (x1) -> src_ch2 scene55 [ルイズ] なにがひどいのよ。 わたしは当たり前のことを言ってるだけよ。 | mapped_names=
+MISSING id=5701 (x1) -> src_ch2 scene56 [ルイズ] なんとかって、なによ。 | mapped_names=
+MISSING id=5702 (x1) -> src_ch2 scene56 [ルイズ] 平民１人をわたし達だけでかくまえって 言うの？ そんなの無理だわ。 | mapped_names=
+MISSING id=5703 (x1) -> src_ch2 scene57 [ルイズ] 元々は、この娘が道ばたで倒れてたから 介抱するために学院まで連れてきたわけでしょ。 | mapped_names=
+MISSING id=5704 (x1) -> src_ch2 scene57 [ルイズ] 一晩休んで疲れはとれたみたいだし、 なら部外者が学院にいるのはおかしいの。 | mapped_names=
+MISSING id=5705 (x1) -> src_ch2 scene57 [ルイズ] わたし、なにか間違ったこと言ってる？ | mapped_names=
+MISSING id=5706 (x1) -> src_ch2 scene57 [ルイズ] それじゃあ、わたし達でこの先どうやって 彼女の面倒を見てくの？ | mapped_names=
+MISSING id=5707 (x1) -> src_ch2 scene57 [ルイズ] 犬や猫じゃないのよ。 そんなこと、無理に決まってるじゃない。 | mapped_names=
+MISSING id=5708 (x1) -> src_ch2 scene57 [ルイズ] は？ | mapped_names=
+MISSING id=5709 (x1) -> src_ch2 scene57 [ルイズ] な……っ！ そ、そ、そんなんじゃないわよ！ | mapped_names=
+MISSING id=5710 (x1) -> src_ch2 scene57 [ルイズ] そんなはずない！ なんで、このサイトに嫉妬なんて、 しなくちゃならないのよ！ | mapped_names=
+MISSING id=5711 (x1) -> src_ch2 scene57 [ルイズ] う……。 | mapped_names=
+MISSING id=5712 (x1) -> src_ch2 scene57 [ルイズ] 分かったわよ！ 当分の間かくまえばいいんでしょ！ | mapped_names=
+MISSING id=5713 (x1) -> src_ch2 scene57 [ルイズ] 襲ってきた連中が、 実は彼女を召喚した魔法使いか その部下ってこと？ | mapped_names=
+MISSING id=5714 (x1) -> src_ch2 scene57 [ルイズ] あ、そうなの？ | mapped_names=
+MISSING id=5715 (x1) -> src_ch2 scene59 [ルイズ] サイト？ あんた、今エッチなこと考えたでしょ。 | mapped_names=
+MISSING id=5716 (x1) -> src_ch2 scene59 [ルイズ] 断言はできないけど、そういうことになるわね。 | mapped_names=
+MISSING id=5717 (x1) -> src_ch2 scene60 [ルイズ] ……。 | mapped_names=
+MISSING id=8200 (x1) -> src_ch2 scene1009 [サイト] おーいルイズ、いるかー？ | mapped_names=
+MISSING id=8201 (x1) -> src_ch2 scene1009 [サイト] え、あ……。 | mapped_names=
+MISSING id=8202 (x1) -> src_ch2 scene1009 [サイト] い、いや、なんでもない、ん、だが……。 | mapped_names=
+MISSING id=8203 (x1) -> src_ch2 scene1009 [サイト] え？ あ、なに？ | mapped_names=
+MISSING id=8204 (x1) -> src_ch2 scene1009 [サイト] 言うことって……。 | mapped_names=
+MISSING id=8205 (x1) -> src_ch2 scene1009 [サイト] 意見ねえ。 | mapped_names=
+MISSING id=8206 (x1) -> src_ch2 scene1010 [サイト] すっごくきれいだ。 | mapped_names=
+MISSING id=8207 (x1) -> src_ch2 scene1010 [サイト] 急に意見言えっていうから、 思ったとおり、正直に言っただけだぞ。 | mapped_names=
+MISSING id=8208 (x1) -> src_ch2 scene1010 [サイト] いや、お礼を言われることじゃないと思うけど。 | mapped_names=
+MISSING id=8209 (x1) -> src_ch2 scene1011 [サイト] なんだか、ルイズじゃないみたいだ。 | mapped_names=
+MISSING id=8210 (x1) -> src_ch2 scene1011 [サイト] いや、似合ってると思う。 けど、普段そういう格好を全然 見慣れてないから……、 | mapped_names=
+MISSING id=8211 (x1) -> src_ch2 scene1011 [サイト] なんだか同じルイズだって 気がしないんだよな。 | mapped_names=
+MISSING id=8212 (x1) -> src_ch2 scene1011 [サイト] そう言われてみればそうかもな。 単に見慣れてないだけかもしれないけど……。 ま、いつもの格好が一番かな。 | mapped_names=
+MISSING id=8213 (x1) -> src_ch2 scene1012 [サイト] よく分かんねえ。 | mapped_names=
+MISSING id=8214 (x1) -> src_ch2 scene1012 [サイト] ほら、俺、女の子の服ってよく 分かんないから、意見とか感想とか 聞かれても、答えようがないんだよな。 | mapped_names=
+MISSING id=8215 (x1) -> src_ch2 scene1012 [サイト] って言われてもなあ。 | mapped_names=
+MISSING id=8216 (x1) -> src_ch2 scene1013 [サイト] ……？ なに怒ってんだ？ | mapped_names=
+MISSING id=8217 (x1) -> src_ch2 scene1013 [サイト] あー、うん。 | mapped_names=
+MISSING id=8218 (x1) -> src_ch2 scene1014 [サイト] ああ、構わないよ。 シエスタが仕事で忙しいのに、 俺が勝手についてくって言ったんだからさ。 | mapped_names=
+MISSING id=8219 (x1) -> src_ch2 scene1014 [サイト] でも、シエスタはこんな森に いつも１人で来るわけ？ | mapped_names=
+MISSING id=8220 (x1) -> src_ch2 scene1014 [サイト] ふーん。 でも、シエスタって ずっと働きっぱなしなんだな。 | mapped_names=
+MISSING id=8221 (x1) -> src_ch2 scene1014 [サイト] あー。 まぁ、あれは主夫みたいなもんだしな。 あまり気にしてないよ。 | mapped_names=
+MISSING id=8222 (x1) -> src_ch2 scene1014 [サイト] へえ、山菜か。 | mapped_names=
+MISSING id=8223 (x1) -> src_ch2 scene1014 [サイト] へえ……。 | mapped_names=
+MISSING id=8224 (x1) -> src_ch2 scene1015 [サイト] なんか、感心するな。 シエスタっていいお嫁さんになれるね。 | mapped_names=
+MISSING id=8225 (x1) -> src_ch2 scene1015 [サイト] ん？ どうかした？ | mapped_names=
+MISSING id=8226 (x1) -> src_ch2 scene1015 [サイト] いいお嫁さんになれるなあって。 料理もだけど家事とか上手だし、 しっかりしてるし……。 | mapped_names=
+MISSING id=8227 (x1) -> src_ch2 scene1015 [サイト] シエスタを奥さんにもらうヤツって 絶対、幸せ者だと思うなー。 | mapped_names=
+MISSING id=8228 (x1) -> src_ch2 scene1015 [サイト] どうかしたのシエスタ？ なんだか顔が赤いよ？ | mapped_names=
+MISSING id=8229 (x1) -> src_ch2 scene1015 [サイト] あ？ うん、楽しみにしてるよ。 | mapped_names=
+MISSING id=8230 (x1) -> src_ch2 scene1016 [サイト] シエスタって節約家なんだね。 | mapped_names=
+MISSING id=8231 (x1) -> src_ch2 scene1016 [サイト] そういうのを節約家って言うと思うけど。 | mapped_names=
+MISSING id=8232 (x1) -> src_ch2 scene1016 [サイト] そうだよ。 | mapped_names=
+MISSING id=8233 (x1) -> src_ch2 scene1017 [サイト] それ、おいしいの？ | mapped_names=
+MISSING id=8234 (x1) -> src_ch2 scene1017 [サイト] え、いいの？ | mapped_names=
+MISSING id=8235 (x1) -> src_ch2 scene1017 [サイト] へえ。 そりゃあ楽しみだな。 | mapped_names=
+MISSING id=8236 (x1) -> src_ch2 scene1018 [サイト] 分かった。 摘んだ山菜は俺が持つから、 遠慮しなくていいからな。 | mapped_names=
+MISSING id=8237 (x1) -> src_ch2 scene1019 [サイト] よっ、タバサ。 | mapped_names=
+MISSING id=8238 (x1) -> src_ch2 scene1019 [サイト] んー、まあ特にはないんだけど、 せっかくだし、どこかに出かけないか？ | mapped_names=
+MISSING id=8239 (x1) -> src_ch2 scene1019 [サイト] ああ……そう。 | mapped_names=
+MISSING id=8240 (x1) -> src_ch2 scene1019 [サイト] ……なあ。 何か手伝うことはないか？ | mapped_names=
+MISSING id=8241 (x1) -> src_ch2 scene1019 [サイト] そうなの？ | mapped_names=
+MISSING id=8242 (x1) -> src_ch2 scene1019 [サイト] あ、そうだ。 | mapped_names=
+MISSING id=8243 (x1) -> src_ch2 scene1020 [サイト] 本をめくってあげようか？ | mapped_names=
+MISSING id=8244 (x1) -> src_ch2 scene1020 [サイト] 遠慮するなよ。 | mapped_names=
+MISSING id=8245 (x1) -> src_ch2 scene1020 [サイト] む。 そう言われると、確かに自信がない。 | mapped_names=
+MISSING id=8246 (x1) -> src_ch2 scene1020 [サイト] じゃあ、タバサのペースを掴むために 観察でもするか。 | mapped_names=
+MISSING id=8247 (x1) -> src_ch2 scene1020 [サイト] そう言えば、これなんの本なんだ？ | mapped_names=
+MISSING id=8248 (x1) -> src_ch2 scene1020 [サイト] そうか。 | mapped_names=
+MISSING id=8249 (x1) -> src_ch2 scene1021 [サイト] 抱っこしてあげようか？ | mapped_names=
+MISSING id=8250 (x1) -> src_ch2 scene1021 [サイト] 遠慮するなよ。 | mapped_names=
+MISSING id=8251 (x1) -> src_ch2 scene1021 [サイト] どれ！ よいしょ。 | mapped_names=
+MISSING id=8252 (x1) -> src_ch2 scene1021 [サイト] どうだ？ | mapped_names=
+MISSING id=8253 (x1) -> src_ch2 scene1021 [サイト] さいですか。 | mapped_names=
+MISSING id=8254 (x1) -> src_ch2 scene1021 [サイト] はい。 | mapped_names=
+MISSING id=8255 (x1) -> src_ch2 scene1022 [サイト] 肩を揉んであげよう。 | mapped_names=
+MISSING id=8256 (x1) -> src_ch2 scene1022 [サイト] 遠慮するなって。 読書の邪魔はしないからさ。 | mapped_names=
+MISSING id=8257 (x1) -> src_ch2 scene1022 [サイト] よっと。 とりあえず、このへんかなーっと。 | mapped_names=
+MISSING id=8258 (x1) -> src_ch2 scene1022 [サイト] うわ、お客さん結構凝ってますね！ 普段の姿勢、あまり良くないとか？ | mapped_names=
+MISSING id=8259 (x1) -> src_ch2 scene1022 [サイト] ふむ、このへんかな……。 | mapped_names=
+MISSING id=8260 (x1) -> src_ch2 scene1022 [サイト] え？ | mapped_names=
+MISSING id=8261 (x1) -> src_ch2 scene1022 [サイト] ああ、もう少し上ね。 了解。 | mapped_names=
+MISSING id=8262 (x1) -> src_ch2 scene1022 [サイト] こんな感じ？ | mapped_names=
+MISSING id=8263 (x1) -> src_ch2 scene1024 [サイト] おーいキュルケ、いるかー？ | mapped_names=
+MISSING id=8264 (x1) -> src_ch2 scene1024 [サイト] あー、違うけど、そんな感じ。 街にでも一緒にどうかなぁって。 | mapped_names=
+MISSING id=8265 (x1) -> src_ch2 scene1024 [サイト] あ、ちょっと！ そんなに引っぱらないで……。 | mapped_names=
+MISSING id=8266 (x1) -> src_ch2 scene1024 [サイト] どこって言われても……。 考えたら俺、まだ街の店とか よく分かんないんだよな。 | mapped_names=
+MISSING id=8267 (x1) -> src_ch2 scene1024 [サイト] うん。 街に出るのって、休日にルイズの買い出しに 付き合わされるときくらいかな？ | mapped_names=
+MISSING id=8268 (x1) -> src_ch2 scene1024 [サイト] あ、ああ。 | mapped_names=
+MISSING id=8269 (x1) -> src_ch2 scene1024 [サイト] へえ。 | mapped_names=
+MISSING id=8270 (x1) -> src_ch2 scene1024 [サイト] あ、ああ。 | mapped_names=
+MISSING id=8271 (x1) -> src_ch2 scene1024 [サイト] へえ。 喫茶店みたいなもんか。 | mapped_names=
+MISSING id=8272 (x1) -> src_ch2 scene1024 [サイト] あ、ああ。 | mapped_names=
+MISSING id=8273 (x1) -> src_ch2 scene1024 [サイト] 改めて言うのもなんだけど、 キュルケってもてるよな。 | mapped_names=
+MISSING id=8274 (x1) -> src_ch2 scene1024 [サイト] ちょっと聞きたいんだけど……。 | mapped_names=
+MISSING id=8275 (x1) -> src_ch2 scene1025 [サイト] キュルケはどんな男性が好みなんだ？ | mapped_names=
+MISSING id=8276 (x1) -> src_ch2 scene1025 [サイト] い、いや、別にそういうわけじゃ……、 ないんだけど、ちょっと気になったもんで。 | mapped_names=
+MISSING id=8277 (x1) -> src_ch2 scene1025 [サイト] ひとつ？ どんな？ | mapped_names=
+MISSING id=8278 (x1) -> src_ch2 scene1025 [サイト] そ、そうか。 | mapped_names=
+MISSING id=8279 (x1) -> src_ch2 scene1026 [サイト] キュルケは、本気で人を好きに なったことはある？ | mapped_names=
+MISSING id=8280 (x1) -> src_ch2 scene1026 [サイト] あ、いや、聞き方が悪かったな。 ごめん。 | mapped_names=
+MISSING id=8281 (x1) -> src_ch2 scene1026 [サイト] でも、さっきみたいに相手にしないでスルー したりもするわけだろ。 | mapped_names=
+MISSING id=8282 (x1) -> src_ch2 scene1026 [サイト] そういうもん？ | mapped_names=
+MISSING id=8283 (x1) -> src_ch2 scene1027 [サイト] 俺のこと、どう思ってる？ | mapped_names=
+MISSING id=8284 (x1) -> src_ch2 scene1027 [サイト] んー、まあな。 | mapped_names=
+MISSING id=8285 (x1) -> src_ch2 scene1027 [サイト] 本気？ | mapped_names=
+MISSING id=8286 (x1) -> src_ch2 scene1028 [サイト] あ、キュルケ。 ちょっと、待ってくれよ。 | mapped_names=
+MISSING id=8287 (x1) -> src_ch2 scene1029 [サイト] そうだな、春奈を誘おうっか……。 | mapped_names=
+MISSING id=8288 (x1) -> src_ch2 scene1029 [サイト] っていっても、昼の間は人目があるから、 外を出歩けないか。 | mapped_names=
+MISSING id=8289 (x1) -> src_ch2 scene1029 [サイト] ええっ！ 俺、これから用事が……。 | mapped_names=
+MISSING id=8290 (x1) -> src_ch2 scene1029 [サイト] えええっ！ ちょっと待って、うわっ！ | mapped_names=
+MISSING id=8291 (x1) -> src_ch2 scene1029 [サイト] ぜい、ぜい、ぜい……。 やれやれ、ひどい目にあった。 | mapped_names=
+MISSING id=8292 (x1) -> src_ch2 scene1029 [サイト] ルイズのやつ、休みの日まで 俺をこき使うことはないだろ。 | mapped_names=
+MISSING id=8293 (x1) -> src_ch2 scene1029 [サイト] あっ、春奈。 | mapped_names=
+MISSING id=8294 (x1) -> src_ch2 scene1029 [サイト] ここにいると、なにも知らない学院の生徒達に ばれちまうだろ？ 早く、部屋に戻ろうぜ。 | mapped_names=
+MISSING id=8295 (x1) -> src_ch2 scene1029 [サイト] それにまだ体調が戻ってないんだろ？ 風邪をひいちまうぞ？ | mapped_names=
+MISSING id=8296 (x1) -> src_ch2 scene1029 [サイト] ん？ | mapped_names=
+MISSING id=8297 (x1) -> src_ch2 scene1029 [サイト] それは……。 | mapped_names=
+MISSING id=8298 (x1) -> src_ch2 scene1030 [サイト] 外を歩いてた。 ……とか？ | mapped_names=
+MISSING id=8299 (x1) -> src_ch2 scene1030 [サイト] 空？ | mapped_names=
+MISSING id=8300 (x1) -> src_ch2 scene1031 [サイト] 夜空を見てただろう。 | mapped_names=
+MISSING id=8301 (x1) -> src_ch2 scene1031 [サイト] ちょっと、な。 俺も、この世界に来た時、毎日そうだったから。 | mapped_names=
+MISSING id=8302 (x1) -> src_ch2 scene1032 [サイト] 分からない。 | mapped_names=
+MISSING id=8303 (x1) -> src_ch2 scene1032 [サイト] 空？ | mapped_names=
+MISSING id=8304 (x1) -> src_ch2 scene1033 [サイト] ……ああ。 そうだな。 | mapped_names=
+MISSING id=8305 (x1) -> src_ch2 scene1033 [サイト] うん……俺も、ここに来たばかりの時、 同じことを思ったよ。 | mapped_names=
+MISSING id=8306 (x1) -> src_ch2 scene1033 [サイト] さっ、そろそろいいだろ？ | mapped_names=
+MISSING id=8307 (x1) -> src_ch2 scene1033 [サイト] ルイズや、シエスタも心配するし、 早く部屋に戻ろうぜ。 | mapped_names=
+MISSING id=9322 (x1) -> src_ch2 scene1224 [サイト] あ、シエスタ？ 俺だけど……いいかな。 | mapped_names=
+MISSING id=9323 (x1) -> src_ch2 scene1224 [サイト] いや、なんとなく……。 | mapped_names=
+MISSING id=9324 (x1) -> src_ch2 scene1224 [サイト] 寝る前にもう一度来ておきたかっただけなんだ。 迷惑だったかな？ | mapped_names=
+MISSING id=9325 (x1) -> src_ch2 scene1224 [サイト] そ、そうか？ でも悪かったな。 いきなり病人を担ぎ込んだりして。 | mapped_names=
+MISSING id=9326 (x1) -> src_ch2 scene1224 [サイト] そっか。 シエスタ、ありがとう。 | mapped_names=
+MISSING id=9327 (x1) -> src_ch2 scene1224 [サイト] ああ。 でも、お礼を言いたくなっちゃったからさ。 | mapped_names=
+MISSING id=9328 (x1) -> src_ch2 scene1224 [サイト] うん……。 | mapped_names=
+MISSING id=9329 (x1) -> src_ch2 scene1224 [サイト] それは……。 | mapped_names=
+MISSING id=9330 (x1) -> src_ch2 scene1225 [サイト] たぶん、そうかもしれない。 詳しいことは、 本人に聞いてみないと分かんないけど。 | mapped_names=
+MISSING id=9331 (x1) -> src_ch2 scene1225 [サイト] え？ ま、まぁな。 | mapped_names=
+MISSING id=9332 (x1) -> src_ch2 scene1225 [サイト] でも、現時点では何がなんだか さっぱり分からないよ。 | mapped_names=
+MISSING id=9333 (x1) -> src_ch2 scene1226 [サイト] どうなんだろう。 俺にもよく分からない。 | mapped_names=
+MISSING id=9334 (x1) -> src_ch2 scene1226 [サイト] シエスタみたいに、お祖父さんやお父さんが 俺と同じ国の人だったって可能性もある。 やっぱり聞いてみないと分からないさ。 | mapped_names=
+MISSING id=9335 (x1) -> src_ch2 scene1227 [サイト] 偶然じゃないかな。 さすがに俺と同じような境遇の人間が、 何人もいるとは思えないもんな。 | mapped_names=
+MISSING id=9336 (x1) -> src_ch2 scene1228 [サイト] うん。 そうかもしれない。 でも、下手に期待してはずしてもイヤだしさ。 | mapped_names=
+MISSING id=9337 (x1) -> src_ch2 scene1228 [サイト] ま、まぁな。 俺が元の世界に戻るための手がかりに なるかもしれないしね。 | mapped_names=
+MISSING id=9338 (x1) -> src_ch2 scene1228 [サイト] あ、いっけね。 もうこんな時間か。 | mapped_names=
+MISSING id=9339 (x1) -> src_ch2 scene1228 [サイト] 夜遅くに押しかけて、ごめんな。 それじゃ、また明日。 | mapped_names=
+MISSING id=9340 (x1) -> src_ch2 scene1228 [サイト] ああ、おやすみ。 シエスタ。 | mapped_names=
+MISSING id=9341 (x1) -> src_ch2 scene1229 [サイト] ふう、やれやれ。 | mapped_names=
+MISSING id=9342 (x1) -> src_ch2 scene1229 [サイト] ええっ！？ そりゃないですよ奥さん！？ | mapped_names=
+MISSING id=9343 (x1) -> src_ch2 scene1229 [サイト] あーもう、いっぺんに言うなっ！ そんなにたくさんの雑用を 済ませられるわけねーだろ。 | mapped_names=
+MISSING id=9344 (x1) -> src_ch2 scene1229 [サイト] ええー？ | mapped_names=
+MISSING id=9345 (x1) -> src_ch2 scene1229 [サイト] ……はいはい。 | mapped_names=
+MISSING id=9346 (x1) -> src_ch2 scene1229 [サイト] ……？ ルイズ？ どうした？ | mapped_names=
+MISSING id=9347 (x1) -> src_ch2 scene1229 [サイト] なんだよ。 | mapped_names=
+MISSING id=9348 (x1) -> src_ch2 scene1229 [サイト] え……？ | mapped_names=
+MISSING id=9349 (x1) -> src_ch2 scene1230 [サイト] ああ、帰りたいね。 いつになるか分からないけど、絶対に帰る。 それが今の俺の目標だからな。 | mapped_names=
+MISSING id=9350 (x1) -> src_ch2 scene1230 [サイト] それがどうかしたか？ | mapped_names=
+MISSING id=9351 (x1) -> src_ch2 scene1231 [サイト] 今は、よく分からない。 そりゃもちろん帰りたい気持ちは あるけど……。 | mapped_names=
+MISSING id=9352 (x1) -> src_ch2 scene1231 [サイト] 俺には、こっちの世界でやらなきゃいけない こともできちまったみたいだからな。 | mapped_names=
+MISSING id=9353 (x1) -> src_ch2 scene1231 [サイト] 正直、それを放っぽりだして帰っていいのか 分からない。 | mapped_names=
+MISSING id=9354 (x1) -> src_ch2 scene1232 [サイト] 元の世界なんて忘れたよ。 今の俺にゃ、ここが住みかだからな。 | mapped_names=
+MISSING id=9355 (x1) -> src_ch2 scene1232 [サイト] なんだよ、いきなり質問したかと思えば 嘘つき呼ばわりかよ。 | mapped_names=
+MISSING id=9356 (x1) -> src_ch2 scene1232 [サイト] ……それは、その……。 | mapped_names=
+MISSING id=9357 (x1) -> src_ch2 scene1232 [サイト] ……ごめん。 | mapped_names=
+MISSING id=9358 (x1) -> src_ch2 scene1233 [サイト] な、なんだよ！ だったら、話しかけるなよ！ | mapped_names=
+MISSING id=9359 (x1) -> src_ch2 scene1233 [サイト] へいへい。 | mapped_names=
+MISSING id=9360 (x1) -> src_ch2 scene1234 [サイト] あれ、モンモ……ランシー。 | mapped_names=
+MISSING id=9361 (x1) -> src_ch2 scene1234 [サイト] ん、まあ、ちょっとそのへんを 散歩しようかなって思っただけだよ。 | mapped_names=
+MISSING id=9362 (x1) -> src_ch2 scene1234 [サイト] それより、さっきは本当にありがとな。 | mapped_names=
+MISSING id=9363 (x1) -> src_ch2 scene1234 [サイト] ん、まあ、それはそうなんだけど。 | mapped_names=
+MISSING id=9364 (x1) -> src_ch2 scene1234 [サイト] な、なにかな……。 その妙に楽しそうな目つきは？ | mapped_names=
+MISSING id=9365 (x1) -> src_ch2 scene1234 [サイト] へっ！？ | mapped_names=
+MISSING id=9366 (x1) -> src_ch2 scene1235 [サイト] そ、そんなはずないだろ？ | mapped_names=
+MISSING id=9367 (x1) -> src_ch2 scene1235 [サイト] ち、違うって。 ルイズともそんなことないって。 | mapped_names=
+MISSING id=9368 (x1) -> src_ch2 scene1235 [サイト] そーれーもーちーがーうー！ | mapped_names=
+MISSING id=9369 (x1) -> src_ch2 scene1236 [サイト] なんでそう思うんだ？ 俺は道で倒れてたあの娘を 偶然助けただけだろ？ | mapped_names=
+MISSING id=9370 (x1) -> src_ch2 scene1236 [サイト] なんで、そんな面倒なことしなくちゃ ならねえんだよ。 第一ルイズが反対するだろ？ | mapped_names=
+MISSING id=9371 (x1) -> src_ch2 scene1236 [サイト] 信じろよ！ | mapped_names=
+MISSING id=9372 (x1) -> src_ch2 scene1237 [サイト] どうして分かったんだ！？ | mapped_names=
+MISSING id=9373 (x1) -> src_ch2 scene1237 [サイト] いやいや、冗談だって。 今日会ったばっかりだったんだし、 そんなことないだろ？ | mapped_names=
+MISSING id=9374 (x1) -> src_ch2 scene1237 [サイト] そうなの、全然関係ないの。 | mapped_names=
+MISSING id=9375 (x1) -> src_ch2 scene1238 [サイト] 今日は……ってあたりが妙に怖いんですけど。 | mapped_names=
+MISSING id=9376 (x1) -> src_ch2 scene1238 [サイト] 信じてるよー。 頼みますよー。 | mapped_names=
+MISSING id=9377 (x1) -> src_ch2 scene1238 [サイト] ふう、やれやれ。 でも、本当に大丈夫なのかなぁ……。 | mapped_names=
+MISSING id=9378 (x1) -> src_ch2 scene1240 [サイト] 音が何もしない……。 どの世界の図書室も静かなもんなんだな。 | mapped_names=
+MISSING id=9379 (x1) -> src_ch2 scene1240 [サイト] おや、あれは。 | mapped_names=
+MISSING id=9380 (x1) -> src_ch2 scene1240 [サイト] よっ、タバサ。 | mapped_names=
+MISSING id=9381 (x1) -> src_ch2 scene1240 [サイト] おーい、タバサ！ | mapped_names=
+MISSING id=9382 (x1) -> src_ch2 scene1240 [サイト] あ、すんません。 | mapped_names=
+MISSING id=9383 (x1) -> src_ch2 scene1240 [サイト] タバサ？ タバサさーん、もしもーし？ | mapped_names=
+MISSING id=9384 (x1) -> src_ch2 scene1241 [サイト] どれどれ……？ | mapped_names=
+MISSING id=9385 (x1) -> src_ch2 scene1241 [サイト] ……？ | mapped_names=
+MISSING id=9386 (x1) -> src_ch2 scene1241 [サイト] なにが書いてあるのか分かんねえ。 | mapped_names=
+MISSING id=9387 (x1) -> src_ch2 scene1241 [サイト] え？ | mapped_names=
+MISSING id=9388 (x1) -> src_ch2 scene1241 [サイト] ああ……、そうなのか。 | mapped_names=
+MISSING id=9389 (x1) -> src_ch2 scene1241 [サイト] 悪い、邪魔したな。 | mapped_names=
+MISSING id=9390 (x1) -> src_ch2 scene1242 [サイト] どれどれ？ | mapped_names=
+MISSING id=9391 (x1) -> src_ch2 scene1242 [サイト] ……？ | mapped_names=
+MISSING id=9392 (x1) -> src_ch2 scene1242 [サイト] なんだ、これ？ なにが書いてあるのか、さっぱり分からねえ。 | mapped_names=
+MISSING id=9393 (x1) -> src_ch2 scene1242 [サイト] え？ | mapped_names=
+MISSING id=9394 (x1) -> src_ch2 scene1242 [サイト] ああ……、そうなのか。 | mapped_names=
+MISSING id=9395 (x1) -> src_ch2 scene1242 [サイト] 悪い、邪魔したな。 はい、本。 | mapped_names=
+MISSING id=9396 (x1) -> src_ch2 scene1243 [サイト] なあ、いったいなにが書いてあるんだ？ | mapped_names=
+MISSING id=9397 (x1) -> src_ch2 scene1243 [サイト] ……いや、まあ。 そうかもしんないけど。 | mapped_names=
+MISSING id=9398 (x1) -> src_ch2 scene1243 [サイト] ええーと、せめて説明だけでもして くれないかな。 | mapped_names=
+MISSING id=9399 (x1) -> src_ch2 scene1243 [サイト] 駄目かな？ | mapped_names=
+MISSING id=9400 (x1) -> src_ch2 scene1243 [サイト] え？ | mapped_names=
+MISSING id=9401 (x1) -> src_ch2 scene1243 [サイト] ああ……、そうなのか。 | mapped_names=
+MISSING id=9402 (x1) -> src_ch2 scene1243 [サイト] 悪い、邪魔したな。 | mapped_names=
+MISSING id=9403 (x1) -> src_ch2 scene1244 [サイト] じゃ、俺は失礼するよ。 | mapped_names=
+MISSING id=9404 (x1) -> src_ch2 scene1244 [サイト] ま、いいか。 | mapped_names=
+MISSING id=9405 (x1) -> src_ch2 scene1245 [サイト] キュルケー、いるかー？ | mapped_names=
+MISSING id=9406 (x1) -> src_ch2 scene1245 [サイト] んじゃ、ちょっと失礼しまーす。 | mapped_names=
+MISSING id=9407 (x1) -> src_ch2 scene1245 [サイト] いや、別に用はないんだけ……ど……。 | mapped_names=
+MISSING id=9408 (x1) -> src_ch2 scene1245 [サイト] なっ、なななー！？ | mapped_names=
+MISSING id=9409 (x1) -> src_ch2 scene1245 [サイト] その格好はー！？ | mapped_names=
+MISSING id=9410 (x1) -> src_ch2 scene1245 [サイト] どうかした？ じゃねえー！ | mapped_names=
+MISSING id=9411 (x1) -> src_ch2 scene1246 [サイト] それより、早いとこ服を着ろよ。 俺、目をつぶってるから。 なんだったら外に出てもいい。 | mapped_names=
+MISSING id=9412 (x1) -> src_ch2 scene1246 [サイト] そりゃ、部屋にいるときはどんな格好しても 自由だと俺も思いますけど、 でも、俺、一応オトコノコなんですよ。 | mapped_names=
+MISSING id=9413 (x1) -> src_ch2 scene1246 [サイト] 正直に言うと後が怖いのであえて黙秘する！ | mapped_names=
+MISSING id=9414 (x1) -> src_ch2 scene1246 [サイト] ……俺はなにも言ってないぞ？ | mapped_names=
+MISSING id=9415 (x1) -> src_ch2 scene1246 [サイト] いつまでって、そりゃおまえが服を 着るまで……。 | mapped_names=
+MISSING id=9416 (x1) -> src_ch2 scene1246 [サイト] う゛ぉー！？ 駄目だ、我慢の限界だー！ | mapped_names=
+MISSING id=9417 (x1) -> src_ch2 scene1247 [サイト] すっごく……。 | mapped_names=
+MISSING id=9418 (x1) -> src_ch2 scene1247 [サイト] ももも、もっと近くって……ええ？ | mapped_names=
+MISSING id=9419 (x1) -> src_ch2 scene1247 [サイト] あ、ああ……。 | mapped_names=
+MISSING id=9420 (x1) -> src_ch2 scene1248 [サイト] 人前にそんなだらしない格好で 出るんじゃありません！ だいたい、年頃の女の子がそんなはしたない！ | mapped_names=
+MISSING id=9421 (x1) -> src_ch2 scene1248 [サイト] 良くない！ 普通に制服とか着てればいいだろう。 | mapped_names=
+MISSING id=9422 (x1) -> src_ch2 scene1248 [サイト] そういうもんなのか？ | mapped_names=
+MISSING id=9423 (x1) -> src_ch2 scene1248 [サイト] まあ、それじゃ仕方ないか……。 | mapped_names=
+MISSING id=9424 (x1) -> src_ch2 scene1249 [サイト] と、とにかく。 今日はカエリマスヨ。 | mapped_names=
+MISSING id=9425 (x1) -> src_ch2 scene1249 [サイト] ……おとなしく戻ろう。 | mapped_names=
+MISSING id=9426 (x1) -> src_ch2 scene1250 [サイト] や、やあ。 | mapped_names=
+MISSING id=9427 (x1) -> src_ch2 scene1250 [サイト] 起きてて大丈夫か？ 疲れてるようだったら、 ゆっくり横になっていた方がいいと思うぞ。 | mapped_names=
+MISSING id=9428 (x1) -> src_ch2 scene1250 [サイト] そ、そっか。 | mapped_names=
+MISSING id=9429 (x1) -> src_ch2 scene1250 [サイト] ……。 | mapped_names=
+MISSING id=9430 (x1) -> src_ch2 scene1250 [サイト] あー、ええと……。 | mapped_names=
+MISSING id=9431 (x1) -> src_ch2 scene1250 [サイト] あ、いや、ど、どうぞ。 | mapped_names=
+MISSING id=9432 (x1) -> src_ch2 scene1250 [サイト] いや、そんな……そっちが先でいいよ。 | mapped_names=
+MISSING id=9433 (x1) -> src_ch2 scene1250 [サイト] いや、俺の方も、そんな……うん。 | mapped_names=
+MISSING id=9434 (x1) -> src_ch2 scene1250 [サイト] ……。 | mapped_names=
+MISSING id=9435 (x1) -> src_ch2 scene1250 [サイト] あの、ええと……。 俺っ、聞きたいことがあってさ。 | mapped_names=
+MISSING id=9436 (x1) -> src_ch2 scene1250 [サイト] ってうわあっ！？ | mapped_names=
+MISSING id=9437 (x1) -> src_ch2 scene1250 [サイト] ルイズ、おまえどこから湧いて出たんだよ！？ たしか、授業に行くって言ってたよな？ | mapped_names=
+MISSING id=9438 (x1) -> src_ch2 scene1250 [サイト] え、えーと……。 | mapped_names=
+MISSING id=9439 (x1) -> src_ch2 scene1251 [サイト] いやほら、考えたら今日はまだ部屋の片付け とか全然やってなかったから。 | mapped_names=
+MISSING id=9440 (x1) -> src_ch2 scene1251 [サイト] ご主人様が学問に打ち込んでる間に やっておこうかなーなんて。 | mapped_names=
+MISSING id=9441 (x1) -> src_ch2 scene1251 [サイト] そう、そう。 | mapped_names=
+MISSING id=9442 (x1) -> src_ch2 scene1251 [サイト] は、はは、そうかな。 | mapped_names=
+MISSING id=9443 (x1) -> src_ch2 scene1251 [サイト] いや、ほら。 ご主人様に言われる前にやっておくのが、 良い使い魔ってやつだろ？ | mapped_names=
+MISSING id=9444 (x1) -> src_ch2 scene1251 [サイト] なにいっ！？ あ、いや、そんなことはない……と思いたい。 | mapped_names=
+MISSING id=9445 (x1) -> src_ch2 scene1252 [サイト] 春奈に一刻も早く聞きたいことがあったんだ。 授業が終わるまで待ってなんていられるか。 | mapped_names=
+MISSING id=9446 (x1) -> src_ch2 scene1252 [サイト] い、いや、それがその……。 何も浮かばなくてな。 その、困ってるわけで。 | mapped_names=
+MISSING id=9447 (x1) -> src_ch2 scene1252 [サイト] え、ええー！？ ちょ、ちょっと待って……。 | mapped_names=
+MISSING id=9448 (x1) -> src_ch2 scene1253 [サイト] えーと……なんとなく。 | mapped_names=
+MISSING id=9449 (x1) -> src_ch2 scene1253 [サイト] いや、本当。 なんとなく気が向いたんで、ここに来たの。 特に理由はないんだわ、これが。 | mapped_names=
+MISSING id=9450 (x1) -> src_ch2 scene1253 [サイト] 考えなさいよって言われてもなあ。 | mapped_names=
+MISSING id=9451 (x1) -> src_ch2 scene1254 [サイト] ええー？ | mapped_names=
+MISSING id=9452 (x1) -> src_ch2 scene1254 [サイト] ……ありません。 | mapped_names=
+MISSING id=9453 (x1) -> src_ch2 scene1255 [サイト] ……。 | mapped_names=
+MISSING id=9454 (x1) -> src_ch2 scene1255 [サイト] ……。 | mapped_names=
+MISSING id=10333 (x1) -> src_ch91 scene1699 [サイト] えっ？ な、なんだよ、いきなり。 | mapped_names=sp91_s1699_004
+MISSING id=10334 (x1) -> src_ch91 scene1699 [サイト] あ……ええっと……。 | mapped_names=sp91_s1699_006
+MISSING id=10335 (x1) -> src_ch91 scene1717 [サイト] うん！ 空いてる空いてる！！ | mapped_names=sp91_s1717_003
+MISSING id=10336 (x1) -> src_ch91 scene1717 [サイト] もう俺、腹ぺこぺこ！！ | mapped_names=sp91_s1717_005
+MISSING id=10337 (x1) -> src_ch91 scene1717 [サイト] 良かった？ | mapped_names=sp91_s1717_007
+MISSING id=10338 (x1) -> src_ch91 scene1718 [サイト] なんか、空いてる気がしてきた。 | mapped_names=sp91_s1718_003
+MISSING id=10339 (x1) -> src_ch91 scene1719 [サイト] 断固空いてない。 | mapped_names=sp91_s1719_002
+MISSING id=10340 (x1) -> src_ch91 scene1719 [サイト] 全然！ 全く！ 完璧に！！ | mapped_names=sp91_s1719_004
+MISSING id=10341 (x1) -> src_ch91 scene1719 [サイト] あ、いや……。 やっぱり……空いてるかも……。 | mapped_names=sp91_s1719_008
+MISSING id=10342 (x1) -> src_ch91 scene1719 [サイト] う、うん。 ホントホント。 あー、腹減ったなぁ！！ | mapped_names=sp91_s1719_010
+MISSING id=10343 (x1) -> src_ch91 scene1719 [サイト] へっ？ 良かったって？ 何が？ | mapped_names=sp91_s1719_012
+MISSING id=10344 (x1) -> src_ch91 scene1720 [サイト] へっ？ | mapped_names=sp91_s1720_003
+MISSING id=10345 (x1) -> src_ch91 scene1720 [サイト] お、おいおい。 なんだよ、急に……。 | mapped_names=sp91_s1720_005
+MISSING id=10346 (x1) -> src_ch91 scene1720 [サイト] へっ？ なにこれ？ | mapped_names=sp91_s1720_015
+MISSING id=10347 (x1) -> src_ch91 scene1720 [サイト] いや、見えないけど。 | mapped_names=sp91_s1720_017
+MISSING id=10348 (x1) -> src_ch91 scene1720 [サイト] でも、どうして？ | mapped_names=sp91_s1720_018
+MISSING id=10349 (x1) -> src_ch91 scene1720 [サイト] ？ | mapped_names=sp91_s1720_024
+MISSING id=10350 (x1) -> src_ch91 scene1720 [サイト] あ……うん。 分かった分かった。 別にそんな、怒んなくても。 | mapped_names=sp91_s1720_027
+MISSING id=10351 (x1) -> src_ch91 scene1720 [サイト] あ、うん。 もらう。 美味そうだし。 | mapped_names=sp91_s1720_031
+MISSING id=10352 (x1) -> src_ch91 scene1720 [サイト] うん。スプーンを。 | mapped_names=sp91_s1720_034
+MISSING id=10353 (x1) -> src_ch91 scene1720 [サイト] ……は？ | mapped_names=sp91_s1720_041
+MISSING id=10354 (x1) -> src_ch91 scene1720 [サイト] ……。 | mapped_names=sp91_s1720_043
+MISSING id=10355 (x1) -> src_ch91 scene1721 [サイト] 何の罰ゲーム？ | mapped_names=sp91_s1721_002
+MISSING id=10356 (x1) -> src_ch91 scene1721 [サイト] いや、だから、 キュルケと賭けでもして負けたとか。 | mapped_names=sp91_s1721_005
+MISSING id=10357 (x1) -> src_ch91 scene1721 [サイト] お、怒んなくてもいいだろ。 | mapped_names=sp91_s1721_007
+MISSING id=10358 (x1) -> src_ch91 scene1721 [サイト] あ、あーん……。 | mapped_names=sp91_s1721_009
+MISSING id=10359 (x1) -> src_ch91 scene1722 [サイト] これ、毒でも入ってる？ | mapped_names=sp91_s1722_002
+MISSING id=10360 (x1) -> src_ch91 scene1722 [サイト] あ、い、いや、ごめん。 冗談。 | mapped_names=sp91_s1722_005
+MISSING id=10361 (x1) -> src_ch91 scene1722 [サイト] え？ 女心って？ | mapped_names=sp91_s1722_007
+MISSING id=10362 (x1) -> src_ch91 scene1722 [サイト] わ、分かったよ。 | mapped_names=sp91_s1722_009
+MISSING id=10363 (x1) -> src_ch91 scene1723 [サイト] あーん。 | mapped_names=sp91_s1723_002
+MISSING id=10364 (x1) -> src_ch91 scene1724 [サイト] もぐもぐもぐ……。 | mapped_names=sp91_s1724_002
+MISSING id=10365 (x1) -> src_ch91 scene1724 [サイト] うん！ 美味い！！ | mapped_names=sp91_s1724_004
+MISSING id=10366 (x1) -> src_ch91 scene1724 [サイト] いやー、やっぱ美味いよなあ、 この食堂の料理！ | mapped_names=sp91_s1724_006
+MISSING id=10367 (x1) -> src_ch91 scene1724 [サイト] いやー、もう、 俺のたったひとつの楽しみなんだよなあ、 メシ喰うのはっ！！ | mapped_names=sp91_s1724_009
+MISSING id=10368 (x1) -> src_ch91 scene1724 [サイト] って……あれ？ どうした？ ルイズ？ | mapped_names=sp91_s1724_011
+MISSING id=10369 (x1) -> src_ch91 scene1724 [サイト] もしもーし。 ルイズさーん。 | mapped_names=sp91_s1724_013
+MISSING id=10370 (x1) -> src_ch91 scene1724 [サイト] へ？ | mapped_names=sp91_s1724_016
+MISSING id=10371 (x1) -> src_ch91 scene1724 [サイト] いや……何が？ | mapped_names=sp91_s1724_018
+MISSING id=10372 (x1) -> src_ch91 scene1724 [サイト] い、いや、だから、何が？ | mapped_names=sp91_s1724_020
+MISSING id=10373 (x1) -> src_ch91 scene1724 [サイト] あ……。 行っちゃった。 | mapped_names=sp91_s1724_028
+MISSING id=10781 (x1) -> src_ch2 scene6 [サイト] ……もしもし、ルイズさん。 | mapped_names=
+MISSING id=10782 (x1) -> src_ch2 scene6 [サイト] ちょっとお聞きしたいんですけど？ | mapped_names=
+MISSING id=10783 (x1) -> src_ch2 scene6 [サイト] たしか今朝は、 『休日に街に出て買い物するのって、 　久しぶりー！』 | mapped_names=
+MISSING id=10784 (x1) -> src_ch2 scene6 [サイト] ……とか言ってませんでしたっけ。 結構、楽しそうだった覚えがあるんですが。 | mapped_names=
+MISSING id=10785 (x1) -> src_ch2 scene6 [サイト] いやいやいや、気になるだろうが。 あんだけ楽しそうだったおまえが、 なんだって今はそんなに不機嫌なんだ？ | mapped_names=
+MISSING id=10786 (x1) -> src_ch2 scene6 [サイト] デレデレなんてしてねーよ。 って、もしかしてヤキモチか？ | mapped_names=
+MISSING id=10787 (x1) -> src_ch2 scene6 [サイト] そうかよ！ | mapped_names=
+MISSING id=10788 (x1) -> src_ch2 scene6 [サイト] しかし、今回は妙に服を買い込んだな。 しかも、選ぶのに時間がかかるし……。 ホント、暇だったなぁ……。 | mapped_names=
+MISSING id=10789 (x1) -> src_ch2 scene7 [サイト] いいと思うぜ。 おまえ、元がいいもん。 もっと外見に気を配るってのはアリだろ。 | mapped_names=
+MISSING id=10790 (x1) -> src_ch2 scene7 [サイト] けど、なんで女の子は服を選ぶだけで そんなに時間がかかるんだ？ さっぱり分からねぇ……。 | mapped_names=
+MISSING id=10791 (x1) -> src_ch2 scene8 [サイト] 悪いに決まってるだろ？ 俺にこんだけ苦労かけてまでオシャレ したいのか、おまえ。 | mapped_names=
+MISSING id=10792 (x1) -> src_ch2 scene9 [サイト] どっちでもいいよ。 俺にゃ関係ないし。 | mapped_names=
+MISSING id=10793 (x1) -> src_ch2 scene9 [サイト] ただ、俺に余計な苦労をかけさせんなとは 言いたいね。 | mapped_names=
+MISSING id=10794 (x1) -> src_ch2 scene10 [サイト] ん？ なんだって？ | mapped_names=
+MISSING id=10795 (x1) -> src_ch2 scene10 [サイト] へいへい。 | mapped_names=
+MISSING id=10796 (x1) -> src_ch2 scene10 [サイト] い、いいえ、なにも。 | mapped_names=
+MISSING id=10797 (x1) -> src_ch2 scene10 [サイト] 敷かれてないっつーの！ | mapped_names=
+MISSING id=10798 (x1) -> src_ch2 scene10 [サイト] やれやれ……。 | mapped_names=
+MISSING id=10799 (x1) -> src_ch2 scene11 [サイト] あそこ……。 あの木のふもとに誰か倒れてないか？ | mapped_names=
+MISSING id=10800 (x1) -> src_ch2 scene11 [サイト] ほら、あそこ……って、行ってみた方が早いな。 ごめん、ルイズ。 先に行くぞ！ | mapped_names=
+MISSING id=10801 (x1) -> src_ch2 scene11 [サイト] やっぱりだ……。 人が倒れてる……。 大丈夫かな……って、え、おい！？ | mapped_names=
+MISSING id=10802 (x1) -> src_ch2 scene11 [サイト] あ、ああ、悪い悪い。 とりあえず介抱しないとな……。 | mapped_names=
+MISSING id=10803 (x1) -> src_ch2 scene11 [サイト] まずは脈と心音を診て……、 着てる服をゆるめて気道を確保……。 | mapped_names=
+MISSING id=10804 (x1) -> src_ch2 scene11 [サイト] へ！？ ご、誤解だ！ 俺はこの娘を介抱しようとしただけで！ | mapped_names=
+MISSING id=10805 (x1) -> src_ch2 scene11 [サイト] ……はいはい。 | mapped_names=
+MISSING id=10806 (x1) -> src_ch2 scene11 [サイト] へ？ | mapped_names=
+MISSING id=10807 (x1) -> src_ch2 scene11 [サイト] あ、ああ……。 そうだな。 | mapped_names=
+MISSING id=10808 (x1) -> src_ch2 scene11 [サイト] っ！？ | mapped_names=
+MISSING id=10809 (x1) -> src_ch2 scene11 [サイト] 何者だ、おまえら。 この娘の知り合いか？ | mapped_names=
+MISSING id=10810 (x1) -> src_ch2 scene11 [サイト] なんだと？ | mapped_names=
+MISSING id=10811 (x1) -> src_ch2 scene12 [サイト] そんなことできるか！ 突然現れて、怪しい格好をしてるおまえらに 素直に預けられると思ってんのか。 | mapped_names=
+MISSING id=10812 (x1) -> src_ch2 scene13 [サイト] 分かった、この娘は渡そう。 | mapped_names=
+MISSING id=10813 (x1) -> src_ch2 scene13 [サイト] へ？ あ、いや……そ、その、あれだ。 ちょっとカマをかけただけだってば。 | mapped_names=
+MISSING id=10814 (x1) -> src_ch2 scene14 [サイト] ちょ、ちょっと考えさせてくれ。 | mapped_names=
+MISSING id=10815 (x1) -> src_ch2 scene14 [サイト] あ、ああ……そうだな。 | mapped_names=
+MISSING id=10816 (x1) -> src_ch2 scene15 [サイト] おい、あんたら。 よーく聞けよ。 | mapped_names=
+MISSING id=10817 (x1) -> src_ch2 scene15 [サイト] おまえらにこの娘は渡せない。 今すぐ立ち去れ！ | mapped_names=
+MISSING id=10818 (x1) -> src_ch2 scene15 [サイト] ルイズ！ 頼むぞ。 | mapped_names=
+MISSING id=10819 (x1) -> src_ch2 scene16 [サイト] あ、待て！ 逃げるな！ | mapped_names=
+MISSING id=10820 (x1) -> src_ch2 scene16 [サイト] うっ！？ | mapped_names=
+MISSING id=10821 (x1) -> src_ch2 scene16 [サイト] まあまあ。 それよりここは、やっぱり人工呼吸で……。 | mapped_names=
+MISSING id=10822 (x1) -> src_ch2 scene16 [サイト] ぐおおっ！ 頭が割れるように痛い！ | mapped_names=
+MISSING id=10823 (x1) -> src_ch2 scene16 [サイト] え、どうするって……なにが？ | mapped_names=
+MISSING id=10824 (x1) -> src_ch2 scene16 [サイト] だ、駄目だ！ この娘を途中で放り出すなんて！ | mapped_names=
+MISSING id=10825 (x1) -> src_ch2 scene16 [サイト] そ、それは……。 一度かかわった以上、 最後まで面倒を見るのが筋ってもんだろ？ | mapped_names=
+MISSING id=10826 (x1) -> src_ch2 scene16 [サイト] い、いや、ちょっと待て！？ さっき見つけたばかりの娘を相手に、 俺が何をしてるって言うんだ、おまえは。 | mapped_names=
+MISSING id=10827 (x1) -> src_ch2 scene16 [サイト] うっ！ そう言われたら、確かにそのとおり。 | mapped_names=
+MISSING id=10828 (x1) -> src_ch2 scene17 [サイト] なにもしてない！ この娘は、本当に初めて会ったんだよ！ | mapped_names=
+MISSING id=10829 (x1) -> src_ch2 scene17 [サイト] この娘は俺の故郷のクラスメイトに 良く似ているんだ。 | mapped_names=
+MISSING id=10830 (x1) -> src_ch2 scene17 [サイト] つまり、だ。 誰かの酔狂ないたずらじゃなければ……、 | mapped_names=
+MISSING id=10831 (x1) -> src_ch2 scene17 [サイト] この娘は俺のいた世界の手がかりを 知ってるかもしれないんだ。 | mapped_names=
+MISSING id=10832 (x1) -> src_ch2 scene17 [サイト] 元の世界に戻る手がかりが、俺は欲しい。 あ、もちろん倒れてる人を助けたいっていう のも本当だけどな。 | mapped_names=
+MISSING id=10833 (x1) -> src_ch2 scene17 [サイト] 正真正銘、本当のことだ。 | mapped_names=
+MISSING id=10834 (x1) -> src_ch2 scene17 [サイト] すまないけど、頼む。 | mapped_names=
+MISSING id=10835 (x1) -> src_ch2 scene17 [サイト] ああ。 | mapped_names=
+MISSING id=10836 (x1) -> src_ch2 scene18 [サイト] 記憶にございません。 いや本当に。 マジで。 | mapped_names=
+MISSING id=10837 (x1) -> src_ch2 scene18 [サイト] いや待て本当、嘘じゃないんだってば。 落ち着いてください、ルイズさん。 | mapped_names=
+MISSING id=10838 (x1) -> src_ch2 scene18 [サイト] のぉぉぉーっ！ | mapped_names=
+MISSING id=10839 (x1) -> src_ch2 scene18 [サイト] ……死んでる。 | mapped_names=
+MISSING id=10840 (x1) -> src_ch2 scene18 [サイト] ……お願いします。 | mapped_names=
+MISSING id=10841 (x1) -> src_ch2 scene18 [サイト] だから、誤解だってばよー。 | mapped_names=
+MISSING id=10842 (x1) -> src_ch2 scene18 [サイト] ……はいぃ。 | mapped_names=
+MISSING id=10843 (x1) -> src_ch2 scene19 [サイト] それは……、帰ってから考えよう。 | mapped_names=
+MISSING id=10844 (x1) -> src_ch2 scene20 [サイト] なあ、どうだった？ どこか怪我してるとか、なにか病気とか、 大変なことになってないか？ | mapped_names=
+MISSING id=10845 (x1) -> src_ch2 scene20 [サイト] そっか……良かった。 ありがとな、モンモン。 | mapped_names=
+MISSING id=10846 (x1) -> src_ch2 scene20 [サイト] ああ、うん。 でも、本当にありがとうな。 | mapped_names=
+MISSING id=10847 (x1) -> src_ch2 scene20 [サイト] え、ええと……。 | mapped_names=
+MISSING id=10848 (x1) -> src_ch2 scene21 [サイト] えーと、どうしたんだっけルイズ？ | mapped_names=
+MISSING id=10849 (x1) -> src_ch2 scene22 [サイト] えーと、どうしたんだっけシエスタ？ | mapped_names=
+MISSING id=10850 (x1) -> src_ch2 scene23 [サイト] えーと、えーと、そ、そう！ 街で見かけて、いろいろと大変そうだから 連れて来ちゃったんだよ！ | mapped_names=
+MISSING id=10851 (x1) -> src_ch2 scene23 [サイト] はははっ。 俺は、イケナイ子だなぁ……。 | mapped_names=
+MISSING id=10852 (x1) -> src_ch2 scene24 [サイト] うん。 恩にきるぜ、モンモン。 | mapped_names=
+MISSING id=10853 (x1) -> src_ch2 scene24 [サイト] それで……ひとつ、頼みがあるんだ。 | mapped_names=
+MISSING id=10854 (x1) -> src_ch2 scene24 [サイト] 実は、彼女のことは、学院の他の連中には、 秘密にしておいてほしいんだ。 | mapped_names=
+MISSING id=10855 (x1) -> src_ch2 scene24 [サイト] とりあえず、命に別状はないんだな。 ちょっと安心したよ。 | mapped_names=
+MISSING id=10856 (x1) -> src_ch2 scene24 [サイト] そうか？ 悪いな、シエスタ。 面倒かけちゃって。 | mapped_names=
+MISSING id=10857 (x1) -> src_ch2 scene24 [サイト] え。 あ、ありがと……。 | mapped_names=
+MISSING id=10858 (x1) -> src_ch2 scene24 [サイト] って、そんなに引っ張んなよ、おい。 あいた、いたた、痛いって！ | mapped_names=
+MISSING id=10859 (x1) -> src_ch2 scene28 [サイト] さぁて、今日も寝るとしますか。 | mapped_names=
+MISSING id=10860 (x1) -> src_ch2 scene28 [サイト] へ？ だって、俺の寝床は床のワラ……。 | mapped_names=
+MISSING id=10861 (x1) -> src_ch2 scene28 [サイト] え……いいの？ | mapped_names=
+MISSING id=10862 (x1) -> src_ch2 scene28 [サイト] あ、ああ……うん。 | mapped_names=
+MISSING id=10863 (x1) -> src_ch2 scene28 [サイト] う、うん。 | mapped_names=
+MISSING id=10864 (x1) -> src_ch2 scene28 [サイト] あ、ごめん。 | mapped_names=
+MISSING id=10865 (x1) -> src_ch2 scene28 [サイト] こうすると、月がよく見えるからさ……。 つい。 | mapped_names=
+MISSING id=10866 (x1) -> src_ch2 scene28 [サイト] ルイズ。 この世界には月が２つあるんだよな。 | mapped_names=
+MISSING id=10867 (x1) -> src_ch2 scene28 [サイト] そうだよなあ。 おまえには、当たり前のことなんだよな。 | mapped_names=
+MISSING id=10868 (x1) -> src_ch2 scene28 [サイト] ……。 | mapped_names=
+MISSING id=10869 (x1) -> src_ch2 scene28 [サイト] すぅ……すぅ……。 | mapped_names=
+MISSING id=10870 (x1) -> src_ch2 scene29 [サイト] んー……ふああ。 もう朝かー……今、何時だろ？ | mapped_names=
+MISSING id=10871 (x1) -> src_ch2 scene29 [サイト] ルイズが起きる前に、 洗顔の準備でもしなきゃ……。 ふああ。 | mapped_names=
+MISSING id=10872 (x1) -> src_ch2 scene29 [サイト] ああ…。 でも、久しぶりのベッドが心地よくて…、 起きることができない……。 | mapped_names=
+MISSING id=10873 (x1) -> src_ch2 scene29 [サイト] ん……？ | mapped_names=
+MISSING id=10874 (x1) -> src_ch2 scene29 [サイト] え、シエスタ？ | mapped_names=
+MISSING id=10875 (x1) -> src_ch2 scene29 [サイト] あ……お、おはよう……シエスタ……。 | mapped_names=
+MISSING id=10876 (x1) -> src_ch2 scene29 [サイト] あーいや待った！ | mapped_names=
+MISSING id=10877 (x1) -> src_ch2 scene29 [サイト] どんな誤解をしてるのか分からないけど、 シエスタが想像してるようなラブとか、 萌えとか、そんなことぜんぜんないから。 | mapped_names=
+MISSING id=10878 (x1) -> src_ch2 scene29 [サイト] 俺の本来の寝床であるところのワラじゃ 寝づらいだろ？ | mapped_names=
+MISSING id=10879 (x1) -> src_ch2 scene29 [サイト] そこで俺のご主人様がベッドの隅っこに 入りなさいーっ、ていうから入ったわけで……。 | mapped_names=
+MISSING id=10880 (x1) -> src_ch2 scene29 [サイト] ほら、言うこと聞かないと お仕置きされるだろ、俺。 | mapped_names=
+MISSING id=10881 (x1) -> src_ch2 scene29 [サイト] だから嫌だなーとは思ったけど、 一緒のベッドに入ったわけ。 いやー、困ったなぁ……とか。 | mapped_names=
+MISSING id=10882 (x1) -> src_ch2 scene29 [サイト] え！？ | mapped_names=
+MISSING id=10883 (x1) -> src_ch2 scene29 [サイト] こっ、こここ！ | mapped_names=
+MISSING id=10884 (x1) -> src_ch2 scene29 [サイト] これはだなあ……。 | mapped_names=
+MISSING id=10885 (x1) -> src_ch2 scene30 [サイト] ルイズのやつが寝ぼけて、 俺のことを掴んでるだけで……。 | mapped_names=
+MISSING id=10886 (x1) -> src_ch2 scene30 [サイト] このままだと一生ベッドから 出られないかもなー、てへ……。 とか……どうっすか？ | mapped_names=
+MISSING id=10887 (x1) -> src_ch2 scene30 [サイト] シ、シエスタ。 | mapped_names=
+MISSING id=10888 (x1) -> src_ch2 scene30 [サイト] あ、ルイズも起きたか？ | mapped_names=
+MISSING id=10889 (x1) -> src_ch2 scene31 [サイト] え、えーと。 こういう場合は俺が言うより、 ルイズ本人に説明させた方がいいよな、うん。 | mapped_names=
+MISSING id=10890 (x1) -> src_ch2 scene31 [サイト] おい、ルイズ、ルイズ！ 頼むから起きてこの状況を説明してくれ！ っていうか俺の冤罪を証明してくれ！ | mapped_names=
+MISSING id=10891 (x1) -> src_ch2 scene31 [サイト] ルイズ！ こらー起きろー！ | mapped_names=
+MISSING id=10892 (x1) -> src_ch2 scene31 [サイト] ルっ、ルイズ！？ ちょっと待て、寝ぼけるにもほどがあるだろ！ 抱きつくな、ギュッってするな！ | mapped_names=
+MISSING id=10893 (x1) -> src_ch2 scene31 [サイト] ！！！！！ 待ってシエスタ、本当に誤解なんだ！ | mapped_names=
+MISSING id=10894 (x1) -> src_ch2 scene31 [サイト] えええっ！？ ち、違……！ | mapped_names=
+MISSING id=10895 (x1) -> src_ch2 scene31 [サイト] と、とりあえず、俺の濡れ衣ははらせたよな？ | mapped_names=
+MISSING id=10896 (x1) -> src_ch2 scene32 [サイト] ここは、第三者の証言をもって俺の無実を 証明しようと考える次第であります！ | mapped_names=
+MISSING id=10897 (x1) -> src_ch2 scene32 [サイト] 俺の相棒がいるんだよ。 おーいデルフ！ | mapped_names=
+MISSING id=10898 (x1) -> src_ch2 scene32 [サイト] 違う！ 人聞きの悪いこと言うな！ | mapped_names=
+MISSING id=10899 (x1) -> src_ch2 scene32 [サイト] この部屋の様子をずっと見てたよな？ | mapped_names=
+MISSING id=10900 (x1) -> src_ch2 scene32 [サイト] すまないけど。 俺の無実をシエスタに証明してくれないか。 | mapped_names=
+MISSING id=10901 (x1) -> src_ch2 scene32 [サイト] 頼む。 俺の名誉がかかってるんだ。 | mapped_names=
+MISSING id=10902 (x1) -> src_ch2 scene32 [サイト] うん、うん！ 本当なんだよ、信じてくれよう！ | mapped_names=
+MISSING id=10903 (x1) -> src_ch2 scene32 [サイト] だからっ！ そこで余計なことを言わない！ | mapped_names=
+MISSING id=10904 (x1) -> src_ch2 scene32 [サイト] あ？ ルイズ、起きたのか？ | mapped_names=
+MISSING id=10905 (x1) -> src_ch2 scene33 [サイト] え？ | mapped_names=
+MISSING id=10906 (x1) -> src_ch2 scene33 [サイト] 本当！？ 分かった、すぐに行くよ！ | mapped_names=
+MISSING id=10907 (x1) -> src_ch2 scene34 [サイト] な、なあ、君はどこから来たんだ？ 名前は？ | mapped_names=
+MISSING id=10908 (x1) -> src_ch2 scene34 [サイト] 俺と同じ世界から来たのか？ きみも日本人なのか？ もしかして、俺のクラスメイトの？ | mapped_names=
+MISSING id=10909 (x1) -> src_ch2 scene34 [サイト] え？ | mapped_names=
+MISSING id=10910 (x1) -> src_ch2 scene34 [サイト] そ、そうなのか。 気をつける。 | mapped_names=
+MISSING id=10911 (x1) -> src_ch2 scene34 [サイト] って、ちょっと待った！ なあ、キュルケ。 なんでここにいるんだ？ | mapped_names=
+MISSING id=10912 (x1) -> src_ch2 scene34 [サイト] へ？ | mapped_names=
+MISSING id=10913 (x1) -> src_ch2 scene35 [サイト] なあ、キュルケ。 なんでここにいるんだ？ | mapped_names=
+MISSING id=10914 (x1) -> src_ch2 scene35 [サイト] 聞いたって……誰から？ | mapped_names=
+MISSING id=10915 (x1) -> src_ch2 scene36 [サイト] なあ、タバサ。 なんでここにいるんだ？ | mapped_names=
+MISSING id=10916 (x1) -> src_ch2 scene36 [サイト] 明快な返答をありがとう。 | mapped_names=
+MISSING id=10917 (x1) -> src_ch2 scene36 [サイト] え、そうなの？ | mapped_names=
+MISSING id=10918 (x1) -> src_ch2 scene37 [サイト] なあ、シエスタ。 なんでこんなに人がいるんだ？ | mapped_names=
+MISSING id=10919 (x1) -> src_ch2 scene37 [サイト] え、俺達を呼びに来たときはいなかったのか？ | mapped_names=
+MISSING id=10920 (x1) -> src_ch2 scene37 [サイト] え、そうなの？ | mapped_names=
+MISSING id=10921 (x1) -> src_ch2 scene38 [サイト] なあ、ルイズ。 なんでこんなに人がいるんだ？ | mapped_names=
+MISSING id=10922 (x1) -> src_ch2 scene38 [サイト] うん、そりゃごもっともな言い分だけど、 このやり場のない思いを共有できそうなのは ルイズだけかなって思って。 | mapped_names=
+MISSING id=10923 (x1) -> src_ch2 scene38 [サイト] え？ | mapped_names=
+MISSING id=10924 (x1) -> src_ch2 scene39 [サイト] ええとだな。 説明すると、昨日、町外れで倒れてたきみを、 俺とルイズが拾って、ここに連れて来たんだ。 | mapped_names=
+MISSING id=10925 (x1) -> src_ch2 scene39 [サイト] やっぱり高凪さんか……。 | mapped_names=
+MISSING id=10926 (x1) -> src_ch2 scene39 [サイト] ああ、俺、平賀　才人。 高凪さんお久しぶり。 | mapped_names=
+MISSING id=10927 (x1) -> src_ch2 scene39 [サイト] うわっ！？ | mapped_names=
+MISSING id=10928 (x1) -> src_ch2 scene40 [サイト] あ、ああ……。 春奈ね……。 | mapped_names=
+MISSING id=10929 (x1) -> src_ch2 scene40 [サイト] ふえっ！？ | mapped_names=
+MISSING id=10930 (x1) -> src_ch2 scene40 [サイト] おはあっ！？ | mapped_names=
+MISSING id=10931 (x1) -> src_ch2 scene40 [サイト] ああっ！ タバサ、いつのまに部屋の隅に！？ | mapped_names=
+MISSING id=10932 (x1) -> src_ch2 scene40 [サイト] 離れろって……。 | mapped_names=
+MISSING id=10933 (x1) -> src_ch2 scene41 [サイト] はい、ただいま。 | mapped_names=
+MISSING id=10934 (x1) -> src_ch2 scene41 [サイト] うわあ。 なんかこうマシュマロのような感触が 俺の顔と体を取り巻いて離れませんよ！？ | mapped_names=
+MISSING id=10935 (x1) -> src_ch2 scene42 [サイト] いいえ、それは無理ですご主人様。 | mapped_names=
+MISSING id=10936 (x1) -> src_ch2 scene42 [サイト] いや、よく見ろって。 離れようにも、俺身動きとれねえって。 | mapped_names=
+MISSING id=10937 (x1) -> src_ch2 scene42 [サイト] いやだから離れないんじゃなくて 離してくれないんだってば！？ | mapped_names=
+MISSING id=10938 (x1) -> src_ch2 scene43 [サイト] って、ちょっと待て！ こんなところで魔法なんか使ったら……！ | mapped_names=
+MISSING id=10939 (x1) -> src_ch2 scene43 [サイト] どわああっ！！ | mapped_names=
+MISSING id=10940 (x1) -> src_ch2 scene44 [サイト] ……。 | mapped_names=
+MISSING id=10941 (x1) -> src_ch2 scene44 [サイト] えっ！？ | mapped_names=
+MISSING id=10942 (x1) -> src_ch2 scene44 [サイト] いえ、なんでもないです。 | mapped_names=
+MISSING id=10943 (x1) -> src_ch2 scene45 [サイト] だったら、俺の部屋に来るといいよ。 | mapped_names=
+MISSING id=10944 (x1) -> src_ch2 scene45 [サイト] いいっていいって。 シエスタの部屋を壊したの、 俺のご主人様だろ？ | mapped_names=
+MISSING id=10945 (x1) -> src_ch2 scene45 [サイト] まあ、そうとも言う。 | mapped_names=
+MISSING id=10946 (x1) -> src_ch2 scene46 [サイト] キュルケの部屋はどうだ？ | mapped_names=
+MISSING id=10947 (x1) -> src_ch2 scene46 [サイト] え、そうなのか？ | mapped_names=
+MISSING id=10948 (x1) -> src_ch2 scene46 [サイト] そそそ、そうだぞキュルケ！ ルイズの部屋には俺もいるんだぞ！？ | mapped_names=
+MISSING id=10949 (x1) -> src_ch2 scene46 [サイト] なるほど、説得力あるなあ。 | mapped_names=
+MISSING id=10950 (x1) -> src_ch2 scene47 [サイト] なんとかなりませんか学院長。 | mapped_names=
+MISSING id=10951 (x1) -> src_ch2 scene48 [サイト] あ、ああ、よろしく……。 | mapped_names=
+MISSING id=10952 (x1) -> src_ch2 scene49 [サイト] 右に同じ。 | mapped_names=
+MISSING id=10953 (x1) -> src_ch2 scene49 [サイト] 俺も……いいけどさ。 | mapped_names=
+MISSING id=10954 (x1) -> src_ch2 scene54 [サイト] っていうか、おまえまで来る必要あるのか？ 一回見たら、すぐ帰れよ。 | mapped_names=
+MISSING id=10955 (x1) -> src_ch2 scene54 [サイト] 居場所って……ここじゃ駄目なのか？ | mapped_names=
+MISSING id=10956 (x1) -> src_ch2 scene54 [サイト] なに！？ ちょっと待て、ルイズ！ | mapped_names=
+MISSING id=10957 (x1) -> src_ch2 scene54 [サイト] おまえ……。 | mapped_names=
+MISSING id=10958 (x1) -> src_ch2 scene55 [サイト] そんなひどいこと言うなよ！ | mapped_names=
+MISSING id=10959 (x1) -> src_ch2 scene55 [サイト] 彼女を１人でこの世界に放り出すつもりかよ！ それがひどいって言ってんじゃねえか。 | mapped_names=
+MISSING id=10960 (x1) -> src_ch2 scene56 [サイト] そこをなんとかならないか？ | mapped_names=
+MISSING id=10961 (x1) -> src_ch2 scene56 [サイト] だ、だけど、可哀相じゃないか。 | mapped_names=
+MISSING id=10962 (x1) -> src_ch2 scene57 [サイト] お、おう。 そうだけど……。 | mapped_names=
+MISSING id=10963 (x1) -> src_ch2 scene57 [サイト] そ、それは……。 その理屈は間違ってないけど……、 でも、そんなの薄情だろ！ | mapped_names=
+MISSING id=10964 (x1) -> src_ch2 scene57 [サイト] なんだとお……！ | mapped_names=
+MISSING id=10965 (x1) -> src_ch2 scene57 [サイト] ルイズ、頼む。 彼女を、しばらくでいい、置いてやってくれ。 | mapped_names=
+MISSING id=10966 (x1) -> src_ch2 scene57 [サイト] ……サンキューな、ルイズ。 | mapped_names=
+MISSING id=10967 (x1) -> src_ch2 scene57 [サイト] へ？ い、いや、俺はなにも……。 | mapped_names=
+MISSING id=10968 (x1) -> src_ch2 scene57 [サイト] やっぱさ、この世界に飛ばされて １人きりって、辛いじゃないか。 | mapped_names=
+MISSING id=10969 (x1) -> src_ch2 scene57 [サイト] え？ | mapped_names=
+MISSING id=10970 (x1) -> src_ch2 scene57 [サイト] あ……そうか、その可能性もあるんだよな。 | mapped_names=
+MISSING id=10971 (x1) -> src_ch2 scene57 [サイト] まあ、おまえは知らなくていいから。 | mapped_names=
+MISSING id=10972 (x1) -> src_ch2 scene57 [サイト] 俺みたいな、特殊能力……。 | mapped_names=
+MISSING id=10973 (x1) -> src_ch2 scene57 [サイト] それって……。 | mapped_names=
+MISSING id=10974 (x1) -> src_ch2 scene58 [サイト] 彼女がこの世界に来たのは、偶然ってことか？ 俺のように召喚されて来たんじゃなくて、 たまたま来ちまったと？ | mapped_names=
+MISSING id=10975 (x1) -> src_ch2 scene58 [サイト] うーん……。 | mapped_names=
+MISSING id=10976 (x1) -> src_ch2 scene59 [サイト] モンモンが見落としたってことはないのか？ | mapped_names=
+MISSING id=10977 (x1) -> src_ch2 scene59 [サイト] いいえ、滅相もない。 | mapped_names=
+MISSING id=10978 (x1) -> src_ch2 scene59 [サイト] でも、ということは、 彼女は俺みたいに使い魔として召喚されたわけ じゃないってことか。 | mapped_names=
+MISSING id=10979 (x1) -> src_ch2 scene60 [サイト] ま、でも、詳しい話を聞けば、 お互い日本に戻る手がかりになるかも しれないしな。 | mapped_names=
+MISSING id=10980 (x1) -> src_ch2 scene60 [サイト] とりあえず、俺で良かったら力になるからさ。 元気だしていこうぜ。 | mapped_names=
+MISSING id=10981 (x1) -> src_ch2 scene60 [サイト] そ、そうか？ | mapped_names=
+MISSING id=13655 (x1) -> src_ch9 scene427 [サイト] 正直不安だが、分かった！ | mapped_names=
+MISSING id=14141 (x1) -> src_ch2 scene61 [部下] 道に倒れていたのを発見しましたが、 我々が接触する前に２人連れが先に接触。 戦闘になり、敗退しました。 | mapped_names=
+MISSING id=14142 (x1) -> src_ch2 scene61 [部下] はい、若い貴族の娘とインテリジェンスソード を持った平民の２人連れです。 | mapped_names=
+MISSING id=14143 (x1) -> src_ch2 scene61 [部下] 例の娘はその２人連れに連れられて、 トリステインの魔法学院に行ったようです。 | mapped_names=
+MISSING id=14144 (x1) -> src_ch2 scene61 [部下] ははっ。 | mapped_names=
+MISSING id=14171 (x1) -> src_ch2 scene1014 [シエスタ] すみません、サイトさん。 こんなところまでついて来てもらって。 | mapped_names=
+MISSING id=14172 (x1) -> src_ch2 scene1014 [シエスタ] はい。 この辺りなら、学院から近いので、 特に危険はありませんから。 | mapped_names=
+MISSING id=14173 (x1) -> src_ch2 scene1014 [シエスタ] それは、お仕事ですから。 それに、結構仕事の合間にちゃんと 休憩とかしてるんですよ。 | mapped_names=
+MISSING id=14174 (x1) -> src_ch2 scene1014 [シエスタ] だから、大丈夫です。 それにサイトさんだって、 働きづめじゃないですか？ | mapped_names=
+MISSING id=14175 (x1) -> src_ch2 scene1014 [シエスタ] はぁ……。 あ、あった。 サイトさん、ありましたよ。 | mapped_names=
+MISSING id=14176 (x1) -> src_ch2 scene1014 [シエスタ] ええ。 季節によって採れる種類は違いますけど、 よくこうして山菜を摘みに来るんです。 | mapped_names=
+MISSING id=14177 (x1) -> src_ch2 scene1014 [シエスタ] 貴族の方々の口には合わないみたいですが、 わたし達が食べる料理によく使うんです。 料理しだいでは結構食べられるんですよ。 | mapped_names=
+MISSING id=14178 (x1) -> src_ch2 scene1015 [シエスタ] えっ！？ | mapped_names=
+MISSING id=14179 (x1) -> src_ch2 scene1015 [シエスタ] え、ええっと……。 サ、サイトさん今なんて……。 | mapped_names=
+MISSING id=14180 (x1) -> src_ch2 scene1015 [シエスタ] そ、そんな……。 やだ、サイトさんたら……。 | mapped_names=
+MISSING id=14181 (x1) -> src_ch2 scene1015 [シエスタ] わ、わたし……、その……。 こっ、今度サイトさんにも 山菜料理をご馳走しますね！ | mapped_names=
+MISSING id=14182 (x1) -> src_ch2 scene1016 [シエスタ] 節約っていうか……。 せっかく食べられるのに、 なんだかもったいないじゃないですか。 | mapped_names=
+MISSING id=14183 (x1) -> src_ch2 scene1016 [シエスタ] そ、そうなんですか。 | mapped_names=
+MISSING id=14184 (x1) -> src_ch2 scene1016 [シエスタ] そうですか……。 わたしは、これが普通だと思っていました。 | mapped_names=
+MISSING id=14185 (x1) -> src_ch2 scene1017 [シエスタ] おいしいですよ。 ちょうどいいです。 今度、ご馳走しますよ。 | mapped_names=
+MISSING id=14186 (x1) -> src_ch2 scene1017 [シエスタ] はい。 サイトさん、わたしの実家の料理を 気に入っていただいているようですし。 | mapped_names=
+MISSING id=14187 (x1) -> src_ch2 scene1017 [シエスタ] 母さんとかから教わった山菜料理の レパートリー。 結構ありますから、いろいろ作れますよ。 | mapped_names=
+MISSING id=14188 (x1) -> src_ch2 scene1018 [シエスタ] さ、どんどん摘んで、 たくさん持って帰りましょう！ | mapped_names=
+MISSING id=14189 (x1) -> src_ch2 scene1018 [シエスタ] ありがとうございます。 うふふ……。 今日は、いっぱい摘んじゃいますね。 | mapped_names=
+MISSING id=14372 (x1) -> src_ch2 scene1224 [シエスタ] はい？ | mapped_names=
+MISSING id=14373 (x1) -> src_ch2 scene1224 [シエスタ] あ、サイトさん？ どうぞ。 | mapped_names=
+MISSING id=14374 (x1) -> src_ch2 scene1224 [シエスタ] どうしたんですか、サイトさん。 なにか、忘れ物でも？ | mapped_names=
+MISSING id=14375 (x1) -> src_ch2 scene1224 [シエスタ] いえ、そんな、迷惑だなんて。 わたしは……その、むしろ大歓迎です。 | mapped_names=
+MISSING id=14376 (x1) -> src_ch2 scene1224 [シエスタ] いいえ、それは構いません。 困った時はお互い様です。 それに、目を覚まさないのはやはり心配です。 | mapped_names=
+MISSING id=14377 (x1) -> src_ch2 scene1224 [シエスタ] 仕事の空いた時間だけですが、 看護はしますので、 サイトさんは安心してお休みください。 | mapped_names=
+MISSING id=14378 (x1) -> src_ch2 scene1224 [シエスタ] もう。 何度も言いましたけど、 本当に気にしないでくださいね。 | mapped_names=
+MISSING id=14379 (x1) -> src_ch2 scene1224 [シエスタ] ……ふふっ。 | mapped_names=
+MISSING id=14380 (x1) -> src_ch2 scene1224 [シエスタ] でも……。 この方の髪の色や、肌の色。 サイトさんやわたしと同じなんですよね。 | mapped_names=
+MISSING id=14381 (x1) -> src_ch2 scene1224 [シエスタ] これはわたしの想像なんですが……。 この方は、サイトさんや、わたしの ひいおじいちゃんと同じ国の方なんでしょうか？ | mapped_names=
+MISSING id=14382 (x1) -> src_ch2 scene1225 [シエスタ] そうですか……。 サイトさんと、同じ国の人……。 それじゃ、サイトさんも気になりますよね。 | mapped_names=
+MISSING id=14383 (x1) -> src_ch2 scene1225 [シエスタ] そうですね。 | mapped_names=
+MISSING id=14384 (x1) -> src_ch2 scene1226 [シエスタ] そうなんですか？ | mapped_names=
+MISSING id=14385 (x1) -> src_ch2 scene1226 [シエスタ] あ、そうですね。 | mapped_names=
+MISSING id=14386 (x1) -> src_ch2 scene1227 [シエスタ] そうですね。 | mapped_names=
+MISSING id=14387 (x1) -> src_ch2 scene1228 [シエスタ] この髪の色に肌の色。 それに、サイトさんの故郷の服……。 | mapped_names=
+MISSING id=14388 (x1) -> src_ch2 scene1228 [シエスタ] ……偶然にしては、 ちょっと重なりすぎじゃないでしょうか。 | mapped_names=
+MISSING id=14389 (x1) -> src_ch2 scene1228 [シエスタ] やっぱり……期待していたいんですね……。 | mapped_names=
+MISSING id=14390 (x1) -> src_ch2 scene1228 [シエスタ] 元の世界……、ですか。 | mapped_names=
+MISSING id=14391 (x1) -> src_ch2 scene1228 [シエスタ] あ、はい。 おやすみなさい、サイトさん。 | mapped_names=
+MISSING id=14502 (x1) -> src_ch2 scene20 [シエスタ] ああ、いいんです。 気にしないでくださいミス・ヴァリエール。 困ってる人を助けるためですもの。 | mapped_names=
+MISSING id=14503 (x1) -> src_ch2 scene20 [シエスタ] それに……サイトさんの頼みですし。 | mapped_names=
+MISSING id=14504 (x1) -> src_ch2 scene22 [シエスタ] ええと、そ、そう！ わたしの故郷の村から出てきた 遠縁の娘なんです。 | mapped_names=
+MISSING id=14505 (x1) -> src_ch2 scene22 [シエスタ] 家出してきたんで、何日か泊めようと思って。 | mapped_names=
+MISSING id=14506 (x1) -> src_ch2 scene24 [シエスタ] 良かったですね。 サイトさん、ミス・ヴァリエール。 | mapped_names=
+MISSING id=14507 (x1) -> src_ch2 scene24 [シエスタ] ここはわたしが看病しておきます。 お２人は、もうお休みになってくださいな。 | mapped_names=
+MISSING id=14508 (x1) -> src_ch2 scene24 [シエスタ] いいんですよ、これくらい。 サイトさんのお役に立てるんでしたら。 | mapped_names=
+MISSING id=14509 (x1) -> src_ch2 scene29 [シエスタ] おはようございます、サイトさん。 ミス・ヴァリエール。 | mapped_names=
+MISSING id=14510 (x1) -> src_ch2 scene29 [シエスタ] 朝早くにすみません、実は昨夜の……。 | mapped_names=
+MISSING id=14511 (x1) -> src_ch2 scene29 [シエスタ] ……。 | mapped_names=
+MISSING id=14512 (x1) -> src_ch2 scene29 [シエスタ] ２人が同じベッドで……。 | mapped_names=
+MISSING id=14513 (x1) -> src_ch2 scene29 [シエスタ] ……へえ？ | mapped_names=
+MISSING id=14514 (x1) -> src_ch2 scene29 [シエスタ] そこまでは分かりました。 でしたら、サイトさんの服を掴んでいる、 それは？ | mapped_names=
+MISSING id=14515 (x1) -> src_ch2 scene29 [シエスタ] はい？ | mapped_names=
+MISSING id=14516 (x1) -> src_ch2 scene30 [シエスタ] それは大変ですね。 | mapped_names=
+MISSING id=14517 (x1) -> src_ch2 scene30 [シエスタ] 一体どうやって、あのミス・ヴァリエールの 気を引かせたのかなぁ……。 気になるなぁ。 | mapped_names=
+MISSING id=14518 (x1) -> src_ch2 scene31 [シエスタ] ！！！！！！ | mapped_names=
+MISSING id=14519 (x1) -> src_ch2 scene31 [シエスタ] サ……サイトさん……。 | mapped_names=
+MISSING id=14520 (x1) -> src_ch2 scene31 [シエスタ] あのミス・ヴァリエールと、 そこまで親密な仲になっていただなんて……。 わたし、全然知りませんでした。 | mapped_names=
+MISSING id=14521 (x1) -> src_ch2 scene31 [シエスタ] は、はい……疑ったりして、 申し訳ございません。 | mapped_names=
+MISSING id=14522 (x1) -> src_ch2 scene32 [シエスタ] 第三者……って、今この部屋には サイトさんとわたし。 ミス・ヴァリエールしかいませんよ。 | mapped_names=
+MISSING id=14523 (x1) -> src_ch2 scene32 [シエスタ] え、ええっ！？ そんな、わたしまだ心の準備が！ | mapped_names=
+MISSING id=14524 (x1) -> src_ch2 scene32 [シエスタ] ……本当なんですね？ | mapped_names=
+MISSING id=14525 (x1) -> src_ch2 scene33 [シエスタ] そうです。 あの娘のことで来たんです。 | mapped_names=
+MISSING id=14526 (x1) -> src_ch2 scene33 [シエスタ] あの娘がさっき目を覚ましたんです。 それでわたし、サイトさんとミス・ ヴァリエールにお知らせしようと思って……。 | mapped_names=
+MISSING id=14527 (x1) -> src_ch2 scene33 [シエスタ] あ、サイトさん。 待ってください！ | mapped_names=
+MISSING id=14528 (x1) -> src_ch2 scene37 [シエスタ] わ、わたしにも分かりません。 | mapped_names=
+MISSING id=14529 (x1) -> src_ch2 scene37 [シエスタ] はい。 ミス・モンモランシーには お知らせしましたけど、他の方々は全然……。 | mapped_names=
+MISSING id=14530 (x1) -> src_ch2 scene38 [シエスタ] はい。ミス・モンモランシーには お知らせしましたけど、 他の方々には全然……。 | mapped_names=
+MISSING id=14531 (x1) -> src_ch2 scene39 [シエスタ] あ、いえ、わたしは別になにも……。 | mapped_names=
+MISSING id=14532 (x1) -> src_ch2 scene39 [シエスタ] そこをお２人が助けられたんですね。 運が良かったです、本当に。 | mapped_names=
+MISSING id=14533 (x1) -> src_ch2 scene39 [シエスタ] うぁっ！？ | mapped_names=
+MISSING id=14534 (x1) -> src_ch2 scene40 [シエスタ] わ、わたしだって負けません！ | mapped_names=
+MISSING id=14535 (x1) -> src_ch2 scene41 [シエスタ] ここで離れたら、負けです！ | mapped_names=
+MISSING id=14536 (x1) -> src_ch2 scene42 [シエスタ] サイトさんっ。 | mapped_names=
+MISSING id=14537 (x1) -> src_ch2 scene44 [シエスタ] ……。 | mapped_names=
+MISSING id=14538 (x1) -> src_ch2 scene44 [シエスタ] ええと、わたしは……。 | mapped_names=
+MISSING id=14539 (x1) -> src_ch2 scene44 [シエスタ] あの……、学院長。 修理が終わるまで、わたしはどうしたら よろしいんでしょう？ | mapped_names=
+MISSING id=14540 (x1) -> src_ch2 scene45 [シエスタ] ええっ？ | mapped_names=
+MISSING id=14541 (x1) -> src_ch2 scene45 [シエスタ] で、でも、いいんですか？ | mapped_names=
+MISSING id=14542 (x1) -> src_ch2 scene46 [シエスタ] え？ え？ ええ？ | mapped_names=
+MISSING id=14543 (x1) -> src_ch2 scene46 [シエスタ] ええっ？ | mapped_names=
+MISSING id=14544 (x1) -> src_ch2 scene46 [シエスタ] あ、それはわたし全然かまいませんけどっ、 むしろ望むところなんですが！ でもいいんですか？ | mapped_names=
+MISSING id=14545 (x1) -> src_ch2 scene46 [シエスタ] はい！ 頑張ります！ | mapped_names=
+MISSING id=14546 (x1) -> src_ch2 scene47 [シエスタ] あ、はい。 お願いします。 | mapped_names=
+MISSING id=14547 (x1) -> src_ch2 scene47 [シエスタ] ええっ？ | mapped_names=
+MISSING id=14548 (x1) -> src_ch2 scene48 [シエスタ] あの、あのっ！ ふつつかものですけど、よろしくお願いします。 サイトさん！　ミス・ヴァリエール！ | mapped_names=
+MISSING id=14549 (x1) -> src_ch2 scene57 [シエスタ] あのあの、サイトさんも、 ミス・ヴァリエールも、 落ち着いてください。 | mapped_names=
+MISSING id=14550 (x1) -> src_ch2 scene60 [シエスタ] ……。 | mapped_names=
+MISSING id=15254 (x1) -> src_ch2 scene1019 [タバサ] ……何か用？ | mapped_names=
+MISSING id=15255 (x1) -> src_ch2 scene1019 [タバサ] ……本を読むのがいい。 | mapped_names=
+MISSING id=15256 (x1) -> src_ch2 scene1019 [タバサ] ……必要なことは、全部魔法でできる。 だから、特にない。 | mapped_names=
+MISSING id=15257 (x1) -> src_ch2 scene1019 [タバサ] ……そう。 | mapped_names=
+MISSING id=15258 (x1) -> src_ch2 scene1020 [タバサ] ……いい。 | mapped_names=
+MISSING id=15259 (x1) -> src_ch2 scene1020 [タバサ] ……わたしの読書速度に合わせて ページをめくることが、できると思えない。 | mapped_names=
+MISSING id=15260 (x1) -> src_ch2 scene1020 [タバサ] ……そう。 | mapped_names=
+MISSING id=15261 (x1) -> src_ch2 scene1020 [タバサ] ……魔法書。 | mapped_names=
+MISSING id=15262 (x1) -> src_ch2 scene1021 [タバサ] ……いい。 | mapped_names=
+MISSING id=15263 (x1) -> src_ch2 scene1021 [タバサ] ……遠慮してない。 | mapped_names=
+MISSING id=15264 (x1) -> src_ch2 scene1021 [タバサ] ……読みづらい。 | mapped_names=
+MISSING id=15265 (x1) -> src_ch2 scene1021 [タバサ] ……おろして。 | mapped_names=
+MISSING id=15266 (x1) -> src_ch2 scene1022 [タバサ] ……いい。 | mapped_names=
+MISSING id=15267 (x1) -> src_ch2 scene1022 [タバサ] ……もう少し上。 | mapped_names=
+MISSING id=15407 (x1) -> src_ch2 scene1240 [タバサ] ……口を閉じる。 | mapped_names=
+MISSING id=15408 (x1) -> src_ch2 scene1241 [タバサ] ……『風』系統に『火』系統を重ねる際生じる、 特殊効果についての最新学説と各国討論の 概説。 | mapped_names=
+MISSING id=15409 (x1) -> src_ch2 scene1241 [タバサ] ……だから、あなたが読んでも無意味。 | mapped_names=
+MISSING id=15410 (x1) -> src_ch2 scene1241 [タバサ] ……大丈夫。 | mapped_names=
+MISSING id=15411 (x1) -> src_ch2 scene1242 [タバサ] ……『風』系統に『火』系統を重ねる際生じる、 特殊効果についての最新学説と各国討論の 概説。 | mapped_names=
+MISSING id=15412 (x1) -> src_ch2 scene1242 [タバサ] ……あなたには、分からなくてもいいこと。 | mapped_names=
+MISSING id=15413 (x1) -> src_ch2 scene1243 [タバサ] ……あなたは知らなくていいこと。 | mapped_names=
+MISSING id=15414 (x1) -> src_ch2 scene1243 [タバサ] ……『風』系統に『火』系統を重ねる際生じる、 特殊効果についての最新学説と各国討論の 概説。 | mapped_names=
+MISSING id=15415 (x1) -> src_ch2 scene1243 [タバサ] ……だから、あなたが読んでも無意味。 | mapped_names=
+MISSING id=15416 (x1) -> src_ch2 scene1243 [タバサ] ……別に。 | mapped_names=
+MISSING id=15545 (x1) -> src_ch2 scene36 [タバサ] ……モンモランシーに聞いて、 キュルケに連れて来られた。 | mapped_names=
+MISSING id=15546 (x1) -> src_ch2 scene36 [タバサ] ……でも、興味はある。 | mapped_names=
+MISSING id=15547 (x1) -> src_ch2 scene37 [タバサ] ……でも、興味はある。 | mapped_names=
+MISSING id=15548 (x1) -> src_ch2 scene40 [タバサ] ……地獄絵図。 | mapped_names=
+MISSING id=15549 (x1) -> src_ch2 scene43 [タバサ] 被害甚大……。 | mapped_names=
+MISSING id=15550 (x1) -> src_ch2 scene44 [タバサ] ……右に同じ。 | mapped_names=
+MISSING id=15551 (x1) -> src_ch2 scene46 [タバサ] ……キュルケ。 | mapped_names=
+MISSING id=15883 (x1) -> src_ch2 scene61 [ウェザリー] 例の娘はどうなった？ | mapped_names=
+MISSING id=15884 (x1) -> src_ch2 scene61 [ウェザリー] ２人連れ？ | mapped_names=
+MISSING id=15885 (x1) -> src_ch2 scene61 [ウェザリー] 分かった。 そのまま監視を続けろ。 時を見て、次の行動に移る。 | mapped_names=
+
+=== GLOBAL EXTRA voice ids -> port location ===
+
+=== MISSING UNIQUE IDS LIST ===
+0 53 54 55 56 930 1254 1255 1256 1257 1258 1259 1260 1261 1262 1263 1264 1265 1266 1267 1268 1269 1270 1271 1272 1273 1274 1275 1461 1462 1463 1464 1465 1466 1467 1468 1469 1470 1471 1472 1473 1474 1475 1476 1477 1478 1479 1480 1481 1591 1592 1593 1594 1595 1596 1597 1598 1599 1600 1601 1602 1603 1604 1605 1837 1838 1839 1840 1841 1842 1843 1844 1845 1846 1847 1848 1849 2057 2058 2059 2060 2061 2062 2063 2064 2065 2066 2067 2068 2069 2070 2071 2072 2073 2074 2075 2076 2077 2078 2079 2080 2081 2082 2083 2730 2731 2732 2733 2734 2735 2736 2737 2738 2739 2740 2741 2742 2743 2744 2745 2746 2747 2748 2749 2750 2751 2752 2753 2754 2755 2901 2902 2903 2904 2905 2906 2907 2908 2909 2910 2911 2912 2913 2914 2915 2916 2917 2918 2919 2920 3106 3107 3108 3109 3110 3111 3112 3113 3114 3115 3116 3117 3118 3119 3120 3121 3122 3123 3124 3125 3126 3127 3128 3129 3130 3131 3132 3133 3134 3135 3136 3137 3138 3139 3140 3141 3142 3143 3144 3930 3931 3932 3933 3934 3956 3957 3958 3959 3960 3961 3962 3963 3964 3965 3966 3967 3968 3969 3970 3971 3972 4024 4025 4026 4027 4028 4029 4030 4031 4032 4033 4034 4035 4036 4037 4038 4039 4040 4041 4042 4043 4044 4045 4046 4047 4048 4049 4050 4051 4052 4053 4054 4055 4056 4057 4058 4059 4060 4061 4227 4281 4282 4283 4284 4285 4286 4287 4288 4289 4290 4291 4292 4293 4294 4295 4296 4297 4371 4372 4373 4374 4375 4376 4377 4378 4379 4380 4381 4382 4383 4384 4385 4386 4387 4388 4389 4390 4391 4392 4641 4642 4643 4644 4645 4646 4647 4648 4649 4650 4651 4652 4653 4654 4655 4656 4657 4658 4659 4894 4895 4896 4897 4898 4899 4900 4901 4902 4903 4904 4905 4906 4907 4908 4909 4910 4911 4912 4913 4914 4915 4916 4917 4918 4919 4920 4921 4922 4923 4924 4925 4926 4927 5035 5036 5037 5038 5039 5040 5041 5042 5043 5044 5045 5046 5047 5048 5049 5050 5051 5052 5053 5054 5055 5056 5057 5058 5059 5060 5061 5062 5063 5064 5065 5066 5067 5068 5069 5070 5542 5543 5544 5545 5546 5547 5548 5549 5550 5551 5552 5553 5554 5555 5556 5557 5558 5559 5560 5561 5562 5563 5564 5565 5566 5567 5568 5569 5570 5571 5572 5573 5574 5575 5576 5577 5578 5579 5580 5581 5582 5583 5584 5585 5586 5587 5588 5589 5590 5591 5592 5593 5594 5595 5596 5597 5598 5599 5600 5601 5602 5603 5604 5605 5606 5607 5608 5609 5610 5611 5612 5613 5614 5615 5616 5617 5618 5619 5620 5621 5622 5623 5624 5625 5626 5627 5628 5629 5630 5631 5632 5633 5634 5635 5636 5637 5638 5639 5640 5641 5642 5643 5644 5645 5646 5647 5648 5649 5650 5651 5653 5654 5655 5656 5657 5658 5659 5660 5661 5662 5663 5664 5665 5666 5667 5668 5669 5670 5671 5672 5673 5674 5675 5676 5677 5678 5679 5680 5681 5682 5683 5684 5685 5686 5687 5688 5689 5690 5691 5692 5693 5694 5695 5696 5697 5698 5699 5700 5701 5702 5703 5704 5705 5706 5707 5708 5709 5710 5711 5712 5713 5714 5715 5716 5717 8200 8201 8202 8203 8204 8205 8206 8207 8208 8209 8210 8211 8212 8213 8214 8215 8216 8217 8218 8219 8220 8221 8222 8223 8224 8225 8226 8227 8228 8229 8230 8231 8232 8233 8234 8235 8236 8237 8238 8239 8240 8241 8242 8243 8244 8245 8246 8247 8248 8249 8250 8251 8252 8253 8254 8255 8256 8257 8258 8259 8260 8261 8262 8263 8264 8265 8266 8267 8268 8269 8270 8271 8272 8273 8274 8275 8276 8277 8278 8279 8280 8281 8282 8283 8284 8285 8286 8287 8288 8289 8290 8291 8292 8293 8294 8295 8296 8297 8298 8299 8300 8301 8302 8303 8304 8305 8306 8307 9322 9323 9324 9325 9326 9327 9328 9329 9330 9331 9332 9333 9334 9335 9336 9337 9338 9339 9340 9341 9342 9343 9344 9345 9346 9347 9348 9349 9350 9351 9352 9353 9354 9355 9356 9357 9358 9359 9360 9361 9362 9363 9364 9365 9366 9367 9368 9369 9370 9371 9372 9373 9374 9375 9376 9377 9378 9379 9380 9381 9382 9383 9384 9385 9386 9387 9388 9389 9390 9391 9392 9393 9394 9395 9396 9397 9398 9399 9400 9401 9402 9403 9404 9405 9406 9407 9408 9409 9410 9411 9412 9413 9414 9415 9416 9417 9418 9419 9420 9421 9422 9423 9424 9425 9426 9427 9428 9429 9430 9431 9432 9433 9434 9435 9436 9437 9438 9439 9440 9441 9442 9443 9444 9445 9446 9447 9448 9449 9450 9451 9452 9453 9454 10333 10334 10335 10336 10337 10338 10339 10340 10341 10342 10343 10344 10345 10346 10347 10348 10349 10350 10351 10352 10353 10354 10355 10356 10357 10358 10359 10360 10361 10362 10363 10364 10365 10366 10367 10368 10369 10370 10371 10372 10373 10781 10782 10783 10784 10785 10786 10787 10788 10789 10790 10791 10792 10793 10794 10795 10796 10797 10798 10799 10800 10801 10802 10803 10804 10805 10806 10807 10808 10809 10810 10811 10812 10813 10814 10815 10816 10817 10818 10819 10820 10821 10822 10823 10824 10825 10826 10827 10828 10829 10830 10831 10832 10833 10834 10835 10836 10837 10838 10839 10840 10841 10842 10843 10844 10845 10846 10847 10848 10849 10850 10851 10852 10853 10854 10855 10856 10857 10858 10859 10860 10861 10862 10863 10864 10865 10866 10867 10868 10869 10870 10871 10872 10873 10874 10875 10876 10877 10878 10879 10880 10881 10882 10883 10884 10885 10886 10887 10888 10889 10890 10891 10892 10893 10894 10895 10896 10897 10898 10899 10900 10901 10902 10903 10904 10905 10906 10907 10908 10909 10910 10911 10912 10913 10914 10915 10916 10917 10918 10919 10920 10921 10922 10923 10924 10925 10926 10927 10928 10929 10930 10931 10932 10933 10934 10935 10936 10937 10938 10939 10940 10941 10942 10943 10944 10945 10946 10947 10948 10949 10950 10951 10952 10953 10954 10955 10956 10957 10958 10959 10960 10961 10962 10963 10964 10965 10966 10967 10968 10969 10970 10971 10972 10973 10974 10975 10976 10977 10978 10979 10980 10981 13655 14141 14142 14143 14144 14171 14172 14173 14174 14175 14176 14177 14178 14179 14180 14181 14182 14183 14184 14185 14186 14187 14188 14189 14372 14373 14374 14375 14376 14377 14378 14379 14380 14381 14382 14383 14384 14385 14386 14387 14388 14389 14390 14391 14502 14503 14504 14505 14506 14507 14508 14509 14510 14511 14512 14513 14514 14515 14516 14517 14518 14519 14520 14521 14522 14523 14524 14525 14526 14527 14528 14529 14530 14531 14532 14533 14534 14535 14536 14537 14538 14539 14540 14541 14542 14543 14544 14545 14546 14547 14548 14549 14550 15254 15255 15256 15257 15258 15259 15260 15261 15262 15263 15264 15265 15266 15267 15407 15408 15409 15410 15411 15412 15413 15414 15415 15416 15545 15546 15547 15548 15549 15550 15551 15883 15884 15885
+=== EXTRA UNIQUE IDS LIST ===
+
+
+=== UNMAPPED PORT NAMES BY FOLDER ===
+  0 : 15
+  1 : 1064
+  extra : 77
+    ch0_soldier_001 in 0/script-ch0.rpy
+    ch0_soldier_002 in 0/script-ch0.rpy
+    ch0_soldier_003 in 0/script-ch0.rpy
+    ch0_soldier_004 in 0/script-ch0.rpy
+    ch0_un_001 in 0/script-ch0.rpy
+    ch0_soldier_005 in 0/script-ch0.rpy
+    ch0_soldier_006 in 0/script-ch0.rpy
+    ch0_un_002 in 0/script-ch0.rpy
+    ch0_soldier_007 in 0/script-ch0.rpy
+    ch0_un_003 in 0/script-ch0.rpy
+    ch0_soldier_008 in 0/script-ch0.rpy
+    ch0_un_004 in 0/script-ch0.rpy
+    ch0_soldier_009 in 0/script-ch0.rpy
+    ch0_soldier_010 in 0/script-ch0.rpy
+    ch0_soldier_011 in 0/script-ch0.rpy
+    ch1_s_001 in 1/script-ch1_1.rpy
+    ch1_l_001 in 1/script-ch1_1.rpy
+    ch1_s_002 in 1/script-ch1_1.rpy
+    ch1_l_002 in 1/script-ch1_1.rpy
+    ch1_s_003 in 1/script-ch1_1.rpy
+    ch1_s_004 in 1/script-ch1_1.rpy
+    ch1_l_003 in 1/script-ch1_1.rpy
+    ch1_s_005 in 1/script-ch1_1.rpy
+    ch1_l_004 in 1/script-ch1_1.rpy
+    ch1_l_005 in 1/script-ch1_1.rpy
+    ch1_s_006 in 1/script-ch1_1.rpy
+    ch1_l_006 in 1/script-ch1_1.rpy
+    ch1_l_007 in 1/script-ch1_1.rpy
+    ch1_s_007 in 1/script-ch1_1.rpy
+    ch1_l_008 in 1/script-ch1_1.rpy
+    ch1_s_008 in 1/script-ch1_1.rpy
+    ch1_l_009 in 1/script-ch1_1.rpy
+    ch1_s_009 in 1/script-ch1_1.rpy
+    ch1_l_010 in 1/script-ch1_1.rpy
+    ch1_s_010 in 1/script-ch1_1.rpy
+    ch1_s_011 in 1/script-ch1_1.rpy
+    ch1_s_012 in 1/script-ch1_1.rpy
+    ch1_s_013 in 1/script-ch1_1.rpy
+    ch1_l_011 in 1/script-ch1_1.rpy
+    ch1_l_012 in 1/script-ch1_1.rpy
+    ch1_s_014 in 1/script-ch1_1.rpy
+    ch1_l_013 in 1/script-ch1_1.rpy
+    ch1_s_015 in 1/script-ch1_1.rpy
+    ch1_l_014 in 1/script-ch1_1.rpy
+    ch1_s_016 in 1/script-ch1_1.rpy
+    ch1_d_001 in 1/script-ch1_1.rpy
+    ch1_l_015 in 1/script-ch1_1.rpy
+    ch1_s_017 in 1/script-ch1_1.rpy
+    ch1_d_002 in 1/script-ch1_1.rpy
+    ch1_d_003 in 1/script-ch1_1.rpy
+    ch1_d_004 in 1/script-ch1_1.rpy
+    ch1_d_005 in 1/script-ch1_1.rpy
+    ch1_l_016 in 1/script-ch1_1.rpy
+    ch1_d_006 in 1/script-ch1_1.rpy
+    ch1_s_018 in 1/script-ch1_1.rpy
+    ch1_l_017 in 1/script-ch1_1.rpy
+    ch1_s_019 in 1/script-ch1_1.rpy
+    ch1_l_018 in 1/script-ch1_1.rpy
+    ch1_s_020 in 1/script-ch1_1.rpy
+    ch1_l_019 in 1/script-ch1_1.rpy
+    ch1_s_021 in 1/script-ch1_1.rpy
+    ch1_l_020 in 1/script-ch1_1.rpy
+    ch1_l_021 in 1/script-ch1_1.rpy
+    ch1_l_022 in 1/script-ch1_1.rpy
+    ch1_s_022 in 1/script-ch1_1.rpy
+    ch1_s_023 in 1/script-ch1_1.rpy
+    ch1_l_023 in 1/script-ch1_1.rpy
+    ch1_s_024 in 1/script-ch1_1.rpy
+    ch1_l_024 in 1/script-ch1_1.rpy
+    ch1_s_025 in 1/script-ch1_1.rpy
+    ch1_l_025 in 1/script-ch1_1.rpy
+    ch1_s_026 in 1/script-ch1_1.rpy
+    ch1_l_026 in 1/script-ch1_1.rpy
+    ch1_l_027 in 1/script-ch1_1.rpy
+    ch1_s_027 in 1/script-ch1_1.rpy
+    ch1_mage_001 in 1/script-ch1_1.rpy
+    ch1_s_028 in 1/script-ch1_1.rpy
+    ch1_l_028 in 1/script-ch1_1.rpy
+    ch1_mage_002 in 1/script-ch1_1.rpy
+    ch1_s_029 in 1/script-ch1_1.rpy
+    ch1_mage_003 in 1/script-ch1_1.rpy
+    ch1_s_030 in 1/script-ch1_1.rpy
+    ch1_s_036 in 1/script-ch1_1.rpy
+    ch1_l_031 in 1/script-ch1_1.rpy
+    ch1_s_031 in 1/script-ch1_1.rpy
+    ch1_l_029 in 1/script-ch1_1.rpy
+    ch1_s_032 in 1/script-ch1_1.rpy
+    ch1_s_037 in 1/script-ch1_1.rpy
+    ch1_l_032 in 1/script-ch1_1.rpy
+    ch1_s_038 in 1/script-ch1_1.rpy
+    ch1_l_033 in 1/script-ch1_1.rpy
+    ch1_s_033 in 1/script-ch1_1.rpy
+    ch1_s_034 in 1/script-ch1_1.rpy
+    ch1_d_007 in 1/script-ch1_1.rpy
+    ch1_mage_004 in 1/script-ch1_1.rpy
+    ch1_s_035 in 1/script-ch1_1.rpy
+    ch1_l_030 in 1/script-ch1_1.rpy
+    ch1_d_008 in 1/script-ch1_1.rpy
+    ch1_mage_005 in 1/script-ch1_1.rpy
+    ch1_s_039 in 1/script-ch1_1.rpy
+    ch1_s_063 in 1/script-ch1_1.rpy
+    ch1_d_009 in 1/script-ch1_1.rpy
+    ch1_l_034 in 1/script-ch1_1.rpy
+    ch1_d_010 in 1/script-ch1_1.rpy
+    ch1_l_035 in 1/script-ch1_1.rpy
+    ch1_d_011 in 1/script-ch1_1.rpy
+    ch1_l_036 in 1/script-ch1_1.rpy
+    ch1_s_040 in 1/script-ch1_1.rpy
+    ch1_l_037 in 1/script-ch1_1.rpy
+    ch1_s_041 in 1/script-ch1_1.rpy
+    ch1_l_038 in 1/script-ch1_1.rpy
+    ch1_s_042 in 1/script-ch1_1.rpy
+    ch1_s_043 in 1/script-ch1_1.rpy
+    ch1_l_039 in 1/script-ch1_1.rpy
+    ch1_d_012 in 1/script-ch1_1.rpy
+    ch1_s_044 in 1/script-ch1_1.rpy
+    ch1_l_040 in 1/script-ch1_1.rpy
+    ch1_s_045 in 1/script-ch1_1.rpy
+    ch1_l_041 in 1/script-ch1_1.rpy
+    ch1_s_046 in 1/script-ch1_1.rpy
+    ch1_l_042 in 1/script-ch1_1.rpy
+    ch1_s_047 in 1/script-ch1_1.rpy
+    ch1_l_043 in 1/script-ch1_1.rpy
+    ch1_s_048 in 1/script-ch1_1.rpy
+    ch1_l_044 in 1/script-ch1_1.rpy
+    ch1_s_049 in 1/script-ch1_1.rpy
+    ch1_l_045 in 1/script-ch1_1.rpy
+    ch1_s_050 in 1/script-ch1_1.rpy
+    ch1_l_046 in 1/script-ch1_1.rpy
+    ch1_d_013 in 1/script-ch1_1.rpy
+    ch1_s_051 in 1/script-ch1_1.rpy
+    ch1_l_047 in 1/script-ch1_1.rpy
+    ch1_s_052 in 1/script-ch1_1.rpy
+    ch1_l_048 in 1/script-ch1_1.rpy
+    ch1_s_053 in 1/script-ch1_1.rpy
+    ch1_s_056 in 1/script-ch1_1.rpy
+    ch1_l_053 in 1/script-ch1_1.rpy
+    ch1_s_057 in 1/script-ch1_1.rpy
+    ch1_s_058 in 1/script-ch1_1.rpy
+    ch1_s_059 in 1/script-ch1_1.rpy
+    ch1_l_054 in 1/script-ch1_1.rpy
+    ch1_s_060 in 1/script-ch1_1.rpy
+    ch1_l_055 in 1/script-ch1_1.rpy
+    ch1_s_061 in 1/script-ch1_1.rpy
+    ch1_l_056 in 1/script-ch1_1.rpy
+    ch1_s_062 in 1/script-ch1_1.rpy
+    ch1_l_049 in 1/script-ch1_1.rpy
+    ch1_s_064 in 1/script-ch1_1.rpy
+    ch1_s_054 in 1/script-ch1_1.rpy
+    ch1_l_050 in 1/script-ch1_1.rpy
+    ch1_l_051 in 1/script-ch1_1.rpy
+    ch1_s_055 in 1/script-ch1_1.rpy
+    ch1_l_052 in 1/script-ch1_1.rpy
+    ch1.10_s_001 in 1/script-ch1_10.rpy
+    ch1.10_l_001 in 1/script-ch1_10.rpy
+    ch1.10_s_002 in 1/script-ch1_10.rpy
+    ch1.10_l_002 in 1/script-ch1_10.rpy
+    ch1.10_s_003 in 1/script-ch1_10.rpy
+    ch1.10_l_003 in 1/script-ch1_10.rpy
+    ch1.10_s_004 in 1/script-ch1_10.rpy
+    ch1.10_l_004 in 1/script-ch1_10.rpy
+    ch1.10_s_005 in 1/script-ch1_10.rpy
+    ch1.10_l_005 in 1/script-ch1_10.rpy
+    ch1.10_l_006 in 1/script-ch1_10.rpy
+    ch1.10_s_006 in 1/script-ch1_10.rpy
+    ch1.10_s_007 in 1/script-ch1_10.rpy
+    ch1.10_l_007 in 1/script-ch1_10.rpy
+    ch1.10_s_008 in 1/script-ch1_10.rpy
+    ch1.10_l_008 in 1/script-ch1_10.rpy
+    ch1.10_s_009 in 1/script-ch1_10.rpy
+    ch1.10_l_009 in 1/script-ch1_10.rpy
+    ch1.10_s_012 in 1/script-ch1_10.rpy
+    ch1.10_l_011 in 1/script-ch1_10.rpy
+    ch1.10_s_013 in 1/script-ch1_10.rpy
+    ch1.10_l_012 in 1/script-ch1_10.rpy
+    ch1.10_s_014 in 1/script-ch1_10.rpy
+    ch1.10_l_013 in 1/script-ch1_10.rpy
+    ch1.10_s_015 in 1/script-ch1_10.rpy
+    ch1.10_l_014 in 1/script-ch1_10.rpy
+    ch1.10_s_016 in 1/script-ch1_10.rpy
+    ch1.10_s_017 in 1/script-ch1_10.rpy
+    ch1.10_l_015 in 1/script-ch1_10.rpy
+    ch1.10_l_016 in 1/script-ch1_10.rpy
+    ch1.10_s_018 in 1/script-ch1_10.rpy
+    ch1.10_l_017 in 1/script-ch1_10.rpy
+    ch1.10_s_010 in 1/script-ch1_10.rpy
+    ch1.10_l_010 in 1/script-ch1_10.rpy
+    ch1.10_s_011 in 1/script-ch1_10.rpy
+    ch1.10_si_001 in 1/script-ch1_10.rpy
+    ch1.10_s_020 in 1/script-ch1_10.rpy
+    ch1.10_s_021 in 1/script-ch1_10.rpy
+    ch1.10_si_002 in 1/script-ch1_10.rpy
+    ch1.10_s_022 in 1/script-ch1_10.rpy
+    ch1.10_si_003 in 1/script-ch1_10.rpy
+    ch1.10_si_004 in 1/script-ch1_10.rpy
+    ch1.10_s_023 in 1/script-ch1_10.rpy
+    ch1.10_si_005 in 1/script-ch1_10.rpy
+    ch1.10_s_024 in 1/script-ch1_10.rpy
+    ch1.10_si_006 in 1/script-ch1_10.rpy
+    ch1.10_si_007 in 1/script-ch1_10.rpy
+    ch1.10_s_025 in 1/script-ch1_10.rpy
+    ch1.10_s_026 in 1/script-ch1_10.rpy
+    ch1.10_si_008 in 1/script-ch1_10.rpy
+    ch1.10_s_027 in 1/script-ch1_10.rpy
+    ch1.10_si_009 in 1/script-ch1_10.rpy
+    ch1.10_s_028 in 1/script-ch1_10.rpy
+    ch1.10_s_029 in 1/script-ch1_10.rpy
+    ch1.10_si_010 in 1/script-ch1_10.rpy
+    ch1.10_s_030 in 1/script-ch1_10.rpy
+    ch1.10_si_011 in 1/script-ch1_10.rpy
+    ch1.10_s_031 in 1/script-ch1_10.rpy
+    ch1.10_s_033 in 1/script-ch1_10.rpy
+    ch1.10_si_014 in 1/script-ch1_10.rpy
+    ch1.10_s_034 in 1/script-ch1_10.rpy
+    ch1.10_si_015 in 1/script-ch1_10.rpy
+    ch1.10_si_016 in 1/script-ch1_10.rpy
+    ch1.10_s_035 in 1/script-ch1_10.rpy
+    ch1.10_s_036 in 1/script-ch1_10.rpy
+    ch1.10_si_017 in 1/script-ch1_10.rpy
+    ch1.10_s_037 in 1/script-ch1_10.rpy
+    ch1.10_si_018 in 1/script-ch1_10.rpy
+    ch1.10_s_038 in 1/script-ch1_10.rpy
+    ch1.10_si_019 in 1/script-ch1_10.rpy
+    ch1.10_si_012 in 1/script-ch1_10.rpy
+    ch1.10_s_032 in 1/script-ch1_10.rpy
+    ch1.10_si_013 in 1/script-ch1_10.rpy
+    ch1.10_s_039 in 1/script-ch1_10.rpy
+    ch1.10_t_001 in 1/script-ch1_10.rpy
+    ch1.10_s_040 in 1/script-ch1_10.rpy
+    ch1.10_t_002 in 1/script-ch1_10.rpy
+    ch1.10_s_041 in 1/script-ch1_10.rpy
+    ch1.10_s_042 in 1/script-ch1_10.rpy
+    ch1.10_t_003 in 1/script-ch1_10.rpy
+    ch1.10_s_043 in 1/script-ch1_10.rpy
+    ch1.10_t_004 in 1/script-ch1_10.rpy
+    ch1.10_s_044 in 1/script-ch1_10.rpy
+    ch1.10_s_045 in 1/script-ch1_10.rpy
+    ch1.10_t_005 in 1/script-ch1_10.rpy
+    ch1.10_s_046 in 1/script-ch1_10.rpy
+    ch1.10_t_006 in 1/script-ch1_10.rpy
+    ch1.10_s_047 in 1/script-ch1_10.rpy
+    ch1.10_s_048 in 1/script-ch1_10.rpy
+    ch1.10_t_007 in 1/script-ch1_10.rpy
+    ch1.10_s_049 in 1/script-ch1_10.rpy
+    ch1.10_t_008 in 1/script-ch1_10.rpy
+    ch1.10_s_050 in 1/script-ch1_10.rpy
+    ch1.10_s_051 in 1/script-ch1_10.rpy
+    ch1.10_t_009 in 1/script-ch1_10.rpy
+    ch1.10_s_052 in 1/script-ch1_10.rpy
+    ch1.10_s_053 in 1/script-ch1_10.rpy
+    ch1.10_s_054 in 1/script-ch1_10.rpy
+    ch1.10_s_055 in 1/script-ch1_10.rpy
+    ch1.10_t_010 in 1/script-ch1_10.rpy
+    ch1.10_s_056 in 1/script-ch1_10.rpy
+    ch1.10_s_057 in 1/script-ch1_10.rpy
+    ch1.10_s_058 in 1/script-ch1_10.rpy
+    ch1.10_s_059 in 1/script-ch1_10.rpy
+    ch1.10_t_011 in 1/script-ch1_10.rpy
+    ch1.10_s_060 in 1/script-ch1_10.rpy
+    ch1.10_t_012 in 1/script-ch1_10.rpy
+    ch1.10_s_061 in 1/script-ch1_10.rpy
+    ch1.10_s_062 in 1/script-ch1_10.rpy
+    ch1.10_t_013 in 1/script-ch1_10.rpy
+    ch1.10_s_063 in 1/script-ch1_10.rpy
+    ch1.10_t_014 in 1/script-ch1_10.rpy
+    ch1.10_s_064 in 1/script-ch1_10.rpy
+    ch1.10_s_065 in 1/script-ch1_10.rpy
+    ch1.10_k_001 in 1/script-ch1_10.rpy
+    ch1.10_s_066 in 1/script-ch1_10.rpy
+    ch1.10_k_002 in 1/script-ch1_10.rpy
+    ch1.10_s_067 in 1/script-ch1_10.rpy
+    ch1.10_k_003 in 1/script-ch1_10.rpy
+    ch1.10_s_068 in 1/script-ch1_10.rpy
+    ch1.10_k_004 in 1/script-ch1_10.rpy
+    ch1.10_s_069 in 1/script-ch1_10.rpy
+    ch1.10_k_005 in 1/script-ch1_10.rpy
+    ch1.10_villager_001 in 1/script-ch1_10.rpy
+    ch1.10_k_006 in 1/script-ch1_10.rpy
+    ch1.10_villager_002 in 1/script-ch1_10.rpy
+    ch1.10_k_007 in 1/script-ch1_10.rpy
+    ch1.10_s_070 in 1/script-ch1_10.rpy
+    ch1.10_k_008 in 1/script-ch1_10.rpy
+    ch1.10_s_071 in 1/script-ch1_10.rpy
+    ch1.10_villager_003 in 1/script-ch1_10.rpy
+    ch1.10_k_009 in 1/script-ch1_10.rpy
+    ch1.10_villager_004 in 1/script-ch1_10.rpy
+    ch1.10_k_010 in 1/script-ch1_10.rpy
+    ch1.10_s_072 in 1/script-ch1_10.rpy
+    ch1.10_k_011 in 1/script-ch1_10.rpy
+    ch1.10_s_073 in 1/script-ch1_10.rpy
+    ch1.10_villager_005 in 1/script-ch1_10.rpy
+    ch1.10_k_012 in 1/script-ch1_10.rpy
+    ch1.10_villager_006 in 1/script-ch1_10.rpy
+    ch1.10_k_013 in 1/script-ch1_10.rpy
+    ch1.10_s_074 in 1/script-ch1_10.rpy
+    ch1.10_s_075 in 1/script-ch1_10.rpy
+    ch1.10_k_014 in 1/script-ch1_10.rpy
+    ch1.10_s_076 in 1/script-ch1_10.rpy
+    ch1.10_s_077 in 1/script-ch1_10.rpy
+    ch1.10_k_015 in 1/script-ch1_10.rpy

@@ -4,7 +4,7 @@
 # Источник: ps2_source/chapters/chapter_10_魅惑のお姫さま.txt (SCENE 429-430).
 # Точные аргументы: ps2_source/events_full/chapter_10_魅惑のお姫さま.txt.
 #
-# Голоса: 110 (сцены 429-430). Нумерация ch9_<spk>_<NNN> — с 001 по говорящему.
+# Голоса: 112 (сцены 429-430). Нумерация ch9_<spk>_<NNN> — с 001 по говорящему.
 #   s: 8128-8161 (17)+9304-9321 (18) = 35
 #   h: 261-271 (11)+449-458 (10) = 21
 #   l: 4601-4602 (2)+4885-4893 (9) = 11
@@ -43,6 +43,22 @@ label ch9:
     # [BG stage image=+12] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
     play music t18 fadein 1.0
+    $ show_sprites(None)
+    # Восстановлены две реплики Луизы в начале сцены 429 (voice 4601/4602),
+    # пропущенные исходным портом; пары name↔id уже есть в voice_id_map.csv.
+    # [SPRITE lay1 image=+302 → l 1]
+    $ show_sprites(("l 1"))
+    # ルイズ：いい？ / わたしがお風呂から帰って来るまでに、 / ベッドメイクを済ませておくのよ。  [voice 4601]
+    voice "ch9_l_001"
+    l "Okay? / By the time I get back from my bath, / you'd better have the bed made. {#ch9_l_v4601}"
+    # JA[4601]: ルイズ：いい？ / わたしがお風呂から帰って来るまでに、 / ベッドメイクを済ませておくのよ。
+    # [SPRITE lay1 image=+306 → l 1 angry]
+    $ show_sprites(("l 1 angry"))
+    # ルイズ：わたしが目を離した隙に、 / 女の子なんか引っ張り込んだら……、 / お仕置きフルコースだからねっ！  [voice 4602]
+    voice "ch9_l_002"
+    l "If you drag some girl in here / while I'm not looking… / you'll get the full course of punishment! {#ch9_l_v4602}"
+    # JA[4602]: ルイズ：わたしが目を離した隙に、 / 女の子なんか引っ張り込んだら……、 / お仕置きフルコースだからねっ！
+    # [SPRITE lay1 hide]
     $ show_sprites(None)
     # [SPRITE lay5 image=+423 → s 3]
     $ show_sprites(("s 3"))

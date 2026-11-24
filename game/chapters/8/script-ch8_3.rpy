@@ -377,6 +377,13 @@ label ch8_3_425:
     voice "ch8_l_062"
     l "Yes, please rely on me. I'll show you my true power! {#ch8_l_062}"
     # JA[7468]: ルイズ：ええ、まかせて！ / わたしの真の実力を見せてあげるわ！
+    # Восстановлена реплика [voice 13655], пропущенная между 7468 и 7469.
+    # S9: аудио найдено — saito VOICE_ID.BIN_00003557.wav (0x3557 = 13655);
+    # строка voice и пара ch8_s_v13655,13655 добавлены (вывод S6 "NO AUDIO" снят).
+    # サイト：正直不安だが、分かった！  [voice 13655]
+    voice "ch8_s_v13655"
+    s "Honestly, I'm worried… but all right! {#ch8_s_v13655}"
+    # JA[13655]: サイト：正直不安だが、分かった！
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：こら！ / もっと、ご主人様を信じなさい。  [voice 7469]
     voice "ch8_l_063"

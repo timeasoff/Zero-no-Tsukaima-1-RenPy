@@ -1,0 +1,669 @@
+=== S7 GLOBAL VOICE-ID COVERAGE ===
+srcN | folder | src_voice | port_voice(mapped) | src_replik | missing | extra | unmapped
+  1 |      0 |    15 |     0 |     15 |   15 |    0 |  15
+  2 |      1 |  1067 |     0 |   1244 | 1067 |    0 | 1064
+  3 |      2 |  1281 |  1281 |   1383 |    0 |    0 |   0
+  4 |      3 |  1014 |  1014 |   1078 |    0 |    0 |   0
+  5 |      4 |   983 |   983 |   1072 |    0 |    0 |   0
+  6 |      5 |  1324 |  1324 |   1470 |    0 |    0 |   0
+  7 |      6 |   418 |   418 |    431 |    0 |    0 |   0
+  8 |      7 |   331 |   331 |    336 |    0 |    0 |   0
+  9 |      8 |   369 |   367 |    378 |    2 |    0 |   0
+ 10 |      9 |   110 |   110 |    120 |    0 |    0 |   0
+ 11 |     10 |   414 |   414 |    492 |    0 |    0 |   0
+ 12 |     11 |   550 |   357 |    618 |  193 |    0 |   0
+ 13 |     12 |   401 |   400 |    450 |    1 |    0 |   0
+ 14 |     13 |   357 |   357 |    396 |    0 |    0 |   0
+ 15 |     14 |   391 |   391 |    444 |    0 |    0 |   0
+ 16 |     15 |   396 |   396 |    407 |    0 |    0 |   0
+ 17 |     16 |   123 |   123 |    138 |    0 |    0 |   0
+ 18 |     17 |   254 |   253 |    282 |    1 |    0 |   0
+ 19 |     18 |   561 |   561 |    589 |    2 |    2 |   0
+ 20 |     19 |   363 |   363 |    378 |    0 |    0 |   0
+ 21 |     20 |   143 |   143 |    162 |    0 |    0 |   0
+ 22 |     21 |   508 |   508 |    541 |    0 |    0 |   0
+ 23 |     22 |   472 |   472 |    512 |    0 |    0 |   0
+ 24 |     23 |   343 |   343 |    354 |    0 |    0 |   0
+ 25 |     24 |   126 |   126 |    133 |    0 |    0 |   0
+ 26 |     25 |   451 |   451 |    507 |    0 |    0 |   0
+ 27 |     26 |   550 |   550 |    612 |    0 |    0 |   0
+ 28 |     27 |   311 |   311 |    346 |    0 |    0 |   0
+ 29 |     28 |   182 |   182 |    206 |    0 |    0 |   0
+ 90 |  extra |   966 |  2037 |   1040 |    0 | 1071 |  77
+ 91 |  extra |   956 |  2037 |   1149 |   77 | 1158 |  77
+TOTAL src voices: 15730, port mapped voices: 16603
+
+=== MISSING VOICE IDS (non-extra chapters) : 1281 ===
+  ch_src=1 (folder 0) voice_id=53 mapped_names=
+  ch_src=1 (folder 0) voice_id=54 mapped_names=
+  ch_src=1 (folder 0) voice_id=55 mapped_names=
+  ch_src=1 (folder 0) voice_id=56 mapped_names=
+  ch_src=1 (folder 0) voice_id=4283 mapped_names=
+  ch_src=1 (folder 0) voice_id=4284 mapped_names=
+  ch_src=1 (folder 0) voice_id=4285 mapped_names=
+  ch_src=1 (folder 0) voice_id=4286 mapped_names=
+  ch_src=1 (folder 0) voice_id=4287 mapped_names=
+  ch_src=1 (folder 0) voice_id=4288 mapped_names=
+  ch_src=1 (folder 0) voice_id=4291 mapped_names=
+  ch_src=1 (folder 0) voice_id=4292 mapped_names=
+  ch_src=1 (folder 0) voice_id=4293 mapped_names=
+  ch_src=1 (folder 0) voice_id=4294 mapped_names=
+  ch_src=1 (folder 0) voice_id=4295 mapped_names=
+  ch_src=2 (folder 1) voice_id=1254 mapped_names=
+  ch_src=2 (folder 1) voice_id=1255 mapped_names=
+  ch_src=2 (folder 1) voice_id=1256 mapped_names=
+  ch_src=2 (folder 1) voice_id=1257 mapped_names=
+  ch_src=2 (folder 1) voice_id=1258 mapped_names=
+  ch_src=2 (folder 1) voice_id=1259 mapped_names=
+  ch_src=2 (folder 1) voice_id=1260 mapped_names=
+  ch_src=2 (folder 1) voice_id=1261 mapped_names=
+  ch_src=2 (folder 1) voice_id=1262 mapped_names=
+  ch_src=2 (folder 1) voice_id=1263 mapped_names=
+  ch_src=2 (folder 1) voice_id=1264 mapped_names=
+  ch_src=2 (folder 1) voice_id=1265 mapped_names=
+  ch_src=2 (folder 1) voice_id=1266 mapped_names=
+  ch_src=2 (folder 1) voice_id=1267 mapped_names=
+  ch_src=2 (folder 1) voice_id=1268 mapped_names=
+  ch_src=2 (folder 1) voice_id=1269 mapped_names=
+  ch_src=2 (folder 1) voice_id=1270 mapped_names=
+  ch_src=2 (folder 1) voice_id=1271 mapped_names=
+  ch_src=2 (folder 1) voice_id=1272 mapped_names=
+  ch_src=2 (folder 1) voice_id=1273 mapped_names=
+  ch_src=2 (folder 1) voice_id=1274 mapped_names=
+  ch_src=2 (folder 1) voice_id=1275 mapped_names=
+  ch_src=2 (folder 1) voice_id=1461 mapped_names=
+  ch_src=2 (folder 1) voice_id=1462 mapped_names=
+  ch_src=2 (folder 1) voice_id=1463 mapped_names=
+  ch_src=2 (folder 1) voice_id=1464 mapped_names=
+  ch_src=2 (folder 1) voice_id=1465 mapped_names=
+  ch_src=2 (folder 1) voice_id=1466 mapped_names=
+  ch_src=2 (folder 1) voice_id=1467 mapped_names=
+  ch_src=2 (folder 1) voice_id=1468 mapped_names=
+  ch_src=2 (folder 1) voice_id=1469 mapped_names=
+  ch_src=2 (folder 1) voice_id=1470 mapped_names=
+  ch_src=2 (folder 1) voice_id=1471 mapped_names=
+  ch_src=2 (folder 1) voice_id=1472 mapped_names=
+  ch_src=2 (folder 1) voice_id=1473 mapped_names=
+  ch_src=2 (folder 1) voice_id=1474 mapped_names=
+  ch_src=2 (folder 1) voice_id=1475 mapped_names=
+  ch_src=2 (folder 1) voice_id=1476 mapped_names=
+  ch_src=2 (folder 1) voice_id=1477 mapped_names=
+  ch_src=2 (folder 1) voice_id=1478 mapped_names=
+  ch_src=2 (folder 1) voice_id=1479 mapped_names=
+  ch_src=2 (folder 1) voice_id=1480 mapped_names=
+  ch_src=2 (folder 1) voice_id=1481 mapped_names=
+  ch_src=2 (folder 1) voice_id=1591 mapped_names=
+  ch_src=2 (folder 1) voice_id=1592 mapped_names=
+  ch_src=2 (folder 1) voice_id=1593 mapped_names=
+  ch_src=2 (folder 1) voice_id=1594 mapped_names=
+  ch_src=2 (folder 1) voice_id=1595 mapped_names=
+  ch_src=2 (folder 1) voice_id=1596 mapped_names=
+  ch_src=2 (folder 1) voice_id=1597 mapped_names=
+  ch_src=2 (folder 1) voice_id=1598 mapped_names=
+  ch_src=2 (folder 1) voice_id=1599 mapped_names=
+  ch_src=2 (folder 1) voice_id=1600 mapped_names=
+  ch_src=2 (folder 1) voice_id=1601 mapped_names=
+  ch_src=2 (folder 1) voice_id=1602 mapped_names=
+  ch_src=2 (folder 1) voice_id=1603 mapped_names=
+  ch_src=2 (folder 1) voice_id=1604 mapped_names=
+  ch_src=2 (folder 1) voice_id=1605 mapped_names=
+  ch_src=2 (folder 1) voice_id=1837 mapped_names=
+  ch_src=2 (folder 1) voice_id=1838 mapped_names=
+  ch_src=2 (folder 1) voice_id=1839 mapped_names=
+  ch_src=2 (folder 1) voice_id=1840 mapped_names=
+  ch_src=2 (folder 1) voice_id=1841 mapped_names=
+  ch_src=2 (folder 1) voice_id=1842 mapped_names=
+  ch_src=2 (folder 1) voice_id=1843 mapped_names=
+  ch_src=2 (folder 1) voice_id=1844 mapped_names=
+  ch_src=2 (folder 1) voice_id=1845 mapped_names=
+  ch_src=2 (folder 1) voice_id=1846 mapped_names=
+  ch_src=2 (folder 1) voice_id=1847 mapped_names=
+  ch_src=2 (folder 1) voice_id=1848 mapped_names=
+  ch_src=2 (folder 1) voice_id=1849 mapped_names=
+  ch_src=2 (folder 1) voice_id=2057 mapped_names=
+  ch_src=2 (folder 1) voice_id=2058 mapped_names=
+  ch_src=2 (folder 1) voice_id=2059 mapped_names=
+  ch_src=2 (folder 1) voice_id=2060 mapped_names=
+  ch_src=2 (folder 1) voice_id=2061 mapped_names=
+  ch_src=2 (folder 1) voice_id=2062 mapped_names=
+  ch_src=2 (folder 1) voice_id=2063 mapped_names=
+  ch_src=2 (folder 1) voice_id=2064 mapped_names=
+  ch_src=2 (folder 1) voice_id=2065 mapped_names=
+  ch_src=2 (folder 1) voice_id=2066 mapped_names=
+  ch_src=2 (folder 1) voice_id=2067 mapped_names=
+  ch_src=2 (folder 1) voice_id=2068 mapped_names=
+  ch_src=2 (folder 1) voice_id=2069 mapped_names=
+  ch_src=2 (folder 1) voice_id=2070 mapped_names=
+  ch_src=2 (folder 1) voice_id=2071 mapped_names=
+  ch_src=2 (folder 1) voice_id=2072 mapped_names=
+  ch_src=2 (folder 1) voice_id=2073 mapped_names=
+  ch_src=2 (folder 1) voice_id=2074 mapped_names=
+  ch_src=2 (folder 1) voice_id=2075 mapped_names=
+  ch_src=2 (folder 1) voice_id=2076 mapped_names=
+  ch_src=2 (folder 1) voice_id=2077 mapped_names=
+  ch_src=2 (folder 1) voice_id=2078 mapped_names=
+  ch_src=2 (folder 1) voice_id=2079 mapped_names=
+  ch_src=2 (folder 1) voice_id=2080 mapped_names=
+  ch_src=2 (folder 1) voice_id=2081 mapped_names=
+  ch_src=2 (folder 1) voice_id=2082 mapped_names=
+  ch_src=2 (folder 1) voice_id=2083 mapped_names=
+  ch_src=2 (folder 1) voice_id=2730 mapped_names=
+  ch_src=2 (folder 1) voice_id=2731 mapped_names=
+  ch_src=2 (folder 1) voice_id=2732 mapped_names=
+  ch_src=2 (folder 1) voice_id=2733 mapped_names=
+  ch_src=2 (folder 1) voice_id=2734 mapped_names=
+  ch_src=2 (folder 1) voice_id=2735 mapped_names=
+  ch_src=2 (folder 1) voice_id=2736 mapped_names=
+  ch_src=2 (folder 1) voice_id=2737 mapped_names=
+  ch_src=2 (folder 1) voice_id=2738 mapped_names=
+  ch_src=2 (folder 1) voice_id=2739 mapped_names=
+  ch_src=2 (folder 1) voice_id=2740 mapped_names=
+  ch_src=2 (folder 1) voice_id=2741 mapped_names=
+  ch_src=2 (folder 1) voice_id=2742 mapped_names=
+  ch_src=2 (folder 1) voice_id=2743 mapped_names=
+  ch_src=2 (folder 1) voice_id=2744 mapped_names=
+  ch_src=2 (folder 1) voice_id=2745 mapped_names=
+  ch_src=2 (folder 1) voice_id=2746 mapped_names=
+  ch_src=2 (folder 1) voice_id=2747 mapped_names=
+  ch_src=2 (folder 1) voice_id=2748 mapped_names=
+  ch_src=2 (folder 1) voice_id=2749 mapped_names=
+  ch_src=2 (folder 1) voice_id=2750 mapped_names=
+  ch_src=2 (folder 1) voice_id=2751 mapped_names=
+  ch_src=2 (folder 1) voice_id=2752 mapped_names=
+  ch_src=2 (folder 1) voice_id=2753 mapped_names=
+  ch_src=2 (folder 1) voice_id=2754 mapped_names=
+  ch_src=2 (folder 1) voice_id=2755 mapped_names=
+  ch_src=2 (folder 1) voice_id=2901 mapped_names=
+  ch_src=2 (folder 1) voice_id=2902 mapped_names=
+  ch_src=2 (folder 1) voice_id=2903 mapped_names=
+  ch_src=2 (folder 1) voice_id=2904 mapped_names=
+  ch_src=2 (folder 1) voice_id=2905 mapped_names=
+  ch_src=2 (folder 1) voice_id=2906 mapped_names=
+  ch_src=2 (folder 1) voice_id=2907 mapped_names=
+  ch_src=2 (folder 1) voice_id=2908 mapped_names=
+  ch_src=2 (folder 1) voice_id=2909 mapped_names=
+  ch_src=2 (folder 1) voice_id=2910 mapped_names=
+  ch_src=2 (folder 1) voice_id=2911 mapped_names=
+  ch_src=2 (folder 1) voice_id=2912 mapped_names=
+  ch_src=2 (folder 1) voice_id=2913 mapped_names=
+  ch_src=2 (folder 1) voice_id=2914 mapped_names=
+  ch_src=2 (folder 1) voice_id=2915 mapped_names=
+  ch_src=2 (folder 1) voice_id=2916 mapped_names=
+  ch_src=2 (folder 1) voice_id=2917 mapped_names=
+  ch_src=2 (folder 1) voice_id=2918 mapped_names=
+  ch_src=2 (folder 1) voice_id=2919 mapped_names=
+  ch_src=2 (folder 1) voice_id=2920 mapped_names=
+  ch_src=2 (folder 1) voice_id=3106 mapped_names=
+  ch_src=2 (folder 1) voice_id=3107 mapped_names=
+  ch_src=2 (folder 1) voice_id=3108 mapped_names=
+  ch_src=2 (folder 1) voice_id=3109 mapped_names=
+  ch_src=2 (folder 1) voice_id=3110 mapped_names=
+  ch_src=2 (folder 1) voice_id=3111 mapped_names=
+  ch_src=2 (folder 1) voice_id=3112 mapped_names=
+  ch_src=2 (folder 1) voice_id=3113 mapped_names=
+  ch_src=2 (folder 1) voice_id=3114 mapped_names=
+  ch_src=2 (folder 1) voice_id=3115 mapped_names=
+  ch_src=2 (folder 1) voice_id=3116 mapped_names=
+  ch_src=2 (folder 1) voice_id=3117 mapped_names=
+  ch_src=2 (folder 1) voice_id=3118 mapped_names=
+  ch_src=2 (folder 1) voice_id=3119 mapped_names=
+  ch_src=2 (folder 1) voice_id=3120 mapped_names=
+  ch_src=2 (folder 1) voice_id=3121 mapped_names=
+  ch_src=2 (folder 1) voice_id=3122 mapped_names=
+  ch_src=2 (folder 1) voice_id=3123 mapped_names=
+  ch_src=2 (folder 1) voice_id=3124 mapped_names=
+  ch_src=2 (folder 1) voice_id=3125 mapped_names=
+  ch_src=2 (folder 1) voice_id=3126 mapped_names=
+  ch_src=2 (folder 1) voice_id=3127 mapped_names=
+  ch_src=2 (folder 1) voice_id=3128 mapped_names=
+  ch_src=2 (folder 1) voice_id=3129 mapped_names=
+  ch_src=2 (folder 1) voice_id=3130 mapped_names=
+  ch_src=2 (folder 1) voice_id=3131 mapped_names=
+  ch_src=2 (folder 1) voice_id=3132 mapped_names=
+  ch_src=2 (folder 1) voice_id=3133 mapped_names=
+  ch_src=2 (folder 1) voice_id=3134 mapped_names=
+  ch_src=2 (folder 1) voice_id=3135 mapped_names=
+  ch_src=2 (folder 1) voice_id=3136 mapped_names=
+  ch_src=2 (folder 1) voice_id=3137 mapped_names=
+  ch_src=2 (folder 1) voice_id=3138 mapped_names=
+  ch_src=2 (folder 1) voice_id=3139 mapped_names=
+  ch_src=2 (folder 1) voice_id=3140 mapped_names=
+  ch_src=2 (folder 1) voice_id=3141 mapped_names=
+  ch_src=2 (folder 1) voice_id=3142 mapped_names=
+  ch_src=2 (folder 1) voice_id=3143 mapped_names=
+  ch_src=2 (folder 1) voice_id=3144 mapped_names=
+  ch_src=2 (folder 1) voice_id=3930 mapped_names=
+  ch_src=2 (folder 1) voice_id=3931 mapped_names=
+  ch_src=2 (folder 1) voice_id=3932 mapped_names=
+  ch_src=2 (folder 1) voice_id=3933 mapped_names=
+  ch_src=2 (folder 1) voice_id=3934 mapped_names=
+  ch_src=2 (folder 1) voice_id=3956 mapped_names=
+  ch_src=2 (folder 1) voice_id=3957 mapped_names=
+  ch_src=2 (folder 1) voice_id=3958 mapped_names=
+  ch_src=2 (folder 1) voice_id=3959 mapped_names=
+  ch_src=2 (folder 1) voice_id=3960 mapped_names=
+  ch_src=2 (folder 1) voice_id=3961 mapped_names=
+  ch_src=2 (folder 1) voice_id=3962 mapped_names=
+  ch_src=2 (folder 1) voice_id=3963 mapped_names=
+  ch_src=2 (folder 1) voice_id=3964 mapped_names=
+  ch_src=2 (folder 1) voice_id=3965 mapped_names=
+  ch_src=2 (folder 1) voice_id=3966 mapped_names=
+  ch_src=2 (folder 1) voice_id=3967 mapped_names=
+  ch_src=2 (folder 1) voice_id=3968 mapped_names=
+  ch_src=2 (folder 1) voice_id=3969 mapped_names=
+  ch_src=2 (folder 1) voice_id=3970 mapped_names=
+  ch_src=2 (folder 1) voice_id=3971 mapped_names=
+  ch_src=2 (folder 1) voice_id=3972 mapped_names=
+  ch_src=2 (folder 1) voice_id=4024 mapped_names=
+  ch_src=2 (folder 1) voice_id=4025 mapped_names=
+  ch_src=2 (folder 1) voice_id=4026 mapped_names=
+  ch_src=2 (folder 1) voice_id=4027 mapped_names=
+  ch_src=2 (folder 1) voice_id=4028 mapped_names=
+  ch_src=2 (folder 1) voice_id=4029 mapped_names=
+  ch_src=2 (folder 1) voice_id=4030 mapped_names=
+  ch_src=2 (folder 1) voice_id=4031 mapped_names=
+  ch_src=2 (folder 1) voice_id=4032 mapped_names=
+  ch_src=2 (folder 1) voice_id=4033 mapped_names=
+  ch_src=2 (folder 1) voice_id=4034 mapped_names=
+  ch_src=2 (folder 1) voice_id=4035 mapped_names=
+  ch_src=2 (folder 1) voice_id=4036 mapped_names=
+  ch_src=2 (folder 1) voice_id=4037 mapped_names=
+  ch_src=2 (folder 1) voice_id=4038 mapped_names=
+  ch_src=2 (folder 1) voice_id=4039 mapped_names=
+  ch_src=2 (folder 1) voice_id=4040 mapped_names=
+  ch_src=2 (folder 1) voice_id=4041 mapped_names=
+  ch_src=2 (folder 1) voice_id=4042 mapped_names=
+  ch_src=2 (folder 1) voice_id=4043 mapped_names=
+  ch_src=2 (folder 1) voice_id=4044 mapped_names=
+  ch_src=2 (folder 1) voice_id=4045 mapped_names=
+  ch_src=2 (folder 1) voice_id=4046 mapped_names=
+  ch_src=2 (folder 1) voice_id=4047 mapped_names=
+  ch_src=2 (folder 1) voice_id=4048 mapped_names=
+  ch_src=2 (folder 1) voice_id=4049 mapped_names=
+  ch_src=2 (folder 1) voice_id=4050 mapped_names=
+  ch_src=2 (folder 1) voice_id=4051 mapped_names=
+  ch_src=2 (folder 1) voice_id=4052 mapped_names=
+  ch_src=2 (folder 1) voice_id=4053 mapped_names=
+  ch_src=2 (folder 1) voice_id=4054 mapped_names=
+  ch_src=2 (folder 1) voice_id=4055 mapped_names=
+  ch_src=2 (folder 1) voice_id=4056 mapped_names=
+  ch_src=2 (folder 1) voice_id=4057 mapped_names=
+  ch_src=2 (folder 1) voice_id=4058 mapped_names=
+  ch_src=2 (folder 1) voice_id=4059 mapped_names=
+  ch_src=2 (folder 1) voice_id=4060 mapped_names=
+  ch_src=2 (folder 1) voice_id=4061 mapped_names=
+  ch_src=2 (folder 1) voice_id=4281 mapped_names=
+  ch_src=2 (folder 1) voice_id=4282 mapped_names=
+  ch_src=2 (folder 1) voice_id=4289 mapped_names=
+  ch_src=2 (folder 1) voice_id=4290 mapped_names=
+  ch_src=2 (folder 1) voice_id=4296 mapped_names=
+  ch_src=2 (folder 1) voice_id=4297 mapped_names=
+  ch_src=2 (folder 1) voice_id=4371 mapped_names=
+  ch_src=2 (folder 1) voice_id=4372 mapped_names=
+  ch_src=2 (folder 1) voice_id=4373 mapped_names=
+  ch_src=2 (folder 1) voice_id=4374 mapped_names=
+  ch_src=2 (folder 1) voice_id=4375 mapped_names=
+  ch_src=2 (folder 1) voice_id=4376 mapped_names=
+  ch_src=2 (folder 1) voice_id=4377 mapped_names=
+  ch_src=2 (folder 1) voice_id=4378 mapped_names=
+  ch_src=2 (folder 1) voice_id=4379 mapped_names=
+  ch_src=2 (folder 1) voice_id=4380 mapped_names=
+  ch_src=2 (folder 1) voice_id=4381 mapped_names=
+  ch_src=2 (folder 1) voice_id=4382 mapped_names=
+  ch_src=2 (folder 1) voice_id=4383 mapped_names=
+  ch_src=2 (folder 1) voice_id=4384 mapped_names=
+  ch_src=2 (folder 1) voice_id=4385 mapped_names=
+  ch_src=2 (folder 1) voice_id=4386 mapped_names=
+  ch_src=2 (folder 1) voice_id=4387 mapped_names=
+  ch_src=2 (folder 1) voice_id=4388 mapped_names=
+  ch_src=2 (folder 1) voice_id=4389 mapped_names=
+  ch_src=2 (folder 1) voice_id=4390 mapped_names=
+  ch_src=2 (folder 1) voice_id=4391 mapped_names=
+  ch_src=2 (folder 1) voice_id=4392 mapped_names=
+  ch_src=2 (folder 1) voice_id=4641 mapped_names=
+  ch_src=2 (folder 1) voice_id=4642 mapped_names=
+  ch_src=2 (folder 1) voice_id=4643 mapped_names=
+  ch_src=2 (folder 1) voice_id=4644 mapped_names=
+  ch_src=2 (folder 1) voice_id=4645 mapped_names=
+  ch_src=2 (folder 1) voice_id=4646 mapped_names=
+  ch_src=2 (folder 1) voice_id=4647 mapped_names=
+  ch_src=2 (folder 1) voice_id=4648 mapped_names=
+  ch_src=2 (folder 1) voice_id=4649 mapped_names=
+  ch_src=2 (folder 1) voice_id=4650 mapped_names=
+  ch_src=2 (folder 1) voice_id=4651 mapped_names=
+  ch_src=2 (folder 1) voice_id=4652 mapped_names=
+  ch_src=2 (folder 1) voice_id=4653 mapped_names=
+  ch_src=2 (folder 1) voice_id=4654 mapped_names=
+  ch_src=2 (folder 1) voice_id=4655 mapped_names=
+  ch_src=2 (folder 1) voice_id=4656 mapped_names=
+  ch_src=2 (folder 1) voice_id=4657 mapped_names=
+  ch_src=2 (folder 1) voice_id=4658 mapped_names=
+  ch_src=2 (folder 1) voice_id=4659 mapped_names=
+  ch_src=2 (folder 1) voice_id=4894 mapped_names=
+  ch_src=2 (folder 1) voice_id=4895 mapped_names=
+  ch_src=2 (folder 1) voice_id=4896 mapped_names=
+  ch_src=2 (folder 1) voice_id=4897 mapped_names=
+  ch_src=2 (folder 1) voice_id=4898 mapped_names=
+  ch_src=2 (folder 1) voice_id=4899 mapped_names=
+  ch_src=2 (folder 1) voice_id=4900 mapped_names=
+  ch_src=2 (folder 1) voice_id=4901 mapped_names=
+  ch_src=2 (folder 1) voice_id=4902 mapped_names=
+  ch_src=2 (folder 1) voice_id=4903 mapped_names=
+  ch_src=2 (folder 1) voice_id=4904 mapped_names=
+  ch_src=2 (folder 1) voice_id=4905 mapped_names=
+  ch_src=2 (folder 1) voice_id=4906 mapped_names=
+  ch_src=2 (folder 1) voice_id=4907 mapped_names=
+  ch_src=2 (folder 1) voice_id=4908 mapped_names=
+  ch_src=2 (folder 1) voice_id=4909 mapped_names=
+  ch_src=2 (folder 1) voice_id=4910 mapped_names=
+  ch_src=2 (folder 1) voice_id=4911 mapped_names=
+  ch_src=2 (folder 1) voice_id=4912 mapped_names=
+  ch_src=2 (folder 1) voice_id=4913 mapped_names=
+  ch_src=2 (folder 1) voice_id=4914 mapped_names=
+  ch_src=2 (folder 1) voice_id=4915 mapped_names=
+  ch_src=2 (folder 1) voice_id=4916 mapped_names=
+  ch_src=2 (folder 1) voice_id=4917 mapped_names=
+  ch_src=2 (folder 1) voice_id=4918 mapped_names=
+  ch_src=2 (folder 1) voice_id=4919 mapped_names=
+  ch_src=2 (folder 1) voice_id=4920 mapped_names=
+  ch_src=2 (folder 1) voice_id=4921 mapped_names=
+  ch_src=2 (folder 1) voice_id=4922 mapped_names=
+  ch_src=2 (folder 1) voice_id=4923 mapped_names=
+  ch_src=2 (folder 1) voice_id=4924 mapped_names=
+  ch_src=2 (folder 1) voice_id=4925 mapped_names=
+  ch_src=2 (folder 1) voice_id=4926 mapped_names=
+  ch_src=2 (folder 1) voice_id=4927 mapped_names=
+  ch_src=2 (folder 1) voice_id=5542 mapped_names=
+  ch_src=2 (folder 1) voice_id=5543 mapped_names=
+  ch_src=2 (folder 1) voice_id=5544 mapped_names=
+  ch_src=2 (folder 1) voice_id=5545 mapped_names=
+  ch_src=2 (folder 1) voice_id=5546 mapped_names=
+  ch_src=2 (folder 1) voice_id=5547 mapped_names=
+  ch_src=2 (folder 1) voice_id=5548 mapped_names=
+  ch_src=2 (folder 1) voice_id=5549 mapped_names=
+  ch_src=2 (folder 1) voice_id=5550 mapped_names=
+  ch_src=2 (folder 1) voice_id=5551 mapped_names=
+  ch_src=2 (folder 1) voice_id=5552 mapped_names=
+  ch_src=2 (folder 1) voice_id=5553 mapped_names=
+  ch_src=2 (folder 1) voice_id=5554 mapped_names=
+  ch_src=2 (folder 1) voice_id=5555 mapped_names=
+  ch_src=2 (folder 1) voice_id=5556 mapped_names=
+  ch_src=2 (folder 1) voice_id=5557 mapped_names=
+  ch_src=2 (folder 1) voice_id=5558 mapped_names=
+  ch_src=2 (folder 1) voice_id=5559 mapped_names=
+  ch_src=2 (folder 1) voice_id=5560 mapped_names=
+  ch_src=2 (folder 1) voice_id=5561 mapped_names=
+  ch_src=2 (folder 1) voice_id=5562 mapped_names=
+  ch_src=2 (folder 1) voice_id=5563 mapped_names=
+  ch_src=2 (folder 1) voice_id=5564 mapped_names=
+  ch_src=2 (folder 1) voice_id=5565 mapped_names=
+  ch_src=2 (folder 1) voice_id=5566 mapped_names=
+  ch_src=2 (folder 1) voice_id=5567 mapped_names=
+  ch_src=2 (folder 1) voice_id=5568 mapped_names=
+  ch_src=2 (folder 1) voice_id=5569 mapped_names=
+  ch_src=2 (folder 1) voice_id=5570 mapped_names=
+  ch_src=2 (folder 1) voice_id=5571 mapped_names=
+  ch_src=2 (folder 1) voice_id=5572 mapped_names=
+  ch_src=2 (folder 1) voice_id=5573 mapped_names=
+  ch_src=2 (folder 1) voice_id=5574 mapped_names=
+  ch_src=2 (folder 1) voice_id=5575 mapped_names=
+  ch_src=2 (folder 1) voice_id=5576 mapped_names=
+  ch_src=2 (folder 1) voice_id=5577 mapped_names=
+  ch_src=2 (folder 1) voice_id=5578 mapped_names=
+  ch_src=2 (folder 1) voice_id=5579 mapped_names=
+  ch_src=2 (folder 1) voice_id=5580 mapped_names=
+  ch_src=2 (folder 1) voice_id=5581 mapped_names=
+  ch_src=2 (folder 1) voice_id=5582 mapped_names=
+  ch_src=2 (folder 1) voice_id=5583 mapped_names=
+  ch_src=2 (folder 1) voice_id=5584 mapped_names=
+  ch_src=2 (folder 1) voice_id=5585 mapped_names=
+  ch_src=2 (folder 1) voice_id=5586 mapped_names=
+  ch_src=2 (folder 1) voice_id=5587 mapped_names=
+  ch_src=2 (folder 1) voice_id=5588 mapped_names=
+  ch_src=2 (folder 1) voice_id=5589 mapped_names=
+  ch_src=2 (folder 1) voice_id=5590 mapped_names=
+  ch_src=2 (folder 1) voice_id=5591 mapped_names=
+  ch_src=2 (folder 1) voice_id=5592 mapped_names=
+  ch_src=2 (folder 1) voice_id=5593 mapped_names=
+  ch_src=2 (folder 1) voice_id=5594 mapped_names=
+  ch_src=2 (folder 1) voice_id=5595 mapped_names=
+  ch_src=2 (folder 1) voice_id=5596 mapped_names=
+  ch_src=2 (folder 1) voice_id=5597 mapped_names=
+  ch_src=2 (folder 1) voice_id=5598 mapped_names=
+  ch_src=2 (folder 1) voice_id=5599 mapped_names=
+  ch_src=2 (folder 1) voice_id=5600 mapped_names=
+  ch_src=2 (folder 1) voice_id=5601 mapped_names=
+  ch_src=2 (folder 1) voice_id=5602 mapped_names=
+
+=== EXTRA (sp90+sp91) analysis ===
+  source chapter_90: voices=966 repliks=1040 scenes=164
+  source chapter_91: voices=956 repliks=1149 scenes=164
+  port extra voices=2114 mapped=2037 unmapped=77
+  missing=77 extra=192
+  MISSING ids (extra):
+    voice_id=5035 names=sp91_s1699_003
+    voice_id=5036 names=sp91_s1699_005
+    voice_id=5037 names=sp91_s1717_006
+    voice_id=5038 names=sp91_s1717_008
+    voice_id=5039 names=sp91_s1718_005
+    voice_id=5040 names=sp91_s1719_006
+    voice_id=5041 names=sp91_s1719_009
+    voice_id=5042 names=sp91_s1719_011
+    voice_id=5043 names=sp91_s1720_002
+    voice_id=5044 names=sp91_s1720_004
+    voice_id=5045 names=sp91_s1720_013
+    voice_id=5046 names=sp91_s1720_016
+    voice_id=5047 names=sp91_s1720_020
+    voice_id=5048 names=sp91_s1720_021
+    voice_id=5049 names=sp91_s1720_023
+    voice_id=5050 names=sp91_s1720_026
+    voice_id=5051 names=sp91_s1720_029
+    voice_id=5052 names=sp91_s1720_033
+    voice_id=5053 names=sp91_s1720_040
+    voice_id=5054 names=sp91_s1720_042
+    voice_id=5055 names=sp91_s1721_004
+    voice_id=5056 names=sp91_s1721_006
+    voice_id=5057 names=sp91_s1721_008
+    voice_id=5058 names=sp91_s1722_004
+    voice_id=5059 names=sp91_s1722_006
+    voice_id=5060 names=sp91_s1722_008
+    voice_id=5061 names=sp91_s1723_004
+    voice_id=5062 names=sp91_s1724_003
+    voice_id=5063 names=sp91_s1724_005
+    voice_id=5064 names=sp91_s1724_008
+    voice_id=5065 names=sp91_s1724_010
+    voice_id=5066 names=sp91_s1724_012
+    voice_id=5067 names=sp91_s1724_015
+    voice_id=5068 names=sp91_s1724_017
+    voice_id=5069 names=sp91_s1724_019
+    voice_id=5070 names=sp91_s1724_021
+    voice_id=10333 names=sp91_s1699_004
+    voice_id=10334 names=sp91_s1699_006
+    voice_id=10335 names=sp91_s1717_003
+    voice_id=10336 names=sp91_s1717_005
+    voice_id=10337 names=sp91_s1717_007
+    voice_id=10338 names=sp91_s1718_003
+    voice_id=10339 names=sp91_s1719_002
+    voice_id=10340 names=sp91_s1719_004
+    voice_id=10341 names=sp91_s1719_008
+    voice_id=10342 names=sp91_s1719_010
+    voice_id=10343 names=sp91_s1719_012
+    voice_id=10344 names=sp91_s1720_003
+    voice_id=10345 names=sp91_s1720_005
+    voice_id=10346 names=sp91_s1720_015
+    voice_id=10347 names=sp91_s1720_017
+    voice_id=10348 names=sp91_s1720_018
+    voice_id=10349 names=sp91_s1720_024
+    voice_id=10350 names=sp91_s1720_027
+    voice_id=10351 names=sp91_s1720_031
+    voice_id=10352 names=sp91_s1720_034
+    voice_id=10353 names=sp91_s1720_041
+    voice_id=10354 names=sp91_s1720_043
+    voice_id=10355 names=sp91_s1721_002
+    voice_id=10356 names=sp91_s1721_005
+    voice_id=10357 names=sp91_s1721_007
+    voice_id=10358 names=sp91_s1721_009
+    voice_id=10359 names=sp91_s1722_002
+    voice_id=10360 names=sp91_s1722_005
+    voice_id=10361 names=sp91_s1722_007
+    voice_id=10362 names=sp91_s1722_009
+    voice_id=10363 names=sp91_s1723_002
+    voice_id=10364 names=sp91_s1724_002
+    voice_id=10365 names=sp91_s1724_004
+    voice_id=10366 names=sp91_s1724_006
+    voice_id=10367 names=sp91_s1724_009
+    voice_id=10368 names=sp91_s1724_011
+    voice_id=10369 names=sp91_s1724_013
+    voice_id=10370 names=sp91_s1724_016
+    voice_id=10371 names=sp91_s1724_018
+    voice_id=10372 names=sp91_s1724_020
+    voice_id=10373 names=sp91_s1724_028
+  UNMAPPED port names (extra):
+    sp_l1_l_001 in sp_l1.rpy
+    sp_l1_s_001 in sp_l1.rpy
+    sp_l1_l_002 in sp_l1.rpy
+    sp_l1_s_002 in sp_l1.rpy
+    sp_l1_s_003-2 in sp_l1.rpy
+    sp_l1_l_008 in sp_l1.rpy
+    sp_l1_s_003 in sp_l1.rpy
+    sp_l1_s_004 in sp_l1.rpy
+    sp_l1_l_003 in sp_l1.rpy
+    sp_l1_s_005 in sp_l1.rpy
+    sp_l1_l_004 in sp_l1.rpy
+    sp_l1_s_003-3 in sp_l1.rpy
+    sp_l1_s_008 in sp_l1.rpy
+    sp_l1_l_009 in sp_l1.rpy
+    sp_l1_s_009 in sp_l1.rpy
+    sp_l1_l_010 in sp_l1.rpy
+    sp_l1_s_010 in sp_l1.rpy
+    sp_l1_l_011 in sp_l1.rpy
+    sp_l1_s_011 in sp_l1.rpy
+    sp_l1_l_005 in sp_l1.rpy
+    sp_l1_s_006 in sp_l1.rpy
+    sp_l1_l_006 in sp_l1.rpy
+    sp_l1_s_007 in sp_l1.rpy
+    sp_l1_l_007 in sp_l1.rpy
+    sp_l1_s_012 in sp_l1.rpy
+    sp_l1_l_012 in sp_l1.rpy
+    sp_l1_s_013 in sp_l1.rpy
+    sp_l1_s_014 in sp_l1.rpy
+    sp_l1_l_013 in sp_l1.rpy
+    sp_l1_l_014 in sp_l1.rpy
+    sp_l1_l_015 in sp_l1.rpy
+    sp_l1_s_015 in sp_l1.rpy
+    sp_l1_l_016 in sp_l1.rpy
+    sp_l1_s_016 in sp_l1.rpy
+    sp_l1_l_017 in sp_l1.rpy
+    sp_l1_s_017 in sp_l1.rpy
+    sp_l1_l_018 in sp_l1.rpy
+    sp_l1_s_018 in sp_l1.rpy
+    sp_l1_l_019 in sp_l1.rpy
+    sp_l1_s_019 in sp_l1.rpy
+    sp_l1_l_020 in sp_l1.rpy
+    sp_l1_s_020 in sp_l1.rpy
+    sp_l1_s_032 in sp_l1.rpy
+    sp_l1_l_031 in sp_l1.rpy
+    sp_l1_s_033 in sp_l1.rpy
+    sp_l1_l_032 in sp_l1.rpy
+    sp_l1_s_034 in sp_l1.rpy
+    sp_l1_l_033 in sp_l1.rpy
+    sp_l1_s_035 in sp_l1.rpy
+    sp_l1_s_031 in sp_l1.rpy
+    sp_l1_l_030 in sp_l1.rpy
+    sp_l1_s_021 in sp_l1.rpy
+    sp_l1_l_021 in sp_l1.rpy
+    sp_l1_s_022 in sp_l1.rpy
+    sp_l1_l_022 in sp_l1.rpy
+    sp_l1_s_023 in sp_l1.rpy
+    sp_l1_l_023 in sp_l1.rpy
+    sp_l1_s_024 in sp_l1.rpy
+    sp_l1_s_025 in sp_l1.rpy
+    sp_l1_l_024 in sp_l1.rpy
+    sp_l1_s_026 in sp_l1.rpy
+    sp_l1_l_025 in sp_l1.rpy
+    sp_l1_s_027 in sp_l1.rpy
+    sp_l1_l_026 in sp_l1.rpy
+    sp_l1_s_028 in sp_l1.rpy
+    sp_l1_l_027 in sp_l1.rpy
+    sp_l1_s_029 in sp_l1.rpy
+    sp_l1_l_028 in sp_l1.rpy
+    sp_l1_s_030 in sp_l1.rpy
+    sp_l1_l_029 in sp_l1.rpy
+    sp_l1_s_036 in sp_l1.rpy
+    sp_l1_l_034 in sp_l1.rpy
+    sp_l1_s_037 in sp_l1.rpy
+    sp_l1_l_035 in sp_l1.rpy
+    sp_l1_s_038 in sp_l1.rpy
+    sp_l1_l_036 in sp_l1.rpy
+    sp_l1_s_039 in sp_l1.rpy
+
+=== EMPTY / MISSING PORT FOLDERS ===
+
+=== UNMAPPED PORT VOICE NAMES (non-extra) ===
+  chapter 1 (folder 0): 15 unmapped
+     ch0_soldier_001 in script-ch0.rpy
+     ch0_soldier_002 in script-ch0.rpy
+     ch0_soldier_003 in script-ch0.rpy
+     ch0_soldier_004 in script-ch0.rpy
+     ch0_un_001 in script-ch0.rpy
+     ch0_soldier_005 in script-ch0.rpy
+     ch0_soldier_006 in script-ch0.rpy
+     ch0_un_002 in script-ch0.rpy
+     ch0_soldier_007 in script-ch0.rpy
+     ch0_un_003 in script-ch0.rpy
+     ch0_soldier_008 in script-ch0.rpy
+     ch0_un_004 in script-ch0.rpy
+     ch0_soldier_009 in script-ch0.rpy
+     ch0_soldier_010 in script-ch0.rpy
+     ch0_soldier_011 in script-ch0.rpy
+  chapter 2 (folder 1): 1064 unmapped
+     ch1_s_001 in script-ch1_1.rpy
+     ch1_l_001 in script-ch1_1.rpy
+     ch1_s_002 in script-ch1_1.rpy
+     ch1_l_002 in script-ch1_1.rpy
+     ch1_s_003 in script-ch1_1.rpy
+     ch1_s_004 in script-ch1_1.rpy
+     ch1_l_003 in script-ch1_1.rpy
+     ch1_s_005 in script-ch1_1.rpy
+     ch1_l_004 in script-ch1_1.rpy
+     ch1_l_005 in script-ch1_1.rpy
+     ch1_s_006 in script-ch1_1.rpy
+     ch1_l_006 in script-ch1_1.rpy
+     ch1_l_007 in script-ch1_1.rpy
+     ch1_s_007 in script-ch1_1.rpy
+     ch1_l_008 in script-ch1_1.rpy
+     ch1_s_008 in script-ch1_1.rpy
+     ch1_l_009 in script-ch1_1.rpy
+     ch1_s_009 in script-ch1_1.rpy
+     ch1_l_010 in script-ch1_1.rpy
+     ch1_s_010 in script-ch1_1.rpy
+     ch1_s_011 in script-ch1_1.rpy
+     ch1_s_012 in script-ch1_1.rpy
+     ch1_s_013 in script-ch1_1.rpy
+     ch1_l_011 in script-ch1_1.rpy
+     ch1_l_012 in script-ch1_1.rpy
+     ch1_s_014 in script-ch1_1.rpy
+     ch1_l_013 in script-ch1_1.rpy
+     ch1_s_015 in script-ch1_1.rpy
+     ch1_l_014 in script-ch1_1.rpy
+     ch1_s_016 in script-ch1_1.rpy
+     ch1_d_001 in script-ch1_1.rpy
+     ch1_l_015 in script-ch1_1.rpy
+     ch1_s_017 in script-ch1_1.rpy
+     ch1_d_002 in script-ch1_1.rpy
+     ch1_d_003 in script-ch1_1.rpy
+     ch1_d_004 in script-ch1_1.rpy
+     ch1_d_005 in script-ch1_1.rpy
+     ch1_l_016 in script-ch1_1.rpy
+     ch1_d_006 in script-ch1_1.rpy
+     ch1_s_018 in script-ch1_1.rpy
+     ch1_l_017 in script-ch1_1.rpy
+     ch1_s_019 in script-ch1_1.rpy
+     ch1_l_018 in script-ch1_1.rpy
+     ch1_s_020 in script-ch1_1.rpy
+     ch1_l_019 in script-ch1_1.rpy
+     ch1_s_021 in script-ch1_1.rpy
+     ch1_l_020 in script-ch1_1.rpy
+     ch1_l_021 in script-ch1_1.rpy
+     ch1_l_022 in script-ch1_1.rpy
+     ch1_s_022 in script-ch1_1.rpy

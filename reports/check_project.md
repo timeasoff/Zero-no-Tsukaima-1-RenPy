@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (290)
+## WARNING (291)
 
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -67,7 +67,7 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:476: Herb
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:402: Heroism
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:200: Hide user interface.
-- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:286: How is the situation?{#ch8_h_069}
+- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:289: How is the situation?{#ch8_h_069}
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:379: Increases accuracy of 1 ally
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:391: Increases attack power of 1 ally
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:388: Increases defense of 1 ally
@@ -130,7 +130,7 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:419: Wind Moon Slash
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:424: Wing
 - W1 stale old in tl/japanese at game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:463: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
+- W1 stale old in tl/japanese at game/tl/japanese/ch8_3_dialogs.rpy:466: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
@@ -199,7 +199,7 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:478: Herb
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:401: Heroism
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:191: Hide user interface.
-- W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:286: How is the situation?{#ch8_h_069}
+- W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:289: How is the situation?{#ch8_h_069}
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:381: Increases accuracy of 1 ally
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:387: Increases attack power of 1 ally
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:393: Increases defense of 1 ally
@@ -262,7 +262,7 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:421: Wind Moon Slash
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:426: Wing
 - W1 stale old in tl/russian at game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:463: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
+- W1 stale old in tl/russian at game/tl/russian/ch8_3_dialogs.rpy:466: Your magic, ‘Brainwash Howling’, doesn't work here. {#ch8_h_075}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
@@ -282,7 +282,8 @@
 - I1 ch5: 1569 script strings > 1470 source talk
 - I1 ch6: 465 script strings > 431 source talk
 - I1 ch7: 358 script strings > 336 source talk
-- I1 ch8: 384 script strings > 378 source talk
+- I1 ch8: 385 script strings > 378 source talk
+- I1 ch9: 121 script strings > 120 source talk
 - I1 ch10: 530 script strings > 492 source talk
 - I1 ch12: 466 script strings > 450 source talk
 - I1 ch13: 424 script strings > 396 source talk
@@ -301,14 +302,13 @@
 - I1 ch27: 362 script strings > 346 source talk
 - I1 ch28: 213 script strings > 206 source talk
 
-## INFO (8)
+## INFO (7)
 
 - speakers defined: 38
 - overlay K: max=25 used=23 next_free=26
-- voices: refs=15720 ogg check SKIPPED (audio not installed)
-- I1 ch9: strings=119 source_talk=120 (gap expected)
+- voices: refs=15724 ogg check SKIPPED (audio not installed)
 - I1 ch11: strings=438 source_talk=618 (gap expected)
 - I1 ch20: strings=162 source_talk=162
 - image map: ids=313 named=149 open=164 | placeholders=1492 in 85 file(s)
-- labels=1550 rpy=238 strings(strict=18296) tl_old=japanese:18797,russian:18824
+- labels=1550 rpy=238 strings(strict=18299) tl_old=japanese:18800,russian:18827
 

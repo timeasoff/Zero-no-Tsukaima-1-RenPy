@@ -1,5 +1,8 @@
-# ===== ch8.3: 148 strings (dialogues) =====
+# ===== ch8.3: 149 strings (dialogues) =====
 translate japanese strings:
+
+    old "Honestly, I'm worried… but all right! {#ch8_s_v13655}"
+    new "正直不安だが、分かった！"
 
     old "Alright, this is youth! {#ch8_s_082}"
     new "よーし、これが青春なんだな！"

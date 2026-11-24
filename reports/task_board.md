@@ -1169,3 +1169,34 @@
 | S2 | [x] done | `manual` | `extra` | S2 |
 | S3 | [x] done | `manual` | `extra` | S3 |
 
+## T20261124-220108-8964 — [closed] (закрыто 2 из 2)
+
+* Запрос: Закрыть 20 W1 stale old диалоговых пар: обновить old по текущим EN-строкам в dialogs/thoughs
+* Цель: `extra`
+* Создана: 2026-11-24 22:01:08
+* Закрыта: 2026-11-24 22:17:32
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `manual` | `extra` | S1 W1 dialogs |
+| S2 | [x] done | `manual` | `extra` | S2 W1 thoughs |
+
+## T20261124-223046-df4e — [closed] (закрыто 9 из 9)
+
+* Запрос: Портировать оставшиеся сцены PS2, чьи голоса числятся W2: проекты 21,15,13,25,3
+* Цель: `extra`
+* Создана: 2026-11-24 22:30:46
+* Закрыта: 2026-11-24 23:02:41
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `manual` | `21` | S1 проект 21 |
+| S2 | [x] done | `manual` | `15` | S2 проект 15 |
+| S3 | [x] done | `manual` | `13` | S3 проект 13 |
+| S4 | [x] done | `manual` | `25` | S4 проект 25 |
+| S5 | [x] done | `manual` | `3` | S5 проект 3 |
+| S6 | [x] done | `manual` | `extra` | V1 100% coverage |
+| S7 | [x] done | `manual` | `extra` | S7 independent 100pct |
+| S8 | [x] done | `manual` | `extra` | S8 JA-text coverage |
+| S9 | [x] done | `manual` | `extra` | S9 final audio gaps |
+

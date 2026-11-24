@@ -12121,7 +12121,7 @@
       "created": "2026-11-24 22:01:08",
       "request": "Закрыть 20 W1 stale old диалоговых пар: обновить old по текущим EN-строкам в dialogs/thoughs",
       "target": "extra",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -12159,7 +12159,180 @@
           ],
           "manual": "5 уникальных stale `old` в thoughs.rpy (по 2 языка = 10 warning):\n  'As always, I can never quite follow what the lesson is about.',\n  'But Louise seems to be enjoying class today. Did something fun happen?',\n  'Nobles who take classes like this every day have it rough...',\n  'She looks like she has something to say, but what should I do...?',\n  'Tabitha seems to be in a bad mood - did I do something to upset her?',\n  'Zero reaction, huh... Now's not the time to back down.'\n  Найди CURRENT EN-строки в game/chapters/**/*.rpy, обнови `old` в обеих парах,\n  сохранив корректные JA/RU `new` (сверь с ps2_source). Не удаляй пары."
         }
-      ]
+      ],
+      "closed": "2026-11-24 22:17:32"
+    },
+    {
+      "id": "T20261124-223046-df4e",
+      "created": "2026-11-24 22:30:46",
+      "request": "Портировать оставшиеся сцены PS2, чьи голоса числятся W2: проекты 21,15,13,25,3",
+      "target": "extra",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "21",
+          "scope": "part",
+          "title": "S1 проект 21",
+          "status": "done",
+          "created": "2026-11-24 22:32:11",
+          "started": "2026-11-24 22:34:55",
+          "finished": "2026-11-24 22:36:27",
+          "session": "ses_df0f44c40ffeP28grbjWM8QLWu",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S1.result.md"
+          ],
+          "manual": "chapter_22, сцены 771–774, голоса ch12_s_005/012/013/015/019/022/024 (voice 12005…12024). Сцены есть в источнике, но в порте голоса не используются. Портировать реплики и переходы полностью."
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "15",
+          "scope": "part",
+          "title": "S2 проект 15",
+          "status": "done",
+          "created": "2026-11-24 22:32:11",
+          "started": "2026-11-24 22:34:55",
+          "finished": "2026-11-24 22:39:44",
+          "session": "ses_df0f3f297ffeJ8PsgcNMlE1qy8",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S2.result.md"
+          ],
+          "manual": "chapter_16, сцены 628–633, голоса ch13_s_053/054/055/057/058/059/060/064 (voice 13053…13064). Портировать полностью."
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "13",
+          "scope": "part",
+          "title": "S3 проект 13",
+          "status": "done",
+          "created": "2026-11-24 22:32:11",
+          "started": "2026-11-24 22:34:55",
+          "finished": "2026-11-24 22:39:44",
+          "session": "ses_df0f3943effeSp50a2ILUq4ZAh",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S3.result.md"
+          ],
+          "manual": "chapter_14, сцена 1184, голоса ch5.9_s_048…053 (voice 9048…9053). Это extra-сцена; портировать в game/chapters/13/ с корректным вызовом/возвратом."
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "25",
+          "scope": "part",
+          "title": "S4 проект 25",
+          "status": "done",
+          "created": "2026-11-24 22:32:11",
+          "started": "2026-11-24 22:34:55",
+          "finished": "2026-11-24 22:41:50",
+          "session": "ses_df0f33a63ffeOsqzFa0kYNFzHU",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S4.result.md"
+          ],
+          "manual": "chapter_26, сцена 1215, голоса ch9_l_001/002 и ch1.9_ha_001-2 (voice 9001/9002). Портировать сцену и подключить."
+        },
+        {
+          "id": "S5",
+          "kind": "manual",
+          "prompt": "",
+          "target": "3",
+          "scope": "part",
+          "title": "S5 проект 3",
+          "status": "done",
+          "created": "2026-11-24 22:32:11",
+          "started": "2026-11-24 22:34:55",
+          "finished": "2026-11-24 22:40:18",
+          "session": "ses_df0f2dfaaffe4CGIT3WixBsa3c",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S5.result.md"
+          ],
+          "manual": "chapter_04, сцена 211, голос ch1.6_l_016_2 (voice 6016). Плюс проверить ch1.5_s_020 (voice 5020) и ch17_soldier_002 (voice 17002) — найти их в ps2_source и портировать, если сцены есть."
+        },
+        {
+          "id": "S6",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "V1 100% coverage",
+          "status": "done",
+          "created": "2026-11-24 22:38:55",
+          "started": "2026-11-24 22:41:26",
+          "finished": "2026-11-24 22:49:40",
+          "session": "ses_df0ecdc03ffeEx4Gy2sSWN6yWm",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S6.result.md"
+          ],
+          "manual": "Доказать 100% порт: для каждого [voice N] из ps2_source через voice_id_map проверить наличие voice-строки в game/chapters; для каждой сцены источника проверить лейбл и переходы. Ошибки исправить."
+        },
+        {
+          "id": "S7",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S7 independent 100pct",
+          "status": "done",
+          "created": "2026-11-24 22:45:00",
+          "started": "2026-11-24 22:46:51",
+          "finished": "2026-11-24 22:57:46",
+          "session": "ses_df0e7dfb3ffeCkuQVxs54lWgRs",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S7.result.md"
+          ],
+          "manual": "Второй независимый аудитор 100% порта: сравнить число реплик по сценам source и port, проверить все voice id через манифест, найти реальные пропуски и портировать."
+        },
+        {
+          "id": "S8",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S8 JA-text coverage",
+          "status": "done",
+          "created": "2026-11-24 22:52:12",
+          "started": "2026-11-24 22:52:29",
+          "finished": "2026-11-24 23:00:49",
+          "session": "ses_df0e23f65ffexJeKK4LTYFfI4R",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S8.result.md"
+          ],
+          "manual": "Третий независимый аудитор: покрытие по JA-тексту реплик source vs new в tl/japanese, плюс проверка 4280/11841/3327."
+        },
+        {
+          "id": "S9",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S9 final audio gaps",
+          "status": "done",
+          "created": "2026-11-24 22:58:18",
+          "started": "2026-11-24 22:58:35",
+          "finished": "2026-11-24 23:01:51",
+          "session": "ses_df0dca8a4ffea1YPu31VLuqRMr",
+          "note": "проверено: контент портирован, ложное срабатывание",
+          "evidence": [
+            "reports/tasks/T20261124-223046-df4e/S9.result.md"
+          ],
+          "manual": "Финальные аудио-пробелы: voice 13655 (audio 0x3557) и voice 930 off-by-one."
+        }
+      ],
+      "closed": "2026-11-24 23:02:41"
     }
   ]
 }

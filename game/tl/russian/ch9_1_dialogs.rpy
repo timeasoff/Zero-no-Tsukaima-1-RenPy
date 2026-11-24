@@ -1,5 +1,11 @@
-# ===== ch9.1: 108 strings (dialogues) =====
+# ===== ch9.1: 110 strings (dialogues) =====
 translate russian strings:
+
+    old "Okay? / By the time I get back from my bath, / you'd better have the bed made. {#ch9_l_v4601}"
+    new "Ладно? / Пока я не вернусь из ванной, / ты должен застелить постель."
+
+    old "If you drag some girl in here / while I'm not looking… / you'll get the full course of punishment! {#ch9_l_v4602}"
+    new "Если ты притащишь сюда какую-нибудь девчонку, / пока я не смотрю… / тебе достанется полный курс наказания!"
 
     old "Hah… / It's been a while since then, / but Louise is still holding a grudge. {#ch9_s_001}"
     new "Фу-у… / Прошло уже немало времени, / а Луиза всё ещё таит на меня зло."

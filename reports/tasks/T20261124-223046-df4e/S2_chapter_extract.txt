@@ -1,0 +1,192 @@
+---- SCENE 0628 ----
+  [SPRITE   lay21    image=+1019, level=160, dir=1A]
+  [SPRITE   lay5     image=+405, level=160, dir=1B]
+  [BGM      bgm      play=+27]
+  [BG       stage    image=+61, level=200]
+  [SPRITE   lay5     hide]
+  [SPRITE   lay21    hide]
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+ルイズ：ど、どういうことよ！  [voice 7059]
+  [SPRITE   lay1     hide]
+  [SPRITE   lay21    image=+1017, level=160, dir=1A]
+アキナ：ふーん、ルイズにはちょっと難しいお話だった
+かしら？  [voice 178]
+  [SPRITE   lay21    x=-96, y=0]
+  [SPRITE   lay5     image=+405, level=160, dir=1B]
+サイト：キュルケにかけられた催眠術には、
+こういう使い方もあったってことだな。  [voice 13052]
+  [SPRITE   lay21    image=+1019, level=160, dir=1A]
+アキナ：あら、ご名答。
+意外と頭は悪くないのね、サイト。  [voice 179]
+サイト：ふざけるな！
+俺達は最初から踊らされてたんだな。  [voice 13053]
+  [SPRITE   lay21    image=+1017, level=160, dir=1A]
+アキナ：ウェザリー様があたしとつながっていたと
+考えたキュルケの推理は悪くなかったけど、
+あと少しだったわね。  [voice 180]
+アキナ：ホントはあたしがおまえ達の情報を
+ウェザリー様にお伝えして……、  [voice 181]
+  [SPRITE   lay21    image=+1019, level=160, dir=1A]
+アキナ：ドカン、ってやってたの。
+あははは……。  [voice 182]
+  [SPRITE   lay5     image=+407, level=160, dir=1B]
+サイト：な、なんで今頃になって……。  [voice 13054]
+  [SPRITE   lay21    image=+1017, level=160, dir=1A]
+アキナ：お芝居はもうおしまい。  [voice 183]
+アキナ：最後の幕が開いちゃうのよね。
+だからそのごあいさつ。  [voice 184]
+アキナ：ほら、礼儀は大切でしょ？  [voice 185]
+  [SPRITE   lay21    image=+1019, level=160, dir=1A]
+アキナ：あははは、じゃあね～～！  [voice 186]
+  [SE       se1      stop=1]
+  [BGM      bgm      stop=1000]
+  [SPRITE   lay21    hide]
+  [SPRITE   lay5     hide]
+  [BG       stage    hide]
+  → next scene 629
+
+---- SCENE 0629 ----
+  [BG       stage    image=+41, level=200]
+  [TRANS trans("crossfade", 1000)]
+  [BGM      bgm      play=+26]
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+ルイズ：まさか、ハルナが爆弾使いだったなんて。  [voice 7060]
+  [SPRITE   lay1     x=-96, y=0]
+  [SPRITE   lay5     image=+394, level=160, dir=1A]
+サイト：違う！
+キュルケと同じで春奈は操られてるだけなんだ。  [voice 13055]
+ルイズ：それはそうだけど……。  [voice 7061]
+  【選択肢】春奈は俺が止めてみせる → scene 630
+  【選択肢】ウェザリー…… → scene 631
+  【選択肢】だから、公演のとき…… → scene 632
+
+---- SCENE 0630 ----
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+  [SPRITE   lay5     image=+394, level=160, dir=1A]
+  [BGM      bgm      play=+26]
+  [BG       stage    image=+41, level=200]
+  [SPRITE   lay5     image=+394, level=160, dir=1A]
+サイト：春奈は俺が止めてみせる。  [voice 13056]
+  [SPRITE   lay1     image=+302, level=160, dir=1A]
+ルイズ：……。  [voice 7062]
+  [SPRITE   lay1     image=+335, level=160, dir=2A]
+ルイズ：もう、分かったわサイト。
+好きにしなさい。  [voice 7063]
+  [SPRITE   lay5     image=+429, level=160, dir=2A]
+サイト：え、いいの？
+ホントに？  [voice 13057]
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+ルイズ：『アキナ』の話だと、
+ハルナ本人は自分のやったことを
+知らないみたいだから、  [voice 7064]
+  [SPRITE   lay1     image=+302, level=160, dir=1A]
+ルイズ：真実を知って、ハルナが落ち込んでも、
+ちゃんと受け止めてあげるのよ。
+ご主人様の命令なんだからね。  [voice 7065]
+  → next scene 633
+
+---- SCENE 0631 ----
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+  [SPRITE   lay5     image=+394, level=160, dir=1A]
+  [BGM      bgm      play=+26]
+  [BG       stage    image=+41, level=200]
+  [SPRITE   lay5     image=+394, level=160, dir=1A]
+サイト：悪いのはウェザリーなんだ。  [voice 13058]
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+ルイズ：旅の一座の座長……なんて言って、
+とんだくわせものだったわけね。  [voice 7066]
+  [SPRITE   lay5     image=+390, level=160, dir=1A]
+サイト：キュルケが襲われる前に言ってた。  [voice 13059]
+サイト：ウェザリーの背後にいるのは
+もっと、大物かもしれないって。  [voice 13060]
+  [SPRITE   lay1     image=+302, level=160, dir=1A]
+ルイズ：結果的には、キュルケが一番真実に
+近づいていたわけね。  [voice 7067]
+  [SPRITE   lay1     hide]
+  [SPRITE   lay6     image=+682, level=160, dir=1A]
+キュルケ：どうしたのおにいちゃん？  [voice 3781]
+  [SPRITE   lay5     image=+423, level=160, dir=2A]
+サイト：なんでもないって、キュルケ。
+キュルケは賢いなあってほめてたんだ。  [voice 13061]
+  [SPRITE   lay6     hide]
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+ルイズ：そうね。
+くやしいけどね。  [voice 7068]
+  → next scene 633
+
+---- SCENE 0632 ----
+  [SPRITE   lay1     image=+308, level=160, dir=1A]
+  [SPRITE   lay5     image=+394, level=160, dir=1A]
+  [BGM      bgm      play=+26]
+  [BG       stage    image=+41, level=200]
+  [SPRITE   lay5     image=+429, level=160, dir=2A]
+サイト：だから公演のとき、あんなに俺達を
+使いたがったんだな。  [voice 13062]
+  [SPRITE   lay1     image=+302, level=160, dir=1A]
+ルイズ：そう、だから、あんなに偉そうに
+しごくだけしごいて。  [voice 7069]
+  [SPRITE   lay1     image=+306, level=160, dir=1A]
+ルイズ：あ、あの筋肉痛のウラミ、
+はらさずにおくべきか。  [voice 7070]
+  [SPRITE   lay5     image=+396, level=160, dir=1A]
+サイト：ちょっとまて、ルイズ！
+怒るところがなんか微妙に違ってるぞ。  [voice 13063]
+  [SPRITE   lay1     image=+339, level=160, dir=2A]
+ルイズ：いいの！
+いまわたしは猛烈に怒ってるんだからっ！  [voice 7071]
+  → next scene 633
+
+---- SCENE 0633 ----
+  [SPRITE   lay5     image=+429, level=160, dir=2A]
+  [SPRITE   lay1     image=+302, level=160, dir=1A]
+  [BGM      bgm      play=+26]
+  [BG       stage    image=+41, level=200]
+  [SPRITE   lay1     image=+302, level=160, dir=1A]
+ルイズ：ふう、でも問題はこれからどうするかね。
+なぜ、いまさら正体をばらしたのかしら？  [voice 7072]
+  [SPRITE   lay5     image=+429, level=160, dir=2A]
+サイト：アキナは『最後の幕が開く』とか
+いってたけど……。  [voice 13064]
+  [SPRITE   lay1     hide]
+  [SPRITE   lay5     hide]
+  [LAYER    lay0     image=+588, level=160, dir=1A]
+タバサ：『隠す必要がなくなった』から。  [voice 15792]
+  [LAYER    lay0     x=224, y=0]
+  [SPRITE   lay1     image=+302, level=160, dir=1A]
+ルイズ：タバサ！  [voice 7073]
+タバサ：頼まれたお薬の材料。  [voice 15793]
+  [SPRITE   lay1     hide]
+  [SPRITE   lay3     image=+852, level=160, dir=1A]
+モンモランシー：あ、ありがとう。
+タバサ。
+これでなんとかなるわ。  [voice 4147]
+  [SPRITE   lay3     hide]
+  [SPRITE   lay5     image=+394, level=160, dir=1A]
+サイト：『隠す必要がなくなった』って……、
+どういうことなんだ、タバサ？  [voice 13065]
+  [LAYER    lay0     image=+592, level=160, dir=1A]
+タバサ：今、街のあちこちで火の手が上がってる。  [voice 15794]
+  [SPRITE   lay5     hide]
+  [SPRITE   lay1     image=+306, level=160, dir=1A]
+ルイズ：な、なんですって。
+市場だけじゃなかったの！  [voice 7074]
+  [LAYER    lay0     image=+588, level=160, dir=1A]
+タバサ：市場の炎上はただの始まり。
+王宮への砲撃も起きてるみたい。  [voice 15795]
+  [LAYER    lay0     level=155]
+  [SPRITE   lay19    image=+944, level=152, dir=1A]
+  [SPRITE   lay1     level=156]
+デルフリンガー：どうやら、今日が奴らの、
+行動を起こす日だったみたいだな。  [voice 1363]
+  [LAYER    lay0     hide]
+  [SPRITE   lay19    hide]
+  [SPRITE   lay1     image=+339, level=156, dir=2A]
+ルイズ：と、とにかく登城しましょう！
+姫さまが心配だわ！
+急いで！  [voice 7075]
+  [SE       se1      stop=1]
+  [BGM      bgm      stop=1000]
+  [SPRITE   lay1     hide]
+  [BG       stage    hide]
+  → next scene 634
+

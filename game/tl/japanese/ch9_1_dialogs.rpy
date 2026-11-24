@@ -1,5 +1,11 @@
-# ===== ch9.1: 108 strings (dialogues) =====
+# ===== ch9.1: 110 strings (dialogues) =====
 translate japanese strings:
+
+    old "Okay? / By the time I get back from my bath, / you'd better have the bed made. {#ch9_l_v4601}"
+    new "いい？ / わたしがお風呂から帰って来るまでに、 / ベッドメイクを済ませておくのよ。"
+
+    old "If you drag some girl in here / while I'm not looking… / you'll get the full course of punishment! {#ch9_l_v4602}"
+    new "わたしが目を離した隙に、 / 女の子なんか引っ張り込んだら……、 / お仕置きフルコースだからねっ！"
 
     old "Hah… / It's been a while since then, / but Louise is still holding a grudge. {#ch9_s_001}"
     new "ふう……。 / あれからしばらく経つのに、 / まだ根に持ってるな、ルイズのやつ。"

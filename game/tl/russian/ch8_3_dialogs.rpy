@@ -1,5 +1,8 @@
-# ===== ch8.3: 150 strings (dialogues) =====
+# ===== ch8.3: 151 strings (dialogues) =====
 translate russian strings:
+
+    old "Honestly, I'm worried… but all right! {#ch8_s_v13655}"
+    new "Честно говоря, я волнуюсь… но ладно!"
 
     old "Alright, this is youth! {#ch8_s_082}"
     new "Ну вот, так это и есть — юность! / За мной!"

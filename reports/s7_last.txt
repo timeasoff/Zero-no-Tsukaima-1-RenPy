@@ -1,0 +1,22 @@
+=== {#ch8_h_078} at line 553 ===
+ 548     voice "ch8_h_077"
+ 549     h "It can be broken, you see. I know you are giving orders through a sound humans cannot hear. {#ch8_h_077}"
+ 550     # JA[928]: アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
+ 551     # アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。  [voice 929]
+ 552     voice "ch8_h_078"
+ 553     h "I simply used magic to make that sound inaudible. {#ch8_h_078}"
+ 554     # JA[929]: アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。
+ 555     # ウェザリー：う、嘘だ……嘘だ！ / この魔法はわたしの一族にしか使えない / 特別なもの！  [voice 16179]
+ 556     voice "ch8_w_014"
+=== {#ch8_s_v13655} at line 384 ===
+ 379     # JA[7468]: ルイズ：ええ、まかせて！ / わたしの真の実力を見せてあげるわ！
+ 380     # Восстановлена реплика [voice 13655], пропущенная между 7468 и 7469.
+ 381     # Пары name↔id в voice_id_map.csv и аудиодорожки нет → строка voice пропущена
+ 382     # (аналог ch17_soldier_002 / 77 голосов ch91); реплика сохранена.
+ 383     # サイト：正直不安だが、分かった！  [voice 13655]
+ 384     s "Honestly, I'm worried… but all right! {#ch8_s_v13655}"
+ 385     # JA[13655]: サイト：正直不安だが、分かった！
+ 386     # [SPRITE   lay1     image=+306, level=155, dir=1A]
+ 387     # ルイズ：こら！ / もっと、ご主人様を信じなさい。  [voice 7469]
+candidate ch8_h_v930 in manifest: False
+candidate ch8_s_v13655 in manifest: False

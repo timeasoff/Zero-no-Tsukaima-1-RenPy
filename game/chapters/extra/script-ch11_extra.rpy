@@ -517,6 +517,7 @@ label ch11_x_1903:
     ha "I have to hide somewhere!{#ch11x_ha_028}"
     voice "ch11x_ha_029"
     ha "In an alley, maybe...{#ch11x_ha_029}"
+    voice "ch11x_rat_001"
     unk "Squeak.{#ch11x_rat_001}"
     voice "ch11x_ha_030"
     ha "...!{#ch11x_ha_030}"

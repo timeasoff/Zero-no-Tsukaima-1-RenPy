@@ -7189,3 +7189,20 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   в существующих парах); корректные пары и JA не тронуты.
   RECHECK: check_project errors=0 warnings=290 RESULT: OK, syntax OK,
   docker compile RC=0. RECORD: reports/tasks/T20261124-220108-8964/{S1,S2}.result.md.
+
+## 2026-11-24 — S4 (T20261124-223046-df4e): сцена 1215 гл.26 уже портирована, W2 — ложное срабатывание
+
+- DETECT: в manual S4 голоса `9001/9002` (вместе с `ch9_l_001/002` и `ch1.9_ha_001-2`)
+  помечены как «непортированные» (W2).
+- INVESTIGATE/COMPARE: `ps2_source/chapters/chapter_26_手紙の秘密.txt:1261-1273` и
+  `events_full/...:1230-1240` (5 `talk()` + выбор из 1214 + `next 1218`) побайтно
+  соответствуют `game/chapters/25/script-ch25_3.rpy:549-584`: лейблы `ch25_3_scene_1215`,
+  menu→1215, `jump ch25_3_scene_1218`; 5 реплик с тегами `ch25_s_146/147/148`,
+  `ch25_t_064/065`. JA-tl `new` дословны (переносы склеены), RU-пары есть.
+- CLASSIFY: **FALSE POSITIVE** (W2 по voice 9001/9002) — ID 9001/9002 в манифесте
+  значатся как `ch25_s_147`/`ch25_s_148` (`voice_id_map.csv:11387-11388`) и реально
+  используются; сцена под другими именами, чем в manual. `ch9_l_001/002` = 4601/4602
+  (другой id, гл.9) и `ch1.9_ha_001-2` = 2081/2083 (гл.1, эталон) — в эту порцию не входят.
+- DECISION: **PRESERVED — FUNCTIONAL**, правок .rpy/tl/манифеста нет (Leave-Unchanged Accuracy).
+- RECHECK: `check_project.py` errors=0 warnings=290 RESULT: OK; `check_renpy_syntax.py` OK.
+- RECORD: `reports/tasks/T20261124-223046-df4e/S4.result.md`.

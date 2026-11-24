@@ -1,0 +1,36 @@
+DIR wav_source exists=False isdir=False
+DIR game/audio/voices exists=False isdir=False
+DIR game/audio exists=False isdir=False
+DIR wav_files exists=False isdir=False
+
+=== search wav_source / voices by id ===
+  id 0: []
+  id 13655: []
+  id 4280: []
+  id 11841: []
+  id 3327: []
+  id 3324: []
+  id 11840: []
+  id 4601: []
+  id 4602: []
+
+=== transcriptions_ja_ru.csv rows for target texts ===
+  header: ['filename', 'original', 'translation', 'status']
+  VOICE_ID.BIN_00000CFF.wav | 縁起でもない。微熱と雪風のコンビは無敵よ。そうでしょ、タワーさん。 | Это даже не благоприятно. Сочетание легкой лихорадки и снежного ветра непобедимо. Не так ли, мистер Тауэр? | Успешно
+  VOICE_ID.BIN_000011FA.wav | 私が目を離した隙に、女の子なんか引っ張り込んだら 星よきフルコースだからね! | Если ты привлечешь девушку, пока я не смотрю, это будет полный звездный курс! | Успешно
+  VOICE_ID.BIN_00002E41.wav | わ、わかった。すぐに助けに戻るからな | О, я понимаю. Я скоро вернусь, чтобы помочь тебе. | Успешно
+  VOICE_ID.BIN_00003557.wav | 正直不安だが、わかった! | Честно говоря, я волнуюсь, но понимаю! | Успешно
+
+=== manifest target rows ===
+  ['ch9_l_001', '4601', '', '# ルイズ：いい？ / わたしがお風呂から帰って来るまでに、 / ベッドメイクを済ませておくのよ。  [voice 4601]']
+  ['ch9_l_002', '4602', '', '# ルイズ：わたしが目を離した隙に、 / 女の子なんか引っ張り込んだら……、 / お仕置きフルコースだからねっ！  [voice 4602]']
+  ['ch18_k_033', '3324']
+  ['ch18_s_163', '11840']
+
+=== ogg names for relevant voice names ===
+  ch8_s_v13655 -> exists=False
+  ch11x_rat_001 -> exists=False
+  ch18_s_163 -> exists=False
+  ch18_k_033 -> exists=False
+  ch12_ak_055 -> exists=False
+  ch12_ak_056 -> exists=False

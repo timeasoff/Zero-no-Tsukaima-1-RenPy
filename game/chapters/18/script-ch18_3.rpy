@@ -17,7 +17,7 @@ label ch18_3_scene_714:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：わ、分かった。
-    voice "ch18_s_163"
+    voice "ch18_s_v11841"
     s "R-Right! I'll come back to help right away!{#ch18_s_163}"
 
     # [SPRITE   lay5     x=224, y=0]
@@ -109,7 +109,7 @@ label ch18_3_scene_717:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+711, level=153, dir=2A]
     # キュルケ：縁起でもない……。
-    voice "ch18_k_033"
+    voice "ch18_k_v3327"
     k "Don't say such things… The slight-fever and snow-gale combo is invincible. Right, Tabitha?{#ch18_k_033}"
 
     # [LAYER    lay0     image=+590, level=154, dir=1A]
