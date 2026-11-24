@@ -801,7 +801,7 @@ label ch8:
             # JA: だってかわいいし
             # [SPRITE lay8 image=+786 dir=1C → h 2]
             # [SPRITE lay5 image=+390 dir=1A → s 1]
-            $ show_sprites(("s 1", "h 2"))
+            $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
             play music t15 fadein 1.0
             # [BG stage image=+42 → id(42)]

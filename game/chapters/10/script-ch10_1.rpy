@@ -938,7 +938,7 @@ label ch10:
         si "Um, there are no washing machines here, / so please use this washboard and laundry stick. {#ch10_si_025}"
         # JA[15102]: シエスタ：えーと、センタクキっていうのは無いので、 / この洗濯板や洗濯棒を使ってください。
         # [SPRITE lay7 image=+951 → h 2]
-        $ show_sprites(("si 1", "h 2"))
+        $ show_sprites(("h 2", "si 1"))
         # ハルナ：洗濯板？ / 洗濯棒？ / これどうやって使うのかしら……？  [voice 2506]
         voice "ch10_h_052"
         ha "Washboard? / Laundry stick? / How do you use these…? {#ch10_h_052}"

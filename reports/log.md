@@ -7051,3 +7051,14 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   расхождения в остальных — непортированные/extra-сцены. RECORD:
   reports/sfx_insert.md. Давняя память о «неправильной мелодии» объясняется
   неизвестным ранее соответствием +N -> t(N-1).
+
+- Проверка порядка show_sprites (2026-11-24): DETECT пользователь — резкие
+  перестановки персонажей. CLASSIFY CANDIDATE -> ERROR (4) / FALSE POSITIVE
+  (часть). INVESTIGATE: 9 точных перестановок и 34 на уровне тегов.
+  Важное: номер слоя НЕ задаёт сторону (lay5 встречается с x=224/-96/64);
+  все правки по ложному правилу откачены. DISPOSITION FIXED (4):
+  ch8_1:804, ch9_1:470/484, ch10_1:941 — по x из events_full. PRESERVED —
+  FUNCTIONAL: ch8_2 (персонажи действительно меняются местами); ??? :
+  ch3_5 (957/966, 1010/1034) и ch10_2 (401/423) — в источнике нет данных
+  о сторонах. RECHECK: syntax OK, check_project OK, docker compile RC=0.
+  RECORD: reports/sprite_order_audit.md.

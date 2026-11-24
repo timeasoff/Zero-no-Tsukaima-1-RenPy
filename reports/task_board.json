@@ -11014,6 +11014,66 @@
         }
       ],
       "closed": "2026-11-24 01:10:39"
+    },
+    {
+      "id": "T20261124-181845-ff13",
+      "created": "2026-11-24 18:18:45",
+      "request": "Проверить вызовы show_sprites во всех частях кроме глав 0 и 1: найти резкие перестановки персонажей (l,s)->(s,l), сверить с PS2-источником",
+      "target": "extra",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Поиск перестановок",
+          "status": "done",
+          "created": "2026-11-24 18:18:56",
+          "started": null,
+          "finished": "2026-11-24 18:46:21",
+          "session": null,
+          "note": "найдено 9 точных + 34 tag-level перестановок",
+          "evidence": [],
+          "manual": "Сканировать show_sprites в главах 2-28 и extra, найти последовательные вызовы с перестановкой персонажей"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Сверка с источником",
+          "status": "done",
+          "created": "2026-11-24 18:18:56",
+          "started": null,
+          "finished": "2026-11-24 18:46:21",
+          "session": null,
+          "note": "проверено по x из events_full; 4 подтверждены, часть ложные",
+          "evidence": [],
+          "manual": "Сверить найденные перестановки с PS2-источником [SPRITE layN image=+id] и решить: баг или канон"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Правки и проверки",
+          "status": "done",
+          "created": "2026-11-24 18:18:56",
+          "started": null,
+          "finished": "2026-11-24 18:46:21",
+          "session": null,
+          "note": "4 правки, проверки зелёные, отчёт",
+          "evidence": [
+            "reports/sprite_order_audit.md"
+          ],
+          "manual": "Исправить подтверждённые баги, прогнать проверки, отчёт и коммит"
+        }
+      ],
+      "closed": "2026-11-24 18:46:21"
     }
   ]
 }

@@ -467,7 +467,7 @@ label ch9:
     ha "Theater, the theater. {#ch9_ha_004}"
     # JA[1829]: ハルナ：劇団よ、劇団。
     # [SPRITE lay5 image=+396 → s 1 sad]
-    $ show_sprites(("s 1 sad", "ha 1 happy"))
+    $ show_sprites(("ha 1 happy", "s 1 sad"))
     # サイト：劇団って、あのウェザリーの劇団は / もうなくなったんだろ？  [voice 9309]
     voice "ch9_s_040"
     s "Theater? I mean, isn't Weatherby's theater / out of business? {#ch9_s_045}"
@@ -481,7 +481,7 @@ label ch9:
     ha "This is a good opportunity, / so I'm going to join that troupe. {#ch9_ha_006}"
     # JA[1831]: ハルナ：この際、いい機会だから、その劇団のお世話に / なろうと思ってね。
     # [SPRITE lay5 image=+396 → s 1 sad]
-    $ show_sprites(("s 1 sad", "ha 1 happy"))
+    $ show_sprites(("ha 1 happy", "s 1 sad"))
     # サイト：でもさ、劇団の世話になるってことは、 / 他の街への公演に出ることだってあるんだよな？  [voice 9310]
     voice "ch9_s_041"
     s "But being in a troupe means / there might be performances in other towns, right? {#ch9_s_046}"
