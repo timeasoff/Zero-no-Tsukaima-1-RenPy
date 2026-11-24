@@ -1,0 +1,323 @@
+counts={'NO_EN': 4633, 'OK': 4604, 'AMBIG_OK': 456, 'UNVERIFIED': 90, 'MISMATCH': 44, 'NO_JA': 90}
+
+game/chapters/1/script-ch1_10.rpy:320 name=ch1.10_s_038 manifest=[] src=8232 scene=None bounds=[None,None]
+  EN: Yeah.{#var2}
+  JA: \u305d\u3046\u3060\u3088\u3002
+  SRC[8232] scene 1016 line 3159: \u30b5\u30a4\u30c8\uff1a\u305d\u3046\u3060\u3088\u3002
+game/chapters/1/script-ch1_10.rpy:557 name=ch1.10_s_063 manifest=[] src=8253 scene=None bounds=[None,None]
+  EN: I see.{#ver2}
+  JA: \u3055\u3044\u3067\u3059\u304b\u3002
+  SRC[8253] scene 1021 line 3314: \u30b5\u30a4\u30c8\uff1a\u3055\u3044\u3067\u3059\u304b\u3002
+game/chapters/1/script-ch1_10.rpy:906 name=ch1.10_s_107 manifest=[] src=8300 scene=None bounds=[None,None]
+  EN: You were looking at the night sky.{#var2}
+  JA: \u591c\u7a7a\u3092\u898b\u3066\u305f\u3060\u308d\u3046\u3002
+  SRC[8300] scene 1031 line 3673: \u30b5\u30a4\u30c8\uff1a\u591c\u7a7a\u3092\u898b\u3066\u305f\u3060\u308d\u3046\u3002
+game/chapters/1/script-ch1_3.rpy:381 name=ch1.3_s_008 manifest=[] src=9372 scene=None bounds=[None,None]
+  EN: How did you know!?{#var1}
+  JA: \u3069\u3046\u3057\u3066\u5206\u304b\u3063\u305f\u3093\u3060\uff01\uff1f
+  SRC[9372] scene 1237 line 4112: \u30b5\u30a4\u30c8\uff1a\u3069\u3046\u3057\u3066\u5206\u304b\u3063\u305f\u3093\u3060\uff01\uff1f
+game/chapters/1/script-ch1_8.rpy:150 name=ch1.8_s_007 manifest=[] src=9382 scene=None bounds=[None,None]
+  EN: Ah, sorry.{#var2}
+  JA: \u3042\u3001\u3059\u3093\u307e\u305b\u3093\u3002
+  SRC[9382] scene 1240 line 4179: \u30b5\u30a4\u30c8\uff1a\u3042\u3001\u3059\u3093\u307e\u305b\u3093\u3002
+game/chapters/1/script-ch1_8.rpy:517 name=ch1.8_ha_003 manifest=[] src=1839 scene=None bounds=[None,None]
+  EN: Yeah.{#um}
+  JA: \u3046\u3093\u3002
+  SRC[1839] scene 1250 line 4493: \u30cf\u30eb\u30ca\uff1a\u3046\u3093\u3002
+game/chapters/1/script-ch1_8.rpy:540 name=ch1.8_ha_005 manifest=[] src=1841 scene=None bounds=[None,None]
+  EN: Ah, sorry.{#ver2}
+  JA: \u3042\u3001\u3054\u3081\u3093\u306a\u3055\u3044\u3002
+  SRC[1841] scene 1250 line 4508: \u30cf\u30eb\u30ca\uff1a\u3042\u3001\u3054\u3081\u3093\u306a\u3055\u3044\u3002
+game/chapters/1/script-ch1_8.rpy:612 name=ch1.8_s_061 manifest=[] src=10795 scene=None bounds=[None,None]
+  EN: Yeah, yeah.{#dada}
+  JA: \u3078\u3044\u3078\u3044\u3002
+  SRC[10795] scene 10 line 170: \u30b5\u30a4\u30c8\uff1a\u3078\u3044\u3078\u3044\u3002
+  SRC[9359] scene 1233 line 4018: \u30b5\u30a4\u30c8\uff1a\u3078\u3044\u3078\u3044\u3002
+game/chapters/2/script-ch2_4c.rpy:172 name=ch2.5_s_069 manifest=[9524] src=11024 scene=None bounds=[None,None]
+  EN: \u2026\u2026\u3002{#ch2.5_t1271}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_4c.rpy:287 name=ch2.5_s_084 manifest=[9539] src=11024 scene=None bounds=[None,None]
+  EN: \u2026\u2026\u3002{#ch2.5_t1274}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_5b.rpy:427 name=ch2.5_s_162 manifest=[9617] src=11024 scene=None bounds=[None,None]
+  EN: \u2026\u2026\u3002{#ch2.5_t1292b}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_5b.rpy:490 name=ch2.5_s_169 manifest=[9624] src=11024 scene=None bounds=[None,None]
+  EN: \u2026\u2026\u3002{#ch2.5_t1294}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_7.rpy:228 name=ch2.7_s_031 manifest=[8366] src=11024 scene=None bounds=[None,None]
+  EN: ...{#ch2.7_th1044a}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_7.rpy:284 name=ch2.7_s_044 manifest=[8379] src=11024 scene=None bounds=[None,None]
+  EN: ...{#ch2.7_th1044b}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_7.rpy:298 name=ch2.7_s_047 manifest=[8382] src=11024 scene=None bounds=[None,None]
+  EN: ...{#ch2.7_th1044c}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_7.rpy:313 name=ch2.7_s_048 manifest=[8383] src=11024 scene=None bounds=[None,None]
+  EN: ...{#ch2.7_th1045a}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_7.rpy:355 name=ch2.7_s_057 manifest=[8392] src=11024 scene=None bounds=[None,None]
+  EN: ...{#ch2.7_th1046a}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_7.rpy:371 name=ch2.7_s_061 manifest=[8396] src=11024 scene=None bounds=[None,None]
+  EN: ...{#ch2.7_th1046b}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/2/script-ch2_8.rpy:38 name=ch2.8_s_006 manifest=[8403] src=11024 scene=None bounds=[None,None]
+  EN: ...{#ch2.8_th1048}
+  JA: \u2026\u2026\u3002
+  SRC[11024] scene 79 line 522: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[2106] scene 83 line 742: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[5760] scene 87 line 915: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5807] scene 96 line 1531: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11129] scene 106 line 1834: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:598 name=ch3.3_s_054 manifest=[9684] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_t_v01}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:612 name=ch3.3_s_055 manifest=[9685] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_t_v02}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:625 name=ch3.3_s_056 manifest=[9686] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_t_v03}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:645 name=ch3.3_s_058 manifest=[9688] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_t_v04}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:809 name=ch3.3_s_072 manifest=[9702] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_ha_v01}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:848 name=ch3.3_s_076 manifest=[9706] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_ha_v02}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:859 name=ch3.3_s_077 manifest=[9707] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_ha_v03}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:874 name=ch3.3_s_078 manifest=[9708] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_ha_v04}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:879 name=ch3.3_s_079 manifest=[9709] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_ha_v05}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:891 name=ch3.3_s_080 manifest=[9710] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_ha_v06}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_3.rpy:902 name=ch3.3_s_081 manifest=[9711] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.3_ha_v07}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_5.rpy:314 name=ch3.5_s_025 manifest=[11335] src=5933 scene=None bounds=[None,None]
+  EN: ...{#ch3.5_ha_176}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_5.rpy:397 name=ch3.5_k_003 manifest=[3192] src=5933 scene=None bounds=[None,None]
+  EN: ...{#ch3.5_t_178}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_6.rpy:51 name=ch3.6_k_001 manifest=[3200] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.6_t_v01}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_7.rpy:283 name=ch3.7_s_020 manifest=[11389] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.7_t_v01}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_7.rpy:321 name=ch3.7_s_022 manifest=[11391] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.7_t_v02}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/3/script-ch3_9.rpy:350 name=ch3.9_s_035 manifest=[8516] src=5933 scene=None bounds=[None,None]
+  EN: \u2026{#ch3.9_t_v01}
+  JA: \u2026\u2026\u3002
+  SRC[5933] scene 155 line 781: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[14662] scene 163 line 906: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+  SRC[2167] scene 163 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2173] scene 163 line 948: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[14683] scene 167 line 1098: \u30b7\u30a8\u30b9\u30bf\uff1a\u2026\u2026\u3002
+game/chapters/4/script-ch4_1.rpy:613 name=ch4_k_002 manifest=[3235] src=2262 scene=None bounds=[None,None]
+  EN: \u2026{#ch4_t_v01}
+  JA: \u2026\u2026\u3002
+  SRC[2262] scene 225 line 584: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6071] scene 235 line 906: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[2267] scene 235 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6076] scene 236 line 1008: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11490] scene 236 line 1010: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/4/script-ch4_2b.rpy:559 name=ch4.2_s_075 manifest=[9817] src=2262 scene=None bounds=[None,None]
+  EN: \u2026\u2026\u3002{#ch4.2b_t_001}
+  JA: \u2026\u2026\u3002
+  SRC[2262] scene 225 line 584: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6071] scene 235 line 906: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[2267] scene 235 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6076] scene 236 line 1008: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11490] scene 236 line 1010: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/4/script-ch4_2b.rpy:590 name=ch4.2_s_078 manifest=[9820] src=2262 scene=None bounds=[None,None]
+  EN: \u2026\u2026\u3002{#ch4.2b_t_002}
+  JA: \u2026\u2026\u3002
+  SRC[2262] scene 225 line 584: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6071] scene 235 line 906: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[2267] scene 235 line 907: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6076] scene 236 line 1008: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11490] scene 236 line 1010: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+game/chapters/5/script-ch5_2.rpy:306 name=ch5.2_k_006 manifest=[3251] src=2318 scene=None bounds=[None,None]
+  EN: \u2026\u2026.{#ch5_2_th_004}
+  JA: \u2026\u2026\u3002
+  SRC[2318] scene 269 line 42: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2332] scene 280 line 452: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6192] scene 285 line 632: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11630] scene 291 line 844: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[6200] scene 293 line 914: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+game/chapters/5/script-ch5_3.rpy:75 name=ch5.3_k_001 manifest=[3260] src=2318 scene=None bounds=[None,None]
+  EN: \u2026\u2026.{#ch5_3_th_001}
+  JA: \u2026\u2026\u3002
+  SRC[2318] scene 269 line 42: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2332] scene 280 line 452: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6192] scene 285 line 632: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11630] scene 291 line 844: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[6200] scene 293 line 914: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+game/chapters/5/script-ch5_3.rpy:741 name=ch5.3_m_004 manifest=[4080] src=2318 scene=None bounds=[None,None]
+  EN: \u2026\u2026.{#ch5_3_th_018}
+  JA: \u2026\u2026\u3002
+  SRC[2318] scene 269 line 42: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2332] scene 280 line 452: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6192] scene 285 line 632: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11630] scene 291 line 844: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[6200] scene 293 line 914: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+game/chapters/5/script-ch5_3.rpy:839 name=ch5.3_s_023 manifest=[11670] src=2318 scene=None bounds=[None,None]
+  EN: \u2026\u2026.{#ch5_3_th_019}
+  JA: \u2026\u2026\u3002
+  SRC[2318] scene 269 line 42: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2332] scene 280 line 452: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6192] scene 285 line 632: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11630] scene 291 line 844: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[6200] scene 293 line 914: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+game/chapters/5/script-ch5_5.rpy:414 name=ch5.5_w_021 manifest=[15980] src=2318 scene=None bounds=[None,None]
+  EN: \u2026\u2026.{#ch5_5_th_005}
+  JA: \u2026\u2026\u3002
+  SRC[2318] scene 269 line 42: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[2332] scene 280 line 452: \u30cf\u30eb\u30ca\uff1a\u2026\u2026\u3002
+  SRC[6192] scene 285 line 632: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[11630] scene 291 line 844: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[6200] scene 293 line 914: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002

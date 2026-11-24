@@ -1,0 +1,44 @@
+sp91 voice lines=885 source blocks=956 counts={'OK': 875, 'AMBIGUOUS_DUP_OK': 10}
+
+AMBIGUOUS_DUP_OK sp91.rpy:1240 name=sp91_s1724_010 scene=1724 manifest=5065 src=5064 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[5064] scene 1724 line 588: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5065] scene 1724 line 592: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5066] scene 1724 line 596: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:1248 name=sp91_s1724_012 scene=1724 manifest=5066 src=5064 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[5064] scene 1724 line 588: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5065] scene 1724 line 592: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+  SRC[5066] scene 1724 line 596: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:1512 name=sp91_s1736_050 scene=1736 manifest=5124 src=5122 score=1.00
+  JA: \u3069\u3046\uff1f\u304a\u3044\u3057\u3044\uff1f
+  SRC[5122] scene 1736 line 909: \u30eb\u30a4\u30ba\uff1a\u3069\u3046\uff1f / \u304a\u3044\u3057\u3044\uff1f
+  SRC[5124] scene 1736 line 930: \u30eb\u30a4\u30ba\uff1a\u3069\u3046\uff1f / \u304a\u3044\u3057\u3044\uff1f
+AMBIGUOUS_DUP_OK sp91.rpy:3498 name=sp91_s1791_005 scene=1791 manifest=5286 src=10567 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[10567] scene 1791 line 1818: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[5286] scene 1791 line 1819: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:3554 name=sp91_s1792_013 scene=1792 manifest=5292 src=10570 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[10570] scene 1792 line 1844: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[5292] scene 1792 line 1847: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:4106 name=sp91_s1804_007 scene=1804 manifest=10603 src=10602 score=1.00
+  JA: \u2026\u2026\uff5a\uff5a\uff5a\u3002
+  SRC[10602] scene 1804 line 2104: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\uff5a\uff5a\uff5a\u3002
+  SRC[10603] scene 1804 line 2107: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\uff5a\uff5a\uff5a\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:4498 name=sp91_s1811_007 scene=1811 manifest=5368 src=10634 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[10634] scene 1811 line 2283: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[5368] scene 1811 line 2284: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:6049 name=sp91_s1848_008 scene=1848 manifest=5508 src=10747 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[10747] scene 1848 line 3014: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[5508] scene 1848 line 3015: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:6364 name=sp91_s1856_010 scene=1856 manifest=5528 src=10767 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[10767] scene 1856 line 3190: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[5528] scene 1856 line 3191: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
+AMBIGUOUS_DUP_OK sp91.rpy:6514 name=sp91_s1858_003 scene=1858 manifest=5537 src=10776 score=1.00
+  JA: \u2026\u2026\u3002
+  SRC[10776] scene 1858 line 3259: \u30b5\u30a4\u30c8\uff1a\u2026\u2026\u3002
+  SRC[5537] scene 1858 line 3260: \u30eb\u30a4\u30ba\uff1a\u2026\u2026\u3002
