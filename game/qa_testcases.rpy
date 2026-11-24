@@ -141,6 +141,299 @@ testsuite qa_routes:
         assert eval (renpy.store.zero_tun_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
+    # --- 3c. isolated-регрессия остальных 13 дат-гейтов (после f7cafcf) ---
+    # Прыжок прямо в лейбл гейта: предыдущие главы/меню не проходятся.
+    # gate_off: zero_tundele = 127 при ГОТОВОМ слоте 0 ([2,0,...]) — гейт не
+    # срабатывает, счётчики не двигаются, идёт обычный date-путь.
+    # gate_on: zero_tundele >= 211 + слот 0 — tndl_call_extra() инкрементит
+    # zero_dele_event[0] и zero_tundele_count (сцена sp91_scene_1701). Проверка
+    # done-выхода для ветки <40 — отдельный тест ch21_extra_tun_done_exit.
+
+    testcase ch2_6_gate_off:
+        description "ch2_6_morning: zero_tundele=127 + слот 0 -> гейт не срабатывает, portrait_choice"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch2_6_morning")
+        skip fast until screen "portrait_choice_screen" timeout 60.0
+        assert screen "portrait_choice_screen"
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch2_6_gate_on:
+        description "ch2_6_morning: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch2_6_morning")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch3_8_gate_off:
+        description "ch3_8_213: zero_tundele=127 + слот 0 -> гейт не срабатывает, portrait_choice"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch3_8_213")
+        skip fast until screen "portrait_choice_screen" timeout 60.0
+        assert screen "portrait_choice_screen"
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch3_8_gate_on:
+        description "ch3_8_213: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch3_8_213")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch4_6_gate_off:
+        description "ch4_6: zero_tundele=127 + слот 0 -> гейт не срабатывает, portrait_choice"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch4_6")
+        skip fast until screen "portrait_choice_screen" timeout 90.0
+        assert screen "portrait_choice_screen"
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch4_6_gate_on:
+        description "ch4_6: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch4_6")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 90.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch5_10_gate_off:
+        description "ch5_10_date_menu: zero_tundele=127 + слот 0 -> гейт не срабатывает, дата по zero_route=6"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_route = 6
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch5_10_date_menu")
+        skip fast until "Sigh… It is over now…" timeout 60.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch5_10_gate_on:
+        description "ch5_10_date_menu: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch5_10_date_menu")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch6_3_gate_off:
+        description "ch6_3: zero_tundele=127 + слот 0 -> гейт не срабатывает, ch6_3_s1164"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch6_3")
+        skip fast until "Oh, good… You were still up." timeout 60.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch6_3_gate_on:
+        description "ch6_3: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch6_3")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch7_3_gate_off:
+        description "ch7_3: zero_tundele=127 + слот 0 -> гейт не срабатывает, ch7_3_s1169"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch7_3")
+        advance until screen "choice" timeout 30.0
+        click "We all came back, so it's all right already."
+        skip fast until "Princess? I'm coming in." timeout 90.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch7_3_gate_on:
+        description "ch7_3: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch7_3")
+        advance until screen "choice" timeout 30.0
+        click "We all came back, so it's all right already."
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 90.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch10_2_gate_off:
+        description "ch10_466: zero_tundele=127 + слот 0 -> гейт не срабатывает, portrait_choice"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch10_466")
+        skip fast until screen "portrait_choice_screen" timeout 60.0
+        assert screen "portrait_choice_screen"
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch10_2_gate_on:
+        description "ch10_466: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch10_466")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch11_5_gate_off:
+        description "date_haruna_ch11: zero_tundele=127 + слот 0 -> гейт не срабатывает, ch11_5_s1179"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("date_haruna_ch11")
+        skip fast until "I gave her the notebook, but... she seemed distant. Haruna..." timeout 60.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch11_5_gate_on:
+        description "date_haruna_ch11: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("date_haruna_ch11")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch13_3_gate_off:
+        description "ch13_3_scene_577: zero_tundele=127 + слот 0 -> гейт не срабатывает, ch13_4"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch13_3_scene_577")
+        skip fast until "Ah, what lovely weather…" timeout 60.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch13_3_gate_on:
+        description "ch13_3_scene_577: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch13_3_scene_577")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch14_4_gate_off:
+        description "ch14_4_scene_618: zero_tundele=127 + слот 0 -> гейт не срабатывает, ch14_4_scene_1189"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch14_4_scene_618")
+        skip fast until "(So much happened today… I'm worn out.)" timeout 60.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch14_4_gate_on:
+        description "ch14_4_scene_618: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch14_4_scene_618")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch17_2_gate_off:
+        description "date_louise_ch17_3: zero_tundele=127 + слот 0 -> гейт не срабатывает, сцена 1194"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("date_louise_ch17_3")
+        skip fast until "(Who could it be at this hour…)" timeout 60.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch17_2_gate_on:
+        description "date_louise_ch17_3: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("date_louise_ch17_3")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch18_4_gate_off:
+        description "ch18_4_scene_738: zero_tundele=127 + слот 0 -> гейт не срабатывает, portrait_choice"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch18_4_scene_738")
+        skip fast until screen "portrait_choice_screen" timeout 90.0
+        assert screen "portrait_choice_screen"
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch18_4_gate_on:
+        description "ch18_4_scene_738: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch18_4_scene_738")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 90.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    testcase ch21_3_gate_off:
+        description "ch21_3_scene_1204: zero_tundele=127 + слот 0 -> гейт не срабатывает, сцена 1204"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 127
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch21_3_scene_1204")
+        skip fast until "Even at night, it's deserted and a little eerie, isn't it?" timeout 60.0
+        assert eval (renpy.store.zero_tundele_count == 0)
+        assert eval (renpy.store.zero_dele_event[0] == 2)
+
+    testcase ch21_3_gate_on:
+        description "ch21_3_scene_1204: zero_tundele=211 + слот 0 -> tndl_call_extra (sp91_scene_1701)"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 211
+        $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch21_3_scene_1204")
+        skip fast until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        assert eval (renpy.store.zero_dele_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
+    # <40: проверка done-выхода — после extra-сцены гейт уходит в ch22, а не
+    # в обычный date-путь сцены 1204. ch1 это покрывает только счётчиками.
+    testcase ch21_extra_tun_done_exit:
+        description "ch21_3_scene_1204: zero_tundele=20 + слот 0 -> sp90_scene_1535 -> done-exit в ch22"
+        $ qa_reset_state()
+        $ renpy.store.zero_tundele = 20
+        $ renpy.store.zero_tun_event = [2, 0, 0, 0, 0, 0]
+        run Jump("ch21_3_scene_1204")
+        skip fast until "You stupid dog!" timeout 60.0
+        skip fast until screen "choice" timeout 60.0
+        click "If you'd just talk, I'd understand!"
+        skip fast until "Saito-san…" timeout 90.0
+        assert eval (renpy.store.zero_tun_event[0] == 3)
+        assert eval (renpy.store.zero_tundele_count == 1)
+
     # --- 4. рут-диспетчер (канон PS2 checkRoute / routes.md §3) ---
     testcase route_compute:
         description "compute_zero_route: каждый персонаж с максимальной симпатией даёт свой route"
