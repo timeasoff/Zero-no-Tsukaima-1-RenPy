@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (315)
+## WARNING (314)
 
 - W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:1965: ......。
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
@@ -324,7 +324,6 @@
 - I1 ch26: 637 script strings > 612 source talk
 - I1 ch27: 362 script strings > 346 source talk
 - I1 ch28: 213 script strings > 206 source talk
-- W6 placeholder id(90) has a name in image_id_map.csv at game/chapters/11/script-ch11_5.rpy:7 (run tools/replace_bg_placeholders.py --apply)
 
 ## INFO (8)
 
@@ -334,6 +333,6 @@
 - I1 ch9: strings=119 source_talk=120 (gap expected)
 - I1 ch11: strings=438 source_talk=618 (gap expected)
 - I1 ch20: strings=162 source_talk=162
-- image map: ids=313 named=149 open=164 | placeholders=1493 in 85 file(s)
+- image map: ids=313 named=149 open=164 | placeholders=1492 in 85 file(s)
 - labels=1550 rpy=238 strings(strict=18296) tl_old=japanese:18809,russian:18836
 

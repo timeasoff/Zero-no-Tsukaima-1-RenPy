@@ -12051,6 +12051,69 @@
         }
       ],
       "closed": "2026-11-24 21:45:55"
+    },
+    {
+      "id": "T20261124-214743-b3a7",
+      "created": "2026-11-24 21:47:43",
+      "request": "Закрыть OPEN-находки финальной верификации: sp_l1 77 голосов, [NO JA] ch10_2, дубль тега ch10_s_119, W1/W2/W6",
+      "target": "extra",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S1",
+          "status": "done",
+          "created": "2026-11-24 21:48:58",
+          "started": "2026-11-24 21:50:57",
+          "finished": "2026-11-24 21:54:43",
+          "session": "ses_df11bdc02ffeewm7Rw9eG18T8z",
+          "note": "sp_l1: PRESERVED - FUNCTIONAL",
+          "evidence": [
+            "reports/tasks/T20261124-214743-b3a7/S1.result.md"
+          ],
+          "manual": "sp_l1.rpy: 77 голосовых строк без пар в references/voice_id_map.csv. Проверь по ps2_source (chapter_90/91, сцены 1700–1732), добавь недостающие пары voice_name↔id и ogg если нужно; если это дублирующие сцены и голоса не используются — докажи и классифицируй PRESERVED — FUNCTIONAL."
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S2",
+          "status": "done",
+          "created": "2026-11-24 21:48:58",
+          "started": "2026-11-24 21:50:57",
+          "finished": "2026-11-24 21:55:33",
+          "session": "ses_df11b81fdffeQc7VCMX17dQmq7",
+          "note": "OPEN-находка закрыта, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-214743-b3a7/S2.result.md"
+          ],
+          "manual": "ch10_2_dialogs.rpy: 15 плейсхолдеров [NO JA] и дубль тега ch10_s_119. Сверь с JA-источником, восстанови недостающие JA-строки и устрани дубль, сохранив канон. Никогда не редактируй JA без доказательства."
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "S3",
+          "status": "done",
+          "created": "2026-11-24 21:48:58",
+          "started": "2026-11-24 21:50:57",
+          "finished": "2026-11-24 21:55:33",
+          "session": "ses_df11b2091ffeb7bLZmnCQvjTjt",
+          "note": "OPEN-находка закрыта, см. result-маркер",
+          "evidence": [
+            "reports/tasks/T20261124-214743-b3a7/S3.result.md"
+          ],
+          "manual": "Предупреждения check_project: W1 stale old=288, W2=107 неиспользуемых ogg, W6 id(90) имеет имя в image_id_map.csv. Классифицируй каждую группу, исправь только безопасные и подтверждённые; остальное — OPEN с обоснованием."
+        }
+      ]
     }
   ]
 }

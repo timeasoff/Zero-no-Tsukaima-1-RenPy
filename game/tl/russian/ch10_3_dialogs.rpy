@@ -7,7 +7,7 @@ translate russian strings:
     old "...... {#ch10_h_106}"
     new "…"
 
-    old "(What is this? / This heavy, tense atmosphere.) {#ch10_s_119}"
+    old "(What is this? / This heavy, tense atmosphere.) {#ch10_s_119b}"
     new "_(Что это? / Такая тяжёлая, напряжённая атмосфера.)_"
 
     old "...... {#ch10_t_003}"

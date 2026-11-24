@@ -7,7 +7,7 @@ translate japanese strings:
     old "...... {#ch10_h_106}"
     new "ハルナ：……。"
 
-    old "(What is this? / This heavy, tense atmosphere.) {#ch10_s_119}"
+    old "(What is this? / This heavy, tense atmosphere.) {#ch10_s_119b}"
     new "（……な、なんだよ。 / この重く張り詰めた空気は？）"
 
     old "...... {#ch10_t_003}"

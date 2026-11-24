@@ -7167,3 +7167,16 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   OPEN: sp_l1.rpy 77 голосов без пар в манифесте; [NO JA] в ch10_2;
   дубль тега ch10_s_119; W1 stale old=288, W2=107, W6 id(90).
   RECORD: reports/tasks/T20261124-213431-71fe/{V1..V4}.result.md.
+
+- Закрытие OPEN-находок финальной верификации (2026-11-24): задача
+  T20261124-214743-b3a7, 3 субагента.
+  S1: 77 голосов sp_l1 classified PRESERVED — FUNCTIONAL — это дубли
+  канонических sp91_s1699..1724, уже имеющих пары и ogg; добавление
+  sp_l1_* создало бы дубли id. Правок нет.
+  S2: 15 [NO JA] в ch10_2_dialogs.rpy восстановлены дословно из JA-источника;
+  дубль тега ch10_s_119 устранён (ch10_s_119b). Правки в .rpy и tl/.
+  S3: W1=288 — 268 PRESERVED — FUNCTIONAL (UI/оверлеи), 20 OPEN (построчная
+  сверка); W2=107 — PRESERVED/OPEN (локально непроверяемо); W6 id(90) —
+  FIXED (комментарий +90→sky_night в ch11_5:7).
+  RECHECK: check_project errors=0 warnings=314 RESULT: OK, syntax OK,
+  docker compile RC=0. RECORD: reports/tasks/T20261124-214743-b3a7/{S1,S2,S3}.result.md.

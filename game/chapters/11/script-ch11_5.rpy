@@ -4,7 +4,7 @@
 # Выход: сцена 510 = начало главы 12 (jump ch12).
 # Голоса: ch11d_<spk>_<NNN> (id в references/voice_id_map.csv).
 # EN-база в сценарии; JA/RU — в game/tl/{japanese,russian}/ch11d_*.rpy.
-# BGM: +17→t16, +4→t3. Фоны: +90→id(90), +40→town_night, +43→id(43).
+# BGM: +17→t16, +4→t3. Фоны: +90→sky_night, +40→town_night, +43→id(43).
 
 label date_haruna_ch11:
 

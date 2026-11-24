@@ -86,7 +86,7 @@ label ch10_1449:
     ha "...... {#ch10_h_106}"
     # JA[null]: ハルナ：……。
     # （……な、なんだよ。 / この重く張り詰めた空気は？）  [voice null]
-    s "(What is this? / This heavy, tense atmosphere.) {#ch10_s_119}"
+    s "(What is this? / This heavy, tense atmosphere.) {#ch10_s_119b}"
     # JA[null]: （……な、なんだよ。 / この重く張り詰めた空気は？）
     $ show_sprites(("t 1 angry", "s 1 sad"))
     # タバサ：……。  [voice null]
