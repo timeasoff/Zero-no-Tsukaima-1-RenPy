@@ -11145,7 +11145,7 @@
       "created": "2026-11-24 19:39:51",
       "request": "Проверить корректность смен сцен во всех главах с 2-й включительно и в extra:переходы next scene, лейблы, jump, тупики",
       "target": "extra",
-      "status": "open",
+      "status": "closed",
       "subtasks": [
         {
           "id": "S1",
@@ -11669,7 +11669,8 @@
           ],
           "manual": "`C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight`"
         }
-      ]
+      ],
+      "closed": "2026-11-24 20:12:24"
     }
   ]
 }

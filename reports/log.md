@@ -7076,3 +7076,22 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   RECHECK: syntax OK, check_project OK, docker compile RC=0.
   RECORD: reports/sprite_order_audit_s2.md,
   reports/tasks/T20261124-184710-caef/{S1,S2,S3}.result.md.
+
+- Аудит смен сцен всеми главами с 2-й и extra (2026-11-24): запущено 28
+  независимых субагентов (по главе на агента, fresh context), задача
+  T20261124-193951-8318. Каждый сверял `→ next scene` / CHOICE / MAPDATE
+  источника с `label`/`jump`/`call` порта, все result-маркеры STATUS: DONE.
+  DISPOSITION FIXED — подтверждённые ошибки переходов исправлены:
+  ch8 (ветка checkKiss сцены 416), ch9 (ложный комментарий), ch10
+  (`jump game_end`->`jump ch11`), ch12 (сцена 537), ch13 (сцены 568/1188),
+  ch14 (мусорные 16 jump в начале части 3), ch15 (меню 655, checkKiss 646),
+  ch18 (меню сцены 723), ch21 (4 перехода + сцены 800-805), ch25
+  (1518/1523/1528), extra (16 потерянных `→ next scene` в sp90/sp91).
+  PASS — остальные главы без правок. PRESERVED — FUNCTIONAL: мёртвые
+  `jump`+`return` в концах частей. OPEN / OUT OF SCOPE: непортированные
+  date-ветки и menu (требуют tl/ и новых реплик) в ch11/17/18/21/25 и др.,
+  сцена 429 без входящего ребра, `jump game_end` в ch18, входные лейблы
+  extra не подключены к основной линии.
+  RECHECK: check_renpy_syntax OK, check_project OK, docker compile RC=0,
+  0 висячих jump/call (кроме `call screen`). RECORD: reports/scene_audit_*.md,
+  reports/tasks/T20261124-193951-8318/{S1..S29}.result.md.
