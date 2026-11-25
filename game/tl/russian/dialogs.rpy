@@ -1656,6 +1656,9 @@ translate russian strings:
     old "…{#ch11_s_039}"
     new "…"
 
+    old "What's wrong? / Haruna seems a little pale, though.{#ch11_s_040}"
+    new "Что с ней? / Харуна выглядит какой-то бледной, хотя…"
+
     old "Weatherly-san's troupe travels around, but they say they come to Tristain often, so… {#ch11_ha_016}"
     new "К тому же труппа Уэзерби-сан разъезжает, / но, говорят, они часто приезжают в Тристанию…"
 

@@ -138,10 +138,10 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:419: Wind Moon Slash
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:424: Wing
 - W1 stale old in tl/japanese at game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13851: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13857: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13854: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13848: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13854: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13860: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13857: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13851: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/japanese at game/tl/japanese/choises.rpy:1194: [[ch26_4 has no choices]]
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:77: empty slot
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
@@ -277,10 +277,10 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:421: Wind Moon Slash
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:426: Wing
 - W1 stale old in tl/russian at game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13851: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13857: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13854: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13848: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13854: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13860: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13857: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13851: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/russian at game/tl/russian/choises.rpy:1194: [[ch26_4 has no choices]]
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:68: empty slot
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
@@ -322,7 +322,7 @@
 - speakers defined: 38
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15801 ogg check SKIPPED (audio not installed)
-- I1 ch11: strings=438 source_talk=618 (gap expected)
+- I1 ch11: strings=439 source_talk=618 (gap expected)
 - image map: ids=313 named=211 open=102 | placeholders=809 in 61 file(s)
-- labels=1550 rpy=238 strings(strict=18311) tl_old=japanese:18819,russian:18846
+- labels=1550 rpy=238 strings(strict=18312) tl_old=japanese:18820,russian:18847
 

@@ -391,6 +391,7 @@ label ch11_2:
     # JA[16084]: ウェザリー：じゃあ、そろそろ…。
     # ハルナ：……。 (no voice)
     # サイト：（どうしたんだろう？ / 　春奈の顔色が悪いみたいだけど） (no voice)
+    s "What's wrong? / Haruna seems a little pale, though.{#ch11_s_040}"
     # 【選択肢】じゃあ、頑張ってな → scene 474
     # 【選択肢】手紙書くよ → scene 475
     # 【選択肢】大丈夫、また会えるさ → scene 476

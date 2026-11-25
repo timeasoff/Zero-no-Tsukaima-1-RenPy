@@ -1656,6 +1656,9 @@ translate japanese strings:
     old "…{#ch11_s_039}"
     new "サイト：……。"
 
+    old "What's wrong? / Haruna seems a little pale, though.{#ch11_s_040}"
+    new "（どうしたんだろう？　春奈の顔色が悪いみたいだけど）"
+
     old "Weatherly-san's troupe travels around, but they say they come to Tristain often, so… {#ch11_ha_016}"
     new "ハルナ：それにね、ウェザリーさんの劇団は旅回りだけど、トリスタニアにはよく来るらしいし……。"
 
