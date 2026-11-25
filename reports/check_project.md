@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (292)
+## WARNING (306)
 
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -20,6 +20,7 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:427: Air Needle
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:345: Attack
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:328: Attack Power
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:558: Attack type
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:371: Attacks a single enemy
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:374: Attacks all enemies
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:68: Automatic saves
@@ -49,6 +50,7 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:296: Characters
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:285: Close
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:368: Consume
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:540: DOWN
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:331: Defense
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:273: Dere
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:269: Dialog box transparency
@@ -57,13 +59,16 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:416: Double Slash
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:470: Elixir
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:206: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a}
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:552: Enemy - 
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:173: Enter game menu.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:170: Esc
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:437: Fire
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:443: Fire Arrow
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:440: Fire Needle
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:446: Fire Shield
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:543: GUARD
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:260: Gallery
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:546: HP
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:394: Heal
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:476: Herb
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:402: Heroism
@@ -77,8 +82,10 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:230: Left Trigger\nLeft Bumper
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:360: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:357: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:549: MP
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:342: Magic
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:399: Magic Arrow
+- W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:555: Magic type
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:405: Meteor
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:263: Music
 - W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
@@ -152,6 +159,7 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:429: Air Needle
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:345: Attack
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:328: Attack Power
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:560: Attack type
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:373: Attacks a single enemy
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:376: Attacks all enemies
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:59: Automatic saves
@@ -181,6 +189,7 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:296: Characters
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:285: Close
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:369: Consume
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:542: DOWN
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:331: Defense
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:273: Dere
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:269: Dialog box transparency
@@ -189,13 +198,16 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:418: Double Slash
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:472: Elixir
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:197: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a}
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:554: Enemy - 
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:164: Enter game menu.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:161: Esc
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:440: Fire
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:446: Fire Arrow
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:443: Fire Needle
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:449: Fire Shield
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:545: GUARD
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:251: Gallery
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:548: HP
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:396: Heal
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:478: Herb
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:401: Heroism
@@ -209,8 +221,10 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:221: Left Trigger\nLeft Bumper
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:361: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:358: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:551: MP
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:342: Magic
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:410: Magic Arrow
+- W1 stale old in tl/russian at game/tl/russian/screens.rpy:557: Magic type
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:404: Meteor
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:254: Music
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
@@ -310,5 +324,5 @@
 - voices: refs=15801 ogg check SKIPPED (audio not installed)
 - I1 ch11: strings=438 source_talk=618 (gap expected)
 - image map: ids=313 named=211 open=102 | placeholders=809 in 61 file(s)
-- labels=1550 rpy=238 strings(strict=18311) tl_old=japanese:18812,russian:18839
+- labels=1550 rpy=238 strings(strict=18311) tl_old=japanese:18819,russian:18846
 

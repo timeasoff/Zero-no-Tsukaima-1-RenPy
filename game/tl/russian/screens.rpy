@@ -539,3 +539,24 @@ translate russian strings:
     old "Toggles dialogue skipping."
     new "Переключает пропуск диалога."
 
+    old "DOWN"
+    new "ПОВАЛЕН"
+
+    old "GUARD"
+    new "ЗАЩИТА"
+
+    old "HP"
+    new "HP"
+
+    old "MP"
+    new "MP"
+
+    old "Enemy - "
+    new "Враг - "
+
+    old "Magic type"
+    new "Магический тип"
+
+    old "Attack type"
+    new "Атакующий тип"
+

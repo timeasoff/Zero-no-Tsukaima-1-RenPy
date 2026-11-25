@@ -537,3 +537,24 @@ translate japanese strings:
     old "Toggles dialogue skipping."
     new "ダイアログのスキップを切り替えます。"
 
+    old "DOWN"
+    new "ダウン"
+
+    old "GUARD"
+    new "ガード"
+
+    old "HP"
+    new "HP"
+
+    old "MP"
+    new "MP"
+
+    old "Enemy - "
+    new "敵 - "
+
+    old "Magic type"
+    new "魔法タイプ"
+
+    old "Attack type"
+    new "攻撃タイプ"
+
