@@ -7338,3 +7338,22 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - RECHECK: `check_project.py` errors=0, strings=18638, **RESULT: OK**;
   `check_renpy_syntax.py` OK; удаления синхронизированы в рабочую игру (672 файла),
   перекомпиляция и runtime-проверка запущены.
+
+### 2026-11-25 — заглушки из PS2-оригиналов (решение пользователя)
+
+- USER DECISION: места с `id(K)` заменить заглушками в виде имени оригинального файла
+  PS2 без пути/расширения (`SCENEDAT.BIN_00000010.TM2_0000`); спрайтовые имена
+  персонажей в `show_sprites` оставить. Пользователь затем подменит файлы апскейлом.
+- DETECT/INVESTIGATE: 660 оригиналов в `ps2_source/IMAGES/ALL/{bg,cg,characters}`;
+  163 уникальных `id(K)` (1 497 вхождений) в 64 файлах глав.
+- DECIDE/EDIT: 62 id с оригиналом → 688 замен в 64 файлах; создано 62 webp-заглушки
+  (33 bg + 29 cg); 62 строки `image_id_map.csv` получили `filename` и пометку
+  `ORIGINAL placeholder (2026-11-25)`. 101 id без оригинала осталось `id(K)` —
+  выдумывания не было; `id(102)` в QA-тесте не трогался.
+- Спрайты: 55/55 используемых sprite_name обеспечены файлами (в т.ч. в подпапках);
+  PROVISIONAL: 394, 418, 500, 526, 570, 572, 768, `soldier 1` — без достоверного
+  оригинала/строки карты; 90 source id отсутствуют в `sprite_id_map.csv` (57 с
+  оригиналом) — зафиксировано, не выдумывалось.
+- RECHECK: `check_project.py` errors=0, warnings=294, **RESULT: OK**;
+  `check_renpy_syntax.py` OK; compile + `qa_all_chapters` запущены.
+  RECORD: `reports/sprite_originals_20261125.md`, коммит `ca962de`.
