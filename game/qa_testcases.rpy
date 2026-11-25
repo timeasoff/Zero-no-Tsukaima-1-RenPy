@@ -735,11 +735,11 @@ testsuite qa_routes:
 
     # --- 9. диагностический probes для заглушек id(K) ---
     testcase assets_probe_id_placeholder:
-        description "ch4_6: проход через fade_fx('id(102)') и show_sprites без исключения"
+        description "ch4_6: проход через fade_fx('SCENEDAT.BIN_00000066.TM2_0000') и show_sprites без исключения"
         $ qa_reset_state()
         run Jump("ch4_6")
         advance until "There she is!! It's all that guy's fault" timeout 30.0
-        # Сам проход (отсутствие traceback) и есть результат: id(102) - заглушка,
+        # Сам проход (отсутствие traceback) и есть результат: SCENEDAT.BIN_00000066.TM2_0000 - заглушка,
         #-image не определен, но слой фона показывается корректно.
 
 # Языковые testcase в отдельной suite: смена языка персистентна между case,
