@@ -200,7 +200,7 @@ label ch18_2_scene_706:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+136, level=80]
-    $ dissolve_fx("id(136)")
+    $ dissolve_fx("SCENEDAT.BIN_00000088.TM2_0000")
     # [SPRITE   lay3     hide]
     # [SPRITE   lay20    x=304, y=416]
     # [LAYER    lay0     hide]

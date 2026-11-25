@@ -159,7 +159,7 @@ label ch16_1_scene_660:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+291, level=80]
-    $ dissolve_fx("id(291)")
+    $ dissolve_fx("SCENEDAT.BIN_00000123.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：うふ、ダーリン、あたしよ、あたし。
     voice "ch16_k_011"
@@ -195,7 +195,7 @@ label ch16_1_scene_660:
     l "Ah… No…{#ch16_l_008}"
 
     # [EVENT_CG event    image=+292, level=80]
-    $ dissolve_fx("id(292)")
+    $ dissolve_fx("SCENEDAT.BIN_00000124.TM2_0000")
     # キュルケ：うふふ、いただきま～～す。  [voice 2680]
     voice "ch16_k_016"
     k "Ufufu, I'm helping myself~~.{#ch16_k_016}"
@@ -217,7 +217,7 @@ label ch16_1_scene_660:
     l "…Huh? Huh? Kirche?{#ch16_l_010}"
 
     # [EVENT_CG event    image=+291, level=80]
-    $ dissolve_fx("id(291)")
+    $ dissolve_fx("SCENEDAT.BIN_00000123.TM2_0000")
     # キュルケ：……あ、あら？
     voice "ch16_k_018"
     k "…O-Oh? Louise?{#ch16_k_018}"
@@ -632,7 +632,7 @@ label ch16_1_scene_665:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+290, level=80]
-    $ dissolve_fx("id(290)")
+    $ dissolve_fx("SCENEDAT.BIN_00000122.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0063
     # [BGM      bgm      play=+22]

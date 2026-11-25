@@ -84,7 +84,7 @@ label ch12_3_scene_537:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay21    image=+1044, level=140, dir=2A]
     # ハルナ：え、えい……！  [voice 2631]
@@ -186,7 +186,7 @@ label ch12_3_scene_537:
 label ch12_3_scene_538:
 
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -303,7 +303,7 @@ label ch12_3_scene_538:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：良かった……。
@@ -490,7 +490,7 @@ label ch12_3_scene_539:
     s "Um, Akina-san? What's a 'Kyukon'?{#ch12_s_104}"
 
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("id(128)")
+    $ dissolve_fx("SCENEDAT.BIN_00000080.TM2_0000")
     # アキナ：な、なによ！
     voice "ch12_ak_062"
     ak "W-What's that! It's obvious, isn't it!{#ch12_ak_062}"
@@ -521,7 +521,7 @@ label ch12_3_scene_539:
     s "(No, it's not that I don't understand. Akina's still too out there…){#ch12_s_108}"
 
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("id(128)")
+    $ dissolve_fx("SCENEDAT.BIN_00000080.TM2_0000")
     # アキナ：……鈍感！
     voice "ch12_ak_065"
     ak "…Idiot! That's why Louise calls you a stupid dog.{#ch12_ak_065}"
@@ -561,7 +561,7 @@ label ch12_3_scene_539:
     ak "But there are lots of rivals… and Mama said you can't even hold hands unless you're married!{#ch12_ak_069}"
 
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("id(128)")
+    $ dissolve_fx("SCENEDAT.BIN_00000080.TM2_0000")
     # アキナ：と、とにかく！
     voice "ch12_ak_070"
     ak "A-Anyway! This is Haruna's wish!{#ch12_ak_070}"
@@ -606,7 +606,7 @@ label ch12_3_scene_540:
     # [BGM      bgm      play=+16]
     play music t15 fadein 1.0
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("id(128)")
+    $ dissolve_fx("SCENEDAT.BIN_00000080.TM2_0000")
     # サイト：そ、それって、ホントに春奈の望みなの？  [voice 8113]
     voice "ch12_s_120"
     s "S-So that really was Haruna's wish?{#ch12_s_120}"
@@ -678,7 +678,7 @@ label ch12_3_scene_541:
     # [BGM      bgm      play=+16]
     play music t15 fadein 1.0
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("id(128)")
+    $ dissolve_fx("SCENEDAT.BIN_00000080.TM2_0000")
     # サイト：……ホントにアキナ？  [voice 8120]
     voice "ch12_s_127"
     s "…Really Akina?{#ch12_s_127}"
@@ -737,7 +737,7 @@ label ch12_3_scene_542:
     # [BGM      bgm      play=+16]
     play music t15 fadein 1.0
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("id(128)")
+    $ dissolve_fx("SCENEDAT.BIN_00000080.TM2_0000")
     # サイト：……ホントは誰なの？  [voice 8124]
     voice "ch12_s_131"
     s "…Who are you really?{#ch12_s_131}"

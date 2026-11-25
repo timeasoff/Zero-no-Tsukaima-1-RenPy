@@ -425,13 +425,13 @@ testsuite qa_routes:
         description "ch21_3_scene_1204: zero_tundele=20 + слот 0 -> sp90_scene_1535 -> done-exit в ch22"
         $ qa_reset_state()
         $ renpy.store.zero_tundele = 20
-        $ renpy.store.zero_tun_event = [2, 0, 0, 0, 0, 0]
+        $ renpy.store.zero_tun_event = [0, 0, 0, 0, 0, 0]
         run Jump("ch21_3_scene_1204")
         advance until "You stupid dog!" timeout 60.0
         skip fast until screen "choice" timeout 60.0
         click "If you'd just talk, I'd understand!"
         advance until "Saito-san…" timeout 90.0
-        assert eval (renpy.store.zero_tun_event[0] == 3)
+        assert eval (renpy.store.zero_tun_event[0] == 1)
         assert eval (renpy.store.zero_tundele_count == 1)
 
     # --- 4. рут-диспетчер (канон PS2 checkRoute / routes.md §3) ---

@@ -192,17 +192,17 @@ label ch6_3_s1168:
     # [BGM stop=1000][SPRITE hide][BG hide][WAIT waitAction skipped]
     stop music fadeout 1.0
     # [BGM play=+16 → t15][EVENT_CG event image=+263][TRANS crossfade]
-    $ dissolve_fx("id(263)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000107.TM2_0000", type="cg")
     voice "ch6.3_h_022"
     h "Ah… thank you…"
     # [EVENT_CG event image=+262][WAIT waitLoad skipped]
-    $ dissolve_fx("id(262)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000106.TM2_0000", type="cg")
     voice "ch6.3_h_023"
     h "Heh, how does it look?"
     voice "ch6.3_s_019"
     s "Yeah, it's really pretty for something from a street stall."
     # [EVENT_CG event image=+263]
-    $ dissolve_fx("id(263)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000107.TM2_0000", type="cg")
     voice "ch6.3_h_024"
     h "Heh heh. Looking at it like this, it almost looks like an engagement ring."
     voice "ch6.3_s_020"

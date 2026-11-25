@@ -147,7 +147,7 @@ label ch5_11_date_tabitha_1123:
     jump ch5_11_scene_343
 
 label ch5_11_date_haruna:
-    $ fade_fx("id(53)", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000", new_music="t21")
     $ show_sprites(("ha 1"))
     voice "ch5.11_ha_001"
     ha "Sigh… It is over now…{#ch5_11_v1661}"
@@ -232,7 +232,7 @@ label ch5_11_date_haruna_1128:
     voice "ch5.11_ha_018"
     ha "Yes. Here.{#ch5_11_v1678}"
     $ show_sprites(())
-    $ dissolve_fx("id(277)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000115.TM2_0000", type="cg")
     voice "ch5.11_s_085"
     s "Oh, it really is me.{#ch5_11_v8720}"
     voice "ch5.11_s_086"
@@ -243,7 +243,7 @@ label ch5_11_date_haruna_1128:
     ha "H-how should I know what to say to that?!{#ch5_11_v1679}"
     th "I-it is true… She kept a picture of me in her bag.{#ch5_11_th_004}"
     th "Whoa… It did not bother me before, but now that I have noticed it… I am getting embarrassed.{#ch5_11_th_005}"
-    $ fade_fx("id(53)")
+    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
     $ show_sprites(("ha 1", "s 1"))
     voice "ch5.11_ha_020"
     ha "This is a secret just between Hiraga-kun and me, okay?{#ch5_11_v1680}"
@@ -254,7 +254,7 @@ label ch5_11_date_haruna_1128:
     jump ch5_11_scene_343
 
 label ch5_11_date_henrietta:
-    $ fade_fx("id(54)", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000", new_music="t21")
     $ show_sprites(("s 1"))
     voice "ch5.11_s_089"
     s "…Princess, may I come in?{#ch5_11_v8724}"
@@ -263,7 +263,7 @@ label ch5_11_date_henrietta:
     voice "ch5.11_s_090"
     s "E-excuse me…{#ch5_11_v8725}"
     $ show_sprites(("h 3"))
-    $ fade_fx("id(57)")
+    $ fade_fx("SCENEDAT.BIN_00000039.TM2_0000")
     voice "ch5.11_s_091"
     s "…Huh?{#ch5_11_v8726}"
     $ show_sprites(("h 3", "s 4"))
@@ -283,7 +283,7 @@ label ch5_11_date_henrietta:
     voice "ch5.11_s_094"
     s "What is it?{#ch5_11_v8729}"
     $ show_sprites(())
-    $ dissolve_fx("id(257)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000101.TM2_0000", type="cg")
     voice "ch5.11_h_005"
     h "Honestly, how much of that confession in the play did you mean?{#ch5_11_v352}"
     voice "ch5.11_s_095"
@@ -300,7 +300,7 @@ label ch5_11_date_henrietta:
 
 label ch5_11_date_henrietta_1130:
     # [EVENT_CG event image=+258, level=80]
-    $ dissolve_fx("id(258)")
+    $ dissolve_fx("SCENEDAT.BIN_00000102.TM2_0000")
     voice "ch5.11_s_096"
     s "I meant it.{#ch5_11_v8731}"
     voice "ch5.11_h_007"
@@ -477,7 +477,7 @@ label ch5_11_date_siesta_1113:
     jump ch5_11_scene_343
 
 label ch5_11_date_kirche_1115:
-    $ fade_fx("id(54)", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000", new_music="t21")
     voice "ch5.11_s_049"
     s "Stop! Stop, Kirche!{#ch5_11_v8704}"
     voice "ch5.11_k_007"
@@ -491,7 +491,7 @@ label ch5_11_date_kirche_1115:
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1116:
-    $ fade_fx("id(54)", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000", new_music="t21")
     voice "ch5.11_s_051"
     s "Y-yes.{#ch5_11_v8706}"
     voice "ch5.11_k_009"
@@ -503,7 +503,7 @@ label ch5_11_date_kirche_1116:
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1117:
-    $ fade_fx("id(54)", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000", new_music="t21")
     voice "ch5.11_s_053"
     s "No.{#ch5_11_v8708}"
     voice "ch5.11_k_011"

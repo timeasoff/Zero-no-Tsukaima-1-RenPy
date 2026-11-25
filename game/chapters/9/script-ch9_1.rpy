@@ -14,9 +14,9 @@
 #   PS2 voice IDs: s=8128-8161,9304-9321; h=261-271,449-458; l=4601-4602,4885-4893;
 #     g=1410-1411; ha=1826-1836; d=1221-1222
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL для не подтверждённых.
-# Фоны: white=white, louise_room_night=louise_room_night, yard_night=yard_night, id(35)=id(35) (ПУСТО),
+# Фоны: white=white, louise_room_night=louise_room_night, yard_night=yard_night, SCENEDAT.BIN_00000023.TM2_0000=SCENEDAT.BIN_00000023.TM2_0000 (ПУСТО),
 #   town_square=town_square, sky=sky, overlay=overlay, overlay=overlay.
-# CG: id(268)=id(268), id(293)=id(293), id(294)=id(294), id(295)=id(295), id(296)=id(296)
+# CG: id(268)=id(268), SCENEDAT.BIN_00000125.TM2_0000=SCENEDAT.BIN_00000125.TM2_0000, SCENEDAT.BIN_00000126.TM2_0000=SCENEDAT.BIN_00000126.TM2_0000, SCENEDAT.BIN_00000127.TM2_0000=SCENEDAT.BIN_00000127.TM2_0000, SCENEDAT.BIN_00000128.TM2_0000=SCENEDAT.BIN_00000128.TM2_0000
 #   (все ПУСТЫ в image_id_map.csv — заглушки id(K), требуют решения человека).
 # BGM: bgm play=+19→t18, +10→t9, +20→t19, +22→t21, +17→t16, +30→t29, +4→t3 — все есть.
 # SE: se0 play=+57/+56/+62/+61; se1 stop=1 — не переносятся (SE заглушка).
@@ -284,8 +284,8 @@ label ch9:
     # [SPRITE lay4 hide]
     # [BG stage hide]
     $ show_sprites(None)
-    # [EVENT_CG event image=+296 → id(296)] — колодец, CG
-    $ dissolve_fx("id(296)", type="cg")
+    # [EVENT_CG event image=+296 → SCENEDAT.BIN_00000128.TM2_0000] — колодец, CG
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)] — fade_fx
     # [BGM bgm play=+22 → t21]
     play music t21 fadein 1.0
@@ -293,7 +293,7 @@ label ch9:
     voice "ch9_s_021"
     s "Ouch… / Are you okay, Princess? {#ch9_s_024}"
     # JA[8148]: サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。
-    # [EVENT_CG event image=+295 → id(295)]
+    # [EVENT_CG event image=+295 → SCENEDAT.BIN_00000127.TM2_0000]
     # アンリエッタ：あ、わたくしは大丈夫ですけど……。 / 使い魔さんは大丈夫でしょうか。 / わたくし、下敷きにしてしまいました。  [voice 272]
     voice "ch9_h_012"
     h "I'm fine, but… / Is my familiar all right? / I… fell on top of you. {#ch9_h_012}"
@@ -346,8 +346,8 @@ label ch9:
     voice "ch9_s_029"
     s "Phew, thank goodness. / I was worried for a moment. {#ch9_s_032}"
     # JA[8156]: サイト：うわー、助かった。 / 一時はどうなることかと思った。
-    # [EVENT_CG event image=+294 → id(294)]
-    $ dissolve_fx("id(294)", type="cg")
+    # [EVENT_CG event image=+294 → SCENEDAT.BIN_00000126.TM2_0000]
+    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000", type="cg")
     # アンリエッта：でもわたくし、杖を持って来ておりませんので、 / 魔法は使えませんわ。  [voice 277]
     voice "ch9_h_017"
     h "But I didn't bring my wand, / so I can't use magic. {#ch9_h_017}"
@@ -360,8 +360,8 @@ label ch9:
     voice "ch9_s_031"
     s "Um, so / there's no way to escape by climbing out? {#ch9_s_034}"
     # JA[8158]: サイト：ええと、それじゃあれですか。 / ここから登って脱出する手段はない / ということですか？
-    # [EVENT_CG event image=+296 → id(296)]
-    $ dissolve_fx("id(296)", type="cg")
+    # [EVENT_CG event image=+296 → SCENEDAT.BIN_00000128.TM2_0000]
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # アンリエッта：ええと、そうなりますわね。  [voice 278]
     voice "ch9_h_018"
     h "I suppose so. {#ch9_h_018}"
@@ -382,14 +382,14 @@ label ch9:
     voice "ch9_s_033"
     s "Do you have any ideas?! {#ch9_s_036}"
     # JA[8160]: サイト：なにかありますか！？
-    # [EVENT_CG event image=+295 → id(295)]
-    $ dissolve_fx("id(295)", type="cg")
+    # [EVENT_CG event image=+295 → SCENEDAT.BIN_00000127.TM2_0000]
+    $ dissolve_fx("SCENEDAT.BIN_00000127.TM2_0000", type="cg")
     # アンриетта：さあ……ちょっと思いつきません。  [voice 281]
     voice "ch9_h_021"
     h "Well… I can't think of anything. {#ch9_h_021}"
     # JA[281]: アンリエッタ：さあ……ちょっと思いつきません。
-    # [EVENT_CG event image=+294 → id(294)]
-    $ dissolve_fx("id(294)", type="cg")
+    # [EVENT_CG event image=+294 → SCENEDAT.BIN_00000126.TM2_0000]
+    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000", type="cg")
     # アンриетта：それに……これはこれでけっこう / 楽しいですから、いいのかなって。 / 使い魔さんと一緒ですし。  [voice 282]
     voice "ch9_h_022"
     h "Besides… this is actually / kind of fun, isn't it? / We're together, after all. {#ch9_h_022}"
@@ -558,8 +558,8 @@ label ch9:
     # [SPRITE lay5 hide]
     # [BG stage hide]
     $ show_sprites(None)
-    # [BG stage image=+35 → id(35)] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("id(35)")
+    # [BG stage image=+35 → SCENEDAT.BIN_00000023.TM2_0000] [TRANS trans("crossfade", 1000)]
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [BGM bgm play=+22 → t21]
     play music t21 fadein 1.0
     # [SPRITE lay8 image=+797 → h 2]
@@ -663,8 +663,8 @@ label ch9:
     # サイト：（ええい、こうなったら……）  [null]
     s "(Screw it, if it's come to this…) {#ch9_s_057}"
     # JA[null]: サイト：（ええい、こうなったら……）
-    # [EVENT_CG event image=+293 → id(293)]
-    $ dissolve_fx("id(293)", type="cg")
+    # [EVENT_CG event image=+293 → SCENEDAT.BIN_00000125.TM2_0000]
+    $ dissolve_fx("SCENEDAT.BIN_00000125.TM2_0000", type="cg")
     # ルイズ：え……ええーっ！？ / ひ、姫さま、ききききききキスなんてそんなっ！  [voice 4888]
     voice "ch9_l_006"
     l "Eh… ee-?! P-Princess! A k-k-k-k-k-kiss! Such a thing, no! {#ch9_l_004}"
@@ -678,8 +678,8 @@ label ch9:
     # [BG stage hide]
     # [EVENT_CG event hide]
     $ show_sprites(None)
-    # [BG stage image=+35 → id(35)] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("id(35)")
+    # [BG stage image=+35 → SCENEDAT.BIN_00000023.TM2_0000] [TRANS trans("crossfade", 1000)]
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE lay8 image=+805 → h 2]
     $ show_sprites(("h 2"))
     # アンриетта：これでは足りませんか？  [voice 456]
@@ -831,7 +831,7 @@ label ch9:
     # [BG stage show=1,reset=1] — reset layers
     $ show_sprites(None)
     # [EVENT_CG event show=0,reset=1] — reset event
-    $ dissolve_fx("id(294)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000", type="cg")
     # [SPRITE lay8 hide, reset=1] — reset layer
     $ show_sprites(None)
     # [SPRITE lay5 show=1,reset=1] — reset layer
@@ -856,8 +856,8 @@ label ch9:
     # [SPRITE lay1 hide]
     # [BG stage hide]
     $ show_sprites(None)
-    # [EVENT_CG event image=+296 → id(296)]
-    $ dissolve_fx("id(296)", type="cg")
+    # [EVENT_CG event image=+296 → SCENEDAT.BIN_00000128.TM2_0000]
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # Конец chapter_10: → next scene в источнике нет (setClear()+syssave()).
     # Вход в сц. 430 — из сц. 428 (гл. 8); сц. 429 — корень без входящих рёбер (??? в routes.md).
     # jump game_end — единый финал (game_end → attention, см. attention.rpy).

@@ -12,7 +12,7 @@ label ch26_3_scene_955:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("id(54)")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：はぁ……。
     voice "ch26_s_088"

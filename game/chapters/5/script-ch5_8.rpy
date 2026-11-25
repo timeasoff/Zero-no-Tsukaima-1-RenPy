@@ -3,7 +3,7 @@
 
 label ch5_8_r2_kirche:
     # ==== SCENE 1144 ====
-    $ fade_fx("id(54)")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     play music t4 fadein 1.0
     $ show_sprites(("w 1"))
     voice "ch5.8_w_001"
@@ -35,7 +35,7 @@ label ch5_8_kirche_play:
     $ fade_fx("sky_night")
     th "……… …… …{#ch5.8_th_001}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_002}"
-    $ fade_fx("id(145)", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000091.TM2_0000", type="cg")
     play music t22 fadein 1.0
     voice "ch5.8_s_001"
     s "We can buy a little time here.{#ch5_8_v8788}"
@@ -88,12 +88,12 @@ label ch5_8_kirche_play:
     voice "ch5.8_s_016"
     s "Then let us go, Noelle. I will follow you wherever you go.{#ch5_8_v8803}"
     $ flash_fx("white")
-    $ fade_fx("id(53)")
+    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
     voice "ch5.8_t_001"
     t "And so the two of them threw themselves from the tower…{#ch5_8_v15341}"
     voice "ch5.8_t_002"
     t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_8_v15342}"
-    $ fade_fx("id(54)")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     play music t18 fadein 1.0
     $ show_sprites(("k 4"))
     voice "ch5.8_k_011"
@@ -135,7 +135,7 @@ label ch5_8_r2_end:
 
 label ch5_8_r3_tabitha:
     # ==== SCENE 1149 ====
-    $ fade_fx("id(54)")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     play music t4 fadein 1.0
     $ show_sprites(("w 1"))
     voice "ch5.8_w_005"
@@ -167,7 +167,7 @@ label ch5_8_tabitha_play:
     $ fade_fx("sky_night")
     th "……… …… …{#ch5.8_th_006}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_007}"
-    $ fade_fx("id(144)", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000090.TM2_0000", type="cg")
     play music t22 fadein 1.0
     voice "ch5.8_s_023"
     s "We can buy a little time here.{#ch5_8_v8810}"
@@ -219,12 +219,12 @@ label ch5_8_tabitha_play:
     voice "ch5.8_s_038"
     s "Then let us go, Noelle. I will follow you wherever you go.{#ch5_8_v8825}"
     $ flash_fx("white")
-    $ fade_fx("id(53)")
+    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
     voice "ch5.8_t_012"
     t "And so the two of them threw themselves from the tower.{#ch5_8_v15351}"
     voice "ch5.8_t_013"
     t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_8_v15352}"
-    $ fade_fx("id(54)")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     play music t18 fadein 1.0
     $ show_sprites(("t 6"))
     voice "ch5.8_s_039"

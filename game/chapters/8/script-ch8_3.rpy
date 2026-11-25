@@ -632,7 +632,7 @@ label ch8_3_425:
     # → next scene 428
 
     # ==== SCENE 428 ====
-    # [BG       stage    image=+71, level=200 → id(71)]
+    # [BG       stage    image=+71, level=200 → SCENEDAT.BIN_00000047.TM2_0000]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
     play music t24 fadein 1.0

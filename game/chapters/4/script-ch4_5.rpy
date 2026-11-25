@@ -21,9 +21,9 @@
 #   302/304/306/308 (l 1/l 1 happy/l 1 angry/l 1 sad),
 #   335/339/341 (l 3/l 3 angry/l 3 sad),
 #   489/491 (si 1/si 1 happy), 940/946 (d 1/d 1 sad).
-# Фоны: 62 (заглушка id(62)), 63 (заглушка id(63)), 36 (заглушка id(36)),
+# Фоны: 62 (заглушка id(62)), 63 (заглушка id(63)), 36 (заглушка SCENEDAT.BIN_00000024.TM2_0000),
 #   59 town_square_evening, 2 white, 1151/1142 (заглушки id(1151)/id(1142)),
-#   102/206/207 (заглушки id(102)/id(206)/id(207)).
+#   102/206/207 (заглушки SCENEDAT.BIN_00000066.TM2_0000/id(206)/id(207)).
 # BGM t{K-1}: +21→t20 (256), +10→t9 (256), +28→t27 (256/257/258/259/260),
 #   +27→t26 (260); stop перед сходами/выходами.
 # Меню подозрений: 257 «Луиза невиновна» / 258 «Луиза виновна» /
@@ -84,9 +84,9 @@ label ch4_5:
 
     stop music fadeout 1.0
     $ show_sprites(None)
-    $ fade_fx("id(36)", new_music="t9")
+    $ fade_fx("SCENEDAT.BIN_00000024.TM2_0000", new_music="t9")
 
-    # [BG hide][BG +36 (заглушка id(36))][TRANS 1000][BGM +10 → t9][lay8 +766 (h 1 happy)]
+    # [BG hide][BG +36 (заглушка SCENEDAT.BIN_00000024.TM2_0000)][TRANS 1000][BGM +10 → t9][lay8 +766 (h 1 happy)]
     $ show_sprites(("h 1 happy",))
 
     voice "ch4.5_h_001"
@@ -114,9 +114,9 @@ label ch4_5:
     voice "ch4.5_h_004"
     h "And your familiar here? He hasn't changed either, has he?"
 
-    # [lay8 hide][lay1 hide][BG hide][EVENT_CG hide][BG +36 (заглушка id(36))][TRANS 1000]
+    # [lay8 hide][lay1 hide][BG hide][EVENT_CG hide][BG +36 (заглушка SCENEDAT.BIN_00000024.TM2_0000)][TRANS 1000]
     # [lay8 +764 (h 1)][lay5 +401 (s 2)]
-    $ fade_fx("id(36)")
+    $ fade_fx("SCENEDAT.BIN_00000024.TM2_0000")
     $ show_sprites(("s 2", "h 1"))
 
     voice "ch4.5_s_004"
@@ -176,11 +176,11 @@ label ch4_5:
     h "Very well, Louise. I will listen to your confession with an open heart."
 
     $ show_sprites(None)
-    # [BG hide] (пустой тайм-скип: 3 строки канона) [BG hide][BG +36 (заглушка id(36))][TRANS]
+    # [BG hide] (пустой тайм-скип: 3 строки канона) [BG hide][BG +36 (заглушка SCENEDAT.BIN_00000024.TM2_0000)][TRANS]
     $ fade_fx("black")
     th "………………{#ch4.5_null_a}"
 
-    $ fade_fx("id(36)")
+    $ fade_fx("SCENEDAT.BIN_00000024.TM2_0000")
     $ show_sprites(("s 2", "h 1"))
 
     voice "ch4.5_h_010"
@@ -254,9 +254,9 @@ label ch4_5:
     s "Yeah, I guess so.{#ch4.5_d041}"
 
     $ show_sprites(None)
-    $ fade_fx("id(36)")
+    $ fade_fx("SCENEDAT.BIN_00000024.TM2_0000")
 
-    # ==== SCENE 256 (продолжение) ==== (BG hide → BG +36 (заглушка id(36)), TRANS 1000;
+    # ==== SCENE 256 (продолжение) ==== (BG hide → BG +36 (заглушка SCENEDAT.BIN_00000024.TM2_0000), TRANS 1000;
     # BGM не меняется — t9 продолжается до stop в 1842)
     $ show_sprites(("s 2", "h 1"))
 
@@ -319,7 +319,7 @@ label ch4_5:
 
     stop music fadeout 1.0
     $ show_sprites(None)
-    $ fade_fx("id(36)", new_music="t27")
+    $ fade_fx("SCENEDAT.BIN_00000024.TM2_0000", new_music="t27")
 
     # ==== SCENE 256 (завершение) ==== (BGM +28 → t27)
     $ show_sprites(("s 2", "h 1"))

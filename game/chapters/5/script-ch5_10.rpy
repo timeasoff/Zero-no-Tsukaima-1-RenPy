@@ -4,7 +4,7 @@
 # future ch5_11 scene-343 dispatcher; 1872/1874/1875 remain external S11 routes.
 
 label ch5_10:
-    $ fade_fx("id(57)", new_music="t28")
+    $ fade_fx("SCENEDAT.BIN_00000039.TM2_0000", new_music="t28")
     $ show_sprites(("w 1"))
     voice "ch5.10_w_001"
     w "It is a relief that it worked out.{#ch5_10_v15995}"
@@ -191,7 +191,7 @@ label ch5_10_date_siesta:
             jump ch5_11_date_siesta_1112
 
 label ch5_10_date_kirche:
-    $ fade_fx("id(54)", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000", new_music="t21")
     $ show_sprites(("k 1"))
     voice "ch5.10_k_001"
     k "Ah, my beloved. How deeply I loved you.{#ch5_10_v2795}"
@@ -235,7 +235,7 @@ label ch5_10_date_kirche:
     voice "ch5.10_s_027"
     s "Sure, why not.{#ch5_10_v8699}"
     $ show_sprites(("k 1", "s 3"))
-    $ fade_fx("id(54)")
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     voice "ch5.10_s_028"
     s "My beloved. But I shall not regret it.{#ch5_10_v8700}"
     voice "ch5.10_s_029"

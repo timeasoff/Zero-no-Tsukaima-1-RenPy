@@ -8,7 +8,7 @@ label ch14_2:
 label ch14_2_scene_1485:
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("id(64)")
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     play music t7 fadein 1.0
@@ -248,7 +248,7 @@ label ch14_2_scene_1488:
     jump ch14_1_scene_593
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("id(64)")
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

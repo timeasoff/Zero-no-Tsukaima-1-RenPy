@@ -9,7 +9,7 @@
 # Без голоса: мысли Сайто ×8 (225 ×1, 231 ×2, 232 ×1, 234 ×1, 235 ×1,
 #         1342 ×1, 1346 ×1) — th-строки без voice.
 # SE (se0 +57 в 1342, se1 +44 в 1347 — вне части, se1 stop) — не портируются.
-# CG 123/120/121 (сцена 231) — заглушки id(123)/id(120)/id(121).
+# CG 123/120/121 (сцена 231) — заглушки id(123)/SCENEDAT.BIN_00000078.TM2_0000/SCENEDAT.BIN_00000079.TM2_0000.
 # 【移動】 (сцена 225): 5 пунктов-дат → date_louise_ch4_2 / date_siesta_ch4_2 /
 #   date_kirche_ch4_2 / date_tabitha_ch4_2 / date_haruna_ch4_2; leave-цель
 #   moveInit = сцена 231. После визита локация убирается из карты (как ch2_4_map).
@@ -643,12 +643,12 @@ label ch4_2_231:
     th "So, about that carriage — it's got two-person seats facing each other…"
 
     # [EVENT_CG +120] — кроссфейд CG
-    $ dissolve_fx("id(120)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000078.TM2_0000", type="cg")
 
     th "Louise and Haruna are sitting across from each other. Now then, whose side should I sit on…"
 
     # [EVENT_CG +121] — кроссфейд CG
-    $ dissolve_fx("id(121)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000079.TM2_0000", type="cg")
 
     voice "ch4.2_l_039"
     l "What are you standing around for? Hurry up and sit next to me!"

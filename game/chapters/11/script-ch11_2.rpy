@@ -13,7 +13,7 @@
 #   g: 1538 (1)          — ch11_g_001
 #   m: 4158 (1)          — ch11_m_001
 #   o: 4511-4512 (2)     — ch11_o_001..002
-# Фоны: kitchen=kitchen, classroom=classroom, yard=yard, sky=sky, forest=forest, id(54)=theater_backstage, white=white.
+# Фоны: kitchen=kitchen, classroom=classroom, yard=yard, sky=sky, forest=forest, SCENEDAT.BIN_00000036.TM2_0000=theater_backstage, white=white.
 # CG: id(297-299) — заглушки id(K), требуют решения человека.
 # BGM: bgm play=+28→t27, +17→t16, +19→t18, +23→t22, +31→t30, +22→t21.
 # SE: se1 stop=1, se0 play=+94 — не переносятся (SE заглушка).
@@ -165,7 +165,7 @@ label ch11_2:
     s "Uh, um, that means…{#ch11_s_025}"
     # JA[13236]: サイト：え、えっと、それって……。
     # [EVENT_CG event image=+297, level=80]
-    $ dissolve_fx("id(297)")
+    $ dissolve_fx("SCENEDAT.BIN_00000129.TM2_0000")
     # ハルナ：でも、もういいの。 / もう、決めたから。 [voice 2571]
     voice "ch11_ha_013"
     ha "But it's okay now. / I've already decided.{#ch11_ha_013}"

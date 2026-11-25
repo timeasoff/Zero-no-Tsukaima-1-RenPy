@@ -18,7 +18,7 @@
 #   пара имя↔id в манифесте остаётся ch4.3_si_001 (голос Сиесты).
 # SE (se1 +36 play/stop) — не портируются (AGENTS §6).
 # CG 122/124/125 (EVENT_CG) и 137/138, а также BG +123 — без имён файлов в
-#   image_id_map.csv → заглушки id(122)/id(124)/id(125)/id(137)/id(138)/id(123)
+#   image_id_map.csv → заглушки id(122)/id(124)/id(125)/SCENEDAT.BIN_00000089.TM2_0000/id(138)/id(123)
 #   (незарегистрированные сущности — в отчёте части).
 # Спрайты: 403 (s 2 happy) зарегистрирован попиксельно (block 401 pos 2:
 #   MAE 0.0269 норм., следующий 0.0276). Остальные id — из карты (в т.ч.
@@ -453,7 +453,7 @@ label ch4_3_241:
     s "Oh, sorry… We've arrived in Tristania, haven't we?"
 
     # [lay5/lay7 hide][BG hide][wait][EVENT_CG +137 — класс в Японии (id-заглушка)][TRANS]
-    $ fade_fx("id(137)", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000089.TM2_0000", type="cg")
 
     voice "ch4.3_ha_005"
     ha "Honestly… What are you dozing off for? School let out ages ago."
@@ -488,7 +488,7 @@ label ch4_3_241:
     s "Oh… that's right, sorry. It's just that something feels a bit off with me."
 
     # [EVENT_CG +137 — обратно (id-заглушка)][waitLoad]
-    $ dissolve_fx("id(137)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000089.TM2_0000", type="cg")
 
     voice "ch4.3_ha_009"
     ha "Good grief… I'll keep an eye on you right here."
@@ -516,7 +516,7 @@ label ch4_3_241:
 
 
 label ch4_3_242:
-    # ==== SCENE 242 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — id(137),
+    # ==== SCENE 242 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000089.TM2_0000,
     # переутверждение после Dissolve 137 на/menu])
     voice "ch4.3_s_030"
     s "Come on, with all that energy — handle the class journal for me too!"
@@ -531,13 +531,13 @@ label ch4_3_242:
     $ update_sympathy(-10, char_key="haruna")
 
     # [EVENT_CG +137 (id-заглушка)][waitLoad] → 245
-    $ dissolve_fx("id(137)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000089.TM2_0000", type="cg")
 
     jump ch4_3_245
 
 
 label ch4_3_243:
-    # ==== SCENE 243 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — id(137)])
+    # ==== SCENE 243 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000089.TM2_0000])
     voice "ch4.3_s_031"
     s "The thing is, I'm not feeling so well… Mind if I go to the infirmary?"
 
@@ -554,7 +554,7 @@ label ch4_3_243:
 
 
 label ch4_3_244:
-    # ==== SCENE 244 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — id(137)])
+    # ==== SCENE 244 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000089.TM2_0000])
     voice "ch4.3_s_033"
     s "What day was today again? Could it be Friday?"
 
@@ -565,14 +565,14 @@ label ch4_3_244:
 
 
 label ch4_3_245:
-    # ==== SCENE 245 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — id(137)];
+    # ==== SCENE 245 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000089.TM2_0000];
     # затем [lay7/lay5 hide][EVENT_CG hide][wait][BG +89 (sky_evening)][TRANS])
     $ fade_fx("sky_evening")
 
     th "………………{#ch4.3_null_a}"
 
     # [BG hide][wait][EVENT_CG +137 (id-заглушка)][TRANS]
-    $ fade_fx("id(137)", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000089.TM2_0000", type="cg")
 
     voice "ch4.3_s_034"
     s "There, that'll do, right?"

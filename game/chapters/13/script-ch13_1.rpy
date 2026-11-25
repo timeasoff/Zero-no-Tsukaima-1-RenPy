@@ -44,7 +44,7 @@ label ch13_1_scene_549:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -136,7 +136,7 @@ label ch13_1_scene_549:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：お、おいっ！
@@ -295,7 +295,7 @@ label ch13_1_scene_550:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：おいおい、俺の意見は聞かないのかよ。  [voice 12847]
@@ -325,7 +325,7 @@ label ch13_1_scene_551:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -357,7 +357,7 @@ label ch13_1_scene_552:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -390,7 +390,7 @@ label ch13_1_scene_553:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # ルイズ：行くわよ、みんな！  [voice 6985]
     voice "ch13_l_019"
     l "Let's go, everyone!{#ch13_l_019}"
@@ -472,7 +472,7 @@ label ch13_1_scene_553:
 label ch13_1_scene_554:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
@@ -497,7 +497,7 @@ label ch13_1_scene_555:
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：キュルケ！
     voice "ch13_s_023"
@@ -532,7 +532,7 @@ label ch13_1_scene_556:
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あせっても仕方がないし、
     voice "ch13_s_026"
@@ -563,7 +563,7 @@ label ch13_1_scene_557:
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：作戦会議でもしようぜ。
     voice "ch13_s_028"
@@ -597,7 +597,7 @@ label ch13_1_scene_558:
     # [BGM      bgm      play=+31]
     play music t30 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [EVENT_CG event    image=+249, level=80]
     $ dissolve_fx("id(249)")
     # キュルケ：大丈夫、ダーリン。

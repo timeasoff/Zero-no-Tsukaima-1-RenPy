@@ -65,7 +65,7 @@ label ch26_1_scene_934:
     # [SPRITE   lay6     x=304, y=416]
     # [SPRITE   lay2     image=+505, level=140, dir=1B]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：んん？
@@ -105,7 +105,7 @@ label ch26_1_scene_934:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
@@ -252,7 +252,7 @@ label ch26_1_scene_935:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：タバサ。
     voice "ch26_s_016"
@@ -285,7 +285,7 @@ label ch26_1_scene_936:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ルイズ、落ち着けよ。
     voice "ch26_s_019"
@@ -340,7 +340,7 @@ label ch26_1_scene_937:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：はっきり言うけど、どっちも悪いっ！  [voice 12537]
     voice "ch26_s_025"
@@ -392,7 +392,7 @@ label ch26_1_scene_938:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なあ、タバサ。
     voice "ch26_s_029"
@@ -419,7 +419,7 @@ label ch26_1_scene_938:
 label ch26_1_scene_939:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

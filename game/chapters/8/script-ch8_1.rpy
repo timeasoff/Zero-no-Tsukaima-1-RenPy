@@ -9,7 +9,7 @@
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL.
 #   398 → s 1 shy (есть в справочнике sprite_id_map.csv).
 #   787 → id(787) (НЕТ в sprite_id_map.csv — placeholder).
-# Фоны: white=white, id(41)=..., id(42)=..., sky_night=... — некоторые пустые filenames
+# Фоны: white=white, SCENEDAT.BIN_00000029.TM2_0000=..., id(42)=..., sky_night=... — некоторые пустые filenames
 #   в image_id_map.csv (заглушки id(K), требуют решения человека).
 # CG: 265, 266, 267 — в справочнике (каждое по одной сцене).
 # Меню 【選択肢】: две развилки по три варианта (сцены 405 и 412) —
@@ -53,8 +53,8 @@ label ch8:
     # [SPRITE lay5 hide]
     # [BG stage hide]
     $ show_sprites(None)
-    # [BG stage image=+41 → id(41)]
-    $ fade_fx("id(41)")
+    # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)] → fade_fx
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     $ show_sprites(("s 1"))
@@ -134,8 +134,8 @@ label ch8:
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
             play music t25 fadein 1.0
-            # [BG stage image=+41 → id(41)]
-            $ fade_fx("id(41)")
+            # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
             # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
             $ show_sprites(("s 1 sad", "h 2 sad"))
             # サイト：それはできません。  [voice 13567]
@@ -171,8 +171,8 @@ label ch8:
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
             play music t25 fadein 1.0
-            # [BG stage image=+41 → id(41)]
-            $ fade_fx("id(41)")
+            # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2 sad"))
             # サイト：分かりました、どこに行きましょうか？  [voice 13570]
@@ -215,8 +215,8 @@ label ch8:
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
             play music t25 fadein 1.0
-            # [BG stage image=+41 → id(41)]
-            $ fade_fx("id(41)")
+            # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
             # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
             $ show_sprites(("s 1 sad", "h 2 sad"))
             # サイト：いっそ、俺の故郷に行けたら……。  [voice 13573]
@@ -294,8 +294,8 @@ label ch8:
     $ show_sprites(("s 1", "h 2 sad"))
     # [BGM play=+26 → t25]
     play music t25 fadein 1.0
-    # [BG stage image=+41 → id(41)]
-    $ fade_fx("id(41)")
+    # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # アンリエッタ：う……ふ、ううっ……うっ、うっ……！  [voice 870]
     voice "ch8_h_019"
     h "Ugh… nnh… ugh, ugh…!{#ch8_h_019}"
@@ -375,8 +375,8 @@ label ch8:
 
 
     # ==== SCENE 410 ====
-    # [BG stage image=+41 → id(41)]
-    $ fade_fx("id(41)")
+    # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+28 → t27]
     play music t27 fadein 1.0
@@ -461,8 +461,8 @@ label ch8:
     # [SPRITE lay1 hide]
     $ show_sprites(None)
     # [BG stage hide]
-    # [BG stage image=+41 → id(41)]
-    $ fade_fx("id(41)")
+    # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE lay6 image=+676 dir=1A → k 1]
     $ show_sprites(("k 1"))
@@ -647,8 +647,8 @@ label ch8:
 
 
     # ==== SCENE 411 ====
-    # [BG stage image=+41 → id(41)]
-    $ fade_fx("id(41)")
+    # [BG stage image=+41 → SCENEDAT.BIN_00000029.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+22 → t21]
     play music t21 fadein 1.0
@@ -664,7 +664,7 @@ label ch8:
     # [BG stage hide]
     $ show_sprites(None)
     # [EVENT_CG event image=+265 level=80]
-    $ fade_fx("id(265)")
+    $ fade_fx("SCENEDAT.BIN_00000109.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：う、ん……。  [voice 872]
     voice "ch8_h_021"
@@ -705,7 +705,7 @@ label ch8:
 
     # ==== SCENE 412 ====
     # [EVENT_CG event image=+265 level=80]
-    $ fade_fx("id(265)")
+    $ fade_fx("SCENEDAT.BIN_00000109.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+16 → t15]
     play music t15 fadein 1.0

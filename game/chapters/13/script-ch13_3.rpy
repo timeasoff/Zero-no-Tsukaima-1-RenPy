@@ -292,7 +292,7 @@ label ch13_3_scene_572:
 label ch13_3_scene_573:
 
     # [BG       stage    image=+52, level=200]
-    $ fade_fx("id(52)")
+    $ fade_fx("SCENEDAT.BIN_00000034.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

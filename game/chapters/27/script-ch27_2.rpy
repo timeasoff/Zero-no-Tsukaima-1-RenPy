@@ -12,7 +12,7 @@ label ch27_2_scene_985:
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：とにかく俺は納得してないですからね。  [voice 12770]
     voice "ch27_s_062"

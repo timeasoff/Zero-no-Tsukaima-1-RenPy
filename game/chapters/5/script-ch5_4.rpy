@@ -24,7 +24,7 @@
 #   waitTime/waitSEStop/waitLoad, msgon/msgoff, back(), beginSkip, MOVE/
 #   MOVEINIT (карта переходов PS2).
 #
-# Фоны: bg 38 = town, bg 58 = town_square; id(41), id(50), id(53), id(54) —
+# Фоны: bg 38 = town, bg 58 = town_square; SCENEDAT.BIN_00000029.TM2_0000, SCENEDAT.BIN_00000032.TM2_0000, SCENEDAT.BIN_00000035.TM2_0000, SCENEDAT.BIN_00000036.TM2_0000 —
 #   имена пусты в image_id_map.csv (заглушки). CG нет.
 #
 # Спрайты 430, 507, 634, 808, 810, 865, 871 — PROVISIONAL (пиксель-сверка
@@ -121,8 +121,8 @@ label ch5_4_a:
     # ==== SCENE 1383 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    # [BG +54 → id(54)]
-    $ fade_fx("id(54)", new_music="t6")
+    # [BG +54 → SCENEDAT.BIN_00000036.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000", new_music="t6")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay20 +1065 → w 1 angry]
     $ show_sprites(("w 1 angry"))
@@ -172,8 +172,8 @@ label ch5_4_a:
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
             play music t6 fadein 1.0
-            # [BG +54 → id(54)]
-            $ fade_fx("id(54)")
+            # [BG +54 → SCENEDAT.BIN_00000036.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
             # [lay2 hide]
             $ show_sprites(("w 1 angry"))
             # [lay5 +394 → s 1 angry]
@@ -224,8 +224,8 @@ label ch5_4_a:
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
             play music t6 fadein 1.0
-            # [BG +54 → id(54)]
-            $ fade_fx("id(54)")
+            # [BG +54 → SCENEDAT.BIN_00000036.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
             # [lay2 hide]
             $ show_sprites(("w 1 angry"))
             # [lay5 +390 → s 1]
@@ -261,8 +261,8 @@ label ch5_4_a:
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
             play music t6 fadein 1.0
-            # [BG +54 → id(54)]
-            $ fade_fx("id(54)")
+            # [BG +54 → SCENEDAT.BIN_00000036.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
             # [lay2 hide]
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
@@ -286,8 +286,8 @@ label ch5_4_a:
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("w 1 sad", "s 1 sad"))
     play music t6 fadein 1.0
-    # [BG +54 → id(54)]
-    $ fade_fx("id(54)")
+    # [BG +54 → SCENEDAT.BIN_00000036.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     # [lay20 hide]
     $ show_sprites(("s 1 sad"))
     # [lay2 +500 → si 2]
@@ -340,8 +340,8 @@ label ch5_4_b:
     # ==== SCENE 1388 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    # [BG +50 → id(50)]
-    $ fade_fx("id(50)", new_music="t8")
+    # [BG +50 → SCENEDAT.BIN_00000032.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000", new_music="t8")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay0 +632 → t 5]
     $ show_sprites(("t 5"))
@@ -365,8 +365,8 @@ label ch5_4_b:
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
             play music t8 fadein 1.0
-            # [BG +50 → id(50)]
-            $ fade_fx("id(50)")
+            # [BG +50 → SCENEDAT.BIN_00000032.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
             th "What book could she be reading? L-let me just peek…{#ch5_4_th_010}"
             # JA: （どんな本を読んでるんだろう？ / 　そ、そぉっと覗いてみて……）
             voice "ch5.4_t_001"
@@ -387,8 +387,8 @@ label ch5_4_b:
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
             play music t8 fadein 1.0
-            # [BG +50 → id(50)]
-            $ fade_fx("id(50)")
+            # [BG +50 → SCENEDAT.BIN_00000032.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
             th "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}"
             # JA: （読書の邪魔をしたら悪いな……。 / 　こりゃ撤退したほうがいいかな？）
             voice "ch5.4_t_002"
@@ -411,8 +411,8 @@ label ch5_4_b:
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
             play music t8 fadein 1.0
-            # [BG +50 → id(50)]
-            $ fade_fx("id(50)")
+            # [BG +50 → SCENEDAT.BIN_00000032.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
             th "She's reading it with such dedication…{#ch5_4_th_012}"
             # JA: （ずいぶんと熱心に読んでるなぁ……）
             th "Tabitha, quietly reading a book like this… she's like a princess from some country, like a doll…{#ch5_4_th_013}"
@@ -442,8 +442,8 @@ label ch5_4_b:
     # [lay0 +632 → t 5]
     $ show_sprites(("t 5", "s 1 angry"))
     play music t8 fadein 1.0
-    # [BG +50 → id(50)]
-    $ fade_fx("id(50)")
+    # [BG +50 → SCENEDAT.BIN_00000032.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [lay5 +390 → s 1]
     $ show_sprites(("t 5", "s 1"))
     voice "ch5.4_s_012"
@@ -490,8 +490,8 @@ label ch5_4_b:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    # [BG +54 → id(54)]
-    $ fade_fx("id(54)")
+    # [BG +54 → SCENEDAT.BIN_00000036.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000036.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +392 → s 1 happy]
     $ show_sprites(("s 1 happy"))
@@ -797,8 +797,8 @@ label ch5_4_d:
     # ==== SCENE 1398 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    # [BG +41 → id(41)]
-    $ fade_fx("id(41)", new_music="t7")
+    # [BG +41 → SCENEDAT.BIN_00000029.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000", new_music="t7")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1"))
@@ -846,8 +846,8 @@ label ch5_4_d:
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
             play music t7 fadein 1.0
-            # [BG +41 → id(41)]
-            $ fade_fx("id(41)")
+            # [BG +41 → SCENEDAT.BIN_00000029.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
             # [lay5 +427 → s 3 angry]
             $ show_sprites(("k 2 sad", "s 3 angry"))
             voice "ch5.4_s_033"
@@ -875,8 +875,8 @@ label ch5_4_d:
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
             play music t7 fadein 1.0
-            # [BG +41 → id(41)]
-            $ fade_fx("id(41)")
+            # [BG +41 → SCENEDAT.BIN_00000029.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
             # [lay5 +429 → s 3 sad]
             voice "ch5.4_s_035"
             s "Hey, come back to rehearsal…"
@@ -914,8 +914,8 @@ label ch5_4_d:
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
             play music t7 fadein 1.0
-            # [BG +41 → id(41)]
-            $ fade_fx("id(41)")
+            # [BG +41 → SCENEDAT.BIN_00000029.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
             # [lay5 +429 → s 3 sad]
             voice "ch5.4_s_038"
             s "W-well, I want to slack off too, but…"
@@ -947,8 +947,8 @@ label ch5_4_d:
     # [lay6 +689 → k 2 happy]
     $ show_sprites(("k 2 happy", "s 3 angry"))
     play music t7 fadein 1.0
-    # [BG +41 → id(41)]
-    $ fade_fx("id(41)")
+    # [BG +41 → SCENEDAT.BIN_00000029.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [lay6 +687 → k 2]
     $ show_sprites(("k 2", "s 3 angry"))
     voice "ch5.4_k_010"

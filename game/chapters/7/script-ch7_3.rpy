@@ -25,7 +25,7 @@
 #   [COFFEE] → $ pause(1.0), MOVIE (нет).
 #
 # BGM: +25 → t24, +26 → t25, +16 → t15 (все в game/definitions.rpy).
-# Фоны: 52/43 — имена пусты в image_id_map.csv (заглушки id(52)/id(43));
+# Фоны: 52/43 — имена пусты в image_id_map.csv (заглушки SCENEDAT.BIN_00000034.TM2_0000/id(43));
 #   40 = town_night, 60 = town_square_night, 90 = sky_night.
 # Спрайты (references/sprite_id_map.csv): 405=s 2 angry, 407=s 2 sad,
 #   403=s 2 happy, 401=s 2, 440=s 4 sad, 429=s 3 sad, 390=s 1, 396=s 1 sad,
@@ -47,8 +47,8 @@ label ch7_3:
     # ==== SCENE 400 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    # [BG +52 → id(52)]
-    $ fade_fx("id(52)")
+    # [BG +52 → SCENEDAT.BIN_00000034.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000034.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+25 → t24]
     play music t24 fadein 1.0

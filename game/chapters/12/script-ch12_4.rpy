@@ -32,7 +32,7 @@ label ch12_4_scene_544:
     # [BG       stage    hide]
     # null：………。 (no voice — пропущено по образцу ch11_2)
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：私が王宮に、ですか？  [voice 1822]
@@ -172,7 +172,7 @@ label ch12_4_scene_545:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay21    hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -212,7 +212,7 @@ label ch12_4_scene_546:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # サイト：（ま、いいか……。
     s "(Ah, let it be… Overthinking it means I lose, right?){#ch12_s_145}"
 
@@ -243,7 +243,7 @@ label ch12_4_scene_547:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # サイト：（し、知らないぞ……。
     s "(I don't know anything… even though Haruna really can't do housework…){#ch12_s_149}"
 
@@ -259,7 +259,7 @@ label ch12_4_scene_548:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # サイト：そ、そういえば、これからの春奈とアキナの
     voice "ch12_s_150"
     s "B-By the way, what's going to happen to Haruna and Akina from now on?{#ch12_s_150}"

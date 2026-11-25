@@ -6,7 +6,7 @@
 # BGM: +32→t31, +9→t8, +22→t21, +30→t29, +7→t6, +28→t27, +17→t16, +4→t3.
 # Фоны: +17→hallway_down, +23→classroom, +26→yard, +20→dining_hall,
 #   +40→town_night, +38→town, +47→cafe_entrance, +85→forest,
-#   +14→hallway, +43→id(43), +50→id(50). Спрайты — комментарии (как в ch11_1..4).
+#   +14→hallway, +43→id(43), +50→SCENEDAT.BIN_00000032.TM2_0000. Спрайты — комментарии (как в ch11_1..4).
 # SE stop / BGM stop — как в эталоне; неперенесённые вызовы не изобретаются.
 
 label ch11_x_1876:
@@ -613,7 +613,7 @@ label ch11_x_1909:
 label ch11_x_1910:
     # ==== SCENE 1910 (劇場 — театр) ====
     # [BG +50] [BGM play=+28 → t27]
-    $ fade_fx("id(50)", new_music="t27")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000", new_music="t27")
     voice "ch11x_ha_049"
     ha "Where should I run? I'm all alone in this city.{#ch11x_ha_049}"
     voice "ch11x_ha_050"

@@ -110,7 +110,7 @@ label ch26_4b_scene_967:
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
@@ -195,7 +195,7 @@ label ch26_4b_scene_968:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（まあいいや、黙ってこのままでいよう）
     s "(Well, fine. Let's just stay quiet like this.){#ch26_4b_s_010}"
@@ -220,7 +220,7 @@ label ch26_4b_scene_969:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ひょっとして、これは……）
     s "(Could this be……?){#ch26_4b_s_011}"
@@ -273,7 +273,7 @@ label ch26_4b_scene_970:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちゃんと話の続きをしなくちゃ……）
     s "(I have to properly continue the conversation……){#ch26_4b_s_016}"
@@ -361,7 +361,7 @@ label ch26_4b_scene_971:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]

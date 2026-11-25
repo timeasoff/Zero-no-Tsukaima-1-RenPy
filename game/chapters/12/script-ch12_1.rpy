@@ -27,7 +27,7 @@ label ch12_1_scene_510:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -129,7 +129,7 @@ label ch12_1_scene_511:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：分かった。
     voice "ch12_s_006"
@@ -166,7 +166,7 @@ label ch12_1_scene_512:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：でも、ルイズは……。  [voice 13315]
     voice "ch12_s_008"
@@ -207,7 +207,7 @@ label ch12_1_scene_513:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、そんなこといわれても！  [voice 13317]
     voice "ch12_s_010"
@@ -244,7 +244,7 @@ label ch12_1_scene_514:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("id(41)")
+    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -444,7 +444,7 @@ label ch12_1_scene_517:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0064
     # [BG       stage    vibrate=14]
@@ -511,7 +511,7 @@ label ch12_1_scene_517:
     # [SPRITE   lay18    hide]
     # [BG       stage    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+304, level=155, dir=1A]
     # ルイズ：姫さま……あっ！  [voice 7244]
@@ -622,7 +622,7 @@ label ch12_1_scene_517:
     # [SPRITE   lay18    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("id(259)")
+    $ dissolve_fx("SCENEDAT.BIN_00000103.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：……。  [voice 7251]
     voice "ch12_l_031"
@@ -682,7 +682,7 @@ label ch12_1_scene_517:
 label ch12_1_scene_518:
 
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
@@ -723,14 +723,14 @@ label ch12_1_scene_519:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+276, level=80]
-    $ dissolve_fx("id(276)")
+    $ dissolve_fx("SCENEDAT.BIN_00000114.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
     play music t16 fadein 1.0
@@ -762,7 +762,7 @@ label ch12_1_scene_519:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -797,7 +797,7 @@ label ch12_1_scene_520:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：うふふ。
     voice "ch12_ha_007"
@@ -823,7 +823,7 @@ label ch12_1_scene_521:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [LAYER    white    image=+2, level=0]
@@ -867,7 +867,7 @@ label ch12_1_scene_522:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：じょ、冗談はよせよ。
@@ -893,7 +893,7 @@ label ch12_1_scene_523:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：う、嘘だといってくれよ、春奈！  [voice 13328]
@@ -914,7 +914,7 @@ label ch12_1_scene_524:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("id(50)")
+    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：俺は信じない。

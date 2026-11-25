@@ -11,7 +11,7 @@ label ch17_2_scene_684:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：ルイズと使い魔さんには、
@@ -122,7 +122,7 @@ label ch17_2_scene_686:
     # [EVENT_CG event    hide]
     # [SPRITE   lay8     hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -155,7 +155,7 @@ label ch17_2_scene_687:
     # [EVENT_CG event    hide]
     # [SPRITE   lay8     hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -193,7 +193,7 @@ label ch17_2_scene_688:
     # [EVENT_CG event    hide]
     # [SPRITE   lay8     hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -221,7 +221,7 @@ label ch17_2_scene_689:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこと言ってもなあ、
     voice "ch17_s_049"
@@ -347,7 +347,7 @@ label ch17_2_scene_690:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("id(70)")
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0082
     # ルイズ：サイト……。
@@ -404,7 +404,7 @@ label ch17_2_scene_691:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("id(70)")
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：学院はどうなってるんだろう？  [voice 11755]
     voice "ch17_s_065"
@@ -440,7 +440,7 @@ label ch17_2_scene_692:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("id(70)")
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：敵に捕まったりするんじゃないぞ。  [voice 11758]
     voice "ch17_s_068"
@@ -471,7 +471,7 @@ label ch17_2_scene_693:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("id(70)")
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：おまえ……。
     voice "ch17_s_071"
@@ -501,7 +501,7 @@ label ch17_2_scene_694:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("id(70)")
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：いちいちうるさいわね。
     voice "ch17_l_055"
@@ -625,7 +625,7 @@ label date_louise_ch17_3:
 
     # ==== SCENE 1194 ====
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("id(70)")
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+12]
     play music t11 fadein 1.0
@@ -916,7 +916,7 @@ label ch17_3_scene_1198:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("id(70)")
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # ルイズ：すぅ……。  [voice 4787]
     voice "ch17.3_l_019"

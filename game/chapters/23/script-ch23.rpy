@@ -825,7 +825,7 @@ label ch23_1_scene_867:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+130, level=80]
-    $ dissolve_fx("id(130)")
+    $ dissolve_fx("SCENEDAT.BIN_00000082.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0067
     # サイト：（俺達を乗せたシルフィードが、

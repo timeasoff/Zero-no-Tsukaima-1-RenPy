@@ -305,7 +305,7 @@ label ch23_2_scene_873:
 
     play sound sfx_0057
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
@@ -407,7 +407,7 @@ label ch23_2_scene_873:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("id(259)")
+    $ dissolve_fx("SCENEDAT.BIN_00000103.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：これはトリスタニアとその周辺の地図ですね。
     voice "ch23_l_047"
@@ -503,7 +503,7 @@ label ch23_2_scene_873:
 label ch23_2_scene_874:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("id(135)")
+    $ dissolve_fx("SCENEDAT.BIN_00000087.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -522,7 +522,7 @@ label ch23_2_scene_874:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：やっと協議が終わったみたいだな。  [voice 12333]
@@ -574,7 +574,7 @@ label ch23_2_scene_875:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：お姫さまは悪くなんかないさ。
@@ -596,7 +596,7 @@ label ch23_2_scene_876:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ルイズ、何かいい考えないか？
@@ -618,7 +618,7 @@ label ch23_2_scene_877:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：軍人さん達は何やってんのさ。
@@ -657,7 +657,7 @@ label ch23_2_scene_878:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("id(35)")
+    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：何か、いい考えでもあんの？  [voice 12339]
     voice "ch23_s_083"

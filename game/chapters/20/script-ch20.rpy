@@ -239,7 +239,7 @@ label ch20_scene_769:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [EVENT_CG event    image=+281, level=80]
-    $ dissolve_fx("id(281)")
+    $ dissolve_fx("SCENEDAT.BIN_00000119.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
@@ -272,7 +272,7 @@ label ch20_scene_769:
     s "But I think going into the bath in a swimsuit is a mistake.{#ch20_s_028}"
 
     # [EVENT_CG event    image=+280, level=80]
-    $ dissolve_fx("id(280)")
+    $ dissolve_fx("SCENEDAT.BIN_00000118.TM2_0000")
     # ルイズ：な、何言ってるの？
     voice "ch20_l_017"
     l "What are you talking about? I can't get in the bath with you without a swimsuit, can I?{#ch20_l_017}"
@@ -282,7 +282,7 @@ label ch20_scene_769:
     s "Well, yes, I suppose.{#ch20_s_029}"
 
     # [EVENT_CG event    image=+281, level=80]
-    $ dissolve_fx("id(281)")
+    $ dissolve_fx("SCENEDAT.BIN_00000119.TM2_0000")
     # ルイズ：ほら。  [voice 4533]
     voice "ch20_l_018"
     l "Here.{#ch20_l_018}"
@@ -292,7 +292,7 @@ label ch20_scene_769:
     s "Eh? Here, with this towel, what are you going to…{#ch20_s_030}"
 
     # [EVENT_CG event    image=+280, level=80]
-    $ dissolve_fx("id(280)")
+    $ dissolve_fx("SCENEDAT.BIN_00000118.TM2_0000")
     # ルイズ：あぁもうじれったいわね！  [voice 4534]
     voice "ch20_l_019"
     l "Oh, how slow you are!{#ch20_l_019}"
@@ -783,7 +783,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+278, level=80]
-    $ dissolve_fx("id(278)")
+    $ dissolve_fx("SCENEDAT.BIN_00000116.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ほら、何ぐずぐずしてるの！
     voice "ch20_l_057"
@@ -798,7 +798,7 @@ label ch20_scene_770:
     l "Shut up!{#ch20_l_058}"
 
     # [EVENT_CG event    image=+279, level=80]
-    $ dissolve_fx("id(279)")
+    $ dissolve_fx("SCENEDAT.BIN_00000117.TM2_0000")
     # ルイズ：あんたはわたしの使い魔なんだから、
     voice "ch20_l_059"
     l "You're my familiar, so you do as I say. I've decided it, so that's how it is!!{#ch20_l_059}"
@@ -816,7 +816,7 @@ label ch20_scene_770:
     s "Hm? Did you say something, Louise?{#ch20_s_077}"
 
     # [EVENT_CG event    image=+278, level=80]
-    $ dissolve_fx("id(278)")
+    $ dissolve_fx("SCENEDAT.BIN_00000116.TM2_0000")
     # ルイズ：なにも言ってない！
     voice "ch20_l_062"
     l "I said nothing! Now that you've changed, let's go to class at once. Follow me!{#ch20_l_062}"

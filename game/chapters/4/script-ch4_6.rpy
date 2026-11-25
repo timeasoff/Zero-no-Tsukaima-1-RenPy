@@ -23,8 +23,8 @@
 # Не портируются: battle() (система боя не реализована), SE (se0 +63/+65/+72,
 #   se1 stop), vibrate, msgon/msgoff, waitAction, sync, point x=/y=,
 #   CREATE. COFFEE → pause(1.0).
-# Фоны/CG: id(37), id(64), id(70) — имена пусты в image_id_map (заглушки);
-#   id(102), id(201), id(202), id(203) — CG без имён (заглушки id(K)).
+# Фоны/CG: SCENEDAT.BIN_00000025.TM2_0000, SCENEDAT.BIN_00000040.TM2_0000, SCENEDAT.BIN_00000046.TM2_0000 — имена пусты в image_id_map (заглушки);
+#   SCENEDAT.BIN_00000066.TM2_0000, id(201), id(202), id(203) — CG без имён (заглушки id(K)).
 #   town_square_evening, library_night, sky_night, white — имена заполнены.
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL:
 #   420 = s 5 shy, 471 = s 8 angry, 552 = si 6 shy, 764 = h 1, 766 = h 1 happy,
@@ -91,8 +91,8 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
-    # [EVENT_CG +102 → id(102)]
-    $ fade_fx("id(102)", type="cg")
+    # [EVENT_CG +102 → SCENEDAT.BIN_00000066.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000066.TM2_0000", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch4.6_s_003"
     s "What!"
@@ -351,8 +351,8 @@ label ch4_6:
     # [lay5 hide]
     # [BG hide]
     $ fade_fx("black")
-    # [BG +37 → id(37)]
-    $ fade_fx("id(37)")
+    # [BG +37 → SCENEDAT.BIN_00000025.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000025.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay8 +764 → h 1]
     $ show_sprites(("h 1"))
@@ -416,8 +416,8 @@ label ch4_6:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    # [BG +70 → id(70)]
-    $ fade_fx("id(70)")
+    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay2 +491 → si 1 happy]
     $ show_sprites(("si 1 happy"))
@@ -572,8 +572,8 @@ label ch4_6:
     th "….{#ch4.6_th_007}"
     # JA: ………。
     # [lay5 hide]
-    # [BG +70 → id(70)]
-    $ fade_fx("id(70)")
+    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +403 → s 2 happy]
     $ show_sprites(("s 2 happy"))
@@ -631,8 +631,8 @@ label ch4_6:
     $ fade_fx("black")
 
     # ==== SCENE 264 ====
-    # [BG +64 → id(64)]
-    $ fade_fx("id(64)", new_music="t20")
+    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t20")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
@@ -915,8 +915,8 @@ label date_siesta_ch4_6:
     # JA: （シエスタはどうしてるかな……。 / 　ちょっと様子を見に行くか）
 
     # ==== SCENE 1089 ====
-    # [BG +64 → id(64)]
-    $ fade_fx("id(64)", new_music="t6")
+    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t6")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
@@ -940,8 +940,8 @@ label date_siesta_ch4_6:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    # [BG +70 → id(70)]
-    $ fade_fx("id(70)")
+    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay2 +550 → si 6 sad]
     $ show_sprites(("si 6 sad"))
@@ -1045,8 +1045,8 @@ label date_siesta_ch4_6:
             # [lay2 +546 → si 6 happy]
             # [lay5 +418 → s 5 sad]
             play music t6 fadein 1.0
-            # [BG +70 → id(70)]
-            $ fade_fx("id(70)")
+            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_054"
@@ -1078,8 +1078,8 @@ label date_siesta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
             play music t6 fadein 1.0
-            # [BG +70 → id(70)]
-            $ fade_fx("id(70)")
+            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_057"
@@ -1109,8 +1109,8 @@ label date_siesta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
             play music t6 fadein 1.0
-            # [BG +70 → id(70)]
-            $ fade_fx("id(70)")
+            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_059"
@@ -1128,8 +1128,8 @@ label date_siesta_ch4_6:
     # [lay5 +414 → s 5 happy]
     $ show_sprites(("si 6 sad", "s 5 happy"))
     play music t6 fadein 1.0
-    # [BG +70 → id(70)]
-    $ fade_fx("id(70)")
+    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [lay5 +445 → s 6]
     $ show_sprites(("si 6 sad", "s 6"))
     voice "ch4.6_s_060"
@@ -1193,8 +1193,8 @@ label date_haruna_ch4_6:
     # JA: （春奈は大丈夫かな？ / 　ちょっと様子を見てみるか……）
 
     # ==== SCENE 1094 ====
-    # [BG +64 → id(64)]
-    $ fade_fx("id(64)", new_music="t10")
+    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t10")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch4.6_ha_007"
     ha "Aaaaah-aaaaaah. Aaaah-aaah."
@@ -1208,8 +1208,8 @@ label date_haruna_ch4_6:
     # [lay5 hide]
     # [BG hide]
     $ fade_fx("black")
-    # [BG +70 → id(70)]
-    $ fade_fx("id(70)")
+    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay7 +977 → ha 3 angry]
     $ show_sprites(("ha 3 angry"))
@@ -1324,8 +1324,8 @@ label date_haruna_ch4_6:
             # [lay7 +973 → ha 3]
             # [lay5 +445 → s 6]
             play music t10 fadein 1.0
-            # [BG +70 → id(70)]
-            $ fade_fx("id(70)")
+            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
             # [lay5 +414 → s 5 happy]
             $ show_sprites(("ha 3", "s 5 happy"))
             voice "ch4.6_s_077"
@@ -1359,8 +1359,8 @@ label date_haruna_ch4_6:
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
             play music t10 fadein 1.0
-            # [BG +70 → id(70)]
-            $ fade_fx("id(70)")
+            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("ha 3", "s 5"))
             voice "ch4.6_s_080"
@@ -1394,8 +1394,8 @@ label date_haruna_ch4_6:
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
             play music t10 fadein 1.0
-            # [BG +70 → id(70)]
-            $ fade_fx("id(70)")
+            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("ha 3", "s 6 sad"))
             voice "ch4.6_s_083"
@@ -1429,8 +1429,8 @@ label date_haruna_ch4_6:
     # [lay5 +447 → s 6 happy]
     $ show_sprites(("ha 3 happy", "s 6 happy"))
     play music t10 fadein 1.0
-    # [BG +70 → id(70)]
-    $ fade_fx("id(70)")
+    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
     # [lay7 +973 → ha 3]
     $ show_sprites(("ha 3", "s 6 happy"))
     voice "ch4.6_ha_026"
@@ -1474,8 +1474,8 @@ label date_henrietta_ch4_6:
     # JA: （せっかくだから、お城の中でも / 　歩いてみるか……）
 
     # ==== SCENE 1099 ====
-    # [BG +64 → id(64)]
-    $ fade_fx("id(64)", new_music="t20")
+    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t20")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("s 5 sad"))
@@ -1594,8 +1594,8 @@ label date_henrietta_ch4_6:
     # JA: ………。 / ……。 / …。
     # [BG hide]
     $ fade_fx("black")
-    # [BG +64 → id(64)]
-    $ fade_fx("id(64)")
+    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
@@ -1683,8 +1683,8 @@ label date_henrietta_ch4_6:
             # [lay8 +786 → h 2]
             # [lay5 +418 → s 5 sad]
             play music t9 fadein 1.0
-            # [BG +64 → id(64)]
-            $ fade_fx("id(64)")
+            # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 2", "s 6 sad"))
             voice "ch4.6_s_101"
@@ -1718,8 +1718,8 @@ label date_henrietta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
             play music t9 fadein 1.0
-            # [BG +64 → id(64)]
-            $ fade_fx("id(64)")
+            # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("h 2", "s 5"))
             voice "ch4.6_s_104"
@@ -1753,8 +1753,8 @@ label date_henrietta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
             play music t9 fadein 1.0
-            # [BG +64 → id(64)]
-            $ fade_fx("id(64)")
+            # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 2", "s 6 sad"))
             voice "ch4.6_s_106"
@@ -1800,8 +1800,8 @@ label date_henrietta_ch4_6:
     # [lay8 +786 → h 2]
     # [lay5 +451 → s 6 sad]
     play music t9 fadein 1.0
-    # [BG +64 → id(64)]
-    $ fade_fx("id(64)")
+    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
     # [lay8 +786 → h 2]
     voice "ch4.6_h_032"
     h "Ah, we've arrived. This is your room, familiar."

@@ -205,7 +205,7 @@ label ch15_4_scene_654:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0065
     # [SPRITE   lay5     image=+472, level=134, dir=3B]
@@ -224,7 +224,7 @@ label ch15_4_scene_654:
 label ch15_4_scene_655:
 
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -303,7 +303,7 @@ label ch15_4_scene_655:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
     # ウェザリー：見事だった。
@@ -336,7 +336,7 @@ label ch15_4_scene_656:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：……き、斬れって？  [voice 13126]
     voice "ch15_s_114"
@@ -367,7 +367,7 @@ label ch15_4_scene_657:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：それは無責任なんじゃないか？  [voice 13128]
     voice "ch15_s_117"
@@ -393,7 +393,7 @@ label ch15_4_scene_658:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ダメだ。
     voice "ch15_s_119"
@@ -415,7 +415,7 @@ label ch15_4_scene_659:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("id(71)")
+    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay20    hide]
     # [SPRITE   lay6     x=304, y=416]

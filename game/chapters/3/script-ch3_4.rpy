@@ -16,7 +16,7 @@ label ch3_4:
 
     # спрайты скрываются, включается CG «Сиеста с грудой вещей»
     $ show_sprites(None)
-    $ fade_fx("id(115)", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000073.TM2_0000", type="cg")
 
     voice "ch3.4_ha_001"
     ha "Siesta-san… What's with all this luggage…?"
@@ -46,7 +46,7 @@ label ch3_4:
     ha "Eh…?"
 
     # [EVENT_CG image=+116]
-    $ dissolve_fx("id(116)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000074.TM2_0000", type="cg")
 
     voice "ch3.4_si_006"
     si "First, let me tuck you into this thick quilt."
@@ -58,7 +58,7 @@ label ch3_4:
     ha "Ah, if you do that…"
 
     # [EVENT_CG image=+115]
-    $ dissolve_fx("id(115)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000073.TM2_0000", type="cg")
 
     voice "ch3.4_si_007"
     si "They say it's good to sweat out a cold. This is kindness."
@@ -72,12 +72,12 @@ label ch3_4:
     voice "ch3.4_ha_008"
     ha "Um, I don't really have an appetite right now…"
 
-    $ dissolve_fx("id(116)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000074.TM2_0000", type="cg")
 
     voice "ch3.4_si_009"
     si "No good, Haruna. You have to eat precisely because you have a cold."
 
-    $ dissolve_fx("id(115)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000073.TM2_0000", type="cg")
 
     voice "ch3.4_si_010"
     si "If you don't get proper nutrition, your cold will never get better, you know."
@@ -88,7 +88,7 @@ label ch3_4:
     voice "ch3.4_si_011"
     si "Dead set, you say… How harsh. I put my heart into preparing this dish because I wanted you to eat it."
 
-    $ dissolve_fx("id(116)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000074.TM2_0000", type="cg")
 
     voice "ch3.4_si_012"
     si "If you were already well, you might not need to eat it… or so I was thinking…"
@@ -96,7 +96,7 @@ label ch3_4:
     voice "ch3.4_ha_010"
     ha "...{#ch3.4_ha_010}"
 
-    $ dissolve_fx("id(115)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000073.TM2_0000", type="cg")
 
     voice "ch3.4_ha_011"
     th "She's trying to get me to admit I'm not really sick…"
@@ -125,7 +125,7 @@ label ch3_4:
     voice "ch3.4_si_015"
     si "No, no. A sick person has to eat at least this much…"
 
-    $ dissolve_fx("id(116)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000074.TM2_0000", type="cg")
 
     voice "ch3.4_si_016"
     si "Oh, right—I also prepared firewood, so I'll light the fireplace later."
@@ -133,7 +133,7 @@ label ch3_4:
     voice "ch3.4_ha_017"
     ha "Eh…!!"
 
-    $ dissolve_fx("id(115)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000073.TM2_0000", type="cg")
 
     voice "ch3.4_si_017"
     si "Ufu, ufufufu…"
