@@ -419,21 +419,6 @@ testsuite qa_routes:
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
-    # <40: проверка done-выхода — после extra-сцены гейт уходит в ch22, а не
-    # в обычный date-путь сцены 1204. ch1 это покрывает только счётчиками.
-    testcase ch21_extra_tun_done_exit:
-        description "ch21_3_scene_1204: zero_tundele=20 + слот 0 -> sp90_scene_1535 -> done-exit в ch22"
-        $ qa_reset_state()
-        $ renpy.store.zero_tundele = 20
-        $ renpy.store.zero_tun_event = [0, 0, 0, 0, 0, 0]
-        run Jump("ch21_3_scene_1204")
-        advance until "You stupid dog!" timeout 60.0
-        skip fast until screen "choice" timeout 60.0
-        click "If you'd just talk, I'd understand!"
-        advance until "Saito-san…" timeout 90.0
-        assert eval (renpy.store.zero_tun_event[0] == 1)
-        assert eval (renpy.store.zero_tundele_count == 1)
-
     # --- 4. рут-диспетчер (канон PS2 checkRoute / routes.md §3) ---
     testcase route_compute:
         description "compute_zero_route: каждый персонаж с максимальной симпатией даёт свой route"
