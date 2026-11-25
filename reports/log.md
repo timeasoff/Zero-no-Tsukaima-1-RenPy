@@ -7321,3 +7321,20 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   даёт `still_in_queue = 0`. Помеченная строка 5190 (id 5652) — закомментированная
   заметка-дубль эталона, FALSE POSITIVE. RECORD: `reports/audit/SUMMARY.md`.
 - RECHECK: `check_project.py` RESULT OK errors=0; `check_renpy_syntax.py` OK.
+
+### 2026-11-25 — консолидация файлов перевода (решение пользователя)
+
+- USER DECISION: пользователь указал, что множество мелких файлов перевода
+  (в том числе по 1–50 пар) не нужно; объединить ВСЕ файлы в общие бакеты
+  и удалить исходные после переноса.
+- DETECT: 175 `.rpy` на язык (97 файлов <60 пар), типы dialogs 79 / choises 70 /
+  overlays 12 / thoughs 11 + characters/options/screens/common.
+- INVESTIGATE/COMPARE: сухой прогон слияния — 0 конфликтов дублей `old`,
+  0 многострочных/трёхкавычных строк, все файлы отслеживаются git.
+- DECIDE/EDIT: перенесены все пары в `dialogs.rpy`, `choises.rpy`, `thoughs.rpy`,
+  `overlays.rpy` (JA и RU); удалены 168 исходных файлов на язык вместе с `.rpyc`.
+  Итог — **7 файлов + read-only common.rpy на язык**. Число пар сохранилось:
+  JA 18 560, RU 18 560 (проверено инвентаризацией до и после).
+- RECHECK: `check_project.py` errors=0, strings=18638, **RESULT: OK**;
+  `check_renpy_syntax.py` OK; удаления синхронизированы в рабочую игру (672 файла),
+  перекомпиляция и runtime-проверка запущены.

@@ -25,27 +25,27 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:68: Automatic saves
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:302: Battle Participants
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:290: Battle Preparation
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:20: Bestow blessings upon this one, and make them my familiar
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:467: Bread
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:245: Calibration
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:81: Chapter Eight: 'Haruna's Secret'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:109: Chapter Eight: 'Magic Potion'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:123: Chapter Eight: 'One More Haruna'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:95: Chapter Eight: 'Princess's Decision'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:137: Chapter Eight: 'Silent Support'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:66: Chapter Eight: 'The Little Devil and Spring Breeze Concerto'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:120: Chapter Seven: 'Haruna's Decision'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:134: Chapter Seven: 'Iron Man of Cooking'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:106: Chapter Seven: 'My Older Brother'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:62: Chapter Seven: 'Noble's Pride'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:92: Chapter Seven: 'Princess's Despair'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:77: Chapter Seven: 'Tabitha's Secret'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:103: Chapter Six: 'Flame Premonition'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:89: Chapter Six: 'Princess Who Left a Home'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:131: Chapter Six: 'Saito's Maid'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:74: Chapter Six: 'The Letter's Secret'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:59: Chapter Six: 'The Queen's Decision'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:117: Chapter Six: 'Unexpected Scout'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:105: Chapter Eight: 'Haruna's Secret'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:129: Chapter Eight: 'Magic Potion'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:141: Chapter Eight: 'One More Haruna'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:117: Chapter Eight: 'Princess's Decision'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:153: Chapter Eight: 'Silent Support'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:93: Chapter Eight: 'The Little Devil and Spring Breeze Concerto'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:138: Chapter Seven: 'Haruna's Decision'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:150: Chapter Seven: 'Iron Man of Cooking'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:126: Chapter Seven: 'My Older Brother'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:90: Chapter Seven: 'Noble's Pride'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:114: Chapter Seven: 'Princess's Despair'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:102: Chapter Seven: 'Tabitha's Secret'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:123: Chapter Six: 'Flame Premonition'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:111: Chapter Six: 'Princess Who Left a Home'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:147: Chapter Six: 'Saito's Maid'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:99: Chapter Six: 'The Letter's Secret'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:87: Chapter Six: 'The Queen's Decision'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:135: Chapter Six: 'Unexpected Scout'
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:296: Characters
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:285: Close
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:368: Consume
@@ -81,12 +81,12 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:399: Magic Arrow
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:405: Meteor
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:263: Music
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:11: My name is Louise Françoise Le Blanc de La Vallière
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:14: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:48: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:282: No characters unlocked yet
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:209: Open accessibility menu.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:363: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:39: Prologue
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:69: Prologue
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:464: Quantity
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:71: Quick saves
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:382: Recovers HP of 1 ally
@@ -98,12 +98,12 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:191: Roll back to earlier story point.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:197: Roll forward to later story point.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:314: Select a character to view information
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:98: Side Story: 'Charmed Princess'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:126: Side Story: 'Genuine Feelings'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:112: Side Story: 'Master of a Slight Fever'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:84: Side Story: 'Night's Secret'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:69: Side Story: 'Punishment of the Little Devil'
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:140: Side Story: 'School Uniform's Appears'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:120: Side Story: 'Charmed Princess'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:144: Side Story: 'Genuine Feelings'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:132: Side Story: 'Master of a Slight Fever'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:108: Side Story: 'Night's Secret'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:96: Side Story: 'Punishment of the Little Devil'
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:156: Side Story: 'School Uniform's Appears'
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:179: Skip dialogue while held down.
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:413: Slash
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:311: Squad selection
@@ -112,12 +112,12 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:317: Start battle?
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:279: Sympathy level
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:203: Take screenshot.
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:2: The Familiar Zero: The Little Devil and Spring Breeze Concerto
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:8: The Familiar of Zero
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:17: The Pentagon that governs the five powers
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:36: The Familiar Zero: The Little Devil and Spring Breeze Concerto
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:42: The Familiar of Zero
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:51: The Pentagon that governs the five powers
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:351: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:185: Toggle skip mode.
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:34: Tristain Royal Palace
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:66: Tristain Royal Palace
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:276: Tsun
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:325: Turns Wait
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:308: Unknown
@@ -131,17 +131,17 @@
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:419: Wind Moon Slash
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:424: Wing
 - W1 stale old in tl/japanese at game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/japanese at game/tl/japanese/ch21_3_dialogs.rpy:96: [Move] Tabitha's room{#ch21_th_001}
-- W1 stale old in tl/japanese at game/tl/japanese/ch26_4_choises.rpy:3: [[ch26_4 has no choices]]
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13851: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13857: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13854: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/japanese at game/tl/japanese/dialogs.rpy:13848: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/japanese at game/tl/japanese/choises.rpy:1194: [[ch26_4 has no choices]]
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:77: empty slot
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:146: {size=+14}Congratulations!!!{/size}
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:152: {size=+14}The translation is not yet complete.{/size}
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:155: {size=+14}You can actively participate in the translation!{/size}
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:158: {size=+14}You can find the contact information in the "About the Game"
-- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:149: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:168: {size=+14}The translation is not yet complete.{/size}
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:171: {size=+14}You can actively participate in the translation!{/size}
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
+- W1 stale old in tl/japanese at game/tl/japanese/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:355: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:349: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:337: Accuracy
@@ -157,27 +157,27 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:59: Automatic saves
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:302: Battle Participants
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:290: Battle Preparation
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:20: Bestow blessings upon this one, and make them my familiar
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:469: Bread
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:236: Calibration
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:83: Chapter Eight: 'Haruna's Secret'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:111: Chapter Eight: 'Magic Potion'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:125: Chapter Eight: 'One More Haruna'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:97: Chapter Eight: 'Princess's Decision'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:139: Chapter Eight: 'Silent Support'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:66: Chapter Eight: 'The Little Devil and Spring Breeze Concerto'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:122: Chapter Seven: 'Haruna's Decision'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:136: Chapter Seven: 'Iron Man of Cooking'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:108: Chapter Seven: 'My Older Brother'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:62: Chapter Seven: 'Noble's Pride'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:94: Chapter Seven: 'Princess's Despair'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:79: Chapter Seven: 'Tabitha's Secret'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:105: Chapter Six: 'Flame Premonition'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:91: Chapter Six: 'Princess Who Left a Home'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:133: Chapter Six: 'Saito's Maid'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:76: Chapter Six: 'The Letter's Secret'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:59: Chapter Six: 'The Queen's Decision'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:119: Chapter Six: 'Unexpected Scout'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:105: Chapter Eight: 'Haruna's Secret'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:129: Chapter Eight: 'Magic Potion'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:141: Chapter Eight: 'One More Haruna'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:117: Chapter Eight: 'Princess's Decision'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:153: Chapter Eight: 'Silent Support'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:93: Chapter Eight: 'The Little Devil and Spring Breeze Concerto'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:138: Chapter Seven: 'Haruna's Decision'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:150: Chapter Seven: 'Iron Man of Cooking'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:126: Chapter Seven: 'My Older Brother'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:90: Chapter Seven: 'Noble's Pride'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:114: Chapter Seven: 'Princess's Despair'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:102: Chapter Seven: 'Tabitha's Secret'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:123: Chapter Six: 'Flame Premonition'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:111: Chapter Six: 'Princess Who Left a Home'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:147: Chapter Six: 'Saito's Maid'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:99: Chapter Six: 'The Letter's Secret'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:87: Chapter Six: 'The Queen's Decision'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:135: Chapter Six: 'Unexpected Scout'
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:296: Characters
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:285: Close
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:369: Consume
@@ -213,12 +213,12 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:410: Magic Arrow
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:404: Meteor
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:254: Music
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:11: My name is Louise Françoise Le Blanc de La Vallière
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:14: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:48: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:282: No characters unlocked yet
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:200: Open accessibility menu.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:364: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:39: Prologue
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:69: Prologue
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:466: Quantity
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:62: Quick saves
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:390: Recovers HP of 1 ally
@@ -230,12 +230,12 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:182: Roll back to earlier story point.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:188: Roll forward to later story point.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:314: Select a character to view information
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:100: Side Story: 'Charmed Princess'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:128: Side Story: 'Genuine Feelings'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:114: Side Story: 'Master of a Slight Fever'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:86: Side Story: 'Night's Secret'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:70: Side Story: 'Punishment of the Little Devil'
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:142: Side Story: 'School Uniform's Appears'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:120: Side Story: 'Charmed Princess'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:144: Side Story: 'Genuine Feelings'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:132: Side Story: 'Master of a Slight Fever'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:108: Side Story: 'Night's Secret'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:96: Side Story: 'Punishment of the Little Devil'
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:156: Side Story: 'School Uniform's Appears'
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:170: Skip dialogue while held down.
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:415: Slash
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:311: Squad selection
@@ -244,12 +244,12 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:317: Start battle?
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:279: Sympathy level
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:194: Take screenshot.
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:2: The Familiar Zero: The Little Devil and Spring Breeze Concerto
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:8: The Familiar of Zero
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:17: The Pentagon that governs the five powers
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:36: The Familiar Zero: The Little Devil and Spring Breeze Concerto
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:42: The Familiar of Zero
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:51: The Pentagon that governs the five powers
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:352: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:176: Toggle skip mode.
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:34: Tristain Royal Palace
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:66: Tristain Royal Palace
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:276: Tsun
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:325: Turns Wait
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:308: Unknown
@@ -263,17 +263,17 @@
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:421: Wind Moon Slash
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:426: Wing
 - W1 stale old in tl/russian at game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:99: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:105: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:102: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/russian at game/tl/russian/ch21_3_dialogs.rpy:96: [Move] Tabitha's room{#ch21_th_001}
-- W1 stale old in tl/russian at game/tl/russian/ch26_4_choises.rpy:3: [[ch26_4 has no choices]]
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13851: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13857: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13854: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/russian at game/tl/russian/dialogs.rpy:13848: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/russian at game/tl/russian/choises.rpy:1194: [[ch26_4 has no choices]]
 - W1 stale old in tl/russian at game/tl/russian/screens.rpy:68: empty slot
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:148: {size=+14}Congratulations!!!{/size}
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:154: {size=+14}The translation is not yet complete.{/size}
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:157: {size=+14}You can actively participate in the translation!{/size}
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:160: {size=+14}You can find the contact information in the "About the Game"
-- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:151: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:168: {size=+14}The translation is not yet complete.{/size}
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:171: {size=+14}You can actively participate in the translation!{/size}
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
+- W1 stale old in tl/russian at game/tl/russian/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
 - I1 ch0: 16 script strings > 15 source talk
 - I1 ch1: 1313 script strings > 1244 source talk
 - I1 ch2: 1468 script strings > 1382 source talk

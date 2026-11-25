@@ -1,4 +1,245 @@
 translate russian strings:
+
+    old "Who should I go see tonight…?{#ch5_10_th_001}"
+    new "Кого бы мне сегодня навестить…?"
+
+    old "What kind of photo could it be?{#ch5_11_th_001}"
+    new "_Что это может быть за фотография?_"
+
+    old "…That would make me really jealous.{#ch5_11_th_002}"
+    new "_…Я бы ужасно ревновал._"
+
+    old "…As if that could be it!{#ch5_11_th_003}"
+    new "_…Да с чего бы это!_"
+
+    old "I-it is true… She kept a picture of me in her bag.{#ch5_11_th_004}"
+    new "_П-правда… Она хранила в сумке мою фотографию._"
+
+    old "Whoa… It did not bother me before, but now that I have noticed it… I am getting embarrassed.{#ch5_11_th_005}"
+    new "_Ого… Раньше меня это не беспокоило, но теперь, когда я заметил… Мне становится неловко._"
+
+    old "…Come on. Why is the princess wearing the queen's formal dress in a room like this?!{#ch5_11_th_006}"
+    new "_…Да ладно. Почему принцесса в такой комнате носит парадное платье королевы?!_"
+
+    old "…That is right. Once the play is over, the princess has to return to the castle.{#ch5_11_th_007}"
+    new "_…Точно. Когда пьеса закончилась, принцессе нужно вернуться в замок._"
+
+    old "Maybe the time she spent onstage was what she treasured most.{#ch5_11_th_008}"
+    new "_Возможно, дороже всего для неё было время на сцене._"
+
+    old "……… …… …{#ch5_11_th_009}"
+    new "_……… …… …_"
+
+    old "I should not have refused here, should I?{#ch5_11_th_010}"
+    new "_Не стоило мне здесь отказывать, да?_"
+
+    old "Hah… practice is off today, isn't it?{#ch5.6_th_001}"
+    new "Хм… занятий сегодня не будет."
+
+    old "Weatherby-san said that tomorrow the final casting will finally be announced...{#ch5.6_th_002}"
+    new "Госпожа Уэзерби сказала, что завтра наконец объявят финальный отбор актёров…"
+
+    old "I wonder how it's going to turn out? Really...{#ch5.6_th_003}"
+    new "Как же это обернётся? Правда…"
+
+    old "It's a rare day off... what should I do?{#ch5.6_th_004}"
+    new "Такой редкий выходной… что делать?"
+
+    old "Kirche and Haruna are rehearsing the play.{#ch5.6_th_005}"
+    new "Кирхе и Харуна репетируют пьесу."
+
+    old "They're practicing with such enthusiasm, it's something I wouldn't have imagined.{#ch5.6_th_006}"
+    new "Они практикуются с таким усердием, что я никогда бы не подумал."
+
+    old "Huh? Louise and Guiche together? That's rare.{#ch5.6_th_007}"
+    new "Хм? Луиза и Гиш вместе? Это редкость."
+
+    old "Could it be that Guiche... is hitting on Louise?!{#ch5.6_th_008}"
+    new "Неужели этот Гиш… заигрывает с Луизой!?"
+
+    old "Eat this, Guiche!{#ch5.6_th_009}"
+    new "Получи, Гиш!"
+
+    old "Hehehe. Heaven's punishment succeeded! Now for the second shot...{#ch5.6_th_010}"
+    new "Хи-хи-хи. Небесное возмездие удалось! Сейчас второй выстрел…"
+
+    old "Huh? Siesta and Montmon... what a rare combination.{#ch5.6_th_011}"
+    new "Хм? Сиеста и Монмон… какая редкая комбинация."
+
+    old "Even rare things happen.{#ch5.6_th_012}"
+    new "Бывают и редкие вещи."
+
+    old "Huh? Tabitha and the princess are here. The princess looks quite troubled...{#ch5.6_th_013}"
+    new "Хм? Табита и принцесса здесь. Принцесса явно чувствует себя неловко…"
+
+    old "…….{#ch5.6_th_014}"
+    new "……."
+
+    old "W-what's going on. This awkward atmosphere!{#ch5.6_th_015}"
+    new "Ч-что происходит. Эта неловкая атмосфера!"
+
+    old "…….{#ch5.6_th_016}"
+    new "……."
+
+    old "W-was that too sudden?{#ch5.6_th_017}"
+    new "Э-э, это слишком внезапно?"
+
+    old "…….{#ch5.6_th_018}"
+    new "……."
+
+    old "What a problem. What should I talk about?{#ch5.6_th_019}"
+    new "Какая проблема. О чём мне говорить?"
+
+    old "She seems happy. Can't put it into words, can she?{#ch5.6_th_020}"
+    new "Она кажется счастливой. Не может выразить словами, правда?"
+
+    old "………. ……. ….{#ch5.6_th_021}"
+    new "………. ……. …."
+
+    old "And at last, the day of the casting announcement had arrived.{#ch5.7_th_001}"
+    new "И наконец настал день объявления ролей."
+
+    old "…….{#ch5.7_th_002}"
+    new "……."
+
+    old "…….{#ch5.7_th_003}"
+    new "……."
+
+    old "……… …… …{#ch5.7_th_004}"
+    new "……… …… …"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.7_th_005}"
+    new "И вот поднялся занавес. Спектакль шёл без заминок и постепенно приближался к кульминации."
+
+    old "……… …… …{#ch5.7_th_006}"
+    new "……… …… …"
+
+    old "What am I supposed to say to that...{#ch5.7_th_007}"
+    new "И что мне на это ответить?.."
+
+    old "……… …… …{#ch5.7_th_008}"
+    new "……… …… …"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.7_th_009}"
+    new "И вот поднялся занавес. Спектакль шёл без заминок и постепенно приближался к кульминации."
+
+    old "……… …… …{#ch5.7_th_010}"
+    new "……… …… …"
+
+    old "What am I supposed to say to that...{#ch5.7_th_011}"
+    new "И что мне на это ответить?.."
+
+    old "……… …… …{#ch5.8_th_001}"
+    new "……… …… …{#ch5.8_th_001}"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_002}"
+    new "И вот занавес поднялся. Спектакль шёл без заминок и стремительно приближался к кульминации.{#ch5.8_th_002}"
+
+    old "What am I supposed to say to that…{#ch5.8_th_003}"
+    new "И что мне на это ответить…{#ch5.8_th_003}"
+
+    old "Really?!{#ch5.8_th_005}"
+    new "Правда?!{#ch5.8_th_005}"
+
+    old "……… …… …{#ch5.8_th_006}"
+    new "……{#ch5.8_th_006}"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_007}"
+    new "И вот занавес поднялся. Спектакль шёл без заминок и стремительно приближался к кульминации.{#ch5.8_th_007}"
+
+    old "…….{#ch5_8_th_008}"
+    new "……{#ch5_8_th_008}"
+
+    old "…….{#ch5_8_th_009}"
+    new "……{#ch5_8_th_009}"
+
+    old "What am I supposed to say to that…{#ch5.8_th_010}"
+    new "И что мне на это ответить…{#ch5.8_th_010}"
+
+    old "…….{#ch5_8_th_011}"
+    new "……{#ch5_8_th_011}"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1154_9}"
+    new "И поднялся занавес. Спектакль шёл без заминки и стремительно приближался к кульминации."
+
+    old "What am I supposed to say to that…{#ch5_9_s1154_42}"
+    new "И что мне на это сказать…"
+
+    old "A reigning queen playing a princess? No matter how you look at it, that cannot be right.{#ch5_9_s1159_55}"
+    new "Действующая королева играет принцессу? Как ни посмотри, это же неправильно."
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1159_65}"
+    new "И поднялся занавес. Спектакль шёл без заминки и стремительно приближался к кульминации."
+
+    old "…Perhaps this play is too cruel for a princess.{#ch5_9_s1159_73}"
+    new "…Может, этот спектакль слишком жесток для принцессы."
+
+    old "What am I supposed to say to that…{#ch5_9_s1159_103}"
+    new "И что мне на это сказать…"
+
+    old "……… …… …{#ch5_9_s1154_8}"
+    new "……… …… …"
+
+    old "……… …… …{#ch5_9_s1154_37}"
+    new "……… …… …"
+
+    old "……… …… …{#ch5_9_s1159_64}"
+    new "……… …… …"
+
+    old "……… …… …{#ch5_9_s1159_94}"
+    new "……… …… …"
+
+    old "(W-what should I do? / What am I supposed to do if she cries?){#ch8_th_409a}"
+    new "Что делать? / Что делать, если она плачет?"
+
+    old "(Princess, what's wrong? / Why are you so red in the face…){#ch8_th_412a}"
+    new "Принцесса, что случилось? / Почему у тебя такое красное лицо…"
+
+    old "(Now, just when I thought she was pressing in on me, a warm soft sensation… Her lips…!?)"
+    new "_Сейчас, когда я только что был атакован ею, тёплое мягкое чувство… Её губы…!?_"
+
+    old "(I can't tell anyone about Void Magic…)"
+    new "_Я не могу никому рассказывать о Магии Пустоты…_"
+
+    old "(Weatherby doesn't seem to understand the power of the Void very well yet. / There's still an opening…){#ch8_3_thought_5}"
+    new "Уэзерби, кажется, до сих пор не до конца понимает силу Пустоты. / Ещё есть шанс…"
+
+    old "(A village? / So the village Weatherby was born in passed down this technique?){#ch8_3_thought_6}"
+    new "Деревня? / Так деревня, где родилась Уэзерби, передавала эту технику?"
+
+    old "(Right, Void magic really drains mental energy like crazy, doesn't it…){#ch8_3_thought_7}"
+    new "Точно, магия Пустоты же безумно расходует душевные силы…"
+
+    old "(Wait! / Is this Louise's trap?){#ch9_s_008}"
+    new "_(Погодите! / Это ловушка Луизы?)_"
+
+    old "(That magic… showing me an illusion of the Princess, / and here I jump at her, / and she punishes me?!){#ch9_s_009}"
+    new "_(Та самая магия… показать мне иллюзию принцессы, / а когда я на неё наброшусь — / наказать меня?! Ловушка?!)_"
+
+    old "(Wah!? / Why out of all people, Guiche / is in such a place!){#ch9_s_022}"
+    new "_(Ва-а?! / Почему из всех именно Гиш / оказался в таком месте!)_"
+
+    old "(In the end, the next morning we were found, / and I received / Louise's hellish punishment.){#ch9_s_038}"
+    new "_(В итоге на следующее утро нас обнаружили, / и я получил / от Луизы адское наказание.)_"
+
+    old "(Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.){#ch9_s_039}"
+    new "_(И всё же принцессе, похоже, было весело: / она сказала, что придёт повидаться со мной ещё раз, / и ушла.)_"
+
+    old "(Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.){#ch9_s_049}"
+    new "_(Харуна… а точнее, Харуна, / оказавшаяся под властью Акины, — / позже Уэзерби сняла с неё чары.)_"
+
+    old "(And Akina never appeared again…) {#ch9_s_050}"
+    new "_(И Акина больше не появлялась…)_"
+
+    old "(The incident ended without Haruna / knowing anything at all.){#ch9_s_051}"
+    new "_(Инцидент завершился, а Харуна так ничего и не узнала.)_"
+
+    old "(What in the world is this soft thing…) {#ch9_s_056}"
+    new "_(Что это вообще за мягкое такое…)_"
+
+    old "(Screw it, if it's come to this…) {#ch9_s_057}"
+    new "_(Да ладно, раз уж так вышло…)_"
+
     old "My name is Hiraga Saito. I was supposed to be just an ordinary high school student... or so I thought."
     new "Моё имя — Хирага Сайто. Я был самым обычным старшеклассником… или, по крайней мере, должен был быть."
 
@@ -118,7 +359,7 @@ translate russian strings:
 
     old "Maybe I should go somewhere before going to bed?"
     new "Может, сходить куда-нибудь перед сном?"
-    
+
     old "When I was first summoned, I was told, 'Because you're a familiar,' and had to sleep on a pile of straw... and to think how things have changed..."
     new "Когда меня только призвали, мне сказали: «Ты же всего лишь фамильяр», и я спал на соломе на полу… а теперь вот…"
 
@@ -212,8 +453,6 @@ translate russian strings:
     old "What are you talking about...?"
     new "О чем вы говорите…?"
 
-
-    #kormeshka_event
     old "I don't really understand it, but... I guess I should stay on her good side for now."
     new "Хоть я и не до конца понимаю ситуацию… но… похоже, сейчас лучше не портить ей настроение."
 
@@ -274,8 +513,6 @@ translate russian strings:
     old "Huh, why are you two agreeing all of a sudden?!"
     new "Э-э, и чего вы вдруг сговорились?!"
 
-translate russian strings:
-
     old "Can't be helped, I guess... Putting Siesta's bed into Louise's room made it two beds, and that's fine, but..."
     new "Ничего не поделать… Перенесли кровать Сиесты в комнату Луизы — получилось две, и это хорошо, но…"
 
@@ -296,8 +533,6 @@ translate russian strings:
 
     old "Honestly, minding other people's eyes... What's wrong with Louise today?"
     new "Совсем она волнуется из-за чужого взгляда… Что сегодня с Луизой не так?"
-
-translate russian strings:
 
     old "But for me, this class is boring. Hearing it won't make me able to use magic anyway."
     new "Но для меня этот урок скучный. Даже если послушаю, магию всё равно не освою."
@@ -340,8 +575,6 @@ translate russian strings:
 
     old "Quietly... quietly..."
     new "Потихоньку… потихоньку…"
-
-translate russian strings:
 
     old "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!"
     new "Эта Луиза забыла, что королева запретила ей кому-либо рассказывать о «Пустоте»!"
@@ -387,8 +620,6 @@ translate russian strings:
 
     old "If I get praised so openly, I'll get embarrassed."
     new "Если меня так открыто хвалят, я смущусь."
-
-    # ---- ch2.5 location block (сцены 1266–1280) ----
 
     old "She's reading a book completely normally. Like that commotion earlier never even happened."
     new "Она просто читает книгу, как ни в чём не бывало. Будто той суматохи вообще не было."
@@ -465,9 +696,6 @@ translate russian strings:
     old "Well then. I said all that, but where did Louise run off to?"
     new "Ну что ж. Хоть я и наговорил, а куда это Луиза подевалась?"
 
-
-translate russian strings:
-
     old "Where did those two go? Louise I'd expect, but for Siesta to be gone too..."
     new "Куда это подевались обе? С Луизой ещё ладно, но чтобы и Сиеста не вернулась…"
 
@@ -497,8 +725,6 @@ translate russian strings:
 
     old "Well then... what should I do now? Maybe I'll invite someone and go somewhere."
     new "Что ж… что теперь? Может, кого-нибудь позвать и куда-нибудь сходить."
-
-translate russian strings:
 
     old "Whew... Louise has it rough too, in her own way. I really do admire that grit of hers."
     new "Фух… И у Луизы трудности. За такое упрямство — уважаю, честно."
@@ -538,9 +764,6 @@ translate russian strings:
 
     old "...{#ch2.7_th1046b}"
     new "…"
-
-
-translate russian strings:
 
     old "...{#ch2.8_th1048}"
     new "…{#ch2.8_th1048}"
@@ -583,7 +806,6 @@ translate russian strings:
 
     old "Monmon said the very same thing, and then blabbed everything..."
     new "Монмон тоже говорила то же самое, а потом болтала без умолку…"
-
 
     old "She's trying to get me to admit I'm not really sick…"
     new "Она пытается вырвать у меня признание, что я не больна…"
@@ -650,6 +872,7 @@ translate russian strings:
 
     old "She looks like she wants to say something — what should I do…"
     new "Кажется, ей есть что сказать… Что теперь делать…"
+
     old "W-what's with those pitying looks…{#ch3.6_th_190a}"
     new "Ч-что за жалостливые взгляды…"
 
@@ -872,9 +1095,6 @@ translate russian strings:
     old "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
     new "Ну, делать тут всё равно нечего, так что пока — двинемся дальше."
 
-
-translate russian strings:
-
     old "The appointed time had come, and we set foot in the palace where the princess awaited us."
     new "Настало назначенное время — и мы ступили во дворец, где нас ждала принцесса."
 
@@ -895,421 +1115,301 @@ translate russian strings:
 
     old "Suddenly, a loud explosion was heard."
     new "Вдруг раздался оглушительный взрыв."
-translate russian strings:
+
     old "….\n….\n….{#ch4.6_th_001}"
     new "….\n….\n…."
 
-translate russian strings:
     old "In the end, we missed catching the Bomb User by just one step.{#ch4.6_th_002}"
     new "В итоге мы не догнали бомбиста — всего на шаг."
 
-translate russian strings:
     old "What's with Louise? She's acting all hesitant for some reason.{#ch4.6_th_003}"
     new "Что за дела у Луизы? Почему-то мямлит и тянет."
 
-translate russian strings:
     old "Louise and I reported to the princess that we had let the Bomb User escape.{#ch4.6_th_004}"
     new "Мы с Луизой доложили принцессе, что упустили бомбиста."
 
-translate russian strings:
     old "Does this mean I'll be ogling Haruna in her maid outfit every day!?{#ch4.6_th_005}"
     new "Это что, мне теперь каждый день пялиться на Харуну в форме горничной!?"
 
-translate russian strings:
     old "Let me imagine it… Haruna in a maid outfit!!{#ch4.6_th_006}"
     new "Прикину… Харуна в форме горничной!!"
 
-translate russian strings:
     old "….{#ch4.6_th_007}"
     new "…."
 
-translate russian strings:
     old "A lot happened today, huh.{#ch4.6_th_008}"
     new "Ну и день сегодня выдался."
 
-translate russian strings:
     old "Meeting the princess. Fighting the Bomb User…{#ch4.6_th_009}"
     new "Встреча с принцессой. Бой с бомбистом…"
 
-translate russian strings:
     old "Well, at least Haruna's matter is settled, so that's something.{#ch4.6_th_010}"
     new "Ну, хоть с Харуной всё уладилось — и то хорошо."
 
-translate russian strings:
     old "Huh? Where did everyone go? Maybe I should go out for a bit.{#ch4.6_th_011}"
     new "Э? Куда все делись? Может, пройтись немного."
 
-translate russian strings:
     old "Where did Louise go…? Maybe I should go look for her.{#ch4.6_th_012}"
     new "Куда делась Луиза…? Может, стоит её поискать."
 
-translate russian strings:
     old "I wonder how Siesta is doing…? Maybe I should go check on her.{#ch4.6_th_013}"
     new "Как там Сиеста…? Надо бы заглянуть к ней."
 
-translate russian strings:
     old "I think she's exaggerating… but those earnest eyes really do cut deep.{#ch4.6_th_014}"
     new "По-моему, она преувеличивает… но этот чистый взгляд и правда бьёт по сердцу."
 
-translate russian strings:
     old "Is Haruna all right? Maybe I should go check on her…{#ch4.6_th_015}"
     new "С Харуной всё в порядке? Надо бы заглянуть к ней…"
 
-translate russian strings:
     old "Is that singing? It must be coming from Haruna's room.{#ch4.6_th_016}"
     new "Это поёт? Наверное, из комнаты Харуны."
 
-translate russian strings:
     old "Since I'm here anyway, maybe I'll take a walk around the castle…{#ch4.6_th_017}"
     new "Раз уж я здесь, пожалуй, прогуляюсь по замку…"
 
-translate russian strings:
     old "….\n….\n….{#ch4.6_th_018}"
     new "….\n….\n…."
 
-translate russian strings:
     old "Your Highness…{#ch4.6_th_019}"
     new "Принцесса…"
 
-
-
-
-
-
-
-
-# ===== ch5_1 (generated by tools/gen_ch5_1_tl.py) =====
-translate russian strings:
     old "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}"
     new "После этого мы перебрались в гостиницу города и несколько дней готовились к розыску бомбиста…"
 
-translate russian strings:
     old "Louise seems fired up, but… is she really okay?{#ch5_th_002}"
     new "Луиза, похоже, вся горит желанием, но… всё ли у неё в порядке?"
 
-translate russian strings:
     old "……. ……. ….{#ch5_th_003}"
     new "… … …"
 
-translate russian strings:
     old "They're probably the ones who were chasing Haruna. If they'd watched Haruna closely, this wouldn't have…{#ch5_th_004}"
     new "Похоже, это те, кто гнался за Харуной. Если бы они присматривали за ней как следует, до этого бы не дошло…"
 
-translate russian strings:
     old "Damn! She might be being attacked right now…{#ch5_th_005}"
     new "Чёрт! Вдруг её прямо сейчас атакуют…"
 
-translate russian strings:
     old "There are too many of them. Can Louise and I really manage on our own?{#ch5_th_006}"
     new "Их слишком много. Справимся ли мы с Луизой вдвоём?"
 
-translate russian strings:
     old "Damn! She might be being attacked right now…{#ch5_th_007}"
     new "Чёрт! Вдруг её прямо сейчас атакуют…"
 
-translate russian strings:
     old "Siesta is… I sent her back to the inn, so she should be fine, right?{#ch5_th_008}"
     new "Сиеста… Её я отправил в гостиницу, так что с ней всё в порядке, да?"
 
-translate russian strings:
     old "Damn! She might be being attacked right now…{#ch5_th_009}"
     new "Чёрт! Вдруг её прямо сейчас атакуют…"
 
-translate russian strings:
     old "What do I do…{#ch5_th_010}"
     new "Что же делать…"
 
-translate russian strings:
     old "The shadow just now…?{#ch5_th_011}"
     new "Тень, которую я видел только что…?"
 
-translate russian strings:
     old "……. ……. ….{#ch5_th_012}"
     new "… … …"
 
-translate russian strings:
     old "…No doubt about it. The design is utterly out of place in this world. It's Haruna's bag.{#ch5_th_013}"
     new "…Точно. Дизайн совершенно не вписывается в этот мир. Это сумка Харуны."
 
-translate russian strings:
     old "Go for it, Haruna!{#ch5_th_014}"
     new "Держись, Харуна!"
 
-translate russian strings:
     old "I-I have to offer to help…{#ch5_th_015}"
     new "Надо-таки… протянуть руку помощи, а то…"
 
-translate russian strings:
     old "…This is hopeless. Let's come back later.{#ch5_th_016}"
     new "…Так дело не пойдёт. Надо отступить и вернуться позже."
 
-# ===== end ch5_1 =====
-
-# ===== ch5_2 (generated by tools/gen_ch5_2_tl.py) =====
-translate russian strings:
     old "We'd gone back to the inn, and Kirche had us cornered there…{#ch5_2_th_001}"
     new "Мы вернулись в гостиницу, и Кирхе нас прижала…"
 
-translate russian strings:
     old "Unable to cover it up, I ended up telling her the Queen's orders{#ch5_2_th_002}"
     new "Скрыть не вышло, и я выдал приказ королевы"
 
-translate russian strings:
     old "But this world really has changed, hasn't it. …No, wait. Maybe I'm the one who's out of place here…{#ch5_2_th_003}"
     new "Хотя… этот мир и правда совсем другой. Нет, может, это я в этом мире выгляжу нелепо…"
 
-translate russian strings:
     old "…….{#ch5_2_th_004}"
     new "……."
 
-translate russian strings:
     old "That's true, but I don't think the door will open…{#ch5_2_th_005}"
     new "Так-то оно, но, кажется, дверь не откроется…"
 
-translate russian strings:
     old "Are they rehearsing a play?{#ch5_2_th_006}"
     new "Они репетируют пьесу?"
 
-translate russian strings:
     old "Whoa, whoa… This is getting out of hand. Can we even manage a stage, for crying out loud?{#ch5_2_th_007}"
     new "Ой-ой… Кажется, дело зашло совсем не туда. Мы-то вообще можем на сцене…?"
 
-translate russian strings:
     old "…….{#ch5_2_th_008}"
     new "……."
 
-# ===== end ch5_2 =====
-
-# ===== ch5_3 (generated by tools/gen_ch5_3_tl.py) =====
-translate russian strings:
     old "…….{#ch5_3_th_001}"
     new "……."
 
-translate russian strings:
     old "This is a problem… Who should I try to persuade…?{#ch5_3_th_002}"
     new "Ну вот, засада… Кого же мне уговаривать…?"
 
-translate russian strings:
     old "Persuade Siesta{#ch5_3_th_003}"
     new "Уговорить Сиесту"
 
-translate russian strings:
     old "Persuade Louise{#ch5_3_th_004}"
     new "Уговорить Луизу"
 
-translate russian strings:
     old "Persuade Kirche{#ch5_3_th_005}"
     new "Уговорить Кирхе"
 
-translate russian strings:
     old "Good — now's my chance to make a play for it!{#ch5_3_th_006}"
     new "Отлично, если и пуститься в дело — то сейчас!"
 
-translate russian strings:
     old "The moment we step onto the stage, rehearsal starts out of nowhere{#ch5_3_th_007}"
     new "Мы вышли на сцену — и тут же начались репетиции"
 
-translate russian strings:
     old "And then the hellish special training began{#ch5_3_th_008}"
     new "А потом началась адская выучка"
 
-translate russian strings:
     old "Walking practice, then pronunciation practice{#ch5_3_th_009}"
     new "Ходьба, потом произношение"
 
-translate russian strings:
     old "It's a sight I saw often in the drama club, but I never thought I'd be the one made to do it{#ch5_3_th_010}"
     new "В театральном кружке я такое видел часто, но никогда не думал, что мне самому придётся этим заниматься"
 
-translate russian strings:
     old "Hold on. Why is a princess here?!{#ch5_3_th_011}"
     new "Подожди-ка. Почему тут принцесса?!"
 
-translate russian strings:
     old "'A friend'… I suppose she means she's incognito{#ch5_3_th_012}"
     new "«Подруга»… То есть, хочет сказать, что она инкогнито?"
 
-translate russian strings:
     old "Even so… W-what are you thinking?! Th-that princess, she…!{#ch5_3_th_013}"
     new "И всё же… Ч-чего ты думаешь?! Т-та принцесса, она…!"
 
-translate russian strings:
     old "That's hardly a cover! You could at least put a little spin on it{#ch5_3_th_014}"
     new "Это же совсем не скрывает! Надо хоть как-то извернуться"
 
-translate russian strings:
     old "Truly, is everything all right?{#ch5_3_th_015}"
     new "Хм, и правда — всё в порядке?"
 
-translate russian strings:
     old "As I thought, she really is a friend of Louise, at least…{#ch5_3_th_016}"
     new "Всё-таки она друг Луизы — это точно…"
 
-translate russian strings:
     old "Truly, is everything all right?{#ch5_3_th_017}"
     new "Хм, и правда — всё в порядке?"
 
-translate russian strings:
     old "…….{#ch5_3_th_018}"
     new "……."
 
-translate russian strings:
     old "…….{#ch5_3_th_019}"
     new "……."
 
-translate russian strings:
     old "Well, they say don't chase after those who leave, but…{#ch5_3_th_020}"
     new "Ну, «не догонять уходящих», говорят… но…"
 
-translate russian strings:
     old "This is bad…{#ch5_3_th_021}"
     new "Очень уж скверно…"
 
-translate russian strings:
     old "Sigh… what a bind. Today's practice somehow got through, but Kirche hitting her limit, of all things…{#ch5_3_th_022}"
     new "Вздох… ну и засада. Сегодняшняя репетиция кое-как обошлась, но Кирхе — на пределе, вот это да…"
 
-translate russian strings:
     old "Now, what should I do?{#ch5_3_th_023}"
     new "И что же теперь делать?"
 
-# ===== end ch5_3 =====
-
-# ===== ch5_4 (generated by tools/gen_ch5_4_tl.py) =====
-translate russian strings:
     old "Oh — Siesta and Weatherby are here.{#ch5_4_th_001}"
     new "О, Сиеста и Уэзерби здесь."
 
-translate russian strings:
     old "…R-really?{#ch5_4_th_002}"
     new "…П-правда?"
 
-translate russian strings:
     old "By the way…{#ch5_4_th_003}"
     new "Кстати…"
 
-translate russian strings:
     old "Is that really true?{#ch5_4_th_004}"
     new "Правда ли это?"
 
-translate russian strings:
     old "Weatherby-san doesn't seem like someone who would consider it all right to hand the leading role to an amateur, someone who'd be fine with such a bold thing…{#ch5_4_th_005}"
     new "Уэзерби, кажется, не из тех, кто считает допустимым такую смелую вещь, как доверить главную роль любителю…"
 
-translate russian strings:
     old "Well, fine, I guess.{#ch5_4_th_006}"
     new "Ну, ладно"
 
-translate russian strings:
     old "Oh — Tabitha's here.{#ch5_4_th_007}"
     new "О, Табита здесь."
 
-translate russian strings:
     old "…….{#ch5_4_th_008}"
     new "……."
 
-translate russian strings:
     old "She's even reading a book at a time like this…{#ch5_4_th_009}"
     new "Даже в такое время читает книгу…"
 
-translate russian strings:
     old "What book could she be reading? L-let me just peek…{#ch5_4_th_010}"
     new "Какую книгу она читает? П-попробую глянуть украдкой…"
 
-translate russian strings:
     old "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}"
     new "Мешать ей читать нехорошо… Пожалуй, лучше отступить?"
 
-translate russian strings:
     old "She's reading it with such dedication…{#ch5_4_th_012}"
     new "Как же усердно она читает…"
 
-translate russian strings:
     old "Tabitha, quietly reading a book like this… she's like a princess from some country, like a doll…{#ch5_4_th_013}"
     new "Табита, тихо читающая книгу вот так… то ли принцесса из какой-нибудь страны, то ли куколка…"
 
-translate russian strings:
     old "…I-I want to poke her cheek… It looks soft…{#ch5_4_th_014}"
     new "…Х-хочется ткнуть её в щёчку… Кажется, мягкая…"
 
-translate russian strings:
     old "Swallowed. S-slowly…{#ch5_4_th_015}"
     new "Сглотнул. М-медленно…"
 
-translate russian strings:
     old "I see — she's thinking about it in her own way, Tabitha-style.{#ch5_4_th_016}"
     new "Понятно, Табита по-своему об этом думает"
 
-translate russian strings:
     old "A-am I being encouraged?{#ch5_4_th_017}"
     new "М-меня ободряют?"
 
-translate russian strings:
     old "…Hey, partner. Aren't you being a bit too simple?"
     new "…Эй, напарник. Не слишком ли ты простодушен?"
 
-translate russian strings:
     old "Oh — Louise, the princess, and Haruna are here too.{#ch5_4_th_018}"
     new "О, Луиза и принцесса. И Харуна тоже."
 
-translate russian strings:
     old "It's gotten hard to walk away, somehow. Maybe I should retreat…{#ch5_4_th_019}"
     new "Что-то так, уйти не выходит. Свалить?"
 
-translate russian strings:
     old "Partner, say something… She's really getting down on herself?"
     new "Напарник, скажи ей что-нибудь… Она ведь и правда расстроилась?"
 
-translate russian strings:
     old "Oh — Kirche is here.{#ch5_4_th_020}"
     new "О, Кирхе здесь."
 
-translate russian strings:
     old "Guiche and Montmorency are here.{#ch5_4_th_021}"
     new "Гиш и Монмон здесь."
 
-translate russian strings:
     old "…W-what on earth is going on?{#ch5_4_th_022}"
     new "…Ч-что тут вообще происходит?"
 
-# ===== end ch5_4 =====
-
-# ===== ch5_5 (generated by tools/gen_ch5_5_tl.py) =====
-translate russian strings:
     old "Even after that, the days of practice continued.{#ch5_5_th_001}"
     new "И после этого дни репетиций продолжались."
 
-translate russian strings:
     old "The little princess's behavior on her daily visits is a mystery in itself, but it's just as mysterious that Kirche, Montmorency, and Guiche haven't come back.{#ch5_5_th_002}"
     new "Поведение малой принцессы, которая приходит к нам ежедневно, — само по себе загадка, но и то, что Кирхе, Монморанси и Гиш всё не возвращаются, тоже загадка."
 
-translate russian strings:
     old "Who knows how this will turn out…{#ch5_5_th_003}"
     new "Совсем непонятно, чем всё кончится…"
 
-translate russian strings:
     old "They're comics, though.{#ch5_5_th_004}"
     new "Хотя это манга."
 
-translate russian strings:
     old "…….{#ch5_5_th_005}"
     new "……."
 
-translate russian strings:
     old "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}"
     new "И дни подготовки и репетиций представления пролетели как один."
 
-translate russian strings:
     old "Kui kui."
     new "Куй-куй."
 
-translate russian strings:
     old "According to Tabitha, Kirche, Montmorency, and Guiche had looked into the bomb user for me.{#ch5_5_th_007}"
     new "По словам Табиты, Кирхе, Монморанси и Гиш для меня разузнали про бомбиста."
 
-# ===== end ch5_5 =====
-
-translate russian strings:
     old "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
     new "С спектакля прошло уже несколько дней. Но мы так и не нашли никаких следов бомбиста."
 
@@ -1322,7 +1422,6 @@ translate russian strings:
     old "Oh no, we're too late!{#ch6_1429_th_001}"
     new "Ах, мы опоздали!"
 
-# ===== ch6_2 provisional source port =====
     old "She's truly a queen. She sees all that just by looking at the market."
     new "Настоящая королева. Она и по одному рынку умудряется так много понять."
 
@@ -1335,15 +1434,6 @@ translate russian strings:
     old "But if I go back now, Louise will beat me to death for making her act on her honest feelings."
     new "Но если я сейчас вернусь, Луиза всё равно забьёт меня до смерти за то, что поддалась своим искренним чувствам."
 
-
-
-
-
-
-
-
-
-# ===== ch6_3 Henrietta night date (source chapter_07 scenes 1164-1168) =====
     old "Ugh! Being stared at by the princess with such a look… the guilt really gets to me!"
     new "Ай! Когда принцесса так на меня смотрит — меня так и мучает совесть!"
 
@@ -1356,27 +1446,15 @@ translate russian strings:
     old "Even while saying that, her eyes won't leave the rings on display. It's in places like these that the princess is still just a girl."
     new "Хотя при этом её взгляд не отводит от расставленных колец. Видно, и принцесса — просто девушка."
 
-
-# ===== ch7_1 (generated by tools/gen_ch7_1_tl.py) =====
-# часть 1 главы 7 (сцены 375-388)
-translate russian strings:
     old "The Princess is the one who brought up going to see the town, so there's no way I could have stopped her.{#ch7_th_375a}"
     new "Ведь это принцесса сама заговорила о прогулке по городу. Как я мог её остановить?"
 
     old "Not that saying it would make her accept it — I know that too… Sigh.{#ch7_th_375b}"
     new "Хотя я и так знаю: на это она всё равно не согласится… Эх-х."
 
-
-
-# ===== ch7_2 (generated by tools/gen_ch7_2_tl.py) =====
-# часть 2 главы 7 (сцены 389-399)
-translate russian strings:
     old "…! That voice… could it be?{#ch7.2_th_395a}"
     new "…! Этот голос… неужели?"
 
-
-# ===== ch7_3 (generated by tools/gen_ch7_3_tl.py) =====
-# chast 3 glavy 7 (сцены 400-404, 1169-1173)
-translate russian strings:
     old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     new "Принцесса… для той, что всё воспринимает всерьёз, такие минуты, наверное, проходят тем тяжелее…"
+

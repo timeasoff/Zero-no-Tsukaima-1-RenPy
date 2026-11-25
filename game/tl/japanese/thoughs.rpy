@@ -1,4 +1,245 @@
 translate japanese strings:
+
+    old "Who should I go see tonight…?{#ch5_10_th_001}"
+    new "（今夜……誰に会おう……）"
+
+    old "What kind of photo could it be?{#ch5_11_th_001}"
+    new "どんな写真なんだろう？"
+
+    old "…That would make me really jealous.{#ch5_11_th_002}"
+    new "……恋人の写真だったら、嫉妬するな。"
+
+    old "…As if that could be it!{#ch5_11_th_003}"
+    new "……そんなわけないだろ！"
+
+    old "I-it is true… She kept a picture of me in her bag.{#ch5_11_th_004}"
+    new "本当だ……。春奈は俺の写真をバッグに入れていた。"
+
+    old "Whoa… It did not bother me before, but now that I have noticed it… I am getting embarrassed.{#ch5_11_th_005}"
+    new "うわ……。前は気にならなかったけど、気づいてみると……恥ずかしくなってきた。"
+
+    old "…Come on. Why is the princess wearing the queen's formal dress in a room like this?!{#ch5_11_th_006}"
+    new "……っていうか、なんでこんな部屋でお姫さまが女王の正装を着てるんだ！？"
+
+    old "…That is right. Once the play is over, the princess has to return to the castle.{#ch5_11_th_007}"
+    new "……そうだ。劇が終われば、お姫さまは城へ帰らなきゃならない。"
+
+    old "Maybe the time she spent onstage was what she treasured most.{#ch5_11_th_008}"
+    new "舞台に立っていた時間が、姫にとって一番大切だったのかもしれない。"
+
+    old "……… …… …{#ch5_11_th_009}"
+    new "……… …… …"
+
+    old "I should not have refused here, should I?{#ch5_11_th_010}"
+    new "ここは断っちゃいけなかったんだよな？"
+
+    old "Hah… practice is off today, isn't it?{#ch5.6_th_001}"
+    new "（はあ、今日は練習が休みか）"
+
+    old "Weatherby-san said that tomorrow the final casting will finally be announced...{#ch5.6_th_002}"
+    new "（明日にはいよいよ役柄の最終発表をするって\\n　ウェザリーさんはいってたけど……）"
+
+    old "I wonder how it's going to turn out? Really...{#ch5.6_th_003}"
+    new "（どうなるんだろうな？\\n　本当に……）"
+
+    old "It's a rare day off... what should I do?{#ch5.6_th_004}"
+    new "（せっかくの休みだけど、どうしよ？）"
+
+    old "Kirche and Haruna are rehearsing the play.{#ch5.6_th_005}"
+    new "（キュルケとハルナが劇の練習をしてるな）"
+
+    old "They're practicing with such enthusiasm, it's something I wouldn't have imagined.{#ch5.6_th_006}"
+    new "（ずいぶん熱心に練習をしてるな。\\n　前からは考えられないくらいだ）"
+
+    old "Huh? Louise and Guiche together? That's rare.{#ch5.6_th_007}"
+    new "（あれっ？\\n　ルイズとギーシュとは珍しい組み合わせだな）"
+
+    old "Could it be that Guiche... is hitting on Louise?!{#ch5.6_th_008}"
+    new "（まさかギーシュのやつ！\\n　ルイズに色目でも使ってるのか！？）"
+
+    old "Eat this, Guiche!{#ch5.6_th_009}"
+    new "（喰らえ、ギーシュ！）"
+
+    old "Hehehe. Heaven's punishment succeeded! Now for the second shot...{#ch5.6_th_010}"
+    new "（ふふふ。\\n　天誅成功！\\n　続いて第２弾を……）"
+
+    old "Huh? Siesta and Montmon... what a rare combination.{#ch5.6_th_011}"
+    new "（あれっ？\\n　シエスタとモンモンって……。\\n　珍しい組み合わせもあったもんだな）"
+
+    old "Even rare things happen.{#ch5.6_th_012}"
+    new "（珍しいこともあるもんだな）"
+
+    old "Huh? Tabitha and the princess are here. The princess looks quite troubled...{#ch5.6_th_013}"
+    new "（あれ、タバサと、お姫さまがいる。\\n　ずいぶんお姫さまが困ってる\\n　みたいだけど……）"
+
+    old "…….{#ch5.6_th_014}"
+    new "……。"
+
+    old "W-what's going on. This awkward atmosphere!{#ch5.6_th_015}"
+    new "（な、なんだよ。\\n　この気まずい雰囲気は！）"
+
+    old "…….{#ch5.6_th_016}"
+    new "……。"
+
+    old "W-was that too sudden?{#ch5.6_th_017}"
+    new "（い、いきなりそれか？）"
+
+    old "…….{#ch5.6_th_018}"
+    new "……。"
+
+    old "What a problem. What should I talk about?{#ch5.6_th_019}"
+    new "（困ったなぁ。\\n　何の話題を話そう）"
+
+    old "She seems happy. Can't put it into words, can she?{#ch5.6_th_020}"
+    new "（なんだか、うれしそうだな。\\n　言葉にできないってやつかな？）"
+
+    old "………. ……. ….{#ch5.6_th_021}"
+    new "………。\\n……。\\n…。"
+
+    old "And at last, the day of the casting announcement had arrived.{#ch5.7_th_001}"
+    new "（そして、ついに役柄の発表の日が来た）"
+
+    old "…….{#ch5.7_th_002}"
+    new "……。"
+
+    old "…….{#ch5.7_th_003}"
+    new "……。"
+
+    old "……… …… …{#ch5.7_th_004}"
+    new "………。 ……。 …。"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.7_th_005}"
+    new "（そして、舞台の幕が開いた。 　滞りなく舞台が進み、 　そしてクライマックスへとなだれこんだ）"
+
+    old "……… …… …{#ch5.7_th_006}"
+    new "………。 ……。 …。"
+
+    old "What am I supposed to say to that...{#ch5.7_th_007}"
+    new "（思っちゃったって言われても……）"
+
+    old "……… …… …{#ch5.7_th_008}"
+    new "………。 ……。 …。"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.7_th_009}"
+    new "（そして、舞台の幕が開いた。 　滞りなく舞台が進み、 　そしてクライマックスへとなだれこんだ）"
+
+    old "……… …… …{#ch5.7_th_010}"
+    new "………。 ……。 …。"
+
+    old "What am I supposed to say to that...{#ch5.7_th_011}"
+    new "（思っちゃったって言われても……）"
+
+    old "……… …… …{#ch5.8_th_001}"
+    new "………。……。…。"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_002}"
+    new "（そして、舞台の幕が開いた。滞りなく舞台が進み、そしてクライマックスへとなだれこんだ）"
+
+    old "What am I supposed to say to that…{#ch5.8_th_003}"
+    new "（思っちゃったって言われても……）"
+
+    old "Really?!{#ch5.8_th_005}"
+    new "（本当か！？）"
+
+    old "……… …… …{#ch5.8_th_006}"
+    new "………。……。…。"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_007}"
+    new "（そして、舞台の幕が開いた。滞りなく舞台が進み、そしてクライマックスへとなだれこんだ）"
+
+    old "…….{#ch5_8_th_008}"
+    new "………。……。…。"
+
+    old "…….{#ch5_8_th_009}"
+    new "……。"
+
+    old "What am I supposed to say to that…{#ch5.8_th_010}"
+    new "（初めて見たって言われても……）"
+
+    old "…….{#ch5_8_th_011}"
+    new "……。"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1154_9}"
+    new "（そして、舞台の幕が開いた。滞りなく舞台が進み、そしてクライマックスへとなだれこんだ）"
+
+    old "What am I supposed to say to that…{#ch5_9_s1154_42}"
+    new "（思っちゃったって言われても……）"
+
+    old "A reigning queen playing a princess? No matter how you look at it, that cannot be right.{#ch5_9_s1159_55}"
+    new "（おい、現役の女王様が、王女を演ずるって、どう考えても駄目だろ）"
+
+    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1159_65}"
+    new "（そして、舞台の幕が開いた。滞りなく舞台が進み、そしてクライマックスへとなだれこんだ）"
+
+    old "…Perhaps this play is too cruel for a princess.{#ch5_9_s1159_73}"
+    new "（……この劇は、もしかしたらお姫さまには酷すぎるんじゃないのか？）"
+
+    old "What am I supposed to say to that…{#ch5_9_s1159_103}"
+    new "（でしたよって言われても……）"
+
+    old "……… …… …{#ch5_9_s1154_8}"
+    new "………。……。…。"
+
+    old "……… …… …{#ch5_9_s1154_37}"
+    new "………。……。…。"
+
+    old "……… …… …{#ch5_9_s1159_64}"
+    new "………。……。…。"
+
+    old "……… …… …{#ch5_9_s1159_94}"
+    new "………。……。…。"
+
+    old "(W-what should I do? / What am I supposed to do if she cries?){#ch8_th_409a}"
+    new "（ど、どうしよう。 / 女の子が泣いちゃったら、 / 一体どうすればいいんだ？）"
+
+    old "(Princess, what's wrong? / Why are you so red in the face…){#ch8_th_412a}"
+    new "（お姫さま、どうしたんだ？ / あんなに顔を真っ赤にして……）"
+
+    old "(Now, just when I thought she was pressing in on me, a warm soft sensation… Her lips…!?)"
+    new "（今、詰め寄られたかと思ったら、暖かくて柔らかい感触が……。お姫さまの唇が……っ！）"
+
+    old "(I can't tell anyone about Void Magic…)"
+    new "（虚無のことは誰にも言えないからな……）"
+
+    old "(Weatherby doesn't seem to understand the power of the Void very well yet. / There's still an opening…){#ch8_3_thought_5}"
+    new "（ウェザリーは、まだ虚無の力について / あまりよく分かっていないみたいだ。 / まだ、隙はある……）"
+
+    old "(A village? / So the village Weatherby was born in passed down this technique?){#ch8_3_thought_6}"
+    new "（村？ / ウェザリーの生まれた村が、 / この技を伝えていたのか？）"
+
+    old "(Right, Void magic really drains mental energy like crazy, doesn't it…){#ch8_3_thought_7}"
+    new "（そっか、虚無の魔法は、 / 精神力をめちゃくちゃ消費するんだっけ……）"
+
+    old "(Wait! / Is this Louise's trap?){#ch9_s_008}"
+    new "（はっ！ /　これはルイズの罠か！）"
+
+    old "(That magic… showing me an illusion of the Princess, / and here I jump at her, / and she punishes me?!){#ch9_s_009}"
+    new "（例の魔法で、お姫さまの幻を俺に見せて、 /　ここで俺が飛びついたところで / お仕置きって罠！！？）"
+
+    old "(Wah!? / Why out of all people, Guiche / is in such a place!){#ch9_s_022}"
+    new "（うわー！？ /　なんでよりによってギーシュが /　こんなところにー！）"
+
+    old "(In the end, the next morning we were found, / and I received / Louise's hellish punishment.){#ch9_s_038}"
+    new "（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）"
+
+    old "(Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.){#ch9_s_039}"
+    new "（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）"
+
+    old "(Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.){#ch9_s_049}"
+    new "（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）"
+
+    old "(And Akina never appeared again…) {#ch9_s_050}"
+    new "（それから、アキナが再び現れることも /　なくなり……）"
+
+    old "(The incident ended without Haruna / knowing anything at all.){#ch9_s_051}"
+    new "（春奈は何もしらないまま事件は終わること /　になった）"
+
+    old "(What in the world is this soft thing…) {#ch9_s_056}"
+    new "（このやわらかいものは一体……）"
+
+    old "(Screw it, if it's come to this…) {#ch9_s_057}"
+    new "（ええい、こうなったら……）"
+
     old "My name is Hiraga Saito. I was supposed to be just an ordinary high school student... or so I thought."
     new "（俺の名前は『平賀　才人』。　平凡な高校生……だったはずなのに）"
 
@@ -37,7 +278,7 @@ translate japanese strings:
 
     old "Jeez... She's got such a cute look going for her. If only her personality had even a tiny bit of that same charm, I wouldn't have a single complaint..."
     new "(ったく、せっかく外見は可愛いんだから、 性格がもうちょっとだけでも 可愛げがあれば文句ないんだけどなあ)"
-    
+
     old "Montmorency is Louise's classmate. She specializes in water magic. Her nickname is \"Montmorency the Fragrance.\""
     new "(モンモランシーは、ルイズのクラスメイト。 水の系統の魔法が得意。 二つ名は「香水のモンモランシー」)"
 
@@ -52,7 +293,7 @@ translate japanese strings:
 
     old "This is Derflinger. As you can see, a talking sword. Well, he's my partner, I guess."
     new "(こいつは『デルフリンガー』。 見た通り、しゃべる剣。 まぁ、俺の相棒だな)"
-    
+
     old "It's good that he told me I'm the legendary familiar 'Gandálfr', but he just won't give me any details."
     new "(俺が伝説の使い魔-『ガンダールヴ』 だと教えてくれたのはいいけど、 どうにも詳しいことを教えてくれない)"
 
@@ -161,7 +402,7 @@ translate japanese strings:
     old "Kirche and Tabitha are Louise's classmates, having arrived as exchange students from Germania and Gallia, respectively."
     new "(キュルケはゲルマニア、タバサはガリアから の留学生で、ルイズのクラスメイトだ)"
 
-    old  "Kirche excels in the fire element of magic. She is known as 'Kirche the Ardent'."
+    old "Kirche excels in the fire element of magic. She is known as 'Kirche the Ardent'."
     new "(キュルケは、火の系統の魔法が得意。 二つ名は「微熱のキュルケ」)"
 
     old "She and Louise are simply on bad terms because of some ongoing friction over family lineage or place of origin."
@@ -218,7 +459,6 @@ translate japanese strings:
     old "What are you talking about...?"
     new "(何をだよ......)"
 
-    #kormeshka_event
     old "I don't really understand it, but... I guess I should stay on her good side for now."
     new "(なんかよく分かんないけど...... ここはご機嫌とっとくべきだよな)"
 
@@ -237,7 +477,7 @@ translate japanese strings:
     old "It is stew, right...? Why me?"
     new "(シチューだよな......。 どうして俺に?)"
 
-    old "I have no idea what she's scheming, but... it's best not to cross her." 
+    old "I have no idea what she's scheming, but... it's best not to cross her."
     new "(何たくらんでるのか知らないけど......、 逆らわない方が身のためだよな)"
 
     old "Why is she getting so mad anyway, she's such a weirdo..."
@@ -263,7 +503,7 @@ translate japanese strings:
 
     old "Looks like I don't know anyone here."
     new "(知り合いは誰もいないみたいだな)"
-    
+
     old "Then again, I don't really have any business here. I suppose I should just head back."
     new "(まぁ、何をするわけでもないし、 とりあえず、帰りますか)"
 
@@ -278,7 +518,6 @@ translate japanese strings:
 
     old "Huh, why are you two agreeing all of a sudden?!"
     new "(ええっ、なんでそこで意気投合しちゃうの?)"
-translate japanese strings:
 
     old "Can't be helped, I guess... Putting Siesta's bed into Louise's room made it two beds, and that's fine, but..."
     new "しょうがないよな……。　ルイズの部屋にシエスタのベッドを入れて　２つのベッドになったのはいいけど……"
@@ -300,9 +539,6 @@ translate japanese strings:
 
     old "Honestly, minding other people's eyes... What's wrong with Louise today?"
     new "まったく、他人の目を気にするなんて、　今日のルイズはどうしちゃったんだ？"
-
-
-translate japanese strings:
 
     old "But for me, this class is boring. Hearing it won't make me able to use magic anyway."
     new "（でも、俺にとっては退屈な授業なんだよなあ。　聞いたからって、魔法が使えるようになる　わけじゃないし）"
@@ -345,8 +581,6 @@ translate japanese strings:
 
     old "Quietly... quietly..."
     new "（こっそり……。　こっそり……と）"
-
-translate japanese strings:
 
     old "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!"
     new "（ルイズのやつ、「虚無」のことは他人に　喋っちゃいけないって女王様に　言われてるの忘れてる！）"
@@ -392,8 +626,6 @@ translate japanese strings:
 
     old "If I get praised so openly, I'll get embarrassed."
     new "（あんまりべた褒めされると、照れるなあ）"
-
-    # ---- ch2.5 location block (сцены 1266–1280) ----
 
     old "She's reading a book completely normally. Like that commotion earlier never even happened."
     new "（なんか、ごく普通に本を読んでるな。　さっきの騒ぎなんて、　まるでなかったみたいだ）"
@@ -470,9 +702,6 @@ translate japanese strings:
     old "Well then. I said all that, but where did Louise run off to?"
     new "（さあて、と。　ああは言ったものの、　ルイズのやつ、どこに行ったもんだか）"
 
-
-translate japanese strings:
-
     old "Where did those two go? Louise I'd expect, but for Siesta to be gone too..."
     new "（いったい、２人ともどこに行ったんだ？　ルイズならまだしも、シエスタも　戻ってこないなんて……）"
 
@@ -502,8 +731,6 @@ translate japanese strings:
 
     old "Well then... what should I do now? Maybe I'll invite someone and go somewhere."
     new "（さて……これからどうしよう。　誰かを誘って、どっかに行こうか）"
-
-translate japanese strings:
 
     old "Whew... Louise has it rough too, in her own way. I really do admire that grit of hers."
     new "（はあ……ルイズも、いろいろ苦労して　るんだなぁ。　その根性には感心するわ、本当）"
@@ -543,9 +770,6 @@ translate japanese strings:
 
     old "...{#ch2.7_th1046b}"
     new "……。"
-
-
-translate japanese strings:
 
     old "...{#ch2.8_th1048}"
     new "……。"
@@ -588,7 +812,6 @@ translate japanese strings:
 
     old "Monmon said the very same thing, and then blabbed everything..."
     new "（モンモンも同じことを言って、　べらべらしゃべってたんだが……）"
-
 
     old "She's trying to get me to admit I'm not really sick…"
     new "（この人、私が病気じゃないこと白状させようとしてるのね……）"
@@ -655,6 +878,7 @@ translate japanese strings:
 
     old "She looks like she wants to say something — what should I do…"
     new "（何か言いたげな様子なんだけど、　どうしたもんかなぁ？）"
+
     old "W-what's with those pitying looks…{#ch3.6_th_190a}"
     new "（な、何だその人を哀れ見るような目は…）"
 
@@ -877,9 +1101,6 @@ translate japanese strings:
     old "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
     new "（まぁ、何をするわけでもないし、　とりあえず、移動しますか）"
 
-
-translate japanese strings:
-
     old "The appointed time had come, and we set foot in the palace where the princess awaited us."
     new "（集合時間になったので、　俺達はお姫さまの待つ宮殿へと　足を踏み入れた）"
 
@@ -900,421 +1121,301 @@ translate japanese strings:
 
     old "Suddenly, a loud explosion was heard."
     new "（突然、激しい爆発音が聞こえてきた）"
-translate japanese strings:
+
     old "….\n….\n….{#ch4.6_th_001}"
     new "………。　……。　…。"
 
-translate japanese strings:
     old "In the end, we missed catching the Bomb User by just one step.{#ch4.6_th_002}"
     new "（結局、あと一歩の所で俺達は、　爆弾使いを捕まえることができなかった）"
 
-translate japanese strings:
     old "What's with Louise? She's acting all hesitant for some reason.{#ch4.6_th_003}"
     new "（なんだぁ、ルイズのやつ？　やけにモジモジしやがって）"
 
-translate japanese strings:
     old "Louise and I reported to the princess that we had let the Bomb User escape.{#ch4.6_th_004}"
     new "（俺とルイズは、爆弾使いを取り逃がしたことを　お姫さまに報告した）"
 
-translate japanese strings:
     old "Does this mean I'll be ogling Haruna in her maid outfit every day!?{#ch4.6_th_005}"
     new "（これはもしや、春奈のメイド服姿が毎日　おがめる事になるのではっ！？）"
 
-translate japanese strings:
     old "Let me imagine it… Haruna in a maid outfit!!{#ch4.6_th_006}"
     new "（想像してみよう……。　春奈のメイド服姿をっ！！）"
 
-translate japanese strings:
     old "….{#ch4.6_th_007}"
     new "………。"
 
-translate japanese strings:
     old "A lot happened today, huh.{#ch4.6_th_008}"
     new "（今日は色々あったなぁ）"
 
-translate japanese strings:
     old "Meeting the princess. Fighting the Bomb User…{#ch4.6_th_009}"
     new "（お姫さまとの対面。　爆弾使いとの戦闘……）"
 
-translate japanese strings:
     old "Well, at least Haruna's matter is settled, so that's something.{#ch4.6_th_010}"
     new "（まぁ、春奈のことが　解決しただけでも良しとするか）"
 
-translate japanese strings:
     old "Huh? Where did everyone go? Maybe I should go out for a bit.{#ch4.6_th_011}"
     new "（あれ？　みんなどこに行ったんだろう。　ちょっと出歩いてみるとしますか）"
 
-translate japanese strings:
     old "Where did Louise go…? Maybe I should go look for her.{#ch4.6_th_012}"
     new "（ルイズはどこに行ったんだろう……。　ちょっと探してみるか）"
 
-translate japanese strings:
     old "I wonder how Siesta is doing…? Maybe I should go check on her.{#ch4.6_th_013}"
     new "（シエスタはどうしてるかな……。　ちょっと様子を見に行くか）"
 
-translate japanese strings:
     old "I think she's exaggerating… but those earnest eyes really do cut deep.{#ch4.6_th_014}"
     new "（それは買いかぶりだと思うんだけどな……。　でも、この純粋な視線が痛い）"
 
-translate japanese strings:
     old "Is Haruna all right? Maybe I should go check on her…{#ch4.6_th_015}"
     new "（春奈は大丈夫かな？　ちょっと様子を見てみるか……）"
 
-translate japanese strings:
     old "Is that singing? It must be coming from Haruna's room.{#ch4.6_th_016}"
     new "（これは歌声？　春奈の部屋からだよな）"
 
-translate japanese strings:
     old "Since I'm here anyway, maybe I'll take a walk around the castle…{#ch4.6_th_017}"
     new "（せっかくだから、お城の中でも　歩いてみるか……）"
 
-translate japanese strings:
     old "….\n….\n….{#ch4.6_th_018}"
     new "………。　……。　…。"
 
-translate japanese strings:
     old "Your Highness…{#ch4.6_th_019}"
     new "（お姫さま……）"
 
-
-
-
-
-
-
-
-# ===== ch5_1 (generated by tools/gen_ch5_1_tl.py) =====
-translate japanese strings:
     old "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}"
     new "（あれから、街の宿に拠点を移した俺たちは、　爆弾使いの調査の準備に数日追われることに　なった……）"
 
-translate japanese strings:
     old "Louise seems fired up, but… is she really okay?{#ch5_th_002}"
     new "（ルイズは張り切っているみたいだけど、　大丈夫かなぁ……）"
 
-translate japanese strings:
     old "……. ……. ….{#ch5_th_003}"
     new "………。　……。　…。"
 
-translate japanese strings:
     old "They're probably the ones who were chasing Haruna. If they'd watched Haruna closely, this wouldn't have…{#ch5_th_004}"
     new "（たぶん、春奈を追いかけていた連中だよな。　ちゃんと春奈のことを見ていれば、　こんなことには……）"
 
-translate japanese strings:
     old "Damn! She might be being attacked right now…{#ch5_th_005}"
     new "（くそっ！　もしかしたら、春奈が襲われてる　かもしれないのに……）"
 
-translate japanese strings:
     old "There are too many of them. Can Louise and I really manage on our own?{#ch5_th_006}"
     new "（相手が多すぎる。　俺とルイズだけでなんとかなるのか？）"
 
-translate japanese strings:
     old "Damn! She might be being attacked right now…{#ch5_th_007}"
     new "（くそっ！　もしかしたら、春奈が襲われてる　かもしれないのに……）"
 
-translate japanese strings:
     old "Siesta is… I sent her back to the inn, so she should be fine, right?{#ch5_th_008}"
     new "（シエスタは……。　宿に戻ってもらってるから、大丈夫だよな）"
 
-translate japanese strings:
     old "Damn! She might be being attacked right now…{#ch5_th_009}"
     new "（くそっ！　もしかしたら、春奈が襲われてる　かもしれないのに……）"
 
-translate japanese strings:
     old "What do I do…{#ch5_th_010}"
     new "（どうする……）"
 
-translate japanese strings:
     old "The shadow just now…?{#ch5_th_011}"
     new "（い、いまの影は？）"
 
-translate japanese strings:
     old "……. ……. ….{#ch5_th_012}"
     new "………。　……。　…。"
 
-translate japanese strings:
     old "…No doubt about it. The design is utterly out of place in this world. It's Haruna's bag.{#ch5_th_013}"
     new "（……ま、間違いない。　この世界では違和感ありまくりのデザイン。　春奈のバックだ）"
 
-translate japanese strings:
     old "Go for it, Haruna!{#ch5_th_014}"
     new "（頑張れ、春奈！）"
 
-translate japanese strings:
     old "I-I have to offer to help…{#ch5_th_015}"
     new "（た、助け舟をださないと……）"
 
-translate japanese strings:
     old "…This is hopeless. Let's come back later.{#ch5_th_016}"
     new "（……ダメだこりゃ。　一度出直そう）"
 
-# ===== end ch5_1 =====
-
-# ===== ch5_2 (generated by tools/gen_ch5_2_tl.py) =====
-translate japanese strings:
     old "We'd gone back to the inn, and Kirche had us cornered there…{#ch5_2_th_001}"
     new "（宿に戻った俺達は、キュルケ達に　問い詰められて……）"
 
-translate japanese strings:
     old "Unable to cover it up, I ended up telling her the Queen's orders{#ch5_2_th_002}"
     new "（ごまかすことができなくった俺は、　女王様からの指令を教えてしまった）"
 
-translate japanese strings:
     old "But this world really has changed, hasn't it. …No, wait. Maybe I'm the one who's out of place here…{#ch5_2_th_003}"
     new "（しかし、この世界は本当に変わってるよな。　いや、俺のほうがこの世界では非常識　なのか……）"
 
-translate japanese strings:
     old "…….{#ch5_2_th_004}"
     new "……。"
 
-translate japanese strings:
     old "That's true, but I don't think the door will open…{#ch5_2_th_005}"
     new "（そりゃそうなんだけど、　鍵が開かないと思うんだけど……）"
 
-translate japanese strings:
     old "Are they rehearsing a play?{#ch5_2_th_006}"
     new "（芝居の練習をしてるのか？）"
 
-translate japanese strings:
     old "Whoa, whoa… This is getting out of hand. Can we even manage a stage, for crying out loud?{#ch5_2_th_007}"
     new "（おいおい……。　なんだかとんでもないことになったぞ。　できるのか、舞台なんて）"
 
-translate japanese strings:
     old "…….{#ch5_2_th_008}"
     new "……。"
 
-# ===== end ch5_2 =====
-
-# ===== ch5_3 (generated by tools/gen_ch5_3_tl.py) =====
-translate japanese strings:
     old "…….{#ch5_3_th_001}"
     new "……。"
 
-translate japanese strings:
     old "This is a problem… Who should I try to persuade…?{#ch5_3_th_002}"
     new "（こりゃ、困ったな。　誰から説得すればいいんだろう……）"
 
-translate japanese strings:
     old "Persuade Siesta{#ch5_3_th_003}"
     new "（シエスタを説得するか）"
 
-translate japanese strings:
     old "Persuade Louise{#ch5_3_th_004}"
     new "（ルイズを説得するか）"
 
-translate japanese strings:
     old "Persuade Kirche{#ch5_3_th_005}"
     new "（キュルケを説得するか）"
 
-translate japanese strings:
     old "Good — now's my chance to make a play for it!{#ch5_3_th_006}"
     new "（よし、たたみかけるなら今だ！）"
 
-translate japanese strings:
     old "The moment we step onto the stage, rehearsal starts out of nowhere{#ch5_3_th_007}"
     new "（俺達が舞台に上がると、　いきなり練習が始まった）"
 
-translate japanese strings:
     old "And then the hellish special training began{#ch5_3_th_008}"
     new "（それから、血のでるような特訓が始まった）"
 
-translate japanese strings:
     old "Walking practice, then pronunciation practice{#ch5_3_th_009}"
     new "（歩き方の練習に発音練習）"
 
-translate japanese strings:
     old "It's a sight I saw often in the drama club, but I never thought I'd be the one made to do it{#ch5_3_th_010}"
     new "（演劇部でよく見た光景だけど。　まさか、自分がやらされるとは思っても　みなかったな）"
 
-translate japanese strings:
     old "Hold on. Why is a princess here?!{#ch5_3_th_011}"
     new "（ちょっと待て。　なんで、お姫さまがここに来てるんだよ！）"
 
-translate japanese strings:
     old "'A friend'… I suppose she means she's incognito{#ch5_3_th_012}"
     new "（『お友達』って……。　つまり、お忍びだって言いたいのか）"
 
-translate japanese strings:
     old "Even so… W-what are you thinking?! Th-that princess, she…!{#ch5_3_th_013}"
     new "（それにしたって……。　な、なに考えてるんだよ！　あの、お姫さまは！）"
 
-translate japanese strings:
     old "That's hardly a cover! You could at least put a little spin on it{#ch5_3_th_014}"
     new "（それってバレバレだろ！　もう少しひねれっつーの）"
 
-translate japanese strings:
     old "Truly, is everything all right?{#ch5_3_th_015}"
     new "（ほ、本当に大丈夫なのか？）"
 
-translate japanese strings:
     old "As I thought, she really is a friend of Louise, at least…{#ch5_3_th_016}"
     new "（やっぱり、この人はルイズの友達なだけは　あるよ……）"
 
-translate japanese strings:
     old "Truly, is everything all right?{#ch5_3_th_017}"
     new "（ほ、本当に大丈夫なのかよ？）"
 
-translate japanese strings:
     old "…….{#ch5_3_th_018}"
     new "……。"
 
-translate japanese strings:
     old "…….{#ch5_3_th_019}"
     new "……。"
 
-translate japanese strings:
     old "Well, they say don't chase after those who leave, but…{#ch5_3_th_020}"
     new "（さ、去るものは追わずというけど……）"
 
-translate japanese strings:
     old "This is bad…{#ch5_3_th_021}"
     new "（ヤバイよなあ……）"
 
-translate japanese strings:
     old "Sigh… what a bind. Today's practice somehow got through, but Kirche hitting her limit, of all things…{#ch5_3_th_022}"
     new "（はぁ……困ったなぁ。　今日の練習はなんとか終わったけど、　キュルケが限界とは……）"
 
-translate japanese strings:
     old "Now, what should I do?{#ch5_3_th_023}"
     new "（さて、どうしようかな？）"
 
-# ===== end ch5_3 =====
-
-# ===== ch5_4 (generated by tools/gen_ch5_4_tl.py) =====
-translate japanese strings:
     old "Oh — Siesta and Weatherby are here.{#ch5_4_th_001}"
     new "（あれ、シエスタとウェザリーがいる）"
 
-translate japanese strings:
     old "…R-really?{#ch5_4_th_002}"
     new "（……マ、マジ？）"
 
-translate japanese strings:
     old "By the way…{#ch5_4_th_003}"
     new "（そういえば……）"
 
-translate japanese strings:
     old "Is that really true?{#ch5_4_th_004}"
     new "（それって本当かな？）"
 
-translate japanese strings:
     old "Weatherby-san doesn't seem like someone who would consider it all right to hand the leading role to an amateur, someone who'd be fine with such a bold thing…{#ch5_4_th_005}"
     new "（ウェザリーさんは素人に主役を任せるような、　そんなアバウトな事をよしとする人には　見えないんだけど……）"
 
-translate japanese strings:
     old "Well, fine, I guess.{#ch5_4_th_006}"
     new "（まぁ、いいか）"
 
-translate japanese strings:
     old "Oh — Tabitha's here.{#ch5_4_th_007}"
     new "（あれ、タバサがいる）"
 
-translate japanese strings:
     old "…….{#ch5_4_th_008}"
     new "……。"
 
-translate japanese strings:
     old "She's even reading a book at a time like this…{#ch5_4_th_009}"
     new "（こんなときにも本を読んでるのか……）"
 
-translate japanese strings:
     old "What book could she be reading? L-let me just peek…{#ch5_4_th_010}"
     new "（どんな本を読んでるんだろう？　そ、そぉっと覗いてみて……）"
 
-translate japanese strings:
     old "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}"
     new "（読書の邪魔をしたら悪いな……。　こりゃ撤退したほうがいいかな？）"
 
-translate japanese strings:
     old "She's reading it with such dedication…{#ch5_4_th_012}"
     new "（ずいぶんと熱心に読んでるなぁ……）"
 
-translate japanese strings:
     old "Tabitha, quietly reading a book like this… she's like a princess from some country, like a doll…{#ch5_4_th_013}"
     new "（こうして静かに本を読んでるタバサって、　どこかの国のお姫さまみたいというか、　お人形さんみたいで……）"
 
-translate japanese strings:
     old "…I-I want to poke her cheek… It looks soft…{#ch5_4_th_014}"
     new "（……ほ、頬っぺたとかつついてみたく　なるよな。　や、柔らかそうで……）"
 
-translate japanese strings:
     old "Swallowed. S-slowly…{#ch5_4_th_015}"
     new "（ゴクン。　そ、そおっと……）"
 
-translate japanese strings:
     old "I see — she's thinking about it in her own way, Tabitha-style.{#ch5_4_th_016}"
     new "（そうか、タバサなりに考えてくれてるんだ）"
 
-translate japanese strings:
     old "A-am I being encouraged?{#ch5_4_th_017}"
     new "（は、励まされてる？）"
 
-translate japanese strings:
     old "…Hey, partner. Aren't you being a bit too simple?"
     new "（……あ、相棒。　ちと、単純すぎねーか？）"
 
-translate japanese strings:
     old "Oh — Louise, the princess, and Haruna are here too.{#ch5_4_th_018}"
     new "（あ、ルイズとお姫さま。　春奈もいる）"
 
-translate japanese strings:
     old "It's gotten hard to walk away, somehow. Maybe I should retreat…{#ch5_4_th_019}"
     new "（なんか、出て行きにくくなっちゃったな。　退散するか……）"
 
-translate japanese strings:
     old "Partner, say something… She's really getting down on herself?"
     new "（相棒、何か言ってやれ……。　何か本気で落ち込んでるぞ？）"
 
-translate japanese strings:
     old "Oh — Kirche is here.{#ch5_4_th_020}"
     new "（あれ、キュルケがいる）"
 
-translate japanese strings:
     old "Guiche and Montmorency are here.{#ch5_4_th_021}"
     new "（ギーシュとモンモンがいる）"
 
-translate japanese strings:
     old "…W-what on earth is going on?{#ch5_4_th_022}"
     new "（……な、何がどうなってるんだか？）"
 
-# ===== end ch5_4 =====
-
-# ===== ch5_5 (generated by tools/gen_ch5_5_tl.py) =====
-translate japanese strings:
     old "Even after that, the days of practice continued.{#ch5_5_th_001}"
     new "（それからも練習の日々は続いた）"
 
-translate japanese strings:
     old "The little princess's behavior on her daily visits is a mystery in itself, but it's just as mysterious that Kirche, Montmorency, and Guiche haven't come back.{#ch5_5_th_002}"
     new "（毎日通ってくるお姫さまの行動も謎だが、　相変わらず、キュルケ、モンモランシー、　ギーシュが戻ってこないのも謎だな）"
 
-translate japanese strings:
     old "Who knows how this will turn out…{#ch5_5_th_003}"
     new "（まったく、どうなることやら……）"
 
-translate japanese strings:
     old "They're comics, though.{#ch5_5_th_004}"
     new "（マンガだけどな）"
 
-translate japanese strings:
     old "…….{#ch5_5_th_005}"
     new "……。"
 
-translate japanese strings:
     old "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}"
     new "（そして、公演の準備と稽古にあけくれる　日々は瞬く間に過ぎていった）"
 
-translate japanese strings:
     old "Kui kui."
     new "（くいくい）"
 
-translate japanese strings:
     old "According to Tabitha, Kirche, Montmorency, and Guiche had looked into the bomb user for me.{#ch5_5_th_007}"
     new "（タバサが言うには、キュルケ、　モンモランシー、ギーシュで、　爆弾使いの調べをしてくれたらしい）"
 
-# ===== end ch5_5 =====
-
-translate japanese strings:
     old "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
     new "（演劇が終わってから、かれこれ数日。爆弾使いの手がかりは依然として、得られなかった）"
 
@@ -1327,7 +1428,6 @@ translate japanese strings:
     old "Oh no, we're too late!{#ch6_1429_th_001}"
     new "（ああっ、遅かった！）"
 
-# ===== ch6_2 provisional source port =====
     old "She's truly a queen. She sees all that just by looking at the market."
     new "さすがは一国の女王陛下だな。 市場を見て、そういうことまで考えるんだ"
 
@@ -1340,15 +1440,6 @@ translate japanese strings:
     old "But if I go back now, Louise will beat me to death for making her act on her honest feelings."
     new "でも、このまま帰っても、 素直な感情に従ったルイズに、 撲殺されるんだろうなぁ"
 
-
-
-
-
-
-
-
-
-# ===== ch6_3 Henrietta night date (source chapter_07 scenes 1164-1168) =====
     old "Ugh! Being stared at by the princess with such a look… the guilt really gets to me!"
     new "（ううっ！ お姫さまにそんな目で見つめられると、 罪悪感がひしひしと！）"
 
@@ -1361,27 +1452,15 @@ translate japanese strings:
     old "Even while saying that, her eyes won't leave the rings on display. It's in places like these that the princess is still just a girl."
     new "（とか言いながら、目が並べられた指輪から 離れないな。こういうところ、 お姫さまも女の子なんだなあ）"
 
-
-# ===== ch7_1 (generated by tools/gen_ch7_1_tl.py) =====
-# часть 1 главы 7 (сцены 375-388)
-translate japanese strings:
     old "The Princess is the one who brought up going to see the town, so there's no way I could have stopped her.{#ch7_th_375a}"
     new "（お姫さまが街を見に行こうって　言い出したのに、俺が止められるわけ　ないだろう）"
 
     old "Not that saying it would make her accept it — I know that too… Sigh.{#ch7_th_375b}"
     new "（って言っても納得してくれないのは　分かってるしなあ。　とほほ）"
 
-
-
-# ===== ch7_2 (generated by tools/gen_ch7_2_tl.py) =====
-# часть 2 главы 7 (сцены 389-399)
-translate japanese strings:
     old "…! That voice… could it be?{#ch7.2_th_395a}"
     new "（……！　この声……まさか？）"
 
-
-# ===== ch7_3 (generated by tools/gen_ch7_3_tl.py) =====
-# chast 3 glavy 7 (сцены 400-404, 1169-1173)
-translate japanese strings:
     old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     new "（お姫さま……真面目なだけに、　こういうときは辛いんだろうな……）"
+
