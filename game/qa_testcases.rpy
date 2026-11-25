@@ -633,28 +633,28 @@ testsuite qa_routes:
         $ qa_reset_state()
         $ set_sympathy("louise", 50)
         run Jump("ch5_7")
-        skip fast until "I choose Miss Vallière." timeout 60.0
+        advance until "I choose Miss Vallière." timeout 60.0
 
     testcase ch5_7_route_2:
         description "scene 341: route 2 (Kirche) -> ch5_8_r2_kirche"
         $ qa_reset_state()
         $ set_sympathy("kirche", 50)
         run Jump("ch5_7")
-        skip fast until "Mademoiselle Kirche!" timeout 60.0
+        advance until "Mademoiselle Kirche!" timeout 60.0
 
     testcase ch5_7_route_3:
         description "scene 341: route 3 (Tabitha) -> ch5_8_r3_tabitha"
         $ qa_reset_state()
         $ set_sympathy("tabitha", 50)
         run Jump("ch5_7")
-        skip fast until "Mademoiselle Tabitha!" timeout 60.0
+        advance until "Mademoiselle Tabitha!" timeout 60.0
 
     testcase ch5_7_route_4:
         description "scene 341: route 4 (Siesta) -> ch5_7_r4_siesta"
         $ qa_reset_state()
         $ set_sympathy("siesta", 50)
         run Jump("ch5_7")
-        skip fast until "Siesta!" timeout 60.0
+        advance until "Siesta!" timeout 60.0
 
     testcase ch5_7_route_5:
         description "scene 341: route 5 (Henrietta) -> ch5_9_r5_henrietta"
@@ -738,7 +738,7 @@ testsuite qa_routes:
         description "ch4_6: проход через fade_fx('id(102)') и show_sprites без исключения"
         $ qa_reset_state()
         run Jump("ch4_6")
-        skip fast until "There she is!! It's all that guy's fault" timeout 30.0
+        advance until "There she is!! It's all that guy's fault" timeout 30.0
         # Сам проход (отсутствие traceback) и есть результат: id(102) - заглушка,
         #-image не определен, но слой фона показывается корректно.
 
