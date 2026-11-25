@@ -34,4 +34,5 @@
 ## Проверки
 - `python tools/check_project.py` → errors=0, warnings=294, **RESULT: OK**
 - `python tools/check_renpy_syntax.py` → OK
-- Compile и runtime-прогон после замены запущены.
+- **После замен**: `renpy … compile` — PASS; `qa_all_chapters` — **18/18 PASSED**
+  (46 с, 2 hooks passed) — все главы входят и новые webp-заглушки загружаются.
