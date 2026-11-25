@@ -56,7 +56,7 @@ ENVIRONMENT`, а не дефект порта. Дополнительно соз
 **8 файлов на язык** (`dialogs`, `choises`, `thoughs`, `overlays`, `characters`,
 `options`, `screens`, read-only `common`). 18 560 пар на язык сохранены, дублей
 `old` и многострочных пар нет; удаления (168 файлов на язык) синхронизированы в
-рабочую игру. Compile и `qa_i18n_live` после слияния запущены.
+рабочую игру. **После слияния**: `renpy … compile` — PASS, `qa_i18n_live` — **PASSED** (7 assertions, 16.8 с) — JA/RU/EN переводы применяются корректно.
 
 ## Ограничения
 `SDL_AUDIODRIVER=dummy` не подтверждает слышимость; GUI/Xvfb не подтверждает
