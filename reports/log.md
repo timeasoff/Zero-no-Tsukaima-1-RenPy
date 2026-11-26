@@ -6478,9 +6478,9 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - Уточнение медиа-дефекта (2026-11-20, продолжение QA): по sprite_id_map.csv
   (запись 2026-10-04) задокументирован единственный alias спрайтов —
   блок 423 Сито: s 4 -> s 3; файлы остались в game/images/chara/aislop под
-  старыми именами. В game/definitions.rpy добавлены 4 image-алиаса
-  (`s 3`, `s 3 angry`, `s 3 sad`, `s 3 shy`) на основание карты; `s 3 happy`
-  уже был определён из chara/halfslop и не переопределялся.
+  старыми именами. В game/definitions.rpy были добавлены 4 image-алиаса
+  (`s 3`, `s 3 angry`, `s 3 sad`, `s 3 shy`) на основание карты.
+  РЕШЕНИЕ ОТМЕНЕНО 2026-11-27: алиасы удалены, `s 3` используется как `s 3`.
   Classification: ERROR (MEDIA). Disposition: FIXED (alias по канону карты).
   RECHECK: ch7_entry расширен до реплики после `show_sprites(('l 1 angry',
   's 3 sad'))` — PASSED; общий прогон 31/31 PASSED, лог
@@ -7506,3 +7506,9 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - DETECT: ch9_1.rpy:721 show_sprites with 4 chars (implementation supports 1-3) -> ERROR. DECIDE/EDIT: удалён дублирующий 's 3 angry'. DISPOSITION: FIXED.
 - PRESERVED - REFERENCE: mode='big' / anim='dissolve' in ch0/1; 51 accepted sprite fallbacks; si 2 needs visual confirmation (OPEN).
 - RECHECK: syntax OK, check_project errors=0 warnings=306 RESULT OK; RECORD: reports/fx_sprites_calls_audit_20261126.md.
+
+### 2026-11-27 — alias s4->s3 удалён окончательно
+
+- USER DECISION: `s 3` — это `s 3`; никаких переопределений на `s 4` в `game/definitions.rpy` больше нет и добавлять не разрешено.
+- DECIDE/EDIT: удалён блок image-алиасов `s 3*` -> `chara/aislop/s 4*.webp`; старая пометка в журнале переписана, чтобы агент не восстановил алиас.
+- DISPOSITION: **FIXED / USER DECISION**. RECHECK: check_project errors=0, warnings=306, RESULT OK; syntax OK.
