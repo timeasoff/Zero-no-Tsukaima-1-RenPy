@@ -718,7 +718,7 @@ label ch9:
     l "Fufu… / This is a righteous rod / that administers righteous punishment! / I'll purify your sinful soul with it! {#ch9_l_007}"
     # JA[4891]: ルイズ：ふふふ……。 / これは正義の罰を与える正義の杖！ / その罪深い魂を、これで浄化してあげるわ！
     # [SPRITE lay5 image=+427 → s 3 angry]
-    $ show_sprites(("s 3 angry", "l 2 angry", "s 1 angry", "s 3 angry"))
+    $ show_sprites(("s 3 angry", "l 2 angry", "s 1 angry"))
     # サイト：うわ待てちょっとルイズやめれ！  [voice 9319]
     voice "ch9_s_050"
     s "Wait a minute, Louise, stop! {#ch9_s_060}"

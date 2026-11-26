@@ -7499,3 +7499,10 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - Голоса: 15801/15801 voice calls have ogg in real game dir; audio_converter.py check in working copy RESULT OK (11 expected warnings). Worktree ISSUES = environment FALSE POSITIVE.
 - Structure: 1568 unique labels, 0 duplicate jump targets, overlay K 1..36 unique, 1086 choices 0 empty.
 - RECHECK: check_project errors=0 warnings=306 OK; syntax OK; qa_routes 83/83. RECORD: reports/final_integrity_20261126.md.
+
+### 2026-11-26 — корректность вызовов fx и show_sprites
+
+- 3 субагента (T20261126-184643-55c6): FX 1398 + 1813 вызовов, 0 нарушений сигнатуры; show_sprites 5036 вызовов.
+- DETECT: ch9_1.rpy:721 show_sprites with 4 chars (implementation supports 1-3) -> ERROR. DECIDE/EDIT: удалён дублирующий 's 3 angry'. DISPOSITION: FIXED.
+- PRESERVED - REFERENCE: mode='big' / anim='dissolve' in ch0/1; 51 accepted sprite fallbacks; si 2 needs visual confirmation (OPEN).
+- RECHECK: syntax OK, check_project errors=0 warnings=306 RESULT OK; RECORD: reports/fx_sprites_calls_audit_20261126.md.

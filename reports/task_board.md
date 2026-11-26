@@ -1269,3 +1269,16 @@
 | S3 | [x] done | `manual` | `extra` | 100pct audit ch19-28 |
 | S4 | [x] done | `manual` | `extra` | 100pct audit extra |
 
+## T20261126-184643-55c6 — [closed] (закрыто 3 из 3)
+
+* Запрос: Independent audit of FX call correctness and show_sprites call correctness across all chapters
+* Цель: `extra`
+* Создана: 2026-11-26 18:46:43
+* Закрыта: 2026-11-26 18:52:18
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `manual` | `extra` | FX correctness ch0-14 |
+| S2 | [x] done | `manual` | `extra` | FX correctness ch15-28+extra |
+| S3 | [x] done | `manual` | `extra` | show_sprites correctness all |
+

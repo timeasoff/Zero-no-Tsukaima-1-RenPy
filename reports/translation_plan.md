@@ -1122,3 +1122,5 @@
 - 2026-11-26: итоговая перепроверка 4 субагентами — 100% порт подтверждён, 0 реальных пропусков; qa_routes 83/83. См. reports/final_100pct_20261126.md.
 
 - 2026-11-26: integrity audit (3 субагента): TL 0 broken, voices 15801/15801 ogg, structure 0 dangling; см. reports/final_integrity_20261126.md.
+
+- 2026-11-26: аудит вызовов fx/show_sprites 3 субагентами; исправлен 1 вызов с 4 спрайтами (ch9_1:721). См. reports/fx_sprites_calls_audit_20261126.md.
