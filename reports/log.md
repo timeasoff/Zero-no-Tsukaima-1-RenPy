@@ -7465,3 +7465,16 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   нет. RECORD: `reports/sprite_originals_20261126.md`.
 - RECHECK: `check_project.py` errors=0, warnings=306, **RESULT: OK**;
   `check_renpy_syntax.py` OK.
+
+### 2026-11-26 — финальное уточнение: original для спрайта 787 по базе блока
+
+- DETECT: третий проход показал, что `id(787)` не имеет DEC-файла `00000787`,
+  но спрайтовые original ищутся по базе блока `B = id - ((id-5) mod 11)`;
+  для 787 B=786, файл `SCENEDAT.BIN_00000786` есть (блок `h 2`).
+- CLASSIFICATION: ERROR (неиспользуемая заглушка при наличии оригинала).
+- DECIDE/EDIT: 7 вхождений заменены на `SCENEDAT.BIN_00000786.TM2_0000`;
+  создан webp, обновлены `image_id_map.csv` и `sprite_id_map.csv`.
+- DISPOSITION: **FIXED**. Старый hex-webp `...00000313...` остался в медиа
+  неиспользуемым (удаление — только по подтверждению пользователя).
+- RECHECK: `check_project.py` errors=0, warnings=306, RESULT OK;
+  `check_renpy_syntax.py` OK. RECORD: `reports/sprite_originals_20261126.md`.

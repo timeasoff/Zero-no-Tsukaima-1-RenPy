@@ -323,6 +323,6 @@
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15801 ogg check SKIPPED (audio not installed)
 - I1 ch11: strings=439 source_talk=618 (gap expected)
-- image map: ids=313 named=310 open=3 | placeholders=11 in 3 file(s)
+- image map: ids=313 named=311 open=2 | placeholders=4 in 1 file(s)
 - labels=1550 rpy=238 strings(strict=18317) tl_old=japanese:18825,russian:18852
 
