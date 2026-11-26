@@ -7492,3 +7492,10 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - 4 независимых субагента (доска T20261126-175131-0ab3, маркеры S1..S4): гл.0-8 7407 реплик, гл.9-18 3936, гл.19-28 3751, extra 2189 — 0 реальных пропусков; голоса/BGM/выборы/FX/TL покрыты.
 - 4 ch21_th orphan tl pairs with raw [Move] in new: old string not used in any .rpy -> FALSE POSITIVE, PRESERVED - FUNCTIONAL, not shown in JA mode.
 - RECHECK: check_project errors=0 warnings=306 RESULT OK; syntax OK; compile RC=0; qa_routes PASSED 83/83. RECORD: reports/final_100pct_20261126.md.
+
+### 2026-11-26 — integrity audit TL/voices/structure
+
+- 3 субагента (T20261126-182759-042f): TL JA 18827 / RU 18854 пар, 0 дублей и пустых new; 81 dead W1 key PRESERVED - FUNCTIONAL (no deletion without approval).
+- Голоса: 15801/15801 voice calls have ogg in real game dir; audio_converter.py check in working copy RESULT OK (11 expected warnings). Worktree ISSUES = environment FALSE POSITIVE.
+- Structure: 1568 unique labels, 0 duplicate jump targets, overlay K 1..36 unique, 1086 choices 0 empty.
+- RECHECK: check_project errors=0 warnings=306 OK; syntax OK; qa_routes 83/83. RECORD: reports/final_integrity_20261126.md.

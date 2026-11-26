@@ -1120,3 +1120,5 @@
 - 2026-11-26: type cg добавлен в 777 (51 файл); 11 ложных срабатываний и 4 shake_fx без изображения не трогались. См. reports/cg_type_audit_20261126.md.
 
 - 2026-11-26: итоговая перепроверка 4 субагентами — 100% порт подтверждён, 0 реальных пропусков; qa_routes 83/83. См. reports/final_100pct_20261126.md.
+
+- 2026-11-26: integrity audit (3 субагента): TL 0 broken, voices 15801/15801 ogg, structure 0 dangling; см. reports/final_integrity_20261126.md.
