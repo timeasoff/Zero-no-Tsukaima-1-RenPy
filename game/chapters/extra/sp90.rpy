@@ -626,6 +626,7 @@ label sp90_scene_1545:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+170, level=80][TRANS
+    $ dissolve_fx("id(170)")
     th "………。……。…。{#sp90_s1545_014}"
 
     # ちくしょう、なんで俺がこんな目に……。
@@ -3076,6 +3077,7 @@ label sp90_scene_1593:
     l "Honestly, leaving your master all alone and always running off to other girls.{#sp90_s1593_005}"
 
     # （ぎ、ぎくっ！）[EVENT_CG event    image=+165, level=80]
+    $ dissolve_fx("id(165)")
     s "(G-Gasp!){#sp90_s1593_006}"
 
     # ほ、ホントにだらしないんだからっ！
@@ -3935,6 +3937,7 @@ label sp90_scene_1613:
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("id(169)")
     # （に、逃げ出さないと……って……）[EVENT_CG event    image=+168, level=8
+    $ dissolve_fx("id(168)")
     s "(I-I have to run… but…){#sp90_s1613_002}"
 
     # （……ダメだ。縄がほどけない！）
@@ -4634,6 +4637,7 @@ label sp90_scene_1632:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+170, level=80][TRANS
+    $ dissolve_fx("id(170)")
     th "………。……。…。{#sp90_s1632_005}"
 
     # ううっ、ちくしょう……。
@@ -6459,6 +6463,7 @@ label sp90_scene_1676:
     s "Woof! I-I understand!! Master!!{#sp90_s1676_026}"
 
     # （ち、ちくしょう……）[EVENT_CG event    image=+178, level=80]
+    $ dissolve_fx("id(178)")
     s "(D-damn it…){#sp90_s1676_027}"
 
     # ……あら？なに、その顔は？
@@ -7173,6 +7178,7 @@ label sp90_scene_1693:
     l "If you don't cherish her… you understand, don't you?{#sp90_s1693_019}"
 
     # （い、陰謀だぁっ！）[EVENT_CG event    image=+177, level=80]
+    $ dissolve_fx("id(177)")
     s "I-It's a conspiracy!{#sp90_s1693_020}"
 
     # ……ホントにもう……。バカなんだから。

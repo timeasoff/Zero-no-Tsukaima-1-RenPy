@@ -25459,10 +25459,10 @@ translate japanese strings:
     new "では、作戦開始ね。"
 
     old "Your Majesty! Are you safe!? {#ch8_a_001}"
-    new "陥下！ご無事で！"
+    new "陛下！ご無事で！"
 
     old "Your Majesty has returned! Now, we have won! {#ch8_a_002}"
-    new "陥下が戻られた！ / これで、我々の勝利だ！"
+    new "陛下が戻られた！ / これで、我々の勝利だ！"
 
     old "Wow. Just seeing the Princess is changing the mood of the castle crowd. {#ch8_s_093}"
     new "すごいな。 / お姫さまの姿を見ただけで、 / 城の連中の雰囲気が変わっていくよ。"
@@ -25690,13 +25690,13 @@ translate japanese strings:
     new "ウェザラー。"
 
     old "Come, no mercy for the defeated. I will not live in disgrace. Finish me with one stroke. {#ch8_w_025}"
-    new "さあ、敗者に情けは無用。 / 生き恥をさらこうとは思わないわ。 / ひ Thought it to the finishing blow."
+    new "さあ、敗者に情けは無用。 / 生き恥をさらそうとは思わないわ。 / ひと思いにとどめを刺しなさい。"
 
     old "Princess, what will you do? {#ch8_s_117}"
     new "お姫さま、どうします？"
 
     old "Miss Weatherby. You will pay for your sins. {#ch8_h_086}"
-    new "ミス・ウェザラー。 / あなたには、自分の罪を償ってもらいます。"
+    new "ミス・ウェザリー。 / あなたには、自分の罪を償ってもらいます。"
 
     old "I know. Do what you will. {#ch8_w_026}"
     new "それはもう覚悟してるわ。 / 好きにしなさい。"
@@ -25939,7 +25939,7 @@ translate japanese strings:
     new "でも、誰か人を呼べば、ロープを下ろして / もらって出られるのではありませんか？"
 
     old "That's true, but / my life would be in danger then. {#ch9_s_035}"
-    new "それはそのとおりですが、 / その場合、俺の命がピнチになります。"
+    new "それはそのとおりですが、 / その場合、俺の命がピンチになります。"
 
     old "Oh my. / Then we must think of a way / to save ourselves. {#ch9_h_020}"
     new "あら。 / それでは、なにか自力で助かる方法を / 考えなければいけませんね。"
@@ -26095,7 +26095,7 @@ translate japanese strings:
     new "おい、姫さん。 / うちの相棒をからかうのも、 / 大概にしてほしいんだがね。"
 
     old "Oh. / I wasn't teasing. {#ch9_h_032}"
-    new "あら。 / からкаってなどいませんよ？"
+    new "あら。 / からかってなどいませんよ？"
 
     old "Goodness. / My partner's in trouble too. {#ch9_d_002}"
     new "やれやれ。 / 相棒も難儀だねえ。"
@@ -26782,7 +26782,7 @@ translate japanese strings:
     new "あの娘のことも、ちゃんと黙っておくから。それは安心してちょうだいな。"
 
     old "I'm trusting you here! Please, don't let me down!"
-    new "はいはい。それじゃあ、わたしは部屋に戻るわ。おやすみなさいね。"
+    new "信じてるよー。頼みますよー。"
 
     old "Alright, alright. Well then, I'm heading back to my room. Good night, sleep well."
     new "はいはい。それじゃあ、わたしは部屋に戻るわ。おやすみなさいね。"
@@ -31993,7 +31993,7 @@ translate japanese strings:
     new "春奈のことで怒らせたみたいで。"
 
     old "But why does it bug her that I'm looking after Haruna...? Maybe it's because I'm a familiar."
-    new "でも、どうして俺が春奈の看病をするのに気にさわるんだろう……。やっぱり、俺が使い魔だからかなぁ。"
+    new "でも、どうして俺が春奈の看病をするのが気にさわるんだろう……。やっぱり、俺が使い魔だからかなぁ。"
 
     old "Sigh... You really don't get it, do you."
     new "はあ……。本当、分かってないわね。"
@@ -43735,7 +43735,7 @@ translate japanese strings:
     new "サイト：ル、ルイズ横暴ぅぅっ！"
 
     old "………。……。…。{#sp90_s1545_014}"
-    new "null：………。……。…。[EVENT_CG event    image=+170, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "Damn, why does this have to happen to me……{#sp90_s1545_015}"
     new "サイト：ちくしょう、なんで俺がこんな目に……。"
@@ -43912,7 +43912,7 @@ translate japanese strings:
     new "モンモランシー：ギ、ギーシュ！"
 
     old "(Eep! Don't take her hand, Guiche!){#sp90_s1549_048}"
-    new "サイト：（ひっ、手をとるな！ギーシュ！）[SPRITE   lay4     hide][SPRITE   lay1     image=+308, level=160, dir=1A]"
+    new "サイト：（ひっ、手をとるな！ギーシュ！）"
 
     old "U-Um, well. This is…{#sp90_s1549_049}"
     new "ルイズ：え、ええとね。こちらは……。"
@@ -43930,7 +43930,7 @@ translate japanese strings:
     new "モンモランシー：……まさか、これって使い魔の彼？"
 
     old "(…B-Busted. It's over. Goodbye, my youth!){#sp90_s1549_058}"
-    new "サイト：（……ば、バレた。おしまいだ。グッバイ、俺の青春っ！）[SPRITE   lay4     image=+559, level=160, dir=1A]"
+    new "サイト：（……ば、バレた。おしまいだ。グッバイ、俺の青春っ！）"
 
     old "…Huh? W-Wh-Wh-What did you say!?{#sp90_s1549_059}"
     new "ギーシュ：……へっ？な、ななな、なんだってぇぇぇっ！"
@@ -44578,7 +44578,7 @@ translate japanese strings:
     new "ルイズ：バカ犬っ！しゃべるんじゃない！"
 
     old "Smack!!!{#sp90_s1581_005}"
-    new "null：パシィィィンっっ！[BG       stage    vibrate=14][EVENT_CG event    vibrate=14][SPRITE   lay5     vibrate=14][SPRITE   lay1     vibrate=14][VIBRATE vibrate(2)][BG       stage    hide, reset][EVENT_CG event    reset][SPRITE   lay5     hide, reset][SPRITE   lay1     hide, reset]"
+    new "null：パシィィィンっっ！"
 
     old "Gyaaain!{#sp90_s1581_006}"
     new "サイト：ぎゃぃーんっ！"
@@ -44593,7 +44593,7 @@ translate japanese strings:
     new "サイト：わんっ！"
 
     old "(Tch, damn it!){#sp90_s1582_006}"
-    new "サイト：（ちっ、ちくしょうっ！）[EVENT_CG event    image=+167, level=80]"
+    new "サイト：（ちっ、ちくしょうっ！）"
 
     old "What's with that look?! If you're going to defy me, that's an instant punishment!{#sp90_s1582_007}"
     new "ルイズ：なによその目はっ！歯向かうなら、即お仕置きよ！"
@@ -44620,10 +44620,10 @@ translate japanese strings:
     new "ルイズ：えいっ！えいっ！えいっ！"
 
     old "Smack!!{#sp90_s1584_013}"
-    new "null：パシィィィンっっ！[SE       se0      play=+71][BG       stage    vibrate=14][EVENT_CG event    vibrate=14][SPRITE   lay1     vibrate=14][SPRITE   lay5     vibrate=14][VIBRATE vibrate(2)][BG       stage    hide, reset][EVENT_CG event    reset][SPRITE   lay1     hide, reset][SPRITE   lay5     hide, reset]"
+    new "null：パシィィィンっっ！"
 
     old "Smack!!{#sp90_s1584_014}"
-    new "null：パシィィィィィィンっっ！[SE       se0      play=+71][BG       stage    vibrate=14][EVENT_CG event    vibrate=14][SPRITE   lay1     vibrate=14][SPRITE   lay5     vibrate=14][VIBRATE vibrate(2)][BG       stage    hide, reset][EVENT_CG event    reset][SPRITE   lay1     hide, reset][SPRITE   lay5     hide, reset]"
+    new "null：パシィィィィィィンっっ！"
 
     old "Smack!!{#sp90_s1584_015}"
     new "null：パシィィィィィィィィィンっっ！"
@@ -44788,7 +44788,7 @@ translate japanese strings:
     new "ルイズ：まったく、ご主人様をほったらかして、よその子のところに行ってばかり。"
 
     old "(G-Gasp!){#sp90_s1593_006}"
-    new "サイト：（ぎ、ぎくっ！）[EVENT_CG event    image=+165, level=80]"
+    new "サイト：（ぎ、ぎくっ！）"
 
     old "Y-You're so sloppy!{#sp90_s1593_007}"
     new "ルイズ：ほ、ホントにだらしないんだからっ！"
@@ -45106,7 +45106,7 @@ translate japanese strings:
     new "ルイズ：これで、サイトもわたしの魔法がちゃんと成功することもあるってことが、よく分かったでしょ！"
 
     old "(S-So I was made a practice dummy for magic she wasn't even sure of… Me…){#sp90_s1608_015}"
-    new "サイト：（そ、そこまで自信のない魔法の練習台にされたのか……俺は……）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][COFFEE]"
+    new "サイト：（そ、そこまで自信のない魔法の練習台にされたのか……俺は……）"
 
     old "L-Let me help you, I insist!{#sp90_s1609_002}"
     new "サイト：て、手伝わせていただきますですっ！"
@@ -45160,7 +45160,7 @@ translate japanese strings:
     new "サイト：ちっ、ちくしょうっ！"
 
     old "(I-I have to run… but…){#sp90_s1613_002}"
-    new "サイト：（に、逃げ出さないと……って……）[EVENT_CG event    image=+168, level=80]"
+    new "サイト：（に、逃げ出さないと……って……）"
 
     old "(…No good. The rope won't come undone!){#sp90_s1613_003}"
     new "サイト：（……ダメだ。縄がほどけない！）"
@@ -45208,7 +45208,7 @@ translate japanese strings:
     new "サイト：や、やっぱりやめろ～～っ！"
 
     old "Dodoooon!{#sp90_s1616_013}"
-    new "null：ドドォォーン！[LAYER    white    image=+2, level=0][TRANS trans(\"crossfade\", 0)][LAYER    white    hide]"
+    new "null：ドドォォーン！"
 
     old "G-Gwaaaaah!!{#sp90_s1616_014}"
     new "サイト：ぐ、ぐわぁぁぁーーっっ！"
@@ -45244,7 +45244,7 @@ translate japanese strings:
     new "ルイズ：うふっ……うふふふふ……。"
 
     old "(…A-Ah? Maybe I… die?){#sp90_s1618_005}"
-    new "サイト：（……あ、あれ？も、もしかしてボク……死んじゃう？）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]"
+    new "サイト：（……あ、あれ？も、もしかしてボク……死んじゃう？）"
 
     old "Today I have some sad news for all of you.{#sp90_s1618_006}"
     new "コルベール：今日は皆さんに悲しいお知らせがあります。"
@@ -45388,7 +45388,7 @@ translate japanese strings:
     new "ルイズ：き、きゃーーっ！サイトぉぉっ！"
 
     old "………。……。…。{#sp90_s1624_035}"
-    new "null：………。……。…。[BG       stage    image=+88, level=200][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "…H-Hey, you still alive, partner?{#sp90_s1624_036}"
     new "デルフリンガー：……い、生きてるか相棒？"
@@ -45475,7 +45475,7 @@ translate japanese strings:
     new "ルイズ：ご主人様のありがたみというものを一度しっかり噛みしめてみることねっ！"
 
     old "………。……。…。{#sp90_s1632_005}"
-    new "null：………。……。…。[EVENT_CG event    image=+170, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "Ugh… damn it…{#sp90_s1632_006}"
     new "サイト：ううっ、ちくしょう……。"
@@ -45625,7 +45625,7 @@ translate japanese strings:
     new "キュルケ：ほらほら、ね。いいじゃない？いっしょに暖かいことしよう。"
 
     old "(U-Ugh…… I want to just let myself be swept away……){#sp90_s1639_007}"
-    new "サイト：（う、ううっ、このまま流されたい……）[SE       se0      play=+57][SPRITE   lay5     hide][SPRITE   lay6     hide][EVENT_CG event    hide][EVENT_CG event    image=+171, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "サイト：（う、ううっ、このまま流されたい……）"
 
     old "Refuse her properly!! You stupid dog!{#sp90_s1639_008}"
     new "ルイズ：ちゃんと断りなさい！！バカ犬っ！"
@@ -45700,7 +45700,7 @@ translate japanese strings:
     new "サイト：（……はぁ、日本に帰りたい）"
 
     old "………。……。…。{#sp90_s1644_004}"
-    new "null：………。……。…。[EVENT_CG event    image=+170, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "Damn, I could go for some cup noodles.{#sp90_s1644_005}"
     new "サイト：ちくしょう、カップ麺食いたいなぁ。"
@@ -46033,7 +46033,7 @@ translate japanese strings:
     new "ルイズ：はあ～～っ、ダメダメ……。はい、もう一度！"
 
     old "(D-Damn iiit~~!!){#sp90_s1662_011}"
-    new "サイト：（ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide]"
+    new "サイト：（ち、ちくしょうぉぉ～～っ！）"
 
     old "…U-Um, do you want to see, master?{#sp90_s1663_002}"
     new "サイト：……え、え～と、ご、ご主人様は見たいんですか？"
@@ -46099,7 +46099,7 @@ translate japanese strings:
     new "ルイズ：ええと……その……。"
 
     old "…………{#sp90_s1668_007}"
-    new "null：………………[SPRITE   lay3     image=+858, level=160, dir=1A][SPRITE   lay1     image=+308, level=160, dir=1A][TRANS trans(\"crossfade\", 0)][LAYER    white    hide]"
+    new "null：………………"
 
     old "A girl's feelings… you know.{#sp90_s1668_008}"
     new "モンモランシー：女の子の気持ちを……ねえ。"
@@ -46240,7 +46240,7 @@ translate japanese strings:
     new "サイト：わんっ！わ、分かりましたぁっ！ご主人様っ！"
 
     old "(D-damn it…){#sp90_s1676_027}"
-    new "サイト：（ち、ちくしょう……）[EVENT_CG event    image=+178, level=80]"
+    new "サイト：（ち、ちくしょう……）"
 
     old "…Oh? What's with that face?{#sp90_s1676_028}"
     new "ルイズ：……あら？なに、その顔は？"
@@ -46528,7 +46528,7 @@ translate japanese strings:
     new "ルイズ：大切にしないと……分かってるわね？"
 
     old "I-It's a conspiracy!{#sp90_s1693_020}"
-    new "サイト：（い、陰謀だぁっ！）[EVENT_CG event    image=+177, level=80]"
+    new "サイト：（い、陰謀だぁっ！）"
 
     old "…Really, honestly… You're such an idiot.{#sp90_s1693_021}"
     new "ルイズ：……ホントにもう……。バカなんだから。"
@@ -46570,7 +46570,7 @@ translate japanese strings:
     new "ルイズ：……ふふふ。もうご主人様に生意気な口をきいちゃダメよ。バカ犬？"
 
     old "…Damn it, I'm not the one at fault! That devilish scrap of cloth… it's getting the better of me…{#sp90_s1694_016}"
-    new "サイト：（……ちくしょう、俺か悪いんじゃない！あの悪魔の布キレが……俺をぉぉ……）[EVENT_CG event    image=+177, level=80]"
+    new "サイト：（……ちくしょう、俺か悪いんじゃない！あの悪魔の布キレが……俺をぉぉ……）"
 
     old "You really are such an idiot…{#sp90_s1694_017}"
     new "ルイズ：ホントにおバカなんだから……。"
@@ -46723,7 +46723,7 @@ translate japanese strings:
     new "サイト：……い、いいえ。お付き合いしますです。"
 
     old "…{#sp91_s1706_012}"
-    new "null：………。……。…。[EVENT_CG event    image=+185, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "(Hah. In the end, Luise stuck to me all day.){#sp91_s1706_013}"
     new "サイト：（……はぁ。結局、ルイズは一日べったりだったし）"
@@ -46750,7 +46750,7 @@ translate japanese strings:
     new "サイト：そ、そりゃいいけど。"
 
     old "…{#sp91_s1707_009}"
-    new "null：………。……。…。[EVENT_CG event    image=+185, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "H-hey. Luise.{#sp91_s1707_010}"
     new "サイト：な、なあ。ルイズ。"
@@ -46810,7 +46810,7 @@ translate japanese strings:
     new "サイト：……へっ？……え、ええっ！？"
 
     old "…{#sp91_s1709_008}"
-    new "null：………。……。…。[EVENT_CG event    image=+187, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "Come on, I'll wash you. Turn your back to me, quickly!{#sp91_s1709_009}"
     new "ルイズ：さぁ、洗ってあげるわよ。早く背中向けなさい！"
@@ -47065,7 +47065,7 @@ translate japanese strings:
     new "サイト：でも、どうして？"
 
     old "(It's stew, right…? Why is she giving it to me?){#sp91_s1720_019}"
-    new "サイト：（シチューだよな……。どうして俺に？）[SPRITE   lay1     image=+306, level=160, dir=1A]"
+    new "サイト：（シチューだよな……。どうして俺に？）"
 
     old "Ah… um, don't get the wrong idea, okay?!{#sp91_s1720_020}"
     new "ルイズ：あ……え、えっと、か、勘違いしないでよね！"
@@ -47218,7 +47218,7 @@ translate japanese strings:
     new "サイト：あ……。行っちゃった。"
 
     old "(Why is she so angry? She's such a weirdo…){#sp91_s1724_029}"
-    new "サイト：（何怒ってるんだよ、変な奴……）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay5     hide][BG       stage    hide][COFFEE]"
+    new "サイト：（何怒ってるんだよ、変な奴……）"
 
     old "Well, maybe it's not crowded.{#sp91_s1733_002}"
     new "サイト：まあ、空いてるかな。"
@@ -47389,7 +47389,7 @@ translate japanese strings:
     new "サイト：（マズイ！！）"
 
     old "(I could never say that out loud…){#sp91_s1739_003}"
-    new "サイト：（なんて、言えるわけないよなあ……）[EVENT_CG event    image=+180, level=80]"
+    new "サイト：（なんて、言えるわけないよなあ……）"
 
     old "Come on, say something. I'm curious…{#sp91_s1739_004}"
     new "ルイズ：ねえ、何か言いなさいよ。気になるわねぇ……。"
@@ -47524,7 +47524,7 @@ translate japanese strings:
     new "サイト：（が、我慢できないっ！理性の限界っ！）"
 
     old "(L-Louiseeee…!){#sp91_s1747_003}"
-    new "サイト：（ルっ、ルイズぅぅっ！）[EVENT_CG event    image=+183, level=80]"
+    new "サイト：（ルっ、ルイズぅぅっ！）"
 
     old "What are you trying to turn around for, you stupid dog!{#sp91_s1747_004}"
     new "ルイズ：何、振り向こうとしてるのよ、このバカ犬っ！"
@@ -47836,10 +47836,10 @@ translate japanese strings:
     new "サイト：（と、いうことでおやすみなさい！）"
 
     old "(…K-Keep calm! Stay calm!){#sp91_s1769_009}"
-    new "サイト：（……へ、平常心！平常心！）[SPRITE   lay1     hide][SPRITE   lay5     hide][BG       stage    hide]"
+    new "サイト：（……へ、平常心！平常心！）"
 
     old "…{#sp91_s1769_010}"
-    new "null：………。……。…。[EVENT_CG event    image=+185, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "…Mumble mumble…{#sp91_s1769_011}"
     new "サイト：……むにゃむにゃ……。"
@@ -47872,7 +47872,7 @@ translate japanese strings:
     new "ルイズ：……んっ、んんんっ？"
 
     old "(T-Trouble!){#sp91_s1770_009}"
-    new "サイト：（ま、まずい！）[SPRITE   lay1     hide][SPRITE   lay5     hide][BG       stage    hide][EVENT_CG event    image=+185, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "サイト：（ま、まずい！）"
 
     old "Mm… Saito…?{#sp91_s1770_010}"
     new "ルイズ：んっ……サイト……？"
@@ -47899,7 +47899,7 @@ translate japanese strings:
     new "サイト：（な、なんというか体がいうことを聞かないような……）"
 
     old "(T-The beast inside meeee!){#sp91_s1771_004}"
-    new "サイト：（お、俺の中の獣がぁぁぁっ！）[SE       se0      play=+61][BG       stage    vibrate=14][EVENT_CG event    vibrate=14][SPRITE   lay1     vibrate=14][SPRITE   lay5     vibrate=14][VIBRATE vibrate(2)][BG       stage    reset][EVENT_CG event    hide, reset][SPRITE   lay1     hide, reset][SPRITE   lay5     hide, reset]"
+    new "サイト：（お、俺の中の獣がぁぁぁっ！）"
 
     old "…Saito, quiet! Mumble mumble…{#sp91_s1771_005}"
     new "ルイズ：……サイト、うるさい！むにゃむにゃ……。"
@@ -48001,10 +48001,10 @@ translate japanese strings:
     new "サイト：（……はぁ、まったく勝手だよな）"
 
     old "(But having a girl's weight in my arms…… isn't bad at all.){#sp91_s1776_020}"
-    new "サイト：（でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）[SPRITE   lay5     hide][BG       stage    hide]"
+    new "サイト：（でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）"
 
     old "……… …… …{#sp91_s1776_021}"
-    new "null：………。……。…。[BG       stage    image=+90, level=200][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "……Su-su.{#sp91_s1776_022}"
     new "ルイズ：……スゥスゥ。"
@@ -48316,7 +48316,7 @@ translate japanese strings:
     new "ルイズ：飼い主がバカ犬を洗ってあげるのに、なんの不思議があるっていうのよっ！変なこと考えちゃダメなんだからね！"
 
     old "……… …… …{#sp91_s1792_008}"
-    new "null：………。……。…。[EVENT_CG event    image=+187, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "…Honestly, what a needlessly broad back.{#sp91_s1792_009}"
     new "ルイズ：……ま、まったく、無駄に広い背中ね。"
@@ -48457,7 +48457,7 @@ translate japanese strings:
     new "サイト：（……ワケ分かんないですよ。ホント）"
 
     old "…That'd be terrible if another girl found out.{#sp91_s1798_005}"
-    new "サイト：（……もし他の女の子とかにバレたりしたら大変だよな）[EVENT_CG event    image=+188, level=80]"
+    new "サイト：（……もし他の女の子とかにバレたりしたら大変だよな）"
 
     old "…You're thinking something rude, aren't you.{#sp91_s1798_006}"
     new "ルイズ：……なにか失礼なコト考えてるわね。"
@@ -48490,7 +48490,7 @@ translate japanese strings:
     new "サイト：い、いやそれは間違ってないけど……。"
 
     old "A-A school swimsuit?{#sp91_s1800_009}"
-    new "サイト：（す、スクール水着？）[EVENT_CG event    image=+187, level=80]"
+    new "サイト：（す、スクール水着？）"
 
     old "If you have any preferences about how hard I scrub, I'll listen — so tell me properly, okay?{#sp91_s1800_010}"
     new "ルイズ：力加減とかの希望があれば聞いてあげるから、ちゃんと言うのよ？"
@@ -48691,7 +48691,7 @@ translate japanese strings:
     new "サイト：ちょ、ちょっと待って～～っ！"
 
     old "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_013}"
-    new "null：………。……。…。[EVENT_CG event    image=+187, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_014}"
     new "サイト：（はあ、なんでこんなことに？）"
@@ -48814,7 +48814,7 @@ translate japanese strings:
     new "サイト：そ、それはそっちだろう！"
 
     old "………。……。…。{#sp91_s1812_005}"
-    new "null：………。……。…。[EVENT_CG event    image=+187, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：………。……。…。"
 
     old "…There, all done!{#sp91_s1812_006}"
     new "ルイズ：……はいっ、おしまいっ！"
@@ -48877,7 +48877,7 @@ translate japanese strings:
     new "サイト：かわいいよっ！"
 
     old "(But… she's flat-chested…){#sp91_s1815_004}"
-    new "サイト：（でも、貧乳が……）[EVENT_CG event    image=+191, level=80]"
+    new "サイト：（でも、貧乳が……）"
 
     old "Saito… …You weren't thinking something terrible just now, were you?{#sp91_s1815_005}"
     new "ルイズ：サイト……。……いま、何かとんでもないことを考えなかった？"
@@ -48889,7 +48889,7 @@ translate japanese strings:
     new "ルイズ：もうっ、サイトったら。ちゃんとわたしをほめなさい！"
 
     old "(That's so unreasonable…){#sp91_s1816_003}"
-    new "サイト：（そんな、無茶な……）[EVENT_CG event    image=+191, level=80]"
+    new "サイト：（そんな、無茶な……）"
 
     old "W-What? Are you dissatisfied?{#sp91_s1816_004}"
     new "ルイズ：な、なによ。不満？"
@@ -48937,7 +48937,7 @@ translate japanese strings:
     new "サイト：その美しい薔薇の棘であれば、俺は甘んじて受けましょう！"
 
     old "(……Feels like I've become Guiche, somehow.){#sp91_s1818_007}"
-    new "サイト：（……なんだかギーシュになった気分だなあ）[EVENT_CG event    image=+192, level=80]"
+    new "サイト：（……なんだかギーシュになった気分だなあ）"
 
     old "There's something a little bothersome, but… Still, um… Ah, thanks.{#sp91_s1818_008}"
     new "ルイズ：ちょっと引っかかるところがなくもないけど。でも、ええと……あ、ありがと。"
@@ -49195,7 +49195,7 @@ translate japanese strings:
     new "ルイズ：……サイト、あなたには愛とか情熱とか大切なものが足りないわ。"
 
     old "…I-Is that really so, I wonder?{#sp91_s1832_003}"
-    new "サイト：（……そ、そうなのかな？）[EVENT_CG event    image=+192, level=80]"
+    new "サイト：（……そ、そうなのかな？）"
 
     old "…Say, Saito. Do you know a story like that?{#sp91_s1832_004}"
     new "ルイズ：……ねえ、サイト。こういうお話を知ってる？"
@@ -49453,7 +49453,7 @@ translate japanese strings:
     new "ルイズ：ひゃっ、ひゃほふっ！"
 
     old "────Snap.{#sp91_s1841_005}"
-    new "null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：────ポッキン。"
 
     old "H-Hey! What were you thinking, doing that out of nowhere?! You made me jump!{#sp91_s1841_006}"
     new "ルイズ：も、もうっ！いきなり何するのよっ！びっくりするじゃないっ！"
@@ -49471,7 +49471,7 @@ translate japanese strings:
     new "サイト：へっ？"
 
     old "────Snap.{#sp91_s1842_006}"
-    new "null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：────ポッキン。"
 
     old "No way! It's over already!? G-Give me back my pounding heart!{#sp91_s1842_007}"
     new "サイト：（そんなっ！もうおしまいっ！？お、俺のドキドキを返せぇっ！）"
@@ -49492,7 +49492,7 @@ translate japanese strings:
     new "ルイズ：ひゃっ！"
 
     old "────Snap.{#sp91_s1843_006}"
-    new "null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：────ポッキン。"
 
     old "Ow ow…{#sp91_s1843_007}"
     new "サイト：いたたた……。"
@@ -49585,7 +49585,7 @@ translate japanese strings:
     new "ルイズ：……サイトぉ？"
 
     old "────Snap.{#sp91_s1849_005}"
-    new "null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：────ポッキン。"
 
     old "…Huh? E-Eep! U-Um… I-I'm sorry!{#sp91_s1849_006}"
     new "ルイズ：……って。き、きゃあっ！え、ええと。ご、ごめんなさいっ！"
@@ -49594,10 +49594,10 @@ translate japanese strings:
     new "サイト：……ルイズ？あ、あれ？一体どうしたんだろう……。"
 
     old "(If I finish this pocky stick… then right after that comes Louise's… W-What do I do!){#sp91_s1850_002}"
-    new "サイト：（こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）[VIBRATE vibrate(1)]"
+    new "サイト：（こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）"
 
     old "────Snap.{#sp91_s1850_003}"
-    new "null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：────ポッキン。"
 
     old "K-Kyaaaaah!!{#sp91_s1850_004}"
     new "ルイズ：きっ、きゃあああぁぁっっ！！"
@@ -49621,7 +49621,7 @@ translate japanese strings:
     new "ルイズ：……サ、サイトっ！"
 
     old "────Snap.{#sp91_s1851_006}"
-    new "null：────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "null：────ポッキン。"
 
     old "K-Kyaaaaah!!{#sp91_s1851_007}"
     new "ルイズ：きっ、きゃあああぁぁっっ！！"
@@ -49741,7 +49741,7 @@ translate japanese strings:
     new "サイト：（……どんな表情をしているんだろう？）"
 
     old "(S-Slowly, I open my eyes…){#sp91_s1857_003}"
-    new "サイト：（そ、そっと目を開いて……）[EVENT_CG event    image=+194, level=80]"
+    new "サイト：（そ、そっと目を開いて……）"
 
     old "Whoa!{#sp91_s1857_004}"
     new "サイト：うわっ！"
@@ -49777,7 +49777,7 @@ translate japanese strings:
     new "サイト：（……くっ、とまっちまった！）"
 
     old "(Here, finish the rest in one go!){#sp91_s1858_005}"
-    new "サイト：（ここは残りを一息にっ！）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "サイト：（ここは残りを一息にっ！）"
 
     old "…N-No! I can't take it anymore! I can't hold back!{#sp91_s1858_006}"
     new "ルイズ：……ダ、ダメっ！もう限界っ！耐えられないっ！"
@@ -49795,7 +49795,7 @@ translate japanese strings:
     new "サイト：ご、ごめん。これならどうだ？"
 
     old "(Pulling back would be rude, I guess… Let me lean in a little…){#sp91_s1859_005}"
-    new "サイト：（さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）[SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][EVENT_CG event    image=+214, level=80][TRANS trans(\"crossfade\", 1000)]"
+    new "サイト：（さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）"
 
     old "K-Kyaaaaah!! Too close—!{#sp91_s1859_006}"
     new "ルイズ：きっ、きゃあああぁぁっっ！！近すぎー！"
@@ -49804,7 +49804,7 @@ translate japanese strings:
     new "ルイズ：……サ、サイトが急に動くからよ！は、恥ずかしかったんだからぁ！"
 
     old "(If it's that embarrassing… you shouldn't have done it in the first place.){#sp91_s1860_004}"
-    new "サイト：（そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][BG       stage    hide][COFFEE]"
+    new "サイト：（そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）"
 
     old "Hey, hey, Saito. Come here a moment.{#sp_d1_d_000}"
     new "ルイズ：ね、ねえ、サイト。ちょっとこっちに来て。"
@@ -50062,5 +50062,5 @@ translate japanese strings:
     new "サイト：（なんだこの、気恥ずかしいやら痒いやら、複雑な気分は……）"
 
     old "(What kind of penalty game is this…?){#sp_d1_d_079}"
-    new "サイト：（なんの罰ゲームっすか……）[SE       se1      stop=1][BGM      bgm      stop=1000][SPRITE   lay1     hide][SPRITE   lay5     hide][EVENT_CG event    hide][COFFEE]"
+    new "サイト：（なんの罰ゲームっすか……）"
 

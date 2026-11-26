@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (306)
+## WARNING (307)
 
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -289,7 +289,7 @@
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/russian at game/tl/russian/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
 - I1 ch0: 16 script strings > 15 source talk
-- I1 ch1: 1313 script strings > 1244 source talk
+- I1 ch1: 1318 script strings > 1244 source talk
 - I1 ch2: 1468 script strings > 1382 source talk
 - I1 ch3: 1175 script strings > 1078 source talk
 - I1 ch4: 1143 script strings > 1072 source talk
@@ -316,6 +316,7 @@
 - I1 ch26: 637 script strings > 612 source talk
 - I1 ch27: 362 script strings > 346 source talk
 - I1 ch28: 213 script strings > 206 source talk
+- W6 placeholder id(165) has a name in image_id_map.csv at game/chapters/extra/sp90.rpy:3080 (run tools/replace_bg_placeholders.py --apply)
 
 ## INFO (6)
 
@@ -323,6 +324,6 @@
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15801 ogg check SKIPPED (audio not installed)
 - I1 ch11: strings=439 source_talk=618 (gap expected)
-- image map: ids=313 named=211 open=102 | placeholders=809 in 61 file(s)
-- labels=1550 rpy=238 strings(strict=18312) tl_old=japanese:18820,russian:18847
+- image map: ids=313 named=211 open=102 | placeholders=829 in 61 file(s)
+- labels=1550 rpy=238 strings(strict=18317) tl_old=japanese:18825,russian:18852
 

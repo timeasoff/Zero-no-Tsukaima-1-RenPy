@@ -44,6 +44,8 @@ label ch1_10:
 
 label date_louise_1:
     $ fade_fx("louise_room", new_music="t5")
+    # （そうだな、放っとくとなにかとうるさいし、 / ここはご主人様に声かけてみるか）
+    th "Right, if I leave her alone she'll only make a fuss — maybe I'll call on my master."
     $ show_sprites(("s 1"))
     voice "ch1.10_s_001"
     s "Hey, Louise! You in there?"
@@ -190,6 +192,8 @@ label date_louise_1:
 
 label date_siesta_1:
     $ fade_fx("forest", new_music="t6", sprites=("si 1", "s 1"))
+    # （そうだな、仕事が休みのようなら、 / シエスタを誘ってみるか）
+    th "Right, if she's done with work for now, maybe I'll invite Siesta."
     voice "ch1.10_si_001"
     si "I'm sorry, Saito-san, for making you come all the way here with me."
 
@@ -343,6 +347,8 @@ label date_siesta_1:
 label date_tabitha_1:
     $ fade_fx("room", new_music="t8", sprites=("s 1"))
 
+    # （そうだな、こんないい天気だし、 / たまにはタバサも誘って外に出てみようかな）
+    th "Right, it's such nice weather today — maybe I'll invite Tabitha and go outside for once."
     voice "ch1.10_s_039"
     s "Yo, Tabitha."
 
@@ -577,6 +583,8 @@ label date_tabitha_1:
 
 label date_kirche_1:
     $ fade_fx("room", new_music="t7", sprites=("s 1"))
+    # （そうだな、せっかくだからここは / キュルケを誘ってみるか）
+    th "Right, since I've got the chance, maybe I'll invite Kirche."
     voice "ch1.10_s_065"
     s "Hey, Kirche, are you there?"
 
@@ -801,6 +809,8 @@ label date_kirche_1:
 
 label date_haruna_1:
     $ fade_fx("louise_room", new_music="t18", sprites=("s 1"))
+    # （そうだな、１人じゃ退屈してるだろうし、 / 春奈を誘ってみるか）
+    th "Right, she must be bored all by herself — maybe I'll invite Haruna."
     voice "ch1.10_s_089"
     s "Yeah, maybe I should invite Haruna…"
 

@@ -1464,3 +1464,18 @@ translate japanese strings:
     old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     new "（お姫さま……真面目なだけに、　こういうときは辛いんだろうな……）"
 
+    old "Right, if I leave her alone she'll only make a fuss — maybe I'll call on my master."
+    new "（そうだな、放っとくとなにかとうるさいし、 / ここはご主人様に声かけてみるか）"
+
+    old "Right, if she's done with work for now, maybe I'll invite Siesta."
+    new "（そうだな、仕事が休みのようなら、 / シエスタを誘ってみるか）"
+
+    old "Right, it's such nice weather today — maybe I'll invite Tabitha and go outside for once."
+    new "（そうだな、こんないい天気だし、 / たまにはタバサも誘って外に出てみようかな）"
+
+    old "Right, since I've got the chance, maybe I'll invite Kirche."
+    new "（そうだな、せっかくだからここは / キュルケを誘ってみるか）"
+
+    old "Right, she must be bored all by herself — maybe I'll invite Haruna."
+    new "（そうだな、１人じゃ退屈してるだろうし、 / 春奈を誘ってみるか）"
+

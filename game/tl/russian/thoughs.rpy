@@ -1458,3 +1458,18 @@ translate russian strings:
     old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     new "Принцесса… для той, что всё воспринимает всерьёз, такие минуты, наверное, проходят тем тяжелее…"
 
+    old "Right, if I leave her alone she'll only make a fuss — maybe I'll call on my master."
+    new "Ладно, если оставить всё как есть — одни неприятности. Позову-ка я свою госпожу."
+
+    old "Right, if she's done with work for now, maybe I'll invite Siesta."
+    new "Ладно, если она сейчас свободна — позову Сиесту."
+
+    old "Right, it's such nice weather today — maybe I'll invite Tabitha and go outside for once."
+    new "Ладно, погода сегодня прекрасная — может, позову Табиту и выйду наконец из комнаты."
+
+    old "Right, since I've got the chance, maybe I'll invite Kirche."
+    new "Ладно, раз представился случай — позову Кирке."
+
+    old "Right, she must be bored all by herself — maybe I'll invite Haruna."
+    new "Ладно, одной ей наверняка скучно — позову Харуну."
+

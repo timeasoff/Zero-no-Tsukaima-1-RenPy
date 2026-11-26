@@ -297,6 +297,7 @@ label sp91_scene_1706:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
+    $ dissolve_fx("id(185)")
     th "…{#sp91_s1706_012}"
 
     # （……はぁ。結局、ルイズは一日べったりだったし）
@@ -352,6 +353,7 @@ label sp91_scene_1707:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
+    $ dissolve_fx("id(185)")
     th "…{#sp91_s1707_009}"
 
     # な、なあ。ルイズ。
@@ -467,6 +469,7 @@ label sp91_scene_1709:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
+    $ dissolve_fx("id(187)")
     th "…{#sp91_s1709_008}"
 
     # さぁ、洗ってあげるわよ。早く背中向けなさい！
@@ -1925,6 +1928,7 @@ label sp91_scene_1747:
     s "(But I can't hold back! My reason is at its limit!){#sp91_s1747_002}"
 
     # （ルっ、ルイズぅぅっ！）[EVENT_CG event    image=+183, level=80]
+    $ dissolve_fx("id(183)")
     s "(L-Louiseeee…!){#sp91_s1747_003}"
 
     # 何、振り向こうとしてるのよ、このバカ犬っ！
@@ -2635,6 +2639,7 @@ label sp91_scene_1769:
     s "(…K-Keep calm! Stay calm!){#sp91_s1769_009}"
 
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
+    $ dissolve_fx("id(185)")
     th "…{#sp91_s1769_010}"
 
     # ……むにゃむにゃ……。
@@ -3533,6 +3538,7 @@ label sp91_scene_1792:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
+    $ dissolve_fx("id(187)")
     th "……… …… …{#sp91_s1792_008}"
 
     # ……ま、まったく、無駄に広い背中ね。
@@ -3847,6 +3853,7 @@ label sp91_scene_1798:
     s "…I don't understand it at all. Really.{#sp91_s1798_004}"
 
     # （……もし他の女の子とかにバレたりしたら大変だよな）[EVENT_CG event    image=+188
+    $ dissolve_fx("id(188)")
     s "…That'd be terrible if another girl found out.{#sp91_s1798_005}"
 
     # ……なにか失礼なコト考えてるわね。
@@ -3916,6 +3923,7 @@ label sp91_scene_1800:
     s "N-No, it's not wrong, but…{#sp91_s1800_008}"
 
     # （す、スクール水着？）[EVENT_CG event    image=+187, level=80]
+    $ dissolve_fx("id(187)")
     s "A-A school swimsuit?{#sp91_s1800_009}"
 
     # 力加減とかの希望があれば聞いてあげるから、ちゃんと言うのよ？
@@ -4302,6 +4310,7 @@ label sp91_scene_1808:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
+    $ dissolve_fx("id(187)")
     th "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_013}"
 
     # （はあ、なんでこんなことに？）
@@ -4524,6 +4533,7 @@ label sp91_scene_1812:
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 1000)]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
+    $ dissolve_fx("id(187)")
     th "………。……。…。{#sp91_s1812_005}"
 
     # ……はいっ、おしまいっ！
@@ -4657,6 +4667,7 @@ label sp91_scene_1815:
     s "She's cute!{#sp91_s1815_003}"
 
     # （でも、貧乳が……）[EVENT_CG event    image=+191, level=80]
+    $ dissolve_fx("id(191)")
     s "(But… she's flat-chested…){#sp91_s1815_004}"
 
     # サイト……。……いま、何かとんでもないことを考えなかった？
@@ -4686,6 +4697,7 @@ label sp91_scene_1816:
     l "Jeez, Saito. Praise me properly!{#sp91_s1816_002}"
 
     # （そんな、無茶な……）[EVENT_CG event    image=+191, level=80]
+    $ dissolve_fx("id(191)")
     s "(That's so unreasonable…){#sp91_s1816_003}"
 
     # な、なによ。不満？
@@ -4787,6 +4799,7 @@ label sp91_scene_1818:
     s "If it's the thorns of that beautiful rose, I'll gladly accept them!{#sp91_s1818_006}"
 
     # （……なんだかギーシュになった気分だなあ）[EVENT_CG event    image=+192, lev
+    $ dissolve_fx("id(192)")
     s "(……Feels like I've become Guiche, somehow.){#sp91_s1818_007}"
 
     # ちょっと引っかかるところがなくもないけど。でも、ええと……あ、ありがと。
@@ -5345,6 +5358,7 @@ label sp91_scene_1832:
     l "…Saito, you're missing something important—love, passion, that sort of thing.{#sp91_s1832_002}"
 
     # （……そ、そうなのかな？）[EVENT_CG event    image=+192, level=80]
+    $ dissolve_fx("id(192)")
     s "…I-Is that really so, I wonder?{#sp91_s1832_003}"
 
     # ……ねえ、サイト。こういうお話を知ってる？
