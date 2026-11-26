@@ -182,7 +182,7 @@ label siesta_hallway_ch3_3:
 
     # [lay5 hide][BG hide][EVENT_CG +217] → CG «Сиеста с ношей»
     $ show_sprites(None)
-    $ fade_fx("SCENEDAT.BIN_00000217.TM2_0000", type="cg")
+    $ fade_fx("si_bag", type="cg")
 
     voice "ch3.3_si_001"
     si "…!? S-Saito-san!!"
@@ -194,7 +194,7 @@ label siesta_hallway_ch3_3:
     s "That load looks brutal to carry. Want a hand?"
 
     # [EVENT_CG +218]
-    $ dissolve_fx("SCENEDAT.BIN_00000218.TM2_0000", type="cg")
+    $ dissolve_fx("si_bag_2", type="cg")
 
     voice "ch3.3_si_002"
     si "Um, well, you see…"
@@ -203,7 +203,7 @@ label siesta_hallway_ch3_3:
     s "What's wrong? You don't have to hold back."
 
     # [EVENT_CG +217]
-    $ dissolve_fx("SCENEDAT.BIN_00000217.TM2_0000", type="cg")
+    $ dissolve_fx("si_bag", type="cg")
 
     voice "ch3.3_si_003"
     si "No, I'm fine…"
@@ -228,7 +228,7 @@ label siesta_hallway_ch3_3:
 
             # [BGM stop=1000], пауза, [EVENT_CG +218] (crossfade), [BGM play=+30] → t29
             stop music fadeout 1.0
-            $ dissolve_fx("SCENEDAT.BIN_00000218.TM2_0000", type="cg")
+            $ dissolve_fx("si_bag_2", type="cg")
             play music t29
 
             voice "ch3.3_si_005"
@@ -252,7 +252,7 @@ label siesta_hallway_ch3_3:
             s "Did I do something to offend you?"
 
             # [EVENT_CG +218]
-            $ dissolve_fx("SCENEDAT.BIN_00000218.TM2_0000", type="cg")
+            $ dissolve_fx("si_bag_2", type="cg")
 
             voice "ch3.3_si_007"
             si "N-no, I haven't! Not at all!"
@@ -287,7 +287,7 @@ label siesta_hallway_ch3_3:
             s "You're kidding."
 
             # [EVENT_CG +218]
-            $ dissolve_fx("SCENEDAT.BIN_00000218.TM2_0000", type="cg")
+            $ dissolve_fx("si_bag_2", type="cg")
 
             voice "ch3.3_si_011"
             si "Yes.{#ch3.3_si_011}"

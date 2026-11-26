@@ -35,7 +35,7 @@ label sp90_scene_1535:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # あっちにほいほい、こっちにほいほい、だらしなくしっぽを振って回ってるんじゃないわよっ！
     voice "sp90_s1535_020"
@@ -122,7 +122,7 @@ label sp90_scene_1536:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # なにニヤニヤニヤニヤしてるのよ！だらしない顔してるんじゃないわよっ！！
     voice "sp90_s1536_020"
@@ -205,7 +205,7 @@ label sp90_scene_1537:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # あ・れ・ほ・ど！しっぽ振って回るな、って言ってるのに、まだ分からないのかしら！
     voice "sp90_s1537_020"
@@ -1218,7 +1218,7 @@ label sp90_scene_1553:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # 話せば分かる！
     voice "sp90_s1553_002"
     s "If you'd just talk to me, you'd understand!{#sp90_s1553_002}"
@@ -1252,7 +1252,7 @@ label sp90_scene_1554:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # 横暴だぞっ！
     voice "sp90_s1554_002"
     s "That's tyrannical!{#sp90_s1554_002}"
@@ -1286,7 +1286,7 @@ label sp90_scene_1555:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # （ここは無抵抗主義で……）
     s "(Non-resistance, that's the way to go…){#sp90_s1555_002}"
 
@@ -1335,7 +1335,7 @@ label sp90_scene_1556:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # 馬鹿っ！馬鹿っ！
     voice "sp90_s1556_002"
     l "Idiot! Idiot!{#sp90_s1556_002}"
@@ -1488,7 +1488,7 @@ label sp90_scene_1558:
     s "The wise and forgiving Louise-sama.{#sp90_s1558_002}"
 
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # あら、分かってきたじゃない。最初からそういう殊勝な態度をとっておけば良かったのよ。
     voice "sp90_s1558_004"
     l "My, look who's learning. You should have behaved yourself like that from the start.{#sp90_s1558_004}"
@@ -1589,7 +1589,7 @@ label sp90_scene_1561:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # す、隙あり！
     voice "sp90_s1561_002"
     s "An opening!{#sp90_s1561_002}"
@@ -1623,7 +1623,7 @@ label sp90_scene_1562:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # む、無茶な命令には反対する権利があるっっっ！！
     voice "sp90_s1562_002"
     s "I have the right to object to unreasonable orders!!{#sp90_s1562_002}"
@@ -1657,7 +1657,7 @@ label sp90_scene_1563:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # キャインキャイン！
     voice "sp90_s1563_002"
     s "Kyah! Kyah!{#sp90_s1563_002}"
@@ -1715,7 +1715,7 @@ label sp90_scene_1564:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # 反省して、わたしに謝りなさい！
     voice "sp90_s1564_002"
     l "Reflect on it and apologize to me!{#sp90_s1564_002}"
@@ -1760,7 +1760,7 @@ label sp90_scene_1564:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ……はぁ……はぁ……はぁ……。
@@ -1795,7 +1795,7 @@ label sp90_scene_1565:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # 俺のかわいいご主人様です！
     voice "sp90_s1565_002"
     s "My cute mistress!{#sp90_s1565_002}"
@@ -1844,7 +1844,7 @@ label sp90_scene_1566:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # 俺の優しいご主人様です！
     voice "sp90_s1566_002"
     s "My kind mistress!{#sp90_s1566_002}"
@@ -1883,7 +1883,7 @@ label sp90_scene_1567:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # 俺の理不尽なご主人様です。
     voice "sp90_s1567_002"
     s "My unreasonable mistress.{#sp90_s1567_002}"
@@ -1971,7 +1971,7 @@ label sp90_scene_1569:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # （脱出するっっ！！）
     s "(I'm getting out of here!!){#sp90_s1569_002}"
 
@@ -2008,7 +2008,7 @@ label sp90_scene_1570:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # （……そ、そうだ。こんなときは相手をひるませて、脱出路を作るのだ！）
     s "(…Th-that's it. In a case like this, you stun your opponent and create an escape route!){#sp90_s1570_002}"
 
@@ -2053,7 +2053,7 @@ label sp90_scene_1571:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # ひっ、ひぃぃぃっ！！……バタッ。
     voice "sp90_s1571_002"
     s "H-hiiii!! …Thud.{#sp90_s1571_002}"
@@ -2099,7 +2099,7 @@ label sp90_scene_1572:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # そ、そんなしっぽ……。
     voice "sp90_s1572_002"
     l "T-that tail of yours…{#sp90_s1572_002}"
@@ -2270,7 +2270,7 @@ label sp90_scene_1574:
     s "Perish the thought!! I've been head over heels for my mistress from the very start!{#sp90_s1574_007}"
 
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000161.TM2_0000", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg")
     # まあ、いいけど……。
     voice "sp90_s1574_009"
     l "Well, fine…{#sp90_s1574_009}"
