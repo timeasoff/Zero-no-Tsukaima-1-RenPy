@@ -7421,3 +7421,26 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   strings=18644 (было 18639, +5), **RESULT: OK**.
 - RECORD: этот раздел; отчёт части — `reports/ch1/...`; правки подлежат коммиту
   отдельной порцией (скрипт + оба `tl/` + журнал).
+
+
+### 2026-11-26 — спрайты: аудит всех глав и заглушка id(787) из оригинала
+
+- USER DECISION: все места с `id` в спрайтах заменить заглушками в виде
+  оригинальных PS2-файлов из `ps2_source/IMAGES/ALL`; пользователь затем
+  подменит файлы апскейл-версиями. Аудит по всем главам — 4 субагента,
+  доска `T20261126-042500-5160`, маркеры S1…S4.
+- DETECT: 3 вызова `show_sprites(("id(787)"))` в гл. 8; остальные 775 `id(N)`
+  в `*_fx` — фоны/CG. CLASSIFICATION: ERROR (только для id(787)).
+- INVESTIGATE/COMPARE: имя файла = 8-значный HEX id (`image_id_map.csv:41`:
+  id 35 → `00000023`). 787 → `00000313`, оригинал
+  `ALL/characters/SCENEDAT.BIN_00000313.TM2_0000.PNG` найден. S4 сначала
+  применил decimal — 60 ложных «оригиналов»; после корректной проверки 0/60.
+  DISPOSITION ложного срабатывания: **FALSE POSITIVE**.
+- DECIDE/EDIT: 3 вызова + 4 комментария заменены на stem; создана lossless
+  webp-заглушка в `ZnT1_MEDIA/images/chara/`; заполнены строки 787 в
+  `image_id_map.csv` и `sprite_id_map.csv`. DISPOSITION: **FIXED**.
+- ОСТАЛОСЬ (OPEN/???): 101 id без hex-оригинала; PROVISIONAL 394/418/500/526/
+  570/572/768 и `soldier 1`; `extra/sp90.rpy:3080` `id(165)` при соседних
+  именованных `s_dog` — замена была бы догадкой, не сделана.
+- RECHECK: `check_project.py` errors=0, warnings=307, **RESULT: OK**;
+  `check_renpy_syntax.py` OK. RECORD: `reports/sprite_originals_20261126.md`.

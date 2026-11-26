@@ -12427,6 +12427,88 @@
       "status": "closed",
       "subtasks": [],
       "closed": "2026-11-25 00:36:30"
+    },
+    {
+      "id": "T20261126-042500-5160",
+      "created": "2026-11-26 04:25:00",
+      "request": "Проверить спрайты по всем главам: все id(K) в show_sprites заменить заглушками из оригиналов ps2_source/IMAGES/ALL (пользователь потом подменит на апскейл)",
+      "target": "extra",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Sprite id audit ch0-5",
+          "status": "done",
+          "created": "2026-11-26 04:25:14",
+          "started": null,
+          "finished": "2026-11-26 04:34:56",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-042500-5160/S1.result.md"
+          ],
+          "manual": "AUDIT ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope: game/chapters/0,1,2,3,4,5 . Find every occurrence of id( inside show_sprites( calls, plus comment lines containing SPRITE ... id(N) near them. For each id N check original at D:\\gameMake\\ZnT-1\\ZnT1\\ps2_source\\IMAGES\\ALL\\characters\\SCENEDAT.BIN_%08X.TM2_0000.PNG (format N as 8 uppercase hex digits), also ALL/cg and ALL/bg. Report exact file:line, id, original stem if exists, and whether D:\\gameMake\\ZnT-1\\ZnT1_MEDIA\\images\\chara\\<stem>.webp already exists. Also flag any *_fx call whose argument is id(N) but looks like a sprite. Write result marker as instructed by contract."
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Sprite id audit ch6-12",
+          "status": "done",
+          "created": "2026-11-26 04:25:22",
+          "started": null,
+          "finished": "2026-11-26 04:34:56",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-042500-5160/S2.result.md"
+          ],
+          "manual": "AUDIT ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope: game/chapters/6,7,8,9,10,11,12 . Find every occurrence of id( inside show_sprites( calls, plus comment lines containing SPRITE ... id(N) near them. For each id N check original at D:\\gameMake\\ZnT-1\\ZnT1\\ps2_source\\IMAGES\\ALL\\characters\\SCENEDAT.BIN_%08X.TM2_0000.PNG (format N as 8 uppercase hex digits), also ALL/cg and ALL/bg. Report exact file:line, id, original stem if exists, and whether D:\\gameMake\\ZnT-1\\ZnT1_MEDIA\\images\\chara\\<stem>.webp already exists. Also flag any *_fx call whose argument is id(N) but looks like a sprite. Write result marker as instructed by contract."
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Sprite id audit ch13-19",
+          "status": "done",
+          "created": "2026-11-26 04:25:22",
+          "started": null,
+          "finished": "2026-11-26 04:34:56",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-042500-5160/S3.result.md"
+          ],
+          "manual": "AUDIT ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope: game/chapters/13,14,15,16,17,18,19 . Find every occurrence of id( inside show_sprites( calls, plus comment lines containing SPRITE ... id(N) near them. For each id N check original at D:\\gameMake\\ZnT-1\\ZnT1\\ps2_source\\IMAGES\\ALL\\characters\\SCENEDAT.BIN_%08X.TM2_0000.PNG (format N as 8 uppercase hex digits), also ALL/cg and ALL/bg. Report exact file:line, id, original stem if exists, and whether D:\\gameMake\\ZnT-1\\ZnT1_MEDIA\\images\\chara\\<stem>.webp already exists. Also flag any *_fx call whose argument is id(N) but looks like a sprite. Write result marker as instructed by contract."
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "Sprite id audit ch20-28+extra",
+          "status": "done",
+          "created": "2026-11-26 04:25:22",
+          "started": null,
+          "finished": "2026-11-26 04:34:56",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-042500-5160/S4.result.md"
+          ],
+          "manual": "AUDIT ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope: game/chapters/20,21,22,23,24,25,26,27,28 and game/chapters/extra . Find every occurrence of id( inside show_sprites( calls, plus comment lines containing SPRITE ... id(N) near them. For each id N check original at D:\\gameMake\\ZnT-1\\ZnT1\\ps2_source\\IMAGES\\ALL\\characters\\SCENEDAT.BIN_%08X.TM2_0000.PNG (format N as 8 uppercase hex digits), also ALL/cg and ALL/bg. Report exact file:line, id, original stem if exists, and whether D:\\gameMake\\ZnT-1\\ZnT1_MEDIA\\images\\chara\\<stem>.webp already exists. Also flag any *_fx call whose argument is id(N) but looks like a sprite. Write result marker as instructed by contract."
+        }
+      ],
+      "closed": "2026-11-26 04:34:56"
     }
   ]
 }

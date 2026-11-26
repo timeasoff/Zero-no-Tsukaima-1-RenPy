@@ -8,7 +8,7 @@
 #   PS2 voice IDs: s=13560-13616, h=852-891, l=7407-7420, k=3858-3862, m=4172-4173, si=15167-15173
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL.
 #   398 → s 1 shy (есть в справочнике sprite_id_map.csv).
-#   787 → id(787) (НЕТ в sprite_id_map.csv — placeholder).
+#   787 → SCENEDAT.BIN_00000313.TM2_0000 (НЕТ в sprite_id_map.csv — placeholder).
 # Фоны: white=white, SCENEDAT.BIN_00000029.TM2_0000=..., id(42)=..., sky_night=... — некоторые пустые filenames
 #   в image_id_map.csv (заглушки id(K), требуют решения человека).
 # CG: 265, 266, 267 — в справочнике (каждое по одной сцене).
@@ -964,8 +964,8 @@ label ch8:
     # JA[13615]: は、はい。 / 聞いてます。
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
-    # [SPRITE lay8 image=+787 level=140 dir=1C → id(787)]
-    $ show_sprites(("id(787)"))
+    # [SPRITE lay8 image=+787 level=140 dir=1C → SCENEDAT.BIN_00000313.TM2_0000]
+    $ show_sprites(("SCENEDAT.BIN_00000313.TM2_0000"))
     # アンリエッタ：本当に？  [voice 891]
     voice "ch8_h_040"
     h "Really?{#ch8_h_040}"
