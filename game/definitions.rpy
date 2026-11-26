@@ -185,6 +185,9 @@ image cg l_k_fight_4 = "cg/l_k_fight_4.webp"
 image cg ak_appear = "cg/ak_appear.webp"
 image cg ak_sky = "cg/ak_sky.webp"
 image cg l_si_agreement = "cg/l_si_agreement.webp"
+image cg ha_crying = "cg/ha_crying.webp"
+image cg l_stepon_s = "cg/l_stepon_s.webp"
+
 
 
 image cg ak_appear_evening = "cg/ak_appear_evening.webp"
@@ -192,6 +195,11 @@ image cg l_milk = "cg/l_milk.webp"
 image cg k_swim = "cg/k_swim.webp"
 image cg s_ha_book = "cg/s_ha_book.webp"
 image cg l_si_sleep = "cg/l_si_sleep.webp"
+image cg si_bag = "cg/si_bag.webp"
+image cg si_bag_2 = "cg/si_bag_2.webp"
+image cg s_bedding = "cg/s_bedding.webp"
+image cg s_bedding_2 = "cg/s_bedding_2.webp"
+
 
 
 
