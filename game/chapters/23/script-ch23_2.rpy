@@ -407,7 +407,7 @@ label ch23_2_scene_873:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：これはトリスタニアとその周辺の地図ですね。
     voice "ch23_l_047"
@@ -503,7 +503,7 @@ label ch23_2_scene_873:
 label ch23_2_scene_874:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

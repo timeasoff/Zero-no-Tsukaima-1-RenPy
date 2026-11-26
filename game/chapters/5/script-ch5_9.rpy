@@ -35,7 +35,7 @@ label ch5_9_r6_haruna:
     th "……… …… …{#ch5_9_s1154_8}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1154_9}"
     # [EVENT_CG event image=+147, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000147.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000147.TM2_0000", type="cg")
     voice "ch5.9_s_001"
     s "We can buy a little time here.{#ch5_9_v8835}"
     voice "ch5.9_ha_003"
@@ -176,7 +176,7 @@ label ch5_9_r5_henrietta:
     th "……… …… …{#ch5_9_s1159_64}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1159_65}"
     # [EVENT_CG event image=+146, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000146.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000146.TM2_0000", type="cg")
     voice "ch5.9_s_023"
     s "We can buy a little time here.{#ch5_9_v8857}"
     voice "ch5.9_h_003"

@@ -10,7 +10,7 @@ label ch12_3_scene_535:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000", type="cg")
     # サイト：アキナ！  [voice 13361]
     voice "ch12_s_065"
     s "Akina!{#ch12_s_065}"
@@ -39,7 +39,7 @@ label ch12_3_scene_536:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000", type="cg")
     # サイト：ウェザリー！
     voice "ch12_s_068"
     s "Weatherly! How could you do this to Haruna…!{#ch12_s_068}"
@@ -60,7 +60,7 @@ label ch12_3_scene_537:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000", type="cg")
     # サイト：ウェザリー……。
     voice "ch12_s_070"
     s "Weatherly… Why! For the likes of Reconquista…!{#ch12_s_070}"
@@ -258,7 +258,7 @@ label ch12_3_scene_538:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：サイト、これも戦いなの。
     voice "ch12_l_072"
@@ -277,7 +277,7 @@ label ch12_3_scene_538:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
@@ -454,7 +454,7 @@ label ch12_3_scene_539:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+126, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+16]
     play music t15 fadein 1.0
@@ -490,7 +490,7 @@ label ch12_3_scene_539:
     s "Um, Akina-san? What's a 'Kyukon'?{#ch12_s_104}"
 
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # アキナ：な、なによ！
     voice "ch12_ak_062"
     ak "W-What's that! It's obvious, isn't it!{#ch12_ak_062}"
@@ -500,7 +500,7 @@ label ch12_3_scene_539:
     ak "A proposal! A proposal!{#ch12_ak_063}"
 
     # [EVENT_CG event    image=+127, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000127.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000127.TM2_0000", type="cg")
     # アキナ：つまり、あなたがわたしにアイラブユーよ。  [voice 9]
     voice "ch12_ak_064"
     ak "In other words, you're saying 'I love you' to me!{#ch12_ak_064}"
@@ -521,13 +521,13 @@ label ch12_3_scene_539:
     s "(No, it's not that I don't understand. Akina's still too out there…){#ch12_s_108}"
 
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # アキナ：……鈍感！
     voice "ch12_ak_065"
     ak "…Idiot! That's why Louise calls you a stupid dog.{#ch12_ak_065}"
 
     # [EVENT_CG event    image=+126, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000", type="cg")
     # アキナ：いい、あのね……。  [voice 11]
     voice "ch12_ak_066"
     ak "All right, listen…{#ch12_ak_066}"
@@ -537,7 +537,7 @@ label ch12_3_scene_539:
     ak "H-Haruna likes Hiraga-kun… I mean, Saito. That's why she's waiting so faithfully.{#ch12_ak_067}"
 
     # [EVENT_CG event    image=+127, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000127.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000127.TM2_0000", type="cg")
     # アキナ：あなたが……サイトが……、
     voice "ch12_ak_068"
     ak "For you… for Saito to propose 'marriage'.{#ch12_ak_068}"
@@ -555,13 +555,13 @@ label ch12_3_scene_539:
     s "W-We're high school students, you know.{#ch12_s_111}"
 
     # [EVENT_CG event    image=+126, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000126.TM2_0000", type="cg")
     # アキナ：だって、ライバルが多いし……、
     voice "ch12_ak_069"
     ak "But there are lots of rivals… and Mama said you can't even hold hands unless you're married!{#ch12_ak_069}"
 
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # アキナ：と、とにかく！
     voice "ch12_ak_070"
     ak "A-Anyway! This is Haruna's wish!{#ch12_ak_070}"
@@ -606,7 +606,7 @@ label ch12_3_scene_540:
     # [BGM      bgm      play=+16]
     play music t15 fadein 1.0
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # サイト：そ、それって、ホントに春奈の望みなの？  [voice 8113]
     voice "ch12_s_120"
     s "S-So that really was Haruna's wish?{#ch12_s_120}"
@@ -616,7 +616,7 @@ label ch12_3_scene_540:
     s "Maybe it was Akina's…{#ch12_s_121}"
 
     # [EVENT_CG event    image=+127, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000127.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000127.TM2_0000", type="cg")
     # アキナ：ち、違うわよ！
     voice "ch12_ak_071"
     ak "T-That's not true! Akina may want it too, but so do I!{#ch12_ak_071}"
@@ -678,7 +678,7 @@ label ch12_3_scene_541:
     # [BGM      bgm      play=+16]
     play music t15 fadein 1.0
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # サイト：……ホントにアキナ？  [voice 8120]
     voice "ch12_s_127"
     s "…Really Akina?{#ch12_s_127}"
@@ -737,7 +737,7 @@ label ch12_3_scene_542:
     # [BGM      bgm      play=+16]
     play music t15 fadein 1.0
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000128.TM2_0000", type="cg")
     # サイト：……ホントは誰なの？  [voice 8124]
     voice "ch12_s_131"
     s "…Who are you really?{#ch12_s_131}"

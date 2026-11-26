@@ -542,7 +542,7 @@ label ch14_1_scene_588:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3")
+    $ dissolve_fx("k_hug_3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ！
     voice "ch14_s_040"
@@ -830,7 +830,7 @@ label ch14_1_scene_594:
     # [SPRITE   lay20    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
@@ -886,7 +886,7 @@ label ch14_1_scene_595:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000", type="cg")
     # サイト：分かった。
     voice "ch14_s_053"
     s "Got it. Then I'll go get Louise…{#ch14_s_053}"
@@ -908,7 +908,7 @@ label ch14_1_scene_596:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000", type="cg")
     # サイト：キュルケ、１人で敵を引きつけるのか？
     voice "ch14_s_055"
     s "Kirche, drawing them all on alone? That's too dangerous.{#ch14_s_055}"
@@ -942,7 +942,7 @@ label ch14_1_scene_597:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000", type="cg")
     # サイト：微熱だと水が蒸発しないだろ。  [voice 12960]
     voice "ch14_s_058"
     s "With a slight fever, you can't evaporate water.{#ch14_s_058}"
@@ -971,7 +971,7 @@ label ch14_1_scene_598:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000", type="cg")
     # [SPRITE   lay11    hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]

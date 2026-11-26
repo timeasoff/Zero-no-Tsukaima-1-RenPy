@@ -140,7 +140,7 @@ label ch26_2_scene_945:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：中座して失礼しました。
     voice "ch26_h_003"
@@ -569,7 +569,7 @@ label ch26_2_scene_951:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3")
+    $ dissolve_fx("k_hug_3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]

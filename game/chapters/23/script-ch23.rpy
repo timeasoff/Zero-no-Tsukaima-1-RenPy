@@ -239,7 +239,7 @@ label ch23_1_scene_854:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サイトさんっ！  [voice 14993]
     voice "ch23_si_001"
@@ -339,7 +339,7 @@ label ch23_1_scene_855:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000", type="cg")
     # サイト：大丈夫、無茶はしないよ。  [voice 12281]
     voice "ch23_s_023"
     s "Don't worry. I won't do anything reckless.{#ch23_s_023}"
@@ -364,7 +364,7 @@ label ch23_1_scene_856:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000", type="cg")
     # サイト：ごめん、シエスタ。
     voice "ch23_s_026"
     s "Sorry, Siesta. I'm… going to fight the bomber. To protect the people I care about.{#ch23_s_026}"
@@ -385,7 +385,7 @@ label ch23_1_scene_857:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000", type="cg")
     # サイト：俺だって戦いは怖いよ。  [voice 12286]
     voice "ch23_s_028"
     s "I'm scared of fighting, too.{#ch23_s_028}"
@@ -410,7 +410,7 @@ label ch23_1_scene_858:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000227.TM2_0000", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -423,7 +423,7 @@ label ch23_1_scene_858:
 label ch23_1_scene_859:
 
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
@@ -464,7 +464,7 @@ label ch23_1_scene_860:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000", type="cg")
     # サイト：うん、ありがとう。
     voice "ch23_s_033"
     s "Yeah, thanks. When the fight's over, I'll come straight back to return it.{#ch23_s_033}"
@@ -481,7 +481,7 @@ label ch23_1_scene_861:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000", type="cg")
     # サイト：ありがとう、シエスタ。
     voice "ch23_s_034"
     s "Thanks, Siesta. With this, not even a bomb can hit me.{#ch23_s_034}"
@@ -491,7 +491,7 @@ label ch23_1_scene_861:
     s "Even if it does, I'll pretend it didn't.{#ch23_s_035}"
 
     # [EVENT_CG event    image=+225, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000225.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000225.TM2_0000", type="cg")
     # シエスタ：もぅ、サイトさんったら……。
     voice "ch23_si_023"
     si "Honestly, Saito-san… Please don't do anything reckless…?{#ch23_si_023}"
@@ -508,13 +508,13 @@ label ch23_1_scene_862:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000", type="cg")
     # サイト：お守りをつけてると、
     voice "ch23_s_037"
     s "Wearing this charm makes me feel stronger. I'll do my best.{#ch23_s_037}"
 
     # [EVENT_CG event    image=+225, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000225.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000225.TM2_0000", type="cg")
     # シエスタ：サイトさん……。  [voice 15018]
     voice "ch23_si_024"
     si "Saito-san…{#ch23_si_024}"
@@ -527,7 +527,7 @@ label ch23_1_scene_863:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000", type="cg")
     # → next scene 864
     $ check_kiss()
     if zero_kiss:
@@ -540,7 +540,7 @@ label ch23_1_scene_864:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000", type="cg")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -612,7 +612,7 @@ label ch23_1_scene_864:
     s "…Hah!?{#ch23_s_043}"
 
     # [EVENT_CG event    image=+226, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000226.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000226.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：んっ……。  [voice 15025]
     voice "ch23_si_031"
@@ -646,7 +646,7 @@ label ch23_1_scene_865:
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000224.TM2_0000", type="cg")
     # → next scene 866
     jump ch23_1_scene_866
 
@@ -655,7 +655,7 @@ label ch23_1_scene_866:
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0
     # [EVENT_CG event    image=+226, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000226.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000226.TM2_0000", type="cg")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -825,7 +825,7 @@ label ch23_1_scene_867:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+130, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000130.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000130.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0067
     # サイト：（俺達を乗せたシルフィードが、

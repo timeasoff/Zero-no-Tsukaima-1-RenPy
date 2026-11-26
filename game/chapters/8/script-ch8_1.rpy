@@ -664,7 +664,7 @@ label ch8:
     # [BG stage hide]
     $ show_sprites(None)
     # [EVENT_CG event image=+265 level=80]
-    $ fade_fx("SCENEDAT.BIN_00000265.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000265.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：う、ん……。  [voice 872]
     voice "ch8_h_021"
@@ -705,7 +705,7 @@ label ch8:
 
     # ==== SCENE 412 ====
     # [EVENT_CG event image=+265 level=80]
-    $ fade_fx("SCENEDAT.BIN_00000265.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000265.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+16 → t15]
     play music t15 fadein 1.0
@@ -714,7 +714,7 @@ label ch8:
     h "Mm… hmm…{#ch8_h_023}"
     # JA[874]: う、ん……。
     # [EVENT_CG event image=+266 level=80]
-    $ fade_fx("SCENEDAT.BIN_00000266.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000266.TM2_0000", type="cg")
     # アンリエッタ：あ……ここ、は……。 / そう、宿屋でしたわね……。  [voice 875]
     voice "ch8_h_024"
     h "Ah… where is this…? / Right, it's an inn…{#ch8_h_024}"

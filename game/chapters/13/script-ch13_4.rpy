@@ -217,7 +217,7 @@ label ch13_4_scene_1184:
     # [BG       stage    hide]
     # null：………。 (no voice)
     # [EVENT_CG event    image=+250, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0080
     # サイト：（さすがキュルケ。
@@ -264,7 +264,7 @@ label ch13_4_scene_1185:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+250, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000", type="cg")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     hide]
@@ -334,7 +334,7 @@ label ch13_4_scene_1186:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+250, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000", type="cg")
     # サイト：（うわ、目を離すことができない。
     s "(Wow, I can't look away. Is this what charm is…?){#ch13_s_158}"
 
@@ -407,7 +407,7 @@ label ch13_4_scene_1187:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+250, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000250.TM2_0000", type="cg")
     # サイト：……ん？
     voice "ch13_s_163"
     s "…Hm? What's with this pressure!?{#ch13_s_163}"

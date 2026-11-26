@@ -569,7 +569,7 @@ label ch21_3_scene_804:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow")
+    $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：問答無用よ！  [voice 6602]
     voice "ch21_l_063"
@@ -1225,7 +1225,7 @@ label ch21_3_scene_1208:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3")
+    $ dissolve_fx("k_hug_3", type="cg")
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [TRANS trans("crossfade", 0)]

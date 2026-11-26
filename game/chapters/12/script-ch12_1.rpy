@@ -622,7 +622,7 @@ label ch12_1_scene_517:
     # [SPRITE   lay18    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：……。  [voice 7251]
     voice "ch12_l_031"
@@ -730,7 +730,7 @@ label ch12_1_scene_519:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+276, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000276.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000276.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
     play music t16 fadein 1.0

@@ -184,7 +184,7 @@ label ch26_3_scene_956:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+98, level=80]
-    $ dissolve_fx("terrorist3")
+    $ dissolve_fx("terrorist3", type="cg")
     # [SPRITE   lay21    x=304, y=416]
     # [SPRITE   lay19    x=304, y=416]
     # [SPRITE   lay1     x=304, y=416]

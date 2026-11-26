@@ -12,7 +12,7 @@ label ch27_1_scene_972:
 
     # [TITLE title("ハルナの秘密")]
     # [EVENT_CG event    image=+98, level=80]
-    $ dissolve_fx("terrorist3")
+    $ dissolve_fx("terrorist3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
@@ -786,7 +786,7 @@ label ch27_1_scene_981:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+206, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000206.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000206.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：姫さま、たびたびの急な訪問、
     voice "ch27_l_033"
@@ -801,7 +801,7 @@ label ch27_1_scene_981:
     h "In a situation like this, sticking to etiquette only makes the damage grow.{#ch27_h_002}"
 
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
     # ルイズ：実は……。
     voice "ch27_l_034"
     l "Actually… I'd like permission to use Void magic in the capital.{#ch27_l_034}"

@@ -46,7 +46,7 @@ label ch22_1_scene_806:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("si_wakeup")
+    $ dissolve_fx("si_wakeup", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     play sound sfx_0069
@@ -73,14 +73,14 @@ label ch22_1_scene_806:
     si "It's time to wake Miss Valliere.{#ch22_si_005}"
 
     # [EVENT_CG event    image=+216, level=80]
-    $ dissolve_fx("si_wakeup_2")
+    $ dissolve_fx("si_wakeup_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：ああ、そんな時間か……。
     voice "ch22_s_003"
     s "Ah, so it's that time… Thanks, Siesta.{#ch22_s_003}"
 
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("si_wakeup")
+    $ dissolve_fx("si_wakeup", type="cg")
     # シエスタ：いいえ、サイトさん。
     voice "ch22_si_006"
     si "Not at all, Saito-san. I'm glad I could be of help.{#ch22_si_006}"

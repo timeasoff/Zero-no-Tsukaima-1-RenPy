@@ -551,7 +551,7 @@ label ch17_1_scene_675:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -626,7 +626,7 @@ label ch17_1_scene_675:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：地図を見てください。
     voice "ch17_h_010"
@@ -673,7 +673,7 @@ label ch17_1_scene_676:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
@@ -718,7 +718,7 @@ label ch17_1_scene_677:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -753,7 +753,7 @@ label ch17_1_scene_678:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -863,7 +863,7 @@ label ch17_1_scene_679:
 label ch17_1_scene_680:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
@@ -947,7 +947,7 @@ label ch17_1_scene_681:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -976,7 +976,7 @@ label ch17_1_scene_682:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -1009,7 +1009,7 @@ label ch17_1_scene_683:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]

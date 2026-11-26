@@ -300,7 +300,7 @@ label ch5_11_date_henrietta:
 
 label ch5_11_date_henrietta_1130:
     # [EVENT_CG event image=+258, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000258.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000258.TM2_0000", type="cg")
     voice "ch5.11_s_096"
     s "I meant it.{#ch5_11_v8731}"
     voice "ch5.11_h_007"
@@ -378,7 +378,7 @@ label ch5_11_scene_343:
         jump ch10
 
 label ch5_11_date_louise_1105:
-    $ fade_fx("SCENEDAT.BIN_00000204.TM2_0000", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000204.TM2_0000", type="cg", new_music="t21")
     voice "ch5.11_s_029"
     s "Y-you look prettier than usual.{#ch5_11_v8638}"
     voice "ch5.11_l_001"
@@ -388,7 +388,7 @@ label ch5_11_date_louise_1105:
     jump ch5_11_date_louise_1108
 
 label ch5_11_date_louise_1106:
-    $ fade_fx("SCENEDAT.BIN_00000204.TM2_0000", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000204.TM2_0000", type="cg", new_music="t21")
     voice "ch5.11_s_031"
     s "You look the same as always.{#ch5_11_v8640}"
     voice "ch5.11_l_002"
@@ -398,7 +398,7 @@ label ch5_11_date_louise_1106:
     jump ch5_11_date_louise_1108
 
 label ch5_11_date_louise_1107:
-    $ fade_fx("SCENEDAT.BIN_00000204.TM2_0000", new_music="t21")
+    $ fade_fx("SCENEDAT.BIN_00000204.TM2_0000", type="cg", new_music="t21")
     voice "ch5.11_s_033"
     s "Does that dress fit you?{#ch5_11_v8642}"
     voice "ch5.11_l_003"

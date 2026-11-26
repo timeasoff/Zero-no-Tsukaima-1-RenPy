@@ -585,7 +585,7 @@ label ch27_2_scene_991:
     s "(What is she going to do…?){#ch27_s_107}"
 
     # [EVENT_CG event    image=+245, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000245.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000245.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：（……チュッ）  [voice 15751]
     voice "ch27_t_028"

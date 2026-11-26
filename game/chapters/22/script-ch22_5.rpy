@@ -279,7 +279,7 @@ label ch22_5_scene_1213:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+221, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000221.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000221.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：シエスタって、なんかすごく家庭的だよね？  [voice 8983]
     voice "ch22_s_190"
@@ -330,7 +330,7 @@ label ch22_5_scene_1213:
     s "Hmm?{#ch22_s_194}"
 
     # [EVENT_CG event    image=+222, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000222.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000222.TM2_0000", type="cg")
     # シエスタ：わたし、いつかサイトさんのことだけを
     voice "ch22_si_115"
     si "I want to be a busybody only for you, Saito-san, someday.{#ch22_si_115}"

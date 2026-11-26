@@ -123,7 +123,7 @@ label ch15_4_scene_654:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000", type="cg")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     hide]
     # [TRANS trans("crossfade", 0)]
@@ -248,7 +248,7 @@ label ch15_4_scene_655:
     # [SPRITE   lay21    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：さあ、虚無の魔法を、
     voice "ch15_l_088"
@@ -263,7 +263,7 @@ label ch15_4_scene_655:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]

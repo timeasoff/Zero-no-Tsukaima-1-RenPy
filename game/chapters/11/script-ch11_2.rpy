@@ -113,7 +113,7 @@ label ch11_2:
     # [BG stage hide]
     # [EVENT_CG event image=+298, level=80] [TRANS 1000]
     # CG placeholder
-    $ dissolve_fx("SCENEDAT.BIN_00000298.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000298.TM2_0000", type="cg")
     # ハルナ：ホントはね、最初から返事は決まってたの。 / 私がこの世界で生きてくためって考えればね。 [voice 2563]
     voice "ch11_ha_005"
     ha "Actually, my answer was decided from the start. / If I think about living in this world…{#ch11_ha_005}"
@@ -155,7 +155,7 @@ label ch11_2:
     s "I see, because I was here. / Wait, me?{#ch11_s_024}"
     # JA[13235]: サイト：なるほど、俺がいたからね。って俺？
     # [EVENT_CG event image=+299, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000299.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000299.TM2_0000", type="cg")
     # ハルナ：……うん。 [voice 2570]
     voice "ch11_ha_012"
     ha "…Yeah.{#ch11_ha_012}"
@@ -165,7 +165,7 @@ label ch11_2:
     s "Uh, um, that means…{#ch11_s_025}"
     # JA[13236]: サイト：え、えっと、それって……。
     # [EVENT_CG event image=+297, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000297.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000297.TM2_0000", type="cg")
     # ハルナ：でも、もういいの。 / もう、決めたから。 [voice 2571]
     voice "ch11_ha_013"
     ha "But it's okay now. / I've already decided.{#ch11_ha_013}"
@@ -187,7 +187,7 @@ label ch11_2:
     s "…{#ch11_s_039}"
     # JA[13238]: サイト：……。
     # [EVENT_CG event image=+299, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000299.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000299.TM2_0000", type="cg")
     # ハルナ：それにね、ウェザリーさんの劇団は / 旅回りだけど、トリスタニアにはよく / 来るらしいし……。 [voice 2574]
     voice "ch11_ha_016"
     ha "Weatherly-san's troupe travels around, but they say they come to Tristain often, so… {#ch11_ha_016}"

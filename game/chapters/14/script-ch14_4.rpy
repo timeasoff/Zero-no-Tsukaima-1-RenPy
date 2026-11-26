@@ -594,7 +594,7 @@ label ch14_4_scene_618:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    image=+254, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000254.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000254.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：おにいちゃんのおひざ、あったかーい。
     voice "ch14_k_094"
@@ -929,7 +929,7 @@ label ch14_4_scene_1189:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -958,7 +958,7 @@ label ch14_4_scene_1189:
     k "U-Um… Well…{#ch14_k_100}"
 
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000", type="cg")
     # キュルケ：おへやがこわいの……。  [voice 2861]
     voice "ch14_k_101"
     k "I'm scared of my room…{#ch14_k_101}"
@@ -1000,13 +1000,13 @@ label ch14_4_scene_1190:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000", type="cg")
     # サイト：だ、大歓迎……かな？  [voice 9083]
     voice "ch14_s_169"
     s "M-More than welcome… I think?{#ch14_s_169}"
 
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000", type="cg")
     # キュルケ：ホント！
     voice "ch14_k_105"
     k "Really! Big brother!{#ch14_k_105}"
@@ -1027,7 +1027,7 @@ label ch14_4_scene_1191:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000", type="cg")
     # サイト：はぁ、仕方ないか。  [voice 9085]
     voice "ch14_s_171"
     s "Sigh. All right, then.{#ch14_s_171}"
@@ -1037,7 +1037,7 @@ label ch14_4_scene_1191:
     s "Fine. You can, Kirche.{#ch14_s_172}"
 
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000", type="cg")
     # キュルケ：ホント！
     voice "ch14_k_107"
     k "Really! Big brother!{#ch14_k_107}"
@@ -1062,7 +1062,7 @@ label ch14_4_scene_1192:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000", type="cg")
     # サイト：ダメ！
     voice "ch14_s_175"
     s "No! Absolutely not!{#ch14_s_175}"
@@ -1084,7 +1084,7 @@ label ch14_4_scene_1192:
     s "O-All right! I said all right, so don't cry!{#ch14_s_177}"
 
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000", type="cg")
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -1111,7 +1111,7 @@ label ch14_4_scene_1193:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000", type="cg")
     # サイト：（体は大人、頭は子供……って
     s "(Body of an adult, mind of a child… What a handful…!){#ch14_s_179}"
 

@@ -29,7 +29,7 @@ label ch22_2:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("si_wakeup")
+    $ dissolve_fx("si_wakeup", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     play sound sfx_0069
@@ -40,10 +40,10 @@ label ch22_2:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # [EVENT_CG event    image=+216, level=80]
-    $ dissolve_fx("si_wakeup_2")
+    $ dissolve_fx("si_wakeup_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("si_wakeup")
+    $ dissolve_fx("si_wakeup", type="cg")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -507,7 +507,7 @@ label ch22_2_scene_817:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+223, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000223.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000223.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（次は、シエスタだ）
     s "(Next is Siesta.){#ch22_s_048}"

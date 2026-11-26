@@ -8,7 +8,7 @@ label ch26_4b:
 label ch26_4b_scene_967:
 
     # [EVENT_CG event    image=+241, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000241.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000241.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -17,7 +17,7 @@ label ch26_4b_scene_967:
     t "……Mm.{#ch26_4b_t_001}"
 
     # [EVENT_CG event    image=+243, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000243.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000243.TM2_0000", type="cg")
     # キュルケ：おはよう、タバサ。  [voice 3545]
     voice "ch26_4b_k_001"
     k "Good morning, Tabitha.{#ch26_4b_k_001}"
@@ -208,7 +208,7 @@ label ch26_4b_scene_968:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 971
     jump ch26_4b_scene_971
@@ -261,7 +261,7 @@ label ch26_4b_scene_969:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 971
     jump ch26_4b_scene_971
@@ -306,7 +306,7 @@ label ch26_4b_scene_970:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 971
     jump ch26_4b_scene_971
@@ -316,7 +316,7 @@ label ch26_4b_scene_971:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000", type="cg")
     # タバサ：……。
     t "……{#ch26_4b_t_021}"
 

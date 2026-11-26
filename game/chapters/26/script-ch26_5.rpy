@@ -284,7 +284,7 @@ label ch26_5_scene_1223:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+238, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000238.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000238.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：あっ……。  [voice 15400]
     voice "ch26_t_078"
@@ -314,7 +314,7 @@ label ch26_5_scene_1223:
     s "Yubi-piki, genman. If you lie—too bad! And I'll cut your finger off!{#ch26_s_228}"
 
     # [EVENT_CG event    image=+239, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000239.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000239.TM2_0000", type="cg")
     # タバサ：……。
     t "…{#ch26_t_081}"
 

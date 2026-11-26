@@ -366,7 +366,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
@@ -415,7 +415,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+241, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000241.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000241.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：んっ……。  [voice 15719]
     voice "ch26_t_053"

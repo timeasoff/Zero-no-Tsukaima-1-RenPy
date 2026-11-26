@@ -35,7 +35,7 @@ label ch17_2_scene_684:
 label ch17_2_scene_685:
 
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -116,7 +116,7 @@ label ch17_2_scene_686:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -149,7 +149,7 @@ label ch17_2_scene_687:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -187,7 +187,7 @@ label ch17_2_scene_688:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -273,7 +273,7 @@ label ch17_2_scene_689:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow")
+    $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
@@ -299,7 +299,7 @@ label ch17_2_scene_689:
     h "Fufufu… I'm relieved. If you two are this close… Surely, it'll be all right.{#ch17_h_034}"
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("ready_to_blow_2")
+    $ dissolve_fx("ready_to_blow_2", type="cg")
     # ルイズ：あう……。  [voice 6306]
     voice "ch17_l_045"
     l "Ugh…{#ch17_l_045}"

@@ -7478,3 +7478,11 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   неиспользуемым (удаление — только по подтверждению пользователя).
 - RECHECK: `check_project.py` errors=0, warnings=306, RESULT OK;
   `check_renpy_syntax.py` OK. RECORD: `reports/sprite_originals_20261126.md`.
+
+
+### 2026-11-26 — type cg audit
+
+- DETECT: 1041 CG-вызовов; 253 уже имели type cg, 788 — нет. sf_effect.rpy:297 показывает, что без флага CG показывается как фон.
+- INVESTIGATE: 11 ложных срабатываний (EVENT_CG в комментарии относится к предыдущему вызову); 4 shake_fx без изображения; 13 sky/sky_night — проектное соглашение.
+- DECIDE/EDIT: type cg добавлен в 777 вызовов в 51 файле. FIXED.
+- RECHECK: check_project errors=0 warnings=306 RESULT OK; syntax OK; повторный скан — 0 настоящих пропусков. RECORD: reports/cg_type_audit_20261126.md.

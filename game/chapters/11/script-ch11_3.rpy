@@ -724,7 +724,7 @@ label ch11_3_scene_489:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+277, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000277.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000277.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0

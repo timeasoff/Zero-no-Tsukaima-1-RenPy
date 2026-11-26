@@ -399,7 +399,7 @@ label ch15_3_scene_651:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+255, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000255.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000255.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+14]

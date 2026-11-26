@@ -651,7 +651,7 @@ label ch23_3_scene_889:
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：必ず成功させるから。
     voice "ch23_l_089"
@@ -670,7 +670,7 @@ label ch23_3_scene_889:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]

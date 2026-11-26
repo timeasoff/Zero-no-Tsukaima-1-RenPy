@@ -136,7 +136,7 @@ label ch24_1_scene_894:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+283, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000283.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000283.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
@@ -161,7 +161,7 @@ label ch24_1_scene_894:
     s "Ugh… Sniff… I'm glad I'm alive!{#ch24_s_013}"
 
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000", type="cg")
     # シエスタ：……はい？
     voice "ch24_si_013"
     si "…Huh? Um, Saito-san, why are you crying?{#ch24_si_013}"
@@ -175,7 +175,7 @@ label ch24_1_scene_894:
     s "Ah! I've never felt the light of Halkeginia shine this brightly before!!{#ch24_s_015}"
 
     # [EVENT_CG event    image=+283, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000283.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000283.TM2_0000", type="cg")
     # シエスタ：大丈夫ですか、サイトさん？
     voice "ch24_si_014"
     si "Are you all right, Saito-san? I have a handkerchief here… Here.{#ch24_si_014}"
@@ -199,7 +199,7 @@ label ch24_1_scene_894:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow")
+    $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
@@ -236,7 +236,7 @@ label ch24_1_scene_894:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サ、サイトさんっ！！
     voice "ch24_si_016"
@@ -267,7 +267,7 @@ label ch24_1_scene_895:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000", type="cg")
     # サイト：ううっ……シエスタがダメなら……。
     voice "ch24_s_020"
     s "Ugh… If Siesta's no good… Maybe Louise would wear it…{#ch24_s_020}"
@@ -277,7 +277,7 @@ label ch24_1_scene_895:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow")
+    $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：なにか、言ったかしら？  [voice 4561]
     voice "ch24_l_005"
@@ -345,7 +345,7 @@ label ch24_1_scene_896:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000", type="cg")
     # サイト：なんでもないでしゅ……。  [voice 8011]
     voice "ch24_s_023"
     s "It's nothing, really…{#ch24_s_023}"
@@ -355,7 +355,7 @@ label ch24_1_scene_896:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow")
+    $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ふんっ……。
     voice "ch24_l_007"
@@ -384,7 +384,7 @@ label ch24_1_scene_897:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000", type="cg")
     # サイト：俺が着る！  [voice 8013]
     voice "ch24_s_025"
     s "I'll wear it myself!{#ch24_s_025}"
@@ -394,7 +394,7 @@ label ch24_1_scene_897:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow")
+    $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：は？
     voice "ch24_l_008"
@@ -645,7 +645,7 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    image=+282, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000282.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000282.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サイトさんっ！！
     voice "ch24_si_023"

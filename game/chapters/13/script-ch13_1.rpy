@@ -111,7 +111,7 @@ label ch13_1_scene_549:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+112, level=80]
-    $ dissolve_fx("l_k_fight_3")
+    $ dissolve_fx("l_k_fight_3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：むっ、なによ！  [voice 3618]
     voice "ch13_k_004"
@@ -126,7 +126,7 @@ label ch13_1_scene_549:
     k "Getting worked up won't help! At this rate you'll never catch them.{#ch13_k_005}"
 
     # [EVENT_CG event    image=+113, level=80]
-    $ dissolve_fx("l_k_fight_4")
+    $ dissolve_fx("l_k_fight_4", type="cg")
     # ルイズ：な、なんですって！  [voice 6972]
     voice "ch13_l_006"
     l "W-What did you say!?{#ch13_l_006}"
@@ -505,7 +505,7 @@ label ch13_1_scene_555:
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：ふぁ……。
     voice "ch13_k_018"
@@ -540,7 +540,7 @@ label ch13_1_scene_556:
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：あら、考えが一致したわね、ダーリン。  [voice 3634]
     voice "ch13_k_020"
@@ -571,7 +571,7 @@ label ch13_1_scene_557:
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：あら、ダーリン。
     voice "ch13_k_022"
@@ -599,7 +599,7 @@ label ch13_1_scene_558:
     # [BG       stage    image=+41, level=200]
     $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [EVENT_CG event    image=+249, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000249.TM2_0000", type="cg")
     # キュルケ：大丈夫、ダーリン。
     voice "ch13_k_024"
     k "It's fine, darling. I have a proper plan. Right?{#ch13_k_024}"

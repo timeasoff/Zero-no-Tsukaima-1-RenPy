@@ -214,7 +214,7 @@ label ch15_2_scene_634:
 label ch15_2_scene_635:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -269,7 +269,7 @@ label ch15_2_scene_635:
     commander "Please look at this map. The sites of the bombings and the cannon positions match exactly.{#ch15_commander_006}"
 
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
     # アンリエッタ：こ、これは……。  [voice 687]
     voice "ch15_h_004"
     h "T-This is…{#ch15_h_004}"
@@ -663,7 +663,7 @@ label ch15_2_scene_640:
 label ch15_2_scene_641:
 
     # [EVENT_CG event    image=+206, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000206.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000206.TM2_0000", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -694,7 +694,7 @@ label ch15_2_scene_641:
     s "If one crashes in a city like this, do you have any idea what'll happen!?{#ch15_s_061}"
 
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
     # ルイズ：じゃあ、落させなきゃいいんでしょう！  [voice 7099]
     voice "ch15_l_051"
     l "Then just don't let it fall, silly!{#ch15_l_051}"
