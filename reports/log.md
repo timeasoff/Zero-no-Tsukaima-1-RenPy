@@ -7486,3 +7486,9 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
 - INVESTIGATE: 11 ложных срабатываний (EVENT_CG в комментарии относится к предыдущему вызову); 4 shake_fx без изображения; 13 sky/sky_night — проектное соглашение.
 - DECIDE/EDIT: type cg добавлен в 777 вызовов в 51 файле. FIXED.
 - RECHECK: check_project errors=0 warnings=306 RESULT OK; syntax OK; повторный скан — 0 настоящих пропусков. RECORD: reports/cg_type_audit_20261126.md.
+
+### 2026-11-26 — итоговая перепроверка 100% порта
+
+- 4 независимых субагента (доска T20261126-175131-0ab3, маркеры S1..S4): гл.0-8 7407 реплик, гл.9-18 3936, гл.19-28 3751, extra 2189 — 0 реальных пропусков; голоса/BGM/выборы/FX/TL покрыты.
+- 4 ch21_th orphan tl pairs with raw [Move] in new: old string not used in any .rpy -> FALSE POSITIVE, PRESERVED - FUNCTIONAL, not shown in JA mode.
+- RECHECK: check_project errors=0 warnings=306 RESULT OK; syntax OK; compile RC=0; qa_routes PASSED 83/83. RECORD: reports/final_100pct_20261126.md.

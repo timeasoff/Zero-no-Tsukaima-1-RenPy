@@ -12509,6 +12509,88 @@
         }
       ],
       "closed": "2026-11-26 04:34:56"
+    },
+    {
+      "id": "T20261126-175131-0ab3",
+      "created": "2026-11-26 17:51:31",
+      "request": "Fresh independent 100% port verification of all chapters with subagents: dialogue/voice/choice/FX/BGM/TL coverage",
+      "target": "extra",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "100pct audit ch0-8",
+          "status": "done",
+          "created": "2026-11-26 17:51:41",
+          "started": null,
+          "finished": "2026-11-26 18:10:22",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-175131-0ab3/S1.result.md"
+          ],
+          "manual": "VERIFY ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope project chapters 0-8 (source ps2_source/chapters/chapter_01..chapter_09). Check 100% port: every dialogue utterance from source chapter appears in game/chapters/N/*.rpy (EN string or JA comment); every [voice N] has a voice ... call or documented reason; every [BGM play=+K] maps to t(K-1); every choice/menu and next-scene jump exists; every BG/EVENT_CG/SPRITE has an FX/show_sprites call; EN/RU/JA tl old/new pairs exist. Report exact counts and any real gaps with source file:line. Write marker reports/tasks/T20261126-175131-0ab3/S1.result.md with six sections STATUS/СДЕЛАНО/ФАЙЛЫ/ПРОВЕРКИ/ОСТАЛОСЬ/ВОПРОСЫ."
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "100pct audit ch9-18",
+          "status": "done",
+          "created": "2026-11-26 17:51:41",
+          "started": null,
+          "finished": "2026-11-26 18:10:22",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-175131-0ab3/S2.result.md"
+          ],
+          "manual": "VERIFY ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope project chapters 9-18 (source chapter_10..chapter_19). Check 100% port: dialogue utterance coverage, [voice N] used, [BGM play=+K] to t(K-1), choices/jumps, BG/EVENT_CG/SPRITE to FX/show_sprites, EN/RU/JA tl pairs. Report exact counts and real gaps with source file:line. Write marker reports/tasks/T20261126-175131-0ab3/S2.result.md with six sections STATUS/СДЕЛАНО/ФАЙЛЫ/ПРОВЕРКИ/ОСТАЛОСЬ/ВОПРОСЫ."
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "100pct audit ch19-28",
+          "status": "done",
+          "created": "2026-11-26 17:51:41",
+          "started": null,
+          "finished": "2026-11-26 18:10:22",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-175131-0ab3/S3.result.md"
+          ],
+          "manual": "VERIFY ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope project chapters 19-28 (source chapter_20..chapter_29). Check 100% port: dialogue utterance coverage, [voice N] used, [BGM play=+K] to t(K-1), choices/jumps, BG/EVENT_CG/SPRITE to FX/show_sprites, EN/RU/JA tl pairs. Report exact counts and real gaps with source file:line. Write marker reports/tasks/T20261126-175131-0ab3/S3.result.md with six sections STATUS/СДЕЛАНО/ФАЙЛЫ/ПРОВЕРКИ/ОСТАЛОСЬ/ВОПРОСЫ."
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "extra",
+          "scope": "part",
+          "title": "100pct audit extra",
+          "status": "done",
+          "created": "2026-11-26 17:51:42",
+          "started": null,
+          "finished": "2026-11-26 18:10:22",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "reports/tasks/T20261126-175131-0ab3/S4.result.md"
+          ],
+          "manual": "VERIFY ONLY, NO EDITS. Repo C:\\Users\\user\\.local\\share\\opencode\\worktree\\44cc87\\jolly-knight. Scope game/chapters/extra (source chapter_90/91, sp_l1, sp90, sp91, sp_d1). Check 100% port: dialogue coverage, voices, BGM t(K-1), choices/date branches, CG/BG/SPRITE FX, EN/RU/JA tl pairs, and that no raw PS2 directives remain inside tl new strings. Report exact counts and real gaps with source file:line. Write marker reports/tasks/T20261126-175131-0ab3/S4.result.md with six sections STATUS/СДЕЛАНО/ФАЙЛЫ/ПРОВЕРКИ/ОСТАЛОСЬ/ВОПРОСЫ."
+        }
+      ],
+      "closed": "2026-11-26 18:10:22"
     }
   ]
 }

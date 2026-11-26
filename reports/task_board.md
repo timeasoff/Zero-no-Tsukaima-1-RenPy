@@ -1255,3 +1255,17 @@
 | S3 | [x] done | `manual` | `extra` | Sprite id audit ch13-19 |
 | S4 | [x] done | `manual` | `extra` | Sprite id audit ch20-28+extra |
 
+## T20261126-175131-0ab3 — [closed] (закрыто 4 из 4)
+
+* Запрос: Fresh independent 100% port verification of all chapters with subagents: dialogue/voice/choice/FX/BGM/TL coverage
+* Цель: `extra`
+* Создана: 2026-11-26 17:51:31
+* Закрыта: 2026-11-26 18:10:22
+
+| # | статус | режим | цель | заголовок |
+|---|---|---|---|---|
+| S1 | [x] done | `manual` | `extra` | 100pct audit ch0-8 |
+| S2 | [x] done | `manual` | `extra` | 100pct audit ch9-18 |
+| S3 | [x] done | `manual` | `extra` | 100pct audit ch19-28 |
+| S4 | [x] done | `manual` | `extra` | 100pct audit extra |
+
