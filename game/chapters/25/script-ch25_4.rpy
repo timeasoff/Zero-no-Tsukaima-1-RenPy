@@ -8,7 +8,7 @@ label ch25_4:
 label ch25_4_scene_1513:
 
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
@@ -55,7 +55,7 @@ label ch25_4_scene_1514:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：いい骨休めになったなぁ、って。  [voice 10045]
     voice "ch25_s_168"
@@ -80,7 +80,7 @@ label ch25_4_scene_1515:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：珍しい経験ができたなぁ、って。  [voice 10047]
     voice "ch25_s_170"
@@ -114,7 +114,7 @@ label ch25_4_scene_1516:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：春奈のバッグも見つかったしなぁ。  [voice 10050]
     voice "ch25_s_173"
@@ -149,7 +149,7 @@ label ch25_4_scene_1517:
     # [BGM      bgm      play=+9]
     play music t8 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # タバサ：でも、爆弾使いを探す任務があった。  [voice 15487]
     voice "ch25_t_085"
     t "But there was the mission to find the bomber.{#ch25_t_085}"

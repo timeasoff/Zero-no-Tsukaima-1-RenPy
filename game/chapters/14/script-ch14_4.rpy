@@ -18,7 +18,7 @@ label ch14_4_scene_609:
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -101,7 +101,7 @@ label ch14_4_scene_610:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ルイズ、ここはもう手を……。  [voice 13001]
@@ -163,7 +163,7 @@ label ch14_4_scene_611:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：確かにこれは脅しだ。
@@ -202,7 +202,7 @@ label ch14_4_scene_612:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：（しかし、『おにいちゃん』って慕ってくれる
@@ -249,7 +249,7 @@ label ch14_4_scene_613:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay5     x=464, y=416]
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -344,7 +344,7 @@ label ch14_4_scene_613:
 label ch14_4_scene_614:
 
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
@@ -409,7 +409,7 @@ label ch14_4_scene_615:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -445,7 +445,7 @@ label ch14_4_scene_616:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -485,7 +485,7 @@ label ch14_4_scene_617:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -537,7 +537,7 @@ label ch14_4_scene_618:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -594,7 +594,7 @@ label ch14_4_scene_618:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    image=+254, level=80]
-    $ dissolve_fx("id(254)")
+    $ dissolve_fx("SCENEDAT.BIN_00000254.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：おにいちゃんのおひざ、あったかーい。
     voice "ch14_k_094"
@@ -664,7 +664,7 @@ label ch14_4_scene_618:
 label ch14_4_scene_1489:
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -929,7 +929,7 @@ label ch14_4_scene_1189:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("id(252)")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -958,7 +958,7 @@ label ch14_4_scene_1189:
     k "U-Um… Well…{#ch14_k_100}"
 
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("id(253)")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
     # キュルケ：おへやがこわいの……。  [voice 2861]
     voice "ch14_k_101"
     k "I'm scared of my room…{#ch14_k_101}"
@@ -1000,13 +1000,13 @@ label ch14_4_scene_1190:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("id(253)")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
     # サイト：だ、大歓迎……かな？  [voice 9083]
     voice "ch14_s_169"
     s "M-More than welcome… I think?{#ch14_s_169}"
 
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("id(252)")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
     # キュルケ：ホント！
     voice "ch14_k_105"
     k "Really! Big brother!{#ch14_k_105}"
@@ -1027,7 +1027,7 @@ label ch14_4_scene_1191:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("id(253)")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
     # サイト：はぁ、仕方ないか。  [voice 9085]
     voice "ch14_s_171"
     s "Sigh. All right, then.{#ch14_s_171}"
@@ -1037,7 +1037,7 @@ label ch14_4_scene_1191:
     s "Fine. You can, Kirche.{#ch14_s_172}"
 
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("id(252)")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
     # キュルケ：ホント！
     voice "ch14_k_107"
     k "Really! Big brother!{#ch14_k_107}"
@@ -1062,7 +1062,7 @@ label ch14_4_scene_1192:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("id(253)")
+    $ dissolve_fx("SCENEDAT.BIN_00000253.TM2_0000")
     # サイト：ダメ！
     voice "ch14_s_175"
     s "No! Absolutely not!{#ch14_s_175}"
@@ -1084,7 +1084,7 @@ label ch14_4_scene_1192:
     s "O-All right! I said all right, so don't cry!{#ch14_s_177}"
 
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("id(252)")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
     # [SPRITE   lay5     vibrate=14]
@@ -1111,7 +1111,7 @@ label ch14_4_scene_1193:
     # [BGM      bgm      play=+14]
     play music t13 fadein 1.0
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("id(252)")
+    $ dissolve_fx("SCENEDAT.BIN_00000252.TM2_0000")
     # サイト：（体は大人、頭は子供……って
     s "(Body of an adult, mind of a child… What a handful…!){#ch14_s_179}"
 
@@ -1151,7 +1151,7 @@ label ch14_4_scene_1193:
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # キュルケ：……スゥ……スゥ。  [voice 2874]

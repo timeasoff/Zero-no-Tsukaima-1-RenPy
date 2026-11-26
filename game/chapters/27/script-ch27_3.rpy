@@ -37,7 +37,7 @@ label ch27_3_scene_994:
     # [SPRITE   lay19    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("id(140)")
+    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -91,7 +91,7 @@ label ch27_3_scene_994:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("id(140)")
+    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -102,7 +102,7 @@ label ch27_3_scene_994:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("id(141)")
+    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]

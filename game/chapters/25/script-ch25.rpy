@@ -47,7 +47,7 @@ label ch25_1_scene_903:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
@@ -251,7 +251,7 @@ label ch25_1_scene_904:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：タバサって、魔法使いかと思ったら
     voice "ch25_s_020"
@@ -295,7 +295,7 @@ label ch25_1_scene_905:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：実は……料理人だったのか？  [voice 12404]
     voice "ch25_s_023"
@@ -340,7 +340,7 @@ label ch25_1_scene_906:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # サイト：もしかして、魔法使いの称号なのか？  [voice 12407]
     voice "ch25_s_026"
     s "Could it be a mage's title, then?{#ch25_s_026}"
@@ -373,7 +373,7 @@ label ch25_1_scene_907:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # ルイズ：ということは……。
     voice "ch25_l_015"
     l "Which means… Tabitha did something to earn such a title?{#ch25_l_015}"
@@ -473,7 +473,7 @@ label ch25_1_scene_907:
 label ch25_1_scene_908:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
@@ -516,7 +516,7 @@ label ch25_1_scene_909:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そりゃあ、俺だって少しは……。  [voice 12415]
@@ -538,7 +538,7 @@ label ch25_1_scene_910:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：でも、人には人の事情があるわけなんだし。  [voice 12416]
@@ -560,7 +560,7 @@ label ch25_1_scene_911:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：いや、別に。  [voice 12417]
@@ -582,7 +582,7 @@ label ch25_1_scene_912:
     # [BGM      bgm      play=+29]
     play music t28 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ダーリン。  [voice 3461]

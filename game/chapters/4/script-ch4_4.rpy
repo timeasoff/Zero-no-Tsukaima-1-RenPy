@@ -47,7 +47,7 @@ default ch4_4_visited = set()
 label ch4_4:
     # ==== SCENE 246 ==== (RESET: [SE se1 stop×2][BGM +19 → t18][BG +123
     # (интерьер кареты, id-заглушка)][TRANS 1000][lay2 +491 (si 1 happy) 1A])
-    $ fade_fx("id(123)", new_music="t18", sprites=("si 1 happy",))
+    $ fade_fx("SCENEDAT.BIN_00000123.TM2_0000", new_music="t18", sprites=("si 1 happy",))
 
     voice "ch4.4_si_001"
     si "H-Haruna? Look—look outside!"

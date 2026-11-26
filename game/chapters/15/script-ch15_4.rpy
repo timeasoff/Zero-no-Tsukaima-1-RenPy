@@ -8,7 +8,7 @@ label ch15_4:
 label ch15_4_scene_654:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+24]
     play music t23 fadein 1.0
@@ -63,7 +63,7 @@ label ch15_4_scene_654:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay4     image=+561, level=149, dir=1A]
     # ギーシュ：ひ、ひいぃーーっ！  [voice 1537]
@@ -123,7 +123,7 @@ label ch15_4_scene_654:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("id(139)")
+    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     hide]
     # [TRANS trans("crossfade", 0)]
@@ -205,7 +205,7 @@ label ch15_4_scene_654:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0065
     # [SPRITE   lay5     image=+472, level=134, dir=3B]
@@ -224,7 +224,7 @@ label ch15_4_scene_654:
 label ch15_4_scene_655:
 
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -248,7 +248,7 @@ label ch15_4_scene_655:
     # [SPRITE   lay21    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("id(140)")
+    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：さあ、虚無の魔法を、
     voice "ch15_l_088"
@@ -263,7 +263,7 @@ label ch15_4_scene_655:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("id(141)")
+    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
@@ -303,7 +303,7 @@ label ch15_4_scene_655:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
     # ウェザリー：見事だった。
@@ -336,7 +336,7 @@ label ch15_4_scene_656:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：……き、斬れって？  [voice 13126]
     voice "ch15_s_114"
@@ -367,7 +367,7 @@ label ch15_4_scene_657:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：それは無責任なんじゃないか？  [voice 13128]
     voice "ch15_s_117"
@@ -393,7 +393,7 @@ label ch15_4_scene_658:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ダメだ。
     voice "ch15_s_119"
@@ -415,7 +415,7 @@ label ch15_4_scene_659:
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay20    hide]
     # [SPRITE   lay6     x=304, y=416]

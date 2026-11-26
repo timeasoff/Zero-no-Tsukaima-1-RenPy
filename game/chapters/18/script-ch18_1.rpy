@@ -165,7 +165,7 @@ label ch18_1_scene_696:
     s "That sound? U-Up there!?{#ch18_s_095}"
 
     # [EVENT_CG event    image=+130, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000082.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000130.TM2_0000")
     # ルイズ：シルフィードだわ！
     voice "ch18_l_072"
     l "It's Sylphid! Tabitha's familiar!{#ch18_l_072}"
@@ -333,7 +333,7 @@ label ch18_1_scene_700:
     $ flash_fx("white")
     play sound sfx_0066
     # [EVENT_CG event    image=+130, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000082.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000130.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（俺達はタバサのシルフィードに乗って、

@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (307)
+## WARNING (306)
 
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -316,7 +316,6 @@
 - I1 ch26: 637 script strings > 612 source talk
 - I1 ch27: 362 script strings > 346 source talk
 - I1 ch28: 213 script strings > 206 source talk
-- W6 placeholder id(165) has a name in image_id_map.csv at game/chapters/extra/sp90.rpy:3080 (run tools/replace_bg_placeholders.py --apply)
 
 ## INFO (6)
 
@@ -324,6 +323,6 @@
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15801 ogg check SKIPPED (audio not installed)
 - I1 ch11: strings=439 source_talk=618 (gap expected)
-- image map: ids=313 named=212 open=101 | placeholders=822 in 61 file(s)
+- image map: ids=313 named=310 open=3 | placeholders=11 in 3 file(s)
 - labels=1550 rpy=238 strings(strict=18317) tl_old=japanese:18825,russian:18852
 

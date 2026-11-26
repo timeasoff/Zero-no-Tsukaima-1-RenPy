@@ -23,8 +23,8 @@
 # Не портируются: battle() (система боя не реализована), SE (se0 +63/+65/+72,
 #   se1 stop), vibrate, msgon/msgoff, waitAction, sync, point x=/y=,
 #   CREATE. COFFEE → pause(1.0).
-# Фоны/CG: SCENEDAT.BIN_00000025.TM2_0000, SCENEDAT.BIN_00000040.TM2_0000, SCENEDAT.BIN_00000046.TM2_0000 — имена пусты в image_id_map (заглушки);
-#   SCENEDAT.BIN_00000066.TM2_0000, id(201), id(202), id(203) — CG без имён (заглушки id(K)).
+# Фоны/CG: SCENEDAT.BIN_00000037.TM2_0000, SCENEDAT.BIN_00000064.TM2_0000, SCENEDAT.BIN_00000070.TM2_0000 — имена пусты в image_id_map (заглушки);
+#   SCENEDAT.BIN_00000102.TM2_0000, SCENEDAT.BIN_00000201.TM2_0000, SCENEDAT.BIN_00000202.TM2_0000, SCENEDAT.BIN_00000203.TM2_0000 — CG без имён (заглушки id(K)).
 #   town_square_evening, library_night, sky_night, white — имена заполнены.
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL:
 #   420 = s 5 shy, 471 = s 8 angry, 552 = si 6 shy, 764 = h 1, 766 = h 1 happy,
@@ -91,8 +91,8 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
-    # [EVENT_CG +102 → SCENEDAT.BIN_00000066.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000066.TM2_0000", type="cg")
+    # [EVENT_CG +102 → SCENEDAT.BIN_00000102.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000102.TM2_0000", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch4.6_s_003"
     s "What!"
@@ -351,8 +351,8 @@ label ch4_6:
     # [lay5 hide]
     # [BG hide]
     $ fade_fx("black")
-    # [BG +37 → SCENEDAT.BIN_00000025.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000025.TM2_0000")
+    # [BG +37 → SCENEDAT.BIN_00000037.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000037.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay8 +764 → h 1]
     $ show_sprites(("h 1"))
@@ -416,8 +416,8 @@ label ch4_6:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+    # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay2 +491 → si 1 happy]
     $ show_sprites(("si 1 happy"))
@@ -572,8 +572,8 @@ label ch4_6:
     th "….{#ch4.6_th_007}"
     # JA: ………。
     # [lay5 hide]
-    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+    # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +403 → s 2 happy]
     $ show_sprites(("s 2 happy"))
@@ -631,8 +631,8 @@ label ch4_6:
     $ fade_fx("black")
 
     # ==== SCENE 264 ====
-    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t20")
+    # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000", new_music="t20")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
@@ -714,15 +714,15 @@ label date_louise_ch4_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
-    # [EVENT_CG +201 → id(201)]
-    $ fade_fx("id(201)", type="cg")
+    # [EVENT_CG +201 → SCENEDAT.BIN_00000201.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000201.TM2_0000", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch4.6_l_029"
     l "Saito, you're supposed to keep quiet in the library. Manners, you know?"
     # JA[4711]: もうっ。 / サイト、図書室は静かにしなさいよね。 / マナーでしょ？
     $ update_sympathy(20, char_key="louise")
-    # [EVENT_CG +202 → id(202)]
-    $ fade_fx("id(202)", type="cg")
+    # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
     voice "ch4.6_s_031"
     s "Ah, sorry. Whoa, that's a mountain of books. Have you read all of these?"
     # JA[8549]: あ、ごめん。 / って、すごい山だな。 / これ全部読んでるのか？
@@ -745,16 +745,16 @@ label date_louise_ch4_6:
     voice "ch4.6_l_033"
     l "A power too great for human hands."
     # JA[4715]: 人の手には余る、その力。
-    # [EVENT_CG +203 → id(203)]
-    $ fade_fx("id(203)", type="cg")
+    # [EVENT_CG +203 → SCENEDAT.BIN_00000203.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000203.TM2_0000", type="cg")
     voice "ch4.6_l_034"
     l "It's… a bit unsettling, you could say. When I'm alone… I always end up feeling anxious."
     # JA[4716]: ちょっと、気になるっていうか。 / １人で居たりすると…… / どうしても、不安になるのよね。
     voice "ch4.6_l_035"
     l "After all… it is unsettling. In my case, the magic is still incomplete, and its nature is unknown."
     # JA[4717]: だって……気味悪いじゃない。 / わたしの場合はまだ、得体の知れない / 不完全な魔法だから。
-    # [EVENT_CG +202 → id(202)]
-    $ fade_fx("id(202)", type="cg")
+    # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
     voice "ch4.6_l_036"
     l "I thought that if I could learn even a little something new, it would be worth reading… but I understand absolutely nothing."
     # JA[4718]: なにか、新しいことが少しでも分かるなら、 / と思って読んでたんだけど……。 / でも、ぜ～んぜん、分かんない。
@@ -768,13 +768,13 @@ label date_louise_ch4_6:
             # JA: ルイズは努力家なんだな
             # ==== SCENE 1085 ====
             play music t5 fadein 1.0
-            # [EVENT_CG +202 → id(202)]
-            $ fade_fx("id(202)", type="cg")
+            # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
             voice "ch4.6_s_035"
             s "Louise really is incredibly serious, isn't she?"
             # JA[8553]: ルイズって、凄く真面目だよな。
-            # [EVENT_CG +203 → id(203)]
-            $ fade_fx("id(203)", type="cg")
+            # [EVENT_CG +203 → SCENEDAT.BIN_00000203.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000203.TM2_0000", type="cg")
             voice "ch4.6_l_037"
             l "Oh? Is that a bad thing?"
             # JA[4719]: あら、いけないのかしら？
@@ -788,20 +788,20 @@ label date_louise_ch4_6:
             l "Really?{#ch4.6_v4720}"
             # JA[4720]: そう？
             $ update_sympathy(10, char_key="louise")
-            # [EVENT_CG +202 → id(202)]
-            $ fade_fx("id(202)", type="cg")
+            # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
         "Why not try doing it without relying on books?{#ch4.6_c1086}":
             # JA: 本に頼らないってどうだ？
             # ==== SCENE 1086 ====
             play music t5 fadein 1.0
-            # [EVENT_CG +202 → id(202)]
-            $ fade_fx("id(202)", type="cg")
+            # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
             # [lay5 hide]
             voice "ch4.6_s_038"
             s "Why not try doing it without relying on books?{#ch4.6_v8556}"
             # JA[8556]: 本に頼らないってどうだ？
-            # [EVENT_CG +203 → id(203)]
-            $ fade_fx("id(203)", type="cg")
+            # [EVENT_CG +203 → SCENEDAT.BIN_00000203.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000203.TM2_0000", type="cg")
             voice "ch4.6_l_039"
             l "I'd be relieved if it did, but… no, that won't work either."
             # JA[4721]: それで安心できるならいいんだけど……。 / やっぱり駄目。
@@ -811,8 +811,8 @@ label date_louise_ch4_6:
             voice "ch4.6_l_041"
             l "Thinking about it that way… I'm not even a wielder of the Void, I'm just—"
             # JA[4723]: そう考えると、わたし……。 / 虚無の使い手でもなんでもなく、
-            # [EVENT_CG +202 → id(202)]
-            $ fade_fx("id(202)", type="cg")
+            # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
             voice "ch4.6_l_042"
             l "—maybe only someone who is being lured to the Void."
             # JA[4724]: ただ、虚無にほんろうされてる / だけかもしれないわ。
@@ -823,13 +823,13 @@ label date_louise_ch4_6:
             # JA: タバサに聞いてみるのは？
             # ==== SCENE 1087 ====
             play music t5 fadein 1.0
-            # [EVENT_CG +202 → id(202)]
-            $ fade_fx("id(202)", type="cg")
+            # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
             voice "ch4.6_s_040"
             s "If it's about books, maybe you should ask Tabitha about it?"
             # JA[8558]: 本のことだったらさ、タバサにでも相談した方が / いいんじゃないのか？
-            # [EVENT_CG +203 → id(203)]
-            $ fade_fx("id(203)", type="cg")
+            # [EVENT_CG +203 → SCENEDAT.BIN_00000203.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000203.TM2_0000", type="cg")
             voice "ch4.6_l_043"
             l "I see, Tabitha. If I say I'm looking for books on Founder Brimir, she might know something."
             # JA[4725]: なるほど、タバサね。 / 始祖ブリミルについての本を探してるって / 言えば何か知ってるかもしれないわね。
@@ -837,24 +837,24 @@ label date_louise_ch4_6:
             voice "ch4.6_s_041"
             s "Well, I can't exactly tell Tabitha I'm researching the power of the Void, can I?"
             # JA[8559]: まぁ、でもタバサに虚無の力について / 調べています、って話すわけにもいかないよな。
-            # [EVENT_CG +202 → id(202)]
-            $ fade_fx("id(202)", type="cg")
+            # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
             voice "ch4.6_l_044"
             l "That's true, but never mind. Once we're back at the Academy, I'll ask her about it."
             # JA[4726]: それはそうでしょうけど、まぁいいわ。 / 魔法学院に帰ったら、一度相談にのってもらう / ことにする。
 
     # ==== SCENE 1088 (переход после вариантов) ====
     play music t5 fadein 1.0
-    # [EVENT_CG +202 → id(202)]
-    $ fade_fx("id(202)", type="cg")
+    # [EVENT_CG +202 → SCENEDAT.BIN_00000202.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000202.TM2_0000", type="cg")
     voice "ch4.6_s_042"
     s "You're going to start investigating the Bomb User tomorrow, aren't you?"
     # JA[8560]: どうせ明日から、爆弾使いの調査を / 始めるんだろ？
     voice "ch4.6_s_043"
     s "You'd better not let your magic research get out of hand, or you'll wear yourself out."
     # JA[8561]: 魔法の研究も程々にしておかないと、 / そのうち身が持たなくなるぞ？
-    # [EVENT_CG +203 → id(203)]
-    $ fade_fx("id(203)", type="cg")
+    # [EVENT_CG +203 → SCENEDAT.BIN_00000203.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000203.TM2_0000", type="cg")
     voice "ch4.6_l_045"
     l "I know, I know."
     # JA[4727]: 分かってるわよ。
@@ -915,8 +915,8 @@ label date_siesta_ch4_6:
     # JA: （シエスタはどうしてるかな……。 / 　ちょっと様子を見に行くか）
 
     # ==== SCENE 1089 ====
-    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t6")
+    # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000", new_music="t6")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
@@ -940,8 +940,8 @@ label date_siesta_ch4_6:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+    # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay2 +550 → si 6 sad]
     $ show_sprites(("si 6 sad"))
@@ -1045,8 +1045,8 @@ label date_siesta_ch4_6:
             # [lay2 +546 → si 6 happy]
             # [lay5 +418 → s 5 sad]
             play music t6 fadein 1.0
-            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+            # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_054"
@@ -1078,8 +1078,8 @@ label date_siesta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
             play music t6 fadein 1.0
-            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+            # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_057"
@@ -1109,8 +1109,8 @@ label date_siesta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
             play music t6 fadein 1.0
-            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+            # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_059"
@@ -1128,8 +1128,8 @@ label date_siesta_ch4_6:
     # [lay5 +414 → s 5 happy]
     $ show_sprites(("si 6 sad", "s 5 happy"))
     play music t6 fadein 1.0
-    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+    # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
     # [lay5 +445 → s 6]
     $ show_sprites(("si 6 sad", "s 6"))
     voice "ch4.6_s_060"
@@ -1193,8 +1193,8 @@ label date_haruna_ch4_6:
     # JA: （春奈は大丈夫かな？ / 　ちょっと様子を見てみるか……）
 
     # ==== SCENE 1094 ====
-    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t10")
+    # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000", new_music="t10")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch4.6_ha_007"
     ha "Aaaaah-aaaaaah. Aaaah-aaah."
@@ -1208,8 +1208,8 @@ label date_haruna_ch4_6:
     # [lay5 hide]
     # [BG hide]
     $ fade_fx("black")
-    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+    # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay7 +977 → ha 3 angry]
     $ show_sprites(("ha 3 angry"))
@@ -1324,8 +1324,8 @@ label date_haruna_ch4_6:
             # [lay7 +973 → ha 3]
             # [lay5 +445 → s 6]
             play music t10 fadein 1.0
-            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+            # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
             # [lay5 +414 → s 5 happy]
             $ show_sprites(("ha 3", "s 5 happy"))
             voice "ch4.6_s_077"
@@ -1359,8 +1359,8 @@ label date_haruna_ch4_6:
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
             play music t10 fadein 1.0
-            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+            # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("ha 3", "s 5"))
             voice "ch4.6_s_080"
@@ -1394,8 +1394,8 @@ label date_haruna_ch4_6:
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
             play music t10 fadein 1.0
-            # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+            # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("ha 3", "s 6 sad"))
             voice "ch4.6_s_083"
@@ -1429,8 +1429,8 @@ label date_haruna_ch4_6:
     # [lay5 +447 → s 6 happy]
     $ show_sprites(("ha 3 happy", "s 6 happy"))
     play music t10 fadein 1.0
-    # [BG +70 → SCENEDAT.BIN_00000046.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000046.TM2_0000")
+    # [BG +70 → SCENEDAT.BIN_00000070.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000070.TM2_0000")
     # [lay7 +973 → ha 3]
     $ show_sprites(("ha 3", "s 6 happy"))
     voice "ch4.6_ha_026"
@@ -1474,8 +1474,8 @@ label date_henrietta_ch4_6:
     # JA: （せっかくだから、お城の中でも / 　歩いてみるか……）
 
     # ==== SCENE 1099 ====
-    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000", new_music="t20")
+    # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000", new_music="t20")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("s 5 sad"))
@@ -1594,8 +1594,8 @@ label date_henrietta_ch4_6:
     # JA: ………。 / ……。 / …。
     # [BG hide]
     $ fade_fx("black")
-    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
+    # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
@@ -1683,8 +1683,8 @@ label date_henrietta_ch4_6:
             # [lay8 +786 → h 2]
             # [lay5 +418 → s 5 sad]
             play music t9 fadein 1.0
-            # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
+            # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 2", "s 6 sad"))
             voice "ch4.6_s_101"
@@ -1718,8 +1718,8 @@ label date_henrietta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
             play music t9 fadein 1.0
-            # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
+            # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000")
             # [lay5 +412 → s 5]
             $ show_sprites(("h 2", "s 5"))
             voice "ch4.6_s_104"
@@ -1753,8 +1753,8 @@ label date_henrietta_ch4_6:
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
             play music t9 fadein 1.0
-            # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
+            # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+            $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 2", "s 6 sad"))
             voice "ch4.6_s_106"
@@ -1800,8 +1800,8 @@ label date_henrietta_ch4_6:
     # [lay8 +786 → h 2]
     # [lay5 +451 → s 6 sad]
     play music t9 fadein 1.0
-    # [BG +64 → SCENEDAT.BIN_00000040.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000040.TM2_0000")
+    # [BG +64 → SCENEDAT.BIN_00000064.TM2_0000]
+    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000")
     # [lay8 +786 → h 2]
     voice "ch4.6_h_032"
     h "Ah, we've arrived. This is your room, familiar."

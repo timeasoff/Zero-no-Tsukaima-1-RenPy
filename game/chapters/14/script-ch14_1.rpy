@@ -27,7 +27,7 @@ label ch14_1_scene_578:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -93,7 +93,7 @@ label ch14_1_scene_578:
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
@@ -155,7 +155,7 @@ label ch14_1_scene_579:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ただのネズミじゃないかも、って？  [voice 12917]
     voice "ch14_s_010"
@@ -176,7 +176,7 @@ label ch14_1_scene_580:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：べ、別に評判の悪い貴族のところに
     voice "ch14_s_011"
@@ -208,7 +208,7 @@ label ch14_1_scene_581:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……疑うのはよくないのでは？  [voice 12921]
     voice "ch14_s_014"
@@ -234,7 +234,7 @@ label ch14_1_scene_582:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # サイト：（爆弾使いの騒動。
     s "(The bomb-thrower incident. A traveling actress who might be a spy…){#ch14_s_016}"
 
@@ -830,7 +830,7 @@ label ch14_1_scene_594:
     # [SPRITE   lay20    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("id(248)")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
@@ -886,7 +886,7 @@ label ch14_1_scene_595:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("id(248)")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
     # サイト：分かった。
     voice "ch14_s_053"
     s "Got it. Then I'll go get Louise…{#ch14_s_053}"
@@ -908,7 +908,7 @@ label ch14_1_scene_596:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("id(248)")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
     # サイト：キュルケ、１人で敵を引きつけるのか？
     voice "ch14_s_055"
     s "Kirche, drawing them all on alone? That's too dangerous.{#ch14_s_055}"
@@ -942,7 +942,7 @@ label ch14_1_scene_597:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("id(248)")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
     # サイト：微熱だと水が蒸発しないだろ。  [voice 12960]
     voice "ch14_s_058"
     s "With a slight fever, you can't evaporate water.{#ch14_s_058}"
@@ -971,7 +971,7 @@ label ch14_1_scene_598:
     # [BGM      bgm      play=+27]
     play music t26 fadein 1.0
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("id(248)")
+    $ dissolve_fx("SCENEDAT.BIN_00000248.TM2_0000")
     # [SPRITE   lay11    hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]

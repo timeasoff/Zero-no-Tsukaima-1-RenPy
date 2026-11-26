@@ -326,7 +326,7 @@ label ch19_2_scene_756:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+212, level=80]
-    $ dissolve_fx("id(212)")
+    $ dissolve_fx("SCENEDAT.BIN_00000212.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：わ、わぷっ！？  [voice 11967]
@@ -778,7 +778,7 @@ label ch19_2_scene_763:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("id(140)")
+    $ dissolve_fx("SCENEDAT.BIN_00000140.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # キュルケ：ルイズ、まだ？  [voice 3369]
@@ -798,7 +798,7 @@ label ch19_2_scene_763:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("id(141)")
+    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
@@ -828,7 +828,7 @@ label ch19_2_scene_763:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("id(141)")
+    $ dissolve_fx("SCENEDAT.BIN_00000141.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（その時俺は、我が目を疑った。
     s "(At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.){#ch19_s_311}"

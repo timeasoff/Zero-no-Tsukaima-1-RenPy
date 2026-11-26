@@ -165,7 +165,7 @@ label ch18_3_scene_717:
 label ch18_3_scene_718:
 
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("id(159)")
+    $ dissolve_fx("SCENEDAT.BIN_00000159.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
@@ -204,7 +204,7 @@ label ch18_3_scene_719:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("id(159)")
+    $ dissolve_fx("SCENEDAT.BIN_00000159.TM2_0000")
     # サイト：よし、さっさと片付けるぞ！  [voice 11850]
     voice "ch18_s_174"
     s "Fine, let's clear them out fast!{#ch18_s_174}"
@@ -221,7 +221,7 @@ label ch18_3_scene_720:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("id(159)")
+    $ dissolve_fx("SCENEDAT.BIN_00000159.TM2_0000")
     # サイト：いやまて、焦るな。  [voice 11851]
     voice "ch18_s_175"
     s "No, wait, don't rush.{#ch18_s_175}"
@@ -243,7 +243,7 @@ label ch18_3_scene_721:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("id(159)")
+    $ dissolve_fx("SCENEDAT.BIN_00000159.TM2_0000")
     # サイト：ルイズはどう思う？  [voice 11852]
     voice "ch18_s_176"
     s "What do you think, Louise?{#ch18_s_176}"
@@ -261,7 +261,7 @@ label ch18_3_scene_722:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("id(159)")
+    $ dissolve_fx("SCENEDAT.BIN_00000159.TM2_0000")
     # サイト：そうだな。
     voice "ch18_s_177"
     s "Right. Okay…{#ch18_s_177}"

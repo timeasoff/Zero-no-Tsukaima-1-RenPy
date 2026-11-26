@@ -514,7 +514,7 @@ label ch28_1_scene_1003:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("id(287)")
+    $ dissolve_fx("SCENEDAT.BIN_00000287.TM2_0000")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+22]
@@ -574,7 +574,7 @@ label ch28_1_scene_1004:
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("id(287)")
+    $ dissolve_fx("SCENEDAT.BIN_00000287.TM2_0000")
     # サイト：ケーキ作りを趣味にしたんだ？  [voice 8063]
     voice "ch28_s_049"
     s "Did you take up cake-making as a hobby?{#ch28_s_049}"
@@ -595,7 +595,7 @@ label ch28_1_scene_1004:
     s "You still won't tell me, will you?{#ch28_s_051}"
 
     # [EVENT_CG event    image=+288, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000120.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000288.TM2_0000")
     # タバサ：……。
     voice "ch28_t_024"
     t "…Because I wanted you to eat it.{#ch28_t_024}"
@@ -619,13 +619,13 @@ label ch28_1_scene_1005:
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("id(287)")
+    $ dissolve_fx("SCENEDAT.BIN_00000287.TM2_0000")
     # サイト：俺のために作ってくれてたんだ？  [voice 8067]
     voice "ch28_s_053"
     s "You made it for me?{#ch28_s_053}"
 
     # [EVENT_CG event    image=+288, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000120.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000288.TM2_0000")
     # タバサ：……うん。  [voice 15203]
     voice "ch28_t_026"
     t "…Mm.{#ch28_t_026}"
@@ -649,7 +649,7 @@ label ch28_1_scene_1006:
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("id(287)")
+    $ dissolve_fx("SCENEDAT.BIN_00000287.TM2_0000")
     # サイト：人体実験の一環なんだ？  [voice 8069]
     voice "ch28_s_055"
     s "Is it part of a human experiment?{#ch28_s_055}"
@@ -671,7 +671,7 @@ label ch28_1_scene_1006:
     s "Ha ha, you don't get it, do you? It means tricking and scaring someone.{#ch28_s_057}"
 
     # [EVENT_CG event    image=+288, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000120.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000288.TM2_0000")
     # タバサ：じゃあ、そうかも。  [voice 15207]
     voice "ch28_t_030"
     t "Then… maybe.{#ch28_t_030}"
@@ -699,9 +699,9 @@ label ch28_1_scene_1007:
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+288, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000120.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000288.TM2_0000")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("id(287)")
+    $ dissolve_fx("SCENEDAT.BIN_00000287.TM2_0000")
     # サイト：これ、作りかけ？  [voice 8074]
     voice "ch28_s_060"
     s "Is this still being made?{#ch28_s_060}"
@@ -722,7 +722,7 @@ label ch28_1_scene_1007:
     s "Then I'll eat it. Here—open up.{#ch28_s_062}"
 
     # [EVENT_CG event    image=+288, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000120.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000288.TM2_0000")
     # タバサ：美味しい？  [voice 15210]
     voice "ch28_t_034"
     t "Is it good?{#ch28_t_034}"
@@ -764,7 +764,7 @@ label ch28_1_scene_1007:
     s "Because why?{#ch28_s_067}"
 
     # [EVENT_CG event    image=+289, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000121.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000289.TM2_0000")
     # タバサ：だって、あなたの喜ぶ顔が見たかったから。  [voice 15215]
     voice "ch28_t_039"
     t "Because I wanted to see your face light up.{#ch28_t_039}"

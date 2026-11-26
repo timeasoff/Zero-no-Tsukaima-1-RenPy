@@ -8,54 +8,54 @@ label ch13_3:
     jump ch13_3_scene_568
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # → next scene 1469
     jump ch13_2_scene_1469
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # → next scene 1470
     jump ch13_2_scene_1470
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # → next scene 1475
     jump ch13_2_scene_1475
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # → next scene 1480
     jump ch13_2_scene_1480
 
@@ -292,7 +292,7 @@ label ch13_3_scene_572:
 label ch13_3_scene_573:
 
     # [BG       stage    image=+52, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000034.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0

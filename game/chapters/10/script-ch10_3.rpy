@@ -7,7 +7,7 @@
 # Голоса: 149 PS2-id → ch10_<spk>_<NNN> (нумерация продолжает части 1-2).
 # Фоны: library=65, osman_cabinet=29, kitchen=32, hallway=14,
 #   hallway_down_night=19, sky_night=90 (references/image_id_map.csv).
-# CG 274/275 — filename пуст → заглушки SCENEDAT.BIN_00000112.TM2_0000/SCENEDAT.BIN_00000113.TM2_0000, требуют решения человека.
+# CG 274/275 — filename пуст → заглушки SCENEDAT.BIN_00000274.TM2_0000/SCENEDAT.BIN_00000275.TM2_0000, требуют решения человека.
 # Спрайты lay0 image=+625 — нет строки в sprite_id_map.csv: НЕ подгонялся «на глазок».
 # BGM t{K-1}: +8→t7, +9→t8, +17→t16, +19→t18, +29→t28, +30→t29, +32→t31.
 # MOVIE/COFFEE/waitTime/sync/create — не переносятся (COFFEE → $ pause(1.0)).
@@ -771,7 +771,7 @@ label date_haruna_ch10:
     s "(Huh? / The library is lit... / Someone's here at this hour?) {#ch10_s_164}"
     # JA[null]: （あれ？ / 書庫に明かりが……。 / こんな時間に誰かいるのか？）
     $ show_sprites(None)
-    $ fade_fx("SCENEDAT.BIN_00000113.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000275.TM2_0000", type="cg")
     # ハルナ：ここにｙの値を代入して……と。  [voice 1711]
     voice "ch10_h_138"
     ha "Here I substitute the value of y... and so on. {#ch10_h_138}"
@@ -784,12 +784,12 @@ label date_haruna_ch10:
     voice "ch10_h_139"
     ha "Ah, Hiraga-kun! {#ch10_h_139}"
     # JA[1712]: ハルナ：あ、平賀くんっ。
-    $ fade_fx("SCENEDAT.BIN_00000112.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000274.TM2_0000", type="cg")
     # ハルナ：せっかく教科書も戻ってきたし、 / 学校の勉強もしておかないと……って思って。  [voice 1713]
     voice "ch10_h_140"
     ha "Now that the textbooks are back, / I thought I should keep up with my school studies... {#ch10_h_140}"
     # JA[1713]: ハルナ：せっかく教科書も戻ってきたし、 / 学校の勉強もしておかないと……って思って。
-    $ fade_fx("SCENEDAT.BIN_00000113.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000275.TM2_0000", type="cg")
     # サイト：な、なにもこんな異世界に来てまで / 勉強しなくてもいいのに……。  [voice 9106]
     voice "ch10_s_166"
     s "W-Why push yourself to study even here, / in another world... {#ch10_s_166}"
@@ -866,7 +866,7 @@ label date_haruna_ch10:
 
     # ==== DATE: SCENE 1175 ====
 label ch10_1175:
-    $ fade_fx("SCENEDAT.BIN_00000113.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000275.TM2_0000", type="cg")
     # サイト：難しいことは分かんないよ。 / それに、俺は春奈が思ってるほど強くないし。  [voice 9111]
     voice "ch10_s_172"
     s "I don't understand complicated things. / Besides, I'm not as strong as Haruna thinks. {#ch10_s_172}"
@@ -887,7 +887,7 @@ label ch10_1175:
     voice "ch10_s_175"
     s "Brooding won't change anything... / So I'm just running with everything I've got. {#ch10_s_175}"
     # JA[9114]: サイト：悩んでいても始まらないから……。 / だから、全力で走ってるだけだし。
-    $ fade_fx("SCENEDAT.BIN_00000112.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000274.TM2_0000", type="cg")
     # ハルナ：……。  [voice null]
     ha "...... {#ch10_h_153}"
     # JA[null]: ハルナ：……。
@@ -895,7 +895,7 @@ label ch10_1175:
 
     # ==== DATE: SCENE 1176 ====
 label ch10_1176:
-    $ fade_fx("SCENEDAT.BIN_00000113.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000275.TM2_0000", type="cg")
     # サイト：考えすぎちゃダメだって。 / 世界がどーこーとか考えても、 / 俺達にはどうしようもないし。  [voice 9115]
     voice "ch10_s_176"
     s "Don't overthink it. / Even if you worry about the world this way or that, / there's nothing we can do about it. {#ch10_s_176}"
@@ -908,7 +908,7 @@ label ch10_1176:
     voice "ch10_h_154"
     ha "I see. So what matters is / 'the courage to jump in and the strength to keep fighting' — is that it? {#ch10_h_154}"
     # JA[1725]: ハルナ：そっか、大切なのは、 / 『飛び込む勇気と闘い続ける力』 / なのかな。
-    $ fade_fx("SCENEDAT.BIN_00000112.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000274.TM2_0000", type="cg")
     # サイト：そんな立派なものじゃないよ。 / 『使い魔のことを考えない横暴なご主人様』の / せいなんだし。  [voice 9117]
     voice "ch10_s_178"
     s "It's not anything noble. / It's the doing of a 'tyrannical master who never thinks of his familiar'. {#ch10_s_178}"
@@ -917,7 +917,7 @@ label ch10_1176:
 
     # ==== DATE: SCENE 1177 ====
 label ch10_1177:
-    $ fade_fx("SCENEDAT.BIN_00000113.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000275.TM2_0000", type="cg")
     # サイト：言われてみれば不安だよな……。 / 俺、なんでこんなことになってるんだ？  [voice 9118]
     voice "ch10_s_179"
     s "Now that you mention it, I am worried... / Why did I end up in a mess like this? {#ch10_s_179}"
@@ -930,7 +930,7 @@ label ch10_1177:
     voice "ch10_s_180"
     s "R-Right! / Brooding won't help, will it! {#ch10_s_180}"
     # JA[9119]: サイト：そ、そうだよな！ / 考えたって始まらないよな。
-    $ fade_fx("SCENEDAT.BIN_00000112.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000274.TM2_0000", type="cg")
     # ハルナ：くすっ。 / 立ち直りが早いね。 / うらやましい……。  [voice 1727]
     voice "ch10_h_156"
     ha "Heh. / You bounce back quickly. / I envy that... {#ch10_h_156}"
@@ -939,7 +939,7 @@ label ch10_1177:
 
     # ==== DATE: SCENE 1178 (финал) ====
 label ch10_1178:
-    $ fade_fx("SCENEDAT.BIN_00000112.TM2_0000", type="cg")
+    $ fade_fx("SCENEDAT.BIN_00000274.TM2_0000", type="cg")
     # ハルナ：やっぱり、平賀くんは強いよ。  [voice 1728]
     voice "ch10_h_157"
     ha "After all, Hiraga-kun is strong. {#ch10_h_157}"

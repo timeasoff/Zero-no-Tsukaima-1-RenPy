@@ -12,7 +12,7 @@ label ch27_2_scene_985:
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000023.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：とにかく俺は納得してないですからね。  [voice 12770]
     voice "ch27_s_062"
@@ -58,7 +58,7 @@ label ch27_2_scene_985:
 label ch27_2_scene_986:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+3]
     play music t2 fadein 1.0
@@ -264,7 +264,7 @@ label ch27_2_scene_987:
     # [BGM      bgm      play=+3]
     play music t2 fadein 1.0
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：やっぱり、ルイズかな。  [voice 12782]
     voice "ch27_s_080"
@@ -314,7 +314,7 @@ label ch27_2_scene_988:
     # [BGM      bgm      play=+3]
     play music t2 fadein 1.0
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：やっぱり、タバサかな。  [voice 12785]
     voice "ch27_s_084"
@@ -381,7 +381,7 @@ label ch27_2_scene_989:
     # [BGM      bgm      play=+3]
     play music t2 fadein 1.0
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ごめん、キュルケが先に決めて。  [voice 12788]
     voice "ch27_s_090"
@@ -436,7 +436,7 @@ label ch27_2_scene_990:
     # [BGM      bgm      play=+3]
     play music t2 fadein 1.0
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：じゃあ、ダーリン、タバサ。
     voice "ch27_k_039"
@@ -469,7 +469,7 @@ label ch27_2_scene_990:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -521,7 +521,7 @@ label ch27_2_scene_991:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：……あの。  [voice 15745]
     voice "ch27_t_021"
@@ -585,7 +585,7 @@ label ch27_2_scene_991:
     s "(What is she going to do…?){#ch27_s_107}"
 
     # [EVENT_CG event    image=+245, level=80]
-    $ dissolve_fx("id(245)")
+    $ dissolve_fx("SCENEDAT.BIN_00000245.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：（……チュッ）  [voice 15751]
     voice "ch27_t_028"
@@ -602,7 +602,7 @@ label ch27_2_scene_991:
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
@@ -660,7 +660,7 @@ label ch27_2_scene_992:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん、大丈夫。  [voice 15754]
     voice "ch27_t_033"

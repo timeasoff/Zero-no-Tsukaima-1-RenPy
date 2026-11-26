@@ -367,7 +367,7 @@ label ch11_4_scene_504:
 label ch11_4_scene_505:
 
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
@@ -440,7 +440,7 @@ label ch11_4_scene_506:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なにかが起きる……。
     voice "ch11_s_120"
@@ -472,7 +472,7 @@ label ch11_4_scene_507:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：考えすぎなんじゃない？  [voice 13307]
     voice "ch11_s_121"
@@ -504,7 +504,7 @@ label ch11_4_scene_508:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：それで、どうしろっていうんだよ！  [voice 13308]
     voice "ch11_s_122"
@@ -537,7 +537,7 @@ label ch11_4_scene_509:
     # [BGM      bgm      play=+20]
     play music t19 fadein 1.0
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("id(43)")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0

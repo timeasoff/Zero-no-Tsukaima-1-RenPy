@@ -100,7 +100,7 @@ label ch25_3_scene_933:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [EVENT_CG event    image=+246, level=80]
-    $ dissolve_fx("id(246)")
+    $ dissolve_fx("SCENEDAT.BIN_00000246.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：……。
     t "…{#ch25_t_053}"
@@ -512,7 +512,7 @@ label ch25_3_scene_1214:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("id(244)")
+    $ dissolve_fx("SCENEDAT.BIN_00000244.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # サイト：前々から気になってたんだけど……。
     voice "ch25_s_142"
@@ -559,7 +559,7 @@ label ch25_3_scene_1215:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("id(244)")
+    $ dissolve_fx("SCENEDAT.BIN_00000244.TM2_0000")
     # サイト：旅の目印に使ってたのかな。  [voice 9000]
     voice "ch25_s_146"
     s "Maybe they used them as landmarks while traveling.{#ch25_s_146}"
@@ -588,7 +588,7 @@ label ch25_3_scene_1216:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("id(244)")
+    $ dissolve_fx("SCENEDAT.BIN_00000244.TM2_0000")
     # サイト：占いに使われてるね。  [voice 9003]
     voice "ch25_s_149"
     s "They're used for fortune-telling.{#ch25_s_149}"
@@ -626,7 +626,7 @@ label ch25_3_scene_1217:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("id(244)")
+    $ dissolve_fx("SCENEDAT.BIN_00000244.TM2_0000")
     # サイト：時刻とか見たり。  [voice 9007]
     voice "ch25_s_153"
     s "To tell the time, and such.{#ch25_s_153}"
@@ -659,7 +659,7 @@ label ch25_3_scene_1218:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("id(244)")
+    $ dissolve_fx("SCENEDAT.BIN_00000244.TM2_0000")
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [EVENT_CG event    hide]

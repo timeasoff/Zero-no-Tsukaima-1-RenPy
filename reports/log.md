@@ -7444,3 +7444,24 @@ omission pre-check → Analyzer-фаза 1 (blind) → аудитор A по к�
   именованных `s_dog` — замена была бы догадкой, не сделана.
 - RECHECK: `check_project.py` errors=0, warnings=307, **RESULT: OK**;
   `check_renpy_syntax.py` OK. RECORD: `reports/sprite_originals_20261126.md`.
+
+
+### 2026-11-26 — корректировка заглушек: DECIMAL id, а не hex
+
+- DETECT: повторный аудит (2 независимых субагента + пиксельная сверка)
+  показал, что файлы `ps2_source/IMAGES/ALL` именуются **8 цифрами decimal**:
+  id 10 → `00000010` (MAE 0.736 к `louise_room`), id 16 → `00000016`
+  (MAE 0.625 к `hallway_night`), id 23 → `00000023` (MAE 0.741 к `classroom`).
+  Hex-варианты либо отсутствуют, либо показывают другой кадр (MAE 43.9).
+- CLASSIFICATION: ERROR — 62 прежние замены (695 вхождений) ссылались на
+  чужие изображения; 818 `id(K)` имели DEC-оригинал, но оставались заглушками.
+- DECIDE/EDIT: 1752 действия в 84 файлах — старые hex-стемы пересчитаны
+  обратно в id (`int(D,16)`) и заменены на `SCENEDAT.BIN_{K:08d}`; все `id(K)`
+  с DEC-оригиналом заменены так же. Создано 145 webp-заглушек.
+- DISPOSITION: **FIXED**. `id(787)`/`id(1142)`/`id(1151)` DEC-оригиналов не
+  имеют — **PRESERVED — FUNCTIONAL**, ложная строка `sprite_id_map.csv:787`
+  удалена, `image_id_map.csv:787` возвращена в PROVISIONAL.
+- Снято прежнее решение S4 как FALSE POSITIVE: S4 был прав, моя hex-проверка —
+  нет. RECORD: `reports/sprite_originals_20261126.md`.
+- RECHECK: `check_project.py` errors=0, warnings=306, **RESULT: OK**;
+  `check_renpy_syntax.py` OK.

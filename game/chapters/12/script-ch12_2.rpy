@@ -12,7 +12,7 @@ label ch12_2_scene_525:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：どこかの幸せな童話のように、
     voice "ch12_ak_011"
@@ -94,7 +94,7 @@ label ch12_2_scene_525:
 label ch12_2_scene_526:
 
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0095
     # [BG       stage    vibrate=21]
@@ -125,7 +125,7 @@ label ch12_2_scene_526:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -301,7 +301,7 @@ label ch12_2_scene_526:
 label ch12_2_scene_527:
 
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000032.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
     play music t24 fadein 1.0
@@ -739,7 +739,7 @@ label ch12_2_scene_532:
 label ch12_2_scene_533:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -769,7 +769,7 @@ label ch12_2_scene_533:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000047.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000071.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ここが屋上か。  [voice 13356]
@@ -822,7 +822,7 @@ label ch12_2_scene_533:
     stop music fadeout 1.0
     # [BG       stage    hide]
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("id(139)")
+    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
@@ -850,7 +850,7 @@ label ch12_2_scene_534:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("id(139)")
+    $ dissolve_fx("SCENEDAT.BIN_00000139.TM2_0000")
     # サイト：春奈っ！  [voice 13358]
     voice "ch12_s_062"
     s "Haruna!{#ch12_s_062}"

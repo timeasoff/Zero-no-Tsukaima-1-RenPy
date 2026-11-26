@@ -42,7 +42,7 @@ label ch26_5_scene_1219:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ずっとうつむいたりなんかして？  [voice 9021]
@@ -75,7 +75,7 @@ label ch26_5_scene_1220:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # サイト：俺のこととか？  [voice 9023]
     voice "ch26_s_204"
     s "About me, perhaps?{#ch26_s_204}"
@@ -104,7 +104,7 @@ label ch26_5_scene_1221:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # サイト：俺をかばっちゃったこと？  [voice 9025]
     voice "ch26_s_206"
     s "About how I shielded you?{#ch26_s_206}"
@@ -147,7 +147,7 @@ label ch26_5_scene_1222:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # サイト：春奈のこととか？  [voice 9028]
     voice "ch26_s_210"
     s "About Haruna, perhaps?{#ch26_s_210}"
@@ -181,7 +181,7 @@ label ch26_5_scene_1223:
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000029.TM2_0000")
+    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：今思えば……。
     voice "ch26_t_068"
@@ -284,7 +284,7 @@ label ch26_5_scene_1223:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+238, level=80]
-    $ dissolve_fx("id(238)")
+    $ dissolve_fx("SCENEDAT.BIN_00000238.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：あっ……。  [voice 15400]
     voice "ch26_t_078"
@@ -314,7 +314,7 @@ label ch26_5_scene_1223:
     s "Yubi-piki, genman. If you lie—too bad! And I'll cut your finger off!{#ch26_s_228}"
 
     # [EVENT_CG event    image=+239, level=80]
-    $ dissolve_fx("id(239)")
+    $ dissolve_fx("SCENEDAT.BIN_00000239.TM2_0000")
     # タバサ：……。
     t "…{#ch26_t_081}"
 

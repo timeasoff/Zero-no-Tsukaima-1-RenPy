@@ -136,7 +136,7 @@ label ch24_1_scene_894:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+283, level=80]
-    $ dissolve_fx("id(283)")
+    $ dissolve_fx("SCENEDAT.BIN_00000283.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
     play music t12 fadein 1.0
@@ -161,7 +161,7 @@ label ch24_1_scene_894:
     s "Ugh… Sniff… I'm glad I'm alive!{#ch24_s_013}"
 
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("id(284)")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
     # シエスタ：……はい？
     voice "ch24_si_013"
     si "…Huh? Um, Saito-san, why are you crying?{#ch24_si_013}"
@@ -175,7 +175,7 @@ label ch24_1_scene_894:
     s "Ah! I've never felt the light of Halkeginia shine this brightly before!!{#ch24_s_015}"
 
     # [EVENT_CG event    image=+283, level=80]
-    $ dissolve_fx("id(283)")
+    $ dissolve_fx("SCENEDAT.BIN_00000283.TM2_0000")
     # シエスタ：大丈夫ですか、サイトさん？
     voice "ch24_si_014"
     si "Are you all right, Saito-san? I have a handkerchief here… Here.{#ch24_si_014}"
@@ -236,7 +236,7 @@ label ch24_1_scene_894:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("id(284)")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サ、サイトさんっ！！
     voice "ch24_si_016"
@@ -267,7 +267,7 @@ label ch24_1_scene_895:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("id(284)")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
     # サイト：ううっ……シエスタがダメなら……。
     voice "ch24_s_020"
     s "Ugh… If Siesta's no good… Maybe Louise would wear it…{#ch24_s_020}"
@@ -345,7 +345,7 @@ label ch24_1_scene_896:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("id(284)")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
     # サイト：なんでもないでしゅ……。  [voice 8011]
     voice "ch24_s_023"
     s "It's nothing, really…{#ch24_s_023}"
@@ -384,7 +384,7 @@ label ch24_1_scene_897:
     # [BGM      bgm      play=+30]
     play music t29 fadein 1.0
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("id(284)")
+    $ dissolve_fx("SCENEDAT.BIN_00000284.TM2_0000")
     # サイト：俺が着る！  [voice 8013]
     voice "ch24_s_025"
     s "I'll wear it myself!{#ch24_s_025}"
@@ -488,7 +488,7 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("id(62)")
+    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -645,7 +645,7 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    image=+282, level=80]
-    $ dissolve_fx("id(282)")
+    $ dissolve_fx("SCENEDAT.BIN_00000282.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サイトさんっ！！
     voice "ch24_si_023"

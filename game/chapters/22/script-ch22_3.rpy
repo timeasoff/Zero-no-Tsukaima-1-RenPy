@@ -417,7 +417,7 @@ label ch22_3:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+223, level=80]
-    $ dissolve_fx("id(223)")
+    $ dissolve_fx("SCENEDAT.BIN_00000223.TM2_0000")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0081
     play sound sfx_0071

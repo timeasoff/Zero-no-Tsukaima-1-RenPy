@@ -12,8 +12,8 @@
 # ch3.9_th_1069) + null-многоточие Табиты 1073 (тег ch3.9_t_v01).
 # COFFEE в финалах 1068/1073/1078/1083 → pause(1.0) (сигнатура не реализована).
 # SE (se0 +82/+57 в сцене 1074, se1 stop=1 на границах) не портируется.
-# CG без имён (заглушки image_id_map): id(219)/id(220) — шарф Сиесты,
-# id(236)/id(237) — Табита с Сильфидой, id(270) — нулевой истребитель.
+# CG без имён (заглушки image_id_map): SCENEDAT.BIN_00000219.TM2_0000/SCENEDAT.BIN_00000220.TM2_0000 — шарф Сиесты,
+# SCENEDAT.BIN_00000236.TM2_0000/SCENEDAT.BIN_00000237.TM2_0000 — Табита с Сильфидой, SCENEDAT.BIN_00000270.TM2_0000 — нулевой истребитель.
 # Ветки и финалы входят в RESET-состояние (BGM/CG/спрайты = текущие —
 # комментарий сцены). Особый случай — сцена 1078: показ s 1 sad на входе
 # реален для ветки 1076 (заканчивалась s 1) и no-op для 1075/1077.
@@ -51,8 +51,8 @@ label date_siesta_ch3_9:
     s "Oh? What is it? Now I'm curious."
 
     # [lay2 hide][lay5 hide][BG hide][EVENT_CG +219][TRANS]
-    # (fade покрывает удаление спрайтов и фона; CG без имени → заглушка id(219))
-    $ fade_fx("id(219)", type="cg")
+    # (fade покрывает удаление спрайтов и фона; CG без имени → заглушка SCENEDAT.BIN_00000219.TM2_0000)
+    $ fade_fx("SCENEDAT.BIN_00000219.TM2_0000", type="cg")
 
     voice "ch3.9_si_003"
     si "Please — take this scarf!"
@@ -61,7 +61,7 @@ label date_siesta_ch3_9:
     s "For me? A hand-knitted scarf — are you sure? Heh… that really makes me happy."
 
     # [EVENT_CG +220] — кроссфейд CG
-    $ dissolve_fx("id(220)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000220.TM2_0000", type="cg")
 
     voice "ch3.9_si_004"
     si "I'm glad you said that…"
@@ -70,7 +70,7 @@ label date_siesta_ch3_9:
     s "Hm? You just gave me a scarf — so why are you still knitting?"
 
     # [EVENT_CG +219] — кроссфейд CG
-    $ dissolve_fx("id(219)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000219.TM2_0000", type="cg")
 
     voice "ch3.9_si_005"
     si "The one on my needles now is my second one."
@@ -116,7 +116,7 @@ label ch3_9_si_1065:
     s "The point is that it's just the two of you."
 
     # [EVENT_CG +220] — кроссфейд CG
-    $ dissolve_fx("id(220)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000220.TM2_0000", type="cg")
 
     voice "ch3.9_si_009"
     si "Just the two of us…"
@@ -144,7 +144,7 @@ label ch3_9_si_1066:
     s "Hm? What's up, Siesta?"
 
     # [EVENT_CG +220] — кроссфейд CG
-    $ dissolve_fx("id(220)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000220.TM2_0000", type="cg")
 
     voice "ch3.9_si_011"
     si "No, it's nothing. Nothing at all~"
@@ -160,7 +160,7 @@ label ch3_9_si_1067:
     si "Why would it be embarrassing?"
 
     # [EVENT_CG +220] — кроссфейд CG
-    $ dissolve_fx("id(220)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000220.TM2_0000", type="cg")
 
     voice "ch3.9_si_013"
     si "The same pattern would be — um, well — I know it's embarrassing, but… I like it."
@@ -180,7 +180,7 @@ label ch3_9_si_1068:
     s "Anyway — thanks for the scarf. Now I've got something to look forward to this winter."
 
     # [EVENT_CG +219] — кроссфейд CG
-    $ dissolve_fx("id(219)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000219.TM2_0000", type="cg")
 
     voice "ch3.9_si_015"
     si "Really? Then I'll knit all sorts of things! Please accept them too!"
@@ -207,8 +207,8 @@ label date_tabitha_ch3_9:
     s "I wonder if Tabitha's around…"
 
     # [lay5 hide][BG hide][EVENT_CG +236][TRANS]
-    # (fade покрывает удаление спрайтов и фона; CG без имени → заглушка id(236))
-    $ fade_fx("id(236)", type="cg")
+    # (fade покрывает удаление спрайтов и фона; CG без имени → заглушка SCENEDAT.BIN_00000236.TM2_0000)
+    $ fade_fx("SCENEDAT.BIN_00000236.TM2_0000", type="cg")
 
     voice "ch3.9_s_019"
     s "Ah — there she is. With her familiar Sylphid."
@@ -223,7 +223,7 @@ label date_tabitha_ch3_9:
     th "As for my own master, Louise…{#ch3.9_th_1069}"
 
     # [EVENT_CG +237] — кроссфейд CG
-    $ dissolve_fx("id(237)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000237.TM2_0000", type="cg")
 
     voice "ch3.9_t_001"
     t "…You were here?"
@@ -241,7 +241,7 @@ label date_tabitha_ch3_9:
     s "You and Sylphid looked like you were having such a good time, I hesitated to call out."
 
     # [EVENT_CG +236] — кроссфейд CG
-    $ dissolve_fx("id(236)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000236.TM2_0000", type="cg")
 
     voice "ch3.9_t_003"
     t "You could tell?"
@@ -272,7 +272,7 @@ label ch3_9_t_1070:
     s "I'm a familiar too — of course I can tell."
 
     # [EVENT_CG +237] — кроссфейд CG
-    $ dissolve_fx("id(237)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000237.TM2_0000", type="cg")
 
     voice "ch3.9_t_005"
     t "Random guess."
@@ -281,7 +281,7 @@ label ch3_9_t_1070:
     s "Ah — you saw through me…"
 
     # [EVENT_CG +236] — кроссфейд CG
-    $ dissolve_fx("id(236)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000236.TM2_0000", type="cg")
 
     voice "ch3.9_s_028"
     s "But anyone could see that you and Sylphid get along great."
@@ -294,7 +294,7 @@ label ch3_9_t_1071:
     s "I can't explain it — I just know.{#ch3.9_s_029}"
 
     # [EVENT_CG +237] — кроссфейд CG
-    $ dissolve_fx("id(237)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000237.TM2_0000", type="cg")
 
     voice "ch3.9_t_006"
     t "Weak grounds."
@@ -306,7 +306,7 @@ label ch3_9_t_1071:
     s "Being told that just leaves me stumped."
 
     # [EVENT_CG +236] — кроссфейд CG
-    $ dissolve_fx("id(236)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000236.TM2_0000", type="cg")
 
     voice "ch3.9_s_031"
     s "Still, watching you and Sylphid — I could tell you were having fun."
@@ -319,7 +319,7 @@ label ch3_9_t_1072:
     s "It's written on Tabitha's face.{#ch3.9_s_032}"
 
     # [EVENT_CG +237] — кроссфейд CG
-    $ dissolve_fx("id(237)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000237.TM2_0000", type="cg")
 
     voice "ch3.9_t_007"
     t "…Liar."
@@ -331,7 +331,7 @@ label ch3_9_t_1072:
     s "As if I were lying!"
 
     # [EVENT_CG +236] — кроссфейд CG
-    $ dissolve_fx("id(236)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000236.TM2_0000", type="cg")
 
     voice "ch3.9_s_034"
     s "I was thinking — Sylphid is someone you can really let your guard down around."
@@ -342,7 +342,7 @@ label ch3_9_t_1073:
     # ==== SCENE 1073 ==== (RESET: [BGM +9]/[EVENT_CG +236] = текущее состояние
     # во всех трёх ветках)
     # [EVENT_CG +237] — кроссфейд CG
-    $ dissolve_fx("id(237)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000237.TM2_0000", type="cg")
 
     voice "ch3.9_t_008"
     t "Still… peeking is wrong."
@@ -351,7 +351,7 @@ label ch3_9_t_1073:
     s "Sorry, sorry. I won't get in the way — can I just watch you two a bit longer?"
 
     # [EVENT_CG +236] — кроссфейд CG
-    $ dissolve_fx("id(236)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000236.TM2_0000", type="cg")
 
     # без голоса: null-многоточие Табиты (канон без [voice])
     t "…{#ch3.9_t_v01}"
@@ -360,7 +360,7 @@ label ch3_9_t_1073:
     s "So — no good? Seeing Tabitha have fun puts me in a good mood too, y'know."
 
     # [EVENT_CG +237] — кроссфейд CG
-    $ dissolve_fx("id(237)", type="cg")
+    $ dissolve_fx("SCENEDAT.BIN_00000237.TM2_0000", type="cg")
 
     voice "ch3.9_t_009"
     t "…Alright."
@@ -609,9 +609,9 @@ label date_haruna_ch3_9:
 
     # [BGM stop=1000][lay7 hide][lay5 hide][BG hide][EVENT_CG +270][TRANS]
     # [BGM play=+17] → t16 (fade покрывает удаление спрайтов и фона; CG без
-    # имени → заглушка id(270))
+    # имени → заглушка SCENEDAT.BIN_00000270.TM2_0000)
     stop music fadeout 1.0
-    $ fade_fx("id(270)", type="cg", new_music="t16")
+    $ fade_fx("SCENEDAT.BIN_00000270.TM2_0000", type="cg", new_music="t16")
 
     voice "ch3.9_s_053"
     s "This is what I wanted to show you, Haruna."

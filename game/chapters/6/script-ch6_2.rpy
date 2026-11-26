@@ -157,11 +157,11 @@ label ch6_2_s365:
     voice "ch6.2_h_025"
     h "Then I shall partake... Munch."
     # [EVENT_CG event image=+260, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000104.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000260.TM2_0000")
     voice "ch6.2_s_028"
     s "How is it? How is it?"
     # [EVENT_CG event image=+261, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000105.TM2_0000")
+    $ dissolve_fx("SCENEDAT.BIN_00000261.TM2_0000")
     voice "ch6.2_h_026"
     h "It is delicious!"
     voice "ch6.2_s_029"
@@ -322,7 +322,7 @@ label ch6_2_s370:
 
 label ch6_2_s371:
     # Source scene 371
-    $ fade_fx("id(43)", new_music="t29")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000", new_music="t29")
     voice "ch6.2_s_057"
     s "It wasn't my fault! I was only accompanying the princess on her morning walk after she got up early!"
     voice "ch6.2_l_006"
@@ -335,7 +335,7 @@ label ch6_2_s371:
 
 label ch6_2_s372:
     # Source scene 372
-    $ fade_fx("id(43)", new_music="t29")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000", new_music="t29")
     voice "ch6.2_s_059"
     s "No regrets about my date with the princess! She asked me to show her the sights, so we went all over town! That was definitely a date!"
     voice "ch6.2_l_008"
@@ -349,7 +349,7 @@ label ch6_2_s372:
 
 label ch6_2_s373:
     # Source scene 373
-    $ fade_fx("id(43)", new_music="t29")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000", new_music="t29")
     voice "ch6.2_s_061"
     s "I went to see how things were in town. We visited crowded places and listened to what people were saying."
     voice "ch6.2_l_010"
@@ -365,7 +365,7 @@ label ch6_2_s373:
 
 label ch6_2_s374:
     # Source scene 374
-    $ fade_fx("id(43)", new_music="t29")
+    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000", new_music="t29")
     voice "ch6.2_l_012"
     l "What would you have done if something had happened to the princess? You stupid mutt!"
     voice "ch6.2_s_064"
