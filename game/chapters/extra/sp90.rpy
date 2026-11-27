@@ -3077,7 +3077,7 @@ label sp90_scene_1593:
     l "Honestly, leaving your master all alone and always running off to other girls.{#sp90_s1593_005}"
 
     # （ぎ、ぎくっ！）[EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000165.TM2_0000", type="cg")
+    $ dissolve_fx("s_dog", type="cg")
     s "(G-Gasp!){#sp90_s1593_006}"
 
     # ほ、ホントにだらしないんだからっ！
