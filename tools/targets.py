@@ -151,10 +151,10 @@ def _path_candidates(raw: str, root: Path) -> List[Path]:
     if norm.startswith("game/chapters/") or norm.startswith("game/"):
         cands.append(root / norm)
     elif norm.startswith("chapters/"):
-        cands.append(root / "game" / norm)
+        cands.append(root / "RENPY_GAME" / "game" / norm)
     else:
         cands.append(root / norm)
-        cands.append(root / "game" / norm)
+        cands.append(root / "RENPY_GAME" / "game" / norm)
     return [c for c in cands if c.is_file()]
 
 
@@ -174,7 +174,7 @@ def resolve_target(root: Path, raw: str) -> ResolvedTarget:
         raise TargetError(
             "Empty target. Use: 2 | 2_4b | script-ch2_5b.rpy | extra | sp_l1"
         )
-    chapters_dir = root / "game" / "chapters"
+    chapters_dir = root / "RENPY_GAME" / "game" / "chapters"
     if not chapters_dir.exists():
         raise TargetError("Folder not found: game/chapters/")
 

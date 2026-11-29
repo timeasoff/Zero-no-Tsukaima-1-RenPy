@@ -16,9 +16,9 @@ import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-GAME = ROOT / "RENPY_GAME" / "game"
-MAP = ROOT / "WORKFLOW" / "references" / "sprite_tag_map.csv"
-REPORT = ROOT / "WORKFLOW" / "reports" / "sprite_rename.md"
+GAME = ROOT / "RENPY_GAME" / "RENPY_GAME" / "game"
+MAP = ROOT / "WORKFLOW" / "WORKFLOW" / "references" / "sprite_tag_map.csv"
+REPORT = ROOT / "WORKFLOW" / "WORKFLOW" / "reports" / "sprite_rename.md"
 
 
 def load_rows():

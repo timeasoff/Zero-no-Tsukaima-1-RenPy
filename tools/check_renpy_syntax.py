@@ -205,7 +205,7 @@ class RenPySyntaxChecker:
 
     def check_all_chapters(self) -> None:
         """Проверить все главы в game/chapters/."""
-        chapters_dir = self.root / "game" / "chapters"
+        chapters_dir = self.root / "RENPY_GAME" / "game" / "chapters"
         if not chapters_dir.exists():
             self.result.errors.append(SyntaxError(
                 "game/chapters", 0, "NO_DIR",
@@ -219,7 +219,7 @@ class RenPySyntaxChecker:
 
     def check_tl_files(self) -> None:
         """Проверить файлы переводов в game/tl/."""
-        tl_dir = self.root / "game" / "tl"
+        tl_dir = self.root / "RENPY_GAME" / "game" / "tl"
         if not tl_dir.exists():
             return
 
@@ -292,7 +292,7 @@ def main() -> int:
 
     # Запись отчёта
     if not args.no_report:
-        report_path = root / "reports" / "check_renpy_syntax.md"
+        report_path = root / "WORKFLOW" / "reports" / "check_renpy_syntax.md"
         report_path.parent.mkdir(parents=True, exist_ok=True)
         with open(report_path, "w", encoding="utf-8") as f:
             f.write("# Проверка синтаксиса Ren'Py\n\n")

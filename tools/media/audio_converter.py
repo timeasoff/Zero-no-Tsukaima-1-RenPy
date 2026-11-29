@@ -11,7 +11,7 @@
   convert  — конвертация wav_source/*.wav -> game/audio/voices/<voice_name>.ogg
              по манифесту (сухой прогон по умолчанию, запись — --apply);
   scan     — предложение строк манифеста: сопоставляет voice "..." в сценарии
-             и [voice N] в ps2_source строго по порядку, при расхождении
+             и [voice N] в SOURCE/converted_resourses/text строго по порядку, при расхождении
              счётчиков НИЧЕГО не пишет, а печатает отчёт о расхождении.
 
 Используется агентом НА ФИНАЛЬНОМ ЭТАПЕ части: когда реплики портированы
@@ -52,13 +52,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 WAV_DIR = os.path.join(ROOT, "wav_files")
 if not os.path.isdir(WAV_DIR):
     WAV_DIR = os.path.join(ROOT, "wav_source")
-OUT_DIR = os.path.join(ROOT, "game", "audio", "voices")
-MANIFEST = os.path.join(ROOT, "references", "voice_id_map.csv")
-CHAPTERS_DIR = os.path.join(ROOT, "game", "chapters")
-CHARACTERS = os.path.join(ROOT, "game", "characters.rpy")
-SRC_DIR = os.path.join(ROOT, "ps2_source", "chapters")
-REPORT = os.path.join(ROOT, "reports", "voice_convert.md")
-CHECK_REPORT = os.path.join(ROOT, "reports", "voice_check.md")
+OUT_DIR = os.path.join(ROOT, "RENPY_GAME", "game", "audio", "voices")
+MANIFEST = os.path.join(ROOT, "WORKFLOW", "references", "voice_id_map.csv")
+CHAPTERS_DIR = os.path.join(ROOT, "RENPY_GAME", "game", "chapters")
+CHARACTERS = os.path.join(ROOT, "RENPY_GAME", "game", "characters.rpy")
+SRC_DIR = os.path.join(ROOT, "SOURCE", "converted_resourses", "text", "chapters")
+REPORT = os.path.join(ROOT, "WORKFLOW", "reports", "voice_convert.md")
+CHECK_REPORT = os.path.join(ROOT, "WORKFLOW", "reports", "voice_check.md")
 
 OUTPUT_FORMAT = "ogg"
 
@@ -145,7 +145,7 @@ def load_manifest():
 
 def speaker_codes():
     codes = set()
-    for dirpath, _dirs, files in os.walk(os.path.join(ROOT, "game")):
+    for dirpath, _dirs, files in os.walk(os.path.join(ROOT, "RENPY_GAME", "game")):
         if os.sep + "tl" + os.sep in dirpath + os.sep:
             continue
         for fn in files:
@@ -279,7 +279,7 @@ def cmd_check(args):
     section("Нет аудио: wav в wav_source не найден (voice_id из манифеста есть, "
               "файла нет)", "missing_wav",
             "→ отсутствует дорожка: проверить id в `transcriptions_ja_ru.csv` и "
-            "`ps2_source/_diagnostics/voice_csv_index.txt`, при необходимости "
+            "`SOURCE/converted_resourses/text/_diagnostics/voice_csv_index.txt`, при необходимости "
             "декодировать `.STV` (см. скилл `voice-workflow` §2). "
             "Обязательно указать в отчёте части.")
     section("Нет в манифесте: имя voice не сопоставлено с id (строка присутствует "
@@ -523,7 +523,7 @@ def cmd_scan(args):
                 for m in SRC_VOICE_RE.finditer(line):
                     ids.append((int(m.group(1)), rel(full), i))
 
-    draft_path = os.path.join(ROOT, "reports",
+    draft_path = os.path.join(ROOT, "WORKFLOW", "reports",
                               "voice_map_draft_%s.csv" % tag)
     ok = len(names) == len(ids)
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
@@ -571,7 +571,7 @@ def cmd_scan(args):
               % (tag, len(names), len(ids)))
         print("RESULT: MISMATCH")
 
-    path = write_report(os.path.join(ROOT, "reports",
+    path = write_report(os.path.join(ROOT, "WORKFLOW", "reports",
                                      "voice_scan_%s.md" % tag), L)
     print("отчёт: %s" % rel(path))
     return 0 if ok else 1

@@ -1,11 +1,11 @@
-"""Copy original PS2 PNGs for unmapped id(K) into ps2_source/IMAGES/by_id/<id>.png
+"""Copy original PS2 PNGs for unmapped id(K) into SOURCE/converted_resourses/text/IMAGES/by_id/<id>.png
 Mapping: decimal id from image_id_map.csv -> hex token in SCENEDAT.BIN_%08X.
 """
 import csv, re, glob, os, shutil
 
 BASE = '/workspace'
-SRC = BASE + '/ps2_source/IMAGES'
-DST = BASE + '/ps2_source/IMAGES/by_id'
+SRC = BASE + '/SOURCE/converted_resourses/text/IMAGES'
+DST = BASE + '/SOURCE/converted_resourses/text/IMAGES/by_id'
 os.makedirs(DST, exist_ok=True)
 
 rows = [l for l in open(BASE+'/references/image_id_map.csv', encoding='utf-8') if not l.lstrip().startswith('#')]

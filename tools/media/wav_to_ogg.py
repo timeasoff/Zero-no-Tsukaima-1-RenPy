@@ -2,7 +2,7 @@
 """
 Форматтер WAV -> OGG для звуков PS2 (tools/media).
 
-Без аргументов: берёт все sfx_<ID>.wav из ps2_source/sounds/decoded и
+Без аргументов: берёт все sfx_<ID>.wav из SOURCE/original_resources/soundss/decoded и
 пишет sfx_<ID>.ogg в game/audio/sfx рабочей игры. Уже существующие .ogg
 НЕ перезаписываются (рабочие звуки menu.ogg, blow.ogg и т.д. не трогаются).
 
@@ -10,7 +10,7 @@
 
 Опции:
 
-    --src DIR      откуда брать WAV (по умолчанию ps2_source/sounds/decoded)
+    --src DIR      откуда брать WAV (по умолчанию SOURCE/original_resources/soundss/decoded)
     --out DIR      куда писать OGG (по умолчанию audio/sfx рабочей игры)
     --quality N    качество libvorbis, по умолчанию 5 (как у голосов проекта)
     --ids 57,63    только указанные ID
@@ -29,7 +29,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_SRC = ROOT / "ps2_source" / "sounds" / "decoded"
+DEFAULT_SRC = ROOT / "SOURCE" / "converted_resourses" / "sounds_wav"
 DEFAULT_OUT = Path(r"D:\gameMake\ZnT-1\ZnT1_MEDIA\audio\sfx")
 ID_RE = re.compile(r"^sfx_(\d{4})\.wav$", re.I)
 

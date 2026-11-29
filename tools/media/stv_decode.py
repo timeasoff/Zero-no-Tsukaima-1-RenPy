@@ -15,7 +15,7 @@ Usage:
 import subprocess, sys, os, wave, argparse, glob
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-STV_DIR = os.path.join(ROOT, 'ps2_source', 'VOICE_ID.BIN')
+STV_DIR = os.path.join(ROOT, 'SOURCE/converted_resourses/text', 'VOICE_ID.BIN')
 TMP = os.path.join(ROOT, '.tmp', 'renpy_qa', 'stv')
 
 

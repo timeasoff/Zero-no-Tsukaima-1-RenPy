@@ -3,7 +3,7 @@
 """
 ch3_align — механическая построчная выверка главы 3 (EN-база + оба tl против JA-канона).
 
-Источник канона: ps2_source/events_full/chapter_04*.txt (точные аргументы talk/
+Источник канона: SOURCE/converted_resourses/text/events_full/chapter_04*.txt (точные аргументы talk/
 selectItem/dateItem, порядок сцен). Для каждой строки EN-скрипта части строится
 трио: JA-канон / EN / RU (+ JA-tl сверяется с каноном дословно).
 
@@ -39,12 +39,12 @@ sys.path.insert(0, str(Path(__file__).parent))
 from output_util import ensure_safe_output, safe_print  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
-CH_DIR = ROOT / "game" / "chapters" / "3"
-TL_DIRS = {"ja": ROOT / "game" / "tl" / "japanese",
-           "ru": ROOT / "game" / "tl" / "russian"}
-EVT_GLOB = str(ROOT / "ps2_source" / "events_full" / "chapter_04*.txt")
-MANIFEST = ROOT / "references" / "voice_id_map.csv"
-OUT_DIR = ROOT / "reports" / "sma" / "ch3" / "chapter"
+CH_DIR = ROOT / "RENPY_GAME" / "game" / "chapters" / "3"
+TL_DIRS = {"ja": ROOT / "RENPY_GAME" / "game" / "tl" / "japanese",
+           "ru": ROOT / "RENPY_GAME" / "game" / "tl" / "russian"}
+EVT_GLOB = str(ROOT / "SOURCE" / "converted_resourses" / "text" / "events_full" / "chapter_04*.txt")
+MANIFEST = ROOT / "WORKFLOW" / "references" / "voice_id_map.csv"
+OUT_DIR = ROOT / "WORKFLOW" / "reports" / "sma" / "ch3" / "chapter"
 
 PARTS = list(range(1, 10))
 
@@ -373,7 +373,7 @@ def render(part, path, entries, scenes, flags, maps):
     L = []
     L.append("# ch3 align — part %d (`%s`)" % (part, path.name))
     L.append("")
-    L.append("Generated: %s. Canon: ps2_source/events_full chapter_04 "
+    L.append("Generated: %s. Canon: SOURCE/converted_resourses/text/events_full chapter_04 "
              "(точные аргументы; '\\n' канона склеен)." %
              datetime.datetime.now().isoformat(timespec="seconds"))
     L.append("Scenes: %s." % ", ".join(str(s) for s in sorted(scenes)))

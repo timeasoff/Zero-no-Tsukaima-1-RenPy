@@ -4,7 +4,7 @@
 ZnT1 remaster - build/refresh references/image_id_map.csv (skill: assets).
 
 Что делает
-    Сканирует ps2_source/chapters/*.txt и собирает ВСЕ id картинок:
+    Сканирует SOURCE/converted_resourses/text/chapters/*.txt и собирает ВСЕ id картинок:
         [BG       stage    image=+K, ...]   -> kind=bg
         [EVENT_CG event    image=+K, ...]   -> kind=cg
         [SPRITE   layN     image=+K, ...]   -> kind=chara   (только с --include-chara)
@@ -35,8 +35,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC_DIR = os.path.join(ROOT, "ps2_source", "chapters")
-MAP_PATH = os.path.join(ROOT, "references", "image_id_map.csv")
+SRC_DIR = os.path.join(ROOT, "SOURCE", "converted_resourses", "text", "chapters")
+MAP_PATH = os.path.join(ROOT, "WORKFLOW", "references", "image_id_map.csv")
 
 FIELDNAMES = ["image_id", "kind", "filename", "source", "notes", "uses", "chapters"]
 
@@ -158,7 +158,7 @@ def build(include_chara, dry_run):
     header = [
         "# references/image_id_map.csv - id картинок PS2 -> имя в ремастере",
         "# Колонки: image_id,kind,filename,source,notes,uses,chapters",
-        "#   image_id - K из image=+K в ps2_source/chapters/*.txt",
+        "#   image_id - K из image=+K в SOURCE/converted_resourses/text/chapters/*.txt",
         "#   kind     - bg | cg | chara (составные виды через |)",
         "#   filename - ИМЯ В ПРОЕКТЕ: голое базовое имя без пути и расширения;",
         "#              заполняется по доказательной сверке с PS2/эталоном (fade_fx(\"forest\"),",

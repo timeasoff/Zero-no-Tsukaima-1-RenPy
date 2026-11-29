@@ -17,14 +17,14 @@ def find_project_root() -> Path:
     script_dir = Path(__file__).resolve().parent
     candidates = [Path.cwd(), script_dir, *script_dir.parents]
     for candidate in candidates:
-        if (candidate / "game" / "tl").is_dir():
+        if (candidate / "RENPY_GAME" / "game" / "tl").is_dir():
             return candidate.resolve()
     # Expected layout is <project>/tools/this_script.py.
     return script_dir.parent.resolve()
 
 
 PROJECT_ROOT = find_project_root()
-DEFAULT_TL_DIR = PROJECT_ROOT / "game" / "tl"
+DEFAULT_TL_DIR = PROJECT_ROOT / "RENPY_GAME" / "game" / "tl"
 DEFAULT_REVERSE_DIR = PROJECT_ROOT / "tools" / "reversed"
 
 HEADER_RE = re.compile(

@@ -95,7 +95,7 @@ BG_TOOL = os.path.join("tools", "replace_bg_placeholders.py")
 VOICE_TOOL = os.path.join("tools", "media", "audio_converter.py")
 IMAGE_MAP_CSV = os.path.join("references", "image_id_map.csv")
 PS2_TO_RENPY_CSV = os.path.join("references", "ps2_to_renpy.csv")
-STATS_FILE = os.path.join(ROOT, "ps2_source", "chapter_stats.json")
+STATS_FILE = os.path.join(ROOT, "SOURCE", "converted_resourses", "text", "chapter_stats.json")
 
 # ============================================================================
 # УТИЛИТЫ ВЫВОДА
@@ -234,7 +234,7 @@ class Chapter:
 
     @property
     def source_chapter_number(self) -> int | None:
-        """Номер главы в ps2_source: проектная N -> источник N+1 (extra - None)."""
+        """Номер главы в SOURCE/converted_resourses/text: проектная N -> источник N+1 (extra - None)."""
         if not self.chapter.isdigit():
             return None
         return int(self.chapter) + 1
@@ -248,7 +248,7 @@ class Chapter:
 
     @property
     def stats_key(self) -> str:
-        """Ключ проектной главы в ps2_source/chapter_stats.json."""
+        """Ключ проектной главы в SOURCE/converted_resourses/text/chapter_stats.json."""
         if self.source_chapter_number is None:
             return "90|91"
         return str(self.source_chapter_number)
@@ -269,7 +269,7 @@ class Chapter:
 
     @property
     def script_path(self) -> str:
-        return os.path.join(ROOT, "game", "chapters", self.chapter,
+        return os.path.join(ROOT, "RENPY_GAME", "game", "chapters", self.chapter,
                             self.script_file_name)
 
     @property
@@ -298,7 +298,7 @@ class Chapter:
 
     @property
     def report_path(self) -> str:
-        return os.path.join(ROOT, "reports", self.chapter_id,
+        return os.path.join(ROOT, "WORKFLOW", "reports", self.chapter_id,
                             f"{self.report_unit}.md")
 
     @property
@@ -329,7 +329,7 @@ class Chapter:
     @property
     def scope_report_paths(self) -> list[str]:
         """Абсолютные пути отчётов всех единиц охвата (без дублей)."""
-        return [os.path.join(ROOT, "reports", self.chapter_id, f"{u}.md")
+        return [os.path.join(ROOT, "WORKFLOW", "reports", self.chapter_id, f"{u}.md")
                 for u in self.scope_units]
 
     @property
@@ -338,22 +338,22 @@ class Chapter:
 
     @property
     def log_path(self) -> str:
-        return os.path.join(ROOT, "reports", "log.md")
+        return os.path.join(ROOT, "WORKFLOW", "reports", "log.md")
 
     # --- источники JA (только глобы: японские имена в командные строки
     #     и в консоль не передаются) ---
     @property
     def source_chapter_glob(self) -> str:
         if self.source_chapter_number is None:
-            return "ps2_source/chapters/chapter_9[01]_*.txt"   # extra
-        return (f"ps2_source/chapters/"
+            return "SOURCE/converted_resourses/text/chapters/chapter_9[01]_*.txt"   # extra
+        return (f"SOURCE/converted_resourses/text/chapters/"
                 f"chapter_{self.source_chapter_number:02d}_*.txt")
 
     @property
     def source_events_glob(self) -> str:
         if self.source_chapter_number is None:
-            return "ps2_source/events_full/chapter_9[01]_*.txt"
-        return (f"ps2_source/events_full/"
+            return "SOURCE/converted_resourses/text/events_full/chapter_9[01]_*.txt"
+        return (f"SOURCE/converted_resourses/text/events_full/"
                 f"chapter_{self.source_chapter_number:02d}_*.txt")
 
     # --- переводные файлы (оба языка, плоские бакеты) ---
@@ -361,7 +361,7 @@ class Chapter:
     def tl_paths(self) -> dict[str, dict[str, str]]:
         """lang -> bucket -> абсолютный путь (japanese и russian)."""
         return {
-            lang: {b: os.path.join(ROOT, "game", "tl", lang, f"{b}.rpy")
+            lang: {b: os.path.join(ROOT, "RENPY_GAME", "game", "tl", lang, f"{b}.rpy")
                    for b in TL_BUCKETS}
             for lang in TL_LANGS
         }
@@ -377,7 +377,7 @@ class Chapter:
         return f"reports/sma/{self.chapter_id}/{self.sma_unit}"
 
     def sma_dir(self, kind: str) -> str:
-        return os.path.join(ROOT, "reports", "sma", self.chapter_id,
+        return os.path.join(ROOT, "WORKFLOW", "reports", "sma", self.chapter_id,
                             self.sma_unit, kind)
 
     # --- служебное ---
@@ -386,7 +386,7 @@ class Chapter:
         if self.is_chapter_scope:
             units = self.scope_units
             reports = sum(1 for u in units if os.path.isfile(
-                os.path.join(ROOT, "reports", self.chapter_id, f"{u}.md")))
+                os.path.join(ROOT, "WORKFLOW", "reports", self.chapter_id, f"{u}.md")))
             return (f"{self.scope_label}  (глава {self.chapter}; "
                     f"частей: {len(self.scope_parts)}; "
                     f"отчётов {reports} из {len(units)})")
@@ -516,7 +516,7 @@ def resolve_chapter(raw: str) -> Chapter:
     except targets.TargetError:
         m = re.fullmatch(r"(\d+)_([A-Za-z0-9]+)", (raw or "").strip())
         if m:
-            folder = Path(ROOT) / "game" / "chapters" / m.group(1)
+            folder = Path(ROOT) / "RENPY_GAME" / "game" / "chapters" / m.group(1)
             if folder.is_dir() and not any(folder.glob(
                     f"script-ch{m.group(1)}_{m.group(2)}.rpy")):
                 say(f"  Часть {m.group(1)}_{m.group(2)} ещё не создана - "
@@ -547,7 +547,7 @@ def _plural(n: int, one: str, few: str, many: str) -> str:
 
 def _chapter_dirs_sorted() -> list[Path]:
     """Папки глав в порядке: 0..28 числом, затем non-цифровые (extra)."""
-    chapters_dir = Path(ROOT) / "game" / "chapters"
+    chapters_dir = Path(ROOT) / "RENPY_GAME" / "game" / "chapters"
     if not chapters_dir.is_dir():
         return []
     dirs = [d for d in chapters_dir.iterdir() if d.is_dir()]
@@ -581,7 +581,7 @@ def chapter_progress(chapter_name: str) -> dict:
     parts = _chapter_files(ch)
     units = {p.report_unit for p in parts}
     reports = sum(1 for u in units if os.path.isfile(
-        os.path.join(ROOT, "reports", ch.chapter_id, f"{u}.md")))
+        os.path.join(ROOT, "WORKFLOW", "reports", ch.chapter_id, f"{u}.md")))
     return {"parts": len(parts), "units": len(units), "reports": reports}
 
 
@@ -711,7 +711,7 @@ def _natural_key(name: str):
 
 def _chapter_files(ch: Chapter) -> list[Chapter]:
     """Все части главы ch по фактическим файлам папки (натуральный порядок)."""
-    folder = os.path.join(ROOT, "game", "chapters", ch.chapter)
+    folder = os.path.join(ROOT, "RENPY_GAME", "game", "chapters", ch.chapter)
     result: list[Chapter] = []
     if os.path.isdir(folder):
         base = Path(folder)
@@ -1002,7 +1002,7 @@ def project_context(ch: Chapter) -> str:
 ИСТОЧНИК JA (КАНОН), проектная глава {ch.chapter} = источник {ch.source_name}:
   {ch.source_chapter_glob}            (реплики и события в порядке источника)
   {ch.source_events_glob}             (точные аргументы set/next/selectItem/dateItem)
-  ps2_source/chapter_stats.json       (ключ "{ch.stats_key}")
+  SOURCE/converted_resourses/text/chapter_stats.json       (ключ "{ch.stats_key}")
 Глобы даны без японских имён: в командные строки и в вывод консоли передавай
 только глобы, никогда - полные японские имена файлов.
 
@@ -1023,7 +1023,7 @@ def project_context(ch: Chapter) -> str:
   Скиллы: .agents/skills/<name>/SKILL.md (названия - в AGENTS.md, раздел 7).
 
 ИЕРАРХИЯ ИСТОЧНИКОВ
-JA - канон (authoritative source of truth): ps2_source/chapters/*.txt.
+JA - канон (authoritative source of truth): SOURCE/converted_resourses/text/chapters/*.txt.
 EN - база сценария; готового эталонного EN НЕТ, EN пишем мы из JA прямо
      в .rpy. RU - перевод из JA в game/tl/russian.
 JA > EN и JA > RU при любом конфликте. Ни EN, ни RU не являются
@@ -1107,7 +1107,7 @@ def sma_forbidden_inputs_note(ch: Chapter) -> str:
 SMA_SOURCE_HIERARCHY_NOTE = (
     "ИЕРАРХИЯ ИСТОЧНИКОВ (SOURCE PRIORITY)\n"
     "JA - authoritative source of truth (авторитетный источник истины):\n"
-    "     ps2_source/chapters/*.txt; точные аргументы событий - ps2_source/events_full/*.txt.\n"
+    "     SOURCE/converted_resourses/text/chapters/*.txt; точные аргументы событий - SOURCE/converted_resourses/text/events_full/*.txt.\n"
     "RU - text under review (проверяемый перевод): game/tl/russian/<bucket>.rpy.\n"
     "EN - reference only (справочная база сценария, НЕ источник смысла):\n"
     "     game/chapters/<N>/script-*.rpy - наш собственный текст, готового\n"
@@ -1370,7 +1370,7 @@ def prompt_first_launch(ch: Chapter) -> str:
    project-checks; перечитай dictionary.md, addresses.md, game/PROMTS.md.
 3. Прочитай ВСЮ главу источника: {ch.source_chapter_glob} целиком, затем
    {ch.source_events_glob} (точные set/next/selectItem/dateItem);
-   статистика - ps2_source/chapter_stats.json (ключ "{ch.stats_key}").
+   статистика - SOURCE/converted_resourses/text/chapter_stats.json (ключ "{ch.stats_key}").
 4. Определи структуру главы: локации, переходы "next scene", ветки
    (перемещение/выбор/свидания), сцены, уводящие в extra scenes.
 5. Разрежь главу на части по AGENTS.md, раздел 3: целевой размер
@@ -2914,15 +2914,15 @@ def _typography_report(chapter: str, part: str, lang: str,
     """
     if whole_chapter:
         candidates = [
-            os.path.join(ROOT, "reports", f"check_typography_{lang}_ch{chapter}.md"),
-            os.path.join(ROOT, "reports", f"check_typography_{lang}.md"),
+            os.path.join(ROOT, "WORKFLOW", "reports", f"check_typography_{lang}_ch{chapter}.md"),
+            os.path.join(ROOT, "WORKFLOW", "reports", f"check_typography_{lang}.md"),
         ]
     else:
         candidates = [
-            os.path.join(ROOT, "reports",
+            os.path.join(ROOT, "WORKFLOW", "reports",
                          f"check_typography_{lang}_ch{chapter}_{part}.md"),
-            os.path.join(ROOT, "reports", f"check_typography_{lang}_ch{chapter}.md"),
-            os.path.join(ROOT, "reports", f"check_typography_{lang}.md"),
+            os.path.join(ROOT, "WORKFLOW", "reports", f"check_typography_{lang}_ch{chapter}.md"),
+            os.path.join(ROOT, "WORKFLOW", "reports", f"check_typography_{lang}.md"),
         ]
     return next((p for p in candidates if os.path.isfile(p)), None)
 
@@ -2950,7 +2950,7 @@ def _voice_names(ch: Chapter) -> list[str]:
 
 def _voice_manifest_names() -> set[str]:
     """Имена из references/voice_id_map.csv (первый столбец; '#' пропускается)."""
-    path = os.path.join(ROOT, "references", "voice_id_map.csv")
+    path = os.path.join(ROOT, "WORKFLOW", "references", "voice_id_map.csv")
     names: set[str] = set()
     try:
         with open(path, encoding="utf-8", errors="replace") as fh:
@@ -3035,17 +3035,17 @@ def _prefilter_item(ch: Chapter, script_mtime: float | None) -> PhaseItem:
     whole = ch.is_chapter_scope
     prefilters: list[tuple[str, str | None]] = [
         ("check_renpy_syntax.md",
-         os.path.join(ROOT, "reports", "check_renpy_syntax.md")),
+         os.path.join(ROOT, "WORKFLOW", "reports", "check_renpy_syntax.md")),
         ("typography ru",
          _typography_report(ch.chapter, ch.part, "ru", whole)),
         ("typography en",
          _typography_report(ch.chapter, ch.part, "en", whole)),
         ("check_placeholders.md",
-         os.path.join(ROOT, "reports", "check_placeholders.md")),
+         os.path.join(ROOT, "WORKFLOW", "reports", "check_placeholders.md")),
         ("check_assets.md",
-         os.path.join(ROOT, "reports", "check_assets.md")),
+         os.path.join(ROOT, "WORKFLOW", "reports", "check_assets.md")),
         ("check_voice_transcriptions.md",
-         os.path.join(ROOT, "reports", "check_voice_transcriptions.md")),
+         os.path.join(ROOT, "WORKFLOW", "reports", "check_voice_transcriptions.md")),
     ]
     paths = [p for _label, p in prefilters]
     present = [p for p in paths if p and os.path.isfile(p)]
@@ -3088,7 +3088,7 @@ def _phase_checklist_part(ch: Chapter) -> list[PhaseItem]:
     elif n == 0:
         items.append(PhaseItem(2, "Голоса", False, "строк voice в скрипте нет"))
     else:
-        voices_dir = os.path.join(ROOT, "game", "audio", "voices")
+        voices_dir = os.path.join(ROOT, "RENPY_GAME", "game", "audio", "voices")
         have_ogg = sum(1 for v in names
                        if os.path.isfile(os.path.join(voices_dir, v + ".ogg")))
         manifest = _voice_manifest_names()
@@ -3195,7 +3195,7 @@ def _phase_checklist_part(ch: Chapter) -> list[PhaseItem]:
                                "отчёт не написан"))
     else:
         has_gate = bool(GATE_SECTION_RE.search(report_text))
-        cp_path = os.path.join(ROOT, "reports", "check_project.md")
+        cp_path = os.path.join(ROOT, "WORKFLOW", "reports", "check_project.md")
         err_m = re.search(r"## ERROR \((\d+)\)", _report_text(cp_path))
         errors_n = int(err_m.group(1)) if err_m else -1
         cp_fresh = (os.path.isfile(cp_path) and script_mtime is not None
@@ -3267,7 +3267,7 @@ def _phase_checklist_chapter(ch: Chapter) -> list[PhaseItem]:
     if n_v == 0:
         items.append(PhaseItem(2, "Голоса", False, "строк voice в скриптах нет"))
     else:
-        voices_dir = os.path.join(ROOT, "game", "audio", "voices")
+        voices_dir = os.path.join(ROOT, "RENPY_GAME", "game", "audio", "voices")
         have_ogg = sum(1 for v in names
                        if os.path.isfile(os.path.join(voices_dir, v + ".ogg")))
         manifest = _voice_manifest_names()
@@ -3351,7 +3351,7 @@ def _phase_checklist_chapter(ch: Chapter) -> list[PhaseItem]:
     # --- 13. Гейт: раздел чек-листа в каждом отчёте + автопроверка без ERROR
     gate_hits = sum(1 for _u, rp in reports
                     if rp in report_text and GATE_SECTION_RE.search(report_text[rp]))
-    cp_path = os.path.join(ROOT, "reports", "check_project.md")
+    cp_path = os.path.join(ROOT, "WORKFLOW", "reports", "check_project.md")
     err_m = re.search(r"## ERROR \((\d+)\)", _report_text(cp_path))
     errors_n = int(err_m.group(1)) if err_m else -1
     cp_fresh = (os.path.isfile(cp_path) and script_mtime is not None
@@ -4025,7 +4025,7 @@ def self_test_sma() -> int:
           ch.script_rel == "game/chapters/3/script-ch3_2.rpy",
           ch.script_rel)
     check("Часть: источник = глава проекта + 1",
-          ch.source_chapter_glob.startswith("ps2_source/chapters/chapter_04_"),
+          ch.source_chapter_glob.startswith("SOURCE/converted_resourses/text/chapters/chapter_04_"),
           ch.source_chapter_glob)
     check("Пути SMA: reports/sma/ch<N>/<номер части>/ (прямые слэши)",
           ch.sma_rel == "reports/sma/ch3/2" and "\\" not in ch.sma_rel,

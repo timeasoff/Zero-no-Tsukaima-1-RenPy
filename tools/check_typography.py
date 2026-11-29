@@ -193,7 +193,7 @@ class TypographyChecker:
     # ------------------------------------------------------------------
 
     def _tl_files(self, lang: str) -> List[Path]:
-        tl_dir = self.root / "game" / "tl" / TL_DIRS.get(lang, lang)
+        tl_dir = self.root / "RENPY_GAME" / "game" / "tl" / TL_DIRS.get(lang, lang)
         if not tl_dir.exists():
             return []
         return [f for f in sorted(tl_dir.rglob("*.rpy"))
@@ -201,7 +201,7 @@ class TypographyChecker:
 
     def _chapter_files(self, chapter: Optional[str]) -> List[Path]:
         """Файлы цели (целая глава/часть/имя файла); None = все главы."""
-        chapters_dir = self.root / "game" / "chapters"
+        chapters_dir = self.root / "RENPY_GAME" / "game" / "chapters"
         if not chapters_dir.exists():
             return []
         if chapter is not None:
@@ -383,7 +383,7 @@ def main() -> int:
                 scope_line = f"Область: {args.chapter} ({len(t.files)} файлов)\n\n"
             except TargetError:
                 suffix = "_ch_badtarget"
-        report_path = root / "reports" / f"check_typography_{args.lang}{suffix}.md"
+        report_path = root / "WORKFLOW" / "reports" / f"check_typography_{args.lang}{suffix}.md"
         report_path.parent.mkdir(parents=True, exist_ok=True)
         with open(report_path, "w", encoding="utf-8") as f:
             f.write(f"# Проверка типографики ({args.lang})\n\n")

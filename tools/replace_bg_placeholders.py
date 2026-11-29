@@ -43,9 +43,9 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAME = os.path.join(ROOT, "game")
-DEFAULT_MAP = os.path.join(ROOT, "references", "image_id_map.csv")
-DEFAULT_OUT = os.path.join(ROOT, "reports", "bg_placeholders.md")
+GAME = os.path.join(ROOT, "RENPY_GAME", "game")
+DEFAULT_MAP = os.path.join(ROOT, "WORKFLOW", "references", "image_id_map.csv")
+DEFAULT_OUT = os.path.join(ROOT, "WORKFLOW", "reports", "bg_placeholders.md")
 
 PLACEHOLDER_RE = re.compile(r"\bid\((\d+)\)")
 

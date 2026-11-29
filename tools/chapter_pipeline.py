@@ -57,7 +57,7 @@ from targets import resolve_target, TargetError, ResolvedTarget  # noqa: E402
 # ============================================================================
 
 ROOT = Path(__file__).parent.parent
-PIPELINE_STATE_FILE = ROOT / "reports" / "pipeline_state.json"
+PIPELINE_STATE_FILE = ROOT / "WORKFLOW" / "reports" / "pipeline_state.json"
 
 # Фазы pipeline: (имя, заголовок, источник, стиль охвата)
 #   источник: "<tool>.py [args]"  — механический инструмент проекта;

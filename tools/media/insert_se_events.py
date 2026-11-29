@@ -18,7 +18,7 @@
 
     define audio.sfx_0057 = "audio/sfx/sfx_0057.ogg"
 
-Исходники ps2_source/ и уже существующие звуки game/audio/ НЕ трогаются.
+Исходники SOURCE/converted_resourses/text/ и уже существующие звуки game/audio/ НЕ трогаются.
 
 Использование:
     python tools/media/insert_se_events.py            # применить
@@ -31,9 +31,9 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SCRIPTS = ROOT / "game" / "chapters"
-DEFINITIONS = ROOT / "game" / "definitions.rpy"
-REPORT = ROOT / "reports" / "sfx_insert.md"
+SCRIPTS = ROOT / "RENPY_GAME" / "game" / "chapters"
+DEFINITIONS = ROOT / "RENPY_GAME" / "game" / "definitions.rpy"
+REPORT = ROOT / "WORKFLOW" / "reports" / "sfx_insert.md"
 
 DEF_BEGIN = "# ==== SE: алиасы звуков из SOUND_ID.BIN (автоматически) ===="
 DEF_END = "# ==== /SE ===="

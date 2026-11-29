@@ -41,8 +41,8 @@ HERE = Path(__file__).resolve().parent
 DEFAULT_SRC = Path(
     r"D:\gameMake\ZnT-1\ZNT_DECODING\PS2_GAME\OriginalFiles\decoding\unpacked\SOUND_ID.BIN"
 )
-DEFAULT_OUT = ROOT / "ps2_source" / "sounds" / "decoded"
-REPORT = ROOT / "reports" / "sfx_decode.md"
+DEFAULT_OUT = ROOT / "SOURCE" / "converted_resourses" / "sounds_wav"
+REPORT = ROOT / "WORKFLOW" / "reports" / "sfx_decode.md"
 
 BLOCK = 0x1000  # реальный interleave, подобран по эталонным звукам
 RATE_BGM = 44100   # ID 2..32 — музыка (совпадает с t*.ogg на 0.997-0.9997)

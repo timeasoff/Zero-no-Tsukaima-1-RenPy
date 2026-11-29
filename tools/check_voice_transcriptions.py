@@ -111,7 +111,7 @@ class VoiceTranscriptionChecker:
 
     def _load_voice_map(self) -> None:
         """Загрузить карту голосов (пропускает строки-комментарии CSV)."""
-        map_file = self.root / "references" / "voice_id_map.csv"
+        map_file = self.root / "WORKFLOW" / "references" / "voice_id_map.csv"
         if not map_file.exists():
             self.result.warnings.append(VoiceError(
                 "references/voice_id_map.csv", "NO_MAP",
@@ -175,7 +175,7 @@ class VoiceTranscriptionChecker:
 
     def check_all_chapters(self) -> None:
         """Проверить все главы."""
-        chapters_dir = self.root / "game" / "chapters"
+        chapters_dir = self.root / "RENPY_GAME" / "game" / "chapters"
         if not chapters_dir.exists():
             return
 
@@ -285,7 +285,7 @@ def main() -> int:
 
     # Запись отчёта
     if not args.no_report:
-        report_path = root / "reports" / "check_voice_transcriptions.md"
+        report_path = root / "WORKFLOW" / "reports" / "check_voice_transcriptions.md"
         report_path.parent.mkdir(parents=True, exist_ok=True)
         with open(report_path, "w", encoding="utf-8") as f:
             f.write("# Проверка озвучки по transcriptions_ja_ru.csv\n\n")

@@ -18,7 +18,7 @@ import subprocess, sys, os, re, csv, wave, argparse, shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 VOICES = os.path.join(ROOT, 'game/audio/voices')
-STV = os.path.join(ROOT, 'ps2_source/VOICE_ID.BIN')
+STV = os.path.join(ROOT, 'SOURCE/original_resources/sounds/decoded')
 MANIFEST = os.path.join(ROOT, 'references/voice_id_map.csv')
 TMP = os.path.join(ROOT, '.tmp/renpy_qa/stv_fix')
 REPORT = os.path.join(ROOT, 'reports/voice_fix_broken.md')

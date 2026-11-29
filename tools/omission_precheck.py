@@ -55,13 +55,13 @@ from targets import resolve_target, TargetError  # noqa: E402
 
 # ---------------------------------------------------------------- пути
 ROOT = Path(__file__).parent.parent
-GAME = ROOT / "game"
+GAME = ROOT / "RENPY_GAME" / "game"
 CHAPTERS_DIR = GAME / "chapters"
 TL_RU_DIR = GAME / "tl" / "russian"
-SRC_DIR = ROOT / "ps2_source" / "chapters"
-MANIFEST = ROOT / "references" / "voice_id_map.csv"
+SRC_DIR = ROOT / "SOURCE" / "converted_resourses" / "text" / "chapters"
+MANIFEST = ROOT / "WORKFLOW" / "references" / "voice_id_map.csv"
 VOICES_DIR = GAME / "audio" / "voices"
-SMA_ROOT = ROOT / "reports" / "sma"
+SMA_ROOT = ROOT / "WORKFLOW" / "reports" / "sma"
 
 # ---------------------------------------------------------------- регэкспы
 # JA-источник: `---- SCENE 0068 ----`, `[voice N]` (маркер в конце реплики),

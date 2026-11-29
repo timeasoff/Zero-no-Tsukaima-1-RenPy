@@ -31,3 +31,9 @@ CLASSIFICATION → INVESTIGATION → DISPOSITION. Кириллица и япон
 **RECORD.** Старые имена (`ps2_source/`, `references/`, `reports/`, `game/`,
 `wav_source/`) более не используются в документах; в старых отчётах они могут
 встречаться как исторические и не переписываются.
+
+**EDIT (утилиты).** Константы путей переведены на фактическую структуру в 29
+скриптах `tools/` (включая `check_project.py`, `task_board.py`, `agent_workflow.py`,
+`audio_converter.py` и медиа-утилиты). **RECHECK.** `check_project --no-report` —
+`RESULT: OK` (1567 labels, 15807 voices); `py_compile` всех утилит — rc=0;
+`task_board status` работает. **DISPOSITION.** `FIXED`.

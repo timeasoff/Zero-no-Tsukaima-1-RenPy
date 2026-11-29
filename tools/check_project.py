@@ -6,11 +6,11 @@ ZnT1 remaster - project checks (skill: project-checks).
 Run:  python tools/check_project.py [--chapter N] [--no-report]
 
 Checks
-  E1  duplicate label names across game/**/*.rpy
+  E1  duplicate label names across RENPY_GAME/game/**/*.rpy
   E2  duplicate `from _call_overlay_screen_K` suffixes
   E3  `voice "..."` referencing a missing .ogg (skipped if audio not installed)
-  E4  translatable string in game/chapters/ without an entry in tl/japanese
-  E5  translatable string in game/chapters/ without an entry in tl/russian
+  E4  translatable string in RENPY_GAME/game/chapters/ without an entry in tl/japanese
+  E5  translatable string in RENPY_GAME/game/chapters/ without an entry in tl/russian
   E6  empty `new ""` in tl
   E7  `jump` / `call` to a label that does not exist
   E8  tl file declares a different language than its folder
@@ -21,24 +21,24 @@ Checks
   W1  `old` keys in tl with no matching script string (stale / mismatched `old`)
   W2  .ogg files referenced by nobody
   W3  unbalanced quote on a script line (possible multi-line dialogue)
-  W4  unknown speaker identifier in game/chapters/ (character has no `define`)
-  W5  translatable string OUTSIDE game/chapters/ without tl entry (UI/screens)
-  I1  chapter string counts vs talk counts in ps2_source/chapter_stats.json
+  W4  unknown speaker identifier in RENPY_GAME/game/chapters/ (character has no `define`)
+  W5  translatable string OUTSIDE RENPY_GAME/game/chapters/ without tl entry (UI/screens)
+  I1  chapter string counts vs talk counts in SOURCE/converted_resourses/text/chapter_stats.json
 
-   E9  invalid / duplicate rows in references/image_id_map.csv
+   E9  invalid / duplicate rows in WORKFLOW/references/image_id_map.csv
    E10 placeholder id(K) in a script that is not in image_id_map.csv
    W6  placeholder id(K) whose id IS mapped (replacement is pending)
 
 Exceptions (read-only, never reported, never edited):
-   game/tl/<lang>/common.rpy  -- taken from the Ren'Py documentation; its keys
+   RENPY_GAME/game/tl/<lang>/common.rpy  -- taken from the Ren'Py documentation; its keys
    still count for E4/E5 coverage, but stale keys / empty new / wrong-language
    declarations inside these files are ignored.
 
-Scope: strict (ERROR) only for game/chapters/; the rest of the game is W5,
-game/remark/ is excluded (it carries its own per-language files).
+Scope: strict (ERROR) only for RENPY_GAME/game/chapters/; the rest of the game is W5,
+RENPY_GAME/game/remark/ is excluded (it carries its own per-language files).
 
 Console output is ASCII-only (PowerShell here is cp1251); details go to
-reports/check_project.md as UTF-8.
+WORKFLOW/reports/check_project.md as UTF-8.
 """
 
 import argparse
@@ -49,16 +49,17 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GAME = os.path.join(ROOT, "game")
+GAME = os.path.join(ROOT, "RENPY_GAME", "game")
 TL_DIR = os.path.join(GAME, "tl")
 CHAPTERS = os.path.join(GAME, "chapters")
 VOICES_DIR = os.path.join(GAME, "audio", "voices")
-CHAPTER_STATS = os.path.join(ROOT, "ps2_source", "chapter_stats.json")
-IMAGE_MAP = os.path.join(ROOT, "references", "image_id_map.csv")
-REPORT = os.path.join(ROOT, "reports", "check_project.md")
+CHAPTER_STATS = os.path.join(ROOT, "SOURCE", "converted_resourses", "text",
+                             "chapter_stats.json")
+IMAGE_MAP = os.path.join(ROOT, "WORKFLOW", "references", "image_id_map.csv")
+REPORT = os.path.join(ROOT, "WORKFLOW", "reports", "check_project.md")
 
 # Заглушка фонового/CG id в скриптах: id(1145) — пока filename в
-# references/image_id_map.csv не заполнен (см. tools/replace_bg_placeholders.py)
+# WORKFLOW/references/image_id_map.csv не заполнен (см. tools/replace_bg_placeholders.py)
 PH_RE = re.compile(r"\bid\((\d+)\)")
 
 STR = r'"(?:[^"\\]|\\.)*"'
@@ -210,7 +211,7 @@ def chapter_map_talks():
 
 
 def load_image_map():
-    """references/image_id_map.csv -> (ids:set, named:set, problems:list[str])."""
+    """WORKFLOW/references/image_id_map.csv -> (ids:set, named:set, problems:list[str])."""
     ids, named, problems = set(), set(), []
     if not os.path.isfile(IMAGE_MAP):
         return ids, named, problems
@@ -306,7 +307,7 @@ def main():
     # candidates
     candidates, per_file = [], {}
     for path in rpy_scripts:
-        in_chapters = rel(path).startswith("game/chapters/")
+        in_chapters = rel(path).startswith("RENPY_GAME/game/chapters/")
         found, unknown, bad = collect_strings(path, speakers)
         per_file[rel(path)] = len(found)
         for text, kind, i in found:
@@ -357,7 +358,7 @@ def main():
             errors.append("E%d missing in tl/%s: %s (%s) at %s:%d"
                           % (code, lang, kind, k[:70], f, i))
         if missing_soft:
-            warnings.append("W5 %d string(s) outside game/chapters/ missing in "
+            warnings.append("W5 %d string(s) outside RENPY_GAME/game/chapters/ missing in "
                             "tl/%s (UI/screens)" % (len(missing_soft), lang))
         for k in sorted(set(keys) - cand_all):
             f, i = keys[k][0][1], keys[k][0][2]
@@ -408,7 +409,7 @@ def main():
             info.append("I1 ch%d: strings=%d source_talk=%d%s"
                         % (n, dlg, src, "" if dlg == src else " (gap expected)"))
 
-    # E9/E10/W6/I2 - image id map (references/image_id_map.csv) + placeholders
+    # E9/E10/W6/I2 - image id map (WORKFLOW/references/image_id_map.csv) + placeholders
     map_ids, map_named, map_problems = load_image_map()
     for msg in map_problems:
         errors.append("E9 %s" % msg)
@@ -420,7 +421,7 @@ def main():
                 ph_hits.append((rel(path), i, nums))
     ph_total = sum(len(_n) for _f, _i, _n in ph_hits)
     if not os.path.isfile(IMAGE_MAP) and ph_total:
-        errors.append("E9 references/image_id_map.csv missing but %d "
+        errors.append("E9 WORKFLOW/references/image_id_map.csv missing but %d "
                       "placeholder(s) id(K) in use" % ph_total)
     for f, i, nums in ph_hits:
         for num in nums:
@@ -447,8 +448,8 @@ def main():
             fh.write("# check_project — отчёт автопроверок\n\n")
             fh.write("Команда: `python tools/check_project.py` "
                      "(опция `--chapter N` ограничивает проверку одной главей).\n\n")
-            fh.write("Строго (ERROR) проверяются строки в `game/chapters/`; "
-                     "остальной игре — предупреждения; `game/remark/` исключён "
+            fh.write("Строго (ERROR) проверяются строки в `RENPY_GAME/game/chapters/`; "
+                     "остальной игре — предупреждения; `RENPY_GAME/game/remark/` исключён "
                      "(у него свои файлы на каждый язык).\n\n")
             for title, items in (("ERROR", errors), ("WARNING", warnings),
                                  ("INFO", info)):

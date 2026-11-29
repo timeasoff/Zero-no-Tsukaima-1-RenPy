@@ -51,9 +51,9 @@ import targets  # tools/targets.py: разрешение цели (2 | 2_4b | ф
 from output_util import ensure_safe_output, safe_print
 
 ROOT = Path(__file__).resolve().parent.parent
-BOARD_PATH = ROOT / "reports" / "task_board.json"
-MD_PATH = ROOT / "reports" / "task_board.md"
-TASKS_DIR = ROOT / "reports" / "tasks"
+BOARD_PATH = ROOT / "WORKFLOW" / "reports" / "task_board.json"
+MD_PATH = ROOT / "WORKFLOW" / "reports" / "task_board.md"
+TASKS_DIR = ROOT / "WORKFLOW" / "reports" / "tasks"
 PROMPTS_DIR = TASKS_DIR / "prompts"
 
 BOARD_VERSION = 1
@@ -220,14 +220,14 @@ def target_parts(target: str, scope: str) -> dict:
     if scope == "chapter":
         info["unit"] = "chapter"
         script = None
-        folder = ROOT / "game" / "chapters" / chapter_dir
+        folder = ROOT / "RENPY_GAME" / "game" / "chapters" / chapter_dir
         if folder.is_dir():
             cands = sorted(p.name for p in folder.glob("script-*.rpy"))
             script = f"game/chapters/{chapter_dir}/{cands[0]}" if cands else None
         info["script"] = script
     else:
         if file_name is None:
-            folder = ROOT / "game" / "chapters" / chapter_dir
+            folder = ROOT / "RENPY_GAME" / "game" / "chapters" / chapter_dir
             cands = sorted(p.name for p in folder.glob("script-*.rpy")) \
                 if folder.is_dir() else []
             if len(cands) == 1:

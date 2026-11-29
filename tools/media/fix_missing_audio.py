@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Create missing .ogg for voices that have a manifest id but no audio file.
 
-Source: ps2_source/VOICE_ID.BIN/VOICE_ID.BIN_%08X.STV (all 16192 present).
+Source: SOURCE/original_resources/sounds/decoded/VOICE_ID.BIN_%08X.STV (all 16192 present).
 Method: ffmpeg -f vag -> WAV (fix 22050Hz header) -> lowpass 3kHz -> ogg.
 
 Usage:
@@ -12,7 +12,7 @@ import subprocess, os, re, csv, wave, argparse, shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 VOICES = os.path.join(ROOT, 'game/audio/voices')
-STV = os.path.join(ROOT, 'ps2_source/VOICE_ID.BIN')
+STV = os.path.join(ROOT, 'SOURCE/original_resources/sounds/decoded')
 MANIFEST = os.path.join(ROOT, 'references/voice_id_map.csv')
 TMP = os.path.join(ROOT, '.tmp/renpy_qa/missing_fix')
 REPORT = os.path.join(ROOT, 'reports/voice_missing_fix.md')

@@ -79,7 +79,7 @@ class AssetChecker:
 
     def _load_image_map(self) -> None:
         """Загрузить карту изображений."""
-        map_file = self.root / "references" / "image_id_map.csv"
+        map_file = self.root / "WORKFLOW" / "references" / "image_id_map.csv"
         if not map_file.exists():
             self.result.warnings.append(AssetError(
                 "references/image_id_map.csv", "NO_MAP",
@@ -96,7 +96,7 @@ class AssetChecker:
 
     def _load_voice_map(self) -> None:
         """Загрузить карту голосов (пропускает строки-комментарии CSV)."""
-        map_file = self.root / "references" / "voice_id_map.csv"
+        map_file = self.root / "WORKFLOW" / "references" / "voice_id_map.csv"
         if not map_file.exists():
             return
 
@@ -175,7 +175,7 @@ class AssetChecker:
         if vid:
             self.used_voice_ids.add(vid)
 
-        voices_dir = self.root / "game" / "audio" / "voices"
+        voices_dir = self.root / "RENPY_GAME" / "game" / "audio" / "voices"
         # Имя в voice "..." без расширения; на диске — .ogg (см. voice-workflow)
         if (voices_dir / f"{voice_file}.ogg").exists() or (voices_dir / voice_file).exists():
             return
@@ -240,7 +240,7 @@ class AssetChecker:
 
     def check_all_chapters(self) -> None:
         """Проверить все главы."""
-        chapters_dir = self.root / "game" / "chapters"
+        chapters_dir = self.root / "RENPY_GAME" / "game" / "chapters"
         if not chapters_dir.exists():
             return
 
@@ -317,7 +317,7 @@ def main() -> int:
 
     # Запись отчёта
     if not args.no_report:
-        report_path = root / "reports" / "check_assets.md"
+        report_path = root / "WORKFLOW" / "reports" / "check_assets.md"
         report_path.parent.mkdir(parents=True, exist_ok=True)
         with open(report_path, "w", encoding="utf-8") as f:
             f.write("# Проверка ассетов\n\n")
