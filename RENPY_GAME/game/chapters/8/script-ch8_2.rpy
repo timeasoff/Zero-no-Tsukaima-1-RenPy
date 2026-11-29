@@ -12,8 +12,8 @@ label ch8_2:
 
 label ch8_2_scene_417:
     # ==== SCENE 417 ====
-    # [SPRITE lay8 image=+787 level=140 dir=1C → SCENEDAT.BIN_00000786.TM2_0000]
-    $ show_sprites(("SCENEDAT.BIN_00000786.TM2_0000"))
+    # [SPRITE lay8 image=+787 level=140 dir=1C → h 2 (PROVISIONAL: block 786 pos1)]
+    $ show_sprites(("h 2"))
     # [BGM bgm play=+16 → t15]
     play music t15 fadein 1.0
     # [BG stage image=+42 level=200 → room_bed_evening]
@@ -69,8 +69,8 @@ label ch8_2_scene_417:
 
 label ch8_2_scene_418:
     # ==== SCENE 418 ==== (transition, no dialogue)
-    # [SPRITE lay8 image=+787 level=140 dir=1C → SCENEDAT.BIN_00000786.TM2_0000]
-    $ show_sprites(("SCENEDAT.BIN_00000786.TM2_0000"))
+    # [SPRITE lay8 image=+787 level=140 dir=1C → h 2 (PROVISIONAL: block 786 pos1)]
+    $ show_sprites(("h 2"))
     # [BGM bgm play=+16 → t15]
     play music t15 fadein 1.0
     # [BG stage image=+42 level=200 → room_bed_evening]

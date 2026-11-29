@@ -229,4 +229,4 @@ sprite_id,sprite_name,uses,first_scene,first_line,layers,notes
 777,h 3 happy,2,1423,,lay8,ch5 part6 (сцены 1423, 1424, 1426); block 775 pos 2 — PROVISIONAL: сверка SCENEDAT не выполнена
 779,h 3 angry,1,1423,,lay8,ch5 part6 (сцена 1423); block 775 pos 4 — PROVISIONAL: сверка SCENEDAT не выполнена
 781,h 3 sad,1,1423,,lay8,ch5 part6 (сцена 1423); block 775 pos 6 — PROVISIONAL: сверка SCENEDAT не выполнена
-787,SCENEDAT.BIN_00000786.TM2_0000,3,417,16,lay8,ORIGINAL placeholder (2026-11-26); block 786 pos1; hex 00000313 was wrong
+787,h 2,3,417,16,lay8,PROVISIONAL токен из JA-события: block 786 pos1 (поза B носит имя базового спрайта h 2 по правилу справочника); 2026-11-30 вместо SCENEDAT-заглушки; сверка SCENEDAT не выполнена

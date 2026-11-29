@@ -84,3 +84,24 @@ CLASSIFICATION → INVESTIGATION → DISPOSITION. Кириллица и япон
 **DISPOSITION.** `FIXED`.
 **RECORD.** Формулировка «не трогал» без перечня исчерпанных источников
 недостаточна.
+
+## 2026-11-30 — закрытие оставшихся `id(K)` (сверка после правок второго агента)
+
+**DETECT.** После коммитов `ea3e01c`/`59b9577`/`f4721e0` остались мои незакоммиченные
+правки: 2 вызова `show_sprites` в `ch8_2` с тем же стемом `787`, строка `787` в
+`sprite_id_map.csv` всё ещё «ORIGINAL placeholder», два `id(66)` в комментариях QA-теста,
+а отчёт `stem_rename.md` описывал уже неактуальное состояние.
+**CLASSIFICATION.** `ERROR` (неполное применение решения).
+**INVESTIGATION.** Сверка с коммитом `f4721e0` (там `787 → h 2` применён только в
+`ch8_1`), с правилом `sprite_id_map.csv` (`block 786 pos1` = имя базы `h 2`), с
+лестницей доказательств для id 66 (нет строки, SET-токенов, ассета и перекрёстной ссылки).
+**DECIDE.** Донести токен `h 2` до `ch8_2` и справочника; `id(66)` заменить на `???`
+с причиной; отчёт привести к итоговому состоянию; зафиксировать пары в
+`sprite_tag_map.csv` и починить пути в `rename_sprite_tags.py`.
+**EDIT.** 2 вызова в `ch8_2`, строка `787` справочника, 2 комментария QA-теста,
+`stem_rename.md`, `sprite_tag_map.csv`, `tools/rename_sprite_tags.py`.
+**RECHECK.** `replace_bg_placeholders.py` — `placeholders in scripts: files=0 … unmapped=0`;
+`rename_sprite_tags.py` (dry-run) — старый токен не встречается; `check_project.py` —
+`RESULT: OK`; `check_renpy_syntax.py` — OK.
+**DISPOSITION.** `FIXED`.
+**RECORD.** Итог — `WORKFLOW/reports/stem_rename.md`, `WORKFLOW/reports/sprite_rename.md`.

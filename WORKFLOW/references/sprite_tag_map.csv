@@ -4,3 +4,5 @@
 # old — точный тег в кавычках в .rpy; new — доказаное имя;
 # source — откуда взято соответствие; notes — PROVISIONAL / решение.
 file,old,new,source,notes
+chapters/8/script-ch8_1.rpy,SCENEDAT.BIN_00000786.TM2_0000,h 2,sprite_id_map.csv:787 block 786 pos1 (поза B = имя базы); [SPRITE lay8 image=+787] в SCENE 417/418/1169,PROVISIONAL — пиксельная сверка SCENEDAT не выполнялась
+chapters/8/script-ch8_2.rpy,SCENEDAT.BIN_00000786.TM2_0000,h 2,sprite_id_map.csv:787 block 786 pos1 (поза B = имя базы); [SPRITE lay8 image=+787] в SCENE 417/418,PROVISIONAL — пиксельная сверка SCENEDAT не выполнялась
