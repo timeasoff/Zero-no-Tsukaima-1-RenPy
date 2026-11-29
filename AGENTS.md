@@ -4,7 +4,7 @@
 Что делает агент: **порт сценария PS2-версии в Ren'Py + перевод на английский и русский +
 разработка/поддержка игры** (скрипты, механика, UI). Это единая инструкция для этой работы.
 
-* Источник текста (канон JA): `ps2_source/` — расшифрованные скрипты PS2 (перенесены в проект).
+* Источник текста (канон JA): `SOURCE/converted_resourses/text/` — расшифрованные скрипты PS2 (перенесены в проект).
 * Оригиналы ресурсов PS2 (картинки, голоса, BGM): `D:\gameMake\ZnT-1\ZNT_TEST\PS2_GAME\` (внешний архив, не в git).
 * Скиллы: `.agents/skills/` — детальные инструкции по шагам; этот файл — общий слой.
 
@@ -13,13 +13,13 @@
 ## 1. Языки и приоритет источников
 
 ```text
-JA = authoritative source of truth   (канон смысла; ps2_source/chapters/*.txt)
+JA = authoritative source of truth   (канон смысла; SOURCE/converted_resourses/text/chapters/*.txt)
 EN = base language of the remaster   (база сценария; ПИШЕМ МЫ из JA, готового EN нет)
 RU = translation                     (перевод; ПИШЕМ МЫ из JA, опираясь на принятую EN-базу)
 ```
 
 Готового английского перевода в источнике **нет**. EN — не «эталонный чужой перевод», а
-наш собственный текст, лежащий прямо в сценарии (`game/chapters/**/script-*.rpy`).
+наш собственный текст, лежащий прямо в сценарии (`RENPY_GAME/game/chapters/**/script-*.rpy`).
 
 * смысл проверяется по парам **JA → EN** и **JA → RU**;
 * **JA > EN** и **JA > RU** при любом конфликте; расхождение EN ↔ RU не решается молча:
@@ -29,19 +29,19 @@ RU = translation                     (перевод; ПИШЕМ МЫ из JA, �
   совпадение RU с EN само по себе не доказательство — доказательство JA;
 * ни EN, ни RU никогда не являются доказательством исходного смысла (в том числе текст,
   написанный этой же сессией);
-* **JA-текст не редактируется**: `ps2_source/` и существующие `new` в
-  `game/tl/japanese/` — оригинал/канон; любое расхождение фиксируется флагом в журнал,
+* **JA-текст не редактируется**: `SOURCE/converted_resourses/text/` и существующие `new` в
+  `RENPY_GAME/game/tl/japanese/` — оригинал/канон; любое расхождение фиксируется флагом в журнал,
   правка JA — только по явному решению пользователя (`AGENTS.md` §5).
 
 ### Области авторитета
 
 | Область | Источник истины |
 |---|---|
-| Смысл реплики, модальность, причины, связи | **JA** (`ps2_source/chapters/*.txt`; точные аргументы — `ps2_source/events_full/*.txt`) |
+| Смысл реплики, модальность, причины, связи | **JA** (`SOURCE/converted_resourses/text/chapters/*.txt`; точные аргументы — `SOURCE/converted_resourses/text/events_full/*.txt`) |
 | Канон имён, названий, терминов, заклинаний | **`dictionary.md`** |
 | Форма обращений к персонажам | **`addresses.md`** |
 | Механика, именование, цепочки `jump`, сигнатуры API | **главы 0 и 1** (эталон) + скилл `renpy-remaster-api` |
-| Правила перевода (3 варианта, «-сан», троеточие, кавычки) | **`game/PROMTS.md`** + скилл `tl-en-ru` |
+| Правила перевода (3 варианта, «-сан», троеточие, кавычки) | **`RENPY_GAME/game/PROMTS.md`** + скилл `tl-en-ru` |
 | Русская грамматика, стиль, оформление | скиллы `russian-*`, `russian-prose-rules` |
 
 Словари — не механический `find → replace`: правило раскрывают скиллы
@@ -50,51 +50,47 @@ RU = translation                     (перевод; ПИШЕМ МЫ из JA, �
 
 ### Эталоны главы 0 и 1
 
-`game/chapters/0/` и `game/chapters/1/` — **эталон механики**: цепочка `jump`, имена
+`RENPY_GAME/game/chapters/0/` и `RENPY_GAME/game/chapters/1/` — **эталон механики**: цепочка `jump`, имена
 `voice`, `*_fx`, `menu`/`*_choice`, `overlay_screen`, симпатия, бакеты `tl`.
 Архитектурно их не переписывают. Текстовые правки возможны (ошибка перевода — тоже
-ошибка), но только с записью в `reports/log.md` и прогоном `tools/check_project.py`.
+ошибка), но только с записью в `WORKFLOW/reports/log.md` и прогоном `tools/check_project.py`.
 
 ---
 
 ## 2. Источники: что и где лежит
 
 ```text
-ZnT1/ps2_source/
-  chapters/chapter_NN_<яп>.txt       32 файла — читаемый вид: реплики + события в порядке
-                                     источника   ★ основной вход
-  events_full/chapter_NN_<яп>.txt    32 файла — ВСЕ вызовы с сырыми аргументами ★ точный вход
-  scripts/SCENE_%04d.txt             1920 файлов, сырой CP932 (контекст if/for/while)
-  chapter_map.txt                    таблица глав: сцены, talk/set/trans/choice
-  chapter_stats.json, all_dialogues.txt, README.txt
-  _diagnostics/                      готовые отчёты (crosswalk, grammar, resource maps, …)
+SOURCE/converted_resourses/text/     ← JA-канон этого проекта (read-only)
+  chapters/             32 файла — реплики + события в порядке источника  ★ основной вход
+  events_full/          32 файла — ВСЕ вызовы с сырыми аргументами        ★ точный вход
+  scripts/              1920 файлов SCENE_%04d.txt (сырой CP932)
+  chapter_map.txt, chapter_stats.json, all_dialogues.txt, README.txt, _diagnostics/
 
-D:\gameMake\ZnT-1\ZNT_TEST\PS2_GAME\OriginalFiles\
-  Original\{SCENE_ID,VOICE_ID,SOUND_ID,NORMAL,SCENEDAT}.*      архивы PS2
-  decoding\unpacked\SCENEDAT.BIN\*.PNG   1104 картинки (фоны/CG)
-  decoding\unpacked\NORMAL.BIN\*.PNG     335  картинки (спрайты/прочее)
-  decoding\unpacked\VOICE_ID.BIN\*.STV   16192 голоса (id 0..16191)
-  decoding\unpacked\SOUND_ID.BIN\        BGM/SE + autoDecodeSTV.py (STV → wav)
-
-ZnT1/unused_resourses/               сырые медиа «вне игры» (не в git): bg(should rename)/, cg(should rename)/,
-                                     sfx/ — PNG/WAV; PNG→webp, WAV→ogg + смысловое переименование — скилл `assets` §4.1
-
-ZnT1/transcriptions_ja_ru.csv        ASR-расшифровки голосов (JA оригинал / RU перевод / status)
+SOURCE/original_resources/           архивы PS2 и утилиты извлечения (read-only)
+SOURCE/unused_resources/             сырые медиа «вне игры»: PNG/WAV, не в git;
+                                     PNG→webp, WAV→ogg и переименование — скилл `assets`
+WORKFLOW/references/                 image_id_map.csv, ps2_to_renpy.csv, routes.md,
+                                     sympathy_canon.csv, sprite_tag_map.csv, …
+WORKFLOW/reports/                    отчёты, журнал решений, статус перевода
+TRANSLATION/                         dictionary.md, addresses.md
+tools/                               утилиты порта (точки входа — §7)
+RENPY_GAME/game/                     EN-база, tl/{japanese,russian}, characters.rpy;
+                                     аудио/картинки/GUI/video — внешние junction'ы
 ```
 
 **Грамматика `chapters/*.txt` и `events_full/*.txt`** (многострочные реплики, `：`,
 `[voice N]`, скобочные события, две сигнатуры `talk()`, CP932-подвохи), **таблица глав** и
 **порядок обхода** — скилл **`ps2-source`**. Краткая карта событий PS2 → Ren'Py —
-`references/ps2_to_renpy.csv` (скилл `renpy-remaster-api`).
+`WORKFLOW/references/ps2_to_renpy.csv` (скилл `renpy-remaster-api`).
 
-**Схема рутов и развилок всей игры — `references/routes.md`**: где какие развилки, при
+**Схема рутов и развилок всей игры — `WORKFLOW/references/routes.md`**: где какие развилки, при
 каких условиях и значениях симпатии, выбор маршрута (рут 1–6), экстра-события от шкалы
 (§§1–4 — механика и реестр условий, §5 — развилки портированных глав, §§6–7 — инвентарь
 по источнику для непортированных, §8 — открытые вопросы). **Агент обязан сверять с ним
 развилки портируемой/проверяемой части** (скилл `renpy-remaster-api`); файл производный:
 при изменении развилок он обновляется той же порцией.
 
-**Канон-таблица симпатий — `references/sympathy_canon.csv`**: все 272 события
+**Канон-таблица симпатий — `WORKFLOW/references/sympathy_canon.csv`**: все 272 события
 `【好感度】`/`like()` канона (главы источника 02–06 = проектные 1–5) с колонками
 `scene, char_key, value, branch_kind, menu_owner_scene, choice_text, source_line,
 events_full_line` — источник истины «что по коду» для значений `update_sympathy`
@@ -127,16 +123,16 @@ events_full_line` — источник истины «что по коду» д�
 
 ## 3. Единица работы
 
-**Единица итерации — часть главы: файл `game/chapters/<N>/script-ch<N>_<M>.rpy`.**
+**Единица итерации — часть главы: файл `RENPY_GAME/game/chapters/<N>/script-ch<N>_<M>.rpy`.**
 
 * глава режется на части `script-ch<N>_1.rpy`, `script-ch<N>_2.rpy`, … по алгоритму ниже;
   глава 1 уже разрезана (10 частей) и **не перерезается**;
 * каждая часть правится **тройкой файлов** синхронно:
 
 ```text
-game/chapters/<N>/script-ch<N>_<M>.rpy   ← EN-текст, voice, *_fx, menu, jump (база)
-game/tl/japanese/<bucket>.rpy            ← translate japanese strings: old "EN" / new "JA"
-game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN" / new "RU"
+RENPY_GAME/game/chapters/<N>/script-ch<N>_<M>.rpy   ← EN-текст, voice, *_fx, menu, jump (база)
+RENPY_GAME/game/tl/japanese/<bucket>.rpy            ← translate japanese strings: old "EN" / new "JA"
+RENPY_GAME/game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN" / new "RU"
 ```
 
 * именование: лейблы `ch<N>` (часть 1), `ch<N>_2`, `ch<N>_3`, …; локации внутри части —
@@ -147,13 +143,13 @@ game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN
   проекте** (сейчас заняты 1…6, следующий свободный — 7).
 
 Завершённой считается часть, по которой закрыты все пункты `project-checks` и написан
-отчёт `reports/ch<N>/<part>.md`.
+отчёт `WORKFLOW/reports/ch<N>/<part>.md`.
 
 ### Резка главы на части (детерминированный алгоритм)
 
 Ориентир — глава 1: 10 частей / 1244 реплики / 1154 голосовых ≈ **115 голосовых на часть**.
 
-1. Прочитать **всю** главу `ps2_source/chapters/chapter_NN_*.txt` целиком — это границы
+1. Прочитать **всю** главу `SOURCE/converted_resourses/text/chapters/chapter_NN_*.txt` целиком — это границы
    главы. Строка `extra scenes: …` границей главы не является: такие сцены живут **в той же
    части**, где встретились, своим лейблом внутри неё (пример — `date_*_1` в
    `script-ch1_10.rpy`).
@@ -171,29 +167,29 @@ game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN
 
 ## 4. Порядок работы над частью
 
-1. Прочитать главу в `ps2_source/chapters/` целиком, затем `ps2_source/events_full/` той же
+1. Прочитать главу в `SOURCE/converted_resourses/text/chapters/` целиком, затем `SOURCE/converted_resourses/text/events_full/` той же
    главы (точные `set/next/selectItem/dateItem`).
 2. Определить структуру: локации, `→ next`, ветки, уводящие в `extra scenes:`.
 3. Разрезать на части алгоритмом §3, назначить лейблы, связать `jump`.
 4. Портировать по порядку: `*_fx` → `voice` → реплика (EN) → `menu`/`*_choice` → `jump`,
    параллельно дописывая `old/new` в оба `tl/`.
 5. Портировать голоса по скиллу `voice-workflow`: `[voice N]` → id → строка
-   `voice "…"` → строка `voice_name,voice_id` в `references/voice_id_map.csv`.
-   Дорожки уже лежат в `wav_source/`; путь `.STV → wav` — только если id нет в
+   `voice "…"` → строка `voice_name,voice_id` в `WORKFLOW/references/voice_id_map.csv`.
+   Дорожки уже лежат в `SOURCE/converted_resourses/sounds_wav/`; путь `.STV → wav` — только если id нет в
    `wav_source`. Использованную строку удалить/пометить в `transcriptions_ja_ru.csv`.
    **Финальный этап части** (реплики готовы, пары имя↔id проставлены): подключить
    `.ogg` конвертером — `python tools/media/audio_converter.py convert --apply`
-   (отчёт `reports/voice_convert.md`; сверка без записи — подкоманда `check`,
-   `reports/voice_check.md`). Только после этого шаг 7: `check_project.py` иначе
+   (отчёт `WORKFLOW/reports/voice_convert.md`; сверка без записи — подкоманда `check`,
+   `WORKFLOW/reports/voice_check.md`). Только после этого шаг 7: `check_project.py` иначе
    даст E3 «voice без ogg».
-6. Перевод: EN-база — в сценарий, JA/RU — в `tl` (скилл `tl-en-ru`, правила `game/PROMTS.md`).
+6. Перевод: EN-база — в сценарий, JA/RU — в `tl` (скилл `tl-en-ru`, правила `RENPY_GAME/game/PROMTS.md`).
 7. Прогнать `python tools/check_project.py` и закрыть чек-лист `project-checks`.
-8. Написать отчёт `reports/ch<N>/<part>.md`; решения/сомнения — в `reports/log.md`.
+8. Написать отчёт `WORKFLOW/reports/ch<N>/<part>.md`; решения/сомнения — в `WORKFLOW/reports/log.md`.
 
 **Задача свободной формы** («проверка главы 3 целиком», «проверка чанков 3_2 и 3_5»,
 «продолжи перевод главы 4», комбинированные запросы) выполняется через скилл
 `task-orchestrator`: ведущий агент декомпозирует задачу на подзадачи и ведёт их на
-доске `reports/task_board.json` (`python tools/task_board.py status` — первый шаг
+доске `WORKFLOW/reports/task_board.json` (`python tools/task_board.py status` — первый шаг
 любой сессии), субагентов запускает промптами `agent_workflow.py --out`. Готовность
 подзадачи определяется по диску (result-маркер субагента), а не по словам;
 обрыв связи со субагентом восстанавливается командой `check` (продолжение той же
@@ -201,7 +197,7 @@ game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN
 каждого субагента.
 
 **Очередность порции для git:** `script-ch<N>_<M>.rpy` + `tl/japanese/*` + `tl/russian/*` +
-`transcriptions_ja_ru.csv` + `reports/*` — один коммит = одна порция (см. «Git» ниже).
+`transcriptions_ja_ru.csv` + `WORKFLOW/reports/*` — один коммит = одна порция (см. «Git» ниже).
 
 ---
 
@@ -212,7 +208,7 @@ game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN
   `ANALYSIS → CLASSIFICATION → PROVISIONAL RESOLUTION → EXECUTION` и начинает первую
   часть. Спрашивать «начинать ли?», возвращать только план или завершаться после
   подготовки — запрещено.
-* **Единица записи — файлы проекта** (`*.rpy`, `tl/*`, `reports/*`): пиши их инструментом
+* **Единица записи — файлы проекта** (`*.rpy`, `tl/*`, `WORKFLOW/reports/*`): пиши их инструментом
   записи и проверяй прочтением. Промежуточных `output/`, `translates/`, `merged/` здесь
   **нет** — не создавай их по привычке.
 * **Канал передачи текста.** Кириллицу/японский **не** передавай в аргументах командной
@@ -223,20 +219,20 @@ game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN
   `python -c "…"` с кавычками/переносами ломается — создавай `.py`-файл и запускай
   (готовые утилиты — `tools/`).
 * **Японский текст не правится НИКОГДА (запрет, решение пользователя 2026-10-16).**
-  JA — канон и оригинал: ни `ps2_source/`, ни существующие строки `new` в
-  `game/tl/japanese/*.rpy` не редактируются «в исправление», ни агентом, ни скриптом,
+  JA — канон и оригинал: ни `SOURCE/converted_resourses/text/`, ни существующие строки `new` в
+  `RENPY_GAME/game/tl/japanese/*.rpy` не редактируются «в исправление», ни агентом, ни скриптом,
   ни автофиксом. Расхождение JA-tl с каноном источника (флаг `MISMATCH_JA` из
-  `tools/ch3_align.py` и подобные) — сигнал в `reports/log.md` (`RECONCILE`/`???`),
+  `tools/ch3_align.py` и подобные) — сигнал в `WORKFLOW/reports/log.md` (`RECONCILE`/`???`),
   **не** основание править японскую строку; правка JA допускается только по явному
   решению пользователя. EN и RU правятся по JA свободно.
-* **Все отклонения от источника фиксируются** в `reports/log.md` (удаления, сокращения,
+* **Все отклонения от источника фиксируются** в `WORKFLOW/reports/log.md` (удаления, сокращения,
   расхождения JA ↔ EN ↔ RU, сомнения). **Молча ничего не удаляется.**
 * **Места, требующие решения человека,** — пометка `???` в отчёте части + запись в журнал.
 * **Незарегистрированные сущности называются вслух.** Встретился персонаж без `define`
-  в `game/characters.rpy`, фон/CG без строки в `references/image_id_map.csv`, BGM/SE
+  в `RENPY_GAME/game/characters.rpy`, фон/CG без строки в `WORKFLOW/references/image_id_map.csv`, BGM/SE
   без файла или без правила именования (`t{K-1}`, заглушка `id(K)`) — это значит
   **«файла нет / не зарегистрировано»**: отдельный раздел в отчёте части (и запись
-  в `reports/log.md`, если решение отложено). Говорящего можно зарегистрировать
+  в `WORKFLOW/reports/log.md`, если решение отложено). Говорящего можно зарегистрировать
   (`voice-workflow` §4.3), но в отчёте он всё равно обязан быть указан; фон/звук —
   не подгонять «на глазок», а отметить и зафиксировать PROVISIONAL/???.
 * **Термины — только по `dictionary.md`, обращения — по `addresses.md`.** Словарная запись —
@@ -295,7 +291,7 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
   `PROVISIONAL → USER CONFIRMED → CANONICAL` либо `PROVISIONAL → REJECTED → заменить все
   места использования`. Каждый новый PROVISIONAL-термин указывается в отчёте части.
 * **PROVISIONAL ≠ WAIT**: подтверждения не ждут. Отложенные пользователем вопросы —
-  статус `OPEN`/`DEFERRED` в `reports/log.md`, не считаются решёнными и разбираются
+  статус `OPEN`/`DEFERRED` в `WORKFLOW/reports/log.md`, не считаются решёнными и разбираются
   отдельным проходом после главы.
 
 ### Git: коммит готовой работы — немедленно; `git clean` и удаления — запрещены
@@ -314,27 +310,27 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
   OpenCode не выполнит `git clean` ни для какого агента; одобрением
   пользователя его отменить нельзя. Git alias для этого **не работает**
   (git не даёт alias перекрыть встроенную команду) — не полагаться.
-* **Медиа вынесены за пределы рабочего дерева**: `game/audio`, `game/images`,
-  `game/gui`, `game/video`, `wav_files` — junction'ы на `D:\gameMake\ZnT-1\ZnT1_MEDIA\`.
+* **Медиа вынесены за пределы рабочего дерева**: `RENPY_GAME/game/audio`, `RENPY_GAME/game/images`,
+  `RENPY_GAME/game/gui`, `RENPY_GAME/game/video`, `wav_files` — junction'ы на `D:\gameMake\ZnT-1\ZnT1_MEDIA\`.
   Реальные файлы вне репозитория, поэтому даже выполненное `git clean`
   физически не может их достать (сломается только junction — восстанавливается
   `tools/protect_media.ps1`). Папку `ZnT1_MEDIA` не удалять и не перемещать.
 * **Любое удаление файлов** (рекурсивные `Remove-Item`, `rm -rf`, `del /s`,
   перемещение в корзину скриптами) — только по явному подтверждению пользователя
   и с предварительной проверкой, что удаляемое закоммичено или восстановимо.
-* **Часть 2/3 главы 3, погибшие от `git clean`** — см. `reports/log.md` 2026-10-13:
+* **Часть 2/3 главы 3, погибшие от `git clean`** — см. `WORKFLOW/reports/log.md` 2026-10-13:
   `script-ch3_2.rpy`, `script-ch3_3.rpy` не коммитились и невосстановимы; голоса
   восстанавливаются из STV-архива (см. «Восстановление аудио» ниже).
 * `git status`, `git diff`, `git log`, `git show`, сравнение ревизий — разрешены.
 
-### Git vs медиа (`game/INSTRUCTION.md`)
+### Git vs медиа (`RENPY_GAME/game/INSTRUCTION.md`)
 
-* В git: скрипты `.rpy`, `tl`, `references/`, `reports/`, `tools/`, `ps2_source/`,
+* В git: скрипты `.rpy`, `tl`, `WORKFLOW/references/`, `WORKFLOW/reports/`, `tools/`, `SOURCE/converted_resourses/text/`,
   `dictionary.md`, `addresses.md`, `transcriptions_ja_ru.csv`.
 * **Не коммитятся**: `audio`, `gui`, `images`, `video` («динамические» папки) и все
   `*.ogg/*.png/*.webp/*.wav/*.webm` — `.gitignore` это уже покрывает; новые голоса живут
-  в `game/audio/voices/` локально и в облачном архиве.
-* Полное обновление игры = `git pull` + скачать архив медиа из облака и положить в `game/`
+  в `RENPY_GAME/game/audio/voices/` локально и в облачном архиве.
+* Полное обновление игры = `git pull` + скачать архив медиа из облака и положить в `RENPY_GAME/game/`
   (старые папки предварительно удалить).
 
 ---
@@ -349,13 +345,13 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 | **`coffee()`** | не реализована → `$ pause(1.0)`; сигнатуру не изобретать. |
 | **`item`, `battle*`** | **системы инвентаря и боя ещё не реализованы** (заглушки). Вызовы `item(...)` / `battle*` **не переносятся**; по каждому вызову в отчёте части — строка «не портирован, система не реализована» + собранная информация (предмет, количество, контекст) для возможной будущей реализации. Решение пользователя от 06.10.2026. |
 | **«Нереализуемые» вызовы** (`waitAction`, `waitSEStop`, `waitLoad`, `sync`, `create`, `setZoom`, `setRotate`, `setAffineOrigin`, `swapLayers`, `screenShow`, `msgon/msgoff`, `beginSkip/endSkip`) | **не переносятся**; одна строка в отчёте части, чтобы не пересматриваться на каждой главе. |
-| **`extra scenes:` / `chapter_90`, `chapter_91` (тундэре/дэре)** | живут в `game/chapters/extra/` (`sp_l1.rpy`, новые `sp_*.rpy`), вызываются из основной линии там, где ссылаются; таблица `dlEventId/tnEventId → label` ведётся в `references/` по мере появления. |
+| **`extra scenes:` / `chapter_90`, `chapter_91` (тундэре/дэре)** | живут в `RENPY_GAME/game/chapters/extra/` (`sp_l1.rpy`, новые `sp_*.rpy`), вызываются из основной линии там, где ссылаются; таблица `dlEventId/tnEventId → label` ведётся в `WORKFLOW/references/` по мере появления. |
 | **`[LAYER lay0 …]`, `[LAYER white …]`** | слой-оверлей: `white` → `flash_fx`; остальные → `flash_fx`/переход по образцу эталона; точечные `x=/y=/setPos/setOpacity/setLevel` не копируются буквально. |
 | **`title`-карточки отдельно от текста** (сцены 429, 769) | карточка → `call overlay_screen(...)` с новым уникальным `K`; основной текст — следующей сценой. |
-| **Справочник `image id → имя`** | `references/image_id_map.csv` — **генерируется из источника**: `python tools/build_image_id_map.py` (все id фонов/CG: `image_id,kind,filename,source,notes,uses,chapters`). Колонки `filename` и `notes` заполняет **человек**; пока `filename` пуст, в скриптах используется заглушка `id(K)` (`$ fade_fx("id(1145)")`). После заполнения — `python tools/replace_bg_placeholders.py --apply` подставит имена во всех `.rpy`. Контроль — `tools/check_project.py` (E9 битые/дубли строк, E10 неизвестная заглушка, W6 заглушка с уже заполненным именем). Скилл `assets`. |
-| **Тег спрайта при недоказанном соответствии** | если `filename` в справочнике id пуст и соответствие «тег → файл спрайта» не доказано, в `show_sprites(...)` допустим **PROVISIONAL-тег из самого JA-события**: `tagname` + поля-флаги `SET` со значением `true` в порядке источника, без служебных флагов показа/позиции (`出`, `消去`, `左/右/中`) и без `tagname`. Такой тег **описывает, что изображено на спрайте**, и является `ACCEPTABLE ADAPTATION` / `PROVISIONAL`, пока нет доказательства соответствия; выдумывать латинские коды и номера поз **запрещено**. После заполнения справочника — замена на канонические имена утилитой подстановки. Пример цепочки — `image-naming/references/set_tokens_example.md`. |
-| **`game/tl/japanese/common.rpy`, `game/tl/russian/common.rpy`** | взяты из документации Ren'Py: **read-only** (атрибут `+R`), не редактировать; из проверок исключены (`tools/check_project.py`, раздел Exceptions) — их ключи участвуют в покрытии E4/E5, но не порождают E6/E8/W1. |
-| **Таблица говорящих** | ведётся в `game/characters.rpy` (`define` + `char_data`); полный PS2-список и правило добавления — скилл `voice-workflow`, раздел «Говорящие». |
+| **Справочник `image id → имя`** | `WORKFLOW/references/image_id_map.csv` — **генерируется из источника**: `python tools/build_image_id_map.py` (все id фонов/CG: `image_id,kind,filename,source,notes,uses,chapters`). Колонки `filename` и `notes` заполняет **человек**; пока `filename` пуст, в скриптах используется заглушка `id(K)` (`$ fade_fx("id(1145)")`). После заполнения — `python tools/replace_bg_placeholders.py --apply` подставит имена во всех `.rpy`. Контроль — `tools/check_project.py` (E9 битые/дубли строк, E10 неизвестная заглушка, W6 заглушка с уже заполненным именем). Скилл `assets`. |
+| **Тег спрайта при недоказанном соответствии** | если `filename` в справочнике id пуст и соответствие «тег → файл спрайта» не доказано, в `show_sprites(...)` допустим **PROVISIONAL-тег из самого JA-события**: `tagname` + поля-флаги `SET` со значением `true` в порядке источника, без служебных флагов показа/позиции (`出`, `消去`, `左/右/中`) и без `tagname`. Такой тег **описывает, что изображено на спрайте**, и является `ACCEPTABLE ADAPTATION` / `PROVISIONAL`, пока нет доказательства соответствия; выдумывать латинские коды и номера поз **запрещено**. После заполнения справочника — замена на канонические имена утилитой подстановки. Пример цепочки — `image-naming/WORKFLOW/references/set_tokens_example.md`. |
+| **`RENPY_GAME/game/tl/japanese/common.rpy`, `RENPY_GAME/game/tl/russian/common.rpy`** | взяты из документации Ren'Py: **read-only** (атрибут `+R`), не редактировать; из проверок исключены (`tools/check_project.py`, раздел Exceptions) — их ключи участвуют в покрытии E4/E5, но не порождают E6/E8/W1. |
+| **Таблица говорящих** | ведётся в `RENPY_GAME/game/characters.rpy` (`define` + `char_data`); полный PS2-список и правило добавления — скилл `voice-workflow`, раздел «Говорящие». |
 | **Сцены-заглушки** | сцена 1239 отсутствует в архиве; 12 файлов содержат NUL (стабы без `talk()`) — потери текста нет, портируются как пустые проходы. |
 | **Среда выполнения (devcontainer)** | `.devcontainer/Dockerfile`: `python:3.14-slim-bookworm` + `git`, `ffmpeg` (+`ffprobe`) — голоса/SE (`audio_converter.py`, `ffmpeg -c:a libvorbis -q:a 5`), `webp` — `cwebp` для PNG→WebP, `ripgrep`, `pip install soundfile`. Слой-приёмка `RUN git --version && ffmpeg -version && cwebp -version && rg --version && python -c "import soundfile"`: сборка падает, если инструмент не встал. **Новый внешний бинарник/пакет в `tools/` → сразу в этот Dockerfile**, иначе ломается в контейнере. В контейнере есть **Ren'Py SDK** (`/opt/renpy`, команда `renpy` — headless-обёртка: `xvfb-run` + `SDL_AUDIODRIVER=dummy` + `RENPY_SIMPLE_EXCEPTIONS=1` + stdin `</dev/null`): **обязателен для тестирования игры**. Компиляция скрипта — `renpy /workspace/game compile` (команда `compile`: перекомпилирует и **завершается**, rc=0/1; флаг `--compile` — не то же самое: он лишь форсирует перекомпиляцию перед обычным запуском, игра уходит в меню и ждёт ввод). Lint — `renpy /workspace/game --lint --error-code`. GUI-запуск и скриншот — `python tools/renpy_gui_smoke.py shot` (Xvfb + `ffmpeg x11grab` → PNG); в игре — клавиша `screenshot` (`alt+s` по умолчанию, шаблон `screenshot%04d.png`). `RENPY_SIMPLE_EXCEPTIONS=1` — ошибка скрипта даёт быстрый выход rc=1 со списком `File "…", line N` вместо интерактивного экрана, который под Xvfb ждёт ввод вечно; для интерактивного экрана — `/opt/renpy/renpy.sh` напрямую. Проверка части не считается закрытой без прогона компиляции SDK; синтаксические ошибки, которые не ловит `check_project.py`, SDK показывает напрямую. В контейнере нет и не нужно: PowerShell (`agent_workflow.py` — clipboard-фолбэк host-only), docker CLI. |
 
@@ -366,13 +362,13 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 | Скилл | Назначение |
 |---|---|
 | `ps2-extraction` | извлечение и проверка канона из PS2-образа в `SOURCE/` (шаг 0, контракт утилит, контрольные числа); метод — `WORKFLOW/EXTRACTION_METHOD.md` |
-| `ps2-source` | парсер `ps2_source/{chapters,events_full}/*.txt`, CP932-подвохи, две сигнатуры `talk()`, таблица глав, порядок обхода, резка на части, `extra scenes:` |
-| `renpy-remaster-api` | таблица PS2 → Ren'Py (`references/ps2_to_renpy.csv`), сигнатуры `*_fx` / `show_sprites` / `update_sympathy` / `overlay_screen` / `*_choice`, уникальность `from _call_overlay_screen_K`, что **не** переносится |
+| `ps2-source` | парсер `SOURCE/converted_resourses/text/{chapters,events_full}/*.txt`, CP932-подвохи, две сигнатуры `talk()`, таблица глав, порядок обхода, резка на части, `extra scenes:` |
+| `renpy-remaster-api` | таблица PS2 → Ren'Py (`WORKFLOW/references/ps2_to_renpy.csv`), сигнатуры `*_fx` / `show_sprites` / `update_sympathy` / `overlay_screen` / `*_choice`, уникальность `from _call_overlay_screen_K`, что **не** переносится |
 | `renpy-examples` | примеры из **эталонных портов**: `references/` — отдельные операторы с пояснениями, `full_port/<game>/` — целые готовые главы (подпапка на игру, список может расти); имена и числа — из профиля |
-| `renpy-qa` | runtime / functional QA: автоматическое прохождение веток (встроенные Ren'Py testcases SDK 8.5+), route coverage matrix, проверка UI/сохранений/языков/ресурсов, визуальные baseline. Отчёты — `reports/qa/YYYY-MM-DD_<scope>.md`. Дополняет, а не заменяет `project-checks` (статика), compile/lint и smoke-скриншот |
-| `voice-workflow` | `[voice N]` → id → строка `voice` → манифест `references/voice_id_map.csv` → финальный `audio_converter.py` (`.ogg`), `wav_source/`, `transcriptions_ja_ru.csv`, таблица говорящих, правило «идти по id, а не по тексту» |
-| `tl-en-ru` | EN-база в сценарии + `old/new` в `tl/{japanese,russian}`, бакеты, дословный `old`, правила `game/PROMTS.md` |
-| `assets` | BGM `t{K-1}`, политика SE, `references/image_id_map.csv` (генератор `tools/build_image_id_map.py`, заглушки `id(K)` и `tools/replace_bg_placeholders.py`), где лежат оригиналы PNG/STV, `unused_resourses/` (PNG→webp, WAV→ogg, переименование) |
+| `renpy-qa` | runtime / functional QA: автоматическое прохождение веток (встроенные Ren'Py testcases SDK 8.5+), route coverage matrix, проверка UI/сохранений/языков/ресурсов, визуальные baseline. Отчёты — `WORKFLOW/reports/qa/YYYY-MM-DD_<scope>.md`. Дополняет, а не заменяет `project-checks` (статика), compile/lint и smoke-скриншот |
+| `voice-workflow` | `[voice N]` → id → строка `voice` → манифест `WORKFLOW/references/voice_id_map.csv` → финальный `audio_converter.py` (`.ogg`), `SOURCE/converted_resourses/sounds_wav/`, `transcriptions_ja_ru.csv`, таблица говорящих, правило «идти по id, а не по тексту» |
+| `tl-en-ru` | EN-база в сценарии + `old/new` в `tl/{japanese,russian}`, бакеты, дословный `old`, правила `RENPY_GAME/game/PROMTS.md` |
+| `assets` | BGM `t{K-1}`, политика SE, `WORKFLOW/references/image_id_map.csv` (генератор `tools/build_image_id_map.py`, заглушки `id(K)` и `tools/replace_bg_placeholders.py`), где лежат оригиналы PNG/STV, `unused_resourses/` (PNG→webp, WAV→ogg, переименование) |
 | `image-naming` | цепочка `SET → [SPRITE] → show_sprites`, PROVISIONAL-тег из символических полей, `id(K)` при отсутствии доказательств, переименование по карте (`rename_sprite_tags`) |
 | `project-checks` | автопроверки: `tools/check_project.py` + ручные пункты приёмки части |
 | `project-constraints` | ограничения: JA — канон, главы 0/1 — эталон, git vs медиа, кодировка, «не переписывать без нужды» |
@@ -384,17 +380,17 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 | `save-progress` | как сохранять работу: запись файлов, самопроверка, журнал, git |
 | `novel-editor` | роль и рабочий процесс художественной редактуры/перевода |
 | `russian-prose-rules` | правила русской прозы: прямая речь, мысли, курсив, тире, кавычки, числа |
-| `russian-humanizer` | канцелярит, translationese, AI-штампы → живой текст (внешний скилл, `references/` внутри) |
+| `russian-humanizer` | канцелярит, translationese, AI-штампы → живой текст (внешний скилл, `WORKFLOW/references/` внутри) |
 | `russian-grammar-control` | морфология, согласование, управление, актанты, залог |
 | `russian-style-audit` | тавтология, повторы, семантическая избыточность, кальки, номинализации |
 | `terminology-dictionary` | работа с `dictionary.md` |
 | `forms-of-address` | работа с `addresses.md` |
-| `task-orchestrator` | ведущий агент при задаче свободной формы: декомпозиция на подзадачи, доска `reports/task_board.json` (`tools/task_board.py`: new/sub-add/next/start/check/done/verify/close/sync/contract), запуск субагентов промптами `agent_workflow.py --out`, result-маркеры субагентов, восстановление после компактизации и после обрыва связи со субагентом (продолжение той же сессии) |
+| `task-orchestrator` | ведущий агент при задаче свободной формы: декомпозиция на подзадачи, доска `WORKFLOW/reports/task_board.json` (`tools/task_board.py`: new/sub-add/next/start/check/done/verify/close/sync/contract), запуск субагентов промптами `agent_workflow.py --out`, result-маркеры субагентов, восстановление после компактизации и после обрыва связи со субагентом (продолжение той же сессии) |
 
 **Активные аудиторы (A + B + C):** `semantic-audit-a`, `semantic-audit-b`,
 `pragmatic-audit` (C) — три независимых аудитора, каждый ищет свой класс смысловых
 ошибок. Их evidence (JSON-массивы находок) кладётся в
-`reports/sma/ch<N>/<part>/{a,b,c}/<run_id>.md` и обрабатывается
+`WORKFLOW/reports/sma/ch<N>/<part>/{a,b,c}/<run_id>.md` и обрабатывается
 `semantic-analyzer` (Фаза 2: сверка с JA независимо для каждого candidate, без
 majority vote). Запуск — через `python tools/agent_workflow.py` (prompts:
 `semantic-audit-a`, `semantic-audit-b`, `pragmatic-c`, затем `analyzer-phase1`,
@@ -403,11 +399,11 @@ majority vote). Запуск — через `python tools/agent_workflow.py` (pr
 **Точки входа (инструменты, `tools/`):**
 
 ```text
-python tools/check_project.py             # E1…E10, W1…W6, I1 → reports/check_project.md
-python tools/renpy_gui_smoke.py precheck   # статический скан game/tl на дефекты парсинга (evidence)
+python tools/check_project.py             # E1…E10, W1…W6, I1 → WORKFLOW/reports/check_project.md
+python tools/renpy_gui_smoke.py precheck   # статический скан RENPY_GAME/game/tl на дефекты парсинга (evidence)
 python tools/renpy_gui_smoke.py compile    # `renpy game compile`: перекомпиляция + выход, список ошибок
 python tools/renpy_gui_smoke.py shot       # Xvfb + запуск игры + скриншот (ffmpeg x11grab) → .tmp/renpy_gui/
-python tools/media/audio_converter.py     # голоса wav_source → game/audio/voices: check / convert / scan
+python tools/media/audio_converter.py     # голоса wav_source → RENPY_GAME/game/audio/voices: check / convert / scan
 python tools/build_image_id_map.py        # пересборка справочника id картинок
 python tools/replace_bg_placeholders.py   # замена заглушек id(K) (по умолчанию dry-run)
 python tools/rename_sprite_tags.py        # переименование тегов спрайтов по sprite_tag_map.csv (dry-run / --apply)
@@ -419,7 +415,7 @@ python tools/task_board.py status        # ПЕРВЫЙ ШАГ сессии: ч�
 python tools/task_board.py check <task>  # диагностика обрыва: READY / PARTIAL / ORPHANED / PENDING
 
 # Pipeline проверки порта части/главы (оркестратор + механические проверки,
-# регламент и цифры — reports/pipeline_implementation.md; цели — tools/targets.py):
+# регламент и цифры — WORKFLOW/reports/pipeline_implementation.md; цели — tools/targets.py):
 python tools/chapter_pipeline.py --chapter 2        # фазы с галочками, кэш, MD5-детект изменений
                                                     # (--status / --reset / --phase; слои агента — ручные)
                                                     # Цель: 2 | extra | 2_4b | 2_5* | script-ch2_5b.rpy | sp_l1
@@ -430,7 +426,7 @@ python tools/check_placeholders.py --chapter 2      # id(K)-заглушки, TO
 python tools/check_assets.py --chapter 2            # .ogg/.png/звуки на месте + статистика по главе
 python tools/check_voice_transcriptions.py --chapter 2  # голоса vs очередь transcriptions_ja_ru.csv
 python tools/omission_precheck.py --chapter 2_4b    # детерминированный pre-check пропусков JA→EN→RU
-                                                    # → reports/sma/ch<N>/<unit>/precheck/<run_id>.md
+                                                    # → WORKFLOW/reports/sma/ch<N>/<unit>/precheck/<run_id>.md
 python tools/output_util.py                         # общий безопасный вывод (cp1251), лимит печати
 ```
 
@@ -439,7 +435,7 @@ python tools/output_util.py                         # общий безопас�
 | Пункт | Где закрыт |
 |---|---|
 | Парсер источника, порядок обхода, резка главы | `ps2-source` + §2–§3 |
-| Таблица PS2 → Ren'Py машиночитаемо | `renpy-remaster-api` + `references/ps2_to_renpy.csv` |
+| Таблица PS2 → Ren'Py машиночитаемо | `renpy-remaster-api` + `WORKFLOW/references/ps2_to_renpy.csv` |
 | Голоса | `voice-workflow` |
 | Переводы (EN-база, `old/new`, бакеты, `PROMTS.md`) | `tl-en-ru` |
 | Ren'Py API ремастера | `renpy-remaster-api` |
@@ -459,14 +455,14 @@ tl-en-ru              → EN в сценарий + old/new в оба tl (пар�
 assets                → BGM/SE/картинки по справочникам
 self-review           → самопроверка ПЕРЕД каждой записью
 save-progress         → запись + журнал
-semantic-audit-a      → аудит A (лексика, оттенки, эмоции), evidence → reports/sma/ch<N>/<part>/a/
-pragmatic-audit       → прагматика реплики (C), evidence → reports/sma/ch<N>/<part>/c/
-project-checks        → автопроверки + чек-лист приёмки → отчёт reports/ch<N>/<part>.md
+semantic-audit-a      → аудит A (лексика, оттенки, эмоции), evidence → WORKFLOW/reports/sma/ch<N>/<part>/a/
+pragmatic-audit       → прагматика реплики (C), evidence → WORKFLOW/reports/sma/ch<N>/<part>/c/
+project-checks        → автопроверки + чек-лист приёмки → отчёт WORKFLOW/reports/ch<N>/<part>.md
 renpy-qa              → runtime/functional QA (тестcase-прогоны веток, UI, языков,
                          сохранений) — по запросу на проверку/тестирование игры,
-                         отчёт → reports/qa/YYYY-MM-DD_<scope>.md
+                         отчёт → WORKFLOW/reports/qa/YYYY-MM-DD_<scope>.md
 semantic-analyzer     → Фаза 1 (blind) → Фаза 2 (evidence review),
-                         решения → reports/sma/ch<N>/<part>/analysis/
+                         решения → WORKFLOW/reports/sma/ch<N>/<part>/analysis/
 russian-humanizer     → машинность / translationese / AI-штампы (RU)
 russian-prose-rules   → оформление русской прозы
 russian-grammar-control → грамматика/падежи/актанты/залог
@@ -482,14 +478,14 @@ russian-style-audit   → тавтология/повторы/кальки/из�
 ## 8. Отчёты
 
 ```text
-reports/log.md                  # общий журнал решений (дополняется, не переписывается)
-reports/ch<N>/<part>.md         # отчёт по части script-ch<N>_<M>.rpy
-reports/check_project.md        # последний прогон tools/check_project.py
-reports/qa/                     # отчёты runtime-QA (скилл renpy-qa): YYYY-MM-DD_<scope>.md
-reports/translation_plan.md     # ЕДИНАЯ сводка статуса перевода всех глав (обязательно обновлять)
-reports/voice_check.md          # последний audio_converter.py check (голоса)
-reports/voice_convert.md        # последняя конвертация голосов (финальный этап части)
-reports/sma/ch<N>/<part>/
+WORKFLOW/reports/log.md                  # общий журнал решений (дополняется, не переписывается)
+WORKFLOW/reports/ch<N>/<part>.md         # отчёт по части script-ch<N>_<M>.rpy
+WORKFLOW/reports/check_project.md        # последний прогон tools/check_project.py
+WORKFLOW/reports/qa/                     # отчёты runtime-QA (скилл renpy-qa): YYYY-MM-DD_<scope>.md
+WORKFLOW/reports/translation_plan.md     # ЕДИНАЯ сводка статуса перевода всех глав (обязательно обновлять)
+WORKFLOW/reports/voice_check.md          # последний audio_converter.py check (голоса)
+WORKFLOW/reports/voice_convert.md        # последняя конвертация голосов (финальный этап части)
+WORKFLOW/reports/sma/ch<N>/<part>/
     a/  b/  c/                  # evidence независимых аудиторов (<run_id>.md)
     precheck/                   # детерминированная сверка покрытия (evidence, не голос)
     analysis/                   # решения Analyzer (+ phase1)
@@ -505,7 +501,7 @@ reports/sma/ch<N>/<part>/
 Отчёты — UTF-8, входят в git. Итоговая сводка по главе — последним разделом отчёта её
 последней части.
 
-### `reports/translation_plan.md` — обязательный статус перевода
+### `WORKFLOW/reports/translation_plan.md` — обязательный статус перевода
 
 **Единая сводка-чекбокс** статуса перевода всех глав (для человека и для агентов).
 Агент **обязан** обновлять её по ходу работы, а не переписывать в конце. Правила:
@@ -518,7 +514,7 @@ reports/sma/ch<N>/<part>/
   `tl/{japanese,russian}` → аудиты → отчёт) — переключать галочку/маркер, не дожидаясь
   конца главы. Полностью переведённая глава = `✅` целиком.
 * **Не раздувать**: оставаться в текущем формате, дописывать только статус/маркеры/пометку
-  проблемы. Детали — в `reports/ch<N>/<part>.md` и `reports/log.md`, сюда не дублировать.
+  проблемы. Детали — в `WORKFLOW/reports/ch<N>/<part>.md` и `WORKFLOW/reports/log.md`, сюда не дублировать.
 * Частичные/сломанные части (STUB, JA-без-EN, дыры в `jump`, недостающие метки)
   помечать `⚠️` + короткая пометка проблемы — не скрывать.
 
@@ -526,26 +522,26 @@ reports/sma/ch<N>/<part>/
 
 ## 9. Чек-лист приёмки части
 
-- [ ] Каждая реплика из `ps2_source/chapters/chapter_NN_*.txt` есть в `.rpy` **в том же
+- [ ] Каждая реплика из `SOURCE/converted_resourses/text/chapters/chapter_NN_*.txt` есть в `.rpy` **в том же
       порядке** (счётчик строк совпадает с `talk` для главы — `tools/check_project.py`, I1).
 - [ ] Каждый `[BG stage …]` / `[EVENT_CG …]` / блок `[SPRITE …]` порождает `*_fx`/`show_sprites`;
-      имя фона/CG — либо заполненная строка `references/image_id_map.csv`, либо заглушка
+      имя фона/CG — либо заполненная строка `WORKFLOW/references/image_id_map.csv`, либо заглушка
       `id(K)` (проверки E10/W6), иначе фон «на глазок» — ошибка.
 - [ ] Каждый `[BGM play=+K]` → `t{K-1}`; ни один `t*` не взят «на глазок».
 - [ ] Каждый `→ next scene` / `【…】` → конкретный `jump`/`menu`/`*_choice`; дыр нет.
 - [ ] Каждый `【好感度】X N` → `update_sympathy(N, char_key="…")` — значение по канону
-      `references/sympathy_canon.csv` (строка `scene` + `char_key`; для глав 1 — см.
+      `WORKFLOW/references/sympathy_canon.csv` (строка `scene` + `char_key`; для глав 1 — см.
       расхождение `routes.md` §1.3, вопрос правки открыт).
-- [ ] Развилки, условия и суммы симпатии части сверены с **`references/routes.md`**
+- [ ] Развилки, условия и суммы симпатии части сверены с **`WORKFLOW/references/routes.md`**
       (§5 — портированные главы, §6/§7 — инвентарь источника для сцен этой части);
-      расхождение → запись в `reports/log.md`, сам справочник при изменении развилок
+      расхождение → запись в `WORKFLOW/reports/log.md`, сам справочник при изменении развилок
       обновлён той же порцией.
 - [ ] `voice "…"` → существующий `.ogg`; использованные строки CSV удалены/помечены;
       для каждой новой реплики есть пара `voice_name,voice_id` в
-      `references/voice_id_map.csv` (реплики без пары — в отчёте части).
+      `WORKFLOW/references/voice_id_map.csv` (реплики без пары — в отчёте части).
 - [ ] Финальный этап голосов: `python tools/media/audio_converter.py convert --apply`
-      выполнен, подкоманда `check` → `RESULT: OK`; свежие `reports/voice_convert.md`
-      и `reports/voice_check.md`.
+      выполнен, подкоманда `check` → `RESULT: OK`; свежие `WORKFLOW/reports/voice_convert.md`
+      и `WORKFLOW/reports/voice_check.md`.
 - [ ] Незарегистрированные сущности (персонаж без `define`, фон/CG без строки в
       `image_id_map.csv`, BGM/SE без файла) перечислены в отчёте части отдельным
       разделом — даже если говорящий зарегистрирован на этом же шаге.
@@ -556,7 +552,7 @@ reports/sma/ch<N>/<part>/
 - [ ] Нижняя часть последней части главы — `jump attention`.
 - [ ] `python tools/check_project.py` → `RESULT: OK`.
 - [ ] Проект компилируется/запускается; в японском и русском режимах текст не «улетает» в EN.
-- [ ] Отчёт `reports/ch<N>/<part>.md` написан; PROVISIONAL/??? — в `reports/log.md`.
+- [ ] Отчёт `WORKFLOW/reports/ch<N>/<part>.md` написан; PROVISIONAL/??? — в `WORKFLOW/reports/log.md`.
 
 ---
 
@@ -564,13 +560,13 @@ reports/sma/ch<N>/<part>/
 
 - [ ] Этот файл и скиллы по §7 прочитаны.
 - [ ] `dictionary.md`, `addresses.md` перечитаны перед главой.
-- [ ] Источник главы прочитан целиком (`ps2_source/chapters/`), точные аргументы —
-      `ps2_source/events_full/`.
+- [ ] Источник главы прочитан целиком (`SOURCE/converted_resourses/text/chapters/`), точные аргументы —
+      `SOURCE/converted_resourses/text/events_full/`.
 - [ ] Часть определена алгоритмом §3; имена файлов/лейблов детерминированы.
-- [ ] Справочники под рукой: `references/ps2_to_renpy.csv`, `references/image_id_map.csv`,
-      `references/routes.md` (развилки/условия/симпатия главы).
+- [ ] Справочники под рукой: `WORKFLOW/references/ps2_to_renpy.csv`, `WORKFLOW/references/image_id_map.csv`,
+      `WORKFLOW/references/routes.md` (развилки/условия/симпатия главы).
 - [ ] `python tools/check_project.py` прогнан до начала работы (базовое состояние).
-- [ ] Журнал `reports/log.md` открыт для записи PROVISIONAL/???.
+- [ ] Журнал `WORKFLOW/reports/log.md` открыт для записи PROVISIONAL/???.
 
 ### Работа с PowerShell, UTF-8 и Unicode
 

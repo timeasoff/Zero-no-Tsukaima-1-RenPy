@@ -4,7 +4,7 @@ description: >-
   Ведущий (оркеструющий) агент: приём задачи свободной формы («проверь главу 3
   целиком», «проверь чанки 3_2 и 3_5», «продолжи перевод главы 4», комбинированные
   запросы), декомпозиция на подзадачи, запуск субагентов с промптами
-  agent_workflow.py, ведение персистентной доски reports/task_board.json,
+  agent_workflow.py, ведение персистентной доски WORKFLOW/reports/task_board.json,
   восстановление после компактизации контекста и после обрыва связи со субагентом
   (продолжение той же сессии). Единственный инструмент, который пишет на доску.
 ---
@@ -20,10 +20,10 @@ description: >-
 
 Вся память о задаче живёт НЕ в контексте сессии, а на диске:
 
-* `reports/task_board.json` — машиночитаемое состояние (в git);
-* `reports/task_board.md` — зеркало для человека (`task_board.py sync`);
-* `reports/tasks/<task>/<sub>.result.md` — result-маркер субагента;
-* `reports/tasks/prompts/<task>_<sub>.md` — сгенерированные промпты (gitignore).
+* `WORKFLOW/reports/task_board.json` — машиночитаемое состояние (в git);
+* `WORKFLOW/reports/task_board.md` — зеркало для человека (`task_board.py sync`);
+* `WORKFLOW/reports/tasks/<task>/<sub>.result.md` — result-маркер субагента;
+* `WORKFLOW/reports/tasks/prompts/<task>_<sub>.md` — сгенерированные промпты (gitignore).
 
 Поэтому компактизация контекста и обрыв связи ничего не теряют: состояние
 читается заново командой `status`/`check`.
@@ -63,12 +63,12 @@ python tools/task_board.py new --request "<текст пользователя>"
 `script-ch4_6.rpy` | `extra`. Затем собери декомпозицию по реальному
 состоянию проекта (не по памяти!):
 
-1. `reports/translation_plan.md` — что сделано и что дальше;
+1. `WORKFLOW/reports/translation_plan.md` — что сделано и что дальше;
 2. `python tools/agent_workflow.py --action chapter-state --chapter <N>`;
 3. `python tools/agent_workflow.py --action phase-checklist --chapter <N>`
    (+ `--scope chapter` для проверочных задач);
-4. `python tools/check_project.py` → `reports/check_project.md`;
-5. при сомнениях в границах — источники `ps2_source/` (скилл `ps2-source`).
+4. `python tools/check_project.py` → `WORKFLOW/reports/check_project.md`;
+5. при сомнениях в границах — источники `SOURCE/converted_resourses/text/` (скилл `ps2-source`).
 
 Каждая подзадача записывается отдельно (потеря при обрыве исключается):
 
@@ -90,7 +90,7 @@ python tools/task_board.py sub-add <task> --manual "текст работы бе
   `full-audit`/`grammar-audit`/`style-audit`/`humanizer` по необходимости;
 * **«проверка конкретных чанков»**: те же проверочные промпты, но по каждой
   части (`3_2`, `3_5`) отдельной подзадачей — так evidence ляжет в
-  `reports/sma/ch3/2/` и `reports/sma/ch3/5/`.
+  `WORKFLOW/reports/sma/ch3/2/` и `WORKFLOW/reports/sma/ch3/5/`.
 
 ## 3. Исполнение подзадачи (цикл)
 
@@ -105,7 +105,7 @@ python tools/task_board.py start <task> <sub> --session <sessionID>
    (у каждого субагента свой файл — параллельные запуски не затирают друг
    друга). Выполни её.
 2. Запусти субагента (инструмент запуска субагентов харнеса). Промпт субагента:
-   полный текст задания из файла `reports/tasks/prompts/<task>_<sub>.md`
+   полный текст задания из файла `WORKFLOW/reports/tasks/prompts/<task>_<sub>.md`
    **+ обязательный ПРОТОКОЛ ЗАВЕРШЕНИЯ** (текст:
 
    ```
@@ -123,10 +123,10 @@ python tools/task_board.py start <task> <sub> --session <sessionID>
 
 Каждый субагент получает в задании приписку из `contract`: он обязан по
 завершении (успех, частичный результат или невозможность закончить) записать
-result-маркер `reports/tasks/<task>/<sub>.result.md` со структурой
+result-маркер `WORKFLOW/reports/tasks/<task>/<sub>.result.md` со структурой
 STATUS / СДЕЛАНО / ФАЙЛЫ / ПРОВЕРКИ / ОСТАЛОСЬ / ВОПРОСЫ. Маркер —
 единственное доказательство завершения. Субагенту запрещено трогать
-`reports/task_board.json` — доску ведёт только ведущий агент.
+`WORKFLOW/reports/task_board.json` — доску ведёт только ведущий агент.
 
 ## 4. Обрыв связи со субагентом (обязательная процедура)
 
@@ -174,7 +174,7 @@ STATUS / СДЕЛАНО / ФАЙЛЫ / ПРОВЕРКИ / ОСТАЛОСЬ / В�
 
   ```
   python tools/task_board.py verify <task>
-  python tools/task_board.py done <task> <sub> --evidence reports/... ...
+  python tools/task_board.py done <task> <sub> --evidence WORKFLOW/reports/... ...
   ```
 
 * Закрытие задачи:
@@ -185,8 +185,8 @@ STATUS / СДЕЛАНО / ФАЙЛЫ / ПРОВЕРКИ / ОСТАЛОСЬ / В�
   ```
 
   `close` отказывается закрывать задачу с незакрытыми подзадачами (без
-  `--force`). После `close` — обновить `reports/translation_plan.md`,
-  запись в `reports/log.md`, предложить пользователю коммит (коммит — только
+  `--force`). После `close` — обновить `WORKFLOW/reports/translation_plan.md`,
+  запись в `WORKFLOW/reports/log.md`, предложить пользователю коммит (коммит — только
   с явного подтверждения, AGENTS.md §5).
 
 * Субагент не «закрывает» работу словами: если его отчёт говорит «готово»,
@@ -212,7 +212,7 @@ python tools/task_board.py sync
 
 ## 8. Ограничения роли
 
-* git commit, удаления файлов, правки `ps2_source/` и JA-строк — по AGENTS.md
+* git commit, удаления файлов, правки `SOURCE/converted_resourses/text/` и JA-строк — по AGENTS.md
   (§5), оркестрация ничего не отменяет.
 * Все смысловые решения по тексту — по скиллам `tl-en-ru`, `russian-*`,
   `terminology-dictionary`, `forms-of-address`; эта система — только

@@ -1,6 +1,6 @@
 ---
 name: assets
-description: Ассеты ремастера: BGM по правилу t{K-1} из [BGM play=+K] (никогда «на глазок»), политика точечного переноса SE, справочник references/image_id_map.csv (формат и как расширять), где лежат оригиналы PS2 PNG/STV/wav и как конвертировать STV (autoDecodeSTV.py), папка unused_resourses/ с сырыми медиа вне игры (PNG→webp, WAV→ogg, смысловое переименование по конвенции проекта), что коммитится в git, а что нет (game/INSTRUCTION.md). Применять при подборе фонов/CG/спрайтов/музыки/звуков для части и при добавлении новых медиа.
+description: Ассеты ремастера: BGM по правилу t{K-1} из [BGM play=+K] (никогда «на глазок»), политика точечного переноса SE, справочник references/image_id_map.csv (формат и как расширять), где лежат оригиналы PS2 PNG/STV/wav и как конвертировать STV (autoDecodeSTV.py), папка unused_resourses/ с сырыми медиа вне игры (PNG→webp, WAV→ogg, смысловое переименование по конвенции проекта), что коммитится в git, а что нет (RENPY_GAME/game/INSTRUCTION.md). Применять при подборе фонов/CG/спрайтов/музыки/звуков для части и при добавлении новых медиа.
 ---
 
 # assets — BGM, SE, картинки, оригиналы, git vs медиа
@@ -9,15 +9,15 @@ description: Ассеты ремастера: BGM по правилу t{K-1} и�
 
 ```text
 PS2:  [BGM bgm play=+K]   ==   events_full: set("bgm", {play = (0x03000000 +K)})
-Ren'Py:  файл game/audio/bgm/t{K-1}.ogg
+Ren'Py:  файл RENPY_GAME/game/audio/bgm/t{K-1}.ogg
 ```
 
 Пример: `[BGM bgm play=+24]` → `new_music="t23"`; `[BGM play=+19]` → `t18`.
 
-* Доказательство: `ps2_source/_diagnostics/bgm_check.txt` — правило `t(K-1)` даёт
+* Доказательство: `SOURCE/converted_resourses/text/_diagnostics/bgm_check.txt` — правило `t(K-1)` даёт
   **32 совпадения из 32** однозначных случаев; гипотезы `tK` и `t(K+1)` набирают
   лишь 14 и 11.
-* Файлов 32: `game/audio/bgm/t1.ogg` … `t32.ogg`. `t1`,`t2` практически не
+* Файлов 32: `RENPY_GAME/game/audio/bgm/t1.ogg` … `t32.ogg`. `t1`,`t2` практически не
   используются (PS2 начинается с id 3), `t32` — музыка экрана «конец главы»,
   добавленного ремастером.
 * В коде музыка задаётся **внутри** `*_fx`: `$ dissolve_fx("forest", new_music="t18")`,
@@ -29,14 +29,14 @@ Ren'Py:  файл game/audio/bgm/t{K-1}.ogg
 
 * PS2: `[SE seN play=+K]`, `K ∈ 36..95`, всего 35 разных id
   (`[SE se0 play=+63]`, `[SE se1 stop=1]`).
-* В ремастере всего **9 файлов** `game/audio/sfx/`:
+* В ремастере всего **9 файлов** `RENPY_GAME/game/audio/sfx/`:
   `blow, blow_2, close_door, door, knock_door, open_door, punch, read, take_sword`.
 * Из них в главах используются 4: `take_sword` (ch1_1), `knock_door` (ch1_3/5/8),
   `read` (ch1_8/10), `blow_2` (ch1_6).
 * Большинство PS2-SE — щелчки UI и атмосфера, **их не переносят**. Переноси только
   осмысленные (дверь, оружие, листание) и смотри, как сделано в эталоне:
   `play sound take_sword`.
-* Имя звука в `play sound` — без пути и расширения, файл должен лежать в `game/audio/sfx/`.
+* Имя звука в `play sound` — без пути и расширения, файл должен лежать в `RENPY_GAME/game/audio/sfx/`.
 
 ## 3. Картинки: `references/image_id_map.csv`
 
@@ -84,8 +84,8 @@ python tools/replace_bg_placeholders.py           # dry-run: что найден
 python tools/replace_bg_placeholders.py --apply   # внести замены
 ```
 
-Отчёт — `reports/bg_placeholders.md` (готово к замене / остаются заглушками /
-заглушки внутри `game/tl` — их `old` синхронизировать вручную). Правило проверяется
+Отчёт — `WORKFLOW/reports/bg_placeholders.md` (готово к замене / остаются заглушками /
+заглушки внутри `RENPY_GAME/game/tl` — их `old` синхронизировать вручную). Правило проверяется
 `tools/check_project.py`: **E10** — заглушка `id(K)` отсутствует в справочнике;
 **W6** — заглушка осталась, хотя имя уже заполнено; **E9** — битые/дублирующиеся
 строки CSV. Заглушка «на глазок» вместо `id(K)` — нарушение (см. AGENTS.md §9).
@@ -112,10 +112,10 @@ python tools/replace_bg_placeholders.py --apply   # внести замены
 3. Остальное — визуально: оригинал
    `D:\gameMake\ZnT-1\ZNT_TEST\PS2_GAME\OriginalFiles\decoding\unpacked\SCENEDAT.BIN\*.PNG`
    (1104 фон/CG) или `…\NORMAL.BIN\*.PNG` (335 спрайт/прочее) против
-   `game/images/bg` (65), `game/images/cg` (41), `game/images/chara` (289).
+   `RENPY_GAME/game/images/bg` (65), `RENPY_GAME/game/images/cg` (41), `RENPY_GAME/game/images/chara` (289).
 4. **Каждую новую пару записывать в справочник сразу** — иначе глава N+1 ищет одно
    и то же заново.
-5. Имена, уже объявленные в `game/definitions.rpy` (~179 инструкций `image …`) —
+5. Имена, уже объявленные в `RENPY_GAME/game/definitions.rpy` (~179 инструкций `image …`) —
    первый источник имён:
 
 ```renpy
@@ -132,7 +132,7 @@ image bg overlay = "bg/overlay.webp"
 Фактическая раскладка на момент инвентаризации:
 `bg 65`, `cg 41`, `chara 289`, `orig 1038`, `renamed 395`,
 плюс дубли `chara - копия` (289) и `renamed` (PNG-копии тех же ассетов).
-**Не создавай новых дублей**; расхождение имён фиксируй в `reports/log.md`.
+**Не создавай новых дублей**; расхождение имён фиксируй в `WORKFLOW/reports/log.md`.
 
 ## 4. Оригиналы PS2 и конвертация
 
@@ -150,8 +150,8 @@ D:\gameMake\ZnT-1\ZNT_TEST\PS2_GAME\OriginalFiles\
 * **STV → wav**: `decoding\unpacked\SOUND_ID.BIN\autoDecodeSTV.py`
   (подробности голосов — скилл `voice-workflow`).
 * Конвертация картинок: из PNG проект использует **`.webp`**
-  (`game/images/bg/*.webp`, `cg/*.webp`); если ассета нет — сначала искать в
-  `game/images/orig` (1038 PNG) и `game/images/renamed`.
+  (`RENPY_GAME/game/images/bg/*.webp`, `cg/*.webp`); если ассета нет — сначала искать в
+  `RENPY_GAME/game/images/orig` (1038 PNG) и `RENPY_GAME/game/images/renamed`.
 * Медиа-оригиналы **не в git** (внешний архив `ZNT_TEST`, вне репозитория).
 
 ### 4.1 Папка `unused_resourses/` — сырые медиа «вне игры» (PNG/WAV)
@@ -172,7 +172,7 @@ unused_resourses/
 **Порядок (на каждый файл):**
 
 1. **Опознать, что это** — не по имени файла: картинку открыть и сверить с оригиналом
-   PS2 (`…\SCENEDAT.BIN\*.PNG`, §4) и с уже используемыми `game/images/{bg,cg}/**`;
+   PS2 (`…\SCENEDAT.BIN\*.PNG`, §4) и с уже используемыми `RENPY_GAME/game/images/{bg,cg}/**`;
    звук сверить с PS2-SE (`SOUND_ID.BIN`, id 36..95, §2). Сначала убедиться, что ассета
    **уже нет** в проекте (иначе — дубль, §3.3).
 2. **Переименовать по конвенции проекта** (черновые имена не оставлять):
@@ -181,15 +181,15 @@ unused_resourses/
      `classroom_evening`, `forest_blurred`, `town_square_ruined`;
    * **cg** — `snake_case`; префикс сцены/персонажей как в проекте:
      `l_s_forest`, `ha_sick_3`, `si_wakeup_2`, `t_library_read`, `ready_to_blow_2`;
-   * **sfx** — короткое `snake_case` по смыслу, как в `game/audio/sfx/`:
+   * **sfx** — короткое `snake_case` по смыслу, как в `RENPY_GAME/game/audio/sfx/`:
      `blow`, `blow_2`, `open_door`, `take_sword`, `sympathy_up`.
 3. **Конвертировать в формат проекта** — картинки `.webp`, звук `.ogg`:
    * PNG → WebP (lossless): `cwebp in.png -lossless -o out.webp`
      (готовый скрипт `tools/media/png_to_webp.py` работает в текущей папке);
    * WAV → OGG: `ffmpeg -i in.wav -c:a libvorbis -q:a 5 out.ogg`
      (для голосов — `tools/media/audio_converter.py`, для SE — ffmpeg).
-   * Куда класть: `game/images/bg/`, `game/images/cg/`, `game/audio/sfx/`.
-4. **Зарегистрировать в `game/definitions.rpy`:**
+   * Куда класть: `RENPY_GAME/game/images/bg/`, `RENPY_GAME/game/images/cg/`, `RENPY_GAME/game/audio/sfx/`.
+4. **Зарегистрировать в `RENPY_GAME/game/definitions.rpy`:**
 
    ```renpy
    image bg royal_hallway = "bg/royal_hallway.webp"
@@ -198,7 +198,7 @@ unused_resourses/
    ```
 5. **Внести в справочники:** фон/CG — `filename` в `references/image_id_map.csv` (§3)
    и замена заглушки `id(K)` (`tools/replace_bg_placeholders.py --apply`);
-   имя SE — в список §2 этого скилла; факт — в `reports/log.md` (откуда взят,
+   имя SE — в список §2 этого скилла; факт — в `WORKFLOW/reports/log.md` (откуда взят,
    что переименовано/конвертировано).
 6. **Контроль:** `python tools/check_project.py` (E9/E10/W6), Ren'Py lint —
    новый ассет должен разрешаться (`image`/`define audio` без ошибок).
@@ -207,20 +207,20 @@ unused_resourses/
 > оригиналом/эталоном), а не «по настроению». Не доказано — `PROVISIONAL`/`???`,
 > файл не подключать (AGENTS.md §5, §9).
 
-## 5. Git vs медиа (`game/INSTRUCTION.md`)
+## 5. Git vs медиа (`RENPY_GAME/game/INSTRUCTION.md`)
 
-В git идут **скрипты**: `.rpy`, `tl/`, `references/`, `reports/`, `tools/`,
-`ps2_source/`, `dictionary.md`, `addresses.md`, `transcriptions_ja_ru.csv`.
+В git идут **скрипты**: `.rpy`, `tl/`, `references/`, `WORKFLOW/reports/`, `tools/`,
+`SOURCE/converted_resourses/text/`, `dictionary.md`, `addresses.md`, `WORKFLOW/references/transcriptions_ja_ru.csv`.
 
 **Не коммитятся** — «динамические» папки: **`audio`, `gui`, `images`, `video`**
 (и все `*.ogg`, `*.png`, `*.webp`, `*.wav`, `*.webm` — `.gitignore` это уже покрывает).
 Медиа хранятся отдельным архивом в облаке.
 
 Полное обновление игры = `git pull` + скачать архив медиа из облака и положить в
-`game/` (**старые папки предварительно удалить**).
+`RENPY_GAME/game/` (**старые папки предварительно удалить**).
 
-Новые голоса живут в `game/audio/voices/` локально и в облачном архиве:
-порция коммита `script + tl + transcriptions_ja_ru.csv + reports` — без `.ogg`.
+Новые голоса живут в `RENPY_GAME/game/audio/voices/` локально и в облачном архиве:
+порция коммита `script + tl + WORKFLOW/references/transcriptions_ja_ru.csv + reports` — без `.ogg`.
 
 ## 6. Чек-лист по ассетам перед закрытием части
 
@@ -228,10 +228,10 @@ unused_resourses/
 - [ ] Каждый `image_id` из части есть в `image_id_map.csv` (нет прогонов с недостающими
       строками — `build_image_id_map.py` дописал, E9 чист); каждый фон/CG — либо
       заполненный `filename`, либо заглушка `id(K)` (E10 чист, W6 отсутствует).
-- [ ] Перенесённые SE названы именами из `game/audio/sfx/` (или добавлены туда).
+- [ ] Перенесённые SE названы именами из `RENPY_GAME/game/audio/sfx/` (или добавлены туда).
 - [ ] Незарегистрированные ассеты отдельным разделом в отчёте части: фон/CG без
       строки в `image_id_map.csv`, BGM/SE без файла или без имени (`t{K-1}`),
       персонаж без `define` — «файла нет», даже если говорящий зарегистрирован на
       этом же шаге (правило `AGENTS.md` §5).
 - [ ] Медиа не попали в git (`git status` — без `audio/`, `images/`, `gui/`, `video/`).
-- [ ] Нет новых дублей папок/файлов в `game/images/`.
+- [ ] Нет новых дублей папок/файлов в `RENPY_GAME/game/images/`.

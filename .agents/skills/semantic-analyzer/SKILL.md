@@ -12,13 +12,13 @@ description: Смысловой анализатор (Analyzer) результа
 Ты получаешь результаты уже выполненных независимых аудиторских сессий
 (evidence-файлы `<run_id>.md`):
 
-- Независимый аудитор A — `reports/sma/ch<N>/<part>/a/<run_id>.md`
-- Независимый аудитор B — `reports/sma/ch<N>/<part>/b/<run_id>.md`
-- Pragmatic Auditor C — `reports/sma/ch<N>/<part>/c/<run_id>.md`
+- Независимый аудитор A — `WORKFLOW/reports/sma/ch<N>/<part>/a/<run_id>.md`
+- Независимый аудитор B — `WORKFLOW/reports/sma/ch<N>/<part>/b/<run_id>.md`
+- Pragmatic Auditor C — `WORKFLOW/reports/sma/ch<N>/<part>/c/<run_id>.md`
 
 и, отдельно, evidence общего pre-check пропусков:
 
-- **Omission Pre-check** — `reports/sma/ch<N>/<unit>/precheck/<run_id>.md`
+- **Omission Pre-check** — `WORKFLOW/reports/sma/ch<N>/<unit>/precheck/<run_id>.md`
   (детерминированный технический слой, запускается до аудиторских сессий).
 
 `<N>` — глава; `<unit>` — единица части: ведущие цифры имени части
@@ -63,10 +63,10 @@ Pre-check **не является голосом и не является ещё
 ## Иерархия источников (JA > EN)
 
 ```text
-JA — authoritative source of truth (источник истины): ps2_source/chapters/*.txt
-     (точные аргументы событий — ps2_source/events_full/*.txt).
-RU — text under review (проверяемый перевод): game/tl/russian/<bucket>.rpy.
-EN — reference only (справочная база сценария): game/chapters/<N>/script-*.rpy
+JA — authoritative source of truth (источник истины): SOURCE/converted_resourses/text/chapters/*.txt
+     (точные аргументы событий — SOURCE/converted_resourses/text/events_full/*.txt).
+RU — text under review (проверяемый перевод): RENPY_GAME/game/tl/russian/<bucket>.rpy.
+EN — reference only (справочная база сценария): RENPY_GAME/game/chapters/<N>/script-*.rpy
      (наш собственный текст, готового эталонного EN нет).
 ```
 
@@ -131,7 +131,7 @@ findings из разных запусков, относящихся к одно�
 
 Отдельным заданием, без findings/evidence: по каждой реплике части
 
-1. прочитай JA (`ps2_source/chapters/…`);
+1. прочитай JA (`SOURCE/converted_resourses/text/chapters/…`);
 2. прочитай текущие EN (`.rpy`) и RU (`tl/russian`) строки;
 3. прочитай контекст соседних реплик;
 4. самостоятельно установи смысл JA и смысл перевода;
@@ -330,13 +330,13 @@ analysis-файлы не изменяются.
 1. Получи целевые строки; сохрани исходный текст («before» — в analysis-отчёте).
 2. Сформируй исправленный текст («after»).
 3. Примени правку инструментами записи в сами файлы части:
-   `game/tl/russian/<bucket>.rpy` (и `game/chapters/<N>/script-*.rpy`,
+   `RENPY_GAME/game/tl/russian/<bucket>.rpy` (и `RENPY_GAME/game/chapters/<N>/script-*.rpy`,
    если правится EN-база). Перед записью — самопроверка по скиллу
    `self-review`.
 4. Выполни самопроверку изменённых строк и повторную сверку с JA;
    после правки — `python tools/check_project.py` (пары `old`/`new`,
    уникальности — по чек-листу).
-5. Внеси запись ПРАВКА в `reports/log.md` (что изменено и почему) и
+5. Внеси запись ПРАВКА в `WORKFLOW/reports/log.md` (что изменено и почему) и
    отрази `before`/`after` в analysis-отчёте.
 6. Ничего не меняй «заодно»; соседние реплики без необходимости не
    редактируй.
@@ -350,7 +350,7 @@ analysis-файлы не изменяются.
 - findings аудиторов — исторические результаты: НЕ редактируй, не удаляй и
   не переписывай файлы в `a/`, `b/` и `c/`.
 - Даже исправленный finding остаётся в истории аудита.
-- Отчёт части `reports/ch<N>/<part>.md` не является источником истины и не
+- Отчёт части `WORKFLOW/reports/ch<N>/<part>.md` не является источником истины и не
   подменяет evidence аудиторов.
 
 ## Отсутствие бесконечного цикла
@@ -448,17 +448,17 @@ links» человек должен видеть: какой фрагмент о
 Только в каталог анализа ЭТОЙ части:
 
 ```text
-reports/sma/ch<N>/<part>/analysis/<analysis_id>.md
-reports/sma/ch<N>/<part>/analysis/<phase1_id>.phase1.md
+WORKFLOW/reports/sma/ch<N>/<part>/analysis/<analysis_id>.md
+WORKFLOW/reports/sma/ch<N>/<part>/analysis/<phase1_id>.phase1.md
 ```
 
 Другие файлы не создавай и не изменяй. Каталоги части
-(`reports/sma/ch<N>/<part>/`): `a/` — evidence независимого аудитора A,
+(`WORKFLOW/reports/sma/ch<N>/<part>/`): `a/` — evidence независимого аудитора A,
 `b/` — evidence независимого аудитора B, `c/` — evidence прагматического
 аудитора C, `precheck/` — детерминированное omission-evidence (не аудитор и
 не run kind), `analysis/` — финальные результаты Analyzer и слепые выводы
 Фазы 1 (`<id>.phase1.md` — не обычные final-файлы).
 
 Итоги рассмотренных кандидатов (classification + disposition) отражаются
-также в отчёте части `reports/ch<N>/<part>.md` — по шаблону AGENTS.md, §8;
-журнальные записи ПРАВКА/СОМНЕНИЕ — дозаписью в `reports/log.md`.
+также в отчёте части `WORKFLOW/reports/ch<N>/<part>.md` — по шаблону AGENTS.md, §8;
+журнальные записи ПРАВКА/СОМНЕНИЕ — дозаписью в `WORKFLOW/reports/log.md`.

@@ -1,6 +1,6 @@
 ---
 name: tl-en-ru
-description: Перевод части: EN-база пишется прямо в .rpy из JA (готового EN нет!), JA и RU идут в game/tl/japanese и game/tl/russian (old = дословно строка сценария, new = перевод), бакеты, требование дословного old, правила game/PROMTS.md (3 варианта, «-сан», троеточие, кавычки, мысли), приоритет JA и интеграция с dictionary.md/addresses.md. Применять при написании реплик EN, при переводе на японский/русский и при сверке переводов.
+description: Перевод части: EN-база пишется прямо в .rpy из JA (готового EN нет!), JA и RU идут в RENPY_GAME/game/tl/japanese и RENPY_GAME/game/tl/russian (old = дословно строка сценария, new = перевод), бакеты, требование дословного old, правила RENPY_GAME/game/PROMTS.md (3 варианта, «-сан», троеточие, кавычки, мысли), приоритет JA и интеграция с dictionary.md/addresses.md. Применять при написании реплик EN, при переводе на японский/русский и при сверке переводов.
 ---
 
 # tl-en-ru — перевод: EN-база в сценарий, JA/RU в `tl/`
@@ -8,9 +8,9 @@ description: Перевод части: EN-база пишется прямо в
 ## 1. Языки и куда что пишется
 
 ```text
-JA = канон смысла          ps2_source/chapters/*.txt
-EN = базовый язык ремастера  → ПИШЕМ МЫ из JA в game/chapters/<N>/script-ch<N>_<M>.rpy
-RU = перевод               → ПИШЕМ МЫ из JA в game/tl/russian/*
+JA = канон смысла          SOURCE/converted_resourses/text/chapters/*.txt
+EN = базовый язык ремастера  → ПИШЕМ МЫ из JA в RENPY_GAME/game/chapters/<N>/script-ch<N>_<M>.rpy
+RU = перевод               → ПИШЕМ МЫ из JA в RENPY_GAME/game/tl/russian/*
 ```
 
 **Готового английского перевода в источнике нет.** EN — не «чужой эталонный перевод»,
@@ -19,16 +19,16 @@ RU = перевод               → ПИШЕМ МЫ из JA в game/tl/russian
 * смысл проверяется по парам **JA → EN** и **JA → RU**;
 * **JA > EN** и **JA > RU** при любом конфликте;
 * расхождение EN ↔ RU **не решается молча**: если обе формы проходят по JA, но
-  трактуются по-разному → флаг `RECONCILE` в `reports/log.md`; если по JA одна из
+  трактуются по-разному → флаг `RECONCILE` в `WORKFLOW/reports/log.md`; если по JA одна из
   форм неверна — правится эта форма;
 * совпадение RU с EN само по себе **не доказательство** (доказательство — JA).
 
 Тройка файлов каждой части (меняются синхронно):
 
 ```text
-game/chapters/<N>/script-ch<N>_<M>.rpy    EN-текст, voice, *_fx, menu, jump   (база)
-game/tl/japanese/<bucket>.rpy             translate japanese strings:  old "EN" / new "JA"
-game/tl/russian/<bucket>.rpy              translate russian strings:   old "EN" / new "RU"
+RENPY_GAME/game/chapters/<N>/script-ch<N>_<M>.rpy    EN-текст, voice, *_fx, menu, jump   (база)
+RENPY_GAME/game/tl/japanese/<bucket>.rpy             translate japanese strings:  old "EN" / new "JA"
+RENPY_GAME/game/tl/russian/<bucket>.rpy              translate russian strings:   old "EN" / new "RU"
 ```
 
 ## 2. Бакеты `tl/<язык>/` (плоские, на весь проект)
@@ -50,12 +50,12 @@ game/tl/russian/<bucket>.rpy              translate russian strings:   old "EN" 
 ## 3. Формат записи
 
 ```renpy
-# game/tl/japanese/dialogs.rpy
+# RENPY_GAME/game/tl/japanese/dialogs.rpy
 translate japanese strings:
     old "Where did the explosion happen?"
     new "どこで爆発だ！"
 
-# game/tl/russian/dialogs.rpy
+# RENPY_GAME/game/tl/russian/dialogs.rpy
 translate russian strings:
     old "Where did the explosion happen?"
     new "Где произошёл взрыв?"
@@ -77,14 +77,14 @@ translate russian strings:
 записана с дефисом вместо `—` и без акцентов: `Francoise` против `Françoise`) — это
 **W1**-кандидаты; чинятся на стороне `tl`.
 
-## 4. Правила перевода (`game/PROMTS.md`, обязательны)
+## 4. Правила перевода (`RENPY_GAME/game/PROMTS.md`, обязательны)
 
 1. **3 варианта перевода**, явно указать, какой самый точный, какой больше подходит
    по смыслу, и **почему**. Стараться соблюдать оригинал, не своевольничать.
 2. Сравнивать новые строки с уже переведёнными в рамках контекста (перевод идёт
    линейно и построчно).
 3. Если в контексте обнаружена **некорректно переведённая старая строка** — указать
-   и предложить исправление (с записью в `reports/log.md`).
+   и предложить исправление (с записью в `WORKFLOW/reports/log.md`).
 4. Обращения **«-сан» и прочие сохранять**, если они есть (плюс `dictionary.md` /
    `addresses.md`).
 5. Много точек `......` → заменять на троеточие `…`.
@@ -111,7 +111,7 @@ translate russian strings:
 
 ## 5. Японский (`tl/japanese`, `new` — канон)
 
-* брать **дословно** из `ps2_source/chapters/*.txt`;
+* брать **дословно** из `SOURCE/converted_resourses/text/chapters/*.txt`;
 * **склеивать** физические переносы реплики в одну строку:
   `は、大通りに面した通りで数回、` + `爆薬による爆発が確認されています。` →
   `new "は、大通りに面した通りで数回、爆薬による爆発が確認されています。"`;
@@ -119,7 +119,7 @@ translate russian strings:
 * не «улучшать» JA: это канон, а не черновик;
 * **правка существующего JA запрещена** (решение пользователя 2026-10-16): расхождение
   `new` с `ps2_source` (например, флаг `MISMATCH_JA` из `tools/ch3_align.py`) — сигнал
-  в `reports/log.md` (`RECONCILE`/`???`), а **не** основание редактировать японскую
+  в `WORKFLOW/reports/log.md` (`RECONCILE`/`???`), а **не** основание редактировать японскую
   строку. JA правится только по явному решению пользователя.
 
 ## 6. Словари и обращения — обязательная сверка
@@ -129,7 +129,7 @@ translate russian strings:
   термина, а не механическая замена.
 * **Форма обращения** — `addresses.md` (скилл `forms-of-address`): используется
   **уже установленная** форма; новое обращение из воздуха не создаётся.
-* Новый термин, не подтверждённый словарём → `PROVISIONAL` в `reports/log.md`
+* Новый термин, не подтверждённый словарём → `PROVISIONAL` в `WORKFLOW/reports/log.md`
   (не записывать в `dictionary.md` как канон), см. `project-constraints`.
 * Словари дописываются **добавлением**; правка уже утверждённого — через журнал.
 
@@ -141,9 +141,9 @@ translate russian strings:
 3. Прогнать `python tools/check_project.py`: E4/E5 (нет `old` в одном из языков),
    E6 (пустой `new`), E8 (не тот язык), W1 (протухший `old`).
 4. Смысловые аудиты: `pragmatic-audit` (C — речевой акт, подтекст, сила реплики;
-   evidence → `reports/sma/ch<N>/<part>/c/<run_id>.md`), затем `semantic-analyzer`
+   evidence → `WORKFLOW/reports/sma/ch<N>/<part>/c/<run_id>.md`), затем `semantic-analyzer`
    (Фаза 1 blind → Фаза 2 evidence review; решения →
-   `reports/sma/ch<N>/<part>/analysis/`; обрабатывает также возможный evidence
+   `WORKFLOW/reports/sma/ch<N>/<part>/analysis/`; обрабатывает также возможный evidence
    от внешних аудиторов A/B и determ. pre-check из `precheck/`). Схема JA → EN и
    JA → RU сверяется по правилам §5 (жизненный цикл сигнала: self-review, модальность,
    не выдумывать доказательство). Слои независимы.

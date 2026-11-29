@@ -6,8 +6,8 @@ description: Соответствие PS2 → Ren'Py для ремастера: 
 # renpy-remaster-api — соответствие PS2 → Ren'Py
 
 Скилл отвечает на вопрос «какой оператор Ren'Py соответствует этому событию PS2
-и как его подписать». Эталоны — `game/chapters/0/script-ch0.rpy` и
-`game/chapters/1/script-ch1_*.rpy`; **архитектурно они не переписываются**
+и как его подписать». Эталоны — `RENPY_GAME/game/chapters/0/script-ch0.rpy` и
+`RENPY_GAME/game/chapters/1/script-ch1_*.rpy`; **архитектурно они не переписываются**
 (`AGENTS.md` §1, `project-constraints`).
 
 ## 1. Машиночитаемая таблица — `references/ps2_to_renpy.csv`
@@ -45,7 +45,7 @@ id,источник_chapters,источник_events_full,renpy,статус,п�
 | 23 | `[MOVIE movie(N)]` | **не реализовано** → пропустить, пометка в отчёте части |
 | 24 | `[COFFEE]` | `$ pause(1.0)` |
 
-## 2. Сигнатуры (по коду `game/scripts/features/`, проверено чтением)
+## 2. Сигнатуры (по коду `RENPY_GAME/game/scripts/features/`, проверено чтением)
 
 ```python
 # sf_effect.rpy
@@ -109,7 +109,7 @@ call overlay_screen("overlay", "Chapter One: \"Louise of Zero\"", isUseBlur=Fals
 `True`), поэтому спрайты исчезают сами. У `dissolve` `hide=False` — спрайты останутся
 поверх картинки. Дальнейшие CG этой же серии можно показывать `dissolve_fx` (спрайтов на
 экране уже нет). В источнике такие первые CG — fade, не crossfade.
-Пример: `game/chapters/2/script-ch2_3.rpy` стр. 43 и 186.
+Пример: `RENPY_GAME/game/chapters/2/script-ch2_3.rpy` стр. 43 и 186.
 
 ### `from _call_overlay_screen_K` — уникальность
 
@@ -117,7 +117,7 @@ call overlay_screen("overlay", "Chapter One: \"Louise of Zero\"", isUseBlur=Fals
   дубликат падает при компиляции (проверяется как **E2** в `tools/check_project.py`).
 * Заняты `1…6` (`_call_overlay_screen`, `_1`, `_2`, `_3` в `script-ch0.rpy`;
   `_4`, `_5` в `script-ch1_1.rpy`; `_6` в `script-ch1_2.rpy`) → **следующий свободный — 7**.
-  Точный текущий максимум всегда смотри в отчёте `reports/check_project.md`
+  Точный текущий максимум всегда смотри в отчёте `WORKFLOW/reports/check_project.md`
   (`overlay K: max=… next_free=…`).
 * Есть старые вызовы вида `from _call_overlay_screen_battle_0` и `from _call_intro_1` —
   их regex E2 не ловит; **новые формы не плоди**, используй строго `_call_overlay_screen_<число>`.
@@ -157,7 +157,7 @@ jump ch1_9
 ## 3. Именование (принятый стандарт, не изобретать)
 
 ```text
-файлы      game/chapters/<N>/script-ch<N>_1.rpy, script-ch<N>_2.rpy, …
+файлы      RENPY_GAME/game/chapters/<N>/script-ch<N>_1.rpy, script-ch<N>_2.rpy, …
            (пролог — script-ch0.rpy)
 лейблы     ch<N> — часть 1; ch<N>_2, ch<N>_3, … — остальные
 локации    <loc>_ch<N>_<M>   si_room_ch1_3, hallway_ch1_8, library_ch1_8,
@@ -178,8 +178,8 @@ jump ch1_9
 | `waitAction`, `waitSEStop`, `waitLoad`, `sync`, `create`, `setZoom`, `setRotate`, `setAffineOrigin`, `swapLayers`, `screenShow`, `msgon/msgoff`, `beginSkip/endSkip` | не переносятся; одна строка в отчёте части (чтобы не пересматриваться на каждой главе) |
 | `movie(N)` (`[MOVIE movie(N)]`) | **не реализовано** → пропустить, пометка `MOVIE not ported` в отчёте части, если видеофайл не добавлен (есть только `renpy.movie_cutscene("video/intro.webm")` в `script.rpy`) |
 | `coffee()` (`[COFFEE]`) | `$ pause(1.0)`; сигнатуру не изобретать |
-| `item(...)` | `game/scripts/features/inventory.rpy` — сверить покрытие перед главой (статус `CHECK`) |
-| `battle*`, `battleInit`, `battleEnemy` | `game/scripts/battle/*` — сверить покрытие перед главой (статус `CHECK`) |
+| `item(...)` | `RENPY_GAME/game/scripts/features/inventory.rpy` — сверить покрытие перед главой (статус `CHECK`) |
+| `battle*`, `battleInit`, `battleEnemy` | `RENPY_GAME/game/scripts/battle/*` — сверить покрытие перед главой (статус `CHECK`) |
 | `[LAYER white …]` | вспышка → `flash_fx`; `[LAYER lay0 …]` (994 вызова) → `flash_fx`/переход по образцу эталона; точечные `x=/y=/setPos/setOpacity/setLevel` не копируются |
 | `[TRANS trans("crossfade", N)]` | встроен в `*_fx(duration=N/1000)`; других переходов в игре нет |
 | `[SE seN play=+K]` | `play sound <имя>` — точечно, см. скилл `assets` |
@@ -203,7 +203,7 @@ jump ch1_9
 из набора шести героинь (`sympathy_characters`): `louise` (по умолчанию), `haruna`,
 `siesta`, `kirche`, `tabitha`, `henrietta`; диапазон −100…+100.
 
-**Говорящие → код символа** (`game/characters.rpy`): サイト→`s`, ルイズ→`l`, キュルケ→`k`,
+**Говорящие → код символа** (`RENPY_GAME/game/characters.rpy`): サイト→`s`, ルイズ→`l`, キュルケ→`k`,
 タバサ→`t`, コルベール→`c`, アンリエッタ→`h`, シエスタ→`si`, ハルナ→`ha`, ギーシュ→`g`,
 デルフリンガー→`d`, オスマン→`o`, モンモランシー→`m`, мысли/`null`/`（…）`→`th`,
 ???-до-узнавания→`unk`, `unk_ha`, `unk_k`; NPC: 兵士Ａ/Ｂ→`soldier`, 将校→`commander`,
@@ -212,12 +212,12 @@ jump ch1_9
 
 ## 7. Порядок действий при портировании события
 
-1. Найти событие в `ps2_source/chapters/`, уточнить аргументы в `events_full/`.
+1. Найти событие в `SOURCE/converted_resourses/text/chapters/`, уточнить аргументы в `events_full/`.
 2. Свериться со строкой `references/ps2_to_renpy.csv` (статус → можно/точечно/нельзя).
 3. **Сверить развилку с `references/routes.md`**: есть ли у этой сцены меню/условие,
    какое именно условие (`== 100`, `zero_route`, `*_visited`), какие суммы симпатии на
    ветках и какой целевой лейбл — по §5 (портировано) или §6/§7 (инвентарь источника).
-   Расхождение порта со справочником → запись в `reports/log.md`; правки самого
+   Расхождение порта со справочником → запись в `WORKFLOW/reports/log.md`; правки самого
    справочника — той же порцией (он производный, канон — JA).
 4. Взять сигнатуру из §2 этого скилла, имя ассета — из `references/image_id_map.csv`
    (`python tools/build_image_id_map.py` обновляет справочник), BGM — только `t{K-1}`.

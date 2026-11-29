@@ -11,19 +11,19 @@ description: Правила сохранения результата — еди
 Промежуточных каталогов и скриптов сохранения в проекте больше **нет**:
 `output/`, `translates/`, `merged/`, `scripts/save_block.py`,
 `scripts/update_merged.py`, `scripts/fix_block.py` — не ищи их и не создавай
-по привычке. Источник JA (`ps2_source/`) — только для чтения.
+по привычке. Источник JA (`SOURCE/converted_resourses/text/`) — только для чтения.
 
 **Сохранение прогресса ≠ git-коммит** (см. «Git» в конце файла).
 
 ## Что входит в порцию
 
 ```text
-game/chapters/<N>/script-ch<N>_<M>.rpy   ← EN-строки + voice, *_fx, menu, jump (база)
-game/tl/japanese/<bucket>.rpy            ← translate japanese strings: old "EN" / new "JA"
-game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN" / new "RU"
-transcriptions_ja_ru.csv                 ← если в порции работали голоса
-reports/ch<N>/<part>.md                  ← отчёт части
-reports/log.md                           ← дозапись решений/сомнений (не переписывание)
+RENPY_GAME/game/chapters/<N>/script-ch<N>_<M>.rpy   ← EN-строки + voice, *_fx, menu, jump (база)
+RENPY_GAME/game/tl/japanese/<bucket>.rpy            ← translate japanese strings: old "EN" / new "JA"
+RENPY_GAME/game/tl/russian/<bucket>.rpy             ← translate russian strings:  old "EN" / new "RU"
+WORKFLOW/references/transcriptions_ja_ru.csv                 ← если в порции работали голоса
+WORKFLOW/reports/ch<N>/<part>.md                  ← отчёт части
+WORKFLOW/reports/log.md                           ← дозапись решений/сомнений (не переписывание)
 ```
 
 Бакеты `tl/` плоские: `dialogs`, `thoughs`, `choises`, `common`, `overlays`,
@@ -43,11 +43,11 @@ reports/log.md                           ← дозапись решений/с�
    `tl/russian` (все три — одной порцией, без «допишу потом»).
 3. **Контроль записи**: перечитай каждый записанный файл (см. ниже).
 4. **Журнал**: сомнения, удаления, `PROVISIONAL`, `???` — дозаписью в
-   `reports/log.md` в этот же момент, а не «потом».
+   `WORKFLOW/reports/log.md` в этот же момент, а не «потом».
 5. **Проверки**: `python tools/check_project.py` → `RESULT: OK`
-   (итог — `reports/check_project.md`), закрытие чек-листа
+   (итог — `WORKFLOW/reports/check_project.md`), закрытие чек-листа
    `project-checks`.
-6. **Отчёт части**: `reports/ch<N>/<part>.md` по шаблону AGENTS.md, §8.
+6. **Отчёт части**: `WORKFLOW/reports/ch<N>/<part>.md` по шаблону AGENTS.md, §8.
 
 ## Прямая запись
 
@@ -88,20 +88,20 @@ reports/log.md                           ← дозапись решений/с�
 
 ## Что никогда не переписывается
 
-* `ps2_source/**` — канон JA, только чтение.
+* `SOURCE/converted_resourses/text/**` — канон JA, только чтение.
 * Работающая архитектура эталонных глав 0 и 1 (цепочки `jump`, имена
   `voice`, `*_fx`, `menu`): текстовые правки возможны только с записью в
-  `reports/log.md` и прогоном `tools/check_project.py` (AGENTS.md, §1).
+  `WORKFLOW/reports/log.md` и прогоном `tools/check_project.py` (AGENTS.md, §1).
 * Ранее сохранённые порции частей — без явной команды пользователя не
   переписываются; работа — добавлением.
-* Evidence-файлы `reports/sma/**/{a,b,c,precheck,analysis}/` — история
+* Evidence-файлы `WORKFLOW/reports/sma/**/{a,b,c,precheck,analysis}/` — история
   аудита, не редактируются и не удаляются.
-* `reports/log.md` — **только дозапись**; журнал не переписывается и не
+* `WORKFLOW/reports/log.md` — **только дозапись**; журнал не переписывается и не
   сокращается.
 * `dictionary.md`, `addresses.md` — строки добавляются, чужие записи не
   переписываются и не удаляются.
 * **Молча ничего не удаляется.** Любое удаление/сокращение/расхождение
-  JA ↔ EN ↔ RU — запись в `reports/log.md` и пометка `???` в отчёте части,
+  JA ↔ EN ↔ RU — запись в `WORKFLOW/reports/log.md` и пометка `???` в отчёте части,
   если нужно решение человека.
 
 ## Восстановление после сбоя
@@ -119,7 +119,7 @@ reports/log.md                           ← дозапись решений/с�
 
 Неподтверждённые решения (новый термин, рабочая форма обращения, спорное
 место) **не блокируют** сохранение порции: записывай выбранную форму,
-внеси запись в `reports/log.md` с пометкой `PROVISIONAL` и перечнем мест
+внеси запись в `WORKFLOW/reports/log.md` с пометкой `PROVISIONAL` и перечнем мест
 использования, укажи в отчёте части. UNCERTAINTY ≠ STOP, PROVISIONAL ≠
 CANONICAL, PROVISIONAL ≠ WAIT. Места, требующие решения человека, —
 пометка `???` в отчёте части + запись в журнал; текст при этом сохраняется
@@ -139,5 +139,5 @@ commit` выполняется **только после явного подтв
   разрешены.
 * Медиа (`audio`, `gui`, `images`, `video`, все `*.ogg/*.png/*.webp/*.wav/
   *.webm`) в git не входят — это `.gitignore`; новые голоса живут в
-  `game/audio/voices/` локально и в облачном архиве (AGENTS.md, §5,
+  `RENPY_GAME/game/audio/voices/` локально и в облачном архиве (AGENTS.md, §5,
   «Git vs медиа»).

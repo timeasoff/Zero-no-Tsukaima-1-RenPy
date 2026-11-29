@@ -1,18 +1,18 @@
 ---
 name: ps2-source
-description: Разбор источника JA — ps2_source/chapters/*.txt и ps2_source/events_full/*.txt. Применять при чтении канона PS2, определении границ главы, составлении плана портирования, разрезании главы на части, разборе реплик/событий/веток, а также при любых вопросах «что именно сказано в источнике» и «какой вызов стоит в PS2».
+description: Разбор источника JA — SOURCE/converted_resourses/text/chapters/*.txt и SOURCE/converted_resourses/text/events_full/*.txt. Применять при чтении канона PS2, определении границ главы, составлении плана портирования, разрезании главы на части, разборе реплик/событий/веток, а также при любых вопросах «что именно сказано в источнике» и «какой вызов стоит в PS2».
 ---
 
 # ps2-source — чтение и разбор источника PS2
 
 JA — **канон смысла** (`AGENTS.md` §1). Этот скилл описывает, как канон лежит в
-`ps2_source/`, как его правильно читать и как резать главу на части. Он ничего
+`SOURCE/converted_resourses/text/`, как его правильно читать и как резать главу на части. Он ничего
 не меняет в проекте — только читает источник.
 
-## 1. Карта `ps2_source/`
+## 1. Карта `SOURCE/converted_resourses/text/`
 
 ```text
-ps2_source/
+SOURCE/converted_resourses/text/
   chapters/chapter_NN_<яп>.txt        32 файла — ЧИТАЕМЫЙ вид, порядок источника  ★ основной вход
   events_full/chapter_NN_<яп>.txt     32 файла — ВСЕ вызовы с сырыми аргументами  ★ точный вход
   scripts/SCENE_%04d.txt              1920 файлов, сырой CP932 (контекст if/for/while)
@@ -25,7 +25,7 @@ ps2_source/
                                       voice_scene_map.json, final_verify.txt, …
 ```
 
-Кодировка: исходники — **Squirrel, Shift-JIS (CP932)**; `ps2_source/*.txt` — уже
+Кодировка: исходники — **Squirrel, Shift-JIS (CP932)**; `SOURCE/converted_resourses/text/*.txt` — уже
 декодированный UTF-8. Происхождение данных и метод восстановления — `EXTRACTION_METHOD.md`.
 
 **Два входа работают в паре:** `chapters/` даёт порядок и читаемость, `events_full/`
@@ -40,14 +40,14 @@ ps2_source/
 | скрипт | что даёт |
 |---|---|
 | `crosswalk.py` | главный: `.rpy` ↔ сцены PS2, `jump/call`, инвентарь `*_fx`, структура PS2 внутри сцен, `voice` → сцена → PS2-id → JA. **Расширяй** его после добавления новых `.rpy` |
-| `resource_probe.py` | id BGM/SE/картинок, где используются какие `tN` и `play sound`, раскладка `game/images`, `image`-инструкции |
+| `resource_probe.py` | id BGM/SE/картинок, где используются какие `tN` и `play sound`, раскладка `RENPY_GAME/game/images`, `image`-инструкции |
 | `resource_probe2.py` | значения `level`, слои `set()`, `dir`, `trans()` |
 | `bgm_check.py` | доказательство правила BGM `t{K-1}` |
-| `voice_csv_index.py` | сверка `transcriptions_ja_ru.csv` с PS2-голосами («дырки» = портированные) |
+| `voice_csv_index.py` | сверка `WORKFLOW/references/transcriptions_ja_ru.csv` с PS2-голосами («дырки» = портированные) |
 | `line_grammar.py` | все формы строк `chapters/*.txt` + словарь говорящих |
 | `extract_final.py`, `verify_final.py` | регенерация и проверка самой выборки (`verify ok=True`) |
 
-Ключевые отчёты уже скопированы в `ps2_source/_diagnostics/`: `crosswalk.txt|json`,
+Ключевые отчёты уже скопированы в `SOURCE/converted_resourses/text/_diagnostics/`: `crosswalk.txt|json`,
 `scene_label_crosswalk.txt|json`, `voice_scene_map.json`, `chapter_line_grammar.txt`,
 `resource_map.txt`, `resource_map2.txt`, `bgm_check.txt`, `voice_csv_index.txt`,
 `voice_csv_status.txt`, `scene_graph.txt|json`, `correspondence.txt`, `final_verify.txt`.
@@ -84,10 +84,10 @@ extra scenes: 1009..1255  (56)
 * тег `[voice N]` стоит **только на последней физической строке** реплики и является
   признаком её конца;
 * мысли всегда обёрнуты в полные скобки `（ … ）` — в EN/RU они рисуются окном `th`
-  и скобок не требуют (`game/PROMTS.md` п.8);
+  и скобок не требуют (`RENPY_GAME/game/PROMTS.md` п.8);
 * говорящий `null` (104 реплики) — безымянный нарратив/мысли;
 * **одна реплика источника = одна строка EN-строки сценария**; переносы склеиваются
-  в одну, содержание не меняется (пример склейки — `game/tl/japanese/dialogs.rpy`
+  в одну, содержание не меняется (пример склейки — `RENPY_GAME/game/tl/japanese/dialogs.rpy`
   `new "は、大通りに面した通りで数回、爆薬による爆発が確認されています。"`).
 
 ### 2.2 Скобочные события (с префиксом два пробела)
@@ -202,16 +202,16 @@ VIBRATE CREATE SYNC MENU MENUINIT TNDL MAPDEST MOVE MOVEINIT COFFEE SKIP RESETSE
 
 `chapter_00` (сцены 0–4, 1861–1869, 1915–1920 — движок, меню, галерея)
 **не портируется**: там лежат `selectItem(…, (zero_route=N))`, которые в ремастере
-заменяет `game/chapters/attention.rpy` + `game/remark/`.
+заменяет `RENPY_GAME/game/chapters/attention.rpy` + `RENPY_GAME/game/remark/`.
 
 Числа глав: 32 файла, 1920 сцен, 17 282 реплики, 1 299 переходов `GOTO`,
 1 092 выбора `CHOICE`, 273 `LIKE`, 70 `DATE`, 77 `COFFEE`, 14 `MOVIE`.
 
 ## 6. Порядок обхода главы
 
-1. Прочитать **всю** `ps2_source/chapters/chapter_NN_*.txt` целиком — это границы главы.
+1. Прочитать **всю** `SOURCE/converted_resourses/text/chapters/chapter_NN_*.txt` целиком — это границы главы.
    Строка `extra scenes: …` границей главы **не** является (см. §8).
-2. Прочитать `ps2_source/events_full/` той же главы — точные `set/next/selectItem/
+2. Прочитать `SOURCE/converted_resourses/text/events_full/` той же главы — точные `set/next/selectItem/
    dateItem/moveItem/like`.
 3. Выписать структуру: локации (`[BG stage image=…]` после завершённых блоков),
    `→ next scene`, ветки `【選択肢】/【デート】/【移動】`, ветки в `extra scenes:`.
@@ -237,7 +237,7 @@ VIBRATE CREATE SYNC MENU MENUINIT TNDL MAPDEST MOVE MOVEINIT COFFEE SKIP RESETSE
 Именование (фиксировано, не изобретать):
 
 ```text
-файлы   game/chapters/<N>/script-ch<N>_1.rpy, script-ch<N>_2.rpy, …
+файлы   RENPY_GAME/game/chapters/<N>/script-ch<N>_1.rpy, script-ch<N>_2.rpy, …
 лейблы  ch<N> (часть 1), ch<N>_2, ch<N>_3, …
 локации <loc>_ch<N>_<M>          (si_room_ch1_3, hallway_ch1_8, library_ch1_8)
 конец   jump ch<N>_<M+1>          (конец главы — jump attention)
@@ -249,9 +249,9 @@ VIBRATE CREATE SYNC MENU MENUINIT TNDL MAPDEST MOVE MOVEINIT COFFEE SKIP RESETSE
   главе back-trace'ом (свидания и ветки, предложенные этой главой).
 * Реплики из таких сцен портируются **в той же части**, где встретились, **своим
   лейблом внутри неё** — образец: `date_louise_1`, `date_siesta_1` … в
-  `game/chapters/1/script-ch1_10.rpy`.
+  `RENPY_GAME/game/chapters/1/script-ch1_10.rpy`.
 * `chapter_90` / `chapter_91` (сцены 1533–1860, тундэре/дэре) — отдельная папка
-  `game/chapters/extra/` (`sp_l1.rpy` уже частично); в PS2 они вызываются вычислением
+  `RENPY_GAME/game/chapters/extra/` (`sp_l1.rpy` уже частично); в PS2 они вызываются вычислением
   `(tun ? tnEventId : dlEventId) + 2 + no*3 + event[no]` из `getTunDeleScene()`,
   статических ссылок на них нет; таблица `dlEventId/tnEventId → label` ведётся
   в `references/` по мере появления.

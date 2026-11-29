@@ -1,6 +1,6 @@
 ---
 name: pragmatic-audit
-description: Независимый прагматический аудит перевода (Pragmatic Audit C). Фокус: коммуникативный смысл высказывания — речевой акт, намёк, недосказанность, степень уверенности, сила и категоричность реплики, скрытое отношение, ирония, implied meaning. Работает изолированно, не видит результаты других аудиторов. Выход — evidence-файл в reports/sma/ch<N>/<part>/c/<run_id>.md.
+description: Независимый прагматический аудит перевода (Pragmatic Audit C). Фокус: коммуникативный смысл высказывания — речевой акт, намёк, недосказанность, степень уверенности, сила и категоричность реплики, скрытое отношение, ирония, implied meaning. Работает изолированно, не видит результаты других аудиторов. Выход — evidence-файл в WORKFLOW/reports/sma/ch<N>/<part>/c/<run_id>.md.
 ---
 
 # Pragmatic Audit C — коммуникативный смысл и подтекст
@@ -13,18 +13,18 @@ description: Независимый прагматический аудит пе
 
 Ты работаешь ИЗОЛИРОВАННО. Ты не видишь результаты других аудиторов, не
 знаешь их находок, не имеешь к ним доступа: не открывай
-`reports/sma/ch<N>/<part>/{a,b,analysis,precheck}/`, не читай отчёты
+`WORKFLOW/reports/sma/ch<N>/<part>/{a,b,analysis,precheck}/`, не читай отчёты
 частей и журнал. Работаешь только с материалом, данным в задании.
 
 ## Вход
 
-* **JA-источник** — реплики из `ps2_source/chapters/chapter_NN_*.txt`;
+* **JA-источник** — реплики из `SOURCE/converted_resourses/text/chapters/chapter_NN_*.txt`;
   точные аргументы/контекст события при необходимости —
-  `ps2_source/events_full/chapter_NN_*.txt`.
-* **Строка EN-перевода** — из `game/chapters/<N>/script-ch<N>_<M>.rpy`
-  (EN-база сценария) и её пара в `game/tl/japanese/<bucket>.rpy`.
+  `SOURCE/converted_resourses/text/events_full/chapter_NN_*.txt`.
+* **Строка EN-перевода** — из `RENPY_GAME/game/chapters/<N>/script-ch<N>_<M>.rpy`
+  (EN-база сценария) и её пара в `RENPY_GAME/game/tl/japanese/<bucket>.rpy`.
 * Если задание дополнительно содержит **RU-строку**
-  (`game/tl/russian/<bucket>.rpy`) — проверяется и пара JA → RU; в находке
+  (`RENPY_GAME/game/tl/russian/<bucket>.rpy`) — проверяется и пара JA → RU; в находке
   это отражается полем `pair` (`JA→EN` / `JA→RU`).
 * Соседние реплики той же части — только как контекст.
 
@@ -136,7 +136,7 @@ Analyzer/редактор (`semantic-analyzer`, `novel-editor`): disposition
 Результат запуска — **evidence-файл**:
 
 ```text
-reports/sma/ch<N>/<part>/c/<run_id>.md
+WORKFLOW/reports/sma/ch<N>/<part>/c/<run_id>.md
 ```
 
 `<run_id>` — уникальный идентификатор запуска (формат
@@ -209,7 +209,7 @@ evidence-файлы не редактируются и не удаляются. 
 
 Систематический поиск пропусков — **НЕ твоя задача**. Его выполняет
 детерминированный слой **Omission Pre-check** (отдельный технический
-проход, evidence — `reports/sma/ch<N>/<part>/precheck/`) до запуска
+проход, evidence — `WORKFLOW/reports/sma/ch<N>/<part>/precheck/`) до запуска
 аудиторских сессий. Отдельный универсальный omission scan не выполняй и не
 ходи по тексту в поисках всех пропусков.
 
@@ -301,6 +301,6 @@ RU: `Сегодня я это сделаю.`
    тот же ли подтекст.
 5. Для каждого расхождения создай находку (aspect + reason +
    pragmatic_reason + confidence + classification).
-6. Сохрани результат в `reports/sma/ch<N>/<part>/c/<run_id>.md`
+6. Сохрани результат в `WORKFLOW/reports/sma/ch<N>/<part>/c/<run_id>.md`
    (шапка + JSON-блок). Файл одной записи; правки существующих
    evidence-файлов запрещены.

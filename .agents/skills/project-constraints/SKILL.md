@@ -12,16 +12,16 @@ description: Ограничения проекта при любой работ�
 ## 1. Языки: JA — канон
 
 ```text
-JA = истина смысла        ps2_source/chapters/*.txt
-EN = база ремастера       пишем мы, лежит в game/chapters/**/script-*.rpy
-RU = перевод              пишем мы, лежит в game/tl/russian/**
+JA = истина смысла        SOURCE/converted_resourses/text/chapters/*.txt
+EN = база ремастера       пишем мы, лежит в RENPY_GAME/game/chapters/**/script-*.rpy
+RU = перевод              пишем мы, лежит в RENPY_GAME/game/tl/russian/**
 ```
 
 * **JA > EN** и **JA > RU** при любом конфликте.
 * Ни EN, ни RU никогда не доказательство исходного смысла — в том числе текст,
   написанный этой же сессией.
 * Расхождение EN ↔ RU не решается молча: обе формы проходят по JA → флаг
-  `RECONCILE` в `reports/log.md`; по JA одна неверна → правится эта форма.
+  `RECONCILE` в `WORKFLOW/reports/log.md`; по JA одна неверна → правится эта форма.
 * **Модальность неприкосновенна**: вопрос, сомнение, предположение, возможность,
   необходимость, категоричность, степень эмоции не усиливаются и не ослабляются
   ради «естественности».
@@ -33,10 +33,10 @@ RU = перевод              пишем мы, лежит в game/tl/russian/
 
 ## 2. Эталоны и «не переписывать без нужды»
 
-* `game/chapters/0/` и `game/chapters/1/` — **эталон механики**: цепочка `jump`,
+* `RENPY_GAME/game/chapters/0/` и `RENPY_GAME/game/chapters/1/` — **эталон механики**: цепочка `jump`,
   имена `voice`, `*_fx`, `menu`/`*_choice`, `overlay_screen`, симпатия, бакеты `tl`.
   Архитектурно они **не переписываются**. Текстовые правки допустимы (ошибка
-  перевода — тоже ошибка), но только с записью в `reports/log.md` и прогоном
+  перевода — тоже ошибка), но только с записью в `WORKFLOW/reports/log.md` и прогоном
   `tools/check_project.py`.
 * **Существующее не переписывается без нужды.** Работа — добавлением: новые главы и
   строки, новые вызовы, новые записи справочников. Архитектурная правка работающего
@@ -65,7 +65,7 @@ DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE → EDIT → RECHECK 
   «находка → исправлено» без classification/investigation/disposition **запрещён**;
   объединение нескольких кандидатов — только с явным перечислением всех.
 * Отчёт различает **detection ≠ classification ≠ investigation ≠ disposition**.
-* **Все отклонения от источника фиксируются** в `reports/log.md` (удаления,
+* **Все отклонения от источника фиксируются** в `WORKFLOW/reports/log.md` (удаления,
   сокращения, расхождения JA ↔ EN ↔ RU, сомнения). Молча ничего не удаляется.
 * Места, требующие решения человека, — пометка `???` в отчёте части + запись в журнал.
 
@@ -85,7 +85,7 @@ DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE → EDIT → RECHECK 
   `PROVISIONAL → REJECTED → заменить все места использования`.
   Каждый новый PROVISIONAL-термин указывается в отчёте части.
 * **PROVISIONAL ≠ WAIT**: подтверждения не ждут. Отложенные вопросы — статус
-  `OPEN`/`DEFERRED` в `reports/log.md`, считаются **не решёнными** и разбираются
+  `OPEN`/`DEFERRED` в `WORKFLOW/reports/log.md`, считаются **не решёнными** и разбираются
   отдельным проходом после главы.
 * Блокирующие вопросы не задаются «начинать ли?»: получив задание, агент проходит
   `ANALYSIS → CLASSIFICATION → PROVISIONAL RESOLUTION → EXECUTION` и начинает первую
@@ -114,16 +114,16 @@ DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE → EDIT → RECHECK 
 * Предложить коммит можно: назвать сообщение и перечень изменений. Без подтверждения
   изменения остаются незакоммиченными.
 * `git status`, `git diff`, `git log`, `git show`, сравнение ревизий — разрешены.
-* **git vs медиа** (`game/INSTRUCTION.md`): в git — скрипты (`.rpy`, `tl/`,
-  `references/`, `reports/`, `tools/`, `ps2_source/`, `dictionary.md`, `addresses.md`,
-  `transcriptions_ja_ru.csv`); **не коммитятся** «динамические» папки `audio`, `gui`,
+* **git vs медиа** (`RENPY_GAME/game/INSTRUCTION.md`): в git — скрипты (`.rpy`, `tl/`,
+  `references/`, `WORKFLOW/reports/`, `tools/`, `SOURCE/converted_resourses/text/`, `dictionary.md`, `addresses.md`,
+  `WORKFLOW/references/transcriptions_ja_ru.csv`); **не коммитятся** «динамические» папки `audio`, `gui`,
   `images`, `video` и все `*.ogg/*.png/*.webp/*.wav/*.webm`. Медиа живут архивом
-  в облаке; полное обновление = `git pull` + скачать архив и положить в `game/`
+  в облаке; полное обновление = `git pull` + скачать архив и положить в `RENPY_GAME/game/`
   (старые папки предварительно удалить).
 
 ## 7. Запрет промежуточных артефактов
 
-* **Единица записи — файлы проекта** (`*.rpy`, `tl/*`, `reports/*`): писать их
+* **Единица записи — файлы проекта** (`*.rpy`, `tl/*`, `WORKFLOW/reports/*`): писать их
   инструментом записи и проверять прочтением.
 * Промежуточных `output/`, `translates/`, `merged/`, `completed.md`, `output/_log/`,
   `output/_audit/` в проекте **нет** — не создавать их по привычке.
@@ -132,11 +132,11 @@ DETECT → INVESTIGATE → COMPARE → CLASSIFY → DECIDE → EDIT → RECHECK 
   `AGENTS.md` и скиллах `.agents/skills/` — других источников нет.
 * Остатки прошлого в `tl/` (`*.bak`, `*.rpyc.bak`, `dot_checker.py`) удаляются
   **только по согласованию с пользователем**; агенты их не создают и не используют.
-* `ZNT_TEST/output` перенесён в `ps2_source/` — двойных копий источника не держать.
+* `ZNT_TEST/output` перенесён в `SOURCE/converted_resourses/text/` — двойных копий источника не держать.
 
 ## 8. Медиа и ресурсы — кратко
 
-* Новые голоса/картинки/BGM **не коммитятся** (см. §6); `.ogg` — в `game/audio/voices/`
+* Новые голоса/картинки/BGM **не коммитятся** (см. §6); `.ogg` — в `RENPY_GAME/game/audio/voices/`
   локально и в облачном архиве.
 * Имена BGM — только `t{K-1}`, картинки — через `references/image_id_map.csv`
   (скилл `assets`); ничего не подбирать «на глазок».
