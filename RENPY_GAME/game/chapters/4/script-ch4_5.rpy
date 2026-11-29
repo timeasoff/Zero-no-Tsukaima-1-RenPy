@@ -22,7 +22,8 @@
 #   335/339/341 (l 3/l 3 angry/l 3 sad),
 #   489/491 (si 1/si 1 happy), 940/946 (d 1/d 1 sad).
 # Фоны: 62 (royal_hallway), 63 (royal_hallway_evening), 36 (royal_reception_room_evening),
-#   59 town_square_evening, 2 white, 1151/1142 (заглушки id(1151)/id(1142)),
+#   59 town_square_evening, 2 white, +1151/+1142 (??? — нет строки в справочнике,
+#   нет именованного ассета и нет SET-токенов в events_full),
 # 102/206/207 (ak_appear_evening/h_l_audience/h_l_audience_2).
 # BGM t{K-1}: +21→t20 (256), +10→t9 (256), +28→t27 (256/257/258/259/260),
 #   +27→t26 (260); stop перед сходами/выходами.
@@ -32,11 +33,12 @@
 label ch4_5:
     stop sound
     # ==== SCENE 256 ==== (RESET: [SE se1 stop][BGM +21 → t20][BG +62
- # (royal_hallway)][TRANS 500][BG +1151 (id(1151))][TRANS 500]
-    # [BG +1142 (заглушка id(1142))][TRANS 500][BG +1151][TRANS 750]
+ # (royal_hallway)][TRANS 500][BG +1151 (??? — нет имени)][TRANS 500]
+    # [BG +1142 (??? — нет имени)][TRANS 500][BG +1151][TRANS 750]
  # [BG +62][TRANS 2000][BG +63 (royal_hallway_evening)][TRANS 1000][BGM +21])
     # Монтаж 62→1151→1142→1151→62→63 свёрнут в финальный кадр 63
-    #   (дворец; кадры монтажа — заглушки id(K), имена не заполнены).
+    #   (дворец; кадры монтажа — ???: источник имён исчерпан — нет строки
+    #   в image_id_map.csv, нет ассета, нет SET-токенов).
     $ fade_fx("royal_hallway_evening", new_music="t20")
 
     th "The appointed time had come, and we set foot in the palace where the princess awaited us."

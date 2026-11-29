@@ -67,3 +67,20 @@ CLASSIFICATION → INVESTIGATION → DISPOSITION. Кириллица и япон
 архива PS2).
 **RECORD.** Доказательная таблица — `WORKFLOW/reports/image_stem_match.md`; остатки —
 `WORKFLOW/reports/bg_placeholders.md`; итог — `WORKFLOW/reports/stem_rename.md`.
+
+## 2026-11-30 — лестница доказательств в `image-naming`
+
+**DETECT.** После задания «переименуй все `id(K)`» остались заглушки: скилл
+позволял остановиться на пустой строке `filename`, а комментарии с `id(K)` не были
+охвачены. **CLASSIFICATION.** `ERROR`.
+**INVESTIGATION.** Проверены все четыре доступных источника: `image_id_map.csv`
+(строки 1142/1151 пустые), `events_full` (только числовой `image=+K`, SET-токенов
+нет), именованные ассеты на диске (отсутствуют), перекрёстные ссылки (нет).
+**DECIDE.** `id(K)` допустим только после всех четырёх шагов и с `???` + причиной;
+комментарии не исключение.
+**EDIT.** Скилл `image-naming` обновлён; в `chapters/4/script-ch4_5.rpy` три
+комментария с `id(1151)/id(1142)` заменены на `???` с причиной.
+**RECHECK.** `rg "id([0-9]+)" RENPY_GAME/game --glob '*.rpy'` — 0 совпадений.
+**DISPOSITION.** `FIXED`.
+**RECORD.** Формулировка «не трогал» без перечня исчерпанных источников
+недостаточна.
