@@ -25,7 +25,7 @@
 #   [COFFEE] → $ pause(1.0), MOVIE (нет).
 #
 # BGM: +25 → t24, +26 → t25, +16 → t15 (все в game/definitions.rpy).
-# Фоны: 52/43 — имена пусты в image_id_map.csv (заглушки SCENEDAT.BIN_00000052.TM2_0000/SCENEDAT.BIN_00000043.TM2_0000);
+# Фоны: 52/43 — имена пусты в image_id_map.csv (theatre_entrance_night/room_bed_night);
 #   40 = town_night, 60 = town_square_night, 90 = sky_night.
 # Спрайты (references/sprite_id_map.csv): 405=s 2 angry, 407=s 2 sad,
 #   403=s 2 happy, 401=s 2, 440=s 4 sad, 429=s 3 sad, 390=s 1, 396=s 1 sad,
@@ -47,8 +47,8 @@ label ch7_3:
     # ==== SCENE 400 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    # [BG +52 → SCENEDAT.BIN_00000052.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
+    # [BG +52 → theatre_entrance_night]
+    $ fade_fx("theatre_entrance_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+25 → t24]
     play music t24 fadein 1.0
@@ -125,8 +125,8 @@ label ch7_3:
     $ fade_fx("town_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [WAIT       waitTime(500, true)] — не портируется
-    # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG +43 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+26 → t25]
     play music t25 fadein 1.0
@@ -176,8 +176,8 @@ label ch7_3:
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
             play music t25 fadein 1.0
-            # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG +43 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [lay5 +403 → s 2 happy]
             $ show_sprites(("si 1 sad", "s 2 happy"))
             voice "ch7.3_s_007"
@@ -226,8 +226,8 @@ label ch7_3:
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
             play music t25 fadein 1.0
-            # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG +43 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [lay5 +401 → s 2]
             $ show_sprites(("si 1 sad", "s 2"))
             voice "ch7.3_s_008"
@@ -277,8 +277,8 @@ label ch7_3:
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
             play music t25 fadein 1.0
-            # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG +43 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [lay5 +409 → s 2 shy]
             $ show_sprites(("si 1 sad", "s 2 shy"))
             voice "ch7.3_s_011"
@@ -320,8 +320,8 @@ label ch7_3:
     $ show_sprites(("t 1", "l 1 angry"))
     # [BGM play=+26 → t25] — музыка раньше фона
     play music t25 fadein 1.0
-    # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG +43 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # [lay1 hide]
     # [LAYER     lay0     hide]
     # [lay5 y=416,x=464] — offstage-позиция не портируется
@@ -477,8 +477,8 @@ label ch7_3_s1169:
     $ show_sprites(None)
     # [WAIT       waitAction(null, true)] — не портируется
     # [BACK       back()] — не портируется
-    # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG +43 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0056
     # [lay8 +792 → h 2 sad — PROVISIONAL]
@@ -537,8 +537,8 @@ label ch7_3_s1169:
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
             play music t15 fadein 1.0
-            # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG +43 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
             $ show_sprites(("h 2 sad", "s 1"))
             voice "ch7.3_s_020"
@@ -577,8 +577,8 @@ label ch7_3_s1169:
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
             play music t15 fadein 1.0
-            # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG +43 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
             $ show_sprites(("h 2 sad", "s 1"))
             voice "ch7.3_s_023"
@@ -624,8 +624,8 @@ label ch7_3_s1169:
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
             play music t15 fadein 1.0
-            # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG +43 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
             $ show_sprites(("h 2 sad", "s 1"))
             voice "ch7.3_s_027"
@@ -653,8 +653,8 @@ label ch7_3_s1169:
     $ show_sprites(("h 2 sad", "s 1 sad"))
     # [BGM play=+16 → t15] — музыка раньше фона
     play music t15 fadein 1.0
-    # [BG +43 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG +43 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # [lay8 +792] — образ на месте (повторный вызов в источнике)
     voice "ch7.3_h_021"
     h "I know full well that thinking about it serves no purpose. And yet the regret… yes, the regret — even once I push it away, it comes floating back afterward.{#ch7.3_h_021}"

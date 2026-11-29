@@ -207,7 +207,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # モンモランシー：ふう……。
@@ -366,7 +366,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000240.TM2_0000", type="cg")
+    $ dissolve_fx("t_sick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
     play music t14 fadein 1.0
@@ -389,7 +389,7 @@ label ch26_4_scene_966:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：はい、水を換えてきたわよ。  [voice 6895]
@@ -415,7 +415,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+241, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000241.TM2_0000", type="cg")
+    $ dissolve_fx("t_sick_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：んっ……。  [voice 15719]
     voice "ch26_t_053"
@@ -464,7 +464,7 @@ label ch26_4_scene_966:
     # [EVENT_CG event    hide]
     play sound sfx_0082
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     play sound sfx_0056

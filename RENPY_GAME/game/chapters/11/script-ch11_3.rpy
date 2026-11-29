@@ -265,7 +265,7 @@ label ch11_3_scene_482:
 label ch11_3_scene_483:
 
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -724,7 +724,7 @@ label ch11_3_scene_489:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+277, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000277.TM2_0000", type="cg")
+    $ dissolve_fx("si_earth", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     play music t21 fadein 1.0

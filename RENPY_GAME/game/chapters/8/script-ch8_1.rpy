@@ -9,7 +9,7 @@
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL.
 #   398 → s 1 shy (есть в справочнике sprite_id_map.csv).
 #   787 → SCENEDAT.BIN_00000786.TM2_0000 (НЕТ в sprite_id_map.csv — placeholder).
-# Фоны: white=white, SCENEDAT.BIN_00000041.TM2_0000=..., SCENEDAT.BIN_00000042.TM2_0000=..., sky_night=... — некоторые пустые filenames
+# Фоны: white=white, room_bed=..., room_bed_evening=..., sky_night=... — некоторые пустые filenames
 #   в image_id_map.csv (заглушки id(K), требуют решения человека).
 # CG: 265, 266, 267 — в справочнике (каждое по одной сцене).
 # Меню 【選択肢】: две развилки по три варианта (сцены 405 и 412) —
@@ -53,8 +53,8 @@ label ch8:
     # [SPRITE lay5 hide]
     # [BG stage hide]
     $ show_sprites(None)
-    # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    # [BG stage image=+41 → room_bed]
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)] → fade_fx
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     $ show_sprites(("s 1"))
@@ -134,8 +134,8 @@ label ch8:
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
             play music t25 fadein 1.0
-            # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+            # [BG stage image=+41 → room_bed]
+            $ fade_fx("room_bed")
             # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
             $ show_sprites(("s 1 sad", "h 2 sad"))
             # サイト：それはできません。  [voice 13567]
@@ -171,8 +171,8 @@ label ch8:
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
             play music t25 fadein 1.0
-            # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+            # [BG stage image=+41 → room_bed]
+            $ fade_fx("room_bed")
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2 sad"))
             # サイト：分かりました、どこに行きましょうか？  [voice 13570]
@@ -215,8 +215,8 @@ label ch8:
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
             play music t25 fadein 1.0
-            # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+            # [BG stage image=+41 → room_bed]
+            $ fade_fx("room_bed")
             # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
             $ show_sprites(("s 1 sad", "h 2 sad"))
             # サイト：いっそ、俺の故郷に行けたら……。  [voice 13573]
@@ -294,8 +294,8 @@ label ch8:
     $ show_sprites(("s 1", "h 2 sad"))
     # [BGM play=+26 → t25]
     play music t25 fadein 1.0
-    # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    # [BG stage image=+41 → room_bed]
+    $ fade_fx("room_bed")
     # アンリエッタ：う……ふ、ううっ……うっ、うっ……！  [voice 870]
     voice "ch8_h_019"
     h "Ugh… nnh… ugh, ugh…!{#ch8_h_019}"
@@ -375,8 +375,8 @@ label ch8:
 
 
     # ==== SCENE 410 ====
-    # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    # [BG stage image=+41 → room_bed]
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+28 → t27]
     play music t27 fadein 1.0
@@ -461,8 +461,8 @@ label ch8:
     # [SPRITE lay1 hide]
     $ show_sprites(None)
     # [BG stage hide]
-    # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    # [BG stage image=+41 → room_bed]
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE lay6 image=+676 dir=1A → k 1]
     $ show_sprites(("k 1"))
@@ -647,8 +647,8 @@ label ch8:
 
 
     # ==== SCENE 411 ====
-    # [BG stage image=+41 → SCENEDAT.BIN_00000041.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    # [BG stage image=+41 → room_bed]
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+22 → t21]
     play music t21 fadein 1.0
@@ -664,7 +664,7 @@ label ch8:
     # [BG stage hide]
     $ show_sprites(None)
     # [EVENT_CG event image=+265 level=80]
-    $ fade_fx("SCENEDAT.BIN_00000265.TM2_0000", type="cg")
+    $ fade_fx("h_bed", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：う、ん……。  [voice 872]
     voice "ch8_h_021"
@@ -705,7 +705,7 @@ label ch8:
 
     # ==== SCENE 412 ====
     # [EVENT_CG event image=+265 level=80]
-    $ fade_fx("SCENEDAT.BIN_00000265.TM2_0000", type="cg")
+    $ fade_fx("h_bed", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+16 → t15]
     play music t15 fadein 1.0
@@ -714,7 +714,7 @@ label ch8:
     h "Mm… hmm…{#ch8_h_023}"
     # JA[874]: う、ん……。
     # [EVENT_CG event image=+266 level=80]
-    $ fade_fx("SCENEDAT.BIN_00000266.TM2_0000", type="cg")
+    $ fade_fx("h_bed_2", type="cg")
     # アンリエッタ：あ……ここ、は……。 / そう、宿屋でしたわね……。  [voice 875]
     voice "ch8_h_024"
     h "Ah… where is this…? / Right, it's an inn…{#ch8_h_024}"
@@ -727,8 +727,8 @@ label ch8:
     # [SPRITE lay5 hide]
     # [EVENT_CG event hide]
     $ show_sprites(None)
-    # [BG stage image=+42 → SCENEDAT.BIN_00000042.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+    # [BG stage image=+42 → room_bed_evening]
+    $ fade_fx("room_bed_evening")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE lay8 image=+794 dir=1C → h 2 shy]
     $ show_sprites(("h 2 shy"))
@@ -804,8 +804,8 @@ label ch8:
             $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
             play music t15 fadein 1.0
-            # [BG stage image=+42 → SCENEDAT.BIN_00000042.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+            # [BG stage image=+42 → room_bed_evening]
+            $ fade_fx("room_bed_evening")
             # [SPRITE lay5 image=+398 dir=1A → s 1 shy]
             $ show_sprites(("h 2", "s 1 shy"))
             # サイト：だって、お姫さまがかわいかったし……。  [voice 13604]
@@ -833,8 +833,8 @@ label ch8:
             $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
             play music t15 fadein 1.0
-            # [BG stage image=+42 → SCENEDAT.BIN_00000042.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+            # [BG stage image=+42 → room_bed_evening]
+            $ fade_fx("room_bed_evening")
             # [SPRITE lay5 image=+423 dir=2A → s 3]
             $ show_sprites(("h 2", "s 3"))
             # サイト：お姫さまも同じ人間だし。  [voice 13606]
@@ -866,8 +866,8 @@ label ch8:
             $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
             play music t15 fadein 1.0
-            # [BG stage image=+42 → SCENEDAT.BIN_00000042.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+            # [BG stage image=+42 → room_bed_evening]
+            $ fade_fx("room_bed_evening")
             # [SPRITE lay5 image=+423 dir=2A → s 3]
             $ show_sprites(("h 2", "s 3"))
             # サイト：なんとなく普通にしてるだけですよ。  [voice 13609]
@@ -895,8 +895,8 @@ label ch8:
     $ show_sprites(("h 2 shy", "s 3 sad"))
     # [BGM play=+16 → t15]
     play music t15 fadein 1.0
-    # [BG stage image=+42 → SCENEDAT.BIN_00000042.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+    # [BG stage image=+42 → room_bed_evening]
+    $ fade_fx("room_bed_evening")
     # [SPRITE lay8 image=+786 dir=1C → h 2]
     $ show_sprites(("h 2", "s 3 sad"))
     # アンリエッタ：そうでしたね。 / 使い魔さんは他の世界の方でしたね。  [voice 885]

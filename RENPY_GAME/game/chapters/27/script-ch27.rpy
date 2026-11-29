@@ -90,7 +90,7 @@ label ch27_1_scene_972:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -243,7 +243,7 @@ label ch27_1_scene_973:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：トリステインを助けるためってことはないか？  [voice 12719]
     voice "ch27_s_006"
@@ -269,7 +269,7 @@ label ch27_1_scene_974:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：トリステインの混乱に乗じて攻める気か。  [voice 12721]
     voice "ch27_s_008"
@@ -332,7 +332,7 @@ label ch27_1_scene_975:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：実は黒幕がレコン・キスタだった？  [voice 12724]
     voice "ch27_s_012"
@@ -381,7 +381,7 @@ label ch27_1_scene_976:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：っていうかさ。
@@ -486,7 +486,7 @@ label ch27_1_scene_977:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：タバサに任せた方がいいって。  [voice 12732]
     voice "ch27_s_021"
@@ -552,7 +552,7 @@ label ch27_1_scene_978:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：アキナに勝ったあとのことが心配なんだ。  [voice 12736]
     voice "ch27_s_026"
@@ -588,7 +588,7 @@ label ch27_1_scene_979:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：みんなのことが心配なんだ。  [voice 12739]
     voice "ch27_s_029"
@@ -654,7 +654,7 @@ label ch27_1_scene_980:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：……。
     t "…{#ch27_t_007}"
@@ -718,7 +718,7 @@ label ch27_1_scene_980:
 label ch27_1_scene_981:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
+    $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
@@ -786,7 +786,7 @@ label ch27_1_scene_981:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+206, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000206.TM2_0000", type="cg")
+    $ dissolve_fx("h_l_audience", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：姫さま、たびたびの急な訪問、
     voice "ch27_l_033"
@@ -801,7 +801,7 @@ label ch27_1_scene_981:
     h "In a situation like this, sticking to etiquette only makes the damage grow.{#ch27_h_002}"
 
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
+    $ dissolve_fx("h_l_audience_2", type="cg")
     # ルイズ：実は……。
     voice "ch27_l_034"
     l "Actually… I'd like permission to use Void magic in the capital.{#ch27_l_034}"
@@ -839,7 +839,7 @@ label ch27_1_scene_981:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -884,7 +884,7 @@ label ch27_1_scene_982:
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：反対ですよ、絶対反対っ！！  [voice 12757]
     voice "ch27_s_049"
@@ -934,7 +934,7 @@ label ch27_1_scene_983:
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：お姫さまが許可を出すのなら、まあ……。  [voice 12762]
     voice "ch27_s_054"
@@ -982,7 +982,7 @@ label ch27_1_scene_984:
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：使う場所が問題だって言ってるんです！  [voice 12765]
     voice "ch27_s_057"

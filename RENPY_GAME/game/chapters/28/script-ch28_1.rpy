@@ -286,7 +286,7 @@ label ch28_2_scene_1008:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+285, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000285.TM2_0000", type="cg")
+    $ dissolve_fx("s_t_classroom", type="cg")
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     x=304, y=416]
     # [SPRITE   lay1     hide]
@@ -343,7 +343,7 @@ label ch28_2_scene_1008:
     s "That you want to be next to me?{#ch28_s_101}"
 
     # [EVENT_CG event    image=+286, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000286.TM2_0000", type="cg")
+    $ dissolve_fx("s_t_classroom_2", type="cg")
     # タバサ：うん。  [voice 15406]
     voice "ch28_t_043"
     t "Mm.{#ch28_t_043}"
@@ -353,7 +353,7 @@ label ch28_2_scene_1008:
     s "She says she does…{#ch28_s_102}"
 
     # [EVENT_CG event    image=+285, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000285.TM2_0000", type="cg")
+    $ dissolve_fx("s_t_classroom", type="cg")
     # ルイズ：言っておりますが、じゃないわよ！
     voice "ch28_l_026"
     l "'She says she does' my foot! You idiot, Saito!{#ch28_l_026}"
@@ -379,7 +379,7 @@ label ch28_2_scene_1008:
     l "Then Tabitha's fine.{#ch28_l_028}"
 
     # [EVENT_CG event    image=+286, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000286.TM2_0000", type="cg")
+    $ dissolve_fx("s_t_classroom_2", type="cg")
     # タバサ：……。
     t "…{#ch28_t_044}"
 

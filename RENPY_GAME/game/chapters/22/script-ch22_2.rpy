@@ -507,7 +507,7 @@ label ch22_2_scene_817:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+223, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000223.TM2_0000", type="cg")
+    $ dissolve_fx("si_cook", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（次は、シエスタだ）
     s "(Next is Siesta.){#ch22_s_048}"

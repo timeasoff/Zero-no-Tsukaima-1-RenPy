@@ -201,7 +201,7 @@ label ch18_4_scene_727:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+211, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000211.TM2_0000", type="cg")
+    $ dissolve_fx("l_hug_s", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+22]
@@ -636,7 +636,7 @@ label ch18_4_scene_733:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+133, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000133.TM2_0000", type="cg")
+    $ dissolve_fx("mouse", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
@@ -683,7 +683,7 @@ label ch18_4_scene_733:
     c "I was given a task before Old Osmond entered negotiations with Akina.{#ch18_c_039}"
 
     # [EVENT_CG event    image=+134, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000134.TM2_0000", type="cg")
+    $ dissolve_fx("mouse_2", type="cg")
     # コルベール：この使い魔……モートソグニルを
     voice "ch18_c_040"
     c "I was entrusted with this familiar—Mortosgnir.{#ch18_c_040}"
@@ -693,7 +693,7 @@ label ch18_4_scene_733:
     c "Through him, I've been in contact with Old Osmond, confined in the headmaster's office.{#ch18_c_041}"
 
     # [EVENT_CG event    image=+133, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000133.TM2_0000", type="cg")
+    $ dissolve_fx("mouse", type="cg")
     # サイト：は、はぁ……そうなんですか。  [voice 11897]
     voice "ch18_s_221"
     s "H-Haa… Is that so.{#ch18_s_221}"

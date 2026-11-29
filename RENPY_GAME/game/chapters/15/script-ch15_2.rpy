@@ -12,7 +12,7 @@ label ch15_2_scene_633:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ふう、でも問題はこれからどうするかね。
     voice "ch15_l_024"
@@ -93,7 +93,7 @@ label ch15_2_scene_633:
 label ch15_2_scene_634:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000062.TM2_0000")
+    $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
@@ -214,7 +214,7 @@ label ch15_2_scene_634:
 label ch15_2_scene_635:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
+    $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -269,7 +269,7 @@ label ch15_2_scene_635:
     commander "Please look at this map. The sites of the bombings and the cannon positions match exactly.{#ch15_commander_006}"
 
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg")
     # アンリエッタ：こ、これは……。  [voice 687]
     voice "ch15_h_004"
     h "T-This is…{#ch15_h_004}"
@@ -286,7 +286,7 @@ label ch15_2_scene_635:
     # [SPRITE   lay18    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
     # 味方Ａ：報告します。  [voice 4262]
@@ -345,7 +345,7 @@ label ch15_2_scene_635:
 label ch15_2_scene_636:
 
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
@@ -380,7 +380,7 @@ label ch15_2_scene_636:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -457,7 +457,7 @@ label ch15_2_scene_637:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：じゃあ、俺達で砲台をつぶしに……。  [voice 13068]
@@ -494,7 +494,7 @@ label ch15_2_scene_638:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：とにかく、敵兵を減らさないと、
@@ -531,7 +531,7 @@ label ch15_2_scene_639:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -576,7 +576,7 @@ label ch15_2_scene_640:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：しかし！  [voice 7094]
     voice "ch15_l_046"
@@ -663,7 +663,7 @@ label ch15_2_scene_640:
 label ch15_2_scene_641:
 
     # [EVENT_CG event    image=+206, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000206.TM2_0000", type="cg")
+    $ dissolve_fx("h_l_audience", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     play music t4 fadein 1.0
@@ -694,7 +694,7 @@ label ch15_2_scene_641:
     s "If one crashes in a city like this, do you have any idea what'll happen!?{#ch15_s_061}"
 
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000207.TM2_0000", type="cg")
+    $ dissolve_fx("h_l_audience_2", type="cg")
     # ルイズ：じゃあ、落させなきゃいいんでしょう！  [voice 7099]
     voice "ch15_l_051"
     l "Then just don't let it fall, silly!{#ch15_l_051}"
@@ -726,7 +726,7 @@ label ch15_2_scene_641:
     # [EVENT_CG event    hide]
     # [SPRITE   lay8     hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -801,7 +801,7 @@ label ch15_2_scene_641:
 label ch15_2_scene_642:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0

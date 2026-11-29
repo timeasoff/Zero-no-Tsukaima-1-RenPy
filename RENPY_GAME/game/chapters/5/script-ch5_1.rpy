@@ -21,8 +21,8 @@
 #   ch3_7, ch4_6), item() (инвентарь не реализован), TNDL, SE (se0 +67/+69,
 #   se1 stop), waitAction/waitTime/waitSEStop, msgon/msgoff, back(), beginSkip.
 #   COFFEE → pause(1.0).
-# Фоны/CG: SCENEDAT.BIN_00000041.TM2_0000, SCENEDAT.BIN_00000050.TM2_0000, SCENEDAT.BIN_00000129.TM2_0000, SCENEDAT.BIN_00000130.TM2_0000 — имена пусты в image_id_map
-#   (заглушки, требуют решения человека); sky, overlay, white, cafe,
+# Фоны/CG: room_bed, theatre_entrance, l_s_sylphid, l_s_sylphid_2 — имена заполнены
+#   по пиксельной сверке (2026-11-30); sky, overlay, white, cafe,
 #   town_square, cafe_entrance, l_si_sleep — имена заполнены.
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL (пиксель-
 #   сверка недоступна — архив PS2 не подключён): 504 = si 2 angry,
@@ -123,8 +123,8 @@ label ch5:
     # [BG hide]
     $ fade_fx("black")
     # [EVENT_CG hide] — поглощается переходом на фон
-    # [BG +41 → SCENEDAT.BIN_00000041.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    # [BG +41 → room_bed]
+    $ fade_fx("room_bed")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay7 +979 → ha 3 sad]
     $ show_sprites(("ha 3 sad"))
@@ -577,8 +577,8 @@ label ch5:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
-    # [EVENT_CG +130 → SCENEDAT.BIN_00000130.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000130.TM2_0000", type="cg")
+    # [EVENT_CG +130 → l_s_sylphid_2]
+    $ fade_fx("l_s_sylphid_2", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0067
     th "The shadow just now…?{#ch5_th_011}"
@@ -589,8 +589,8 @@ label ch5:
     # [EVENT_CG hide]
     $ fade_fx("black")
     stop music fadeout 1.0
-    # [EVENT_CG +129 → SCENEDAT.BIN_00000129.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000129.TM2_0000", type="cg", new_music="t4")
+    # [EVENT_CG +129 → l_s_sylphid]
+    $ fade_fx("l_s_sylphid", type="cg", new_music="t4")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0067
     voice "ch5_k_001"
@@ -714,8 +714,8 @@ label ch5:
     $ fade_fx("black")
     th "……. ……. ….{#ch5_th_012}"
     # JA: ………。 / ……。 / …。
-    # [BG +50 → SCENEDAT.BIN_00000050.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000", new_music="t18")
+    # [BG +50 → theatre_entrance]
+    $ fade_fx("theatre_entrance", new_music="t18")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay3 +852 → m 1]
     $ show_sprites(("m 1"))
@@ -851,8 +851,8 @@ label ch5:
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "w 1 angry"))
             play music t18 fadein 1.0
-            # [BG +50 → SCENEDAT.BIN_00000050.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
+            # [BG +50 → theatre_entrance]
+            $ fade_fx("theatre_entrance")
             th "Go for it, Haruna!{#ch5_th_014}"
             # JA: （頑張れ、春奈！）
             # [lay20 hide]
@@ -889,8 +889,8 @@ label ch5:
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "w 1 angry"))
             play music t18 fadein 1.0
-            # [BG +50 → SCENEDAT.BIN_00000050.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
+            # [BG +50 → theatre_entrance]
+            $ fade_fx("theatre_entrance")
             th "I-I have to offer to help…{#ch5_th_015}"
             # JA: （た、助け舟をださないと……）
             # [lay7 hide]
@@ -924,8 +924,8 @@ label ch5:
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "w 1 angry"))
             play music t18 fadein 1.0
-            # [BG +50 → SCENEDAT.BIN_00000050.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
+            # [BG +50 → theatre_entrance]
+            $ fade_fx("theatre_entrance")
             # [lay20 hide]
             $ show_sprites(("ha 2 sad"))
             # [lay5 +429 → s 3 sad]
@@ -954,8 +954,8 @@ label ch5:
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("w 1", "s 3 sad"))
     play music t18 fadein 1.0
-    # [BG +50 → SCENEDAT.BIN_00000050.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000050.TM2_0000")
+    # [BG +50 → theatre_entrance]
+    $ fade_fx("theatre_entrance")
     # [lay5 +429 → s 3 sad]
     voice "ch5_s_030"
     s "U-um… excuse me, troupe leader… That bag is very precious to her. Could you somehow return it to her?"

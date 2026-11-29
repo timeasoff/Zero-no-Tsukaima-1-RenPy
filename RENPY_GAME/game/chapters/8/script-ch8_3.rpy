@@ -11,8 +11,8 @@ label ch8_3:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+28 → t27]
     play music t27 fadein 1.0
-    # [BG       stage    image=+43, level=200 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG       stage    image=+43, level=200 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide] [SPRITE   lay5     hide] [BG stage hide]
@@ -103,8 +103,8 @@ label ch8_3_425:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+28 → t27]
     play music t27 fadein 1.0
-    # [BG       stage    image=+43, level=200 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG       stage    image=+43, level=200 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # サイト：軍の人達に合流するつもりですか？  [voice 13644]
     voice "ch8_s_085"
     s "So you're going to join up with the army? {#ch8_s_085}"
@@ -207,7 +207,7 @@ label ch8_3_425:
     # → next scene 426
 
     # ==== SCENE 426 ====
-    # [BG       stage    image=+43, level=200 → SCENEDAT.BIN_00000043.TM2_0000]
+    # [BG       stage    image=+43, level=200 → room_bed_night]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
     play music t24 fadein 1.0
@@ -278,7 +278,7 @@ label ch8_3_425:
     # → next scene 427
 
     # ==== SCENE 427 ====
-    # [BG       stage    image=+43, level=200 → SCENEDAT.BIN_00000043.TM2_0000]
+    # [BG       stage    image=+43, level=200 → room_bed_night]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
     play music t24 fadein 1.0
@@ -632,7 +632,7 @@ label ch8_3_425:
     # → next scene 428
 
     # ==== SCENE 428 ====
-    # [BG       stage    image=+71, level=200 → SCENEDAT.BIN_00000071.TM2_0000]
+    # [BG       stage    image=+71, level=200 → tower]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
     play music t24 fadein 1.0

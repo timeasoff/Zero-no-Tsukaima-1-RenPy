@@ -18,7 +18,7 @@
 #   пара имя↔id в манифесте остаётся ch4.3_si_001 (голос Сиесты).
 # SE (se1 +36 play/stop) — не портируются (AGENTS §6).
 # CG 122/124/125 (EVENT_CG) и 137/138, а также BG +123 — без имён файлов в
-#   image_id_map.csv → заглушки SCENEDAT.BIN_00000122.TM2_0000/SCENEDAT.BIN_00000124.TM2_0000/SCENEDAT.BIN_00000125.TM2_0000/SCENEDAT.BIN_00000137.TM2_0000/SCENEDAT.BIN_00000138.TM2_0000/SCENEDAT.BIN_00000123.TM2_0000
+# image_id_map.csv → l_seat_3/si_confused/si_confused_2/ha_school/ha_school_2/l_seat_4
 #   (незарегистрированные сущности — в отчёте части).
 # Спрайты: 403 (s 2 happy) зарегистрирован попиксельно (block 401 pos 2:
 #   MAE 0.0269 норм., следующий 0.0276). Остальные id — из карты (в т.ч.
@@ -54,7 +54,7 @@ label ch4_3:
 
     # [BG +123 (интерьер кареты, id-заглушка)][TRANS][BGM +30 → t29][lay5 +405
     # (s 2 angry) dir=1B]
-    $ fade_fx("SCENEDAT.BIN_00000123.TM2_0000", new_music="t29", sprites=("s 2 angry",))
+    $ fade_fx("l_seat_4", new_music="t29", sprites=("s 2 angry",))
 
     voice "ch4.3_s_001"
     s "Ugh… What a wretched road this is!!"
@@ -106,7 +106,7 @@ label ch4_3:
 
     # [lay2/lay5/lay19 hide][BG hide][EVENT_CG +122 (Луиза злится, id-заглушка)][TRANS]
     # — CG вместо тройки спрайтов (пасьянс "что за багаж" в мешке)
-    $ fade_fx("SCENEDAT.BIN_00000122.TM2_0000", type="cg")
+    $ fade_fx("l_seat_3", type="cg")
 
     voice "ch4.3_l_002"
     l "…Would you keep it down. I can't sleep a wink."
@@ -121,7 +121,7 @@ label ch4_3:
     s "A-anyway, let's open it up and check what's inside."
 
     # [lay5/lay1 hide][BG hide][EVENT_CG hide][wait][EVENT_CG +124][TRANS]
-    $ fade_fx("SCENEDAT.BIN_00000124.TM2_0000", type="cg")
+    $ fade_fx("si_confused", type="cg")
 
     voice "ch4.3_si_002"
     si "Ahaha, I came strolling along with you!"
@@ -138,7 +138,7 @@ label ch4_3:
     d "……。{#ch4.3_sil004}"
 
     # [EVENT_CG imageType=1 +125][waitLoad] — прямая смена CG на том же слое
-    $ dissolve_fx("SCENEDAT.BIN_00000125.TM2_0000", type="cg")
+    $ dissolve_fx("si_confused_2", type="cg")
 
     voice "ch4.3_si_003"
     si "…Tee-hee."
@@ -147,7 +147,7 @@ label ch4_3:
     ha "W-why is Siesta, the one on house-guard duty, here of all places?"
 
     # [lay2/5/19/1/7 hide][EVENT_CG hide][wait][EVENT_CG +122][TRANS]
-    $ fade_fx("SCENEDAT.BIN_00000122.TM2_0000", type="cg")
+    $ fade_fx("l_seat_3", type="cg")
 
     voice "ch4.3_l_005"
     l "Tie the mouth of that luggage bag shut right now!"
@@ -167,7 +167,7 @@ label ch4_3:
     th "…Hold on, Louise!! You're really pulling the bag's mouth tight!!"
 
     # [lay5 hide][BG +123 (интерьер кареты)][TRANS][lay2 +526 (si 4 angry)][msgon]
-    $ fade_fx("SCENEDAT.BIN_00000123.TM2_0000")
+    $ fade_fx("l_seat_4")
 
     $ show_sprites(("si 4 angry",))
 
@@ -453,7 +453,7 @@ label ch4_3_241:
     s "Oh, sorry… We've arrived in Tristania, haven't we?"
 
     # [lay5/lay7 hide][BG hide][wait][EVENT_CG +137 — класс в Японии (id-заглушка)][TRANS]
-    $ fade_fx("SCENEDAT.BIN_00000137.TM2_0000", type="cg")
+    $ fade_fx("ha_school", type="cg")
 
     voice "ch4.3_ha_005"
     ha "Honestly… What are you dozing off for? School let out ages ago."
@@ -479,7 +479,7 @@ label ch4_3_241:
     s "Oh? Is that a fact?"
 
     # [EVENT_CG imageType=1 +138 — классный журнал (id-заглушка)][waitLoad]
-    $ dissolve_fx("SCENEDAT.BIN_00000138.TM2_0000", type="cg")
+    $ dissolve_fx("ha_school_2", type="cg")
 
     voice "ch4.3_ha_008"
     ha "'Is that a fact,' really…? Today WE were the duty reps, both of us! I did practically all the work, mind you."
@@ -488,7 +488,7 @@ label ch4_3_241:
     s "Oh… that's right, sorry. It's just that something feels a bit off with me."
 
     # [EVENT_CG +137 — обратно (id-заглушка)][waitLoad]
-    $ dissolve_fx("SCENEDAT.BIN_00000137.TM2_0000", type="cg")
+    $ dissolve_fx("ha_school", type="cg")
 
     voice "ch4.3_ha_009"
     ha "Good grief… I'll keep an eye on you right here."
@@ -516,13 +516,13 @@ label ch4_3_241:
 
 
 label ch4_3_242:
-    # ==== SCENE 242 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000137.TM2_0000,
+    # ==== SCENE 242 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school,
     # переутверждение после Dissolve 137 на/menu])
     voice "ch4.3_s_030"
     s "Come on, with all that energy — handle the class journal for me too!"
 
     # [EVENT_CG imageType=1 +138 (id-заглушка)][waitLoad]
-    $ dissolve_fx("SCENEDAT.BIN_00000138.TM2_0000", type="cg")
+    $ dissolve_fx("ha_school_2", type="cg")
 
     voice "ch4.3_ha_012"
     ha "Oh no you don't! That's just plain unfair — I'M the one doing everything!?"
@@ -531,13 +531,13 @@ label ch4_3_242:
     $ update_sympathy(-10, char_key="haruna")
 
     # [EVENT_CG +137 (id-заглушка)][waitLoad] → 245
-    $ dissolve_fx("SCENEDAT.BIN_00000137.TM2_0000", type="cg")
+    $ dissolve_fx("ha_school", type="cg")
 
     jump ch4_3_245
 
 
 label ch4_3_243:
-    # ==== SCENE 243 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000137.TM2_0000])
+    # ==== SCENE 243 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school])
     voice "ch4.3_s_031"
     s "The thing is, I'm not feeling so well… Mind if I go to the infirmary?"
 
@@ -554,7 +554,7 @@ label ch4_3_243:
 
 
 label ch4_3_244:
-    # ==== SCENE 244 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000137.TM2_0000])
+    # ==== SCENE 244 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school])
     voice "ch4.3_s_033"
     s "What day was today again? Could it be Friday?"
 
@@ -565,14 +565,14 @@ label ch4_3_244:
 
 
 label ch4_3_245:
-    # ==== SCENE 245 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — SCENEDAT.BIN_00000137.TM2_0000];
+    # ==== SCENE 245 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school];
     # затем [lay7/lay5 hide][EVENT_CG hide][wait][BG +89 (sky_evening)][TRANS])
     $ fade_fx("sky_evening")
 
     th "………………{#ch4.3_null_a}"
 
     # [BG hide][wait][EVENT_CG +137 (id-заглушка)][TRANS]
-    $ fade_fx("SCENEDAT.BIN_00000137.TM2_0000", type="cg")
+    $ fade_fx("ha_school", type="cg")
 
     voice "ch4.3_s_034"
     s "There, that'll do, right?"
@@ -622,7 +622,7 @@ label ch4_3_245:
     s "M-magic? Wait, Haruna!! Cut it out!!!"
 
     # [EVENT_CG imageType=1 +138 (id-заглушка)][waitLoad]
-    $ dissolve_fx("SCENEDAT.BIN_00000138.TM2_0000", type="cg")
+    $ dissolve_fx("ha_school_2", type="cg")
 
     voice "ch4.3_ha_023"
     ha "No protests accepted!"
@@ -639,7 +639,7 @@ label ch4_3_245:
     # [LAYER white +2][wait][lay1 +302 (l 1)][BG +123 (интерьер кареты)]
     # [EVENT_CG hide][TRANS crossfade 0][LAYER hide][BGM +4 → t3] —
     # пробуждение: белая вспышка закрывает смену сцены
-    $ flash_fx("SCENEDAT.BIN_00000123.TM2_0000", sprites=("l 1",))
+    $ flash_fx("l_seat_4", sprites=("l 1",))
 
     play music t3 fadein 1.0
 

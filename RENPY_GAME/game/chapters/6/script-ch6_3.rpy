@@ -42,7 +42,7 @@ label ch6_3_s1164:
     # the ring stall, 3-choice menu to scenes 1165-1167.
     play sound sfx_0055
     # [BG stage image=+43][TRANS][BGM play=+10][SE se0 play=+55 skipped][SPRITE lay8 +810 skipped]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000", new_music="t9")
+    $ fade_fx("room_bed_night", new_music="t9")
     voice "ch6.3_h_001"
     h "Oh, good… You were still up."
     # [SPRITE lay5 +412]
@@ -192,17 +192,17 @@ label ch6_3_s1168:
     # [BGM stop=1000][SPRITE hide][BG hide][WAIT waitAction skipped]
     stop music fadeout 1.0
     # [BGM play=+16 → t15][EVENT_CG event image=+263][TRANS crossfade]
-    $ dissolve_fx("SCENEDAT.BIN_00000263.TM2_0000", type="cg")
+    $ dissolve_fx("h_ring_2", type="cg")
     voice "ch6.3_h_022"
     h "Ah… thank you…"
     # [EVENT_CG event image=+262][WAIT waitLoad skipped]
-    $ dissolve_fx("SCENEDAT.BIN_00000262.TM2_0000", type="cg")
+    $ dissolve_fx("h_ring", type="cg")
     voice "ch6.3_h_023"
     h "Heh, how does it look?"
     voice "ch6.3_s_019"
     s "Yeah, it's really pretty for something from a street stall."
     # [EVENT_CG event image=+263]
-    $ dissolve_fx("SCENEDAT.BIN_00000263.TM2_0000", type="cg")
+    $ dissolve_fx("h_ring_2", type="cg")
     voice "ch6.3_h_024"
     h "Heh heh. Looking at it like this, it almost looks like an engagement ring."
     voice "ch6.3_s_020"

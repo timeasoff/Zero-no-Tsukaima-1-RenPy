@@ -26,6 +26,7 @@ ZnT1 remaster - replace background placeholders id(K) with real names
 Правила
     * dry-run НИЧЕГО не меняет (по умолчанию);
     * заменяются только заглушки, чей id заполнен в справочнике;
+      обе формы: id(K) и SCENEDAT.BIN_0*K.TM2_0000 (PS2-оригинал);
     * незаполненные id остаются заглушками (это норма, пока идёт сверка);
     * заглушка внутри строки tl (game/tl/**) НЕ трогается: её old в
       translate-блоке пришлось бы синхронизировать вручную — такой случай
@@ -48,6 +49,9 @@ DEFAULT_MAP = os.path.join(ROOT, "WORKFLOW", "references", "image_id_map.csv")
 DEFAULT_OUT = os.path.join(ROOT, "WORKFLOW", "reports", "bg_placeholders.md")
 
 PLACEHOLDER_RE = re.compile(r"\bid\((\d+)\)")
+# PS2 original filename used as a placeholder (see commit ca962de):
+#   SCENEDAT.BIN_00000054.TM2_0000 -> id 54
+STEM_RE = re.compile(r"SCENEDAT\.BIN_0*(\d+)\.TM2_0000")
 
 
 def read_map(path):
@@ -88,7 +92,8 @@ def collect_hits(filled):
         except OSError:
             continue
         for i, line in enumerate(lines, 1):
-            ids = [int(m) for m in PLACEHOLDER_RE.findall(line)]
+            tokens = PLACEHOLDER_RE.findall(line) + STEM_RE.findall(line)
+            ids = [int(m) for m in tokens]
             if ids:
                 hits.append((rel, i, ids, line))
     return hits
@@ -115,10 +120,11 @@ def apply_replacements(filled, hits):
             return filled[num] if num in nums else match.group(0)
 
         new_text = PLACEHOLDER_RE.sub(_sub, text)
+        new_text = STEM_RE.sub(_sub, new_text)
         if new_text == text:
             continue
-        before = len(PLACEHOLDER_RE.findall(text))
-        after = len(PLACEHOLDER_RE.findall(new_text))
+        before = len(PLACEHOLDER_RE.findall(text)) + len(STEM_RE.findall(text))
+        after = len(PLACEHOLDER_RE.findall(new_text)) + len(STEM_RE.findall(new_text))
         with io.open(path, "w", encoding="utf-8", errors="strict", newline="") as fh:
             fh.write(new_text)
         changed_files += 1
@@ -178,7 +184,7 @@ def main():
     # UTF-8 отчёт с деталями
     os.makedirs(os.path.dirname(args.out_path), exist_ok=True)
     with io.open(args.out_path, "w", encoding="utf-8", newline="") as fh:
-        fh.write("# Заглушки id(K) — сверка с references/image_id_map.csv\n\n")
+        fh.write("# Заглушки id(K) / SCENEDAT-стems — сверка с references/image_id_map.csv\n\n")
         fh.write("* справочник: `%s` (id: %d, заполнено имя: %d)\n"
                  % (os.path.relpath(args.map_path, ROOT), len(all_ids), len(filled)))
         fh.write("* режим: %s\n\n" % ("APPLY" if args.apply else "DRY-RUN"))

@@ -38,38 +38,38 @@ image_id,kind,filename,source,notes,uses,chapters
 32,bg,kitchen,03 [BG stage image=+32],пиксельная сверка 2026-10-03: MAE 1.082 (следующий 9.724 bg/kitchen_evening),28,03;04;05;11;12;23
 33,bg,kitchen_evening,03 [BG stage image=+33],пиксельная сверка 2026-10-03: MAE 1.052 (следующий 9.579 bg/kitchen),5,03
 34,bg,kitchen_night,23 [BG stage image=+34],пиксельная сверка 2026-10-03: MAE 0.952 (следующий 13.869 bg/kitchen),2,23
-35,bg,SCENEDAT.BIN_00000035.TM2_0000,10 [BG stage image=+35],ORIGINAL placeholder (2026-11-25),52,10;13;16;18;24;27;28
-36,bg,SCENEDAT.BIN_00000036.TM2_0000,05 [BG stage image=+36],ORIGINAL placeholder (2026-11-25),9,05
-37,bg,SCENEDAT.BIN_00000037.TM2_0000,05 [BG stage image=+37],ORIGINAL placeholder (2026-11-25),1,05
+35,bg,royal_reception_room,10 [BG stage image=+35],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000035.TM2_0000 = bg/royal_reception_room.webp (MAE 2.628, gap 9.932, uses 56)",52,10;13;16;18;24;27;28
+36,bg,royal_reception_room_evening,05 [BG stage image=+36],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000036.TM2_0000 = bg/royal_reception_room_evening.webp (MAE 2.507, gap 9.610, uses 10)",9,05
+37,bg,royal_reception_room_night,05 [BG stage image=+37],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000037.TM2_0000 = bg/royal_reception_room_night.webp (MAE 2.380, gap 25.940, uses 3)",1,05
 38,bg,town,02 [BG stage image=+38],пиксельная сверка 2026-10-03: MAE 1.343 (следующий 43.919 bg/town_evening),72,02;03;05;06;07;12;13;26;27
 39,bg,town_evening,03 [BG stage image=+39],пиксельная сверка 2026-10-03: MAE 0.997 (следующий 43.919 bg/town),1,03
 40,bg,town_night,07 [BG stage image=+40],пиксельная сверка 2026-10-03: MAE 0.844 (следующий 28.270 bg/forest_night),33,07;08;12;14;15;27
-41,bg,SCENEDAT.BIN_00000041.TM2_0000,06 [BG stage image=+41],ORIGINAL placeholder (2026-11-25),128,06;07;08;09;13;14;15;16;26;27;28
-42,bg,SCENEDAT.BIN_00000042.TM2_0000,07 [BG stage image=+42],ORIGINAL placeholder (2026-11-26, decimal id),16,07;09;27
-43,bg,SCENEDAT.BIN_00000043.TM2_0000,06 [BG stage image=+43],ORIGINAL placeholder (2026-11-26, decimal id),88,06;07;08;09;12;14;15;27
+41,bg,room_bed,06 [BG stage image=+41],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000041.TM2_0000 = bg/room_bed.webp (MAE 1.222, gap 10.039, uses 143)",128,06;07;08;09;13;14;15;16;26;27;28
+42,bg,room_bed_evening,07 [BG stage image=+42],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000042.TM2_0000 = bg/room_bed_evening.webp (MAE 1.150, gap 9.568, uses 21)", decimal id),16,07;09;27
+43,bg,room_bed_night,06 [BG stage image=+43],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000043.TM2_0000 = bg/room_bed_night.webp (MAE 1.073, gap 19.219, uses 123)", decimal id),88,06;07;08;09;12;14;15;27
 44,bg,cafe,06 [BG stage image=+44],пиксельная сверка 2026-10-03: MAE 0.750 (следующий 11.298 bg/cafe_evening),10,06;07
 45,bg,cafe_evening,26 [BG stage image=+45],пиксельная сверка 2026-10-03: MAE 0.681 (следующий 10.791 bg/cafe),2,26
 46,bg,cafe_night,06 [BG stage image=+46],пиксельная сверка 2026-10-03: MAE 0.610 (следующий 25.241 bg/cafe),2,06
 47,bg,cafe_entrance,02 [BG stage image=+47],пиксельная сверка 2026-10-03: MAE 0.993 (следующий 19.433 bg/cafe_entrance_evening),37,02;03;06;07;12;13;26
 49,bg,cafe_entrance_night,14 [BG stage image=+49],пиксельная сверка 2026-10-03: MAE 0.699 (следующий 30.509 bg/forest_night),27,14;15;27
-50,bg,SCENEDAT.BIN_00000050.TM2_0000,06 [BG stage image=+50],ORIGINAL placeholder (2026-11-25),36,06;12;13;26
-51,bg,SCENEDAT.BIN_00000051.TM2_0000,27 [BG stage image=+51],ORIGINAL placeholder (2026-11-25),1,27
-52,bg,SCENEDAT.BIN_00000052.TM2_0000,06 [BG stage image=+52],ORIGINAL placeholder (2026-11-25),13,06;08;14
-53,bg,SCENEDAT.BIN_00000053.TM2_0000,06 [BG stage image=+53],ORIGINAL placeholder (2026-11-25),30,06;08
-54,bg,SCENEDAT.BIN_00000054.TM2_0000,06 [BG stage image=+54],ORIGINAL placeholder (2026-11-25),101,06;08;12;27
-55,bg,SCENEDAT.BIN_00000055.TM2_0000,06 [BG stage image=+55],ORIGINAL placeholder (2026-11-25),1,06
-57,bg,SCENEDAT.BIN_00000057.TM2_0000,06 [BG stage image=+57],ORIGINAL placeholder (2026-11-25),2,06
+50,bg,theatre_entrance,06 [BG stage image=+50],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000050.TM2_0000 = bg/theatre_entrance.webp (MAE 2.143, gap 38.059, uses 51)",36,06;12;13;26
+51,bg,theatre_entrance_evening,27 [BG stage image=+51],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000051.TM2_0000 = bg/theatre_entrance_evening.webp (MAE 2.062, gap 37.945, uses 1)",1,27
+52,bg,theatre_entrance_night,06 [BG stage image=+52],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000052.TM2_0000 = bg/theatre_entrance_night.webp (MAE 1.889, gap 39.223, uses 27)",13,06;08;14
+53,bg,theatre_inside_2,06 [BG stage image=+53],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000053.TM2_0000 = bg/theatre_inside_2.webp (MAE 1.046, gap 65.311, uses 14)",30,06;08
+54,bg,theatre_inside,06 [BG stage image=+54],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000054.TM2_0000 = bg/theatre_inside.webp (MAE 1.207, gap 57.836, uses 146)",101,06;08;12;27
+55,bg,room_table,06 [BG stage image=+55],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000055.TM2_0000 = bg/room_table.webp (MAE 0.933, gap 10.849, uses 2)",1,06
+57,bg,room_table_night,06 [BG stage image=+57],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000057.TM2_0000 = bg/room_table_night.webp (MAE 0.852, gap 13.593, uses 2)",2,06
 58,bg,town_square,02 [BG stage image=+58],пиксельная сверка 2026-10-03: MAE 1.341 (следующий 9.559 bg/town_square_ruined),89,02;05;06;07;10;13;14;25;26;27
 59,bg,town_square_evening,05 [BG stage image=+59],пиксельная сверка 2026-10-03: MAE 1.003 (следующий 51.611 bg/yard_evening),10,05;12;17
 60,bg,town_square_night,01 [BG stage image=+60],пиксельная сверка 2026-10-03: MAE 0.978 (следующий 4.464 bg/town_square_night_blurred),42,01;07;08;14;15;17
 61,bg,town_square_ruined,09 [BG stage image=+61],пиксельная сверка 2026-10-03: MAE 1.398 (следующий 9.871 bg/town_square),24,09;16;24;27;28
-62,bg,SCENEDAT.BIN_00000062.TM2_0000,05 [BG stage image=+62],ORIGINAL placeholder (2026-11-26, decimal id),27,05;09;13;16;24;25;27;28
-63,bg,SCENEDAT.BIN_00000063.TM2_0000,05 [BG stage image=+63],ORIGINAL placeholder (2026-11-26, decimal id),1,05
-64,bg,SCENEDAT.BIN_00000064.TM2_0000,05 [BG stage image=+64],ORIGINAL placeholder (2026-11-25),12,05;14;15
+62,bg,royal_hallway,05 [BG stage image=+62],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000062.TM2_0000 = bg/royal_hallway.webp (MAE 1.988, gap 12.276, uses 26)", decimal id),27,05;09;13;16;24;25;27;28
+63,bg,royal_hallway_evening,05 [BG stage image=+63],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000063.TM2_0000 = bg/royal_hallway_evening.webp (MAE 1.796, gap 11.518, uses 3)", decimal id),1,05
+64,bg,royal_hallway_night,05 [BG stage image=+64],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000064.TM2_0000 = bg/royal_hallway_night.webp (MAE 1.823, gap 26.175, uses 25)",12,05;14;15
 65,bg,library,02 [BG stage image=+65],пиксельная сверка 2026-10-03: MAE 0.686 (следующий 7.422 bg/library_evening),6,02;11
 67,bg,library_night,05 [BG stage image=+67],пиксельная сверка 2026-10-03: MAE 0.595 (следующий 13.252 bg/library),2,05
-70,bg,SCENEDAT.BIN_00000070.TM2_0000,05 [BG stage image=+70],ORIGINAL placeholder (2026-11-25),31,05;18
-71,bg,SCENEDAT.BIN_00000071.TM2_0000,09 [BG stage image=+71],ORIGINAL placeholder (2026-11-25),26,09;13;16;24
+70,bg,royal_room_night,05 [BG stage image=+70],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000070.TM2_0000 = bg/royal_room_night.webp (MAE 1.817, gap 23.848, uses 32)",31,05;18
+71,bg,tower,09 [BG stage image=+71],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000071.TM2_0000 = bg/tower.webp (MAE 1.867, gap 39.281, uses 23)",26,09;13;16;24
 74,bg,dungeon,19 [BG stage image=+74],пиксельная сверка 2026-10-03: MAE 0.531 (следующий 21.058 bg/library_night),8,19;20
 75,bg,yard_ruined,19 [BG stage image=+75],пиксельная сверка 2026-10-03: MAE 1.352 (следующий 25.337 bg/yard),20,19
 78,bg,si_room,02 [BG stage image=+78],пиксельная сверка 2026-10-03: MAE 0.921 (следующий 14.645 bg/si_room_evening),7,02
@@ -86,7 +86,7 @@ image_id,kind,filename,source,notes,uses,chapters
 93,bg,room_night,03 [BG stage image=+93],пиксельная сверка 2026-10-03: MAE 0.822 (следующий 1.724 bg/louise_room_night),5,03
 94,bg,room,02 [BG stage image=+94],"сверка 2026-10-03: MAE 4.550 (следующий 5.320 bg/louise_room) — в PS2 это та же комната без стола и без ковра; сцены 1019/1021 с image=+94 в ch1 портированы как fade_fx(""bg tabitha_room"") = bg/room.webp (script-ch1_10.rpy:330,521) — имя room подтверждено авторским портом",17,02;22
 96,bg,room_night,03 [BG stage image=+96],"сверка 2026-10-03: MAE 4.230 — комната без ковра (room_night занят id93), следующий 4.950 bg/louise_room_night; PROVISIONAL: глава 3 ещё не портирована",10,03;29
-123,bg|cg,SCENEDAT.BIN_00000123.TM2_0000,05 [EVENT_CG event image=+123],ORIGINAL placeholder (2026-11-26, decimal id),8,05
+123,bg|cg,l_seat_4,05 [EVENT_CG event image=+123],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000123.TM2_0000 = cg/l_seat_4.webp (MAE 1.088, gap 40.911, uses 7)", decimal id),8,05
 1128,bg,overlay,02 [BG stage image=+1128],пиксельная сверка 2026-10-03: MAE 3.749 (следующий 38.704 cg/l_sick_3),1,02
 1129,bg,overlay,03 [BG stage image=+1129],пиксельная сверка 2026-10-03: MAE 4.513 (следующий 39.141 cg/l_sick_3),1,03
 1130,bg,overlay,04 [BG stage image=+1130],пиксельная сверка 2026-10-03: MAE 3.712 (следующий 38.672 cg/l_sick_3),1,04
@@ -136,7 +136,7 @@ image_id,kind,filename,source,notes,uses,chapters
 99,cg,terrorist2,01 [EVENT_CG event image=+99],пиксельная сверка 2026-10-03: MAE 0.840 (следующий 10.863 cg/terrorist3),1,01
 100,cg,ak_appear,03 [EVENT_CG event image=+100],znt1 (101).png → cg/ak_appear.webp (webp lossless 2026-10-05),2,03
 101,cg,ak_sky,03 [EVENT_CG event image=+101],znt1 (102).png → cg/ak_sky.webp (webp lossless 2026-10-05),1,03
-102,cg,SCENEDAT.BIN_00000102.TM2_0000,05 [EVENT_CG event image=+102],ORIGINAL placeholder (2026-11-25),1,05
+102,cg,ak_appear_evening,05 [EVENT_CG event image=+102],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000102.TM2_0000 = cg/ak_appear_evening.webp (MAE 1.457, gap 61.959, uses 4)",1,05
 103,cg,ha_forest,02 [EVENT_CG event image=+103],пиксельная сверка 2026-10-03: MAE 0.830 (следующий 1.393 cg/ha_forest_open),2,02
 106,cg,ha_hug,02 [EVENT_CG event image=+106],пиксельная сверка 2026-10-03: MAE 0.751 (следующий 6.608 cg/ha_hug_3),1,02
 107,cg,ha_hug_2,02 [EVENT_CG event image=+107],пиксельная сверка 2026-10-03: MAE 0.883 (следующий 6.955 cg/ha_hug),2,02
@@ -152,33 +152,33 @@ image_id,kind,filename,source,notes,uses,chapters
 117,cg,k_hug_2,04 [EVENT_CG event image=+117],пиксельная сверка 2026-10-03: MAE 0.982 (следующий 6.032 cg/k_hug),5,04
 118,cg,k_hug,02 [EVENT_CG event image=+118],пиксельная сверка 2026-10-03: MAE 0.863 (следующий 6.085 cg/k_hug_2),2,02;04
 119,cg,k_hug_3,05 [EVENT_CG event image=+119],пиксельная сверка 2026-10-03: MAE 0.941 (следующий 31.274 cg/k_hug),12,05;15;17;22;27;90
-120,cg,SCENEDAT.BIN_00000120.TM2_0000,05 [EVENT_CG event image=+120],ORIGINAL placeholder (2026-11-25),1,05
-121,cg,SCENEDAT.BIN_00000121.TM2_0000,05 [EVENT_CG event image=+121],ORIGINAL placeholder (2026-11-25),1,05
-122,cg,SCENEDAT.BIN_00000122.TM2_0000,05 [EVENT_CG event image=+122],ORIGINAL placeholder (2026-11-26, decimal id),2,05
-124,cg,SCENEDAT.BIN_00000124.TM2_0000,05 [EVENT_CG event image=+124],ORIGINAL placeholder (2026-11-26, decimal id),1,05
-125,cg,SCENEDAT.BIN_00000125.TM2_0000,05 [EVENT_CG event image=+125],ORIGINAL placeholder (2026-11-26, decimal id),1,05
-126,cg,SCENEDAT.BIN_00000126.TM2_0000,13 [EVENT_CG event image=+126],ORIGINAL placeholder (2026-11-26, decimal id),3,13
-127,cg,SCENEDAT.BIN_00000127.TM2_0000,13 [EVENT_CG event image=+127],ORIGINAL placeholder (2026-11-26, decimal id),3,13
-128,cg,SCENEDAT.BIN_00000128.TM2_0000,13 [EVENT_CG event image=+128],ORIGINAL placeholder (2026-11-25),6,13
-129,cg,SCENEDAT.BIN_00000129.TM2_0000,06 [EVENT_CG event image=+129],ORIGINAL placeholder (2026-11-25),1,06
-130,cg,SCENEDAT.BIN_00000130.TM2_0000,06 [EVENT_CG event image=+130],ORIGINAL placeholder (2026-11-25),5,06;19;24
-131,cg,SCENEDAT.BIN_00000131.TM2_0000,06 [EVENT_CG event image=+131],ORIGINAL placeholder (2026-11-25),1,06
-132,cg,SCENEDAT.BIN_00000132.TM2_0000,06 [EVENT_CG event image=+132],ORIGINAL placeholder (2026-11-25),1,06
-133,cg,SCENEDAT.BIN_00000133.TM2_0000,19 [EVENT_CG event image=+133],ORIGINAL placeholder (2026-11-25),2,19
-134,cg,SCENEDAT.BIN_00000134.TM2_0000,19 [EVENT_CG event image=+134],ORIGINAL placeholder (2026-11-25),1,19
-135,cg,SCENEDAT.BIN_00000135.TM2_0000,16 [EVENT_CG event image=+135],ORIGINAL placeholder (2026-11-25),8,16;18;24;27
-136,cg,SCENEDAT.BIN_00000136.TM2_0000,19 [EVENT_CG event image=+136],ORIGINAL placeholder (2026-11-25),1,19
-137,cg,SCENEDAT.BIN_00000137.TM2_0000,05 [EVENT_CG event image=+137],ORIGINAL placeholder (2026-11-25),8,05
-138,cg,SCENEDAT.BIN_00000138.TM2_0000,05 [EVENT_CG event image=+138],ORIGINAL placeholder (2026-11-26, decimal id),3,05
-139,cg,SCENEDAT.BIN_00000139.TM2_0000,09 [EVENT_CG event image=+139],ORIGINAL placeholder (2026-11-26, decimal id),7,09;13;16
-140,cg,SCENEDAT.BIN_00000140.TM2_0000,09 [EVENT_CG event image=+140],ORIGINAL placeholder (2026-11-26, decimal id),7,09;13;16;20;24;28
-141,cg,SCENEDAT.BIN_00000141.TM2_0000,09 [EVENT_CG event image=+141],ORIGINAL placeholder (2026-11-26, decimal id),7,09;13;16;20;24;28
-142,cg,SCENEDAT.BIN_00000142.TM2_0000,06 [EVENT_CG event image=+142],ORIGINAL placeholder (2026-11-26, decimal id),1,06
-143,cg,SCENEDAT.BIN_00000143.TM2_0000,06 [EVENT_CG event image=+143],ORIGINAL placeholder (2026-11-26, decimal id),1,06
-144,cg,SCENEDAT.BIN_00000144.TM2_0000,06 [EVENT_CG event image=+144],ORIGINAL placeholder (2026-11-25),1,06
-145,cg,SCENEDAT.BIN_00000145.TM2_0000,06 [EVENT_CG event image=+145],ORIGINAL placeholder (2026-11-25),1,06
-146,cg,SCENEDAT.BIN_00000146.TM2_0000,06 [EVENT_CG event image=+146],ORIGINAL placeholder (2026-11-25),1,06
-147,cg,SCENEDAT.BIN_00000147.TM2_0000,06 [EVENT_CG event image=+147],ORIGINAL placeholder (2026-11-25),1,06
+120,cg,l_seat,05 [EVENT_CG event image=+120],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000120.TM2_0000 = cg/l_seat.webp (MAE 1.712, gap 1.766, uses 2)",1,05
+121,cg,l_seat_2,05 [EVENT_CG event image=+121],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000121.TM2_0000 = cg/l_seat_2.webp (MAE 1.712, gap 1.777, uses 2)",1,05
+122,cg,l_seat_3,05 [EVENT_CG event image=+122],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000122.TM2_0000 = cg/l_seat_3.webp (MAE 1.804, gap 25.540, uses 3)", decimal id),2,05
+124,cg,si_confused,05 [EVENT_CG event image=+124],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000124.TM2_0000 = cg/si_confused.webp (MAE 1.828, gap 0.327, uses 2); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),1,05
+125,cg,si_confused_2,05 [EVENT_CG event image=+125],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000125.TM2_0000 = cg/si_confused_2.webp (MAE 1.826, gap 0.321, uses 2); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),1,05
+126,cg,s_ha_lie,13 [EVENT_CG event image=+126],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000126.TM2_0000 = cg/s_ha_lie.webp (MAE 1.639, gap 0.546, uses 3)", decimal id),3,13
+127,cg,s_ha_lie_2,13 [EVENT_CG event image=+127],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000127.TM2_0000 = cg/s_ha_lie_2.webp (MAE 1.635, gap 0.567, uses 3)", decimal id),3,13
+128,cg,s_ha_lie_3,13 [EVENT_CG event image=+128],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000128.TM2_0000 = cg/s_ha_lie_3.webp (MAE 1.674, gap 0.764, uses 6)",6,13
+129,cg,l_s_sylphid,06 [EVENT_CG event image=+129],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000129.TM2_0000 = cg/l_s_sylphid.webp (MAE 2.392, gap 47.798, uses 3)",1,06
+130,cg,l_s_sylphid_2,06 [EVENT_CG event image=+130],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000130.TM2_0000 = cg/l_s_sylphid_2.webp (MAE 1.980, gap 49.349, uses 8)",5,06;19;24
+131,cg,cat,06 [EVENT_CG event image=+131],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000131.TM2_0000 = cg/cat.webp (MAE 1.561, gap 6.198, uses 3)",1,06
+132,cg,cat_2,06 [EVENT_CG event image=+132],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000132.TM2_0000 = cg/cat_2.webp (MAE 1.553, gap 6.206, uses 3)",1,06
+133,cg,mouse,19 [EVENT_CG event image=+133],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000133.TM2_0000 = cg/mouse.webp (MAE 1.682, gap 64.182, uses 2)",2,19
+134,cg,mouse_2,19 [EVENT_CG event image=+134],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000134.TM2_0000 = cg/mouse_2.webp (MAE 1.643, gap 51.805, uses 1)",1,19
+135,cg,h_palace,16 [EVENT_CG event image=+135],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000135.TM2_0000 = cg/h_palace.webp (MAE 1.822, gap 59.737, uses 8)",8,16;18;24;27
+136,cg,l_cast_3,19 [EVENT_CG event image=+136],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000136.TM2_0000 = cg/l_cast_3.webp (MAE 2.108, gap 44.163, uses 1)",1,19
+137,cg,ha_school,05 [EVENT_CG event image=+137],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000137.TM2_0000 = cg/ha_school.webp (MAE 2.282, gap 5.838, uses 9)",8,05
+138,cg,ha_school_2,05 [EVENT_CG event image=+138],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000138.TM2_0000 = cg/ha_school_2.webp (MAE 2.300, gap 5.837, uses 4)", decimal id),3,05
+139,cg,cat_ak,09 [EVENT_CG event image=+139],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000139.TM2_0000 = cg/cat_ak.webp (MAE 1.909, gap 61.355, uses 6)", decimal id),7,09;13;16
+140,cg,l_cast,09 [EVENT_CG event image=+140],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000140.TM2_0000 = cg/l_cast.webp (MAE 1.751, gap 7.259, uses 6)", decimal id),7,09;13;16;20;24;28
+141,cg,l_cast_2,09 [EVENT_CG event image=+141],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000141.TM2_0000 = cg/l_cast_2.webp (MAE 2.166, gap 6.652, uses 6)", decimal id),7,09;13;16;20;24;28
+142,cg,l_dress,06 [EVENT_CG event image=+142],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000142.TM2_0000 = cg/l_dress.webp (MAE 2.032, gap 17.319, uses 1)", decimal id),1,06
+143,cg,si_dress,06 [EVENT_CG event image=+143],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000143.TM2_0000 = cg/si_dress.webp (MAE 2.141, gap 10.093, uses 1)", decimal id),1,06
+144,cg,t_dress,06 [EVENT_CG event image=+144],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000144.TM2_0000 = cg/t_dress.webp (MAE 2.165, gap 14.762, uses 1)",1,06
+145,cg,k_dress,06 [EVENT_CG event image=+145],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000145.TM2_0000 = cg/k_dress.webp (MAE 1.932, gap 27.939, uses 1)",1,06
+146,cg,h_dress,06 [EVENT_CG event image=+146],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000146.TM2_0000 = cg/h_dress.webp (MAE 2.183, gap 10.206, uses 1)",1,06
+147,cg,ha_dress,06 [EVENT_CG event image=+147],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000147.TM2_0000 = cg/ha_dress.webp (MAE 1.974, gap 24.565, uses 1)",1,06
 148,cg,l_s_forest,02 [EVENT_CG event image=+148],пиксельная сверка 2026-10-03: MAE 1.229 (следующий 4.229 cg/l_s_forest_s_speak),9,02;19
 149,cg,l_s_forest_s_speak,02 [EVENT_CG event image=+149],пиксельная сверка 2026-10-03: MAE 1.224 (следующий 4.274 cg/l_s_forest),3,02;19
 150,cg,l_s_forest_l_speak,02 [EVENT_CG event image=+150],пиксельная сверка 2026-10-03: MAE 1.234 (следующий 4.238 cg/l_s_forest_l_s_speak),10,02;19
@@ -189,70 +189,70 @@ image_id,kind,filename,source,notes,uses,chapters
 155,cg,ha_sick_3,03 [EVENT_CG event image=+155],пиксельная сверка 2026-10-03: MAE 0.994 (следующий 1.477 ha_sick_2); прямое соответствие 154/155/157/158 = ha_sick_5/3/2/base; id156 = ha_sick_4 — ассет существует; EVENT +156 в источнике не вызывается,30,03
 157,cg,ha_sick_2,03 [EVENT_CG event image=+157],пиксельная сверка 2026-10-03: MAE 0.984 (следующий 1.462 cg/ha_sick_3),9,03
 158,cg,ha_sick,02 [EVENT_CG event image=+158],пиксельная сверка 2026-10-03: MAE 0.972 (следующий 3.656 cg/ha_sick_3),1,02
-159,cg,SCENEDAT.BIN_00000159.TM2_0000,19 [EVENT_CG event image=+159],ORIGINAL placeholder (2026-11-26, decimal id),5,19
+159,cg,zero,19 [EVENT_CG event image=+159],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000159.TM2_0000 = cg/zero.webp (MAE 1.873, gap 35.597, uses 5)", decimal id),5,19
 161,cg,SCENEDAT.BIN_00000161.TM2_0000,90 [EVENT_CG event image=+161],ORIGINAL placeholder (2026-11-26, decimal id),21,90
-162,cg,SCENEDAT.BIN_00000162.TM2_0000,90 [EVENT_CG event image=+162],ORIGINAL placeholder (2026-11-26, decimal id),6,90
-163,cg,SCENEDAT.BIN_00000163.TM2_0000,90 [EVENT_CG event image=+163],ORIGINAL placeholder (2026-11-26, decimal id),10,90
+162,cg,l_stepon_s_2,90 [EVENT_CG event image=+162],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000162.TM2_0000 = cg/l_stepon_s_2.webp (MAE 1.360, gap 0.078, uses 6); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),6,90
+163,cg,l_stepon_s_3,90 [EVENT_CG event image=+163],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000163.TM2_0000 = cg/l_stepon_s_3.webp (MAE 1.334, gap 0.094, uses 10); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),10,90
 165,cg,s_dog,90 [EVENT_CG event image=+165],визуальная сверка 2026-11-21: SCENE 1539 (надевание ошейника) = cg/s_dog.webp; CG 213 = ready_to_blow (луиза с кнутом) — не ошейник,23,90
-166,cg,SCENEDAT.BIN_00000166.TM2_0000,90 [EVENT_CG event image=+166],ORIGINAL placeholder (2026-11-26, decimal id),6,90
-167,cg,SCENEDAT.BIN_00000167.TM2_0000,90 [EVENT_CG event image=+167],ORIGINAL placeholder (2026-11-26, decimal id),10,90
-168,cg,SCENEDAT.BIN_00000168.TM2_0000,90 [EVENT_CG event image=+168],ORIGINAL placeholder (2026-11-26, decimal id),19,90
-169,cg,SCENEDAT.BIN_00000169.TM2_0000,90 [EVENT_CG event image=+169],ORIGINAL placeholder (2026-11-26, decimal id),15,90
-170,cg,SCENEDAT.BIN_00000170.TM2_0000,90 [EVENT_CG event image=+170],ORIGINAL placeholder (2026-11-26, decimal id),12,90
-171,cg,SCENEDAT.BIN_00000171.TM2_0000,90 [EVENT_CG event image=+171],ORIGINAL placeholder (2026-11-26, decimal id),5,90
-172,cg,SCENEDAT.BIN_00000172.TM2_0000,90 [EVENT_CG event image=+172],ORIGINAL placeholder (2026-11-26, decimal id),6,90
-173,cg,SCENEDAT.BIN_00000173.TM2_0000,90 [EVENT_CG event image=+173],ORIGINAL placeholder (2026-11-26, decimal id),9,90
-174,cg,SCENEDAT.BIN_00000174.TM2_0000,90 [EVENT_CG event image=+174],ORIGINAL placeholder (2026-11-26, decimal id),11,90
-175,cg,SCENEDAT.BIN_00000175.TM2_0000,90 [EVENT_CG event image=+175],ORIGINAL placeholder (2026-11-26, decimal id),7,90
-176,cg,SCENEDAT.BIN_00000176.TM2_0000,90 [EVENT_CG event image=+176],ORIGINAL placeholder (2026-11-26, decimal id),21,90
-177,cg,SCENEDAT.BIN_00000177.TM2_0000,90 [EVENT_CG event image=+177],ORIGINAL placeholder (2026-11-26, decimal id),13,90
-178,cg,SCENEDAT.BIN_00000178.TM2_0000,90 [EVENT_CG event image=+178],ORIGINAL placeholder (2026-11-26, decimal id),21,90
+166,cg,s_dog_2,90 [EVENT_CG event image=+166],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000166.TM2_0000 = cg/s_dog_2.webp (MAE 1.767, gap 0.415, uses 6); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),6,90
+167,cg,s_dog_3,90 [EVENT_CG event image=+167],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000167.TM2_0000 = cg/s_dog_3.webp (MAE 1.777, gap 0.504, uses 9)", decimal id),10,90
+168,cg,s_tied,90 [EVENT_CG event image=+168],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000168.TM2_0000 = cg/s_tied.webp (MAE 2.022, gap 0.806, uses 19)", decimal id),19,90
+169,cg,s_tied_2,90 [EVENT_CG event image=+169],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000169.TM2_0000 = cg/s_tied_2.webp (MAE 2.020, gap 0.823, uses 15)", decimal id),15,90
+170,cg,l_door,90 [EVENT_CG event image=+170],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000170.TM2_0000 = cg/l_door.webp (MAE 1.540, gap 39.761, uses 11)", decimal id),12,90
+171,cg,l_door_2,90 [EVENT_CG event image=+171],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000171.TM2_0000 = cg/l_door_2.webp (MAE 1.713, gap 0.467, uses 4); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),5,90
+172,cg,l_door_3,90 [EVENT_CG event image=+172],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000172.TM2_0000 = cg/l_door_3.webp (MAE 1.725, gap 0.468, uses 6); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),6,90
+173,cg,s_dress,90 [EVENT_CG event image=+173],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000173.TM2_0000 = cg/s_dress.webp (MAE 1.742, gap 11.865, uses 9)", decimal id),9,90
+174,cg,s_dress_2,90 [EVENT_CG event image=+174],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000174.TM2_0000 = cg/s_dress_2.webp (MAE 1.737, gap 0.640, uses 11)", decimal id),11,90
+175,cg,s_dress_3,90 [EVENT_CG event image=+175],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000175.TM2_0000 = cg/s_dress_3.webp (MAE 1.744, gap 0.631, uses 7)", decimal id),7,90
+176,cg,l_whip,90 [EVENT_CG event image=+176],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000176.TM2_0000 = cg/l_whip.webp (MAE 1.613, gap 0.691, uses 21)", decimal id),21,90
+177,cg,l_whip_2,90 [EVENT_CG event image=+177],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000177.TM2_0000 = cg/l_whip_2.webp (MAE 1.606, gap 0.634, uses 12)", decimal id),13,90
+178,cg,l_whip_3,90 [EVENT_CG event image=+178],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000178.TM2_0000 = cg/l_whip_3.webp (MAE 1.607, gap 0.693, uses 21)", decimal id),21,90
 179,cg,l_feed,91 [EVENT_CG event image=+179],пиксельная сверка 2026-10-03: MAE 0.839 (следующий 1.585 cg/l_feed_2),25,91
 180,cg,l_feed_2,91 [EVENT_CG event image=+180],пиксельная сверка 2026-10-03: MAE 0.830 (следующий 1.582 cg/l_feed),8,91
 181,cg,l_feed_3,91 [EVENT_CG event image=+181],пиксельная сверка 2026-10-03: MAE 0.843 (следующий 1.854 cg/l_feed_2),5,91
-182,cg,SCENEDAT.BIN_00000182.TM2_0000,91 [EVENT_CG event image=+182],ORIGINAL placeholder (2026-11-26, decimal id),39,91
-183,cg,SCENEDAT.BIN_00000183.TM2_0000,91 [EVENT_CG event image=+183],ORIGINAL placeholder (2026-11-26, decimal id),8,91
-184,cg,SCENEDAT.BIN_00000184.TM2_0000,91 [EVENT_CG event image=+184],ORIGINAL placeholder (2026-11-26, decimal id),5,91
-185,cg,SCENEDAT.BIN_00000185.TM2_0000,91 [EVENT_CG event image=+185],ORIGINAL placeholder (2026-11-26, decimal id),17,91
-186,cg,SCENEDAT.BIN_00000186.TM2_0000,91 [EVENT_CG event image=+186],ORIGINAL placeholder (2026-11-26, decimal id),1,91
-187,cg,SCENEDAT.BIN_00000187.TM2_0000,91 [EVENT_CG event image=+187],ORIGINAL placeholder (2026-11-26, decimal id),20,91
-188,cg,SCENEDAT.BIN_00000188.TM2_0000,91 [EVENT_CG event image=+188],ORIGINAL placeholder (2026-11-26, decimal id),17,91
-189,cg,SCENEDAT.BIN_00000189.TM2_0000,91 [EVENT_CG event image=+189],ORIGINAL placeholder (2026-11-26, decimal id),7,91
-190,cg,SCENEDAT.BIN_00000190.TM2_0000,91 [EVENT_CG event image=+190],ORIGINAL placeholder (2026-11-26, decimal id),41,91
-191,cg,SCENEDAT.BIN_00000191.TM2_0000,91 [EVENT_CG event image=+191],ORIGINAL placeholder (2026-11-26, decimal id),20,91
-192,cg,SCENEDAT.BIN_00000192.TM2_0000,91 [EVENT_CG event image=+192],ORIGINAL placeholder (2026-11-26, decimal id),16,91
-193,cg,SCENEDAT.BIN_00000193.TM2_0000,91 [EVENT_CG event image=+193],ORIGINAL placeholder (2026-11-26, decimal id),10,91
-194,cg,SCENEDAT.BIN_00000194.TM2_0000,91 [EVENT_CG event image=+194],ORIGINAL placeholder (2026-11-26, decimal id),1,91
-195,cg,SCENEDAT.BIN_00000195.TM2_0000,91 [EVENT_CG event image=+195],ORIGINAL placeholder (2026-11-26, decimal id),1,91
-196,cg,SCENEDAT.BIN_00000196.TM2_0000,91 [EVENT_CG event image=+196],ORIGINAL placeholder (2026-11-26, decimal id),4,91
+182,cg,l_ear,91 [EVENT_CG event image=+182],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000182.TM2_0000 = cg/l_ear.webp (MAE 1.474, gap 0.062, uses 39); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),39,91
+183,cg,l_ear_2,91 [EVENT_CG event image=+183],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000183.TM2_0000 = cg/l_ear_2.webp (MAE 1.475, gap 2.357, uses 8)", decimal id),8,91
+184,cg,l_ear_3,91 [EVENT_CG event image=+184],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000184.TM2_0000 = cg/l_ear_3.webp (MAE 1.471, gap 0.074, uses 5); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),5,91
+185,cg,l_s_sleep,91 [EVENT_CG event image=+185],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000185.TM2_0000 = cg/l_s_sleep.webp (MAE 1.690, gap 9.167, uses 16)", decimal id),17,91
+186,cg,l_s_sleep_2,91 [EVENT_CG event image=+186],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000186.TM2_0000 = cg/l_s_sleep_2.webp (MAE 1.697, gap 9.114, uses 1)", decimal id),1,91
+187,cg,l_swimsuit,91 [EVENT_CG event image=+187],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000187.TM2_0000 = cg/l_swimsuit.webp (MAE 1.380, gap 1.004, uses 20)", decimal id),20,91
+188,cg,l_swimsuit_2,91 [EVENT_CG event image=+188],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000188.TM2_0000 = cg/l_swimsuit_2.webp (MAE 1.401, gap 0.985, uses 17)", decimal id),17,91
+189,cg,l_swimsuit_3,91 [EVENT_CG event image=+189],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000189.TM2_0000 = cg/l_swimsuit_3.webp (MAE 1.400, gap 1.084, uses 7)", decimal id),7,91
+190,cg,s_l_lie,91 [EVENT_CG event image=+190],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000190.TM2_0000 = cg/s_l_lie.webp (MAE 1.574, gap 0.861, uses 41)", decimal id),41,91
+191,cg,s_l_lie_2,91 [EVENT_CG event image=+191],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000191.TM2_0000 = cg/s_l_lie_2.webp (MAE 1.575, gap 0.862, uses 20)", decimal id),20,91
+192,cg,s_l_lie_3,91 [EVENT_CG event image=+192],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000192.TM2_0000 = cg/s_l_lie_3.webp (MAE 1.591, gap 1.284, uses 16)", decimal id),16,91
+193,cg,l_s_stick,91 [EVENT_CG event image=+193],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000193.TM2_0000 = cg/l_s_stick.webp (MAE 1.265, gap 0.741, uses 10)", decimal id),10,91
+194,cg,l_s_stick_2,91 [EVENT_CG event image=+194],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000194.TM2_0000 = cg/l_s_stick_2.webp (MAE 1.257, gap 0.758, uses 1)", decimal id),1,91
+195,cg,l_s_stick_3,91 [EVENT_CG event image=+195],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000195.TM2_0000 = cg/l_s_stick_3.webp (MAE 1.261, gap 0.761, uses 1)", decimal id),1,91
+196,cg,l_s_stick_4,91 [EVENT_CG event image=+196],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000196.TM2_0000 = cg/l_s_stick_4.webp (MAE 1.244, gap 0.759, uses 4)", decimal id),4,91
 198,cg,l_sick_2,04 [EVENT_CG event image=+198],пиксельная сверка 2026-10-03: MAE 0.934 (следующий 1.450 cg/l_sick_4),5,04
 199,cg,l_sick_3,04 [EVENT_CG event image=+199],пиксельная сверка 2026-10-03: MAE 0.923 (следующий 3.223 cg/l_sick_2),4,04;05
 200,cg,l_sick_4,04 [EVENT_CG event image=+200],пиксельная сверка 2026-10-03: MAE 0.935 (следующий 1.446 cg/l_sick_2),3,04
-201,cg,SCENEDAT.BIN_00000201.TM2_0000,05 [EVENT_CG event image=+201],ORIGINAL placeholder (2026-11-26, decimal id),1,05
-202,cg,SCENEDAT.BIN_00000202.TM2_0000,05 [EVENT_CG event image=+202],ORIGINAL placeholder (2026-11-26, decimal id),9,05
-203,cg,SCENEDAT.BIN_00000203.TM2_0000,05 [EVENT_CG event image=+203],ORIGINAL placeholder (2026-11-26, decimal id),5,05
-204,cg,SCENEDAT.BIN_00000204.TM2_0000,06 [EVENT_CG event image=+204],ORIGINAL placeholder (2026-11-26, decimal id),6,06
+201,cg,l_read,05 [EVENT_CG event image=+201],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000201.TM2_0000 = cg/l_read.webp (MAE 1.409, gap 9.657, uses 3)", decimal id),1,05
+202,cg,l_read_2,05 [EVENT_CG event image=+202],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000202.TM2_0000 = cg/l_read_2.webp (MAE 1.633, gap 4.250, uses 19)", decimal id),9,05
+203,cg,l_read_3,05 [EVENT_CG event image=+203],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000203.TM2_0000 = cg/l_read_3.webp (MAE 1.621, gap 4.256, uses 11)", decimal id),5,05
+204,cg,l_dress_sit,06 [EVENT_CG event image=+204],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000204.TM2_0000 = cg/l_dress_sit.webp (MAE 1.937, gap 5.497, uses 5)", decimal id),6,06
 205,cg,SCENEDAT.BIN_00000205.TM2_0000,06 [EVENT_CG event image=+205],ORIGINAL placeholder (2026-11-26, decimal id),1,06
-206,cg,SCENEDAT.BIN_00000206.TM2_0000,05 [EVENT_CG event image=+206],ORIGINAL placeholder (2026-11-26, decimal id),3,05;16;28
-207,cg,SCENEDAT.BIN_00000207.TM2_0000,05 [EVENT_CG event image=+207],ORIGINAL placeholder (2026-11-26, decimal id),7,05;16;18;28
+206,cg,h_l_audience,05 [EVENT_CG event image=+206],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000206.TM2_0000 = cg/h_l_audience.webp (MAE 1.554, gap 7.602, uses 5)", decimal id),3,05;16;28
+207,cg,h_l_audience_2,05 [EVENT_CG event image=+207],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000207.TM2_0000 = cg/h_l_audience_2.webp (MAE 1.571, gap 7.563, uses 9)", decimal id),7,05;16;18;28
 208,cg,l_milk,03 [EVENT_CG event image=+208],,5,03
-211,cg,SCENEDAT.BIN_00000211.TM2_0000,19 [EVENT_CG event image=+211],ORIGINAL placeholder (2026-11-26, decimal id),1,19
-212,cg,SCENEDAT.BIN_00000212.TM2_0000,20 [EVENT_CG event image=+212],ORIGINAL placeholder (2026-11-26, decimal id),1,20
+211,cg,l_hug_s,19 [EVENT_CG event image=+211],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000211.TM2_0000 = cg/l_hug_s.webp (MAE 1.551, gap 52.351, uses 1)", decimal id),1,19
+212,cg,l_kiss,20 [EVENT_CG event image=+212],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000212.TM2_0000 = cg/l_kiss.webp (MAE 1.417, gap 61.421, uses 1)", decimal id),1,20
 213,cg,ready_to_blow,02 [EVENT_CG event image=+213],пиксельная сверка 2026-10-03: MAE 1.054 (следующий 19.280 cg/ready_to_blow_2),47,02;09;18;21;22;25;90
 214,cg,ready_to_blow_2,18 [EVENT_CG event image=+214],пиксельная сверка 2026-10-03: MAE 0.843 (следующий 19.003 cg/ready_to_blow),57,18;91
 215,cg,si_wakeup,02 [EVENT_CG event image=+215],пиксельная сверка 2026-10-03: MAE 0.804 (следующий 2.747 cg/si_wakeup_2),3,02;23
 216,cg,si_wakeup_2,02 [EVENT_CG event image=+216],пиксельная сверка 2026-10-03: MAE 0.789 (следующий 2.735 cg/si_wakeup),5,02;23
 217,cg,SCENEDAT.BIN_00000217.TM2_0000,04 [EVENT_CG event image=+217],ORIGINAL placeholder (2026-11-26, decimal id),5,04
 218,cg,SCENEDAT.BIN_00000218.TM2_0000,04 [EVENT_CG event image=+218],ORIGINAL placeholder (2026-11-26, decimal id),5,04
-219,cg,SCENEDAT.BIN_00000219.TM2_0000,04 [EVENT_CG event image=+219],ORIGINAL placeholder (2026-11-26, decimal id),6,04
-220,cg,SCENEDAT.BIN_00000220.TM2_0000,04 [EVENT_CG event image=+220],ORIGINAL placeholder (2026-11-26, decimal id),5,04
-221,cg,SCENEDAT.BIN_00000221.TM2_0000,06 [EVENT_CG event image=+221],ORIGINAL placeholder (2026-11-26, decimal id),7,06;23
-222,cg,SCENEDAT.BIN_00000222.TM2_0000,06 [EVENT_CG event image=+222],ORIGINAL placeholder (2026-11-26, decimal id),2,06;23
-223,cg,SCENEDAT.BIN_00000223.TM2_0000,23 [EVENT_CG event image=+223],ORIGINAL placeholder (2026-11-26, decimal id),1,23
-224,cg,SCENEDAT.BIN_00000224.TM2_0000,24 [EVENT_CG event image=+224],ORIGINAL placeholder (2026-11-26, decimal id),7,24
-225,cg,SCENEDAT.BIN_00000225.TM2_0000,24 [EVENT_CG event image=+225],ORIGINAL placeholder (2026-11-26, decimal id),2,24
-226,cg,SCENEDAT.BIN_00000226.TM2_0000,24 [EVENT_CG event image=+226],ORIGINAL placeholder (2026-11-26, decimal id),2,24
-227,cg,SCENEDAT.BIN_00000227.TM2_0000,24 [EVENT_CG event image=+227],ORIGINAL placeholder (2026-11-26, decimal id),5,24
+219,cg,si_knit,04 [EVENT_CG event image=+219],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000219.TM2_0000 = cg/si_knit.webp (MAE 2.017, gap 1.017, uses 5)", decimal id),6,04
+220,cg,si_knit_2,04 [EVENT_CG event image=+220],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000220.TM2_0000 = cg/si_knit_2.webp (MAE 2.037, gap 0.989, uses 5)", decimal id),5,04
+221,cg,si_watch,06 [EVENT_CG event image=+221],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000221.TM2_0000 = cg/si_watch.webp (MAE 1.845, gap 0.717, uses 6)", decimal id),7,06;23
+222,cg,si_watch_2,06 [EVENT_CG event image=+222],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000222.TM2_0000 = cg/si_watch_2.webp (MAE 1.848, gap 0.732, uses 1)", decimal id),2,06;23
+223,cg,si_cook,23 [EVENT_CG event image=+223],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000223.TM2_0000 = cg/si_cook.webp (MAE 2.020, gap 61.461, uses 3)", decimal id),1,23
+224,cg,si_amulet,24 [EVENT_CG event image=+224],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000224.TM2_0000 = cg/si_amulet.webp (MAE 1.953, gap 0.271, uses 7); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),7,24
+225,cg,si_amulet_2,24 [EVENT_CG event image=+225],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000225.TM2_0000 = cg/si_amulet_2.webp (MAE 1.943, gap 0.306, uses 2); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),2,24
+226,cg,si_kiss,24 [EVENT_CG event image=+226],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000226.TM2_0000 = cg/si_kiss.webp (MAE 1.640, gap 69.370, uses 2)", decimal id),2,24
+227,cg,si_zero,24 [EVENT_CG event image=+227],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000227.TM2_0000 = cg/si_zero.webp (MAE 1.973, gap 54.952, uses 5)", decimal id),5,24
 228,cg,t_library_read,02 [EVENT_CG event image=+228],пиксельная сверка 2026-10-03: MAE 1.038 (следующий 6.906 cg/t_library_read_2),15,02
 229,cg,t_library_read_2,02 [EVENT_CG event image=+229],пиксельная сверка 2026-10-03: MAE 1.037 (следующий 6.884 cg/t_library_read),6,02
 230,cg,t_library_read_4,02 [EVENT_CG event image=+230],пиксельная сверка 2026-10-03: MAE 1.080 (следующий 6.918 cg/t_library_read_3),1,02
@@ -260,69 +260,69 @@ image_id,kind,filename,source,notes,uses,chapters
 232,cg,t_massage,02 [EVENT_CG event image=+232],пиксельная сверка 2026-10-03: MAE 1.041 (следующий 1.319 cg/t_massage_3),1,02
 233,cg,t_massage_2,02 [EVENT_CG event image=+233],пиксельная сверка 2026-10-03: MAE 1.033 (следующий 1.872 cg/t_massage),1,02
 234,cg,t_massage_3,02 [EVENT_CG event image=+234],пиксельная сверка 2026-10-03: MAE 1.036 (следующий 1.307 cg/t_massage),1,02
-236,cg,SCENEDAT.BIN_00000236.TM2_0000,04 [EVENT_CG event image=+236],ORIGINAL placeholder (2026-11-26, decimal id),10,04
-237,cg,SCENEDAT.BIN_00000237.TM2_0000,04 [EVENT_CG event image=+237],ORIGINAL placeholder (2026-11-26, decimal id),6,04
-238,cg,SCENEDAT.BIN_00000238.TM2_0000,27 [EVENT_CG event image=+238],ORIGINAL placeholder (2026-11-26, decimal id),1,27
-239,cg,SCENEDAT.BIN_00000239.TM2_0000,27 [EVENT_CG event image=+239],ORIGINAL placeholder (2026-11-26, decimal id),1,27
-240,cg,SCENEDAT.BIN_00000240.TM2_0000,27 [EVENT_CG event image=+240],ORIGINAL placeholder (2026-11-26, decimal id),5,27
-241,cg,SCENEDAT.BIN_00000241.TM2_0000,27 [EVENT_CG event image=+241],ORIGINAL placeholder (2026-11-26, decimal id),2,27
-243,cg,SCENEDAT.BIN_00000243.TM2_0000,27 [EVENT_CG event image=+243],ORIGINAL placeholder (2026-11-26, decimal id),1,27
-244,cg,SCENEDAT.BIN_00000244.TM2_0000,26 [EVENT_CG event image=+244],ORIGINAL placeholder (2026-11-26, decimal id),5,26
-245,cg,SCENEDAT.BIN_00000245.TM2_0000,28 [EVENT_CG event image=+245],ORIGINAL placeholder (2026-11-26, decimal id),1,28
-246,cg,SCENEDAT.BIN_00000246.TM2_0000,26 [EVENT_CG event image=+246],ORIGINAL placeholder (2026-11-26, decimal id),1,26
+236,cg,t_sylphid,04 [EVENT_CG event image=+236],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000236.TM2_0000 = cg/t_sylphid.webp (MAE 1.680, gap 5.179, uses 8)", decimal id),10,04
+237,cg,t_sylphid_2,04 [EVENT_CG event image=+237],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000237.TM2_0000 = cg/t_sylphid_2.webp (MAE 1.686, gap 5.168, uses 7)", decimal id),6,04
+238,cg,t_promise,27 [EVENT_CG event image=+238],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000238.TM2_0000 = cg/t_promise.webp (MAE 1.704, gap 0.370, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),1,27
+239,cg,t_promise_2,27 [EVENT_CG event image=+239],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000239.TM2_0000 = cg/t_promise_2.webp (MAE 1.698, gap 0.407, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),1,27
+240,cg,t_sick,27 [EVENT_CG event image=+240],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000240.TM2_0000 = cg/t_sick.webp (MAE 1.940, gap 2.351, uses 5)", decimal id),5,27
+241,cg,t_sick_2,27 [EVENT_CG event image=+241],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000241.TM2_0000 = cg/t_sick_2.webp (MAE 1.966, gap 2.225, uses 2)", decimal id),2,27
+243,cg,t_sick_4,27 [EVENT_CG event image=+243],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000243.TM2_0000 = cg/t_sick_4.webp (MAE 2.009, gap 2.000, uses 1)", decimal id),1,27
+244,cg,t_s_up,26 [EVENT_CG event image=+244],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000244.TM2_0000 = cg/t_s_up.webp (MAE 1.553, gap 42.422, uses 5)", decimal id),5,26
+245,cg,t_kiss,28 [EVENT_CG event image=+245],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000245.TM2_0000 = cg/t_kiss.webp (MAE 1.801, gap 59.630, uses 1)", decimal id),1,28
+246,cg,k_t,26 [EVENT_CG event image=+246],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000246.TM2_0000 = cg/k_t.webp (MAE 1.798, gap 56.973, uses 1)", decimal id),1,26
 247,cg,k_swim,03 [EVENT_CG event image=+247],,1,03
-248,cg,SCENEDAT.BIN_00000248.TM2_0000,15 [EVENT_CG event image=+248],ORIGINAL placeholder (2026-11-26, decimal id),5,15
-249,cg,SCENEDAT.BIN_00000249.TM2_0000,14 [EVENT_CG event image=+249],ORIGINAL placeholder (2026-11-26, decimal id),4,14
-250,cg,SCENEDAT.BIN_00000250.TM2_0000,14 [EVENT_CG event image=+250],ORIGINAL placeholder (2026-11-26, decimal id),4,14
-251,cg,SCENEDAT.BIN_00000251.TM2_0000,15 [EVENT_CG event image=+251],ORIGINAL placeholder (2026-11-26, decimal id),1,15
-252,cg,SCENEDAT.BIN_00000252.TM2_0000,15 [EVENT_CG event image=+252],ORIGINAL placeholder (2026-11-26, decimal id),8,15
-253,cg,SCENEDAT.BIN_00000253.TM2_0000,15 [EVENT_CG event image=+253],ORIGINAL placeholder (2026-11-26, decimal id),6,15
-254,cg,SCENEDAT.BIN_00000254.TM2_0000,15 [EVENT_CG event image=+254],ORIGINAL placeholder (2026-11-26, decimal id),1,15
-255,cg,SCENEDAT.BIN_00000255.TM2_0000,16 [EVENT_CG event image=+255],ORIGINAL placeholder (2026-11-26, decimal id),1,16
-256,cg,SCENEDAT.BIN_00000256.TM2_0000,06 [EVENT_CG event image=+256],ORIGINAL placeholder (2026-11-25),5,06
-257,cg,SCENEDAT.BIN_00000257.TM2_0000,06 [EVENT_CG event image=+257],ORIGINAL placeholder (2026-11-25),8,06
-258,cg,SCENEDAT.BIN_00000258.TM2_0000,06 [EVENT_CG event image=+258],ORIGINAL placeholder (2026-11-25),3,06
-259,cg,SCENEDAT.BIN_00000259.TM2_0000,13 [EVENT_CG event image=+259],ORIGINAL placeholder (2026-11-25),7,13;16;18;24
-260,cg,SCENEDAT.BIN_00000260.TM2_0000,07 [EVENT_CG event image=+260],ORIGINAL placeholder (2026-11-25),7,07
-261,cg,SCENEDAT.BIN_00000261.TM2_0000,07 [EVENT_CG event image=+261],ORIGINAL placeholder (2026-11-25),2,07
-262,cg,SCENEDAT.BIN_00000262.TM2_0000,07 [EVENT_CG event image=+262],ORIGINAL placeholder (2026-11-25),1,07
-263,cg,SCENEDAT.BIN_00000263.TM2_0000,07 [EVENT_CG event image=+263],ORIGINAL placeholder (2026-11-25),2,07
-264,cg,SCENEDAT.BIN_00000264.TM2_0000,08 [EVENT_CG event image=+264],ORIGINAL placeholder (2026-11-25),1,08
-265,cg,SCENEDAT.BIN_00000265.TM2_0000,09 [EVENT_CG event image=+265],ORIGINAL placeholder (2026-11-25),2,09
-266,cg,SCENEDAT.BIN_00000266.TM2_0000,09 [EVENT_CG event image=+266],ORIGINAL placeholder (2026-11-26, decimal id),1,09
-267,cg,SCENEDAT.BIN_00000267.TM2_0000,09 [EVENT_CG event image=+267],ORIGINAL placeholder (2026-11-26, decimal id),1,09
-268,cg,SCENEDAT.BIN_00000268.TM2_0000,10 [EVENT_CG event image=+268],ORIGINAL placeholder (2026-11-26, decimal id),1,10
+248,cg,s_k_fight,15 [EVENT_CG event image=+248],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000248.TM2_0000 = cg/s_k_fight.webp (MAE 2.323, gap 48.297, uses 5)", decimal id),5,15
+249,cg,k_lie,14 [EVENT_CG event image=+249],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000249.TM2_0000 = cg/k_lie.webp (MAE 2.065, gap 57.450, uses 4)", decimal id),4,14
+250,cg,k_magic,14 [EVENT_CG event image=+250],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000250.TM2_0000 = cg/k_magic.webp (MAE 2.292, gap 58.767, uses 4)", decimal id),4,14
+251,cg,k_wounded,15 [EVENT_CG event image=+251],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000251.TM2_0000 = cg/k_wounded.webp (MAE 1.886, gap 50.134, uses 1)", decimal id),1,15
+252,cg,k_cute,15 [EVENT_CG event image=+252],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000252.TM2_0000 = cg/k_cute.webp (MAE 1.604, gap 1.063, uses 13)", decimal id),8,15
+253,cg,k_cute_2,15 [EVENT_CG event image=+253],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000253.TM2_0000 = cg/k_cute_2.webp (MAE 1.591, gap 1.081, uses 10)", decimal id),6,15
+254,cg,k_knee,15 [EVENT_CG event image=+254],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000254.TM2_0000 = cg/k_knee.webp (MAE 1.549, gap 59.053, uses 2)", decimal id),1,15
+255,cg,k_cute_3,16 [EVENT_CG event image=+255],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000255.TM2_0000 = cg/k_cute_3.webp (MAE 2.362, gap 51.592, uses 1)", decimal id),1,16
+256,cg,h_w,06 [EVENT_CG event image=+256],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000256.TM2_0000 = cg/h_w.webp (MAE 1.901, gap 61.553, uses 11)",5,06
+257,cg,h_hug_s,06 [EVENT_CG event image=+257],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000257.TM2_0000 = cg/h_hug_s.webp (MAE 1.707, gap 0.175, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)",8,06
+258,cg,h_hug_s_2,06 [EVENT_CG event image=+258],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000258.TM2_0000 = cg/h_hug_s_2.webp (MAE 1.707, gap 0.168, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)",3,06
+259,cg,s_h_lie,13 [EVENT_CG event image=+259],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000259.TM2_0000 = cg/s_h_lie.webp (MAE 1.721, gap 56.732, uses 7)",7,13;16;18;24
+260,cg,h_table,07 [EVENT_CG event image=+260],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000260.TM2_0000 = cg/h_table.webp (MAE 2.142, gap 0.376, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)",7,07
+261,cg,h_table_2,07 [EVENT_CG event image=+261],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000261.TM2_0000 = cg/h_table_2.webp (MAE 2.130, gap 0.381, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)",2,07
+262,cg,h_ring,07 [EVENT_CG event image=+262],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000262.TM2_0000 = cg/h_ring.webp (MAE 1.995, gap 1.463, uses 1)",1,07
+263,cg,h_ring_2,07 [EVENT_CG event image=+263],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000263.TM2_0000 = cg/h_ring_2.webp (MAE 2.012, gap 1.475, uses 2)",2,07
+264,cg,h_w_2,08 [EVENT_CG event image=+264],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000264.TM2_0000 = cg/h_w_2.webp (MAE 1.473, gap 58.781, uses 1)",1,08
+265,cg,h_bed,09 [EVENT_CG event image=+265],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000265.TM2_0000 = cg/h_bed.webp (MAE 1.649, gap 0.397, uses 2); PROVISIONAL (похожие варианты, gap < 0.5)",2,09
+266,cg,h_bed_2,09 [EVENT_CG event image=+266],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000266.TM2_0000 = cg/h_bed_2.webp (MAE 1.634, gap 0.379, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),1,09
+267,cg,h_kiss,09 [EVENT_CG event image=+267],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000267.TM2_0000 = cg/h_kiss.webp (MAE 1.564, gap 23.270, uses 1)", decimal id),1,09
+268,cg,h_kiss_2,10 [EVENT_CG event image=+268],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000268.TM2_0000 = cg/h_kiss_2.webp (MAE 1.498, gap 23.463, uses 5)", decimal id),1,10
 269,cg,s_ha_book,03 [EVENT_CG event image=+269],,1,03
-270,cg,SCENEDAT.BIN_00000270.TM2_0000,04 [EVENT_CG event image=+270],ORIGINAL placeholder (2026-11-26, decimal id),5,04
-271,cg,SCENEDAT.BIN_00000271.TM2_0000,06 [EVENT_CG event image=+271],ORIGINAL placeholder (2026-11-26, decimal id),1,06
-272,cg,SCENEDAT.BIN_00000272.TM2_0000,04 [EVENT_CG event image=+272],ORIGINAL placeholder (2026-11-25),1,04
+270,cg,ha_zero,04 [EVENT_CG event image=+270],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000270.TM2_0000 = cg/ha_zero.webp (MAE 1.641, gap 50.954, uses 3)", decimal id),5,04
+271,cg,ha_naked,06 [EVENT_CG event image=+271],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000271.TM2_0000 = cg/ha_naked.webp (MAE 1.622, gap 53.984, uses 3)", decimal id),1,06
+272,cg,ha_crying,04 [EVENT_CG event image=+272],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000272.TM2_0000 = cg/ha_crying.webp (MAE 1.784, gap 61.708, uses 2)",1,04
 273,cg,ha_moon,02 [EVENT_CG event image=+273],пиксельная сверка 2026-10-03: MAE 1.241 (следующий 52.031 bg/town_night),6,02;11
-274,cg,SCENEDAT.BIN_00000274.TM2_0000,11 [EVENT_CG event image=+274],ORIGINAL placeholder (2026-11-25),5,11
-275,cg,SCENEDAT.BIN_00000275.TM2_0000,11 [EVENT_CG event image=+275],ORIGINAL placeholder (2026-11-25),5,11
-276,cg,SCENEDAT.BIN_00000276.TM2_0000,13 [EVENT_CG event image=+276],ORIGINAL placeholder (2026-11-25),1,13
-277,cg,SCENEDAT.BIN_00000277.TM2_0000,06 [EVENT_CG event image=+277],ORIGINAL placeholder (2026-11-25),2,06;12
-278,cg,SCENEDAT.BIN_00000278.TM2_0000,21 [EVENT_CG event image=+278],ORIGINAL placeholder (2026-11-25),2,21
-279,cg,SCENEDAT.BIN_00000279.TM2_0000,21 [EVENT_CG event image=+279],ORIGINAL placeholder (2026-11-25),1,21
-280,cg,SCENEDAT.BIN_00000280.TM2_0000,21 [EVENT_CG event image=+280],ORIGINAL placeholder (2026-11-25),2,21
-281,cg,SCENEDAT.BIN_00000281.TM2_0000,21 [EVENT_CG event image=+281],ORIGINAL placeholder (2026-11-25),2,21
-282,cg,SCENEDAT.BIN_00000282.TM2_0000,25 [EVENT_CG event image=+282],ORIGINAL placeholder (2026-11-26, decimal id),1,25
-283,cg,SCENEDAT.BIN_00000283.TM2_0000,25 [EVENT_CG event image=+283],ORIGINAL placeholder (2026-11-26, decimal id),2,25
-284,cg,SCENEDAT.BIN_00000284.TM2_0000,25 [EVENT_CG event image=+284],ORIGINAL placeholder (2026-11-26, decimal id),5,25
-285,cg,SCENEDAT.BIN_00000285.TM2_0000,29 [EVENT_CG event image=+285],ORIGINAL placeholder (2026-11-26, decimal id),2,29
-286,cg,SCENEDAT.BIN_00000286.TM2_0000,29 [EVENT_CG event image=+286],ORIGINAL placeholder (2026-11-26, decimal id),2,29
-287,cg,SCENEDAT.BIN_00000287.TM2_0000,29 [EVENT_CG event image=+287],ORIGINAL placeholder (2026-11-26, decimal id),5,29
-288,cg,SCENEDAT.BIN_00000288.TM2_0000,29 [EVENT_CG event image=+288],ORIGINAL placeholder (2026-11-25),5,29
-289,cg,SCENEDAT.BIN_00000289.TM2_0000,29 [EVENT_CG event image=+289],ORIGINAL placeholder (2026-11-25),1,29
-290,cg,SCENEDAT.BIN_00000290.TM2_0000,17 [EVENT_CG event image=+290],ORIGINAL placeholder (2026-11-25),1,17
-291,cg,SCENEDAT.BIN_00000291.TM2_0000,17 [EVENT_CG event image=+291],ORIGINAL placeholder (2026-11-25),2,17
-292,cg,SCENEDAT.BIN_00000292.TM2_0000,17 [EVENT_CG event image=+292],ORIGINAL placeholder (2026-11-25),1,17
-293,cg,SCENEDAT.BIN_00000293.TM2_0000,10 [EVENT_CG event image=+293],ORIGINAL placeholder (2026-11-25),1,10
-294,cg,SCENEDAT.BIN_00000294.TM2_0000,10 [EVENT_CG event image=+294],ORIGINAL placeholder (2026-11-25),2,10
-295,cg,SCENEDAT.BIN_00000295.TM2_0000,10 [EVENT_CG event image=+295],ORIGINAL placeholder (2026-11-25),2,10
-296,cg,SCENEDAT.BIN_00000296.TM2_0000,10 [EVENT_CG event image=+296],ORIGINAL placeholder (2026-11-25),3,10
-297,cg,SCENEDAT.BIN_00000297.TM2_0000,12 [EVENT_CG event image=+297],ORIGINAL placeholder (2026-11-25),2,12
-298,cg,SCENEDAT.BIN_00000298.TM2_0000,12 [EVENT_CG event image=+298],ORIGINAL placeholder (2026-11-26, decimal id),1,12
-299,cg,SCENEDAT.BIN_00000299.TM2_0000,12 [EVENT_CG event image=+299],ORIGINAL placeholder (2026-11-26, decimal id),2,12
+274,cg,ha_writing,11 [EVENT_CG event image=+274],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000274.TM2_0000 = cg/ha_writing.webp (MAE 1.933, gap 6.461, uses 6)",5,11
+275,cg,ha_writing_2,11 [EVENT_CG event image=+275],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000275.TM2_0000 = cg/ha_writing_2.webp (MAE 1.895, gap 6.481, uses 6)",5,11
+276,cg,ha_kiss,13 [EVENT_CG event image=+276],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000276.TM2_0000 = cg/ha_kiss.webp (MAE 1.815, gap 61.386, uses 1)",1,13
+277,cg,si_earth,06 [EVENT_CG event image=+277],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000277.TM2_0000 = cg/si_earth.webp (MAE 1.847, gap 64.331, uses 2)",2,06;12
+278,cg,l_hug,21 [EVENT_CG event image=+278],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000278.TM2_0000 = cg/l_hug.webp (MAE 1.729, gap 0.609, uses 2)",2,21
+279,cg,l_hug_2,21 [EVENT_CG event image=+279],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000279.TM2_0000 = cg/l_hug_2.webp (MAE 1.741, gap 0.626, uses 1)",1,21
+280,cg,l_swimsuit_sit,21 [EVENT_CG event image=+280],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000280.TM2_0000 = cg/l_swimsuit_sit.webp (MAE 1.932, gap 1.049, uses 2)",2,21
+281,cg,l_swimsuit_sit_2,21 [EVENT_CG event image=+281],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000281.TM2_0000 = cg/l_swimsuit_sit_2.webp (MAE 1.937, gap 1.066, uses 2)",2,21
+282,cg,si_hug,25 [EVENT_CG event image=+282],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000282.TM2_0000 = cg/si_hug.webp (MAE 1.984, gap 70.293, uses 1)", decimal id),1,25
+283,cg,si_sailor,25 [EVENT_CG event image=+283],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000283.TM2_0000 = cg/si_sailor.webp (MAE 1.532, gap 0.511, uses 2)", decimal id),2,25
+284,cg,si_sailor_2,25 [EVENT_CG event image=+284],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000284.TM2_0000 = cg/si_sailor_2.webp (MAE 1.553, gap 0.519, uses 5)", decimal id),5,25
+285,cg,s_t_classroom,29 [EVENT_CG event image=+285],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000285.TM2_0000 = cg/s_t_classroom.webp (MAE 1.727, gap 0.141, uses 2); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),2,29
+286,cg,s_t_classroom_2,29 [EVENT_CG event image=+286],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000286.TM2_0000 = cg/s_t_classroom_2.webp (MAE 1.726, gap 0.159, uses 2); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),2,29
+287,cg,t_cook,29 [EVENT_CG event image=+287],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000287.TM2_0000 = cg/t_cook.webp (MAE 2.051, gap 8.380, uses 5)", decimal id),5,29
+288,cg,t_cook_2,29 [EVENT_CG event image=+288],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000288.TM2_0000 = cg/t_cook_2.webp (MAE 2.055, gap 0.199, uses 5); PROVISIONAL (похожие варианты, gap < 0.5)",5,29
+289,cg,t_cook_3,29 [EVENT_CG event image=+289],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000289.TM2_0000 = cg/t_cook_3.webp (MAE 2.061, gap 0.208, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)",1,29
+290,cg,s_k_fireworks,17 [EVENT_CG event image=+290],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000290.TM2_0000 = cg/s_k_fireworks.webp (MAE 2.306, gap 58.892, uses 1)",1,17
+291,cg,s_k_lie,17 [EVENT_CG event image=+291],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000291.TM2_0000 = cg/s_k_lie.webp (MAE 1.694, gap 0.904, uses 2)",2,17
+292,cg,s_k_lie_2,17 [EVENT_CG event image=+292],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000292.TM2_0000 = cg/s_k_lie_2.webp (MAE 1.682, gap 0.943, uses 1)",1,17
+293,cg,h_kiss_3,10 [EVENT_CG event image=+293],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000293.TM2_0000 = cg/h_kiss_3.webp (MAE 1.431, gap 56.839, uses 4)",1,10
+294,cg,h_seat,10 [EVENT_CG event image=+294],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000294.TM2_0000 = cg/h_seat.webp (MAE 1.430, gap 0.599, uses 7)",2,10
+295,cg,h_seat_2,10 [EVENT_CG event image=+295],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000295.TM2_0000 = cg/h_seat_2.webp (MAE 1.416, gap 0.778, uses 5)",2,10
+296,cg,h_seat_3,10 [EVENT_CG event image=+296],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000296.TM2_0000 = cg/h_seat_3.webp (MAE 1.411, gap 0.576, uses 8)",3,10
+297,cg,ha_hug_s,12 [EVENT_CG event image=+297],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000297.TM2_0000 = cg/ha_hug_s.webp (MAE 1.374, gap 0.633, uses 1)",2,12
+298,cg,ha_hug_s_2,12 [EVENT_CG event image=+298],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000298.TM2_0000 = cg/ha_hug_s_2.webp (MAE 1.373, gap 0.094, uses 1); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),1,12
+299,cg,ha_hug_s_3,12 [EVENT_CG event image=+299],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000299.TM2_0000 = cg/ha_hug_s_3.webp (MAE 1.380, gap 0.091, uses 2); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),2,12
 1174,cg,black,01 [EVENT_CG event image=+1174],"сверка 2026-10-03: титульная карточка: белый вшитый текст на чистом чёрном (mean 8.9, std 31.1); chapter_01:44 → overlay_screen(None, ""My name is Louise ... La Vallière"") — script-ch0.rpy:23; scene_name=None даёт scene black",1,01
 1175,cg,black,01 [EVENT_CG event image=+1175],"сверка 2026-10-03: титульная карточка: белый вшитый текст на чистом чёрном (mean 4.4, std 22.0); chapter_01:62 → overlay_screen(None, ""The Pentagon that governs the five powers"") — script-ch0.rpy:38; scene_name=None даёт scene black",1,01
 1176,cg,black,01 [EVENT_CG event image=+1176],"сверка 2026-10-03: титульная карточка: белый вшитый текст на чистом чёрном (mean 8.5, std 33.3); chapter_01:87 → overlay_screen(None, ""Bestow blessings ... my familiar"") — script-ch0.rpy:67; scene_name=None даёт scene black",1,01

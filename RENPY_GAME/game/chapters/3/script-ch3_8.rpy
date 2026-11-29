@@ -17,7 +17,7 @@
 # null-многоточие 1059 (тег ch3.8_null_1059).
 # COFFEE в датах 1060/1061/1062 → pause(1.0) (сигнатура не реализована).
 # SE (se0 play=+69 в сцене 213 и se1 stop=1 на границах сцен) не портируется.
-# Сцена 207: [EVENT_CG +272] — CG без имени, заглушка SCENEDAT.BIN_00000272.TM2_0000.
+# Сцена 207: [EVENT_CG +272] — CG без имени, ha_crying.
 
 label ch3_8:
     # ==== SCENE 207 ==== (RESET: [BGM +25]/[BG +26] = текущее состояние)
@@ -57,9 +57,9 @@ label ch3_8:
     # [BGM stop=1000][lay1 hide][lay5 hide][BG hide][EVENT_CG +272][TRANS]
     # [BGM play=+17] → t16 (fade покрывает удаление спрайтов и фона; во время
     # CG спрайты не показываются — реплики 2228–2232/6007–6008/3231–3232/14720
-    # звучат поверх CG; CG без имени → заглушка ha_crying)
+ # звучат поверх CG; CG без имени → ha_crying)
     stop music fadeout 1.0
-    $ fade_fx("SCENEDAT.BIN_00000272.TM2_0000", type="cg", new_music="t16")
+    $ fade_fx("ha_crying", type="cg", new_music="t16")
 
     voice "ch3.8_ha_002"
     ha "Because I played sick, it all blew up into this huge mess! I'm so sorry, everyone!"

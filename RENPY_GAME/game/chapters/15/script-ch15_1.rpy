@@ -57,7 +57,7 @@ label ch15_1_scene_619:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+700, level=160, dir=1C]
     # キュルケ：おはよっ！  [voice 3764]
@@ -95,7 +95,7 @@ label ch15_1_scene_620:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：ああ、よく眠れたよ。
     voice "ch15_s_004"
@@ -140,7 +140,7 @@ label ch15_1_scene_621:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：なんだか、変な夢を見た気がする……。  [voice 13024]
     voice "ch15_s_007"
@@ -176,7 +176,7 @@ label ch15_1_scene_622:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：あ、あの、キュルケさん？  [voice 13027]
     voice "ch15_s_010"
@@ -220,7 +220,7 @@ label ch15_1_scene_623:
     # [BGM      bgm      play=+19]
     play music t18 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：そ、そうだ！
     voice "ch15_s_014"
@@ -298,7 +298,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay6     hide, reset]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # キュルケ：……。  [voice 3775]
@@ -341,7 +341,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # モンモランシー：……おつかれさま。  [voice 4141]
@@ -749,7 +749,7 @@ label ch15_1_scene_628:
 label ch15_1_scene_629:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
@@ -783,7 +783,7 @@ label ch15_1_scene_630:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：春奈は俺が止めてみせる。  [voice 13056]
     voice "ch15_s_040"
@@ -824,7 +824,7 @@ label ch15_1_scene_631:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：悪いのはウェザリーなんだ。  [voice 13058]
     voice "ch15_s_042"
@@ -876,7 +876,7 @@ label ch15_1_scene_632:
     # [BGM      bgm      play=+26]
     play music t25 fadein 1.0
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000041.TM2_0000")
+    $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だから公演のとき、あんなに俺達を
     voice "ch15_s_046"

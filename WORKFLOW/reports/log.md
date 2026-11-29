@@ -37,3 +37,33 @@ CLASSIFICATION → INVESTIGATION → DISPOSITION. Кириллица и япон
 `audio_converter.py` и медиа-утилиты). **RECHECK.** `check_project --no-report` —
 `RESULT: OK` (1567 labels, 15807 voices); `py_compile` всех утилит — rc=0;
 `task_board status` работает. **DISPOSITION.** `FIXED`.
+
+## 2026-11-30 — переименование id-заглушек картинок в осмысленные имена
+
+**DETECT.** В скриптах 82 файлов использовались заглушки `SCENEDAT.BIN_00000NNN.TM2_0000`
+(десятичный id PS2 вместо имени), хотя на диске лежат именованные `.webp` с подтверждённой
+пиксельной сверкой (Suffix `si_bag`, `s_dog`, `ha_crying` и др. — прецеденты коммитов
+`1b5a6fb`/`9209469`).
+**CLASSIFICATION.** `ERROR` (заглушка там, где доказано имя) + `WARNING` для 25 пар с
+малым отрывом от второго кандидата (`gap < 0.5`).
+**INVESTIGATION.** `tools/match_image_stems.py`: 207 десятичных стемов в `images/{bg,cg}` против
+202 именованных webp; два прохода (миниатюры 128×96 → полный размер 640×448), метрика RGB MAE.
+206 стемов имеют сильную пару (MAE ≤ 5), из них 156 реально используются в скриптах.
+Контрольная проверка метода: 165→`s_dog`, 217→`si_bag`, 218→`si_bag_2`, 272→`ha_crying` —
+совпало с ранее принятыми решениями. Взаимно-однозначность 156 имён — 156 уникальных имён.
+**DECIDE.** Переименовать все 156 используемых пар. 25 пар с `gap < 0.5` помечены
+`PROVISIONAL` в `notes` справочника (переименование не заблокировано: UNCERTAINTY ≠ STOP).
+Оставить без переименования: `id(1151)`, `id(1142)` (нет ассетов), `id(786)` (нет строки в
+справочнике), `id(66)` в QA-тесте (нет строки в справочнике).
+**EDIT.** `tools/apply_stem_naming.py --apply`: заполнено 155 строк `image_id_map.csv` (id 66
+в справочнике отсутствует), добавлено 153 объявления `image bg/cg` в `definitions.rpy`;
+`tools/replace_bg_placeholders.py --apply` (расширен на форму `SCENEDAT.BIN_…`): 1468 замен
+в 82 `.rpy`; исправлены 11 комментариев с устаревшим словом «заглушка».
+**RECHECK.** `check_project.py` — `RESULT: OK` (errors=0); `check_renpy_syntax.py` (весь проект)
+— OK; `check_placeholders.py` — OK (2 незаполненных id в справочнике);`syntax` после правки
+комментариев — OK. Осталось 13 незаполненных заглушек (только бездоказательные).
+Сборка Ren'Py SDK недоступна на Windows-хосте (только в devcontainer) — оговаривается в отчёте.
+**DISPOSITION.** `FIXED` (25 пар — `PROVISIONAL`, требуют повторной сверки при появлении
+архива PS2).
+**RECORD.** Доказательная таблица — `WORKFLOW/reports/image_stem_match.md`; остатки —
+`WORKFLOW/reports/bg_placeholders.md`; итог — `WORKFLOW/reports/stem_rename.md`.

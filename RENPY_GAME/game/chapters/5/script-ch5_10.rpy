@@ -4,7 +4,7 @@
 # future ch5_11 scene-343 dispatcher; 1872/1874/1875 remain external S11 routes.
 
 label ch5_10:
-    $ fade_fx("SCENEDAT.BIN_00000057.TM2_0000", new_music="t28")
+    $ fade_fx("room_table_night", new_music="t28")
     $ show_sprites(("w 1"))
     voice "ch5.10_w_001"
     w "It is a relief that it worked out.{#ch5_10_v15995}"
@@ -106,7 +106,7 @@ label ch5_10_date_louise:
     voice "ch5.10_s_007"
     s "I-I do not know what to say to that…{#ch5_10_v8634}"
     $ show_sprites(())
-    $ dissolve_fx("SCENEDAT.BIN_00000204.TM2_0000", type="cg")
+    $ dissolve_fx("l_dress_sit", type="cg")
     voice "ch5.10_s_008"
     s "What an amazing meal. It must have cost a fortune, did it not?{#ch5_10_v8635}"
     voice "ch5.10_l_007"
@@ -145,7 +145,7 @@ label ch5_10_date_siesta:
     voice "ch5.10_s_013"
     s "You bet!{#ch5_10_v8649}"
     $ show_sprites(())
-    $ dissolve_fx("SCENEDAT.BIN_00000221.TM2_0000", type="cg")
+    $ dissolve_fx("si_watch", type="cg")
     voice "ch5.10_s_014"
     s "Whoa, what is this!{#ch5_10_v8650}"
     voice "ch5.10_s_015"
@@ -167,7 +167,7 @@ label ch5_10_date_siesta:
     voice "ch5.10_s_018"
     s "Wow, even chopsticks! Siesta, you really thought of everything! All right, let us eat!{#ch5_10_v8654}"
     $ show_sprites(())
-    $ dissolve_fx("SCENEDAT.BIN_00000221.TM2_0000", type="cg")
+    $ dissolve_fx("si_watch", type="cg")
     voice "ch5.10_si_009"
     si "But food from your country is strange, is it not?{#ch5_10_v14271}"
     voice "ch5.10_s_019"
@@ -191,7 +191,7 @@ label ch5_10_date_siesta:
             jump ch5_11_date_siesta_1112
 
 label ch5_10_date_kirche:
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000", new_music="t21")
+    $ fade_fx("theatre_inside", new_music="t21")
     $ show_sprites(("k 1"))
     voice "ch5.10_k_001"
     k "Ah, my beloved. How deeply I loved you.{#ch5_10_v2795}"
@@ -235,7 +235,7 @@ label ch5_10_date_kirche:
     voice "ch5.10_s_027"
     s "Sure, why not.{#ch5_10_v8699}"
     $ show_sprites(("k 1", "s 3"))
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     voice "ch5.10_s_028"
     s "My beloved. But I shall not regret it.{#ch5_10_v8700}"
     voice "ch5.10_s_029"

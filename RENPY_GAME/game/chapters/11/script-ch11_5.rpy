@@ -4,7 +4,7 @@
 # Выход: сцена 510 = начало главы 12 (jump ch12).
 # Голоса: ch11d_<spk>_<NNN> (id в references/voice_id_map.csv).
 # EN-база в сценарии; JA/RU — в game/tl/{japanese,russian}/ch11d_*.rpy.
-# BGM: +17→t16, +4→t3. Фоны: +90→sky_night, +40→town_night, +43→SCENEDAT.BIN_00000043.TM2_0000.
+# BGM: +17→t16, +4→t3. Фоны: +90→sky_night, +40→town_night, +43→room_bed_night.
 
 label date_haruna_ch11:
     # Гейт на входе в дату (4 call-site'а в script-ch11_4.rpy:465/496/528/545):
@@ -43,7 +43,7 @@ label ch11_5_s1179:
     voice "ch11d_ha_001"
     ha "Ehehe, you found me.{#ch11d_ha_001}"
     # [BG +43]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    $ fade_fx("room_bed_night")
     voice "ch11d_s_005"
     s "You idiot! A girl out in the city at night is dangerous!{#ch11d_s_005}"
     voice "ch11d_s_006"

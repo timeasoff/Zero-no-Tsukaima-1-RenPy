@@ -16,8 +16,8 @@ label ch8_2_scene_417:
     $ show_sprites(("SCENEDAT.BIN_00000786.TM2_0000"))
     # [BGM bgm play=+16 → t15]
     play music t15 fadein 1.0
-    # [BG stage image=+42 level=200 → SCENEDAT.BIN_00000042.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+    # [BG stage image=+42 level=200 → room_bed_evening]
+    $ fade_fx("room_bed_evening")
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
     play sound sfx_0059
@@ -26,7 +26,7 @@ label ch8_2_scene_417:
     $ show_sprites(None)
     $ fade_fx(None)
     # [EVENT_CG event image=+267 level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000267.TM2_0000", type="cg")
+    $ dissolve_fx("h_kiss", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+22 → t21]
     play music t21 fadein 1.0
@@ -49,8 +49,8 @@ label ch8_2_scene_417:
     # [SPRITE lay8 hide] [SPRITE lay5 hide] [BG stage hide] [EVENT_CG event hide]
     $ show_sprites(None)
     $ fade_fx(None)
-    # [BG stage image=+42 level=200 → SCENEDAT.BIN_00000042.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+    # [BG stage image=+42 level=200 → room_bed_evening]
+    $ fade_fx("room_bed_evening")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE lay5 image=+427 level=160 dir=2A → s 3]
     $ show_sprites(("s 3",))
@@ -73,8 +73,8 @@ label ch8_2_scene_418:
     $ show_sprites(("SCENEDAT.BIN_00000786.TM2_0000"))
     # [BGM bgm play=+16 → t15]
     play music t15 fadein 1.0
-    # [BG stage image=+42 level=200 → SCENEDAT.BIN_00000042.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+    # [BG stage image=+42 level=200 → room_bed_evening]
+    $ fade_fx("room_bed_evening")
     # [SPRITE lay8 hide]
     $ show_sprites(None)
     # [SPRITE lay8 image=+786 level=160 dir=1C → h 2]
@@ -93,8 +93,8 @@ label ch8_2_scene_419:
     # [SPRITE lay5 image=+427 level=160 dir=2A → s 3]
     # [BGM bgm play=+22 → t21]
     play music t21 fadein 1.0
-    # [BG stage image=+42 level=200 → SCENEDAT.BIN_00000042.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000042.TM2_0000")
+    # [BG stage image=+42 level=200 → room_bed_evening]
+    $ fade_fx("room_bed_evening")
     # ルイズ：サ～イ～ト～！！  [voice 7421]
     voice "ch8_l_015"
     l "Saaai～to～!! {#ch8_l_015}"
@@ -166,8 +166,8 @@ label ch8_2_scene_419:
     # → next scene 420
 
     # ==== SCENE 420 ====
-    # [BG stage image=+43 level=200 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG stage image=+43 level=200 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20 → t19]
     play music t19 fadein 1.0
@@ -407,8 +407,8 @@ label ch8_2_scene_419:
     # → next scene 421
 
     # ==== SCENE 421 ====
-    # [BG stage image=+43 level=200 → SCENEDAT.BIN_00000043.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+    # [BG stage image=+43 level=200 → room_bed_night]
+    $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+28 → t27]
     play music t27 fadein 1.0
@@ -641,8 +641,8 @@ label ch8_2_scene_419:
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
             play music t27 fadein 1.0
-            # [BG stage image=+43 level=200 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG stage image=+43 level=200 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2"))
             # サイト：駄目ですよ、お姫さま。俺は許可できません。  [voice 13638]
@@ -674,8 +674,8 @@ label ch8_2_scene_419:
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
             play music t27 fadein 1.0
-            # [BG stage image=+43 level=200 → SCENEDAT.BIN_00000043.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000043.TM2_0000")
+            # [BG stage image=+43 level=200 → room_bed_night]
+            $ fade_fx("room_bed_night")
             # [SPRITE lay5 image=+390 level=160 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2"))
             # サイト：分かりました。俺も手伝います。  [voice 13640]

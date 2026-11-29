@@ -47,8 +47,8 @@ label ch7_2:
     $ show_sprites(("s 4 sad", "l 3 angry"))
     # [BGM play=+28 → t27] — музыка раньше фона (перезапуск после jump из части 1)
     play music t27 fadein 1.0
-    # [BG +54 → SCENEDAT.BIN_00000054.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    # [BG +54 → theatre_inside]
+    $ fade_fx("theatre_inside")
     # [lay1 hide]
     # [lay5 hide]
     $ show_sprites(None)
@@ -130,8 +130,8 @@ label ch7_2:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BACK       back()] — не портируется
-    # [BG +54 → SCENEDAT.BIN_00000054.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000", new_music="t24")
+    # [BG +54 → theatre_inside]
+    $ fade_fx("theatre_inside", new_music="t24")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1"))
@@ -210,8 +210,8 @@ label ch7_2:
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
             play music t24 fadein 1.0
-            # [BG +54 → SCENEDAT.BIN_00000054.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+            # [BG +54 → theatre_inside]
+            $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry", "l 1"))
             voice "ch7.2_s_006"
@@ -239,8 +239,8 @@ label ch7_2:
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
             play music t24 fadein 1.0
-            # [BG +54 → SCENEDAT.BIN_00000054.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+            # [BG +54 → theatre_inside]
+            $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry", "l 1"))
             voice "ch7.2_s_008"
@@ -276,8 +276,8 @@ label ch7_2:
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
             play music t24 fadein 1.0
-            # [BG +54 → SCENEDAT.BIN_00000054.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+            # [BG +54 → theatre_inside]
+            $ fade_fx("theatre_inside")
             # [lay5 +440 → s 4 sad]
             $ show_sprites(("s 4 sad", "l 1"))
             voice "ch7.2_s_010"
@@ -308,8 +308,8 @@ label ch7_2:
     $ show_sprites(("g 1 sad", "s 2 angry"))
     # [BGM play=+25 → t24] — музыка раньше фона
     play music t24 fadein 1.0
-    # [BG +54 → SCENEDAT.BIN_00000054.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    # [BG +54 → theatre_inside]
+    $ fade_fx("theatre_inside")
     # [lay5 hide]
     # [lay4 hide]
     $ show_sprites(None)
@@ -431,8 +431,8 @@ label ch7_2:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BACK       back()] — не портируется
-    # [BG +52 → SCENEDAT.BIN_00000052.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
+    # [BG +52 → theatre_entrance_night]
+    $ fade_fx("theatre_entrance_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0063
     # [VIBRATE vibrate(2)] — тряска (SE +63)
@@ -499,8 +499,8 @@ label ch7_2:
     # [EVENT_CG hide] — гаснет (без перехода)
     # [WAIT       waitAction(null, true)] — не портируется
     # [BACK       back()] — не портируется
-    # [BG +52 → SCENEDAT.BIN_00000052.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
+    # [BG +52 → theatre_entrance_night]
+    $ fade_fx("theatre_entrance_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
     # [MSGON      msgon()] — не портируется
@@ -526,8 +526,8 @@ label ch7_2:
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
             play music t26 fadein 1.0
-            # [BG +52 → SCENEDAT.BIN_00000052.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
+            # [BG +52 → theatre_entrance_night]
+            $ fade_fx("theatre_entrance_night")
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad"))
             voice "ch7.2_s_019"
@@ -557,8 +557,8 @@ label ch7_2:
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
             play music t26 fadein 1.0
-            # [BG +52 → SCENEDAT.BIN_00000052.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
+            # [BG +52 → theatre_entrance_night]
+            $ fade_fx("theatre_entrance_night")
             voice "ch7.2_s_022"
             s "Why would you ever take those people's side?{#ch7.2_s_022}"
             # JA[13535]: なんであいつらの味方をするんだ？
@@ -581,8 +581,8 @@ label ch7_2:
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
             play music t26 fadein 1.0
-            # [BG +52 → SCENEDAT.BIN_00000052.TM2_0000]
-            $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
+            # [BG +52 → theatre_entrance_night]
+            $ fade_fx("theatre_entrance_night")
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad"))
             voice "ch7.2_s_024"
@@ -609,8 +609,8 @@ label ch7_2:
     $ show_sprites(("s 2 angry"))
     # [BGM play=+27 → t26] — музыка раньше фона
     play music t26 fadein 1.0
-    # [BG +52 → SCENEDAT.BIN_00000052.TM2_0000]
-    $ fade_fx("SCENEDAT.BIN_00000052.TM2_0000")
+    # [BG +52 → theatre_entrance_night]
+    $ fade_fx("theatre_entrance_night")
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
     voice "ch7.2_ha_005"
     ha "Then let me introduce myself all over again. I am Haruna, and yet I am not Haruna. My name is 'Akina'.{#ch7.2_ha_005}"

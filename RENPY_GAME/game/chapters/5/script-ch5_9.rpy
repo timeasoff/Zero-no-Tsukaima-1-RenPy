@@ -13,7 +13,7 @@ label ch5_9:
 
 label ch5_9_r6_haruna:
     # ==== SCENE 1154 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t4 fadein 1.0
     $ show_sprites(("w 1"))
     voice "ch5.9_w_001"
@@ -35,7 +35,7 @@ label ch5_9_r6_haruna:
     th "……… …… …{#ch5_9_s1154_8}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1154_9}"
     # [EVENT_CG event image=+147, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000147.TM2_0000", type="cg")
+    $ dissolve_fx("ha_dress", type="cg")
     voice "ch5.9_s_001"
     s "We can buy a little time here.{#ch5_9_v8835}"
     voice "ch5.9_ha_003"
@@ -109,7 +109,7 @@ label ch5_9_r6_haruna:
             jump ch5_9_r6_haruna_1157
 label ch5_9_r6_haruna_1155:
     # ==== SCENE 1155 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t18 fadein 1.0
     voice "ch5.9_s_018"
     s "I really meant it…{#ch5_9_v8852}"
@@ -120,7 +120,7 @@ label ch5_9_r6_haruna_1155:
     jump ch5_9_r6_haruna_1158
 label ch5_9_r6_haruna_1156:
     # ==== SCENE 1156 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t18 fadein 1.0
     voice "ch5.9_s_020"
     s "I-it was only a play! Of course!{#ch5_9_v8854}"
@@ -129,7 +129,7 @@ label ch5_9_r6_haruna_1156:
     jump ch5_9_r6_haruna_1158
 label ch5_9_r6_haruna_1157:
     # ==== SCENE 1157 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t18 fadein 1.0
     voice "ch5.9_s_021"
     s "A-ahaha…{#ch5_9_v8855}"
@@ -147,7 +147,7 @@ label ch5_9_r6_haruna_1158:
     jump ch5_10
 label ch5_9_r5_henrietta:
     # ==== SCENE 1159 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t4 fadein 1.0
     $ show_sprites(("w 1"))
     voice "ch5.9_w_005"
@@ -176,7 +176,7 @@ label ch5_9_r5_henrietta:
     th "……… …… …{#ch5_9_s1159_64}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1159_65}"
     # [EVENT_CG event image=+146, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000146.TM2_0000", type="cg")
+    $ dissolve_fx("h_dress", type="cg")
     voice "ch5.9_s_023"
     s "We can buy a little time here.{#ch5_9_v8857}"
     voice "ch5.9_h_003"
@@ -259,7 +259,7 @@ label ch5_9_r5_henrietta:
             jump ch5_9_r5_henrietta_1162
 label ch5_9_r5_henrietta_1160:
     # ==== SCENE 1160 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t18 fadein 1.0
     voice "ch5.9_s_042"
     s "…Because I really meant it.{#ch5_9_v8876}"
@@ -270,7 +270,7 @@ label ch5_9_r5_henrietta_1160:
     jump ch5_9_r5_henrietta_1163
 label ch5_9_r5_henrietta_1161:
     # ==== SCENE 1161 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t18 fadein 1.0
     voice "ch5.9_s_044"
     s "I am sorry… I got carried away by myself.{#ch5_9_v8878}"
@@ -281,7 +281,7 @@ label ch5_9_r5_henrietta_1161:
     jump ch5_9_r5_henrietta_1163
 label ch5_9_r5_henrietta_1162:
     # ==== SCENE 1162 ====
-    $ fade_fx("SCENEDAT.BIN_00000054.TM2_0000")
+    $ fade_fx("theatre_inside")
     play music t18 fadein 1.0
     voice "ch5.9_s_046"
     s "A-ahaha…{#ch5_9_v8880}"

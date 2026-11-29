@@ -460,7 +460,7 @@ label ch17_1_scene_674:
 label ch17_1_scene_675:
 
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0
@@ -551,7 +551,7 @@ label ch17_1_scene_675:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
+    $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
@@ -626,7 +626,7 @@ label ch17_1_scene_675:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：地図を見てください。
     voice "ch17_h_010"
@@ -673,13 +673,13 @@ label ch17_1_scene_676:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+392, level=156, dir=1A]
     # サイト：犯人は爆弾好きな職人ってことですか！
@@ -718,13 +718,13 @@ label ch17_1_scene_677:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+427, level=156, dir=2A]
     # サイト：職人を装って、
@@ -753,13 +753,13 @@ label ch17_1_scene_678:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000259.TM2_0000", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+427, level=156, dir=2A]
     # サイト：この都を観光したかった職人が、
@@ -794,7 +794,7 @@ label ch17_1_scene_679:
     # [BGM      bgm      play=+28]
     play music t27 fadein 1.0
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # アンリエッタ：おそらくですが、これを機会に、
     voice "ch17_h_015"
     h "Most likely, taking this chance, an agent has infiltrated disguised as a craftsman…{#ch17_h_015}"
@@ -863,7 +863,7 @@ label ch17_1_scene_679:
 label ch17_1_scene_680:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
+    $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
@@ -947,7 +947,7 @@ label ch17_1_scene_681:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
+    $ dissolve_fx("h_palace", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -955,7 +955,7 @@ label ch17_1_scene_681:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -976,7 +976,7 @@ label ch17_1_scene_682:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
+    $ dissolve_fx("h_palace", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -984,7 +984,7 @@ label ch17_1_scene_682:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -1009,7 +1009,7 @@ label ch17_1_scene_683:
     # [BGM      bgm      play=+18]
     play music t17 fadein 1.0
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000135.TM2_0000", type="cg")
+    $ dissolve_fx("h_palace", type="cg")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -1017,7 +1017,7 @@ label ch17_1_scene_683:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000035.TM2_0000")
+    $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]

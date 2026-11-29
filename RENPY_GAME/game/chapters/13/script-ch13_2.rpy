@@ -8,7 +8,7 @@ label ch13_2:
 label ch13_2_scene_1469:
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("SCENEDAT.BIN_00000064.TM2_0000")
+    $ fade_fx("royal_hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
     play music t20 fadein 1.0

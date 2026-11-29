@@ -68,7 +68,7 @@ label sp91_scene_1701:
 label sp91_scene_1702:
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -114,7 +114,7 @@ label sp91_scene_1703:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -156,7 +156,7 @@ label sp91_scene_1704:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -297,7 +297,7 @@ label sp91_scene_1706:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     th "…{#sp91_s1706_012}"
 
     # （……はぁ。結局、ルイズは一日べったりだったし）
@@ -353,7 +353,7 @@ label sp91_scene_1707:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     th "…{#sp91_s1707_009}"
 
     # な、なあ。ルイズ。
@@ -469,7 +469,7 @@ label sp91_scene_1709:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     th "…{#sp91_s1709_008}"
 
     # さぁ、洗ってあげるわよ。早く背中向けなさい！
@@ -549,7 +549,7 @@ label sp91_scene_1710:
 label sp91_scene_1711:
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -576,13 +576,13 @@ label sp91_scene_1711:
     s "W-what's with you, all of a sudden? You're usually so confident.{#sp91_s1711_008}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # さ、サイトが悪いんじゃない！あっちの女の子にふらふら、こっちの女の子にふらふら……。
     voice "sp91_s1711_010"
     l "It's Saito's fault! Drifting to that girl, drifting to this girl…{#sp91_s1711_010}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ねぇ？サイトから見て、わたしってかわいい？
     voice "sp91_s1711_012"
     l "Hey? From your point of view, am I cute?{#sp91_s1711_012}"
@@ -601,7 +601,7 @@ label sp91_scene_1711:
 label sp91_scene_1712:
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -653,7 +653,7 @@ label sp91_scene_1712:
     l "That's why you don't understand a maiden's heart! Stupid dog!{#sp91_s1712_014}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # このわたしが徹底的に愛と情熱というものを叩き込んであげる！
     voice "sp91_s1712_016"
     l "I'll drill love and passion into you, thoroughly!{#sp91_s1712_016}"
@@ -672,7 +672,7 @@ label sp91_scene_1712:
 label sp91_scene_1713:
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
@@ -1742,7 +1742,7 @@ label sp91_scene_1741:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # そ、それって……どういう意味？
     voice "sp91_s1741_002"
     s "W-What do you mean by that…?{#sp91_s1741_002}"
@@ -1761,7 +1761,7 @@ label sp91_scene_1742:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ……わ、分からないです。女の子が何を考えてるかなんて。
     voice "sp91_s1742_002"
     s "…Well, I don't know. What girls are thinking, and all that.{#sp91_s1742_002}"
@@ -1780,7 +1780,7 @@ label sp91_scene_1743:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # （……ルイズの囁きが……耳元で……。いい匂い……）
     s "(…Louise's whisper… right by my ear… She smells so good…){#sp91_s1743_002}"
 
@@ -1801,7 +1801,7 @@ label sp91_scene_1744:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # （そ、そんな……耳元にルイズの唇が……？）
     s "(N-No way… Louise's lips right by my ear…?){#sp91_s1744_002}"
 
@@ -1830,13 +1830,13 @@ label sp91_scene_1744:
     s "I-It's just a little hard to sit still, or something…{#sp91_s1744_008}"
 
     # [EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     # こ、こうすると男の子が喜ぶってキュルケが言ってたもん。
     voice "sp91_s1744_010"
     l "K-Kirche said that boys like it when you do this.{#sp91_s1744_010}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ……サ、サイトは嬉しくないの？
     voice "sp91_s1744_012"
     l "…S-Saito, aren't you happy?{#sp91_s1744_012}"
@@ -1861,7 +1861,7 @@ label sp91_scene_1745:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ……う、嬉しいけどぉ！り、理性の限界がぁっ！
     voice "sp91_s1745_002"
     s "…I-I'm happy, but! My reason is at its limit!{#sp91_s1745_002}"
@@ -1884,13 +1884,13 @@ label sp91_scene_1746:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # う、嬉しくなんてないぞっ！
     voice "sp91_s1746_002"
     s "I-I'm not happy about this!{#sp91_s1746_002}"
 
     # [EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     # ……むっ、何を怒ってるのよ？
     voice "sp91_s1746_004"
     l "…Hmph. What are you angry about?{#sp91_s1746_004}"
@@ -1900,7 +1900,7 @@ label sp91_scene_1746:
     s "I-I won't be seduced by Louise's charms, I tell you!{#sp91_s1746_005}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # なによ……。思いっきり動揺してるじゃない。もう、素直じゃないんだから……。
     voice "sp91_s1746_007"
     l "What was that… You're completely flustered. Honestly, you're so stubborn…{#sp91_s1746_007}"
@@ -1923,12 +1923,12 @@ label sp91_scene_1747:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # （が、我慢できないっ！理性の限界っ！）
     s "(But I can't hold back! My reason is at its limit!){#sp91_s1747_002}"
 
     # （ルっ、ルイズぅぅっ！）[EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     s "(L-Louiseeee…!){#sp91_s1747_003}"
 
     # 何、振り向こうとしてるのよ、このバカ犬っ！
@@ -1944,7 +1944,7 @@ label sp91_scene_1747:
     l "Honestly, really! …You're such a stupid dog.{#sp91_s1747_006}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # これはおしおきなの。ちゃんと耐えなさい。
     voice "sp91_s1747_008"
     l "This is your punishment. Endure it properly.{#sp91_s1747_008}"
@@ -1963,7 +1963,7 @@ label sp91_scene_1748:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -1979,7 +1979,7 @@ label sp91_scene_1749:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # 気持ちは……良かったかも。
     voice "sp91_s1749_002"
     s "It… might have felt good.{#sp91_s1749_002}"
@@ -1993,7 +1993,7 @@ label sp91_scene_1749:
     s "…U-Um, well…{#sp91_s1749_004}"
 
     # [EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     # な、なによ。もう一度して欲しいのっ？
     voice "sp91_s1749_006"
     l "W-What was that? Do you want me to do it again?{#sp91_s1749_006}"
@@ -2003,7 +2003,7 @@ label sp91_scene_1749:
     s "No, that's not the point!{#sp91_s1749_007}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ……うふふ、動揺してるんだ？
     voice "sp91_s1749_009"
     l "…Ufufu. You're flustered, aren't you?{#sp91_s1749_009}"
@@ -2018,13 +2018,13 @@ label sp91_scene_1750:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ど、どこでこんなこと覚えてくるんだよっ！
     voice "sp91_s1750_002"
     s "W-Where did you learn to do things like this?!{#sp91_s1750_002}"
 
     # [EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     # な、なによ。気持ちよくなかった！？
     voice "sp91_s1750_004"
     l "W-What? Did it not feel good!?{#sp91_s1750_004}"
@@ -2034,7 +2034,7 @@ label sp91_scene_1750:
     s "N-No! I mean, how should I put it…{#sp91_s1750_005}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # → next scene 1752
     jump sp91_scene_1752
     return
@@ -2045,7 +2045,7 @@ label sp91_scene_1751:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # （へ、平常心！平常心！）
     s "(Hah, calm down! Stay calm!){#sp91_s1751_002}"
 
@@ -2070,7 +2070,7 @@ label sp91_scene_1752:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ……だって。
     voice "sp91_s1752_002"
     l "…Because.{#sp91_s1752_002}"
@@ -2106,7 +2106,7 @@ label sp91_scene_1753:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # う、うれしいです。……続けてください。
     voice "sp91_s1753_002"
     s "I-I'm happy. …Please continue.{#sp91_s1753_002}"
@@ -2149,13 +2149,13 @@ label sp91_scene_1754:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # べ、ベタベタするんじゃない！
     voice "sp91_s1754_002"
     s "D-Don't get all lovey-dovey on me!{#sp91_s1754_002}"
 
     # [EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     # ……な、なによ。いきなり怒り出して。
     voice "sp91_s1754_004"
     l "…W-What was that? Getting angry all of a sudden.{#sp91_s1754_004}"
@@ -2165,7 +2165,7 @@ label sp91_scene_1754:
     s "W-When you do that… it causes all sorts of problems. Guys do!{#sp91_s1754_005}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # もうっ、いいじゃない。少しぐらい。うふふっ。
     voice "sp91_s1754_007"
     l "Oh, come on. A little bit won't hurt. Ufufu.{#sp91_s1754_007}"
@@ -2180,13 +2180,13 @@ label sp91_scene_1755:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # り、理性の限界がぁっ！
     voice "sp91_s1755_002"
     s "My reason is at its limit!{#sp91_s1755_002}"
 
     # [EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     # ……な、なに考えてるのよっ！
     voice "sp91_s1755_004"
     l "…W-What are you thinking about?!{#sp91_s1755_004}"
@@ -2212,7 +2212,7 @@ label sp91_scene_1755:
     s "Ugh… I'm sorry.{#sp91_s1755_009}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # うふふ……。ホントに仕方ないんだから……。
     voice "sp91_s1755_011"
     l "Ufufu… Honestly, there's just no helping it…{#sp91_s1755_011}"
@@ -2227,7 +2227,7 @@ label sp91_scene_1756:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -2243,7 +2243,7 @@ label sp91_scene_1757:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # （これはマズイ！マズイって！）
     s "(This is bad! Really bad!){#sp91_s1757_002}"
 
@@ -2269,7 +2269,7 @@ label sp91_scene_1758:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ちょ、ちょっと。ま、待ってぇ！
     voice "sp91_s1758_002"
     s "W-Wait. J-Just wait a second!{#sp91_s1758_002}"
@@ -2291,7 +2291,7 @@ label sp91_scene_1759:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # （あうっ……や、やわらかい……）
     s "(Ooh… s-so soft…){#sp91_s1759_002}"
 
@@ -2317,9 +2317,9 @@ label sp91_scene_1760:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # [EVENT_CG event    image=+184, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000184.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_3", type="cg")
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ……カプっ。
@@ -2331,7 +2331,7 @@ label sp91_scene_1760:
     s "Ow! Wh-Where did you bite me?!{#sp91_s1760_005}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ……キュルケに教えてもらったの。こうやって優しく耳を噛んであげると男の子は喜ぶって。
     voice "sp91_s1760_007"
     l "…Kirche told me. She said that if you gently nibble a boy's ear like this, he'll love it.{#sp91_s1760_007}"
@@ -2360,13 +2360,13 @@ label sp91_scene_1761:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # や、やめてぇっ！
     voice "sp91_s1761_002"
     s "S-Stop it!{#sp91_s1761_002}"
 
     # [EVENT_CG event    image=+183, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000183.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_2", type="cg")
     # な、なにっ！こーゆーのイヤなの？
     voice "sp91_s1761_004"
     l "W-What! You don't like this?{#sp91_s1761_004}"
@@ -2376,7 +2376,7 @@ label sp91_scene_1761:
     s "That's not it, but…{#sp91_s1761_005}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # うふふ……。
     voice "sp91_s1761_007"
     l "Heh heh…{#sp91_s1761_007}"
@@ -2395,7 +2395,7 @@ label sp91_scene_1762:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # や、やめないで！
     voice "sp91_s1762_002"
     s "D-Don't stop!{#sp91_s1762_002}"
@@ -2405,7 +2405,7 @@ label sp91_scene_1762:
     l "Hmm? So you like this? Nibble nibble.{#sp91_s1762_003}"
 
     # [EVENT_CG event    image=+184, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000184.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_3", type="cg")
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ……ルイズっ……そ、そんな！
@@ -2413,19 +2413,19 @@ label sp91_scene_1762:
     s "…Louise… D-Don't!{#sp91_s1762_006}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # ご主人様のことを見てくれない悪い子にはおしおきなんだから……。
     voice "sp91_s1762_008"
     l "Naughty children who don't look at their master get punished…{#sp91_s1762_008}"
 
     # [EVENT_CG event    image=+184, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000184.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_3", type="cg")
     # はうう……。ご、ご主人様～～っ！
     voice "sp91_s1762_010"
     s "Aah… M-Masterrrr!{#sp91_s1762_010}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # → next scene 1764
     jump sp91_scene_1764
     return
@@ -2436,7 +2436,7 @@ label sp91_scene_1763:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # も、もっとぉ！？
     voice "sp91_s1763_002"
     s "M-More!?{#sp91_s1763_002}"
@@ -2446,7 +2446,7 @@ label sp91_scene_1763:
     l "I never thought it would work that well. Nibble nibble.{#sp91_s1763_003}"
 
     # [EVENT_CG event    image=+184, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000184.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_3", type="cg")
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ……ルイズっ……そ、そんな！
@@ -2454,7 +2454,7 @@ label sp91_scene_1763:
     s "…Louise… D-Don't!{#sp91_s1763_006}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # → next scene 1764
     jump sp91_scene_1764
     return
@@ -2465,13 +2465,13 @@ label sp91_scene_1764:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000182.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear", type="cg")
     # うふふ、かわいい。もっと噛んじゃお。
     voice "sp91_s1764_002"
     l "Heh heh, you're cute. I'll bite some more.{#sp91_s1764_002}"
 
     # [EVENT_CG event    image=+184, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000184.TM2_0000", type="cg")
+    $ dissolve_fx("l_ear_3", type="cg")
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ひ、ひぅっ。
@@ -2639,7 +2639,7 @@ label sp91_scene_1769:
     s "(…K-Keep calm! Stay calm!){#sp91_s1769_009}"
 
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     th "…{#sp91_s1769_010}"
 
     # ……むにゃむにゃ……。
@@ -2775,7 +2775,7 @@ label sp91_scene_1772:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -2791,7 +2791,7 @@ label sp91_scene_1773:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # ……べ、別にいいけど？
     voice "sp91_s1773_002"
     s "……B-But, it's fine, really……?{#sp91_s1773_002}"
@@ -2810,7 +2810,7 @@ label sp91_scene_1774:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # ちょ、ちょっと！腕枕って……。
     voice "sp91_s1774_002"
     s "W-Wait! You want me to be your arm pillow……?{#sp91_s1774_002}"
@@ -2837,7 +2837,7 @@ label sp91_scene_1775:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # ダ、ダメだって！
     voice "sp91_s1775_002"
     s "N-No, I can't!{#sp91_s1775_002}"
@@ -2880,10 +2880,10 @@ label sp91_scene_1776:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     play sound sfx_0059
     # [EVENT_CG event    image=+186, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000186.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep_2", type="cg")
     # こ、これでいい？
     voice "sp91_s1776_004"
     s "I-Is this okay?{#sp91_s1776_004}"
@@ -3093,7 +3093,7 @@ label sp91_scene_1781:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # な、なんというか……。
     voice "sp91_s1781_002"
     s "W-What can I say……{#sp91_s1781_002}"
@@ -3128,7 +3128,7 @@ label sp91_scene_1782:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # ……やっぱり、ちいさいよなぁ。
     voice "sp91_s1782_002"
     s "……After all, you're so small.{#sp91_s1782_002}"
@@ -3172,7 +3172,7 @@ label sp91_scene_1783:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # あはは、は……なんでもないです。
     voice "sp91_s1783_002"
     s "Ahaha, ha…… It's nothing.{#sp91_s1783_002}"
@@ -3214,7 +3214,7 @@ label sp91_scene_1784:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # ……それで、その。
     voice "sp91_s1784_002"
     s "……So, um.{#sp91_s1784_002}"
@@ -3253,7 +3253,7 @@ label sp91_scene_1785:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # ……生殺しなんて酷すぎるって～～！
     voice "sp91_s1785_002"
     s "……This slow torture is too cruel~~!{#sp91_s1785_002}"
@@ -3298,7 +3298,7 @@ label sp91_scene_1786:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # お、襲われたらどうするんだよ。
     voice "sp91_s1786_002"
     s "I-If you come at me, what am I supposed to do?{#sp91_s1786_002}"
@@ -3353,7 +3353,7 @@ label sp91_scene_1787:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     # ……ば、罰なんですか、これ？
     voice "sp91_s1787_002"
     s "…P-Punishment? Is this a punishment?{#sp91_s1787_002}"
@@ -3392,7 +3392,7 @@ label sp91_scene_1788:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+185, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000185.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_sleep", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -3538,7 +3538,7 @@ label sp91_scene_1792:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     th "……… …… …{#sp91_s1792_008}"
 
     # ……ま、まったく、無駄に広い背中ね。
@@ -3625,7 +3625,7 @@ label sp91_scene_1793:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # ……あの。ちょ、ちょっと痛いかも？
     voice "sp91_s1793_002"
     s "…U-Um. It might hurt a little?{#sp91_s1793_002}"
@@ -3635,7 +3635,7 @@ label sp91_scene_1793:
     l "K-Kyaa!{#sp91_s1793_003}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……ふ、振り向くんじゃないわよ！だ、黙って洗われてなさい！きれいにしてあげてるんだから！
     voice "sp91_s1793_005"
     l "…D-Don't turn around! J-Just be quiet and let me wash you! I'm making you nice and clean!{#sp91_s1793_005}"
@@ -3663,7 +3663,7 @@ label sp91_scene_1793:
     s "G-Guaaaaaah!{#sp91_s1793_017}"
 
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # → next scene 1796
     jump sp91_scene_1796
     return
@@ -3674,7 +3674,7 @@ label sp91_scene_1794:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # （こんな一生懸命に洗ってくれてるんだし、が、我慢！我慢！）
     s "She's washing me so earnestly like this… I've got to endure! Endure!{#sp91_s1794_002}"
 
@@ -3722,7 +3722,7 @@ label sp91_scene_1795:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # ええと、じゃあ攻守交代を……。
     voice "sp91_s1795_002"
     s "U-Um, then let's switch places…{#sp91_s1795_002}"
@@ -3736,7 +3736,7 @@ label sp91_scene_1795:
     s "…No, I mean, it's not right that only I get this. Louise's back too…{#sp91_s1795_004}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # な、なんでそうなるのよ！
     voice "sp91_s1795_006"
     l "W-Why would it turn out like that?!{#sp91_s1795_006}"
@@ -3760,7 +3760,7 @@ label sp91_scene_1795:
     s "G-Ginyaaaah!{#sp91_s1795_017}"
 
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # → next scene 1796
     jump sp91_scene_1796
     return
@@ -3771,7 +3771,7 @@ label sp91_scene_1796:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # ……ふうっ！おしまい！
     voice "sp91_s1796_002"
     l "…Fuu! All done!{#sp91_s1796_002}"
@@ -3785,7 +3785,7 @@ label sp91_scene_1796:
     s "…Kyuu.{#sp91_s1796_004}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……もうっ、だらしないわね！
     voice "sp91_s1796_006"
     l "…Honestly, you're such a mess!{#sp91_s1796_006}"
@@ -3805,7 +3805,7 @@ label sp91_scene_1797:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # （落ち着けるはずないだろ！）
     s "There's no way I could calm down!{#sp91_s1797_002}"
 
@@ -3827,7 +3827,7 @@ label sp91_scene_1797:
     s "Why did this turn into some event that tests a man's worth?!{#sp91_s1797_007}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……何か文句あるの？
     voice "sp91_s1797_009"
     l "…Got a complaint?{#sp91_s1797_009}"
@@ -3842,7 +3842,7 @@ label sp91_scene_1798:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # （正直、怖いよ……）
     s "Honestly, I'm scared…{#sp91_s1798_002}"
 
@@ -3853,7 +3853,7 @@ label sp91_scene_1798:
     s "…I don't understand it at all. Really.{#sp91_s1798_004}"
 
     # （……もし他の女の子とかにバレたりしたら大変だよな）[EVENT_CG event    image=+188
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     s "…That'd be terrible if another girl found out.{#sp91_s1798_005}"
 
     # ……なにか失礼なコト考えてるわね。
@@ -3870,7 +3870,7 @@ label sp91_scene_1799:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # （……踊るアホウに、なんとやら）
     s "…Like the dancing fool and the watching fool — or something.{#sp91_s1799_002}"
 
@@ -3882,7 +3882,7 @@ label sp91_scene_1799:
     s "Fufu, fufufufufu…{#sp91_s1799_004}"
 
     # [EVENT_CG event    image=+189, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000189.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_3", type="cg")
     # ……突然、ニヤけた顔をして踊り出すなんて大丈夫？
     voice "sp91_s1799_006"
     l "…Are you okay, suddenly breaking into a grin and starting to dance?{#sp91_s1799_006}"
@@ -3897,9 +3897,9 @@ label sp91_scene_1800:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # さっきから見ていれば……。何をぶつぶつ言ってるの？
     voice "sp91_s1800_003"
     l "I've been watching you a while now… What are you muttering about?{#sp91_s1800_003}"
@@ -3913,7 +3913,7 @@ label sp91_scene_1800:
     s "Now that I think of it… that swimsuit?{#sp91_s1800_005}"
 
     # [EVENT_CG event    image=+189, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000189.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_3", type="cg")
     # え、これ？ハルナからサイトの世界の水着だって聞いたんだけど……違ってた？
     voice "sp91_s1800_007"
     l "Eh, this? Haruna told me it's the kind of swimsuit they wear in Saito's world… Was I wrong?{#sp91_s1800_007}"
@@ -3923,7 +3923,7 @@ label sp91_scene_1800:
     s "N-No, it's not wrong, but…{#sp91_s1800_008}"
 
     # （す、スクール水着？）[EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     s "A-A school swimsuit?{#sp91_s1800_009}"
 
     # 力加減とかの希望があれば聞いてあげるから、ちゃんと言うのよ？
@@ -3968,7 +3968,7 @@ label sp91_scene_1801:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # ご、ごめん。気持ちよくてつい。
     voice "sp91_s1801_002"
     s "S-Sorry. It just felt good, I couldn't help it.{#sp91_s1801_002}"
@@ -3994,13 +3994,13 @@ label sp91_scene_1801:
     s "I thought I'd be much more nervous.{#sp91_s1801_007}"
 
     # [EVENT_CG event    image=+189, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000189.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_3", type="cg")
     # ……不思議ね。わたしもよ。
     voice "sp91_s1801_009"
     l "…Strange, isn't it. I feel the same way.{#sp91_s1801_009}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……コホン。訂正。少しは緊張しなさい。
     voice "sp91_s1801_011"
     l "…Ahem. Correction. You should be at least a little nervous.{#sp91_s1801_011}"
@@ -4019,13 +4019,13 @@ label sp91_scene_1802:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # き、気持ちよくなんてないぞ！
     voice "sp91_s1802_002"
     s "I-It's not like it feels good or anything!{#sp91_s1802_002}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……よく言うわね。今のサイトの顔を鏡で見せてあげたいわ。
     voice "sp91_s1802_004"
     l "…Oh, really? I'd love to show you the face you're making right now, in a mirror.{#sp91_s1802_004}"
@@ -4048,7 +4048,7 @@ label sp91_scene_1803:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # 子供の頃のこと、ちょっと思い出したよ。
     voice "sp91_s1803_002"
     s "I was just reminded of something from when I was a kid.{#sp91_s1803_002}"
@@ -4066,7 +4066,7 @@ label sp91_scene_1803:
     s "Every family does that, doesn't it?{#sp91_s1803_005}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……き、貴族の家じゃそんなことしないわよ。
     voice "sp91_s1803_007"
     l "…N-No, nobles don't do things like that.{#sp91_s1803_007}"
@@ -4093,9 +4093,9 @@ label sp91_scene_1804:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # （……ああ、でも本当に気持ちいいな）
     s "(…Ah, but it really does feel good. ………Hah……){#sp91_s1804_003}"
 
@@ -4119,7 +4119,7 @@ label sp91_scene_1804:
     l "…Did you fall asleep?{#sp91_s1804_008}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……な、なによ！ご主人様が一生懸命洗ってあげてるのに本人は気持ちよさそうにうたたね！？
     voice "sp91_s1804_010"
     l "…W-What!? Your master is working so hard washing you, and you're dozing off looking all pleased!?{#sp91_s1804_010}"
@@ -4133,7 +4133,7 @@ label sp91_scene_1804:
     l "Honestly! Well, but… it felt so good you couldn't help falling asleep, didn't it?{#sp91_s1804_012}"
 
     # [EVENT_CG event    image=+189, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000189.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_3", type="cg")
     # うふふ、仕方ないわね。
     voice "sp91_s1804_014"
     l "Ufufu. It can't be helped, I suppose.{#sp91_s1804_014}"
@@ -4310,7 +4310,7 @@ label sp91_scene_1808:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     th "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_013}"
 
     # （はあ、なんでこんなことに？）
@@ -4344,7 +4344,7 @@ label sp91_scene_1808:
     l "…Well, then.{#sp91_s1808_021}"
 
     # [EVENT_CG event    image=+189, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000189.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_3", type="cg")
     # ……じゃあ……次は前ね。
     voice "sp91_s1808_023"
     l "…Well, then… next is the front, okay?{#sp91_s1808_023}"
@@ -4358,7 +4358,7 @@ label sp91_scene_1808:
     s "…Huh?{#sp91_s1808_025}"
 
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     # あらどうしたの？狐につままれたような顔をして……ふふっ。
     voice "sp91_s1808_027"
     l "My, what's wrong? You look like a fox has bewitched you… Fufu.{#sp91_s1808_027}"
@@ -4376,7 +4376,7 @@ label sp91_scene_1808:
     l "…You mustn't mishear your master's words, you know.{#sp91_s1808_030}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # もう一度言うわね……『次は前よ』。
     voice "sp91_s1808_032"
     l "I'll say it once more… 'Next is the front.'{#sp91_s1808_032}"
@@ -4397,7 +4397,7 @@ label sp91_scene_1809:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ちょ、ちょっと待ったぁ！
     voice "sp91_s1809_002"
     s "W-Wait a sec!{#sp91_s1809_002}"
@@ -4444,7 +4444,7 @@ label sp91_scene_1810:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # （ま、前ってなんだよ！……ダメだ。に、逃げ出すしかない！）
     s "(What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?){#sp91_s1810_002}"
 
@@ -4485,7 +4485,7 @@ label sp91_scene_1811:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # （だ、ダメだ。恥ずかしがったらおしまいだ）
     s "(N-No. If I let myself get embarrassed, it's over.){#sp91_s1811_002}"
 
@@ -4494,7 +4494,7 @@ label sp91_scene_1811:
     s "U-Um. Well, then… please.{#sp91_s1811_003}"
 
     # [EVENT_CG event    image=+189, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000189.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_3", type="cg")
     # あ、あらそう？ずいぶん素直ね。そ、それでいいのよ。
     voice "sp91_s1811_005"
     l "O-Oh, really? You're being very obedient. T-That's fine with me.{#sp91_s1811_005}"
@@ -4508,7 +4508,7 @@ label sp91_scene_1811:
     l "…{#sp91_s1811_007}"
 
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……もう！は、恥じらいってものはないの？
     voice "sp91_s1811_009"
     l "…Jeez! H-Have you no shame?{#sp91_s1811_009}"
@@ -4527,13 +4527,13 @@ label sp91_scene_1812:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+188, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000188.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_2", type="cg")
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 1000)]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
-    $ dissolve_fx("SCENEDAT.BIN_00000187.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit", type="cg")
     th "………。……。…。{#sp91_s1812_005}"
 
     # ……はいっ、おしまいっ！
@@ -4549,7 +4549,7 @@ label sp91_scene_1812:
     s "I-I can't go to Omuko ever again…{#sp91_s1812_008}"
 
     # [EVENT_CG event    image=+189, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000189.TM2_0000", type="cg")
+    $ dissolve_fx("l_swimsuit_3", type="cg")
     # ……な、なによ。結局、ぎゃあぎゃあ大騒ぎして！わ、わたしだって恥ずかしかったんだからね！
     voice "sp91_s1812_010"
     l "…W-What!? You ended up making a huge fuss! I-I was embarrassed too, you know!{#sp91_s1812_010}"
@@ -4570,13 +4570,13 @@ label sp91_scene_1813:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ルイズはかわいい。
     voice "sp91_s1813_002"
     s "Louise is cute.{#sp91_s1813_002}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # え、ホントに？
     voice "sp91_s1813_004"
     l "Eh? Really?{#sp91_s1813_004}"
@@ -4594,7 +4594,7 @@ label sp91_scene_1813:
     s "T-That question… I'll have to say 'no comment' for now.{#sp91_s1813_007}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # むーー。
     voice "sp91_s1813_009"
     l "Muuu~.{#sp91_s1813_009}"
@@ -4616,13 +4616,13 @@ label sp91_scene_1814:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ルイズもかわいい。
     voice "sp91_s1814_002"
     s "Louise is cute too.{#sp91_s1814_002}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # え、ホントに？
     voice "sp91_s1814_004"
     l "Eh? Really?{#sp91_s1814_004}"
@@ -4636,7 +4636,7 @@ label sp91_scene_1814:
     l "Ufufu. Thank you, Saito.{#sp91_s1814_006}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ……でも。ルイズ『も』ってなに？
     voice "sp91_s1814_008"
     l "…But. What's this 'too' about, Louise?{#sp91_s1814_008}"
@@ -4646,7 +4646,7 @@ label sp91_scene_1814:
     l "I-If you're my familiar, then look only at me!{#sp91_s1814_009}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1816
     jump sp91_scene_1816
     return
@@ -4657,7 +4657,7 @@ label sp91_scene_1815:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ルイズはかわいいっ！
     voice "sp91_s1815_002"
     s "Louise is cute!{#sp91_s1815_002}"
@@ -4667,7 +4667,7 @@ label sp91_scene_1815:
     s "She's cute!{#sp91_s1815_003}"
 
     # （でも、貧乳が……）[EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     s "(But… she's flat-chested…){#sp91_s1815_004}"
 
     # サイト……。……いま、何かとんでもないことを考えなかった？
@@ -4680,7 +4680,7 @@ label sp91_scene_1815:
     s "No, nothing.{#sp91_s1815_007}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1816
     jump sp91_scene_1816
     return
@@ -4691,13 +4691,13 @@ label sp91_scene_1816:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # もうっ、サイトったら。ちゃんとわたしをほめなさい！
     voice "sp91_s1816_002"
     l "Jeez, Saito. Praise me properly!{#sp91_s1816_002}"
 
     # （そんな、無茶な……）[EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     s "(That's so unreasonable…){#sp91_s1816_003}"
 
     # な、なによ。不満？
@@ -4709,7 +4709,7 @@ label sp91_scene_1816:
     s "N-No, that's not it at all.{#sp91_s1816_005}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……ま、いいわ。じゃ、やってみなさい。さあ。
     voice "sp91_s1816_007"
     l "…Well, fine. Then try it. Go on.{#sp91_s1816_007}"
@@ -4719,7 +4719,7 @@ label sp91_scene_1816:
     s "Louise-sama, the best~~! Bravo~~!{#sp91_s1816_008}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ……本当にやる気あるの？サイト？
     voice "sp91_s1816_010"
     l "…Are you really serious, Saito?{#sp91_s1816_010}"
@@ -4740,13 +4740,13 @@ label sp91_scene_1817:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ああ、気高き俺のご主人様！
     voice "sp91_s1817_002"
     s "Ah, my noble Master!{#sp91_s1817_002}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # 俺はご主人様の可憐な姿を見ると、いつも胸が高鳴り、心が引き裂かれそうです。
     voice "sp91_s1817_004"
     s "Whenever I see your lovely form, my heart races and feels like it's being torn in two.{#sp91_s1817_004}"
@@ -4760,7 +4760,7 @@ label sp91_scene_1817:
     s "It's wonderful! She's my goddess!{#sp91_s1817_006}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # え、ええっ？も、もう。そこまで言わなくても……。
     voice "sp91_s1817_008"
     l "E-Eh? C-Come on. You don't have to go that far…{#sp91_s1817_008}"
@@ -4779,13 +4779,13 @@ label sp91_scene_1818:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ご主人様のそのかわいさは罪です！ほほえみさえ、罪っ！
     voice "sp91_s1818_002"
     s "Your cuteness is a crime! Even your smile is a crime!{#sp91_s1818_002}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ご主人様のたまに見せるツンツンは……。俺にとっては薔薇を守る棘。
     voice "sp91_s1818_004"
     s "The tsuntsun you show now and then… To me, they're the thorns that guard the rose.{#sp91_s1818_004}"
@@ -4799,7 +4799,7 @@ label sp91_scene_1818:
     s "If it's the thorns of that beautiful rose, I'll gladly accept them!{#sp91_s1818_006}"
 
     # （……なんだかギーシュになった気分だなあ）[EVENT_CG event    image=+192, lev
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     s "(……Feels like I've become Guiche, somehow.){#sp91_s1818_007}"
 
     # ちょっと引っかかるところがなくもないけど。でも、ええと……あ、ありがと。
@@ -4816,13 +4816,13 @@ label sp91_scene_1819:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ご主人様、萌え萌えですっ！
     voice "sp91_s1819_002"
     s "Master, it's moe-moe!{#sp91_s1819_002}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ご主人様のツンデレぶりに、このバカ犬はもうメロメロにメルトダウン！
     voice "sp91_s1819_004"
     s "Your tsundere ways have this dumb dog head over heels — meltdown!{#sp91_s1819_004}"
@@ -4832,7 +4832,7 @@ label sp91_scene_1819:
     l "Moe? Tsundere… Meltdown?{#sp91_s1819_005}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ……ど、どういう意味よ？
     voice "sp91_s1819_007"
     l "…Wh-What do you mean?{#sp91_s1819_007}"
@@ -4845,7 +4845,7 @@ label sp91_scene_1819:
     s "Ah, no — it means 'cute' in my country's language.{#sp91_s1819_009}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # うふふ。そ、そんなぁ……。
     voice "sp91_s1819_011"
     l "Ufufu. N-No way…{#sp91_s1819_011}"
@@ -4860,7 +4860,7 @@ label sp91_scene_1820:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # うふふ。サイトにしてはまんざらでもないわね。いいわ、今日のところは許してあげる。
     voice "sp91_s1820_002"
     l "Ufufu. For Saito, that's not bad at all. Fine — I'll forgive you, just for today.{#sp91_s1820_002}"
@@ -4870,7 +4870,7 @@ label sp91_scene_1820:
     s "Ah, thank you very much.{#sp91_s1820_003}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……あのね、サイト。
     voice "sp91_s1820_005"
     l "…Say, Saito.{#sp91_s1820_005}"
@@ -4894,7 +4894,7 @@ label sp91_scene_1821:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ……え、遠慮します。
     voice "sp91_s1821_002"
     s "…Eh? I'll pass.{#sp91_s1821_002}"
@@ -4912,7 +4912,7 @@ label sp91_scene_1821:
     s "Th-That's not…{#sp91_s1821_005}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……格好をつけてる暇があったら、甘い言葉のひとつでも考えなさい！
     voice "sp91_s1821_007"
     l "…If you have time to act cool, think of at least one sweet word!{#sp91_s1821_007}"
@@ -4931,7 +4931,7 @@ label sp91_scene_1822:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # あ、愛と情熱って……。
     voice "sp91_s1822_002"
     s "Ah, love and passion…{#sp91_s1822_002}"
@@ -4941,7 +4941,7 @@ label sp91_scene_1822:
     l "A girl always wants her feelings put into words!{#sp91_s1822_003}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……本当に分かってる、サイト？
     voice "sp91_s1822_005"
     l "…Do you really understand, Saito?{#sp91_s1822_005}"
@@ -4960,19 +4960,19 @@ label sp91_scene_1823:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ……ギ、ギーシュみたいな感じでやればいいのかな？
     voice "sp91_s1823_002"
     s "…Should I do it the way Guiche does?{#sp91_s1823_002}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……え？ギーシュ？
     voice "sp91_s1823_004"
     l "…Eh? Guiche?{#sp91_s1823_004}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # ……だ、ダメよ！ギーシュよりもっと真剣な感じで！
     voice "sp91_s1823_006"
     l "…N-No! With even more feeling than Guiche!{#sp91_s1823_006}"
@@ -4982,7 +4982,7 @@ label sp91_scene_1823:
     s "I-It seems kind of hard.{#sp91_s1823_007}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1824
     jump sp91_scene_1824
     return
@@ -4993,7 +4993,7 @@ label sp91_scene_1824:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # と・に・か・く！まず、自分の気持ちを言葉にするの！
     voice "sp91_s1824_002"
     l "A-n-y-w-a-y! First, put your feelings into words!{#sp91_s1824_002}"
@@ -5007,13 +5007,13 @@ label sp91_scene_1824:
     s "…Isn't that a bit contradictory?{#sp91_s1824_004}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # うるさいわね！……とりあえず、お手本をあげるから朗読してみなさい！
     voice "sp91_s1824_006"
     l "Quiet, you!… Anyway, I'll give you an example — read it aloud!{#sp91_s1824_006}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # まず、わたしがやってみるわよ。
     voice "sp91_s1824_008"
     l "First, I'll show you how.{#sp91_s1824_008}"
@@ -5070,7 +5070,7 @@ label sp91_scene_1825:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1825_002"
     s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1825_002}"
@@ -5092,7 +5092,7 @@ label sp91_scene_1825:
     s "If I can trust your eyes and your warmth, I can do anything.{#sp91_s1825_006}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # ……うふふ。
     voice "sp91_s1825_008"
     l "…Ufufu.{#sp91_s1825_008}"
@@ -5106,7 +5106,7 @@ label sp91_scene_1825:
     l "…Not bad, you know.{#sp91_s1825_010}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # でも、もう少し照れないようにしてよ。聞いてるこっちが恥ずかしかったわよ！
     voice "sp91_s1825_012"
     l "But try not to blush so much. I was the one embarrassed, listening to you!{#sp91_s1825_012}"
@@ -5125,7 +5125,7 @@ label sp91_scene_1826:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1826_002"
     s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1826_002}"
@@ -5147,7 +5147,7 @@ label sp91_scene_1826:
     s "If I can trust your eyes and your warmth, I can do anything.{#sp91_s1826_006}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # ……ふ～ん。
     voice "sp91_s1826_008"
     l "…Hm~.{#sp91_s1826_008}"
@@ -5161,7 +5161,7 @@ label sp91_scene_1826:
     l "It was a bit unexpected, but… not bad.{#sp91_s1826_010}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # でも……。最後に投げやりになってたでしょ？あれで台無しよ。
     voice "sp91_s1826_012"
     l "But… you got half-hearted at the end, didn't you? That spoiled it.{#sp91_s1826_012}"
@@ -5184,7 +5184,7 @@ label sp91_scene_1827:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1827_002"
     s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1827_002}"
@@ -5214,13 +5214,13 @@ label sp91_scene_1827:
     s "What's wrong? My cute Louise?{#sp91_s1827_008}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # や、やめなさい。そういうのは！
     voice "sp91_s1827_010"
     l "S-Stop it! Not that sort of thing!{#sp91_s1827_010}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ほんとにもうっ！
     voice "sp91_s1827_012"
     l "Really, honestly!{#sp91_s1827_012}"
@@ -5235,7 +5235,7 @@ label sp91_scene_1828:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -5251,7 +5251,7 @@ label sp91_scene_1829:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……気にしています。たぶん……きっと……。
     voice "sp91_s1829_002"
     s "…I care. Maybe… surely…{#sp91_s1829_002}"
@@ -5265,13 +5265,13 @@ label sp91_scene_1829:
     s "B-Because! What about you!?{#sp91_s1829_004}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # な、なによ！女の子にそういうこと言わせる気っ！？
     voice "sp91_s1829_006"
     l "W-What!? You're making a girl say that!?{#sp91_s1829_006}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1832
     jump sp91_scene_1832
     return
@@ -5282,13 +5282,13 @@ label sp91_scene_1830:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # 気にしてる…かも？
     voice "sp91_s1830_002"
     s "I care… maybe?{#sp91_s1830_002}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # な、なによそれ！無責任よ！サイトの気持ちでしょ！
     voice "sp91_s1830_004"
     l "W-What's that supposed to mean! That's irresponsible! They're your own feelings, aren't they!?{#sp91_s1830_004}"
@@ -5298,7 +5298,7 @@ label sp91_scene_1830:
     s "J-Just because they're my feelings doesn't mean I always understand them! What about you!?{#sp91_s1830_005}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # それは、その……。な、なによ！
     voice "sp91_s1830_007"
     l "That is, um… W-What!{#sp91_s1830_007}"
@@ -5313,13 +5313,13 @@ label sp91_scene_1831:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # そもそも、質問の内容が正直、よく分からねーよ。
     voice "sp91_s1831_002"
     s "Besides, I honestly don't even understand the question.{#sp91_s1831_002}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # そ、それは、その……。一緒にいるとドキドキしたり……。
     voice "sp91_s1831_004"
     l "I-It's, um… When you're with them, your heart races…{#sp91_s1831_004}"
@@ -5337,7 +5337,7 @@ label sp91_scene_1831:
     s "S-So… um… Louise, is there someone you like?{#sp91_s1831_007}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # な、なによ！何がいいたいの！
     voice "sp91_s1831_009"
     l "W-What!? What are you trying to say!?{#sp91_s1831_009}"
@@ -5352,13 +5352,13 @@ label sp91_scene_1832:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……サイト、あなたには愛とか情熱とか大切なものが足りないわ。
     voice "sp91_s1832_002"
     l "…Saito, you're missing something important—love, passion, that sort of thing.{#sp91_s1832_002}"
 
     # （……そ、そうなのかな？）[EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     s "…I-Is that really so, I wonder?{#sp91_s1832_003}"
 
     # ……ねえ、サイト。こういうお話を知ってる？
@@ -5394,7 +5394,7 @@ label sp91_scene_1832:
     s "That story sounds more like a ghost story to me…{#sp91_s1832_011}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # そ、そうじゃないでしょ！
     voice "sp91_s1832_013"
     l "T-That's not it, is it?!{#sp91_s1832_013}"
@@ -5404,7 +5404,7 @@ label sp91_scene_1832:
     l "Doesn't a story like that stir your heart? Don't you have that kind of passion?{#sp91_s1832_014}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # とにかく、熱く、情熱的に！愛の言葉をささげるのよっ！
     voice "sp91_s1832_016"
     l "In any case—ardently, passionately! Devote yourself to words of love!{#sp91_s1832_016}"
@@ -5440,7 +5440,7 @@ label sp91_scene_1833:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # （頑張って情熱的に……って！そもそもどうすればいいんだよ！）
     s "Give it your all, passionately…! How am I even supposed to do that?!{#sp91_s1833_002}"
 
@@ -5476,7 +5476,7 @@ label sp91_scene_1833:
     s "It's all right—we can keep moving forward. Because I remember the contract of that day.{#sp91_s1833_010}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # ……。
     voice "sp91_s1833_012"
     l "…{#sp91_s1833_012}"
@@ -5512,7 +5512,7 @@ label sp91_scene_1834:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # （とりあえず適当に……って、どんな感じにすればいいんだよ！）
     s "For now, just wing it… but what does that even look like?!{#sp91_s1834_002}"
 
@@ -5547,7 +5547,7 @@ label sp91_scene_1834:
     s "I have you, and you have me. That's why we can keep going.{#sp91_s1834_010}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # ……う～ん、悪くないんだけど。なにか暗いわよ。
     voice "sp91_s1834_012"
     l "…Mm, it's not bad, but… something about it is dark.{#sp91_s1834_012}"
@@ -5570,7 +5570,7 @@ label sp91_scene_1835:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # （こ、こうなりゃヤケクソだ！）
     s "If it's come to this, I may as well go all out!{#sp91_s1835_002}"
 
@@ -5579,7 +5579,7 @@ label sp91_scene_1835:
     s "…Louise, I love you. I like you.{#sp91_s1835_003}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # ちょっ、ちょっと！何を言いだすのよ！
     voice "sp91_s1835_005"
     l "W-Wait! What are you saying?!{#sp91_s1835_005}"
@@ -5593,7 +5593,7 @@ label sp91_scene_1835:
     l "T-That's true, but…{#sp91_s1835_007}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000190.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie", type="cg")
     # ……き、貴婦人に愛を語るには修辞ってものが大切だって言ってるの！
     voice "sp91_s1835_009"
     l "…I'm telling you that when you speak of love to a noble lady, rhetoric matters!{#sp91_s1835_009}"
@@ -5611,7 +5611,7 @@ label sp91_scene_1835:
     s "Or does my mistress dislike this kind of love talk?{#sp91_s1835_012}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # そんなこと言ってないでしょ！……も、もう！
     voice "sp91_s1835_014"
     l "I never said any such thing!…S-Stop it!{#sp91_s1835_014}"
@@ -5621,13 +5621,13 @@ label sp91_scene_1835:
     th "Aha ha! Nicely done—you've been neatly outwitted there, little noble lass!{#sp91_s1835_015}"
 
     # [EVENT_CG event    image=+191, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000191.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_2", type="cg")
     # う、うるさい！なによ、２人とも馬鹿にして！
     voice "sp91_s1835_017"
     l "S-Shut up! What's with you two, making fun of me?!{#sp91_s1835_017}"
 
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     # ……もう、いいもん。じゃあ、サイト。もう一度言って……。今度は心から真剣にね。
     voice "sp91_s1835_019"
     l "…Oh, fine. Then, Saito. Say it once more… This time, from the bottom of your heart.{#sp91_s1835_019}"
@@ -5650,7 +5650,7 @@ label sp91_scene_1836:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+192, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000192.TM2_0000", type="cg")
+    $ dissolve_fx("s_l_lie_3", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -5758,7 +5758,7 @@ label sp91_scene_1840:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # （ええと。な、なんというか……）
     s "Um. H-How should I put this…{#sp91_s1840_007}"
@@ -5813,7 +5813,7 @@ label sp91_scene_1841:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # （……先手必勝！一気にルイズの側に攻め込んでやる！）
     s "…First strike wins! I'll charge straight at Louise all at once!{#sp91_s1841_002}"
 
@@ -5844,7 +5844,7 @@ label sp91_scene_1842:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # （焦るな。焦るなよ……俺っ……！待っていればチャンスは……）
     s "Don't panic. Don't panic, me…! If I wait, my chance will…{#sp91_s1842_002}"
 
@@ -5882,7 +5882,7 @@ label sp91_scene_1843:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # （ポッチーなぞはただの小道具！本丸はルイズの……）
     s "The stick is just a prop! The real thing is Louise's…{#sp91_s1843_002}"
 
@@ -6053,7 +6053,7 @@ label sp91_scene_1848:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ……。
     voice "sp91_s1848_007"
@@ -6088,7 +6088,7 @@ label sp91_scene_1849:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # ……ルイズぅ……。
     voice "sp91_s1849_002"
     s "…Louise…{#sp91_s1849_002}"
@@ -6126,7 +6126,7 @@ label sp91_scene_1850:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # （こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）[VIBRATE vibrat
     s "(If I finish this pocky stick… then right after that comes Louise's… W-What do I do!){#sp91_s1850_002}"
 
@@ -6177,7 +6177,7 @@ label sp91_scene_1851:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # （ポッチーはあと半分……その先には……る、ルイズの……が……）
     s "(Half the pocky left… and beyond that is… L-Louise's…){#sp91_s1851_002}"
 
@@ -6364,7 +6364,7 @@ label sp91_scene_1856:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ほ、ほらっ！……準備はいいっ？
     voice "sp91_s1856_008"
@@ -6394,7 +6394,7 @@ label sp91_scene_1856:
     l "Quiet. Come on, close them.{#sp91_s1856_014}"
 
     # [EVENT_CG event    image=+195, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000195.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick_3", type="cg")
     # ふぁい。
     voice "sp91_s1856_016"
     s "Yep.{#sp91_s1856_016}"
@@ -6404,7 +6404,7 @@ label sp91_scene_1856:
     l "You're not allowed to open them, okay!{#sp91_s1856_017}"
 
     # [EVENT_CG event    image=+196, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000196.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick_4", type="cg")
     # ポリ……ポリ……ポリ……。
     voice "sp91_s1856_019"
     s "Crunch… crunch… crunch…{#sp91_s1856_019}"
@@ -6441,12 +6441,12 @@ label sp91_scene_1857:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+196, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000196.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick_4", type="cg")
     # （……どんな表情をしているんだろう？）
     s "(…What kind of face is she making?){#sp91_s1857_002}"
 
     # （そ、そっと目を開いて……）[EVENT_CG event    image=+194, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000194.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick_2", type="cg")
     s "(S-Slowly, I open my eyes…){#sp91_s1857_003}"
 
     # うわっ！
@@ -6454,7 +6454,7 @@ label sp91_scene_1857:
     s "Whoa!{#sp91_s1857_004}"
 
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000193.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg")
     # きゃっ！
     voice "sp91_s1857_006"
     l "Eep!{#sp91_s1857_006}"
@@ -6519,7 +6519,7 @@ label sp91_scene_1858:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+196, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000196.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick_4", type="cg")
     # ……。
     voice "sp91_s1858_002"
     s "…{#sp91_s1858_002}"
@@ -6569,7 +6569,7 @@ label sp91_scene_1859:
     # [BGM      bgm      play=+4]
     play music t3 fadein 1.0
     # [EVENT_CG event    image=+196, level=80]
-    $ dissolve_fx("SCENEDAT.BIN_00000196.TM2_0000", type="cg")
+    $ dissolve_fx("l_s_stick_4", type="cg")
     # （……駄目だ、ここはルイズの純潔を守るために俺が身を引こう……）
     s "(…No good. Here I should pull back to protect Louise's purity…){#sp91_s1859_002}"
 
