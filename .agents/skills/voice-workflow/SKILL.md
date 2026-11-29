@@ -1,6 +1,6 @@
 ---
 name: voice-workflow
-description: Полный workflow голосов: [voice N] из источника → id → дорожка в SOURCE/converted_resourses/sounds_wav/ → имя ch<N>_<spk>_<NNN> → строка voice "..." в сценарии + пара voice_name,voice_id в WORKFLOW/references/voice_id_map.csv → на финальном этапе части tools/media/audio_converter.py (check / convert --apply) создаёт .ogg в RENPY_GAME/game/audio/voices/; scan сверяет сценарий с [voice N] по порядку. Работа с WORKFLOW/references/transcriptions_ja_ru.csv (правило «идти по id, а не по тексту», удаление/пометка использованной строки); таблица говорящих в RENPY_GAME/game/characters.rpy и правило добавления нового говорящего. Применять при озвучке любой части и при вопросах про голосовые файлы, wav_source, манифест голосов или говорящих.
+description: Полный workflow голосов: [voice N] из источника → id → дорожка в SOURCE/converted_resourses/sounds_wav/ → имя ch<N>_<spk>_<NNN> → строка voice "..." в сценарии + пара voice_name,voice_id в WORKFLOW/references/voice_id_map.csv → на финальном этапе части tools/media/audio_converter.py (check / convert --apply) создаёт .ogg в RENPY_GAME/game/audio/voices/; scan сверяет сценарий с [voice N] по порядку. Работа с WORKFLOW/references/transcriptions_ja_ru.csv (правило «идти по id, а не по тексту», удаление/пометка использованной строки); таблица говорящих в RENPY_GAME/game/characters.rpy и правило добавления нового говорящего. Применять при озвучке любой части и при вопросах про голосовые файлы, SOURCE/converted_resourses/sounds_wav, манифест голосов или говорящих.
 ---
 
 # voice-workflow — голоса от `[voice N]` до строки `voice "…"`
@@ -42,7 +42,7 @@ game\characters.rpy                                таблица говорящ
 **`SOURCE/converted_resourses/sounds_wav/` — основной источник дорожек:** 15 055 файлов, id покрывают все
 нероптированные главы (`chapter_03`…`chapter_29`, `chapter_90` целиком). Не хватает
 только уже сконвертированных дорожек (главы 0/1, `extra/sp_l1`) и двух id —
-`4227` (chapter_18), `10373` (chapter_91): их нет ни в `wav_source`, ни как файлов —
+`4227` (chapter_18), `10373` (chapter_91): их нет ни в `SOURCE/converted_resourses/sounds_wav`, ни как файлов —
 это «**нет аудио**», отмечать в отчёте части. Неразобранный файл `yo-saito.wav`
 (без id) инструментом пропускается и попадает в отчёт.
 
@@ -97,7 +97,7 @@ ch1_s_001,5542,,
 ```
 
 (`voice_name,voice_id` обязательны; `wav_file` — только если дорожка лежит в
-`wav_source` под другим именем, `notes` — сомнения/источник). Без этой строки
+`SOURCE/converted_resourses/sounds_wav` под другим именем, `notes` — сомнения/источник). Без этой строки
 `.ogg` не будет создан, а `check` покажет раздел «нет в манифесте». 8. **Удалить использованную строку из `WORKFLOW/references/transcriptions_ja_ru.csv`** — это принятая
 практика: CSV = очередь непортированного. Допустимая альтернатива — закомментировать
 строку (`#`) или поменять `status`; в файле уже есть такие пометки
@@ -111,7 +111,7 @@ ch1_s_001,5542,,
 
 ```text
 python tools/media/audio_converter.py check            # сверка -> WORKFLOW/reports/voice_check.md
-python tools/media/audio_converter.py convert --apply  # wav_source -> RENPY_GAME/game/audio/voices/
+python tools/media/audio_converter.py convert --apply  # SOURCE/converted_resourses/sounds_wav -> RENPY_GAME/game/audio/voices/
                                                         # -> WORKFLOW/reports/voice_convert.md
 ```
 
@@ -119,7 +119,7 @@ python tools/media/audio_converter.py convert --apply  # wav_source -> RENPY_GAM
   (иначе E3 «voice без ogg») → отчёт части;
 - `check` возвращает `RESULT: ISSUES`, если есть строки без манифеста, без
   дорожки или манифест без `voice_id`, и печатает точные файлы и строки;
-- **предупреждения** (говорящий без `define`, неразобранный файл `wav_source`,
+- **предупреждения** (говорящий без `define`, неразобранный файл `SOURCE/converted_resourses/sounds_wav`,
   неиспользуемая строка манифеста) прогон не блокируют (`RESULT: OK`), но
   **обязательно переносятся в отчёт части** — это и есть сигнал «нет
   зарегистрированного персонажа/файла»;
@@ -212,7 +212,7 @@ define th = Character(None, what_italic=True, …, window_style='thought_window'
 ## 5. Порядок работы с голосом внутри части
 
 ```text
-[voice N] из источника → id → дорожка в SOURCE/converted_resourses/sounds_wav/ (или .STV → wav → wav_source)
+[voice N] из источника → id → дорожка в SOURCE/converted_resourses/sounds_wav/ (или .STV → wav → SOURCE/converted_resourses/sounds_wav)
                        → имя voice "ch<N>[.<M>]_<spk>_<NNN>" перед репликой
                        → строка voice_name,voice_id в WORKFLOW/references/voice_id_map.csv
                        → строка CSV удалена/помечена

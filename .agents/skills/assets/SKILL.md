@@ -157,7 +157,7 @@ D:\gameMake\ZnT-1\ZNT_TEST\PS2_GAME\OriginalFiles\
 ### 4.1 Папка `unused_resourses/` — сырые медиа «вне игры» (PNG/WAV)
 
 В корне репозитория: **`D:\gameMake\ZnT-1\ZnT1\unused_resourses\`** — сырые ассеты,
-которых **ещё нет в игре**. В git **не коммитится** (`.gitignore`, как `wav_source`).
+которых **ещё нет в игре**. В git **не коммитится** (`.gitignore`, как `SOURCE/converted_resourses/sounds_wav`).
 Раскладка (на 2026-10-05: 27 bg PNG, 160 cg PNG, 24 wav):
 
 ```text
