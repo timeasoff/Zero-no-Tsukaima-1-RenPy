@@ -1,84 +1,87 @@
-# Directories that Ren'Py changes files in.
-/game/saves
-/game/cache
+# ============================================================
+# .gitignore — шаблон проекта порта PS2 → Ren'Py
+#
+# Принцип: в git попадают только текстовые файлы (скрипты, tl, справочники,
+# отчёты) и каркас папок (README.md, .gitkeep). Бинарные медиа,
+# видео, скомпилированные и генерируемые файлы — не коммитятся
+# независимо от каталога.
+# ============================================================
 
-# Compiled script files. These are important for saving, and so should
-# be preserved by developer and build systems after the game has been released.
-/game/**/*.rpyc
-/game/**/*.rpymc
-
-# Files Ren'Py can generate.
-/game/**/*.bak
-/game/**/*.new
-/game/**/*.old
-
-# Error, log, and output files.
-/errors.txt
-/files.txt
-/image_cache.txt
-/log.txt
-/save_dump.txt
-/traceback.txt
-
-# Launcher-generated files.
-/dialogue.tab
-/dialogue.txt
-/strings.json
-
-# Python bytecode (tools/)
+# --- Внешние медиа и артефакты окружения ---
+# внешний каталог медиа (ссылка на хранилище)
+/*_MEDIA/
 __pycache__/
 *.pyc
+# декодер собирается из исходников
+/TOOLS/media/psx_adpcm.exe
 
-#ignore big files
-/game/gui
-/game/images
-/game/video
-/game/audio
-/game/saves/
+# --- Генерируемые Ren'Py-файлы ---
+*.rpyc
+*.rpymc
+*.bak
+*.new
+*.old
+/RENPY_GAME/game/saves/
+/RENPY_GAME/game/cache/
 
-/game/**/*.wav
-/game/**/*.ogg
-/game/**/*.png
-/game/**/*.webp
-/game/**/*.mp4
-/game/**/*.webm
-/game/**/*.zip
-/game/**/*.rar
-/game/**/*.psd
-/game/**/*.xcf
-/game/**/*.clip
-
-/game/combined_rpy.md
+# --- Логи и служебные файлы движка / лаунчера ---
+errors.txt
+log.txt
+traceback.txt
+files.txt
+image_cache.txt
+save_dump.txt
+dialogue.tab
+dialogue.txt
+strings.json
+/RENPY_GAME/game/combined_rpy.md
 /agent_prompt.md
-/wav_source
-/wav_files
-/unused_resourses
 
-# Генерируемые промпты субагентов (task-orchestrator): пересоздаются
-# командой agent_workflow.py --out, состояние живёт в task_board.json
-/reports/tasks/prompts/
+# --- Генерируемые промпты субагентов (состояние — в task_board.json) ---
+/WORKFLOW/reports/tasks/prompts/
 
-# ps2_source/sounds: исходный SOUND_ID.BIN и раскодированные WAV — внешние медиа
-/ps2_source/sounds/decoded/
+# --- Бинарные медиа и видео: глобально, без привязки к папке ---
+*.png
+*.ogg
+*.wav
+*.webp
+*.zip
+*.rar
+*.psd
+*.xcf
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
+*.m4v
+*.flv
+*.wmv
+*.mpg
+*.mpeg
+*.3gp
+*.ogv
+*.vob
+*.m2ts
+*.mts
+*.divx
+*.asf
+*.clip
+*.m2v
 
-# Скомпилированный декодер (собирается из psx_adpcm.c)
-/tools/media/psx_adpcm.exe
+# --- SOURCE: канон и исходные ресурсы ---
+# Игнорируется всё содержимое; в git остаётся только каркас
+# README.md / .gitkeep в любом подкаталоге.
+/SOURCE/**/*
+!/SOURCE/**/
+!/SOURCE/**/README.md
+!/SOURCE/**/.gitkeep
 
-# ps2_source/images: в git только каркас папок (.gitkeep), исходные картинки — нет
-/ps2_source/images/bg/*
-/ps2_source/images/cg/*
-/ps2_source/images/chara/*
-!/ps2_source/images/bg/.gitkeep
-!/ps2_source/images/cg/.gitkeep
-!/ps2_source/images/chara/.gitkeep
-
-# Временные файлы devcontainer-окружения
+# --- Временные файлы — только в корневом .tmp/ ---
 /.tmp/
-/.tmp_syntax_check.txt
 /.tmp_*
-.devcontainer
 
-# Ren'Py runtime artifacts в game/ (движок пишет их при запуске/падении)
-/game/log.txt
-/game/errors.txt
-/game/traceback.txt
+# --- Окружение devcontainer входит в шаблон ---
+# (явные исключения на случай внешних ignore-правил)
+!/.devcontainer/
+!/.devcontainer/*

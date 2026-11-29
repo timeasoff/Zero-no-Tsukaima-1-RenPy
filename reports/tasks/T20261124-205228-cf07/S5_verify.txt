@@ -1,9 +1,0 @@
-new ids in scripts: 66
-duplicates in scripts: []
-tl/japanese ch17 pairs=301
-tl/russian ch17 pairs=301
-new strings missing pair: 0
-ch17 voices=253 missing manifest/ogg=0 []
-ch18 713 menu choices=3 ["I'll come back to help right away!{#ch18_2_c_713_1}", 'But I…{#ch18_2_c_713_2}', "I'll stay here and fight too!{#ch18_2_c_713_3}"]
-ch18 713 pairs in japanese=3
-ch18 713 pairs in russian=3

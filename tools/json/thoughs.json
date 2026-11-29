@@ -1,0 +1,2473 @@
+{
+  "format": "renpy-translation-bundle",
+  "version": 1,
+  "source": {
+    "file": "thoughs.rpy",
+    "base_language": "russian",
+    "languages": [
+      "japanese",
+      "russian"
+    ]
+  },
+  "range": {
+    "start": 0,
+    "end": null,
+    "end_exclusive": true,
+    "total_entries": 409,
+    "exported_entries": 409
+  },
+  "entries": [
+    {
+      "index": 0,
+      "english": "My name is Hiraga Saito. I was supposed to be just an ordinary high school student... or so I thought.",
+      "japanese": "（俺の名前は『平賀　才人』。　平凡な高校生……だったはずなのに）",
+      "russian": "Моё имя — Хирага Сайто. Я был самым обычным старшеклассником… или, по крайней мере, должен был быть."
+    },
+    {
+      "index": 1,
+      "english": "But now, I'm with this willful master — Louise Françoise Le Blanc de La Vallière...",
+      "japanese": "（今は、このワガママなご主人様－　ルイズ・フランソワーズ・ル・ブラン・　ド・ラ・ヴァリエール……）",
+      "russian": "А теперь я при этой капризной хозяйке — Луизе Франсуазе Ле Блан де ла Вальер…"
+    },
+    {
+      "index": 2,
+      "english": "Long story short: thanks to Louise's summoning spell, I — who got called here as a familiar — am now living in her room.",
+      "japanese": "（略すと『ルイズ』の召喚魔法のせいで、　使い魔として召喚されてしまった俺は、　今、ルイズの部屋で暮らしてる）",
+      "russian": "Если коротко: из-за призывного заклинания Луизы я, которого вызвали в качестве фамильяра, теперь живу в её комнате."
+    },
+    {
+      "index": 3,
+      "english": "In another world, \"Halkeginia\", where mages rule the land as nobility... It was a world entirely unlike Japan.",
+      "japanese": "（魔法を使うメイジが貴族として国を支配する　異世界、『ハルケギニア』……。　そこは日本とはまったく違う世界だった）",
+      "russian": "В ином мире под названием «Халкегиния», где маги правят страной в качестве знати… Это был мир, совершенно непохожий на Японию."
+    },
+    {
+      "index": 4,
+      "english": "What's more, the country we live in—Tristain—suddenly came under invasion from \"Reconquista\".",
+      "japanese": "（しかも、俺達が住んでる国　『トリステイン』は、突然、　『レコン・キスタ』からの侵略を受けた）",
+      "russian": "Более того, страна, в которой мы живём — Тристейн — внезапно подверглась вторжению со стороны «Реконкисты»."
+    },
+    {
+      "index": 5,
+      "english": "Using the Zero fighter found in Siesta's hometown and the power of Louise's \"Void\" magic, we somehow managed to repel Reconquista's massive fleet.",
+      "japanese": "（シエスタの故郷で見つけたゼロ戦と、　ルイズの『虚無』の力をもって、俺達は　レコン・キスタの大艦隊をなんとか撃退）",
+      "russian": "С помощью истребителя «Зеро», найденного в родной деревне Сиесты, и силы «Пустоты» Луизы, нам чудом удалось отбить атаку огромного флота Реконкисты."
+    },
+    {
+      "index": 6,
+      "english": "Having suffered devastating losses, Reconquista won't be launching another invasion anytime soon.",
+      "japanese": "（大損害を受けたレコン・キスタから　次の侵略はない）",
+      "russian": "После столь серьёзных потерь Реконкиста вряд ли скоро предпримет новое вторжение."
+    },
+    {
+      "index": 7,
+      "english": "Well, I guess this is what they call a fleeting moment of peace…",
+      "japanese": "（まぁ、これが、つかの間の平和という　ヤツなんだろうな）",
+      "russian": "Ну что ж, наверное, это и есть то, что называют «недолгим затишьем»…"
+    },
+    {
+      "index": 8,
+      "english": "But when will I ever be able to return to Japan...",
+      "japanese": "（しかし、いつになったら、　俺は日本に帰ることができるんだろう……）",
+      "russian": "Но когда же я смогу вернуться в Японию…"
+    },
+    {
+      "index": 9,
+      "english": "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…",
+      "japanese": "（まぁ、なるようになるか……。　今までもずっとそうだったし……）",
+      "russian": "Ну что ж, как-нибудь всё уладится… В конце концов, так было всегда…"
+    },
+    {
+      "index": 10,
+      "english": "Then again, my lower back really aches… I still haven't gotten used to riding a horse…",
+      "japanese": "（それにしても、腰が痛いなぁ……。　馬に乗るのは未だに慣れないよ……）",
+      "russian": "И всё-таки, поясница просто ноет… Так и не привык я ездить верхом…"
+    },
+    {
+      "index": 11,
+      "english": "Louise actually looks really nice...",
+      "japanese": "（ルイズがオシャレねえ……）",
+      "russian": "Луиза-то какая нарядная…"
+    },
+    {
+      "index": 12,
+      "english": "Jeez... She's got such a cute look going for her. If only her personality had even a tiny bit of that same charm, I wouldn't have a single complaint...",
+      "japanese": "(ったく、せっかく外見は可愛いんだから、 性格がもうちょっとだけでも 可愛げがあれば文句ないんだけどなあ)",
+      "russian": "Эх… У нее такая милая внешность. Если бы ещё характер хоть чуточку был помягче да поуютнее — цены бы ей не было…"
+    },
+    {
+      "index": 13,
+      "english": "Montmorency is Louise's classmate. She specializes in water magic. Her nickname is \"Montmorency the Fragrance.\"",
+      "japanese": "(モンモランシーは、ルイズのクラスメイト。 水の系統の魔法が得意。 二つ名は「香水のモンモランシー」)",
+      "russian": "Монморанси — одноклассница Луизы. Специализируется на магии воды. Её прозвище — «Монморанси Благоухающая»."
+    },
+    {
+      "index": 14,
+      "english": "I call her Monmon, but she doesn't seem too fond of the nickname",
+      "japanese": "(俺はモンモンと呼んでいるが、 どうもその呼び方を気に入っていないようだ)",
+      "russian": "Я зову её Монмон, но, похоже, ей такое обращение совсем не по душе."
+    },
+    {
+      "index": 15,
+      "english": "Siesta is a maid working at this academy. She feels a sense of kinship with me since we're both commoners.",
+      "japanese": "(シエスタは、この学校で給仕をしている メイド。俺が同じ平民であることから 親近感を持ってくれている)",
+      "russian": "Сиеста — горничная, прислуживающая в этой академии. Она чувствует ко мне особую близость, ведь мы с ней оба простолюдины."
+    },
+    {
+      "index": 16,
+      "english": "She's kind, great at cooking... I wish my master would take a page out of her book.",
+      "japanese": "(やさしくて、料理が上手で......。 ウチのご主人様も少しは見習って ほしいものだ)",
+      "russian": "Она такая добрая и прекрасно готовит… Вот бы моей госпоже взять с неё пример, хоть чуточку."
+    },
+    {
+      "index": 17,
+      "english": "This is Derflinger. As you can see, a talking sword. Well, he's my partner, I guess.",
+      "japanese": "(こいつは『デルフリンガー』。 見た通り、しゃべる剣。 まぁ、俺の相棒だな)",
+      "russian": "Это Дерфлингер. Как видишь, это говорящий меч. Ну, можно сказать, он мой напарник."
+    },
+    {
+      "index": 18,
+      "english": "It's good that he told me I'm the legendary familiar 'Gandálfr', but he just won't give me any details.",
+      "japanese": "(俺が伝説の使い魔-『ガンダールヴ』 だと教えてくれたのはいいけど、 どうにも詳しいことを教えてくれない)",
+      "russian": "Конечно, хорошо, что он прояснил, что я легендарный фамильяр „Гандальв“, но вот полной картины это всё равно не рисует."
+    },
+    {
+      "index": 19,
+      "english": "Partner says he's simply forgotten everything, but... I wonder if he'll remember anything at all...",
+      "japanese": "(本人(本剣?)は忘れてるだけだと 言ってるけど、いつ思い出して くれるんだろう......)",
+      "russian": "Напарник говорит, что просто все забыл, но… интересно, вспомнит ли он хоть что-нибудь…"
+    },
+    {
+      "index": 20,
+      "english": "My master, Louise... she's stubborn, fiercely proud, and quick to anger...",
+      "japanese": "(俺のご主人様-ルイズは、 意地っ張りでプライドが高くて 怒りっぽくて......)",
+      "russian": "Моя хозяйка Луиза… она упрямая, гордая до невозможности и вспыльчивая…"
+    },
+    {
+      "index": 21,
+      "english": "Well, regarding the fact that she... ahem, has no chest... since she seriously stresses over it, I'd better keep quiet...",
+      "japanese": "(まぁ、胸がないところについては......、 本人が本気で気にしてるので おいておいて......)",
+      "russian": "Ну, касательно того факта, что у неё… кхм, нет груди… поскольку она сильно загоняется из-за этого, лучше промолчу…"
+    },
+    {
+      "index": 22,
+      "english": "But sometimes she's unexpectedly gentle... and honestly, she looks pretty cute at times.",
+      "japanese": "(だけど、ときどき妙に優しくって、 可愛く見えるときがあるんだよな)",
+      "russian": "Но иногда она бывает неожиданно нежной… и честно, порой она выглядит правда мило."
+    },
+    {
+      "index": 23,
+      "english": "Anyway, I just can't leave her be... Must be the classic curse of a guy who's lost his heart.",
+      "japanese": "(まぁ、なんだかんだ言っても、 ルイズのことはほっとけないし、 これは惚れた男のサガなんだろうなぁ)",
+      "russian": "В любом случае, не могу я её бросить… Должно быть, классическое проклятие влюблённого мужика."
+    },
+    {
+      "index": 24,
+      "english": "Hm...? Someone's collapsed.",
+      "japanese": "(ん......? 誰か、倒れてる)",
+      "russian": "Хм…? Кто-то лежит…"
+    },
+    {
+      "index": 25,
+      "english": "That blazer she's wearing... now that I look closer, isn't that the uniform from the school I used to go to?",
+      "japanese": "(この娘が着てるブレザー、 よく見たら俺の通ってた学校の制服じゃん)",
+      "russian": "Пиджак, который одет на ней… если присмотреться, это же форма из моей школы!"
+    },
+    {
+      "index": 26,
+      "english": "Why is this girl wearing these clothes? Could it be... she's from Japan too, just like me...?",
+      "japanese": "(なんでこの娘がこの服を着てるんだ? もしかして、俺と同じ日本から......?)",
+      "russian": "Почему на ней эта одежда? Неужели она, как и я, из Японии…?"
+    },
+    {
+      "index": 27,
+      "english": "No, no... this girl... It’s like I’ve met her somewhere before...",
+      "japanese": "(いやいや、この娘......。 どっかで会ったことがあるような......)",
+      "russian": "Нет, нет… эта девушка… Такое чувство, будто где-то я уже видел её…"
+    },
+    {
+      "index": 28,
+      "english": "Where, exactly? Back at my school in Japan?",
+      "japanese": "(どこ? 日本の学校で?)",
+      "russian": "Где именно? Неужели в школе… в Японии?"
+    },
+    {
+      "index": 29,
+      "english": "I remember now. No doubt about it. She’s \"Haruna Takana\", our class representative...?",
+      "japanese": "(思い出した。 間違いない。 クラスの委員長だった「高凪 春奈」さん?)",
+      "russian": "Вспомнил. Ошибки нет. Это же «Такана Харуна», наша староста класса…?"
+    },
+    {
+      "index": 30,
+      "english": "No, wait... Get a grip, me. What the hell is Takana-san doing in this world?",
+      "japanese": "(いやいや......。 落ち着け、俺。 なんで高凪さんがこの世界に来ているんだよ)",
+      "russian": "Стоп, нет… Возьми себя в руки. Какого чёрта Такана-сан оказалась в этом мире?"
+    },
+    {
+      "index": 31,
+      "english": "Like hell I'd give this important clue to getting back to Japan to these sketchy characters!",
+      "japanese": "(日本に戻るための大事な手がかりを、 こんな怪しい連中に渡せるかよ!)",
+      "russian": "Как будто я отдам эту важную зацепку для возвращения в Японию таким мутным типам!"
+    },
+    {
+      "index": 32,
+      "english": "In the end, Siesta kindly let us keep the girl we'd brought back hidden in her room.",
+      "japanese": "(結局、俺達が連れて帰った娘は、 シエスタの部屋にかくまってもらった)",
+      "russian": "В итоге Сиеста любезно согласилась приютить привезённую нами девушку у себя в комнате."
+    },
+    {
+      "index": 33,
+      "english": "Since calling a doctor was out of the question, we decided to have Montmorency examine her.",
+      "japanese": "(まさか医者に頼るわけにもいかず、容態はモンモランシーに診てもらうことにした)",
+      "russian": "Поскольку обратиться к врачу было невозможно, мы решили доверить её осмотр Монморанси."
+    },
+    {
+      "index": 34,
+      "english": "Nice one, Louise!",
+      "japanese": "(ルイズ、ナイスだ!)",
+      "russian": "Луиза, умничка!"
+    },
+    {
+      "index": 35,
+      "english": "But could she really be Takanagi-san? If that's the case... how did she end up in this world...",
+      "japanese": "(でも、本当に彼女は高凪さんなんだろうか? だったら、どうしてこの世界に......)",
+      "russian": "Но неужели она и вправду Таканаги-сан? Если это так… каким образом она попала в этот мир…"
+    },
+    {
+      "index": 36,
+      "english": "Well, once she wakes up, I'll be able to figure everything out...",
+      "japanese": "(まぁ、目が覚めてくれれば、 すべてが分かるか......)",
+      "russian": "Ну, когда она очнётся, я всё выясню…"
+    },
+    {
+      "index": 37,
+      "english": "Thank you, Siesta!",
+      "japanese": "(ありがとう、シエスタ!)",
+      "russian": "Спасибо, Сиеста!"
+    },
+    {
+      "index": 38,
+      "english": "Phew... what a crazy day...",
+      "japanese": "(ふう......なんだか大変な1日だったな)",
+      "russian": "Фух… Ну и денёк выдался…"
+    },
+    {
+      "index": 39,
+      "english": "Maybe I should go somewhere before going to bed?",
+      "japanese": "(寝る前にどこかに行ってみようかな?)",
+      "russian": "Может, сходить куда-нибудь перед сном?"
+    },
+    {
+      "index": 40,
+      "english": "When I was first summoned, I was told, 'Because you're a familiar,' and had to sleep on a pile of straw... and to think how things have changed...",
+      "japanese": "(召喚されたばかりの頃は、 使い魔なんだからって言われて、 ワラを敷いて寝てたのに......)",
+      "russian": "Когда меня только призвали, мне сказали: «Ты же всего лишь фамильяр», и я спал на соломе на полу… а теперь вот…"
+    },
+    {
+      "index": 41,
+      "english": "To think I'm actually sharing a bed with Louise!",
+      "japanese": "(ルイズと一緒のベッドでだなんて!)",
+      "russian": "Подумать только, я в одной постели с Луизой!"
+    },
+    {
+      "index": 42,
+      "english": "Does this mean she's secretly into me, even just a little? Or is it the exact opposite... and I'm completely out of the running?",
+      "japanese": "(これは、俺にそこはかとなく気があるって ことなのか? それとも逆に、俺は対象外ってこと?)",
+      "russian": "Это что, значит, я ей хоть немного, но симпатичен? Или наоборот… я вообще не рассматриваюсь как вариант?"
+    },
+    {
+      "index": 43,
+      "english": "... But whatever. Being able to sleep in a warm bed is just pure bliss, yeah.",
+      "japanese": "(......。 でもまあ、温かいベッドで寝られるのは 単純に幸せだよな、うん)",
+      "russian": "… Да и неважно. Главное — я сплю в тёплой постели, и это просто блаженство, ей-богу."
+    },
+    {
+      "index": 44,
+      "english": "Yeah. It might be completely normal for Louise, but for me... two moons is anything but ordinary.",
+      "japanese": "(そう、ルイズには当たり前のことだけど、 月が2つあるのは、俺にとっては当たり前 じゃないんだ)",
+      "russian": "Да. Для Луизы это само собой разумеется, но для меня… две луны — это далеко не обыденность."
+    },
+    {
+      "index": 45,
+      "english": "It really hits me all over again... this truly is another world.",
+      "japanese": "(改めて思うけど、ここは異世界なんだな)",
+      "russian": "И снова осознаёшь… это ведь и правда другой мир."
+    },
+    {
+      "index": 46,
+      "english": "And now a classmate has actually appeared in this other world... What on earth is going on...?",
+      "japanese": "(その異世界にクラスメイトが現れた......。 一体、どういうことなんだろう......)",
+      "russian": "А тут еще и одноклассница объявилась в этом другом мире… Что бы это всё значило…?"
+    },
+    {
+      "index": 47,
+      "english": "Wait, I'm still sleeping in the same bed as Louise!!",
+      "japanese": "(って、俺まだルイズと一緒のベッドで 寝てるわけですがー!!)",
+      "russian": "Погодите, я ведь всё ещё сплю в одной кровати с Луизой!!"
+    },
+    {
+      "index": 48,
+      "english": "S-scary... It's terrifying how she's still smiling...",
+      "japanese": "(こ、怖い......笑顔のままなのが怖い......)",
+      "russian": "С-страшно… Жутко от того, что она при этом всё ещё улыбается…"
+    },
+    {
+      "index": 49,
+      "english": "W-w-why the hell is Louise sleeping while clinging to me!?",
+      "japanese": "(ななな、なんでルイズのやつ、 俺の服を掴みながら寝てるんだ!?)",
+      "russian": "К-к-какого чёрта эта Луиза спит, вцепившись в меня!?"
+    },
+    {
+      "index": 50,
+      "english": "What am I supposed to do now!?",
+      "japanese": "(俺はどうしたらいいんだー!?)",
+      "russian": "И что мне теперь делать!?"
+    },
+    {
+      "index": 51,
+      "english": "Kirche and Tabitha are Louise's classmates, having arrived as exchange students from Germania and Gallia, respectively.",
+      "japanese": "(キュルケはゲルマニア、タバサはガリアから の留学生で、ルイズのクラスメイトだ)",
+      "russian": "Кирхе и Табита — одноклассницы Луизы, прибывшие по обмену из Германии и Галлии соответственно."
+    },
+    {
+      "index": 52,
+      "english": "Kirche excels in the fire element of magic. She is known as 'Kirche the Ardent'.",
+      "japanese": "(キュルケは、火の系統の魔法が得意。 二つ名は「微熱のキュルケ」)",
+      "russian": "Кирхе искусна в магии огня. Её прозвище — «Кирхе Тлеющая»."
+    },
+    {
+      "index": 53,
+      "english": "She and Louise are simply on bad terms because of some ongoing friction over family lineage or place of origin.",
+      "japanese": "(ルイズとは、家柄だか、出身地やらの いざこざでどうにも仲が悪い)",
+      "russian": "С Луизой у них вечно возникают трения из-за происхождения или знатности рода."
+    },
+    {
+      "index": 54,
+      "english": "Tabitha excels in the wind element of magic. She is known as 'Tabitha the Snowstorm'.",
+      "japanese": "(タバサは風の系統の魔法が得意。 二つ名は「雪風のタバサ」)",
+      "russian": "Табита искусна в магии ветра. Её прозвище — «Табита Вьюга»."
+    },
+    {
+      "index": 55,
+      "english": "Always taciturn and devoid of expression. What goes on in her mind is a mystery. Yet, she and Kirche are surprisingly close...",
+      "japanese": "(いつも無口で無表情。 何を考えているのか、分からない。 でも、キュルケとは仲がいいんだよな......)",
+      "russian": "Всегда безмолвна и беспристрастна. Неизвестно, какие мысли таятся в её голове. Тем не менее, с Кирхе у них на удивление хорошие отношения…"
+    },
+    {
+      "index": 56,
+      "english": "Kirche being curious is one thing, but it's rare for Tabitha, who is always quietly reading a book, to actually show up.",
+      "japanese": "(好奇心旺盛なキュルケはともかく、 いつも黙って本を読んでるタバサが 顔を出すのは珍しいよな)",
+      "russian": "Любопытство Кирхе ещё можно понять, но вот появление Табиты, которая вечно молча сидит с книгой, — это уже большая редкость."
+    },
+    {
+      "index": 57,
+      "english": "I wonder why they came here...",
+      "japanese": "(なんでここに来たんだろう......)",
+      "russian": "Интересно, зачем они вообще сюда пришли…"
+    },
+    {
+      "index": 58,
+      "english": "She looks bewildered, unable to make sense of what's going on. Not surprising, though.",
+      "japanese": "(状況が把握できなくて戸惑ってるようだな。 当然だろうけど)",
+      "russian": "Кажется, она в замешательстве от непонимания происходящего. Что ж, неудивительно"
+    },
+    {
+      "index": 59,
+      "english": "A round mirror... The same as what happened to me.",
+      "japanese": "(丸い鏡......俺の時と同じだ)",
+      "russian": "Круглое зеркало… Прямо как было и со мной!"
+    },
+    {
+      "index": 60,
+      "english": "Wh-what is going on here!? I'm surrounded by something soft and warm... This is, this situation is......!",
+      "japanese": "(な、なんだこの状況!? 柔らかくて暖かいものに囲まれて...。 これは、この状況は......!)",
+      "russian": "Ч-что это за ситуация!? Меня окружило что-то мягкое и тёплое… Да что же это такое…!"
+    },
+    {
+      "index": 61,
+      "english": "Even if you say that...",
+      "japanese": "(って言われてもなあ)",
+      "russian": "Даже если Вы так говорите…"
+    },
+    {
+      "index": 62,
+      "english": "If I tell the truth, I’ll give Haruna away, so I can't really say anything...",
+      "japanese": "(正直に話そうとすると、 春奈のことがばれちまうから、 話すに話せないし......)",
+      "russian": "Если я попытаюсь сказать правду, то выдам Харуну, так что мне просто нечего сказать…"
+    },
+    {
+      "index": 63,
+      "english": "Hmm, as expected of the Headmaster.",
+      "japanese": "(うーむ、さすが学院長)",
+      "russian": "Хм, как и следовало ожидать от директора."
+    },
+    {
+      "index": 64,
+      "english": "You've figured out at a glance that the magic that destroyed Siesta's room was Louise's, and you're trying to get an explanation or a confession from her!",
+      "japanese": "(シエスタの部屋を破壊した魔法が、 ルイズのものだと一目で見抜いて、 説明あるいは自白させようというつもりか!)",
+      "russian": "Вы с первого взгляда догадались, что магия, разрушившая комнату Сиесты, принадлежала Луизе, и теперь пытаетесь получить от неё объяснение или признание!"
+    },
+    {
+      "index": 65,
+      "english": "Well, that's true. She can't really say, 'I let magic get out of control out of some inexplicable jealousy.'",
+      "japanese": "(ま、そりゃそうか。 わけの分からんヤキモチやいて魔法を 暴走させましたとは言えないもんな)",
+      "russian": "Ну, это верно. Она ведь не может заявить: «Я из-за какой-то необъяснимой ревности позволила магии выйти из-под контроля»."
+    },
+    {
+      "index": 66,
+      "english": "For some reason, I get the sense that the Headmaster knows it all and is feigning ignorance... Conveniently enough, though.",
+      "japanese": "(なんか学院長、実は全部知っててとぼけてる 気がするなあ......その方が都合がいいけど)",
+      "russian": "Мне почему-то кажется, что директор в курсе всего и притворяется, будто ничего не знает… Впрочем, так даже лучше."
+    },
+    {
+      "index": 67,
+      "english": "What a relief...",
+      "japanese": "(助かったあ......)",
+      "russian": "Ну и слава богу…"
+    },
+    {
+      "index": 68,
+      "english": "In that case...",
+      "japanese": "(ここは......)",
+      "russian": "В таком случае…"
+    },
+    {
+      "index": 69,
+      "english": "I just hope nothing goes wrong...",
+      "japanese": "(何も起きなければいいんだけどな......)",
+      "russian": "Надеюсь, обойдется без происшествий…"
+    },
+    {
+      "index": 70,
+      "english": "What are you talking about...?",
+      "japanese": "(何をだよ......)",
+      "russian": "О чем вы говорите…?"
+    },
+    {
+      "index": 71,
+      "english": "I don't really understand it, but... I guess I should stay on her good side for now.",
+      "japanese": "(なんかよく分かんないけど...... ここはご機嫌とっとくべきだよな)",
+      "russian": "Хоть я и не до конца понимаю ситуацию… но… похоже, сейчас лучше не портить ей настроение."
+    },
+    {
+      "index": 72,
+      "english": "Looks like it's best not to argue right now. If she gets mad, it'll just be a huge hassle.",
+      "japanese": "(ここは逆らわない方が良さそうだ。 怒らせるとやっかいだし)",
+      "russian": "Похоже, сейчас лучше не перечить. А то если она разозлится, проблем не оберешься."
+    },
+    {
+      "index": 73,
+      "english": "No way am I giving in right now!",
+      "japanese": "(ここで負けてなるものかっ!)",
+      "russian": "Только не сейчас! Я не собираюсь уступать!"
+    },
+    {
+      "index": 74,
+      "english": "I will firmly stand by my own will...",
+      "japanese": "(俺は断固として自分の意志を......)",
+      "russian": "Я твёрдо намерен отстоять свою волю…"
+    },
+    {
+      "index": 75,
+      "english": "Though, she actually seems to be angry!!",
+      "japanese": "(って、なんか怒ってるし!!)",
+      "russian": "Хотя, кажется, она и правда злится!!"
+    },
+    {
+      "index": 76,
+      "english": "It is stew, right...? Why me?",
+      "japanese": "(シチューだよな......。 どうして俺に?)",
+      "russian": "Это рагу, да?.. И почему это досталось мне?"
+    },
+    {
+      "index": 77,
+      "english": "I have no idea what she's scheming, but... it's best not to cross her.",
+      "japanese": "(何たくらんでるのか知らないけど......、 逆らわない方が身のためだよな)",
+      "russian": "Понятия не имею, что она задумала, но… разумнее будет ей не сопротивляться."
+    },
+    {
+      "index": 78,
+      "english": "Why is she getting so mad anyway, she's such a weirdo...",
+      "japanese": "(何怒ってるんだよ、変な奴......)",
+      "russian": "И чего это она злится, странная она всё-таки…"
+    },
+    {
+      "index": 79,
+      "english": "Guiche is Louise's classmate. He specializes in Earth system magic. He's known as 'Guiche the Bronze'.",
+      "japanese": "(ギーシュは、ルイズのクラスメイト。 土の系統の魔法が得意。 二つ名は「青銅のギーシュ」)",
+      "russian": "Гиш — одноклассник Луизы. Специалист по магии земли. Его прозвище — «Бронзовый Гиш"
+    },
+    {
+      "index": 80,
+      "english": "He's a womanizer and a show-off, but you just can't hate the guy.",
+      "japanese": "(女たらしで、キザだが、 どうにも憎めないヤツだ)",
+      "russian": "Он типичный плейбой и позёр, но как-то не выходит его ненавидеть."
+    },
+    {
+      "index": 81,
+      "english": "Unable to retort, just stewing in rage. I need to make a run for it before things blow up.",
+      "japanese": "(言い返せなくて怒りを溜め込んでるなあ。 爆発しないうちに逃げたいぞ、俺は)",
+      "russian": "Не может ответить и копит злость внутри. Надо уносить ноги, пока её не прорвало."
+    },
+    {
+      "index": 82,
+      "english": "Classes... They’re useless to me. It’s just lessons on this world’s magic and history, after all.",
+      "japanese": "(授業って、俺には役に立たない この世界の魔法や歴史の授業ばかり なんだよね)",
+      "russian": "Эти лекции мне ни к чему. Всё время только про местную магию и историю."
+    },
+    {
+      "index": 83,
+      "english": "Sorry to Louise, but I think I’ll take a short walk.",
+      "japanese": "(ルイズには悪いけど、 ちょっと出かけてきますか)",
+      "russian": "Хоть и неудобно перед Луизой, думаю, прогуляюсь немного."
+    },
+    {
+      "index": 84,
+      "english": "Let's see what's written here... I suppose I'll just borrow it for a moment.",
+      "japanese": "(なにが書いてあるのか、 ちょっと借りてみるか)",
+      "russian": "Что же тут написано… Пожалуй, одолжу-ка это на минутку."
+    },
+    {
+      "index": 85,
+      "english": "Looks like I don't know anyone here.",
+      "japanese": "(知り合いは誰もいないみたいだな)",
+      "russian": "Похоже, знакомых тут нет."
+    },
+    {
+      "index": 86,
+      "english": "Then again, I don't really have any business here. I suppose I should just head back.",
+      "japanese": "(まぁ、何をするわけでもないし、 とりあえず、帰りますか)",
+      "russian": "Впрочем, делать мне тут нечего. Пожалуй, пойду-ка обратно."
+    },
+    {
+      "index": 87,
+      "english": "Ugh, this is so awkward... Or rather, I can't stand these gaps in the conversation!",
+      "japanese": "(うおおーっ、気まずいっつーか 会話の間が持たねえー!)",
+      "russian": "Ууух, как же неловко… Вернее, паузы в разговоре просто невыносимы!"
+    },
+    {
+      "index": 88,
+      "english": "Even though there's so much I want to ask, I just don't know where to start...",
+      "japanese": "(そもそも、聞きたいことは いくらでもあるのに、 何を聞いていいのか分かんねえ......)",
+      "russian": "Хотя спросить хочется о многом, я даже не знаю, с чего начать…"
+    },
+    {
+      "index": 89,
+      "english": "Waaah! Super awkward!",
+      "japanese": "(うわーっ! すっげー気まずい)",
+      "russian": "Уа-а-а! Чертовски неловко!"
+    },
+    {
+      "index": 90,
+      "english": "Huh, why are you two agreeing all of a sudden?!",
+      "japanese": "(ええっ、なんでそこで意気投合しちゃうの?)",
+      "russian": "Э-э, и чего вы вдруг сговорились?!"
+    },
+    {
+      "index": 91,
+      "english": "Can't be helped, I guess... Putting Siesta's bed into Louise's room made it two beds, and that's fine, but...",
+      "japanese": "しょうがないよな……。　ルイズの部屋にシエスタのベッドを入れて　２つのベッドになったのはいいけど……",
+      "russian": "Ничего не поделать… Перенесли кровать Сиесты в комнату Луизы — получилось две, и это хорошо, но…"
+    },
+    {
+      "index": 92,
+      "english": "Counting Haruna, who isn't feeling well, to having a bed to herself...",
+      "japanese": "具合が悪い春奈がベッドを１人で使う　として……",
+      "russian": "С Харуной всё понятно: ей нездоровится, так что кровать для неё нужна своя…"
+    },
+    {
+      "index": 93,
+      "english": "The other bed must be for Louise and Siesta, right? Surely not all three of us getting into one bed...",
+      "japanese": "もうひとつのベッドはルイズとシエスタだろ？　まさか、３人でベッドに入るわけにも　いかないし……",
+      "russian": "Значит, вторая — на двоих: Луиза и Сиеста… Втроём на одной кровати — уж точно нет…"
+    },
+    {
+      "index": 94,
+      "english": "Well, I did move back to the straw on my own, but... it feels kind of lonely...",
+      "japanese": "まぁ、自主的にワラに戻ったんだけど、　なんだか寂しいよなぁ……",
+      "russian": "Ладно, я ведь сам вернулся на солому… но как-то одиноко…"
+    },
+    {
+      "index": 95,
+      "english": "Is that really true...",
+      "japanese": "本当かよ……",
+      "russian": "Точно ли…"
+    },
+    {
+      "index": 96,
+      "english": "Wh— what!? That's really early! What's going on?",
+      "japanese": "ええっ！？　それ、めちゃくちゃ早いじゃないか！　いったいどうしたんだ？",
+      "russian": "Ч-что?! Это совсем рано! Что происходит?!"
+    },
+    {
+      "index": 97,
+      "english": "Honestly, minding other people's eyes... What's wrong with Louise today?",
+      "japanese": "まったく、他人の目を気にするなんて、　今日のルイズはどうしちゃったんだ？",
+      "russian": "Совсем она волнуется из-за чужого взгляда… Что сегодня с Луизой не так?"
+    },
+    {
+      "index": 98,
+      "english": "But for me, this class is boring. Hearing it won't make me able to use magic anyway.",
+      "japanese": "（でも、俺にとっては退屈な授業なんだよなあ。　聞いたからって、魔法が使えるようになる　わけじゃないし）",
+      "russian": "Но для меня этот урок скучный. Даже если послушаю, магию всё равно не освою."
+    },
+    {
+      "index": 99,
+      "english": "Come to think of it, how is Haruna doing?",
+      "japanese": "（そういえば、春奈の容態って　どうなんだろう？）",
+      "russian": "Кстати, как там Харуна?"
+    },
+    {
+      "index": 100,
+      "english": "I left her care to Siesta, but even Siesta can't check on her while she's at work...",
+      "japanese": "（彼女の面倒はシエスタに任せてきちゃったけど、　シエスタだって仕事に行ってる間は　様子を見れてないわけだし……）",
+      "russian": "Я оставил заботу о ней Сиесте, но и Сиеста, пока на работе, не может за ней присмотреть…"
+    },
+    {
+      "index": 101,
+      "english": "Hmm...",
+      "japanese": "（うーん……）",
+      "russian": "Хм…"
+    },
+    {
+      "index": 102,
+      "english": "All right, now that that's decided, right away...",
+      "japanese": "（よし、そうと決めたら、さっそく……）",
+      "russian": "Так, раз решено, то сразу же…"
+    },
+    {
+      "index": 103,
+      "english": "Still, I am worried. Maybe I'll go check on Haruna...",
+      "japanese": "（とは言ったものの、やっぱり心配だし。　春奈のところに行ってみるか……）",
+      "russian": "Хотя сказал, но всё же волнуюсь. Может, сходить проведать Харуну…"
+    },
+    {
+      "index": 104,
+      "english": "I've decided to leave it to Siesta, so I'll just quietly listen to class.",
+      "japanese": "（シエスタに任せるって決めてるわけだし、　ここはおとなしく授業を聞いていよう）",
+      "russian": "Раз уж решил оставить всё Сиесте, буду спокойно слушать урок."
+    },
+    {
+      "index": 105,
+      "english": "Nope, I still don't understand a thing. If I can't use magic, I just can't get interested.",
+      "japanese": "（駄目だ、やっぱり全然分からん。　魔法が使えないと、どうにも興味が出ないな）",
+      "russian": "Нет, всё равно ничего не понимаю. Если не могу колдовать, интерес не появляется."
+    },
+    {
+      "index": 106,
+      "english": "I'm still worried. Maybe I'll go check on Haruna...",
+      "japanese": "（やっぱり心配だし。　春奈のところに行ってみるか……）",
+      "russian": "Всё-таки волнуюсь. Может, сходить проведать Харуну…"
+    },
+    {
+      "index": 107,
+      "english": "I'm worried about Haruna, but I decided to leave it to Siesta, and skipping class would be wrong...",
+      "japanese": "（春奈の体調が心配だけど、　シエスタに任せるって決めたし、　授業を抜け出すのは駄目だよな……）",
+      "russian": "Я волнуюсь за Харуну, но решил оставить всё Сиесте, и прогуливать урок нельзя…"
+    },
+    {
+      "index": 108,
+      "english": "I've got a feeling I'm in for quite a scolding when I get back...",
+      "japanese": "（こりゃ、帰った後、　相当怒られそうだな……）",
+      "russian": "Ох, по возвращении мне, похоже, здорово влетит…"
+    },
+    {
+      "index": 109,
+      "english": "I ended up taking quite a while. This might be more than just skipping a meal.",
+      "japanese": "（相当時間かけちまったな。　こりゃ、飯抜きだけじゃすまないかもな）",
+      "russian": "Я потратил довольно много времени. Похоже, одним пропущенным обедом не отделаюсь."
+    },
+    {
+      "index": 110,
+      "english": "Looks like Professor Colbert's class is still going. Maybe I'll slip in quietly...",
+      "japanese": "（どうやら、コルベール先生の授業は　まだ続いてるみたいだな。　こっそり入るか……）",
+      "russian": "Кажется, урок профессора Кольбера ещё идёт. Проберусь потихоньку…"
+    },
+    {
+      "index": 111,
+      "english": "Quietly... quietly...",
+      "japanese": "（こっそり……。　こっそり……と）",
+      "russian": "Потихоньку… потихоньку…"
+    },
+    {
+      "index": 112,
+      "english": "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!",
+      "japanese": "（ルイズのやつ、「虚無」のことは他人に　喋っちゃいけないって女王様に　言われてるの忘れてる！）",
+      "russian": "Эта Луиза забыла, что королева запретила ей кому-либо рассказывать о «Пустоте»!"
+    },
+    {
+      "index": 113,
+      "english": "Aah, Kirche had to go and say something unnecessary...!",
+      "japanese": "（ああっ、キュルケが余計なことをー！）",
+      "russian": "А-ах, Кирхе вечно ляпнет что-нибудь лишнее…!"
+    },
+    {
+      "index": 114,
+      "english": "Aah, they're getting more and more heated...!",
+      "japanese": "（ああっ、ますますヒートアップしてるー！）",
+      "russian": "А-ах, они всё сильнее распаляются…!"
+    },
+    {
+      "index": 115,
+      "english": "Good grief, is this part of a familiar's job too? ...No, definitely not.",
+      "japanese": "（やれやれ、こんなことも使い魔の仕事なのか？　……違うな、絶対）",
+      "russian": "Вот напасть, неужели и это входит в обязанности фамильяра? …Нет, точно нет."
+    },
+    {
+      "index": 116,
+      "english": "Aaah, what am I supposed to do...!",
+      "japanese": "（あああ、どうしたらいいんだー！）",
+      "russian": "А-а-а, что же мне делать…!"
+    },
+    {
+      "index": 117,
+      "english": "In the end, we didn't find a single clue about the intruders.",
+      "japanese": "（結局、侵入者の手がかりは一切発見できなかった）",
+      "russian": "В итоге мы не нашли ни одной улики о вторгшихся."
+    },
+    {
+      "index": 118,
+      "english": "The ease with which the academy was infiltrated seems to be an issue — the teachers have started a meeting.",
+      "japanese": "（学院に簡単に侵入されたことが問題になったらしく、先生達は会議を始めてる）",
+      "russian": "Лёгкость, с которой в академию проникли, кажется, стала проблемой — учителя начали совещание."
+    },
+    {
+      "index": 119,
+      "english": "So we're left not knowing the details after all. I just can't feel at ease.",
+      "japanese": "（結局、詳しいことは分からずじまいか。どうにもすっきりしないな）",
+      "russian": "Так что мы остались, не зная деталей. Я просто не могу чувствовать себя спокойно."
+    },
+    {
+      "index": 120,
+      "english": "More than that, I'm bothered by how persistently those guys were after Haruna... I doubt they've given up after today.",
+      "japanese": "（それ以上に、あいつらがしつこく春奈を狙っていたのが気になる……。今日だって、あれで諦めたとは思えない）",
+      "russian": "Больше всего меня беспокоит, как настойчиво эти ребята охотились за Харуной… Я сомневаюсь, что они сдались после сегодняшнего дня."
+    },
+    {
+      "index": 121,
+      "english": "And if that bomb user comes back again, it won't be a joke.",
+      "japanese": "（しかも、あの爆弾使いが、またやって来たとしたらシャレになんねえ）",
+      "russian": "И если этот бомбист вернётся снова, это уже не шутка."
+    },
+    {
+      "index": 122,
+      "english": "Now then. Even if I patrol, where should I start?",
+      "japanese": "（さて、と。見回ると言っても、どこから行くべきかな）",
+      "russian": "Теперь. Даже если я патрулирую, с чего начать?"
+    },
+    {
+      "index": 123,
+      "english": "Ah... having girls welcome me home can make me feel this happy.",
+      "japanese": "（ああ……女の子達が出迎えてくれるのって、こんなに幸せな気分になれるんだなあ）",
+      "russian": "Ах… когда девушки встречают меня дома, я могу чувствовать себя так счастливым."
+    },
+    {
+      "index": 124,
+      "english": "I-is that so?",
+      "japanese": "（そ、そうなのか？）",
+      "russian": "П-правда?"
+    },
+    {
+      "index": 125,
+      "english": "...It should be a warm atmosphere, but somehow the air feels strangely heavy.",
+      "japanese": "（……なんか、なごやかなはずなのに妙に空気が重いな）",
+      "russian": "…Это должна быть тёплая атмосфера, но почему-то воздух кажется странно тяжёлым."
+    },
+    {
+      "index": 126,
+      "english": "If I get praised so openly, I'll get embarrassed.",
+      "japanese": "（あんまりべた褒めされると、照れるなあ）",
+      "russian": "Если меня так открыто хвалят, я смущусь."
+    },
+    {
+      "index": 127,
+      "english": "She's reading a book completely normally. Like that commotion earlier never even happened.",
+      "japanese": "（なんか、ごく普通に本を読んでるな。　さっきの騒ぎなんて、　まるでなかったみたいだ）",
+      "russian": "Она просто читает книгу, как ни в чём не бывало. Будто той суматохи вообще не было."
+    },
+    {
+      "index": 128,
+      "english": "Being ignored this skillfully is honestly kind of refreshing...",
+      "japanese": "（ここまで見事にスルーされると、　いっそ清々しい気分になるなー……）",
+      "russian": "Когда тебя так мастерски игнорируют, это даже освежает…"
+    },
+    {
+      "index": 129,
+      "english": "Um... I'm not imagining things, right?",
+      "japanese": "（ええと、気のせいじゃないよな）",
+      "russian": "Эм… это, кажется, не моё воображение, да?"
+    },
+    {
+      "index": 130,
+      "english": "Um, um... I have no idea how I'm supposed to react!",
+      "japanese": "（ええと、ええと……。　どうリアクションしていいか分かんねえよ！）",
+      "russian": "Эм, эм… я понятия не имею, как на это реагировать!"
+    },
+    {
+      "index": 131,
+      "english": "Doesn't seem like she hates me, but...",
+      "japanese": "（嫌われてるわけじゃなさそうだけど……）",
+      "russian": "Кажется, она меня не ненавидит, но…"
+    },
+    {
+      "index": 132,
+      "english": "Ugh, I can't keep the silence going.",
+      "japanese": "（ううっ、間がもたない）",
+      "russian": "Уф, такую паузу я не выдерживаю."
+    },
+    {
+      "index": 133,
+      "english": "Don't know why, but maybe she's in a bad mood. Or maybe I'm interrupting her reading.",
+      "japanese": "（なんだか知らないけど、機嫌悪いのかな。　それとも、読書の邪魔ってことか）",
+      "russian": "Не знаю почему, но, может, она не в духе. Или я мешаю её чтению."
+    },
+    {
+      "index": 134,
+      "english": "I'm worried about Louise. That idiot definitely misunderstood something, got in a huff, and blew up.",
+      "japanese": "（ルイズが心配だ。　絶対あいつ、なんか誤解して、むくれて、　爆発しちまったわけだし）",
+      "russian": "Переживаю за Луизу. Она точно что-то не так поняла, надулась и взорвалась."
+    },
+    {
+      "index": 135,
+      "english": "But... I can't leave Haruna all alone right now... can I?",
+      "japanese": "（でも、今春奈を１人ぼっちにする　わけには……いかないか）",
+      "russian": "Но ведь нельзя оставить Харуну сейчас совсем одну…"
+    },
+    {
+      "index": 136,
+      "english": "Ever since I came to this world, I haven't had a single acquaintance, or anyone willing to help me.",
+      "japanese": "（この世界に来てから、知り合いも助けてくれる　人もいなかったんだもんな）",
+      "russian": "С тех пор как я попал в этот мир, у меня не было ни знакомых, ни того, кто мог бы помочь."
+    },
+    {
+      "index": 137,
+      "english": "So having me around — someone she already knows — must really matter that much.",
+      "japanese": "（顔見知りの俺がいることが、　よっぽど大事ってことか）",
+      "russian": "Значит, очень важно, чтобы рядом был я — уже знакомый человек."
+    },
+    {
+      "index": 138,
+      "english": "I'll leave Louise to Siesta for now. She'll probably be fine.",
+      "japanese": "（ルイズのことは、とりあえずシエスタに　任せよう。　たぶん、大丈夫だろ）",
+      "russian": "Луизу пока оставлю Сиесте — наверное, она справится."
+    },
+    {
+      "index": 139,
+      "english": "Still, those two are taking their sweet time coming back...",
+      "japanese": "（それにしても、　２人ともなかなか帰って来ないな……）",
+      "russian": "И всё же они вдвоём не возвращаются…"
+    },
+    {
+      "index": 140,
+      "english": "I wonder if Siesta can't find Louise?",
+      "japanese": "（シエスタ、ルイズを見つけられないで　いるのかな？）",
+      "russian": "Может, Сиеста так и не нашла Луизу?"
+    },
+    {
+      "index": 141,
+      "english": "Or maybe it's Louise — she's stubborn in the oddest ways... She might not be able to make herself come back.",
+      "japanese": "（それとも、ルイズのやつ　変なところで強情だからなぁ……。　帰るに帰れなくなってるかもしれない）",
+      "russian": "Или Луиза на редкость упрямая… Может, она уже не может заставить себя вернуться."
+    },
+    {
+      "index": 142,
+      "english": "How far did that girl go anyway?",
+      "japanese": "（どこまで行ったんだ、あいつは）",
+      "russian": "А куда это ушла?"
+    },
+    {
+      "index": 143,
+      "english": "What's wrong? She's in a really foul mood.",
+      "japanese": "（なんだ？　ずいぶんとご機嫌斜めだな）",
+      "russian": "Что ж такое? Прямо не в духе."
+    },
+    {
+      "index": 144,
+      "english": "Then why on earth is she in a bad mood?",
+      "japanese": "（すると、いったいなんで機嫌が　悪いんだろう？）",
+      "russian": "Тогда почему она вообще такая кислая?"
+    },
+    {
+      "index": 145,
+      "english": "Did I really say something wrong?",
+      "japanese": "（本当に俺、何かまずいこと言ったのかな？）",
+      "russian": "Я правда сказал что-нибудь не так?"
+    },
+    {
+      "index": 146,
+      "english": "Hmm... Did I say something weird?",
+      "japanese": "（うーん。　俺、なんか変なこと言っちゃったかな）",
+      "russian": "Мм… Я что-то странное сказал?"
+    },
+    {
+      "index": 147,
+      "english": "So she's not sick after all. Then why did her mood go sour all of a sudden?",
+      "japanese": "（体調が悪いわけじゃないのか。　だとすると、なんで急に機嫌が　悪くなってるんだ？）",
+      "russian": "То есть дело не в болезни. Тогда почему она вдруг стала кислой?"
+    },
+    {
+      "index": 148,
+      "english": "I sure hope Haruna's mood perks up before Louise gets back...",
+      "japanese": "（ルイズが戻ってくるまでに、　春奈の機嫌が直ってくれると　いいんだけどなぁ……）",
+      "russian": "Хорошо бы, чтобы Харуна поправила настроение раньше, чем вернётся Луиза…"
+    },
+    {
+      "index": 149,
+      "english": "Ugh, with that same expressionless face, I can't tell if she's lying or telling the truth...",
+      "japanese": "（ううっ、相変わらずの無表情だから、　本当か嘘かさっぱり分からない……）",
+      "russian": "Уф, с этим её бесстрастным лицом не разобрать, правда это или ложь…"
+    },
+    {
+      "index": 150,
+      "english": "The night sky here looks nothing like the one in Japan. Well, obviously.",
+      "japanese": "（日本で見る星空と全然違うな。　当たり前だけど）",
+      "russian": "Звёздное небо тут совсем не как в Японии. Ну, это и так понятно."
+    },
+    {
+      "index": 151,
+      "english": "Well then. I said all that, but where did Louise run off to?",
+      "japanese": "（さあて、と。　ああは言ったものの、　ルイズのやつ、どこに行ったもんだか）",
+      "russian": "Ну что ж. Хоть я и наговорил, а куда это Луиза подевалась?"
+    },
+    {
+      "index": 152,
+      "english": "Where did those two go? Louise I'd expect, but for Siesta to be gone too...",
+      "japanese": "（いったい、２人ともどこに行ったんだ？　ルイズならまだしも、シエスタも　戻ってこないなんて……）",
+      "russian": "Куда это подевались обе? С Луизой ещё ладно, но чтобы и Сиеста не вернулась…"
+    },
+    {
+      "index": 153,
+      "english": "Should I go look for them again? Maybe I'll swing by outside this time...",
+      "japanese": "（もう一度、探しに行くか？　今度は外の方まで回ってみて……）",
+      "russian": "Сходить поискать ещё раз? На этот раз загляну и на улицу…"
+    },
+    {
+      "index": 154,
+      "english": "An important talk between women...? That has a rather thrilling ring to it.",
+      "japanese": "（女同士の大事な話か……。　ちょっとドキドキする響きかもしれない）",
+      "russian": "Важный разговор между женщинами…? Звучит даже как-то волнующе."
+    },
+    {
+      "index": 155,
+      "english": "Louise suddenly started being nice out of nowhere... Which somehow creeps me out — no, downright scares me.",
+      "japanese": "（ルイズのヤツ、急に優しそうなことを　言い出したな。　かえって不気味、っつーか怖いな）",
+      "russian": "Луиза ни с того ни с сего стала доброй… Это даже пугает — вернее, прям-таки жутко."
+    },
+    {
+      "index": 156,
+      "english": "Still, rather than being in a good mood, she just seems... gracious.",
+      "japanese": "（それにしても……上機嫌って言うより、　愛想が良いって感じだな）",
+      "russian": "Впрочем, это не столько хорошее расположение духа, сколько просто приветливость."
+    },
+    {
+      "index": 157,
+      "english": "If she's going to get along with Haruna, I couldn't ask for more, but...",
+      "japanese": "（春奈と仲良くしてくれるなら、　それにこしたことはないんだけど……）",
+      "russian": "Раз уж она наладит отношения с Харуной, лучшего и не пожелаешь, но…"
+    },
+    {
+      "index": 158,
+      "english": "I just hope nothing else strange happens.",
+      "japanese": "（これ以上、変なことが起きなきゃいいなあ）",
+      "russian": "Лишь бы больше ничего странного не случилось."
+    },
+    {
+      "index": 159,
+      "english": "Ugh, good grief... It's morning already?",
+      "japanese": "（うー、やれやれ。　もう朝なのか）",
+      "russian": "Ух, ну и ну… Уже утро?"
+    },
+    {
+      "index": 160,
+      "english": "I feel like all I've done lately is get tired...",
+      "japanese": "（なんか、最近疲れてばっかりだなぁ……）",
+      "russian": "Кажется, в последнее время я только и делаю, что устаю…"
+    },
+    {
+      "index": 161,
+      "english": "Well then... what should I do now? Maybe I'll invite someone and go somewhere.",
+      "japanese": "（さて……これからどうしよう。　誰かを誘って、どっかに行こうか）",
+      "russian": "Что ж… что теперь? Может, кого-нибудь позвать и куда-нибудь сходить."
+    },
+    {
+      "index": 162,
+      "english": "Whew... Louise has it rough too, in her own way. I really do admire that grit of hers.",
+      "japanese": "（はあ……ルイズも、いろいろ苦労して　るんだなぁ。　その根性には感心するわ、本当）",
+      "russian": "Фух… И у Луизы трудности. За такое упрямство — уважаю, честно."
+    },
+    {
+      "index": 163,
+      "english": "She's turned it into a whole life creed... come on.",
+      "japanese": "（生き様にまで発展してるよ、おい）",
+      "russian": "Уже образ жизни в кредо превратила, слушай."
+    },
+    {
+      "index": 164,
+      "english": "Dammit - did Siesta just set me up?",
+      "japanese": "（しまった、シエスタにはめられた？）",
+      "russian": "Блин — Сиеста меня только что подставила?"
+    },
+    {
+      "index": 165,
+      "english": "Even unbaked, it already smells pretty good.",
+      "japanese": "（まだ焼いてないのに、　それなりにいい匂いがするな）",
+      "russian": "Ещё не печётся, а уже неплохо пахнет."
+    },
+    {
+      "index": 166,
+      "english": "Mm-mm-mm. How quick and deft she is.",
+      "japanese": "（うーむむむ。　実に手際が良くて軽やかだ）",
+      "russian": "Мм-мм-мм. Как она проворно и ловко всё делает."
+    },
+    {
+      "index": 167,
+      "english": "...{#ch2.7_th1044a}",
+      "japanese": "……。",
+      "russian": "…"
+    },
+    {
+      "index": 168,
+      "english": "...{#ch2.7_th1044b}",
+      "japanese": "……。",
+      "russian": "…"
+    },
+    {
+      "index": 169,
+      "english": "...{#ch2.7_th1044c}",
+      "japanese": "……。",
+      "russian": "…"
+    },
+    {
+      "index": 170,
+      "english": "Wow, Tabitha is so disappointed it's obvious just to look at. She must have been looking forward to it a lot.",
+      "japanese": "（うわー、タバサが見てて分かるくらい　ガッカリしてるよ。　よっぽど楽しみにしてたんだな）",
+      "russian": "Ваа, Табита расстроена так, что видно невооружённым глазом. Значит, очень ждала."
+    },
+    {
+      "index": 171,
+      "english": "...{#ch2.7_th1045a}",
+      "japanese": "……。",
+      "russian": "…"
+    },
+    {
+      "index": 172,
+      "english": "...{#ch2.7_th1045}",
+      "japanese": "……。",
+      "russian": "…{#ch2.7_th1045}"
+    },
+    {
+      "index": 173,
+      "english": "...{#ch2.7_th1046a}",
+      "japanese": "……。",
+      "russian": "…"
+    },
+    {
+      "index": 174,
+      "english": "...{#ch2.7_th1046b}",
+      "japanese": "……。",
+      "russian": "…"
+    },
+    {
+      "index": 175,
+      "english": "...{#ch2.8_th1048}",
+      "japanese": "……。",
+      "russian": "…{#ch2.8_th1048}"
+    },
+    {
+      "index": 176,
+      "english": "How much of that was serious...? Or am I just being toyed with?",
+      "japanese": "（どこまで本気の発言なんだろう……。　いや、単に俺、遊ばれてる？）",
+      "russian": "Серьёзно ли она это…? Или со мной просто развлекаются?"
+    },
+    {
+      "index": 177,
+      "english": "...Yeah, fair enough.",
+      "japanese": "（……まあ、そうだよな）",
+      "russian": "…Ну да, верно."
+    },
+    {
+      "index": 178,
+      "english": "She laughed... I guess talking about memories of Japan is what makes Haruna happiest.",
+      "japanese": "（あ、笑った。　やっぱり、日本の思い出を話してる時が、　春奈には一番楽しいのかな）",
+      "russian": "Она рассмеялась… Видно, рассказы о Японии — самое приятное для Харуны."
+    },
+    {
+      "index": 179,
+      "english": "What is Louise even saying... She's the one who dragged me into bed by force yesterday...",
+      "japanese": "（ルイズのやつ、なに言ってんだよ。　昨日、無理やり俺のことベッドに　引きずりこんだくせに……）",
+      "russian": "О чём это Луиза говорит… Вчера-то она сама силой втянула меня в кровать…"
+    },
+    {
+      "index": 180,
+      "english": "What's more, both Louise and Siesta insisted on using my arm as a pillow...",
+      "japanese": "（しかも、ルイズも、シエスタも、　腕枕を要求してくるし……）",
+      "russian": "Хуже того — и Луиза, и Сиеста требуют, чтобы я подкладывал им руку под голову…"
+    },
+    {
+      "index": 181,
+      "english": "As a result, my arm aches like crazy, but...",
+      "japanese": "（おかげで腕が痛くてしょうが　ないんだけど……）",
+      "russian": "Спасибо им, рука болит невыносимо, но…"
+    },
+    {
+      "index": 182,
+      "english": "Huh? Everyone's looking at me with pity, aren't they...",
+      "japanese": "（あれ？　みんな哀れみの目で俺を見てるんだけど……）",
+      "russian": "А? Все смотрят на меня с жалостью…"
+    },
+    {
+      "index": 183,
+      "english": "...Why is it that, even though they're both smiling, I feel something scary?",
+      "japanese": "（……なんでだろ？　２人とも笑顔なのに、　怖いものを感じるんだけど）",
+      "russian": "…Почему это? Обе улыбаются, а мне становится страшно."
+    },
+    {
+      "index": 184,
+      "english": "Ever since Siesta and Haruna started coming to Louise's room, waiting outside while they change has become part of my routine.",
+      "japanese": "（シエスタと春奈がルイズの部屋に来る　ようになってから、着替えの時間は　俺が外で待つことが日課になってしまった）",
+      "russian": "С тех пор как Сиеста и Харуна стали приходить в комнату Луизы, стало привычкой ждать снаружи, пока они переодеваются."
+    },
+    {
+      "index": 185,
+      "english": "What exactly was my position, when I used to help Louise dress...",
+      "japanese": "（今までルイズの着替えを手伝っていた　俺の立場は一体なんだったんだろう……）",
+      "russian": "А в чём же была моя роль всё это время, пока я помогал Луизе переодеваться…"
+    },
+    {
+      "index": 186,
+      "english": "Whatever— he was probably summoned because Monmon found out he was fooling around, or something.",
+      "japanese": "（どうせ、モンモンに浮気がばれたとか　なんとかで呼び出されたんだろ……）",
+      "russian": "Ну, наверное, Монмон уличила его в измене или в чём-то подобном — вот его и вызвали…"
+    },
+    {
+      "index": 187,
+      "english": "You've always got a few girls hanging around, haven't you?",
+      "japanese": "（お前は、いつも何人か女の子を　はべらしてるじゃねーか）",
+      "russian": "Ты же всегда держишь рядом несколько девушек, разве нет?"
+    },
+    {
+      "index": 188,
+      "english": "Monmon said the very same thing, and then blabbed everything...",
+      "japanese": "（モンモンも同じことを言って、　べらべらしゃべってたんだが……）",
+      "russian": "Монмон тоже говорила то же самое, а потом болтала без умолку…"
+    },
+    {
+      "index": 189,
+      "english": "As always, I can never quite follow what the lesson is about.",
+      "japanese": "（相変わらず、授業の内容はなんだか分からない）",
+      "russian": "Похоже, я всё никак не могу понять, о чём этот урок."
+    },
+    {
+      "index": 190,
+      "english": "Nobles who take classes like this every day have it rough. Though I mostly sleep through them...",
+      "japanese": "（こんな授業を毎日受けてる貴族ってほんと大変なんだな。まぁ、ほとんど俺は寝てるわけだけど……）",
+      "russian": "Дворянам, которые каждый день ходят на такие уроки, приходится тяжело. Хотя я почти всё время сплю…"
+    },
+    {
+      "index": 191,
+      "english": "But Louise seems to be enjoying class today. Did something fun happen?",
+      "japanese": "（けど、今日のルイズはずいぶん楽しそうに授業を受けてるな。なんか、楽しいことでもあったのか？）",
+      "russian": "Но сегодня Луиза явно радуется уроку. Неужели случилось что-то приятное?"
+    },
+    {
+      "index": 192,
+      "english": "Zero reaction, huh... Now's not the time to back down.",
+      "japanese": "（反応ゼロか……。　って、ひるんでる場合じゃないよな）",
+      "russian": "Реакции ноль… Так, сейчас не время отступать."
+    },
+    {
+      "index": 193,
+      "english": "Tabitha seems to be in a bad mood — did I do something to upset her?",
+      "japanese": "（なんか、タバサの機嫌が悪いけど、　俺、なにかタバサの気に障ることを　したっけ？）",
+      "russian": "Кажется, Табита не в духе — а я что-нибудь такое наделал, чем её задел?"
+    },
+    {
+      "index": 194,
+      "english": "She looks like she has something to say, but what should I do...?",
+      "japanese": "（何か言いたげな様子なんだけど、　どうしたもんかなぁ？）",
+      "russian": "Похоже, ей есть что сказать… а что мне с этим делать…?"
+    },
+    {
+      "index": 195,
+      "english": "She's trying to get me to admit I'm not really sick…",
+      "japanese": "（この人、私が病気じゃないこと白状させようとしてるのね……）",
+      "russian": "Она пытается вырвать у меня признание, что я не больна…"
+    },
+    {
+      "index": 196,
+      "english": "She doesn't like that Hiraga-kun is nursing me, I'm sure… but I'm not about to back down either…",
+      "japanese": "（私が平賀くんに看病されてるのが気に入らないんでしょーけど、こっちだってそうはいかないんだから……）",
+      "russian": "Ей не нравится, что за мной ухаживает Хирага-кун, я уверена… но и мне сдаваться не входит в планы…"
+    },
+    {
+      "index": 197,
+      "english": "She's laying it on thick…",
+      "japanese": "（わざとらしいなぁ……）",
+      "russian": "Прям таки нарочно…"
+    },
+    {
+      "index": 198,
+      "english": "But who started this mess?",
+      "japanese": "（しかし、誰が騒ぎの原因なんだ？）",
+      "russian": "Но кто тут устроил весь этот сыр-бор?"
+    },
+    {
+      "index": 199,
+      "english": "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down.",
+      "japanese": "（シエスタに布団を片付けさせ、　窓を開けて風通しを良くし、　やっと部屋の温度が落ち着いた）",
+      "russian": "Я попросил Сиесту убрать постель, открыл окна, чтобы проветрить комнату. Наконец температура улеглась."
+    },
+    {
+      "index": 200,
+      "english": "I don't think Louise would give up this easily. I should probably go tail her for a bit.",
+      "japanese": "（ルイズがこれであきらめるとは思えないし、　ちょっとルイズを偵察に出たほうがいいよな）",
+      "russian": "Не верю, что Луиза так легко сдастся. Наверное, надо немного последить за ней."
+    },
+    {
+      "index": 201,
+      "english": "I wonder where Louise went…?",
+      "japanese": "（ルイズはどこにいるんだろ……）",
+      "russian": "Куда же подевалась Луиза…?"
+    },
+    {
+      "index": 202,
+      "english": "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?{#ch3.5_th_1327}",
+      "japanese": "（ルイズはいないか……。　部屋に戻っていればいいんだけど。　いったい、どこにいるんだろうなぁ？）",
+      "russian": "Луизы здесь нет… Надеялся, она вернулась в свою комнату. Куда же она подевалась…?"
+    },
+    {
+      "index": 203,
+      "english": "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?{#ch3.5_th_1332}",
+      "japanese": "（ルイズはいないか……。　部屋に戻っていればいいんだけど。　いったい、どこにいるんだろうなぁ？）",
+      "russian": "Луизы здесь нет… Надеялся, она вернулась в свою комнату. Куда же она подевалась…?"
+    },
+    {
+      "index": 204,
+      "english": "If she knew about what just happened, she'd be shocked.",
+      "japanese": "（さっきの事件とか知ったら、　びっくりするんだろうなぁ）",
+      "russian": "Если бы она знала, что только что случилось, она бы удивилась."
+    },
+    {
+      "index": 205,
+      "english": "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?{#ch3.5_th_1337}",
+      "japanese": "（ルイズはいないか……。　部屋に戻っていればいいんだけど。　いったい、どこにいるんだろうなぁ？）",
+      "russian": "Луизы здесь нет… Надеялся, она вернулась в свою комнату. Куда же она подевалась…?"
+    },
+    {
+      "index": 206,
+      "english": "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right.{#ch3.5_th_1338}",
+      "japanese": "（ギーシュに相談することで、　ややこしいことになりそうな予感が　したのは気のせいじゃないはずだ）",
+      "russian": "Что-то подсказывает: совета просить у Гиша — только всё запутать ещё больше. И это, наверное, верно."
+    },
+    {
+      "index": 207,
+      "english": "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right.{#ch3.5_th_1339}",
+      "japanese": "（ギーシュに相談することで、　ややこしいことになりそうな予感が　したのは気のせいじゃないはずだ）",
+      "russian": "Что-то подсказывает: совета просить у Гиша — только всё запутать ещё больше. И это, наверное, верно."
+    },
+    {
+      "index": 208,
+      "english": "It'd be a hassle, so I won't bother explaining the situation to Guiche.",
+      "japanese": "（面倒だから、　ギーシュには事情を説明しないでおこう）",
+      "russian": "Слишком уж хлопотно, так что не буду объяснять Гишу ситуацию."
+    },
+    {
+      "index": 209,
+      "english": "As always, I have no idea what the lesson's about.",
+      "japanese": "（相変わらず、授業の内容は　なんだか分からない）",
+      "russian": "Как обычно, я понятия не имею, о чём этот урок."
+    },
+    {
+      "index": 210,
+      "english": "Nobles who sit through lessons like this every day really have it tough. Well, I mostly sleep through it myself, but…",
+      "japanese": "（こんな授業を毎日受けてる貴族って　ほんと大変なんだな。　まぁ、ほとんど俺は寝てるわけだけど……）",
+      "russian": "Аристократам, что каждый день ходят на такие уроки, правда непросто. Ну, я в основном сплю, но…"
+    },
+    {
+      "index": 211,
+      "english": "But Louise seems to be enjoying today's lesson an awful lot. Did something fun happen or what?",
+      "japanese": "（けど、今日のルイズはずいぶん楽しそうに　授業を受けてるな。　なんか、楽しいことでもあったのか？）",
+      "russian": "Но Луиза сегодня на уроке какая-то слишком весёлая. Не случилось ли чего забавного?"
+    },
+    {
+      "index": 212,
+      "english": "Now then, what should I do…",
+      "japanese": "（さてと、どうしよう……）",
+      "russian": "И что теперь делать…"
+    },
+    {
+      "index": 213,
+      "english": "But how am I supposed to be careful…",
+      "japanese": "（でも、どう気をつければいいんだろ）",
+      "russian": "Только вот беречь-то как…"
+    },
+    {
+      "index": 214,
+      "english": "No reaction, huh… — right, no time to chicken out.",
+      "japanese": "（反応ゼロか……。　って、ひるんでる場合じゃないよな）",
+      "russian": "Реакции ноль… Верно, не время отступать."
+    },
+    {
+      "index": 215,
+      "english": "Tabitha seems kind of upset — did I say something to tick her off?",
+      "japanese": "（なんか、タバサの機嫌が悪いけど、　俺、なにかタバサの気に障ることを　したっけ？）",
+      "russian": "Табита вроде недовольна… А я что-то такое сказал, чем её задел?"
+    },
+    {
+      "index": 216,
+      "english": "She looks like she wants to say something — what should I do…",
+      "japanese": "（何か言いたげな様子なんだけど、　どうしたもんかなぁ？）",
+      "russian": "Кажется, ей есть что сказать… Что теперь делать…"
+    },
+    {
+      "index": 217,
+      "english": "W-what's with those pitying looks…{#ch3.6_th_190a}",
+      "japanese": "（な、何だその人を哀れ見るような目は…）",
+      "russian": "Ч-что за жалостливые взгляды…"
+    },
+    {
+      "index": 218,
+      "english": "It's not like I'm hitting on her…{#ch3.6_th_190b}",
+      "japanese": "（別に俺は言い寄ってるわけじゃないんだけどなぁ……）",
+      "russian": "Я же не пристаю к ней…"
+    },
+    {
+      "index": 219,
+      "english": "Somehow, before I knew it, this got way out of hand…{#ch3.6_th_192}",
+      "japanese": "（なんだか知らないうちに、　えらいことになっちゃったぞ……）",
+      "russian": "Незаметно для меня всё вышло из-под контроля…"
+    },
+    {
+      "index": 220,
+      "english": "Siesta too…{#ch3.7_th_196}",
+      "japanese": "（シエスタまで！）",
+      "russian": "И Сиеста тоже…"
+    },
+    {
+      "index": 221,
+      "english": "Ahhh… Mm, what a nice morning.{#ch3.8_th01}",
+      "japanese": "（ふわああ……。　んー、いい朝だなあ）",
+      "russian": "А-а-а… Мм, какое хорошее утро."
+    },
+    {
+      "index": 222,
+      "english": "…Looks like everyone's already finished their morning routine and gone off somewhere.{#ch3.8_th02}",
+      "japanese": "（……みんなもう、　朝の支度を終えてどっかへ出て行ってる　みたいだな）",
+      "russian": "…Кажется, все уже закончили с утренними хлопотами и разошлись."
+    },
+    {
+      "index": 223,
+      "english": "Well then… what should I do now?{#ch3.8_th03}",
+      "japanese": "（さてと……。　これからどうしよう？）",
+      "russian": "Ну что ж… Чем бы заняться?"
+    },
+    {
+      "index": 224,
+      "english": "………………{#ch3.8_null_1059}",
+      "japanese": "………。……。…。",
+      "russian": "………………"
+    },
+    {
+      "index": 225,
+      "english": "Hmm… let's see…{#ch3.9_th_1064}",
+      "japanese": "（ええっと……）",
+      "russian": "Хм-м… дай подумать…"
+    },
+    {
+      "index": 226,
+      "english": "As for my own master, Louise…{#ch3.9_th_1069}",
+      "japanese": "（それに引きかえ、俺のご主人様のルイズと　きたら……）",
+      "russian": "А уж моя госпожа Луиза…"
+    },
+    {
+      "index": 227,
+      "english": "…Because of the Louise-and-Kirche commotion, Haruna's secret got out to the academy…{#ch4_th_219a}",
+      "japanese": "（ルイズとキュルケの騒ぎのために、　春奈のことが学院にばれてしまった　俺達は……）",
+      "russian": "…Из-за перепалки Луизы с Кирхе академия узнала про Харуну…"
+    },
+    {
+      "index": 228,
+      "english": "…And now we have to explain the situation to the Headmaster…{#ch4_th_219b}",
+      "japanese": "（学院長に事態の説明をしなければ　ならなくなってしまった）",
+      "russian": "…И теперь придётся объясняться перед ректором…"
+    },
+    {
+      "index": 229,
+      "english": "…All I can do is pray Haruna doesn't get expelled…{#ch4_th_219c}",
+      "japanese": "（せめて、春奈が学院から追い出されないことを　祈るばかりだ）",
+      "russian": "…Остаётся лишь молиться, чтобы Харуну не исключили из академии."
+    },
+    {
+      "index": 230,
+      "english": "Wh-what did you say!! You mean to examine Haruna's body from head to toe!?{#ch4_th_223}",
+      "japanese": "（な、なんですとぉ！！　春奈の体を、くまなく検査ですかぁ！？）",
+      "russian": "Ч-что вы сказали!! Вы хотите осмотреть Харуну с головы до ног!?"
+    },
+    {
+      "index": 231,
+      "english": "………………{#ch4_null_224}",
+      "japanese": "………。……。…。",
+      "russian": "………………"
+    },
+    {
+      "index": 232,
+      "english": "Now then, what should I do…{#ch4.2_th_225}",
+      "japanese": "（さてと、どうしよう……）",
+      "russian": "Ну что ж, чем бы мне заняться…"
+    },
+    {
+      "index": 233,
+      "english": "Honestly, this is what I get for letting her dump everything on me.",
+      "japanese": "（まったく、俺に何でも押し付けてるから、　こういうことになるんだ）",
+      "russian": "Вот что получается, когда всё на меня сваливают."
+    },
+    {
+      "index": 234,
+      "english": "What on earth's gotten into her?",
+      "japanese": "（まったくどうしたんだ？）",
+      "russian": "Что же с ней такое творится?"
+    },
+    {
+      "index": 235,
+      "english": "So, about that carriage — it's got two-person seats facing each other…",
+      "japanese": "（さて、その馬車ってのは２人掛けの席が　向かい合った形だったりする　ワケなんだけど……）",
+      "russian": "Так, об этой карете — сиденья там двухместные, друг напротив друга…"
+    },
+    {
+      "index": 236,
+      "english": "Louise and Haruna are sitting across from each other. Now then, whose side should I sit on…",
+      "japanese": "（ルイズと春奈が向かい合って座ってるよ。　さて、どっちの隣に座ればいいのか……）",
+      "russian": "Луиза и Харуна сидят друг напротив друга. Так, с чьей стороны мне сесть…"
+    },
+    {
+      "index": 237,
+      "english": "Ahh… Haruna, why do you look away so wistfully…",
+      "japanese": "（ああっ……春奈、　何でそんな切なげに瞳をそらすのっ？）",
+      "russian": "А-а… Харуна, почему ты так печально отводишь взгляд…"
+    },
+    {
+      "index": 238,
+      "english": "Whose side should I sit on… Somehow it looks like I'll ruffle feathers whichever I pick.",
+      "japanese": "（どっちに座ろうか……。　なんだか、どっちに座っても　角が立ちそうだな）",
+      "russian": "С чьей стороны сесть… Похоже, с кем бы я ни сел, кого-то задену."
+    },
+    {
+      "index": 239,
+      "english": "And so, at last, we set out from the Academy of Magic.",
+      "japanese": "（こうして俺達は、ようやく魔法学院を　出発した）",
+      "russian": "И вот так мы наконец отправились из Академии магии."
+    },
+    {
+      "index": 240,
+      "english": "Siesta seemed awfully down. I wonder if she's all right…",
+      "japanese": "（シエスタ、ずいぶん落ち込んでた　みたいだけど、大丈夫かなぁ……）",
+      "russian": "Сиеста выглядела совсем подавленной. Всё ли с ней в порядке…"
+    },
+    {
+      "index": 241,
+      "english": "I mean, after everything she did for Haruna, being told to stay behind…",
+      "japanese": "（確かに、春奈のことについて　ここまで面倒を見てもらったのに、　留守番って言われたらなぁ……）",
+      "russian": "И правда — она столько с ней возилась, а тут вдруг велели остаться дома…"
+    },
+    {
+      "index": 242,
+      "english": "And — she really is crouched down there in the kitchen.",
+      "japanese": "（って、本当に厨房でうずくまってるよ）",
+      "russian": "И ведь действительно сидит сгорбившись в кухне."
+    },
+    {
+      "index": 243,
+      "english": "Hmm. What am I supposed to say to cheer her up?",
+      "japanese": "（うーん。　なんて、なぐさめればいいんだろう）",
+      "russian": "Хм. И как её только утешить…"
+    },
+    {
+      "index": 244,
+      "english": "Huh, it's Tabitha.",
+      "japanese": "（あれ、タバサだ）",
+      "russian": "Ой, Табита."
+    },
+    {
+      "index": 245,
+      "english": "Flipping through the pages, I found pictures of a noble-looking man's life from morning to night.",
+      "japanese": "（パラパラとページをめくると、　貴族っぽい人の朝から晩までの生活を　収めた絵が載っていた）",
+      "russian": "Пролистав страницы, я увидел картинки из жизни знатного человека — с утра до ночи."
+    },
+    {
+      "index": 246,
+      "english": "There's writing as well, but… what kind of book is this?",
+      "japanese": "（あと文字が書いてあるけど……、　これ、なんの本だろう）",
+      "russian": "Там ещё что-то написано, но… что это за книга?"
+    },
+    {
+      "index": 247,
+      "english": "Hmm, but when did I ever tell Tabitha that I'd be meeting a noble?",
+      "japanese": "（あれ、でもいつタバサに貴族に会う　なんて話をしたっけ？）",
+      "russian": "Хм, а когда это я успел рассказать Табите, что познакомлюсь со знатью?"
+    },
+    {
+      "index": 248,
+      "english": "Let's see…",
+      "japanese": "（そうだなぁ……）",
+      "russian": "Ну-у…"
+    },
+    {
+      "index": 249,
+      "english": "How long have I been jolted around in this carriage since leaving the academy?",
+      "japanese": "（魔法学院を出てから　どれぐらい馬車に揺られたのだろう？）",
+      "russian": "Сколько же мы уже трясёмся в карете с тех пор, как выехали из академии?"
+    },
+    {
+      "index": 250,
+      "english": "The sky's still bright. We should arrive around evening.",
+      "japanese": "（まだ、空は明るいな。　着くのは夕方くらいかな？）",
+      "russian": "Небо ещё светлое. Пожалуй, прибудем к вечеру?"
+    },
+    {
+      "index": 251,
+      "english": "And there they are, cuddled up together, sound asleep.",
+      "japanese": "（２人仲良く寄り添って、眠ってるよ）",
+      "russian": "А они вдвоём прижались друг к другу и сладко спят."
+    },
+    {
+      "index": 252,
+      "english": "Well, we've been stuck in this carriage since morning, after all. No wonder… Maybe I'll get some shut-eye too?",
+      "japanese": "（朝からずっと馬車の中だもんなぁ。　まぁ、無理もないか……。　俺も、ひと眠りするかなぁ？）",
+      "russian": "Ну да, с самого утра всё сидим в карете. Ладно, неудивительно… Может, и мне вздремнуть?"
+    },
+    {
+      "index": 253,
+      "english": "…Hold on, Louise!! You're really pulling the bag's mouth tight!!",
+      "japanese": "（……ってか、ルイズっ！！　ホントに袋の口を締め上げてるし！！）",
+      "russian": "…Да постой, Луиза!! Ты же всерьёз затягиваешь мешок!!"
+    },
+    {
+      "index": 254,
+      "english": "Well, and that's how it went… In the end, the three of us — Louise, Haruna, and Siesta — set off for the royal palace.",
+      "japanese": "（まぁ、そんなわけで……。　結局、ルイズ、春奈、シエスタの３人と　王宮に向かうことになった）",
+      "russian": "Ну, таково дело… В итоге во дворец поехали мы втроём: с Луизой, Харуной и Сиестой."
+    },
+    {
+      "index": 255,
+      "english": "Looking around, I can pick out quite a few familiar classmates.",
+      "japanese": "（辺りをグルリと見渡してみると、　馴染みのクラスメイトを何人か　見つけることができた）",
+      "russian": "Окидываю взглядом окрестности — и нахожу кое-кого из знакомых одноклассников."
+    },
+    {
+      "index": 256,
+      "english": "………………{#ch4.3_null_a}",
+      "japanese": "………。……。…。",
+      "russian": "………………"
+    },
+    {
+      "index": 257,
+      "english": "Why did I even dream something like that? And Haruna doing magic? Impossible…",
+      "japanese": "（どうして、あんな夢見たんだろう。　それに春奈が魔法？　そんな馬鹿な……）",
+      "russian": "И чего ж мне снилось такое? А Харуна — маг? Да такого быть не может…"
+    },
+    {
+      "index": 258,
+      "english": "Probably that simply got mixed up in my head with Louise's usual punishments.",
+      "japanese": "（たぶん、いつものルイズのお仕置きと　ごっちゃになっちまったんだろうな）",
+      "russian": "Наверное, это всё просто спуталось в башке с привычными наказаниями Луизы."
+    },
+    {
+      "index": 259,
+      "english": "I'll just sleep it off again…",
+      "japanese": "（もう一度寝よう……）",
+      "russian": "Ладно, посплю ещё разок…"
+    },
+    {
+      "index": 260,
+      "english": "………………{#ch4.3_null_b}",
+      "japanese": "………。……。…。",
+      "russian": "………………"
+    },
+    {
+      "index": 261,
+      "english": "We had made it to Tristania, safe and sound.",
+      "japanese": "（俺達は無事、トリスタニアに　到着した）",
+      "russian": "Итак, мы благополучно прибыли в Тристанию."
+    },
+    {
+      "index": 262,
+      "english": "With the audience with the princess still a while away…",
+      "japanese": "（お姫さまとの謁見までにはまだ、　時間があることもあって……）",
+      "russian": "До аудиенции с принцессой ещё есть время…"
+    },
+    {
+      "index": 263,
+      "english": "We had decided to wander the streets of Tristania a bit.",
+      "japanese": "（俺達はトリスタニアの街を　散策する事になった）",
+      "russian": "И мы решили немного погулять по Тристании."
+    },
+    {
+      "index": 264,
+      "english": "Now then—what should I do?",
+      "japanese": "（さて、どうするかなぁ？）",
+      "russian": "Ну и что теперь делать, а?"
+    },
+    {
+      "index": 265,
+      "english": "Whoops, there's Haruna. She's staring at the shop's goods, completely engrossed.",
+      "japanese": "（おっと、春奈がいた。　お店の品を夢中になって眺めてる）",
+      "russian": "О-о, вот и Харуна. Она с головой ушла в витрину лавки."
+    },
+    {
+      "index": 266,
+      "english": "With that, the old man pulled out three of the fruits. Which one to pick?",
+      "japanese": "（そういうと、オジサンは３つの果物を　取り出した。　どれにしよう）",
+      "russian": "Сказав это, дед вытащил три плода. И который же выбрать?"
+    },
+    {
+      "index": 267,
+      "english": "What would it taste like, I wonder…",
+      "japanese": "（どんな味なんだろう……）",
+      "russian": "Интересно, какой он на вкус…"
+    },
+    {
+      "index": 268,
+      "english": "What would it taste like, I wonder…{#ch4.4_m2}",
+      "japanese": "（どんな味なんだろう……）",
+      "russian": "Интересно, какой он на вкус…"
+    },
+    {
+      "index": 269,
+      "english": "What would it taste like, I wonder…{#ch4.4_m3}",
+      "japanese": "（どんな味なんだろう……）",
+      "russian": "Интересно, какой он на вкус…"
+    },
+    {
+      "index": 270,
+      "english": "Louise was there—no wait, it looked like she was seriously peering into some shop's window.",
+      "japanese": "（ルイズがいた……と思ったら、　なにやら熱心に店のウインドウを　覗いてるみたいだな）",
+      "russian": "Вон и Луиза… И, кажется, она изо всех сил заглядывает в витрину лавки."
+    },
+    {
+      "index": 271,
+      "english": "What was she so seriously looking at? I'd sneak a peek and find out, that's what.",
+      "japanese": "（何を真剣に見てるんだ？　こっそりと確かめてやろうっと）",
+      "russian": "Что она там так сосредоточенно рассматривает? Надо бы незаметно подглядеть."
+    },
+    {
+      "index": 272,
+      "english": "The shop itself… was an ordinary one. In the window, bottles filled with liquid were on display.",
+      "japanese": "（店……、自体は普通の店だな。　ウインドウには液体の入ったビンが　飾られてる）",
+      "russian": "Сама лавка… обычная лавка. В витрине расставлены бутыли с жидкостью."
+    },
+    {
+      "index": 273,
+      "english": "Hm. What would that liquid be, I wonder…",
+      "japanese": "（うーん。　何の液体なんだろう……）",
+      "russian": "М-м. Что там за жидкость…"
+    },
+    {
+      "index": 274,
+      "english": "Judging from the size of those bottles, it wasn't a spice or a seasoning, but without a doubt… a medicine. It had to be.",
+      "japanese": "（あのサイズから考えると、　香辛料とか調味料ではなく、　間違いなく薬……だよな）",
+      "russian": "По размеру тех бутылей — это не пряность и не приправа, а без сомнения… лекарство. Точно."
+    },
+    {
+      "index": 275,
+      "english": "A love potion? No, no—hold on. Who on earth would I even use it on?",
+      "japanese": "（惚れ薬？　いやいや、待て。　誰に使うんだっつーの）",
+      "russian": "Приворотное зелье? Да нет, постой. На кого его использовать, спрашивается?"
+    },
+    {
+      "index": 276,
+      "english": "Eh—could it be, me? That couldn't possibly be. Get a grip of yourself, me.",
+      "japanese": "（え、もしかして、俺？　そんなはずないじゃないですか？　しっかりしろよ、俺）",
+      "russian": "Э? Может быть, — на меня? Не может быть такого. Возьми себя в руки, я."
+    },
+    {
+      "index": 277,
+      "english": "A cold medicine? Had Louise been ill right now?",
+      "japanese": "（風邪薬？　ルイズって今、病気だったっけ？）",
+      "russian": "Лекарство от простуды? А Луиза что, сейчас болеет?"
+    },
+    {
+      "index": 278,
+      "english": "Could it be she's sick, but with an important duty weighing on her, she's been keeping silent?",
+      "japanese": "（もしかして、病気なんだけど　重要な任務を背負ってるんで、　黙ってますって状態？）",
+      "russian": "Неужели, она больна, но молчит, так как на ней лежит важная миссия?"
+    },
+    {
+      "index": 279,
+      "english": "Whoa, that's bad news. Hang in there, Louise!",
+      "japanese": "（うわぁ、それってやばいって。　ルイズしっかりしろ！）",
+      "russian": "Уа, это плохо. Держись, Луиза!"
+    },
+    {
+      "index": 280,
+      "english": "A cough medicine? Had her throat been hurting that badly?",
+      "japanese": "（ノドの薬？　そんなにノド痛んでたっけ？）",
+      "russian": "Лекарство для горла? Неужели у неё так болело горло?"
+    },
+    {
+      "index": 281,
+      "english": "Every day she does nothing but scold me, after all. Maybe her throat does hurt, then.",
+      "japanese": "（毎日、俺に怒ってばっかりだもんなぁ。　もしかしたら、ノドが痛んでるかも）",
+      "russian": "Ведь она каждый день только и делает, что ругается на меня. Может, горло и вправду болит…"
+    },
+    {
+      "index": 282,
+      "english": "When I think of it like that, some guilt starts gnawing at me…",
+      "japanese": "（そう考えたら、なんか罪の意識に　苛まれて来た……）",
+      "russian": "Если так подумать, совесть начинает грызть…"
+    },
+    {
+      "index": 283,
+      "english": "Louise…{#ch4.4_m1376a}",
+      "japanese": "（ルイズ……）",
+      "russian": "Луиза…"
+    },
+    {
+      "index": 284,
+      "english": "Looks like there's no one around here.",
+      "japanese": "（ここには誰もいないみたいだな）",
+      "russian": "Похоже, здесь никого нет."
+    },
+    {
+      "index": 285,
+      "english": "Well, we're not going to be doing anything in particular here either, so for now—let's move along.",
+      "japanese": "（まぁ、何をするわけでもないし、　とりあえず、移動しますか）",
+      "russian": "Ну, делать тут всё равно нечего, так что пока — двинемся дальше."
+    },
+    {
+      "index": 286,
+      "english": "The appointed time had come, and we set foot in the palace where the princess awaited us.",
+      "japanese": "（集合時間になったので、　俺達はお姫さまの待つ宮殿へと　足を踏み入れた）",
+      "russian": "Настало назначенное время — и мы ступили во дворец, где нас ждала принцесса."
+    },
+    {
+      "index": 287,
+      "english": "Come to think of it, the last time was when the war ended…",
+      "japanese": "（考えてみればそうだ。　戦争が終わった時に会ったのが最後か……）",
+      "russian": "Если подумать, в последний раз мы виделись, когда закончилась война…"
+    },
+    {
+      "index": 288,
+      "english": "In the end, we never got to test whether the way back to our world was real or not.",
+      "japanese": "（結局、元の世界に戻る方法ってやつが　本当だったのかどうか、試すことが　できなかったわけだけど）",
+      "russian": "В итоге так и не удалось проверить, настоящий ли это способ вернуться в наш мир."
+    },
+    {
+      "index": 289,
+      "english": "Well, we'll find another way someday.",
+      "japanese": "（まぁ、他の方法もいつかは見つかるよな）",
+      "russian": "Ну, другой способ со временем тоже найдётся."
+    },
+    {
+      "index": 290,
+      "english": "………………{#ch4.5_null_a}",
+      "japanese": "………。……。…。",
+      "russian": "………………"
+    },
+    {
+      "index": 291,
+      "english": "Haruna seemed a bit anxious, but the two of them bowed deeply and left the audience chamber, escorted by the attendants.",
+      "japanese": "（春奈はちょっと不安そうだったけど、　２人は深く礼をすると、　臣下に連れられて謁見の間を去っていった）",
+      "russian": "Харуна выглядела немного встревоженной, но обе поклонились в пояс и под конвоем придворных покинули зал аудиенции."
+    },
+    {
+      "index": 292,
+      "english": "Suddenly, a loud explosion was heard.",
+      "japanese": "（突然、激しい爆発音が聞こえてきた）",
+      "russian": "Вдруг раздался оглушительный взрыв."
+    },
+    {
+      "index": 293,
+      "english": "….\n….\n….{#ch4.6_th_001}",
+      "japanese": "………。　……。　…。",
+      "russian": "….\n….\n…."
+    },
+    {
+      "index": 294,
+      "english": "In the end, we missed catching the Bomb User by just one step.{#ch4.6_th_002}",
+      "japanese": "（結局、あと一歩の所で俺達は、　爆弾使いを捕まえることができなかった）",
+      "russian": "В итоге мы не догнали бомбиста — всего на шаг."
+    },
+    {
+      "index": 295,
+      "english": "What's with Louise? She's acting all hesitant for some reason.{#ch4.6_th_003}",
+      "japanese": "（なんだぁ、ルイズのやつ？　やけにモジモジしやがって）",
+      "russian": "Что за дела у Луизы? Почему-то мямлит и тянет."
+    },
+    {
+      "index": 296,
+      "english": "Louise and I reported to the princess that we had let the Bomb User escape.{#ch4.6_th_004}",
+      "japanese": "（俺とルイズは、爆弾使いを取り逃がしたことを　お姫さまに報告した）",
+      "russian": "Мы с Луизой доложили принцессе, что упустили бомбиста."
+    },
+    {
+      "index": 297,
+      "english": "Does this mean I'll be ogling Haruna in her maid outfit every day!?{#ch4.6_th_005}",
+      "japanese": "（これはもしや、春奈のメイド服姿が毎日　おがめる事になるのではっ！？）",
+      "russian": "Это что, мне теперь каждый день пялиться на Харуну в форме горничной!?"
+    },
+    {
+      "index": 298,
+      "english": "Let me imagine it… Haruna in a maid outfit!!{#ch4.6_th_006}",
+      "japanese": "（想像してみよう……。　春奈のメイド服姿をっ！！）",
+      "russian": "Прикину… Харуна в форме горничной!!"
+    },
+    {
+      "index": 299,
+      "english": "….{#ch4.6_th_007}",
+      "japanese": "………。",
+      "russian": "…."
+    },
+    {
+      "index": 300,
+      "english": "A lot happened today, huh.{#ch4.6_th_008}",
+      "japanese": "（今日は色々あったなぁ）",
+      "russian": "Ну и день сегодня выдался."
+    },
+    {
+      "index": 301,
+      "english": "Meeting the princess. Fighting the Bomb User…{#ch4.6_th_009}",
+      "japanese": "（お姫さまとの対面。　爆弾使いとの戦闘……）",
+      "russian": "Встреча с принцессой. Бой с бомбистом…"
+    },
+    {
+      "index": 302,
+      "english": "Well, at least Haruna's matter is settled, so that's something.{#ch4.6_th_010}",
+      "japanese": "（まぁ、春奈のことが　解決しただけでも良しとするか）",
+      "russian": "Ну, хоть с Харуной всё уладилось — и то хорошо."
+    },
+    {
+      "index": 303,
+      "english": "Huh? Where did everyone go? Maybe I should go out for a bit.{#ch4.6_th_011}",
+      "japanese": "（あれ？　みんなどこに行ったんだろう。　ちょっと出歩いてみるとしますか）",
+      "russian": "Э? Куда все делись? Может, пройтись немного."
+    },
+    {
+      "index": 304,
+      "english": "Where did Louise go…? Maybe I should go look for her.{#ch4.6_th_012}",
+      "japanese": "（ルイズはどこに行ったんだろう……。　ちょっと探してみるか）",
+      "russian": "Куда делась Луиза…? Может, стоит её поискать."
+    },
+    {
+      "index": 305,
+      "english": "I wonder how Siesta is doing…? Maybe I should go check on her.{#ch4.6_th_013}",
+      "japanese": "（シエスタはどうしてるかな……。　ちょっと様子を見に行くか）",
+      "russian": "Как там Сиеста…? Надо бы заглянуть к ней."
+    },
+    {
+      "index": 306,
+      "english": "I think she's exaggerating… but those earnest eyes really do cut deep.{#ch4.6_th_014}",
+      "japanese": "（それは買いかぶりだと思うんだけどな……。　でも、この純粋な視線が痛い）",
+      "russian": "По-моему, она преувеличивает… но этот чистый взгляд и правда бьёт по сердцу."
+    },
+    {
+      "index": 307,
+      "english": "Is Haruna all right? Maybe I should go check on her…{#ch4.6_th_015}",
+      "japanese": "（春奈は大丈夫かな？　ちょっと様子を見てみるか……）",
+      "russian": "С Харуной всё в порядке? Надо бы заглянуть к ней…"
+    },
+    {
+      "index": 308,
+      "english": "Is that singing? It must be coming from Haruna's room.{#ch4.6_th_016}",
+      "japanese": "（これは歌声？　春奈の部屋からだよな）",
+      "russian": "Это поёт? Наверное, из комнаты Харуны."
+    },
+    {
+      "index": 309,
+      "english": "Since I'm here anyway, maybe I'll take a walk around the castle…{#ch4.6_th_017}",
+      "japanese": "（せっかくだから、お城の中でも　歩いてみるか……）",
+      "russian": "Раз уж я здесь, пожалуй, прогуляюсь по замку…"
+    },
+    {
+      "index": 310,
+      "english": "….\n….\n….{#ch4.6_th_018}",
+      "japanese": "………。　……。　…。",
+      "russian": "….\n….\n…."
+    },
+    {
+      "index": 311,
+      "english": "Your Highness…{#ch4.6_th_019}",
+      "japanese": "（お姫さま……）",
+      "russian": "Принцесса…"
+    },
+    {
+      "index": 312,
+      "english": "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}",
+      "japanese": "（あれから、街の宿に拠点を移した俺たちは、　爆弾使いの調査の準備に数日追われることに　なった……）",
+      "russian": "После этого мы перебрались в гостиницу города и несколько дней готовились к розыску бомбиста…"
+    },
+    {
+      "index": 313,
+      "english": "Louise seems fired up, but… is she really okay?{#ch5_th_002}",
+      "japanese": "（ルイズは張り切っているみたいだけど、　大丈夫かなぁ……）",
+      "russian": "Луиза, похоже, вся горит желанием, но… всё ли у неё в порядке?"
+    },
+    {
+      "index": 314,
+      "english": "……. ……. ….{#ch5_th_003}",
+      "japanese": "………。　……。　…。",
+      "russian": "… … …"
+    },
+    {
+      "index": 315,
+      "english": "They're probably the ones who were chasing Haruna. If they'd watched Haruna closely, this wouldn't have…{#ch5_th_004}",
+      "japanese": "（たぶん、春奈を追いかけていた連中だよな。　ちゃんと春奈のことを見ていれば、　こんなことには……）",
+      "russian": "Похоже, это те, кто гнался за Харуной. Если бы они присматривали за ней как следует, до этого бы не дошло…"
+    },
+    {
+      "index": 316,
+      "english": "Damn! She might be being attacked right now…{#ch5_th_005}",
+      "japanese": "（くそっ！　もしかしたら、春奈が襲われてる　かもしれないのに……）",
+      "russian": "Чёрт! Вдруг её прямо сейчас атакуют…"
+    },
+    {
+      "index": 317,
+      "english": "There are too many of them. Can Louise and I really manage on our own?{#ch5_th_006}",
+      "japanese": "（相手が多すぎる。　俺とルイズだけでなんとかなるのか？）",
+      "russian": "Их слишком много. Справимся ли мы с Луизой вдвоём?"
+    },
+    {
+      "index": 318,
+      "english": "Damn! She might be being attacked right now…{#ch5_th_007}",
+      "japanese": "（くそっ！　もしかしたら、春奈が襲われてる　かもしれないのに……）",
+      "russian": "Чёрт! Вдруг её прямо сейчас атакуют…"
+    },
+    {
+      "index": 319,
+      "english": "Siesta is… I sent her back to the inn, so she should be fine, right?{#ch5_th_008}",
+      "japanese": "（シエスタは……。　宿に戻ってもらってるから、大丈夫だよな）",
+      "russian": "Сиеста… Её я отправил в гостиницу, так что с ней всё в порядке, да?"
+    },
+    {
+      "index": 320,
+      "english": "Damn! She might be being attacked right now…{#ch5_th_009}",
+      "japanese": "（くそっ！　もしかしたら、春奈が襲われてる　かもしれないのに……）",
+      "russian": "Чёрт! Вдруг её прямо сейчас атакуют…"
+    },
+    {
+      "index": 321,
+      "english": "What do I do…{#ch5_th_010}",
+      "japanese": "（どうする……）",
+      "russian": "Что же делать…"
+    },
+    {
+      "index": 322,
+      "english": "The shadow just now…?{#ch5_th_011}",
+      "japanese": "（い、いまの影は？）",
+      "russian": "Тень, которую я видел только что…?"
+    },
+    {
+      "index": 323,
+      "english": "……. ……. ….{#ch5_th_012}",
+      "japanese": "………。　……。　…。",
+      "russian": "… … …"
+    },
+    {
+      "index": 324,
+      "english": "…No doubt about it. The design is utterly out of place in this world. It's Haruna's bag.{#ch5_th_013}",
+      "japanese": "（……ま、間違いない。　この世界では違和感ありまくりのデザイン。　春奈のバックだ）",
+      "russian": "…Точно. Дизайн совершенно не вписывается в этот мир. Это сумка Харуны."
+    },
+    {
+      "index": 325,
+      "english": "Go for it, Haruna!{#ch5_th_014}",
+      "japanese": "（頑張れ、春奈！）",
+      "russian": "Держись, Харуна!"
+    },
+    {
+      "index": 326,
+      "english": "I-I have to offer to help…{#ch5_th_015}",
+      "japanese": "（た、助け舟をださないと……）",
+      "russian": "Надо-таки… протянуть руку помощи, а то…"
+    },
+    {
+      "index": 327,
+      "english": "…This is hopeless. Let's come back later.{#ch5_th_016}",
+      "japanese": "（……ダメだこりゃ。　一度出直そう）",
+      "russian": "…Так дело не пойдёт. Надо отступить и вернуться позже."
+    },
+    {
+      "index": 328,
+      "english": "We'd gone back to the inn, and Kirche had us cornered there…{#ch5_2_th_001}",
+      "japanese": "（宿に戻った俺達は、キュルケ達に　問い詰められて……）",
+      "russian": "Мы вернулись в гостиницу, и Кирхе нас прижала…"
+    },
+    {
+      "index": 329,
+      "english": "Unable to cover it up, I ended up telling her the Queen's orders{#ch5_2_th_002}",
+      "japanese": "（ごまかすことができなくった俺は、　女王様からの指令を教えてしまった）",
+      "russian": "Скрыть не вышло, и я выдал приказ королевы"
+    },
+    {
+      "index": 330,
+      "english": "But this world really has changed, hasn't it. …No, wait. Maybe I'm the one who's out of place here…{#ch5_2_th_003}",
+      "japanese": "（しかし、この世界は本当に変わってるよな。　いや、俺のほうがこの世界では非常識　なのか……）",
+      "russian": "Хотя… этот мир и правда совсем другой. Нет, может, это я в этом мире выгляжу нелепо…"
+    },
+    {
+      "index": 331,
+      "english": "…….{#ch5_2_th_004}",
+      "japanese": "……。",
+      "russian": "……."
+    },
+    {
+      "index": 332,
+      "english": "That's true, but I don't think the door will open…{#ch5_2_th_005}",
+      "japanese": "（そりゃそうなんだけど、　鍵が開かないと思うんだけど……）",
+      "russian": "Так-то оно, но, кажется, дверь не откроется…"
+    },
+    {
+      "index": 333,
+      "english": "Are they rehearsing a play?{#ch5_2_th_006}",
+      "japanese": "（芝居の練習をしてるのか？）",
+      "russian": "Они репетируют пьесу?"
+    },
+    {
+      "index": 334,
+      "english": "Whoa, whoa… This is getting out of hand. Can we even manage a stage, for crying out loud?{#ch5_2_th_007}",
+      "japanese": "（おいおい……。　なんだかとんでもないことになったぞ。　できるのか、舞台なんて）",
+      "russian": "Ой-ой… Кажется, дело зашло совсем не туда. Мы-то вообще можем на сцене…?"
+    },
+    {
+      "index": 335,
+      "english": "…….{#ch5_2_th_008}",
+      "japanese": "……。",
+      "russian": "……."
+    },
+    {
+      "index": 336,
+      "english": "…….{#ch5_3_th_001}",
+      "japanese": "……。",
+      "russian": "……."
+    },
+    {
+      "index": 337,
+      "english": "This is a problem… Who should I try to persuade…?{#ch5_3_th_002}",
+      "japanese": "（こりゃ、困ったな。　誰から説得すればいいんだろう……）",
+      "russian": "Ну вот, засада… Кого же мне уговаривать…?"
+    },
+    {
+      "index": 338,
+      "english": "Persuade Siesta{#ch5_3_th_003}",
+      "japanese": "（シエスタを説得するか）",
+      "russian": "Уговорить Сиесту"
+    },
+    {
+      "index": 339,
+      "english": "Persuade Louise{#ch5_3_th_004}",
+      "japanese": "（ルイズを説得するか）",
+      "russian": "Уговорить Луизу"
+    },
+    {
+      "index": 340,
+      "english": "Persuade Kirche{#ch5_3_th_005}",
+      "japanese": "（キュルケを説得するか）",
+      "russian": "Уговорить Кирхе"
+    },
+    {
+      "index": 341,
+      "english": "Good — now's my chance to make a play for it!{#ch5_3_th_006}",
+      "japanese": "（よし、たたみかけるなら今だ！）",
+      "russian": "Отлично, если и пуститься в дело — то сейчас!"
+    },
+    {
+      "index": 342,
+      "english": "The moment we step onto the stage, rehearsal starts out of nowhere{#ch5_3_th_007}",
+      "japanese": "（俺達が舞台に上がると、　いきなり練習が始まった）",
+      "russian": "Мы вышли на сцену — и тут же начались репетиции"
+    },
+    {
+      "index": 343,
+      "english": "And then the hellish special training began{#ch5_3_th_008}",
+      "japanese": "（それから、血のでるような特訓が始まった）",
+      "russian": "А потом началась адская выучка"
+    },
+    {
+      "index": 344,
+      "english": "Walking practice, then pronunciation practice{#ch5_3_th_009}",
+      "japanese": "（歩き方の練習に発音練習）",
+      "russian": "Ходьба, потом произношение"
+    },
+    {
+      "index": 345,
+      "english": "It's a sight I saw often in the drama club, but I never thought I'd be the one made to do it{#ch5_3_th_010}",
+      "japanese": "（演劇部でよく見た光景だけど。　まさか、自分がやらされるとは思っても　みなかったな）",
+      "russian": "В театральном кружке я такое видел часто, но никогда не думал, что мне самому придётся этим заниматься"
+    },
+    {
+      "index": 346,
+      "english": "Hold on. Why is a princess here?!{#ch5_3_th_011}",
+      "japanese": "（ちょっと待て。　なんで、お姫さまがここに来てるんだよ！）",
+      "russian": "Подожди-ка. Почему тут принцесса?!"
+    },
+    {
+      "index": 347,
+      "english": "'A friend'… I suppose she means she's incognito{#ch5_3_th_012}",
+      "japanese": "（『お友達』って……。　つまり、お忍びだって言いたいのか）",
+      "russian": "«Подруга»… То есть, хочет сказать, что она инкогнито?"
+    },
+    {
+      "index": 348,
+      "english": "Even so… W-what are you thinking?! Th-that princess, she…!{#ch5_3_th_013}",
+      "japanese": "（それにしたって……。　な、なに考えてるんだよ！　あの、お姫さまは！）",
+      "russian": "И всё же… Ч-чего ты думаешь?! Т-та принцесса, она…!"
+    },
+    {
+      "index": 349,
+      "english": "That's hardly a cover! You could at least put a little spin on it{#ch5_3_th_014}",
+      "japanese": "（それってバレバレだろ！　もう少しひねれっつーの）",
+      "russian": "Это же совсем не скрывает! Надо хоть как-то извернуться"
+    },
+    {
+      "index": 350,
+      "english": "Truly, is everything all right?{#ch5_3_th_015}",
+      "japanese": "（ほ、本当に大丈夫なのか？）",
+      "russian": "Хм, и правда — всё в порядке?"
+    },
+    {
+      "index": 351,
+      "english": "As I thought, she really is a friend of Louise, at least…{#ch5_3_th_016}",
+      "japanese": "（やっぱり、この人はルイズの友達なだけは　あるよ……）",
+      "russian": "Всё-таки она друг Луизы — это точно…"
+    },
+    {
+      "index": 352,
+      "english": "Truly, is everything all right?{#ch5_3_th_017}",
+      "japanese": "（ほ、本当に大丈夫なのかよ？）",
+      "russian": "Хм, и правда — всё в порядке?"
+    },
+    {
+      "index": 353,
+      "english": "…….{#ch5_3_th_018}",
+      "japanese": "……。",
+      "russian": "……."
+    },
+    {
+      "index": 354,
+      "english": "…….{#ch5_3_th_019}",
+      "japanese": "……。",
+      "russian": "……."
+    },
+    {
+      "index": 355,
+      "english": "Well, they say don't chase after those who leave, but…{#ch5_3_th_020}",
+      "japanese": "（さ、去るものは追わずというけど……）",
+      "russian": "Ну, «не догонять уходящих», говорят… но…"
+    },
+    {
+      "index": 356,
+      "english": "This is bad…{#ch5_3_th_021}",
+      "japanese": "（ヤバイよなあ……）",
+      "russian": "Очень уж скверно…"
+    },
+    {
+      "index": 357,
+      "english": "Sigh… what a bind. Today's practice somehow got through, but Kirche hitting her limit, of all things…{#ch5_3_th_022}",
+      "japanese": "（はぁ……困ったなぁ。　今日の練習はなんとか終わったけど、　キュルケが限界とは……）",
+      "russian": "Вздох… ну и засада. Сегодняшняя репетиция кое-как обошлась, но Кирхе — на пределе, вот это да…"
+    },
+    {
+      "index": 358,
+      "english": "Now, what should I do?{#ch5_3_th_023}",
+      "japanese": "（さて、どうしようかな？）",
+      "russian": "И что же теперь делать?"
+    },
+    {
+      "index": 359,
+      "english": "Oh — Siesta and Weatherby are here.{#ch5_4_th_001}",
+      "japanese": "（あれ、シエスタとウェザリーがいる）",
+      "russian": "О, Сиеста и Уэзерби здесь."
+    },
+    {
+      "index": 360,
+      "english": "…R-really?{#ch5_4_th_002}",
+      "japanese": "（……マ、マジ？）",
+      "russian": "…П-правда?"
+    },
+    {
+      "index": 361,
+      "english": "By the way…{#ch5_4_th_003}",
+      "japanese": "（そういえば……）",
+      "russian": "Кстати…"
+    },
+    {
+      "index": 362,
+      "english": "Is that really true?{#ch5_4_th_004}",
+      "japanese": "（それって本当かな？）",
+      "russian": "Правда ли это?"
+    },
+    {
+      "index": 363,
+      "english": "Weatherby-san doesn't seem like someone who would consider it all right to hand the leading role to an amateur, someone who'd be fine with such a bold thing…{#ch5_4_th_005}",
+      "japanese": "（ウェザリーさんは素人に主役を任せるような、　そんなアバウトな事をよしとする人には　見えないんだけど……）",
+      "russian": "Уэзерби, кажется, не из тех, кто считает допустимым такую смелую вещь, как доверить главную роль любителю…"
+    },
+    {
+      "index": 364,
+      "english": "Well, fine, I guess.{#ch5_4_th_006}",
+      "japanese": "（まぁ、いいか）",
+      "russian": "Ну, ладно"
+    },
+    {
+      "index": 365,
+      "english": "Oh — Tabitha's here.{#ch5_4_th_007}",
+      "japanese": "（あれ、タバサがいる）",
+      "russian": "О, Табита здесь."
+    },
+    {
+      "index": 366,
+      "english": "…….{#ch5_4_th_008}",
+      "japanese": "……。",
+      "russian": "……."
+    },
+    {
+      "index": 367,
+      "english": "She's even reading a book at a time like this…{#ch5_4_th_009}",
+      "japanese": "（こんなときにも本を読んでるのか……）",
+      "russian": "Даже в такое время читает книгу…"
+    },
+    {
+      "index": 368,
+      "english": "What book could she be reading? L-let me just peek…{#ch5_4_th_010}",
+      "japanese": "（どんな本を読んでるんだろう？　そ、そぉっと覗いてみて……）",
+      "russian": "Какую книгу она читает? П-попробую глянуть украдкой…"
+    },
+    {
+      "index": 369,
+      "english": "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}",
+      "japanese": "（読書の邪魔をしたら悪いな……。　こりゃ撤退したほうがいいかな？）",
+      "russian": "Мешать ей читать нехорошо… Пожалуй, лучше отступить?"
+    },
+    {
+      "index": 370,
+      "english": "She's reading it with such dedication…{#ch5_4_th_012}",
+      "japanese": "（ずいぶんと熱心に読んでるなぁ……）",
+      "russian": "Как же усердно она читает…"
+    },
+    {
+      "index": 371,
+      "english": "Tabitha, quietly reading a book like this… she's like a princess from some country, like a doll…{#ch5_4_th_013}",
+      "japanese": "（こうして静かに本を読んでるタバサって、　どこかの国のお姫さまみたいというか、　お人形さんみたいで……）",
+      "russian": "Табита, тихо читающая книгу вот так… то ли принцесса из какой-нибудь страны, то ли куколка…"
+    },
+    {
+      "index": 372,
+      "english": "…I-I want to poke her cheek… It looks soft…{#ch5_4_th_014}",
+      "japanese": "（……ほ、頬っぺたとかつついてみたく　なるよな。　や、柔らかそうで……）",
+      "russian": "…Х-хочется ткнуть её в щёчку… Кажется, мягкая…"
+    },
+    {
+      "index": 373,
+      "english": "Swallowed. S-slowly…{#ch5_4_th_015}",
+      "japanese": "（ゴクン。　そ、そおっと……）",
+      "russian": "Сглотнул. М-медленно…"
+    },
+    {
+      "index": 374,
+      "english": "I see — she's thinking about it in her own way, Tabitha-style.{#ch5_4_th_016}",
+      "japanese": "（そうか、タバサなりに考えてくれてるんだ）",
+      "russian": "Понятно, Табита по-своему об этом думает"
+    },
+    {
+      "index": 375,
+      "english": "A-am I being encouraged?{#ch5_4_th_017}",
+      "japanese": "（は、励まされてる？）",
+      "russian": "М-меня ободряют?"
+    },
+    {
+      "index": 376,
+      "english": "…Hey, partner. Aren't you being a bit too simple?",
+      "japanese": "（……あ、相棒。　ちと、単純すぎねーか？）",
+      "russian": "…Эй, напарник. Не слишком ли ты простодушен?"
+    },
+    {
+      "index": 377,
+      "english": "Oh — Louise, the princess, and Haruna are here too.{#ch5_4_th_018}",
+      "japanese": "（あ、ルイズとお姫さま。　春奈もいる）",
+      "russian": "О, Луиза и принцесса. И Харуна тоже."
+    },
+    {
+      "index": 378,
+      "english": "It's gotten hard to walk away, somehow. Maybe I should retreat…{#ch5_4_th_019}",
+      "japanese": "（なんか、出て行きにくくなっちゃったな。　退散するか……）",
+      "russian": "Что-то так, уйти не выходит. Свалить?"
+    },
+    {
+      "index": 379,
+      "english": "Partner, say something… She's really getting down on herself?",
+      "japanese": "（相棒、何か言ってやれ……。　何か本気で落ち込んでるぞ？）",
+      "russian": "Напарник, скажи ей что-нибудь… Она ведь и правда расстроилась?"
+    },
+    {
+      "index": 380,
+      "english": "Oh — Kirche is here.{#ch5_4_th_020}",
+      "japanese": "（あれ、キュルケがいる）",
+      "russian": "О, Кирхе здесь."
+    },
+    {
+      "index": 381,
+      "english": "Guiche and Montmorency are here.{#ch5_4_th_021}",
+      "japanese": "（ギーシュとモンモンがいる）",
+      "russian": "Гиш и Монмон здесь."
+    },
+    {
+      "index": 382,
+      "english": "…W-what on earth is going on?{#ch5_4_th_022}",
+      "japanese": "（……な、何がどうなってるんだか？）",
+      "russian": "…Ч-что тут вообще происходит?"
+    },
+    {
+      "index": 383,
+      "english": "Even after that, the days of practice continued.{#ch5_5_th_001}",
+      "japanese": "（それからも練習の日々は続いた）",
+      "russian": "И после этого дни репетиций продолжались."
+    },
+    {
+      "index": 384,
+      "english": "The little princess's behavior on her daily visits is a mystery in itself, but it's just as mysterious that Kirche, Montmorency, and Guiche haven't come back.{#ch5_5_th_002}",
+      "japanese": "（毎日通ってくるお姫さまの行動も謎だが、　相変わらず、キュルケ、モンモランシー、　ギーシュが戻ってこないのも謎だな）",
+      "russian": "Поведение малой принцессы, которая приходит к нам ежедневно, — само по себе загадка, но и то, что Кирхе, Монморанси и Гиш всё не возвращаются, тоже загадка."
+    },
+    {
+      "index": 385,
+      "english": "Who knows how this will turn out…{#ch5_5_th_003}",
+      "japanese": "（まったく、どうなることやら……）",
+      "russian": "Совсем непонятно, чем всё кончится…"
+    },
+    {
+      "index": 386,
+      "english": "They're comics, though.{#ch5_5_th_004}",
+      "japanese": "（マンガだけどな）",
+      "russian": "Хотя это манга."
+    },
+    {
+      "index": 387,
+      "english": "…….{#ch5_5_th_005}",
+      "japanese": "……。",
+      "russian": "……."
+    },
+    {
+      "index": 388,
+      "english": "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}",
+      "japanese": "（そして、公演の準備と稽古にあけくれる　日々は瞬く間に過ぎていった）",
+      "russian": "И дни подготовки и репетиций представления пролетели как один."
+    },
+    {
+      "index": 389,
+      "english": "Kui kui.",
+      "japanese": "（くいくい）",
+      "russian": "Куй-куй."
+    },
+    {
+      "index": 390,
+      "english": "According to Tabitha, Kirche, Montmorency, and Guiche had looked into the bomb user for me.{#ch5_5_th_007}",
+      "japanese": "（タバサが言うには、キュルケ、　モンモランシー、ギーシュで、　爆弾使いの調べをしてくれたらしい）",
+      "russian": "По словам Табиты, Кирхе, Монморанси и Гиш для меня разузнали про бомбиста."
+    },
+    {
+      "index": 391,
+      "english": "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}",
+      "japanese": "（演劇が終わってから、かれこれ数日。爆弾使いの手がかりは依然として、得られなかった）",
+      "russian": "С спектакля прошло уже несколько дней. Но мы так и не нашли никаких следов бомбиста."
+    },
+    {
+      "index": 392,
+      "english": "We've kept investigating, but we haven't found any promising information. Louise is getting grumpier, too…{#ch6_344_th_002}",
+      "japanese": "（調査は続けてるんだけど、どうにも有力な情報を得られない。ルイズも機嫌が悪くなってる……）",
+      "russian": "Мы продолжаем расследование, но ничего стоящего узнать не удаётся. Луиза тоже становится всё раздражительнее…"
+    },
+    {
+      "index": 393,
+      "english": "How long is this going to go on…?{#ch6_344_th_003}",
+      "japanese": "（しかし、いつまでこの状態が続くんだろう……）",
+      "russian": "Интересно, долго это ещё будет продолжаться…?"
+    },
+    {
+      "index": 394,
+      "english": "Oh no, we're too late!{#ch6_1429_th_001}",
+      "japanese": "（ああっ、遅かった！）",
+      "russian": "Ах, мы опоздали!"
+    },
+    {
+      "index": 395,
+      "english": "She's truly a queen. She sees all that just by looking at the market.",
+      "japanese": "さすがは一国の女王陛下だな。 市場を見て、そういうことまで考えるんだ",
+      "russian": "Настоящая королева. Она и по одному рынку умудряется так много понять."
+    },
+    {
+      "index": 396,
+      "english": "It seems to have cheered her up. Whether the food had anything to do with it, I have no idea.",
+      "japanese": "元気にはなってくれたみたいだ。 食事のせいかどうかは分かんないけどさ",
+      "russian": "Похоже, ей и правда стало веселее. Только не знаю, благодаря ли еде это."
+    },
+    {
+      "index": 397,
+      "english": "What am I going to do...? If I confess that I took the princess out without permission and wandered around town with her all day, Louise will punish me for sure.",
+      "japanese": "どうしよう……勝手にお姫さまを連れ出して １日街をぶらついてたなんて白状したら、 ルイズにお仕置きされるよなぁ、絶対",
+      "russian": "Что же делать… Если признаться, что я самовольно увёл принцессу и весь день бродил с ней по городу, Луиза точно меня накажет."
+    },
+    {
+      "index": 398,
+      "english": "But if I go back now, Louise will beat me to death for making her act on her honest feelings.",
+      "japanese": "でも、このまま帰っても、 素直な感情に従ったルイズに、 撲殺されるんだろうなぁ",
+      "russian": "Но если я сейчас вернусь, Луиза всё равно забьёт меня до смерти за то, что поддалась своим искренним чувствам."
+    },
+    {
+      "index": 399,
+      "english": "Ugh! Being stared at by the princess with such a look… the guilt really gets to me!",
+      "japanese": "（ううっ！ お姫さまにそんな目で見つめられると、 罪悪感がひしひしと！）",
+      "russian": "Ай! Когда принцесса так на меня смотрит — меня так и мучает совесть!"
+    },
+    {
+      "index": 400,
+      "english": "No, but… I don't want to be scolded by Louise again either…",
+      "japanese": "（いや、しかし……。 ルイズに怒られるのはもうごめんだし……）",
+      "russian": "Нет, правда… Снова не хочу, чтобы Луиза злилась…"
+    },
+    {
+      "index": 401,
+      "english": "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday.",
+      "japanese": "（ああ……。 俺、女の子の押しに弱いよなあ。 いつか絶対、これで身を滅ぼすよな）",
+      "russian": "Ах… Я совсем не могу противиться нажиму девушек. Когда-нибудь это точно меня погубит."
+    },
+    {
+      "index": 402,
+      "english": "Even while saying that, her eyes won't leave the rings on display. It's in places like these that the princess is still just a girl.",
+      "japanese": "（とか言いながら、目が並べられた指輪から 離れないな。こういうところ、 お姫さまも女の子なんだなあ）",
+      "russian": "Хотя при этом её взгляд не отводит от расставленных колец. Видно, и принцесса — просто девушка."
+    },
+    {
+      "index": 403,
+      "english": "The Princess is the one who brought up going to see the town, so there's no way I could have stopped her.{#ch7_th_375a}",
+      "japanese": "（お姫さまが街を見に行こうって　言い出したのに、俺が止められるわけ　ないだろう）",
+      "russian": "Ведь это принцесса сама заговорила о прогулке по городу. Как я мог её остановить?"
+    },
+    {
+      "index": 404,
+      "english": "Not that saying it would make her accept it — I know that too… Sigh.{#ch7_th_375b}",
+      "japanese": "（って言っても納得してくれないのは　分かってるしなあ。　とほほ）",
+      "russian": "Хотя я и так знаю: на это она всё равно не согласится… Эх-х."
+    },
+    {
+      "index": 405,
+      "english": "…! That voice… could it be?{#ch7.2_th_395a}",
+      "japanese": "（……！　この声……まさか？）",
+      "russian": "…! Этот голос… неужели?"
+    },
+    {
+      "index": 406,
+      "english": "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}",
+      "japanese": "（お姫さま……真面目なだけに、　こういうときは辛いんだろうな……）",
+      "russian": "Принцесса… для той, что всё воспринимает всерьёз, такие минуты, наверное, проходят тем тяжелее…"
+    },
+    {
+      "index": 407,
+      "english": "There's a lot I want to ask... but first things first — her condition.",
+      "japanese": "(いろいろ聞きたいことはあるけど、 まずは容態だよな)"
+    },
+    {
+      "index": 408,
+      "english": "Come to think of it, I wonder why Siesta came at this time?",
+      "japanese": "(そう言えば、なんでシエスタがこんな時間に 来たんだろう?)"
+    }
+  ]
+}
