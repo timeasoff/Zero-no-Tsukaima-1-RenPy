@@ -353,6 +353,7 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 | **`[LAYER lay0 …]`, `[LAYER white …]`** | слой-оверлей: `white` → `flash_fx`; остальные → `flash_fx`/переход по образцу эталона; точечные `x=/y=/setPos/setOpacity/setLevel` не копируются буквально. |
 | **`title`-карточки отдельно от текста** (сцены 429, 769) | карточка → `call overlay_screen(...)` с новым уникальным `K`; основной текст — следующей сценой. |
 | **Справочник `image id → имя`** | `references/image_id_map.csv` — **генерируется из источника**: `python tools/build_image_id_map.py` (все id фонов/CG: `image_id,kind,filename,source,notes,uses,chapters`). Колонки `filename` и `notes` заполняет **человек**; пока `filename` пуст, в скриптах используется заглушка `id(K)` (`$ fade_fx("id(1145)")`). После заполнения — `python tools/replace_bg_placeholders.py --apply` подставит имена во всех `.rpy`. Контроль — `tools/check_project.py` (E9 битые/дубли строк, E10 неизвестная заглушка, W6 заглушка с уже заполненным именем). Скилл `assets`. |
+| **Тег спрайта при недоказанном соответствии** | если `filename` в справочнике id пуст и соответствие «тег → файл спрайта» не доказано, в `show_sprites(...)` допустим **PROVISIONAL-тег из самого JA-события**: `tagname` + поля-флаги `SET` со значением `true` в порядке источника, без служебных флагов показа/позиции (`出`, `消去`, `左/右/中`) и без `tagname`. Такой тег **описывает, что изображено на спрайте**, и является `ACCEPTABLE ADAPTATION` / `PROVISIONAL`, пока нет доказательства соответствия; выдумывать латинские коды и номера поз **запрещено**. После заполнения справочника — замена на канонические имена утилитой подстановки. Пример цепочки — `image-naming/references/set_tokens_example.md`. |
 | **`game/tl/japanese/common.rpy`, `game/tl/russian/common.rpy`** | взяты из документации Ren'Py: **read-only** (атрибут `+R`), не редактировать; из проверок исключены (`tools/check_project.py`, раздел Exceptions) — их ключи участвуют в покрытии E4/E5, но не порождают E6/E8/W1. |
 | **Таблица говорящих** | ведётся в `game/characters.rpy` (`define` + `char_data`); полный PS2-список и правило добавления — скилл `voice-workflow`, раздел «Говорящие». |
 | **Сцены-заглушки** | сцена 1239 отсутствует в архиве; 12 файлов содержат NUL (стабы без `talk()`) — потери текста нет, портируются как пустые проходы. |
@@ -364,12 +365,15 @@ detection ≠ classification ≠ investigation ≠ disposition (скилл `russ
 
 | Скилл | Назначение |
 |---|---|
+| `ps2-extraction` | извлечение и проверка канона из PS2-образа в `SOURCE/` (шаг 0, контракт утилит, контрольные числа); метод — `WORKFLOW/EXTRACTION_METHOD.md` |
 | `ps2-source` | парсер `ps2_source/{chapters,events_full}/*.txt`, CP932-подвохи, две сигнатуры `talk()`, таблица глав, порядок обхода, резка на части, `extra scenes:` |
 | `renpy-remaster-api` | таблица PS2 → Ren'Py (`references/ps2_to_renpy.csv`), сигнатуры `*_fx` / `show_sprites` / `update_sympathy` / `overlay_screen` / `*_choice`, уникальность `from _call_overlay_screen_K`, что **не** переносится |
+| `renpy-examples` | примеры из **эталонных портов**: `references/` — отдельные операторы с пояснениями, `full_port/<game>/` — целые готовые главы (подпапка на игру, список может расти); имена и числа — из профиля |
 | `renpy-qa` | runtime / functional QA: автоматическое прохождение веток (встроенные Ren'Py testcases SDK 8.5+), route coverage matrix, проверка UI/сохранений/языков/ресурсов, визуальные baseline. Отчёты — `reports/qa/YYYY-MM-DD_<scope>.md`. Дополняет, а не заменяет `project-checks` (статика), compile/lint и smoke-скриншот |
 | `voice-workflow` | `[voice N]` → id → строка `voice` → манифест `references/voice_id_map.csv` → финальный `audio_converter.py` (`.ogg`), `wav_source/`, `transcriptions_ja_ru.csv`, таблица говорящих, правило «идти по id, а не по тексту» |
 | `tl-en-ru` | EN-база в сценарии + `old/new` в `tl/{japanese,russian}`, бакеты, дословный `old`, правила `game/PROMTS.md` |
 | `assets` | BGM `t{K-1}`, политика SE, `references/image_id_map.csv` (генератор `tools/build_image_id_map.py`, заглушки `id(K)` и `tools/replace_bg_placeholders.py`), где лежат оригиналы PNG/STV, `unused_resourses/` (PNG→webp, WAV→ogg, переименование) |
+| `image-naming` | цепочка `SET → [SPRITE] → show_sprites`, PROVISIONAL-тег из символических полей, `id(K)` при отсутствии доказательств, переименование по карте (`rename_sprite_tags`) |
 | `project-checks` | автопроверки: `tools/check_project.py` + ручные пункты приёмки части |
 | `project-constraints` | ограничения: JA — канон, главы 0/1 — эталон, git vs медиа, кодировка, «не переписывать без нужды» |
 | `pragmatic-audit` | независимый прагматический аудитор C: речевой акт, подтекст, сила реплики, японские частицы |
@@ -406,6 +410,7 @@ python tools/renpy_gui_smoke.py shot       # Xvfb + запуск игры + ск
 python tools/media/audio_converter.py     # голоса wav_source → game/audio/voices: check / convert / scan
 python tools/build_image_id_map.py        # пересборка справочника id картинок
 python tools/replace_bg_placeholders.py   # замена заглушек id(K) (по умолчанию dry-run)
+python tools/rename_sprite_tags.py        # переименование тегов спрайтов по sprite_tag_map.csv (dry-run / --apply)
 python tools/agent_workflow.py            # меню промптов/действий для агент-сессии (--list)
                                          # (--prompt <id> --chapter ЦЕЛЬ --out <файл> — промпт субагента)
 
@@ -439,6 +444,8 @@ python tools/output_util.py                         # общий безопас�
 | Переводы (EN-база, `old/new`, бакеты, `PROMTS.md`) | `tl-en-ru` |
 | Ren'Py API ремастера | `renpy-remaster-api` |
 | Ассеты (BGM, SE, справочник id, оригиналы) | `assets` |
+| Примеры готового порта (проверка наличия вызовов по JA) | `renpy-examples`: `references/` + `full_port/<game>/` |
+| Именование изображений (SET → [SPRITE] → тег, переименование) | `image-naming` + `tools/rename_sprite_tags.py` |
 | Проверка качества | `project-checks` + `tools/check_project.py` |
 | Ограничения | `project-constraints` + §1, §5, §6 |
 
