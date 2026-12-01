@@ -426,6 +426,16 @@ python tools/fix_en_ellipsis.py --chapter 2         # замена '...' → '�
 python tools/check_thought_format.py --chapter 2    # нет _(мысль)_ / (мысль) в EN/RU; в JA скобки можно
 python tools/check_thought_format.py --chapter 2 --apply  # убрать _ и скобки вокруг мыслей в EN/RU (JA не трогает)
 python tools/check_duplicate_translations.py --chapter 2  # нет повторных пар old/new (INFO: одинаковый new)
+python tools/fix_wrapper_quotes --chapter <N>  # снять кавычки-обрамления и сломанные знаки [--apply]
+python tools/check_tl_pair_integrity --chapter <N>  # структура tl-пар: old+new, \n, {#tag}, наборы тегов JA/RU
+python tools/check_language_bucket --chapter <N>  # русский в JA new, японский в RU new (перевод не применится)
+python tools/check_old_sync --chapter <N>  # old в tl != EN-база по {#tag} (перевод молча не применится)
+python tools/check_untranslated_filtered --chapter <N>  # new == old, кроме пунктуации и тегов
+python tools/check_ellipsis_consistency --chapter <N>  # класс многоточия в old vs new (только evidence)
+python tools/check_punctuation_tail --chapter <N>  # разный конечный знак в old и new (только evidence)
+python tools/check_thought_pairing --chapter <N>  # непарные скобки мыслей с учётом соседних записей
+python tools/fix_leaked_voice_markers --chapter <N>  # [voice N] / voice=NNNN в тексте реплики; [--apply]; JA -- только явный дефект
+python tools/fix_new_edge_spaces --chapter <N>  # крайние ASCII-пробелы в new (U+3000 не трогается) [--apply]
 python tools/check_placeholders.py --chapter 2      # id(K)-заглушки, TODO, пустые new "", filename
 python tools/check_assets.py --chapter 2            # .ogg/.png/звуки на месте + статистика по главе
 python tools/check_voice_transcriptions.py --chapter 2  # голоса vs очередь transcriptions_ja_ru.csv
@@ -433,6 +443,19 @@ python tools/omission_precheck.py --chapter 2_4b    # детерминирова
                                                     # → WORKFLOW/reports/sma/ch<N>/<unit>/precheck/<run_id>.md
 python tools/output_util.py                         # общий безопасный вывод (cp1251), лимит печати
 ```
+
+### Механические проверки перевода -- когда запускать
+
+| Скрипт | Когда запускать |
+|---|---|
+| `check_tl_pair_integrity` | после каждой порции old/new, до автопроверки: дыра в паре, теге или наборе ключей JA/RU |
+| `check_language_bucket` | после перевода главы и перед переключением языка: русский в JA-бакете, японский в RU-бакете |
+| `check_old_sync` | после правки EN-базы или old: расхождение с базой = перевод молча не применится |
+| `check_untranslated_filtered` | после перевода части: непереведённые строки, в которых есть буквы |
+| `check_ellipsis_consistency`, `check_punctuation_tail`, `check_thought_pairing` | в аудите части -- только evidence; решение принимает человек |
+| `fix_leaked_voice_markers` | перед сборкой: [voice N] / voice=NNNN в тексте; сначала отчёт, потом --apply; JA -- только при явном дефекте |
+| `fix_new_edge_spaces` | после перевода: крайние ASCII-пробелы в new (U+3000 не трогается) |
+| `fix_en_ellipsis`, `check_thought_format`, `fix_wrapper_quotes`, `check_duplicate_translations` | см. точки входа выше и скиллы tl-en-ru / russian-* |
 
 **Что какой пункт закрывает** (полнота инструкции по шагам порта):
 
@@ -442,6 +465,10 @@ python tools/output_util.py                         # общий безопас�
 | Таблица PS2 → Ren'Py машиночитаемо | `renpy-remaster-api` + `WORKFLOW/references/ps2_to_renpy.csv` |
 | Голоса | `voice-workflow` |
 | Переводы (EN-база, `old/new`, бакеты, `PROMTS.md`) | `tl-en-ru` |
+| Структура tl-пар и покрытие JA/RU | `check_tl_pair_integrity` |
+| Язык бакета, синхрон old, непереведённые строки | `check_language_bucket`, `check_old_sync`, `check_untranslated_filtered` |
+| Многоточие, конечный знак, скобки мыслей | `check_ellipsis_consistency`, `check_punctuation_tail`, `check_thought_pairing` |
+| Вкрапления voice и пробелы в new | `fix_leaked_voice_markers`, `fix_new_edge_spaces` |
 | Ren'Py API ремастера | `renpy-remaster-api` |
 | Ассеты (BGM, SE, справочник id, оригиналы) | `assets` |
 | Примеры готового порта (проверка наличия вызовов по JA) | `renpy-examples`: `references/` + `full_port/<game>/` |
