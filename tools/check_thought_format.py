@@ -61,14 +61,49 @@ def violations(body: str, allow_parens: bool) -> list[str]:
     return out
 
 
+def fix_body(body: str, allow_parens: bool) -> str:
+    """Убрать подчёркивания и внешние скобки вокруг тела мысли (EN/RU)."""
+    m = TAG.fullmatch(body)
+    if m:
+        return body
+    # извлечь префикс/суффикс тегов
+    tags_prefix = re.match(r"^(\{#[^}]*\})*", body)
+    pre = tags_prefix.group(0) if tags_prefix else ""
+    rest = body[len(pre):]
+    tags_suffix = re.match(r"^(\{#[^}]*\})*$", rest)
+    suf = ""
+    core = rest
+    if tags_suffix:
+        m2 = re.match(r"^(.*?)(\{#[^}]*\})*$", rest)
+        if m2:
+            core = m2.group(1)
+            suf = m2.group(2) or ""
+    text = core.strip()
+    changed = False
+    if text.startswith("_(") and text.endswith(")_"):
+        core = core[2:-2].strip()
+        changed = True
+    elif text.startswith("_") and text.endswith("_") and "(" in text and ")" in text:
+        core = core.strip("_").strip()
+        changed = True
+    if not allow_parens and text.startswith("(") and text.endswith(")"):
+        core = core[1:-1].strip()
+        changed = True
+    if changed:
+        return pre + core + suf
+    return body
+
+
 def main() -> int:
     ensure_safe_output()
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--chapter", help="цель (см. tools/targets.py); по умолчанию все главы")
+    ap.add_argument("--apply", action="store_true", help="исправить: убрать _ и скобки вокруг мыслей в EN/RU")
     args = ap.parse_args()
 
     errors: list[str] = []
     checked = 0
+    fixed = 0
 
     # EN dialogue
     try:
@@ -78,7 +113,9 @@ def main() -> int:
         return 2
     for p in files:
         rel = p.relative_to(ROOT).as_posix()
-        for i, ln in enumerate(read_text(p).split("\n"), 1):
+        lines = read_text(p).split("\n")
+        out_lines = list(lines)
+        for i, ln in enumerate(lines, 1):
             m = RE_SPEAKER.match(ln)
             if m and m.group("sp") in CODE_SPEAKERS:
                 continue
@@ -88,6 +125,17 @@ def main() -> int:
             checked += 1
             for v in violations(body, allow_parens=False):
                 errors.append("[%s] %s:%d EN %s: %s" % (v, rel, i, body[:70]))
+            if args.apply:
+                new_body = fix_body(body, allow_parens=False)
+                if new_body != body:
+                    fixed += 1
+                    if m:
+                        out_lines[i - 1] = ln[: m.start("body")] + new_body + ln[m.end("body"):]
+                    else:
+                        bm = RE_BARE.match(ln)
+                        out_lines[i - 1] = ln[: bm.start("body")] + new_body + ln[bm.end("body"):]
+        if args.apply:
+            p.write_text("\n".join(out_lines), encoding="utf-8")
 
     # RU and JA translations
     for lang, allow_parens in (("russian", False), ("japanese", True)):
@@ -95,21 +143,31 @@ def main() -> int:
             if p.name == "common.rpy":
                 continue
             rel = p.relative_to(ROOT).as_posix()
-            for i, ln in enumerate(read_text(p).split("\n"), 1):
+            lines = read_text(p).split("\n")
+            out_lines = list(lines)
+            for i, ln in enumerate(lines, 1):
                 m = RE_TL.match(ln)
                 if not m or m.group("kw") != "new":
                     continue
                 checked += 1
-                for v in violations(m.group("body"), allow_parens=allow_parens):
-                    errors.append("[%s] %s:%d %s: %s" % (v, rel, i, lang.upper(), m.group("body")[:70]))
+                body = m.group("body")
+                for v in violations(body, allow_parens=allow_parens):
+                    errors.append("[%s] %s:%d %s: %s" % (v, rel, i, lang.upper(), body[:70]))
+                if args.apply and allow_parens is False:
+                    new_body = fix_body(body, allow_parens=False)
+                    if new_body != body:
+                        fixed += 1
+                        out_lines[i - 1] = ln[: m.start("body")] + new_body + ln[m.end("body"):]
+            if args.apply:
+                p.write_text("\n".join(out_lines), encoding="utf-8")
 
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     lines = [
         "# Формат мыслей", "",
-        "checked=%d errors=%d" % (checked, len(errors)), "",
+        "checked=%d errors=%d fixed=%d" % (checked, len(errors), fixed), "",
     ] + errors
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    safe_print("checked=%d errors=%d report=%s" % (checked, len(errors), REPORT.relative_to(ROOT)))
+    safe_print("checked=%d errors=%d fixed=%d report=%s" % (checked, len(errors), fixed, REPORT.relative_to(ROOT)))
     return 1 if errors else 0
 
 

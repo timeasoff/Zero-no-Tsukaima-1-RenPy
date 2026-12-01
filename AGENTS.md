@@ -424,6 +424,7 @@ python tools/check_typography.py --chapter 2 --lang ru  # типографика
                                                     # скобки-мысли; langs ru|en|ja; скоуп RU по главе
 python tools/fix_en_ellipsis.py --chapter 2         # замена '...' → '…' в EN (dry-run; --apply пишет)
 python tools/check_thought_format.py --chapter 2    # нет _(мысль)_ / (мысль) в EN/RU; в JA скобки можно
+python tools/check_thought_format.py --chapter 2 --apply  # убрать _ и скобки вокруг мыслей в EN/RU (JA не трогает)
 python tools/check_duplicate_translations.py --chapter 2  # нет повторных пар old/new (INFO: одинаковый new)
 python tools/check_placeholders.py --chapter 2      # id(K)-заглушки, TODO, пустые new "", filename
 python tools/check_assets.py --chapter 2            # .ogg/.png/звуки на месте + статистика по главе
