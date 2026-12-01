@@ -63,3 +63,33 @@ Ren'Py-операторы: `play sound sfx_0059`, `play sound sfx_0095`, `stop s
 (`PRESERVED — LEGACY`), не регрессии этой сессии.
 
 OPEN: прогнать `qa_routes` на SDK 8.6.2 в контейнере (локально только 8.5.2).
+
+## Дополнение (второй проход): lint, экраны, не-графические ассеты
+
+**Lint (`renpy game --lint --error-code`, rc=1):** большинство строк —
+незагружаемые картинки REMARK (вне scope). Не-графические находки:
+* `ch1_1.rpy:4,11` — `screen battle_menu` / `battle_screen` не существуют;
+  это неподключённый `label forest_battle` (бой не портируется).
+* `options.rpy:14–20` — повторные `define gui.*_font` (переопределение `gui.rpy`,
+  намеренная конфигурация).
+* «Unreachable Statements» — мёртвый код после `jump`/`return`, на работу не влияет.
+**CLASSIFICATION.** `WARNING / PRESERVED — LEGACY`. Компиляция и `qa_routes`
+(PASSED, 83/83) подтверждают, что на основной маршрут это не влияет.
+
+**Screens:** определено 39, используется 18; отсутствуют только два battle-screen
+из мёртвого стаба (см. выше). Остальные `call/show screen` и `use` разрешаются.
+
+**Аудио/video/шрифты:**
+* `define audio.*` — 101, все `play sound/music` (66 ссылок) разрешаются;
+  4 файла отсутствуют: `remark/sfx/{wink,nu_naher,thats_me,nostalgy}.ogg`.
+  Они реально используются в REMARK (`play sound wink` и др.), папка не junction,
+  `.mp3`-эквивалентов нет. **CLASSIFICATION.** `ERROR` (недостающий аудиофайл);
+  **DISPOSITION.** `OPEN / USER DECISION` — удалять вызовы или подставлять другой
+  звук без источника нельзя; требуется решение/ресурс.
+* 12 отсутствующих `video/cast/*.webm` встречаются **только в закомментированном**
+  battle-контенте в `characters.rpy` — `PRESERVED — LEGACY`, бой не портируется.
+* Шрифты (`fonts/*.ttf`) — все на месте.
+* `options.rpy`: `config.version = "0.1.2"`, имя и `save_directory` заданы.
+
+**Runtime QA (полный suite, SDK 8.6.2):** `qa_routes` — 83 passed / 0 failed,
+85 assertions passed, `Status: PASSED`. См. `WORKFLOW/reports/qa/2026-12-01_port_mechanics.md`.

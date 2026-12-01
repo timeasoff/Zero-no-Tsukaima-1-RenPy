@@ -239,3 +239,19 @@ tracebackи указывают на `advance until` со старым текст
 **DISPOSITION.** `FIXED`.
 **RECORD.** `WORKFLOW/reports/qa/2026-12-01_port_mechanics.md`. **OPEN.** языковые
 suite и визуальная проверка — вне scope запроса.
+
+## 2026-12-01 — углублённый аудит: lint, screens, аудио/видео/шрифты
+
+**DETECT.** Lint, проверка `call/show screen` и `use`, существования звуков/видео/шрифтов.
+**CLASSIFICATION.** `WARNING` (battle-стаб, дубли font define, unreachable code) и
+`ERROR` (4 отсутствующих `.ogg` в REMARK).
+**INVESTIGATION.** `battle_menu`/`battle_screen` нужны только неподключённому
+`forest_battle`; cast-видео — только в комментариях `characters.rpy`; `remark/sfx`
+не junction и не содержит `.ogg` для `wink/nu_naher/thats_me/nostalgy`, при этом
+эти звуки вызываются в живых REMARK-сценах.
+**DECIDE.** Признано давним долгом/открытым вопросом; без источника звука ничего
+не подставлять и вызовы не удалять.
+**RECHECK.** Компиляция `rc=0`; полный `qa_routes` PASSED (83/83).
+**DISPOSITION.** `PRESERVED — LEGACY` для battle/шрифтов/видео; `OPEN / USER DECISION`
+для четырёх REMARK-звуков.
+**RECORD.** дополнение к `WORKFLOW/reports/port_audit_2026-12-01.md`.
