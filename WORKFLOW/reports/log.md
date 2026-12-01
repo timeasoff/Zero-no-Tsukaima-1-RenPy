@@ -268,3 +268,14 @@ suite и визуальная проверка — вне scope запроса.
 9 устаревших ключей отсутствуют.
 **DISPOSITION.** `PASS`, правок кода не потребовалось.
 **RECORD.** дополнение к `WORKFLOW/reports/port_audit_2026-12-01.md`.
+
+## 2026-12-01 — stale-логи движка
+
+**DETECT.** `game/errors.txt` (ошибки отступов), `game/traceback.txt` (timeout
+старого QA-селектора), `game/log.txt` (последний прогон PASSED).
+**CLASSIFICATION.** `PASS` — первые два относятся к уже исправленным состояниям.
+**INVESTIGATION.** Текущая компиляция `rc=0`, полный `qa_routes` PASSED; старые
+tracebackи не воспроизводятся.
+**DECIDE.** Удалять файлы без подтверждения не стал (правило `AGENTS.md`).
+**DISPOSITION.** `PRESERVED — STALE ARTIFACT`.
+**RECORD.** дополнение к `WORKFLOW/reports/port_audit_2026-12-01.md`.
