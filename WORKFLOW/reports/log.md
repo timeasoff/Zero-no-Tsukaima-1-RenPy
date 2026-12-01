@@ -223,3 +223,19 @@ BGM, дата-гейты, симпатия по канону, persistent, син
 **DISPOSITION.** `FIXED`.
 **RECORD.** `WORKFLOW/reports/port_audit_2026-12-01.md`. **OPEN.** `qa_routes`
 на SDK 8.6.2 в контейнере.
+
+## 2026-12-01 — runtime QA механики: `qa_routes` PASSED
+
+**DETECT.** Первый полный прогон `test qa_routes` на SDK 8.6.2: 4 failed
+(`ch1_choice2_bad`, `ch11_5_gate_off`, `ch14_4_gate_off`, `ch17_2_gate_off`).
+**CLASSIFICATION.** `ERROR` тест-харNESS (устаревшие текстовые селекторы после
+замены `... → …` и снятия скобок у мыслей), не дефект игры; isolated-запуск
+отдельных testcase — `BLOCKED` (suite зависит от порядка).
+**INVESTIGATION.** Сверка селекторов с актуальными EN-строками в `.rpy`;
+tracebackи указывают на `advance until` со старым текстом.
+**DECIDE / EDIT.** Обновлены 4 селектора в `qa_testcases.rpy`; текст игры не трогался.
+**RECHECK.** Полный `test qa_routes --nopersist --report-detailed`:
+83 passed / 0 failed, 85 assertions passed, `Status: PASSED`, rc=0.
+**DISPOSITION.** `FIXED`.
+**RECORD.** `WORKFLOW/reports/qa/2026-12-01_port_mechanics.md`. **OPEN.** языковые
+suite и визуальная проверка — вне scope запроса.
