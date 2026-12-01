@@ -99,6 +99,11 @@ OPEN: прогнать `qa_routes` на SDK 8.6.2 в контейнере (ло�
 ложными: их «последний» файл — боковая ветка с `return`, а основной маршрут выходит
 из другого файла главы. **CLASSIFICATION.** `PASS`.
 
+**Финальные детали:** 15801 строка `voice` — все ID уникальны; все `char_key`
+в `update_sympathy` относятся к шести определённым персонажам (10 вызовов без ключа
+используют default `louise`); все kwargs `overlay_screen` (`text_mode`, `delay`,
+`isUseBlur`, `sound_path`) соответствуют сигнатуре лейбла. `PASS`.
+
 **Очистка persistent в рантайме:** свежий профиль в изолированном savedir
 (после `test qa_routes.qa_smoke_render`) содержит 31 ключ вместо 40; все 9
 устаревших ключей (`saito_sympathy`, 6 `*_sympathy`, `dialogueBoxOpacity`,
