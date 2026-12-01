@@ -96,7 +96,7 @@ testsuite qa_routes:
         click "I thoughts it's good!"
         advance until screen "choice" timeout 60.0
         click "Alright... I'll hand her over."
-        advance until "Huh? Ah, no… Um, well, you see…" timeout 30.0
+        advance until "Huh? Ah, no... Um, well, you see..." timeout 30.0
         assert eval (louise_sympathy == 0)
 
     # --- 3. гейт extra-события sp_l1 (для обеих веток условия) ---
@@ -308,7 +308,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("date_haruna_ch11")
-        advance until "I gave her the notebook, but… she seemed distant. Haruna…" timeout 60.0
+        advance until "I gave her the notebook, but... she seemed distant. Haruna..." timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -348,7 +348,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch14_4_scene_618")
-        advance until "So much happened today… I'm worn out." timeout 60.0
+        advance until "(So much happened today… I'm worn out.)" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -368,7 +368,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("date_louise_ch17_3")
-        advance until "Who could it be at this hour…" timeout 60.0
+        advance until "(Who could it be at this hour…)" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 

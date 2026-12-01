@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (305)
+## WARNING (311)
 
 - W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
@@ -148,6 +148,9 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:171: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36442: …{#dupmerge_0017}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42916: …{#dupmerge_0018}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44205: …{#dupmerge_0019}
 - W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:355: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:349: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
@@ -286,6 +289,9 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:171: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36438: …{#dupmerge_0017}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49083: …{#dupmerge_0018}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0019}
 - W2 28 ogg not referenced by any script
 - I1 ch0: 16 script strings > 15 source talk
 - I1 ch1: 1318 script strings > 1244 source talk
@@ -323,5 +329,5 @@
 - voices: refs=15807 ogg=15829 missing=0
 - I1 ch11: strings=439 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1567 rpy=243 strings(strict=17762) tl_old=japanese:18270,russian:18297
+- labels=1567 rpy=243 strings(strict=17762) tl_old=japanese:18273,russian:18300
 

@@ -49078,3 +49078,12 @@ translate japanese strings:
     new "……。"
     old "────Snap.{#dupmerge_0025}"
     new "null：────ポッキン。"
+
+    old "……{#dupmerge_0017}"
+    new "……{#dupmerge_0017}"
+
+    old "……{#dupmerge_0018}"
+    new "……{#dupmerge_0018}"
+
+    old "……{#dupmerge_0019}"
+    new "……{#dupmerge_0019}"

@@ -1,20 +1,15 @@
 #!/usr/bin/env python3
 """
-check_thought_format.py -- проверка оформления мыслей.
+Проверка оформления мыслей: в EN и RU не должно быть '(мысль)' или '_(мысль)_'.
 
-Скрипт 2 из набора механических проверок.
+Правило проекта: реплика, которая в JA-источнике стоит в скобках, оформляется
+через персонажа `th` (курсив задаёт сам персонаж). Дополнительные скобки и
+подчёркивания в EN/RU — двойное оформление и ошибка.
 
-Правило: мысль, которая в JA-источнике взята в скобки, оформляется как
-отдельная реплика `th` (курсив задаётся самим персонажем), без скобок и без
-подчёркиваний `_..._` в EN/RU. В JA `new` скобки допустимы (канон), но
-подчёркивания недопустимы нигде.
+Исключение: японский `new` — канон, там скобки допустимы; запрещены только
+подчёркивания '_..._'.
 
-Проверяются:
-  * EN-строки реплик в RENPY_GAME/game/chapters/** (с --chapter -- только цель);
-  * `new` в tl/russian (все файлы, кроме common.rpy);
-  * `new` в tl/japanese — только подчёркивания (скобки разрешены).
-
-  python tools/check_thought_format.py [--chapter ЦЕЛЬ]
+    python tools/check_thought_format.py [--chapter ЦЕЛЬ]
 """
 from __future__ import annotations
 
@@ -42,134 +37,114 @@ CODE_SPEAKERS = {
 RE_SPEAKER = re.compile(r'^\s*(?P<sp>[A-Za-z_][\w.]*)\s+"(?P<body>.*)"\s*$')
 RE_BARE = re.compile(r'^\s*"(?P<body>.*)"\s*$')
 RE_TL = re.compile(r'^\s*(?P<kw>old|new)\s+"(?P<body>.*)"\s*$')
-TAG = re.compile(r"\{#[^}]*\}")
+RE_TAG = re.compile(r"\{#[^}]*\}")
 
 
-def read_text(p: Path) -> str:
-    return p.read_bytes().decode("utf-8")
-
-
-def violations(body: str, allow_parens: bool) -> list[str]:
-    text = TAG.sub("", body).strip()
-    out = []
-    if (text.startswith("_(") and text.endswith(")_")) or (
-            text.startswith("_") and text.endswith("_") and
-            "(" in text and ")" in text):
-        out.append("UNDERSCORE_WRAPPED")
-    if not allow_parens and text.startswith("(") and text.endswith(")"):
-        out.append("PAREN_WRAPPED")
-    return out
-
-
-def fix_body(body: str, allow_parens: bool) -> str:
-    """Убрать подчёркивания и внешние скобки вокруг тела мысли (EN/RU)."""
-    m = TAG.fullmatch(body)
+def extract(line: str):
+    s = line.strip()
+    if not s or s.startswith("#"):
+        return None
+    m = RE_TL.match(line)
     if m:
-        return body
-    # извлечь префикс/суффикс тегов
-    tags_prefix = re.match(r"^(\{#[^}]*\})*", body)
-    pre = tags_prefix.group(0) if tags_prefix else ""
-    rest = body[len(pre):]
-    tags_suffix = re.match(r"^(\{#[^}]*\})*$", rest)
-    suf = ""
-    core = rest
-    if tags_suffix:
-        m2 = re.match(r"^(.*?)(\{#[^}]*\})*$", rest)
-        if m2:
-            core = m2.group(1)
-            suf = m2.group(2) or ""
-    text = core.strip()
-    changed = False
-    if text.startswith("_(") and text.endswith(")_"):
-        core = core[2:-2].strip()
-        changed = True
-    elif text.startswith("_") and text.endswith("_") and "(" in text and ")" in text:
-        core = core.strip("_").strip()
-        changed = True
-    if not allow_parens and text.startswith("(") and text.endswith(")"):
-        core = core[1:-1].strip()
-        changed = True
-    if changed:
-        return pre + core + suf
-    return body
+        return m.group("kw"), m.group("body")
+    m = RE_SPEAKER.match(line)
+    if m:
+        if m.group("sp") in CODE_SPEAKERS:
+            return None
+        return None, m.group("body")
+    m = RE_BARE.match(line)
+    if m:
+        return None, m.group("body")
+    return None
+
+
+def bad(body: str, allow_parens: bool) -> bool:
+    s = RE_TAG.sub("", body).strip()
+    if s.startswith("_") and s.endswith("_") and len(s) > 2:
+        return True
+    if not allow_parens and s.startswith("(") and s.endswith(")") and len(s) > 2:
+        return True
+    return False
 
 
 def main() -> int:
     ensure_safe_output()
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--chapter", help="цель (см. tools/targets.py); по умолчанию все главы")
-    ap.add_argument("--apply", action="store_true", help="исправить: убрать _ и скобки вокруг мыслей в EN/RU")
+    ap.add_argument("--chapter", help="цель по tools/targets.py")
     args = ap.parse_args()
 
-    errors: list[str] = []
+    files = None
+    if args.chapter:
+        try:
+            files = resolve_target(ROOT, args.chapter).files
+        except TargetError as e:
+            print("BAD_TARGET", e)
+            return 2
+
+    errors = []
     checked = 0
-    fixed = 0
 
-    # EN dialogue
-    try:
-        files = resolve_target(ROOT, args.chapter).files if args.chapter else sorted(CHAPTERS.rglob("*.rpy"))
-    except TargetError as e:
-        safe_print("BAD_TARGET: %s" % e)
-        return 2
-    for p in files:
-        rel = p.relative_to(ROOT).as_posix()
-        lines = read_text(p).split("\n")
-        out_lines = list(lines)
-        for i, ln in enumerate(lines, 1):
-            m = RE_SPEAKER.match(ln)
-            if m and m.group("sp") in CODE_SPEAKERS:
-                continue
-            body = m.group("body") if m else (RE_BARE.match(ln).group("body") if RE_BARE.match(ln) else None)
-            if body is None:
-                continue
-            checked += 1
-            for v in violations(body, allow_parens=False):
-                errors.append("[%s] %s:%d EN %s: %s" % (v, rel, i, body[:70]))
-            if args.apply:
-                new_body = fix_body(body, allow_parens=False)
-                if new_body != body:
-                    fixed += 1
-                    if m:
-                        out_lines[i - 1] = ln[: m.start("body")] + new_body + ln[m.end("body"):]
-                    else:
-                        bm = RE_BARE.match(ln)
-                        out_lines[i - 1] = ln[: bm.start("body")] + new_body + ln[bm.end("body"):]
-        if args.apply:
-            p.write_text("\n".join(out_lines), encoding="utf-8")
+    # 1) EN: script strings
+    for f in (files if files is not None else sorted(CHAPTERS.rglob("*.rpy"))):
+        rel = f.relative_to(ROOT).as_posix()
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            ex = extract(line)
+            if ex and ex[0] is None and ex[1] and bad(ex[1], allow_parens=False):
+                errors.append((rel, i, "EN", ex[1][:90]))
+            checked += 1 if ex and ex[0] is None and ex[1] else 0
 
-    # RU and JA translations
+    # scope for tl: old texts from selected EN files
+    scope = None
+    if files is not None:
+        scope = set()
+        for f in files:
+            for line in f.read_text(encoding="utf-8").splitlines():
+                ex = extract(line)
+                if ex and ex[0] is None and ex[1]:
+                    scope.add(ex[1])
+
+    # 2) RU/JA: only `new` strings; JA allows parentheses
     for lang, allow_parens in (("russian", False), ("japanese", True)):
-        for p in sorted((TL / lang).glob("*.rpy")):
-            if p.name == "common.rpy":
+        d = TL / lang
+        pending_old = None
+        for f in sorted(d.glob("*.rpy")):
+            if f.name == "common.rpy":
                 continue
-            rel = p.relative_to(ROOT).as_posix()
-            lines = read_text(p).split("\n")
-            out_lines = list(lines)
-            for i, ln in enumerate(lines, 1):
-                m = RE_TL.match(ln)
-                if not m or m.group("kw") != "new":
+            rel = f.relative_to(ROOT).as_posix()
+            lines = f.read_text(encoding="utf-8").splitlines()
+            for i, line in enumerate(lines, 1):
+                ex = extract(line)
+                if not ex:
                     continue
-                checked += 1
-                body = m.group("body")
-                for v in violations(body, allow_parens=allow_parens):
-                    errors.append("[%s] %s:%d %s: %s" % (v, rel, i, lang.upper(), body[:70]))
-                if args.apply and allow_parens is False:
-                    new_body = fix_body(body, allow_parens=False)
-                    if new_body != body:
-                        fixed += 1
-                        out_lines[i - 1] = ln[: m.start("body")] + new_body + ln[m.end("body"):]
-            if args.apply:
-                p.write_text("\n".join(out_lines), encoding="utf-8")
+                kw, body = ex
+                if kw == "old":
+                    pending_old = body
+                    continue
+                if kw == "new":
+                    if scope is not None and (pending_old is None or pending_old not in scope):
+                        pending_old = None
+                        continue
+                    pending_old = None
+                    checked += 1
+                    if bad(body, allow_parens=allow_parens):
+                        errors.append((rel, i, lang.upper(), body[:90]))
 
     REPORT.parent.mkdir(parents=True, exist_ok=True)
-    lines = [
-        "# Формат мыслей", "",
-        "checked=%d errors=%d fixed=%d" % (checked, len(errors), fixed), "",
-    ] + errors
-    REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    safe_print("checked=%d errors=%d fixed=%d report=%s" % (checked, len(errors), fixed, REPORT.relative_to(ROOT)))
+    out = [
+        "# check_thought_format",
+        "",
+        "Проверено строк: %d" % checked,
+        "Ошибок: %d" % len(errors),
+        "",
+    ]
+    for rel, i, lang, body in errors:
+        out.append("- [%s] %s:%d — %s" % (lang, rel, i, body))
+    REPORT.write_text("\n".join(out) + "\n", encoding="utf-8")
+    for ln in out:
+        safe_print(ln)
+    safe_print("report: %s" % REPORT.as_posix())
     return 1 if errors else 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

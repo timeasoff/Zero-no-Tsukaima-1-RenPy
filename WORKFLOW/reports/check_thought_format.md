@@ -1,4 +1,5 @@
-# Формат мыслей
+# check_thought_format
 
-checked=53362 errors=0
+Проверено строк: 53368
+Ошибок: 0
 

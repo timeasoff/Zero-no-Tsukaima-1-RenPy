@@ -74,7 +74,7 @@ PHASES = [
     ("typography_en", "Типографика EN", "check_typography.py --lang en", "target"),
     ("ellipsis", "Многоточие EN", "fix_en_ellipsis.py", "target"),
     ("thought_format", "Формат мыслей", "check_thought_format.py", "target"),
-    ("duplicate_translations", "Дубли переводов", "check_duplicate_translations.py", "target"),
+    ("duplicate_translations", "Дубли переводов", "check_duplicate_translations.py", "project"),
     ("placeholders", "Заглушки", "check_placeholders.py", "target"),
     ("assets", "Ассеты", "check_assets.py", "target"),
     ("voice", "Озвучка", "check_voice_transcriptions.py", "target"),

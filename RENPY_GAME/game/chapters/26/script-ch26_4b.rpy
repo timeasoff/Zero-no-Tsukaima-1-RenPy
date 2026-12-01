@@ -74,7 +74,7 @@ label ch26_4b_scene_967:
     k "Well, I understand, but…… But it's better that you think about it yourself.{#ch26_4b_k_007}"
 
     # タバサ：……。
-    t "…{#dupmerge_0017}"
+    t "……{#dupmerge_0017}"
 
     # キュルケ：それにしても、あたしったら間の悪いこと
     voice "ch26_4b_k_008"
@@ -93,7 +93,7 @@ label ch26_4b_scene_967:
     k "Even though darling had been nursing you this whole time……{#ch26_4b_k_010}"
 
     # タバサ：……。
-    t "…{#dupmerge_0018}"
+    t "……{#dupmerge_0018}"
 
     # キュルケ：あはは、そんなに怒らないでよ。  [voice 3555]
     voice "ch26_4b_k_011"
@@ -123,7 +123,7 @@ label ch26_4b_scene_967:
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+618, level=160, dir=1C]
     # タバサ：……。
-    t "…{#dupmerge_0019}"
+    t "……{#dupmerge_0019}"
 
     # サイト：良かったぁ……。
     voice "ch26_4b_s_002"
