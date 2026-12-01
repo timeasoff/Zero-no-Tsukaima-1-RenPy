@@ -54,6 +54,11 @@ default zero_tundele = 127
 default zero_tundele_count = 0
 default zero_tun_event = [0, 0, 0, 0, 0, 0]
 default zero_dele_event = [0, 0, 0, 0, 0, 0]
+# Флаг «extra-сцена показана». Выставляется tndl_call_extra() ДО renpy.call(),
+# потому что renpy.call() прерывает текущий Python-блок: присваивание
+# `$ tndl_shown = tndl_call_extra(...)` в вызывающем сценарии не успевает
+# выполниться и после возврата из extra-сцены даёт NameError.
+default tndl_shown = False
 
 # Словарь данных персонажей для системы симпатии
 init python:
@@ -694,7 +699,14 @@ init python:
         return "sp91_scene_" + str(scene_id)
 
     def tndl_call_extra(is_tun, events, counter_kind="count"):
-        """Выбрать слот и показать extra-сцену; вернуть True, если показана."""
+        """Выбрать слот и показать extra-сцену; вернуть True, если показана.
+
+        ВАЖНО: renpy.call() переключает контекст через исключение, поэтому
+        `$ tndl_shown = tndl_call_extra(...)` в вызывающем сценарии НЕ успевает
+        выполнить присваивание. Флаг выставляется здесь, до вызова сцены, — после её
+        `return` вызывающий код читает уже установленное значение.
+        """
+        store.tndl_shown = False
         slot = tndl_pick(events)
         if slot is None:
             return False
@@ -705,6 +717,7 @@ init python:
         else:
             store.zero_dele_event[slot] += 1
         store.zero_tundele_count += 1
+        store.tndl_shown = True
         renpy.call(label)
         return True
 

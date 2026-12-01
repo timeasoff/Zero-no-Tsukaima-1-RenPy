@@ -11,20 +11,20 @@ label ch2_6:
     # ==== SCENE 125 ====
     $ fade_fx("ha_sick_3", type="cg", new_music="t19")
     voice "ch2.6_s_001"
-    s "Phew..."
+    s "Phew…{#ellip_012_b}"
     voice "ch2.6_ha_001"
-    ha "Hiraga-kun... Louise isn't back yet, is she?"
+    ha "Hiraga-kun… Louise isn't back yet, is she?"
     voice "ch2.6_s_002"
-    s "...No."
+    s "…No."
     voice "ch2.6_ha_002"
     ha "Worried?"
     voice "ch2.6_s_003"
-    s "...A little, yeah."
-    th "Where did those two go? Louise I'd expect, but for Siesta to be gone too..."
-    th "Should I go look for them again? Maybe I'll swing by outside this time..."
+    s "…A little, yeah."
+    th "Where did those two go? Louise I'd expect, but for Siesta to be gone too…"
+    th "Should I go look for them again? Maybe I'll swing by outside this time…"
     stop music fadeout 1.0
     call open_door("left", "louise_room_night") from _call_open_door_9
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     $ show_sprites(("l 1 happy", "si 1 happy"))
     voice "ch2.6_l_001"
     l "We just got back."
@@ -35,12 +35,12 @@ label ch2_6:
     s "Louise! Siesta!"
     $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch2.6_l_002"
-    l "Goodness, look at that shocked face..."
+    l "Goodness, look at that shocked face…"
     $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch2.6_s_005"
-    s "You... You were so late, you had me worried sick, you know?"
+    s "You… You were so late, you had me worried sick, you know?"
     voice "ch2.6_l_003"
-    l "Worried...? Okay, so I was a little late getting back, but it's not even midnight yet."
+    l "Worried…? Okay, so I was a little late getting back, but it's not even midnight yet."
     $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch2.6_s_006"
     s "You've forgotten what happened this afternoon, haven't you? There's no guarantee those bastards won't come again!"
@@ -53,14 +53,14 @@ label ch2_6:
     voice "ch2.6_si_003"
     si "Miss Vallière and I were talking for a while."
     voice "ch2.6_s_008"
-    s "Talking? About what, exactly..."
+    s "Talking? About what, exactly…"
     $ show_sprites(("si 4", "s 3 sad"))
     voice "ch2.6_si_004"
     si "It's a ladies' conversation, so naturally it's a secret from you, Saito-san."
     $ show_sprites(("si 4", "s 1 shy"))
     voice "ch2.6_s_009"
     s "O-oh, is that so."
-    th "An important talk between women...? That has a rather thrilling ring to it."
+    th "An important talk between women…? That has a rather thrilling ring to it."
     $ show_sprites(("l 3 sad", "s 1 shy"))
     voice "ch2.6_l_004"
     l "I owe Haruna an apology."
@@ -71,20 +71,20 @@ label ch2_6:
     voice "ch2.6_l_005"
     l "Suddenly there were more people in the room, and I got all irritable because I couldn't settle down. I'm sorry."
     voice "ch2.6_ha_003"
-    ha "Y-yes... n-no..."
+    ha "Y-yes… n-no…"
     voice "ch2.6_l_006"
     l "Don't worry about what I said earlier. Make yourself at home tomorrow too."
     voice "ch2.6_ha_004"
-    ha "Yes... Thank you very much."
+    ha "Yes… Thank you very much."
     $ fade_fx("louise_room_night", sprites=("s 3 sad",))
-    th "Louise suddenly started being nice out of nowhere... Which somehow creeps me out — no, downright scares me."
+    th "Louise suddenly started being nice out of nowhere… Which somehow creeps me out — no, downright scares me."
     voice "ch2.6_s_011"
     s "Hey, Siesta."
     $ show_sprites(("si 1", "s 3 sad"))
     voice "ch2.6_si_005"
     si "Yes?{#ch2.6_si_005}"
     voice "ch2.6_s_012"
-    s "So..."
+    s "So…"
     menu:
         "Did something happen to Louise?{#ch2.6_m125a}":
             # ==== SCENE 126 ====
@@ -95,7 +95,7 @@ label ch2_6:
             si "Something like what?"
             $ show_sprites(("si 1 sad", "s 3 happy"))
             voice "ch2.6_s_014"
-            s "Well... I hope I'm wrong, but her suddenly being so nice just feels off somehow."
+            s "Well… I hope I'm wrong, but her suddenly being so nice just feels off somehow."
             $ show_sprites(("si 1", "s 3 happy"))
             voice "ch2.6_si_007"
             si "Is that so? Nothing in particular."
@@ -125,7 +125,7 @@ label ch2_6:
             voice "ch2.6_si_010"
             si "So, I can't tell you any more than that."
             voice "ch2.6_s_019"
-            s "Hmm... I guess there's nothing I can do."
+            s "Hmm… I guess there's nothing I can do."
             jump ch2_6_night
         "Could you take the dishes back?":
             # ==== SCENE 128 ====
@@ -148,8 +148,8 @@ label ch2_6:
 label ch2_6_night:
     # ==== SCENE 129 ====
     $ show_sprites(("l 3 happy",))
-    th "Still, rather than being in a good mood, she just seems... gracious."
-    th "If she's going to get along with Haruna, I couldn't ask for more, but..."
+    th "Still, rather than being in a good mood, she just seems… gracious."
+    th "If she's going to get along with Haruna, I couldn't ask for more, but…"
     th "I just hope nothing else strange happens."
     stop music fadeout 1.0
     jump ch2_6_cabinet
@@ -173,31 +173,31 @@ label ch2_6_cabinet:
     voice "ch2.6_c_004"
     c "The destructive power, the blast radius — everything is different. I'd say it's unmistakably military."
     voice "ch2.6_o_004"
-    o "...Hmm. Are you certain?"
+    o "…Hmm. Are you certain?"
     $ show_sprites(("c 1 angry", "o 1 sad"))
     voice "ch2.6_c_005"
     c "Yes, I'm certain."
     $ show_sprites(("c 1 angry", "o 1 angry"))
     voice "ch2.6_o_005"
-    o "You mean to say... that a country — or an army — is behind this incident?"
+    o "You mean to say… that a country — or an army — is behind this incident?"
     $ show_sprites(("c 1 sad", "o 1 angry"))
     voice "ch2.6_c_006"
-    c "No, I can't say that for certain yet..."
+    c "No, I can't say that for certain yet…"
     $ show_sprites(("c 1", "o 1 angry"))
     voice "ch2.6_c_007"
-    c "But if we deduce the bomb's structure and compare it with the bomb technology of every country, including our own..."
+    c "But if we deduce the bomb's structure and compare it with the bomb technology of every country, including our own…"
     $ show_sprites(("c 1", "o 1"))
     voice "ch2.6_o_006"
     o "Then we can narrow down which country the culprit is from — or which organization they belong to."
     voice "ch2.6_c_008"
-    c "Yes. It will take some time, but..."
+    c "Yes. It will take some time, but…"
     voice "ch2.6_o_007"
     o "Understood. I'm counting on you."
     voice "ch2.6_o_008"
     o "If we had the time, I'd have you dig into this at leisure — but that isn't possible."
     $ show_sprites(("c 1 sad", "o 1"))
     voice "ch2.6_c_009"
-    c "But... what in the world is going on?"
+    c "But… what in the world is going on?"
     voice "ch2.6_c_010"
     c "Between that war with the Reconquista army the other day, everything has become so unsettled."
     $ show_sprites(("c 1 sad", "o 1 angry"))
@@ -208,15 +208,15 @@ label ch2_6_cabinet:
     c "R-right. I'll get on with the investigation at once."
     $ show_sprites(("o 1",))
     voice "ch2.6_o_010"
-    o "I only hope this doesn't blow up any further... For now, all we can do is pray."
+    o "I only hope this doesn't blow up any further… For now, all we can do is pray."
     stop music fadeout 1.0
     jump ch2_6_morning
 label ch2_6_morning:
     # ==== SCENE 131 ====
     $ fade_fx("sky", new_music="t4", type="cg")
-    th "Ugh, good grief... It's morning already?"
-    th "I feel like all I've done lately is get tired..."
-    th "Well then... what should I do now? Maybe I'll invite someone and go somewhere."
+    th "Ugh, good grief… It's morning already?"
+    th "I feel like all I've done lately is get tired…"
+    th "Well then… what should I do now? Maybe I'll invite someone and go somewhere."
     stop music fadeout 1.0
 
     # Дэре/тундэре-событие вместо даты — как date() в SCENE_0003.txt:2551-2585:
@@ -276,7 +276,7 @@ label date_louise_ch2_6:
     s "Yeah, you're right. It does feel great."
     $ show_sprites(("s 1 sad",))
     voice "ch2.6_s_027"
-    s "Hang on... huh? Where did she go?"
+    s "Hang on… huh? Where did she go?"
     $ fade_fx("l_milk", type="cg")
     voice "ch2.6_l_010"
     l "Sorry to keep you waiting!"
@@ -289,7 +289,7 @@ label date_louise_ch2_6:
     voice "ch2.6_l_012"
     l "Fufufu. I've just gotten it straight from the ranch — fresh from the cow!"
     voice "ch2.6_s_030"
-    s "Sounds delicious... Wait, do you even like milk that much?"
+    s "Sounds delicious… Wait, do you even like milk that much?"
     voice "ch2.6_l_013"
     l "This is a challenge."
     voice "ch2.6_s_031"
@@ -303,7 +303,7 @@ label date_louise_ch2_6:
     voice "ch2.6_s_033"
     s "Makes you what?"
     voice "ch2.6_l_016"
-    l "...All sorts of things!"
+    l "…All sorts of things!"
     voice "ch2.6_l_017"
     l "True, for a noble like me to drink a cow's milk straight — it's rather unbecoming, I'll admit."
     voice "ch2.6_l_018"
@@ -311,9 +311,9 @@ label date_louise_ch2_6:
     voice "ch2.6_l_019"
     l "In that case! Betting on an old saying is also a path worth taking."
     voice "ch2.6_l_020"
-    l "Fufufufufufufu... Once I drink this, I'll leave Kirche in the dust..."
+    l "Fufufufufufufu… Once I drink this, I'll leave Kirche in the dust…"
     voice "ch2.6_s_034"
-    s "Sigh. Fine, whatever..."
+    s "Sigh. Fine, whatever…"
     menu:
         "Bigger where, exactly?{#ch2.6_m1034a}":
             # ==== SCENE 1035 ====
@@ -321,10 +321,10 @@ label date_louise_ch2_6:
             voice "ch2.6_s_035"
             s "Bigger where, exactly?"
             stop music fadeout 1.0
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             $ show_sprites(("l 6 shy", "s 1 angry"))
             voice "ch2.6_l_021"
-            l "W-where...?"
+            l "W-where…?"
             voice "ch2.6_l_022"
             l "Th-that doesn't matter!"
             $ show_sprites(("l 6 shy", "s 3 happy"))
@@ -342,7 +342,7 @@ label date_louise_ch2_6:
             voice "ch2.6_s_038"
             s "Guh! Ouch! I'm done for—!!"
             voice "ch2.6_l_024"
-            l "Hah, hah, hah..."
+            l "Hah, hah, hah…"
             jump date_louise_ch2_7
         "You don't have to push yourself.{#ch2.6_m1034b}":
             # ==== SCENE 1036 ====
@@ -350,7 +350,7 @@ label date_louise_ch2_6:
             voice "ch2.6_s_039"
             s "You don't have to push yourself, you know."
             stop music fadeout 1.0
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             $ show_sprites(("l 6 angry", "s 3 happy"))
             voice "ch2.6_l_025"
             l "Hah? What do you mean, push myself!"
@@ -363,21 +363,21 @@ label date_louise_ch2_6:
             s "I'm not saying trying is bad — but you're fine just the way you are without overreaching."
             $ show_sprites(("l 6 shy", "s 1"))
             voice "ch2.6_l_026"
-            l "Eh... um, um, Saito?"
+            l "Eh… um, um, Saito?"
             $ update_sympathy(10, char_key="louise")
             $ show_sprites(("l 6 shy", "s 3"))
             voice "ch2.6_s_043"
             s "If you strain yourself and hurt your body, that defeats the whole point, doesn't it? Just take it easy."
             voice "ch2.6_l_027"
-            l "Ah... yeah. I wasn't planning to force myself..."
+            l "Ah… yeah. I wasn't planning to force myself…"
             voice "ch2.6_l_028"
-            l "I mean, um, well... I just wanted to try it, that's all."
+            l "I mean, um, well… I just wanted to try it, that's all."
             voice "ch2.6_l_029"
-            l "And besides, you... I mean, men — they say they like them bigger, don't they?"
+            l "And besides, you… I mean, men — they say they like them bigger, don't they?"
             voice "ch2.6_s_044"
             s "Do they? I think that varies from person to person."
             voice "ch2.6_l_030"
-            l "Eh? But I'm pretty sure you said you like them bigger..."
+            l "Eh? But I'm pretty sure you said you like them bigger…"
             $ show_sprites(("l 6 shy", "s 1 angry"))
             voice "ch2.6_s_045"
             s "Huh? I said that?"
@@ -391,7 +391,7 @@ label date_louise_ch2_6:
             voice "ch2.6_s_046"
             s "Give me some too."
             stop music fadeout 1.0
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             $ show_sprites(("l 6 angry", "s 1 angry"))
             voice "ch2.6_l_032"
             l "Huh?{#ch2.6_l_032}"
@@ -403,7 +403,7 @@ label date_louise_ch2_6:
             l "Wh-why?"
             $ show_sprites(("l 6 sad", "s 3 happy"))
             voice "ch2.6_s_048"
-            s "Well, it just looks fresh and tasty... Is there some other reason?"
+            s "Well, it just looks fresh and tasty… Is there some other reason?"
             $ show_sprites(("l 6 angry", "s 3 happy"))
             voice "ch2.6_l_034"
             l "No."
@@ -414,5 +414,5 @@ label date_louise_ch2_6:
             l "There's none to spare for you. I had to ask the ranchers for this specially, you know."
             $ show_sprites(("l 6 angry", "s 3 sad"))
             voice "ch2.6_s_050"
-            s "Tch... I guess that's how it is."
+            s "Tch… I guess that's how it is."
             jump date_louise_ch2_7

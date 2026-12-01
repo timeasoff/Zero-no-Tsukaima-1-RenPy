@@ -30,7 +30,7 @@ label ch22_1_scene_806:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # シエスタ：サイトさん……。  [voice 14872]
     voice "ch22_si_001"
     si "Saito-san…{#ch22_si_001}"
@@ -86,7 +86,7 @@ label ch22_1_scene_806:
     si "Not at all, Saito-san. I'm glad I could be of help.{#ch22_si_006}"
 
     # サイト：（でも、こうやって誰かに起こしてもらうのって
-    s "(But it's been a while since someone woke me up like this… Kind of nice.){#ch22_s_004}"
+    th "But it's been a while since someone woke me up like this… Kind of nice.{#ch22_s_004}"
 
     # シエスタ：それじゃあサイトさん。
     voice "ch22_si_007"
@@ -115,12 +115,12 @@ label ch22_1_scene_807:
 
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：（いつものように布団を引っぺがしてやるか。
-    s "(I'll just yank the blanket off like usual. Louise won't wake up otherwise.){#ch22_s_006}"
+    th "I'll just yank the blanket off like usual. Louise won't wake up otherwise.{#ch22_s_006}"
 
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：とーりゃーっ！  [voice 12129]
@@ -155,7 +155,7 @@ label ch22_1_scene_808:
 
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+445, level=160, dir=2C]
@@ -222,7 +222,7 @@ label ch22_1_scene_809:
 
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
@@ -275,7 +275,7 @@ label ch22_1_scene_810:
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # [SPRITE   lay1     image=+330, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     hide]
@@ -318,9 +318,9 @@ label ch22_1_scene_811:
     $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # サイト：（そして、朝食の時間……）
-    s "(And then, breakfast time…){#ch22_s_020}"
+    th "And then, breakfast time…{#ch22_s_020}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：さぁ、これで全部です。  [voice 14884]
@@ -366,7 +366,7 @@ label ch22_1_scene_811:
     stop music fadeout 1.0
     play sound sfx_0057
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+712, level=140, dir=2A]
     # キュルケ：さぁ！！
@@ -447,7 +447,7 @@ label ch22_1_scene_812:
     $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     play sound sfx_0039
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：なんだか、おおごとになってしまいましたね。  [voice 14888]
@@ -611,7 +611,7 @@ label ch22_1_scene_813:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -626,7 +626,7 @@ label ch22_1_scene_813:
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ああっ、シエスタ、可愛い……）
-    s "(Ah, Siesta, you're so cute…){#ch22_s_026}"
+    th "Ah, Siesta, you're so cute…{#ch22_s_026}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
@@ -660,7 +660,7 @@ label ch22_1_scene_813:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：痛っぇ～～～～～っ！！
     voice "ch22_s_027"
-    s "Ouch! Who threw that ladle at me!?{#ch22_s_027}"
+    s "Ouch! Who threw that ladle at me!?"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -676,7 +676,7 @@ label ch22_1_scene_814:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -717,7 +717,7 @@ label ch22_1_scene_815:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -767,7 +767,7 @@ label ch22_1_scene_815:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：痛っぇ～～～～～っ！！
     voice "ch22_s_033"
-    s "Ouch! Who threw that ladle at me!?{#ch22_s_033}"
+    s "Ouch! Who threw that ladle at me!?"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -783,7 +783,7 @@ label ch22_1_scene_816:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
@@ -814,7 +814,7 @@ label ch22_1_scene_816:
     c "Yes, I think it's a good influence.{#ch22_c_002}"
 
     # サイト：（これで料理がまともだったら、
-    s "(If the food turns out decent after all, this will be a nice story… I wonder how it'll turn out…){#ch22_s_034}"
+    th "If the food turns out decent after all, this will be a nice story… I wonder how it'll turn out…{#ch22_s_034}"
 
     stop sound
     # [BGM      bgm      stop=1000]

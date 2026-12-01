@@ -30,7 +30,7 @@ label ch28_1_scene_999:
     $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：ちょっと、ダーリン！
     voice "ch28_k_001"
@@ -172,7 +172,7 @@ label ch28_1_scene_999:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # サイト：まったくもう……。
     voice "ch28_s_013"
     s "Honestly… I wonder what everyone's so worried about.{#ch28_s_013}"
@@ -209,7 +209,7 @@ label ch28_1_scene_999:
     t "…{#ch28_t_003}"
 
     # サイト：（あっ、黙ってるけど、
-    s "(Ah—she's silent, but I can tell she's hiding something…){#ch28_s_016}"
+    th "Ah—she's silent, but I can tell she's hiding something…{#ch28_s_016}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：じゃあさ、俺にだけ話してくれない？
@@ -266,7 +266,7 @@ label ch28_1_scene_1000:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+96, level=200]
     $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -292,7 +292,7 @@ label ch28_1_scene_1001:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+96, level=200]
     $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -328,7 +328,7 @@ label ch28_1_scene_1002:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+96, level=200]
     $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -341,7 +341,7 @@ label ch28_1_scene_1002:
     t "…{#ch28_t_011}"
 
     # サイト：（答えてくれない……。
-    s "(She won't answer… And she looks so troubled…){#ch28_s_028}"
+    th "She won't answer… And she looks so troubled…{#ch28_s_028}"
 
     # サイト：えーっと、変なこと聞いてごめん。  [voice 8044]
     voice "ch28_s_029"
@@ -351,7 +351,7 @@ label ch28_1_scene_1002:
     t "…{#ch28_t_012}"
 
     # サイト：（まだ困ってるし……）
-    s "(Still troubled…){#ch28_s_030}"
+    th "Still troubled…{#ch28_s_030}"
 
     # → next scene 1003
     jump ch28_1_scene_1003
@@ -361,7 +361,7 @@ label ch28_1_scene_1003:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+96, level=200]
     $ fade_fx("room_night")
     # サイト：……。  [voice 8045]
@@ -405,7 +405,7 @@ label ch28_1_scene_1003:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     play sound sfx_0057
     play sound sfx_0056
     # キュルケ：どうだった、ダーリン？  [voice 2661]
@@ -504,7 +504,7 @@ label ch28_1_scene_1003:
     play sound sfx_0082
     # タバサ：あっ。  [voice 15195]
     voice "ch28_t_016"
-    t "Ah.{#ch28_t_016}"
+    t "Ah."
 
     # サイト：この声は……タバサ？  [voice 8057]
     voice "ch28_s_043"
@@ -518,13 +518,13 @@ label ch28_1_scene_1003:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # タバサ：……。
     t "…{#ch28_t_017}"
 
     # サイト：どうしたの？  [voice 8058]
     voice "ch28_s_044"
-    s "What's wrong?{#ch28_s_044}"
+    s "What's wrong?"
 
     # タバサ：ケーキ作ってた。
     voice "ch28_t_018"
@@ -536,7 +536,7 @@ label ch28_1_scene_1003:
 
     # タバサ：うん。  [voice 15197]
     voice "ch28_t_019"
-    t "Mm.{#ch28_t_019}"
+    t "Mm."
 
     # サイト：……タバサが作ってるの？  [voice 8060]
     voice "ch28_s_046"
@@ -570,7 +570,7 @@ label ch28_1_scene_1004:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
@@ -581,7 +581,7 @@ label ch28_1_scene_1004:
 
     # タバサ：……うん。  [voice 15200]
     voice "ch28_t_022"
-    t "…Mm.{#ch28_t_022}"
+    t "…Mm."
 
     # サイト：でも、なんでまた急に？  [voice 8064]
     voice "ch28_s_050"
@@ -615,7 +615,7 @@ label ch28_1_scene_1005:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
@@ -628,7 +628,7 @@ label ch28_1_scene_1005:
     $ dissolve_fx("t_cook_2", type="cg")
     # タバサ：……うん。  [voice 15203]
     voice "ch28_t_026"
-    t "…Mm.{#ch28_t_026}"
+    t "…Mm."
 
     # サイト：……えっ、本当に？  [voice 8068]
     voice "ch28_s_054"
@@ -645,7 +645,7 @@ label ch28_1_scene_1006:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+287, level=80]
@@ -695,7 +695,7 @@ label ch28_1_scene_1007:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night")
     # [EVENT_CG event    image=+288, level=80]
@@ -733,7 +733,7 @@ label ch28_1_scene_1007:
 
     # タバサ：うん。  [voice 15211]
     voice "ch28_t_035"
-    t "Mm.{#ch28_t_035}"
+    t "Mm."
 
     # サイト：信じられないなぁ。  [voice 8078]
     voice "ch28_s_064"
@@ -777,10 +777,10 @@ label ch28_1_scene_1007:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（タバサが作ったこのケーキ……。
-    s "(This cake Tabitha made… Word of its taste will spread from the academy kitchen to the town…){#ch28_s_068}"
+    th "This cake Tabitha made… Word of its taste will spread from the academy kitchen to the town…{#ch28_s_068}"
 
     # サイト：（国中に一大ケーキブームを
-    s "(…and spark a cake craze across the country. But that's another story.){#ch28_s_069}"
+    th "…and spark a cake craze across the country. But that's another story.{#ch28_s_069}"
 
     stop sound
     # [BGM      bgm      stop=1000]

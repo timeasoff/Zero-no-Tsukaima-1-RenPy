@@ -15,15 +15,15 @@ label ch17_1_scene_670:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。
-    s "(A few days since the play ended. No leads on the bomb-thrower, only time passing…){#ch17_s_001}"
+    th "A few days since the play ended. No leads on the bomb-thrower, only time passing…{#ch17_s_001}"
 
     # サイト：（一度、みんなそろって魔法学院に
-    s "(We all went back to the academy once, but…){#ch17_s_002}"
+    th "We all went back to the academy once, but…{#ch17_s_002}"
 
     # サイト：（結果らしい結果をだせなかったことと、
-    s "(No real results, and we still don't know who the bomb-thrower is—everyone's on edge…){#ch17_s_003}"
+    th "No real results, and we still don't know who the bomb-thrower is—everyone's on edge…{#ch17_s_003}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -47,7 +47,7 @@ label ch17_1_scene_670:
     $ fade_fx("classroom")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：もう一度言ってみなさいよ、キュルケ？  [voice 6259]
     voice "ch17_l_001"
@@ -73,7 +73,7 @@ label ch17_1_scene_670:
     l "Stop clinging to Saito in the confusion!{#ch17_l_002}"
 
     # サイト：（と、まあこうなってるわけだ。
-    s "(So that's how things stand. Oh well.){#ch17_s_005}"
+    th "So that's how things stand. Oh well.{#ch17_s_005}"
 
     menu:
         "Louise, cut it out{#ch17_1_c_670_1}":
@@ -87,7 +87,7 @@ label ch17_1_scene_671:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+23, level=200]
     $ fade_fx("classroom")
     # [SPRITE   lay1     x=-96, y=0]
@@ -119,7 +119,7 @@ label ch17_1_scene_672:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+23, level=200]
     $ fade_fx("classroom")
     # [SPRITE   lay1     hide]
@@ -147,7 +147,7 @@ label ch17_1_scene_673:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+23, level=200]
     $ fade_fx("classroom")
     # [SPRITE   lay1     hide]
@@ -179,7 +179,7 @@ label ch17_1_scene_674:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+23, level=200]
     $ fade_fx("classroom")
     # [SPRITE   lay5     hide]
@@ -238,13 +238,13 @@ label ch17_1_scene_674:
 
     # ルイズ：なんですってぇ！？  [voice 6268]
     voice "ch17_l_010"
-    l "What was that!?{#ch17_l_010}"
+    l "What was that!?"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（このままいたら、俺は間違いなく２人の戦いに
-    s "(If I stay, I'll definitely get dragged into their fight…){#ch17_s_013}"
+    th "If I stay, I'll definitely get dragged into their fight…{#ch17_s_013}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：あ、俺、ゼロ戦のことで、コルベール先生に
@@ -278,13 +278,13 @@ label ch17_1_scene_674:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # サイト：（ふぅ……。
-    s "(Phew… I wasn't actually called by Colbert-sen…){#ch17_s_015}"
+    th "Phew… I wasn't actually called by Colbert-sen…{#ch17_s_015}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ほとぼりが冷めるまで、
-    s "(I'll ask him to hide me until things cool down…){#ch17_s_016}"
+    th "I'll ask him to hide me until things cool down…{#ch17_s_016}"
 
     play sound sfx_0082
     play sound sfx_0057
@@ -368,13 +368,13 @@ label ch17_1_scene_674:
     s "Not at all…{#ch17_s_022}"
 
     # サイト：（考えてみれば、コルベール先生と、
-    s "(Come to think of it, I've known Colbert-sen since I found the Zero Fighter…){#ch17_s_023}"
+    th "Come to think of it, I've known Colbert-sen since I found the Zero Fighter…{#ch17_s_023}"
 
     # サイト：（もともとはルイズの先生って立場から
-    s "(At first he seemed interested in me as Louise's teacher…){#ch17_s_024}"
+    th "At first he seemed interested in me as Louise's teacher…{#ch17_s_024}"
 
     # サイト：（ゼロ戦を飛ばすっていう一緒の目的を
-    s "(Ever since we shared the goal of flying the Zero Fighter, he's become my teacher too…){#ch17_s_025}"
+    th "Ever since we shared the goal of flying the Zero Fighter, he's become my teacher too…{#ch17_s_025}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
@@ -429,7 +429,7 @@ label ch17_1_scene_674:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # ルイズ：姫さまが、わたし達に？  [voice 6270]
     voice "ch17_l_012"
     l "The Princess wants to see us?{#ch17_l_012}"
@@ -463,7 +463,7 @@ label ch17_1_scene_675:
     $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：女王陛下、ラ・ヴァリエール公爵家三女、
     voice "ch17_soldier_001"
@@ -554,7 +554,7 @@ label ch17_1_scene_675:
     $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # アンリエッタ：ありがとう。
     voice "ch17_h_004"
     h "Thank you. About the bombings occurring around the capital lately…{#ch17_h_004}"
@@ -671,7 +671,7 @@ label ch17_1_scene_675:
 label ch17_1_scene_676:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+259, level=80]
     $ dissolve_fx("s_h_lie", type="cg")
     # [SPRITE   lay1     hide]
@@ -716,7 +716,7 @@ label ch17_1_scene_676:
 label ch17_1_scene_677:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+259, level=80]
     $ dissolve_fx("s_h_lie", type="cg")
     # [SPRITE   lay8     hide]
@@ -751,7 +751,7 @@ label ch17_1_scene_677:
 label ch17_1_scene_678:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+259, level=80]
     $ dissolve_fx("s_h_lie", type="cg")
     # [SPRITE   lay8     hide]
@@ -792,7 +792,7 @@ label ch17_1_scene_679:
 
     # [SPRITE   lay8     image=+803, level=154, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # アンリエッタ：おそらくですが、これを機会に、
@@ -866,7 +866,7 @@ label ch17_1_scene_680:
     $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # 将校：爆破事件の犯人が、城を狙ってきたのか？  [voice 4309]
     voice "ch17_commander_012"
     commander "Has the bomber come for the castle?{#ch17_commander_012}"
@@ -917,7 +917,7 @@ label ch17_1_scene_680:
 
     # 将校：はっ！  [voice 4312]
     voice "ch17_commander_015"
-    commander "Yes!{#ch17_commander_015}"
+    commander "Yes!"
 
     # アンリエッタ：また、砲台付近の住民を急ぎ避難させなさい！
     voice "ch17_h_022"
@@ -925,10 +925,10 @@ label ch17_1_scene_680:
 
     # 将校：はっ！  [voice 4313]
     voice "ch17_commander_016"
-    commander "Yes!{#ch17_commander_016}"
+    commander "Yes!"
 
     # サイト：（将校達がどんどん部屋を出て行くな。
-    s "(The officers are leaving one by one. Should we go too…?){#ch17_s_043}"
+    th "The officers are leaving one by one. Should we go too…?{#ch17_s_043}"
 
     # ルイズ：……。  [voice 6286]
     voice "ch17_l_028"
@@ -945,7 +945,7 @@ label ch17_1_scene_680:
 label ch17_1_scene_681:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+135, level=80]
     $ dissolve_fx("h_palace", type="cg")
     # [SPRITE   lay8     hide]
@@ -974,7 +974,7 @@ label ch17_1_scene_681:
 label ch17_1_scene_682:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+135, level=80]
     $ dissolve_fx("h_palace", type="cg")
     # [SPRITE   lay8     hide]
@@ -1007,7 +1007,7 @@ label ch17_1_scene_682:
 label ch17_1_scene_683:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+135, level=80]
     $ dissolve_fx("h_palace", type="cg")
     # [SPRITE   lay8     hide]

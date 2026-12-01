@@ -37,7 +37,7 @@ label hallway_ch2_4:
 
     $ show_sprites(("l 3 sad", "s 4"))
     voice "ch2.5_l_004"
-    l "I understand that, but... then at least consult me first. I'd worry about where you went, you know?"
+    l "I understand that, but… then at least consult me first. I'd worry about where you went, you know?"
 
     $ show_sprites(("l 3", "s 4 sad"))
     voice "ch2.5_s_005"
@@ -64,7 +64,7 @@ label hallway_ch2_4:
 
     $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch2.5_s_007"
-    s "Louise..."
+    s "Louise…"
 
     menu:
         "I know.{#ch2.5_m1256a}":
@@ -84,7 +84,7 @@ label hallway_ch2_4:
 
             $ show_sprites(("l 1 shy", "s 2"))
             voice "ch2.5_l_009"
-            l "Sa... Saito?"
+            l "Sa… Saito?"
 
             $ show_sprites(("l 1 shy", "s 4"))
             voice "ch2.5_s_010"
@@ -101,7 +101,7 @@ label hallway_ch2_4:
             s "Don't worry about that."
 
             voice "ch2.5_l_011"
-            l "...You say that awfully casually."
+            l "…You say that awfully casually."
 
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
@@ -116,7 +116,7 @@ label hallway_ch2_4:
 
             $ show_sprites(("l 1", "s 4"))
             voice "ch2.5_l_012"
-            l "Yeah... that's right. That's true."
+            l "Yeah… that's right. That's true."
 
         "Someday you'll be able to tell.{#ch2.5_m1256c}":
             # ==== SCENE 1259 ====
@@ -125,17 +125,17 @@ label hallway_ch2_4:
             s "Someday, the day will come when you can tell."
 
             voice "ch2.5_l_013"
-            l "Eh...?"
+            l "Eh…?"
 
             $ show_sprites(("l 1 sad", "s 2"))
             voice "ch2.5_s_015"
-            s "Right now, you're the only 'Void' user in this country, so..."
+            s "Right now, you're the only 'Void' user in this country, so…"
 
             voice "ch2.5_s_016"
             s "If that were known, you might be taken advantage of for ill, so you have to keep it secret, right?"
 
             voice "ch2.5_l_014"
-            l "Y-yes. Her Highness said that, but..."
+            l "Y-yes. Her Highness said that, but…"
 
             $ show_sprites(("l 1 sad", "s 4"))
             voice "ch2.5_s_017"
@@ -149,7 +149,7 @@ label hallway_ch2_4:
             s "Then what you should do is hone your magic and grow strong. If you can serve Her Highness, everything's OK."
 
             voice "ch2.5_l_016"
-            l "...Hearing you talk, the world seems awfully simple."
+            l "…Hearing you talk, the world seems awfully simple."
 
             $ show_sprites(("l 1", "s 4 sad"))
             voice "ch2.5_s_019"
@@ -179,7 +179,7 @@ label kitchen_ch2_4:
     $ fade_fx("kitchen_evening", new_music="t6", sprites=("s 2",))
 
     voice "ch2.5_s_022"
-    s "Looks like there's nothing particularly wrong here..."
+    s "Looks like there's nothing particularly wrong here…"
 
     $ show_sprites(("si 1", "s 2"))
     voice "ch2.5_si_001"
@@ -202,13 +202,13 @@ label kitchen_ch2_4:
     si "Earlier, there was a loud explosion outside, wasn't there?"
 
     voice "ch2.5_si_004"
-    si "Then the academy teachers said, 'Commoners are not to go outside'..."
+    si "Then the academy teachers said, 'Commoners are not to go outside'…"
 
     voice "ch2.5_si_005"
     si "So I had no idea what happened outside."
 
     voice "ch2.5_si_006"
-    si "I was so worried, thinking what if something happened to you, Saito-san..."
+    si "I was so worried, thinking what if something happened to you, Saito-san…"
 
     $ show_sprites(("si 4 sad", "s 4 sad"))
     voice "ch2.5_s_025"
@@ -219,14 +219,14 @@ label kitchen_ch2_4:
     si "Is that so. Saito-san, you really are dependable."
 
     voice "ch2.5_s_026"
-    s "I-is that so? Ahaha..."
+    s "I-is that so? Ahaha…"
 
     $ show_sprites(("si 1", "s 4 sad"))
     voice "ch2.5_si_008"
     si "But what on earth happened?"
 
     voice "ch2.5_s_027"
-    s "Ah, that's..."
+    s "Ah, that's…"
 
     menu:
         "A suspicious person infiltrated.{#ch2.5_m1261a}":
@@ -261,11 +261,11 @@ label kitchen_ch2_4:
 
             $ show_sprites(("si 4 shy", "s 2"))
             voice "ch2.5_si_012"
-            si "No, that IS a big deal. And yet you don't boast about it... You're so humble, Saito-san."
+            si "No, that IS a big deal. And yet you don't boast about it… You're so humble, Saito-san."
 
             $ show_sprites(("si 4 shy", "s 4 happy"))
             voice "ch2.5_s_033"
-            s "Ah, no, hahaha..."
+            s "Ah, no, hahaha…"
 
             th "If I get praised so openly, I'll get embarrassed."
 
@@ -312,7 +312,7 @@ label kitchen_ch2_4:
 
             $ show_sprites(("si 4 happy", "s 4"))
             voice "ch2.5_si_018"
-            si "Ufufu... Saito-san, you're so kind."
+            si "Ufufu… Saito-san, you're so kind."
 
             $ update_sympathy(10, char_key="siesta")
 
@@ -332,7 +332,7 @@ label kitchen_ch2_4:
             $ tndl(30)
 
             voice "ch2.5_s_042"
-            s "I know a huge explosion happened outside, but unfortunately I didn't see what actually happened..."
+            s "I know a huge explosion happened outside, but unfortunately I didn't see what actually happened…"
 
             voice "ch2.5_si_020"
             si "Is that so. I wonder what on earth happened."

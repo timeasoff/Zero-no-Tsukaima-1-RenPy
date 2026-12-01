@@ -90,7 +90,7 @@ label ch4_4_247:
     # [TRANS 1000][SE se1 +37 loop — SE не портируется])
     # → карточка-титул по прецеденту ch0/ch1 (монтаж сворачивается в
     # overlay_screen; подзаголовок серии в текст карты не переносится)
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     $ fade_fx("town_square")
 
     call overlay_screen("town_square", "Tristania") from _call_overlay_screen_10
@@ -347,13 +347,13 @@ label ch4_4_map:
     #   как в ch4_2_map / составах ch4_2b.
     $ choices = []
     if "store" not in ch4_4_visited:
-        $ choices.append({"char": "haruna", "text": "Main Street{#ch4.4_m1367}", "target": "date_haruna_ch4_4"})
+        $ choices.append({"char": "haruna", "text": "Main Street", "target": "date_haruna_ch4_4"})
     if "apothecary" not in ch4_4_visited:
-        $ choices.append({"char": "louise", "text": "Main Street{#ch4.4_m1372}", "target": "date_louise_ch4_4"})
+        $ choices.append({"char": "louise", "text": "Main Street", "target": "date_louise_ch4_4"})
     if "stroll" not in ch4_4_visited:
-        $ choices.append({"char": "siesta", "text": "Main Street{#ch4.4_m1377}", "target": "date_siesta_ch4_4"})
+        $ choices.append({"char": "siesta", "text": "Main Street", "target": "date_siesta_ch4_4"})
     if "street" not in ch4_4_visited:
-        $ choices.append({"text": "Main Street{#ch4.4_m1382}", "target": "date_street_ch4_4"})
+        $ choices.append({"text": "Main Street", "target": "date_street_ch4_4"})
     $ choices.append({"text": "Leave{#ch4.4_leave}", "target": "ch4_4_leave"})
     $ sprite_choice(choices)
     jump ch4_4_map
@@ -539,13 +539,13 @@ label ch4_4_haruna_1369:
     $ tndl(-30)
 
     voice "ch4.4_mer_008"
-    merchant "There you go.{#ch4.4_x3949}"
+    merchant "There you go."
 
     # [lay7 +962 (ha 2) — re-assert]
     voice "ch4.4_ha_025"
-    ha "Thank you, Hiraga-kun. Well then, let's try it.{#ch4.4_x1929}"
+    ha "Thank you, Hiraga-kun. Well then, let's try it."
 
-    th "What would it taste like, I wonder…{#ch4.4_m2}"
+    th "What would it taste like, I wonder…"
 
     # [lay7 +964 (ha 2 happy) 1B]
     $ show_sprites(("ha 2 happy", "s 2"))
@@ -557,13 +557,13 @@ label ch4_4_haruna_1369:
     $ show_sprites(("ha 2 happy", "s 4"))
 
     voice "ch4.4_s_020"
-    s "Whoa, it is. It's nothing at all like I imagined.{#ch4.4_x9846}"
+    s "Whoa, it is. It's nothing at all like I imagined."
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("ha 2", "s 4"))
 
     voice "ch4.4_ha_027"
-    ha "Yes, it's strange, isn't it…{#ch4.4_x1931}"
+    ha "Yes, it's strange, isn't it…"
 
     # → next scene 1371
     jump ch4_4_haruna_1371
@@ -577,13 +577,13 @@ label ch4_4_haruna_1370:
     $ tndl(-30)
 
     voice "ch4.4_mer_009"
-    merchant "There you go.{#ch4.4_x3950}"
+    merchant "There you go."
 
     # [lay7 +962 (ha 2) — re-assert]
     voice "ch4.4_ha_028"
-    ha "Thank you, Hiraga-kun. Well then, let's try it.{#ch4.4_x1932}"
+    ha "Thank you, Hiraga-kun. Well then, let's try it."
 
-    th "What would it taste like, I wonder…{#ch4.4_m3}"
+    th "What would it taste like, I wonder…"
 
     # [lay7 +964 (ha 2 happy) 1B]
     $ show_sprites(("ha 2 happy", "s 2"))
@@ -595,13 +595,13 @@ label ch4_4_haruna_1370:
     $ show_sprites(("ha 2 happy", "s 4"))
 
     voice "ch4.4_s_022"
-    s "Whoa, it is. It's nothing at all like I imagined.{#ch4.4_x9848}"
+    s "Whoa, it is. It's nothing at all like I imagined."
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("ha 2", "s 4"))
 
     voice "ch4.4_ha_030"
-    ha "Yes, it's strange, isn't it…{#ch4.4_x1934}"
+    ha "Yes, it's strange, isn't it…"
 
     # → next scene 1371
     jump ch4_4_haruna_1371
@@ -1138,7 +1138,7 @@ label date_street_ch4_4:
     th "Looks like there's no one around here."
 
     voice "ch4.4_s_046"
-    s "……{#ch4.4_x9872}"
+    s "……"
 
     th "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
 

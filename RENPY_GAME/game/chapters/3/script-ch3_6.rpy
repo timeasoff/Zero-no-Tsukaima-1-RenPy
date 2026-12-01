@@ -114,7 +114,7 @@ label ch3_6:
             $ show_sprites(("s 1 sad", "k 4"))
 
             voice "ch3.6_k_004"
-            k "Well, you see…"
+            k "Well, you see…{#ellip_015_b}"
 
             jump ch3_6_187
 

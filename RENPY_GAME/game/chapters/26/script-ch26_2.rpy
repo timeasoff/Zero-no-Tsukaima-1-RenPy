@@ -10,7 +10,7 @@ label ch26_2_scene_944:
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     hide]
@@ -69,7 +69,7 @@ label ch26_2_scene_945:
     $ fade_fx("town")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay15    image=+1114, level=159, dir=1A]
     # [SPRITE   lay1     level=154]
@@ -92,7 +92,7 @@ label ch26_2_scene_945:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # null：………。
-    th "… … …{#ch26_th_003}"
+    th "… … …"
 
     # [BG       stage    hide]
     # [BG       stage    image=+35, level=200]
@@ -130,11 +130,11 @@ label ch26_2_scene_945:
     # [SPRITE   lay1     image=+302, level=153, dir=1A]
     # [SPRITE   lay5     image=+396, level=154, dir=1A]
     # サイト：（分かってはいたけど、反応が微妙だな）
-    s "(I knew it, but their reaction is lukewarm…){#ch26_s_061}"
+    th "I knew it, but their reaction is lukewarm…{#ch26_s_061}"
 
     # ルイズ：（仕方ないわ。
     voice "ch26_l_034"
-    l "(It can't be helped. Let's behave ourselves here.){#ch26_l_034}"
+    th "It can't be helped. Let's behave ourselves here.{#ch26_l_034}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -214,9 +214,9 @@ label ch26_2_scene_946:
     $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # サイト：（それからしばらくして、
-    s "(A while later, the princess looked quite tired after ending the meeting.){#ch26_s_062}"
+    th "A while later, the princess looked quite tired after ending the meeting.{#ch26_s_062}"
 
     # [SPRITE   lay8     image=+766, level=160, dir=1A]
     # アンリエッタ：お待たせしてごめんなさいね。  [voice 653]
@@ -309,7 +309,7 @@ label ch26_2_scene_946:
 
     # ルイズ：姫さま……。  [voice 6864]
     voice "ch26_l_042"
-    l "Princess…{#ch26_l_042}"
+    l "Princess…{#dupmerge_0009}"
 
     # サイト：……。  [voice 12575]
     voice "ch26_s_065"
@@ -328,7 +328,7 @@ label ch26_2_scene_947:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
@@ -354,7 +354,7 @@ label ch26_2_scene_948:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
@@ -384,7 +384,7 @@ label ch26_2_scene_948:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ひ、姫さまがそれで良いというなら
     voice "ch26_l_044"
-    l "W-Well, if the Princess says it's fine, then it's fine…{#ch26_l_044}"
+    l "W-Well, if the Princess says it's fine, then it's fine…"
 
     # [SPRITE   lay1     hide]
     # → next scene 950
@@ -395,7 +395,7 @@ label ch26_2_scene_949:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay8     hide]
@@ -430,7 +430,7 @@ label ch26_2_scene_949:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ひ、姫さまがそれで良いというなら
     voice "ch26_l_046"
-    l "W-Well, if the Princess says it's fine, then it's fine…{#ch26_l_046}"
+    l "W-Well, if the Princess says it's fine, then it's fine…"
 
     # [SPRITE   lay1     hide]
     # → next scene 950
@@ -441,7 +441,7 @@ label ch26_2_scene_950:
     # [SPRITE   lay8     image=+766, level=160, dir=1A]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     x=144, y=416]
@@ -521,7 +521,7 @@ label ch26_2_scene_951:
     $ fade_fx("room_bed_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # ルイズ：都の状況は分かったものの、
@@ -536,7 +536,7 @@ label ch26_2_scene_951:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15692]
     voice "ch26_t_020"
-    t "Mm.{#ch26_t_020}"
+    t "Mm."
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：それより、キュルケのほうは
@@ -631,7 +631,7 @@ label ch26_2_scene_951:
 
     # サイト：そうか……。  [voice 12589]
     voice "ch26_s_079"
-    s "I see…{#ch26_s_079}"
+    s "I see…"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：元気出して、ダーリン。
@@ -677,7 +677,7 @@ label ch26_2_scene_951:
     $ fade_fx("theatre_entrance_evening")
     # [TRANS trans("crossfade", 1000)]
     # null：………。
-    th "… … …{#ch26_th_004}"
+    th "… … …"
 
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
@@ -686,7 +686,7 @@ label ch26_2_scene_951:
     $ fade_fx("theatre_inside")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：誰もいないし、何もないっ！
     voice "ch26_k_018"
@@ -742,7 +742,7 @@ label ch26_2_scene_951:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：うーん……。  [voice 12591]
     voice "ch26_s_081"
-    s "Hmm…{#ch26_s_081}"
+    s "Hmm…"
 
     menu:
         "Kirche is right{#ch26_2_c_951_1}":
@@ -757,7 +757,7 @@ label ch26_2_scene_952:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+54, level=200]
     $ fade_fx("theatre_inside")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -786,7 +786,7 @@ label ch26_2_scene_953:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+54, level=200]
     $ fade_fx("theatre_inside")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -816,7 +816,7 @@ label ch26_2_scene_954:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+54, level=200]
     $ fade_fx("theatre_inside")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]

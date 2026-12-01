@@ -242,7 +242,7 @@ label ch5_10_date_kirche:
     s "My love for you was worth that price. If only… just once…{#ch5_10_v8701}"
     $ show_sprites(("k 1", "s 1"))
     voice "ch5.10_s_030"
-    s "I wanted to know what you truly felt.{#ch5_10_v8702}"
+    s "I wanted to know what you truly felt."
     $ show_sprites(("k 3", "s 1"))
     voice "ch5.10_k_012"
     k "Hey? Do you really want to know? Do you want to know how I feel?{#ch5_10_v2806}"

@@ -292,7 +292,7 @@ label ch6_s351:
     s "Did they cause the bombings to lure agents posing as craftsmen into the country?{#ch6_s_018}"
     # JA[13395]: 職人を装う工作員を誘導させるために、 爆破事件を起こした？
     voice "ch6_h_015"
-    h "Yes.{#ch6_h_015}"
+    h "Yes."
     # JA[748]: はい。
     $ tndl(40)  # TNDL events_full L353 (sc 351, ch6_h_015)
     voice "ch6_k_007"
@@ -453,7 +453,7 @@ label ch6_s355:
     h "Um, are you awake?{#ch6_h_026}"
     # JA[759]: あの、起きてますか？
     voice "ch6_s_033"
-    s "Princess?{#ch6_s_033}"
+    s "Princess?"
     # JA[13410]: お姫さま？
     voice "ch6_h_027"
     h "Good, you were already awake.{#ch6_h_027}"
@@ -556,7 +556,7 @@ label ch6_s1430:
     unk "Hm? Oh, all right. You may pass.{#ch6_unk_004}"
     # JA[4221]: ん？ ああ、いや、分かった。 通ってよし。
     voice "ch6_s_047"
-    s "Then, if you will excuse us!{#ch6_s_047}"
+    s "Then, if you will excuse us!"
     # JA[10272]: それじゃ、失礼しますっ！
     jump ch6_s1433
 
@@ -575,7 +575,7 @@ label ch6_s1431:
     unk "The Duke of Vallière's estate? Hmm… In that case, perhaps I will ask at the duke's residence later.{#ch6_unk_006}"
     # JA[4223]: ヴァリエール公爵邸に？ ううむ……。 そういうことなら、後ほど公爵邸に尋ねるか。
     voice "ch6_s_049"
-    s "Then, if you will excuse us!{#ch6_s_049}"
+    s "Then, if you will excuse us!"
     # JA[10274]: それじゃ、失礼しますっ！
     jump ch6_s1433
 
@@ -730,13 +730,13 @@ label ch6_s1439:
     h "If only I could keep following this road and go far away…{#ch6_h_047}"
     # JA[492]: このまま、この道を進んで遠くに行けたら……。
     voice "ch6_s_071"
-    s "Princess?{#ch6_s_071}"
+    s "Princess?"
     # JA[10296]: お姫さま？
     voice "ch6_h_048"
     h "Oh, it is nothing. Just idle chatter.{#ch6_h_048}"
     # JA[493]: いえ、なんでもありません。 ただの戯言です。
     voice "ch6_s_072"
-    s "Princess…{#ch6_s_072}"
+    s "Princess…"
     # JA[10297]: お姫さま……。
     menu:
         "Someday, you will be able to go wherever you wish":
@@ -831,7 +831,7 @@ label ch6_s1444:
     h "Peaceful… Do you really think so?{#ch6_h_059}"
     # JA[504]: 平和……。 そうなのでしょうか。
     voice "ch6_s_083"
-    s "Princess?{#ch6_s_083}"
+    s "Princess?"
     # JA[10309]: お姫さま？
     voice "ch6_h_060"
     h "I can be here like this now, but… if you and Louise had not been there in the last battle…{#ch6_h_060}"
@@ -840,7 +840,7 @@ label ch6_s1444:
     h "The scene would surely have been very different. This peaceful sight exists only because a series of coincidences came together.{#ch6_h_061}"
     # JA[506]: きっともっと違った風景になっていたはずです。 今この平和な光景があるのも、 偶然が重なった結果にすぎないのですわ。
     voice "ch6_s_084"
-    s "Princess…{#ch6_s_084}"
+    s "Princess…"
     # JA[10310]: お姫さま……。
     menu:
         "Even if it was coincidence, isn't it enough that the outcome was good?":

@@ -10,7 +10,7 @@
 
 ## WARNING (305)
 
-- W5 460 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:337: Accuracy
@@ -137,18 +137,18 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:419: Wind Moon Slash
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:424: Wing
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13854: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13860: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13857: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13851: [Move] Tabitha's room{#ch21_th_001}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1194: [[ch26_4 has no choices]]
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13684: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13690: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13687: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13681: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1168: [[ch26_4 has no choices]]
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:77: empty slot
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:168: {size=+14}The translation is not yet complete.{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:171: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
-- W5 460 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:355: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:349: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:337: Accuracy
@@ -275,11 +275,11 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:421: Wind Moon Slash
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:426: Wing
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13854: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13860: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13857: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13851: [Move] Tabitha's room{#ch21_th_001}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1194: [[ch26_4 has no choices]]
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13680: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13686: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13683: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13677: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1168: [[ch26_4 has no choices]]
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:68: empty slot
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:168: {size=+14}The translation is not yet complete.{/size}
@@ -323,5 +323,5 @@
 - voices: refs=15807 ogg=15829 missing=0
 - I1 ch11: strings=439 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1567 rpy=241 strings(strict=18317) tl_old=japanese:18825,russian:18852
+- labels=1567 rpy=243 strings(strict=17762) tl_old=japanese:18270,russian:18297
 

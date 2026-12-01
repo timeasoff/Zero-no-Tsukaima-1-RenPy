@@ -161,7 +161,7 @@ label ch5_4_a:
 
     # ---- 【選択肢】 ----
     menu:
-        "That's not true!{#ch5_4_c1384}":
+        "That's not true!":
             # JA: そんなことはないです！
             # ==== SCENE 1384 ====
             # [if         if(isJump())] — не портируется
@@ -171,7 +171,7 @@ label ch5_4_a:
             $ show_sprites(("w 1 angry"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
-            play music t6 fadein 1.0
+            $ play_bgm("t6", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay2 hide]
@@ -179,7 +179,7 @@ label ch5_4_a:
             # [lay5 +394 → s 1 angry]
             $ show_sprites(("w 1 angry", "s 1 angry"))
             voice "ch5.4_s_001"
-            s "That's not true!{#ch5_4_v9873}"
+            s "That's not true!"
             # JA[9873]: そんなことはないです！
             voice "ch5.4_s_002"
             s "They're the best of companions. I mean, sure, they're spoiled, and some of them are hard to stomach…"
@@ -192,13 +192,13 @@ label ch5_4_a:
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
             voice "ch5.4_si_002"
-            si "Saito-san…{#ch5_4_v14459}"
+            si "Saito-san…"
             $ tndl(30)
             # JA[14459]: サイトさん……。
             # [lay20 +1067 → w 1 sad]
             $ show_sprites(("w 1 sad", "si 2 sad"))
             voice "ch5.4_w_003"
-            w "It seems I insulted your friend. I'm sorry.{#ch5_4_v15868}"
+            w "It seems I insulted your friend. I'm sorry."
             # JA[15868]: きみの友人を侮辱してしまったようだな。 / すまなかった。
             # [lay2 hide]
             $ show_sprites(("w 1 sad"))
@@ -223,7 +223,7 @@ label ch5_4_a:
             $ show_sprites(("w 1 angry"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
-            play music t6 fadein 1.0
+            $ play_bgm("t6", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay2 hide]
@@ -241,14 +241,14 @@ label ch5_4_a:
             # [lay2 +500 → si 2]
             $ show_sprites(("si 2", "s 1"))
             voice "ch5.4_si_003"
-            si "Saito-san…{#ch5_4_v14460}"
+            si "Saito-san…"
             # JA[14460]: サイトさん……。
             # [lay2 hide]
             $ show_sprites(("s 1"))
             # [lay20 +1067 → w 1 sad]
             $ show_sprites(("w 1 sad", "s 1"))
             voice "ch5.4_w_005"
-            w "It seems I insulted your friend. I'm sorry.{#ch5_4_v15870}"
+            w "It seems I insulted your friend. I'm sorry."
             # JA[15870]: きみの友人を侮辱してしまったようだな。 / すまなかった。
         "It's no use telling me that.":
             # JA: 俺に言われても困る！
@@ -260,7 +260,7 @@ label ch5_4_a:
             $ show_sprites(("w 1 angry"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
-            play music t6 fadein 1.0
+            $ play_bgm("t6", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay2 hide]
@@ -285,7 +285,7 @@ label ch5_4_a:
     $ show_sprites(("w 1 sad"))
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("w 1 sad", "s 1 sad"))
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     # [lay20 hide]
@@ -348,7 +348,7 @@ label ch5_4_b:
     th "Oh — Tabitha's here.{#ch5_4_th_007}"
     # JA: （あれ、タバサがいる）
     play sound sfx_0072
-    th "…….{#ch5_4_th_008}"
+    th "……."
     # JA: ……。
     $ update_sympathy(30, char_key="tabitha")
     th "She's even reading a book at a time like this…{#ch5_4_th_009}"
@@ -364,13 +364,13 @@ label ch5_4_b:
             $ show_sprites(None)
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
-            play music t8 fadein 1.0
+            $ play_bgm("t8", fadein=1.0)
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance")
             th "What book could she be reading? L-let me just peek…{#ch5_4_th_010}"
             # JA: （どんな本を読んでるんだろう？ / 　そ、そぉっと覗いてみて……）
             voice "ch5.4_t_001"
-            t "A book on command magic.{#ch5_4_v15452}"
+            t "A book on command magic."
             # JA[15452]: 統率術の本。
             # [lay0 x=-96]
             # [lay5 +394 → s 1 angry]
@@ -386,13 +386,13 @@ label ch5_4_b:
             $ show_sprites(None)
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
-            play music t8 fadein 1.0
+            $ play_bgm("t8", fadein=1.0)
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance")
             th "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}"
             # JA: （読書の邪魔をしたら悪いな……。 / 　こりゃ撤退したほうがいいかな？）
             voice "ch5.4_t_002"
-            t "A book on command magic.{#ch5_4_v15453}"
+            t "A book on command magic."
             # JA[15453]: 統率術の本。
             $ update_sympathy(15, char_key="tabitha")
             $ tndl(-30)
@@ -410,7 +410,7 @@ label ch5_4_b:
             $ show_sprites(None)
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
-            play music t8 fadein 1.0
+            $ play_bgm("t8", fadein=1.0)
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance")
             th "She's reading it with such dedication…{#ch5_4_th_012}"
@@ -422,7 +422,7 @@ label ch5_4_b:
             th "Swallowed. S-slowly…{#ch5_4_th_015}"
             # JA: （ゴクン。 / 　そ、そおっと……）
             voice "ch5.4_t_003"
-            t "A book on command magic.{#ch5_4_v15454}"
+            t "A book on command magic."
             # JA[15454]: 統率術の本。
             $ update_sympathy(-15, char_key="tabitha")
             $ tndl(30)
@@ -441,7 +441,7 @@ label ch5_4_b:
     $ show_sprites(("s 1 angry"))
     # [lay0 +632 → t 5]
     $ show_sprites(("t 5", "s 1 angry"))
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG +50 → theatre_entrance]
     $ fade_fx("theatre_entrance")
     # [lay5 +390 → s 1]
@@ -631,7 +631,7 @@ label ch5_4_c:
             $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
-            play music t9 fadein 1.0
+            $ play_bgm("t9", fadein=1.0)
             # [BG +58 → town_square]
             $ fade_fx("town_square")
             # [lay19 x=304]
@@ -678,7 +678,7 @@ label ch5_4_c:
             $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
-            play music t9 fadein 1.0
+            $ play_bgm("t9", fadein=1.0)
             # [BG +58 → town_square]
             $ fade_fx("town_square")
             # [lay5 +390 → s 1]
@@ -708,7 +708,7 @@ label ch5_4_c:
             $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
-            play music t9 fadein 1.0
+            $ play_bgm("t9", fadein=1.0)
             # [BG +58 → town_square]
             $ fade_fx("town_square")
             # [lay5 +390 → s 1]
@@ -743,7 +743,7 @@ label ch5_4_c:
     $ show_sprites(("ha 2 sad"))
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("ha 2 sad", "s 3 sad"))
-    play music t9 fadein 1.0
+    $ play_bgm("t9", fadein=1.0)
     # [BG +58 → town_square]
     $ fade_fx("town_square")
     # [lay7 hide]
@@ -845,7 +845,7 @@ label ch5_4_d:
             $ show_sprites(("s 3 sad"))
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
-            play music t7 fadein 1.0
+            $ play_bgm("t7", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay5 +427 → s 3 angry]
@@ -874,7 +874,7 @@ label ch5_4_d:
             $ show_sprites(("s 3 sad"))
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
-            play music t7 fadein 1.0
+            $ play_bgm("t7", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay5 +429 → s 3 sad]
@@ -913,7 +913,7 @@ label ch5_4_d:
             $ show_sprites(("s 3 sad"))
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
-            play music t7 fadein 1.0
+            $ play_bgm("t7", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay5 +429 → s 3 sad]
@@ -946,7 +946,7 @@ label ch5_4_d:
     $ show_sprites(("s 3 angry"))
     # [lay6 +689 → k 2 happy]
     $ show_sprites(("k 2 happy", "s 3 angry"))
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG +41 → room_bed]
     $ fade_fx("room_bed")
     # [lay6 +687 → k 2]
@@ -1045,7 +1045,7 @@ label ch5_4_e:
             $ show_sprites(("s 1 sad"))
             # [lay4 +570 → g 2 angry]
             $ show_sprites(("g 2 angry", "s 1 sad"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +38 → town]
             $ fade_fx("town")
             # [lay5 +390 → s 1]
@@ -1098,7 +1098,7 @@ label ch5_4_e:
             $ show_sprites(("s 1 sad"))
             # [lay4 +570 → g 2 angry]
             $ show_sprites(("g 2 angry", "s 1 sad"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +38 → town]
             $ fade_fx("town")
             # [lay5 +390 → s 1]
@@ -1130,7 +1130,7 @@ label ch5_4_e:
             voice "ch5.4_s_049"
             s "W-well, that matters more!"
             # JA[9921]: そ、そんなことよりも！
-        "It's always like that, isn't it?{#ch5_4_c1406}":
+        "It's always like that, isn't it?":
             # JA: いつものことだろ？
             # ==== SCENE 1406 ====
             # [if         if(isJump())] — не портируется
@@ -1140,12 +1140,12 @@ label ch5_4_e:
             $ show_sprites(("s 1 sad"))
             # [lay4 +570 → g 2 angry]
             $ show_sprites(("g 2 angry", "s 1 sad"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +38 → town]
             $ fade_fx("town")
             # [lay5 +396 → s 1 sad]
             voice "ch5.4_s_050"
-            s "It's always like that, isn't it?{#ch5_4_v9922}"
+            s "It's always like that, isn't it?"
             # JA[9922]: いつものことだろ？
             # [lay4 +559 → g 1 angry]
             $ show_sprites(("g 1 angry", "s 1 sad"))
@@ -1174,7 +1174,7 @@ label ch5_4_e:
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1", "m 2 sad"))
             voice "ch5.4_s_052"
-            s "Yeah.{#ch5_4_v9924}"
+            s "Yeah."
             # JA[9924]: ああ。
 
     # ==== SCENE 1407 (переход после вариантов) ====
@@ -1185,7 +1185,7 @@ label ch5_4_e:
     $ show_sprites(("m 2 sad"))
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1", "m 2 sad"))
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG +38 → town]
     $ fade_fx("town")
     voice "ch5.4_s_053"

@@ -11,9 +11,9 @@ label ch25_2_scene_918:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # null：………。
-    th "… … …{#ch25_th_001}"
+    th "… … …"
 
     # サイト：あれから、大人しく待ってるわけだけど……。
     voice "ch25_s_065"
@@ -98,7 +98,7 @@ label ch25_2_scene_919:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -109,7 +109,7 @@ label ch25_2_scene_919:
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：うん。  [voice 15664]
     voice "ch25_t_025"
-    t "Mm.{#ch25_t_025}"
+    t "Mm."
 
     # サイト：なんというか……。
     voice "ch25_s_077"
@@ -126,7 +126,7 @@ label ch25_2_scene_920:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -145,7 +145,7 @@ label ch25_2_scene_920:
 
     # タバサ：ダメ？  [voice 15666]
     voice "ch25_t_028"
-    t "No?{#ch25_t_028}"
+    t "No?"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：あ、タ、タバサ、服着替えてきたんだ？  [voice 12461]
@@ -200,7 +200,7 @@ label ch25_2_scene_921:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -238,7 +238,7 @@ label ch25_2_scene_921:
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # タバサ：うん。  [voice 15673]
     voice "ch25_t_035"
-    t "Mm.{#ch25_t_035}"
+    t "Mm."
 
     # → next scene 922
     jump ch25_2_scene_922
@@ -248,7 +248,7 @@ label ch25_2_scene_922:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -284,7 +284,7 @@ label ch25_2_scene_922:
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # タバサ：ダメ？  [voice 15676]
     voice "ch25_t_039"
-    t "No?{#ch25_t_039}"
+    t "No?"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：ダメじゃない！
@@ -297,7 +297,7 @@ label ch25_2_scene_922:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（なんか、手紙のことをごまかされてる
-    s "(I feel like she's dodging the question about the letter… But whatever.){#ch25_s_095}"
+    th "I feel like she's dodging the question about the letter… But whatever.{#ch25_s_095}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：で、タバサはどこに付き合ってほしいの？  [voice 12476]
@@ -316,7 +316,7 @@ label ch25_2_scene_922:
 
     # タバサ：うん。  [voice 15678]
     voice "ch25_t_042"
-    t "Mm.{#ch25_t_042}"
+    t "Mm."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えーと……。  [voice 12478]
@@ -333,9 +333,9 @@ label ch25_2_scene_922:
     # 劇場 → 1513 (via ch25_4), 表通り → 1518, 裏通り → 1523, 街道 → 1528.
     # Возврат из date-событий ch25_4 → ch25_2_scene_927 (move(): back() в source).
     menu:
-        "Theater{#ch25_2_c_922_1}":
+        "Theater":
             jump ch25_2_scene_923
-        "Main street{#ch25_2_c_922_2}":
+        "Main street":
             jump ch25_2_scene_924
         "Back street{#ch25_2_c_922_3}":
             jump ch25_2_scene_925
@@ -347,7 +347,7 @@ label ch25_2_scene_923:
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
@@ -363,7 +363,7 @@ label ch25_2_scene_924:
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
@@ -379,7 +379,7 @@ label ch25_2_scene_925:
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
@@ -395,7 +395,7 @@ label ch25_2_scene_926:
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
@@ -412,7 +412,7 @@ label ch25_2_scene_927:
     $ fade_fx("town")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     play sound sfx_0037
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -549,7 +549,7 @@ label ch25_2_scene_927:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
@@ -574,7 +574,7 @@ label ch25_2_scene_928:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # サイト：春奈を狙った連中だな。  [voice 12483]
@@ -589,7 +589,7 @@ label ch25_2_scene_929:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # サイト：タバサを狙ってるのか？  [voice 12484]
@@ -604,7 +604,7 @@ label ch25_2_scene_930:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # サイト：俺達２人に嫉妬してるな？
@@ -619,7 +619,7 @@ label ch25_2_scene_931:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay11    hide]
@@ -696,7 +696,7 @@ label ch25_2_scene_932:
     $ fade_fx("town")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ふーっ。

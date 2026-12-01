@@ -114,19 +114,17 @@ translate japanese strings:
     old "Let's wait a little.{#ch11_1_c_467_3}"
     new "少し待ってみよう"
 
-    old "Corridor{#ch11_map_471_1}"
-    new "廊下"
 
     old "Classroom{#ch11_map_471_2}"
     new "教室"
 
-    old "Courtyard{#ch11_map_471_3}"
+    old "Courtyard"
     new "中庭"
 
     old "Dining hall{#ch11_map_471_4}"
     new "食堂"
 
-    old "Main street{#ch11_map_483_1}"
+    old "Main street"
     new "表通り"
 
     old "Back alley{#ch11_map_483_2}"
@@ -135,7 +133,7 @@ translate japanese strings:
     old "Highway{#ch11_map_483_3}"
     new "街道"
 
-    old "Theater{#ch11_map_483_4}"
+    old "Theater"
     new "劇場"
 
     old "Then, do your best."
@@ -336,7 +334,7 @@ translate japanese strings:
     old "Object.{#ch13_1_c_549_1}"
     new "反論する"
 
-    old "Accept it.{#ch13_1_c_549_2}"
+    old "Accept it."
     new "納得する"
 
     old "Pout a little.{#ch13_1_c_549_3}"
@@ -360,16 +358,16 @@ translate japanese strings:
     old "Scold everyone.{#ch13_1_c_559_3}"
     new "みんなを怒る"
 
-    old "In front of the castle{#ch13_1_c_563_1}"
+    old "In front of the castle"
     new "城前"
 
     old "The street{#ch13_1_c_563_2}"
     new "街道"
 
-    old "The back alley{#ch13_1_c_563_3}"
+    old "The back alley"
     new "裏通り"
 
-    old "The main street{#ch13_1_c_563_4}"
+    old "The main street"
     new "表通り"
 
     old "Cute…{#ch13_2_c_1470_1}"
@@ -390,8 +388,6 @@ translate japanese strings:
     old "W-Where did you meet them?{#ch13_2_c_1475_3}"
     new "ど、どこで知り合ったんだ？"
 
-    old "Accept it.{#ch13_2_c_1480_1}"
-    new "納得する"
 
     old "Look suspicious.{#ch13_2_c_1480_2}"
     new "疑いのまなざし"
@@ -444,14 +440,8 @@ translate japanese strings:
     old "The Princess was just playing, right?{#ch14_1_c_583_3}"
     new "姫さまは遊びだろ？"
 
-    old "In front of the castle{#ch14_1_c_588_1}"
-    new "城前"
 
-    old "The main street{#ch14_1_c_588_2}"
-    new "表通り"
 
-    old "The back alley{#ch14_1_c_588_3}"
-    new "裏通り"
 
     old "The street{#ch14_1_c_588_4}"
     new "街道"
@@ -465,17 +455,9 @@ translate japanese strings:
     old "You can't evaporate with a slight fever{#ch14_1_c_594_3}"
     new "微熱じゃ蒸発できないぞ"
 
-    old "Corridor{#ch14_3_c_599_1}"
-    new "廊下"
 
-    old "The main street{#ch14_3_c_599_2}"
-    new "表通り"
 
-    old "The back alley{#ch14_3_c_599_3}"
-    new "裏通り"
 
-    old "In front of the castle{#ch14_3_c_599_4}"
-    new "城前"
 
     old "Kirche apparently is my sister{#ch14_3_c_604_1}"
     new "キュルケは俺の妹だったらしい"
@@ -810,14 +792,10 @@ translate japanese strings:
     old "Tabitha's room{#ch21_3_c_795_1}"
     new "タバサの部屋"
 
-    old "Courtyard{#ch21_3_c_795_2}"
-    new "中庭"
 
-    old "Louise's room{#ch21_3_c_795_3}"
+    old "Louise's room"
     new "ルイズの部屋"
 
-    old "Courtyard{#ch21_3_c_795_4}"
-    new "中庭"
 
     old "About the cooking contest{#ch21_3_c_800_1}"
     new "料理対決について"
@@ -1071,11 +1049,7 @@ translate japanese strings:
     old "A 'neglect play' is…{#ch25_2_c_918_3}"
     new "放置プレイというのは……"
 
-    old "Theater{#ch25_2_c_922_1}"
-    new "劇場"
 
-    old "Main street{#ch25_2_c_922_2}"
-    new "表通り"
 
     old "Back street{#ch25_2_c_922_3}"
     new "裏通り"
@@ -1302,7 +1276,7 @@ translate japanese strings:
     old "No.{#ch5_10_c009}"
     new "いいえ"
 
-    old "I do not know.{#ch5_11_c001}"
+    old "I do not know."
     new "分からない"
 
     old "I meant all of it!{#ch5_11_c002}"
@@ -1326,8 +1300,6 @@ translate japanese strings:
     old "It was not just acting.{#ch5_11_c008}"
     new "ただの芝居ではありません"
 
-    old "I do not know.{#ch5_11_c009}"
-    new "分からない"
 
     old "To the theater (stage){#ch5_6_c1408}"
     new "舞台"
@@ -1335,14 +1307,12 @@ translate japanese strings:
     old "To the auditorium{#ch5_6_c1413}"
     new "劇場"
 
-    old "To the main street{#ch5_6_c1418}"
+    old "To the main street"
     new "表通り"
 
     old "To the inn{#ch5_6_c1423}"
     new "宿"
 
-    old "To the main street{#ch5_6_c1428}"
-    new "表通り"
 
     old "I was worried about Kirche.{#ch5_6_c1409}"
     new "心配したんだぞ"
@@ -1365,7 +1335,7 @@ translate japanese strings:
     old "I'd love to try Montmon's cooking{#ch5_6_c1419}"
     new "手料理を食べさせて欲しいな"
 
-    old "What's your specialty?{#ch5_6_c1420}"
+    old "What's your specialty?"
     new "得意な料理って何？"
 
     old "Can you actually make something edible?{#ch5_6_c1421}"
@@ -1389,10 +1359,10 @@ translate japanese strings:
     old "Change the subject{#ch5_7_c1137}"
     new "誤魔化す"
 
-    old "Maybe I was serious?{#ch5_7_c1140}"
+    old "Maybe I was serious?"
     new "実は本気かも？"
 
-    old "It was only acting!{#ch5_7_c1141}"
+    old "It was only acting!"
     new "お、お芝居だよ！"
 
     old "Laugh it off{#ch5_7_c1142}"
@@ -1536,7 +1506,7 @@ translate japanese strings:
     old "Louise's Room"
     new "ルイズの部屋"
 
-    old "Looks like I'm actually getting hungry..."
+    old "Looks like I'm actually getting hungry…"
     new "なんか、空いてる気がしてきた"
 
     old "Yep! Starving, totally starving!!"
@@ -1548,7 +1518,7 @@ translate japanese strings:
     old "Is this some kind of punishment game?"
     new "何の罰ゲーム？"
 
-    old "Ahh..."
+    old "Ahh…"
     new "あーん"
 
     old "Does this have poison in it or something?"
@@ -1698,7 +1668,7 @@ translate japanese strings:
     old "Kirche, are you all right!?{#ch2.3_L470}"
     new "キュルケ大丈夫か！"
 
-    old "Professor, are you all right!?{#ch2.3_L497}"
+    old "Professor, are you all right!?"
     new "先生、大丈夫ですか！"
 
     old "Did something happen, Louise?{#ch2.4_m106a}"
@@ -1740,20 +1710,14 @@ translate japanese strings:
     old "Leave"
     new "見回りをやめる"
 
-    old "Hallway{#ch2.4_hallway}"
-    new "廊下"
 
     old "Kitchen"
     new "厨房"
 
-    old "Courtyard"
-    new "中庭"
 
     old "Classroom"
     new "教室"
 
-    old "Louise's Room{#ch2.4_lroom}"
-    new "ルイズの部屋"
 
     old "I'd worry about anyone.{#ch2.5_m1266a}"
     new "誰がいたって心配するさ"
@@ -1788,8 +1752,6 @@ translate japanese strings:
     old "Stay by Haruna's side{#ch2.5_m115b}"
     new "ハルナのそばにいる"
 
-    old "Louise's Room{#ch2.5_lroom}"
-    new "ルイズの部屋"
 
     old "Kirche's Room{#ch2.5_kroom}"
     new "キュルケの部屋"
@@ -1797,8 +1759,6 @@ translate japanese strings:
     old "Tabitha's Room"
     new "タバサの部屋"
 
-    old "Hallway{#ch2.5_hallway}"
-    new "廊下"
 
     old "Did I say something wrong?{#ch2.5_m1281a}"
     new "なんかまずいこと言ったかな？"
@@ -1929,8 +1889,6 @@ translate japanese strings:
     old "I'm just saying something objective.{#ch3_m173c}"
     new "客観的に物を言ってるだけだぞ"
 
-    old "Louise's room{#ch3_m178a}"
-    new "ルイズの部屋"
 
     old "Kirche's room{#ch3_m178b}"
     new "キュルケの部屋"
@@ -1995,14 +1953,8 @@ translate japanese strings:
     old "Yeah, it does bug me.{#ch3_m153c}"
     new "確か気になるな"
 
-    old "Hallway{#ch3.2.hallway}"
-    new "廊下"
 
-    old "Hallway{#ch3.2.siesta}"
-    new "廊下"
 
-    old "Louise's Room{#ch3.2.lroom}"
-    new "ルイズの部屋"
 
     old "Did I do something?{#ch3_m1297a}"
     new "俺、なんかやらかした？"
@@ -2112,7 +2064,7 @@ translate japanese strings:
     old "Tell her a story.{#ch3_m1059c}"
     new "お話を聞かせてあげる"
 
-    old "Is that a pair look?{#ch3_m1064a}"
+    old "Is that a pair look?"
     new "それってペアルック？"
 
     old "Some skill, huh.{#ch3_m1064b}"
@@ -2130,13 +2082,13 @@ translate japanese strings:
     old "It's written on Tabitha's face.{#ch3_m1069c}"
     new "タバサの顔を見れば分かるよ"
 
-    old "Because you're an exhibitionist?{#ch3_m1074a}"
+    old "Because you're an exhibitionist?"
     new "露出好きだから？"
 
-    old "To let off steam?{#ch3_m1074b}"
+    old "To let off steam?"
     new "ストレス発散のため？"
 
-    old "Some wish to become someone else?{#ch3_m1074c}"
+    old "Some wish to become someone else?"
     new "変身願望ってやつ？"
 
     old "That can't be helped.{#ch3_m1079a}"
@@ -2157,20 +2109,12 @@ translate japanese strings:
     old "Actually, it was me…{#ch4_m219c}"
     new "実は俺から……"
 
-    old "Louise's Room{#ch4.2_lroom}"
-    new "ルイズの部屋"
 
     old "Kitchen{#ch4.2_kitchen}"
     new "厨房"
 
-    old "Courtyard{#ch4.2_yard}"
-    new "中庭"
 
-    old "Hallway{#ch4.2_hallway}"
-    new "廊下"
 
-    old "Louise's Room{#ch4.2_hroom}"
-    new "ルイズの部屋"
 
     old "Leave{#ch4.2_leave}"
     new "出発する"
@@ -2256,17 +2200,11 @@ translate japanese strings:
     old "Someday, somehow, it'll all work out.{#ch4.4_c247c}"
     new "いつかはなんとかなるよ"
 
-    old "Main Street{#ch4.4_m1367}"
+    old "Main Street"
     new "表通り"
 
-    old "Main Street{#ch4.4_m1372}"
-    new "表通り"
 
-    old "Main Street{#ch4.4_m1377}"
-    new "表通り"
 
-    old "Main Street{#ch4.4_m1382}"
-    new "表通り"
 
     old "Leave{#ch4.4_leave}"
     new "出発する"
@@ -2310,7 +2248,7 @@ translate japanese strings:
     old "She really is hardworking, isn't she?"
     new "ルイズは努力家なんだな"
 
-    old "Why not try doing it without relying on books?{#ch4.6_c1086}"
+    old "Why not try doing it without relying on books?"
     new "本に頼らないってどうだ？"
 
     old "Why not ask Tabitha about it?"
@@ -2427,7 +2365,7 @@ translate japanese strings:
     old "Don't chase after those who leave"
     new "去るものは追わない"
 
-    old "That's not true!{#ch5_4_c1384}"
+    old "That's not true!"
     new "そんなことはないです！"
 
     old "Well, you're right."
@@ -2469,7 +2407,7 @@ translate japanese strings:
     old "Don't worry about it!"
     new "気にするな"
 
-    old "It's always like that, isn't it?{#ch5_4_c1406}"
+    old "It's always like that, isn't it?"
     new "いつものことだろ？"
 
     old "What a horrible story"
@@ -2517,8 +2455,6 @@ translate japanese strings:
     old "Just a bombing fanatic"
     new "ただの爆破マニア"
 
-    old "In front of the castle"
-    new "城前"
 
     old "Down a back street"
     new "裏通り"

@@ -10,7 +10,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
@@ -23,7 +23,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
@@ -36,7 +36,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
@@ -49,7 +49,7 @@ label ch13_3:
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
@@ -65,13 +65,13 @@ label ch13_3_scene_568:
     $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（小さな情報はいくつかあったけど、
-    s "(I found a few small leads, but nothing really important…){#ch13_s_100}"
+    th "I found a few small leads, but nothing really important…{#ch13_s_100}"
 
     # サイト：（こりゃ、ダメかもしれないな。
-    s "(This might not work out. Could I even do a handstand…?){#ch13_s_101}"
+    th "This might not work out. Could I even do a handstand…?{#ch13_s_101}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -97,7 +97,7 @@ label ch13_3_scene_569:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -132,7 +132,7 @@ label ch13_3_scene_570:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
@@ -159,7 +159,7 @@ label ch13_3_scene_571:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -210,7 +210,7 @@ label ch13_3_scene_572:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -258,7 +258,7 @@ label ch13_3_scene_572:
     k "…I have to teach them the 'true way to use fire'.{#ch13_k_103}"
 
     # サイト：（……『本当の火の使い方』？）
-    s "(…'The true way to use fire'?){#ch13_s_114}"
+    th "…'The true way to use fire'?{#ch13_s_114}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：なあ、キュルケ。
@@ -295,7 +295,7 @@ label ch13_3_scene_573:
     $ fade_fx("theatre_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：劇場の前まで来てしまったみたいね。  [voice 3673]
     voice "ch13_k_106"
@@ -371,7 +371,7 @@ label ch13_3_scene_573:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（何が、なんだかさっぱりだが、
-    s "(I have no idea what's going on, but for now, follow Kirche…){#ch13_s_123}"
+    th "I have no idea what's going on, but for now, follow Kirche…{#ch13_s_123}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -413,7 +413,7 @@ label ch13_3_scene_574:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -434,7 +434,7 @@ label ch13_3_scene_575:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -461,7 +461,7 @@ label ch13_3_scene_576:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -491,7 +491,7 @@ label ch13_3_scene_577:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]

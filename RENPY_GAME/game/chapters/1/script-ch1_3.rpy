@@ -1,7 +1,7 @@
 # hallway night
 label ch1_3:
     $ fade_fx("sky_night", new_music="t19", type="cg")
-    th "Phew... what a crazy day..."
+    th "Phew… what a crazy day…"
     $ fade_fx("hallway_night")
 
     $ show_sprites(("s 3 sad"))
@@ -26,7 +26,7 @@ label si_room_ch1_3:
     si "Yes?"
 
     voice "ch1.3_s_019"
-    s "Ah, Siesta? It's me... mind if I come in?"
+    s "Ah, Siesta? It's me… mind if I come in?"
 
     voice "ch1.3_si_002"
     si "Ah, Saito-san? Please, come in."
@@ -38,7 +38,7 @@ label si_room_ch1_3:
     si "What's the matter, Saito? Did you happen to forget something, perhaps?"
 
     voice "ch1.3_s_020"
-    s "No, not really... I just felt like dropping by, I guess."
+    s "No, not really… I just felt like dropping by, I guess."
 
     $ show_sprites(("s 3", "si 1"))
     voice "ch1.3_s_021"
@@ -46,12 +46,12 @@ label si_room_ch1_3:
 
     $ show_sprites(("s 3", "si 1 shy"))
     voice "ch1.3_si_004"
-    si "Oh, no, not at all! I could never think of you as a bother. I... well, actually, you are more than welcome."
+    si "Oh, no, not at all! I could never think of you as a bother. I… well, actually, you are more than welcome."
 
     $ update_sympathy(20, char_key="siesta")
     
     voice "ch1.3_s_022"
-    s "R-really? But I'm sorry about that... dropping a sick person on you so suddenly and all."
+    s "R-really? But I'm sorry about that… dropping a sick person on you so suddenly and all."
 
     $ show_sprites(("s 3", "si 1"))
     voice "ch1.3_si_005"
@@ -72,20 +72,20 @@ label si_room_ch1_3:
 
     $ show_sprites(("s 1", "si 1 happy"))
     voice "ch1.3_si_008"
-    si "...Hehe."
+    si "…Hehe."
 
     $ show_sprites(("s 1", "si 1"))
     voice "ch1.3_si_009"
-    si "But... This person's hair and skin color. They're the same as Saito-san's and mine, aren't they?"
+    si "But… This person's hair and skin color. They're the same as Saito-san's and mine, aren't they?"
     
     voice "ch1.3_s_025"
-    s "Yeah..."
+    s "Yeah…{#ellip_016_a}"
 
     voice "ch1.3_si_010"
-    si "This is just my imagination... but is this person from the same country as Saito-san and my great-grandfather?"
+    si "This is just my imagination… but is this person from the same country as Saito-san and my great-grandfather?"
 
     voice "ch1.3_s_026"
-    s "That is..."
+    s "That is…"
 
     menu:
         "You might be right.":
@@ -93,7 +93,7 @@ label si_room_ch1_3:
             s "Probably, that might be the case. But you won't know the details unless you ask the person themselves."
 
             voice "ch1.3_si_011"
-            si "Is that so... Someone from the same country as Saito-san... Then, Saito-san must be curious too, right?"
+            si "Is that so… Someone from the same country as Saito-san… Then, Saito-san must be curious too, right?"
 
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
@@ -117,7 +117,7 @@ label si_room_ch1_3:
             si "I suppose so."
         "I don't really know.{#var2}":
             voice "ch1.3_s_036"
-            s "I wonder... I don't really understand it myself either."
+            s "I wonder… I don't really understand it myself either."
 
             $ show_sprites(("s 1", "si 1 sad"))
             voice "ch1.3_si_019"
@@ -136,24 +136,24 @@ label si_room_ch1_3:
 
 
     voice "ch1.3_si_013"
-    si "This hair color and skin color. And also, the clothes from Saito-san's hometown..."
+    si "This hair color and skin color. And also, the clothes from Saito-san's hometown…"
 
     $ show_sprites(("s 3 sad", "si 1 sad"))
     voice "ch1.3_si_014"
-    si "...That's a bit too much of a coincidence to just be a coincidence, don't you think?"
+    si "…That's a bit too much of a coincidence to just be a coincidence, don't you think?"
 
     $ show_sprites(("s 1", "si 1 sad"))
     voice "ch1.3_s_030"
     s "Yeah. Maybe. But I don't want to get my hopes up just to be let down."
 
     voice "ch1.3_si_015"
-    si "I thought so... You still want to keep hoping, don't you?"
+    si "I thought so… You still want to keep hoping, don't you?"
 
     voice "ch1.3_s_031"
     s "W-well, I guess. It could be the lead I need to get back to my own world."
 
     voice "ch1.3_si_016"
-    si "Your original world... is that so?"
+    si "Your original world… is that so?"
 
     
     $ show_sprites(("s 3 sad", "si 1 sad"))
@@ -214,27 +214,27 @@ label l_room_ch1_3:
 
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch1.3_s_042"
-    s "...Alright, alright."
+    s "…Alright, alright."
 
     $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch1.3_l_006"
-    l "..."
+    l "…"
 
     voice "ch1.3_s_043"
-    s "...Louise? What's wrong?"
+    s "…Louise? What's wrong?"
 
     voice "ch1.3_l_007"
-    l "Um... um, you know? I was just wondering if I could ask you something."
+    l "Um… um, you know? I was just wondering if I could ask you something."
 
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch1.3_s_044"
     s "What is it?"
 
     voice "ch1.3_l_008"
-    l "Saito... Do you... want to go back home? To your world?"
+    l "Saito… Do you… want to go back home? To your world?"
 
     $ show_sprites(("l 1 sad", "s 3 sad"))
-    s "Huh...?"
+    s "Huh…?"
 
     menu:
         "Yeah, I want to go back.":
@@ -243,7 +243,7 @@ label l_room_ch1_3:
             s "Ah, I really want to go home. I don't know when that'll be, but I'm definitely going back. That's my main goal right now, after all."
 
             voice "ch1.3_l_009"
-            l " ...Yes. That's right, isn't it... As I thought."
+            l " …Yes. That's right, isn't it… As I thought."
 
             $ show_sprites(("l 1 sad", "s 1"))
             voice "ch1.3_s_046"
@@ -259,7 +259,7 @@ label l_room_ch1_3:
 
             $ show_sprites(("l 3", "s 1"))
             voice "ch1.3_l_013"
-            l "...Liar."
+            l "…Liar.{#ellip_020_a}"
 
             $update_sympathy(-10)
             $ tndl(-30)
@@ -271,14 +271,14 @@ label l_room_ch1_3:
             l "Saying you don't want to go back to your original world is obviously a lie."
             $ show_sprites(("l 3", "s 3 sad"))
             voice "ch1.3_s_051"
-            s "...That is, well..."
+            s "…That is, well…"
 
             voice "ch1.3_l_015"
             l "You shouldn't tell such transparent lies. You realize how disrespectful that is, right?"
 
             $ show_sprites(("l 3", "s 1 sad"))
             voice "ch1.3_s_052"
-            s "...Sorry."
+            s "…Sorry."
 
             $ show_sprites(("l 1", "s 1 sad"))
             voice "ch1.3_l_016"
@@ -286,7 +286,7 @@ label l_room_ch1_3:
 
         "I don't really know.":
             voice "ch1.3_s_053"
-            s "«I don't really know right now. I mean, of course I want to go back, but..."
+            s "«I don't really know right now. I mean, of course I want to go back, but…"
 
             voice "ch1.3_l_017"
             l "But?"
@@ -334,11 +334,11 @@ label hallway_ch1_3:
 
     $ show_sprites(("m 1", "s 1"))
     voice "ch1.3_s_001"
-    s "Huh? Mont... morency."
+    s "Huh? Mont… morency."
 
     $ show_sprites(("m 1 angry", "s 1"))
     voice "ch1.3_m_002"
-    m "That awkward pause just now is bugging me a little, but... whatever. What are you doing here at this hour? You're going to have Louise kicking up a fuss again."
+    m "That awkward pause just now is bugging me a little, but… whatever. What are you doing here at this hour? You're going to have Louise kicking up a fuss again."
 
     voice "ch1.3_s_002"
     s "Hmm, well, I just thought I'd take a stroll around here, that's all."
@@ -359,7 +359,7 @@ label hallway_ch1_3:
 
     $ show_sprites(("m 1", "s 1"))
     voice "ch1.3_s_004"
-    s "Yeah, well, that's true, but..."
+    s "Yeah, well, that's true, but…"
 
     $ show_sprites(("m 1 happy", "s 1"))
     voice "ch1.3_m_006"
@@ -367,10 +367,10 @@ label hallway_ch1_3:
 
     $ show_sprites(("m 1 happy", "s 3 sad"))
     voice "ch1.3_s_005"
-    s "W-what is it...? What's with that oddly amused look in your eyes?"
+    s "W-what is it…? What's with that oddly amused look in your eyes?"
 
     voice "ch1.3_m_007"
-    m "Saito. You... don't tell me you've fallen for that girl?"
+    m "Saito. You… don't tell me you've fallen for that girl?"
 
     $ show_sprites(("m 1 happy", "s 3 shy"))
     voice "ch1.3_s_006"
@@ -383,7 +383,7 @@ label hallway_ch1_3:
 
             $ show_sprites(("m 1 shy", "s 3 shy"))
             voice "ch1.3_m_008"
-            m "Oh my? So it really was true? I was just trying to fish for a reaction..."
+            m "Oh my? So it really was true? I was just trying to fish for a reaction…"
             $ tndl(-30)
 
             $ show_sprites(("m 1 shy", "s 3"))
@@ -405,7 +405,7 @@ label hallway_ch1_3:
 
             $ show_sprites(("m 1 sad", "s 3 sad"))  
             voice "ch1.3_m_016"
-            m "I wonder if it was really just a coincidence? Or did you actually arrange it all beforehand and stage a little play to get her into the academy... or something?"
+            m "I wonder if it was really just a coincidence? Or did you actually arrange it all beforehand and stage a little play to get her into the academy… or something?"
 
             voice "ch1.3_s_017"
             s "Why would I go through all that trouble? Besides, Louise would be totally against it, right?"
@@ -424,7 +424,7 @@ label hallway_ch1_3:
 
             $ show_sprites(("m 1 sad", "s 3 shy"))
             voice "ch1.3_m_014"
-            m "Oh my? Am I wrong? My instincts are usually pretty good, though... Or maybe you have a crush on Louise?"
+            m "Oh my? Am I wrong? My instincts are usually pretty good, though… Or maybe you have a crush on Louise?"
 
             $ tndl(30)
             $ show_sprites(("m 1 sad", "s 3 sad"))
@@ -433,7 +433,7 @@ label hallway_ch1_3:
 
             $ show_sprites(("m 4", "s 3 sad"))
             voice "ch1.3_m_015"
-            m "Oh my? Then... that maid?"
+            m "Oh my? Then… that maid?"
 
             $ show_sprites(("m 4", "s 1 angry"))
             voice "ch1.3_s_015"
@@ -445,7 +445,7 @@ label hallway_ch1_3:
 
     $ show_sprites(("m 4 happy", "s 3 sad"))
     voice "ch1.3_s_011"
-    s "It's the 'for today...' part that's oddly terrifying, though."
+    s "It's the 'for today…' part that's oddly terrifying, though."
 
     $ show_sprites(("m 1", "s 3 sad"))
     voice "ch1.3_m_011"
@@ -463,6 +463,6 @@ label hallway_ch1_3:
 
     $ show_sprites(("s 3 sad"))
     voice "ch1.3_s_013"
-    s "Phew, what a relief. But... I wonder if it's really going to be okay..."
+    s "Phew, what a relief. But… I wonder if it's really going to be okay…"
                 
     return

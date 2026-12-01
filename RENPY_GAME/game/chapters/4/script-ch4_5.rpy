@@ -195,7 +195,7 @@ label ch4_5:
     h "And the reason for that is still unknown, you say."
 
     voice "ch4.5_l_011"
-    l "Yes.{#ch4.5_d029}"
+    l "Yes."
 
     $ show_sprites(("s 2", "h 1 happy"))
 
@@ -588,7 +588,7 @@ label ch4_5_260:
     $ shake_fx()
 
     # [BGM +27 → t26][lay8 +768 (h 1 sad)]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     $ show_sprites(("s 2 angry", "h 1 sad"))
 
     voice "ch4.5_h_043"

@@ -13,18 +13,18 @@ label ch2_5:
     $ fade_fx("louise_room_night", new_music="t19", sprites=("s 1 sad",))
 
     voice "ch2.5_s_176"
-    s "Louise... What happened, anyway?"
+    s "Louise… What happened, anyway?"
 
     $ show_sprites(("si 4 sad", "s 1 sad"))
     voice "ch2.5_si_025"
-    si "……。{#ch2.5_si14594}"
+    si "……。"
 
     $ fade_fx("ha_sick_3", type="cg")
-    ha "……。{#ch2.5_ha115}"
+    ha "……。"
 
     $ fade_fx("louise_room_night", sprites=("si 4 sad", "s 3 sad"))
     voice "ch2.5_s_177"
-    s "U-um... Did I do something wrong?"
+    s "U-um… Did I do something wrong?"
 
     $ show_sprites(("si 1", "s 3 sad"))
     voice "ch2.5_si_026"
@@ -32,23 +32,23 @@ label ch2_5:
 
     $ show_sprites(("si 1", "s 1 sad"))
     voice "ch2.5_s_178"
-    s "Go...?"
+    s "Go…?"
 
     voice "ch2.5_si_027"
-    si "To look for Miss Vallière... I think it would be better if I spoke with her rather than Saito-san."
+    si "To look for Miss Vallière… I think it would be better if I spoke with her rather than Saito-san."
 
     voice "ch2.5_si_028"
     si "I'll find her and bring her back. You wait here, Saito-san."
 
     $ show_sprites(("s 1 sad",))
     voice "ch2.5_s_179"
-    s "Ah, Siesta..."
+    s "Ah, Siesta…"
 
     play sound open_door
     play sound close_door
     $ show_sprites(("s 3 sad",))
     voice "ch2.5_s_180"
-    s "Well then, maybe I should go look for Louise too... Siesta told me to stay, but somehow I feel like this is my fault too..."
+    s "Well then, maybe I should go look for Louise too… Siesta told me to stay, but somehow I feel like this is my fault too…"
 
     $ fade_fx("ha_sick_3", type="cg")
     voice "ch2.5_ha_033"
@@ -58,10 +58,10 @@ label ch2_5:
     s "Haruna?"
 
     voice "ch2.5_ha_034"
-    ha "Don't go, Hiraga-kun. Don't leave me all alone..."
+    ha "Don't go, Hiraga-kun. Don't leave me all alone…"
 
     voice "ch2.5_s_182"
-    s "Haruna...{#ch2.5_s11175}"
+    s "Haruna…"
 
     menu:
         "Chase after Siesta{#ch2.5_m115a}":
@@ -72,17 +72,17 @@ label ch2_5:
 label ch2_5_chase:
     # ==== SCENE 116 ====
     voice "ch2.5_ha_035"
-    ha "You're going to leave me behind...? All alone again..."
+    ha "You're going to leave me behind…? All alone again…"
 
     $ update_sympathy(-10, char_key="haruna")
 
     voice "ch2.5_s_183"
-    s "Haruna...{#ch2.5_s11176}"
+    s "Haruna…"
 
     th "I'm worried about Louise. That idiot definitely misunderstood something, got in a huff, and blew up."
     $ tndl(30)
 
-    th "But... I can't leave Haruna all alone right now... can I?"
+    th "But… I can't leave Haruna all alone right now… can I?"
 
     jump ch2_5_dinner
 
@@ -97,7 +97,7 @@ label ch2_5_stay:
     $ fade_fx("ha_sick_2", type="cg", new_music="t21")
 
     voice "ch2.5_ha_037"
-    ha "Thank goodness..."
+    ha "Thank goodness…"
 
     $ update_sympathy(10, char_key="haruna")
     $ tndl(-30)
@@ -116,7 +116,7 @@ label ch2_5_dinner:
     s "Got it. I'm not going anywhere. Anyway, let's hurry up and finish dinner."
 
     voice "ch2.5_ha_038"
-    ha "O-oh. Right..."
+    ha "O-oh. Right…"
 
     th "I'll leave Louise to Siesta for now. She'll probably be fine."
 
@@ -133,10 +133,10 @@ label ch2_5_council:
     $ fade_fx("si_room_night", new_music="t27", sprites=("l 1 sad",))
 
     voice "ch2.5_l_020"
-    l "...What am I even thinking? I don't even know myself."
+    l "…What am I even thinking? I don't even know myself."
 
     voice "ch2.5_l_021"
-    l "Saito didn't do anything wrong in the first place... and I still went and said that. I'm really the worst..."
+    l "Saito didn't do anything wrong in the first place… and I still went and said that. I'm really the worst…"
 
     $ show_sprites(("l 1 angry",))
     voice "ch2.5_l_022"
@@ -146,11 +146,11 @@ label ch2_5_council:
     l "Being from the same world as Saito means she's a commoner."
 
     voice "ch2.5_l_024"
-    l "I couldn't forgive a commoner speaking to me like that... but still..."
+    l "I couldn't forgive a commoner speaking to me like that… but still…"
 
     $ show_sprites(("l 1 sad",))
     voice "ch2.5_l_025"
-    l "That's no reason to go and make such a fool of myself, though... How am I even supposed to face them when I get back..."
+    l "That's no reason to go and make such a fool of myself, though… How am I even supposed to face them when I get back…"
 
     play sound open_door
 
@@ -165,14 +165,14 @@ label ch2_5_council:
 
     $ show_sprites(("l 3 angry", "si 1"))
     voice "ch2.5_l_027"
-    l "Siesta... W-what do you want, commoner?"
+    l "Siesta… W-what do you want, commoner?"
 
     voice "ch2.5_si_030"
     si "I had Saito-san wait in his room. It's only me and Miss Vallière here — no one else will hear us."
 
     $ show_sprites(("l 3", "si 1"))
     voice "ch2.5_l_028"
-    l "Huh...?{#ch2.5_l5867}"
+    l "Huh…?{#ch2.5_l5867}"
 
     voice "ch2.5_si_031"
     si "Miss Vallière. I understand how you feel."
@@ -183,7 +183,7 @@ label ch2_5_council:
 
     $ show_sprites(("l 3 sad", "si 1 sad"))
     voice "ch2.5_si_032"
-    si "Right now, since Haruna showed up, Saito-san thinks about nothing but her..."
+    si "Right now, since Haruna showed up, Saito-san thinks about nothing but her…"
 
     $ show_sprites(("l 3 sad", "si 1 angry"))
     voice "ch2.5_si_033"
@@ -195,14 +195,14 @@ label ch2_5_council:
 
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch2.5_l_030"
-    l "……。{#ch2.5_l5869}"
+    l "……。"
 
     $ show_sprites(("l 1 sad", "si 1"))
     voice "ch2.5_si_035"
     si "However you look at it, I'm certain Haruna has feelings for Saito-san."
 
     voice "ch2.5_si_036"
-    si "If this goes on, Haruna will take Saito-san away from us. No — if it were only that, it would still be fine, but..."
+    si "If this goes on, Haruna will take Saito-san away from us. No — if it were only that, it would still be fine, but…"
 
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch2.5_si_037"
@@ -222,13 +222,13 @@ label ch2_5_council:
 
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch2.5_l_032"
-    l "……。{#ch2.5_l5871}"
+    l "……。"
 
     voice "ch2.5_si_040"
     si "Haruna is from the same world as Saito-san."
 
     voice "ch2.5_l_033"
-    l "Th-that's true, but..."
+    l "Th-that's true, but…"
 
     voice "ch2.5_si_041"
     si "Saito-san won't say it, but I'm sure he's homesick even now."
@@ -263,14 +263,14 @@ label ch2_5_council:
 
     $ show_sprites(("l 3 angry", "si 1"))
     voice "ch2.5_l_036"
-    l "...So then what? You're saying that girl is using a fake illness to exploit Saito's kindness?"
+    l "…So then what? You're saying that girl is using a fake illness to exploit Saito's kindness?"
 
     voice "ch2.5_si_048"
     si "Exactly. Honest, kind, and easy to fool — Saito-san hasn't noticed it."
 
     $ show_sprites(("l 3 sad", "si 1"))
     voice "ch2.5_l_037"
-    l "That's a rather barbed way to put it..."
+    l "That's a rather barbed way to put it…"
 
     voice "ch2.5_si_049"
     si "Haruna has been using the fake illness to monopolize Saito-san even more."
@@ -283,7 +283,7 @@ label ch2_5_council:
 
     $ show_sprites(("l 3 happy", "si 1"))
     voice "ch2.5_l_038"
-    l "F-fufu... To think she expected such behavior to be allowed in my room..."
+    l "F-fufu… To think she expected such behavior to be allowed in my room…"
 
     $ show_sprites(("l 3 angry", "si 1"))
     voice "ch2.5_l_039"
@@ -309,7 +309,7 @@ label ch2_5_council:
 
     $ show_sprites(("l 3 angry", "t 1"))
     voice "ch2.5_t_026"
-    t "...I just happened to drop by."
+    t "…I just happened to drop by."
 
     $ show_sprites(("l 1 angry", "t 1"))
     voice "ch2.5_l_042"
@@ -320,7 +320,7 @@ label ch2_5_council:
     k "Honestly, I just happened to pass by. And with Darling involved, I ended up listening to the whole thing."
 
     voice "ch2.5_l_043"
-    l "O-oh no, you don't mean..."
+    l "O-oh no, you don't mean…"
 
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch2.5_k_041"
@@ -346,7 +346,7 @@ label ch2_5_council:
 
     $ show_sprites(("l 1", "t 1"))
     voice "ch2.5_t_027"
-    t "...Good night."
+    t "…Good night."
 
     $ fade_fx("l_si_agreement", type="cg")
 
@@ -357,10 +357,10 @@ label ch2_5_council:
     si "Yes, Miss Vallière! For Saito-san's sake too!"
 
     voice "ch2.5_l_046"
-    l "S-Saito has nothing to do with it! He never gives a thought to his master! About that stupid familiar..."
+    l "S-Saito has nothing to do with it! He never gives a thought to his master! About that stupid familiar…"
 
     voice "ch2.5_si_055"
-    si "R-right..."
+    si "R-right…"
 
     jump ch2_5_after
 
@@ -380,17 +380,17 @@ label ch2_5_after:
     voice "ch2.5_s_188"
     s "Nah, it's nothing."
 
-    th "Still, those two are taking their sweet time coming back..."
+    th "Still, those two are taking their sweet time coming back…"
 
     th "I wonder if Siesta can't find Louise?"
 
-    th "Or maybe it's Louise — she's stubborn in the oddest ways... She might not be able to make herself come back."
+    th "Or maybe it's Louise — she's stubborn in the oddest ways… She might not be able to make herself come back."
 
     voice "ch2.5_ha_042"
     ha "Hiraga-kun, what's wrong? You're spacing out."
 
     voice "ch2.5_s_189"
-    s "...Guess there's no helping it."
+    s "…Guess there's no helping it."
 
     voice "ch2.5_ha_043"
     ha "Hiraga-kun?"
@@ -420,7 +420,7 @@ label ch2_5_after:
     play sound close_door
 
     voice "ch2.5_ha_046"
-    ha "...Sigh. Why is Hiraga-kun so kind to everyone, anyway?"
+    ha "…Sigh. Why is Hiraga-kun so kind to everyone, anyway?"
 
     $ fade_fx("hallway_night", new_music="t19", sprites=("s 1",))
 
@@ -434,13 +434,13 @@ label ch2_5_map:
     # в script-ch2_5b.rpy; после визита локация убирается из карты.
     $ choices = []
     if "l_room" not in ch2_5_visited:
-        $ choices.append({"char": "haruna", "text": "Louise's Room{#ch2.5_lroom}", "target": "l_room_ch2_5"})
+        $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "l_room_ch2_5"})
     if "kirche_room" not in ch2_5_visited:
         $ choices.append({"char": "kirche", "text": "Kirche's Room{#ch2.5_kroom}", "target": "kirche_room_ch2_5"})
     if "tabitha_room" not in ch2_5_visited:
         $ choices.append({"char": "tabitha", "text": "Tabitha's Room", "target": "tabitha_room_ch2_5"})
     if "corridor" not in ch2_5_visited:
-        $ choices.append({"text": "Hallway{#ch2.5_hallway}", "target": "corridor_ch2_5"})
+        $ choices.append({"text": "Hallway", "target": "corridor_ch2_5"})
     $ choices.append({"text": "Leave{#ch2.5_leave}", "target": "ch2_5_leave"})
     $ sprite_choice(choices)
     jump ch2_5_map

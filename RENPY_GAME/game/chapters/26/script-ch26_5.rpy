@@ -11,7 +11,7 @@ label ch26_5_scene_1219:
     $ fade_fx("town_square")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # サイト：あ、タバサがいる。
     voice "ch26_s_198"
@@ -23,7 +23,7 @@ label ch26_5_scene_1219:
 
     # サイト：おーい、タバサー。  [voice 9019]
     voice "ch26_s_200"
-    s "Hey there, Tabitha~.{#ch26_s_200}"
+    s "Hey there, Tabitha~."
 
     # [LAYER    lay0     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -36,7 +36,7 @@ label ch26_5_scene_1219:
 
     # タバサ：うん。  [voice 15385]
     voice "ch26_t_059"
-    t "Mm.{#ch26_t_059}"
+    t "Mm."
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
@@ -73,7 +73,7 @@ label ch26_5_scene_1220:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # サイト：俺のこととか？  [voice 9023]
@@ -102,7 +102,7 @@ label ch26_5_scene_1221:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # サイト：俺をかばっちゃったこと？  [voice 9025]
@@ -112,7 +112,7 @@ label ch26_5_scene_1221:
     # [LAYER    lay0     image=+629, level=160, dir=2A]
     # タバサ：うん。  [voice 15389]
     voice "ch26_t_063"
-    t "Mm.{#ch26_t_063}"
+    t "Mm."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：えーっと……。
@@ -131,11 +131,11 @@ label ch26_5_scene_1221:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちょっと複雑な気分……）
-    s "(A complicated feeling…){#ch26_s_209}"
+    th "A complicated feeling…{#ch26_s_209}"
 
     # タバサ：でも……。  [voice 15391]
     voice "ch26_t_065"
-    t "But…{#ch26_t_065}"
+    t "But…"
 
     # → next scene 1223
     jump ch26_5_scene_1223
@@ -145,7 +145,7 @@ label ch26_5_scene_1222:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # サイト：春奈のこととか？  [voice 9028]
@@ -179,7 +179,7 @@ label ch26_5_scene_1223:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [LAYER    lay0     image=+629, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [LAYER    lay0     image=+594, level=160, dir=1A]
@@ -228,7 +228,7 @@ label ch26_5_scene_1223:
     s "Ah—you don't believe me, do you? I'm tougher than Tabitha thinks!{#ch26_s_217}"
 
     # サイト：（いつもルイズにおしおきされてるしな……）
-    s "(I do get punished by Louise all the time, after all…){#ch26_s_218}"
+    th "I do get punished by Louise all the time, after all…{#ch26_s_218}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：だからさ、あんなことになったら、
@@ -247,7 +247,7 @@ label ch26_5_scene_1223:
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：……うん。  [voice 15398]
     voice "ch26_t_074"
-    t "…Mm.{#ch26_t_074}"
+    t "…Mm.{#dupmerge_0016}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だからもうさ……。

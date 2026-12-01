@@ -109,6 +109,9 @@ testsuite qa_routes:
         advance repeat 8
         assert eval (renpy.store.zero_tundele_count == 1)
         assert eval (renpy.store.zero_dele_event[0] == 3)
+        # регрессия: флаг выставляется в tndl_call_extra() ДО renpy.call(),
+        # иначе после возврата из extra-сцены `if tndl_shown:` даёт NameError.
+        assert eval (renpy.store.tndl_shown == True)
 
     testcase ch1_extra_gate_off:
         description "ch1_10: zero_tundele < 211 -> обычный portrait_choice (не sp_l1)"
@@ -140,6 +143,7 @@ testsuite qa_routes:
         advance repeat 8
         assert eval (renpy.store.zero_tun_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
+        assert eval (renpy.store.tndl_shown == True)
 
     # --- 3c. isolated-регрессия остальных 13 дат-гейтов (после f7cafcf) ---
     # Прыжок прямо в лейбл гейта: предыдущие главы/меню не проходятся.
@@ -533,13 +537,13 @@ testsuite qa_routes:
         description "Вход в главу 2 (ch2) -> первая реплика; проверка запуска главы"
         $ qa_reset_state()
         run Jump("ch2")
-        advance until "Mmm... Ahh— what a stretch." timeout 30.0
+        advance until "Mmm… Ahh— what a stretch." timeout 30.0
 
     testcase ch3_entry:
         description "Вход в главу 3 (ch3) -> первая реплика"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Nn— mmm... Ahh, it's so bright." timeout 30.0
+        advance until "Nn— mmm… Ahh, it's so bright." timeout 30.0
 
     testcase ch4_entry:
         description "Вход в главу 4 (ch4) -> первая реплика"

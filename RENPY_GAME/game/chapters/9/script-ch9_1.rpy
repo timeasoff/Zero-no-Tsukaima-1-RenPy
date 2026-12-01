@@ -42,7 +42,7 @@ label ch9:
     # [BG stage image=+2] [TRANS trans("crossfade", 2000)]
     # [BG stage image=+12] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     $ show_sprites(None)
     # Восстановлены две реплики Луизы в начале сцены 429 (voice 4601/4602),
     # пропущенные исходным портом; пары name↔id уже есть в voice_id_map.csv.
@@ -96,7 +96,7 @@ label ch9:
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [BGM bgm play=+10 → t9]
-    play music t9 fadein 1.0
+    $ play_bgm("t9", fadein=1.0)
     play sound sfx_0056
     # [SPRITE lay5 x=224, y=0]
     # [SPRITE lay8 image=+797 → h 2]
@@ -114,12 +114,12 @@ label ch9:
     # [SPRITE lay5 image=+427 → s 3 angry]
     $ show_sprites(("s 3 angry", "h 2"))
     # サイト：（はっ！ /　これはルイズの罠か！）  [null]
-    s "(Wait! / Is this Louise's trap?){#ch9_s_008}"
+    th "Wait! / Is this Louise's trap?{#ch9_s_008}"
     # JA[null]: サイト：（はっ！ /　これはルイズの罠か！）
     # [SPRITE lay5 image=+396 → s 1 sad]
     $ show_sprites(("s 1 sad", "h 2"))
     # サイト：（例の魔法で、お姫さまの幻を俺に見せて、 /　ここで俺が飛びついたところで / お仕置きって罠！？）  [null]
-    s "(That magic… showing me an illusion of the Princess, / and here I jump at her, / and she punishes me?!){#ch9_s_009}"
+    th "That magic… showing me an illusion of the Princess, / and here I jump at her, / and she punishes me?!{#ch9_s_009}"
     # JA[null]: サイト：（例の魔法で、お姫さまの幻を俺に見せて、 /　ここで俺が飛びついたところで / お仕置きって罠！！？）
     # [SPRITE lay8 image=+803 → h 2 sad]
     $ show_sprites(("s 1 sad", "h 2 sad"))
@@ -239,7 +239,7 @@ label ch9:
     $ show_sprites(None)
     # [BG stage image=+28 → yard_night] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20 → t19]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     $ fade_fx("yard_night")
     # [SPRITE lay5 image=+396 → s 1 sad]
     $ show_sprites(("s 1 sad"))
@@ -255,7 +255,7 @@ label ch9:
     g "Oh! / Montmorency, are you there? / I finally finished the present I wanted to give you. {#ch9_g_001}"
     # JA[1410]: ギーシュ：おお！ / モンモランシー、そこにいるのかい? / きみに渡すプレゼントが、やっと完成したんだ。
     # サイト：（うわー！？ /　なんでよりによってギーシュが /　こんなところにー！）  [null]
-    s "(Wah!? / Why out of all people, Guiche / is in such a place!){#ch9_s_022}"
+    th "Wah!? / Why out of all people, Guiche / is in such a place!{#ch9_s_022}"
     # JA[null]: サイト：（うわー！？ /　なんでよりによってギーシュが /　こんなところにー！）
     # [SPRITE lay4 hide]
     $ show_sprites(("s 1 sad"))
@@ -288,7 +288,7 @@ label ch9:
     $ dissolve_fx("h_seat_3", type="cg")
     # [TRANS trans("crossfade", 1000)] — fade_fx
     # [BGM bgm play=+22 → t21]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。  [voice 8148]
     voice "ch9_s_021"
     s "Ouch… / Are you okay, Princess? {#ch9_s_024}"
@@ -304,7 +304,7 @@ label ch9:
     # JA[8149]: サイト：あ、平気ですよ、これくらい。 / むしろ考えようによっては役得で。
     # Аンリエッタ：はい？  [voice 273]
     voice "ch9_h_013"
-    h "Huh? {#ch9_h_013}"
+    h "Huh? "
     # JA[273]: アンリエッタ：はい？
     # サイト：いえ、こっちの話です。  [voice 8150]
     voice "ch9_s_023"
@@ -354,7 +354,7 @@ label ch9:
     # JA[277]: アンリエッタ：でもわたくし、杖を持って来ておりませんので、 / 魔法は使えませんわ。
     # サイト：はい？  [voice 8157]
     voice "ch9_s_030"
-    s "Huh? {#ch9_s_033}"
+    s "Huh? "
     # JA[8157]: サイト：はい？
     # サイト：ええと、それじゃあれですか。 / ここから登って脱出する手段はない / ということですか？  [voice 8158]
     voice "ch9_s_031"
@@ -408,10 +408,10 @@ label ch9:
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ fade_fx("sky")
     # サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）  [null]
-    s "(In the end, the next morning we were found, / and I received / Louise's hellish punishment.){#ch9_s_038}"
+    th "In the end, the next morning we were found, / and I received / Louise's hellish punishment.{#ch9_s_038}"
     # JA[null]: サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）
     # サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）  [null]
-    s "(Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.){#ch9_s_039}"
+    th "Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.{#ch9_s_039}"
     # JA[null]: サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）
     stop sound
     # [BGM bgm stop=1000] → fadeout
@@ -424,7 +424,7 @@ label ch9:
 
     # ==== SCENE 430 ====
     # [MOVIE movie(1)] — MOVIE не портируется, заглушка (не переносится)
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ fade_fx("sky")
     # サイト：えっ、自立するってどういうことだよ？  [voice 9304]
@@ -545,13 +545,13 @@ label ch9:
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ fade_fx("sky")
     # サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）  [null]
-    s "(Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.){#ch9_s_049}"
+    th "Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.{#ch9_s_049}"
     # JA[null]: サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）
     # サイト：（それから、アキナが再び現れることも /　なくなり……）  [null]
-    s "(And Akina never appeared again…) {#ch9_s_050}"
+    th "And Akina never appeared again…{#ch9_s_050}"
     # JA[null]: サイト：（それから、アキナが再び現れることも /　なくなり……）
     # サイト：（春奈は何もしらないまま事件は終わること /　になった）  [null]
-    s "(The incident ended without Haruna / knowing anything at all.){#ch9_s_051}"
+    th "The incident ended without Haruna / knowing anything at all.{#ch9_s_051}"
     # JA[null]: サイト：（春奈は何もしらないまま事件は終わること /　になった）
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
@@ -561,7 +561,7 @@ label ch9:
     # [BG stage image=+35 → royal_reception_room] [TRANS trans("crossfade", 1000)]
     $ fade_fx("royal_reception_room")
     # [BGM bgm play=+22 → t21]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [SPRITE lay8 image=+797 → h 2]
     $ show_sprites(("h 2"))
     # アンриетта：そうですか、彼女も自分が / 生きていくための道を、見つけたのですね。  [voice 449]
@@ -650,18 +650,18 @@ label ch9:
     $ dissolve_fx("h_kiss_2", type="cg")
     # [TRANS trans("crossfade", 1000)] — fade_fx
     # [BGM bgm play=+17 → t16]
-    play music t16 fadein 1.0
+    $ play_bgm("t16", fadein=1.0)
     # サイト：え？  [voice 9316]
     voice "ch9_s_047"
     s "Huh? {#ch9_s_055}"
     # JA[9316]: サイト：え？
     # サイト：（このやわらかいものは一体……）  [null]
-    s "(What in the world is this soft thing…) {#ch9_s_056}"
+    th "What in the world is this soft thing…{#ch9_s_056}"
     # JA[null]: サイト：（このやわらかいものは一体……）
     # [SPRITE lay5 hide]
     $ show_sprites(None)
     # サイト：（ええい、こうなったら……）  [null]
-    s "(Screw it, if it's come to this…) {#ch9_s_057}"
+    th "Screw it, if it's come to this…{#ch9_s_057}"
     # JA[null]: サイト：（ええい、こうなったら……）
     # [EVENT_CG event image=+293 → h_kiss_3]
     $ dissolve_fx("h_kiss_3", type="cg")
@@ -696,7 +696,7 @@ label ch9:
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [BGM bgm play=+30 → t29]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE lay8 hide]
     $ show_sprites(("s 3 angry"))
     # [SPRITE lay1 image=+306 → l 1 angry]

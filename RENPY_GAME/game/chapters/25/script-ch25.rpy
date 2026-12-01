@@ -15,18 +15,18 @@ label ch25_1_scene_903:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。
-    s "(Several days have passed since the play ended. We still have no clue about the bomber.){#ch25_s_001}"
+    th "Several days have passed since the play ended. We still have no clue about the bomber.{#ch25_s_001}"
 
     # サイト：（調査は続けてるんだけど、
-    s "(I keep investigating, but I can't get any solid information. Louise is getting irritable, too…){#ch25_s_002}"
+    th "I keep investigating, but I can't get any solid information. Louise is getting irritable, too…{#ch25_s_002}"
 
     # サイト：（ギーシュとモンモランシーには
-    s "(I was right to send Guiche and Montmorency home.){#ch25_s_003}"
+    th "I was right to send Guiche and Montmorency home.{#ch25_s_003}"
 
     # サイト：（しかし、いつまでこの状態が
-    s "(But how long will this go on…?){#ch25_s_004}"
+    th "But how long will this go on…?{#ch25_s_004}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -50,7 +50,7 @@ label ch25_1_scene_903:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：なぁ、ルイズ。
     voice "ch25_s_005"
@@ -150,7 +150,7 @@ label ch25_1_scene_903:
     l "Because a familiar is a familiar! Nothing more, nothing less!{#ch25_l_006}"
 
     # サイト：（なんだかんだ言ったって、みんな手がかりが
-    s "(Whatever you say, they're all just frustrated about having no clues…){#ch25_s_012}"
+    th "Whatever you say, they're all just frustrated about having no clues…{#ch25_s_012}"
 
     play sound sfx_0082
     # [SPRITE   lay1     hide]
@@ -217,7 +217,7 @@ label ch25_1_scene_903:
 
     # タバサ：……うん。  [voice 15655]
     voice "ch25_t_006"
-    t "…Mm.{#ch25_t_006}"
+    t "…Mm."
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -234,7 +234,7 @@ label ch25_1_scene_903:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（シュヴァリエの称号……。
-    s "(The title of Chevalier… What kind of title is that?){#ch25_s_019}"
+    th "The title of Chevalier… What kind of title is that?{#ch25_s_019}"
 
     menu:
         "A knight's title?{#ch25_1_c_903_1}":
@@ -249,7 +249,7 @@ label ch25_1_scene_904:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -263,7 +263,7 @@ label ch25_1_scene_904:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # ルイズ：サイト……。  [voice 6776]
     voice "ch25_l_010"
-    l "Saito…{#ch25_l_010}"
+    l "Saito…"
 
     # キュルケ：ダーリン……。  [voice 3452]
     voice "ch25_k_004"
@@ -277,7 +277,7 @@ label ch25_1_scene_904:
 
     # ルイズ：シュヴァリエというのはね、
     voice "ch25_l_011"
-    l "A 'Chevalier' is a title granted to those who've achieved great deeds.{#ch25_l_011}"
+    l "A 'Chevalier' is a title granted to those who've achieved great deeds."
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：なるほどね。  [voice 12403]
@@ -293,7 +293,7 @@ label ch25_1_scene_905:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -338,7 +338,7 @@ label ch25_1_scene_906:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # サイト：もしかして、魔法使いの称号なのか？  [voice 12407]
@@ -355,7 +355,7 @@ label ch25_1_scene_906:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：シュヴァリエというのはね、
     voice "ch25_l_014"
-    l "A 'Chevalier' is a title granted to those who've achieved great deeds.{#ch25_l_014}"
+    l "A 'Chevalier' is a title granted to those who've achieved great deeds."
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -371,7 +371,7 @@ label ch25_1_scene_907:
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # ルイズ：ということは……。
@@ -476,7 +476,7 @@ label ch25_1_scene_908:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：やっぱり、あの手紙のことを聞いたのが
     voice "ch25_l_018"
@@ -514,7 +514,7 @@ label ch25_1_scene_909:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     hide]
@@ -536,7 +536,7 @@ label ch25_1_scene_910:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     hide]
@@ -558,7 +558,7 @@ label ch25_1_scene_911:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     hide]
@@ -580,7 +580,7 @@ label ch25_1_scene_912:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay1     hide]
@@ -697,7 +697,7 @@ label ch25_1_scene_913:
     $ fade_fx("town")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：タバサのヤツ……。
     voice "ch25_s_043"
@@ -724,7 +724,7 @@ label ch25_1_scene_914:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # サイト：まぁ、あんまり考えてもしかたがないよな。
@@ -733,7 +733,7 @@ label ch25_1_scene_914:
 
     # サイト：おーい、タバサー。  [voice 12427]
     voice "ch25_s_046"
-    s "Hey there, Tabitha~.{#ch25_s_046}"
+    s "Hey there, Tabitha~."
 
     # → next scene 917
     jump ch25_1_scene_917
@@ -742,7 +742,7 @@ label ch25_1_scene_915:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # サイト：しばらく、そっとしておいてやるか。
@@ -755,7 +755,7 @@ label ch25_1_scene_915:
 
     # サイト：おーい、タバサー。  [voice 12430]
     voice "ch25_s_049"
-    s "Hey there, Tabitha~.{#ch25_s_049}"
+    s "Hey there, Tabitha~."
 
     # → next scene 917
     jump ch25_1_scene_917
@@ -764,7 +764,7 @@ label ch25_1_scene_916:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # サイト：あの手紙ってなんだったんだろう。
@@ -789,7 +789,7 @@ label ch25_1_scene_916:
 
     # サイト：おーい、タバサー。  [voice 12436]
     voice "ch25_s_055"
-    s "Hey there, Tabitha~.{#ch25_s_055}"
+    s "Hey there, Tabitha~."
 
     # → next scene 917
     jump ch25_1_scene_917
@@ -798,7 +798,7 @@ label ch25_1_scene_917:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [LAYER    lay0     x=-96, y=0]

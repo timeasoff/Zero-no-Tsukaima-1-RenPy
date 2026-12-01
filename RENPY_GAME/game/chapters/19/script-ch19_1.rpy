@@ -15,7 +15,7 @@ label ch19_1_scene_739:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ついに作戦開始の朝が来てしまった）
-    s "(The morning of the operation has finally arrived.){#ch19_s_248}"
+    th "The morning of the operation has finally arrived.{#ch19_s_248}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
@@ -38,7 +38,7 @@ label ch19_1_scene_739:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # コルベール：では、状況をまとめてみましょうか。  [voice 1134]
     voice "ch19_c_075"
     c "Well, let's go over the situation.{#ch19_c_075}"
@@ -173,7 +173,7 @@ label ch19_1_scene_740:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+82, level=200]
     $ fade_fx("library_table")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -198,7 +198,7 @@ label ch19_1_scene_741:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+82, level=200]
     $ fade_fx("library_table")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -223,7 +223,7 @@ label ch19_1_scene_742:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+82, level=200]
     $ fade_fx("library_table")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -249,7 +249,7 @@ label ch19_1_scene_743:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+82, level=200]
     $ fade_fx("library_table")
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
@@ -344,7 +344,7 @@ label ch19_1_scene_744:
     $ fade_fx("dungeon")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # ルイズ：あーもう、なんでこの道は暗くて狭いのよ！
@@ -383,7 +383,7 @@ label ch19_1_scene_745:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+74, level=200]
     $ fade_fx("dungeon")
     # サイト：ウェザリーは、確かにそうかも
@@ -418,7 +418,7 @@ label ch19_1_scene_746:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+74, level=200]
     $ fade_fx("dungeon")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
@@ -444,7 +444,7 @@ label ch19_1_scene_747:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+74, level=200]
     $ fade_fx("dungeon")
     # サイト：春奈は元に戻らないのかな……。  [voice 11935]
@@ -473,7 +473,7 @@ label ch19_1_scene_748:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+74, level=200]
     $ fade_fx("dungeon")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -512,7 +512,7 @@ label ch19_1_scene_748:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay5     level=157]
     # [SPRITE   lay1     level=156]
     # [SPRITE   lay19    image=+940, level=153, dir=1A]
@@ -616,7 +616,7 @@ label ch19_1_scene_749:
     $ fade_fx("dungeon")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ふぅ。
     voice "ch19_l_210"
@@ -782,7 +782,7 @@ label ch19_1_scene_749:
 
     # タバサ：うん。  [voice 15608]
     voice "ch19_t_031"
-    t "Mm.{#ch19_t_031}"
+    t "Mm."
 
     # [SPRITE   lay6     image=+676, level=154, dir=1A]
     # キュルケ：というわけだから。

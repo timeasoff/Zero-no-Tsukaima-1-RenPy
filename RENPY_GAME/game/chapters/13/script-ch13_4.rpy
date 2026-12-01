@@ -11,7 +11,7 @@ label ch13_4_scene_1184:
     $ fade_fx("town_square")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：あ～～、いいお天気……。  [voice 2838]
     voice "ch13_k_125"
@@ -59,7 +59,7 @@ label ch13_4_scene_1184:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（……そんなこと急に言われても、
-    s "(You can't just spring that on me, you moody girl…){#ch13_s_137}"
+    th "You can't just spring that on me, you moody girl…{#ch13_s_137}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：しょうがないなぁ。
@@ -141,7 +141,7 @@ label ch13_4_scene_1184:
 
     play sound sfx_0080
     # null：ぽ～～ん！
-    th "Pon!{#ch13_th_003}"
+    th "Pon!"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：きゃっ！  [voice 2849]
@@ -150,7 +150,7 @@ label ch13_4_scene_1184:
 
     play sound sfx_0080
     # null：ぽ～～ん！
-    th "Pon!{#ch13_th_004}"
+    th "Pon!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -221,15 +221,15 @@ label ch13_4_scene_1184:
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0080
     # サイト：（さすがキュルケ。
-    s "(Kirche's coordination is great… wait!){#ch13_s_150}"
+    th "Kirche's coordination is great… wait!{#ch13_s_150}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     play sound sfx_0080
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # サイト：（な、なんですか、あの……、
-    s "(W-What are those two things swaying at Kirche's chest…?){#ch13_s_151}"
+    th "W-What are those two things swaying at Kirche's chest…?{#ch13_s_151}"
 
     # キュルケ：あはは。
     voice "ch13_k_140"
@@ -237,7 +237,7 @@ label ch13_4_scene_1184:
 
     play sound sfx_0080
     # null：ぽ～～ん！
-    th "Pon!{#ch13_th_005}"
+    th "Pon!"
 
     # ハルナ：そーれ！  [voice 1703]
     voice "ch13_ha_007"
@@ -245,7 +245,7 @@ label ch13_4_scene_1184:
 
     play sound sfx_0080
     # サイト：（……ゆ、揺れる……魔球？
-    s "(…A swaying… demonic ball? The charm and the thrill of it…){#ch13_s_152}"
+    th "…A swaying… demonic ball? The charm and the thrill of it…{#ch13_s_152}"
 
     play sound sfx_0080
     # サイト：（しまった、この世界は危険だらけで
@@ -262,7 +262,7 @@ label ch13_4_scene_1184:
 label ch13_4_scene_1185:
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [EVENT_CG event    image=+250, level=80]
     $ dissolve_fx("k_magic", type="cg")
     # [SPRITE   lay5     hide]
@@ -278,7 +278,7 @@ label ch13_4_scene_1185:
 
     # キュルケ：ダーリン、危ないっ！  [voice 2854]
     voice "ch13_k_141"
-    k "Darling, look out!{#ch13_k_141}"
+    k "Darling, look out!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -302,7 +302,7 @@ label ch13_4_scene_1185:
     # [SPRITE   lay6     hide, reset]
     # サイト：ぐはっ！  [voice 9065]
     voice "ch13_s_155"
-    s "Guh!{#ch13_s_155}"
+    s "Guh!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     x=144, y=416]
@@ -324,7 +324,7 @@ label ch13_4_scene_1185:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はうう。
     voice "ch13_s_157"
-    s "Eeeh. S-Sorry…{#ch13_s_157}"
+    s "Eeeh. S-Sorry…"
 
     # → next scene 1188
     jump ch13_4_scene_1188
@@ -332,15 +332,15 @@ label ch13_4_scene_1185:
 label ch13_4_scene_1186:
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [EVENT_CG event    image=+250, level=80]
     $ dissolve_fx("k_magic", type="cg")
     # サイト：（うわ、目を離すことができない。
-    s "(Wow, I can't look away. Is this what charm is…?){#ch13_s_158}"
+    th "Wow, I can't look away. Is this what charm is…?{#ch13_s_158}"
 
     # キュルケ：ダーリン、危ないっ！  [voice 2855]
     voice "ch13_k_142"
-    k "Darling, look out!{#ch13_k_142}"
+    k "Darling, look out!"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
@@ -365,7 +365,7 @@ label ch13_4_scene_1186:
     # [SPRITE   lay6     hide, reset]
     # サイト：ぐはっ！  [voice 9068]
     voice "ch13_s_159"
-    s "Guh!{#ch13_s_159}"
+    s "Guh!{#dupmerge_0002}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
@@ -397,7 +397,7 @@ label ch13_4_scene_1186:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はうう。
     voice "ch13_s_162"
-    s "Eeeh. S-Sorry…{#ch13_s_162}"
+    s "Eeeh. S-Sorry…"
 
     # → next scene 1188
     jump ch13_4_scene_1188
@@ -405,7 +405,7 @@ label ch13_4_scene_1186:
 label ch13_4_scene_1187:
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [EVENT_CG event    image=+250, level=80]
     $ dissolve_fx("k_magic", type="cg")
     # サイト：……ん？
@@ -442,7 +442,7 @@ label ch13_4_scene_1187:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ぐはっ！  [voice 9073]
     voice "ch13_s_164"
-    s "Guh!{#ch13_s_164}"
+    s "Guh!"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay7     image=+988, level=160, dir=2A]
@@ -463,7 +463,7 @@ label ch13_4_scene_1188:
     # [SPRITE   lay7     image=+988, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay7     image=+955, level=160, dir=1A]

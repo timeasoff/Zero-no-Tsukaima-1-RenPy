@@ -27,7 +27,7 @@ label ch11_2:
     # [BG stage image=+32, level=200] [TRANS 1000]
     # [BGM bgm play=+28 → t27]
     $ fade_fx("kitchen")
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     $ show_sprites(None)
     # [SPRITE lay5 image=+394, level=160, dir=1A]
     # サイト：（……駄目だ。 / どこにもいない）
@@ -61,7 +61,7 @@ label ch11_2:
     $ fade_fx("forest")
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+17 → t16]
-    play music t16 fadein 1.0
+    $ play_bgm("t16", fadein=1.0)
     # サイト：（……いた、春奈だ！）
     s "…There she is, Haruna!{#ch11_s_016}"
     # JA[13228]: サイト：（……いた、春奈だ！） — PROVISIONAL (dup of 13228)
@@ -224,7 +224,7 @@ label ch11_2:
     # [BG stage image=+26, level=200] [TRANS 1000]
     $ fade_fx("yard")
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE lay7 image=+951, level=160, dir=1A]
     # ハルナ：それでは皆さん、短い間でしたが / お世話になりました。 [voice 2578]
     voice "ch11_ha_020"
@@ -349,7 +349,7 @@ label ch11_2:
     $ fade_fx("classroom")
     # [SPRITE lay7 image=+955, level=160, dir=1A] [SPRITE lay6 image=+682, level=160, dir=1A]
     # [BGM bgm play=+28 → t27]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # ハルナ：キュルケさん、そんなにひっぱらないで / ください。 [voice 2583]
     voice "ch11_ha_025"
     ha "Kirche-san, please don't pull me so hard.{#ch11_ha_025}"
@@ -384,7 +384,7 @@ label ch11_2:
     $ fade_fx("yard")
     # [SPRITE lay7 image=+957, level=160, dir=1A] [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # ウェザリー：じゃあ、そろそろ……。 [voice 16084]
     voice "ch11_w_004"
     w "Well then, it's about time…{#ch11_w_004}"
@@ -408,7 +408,7 @@ label ch11_2_scene_474:
     # [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG stage image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE lay20 hide]
@@ -431,7 +431,7 @@ label ch11_2_scene_475:
     # [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG stage image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE lay20 hide]
@@ -471,7 +471,7 @@ label ch11_2_scene_476:
     # [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG stage image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE lay20 hide]
@@ -501,7 +501,7 @@ label ch11_2_scene_476:
 label ch11_2_scene_477:
     # ==== SCENE 477 ====
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG stage image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE lay1 image=+306, level=160, dir=1A]

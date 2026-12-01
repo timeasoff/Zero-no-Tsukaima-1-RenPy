@@ -114,19 +114,17 @@ translate russian strings:
     old "Let's wait a little.{#ch11_1_c_467_3}"
     new "Подождём немного."
 
-    old "Corridor{#ch11_map_471_1}"
-    new "Коридор"
 
     old "Classroom{#ch11_map_471_2}"
     new "Класс"
 
-    old "Courtyard{#ch11_map_471_3}"
+    old "Courtyard"
     new "Двор"
 
     old "Dining hall{#ch11_map_471_4}"
     new "Столовая"
 
-    old "Main street{#ch11_map_483_1}"
+    old "Main street"
     new "Главная улица"
 
     old "Back alley{#ch11_map_483_2}"
@@ -135,7 +133,7 @@ translate russian strings:
     old "Highway{#ch11_map_483_3}"
     new "Дорога"
 
-    old "Theater{#ch11_map_483_4}"
+    old "Theater"
     new "Театр"
 
     old "Then, do your best."
@@ -336,7 +334,7 @@ translate russian strings:
     old "Object.{#ch13_1_c_549_1}"
     new "Возразить."
 
-    old "Accept it.{#ch13_1_c_549_2}"
+    old "Accept it."
     new "Согласиться."
 
     old "Pout a little.{#ch13_1_c_549_3}"
@@ -360,16 +358,16 @@ translate russian strings:
     old "Scold everyone.{#ch13_1_c_559_3}"
     new "Отругать всех."
 
-    old "In front of the castle{#ch13_1_c_563_1}"
+    old "In front of the castle"
     new "Перед замком"
 
     old "The street{#ch13_1_c_563_2}"
     new "Улица"
 
-    old "The back alley{#ch13_1_c_563_3}"
+    old "The back alley"
     new "Задний переулок"
 
-    old "The main street{#ch13_1_c_563_4}"
+    old "The main street"
     new "Главная улица"
 
     old "Cute…{#ch13_2_c_1470_1}"
@@ -390,8 +388,6 @@ translate russian strings:
     old "W-Where did you meet them?{#ch13_2_c_1475_3}"
     new "Г-Где вы с ним познакомились?"
 
-    old "Accept it.{#ch13_2_c_1480_1}"
-    new "Согласиться."
 
     old "Look suspicious.{#ch13_2_c_1480_2}"
     new "Посмотреть с подозрением."
@@ -444,14 +440,8 @@ translate russian strings:
     old "The Princess was just playing, right?{#ch14_1_c_583_3}"
     new "Принцесса просто играла, да?"
 
-    old "In front of the castle{#ch14_1_c_588_1}"
-    new "Перед замком"
 
-    old "The main street{#ch14_1_c_588_2}"
-    new "Главная улица"
 
-    old "The back alley{#ch14_1_c_588_3}"
-    new "Задний переулок"
 
     old "The street{#ch14_1_c_588_4}"
     new "Большая дорога"
@@ -465,17 +455,9 @@ translate russian strings:
     old "You can't evaporate with a slight fever{#ch14_1_c_594_3}"
     new "С лёгким жаром ты не испаришь"
 
-    old "Corridor{#ch14_3_c_599_1}"
-    new "Коридор"
 
-    old "The main street{#ch14_3_c_599_2}"
-    new "Главная улица"
 
-    old "The back alley{#ch14_3_c_599_3}"
-    new "Задний переулок"
 
-    old "In front of the castle{#ch14_3_c_599_4}"
-    new "Перед замком"
 
     old "Kirche apparently is my sister{#ch14_3_c_604_1}"
     new "Кирке, оказывается, моя сестра"
@@ -810,14 +792,10 @@ translate russian strings:
     old "Tabitha's room{#ch21_3_c_795_1}"
     new "Комната Табасы"
 
-    old "Courtyard{#ch21_3_c_795_2}"
-    new "Двор"
 
-    old "Louise's room{#ch21_3_c_795_3}"
+    old "Louise's room"
     new "Комната Луизы"
 
-    old "Courtyard{#ch21_3_c_795_4}"
-    new "Двор"
 
     old "About the cooking contest{#ch21_3_c_800_1}"
     new "О кулинарном бое"
@@ -1071,11 +1049,7 @@ translate russian strings:
     old "A 'neglect play' is…{#ch25_2_c_918_3}"
     new "«Игра в пренебрежение» — это…"
 
-    old "Theater{#ch25_2_c_922_1}"
-    new "Театр"
 
-    old "Main street{#ch25_2_c_922_2}"
-    new "Главная улица"
 
     old "Back street{#ch25_2_c_922_3}"
     new "Задняя улица"
@@ -1302,7 +1276,7 @@ translate russian strings:
     old "No.{#ch5_10_c009}"
     new "Нет."
 
-    old "I do not know.{#ch5_11_c001}"
+    old "I do not know."
     new "Не знаю."
 
     old "I meant all of it!{#ch5_11_c002}"
@@ -1326,8 +1300,6 @@ translate russian strings:
     old "It was not just acting.{#ch5_11_c008}"
     new "Это были не просто слова из пьесы."
 
-    old "I do not know.{#ch5_11_c009}"
-    new "Не знаю."
 
     old "To the theater (stage){#ch5_6_c1408}"
     new "В театр (сцена)"
@@ -1335,14 +1307,12 @@ translate russian strings:
     old "To the auditorium{#ch5_6_c1413}"
     new "В зрительный зал"
 
-    old "To the main street{#ch5_6_c1418}"
+    old "To the main street"
     new "На главную улицу"
 
     old "To the inn{#ch5_6_c1423}"
     new "В гостиницу"
 
-    old "To the main street{#ch5_6_c1428}"
-    new "На главную улицу"
 
     old "I was worried about Kirche.{#ch5_6_c1409}"
     new "Я переживал за Кирхе."
@@ -1365,7 +1335,7 @@ translate russian strings:
     old "I'd love to try Montmon's cooking{#ch5_6_c1419}"
     new "Хочу попробовать кушанье Монмона"
 
-    old "What's your specialty?{#ch5_6_c1420}"
+    old "What's your specialty?"
     new "Что твоё фирменное блюдо?"
 
     old "Can you actually make something edible?{#ch5_6_c1421}"
@@ -1389,10 +1359,10 @@ translate russian strings:
     old "Change the subject{#ch5_7_c1137}"
     new "Перевести разговор"
 
-    old "Maybe I was serious?{#ch5_7_c1140}"
+    old "Maybe I was serious?"
     new "Может, я говорил серьёзно?"
 
-    old "It was only acting!{#ch5_7_c1141}"
+    old "It was only acting!"
     new "Это была просто роль!"
 
     old "Laugh it off{#ch5_7_c1142}"
@@ -1536,7 +1506,7 @@ translate russian strings:
     old "Kirche's Room"
     new "Комната Кирхе"
 
-    old "Looks like I'm actually getting hungry..."
+    old "Looks like I'm actually getting hungry…"
     new "Похоже, я и правда проголодался…"
 
     old "Yep! Starving, totally starving!!"
@@ -1548,7 +1518,7 @@ translate russian strings:
     old "Is this some kind of punishment game?"
     new "Это что, какое-то наказание?"
 
-    old "Ahh..."
+    old "Ahh…"
     new "А-а-а…"
 
     old "Does this have poison in it or something?"
@@ -1698,7 +1668,7 @@ translate russian strings:
     old "Kirche, are you all right!?{#ch2.3_L470}"
     new "Кирхе, ты в порядке?!"
 
-    old "Professor, are you all right!?{#ch2.3_L497}"
+    old "Professor, are you all right!?"
     new "Профессор, вы в порядке?!"
 
     old "Did something happen, Louise?{#ch2.4_m106a}"
@@ -1740,20 +1710,14 @@ translate russian strings:
     old "Leave"
     new "Завершить патруль"
 
-    old "Hallway{#ch2.4_hallway}"
-    new "Коридор"
 
     old "Kitchen"
     new "Кухня"
 
-    old "Courtyard"
-    new "Двор"
 
     old "Classroom"
     new "Класс"
 
-    old "Louise's Room{#ch2.4_lroom}"
-    new "Комната Луизы"
 
     old "I'd worry about anyone.{#ch2.5_m1266a}"
     new "Побеспокоился бы о любом."
@@ -1788,8 +1752,6 @@ translate russian strings:
     old "Stay by Haruna's side{#ch2.5_m115b}"
     new "Остаться рядом с Харуной"
 
-    old "Louise's Room{#ch2.5_lroom}"
-    new "Комната Луизы"
 
     old "Kirche's Room{#ch2.5_kroom}"
     new "Комната Кирхе"
@@ -1797,8 +1759,6 @@ translate russian strings:
     old "Tabitha's Room"
     new "Комната Табиты"
 
-    old "Hallway{#ch2.5_hallway}"
-    new "Коридор"
 
     old "Did I say something wrong?{#ch2.5_m1281a}"
     new "Я что-то не так сказал?"
@@ -1929,8 +1889,6 @@ translate russian strings:
     old "I'm just saying something objective.{#ch3_m173c}"
     new "Я просто говорю объективно."
 
-    old "Louise's room{#ch3_m178a}"
-    new "Комната Луизы"
 
     old "Kirche's room{#ch3_m178b}"
     new "Комната Кирхе"
@@ -1995,14 +1953,8 @@ translate russian strings:
     old "Yeah, it does bug me.{#ch3_m153c}"
     new "Да, правда беспокоит."
 
-    old "Hallway{#ch3.2.hallway}"
-    new "Коридор"
 
-    old "Hallway{#ch3.2.siesta}"
-    new "Коридор"
 
-    old "Louise's Room{#ch3.2.lroom}"
-    new "Комната Луизы"
 
     old "Did I do something?{#ch3_m1297a}"
     new "Я что-то натворил?"
@@ -2112,7 +2064,7 @@ translate russian strings:
     old "Tell her a story.{#ch3_m1059c}"
     new "Рассказать ей историю."
 
-    old "Is that a pair look?{#ch3_m1064a}"
+    old "Is that a pair look?"
     new "Это парный наряд, да?"
 
     old "Some skill, huh.{#ch3_m1064b}"
@@ -2130,13 +2082,13 @@ translate russian strings:
     old "It's written on Tabitha's face.{#ch3_m1069c}"
     new "Это видно по лицу Табиты."
 
-    old "Because you're an exhibitionist?{#ch3_m1074a}"
+    old "Because you're an exhibitionist?"
     new "Эксгибиционистка, что ли?"
 
-    old "To let off steam?{#ch3_m1074b}"
+    old "To let off steam?"
     new "Чтобы снять стресс?"
 
-    old "Some wish to become someone else?{#ch3_m1074c}"
+    old "Some wish to become someone else?"
     new "Желание быть кем-то другим?"
 
     old "That can't be helped.{#ch3_m1079a}"
@@ -2157,20 +2109,12 @@ translate russian strings:
     old "Actually, it was me…{#ch4_m219c}"
     new "Собственно, это был я…"
 
-    old "Louise's Room{#ch4.2_lroom}"
-    new "Комната Луизы"
 
     old "Kitchen{#ch4.2_kitchen}"
     new "Кухня"
 
-    old "Courtyard{#ch4.2_yard}"
-    new "Двор"
 
-    old "Hallway{#ch4.2_hallway}"
-    new "Коридор"
 
-    old "Louise's Room{#ch4.2_hroom}"
-    new "Комната Луизы"
 
     old "Leave{#ch4.2_leave}"
     new "Отправиться"
@@ -2256,17 +2200,11 @@ translate russian strings:
     old "Someday, somehow, it'll all work out.{#ch4.4_c247c}"
     new "Когда-нибудь всё как-нибудь наладится."
 
-    old "Main Street{#ch4.4_m1367}"
+    old "Main Street"
     new "Главная улица"
 
-    old "Main Street{#ch4.4_m1372}"
-    new "Главная улица"
 
-    old "Main Street{#ch4.4_m1377}"
-    new "Главная улица"
 
-    old "Main Street{#ch4.4_m1382}"
-    new "Главная улица"
 
     old "Leave{#ch4.4_leave}"
     new "Отправиться"
@@ -2310,7 +2248,7 @@ translate russian strings:
     old "She really is hardworking, isn't she?"
     new "Луиза-то трудолюбивая, да?"
 
-    old "Why not try doing it without relying on books?{#ch4.6_c1086}"
+    old "Why not try doing it without relying on books?"
     new "А не попробовать ли без книг?"
 
     old "Why not ask Tabitha about it?"
@@ -2427,7 +2365,7 @@ translate russian strings:
     old "Don't chase after those who leave"
     new "Не догонять уходящих"
 
-    old "That's not true!{#ch5_4_c1384}"
+    old "That's not true!"
     new "Это неправда!"
 
     old "Well, you're right."
@@ -2469,7 +2407,7 @@ translate russian strings:
     old "Don't worry about it!"
     new "Не беспокойся!"
 
-    old "It's always like that, isn't it?{#ch5_4_c1406}"
+    old "It's always like that, isn't it?"
     new "Всегда так, правда?"
 
     old "What a horrible story"
@@ -2517,8 +2455,6 @@ translate russian strings:
     old "Just a bombing fanatic"
     new "Просто фанат взрывов"
 
-    old "In front of the castle"
-    new "Перед замком"
 
     old "Down a back street"
     new "По переулку"

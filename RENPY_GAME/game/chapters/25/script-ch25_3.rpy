@@ -11,7 +11,7 @@ label ch25_3_scene_933:
     $ fade_fx("cafe_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：サイト。
     voice "ch25_l_043"
@@ -98,7 +98,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [EVENT_CG event    image=+246, level=80]
     $ dissolve_fx("k_t", type="cg")
     # [TRANS trans("crossfade", 1000)]
@@ -155,7 +155,7 @@ label ch25_3_scene_933:
     $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
     # null：………。
-    th "… … …{#ch25_th_006}"
+    th "… … …"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -164,7 +164,7 @@ label ch25_3_scene_933:
     $ fade_fx("cafe_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # ハルナ：あれ？
@@ -247,7 +247,7 @@ label ch25_3_scene_933:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：どうしたの、キュルケ？  [voice 6813]
@@ -382,7 +382,7 @@ label ch25_3_scene_933:
     s "But I understand how confused Tabitha must feel. To be told something like that suddenly…{#ch25_s_128}"
 
     # サイト：（今日、一緒に街を歩いたのって、
-    s "(Walking through town together today was—an escape from reality, I suppose…){#ch25_s_129}"
+    th "Walking through town together today was—an escape from reality, I suppose…{#ch25_s_129}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+506, level=160, dir=1B]
@@ -450,10 +450,10 @@ label ch25_3_scene_933:
     $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（と言ったものの……。
-    s "(Even as I said it… What on earth is going on? Why would Gallia want Haruna…?){#ch25_s_135}"
+    th "Even as I said it… What on earth is going on? Why would Gallia want Haruna…?{#ch25_s_135}"
 
     # サイト：（きっとタバサも、相当悩んじゃってるん
-    s "(Tabitha must be worrying a lot, too… I want to help somehow…){#ch25_s_136}"
+    th "Tabitha must be worrying a lot, too… I want to help somehow…{#ch25_s_136}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -466,7 +466,7 @@ label ch25_3_scene_1214:
     $ fade_fx("forest_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：やれやれ、なんだかやっかいなことに
     voice "ch25_s_137"
@@ -506,7 +506,7 @@ label ch25_3_scene_1214:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15366]
     voice "ch25_t_059"
-    t "Mm.{#ch25_t_059}"
+    t "Mm."
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
@@ -557,7 +557,7 @@ label ch25_3_scene_1214:
 label ch25_3_scene_1215:
 
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [EVENT_CG event    image=+244, level=80]
     $ dissolve_fx("t_s_up", type="cg")
     # サイト：旅の目印に使ってたのかな。  [voice 9000]
@@ -586,7 +586,7 @@ label ch25_3_scene_1215:
 label ch25_3_scene_1216:
 
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [EVENT_CG event    image=+244, level=80]
     $ dissolve_fx("t_s_up", type="cg")
     # サイト：占いに使われてるね。  [voice 9003]
@@ -624,7 +624,7 @@ label ch25_3_scene_1216:
 label ch25_3_scene_1217:
 
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [EVENT_CG event    image=+244, level=80]
     $ dissolve_fx("t_s_up", type="cg")
     # サイト：時刻とか見たり。  [voice 9007]
@@ -649,7 +649,7 @@ label ch25_3_scene_1217:
 
     # タバサ：不思議。  [voice 15378]
     voice "ch25_t_071"
-    t "Strange.{#ch25_t_071}"
+    t "Strange."
 
     # → next scene 1218
     jump ch25_3_scene_1218
@@ -657,7 +657,7 @@ label ch25_3_scene_1217:
 label ch25_3_scene_1218:
 
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [EVENT_CG event    image=+244, level=80]
     $ dissolve_fx("t_s_up", type="cg")
     # [SPRITE   lay5     hide]
@@ -675,7 +675,7 @@ label ch25_3_scene_1218:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15379]
     voice "ch25_t_072"
-    t "Mm.{#ch25_t_072}"
+    t "Mm."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：見上げて全く馴染みのない夜空ってだけで、
@@ -708,7 +708,7 @@ label ch25_3_scene_1218:
     s "Ha ha, ha ha ha…{#ch25_s_160}"
 
     # サイト：（ひょっとして、今のは俺をなぐさめて
-    s "(Maybe she was trying to comfort me just now?){#ch25_s_161}"
+    th "Maybe she was trying to comfort me just now?{#ch25_s_161}"
 
     # タバサ：今度また……。  [voice 15382]
     voice "ch25_t_075"
@@ -730,7 +730,7 @@ label ch25_3_scene_1218:
 
     # タバサ：うん。  [voice 15384]
     voice "ch25_t_077"
-    t "Mm.{#ch25_t_077}"
+    t "Mm."
 
     stop sound
     # [BGM      bgm      stop=1000]

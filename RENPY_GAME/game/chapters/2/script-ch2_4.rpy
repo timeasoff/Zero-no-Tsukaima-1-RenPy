@@ -15,17 +15,17 @@ label ch2_4:
     $ fade_fx("yard", new_music="t26", sprites=("s 4 angry",))
 
     voice "ch2.4_s_001"
-    s "Damn it! The bomb user got away...!? Nowhere in sight."
+    s "Damn it! The bomb user got away…!? Nowhere in sight."
 
     voice "ch2.4_d_001"
     d "Partner, it's not just the bomb user. Take a look around."
 
     voice "ch2.4_s_002"
-    s "Huh... Aah! Those guys have vanished too!?"
+    s "Huh… Aah! Those guys have vanished too!?"
 
     $ show_sprites(("k 1 angry", "l 3 angry"))
     voice "ch2.4_k_001"
-    k "Whaaat? When did they...!"
+    k "Whaaat? When did they…!"
 
     voice "ch2.4_l_001"
     l "They slipped away in that explosion? Then that bomb user really was their accomplice?"
@@ -36,7 +36,7 @@ label ch2_4:
 
     $ show_sprites("c 1 sad")
     voice "ch2.4_c_001"
-    c "But that explosion — what in the world...?"
+    c "But that explosion — what in the world…?"
 
     $ show_sprites(("c 1 sad", "s 2 sad"))
     voice "ch2.4_s_003"
@@ -44,7 +44,7 @@ label ch2_4:
 
     $ show_sprites(("c 1", "s 2 sad"))
     voice "ch2.4_c_002"
-    c "Ah, no, there's just something bothering me... More importantly, I'll report this to the academy. You all go back to the classroom."
+    c "Ah, no, there's just something bothering me… More importantly, I'll report this to the academy. You all go back to the classroom."
 
     $ show_sprites(("l 1", "s 2 sad"))
     voice "ch2.4_l_002"
@@ -52,7 +52,7 @@ label ch2_4:
 
     $ show_sprites(("k 4 sad", "s 2 sad"))
     voice "ch2.4_k_003"
-    k "I'm not satisfied at all. It's like I didn't get to burn enough..."
+    k "I'm not satisfied at all. It's like I didn't get to burn enough…"
 
     $ show_sprites(("k 4 sad", "s 4"))
     voice "ch2.4_s_004"
@@ -64,7 +64,7 @@ label ch2_4:
 
     $ show_sprites(("l 3 angry", "s 4"))
     voice "ch2.4_l_003"
-    l "...Why is that the only thing you ever notice?"
+    l "…Why is that the only thing you ever notice?"
 
     $ show_sprites(("l 3 angry", "s 2"))
     voice "ch2.4_s_005"
@@ -80,7 +80,7 @@ label ch2_4:
     th "In the end, we didn't find a single clue about the intruders."
     th "The ease with which the academy was infiltrated seems to be an issue — the teachers have started a meeting."
     th "So we're left not knowing the details after all. I just can't feel at ease."
-    th "More than that, I'm bothered by how persistently those guys were after Haruna... I doubt they've given up after today."
+    th "More than that, I'm bothered by how persistently those guys were after Haruna… I doubt they've given up after today."
 
     $ fade_fx("hallway_evening", sprites=("l 3 sad", "s 1 sad"))
     voice "ch2.4_l_005"
@@ -119,7 +119,7 @@ label ch2_4:
 label ch2_4_map:
     $ choices = []
     if "hallway" not in ch2_4_visited:
-        $ choices.append({"char": "louise", "text": "Hallway{#ch2.4_hallway}", "target": "hallway_ch2_4"})
+        $ choices.append({"char": "louise", "text": "Hallway", "target": "hallway_ch2_4"})
     if "kitchen" not in ch2_4_visited:
         $ choices.append({"char": "siesta", "text": "Kitchen", "target": "kitchen_ch2_4"})
     if "yard" not in ch2_4_visited:
@@ -127,7 +127,7 @@ label ch2_4_map:
     if "classroom" not in ch2_4_visited:
         $ choices.append({"text": "Classroom", "target": "classroom_ch2_4"})
     if "l_room" not in ch2_4_visited:
-        $ choices.append({"char": "haruna", "text": "Louise's Room{#ch2.4_lroom}", "target": "l_room_ch2_4"})
+        $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "l_room_ch2_4"})
     $ choices.append({"text": "Leave", "target": "ch2_4_leave"})
     $ sprite_choice(choices)
     jump ch2_4_map
@@ -153,7 +153,7 @@ label ch2_4_room:
     # дверь: Сайто возвращается в комнату (SE +57 → open_door, +56 → close_door)
     stop music fadeout 1.0
     call open_door("left", "louise_room_night") from _call_open_door_8
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     $ show_sprites("s 1")
 
     voice "ch2.4_s_010"
@@ -171,7 +171,7 @@ label ch2_4_room:
     voice "ch2.4_ha_001"
     ha "Welcome back. How was the patrol?"
 
-    th "Ah... having girls welcome me home can make me feel this happy."
+    th "Ah… having girls welcome me home can make me feel this happy."
 
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch2.4_s_011"
@@ -179,7 +179,7 @@ label ch2_4_room:
 
     $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch2.4_l_010"
-    l "Hmm...{#ch2.4_l_010}"
+    l "Hmm…{#ch2.4_l_010}"
 
     voice "ch2.4_s_012"
     s "And that's a reply completely devoid of interest."
@@ -199,14 +199,14 @@ label ch2_4_room:
     l "Yes, yes. Good work."
 
     voice "ch2.4_s_014"
-    s "......{#ch2.4_s_014}"
+    s "……{#ch2.4_s_014}"
 
     voice "ch2.4_l_013"
-    l "......{#ch2.4_l_013}"
+    l "……{#ch2.4_l_013}"
 
     $ show_sprites(("si 1", "s 1 sad"))
     voice "ch2.4_si_002"
-    si "U-um, Miss Vallière seems tired, so..."
+    si "U-um, Miss Vallière seems tired, so…"
 
     th "I-is that so?"
 
@@ -229,11 +229,11 @@ label ch2_4_room:
             l "N-nothing in particular."
 
             voice "ch2.4_s_017"
-            s "Is that so? Hmm... then I guess it's fine."
+            s "Is that so? Hmm… then I guess it's fine."
 
             $ show_sprites(("l 1", "s 1 sad"))
             voice "ch2.4_l_016"
-            l "...Really, it's nothing. There's no need to worry."
+            l "…Really, it's nothing. There's no need to worry."
 
             $ update_sympathy(10, char_key="louise")
             $ tndl(30)
@@ -243,7 +243,7 @@ label ch2_4_room:
             s "Hmm. If you say so, I suppose it's fine, but don't push yourself too hard."
 
             voice "ch2.4_l_017"
-            l "I'm not. ...Honestly."
+            l "I'm not. …Honestly."
 
             jump ch2_4_dinner
 
@@ -254,16 +254,16 @@ label ch2_4_room:
             s "Did something happen, Siesta?{#ch2.4_s_019}"
 
             voice "ch2.4_si_003"
-            si "Huh, me...?"
+            si "Huh, me…?"
 
             voice "ch2.4_s_020"
-            s "Well, you looked kind of scared to ask Louise anything, so..."
+            s "Well, you looked kind of scared to ask Louise anything, so…"
 
             $ update_sympathy(-10, char_key="siesta")
 
             $ show_sprites(("si 4 sad", "s 1 sad"))
             voice "ch2.4_si_004"
-            si "......{#ch2.4_si_004}"
+            si "……{#ch2.4_si_004}"
 
             jump ch2_4_dinner
 
@@ -283,13 +283,13 @@ label ch2_4_room:
             s "That's a relief."
 
             voice "ch2.4_l_018"
-            l "...Hmph.{#ch2.4_l_018}"
+            l "…Hmph.{#ch2.4_l_018}"
 
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
 
             voice "ch2.4_ha_003"
-            ha "I still feel a little sluggish, though... But I think I'm mostly okay now."
+            ha "I still feel a little sluggish, though… But I think I'm mostly okay now."
 
             voice "ch2.4_s_023"
             s "You'd better not overdo it. Rest properly until you're fully recovered."
@@ -331,7 +331,7 @@ label ch2_4_dinner:
 
     $ fade_fx("ha_sick_3", type="cg")
     voice "ch2.4_ha_005"
-    ha "Yeah... I didn't have an appetite, so not yet. But if you're with me, Hiraga-kun, I might be able to eat."
+    ha "Yeah… I didn't have an appetite, so not yet. But if you're with me, Hiraga-kun, I might be able to eat."
 
     $ fade_fx("louise_room_night", sprites=("l 3 angry", "s 1"))
     voice "ch2.4_l_019"
@@ -363,16 +363,16 @@ label ch2_4_dinner:
 
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch2.4_s_031"
-    s "Well, even if you say that... Haruna is from the same world as me, and she's sick. What's wrong with being kind to her?"
+    s "Well, even if you say that… Haruna is from the same world as me, and she's sick. What's wrong with being kind to her?"
 
     $ show_sprites(("l 3 sad", "s 1 sad"))
     voice "ch2.4_l_024"
-    l "That's..."
+    l "That's…"
 
     play sound open_door
     $ show_sprites(("si 1", "s 1 happy"))
     voice "ch2.4_si_008"
-    si "I brought your dinner. The soup is a little lukewarm, though..."
+    si "I brought your dinner. The soup is a little lukewarm, though…"
 
     $ show_sprites(("l 1", "s 1 happy"))
     voice "ch2.4_s_032"
@@ -380,7 +380,7 @@ label ch2_4_dinner:
 
     $ show_sprites(("l 1", "s 1 happy"))
     voice "ch2.4_l_025"
-    l "...Hmph.{#ch2.4_l_025}"
+    l "…Hmph.{#ch2.4_l_025}"
 
     $ fade_fx("ha_sick_3", type="cg")
     voice "ch2.4_ha_006"
@@ -395,7 +395,7 @@ label ch2_4_dinner:
     voice "ch2.4_si_010"
     si "Yes, that's right."
 
-    th "...It should be a warm atmosphere, but somehow the air feels strangely heavy."
+    th "…It should be a warm atmosphere, but somehow the air feels strangely heavy."
 
     voice "ch2.4_ha_008"
     ha "Well then, thank you for the meal."
@@ -407,14 +407,14 @@ label ch2_4_dinner:
     ha "No, this much is fine."
 
     voice "ch2.4_s_034"
-    s "Still, though... Then, shall I feed you? Here, say ahh."
+    s "Still, though… Then, shall I feed you? Here, say ahh."
 
     $ dissolve_fx("ha_sick_2", type="cg", stop_music=True)
     voice "ch2.4_ha_010"
-    ha "Eh..."
+    ha "Eh…"
 
     voice "ch2.4_si_011"
-    si "...!?"
+    si "…!?{#ellip_018_a}"
 
     $ fade_fx("louise_room_night", new_music="t29", sprites=("l 3 angry",))
     voice "ch2.4_l_026"
@@ -436,7 +436,7 @@ label ch2_4_dinner:
 
     $ fade_fx("ha_sick_2", type="cg")
     voice "ch2.4_ha_011"
-    ha "Hiraga-kun, you're so kind..."
+    ha "Hiraga-kun, you're so kind…"
 
     $ fade_fx("louise_room_night", sprites=("l 3 angry", "s 1 sad"))
     voice "ch2.4_l_029"
@@ -448,7 +448,7 @@ label ch2_4_dinner:
 
     $ show_sprites(("si 4 sad", "s 1 sad"))
     voice "ch2.4_si_012"
-    si "Um, I don't think that's really the issue..."
+    si "Um, I don't think that's really the issue…"
 
     $ show_sprites("s 1 sad")
     voice "ch2.4_s_038"
@@ -472,7 +472,7 @@ label ch2_4_dinner:
             l "I finished dinner long ago!"
 
             voice "ch2.4_s_041"
-            s "Is that so? But if you're this irritated, then... are you on a diet or something?"
+            s "Is that so? But if you're this irritated, then… are you on a diet or something?"
 
             $ show_sprites(("l 1 sad", "s 3 sad"))
             voice "ch2.4_l_032"
@@ -494,7 +494,7 @@ label ch2_4_dinner:
 
             $ show_sprites(("l 1 sad", "s 3"))
             voice "ch2.4_l_034"
-            l "Um... I'm telling you, what are we even talking about?"
+            l "Um… I'm telling you, what are we even talking about?"
 
             jump ch2_4_after
 
@@ -523,7 +523,7 @@ label ch2_4_dinner:
             s "Yeah, you're right. I think so too."
 
             voice "ch2.4_l_037"
-            l "...As long as you understand."
+            l "…As long as you understand."
 
             jump ch2_4_after
 
@@ -544,11 +544,11 @@ label ch2_4_dinner:
 
             $ show_sprites(("l 1 sad", "s 3 sad"))
             voice "ch2.4_l_039"
-            l "...It's true that talking with you gives me a headache. But I'm not going to fake being sick just to stay in bed."
+            l "…It's true that talking with you gives me a headache. But I'm not going to fake being sick just to stay in bed."
 
             $ fade_fx("ha_sick_3", type="cg")
             voice "ch2.4_ha_012"
-            ha "...Oh, is that so?"
+            ha "…Oh, is that so?"
 
             $ fade_fx("louise_room_night", sprites=("l 1 sad", "s 1"))
             voice "ch2.4_l_040"
@@ -572,7 +572,7 @@ label ch2_4_after:
 
     $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch2.4_l_042"
-    l "...B-because!"
+    l "…B-because!"
 
     $ fade_fx("ha_sick_3", type="cg")
     voice "ch2.4_ha_013"
@@ -582,14 +582,14 @@ label ch2_4_after:
     l "!!{#ch2.4_l_043}"
 
     voice "ch2.4_s_052"
-    s "Haruna..."
+    s "Haruna…"
 
     voice "ch2.4_ha_014"
     ha "Hiraga-kun is not Miss Louise's tool. You of all people should know that, shouldn't you?"
 
     $ fade_fx("louise_room_night", sprites=("l 3 angry",))
     voice "ch2.4_l_044"
-    l "I... I have no reason to be told that by you!"
+    l "I… I have no reason to be told that by you!"
 
     voice "ch2.4_l_045"
     l "And what's more! Sick, sick, sick — is being sick really so great? I don't care about Saito anymore!"

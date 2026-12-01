@@ -177,7 +177,7 @@ label ch3_7_195:
     $ show_sprites(("s 3 sad", "si 1 sad"))
 
     voice "ch3.7_s_013"
-    s "Hmm…"
+    s "Hmm…{#ellip_006_b}"
 
     # [lay5 +390]
     $ show_sprites(("s 1", "si 1 sad"))
@@ -644,7 +644,7 @@ label ch3_7_206:
 
     # [lay7 +951] (тот же кадр)
     voice "ch3.7_ha_026"
-    ha "…Yeah."
+    ha "…Yeah.{#ellip_023_b}"
 
     # [BGM stop=1000]; смена локации: [BG +14 → +26 yard], TRANS crossfade, [BGM +28] → t27
     stop music fadeout 1.0

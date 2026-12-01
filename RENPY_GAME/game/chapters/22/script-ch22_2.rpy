@@ -25,7 +25,7 @@ label ch22_2:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+215, level=80]
@@ -53,7 +53,7 @@ label ch22_2:
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
@@ -65,7 +65,7 @@ label ch22_2:
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+445, level=160, dir=2C]
@@ -87,7 +87,7 @@ label ch22_2:
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
@@ -103,7 +103,7 @@ label ch22_2:
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # [SPRITE   lay1     image=+330, level=160, dir=1C]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     hide]
@@ -133,7 +133,7 @@ label ch22_2:
     $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
@@ -150,7 +150,7 @@ label ch22_2:
     stop music fadeout 1.0
     play sound sfx_0057
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+712, level=140, dir=2A]
     # [SPRITE   lay6     hide]
@@ -178,7 +178,7 @@ label ch22_2:
     $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     play sound sfx_0039
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay2     x=-96, y=0]
@@ -232,7 +232,7 @@ label ch22_2:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -273,7 +273,7 @@ label ch22_2:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -285,7 +285,7 @@ label ch22_2:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -326,7 +326,7 @@ label ch22_2:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
@@ -353,7 +353,7 @@ label ch22_2_scene_817:
     $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：調理が始まってしばらく経ったけど、
     voice "ch22_s_035"
@@ -370,11 +370,11 @@ label ch22_2_scene_817:
     s "Kirche first. Gah! What's that!?{#ch22_s_036}"
 
     # サイト：（キュルケは、黒光りした生き物から
-    s "(Kirche is squeezing the meat out of some glossy black creature, extracting a purple, thick liquid.){#ch22_s_037}"
+    th "Kirche is squeezing the meat out of some glossy black creature, extracting a purple, thick liquid.{#ch22_s_037}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（見た目すごいけど……あれ食えるのか？
-    s "(It looks awful… Can you even eat that? Wait—am I the one eating it?){#ch22_s_038}"
+    th "It looks awful… Can you even eat that? Wait—am I the one eating it?{#ch22_s_038}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -409,7 +409,7 @@ label ch22_2_scene_817:
     k "It's a secret. More secrets make things more fun, don't they? Both cooking and… men and women, right?{#ch22_k_016}"
 
     # サイト：（おいおい、がぜん不安になってきたぞ……）
-    s "(Whoa, I'm getting worried now…){#ch22_s_041}"
+    th "Whoa, I'm getting worried now…{#ch22_s_041}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -419,7 +419,7 @@ label ch22_2_scene_817:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（次は、ルイズだ）
-    s "(Next is Louise.){#ch22_s_042}"
+    th "Next is Louise.{#ch22_s_042}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -510,14 +510,14 @@ label ch22_2_scene_817:
     $ dissolve_fx("si_cook", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（次は、シエスタだ）
-    s "(Next is Siesta.){#ch22_s_048}"
+    th "Next is Siesta.{#ch22_s_048}"
 
     play sound sfx_0081
     # シエスタ：………。
     si "…{#ch22_si_026}"
 
     # サイト：（シエスタ……。
-    s "(Siesta… She looks so serious…){#ch22_s_049}"
+    th "Siesta… She looks so serious…{#ch22_s_049}"
 
     # サイト：あ、これうまそ。
     voice "ch22_s_050"
@@ -713,7 +713,7 @@ label ch22_2_scene_817:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（……あれ？
-    s "(…Huh? What's Haruna doing? It looks like she's cutting a cucumber monster…){#ch22_s_066}"
+    th "…Huh? What's Haruna doing? It looks like she's cutting a cucumber monster…{#ch22_s_066}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
@@ -722,7 +722,7 @@ label ch22_2_scene_817:
     ha "Why does it keep growing back no matter how much I cut it? How am I supposed to slice this?{#ch22_ha_004}"
 
     # サイト：（……それ、本当に野菜なのか？
-    s "(…Is that really a vegetable? Or something that shouldn't exist in this world…){#ch22_s_067}"
+    th "…Is that really a vegetable? Or something that shouldn't exist in this world…{#ch22_s_067}"
 
     play sound sfx_0064
     # [SPRITE   lay7     image=+955, level=160, dir=1A]
@@ -736,7 +736,7 @@ label ch22_2_scene_817:
     ha "Burdock like konjac… cabbage like plastic… How do they eat these in this world…?{#ch22_ha_006}"
 
     # サイト：（やっぱり、見慣れない食材に苦戦してるな）
-    s "(She's struggling with unfamiliar ingredients, after all.){#ch22_s_068}"
+    th "She's struggling with unfamiliar ingredients, after all.{#ch22_s_068}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
@@ -746,7 +746,7 @@ label ch22_2_scene_817:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（そして、タバサは……っと）
-    s "(And Tabitha…){#ch22_s_069}"
+    th "And Tabitha…{#ch22_s_069}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -763,7 +763,7 @@ label ch22_2_scene_817:
     t "…{#ch22_t_004}"
 
     # サイト：（ずっと本を読んでるみたいだけど……、
-    s "(She seems to be reading the whole time… Is she really all right?){#ch22_s_071}"
+    th "She seems to be reading the whole time… Is she really all right?{#ch22_s_071}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
@@ -782,7 +782,7 @@ label ch22_2_scene_817:
     o "Hmm hmm. Bridal training is going well, too, I see.{#ch22_o_004}"
 
     # サイト：（後は、料理の完成をゆっくりと
-    s "(All that's left is to wait patiently for the food to be done… Gaku gaku buru buru…){#ch22_s_072}"
+    th "All that's left is to wait patiently for the food to be done… Gaku gaku buru buru…{#ch22_s_072}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -800,7 +800,7 @@ label ch22_2_scene_818:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # コルベール：それでは、まもなく終了時間となります。  [voice 1170]
     voice "ch22_c_004"
     c "Well then, it'll be time to finish soon.{#ch22_c_004}"
@@ -903,22 +903,22 @@ label ch22_2_scene_818:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（綺麗に片付いた調理台の上を見ると……）
-    s "(Looking at the tidy counters…){#ch22_s_074}"
+    th "Looking at the tidy counters…{#ch22_s_074}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（あれ、キュルケの台には
-    s "(Huh? On Kirche's counter there's only an empty glass. Did she fail?){#ch22_s_075}"
+    th "Huh? On Kirche's counter there's only an empty glass. Did she fail?{#ch22_s_075}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（春奈の台には、大きなボウルが置いてある。
-    s "(On Haruna's counter there's a big bowl. The lid's closed, so I can't see inside.){#ch22_s_076}"
+    th "On Haruna's counter there's a big bowl. The lid's closed, so I can't see inside.{#ch22_s_076}"
 
     # サイト：（ルイズとシエスタは……煮込みモノか。
-    s "(Louise and Siesta… something stewed. Big pots with ladles stuck in them.){#ch22_s_077}"
+    th "Louise and Siesta… something stewed. Big pots with ladles stuck in them.{#ch22_s_077}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（タバサは……。
-    s "(Tabitha… a cloth over a big plate. What's under it is a complete mystery.){#ch22_s_078}"
+    th "Tabitha… a cloth over a big plate. What's under it is a complete mystery.{#ch22_s_078}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
@@ -933,7 +933,7 @@ label ch22_2_scene_818:
     k "Understood, Mr. Colbert.{#ch22_k_020}"
 
     # サイト：（さて、いよいよか……）
-    s "(Well, here we go…){#ch22_s_079}"
+    th "Well, here we go…{#ch22_s_079}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -951,7 +951,7 @@ label ch22_2_scene_819:
     $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ではみなさん、グラスをご用意ください。
     voice "ch22_k_021"
@@ -970,7 +970,7 @@ label ch22_2_scene_819:
     c "This is perfect as an aperitif, isn't it.{#ch22_c_008}"
 
     # サイト：（うわぁ、見るからにヤバそうな粘り気）
-    s "(Whoa, it looks dangerously viscous…){#ch22_s_080}"
+    th "Whoa, it looks dangerously viscous…{#ch22_s_080}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay9     hide]
@@ -1003,7 +1003,7 @@ label ch22_2_scene_820:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay1     hide]
@@ -1027,7 +1027,7 @@ label ch22_2_scene_820:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：え、まじ？  [voice 12182]
     voice "ch22_s_082"
-    s "Eh, seriously?{#ch22_s_082}"
+    s "Eh, seriously?"
 
     # → next scene 823
     jump ch22_2_scene_823
@@ -1037,7 +1037,7 @@ label ch22_2_scene_821:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay1     hide]
@@ -1079,7 +1079,7 @@ label ch22_2_scene_821:
     $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：お、おいおい、
     voice "ch22_s_085"
@@ -1099,11 +1099,11 @@ label ch22_2_scene_822:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # サイト：（くそっ……俺も男だっ！！）
-    s "(Damn… I'm a man too!!){#ch22_s_086}"
+    th "Damn… I'm a man too!!{#ch22_s_086}"
 
     # → next scene 823
     jump ch22_2_scene_823
@@ -1113,7 +1113,7 @@ label ch22_2_scene_823:
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
@@ -1156,14 +1156,14 @@ label ch22_2_scene_823:
     s "…{#ch22_s_088}"
 
     # サイト：（……死ねる）
-    s "(…I can die now){#ch22_s_089}"
+    th "…I can die now{#ch22_s_089}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：どおかしら、ダーリン。
     voice "ch22_k_027"

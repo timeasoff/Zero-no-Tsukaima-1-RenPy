@@ -11,7 +11,7 @@ label ch23_2_scene_868:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # サイト：おいおい、いきなり城に来ちゃって
@@ -47,7 +47,7 @@ label ch23_2_scene_868:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：（くいくい）  [voice 15652]
     voice "ch23_t_007"
-    t "(Tug tug){#ch23_t_007}"
+    th "Tug tug{#ch23_t_007}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -57,7 +57,7 @@ label ch23_2_scene_868:
 
     # タバサ：頑張る。  [voice 15653]
     voice "ch23_t_008"
-    t "I'll do my best.{#ch23_t_008}"
+    t "I'll do my best."
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：ああ、頑張るさ。  [voice 12318]
@@ -141,7 +141,7 @@ label ch23_2_scene_869:
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
@@ -180,7 +180,7 @@ label ch23_2_scene_870:
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
@@ -218,7 +218,7 @@ label ch23_2_scene_871:
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
@@ -251,7 +251,7 @@ label ch23_2_scene_872:
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [SPRITE   lay5     image=+434, level=156, dir=2B]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     hide]
@@ -308,7 +308,7 @@ label ch23_2_scene_873:
     $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # ルイズ：姫さまっご無事で！！  [voice 6705]
@@ -320,7 +320,7 @@ label ch23_2_scene_873:
     h "Louise, Louise Francoise, is that you! We've been waiting for you.{#ch23_h_001}"
 
     # サイト：（でかいテーブルを囲んでるのは、
-    s "(The people around the big table must be military and officials of high rank. The way they look at me and Louise is stern.){#ch23_s_070}"
+    th "The people around the big table must be military and officials of high rank. The way they look at me and Louise is stern.{#ch23_s_070}"
 
     # ルイズ：姫さま……。
     voice "ch23_l_042"
@@ -467,7 +467,7 @@ label ch23_2_scene_873:
 
     # ルイズ：姫さま……。  [voice 6714]
     voice "ch23_l_050"
-    l "Princess…{#ch23_l_050}"
+    l "Princess…"
 
     # アンリエッタ：とにかく、今は各砲台を個別に
     voice "ch23_h_019"
@@ -506,9 +506,9 @@ label ch23_2_scene_874:
     $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # サイト：（それから、協議は長く続いた。
-    s "(After that, the meeting dragged on. By any reckoning, the situation wasn't good. It was bound to take a long time.){#ch23_s_076}"
+    th "After that, the meeting dragged on. By any reckoning, the situation wasn't good. It was bound to take a long time.{#ch23_s_076}"
 
     # アンリエッタ：分かりました。
     voice "ch23_h_023"
@@ -572,7 +572,7 @@ label ch23_2_scene_875:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay8     hide]
@@ -594,7 +594,7 @@ label ch23_2_scene_876:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay8     hide]
@@ -616,7 +616,7 @@ label ch23_2_scene_877:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay8     hide]
@@ -655,7 +655,7 @@ label ch23_2_scene_878:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]

@@ -30,7 +30,7 @@ label ch14_1_scene_578:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それで、キュルケとのコンビの調子はどう？  [voice 7004]
     voice "ch14_l_001"
@@ -96,14 +96,14 @@ label ch14_1_scene_578:
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ふぁぁ……。
     voice "ch14_s_006"
     s "Yaaawn… Morning, Kirche.{#ch14_s_006}"
 
     # サイト：（と、言っても夜だけどさ）
-    s "(Though it's night, actually…){#ch14_s_007}"
+    th "Though it's night, actually…{#ch14_s_007}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
@@ -153,7 +153,7 @@ label ch14_1_scene_579:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -174,7 +174,7 @@ label ch14_1_scene_580:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -206,7 +206,7 @@ label ch14_1_scene_581:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -232,14 +232,14 @@ label ch14_1_scene_582:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # サイト：（爆弾使いの騒動。
-    s "(The bomb-thrower incident. A traveling actress who might be a spy…){#ch14_s_016}"
+    th "The bomb-thrower incident. A traveling actress who might be a spy…{#ch14_s_016}"
 
     # サイト：（いったい、トリスタニアで何が
-    s "(What's about to happen in Tristain…?){#ch14_s_017}"
+    th "What's about to happen in Tristain…?{#ch14_s_017}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -256,7 +256,7 @@ label ch14_1_scene_583:
     $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # キュルケ：レコン・キスタは、この前の戦いで
@@ -269,7 +269,7 @@ label ch14_1_scene_583:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（もちろん、沈めたのは俺とルイズだったり
-    s "(Of course, the ones who sank them were me and Louise… but it's a secret.){#ch14_s_019}"
+    th "Of course, the ones who sank them were me and Louise… but it's a secret.{#ch14_s_019}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：それで、戦場で不利になったレコン・キスタは、
@@ -332,7 +332,7 @@ label ch14_1_scene_584:
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # [SPRITE   lay6     image=+709, level=156, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
@@ -354,7 +354,7 @@ label ch14_1_scene_585:
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # [SPRITE   lay6     image=+709, level=156, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
@@ -380,7 +380,7 @@ label ch14_1_scene_586:
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # [SPRITE   lay6     image=+709, level=156, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
@@ -407,7 +407,7 @@ label ch14_1_scene_587:
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
@@ -475,7 +475,7 @@ label ch14_1_scene_588:
     $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # サイト：ど、どうしたんだよ。
@@ -507,11 +507,11 @@ label ch14_1_scene_588:
     k "Ufufu, a date with darling. A date with darling.{#ch14_k_025}"
 
     # サイト：（うわ、キュルケの体が俺の腕に……。
-    s "(Whoa, Kirche's body is against my arm… Why am I surrounded by girls ever since I came to this world…?){#ch14_s_036}"
+    th "Whoa, Kirche's body is against my arm… Why am I surrounded by girls ever since I came to this world…?{#ch14_s_036}"
 
     # [SPRITE   lay5     image=+442, level=160, dir=2B]
     # サイト：（これってモテ期が来たってことですか？）
-    s "(Is this my popular phase…?){#ch14_s_037}"
+    th "Is this my popular phase…?{#ch14_s_037}"
 
     # ルイズ：そんなはずないでしょ！
     voice "ch14_l_005"
@@ -567,11 +567,11 @@ label ch14_1_scene_588:
     # 【移動】城前/表通り/裏通り/街道 → 589/590/591/592 → extra 1485/1486/1487/1488
     # (пустые стабы 589–592 из источника сохранены как узлы перехода)
     menu:
-        "In front of the castle{#ch14_1_c_588_1}":
+        "In front of the castle":
             jump ch14_1_scene_589
-        "The main street{#ch14_1_c_588_2}":
+        "The main street":
             jump ch14_1_scene_590
-        "The back alley{#ch14_1_c_588_3}":
+        "The back alley":
             jump ch14_1_scene_591
         "The street{#ch14_1_c_588_4}":
             jump ch14_1_scene_592
@@ -588,7 +588,7 @@ label ch14_1_scene_589:
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      stop=1000]
@@ -603,7 +603,7 @@ label ch14_1_scene_590:
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      stop=1000]
@@ -618,7 +618,7 @@ label ch14_1_scene_591:
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      stop=1000]
@@ -633,7 +633,7 @@ label ch14_1_scene_592:
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+60, hide, level=10]
     $ fade_fx("town_square_night")
     # [BGM      bgm      stop=1000]
@@ -649,7 +649,7 @@ label ch14_1_scene_593:
     $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：……。
     w "…{#ch14_w_001}"
@@ -722,7 +722,7 @@ label ch14_1_scene_593:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay11    image=+1105, level=154, dir=1A]
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # 魔導士：……。
@@ -813,7 +813,7 @@ label ch14_1_scene_594:
     $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：よっし！
     voice "ch14_s_049"
@@ -833,7 +833,7 @@ label ch14_1_scene_594:
     $ dissolve_fx("s_k_fight", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # 魔導士：……。
     mage "…{#ch14_mage_002}"
 
@@ -884,7 +884,7 @@ label ch14_1_scene_594:
 label ch14_1_scene_595:
 
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [EVENT_CG event    image=+248, level=80]
     $ dissolve_fx("s_k_fight", type="cg")
     # サイト：分かった。
@@ -906,7 +906,7 @@ label ch14_1_scene_595:
 label ch14_1_scene_596:
 
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [EVENT_CG event    image=+248, level=80]
     $ dissolve_fx("s_k_fight", type="cg")
     # サイト：キュルケ、１人で敵を引きつけるのか？
@@ -924,15 +924,15 @@ label ch14_1_scene_596:
 
     # キュルケ：ダーリン、お願い。
     voice "ch14_k_043"
-    k "Darling, please. Just listen to me for now.{#ch14_k_043}"
+    k "Darling, please. Just listen to me for now."
 
     # キュルケ：大丈夫。
     voice "ch14_k_044"
-    k "It's fine. Once you join Louise and the others, counterattack right away.{#ch14_k_044}"
+    k "It's fine. Once you join Louise and the others, counterattack right away."
 
     # サイト：分かった。
     voice "ch14_s_057"
-    s "Got it. You be careful too, Kirche.{#ch14_s_057}"
+    s "Got it. You be careful too, Kirche."
 
     # → next scene 598
     jump ch14_1_scene_598
@@ -940,7 +940,7 @@ label ch14_1_scene_596:
 label ch14_1_scene_597:
 
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [EVENT_CG event    image=+248, level=80]
     $ dissolve_fx("s_k_fight", type="cg")
     # サイト：微熱だと水が蒸発しないだろ。  [voice 12960]
@@ -953,15 +953,15 @@ label ch14_1_scene_597:
 
     # キュルケ：ダーリン、お願い。
     voice "ch14_k_046"
-    k "Darling, please. Just listen to me for now.{#ch14_k_046}"
+    k "Darling, please. Just listen to me for now."
 
     # キュルケ：大丈夫。
     voice "ch14_k_047"
-    k "It's fine. Once you join Louise and the others, counterattack right away.{#ch14_k_047}"
+    k "It's fine. Once you join Louise and the others, counterattack right away."
 
     # サイト：分かった。
     voice "ch14_s_059"
-    s "Got it. You be careful too, Kirche.{#ch14_s_059}"
+    s "Got it. You be careful too, Kirche."
 
     # → next scene 598
     jump ch14_1_scene_598
@@ -969,7 +969,7 @@ label ch14_1_scene_597:
 label ch14_1_scene_598:
 
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [EVENT_CG event    image=+248, level=80]
     $ dissolve_fx("s_k_fight", type="cg")
     # [SPRITE   lay11    hide]

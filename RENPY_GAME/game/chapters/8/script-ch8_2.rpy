@@ -15,7 +15,7 @@ label ch8_2_scene_417:
     # [SPRITE lay8 image=+787 level=140 dir=1C → h 2 (PROVISIONAL: block 786 pos1)]
     $ show_sprites(("h 2"))
     # [BGM bgm play=+16 → t15]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # [BG stage image=+42 level=200 → room_bed_evening]
     $ fade_fx("room_bed_evening")
     # [BGM bgm stop=1000]
@@ -29,7 +29,7 @@ label ch8_2_scene_417:
     $ dissolve_fx("h_kiss", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+22 → t21]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # アンリエッタ：ちゅっ。  [voice 892]
     voice "ch8_h_041"
     h "Mwah. {#ch8_h_041}"
@@ -44,7 +44,7 @@ label ch8_2_scene_417:
     # JA[893]: うふふ、隙あり、ですよサイトさん。そんな風では騎士失格です。
     # サイト：（今、詰め寄られたかと思ったら、暖かくて柔らかい感触が……。お姫さまの唇が……っ！？）
     # [no voice — thought]
-    th "(Now, just when I thought she was pressing in on me, a warm soft sensation… Her lips…!?)"
+    th "Now, just when I thought she was pressing in on me, a warm soft sensation… Her lips…!?"
     # JA: （今、詰め寄られたかと思ったら、暖かくて柔らかい感触が……。お姫さまの唇が……っ！？）
     # [SPRITE lay8 hide] [SPRITE lay5 hide] [BG stage hide] [EVENT_CG event hide]
     $ show_sprites(None)
@@ -62,7 +62,7 @@ label ch8_2_scene_417:
     # JA[13618]: え……ええっ、えええー！？
     # アンリエッタ：……。  [voice 894]
     voice "ch8_h_043"
-    h "… {#ch8_h_043}"
+    h "… "
     # JA[894]: ……。
     # → next scene 419
     jump ch8_2_scene_419
@@ -72,7 +72,7 @@ label ch8_2_scene_418:
     # [SPRITE lay8 image=+787 level=140 dir=1C → h 2 (PROVISIONAL: block 786 pos1)]
     $ show_sprites(("h 2"))
     # [BGM bgm play=+16 → t15]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # [BG stage image=+42 level=200 → room_bed_evening]
     $ fade_fx("room_bed_evening")
     # [SPRITE lay8 hide]
@@ -92,7 +92,7 @@ label ch8_2_scene_419:
     $ show_sprites(("s 3", "h 2 shy"))
     # [SPRITE lay5 image=+427 level=160 dir=2A → s 3]
     # [BGM bgm play=+22 → t21]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG stage image=+42 level=200 → room_bed_evening]
     $ fade_fx("room_bed_evening")
     # ルイズ：サ～イ～ト～！！  [voice 7421]
@@ -128,7 +128,7 @@ label ch8_2_scene_419:
     $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+30 → t29]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # ルイズ：あんたってバカは、いくら言ってきかせても見境なしにふらふらと……！  [voice 7422]
     voice "ch8_l_016"
     l "You idiot, no matter how much I tell you, you keep wandering without limit…! {#ch8_l_016}"
@@ -170,7 +170,7 @@ label ch8_2_scene_419:
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20 → t19]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [SPRITE lay1 image=+306 level=160 dir=1A → l 1]
     $ show_sprites(("l 1",))
     # ルイズ：どう、少しは反省した？  [voice 7424]
@@ -411,7 +411,7 @@ label ch8_2_scene_419:
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+28 → t27]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE lay1 image=+302 level=160 dir=1A → l 1]
     $ show_sprites(("l 1",))
     # ルイズ：そんなわけで、改めて皆に手伝ってほしいの。力を貸して、お願い。  [voice 7447]
@@ -529,7 +529,7 @@ label ch8_2_scene_419:
     # JA[7451]: そ、それはその……。いろいろあるのよっ！詳しいことは言えないけど……。
     # サイト：（虚無のことは誰にも言えないからな……）
     # [no voice — thought]
-    th "(I can't tell anyone about Void Magic…)"
+    th "I can't tell anyone about Void Magic…"
     # JA: （虚無のことは誰にも言えないからな……）
     # [SPRITE lay1 hide] [SPRITE lay4 hide]
     $ show_sprites(None)
@@ -640,7 +640,7 @@ label ch8_2_scene_419:
             $ show_sprites(("s 1", "h 2"))
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG stage image=+43 level=200 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
@@ -659,7 +659,7 @@ label ch8_2_scene_419:
             $ show_sprites(("s 1 sad", "h 2"))
             # サイト：……。  [voice 13639]
             voice "ch8_s_080"
-            s "… {#ch8_s_080}"
+            s "… "
             # JA[13639]: ……。
             # [SPRITE lay5 image=+390 level=160 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2"))
@@ -673,7 +673,7 @@ label ch8_2_scene_419:
             $ show_sprites(("s 1", "h 2"))
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG stage image=+43 level=200 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [SPRITE lay5 image=+390 level=160 dir=1A → s 1]
@@ -700,7 +700,7 @@ label ch8_2_scene_419:
             $ show_sprites(("h 2", "l 1"))
             # ルイズ：……。  [voice 7456]
             voice "ch8_l_050"
-            l "… {#ch8_l_050}"
+            l "… "
             # JA[7456]: ……。
             # [SPRITE lay1 hide]
             $ show_sprites(("h 2",))

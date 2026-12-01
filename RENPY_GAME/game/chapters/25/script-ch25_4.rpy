@@ -11,7 +11,7 @@ label ch25_4_scene_1513:
     $ fade_fx("theatre_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：うーん、劇場かぁ。  [voice 10041]
     voice "ch25_s_164"
@@ -53,7 +53,7 @@ label ch25_4_scene_1514:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -68,7 +68,7 @@ label ch25_4_scene_1514:
 
     # タバサ：うん。  [voice 15484]
     voice "ch25_t_080"
-    t "Mm.{#ch25_t_080}"
+    t "Mm."
 
     # → next scene 1517
     jump ch25_4_scene_1517
@@ -78,7 +78,7 @@ label ch25_4_scene_1515:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -93,7 +93,7 @@ label ch25_4_scene_1515:
 
     # タバサ：うん。  [voice 15485]
     voice "ch25_t_081"
-    t "Mm.{#ch25_t_081}"
+    t "Mm."
 
     # サイト：だったら、きっと一生の思い出に
     voice "ch25_s_172"
@@ -112,7 +112,7 @@ label ch25_4_scene_1516:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -147,7 +147,7 @@ label ch25_4_scene_1517:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # タバサ：でも、爆弾使いを探す任務があった。  [voice 15487]
@@ -218,7 +218,7 @@ label ch25_4_scene_1518:
     $ fade_fx("town")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     play sound sfx_0037
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -280,7 +280,7 @@ label ch25_4_scene_1519:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
@@ -303,7 +303,7 @@ label ch25_4_scene_1519:
     t "I can't eat that dish anymore. I'd think of it.{#ch25_t_096}"
 
     # サイト：（そんなにがっかりするほど美味いの！？）
-    s "(It's that delicious!? ){#ch25_s_190}"
+    th "It's that delicious!? {#ch25_s_190}"
 
     # → next scene 1522
     jump ch25_4_scene_1522
@@ -313,7 +313,7 @@ label ch25_4_scene_1520:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
@@ -339,7 +339,7 @@ label ch25_4_scene_1521:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
@@ -372,7 +372,7 @@ label ch25_4_scene_1522:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
@@ -416,7 +416,7 @@ label ch25_4_scene_1523:
     $ fade_fx("cafe_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：裏街道といっても、そんなに裏って
@@ -461,7 +461,7 @@ label ch25_4_scene_1523:
 
     # サイト：どうしたの？  [voice 10080]
     voice "ch25_s_204"
-    s "What's wrong?{#ch25_s_204}"
+    s "What's wrong?"
 
     # タバサ：お酒。  [voice 15507]
     voice "ch25_t_107"
@@ -485,7 +485,7 @@ label ch25_4_scene_1524:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # サイト：俺、未成年だから……。  [voice 10082]
@@ -512,7 +512,7 @@ label ch25_4_scene_1524:
 
     # タバサ：不思議。  [voice 15510]
     voice "ch25_t_110"
-    t "Strange.{#ch25_t_110}"
+    t "Strange."
 
     # → next scene 1527
     jump ch25_4_scene_1527
@@ -522,7 +522,7 @@ label ch25_4_scene_1525:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # サイト：ひょっとして、昼間からお酒を？  [voice 10085]
@@ -550,7 +550,7 @@ label ch25_4_scene_1526:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -592,7 +592,7 @@ label ch25_4_scene_1527:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # [LAYER    lay0     image=+605, level=160, dir=1B]
@@ -633,7 +633,7 @@ label ch25_4_scene_1527:
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # タバサ：うん。  [voice 15517]
     voice "ch25_t_119"
-    t "Mm.{#ch25_t_119}"
+    t "Mm."
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -647,7 +647,7 @@ label ch25_4_scene_1528:
     $ fade_fx("forest")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：こうやって、２人で周りを眺めながら
@@ -658,7 +658,7 @@ label ch25_4_scene_1528:
     t "…{#ch25_t_120}"
 
     # サイト：（うーむ、タバサの私服姿に、
-    s "(Who would have thought Tabitha's casual clothes had this much destructive power…){#ch25_s_220}"
+    th "Who would have thought Tabitha's casual clothes had this much destructive power…{#ch25_s_220}"
 
     # タバサ：どうしたの？  [voice 15518]
     voice "ch25_t_121"
@@ -695,7 +695,7 @@ label ch25_4_scene_1528:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：なるほど……。  [voice 10099]
     voice "ch25_s_224"
-    s "I see…{#ch25_s_224}"
+    s "I see…{#dupmerge_0003}"
 
     menu:
         "As expected of Kirche{#ch25_4_c_1528_1}":
@@ -710,7 +710,7 @@ label ch25_4_scene_1529:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # サイト：さすがキュルケだな。
@@ -743,7 +743,7 @@ label ch25_4_scene_1530:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
@@ -764,7 +764,7 @@ label ch25_4_scene_1531:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -812,7 +812,7 @@ label ch25_4_scene_1532:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+603, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # [LAYER    lay0     image=+607, level=160, dir=1B]

@@ -15,7 +15,7 @@ label ch27_1_scene_972:
     $ dissolve_fx("terrorist3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # アキナ：アハハハハハハハッ！
     voice "ch27_ak_001"
     ak "A-ha-ha-ha-ha! Burn, break, crumble away!{#ch27_ak_001}"
@@ -93,7 +93,7 @@ label ch27_1_scene_972:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     play sound sfx_0082
     play sound sfx_0057
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -138,7 +138,7 @@ label ch27_1_scene_972:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はぁ……。  [voice 12714]
     voice "ch27_s_001"
-    s "Haa…{#ch27_s_001}"
+    s "Haa…"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：なにため息ついてるのよ、ダーリン？  [voice 3572]
@@ -204,7 +204,7 @@ label ch27_1_scene_972:
     g "The Reconquista air fleet seems to be heading for Tristain.{#ch27_g_002}"
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：レコン・キスタの空中艦隊！？  [voice 12717]
@@ -241,7 +241,7 @@ label ch27_1_scene_973:
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -267,7 +267,7 @@ label ch27_1_scene_974:
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -317,10 +317,10 @@ label ch27_1_scene_974:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：い、いやなんでも……。  [voice 12723]
     voice "ch27_s_010"
-    s "N-No, it's nothing…{#ch27_s_010}"
+    s "N-No, it's nothing…"
 
     # サイト：（まさか、俺達が撃退したなんてこと、
-    s "(There's no way I can tell them we were the ones who drove them off…){#ch27_s_011}"
+    th "There's no way I can tell them we were the ones who drove them off…{#ch27_s_011}"
 
     # → next scene 976
     jump ch27_1_scene_976
@@ -330,7 +330,7 @@ label ch27_1_scene_975:
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -366,10 +366,10 @@ label ch27_1_scene_975:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はぁ……。  [voice 12726]
     voice "ch27_s_014"
-    s "Haa…{#ch27_s_014}"
+    s "Haa…"
 
     # サイト：（なんだかんだで、俺とルイズに責任がある
-    s "(Somehow, it feels like Louise and I are the ones responsible…){#ch27_s_015}"
+    th "Somehow, it feels like Louise and I are the ones responsible…{#ch27_s_015}"
 
     # → next scene 976
     jump ch27_1_scene_976
@@ -379,7 +379,7 @@ label ch27_1_scene_976:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     hide]
@@ -484,7 +484,7 @@ label ch27_1_scene_977:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -539,7 +539,7 @@ label ch27_1_scene_977:
     s "Ha ha ha…{#ch27_s_024}"
 
     # サイト：（なんでそこで張り合うのかなぁ……）
-    s "(Why compete over that…?){#ch27_s_025}"
+    th "Why compete over that…?{#ch27_s_025}"
 
     # [SPRITE   lay1     hide]
     # → next scene 980
@@ -550,7 +550,7 @@ label ch27_1_scene_978:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -586,7 +586,7 @@ label ch27_1_scene_979:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -652,7 +652,7 @@ label ch27_1_scene_980:
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -721,7 +721,7 @@ label ch27_1_scene_981:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：で、ルイズ……。
@@ -780,7 +780,7 @@ label ch27_1_scene_981:
     l "Don't answer absentmindedly.{#ch27_l_032}"
 
     # サイト：（そうは言っても、ここで虚無の魔法を
-    s "(Even so—if I used Void magic here, the damage would be incredible…){#ch27_s_043}"
+    th "Even so—if I used Void magic here, the damage would be incredible…{#ch27_s_043}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -882,7 +882,7 @@ label ch27_1_scene_982:
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -917,12 +917,12 @@ label ch27_1_scene_982:
     # [SPRITE   lay8     image=+797, level=160, dir=2A]
     # アンリエッタ：まあまあ、ルイズにはルイズの考えが
     voice "ch27_h_007"
-    h "Now, now. Louise has her own reasons. Why not trust her?{#ch27_h_007}"
+    h "Now, now. Louise has her own reasons. Why not trust her?"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：まあ、お姫さまがそう言うのなら……。
     voice "ch27_s_053"
-    s "Well, if the princess says so… But still…{#ch27_s_053}"
+    s "Well, if the princess says so… But still…"
 
     # → next scene 985
     jump ch27_2
@@ -932,7 +932,7 @@ label ch27_1_scene_983:
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -980,7 +980,7 @@ label ch27_1_scene_984:
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -1020,12 +1020,12 @@ label ch27_1_scene_984:
     # [SPRITE   lay8     image=+797, level=160, dir=2A]
     # アンリエッタ：まあまあ、ルイズにはルイズの考えが
     voice "ch27_h_011"
-    h "Now, now. Louise has her own reasons. Why not trust her?{#ch27_h_011}"
+    h "Now, now. Louise has her own reasons. Why not trust her?"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：まあ、お姫さまがそう言うのなら……。
     voice "ch27_s_061"
-    s "Well, if the princess says so… But still…{#ch27_s_061}"
+    s "Well, if the princess says so… But still…"
 
     # → next scene 985
     jump ch27_2

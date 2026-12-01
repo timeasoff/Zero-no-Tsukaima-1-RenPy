@@ -105,3 +105,102 @@ CLASSIFICATION → INVESTIGATION → DISPOSITION. Кириллица и япон
 `RESULT: OK`; `check_renpy_syntax.py` — OK.
 **DISPOSITION.** `FIXED`.
 **RECORD.** Итог — `WORKFLOW/reports/stem_rename.md`, `WORKFLOW/reports/sprite_rename.md`.
+
+## 2026-11-30 — проверка четырёх замечаний: dele/overlay/persistent/BGM + NameError tndl_shown
+
+**DETECT.** Пользователь: (1) «в ch1_10 точно ли есть dele?», (2) overlay
+«A tsundere event occurred!» в tun/dele, (3) `saito_sympathy` в persistent,
+(4) музыка заново проигрывается после каждого выбора в `sp90.rpy`; отдельно —
+`NameError: tndl_shown` при возврате из extra-сцены.
+
+**CLASSIFICATION.** (1) `PASS` + `WARNING` (устаревший комментарий о слотах 1..5);
+(2) `PASS`; (3) `ERROR` (9 мусорных ключей), служебные `_`-ключи — `PRESERVED —
+FUNCTIONAL`; (4) `ERROR`; runtime — `ERROR`.
+
+**INVESTIGATION.** Канон dele — `SCENE_0003.txt:2551–2585` + `ch1_10.rpy:23–28`,
+все 6 слотов мапятся в `sympathy.rpy:653–671` и лейблы существуют. Противоречие
+«Луиза ушла / не ушла» есть в JA (`chapter_02:2836`) — править нечего. Overlay
+зафиксирован решением пользователя 2026-10-31 (`routes.md:393–394`).
+`game/saves/persistent`: 40 ключей, 9 посторонних (`saito_sympathy`, 6 классических
+`*_sympathy`, `dialogueBoxOpacity`, `nameboxOpacity`); ни один не читается кодом
+и `.rpyc`. BGM: 1471 `play music` в 93 файлах; `if_changed=True` подтверждён в
+`renpy/audio/music.py:44,86–90`. NameError: `renpy.call()` прерывает текущий
+Python-блок, поэтому `$ tndl_shown = tndl_call_extra(...)` не выполняет присваивание.
+
+**DECIDE.** (1) оставить как канон /(2) оставить по решению пользователя /(3) удалить
+только 9 ключей /(4) заменить все `play music` на хелпер с `if_changed` /
+runtime — выставить флаг внутри `tndl_call_extra()` до `renpy.call()`.
+
+**EDIT.** `scripts/features/bgm_helper.rpy` (новый), 93 `.rpy` в `chapters/`
+(1471 замена), `sf_effect.rpy`, `portrait_choises.rpy`, `sympathy.rpy`
+(`default tndl_shown`, флаг до вызова), `persistent_cleanup.rpy` (новый),
+`qa_testcases.rpy` (2 регрессионные проверки), отчёт `consistency_review_2026-11-30.md`.
+
+**RECHECK.** `play music` в `chapters/` — 0; `check_project.py` — `RESULT: OK`;
+`renpy.exe … compile` — rc=0. QA-сьюты не прогонялись (локально SDK 8.5.2).
+
+**DISPOSITION.** (3)(4)(runtime) — `FIXED`; (1)(2) — `PRESERVED — JA / USER DECISION`.
+**RECORD.** `WORKFLOW/reports/consistency_review_2026-11-30.md`. **OPEN.** Прогнать
+`qa_routes` на SDK 8.6.2; `???` — поправить устаревший комментарий в `ch1_10.rpy:13–15`.
+
+## 2026-11-30 — перепроверка всех частей после правок
+
+**DETECT.** Запрос «перепроверь все части»: весь проект после замены BGM,
+чистки persistent и правки `tndl_shown`.
+**CLASSIFICATION.** Регрессий нет; найдены унаследованные долги.
+**INVESTIGATION.** Прогнаны `check_project.py`, `check_renpy_syntax.py`,
+`check_placeholders.py`, `check_assets.py`, `check_voice_transcriptions.py`,
+`renpy_gui_smoke.py precheck`, типографика RU/JA/EN и компиляция SDK; отдельным
+скриптом проверены 1471 вызов `play_bgm` (30 треков, все с `define audio` и
+`.ogg`), 14 дата-гейтов (`calls == if`), один `default tndl_shown`, 4 вызова
+`renpy.music.play` — все с `if_changed`. EN-типографика: 1246 `ELLIPSIS` в
+34 файлах, но **0** на строках, изменённых в этой сессии (сверка по номерам
+строк отчёта) — значит finding унаследован, в т.ч. эталонные главы 0/1.
+**DECIDE.** Регрессии не исправлять (их нет); унаследованное не трогать без
+отдельного решения, эталоны 0/1 не переписывать.
+**RECHECK.** Все проверки зелёные, compile `rc=0`.
+**DISPOSITION.** `PASS` для всех частей; EN-эллипсисы и `VOICE_NOT_IN_MAP` —
+`PRESERVED — CANON / LEGACY`; 4 `play music` в REMARK — `PRESERVED — FUNCTIONAL`;
+2 ID без filename — `PRESERVED — FUNCTIONAL`.
+**RECORD.** `WORKFLOW/reports/all_parts_recheck_2026-11-30.md`. **OPEN.** `qa_routes`
+на SDK 8.6.2; массовая замена `...` → `…` — отдельным согласованием.
+
+## 2026-11-30 — массовая замена `...` → `…` в EN (согласовано пользователем)
+
+**DETECT.** 1244 ELLIPSIS в 33 файлах `chapters/` (по `--lang en`).
+**CLASSIFICATION.** `ERROR` типографики; при замене выявлена коллизия с уже
+существующими `…`-строками (26 EN-строк), грозящая E11 и потерей перевода.
+**INVESTIGATION.** Сверка пар old/new в обоих `tl/`: 3 строки с идентичными
+переводами, 23 с разными. У 7 из 23 количество нетегированных вхождений в
+скрипте >2, сопоставление old → сцена ненадёжно.
+**DECIDE.** 3 объединить; 23 развести невидимыми тегами `{#ellip_NNN_a/b}`;
+7 объединить с фиксацией первого перевода и явным перечислением отвергнутых
+вариантов. JA-`new` не редактировались.
+**EDIT.** 1244 строки EN, 1155 `old` в каждом языке, 8 селекторов QA,
+2 пункта меню в `sp_l1.rpy`; удалено 10 дублей `old/new` на язык.
+**RECHECK.** EN ELLIPSIS = 0; `check_project.py` `RESULT: OK` (E11=0, E4/E5
+закрыты); RU/JA типографика OK; компиляция `rc=0`.
+**DISPOSITION.** `FIXED`. **RECORD.**
+`WORKFLOW/reports/en_ellipsis_replacement_2026-11-30.md`. **???** — для `…No.`
+в исходных переводах противоречие `Нет/Да` и `いい/うん` (не следствие правки).
+**OPEN.** 2 `BRACKET_THOUGHT` в `ch8_2.rpy` (другое правило); 54 старых точки
+в REMARK (вне скоупа проверки EN-глав).
+
+## 2026-12-01 — оформление мыслей и механические скрипты проверки
+
+**DETECT.** 580 EN-реплик с JA-скобками `(…)` и подчёркиваниями `_(…)_` в RU;
+повторные пары `old/new` с одинаковым текстом.
+**CLASSIFICATION.** `ERROR` оформления (двойное выделение мысли) и `ERROR`
+identity строк для точных дублей; одинаковый `new` у разных `old` — `PASS`.
+**INVESTIGATION.** 26 коллизий при снятии тегов: 21 база с разными переводами
+разведена тегами `{#dupmerge_NNN}`, остальные объединены; исправлены сбои
+отступов в 25 строках, возникшие из-за жадного `\s*` во временном скрипте.
+**DECIDE.** Мысли — через `th`, без скобок и `_`; JA-`new` не трогать; дубли
+объединять только при идентичных переводах.
+**EDIT.** 580 реплик в EN + 580 `old` в каждом языке, 39 RU-`new`, три скрипта
+в `tools/`, три фазы в `chapter_pipeline.py`, список инструментов в `AGENTS.md`.
+**RECHECK.** Компиляция `rc=0`; `check_project.py` `RESULT: OK`; EN/RU/JA
+типографика OK; `errors=0` у всех трёх новых проверок.
+**DISPOSITION.** `FIXED`.
+**RECORD.** `WORKFLOW/reports/mechanical_scripts_2026-12-01.md`.
+**OPEN.** `qa_routes` на SDK 8.6.2 в контейнере.

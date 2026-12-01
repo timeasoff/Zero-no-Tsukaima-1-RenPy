@@ -30,7 +30,7 @@ label ch11:
     # [BG stage image=+88] [TRANS trans("crossfade", 500)]
     # [BGM bgm play=+5 → t4]
     $ show_sprites(None)
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # シエスタ：サイトさん、ミス・ヴァリエール。
     # おはようございます！  [voice 15120]
     voice "ch11_si_001"
@@ -98,7 +98,7 @@ label ch11:
     #  [BG stage image=+88, level=200]
     #  [TRANS trans("crossfade", 1000)]
     #  [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     $ fade_fx("classroom")
     #  [SPRITE lay7 image=+951 → h 2]
     $ show_sprites(("h 2"))
@@ -251,9 +251,9 @@ label ch11_1_scene_471:
     #  【移動】廊下 → 1876; 教室 → 1881; 中庭 → 1886; 食堂 → 1890
     #  ( sprite_choice вызывает лейбл через renpy.call; лейблы extra заканчиваются return )
     $ sprite_choice([
-        {"char": "saito",       "text": "Corridor{#ch11_map_471_1}",    "target": "ch11_x_1876"},
+        {"char": "saito",       "text": "Corridor",    "target": "ch11_x_1876"},
         {"char": "tabitha",     "text": "Classroom{#ch11_map_471_2}",   "target": "ch11_x_1881"},
-        {"char": "montmorency", "text": "Courtyard{#ch11_map_471_3}",   "target": "ch11_x_1886"},
+        {"char": "montmorency", "text": "Courtyard",   "target": "ch11_x_1886"},
         {"char": "siesta",      "text": "Dining hall{#ch11_map_471_4}", "target": "ch11_x_1890"},
     ])
     #  → jump ch11_2 (scene 472 — поиск, ハルナ発見; возврат с карты)

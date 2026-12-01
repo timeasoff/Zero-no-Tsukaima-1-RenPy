@@ -11,7 +11,7 @@ label ch1_2:
     pause(0.2)
 
     voice "ch1.2_s_001"
-    s "Hey, how'd it go? Is she hurt anywhere? Any signs of illness? Nothing... serious, right?"
+    s "Hey, how'd it go? Is she hurt anywhere? Any signs of illness? Nothing… serious, right?"
 
     voice "ch1.2_m_001"
     m "Saito, calm down. I gave her a quick check-up, and there's nothing particularly wrong. I think she's just exhausted from built-up fatigue."
@@ -20,7 +20,7 @@ label ch1_2:
     m "Wouldn't it be fine to just let her sleep like this?"
 
     voice "ch1.2_s_002"
-    s "I see... That's a relief. Thanks, Monmon."
+    s "I see… That's a relief. Thanks, Monmon."
 
     $ show_sprites(("m 1 angry", "s 1"))
     voice "ch1.2_m_003"
@@ -51,21 +51,21 @@ label ch1_2:
     $ show_sprites(("si 1"), mode="big")
     
     th "Siesta is a maid working at this academy. She feels a sense of kinship with me since we're both commoners."
-    th "She's kind, great at cooking... I wish my master would take a page out of her book."
+    th "She's kind, great at cooking… I wish my master would take a page out of her book."
 
     $ show_sprites(("l 1", "si 1"))
     $ show_sprites(("l 1", "si 4 shy"))
 
     voice "ch1.2_si_02"
-    si "Besides... it's what Saito asked for."
+    si "Besides… it's what Saito asked for."
 
     $ show_sprites(("l 1 angry", "si 4 shy"))
     voice "ch1.2_l_002"
-    l "...I see."
+    l "…I see."
 
     $ show_sprites(("l 1 angry", "m 1 sad"))
     voice "ch1.2_m_005"
-    m "But this girl... I don't recognize her from the academy. Just where on earth did you pick up this commoner?"
+    m "But this girl… I don't recognize her from the academy. Just where on earth did you pick up this commoner?"
 
     $ show_sprites(("l 1", "m 1 sad"))
     voice "ch1.2_l_003"
@@ -75,18 +75,18 @@ label ch1_2:
     voice "ch1.2_m_006"
     m "Don't just 'eh' at me. I'll have you know I remember the faces of almost all the commoners working at the academy."
     voice "ch1.2_m_007"
-    m "Listen... Saito. Where exactly did you bring this girl from?"
+    m "Listen… Saito. Where exactly did you bring this girl from?"
 
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch1.2_s_004"
-    s "Uh, um..."
+    s "Uh, um…"
 
     $ result = None
     menu:
         "Blame it on Louise":
             $ show_sprites(("l 1", "s 3 happy"))
             voice "ch1.2_s_005"
-            s "Um... Louise, what was our story again?"
+            s "Um… Louise, what was our story again?"
 
             $ show_sprites(("l 3", "s 3 happy"))
             voice "ch1.2_l_004"
@@ -101,7 +101,7 @@ label ch1_2:
             $ show_sprites(("m 4 sad", "s 3 happy"))
 
             voice "ch1.2_m_008"
-            m "Hmm... Well, she certainly does look terribly exhausted. If that's the case, I suppose it can't be helped."
+            m "Hmm… Well, she certainly does look terribly exhausted. If that's the case, I suppose it can't be helped."
 
             th "Nice one, Louise!"
             
@@ -118,17 +118,17 @@ label ch1_2:
 
             $ show_sprites(("m 1 sad", "s 3 happy"))
             voice "ch1.2_s_011"
-            s "Hahaha. I'm such a naughty boy, huh..."
+            s "Hahaha. I'm such a naughty boy, huh…"
 
             $ show_sprites(("m 4 sad", "s 3 happy"))
             voice "ch1.2_m_015"
-            m "...Well, I'll do you the favor of just leaving it at that."
+            m "…Well, I'll do you the favor of just leaving it at that."
             
 
         "Blame it on Siesta":
             $ show_sprites(("l 1", "s 3 sad"))
             voice "ch1.2_s_006"
-            s "Um... Siesta, what was our story again?"
+            s "Um… Siesta, what was our story again?"
 
             $ show_sprites(("si 1 angry", "s 3 sad"))
             voice "ch1.2_si_03"
@@ -142,7 +142,7 @@ label ch1_2:
 
             $ show_sprites(("m 4 angry", "s 3 sad"))
             voice "ch1.2_m_016"
-            m "Hmm... Well, I suppose you're right. You two do have the exact same eye color and everything. If she really is a relative, then I suppose it can't be helped."
+            m "Hmm… Well, I suppose you're right. You two do have the exact same eye color and everything. If she really is a relative, then I suppose it can't be helped."
 
             $ show_sprites(("m 4 angry", "s 3 happy"))
 
@@ -162,7 +162,7 @@ label ch1_2:
 
     $ show_sprites(("m 1", "s 1"))
     voice "ch1.2_s_009"
-    s "So... I have a favor to ask."
+    s "So… I have a favor to ask."
 
     voice "ch1.2_m_011"
     m "What is it?"
@@ -177,12 +177,12 @@ label ch1_2:
 
     $ show_sprites(("m 1 angry", "l 3 sad"))
     voice "ch1.2_l_006"
-    l "Montmorency, I'm asking you too... could you please keep this a secret?"
+    l "Montmorency, I'm asking you too… could you please keep this a secret?"
 
     $ show_sprites(("m 1", "l 3 sad"))
 
     voice "ch1.2_m_013"
-    m "...Well, fine. I'll keep your secret. Now then, I'm heading back to my room."
+    m "…Well, fine. I'll keep your secret. Now then, I'm heading back to my room."
 
     $ show_sprites(("si 1", "l 3 sad"))
     voice "ch1.2_si_05"
@@ -192,12 +192,12 @@ label ch1_2:
     voice "ch1.2_s_012"
     s "Well, at least her life isn't in danger, right? That's a relief."
 
-    th "But could she really be Takanagi-san? If that's the case... how did she end up in this world..."
-    th "Well, once she wakes up, I'll be able to figure everything out..."
+    th "But could she really be Takanagi-san? If that's the case… how did she end up in this world…"
+    th "Well, once she wakes up, I'll be able to figure everything out…"
 
     $ show_sprites(("l 1 sad", "s 3"))
     voice "ch1.2_l_007"
-    l "Now we just have to hope she wakes up... I wonder what we should do?"
+    l "Now we just have to hope she wakes up… I wonder what we should do?"
 
     $ show_sprites(("si 1", "s 3"))
     voice "ch1.2_si_06"
@@ -216,7 +216,7 @@ label ch1_2:
 
     $ show_sprites(("si 4 shy", "s 3 shy"))
     voice "ch1.2_s_014"
-    s "Huh? Ah, th-thanks..."
+    s "Huh? Ah, th-thanks…"
 
     $ show_sprites(("l 1 angry", "s 3 shy"))
     voice "ch1.2_l_009"

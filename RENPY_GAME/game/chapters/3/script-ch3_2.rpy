@@ -534,15 +534,15 @@ label ch3_2_map:
     # ルイズの部屋→1317; плюс «Leave» (шаблон ch2_4) → ch3_2_leave → ch3_4.
     $ choices = []
     if "hallway" not in ch3_2_visited:
-        $ choices.append({"char": "louise", "text": "Hallway{#ch3.2.hallway}", "target": "hallway_ch3_3"})
+        $ choices.append({"char": "louise", "text": "Hallway", "target": "hallway_ch3_3"})
     if "siesta_hallway" not in ch3_2_visited:
-        $ choices.append({"char": "siesta", "text": "Hallway{#ch3.2.siesta}", "target": "siesta_hallway_ch3_3"})
+        $ choices.append({"char": "siesta", "text": "Hallway", "target": "siesta_hallway_ch3_3"})
     if "classroom" not in ch3_2_visited:
         $ choices.append({"char": "kirche", "text": "Classroom", "target": "classroom_ch3_3"})
     if "courtyard" not in ch3_2_visited:
         $ choices.append({"char": "tabitha", "text": "Courtyard", "target": "courtyard_ch3_3"})
     if "l_room" not in ch3_2_visited:
-        $ choices.append({"char": "haruna", "text": "Louise's Room{#ch3.2.lroom}", "target": "l_room_ch3_3"})
+        $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "l_room_ch3_3"})
     $ choices.append({"text": "Leave", "target": "ch3_2_leave"})
     $ sprite_choice(choices)
     jump ch3_2_map

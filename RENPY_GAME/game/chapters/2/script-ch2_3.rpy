@@ -21,13 +21,13 @@ label ch2_3:
     k "With all due respect, Professor Colbert. It's a fact that the Fire element is clearly superior to the other three."
 
     voice "ch2.3_c_004"
-    c "Hmm, Miss Zerbst. I'm aware you take pride in your own element, but..."
+    c "Hmm, Miss Zerbst. I'm aware you take pride in your own element, but…"
 
     voice "ch2.3_c_005"
     c "Isn't that opinion a little extreme?"
 
     voice "ch2.3_k_002"
-    k "My, but it's a fact. There are individual differences, so I won't say it's absolute..."
+    k "My, but it's a fact. There are individual differences, so I won't say it's absolute…"
 
     voice "ch2.3_k_003"
     k "The element that can wield the most beautiful and most powerful magic is Fire."
@@ -42,14 +42,14 @@ label ch2_3:
     # Первый CG сцены — fade_fx (не dissolve): покрывающий переход сам убирает спрайты. В оригинале здесь fade
     $ fade_fx("l_k_fight", stop_music=True, new_music="t29", type="cg")
     voice "ch2.3_l_001"
-    l "...It's been a while since I heard someone say something so stupid. I wonder who the fool could be?"
+    l "…It's been a while since I heard someone say something so stupid. I wonder who the fool could be?"
 
     voice "ch2.3_k_006"
     k "Oh? Magic, growth, and feminine charm — all of them zero. I wonder who that could be?"
 
     $ dissolve_fx("l_k_fight_2", type="cg")
     voice "ch2.3_l_002"
-    l "Who's 'Zero'!? I gave back that disgraceful nickname long ago...!"
+    l "Who's 'Zero'!? I gave back that disgraceful nickname long ago…!"
 
     th "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!"
 
@@ -58,13 +58,13 @@ label ch2_3:
 
     $ dissolve_fx("l_k_fight", type="cg")
     voice "ch2.3_l_003"
-    l "Huh, what? ...Ah!"
+    l "Huh, what? …Ah!"
 
     voice "ch2.3_k_007"
     k "What's wrong? You're making a strange face. Could you be preparing to run away?"
 
     voice "ch2.3_l_004"
-    l "Fu... fu, fu, fu... This is just perfect. I've been irritated since yesterday."
+    l "Fu… fu, fu, fu… This is just perfect. I've been irritated since yesterday."
 
     $ dissolve_fx("l_k_fight_2", type="cg")
     voice "ch2.3_l_005"
@@ -74,10 +74,10 @@ label ch2_3:
     k "I wonder if you can. You, of all people, 'Zero'?"
 
     voice "ch2.3_l_006"
-    l "You've said it twice now. I won't forgive you anymore..."
+    l "You've said it twice now. I won't forgive you anymore…"
 
     voice "ch2.3_s_002"
-    s "H-hey, wait a second..."
+    s "H-hey, wait a second…"
 
     menu:
         "Stop it, Louise":
@@ -100,7 +100,7 @@ label ch2_3:
 
             $ dissolve_fx("l_k_fight", type="cg")
             voice "ch2.3_l_009"
-            l "Ugh. That's true, but..."
+            l "Ugh. That's true, but…"
 
             $ update_sympathy(10, char_key="louise")
             $ tndl(30)
@@ -109,7 +109,7 @@ label ch2_3:
             s "Then isn't this the place to hold back?"
 
             voice "ch2.3_l_010"
-            l "Ugh, ugh..."
+            l "Ugh, ugh…"
 
             voice "ch2.3_k_009"
             k "What's this? After all that big talk, you're running away after all?"
@@ -118,7 +118,7 @@ label ch2_3:
             voice "ch2.3_l_011"
             l "What did you say!? I'm not running away!"
 
-            th "Aah, Kirche had to go and say something unnecessary...!"
+            th "Aah, Kirche had to go and say something unnecessary…!"
             jump ch2_3_battle
 
         "Stop it, Kirche":
@@ -161,7 +161,7 @@ label ch2_3:
             voice "ch2.3_k_014"
             k "Who said anything about running?"
 
-            th "Aah, they're getting more and more heated...!"
+            th "Aah, they're getting more and more heated…!"
             jump ch2_3_battle
 
         "Please stop them, Professor":
@@ -187,7 +187,7 @@ label ch2_3:
             # Первый CG сцены — fade_fx (не dissolve): покрывающий переход сам убирает спрайты. В оригинале здесь fade
             $ fade_fx("l_k_fight_4", type="cg")
             voice "ch2.3_k_015"
-            k "...I have no intention of disrupting the lesson."
+            k "…I have no intention of disrupting the lesson."
 
             voice "ch2.3_l_013"
             l "Let's take this outside. Then we won't be a bother."
@@ -199,7 +199,7 @@ label ch2_3:
             c "H-hey, wait! Miss Valiere, Miss Zerbst!"
 
             voice "ch2.3_s_013"
-            s "It's no use...!?"
+            s "It's no use…!?"
             jump ch2_3_battle
 
 label ch2_3_battle:
@@ -228,7 +228,7 @@ label ch2_3_battle:
     voice "ch2.3_c_011"
     c "A-ah. Do your best."
 
-    th "Good grief, is this part of a familiar's job too? ...No, definitely not."
+    th "Good grief, is this part of a familiar's job too? …No, definitely not."
 
     $ fade_fx("yard", sprites=("l 2 angry", "k 7 happy"))
     voice "ch2.3_k_019"
@@ -256,7 +256,7 @@ label ch2_3_battle:
     voice "ch2.3_l_018"
     l "What did you say!?"
 
-    th "Aaah, what am I supposed to do...!"
+    th "Aaah, what am I supposed to do…!"
 
     # Взрыв (SE +63)
     $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t27")
@@ -271,7 +271,7 @@ label ch2_3_battle:
 
     $ show_sprites(("l 3 angry", "k 4 angry"))
     voice "ch2.3_l_019"
-    l "Wha— the mage from back then... Did they follow us all the way here?"
+    l "Wha— the mage from back then… Did they follow us all the way here?"
 
     voice "ch2.3_k_022"
     k "What? They infiltrated the academy?"
@@ -330,7 +330,7 @@ label ch2_3_after:
     l "What's the matter, giving up already!?"
 
     voice "ch2.3_k_024"
-    k "Fufun, it was more fun than I expected, but... this is the end."
+    k "Fufun, it was more fun than I expected, but… this is the end."
 
     $ show_sprites("s 7 happy")
     voice "ch2.3_s_019"
@@ -338,7 +338,7 @@ label ch2_3_after:
 
     $ show_sprites("mage")
     voice "ch2.3_mage_005"
-    mage "Ugh. To mere children..."
+    mage "Ugh. To mere children…"
 
     $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch2.3_l_023"
@@ -355,7 +355,7 @@ label ch2_3_after:
     k "Oh? I didn't mean you, Louise."
 
     voice "ch2.3_l_025"
-    l "Ugh... I'll deal with that matter later."
+    l "Ugh… I'll deal with that matter later."
 
     $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch2.3_l_026"
@@ -367,7 +367,7 @@ label ch2_3_after:
 
     $ show_sprites("mage")
     voice "ch2.3_mage_006"
-    mage "Ugh...{#ch2.3_L365}"
+    mage "Ugh…{#ch2.3_L365}"
 
     # Взрыв (SE +63)
     $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t26")
@@ -378,7 +378,7 @@ label ch2_3_after:
 
     $ show_sprites(("l 3 angry", "d 1 angry"))
     voice "ch2.3_d_002"
-    d "Hey, partner. ...Looks like we've got a new guest."
+    d "Hey, partner. …Looks like we've got a new guest."
 
     $ show_sprites(("l 3 angry", "k 4 angry", "d 1 angry"))
     voice "ch2.3_l_028"
@@ -388,7 +388,7 @@ label ch2_3_after:
     k "What?{#ch2.3_L383}"
 
     $ flash_fx("ak_appear", type="cg", stop_music=True, new_music="t17")
-    unk "……。{#ch2.3_L386}"
+    unk "……。"
 
     voice "ch2.3_s_021"
     s "Looks like that explosion just now was this one's doing."
@@ -422,11 +422,11 @@ label ch2_3_after:
 
     $ show_sprites(("l 3 sad", "k 4 angry"))
     voice "ch2.3_l_029"
-    l "Wh-what!? There's a hole in the ground..."
+    l "Wh-what!? There's a hole in the ground…"
 
     $ show_sprites("c 1 sad")
     voice "ch2.3_c_013"
-    c "This is the power of a bomb... It must be the rumored bomb user."
+    c "This is the power of a bomb… It must be the rumored bomb user."
 
     $ show_sprites(("c 1 sad", "s 2 angry"))
     voice "ch2.3_s_024"
@@ -468,7 +468,7 @@ label ch2_3_after:
             s "Well, of course. You're my master."
 
             voice "ch2.3_l_033"
-            l "……。{#ch2.3_L465}"
+            l "……。{#dupmerge_0024}"
 
             $ show_sprites(None)
             jump ch2_4
@@ -501,15 +501,15 @@ label ch2_3_after:
             $ show_sprites(None)
             jump ch2_4
 
-        "Professor, are you all right!?{#ch2.3_L497}":
+        "Professor, are you all right!?":
             # ==== SCENE 98 ====
             $ show_sprites(("l 1 sad", "s 2 sad"))
             voice "ch2.3_s_031"
-            s "Professor, are you all right!?{#ch2.3_L501}"
+            s "Professor, are you all right!?"
 
             $ show_sprites(("c 1", "s 2 sad"))
             voice "ch2.3_c_014"
-            c "Yes, I'm fine, but..."
+            c "Yes, I'm fine, but…"
 
             voice "ch2.3_l_035"
             l "Saito?"
@@ -528,7 +528,7 @@ label ch2_3_after:
 
             $ show_sprites(("l 1 angry", "s 2 sad"))
             voice "ch2.3_l_037"
-            l "...It seems you'll need a proper scolding later."
+            l "…It seems you'll need a proper scolding later."
 
             $ show_sprites(("l 1 angry", "s 4 sad"))
             voice "ch2.3_s_034"

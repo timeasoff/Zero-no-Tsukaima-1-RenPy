@@ -415,7 +415,8 @@ init -1 python:
 
         # 6) Новый трек
         if new_music is not None:
-            renpy.music.play(getattr(store.audio, new_music, new_music), fadein=music_fadein)
+            # if_changed: не перезапускать уже играющий трек (см. bgm_helper.rpy)
+            renpy.music.play(getattr(store.audio, new_music, new_music), fadein=music_fadein, if_changed=True)
 
     # -------------------------------------------------------------------------
     #  ПУБЛИЧНЫЕ ФУНКЦИИ (первый аргумент — фон, без ключа)

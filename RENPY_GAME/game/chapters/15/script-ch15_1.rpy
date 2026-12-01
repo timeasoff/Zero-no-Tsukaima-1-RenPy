@@ -30,7 +30,7 @@ label ch15_1_scene_619:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # サイト：ふが……。  [voice 13018]
     voice "ch15_s_001"
     s "Ugh…{#ch15_s_001}"
@@ -93,7 +93,7 @@ label ch15_1_scene_620:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
@@ -138,7 +138,7 @@ label ch15_1_scene_621:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
@@ -174,7 +174,7 @@ label ch15_1_scene_622:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
@@ -218,7 +218,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay5     image=+447, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
@@ -401,7 +401,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay6     hide, reset]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # モンモランシー：きゃあっ！  [voice 4146]
     voice "ch15_m_006"
@@ -442,7 +442,7 @@ label ch15_1_scene_623:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（キュルケ……）
-    s "(Kirche…){#ch15_s_026}"
+    th "Kirche…{#ch15_s_026}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
@@ -485,7 +485,7 @@ label ch15_1_scene_624:
     $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [SPRITE   lay21    image=+1028, level=160, dir=1B]
     # アキナ：燃えろ、燃えろ。
     voice "ch15_ak_001"
@@ -548,7 +548,7 @@ label ch15_1_scene_624:
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # デルフリンガー：気をつけろ、相棒！  [voice 1362]
     voice "ch15_d_001"
-    d "Careful, partner!{#ch15_d_001}"
+    d "Careful, partner!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay19    hide]
@@ -586,7 +586,7 @@ label ch15_1_scene_625:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -612,7 +612,7 @@ label ch15_1_scene_626:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -638,7 +638,7 @@ label ch15_1_scene_627:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -669,7 +669,7 @@ label ch15_1_scene_628:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     hide]
@@ -752,7 +752,7 @@ label ch15_1_scene_629:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：まさか、ハルナが爆弾使いだったなんて。  [voice 7060]
     voice "ch15_l_012"
@@ -781,7 +781,7 @@ label ch15_1_scene_630:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -822,7 +822,7 @@ label ch15_1_scene_631:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -874,7 +874,7 @@ label ch15_1_scene_632:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]

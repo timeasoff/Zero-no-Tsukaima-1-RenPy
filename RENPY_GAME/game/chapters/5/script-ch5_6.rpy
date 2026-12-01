@@ -65,15 +65,15 @@ label ch5_6:
     $ show_sprites(("s 1"))
     th "Hah… practice is off today, isn't it?{#ch5.6_th_001}"
     # JA: （はあ、今日は練習が休みか）
-    th "Weatherby-san said that tomorrow the final casting will finally be announced...{#ch5.6_th_002}"
+    th "Weatherby-san said that tomorrow the final casting will finally be announced…{#ch5.6_th_002}"
     # JA: （明日にはいよいよ役柄の最終発表をするって / 　ウェザリーさんはいってたけど……）
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
-    th "I wonder how it's going to turn out? Really...{#ch5.6_th_003}"
+    th "I wonder how it's going to turn out? Really…{#ch5.6_th_003}"
     # JA: （どうなるんだろうな？ / 　本当に……）
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1"))
-    th "It's a rare day off... what should I do?{#ch5.6_th_004}"
+    th "It's a rare day off… what should I do?{#ch5.6_th_004}"
     # JA: （せっかくの休みだけど、どうしよ？）
     stop sound
     stop music fadeout 1.0
@@ -138,7 +138,7 @@ label ch5_6:
             # [lay5 +392 → s 1 happy]
             $ show_sprites(("k 2", "s 1 happy"))
             voice "ch5.6_s_003"
-            s "Ah hah hah hah...{#ch5_6_v9934}"
+            s "Ah hah hah hah…{#ch5_6_v9934}"
             # JA[9934]: あははは……。
             # ---- 【選択肢】 — выбор места в локации ----
             menu:
@@ -152,7 +152,7 @@ label ch5_6:
                     $ show_sprites(("s 1 happy"))
                     # [lay6 +687 → k 2]
                     $ show_sprites(("k 2", "s 1 happy"))
-                    play music t7 fadein 1.0
+                    $ play_bgm("t7", fadein=1.0)
                     # [BG +54 → theatre_inside]
                     $ fade_fx("theatre_inside")
                     # [lay5 +390 → s 1]
@@ -180,7 +180,7 @@ label ch5_6:
                     $ show_sprites(("s 1 happy"))
                     # [lay6 +687 → k 2]
                     $ show_sprites(("k 2", "s 1 happy"))
-                    play music t7 fadein 1.0
+                    $ play_bgm("t7", fadein=1.0)
                     # [BG +54 → theatre_inside]
                     $ fade_fx("theatre_inside")
                     # [lay5 +390 → s 1]
@@ -219,7 +219,7 @@ label ch5_6:
                     $ show_sprites(("s 1 happy"))
                     # [lay6 +687 → k 2]
                     $ show_sprites(("k 2", "s 1 happy"))
-                    play music t7 fadein 1.0
+                    $ play_bgm("t7", fadein=1.0)
                     # [BG +54 → theatre_inside]
                     $ fade_fx("theatre_inside")
                     # [lay5 +425 → s 3 happy]
@@ -255,13 +255,13 @@ label ch5_6:
             $ show_sprites(("s 1 angry"))
             # [lay6 +695 → k 2 shy]
             $ show_sprites(("k 2 shy", "s 1 angry"))
-            play music t7 fadein 1.0
+            $ play_bgm("t7", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +390 → s 1]
             $ show_sprites(("k 2 shy", "s 1"))
             voice "ch5.6_s_010"
-            s "But, there's no need for you to practice this hard until the day of the show...{#ch5_6_v9941}"
+            s "But, there's no need for you to practice this hard until the day of the show…{#ch5_6_v9941}"
             # JA[9941]: でも、こんな日まで練習しなくても / いいのに……。
             # [lay7 x=464]
             $ show_sprites(("k 2 shy", "s 1"))
@@ -275,7 +275,7 @@ label ch5_6:
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("k 2", "ha 2 sad"))
             voice "ch5.6_ha_005"
-            ha "And... I'm the one holding everyone back the most...{#ch5_6_v1953}"
+            ha "And… I'm the one holding everyone back the most…{#ch5_6_v1953}"
             # JA[1953]: それに……。 / 私も一番足を引っ張ってるし……。
             voice "ch5.6_k_009"
             k "Oh my, you're aware?{#ch5_6_v3007}"
@@ -302,7 +302,7 @@ label ch5_6:
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("k 2 happy", "ha 2 sad"))
             voice "ch5.6_ha_007"
-            ha "Yes...{#ch5_6_v1955}"
+            ha "Yes…"
             # JA[1955]: はい……。
             stop sound
             stop music fadeout 1.0
@@ -326,7 +326,7 @@ label ch5_6:
             $ show_sprites(("l 6", "g 1"))
             th "Huh? Louise and Guiche together? That's rare.{#ch5.6_th_007}"
             # JA: （あれっ？ / 　ルイズとギーシュとは珍しい組み合わせだな）
-            th "Could it be that Guiche... is hitting on Louise?!{#ch5.6_th_008}"
+            th "Could it be that Guiche… is hitting on Louise?!{#ch5.6_th_008}"
             # JA: （まさかギーシュのやつ！ / 　ルイズに色目でも使ってるのか！？）
             # ---- 【選択肢】 — выбор места в локации ----
             menu:
@@ -340,7 +340,7 @@ label ch5_6:
                     $ show_sprites(("g 1"))
                     # [lay1 +313 → l 6]
                     $ show_sprites(("l 6", "g 1"))
-                    play music t5 fadein 1.0
+                    $ play_bgm("t5", fadein=1.0)
                     # [BG +50 → theatre_entrance]
                     $ fade_fx("theatre_entrance")
                     # [lay1 hide]
@@ -391,7 +391,7 @@ label ch5_6:
                     $ show_sprites(("g 1"))
                     # [lay1 +313 → l 6]
                     $ show_sprites(("l 6", "g 1"))
-                    play music t5 fadein 1.0
+                    $ play_bgm("t5", fadein=1.0)
                     # [BG +50 → theatre_entrance]
                     $ fade_fx("theatre_entrance")
                     # [lay1 hide]
@@ -442,7 +442,7 @@ label ch5_6:
                     $ show_sprites(("g 1"))
                     # [lay1 +313 → l 6]
                     $ show_sprites(("l 6", "g 1"))
-                    play music t5 fadein 1.0
+                    $ play_bgm("t5", fadein=1.0)
                     # [BG +50 → theatre_entrance]
                     $ fade_fx("theatre_entrance")
                     th "Eat this, Guiche!{#ch5.6_th_009}"
@@ -456,9 +456,9 @@ label ch5_6:
                     # [lay4 +559 → g 1 angry]
                     $ show_sprites(("l 6", "g 1 angry"))
                     voice "ch5.6_g_002"
-                    g "...Ouch! Who is it! To think you'd throw a rock at me!{#ch5_6_v1444}"
+                    g "…Ouch! Who is it! To think you'd throw a rock at me!{#ch5_6_v1444}"
                     # JA[1444]: ……痛てっ！ / だ、誰だ！ / このぼくに石を投げるとは！
-                    th "Hehehe. Heaven's punishment succeeded! Now for the second shot...{#ch5.6_th_010}"
+                    th "Hehehe. Heaven's punishment succeeded! Now for the second shot…{#ch5.6_th_010}"
                     # JA: （ふふふ。 / 　天誅成功！ / 　続いて第２弾を……）
                     # [lay1 +317 → l 6 angry]
                     $ show_sprites(("l 6 angry", "g 1 angry"))
@@ -474,7 +474,7 @@ label ch5_6:
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
                     voice "ch5.6_s_016"
-                    s "Whoa! I've been caught! ...I-I'm sorry.{#ch5_6_v9947}"
+                    s "Whoa! I've been caught! …I-I'm sorry.{#ch5_6_v9947}"
                     # JA[9947]: うわっ！ / 見つかった！ / ……ご、ごめんなさい。
                     # [lay5 hide]
                     $ show_sprites(None)
@@ -490,7 +490,7 @@ label ch5_6:
             $ show_sprites(("g 1 angry"))
             # [lay1 +313 → l 6]
             $ show_sprites(("l 6", "g 1 angry"))
-            play music t5 fadein 1.0
+            $ play_bgm("t5", fadein=1.0)
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance")
             voice "ch5.6_g_003"
@@ -513,7 +513,7 @@ label ch5_6:
             # [lay4 +561 → g 1 sad]
             $ show_sprites(("l 6", "g 1 sad"))
             voice "ch5.6_g_004"
-            g "Y-you can say that so confidently...? Hmm...{#ch5_6_v1446}"
+            g "Y-you can say that so confidently…? Hmm…{#ch5_6_v1446}"
             # JA[1446]: そ、そう断言されるとちょっと……。
             # [lay4 hide]
             $ show_sprites(("l 6"))
@@ -525,12 +525,12 @@ label ch5_6:
             # [lay1 +315 → l 6 happy]
             $ show_sprites(("l 6 happy", "s 1 angry"))
             voice "ch5.6_l_006"
-            l "Oh? Could it be... you're jealous?{#ch5_6_v4998}"
+            l "Oh? Could it be… you're jealous?{#ch5_6_v4998}"
             # JA[4998]: あれ？ / もしかして、ヤキモチなの？
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("l 6 happy", "s 1 sad"))
             voice "ch5.6_s_019"
-            s "I-I don't think so...{#ch5_6_v9950}"
+            s "I-I don't think so…{#ch5_6_v9950}"
             # JA[9950]: そ、そんなことないけどさ……。
             # [lay1 +313 → l 6]
             $ show_sprites(("l 6", "s 1 sad"))
@@ -545,7 +545,7 @@ label ch5_6:
             # [lay1 +321 → l 6 shy]
             $ show_sprites(("l 6 shy", "s 1 happy"))
             voice "ch5.6_l_008"
-            l "Just so you know... There are still more bags to carry.{#ch5_6_v5000}"
+            l "Just so you know… There are still more bags to carry.{#ch5_6_v5000}"
             # JA[5000]: 言っておくけど……。 / まだまだ荷物はあるんだからね！
             # [lay5 +390 → s 1]
             $ show_sprites(("l 6 shy", "s 1"))
@@ -560,7 +560,7 @@ label ch5_6:
             $ show_sprites(None)
             # [BG hide]
             $ fade_fx("black")
-        "To the main street{#ch5_6_c1418}":
+        "To the main street":
             # JA: 表通り
             # ==== SCENE 1418 (ветка: head) ====
             # [RESET      reset()] — сброс сцены: спрайты скрываются
@@ -572,7 +572,7 @@ label ch5_6:
             $ show_sprites(("si 2"))
             # [lay3 +863 → m 2]
             $ show_sprites(("si 2", "m 2"))
-            th "Huh? Siesta and Montmon... what a rare combination.{#ch5.6_th_011}"
+            th "Huh? Siesta and Montmon… what a rare combination.{#ch5.6_th_011}"
             # JA: （あれっ？ / 　シエスタとモンモンって……。 / 　珍しい組み合わせもあったもんだな）
             # [lay2 +502 → si 2 happy]
             $ show_sprites(("si 2 happy", "m 2"))
@@ -590,7 +590,7 @@ label ch5_6:
             # [lay2 +500 → si 2]
             $ show_sprites(("si 2", "s 3 happy"))
             voice "ch5.6_si_002"
-            si "U-um, well...{#ch5_6_v14464}"
+            si "U-um, well…{#ch5_6_v14464}"
             # JA[14464]: え、ええとですね。
             # [lay5 hide]
             $ show_sprites(("si 2"))
@@ -621,7 +621,7 @@ label ch5_6:
                     $ show_sprites(("m 2"))
                     # [lay2 +506 → si 2 sad]
                     $ show_sprites(("si 2 sad", "m 2"))
-                    play music t6 fadein 1.0
+                    $ play_bgm("t6", fadein=1.0)
                     # [BG +38 → town]
                     $ fade_fx("town")
                     # [lay2 hide]
@@ -640,9 +640,9 @@ label ch5_6:
                     # [lay5 +429 → s 3 sad]
                     $ show_sprites(("s 3 sad", "m 2 angry"))
                     voice "ch5.6_s_024"
-                    s "Ouch...{#ch5_6_v9955}"
+                    s "Ouch…{#ch5_6_v9955}"
                     # JA[9955]: あらら……。
-                "What's your specialty?{#ch5_6_c1420}":
+                "What's your specialty?":
                     # JA: 得意な料理って何？
                     # ==== SCENE 1420 ====
                     # [if         if(isJump())] — не портируется
@@ -652,7 +652,7 @@ label ch5_6:
                     $ show_sprites(("m 2"))
                     # [lay2 +506 → si 2 sad]
                     $ show_sprites(("si 2 sad", "m 2"))
-                    play music t6 fadein 1.0
+                    $ play_bgm("t6", fadein=1.0)
                     # [BG +38 → town]
                     $ fade_fx("town")
                     # [lay2 hide]
@@ -660,7 +660,7 @@ label ch5_6:
                     # [lay5 +423 → s 3]
                     $ show_sprites(("s 3", "m 2"))
                     voice "ch5.6_s_025"
-                    s "What's your specialty?{#ch5_6_v9956}"
+                    s "What's your specialty?"
                     # JA[9956]: 得意な料理って何？
                     # [lay3 +869 → m 2 sad]
                     $ show_sprites(("s 3", "m 2 sad"))
@@ -684,7 +684,7 @@ label ch5_6:
                     $ show_sprites(("m 2"))
                     # [lay2 +506 → si 2 sad]
                     $ show_sprites(("si 2 sad", "m 2"))
-                    play music t6 fadein 1.0
+                    $ play_bgm("t6", fadein=1.0)
                     # [BG +38 → town]
                     $ fade_fx("town")
                     # [lay2 hide]
@@ -709,7 +709,7 @@ label ch5_6:
                     # [lay3 +869 → m 2 sad]
                     $ show_sprites(("si 2 angry", "m 2 sad"))
                     voice "ch5.6_m_006"
-                    m "I think that's a different meaning...{#ch5_6_v3999}"
+                    m "I think that's a different meaning…{#ch5_6_v3999}"
                     # JA[3999]: それは意味が違うと思うけど……。
             # ==== SCENE 1422 (rejoin, после мини-меню) ====
             # [if         if(isJump())] — не портируется
@@ -719,7 +719,7 @@ label ch5_6:
             $ show_sprites(("m 2 angry"))
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad", "m 2 angry"))
-            play music t6 fadein 1.0
+            $ play_bgm("t6", fadein=1.0)
             # [BG +38 → town]
             $ fade_fx("town")
             # [lay2 x=144]
@@ -732,7 +732,7 @@ label ch5_6:
             # [lay3 +871 → m 2 shy]
             $ show_sprites(("s 3 shy", "m 2 shy"))
             voice "ch5.6_m_007"
-            m "T-that is, it's just that... I mean...{#ch5_6_v4000}"
+            m "T-that is, it's just that… I mean…{#ch5_6_v4000}"
             # JA[4000]: そ、それはその……つまり……。
             # [lay3 hide]
             $ show_sprites(("s 3 shy"))
@@ -774,24 +774,24 @@ label ch5_6:
             $ show_sprites(("t 5"))
             # [lay8 +781 → h 3 sad]
             $ show_sprites(("h 3 sad", "t 5"))
-            th "Huh? Tabitha and the princess are here. The princess looks quite troubled...{#ch5.6_th_013}"
+            th "Huh? Tabitha and the princess are here. The princess looks quite troubled…{#ch5.6_th_013}"
             # JA: （あれ、タバサと、お姫さまがいる。 / 　ずいぶんお姫さまが困ってる / 　みたいだけど……）
             voice "ch5.6_h_001"
             h "Thank you for your cooperation with this investigation.{#ch5_6_v463}"
             # JA[463]: 今回の調査のご協力に感謝します。
             voice "ch5.6_t_001"
-            t "Yes.{#ch5_6_v15459}"
+            t "Yes."
             # JA[15459]: はい。
             voice "ch5.6_h_002"
-            h "U-um... It's such nice weather today, isn't it?{#ch5_6_v464}"
+            h "U-um… It's such nice weather today, isn't it?{#ch5_6_v464}"
             # JA[464]: え、ええと。 / きょ、今日はいいお天気ですね。
             voice "ch5.6_t_002"
             t "Yes, it is.{#ch5_6_v15460}"
             # JA[15460]: そうですね。
             voice "ch5.6_h_003"
-            h "…….{#ch5_6_v465}"
+            h "……."
             # JA[465]: ……。
-            th "…….{#ch5.6_th_014}"
+            th "……."
             # JA: ……。
             th "W-what's going on. This awkward atmosphere!{#ch5.6_th_015}"
             # JA: （な、なんだよ。 / 　この気まずい雰囲気は！）
@@ -807,15 +807,15 @@ label ch5_6:
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("h 3 angry", "s 3 sad"))
             voice "ch5.6_s_030"
-            s "W-what's wrong, Your Highness? You're pulling me along... You were talking to Tabitha, weren't you?{#ch5_6_v9961}"
+            s "W-what's wrong, Your Highness? You're pulling me along… You were talking to Tabitha, weren't you?{#ch5_6_v9961}"
             # JA[9961]: ど、どうしたんですか、お姫さま。 / 俺のことひっぱって……。 / タバサと話をしていたんじゃないですか？
             # [lay8 +781 → h 3 sad]
             $ show_sprites(("h 3 sad", "s 3 sad"))
             voice "ch5.6_h_005"
-            h "I just couldn't keep the conversation going...{#ch5_6_v467}"
+            h "I just couldn't keep the conversation going…{#ch5_6_v467}"
             # JA[467]: ど、どうしても会話が続かなくて……。
             voice "ch5.6_s_031"
-            s "Ah, Tabitha and...{#ch5_6_v9962}"
+            s "Ah, Tabitha and…{#ch5_6_v9962}"
             # JA[9962]: ああ、タバサと……。
             # [lay8 hide]
             $ show_sprites(("s 3 sad"))
@@ -824,7 +824,7 @@ label ch5_6:
             # [lay0 hide]
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
-            th "…….{#ch5.6_th_016}"
+            th "……."
             # JA: ……。
             # [lay0 hide]
             $ show_sprites(None)
@@ -865,14 +865,14 @@ label ch5_6:
             voice "ch5.6_h_007"
             h "Right. Everyone's working hard, so anyone could be chosen.{#ch5_6_v469}"
             # JA[469]: そ、そうですよね。 / みんな頑張っていますし、 / 誰に決まってもおかしくないですわ。
-            th "…….{#ch5.6_th_018}"
+            th "……."
             # JA: ……。
             # [lay0 hide]
             $ show_sprites(("h 3 happy"))
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("s 1 sad", "h 3 happy"))
             voice "ch5.6_s_034"
-            s "…….{#ch5_6_v9965}"
+            s "……."
             # JA[9965]: ……。
             # [lay8 +781 → h 3 sad]
             $ show_sprites(("s 1 sad", "h 3 sad"))
@@ -880,7 +880,7 @@ label ch5_6:
             h "Familiar~, that's not good, is it? The situation hasn't improved at all.{#ch5_6_v470}"
             # JA[470]: 使い魔さん、駄目じゃないですか？ / あまり状況が好転していませんよ。
             voice "ch5.6_s_035"
-            s "No, even when you say that, to me...{#ch5_6_v9966}"
+            s "No, even when you say that, to me…{#ch5_6_v9966}"
             # JA[9966]: いや、俺にそう言われても……。
             # [lay8 hide]
             $ show_sprites(("s 1 sad"))
@@ -898,7 +898,7 @@ label ch5_6:
                     $ show_sprites(None)
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
-                    play music t9 fadein 1.0
+                    $ play_bgm("t9", fadein=1.0)
                     # [BG +41 → room_bed]
                     $ fade_fx("room_bed")
                     # [lay5 +390 → s 1]
@@ -928,7 +928,7 @@ label ch5_6:
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
                     voice "ch5.6_s_037"
-                    s "…….{#ch5_6_v9968}"
+                    s "……."
                     # JA[9968]: ……。
                     # [lay5 hide]
                     $ show_sprites(None)
@@ -940,7 +940,7 @@ label ch5_6:
                     $ show_sprites(None)
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
-                    play music t9 fadein 1.0
+                    $ play_bgm("t9", fadein=1.0)
                     # [BG +41 → room_bed]
                     $ fade_fx("room_bed")
                     # [lay5 +390 → s 1]
@@ -948,7 +948,7 @@ label ch5_6:
                     # [lay0 +632 → t 5]
                     $ show_sprites(("t 5", "s 1"))
                     voice "ch5.6_s_038"
-                    s "Hey, Tabitha, your familiar..., what was its name again.{#ch5_6_v9969}"
+                    s "Hey, Tabitha, your familiar…, what was its name again.{#ch5_6_v9969}"
                     # JA[9969]: ほら、タバサ、お前の使い魔の…、 / なんて言ったっけ。
                     voice "ch5.6_t_006"
                     t "Sylphid.{#ch5_6_v15464}"
@@ -995,7 +995,7 @@ label ch5_6:
                     $ show_sprites(None)
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
-                    play music t9 fadein 1.0
+                    $ play_bgm("t9", fadein=1.0)
                     # [BG +41 → room_bed]
                     $ fade_fx("room_bed")
                     # [lay5 +390 → s 1]
@@ -1021,7 +1021,7 @@ label ch5_6:
                     # [lay0 +640 → t 5 shy]
                     $ show_sprites(("t 5 shy", "h 3 happy"))
                     voice "ch5.6_t_010"
-                    t "…….{#ch5_6_v15468}"
+                    t "……."
                     # JA[15468]: ……。
                     $ update_sympathy(15, char_key="tabitha")
                     $ update_sympathy(30, char_key="henrietta")
@@ -1040,7 +1040,7 @@ label ch5_6:
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            play music t9 fadein 1.0
+            $ play_bgm("t9", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay8 +775 → h 3]
@@ -1081,7 +1081,7 @@ label ch5_6:
             $ show_sprites(None)
             # [BG hide]
             $ fade_fx("black")
-        "To the main street{#ch5_6_c1428}":
+        "To the main street":
             # JA: 表通り
             # ==== SCENE 1428 (ветка: head) ====
             # [RESET      reset()] — сброс сцены: спрайты скрываются
@@ -1092,14 +1092,14 @@ label ch5_6:
             # [lay20 +1061 → w 1]
             $ show_sprites(("w 1"))
             voice "ch5.6_s_044"
-            s "...Huh? Weatherby-san?{#ch5_6_v9975}"
+            s "…Huh? Weatherby-san?{#ch5_6_v9975}"
             # JA[9975]: ……あれ？ / ウェザリーさん？
             # [lay20 x=-96]
             $ show_sprites(("w 1"))
             # [lay5 +390 → s 1]
             $ show_sprites(("w 1", "s 1"))
             voice "ch5.6_w_001"
-            w "Ah, Saito...{#ch5_6_v15874}"
+            w "Ah, Saito…{#ch5_6_v15874}"
             # JA[15874]: ああ、サイトか……。
             # [lay20 hide]
             $ show_sprites(("s 1"))
@@ -1135,7 +1135,7 @@ label ch5_6:
             w "Well, it's fine, though. By now, most of the mother country is already gone.{#ch5_6_v15876}"
             # JA[15876]: まあいいけどね。 / もう、祖国はほとんど残っていないしね。
             voice "ch5.6_s_047"
-            s "Gone...? Does a country fall that easily?{#ch5_6_v9978}"
+            s "Gone…? Does a country fall that easily?{#ch5_6_v9978}"
             # JA[9978]: 残っていないって……？ / そんな簡単に国が滅ぶんですか？
             # [lay20 +1061 → w 1]
             $ show_sprites(("w 1", "s 1 sad"))
@@ -1153,7 +1153,7 @@ label ch5_6:
             # [lay5 +390 → s 1]
             $ show_sprites(("w 1 sad", "s 1"))
             voice "ch5.6_s_048"
-            s "At the place where I was born, I was taught that there are things more important than countries...{#ch5_6_v9979}"
+            s "At the place where I was born, I was taught that there are things more important than countries…{#ch5_6_v9979}"
             # JA[9979]: 俺が生まれたところじゃ、 / 国とかよりもっと大切なものがあるって / 教えられましたけど。
             # [lay20 +1061 → w 1]
             $ show_sprites(("w 1", "s 1"))
@@ -1163,7 +1163,7 @@ label ch5_6:
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("w 1", "s 3 sad"))
             voice "ch5.6_s_049"
-            s "Let me see... equality... family... a lover...{#ch5_6_v9980}"
+            s "Let me see… equality… family… a lover…{#ch5_6_v9980}"
             # JA[9980]: ええと、平等とか、家族とか恋人とか……。
             voice "ch5.6_w_008"
             w "I wouldn't say it's wrong. But that's something only someone rich enough to be overflowing with wealth can say.{#ch5_6_v15881}"
@@ -1174,7 +1174,7 @@ label ch5_6:
             s "Weatherby-san?{#ch5_6_v9981}"
             # JA[9981]: ウェザリーさん？
             voice "ch5.6_w_009"
-            w "I think I talked too much. I'll go rest over there...{#ch5_6_v15882}"
+            w "I think I talked too much. I'll go rest over there…{#ch5_6_v15882}"
             # JA[15882]: 少し話しすぎたみたいだな。 / わたしは奥で休んでることにしよう……。
             stop sound
             stop music fadeout 1.0

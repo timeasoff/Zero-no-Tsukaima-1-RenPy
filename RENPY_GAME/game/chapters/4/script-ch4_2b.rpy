@@ -106,7 +106,7 @@ label ch4_2b_siesta_1348:
     $ show_sprites(("si 4 sad", "s 1 sad"))
 
     voice "ch4.2_s_047"
-    s "Siesta…{#ch4.2b_s_047}"
+    s "Siesta…"
 
     jump ch4_2b_siesta_1351
 
@@ -505,7 +505,7 @@ label ch4_2b_tabitha_1359:
     $ show_sprites(("t 1 sad", "d 1", "s 3 sad"))
 
     voice "ch4.2_s_072"
-    s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what.{#ch4.2b_s_072}"
+    s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what."
 
     # [lay19 +946 (d 1 sad)][lay5 level=157][lay0 level=156] — level не копируется
     $ show_sprites(("t 1 sad", "d 1 sad", "s 3 sad"))
@@ -537,7 +537,7 @@ label ch4_2b_tabitha_1360:
     $ show_sprites(("t 1", "d 1", "s 3 sad"))
 
     voice "ch4.2_s_074"
-    s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what.{#ch4.2b_s_074}"
+    s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what."
 
     # [lay19 +946 (d 1 sad)][lay5 level=157][lay0 level=156] — level не копируется
     $ show_sprites(("t 1", "d 1 sad", "s 3 sad"))
@@ -562,7 +562,7 @@ label ch4_2b_tabitha_1361:
     # [LAYER lay0 +588 (t 1)]
     $ show_sprites(("t 1", "d 1", "s 1 sad"))
 
-    t "……。{#ch4.2b_t_001}"
+    t "……。"
 
     # [lay19 level=155][lay5 level=157][lay0 level=156] — level не копируется
     voice "ch4.2_d_006"
@@ -593,7 +593,7 @@ label ch4_2b_tabitha_1361:
     # [LAYER lay0 +596 (t 1 shy)]
     $ show_sprites(("t 1 shy", "s 3"))
 
-    t "……。{#ch4.2b_t_002}"
+    t "……。"
 
     # [lay5 +392 (s 1 happy)]
     $ show_sprites(("t 1 shy", "s 1 happy"))
@@ -605,7 +605,7 @@ label ch4_2b_tabitha_1361:
     $ show_sprites(("t 1 happy", "s 1 happy"))
 
     voice "ch4.2_t_012"
-    t "Yeah…"
+    t "Yeah…{#ellip_016_b}"
 
     # [lay5 +396 (s 1 sad)]
     $ show_sprites(("t 1 happy", "s 1 sad"))
@@ -667,7 +667,7 @@ label date_haruna_ch4_2:
     # [lay5 +390 (s 1)][lay7 +962 (ha 2)]
     $ show_sprites(("ha 2", "s 1"))
 
-    th "Let's see…"
+    th "Let's see…{#ellip_009_b}"
 
     # ==== 【選択肢】 (1362) → 1363/1364/1365, сходятся в 1366 ====
     menu:
@@ -824,13 +824,13 @@ label ch4_2b_haruna_1366:
     $ show_sprites(("ha 2 happy", "s 1"))
 
     voice "ch4.2_ha_023"
-    ha "Hahahaha.{#ch4.2b_ha_023}"
+    ha "Hahahaha."
 
     # [lay5 +425 (s 3 happy)]
     $ show_sprites(("ha 2 happy", "s 3 happy"))
 
     voice "ch4.2_s_093"
-    s "Hahahaha.{#ch4.2b_s_093}"
+    s "Hahahaha."
 
     # [lay7 +970 (ha 2 shy)]
     $ show_sprites(("ha 2 shy", "s 3 happy"))

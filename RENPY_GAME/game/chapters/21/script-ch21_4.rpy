@@ -11,10 +11,10 @@ label ch21_4_scene_1493:
     $ fade_fx("hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（タバサってどんな料理を
-    s "(I wonder what Tabitha's planning to cook…){#ch21_s_168}"
+    th "I wonder what Tabitha's planning to cook…{#ch21_s_168}"
 
     play sound sfx_0082
     # タバサ：誰？  [voice 15471]
@@ -62,7 +62,7 @@ label ch21_4_scene_1493:
 
     # タバサ：秘密。  [voice 15474]
     voice "ch21_t_055"
-    t "Secret.{#ch21_t_055}"
+    t "Secret."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：どうしても？  [voice 9986]
@@ -74,7 +74,7 @@ label ch21_4_scene_1493:
     t "No.{#ch21_t_056}"
 
     # サイト：（さすが、タバサだ。
-    s "(As expected of Tabitha. Her defenses are impenetrable. Now, what to do?){#ch21_s_174}"
+    th "As expected of Tabitha. Her defenses are impenetrable. Now, what to do?{#ch21_s_174}"
 
     menu:
         "Tease her{#ch21_4_c_1493_1}":
@@ -89,12 +89,12 @@ label ch21_4_scene_1494:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（よし、ここは作戦を変えよう。
-    s "(All right, time to change tactics. I'll tease her.){#ch21_s_175}"
+    th "All right, time to change tactics. I'll tease her.{#ch21_s_175}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：俺はぜんぜん見たくないなぁ～。  [voice 9987]
@@ -118,7 +118,7 @@ label ch21_4_scene_1494:
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：ってことで、見せて。  [voice 9989]
     voice "ch21_s_178"
-    s "So, show me.{#ch21_s_178}"
+    s "So, show me."
 
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：駄目。  [voice 15476]
@@ -128,7 +128,7 @@ label ch21_4_scene_1494:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：しくしくしく……。  [voice 9990]
     voice "ch21_s_179"
-    s "Sniff sniff…{#ch21_s_179}"
+    s "Sniff sniff…"
 
     # → next scene 1497
     jump ch21_4_scene_1497
@@ -138,17 +138,17 @@ label ch21_4_scene_1495:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（こうなりゃ強行突破だ。
-    s "(If that's how it is, I'll go with force. I'll make her show me!){#ch21_s_180}"
+    th "If that's how it is, I'll go with force. I'll make her show me!{#ch21_s_180}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # [LAYER    lay0     level=156]
     # サイト：おりゃ。  [voice 9991]
@@ -158,7 +158,7 @@ label ch21_4_scene_1495:
     # [LAYER    lay0     image=+621, level=156, dir=2A]
     # タバサ：ひょい。  [voice 15477]
     voice "ch21_t_060"
-    t "Whoops.{#ch21_t_060}"
+    t "Whoops."
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [LAYER    lay0     level=156]
@@ -169,12 +169,12 @@ label ch21_4_scene_1495:
     # [LAYER    lay0     image=+588, level=156, dir=1A]
     # タバサ：ひょい。  [voice 15478]
     voice "ch21_t_061"
-    t "Whoops.{#ch21_t_061}"
+    t "Whoops."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：しくしくしく……。  [voice 9993]
     voice "ch21_s_183"
-    s "Sniff sniff…{#ch21_s_183}"
+    s "Sniff sniff…"
 
     # → next scene 1497
     jump ch21_4_scene_1497
@@ -184,7 +184,7 @@ label ch21_4_scene_1496:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -194,7 +194,7 @@ label ch21_4_scene_1496:
 
     # サイト：いじいじいじいじ……。  [voice 9995]
     voice "ch21_s_185"
-    s "Sulk, sulk, sulk…{#ch21_s_185}"
+    s "Sulk, sulk, sulk…"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     play sound sfx_0072
@@ -203,7 +203,7 @@ label ch21_4_scene_1496:
 
     # サイト：いじいじいじいじ……。  [voice 9996]
     voice "ch21_s_186"
-    s "Sulk, sulk, sulk…{#ch21_s_186}"
+    s "Sulk, sulk, sulk…"
 
     play sound sfx_0072
     # タバサ：……。
@@ -212,7 +212,7 @@ label ch21_4_scene_1496:
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：ってことで、見せて。  [voice 9997]
     voice "ch21_s_187"
-    s "So, show me.{#ch21_s_187}"
+    s "So, show me."
 
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：駄目。  [voice 15479]
@@ -222,7 +222,7 @@ label ch21_4_scene_1496:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：しくしくしく……。  [voice 9998]
     voice "ch21_s_188"
-    s "Sniff sniff…{#ch21_s_188}"
+    s "Sniff sniff…"
 
     # → next scene 1497
     jump ch21_4_scene_1497
@@ -232,7 +232,7 @@ label ch21_4_scene_1497:
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [LAYER    lay0     image=+621, level=160, dir=2A]
@@ -262,7 +262,7 @@ label ch21_4_scene_1497:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（そこまで秘密にしなきゃだめなものって
-    s "(What on earth could be so secret that she'd go this far?){#ch21_s_191}"
+    th "What on earth could be so secret that she'd go this far?{#ch21_s_191}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -275,7 +275,7 @@ label ch21_4_scene_1498:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あれ、キュルケじゃないか。
     voice "ch21_s_192"
@@ -315,7 +315,7 @@ label ch21_4_scene_1498:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：ナイショ。  [voice 3012]
     voice "ch21_k_032"
-    k "It's a secret.{#ch21_k_032}"
+    k "It's a secret."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はぁ。
@@ -350,7 +350,7 @@ label ch21_4_scene_1499:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
@@ -366,7 +366,7 @@ label ch21_4_scene_1499:
     # [EVENT_CG event    image=+119, level=80]
     $ dissolve_fx("k_hug_3", type="cg")
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BG       stage    vibrate=7]
@@ -414,7 +414,7 @@ label ch21_4_scene_1500:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -461,7 +461,7 @@ label ch21_4_scene_1501:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -492,7 +492,7 @@ label ch21_4_scene_1501:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ナイショ。  [voice 3024]
     voice "ch21_k_044"
-    k "It's a secret.{#ch21_k_044}"
+    k "It's a secret."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：さいですか。  [voice 10015]
@@ -507,7 +507,7 @@ label ch21_4_scene_1502:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
@@ -528,11 +528,11 @@ label ch21_4_scene_1502:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（高まる期待と不安……。
-    s "(Growing anticipation and anxiety… Will I be all right…){#ch21_s_208}"
+    th "Growing anticipation and anxiety… Will I be all right…{#ch21_s_208}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：（って、薬草のこと聞けてねー！）
-    s "(Wait—I never found out about the herbs!){#ch21_s_209}"
+    th "Wait—I never found out about the herbs!{#ch21_s_209}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -545,7 +545,7 @@ label ch21_4_scene_1503:
     $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+6]
-    play music t5 fadein 1.0
+    $ play_bgm("t5", fadein=1.0)
     play sound sfx_0057
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：むぅ。  [voice 5001]
@@ -553,7 +553,7 @@ label ch21_4_scene_1503:
     l "Muu.{#ch21_l_064}"
 
     # サイト：（うわあ……。
-    s "(Whoa… Louise is in a bad mood.){#ch21_s_210}"
+    th "Whoa… Louise is in a bad mood.{#ch21_s_210}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：サイトっ！！
@@ -573,7 +573,7 @@ label ch21_4_scene_1503:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（って言われても……。
-    s "(Easy for you to say… A Japanese dish wouldn't make sense to you…){#ch21_s_212}"
+    th "Easy for you to say… A Japanese dish wouldn't make sense to you…{#ch21_s_212}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：し、シチュー……かな。
@@ -603,7 +603,7 @@ label ch21_4_scene_1504:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+6]
-    play music t5 fadein 1.0
+    $ play_bgm("t5", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -619,7 +619,7 @@ label ch21_4_scene_1504:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ウソだな……）
-    s "(That's a lie…){#ch21_s_216}"
+    th "That's a lie…{#ch21_s_216}"
 
     # → next scene 1507
     jump ch21_4_scene_1507
@@ -629,7 +629,7 @@ label ch21_4_scene_1505:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+6]
-    play music t5 fadein 1.0
+    $ play_bgm("t5", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -644,7 +644,7 @@ label ch21_4_scene_1505:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（絶対ウソだな……）
-    s "(That's definitely a lie…){#ch21_s_218}"
+    th "That's definitely a lie…{#ch21_s_218}"
 
     # → next scene 1507
     jump ch21_4_scene_1507
@@ -654,7 +654,7 @@ label ch21_4_scene_1506:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+6]
-    play music t5 fadein 1.0
+    $ play_bgm("t5", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -675,7 +675,7 @@ label ch21_4_scene_1506:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（絶対ありえねー）
-    s "(That's impossible…){#ch21_s_220}"
+    th "That's impossible…{#ch21_s_220}"
 
     # → next scene 1507
     jump ch21_4_scene_1507
@@ -685,7 +685,7 @@ label ch21_4_scene_1507:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # [BGM      bgm      play=+6]
-    play music t5 fadein 1.0
+    $ play_bgm("t5", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -717,7 +717,7 @@ label ch21_4_scene_1507:
     l "I-It's easy. You just follow the book—put the cut ingredients and seasonings in a pot, right?{#ch21_l_074}"
 
     # サイト：（頑張れ、俺。
-    s "(Hang in there, me. I can do it if I try. I will definitely survive this.){#ch21_s_224}"
+    th "Hang in there, me. I can do it if I try. I will definitely survive this.{#ch21_s_224}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：何よ！
@@ -743,11 +743,11 @@ label ch21_4_scene_1508:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+11]
-    play music t10 fadein 1.0
+    $ play_bgm("t10", fadein=1.0)
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # サイト：（あれ、春奈とモンモン？
-    s "(Huh, Haruna and Montmorency? An unusual pair.){#ch21_s_226}"
+    th "Huh, Haruna and Montmorency? An unusual pair.{#ch21_s_226}"
 
     # モンモランシー：あら、サイトじゃない。
     voice "ch21_m_011"
@@ -782,7 +782,7 @@ label ch21_4_scene_1509:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    play music t10 fadein 1.0
+    $ play_bgm("t10", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -809,7 +809,7 @@ label ch21_4_scene_1510:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    play music t10 fadein 1.0
+    $ play_bgm("t10", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -869,7 +869,7 @@ label ch21_4_scene_1511:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    play music t10 fadein 1.0
+    $ play_bgm("t10", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -926,7 +926,7 @@ label ch21_4_scene_1512:
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    play music t10 fadein 1.0
+    $ play_bgm("t10", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
@@ -968,7 +968,7 @@ label ch21_4_scene_1512:
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（春奈……。
-    s "(Haruna… What are they going to teach you…){#ch21_s_242}"
+    th "Haruna… What are they going to teach you…{#ch21_s_242}"
 
     stop sound
     # [BGM      bgm      stop=1000]

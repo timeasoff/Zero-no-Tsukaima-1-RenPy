@@ -11,17 +11,17 @@ label ch14_4_scene_609:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（お兄ちゃんと連呼するキュルケを
-    s "(We dragged Kirche, who kept calling me 'big brother', back to the inn…){#ch14_s_112}"
+    th "We dragged Kirche, who kept calling me 'big brother', back to the inn…{#ch14_s_112}"
 
     # サイト：（戻ったんだけど……）
-    s "(We got back, but…){#ch14_s_113}"
+    th "We got back, but…{#ch14_s_113}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：催眠暗示による幼児退行だって？  [voice 12997]
     voice "ch14_s_114"
@@ -51,7 +51,7 @@ label ch14_4_scene_609:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：くそっ……。  [voice 12999]
     voice "ch14_s_116"
-    s "Damn…{#ch14_s_116}"
+    s "Damn…"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -85,7 +85,7 @@ label ch14_4_scene_609:
     k "Ehehe… Big brother, I love youuu…{#ch14_k_085}"
 
     # サイト：（あのキュルケをここまでにしてしまう。
-    s "(Seeing Kirche like this… This is definitely a warning… What should I do…?){#ch14_s_118}"
+    th "Seeing Kirche like this… This is definitely a warning… What should I do…?{#ch14_s_118}"
 
     menu:
         "Give in{#ch14_4_c_609_1}":
@@ -99,7 +99,7 @@ label ch14_4_scene_610:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
@@ -152,7 +152,7 @@ label ch14_4_scene_610:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：賛成。  [voice 15785]
     voice "ch14_t_008"
-    t "Agreed.{#ch14_t_008}"
+    t "Agreed."
 
     # → next scene 613
     jump ch14_4_scene_613
@@ -161,7 +161,7 @@ label ch14_4_scene_611:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
@@ -174,7 +174,7 @@ label ch14_4_scene_611:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：サイト……。  [voice 7039]
     voice "ch14_l_037"
-    l "Saito…{#ch14_l_037}"
+    l "Saito…"
     $ tndl(30)
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -191,7 +191,7 @@ label ch14_4_scene_611:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：賛成。  [voice 15786]
     voice "ch14_t_009"
-    t "Agreed.{#ch14_t_009}"
+    t "Agreed."
 
     # → next scene 613
     jump ch14_4_scene_613
@@ -200,17 +200,17 @@ label ch14_4_scene_612:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：（しかし、『おにいちゃん』って慕ってくれる
-    s "(Still, Kirche calling me 'big brother' is kind of cute…){#ch14_s_124}"
+    th "Still, Kirche calling me 'big brother' is kind of cute…{#ch14_s_124}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ホント、いつものキュルケもいいけど、
-    s "(Honestly, the usual Kirche is nice too, but this Kirche is…){#ch14_s_125}"
+    th "Honestly, the usual Kirche is nice too, but this Kirche is…{#ch14_s_125}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -247,7 +247,7 @@ label ch14_4_scene_613:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     x=464, y=416]
@@ -347,7 +347,7 @@ label ch14_4_scene_614:
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # タバサ：……。
@@ -357,7 +357,7 @@ label ch14_4_scene_614:
     k "…{#ch14_k_087}"
 
     # サイト：（キュルケのやつ、静かになったと思ったら、
-    s "(Kirche went quiet—so she was with Tabitha, huh…){#ch14_s_130}"
+    th "Kirche went quiet—so she was with Tabitha, huh…{#ch14_s_130}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -374,7 +374,7 @@ label ch14_4_scene_614:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15788]
     voice "ch14_t_012"
-    t "Mm.{#ch14_t_012}"
+    t "Mm."
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：ねぇ、もっとごほんをよんで！  [voice 3756]
@@ -392,7 +392,7 @@ label ch14_4_scene_614:
     k "Yay! Yay!{#ch14_k_090}"
 
     # サイト：（普段はお姉さんの役割だったキュルケを
-    s "(Tabitha is soothing Kirche—the one who's usually the big sister…){#ch14_s_132}"
+    th "Tabitha is soothing Kirche—the one who's usually the big sister…{#ch14_s_132}"
 
     menu:
         "Watch over them warmly{#ch14_4_c_614_1}":
@@ -407,7 +407,7 @@ label ch14_4_scene_615:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
@@ -443,7 +443,7 @@ label ch14_4_scene_616:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
@@ -483,17 +483,17 @@ label ch14_4_scene_617:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（な、なんだろう、この胸のもやもやは……）
-    s "(What's this feeling in my chest…?){#ch14_s_136}"
+    th "What's this feeling in my chest…?{#ch14_s_136}"
 
     # サイト：（そんな風にタバサと一緒に
-    s "(Reading a book with Tabitha like this…){#ch14_s_137}"
+    th "Reading a book with Tabitha like this…{#ch14_s_137}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：お、お兄ちゃんはさびしいぞー！  [voice 13014]
@@ -515,7 +515,7 @@ label ch14_4_scene_617:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：い、いやなんでも……。  [voice 13015]
     voice "ch14_s_139"
-    s "N-No, it's nothing…{#ch14_s_139}"
+    s "N-No, it's nothing…"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
@@ -529,7 +529,7 @@ label ch14_4_scene_617:
 label ch14_4_scene_618:
 
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # null：………。 (no voice)
@@ -540,7 +540,7 @@ label ch14_4_scene_618:
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # ハルナ：平賀くん、キュルケさんにつきっきりですね。  [voice 2451]
     voice "ch14_ha_004"
@@ -630,7 +630,7 @@ label ch14_4_scene_618:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（はぁ……。
-    s "(Sigh… What am I supposed to do? At this rate, I won't last…){#ch14_s_142}"
+    th "Sigh… What am I supposed to do? At this rate, I won't last…{#ch14_s_142}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -667,7 +667,7 @@ label ch14_4_scene_1489:
     $ fade_fx("royal_hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # シエスタ：あ、サイトさん！  [voice 14470]
@@ -732,7 +732,7 @@ label ch14_4_scene_1490:
     $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     play sound sfx_0037
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：タバサ！
@@ -780,7 +780,7 @@ label ch14_4_scene_1490:
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：（大丈夫だって。
-    s "(She'll be fine. It's Kirche, after all… Yeah… Kirche will be fine!){#ch14_s_150}"
+    th "She'll be fine. It's Kirche, after all… Yeah… Kirche will be fine!{#ch14_s_150}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -797,10 +797,10 @@ label ch14_4_scene_1491:
     $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（この裏路地から分かれたはずだけど、
-    s "(We should have split off from this back alley, but there's no trace of her…){#ch14_s_151}"
+    th "We should have split off from this back alley, but there's no trace of her…{#ch14_s_151}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ギーシュ！
@@ -885,13 +885,13 @@ label ch14_4_scene_1492:
     $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：（ここにはキュルケはいないみたいだな）
-    s "(Kirche isn't here either…){#ch14_s_158}"
+    th "Kirche isn't here either…{#ch14_s_158}"
 
     # サイト：（どこに行っちまったんだよ、
-    s "(Where did you go, Kirche…?){#ch14_s_159}"
+    th "Where did you go, Kirche…?{#ch14_s_159}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：……。
@@ -899,10 +899,10 @@ label ch14_4_scene_1492:
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：（ちくしょう、俺のせいだ。
-    s "(Damn it, this is my fault. If I'd been more careful…){#ch14_s_161}"
+    th "Damn it, this is my fault. If I'd been more careful…{#ch14_s_161}"
 
     # サイト：（無事で待っててくれよ、キュルケ！）
-    s "(Stay safe and wait for me, Kirche!){#ch14_s_162}"
+    th "Stay safe and wait for me, Kirche!{#ch14_s_162}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -922,9 +922,9 @@ label ch14_4_scene_1189:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # サイト：（なんだか今日はいろいろなことがあって、
-    s "(So much happened today… I'm worn out.){#ch14_s_163}"
+    th "So much happened today… I'm worn out.{#ch14_s_163}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -943,7 +943,7 @@ label ch14_4_scene_1189:
     # [SPRITE   lay6     hide, reset]
     # キュルケ：おにいちゃん。  [voice 2859]
     voice "ch14_k_099"
-    k "Big brother.{#ch14_k_099}"
+    k "Big brother."
 
     # サイト：おわっ、キュルケ！  [voice 9078]
     voice "ch14_s_164"
@@ -998,7 +998,7 @@ label ch14_4_scene_1189:
 label ch14_4_scene_1190:
 
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # [EVENT_CG event    image=+253, level=80]
     $ dissolve_fx("k_cute_2", type="cg")
     # サイト：だ、大歓迎……かな？  [voice 9083]
@@ -1009,7 +1009,7 @@ label ch14_4_scene_1190:
     $ dissolve_fx("k_cute", type="cg")
     # キュルケ：ホント！
     voice "ch14_k_105"
-    k "Really! Big brother!{#ch14_k_105}"
+    k "Really! Big brother!"
 
     # キュルケ：おにいちゃんといっしょ。
     voice "ch14_k_106"
@@ -1025,7 +1025,7 @@ label ch14_4_scene_1190:
 label ch14_4_scene_1191:
 
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # [EVENT_CG event    image=+253, level=80]
     $ dissolve_fx("k_cute_2", type="cg")
     # サイト：はぁ、仕方ないか。  [voice 9085]
@@ -1040,7 +1040,7 @@ label ch14_4_scene_1191:
     $ dissolve_fx("k_cute", type="cg")
     # キュルケ：ホント！
     voice "ch14_k_107"
-    k "Really! Big brother!{#ch14_k_107}"
+    k "Really! Big brother!"
 
     # サイト：こんなキュルケを放ってはおけないもんな。  [voice 9087]
     voice "ch14_s_173"
@@ -1060,7 +1060,7 @@ label ch14_4_scene_1191:
 label ch14_4_scene_1192:
 
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # [EVENT_CG event    image=+253, level=80]
     $ dissolve_fx("k_cute_2", type="cg")
     # サイト：ダメ！
@@ -1109,14 +1109,14 @@ label ch14_4_scene_1192:
 label ch14_4_scene_1193:
 
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # [EVENT_CG event    image=+252, level=80]
     $ dissolve_fx("k_cute", type="cg")
     # サイト：（体は大人、頭は子供……って
-    s "(Body of an adult, mind of a child… What a handful…!){#ch14_s_179}"
+    th "Body of an adult, mind of a child… What a handful…!{#ch14_s_179}"
 
     # サイト：（でも、どうやってあやしたらいいんだ？）
-    s "(But how am I supposed to calm her down?){#ch14_s_180}"
+    th "But how am I supposed to calm her down?{#ch14_s_180}"
 
     # サイト：そうだ、キュルケ。  [voice 9093]
     voice "ch14_s_181"
@@ -1156,7 +1156,7 @@ label ch14_4_scene_1193:
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # キュルケ：……スゥ……スゥ。  [voice 2874]
     voice "ch14_k_114"
-    k "…Suu… Suu.{#ch14_k_114}"
+    k "…Suu… Suu."
 
     # サイト：はあ、ようやく眠ってくれたか……。  [voice 9097]
     voice "ch14_s_185"
@@ -1185,11 +1185,11 @@ label ch14_4_scene_1193:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # サイト：（がたがたぶるぶる……）
-    s "(Chattering and trembling…){#ch14_s_190}"
+    th "Chattering and trembling…"
 
     # キュルケ：……スゥ……スゥ。  [voice 2875]
     voice "ch14_k_115"
-    k "…Suu… Suu.{#ch14_k_115}"
+    k "…Suu… Suu."
 
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：……。  [voice 9102]
@@ -1210,7 +1210,7 @@ label ch14_4_scene_1193:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # サイト：（がたがたぶるぶる……）
-    s "(Chattering and trembling…){#ch14_s_194}"
+    th "Chattering and trembling…"
 
     # キュルケ：……んっ、おにいちゃん。  [voice 2876]
     voice "ch14_k_116"
@@ -1221,7 +1221,7 @@ label ch14_4_scene_1193:
     k "…I love you.{#ch14_k_117}"
 
     # サイト：（もう、俺はどうしたらいいんですか！）
-    s "(What am I supposed to do!){#ch14_s_195}"
+    th "What am I supposed to do!{#ch14_s_195}"
 
     stop sound
     # [BGM      bgm      stop=1000]

@@ -30,7 +30,7 @@ label ch16_1_scene_660:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：やっほ～～、ダーリン。  [voice 2665]
     voice "ch16_k_001"
@@ -125,7 +125,7 @@ label ch16_1_scene_660:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
@@ -134,11 +134,11 @@ label ch16_1_scene_660:
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # キュルケ：（うふふ。
     voice "ch16_k_008"
-    k "(Ufufu. If it's come to this, I'll just have to use force.){#ch16_k_008}"
+    th "Ufufu. If it's come to this, I'll just have to use force.{#ch16_k_008}"
 
     # キュルケ：（恋は戦争なのよ……ルイズ？）  [voice 2673]
     voice "ch16_k_009"
-    k "(Love is war… Louise?){#ch16_k_009}"
+    th "Love is war… Louise?{#ch16_k_009}"
 
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
@@ -237,7 +237,7 @@ label ch16_1_scene_660:
     $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     image=+329, level=140, dir=1C]
     # ルイズ：き、きゃ～～っ！  [voice 4585]
     voice "ch16_l_011"
@@ -250,7 +250,7 @@ label ch16_1_scene_660:
     s "Why are you two hugging in bed!?{#ch16_s_007}"
 
     # サイト：（なんというか、
-    s "(Since when is this place paradise?){#ch16_s_008}"
+    th "Since when is this place paradise?{#ch16_s_008}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+332, level=160, dir=1C]
@@ -298,7 +298,7 @@ label ch16_1_scene_660:
     l "What do you mean 'oh now that you mention it'! Are you an idiot!{#ch16_l_017}"
 
     # サイト：（はぁ。
-    s "(Sigh. It's started again…){#ch16_s_009}"
+    th "Sigh. It's started again…{#ch16_s_009}"
 
     menu:
         "Pray to heaven{#ch16_1_c_660_1}":
@@ -313,11 +313,11 @@ label ch16_1_scene_661:
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+12, level=200]
     $ fade_fx("louise_room_night")
     # サイト：（か、神さま……。
-    s "(G-God… Have I done something wrong?){#ch16_s_010}"
+    th "G-God… Have I done something wrong?{#ch16_s_010}"
 
     # [SPRITE   lay1     image=+328, level=160, dir=1C]
     # ルイズ：サイト、なに現実逃避してるの！  [voice 4592]
@@ -334,7 +334,7 @@ label ch16_1_scene_661:
     k "What! Darling is mine, right?{#ch16_k_022}"
 
     # サイト：（……た、助けて。
-    s "(…H-Help me, God!){#ch16_s_011}"
+    th "…H-Help me, God!{#ch16_s_011}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -351,7 +351,7 @@ label ch16_1_scene_662:
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+12, level=200]
     $ fade_fx("louise_room_night")
     # [SPRITE   lay1     hide]
@@ -395,20 +395,20 @@ label ch16_1_scene_663:
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+12, level=200]
     $ fade_fx("louise_room_night")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：（なんか、俺って貧乏くじばかり……）
-    s "(Why do I always get the short straw…?){#ch16_s_013}"
+    th "Why do I always get the short straw…?{#ch16_s_013}"
 
     # サイト：（かわいい女の子ばかりなのに、
-    s "(Surrounded by such cute girls, and there's me, who can't do anything…){#ch16_s_014}"
+    th "Surrounded by such cute girls, and there's me, who can't do anything…{#ch16_s_014}"
 
     # サイト：（チクショーーっ！）
-    s "(Damn it!!){#ch16_s_015}"
+    th "Damn it!!{#ch16_s_015}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
@@ -465,7 +465,7 @@ label ch16_1_scene_665:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+89, level=200]
     $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
@@ -510,7 +510,7 @@ label ch16_1_scene_665:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ス、スカウトって、なんの？  [voice 9276]
     voice "ch16_s_021"
-    s "S-Scouted for what?{#ch16_s_021}"
+    s "S-Scouted for what?"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：劇団よ、劇団。  [voice 1805]
@@ -553,7 +553,7 @@ label ch16_1_scene_665:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9279]
     voice "ch16_s_024"
-    s "I see. Yeah, that's right.{#ch16_s_024}"
+    s "I see. Yeah, that's right."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：だから平賀くん……。
@@ -567,7 +567,7 @@ label ch16_1_scene_665:
 
     # ハルナ：うん！  [voice 1812]
     voice "ch16_ha_011"
-    ha "Mm!{#ch16_ha_011}"
+    ha "Mm!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
@@ -636,7 +636,7 @@ label ch16_1_scene_665:
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0063
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # ハルナ：花火だ。  [voice 1816]
     voice "ch16_ha_015"
     ha "Fireworks.{#ch16_ha_015}"
@@ -746,7 +746,7 @@ label ch16_1_scene_665:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（……キュルケは子供になってたときの記憶は
-    s "(Kirche doesn't seem to remember being a child…){#ch16_s_033}"
+    th "Kirche doesn't seem to remember being a child…{#ch16_s_033}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：……。
@@ -765,12 +765,12 @@ label ch16_1_scene_666:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（も、もちろん良かったんだけどね！
-    s "(O-Of course it was good! Though that imbalance was something else…){#ch16_s_034}"
+    th "O-Of course it was good! Though that imbalance was something else…{#ch16_s_034}"
 
     # サイト：……ハァ。  [voice 9288]
     voice "ch16_s_035"
@@ -789,11 +789,11 @@ label ch16_1_scene_667:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # サイト：（うれしいような寂しいような……。
-    s "(Happy and sad… Mixed feelings. And that imbalance was exquisite…){#ch16_s_036}"
+    th "Happy and sad… Mixed feelings. And that imbalance was exquisite…{#ch16_s_036}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：……ダーリン？  [voice 2894]
@@ -808,7 +808,7 @@ label ch16_1_scene_668:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -839,7 +839,7 @@ label ch16_1_scene_669:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay6     image=+711, level=160, dir=2A]

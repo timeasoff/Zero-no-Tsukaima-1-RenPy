@@ -10,7 +10,7 @@ label ch26_4_scene_965:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # タバサ：これが本当の任務の目的……。  [voice 15715]
@@ -191,18 +191,18 @@ label ch26_4_scene_966:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # サイト：（あれから俺達は、駆けつけてきたルイズと
-    s "(After that, we were taken in by Louise and Kirche, who'd rushed to the scene.){#ch26_s_154}"
+    th "After that, we were taken in by Louise and Kirche, who'd rushed to the scene.{#ch26_s_154}"
 
     # サイト：（タバサの火傷を治療するには
-    s "(It took a lot of medicine and magic to treat Tabitha's burns…){#ch26_s_155}"
+    th "It took a lot of medicine and magic to treat Tabitha's burns…{#ch26_s_155}"
 
     # サイト：（しかし、幸いというべきか、
-    s "(But fortunately—if one can call it that—Montmorency and Guiche, having heard the commotion, came to our lodgings.){#ch26_s_156}"
+    th "But fortunately—if one can call it that—Montmorency and Guiche, having heard the commotion, came to our lodgings.{#ch26_s_156}"
 
     # サイト：（事情を聞きたがる２人をなんとか
-    s "(I managed to calm the two down, who wanted to hear the story, and had Montmorency treat Tabitha's injuries right away.){#ch26_s_157}"
+    th "I managed to calm the two down, who wanted to hear the story, and had Montmorency treat Tabitha's injuries right away.{#ch26_s_157}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -254,7 +254,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そうだな。  [voice 12666]
     voice "ch26_s_161"
-    s "You're right.{#ch26_s_161}"
+    s "You're right."
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # モンモランシー：この戦争みたいな騒ぎでしょ？
@@ -279,10 +279,10 @@ label ch26_4_scene_966:
     s "…{#ch26_s_163}"
 
     # サイト：（タバサが怪我したのって、
-    s "(Tabitha getting hurt—it's my fault, after all…){#ch26_s_164}"
+    th "Tabitha getting hurt—it's my fault, after all…{#ch26_s_164}"
 
     # サイト：（俺がタバサのあとについて行かなけりゃ、
-    s "(If I hadn't followed her, maybe Tabitha would've beaten Haruna—no, Akina—on her own…){#ch26_s_165}"
+    th "If I hadn't followed her, maybe Tabitha would've beaten Haruna—no, Akina—on her own…{#ch26_s_165}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はぁ……。
@@ -369,21 +369,21 @@ label ch26_4_scene_966:
     $ dissolve_fx("t_sick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # サイト：（タバサの手って、ちっちゃいな……）
-    s "(Tabitha's hands are so small…){#ch26_s_174}"
+    th "Tabitha's hands are so small…{#ch26_s_174}"
 
     # サイト：（こうして手を握って寝顔を見てると、
-    s "(Holding her hand and watching her sleep—even I, nursing her, can relax a little…){#ch26_s_175}"
+    th "Holding her hand and watching her sleep—even I, nursing her, can relax a little…{#ch26_s_175}"
 
     # サイト：（そういえば……）
-    s "(Come to think of it…){#ch26_s_176}"
+    th "Come to think of it…{#ch26_s_176}"
 
     # サイト：（俺がギーシュと決闘した後、
-    s "(I remember—after my duel with Guiche, Louise nursed me…){#ch26_s_177}"
+    th "I remember—after my duel with Guiche, Louise nursed me…{#ch26_s_177}"
 
     # サイト：（あのときのルイズも、こんな感じの
-    s "(Was Louise feeling the same way back then…?){#ch26_s_178}"
+    th "Was Louise feeling the same way back then…?{#ch26_s_178}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -614,7 +614,7 @@ label ch26_4_scene_966:
     s "I see… That's how it was…{#ch26_s_196}"
 
     # サイト：（これじゃあ、春奈をガリア王国へ
-    s "(Then I can't tell her to stop taking Haruna to Gallia…){#ch26_s_197}"
+    th "Then I can't tell her to stop taking Haruna to Gallia…{#ch26_s_197}"
 
     stop sound
     # [BGM      bgm      stop=1000]

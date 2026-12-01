@@ -229,7 +229,7 @@ label siesta_hallway_ch3_3:
             # [BGM stop=1000], пауза, [EVENT_CG +218] (crossfade), [BGM play=+30] → t29
             stop music fadeout 1.0
             $ dissolve_fx("si_bag_2", type="cg")
-            play music t29
+            $ play_bgm("t29")
 
             voice "ch3.3_si_005"
             si "N-no! I said no — stooop!?"
@@ -290,7 +290,7 @@ label siesta_hallway_ch3_3:
             $ dissolve_fx("si_bag_2", type="cg")
 
             voice "ch3.3_si_011"
-            si "Yes.{#ch3.3_si_011}"
+            si "Yes."
 
             voice "ch3.3_s_028"
             s "I don't know what you're so shy about, but I'm going to help you."
@@ -304,7 +304,7 @@ label ch3_1306:
     # ==== SCENE 1306 ====
     # [BGM play=+30] → t29 (ветка a: уже играет — канонический перезапуск;
     # ветки b/c: смена t6 → t29), [EVENT_CG +218] уже показан во всех ветках
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
 
     voice "ch3.3_si_013"
     si "A-anyway! A load this size is nothing for me alone!"
@@ -393,19 +393,19 @@ label classroom_ch3_3:
     $ show_sprites(("k 1 sad", "s 3 sad"))
 
     voice "ch3.3_k_005"
-    k "...I see it. ...Listen, Saito. You've got the look of someone who's going to have trouble with women."
+    k "…I see it. …Listen, Saito. You've got the look of someone who's going to have trouble with women."
 
     # [lay5 +396]
     $ show_sprites(("k 1 sad", "s 1 sad"))
 
     voice "ch3.3_s_037"
-    s "Trouble with women? That can't happen to me... ...Actually, it can."
+    s "Trouble with women? That can't happen to me… …Actually, it can."
 
     # [lay6 +715]
     $ show_sprites(("k 4 sad", "s 1 sad"))
 
     voice "ch3.3_k_006"
-    k "Hmm... Maybe your case is even worse than usual?"
+    k "Hmm… Maybe your case is even worse than usual?"
 
     # [lay5 +394]
     $ show_sprites(("k 4 sad", "s 1 angry"))
@@ -677,7 +677,7 @@ label courtyard_ch3_3:
             $ show_sprites(("t 1 angry", "s 3 sad"))
 
             voice "ch3.3_s_060"
-            s "I-I see…"
+            s "I-I see…{#ellip_008_b}"
 
             jump ch3_1316
 
@@ -835,7 +835,7 @@ label l_room_ch3_3:
     $ show_sprites(("ha 3 sad", "s 1 sad"))
 
     voice "ch3.3_s_075"
-    s "Hey, Haruna…"
+    s "Hey, Haruna…{#ellip_004_b}"
 
     # ==== CHOICE (scene 1317) ====
     # select: 1318 / 1319 / 1320 → все ветки сходятся в ch3_1321

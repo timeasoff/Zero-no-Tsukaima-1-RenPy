@@ -30,7 +30,7 @@ label ch12_1_scene_510:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -127,7 +127,7 @@ label ch12_1_scene_511:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -164,7 +164,7 @@ label ch12_1_scene_512:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -205,7 +205,7 @@ label ch12_1_scene_513:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -242,7 +242,7 @@ label ch12_1_scene_514:
     # [SPRITE   lay1     image=+335, level=156, dir=2A]
     # [SPRITE   lay5     image=+429, level=157, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     stop sound
@@ -260,13 +260,13 @@ label ch12_1_scene_515:
     $ fade_fx("town")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：（とりあえず探すなら劇場からか……）
-    s "(I guess the theater's the first place to look…){#ch12_s_012}"
+    th "I guess the theater's the first place to look…{#ch12_s_012}"
 
     # サイト：（無事でいてくれよ！）
-    s "(Please be safe!){#ch12_s_013}"
+    th "Please be safe!{#ch12_s_013}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -279,7 +279,7 @@ label ch12_1_scene_515:
     s "Haa, haa haa…{#ch12_s_014}"
 
     # サイト：（ちくしょう、あと少しで劇場なのに……）
-    s "(Damn, I was so close to the theater…){#ch12_s_015}"
+    th "Damn, I was so close to the theater…{#ch12_s_015}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay14    image=+1111, level=160, dir=1A]
@@ -327,7 +327,7 @@ label ch12_1_scene_516:
     # [SPRITE   lay15    hide, reset]
     # [SPRITE   lay1     hide, reset]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ゲホゲホ、王宮近くまで砲撃ですって！  [voice 7235]
     voice "ch12_l_015"
@@ -398,7 +398,7 @@ label ch12_1_scene_516:
 
     # ルイズ：きゃあ！  [voice 7239]
     voice "ch12_l_019"
-    l "Eek!{#ch12_l_019}"
+    l "Eek!"
 
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # ルイズ：魔法学院の生徒というのが不満なんだったら、
@@ -442,7 +442,7 @@ label ch12_1_scene_516:
 label ch12_1_scene_517:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
@@ -464,7 +464,7 @@ label ch12_1_scene_517:
     # [SPRITE   lay15    image=+1116, level=157, dir=1A]
     # 味方Ａ：報告します。  [voice 4275]
     voice "ch12_soldier_009"
-    soldier "Reporting.{#ch12_soldier_009}"
+    soldier "Reporting."
 
     # [SPRITE   lay15    image=+1114, level=157, dir=1A]
     # 味方Ａ：ラ・ヴェリエール公爵家三女、
@@ -685,7 +685,7 @@ label ch12_1_scene_518:
     $ fade_fx("theatre_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：はぁはぁはぁ。
     voice "ch12_s_018"
@@ -693,7 +693,7 @@ label ch12_1_scene_518:
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：（……いた！
-    s "(There she is! Haruna!){#ch12_s_019}"
+    th "There she is! Haruna!{#ch12_s_019}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -721,7 +721,7 @@ label ch12_1_scene_519:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [BGM      bgm      stop=1000]
@@ -733,7 +733,7 @@ label ch12_1_scene_519:
     $ dissolve_fx("ha_kiss", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
-    play music t16 fadein 1.0
+    $ play_bgm("t16", fadein=1.0)
     # ハルナ：うふふっ……。  [voice 2613]
     voice "ch12_ha_002"
     ha "Ufufu…{#ch12_ha_002}"
@@ -743,17 +743,17 @@ label ch12_1_scene_519:
     s "W-Wh-wh-wh-wh…{#ch12_s_021}"
 
     # サイト：（い、いま俺の唇に触れているのは、
-    s "(The one touching my lips right now—could it be…){#ch12_s_022}"
+    th "The one touching my lips right now—could it be…{#ch12_s_022}"
 
     # ハルナ：ねぇ、サイト……。  [voice 2614]
     voice "ch12_ha_003"
     ha "Hey, Saito…{#ch12_ha_003}"
 
     # サイト：（……！）
-    s "(…!){#ch12_s_023}"
+    th "…!{#ch12_s_023}"
 
     # サイト：（……違う！
-    s "(…No! This isn't Haruna!){#ch12_s_024}"
+    th "…No! This isn't Haruna!{#ch12_s_024}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
@@ -765,7 +765,7 @@ label ch12_1_scene_519:
     $ fade_fx("theatre_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：うふふ。
     voice "ch12_ha_004"
@@ -795,7 +795,7 @@ label ch12_1_scene_520:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
@@ -811,7 +811,7 @@ label ch12_1_scene_520:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：……へ？  [voice 13326]
     voice "ch12_s_026"
-    s "…Huh?{#ch12_s_026}"
+    s "…Huh?"
 
     # → next scene 521
     jump ch12_1_scene_521
@@ -821,7 +821,7 @@ label ch12_1_scene_521:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [BGM      bgm      stop=1000]
@@ -834,7 +834,7 @@ label ch12_1_scene_521:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # アキナ：あたしはアキナ……。  [voice 198]
     voice "ch12_ak_001"
     ak "I am Akina…{#ch12_ak_001}"
@@ -865,7 +865,7 @@ label ch12_1_scene_522:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay21    x=-96, y=0]
@@ -891,7 +891,7 @@ label ch12_1_scene_523:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay21    x=-96, y=0]
@@ -912,7 +912,7 @@ label ch12_1_scene_524:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay21    x=-96, y=0]

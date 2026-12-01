@@ -76,7 +76,7 @@ label ch4_2:
     $ show_sprites(("l 3", "si 1"))
 
     voice "ch4.2_si_003"
-    si "Yes, understood.{#ch4.2_si_003}"
+    si "Yes, understood."
 
     # [lay1 hide][lay5 +390 (s 1)]
     $ show_sprites(("si 1", "s 1"))
@@ -274,7 +274,7 @@ label ch4_2:
     $ show_sprites(("l 3", "ha 1"))
 
     voice "ch4.2_ha_005"
-    ha "Yes.{#ch4.2_ha_005}"
+    ha "Yes."
 
     # [lay1 hide][lay7 hide][BG hide][BG +14 (hallway)][TRANS][lay5 +390 (s 1)]
     $ fade_fx("hallway", sprites=("s 1",))
@@ -299,15 +299,15 @@ label ch4_2_map:
     # Ветки-даты заканчиваются return (хаб вызывает их через renpy.call).
     $ choices = []
     if "louise_room" not in ch4_2_visited:
-        $ choices.append({"char": "louise", "text": "Louise's Room{#ch4.2_lroom}", "target": "date_louise_ch4_2"})
+        $ choices.append({"char": "louise", "text": "Louise's Room", "target": "date_louise_ch4_2"})
     if "kitchen" not in ch4_2_visited:
         $ choices.append({"char": "siesta", "text": "Kitchen{#ch4.2_kitchen}", "target": "date_siesta_ch4_2"})
     if "yard" not in ch4_2_visited:
-        $ choices.append({"char": "kirche", "text": "Courtyard{#ch4.2_yard}", "target": "date_kirche_ch4_2"})
+        $ choices.append({"char": "kirche", "text": "Courtyard", "target": "date_kirche_ch4_2"})
     if "hallway" not in ch4_2_visited:
-        $ choices.append({"char": "tabitha", "text": "Hallway{#ch4.2_hallway}", "target": "date_tabitha_ch4_2"})
+        $ choices.append({"char": "tabitha", "text": "Hallway", "target": "date_tabitha_ch4_2"})
     if "h_room" not in ch4_2_visited:
-        $ choices.append({"char": "haruna", "text": "Louise's Room{#ch4.2_hroom}", "target": "date_haruna_ch4_2"})
+        $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "date_haruna_ch4_2"})
     $ choices.append({"text": "Leave{#ch4.2_leave}", "target": "ch4_2_leave"})
     $ sprite_choice(choices)
     jump ch4_2_map
@@ -846,7 +846,7 @@ label ch4_2_235:
     $ show_sprites(("t 4", "s 2"))
 
     voice "ch4.2_s_041"
-    s "？？？？{#ch4.2_s_041}"
+    s "？？？？"
 
     # [LAYER lay0 +588 (t 1) dir=1A]
     $ show_sprites(("t 1", "s 2"))
@@ -858,7 +858,7 @@ label ch4_2_235:
     $ show_sprites(("t 1", "s 4 sad"))
 
     voice "ch4.2_s_042"
-    s "？？？？{#ch4.2_s_042}"
+    s "？？？？"
 
     # [lay5 hide][lay6 +676 (k 1) dir=1A level=154]
     $ show_sprites(("t 1", "k 1"))
@@ -879,10 +879,10 @@ label ch4_2_235:
     $ show_sprites(("l 1 sad", "ha 2 sad"))
 
     voice "ch4.2_l_044"
-    l "……{#ch4.2_l_044}"
+    l "……"
 
     voice "ch4.2_ha_009"
-    ha "……{#ch4.2_ha_009}"
+    ha "……"
 
     # [lay7 hide][lay1 +302 (l 1)]
     $ show_sprites(("l 1",))

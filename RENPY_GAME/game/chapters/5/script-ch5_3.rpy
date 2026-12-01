@@ -79,7 +79,7 @@ label ch5_3:
     $ show_sprites(("k 1 sad"))
     # [lay0 +594 → t 1 sad]
     $ show_sprites(("t 1 sad", "k 1 sad"))
-    th "…….{#ch5_3_th_001}"
+    th "……."
     # JA: ……。
     # [lay6 hide]
     $ show_sprites(("t 1 sad"))
@@ -152,7 +152,7 @@ label ch5_3:
             $ show_sprites(("s 3 sad"))
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "s 3 sad"))
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             th "Persuade Siesta{#ch5_3_th_003}"
@@ -192,7 +192,7 @@ label ch5_3:
             $ show_sprites(("ha 2 sad"))
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("ha 2 sad", "s 3 sad"))
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             th "Persuade Louise{#ch5_3_th_004}"
@@ -231,7 +231,7 @@ label ch5_3:
             $ show_sprites(("ha 2 sad"))
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("ha 2 sad", "s 3 sad"))
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             th "Persuade Kirche{#ch5_3_th_005}"
@@ -267,7 +267,7 @@ label ch5_3:
     $ show_sprites(None)
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG +43 → room_bed_night]
     $ fade_fx("room_bed_night")
     # [lay5 +396 → s 1 sad]
@@ -616,7 +616,7 @@ label ch5_3:
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [EVENT_CG +256 → h_w]
             $ fade_fx("h_w", type="cg")
             voice "ch5.3_s_017"
@@ -644,7 +644,7 @@ label ch5_3:
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [EVENT_CG +256 → h_w]
             $ fade_fx("h_w", type="cg")
             voice "ch5.3_s_019"
@@ -674,7 +674,7 @@ label ch5_3:
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [EVENT_CG +256 → h_w]
             $ fade_fx("h_w", type="cg")
             voice "ch5.3_s_021"
@@ -745,7 +745,7 @@ label ch5_3:
     $ show_sprites(("m 2 sad"))
     # [lay0 +638 → t 5 sad]
     $ show_sprites(("m 2 sad", "t 5 sad"))
-    th "…….{#ch5_3_th_018}"
+    th "……."
     # JA: ……。
     # [lay3 hide]
     $ show_sprites(("t 5 sad"))
@@ -775,7 +775,7 @@ label ch5_3:
     k "I'm not in the mood today. I'll go up ahead."
     # JA[3268]: 今日は気が乗らないの。 / 先に上がらせてもらうわ。
     stop music fadeout 1.0
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [lay20 +1067 → w 1 sad]
     $ show_sprites(("k 2 sad", "w 1 sad"))
     voice "ch5.3_w_031"
@@ -827,7 +827,7 @@ label ch5_3:
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("si 2 sad", "m 2 sad"))
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay2 hide]
@@ -842,7 +842,7 @@ label ch5_3:
             # [lay5 x=224]
             # [lay0 +638 → t 5 sad]
             $ show_sprites(("t 5 sad", "s 3 sad"))
-            th "…….{#ch5_3_th_019}"
+            th "……."
             # JA: ……。
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("t 5 sad", "s 1 sad"))
@@ -872,7 +872,7 @@ label ch5_3:
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("si 2 sad", "m 2 sad"))
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay2 hide]
@@ -916,7 +916,7 @@ label ch5_3:
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("si 2 sad", "m 2 sad"))
-            play music t29 fadein 1.0
+            $ play_bgm("t29", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay2 hide]
@@ -936,7 +936,7 @@ label ch5_3:
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     # [lay6 +687 → k 2]
@@ -994,7 +994,7 @@ label ch5_3_sc309:
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [EVENT_CG +256 → h_w]
     $ fade_fx("h_w", type="cg")
     stop sound

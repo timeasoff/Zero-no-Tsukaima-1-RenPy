@@ -11,7 +11,7 @@ label sp91_scene_1699:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ね、ねえ、サイト。おなか、空いてない？
     voice "sp91_s1699_003"
     l "Hey, hey, Saito… aren't you hungry?{#sp91_s1699_003}"
@@ -45,7 +45,7 @@ label sp91_scene_1701:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ね、ねえ、サイト。アンタ、おなか空いてない？
     voice "sp91_s1701_003"
     l "Hey, hey, Saito. You're not hungry, are you?{#sp91_s1701_003}"
@@ -71,7 +71,7 @@ label sp91_scene_1702:
     $ dissolve_fx("l_ear", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ねえ、サイト。……本当に分からないの？
     voice "sp91_s1702_003"
     l "Hey, Saito… You really don't get it?{#sp91_s1702_003}"
@@ -81,10 +81,10 @@ label sp91_scene_1702:
     s "Hya, hyaaa!?{#sp91_s1702_004}"
 
     # （み、耳元にルイズの息がぁっ！）
-    s "(M-my ear — Luise's breath is right there!){#sp91_s1702_005}"
+    th "M-my ear — Luise's breath is right there!{#sp91_s1702_005}"
 
     # （耳に息を吹きかけるなんて……、ど、どこでそんなテクニックを？）
-    s "(Blowing into my ear like that… W-where did she learn such a technique?){#sp91_s1702_006}"
+    th "Blowing into my ear like that… W-where did she learn such a technique?{#sp91_s1702_006}"
 
     # それとも、分からないふりをしてるの？
     voice "sp91_s1702_007"
@@ -117,7 +117,7 @@ label sp91_scene_1703:
     $ dissolve_fx("l_ear", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……ねえ、サイト？わたしと一緒にいるのはそんなにいや？
     voice "sp91_s1703_004"
     l "…Hey, Saito? Is being with me really that unpleasant?{#sp91_s1703_004}"
@@ -159,7 +159,7 @@ label sp91_scene_1704:
     $ dissolve_fx("l_ear", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……サ、サイトの馬鹿っ！どうしていつもそうなの？
     voice "sp91_s1704_004"
     l "…S-Saito, you idiot! Why are you always like that?{#sp91_s1704_004}"
@@ -204,7 +204,7 @@ label sp91_scene_1705:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ほんとに、もうっ！
     voice "sp91_s1705_003"
     l "Honestly, really now!{#sp91_s1705_003}"
@@ -272,7 +272,7 @@ label sp91_scene_1706:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……外出禁止よ！
     voice "sp91_s1706_004"
     l "…You're not allowed out!{#sp91_s1706_004}"
@@ -301,7 +301,7 @@ label sp91_scene_1706:
     th "…{#sp91_s1706_012}"
 
     # （……はぁ。結局、ルイズは一日べったりだったし）
-    s "(Hah. In the end, Luise stuck to me all day.){#sp91_s1706_013}"
+    th "Hah. In the end, Luise stuck to me all day.{#sp91_s1706_013}"
 
     # ……ねぇ、サイト……起きてる？
     voice "sp91_s1706_014"
@@ -336,7 +336,7 @@ label sp91_scene_1707:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……サイトはわたしの使い魔よね？
     voice "sp91_s1707_003"
     l "…You're my familiar, Saito, right?{#sp91_s1707_003}"
@@ -373,13 +373,13 @@ label sp91_scene_1707:
     l "I-it's fine, I don't mind.{#sp91_s1707_013}"
 
     # （今日は一日中べたべたしてた気がするのにまだ足りないっていうのかよ……）
-    s "(Feels like she's been glued to me all day, and it's still not enough…){#sp91_s1707_014}"
+    th "Feels like she's been glued to me all day, and it's still not enough…{#sp91_s1707_014}"
 
     # （で、でもそれにしても……）
-    s "(A-and even so…){#sp91_s1707_015}"
+    th "A-and even so…{#sp91_s1707_015}"
 
     # （……女の子の体って、暖かくてやわらかいなぁ。……それにいい匂いが……）
-    s "(A girl's body is so warm and soft… And she smells so good, too…){#sp91_s1707_016}"
+    th "A girl's body is so warm and soft… And she smells so good, too…{#sp91_s1707_016}"
 
     # ……って、何考えてんだよ俺！
     voice "sp91_s1707_017"
@@ -410,7 +410,7 @@ label sp91_scene_1708:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……ねえ、サイト。あなた、お風呂が好きだったわよね。
     voice "sp91_s1708_003"
     l "…Hey, Saito. You used to like baths, didn't you?{#sp91_s1708_003}"
@@ -433,7 +433,7 @@ label sp91_scene_1708:
 
     # ……へ？
     voice "sp91_s1708_008"
-    s "…Huh?{#sp91_s1708_008}"
+    s "…Huh?"
 
     # な、なによ！わたしが洗ってあげるっていうんじゃ不満なの！？
     voice "sp91_s1708_009"
@@ -456,7 +456,7 @@ label sp91_scene_1709:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # 今日も、サイトのことお風呂で洗ってあげる。早く付いて来なさい。
     voice "sp91_s1709_003"
     l "Today too, I'm going to wash you in the bath. Hurry up and follow me.{#sp91_s1709_003}"
@@ -496,7 +496,7 @@ label sp91_scene_1710:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……サ、サイトの馬鹿っ！イジワル！他の女の子がそんなにいいの！！
     voice "sp91_s1710_003"
     l "…S-Saito, you idiot! So mean! Are other girls really that good!?{#sp91_s1710_003}"
@@ -552,7 +552,7 @@ label sp91_scene_1711:
     $ dissolve_fx("s_l_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # サイト！
     voice "sp91_s1711_003"
     l "Saito!{#sp91_s1711_003}"
@@ -604,7 +604,7 @@ label sp91_scene_1712:
     $ dissolve_fx("s_l_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……ねえ、サイト。
     voice "sp91_s1712_003"
     l "……Hey, Saito.{#sp91_s1712_003}"
@@ -630,7 +630,7 @@ label sp91_scene_1712:
     l "A maiden needs flowers, love, and words brimming with passion!{#sp91_s1712_008}"
 
     # （……ホントかよ）
-    s "(……Really?){#sp91_s1712_009}"
+    th "……Really?{#sp91_s1712_009}"
 
     # あんたも『ルイズ様の愛のしもべ』ぐらいは言ったらどうなの？
     voice "sp91_s1712_010"
@@ -675,14 +675,14 @@ label sp91_scene_1713:
     $ dissolve_fx("s_l_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……ねぇ、サイト。あなた、わたしのことをどう思ってるの？
     voice "sp91_s1713_003"
     l "……Say, Saito. What do you think of me?{#sp91_s1713_003}"
 
     # ……へっ？
     voice "sp91_s1713_004"
-    s "……Huh?{#sp91_s1713_004}"
+    s "……Huh?"
 
     # ちゃんとわたしのこと気にかけてる？
     voice "sp91_s1713_005"
@@ -711,7 +711,7 @@ label sp91_scene_1714:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……いいわよ！罰ゲームよ！
     voice "sp91_s1714_004"
     l "……Fine! It's a punishment game!{#sp91_s1714_004}"
@@ -733,10 +733,10 @@ label sp91_scene_1714:
     s "Ha… ah…{#sp91_s1714_008}"
 
     # （これ、ポッチーだろ。いや、チョコがないからプリッチか？）
-    s "(This is Pocchi, right? No, there's no chocolate, so it's Puritchi?){#sp91_s1714_009}"
+    th "This is Pocchi, right? No, there's no chocolate, so it's Puritchi?{#sp91_s1714_009}"
 
     # （この世界でもあるんだ。こういうお菓子）
-    s "(They have these snacks in this world too.){#sp91_s1714_010}"
+    th "They have these snacks in this world too.{#sp91_s1714_010}"
 
     # これは、その。ちょっと変わった食べ方をするお菓子なの。
     voice "sp91_s1714_011"
@@ -771,7 +771,7 @@ label sp91_scene_1715:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……ねぇ、サイト？ちょっとゲームをしない？
     voice "sp91_s1715_003"
     l "……Say, Saito? Wanna play a little game?{#sp91_s1715_003}"
@@ -809,7 +809,7 @@ label sp91_scene_1716:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ……もういいわ！今日はわたしに付き合いなさい！
     voice "sp91_s1716_003"
     l "……Enough! Today you're keeping me company!{#sp91_s1716_003}"
@@ -856,7 +856,7 @@ label sp91_scene_1716:
 label sp91_scene_1717:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay5     hide]
@@ -865,7 +865,7 @@ label sp91_scene_1717:
     s "Yeah! Hungry, starving!!{#sp91_s1717_003}"
 
     # （なんかよく分かんないけど……ここはご機嫌とっとくべきだよな）
-    s "(I don't really get what's going on… but I should keep her in a good mood.){#sp91_s1717_004}"
+    th "I don't really get what's going on… but I should keep her in a good mood.{#sp91_s1717_004}"
 
     # もう俺、腹ぺこぺこ！！
     voice "sp91_s1717_005"
@@ -891,7 +891,7 @@ label sp91_scene_1717:
 label sp91_scene_1718:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay5     hide]
@@ -900,7 +900,7 @@ label sp91_scene_1718:
     s "Somehow, I'm starting to feel hungry.{#sp91_s1718_003}"
 
     # （ここは逆らわない方が良さそうだ。怒らせるとやっかいだし）
-    s "(Best not to argue with her here. She's a handful when she's angry.){#sp91_s1718_004}"
+    th "Best not to argue with her here. She's a handful when she's angry.{#sp91_s1718_004}"
 
     # うん、そうよね。使い魔だからって、遠慮することはないのよ。
     voice "sp91_s1718_005"
@@ -914,7 +914,7 @@ label sp91_scene_1718:
 label sp91_scene_1719:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # 断固空いてない。
@@ -922,21 +922,21 @@ label sp91_scene_1719:
     s "Absolutely not hungry.{#sp91_s1719_002}"
 
     # （ここで負けてなるものかっ！）
-    s "(I won't lose here!){#sp91_s1719_003}"
+    th "I won't lose here!{#sp91_s1719_003}"
 
     # 全然！全く！完璧に！！
     voice "sp91_s1719_004"
     s "Not at all! Not a bit! Perfectly!!{#sp91_s1719_004}"
 
     # （俺は断固として自分の意志を……）
-    s "(I will firmly stick to my own will…){#sp91_s1719_005}"
+    th "I will firmly stick to my own will…{#sp91_s1719_005}"
 
     # ……。
     voice "sp91_s1719_006"
-    l "……{#sp91_s1719_006}"
+    l "……"
 
     # （って、なんか怒ってるし！！）
-    s "(Wait, she's getting angry!!){#sp91_s1719_007}"
+    th "Wait, she's getting angry!!{#sp91_s1719_007}"
 
     # あ、いや……。やっぱり……空いてるかも……。
     voice "sp91_s1719_008"
@@ -966,7 +966,7 @@ label sp91_scene_1719:
 label sp91_scene_1720:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # じゃあ、今から食堂に行きましょう！
@@ -1015,7 +1015,7 @@ label sp91_scene_1720:
     s "But why?{#sp91_s1720_018}"
 
     # （シチューだよな……。どうして俺に？）[SPRITE   lay1     image=+306, level
-    s "(It's stew, right…? Why is she giving it to me?){#sp91_s1720_019}"
+    th "It's stew, right…? Why is she giving it to me?{#sp91_s1720_019}"
 
     # あ……え、えっと、か、勘違いしないでよね！
     voice "sp91_s1720_020"
@@ -1082,7 +1082,7 @@ label sp91_scene_1720:
 
     # ……。
     voice "sp91_s1720_043"
-    s "……{#sp91_s1720_043}"
+    s "……"
 
 
     menu:
@@ -1098,7 +1098,7 @@ label sp91_scene_1720:
 label sp91_scene_1721:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # 何の罰ゲーム？
@@ -1141,7 +1141,7 @@ label sp91_scene_1721:
 label sp91_scene_1722:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # これ、毒でも入ってる？
@@ -1184,7 +1184,7 @@ label sp91_scene_1722:
 label sp91_scene_1723:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # あーん。
@@ -1192,7 +1192,7 @@ label sp91_scene_1723:
     s "'Ahh'.{#sp91_s1723_002}"
 
     # （何たくらんでるのか知らないけど……、逆らわない方が身のためだよな）
-    s "(I don't know what she's plotting… but it's in my best interest not to argue.){#sp91_s1723_003}"
+    th "I don't know what she's plotting… but it's in my best interest not to argue.{#sp91_s1723_003}"
 
     # あ、あら、今日は素直じゃない。いつもこうだったらいいのに。
     voice "sp91_s1723_004"
@@ -1206,12 +1206,12 @@ label sp91_scene_1723:
 label sp91_scene_1724:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # もぐもぐもぐ……。
     voice "sp91_s1724_002"
-    s "Munch munch munch…{#sp91_s1724_002}"
+    s "Munch munch munch…"
 
     # おいしい？
     voice "sp91_s1724_003"
@@ -1233,7 +1233,7 @@ label sp91_scene_1724:
     $ dissolve_fx("l_feed_2", type="cg")
     # ……。
     voice "sp91_s1724_008"
-    l "……{#sp91_s1724_008}"
+    l "……"
 
     # いやー、もう、俺のたったひとつの楽しみなんだよなあ、メシ喰うのはっ！！
     voice "sp91_s1724_009"
@@ -1241,7 +1241,7 @@ label sp91_scene_1724:
 
     # ……。
     voice "sp91_s1724_010"
-    l "……{#sp91_s1724_010}"
+    l "……"
 
     # って……あれ？どうした？ルイズ？
     voice "sp91_s1724_011"
@@ -1249,7 +1249,7 @@ label sp91_scene_1724:
 
     # ……。
     voice "sp91_s1724_012"
-    l "……{#sp91_s1724_012}"
+    l "……"
 
     # もしもーし。ルイズさーん。
     voice "sp91_s1724_013"
@@ -1298,14 +1298,14 @@ label sp91_scene_1724:
 
     stop sound
     # （何怒ってるんだよ、変な奴……）[SE       se1      stop=1][BGM      bgm
-    s "(Why is she so angry? She's such a weirdo…){#sp91_s1724_029}"
+    th "Why is she so angry? She's such a weirdo…{#sp91_s1724_029}"
     return
 
 
 label sp91_scene_1733:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # まあ、空いてるかな。
@@ -1332,7 +1332,7 @@ label sp91_scene_1733:
 label sp91_scene_1734:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # さすがご主人様！実はぺこぺこ！！
@@ -1367,7 +1367,7 @@ label sp91_scene_1734:
 label sp91_scene_1735:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # じゃあ、そういうことで。
@@ -1406,7 +1406,7 @@ label sp91_scene_1735:
 label sp91_scene_1736:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # それじゃあ、食堂に行きましょうか。
@@ -1445,18 +1445,18 @@ label sp91_scene_1736:
 
     # なによ。イヤなの？
     voice "sp91_s1736_019"
-    l "What? Don't you want it?{#sp91_s1736_019}"
+    l "What? Don't you want it?"
 
     # い、いや、そんなことは……。
     voice "sp91_s1736_020"
     s "N-No, that's not it…{#sp91_s1736_020}"
 
     # （ま、まあ、見た目美味そうだし、ここは我慢して……）
-    s "(Well, it looks delicious, so I'll just put up with it…){#sp91_s1736_021}"
+    th "Well, it looks delicious, so I'll just put up with it…{#sp91_s1736_021}"
 
     # あ、あーん。
     voice "sp91_s1736_022"
-    s "A-Ahh.{#sp91_s1736_022}"
+    s "A-Ahh."
 
     # ぱくっ。
     voice "sp91_s1736_023"
@@ -1477,14 +1477,14 @@ label sp91_scene_1736:
     s "…!!!!{#sp91_s1736_033}"
 
     # （こ、これはっっっっ！！）
-    s "(Th-This is—!!){#sp91_s1736_034}"
+    th "Th-This is—!!{#sp91_s1736_034}"
 
     # どう？おいしい？
     voice "sp91_s1736_035"
-    l "How is it? Good?{#sp91_s1736_035}"
+    l "How is it? Good?"
 
     # （い、いや、これはおいしいとかまずいとか、それ以前の問題で……）
-    s "(N-No, this isn't a matter of good or bad… it's something else entirely…){#sp91_s1736_036}"
+    th "N-No, this isn't a matter of good or bad… it's something else entirely…{#sp91_s1736_036}"
 
     # 一口じゃ分からなかったかしら？じゃあ、もう一口。あーん。
     voice "sp91_s1736_037"
@@ -1509,11 +1509,11 @@ label sp91_scene_1736:
     s "Mmgh!!!!{#sp91_s1736_048}"
 
     # （や、やっぱり……美味いっていうか、そうでないっていうか……、ぶっちゃけ不味い……すっごく……）
-    s "(I-It's just as I thought… I can't say it's good, or that it's not… honestly, it's bad… really bad…){#sp91_s1736_049}"
+    th "I-It's just as I thought… I can't say it's good, or that it's not… honestly, it's bad… really bad…{#sp91_s1736_049}"
 
     # どう？おいしい？
     voice "sp91_s1736_050"
-    l "How is it? Good?{#sp91_s1736_050}"
+    l "How is it? Good?"
 
     # あ、あの、ルイズ様。つかぬ事を伺いますが、コレを作ったのは……。
     voice "sp91_s1736_051"
@@ -1556,7 +1556,7 @@ label sp91_scene_1736:
     s "Y-You're proud of it!?{#sp91_s1736_061}"
 
     # （こ、これが……？）
-    s "(Th-This is…?){#sp91_s1736_062}"
+    th "Th-This is…?{#sp91_s1736_062}"
 
 
     menu:
@@ -1572,7 +1572,7 @@ label sp91_scene_1736:
 label sp91_scene_1737:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # 大変個性的なお味です……。
@@ -1588,7 +1588,7 @@ label sp91_scene_1737:
     s "A-Ahahaha. Maybe so…{#sp91_s1737_004}"
 
     # （料理ってか……、これはもはや兵器のような……）→ next scene 1740
-    s "(Cooking, my eye… This is practically a weapon…){#sp91_s1737_005}"
+    th "Cooking, my eye… This is practically a weapon…{#sp91_s1737_005}"
     # → next scene 1740
     jump sp91_scene_1740
     return
@@ -1597,7 +1597,7 @@ label sp91_scene_1737:
 label sp91_scene_1738:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # なんか、涙が出てきた……。
@@ -1632,15 +1632,15 @@ label sp91_scene_1738:
 label sp91_scene_1739:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # （マズイ！！）
-    s "(It's awful!!){#sp91_s1739_002}"
+    th "It's awful!!{#sp91_s1739_002}"
 
     # （なんて、言えるわけないよなあ……）[EVENT_CG event    image=+180, level=
     $ dissolve_fx("l_feed_2", type="cg")
-    s "(I could never say that out loud…){#sp91_s1739_003}"
+    th "I could never say that out loud…{#sp91_s1739_003}"
 
     # ねえ、何か言いなさいよ。気になるわねぇ……。
     voice "sp91_s1739_004"
@@ -1676,7 +1676,7 @@ label sp91_scene_1739:
 label sp91_scene_1740:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # でも、アンタは幸せ者よ？
@@ -1740,7 +1740,7 @@ label sp91_scene_1740:
 label sp91_scene_1741:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # そ、それって……どういう意味？
@@ -1759,7 +1759,7 @@ label sp91_scene_1741:
 label sp91_scene_1742:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # ……わ、分からないです。女の子が何を考えてるかなんて。
@@ -1778,14 +1778,14 @@ label sp91_scene_1742:
 label sp91_scene_1743:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # （……ルイズの囁きが……耳元で……。いい匂い……）
-    s "(…Louise's whisper… right by my ear… She smells so good…){#sp91_s1743_002}"
+    th "…Louise's whisper… right by my ear… She smells so good…{#sp91_s1743_002}"
 
     # （お、俺の中の狼さんが……）
-    s "(Oh, the Wolf-san inside me is…){#sp91_s1743_003}"
+    th "Oh, the Wolf-san inside me is…{#sp91_s1743_003}"
 
     # うふふ、どうしたのサイト？顔が真っ赤よ。
     voice "sp91_s1743_004"
@@ -1799,11 +1799,11 @@ label sp91_scene_1743:
 label sp91_scene_1744:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # （そ、そんな……耳元にルイズの唇が……？）
-    s "(N-No way… Louise's lips right by my ear…?){#sp91_s1744_002}"
+    th "N-No way… Louise's lips right by my ear…?{#sp91_s1744_002}"
 
     # ねえ、サイト。聞いてるの？
     voice "sp91_s1744_003"
@@ -1859,7 +1859,7 @@ label sp91_scene_1744:
 label sp91_scene_1745:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # ……う、嬉しいけどぉ！り、理性の限界がぁっ！
@@ -1868,11 +1868,11 @@ label sp91_scene_1745:
 
     # これはおしおきなの。ちゃんと耐えなさい。
     voice "sp91_s1745_003"
-    l "This is your punishment. Endure it properly.{#sp91_s1745_003}"
+    l "This is your punishment. Endure it properly."
 
     # は、はい……。
     voice "sp91_s1745_004"
-    s "Y-Yes…{#sp91_s1745_004}"
+    s "Y-Yes…"
 
     # → next scene 1748
     jump sp91_scene_1748
@@ -1882,7 +1882,7 @@ label sp91_scene_1745:
 label sp91_scene_1746:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # う、嬉しくなんてないぞっ！
@@ -1907,11 +1907,11 @@ label sp91_scene_1746:
 
     # これはおしおきなの。ちゃんと耐えなさい。
     voice "sp91_s1746_008"
-    l "This is your punishment. Endure it properly.{#sp91_s1746_008}"
+    l "This is your punishment. Endure it properly."
 
     # は、はい……。
     voice "sp91_s1746_009"
-    s "Y-Yes…{#sp91_s1746_009}"
+    s "Y-Yes…"
 
     # → next scene 1748
     jump sp91_scene_1748
@@ -1921,15 +1921,15 @@ label sp91_scene_1746:
 label sp91_scene_1747:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # （が、我慢できないっ！理性の限界っ！）
-    s "(But I can't hold back! My reason is at its limit!){#sp91_s1747_002}"
+    th "But I can't hold back! My reason is at its limit!{#sp91_s1747_002}"
 
     # （ルっ、ルイズぅぅっ！）[EVENT_CG event    image=+183, level=80]
     $ dissolve_fx("l_ear_2", type="cg")
-    s "(L-Louiseeee…!){#sp91_s1747_003}"
+    th "L-Louiseeee…!{#sp91_s1747_003}"
 
     # 何、振り向こうとしてるのよ、このバカ犬っ！
     voice "sp91_s1747_004"
@@ -1947,11 +1947,11 @@ label sp91_scene_1747:
     $ dissolve_fx("l_ear", type="cg")
     # これはおしおきなの。ちゃんと耐えなさい。
     voice "sp91_s1747_008"
-    l "This is your punishment. Endure it properly.{#sp91_s1747_008}"
+    l "This is your punishment. Endure it properly."
 
     # は、はい……。
     voice "sp91_s1747_009"
-    s "Y-Yes…{#sp91_s1747_009}"
+    s "Y-Yes…"
 
     # → next scene 1748
     jump sp91_scene_1748
@@ -1961,7 +1961,7 @@ label sp91_scene_1747:
 label sp91_scene_1748:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     stop sound
@@ -1977,7 +1977,7 @@ label sp91_scene_1748:
 label sp91_scene_1749:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # 気持ちは……良かったかも。
@@ -2016,7 +2016,7 @@ label sp91_scene_1749:
 label sp91_scene_1750:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # ど、どこでこんなこと覚えてくるんだよっ！
@@ -2043,18 +2043,18 @@ label sp91_scene_1750:
 label sp91_scene_1751:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # （へ、平常心！平常心！）
-    s "(Hah, calm down! Stay calm!){#sp91_s1751_002}"
+    th "Hah, calm down! Stay calm!{#sp91_s1751_002}"
 
     # ……ねぇ、どうしたの、サイト？黙ってばかりで。そんなに嫌だった？
     voice "sp91_s1751_003"
     l "…Hey, what's wrong, Saito? You've been so quiet. Did you hate it that much?{#sp91_s1751_003}"
 
     # （う、うわ～～っ。ルイズの体が寄ってくるなんて……）
-    s "(O-Ohh… Louise's body is pressing closer…){#sp91_s1751_004}"
+    th "O-Ohh… Louise's body is pressing closer…{#sp91_s1751_004}"
 
     # な、なんでこんなことを……。
     voice "sp91_s1751_005"
@@ -2068,7 +2068,7 @@ label sp91_scene_1751:
 label sp91_scene_1752:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # ……だって。
@@ -2080,7 +2080,7 @@ label sp91_scene_1752:
     l "…K-Kirche said that boys like it when you do this.{#sp91_s1752_003}"
 
     # （……うっ、かわいいっ）
-    s "(…Nghh, she's so cute!){#sp91_s1752_004}"
+    th "…Nghh, she's so cute!{#sp91_s1752_004}"
 
     # ねえ？サイトは……うれしくないの？
     voice "sp91_s1752_005"
@@ -2104,7 +2104,7 @@ label sp91_scene_1752:
 label sp91_scene_1753:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # う、うれしいです。……続けてください。
@@ -2147,7 +2147,7 @@ label sp91_scene_1753:
 label sp91_scene_1754:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # べ、ベタベタするんじゃない！
@@ -2178,7 +2178,7 @@ label sp91_scene_1754:
 label sp91_scene_1755:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # り、理性の限界がぁっ！
@@ -2193,7 +2193,7 @@ label sp91_scene_1755:
 
     # ル、ルイズ！
     voice "sp91_s1755_005"
-    s "L-Louise!{#sp91_s1755_005}"
+    s "L-Louise!"
 
     # もうっ、我慢なさいっ！
     voice "sp91_s1755_006"
@@ -2225,7 +2225,7 @@ label sp91_scene_1755:
 label sp91_scene_1756:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     stop sound
@@ -2241,11 +2241,11 @@ label sp91_scene_1756:
 label sp91_scene_1757:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # （これはマズイ！マズイって！）
-    s "(This is bad! Really bad!){#sp91_s1757_002}"
+    th "This is bad! Really bad!{#sp91_s1757_002}"
 
     # そ、そういうのはちょっと……。
     voice "sp91_s1757_003"
@@ -2267,7 +2267,7 @@ label sp91_scene_1757:
 label sp91_scene_1758:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # ちょ、ちょっと。ま、待ってぇ！
@@ -2275,7 +2275,7 @@ label sp91_scene_1758:
     s "W-Wait. J-Just wait a second!{#sp91_s1758_002}"
 
     # （お、俺の心の狼さんが……暴走を……）
-    s "(My inner wolf is… running wild…){#sp91_s1758_003}"
+    th "My inner wolf is… running wild…{#sp91_s1758_003}"
 
     # ねぇ、なんでわたしのこと拒絶するの？サイト。
     voice "sp91_s1758_004"
@@ -2289,11 +2289,11 @@ label sp91_scene_1758:
 label sp91_scene_1759:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # （あうっ……や、やわらかい……）
-    s "(Ooh… s-so soft…){#sp91_s1759_002}"
+    th "Ooh… s-so soft…{#sp91_s1759_002}"
 
     # ほら、じっとしてなさい……。
     voice "sp91_s1759_003"
@@ -2315,7 +2315,7 @@ label sp91_scene_1759:
 label sp91_scene_1760:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # [EVENT_CG event    image=+184, level=80]
@@ -2358,7 +2358,7 @@ label sp91_scene_1760:
 label sp91_scene_1761:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # や、やめてぇっ！
@@ -2393,7 +2393,7 @@ label sp91_scene_1761:
 label sp91_scene_1762:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # や、やめないで！
@@ -2410,7 +2410,7 @@ label sp91_scene_1762:
     $ shake_fx(duration=0.8)
     # ……ルイズっ……そ、そんな！
     voice "sp91_s1762_006"
-    s "…Louise… D-Don't!{#sp91_s1762_006}"
+    s "…Louise… D-Don't!"
 
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
@@ -2434,7 +2434,7 @@ label sp91_scene_1762:
 label sp91_scene_1763:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # も、もっとぉ！？
@@ -2451,7 +2451,7 @@ label sp91_scene_1763:
     $ shake_fx(duration=0.8)
     # ……ルイズっ……そ、そんな！
     voice "sp91_s1763_006"
-    s "…Louise… D-Don't!{#sp91_s1763_006}"
+    s "…Louise… D-Don't!"
 
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
@@ -2463,7 +2463,7 @@ label sp91_scene_1763:
 label sp91_scene_1764:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # うふふ、かわいい。もっと噛んじゃお。
@@ -2491,24 +2491,24 @@ label sp91_scene_1764:
 label sp91_scene_1765:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （でも、寝顔はホントかわいいよな。さすがは貴族のお嬢さま）
-    s "(But her sleeping face really is cute. She's a noble lady, after all.){#sp91_s1765_002}"
+    th "But her sleeping face really is cute. She's a noble lady, after all.{#sp91_s1765_002}"
 
     # （おとぎ話の眠り姫みたいで……）
-    s "(Like a sleeping beauty from a fairy tale…){#sp91_s1765_003}"
+    th "Like a sleeping beauty from a fairy tale…{#sp91_s1765_003}"
 
     # ……。
     s "…{#sp91_s1765_004}"
 
     # ……んっ……スゥスゥ……。
     voice "sp91_s1765_005"
-    l "…Mm… su-su…{#sp91_s1765_005}"
+    l "…Mm… su-su…"
 
     # （やばい……ドキドキしてきたぞ……）→ next scene 1768
-    s "(This is bad… my heart's starting to race…){#sp91_s1765_006}"
+    th "This is bad… my heart's starting to race…"
     # → next scene 1768
     jump sp91_scene_1768
     return
@@ -2517,34 +2517,34 @@ label sp91_scene_1765:
 label sp91_scene_1766:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （ま、まずい、よこしまな考えが……）
-    s "(T-This is bad, these wicked thoughts…){#sp91_s1766_002}"
+    th "T-This is bad, these wicked thoughts…{#sp91_s1766_002}"
 
     # ……んっ……スゥスゥ……。
     voice "sp91_s1766_003"
-    l "…Mm… su-su…{#sp91_s1766_003}"
+    l "…Mm… su-su…"
 
     # （や、やめるんだ！俺！）
-    s "(Stop it! Me!){#sp91_s1766_004}"
+    th "Stop it! Me!{#sp91_s1766_004}"
 
     # ……ふにっ、ふにふにっ。
     th "…Squish… squish-squish…{#sp91_s1766_005}"
 
     # （ああっ！や、やわらかいっ！やわらかいっすよ！）
-    s "(Ah! S-So soft! It's so soft!){#sp91_s1766_006}"
+    th "Ah! S-So soft! It's so soft!{#sp91_s1766_006}"
 
     # （ルイズのほっぺた！）
-    s "(Louise's cheek!){#sp91_s1766_007}"
+    th "Louise's cheek!{#sp91_s1766_007}"
 
     # ……んっ……んんっ……。
     voice "sp91_s1766_008"
     l "…Mm… mmm…{#sp91_s1766_008}"
 
     # （やばい……ドキドキしてきたぞ……）→ next scene 1768
-    s "(This is bad… my heart's starting to race…){#sp91_s1766_009}"
+    th "This is bad… my heart's starting to race…"
     # → next scene 1768
     jump sp91_scene_1768
     return
@@ -2553,24 +2553,24 @@ label sp91_scene_1766:
 label sp91_scene_1767:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （……お、俺も寝よう）
-    s "(…I should sleep too.){#sp91_s1767_002}"
+    th "…I should sleep too.{#sp91_s1767_002}"
 
     # ……。
     s "…{#sp91_s1767_003}"
 
     # ……んっ……スゥスゥ……。
     voice "sp91_s1767_004"
-    l "…Mm… su-su…{#sp91_s1767_004}"
+    l "…Mm… su-su…"
 
     # （……ルイズの寝息……体温……）
-    s "(…Louise's breathing… her warmth…){#sp91_s1767_005}"
+    th "…Louise's breathing… her warmth…{#sp91_s1767_005}"
 
     # （……だ、ダメだ。眠れないって！）→ next scene 1768
-    s "(…N-No good. I can't sleep!){#sp91_s1767_006}"
+    th "…N-No good. I can't sleep!{#sp91_s1767_006}"
     # → next scene 1768
     jump sp91_scene_1768
     return
@@ -2579,14 +2579,14 @@ label sp91_scene_1767:
 label sp91_scene_1768:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （はあ～～、信頼してくれてるのは嬉しいけど……）
-    s "(Phew… I'm glad she trusts me, but…){#sp91_s1768_002}"
+    th "Phew… I'm glad she trusts me, but…{#sp91_s1768_002}"
 
     # （……お、俺だって実は狼さんだっつ～～の！）
-    s "(…I'm a wolf too, I tell you!){#sp91_s1768_003}"
+    th "…I'm a wolf too, I tell you!{#sp91_s1768_003}"
 
     # ……。
     s "…{#sp91_s1768_004}"
@@ -2609,34 +2609,34 @@ label sp91_scene_1768:
 label sp91_scene_1769:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （……ゆ、誘惑に負けてはいけないよな）
-    s "(…I mustn't give in to temptation.){#sp91_s1769_002}"
+    th "…I mustn't give in to temptation.{#sp91_s1769_002}"
 
     # （や、やせ我慢は男の美学なんだっ！）
-    s "(Staying stoic is a man's pride!){#sp91_s1769_003}"
+    th "Staying stoic is a man's pride!{#sp91_s1769_003}"
 
     # ……んっ……サイトぉ……。
     voice "sp91_s1769_004"
     l "…Mm… Saitooo…{#sp91_s1769_004}"
 
     # （……くっ、そ、そんな寝言で、お、俺を誘惑するんじゃない！）
-    s "(…Damn, don't you try to seduce me with that sleep-talk!){#sp91_s1769_005}"
+    th "…Damn, don't you try to seduce me with that sleep-talk!{#sp91_s1769_005}"
 
     # （お、俺は誘惑には屈しないのであります！）
-    s "(I shall not yield to temptation!){#sp91_s1769_006}"
+    th "I shall not yield to temptation!{#sp91_s1769_006}"
 
     # ……バカ犬……スゥスゥ……。
     voice "sp91_s1769_007"
     l "…Stupid dog… su-su…{#sp91_s1769_007}"
 
     # （と、いうことでおやすみなさい！）
-    s "(So, with that said — good night!){#sp91_s1769_008}"
+    th "So, with that said — good night!{#sp91_s1769_008}"
 
     # （……へ、平常心！平常心！）[SPRITE   lay1     hide][SPRITE   lay5   
-    s "(…K-Keep calm! Stay calm!){#sp91_s1769_009}"
+    th "…K-Keep calm! Stay calm!{#sp91_s1769_009}"
 
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
     $ dissolve_fx("l_s_sleep", type="cg")
@@ -2662,34 +2662,34 @@ label sp91_scene_1769:
 label sp91_scene_1770:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （……だ、駄目だって！俺！）
-    s "(…N-No, I said! Stop it, me!){#sp91_s1770_002}"
+    th "…N-No, I said! Stop it, me!{#sp91_s1770_002}"
 
     # （も、もし、そんなことをしたのがルイズにバレたら……）
-    s "(I-If Louise found out I did something like that…){#sp91_s1770_003}"
+    th "I-If Louise found out I did something like that…{#sp91_s1770_003}"
 
     # （や、やめろぉぉぉっ！）
-    s "(S-Stop itttt!){#sp91_s1770_004}"
+    th "S-Stop itttt!{#sp91_s1770_004}"
 
     # （ルイズの鼻をつまむなんて！）
-    s "(Pinching Louise's nose!){#sp91_s1770_005}"
+    th "Pinching Louise's nose!{#sp91_s1770_005}"
 
     # ……ひゅくっ……。
     voice "sp91_s1770_006"
     l "…Eep…{#sp91_s1770_006}"
 
     # （か、かわいい反応を……。い、いつもの仕返しだからな）
-    s "(C-Cute reaction… I-It's just her usual payback, that's all.){#sp91_s1770_007}"
+    th "C-Cute reaction… I-It's just her usual payback, that's all.{#sp91_s1770_007}"
 
     # ……んっ、んんんっ？
     voice "sp91_s1770_008"
     l "…Mm, mmm?{#sp91_s1770_008}"
 
     # （ま、まずい！）[SPRITE   lay1     hide][SPRITE   lay5     hide
-    s "(T-Trouble!){#sp91_s1770_009}"
+    th "T-Trouble!{#sp91_s1770_009}"
 
     # んっ……サイト……？
     voice "sp91_s1770_010"
@@ -2723,35 +2723,35 @@ label sp91_scene_1770:
 label sp91_scene_1771:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （や、ヤメロ！ヤメロって！）
-    s "(S-Stop! I said stop!){#sp91_s1771_002}"
+    th "S-Stop! I said stop!{#sp91_s1771_002}"
 
     # （な、なんというか体がいうことを聞かないような……）
-    s "(I-It's like my body won't listen to me…){#sp91_s1771_003}"
+    th "I-It's like my body won't listen to me…{#sp91_s1771_003}"
 
     play sound sfx_0061
     # （お、俺の中の獣がぁぁぁっ！）[SE       se0      play=+61][BG       st
-    s "(T-The beast inside meeee!){#sp91_s1771_004}"
+    th "T-The beast inside meeee!{#sp91_s1771_004}"
 
     # ……サイト、うるさい！むにゃむにゃ……。
     voice "sp91_s1771_005"
     l "…Saito, quiet! Mumble mumble…{#sp91_s1771_005}"
 
     # （……ぐ、ぐぉぉぉっ！！俺の偉大なところにクリティカルヒット！というか痛恨の一撃！）
-    s "(…G-Gah!! A critical hit to my awesomeness! Or rather, a crushing blow!){#sp91_s1771_006}"
+    th "…G-Gah!! A critical hit to my awesomeness! Or rather, a crushing blow!{#sp91_s1771_006}"
 
     # （な、何しやがる！ルイズ！）
-    s "(W-What are you doing! Louise!){#sp91_s1771_007}"
+    th "W-What are you doing! Louise!{#sp91_s1771_007}"
 
     # ……バカ犬！むにゃむにゃ……。
     voice "sp91_s1771_008"
     l "…Stupid dog! Mumble mumble…{#sp91_s1771_008}"
 
     # （はあ、もう……。……い、いや、助かったというべきかな？）
-    s "(Phew… …N-No, maybe I should be glad?){#sp91_s1771_009}"
+    th "Phew… …N-No, maybe I should be glad?{#sp91_s1771_009}"
 
     # おやすみ。ルイズ。
     voice "sp91_s1771_010"
@@ -2773,7 +2773,7 @@ label sp91_scene_1771:
 label sp91_scene_1772:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     stop sound
@@ -2789,7 +2789,7 @@ label sp91_scene_1772:
 label sp91_scene_1773:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # ……べ、別にいいけど？
@@ -2808,7 +2808,7 @@ label sp91_scene_1773:
 label sp91_scene_1774:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # ちょ、ちょっと！腕枕って……。
@@ -2835,7 +2835,7 @@ label sp91_scene_1774:
 label sp91_scene_1775:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # ダ、ダメだって！
@@ -2878,7 +2878,7 @@ label sp91_scene_1775:
 label sp91_scene_1776:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     play sound sfx_0059
@@ -2931,14 +2931,14 @@ label sp91_scene_1776:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # （……はぁ、まったく勝手だよな）
-    s "(……Haa, she really does as she pleases.){#sp91_s1776_019}"
+    th "……Haa, she really does as she pleases.{#sp91_s1776_019}"
 
     # （でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）[SPRITE   lay5     hide
-    s "(But having a girl's weight in my arms…… isn't bad at all.){#sp91_s1776_020}"
+    th "But having a girl's weight in my arms…… isn't bad at all.{#sp91_s1776_020}"
 
     # ………。……。…。[BG       stage    image=+90, level=200][TRANS
     $ fade_fx("sky_night")
-    th "……… …… …{#sp91_s1776_021}"
+    th "……… …… …"
 
     # ……スゥスゥ。
     voice "sp91_s1776_022"
@@ -2961,25 +2961,25 @@ label sp91_scene_1776:
 label sp91_scene_1777:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # （……そ、そおっとルイズの頭の下から腕を抜いて）
-    s "(……G-Gently, I slide my arm out from under Louise's head){#sp91_s1777_002}"
+    th "……G-Gently, I slide my arm out from under Louise's head{#sp91_s1777_002}"
 
     # ……んっ……ダメっ、サイト……。
     voice "sp91_s1777_003"
     l "……Mm…… No, Saito……{#sp91_s1777_003}"
 
     # （うっ、しがみついてこられた！）
-    s "(Ugh, she clung onto me!){#sp91_s1777_004}"
+    th "Ugh, she clung onto me!{#sp91_s1777_004}"
 
     # ……い、行っちゃヤダ……。
     voice "sp91_s1777_005"
     l "……I don't want you to go……{#sp91_s1777_005}"
 
     # （寝言？）
-    s "(Sleep talking?){#sp91_s1777_006}"
+    th "Sleep talking?"
 
     # はいはい、大丈夫……。どこにも行かないよ。
     voice "sp91_s1777_007"
@@ -2990,14 +2990,14 @@ label sp91_scene_1777:
     l "……Mm, promise me…… Su-su.{#sp91_s1777_008}"
 
     # （はぁ、痺れても仕方ないか）
-    s "(Haa, I guess there's no help for it even if it's numb.){#sp91_s1777_009}"
+    th "Haa, I guess there's no help for it even if it's numb.{#sp91_s1777_009}"
 
     # ……かわいい寝顔だな。
     voice "sp91_s1777_010"
-    s "……What a cute sleeping face.{#sp91_s1777_010}"
+    s "……What a cute sleeping face."
 
     # （いつもこんな感じだったら、かわいくていいのになぁ）→ next scene 1780
-    s "(If it was always like this, it'd be so cute……){#sp91_s1777_011}"
+    th "If it was always like this, it'd be so cute……{#sp91_s1777_011}"
     # → next scene 1780
     jump sp91_scene_1780
     return
@@ -3006,29 +3006,29 @@ label sp91_scene_1777:
 label sp91_scene_1778:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # ……かわいい寝顔だな。
     voice "sp91_s1778_002"
-    s "……What a cute sleeping face.{#sp91_s1778_002}"
+    s "……What a cute sleeping face."
 
     # （こ、このしびれは男の名誉の負傷なのだ！）
-    s "(T-This numbness is a wound of a man's honor!){#sp91_s1778_003}"
+    th "T-This numbness is a wound of a man's honor!{#sp91_s1778_003}"
 
     # ……んっ、サイト……スゥスゥ。
     voice "sp91_s1778_004"
-    l "……Mm, Saito…… Su-su.{#sp91_s1778_004}"
+    l "……Mm, Saito…… Su-su."
 
     # （寝言？）
-    s "(Sleep talking?){#sp91_s1778_005}"
+    th "Sleep talking?"
 
     # ……ううっ、我慢するよ！すればいいんだろ！
     voice "sp91_s1778_006"
     s "……Ugh, I'll endure it! That's what I should do, right!{#sp91_s1778_006}"
 
     # （はぁ、痺れても仕方ないか……）→ next scene 1780
-    s "(Haa, I guess there's no help for it even if it's numb……){#sp91_s1778_007}"
+    th "Haa, I guess there's no help for it even if it's numb……{#sp91_s1778_007}"
     # → next scene 1780
     jump sp91_scene_1780
     return
@@ -3037,7 +3037,7 @@ label sp91_scene_1778:
 label sp91_scene_1779:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # ちょ、ちょっと、起きろ！ルイズ！
@@ -3049,24 +3049,24 @@ label sp91_scene_1779:
     l "……Noisy, stupid dog…… Su-su.{#sp91_s1779_003}"
 
     # （……起きてくれないよ）
-    s "(……She won't wake up.){#sp91_s1779_004}"
+    th "……She won't wake up.{#sp91_s1779_004}"
 
     # ……んっ、サイト……スゥスゥ。
     voice "sp91_s1779_005"
-    l "……Mm, Saito…… Su-su.{#sp91_s1779_005}"
+    l "……Mm, Saito…… Su-su."
 
     # （寝言？夢に俺が出てるのか……）
-    s "(Sleep talking? Am I in her dream……?){#sp91_s1779_006}"
+    th "Sleep talking? Am I in her dream……?{#sp91_s1779_006}"
 
     # ……んっ、ふふ……。
     voice "sp91_s1779_007"
     l "……Mm, hehe……{#sp91_s1779_007}"
 
     # （こんな寝顔をしてる女の子を起こそうなんて奴は、男じゃないよな……）
-    s "(Any guy who'd wake a girl with a face like this…… isn't a man.){#sp91_s1779_008}"
+    th "Any guy who'd wake a girl with a face like this…… isn't a man.{#sp91_s1779_008}"
 
     # （はぁ、我慢するか。おやすみ、ルイズ……）→ next scene 1780
-    s "(Haa, I'll just put up with it. Good night, Louise……){#sp91_s1779_009}"
+    th "Haa, I'll just put up with it. Good night, Louise……{#sp91_s1779_009}"
     # → next scene 1780
     jump sp91_scene_1780
     return
@@ -3075,7 +3075,7 @@ label sp91_scene_1779:
 label sp91_scene_1780:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     stop sound
@@ -3091,7 +3091,7 @@ label sp91_scene_1780:
 label sp91_scene_1781:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # な、なんというか……。
@@ -3126,7 +3126,7 @@ label sp91_scene_1781:
 label sp91_scene_1782:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # ……やっぱり、ちいさいよなぁ。
@@ -3158,10 +3158,10 @@ label sp91_scene_1782:
     l "……Eh? O-Oh, that's what you meant. I-I thought……{#sp91_s1782_008}"
 
     # （……やっぱりムネのこと、気にしてるんだ）
-    s "(……She really is self-conscious about her chest.){#sp91_s1782_009}"
+    th "……She really is self-conscious about her chest.{#sp91_s1782_009}"
 
     # （が、頑張るんだぞ。ルイズ）→ next scene 1784
-    s "(But hang in there, Louise.){#sp91_s1782_010}"
+    th "But hang in there, Louise.{#sp91_s1782_010}"
     # → next scene 1784
     jump sp91_scene_1784
     return
@@ -3170,7 +3170,7 @@ label sp91_scene_1782:
 label sp91_scene_1783:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # あはは、は……なんでもないです。
@@ -3182,7 +3182,7 @@ label sp91_scene_1783:
     l "……Y-You were making fun of me somehow, weren't you?{#sp91_s1783_003}"
 
     # （ひ、被害妄想だって！……ルイズの奴、コンプレックスが強すぎだ）
-    s "(H-Her persecution complex! ……Louise has way too much of an inferiority complex.){#sp91_s1783_004}"
+    th "H-Her persecution complex! ……Louise has way too much of an inferiority complex.{#sp91_s1783_004}"
 
     # ほ、ホントホント！ルイズかわいいなあ、とかそんなことだよ。
     voice "sp91_s1783_005"
@@ -3212,7 +3212,7 @@ label sp91_scene_1783:
 label sp91_scene_1784:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # ……それで、その。
@@ -3251,7 +3251,7 @@ label sp91_scene_1784:
 label sp91_scene_1785:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # ……生殺しなんて酷すぎるって～～！
@@ -3296,7 +3296,7 @@ label sp91_scene_1785:
 label sp91_scene_1786:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # お、襲われたらどうするんだよ。
@@ -3351,7 +3351,7 @@ label sp91_scene_1786:
 label sp91_scene_1787:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     # ……ば、罰なんですか、これ？
@@ -3390,7 +3390,7 @@ label sp91_scene_1787:
 label sp91_scene_1788:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg")
     stop sound
@@ -3406,7 +3406,7 @@ label sp91_scene_1788:
 label sp91_scene_1789:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # そ、それはさすがに……ちょっと……。
@@ -3445,7 +3445,7 @@ label sp91_scene_1789:
 label sp91_scene_1790:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # それは、うれしいですけど……。
@@ -3484,7 +3484,7 @@ label sp91_scene_1790:
 label sp91_scene_1791:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # ……そ、それじゃお願いします。
@@ -3519,7 +3519,7 @@ label sp91_scene_1791:
 label sp91_scene_1792:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # な、なによ。顔を赤くしちゃって。何を想像してるのよっ！
@@ -3539,7 +3539,7 @@ label sp91_scene_1792:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "……… …… …{#sp91_s1792_008}"
+    th "……… …… …"
 
     # ……ま、まったく、無駄に広い背中ね。
     voice "sp91_s1792_009"
@@ -3623,7 +3623,7 @@ label sp91_scene_1792:
 label sp91_scene_1793:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # ……あの。ちょ、ちょっと痛いかも？
@@ -3672,7 +3672,7 @@ label sp91_scene_1793:
 label sp91_scene_1794:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # （こんな一生懸命に洗ってくれてるんだし、が、我慢！我慢！）
@@ -3710,7 +3710,7 @@ label sp91_scene_1794:
     # [SPRITE   lay5     hide, reset]
     # ギ、ギニャャーーーっ！
     voice "sp91_s1794_017"
-    s "G-Ginyaaaah!{#sp91_s1794_017}"
+    s "G-Ginyaaaah!"
 
     # → next scene 1796
     jump sp91_scene_1796
@@ -3720,7 +3720,7 @@ label sp91_scene_1794:
 label sp91_scene_1795:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # ええと、じゃあ攻守交代を……。
@@ -3757,7 +3757,7 @@ label sp91_scene_1795:
     # [SPRITE   lay5     hide, reset]
     # ギ、ギニャャーーーっ！
     voice "sp91_s1795_017"
-    s "G-Ginyaaaah!{#sp91_s1795_017}"
+    s "G-Ginyaaaah!"
 
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
@@ -3769,7 +3769,7 @@ label sp91_scene_1795:
 label sp91_scene_1796:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # ……ふうっ！おしまい！
@@ -3803,7 +3803,7 @@ label sp91_scene_1796:
 label sp91_scene_1797:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # （落ち着けるはずないだろ！）
@@ -3840,7 +3840,7 @@ label sp91_scene_1797:
 label sp91_scene_1798:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # （正直、怖いよ……）
@@ -3868,7 +3868,7 @@ label sp91_scene_1798:
 label sp91_scene_1799:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # （……踊るアホウに、なんとやら）
@@ -3895,7 +3895,7 @@ label sp91_scene_1799:
 label sp91_scene_1800:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # [EVENT_CG event    image=+187, level=80]
@@ -3966,7 +3966,7 @@ label sp91_scene_1800:
 label sp91_scene_1801:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # ご、ごめん。気持ちよくてつい。
@@ -4017,7 +4017,7 @@ label sp91_scene_1801:
 label sp91_scene_1802:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # き、気持ちよくなんてないぞ！
@@ -4046,7 +4046,7 @@ label sp91_scene_1802:
 label sp91_scene_1803:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # 子供の頃のこと、ちょっと思い出したよ。
@@ -4091,20 +4091,20 @@ label sp91_scene_1803:
 label sp91_scene_1804:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # （……ああ、でも本当に気持ちいいな）
-    s "(…Ah, but it really does feel good. ………Hah……){#sp91_s1804_003}"
+    th "…Ah, but it really does feel good. ………Hah……{#sp91_s1804_003}"
 
     # （……はぁ……）
-    s "(…Ah, but it really does feel good. ………Hah……){#sp91_s1804_004}"
+    th "…Ah, but it really does feel good. ………Hah……{#sp91_s1804_004}"
 
     # ……ｚｚｚ。
     voice "sp91_s1804_005"
-    s "…zzz.{#sp91_s1804_005}"
+    s "…zzz."
 
     # サイト、どんな感じ？……サイト？
     voice "sp91_s1804_006"
@@ -4112,7 +4112,7 @@ label sp91_scene_1804:
 
     # ……ｚｚｚ。
     voice "sp91_s1804_007"
-    s "…zzz.{#sp91_s1804_007}"
+    s "…zzz."
 
     # ……寝ちゃってる？
     voice "sp91_s1804_008"
@@ -4151,7 +4151,7 @@ label sp91_scene_1804:
 label sp91_scene_1805:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    image=+214, level=80]
@@ -4165,7 +4165,7 @@ label sp91_scene_1805:
     l "Hah, your answer's fine, but… …There's no way, is there. You're a dumb dog, after all.{#sp91_s1805_004}"
 
     # （し、信用されてない？俺？）
-    s "(H-Huh? You don't believe me? Me?){#sp91_s1805_005}"
+    th "H-Huh? You don't believe me? Me?{#sp91_s1805_005}"
 
     # ……でも、いいわ。嘘でもそう言ってくれて。
     voice "sp91_s1805_006"
@@ -4185,7 +4185,7 @@ label sp91_scene_1805:
 
     # うふふ。はい、よろしい。
     voice "sp91_s1805_010"
-    l "Ufufu. Yes, that's good.{#sp91_s1805_010}"
+    l "Ufufu. Yes, that's good."
 
     # → next scene 1808
     jump sp91_scene_1808
@@ -4195,7 +4195,7 @@ label sp91_scene_1805:
 label sp91_scene_1806:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    image=+214, level=80]
@@ -4222,7 +4222,7 @@ label sp91_scene_1806:
 
     # うふふ。はい、よろしい。
     voice "sp91_s1806_008"
-    l "Ufufu. Yes, that's good.{#sp91_s1806_008}"
+    l "Ufufu. Yes, that's good."
 
     # → next scene 1808
     jump sp91_scene_1808
@@ -4232,7 +4232,7 @@ label sp91_scene_1806:
 label sp91_scene_1807:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    image=+214, level=80]
@@ -4267,7 +4267,7 @@ label sp91_scene_1807:
 
     # うふふ。はい、よろしい。
     voice "sp91_s1807_010"
-    l "Ufufu. Yes, that's good.{#sp91_s1807_010}"
+    l "Ufufu. Yes, that's good."
 
     # → next scene 1808
     jump sp91_scene_1808
@@ -4277,7 +4277,7 @@ label sp91_scene_1807:
 label sp91_scene_1808:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    image=+214, level=80]
@@ -4287,7 +4287,7 @@ label sp91_scene_1808:
     l "Jeez, you got awfully dirty, didn't you.{#sp91_s1808_003}"
 
     # （汚した原因はルイズだろ？）
-    s "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_004}"
+    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_004}"
 
     # ……これは、お風呂が必要ね。
     voice "sp91_s1808_005"
@@ -4311,10 +4311,10 @@ label sp91_scene_1808:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_013}"
+    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_013}"
 
     # （はあ、なんでこんなことに？）
-    s "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_014}"
+    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_014}"
 
     # ……ねえ、サイト？どこかかゆいところはある？
     voice "sp91_s1808_015"
@@ -4325,7 +4325,7 @@ label sp91_scene_1808:
     s "Um… the, uh… down there…{#sp91_s1808_016}"
 
     # （だから、そのスクール水着はなんだよ！）
-    s "(The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!){#sp91_s1808_017}"
+    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_017}"
 
     # どう？背中流すのもなかなか上手でしょ？
     voice "sp91_s1808_018"
@@ -4395,7 +4395,7 @@ label sp91_scene_1808:
 label sp91_scene_1809:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # ちょ、ちょっと待ったぁ！
@@ -4442,14 +4442,14 @@ label sp91_scene_1809:
 label sp91_scene_1810:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # （ま、前ってなんだよ！……ダメだ。に、逃げ出すしかない！）
-    s "(What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?){#sp91_s1810_002}"
+    th "What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?{#sp91_s1810_002}"
 
     # （で、でも、俺って今、全裸じゃん！……こ、このまま、逃げ出したら一生裸？）
-    s "(What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?){#sp91_s1810_003}"
+    th "What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?{#sp91_s1810_003}"
 
     # ……もう、何逃げようとしてるのよ！
     voice "sp91_s1810_004"
@@ -4483,11 +4483,11 @@ label sp91_scene_1810:
 label sp91_scene_1811:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # （だ、ダメだ。恥ずかしがったらおしまいだ）
-    s "(N-No. If I let myself get embarrassed, it's over.){#sp91_s1811_002}"
+    th "N-No. If I let myself get embarrassed, it's over.{#sp91_s1811_002}"
 
     # え、え～と。じゃあ、お願いします。
     voice "sp91_s1811_003"
@@ -4525,7 +4525,7 @@ label sp91_scene_1811:
 label sp91_scene_1812:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # [BG       stage    image=+2, level=200]
@@ -4534,7 +4534,7 @@ label sp91_scene_1812:
     # [TRANS trans("crossfade", 1000)]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "………。……。…。{#sp91_s1812_005}"
+    th "………。……。…。"
 
     # ……はいっ、おしまいっ！
     voice "sp91_s1812_006"
@@ -4568,7 +4568,7 @@ label sp91_scene_1812:
 label sp91_scene_1813:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # ルイズはかわいい。
@@ -4579,7 +4579,7 @@ label sp91_scene_1813:
     $ dissolve_fx("s_l_lie_3", type="cg")
     # え、ホントに？
     voice "sp91_s1813_004"
-    l "Eh? Really?{#sp91_s1813_004}"
+    l "Eh? Really?"
 
     # ルイズは本当にかわいい！
     voice "sp91_s1813_005"
@@ -4600,7 +4600,7 @@ label sp91_scene_1813:
     l "Muuu~.{#sp91_s1813_009}"
 
     # （ワガママだったり乱暴だったりするけど……ルイズがかわいいのは本当だな。うん）
-    s "(She's selfish and rough sometimes… but Louise really is cute. Yeah.){#sp91_s1813_010}"
+    th "She's selfish and rough sometimes… but Louise really is cute. Yeah.{#sp91_s1813_010}"
 
     # むー。今、なんかぶつぶつ考えてる！
     voice "sp91_s1813_011"
@@ -4614,7 +4614,7 @@ label sp91_scene_1813:
 label sp91_scene_1814:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # ルイズもかわいい。
@@ -4625,7 +4625,7 @@ label sp91_scene_1814:
     $ dissolve_fx("s_l_lie_3", type="cg")
     # え、ホントに？
     voice "sp91_s1814_004"
-    l "Eh? Really?{#sp91_s1814_004}"
+    l "Eh? Really?"
 
     # 俺はルイズも間違いなくかわいいと思ってるよ……くやしいけど。
     voice "sp91_s1814_005"
@@ -4655,7 +4655,7 @@ label sp91_scene_1814:
 label sp91_scene_1815:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # ルイズはかわいいっ！
@@ -4668,7 +4668,7 @@ label sp91_scene_1815:
 
     # （でも、貧乳が……）[EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
-    s "(But… she's flat-chested…){#sp91_s1815_004}"
+    th "But… she's flat-chested…{#sp91_s1815_004}"
 
     # サイト……。……いま、何かとんでもないことを考えなかった？
     voice "sp91_s1815_005"
@@ -4689,7 +4689,7 @@ label sp91_scene_1815:
 label sp91_scene_1816:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # もうっ、サイトったら。ちゃんとわたしをほめなさい！
@@ -4698,7 +4698,7 @@ label sp91_scene_1816:
 
     # （そんな、無茶な……）[EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
-    s "(That's so unreasonable…){#sp91_s1816_003}"
+    th "That's so unreasonable…{#sp91_s1816_003}"
 
     # な、なによ。不満？
     voice "sp91_s1816_004"
@@ -4738,7 +4738,7 @@ label sp91_scene_1816:
 label sp91_scene_1817:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ああ、気高き俺のご主人様！
@@ -4777,7 +4777,7 @@ label sp91_scene_1817:
 label sp91_scene_1818:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ご主人様のそのかわいさは罪です！ほほえみさえ、罪っ！
@@ -4800,7 +4800,7 @@ label sp91_scene_1818:
 
     # （……なんだかギーシュになった気分だなあ）[EVENT_CG event    image=+192, lev
     $ dissolve_fx("s_l_lie_3", type="cg")
-    s "(……Feels like I've become Guiche, somehow.){#sp91_s1818_007}"
+    th "……Feels like I've become Guiche, somehow.{#sp91_s1818_007}"
 
     # ちょっと引っかかるところがなくもないけど。でも、ええと……あ、ありがと。
     voice "sp91_s1818_008"
@@ -4814,7 +4814,7 @@ label sp91_scene_1818:
 label sp91_scene_1819:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ご主人様、萌え萌えですっ！
@@ -4838,7 +4838,7 @@ label sp91_scene_1819:
     l "…Wh-What do you mean?{#sp91_s1819_007}"
 
     # （本当のことを言ったら、殺されそうだな……）
-    s "(If I told the truth, I'd probably be killed…){#sp91_s1819_008}"
+    th "If I told the truth, I'd probably be killed…{#sp91_s1819_008}"
 
     # あ、いえ、自分の国の言葉で、可愛いってことです。
     voice "sp91_s1819_009"
@@ -4858,7 +4858,7 @@ label sp91_scene_1819:
 label sp91_scene_1820:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
     # うふふ。サイトにしてはまんざらでもないわね。いいわ、今日のところは許してあげる。
@@ -4892,7 +4892,7 @@ label sp91_scene_1820:
 label sp91_scene_1821:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ……え、遠慮します。
@@ -4929,7 +4929,7 @@ label sp91_scene_1821:
 label sp91_scene_1822:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # あ、愛と情熱って……。
@@ -4958,7 +4958,7 @@ label sp91_scene_1822:
 label sp91_scene_1823:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ……ギ、ギーシュみたいな感じでやればいいのかな？
@@ -4991,7 +4991,7 @@ label sp91_scene_1823:
 label sp91_scene_1824:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # と・に・か・く！まず、自分の気持ちを言葉にするの！
@@ -5068,28 +5068,28 @@ label sp91_scene_1824:
 label sp91_scene_1825:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1825_002"
-    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1825_002}"
+    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else."
 
     # あなたが望むなら、国も捨てよう。杖も捨てよう。
     voice "sp91_s1825_003"
-    s "If you wish it, I'll abandon my country. I'll cast away my wand, too.{#sp91_s1825_003}"
+    s "If you wish it, I'll abandon my country. I'll cast away my wand, too."
 
     # あなたと愛し合い、夢を見られるのなら、それでいい。
     voice "sp91_s1825_004"
-    s "If I can love you and dream, that's enough.{#sp91_s1825_004}"
+    s "If I can love you and dream, that's enough."
 
     # 荒海へとこぎだせる。大渦でも飛び込める。
     voice "sp91_s1825_005"
-    s "I can row out into the raging sea. I can leap into a great whirlpool.{#sp91_s1825_005}"
+    s "I can row out into the raging sea. I can leap into a great whirlpool."
 
     # あなたの瞳とぬくもりを信じられれば、何だってできるのです。
     voice "sp91_s1825_006"
-    s "If I can trust your eyes and your warmth, I can do anything.{#sp91_s1825_006}"
+    s "If I can trust your eyes and your warmth, I can do anything."
 
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
@@ -5123,28 +5123,28 @@ label sp91_scene_1825:
 label sp91_scene_1826:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1826_002"
-    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1826_002}"
+    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else."
 
     # あなたが望むなら、国も捨てよう。杖も捨てよう。
     voice "sp91_s1826_003"
-    s "If you wish it, I'll abandon my country. I'll cast away my wand, too.{#sp91_s1826_003}"
+    s "If you wish it, I'll abandon my country. I'll cast away my wand, too."
 
     # あなたと愛し合い、夢を見られるのなら、それでいい。
     voice "sp91_s1826_004"
-    s "If I can love you and dream, that's enough.{#sp91_s1826_004}"
+    s "If I can love you and dream, that's enough."
 
     # 荒海へとこぎだせる。大渦でも飛び込める。
     voice "sp91_s1826_005"
-    s "I can row out into the raging sea. I can leap into a great whirlpool.{#sp91_s1826_005}"
+    s "I can row out into the raging sea. I can leap into a great whirlpool."
 
     # あなたの瞳とぬくもりを信じられれば、何だってできるのです。
     voice "sp91_s1826_006"
-    s "If I can trust your eyes and your warmth, I can do anything.{#sp91_s1826_006}"
+    s "If I can trust your eyes and your warmth, I can do anything."
 
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
@@ -5182,24 +5182,24 @@ label sp91_scene_1826:
 label sp91_scene_1827:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1827_002"
-    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1827_002}"
+    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else."
 
     # あなたが望むなら、国も捨てよう。杖も捨てよう。
     voice "sp91_s1827_003"
-    s "If you wish it, I'll abandon my country. I'll cast away my wand, too.{#sp91_s1827_003}"
+    s "If you wish it, I'll abandon my country. I'll cast away my wand, too."
 
     # あなたと愛し合い、夢を見られるのなら、それでいい。
     voice "sp91_s1827_004"
-    s "If I can love you and dream, that's enough.{#sp91_s1827_004}"
+    s "If I can love you and dream, that's enough."
 
     # 荒海へとこぎだせる。大渦でも飛び込める。
     voice "sp91_s1827_005"
-    s "I can row out into the raging sea. I can leap into a great whirlpool.{#sp91_s1827_005}"
+    s "I can row out into the raging sea. I can leap into a great whirlpool."
 
     # あなたの瞳とぬくもりを信じられれば、俺は……何だってできる。
     voice "sp91_s1827_006"
@@ -5233,7 +5233,7 @@ label sp91_scene_1827:
 label sp91_scene_1828:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     stop sound
@@ -5249,7 +5249,7 @@ label sp91_scene_1828:
 label sp91_scene_1829:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # ……気にしています。たぶん……きっと……。
@@ -5280,7 +5280,7 @@ label sp91_scene_1829:
 label sp91_scene_1830:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # 気にしてる…かも？
@@ -5311,7 +5311,7 @@ label sp91_scene_1830:
 label sp91_scene_1831:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # そもそも、質問の内容が正直、よく分からねーよ。
@@ -5350,7 +5350,7 @@ label sp91_scene_1831:
 label sp91_scene_1832:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # ……サイト、あなたには愛とか情熱とか大切なものが足りないわ。
@@ -5438,7 +5438,7 @@ label sp91_scene_1832:
 label sp91_scene_1833:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # （頑張って情熱的に……って！そもそもどうすればいいんだよ！）
@@ -5510,7 +5510,7 @@ label sp91_scene_1833:
 label sp91_scene_1834:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # （とりあえず適当に……って、どんな感じにすればいいんだよ！）
@@ -5568,7 +5568,7 @@ label sp91_scene_1834:
 label sp91_scene_1835:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # （こ、こうなりゃヤケクソだ！）
@@ -5648,7 +5648,7 @@ label sp91_scene_1835:
 label sp91_scene_1836:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
     stop sound
@@ -5665,7 +5665,7 @@ label sp91_scene_1836:
 label sp91_scene_1837:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # ……カ、カップルがやるというあれ？端と端を咥えて。
@@ -5696,7 +5696,7 @@ label sp91_scene_1837:
 label sp91_scene_1838:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # ど、どうやって？
@@ -5721,7 +5721,7 @@ label sp91_scene_1838:
 label sp91_scene_1839:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # まさか……足で？
@@ -5751,7 +5751,7 @@ label sp91_scene_1839:
 label sp91_scene_1840:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay1     hide]
@@ -5811,7 +5811,7 @@ label sp91_scene_1840:
 label sp91_scene_1841:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg")
     # （……先手必勝！一気にルイズの側に攻め込んでやる！）
@@ -5824,7 +5824,7 @@ label sp91_scene_1841:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
-    th "────Snap.{#sp91_s1841_005}"
+    th "────Snap."
 
     # も、もうっ！いきなり何するのよっ！びっくりするじゃないっ！
     voice "sp91_s1841_006"
@@ -5842,7 +5842,7 @@ label sp91_scene_1841:
 label sp91_scene_1842:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg")
     # （焦るな。焦るなよ……俺っ……！待っていればチャンスは……）
@@ -5859,7 +5859,7 @@ label sp91_scene_1842:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
-    th "────Snap.{#sp91_s1842_006}"
+    th "────Snap.{#dupmerge_0025}"
 
     # （そんなっ！もうおしまいっ！？お、俺のドキドキを返せぇっ！）
     s "No way! It's over already!? G-Give me back my pounding heart!{#sp91_s1842_007}"
@@ -5880,7 +5880,7 @@ label sp91_scene_1842:
 label sp91_scene_1843:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg")
     # （ポッチーなぞはただの小道具！本丸はルイズの……）
@@ -5896,7 +5896,7 @@ label sp91_scene_1843:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
-    th "────Snap.{#sp91_s1843_006}"
+    th "────Snap."
 
     # いたたた……。
     voice "sp91_s1843_007"
@@ -5929,7 +5929,7 @@ label sp91_scene_1843:
 label sp91_scene_1844:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # べ、別に緊張なんてしてないんだから！
@@ -5949,7 +5949,7 @@ label sp91_scene_1844:
 label sp91_scene_1845:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # ２人が最後まで折らずに食べたら、どうなるんでしょう？
@@ -5980,7 +5980,7 @@ label sp91_scene_1845:
 label sp91_scene_1846:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # よ、よろこんで。
@@ -6011,7 +6011,7 @@ label sp91_scene_1846:
 label sp91_scene_1847:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # か、勘弁してください。
@@ -6046,7 +6046,7 @@ label sp91_scene_1847:
 label sp91_scene_1848:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay1     hide]
@@ -6064,13 +6064,13 @@ label sp91_scene_1848:
     l "…{#sp91_s1848_008}"
 
     # （ポッチー１本分の先にルイズがいる……）
-    s "(Louise is just one pocky stick away…){#sp91_s1848_009}"
+    th "Louise is just one pocky stick away…{#sp91_s1848_009}"
 
     # （息苦しいっていうか……）
-    s "(It's more like I can't breathe…){#sp91_s1848_010}"
+    th "It's more like I can't breathe…{#sp91_s1848_010}"
 
     # （ルイズが上気して……）
-    s "(Louise is flushing…){#sp91_s1848_011}"
+    th "Louise is flushing…{#sp91_s1848_011}"
 
 
     menu:
@@ -6086,7 +6086,7 @@ label sp91_scene_1848:
 label sp91_scene_1849:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg")
     # ……ルイズぅ……。
@@ -6100,7 +6100,7 @@ label sp91_scene_1849:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
-    th "────Snap.{#sp91_s1849_005}"
+    th "────Snap."
 
     # ……って。き、きゃあっ！え、ええと。ご、ごめんなさいっ！
     voice "sp91_s1849_006"
@@ -6124,18 +6124,18 @@ label sp91_scene_1849:
 label sp91_scene_1850:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg")
     # （こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）[VIBRATE vibrat
-    s "(If I finish this pocky stick… then right after that comes Louise's… W-What do I do!){#sp91_s1850_002}"
+    th "If I finish this pocky stick… then right after that comes Louise's… W-What do I do!{#sp91_s1850_002}"
 
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
-    th "────Snap.{#sp91_s1850_003}"
+    th "────Snap."
 
     # きっ、きゃあああぁぁっっ！！
     voice "sp91_s1850_004"
-    l "K-Kyaaaaah!!{#sp91_s1850_004}"
+    l "K-Kyaaaaah!!"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -6175,14 +6175,14 @@ label sp91_scene_1850:
 label sp91_scene_1851:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg")
     # （ポッチーはあと半分……その先には……る、ルイズの……が……）
-    s "(Half the pocky left… and beyond that is… L-Louise's…){#sp91_s1851_002}"
+    th "Half the pocky left… and beyond that is… L-Louise's…{#sp91_s1851_002}"
 
     # （こ、ここは思い切って一気に勝負に……）
-    s "(Here I should just take the plunge and settle it in one go…){#sp91_s1851_003}"
+    th "Here I should just take the plunge and settle it in one go…{#sp91_s1851_003}"
 
     # ……サ、サイトっ！
     voice "sp91_s1851_004"
@@ -6191,11 +6191,11 @@ label sp91_scene_1851:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
-    th "────Snap.{#sp91_s1851_006}"
+    th "────Snap."
 
     # きっ、きゃあああぁぁっっ！！
     voice "sp91_s1851_007"
-    l "K-Kyaaaaah!!{#sp91_s1851_007}"
+    l "K-Kyaaaaah!!"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -6230,7 +6230,7 @@ label sp91_scene_1851:
 label sp91_scene_1852:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     stop sound
@@ -6245,7 +6245,7 @@ label sp91_scene_1852:
 label sp91_scene_1853:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # ちょっと恥ずかしい気が……。
@@ -6261,10 +6261,10 @@ label sp91_scene_1853:
     s "I-It's nothing.{#sp91_s1853_004}"
 
     # （お、男がそういう甘ったるいことをするのにはちょっぴり勇気がいるんだよ！）
-    s "(Hey, it takes a little courage for a guy to do something so sweet!){#sp91_s1853_005}"
+    th "Hey, it takes a little courage for a guy to do something so sweet!{#sp91_s1853_005}"
 
     # （ま、まあ、いいよな。ここなら誰も見てないし……）
-    s "(W-Well, it's fine. Nobody can see us here…){#sp91_s1853_006}"
+    th "W-Well, it's fine. Nobody can see us here…{#sp91_s1853_006}"
 
     # ……。
     voice "sp91_s1853_007"
@@ -6286,7 +6286,7 @@ label sp91_scene_1853:
 label sp91_scene_1854:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # う、うまくいったときは？
@@ -6329,7 +6329,7 @@ label sp91_scene_1854:
 label sp91_scene_1855:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # い、いや、でも。そんな……まさか……。
@@ -6356,7 +6356,7 @@ label sp91_scene_1855:
 label sp91_scene_1856:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay19    hide]
@@ -6379,7 +6379,7 @@ label sp91_scene_1856:
     l "…{#sp91_s1856_010}"
 
     # （……うわわっ、間近でルイズと目が合っちゃった）
-    s "(…Eep, I locked eyes with Louise up close!){#sp91_s1856_011}"
+    th "…Eep, I locked eyes with Louise up close!{#sp91_s1856_011}"
 
     # ……め、目は閉じて！
     voice "sp91_s1856_012"
@@ -6414,16 +6414,16 @@ label sp91_scene_1856:
     l "…Crunch… crunch… crunch.{#sp91_s1856_020}"
 
     # （ぽ、ポッチーを食べる音がこんなに大きく感じるなんて……）
-    s "(The sound of eating the pocky feels so loud…){#sp91_s1856_021}"
+    th "The sound of eating the pocky feels so loud…{#sp91_s1856_021}"
 
     # （……ルイズの綺麗な髪がすぐそこで揺れてる気配まで）
-    s "(…I can even sense Louise's beautiful hair swaying right there.){#sp91_s1856_022}"
+    th "…I can even sense Louise's beautiful hair swaying right there.{#sp91_s1856_022}"
 
     # （あ、ルイズが震えてる……！）
-    s "(Ah, Louise is trembling…!){#sp91_s1856_023}"
+    th "Ah, Louise is trembling…!{#sp91_s1856_023}"
 
     # （……こ、ここは俺がリードして）
-    s "(…I should take the lead here.){#sp91_s1856_024}"
+    th "…I should take the lead here.{#sp91_s1856_024}"
 
 
     menu:
@@ -6439,15 +6439,15 @@ label sp91_scene_1856:
 label sp91_scene_1857:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+196, level=80]
     $ dissolve_fx("l_s_stick_4", type="cg")
     # （……どんな表情をしているんだろう？）
-    s "(…What kind of face is she making?){#sp91_s1857_002}"
+    th "…What kind of face is she making?{#sp91_s1857_002}"
 
     # （そ、そっと目を開いて……）[EVENT_CG event    image=+194, level=80]
     $ dissolve_fx("l_s_stick_2", type="cg")
-    s "(S-Slowly, I open my eyes…){#sp91_s1857_003}"
+    th "S-Slowly, I open my eyes…{#sp91_s1857_003}"
 
     # うわっ！
     voice "sp91_s1857_004"
@@ -6517,7 +6517,7 @@ label sp91_scene_1857:
 label sp91_scene_1858:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+196, level=80]
     $ dissolve_fx("l_s_stick_4", type="cg")
     # ……。
@@ -6529,10 +6529,10 @@ label sp91_scene_1858:
     l "…{#sp91_s1858_003}"
 
     # （……くっ、とまっちまった！）
-    s "(…Gah, I froze!){#sp91_s1858_004}"
+    th "…Gah, I froze!{#sp91_s1858_004}"
 
     # （ここは残りを一息にっ！）[SPRITE   lay1     hide][SPRITE   lay5    
-    s "(Here, finish the rest in one go!){#sp91_s1858_005}"
+    th "Here, finish the rest in one go!{#sp91_s1858_005}"
 
     # ……ダ、ダメっ！もう限界っ！耐えられないっ！
     voice "sp91_s1858_006"
@@ -6567,11 +6567,11 @@ label sp91_scene_1858:
 label sp91_scene_1859:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+196, level=80]
     $ dissolve_fx("l_s_stick_4", type="cg")
     # （……駄目だ、ここはルイズの純潔を守るために俺が身を引こう……）
-    s "(…No good. Here I should pull back to protect Louise's purity…){#sp91_s1859_002}"
+    th "…No good. Here I should pull back to protect Louise's purity…{#sp91_s1859_002}"
 
     # な、何ひっぱってるのよ！
     voice "sp91_s1859_003"
@@ -6582,7 +6582,7 @@ label sp91_scene_1859:
     s "S-Sorry. How about this?{#sp91_s1859_004}"
 
     # （さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）[SPRITE   lay1     hide]
-    s "(Pulling back would be rude, I guess… Let me lean in a little…){#sp91_s1859_005}"
+    th "Pulling back would be rude, I guess… Let me lean in a little…{#sp91_s1859_005}"
 
     # きっ、きゃあああぁぁっっ！！近すぎー！
     voice "sp91_s1859_006"
@@ -6621,14 +6621,14 @@ label sp91_scene_1859:
 label sp91_scene_1860:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # （そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）[SE       se1      stop=1
-    s "(If it's that embarrassing… you shouldn't have done it in the first place.){#sp91_s1860_004}"
+    th "If it's that embarrassing… you shouldn't have done it in the first place.{#sp91_s1860_004}"
 
 
     return

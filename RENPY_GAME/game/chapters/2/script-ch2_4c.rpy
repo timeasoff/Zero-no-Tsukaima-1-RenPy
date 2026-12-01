@@ -53,7 +53,7 @@ label yard_ch2_4:
 
     $ show_sprites(("k 1 happy", "s 4 sad"))
     voice "ch2.5_s_055"
-    s "Look..."
+    s "Look…"
 
     menu:
         "I'd worry about anyone.{#ch2.5_m1266a}":
@@ -63,7 +63,7 @@ label yard_ch2_4:
             s "I'd worry about anyone."
 
             voice "ch2.5_k_005"
-            k "Oh my, what a shame. I'd just hoped you'd worry about me alone..."
+            k "Oh my, what a shame. I'd just hoped you'd worry about me alone…"
 
             voice "ch2.5_s_057"
             s "Like I could. At the very least, if it's people I know, anyone would worry."
@@ -96,7 +96,7 @@ label yard_ch2_4:
 
             $ show_sprites(("k 1 shy", "s 2 angry"))
             voice "ch2.5_k_009"
-            k "I never let my guard down. A fight can happen anytime. ...But I'm happy about your honest feelings, Darling."
+            k "I never let my guard down. A fight can happen anytime. …But I'm happy about your honest feelings, Darling."
 
             $ update_sympathy(10, char_key="kirche")
 
@@ -136,7 +136,7 @@ label yard_ch2_4:
             k "It's fine. Just be careful from now on."
 
             voice "ch2.5_s_065"
-            s "Yes.{#ch2.5_s9520}"
+            s "Yes."
 
     # ==== SCENE 1270 ====
     $ show_sprites(("k 1", "s 2"))
@@ -170,10 +170,10 @@ label classroom_ch2_4:
     $ fade_fx("classroom_evening", new_music="t8", sprites=("s 2",))
 
     voice "ch2.5_s_069"
-    s "Looks like there's no particular damage here. ...Hey, Tabitha's here."
+    s "Looks like there's no particular damage here. …Hey, Tabitha's here."
 
     $ show_sprites(("t 1", "s 4 sad"))
-    t "……。{#ch2.5_t1271}"
+    t "……。"
 
     $ update_sympathy(30, char_key="tabitha")
 
@@ -183,28 +183,28 @@ label classroom_ch2_4:
     s "Hey, Tabitha. Was the classroom all right?"
 
     voice "ch2.5_t_001"
-    t "...All right?"
+    t "…All right?"
 
     voice "ch2.5_s_071"
     s "The explosion just now. There was a huge noise outside, right?"
 
     voice "ch2.5_t_002"
-    t "...Mm-hm."
+    t "…Mm-hm."
 
     voice "ch2.5_s_072"
     s "Tabitha, were you okay?"
 
     voice "ch2.5_t_003"
-    t "...Yes. Why?"
+    t "…Yes. Why?"
 
     voice "ch2.5_s_073"
-    s "Why do you ask...?"
+    s "Why do you ask…?"
 
     voice "ch2.5_t_004"
-    t "...Why do you ask that?"
+    t "…Why do you ask that?"
 
     voice "ch2.5_s_074"
-    s "Because..."
+    s "Because…"
 
     menu:
         "I was worried about Tabitha.{#ch2.5_m1271a}":
@@ -214,43 +214,43 @@ label classroom_ch2_4:
             s "Because I was worried about Tabitha."
 
             voice "ch2.5_t_005"
-            t "...I see.{#ch2.5_t15421}"
+            t "…I see.{#ch2.5_t15421}"
 
             $ update_sympathy(15, char_key="tabitha")
             $ tndl(-30)
 
             $ show_sprites(("t 1", "s 4 sad"))
             voice "ch2.5_s_076"
-            s "...Yeah.{#ch2.5_s9531}"
+            s "…Yeah."
 
-            th "Being ignored this skillfully is honestly kind of refreshing..."
+            th "Being ignored this skillfully is honestly kind of refreshing…"
 
             voice "ch2.5_t_006"
-            t "...Why?"
+            t "…Why?"
 
             voice "ch2.5_s_077"
             s "Huh?{#ch2.5_s9532}"
 
-            t "……。{#ch2.5_t1272a}"
+            t "……。"
 
-            th "Um... I'm not imagining things, right?"
+            th "Um… I'm not imagining things, right?"
 
             $ show_sprites(("t 1", "s 2"))
             voice "ch2.5_s_078"
-            s "You ask why... I guess because I was curious."
+            s "You ask why… I guess because I was curious."
 
             voice "ch2.5_t_007"
-            t "...I see.{#ch2.5_t15423}"
+            t "…I see.{#ch2.5_t15423}"
 
             voice "ch2.5_s_079"
             s "Yeah.{#ch2.5_s9534}"
 
-            t "……。{#ch2.5_t1272b}"
+            t "……。"
 
             $ show_sprites(("t 1", "s 4 sad"))
-            th "Um, um... I have no idea how I'm supposed to react!"
+            th "Um, um… I have no idea how I'm supposed to react!"
 
-            th "Doesn't seem like she hates me, but..."
+            th "Doesn't seem like she hates me, but…"
 
         "I was worried about everyone in the classroom.{#ch2.5_m1271b}":
             # ==== SCENE 1273 ====
@@ -259,15 +259,15 @@ label classroom_ch2_4:
             s "Because I was worried about everyone in the classroom."
 
             voice "ch2.5_t_008"
-            t "...Everyone's fine."
+            t "…Everyone's fine."
 
             voice "ch2.5_s_081"
-            s "Ah... right.{#ch2.5_s9536}"
+            s "Ah… right.{#ch2.5_s9536}"
 
             voice "ch2.5_s_082"
-            s "……。{#ch2.5_s1273}"
+            s "……。"
 
-            t "……。{#ch2.5_t1273}"
+            t "……。"
 
             $ show_sprites(("t 1", "s 4 sad"))
             th "Ugh, I can't keep the silence going."
@@ -279,7 +279,7 @@ label classroom_ch2_4:
             s "No particular reason."
 
             voice "ch2.5_t_009"
-            t "...I see.{#ch2.5_t15425}"
+            t "…I see.{#ch2.5_t15425}"
 
             $ update_sympathy(-15, char_key="tabitha")
             $ tndl(30)
@@ -287,17 +287,17 @@ label classroom_ch2_4:
             voice "ch2.5_s_084"
             s "U-um."
 
-            t "……。{#ch2.5_t1274}"
+            t "……。"
 
             voice "ch2.5_s_085"
-            s "……。{#ch2.5_s1274}"
+            s "……。"
 
             voice "ch2.5_t_010"
-            t "...What?{#ch2.5_t15426}"
+            t "…What?{#ch2.5_t15426}"
 
             $ show_sprites(("t 1", "s 4 sad"))
             voice "ch2.5_s_086"
-            s "N-no, nothing in particular... nothing."
+            s "N-no, nothing in particular… nothing."
 
             th "Don't know why, but maybe she's in a bad mood. Or maybe I'm interrupting her reading."
 
@@ -306,14 +306,14 @@ label classroom_ch2_4:
 
     # ==== SCENE 1275 ====
     voice "ch2.5_t_011"
-    t "...So, what are you doing?"
+    t "…So, what are you doing?"
 
     $ show_sprites(("t 1", "s 4"))
     voice "ch2.5_s_088"
     s "Huh? Ah, um, I'm patrolling the academy."
 
     voice "ch2.5_t_012"
-    t "...I see. Do your best."
+    t "…I see. Do your best."
 
     voice "ch2.5_s_089"
     s "R-right.{#ch2.5_s9544}"
@@ -328,7 +328,7 @@ label classroom_ch2_4:
 
     $ show_sprites(("d 1", "s 4 happy"))
     voice "ch2.5_s_091"
-    s "...I believe in Tabitha."
+    s "…I believe in Tabitha."
 
     $ show_sprites(("d 1 sad", "s 4 happy"))
     voice "ch2.5_d_006"
@@ -336,10 +336,10 @@ label classroom_ch2_4:
 
     $ show_sprites(("d 1 sad", "s 4 sad"))
     voice "ch2.5_s_092"
-    s "……。{#ch2.5_s1275}"
+    s "……。"
 
     voice "ch2.5_d_007"
-    d "……。{#ch2.5_d1275}"
+    d "……。"
 
     $ show_sprites(("d 1 sad", "s 2"))
     voice "ch2.5_s_093"
@@ -383,19 +383,19 @@ label l_room_ch2_4:
     ha "An explosion!?"
 
     voice "ch2.5_s_098"
-    s "Yeah. ...Those guys who came after you yesterday — they snuck into the academy."
+    s "Yeah. …Those guys who came after you yesterday — they snuck into the academy."
 
     voice "ch2.5_ha_006"
-    ha "I-see... so that's what it was."
+    ha "I-see… so that's what it was."
 
     voice "ch2.5_s_099"
-    s "We managed to drive them off, but... they might come back, so I was patrolling the academy."
+    s "We managed to drive them off, but… they might come back, so I was patrolling the academy."
 
     voice "ch2.5_ha_007"
-    ha "Ah... yes, I understand. Hiraga-kun, is there anything I should be careful about...?"
+    ha "Ah… yes, I understand. Hiraga-kun, is there anything I should be careful about…?"
 
     voice "ch2.5_s_100"
-    s "Let's see..."
+    s "Let's see…{#ellip_009_a}"
 
     menu:
         "At least I'm glad you're safe, Haruna.{#ch2.5_m1276a}":
@@ -414,13 +414,13 @@ label l_room_ch2_4:
             s "Those guys were after you, weren't they? I thought it'd be terrible if you were found."
 
             voice "ch2.5_ha_009"
-            ha "Hiraga-kun... you were worried about me."
+            ha "Hiraga-kun… you were worried about me."
 
             voice "ch2.5_s_103"
             s "Of course I was. That goes without saying, right?"
 
             voice "ch2.5_ha_010"
-            ha "...Thank you."
+            ha "…Thank you."
 
             $ dissolve_fx("ha_sick_3", type="cg")
 
@@ -433,11 +433,11 @@ label l_room_ch2_4:
             ha "Yes, I'll be careful. Siesta-san warned me too that I mustn't be seen by the academy's people."
 
             voice "ch2.5_s_105"
-            s "That's good, but... everyone here uses magic, so you can't judge by appearances."
+            s "That's good, but… everyone here uses magic, so you can't judge by appearances."
 
             $ dissolve_fx("ha_sick_2", type="cg")
             voice "ch2.5_ha_012"
-            ha "Yes... I'll be careful."
+            ha "Yes… I'll be careful."
 
             $ dissolve_fx("ha_sick_3", type="cg")
 
@@ -453,24 +453,24 @@ label l_room_ch2_4:
             s "Good, then you'll be fine."
 
             voice "ch2.5_s_108"
-            s "It's just... the girls around me tend to be the charge-ahead type, so... I've started to worry."
+            s "It's just… the girls around me tend to be the charge-ahead type, so… I've started to worry."
 
             voice "ch2.5_ha_014"
-            ha "Hiraga-kun... do you date that many girls?"
+            ha "Hiraga-kun… do you date that many girls?"
 
             $ update_sympathy(-10, char_key="haruna")
 
             voice "ch2.5_s_109"
-            s "N-no... I'm not dating anyone. Louise mostly just treats me as her familiar anyway."
+            s "N-no… I'm not dating anyone. Louise mostly just treats me as her familiar anyway."
 
             voice "ch2.5_ha_015"
-            ha "But... you seem to be on good terms with all sorts of girls..."
+            ha "But… you seem to be on good terms with all sorts of girls…"
 
             voice "ch2.5_s_110"
-            s "I-is that so...? Hahahaha."
+            s "I-is that so…? Hahahaha."
 
             voice "ch2.5_ha_016"
-            ha "Hm..."
+            ha "Hm…"
 
     # ==== SCENE 1280 ====
     voice "ch2.5_s_111"
@@ -486,7 +486,7 @@ label l_room_ch2_4:
     ha "You be careful too, Hiraga-kun."
 
     voice "ch2.5_s_113"
-    s "Yeah.{#ch2.5_s9568}"
+    s "Yeah."
 
     play sound open_door
 

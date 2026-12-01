@@ -11,7 +11,7 @@ label ch26_4b_scene_967:
     $ dissolve_fx("t_sick_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # タバサ：……ん。  [voice 15724]
     voice "ch26_4b_t_001"
     t "……Mm.{#ch26_4b_t_001}"
@@ -24,7 +24,7 @@ label ch26_4b_scene_967:
 
     # タバサ：おはよう。  [voice 15725]
     voice "ch26_4b_t_002"
-    t "Good morning.{#ch26_4b_t_002}"
+    t "Good morning."
 
     # キュルケ：体の具合はどう？  [voice 3546]
     voice "ch26_4b_k_002"
@@ -51,7 +51,7 @@ label ch26_4b_scene_967:
     t "Yeah.{#ch26_4b_t_005}"
 
     # タバサ：……。
-    t "……{#ch26_4b_t_006}"
+    t "……"
 
     # キュルケ：どうしたの？  [voice 3549]
     voice "ch26_4b_k_005"
@@ -74,7 +74,7 @@ label ch26_4b_scene_967:
     k "Well, I understand, but…… But it's better that you think about it yourself.{#ch26_4b_k_007}"
 
     # タバサ：……。
-    t "……{#ch26_4b_t_009}"
+    t "…{#dupmerge_0017}"
 
     # キュルケ：それにしても、あたしったら間の悪いこと
     voice "ch26_4b_k_008"
@@ -93,7 +93,7 @@ label ch26_4b_scene_967:
     k "Even though darling had been nursing you this whole time……{#ch26_4b_k_010}"
 
     # タバサ：……。
-    t "……{#ch26_4b_t_011}"
+    t "…{#dupmerge_0018}"
 
     # キュルケ：あはは、そんなに怒らないでよ。  [voice 3555]
     voice "ch26_4b_k_011"
@@ -113,7 +113,7 @@ label ch26_4b_scene_967:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     play sound sfx_0057
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あっ、タバサ！？
@@ -123,7 +123,7 @@ label ch26_4b_scene_967:
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+618, level=160, dir=1C]
     # タバサ：……。
-    t "……{#ch26_4b_t_012}"
+    t "…{#dupmerge_0019}"
 
     # サイト：良かったぁ……。
     voice "ch26_4b_s_002"
@@ -167,7 +167,7 @@ label ch26_4b_scene_967:
 
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # タバサ：……。
-    t "……{#ch26_4b_t_016}"
+    t "……"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：あっ……。
@@ -175,10 +175,10 @@ label ch26_4b_scene_967:
     s "Ah…… Hey, what's wrong? Suddenly grabbing my hand and……{#ch26_4b_s_008}"
 
     # タバサ：……。
-    t "……{#ch26_4b_t_017}"
+    t "……"
 
     # サイト：（えーっと、どうしよう……？）
-    s "(Um, what should I do……?){#ch26_4b_s_009}"
+    th "Um, what should I do……?{#ch26_4b_s_009}"
 
     menu:
         "Let's stay quiet just like this.{#ch26_4b_c_967_1}":
@@ -193,16 +193,16 @@ label ch26_4b_scene_968:
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（まあいいや、黙ってこのままでいよう）
-    s "(Well, fine. Let's just stay quiet like this.){#ch26_4b_s_010}"
+    th "Well, fine. Let's just stay quiet like this.{#ch26_4b_s_010}"
 
     # [LAYER    lay0     image=+616, level=160, dir=1C]
     # タバサ：……。
-    t "……{#ch26_4b_t_018}"
+    t "……"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
@@ -218,15 +218,15 @@ label ch26_4b_scene_969:
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ひょっとして、これは……）
-    s "(Could this be……?){#ch26_4b_s_011}"
+    th "Could this be……?{#ch26_4b_s_011}"
 
     # サイト：（タバサからのある種のメッセージ！？
-    s "(Some kind of message from Tabitha!? And what's more, it's like…… between a man and a woman…!!){#ch26_4b_s_012}"
+    th "Some kind of message from Tabitha!? And what's more, it's like…… between a man and a woman…!!{#ch26_4b_s_012}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
@@ -271,12 +271,12 @@ label ch26_4b_scene_970:
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちゃんと話の続きをしなくちゃ……）
-    s "(I have to properly continue the conversation……){#ch26_4b_s_016}"
+    th "I have to properly continue the conversation……{#ch26_4b_s_016}"
 
     # サイト：で、春奈のことなんだけど……。  [voice 12706]
     voice "ch26_4b_s_017"
@@ -284,7 +284,7 @@ label ch26_4b_scene_970:
 
     # [LAYER    lay0     image=+616, level=160, dir=1C]
     # タバサ：……。
-    t "……{#ch26_4b_t_019}"
+    t "……"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
@@ -300,7 +300,7 @@ label ch26_4b_scene_970:
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+616, level=160, dir=1C]
     # タバサ：……。
-    t "……{#ch26_4b_t_020}"
+    t "……"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
@@ -314,11 +314,11 @@ label ch26_4b_scene_970:
 label ch26_4b_scene_971:
 
     # [BGM      bgm      play=+9]
-    play music t8 fadein 1.0
+    $ play_bgm("t8", fadein=1.0)
     # [EVENT_CG event    image=+240, level=80]
     $ dissolve_fx("t_sick", type="cg")
     # タバサ：……。
-    t "……{#ch26_4b_t_021}"
+    t "……"
 
     # サイト：あ、あれ？  [voice 12708]
     voice "ch26_4b_s_019"

@@ -19,7 +19,7 @@ label ch15_3_scene_643:
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [LAYER    lay0     hide]
@@ -58,7 +58,7 @@ label ch15_3_scene_644:
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [LAYER    lay0     hide]
@@ -90,7 +90,7 @@ label ch15_3_scene_645:
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [LAYER    lay0     hide]
@@ -123,7 +123,7 @@ label ch15_3_scene_646:
     # [SPRITE   lay1     image=+335, level=153, dir=2A]
     # [SPRITE   lay19    image=+942, level=147, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     hide]
@@ -230,7 +230,7 @@ label ch15_3_scene_647:
     # [SPRITE   lay5     image=+434, level=154, dir=2B]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
 
@@ -247,13 +247,13 @@ label ch15_3_scene_648:
     # [SPRITE   lay5     image=+434, level=154, dir=2B]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # キュルケ：にがいおくすり……いや。  [voice 3785]
     voice "ch15_k_023"
-    k "Bitter medicine… no.{#ch15_k_023}"
+    k "Bitter medicine… no."
 
     # [SPRITE   lay5     image=+440, level=154, dir=2B]
     # サイト：なあ、キュルケ。
@@ -295,13 +295,13 @@ label ch15_3_scene_649:
     # [SPRITE   lay5     image=+434, level=154, dir=2B]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # キュルケ：にがいおくすり……いや。  [voice 3788]
     voice "ch15_k_026"
-    k "Bitter medicine… no.{#ch15_k_026}"
+    k "Bitter medicine… no."
 
     # [SPRITE   lay5     image=+440, level=154, dir=2B]
     # サイト：ど、どうしたら
@@ -352,7 +352,7 @@ label ch15_3_scene_650:
     # [SPRITE   lay5     image=+434, level=154, dir=2B]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+405, level=154, dir=1B]
@@ -378,7 +378,7 @@ label ch15_3_scene_651:
     # [SPRITE   lay5     image=+405, level=154, dir=1B]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     hide]
@@ -403,7 +403,7 @@ label ch15_3_scene_651:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+14]
-    play music t13 fadein 1.0
+    $ play_bgm("t13", fadein=1.0)
     # ルイズ：あ、ああああああっ！  [voice 7122]
     voice "ch15_l_074"
     l "A-Aaaaaah!{#ch15_l_074}"
@@ -443,7 +443,7 @@ label ch15_3_scene_651:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay6     image=+676, level=151, dir=1A]
     # キュルケ：ひくっ！
     voice "ch15_k_032"
@@ -457,7 +457,7 @@ label ch15_3_scene_652:
     # [SPRITE   lay5     image=+434, level=154, dir=2B]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     hide]
@@ -523,7 +523,7 @@ label ch15_3_scene_653:
     # [SPRITE   lay5     image=+405, level=154, dir=1B]
     # [SPRITE   lay6     image=+676, level=151, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     hide]
@@ -611,7 +611,7 @@ label ch15_3_scene_653:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # 味方Ａ：ルイズ・フランソワーズ殿に緊急連絡！
     voice "ch15_soldier_009"
     soldier "Urgent message for Louise Francoise! Reconquista warships have entered Tristain's defense zone!{#ch15_soldier_009}"

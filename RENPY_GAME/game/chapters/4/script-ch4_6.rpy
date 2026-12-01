@@ -74,7 +74,7 @@ label ch4_6:
     s "I thought she'd run off over this way, though."
     # JA[11558]: こっちの方に走り去ったと思ったんだけどなぁ。
     stop music fadeout 1.0
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     voice "ch4.6_ak_001"
     unk_ak "Hahaha… Seriously, I can't help but admire how dedicated you two are to your work."
     # JA[57]: ははははっ……。 / まったく、君達の仕事熱心さには / 頭がさがるよ。
@@ -245,7 +245,7 @@ label ch4_6:
     # [BG +89 → sky_evening]
     $ fade_fx("sky_evening")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    th "….\n….\n….{#ch4.6_th_001}"
+    th "….\n….\n…."
     # JA: ………。 / ……。 / …。
     th "In the end, we missed catching the Bomb User by just one step.{#ch4.6_th_002}"
     # JA: （結局、あと一歩の所で俺達は、 / 　爆弾使いを捕まえることができなかった）
@@ -521,7 +521,7 @@ label ch4_6:
     # [lay5 +440 → s 4 sad]
     $ show_sprites(("l 3", "s 4 sad"))
     voice "ch4.6_s_024"
-    s "….{#ch4.6_v11580}"
+    s "…."
     # JA[11580]: ……。
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 4 sad"))
@@ -740,7 +740,7 @@ label date_louise_ch4_6:
     l "…The magic of the Void."
     # JA[4714]: ……虚無の魔法。
     voice "ch4.6_s_033"
-    s "….{#ch4.6_v8551}"
+    s "…."
     # JA[8551]: ……。
     voice "ch4.6_l_033"
     l "A power too great for human hands."
@@ -759,7 +759,7 @@ label date_louise_ch4_6:
     l "I thought that if I could learn even a little something new, it would be worth reading… but I understand absolutely nothing."
     # JA[4718]: なにか、新しいことが少しでも分かるなら、 / と思って読んでたんだけど……。 / でも、ぜ～んぜん、分かんない。
     voice "ch4.6_s_034"
-    s "….{#ch4.6_v8552}"
+    s "…."
     # JA[8552]: ……。
 
     # ---- 【選択肢】 ----
@@ -767,7 +767,7 @@ label date_louise_ch4_6:
         "She really is hardworking, isn't she?":
             # JA: ルイズは努力家なんだな
             # ==== SCENE 1085 ====
-            play music t5 fadein 1.0
+            $ play_bgm("t5", fadein=1.0)
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg")
             voice "ch4.6_s_035"
@@ -790,15 +790,15 @@ label date_louise_ch4_6:
             $ update_sympathy(10, char_key="louise")
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg")
-        "Why not try doing it without relying on books?{#ch4.6_c1086}":
+        "Why not try doing it without relying on books?":
             # JA: 本に頼らないってどうだ？
             # ==== SCENE 1086 ====
-            play music t5 fadein 1.0
+            $ play_bgm("t5", fadein=1.0)
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg")
             # [lay5 hide]
             voice "ch4.6_s_038"
-            s "Why not try doing it without relying on books?{#ch4.6_v8556}"
+            s "Why not try doing it without relying on books?"
             # JA[8556]: 本に頼らないってどうだ？
             # [EVENT_CG +203 → l_read_3]
             $ fade_fx("l_read_3", type="cg")
@@ -817,12 +817,12 @@ label date_louise_ch4_6:
             l "—maybe only someone who is being lured to the Void."
             # JA[4724]: ただ、虚無にほんろうされてる / だけかもしれないわ。
             voice "ch4.6_s_039"
-            s "….{#ch4.6_v8557}"
+            s "…."
             # JA[8557]: ……。
         "Why not ask Tabitha about it?":
             # JA: タバサに聞いてみるのは？
             # ==== SCENE 1087 ====
-            play music t5 fadein 1.0
+            $ play_bgm("t5", fadein=1.0)
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg")
             voice "ch4.6_s_040"
@@ -844,7 +844,7 @@ label date_louise_ch4_6:
             # JA[4726]: それはそうでしょうけど、まぁいいわ。 / 魔法学院に帰ったら、一度相談にのってもらう / ことにする。
 
     # ==== SCENE 1088 (переход после вариантов) ====
-    play music t5 fadein 1.0
+    $ play_bgm("t5", fadein=1.0)
     # [EVENT_CG +202 → l_read_2]
     $ fade_fx("l_read_2", type="cg")
     voice "ch4.6_s_042"
@@ -878,7 +878,7 @@ label date_louise_ch4_6:
     # [lay5 +390 → s 1]
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch4.6_l_047"
-    l "….{#ch4.6_v4729}"
+    l "…."
     # JA[4729]: ……。
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 1"))
@@ -992,7 +992,7 @@ label date_siesta_ch4_6:
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("si 6 sad", "s 5 sad"))
     voice "ch4.6_s_051"
-    s "….{#ch4.6_v8569}"
+    s "…."
     # JA[8569]: ……。
     # [lay2 +548 → si 6 angry]
     $ show_sprites(("si 6 angry", "s 5 sad"))
@@ -1025,7 +1025,7 @@ label date_siesta_ch4_6:
     # [lay5 +445 → s 6]
     $ show_sprites(("si 6", "s 6"))
     voice "ch4.6_s_053"
-    s "D-do you think so?{#ch4.6_v8571}"
+    s "D-do you think so?"
     # JA[8571]: そ、そうかな？
     # [lay2 +546 → si 6 happy]
     $ show_sprites(("si 6 happy", "s 6"))
@@ -1044,7 +1044,7 @@ label date_siesta_ch4_6:
             # ==== SCENE 1090 ====
             # [lay2 +546 → si 6 happy]
             # [lay5 +418 → s 5 sad]
-            play music t6 fadein 1.0
+            $ play_bgm("t6", fadein=1.0)
             # [BG +70 → royal_room_night]
             $ fade_fx("royal_room_night")
             # [lay5 +412 → s 5]
@@ -1077,7 +1077,7 @@ label date_siesta_ch4_6:
             $ show_sprites(("si 6 happy", "s 5 happy"))
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
-            play music t6 fadein 1.0
+            $ play_bgm("t6", fadein=1.0)
             # [BG +70 → royal_room_night]
             $ fade_fx("royal_room_night")
             # [lay5 +412 → s 5]
@@ -1108,7 +1108,7 @@ label date_siesta_ch4_6:
             $ show_sprites(("si 6 happy", "s 6 sad"))
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
-            play music t6 fadein 1.0
+            $ play_bgm("t6", fadein=1.0)
             # [BG +70 → royal_room_night]
             $ fade_fx("royal_room_night")
             # [lay5 +412 → s 5]
@@ -1127,7 +1127,7 @@ label date_siesta_ch4_6:
     # [lay2 +550 → si 6 sad]
     # [lay5 +414 → s 5 happy]
     $ show_sprites(("si 6 sad", "s 5 happy"))
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # [BG +70 → royal_room_night]
     $ fade_fx("royal_room_night")
     # [lay5 +445 → s 6]
@@ -1290,7 +1290,7 @@ label date_haruna_ch4_6:
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("ha 3 sad", "s 5 sad"))
     voice "ch4.6_s_073"
-    s "….{#ch4.6_v8591}"
+    s "…."
     # JA[8591]: ……。
     # [lay5 +445 → s 6]
     $ show_sprites(("ha 3 sad", "s 6"))
@@ -1323,7 +1323,7 @@ label date_haruna_ch4_6:
             # ==== SCENE 1095 ====
             # [lay7 +973 → ha 3]
             # [lay5 +445 → s 6]
-            play music t10 fadein 1.0
+            $ play_bgm("t10", fadein=1.0)
             # [BG +70 → royal_room_night]
             $ fade_fx("royal_room_night")
             # [lay5 +414 → s 5 happy]
@@ -1358,7 +1358,7 @@ label date_haruna_ch4_6:
             $ show_sprites(("ha 3", "s 6 happy"))
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
-            play music t10 fadein 1.0
+            $ play_bgm("t10", fadein=1.0)
             # [BG +70 → royal_room_night]
             $ fade_fx("royal_room_night")
             # [lay5 +412 → s 5]
@@ -1393,7 +1393,7 @@ label date_haruna_ch4_6:
             # [lay7 +973 → ha 3]
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
-            play music t10 fadein 1.0
+            $ play_bgm("t10", fadein=1.0)
             # [BG +70 → royal_room_night]
             $ fade_fx("royal_room_night")
             # [lay5 +451 → s 6 sad]
@@ -1420,7 +1420,7 @@ label date_haruna_ch4_6:
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
             voice "ch4.6_s_085"
-            s "D-do you think so?{#ch4.6_v8603}"
+            s "D-do you think so?"
             # JA[8603]: そ、そうかな？
 
     # ==== SCENE 1098 (переход после вариантов) ====
@@ -1428,7 +1428,7 @@ label date_haruna_ch4_6:
     $ show_sprites(("ha 3 happy", "s 6"))
     # [lay5 +447 → s 6 happy]
     $ show_sprites(("ha 3 happy", "s 6 happy"))
-    play music t10 fadein 1.0
+    $ play_bgm("t10", fadein=1.0)
     # [BG +70 → royal_room_night]
     $ fade_fx("royal_room_night")
     # [lay7 +973 → ha 3]
@@ -1513,7 +1513,7 @@ label date_henrietta_ch4_6:
     # [lay19 hide]
     $ show_sprites(None)
     stop music fadeout 1.0
-    play music t9 fadein 1.0
+    $ play_bgm("t9", fadein=1.0)
     voice "ch4.6_h_008"
     unk_h "Oh…? That voice…"
     # JA[321]: あら……その声はっ……。
@@ -1590,7 +1590,7 @@ label date_henrietta_ch4_6:
     # [BG +90 → sky_night]
     $ fade_fx("sky_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    th "….\n….\n….{#ch4.6_th_018}"
+    th "….\n….\n…."
     # JA: ………。 / ……。 / …。
     # [BG hide]
     $ fade_fx("black")
@@ -1682,7 +1682,7 @@ label date_henrietta_ch4_6:
             # ==== SCENE 1100 ====
             # [lay8 +786 → h 2]
             # [lay5 +418 → s 5 sad]
-            play music t9 fadein 1.0
+            $ play_bgm("t9", fadein=1.0)
             # [BG +64 → royal_hallway_night]
             $ fade_fx("royal_hallway_night")
             # [lay5 +451 → s 6 sad]
@@ -1717,7 +1717,7 @@ label date_henrietta_ch4_6:
             # [lay8 +786 → h 2]
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
-            play music t9 fadein 1.0
+            $ play_bgm("t9", fadein=1.0)
             # [BG +64 → royal_hallway_night]
             $ fade_fx("royal_hallway_night")
             # [lay5 +412 → s 5]
@@ -1752,7 +1752,7 @@ label date_henrietta_ch4_6:
             $ show_sprites(("h 2", "s 6 sad"))
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
-            play music t9 fadein 1.0
+            $ play_bgm("t9", fadein=1.0)
             # [BG +64 → royal_hallway_night]
             $ fade_fx("royal_hallway_night")
             # [lay5 +451 → s 6 sad]
@@ -1772,7 +1772,7 @@ label date_henrietta_ch4_6:
             # [lay8 +792 → h 2 sad]
             $ show_sprites(("h 2 sad", "s 5"))
             voice "ch4.6_h_030"
-            h "….{#ch4.6_v343}"
+            h "…."
             # JA[343]: ……。
             $ update_sympathy(-30, char_key="henrietta")
             # [lay5 +418 → s 5 sad]
@@ -1799,7 +1799,7 @@ label date_henrietta_ch4_6:
     # ==== SCENE 1103 (переход после вариантов) ====
     # [lay8 +786 → h 2]
     # [lay5 +451 → s 6 sad]
-    play music t9 fadein 1.0
+    $ play_bgm("t9", fadein=1.0)
     # [BG +64 → royal_hallway_night]
     $ fade_fx("royal_hallway_night")
     # [lay8 +786 → h 2]

@@ -16,7 +16,7 @@ label ch11_3_scene_478:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # ルイズ：……行っちゃったわね。  [voice 7172]
     voice "ch11_l_014"
     l "She's gone, isn't she.{#ch11_l_014}"
@@ -107,7 +107,7 @@ label ch11_3_scene_479:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # サイト：（なにか変だな？）
@@ -155,7 +155,7 @@ label ch11_3_scene_480:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -194,7 +194,7 @@ label ch11_3_scene_481:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -232,7 +232,7 @@ label ch11_3_scene_481:
 label ch11_3_scene_482:
 
     # [BGM      bgm      play=+29]
-    play music t28 fadein 1.0
+    $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -270,7 +270,7 @@ label ch11_3_scene_483:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [BGM      bgm      play=+23]
-    play music t22 fadein 1.0
+    $ play_bgm("t22", fadein=1.0)
     # ハルナ：劇場を出てからまだほとんどたってないのに。
     voice "ch11_ha_033"
     ha "It's barely been any time since we left the theater. / And yet it feels so nostalgic—am I imagining it?{#ch11_ha_033}"
@@ -409,25 +409,25 @@ label ch11_3_scene_483:
     # 【移動】表通り → 1895; 裏通り → 1900; 街道 → 1905; 劇場 → 1910
     # (только events_full; sprite_choice вызывает лейбл через renpy.call → return)
     $ sprite_choice([
-        {"text": "Main street{#ch11_map_483_1}", "target": "ch11_x_1895"},
+        {"text": "Main street", "target": "ch11_x_1895"},
         {"text": "Back alley{#ch11_map_483_2}",  "target": "ch11_x_1900"},
         {"text": "Highway{#ch11_map_483_3}",     "target": "ch11_x_1905"},
-        {"text": "Theater{#ch11_map_483_4}",     "target": "ch11_x_1910"},
+        {"text": "Theater",     "target": "ch11_x_1910"},
     ], music=None)
 label ch11_3_scene_484:
 
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # ハルナ：はぁはぁはぁ……。  [voice 2602]
     voice "ch11_ha_045"
-    ha "Haa haa haa…{#ch11_ha_045}"
+    ha "Haa haa haa…"
 
     # ハルナ：はぁはぁはぁ……。  [voice 2603]
     voice "ch11_ha_046"
-    ha "Haa haa haa…{#ch11_ha_046}"
+    ha "Haa haa haa…"
 
     # ハルナ：（動いて！
     voice "ch11_ha_047"
@@ -455,7 +455,7 @@ label ch11_3_scene_484:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay7     hide]
     # [SPRITE   lay11    image=+1105, level=160, dir=1A]
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
@@ -536,7 +536,7 @@ label ch11_3_scene_485:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # サイト：（春奈に続いて、キュルケとタバサが
     s "A few days since Haruna, then Kirche and Tabitha, disappeared from the academy…{#ch11_s_052}"
 
@@ -584,7 +584,7 @@ label ch11_3_scene_486:
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -643,7 +643,7 @@ label ch11_3_scene_487:
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -662,7 +662,7 @@ label ch11_3_scene_487:
     s "Huh? What's this?{#ch11_s_064}"
 
     # サイト：（……写真？）
-    s "…A photo?{#ch11_s_065}"
+    s "…A photo?"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：……え？
@@ -677,7 +677,7 @@ label ch11_3_scene_488:
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -700,7 +700,7 @@ label ch11_3_scene_488:
     s "Huh? What's this? Is it sticking out?{#ch11_s_069}"
 
     # サイト：（……写真？）
-    s "…A photo?{#ch11_s_070}"
+    s "…A photo?"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：……って、え？
@@ -715,7 +715,7 @@ label ch11_3_scene_489:
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [BGM      bgm      stop=500]
@@ -727,7 +727,7 @@ label ch11_3_scene_489:
     $ dissolve_fx("si_earth", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # サイト：（……俺の写真！？
     s "…My photo!? In a place like this…{#ch11_s_072}"
 
@@ -797,7 +797,7 @@ label ch11_3_scene_490:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：（あ～～驚いた）
     s "Wow, I'm surprised.{#ch11_s_076}"
@@ -837,7 +837,7 @@ label ch11_3_scene_491:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # サイト：（……この手帳を届けないと）
@@ -855,7 +855,7 @@ label ch11_3_scene_492:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # サイト：（春奈に逢いたい。
@@ -873,7 +873,7 @@ label ch11_3_scene_493:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # サイト：（……なぜ、俺なんだ？）
@@ -894,7 +894,7 @@ label ch11_3_scene_494:
 
     # [SPRITE   lay5     image=+396, level=157, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     stop sound
@@ -911,7 +911,7 @@ label ch11_3_scene_495:
     $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # ルイズ：忘れ物を届けたいって、どういうことよ？  [voice 7184]
@@ -972,7 +972,7 @@ label ch11_3_scene_496:
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -987,7 +987,7 @@ label ch11_3_scene_496:
 
     # ルイズ：黙って言うことを聞きなさい。
     voice "ch11_l_032"
-    l "Be quiet and do as I say. Stupid dog!{#ch11_l_032}"
+    l "Be quiet and do as I say. Stupid dog!"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -1009,7 +1009,7 @@ label ch11_3_scene_497:
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -1030,7 +1030,7 @@ label ch11_3_scene_497:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：黙って言うことを聞きなさい。
     voice "ch11_l_034"
-    l "Be quiet and do as I say. Stupid dog!{#ch11_l_034}"
+    l "Be quiet and do as I say. Stupid dog!"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -1046,7 +1046,7 @@ label ch11_3_scene_498:
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -1074,7 +1074,7 @@ label ch11_3_scene_499:
     # [SPRITE   lay5     image=+396, level=157, dir=1A]
     # [SPRITE   lay1     image=+372, level=156, dir=3A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     stop sound

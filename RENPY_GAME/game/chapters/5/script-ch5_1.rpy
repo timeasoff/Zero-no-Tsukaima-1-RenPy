@@ -96,25 +96,25 @@ label ch5:
     ha "First, let me just shift Siesta over a bit."
     # JA[2320]: まずはシエスタさんを横にずらしてっと。
     voice "ch5_si_001"
-    si "…snore.{#ch5_v14766}"
+    si "…snore."
     # JA[14766]: ……ぎろ。
     voice "ch5_ha_007"
     ha "O-oh, Siesta-san. Were you awake?"
     # JA[2321]: あ、あら、シエスタさん。 / 起きていたんですか？
     voice "ch5_si_002"
-    si "Snoooore…{#ch5_v14767}"
+    si "Snoooore…"
     # JA[14767]: すーすーすー。
     voice "ch5_ha_008"
     ha "Ugh. Then Louise…"
     # JA[2322]: くっ。 / なら、ルイズさんを……。
     voice "ch5_l_001"
-    l "…snore.{#ch5_v6164}"
+    l "…snore."
     # JA[6164]: ……ぎろ。
     voice "ch5_ha_009"
     ha "Huh, Louise was awake too?"
     # JA[2323]: え、ルイズさんも起きてたんですか？
     voice "ch5_l_002"
-    l "Snoooore…{#ch5_v6165}"
+    l "Snoooore…"
     # JA[6165]: すーすーすー。
     # [lay7 hide]
     # [lay2 hide]
@@ -178,7 +178,7 @@ label ch5:
             $ show_sprites(("s 3 sad"))
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 3 sad"))
-            play music t30 fadein 1.0
+            $ play_bgm("t30", fadein=1.0)
             # [BG +44 → cafe]
             $ fade_fx("cafe")
             # [lay5 +423 → s 3]
@@ -195,10 +195,10 @@ label ch5:
             # [lay5 +394 → s 1 angry]
             $ show_sprites(("l 1 angry", "s 1 angry"))
             voice "ch5_s_003"
-            s "Fine, I'll say it!{#ch5_v11587}"
+            s "Fine, I'll say it!"
             # JA[11587]: なら、言ってやる。
             voice "ch5_s_004"
-            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!{#ch5_v11588}"
+            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!"
             # JA[11588]: 安請け合いするのはいいけど、 / どうやってあの爆弾使いを見つけだすつもり / なんだよ！
         "Let me tell you something, though.{#ch5_c272}":
             # JA: 言わせてもらいますけどね
@@ -210,7 +210,7 @@ label ch5:
             $ show_sprites(("s 3 sad"))
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 3 sad"))
-            play music t30 fadein 1.0
+            $ play_bgm("t30", fadein=1.0)
             # [BG +44 → cafe]
             $ fade_fx("cafe")
             # [lay5 +394 → s 1 angry]
@@ -219,7 +219,7 @@ label ch5:
             s "Let me tell you something, though.{#ch5_v11589}"
             # JA[11589]: 言わせてもらいますけどね。
             voice "ch5_s_006"
-            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!{#ch5_v11590}"
+            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!"
             # JA[11590]: 安請け合いするのはいいけど、 / どうやってあの爆弾使いを見つけだすつもり / なんだよ！
         "I'm not making a sour face at all.{#ch5_c273}":
             # JA: 不満そうな顔なんてしてない
@@ -231,7 +231,7 @@ label ch5:
             $ show_sprites(("s 3 sad"))
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 3 sad"))
-            play music t30 fadein 1.0
+            $ play_bgm("t30", fadein=1.0)
             # [BG +44 → cafe]
             $ fade_fx("cafe")
             voice "ch5_s_007"
@@ -246,10 +246,10 @@ label ch5:
             # [lay5 +394 → s 1 angry]
             $ show_sprites(("l 1 angry", "s 1 angry"))
             voice "ch5_s_008"
-            s "Fine, I'll say it!{#ch5_v11592}"
+            s "Fine, I'll say it!"
             # JA[11592]: なら、言ってやる。
             voice "ch5_s_009"
-            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!{#ch5_v11593}"
+            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!"
             # JA[11593]: 安請け合いするのはいいけど、 / どうやってあの爆弾使いを見つけだすつもり / なんだよ！
 
     # ==== SCENE 274 (переход после вариантов) ====
@@ -260,7 +260,7 @@ label ch5:
     $ show_sprites(("s 1 angry"))
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry", "s 1 angry"))
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG +44 → cafe]
     $ fade_fx("cafe")
     # [lay1 +308 → l 1 sad]
@@ -449,7 +449,7 @@ label ch5:
     # [BG +88 → sky]
     $ fade_fx("sky")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    th "……. ……. ….{#ch5_th_003}"
+    th "……. ……. …."
     # JA: ………。 / ……。 / …。
     # [BG hide]
     $ fade_fx("black")
@@ -500,12 +500,12 @@ label ch5:
             # [lay12 +1105 → mage]
             $ show_sprites(("mage"))
             # [lay11 +1105 → mage]
-            play music t17 fadein 1.0
+            $ play_bgm("t17", fadein=1.0)
             # [BG +47 → cafe_entrance]
             $ fade_fx("cafe_entrance")
             th "They're probably the ones who were chasing Haruna. If they'd watched Haruna closely, this wouldn't have…{#ch5_th_004}"
             # JA: （たぶん、春奈を追いかけていた連中だよな。 / 　ちゃんと春奈のことを見ていれば、 / 　こんなことには……）
-            th "Damn! She might be being attacked right now…{#ch5_th_005}"
+            th "Damn! She might be being attacked right now…"
             # JA: （くそっ！ / 　もしかしたら、春奈が襲われてる / 　かもしれないのに……）
         "Is Louise all right?":
             # JA: ルイズは大丈夫か？
@@ -516,12 +516,12 @@ label ch5:
             # [lay12 +1105 → mage]
             $ show_sprites(("mage"))
             # [lay11 +1105 → mage]
-            play music t17 fadein 1.0
+            $ play_bgm("t17", fadein=1.0)
             # [BG +47 → cafe_entrance]
             $ fade_fx("cafe_entrance")
             th "There are too many of them. Can Louise and I really manage on our own?{#ch5_th_006}"
             # JA: （相手が多すぎる。 / 　俺とルイズだけでなんとかなるのか？）
-            th "Damn! She might be being attacked right now…{#ch5_th_007}"
+            th "Damn! She might be being attacked right now…"
             # JA: （くそっ！ / 　もしかしたら、春奈が襲われてる / 　かもしれないのに……）
         "Is Siesta all right?":
             # JA: シエスタは大丈夫か？
@@ -532,12 +532,12 @@ label ch5:
             # [lay12 +1105 → mage]
             $ show_sprites(("mage"))
             # [lay11 +1105 → mage]
-            play music t17 fadein 1.0
+            $ play_bgm("t17", fadein=1.0)
             # [BG +47 → cafe_entrance]
             $ fade_fx("cafe_entrance")
             th "Siesta is… I sent her back to the inn, so she should be fine, right?{#ch5_th_008}"
             # JA: （シエスタは……。 / 　宿に戻ってもらってるから、大丈夫だよな）
-            th "Damn! She might be being attacked right now…{#ch5_th_009}"
+            th "Damn! She might be being attacked right now…"
             # JA: （くそっ！ / 　もしかしたら、春奈が襲われてる / 　かもしれないのに……）
 
     # ==== SCENE 279 (переход после вариантов) ====
@@ -547,7 +547,7 @@ label ch5:
     # [lay12 +1105 → mage]
     $ show_sprites(("mage"))
     # [lay11 +1105 → mage]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG +47 → cafe_entrance]
     $ fade_fx("cafe_entrance")
     # [lay11 hide]
@@ -712,7 +712,7 @@ label ch5:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    th "……. ……. ….{#ch5_th_012}"
+    th "……. ……. …."
     # JA: ………。 / ……。 / …。
     # [BG +50 → theatre_entrance]
     $ fade_fx("theatre_entrance", new_music="t18")
@@ -850,7 +850,7 @@ label ch5:
             $ show_sprites(("w 1 angry"))
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "w 1 angry"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance")
             th "Go for it, Haruna!{#ch5_th_014}"
@@ -888,7 +888,7 @@ label ch5:
             $ show_sprites(("w 1 angry"))
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "w 1 angry"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance")
             th "I-I have to offer to help…{#ch5_th_015}"
@@ -923,7 +923,7 @@ label ch5:
             $ show_sprites(("w 1 angry"))
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "w 1 angry"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance")
             # [lay20 hide]
@@ -953,7 +953,7 @@ label ch5:
     $ show_sprites(("w 1"))
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("w 1", "s 3 sad"))
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG +50 → theatre_entrance]
     $ fade_fx("theatre_entrance")
     # [lay5 +429 → s 3 sad]

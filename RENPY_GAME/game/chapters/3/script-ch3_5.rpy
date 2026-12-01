@@ -22,7 +22,7 @@ label ch3_5_169:
     $ show_sprites(("s 1 angry", "l 1 angry"))
 
     voice "ch3.5_l_001"
-    l "...{#ch3.5_l_001}"
+    l "…{#ch3.5_l_001}"
 
     voice "ch3.5_s_002"
     s "Why the silence? So I'm right?"
@@ -30,7 +30,7 @@ label ch3_5_169:
     $ show_sprites(("s 1 angry", "l 1"))
 
     voice "ch3.5_l_002"
-    l "...{#ch3.5_l_002}"
+    l "…{#ch3.5_l_002}"
 
     $ update_sympathy(-10, char_key="louise")
     $ tndl(-30)
@@ -124,7 +124,7 @@ label ch3_5_172:
     si "…I'm sorry."
 
     voice "ch3.5_l_005"
-    l "...{#ch3.5_l_005}"
+    l "…{#ch3.5_l_005}"
 
     $ show_sprites(None)
     stop music fadeout 1.0
@@ -263,7 +263,7 @@ label ch3_5_174:
     s "Then why did you do something like that?"
 
     voice "ch3.5_l_012"
-    l "...{#ch3.5_l_012}"
+    l "…{#ch3.5_l_012}"
 
     jump ch3_5_177
 
@@ -315,7 +315,7 @@ label ch3_5_176:
     s "Yeah, that's what I think."
 
     $ show_sprites("ha 3 sad")
-    ha "...{#ch3.5_ha_176}"
+    ha "…{#ch3.5_ha_176}"
 
     jump ch3_5_177
 
@@ -397,7 +397,7 @@ label ch3_5_178:
     voice "ch3.5_k_003"
     k "See, Tabitha? Just like I said—it failed."
 
-    t "...{#ch3.5_t_178}"
+    t "…{#ch3.5_t_178}"
 
     $ show_sprites(("k 1", "t 1"))
 
@@ -496,7 +496,7 @@ label ch3_5_178:
     # ==== CHOICE (scene 178)【移動】→ ветки поиска ====
     # сцены 179–182 — переходные заглушки, не портируются
     menu:
-        "Louise's room{#ch3_m178a}":
+        "Louise's room":
             jump ch3_5_1322
 
         "Kirche's room{#ch3_m178b}":
@@ -701,11 +701,11 @@ label ch3_5_1327:
     # [BG stage=+14] hallway, crossfade, [BGM play=+19] → t18
     $ dissolve_fx("hallway", duration=1.0, new_music="t18")
 
-    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?{#ch3.5_th_1327}"
+    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
 
     # [BGM stop=1000] + [BGM play=+32] → t31
     stop music fadeout 1.0
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
 
     $ show_sprites("c 1")
 
@@ -828,7 +828,7 @@ label ch3_5_1332:
     # [BG stage=+14] hallway, crossfade, [BGM play=+19] → t18
     $ dissolve_fx("hallway", duration=1.0, new_music="t18")
 
-    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?{#ch3.5_th_1332}"
+    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
 
     $ show_sprites("m 1 sad")
 
@@ -985,7 +985,7 @@ label ch3_5_1337:
     play sound sfx_0044
     $ dissolve_fx("kitchen", duration=1.0, new_music="t18")
 
-    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?{#ch3.5_th_1337}"
+    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
 
     $ show_sprites("g 1")
 
@@ -1054,7 +1054,7 @@ label ch3_5_1338:
 
     $ show_sprites(("g 1", "s 1 sad"))
 
-    th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right.{#ch3.5_th_1338}"
+    th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right."
 
     jump ch3_5_1341
 
@@ -1082,7 +1082,7 @@ label ch3_5_1339:
 
     $ show_sprites(("g 1", "s 1 sad"))
 
-    th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right.{#ch3.5_th_1339}"
+    th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right."
 
     jump ch3_5_1341
 

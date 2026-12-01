@@ -10,7 +10,7 @@ label ch12_2_scene_525:
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+50, level=200]
     $ fade_fx("theatre_entrance")
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
@@ -128,7 +128,7 @@ label ch12_2_scene_526:
     $ fade_fx("theatre_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # ルイズ：自分の危険もかえりみず、
     voice "ch12_l_033"
     l "Rushing out to meet Saito without a thought for my own danger… and what are you two playing at!? {#ch12_l_033}"
@@ -140,7 +140,7 @@ label ch12_2_scene_526:
 
     # サイト：ル、ルイズ！  [voice 13337]
     voice "ch12_s_037"
-    s "L-Louise!{#ch12_s_037}"
+    s "L-Louise!"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -304,7 +304,7 @@ label ch12_2_scene_527:
     $ fade_fx("theatre_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：よ、よくも……。  [voice 225]
     voice "ch12_ak_028"
@@ -504,7 +504,7 @@ label ch12_2_scene_528:
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
@@ -525,12 +525,12 @@ label ch12_2_scene_529:
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+396, level=155, dir=1A]
     # サイト：（……でも、ルイズだしなあ？）
-    s "(But… it is Louise, isn't it…?){#ch12_s_053}"
+    th "But… it is Louise, isn't it…?{#ch12_s_053}"
 
     # [SPRITE   lay1     image=+306, level=154, dir=1A]
     # ルイズ：なによ、その不安そうな顔は！
@@ -555,7 +555,7 @@ label ch12_2_scene_530:
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
@@ -576,7 +576,7 @@ label ch12_2_scene_531:
     # [SPRITE   lay1     image=+304, level=154, dir=1A]
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
@@ -609,7 +609,7 @@ label ch12_2_scene_532:
     $ fade_fx("cafe_entrance")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ハァハァハァハァハァ……。  [voice 229]
     voice "ch12_ak_032"
@@ -624,7 +624,7 @@ label ch12_2_scene_532:
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：（こんなことをしてどうなるというの。
     voice "ch12_ha_013"
-    ha "(What good will this do? Stop this foolishness…){#ch12_ha_013}"
+    th "What good will this do? Stop this foolishness…{#ch12_ha_013}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
@@ -640,7 +640,7 @@ label ch12_2_scene_532:
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：（無理よ、そんなことしても
     voice "ch12_ha_014"
-    ha "(It's no use. Even if you do, Hiraga-kun won't change…){#ch12_ha_014}"
+    th "It's no use. Even if you do, Hiraga-kun won't change…{#ch12_ha_014}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
@@ -662,7 +662,7 @@ label ch12_2_scene_532:
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：（そんなことして、何になるの……）  [voice 2626]
     voice "ch12_ha_015"
-    ha "(What good would that do…){#ch12_ha_015}"
+    th "What good would that do…{#ch12_ha_015}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
@@ -679,7 +679,7 @@ label ch12_2_scene_532:
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：（し、仕方ないじゃない。
     voice "ch12_ha_016"
-    ha "(I-It can't be helped. If that's fate…){#ch12_ha_016}"
+    th "I-It can't be helped. If that's fate…{#ch12_ha_016}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
@@ -709,12 +709,12 @@ label ch12_2_scene_532:
     # [SPRITE   lay7     image=+955, level=160, dir=1A]
     # ハルナ：（やめて、やめて、やめて！）  [voice 2628]
     voice "ch12_ha_017"
-    ha "(Stop, stop, stop!){#ch12_ha_017}"
+    th "Stop, stop, stop!{#ch12_ha_017}"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：（そんなことは駄目！
     voice "ch12_ha_018"
-    ha "(No! I don't want this! I don't want it at all!){#ch12_ha_018}"
+    th "No! I don't want this! I don't want it at all!{#ch12_ha_018}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
@@ -726,7 +726,7 @@ label ch12_2_scene_532:
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：（ちがうちがう……。
     voice "ch12_ha_019"
-    ha "(No, no… it isn't like that!){#ch12_ha_019}"
+    th "No, no… it isn't like that!{#ch12_ha_019}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -742,7 +742,7 @@ label ch12_2_scene_533:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # ルイズ：今回の魔法のためには、
@@ -763,7 +763,7 @@ label ch12_2_scene_533:
     s "I got it! Leave it to me!{#ch12_s_057}"
 
     # サイト：（……しかし、城内まで戦場になってるとはな。
-    s "(Still, the castle grounds have turned into a battlefield too. This is rough…){#ch12_s_058}"
+    th "Still, the castle grounds have turned into a battlefield too. This is rough…{#ch12_s_058}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -780,7 +780,7 @@ label ch12_2_scene_533:
     # [SPRITE   lay19    image=+944, level=160, dir=1A]
     # デルフリンガー：気をつけろ、相棒！  [voice 1371]
     voice "ch12_d_004"
-    d "Careful, partner!{#ch12_d_004}"
+    d "Careful, partner!"
 
     play sound sfx_0063
     # [BG       stage    vibrate=21]
@@ -814,7 +814,7 @@ label ch12_2_scene_533:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（……容赦なしかよ！）
-    s "(No mercy at all, huh!){#ch12_s_061}"
+    th "No mercy at all, huh!{#ch12_s_061}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -825,7 +825,7 @@ label ch12_2_scene_533:
     $ dissolve_fx("cat_ak", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # アキナ：……。
     ak "…{#ch12_ak_047}"
 
@@ -848,7 +848,7 @@ label ch12_2_scene_533:
 label ch12_2_scene_534:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+139, level=80]
     $ dissolve_fx("cat_ak", type="cg")
     # サイト：春奈っ！  [voice 13358]

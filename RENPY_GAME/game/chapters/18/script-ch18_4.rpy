@@ -10,7 +10,7 @@ label ch18_4_scene_724:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -36,7 +36,7 @@ label ch18_4_scene_725:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -63,7 +63,7 @@ label ch18_4_scene_726:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
@@ -90,7 +90,7 @@ label ch18_4_scene_727:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -110,7 +110,7 @@ label ch18_4_scene_727:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：はぁ？
     voice "ch18_s_192"
@@ -166,7 +166,7 @@ label ch18_4_scene_727:
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：……！  [voice 6404]
     voice "ch18_l_143"
-    l "…!{#ch18_l_143}"
+    l "…!"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：確かにおまえは虚無の魔法使いだよ。
@@ -190,7 +190,7 @@ label ch18_4_scene_727:
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：サイト……。  [voice 6405]
     voice "ch18_l_144"
-    l "Saito…{#ch18_l_144}"
+    l "Saito…{#dupmerge_0010}"
 
     # サイト：な、だから……。  [voice 11877]
     voice "ch18_s_201"
@@ -205,7 +205,7 @@ label ch18_4_scene_727:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # ルイズ：あんたなんかに、あんたなんかに
     voice "ch18_l_145"
     l "What would you know about me… what would you know…{#ch18_l_145}"
@@ -268,7 +268,7 @@ label ch18_4_scene_727:
 
     # サイト：ルイズ……。  [voice 11881]
     voice "ch18_s_205"
-    s "Louise…{#ch18_s_205}"
+    s "Louise…"
 
     # ルイズ：な、なによっ……。
     voice "ch18_l_157"
@@ -307,7 +307,7 @@ label ch18_4_scene_728:
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ひっ！？  [voice 6420]
     voice "ch18_l_159"
@@ -331,7 +331,7 @@ label ch18_4_scene_728:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
@@ -416,7 +416,7 @@ label ch18_4_scene_729:
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay1     hide]
@@ -434,7 +434,7 @@ label ch18_4_scene_729:
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：おいおい、サイトくんも何度か来てる
     voice "ch18_c_024"
-    c "Come now, Saito-kun has been there several times, haven't you? It's my lab.{#ch18_c_024}"
+    c "Come now, Saito-kun has been there several times, haven't you? It's my lab."
 
     # [SPRITE   lay1     hide]
     # → next scene 732
@@ -445,7 +445,7 @@ label ch18_4_scene_730:
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay1     hide]
@@ -470,7 +470,7 @@ label ch18_4_scene_730:
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：おいおい、サイトくんも何度か来てる
     voice "ch18_c_025"
-    c "Come now, Saito-kun has been there several times, haven't you? It's my lab.{#ch18_c_025}"
+    c "Come now, Saito-kun has been there several times, haven't you? It's my lab."
 
     # → next scene 732
     jump ch18_4_scene_732
@@ -480,7 +480,7 @@ label ch18_4_scene_731:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay1     hide]
@@ -509,7 +509,7 @@ label ch18_4_scene_732:
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
@@ -542,7 +542,7 @@ label ch18_4_scene_732:
     $ fade_fx("dungeon")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：え、えぇっ？  [voice 11893]
@@ -595,7 +595,7 @@ label ch18_4_scene_733:
     $ fade_fx("library_table_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：さ、むさくるしいところだが入ってくれたまえ。  [voice 1090]
     voice "ch18_c_031"
@@ -640,7 +640,7 @@ label ch18_4_scene_733:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     play sound sfx_0068
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
@@ -699,7 +699,7 @@ label ch18_4_scene_733:
     s "H-Haa… Is that so.{#ch18_s_221}"
 
     # サイト：（いったいどうやってネズミと
-    s "(How does one even communicate with a mouse…?){#ch18_s_222}"
+    th "How does one even communicate with a mouse…?{#ch18_s_222}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -713,7 +713,7 @@ label ch18_4_scene_733:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # コルベール：さて、重要なのはここからだ。
     voice "ch18_c_042"
     c "Now, here's the important part. Weatherly's target is the Void mage and her familiar…{#ch18_c_042}"
@@ -856,7 +856,7 @@ label ch18_4_scene_734:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+83, level=200]
     $ fade_fx("library_table_evening")
     # [SPRITE   lay9     hide]
@@ -884,7 +884,7 @@ label ch18_4_scene_735:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+83, level=200]
     $ fade_fx("library_table_evening")
     # [SPRITE   lay9     hide]
@@ -901,7 +901,7 @@ label ch18_4_scene_736:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+83, level=200]
     $ fade_fx("library_table_evening")
     # [SPRITE   lay9     hide]
@@ -929,7 +929,7 @@ label ch18_4_scene_737:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+83, level=200]
     $ fade_fx("library_table_evening")
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -1027,7 +1027,7 @@ label ch18_4_scene_737:
     c "Look at this.{#ch18_c_066}"
 
     # サイト：（そう言うとコルベール先生は、何やら木製の小さな物体を取り出した）
-    s "(As he said that, Professor Colbert took out some small wooden object.){#ch18_s_248}"
+    th "As he said that, Professor Colbert took out some small wooden object.{#ch18_s_248}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -1108,24 +1108,24 @@ label ch18_4_scene_738:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # サイト：（結局、俺達の学園奪還計画は、
-    s "(In the end, our plan to retake the academy was set for just after dawn.){#ch18_s_242}"
+    th "In the end, our plan to retake the academy was set for just after dawn.{#ch18_s_242}"
 
     # サイト：（敵兵士達の動きも鈍いと思われることと、
-    s "(The enemy soldiers would be slower then, and Louise wanted to reach the capital as soon as possible.){#ch18_s_243}"
+    th "The enemy soldiers would be slower then, and Louise wanted to reach the capital as soon as possible.{#ch18_s_243}"
 
     # サイト：（というわけで、俺達は明日に備えて
-    s "(So we decided to turn in early to prepare for tomorrow—but…){#ch18_s_244}"
+    th "So we decided to turn in early to prepare for tomorrow—but…{#ch18_s_244}"
 
     # サイト：（だめだ、最初の２、３時間軽く寝ただけで
-    s "(No good. I slept lightly for the first two or three hours, then couldn't sleep anymore.){#ch18_s_245}"
+    th "No good. I slept lightly for the first two or three hours, then couldn't sleep anymore.{#ch18_s_245}"
 
     # サイト：（なんだかちょっと前にも
-    s "(I feel like something like this happened not too long ago…){#ch18_s_246}"
+    th "I feel like something like this happened not too long ago…{#ch18_s_246}"
 
     # サイト：（俺ってつくづくワンパターンな行動しか
-    s "(I really only ever act the same way, don't I…){#ch18_s_247}"
+    th "I really only ever act the same way, don't I…{#ch18_s_247}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -1169,7 +1169,7 @@ label date_louise_ch18_4:
     $ fade_fx("forest_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [SE se1 play=+42, loop]
     play sound sfx_0042
     # [SPRITE lay5 image=+401]
@@ -1182,7 +1182,7 @@ label date_louise_ch18_4:
     # [BGM stop=1000] / [SE se0 play=+75] / [BGM play=+18]
     stop music fadeout 1.0
     play sound sfx_0075
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE lay5 image=+405]
     # サイト：まさか……。レコン・キスタの兵士？  [voice 8910]
     voice "ch18_s_251"
@@ -1196,7 +1196,7 @@ label date_louise_ch18_4:
     s "Louise?{#ch18_s_252}"
     # [BGM stop=1000] / [BGM play=+12] / [VIBRATE vibrate(1)]
     stop music fadeout 1.0
-    play music t11 fadein 1.0
+    $ play_bgm("t11", fadein=1.0)
     $ shake_fx(duration=0.8)
     # [SPRITE lay5 x=224] / [SPRITE lay1 image=+306]
     # ルイズ：うひぃっ！？！む、むぐぅっ？  [voice 4789]
@@ -1246,7 +1246,7 @@ label date_louise_ch18_4:
         "Did you come to cool your head?{#ch18_4_c_1199_1}":
             # ==== SCENE 1200 ====
             # [BGM play=+12] / [SE se1 play=+42] / [BG +87]
-            play music t11 fadein 1.0
+            $ play_bgm("t11", fadein=1.0)
             play sound sfx_0042
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
@@ -1268,7 +1268,7 @@ label date_louise_ch18_4:
 
         "Did you come to scout the warship?{#ch18_4_c_1199_2}":
             # ==== SCENE 1201 ====
-            play music t11 fadein 1.0
+            $ play_bgm("t11", fadein=1.0)
             play sound sfx_0042
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+407]
@@ -1286,7 +1286,7 @@ label date_louise_ch18_4:
 
         "Were you thinking of running away?{#ch18_4_c_1199_3}":
             # ==== SCENE 1202 ====
-            play music t11 fadein 1.0
+            $ play_bgm("t11", fadein=1.0)
             play sound sfx_0042
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
@@ -1306,7 +1306,7 @@ label date_louise_ch18_4:
             l "Anyone who isn't worried in a situation like this… I don't want to be that kind of person.{#ch18_l_200}"
 
     # ==== SCENE 1203 (общая ветка) ====
-    play music t11 fadein 1.0
+    $ play_bgm("t11", fadein=1.0)
     play sound sfx_0042
     $ fade_fx("forest_night")
     # [SPRITE lay1 image=+302] / [SPRITE lay5 image=+407]
@@ -1387,7 +1387,7 @@ label date_louise_ch18_4:
     voice "ch18_l_212"
     l "Thanks to your silly, embarrassing words, the tension's gone out of my shoulders. Maybe I can get some real sleep now.{#ch18_l_212}"
     # サイト：（ルイズが俺の顔に手を添えた）
-    s "(Louise laid a hand against my face.){#ch18_s_278}"
+    th "Louise laid a hand against my face.{#ch18_s_278}"
     # サイト：なんだよ、俺の顔に手なんか……。なんかついてたか？  [voice 8931]
     voice "ch18_s_272"
     s "What's that? Why are you touching my face…? Did I get something on it?{#ch18_s_272}"
@@ -1403,7 +1403,7 @@ label date_louise_ch18_4:
     voice "ch18_l_214"
     l "Only for now, though.{#ch18_l_214}"
     # サイト：（ルイズは、そのまま俺の頬をゆっくり撫でていく）
-    s "(Louise went on slowly stroking my cheek just like that.){#ch18_s_279}"
+    th "Louise went on slowly stroking my cheek just like that.{#ch18_s_279}"
     # ルイズ：どう、これで少しはあったまったでしょ？  [voice 4815]
     voice "ch18_l_215"
     l "There. Warmer now, isn't it?{#ch18_l_215}"

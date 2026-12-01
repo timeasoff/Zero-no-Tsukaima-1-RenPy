@@ -9,7 +9,7 @@ label ch17_2_scene_684:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     x=-96, y=0]
@@ -38,7 +38,7 @@ label ch17_2_scene_685:
     $ dissolve_fx("h_l_audience_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # アンリエッタ：ルイズ……これはお友達としてではなく、
     voice "ch17_h_024"
     h "Louise… This isn't as a friend, but as the Queen of Tristain that I ask. Is that all right?{#ch17_h_024}"
@@ -114,7 +114,7 @@ label ch17_2_scene_686:
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+207, level=80]
     $ dissolve_fx("h_l_audience_2", type="cg")
     # [SPRITE   lay1     hide]
@@ -138,7 +138,7 @@ label ch17_2_scene_686:
 
     # ルイズ：姫さまがここまでおっしゃってるのに、
     voice "ch17_l_036"
-    l "Even after she said all that, you won't respond?{#ch17_l_036}"
+    l "Even after she said all that, you won't respond?"
 
     # → next scene 689
     jump ch17_2_scene_689
@@ -147,7 +147,7 @@ label ch17_2_scene_687:
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+207, level=80]
     $ dissolve_fx("h_l_audience_2", type="cg")
     # [SPRITE   lay1     hide]
@@ -185,7 +185,7 @@ label ch17_2_scene_688:
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+207, level=80]
     $ dissolve_fx("h_l_audience_2", type="cg")
     # [SPRITE   lay1     hide]
@@ -209,7 +209,7 @@ label ch17_2_scene_688:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：姫さまがここまでおっしゃってるのに、
     voice "ch17_l_040"
-    l "Even after she said all that, you won't respond?{#ch17_l_040}"
+    l "Even after she said all that, you won't respond?"
 
     # → next scene 689
     jump ch17_2_scene_689
@@ -219,7 +219,7 @@ label ch17_2_scene_689:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -277,7 +277,7 @@ label ch17_2_scene_689:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # サイト：ぎゃーすっ！  [voice 11750]
     voice "ch17_s_054"
     s "Gyah!{#ch17_s_054}"
@@ -325,24 +325,24 @@ label ch17_2_scene_690:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # サイト：（お姫さまの依頼を聞き届けることになった
-    s "(Having accepted the Princess's request, Louise and I hurried back to the academy.){#ch17_s_055}"
+    th "Having accepted the Princess's request, Louise and I hurried back to the academy.{#ch17_s_055}"
 
     # サイト：（空中艦隊を相手にするには、
-    s "(To fight the aerial fleet, we need the Zero Fighter—but it's at the academy now.){#ch17_s_056}"
+    th "To fight the aerial fleet, we need the Zero Fighter—but it's at the academy now.{#ch17_s_056}"
 
     # サイト：（ただし、学院に戻るためには、
-    s "(But to get back to the academy, we have to slip through the enemy's net of cannons.){#ch17_s_057}"
+    th "But to get back to the academy, we have to slip through the enemy's net of cannons.{#ch17_s_057}"
 
     # サイト：（さすがにずっと砲撃していられるほど、
-    s "(Surely they don't have enough ammo to keep shelling forever.){#ch17_s_058}"
+    th "Surely they don't have enough ammo to keep shelling forever.{#ch17_s_058}"
 
     # サイト：（その隙ができるであろう
-    s "(We decided to escape at dawn, when there'd be a gap.){#ch17_s_059}"
+    th "We decided to escape at dawn, when there'd be a gap.{#ch17_s_059}"
 
     # サイト：（まずは明日の脱出行にそなえて、
-    s "(First, let's rest up for tomorrow's escape…){#ch17_s_060}"
+    th "First, let's rest up for tomorrow's escape…{#ch17_s_060}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -402,7 +402,7 @@ label ch17_2_scene_691:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+70, level=200]
     $ fade_fx("royal_room_night")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -438,7 +438,7 @@ label ch17_2_scene_692:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+70, level=200]
     $ fade_fx("royal_room_night")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -469,7 +469,7 @@ label ch17_2_scene_693:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+70, level=200]
     $ fade_fx("royal_room_night")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -499,7 +499,7 @@ label ch17_2_scene_694:
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+70, level=200]
     $ fade_fx("royal_room_night")
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
@@ -519,7 +519,7 @@ label ch17_2_scene_694:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……！  [voice 6318]
     voice "ch17_l_057"
-    l "…!{#ch17_l_057}"
+    l "…!"
 
     # サイト：なぁルイズ、俺はさ……。  [voice 11764]
     voice "ch17_s_074"
@@ -536,7 +536,7 @@ label ch17_2_scene_694:
 
     # サイト：ルイズ……。  [voice 11765]
     voice "ch17_s_075"
-    s "Louise…{#ch17_s_075}"
+    s "Louise…"
 
     # ルイズ：おやすみ。
     voice "ch17_l_060"
@@ -576,18 +576,18 @@ label ch17_2_scene_694:
 label ch17_2_scene_695:
 
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（……だめだ、眠れない）
-    s "(No… I can't sleep.){#ch17_s_080}"
+    th "No… I can't sleep.{#ch17_s_080}"
 
     # サイト：（しょうがない、ちょっとその辺をうろうろ
-    s "(I guess I'll wander around a bit…){#ch17_s_081}"
+    th "I guess I'll wander around a bit…{#ch17_s_081}"
 
     # サイト：（外じゃ、まだ戦闘が続いているみたいだけど、
-    s "(The fighting is still going on outside, but it shouldn't reach here yet. Probably…){#ch17_s_082}"
+    th "The fighting is still going on outside, but it shouldn't reach here yet. Probably…{#ch17_s_082}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -628,12 +628,12 @@ label date_louise_ch17_3:
     $ fade_fx("royal_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+12]
-    play music t11 fadein 1.0
+    $ play_bgm("t11", fadein=1.0)
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # [SE       se0      play=+82]
     play sound sfx_0082
     # サイト：（こんな時間に誰だろう……）
-    th "(Who could it be at this hour…){#ch17.3_th_001}"
+    th "Who could it be at this hour…{#ch17.3_th_001}"
 
     # [SE       se0      play=+57]
     play sound sfx_0057
@@ -752,7 +752,7 @@ label date_louise_ch17_3:
     s "Fine, fine. I understand.{#ch17.3_s_011}"
 
     # サイト：（さぁって、何の話をしようか……）
-    th "(Now, what should I talk about…){#ch17.3_th_002}"
+    th "Now, what should I talk about…{#ch17.3_th_002}"
 
     # 【選択肢】うさぎと亀の話をする → scene 1195
     # 【選択肢】明日のことについて話をする → scene 1196
@@ -768,11 +768,11 @@ label date_louise_ch17_3:
 label ch17_3_scene_1195:
 
     # [BGM      bgm      play=+12]
-    play music t11 fadein 1.0
+    $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # サイト：（それじゃ、昔話でもしようかな）
-    th "(I guess I'll tell an old story.){#ch17.3_th_003}"
+    th "I guess I'll tell an old story.{#ch17.3_th_003}"
 
     # サイト：むかーし、むかし。
     # うさぎと亀がいました。  [voice 8893]
@@ -809,11 +809,11 @@ label ch17_3_scene_1195:
 label ch17_3_scene_1196:
 
     # [BGM      bgm      play=+12]
-    play music t11 fadein 1.0
+    $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # サイト：（それじゃ、明日の話でもしようかな？）
-    th "(Maybe I should talk about tomorrow?){#ch17.3_th_004}"
+    th "Maybe I should talk about tomorrow?{#ch17.3_th_004}"
 
     # サイト：明日のことについて話そうか？  [voice 8897]
     voice "ch17.3_s_016"
@@ -853,11 +853,11 @@ label ch17_3_scene_1196:
 label ch17_3_scene_1197:
 
     # [BGM      bgm      play=+12]
-    play music t11 fadein 1.0
+    $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # サイト：（それじゃ、俺の国のことについて話すか）
-    th "(Then I'll talk about my country.){#ch17.3_th_005}"
+    th "Then I'll talk about my country.{#ch17.3_th_005}"
 
     # サイト：そういえば、俺の国のことって
     # ルイズに話したことがあったっけ？  [voice 8901]
@@ -908,7 +908,7 @@ label ch17_3_scene_1197:
 label ch17_3_scene_1198:
 
     # [BGM      bgm      play=+12]
-    play music t11 fadein 1.0
+    $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
@@ -934,7 +934,7 @@ label ch17_3_scene_1198:
     s "Now then, I'll sleep on the floor. I can't exactly share her bed…{#ch17.3_s_026}"
 
     # サイト：（おやすみ、ルイズ）
-    th "(Good night, Louise.){#ch17.3_th_006}"
+    th "Good night, Louise.{#ch17.3_th_006}"
 
     # [SE       se1      stop=1]
     stop sound

@@ -15,7 +15,7 @@ label ch18_1_scene_696:
     $ fade_fx("forest")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+3]
-    play music t2 fadein 1.0
+    $ play_bgm("t2", fadein=1.0)
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：どうやら包囲網を抜けることができたようです。
     voice "ch18_soldier_008"
@@ -65,7 +65,7 @@ label ch18_1_scene_696:
     $ dissolve_fx("l_s_forest", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # サイト：あの兵士さん、帰り大丈夫かなぁ。  [voice 11771]
     voice "ch18_s_084"
     s "I wonder if that soldier will be all right going back…{#ch18_s_084}"
@@ -123,10 +123,10 @@ label ch18_1_scene_696:
     s "Sure, I'm your familiar—if you order me, I'll go with you to the battlefield. But…{#ch18_s_090}"
 
     # サイト：（できれば、ルイズにはこれ以上危険な
-    s "(I don't want Louise to be in danger again.){#ch18_s_091}"
+    th "I don't want Louise to be in danger again.{#ch18_s_091}"
 
     # サイト：（前はたまたま成功しただけなんだ。
-    s "(That last time was just luck. It doesn't mean we'll succeed this time either.){#ch18_s_092}"
+    th "That last time was just luck. It doesn't mean we'll succeed this time either.{#ch18_s_092}"
 
     # [EVENT_CG event    image=+150, level=80]
     $ dissolve_fx("l_s_forest_l_speak", type="cg")
@@ -136,7 +136,7 @@ label ch18_1_scene_696:
 
     # サイト：ルイズ……。  [voice 11778]
     voice "ch18_s_093"
-    s "Louise…{#ch18_s_093}"
+    s "Louise…{#dupmerge_0006}"
 
     # ルイズ：あんたがグダグダ言うなら、
     voice "ch18_l_069"
@@ -182,7 +182,7 @@ label ch18_1_scene_696:
     $ fade_fx("forest")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # タバサ：見つけた。  [voice 15585]
     voice "ch18_t_004"
@@ -227,7 +227,7 @@ label ch18_1_scene_697:
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # [SPRITE   lay1     hide]
@@ -254,7 +254,7 @@ label ch18_1_scene_698:
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # [SPRITE   lay1     hide]
@@ -277,7 +277,7 @@ label ch18_1_scene_699:
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # [SPRITE   lay1     hide]
@@ -304,7 +304,7 @@ label ch18_1_scene_700:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+85, level=200]
     $ fade_fx("forest")
     # [SPRITE   lay5     image=+396, level=156, dir=1A]
@@ -337,7 +337,7 @@ label ch18_1_scene_700:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（俺達はタバサのシルフィードに乗って、
-    s "(We rode Tabitha's Sylphid to the academy. What on earth happened…?){#ch18_s_104}"
+    th "We rode Tabitha's Sylphid to the academy. What on earth happened…?{#ch18_s_104}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -370,7 +370,7 @@ label ch18_1_scene_701:
     $ fade_fx("yard_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # ルイズ：これは、どういうこと？  [voice 6340]
@@ -677,7 +677,7 @@ label ch18_1_scene_702:
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
@@ -714,7 +714,7 @@ label ch18_1_scene_703:
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+396, level=150, dir=1A]
@@ -749,7 +749,7 @@ label ch18_1_scene_704:
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
@@ -777,7 +777,7 @@ label ch18_1_scene_705:
     # [SPRITE   lay19    image=+940, level=150, dir=1A]
     # [SPRITE   lay5     image=+429, level=149, dir=2A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+75, level=200]
     $ fade_fx("yard_ruined")
     # [SPRITE   lay19    image=+944, level=149, dir=1A]

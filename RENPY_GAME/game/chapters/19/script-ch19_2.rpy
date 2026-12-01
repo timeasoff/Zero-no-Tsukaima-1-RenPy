@@ -11,7 +11,7 @@ label ch19_2_scene_750:
     $ fade_fx("hallway_down")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それじゃみんな、手筈は分かってるわね？  [voice 6475]
     voice "ch19_l_214"
@@ -83,7 +83,7 @@ label ch19_2_scene_750:
 
     # タバサ：うん。  [voice 15612]
     voice "ch19_t_035"
-    t "Mm.{#ch19_t_035}"
+    t "Mm."
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -100,7 +100,7 @@ label ch19_2_scene_751:
     $ fade_fx("hallway_down")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # ルイズ：あ、あの……。
@@ -151,7 +151,7 @@ label ch19_2_scene_752:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
@@ -177,7 +177,7 @@ label ch19_2_scene_753:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
@@ -210,7 +210,7 @@ label ch19_2_scene_754:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -249,7 +249,7 @@ label ch19_2_scene_755:
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
@@ -315,7 +315,7 @@ label ch19_2_scene_756:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [SPRITE   lay1     image=+310, level=156, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay1     image=+343, level=156, dir=2A]
@@ -341,14 +341,14 @@ label ch19_2_scene_756:
     t "…{#ch19_t_037}"
 
     # サイト：（え、えっと……なんだか俺の唇にやーらかい
-    s "(E-Er… Something soft just touched my lips…){#ch19_s_300}"
+    th "E-Er… Something soft just touched my lips…{#ch19_s_300}"
 
     # ルイズ：んっ……。  [voice 6500]
     voice "ch19_l_239"
     l "Mm…{#ch19_l_239}"
 
     # サイト：（ひょっとしてこれはアレか？
-    s "(Could this be it? Am I being kissed by Louise?){#ch19_s_301}"
+    th "Could this be it? Am I being kissed by Louise?{#ch19_s_301}"
 
     # サイト：え、えぇっ？
     voice "ch19_s_302"
@@ -406,7 +406,7 @@ label ch19_2_scene_756:
     s "…{#ch19_s_303}"
 
     # サイト：（いかん、今頃になって胸がバクバクしてきた。
-    s "(No good. My heart started pounding now of all times. A kiss, huh…){#ch19_s_304}"
+    th "No good. My heart started pounding now of all times. A kiss, huh…{#ch19_s_304}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=155, dir=1A]
@@ -454,7 +454,7 @@ label ch19_2_scene_757:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [SPRITE   lay1     image=+310, level=156, dir=1A]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
@@ -512,7 +512,7 @@ label ch19_2_scene_757:
 
     # タバサ：（こくっ）  [voice 15617]
     voice "ch19_t_041"
-    t "(Gulp){#ch19_t_041}"
+    th "Gulp{#ch19_t_041}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     hide]
@@ -527,7 +527,7 @@ label ch19_2_scene_757:
 label ch19_2_scene_758:
 
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -541,7 +541,7 @@ label ch19_2_scene_759:
     $ fade_fx("dining_hall")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # タバサ：こっち。  [voice 15618]
@@ -553,7 +553,7 @@ label ch19_2_scene_759:
     s "O-Okay.{#ch19_s_308}"
 
     # サイト：（ルイズ、大丈夫かなぁ）
-    s "(I wonder if Louise is all right…){#ch19_s_309}"
+    th "I wonder if Louise is all right…{#ch19_s_309}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -566,7 +566,7 @@ label ch19_2_scene_759:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # キュルケ：ねぇルイズ？  [voice 3352]
     voice "ch19_k_059"
     k "Hey, Louise?{#ch19_k_059}"
@@ -595,7 +595,7 @@ label ch19_2_scene_760:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
@@ -650,7 +650,7 @@ label ch19_2_scene_761:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
@@ -710,13 +710,13 @@ label ch19_2_scene_762:
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay11    image=+1105, level=160, dir=1A]
@@ -762,7 +762,7 @@ label ch19_2_scene_763:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # ルイズ：なんとか、やっつけたわね。  [voice 6523]
     voice "ch19_l_262"
     l "We managed to beat them, didn't we.{#ch19_l_262}"
@@ -793,7 +793,7 @@ label ch19_2_scene_763:
     stop music fadeout 1.0
     # ルイズ：イリュージョン！！  [voice 6526]
     voice "ch19_l_265"
-    l "Illusion!!{#ch19_l_265}"
+    l "Illusion!!"
 
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
@@ -802,7 +802,7 @@ label ch19_2_scene_763:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # キュルケ：な……。
     voice "ch19_k_077"
     k "Wha… Such a thing!{#ch19_k_077}"
@@ -831,10 +831,10 @@ label ch19_2_scene_763:
     $ dissolve_fx("l_cast_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（その時俺は、我が目を疑った。
-    s "(At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.){#ch19_s_311}"
+    th "At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.{#ch19_s_311}"
 
     # サイト：（ルイズの虚無の魔法は、見事に成功したのだ）
-    s "(Louise's Void magic had succeeded perfectly.){#ch19_s_312}"
+    th "Louise's Void magic had succeeded perfectly.{#ch19_s_312}"
 
     # サイト：そうか、ルイズのやつが使うって言ってたのは
     voice "ch19_s_313"

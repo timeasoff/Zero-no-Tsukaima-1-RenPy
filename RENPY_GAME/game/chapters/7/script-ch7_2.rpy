@@ -46,7 +46,7 @@ label ch7_2:
     # [lay1 +339 → l 3 angry]
     $ show_sprites(("s 4 sad", "l 3 angry"))
     # [BGM play=+28 → t27] — музыка раньше фона (перезапуск после jump из части 1)
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     # [lay1 hide]
@@ -77,7 +77,7 @@ label ch7_2:
     # [lay12 +1105 → mage]
     $ show_sprites(("mage", "mage"))
     # [BGM play=+18 → t17] — музыка раньше фона
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     voice "ch7.2_l_001"
     l "……! Since when did she have this many companions!?{#ch7.2_l_001}"
     # JA[7378]: ……！ / いつのまに、こんなに仲間が！？
@@ -209,7 +209,7 @@ label ch7_2:
             # [lay1 +302 → l 1]
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
-            play music t24 fadein 1.0
+            $ play_bgm("t24", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
@@ -238,7 +238,7 @@ label ch7_2:
             # [lay1 +302 → l 1]
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
-            play music t24 fadein 1.0
+            $ play_bgm("t24", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
@@ -275,7 +275,7 @@ label ch7_2:
             # [lay1 +302 → l 1]
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
-            play music t24 fadein 1.0
+            $ play_bgm("t24", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +440 → s 4 sad]
@@ -307,7 +307,7 @@ label ch7_2:
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("g 1 sad", "s 2 angry"))
     # [BGM play=+25 → t24] — музыка раньше фона
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     # [lay5 hide]
@@ -438,7 +438,7 @@ label ch7_2:
     # [VIBRATE vibrate(2)] — тряска (SE +63)
     $ shake_fx(duration=0.8)
     # [BGM play=+27 → t26] — музыка входит после фона и тряски
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry"))
     voice "ch7.2_s_014"
@@ -468,7 +468,7 @@ label ch7_2:
     # [MSGON      msgon()] — не портируется
     # [lay21] Акины во время CG не показывается — спрайта в медиа нет
     # реплика без голоса в источнике (no-voice line) — тег PROVISIONAL
-    unk_ak "……{#ch7.2_395a}"
+    unk_ak "……"
     # JA: ……。
     voice "ch7.2_s_016"
     s "You're the bomb user… aren't you.{#ch7.2_s_016}"
@@ -525,7 +525,7 @@ label ch7_2:
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
-            play music t26 fadein 1.0
+            $ play_bgm("t26", fadein=1.0)
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             # [lay5 +407 → s 2 sad]
@@ -556,7 +556,7 @@ label ch7_2:
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
-            play music t26 fadein 1.0
+            $ play_bgm("t26", fadein=1.0)
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             voice "ch7.2_s_022"
@@ -580,7 +580,7 @@ label ch7_2:
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
-            play music t26 fadein 1.0
+            $ play_bgm("t26", fadein=1.0)
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             # [lay5 +407 → s 2 sad]
@@ -608,7 +608,7 @@ label ch7_2:
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry"))
     # [BGM play=+27 → t26] — музыка раньше фона
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG +52 → theatre_entrance_night]
     $ fade_fx("theatre_entrance_night")
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается

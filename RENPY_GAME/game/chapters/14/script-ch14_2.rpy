@@ -11,7 +11,7 @@ label ch14_2_scene_1485:
     $ fade_fx("royal_hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：……。  [voice 10150]
     voice "ch14_s_061"
@@ -58,7 +58,7 @@ label ch14_2_scene_1486:
     $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     play sound sfx_0037
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ここには、ウェザリーはいないみたい……。  [voice 3076]
@@ -117,7 +117,7 @@ label ch14_2_scene_1487:
     $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ここには、いないみたいね。  [voice 3080]
     voice "ch14_k_058"
@@ -168,7 +168,7 @@ label ch14_2_scene_1488:
     $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：ここに、ウェザリーさんはいないか……。  [voice 10159]
     voice "ch14_s_070"
@@ -251,7 +251,7 @@ label ch14_2_scene_1488:
     $ fade_fx("royal_hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay2     hide]
@@ -275,7 +275,7 @@ label ch14_2_scene_1488:
     $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -300,7 +300,7 @@ label ch14_2_scene_1488:
     $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay5     x=224, y=0]
@@ -328,7 +328,7 @@ label ch14_2_scene_1488:
     $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]

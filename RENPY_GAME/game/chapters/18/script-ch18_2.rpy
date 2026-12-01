@@ -11,12 +11,12 @@ label ch18_2_scene_706:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # サイト：（アキナは結局、学院長室に
-    s "(Akina barricaded herself in the headmaster's office.){#ch18_s_128}"
+    th "Akina barricaded herself in the headmaster's office.{#ch18_s_128}"
 
     # サイト：（状況を察した学院長は、
-    s "(The headmaster, grasping the situation, proposed negotiating with her.){#ch18_s_129}"
+    th "The headmaster, grasping the situation, proposed negotiating with her.{#ch18_s_129}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -93,7 +93,7 @@ label ch18_2_scene_706:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（一方俺達は、学院長の計らいで、
-    s "(Meanwhile, we were gathered in a classroom by the headmaster's arrangement.){#ch18_s_130}"
+    th "Meanwhile, we were gathered in a classroom by the headmaster's arrangement.{#ch18_s_130}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -278,7 +278,7 @@ label ch18_2_scene_707:
     $ fade_fx("osman_cabinet")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：なるほど、おまえさんがこの作戦の指揮官か。
@@ -517,7 +517,7 @@ label ch18_2_scene_707:
 
     # サイト：くそっ……。  [voice 11817]
     voice "ch18_s_136"
-    s "Damn…{#ch18_s_136}"
+    s "Damn…"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -566,7 +566,7 @@ label ch18_2_scene_708:
     $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ハルナばかりか、ウェザリーまで
@@ -618,16 +618,16 @@ label ch18_2_scene_708:
     l "Ugh… That may be true, but… But…{#ch18_l_101}"
 
     # サイト：（今、ルイズの部屋でキュルケ達を交えて、
-    s "(Right now, we're having a strategy meeting in Louise's room with Kirche and the others.){#ch18_s_137}"
+    th "Right now, we're having a strategy meeting in Louise's room with Kirche and the others.{#ch18_s_137}"
 
     # サイト：（学院の教師達はというと、
-    s "(The academy teachers are hiding everywhere to stop the Reconquista troops.){#ch18_s_138}"
+    th "The academy teachers are hiding everywhere to stop the Reconquista troops.{#ch18_s_138}"
 
     # サイト：（トライアングルはもちろん、ラインの
-    s "(They've mobilized even the triangle and the line mages—a real all-academy defense.){#ch18_s_139}"
+    th "They've mobilized even the triangle and the line mages—a real all-academy defense.{#ch18_s_139}"
 
     # サイト：（だがそれにしたって、相手側にも魔術師……
-    s "(But even so, the enemy has mages too—professionals of combat. It doesn't feel reassuring.){#ch18_s_140}"
+    th "But even so, the enemy has mages too—professionals of combat. It doesn't feel reassuring.{#ch18_s_140}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：それであなたはどうするつもり、ルイズ？
@@ -709,7 +709,7 @@ label ch18_2_scene_708:
 
     # タバサ：時間の無駄。  [voice 15595]
     voice "ch18_t_016"
-    t "Waste of time.{#ch18_t_016}"
+    t "Waste of time."
 
     play sound sfx_0082
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
@@ -757,7 +757,7 @@ label ch18_2_scene_708:
     s "Siesta, you're safe… Waah!?{#ch18_s_147}"
 
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # シエスタ：サイトさん死んでください！  [voice 14791]
@@ -814,7 +814,7 @@ label ch18_2_scene_709:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay19    image=+944, level=151, dir=1A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+396, level=151, dir=1A]
@@ -861,7 +861,7 @@ label ch18_2_scene_709:
     # [SPRITE   lay19    level=152]
     # サイト：そ、そんなこと言ったって……うわわっ！  [voice 11828]
     voice "ch18_s_151"
-    s "B-But… Waaah!{#ch18_s_151}"
+    s "B-But… Waaah!"
 
     # → next scene 712
     jump ch18_2_scene_712
@@ -872,7 +872,7 @@ label ch18_2_scene_710:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay19    image=+944, level=151, dir=1A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay2     level=155]
@@ -912,7 +912,7 @@ label ch18_2_scene_710:
     # [SPRITE   lay19    level=152]
     # サイト：そ、そんなこと言ったって……うわわっ！  [voice 11830]
     voice "ch18_s_153"
-    s "B-But… Waaah!{#ch18_s_153}"
+    s "B-But… Waaah!"
 
     # → next scene 712
     jump ch18_2_scene_712
@@ -923,7 +923,7 @@ label ch18_2_scene_711:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay19    image=+944, level=151, dir=1A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay5     image=+396, level=151, dir=1A]
@@ -978,7 +978,7 @@ label ch18_2_scene_712:
     # [SPRITE   lay2     image=+526, level=155, dir=2A]
     # [SPRITE   lay5     image=+429, level=151, dir=2A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay19    hide]
@@ -1089,7 +1089,7 @@ label ch18_2_scene_713:
     $ fade_fx("hallway_down")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：はぁ、はぁ……。  [voice 11838]

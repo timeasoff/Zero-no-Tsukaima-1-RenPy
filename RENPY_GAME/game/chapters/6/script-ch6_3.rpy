@@ -117,7 +117,7 @@ label ch6_3_s1164:
     h "Let me see… this top one, with the delicate craftsmanship, is…"
     # [SPRITE lay5 +390]
     voice "ch6.3_s_010"
-    s "Princess…{#ch6_3_d004}"
+    s "Princess…"
     # 【選択肢】src L1259-1261 → scenes 1165-1167
     menu:
         "I'll buy it for you":
@@ -155,7 +155,7 @@ label ch6_3_s1166:
     voice "ch6.3_h_018"
     h "But those are things that have been in our house for a long time, or gifts given to it. They are not things that belong to me personally."
     voice "ch6.3_s_014"
-    s "Princess…{#ch6_3_d006}"
+    s "Princess…"
     voice "ch6.3_h_019"
     h "The ring itself may be cheap, but choosing it for myself is what makes it enjoyable. That is a value that cannot be put a price on."
     # → next scene 1168

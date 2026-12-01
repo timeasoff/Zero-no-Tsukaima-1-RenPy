@@ -37,7 +37,7 @@ label ch10_2:
     # [SPRITE lay1 image=+302 → l 1]
     label ch10_451:
         $ show_sprites(("si 1", "l 1"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ fade_fx("louise_room_night")
         # シエスタ：ミス・ヴァリエール。 / 短い間でしたがお世話になりました。  [voice 15109]
         voice "ch10_si_032"
@@ -65,17 +65,17 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_452:
         $ show_sprites(("si 1", "l 1"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("si 1"))
         $ show_sprites(("l 1"))
         # サイト：そういえば、シエスタの部屋って。  [voice 13170]
         voice "ch10_s_063"
-        s "Say, Siesta's room... {#ch10_s_063}"
+        s "Say, Siesta's room… {#ch10_s_063}"
         # JA[13170]: サイト：そういえば、シエスタの部屋って。
         # [SPRITE lay2 image=+495 → si 2]
         # シエスタ：はい。 / この前、ミス・ヴァリエールが魔法を使って / メチャクチャにしてしまって……。  [voice 15111]
         voice "ch10_si_034"
-        si "Yes. / Before, Miss Varière used magic / and completely wrecked it... {#ch10_si_034}"
+        si "Yes. / Before, Miss Varière used magic / and completely wrecked it… {#ch10_si_034}"
         # JA[15111]: シエスタ：はい。 / この前、ミス・ヴァリエールが魔法を使って / メチャクチャにしてしまって……。
         # [SPRITE lay2 image=+493 → si 1]
         # シエスタ：って、サイトさん忘れてたんですか？  [voice 15112]
@@ -85,12 +85,12 @@ label ch10_2:
         # [SPRITE lay5 image=+429 → s 1]
         # サイト：ご、ごめん。  [voice 13171]
         voice "ch10_s_064"
-        s "I-I'm sorry. {#ch10_s_064}"
+        s "I-I'm sorry. "
         # JA[13171]: サイト：ご、ごめん。
         # [SPRITE lay7 image=+957 → h 2 sad]
         # ハルナ：平賀くん……ひどい。  [voice 2519]
         voice "ch10_h_065"
-        ha "Hiraga-kun... that's awful. {#ch10_h_065}"
+        ha "Hiraga-kun… that's awful. {#ch10_h_065}"
         # JA[2519]: ハルナ：平賀くん……ひどい。
         # [SPRITE lay1 image=+302 → l 1]
         # ルイズ：必要なものがあれば言ってね、シエスタ。 / わたしにも少し責任があるから、 / 何かあれば買い足してあげるわ。  [voice 7150]
@@ -108,7 +108,7 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_453:
         $ show_sprites(("si 3", "l 1"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("si 3"))
         # サイト：そっか……。 / じゃあ、引越しの手伝いをするよ。  [voice 13172]
         voice "ch10_s_065"
@@ -139,7 +139,7 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_454:
         $ show_sprites(("si 1", "l 3"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("si 1"))
         $ show_sprites(("l 3"))
         # サイト：そっか……。 / 部屋が新しくなって良かったよな。  [voice 13174]
@@ -154,7 +154,7 @@ label ch10_2:
         # [SPRITE lay5 image=+429 → s 1]
         # サイト：ご、ごめん。  [voice 13175]
         voice "ch10_s_068"
-        s "I-I'm sorry. {#ch10_s_068}"
+        s "I-I'm sorry. "
         # JA[13175]: サイト：ご、ごめん。
         # [SPRITE lay1 image=+306 → l 3]
         # ルイズ：な、なによ。 / そこで謝ると、わたしが悪役みたいじゃない！  [voice 7151]
@@ -165,7 +165,7 @@ label ch10_2:
         # [SPRITE lay5 image=+396 → s 1]
         # サイト：まあ、この場合……悪いのは……。  [voice 13176]
         voice "ch10_s_069"
-        s "Well, in this case... who's at fault... {#ch10_s_069}"
+        s "Well, in this case… who's at fault… {#ch10_s_069}"
         # JA[13176]: サイト：まあ、この場合……悪いのは……。
         # [SPRITE lay1 image=+335 → l 2]
         # ルイズ：なにかしら？ / サイト？  [voice 7152]
@@ -186,11 +186,11 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_455:
         $ show_sprites(("l 1"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("si 1", "h 2"))
         # シエスタ：……あっ！ / そ、それでですね！ / もしよろしかったら、  [voice 15115]
         voice "ch10_si_038"
-        si "Oh! / Um! / If it's OK... {#ch10_si_038}"
+        si "Oh! / Um! / If it's OK… {#ch10_si_038}"
         # JA[15115]: シエスタ：……あっ！ / そ、それでですね！ / もしよろしかったら、
         # [SPRITE lay2 image=+524 → si 3]
         # シエスタ：ハルナさんも一緒にわたしの部屋に来たら / どうかなって思ったんです。  [voice 15116]
@@ -219,7 +219,7 @@ label ch10_2:
         # [SPRITE lay5 image=+429 → s 1]
         # サイト：そ、それはそうだけど。  [voice 13179]
         voice "ch10_s_072"
-        s "It's true, but... {#ch10_s_072}"
+        s "It's true, but… {#ch10_s_072}"
         # JA[13179]: サイト：そ、それはそうだけど。
         # ルイズ：それもそうね。  [voice 7153]
         voice "ch10_l_012"
@@ -228,7 +228,7 @@ label ch10_2:
         # [SPRITE lay5 image=+396 → s 1]
         # ルイズ：これ以上、わたしの部屋が２人の居候に / 占拠されるのも正直困るし……。 / どう、ハルナ？  [voice 7154]
         voice "ch10_l_013"
-        l "Honestly, it's troubling if my room is occupied by two boarders / any longer... / What do you think, Haruna? {#ch10_l_013}"
+        l "Honestly, it's troubling if my room is occupied by two boarders / any longer… / What do you think, Haruna? {#ch10_l_013}"
         # JA[7154]: ルイズ：これ以上、わたしの部屋が２人の居候に / 占拠されるのも正直困るし……。 / どう、ハルナ？
         # ハルナ：はい、分かりました。  [voice 2522]
         voice "ch10_h_068"
@@ -236,7 +236,7 @@ label ch10_2:
         # JA[2522]: ハルナ：はい、分かりました。
         # サイト：……。  [voice 13180]
         voice "ch10_s_073"
-        s "...... {#ch10_s_073}"
+        s "…… "
         # JA[13180]: サイト：……。
         # ルイズ：あら、どうしたの？ / 納得できてない顔ね。  [voice 7155]
         voice "ch10_l_014"
@@ -244,7 +244,7 @@ label ch10_2:
         # JA[7155]: ルイズ：あら、どうしたの？ / 納得できてない顔ね。
         # サイト：……。  [voice 13181]
         voice "ch10_s_074"
-        s "...... {#ch10_s_074}"
+        s "…… {#dupmerge_0020}"
         # JA[13181]: サイト：……。
         # ルイズ：心配かもしれないけど、 / ハルナのことはシエスタに任せなさい。 / それが１番いいのよ、たぶん。  [voice 7156]
         voice "ch10_l_015"
@@ -252,7 +252,7 @@ label ch10_2:
         # JA[7156]: ルイズ：心配かもしれないけど、 / ハルナのことはシエスタに任せなさい。 / それが１番いいのよ、たぶん。
         # サイト：……うん。  [voice 13182]
         voice "ch10_s_075"
-        s "...... Yes. {#ch10_s_075}"
+        s "…… Yes. {#ch10_s_075}"
         # JA[13182]: サイト：……うん。
         # → next scene 456
         jump ch10_456
@@ -264,25 +264,25 @@ label ch10_2:
     # [BG stage image=+28]
     label ch10_456:
         $ fade_fx("sky_night")
-        play music t19 fadein 1.0
+        $ play_bgm("t19", fadein=1.0)
         $ fade_fx("yard_night")
         $ show_sprites(("s 1"))
         # サイト：……。  [voice 13183]
         voice "ch10_s_076"
-        s "...... {#ch10_s_076}"
+        s "…… {#dupmerge_0021}"
         # JA[13183]: サイト：……。
         # サイト：（シエスタの部屋に２人が移って……）
-        s "(The two of them moved into Siesta's room…) {#ch10_s_077}"
+        th "The two of them moved into Siesta's room…{#ch10_s_077}"
         # JA[null]: サイト：（シエスタの部屋に２人が移って……）
         # サイト：（なんかルイズと２人きりだと、 / 部屋が広く感じるっつーか……）
-        s "(With just Louise and me, the room feels spacious…) {#ch10_s_078}"
+        th "With just Louise and me, the room feels spacious…{#ch10_s_078}"
         # JA[null]: サイト：（なんかルイズと２人きりだと、 / 部屋が広く感じるっつーか……）
         # サイト：（……なんとなく、抜け出してきちゃったけど）
-        s "(...I kind of slipped out but){#ch10_s_079}"
+        th "…I kind of slipped out but{#ch10_s_079}"
         # JA[null]: サイト：（……なんとなく、抜け出してきちゃったけど）
         # サイト：……。  [voice 13184]
         voice "ch10_s_080"
-        s "...... {#ch10_s_080}"
+        s "…… "
         # JA[13184]: サイト：……。
         # サイト：まあ、いいか。 / きれいな月夜だし。  [voice 13185]
         voice "ch10_s_081"
@@ -298,7 +298,7 @@ label ch10_2:
         # JA[13186]: サイト：あれ？ / 春奈？
         # ハルナ：どうしたの？ / こんなところで……。  [voice 2524]
         voice "ch10_h_070"
-        ha "What's wrong? / In a place like this... {#ch10_h_070}"
+        ha "What's wrong? / In a place like this… {#ch10_h_070}"
         # JA[2524]: ハルナ：どうしたの？ / こんなところで……。
         # サイト：眠れなかったんで、ちょっと月を見てた。  [voice 13187]
         voice "ch10_s_083"
@@ -310,10 +310,10 @@ label ch10_2:
         # JA[2525]: ハルナ：あ！ / じゃあ私と同じね。
         # [EVENT_CG event image=+273]
         $ dissolve_fx("ha_moon", type="cg")
-        play music t16 fadein 1.0
+        $ play_bgm("t16", fadein=1.0)
         # ハルナ：きれいな月だね。 / 夜空に月が２つ。 / 不思議な光景よね……ホント。  [voice 2527]
         voice "ch10_h_072"
-        ha "A beautiful moon. / Two moons in the night sky. / Mysterious scene, isn't it... really. {#ch10_h_072}"
+        ha "A beautiful moon. / Two moons in the night sky. / Mysterious scene, isn't it… really. {#ch10_h_072}"
         # JA[2527]: ハルナ：きれいな月だね。 / 夜空に月が２つ。 / 不思議な光景よね……ホント。
         # サイト：まったくだよな。  [voice 13189]
         voice "ch10_s_084"
@@ -333,7 +333,7 @@ label ch10_2:
         # JA[2529]: ハルナ：だって、こんなに自分が何もできないなんて、 / 思ってもみなかったから。
         # サイト：……。  [voice 13191]
         voice "ch10_s_086"
-        s "...... {#ch10_s_086}"
+        s "…… "
         # JA[13191]: サイト：……。
         # 【選択肢】最初は誰だってそんなもの → scene 457
         # 【選択肢】確かにひどかった → scene 458
@@ -351,7 +351,7 @@ label ch10_2:
     # [EVENT_CG event image=+273]
     label ch10_457:
         $ dissolve_fx("ha_moon", type="cg")
-        play music t16 fadein 1.0
+        $ play_bgm("t16", fadein=1.0)
         $ show_sprites(("ha 1 happy", "s 1"))
         # サイト：最初は誰だってそんなものだよ。  [voice 13192]
         voice "ch10_s_087"
@@ -378,7 +378,7 @@ label ch10_2:
     # [EVENT_CG event image=+273]
     label ch10_458:
         $ dissolve_fx("ha_moon", type="cg")
-        play music t16 fadein 1.0
+        $ play_bgm("t16", fadein=1.0)
         $ show_sprites(("ha 1 happy", "s 1"))
         # サイト：確かにひどかったよな。  [voice 13194]
         voice "ch10_s_089"
@@ -386,12 +386,12 @@ label ch10_2:
         # JA[13194]: サイト：確かにひどかったよな。
         # ハルナ：うっ……。 / やっぱり平賀くんもそう思う？  [voice 2532]
         voice "ch10_h_077"
-        ha "Ugh... / Hiraga-kun thinks so too? {#ch10_h_077}"
+        ha "Ugh… / Hiraga-kun thinks so too? {#ch10_h_077}"
         # JA[2532]: ハルナ：うっ……。 / やっぱり平賀くんもそう思う？
         $ tndl(30)
         # サイト：あ、いや……。  [voice 13195]
         voice "ch10_s_090"
-        s "Ah, no... {#ch10_s_090}"
+        s "Ah, no… {#ch10_s_090}"
         # JA[13195]: サイト：あ、いや……。
         # → next scene 460
         jump ch10_460
@@ -401,7 +401,7 @@ label ch10_2:
     # [EVENT_CG event image=+273]
     label ch10_459:
         $ dissolve_fx("ha_moon", type="cg")
-        play music t16 fadein 1.0
+        $ play_bgm("t16", fadein=1.0)
         $ show_sprites(("ha 1 happy", "s 1"))
         # サイト：頑張っていたとは思うよ。  [voice 13196]
         voice "ch10_s_091"
@@ -413,7 +413,7 @@ label ch10_2:
         # JA[2533]: ハルナ：でも、頑張っているだけじゃダメ / なんだよね。
         # サイト：ま、まあ、そうなんだけど。  [voice 13197]
         voice "ch10_s_092"
-        s "Well, yes, but... {#ch10_s_092}"
+        s "Well, yes, but… {#ch10_s_092}"
         # JA[13197]: サイト：ま、まあ、そうなんだけど。
         # → next scene 460
         jump ch10_460
@@ -423,7 +423,7 @@ label ch10_2:
     # [EVENT_CG event image=+273]
     label ch10_460:
         $ dissolve_fx("ha_moon", type="cg")
-        play music t16 fadein 1.0
+        $ play_bgm("t16", fadein=1.0)
         $ show_sprites(("h 2", "s 1"))
         # ハルナ：はあ、やっぱりお嬢様育ちだったのかな？ / 私。  [voice 2534]
         voice "ch10_h_079"
@@ -431,7 +431,7 @@ label ch10_2:
         # JA[2534]: ハルナ：はあ、やっぱりお嬢様育ちだったのかな？ / 私。
         # サイト：……。  [voice 13198]
         voice "ch10_s_093"
-        s "...... {#ch10_s_093}"
+        s "…… "
         # JA[13198]: サイト：……。
         # ハルナ：私の家ってね、ちょっとだけお金持ちだったの。  [voice 2535]
         voice "ch10_h_080"
@@ -439,7 +439,7 @@ label ch10_2:
         # JA[2535]: ハルナ：私の家ってね、ちょっとだけお金持ちだったの。
         # ハルナ：ちょこっとだけセレブ……みたいな感じ。  [voice 2536]
         voice "ch10_h_081"
-        ha "Just a little like a celebrity... feel. {#ch10_h_081}"
+        ha "Just a little like a celebrity… feel. {#ch10_h_081}"
         # JA[2536]: ハルナ：ちょこっとだけセレブ……みたいな感じ。
         # サイト：へえ、そうなんだ。  [voice 13199]
         voice "ch10_s_094"
@@ -447,7 +447,7 @@ label ch10_2:
         # JA[13199]: サイト：へえ、そうなんだ。
         # ハルナ：でも、パパもママも忙しくて、 / 家事は通いのハウスキーパーまかせでね……。  [voice 2537]
         voice "ch10_h_082"
-        ha "But Mom and Dad are busy, / and housework is entrusted to a visiting housekeeper... {#ch10_h_082}"
+        ha "But Mom and Dad are busy, / and housework is entrusted to a visiting housekeeper… {#ch10_h_082}"
         # JA[2537]: ハルナ：でも、パパもママも忙しくて、 / 家事は通いのハウスキーパーまかせでね……。
         # ハルナ：おかげで家事をおぼえる機会もなくて、 / ホントに何もできなくなっちゃって。  [voice 2538]
         voice "ch10_h_083"
@@ -455,7 +455,7 @@ label ch10_2:
         # JA[2538]: ハルナ：おかげで家事をおぼえる機会もなくて、 / ホントに何もできなくなっちゃって。
         # サイト：ああ、それで……。  [voice 13200]
         voice "ch10_s_095"
-        s "Ah, therefore... {#ch10_s_095}"
+        s "Ah, therefore… {#ch10_s_095}"
         # JA[13200]: サイト：ああ、それで……。
         # ハルナ：一応、料理くらい勉強しようと思ってたんだよ？ / まさかこんな形で勉強することになるなんて、 / 全然思ってなかったけど。  [voice 2539]
         voice "ch10_h_084"
@@ -467,7 +467,7 @@ label ch10_2:
         # JA[13201]: サイト：ま、それは確かに。
         # ハルナ：そんなわけでね。 / 私、家ではずっとひとりぼっちだったの。  [voice 2540]
         voice "ch10_h_085"
-        ha "Therefore... / I was always alone at home. {#ch10_h_085}"
+        ha "Therefore… / I was always alone at home. {#ch10_h_085}"
         # JA[2540]: ハルナ：そんなわけでね。 / 私、家ではずっとひとりぼっちだったの。
         # ハルナ：だから、今みたいにみんなでわいわいするのって / すごく新鮮だったんだよ。  [voice 2541]
         voice "ch10_h_086"
@@ -475,11 +475,11 @@ label ch10_2:
         # JA[2541]: ハルナ：だから、今みたいにみんなでわいわいするのって / すごく新鮮だったんだよ。
         # ハルナ：疲れるときもあるけどね。  [voice 2542]
         voice "ch10_h_087"
-        ha "Sometimes tiring, but... {#ch10_h_087}"
+        ha "Sometimes tiring, but… {#ch10_h_087}"
         # JA[2542]: ハルナ：疲れるときもあるけどね。
         # サイト：俺も時々……。 / いや、しょっちゅうかな？  [voice 13202]
         voice "ch10_s_097"
-        s "I sometimes too... / No, quite often? {#ch10_s_097}"
+        s "I sometimes too… / No, quite often? {#ch10_s_097}"
         # JA[13202]: サイト：俺も時々……。 / いや、しょっちゅうかな？
         # ハルナ：ふふっ。 / そういえば、お芝居楽しかったね。  [voice 2543]
         voice "ch10_h_088"
@@ -487,15 +487,15 @@ label ch10_2:
         # JA[2543]: ハルナ：ふふっ。 / そういえば、お芝居楽しかったね。
         # ハルナ：平賀くんがいて……みんながいて……。 / ウェザリーさんもいて。  [voice 2544]
         voice "ch10_h_089"
-        ha "Hiraga-kun was there... Everyone was there. / Ms. Wesley was there too. {#ch10_h_089}"
+        ha "Hiraga-kun was there… Everyone was there. / Ms. Wesley was there too. {#ch10_h_089}"
         # JA[2544]: ハルナ：平賀くんがいて……みんながいて……。 / ウェザリーさんもいて。
         # サイト：そっか……。  [voice 13203]
         voice "ch10_s_098"
-        s "I see... {#ch10_s_098}"
+        s "I see… {#ch10_s_098}"
         # JA[13203]: サイト：そっか……。
         # ハルナ：うん。  [voice 2545]
         voice "ch10_h_090"
-        ha "Yes. {#ch10_h_090}"
+        ha "Yes. "
         # JA[2545]: ハルナ：うん。
         # ハルナ：あ、ごめんね、私ひとりでしゃべっちゃって。 / 明日も早いから、私もう行くね！  [voice 2546]
         voice "ch10_h_091"
@@ -511,7 +511,7 @@ label ch10_2:
         # JA[2547]: ハルナ：今度は平賀くんの話も聞かせてね！
         # サイト：え？ / あ……うん。  [voice 13205]
         voice "ch10_s_100"
-        s "Eh? / Ah... yes. {#ch10_s_100}"
+        s "Eh? / Ah… yes. {#ch10_s_100}"
         # JA[13205]: サイト：え？ / あ……うん。
         # ハルナ：約束だからね～～。  [voice 2548]
         voice "ch10_h_093"
@@ -519,10 +519,10 @@ label ch10_2:
         # JA[2548]: ハルナ：約束だからね～～。
         # サイト：……。  [voice 13206]
         voice "ch10_s_101"
-        s "...... {#ch10_s_101}"
+        s "…… "
         # JA[13206]: サイト：……。
         # サイト：（どうして女の子の話って / あんなにとりとめがないのかな？ / 女の子っていうのはよく分からん）
-        s "(Why are girls' talks / so rambling like that? / I don't understand girls at all.){#ch10_s_102}"
+        th "Why are girls' talks / so rambling like that? / I don't understand girls at all.{#ch10_s_102}"
         # JA[null]: サイト：（どうして女の子の話って / あんなにとりとめがないのかな？ / 女の子っていうのはよく分からん）
         # → next scene 461
         jump ch10_461
@@ -539,12 +539,12 @@ label ch10_2:
     # [SPRITE lay20 image=+1061 → w 1]
     label ch10_461:
         $ fade_fx("sky")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ fade_fx("classroom")
         $ fade_fx("osman_cabinet")
         $ show_sprites(("o 1", "w 1"))
         # サイト：（そして翌日。 / いつものように授業を受けていた休み時間。 / ルイズがひとつの知らせを持ってきた）
-        s "(The next day. / During lunch break as usual attending classes. / Louise brought one notice.){#ch10_s_103}"
+        th "The next day. / During lunch break as usual attending classes. / Louise brought one notice.{#ch10_s_103}"
         # JA[null]: サイト：（そして翌日。 / いつものように授業を受けていた休み時間。 / ルイズがひとつの知らせを持ってきた）
         # サイト：ウェザリーさんが学院に来たって？ / いったい何をしに？  [voice 13207]
         voice "ch10_s_104"
@@ -552,7 +552,7 @@ label ch10_2:
         # JA[13207]: サイト：ウェザリーさんが学院に来たって？ / いったい何をしに？
         # ルイズ：さあ、分からないわ。 / 今、オールド・オスマンと、 / 話をしてるみたいだけど……。  [voice 7157]
         voice "ch10_l_016"
-        l "I don't know. / Right now Old Osmond seems to be talking... {#ch10_l_016}"
+        l "I don't know. / Right now Old Osmond seems to be talking… {#ch10_l_016}"
         # JA[7157]: ルイズ：さあ、分からないわ。 / 今、オールド・オスマンと、 / 話をしてるみたいだけど……。
         # サイト：あの演劇の時、なにかあったのかな。 / 行ってみるか。  [voice 13208]
         voice "ch10_s_105"
@@ -564,7 +564,7 @@ label ch10_2:
         # JA[7158]: ルイズ：うん。
         # オスマン：ほう、学院の生徒達があなたの劇団で……。  [voice 4506]
         voice "ch10_o_007"
-        o "Ho, academy students in your theater troupe... {#ch10_o_007}"
+        o "Ho, academy students in your theater troupe… {#ch10_o_007}"
         # JA[4506]: オスマン：ほう、学院の生徒達があなたの劇団で……。
         # ウェザリー：はい。 / 準備不足のなかでも素晴らしい / 舞台を見せてくれました。  [voice 16073]
         voice "ch10_w_001"
@@ -588,7 +588,7 @@ label ch10_2:
         # JA[16075]: ウェザリー：いえいえ、その先日の公演で / ヒロインを演じたミス・ハルナが、 / こちらにいるとのお話を聞きまして。
         # ウェザリー：聞けば、生徒ではないとか……。  [voice 16076]
         voice "ch10_w_004"
-        w "I heard she's not a student... {#ch10_w_004}"
+        w "I heard she's not a student… {#ch10_w_004}"
         # JA[16076]: ウェザリー：聞けば、生徒ではないとか……。
         # ウェザリー：そこで、もしよろしければ / 当劇団にスカウトさせていただけないかと / 思いまして、伺った次第です。  [voice 16077]
         voice "ch10_w_005"
@@ -596,7 +596,7 @@ label ch10_2:
         # JA[16077]: ウェザリー：そこで、もしよろしければ / 当劇団にスカウトさせていただけないかと / 思いまして、伺った次第です。
         # オスマン：スカウト……じゃと？  [voice 4509]
         voice "ch10_o_010"
-        o "Scout...? {#ch10_o_010}"
+        o "Scout…? {#ch10_o_010}"
         # JA[4509]: オスマン：スカウト……じゃと？
         # ウェザリー：はい。 / ミス・ハルナは身寄りもないとのこと。 / 悪い話ではないと思いますが？  [voice 16078]
         voice "ch10_w_006"
@@ -607,19 +607,19 @@ label ch10_2:
         c "Hmm. / In any case let's confirm main person's intention. {#ch10_c_004}"
         # JA[1203]: コルベール：……ふうむ。 / ともかく、本人の意思を確かめてみましょう。
         # （………。 / ……。 / …。）
-        s "(......... / ...... / ...){#ch10_s_119}"
+        th "……… / …… / …{#ch10_s_119}"
         # JA[null]: （………。 / ……。 / …。）
         # オスマン：……というわけなのじゃが？ / えー、どうかの、ハルナくん。  [voice 4510]
         voice "ch10_o_011"
-        o "It's that way... / Well then, Haruna-kun. {#ch10_o_011}"
+        o "It's that way… / Well then, Haruna-kun. {#ch10_o_011}"
         # JA[4510]: オスマン：……というわけなのじゃが？ / えー、どうかの、ハルナくん。
         # ウェザリー：どうかしら、ハルナ？ / 悪くない話だと思うけど……。  [voice 16079]
         voice "ch10_w_007"
-        w "How about it, Hannah? / Not a bad story I think... {#ch10_w_007}"
+        w "How about it, Hannah? / Not a bad story I think… {#ch10_w_007}"
         # JA[16079]: ウェザリー：どうかしら、ハルナ？ / 悪くない話だと思うけど……。
         # ハルナ：……。  [voice 2549]
         voice "ch10_h_094"
-        ha "...... {#ch10_h_094}"
+        ha "…… "
         # JA[2549]: ハルナ：……。
         # ハルナ：とてもありがたいお話だと思います。  [voice 2550]
         voice "ch10_h_095"
@@ -627,15 +627,15 @@ label ch10_2:
         # JA[2550]: ハルナ：とてもありがたいお話だと思います。
         # ハルナ：で、でも……その……。  [voice 2551]
         voice "ch10_h_096"
-        ha "But... that... / ... {#ch10_h_096}"
+        ha "But… that… / … {#ch10_h_096}"
         # JA[2551]: ハルナ：で、でも……その……。
         # ハルナ：数日だけ……。 / 数日だけ考えさせてくださいませんか？  [voice 2552]
         voice "ch10_h_097"
-        ha "A few days... / Please give me a few days. {#ch10_h_097}"
+        ha "A few days… / Please give me a few days. {#ch10_h_097}"
         # JA[2552]: ハルナ：数日だけ……。 / 数日だけ考えさせてくださいませんか？
         # ウェザリー：……。  [voice 16080]
         voice "ch10_w_008"
-        w "...... {#ch10_w_008}"
+        w "…… {#ch10_w_008}"
         # JA[16080]: ウェザリー：……。
         # → next scene 462
         jump ch10_462
@@ -646,7 +646,7 @@ label ch10_2:
     # [SPRITE lay5 image=+394 → s 1]
     label ch10_462:
         $ fade_fx("classroom")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("s 1"))
         # サイト：劇団へのスカウト！？  [voice 13209]
         voice "ch10_s_106"
@@ -654,7 +654,7 @@ label ch10_2:
         # JA[13209]: サイト：劇団へのスカウト！！
         # ハルナ：うん。  [voice 2553]
         voice "ch10_h_098"
-        ha "Yes. {#ch10_h_098}"
+        ha "Yes. "
         # JA[2553]: ハルナ：うん。
         # ルイズ：それで、どうしてウェザリーの誘いに / すぐ返事をしなかったの？  [voice 7159]
         voice "ch10_l_018"
@@ -666,15 +666,15 @@ label ch10_2:
         # JA[4157]: モンモランシー：そうよ、いいお話じゃない。
         # ハルナ：そ、それは、その……。  [voice 2554]
         voice "ch10_h_099"
-        ha "It's... that... {#ch10_h_099}"
+        ha "It's… that… {#ch10_h_099}"
         # JA[2554]: ハルナ：そ、それは、その……。
         # シエスタ：慣れないメイドのお仕事より、 / 望まれるお仕事の方が……。  [voice 15119]
         voice "ch10_si_042"
-        si "Rather than unfamiliar maid work, / desired work is better... {#ch10_si_042}"
+        si "Rather than unfamiliar maid work, / desired work is better… {#ch10_si_042}"
         # JA[15119]: シエスタ：慣れないメイドのお仕事より、 / 望まれるお仕事の方が……。
         # サイト：……。  [voice 13210]
         voice "ch10_s_107"
-        s "...... {#ch10_s_107}"
+        s "…… "
         # JA[13210]: サイト：……。
         # 【選択肢】いい話だと思う → scene 463
         # 【選択肢】どうなんだろう？ → scene 464
@@ -692,7 +692,7 @@ label ch10_2:
     # [BG stage image=+11]
     label ch10_463:
         $ fade_fx("classroom")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("s 1", "h 2"))
         # サイト：俺もいい話だと思うけど。  [voice 13211]
         voice "ch10_s_108"
@@ -700,10 +700,10 @@ label ch10_2:
         # JA[13211]: サイト：俺もいい話だと思うけど。
         $ tndl(30)
         # ハルナ：……。  [voice null]
-        ha "...... {#ch10_h_100}"
+        ha "…… "
         # JA[null]: ハルナ：……。
         # サイト：（な、なんだっていうんだ、春奈。 / 必死そうな目で俺を見て……）
-        s "(What is this, Haruna. / Looking at me with desperate eyes...){#ch10_s_109}"
+        th "What is this, Haruna. / Looking at me with desperate eyes…{#ch10_s_109}"
         # JA[null]: サイト：（な、なんだっていうんだ、春奈。 / 必死そうな目で俺を見て……）
         # → next scene 466
         jump ch10_466
@@ -713,16 +713,16 @@ label ch10_2:
     # [BG stage image=+11]
     label ch10_464:
         $ fade_fx("classroom")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("s 1", "h 2"))
         # サイト：（どうなんだろう？ / それでなくても慣れない世界なのに、 / 旅をしてまわるなんて……）
-        s "(I wonder? / Even though unfamiliar world, / traveling around...){#ch10_s_110}"
+        th "I wonder? / Even though unfamiliar world, / traveling around…{#ch10_s_110}"
         # JA[null]: サイト：（どうなんだろう？ / それでなくても慣れない世界なのに、 / 旅をしてまわるなんて……）
         # ハルナ：……。  [voice null]
-        ha "...... {#ch10_h_101}"
+        ha "…… "
         # JA[null]: ハルナ：……。
         # サイト：（な、なんだよ、春奈。 / 何かを期待するような目で俺を見て……）
-        s "(What is it, Haruna. / Looking at me expecting something...){#ch10_s_111}"
+        th "What is it, Haruna. / Looking at me expecting something…{#ch10_s_111}"
         # JA[null]: サイト：（な、なんだよ、春奈。 / 何かを期待するような目で俺を見て……）
         # → next scene 466
         jump ch10_466
@@ -732,17 +732,17 @@ label ch10_2:
     # [BG stage image=+11]
     label ch10_465:
         $ fade_fx("classroom")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("s 1", "h 2"))
         # サイト：（もし、春奈が劇団に入るとして。 / 俺はそれでいいって言い切れるのか？）
-        s "(If Haruna joins troupe. / Can I say it's OK?){#ch10_s_112}"
+        th "If Haruna joins troupe. / Can I say it's OK?{#ch10_s_112}"
         # JA[null]: サイト：（もし、春奈が劇団に入るとして。 / 俺はそれでいいって言い切れるのか？）
         # サイト：（もし劇団に入れば、春奈は学院から / 居なくなるんだぞ。 / それでいいのか？）
-        s "(If joins troupe, Haruna disappears from academy. / Is that OK?){#ch10_s_113}"
+        th "If joins troupe, Haruna disappears from academy. / Is that OK?{#ch10_s_113}"
         # JA[null]: サイト：（もし劇団に入れば、春奈は学院から / 居なくなるんだぞ。 / それでいいのか？）
         # サイト：な、なあ、春奈……。  [voice 13212]
         voice "ch10_s_114"
-        s "Well then, Haruna... {#ch10_s_114}"
+        s "Well then, Haruna… {#ch10_s_114}"
         # JA[13212]: サイト：な、なあ、春奈……。
         # ハルナ：な、なに、平賀くん！  [voice 2555]
         voice "ch10_h_102"
@@ -750,19 +750,19 @@ label ch10_2:
         # JA[2555]: ハルナ：な、なに、平賀くん！
         # サイト：……。  [voice 13213]
         voice "ch10_s_115"
-        s "...... {#ch10_s_115}"
+        s "…… "
         # JA[13213]: サイト：……。
         # サイト：あ……うん……。 / ごめん、なんでもない。  [voice 13214]
         voice "ch10_s_116"
-        s "Ah... yes... / Sorry, nothing. {#ch10_s_116}"
+        s "Ah… yes… / Sorry, nothing. {#ch10_s_116}"
         # JA[13214]: サイト：あ……うん……。 / ごめん、なんでもない。
         # ハルナ：そ、そう……。  [voice 2556]
         voice "ch10_h_103"
-        ha "Yes... that... {#ch10_h_103}"
+        ha "Yes… that… {#ch10_h_103}"
         # JA[2556]: ハルナ：そ、そう……。
         $ tndl(-30)
         # サイト：（ちくしょう！ / 俺が何を言えるっていうんだよ。 / ……くそっ！）
-        s "(Damn it! / What can I say... / ...damn it!){#ch10_s_117}"
+        th "Damn it! / What can I say… / …damn it!{#ch10_s_117}"
         # JA[null]: サイト：（ちくしょう！ / 俺が何を言えるっていうんだよ。 / ……くそっ！）
         # → next scene 466
         jump ch10_466
@@ -772,14 +772,14 @@ label ch10_2:
     # [BG stage image=+11]
     label ch10_466:
         $ fade_fx("classroom")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("k 1", "t 1"))
         # キュルケ：ウェザリーがハルナをスカウトに……ねぇ？ / どういうことかしら、タバサ。  [voice 3813]
         voice "ch10_k_001"
-        k "Wesley scouted Hannah... hmm? / What is it, Tabitha? {#ch10_k_001}"
+        k "Wesley scouted Hannah… hmm? / What is it, Tabitha? {#ch10_k_001}"
         # JA[3813]: キュルケ：ウェザリーがハルナをスカウトに……ねぇ？ / どういうことかしら、タバサ。
         # タバサ：……。  [voice null]
-        t "...... {#ch10_t_001}"
+        t "…… {#ch10_t_001}"
         # JA[null]: タバサ：……。
         # ハルナ：もう少しだけ考えます。 / 皆さん、ありがとうございました。  [voice 2557]
         voice "ch10_h_104"
@@ -787,7 +787,7 @@ label ch10_2:
         # JA[2557]: ハルナ：もう少しだけ考えます。 / 皆さん、ありがとうございました。
         # サイト：そうだな……。 / 急な話だし、もうちょっと / 考えてみたほうがいいよ。  [voice 13215]
         voice "ch10_s_118"
-        s "Yeah... / Sudden talk so a bit more / think it'd be good. {#ch10_s_118}"
+        s "Yeah… / Sudden talk so a bit more / think it'd be good. {#ch10_s_118}"
         # JA[13215]: サイト：そうだな……。 / 急な話だし、もうちょっと / 考えてみたほうがいいよ。
         # ハルナ：うん。 / そうするね。  [voice 2558]
         voice "ch10_h_105"

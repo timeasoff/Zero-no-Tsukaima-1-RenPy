@@ -31,7 +31,7 @@ label ch26_1_scene_934:
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0069
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：……。  [voice 12514]
     voice "ch26_s_001"
     s "…{#ch26_s_001}"
@@ -108,7 +108,7 @@ label ch26_1_scene_934:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # ルイズ：……。  [voice 6823]
@@ -148,7 +148,7 @@ label ch26_1_scene_934:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（でも、ルイズが春奈をかばうようなことを
-    s "(But for Louise to say something that sounds like she's protecting Haruna…){#ch26_s_010}"
+    th "But for Louise to say something that sounds like she's protecting Haruna…{#ch26_s_010}"
 
     # キュルケ：でもタバサは、連れて行くって
     voice "ch26_k_004"
@@ -250,7 +250,7 @@ label ch26_1_scene_935:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -283,7 +283,7 @@ label ch26_1_scene_936:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -325,7 +325,7 @@ label ch26_1_scene_936:
 
     # サイト：ルイズが口にしてる気持ちは、
     voice "ch26_s_024"
-    s "The feelings Louise is expressing are the feelings of all of us…{#ch26_s_024}"
+    s "The feelings Louise is expressing are the feelings of all of us…"
 
     # タバサ：……。
     t "…{#ch26_t_009}"
@@ -338,7 +338,7 @@ label ch26_1_scene_937:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -375,7 +375,7 @@ label ch26_1_scene_937:
 
     # サイト：ルイズが口にしてる気持ちは、
     voice "ch26_s_028"
-    s "The feelings Louise is expressing are the feelings of all of us…{#ch26_s_028}"
+    s "The feelings Louise is expressing are the feelings of all of us…"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -390,7 +390,7 @@ label ch26_1_scene_938:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -422,7 +422,7 @@ label ch26_1_scene_939:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うーん、どうしたもんかなぁ……。  [voice 12543]
     voice "ch26_s_031"
@@ -446,7 +446,7 @@ label ch26_1_scene_939:
 
     # サイト：え、まじ？  [voice 12545]
     voice "ch26_s_033"
-    s "Eh, seriously?{#ch26_s_033}"
+    s "Eh, seriously?"
 
     # シエスタ：はい、本当です。  [voice 15056]
     voice "ch26_si_009"
@@ -456,7 +456,7 @@ label ch26_1_scene_939:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：……！？  [voice 15687]
     voice "ch26_t_013"
-    t "…!?{#ch26_t_013}"
+    t "…!?"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -519,12 +519,12 @@ label ch26_1_scene_939:
     # [SPRITE   lay6     hide, reset]
     # [LAYER    lay0     hide, reset]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：……！？  [voice 15688]
     voice "ch26_t_014"
-    t "…!?{#ch26_t_014}"
+    t "…!?"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：どうしたの？  [voice 6835]
@@ -638,7 +638,7 @@ label ch26_1_scene_939:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15689]
     voice "ch26_t_015"
-    t "Mm.{#ch26_t_015}"
+    t "Mm."
 
     # サイト：よし、決まりだ。
     voice "ch26_s_040"
@@ -750,7 +750,7 @@ label ch26_1_scene_939:
 
     # タバサ：うん。  [voice 15691]
     voice "ch26_t_017"
-    t "Mm.{#ch26_t_017}"
+    t "Mm."
 
     play sound sfx_0065
     # [SPRITE   lay1     hide]
@@ -787,7 +787,7 @@ label ch26_1_scene_940:
     $ fade_fx("town")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：ふーっ、ようやく城に着いたぜ。  [voice 12557]
     voice "ch26_s_045"
@@ -875,7 +875,7 @@ label ch26_1_scene_941:
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay15    hide]
@@ -911,7 +911,7 @@ label ch26_1_scene_942:
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay15    hide]
@@ -948,7 +948,7 @@ label ch26_1_scene_943:
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay15    hide]

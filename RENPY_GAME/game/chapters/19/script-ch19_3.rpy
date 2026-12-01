@@ -10,7 +10,7 @@ label ch19_3_scene_764:
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # [LAYER    lay0     image=+658, level=160, dir=3A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+29, level=200]
     $ fade_fx("osman_cabinet")
     # [SPRITE   lay5     hide]
@@ -69,7 +69,7 @@ label ch19_3_scene_764:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様……。  [voice 97]
     voice "ch19_ak_007"
-    ak "Weatherly-sama…{#ch19_ak_007}"
+    ak "Weatherly-sama…"
 
     # ウェザリー：わたしが魔法を使えばいいだけの話よ。
     voice "ch19_w_010"
@@ -199,7 +199,7 @@ label ch19_3_scene_765:
     $ fade_fx("osman_cabinet")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # ウェザリー：さあ……殺しなさい。
@@ -330,7 +330,7 @@ label ch19_3_scene_765:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様……。  [voice 107]
     voice "ch19_ak_017"
-    ak "Weatherly-sama…{#ch19_ak_017}"
+    ak "Weatherly-sama…"
 
     # ウェザリー：今更命乞いなどしようとは思わない。
     voice "ch19_w_026"
@@ -373,7 +373,7 @@ label ch19_3_scene_765:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [SPRITE   lay10    hide]
     # [SPRITE   lay19    hide]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
@@ -473,13 +473,13 @@ label ch19_3_scene_766:
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+29, level=200]
     $ fade_fx("osman_cabinet")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：なんか変ですね２人とも。
@@ -584,13 +584,13 @@ label ch19_3_scene_767:
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+29, level=200]
     $ fade_fx("osman_cabinet")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+497, level=160, dir=1A]
     # シエスタ：サイトさん！
@@ -639,7 +639,7 @@ label ch19_3_scene_767:
 label ch19_3_scene_768:
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+29, level=200]
     $ fade_fx("osman_cabinet")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -650,7 +650,7 @@ label ch19_3_scene_768:
 
     # タバサ：うん。  [voice 15625]
     voice "ch19_t_051"
-    t "Mm.{#ch19_t_051}"
+    t "Mm."
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     hide]

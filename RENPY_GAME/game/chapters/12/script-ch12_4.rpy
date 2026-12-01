@@ -12,21 +12,21 @@ label ch12_4_scene_544:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # サイト：（ひとたび士気と統制を失った敵の部隊は
-    s "(Once the enemy loses morale and discipline, their units crumble surprisingly easily…){#ch12_s_135}"
+    th "Once the enemy loses morale and discipline, their units crumble surprisingly easily…{#ch12_s_135}"
 
     # サイト：（脱出した部隊ともども次々と鎮圧され、
-    s "(The units that tried to escape were suppressed one after another and surrendered.){#ch12_s_136}"
+    th "The units that tried to escape were suppressed one after another and surrendered.{#ch12_s_136}"
 
     # サイト：（こうして、トリスタニアを舞台にした
-    s "(Thus the conspiracy played out in Tristain lowered its curtain at last, leaving deep scars…){#ch12_s_137}"
+    th "Thus the conspiracy played out in Tristain lowered its curtain at last, leaving deep scars…{#ch12_s_137}"
 
     # サイト：（俺達はかりそめながらも
-    s "(And we regained a temporary peace…){#ch12_s_138}"
+    th "And we regained a temporary peace…{#ch12_s_138}"
 
     # サイト：（春奈の催眠魔法を直すには長い時間がかかる
-    s "(The hypnosis on Haruna would take long to undo, so for now the two personalities go on living side by side…){#ch12_s_139}"
+    th "The hypnosis on Haruna would take long to undo, so for now the two personalities go on living side by side…{#ch12_s_139}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -95,7 +95,7 @@ label ch12_4_scene_544:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様……。  [voice 44]
     voice "ch12_ak_078"
-    ak "Weatherly-sama…{#ch12_ak_078}"
+    ak "Weatherly-sama…"
 
     # アキナ：もともと貴族であったウェザリー様は
     voice "ch12_ak_079"
@@ -152,10 +152,10 @@ label ch12_4_scene_544:
     h "I see.{#ch12_h_025}"
 
     # サイト：（……ん、待てよ？
-    s "(Hm, wait a second. Haruna was…){#ch12_s_141}"
+    th "Hm, wait a second. Haruna was…{#ch12_s_141}"
 
     # サイト：（礼儀作法は大丈夫だけど
-    s "(She's fine with manners, but she can't do housework at all, can she…){#ch12_s_142}"
+    th "She's fine with manners, but she can't do housework at all, can she…{#ch12_s_142}"
 
     menu:
         "Mention it, just in case?{#ch12_4_c_544_1}":
@@ -170,7 +170,7 @@ label ch12_4_scene_545:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay21    hide]
@@ -198,7 +198,7 @@ label ch12_4_scene_545:
     h "I'll tell the maids to overlook a few small inconveniences…{#ch12_h_027}"
 
     # サイト：（……大丈夫かな？
-    s "(I hope it's all right… I just hope the Princess won't regret this…){#ch12_s_144}"
+    th "I hope it's all right… I just hope the Princess won't regret this…{#ch12_s_144}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -210,17 +210,17 @@ label ch12_4_scene_546:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # サイト：（ま、いいか……。
-    s "(Ah, let it be… Overthinking it means I lose, right?){#ch12_s_145}"
+    th "Ah, let it be… Overthinking it means I lose, right?{#ch12_s_145}"
 
     # サイト：（そういえば、いくら催眠術だからって、
-    s "(Still, even with hypnosis, how did Haruna suddenly become a first-class terrorist?){#ch12_s_146}"
+    th "Still, even with hypnosis, how did Haruna suddenly become a first-class terrorist?{#ch12_s_146}"
 
     # サイト：（もしかしてああ見えて、
-    s "(Maybe, for all I know, she was into guns and weapons or something?){#ch12_s_147}"
+    th "Maybe, for all I know, she was into guns and weapons or something?{#ch12_s_147}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：サイト、その顔は失礼なことを考えてる顔だね。  [voice 51]
@@ -228,7 +228,7 @@ label ch12_4_scene_546:
     ak "Saito, that face means you're thinking something rude.{#ch12_ak_086}"
 
     # サイト：（……うっ、なんで分かったんだろう。
-    s "(Ugh, how did she know? Akina's too sharp.){#ch12_s_148}"
+    th "Ugh, how did she know? Akina's too sharp.{#ch12_s_148}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay21    hide]
@@ -241,11 +241,11 @@ label ch12_4_scene_547:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # サイト：（し、知らないぞ……。
-    s "(I don't know anything… even though Haruna really can't do housework…){#ch12_s_149}"
+    th "I don't know anything… even though Haruna really can't do housework…{#ch12_s_149}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay21    hide]
@@ -257,7 +257,7 @@ label ch12_4_scene_548:
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # サイト：そ、そういえば、これからの春奈とアキナの
@@ -293,7 +293,7 @@ label ch12_4_scene_548:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
-    play music t16 fadein 1.0
+    $ play_bgm("t16", fadein=1.0)
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：じゃあな、サイト。  [voice 52]
     voice "ch12_ak_087"

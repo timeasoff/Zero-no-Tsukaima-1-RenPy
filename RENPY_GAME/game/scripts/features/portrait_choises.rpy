@@ -140,7 +140,8 @@ init python:
     def _choice_play_music(music):
         track = _choice_resolve_audio(music)
         if track is not None:
-            renpy.music.play(track, channel="music", fadeout=1.0, fadein=1.0)
+            # if_changed: не перезапускать уже играющий трек (см. bgm_helper.rpy)
+            renpy.music.play(track, channel="music", fadeout=1.0, fadein=1.0, if_changed=True)
 
     def _choice_bg_transform(pos):
         # Возвращает ту же трансформу фона, что используется в диалогах

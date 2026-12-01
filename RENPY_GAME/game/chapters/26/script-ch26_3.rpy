@@ -10,7 +10,7 @@ label ch26_3_scene_955:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+54, level=200]
     $ fade_fx("theatre_inside")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -35,7 +35,7 @@ label ch26_3_scene_955:
 
     # タバサ：でも……。  [voice 15696]
     voice "ch26_t_024"
-    t "But…{#ch26_t_024}"
+    t "But…"
 
     # サイト：いいって……。
     voice "ch26_s_091"
@@ -90,7 +90,7 @@ label ch26_3_scene_955:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん、大丈夫。  [voice 15697]
     voice "ch26_t_027"
-    t "Mm, I'm fine.{#ch26_t_027}"
+    t "Mm, I'm fine."
 
     play sound sfx_0064
     # [BG       stage    vibrate=14]
@@ -136,7 +136,7 @@ label ch26_3_scene_956:
     $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -173,7 +173,7 @@ label ch26_3_scene_956:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：……！？  [voice 15698]
     voice "ch26_t_028"
-    t "…!?{#ch26_t_028}"
+    t "…!?"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -214,7 +214,7 @@ label ch26_3_scene_956:
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # タバサ：シルフィード。  [voice 15699]
     voice "ch26_t_029"
-    t "Sylphid.{#ch26_t_029}"
+    t "Sylphid."
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：えっ、タバサ！？
@@ -319,7 +319,7 @@ label ch26_3_scene_956:
 
     # タバサ：うん。  [voice 15701]
     voice "ch26_t_033"
-    t "Mm.{#ch26_t_033}"
+    t "Mm."
 
     # サイト：相手は春奈なんだぞ。  [voice 12613]
     voice "ch26_s_103"
@@ -347,7 +347,7 @@ label ch26_3_scene_957:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -358,7 +358,7 @@ label ch26_3_scene_957:
     # [LAYER    lay0     image=+660, level=160, dir=3A]
     # タバサ：でも……。  [voice 15703]
     voice "ch26_t_035"
-    t "But…{#ch26_t_035}"
+    t "But…"
 
     # サイト：春奈を気絶させればいいんだろ？
     voice "ch26_s_106"
@@ -372,7 +372,7 @@ label ch26_3_scene_958:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -383,7 +383,7 @@ label ch26_3_scene_958:
     # [LAYER    lay0     image=+660, level=160, dir=3A]
     # タバサ：でも……。  [voice 15704]
     voice "ch26_t_036"
-    t "But…{#ch26_t_036}"
+    t "But…"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：ああ、分かってる。
@@ -397,7 +397,7 @@ label ch26_3_scene_958:
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # タバサ：うん。  [voice 15705]
     voice "ch26_t_037"
-    t "Mm.{#ch26_t_037}"
+    t "Mm."
 
     # → next scene 960
     jump ch26_3_scene_960
@@ -407,7 +407,7 @@ label ch26_3_scene_959:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -418,7 +418,7 @@ label ch26_3_scene_959:
     # [LAYER    lay0     image=+660, level=160, dir=3A]
     # タバサ：でも……。  [voice 15706]
     voice "ch26_t_038"
-    t "But…{#ch26_t_038}"
+    t "But…"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：いいんだ、手伝うよ。
@@ -438,11 +438,11 @@ label ch26_3_scene_960:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [LAYER    lay0     image=+660, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # サイト：（それにしても……。
-    s "(That aside… What on earth happened to Haruna?){#ch26_s_112}"
+    th "That aside… What on earth happened to Haruna?{#ch26_s_112}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：なあ、タバサ。
@@ -456,7 +456,7 @@ label ch26_3_scene_960:
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # タバサ：うん。  [voice 15708]
     voice "ch26_t_040"
-    t "Mm.{#ch26_t_040}"
+    t "Mm."
 
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：よし、それじゃあ……。
@@ -514,7 +514,7 @@ label ch26_3_scene_961:
     $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：勝った……か。  [voice 12628]
@@ -539,7 +539,7 @@ label ch26_3_scene_961:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：……！？  [voice 15710]
     voice "ch26_t_042"
-    t "…!?{#ch26_t_042}"
+    t "…!?"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -554,7 +554,7 @@ label ch26_3_scene_961:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # サイト：春奈じゃないって……。
     voice "ch26_s_122"
     s "Not Haruna…? You look exactly like Haruna to me!{#ch26_s_122}"
@@ -618,7 +618,7 @@ label ch26_3_scene_962:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -653,7 +653,7 @@ label ch26_3_scene_963:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -696,7 +696,7 @@ label ch26_3_scene_964:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]

@@ -218,7 +218,7 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             # [BGM play=+5 → t4] — музыка раньше фона
-            play music t4 fadein 1.0
+            $ play_bgm("t4", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay5 +423 → s 3]
@@ -246,7 +246,7 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "k 1 happy"))
             voice "ch7_l_010"
-            l "What did you just say!?{#ch7_l_010}"
+            l "What did you just say!?"
             # JA[7350]: なんですってえ！？
             # [lay6 +676 → k 1]
             $ show_sprites(("l 1 angry", "k 1"))
@@ -262,7 +262,7 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             # [BGM play=+5 → t4] — музыка раньше фона
-            play music t4 fadein 1.0
+            $ play_bgm("t4", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay5 +429 → s 3 sad]
@@ -272,7 +272,7 @@ label ch7:
             # JA[13488]: ルイズに任せるのは不安だったからだろ。
             # [lay1 +306 → l 1 angry]
             voice "ch7_l_011"
-            l "What did you just say!?{#ch7_l_011}"
+            l "What did you just say!?"
             # JA[7351]: なんですってえ！？
             $ tndl(-40)
             # [lay5 +396 → s 1 sad]
@@ -306,7 +306,7 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             # [BGM play=+5 → t4] — музыка раньше фона
-            play music t4 fadein 1.0
+            $ play_bgm("t4", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay5 +429 → s 3 sad]
@@ -345,7 +345,7 @@ label ch7:
     # [lay6 +676 → k 1]
     $ show_sprites(("l 1 angry", "k 1"))
     # [BGM play=+5 → t4] — музыка раньше фона
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG +41 → room_bed]
     $ fade_fx("room_bed")
     voice "ch7_k_010"
@@ -354,7 +354,7 @@ label ch7:
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("l 1 sad", "k 1"))
     voice "ch7_l_015"
-    l "……{#ch7_l_015}"
+    l "……"
     # JA[7355]: ……。
     # [lay6 hide]
     $ show_sprites(("l 1 sad"))
@@ -419,7 +419,7 @@ label ch7:
     s "Your Highness? Do you know something about this?{#ch7_s_014}"
     # JA[13494]: お姫さま？ / なんか知ってるんですか？
     voice "ch7_h_003"
-    h "……{#ch7_h_003}"
+    h "……"
     # JA[815]: ……。
     # [MSGOFF     msgoff()] — не портируется
     stop sound
@@ -477,7 +477,7 @@ label ch7:
     l "How… how utterly shallow of them! The nobles who are supposed to protect Your Highness… what a disgrace!{#ch7_l_021}"
     # JA[7361]: なんて……なんて浅はかなっ！ / 姫さまを守るべき貴族が……っ！ / なんてことを！
     voice "ch7_h_007"
-    h "Louise…{#ch7_h_007}"
+    h "Louise…"
     # JA[819]: ルイズ……。
     # [lay1 +335 → l 3]
     $ show_sprites(("l 3", "h 3 sad"))
@@ -662,7 +662,7 @@ label ch7:
             # [lay1 +302 → l 1]
             $ show_sprites(("l 1", "h 3"))
             # [BGM play=+19 → t18] — музыка раньше фона
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay1 hide]
@@ -685,12 +685,12 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             voice "ch7_l_026"
-            l "Saito! Don't go deciding things all on your own!{#ch7_l_026}"
+            l "Saito! Don't go deciding things all on your own!"
             # JA[7366]: ちょっとサイト！ / なに勝手に決めてるのよ！
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch7_s_020"
-            s "When Her Highness has put it that strongly, it's not something one can stop anymore.{#ch7_s_020}"
+            s "When Her Highness has put it that strongly, it's not something one can stop anymore."
             # JA[13500]: お姫さまにここまで言われちゃ、 / 止められないじゃないか。
             # [移動] → next(384)
 
@@ -704,7 +704,7 @@ label ch7:
             # [lay1 +302 → l 1]
             $ show_sprites(("l 1", "h 3"))
             # [BGM play=+19 → t18] — музыка раньше фона
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay1 hide]
@@ -727,13 +727,13 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             voice "ch7_l_027"
-            l "Saito! Don't go deciding things all on your own!{#ch7_l_027}"
+            l "Saito! Don't go deciding things all on your own!"
             # JA[7367]: ちょっとサイト！ / なに勝手に決めてるのよ！
             $ tndl(-40)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch7_s_022"
-            s "When Her Highness has put it that strongly, it's not something one can stop anymore.{#ch7_s_022}"
+            s "When Her Highness has put it that strongly, it's not something one can stop anymore."
             # JA[13502]: お姫さまにここまで言われちゃ、 / 止められないじゃないか。
             # [lay1 +308 → l 1 sad]
             $ show_sprites(("l 1 sad", "s 3 sad"))
@@ -752,7 +752,7 @@ label ch7:
             # [lay1 +302 → l 1]
             $ show_sprites(("l 1", "h 3"))
             # [BGM play=+19 → t18] — музыка раньше фона
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +41 → room_bed]
             $ fade_fx("room_bed")
             # [lay1 hide]
@@ -803,7 +803,7 @@ label ch7:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry", "s 3 sad"))
     # [BGM play=+19 → t18] — музыка раньше фона
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG +41 → room_bed]
     $ fade_fx("room_bed")
     # [lay1 +302 → l 1]
@@ -985,7 +985,7 @@ label ch7:
     w "But look at what happened. They burned down every village my father held and drove out the inhabitants.{#ch7_w_013}"
     # JA[16150]: ところがどうだい。 / 父が持っていた村すべてを焼き払い、 / 住人を追い払ったのさ。
     voice "ch7_h_022"
-    h "……{#ch7_h_022}"
+    h "……"
     # JA[834]: ……。
     voice "ch7_w_014"
     w "And the princess over there — her station was built on just such sacrifice, and yet she simply lives at ease. Is that something to be permitted?{#ch7_w_014}"
@@ -1014,7 +1014,7 @@ label ch7:
     # [lay5 +407 → s 2 sad]
     $ show_sprites(("s 2 sad", "w 1 angry"))
     voice "ch7_s_030"
-    s "That's…{#ch7_s_030}"
+    s "That's…"
     # JA[13510]: それは……。
 
     # ---- 【選択肢】 ----
@@ -1029,7 +1029,7 @@ label ch7:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad", "w 1 angry"))
             # [BGM play=+28 → t27] — музыка раньше фона
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +440 → s 4 sad]
@@ -1064,7 +1064,7 @@ label ch7:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad", "w 1 angry"))
             # [BGM play=+28 → t27] — музыка раньше фона
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
@@ -1092,7 +1092,7 @@ label ch7:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad", "w 1 angry"))
             # [BGM play=+28 → t27] — музыка раньше фона
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]

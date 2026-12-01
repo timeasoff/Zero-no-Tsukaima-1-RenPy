@@ -12,12 +12,12 @@ label sp_l1:
     voice "sp_l1_l_002"
     l "You're hun-gry, aren't you?"
     voice "sp_l1_s_002"
-    s "Ah... well... uh..."
+    s "Ah… well… uh…"
 
     menu:
-        "Looks like I'm actually getting hungry...":
+        "Looks like I'm actually getting hungry…":
             voice "sp_l1_s_003-2"
-            s "Looks like I'm actually getting hungry..."
+            s "Looks like I'm actually getting hungry…"
 
             th "Looks like it's best not to argue right now. If she gets mad, it'll just be a huge hassle."
 
@@ -28,7 +28,7 @@ label sp_l1:
             voice "sp_l1_s_003"
             s "Yep! Starving, totally starving!!"
 
-            th "I don't really understand it, but... I guess I should stay on her good side for now."
+            th "I don't really understand it, but… I guess I should stay on her good side for now."
             
             voice "sp_l1_s_004"
             s "Seriously, I'm absolutely starving!!"
@@ -51,15 +51,15 @@ label sp_l1:
             voice "sp_l1_s_008"
             s "Not in the slightest! Absolutely not! Not even a little bit!!"
 
-            th "I will firmly stand by my own will..."
+            th "I will firmly stand by my own will…"
 
             voice "sp_l1_l_009"
-            l "..."
+            l "…"
 
             th "Though, she actually seems to be angry!!"
 
             voice "sp_l1_s_009"
-            s "Oh, no... On second thought... my stomach might be empty..."
+            s "Oh, no… On second thought… my stomach might be empty…"
 
             voice "sp_l1_l_010"
             l "Really?"
@@ -83,14 +83,14 @@ label sp_l1:
     l "Come on, hurry up! We're going!"
 
     voice "sp_l1_s_007"
-    s "H-hey, hey now. What's with the sudden rush..."
+    s "H-hey, hey now. What's with the sudden rush…"
 
     $ fade_fx("dining_hall")
     $ show_sprites(("l 1 happy", "s 3"), anim_in="slide_right")
     
     pause(0.5)
     voice "sp_l1_l_007"
-    l "Here... eat."
+    l "Here… eat."
 
     $ show_sprites(("l 1 happy", "s 3 sad"))
     voice "sp_l1_s_012"
@@ -106,18 +106,18 @@ label sp_l1:
     voice "sp_l1_s_014"
     s "But how come?"
 
-    th "It is stew, right...? Why me?"
+    th "It is stew, right…? Why me?"
 
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "sp_l1_l_013"
-    l "Ah... W-well, d-don't misunderstand me!"
+    l "Ah… W-well, d-don't misunderstand me!"
 
     voice "sp_l1_l_014"
     l "It's not like I prepared this just to make you eat it!!"
 
     $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "sp_l1_l_015"
-    l "J-just, um..."
+    l "J-just, um…"
 
     voice "sp_l1_s_015"
     s "?"
@@ -127,11 +127,11 @@ label sp_l1:
     l "Y-yes, exactly! Because I just had extra!"
 
     voice "sp_l1_s_016"
-    s "Ah... alright. I get it, I get it. No need to get so mad."
+    s "Ah… alright. I get it, I get it. No need to get so mad."
 
     $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "sp_l1_l_017"
-    l "I-I'm not angry or anything. So... well? Are you going to eat it?"
+    l "I-I'm not angry or anything. So… well? Are you going to eat it?"
 
     $ show_sprites(("l 3 sad", "s 3"))
     voice "sp_l1_s_017"
@@ -139,7 +139,7 @@ label sp_l1:
 
     $ show_sprites(("l 3", "s 3"))
     voice "sp_l1_l_018"
-    l "W-well then..."
+    l "W-well then…"
 
     voice "sp_l1_s_018"
     s "Yeah. Here's the spoon."
@@ -149,13 +149,13 @@ label sp_l1:
     l "Here, say 'ahh'."
 
     voice "sp_l1_s_019"
-    s "...Huh?{#a?}"
+    s "…Huh?{#a?}"
 
     voice "sp_l1_l_020"
     l "I'm telling you, say 'ahh'."
 
     voice "sp_l1_s_020"
-    s "..."
+    s "…"
 
     menu:
         "Is this some kind of punishment game?":
@@ -179,13 +179,13 @@ label sp_l1:
             l "Come on! Say 'ahhh'!"
 
             voice "sp_l1_s_035"
-            "Ah, ahh..."
+            "Ah, ahh…"
 
-        "Ahh...":
+        "Ahh…":
             voice "sp_l1_s_031"
-            s "Ahh..."
+            s "Ahh…"
 
-            th "I have no idea what she's scheming, but... it's best not to cross her."
+            th "I have no idea what she's scheming, but… it's best not to cross her."
 
             voice "sp_l1_l_030"
             l "Oh, my, you're not being very honest with yourself today. I wish it were always like this."
@@ -202,7 +202,7 @@ label sp_l1:
             s "Ah, n-no, sorry. I was just joking."
             
             voice "sp_l1_l_022"
-            l "Good grief, you're a total idiot. You have no idea how a woman's heart works..."
+            l "Good grief, you're a total idiot. You have no idea how a woman's heart works…"
 
             voice "sp_l1_s_023"
             s "Huh? Woman's heart?"
@@ -215,7 +215,7 @@ label sp_l1:
 
     $ dissolve_fx("l_feed", type="cg")
     voice "sp_l1_s_025"
-    s "{i}Chews{/i}..."
+    s "{i}Chews{/i}…"
 
     voice "sp_l1_l_024"
     l "Is it good?"
@@ -231,19 +231,19 @@ label sp_l1:
 
     $ dissolve_fx("l_feed_2", type="cg")
     voice "sp_l1_l_026"
-    l "..."
+    l "…"
 
     voice "sp_l1_s_028"
     s "Seriously, having a proper meal is the only thing that brings me joy!!"
 
     voice "sp_l1_l_027"
-    l "..."
+    l "…"
 
     voice "sp_l1_s_029"
-    s "Hold on... Eh? What's going on? Louise?"
+    s "Hold on… Eh? What's going on? Louise?"
 
     voice "sp_l1_l_028"
-    l "..."
+    l "…"
 
     voice "sp_l1_s_030"
     s "Hey, hey. Louise-san."
@@ -251,7 +251,7 @@ label sp_l1:
     $ dissolve_fx("l_feed_3", type="cg")
     pause(0.5)
     voice "sp_l1_l_029"
-    l "...What?"
+    l "…What?"
 
     voice "sp_l1_s_036"
     s "Eh?"
@@ -260,10 +260,10 @@ label sp_l1:
     l "What, what is it?!"
 
     voice "sp_l1_s_037"
-    s "No... what's wrong?"
+    s "No… what's wrong?"
 
     voice "sp_l1_l_035"
-    l "Anyway... anyway, I'm just...!!"
+    l "Anyway… anyway, I'm just…!!"
 
     voice "sp_l1_s_038"
     s "N-no, I mean, what?"
@@ -274,9 +274,9 @@ label sp_l1:
     $ fade_fx("dining_hall", sprites=("s 3 sad"))
     pause(0.5)
     voice "sp_l1_s_039"
-    s "Oh... She ran off."
+    s "Oh… She ran off."
 
-    th "Why is she getting so mad anyway, she's such a weirdo..."
+    th "Why is she getting so mad anyway, she's such a weirdo…"
 
     $ show_sprites(None, anim_out="slide_right")
 

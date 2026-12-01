@@ -10,7 +10,7 @@ label ch15_2_scene_633:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -96,7 +96,7 @@ label ch15_2_scene_634:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：通しなさい！
     voice "ch15_l_028"
@@ -148,7 +148,7 @@ label ch15_2_scene_634:
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：きゃあ！  [voice 7078]
     voice "ch15_l_030"
-    l "Eek!{#ch15_l_030}"
+    l "Eek!"
 
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
@@ -157,10 +157,10 @@ label ch15_2_scene_634:
     s "Louise! Are you all right!{#ch15_s_051}"
 
     # サイト：（……砲撃だって？）
-    s "(Shelling, you said?){#ch15_s_052}"
+    th "Shelling, you said?{#ch15_s_052}"
 
     # サイト：（……くそ、冗談じゃないぜ。
-    s "(Damn, this is ridiculous. Why is shelling reaching the palace!?){#ch15_s_053}"
+    th "Damn, this is ridiculous. Why is shelling reaching the palace!?{#ch15_s_053}"
 
     play sound sfx_0064
     # [BG       stage    vibrate=14]
@@ -217,7 +217,7 @@ label ch15_2_scene_635:
     $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # アンリエッタ：それで、状況は……。  [voice 684]
     voice "ch15_h_001"
     h "So, the situation is…{#ch15_h_001}"
@@ -291,7 +291,7 @@ label ch15_2_scene_635:
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
     # 味方Ａ：報告します。  [voice 4262]
     voice "ch15_soldier_006"
-    soldier "Reporting.{#ch15_soldier_006}"
+    soldier "Reporting."
 
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：ラ・ヴェリエール家三女、
@@ -348,7 +348,7 @@ label ch15_2_scene_636:
     $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     play sound sfx_0057
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：姫さま！  [voice 7082]
@@ -455,7 +455,7 @@ label ch15_2_scene_637:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
@@ -477,12 +477,12 @@ label ch15_2_scene_637:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ですが、姫さま！  [voice 7090]
     voice "ch15_l_042"
-    l "But, Princess!{#ch15_l_042}"
+    l "But, Princess!"
 
     # [SPRITE   lay8     image=+768, level=160, dir=1A]
     # アンリエッタ：あなた達はわが国にとって、切り札なのです。
     voice "ch15_h_021"
-    h "You are our country's trump card. You must not act recklessly.{#ch15_h_021}"
+    h "You are our country's trump card. You must not act recklessly."
 
     # → next scene 640
     jump ch15_2_scene_640
@@ -492,7 +492,7 @@ label ch15_2_scene_638:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
@@ -514,12 +514,12 @@ label ch15_2_scene_638:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ですが、姫さま！  [voice 7091]
     voice "ch15_l_043"
-    l "But, Princess!{#ch15_l_043}"
+    l "But, Princess!"
 
     # [SPRITE   lay8     image=+768, level=160, dir=1A]
     # アンリエッタ：あなた達はわが国にとって、切り札なのです。
     voice "ch15_h_024"
-    h "You are our country's trump card. You must not act recklessly.{#ch15_h_024}"
+    h "You are our country's trump card. You must not act recklessly."
 
     # → next scene 640
     jump ch15_2_scene_640
@@ -529,7 +529,7 @@ label ch15_2_scene_639:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     hide]
@@ -564,7 +564,7 @@ label ch15_2_scene_639:
     # [SPRITE   lay8     image=+768, level=160, dir=1A]
     # アンリエッタ：あなた達はわが国にとって、切り札なのです。
     voice "ch15_h_026"
-    h "You are our country's trump card. You must not act recklessly.{#ch15_h_026}"
+    h "You are our country's trump card. You must not act recklessly."
 
     # → next scene 640
     jump ch15_2_scene_640
@@ -574,7 +574,7 @@ label ch15_2_scene_640:
     # [SPRITE   lay8     image=+768, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -602,7 +602,7 @@ label ch15_2_scene_640:
     commander "Reporting!{#ch15_commander_011}"
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # 将校：アルビオン方面より敵艦隊の出撃が
     voice "ch15_commander_012"
     commander "Enemy fleet spotted departing from the direction of Albion.{#ch15_commander_012}"
@@ -666,7 +666,7 @@ label ch15_2_scene_641:
     $ dissolve_fx("h_l_audience", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # ルイズ：姫さま……いえ、女王陛下。  [voice 7097]
     voice "ch15_l_049"
     l "Princess… no, Your Majesty.{#ch15_l_049}"
@@ -804,7 +804,7 @@ label ch15_2_scene_642:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # サイト：なあ、ルイズ、ほんとに虚無を使うのか？  [voice 13083]

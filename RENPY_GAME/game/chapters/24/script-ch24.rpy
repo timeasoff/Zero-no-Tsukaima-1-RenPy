@@ -30,7 +30,7 @@ label ch24_1_scene_894:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+7]
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：シエスタ！  [voice 7990]
     voice "ch24_s_001"
@@ -129,7 +129,7 @@ label ch24_1_scene_894:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
     # サイト：（……やったぞっ！
-    s "(…Yes! Soon I'll get to see Siesta in a sailor uniform!!){#ch24_s_011}"
+    th "…Yes! Soon I'll get to see Siesta in a sailor uniform!!{#ch24_s_011}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -139,7 +139,7 @@ label ch24_1_scene_894:
     $ dissolve_fx("si_sailor", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # シエスタ：サイトさんっ……お待たせしましたっ！！  [voice 14159]
     voice "ch24_si_010"
     si "Saito-san… Sorry to keep you waiting!!{#ch24_si_010}"
@@ -202,7 +202,7 @@ label ch24_1_scene_894:
     $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # ルイズ：どこ見てるのよっ！！
     voice "ch24_l_001"
     l "Just what are you looking at!? Idiot!!{#ch24_l_001}"
@@ -265,7 +265,7 @@ label ch24_1_scene_894:
 label ch24_1_scene_895:
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [EVENT_CG event    image=+284, level=80]
     $ dissolve_fx("si_sailor_2", type="cg")
     # サイト：ううっ……シエスタがダメなら……。
@@ -336,14 +336,14 @@ label ch24_1_scene_895:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # → next scene 898
     jump ch24_1_scene_898
 
 label ch24_1_scene_896:
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [EVENT_CG event    image=+284, level=80]
     $ dissolve_fx("si_sailor_2", type="cg")
     # サイト：なんでもないでしゅ……。  [voice 8011]
@@ -375,14 +375,14 @@ label ch24_1_scene_896:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # → next scene 898
     jump ch24_1_scene_898
 
 label ch24_1_scene_897:
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [EVENT_CG event    image=+284, level=80]
     $ dissolve_fx("si_sailor_2", type="cg")
     # サイト：俺が着る！  [voice 8013]
@@ -418,7 +418,7 @@ label ch24_1_scene_897:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # → next scene 898
     jump ch24_1_scene_898
 
@@ -426,7 +426,7 @@ label ch24_1_scene_898:
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # シエスタ：サイトさん……。
@@ -465,7 +465,7 @@ label ch24_1_scene_898:
     s "…Eh?{#ch24_s_029}"
 
     # サイト：（シエスタ自作のセーラー服に期待を膨らませ
-    s "(Even as I looked forward to Siesta's handmade sailor uniform, I felt a little uneasy.){#ch24_s_030}"
+    th "Even as I looked forward to Siesta's handmade sailor uniform, I felt a little uneasy.{#ch24_s_030}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -477,13 +477,13 @@ label ch24_1_scene_899:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9216]
     voice "ch24_s_031"
-    s "Eh? What do you mean, becoming independent?{#ch24_s_031}"
+    s "Eh? What do you mean, becoming independent?"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -499,35 +499,35 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこといったら、俺なんかルイズに
     voice "ch24_s_032"
-    s "If you say that, then I've been taken care of by this academy ever since Louise summoned me.{#ch24_s_032}"
+    s "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
 
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
     voice "ch24_ha_002"
-    ha "Hiraga-kun is Louise-san's familiar. Of course you're taken care of. But I'm not one, so…{#ch24_ha_002}"
+    ha "Hiraga-kun is Louise-san's familiar. Of course you're taken care of. But I'm not one, so…"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そりゃそうなんだけどさ……。
     voice "ch24_s_033"
-    s "I know, but… We're probably the only two Japanese people in this world.{#ch24_s_033}"
+    s "I know, but… We're probably the only two Japanese people in this world."
 
     # サイト：それに、お互いのことを知らない
     voice "ch24_s_034"
-    s "And we're not exactly strangers to each other… So if we worked at the academy, maybe…{#ch24_s_034}"
+    s "And we're not exactly strangers to each other… So if we worked at the academy, maybe…"
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
     voice "ch24_ha_003"
-    ha "The thing is, Hiraga-kun… I've been scouted.{#ch24_ha_003}"
+    ha "The thing is, Hiraga-kun… I've been scouted."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ス、スカウトって、なんの？  [voice 9220]
     voice "ch24_s_035"
-    s "S-Scouted for what?{#ch24_s_035}"
+    s "S-Scouted for what?"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：劇団よ、劇団。  [voice 1783]
     voice "ch24_ha_004"
-    ha "A theater troupe, a theater troupe.{#ch24_ha_004}"
+    ha "A theater troupe, a theater troupe."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：劇団って、あのウェザリーの劇団は
@@ -541,12 +541,12 @@ label ch24_1_scene_899:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：この際、いい機会だから、その劇団のお世話に
     voice "ch24_ha_006"
-    ha "Now's a good chance, so I've decided to join that troupe.{#ch24_ha_006}"
+    ha "Now's a good chance, so I've decided to join that troupe."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：でもさ、劇団の世話になるってことは、
     voice "ch24_s_037"
-    s "But if you join a troupe, you'll have to go on tours to other towns, won't you?{#ch24_s_037}"
+    s "But if you join a troupe, you'll have to go on tours to other towns, won't you?"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うん、そうだね。
@@ -556,30 +556,30 @@ label ch24_1_scene_899:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
     voice "ch24_ha_008"
-    ha "But I'm looking forward to it. I get to see all sorts of towns in this world.{#ch24_ha_008}"
+    ha "But I'm looking forward to it. I get to see all sorts of towns in this world."
 
     # ハルナ：ひょっとすると、日本へ戻るためのきっかけ
     voice "ch24_ha_009"
-    ha "Maybe I'll even find a clue to get back to Japan.{#ch24_ha_009}"
+    ha "Maybe I'll even find a clue to get back to Japan."
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9223]
     voice "ch24_s_038"
-    s "I see. Yeah, that's right.{#ch24_s_038}"
+    s "I see. Yeah, that's right."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：だから平賀くん……。
     voice "ch24_ha_010"
-    ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?{#ch24_ha_010}"
+    ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：ああ、もちろんだとも！
     voice "ch24_s_039"
-    s "Of course I will! And let's both do our best to find a way back to Japan!{#ch24_s_039}"
+    s "Of course I will! And let's both do our best to find a way back to Japan!"
 
     # ハルナ：うん！  [voice 1790]
     voice "ch24_ha_011"
-    ha "Mm!{#ch24_ha_011}"
+    ha "Mm!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
@@ -588,16 +588,16 @@ label ch24_1_scene_899:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーは逃げ惑う兵隊達の中に
-    s "(I hear Weatherly was caught while trying to blend in with the panicked soldiers.){#ch24_s_040}"
+    th "I hear Weatherly was caught while trying to blend in with the panicked soldiers.{#ch24_s_040}"
 
     # サイト：（ウェザリーの背後には
-    s "(Behind Weatherly, apparently, was Reconquista. A military meeting was held at once.){#ch24_s_041}"
+    th "Behind Weatherly, apparently, was Reconquista. A military meeting was held at once.{#ch24_s_041}"
 
     # サイト：（春奈を操っていた催眠魔法は、
-    s "(The hypnosis magic controlling Haruna was undone by Weatherly.){#ch24_s_042}"
+    th "The hypnosis magic controlling Haruna was undone by Weatherly.{#ch24_s_042}"
 
     # サイト：（これで、一連の爆弾使いにまつわる
-    s "(With that, the whole bomber affair has come to an end.){#ch24_s_043}"
+    th "With that, the whole bomber affair has come to an end.{#ch24_s_043}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -609,7 +609,7 @@ label ch24_1_scene_899:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # ルイズ：さぁ、わたし達も帰りましょう。  [voice 4841]
     voice "ch24_l_010"
     l "Well then, let's head home, too.{#ch24_l_010}"
@@ -715,7 +715,7 @@ label ch24_1_scene_899:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ええ！？  [voice 9233]
     voice "ch24_s_052"
@@ -733,7 +733,7 @@ label ch24_1_scene_900:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
@@ -771,14 +771,14 @@ label ch24_1_scene_900:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：ひええっ……。
     voice "ch24_s_054"
-    s "Eeeh… That was, um… Whoaaa!!{#ch24_s_054}"
+    s "Eeeh… That was, um… Whoaaa!!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+373, level=140, dir=3A]
     # ルイズ：問答無用よぉ！！
     voice "ch24_l_018"
-    l "No excuses! I'll beat that shameless, rotten attitude right out of you!{#ch24_l_018}"
+    l "No excuses! I'll beat that shameless, rotten attitude right out of you!"
 
     # [SPRITE   lay1     hide]
     play sound sfx_0095
@@ -799,7 +799,7 @@ label ch24_1_scene_900:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：こ、殺されるぅ！！  [voice 9236]
     voice "ch24_s_055"
-    s "I'm going to be killed!!{#ch24_s_055}"
+    s "I'm going to be killed!!"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     x=224, y=0]
@@ -859,7 +859,7 @@ label ch24_1_scene_901:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay2     hide]
@@ -916,14 +916,14 @@ label ch24_1_scene_901:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ひええっ……。
     voice "ch24_s_061"
-    s "Eeeh… That was, um… Whoaaa!!{#ch24_s_061}"
+    s "Eeeh… That was, um… Whoaaa!!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+373, level=140, dir=3A]
     # ルイズ：問答無用よぉ！！
     voice "ch24_l_026"
-    l "No excuses! I'll beat that shameless, rotten attitude right out of you!{#ch24_l_026}"
+    l "No excuses! I'll beat that shameless, rotten attitude right out of you!"
 
     # [SPRITE   lay1     hide]
     play sound sfx_0062
@@ -944,7 +944,7 @@ label ch24_1_scene_901:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：こ、殺されるぅ！！  [voice 9243]
     voice "ch24_s_062"
-    s "I'm going to be killed!!{#ch24_s_062}"
+    s "I'm going to be killed!!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
@@ -955,7 +955,7 @@ label ch24_1_scene_902:
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # シエスタ：ああ、始祖ブリミルよ。
@@ -963,7 +963,7 @@ label ch24_1_scene_902:
     si "O great Founder Brimir. Grant a moment's peace to poor Saito.{#ch24_si_033}"
 
     # サイト：（ブルドンネ街の昼下がりに、
-    s "(On a summer afternoon in Buldone, my screams, Louise's shouts and Siesta's prayers echoed up to the sky.){#ch24_s_063}"
+    th "On a summer afternoon in Buldone, my screams, Louise's shouts and Siesta's prayers echoed up to the sky.{#ch24_s_063}"
 
     stop sound
     # [BGM      bgm      stop=1000]

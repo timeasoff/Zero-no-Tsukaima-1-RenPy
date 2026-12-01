@@ -8,7 +8,7 @@ label ch1_9:
     voice "ch1.9_k_001"
     k "Yes, everyone has gathered."
 
-    t "..."
+    t "…"
 
     $ show_sprites(("g 2 shy", "ha 1"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.9_g_001"
@@ -128,7 +128,7 @@ label ch1_9:
     l "Am I saying something wrong?"
 
     voice "ch1.9_s_008"
-    s "T-That's... Your logic isn't wrong, but... but that's just heartless!"
+    s "T-That's… Your logic isn't wrong, but… but that's just heartless!"
 
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch1.9_l_010"
@@ -139,7 +139,7 @@ label ch1_9:
 
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch1.9_s_009"
-    s "What did you say...?!"
+    s "What did you say…?!"
 
     $ show_sprites(("l 1 angry", "si 1 sad"))
     voice "ch1.9_si_001"
@@ -147,11 +147,11 @@ label ch1_9:
 
     $ show_sprites(("l 1 angry", "k 4"))
     voice "ch1.9_k_004"
-    k "Hmph..."
+    k "Hmph…"
 
     $ show_sprites(("l 1 angry", "k 4 happy"))
     voice "ch1.9_k_005"
-    k "Hey, Louise? Could it be... you're jealous?"
+    k "Hey, Louise? Could it be… you're jealous?"
 
     voice "ch1.9_l_012"
     l "Huh?{#a}"
@@ -162,7 +162,7 @@ label ch1_9:
 
     $ show_sprites(("l 3 angry", "k 1 happy"))
     voice "ch1.9_l_013"
-    l "Wha...! I-I-I don't mean it like that!"
+    l "Wha…! I-I-I don't mean it like that!"
 
     $ show_sprites(("l 3 angry", "k 1"))
     voice "ch1.9_k_007"
@@ -181,7 +181,7 @@ label ch1_9:
 
     $ show_sprites(("l 1 sad", "k 1 happy"))
     voice "ch1.9_l_015"
-    l "Ugh..."
+    l "Ugh…"
 
     $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch1.9_s_010"
@@ -197,7 +197,7 @@ label ch1_9:
 
     $ show_sprites(("l 3 angry", "s 1"))
     voice "ch1.9_s_011"
-    s "...Thanks, Louise."
+    s "…Thanks, Louise."
 
     $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch1.9_ha_002"
@@ -205,7 +205,7 @@ label ch1_9:
 
     $ show_sprites(("ha 1 happy", "s 3 shy"))
     voice "ch1.9_s_012"
-    s "Huh? N-No, I didn't do anything..."
+    s "Huh? N-No, I didn't do anything…"
 
     $ show_sprites(("ha 1 happy", "s 3 happy"))
     voice "ch1.9_s_013"
@@ -224,7 +224,7 @@ label ch1_9:
 
     $ show_sprites(("g 1", "s 1"))
     voice "ch1.9_s_015"
-    s "Ah... I see. That possibility does exist, doesn't it." 
+    s "Ah… I see. That possibility does exist, doesn't it." 
 
     $ show_sprites(("g 1", "l 1 angry"))
     voice "ch1.9_l_017"
@@ -244,9 +244,9 @@ label ch1_9:
 
     $ show_sprites(("k 1 angry", "s 3 angry"))
     voice "ch1.9_s_017"
-    s "A special ability... like mine?"
+    s "A special ability… like mine?"
 
-    th "My special ability as a familiar, the power to master any weapon... Could Haruna have that kind of ability too...?"
+    th "My special ability as a familiar, the power to master any weapon… Could Haruna have that kind of ability too…?"
 
     $ show_sprites(("m 1 angry", "s 3 angry"))
     voice "ch1.9_m_003"
@@ -262,7 +262,7 @@ label ch1_9:
 
     $ show_sprites(("m 1", "s 3 sad"))
     voice "ch1.9_s_018"
-    s "Then that means..."  
+    s "Then that means…"  
 
     menu:
         "Isn't it possible that we overlooked something?":
@@ -286,7 +286,7 @@ label ch1_9:
 
             $ show_sprites(("m 1 sad", "g 1 shy"))
             voice "ch1.9_m_006"
-            m "Uh, yes..."
+            m "Uh, yes…"
 
             $ show_sprites(("m 1 sad", "g 2 shy"))
             voice "ch1.9_g_013"
@@ -297,7 +297,7 @@ label ch1_9:
             m "If you were there, I'd have thrown you out of the room!"  
 
             $ show_sprites(("m 4 angry", "s 3 shy"))
-            th "Right, so while I was waiting out in the hall, Montmorency was up to that... Ah, I feel a nosebleed coming on."
+            th "Right, so while I was waiting out in the hall, Montmorency was up to that… Ah, I feel a nosebleed coming on."
 
             $ show_sprites(("l 2 angry", "s 3 shy"))
             voice "ch1.9_l_019"
@@ -328,7 +328,7 @@ label ch1_9:
             k "For instance, maybe she was summoned but fled before the contract was finalized. That's a possibility too."
 
             voice "ch1.9_s_026"
-            s "Hmmm..."
+            s "Hmmm…"
 
     voice "ch1.9_s_022"
     s "Well, but if we hear her full story, it might give a clue on how to return to Japan."
@@ -339,7 +339,7 @@ label ch1_9:
 
     $ show_sprites(("ha 1 shy", "s 3 happy"))
     voice "ch1.9_ha_003"
-    ha "Yeah... Thank you, Hiraga-kun. Just having you here makes me feel so much more at ease."
+    ha "Yeah… Thank you, Hiraga-kun. Just having you here makes me feel so much more at ease."
 
     $ show_sprites(("ha 1 shy", "s 3 shy"))
     voice "ch1.9_s_024"
@@ -347,11 +347,11 @@ label ch1_9:
 
     $ show_sprites(("l 1 angry"), anim_out="slide_right", mode="big")
     voice "ch1.9_l_021"
-    l "..."
+    l "…"
 
     $ show_sprites(("si 1 angry"), anim_out="slide_right", mode="big")
     voice "ch1.9_si_002"
-    si "..."
+    si "…"
 
     $ show_sprites(("k 4 happy"), anim_out="slide_right")
     voice "ch1.9_k_012"

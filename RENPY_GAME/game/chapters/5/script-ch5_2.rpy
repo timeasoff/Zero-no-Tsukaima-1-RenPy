@@ -66,7 +66,7 @@ label ch5_2:
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("k 1 shy", "l 1 sad"))
     voice "ch5.2_l_001"
-    l "…….{#ch5_2_v6192}"
+    l "……."
     # JA[6192]: ……。
     # [lay6 +676 → k 1]
     $ show_sprites(("k 1", "l 1 sad"))
@@ -190,7 +190,7 @@ label ch5_2:
             $ show_sprites(("s 1 sad"))
             # [lay7 +966 → ha 2 angry]
             $ show_sprites(("s 1 sad", "ha 2 angry"))
-            play music t19 fadein 1.0
+            $ play_bgm("t19", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
@@ -215,7 +215,7 @@ label ch5_2:
             $ show_sprites(("s 1 sad"))
             # [lay7 +966 → ha 2 angry]
             $ show_sprites(("s 1 sad", "ha 2 angry"))
-            play music t19 fadein 1.0
+            $ play_bgm("t19", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
@@ -253,7 +253,7 @@ label ch5_2:
             $ show_sprites(("s 1 sad"))
             # [lay7 +966 → ha 2 angry]
             $ show_sprites(("s 1 sad", "ha 2 angry"))
-            play music t19 fadein 1.0
+            $ play_bgm("t19", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
@@ -289,7 +289,7 @@ label ch5_2:
     $ show_sprites(("ha 2 shy"))
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1", "ha 2 shy"))
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG +43 → room_bed_night]
     $ fade_fx("room_bed_night")
     # [lay5 hide]
@@ -310,7 +310,7 @@ label ch5_2:
     $ show_sprites(("k 1"))
     # [lay0 +588 → t 1]
     $ show_sprites(("t 1", "k 1"))
-    th "…….{#ch5_2_th_004}"
+    th "……."
     # JA: ……。
     # [lay6 hide]
     $ show_sprites(("t 1"))
@@ -407,7 +407,7 @@ label ch5_2:
             $ show_sprites(("s 1"))
             # [lay6 +676 → k 1]
             $ show_sprites(("k 1", "s 1"))
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             # [lay5 +429 → s 3 sad]
@@ -425,7 +425,7 @@ label ch5_2:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("k 1 happy", "s 1 sad"))
             voice "ch5.2_s_014"
-            s "…….{#ch5_2_v11630}"
+            s "……."
             # JA[11630]: ……。
             # [lay5 hide]
             $ show_sprites(("k 1 happy"))
@@ -460,7 +460,7 @@ label ch5_2:
             $ show_sprites(("s 1"))
             # [lay6 +676 → k 1]
             $ show_sprites(("k 1", "s 1"))
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             # [lay5 +429 → s 3 sad]
@@ -508,7 +508,7 @@ label ch5_2:
             $ show_sprites(("k 1"))
             # [lay5 +390 → s 1]
             $ show_sprites(("k 1", "s 1"))
-            play music t27 fadein 1.0
+            $ play_bgm("t27", fadein=1.0)
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             # [lay5 +390 → s 1]
@@ -552,7 +552,7 @@ label ch5_2:
             # [lay1 +308 → l 1 sad]
             $ show_sprites(("l 1 sad", "k 1 happy"))
             voice "ch5.2_l_009"
-            l "…….{#ch5_2_v6200}"
+            l "……."
             # JA[6200]: ……。
             # [lay1 hide]
             $ show_sprites(("k 1 happy"))
@@ -563,7 +563,7 @@ label ch5_2:
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG +52 → theatre_entrance_night]
     $ fade_fx("theatre_entrance_night")
     # [lay0 +593 → t 1 angry]
@@ -608,7 +608,7 @@ label ch5_2:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay1 +303 → l 1]
     $ show_sprites(("l 1"))
-    play music t22 fadein 1.0
+    $ play_bgm("t22", fadein=1.0)
     voice "ch5.2_l_011"
     l "The stage is still lit. And I can hear voices."
     # JA[6202]: 舞台は明かりがついたままよ。 / それに声が聞こえるわ。
@@ -701,7 +701,7 @@ label ch5_2:
             $ show_sprites(("w 1 angry"))
             # [lay7 +966 → ha 2 angry]
             $ show_sprites(("w 1 angry", "ha 2 angry"))
-            play music t22 fadein 1.0
+            $ play_bgm("t22", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay7 hide]
@@ -726,7 +726,7 @@ label ch5_2:
             $ show_sprites(("w 1 angry"))
             # [lay7 +966 → ha 2 angry]
             $ show_sprites(("w 1 angry", "ha 2 angry"))
-            play music t22 fadein 1.0
+            $ play_bgm("t22", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay7 hide]
@@ -756,7 +756,7 @@ label ch5_2:
             $ show_sprites(("w 1 angry"))
             # [lay7 +966 → ha 2 angry]
             $ show_sprites(("w 1 angry", "ha 2 angry"))
-            play music t22 fadein 1.0
+            $ play_bgm("t22", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay7 hide]
@@ -789,7 +789,7 @@ label ch5_2:
     $ show_sprites(("w 1 sad"))
     # [lay5 +390 → s 1]
     $ show_sprites(("w 1 sad", "s 1"))
-    play music t22 fadein 1.0
+    $ play_bgm("t22", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     # [lay20 +1065 → w 1 angry]
@@ -994,7 +994,7 @@ label ch5_2:
     $ show_sprites(("w 1"))
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("w 1", "ha 2 sad"))
-    th "…….{#ch5_2_th_008}"
+    th "……."
     # JA: ……。
     # [lay7 +962 → ha 2]
     $ show_sprites(("w 1", "ha 2"))

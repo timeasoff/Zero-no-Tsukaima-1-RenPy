@@ -10,7 +10,7 @@ label ch18_3_scene_714:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+676, level=153, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay6     hide]
@@ -35,7 +35,7 @@ label ch18_3_scene_715:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+676, level=153, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay6     hide]
@@ -54,7 +54,7 @@ label ch18_3_scene_715:
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：ちょっと待てよ。
     voice "ch18_s_165"
-    s "Wait a moment. Louise…!{#ch18_s_165}"
+    s "Wait a moment. Louise…!"
 
     # → next scene 717
     jump ch18_3_scene_717
@@ -64,7 +64,7 @@ label ch18_3_scene_716:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+676, level=153, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay6     hide]
@@ -84,7 +84,7 @@ label ch18_3_scene_716:
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：ちょっと待てよ。
     voice "ch18_s_167"
-    s "Wait a moment. Louise…!{#ch18_s_167}"
+    s "Wait a moment. Louise…!"
 
     # → next scene 717
     jump ch18_3_scene_717
@@ -94,7 +94,7 @@ label ch18_3_scene_717:
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+17, level=200]
     $ fade_fx("hallway_down")
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
@@ -168,7 +168,7 @@ label ch18_3_scene_718:
     $ dissolve_fx("zero", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # サイト：あちゃあ……。  [voice 11849]
     voice "ch18_s_171"
     s "Oh boy…{#ch18_s_171}"
@@ -178,10 +178,10 @@ label ch18_3_scene_718:
     l "Even though we expected it… so many soldiers…{#ch18_l_122}"
 
     # サイト：（ゼロ戦のある広場にたどりついた俺とルイズが
-    s "(What Louise and I saw when we reached the plaza with the Zero Fighter…){#ch18_s_172}"
+    th "What Louise and I saw when we reached the plaza with the Zero Fighter…{#ch18_s_172}"
 
     # サイト：（１０人近いレコン・キスタ兵に囲まれた
-    s "(The Zero Fighter surrounded by nearly ten Reconquista soldiers.){#ch18_s_173}"
+    th "The Zero Fighter surrounded by nearly ten Reconquista soldiers.{#ch18_s_173}"
 
     # デルフリンガー：どうする相棒？  [voice 1324]
     voice "ch18_d_023"
@@ -202,7 +202,7 @@ label ch18_3_scene_718:
 label ch18_3_scene_719:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+159, level=80]
     $ dissolve_fx("zero", type="cg")
     # サイト：よし、さっさと片付けるぞ！  [voice 11850]
@@ -219,7 +219,7 @@ label ch18_3_scene_719:
 label ch18_3_scene_720:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+159, level=80]
     $ dissolve_fx("zero", type="cg")
     # サイト：いやまて、焦るな。  [voice 11851]
@@ -241,7 +241,7 @@ label ch18_3_scene_720:
 label ch18_3_scene_721:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+159, level=80]
     $ dissolve_fx("zero", type="cg")
     # サイト：ルイズはどう思う？  [voice 11852]
@@ -259,7 +259,7 @@ label ch18_3_scene_721:
 label ch18_3_scene_722:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+159, level=80]
     $ dissolve_fx("zero", type="cg")
     # サイト：そうだな。
@@ -311,7 +311,7 @@ label ch18_3_scene_723:
     $ fade_fx("yard_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # ルイズ：なんとかなった、わね。  [voice 6389]

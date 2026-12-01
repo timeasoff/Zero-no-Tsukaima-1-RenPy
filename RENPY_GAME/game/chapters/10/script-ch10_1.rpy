@@ -34,15 +34,15 @@ label ch10:
     # [BG stage image=+88] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+5 → t4]
     $ show_sprites(None)
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。 / いきなり、爆弾使いが現れなく / なってしまった）
-    s "(A few days since the play ended. / The bomb user suddenly vanished…){#ch10_s_001}"
+    th "A few days since the play ended. / The bomb user suddenly vanished…{#ch10_s_001}"
     # JA[null]: サイト：（演劇が終わってから、かれこれ数日。 / いきなり、爆弾使いが現れなく / なってしまった）
     # サイト：（そのため、みんなそろって魔法学院に / 戻ることになったわけなんだけど……）
-    s "(So everyone returned to the magic academy…){#ch10_s_002}"
+    th "So everyone returned to the magic academy…{#ch10_s_002}"
     # JA[null]: サイト：（そのため、みんなそろって魔法学院に / 戻ることになったわけなんだけど……）
     # サイト：（結果らしい結果をだせなかったことと、 / 爆弾使いの正体が分からないことから、 / みんなやたらと気が立ってしまっている）
-    s "(No results, no clue who the bomb user is — / everyone is on edge.){#ch10_s_003}"
+    th "No results, no clue who the bomb user is — / everyone is on edge.{#ch10_s_003}"
     # JA[null]: サイト：（結果らしい結果をだせなかったことと、 / 爆弾使いの正体が分からないことから、 / みんなやたらと気が立ってしまっている）
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
@@ -54,7 +54,7 @@ label ch10:
     # [BG stage image=+2] [TRANS trans("crossfade", 2000)]
     # [BG stage image=+10] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     $ fade_fx("classroom")
     # [SPRITE lay7 image=+951 → h 2]
     $ show_sprites(("h 2"))
@@ -156,7 +156,7 @@ label ch10:
     # [BG stage image=+10] [SPRITE lay5 image=+392 → s 1]
     label ch10_432:
         $ show_sprites(("s 1", "h 2"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         # サイト：うわ、それ、ケータイじゃん！ / なっつかし……。  [voice 13138]
         voice "ch10_s_006"
         s "Whoa, that's a phone! / Nostalgic… {#ch10_s_006}"
@@ -195,7 +195,7 @@ label ch10:
     # [BG stage image=+10] [SPRITE lay5 image=+392 → s 1]
     label ch10_433:
         $ show_sprites(("s 1", "h 2"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         # サイト：あ、その手帳は？  [voice 13141]
         voice "ch10_s_009"
         s "Ah, what about that notebook? {#ch10_s_009}"
@@ -221,7 +221,7 @@ label ch10:
     # [BG stage image=+10] [SPRITE lay5 image=+396 → s 1]
     label ch10_434:
         $ show_sprites(("s 1", "h 2"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         # サイト：うっ、教科書か……。  [voice 13143]
         voice "ch10_s_011"
         s "Ah, the textbook… {#ch10_s_011}"
@@ -250,7 +250,7 @@ label ch10:
     # null：………。 / ……。 / …。
     label ch10_435:
         $ show_sprites(("s 1", "h 2"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(None)
         # [BG stage image=+10] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay7 image=+953 → h 2 happy] [SPRITE lay5 image=+390 → s 1]
@@ -302,7 +302,7 @@ label ch10:
         ha "So far things worked out somehow, / but I suddenly got anxious thinking / that won't be the case from now on… {#ch10_h_024}"
         # JA[2478]: ハルナ：これまでは流れで何とかなったけど、 / これからはそうもいかないだろうって / 思ったら急に不安になってきて……。
         # サイト：（春奈は頭がいいから、 / 考えすぎてるのかなぁ……）
-        s "(Haruna is smart, so / maybe she's overthinking it…){#ch10_s_015}"
+        th "Haruna is smart, so / maybe she's overthinking it…{#ch10_s_015}"
         # JA[null]: サイト：（春奈は頭がいいから、 / 考えすぎてるのかなぁ……）
         # [SPRITE lay5 image=+390 → s 1]
         $ show_sprites(("s 1", "h 2 sad"))
@@ -337,7 +337,7 @@ label ch10:
     # [SPRITE lay5 image=+390 → s 1] [SPRITE lay1 image=+302 → l 1]
     label ch10_436:
         $ fade_fx("classroom")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("s 1", "l 1"))
         # サイト：というわけでさ。 / シエスタのとこで、春奈にメイドの修行 / してもらおうかと思うんだけど、どうかな？  [voice 13149]
         voice "ch10_s_018"
@@ -378,7 +378,7 @@ label ch10:
         # [BG stage image=+29] [TRANS trans("crossfade", 1000)]
         # [BGM bgm play=+32 → t31]
         # [SPRITE lay10 image=+918 → o 1]
-        play music t31 fadein 1.0
+        $ play_bgm("t31", fadein=1.0)
         $ fade_fx("osman_cabinet")
         $ show_sprites(("o 1"))
         # オスマン：ふむふむ。 / 自活のために仕事を覚えたいと……。  [voice 4500]
@@ -471,10 +471,10 @@ label ch10:
         # [SPRITE lay7 hide] [SPRITE lay9 hide] [SPRITE lay5 image=+396 → s 1]
         $ show_sprites(("s 1"))
         # サイト：（……学院長、相変わらず飛ばしてるなあ）
-        s "(…The Headmaster is still skipping ahead as always){#ch10_s_021}"
+        th "…The Headmaster is still skipping ahead as always{#ch10_s_021}"
         # JA[null]: サイト：（……学院長、相変わらず飛ばしてるなあ）
         # サイト：（春奈にメイド服か……）
-        s "(A maid outfit for Haruna…){#ch10_s_022}"
+        th "A maid outfit for Haruna…{#ch10_s_022}"
         # JA[null]: サイト：（春奈にメイド服か……）
         # 【選択肢】俺はがっかりだ → scene 437
         # 【選択肢】がっかりなんてしてないぞ → scene 438
@@ -494,16 +494,16 @@ label ch10:
     # [BG stage image=+29] [SPRITE lay5 image=+394 → s 1 angry]
     label ch10_437:
         $ show_sprites(("s 1"))
-        play music t31 fadein 1.0
+        $ play_bgm("t31", fadein=1.0)
         $ fade_fx("osman_cabinet")
         $ show_sprites(("s 1 angry"))
         # サイト：（……ちくしょう、学院長！ / なんで肝心な時に不足してるんだよ！ / 普通は余分に用意しておくだろう！）
-        s "(…Damn it, Headmaster! / Why is it lacking at the crucial moment! / Normally you'd prepare extra!){#ch10_s_023}"
+        th "…Damn it, Headmaster! / Why is it lacking at the crucial moment! / Normally you'd prepare extra!{#ch10_s_023}"
         # JA[null]: サイト：（……ちくしょう、学院長！ / なんで肝心な時に不足してるんだよ！ / 普通は余分に用意しておくだろう！）
         # [SPRITE lay5 image=+396 → s 1 sad]
         $ show_sprites(("s 1 sad"))
         # サイト：（なんで、肝心なときにファンタジー要素が / 薄いんだよ）
-        s "(Why is the fantasy element / so thin at the crucial moment){#ch10_s_024}"
+        th "Why is the fantasy element / so thin at the crucial moment{#ch10_s_024}"
         # JA[null]: サイト：（なんで、肝心なときにファンタジー要素が / 薄いんだよ）
         stop sound
         # [BGM bgm stop=1000] → fadeout
@@ -520,7 +520,7 @@ label ch10:
     # [BG stage image=+29] [SPRITE lay5 image=+396 → s 1]
     label ch10_438:
         $ show_sprites(("s 1"))
-        play music t31 fadein 1.0
+        $ play_bgm("t31", fadein=1.0)
         $ fade_fx("osman_cabinet")
         $ show_sprites(("s 1"))
         # サイト：……。
@@ -559,11 +559,11 @@ label ch10:
     # [BG stage image=+29] [SPRITE lay5 image=+394 → s 1 angry]
     label ch10_439:
         $ show_sprites(("s 1"))
-        play music t31 fadein 1.0
+        $ play_bgm("t31", fadein=1.0)
         $ fade_fx("osman_cabinet")
         $ show_sprites(("s 1 angry"))
         # サイト：（このじいさん……男だぜ……。 / メイド服への愛。 / こいつは本物だ！）
-        s "(This old man… he's a man, alright… / Love for maid outfits. / He's the real deal!){#ch10_s_027}"
+        th "This old man… he's a man, alright… / Love for maid outfits. / He's the real deal!{#ch10_s_027}"
         # JA[null]: サイト：（このじいさん……男だぜ……。 / メイド服への愛。 / こいつは本物だ！）
         # [SPRITE lay5 x=224, y=0] [SPRITE lay1 image=+308 → l 1 sad]
         $ show_sprites(("s 1 angry", "l 1 sad"))
@@ -601,7 +601,7 @@ label ch10:
     # → next scene 441
     label ch10_440:
         $ show_sprites(("s 1"))
-        play music t31 fadein 1.0
+        $ play_bgm("t31", fadein=1.0)
         $ fade_fx("osman_cabinet")
         stop music fadeout 1.0
         $ show_sprites(None)
@@ -615,7 +615,7 @@ label ch10:
     # [SPRITE lay7 image=+953 → h 2 happy]
     label ch10_441:
         $ fade_fx("dining_hall")
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ show_sprites(("h 2 happy"))
         # ハルナ：さて、と！ / 準備完了！  [voice 2486]
         voice "ch10_h_032"
@@ -687,7 +687,7 @@ label ch10:
         ha "That's what I'm hoping for. {#ch10_h_036}"
         # JA[2490]: ハルナ：望むとこです。
         # サイト：（……美しい。 / 女同士の友情成立の瞬間ってやつか……）
-        s "(…Beautiful. / Is this the moment a friendship between women is formed?){#ch10_s_031}"
+        th "…Beautiful. / Is this the moment a friendship between women is formed?{#ch10_s_031}"
         # JA[null]: サイト：（……美しい。 / 女同士の友情成立の瞬間ってやつか……）
         # [SPRITE lay2 image=+489 → si 1]
         $ show_sprites(("si 1", "h 2"))
@@ -697,7 +697,7 @@ label ch10:
         # JA[15082]: シエスタ：それじゃ、厨房の手伝いから始めましょうか。
         # ハルナ：はーい。  [voice 2491]
         voice "ch10_h_037"
-        ha "Yes! {#ch10_h_037}"
+        ha "Yes! "
         # JA[2491]: ハルナ：はーい。
         # [SPRITE lay7 hide] [SPRITE lay2 hide] [SPRITE lay5 hide] [BG stage hide]
         $ show_sprites(None)
@@ -727,7 +727,7 @@ label ch10:
         $ show_sprites(("si 1", "h 2"))
         # ハルナ：はーい。  [voice 2493]
         voice "ch10_h_039"
-        ha "Yes! {#ch10_h_039}"
+        ha "Yes! "
         # JA[2493]: ハルナ：はーい。
         # [SPRITE lay2 hide] [SPRITE lay5 image=+390 → s 1]
         $ show_sprites(("s 1"))
@@ -753,7 +753,7 @@ label ch10:
         # null：………。 / ……。 / …。
         $ fade_fx("sky")
         # サイト：（ふぅ、やっと干し終わった……。 / 春奈の方もそろそろ終わってるかな？ / ちょっと、行ってみるか）
-        s "(Phew, finally done hanging the laundry… / I wonder if Haruna's done too? / Let me go check.){#ch10_s_034}"
+        th "Phew, finally done hanging the laundry… / I wonder if Haruna's done too? / Let me go check.{#ch10_s_034}"
         # JA[null]: サイト：（ふぅ、やっと干し終わった……。 / 春奈の方もそろそろ終わってるかな？ / ちょっと、行ってみるか）
         # [SPRITE lay5 hide] [BG stage hide]
         $ show_sprites(None)
@@ -762,7 +762,7 @@ label ch10:
         $ fade_fx("kitchen")
         $ show_sprites(("si 1", "h 2"))
         # サイト：（ん、シエスタも戻ってきたとこみたいだな）
-        s "(Hm, looks like Siesta is back too.){#ch10_s_035}"
+        th "Hm, looks like Siesta is back too.{#ch10_s_035}"
         # JA[null]: サイト：（ん、シエスタも戻ってきたとこみたいだな）
         # シエスタ：ハルナさん、どうですか？  [voice 15086]
         voice "ch10_si_009"
@@ -773,7 +773,7 @@ label ch10:
         ha "Fufufu. / I might be a genius at peeling. {#ch10_h_041}"
         # JA[2495]: ハルナ：ふふふ。 / 私、皮剥きの天才かもしれません。
         # サイト：（応用利かない天才だよな、それ。 / でも、うまくことできたみたいだ。 / 心配することもなかったかな？）
-        s "(A genius that can't be applied, that one. / But it seems to have gone well. / Nothing to worry about?){#ch10_s_036}"
+        th "A genius that can't be applied, that one. / But it seems to have gone well. / Nothing to worry about?{#ch10_s_036}"
         # JA[null]: サイト：（応用利かない天才だよな、それ。 / でも、うまくことできたみたいだ。 / 心配することもなかったかな？）
         # [SPRITE lay2 image=+491 → si 1 happy]
         $ show_sprites(("si 1 happy", "h 2"))
@@ -796,7 +796,7 @@ label ch10:
         ha "Yay! {#ch10_h_043}"
         # JA[2497]: ハルナ：やったぁ！
         # サイト：（そうかそうか。 / 春奈もちゃんとできるんだなぁ）
-        s "(I see, I see. / Haruna can do it properly after all.){#ch10_s_037}"
+        th "I see, I see. / Haruna can do it properly after all.{#ch10_s_037}"
         # JA[null]: サイト：（そうかそうか。 / 春奈もちゃんとできるんだなぁ）
         # [SPRITE lay2 image=+493 → si 1]
         $ show_sprites(("si 1", "h 2 happy"))
@@ -811,7 +811,7 @@ label ch10:
         si "Um… / The basket is empty, but / could it be… just one? {#ch10_si_013}"
         # JA[15090]: シエスタ：ええと……。 / カゴが空っぽですけど、 / もしかして、これ……ひとつだけ？
         # サイト：（え？）
-        s "(Huh?){#ch10_s_038}"
+        th "Huh?{#ch10_s_038}"
         # JA[null]: サイト：（え？）
         # [SPRITE lay7 image=+957 → h 2 sad]
         $ show_sprites(("si 1 sad", "h 2 sad"))
@@ -820,7 +820,7 @@ label ch10:
         ha "E-eh. / Surprisingly, the skin doesn't come off cleanly… {#ch10_h_044}"
         # JA[2498]: ハルナ：え、ええ。 / 意外と、皮がキレイにとれなくて……。
         # サイト：（……始めてから、３０分くらい経ったよな？ / それで１個だけって……）
-        s "(…It's been about 30 minutes since we started, right? / And only one potato…){#ch10_s_039}"
+        th "…It's been about 30 minutes since we started, right? / And only one potato…{#ch10_s_039}"
         # JA[null]: サイト：（……始めてから、３０分くらい経ったよな？ / それで１個だけって……）
         # [SPRITE lay2 image=+489 → si 1]
         $ show_sprites(("si 1", "h 2 sad"))
@@ -867,7 +867,7 @@ label ch10:
         si "I-I see… {#ch10_si_018}"
         # JA[15095]: シエスタ：そ、そうですか……。
         # サイト：（シエスタ……すまん）
-        s "(Siesta… sorry){#ch10_s_040}"
+        th "Siesta… sorry{#ch10_s_040}"
         # JA[null]: サイト：（シエスタ……すまん）
         # [SPRITE lay2 image=+489 → si 1]
         $ show_sprites(("si 1", "h 2 sad"))
@@ -906,7 +906,7 @@ label ch10:
         si "W-wait! / I haven't finished explaining! {#ch10_si_022}"
         # JA[15099]: シエスタ：ち、ちょっと待ってください！ / まだ説明が！
         # サイト：（シエスタ……。 / すまん、ほんとにすまん）
-        s "(Siesta… / Sorry, really sorry){#ch10_s_041}"
+        th "Siesta… / Sorry, really sorry{#ch10_s_041}"
         # JA[null]: サイト：（シエスタ……。 / すまん、ほんとにすまん）
         # [SPRITE lay2 hide] [SPRITE lay5 hide] [BG stage hide]
         $ show_sprites(None)
@@ -945,7 +945,7 @@ label ch10:
         ha "Washboard? / Laundry stick? / How do you use these…? {#ch10_h_052}"
         # JA[2506]: ハルナ：洗濯板？ / 洗濯棒？ / これどうやって使うのかしら……？
         # サイト：（洗濯か……）
-        s "(Laundry, huh…){#ch10_s_042}"
+        th "Laundry, huh…{#ch10_s_042}"
         # JA[null]: サイト：（洗濯か……）
         # 【選択肢】手伝おう → scene 442
         # 【選択肢】もう少し様子を見てみよう → scene 443
@@ -966,7 +966,7 @@ label ch10:
     # [SPRITE lay2 hide] [SPRITE lay5 image=+390 → s 1]
     label ch10_442:
         $ show_sprites(("h 2", "si 1"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ fade_fx("yard")
         $ show_sprites(("si 1", "s 1"))
         # サイト：どれ、洗濯だったら得意中の得意だから、 / 俺にまかせなよ。  [voice 13158]
@@ -1002,7 +1002,7 @@ label ch10:
     # [SPRITE lay7 image=+951 → h 2]
     label ch10_443:
         $ show_sprites(("h 2", "si 1"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ fade_fx("yard")
         $ show_sprites(("h 2"))
         # ハルナ：え、えっと、こうすればいいんですか？ / ごりごりっと。  [voice 2509]
@@ -1022,7 +1022,7 @@ label ch10:
         ha "Ah, as expected, that's wrong… / What do I do… {#ch10_h_056}"
         # JA[2510]: ハルナ：あ、やっぱり、違うのね……。 / どうしよ……。
         # サイト：（仕方ないな、俺の出番か）
-        s "(I guess it's my turn.){#ch10_s_045}"
+        th "I guess it's my turn.{#ch10_s_045}"
         # JA[null]: サイト：（仕方ないな、俺の出番か）
         # [SPRITE lay2 hide] [SPRITE lay5 image=+390 → s 1]
         $ show_sprites(("s 1"))
@@ -1047,7 +1047,7 @@ label ch10:
     # [SPRITE lay2 hide] [SPRITE lay5 image=+396 → s 1]
     label ch10_444:
         $ show_sprites(("h 2", "si 1"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ fade_fx("yard")
         $ show_sprites(("s 1"))
         # サイト：おいおい、大丈夫か？  [voice 13161]
@@ -1077,7 +1077,7 @@ label ch10:
     # [SPRITE lay5 image=+390 → s 1]
     label ch10_445:
         $ show_sprites(("s 1", "h 2"))
-        play music t18 fadein 1.0
+        $ play_bgm("t18", fadein=1.0)
         $ fade_fx("yard")
         $ show_sprites(("s 1"))
         # サイト：ほら、こうやってさ、 / 洗濯板の上でごしごしと洗って。  [voice 13163]
@@ -1109,15 +1109,15 @@ label ch10:
         s "N-no, you don't need to apologize. {#ch10_s_051}"
         # JA[13165]: サイト：い、いや、謝ることじゃないよ。
         # サイト：（しかし……）
-        s "(But…){#ch10_s_052}"
+        th "But…{#ch10_s_052}"
         # JA[null]: サイト：（しかし……）
         # サイト：（まあ、洗濯は仕方ないとしても、 / 春奈がまさか、こんなに生活力がないとは）
-        s "(Well, laundry is one thing, / but I never thought Haruna had so little survival skill.){#ch10_s_053}"
+        th "Well, laundry is one thing, / but I never thought Haruna had so little survival skill.{#ch10_s_053}"
         # JA[null]: サイト：（まあ、洗濯は仕方ないとしても、 / 春奈がまさか、こんなに生活力がないとは）
         # [SPRITE lay5 image=+396 → s 1]
         $ show_sprites(("s 1", "h 2 sad"))
         # サイト：（なんでもできる優等生タイプだと思ってたのに / ここまで手際が悪いか、ふつー！）
-        s "(I thought she was a capable model student, / but she's this clumsy. Typical!){#ch10_s_054}"
+        th "I thought she was a capable model student, / but she's this clumsy. Typical!{#ch10_s_054}"
         # JA[null]: サイト：（なんでもできる優等生タイプだと思ってたのに / ここまで手際が悪いか、ふつー！）
         # ハルナ：あうう、平賀くん。 / そんな目で見ないで～～。  [voice 2515]
         voice "ch10_h_061"
@@ -1206,13 +1206,13 @@ label ch10:
     # [SPRITE lay5 image=+396 → s 1]
     label ch10_446:
         $ fade_fx("library")
-        play music t28 fadein 1.0
+        $ play_bgm("t28", fadein=1.0)
         $ show_sprites(("s 1"))
         # サイト：（……う～ん。 / やる気があるのはいいんだけど）
-        s "(…Hmmm. / It's good that she's motivated, but…){#ch10_s_059}"
+        th "…Hmmm. / It's good that she's motivated, but…{#ch10_s_059}"
         # JA[null]: サイト：（……う～ん。 / やる気があるのはいいんだけど）
         # サイト：（春奈、ホントに大丈夫なのか？）
-        s "(Haruna, is she really going to be okay?){#ch10_s_060}"
+        th "Haruna, is she really going to be okay?{#ch10_s_060}"
         # JA[null]: サイト：（春奈、ホントに大丈夫なのか？）
         # サイト：……。
         s "…{#ch10_s_061}"
@@ -1220,7 +1220,7 @@ label ch10:
         # [SPRITE lay5 image=+390 → s 1]
         $ show_sprites(("s 1"))
         # サイト：（心配になってきた。 / ちょっと様子を見てこよう！）
-        s "(I'm getting worried. / Let me go check on her!){#ch10_s_062}"
+        th "I'm getting worried. / Let me go check on her!{#ch10_s_062}"
         # JA[null]: サイト：（心配になってきた。 / ちょっと様子を見てこよう！）
         stop sound
         # [BGM bgm stop=1000] → fadeout

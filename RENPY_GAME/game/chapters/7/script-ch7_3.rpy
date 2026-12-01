@@ -51,7 +51,7 @@ label ch7_3:
     $ fade_fx("theatre_entrance_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+25 → t24]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry",))
     voice "ch7.3_s_001"
@@ -129,7 +129,7 @@ label ch7_3:
     $ fade_fx("room_bed_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+26 → t25]
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     play sound sfx_0057
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry",))
@@ -175,7 +175,7 @@ label ch7_3:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
-            play music t25 fadein 1.0
+            $ play_bgm("t25", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +403 → s 2 happy]
@@ -225,7 +225,7 @@ label ch7_3:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
-            play music t25 fadein 1.0
+            $ play_bgm("t25", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +401 → s 2]
@@ -263,7 +263,7 @@ label ch7_3:
             # [lay8 +781 → h 3 sad — PROVISIONAL]
             $ show_sprites(("h 3 sad",))
             voice "ch7.3_h_002"
-            h "……{#ch7.3_h_002}"
+            h "……"
             # JA[846]: ……。
             # [移動] → next(404)
 
@@ -276,7 +276,7 @@ label ch7_3:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
-            play music t25 fadein 1.0
+            $ play_bgm("t25", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +409 → s 2 shy]
@@ -319,7 +319,7 @@ label ch7_3:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("t 1", "l 1 angry"))
     # [BGM play=+26 → t25] — музыка раньше фона
-    play music t25 fadein 1.0
+    $ play_bgm("t25", fadein=1.0)
     # [BG +43 → room_bed_night]
     $ fade_fx("room_bed_night")
     # [lay1 hide]
@@ -465,7 +465,7 @@ label ch7_3_s1169:
     $ fade_fx("sky_night")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+16 → t15]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     play sound sfx_0082
     voice "ch7.3_s_015"
     s "Princess? I'm coming in.{#ch7.3_s_015}"
@@ -522,7 +522,7 @@ label ch7_3_s1169:
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("h 2 sad", "s 1 sad"))
     voice "ch7.3_s_019"
-    s "Princess…{#ch7.3_s_019}"
+    s "Princess…"
     # JA[9171]: お姫さま……。
 
     # ---- 【選択肢】 ----
@@ -536,7 +536,7 @@ label ch7_3_s1169:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
-            play music t15 fadein 1.0
+            $ play_bgm("t15", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
@@ -563,7 +563,7 @@ label ch7_3_s1169:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
             voice "ch7.3_s_022"
-            s "That's…{#ch7.3_s_022}"
+            s "That's…"
             # JA[9174]: それは……。
             # [移動] → next(1173)
 
@@ -576,7 +576,7 @@ label ch7_3_s1169:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
-            play music t15 fadein 1.0
+            $ play_bgm("t15", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
@@ -623,7 +623,7 @@ label ch7_3_s1169:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
-            play music t15 fadein 1.0
+            $ play_bgm("t15", fadein=1.0)
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
@@ -652,7 +652,7 @@ label ch7_3_s1169:
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("h 2 sad", "s 1 sad"))
     # [BGM play=+16 → t15] — музыка раньше фона
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # [BG +43 → room_bed_night]
     $ fade_fx("room_bed_night")
     # [lay8 +792] — образ на месте (повторный вызов в источнике)
@@ -664,7 +664,7 @@ label ch7_3_s1169:
     # JA[426]: 幼い頃は考えずとも良かったこと、 / わたくしが空気のように受けとっていたものを / 与えられなかった者達がいること……。
     # [lay5 +396] — образ на месте (повторный вызов в источнике)
     voice "ch7.3_s_029"
-    s "……{#ch7.3_s_029}"
+    s "……"
     # JA[9181]: ……。
     # [lay8 +786 → h 2 — PROVISIONAL]
     $ show_sprites(("h 2", "s 1 sad"))
@@ -677,7 +677,7 @@ label ch7_3_s1169:
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("h 2", "s 3 sad"))
     voice "ch7.3_s_030"
-    s "Princess…{#ch7.3_s_030}"
+    s "Princess…"
     # JA[9182]: お姫さま……。
     # [lay8 +792 → h 2 sad — PROVISIONAL]
     $ show_sprites(("h 2 sad", "s 3 sad"))
@@ -699,15 +699,15 @@ label ch7_3_s1169:
     s "…Yes.{#ch7.3_s_032}"
     # JA[9184]: ……はい。
     voice "ch7.3_h_027"
-    h "……{#ch7.3_h_027}"
+    h "……"
     # JA[431]: ……。
     voice "ch7.3_s_033"
-    s "……{#ch7.3_s_033}"
+    s "……"
     # JA[9185]: ……。
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("s 1 sad",))
     voice "ch7.3_s_034"
-    s "Princess?{#ch7.3_s_034}"
+    s "Princess?"
     # JA[9186]: お姫さま？
     voice "ch7.3_h_028"
     h "Zzz… zzz…{#ch7.3_h_028}"

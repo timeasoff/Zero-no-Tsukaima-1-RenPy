@@ -30,7 +30,7 @@ label ch23_1_scene_849:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     play sound sfx_0069
     # サイト：……。  [voice 12262]
     voice "ch23_s_001"
@@ -58,7 +58,7 @@ label ch23_1_scene_849:
     s "…!?{#ch23_s_002}"
 
     # サイト：（し、しまったっ！！
-    s "(Oops!! Siesta isn't here anymore—and I overslept!){#ch23_s_003}"
+    th "Oops!! Siesta isn't here anymore—and I overslept!{#ch23_s_003}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -67,10 +67,10 @@ label ch23_1_scene_849:
     l "There's no time for dawdling!!{#ch23_l_003}"
 
     # サイト：（つまり今、こうしてルイズが俺のことを
-    s "(Which means… right now, Louise is waking me up…!?){#ch23_s_004}"
+    th "Which means… right now, Louise is waking me up…!?{#ch23_s_004}"
 
     # サイト：（盛大なるお仕置きの予感！？
-    s "(A grand punishment awaits!? Bad!){#ch23_s_005}"
+    th "A grand punishment awaits!? Bad!{#ch23_s_005}"
 
     menu:
         "Sorry, Louise{#ch23_1_c_849_1}":
@@ -84,7 +84,7 @@ label ch23_1_scene_850:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay1     x=-96, y=0]
@@ -114,7 +114,7 @@ label ch23_1_scene_851:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay1     x=-96, y=0]
@@ -144,7 +144,7 @@ label ch23_1_scene_852:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay1     x=-96, y=0]
@@ -166,7 +166,7 @@ label ch23_1_scene_853:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+10, level=200]
     $ fade_fx("louise_room")
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -231,7 +231,7 @@ label ch23_1_scene_854:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # サイト：マジかよ……。
     voice "ch23_s_015"
     s "No way… The right wing is blown off… There's no way this can fly…{#ch23_s_015}"
@@ -337,7 +337,7 @@ label ch23_1_scene_854:
 label ch23_1_scene_855:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+227, level=80]
     $ dissolve_fx("si_zero", type="cg")
     # サイト：大丈夫、無茶はしないよ。  [voice 12281]
@@ -362,7 +362,7 @@ label ch23_1_scene_855:
 label ch23_1_scene_856:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+227, level=80]
     $ dissolve_fx("si_zero", type="cg")
     # サイト：ごめん、シエスタ。
@@ -383,7 +383,7 @@ label ch23_1_scene_856:
 label ch23_1_scene_857:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+227, level=80]
     $ dissolve_fx("si_zero", type="cg")
     # サイト：俺だって戦いは怖いよ。  [voice 12286]
@@ -408,7 +408,7 @@ label ch23_1_scene_857:
 label ch23_1_scene_858:
 
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [EVENT_CG event    image=+227, level=80]
     $ dissolve_fx("si_zero", type="cg")
     stop sound
@@ -426,7 +426,7 @@ label ch23_1_scene_859:
     $ dissolve_fx("si_amulet", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # シエスタ：分かりました……。
     voice "ch23_si_018"
     si "I understand… Then at least, please take this charm with you…{#ch23_si_018}"
@@ -462,7 +462,7 @@ label ch23_1_scene_859:
 label ch23_1_scene_860:
 
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg")
     # サイト：うん、ありがとう。
@@ -479,7 +479,7 @@ label ch23_1_scene_860:
 label ch23_1_scene_861:
 
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg")
     # サイト：ありがとう、シエスタ。
@@ -506,7 +506,7 @@ label ch23_1_scene_861:
 label ch23_1_scene_862:
 
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg")
     # サイト：お守りをつけてると、
@@ -525,7 +525,7 @@ label ch23_1_scene_862:
 label ch23_1_scene_863:
 
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg")
     # → next scene 864
@@ -538,7 +538,7 @@ label ch23_1_scene_863:
 label ch23_1_scene_864:
 
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg")
     # [BGM      bgm      stop=1000]
@@ -550,7 +550,7 @@ label ch23_1_scene_864:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：それから……。  [voice 15019]
     voice "ch23_si_025"
@@ -644,7 +644,7 @@ label ch23_1_scene_864:
 label ch23_1_scene_865:
 
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg")
     # → next scene 866
@@ -653,7 +653,7 @@ label ch23_1_scene_865:
 label ch23_1_scene_866:
 
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # [EVENT_CG event    image=+226, level=80]
     $ dissolve_fx("si_kiss", type="cg")
     # [SPRITE   lay2     hide]
@@ -697,7 +697,7 @@ label ch23_1_scene_867:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     play sound sfx_0067
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：乗って。  [voice 15646]
@@ -793,7 +793,7 @@ label ch23_1_scene_867:
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：サイトさん。  [voice 15030]
     voice "ch23_si_036"
-    si "Saito-san.{#ch23_si_036}"
+    si "Saito-san."
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：シエスタ……。
@@ -814,7 +814,7 @@ label ch23_1_scene_867:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：シルフィード。  [voice 15647]
     voice "ch23_t_002"
-    t "Sylphid.{#ch23_t_002}"
+    t "Sylphid."
 
     # タバサ：トリスタニア。
     voice "ch23_t_003"
@@ -829,7 +829,7 @@ label ch23_1_scene_867:
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0067
     # サイト：（俺達を乗せたシルフィードが、
-    s "(Sylphid, carrying us, flapped her wings wider.){#ch23_s_054}"
+    th "Sylphid, carrying us, flapped her wings wider.{#ch23_s_054}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
@@ -866,7 +866,7 @@ label ch23_1_scene_867:
     $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # タバサ：着いた。  [voice 15649]

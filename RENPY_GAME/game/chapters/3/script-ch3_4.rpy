@@ -34,16 +34,16 @@ label ch3_4:
     ha "Maybe… something like that?"
 
     voice "ch3.4_si_004"
-    si "...{#ch3.4_si_004}"
+    si "…{#ch3.4_si_004}"
 
     voice "ch3.4_ha_004"
-    ha "...{#ch3.4_ha_004}"
+    ha "…{#ch3.4_ha_004}"
 
     voice "ch3.4_si_005"
     si "I've prepared all sorts of things for you, Haruna."
 
     voice "ch3.4_ha_005"
-    ha "Eh…?"
+    ha "Eh…?{#ellip_003_b}"
 
     # [EVENT_CG image=+116]
     $ dissolve_fx("s_bedding_2", type="cg")
@@ -94,7 +94,7 @@ label ch3_4:
     si "If you were already well, you might not need to eat it… or so I was thinking…"
 
     voice "ch3.4_ha_010"
-    ha "...{#ch3.4_ha_010}"
+    ha "…{#ch3.4_ha_010}"
 
     $ dissolve_fx("s_bedding", type="cg")
 
@@ -179,7 +179,7 @@ label ch3_4:
     $ show_sprites("s 1 sad")
 
     voice "ch3.4_s_005"
-    s "U-um…"
+    s "U-um…{#ellip_014_b}"
 
     # ==== CHOICE (scene 164) ====
     menu:
@@ -291,7 +291,7 @@ label ch3_4:
             $ show_sprites("s 1 sad")
 
             voice "ch3.4_s_017"
-            s "...Louise!?"
+            s "…Louise!?"
             $ tndl(30)
 
             $ show_sprites(("si 1", "ha 3"))
@@ -310,10 +310,10 @@ label ch3_4:
             $ show_sprites(("si 1 sad", "ha 3 sad"))
 
             voice "ch3.4_si_025"
-            si "...{#ch3.4_si_025}"
+            si "…{#ch3.4_si_025}"
 
             voice "ch3.4_ha_024"
-            ha "...{#ch3.4_ha_024}"
+            ha "…{#ch3.4_ha_024}"
 
             $ show_sprites(("si 4 happy", "ha 3 sad"))
 
@@ -426,7 +426,7 @@ label ch3_4_168:
     $ show_sprites(("l 1 happy", "s 1 angry"))
 
     voice "ch3.4_s_025"
-    s "Louise…"
+    s "Louise…{#ellip_010_b}"
 
     $ show_sprites(("l 1 angry", "s 1 angry"))
 

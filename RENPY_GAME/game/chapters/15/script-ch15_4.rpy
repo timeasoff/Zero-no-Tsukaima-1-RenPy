@@ -11,7 +11,7 @@ label ch15_4_scene_654:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+24]
-    play music t23 fadein 1.0
+    $ play_bgm("t23", fadein=1.0)
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：さあ、行きましょう！
     voice "ch15_l_084"
@@ -41,7 +41,7 @@ label ch15_4_scene_654:
 
     # タバサ：頑張る。  [voice 15797]
     voice "ch15_t_006"
-    t "I'll do my best.{#ch15_t_006}"
+    t "I'll do my best."
 
     # [LAYER    lay0     image=+621, level=152, dir=2A]
     # タバサ：あ、そこ敵が。  [voice 15798]
@@ -53,12 +53,12 @@ label ch15_4_scene_654:
     # [SPRITE   lay1     image=+302, level=153, dir=1A]
     # ルイズ：（まさか王宮が戦場になるなんて……）  [voice 7133]
     voice "ch15_l_085"
-    l "(That the palace would become a battlefield…){#ch15_l_085}"
+    th "That the palace would become a battlefield…{#ch15_l_085}"
 
     # [SPRITE   lay1     image=+335, level=153, dir=2A]
     # ルイズ：（……頼んだわよ、みんな）  [voice 7134]
     voice "ch15_l_086"
-    l "(I'm counting on you, everyone…){#ch15_l_086}"
+    th "I'm counting on you, everyone…{#ch15_l_086}"
 
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
@@ -86,7 +86,7 @@ label ch15_4_scene_654:
     # [SPRITE   lay6     image=+713, level=151, dir=2A]
     # キュルケ：ダーリン、危ないっ！  [voice 3806]
     voice "ch15_k_044"
-    k "Darling, look out!{#ch15_k_044}"
+    k "Darling, look out!"
 
     # [SPRITE   lay5     image=+438, level=154, dir=2B]
     # サイト：おわっ！  [voice 13121]
@@ -129,7 +129,7 @@ label ch15_4_scene_654:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # アキナ：……。
     ak "…{#ch15_ak_023}"
 
@@ -227,7 +227,7 @@ label ch15_4_scene_655:
     $ fade_fx("tower")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：これまでだ、ウェザリー！
     voice "ch15_s_110"
@@ -258,7 +258,7 @@ label ch15_4_scene_655:
     stop music fadeout 1.0
     # ルイズ：イリュージョン！！  [voice 7137]
     voice "ch15_l_089"
-    l "Illusion!!{#ch15_l_089}"
+    l "Illusion!!"
 
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
@@ -267,7 +267,7 @@ label ch15_4_scene_655:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：な、なんだ！
     voice "ch15_s_111"
     s "W-What! Out of the clouds…{#ch15_s_111}"
@@ -281,7 +281,7 @@ label ch15_4_scene_655:
     w "What is this! Tristain—no, no country in Halkeginia has a fleet like that…!?{#ch15_w_010}"
 
     # サイト：（そうか、これがルイズのやりたかった魔法か。
-    s "(So that's what Louise wanted. That fleet must be an illusion… something Louise created with Void…){#ch15_s_112}"
+    th "So that's what Louise wanted. That fleet must be an illusion… something Louise created with Void…{#ch15_s_112}"
 
     # アキナ：ウェザリーさま、
     voice "ch15_ak_028"
@@ -313,13 +313,13 @@ label ch15_4_scene_655:
     # [SPRITE   lay20    hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（どういうことだ？）
-    s "(What does she mean?){#ch15_s_113}"
+    th "What does she mean?{#ch15_s_113}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # デルフリンガー：（……自分を斬れっていってるんだよ）  [voice 1367]
     voice "ch15_d_006"
-    d "(She's telling you to cut her down, partner.){#ch15_d_006}"
+    th "She's telling you to cut her down, partner.{#ch15_d_006}"
 
     menu:
         "Cut her down?{#ch15_4_c_655_1}":
@@ -334,7 +334,7 @@ label ch15_4_scene_656:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+71, level=200]
     $ fade_fx("tower")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -355,7 +355,7 @@ label ch15_4_scene_656:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（お、女の子を斬れるわけねえだろう！）
-    s "(There's no way I could cut down a girl!){#ch15_s_116}"
+    th "There's no way I could cut down a girl!{#ch15_s_116}"
 
     # → next scene 659
     jump ch15_4_scene_659
@@ -365,7 +365,7 @@ label ch15_4_scene_657:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+71, level=200]
     $ fade_fx("tower")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -391,7 +391,7 @@ label ch15_4_scene_658:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+71, level=200]
     $ fade_fx("tower")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -413,7 +413,7 @@ label ch15_4_scene_659:
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+71, level=200]
     $ fade_fx("tower")
     # [SPRITE   lay5     hide]

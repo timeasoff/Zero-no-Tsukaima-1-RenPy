@@ -14,7 +14,7 @@ label ch11_4_scene_500:
     $ fade_fx("town_square_evening")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     play sound sfx_0037
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -169,7 +169,7 @@ label ch11_4_scene_501:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -193,7 +193,7 @@ label ch11_4_scene_502:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -226,7 +226,7 @@ label ch11_4_scene_503:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -258,7 +258,7 @@ label ch11_4_scene_504:
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -320,7 +320,7 @@ label ch11_4_scene_504:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # アキナ：あいかわらず馬鹿な奴ら。  [voice 194]
     voice "ch11_ak_002"
     ak "The same stupid fools as ever.{#ch11_ak_002}"
@@ -370,7 +370,7 @@ label ch11_4_scene_505:
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：さっきはどうしたんだよ？
@@ -438,7 +438,7 @@ label ch11_4_scene_506:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -449,7 +449,7 @@ label ch11_4_scene_506:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：そんなの分かんないわよ！  [voice 7215]
     voice "ch11_l_057"
-    l "How would I know!{#ch11_l_057}"
+    l "How would I know!"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：とりあえず、もう一度明日から調べましょう。  [voice 7216]
@@ -470,7 +470,7 @@ label ch11_4_scene_507:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -502,7 +502,7 @@ label ch11_4_scene_508:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -513,7 +513,7 @@ label ch11_4_scene_508:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：そんなの分かんないわよ！  [voice 7219]
     voice "ch11_l_061"
-    l "How would I know!{#ch11_l_061}"
+    l "How would I know!"
     $ tndl(-30)
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -535,7 +535,7 @@ label ch11_4_scene_509:
     # [SPRITE   lay1     image=+302, level=156, dir=1A]
     # [SPRITE   lay5     image=+429, level=157, dir=2A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     stop sound

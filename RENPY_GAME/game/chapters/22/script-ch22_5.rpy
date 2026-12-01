@@ -11,7 +11,7 @@ label ch22_5_scene_1209:
     $ fade_fx("yard_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # デルフリンガー：相棒、ずいぶん寂しい表情してるじゃねーか。  [voice 1218]
@@ -101,7 +101,7 @@ label ch22_5_scene_1209:
     si "Um… If it's all right, would you like some tea in the kitchen?{#ch22_si_095}"
 
     # サイト：（ど、どうしよう？）
-    s "(W-What should I do?){#ch22_s_179}"
+    th "W-What should I do?{#ch22_s_179}"
 
     menu:
         "Yeah, I'll go{#ch22_5_c_1209_1}":
@@ -116,7 +116,7 @@ label ch22_5_scene_1210:
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [BG       stage    image=+28, level=200]
     $ fade_fx("yard_night")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -127,7 +127,7 @@ label ch22_5_scene_1210:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：そうですか！
     voice "ch22_si_096"
-    si "Is that so! Thank you very much.{#ch22_si_096}"
+    si "Is that so! Thank you very much."
 
     # → next scene 1213
     jump ch22_5_scene_1213
@@ -137,7 +137,7 @@ label ch22_5_scene_1211:
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [BG       stage    image=+28, level=200]
     $ fade_fx("yard_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -148,27 +148,27 @@ label ch22_5_scene_1211:
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：サイトさん、お忙しいんですか？  [voice 14339]
     voice "ch22_si_097"
-    si "Are you busy, Saito-san?{#ch22_si_097}"
+    si "Are you busy, Saito-san?"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：いや、そんなことはないけど……。  [voice 8975]
     voice "ch22_s_182"
-    s "No, that's not it, but…{#ch22_s_182}"
+    s "No, that's not it, but…"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：でしたら！  [voice 14340]
     voice "ch22_si_098"
-    si "Then!{#ch22_si_098}"
+    si "Then!"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：わ、分かったよ。
     voice "ch22_s_183"
-    s "O-Okay, I get it. Don't make that sad face. I'll go.{#ch22_s_183}"
+    s "O-Okay, I get it. Don't make that sad face. I'll go."
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：そうですか！
     voice "ch22_si_099"
-    si "Is that so! Thank you very much.{#ch22_si_099}"
+    si "Is that so! Thank you very much."
 
     # → next scene 1213
     jump ch22_5_scene_1213
@@ -178,7 +178,7 @@ label ch22_5_scene_1212:
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [BG       stage    image=+28, level=200]
     $ fade_fx("yard_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -189,27 +189,27 @@ label ch22_5_scene_1212:
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：サイトさん、お忙しいんですか？  [voice 14342]
     voice "ch22_si_100"
-    si "Are you busy, Saito-san?{#ch22_si_100}"
+    si "Are you busy, Saito-san?"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：いや、そんなことはないけど……。  [voice 8978]
     voice "ch22_s_185"
-    s "No, that's not it, but…{#ch22_s_185}"
+    s "No, that's not it, but…"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：でしたら！  [voice 14343]
     voice "ch22_si_101"
-    si "Then!{#ch22_si_101}"
+    si "Then!"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：わ、分かったよ。
     voice "ch22_s_186"
-    s "O-Okay, I get it. Don't make that sad face. I'll go.{#ch22_s_186}"
+    s "O-Okay, I get it. Don't make that sad face. I'll go."
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：そうですか！
     voice "ch22_si_102"
-    si "Is that so! Thank you very much.{#ch22_si_102}"
+    si "Is that so! Thank you very much."
 
     # → next scene 1213
     jump ch22_5_scene_1213
@@ -219,7 +219,7 @@ label ch22_5_scene_1213:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+13]
-    play music t12 fadein 1.0
+    $ play_bgm("t12", fadein=1.0)
     # [BG       stage    image=+28, level=200]
     $ fade_fx("yard_night")
     # [SPRITE   lay2     hide]
@@ -229,7 +229,7 @@ label ch22_5_scene_1213:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # null：………。
-    th "… … …{#ch22_th_001}"
+    th "… … …"
 
     # [BG       stage    image=+34, level=200]
     $ fade_fx("kitchen_night")

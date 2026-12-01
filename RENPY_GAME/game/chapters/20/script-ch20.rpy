@@ -30,7 +30,7 @@ label ch20_scene_769:
     $ fade_fx("si_room_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+7]
-    play music t6 fadein 1.0
+    $ play_bgm("t6", fadein=1.0)
     # [SPRITE   lay2     image=+535, level=160, dir=2B]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：いやぁ、完璧！
@@ -86,7 +86,7 @@ label ch20_scene_769:
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（うわ、ブレザー姿で頬を赤らめてるって……。
-    s "(Whoa, blushing in a blazer… That's way too moe.){#ch20_s_008}"
+    th "Whoa, blushing in a blazer… That's way too moe.{#ch20_s_008}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -98,7 +98,7 @@ label ch20_scene_769:
     l "SAAIITOOO!{#ch20_l_001}"
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # サイト：はぅあー、ご主人様！  [voice 7960]
     voice "ch20_s_009"
     s "Eep! Mistress!{#ch20_s_009}"
@@ -210,18 +210,18 @@ label ch20_scene_769:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（しかし……。
-    s "(But… In the bath with Louise… And washing Louise's back…){#ch20_s_019}"
+    th "But… In the bath with Louise… And washing Louise's back…{#ch20_s_019}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（………）
-    s "(…){#ch20_s_020}"
+    th "…{#ch20_s_020}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（いやいや、これはお仕置き、
-    s "(No, no, this is punishment, punishment…){#ch20_s_021}"
+    th "No, no, this is punishment, punishment…{#ch20_s_021}"
 
     # サイト：（お仕置き、お仕置き、お仕置き）
-    s "(Punishment, punishment, punishment.){#ch20_s_022}"
+    th "Punishment, punishment, punishment.{#ch20_s_022}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
@@ -231,7 +231,7 @@ label ch20_scene_769:
 
     # サイト：はーい。  [voice 7970]
     voice "ch20_s_023"
-    s "Yeees.{#ch20_s_023}"
+    s "Yeees."
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -242,7 +242,7 @@ label ch20_scene_769:
     $ dissolve_fx("l_swimsuit_sit_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # サイト：えーと、ご主人様。
     voice "ch20_s_024"
     s "Um, mistress. What is that swimsuit?{#ch20_s_024}"
@@ -334,10 +334,10 @@ label ch20_scene_769:
     s "Yehehe…{#ch20_s_033}"
 
     # サイト：（あぁ、前にもさわったことがあるけど、
-    s "(Ah, I've touched it before, but Louise's back is so smooth…){#ch20_s_034}"
+    th "Ah, I've touched it before, but Louise's back is so smooth…{#ch20_s_034}"
 
     # サイト：（これで目隠しさえされてなけりゃ……。
-    s "(If only I weren't blindfolded… No, what am I thinking, me…){#ch20_s_035}"
+    th "If only I weren't blindfolded… No, what am I thinking, me…{#ch20_s_035}"
 
     # サイト：どうっすかご主人様、お背中の方は気持ち
     voice "ch20_s_036"
@@ -368,7 +368,7 @@ label ch20_scene_769:
     s "Eh? I'm thinking about nothing in particular… Just a little lightheaded.{#ch20_s_039}"
 
     # サイト：（やばい、蒸気がこもりすぎて、
-    s "(Bad. The steam is building up, the temperature is rising. It's like a sauna.){#ch20_s_040}"
+    th "Bad. The steam is building up, the temperature is rising. It's like a sauna.{#ch20_s_040}"
 
     # ルイズ：ふふん、負け惜しみは言わなくていいわよ。
     voice "ch20_l_028"
@@ -387,7 +387,7 @@ label ch20_scene_769:
     l "If you've learned your lesson, don't you neglect me again, okay? {#ch20_l_031}"
 
     # サイト：（目の前がくらくらしてくる。
-    s "(My head is spinning. Why is Louise fine with this?){#ch20_s_041}"
+    th "My head is spinning. Why is Louise fine with this?{#ch20_s_041}"
 
     # ルイズ：ちょっとサイト、わたしの話聞いてるの？
     voice "ch20_l_032"
@@ -442,7 +442,7 @@ label ch20_scene_769:
     l "If only more parts of you would get bigger… Saito, your hands stopped again?{#ch20_l_038}"
 
     # サイト：（もう限界です。
-    s "(I'm at my limit. Mommy. I tried my best.){#ch20_s_046}"
+    th "I'm at my limit. Mommy. I tried my best.{#ch20_s_046}"
 
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -482,13 +482,13 @@ label ch20_scene_770:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9189]
     voice "ch20_s_048"
-    s "Eh? What do you mean, becoming independent?{#ch20_s_048}"
+    s "Eh? What do you mean, becoming independent?"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay5     hide]
@@ -505,7 +505,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこといったら、俺なんかルイズに
     voice "ch20_s_049"
-    s "If you say that, then I've been taken care of by this academy ever since Louise summoned me.{#ch20_s_049}"
+    s "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
@@ -514,25 +514,25 @@ label ch20_scene_770:
 
     # サイト：そりゃそうなんだけどさ……。
     voice "ch20_s_050"
-    s "I know, but… We're probably the only two Japanese people in this world.{#ch20_s_050}"
+    s "I know, but… We're probably the only two Japanese people in this world."
 
     # サイト：それに、お互いのことを知らない
     voice "ch20_s_051"
-    s "And we're not exactly strangers to each other… So if we worked at the academy, maybe…{#ch20_s_051}"
+    s "And we're not exactly strangers to each other… So if we worked at the academy, maybe…"
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
     voice "ch20_ha_003"
-    ha "The thing is, Hiraga-kun… I've been scouted.{#ch20_ha_003}"
+    ha "The thing is, Hiraga-kun… I've been scouted."
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ス、スカウトって、なんの？  [voice 9193]
     voice "ch20_s_052"
-    s "S-Scouted for what?{#ch20_s_052}"
+    s "S-Scouted for what?"
 
     # ハルナ：劇団よ、劇団。  [voice 1772]
     voice "ch20_ha_004"
-    ha "A theater troupe, a theater troupe.{#ch20_ha_004}"
+    ha "A theater troupe, a theater troupe."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：劇団って、あのウェザリーの劇団のこと？  [voice 9194]
@@ -550,12 +550,12 @@ label ch20_scene_770:
 
     # サイト：でもさ、劇団の世話になるってことは、
     voice "ch20_s_054"
-    s "But if you join a troupe, you'll have to go on tours to other towns, won't you?{#ch20_s_054}"
+    s "But if you join a troupe, you'll have to go on tours to other towns, won't you?"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うん、そうだね。
     voice "ch20_ha_007"
-    ha "Yeah. I probably won't get to see Hiraga-kun very often anymore.{#ch20_ha_007}"
+    ha "Yeah. I probably won't get to see Hiraga-kun very often anymore."
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
@@ -569,20 +569,20 @@ label ch20_scene_770:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9196]
     voice "ch20_s_055"
-    s "I see. Yeah, that's right.{#ch20_s_055}"
+    s "I see. Yeah, that's right."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：だから平賀くん……。
     voice "ch20_ha_010"
-    ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?{#ch20_ha_010}"
+    ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?"
 
     # サイト：ああ、もちろんだとも！
     voice "ch20_s_056"
-    s "Of course I will! And let's both do our best to find a way back to Japan!{#ch20_s_056}"
+    s "Of course I will! And let's both do our best to find a way back to Japan!"
 
     # ハルナ：うん！  [voice 1779]
     voice "ch20_ha_011"
-    ha "Mm!{#ch20_ha_011}"
+    ha "Mm!"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
@@ -591,19 +591,19 @@ label ch20_scene_770:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーの協力もあり、
-    s "(With Weatherly's help, Haruna was completely back to her old self.){#ch20_s_057}"
+    th "With Weatherly's help, Haruna was completely back to her old self.{#ch20_s_057}"
 
     # サイト：（アキナのことはほとんど覚えていないようだ。
-    s "(She hardly remembers being Akina at all. I wonder if that's Weatherly's magic too…){#ch20_s_058}"
+    th "She hardly remembers being Akina at all. I wonder if that's Weatherly's magic too…{#ch20_s_058}"
 
     # サイト：（ウェザリーは、レコン・キスタに与したことを
-    s "(Weatherly was charged with siding with Reconquista, but…){#ch20_s_059}"
+    th "Weatherly was charged with siding with Reconquista, but…{#ch20_s_059}"
 
     # サイト：（レコン・キスタの情報提供を行うことと、
-    s "(For providing information on Reconquista, and through the princess's consideration, she seems to have avoided punishment with just a few months of house arrest.){#ch20_s_060}"
+    th "For providing information on Reconquista, and through the princess's consideration, she seems to have avoided punishment with just a few months of house arrest.{#ch20_s_060}"
 
     # サイト：（そんなわけで、学院から春奈が去ったあとは、
-    s "(And so, after Haruna left the academy, life at the academy resumed pretty much as before… But…){#ch20_s_061}"
+    th "And so, after Haruna left the academy, life at the academy resumed pretty much as before… But…{#ch20_s_061}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -615,7 +615,7 @@ label ch20_scene_770:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # サイト：ところでさ、ルイズ。  [voice 9198]
     voice "ch20_s_062"
     s "By the way, Louise.{#ch20_s_062}"
@@ -635,7 +635,7 @@ label ch20_scene_770:
 
     # サイト：はぁ……。  [voice 9200]
     voice "ch20_s_064"
-    s "Haa…{#ch20_s_064}"
+    s "Haa…"
 
     # ルイズ：使い魔であるからには、
     voice "ch20_l_044"
@@ -718,7 +718,7 @@ label ch20_scene_770:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # サイト：確かに、俺は使い魔としては、
     voice "ch20_s_071"
     s "I'm probably the worst familiar there is. I know that.{#ch20_s_071}"
@@ -735,7 +735,7 @@ label ch20_scene_770:
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：……！  [voice 4830]
     voice "ch20_l_053"
-    l "…!{#ch20_l_053}"
+    l "…!"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：服も洗ってやる、部屋の掃除もしてやる。
@@ -749,7 +749,7 @@ label ch20_scene_770:
 
     # ルイズ：サイト……。  [voice 4832]
     voice "ch20_l_055"
-    l "Saito…{#ch20_l_055}"
+    l "Saito…"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：うん？  [voice 9210]
@@ -831,7 +831,7 @@ label ch20_scene_770:
 
     # サイト：はーい。  [voice 9215]
     voice "ch20_s_079"
-    s "Yeees.{#ch20_s_079}"
+    s "Yeees."
 
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
@@ -844,13 +844,13 @@ label ch20_scene_770:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（……こんな感じで、
-    s "(…And so, our daily life continued like this.){#ch20_s_080}"
+    th "…And so, our daily life continued like this.{#ch20_s_080}"
 
     # サイト：（小さな事件も起きるけど、俺がルイズの
-    s "(Small incidents happen, but the hard fact that I'm Louise's familiar doesn't change at all.){#ch20_s_081}"
+    th "Small incidents happen, but the hard fact that I'm Louise's familiar doesn't change at all.{#ch20_s_081}"
 
     # サイト：（結局、今日も俺はルイズの使い魔なのです）
-    s "(After all, today too I am Louise's familiar.){#ch20_s_082}"
+    th "After all, today too I am Louise's familiar.{#ch20_s_082}"
 
     stop sound
     # [BGM      bgm      stop=1000]

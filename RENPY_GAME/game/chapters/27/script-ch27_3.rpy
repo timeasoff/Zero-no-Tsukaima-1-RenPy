@@ -11,7 +11,7 @@ label ch27_3_scene_994:
     $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：……どうだーっ！！  [voice 12823]
@@ -25,10 +25,10 @@ label ch27_3_scene_994:
     # [SPRITE   lay5     image=+473, level=160, dir=3B]
     # サイト：そうか……。  [voice 12824]
     voice "ch27_s_126"
-    s "I see…{#ch27_s_126}"
+    s "I see…"
 
     # サイト：（あとは、春奈の体を確保できれば……）
-    s "(Now, if we can just secure Haruna's body…){#ch27_s_127}"
+    th "Now, if we can just secure Haruna's body…{#ch27_s_127}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -40,7 +40,7 @@ label ch27_3_scene_994:
     $ dissolve_fx("l_cast", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # キュルケ：ねえ、ルイズ。
     voice "ch27_k_040"
     k "Hey, Louise. I don't know what spell you're chanting, but are you done yet?{#ch27_k_040}"
@@ -106,7 +106,7 @@ label ch27_3_scene_994:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # キュルケ：えっ、ええーっ！？
     voice "ch27_k_044"
     k "Eh? Ehh!? What's happening!?{#ch27_k_044}"
@@ -206,7 +206,7 @@ label ch27_3_scene_995:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
@@ -224,7 +224,7 @@ label ch27_3_scene_995:
 
     # タバサ：うん。  [voice 15764]
     voice "ch27_t_046"
-    t "Mm.{#ch27_t_046}"
+    t "Mm."
 
     # サイト：どうしたもんかなぁ？  [voice 12833]
     voice "ch27_s_136"
@@ -237,7 +237,7 @@ label ch27_3_scene_995:
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：あっ。  [voice 15765]
     voice "ch27_t_047"
-    t "Ah.{#ch27_t_047}"
+    t "Ah."
 
     # → next scene 998
     jump ch27_3_scene_998
@@ -247,7 +247,7 @@ label ch27_3_scene_996:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
@@ -267,7 +267,7 @@ label ch27_3_scene_996:
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # タバサ：うん……。  [voice 15767]
     voice "ch27_t_049"
-    t "…Mm.{#ch27_t_049}"
+    t "…Mm."
 
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：それにしても、春奈も気の毒だよな。
@@ -287,7 +287,7 @@ label ch27_3_scene_997:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
@@ -312,7 +312,7 @@ label ch27_3_scene_998:
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG       stage    image=+61, level=200]
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
@@ -344,7 +344,7 @@ label ch27_3_scene_998:
     t "Mm. Now.{#ch27_t_054}"
 
     # サイト：（春奈のこと……。
-    s "(Haruna… What are you planning to do…?){#ch27_s_146}"
+    th "Haruna… What are you planning to do…?{#ch27_s_146}"
 
     stop sound
     # [BGM      bgm      stop=4000]

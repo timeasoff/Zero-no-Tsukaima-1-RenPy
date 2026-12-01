@@ -78,7 +78,7 @@ label ch5_11_date_tabitha:
     voice "ch5.11_t_019"
     t "How much of it did you mean? Or was it all acting?{#ch5_11_v15324}"
     menu:
-        "I do not know.{#ch5_11_c001}":
+        "I do not know.":
             jump ch5_11_date_tabitha_1120
         "I meant all of it!{#ch5_11_c002}":
             jump ch5_11_date_tabitha_1121
@@ -203,7 +203,7 @@ label ch5_11_date_haruna_1125:
     voice "ch5.11_ha_012"
     ha "…No.{#ch5_11_v1672}"
     voice "ch5.11_ha_013"
-    ha "I-it is a picture of you, Hiraga-kun…{#ch5_11_v1673}"
+    ha "I-it is a picture of you, Hiraga-kun…"
     jump ch5_11_date_haruna_1128
 
 label ch5_11_date_haruna_1126:
@@ -213,7 +213,7 @@ label ch5_11_date_haruna_1126:
     voice "ch5.11_ha_014"
     ha "…No. It is similar, but different.{#ch5_11_v1674}"
     voice "ch5.11_ha_015"
-    ha "I-it is a picture of you, Hiraga-kun…{#ch5_11_v1675}"
+    ha "I-it is a picture of you, Hiraga-kun…"
     jump ch5_11_date_haruna_1128
 
 label ch5_11_date_haruna_1127:
@@ -295,7 +295,7 @@ label ch5_11_date_henrietta:
             jump ch5_11_date_henrietta_1130
         "It was not just acting.{#ch5_11_c008}":
             jump ch5_11_date_henrietta_1131
-        "I do not know.{#ch5_11_c009}":
+        "I do not know.":
             jump ch5_11_date_henrietta_1132
 
 label ch5_11_date_henrietta_1130:
@@ -499,7 +499,7 @@ label ch5_11_date_kirche_1116:
     voice "ch5.11_s_052"
     s "Really…{#ch5_11_v8707}"
     voice "ch5.11_k_010"
-    k "All right. I will forgive you today.{#ch5_11_v2812}"
+    k "All right. I will forgive you today."
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1117:
@@ -510,7 +510,7 @@ label ch5_11_date_kirche_1117:
     k "…Darling.{#ch5_11_v2813}"
     th "I should not have refused here, should I?{#ch5_11_th_010}"
     voice "ch5.11_k_012"
-    k "All right. I will forgive you today.{#ch5_11_v2814}"
+    k "All right. I will forgive you today."
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1118:

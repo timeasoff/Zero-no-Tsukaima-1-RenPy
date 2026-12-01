@@ -13,7 +13,7 @@ label sp_d1_scene_1700:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # ね、ねえ、サイト。ちょっとこっちに来て。
     voice "sp_d1_d_000"
     l "Hey, hey, Saito. Come here a moment.{#sp_d1_d_000}"
@@ -43,7 +43,7 @@ label sp_d1_scene_1700:
 label sp_d1_scene_1725:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
 
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
@@ -61,10 +61,10 @@ label sp_d1_scene_1725:
     l "There's no need to force yourself to follow me.{#sp_d1_d_006}"
 
     # （おいおい。そんな顔してよく言うよ）
-    s "(Hey now. Saying that with such a face…){#sp_d1_d_007}"
+    th "Hey now. Saying that with such a face…{#sp_d1_d_007}"
 
     # （ついて行かない、なんて言ったら何されるか……）
-    s "(If I said I wasn't coming, who knows what she'd do…){#sp_d1_d_008}"
+    th "If I said I wasn't coming, who knows what she'd do…{#sp_d1_d_008}"
 
     # 何か言った？
     voice "sp_d1_d_009"
@@ -82,7 +82,7 @@ label sp_d1_scene_1725:
 label sp_d1_scene_1726:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # お供します、ご主人様。
@@ -121,7 +121,7 @@ label sp_d1_scene_1726:
 label sp_d1_scene_1727:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # 断固断る。
@@ -129,21 +129,21 @@ label sp_d1_scene_1727:
     s "I refuse, absolutely.{#sp_d1_d_018}"
 
     # （今日は負けてないぞっ！）
-    s "(I'm not losing today!){#sp_d1_d_019}"
+    th "I'm not losing today!{#sp_d1_d_019}"
 
     # イヤだ！イヤったらイヤだっ！絶対に、世界が逆立ちしてもっっ！！
     voice "sp_d1_d_020"
     s "No! No, no, no! Never, even if the world turns upside down!!{#sp_d1_d_020}"
 
     # （俺は断固として自分の意志を……）
-    s "(I'll stick to my own will, no matter what…){#sp_d1_d_021}"
+    th "I'll stick to my own will, no matter what…{#sp_d1_d_021}"
 
     # ……。
     voice "sp_d1_d_022"
     l "…{#sp_d1_d_022}"
 
     # （って、なんか怒ってるし！！）
-    s "(Wait—she's angry!!){#sp_d1_d_023}"
+    th "Wait—she's angry!!{#sp_d1_d_023}"
 
     # あ、いや……。やっぱ……行きたくなってきた……かも。
     voice "sp_d1_d_024"
@@ -169,7 +169,7 @@ label sp_d1_scene_1727:
 label sp_d1_scene_1728:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay1     hide]
@@ -247,7 +247,7 @@ label sp_d1_scene_1728:
 
     # なによ。イヤなの？
     voice "sp_d1_d_041"
-    l "What? Don't you want it?{#sp_d1_d_041}"
+    l "What? Don't you want it?"
 
     # いや、その……イヤって言うか……。
     voice "sp_d1_d_042"
@@ -266,7 +266,7 @@ label sp_d1_scene_1728:
 label sp_d1_scene_1729:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
 
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
@@ -298,11 +298,11 @@ label sp_d1_scene_1729:
 
     # ほらっ！あーんっ！
     voice "sp_d1_d_049"
-    l "Here! Open up!{#sp_d1_d_049}"
+    l "Here! Open up!"
 
     # あ、あーん……。
     voice "sp_d1_d_050"
-    s "A-Ahh…{#sp_d1_d_050}"
+    s "A-Ahh…"
 
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
@@ -314,7 +314,7 @@ label sp_d1_scene_1729:
 label sp_d1_scene_1730:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # イヤだっ！！
@@ -336,7 +336,7 @@ label sp_d1_scene_1730:
     l "I won't forgive you for that! If you won't eat it, I'll make you—{#sp_d1_d_054}"
 
     # （さ、殺気！？）
-    s "(Whoa—killing intent!?){#sp_d1_d_055}"
+    th "Whoa—killing intent!?{#sp_d1_d_055}"
 
     # わ、分かった！喰う、食べるっ！いただきます！！
     voice "sp_d1_d_056"
@@ -350,7 +350,7 @@ label sp_d1_scene_1730:
 
     # ほらっ！あーんっ！
     voice "sp_d1_d_058"
-    l "Here! Open up!{#sp_d1_d_058}"
+    l "Here! Open up!"
 
     # ……あーん。
     voice "sp_d1_d_059"
@@ -366,15 +366,15 @@ label sp_d1_scene_1730:
 label sp_d1_scene_1731:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # あ、あーん。
     voice "sp_d1_d_060"
-    s "A-Ahh.{#sp_d1_d_060}"
+    s "A-Ahh."
 
     # （ま、まあ、変なもの入ってないだろうし、美味いことは美味いし……）
-    s "(Well… nothing weird in it, and it tastes good…){#sp_d1_d_061}"
+    th "Well… nothing weird in it, and it tastes good…{#sp_d1_d_061}"
 
     # あ、あら、素直ね。少しは分かって来たのかしら。
     voice "sp_d1_d_062"
@@ -388,12 +388,12 @@ label sp_d1_scene_1731:
 label sp_d1_scene_1732:
 
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
     # もぐもぐもぐ……。
     voice "sp_d1_d_063"
-    s "Munch munch munch…{#sp_d1_d_063}"
+    s "Munch munch munch…"
 
     # おいしい？
     voice "sp_d1_d_064"
@@ -457,13 +457,13 @@ label sp_d1_scene_1732:
 
     # あ、あーん……。
     voice "sp_d1_d_077"
-    s "A-Ahh…{#sp_d1_d_077}"
+    s "A-Ahh…"
 
     # （なんだこの、気恥ずかしいやら痒いやら、複雑な気分は……）
-    s "(What's this weird feeling—embarrassing and itchy all at once…){#sp_d1_d_078}"
+    th "What's this weird feeling—embarrassing and itchy all at once…{#sp_d1_d_078}"
 
     stop sound
     # （なんの罰ゲームっすか……）[SE       se1      stop=1][BGM      bgm      s
-    s "(What kind of penalty game is this…?){#sp_d1_d_079}"
+    th "What kind of penalty game is this…?{#sp_d1_d_079}"
 
     return

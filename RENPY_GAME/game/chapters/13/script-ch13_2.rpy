@@ -11,7 +11,7 @@ label ch13_2_scene_1469:
     $ fade_fx("royal_hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：何か、情報を知ってる人いないかな。  [voice 10110]
     voice "ch13_s_051"
@@ -71,10 +71,10 @@ label ch13_2_scene_1469:
     soldier "W-Well, you see! Actually…!{#ch13_soldier_004}"
 
     # サイト：（あ～あ。
-    s "(Oh boy. That soldier is drooling over Kirche…){#ch13_s_053}"
+    th "Oh boy. That soldier is drooling over Kirche…{#ch13_s_053}"
 
     # サイト：（……お、俺もキュルケに迫られてる時って
-    s "(…Hmm, is that the face I make when Kirche comes on to me…?){#ch13_s_054}"
+    th "…Hmm, is that the face I make when Kirche comes on to me…?{#ch13_s_054}"
 
     # [SPRITE   lay6     image=+678, level=155, dir=1A]
     # キュルケ：ありがとう、
@@ -104,7 +104,7 @@ label ch13_2_scene_1469:
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
     # サイト：（お母さん、男性は悲しい生き物です）
-    s "(Mom, men are sad creatures.){#ch13_s_055}"
+    th "Mom, men are sad creatures.{#ch13_s_055}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -118,7 +118,7 @@ label ch13_2_scene_1470:
     $ fade_fx("town_square_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：あんまり人がいないね。  [voice 10112]
     voice "ch13_s_056"
@@ -131,14 +131,14 @@ label ch13_2_scene_1470:
     k "People are hesitant to come out too… Oh, good evening. Alone?{#ch13_k_050}"
 
     # サイト：（ん？
-    s "(Hm? Was someone there?){#ch13_s_057}"
+    th "Hm? Was someone there?{#ch13_s_057}"
 
     # 猫：みゃあ。  [voice 955]
     voice "ch13_cat_001"
     cat "Meow.{#ch13_cat_001}"
 
     # サイト：（……へ？
-    s "(…Eh? A cat?){#ch13_s_058}"
+    th "…Eh? A cat?{#ch13_s_058}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：あら、そうなの、大変ね。
@@ -150,7 +150,7 @@ label ch13_2_scene_1470:
     cat "Fumya…{#ch13_cat_002}"
 
     # サイト：（キュルケの奴……、
-    s "(Kirche… is she talking to a cat?){#ch13_s_059}"
+    th "Kirche… is she talking to a cat?{#ch13_s_059}"
 
     menu:
         "Cute…{#ch13_2_c_1470_1}":
@@ -164,11 +164,11 @@ label ch13_2_scene_1471:
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # サイト：（か、かわいい。
-    s "(C-Cute. So this is a fantasy world!){#ch13_s_060}"
+    th "C-Cute. So this is a fantasy world!{#ch13_s_060}"
     $ tndl(-30)
 
     # [SPRITE   lay6     x=-96, y=0]
@@ -208,13 +208,13 @@ label ch13_2_scene_1472:
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：（これがファンタジーの世界か！
-    s "(So this is a fantasy world! I wonder if I can talk to cats too?){#ch13_s_064}"
+    th "So this is a fantasy world! I wonder if I can talk to cats too?{#ch13_s_064}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ダーリンどうしたの？
@@ -268,7 +268,7 @@ label ch13_2_scene_1473:
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay6     x=-96, y=0]
@@ -330,7 +330,7 @@ label ch13_2_scene_1474:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -355,7 +355,7 @@ label ch13_2_scene_1475:
     $ fade_fx("cafe_entrance_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：あら、今日も時間通りね。  [voice 3048]
     voice "ch13_k_064"
@@ -443,7 +443,7 @@ label ch13_2_scene_1476:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -475,7 +475,7 @@ label ch13_2_scene_1477:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -502,7 +502,7 @@ label ch13_2_scene_1478:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -529,7 +529,7 @@ label ch13_2_scene_1479:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+49, level=200]
     $ fade_fx("cafe_entrance_night")
     # キュルケ：もう少し、調べて回りましょうか？  [voice 3059]
@@ -548,7 +548,7 @@ label ch13_2_scene_1480:
     $ fade_fx("town_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     play sound sfx_0037
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：こんな時間なのに、結構、人がいるわね。  [voice 3060]
@@ -592,7 +592,7 @@ label ch13_2_scene_1480:
     k "Market people are surprisingly well-informed.{#ch13_k_079}"
 
     menu:
-        "Accept it.{#ch13_2_c_1480_1}":
+        "Accept it.":
             jump ch13_2_scene_1481
         "Look suspicious.{#ch13_2_c_1480_2}":
             jump ch13_2_scene_1482
@@ -604,14 +604,14 @@ label ch13_2_scene_1481:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：なるほど……。  [voice 10140]
     voice "ch13_s_089"
-    s "I see…{#ch13_s_089}"
+    s "I see…"
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：なにか情報が手に入ったのか？  [voice 10141]
@@ -646,7 +646,7 @@ label ch13_2_scene_1482:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
@@ -683,7 +683,7 @@ label ch13_2_scene_1483:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
@@ -736,13 +736,13 @@ label ch13_2_scene_1484:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    play music t7 fadein 1.0
+    $ play_bgm("t7", fadein=1.0)
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # サイト：（本当に大丈夫かな……？）
-    s "(Is it really all right…?){#ch13_s_099}"
+    th "Is it really all right…?{#ch13_s_099}"
 
     stop sound
     stop sound

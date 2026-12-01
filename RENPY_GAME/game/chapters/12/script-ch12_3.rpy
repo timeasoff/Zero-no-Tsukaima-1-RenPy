@@ -8,7 +8,7 @@ label ch12_3:
 label ch12_3_scene_535:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+139, level=80]
     $ dissolve_fx("cat_ak", type="cg")
     # サイト：アキナ！  [voice 13361]
@@ -37,7 +37,7 @@ label ch12_3_scene_535:
 label ch12_3_scene_536:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+139, level=80]
     $ dissolve_fx("cat_ak", type="cg")
     # サイト：ウェザリー！
@@ -58,7 +58,7 @@ label ch12_3_scene_536:
 label ch12_3_scene_537:
 
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [EVENT_CG event    image=+139, level=80]
     $ dissolve_fx("cat_ak", type="cg")
     # サイト：ウェザリー……。
@@ -97,7 +97,7 @@ label ch12_3_scene_537:
     w "Kyaaaa!{#ch12_w_007}"
 
     # [BGM      bgm      play=+27]
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：へっ……？  [voice 13367]
@@ -117,10 +117,10 @@ label ch12_3_scene_537:
     l "W-Weatherly!? Did she fall!?{#ch12_l_068}"
 
     # サイト：（……マ、マジ？
-    s "(N-No way. Did she just fall?){#ch12_s_072}"
+    th "N-No way. Did she just fall?{#ch12_s_072}"
 
     # サイト：（こ、こんな城のてっぺんから落ちたら
-    s "(F-From the top of a castle like this—even a Halkeginian wouldn't survive…){#ch12_s_073}"
+    th "F-From the top of a castle like this—even a Halkeginian wouldn't survive…{#ch12_s_073}"
 
     # ウェザリー：な、何をするの！
     voice "ch12_w_008"
@@ -189,7 +189,7 @@ label ch12_3_scene_538:
     $ fade_fx("tower")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：ぐぅっ！
     voice "ch12_w_013"
@@ -240,13 +240,13 @@ label ch12_3_scene_538:
     l "Weatherly!{#ch12_l_071}"
 
     # サイト：（ま、待てよ。
-    s "(W-Wait. From this height, she won't survive…){#ch12_s_077}"
+    th "W-Wait. From this height, she won't survive…{#ch12_s_077}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様……。  [voice 249]
     voice "ch12_ak_053"
-    ak "Weatherly-sama…{#ch12_ak_053}"
+    ak "Weatherly-sama…"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -272,7 +272,7 @@ label ch12_3_scene_538:
     stop music fadeout 1.0
     # ルイズ：イリュージョン！！  [voice 7293]
     voice "ch12_l_073"
-    l "Illusion!!{#ch12_l_073}"
+    l "Illusion!!"
 
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
@@ -281,7 +281,7 @@ label ch12_3_scene_538:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：な、なんだ！
     voice "ch12_s_080"
     s "W-What! An entire aerial fleet out of the clouds…!{#ch12_s_080}"
@@ -354,7 +354,7 @@ label ch12_3_scene_539:
     $ fade_fx("town_square")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     play sound sfx_0037
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はあ、どうもお城の中っていうのは
@@ -372,26 +372,26 @@ label ch12_3_scene_539:
     s "This is confusing.{#ch12_s_087}"
 
     # サイト：（正式には王宮の侍女となった春奈は、
-    s "(Officially, Haruna became a palace maid. While acting as Akina's garden keeper, she resumed her maid training…){#ch12_s_088}"
+    th "Officially, Haruna became a palace maid. While acting as Akina's garden keeper, she resumed her maid training…{#ch12_s_088}"
 
     # サイト：（もっぱら王宮の皿や壺の破壊活動に
-    s "(Rumor has it she spends most of her time destroying palace plates and vases…){#ch12_s_089}"
+    th "Rumor has it she spends most of her time destroying palace plates and vases…{#ch12_s_089}"
 
     # サイト：（最初は笑っていたお姫さまも、
-    s "(Even the Princess, who laughed at first, is said to be clutching her head lately…){#ch12_s_090}"
+    th "Even the Princess, who laughed at first, is said to be clutching her head lately…{#ch12_s_090}"
 
     # [SPRITE   lay5     hide]
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+11]
-    play music t10 fadein 1.0
+    $ play_bgm("t10", fadein=1.0)
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # サイト：（あ、ポニーテール……。
-    s "(Ah, a ponytail… Which means…){#ch12_s_091}"
+    th "Ah, a ponytail… Which means…{#ch12_s_091}"
 
     # サイト：（今はアキナか……）
-    s "(So right now it's Akina…){#ch12_s_092}"
+    th "So right now it's Akina…{#ch12_s_092}"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -418,7 +418,7 @@ label ch12_3_scene_539:
     s "W-What's wrong? You're awfully worked up.{#ch12_s_094}"
 
     # サイト：（と、いうか……、なんかしゃべり方が変だ）
-    s "(I mean… your way of talking is strange.){#ch12_s_095}"
+    th "I mean… your way of talking is strange.{#ch12_s_095}"
 
     # アキナ：そ、そうだっけ？
     voice "ch12_ak_057"
@@ -457,13 +457,13 @@ label ch12_3_scene_539:
     $ dissolve_fx("s_ha_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+16]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # サイト：いてっ！
     voice "ch12_s_098"
     s "Ouch! If it's important, don't shove me down all of a sudden…{#ch12_s_098}"
 
     # サイト：（アキナの体が間近に……。
-    s "(Akina's body is right against me… Damn. Why is my heart racing…){#ch12_s_099}"
+    th "Akina's body is right against me… Damn. Why is my heart racing…{#ch12_s_099}"
 
     # アキナ：はやくハルナに求婚してやれ！  [voice 6]
     voice "ch12_ak_061"
@@ -511,14 +511,14 @@ label ch12_3_scene_539:
 
     # サイト：……は？  [voice 8105]
     voice "ch12_s_106"
-    s "…Huh?{#ch12_s_106}"
+    s "…Huh?{#dupmerge_0015}"
 
     # サイト：ええと、話が良く見えないのですけど？  [voice 8106]
     voice "ch12_s_107"
     s "Um, I'm not following the conversation at all…{#ch12_s_107}"
 
     # サイト：（いや、見えないわけじゃないけど。
-    s "(No, it's not that I don't understand. Akina's still too out there…){#ch12_s_108}"
+    th "No, it's not that I don't understand. Akina's still too out there…{#ch12_s_108}"
 
     # [EVENT_CG event    image=+128, level=80]
     $ dissolve_fx("s_ha_lie_3", type="cg")
@@ -575,23 +575,23 @@ label ch12_3_scene_539:
     s "Haruna said she was a lady before, you know. Maybe she's for real?{#ch12_s_113}"
 
     # サイト：（なんか、さっきから変だぞ？）
-    s "(Something's been off since a while ago…){#ch12_s_114}"
+    th "Something's been off since a while ago…{#ch12_s_114}"
 
     # サイト：（あれ、そういえば……。
-    s "(Ah, now that I think of it… Akina or Haruna…){#ch12_s_115}"
+    th "Ah, now that I think of it… Akina or Haruna…{#ch12_s_115}"
 
     # サイト：（大切なお皿を割ったときに
-    s "(Like when she broke a precious plate and pretended to switch personalities to cover it up…){#ch12_s_116}"
+    th "Like when she broke a precious plate and pretended to switch personalities to cover it up…{#ch12_s_116}"
 
     # サイト：（お茶菓子を分けたりするとき、
-    s "(Or when we split sweets and she switched so she'd get two shares…){#ch12_s_117}"
+    th "Or when we split sweets and she switched so she'd get two shares…{#ch12_s_117}"
 
     # サイト：（そんな笑い話を侍女の人から聞いたけど）
-    s "(I heard such funny stories from the maids…){#ch12_s_118}"
+    th "I heard such funny stories from the maids…{#ch12_s_118}"
 
     # サイト：ま、まさか……。  [voice 8112]
     voice "ch12_s_119"
-    s "N-No way…{#ch12_s_119}"
+    s "N-No way…"
 
     menu:
         "Is it really Akina's wish?{#ch12_3_c_539_1}":
@@ -604,7 +604,7 @@ label ch12_3_scene_539:
 label ch12_3_scene_540:
 
     # [BGM      bgm      play=+16]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # [EVENT_CG event    image=+128, level=80]
     $ dissolve_fx("s_ha_lie_3", type="cg")
     # サイト：そ、それって、ホントに春奈の望みなの？  [voice 8113]
@@ -623,7 +623,7 @@ label ch12_3_scene_540:
 
     # サイト：……へ？  [voice 8115]
     voice "ch12_s_122"
-    s "…Huh?{#ch12_s_122}"
+    s "…Huh?"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     hide]
@@ -650,7 +650,7 @@ label ch12_3_scene_540:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……は？  [voice 8116]
     voice "ch12_s_123"
-    s "…Huh?{#ch12_s_123}"
+    s "…Huh?"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ち、違うんだ。
@@ -676,7 +676,7 @@ label ch12_3_scene_540:
 label ch12_3_scene_541:
 
     # [BGM      bgm      play=+16]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # [EVENT_CG event    image=+128, level=80]
     $ dissolve_fx("s_ha_lie_3", type="cg")
     # サイト：……ホントにアキナ？  [voice 8120]
@@ -735,7 +735,7 @@ label ch12_3_scene_541:
 label ch12_3_scene_542:
 
     # [BGM      bgm      play=+16]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # [EVENT_CG event    image=+128, level=80]
     $ dissolve_fx("s_ha_lie_3", type="cg")
     # サイト：……ホントは誰なの？  [voice 8124]
@@ -784,7 +784,7 @@ label ch12_3_scene_543:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+16]
-    play music t15 fadein 1.0
+    $ play_bgm("t15", fadein=1.0)
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [SPRITE   lay21    hide]

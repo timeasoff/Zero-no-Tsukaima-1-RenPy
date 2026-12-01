@@ -10,7 +10,7 @@ label ch27_2_scene_985:
     # [SPRITE   lay8     image=+797, level=160, dir=2A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    play music t20 fadein 1.0
+    $ play_bgm("t20", fadein=1.0)
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -44,7 +44,7 @@ label ch27_2_scene_985:
     l "Y-Yes, a different spell.{#ch27_l_047}"
 
     # サイト：（別な魔法って、一体どんな魔法だよ……）
-    s "(What kind of 'different spell' could that be…?){#ch27_s_065}"
+    th "What kind of 'different spell' could that be…?{#ch27_s_065}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -61,7 +61,7 @@ label ch27_2_scene_986:
     $ fade_fx("royal_hallway")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+3]
-    play music t2 fadein 1.0
+    $ play_bgm("t2", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なあ、いったいどうするつもりなんだよ？  [voice 12773]
@@ -102,7 +102,7 @@ label ch27_2_scene_986:
     s "Over, you say…{#ch27_s_069}"
 
     # サイト：（確かに、キュルケ達がいる前で、
-    s "(True—we can't talk about Void magic in front of Kirche and the others…){#ch27_s_070}"
+    th "True—we can't talk about Void magic in front of Kirche and the others…{#ch27_s_070}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -199,7 +199,7 @@ label ch27_2_scene_986:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15741]
     voice "ch27_t_011"
-    t "Mm.{#ch27_t_011}"
+    t "Mm."
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：サイトとキュルケはどうするの？  [voice 6960]
@@ -237,17 +237,17 @@ label ch27_2_scene_986:
     t "…{#ch27_t_012}"
 
     # サイト：（そうだなぁ……。
-    s "(Hmm… Louise says she'll use Void, which worries me…){#ch27_s_076}"
+    th "Hmm… Louise says she'll use Void, which worries me…{#ch27_s_076}"
 
     # サイト：（タバサは火傷が治ってるとはいえ、
-    s "(Tabitha's burns have healed, but she's not at full strength, so I'm worried…){#ch27_s_077}"
+    th "Tabitha's burns have healed, but she's not at full strength, so I'm worried…{#ch27_s_077}"
 
     # サイト：（そんなわけで、どちらかというと、
-    s "(So, honestly, I'm far more worried about Tabitha…){#ch27_s_078}"
+    th "So, honestly, I'm far more worried about Tabitha…{#ch27_s_078}"
 
     # サイト：うーん……。  [voice 12781]
     voice "ch27_s_079"
-    s "Hmm…{#ch27_s_079}"
+    s "Hmm…"
 
     menu:
         "I guess Louise, after all…{#ch27_2_c_986_1}":
@@ -262,7 +262,7 @@ label ch27_2_scene_987:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+3]
-    play music t2 fadein 1.0
+    $ play_bgm("t2", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -271,7 +271,7 @@ label ch27_2_scene_987:
     s "I think… Louise, after all.{#ch27_s_080}"
 
     # サイト：（空中艦隊を相手にするとか言ってるけど、
-    s "(She says she'll fight the air fleet, but Void's power worries me…){#ch27_s_081}"
+    th "She says she'll fight the air fleet, but Void's power worries me…{#ch27_s_081}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
@@ -312,7 +312,7 @@ label ch27_2_scene_988:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+3]
-    play music t2 fadein 1.0
+    $ play_bgm("t2", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -326,13 +326,13 @@ label ch27_2_scene_988:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（アキナの相手は急がなくちゃならないけれど、
-    s "(Akina needs dealing with quickly, but the fleet won't arrive for a while yet…){#ch27_s_085}"
+    th "Akina needs dealing with quickly, but the fleet won't arrive for a while yet…{#ch27_s_085}"
 
     # サイト：（それに、アキナを倒したあと、春奈の身柄を
-    s "(And after Akina's down, I need to be there when they decide Haruna's fate…){#ch27_s_086}"
+    th "And after Akina's down, I need to be there when they decide Haruna's fate…{#ch27_s_086}"
 
     # サイト：（あと何より、タバサが無茶しないかどうかが
-    s "(More than anything, I'm worried Tabitha will overdo it…){#ch27_s_087}"
+    th "More than anything, I'm worried Tabitha will overdo it…{#ch27_s_087}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
@@ -379,7 +379,7 @@ label ch27_2_scene_989:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+3]
-    play music t2 fadein 1.0
+    $ play_bgm("t2", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -423,7 +423,7 @@ label ch27_2_scene_989:
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # タバサ：うん……。  [voice 15743]
     voice "ch27_t_017"
-    t "…Mm.{#ch27_t_017}"
+    t "…Mm."
 
     # [LAYER    lay0     hide]
     # → next scene 990
@@ -434,7 +434,7 @@ label ch27_2_scene_990:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+3]
-    play music t2 fadein 1.0
+    $ play_bgm("t2", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -474,7 +474,7 @@ label ch27_2_scene_990:
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # サイト：さて……。  [voice 12794]
     voice "ch27_s_096"
     s "Well then…{#ch27_s_096}"
@@ -497,7 +497,7 @@ label ch27_2_scene_990:
 
     # タバサ：……うん。  [voice 15744]
     voice "ch27_t_019"
-    t "…Mm.{#ch27_t_019}"
+    t "…Mm."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：俺としては、タバサに無理はして
@@ -519,7 +519,7 @@ label ch27_2_scene_991:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [LAYER    lay0     image=+596, level=160, dir=1A]
@@ -579,17 +579,17 @@ label ch27_2_scene_991:
 
     # タバサ：うん。  [voice 15750]
     voice "ch27_t_027"
-    t "Mm.{#ch27_t_027}"
+    t "Mm."
 
     # サイト：（何をするつもりなんだろ？）
-    s "(What is she going to do…?){#ch27_s_107}"
+    th "What is she going to do…?{#ch27_s_107}"
 
     # [EVENT_CG event    image=+245, level=80]
     $ dissolve_fx("t_kiss", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：（……チュッ）  [voice 15751]
     voice "ch27_t_028"
-    t "(…Chu.){#ch27_t_028}"
+    th "…Chu.{#ch27_t_028}"
 
     # サイト：えっ、ええーっ？
     voice "ch27_s_108"
@@ -658,13 +658,13 @@ label ch27_2_scene_992:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+15]
-    play music t14 fadein 1.0
+    $ play_bgm("t14", fadein=1.0)
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん、大丈夫。  [voice 15754]
     voice "ch27_t_033"
-    t "Mm, I'm fine.{#ch27_t_033}"
+    t "Mm, I'm fine."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だったらいいんだけど……。
@@ -686,7 +686,7 @@ label ch27_2_scene_993:
     $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：街に出たのはいいけれど……。
@@ -755,12 +755,12 @@ label ch27_2_scene_993:
 
     # タバサ：うん。  [voice 15761]
     voice "ch27_t_040"
-    t "Mm.{#ch27_t_040}"
+    t "Mm."
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]

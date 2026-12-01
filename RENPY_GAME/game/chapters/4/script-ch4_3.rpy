@@ -127,15 +127,15 @@ label ch4_3:
     si "Ahaha, I came strolling along with you!"
 
     voice "ch4.3_l_004"
-    l "……。{#ch4.3_sil001}"
+    l "……。"
 
-    ha "……。{#ch4.3_sil002}"
+    ha "……。"
 
     voice "ch4.3_s_009"
-    s "……。{#ch4.3_sil003}"
+    s "……。"
 
     voice "ch4.3_d_003"
-    d "……。{#ch4.3_sil004}"
+    d "……。"
 
     # [EVENT_CG imageType=1 +125][waitLoad] — прямая смена CG на том же слое
     $ dissolve_fx("si_confused_2", type="cg")
@@ -209,7 +209,7 @@ label ch4_3:
     $ show_sprites(("l 1 sad", "si 1 sad"))
 
     voice "ch4.3_l_008"
-    l "Siesta…{#ch4.3_t6080}"
+    l "Siesta…"
 
     voice "ch4.3_si_008"
     si "I was worried about Haruna-san and Saito-san, and… somehow I ended up sneaking aboard like a stowaway."
@@ -237,7 +237,7 @@ label ch4_3:
     $ show_sprites(("l 3 angry", "si 1 sad"))
 
     voice "ch4.3_si_009"
-    si "……。{#ch4.3_sil005}"
+    si "……。"
 
     # [lay1 +302 (l 1) dir=1A]
     $ show_sprites(("l 1", "si 1 sad"))
@@ -438,7 +438,7 @@ label ch4_3_241:
     $ fade_fx("sky_evening", new_music="t3")
 
     voice "ch4.3_s_021"
-    s "……。{#ch4.3_sil006}"
+    s "……。"
 
     voice "ch4.3_ha_003"
     ha "…Hiraga-kun."
@@ -459,7 +459,7 @@ label ch4_3_241:
     ha "Honestly… What are you dozing off for? School let out ages ago."
 
     voice "ch4.3_s_024"
-    s "…!?"
+    s "…!?{#ellip_018_b}"
 
     voice "ch4.3_s_025"
     s "Huh…? Wait, isn't this a school?"
@@ -595,7 +595,7 @@ label ch4_3_245:
     # [BGM stop=1000][wait 1000][BGM +27 → t26]
     stop music fadeout 1.0
     pause(1.0)
-    play music t26 fadein 1.0
+    $ play_bgm("t26", fadein=1.0)
 
     voice "ch4.3_s_037"
     s "P-punished!? …Wait, with what?"
@@ -641,7 +641,7 @@ label ch4_3_245:
     # пробуждение: белая вспышка закрывает смену сцены
     $ flash_fx("l_seat_4", sprites=("l 1",))
 
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
 
     voice "ch4.3_l_020"
     l "Saito? What's wrong? You were asleep one moment, and now you suddenly cry out."

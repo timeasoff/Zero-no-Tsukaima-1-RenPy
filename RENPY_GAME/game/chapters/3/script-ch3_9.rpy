@@ -79,14 +79,14 @@ label date_siesta_ch3_9:
     s "A second one!? Don't tell me — both of them are the same pattern?"
 
     voice "ch3.9_si_006"
-    si "Yes…{#ch3.9_si_006}"
+    si "Yes…"
 
     # без голоса: мысль сайта (канон без [voice])
     th "Hmm… let's see…{#ch3.9_th_1064}"
 
     menu:
 
-        "Is that a pair look?{#ch3_m1064a}":
+        "Is that a pair look?":
             jump ch3_9_si_1065
 
         "Some skill, huh.{#ch3_m1064b}":
@@ -98,7 +98,7 @@ label date_siesta_ch3_9:
 label ch3_9_si_1065:
     # ==== SCENE 1065 ==== (RESET: [BGM +7]/[EVENT_CG +219] = текущее состояние)
     voice "ch3.9_s_007"
-    s "Is that a pair look?{#ch3.9_s_007}"
+    s "Is that a pair look?"
 
     voice "ch3.9_si_007"
     si "What's a 'pair look'?"
@@ -322,7 +322,7 @@ label ch3_9_t_1072:
     $ dissolve_fx("t_sylphid_2", type="cg")
 
     voice "ch3.9_t_007"
-    t "…Liar."
+    t "…Liar.{#ellip_020_b}"
 
     # [好感度] タバサ 15
     $ update_sympathy(15, char_key="tabitha")
@@ -422,13 +422,13 @@ label date_kirche_ch3_9:
 
     menu:
 
-        "Because you're an exhibitionist?{#ch3_m1074a}":
+        "Because you're an exhibitionist?":
             jump ch3_9_k_1075
 
-        "To let off steam?{#ch3_m1074b}":
+        "To let off steam?":
             jump ch3_9_k_1076
 
-        "Some wish to become someone else?{#ch3_m1074c}":
+        "Some wish to become someone else?":
             jump ch3_9_k_1077
 
 label ch3_9_k_1075:
@@ -438,7 +438,7 @@ label ch3_9_k_1075:
     $ show_sprites(("s 3 sad", "k 5"))
 
     voice "ch3.9_s_041"
-    s "Because you're an exhibitionist?{#ch3.9_s_041}"
+    s "Because you're an exhibitionist?"
 
     # [lay6 +720 — повтор (k 5 уже показан)]
     voice "ch3.9_k_004"
@@ -474,7 +474,7 @@ label ch3_9_k_1076:
     $ show_sprites(("s 1 happy", "k 5"))
 
     voice "ch3.9_s_043"
-    s "To let off steam?{#ch3.9_s_043}"
+    s "To let off steam?"
 
     # [lay6 +722 (k 5 happy)]
     $ show_sprites(("s 1 happy", "k 5 happy"))
@@ -506,7 +506,7 @@ label ch3_9_k_1077:
     $ show_sprites(("s 3", "k 5"))
 
     voice "ch3.9_s_045"
-    s "Some wish to become someone else?{#ch3.9_s_045}"
+    s "Some wish to become someone else?"
 
     # [lay6 +726 (k 5 sad)]
     $ show_sprites(("s 3", "k 5 sad"))

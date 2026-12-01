@@ -57,7 +57,7 @@ label ch4:
     $ show_sprites(("ha 1 sad", "s 1 sad"))
 
     voice "ch4_s_001"
-    s "Louise…{#ch4_s_001}"
+    s "Louise…"
 
     voice "ch4_ha_001"
     ha "Louise…{#ch4_ha_001}"
@@ -662,7 +662,7 @@ label ch4_1_224:
     $ show_sprites(("c 1", "o 1"))
 
     voice "ch4_c_028"
-    c "Y-yes.{#ch4_c_028}"
+    c "Y-yes."
 
     play sound sfx_0056
     # [lay9 hide][lay10 x=64 — сдвиг][SE se0 play=+56 — SE не портируется]
@@ -726,7 +726,7 @@ label ch4_1_224:
     o "The sooner you depart, the better. I've already had a carriage waiting before the academy. Set out as soon as your preparations are ready."
 
     voice "ch4_l_018"
-    l "Yes, understood.{#ch4_l_018}"
+    l "Yes, understood."
 
     # [lay10 hide][lay9 +929 (c 1)]
     $ show_sprites(("l 1", "c 1"))

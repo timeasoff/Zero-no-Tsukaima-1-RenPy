@@ -82,10 +82,10 @@ label ch5_5:
     ha "Please! Keep it a secret from everyone!"
     # JA[2366]: お願い！ / みんなには黙っていて！
     voice "ch5.5_l_008"
-    l "…….{#ch5_5_v6238}"
+    l "……."
     # JA[6238]: ……。
     voice "ch5.5_ha_005"
-    ha "…….{#ch5_5_v2367}"
+    ha "……."
     # JA[2367]: ……。
     voice "ch5.5_l_009"
     l "…Honestly, what am I to do with you. All right, I get it. I'll keep your secret."
@@ -109,7 +109,7 @@ label ch5_5:
     l "…H-hm. Odd shape."
     # JA[6241]: ……ふ、ふ～ん。 / 変な形ね。
     voice "ch5.5_l_012"
-    l "…….{#ch5_5_v6242}"
+    l "……."
     # JA[6242]: ……。
     voice "ch5.5_l_013"
     l "…B-but. It's wonderful."
@@ -278,7 +278,7 @@ label ch5_5:
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
             $ show_sprites(("w 1 angry", "s 3 angry"))
-            play music t22 fadein 1.0
+            $ play_bgm("t22", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +394 → s 1 angry]
@@ -335,7 +335,7 @@ label ch5_5:
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
             $ show_sprites(("w 1 angry", "s 3 angry"))
-            play music t22 fadein 1.0
+            $ play_bgm("t22", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +390 → s 1]
@@ -375,7 +375,7 @@ label ch5_5:
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
             $ show_sprites(("w 1 angry", "s 3 angry"))
-            play music t22 fadein 1.0
+            $ play_bgm("t22", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +396 → s 1 sad]
@@ -405,7 +405,7 @@ label ch5_5:
     $ show_sprites(("w 1"))
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("w 1", "s 1 angry"))
-    play music t22 fadein 1.0
+    $ play_bgm("t22", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     # [lay5 hide]
@@ -414,7 +414,7 @@ label ch5_5:
     voice "ch5.5_w_021"
     w "Now, about the casting…"
     # JA[15980]: さて、配役だけど……。
-    th "…….{#ch5_5_th_005}"
+    th "……."
     # JA: ……。
     voice "ch5.5_w_022"
     w "First, our own Prince Kane — you, Saito!"
@@ -463,7 +463,7 @@ label ch5_5:
     k "Oh my? Then I might still have a shot at the lead?"
     # JA[3272]: あら？ / じゃあまだ主役を狙えたりするの？
     stop music fadeout 1.0
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [lay6 x=224]
     # [lay1 +317 → l 6 angry]
     $ show_sprites(("l 6 angry", "k 2 happy"))
@@ -520,7 +520,7 @@ label ch5_5:
             $ show_sprites(("w 1 sad"))
             # [lay6 +687 → k 2]
             $ show_sprites(("w 1 sad", "k 2"))
-            play music t4 fadein 1.0
+            $ play_bgm("t4", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay20 hide]
@@ -575,7 +575,7 @@ label ch5_5:
             $ show_sprites(("w 1 sad"))
             # [lay6 +687 → k 2]
             $ show_sprites(("w 1 sad", "k 2"))
-            play music t4 fadein 1.0
+            $ play_bgm("t4", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay20 hide]
@@ -607,7 +607,7 @@ label ch5_5:
             $ show_sprites(("w 1 sad"))
             # [lay6 +687 → k 2]
             $ show_sprites(("w 1 sad", "k 2"))
-            play music t4 fadein 1.0
+            $ play_bgm("t4", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay6 hide]
@@ -635,7 +635,7 @@ label ch5_5:
     $ show_sprites(None)
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     voice "ch5.5_w_030"
@@ -736,7 +736,7 @@ label ch5_5:
             $ show_sprites(("s 3 sad"))
             # [lay6 +687 → k 2]
             $ show_sprites(("k 2", "s 3 sad"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +396 → s 1 sad]
@@ -761,7 +761,7 @@ label ch5_5:
             $ show_sprites(("s 3 sad"))
             # [lay6 +687 → k 2]
             $ show_sprites(("k 2", "s 3 sad"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +396 → s 1 sad]
@@ -778,7 +778,7 @@ label ch5_5:
             # [lay6 +687 → k 2]
             $ show_sprites(("k 2", "s 1 sad"))
             voice "ch5.5_k_013"
-            k "The answer is: what happened to finding 'the bomb user'?{#ch5_5_v3284}"
+            k "The answer is: what happened to finding 'the bomb user'?"
             # JA[3284]: 正解は、「爆弾使い」を探すこと / ってどうなったのかなぁってこと。
         "My dance footwork?":
             # JA: ダンスの足さばき？
@@ -790,7 +790,7 @@ label ch5_5:
             $ show_sprites(("s 3 sad"))
             # [lay6 +687 → k 2]
             $ show_sprites(("k 2", "s 3 sad"))
-            play music t18 fadein 1.0
+            $ play_bgm("t18", fadein=1.0)
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +396 → s 1 sad]
@@ -805,7 +805,7 @@ label ch5_5:
             # JA[3285]: うーん。 / そうじゃないのよ。
             # [lay6 +693 → k 2 sad]
             voice "ch5.5_k_015"
-            k "The answer is: what happened to finding 'the bomb user'?{#ch5_5_v3286}"
+            k "The answer is: what happened to finding 'the bomb user'?"
             # JA[3286]: 正解は、「爆弾使い」を探すこと / ってどうなったのかなぁってこと。
 
     # ==== SCENE 334 (переход после вариантов) ====
@@ -816,7 +816,7 @@ label ch5_5:
     $ show_sprites(("s 1 sad"))
     # [lay6 +689 → k 2 happy]
     $ show_sprites(("k 2 happy", "s 1 sad"))
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside")
     # [lay5 +427 → s 3 angry]

@@ -10,7 +10,7 @@ label ch8_3:
     # [SPRITE   lay8     image=+775, level=160, dir=1B]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+28 → t27]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+43, level=200 → room_bed_night]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
@@ -35,7 +35,7 @@ label ch8_3:
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # [BGM      bgm      play=+28 → t27]
     $ show_sprites(("s 3", "l 1", "s 2"))
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # シエスタ：サイトさんが、サイトさんが……。  [voice 15176]
     voice "ch8_si_010"
     si "It's Saito-san, it's Saito-san…! {#ch8_si_010}"
@@ -102,7 +102,7 @@ label ch8_3_425:
     # [SPRITE   lay8     image=+775, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+28 → t27]
-    play music t27 fadein 1.0
+    $ play_bgm("t27", fadein=1.0)
     # [BG       stage    image=+43, level=200 → room_bed_night]
     $ fade_fx("room_bed_night")
     # サイト：軍の人達に合流するつもりですか？  [voice 13644]
@@ -210,7 +210,7 @@ label ch8_3_425:
     # [BG       stage    image=+43, level=200 → room_bed_night]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     $ show_sprites(("s 3",))
     # サイト：みんな、無事か！  [voice 13649]
@@ -281,11 +281,11 @@ label ch8_3_425:
     # [BG       stage    image=+43, level=200 → room_bed_night]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]  # 味方Ａ (ally A)
     # [SPRITE   lay17    image=+1114, level=160, dir=1A]  # 味方Ａ
     # [BGM play=+5 → t4]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # 味方Ａ：陥下！ご無事で！  [voice 4278]
     voice "ch8_a_001"
     man_a "Your Majesty! Are you safe!? {#ch8_a_001}"
@@ -412,7 +412,7 @@ label ch8_3_425:
     # [BGM      bgm      stop=1000]
     # [EVENT_CG event    image=+139, level=80]
     # [BGM      bgm      play=+18]
-    play music t17 fadein 1.0
+    $ play_bgm("t17", fadein=1.0)
     # ウェザリー：そうはいかない。  [voice 16166]
     voice "ch8_w_001"
     w "You won't get away with this. {#ch8_w_001}"
@@ -443,7 +443,7 @@ label ch8_3_425:
     # JA[16168]: ウェザリー：ハルナが集めてくれた情報のおかげだよ。 / 最も、ハルナは無意識に情報を / 集めていただけだけどね。
     # サイト：なにっ！？  [voice 13660]
     voice "ch8_s_100"
-    s "What!? {#ch8_s_100}"
+    s "What!? "
     # JA[13660]: サイト：なにっ！？
     # ウェザリー：なぜ定期的にハルナが襲われたのか、 / 本当の意味を分かってないだろ？  [voice 16169]
     voice "ch8_w_004"
@@ -479,7 +479,7 @@ label ch8_3_425:
     # JA[16174]: ウェザリー：このまま屋上で始末してあげるよ。 / ちょうどお姫様もいるようだしね。
     # サイト：（ウェザリーは、まだ虚無の力について / 　あまりよく分かっていないみたいだ。 / 　まだ、隙はある……）
     # [no voice — thought]
-    th "(Weatherby doesn't seem to understand the power of the Void very well yet. / There's still an opening…){#ch8_3_thought_5}"
+    th "Weatherby doesn't seem to understand the power of the Void very well yet. / There's still an opening…{#ch8_3_thought_5}"
     # JA: （ウェザリーは、まだ虚無の力について / 　あまりよく分かっていないみたいだ。 / 　まだ、隙はある……）
     # ルイズ：おあいにくさま。 / だったらわたし達が、 / あなた達を倒してみせるわ。  [voice 7472]
     voice "ch8_l_066"
@@ -499,7 +499,7 @@ label ch8_3_425:
     # JA[260]: アキナ：あ……っ。
     # ウェザリー：なにっ！？  [voice 16175]
     voice "ch8_w_010"
-    w "What!? {#ch8_w_010}"
+    w "What!? "
     # JA[16175]: ウェザリー：なにっ！？
     # サイト：春奈！？  [voice 13663]
     voice "ch8_s_103"
@@ -567,7 +567,7 @@ label ch8_3_425:
     # JA[16181]: ウェザリー：お前、なぜ……どうやって知った！？ / まさか、村を……一族を襲って / むりやり聞き出したのか！？
     # サイト：（村？ / 　ウェザリーの生まれた村が、 / 　この技を伝えていたのか？）
     # [no voice — thought]
-    th "(A village? / So the village Weatherby was born in passed down this technique?){#ch8_3_thought_6}"
+    th "A village? / So the village Weatherby was born in passed down this technique?{#ch8_3_thought_6}"
     # JA: （村？ / 　ウェザリーの生まれた村が、 / 　この技を伝えていたのか？）
     # アンリエッタ：ミス・ウェザリー、 / あなたが貴族の身分を剥奪されたのは、 / あなたの出自とは関係ありません。  [voice 931]
     voice "ch8_h_079"
@@ -635,7 +635,7 @@ label ch8_3_425:
     # [BG       stage    image=+71, level=200 → tower]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
-    play music t24 fadein 1.0
+    $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]  # ウェザリー
     # ウェザリー：くはっ！  [voice 16187]
     voice "ch8_w_022"
@@ -698,7 +698,7 @@ label ch8_3_425:
     l "Illusion!! {#ch8_l_069}"
     # JA[7475]: ルイズ：イリュージョン！！
     # [BGM play=+5 → t4]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # アンリエッタ：ああ……！  [voice 941]
     voice "ch8_h_089"
     h "Oh…! {#ch8_h_089}"
@@ -745,7 +745,7 @@ label ch8_3_425:
     # JA[13675]: サイト：うわっ。 / ルイズ、突然倒れてどうしたんだよ。
     # サイト：（そっか、虚無の魔法は、 / 　精神力をめちゃくちゃ消費するんだっけ……）
     # [no voice — thought]
-    th "(Right, Void magic really drains mental energy like crazy, doesn't it…){#ch8_3_thought_7}"
+    th "Right, Void magic really drains mental energy like crazy, doesn't it…{#ch8_3_thought_7}"
     # JA: （そっか、虚無の魔法は、 / 　精神力をめちゃくちゃ消費するんだっけ……）
     # サイト：ルイズ、お疲れ様。 / 後のことは任せて、少し休めよ。  [voice 13676]
     voice "ch8_s_114"

@@ -9,13 +9,13 @@ label ch28_2_scene_1008:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    play music t3 fadein 1.0
+    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9244]
     voice "ch28_s_070"
-    s "Eh? What do you mean, becoming independent?{#ch28_s_070}"
+    s "Eh? What do you mean, becoming independent?"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -35,11 +35,11 @@ label ch28_2_scene_1008:
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
     voice "ch28_ha_002"
-    ha "Hiraga-kun is Louise-san's familiar. Of course you're taken care of. But I'm not one, so…{#ch28_ha_002}"
+    ha "Hiraga-kun is Louise-san's familiar. Of course you're taken care of. But I'm not one, so…"
 
     # サイト：そりゃそうなんだけどさ……。
     voice "ch28_s_072"
-    s "I know, but… We're probably the only two Japanese people in this world.{#ch28_s_072}"
+    s "I know, but… We're probably the only two Japanese people in this world."
 
     # サイト：それに、お互いのことを知らない
     voice "ch28_s_073"
@@ -48,16 +48,16 @@ label ch28_2_scene_1008:
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
     voice "ch28_ha_003"
-    ha "The thing is, Hiraga-kun… I've been scouted.{#ch28_ha_003}"
+    ha "The thing is, Hiraga-kun… I've been scouted."
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ス、スカウトって、なんの？  [voice 9248]
     voice "ch28_s_074"
-    s "S-Scouted for what?{#ch28_s_074}"
+    s "S-Scouted for what?"
 
     # ハルナ：劇団よ、劇団。  [voice 1794]
     voice "ch28_ha_004"
-    ha "A theater troupe, a theater troupe.{#ch28_ha_004}"
+    ha "A theater troupe, a theater troupe."
 
     # サイト：劇団って、あのウェザリーの劇団のこと？  [voice 9249]
     voice "ch28_s_075"
@@ -70,7 +70,7 @@ label ch28_2_scene_1008:
 
     # ハルナ：この際、いい機会だから、その劇団のお世話に
     voice "ch28_ha_006"
-    ha "Now's a good chance, so I've decided to join that troupe.{#ch28_ha_006}"
+    ha "Now's a good chance, so I've decided to join that troupe."
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：でもさ、劇団の世話になるってことは、
@@ -80,33 +80,33 @@ label ch28_2_scene_1008:
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うん、そうだね。
     voice "ch28_ha_007"
-    ha "Yeah. I probably won't get to see Hiraga-kun very often anymore.{#ch28_ha_007}"
+    ha "Yeah. I probably won't get to see Hiraga-kun very often anymore."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
     voice "ch28_ha_008"
-    ha "But I'm looking forward to it. I get to see all sorts of towns in this world.{#ch28_ha_008}"
+    ha "But I'm looking forward to it. I get to see all sorts of towns in this world."
 
     # ハルナ：ひょっとすると、日本へ戻るためのきっかけ
     voice "ch28_ha_009"
-    ha "Maybe I'll even find a clue to get back to Japan.{#ch28_ha_009}"
+    ha "Maybe I'll even find a clue to get back to Japan."
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9251]
     voice "ch28_s_077"
-    s "I see. Yeah, that's right.{#ch28_s_077}"
+    s "I see. Yeah, that's right."
 
     # ハルナ：だから平賀くん……。
     voice "ch28_ha_010"
-    ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?{#ch28_ha_010}"
+    ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?"
 
     # サイト：ああ、もちろんだとも！
     voice "ch28_s_078"
-    s "Of course I will! And let's both do our best to find a way back to Japan!{#ch28_s_078}"
+    s "Of course I will! And let's both do our best to find a way back to Japan!"
 
     # ハルナ：うん！  [voice 1801]
     voice "ch28_ha_011"
-    ha "Mm!{#ch28_ha_011}"
+    ha "Mm!"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -119,7 +119,7 @@ label ch28_2_scene_1008:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # サイト：なあ、ルイズ……。
     voice "ch28_s_079"
     s "Say, Louise… Why didn't Tabitha hand Haruna over to Gallia?{#ch28_s_079}"
@@ -179,10 +179,10 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：は、はい……。  [voice 9259]
     voice "ch28_s_085"
-    s "Y-Yes…{#ch28_s_085}"
+    s "Y-Yes…"
 
     # サイト：（まったくもう……。
-    s "(Honestly… I wish you'd just tell me straight…){#ch28_s_086}"
+    th "Honestly… I wish you'd just tell me straight…{#ch28_s_086}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：で、どうしてタバサはガリア王国に
@@ -248,13 +248,13 @@ label ch28_2_scene_1008:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（結局のところ、春奈の別人格であるアキナは
-    s "(In the end, Akina—Haruna's other personality—still seems to linger a little.){#ch28_s_093}"
+    th "In the end, Akina—Haruna's other personality—still seems to linger a little.{#ch28_s_093}"
 
     # サイト：（春奈には内緒だが、魔法の薬を飲むよう、
-    s "(It's a secret from Haruna, but the Queen ordered her to take a magic potion.){#ch28_s_094}"
+    th "It's a secret from Haruna, but the Queen ordered her to take a magic potion.{#ch28_s_094}"
 
     # サイト：（ウェザリーはその後、行方不明のままだ。
-    s "(Weatherly has been missing since then. Probably returned to Reconquista.){#ch28_s_095}"
+    th "Weatherly has been missing since then. Probably returned to Reconquista.{#ch28_s_095}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -264,12 +264,12 @@ label ch28_2_scene_1008:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    play music t21 fadein 1.0
+    $ play_bgm("t21", fadein=1.0)
     # サイト：（そんなわけで、学院から春奈が去ったあとは、
-    s "(And so, after Haruna left the academy, life resumed much as before… But…){#ch28_s_096}"
+    th "And so, after Haruna left the academy, life resumed much as before… But…{#ch28_s_096}"
 
     # サイト：（ひとつだけ、変わったことがあるんだ……）
-    s "(There's just one thing that's changed…){#ch28_s_097}"
+    th "There's just one thing that's changed…{#ch28_s_097}"
 
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
@@ -346,7 +346,7 @@ label ch28_2_scene_1008:
     $ dissolve_fx("s_t_classroom_2", type="cg")
     # タバサ：うん。  [voice 15406]
     voice "ch28_t_043"
-    t "Mm.{#ch28_t_043}"
+    t "Mm."
 
     # サイト：と言っておりますが。  [voice 9270]
     voice "ch28_s_102"
@@ -384,7 +384,7 @@ label ch28_2_scene_1008:
     t "…{#ch28_t_044}"
 
     # サイト：（あ、結構喜んでる……）
-    s "(Oh—she's rather pleased…){#ch28_s_104}"
+    th "Oh—she's rather pleased…{#ch28_s_104}"
 
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
@@ -398,10 +398,10 @@ label ch28_2_scene_1008:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（……というわけで、ルイズの悩みの種を
-    s "(…And so Tabitha, who'd added one more worry to Louise's life, was still reading as always…){#ch28_s_105}"
+    th "…And so Tabitha, who'd added one more worry to Louise's life, was still reading as always…{#ch28_s_105}"
 
     # サイト：（だけど、俺のすぐそばで本を読んでる
-    s "(But—watching Tabitha read right beside me, I found myself feeling oddly at ease.){#ch28_s_106}"
+    th "But—watching Tabitha read right beside me, I found myself feeling oddly at ease.{#ch28_s_106}"
 
     stop sound
     # [BGM      bgm      stop=1000]

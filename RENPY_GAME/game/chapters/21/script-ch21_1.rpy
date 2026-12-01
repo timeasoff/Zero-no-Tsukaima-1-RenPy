@@ -15,15 +15,15 @@ label ch21_1_scene_771:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。
-    s "(A few days have passed since the play ended. Suddenly, the bomber stopped showing up.){#ch21_s_001}"
+    th "A few days have passed since the play ended. Suddenly, the bomber stopped showing up.{#ch21_s_001}"
 
     # サイト：（そのため、みんなそろって魔法学院に
-    s "(So we all ended up returning to the magic academy, but…){#ch21_s_002}"
+    th "So we all ended up returning to the magic academy, but…{#ch21_s_002}"
 
     # サイト：（結果らしい結果をだせなかったことと、
-    s "(Since we got no real results and still don't know who the bomber is, everyone's on edge.){#ch21_s_003}"
+    th "Since we got no real results and still don't know who the bomber is, everyone's on edge.{#ch21_s_003}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -47,7 +47,7 @@ label ch21_1_scene_771:
     $ fade_fx("louise_room")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：やっぱり、納得いかないわっ！
     voice "ch21_l_001"
@@ -67,7 +67,7 @@ label ch21_1_scene_771:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんですってぇ！？  [voice 6542]
     voice "ch21_l_003"
-    l "What was that!?{#ch21_l_003}"
+    l "What was that!?"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：もっと前向きに考えなさいよ。
@@ -132,9 +132,9 @@ label ch21_1_scene_771:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # サイト：（まったく、ルイズもキュルケも……。
-    s "(Honestly, both Louise and Kirche… Fighting won't get us anywhere, will it?){#ch21_s_006}"
+    th "Honestly, both Louise and Kirche… Fighting won't get us anywhere, will it?{#ch21_s_006}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -143,7 +143,7 @@ label ch21_1_scene_771:
     si "…{#ch21_si_001}"
 
     # サイト：（シエスタ、どうしたんだろ……。
-    s "(Siesta? What's wrong with her… She's been standing there frozen…){#ch21_s_007}"
+    th "Siesta? What's wrong with her… She's been standing there frozen…{#ch21_s_007}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -189,7 +189,7 @@ label ch21_1_scene_771:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（シエスタ、どうしたんだろう？
-    s "(What's wrong with Siesta?… Did she take the tea to Guiche and Montmorency's table?){#ch21_s_012}"
+    th "What's wrong with Siesta?… Did she take the tea to Guiche and Montmorency's table?{#ch21_s_012}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
@@ -273,7 +273,7 @@ label ch21_1_scene_771:
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # サイト：（ああ、見てられないっ！
-    s "(Ah, I can't watch this! I'll go over!){#ch21_s_013}"
+    th "Ah, I can't watch this! I'll go over!{#ch21_s_013}"
 
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -431,7 +431,7 @@ label ch21_1_scene_771:
     s "Eh?{#ch21_s_023}"
 
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay2     image=+497, level=160, dir=1A]
     # シエスタ：サイトさんをご主人様として初心に返り、
     voice "ch21_si_025"
@@ -478,7 +478,7 @@ label ch21_1_scene_772:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -520,7 +520,7 @@ label ch21_1_scene_773:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -571,7 +571,7 @@ label ch21_1_scene_774:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -614,7 +614,7 @@ label ch21_1_scene_775:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    play music t29 fadein 1.0
+    $ play_bgm("t29", fadein=1.0)
     # [BG       stage    image=+20, level=200]
     $ fade_fx("dining_hall")
     # [SPRITE   lay5     hide]
@@ -628,7 +628,7 @@ label ch21_1_scene_775:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ルイズ……。  [voice 12027]
     voice "ch21_s_036"
-    s "Louise…{#ch21_s_036}"
+    s "Louise…"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -666,7 +666,7 @@ label ch21_1_scene_775:
     si "Saito-san, thank you very much. From now on I'll do my best to become a true maid.{#ch21_si_032}"
 
     # サイト：（こうしてシエスタは、ルイズの給仕を
-    s "(And so, Siesta began serving Louise.){#ch21_s_038}"
+    th "And so, Siesta began serving Louise.{#ch21_s_038}"
 
     stop sound
     # [BGM      bgm      stop=1000]
@@ -683,9 +683,9 @@ label ch21_1_scene_776:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # サイト：（シエスタがルイズのメイドになってから、
-    s "(A few more days passed quickly after Siesta became Louise's maid.){#ch21_s_039}"
+    th "A few more days passed quickly after Siesta became Louise's maid.{#ch21_s_039}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -698,7 +698,7 @@ label ch21_1_scene_776:
     si "Hum hum hum hum~{#ch21_si_033}"
 
     # サイト：（シエスタのやつ、ルイズのメイドに
-    s "(Siesta seems to be in a great mood ever since she became Louise's maid…){#ch21_s_040}"
+    th "Siesta seems to be in a great mood ever since she became Louise's maid…{#ch21_s_040}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：サイトさん、ハルナさん。
@@ -762,7 +762,7 @@ label ch21_1_scene_776:
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0057
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：おはよう、タバサ。
     voice "ch21_l_019"
@@ -772,7 +772,7 @@ label ch21_1_scene_776:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：おはよう。  [voice 15626]
     voice "ch21_t_001"
-    t "Good morning.{#ch21_t_001}"
+    t "Good morning."
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay4     image=+555, level=160, dir=1A]
@@ -853,7 +853,7 @@ label ch21_1_scene_776:
     l "W-Well, yes, that's true.{#ch21_l_024}"
 
     # サイト：（いや、前もお前洗濯してないだろ）
-    s "(No, you never did your own laundry before either…){#ch21_s_046}"
+    th "No, you never did your own laundry before either…{#ch21_s_046}"
 
     # [SPRITE   lay3     image=+885, level=160, dir=2A]
     # モンモランシー：わたし達は魔法でなんとかしてしまうけど……。
@@ -901,7 +901,7 @@ label ch21_1_scene_777:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -928,7 +928,7 @@ label ch21_1_scene_778:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -975,7 +975,7 @@ label ch21_1_scene_779:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    play music t31 fadein 1.0
+    $ play_bgm("t31", fadein=1.0)
     # [BG       stage    image=+94, level=200]
     $ fade_fx("room")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]

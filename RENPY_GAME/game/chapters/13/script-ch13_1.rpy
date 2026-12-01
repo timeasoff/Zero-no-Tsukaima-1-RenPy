@@ -15,15 +15,15 @@ label ch13_1_scene_549:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。
-    s "(Several days have passed since the play ended. Still no trace of the bomb-thrower…){#ch13_s_001}"
+    th "Several days have passed since the play ended. Still no trace of the bomb-thrower…{#ch13_s_001}"
 
     # サイト：（調査は続けてるんだけど、
-    s "(I keep investigating, but I can't get any solid leads. Louise is in a bad mood too…){#ch13_s_002}"
+    th "I keep investigating, but I can't get any solid leads. Louise is in a bad mood too…{#ch13_s_002}"
 
     # サイト：（しかし、いつまでこの状態が
-    s "(How long is this going to last…?){#ch13_s_003}"
+    th "How long is this going to last…?{#ch13_s_003}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -47,7 +47,7 @@ label ch13_1_scene_549:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     play sound sfx_0057
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：お帰りなさいませ。
@@ -129,7 +129,7 @@ label ch13_1_scene_549:
     $ dissolve_fx("l_k_fight_4", type="cg")
     # ルイズ：な、なんですって！  [voice 6972]
     voice "ch13_l_006"
-    l "W-What did you say!?{#ch13_l_006}"
+    l "W-What did you say!?"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -162,7 +162,7 @@ label ch13_1_scene_549:
     s "N-Nothing at all…{#ch13_s_005}"
 
     # サイト：（女って、こ、怖い……）
-    s "(Women are… scary…){#ch13_s_006}"
+    th "Women are… scary…{#ch13_s_006}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：で、でも。
@@ -278,12 +278,12 @@ label ch13_1_scene_549:
     l "F-Fine! Don't blame me if you regret it!{#ch13_l_017}"
 
     # サイト：（なんだか、俺の知らないところで、
-    s "(Somehow, things are being decided without me…){#ch13_s_009}"
+    th "Somehow, things are being decided without me…{#ch13_s_009}"
 
     menu:
         "Object.{#ch13_1_c_549_1}":
             jump ch13_1_scene_550
-        "Accept it.{#ch13_1_c_549_2}":
+        "Accept it.":
             jump ch13_1_scene_551
         "Pout a little.{#ch13_1_c_549_3}":
             jump ch13_1_scene_552
@@ -293,7 +293,7 @@ label ch13_1_scene_550:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay6     hide]
@@ -323,7 +323,7 @@ label ch13_1_scene_551:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay1     hide]
@@ -355,7 +355,7 @@ label ch13_1_scene_552:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay1     hide]
@@ -366,17 +366,17 @@ label ch13_1_scene_552:
     s "Hmph… Even as a familiar, nobody cares about me…{#ch13_s_014}"
 
     # サイト：（いじいじいじいじ）
-    s "(Sulk, sulk…){#ch13_s_015}"
+    th "Sulk, sulk…{#ch13_s_015}"
     $ tndl(30)
 
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：（なでなで）  [voice 15774]
     voice "ch13_t_002"
-    t "(Pat, pat.){#ch13_t_002}"
+    th "Pat, pat.{#ch13_t_002}"
 
     # サイト：（じーん）
-    s "(Touched…){#ch13_s_016}"
+    th "Touched…{#ch13_s_016}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
@@ -388,7 +388,7 @@ label ch13_1_scene_553:
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # ルイズ：行くわよ、みんな！  [voice 6985]
@@ -475,13 +475,13 @@ label ch13_1_scene_554:
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（部屋は俺とキュルケだけになってしまった）
-    s "(Just Kirche and me in the room now.){#ch13_s_021}"
+    th "Just Kirche and me in the room now.{#ch13_s_021}"
 
     # サイト：（キュルケは本を読んでるし……。
-    s "(Kirche is reading a book… At this rate we'll lose, won't we?){#ch13_s_022}"
+    th "Kirche is reading a book… At this rate we'll lose, won't we?{#ch13_s_022}"
 
     menu:
         "Let's go out right away!{#ch13_1_c_554_1}":
@@ -495,7 +495,7 @@ label ch13_1_scene_555:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
@@ -530,7 +530,7 @@ label ch13_1_scene_556:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -561,7 +561,7 @@ label ch13_1_scene_557:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
@@ -595,7 +595,7 @@ label ch13_1_scene_557:
 label ch13_1_scene_558:
 
     # [BGM      bgm      play=+31]
-    play music t30 fadein 1.0
+    $ play_bgm("t30", fadein=1.0)
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [EVENT_CG event    image=+249, level=80]
@@ -673,7 +673,7 @@ label ch13_1_scene_559:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # ルイズ：……ト！
     voice "ch13_l_023"
     l "…Si! …Saito!{#ch13_l_023}"
@@ -710,7 +710,7 @@ label ch13_1_scene_559:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（外はずいぶん暗いな。
-    s "(It's pretty dark outside. I must have slept quite a while…){#ch13_s_040}"
+    th "It's pretty dark outside. I must have slept quite a while…{#ch13_s_040}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -727,10 +727,10 @@ label ch13_1_scene_559:
 
     # タバサ：時間の無駄。  [voice 15777]
     voice "ch13_t_006"
-    t "Waste of time.{#ch13_t_006}"
+    t "Waste of time."
 
     # サイト：（そっかー。
-    s "(I see. Louise and the others didn't find anything today either…){#ch13_s_041}"
+    th "I see. Louise and the others didn't find anything today either…{#ch13_s_041}"
 
     menu:
         "Comfort everyone.{#ch13_1_c_559_1}":
@@ -745,7 +745,7 @@ label ch13_1_scene_560:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
@@ -780,7 +780,7 @@ label ch13_1_scene_561:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
@@ -814,7 +814,7 @@ label ch13_1_scene_562:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay6     hide]
@@ -844,7 +844,7 @@ label ch13_1_scene_563:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    play music t19 fadein 1.0
+    $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [SPRITE   lay1     hide]
@@ -949,7 +949,7 @@ label ch13_1_scene_563:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（……き、聞こえない。
-    s "(I… can't hear her. Can't hear her…){#ch13_s_050}"
+    th "I… can't hear her. Can't hear her…{#ch13_s_050}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -959,13 +959,13 @@ label ch13_1_scene_563:
 
     # 【移動】城前/街道/裏通り/表通り → 1469/1470/1475/1480 (extra-сцены не портированы)
     menu:
-        "In front of the castle{#ch13_1_c_563_1}":
+        "In front of the castle":
             jump ch13_2_scene_1469
         "The street{#ch13_1_c_563_2}":
             jump ch13_2_scene_1470
-        "The back alley{#ch13_1_c_563_3}":
+        "The back alley":
             jump ch13_2_scene_1475
-        "The main street{#ch13_1_c_563_4}":
+        "The main street":
             jump ch13_2_scene_1480
 
     stop sound

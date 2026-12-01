@@ -13,21 +13,21 @@ label ch2_8_tabitha_1047:
     voice "ch2.8_s_001"
     s "Come on, let's look around some other places too."
     voice "ch2.8_t_001"
-    t "...I'm not interested in anything but the bookstore."
+    t "…I'm not interested in anything but the bookstore."
     $ update_sympathy(-15, char_key="tabitha")
     voice "ch2.8_s_002"
     s "I figured. But on a day like this, window shopping'll do - let's just stroll around."
     $ show_sprites(("t 1", "s 1"))
     voice "ch2.8_t_002"
-    t "...Win-dow... what?"
+    t "…Win-dow… what?"
     $ show_sprites(("t 1", "s 3 sad"))
     voice "ch2.8_s_003"
-    s "Huh? Er..."
+    s "Huh? Er…"
     $ show_sprites(("t 1", "s 3"))
     voice "ch2.8_s_004"
     s "It's a word from my country - it means wandering past the shops and looking in the windows, even if you're not buying."
     voice "ch2.8_t_003"
-    t "...I don't mind."
+    t "…I don't mind."
     voice "ch2.8_s_005"
     s "Alright, let's go look around."
     jump ch2_8_tabitha_1048
@@ -38,28 +38,28 @@ label ch2_8_tabitha_1048:
     voice "ch2.8_s_006"
     s "So? Feeling better?"
     $ show_sprites(("t 1 happy", "s 1"))
-    th "...{#ch2.8_th1048}"
+    th "…{#ch2.8_th1048}"
     voice "ch2.8_s_007"
     s "I see. That's good."
     voice "ch2.8_s_008"
     s "So, what now? Want to look around a bit more?"
     $ show_sprites(("t 1", "s 1"))
     voice "ch2.8_t_004"
-    t "...I'm going home now."
+    t "…I'm going home now."
     voice "ch2.8_s_009"
-    s "I see... Well, um."
+    s "I see… Well, um."
     $ show_sprites(("t 1", "s 3"))
     voice "ch2.8_s_010"
     s "It's a shame about the book, but don't mope too much about it."
     $ show_sprites(("t 1 happy", "s 3"))
     voice "ch2.8_t_005"
-    t "...I know. And... today was fun."
+    t "…I know. And… today was fun."
     $ show_sprites(("t 1 happy", "s 1"))
     voice "ch2.8_s_011"
     s "Hm? I'm glad to hear that. Shall we head back to the academy?"
     $ show_sprites(("t 1", "s 1"))
     voice "ch2.8_t_006"
-    t "...Yeah."
+    t "…Yeah."
     stop music fadeout 1.0
     pause(1.0)
     return
@@ -76,20 +76,20 @@ label date_kirche_ch2_8:
     k "I am, yees. What do you want?"
     $ show_sprites(("s 3 sad", "k 2 angry"))
     voice "ch2.8_s_013"
-    s "...You seem sort of in a bad mood. What's wrong?"
+    s "…You seem sort of in a bad mood. What's wrong?"
     voice "ch2.8_k_002"
-    k "It's hoooot! Seriously, what is this heat? And there's not even a breeze..."
+    k "It's hoooot! Seriously, what is this heat? And there's not even a breeze…"
     voice "ch2.8_s_014"
-    s "Kirche, you can't stand the heat? Kirche the Ardent... what would that even be?"
+    s "Kirche, you can't stand the heat? Kirche the Ardent… what would that even be?"
     $ show_sprites(("s 3 sad", "k 2 sad"))
     voice "ch2.8_k_003"
     k "Not at all. Ugh, isn't there somewhere cool?"
     $ show_sprites(("s 1 sad", "k 2 sad"))
     voice "ch2.8_s_015"
-    s "Hmm. Was there somewhere...?"
+    s "Hmm. Was there somewhere…?"
     $ show_sprites(("s 1 sad", "k 2 happy"))
     voice "ch2.8_k_004"
-    k "...That's it, I've decided!!"
+    k "…That's it, I've decided!!"
     voice "ch2.8_s_016"
     s "Huh? So there is somewhere?"
     voice "ch2.8_k_005"
@@ -107,7 +107,7 @@ label date_kirche_ch2_8:
     voice "ch2.8_k_007"
     k "What do you mean? If you go to the lake, there's only one thing to do."
     voice "ch2.8_s_019"
-    s "Such as...?"
+    s "Such as…?"
     menu:
         "Fishing!{#ch2.8_m1049a}":
             jump ch2_8_kirche_1050
@@ -179,19 +179,19 @@ label ch2_8_kirche_1052:
     $ show_sprites(("s 1 shy", "k 2 shy"))
     voice "ch2.8_s_029"
     s "Wait, really?"
-    th "How much of that was serious...? Or am I just being toyed with?"
+    th "How much of that was serious…? Or am I just being toyed with?"
     $ show_sprites(("s 1 shy", "k 2 happy"))
     voice "ch2.8_k_016"
     k "But since we're going all the way to the lake, we have to swim first!"
     $ show_sprites(("s 1 sad", "k 2 happy"))
-    th "...Yeah, fair enough."
+    th "…Yeah, fair enough."
     jump ch2_8_kirche_1053
 
 label ch2_8_kirche_1053:
     # ==== SCENE 1053 ====
     $ fade_fx("room", sprites=("s 3 sad", "k 2 happy"))
     voice "ch2.8_s_030"
-    s "Okay, so we're going to the lake to swim. But what about supplies and all..."
+    s "Okay, so we're going to the lake to swim. But what about supplies and all…"
     voice "ch2.8_k_017"
     k "We don't need any of that. We're going as we are! Come on, let's go!"
     $ show_sprites(("s 3 angry", "k 2 happy"))
@@ -218,9 +218,9 @@ label ch2_8_kirche_1053:
     voice "ch2.8_k_022"
     k "Of course not. You don't swim in your clothes."
     voice "ch2.8_s_035"
-    s "Y-yes, ma'am, that's true, but..."
+    s "Y-yes, ma'am, that's true, but…"
     voice "ch2.8_k_023"
-    k "Darling..."
+    k "Darling…"
     voice "ch2.8_s_036"
     s "Waaah! Stop coming at me like that!"
     voice "ch2.8_k_024"
@@ -230,11 +230,11 @@ label ch2_8_kirche_1053:
     voice "ch2.8_k_025"
     k "Oh, that? Fufu, Darling, you're so innocent. Adorable!"
     voice "ch2.8_s_038"
-    s "A-a-adorable... I see."
+    s "A-a-adorable… I see."
     voice "ch2.8_k_026"
     k "You're all red. I could just eat you up!"
     voice "ch2.8_s_039"
-    s "Please don't eat me..."
+    s "Please don't eat me…"
     stop music fadeout 1.0
     pause(1.0)
     return
@@ -243,21 +243,21 @@ label date_haruna_ch2_8:
     # ==== SCENE 1054 ====
     $ fade_fx("louise_room", new_music="t10", sprites=("ha 1",), side="right")
     voice "ch2.8_ha_001"
-    ha "Ah... Hiraga-kun."
+    ha "Ah… Hiraga-kun.{#ellip_001_b}"
     $ update_sympathy(20, char_key="haruna")
     $ show_sprites(("s 1", "ha 1"))
     voice "ch2.8_s_040"
-    s "Hey, Haruna... You were reading something, weren't you? What was it?"
+    s "Hey, Haruna… You were reading something, weren't you? What was it?"
     $ show_sprites(("s 1", "ha 1 sad"))
     voice "ch2.8_ha_002"
-    ha "Um..."
+    ha "Um…"
     $ show_sprites(("s 3", "ha 1 sad"))
     voice "ch2.8_s_041"
     s "Ah, wait - let me guess?"
     voice "ch2.8_ha_003"
-    ha "H-huh...?"
+    ha "H-huh…?"
     voice "ch2.8_s_042"
-    s "So, my guess is..."
+    s "So, my guess is…"
     menu:
         "A diary, of course.{#ch2.8_m1054a}":
             jump ch2_8_haruna_1055
@@ -279,7 +279,7 @@ label ch2_8_haruna_1055:
     ha "I did have a bag with me, but I lost it when we escaped."
     $ show_sprites(("s 1 sad", "ha 1 sad"))
     voice "ch2.8_s_044"
-    s "I-I see..."
+    s "I-I see…"
     voice "ch2.8_ha_006"
     ha "I still have a few things with me, but this is my treasure now."
     voice "ch2.8_s_045"
@@ -299,10 +299,10 @@ label ch2_8_haruna_1056:
     $ update_sympathy(10, char_key="haruna")
     $ show_sprites(("s 3", "ha 1 sad"))
     voice "ch2.8_ha_009"
-    ha "I did have a bag with me, but I lost it when we escaped.{#ch2.8_ha_009}"
+    ha "I did have a bag with me, but I lost it when we escaped."
     $ show_sprites(("s 1 sad", "ha 1 sad"))
     voice "ch2.8_s_047"
-    s "I-I see...{#ch2.8_s_047}"
+    s "I-I see…"
     jump ch2_8_haruna_1058
 
 label ch2_8_haruna_1057:
@@ -326,12 +326,12 @@ label ch2_8_haruna_1057:
     voice "ch2.8_ha_012"
     ha "It's not really like that, though."
     voice "ch2.8_ha_013"
-    ha "I did have a bag with me, but I lost it when we escaped.{#ch2.8_ha_013}"
+    ha "I did have a bag with me, but I lost it when we escaped."
     $ show_sprites(("s 3 sad", "ha 1 sad"))
     voice "ch2.8_ha_014"
-    ha "This is the only thing I have left... I think."
+    ha "This is the only thing I have left… I think."
     voice "ch2.8_s_051"
-    s "Haruna..."
+    s "Haruna…"
     jump ch2_8_haruna_1058
 
 label ch2_8_haruna_1058:
@@ -340,14 +340,14 @@ label ch2_8_haruna_1058:
     voice "ch2.8_ha_015"
     ha "Words work just fine in this world, but I can't read a single character."
     voice "ch2.8_s_052"
-    s "Same as me..."
+    s "Same as me…"
     voice "ch2.8_ha_016"
-    ha "I never used to read the handbook. But if I don't read it now, I'm afraid I'll forget Japanese before long... it scares me."
+    ha "I never used to read the handbook. But if I don't read it now, I'm afraid I'll forget Japanese before long… it scares me."
     voice "ch2.8_s_053"
-    s "I see... Come to think of it, I never really read the handbook properly either."
+    s "I see… Come to think of it, I never really read the handbook properly either."
     $ fade_fx("s_ha_book", type="cg", new_music="t16")
     voice "ch2.8_s_054"
-    s "Let's see, there was something funny in here... Um... 'Do not dress too showily'?"
+    s "Let's see, there was something funny in here… Um… 'Do not dress too showily'?"
     voice "ch2.8_ha_017"
     ha "Hee hee. 'Do not take detours on the way to or from school'!"
     voice "ch2.8_s_055"
@@ -372,7 +372,7 @@ label ch2_8_haruna_1058:
     ha "Really! Hee hee, ahaha!"
     voice "ch2.8_s_060"
     s "Haha, ahaha!"
-    th "She laughed... I guess talking about memories of Japan is what makes Haruna happiest."
+    th "She laughed… I guess talking about memories of Japan is what makes Haruna happiest."
     stop music fadeout 1.0
     pause(1.0)
     return

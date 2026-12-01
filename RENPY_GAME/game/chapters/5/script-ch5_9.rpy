@@ -14,7 +14,7 @@ label ch5_9:
 label ch5_9_r6_haruna:
     # ==== SCENE 1154 ====
     $ fade_fx("theatre_inside")
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     $ show_sprites(("w 1"))
     voice "ch5.9_w_001"
     w "Haruna!{#ch5_9_v15858}"
@@ -32,24 +32,24 @@ label ch5_9_r6_haruna:
     t "I am a little worried.{#ch5_9_v15360}"
     voice "ch5.9_w_003"
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15860}"
-    th "……… …… …{#ch5_9_s1154_8}"
-    th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1154_9}"
+    th "……… …… …"
+    th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
     # [EVENT_CG event image=+147, level=80]
     $ dissolve_fx("ha_dress", type="cg")
     voice "ch5.9_s_001"
-    s "We can buy a little time here.{#ch5_9_v8835}"
+    s "We can buy a little time here."
     voice "ch5.9_ha_003"
     ha "I will persuade the enemy forces. If I return to the Empire, everything should be settled.{#ch5_9_v1685}"
     voice "ch5.9_s_002"
-    s "But then I will lose you.{#ch5_9_v8836}"
+    s "But then I will lose you."
     voice "ch5.9_ha_004"
     ha "But if we do nothing, the prince will lose both his kingdom and his life!{#ch5_9_v1686}"
     voice "ch5.9_s_003"
-    s "What is a kingdom to me? What is death compared with that?{#ch5_9_v8837}"
+    s "What is a kingdom to me? What is death compared with that?"
     voice "ch5.9_s_004"
     s "Laugh at me. I fear living on after losing you more than I fear death or a ruined kingdom.{#ch5_9_v8838}"
     voice "ch5.9_ha_005"
-    ha "Prince!{#ch5_9_v1687}"
+    ha "Prince!"
     voice "ch5.9_s_005"
     s "Ah, my beloved. You cannot know how much I loved you.{#ch5_9_v8839}"
     voice "ch5.9_s_006"
@@ -59,25 +59,25 @@ label ch5_9_r6_haruna:
     voice "ch5.9_s_008"
     s "The castle is falling. Leave.{#ch5_9_v8842}"
     voice "ch5.9_s_009"
-    s "The attacking soldiers will welcome you as their new queen with cries of joy!{#ch5_9_v8843}"
+    s "The attacking soldiers will welcome you as their new queen with cries of joy!"
     voice "ch5.9_s_010"
-    s "You will live and become queen.{#ch5_9_v8844}"
+    s "You will live and become queen."
     voice "ch5.9_ha_006"
-    ha "Ah, Prince!{#ch5_9_v1688}"
+    ha "Ah, Prince!"
     voice "ch5.9_s_011"
     s "My beloved. But I have no regrets.{#ch5_9_v8845}"
     voice "ch5.9_s_012"
-    s "My love for you was worth the price. If only… just once…{#ch5_9_v8846}"
+    s "My love for you was worth the price. If only… just once…"
     voice "ch5.9_s_013"
-    s "I wanted to know what you truly felt.{#ch5_9_v8847}"
+    s "I wanted to know what you truly felt."
     voice "ch5.9_s_014"
-    s "Ah, the enemy soldiers have reached the tower… There is no time left.{#ch5_9_v8848}"
+    s "Ah, the enemy soldiers have reached the tower… There is no time left."
     voice "ch5.9_ha_007"
     ha "Prince, do you remember the night you proposed to me?{#ch5_9_v1689}"
     voice "ch5.9_ha_008"
     ha "It was a beautiful night, like tonight. I will give you my answer now.{#ch5_9_v1690}"
     voice "ch5.9_s_015"
-    s "Princess?{#ch5_9_v8849}"
+    s "Princess?"
     voice "ch5.9_ha_009"
     ha "Noelle will die here… as the prince’s wife.{#ch5_9_v1691}"
     voice "ch5.9_g_001"
@@ -85,18 +85,18 @@ label ch5_9_r6_haruna:
     voice "ch5.9_ha_010"
     ha "…{#ch5_9_v1692}"
     voice "ch5.9_s_016"
-    s "Then let us go, Noelle. I will follow you wherever you go.{#ch5_9_v8850}"
+    s "Then let us go, Noelle. I will follow you wherever you go."
     voice "ch5.9_t_002"
-    t "And so the two of them threw themselves from the tower.{#ch5_9_v15361}"
+    t "And so the two of them threw themselves from the tower."
     voice "ch5.9_t_003"
-    t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_9_v15362}"
-    th "……… …… …{#ch5_9_s1154_37}"
+    t "They say white flowers eventually bloomed where the two of them fell, side by side…"
+    th "……… …… …"
     voice "ch5.9_ha_011"
     ha "Th-that was incredible, Hiraga-kun! Your performance was so passionate.{#ch5_9_v1693}"
     voice "ch5.9_s_017"
     s "W-well, maybe a little.{#ch5_9_v8851}"
     voice "ch5.9_w_004"
-    w "Ladies and gentlemen, please give them one more grand round of applause!{#ch5_9_v15861}"
+    w "Ladies and gentlemen, please give them one more grand round of applause!"
     voice "ch5.9_ha_012"
     ha "Hey, Hiraga-kun. I almost thought that confession was real.{#ch5_9_v1694}"
     th "What am I supposed to say to that…{#ch5_9_s1154_42}"
@@ -110,7 +110,7 @@ label ch5_9_r6_haruna:
 label ch5_9_r6_haruna_1155:
     # ==== SCENE 1155 ====
     $ fade_fx("theatre_inside")
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     voice "ch5.9_s_018"
     s "I really meant it…{#ch5_9_v8852}"
     voice "ch5.9_ha_013"
@@ -121,7 +121,7 @@ label ch5_9_r6_haruna_1155:
 label ch5_9_r6_haruna_1156:
     # ==== SCENE 1156 ====
     $ fade_fx("theatre_inside")
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     voice "ch5.9_s_020"
     s "I-it was only a play! Of course!{#ch5_9_v8854}"
     voice "ch5.9_ha_014"
@@ -130,9 +130,9 @@ label ch5_9_r6_haruna_1156:
 label ch5_9_r6_haruna_1157:
     # ==== SCENE 1157 ====
     $ fade_fx("theatre_inside")
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     voice "ch5.9_s_021"
-    s "A-ahaha…{#ch5_9_v8855}"
+    s "A-ahaha…"
     voice "ch5.9_ha_015"
     ha "Hm. So you are laughing it off.{#ch5_9_v1697}"
     voice "ch5.9_s_022"
@@ -148,7 +148,7 @@ label ch5_9_r6_haruna_1158:
 label ch5_9_r5_henrietta:
     # ==== SCENE 1159 ====
     $ fade_fx("theatre_inside")
-    play music t4 fadein 1.0
+    $ play_bgm("t4", fadein=1.0)
     $ show_sprites(("w 1"))
     voice "ch5.9_w_005"
     w "I will ask Miss Rietta to take the role.{#ch5_9_v15862}"
@@ -173,24 +173,24 @@ label ch5_9_r5_henrietta:
     h "What is decided cannot be helped. Let us do our best in the roles we were given.{#ch5_9_v370}"
     voice "ch5.9_w_007"
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15864}"
-    th "……… …… …{#ch5_9_s1159_64}"
-    th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5_9_s1159_65}"
+    th "……… …… …"
+    th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
     # [EVENT_CG event image=+146, level=80]
     $ dissolve_fx("h_dress", type="cg")
     voice "ch5.9_s_023"
-    s "We can buy a little time here.{#ch5_9_v8857}"
+    s "We can buy a little time here."
     voice "ch5.9_h_003"
     h "…I will persuade the enemy forces. If I return to the Empire, everything should be settled.{#ch5_9_v371}"
     voice "ch5.9_s_024"
-    s "But then I will lose you.{#ch5_9_v8858}"
+    s "But then I will lose you."
     voice "ch5.9_h_004"
     h "…But if we do nothing, the prince will lose both his kingdom and his life!{#ch5_9_v372}"
     voice "ch5.9_s_025"
-    s "What is a kingdom to me? What is death compared with that?{#ch5_9_v8859}"
+    s "What is a kingdom to me? What is death compared with that?"
     voice "ch5.9_s_026"
     s "…Laugh at me. I fear living on after losing you more than I fear death or a ruined kingdom.{#ch5_9_v8860}"
     voice "ch5.9_h_005"
-    h "…Prince!{#ch5_9_v373}"
+    h "…Prince!"
     th "…Perhaps this play is too cruel for a princess.{#ch5_9_s1159_73}"
     voice "ch5.9_s_027"
     s "…Ah, my beloved. You cannot know how much I loved you.{#ch5_9_v8861}"
@@ -201,19 +201,19 @@ label ch5_9_r5_henrietta:
     voice "ch5.9_s_030"
     s "…The castle is falling. Leave.{#ch5_9_v8864}"
     voice "ch5.9_s_031"
-    s "The attacking soldiers will welcome you as their new queen with cries of joy!{#ch5_9_v8865}"
+    s "The attacking soldiers will welcome you as their new queen with cries of joy!"
     voice "ch5.9_s_032"
-    s "You will live and become queen.{#ch5_9_v8866}"
+    s "You will live and become queen."
     voice "ch5.9_h_006"
-    h "…Prince!{#ch5_9_v374}"
+    h "…Prince!"
     voice "ch5.9_s_033"
     s "…My beloved. But I have no regrets.{#ch5_9_v8867}"
     voice "ch5.9_s_034"
-    s "My love for you was worth the price. If only… just once…{#ch5_9_v8868}"
+    s "My love for you was worth the price. If only… just once…"
     voice "ch5.9_s_035"
-    s "I wanted to know what you truly felt.{#ch5_9_v8869}"
+    s "I wanted to know what you truly felt."
     voice "ch5.9_s_036"
-    s "Ah, the enemy soldiers have reached the tower… There is no time left.{#ch5_9_v8870}"
+    s "Ah, the enemy soldiers have reached the tower… There is no time left."
     voice "ch5.9_h_007"
     h "…Prince, do you remember the night you proposed to me?{#ch5_9_v375}"
     voice "ch5.9_h_008"
@@ -227,12 +227,12 @@ label ch5_9_r5_henrietta:
     voice "ch5.9_h_010"
     h "…{#ch5_9_v378}"
     voice "ch5.9_s_038"
-    s "Then let us go, Noelle. I will follow you wherever you go.{#ch5_9_v8872}"
+    s "Then let us go, Noelle. I will follow you wherever you go."
     voice "ch5.9_t_005"
-    t "And so the two of them threw themselves from the tower.{#ch5_9_v15364}"
+    t "And so the two of them threw themselves from the tower."
     voice "ch5.9_t_006"
-    t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_9_v15365}"
-    th "……… …… …{#ch5_9_s1159_94}"
+    t "They say white flowers eventually bloomed where the two of them fell, side by side…"
+    th "……… …… …"
     voice "ch5.9_h_011"
     h "…{#ch5_9_v379}"
     voice "ch5.9_s_039"
@@ -242,7 +242,7 @@ label ch5_9_r5_henrietta:
     voice "ch5.9_s_040"
     s "…{#ch5_9_v8874}"
     voice "ch5.9_w_008"
-    w "Ladies and gentlemen, please give them one more grand round of applause!{#ch5_9_v15865}"
+    w "Ladies and gentlemen, please give them one more grand round of applause!"
     voice "ch5.9_h_013"
     h "Hey, familiar. You were thinking about something else, were you not?{#ch5_9_v381}"
     voice "ch5.9_s_041"
@@ -260,7 +260,7 @@ label ch5_9_r5_henrietta:
 label ch5_9_r5_henrietta_1160:
     # ==== SCENE 1160 ====
     $ fade_fx("theatre_inside")
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     voice "ch5.9_s_042"
     s "…Because I really meant it.{#ch5_9_v8876}"
     voice "ch5.9_h_015"
@@ -271,7 +271,7 @@ label ch5_9_r5_henrietta_1160:
 label ch5_9_r5_henrietta_1161:
     # ==== SCENE 1161 ====
     $ fade_fx("theatre_inside")
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     voice "ch5.9_s_044"
     s "I am sorry… I got carried away by myself.{#ch5_9_v8878}"
     voice "ch5.9_h_016"
@@ -282,9 +282,9 @@ label ch5_9_r5_henrietta_1161:
 label ch5_9_r5_henrietta_1162:
     # ==== SCENE 1162 ====
     $ fade_fx("theatre_inside")
-    play music t18 fadein 1.0
+    $ play_bgm("t18", fadein=1.0)
     voice "ch5.9_s_046"
-    s "A-ahaha…{#ch5_9_v8880}"
+    s "A-ahaha…"
     voice "ch5.9_h_017"
     h "Heehee.{#ch5_9_v385}"
     voice "ch5.9_h_018"

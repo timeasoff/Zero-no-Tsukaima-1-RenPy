@@ -10,38 +10,38 @@ label ch1_7:
 
     $ show_sprites(("l 1 sad", "s 1 sad"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_s_001"
-    s "..."
+    s "…"
 
     voice "ch1.7_l_001"
-    l "..."
+    l "…"
 
     $ show_sprites(("si 1 sad", "s 1 sad"))
     voice "ch1.7_si_001"
-    si "..."
+    si "…"
 
     $ show_sprites(("si 1 sad", "k 1 sad"))
-    k "..."
+    k "…"
 
     $ show_sprites(("t 1", "k 1 sad"))
-    t "..."
+    t "…"
 
     $ show_sprites(("t 1", "m 1 sad"))
     voice "ch1.7_m_001"
-    m "..."
+    m "…"
 
     $ show_sprites(("o 1 angry"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_o_003"
     o "I won't understand a thing if you just stay silent, you know."
 
-    th "Even if you say that..."
-    th "If I tell the truth, I’ll give Haruna away, so I can't really say anything..."
+    th "Even if you say that…"
+    th "If I tell the truth, I’ll give Haruna away, so I can't really say anything…"
 
     voice "ch1.7_o_004"
-    o "Judging by the state of the room... Yes, indeed... What exactly happened, Miss Vallière?"
+    o "Judging by the state of the room… Yes, indeed… What exactly happened, Miss Vallière?"
 
     $ show_sprites(("l 1 sad", "s 1 sad"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_l_002"
-    l "Yes! Um, well..."
+    l "Yes! Um, well…"
 
     th "Hmm, as expected of the Headmaster."
     th "You've figured out at a glance that the magic that destroyed Siesta's room was Louise's, and you're trying to get an explanation or a confession from her!"
@@ -65,7 +65,7 @@ label ch1_7:
 
     $ show_sprites(("o 1"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_o_005"
-    o "Hmm... an experiment, huh? And you all participated in it too?"
+    o "Hmm… an experiment, huh? And you all participated in it too?"
 
     $ show_sprites(("m 1"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_m_002"
@@ -80,16 +80,16 @@ label ch1_7:
 
     $ show_sprites(("si 1 sad"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_si_002"
-    si "Well, I..."
+    si "Well, I…"
 
     $ show_sprites(("o 1"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_o_006"
-    o "Ah... As for the fact that you provided this room, there is no need to trouble yourself with forced explanations."
+    o "Ah… As for the fact that you provided this room, there is no need to trouble yourself with forced explanations."
 
-    th "For some reason, I get the sense that the Headmaster knows it all and is feigning ignorance... Conveniently enough, though."
+    th "For some reason, I get the sense that the Headmaster knows it all and is feigning ignorance… Conveniently enough, though."
 
     voice "ch1.7_o_007"
-    o "I am indeed quite curious as to what kind of experiment you were conducting..."
+    o "I am indeed quite curious as to what kind of experiment you were conducting…"
 
     voice "ch1.7_o_008"
     o "However, if it had been the main building, that would be one thing, but wrecking a commoner's private room is hardly commendable."
@@ -109,16 +109,16 @@ label ch1_7:
     voice "ch1.7_l_006"
     l "Y-yes! Thank you so much!"
 
-    th "What a relief..."
+    th "What a relief…"
 
     voice "ch1.7_si_003"
-    si "Um... Headmaster. What am I supposed to do while the repairs are underway?"
+    si "Um… Headmaster. What am I supposed to do while the repairs are underway?"
 
     $ show_sprites(("o 1 sad"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_o_011"
-    o "Hmm? Indeed... I hadn't thought that far ahead."
+    o "Hmm? Indeed… I hadn't thought that far ahead."
 
-    th "In that case..."
+    th "In that case…"
 
     menu:
         "Can't something be done, Headmaster?":
@@ -127,7 +127,7 @@ label ch1_7:
             s "Isn't there a way to resolve this, Headmaster?"
 
             voice "ch1.7_o_012"
-            o "Hmm. Let's see..."
+            o "Hmm. Let's see…"
 
             $ show_sprites(("o 1", "s 1 angry"))
             voice "ch1.7_o_013"
@@ -146,20 +146,20 @@ label ch1_7:
 
             $ show_sprites(("o 1", "l 1 angry"))
             voice "ch1.7_l_007"
-            l "H-hold on, Old Osmond! That's going too far, I mean...!"
+            l "H-hold on, Old Osmond! That's going too far, I mean…!"
 
             voice "ch1.7_o_015"
             o "Hmm? Is there a problem with that?"
 
             $ show_sprites(("o 1", "l 1 sad"))
             voice "ch1.7_l_008"
-            l "Uh, um..."
+            l "Uh, um…"
 
             voice "ch1.7_o_016"
             o "Now, now, just consider it extra lessons while the repairs are underway."
 
             voice "ch1.7_l_009"
-            l "...Understood."
+            l "…Understood."
 
         "What about Kirche's room?":
             $ show_sprites(("si 1 sad", "s 1"), anim_in="slide_right", anim_out="slide_right")
@@ -181,14 +181,14 @@ label ch1_7:
             
             $ show_sprites(("t 1", "k 4 sad"))
             voice "ch1.7_t_002"
-            t "...Kirche."
+            t "…Kirche."
 
             $ show_sprites(("t 1", "k 1"))
             voice "ch1.7_k_004"
             k "Huh? What's wrong, Tabitha?"
 
             $ show_sprites(("t 4", "k 1"))
-            t "..."
+            t "…"
 
             voice "ch1.7_k_005"
             k "Oh, right. I'm sorry. My room is definitely not a good idea."
@@ -243,7 +243,7 @@ label ch1_7:
 
             $ show_sprites(("o 1", "l 1 sad"))
             voice "ch1.7_l_014"
-            l "But...!"
+            l "But…!"
 
             voice "ch1.7_o_016-2"
             o "Now, now, just consider it extra lessons while the repairs are underway."
@@ -256,7 +256,7 @@ label ch1_7:
             si "Yes! I will do my best!"
 
             $ show_sprites(("s 3 sad"), anim_in="slide_right", anim_out="slide_right")
-            th "What are you talking about...?"
+            th "What are you talking about…?"
 
         "You can come to my room.":
             $ show_sprites(("si 1 sad", "s 1"), anim_in="slide_right", anim_out="slide_right")
@@ -306,12 +306,12 @@ label ch1_7:
 
             $ show_sprites(("l 1 sad", "o 1"))
             voice "ch1.7_l_014-2"
-            l "But...!"
+            l "But…!"
 
             voice "ch1.7_o_016-3"
             o "Now, now, just consider it extra lessons while the repairs are underway."
 
-            l "...Understood."
+            l "…Understood."
             voice "ch1.7_l_015"
 
     $ show_sprites(("si 1 happy"), anim_in="slide_right", anim_out="slide_right")
@@ -320,12 +320,12 @@ label ch1_7:
 
     $ show_sprites(("l 1 sad", "s 1 happy"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_s_005"
-    s "Ah, aah... likewise..."
+    s "Ah, aah… likewise…"
 
     voice "ch1.7_l_010"
-    l "..."
+    l "…"
 
-    th "I just hope nothing goes wrong..."
+    th "I just hope nothing goes wrong…"
 
     jump ch1_8
     return
