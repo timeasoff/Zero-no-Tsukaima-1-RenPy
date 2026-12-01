@@ -93,3 +93,14 @@ OPEN: прогнать `qa_routes` на SDK 8.6.2 в контейнере (ло�
 
 **Runtime QA (полный suite, SDK 8.6.2):** `qa_routes` — 83 passed / 0 failed,
 85 assertions passed, `Status: PASSED`. См. `WORKFLOW/reports/qa/2026-12-01_port_mechanics.md`.
+
+**Выходы глав:** все 29 папок глав имеют переход `jump ch<N+1>` / `jump attention`
+/ `jump game_end`. Первоначальные 6 «подозрительных» (2, 3, 5, 10, 21, 25) оказались
+ложными: их «последний» файл — боковая ветка с `return`, а основной маршрут выходит
+из другого файла главы. **CLASSIFICATION.** `PASS`.
+
+**Очистка persistent в рантайме:** свежий профиль в изолированном savedir
+(после `test qa_routes.qa_smoke_render`) содержит 31 ключ вместо 40; все 9
+устаревших ключей (`saito_sympathy`, 6 `*_sympathy`, `dialogueBoxOpacity`,
+`nameboxOpacity`) отсутствуют. `persistent_cleanup.rpy` работает. **CLASSIFICATION.**
+`PASS`.

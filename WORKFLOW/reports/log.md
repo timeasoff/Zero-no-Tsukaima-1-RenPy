@@ -255,3 +255,16 @@ suite и визуальная проверка — вне scope запроса.
 **DISPOSITION.** `PRESERVED — LEGACY` для battle/шрифтов/видео; `OPEN / USER DECISION`
 для четырёх REMARK-звуков.
 **RECORD.** дополнение к `WORKFLOW/reports/port_audit_2026-12-01.md`.
+
+## 2026-12-01 — выходы глав и очистка persistent в рантайме
+
+**DETECT.** Дополнительно проверены выходы всех глав и работа `persistent_cleanup.rpy`.
+**CLASSIFICATION.** `PASS` / `PASS`.
+**INVESTIGATION.** Наивная проверка «последний файл главы → jump attention» дала
+6 ложных срабатываний (2, 3, 5, 10, 21, 25): их последний файл — боковая ветка
+с `return`, а основной маршрут выходит из другого файла. Корректная проверка —
+наличие `jump ch<N+1>`/`attention`/`game_end` в любом файле главы: 29/29.
+Свежий профиль в изолированном savedir после `qa_smoke_render`: 31 ключ вместо 40,
+9 устаревших ключей отсутствуют.
+**DISPOSITION.** `PASS`, правок кода не потребовалось.
+**RECORD.** дополнение к `WORKFLOW/reports/port_audit_2026-12-01.md`.
