@@ -279,3 +279,16 @@ tracebackи не воспроизводятся.
 **DECIDE.** Удалять файлы без подтверждения не стал (правило `AGENTS.md`).
 **DISPOSITION.** `PRESERVED — STALE ARTIFACT`.
 **RECORD.** дополнение к `WORKFLOW/reports/port_audit_2026-12-01.md`.
+
+## 2026-12-01 — регистр путей REMARK (кросс-платформенный)
+
+**DETECT.** Папка в git — `REMARK`, а 30 `define audio.*` использовали `remark/sfx/…`.
+**CLASSIFICATION.** `ERROR` (на Linux/devcontainer звуки не находятся).
+**INVESTIGATION.** Проверка `git ls-files` и реальных имён каталогов; lint также
+показывал ненайденные `../remark/pics/…` (изображения — вне scope).
+**DECIDE / EDIT.** Заменён регистр только в аудио-путях: `REMARK/sfx/…`.
+**RECHECK.** Компиляция `rc=0`, `check_project.py` OK; аудит ссылок — 101 define,
+66 `play`, 0 неразрешённых, 4 действительно отсутствующих `.ogg` (OPEN).
+**DISPOSITION.** `FIXED`.
+**RECORD.** дополнение к `WORKFLOW/reports/port_audit_2026-12-01.md`. **OPEN.** пути
+картинок REMARK — отдельным запросом (изображения).
