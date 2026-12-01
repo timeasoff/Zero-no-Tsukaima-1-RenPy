@@ -422,6 +422,9 @@ python tools/chapter_pipeline.py --chapter 2        # фазы с галочка
 python tools/check_renpy_syntax.py --chapter 2      # синтаксис Ren'Py (без --chapter — весь проект)
 python tools/check_typography.py --chapter 2 --lang ru  # типографика: «…» не «...», «ёлочки» в RU,
                                                     # скобки-мысли; langs ru|en|ja; скоуп RU по главе
+python tools/fix_en_ellipsis.py --chapter 2         # замена '...' → '…' в EN (dry-run; --apply пишет)
+python tools/check_thought_format.py --chapter 2    # нет _(мысль)_ / (мысль) в EN/RU; в JA скобки можно
+python tools/check_duplicate_translations.py --chapter 2  # нет повторных пар old/new (INFO: одинаковый new)
 python tools/check_placeholders.py --chapter 2      # id(K)-заглушки, TODO, пустые new "", filename
 python tools/check_assets.py --chapter 2            # .ogg/.png/звуки на месте + статистика по главе
 python tools/check_voice_transcriptions.py --chapter 2  # голоса vs очередь transcriptions_ja_ru.csv
