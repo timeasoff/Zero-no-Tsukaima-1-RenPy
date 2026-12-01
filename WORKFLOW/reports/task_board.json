@@ -128,6 +128,34 @@
         }
       ],
       "closed": "2026-11-30 21:01:49"
+    },
+    {
+      "id": "T20261201-032719-ae83",
+      "created": "2026-12-01 03:27:19",
+      "request": "Перепроверить порт по всем фронтам кроме перевода и изображений",
+      "target": "1",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "1",
+          "scope": "part",
+          "title": "Структурный аудит",
+          "status": "done",
+          "created": "2026-12-01 03:31:41",
+          "started": null,
+          "finished": "2026-12-01 03:31:41",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "WORKFLOW/reports/port_audit_2026-12-01.md"
+          ],
+          "manual": "Аудит механики/кода/аудио без перевода и изображений"
+        }
+      ],
+      "closed": "2026-12-01 03:31:41"
     }
   ]
 }

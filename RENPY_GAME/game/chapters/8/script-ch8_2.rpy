@@ -21,7 +21,6 @@ label ch8_2_scene_417:
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
     play sound sfx_0059
-    $ se_fx("se59")
     # [SPRITE lay8 hide] [SPRITE lay5 hide] [BG stage hide]
     $ show_sprites(None)
     $ fade_fx(None)
@@ -142,7 +141,6 @@ label ch8_2_scene_419:
     l "You… stupid familiar～!! {#ch8_l_017}"
     # JA[7423]: この……バカ使い魔ぁーっ！！
     play sound sfx_0095
-    $ se_fx("se95")
     # [BG stage vibrate=14]
     # [EVENT_CG event vibrate=14]
     # [SPRITE lay1 hide, vibrate=14]
@@ -398,7 +396,6 @@ label ch8_2_scene_419:
     l "Yes! {#ch8_l_040}"
     # JA[7446]: はいっ！
     stop sound
-    $ se_fx("se1_stop")
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay8 hide] [SPRITE lay1 hide] [BG stage hide]

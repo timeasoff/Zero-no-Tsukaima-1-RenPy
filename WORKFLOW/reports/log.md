@@ -204,3 +204,22 @@ identity строк для точных дублей; одинаковый `new`
 **DISPOSITION.** `FIXED`.
 **RECORD.** `WORKFLOW/reports/mechanical_scripts_2026-12-01.md`.
 **OPEN.** `qa_routes` на SDK 8.6.2 в контейнере.
+
+## 2026-12-01 — аудит порта без перевода и изображений
+
+**DETECT.** Запрос «перепроверь по всем фронтам кроме перевода и изображений».
+**CLASSIFICATION.** Один `ERROR` (`se_fx`), остальное `PASS` / унаследованные
+`WARNING`.
+**INVESTIGATION.** Компиляция, check_project, syntax, аудио (ogg/voice),
+структурный аудит: labels, jump/call, overlay K, меню, неперенесённые вызовы,
+BGM, дата-гейты, симпатия по канону, persistent, синтаксис tools. Ложные
+срабатывания по `call screen`/`call overlay_screen` отсеяны; `forest_battle`
+и `init_battle` — неподключённый battle-стаб (бой не портируется по решению
+проекта).
+**DECIDE.** Удалить три вызова несуществующего `se_fx` в `ch8_2.rpy` — рядом
+уже стоят `play sound sfx_0059/sfx_0095` и `stop sound`.
+**RECHECK.** Компиляция `rc=0`; `check_project.py` `RESULT: OK`; `se_fx`
+в живом коде отсутствует.
+**DISPOSITION.** `FIXED`.
+**RECORD.** `WORKFLOW/reports/port_audit_2026-12-01.md`. **OPEN.** `qa_routes`
+на SDK 8.6.2 в контейнере.
