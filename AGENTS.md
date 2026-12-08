@@ -10,6 +10,36 @@
 
 ---
 
+## 0. Операционное ядро (исполняется, остальное — справочник по требованию)
+
+Рабочий цикл одной части — ровно пять шагов; всё остальное в этом файле — правила,
+которые нельзя нарушать, а не список действий. Не читайте файл целиком повторно:
+он читается один раз за сессию, дальше — разделы по ссылке из промпта.
+
+```text
+1. python tools/task_board.py status     # что в работе; обрыв -> task_board.py check <task>
+2. python tools/agent_workflow.py --prompt <id> --chapter <N>[_M] --out <файл>   # каноничный промпт (не руками)
+3. порт части: events_full -> fx -> voice -> EN -> menu -> jump + old/new в оба tl
+4. python tools/chapter_pipeline.py --chapter <цель> --run   # ЕДИНСТВЕННАЯ проверка, rc=1 -> правь -> повтори
+5. python tools/media/audio_converter.py convert --only <префикс>_ --apply --jobs 4 + audio_converter.py check
+   -> python tools/renpy_gui_smoke.py compile (rc=0) -> отчёт части -> план/журнал -> коммит порции
+```
+
+* **Один рабочий на главу, не на часть**: части 2+ продолжаются в той же сессии
+  (`sessionID`), холодный старт платится один раз. Промпты — только из генератора.
+* **Готовность — по диску, а не по словам**: result-маркер + `task_board.py check` +
+  `chapter_pipeline.py --status` + отчёт части. Слова «готово» недостаточно.
+* **Лента владеет своими файлами** (`RENPY_GAME/game/chapters/<N>/`,
+  `RENPY_GAME/game/tl/*_ch<N>*`, `WORKFLOW/reports/ch<N>/`); общие
+  (`voice_id_map.csv`, `log.md`, `translation_plan.md`, `check_project.md`)
+  дописывает оркестратор из result-маркеров — лента их не коммитит.
+* Отдельные сканеры (`check_*`, `fix_*`) запускаются только по прямому сигналу
+  pipeline — для адресной диагностики класса ошибок. «На всякий случай» — запрещено.
+* Локальная модель (узкий контекст/низкая скорость): один шаг = одна запись файла;
+  не перечитывать источник и эталоны повторно; при обрыве — продолжение той же сессии.
+
+---
+
 ## 1. Языки и приоритет источников
 
 ```text
@@ -183,7 +213,8 @@ RENPY_GAME/game/tl/russian/<bucket>.rpy             ← translate russian string
    `WORKFLOW/reports/voice_check.md`). Только после этого шаг 7: `check_project.py` иначе
    даст E3 «voice без ogg».
 6. Перевод: EN-база — в сценарий, JA/RU — в `tl` (скилл `tl-en-ru`, правила `RENPY_GAME/game/PROMTS.md`).
-7. Прогнать `python tools/check_project.py` и закрыть чек-лист `project-checks`.
+7. Прогнать единый гейт проверки (§0): `python tools/chapter_pipeline.py --chapter <цель> --run`
+   до rc=0 — он включает автопроверку проекта; закрыть чек-лист `project-checks`.
 8. Написать отчёт `WORKFLOW/reports/ch<N>/<part>.md`; решения/сомнения — в `WORKFLOW/reports/log.md`.
 
 **Задача свободной формы** («проверка главы 3 целиком», «проверка чанков 3_2 и 3_5»,
@@ -400,34 +431,38 @@ majority vote). Запуск — через `python tools/agent_workflow.py` (pr
 
 ```text
 python tools/check_project.py             # E1…E10, W1…W6, I1 → WORKFLOW/reports/check_project.md
-python tools/renpy_gui_smoke.py precheck   # статический скан RENPY_GAME/game/tl на дефекты парсинга (evidence)
+python tools/renpy_gui_smoke.py precheck   # статический скан tl на дефекты парсинга (evidence)
 python tools/renpy_gui_smoke.py compile    # `renpy game compile`: перекомпиляция + выход, список ошибок
 python tools/renpy_gui_smoke.py shot       # Xvfb + запуск игры + скриншот (ffmpeg x11grab) → .tmp/renpy_gui/
-python tools/media/audio_converter.py     # голоса wav_source → RENPY_GAME/game/audio/voices: check / convert / scan
 python tools/build_image_id_map.py        # пересборка справочника id картинок
 python tools/replace_bg_placeholders.py   # замена заглушек id(K) (по умолчанию dry-run)
 python tools/rename_sprite_tags.py        # переименование тегов спрайтов по sprite_tag_map.csv (dry-run / --apply)
-python tools/agent_workflow.py            # меню промптов/действий для агент-сессии (--list)
-                                         # (--prompt <id> --chapter ЦЕЛЬ --out <файл> — промпт субагента)
 
-# Доска задач оркестратора (скилл task-orchestrator; состояние - в git):
+# Pipeline проверки порта части/главы — ЕДИНАЯ команда (механические фазы):
+python tools/chapter_pipeline.py --chapter <цель> --run   # синтаксис + типографика RU/EN + заглушки +
+                                                          #   ассеты + голоса + check_project + omission —
+                                                          #   одним прогоном, rc=1 при ошибке;
+                                                          #   агентные фазы остаются pending, их ведёт
+                                                          #   оркестратор (с кэшем и MD5-детектом изменений).
+python tools/chapter_pipeline.py --chapter <цель> --status   # только показать статус фаз
+python tools/chapter_pipeline.py --chapter <цель> --phase <фаза>   # начать с конкретной фазы
+# Цель: 2 | extra | 0 | 2_4b | 2_5* | script-ch2_5b.rpy | sp_l1 | путь от корня (tools/targets.py).
+# Регламент и цифры фаз — WORKFLOW/reports/pipeline_implementation.md.
+
+# Оркестратор сессии/доски (состояние — в git; детали — скилл task-orchestrator):
+python tools/agent_workflow.py --prompt <id> --chapter <N>[_M] --out <файл>   # каноничный промпт (--list — все id)
 python tools/task_board.py status        # ПЕРВЫЙ ШАГ сессии: что уже в работе
 python tools/task_board.py check <task>  # диагностика обрыва: READY / PARTIAL / ORPHANED / PENDING
 
-# Pipeline проверки порта части/главы (оркестратор + механические проверки,
-# регламент и цифры — WORKFLOW/reports/pipeline_implementation.md; цели — tools/targets.py):
-python tools/chapter_pipeline.py --chapter 2        # фазы с галочками, кэш, MD5-детект изменений
-                                                    # (--status / --reset / --phase; слои агента — ручные)
-                                                    # Цель: 2 | extra | 2_4b | 2_5* | script-ch2_5b.rpy | sp_l1
-python tools/check_renpy_syntax.py --chapter 2      # синтаксис Ren'Py (без --chapter — весь проект)
-python tools/check_typography.py --chapter 2 --lang ru  # типографика: «…» не «...», «ёлочки» в RU,
-                                                    # скобки-мысли; langs ru|en|ja; скоуп RU по главе
-python tools/check_placeholders.py --chapter 2      # id(K)-заглушки, TODO, пустые new "", filename
-python tools/check_assets.py --chapter 2            # .ogg/.png/звуки на месте + статистика по главе
-python tools/check_voice_transcriptions.py --chapter 2  # голоса vs очередь transcriptions_ja_ru.csv
-python tools/omission_precheck.py --chapter 2_4b    # детерминированный pre-check пропусков JA→EN→RU
-                                                    # → WORKFLOW/reports/sma/ch<N>/<unit>/precheck/<run_id>.md
-python tools/output_util.py                         # общий безопасный вывод (cp1251), лимит печати
+# Финальный этап голосов части:
+python tools/media/audio_converter.py convert --only <префикс>_ --apply --jobs 4   # затем check -> RESULT: OK
+python tools/media/audio_converter.py scan        # сверка сценария с [voice N] по порядку
+
+# Утилиты точечной диагностики/исправления — ТОЛЬКО по прямому сигналу pipeline или отчёту,
+# не «на всякий случай» (run -> правь класс ошибок -> повтори pipeline --run):
+#   python tools/check_renpy_syntax.py / check_typography.py --lang {ru|en|ja} / check_placeholders.py / check_assets.py
+#   python tools/check_voice_transcriptions.py / omission_precheck.py --chapter <N>_<M>
+#   python tools/output_util.py                      # общий безопасный вывод (cp1251), лимит печати
 ```
 
 **Что какой пункт закрывает** (полнота инструкции по шагам порта):
@@ -522,51 +557,16 @@ WORKFLOW/reports/sma/ch<N>/<part>/
 
 ## 9. Чек-лист приёмки части
 
-- [ ] Каждая реплика из `SOURCE/converted_resourses/text/chapters/chapter_NN_*.txt` есть в `.rpy` **в том же
-      порядке** (счётчик строк совпадает с `talk` для главы — `tools/check_project.py`, I1).
-- [ ] Каждый `[BG stage …]` / `[EVENT_CG …]` / блок `[SPRITE …]` порождает `*_fx`/`show_sprites`;
-      имя фона/CG — либо заполненная строка `WORKFLOW/references/image_id_map.csv`, либо заглушка
-      `id(K)` (проверки E10/W6), иначе фон «на глазок» — ошибка.
-- [ ] Каждый `[BGM play=+K]` → `t{K-1}`; ни один `t*` не взят «на глазок».
-- [ ] Каждый `→ next scene` / `【…】` → конкретный `jump`/`menu`/`*_choice`; дыр нет.
-- [ ] Каждый `【好感度】X N` → `update_sympathy(N, char_key="…")` — значение по канону
-      `WORKFLOW/references/sympathy_canon.csv` (строка `scene` + `char_key`; для глав 1 — см.
-      расхождение `routes.md` §1.3, вопрос правки открыт).
-- [ ] Развилки, условия и суммы симпатии части сверены с **`WORKFLOW/references/routes.md`**
-      (§5 — портированные главы, §6/§7 — инвентарь источника для сцен этой части);
-      расхождение → запись в `WORKFLOW/reports/log.md`, сам справочник при изменении развилок
-      обновлён той же порцией.
-- [ ] `voice "…"` → существующий `.ogg`; использованные строки CSV удалены/помечены;
-      для каждой новой реплики есть пара `voice_name,voice_id` в
-      `WORKFLOW/references/voice_id_map.csv` (реплики без пары — в отчёте части).
-- [ ] Финальный этап голосов: `python tools/media/audio_converter.py convert --apply`
-      выполнен, подкоманда `check` → `RESULT: OK`; свежие `WORKFLOW/reports/voice_convert.md`
-      и `WORKFLOW/reports/voice_check.md`.
-- [ ] Незарегистрированные сущности (персонаж без `define`, фон/CG без строки в
-      `image_id_map.csv`, BGM/SE без файла) перечислены в отчёте части отдельным
-      разделом — даже если говорящий зарегистрирован на этом же шаге.
-- [ ] У каждой новой EN-строки есть `old/new` **и** в `tl/japanese`, **и** в `tl/russian`
-      (в правильном бакете), `old` дословно совпадает со строкой сценария.
-- [ ] JA-`new` дословно из источника, переносы строк склеены, мысли в `（ ）`.
-- [ ] Все `K` в `from _call_overlay_screen_K` уникальны; все `label` уникальны.
-- [ ] Нижняя часть последней части главы — `jump attention`.
-- [ ] `python tools/check_project.py` → `RESULT: OK`.
-- [ ] Проект компилируется/запускается; в японском и русском режимах текст не «улетает» в EN.
-- [ ] Отчёт `WORKFLOW/reports/ch<N>/<part>.md` написан; PROVISIONAL/??? — в `WORKFLOW/reports/log.md`.
+Единый чек-лист ведётся в скилле `project-checks` (§4 «Ручной чек-лист приёмки
+части») — здесь не дублируется. Часть закрыта, когда все его пункты отмечены,
+`python tools/chapter_pipeline.py --chapter <цель> --run` вернул rc=0 (включая
+автопроверку `RESULT: OK`), компиляция SDK прошла и написан отчёт части.
 
 ---
 
 ## 10. Первичный чек-лист запуска
 
-- [ ] Этот файл и скиллы по §7 прочитаны.
-- [ ] `dictionary.md`, `addresses.md` перечитаны перед главой.
-- [ ] Источник главы прочитан целиком (`SOURCE/converted_resourses/text/chapters/`), точные аргументы —
-      `SOURCE/converted_resourses/text/events_full/`.
-- [ ] Часть определена алгоритмом §3; имена файлов/лейблов детерминированы.
-- [ ] Справочники под рукой: `WORKFLOW/references/ps2_to_renpy.csv`, `WORKFLOW/references/image_id_map.csv`,
-      `WORKFLOW/references/routes.md` (развилки/условия/симпатия главы).
-- [ ] `python tools/check_project.py` прогнан до начала работы (базовое состояние).
-- [ ] Журнал `WORKFLOW/reports/log.md` открыт для записи PROVISIONAL/???.
+Единый чек-лист — скилл `project-checks` (§5 «Первичный чек-лист запуска»).
 
 ### Работа с PowerShell, UTF-8 и Unicode
 

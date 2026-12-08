@@ -1,6 +1,6 @@
 ---
 name: project-checks
-description: Автопроверки проекта: все проверки tools/check_project.py (E1…E10, W1…W6, I1 — формулировки по коду скрипта), исключения read-only (RENPY_GAME/game/tl/*/common.rpy), как запускать и как читать WORKFLOW/reports/check_project.md, плюс ручной чек-лист приёмки части и первичный чек-лист запуска. Применять после каждой записи файлов части, перед отчётом WORKFLOW/reports/ch<N>/<part>.md и перед финальным завершением главы.
+description: Автопроверки проекта: все проверки tools/check_project.py (E1…E10, W1…W6, I1 — формулировки по коду скрипта), исключения read-only (RENPY_GAME/game/tl/*/common.rpy), как запускать и как читать WORKFLOW/reports/check_project.md, плюс единый ручной чек-лист приёмки части и первичный чек-лист запуска (AGENTS.md §9–§10 ссылаются сюда). Применять после каждой записи файлов части, перед отчётом WORKFLOW/reports/ch<N>/<part>.md и перед финальным завершением главы.
 ---
 
 # project-checks — автопроверки и чек-листы приёмки
@@ -117,10 +117,18 @@ image map: ids=312 named=0 open=312 | placeholders=0 in 0 file(s)
 - [ ] Каждая реплика из `SOURCE/converted_resourses/text/chapters/chapter_NN_*.txt` есть в `.rpy`
       **в том же порядке** (I1: счётчик строк совпадает с `talk` для главы).
 - [ ] Каждый `[BG stage …]` / `[EVENT_CG …]` / блок `[SPRITE …]` порождает
-      `*_fx`/`show_sprites`.
+      `*_fx`/`show_sprites`; имя фона/CG — либо заполненная строка
+      `references/image_id_map.csv`, либо заглушка `id(K)` (E10/W6); фон «на глазок» —
+      ошибка.
 - [ ] Каждый `[BGM play=+K]` → `t{K-1}`; ни один `t*` не взят «на глазок».
 - [ ] Каждый `→ next scene` / `【…】` → конкретный `jump`/`menu`/`*_choice`; дыр в графе нет.
-- [ ] Каждый `【好感度】X N` → `update_sympathy(N, char_key="…")`.
+- [ ] Каждый `【好感度】X N` → `update_sympathy(N, char_key="<key>")` — значение по
+      `references/sympathy_canon.csv` (строка `scene` + `char_key`); расхождения глав 1 —
+      см. `references/routes.md` §1.3 (вопрос правки открыт).
+- [ ] Развилки, условия и суммы симпатии части сверены с **`references/routes.md`**
+      (§5 — портированные главы, §6/§7 — инвентарь источника для сцен этой части);
+      расхождение → запись в журнал; при изменении развилок справочник обновлён
+      той же порцией.
 - [ ] `voice "…"` → существующий `.ogg` в `RENPY_GAME/game/audio/voices/`; использованные строки
       `WORKFLOW/references/transcriptions_ja_ru.csv` удалены/помечены; лишних ссылок нет (E3/W2).
 - [ ] Для каждой новой реплики есть пара `voice_name,voice_id` в
@@ -137,9 +145,10 @@ image map: ids=312 named=0 open=312 | placeholders=0 in 0 file(s)
 - [ ] JA-`new` дословно из источника, переносы строк склеены, мысли в `（ ）`.
 - [ ] Все `K` в `from _call_overlay_screen_K` уникальны; все `label` уникальны.
 - [ ] Нижняя часть последней части главы — `jump attention`.
-- [ ] `python tools/check_project.py` → `RESULT: OK`.
-- [ ] Проект компилируется/запускается; в японском и русском режимах текст не
-      «улетает» в EN.
+- [ ] `python tools/check_project.py` → `RESULT: OK`; единый гейт
+      `python tools/chapter_pipeline.py --chapter <цель> --run` → rc=0 (AGENTS.md §0).
+- [ ] Проект компилируется SDK (`python tools/renpy_gui_smoke.py compile`, rc=0) и
+      запускается; в японском и русском режимах текст не «улетает» в EN.
 - [ ] Отчёт `WORKFLOW/reports/ch<N>/<part>.md` написан; PROVISIONAL/??? — в `WORKFLOW/reports/log.md`.
 
 ## 5. Первичный чек-лист запуска (перед началом работы над главой)
@@ -148,9 +157,10 @@ image map: ids=312 named=0 open=312 | placeholders=0 in 0 file(s)
 - [ ] `dictionary.md`, `addresses.md` перечитаны перед главой.
 - [ ] Источник главы прочитан целиком (`SOURCE/converted_resourses/text/chapters/`), точные аргументы —
       `SOURCE/converted_resourses/text/events_full/`.
-- [ ] Часть определена алгоритмом резки (скилл `ps2-source` §7); имена файлов/лейблов
-      детерминированы.
-- [ ] Справочники под рукой: `references/ps2_to_renpy.csv`, `references/image_id_map.csv`.
+- [ ] Часть определена алгоритмом резки (AGENTS.md §3, скилл `ps2-source` §7); имена
+      файлов/лейблов детерминированы.
+- [ ] Справочники под рукой: `references/ps2_to_renpy.csv`, `references/image_id_map.csv`,
+      `references/routes.md` (развилки/условия/симпатия главы).
 - [ ] `python tools/check_project.py` прогнан до начала работы (базовое состояние
       зафиксировано в `WORKFLOW/reports/check_project.md`).
 - [ ] Журнал `WORKFLOW/reports/log.md` открыт для записи PROVISIONAL/???.
@@ -159,8 +169,8 @@ image map: ids=312 named=0 open=312 | placeholders=0 in 0 file(s)
 
 ```text
 запись части  →  audio_converter.py check/convert --apply (финальный этап голосов)
-             →  python tools/check_project.py  →  разбор ERROR/WARNING
-             →  отчёт WORKFLOW/reports/ch<N>/<part>.md   →  запись решений в WORKFLOW/reports/log.md
+             →  python tools/chapter_pipeline.py --chapter <цель> --run (rc=0; включает автопроверку)
+             →  разбор ERROR/WARNING   →  отчёт WORKFLOW/reports/ch<N>/<part>.md   →  запись решений в журнал
 перед финалом главы → прогон ещё раз → RESULT: OK + I1-счётчик сходится с talk
 ```
 

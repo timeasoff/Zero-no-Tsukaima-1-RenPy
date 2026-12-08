@@ -77,8 +77,8 @@ EN — принятая интерпретация и опора при пров
    `WORKFLOW/reports/log.md`.
 
 Порция одной итерации (для git) = `script-ch<N>_<M>.rpy` + `tl/japanese/*` +
-`tl/russian/*` + `WORKFLOW/references/transcriptions_ja_ru.csv` + `WORKFLOW/reports/*`. Git-коммит —
-только по явному подтверждению пользователя (скилл `save-progress`).
+`tl/russian/*` + `WORKFLOW/references/transcriptions_ja_ru.csv` + `WORKFLOW/reports/*`. Завершённая
+порция коммитится сразу после проверок и отчёта (скилл `save-progress`).
 
 ## Порядок слоёв при работе над частью
 
@@ -164,7 +164,8 @@ RECORD`) с парой значений classification + disposition.
   сокращённое место — запись в журнал; явно нереализуемые вызовы (`movie`,
   `coffee`, `waitAction` и пр.) — одной строкой в отчёте части
   (AGENTS.md, §6).
-* `git commit` — только по явному подтверждению пользователя.
+* Завершённая порция коммитится сразу после проверок и отчёта части
+  (AGENTS.md §5); удаления файлов — только по явному подтверждению пользователя.
 
 # Журнал решений
 

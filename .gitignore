@@ -85,3 +85,4 @@ strings.json
 # (явные исключения на случай внешних ignore-правил)
 !/.devcontainer/
 !/.devcontainer/*
+/WORKFLOW/reports/pipeline_state.json
