@@ -55,7 +55,7 @@ testsuite qa_routes:
         $ qa_reset_state()
         run Jump("ch1")
         skip fast until screen "choice" timeout 30.0
-        click "I thoughts it's good!"
+        click "I think it's good!"
         advance until "But why do girls take so long just picking out clothes?" timeout 30.0
         assert eval (louise_sympathy == 10)
 
@@ -82,7 +82,7 @@ testsuite qa_routes:
         $ qa_reset_state()
         run Jump("ch1")
         skip fast until screen "choice" timeout 30.0
-        click "I thoughts it's good!"
+        click "I think it's good!"
         advance until screen "choice" timeout 60.0
         click "Like hell I'd do that!"
         advance until "Hey, you guys! Listen up good." timeout 30.0
@@ -93,7 +93,7 @@ testsuite qa_routes:
         $ qa_reset_state()
         run Jump("ch1")
         skip fast until screen "choice" timeout 30.0
-        click "I thoughts it's good!"
+        click "I think it's good!"
         advance until screen "choice" timeout 60.0
         click "Alright... I'll hand her over."
         advance until "Huh? Ah, no... Um, well, you see..." timeout 30.0

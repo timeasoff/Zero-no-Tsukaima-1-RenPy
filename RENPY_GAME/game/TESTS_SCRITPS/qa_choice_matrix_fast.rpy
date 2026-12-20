@@ -8,12 +8,12 @@ testsuite qa_choice_matrix_fast:
         exit
 
     testcase cv_0000:
-        description "chapters/1/script-ch1_1.rpy:125 -> I thoughts it's good!"
+        description "chapters/1/script-ch1_1.rpy:125 -> I think it's good!"
         $ qa_reset_state()
         run Jump("ch1")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "I thoughts it's good!"
+        click "I think it's good!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0001:

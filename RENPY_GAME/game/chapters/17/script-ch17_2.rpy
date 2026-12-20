@@ -944,7 +944,7 @@ label ch17_3_scene_1198:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [COFFEE]
-    $ pause(1.0)
+    pause 1.0
     # → next scene 696 (= глава 18)
     # ==== КОНЕЦ ГЛАВЫ 17 ====
     jump ch18

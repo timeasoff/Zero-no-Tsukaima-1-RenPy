@@ -394,6 +394,6 @@ label ch12_4_scene_548:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # ==== КОНЕЦ ГЛАВЫ 12 ====
-    jump ch13
+    jump game_end
     return
 

@@ -195,7 +195,7 @@ label ch11_5_s1183:
     stop sound
     stop music fadeout 1.0
     # [COFFEE] → $ pause(1.0)
-    $ pause(1.0)
+    pause 1.0
     # → next scene 510 = начало главы 12
     jump ch12
     return

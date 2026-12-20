@@ -1404,7 +1404,7 @@ translate japanese strings:
     old "Laugh it off{#ch5_9_c1162}"
     new "誤魔化す"
 
-    old "I thoughts it's good!"
+    old "I think it's good!"
     new "いいと思うぜ"
 
     old "I don't care."

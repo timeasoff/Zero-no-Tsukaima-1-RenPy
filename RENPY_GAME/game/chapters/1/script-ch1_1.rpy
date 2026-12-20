@@ -123,7 +123,7 @@ label ch1:
     # ==== CHOISE 1 ====
     $ choise_result = None
     menu:
-        "I thoughts it's good!":
+        "I think it's good!":
             $ choise_result = "good"
         "I don't care.":
             $ choise_result = "neutral"
@@ -133,7 +133,7 @@ label ch1:
     if choise_result == "good":
 
         voice "ch1_s_009"
-        s "I thoughts it's great! You've got good looks to begin with. So paying more attention to your appearance is totally fine."
+        s "I think it's great! You've got good looks to begin with. So paying more attention to your appearance is totally fine."
 
         $ dissolve_fx("l_s_forest", type="cg")
 

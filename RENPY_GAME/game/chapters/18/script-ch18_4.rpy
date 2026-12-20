@@ -1440,7 +1440,7 @@ label date_louise_ch18_4:
     stop music fadeout 1.0
     # [SPRITE lay1 hide] / [SPRITE lay5 hide] / [BG hide]
     # [COFFEE] → $ pause(1.0)
-    $ pause(1.0)
+    pause 1.0
     # → next scene 739: возврат из date() → jump ch19 в сцене 738
     return
 

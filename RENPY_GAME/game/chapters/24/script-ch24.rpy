@@ -972,6 +972,6 @@ label ch24_1_scene_902:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # ==== КОНЕЦ ГЛАВЫ 24 ====
-    jump ch25
+    jump game_end
     return
 

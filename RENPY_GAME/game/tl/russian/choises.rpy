@@ -1404,7 +1404,7 @@ translate russian strings:
     old "Laugh it off{#ch5_9_c1162}"
     new "Отшутиться"
 
-    old "I thoughts it's good!"
+    old "I think it's good!"
     new "Думаю, неплохо!"
 
     old "I don't care."

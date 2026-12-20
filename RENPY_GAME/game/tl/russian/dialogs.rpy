@@ -25645,7 +25645,7 @@ translate russian strings:
     old "W-well, it's not like it's a bad thing! What's so wrong with me dressing up!?"
     new "Н-ну, в этом же нет ничего плохого! Разве плохо, что я решила нарядиться!?"
 
-    old "I thoughts it's great! You've got good looks to begin with. So paying more attention to your appearance is totally fine."
+    old "I think it's great! You've got good looks to begin with. So paying more attention to your appearance is totally fine."
     new "По-моему, отлично! У тебя и так хорошая внешность от природы. Так что уделять больше внимания своему виду — это вполне нормально."
 
     old "I-is that so…?"

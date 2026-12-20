@@ -25651,7 +25651,7 @@ translate japanese strings:
     old "W-well, it's not like it's a bad thing! What's so wrong with me dressing up!?"
     new "い、いいじゃない！わたしがオシャレしたら、なにか悪い！？"
 
-    old "I thoughts it's great! You've got good looks to begin with. So paying more attention to your appearance is totally fine."
+    old "I think it's great! You've got good looks to begin with. So paying more attention to your appearance is totally fine."
     new "いいと思うぜ。おまえ、元がいいもん。もっと外見に気を配るってのはアリだろ。"
 
     old "Either one's fine. It's got nothing to do with me, anyway."

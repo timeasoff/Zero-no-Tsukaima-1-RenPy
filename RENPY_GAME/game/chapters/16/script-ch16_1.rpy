@@ -913,6 +913,6 @@ label ch16_1_scene_669:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # ==== КОНЕЦ ГЛАВЫ 16 ====
-    jump ch17
+    jump game_end
     return
 
