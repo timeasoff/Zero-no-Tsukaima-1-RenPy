@@ -483,13 +483,13 @@ label ch2_3_after:
 
             $ show_sprites(("k 4 shy", "s 2 sad"))
             voice "ch2.3_k_032"
-            k "Aahn, darling was worried about me — I'm so moved!"
+            k "Aahh, darling was worried about me — I'm so moved!"
 
             $ update_sympathy(10, char_key="kirche")
             $ tndl(-30)
 
             #!!! добавить поддержку None в список спрайтов!!! 
-            $ show_sprites(("k 4 shy", "s 4 shy"))
+            $ show_sprites((None, "k 4 shy", "s 4 shy"))
             voice "ch2.3_s_030"
             s "H-hey, don't cling to me."
 

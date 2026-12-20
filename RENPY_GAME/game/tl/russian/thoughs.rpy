@@ -565,7 +565,7 @@ translate russian strings:
     new "В итоге мы не нашли ни одной улики о вторгшихся."
 
     old "The ease with which the academy was infiltrated seems to be an issue — the teachers have started a meeting."
-    new "Лёгкость, с которой в академию проникли, кажется, стала проблемой — учителя начали совещание."
+    new "Лёгкость, с которой в академию проникли, кажется, стала проблемой — профессора начали совещание."
 
     old "So we're left not knowing the details after all. I just can't feel at ease."
     new "Так что мы остались, не зная деталей. Я просто не могу чувствовать себя спокойно."

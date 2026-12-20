@@ -29916,14 +29916,14 @@ translate russian strings:
     old "Kirche, are you all right!?{#ch2.3_L474}"
     new "Кирхе, ты в порядке?!"
 
-    old "Aahn, darling was worried about me — I'm so moved!"
-    new "А-а-ан, дорогой обо мне побеспокоился — я так растрогана!"
+    old "Aahh, darling was worried about me — I'm so moved!"
+    new "А-а-ах, дорогой обо мне побеспокоился — я так растрогана!"
 
     old "H-hey, don't cling to me."
     new "Э-эй, не прижимайся ко мне."
 
     old "What are you doing, clinging to him in all this confusion!? There are still enemies!"
-    new "Что это ты делаешь, прижимаешься к нему в такой сумятице?! Враги ещё здесь!"
+    new "Что это ты делаешь, прижимаешься к нему в такой суматохе?! Враги ещё здесь!"
 
     old "Yes, yes."
     new "Да-да."
@@ -29983,8 +29983,8 @@ translate russian strings:
     old "I'm not satisfied at all. It's like I didn't get to burn enough…"
     new "Я совсем не удовлетворена. Как будто не нажглась…"
 
-    old "Incomplete combustion, you mean?"
-    new "Неполное сгорание, что ли?"
+    old "You mean you didn't get to burn off enough steam?"
+    new "Ты имеешь в виду, что не удалось выпустить пар?"
 
     old "Ah, yeah, that's it. As expected of you, darling — so perceptive."
     new "А, да, именно. Как и подобает тебе, дорогой — так проницательно."
@@ -30385,8 +30385,8 @@ translate russian strings:
     old "If it were really the case, I'd blast those suspicious types away with my magic and catch them."
     new "На самом деле я бы тех подозрительных типов снесла своей магией и поймала."
 
-    old "I understand that, but… then at least consult me first. I'd worry about where you went, you know?"
-    new "Я понимаю это, но… тогда хотя бы посоветуйся со мной заранее. Я бы волновалась, куда ты пошёл, понимаешь?"
+    old "I understand that, but… at least talk to me before you go. I'd worry if I didn't know where you were, you know?"
+    new "Я понимаю, но… тогда хотя бы предупреди меня заранее. Я ведь буду волноваться, не зная, куда ты пропал, понимаешь?"
 
     old "No, no, if you blast them away with magic, their lives would be in danger."
     new "Нет-нет, если ты снесёшь их магией, их жизни окажутся в опасности."
@@ -30399,7 +30399,6 @@ translate russian strings:
 
     old "But everyone thinks I can't use magic well. To everyone, I'm 'Louise the Zero.'"
     new "Но все думают, что я не умею хорошо использовать магию. Для всех я «Луиза-Нулиза»."
-
 
     old "I know."
     new "Я знаю."
@@ -30465,8 +30464,8 @@ translate russian strings:
     old "If things went that easily, no one would have to struggle."
     new "Если бы всё шло так легко, никому не пришлось бы бороться."
 
-    old "I feel like I've been smoothly talked around, but from now on, talk to me properly."
-    new "Мне кажется, меня гладко обвели вокруг пальца, но с этого раза разговаривай со мной как следует."
+    old "I feel like you've somehow talked your way out of this, but from now on, make sure you tell me these things."
+    new "Кажется, ты ловко увёл разговор в сторону, но в следующий раз обязательно всё со мной обсуждай."
 
     old "Yeah, got it."
     new "Да, понял."
@@ -30606,11 +30605,11 @@ translate russian strings:
     old "So I'm patrolling like this."
     new "Поэтому я вот так патрулирую."
 
-    old "Is that so. It must be hard for you too, Saito-san."
-    new "Неужели. Тебе тоже должно быть нелегко, Сайто-сан."
+    old "Really? It must be hard for you too, Saito-san."
+    new "Правда? Тебе тоже должно быть нелегко, Сайто-сан."
 
-    old "No, I can only do this much."
-    new "Нет, я могу только столько."
+    old "No, it's the least I can do."
+    new "Это меньшее, что я могу сделать."
 
     old "It's fine. People are here to do what they can. That's what I think."
     new "Всё в порядке. Люди здесь, чтобы делать то, что могут. Вот что я думаю."

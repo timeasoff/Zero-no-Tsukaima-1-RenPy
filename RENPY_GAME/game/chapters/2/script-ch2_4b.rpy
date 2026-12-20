@@ -13,7 +13,7 @@ label hallway_ch2_4:
     voice "ch2.5_d_001"
     d "Well, can't be helped. With a ruckus that flashy, you'd hear it even if you didn't see it."
 
-    $ show_sprites(("l 1 angry", "s 2"))
+    $ show_sprites(("l 1 angry", "s 2"), anim_out="slide_right")
     voice "ch2.5_l_001"
     l "Saito!"
 
@@ -37,16 +37,17 @@ label hallway_ch2_4:
 
     $ show_sprites(("l 3 sad", "s 4"))
     voice "ch2.5_l_004"
-    l "I understand that, but… then at least consult me first. I'd worry about where you went, you know?"
-
+    l "I understand that, but… at least talk to me before you go. I'd worry if I didn't know where you were, you know?"
+ 
     $ show_sprites(("l 3", "s 4 sad"))
     voice "ch2.5_s_005"
     s "Uh, that was thoughtless of me. Sorry."
 
-    $ show_sprites(("l 3", "d 1 sad", "s 4 sad"))
+    $ show_sprites(("l 3", "s 4 sad"))
     voice "ch2.5_l_005"
     l "If it were really the case, I'd blast those suspicious types away with my magic and catch them."
 
+    $ show_sprites(("l 3", "d 1 sad", "s 4 sad"))
     voice "ch2.5_d_002"
     d "No, no, if you blast them away with magic, their lives would be in danger."
 
@@ -93,6 +94,7 @@ label hallway_ch2_4:
             $ show_sprites(("l 1 angry", "s 4"))
             voice "ch2.5_l_010"
             l "Wh-who's making a teary-eyed face! I'm not!"
+            $ show_sprites(("l 1", "s 4"))
 
         "Don't worry about that.{#ch2.5_m1256b}":
             # ==== SCENE 1258 ====
@@ -158,9 +160,10 @@ label hallway_ch2_4:
             voice "ch2.5_l_017"
             l "If things went that easily, no one would have to struggle."
 
+
     # ==== SCENE 1260 ====
     voice "ch2.5_l_018"
-    l "I feel like I've been smoothly talked around, but from now on, talk to me properly."
+    l "I feel like you've somehow talked your way out of this, but from now on, make sure you tell me these things."
 
     voice "ch2.5_s_020"
     s "Yeah, got it."
@@ -344,11 +347,11 @@ label kitchen_ch2_4:
             s "So I'm patrolling like this."
 
             voice "ch2.5_si_021"
-            si "Is that so. It must be hard for you too, Saito-san."
+            si "Really? It must be hard for you too, Saito-san."
 
             $ show_sprites(("si 1 sad", "s 4 sad"))
             voice "ch2.5_s_045"
-            s "No, I can only do this much."
+            s "No, it's the least I can do."
 
             $ show_sprites(("si 1", "s 4 sad"))
             voice "ch2.5_si_022"

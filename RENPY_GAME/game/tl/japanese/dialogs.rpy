@@ -29916,7 +29916,7 @@ translate japanese strings:
     old "Kirche, are you all right!?{#ch2.3_L474}"
     new "キュルケ、大丈夫か！"
 
-    old "Aahn, darling was worried about me — I'm so moved!"
+    old "Aahh, darling was worried about me — I'm so moved!"
     new "あーん、ダーリンが心配してくれるなんて、感激しちゃうわ！"
 
     old "H-hey, don't cling to me."
@@ -29983,7 +29983,7 @@ translate japanese strings:
     old "I'm not satisfied at all. It's like I didn't get to burn enough…"
     new "なんだかすっきりしないわあ。燃やし足りないっていうか……。"
 
-    old "Incomplete combustion, you mean?"
+    old "You mean you didn't get to burn off enough steam?"
     new "不完全燃焼ってやつか？"
 
     old "Ah, yeah, that's it. As expected of you, darling — so perceptive."
@@ -30385,7 +30385,7 @@ translate japanese strings:
     old "If it were really the case, I'd blast those suspicious types away with my magic and catch them."
     new "本当だったらあんな怪しい連中、わたしの魔法で吹き飛ばして捕まえちゃうのに。"
 
-    old "I understand that, but… then at least consult me first. I'd worry about where you went, you know?"
+    old "I understand that, but… at least talk to me before you go. I'd worry if I didn't know where you were, you know?"
     new "それは分かってるけど……、だったらわたしに一言相談くらいしなさいよ。どこに行ったのか心配しちゃうでしょ？"
 
     old "No, no, if you blast them away with magic, their lives would be in danger."
@@ -30467,7 +30467,7 @@ translate japanese strings:
     old "If things went that easily, no one would have to struggle."
     new "そんなに簡単にいけば、苦労はしないってこと。"
 
-    old "I feel like I've been smoothly talked around, but from now on, talk to me properly."
+    old "I feel like you've somehow talked your way out of this, but from now on, make sure you tell me these things."
     new "なんか、うまくごまかされたような気がするけど、今度からちゃんとわたしに話しなさいよ。"
 
     old "Yeah, got it."
@@ -30608,10 +30608,10 @@ translate japanese strings:
     old "So I'm patrolling like this."
     new "こうして見回ってるんだ。"
 
-    old "Is that so. It must be hard for you too, Saito-san."
+    old "Really? It must be hard for you too, Saito-san."
     new "そうなんですか。大変ですね、サイトさんも。"
 
-    old "No, I can only do this much."
+    old "No, it's the least I can do."
     new "いや、俺ってばこれくらいしかできないから。"
 
     old "It's fine. People are here to do what they can. That's what I think."

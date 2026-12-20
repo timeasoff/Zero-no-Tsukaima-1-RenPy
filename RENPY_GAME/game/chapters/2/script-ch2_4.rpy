@@ -57,7 +57,7 @@ label ch2_4:
 
     $ show_sprites(("k 4 sad", "s 4"))
     voice "ch2.4_s_004"
-    s "Incomplete combustion, you mean?"
+    s "You mean you didn't get to burn off enough steam?"
 
     $ show_sprites(("k 4 happy", "s 4"))
     voice "ch2.4_k_004"
@@ -126,10 +126,12 @@ label ch2_4_map:
     if "yard" not in ch2_4_visited:
         $ choices.append({"char": "kirche", "text": "Courtyard", "target": "yard_ch2_4"})
     if "classroom" not in ch2_4_visited:
-        $ choices.append({"text": "Classroom", "target": "classroom_ch2_4"})
+        $ choices.append({"char": "tabitha", "text": "Classroom", "target": "classroom_ch2_4"})
     if "l_room" not in ch2_4_visited:
         $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "l_room_ch2_4"})
-    $ choices.append({"text": "Leave", "target": "ch2_4_leave"})
+
+    if ch2_4_visited:
+        $ choices.append({"text": "Leave", "target": "ch2_4_leave"})
     $ sprite_choice(choices)
     jump ch2_4_map
     return

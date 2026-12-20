@@ -500,13 +500,24 @@ init -1 python:
         if emote is _ANIM_UNSET:
             emote = EMOTION_ANIM
 
-        if chars is None or (isinstance(chars, (list, tuple)) and len(chars) == 0):
+        # Нормализуем вход заранее, чтобы одинаково обрабатывать None,
+        # строки, списки, кортежи и другие итерируемые последовательности.
+        if chars is None:
+            chars = []
+        elif isinstance(chars, str):
+            chars = [chars]
+        else:
+            chars = list(chars)
+
+        if len(chars) > 3:
+            raise Exception("show_sprites: поддерживается от 1 до 3 персонажей")
+
+        if not chars or all(_img is None for _img in chars):
             # [ЗАДАЧА 4] Полное снятие всех спрайтов — это тоже "полная замена".
-            # Пустой список/кортеж (show_sprites(()), show_sprites([])) — то же
-            # снятие всех, что и None (исправлено 2026-11-20: раньше падало с
-            # "поддерживается от 1 до 3 персонажей").
-            # Если анимация не задана явно, уводим ВСЕХ вправо (а не каждого в
-            # ближайшую сторону) и помечаем, что следующий показ — замена.
+            # Пустой список/кортеж и список из одних None эквивалентны None:
+            # show_sprites([]), show_sprites(()) и show_sprites([None, None, None])
+            # полностью очищают сцену. Если анимация не задана явно, уводим
+            # ВСЕХ вправо и помечаем, что следующий показ — полная замена.
             # in_explicit/out_explicit сняты ДО подстановки значений по
             # умолчанию, поэтому отражают именно явные аргументы вызывающего.
             fully_default = (not in_explicit) and (not out_explicit)
@@ -516,10 +527,6 @@ init -1 python:
             store._sprite_full_replace_pending = fully_default \
                 and (FULL_REPLACE_ANIM is not None)
             return
-
-        if isinstance(chars, str):
-            chars = [chars]
-        chars = list(chars)
 
         # [ИСПРАВЛЕНИЕ 2026-11-20] Деградация при отсутствующем ассете эмоции.
         # В проекте есть спрайты-базы (например "l 3"), но не все эмоции
@@ -549,7 +556,17 @@ init -1 python:
         else:
             raise Exception("show_sprites: поддерживается от 1 до 3 персонажей")
 
-        layout = {slots_order[i]: chars[i] for i in range(n)}
+        # None резервирует позицию в раскладке и НЕ сдвигает следующие элементы.
+        # Для трёх позиций:
+        # (None, "k 4 shy", "s 4 shy") -> left пуст, k в center, s в right.
+        # Без None два персонажа заняли бы left и right, а k остался бы слева.
+        # Пропускаем None только при построении layout: _apply_layout штатно
+        # обработает освободившийся слот как уходящего персонажа (anim_out).
+        layout = {
+            slots_order[i]: img
+            for i, img in enumerate(chars)
+            if img is not None
+        }
 
         # --- [ЗАДАЧА 2] определяем ПОЛНУЮ замену всех спрайтов ---
         # Полная замена = на экране кто-то был И ни один старый ПЕРСОНАЖ
