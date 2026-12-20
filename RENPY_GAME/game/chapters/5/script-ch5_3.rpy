@@ -537,7 +537,7 @@ label ch5_3:
     # [lay20 +1061 → w 1]
     $ show_sprites(("g 1 sad", "w 1"))
     voice "ch5.3_w_017"
-    w "Before we break, there's one thing to say. Mademoiselle Vallière!"
+    w "Before we break, there's one thing to say. Miss Vallière!"
     # JA[15944]: 休憩の前にひとつ話しがあるの。 / ミス・ヴァリエール！
     # [lay4 hide]
     $ show_sprites(("w 1"))
@@ -547,7 +547,7 @@ label ch5_3:
     l "What now! More acting lessons?!"
     # JA[6225]: もう、なによ！ / また演技指導！？
     voice "ch5.3_w_018"
-    w "No, rather, it seems a friend of Mademoiselle Vallière wishes to take part in the performance uninvited…"
+    w "No, rather, it seems a friend of Miss Vallière wishes to take part in the performance uninvited…"
     # JA[15945]: いいえ、ミス・ヴァリエールの知り合いだと / いう方が、飛び入り参加を希望されてるの / だけれど……。
     # [lay1 +319 → l 6 sad]
     $ show_sprites(("l 6 sad", "w 1"))

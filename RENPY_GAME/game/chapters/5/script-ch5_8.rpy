@@ -139,7 +139,7 @@ label ch5_8_r3_tabitha:
     $ play_bgm("t4", fadein=1.0)
     $ show_sprites(("w 1"))
     voice "ch5.8_w_005"
-    w "Mademoiselle Tabitha!{#ch5_8_v15854}"
+    w "Miss Tabitha!{#ch5_8_v15854}"
     $ show_sprites(("l 6"))
     voice "ch5.8_l_002"
     l "Eeeeeh?!{#ch5_8_v4764}"

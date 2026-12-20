@@ -6,11 +6,7 @@ label attention:
 
     $ fade_fx("black", new_music="t32")
 
-    centered "{size=+14}Congratulations!!!{/size}"
-    centered "{size=+14}You've reached the end of the available content!{/size}"
-    centered "{size=+14}The translation is not yet complete.{/size}"
-    centered "{size=+14}You can actively participate in the translation!{/size}"
-    centered "{size=+14}You can find the contact information in the \"About the Game\" section.{/size}"
+    centered "{size=+14}Thank you for playing!{/size}"
 
     menu:
         "Return to the main menu":

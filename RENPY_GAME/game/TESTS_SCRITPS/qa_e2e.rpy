@@ -30,8 +30,8 @@ testsuite qa_e2e:
         if not eval (renpy.store.qa_e2e_done):
             if screen "main_menu":
                 click "New Game"
-            advance until screen "choice" or screen "portrait_choice_screen" or screen "sprite_choice_screen" or "Congratulations!!!" timeout 60.0
-            if "Congratulations!!!":
+            advance until screen "choice" or screen "portrait_choice_screen" or screen "sprite_choice_screen" or "Thank you for playing!" timeout 60.0
+            if "Thank you for playing!":
                 $ renpy.store.qa_e2e_done = True
             elif screen "choice":
                 click pos (0.5, 0.97)

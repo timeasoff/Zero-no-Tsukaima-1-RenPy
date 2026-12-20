@@ -159,6 +159,9 @@ translate japanese strings:
     old "A tsundere event occurred!"
     new "ツンデレイベント発生"
 
+    old "{size=+14}Thank you for playing!{/size}"
+    new "{size=+14}プレイしていただき、ありがとうございました！{/size}"
+
     old "{size=+14}Congratulations!!!{/size}"
     new "{size=+14}おめでとうございます！！！{/size}"
 

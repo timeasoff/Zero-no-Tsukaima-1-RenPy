@@ -159,6 +159,9 @@ translate russian strings:
     old "A tsundere event occurred!"
     new "Произошло цундере-событие!"
 
+    old "{size=+14}Thank you for playing!{/size}"
+    new "{size=+14}Спасибо за игру!{/size}"
+
     old "{size=+14}Congratulations!!!{/size}"
     new "{size=+14}Поздравляем!!!{/size}"
 

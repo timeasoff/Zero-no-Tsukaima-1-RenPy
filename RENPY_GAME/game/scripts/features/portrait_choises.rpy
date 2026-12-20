@@ -218,8 +218,9 @@ init python:
             default_sprite=default_sprite,
         )
         _choice_cut_to_black()
-        # call (а НЕ jump): выбранный label заканчивается на return и вернёт нас
-        # сюда -> продолжим со statement'а после "$ sprite_choice(...)".
+        # Выход продолжает сюжет. Только посещение локации возвращает на карту.
+        if any(c.get("jump") and c["target"] == target for c in choices):
+            renpy.jump(target)
         renpy.call(target)
 
 

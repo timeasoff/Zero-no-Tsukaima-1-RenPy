@@ -354,7 +354,7 @@ label ch4_4_map:
         $ choices.append({"char": "siesta", "text": "Main Street", "target": "date_siesta_ch4_4"})
     if "street" not in ch4_4_visited:
         $ choices.append({"text": "Main Street", "target": "date_street_ch4_4"})
-    $ choices.append({"text": "Leave{#ch4.4_leave}", "target": "ch4_4_leave"})
+    $ choices.append({"text": "Leave{#ch4.4_leave}", "target": "ch4_4_leave", "jump": True})
     $ sprite_choice(choices)
     jump ch4_4_map
     return

@@ -29592,7 +29592,7 @@ translate russian strings:
     new "Не кажется ли вам это мнение чересчур крайним?"
 
     old "My, but it's a fact. There are individual differences, so I won't say it's absolute…"
-    new "Ах, но это факт. Индивидуальные различия существуют, так что не стану утверждать, что это абсолютно…"
+    new "Ах, но это факт. Хотя все мы разные, так что не стану утверждать, что это верно для всех…"
 
     old "The element that can wield the most beautiful and most powerful magic is Fire."
     new "Именно стихия Огня позволяет творить самую красивую и самую сильную магию."
@@ -29694,7 +29694,7 @@ translate russian strings:
     new "Нечего нашёптывать лишнее чужому фамильяру. И что это? Наговорила свысока всякого, а теперь собираешься сбежать?"
 
     old "Who said anything about running?"
-    new "Кто это говорит о бегстве?"
+    new "Это кто тут, по-твоему, собирается сбежать?"
 
     old "Please stop them, Professor."
     new "Профессор, остановите их, пожалуйста."

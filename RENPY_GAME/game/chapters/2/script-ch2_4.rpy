@@ -131,7 +131,7 @@ label ch2_4_map:
         $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "l_room_ch2_4"})
 
     if ch2_4_visited:
-        $ choices.append({"text": "Leave", "target": "ch2_4_leave"})
+        $ choices.append({"text": "Leave", "target": "ch2_4_leave", "jump": True})
     $ sprite_choice(choices)
     jump ch2_4_map
     return

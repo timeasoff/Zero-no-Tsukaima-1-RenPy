@@ -441,7 +441,7 @@ label ch2_5_map:
         $ choices.append({"char": "tabitha", "text": "Tabitha's Room", "target": "tabitha_room_ch2_5"})
     if "corridor" not in ch2_5_visited:
         $ choices.append({"text": "Hallway", "target": "corridor_ch2_5"})
-    $ choices.append({"text": "Leave{#ch2.5_leave}", "target": "ch2_5_leave"})
+    $ choices.append({"text": "Leave{#ch2.5_leave}", "target": "ch2_5_leave", "jump": True})
     $ sprite_choice(choices)
     jump ch2_5_map
     return

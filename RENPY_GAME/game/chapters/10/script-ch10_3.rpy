@@ -23,7 +23,7 @@ label ch10_446_map:
         {"text": "Headmaster's Office", "target": "ch10_loc_office"},
         {"text": "Kitchen", "target": "ch10_loc_kitchen"},
         {"text": "Corridor", "target": "ch10_loc_corridor"},
-        {"text": "Leave", "target": "ch10_446_leave"},
+        {"text": "Leave", "target": "ch10_446_leave", "jump": True},
     ]
     $ sprite_choice(choices)
     jump ch10_446_map

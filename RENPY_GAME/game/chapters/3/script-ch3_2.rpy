@@ -543,7 +543,7 @@ label ch3_2_map:
         $ choices.append({"char": "tabitha", "text": "Courtyard", "target": "courtyard_ch3_3"})
     if "l_room" not in ch3_2_visited:
         $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "l_room_ch3_3"})
-    $ choices.append({"text": "Leave", "target": "ch3_2_leave"})
+    $ choices.append({"text": "Leave", "target": "ch3_2_leave", "jump": True})
     $ sprite_choice(choices)
     jump ch3_2_map
     return
