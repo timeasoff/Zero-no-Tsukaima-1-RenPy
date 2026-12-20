@@ -259,6 +259,7 @@ label ch2_3_battle:
     th "Aaah, what am I supposed to do…!"
 
     # Взрыв (SE +63)
+    # !!! - нет звука взрыва!!!
     $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t27")
 
     $ show_sprites("s 1 angry")
@@ -370,6 +371,7 @@ label ch2_3_after:
     mage "Ugh…{#ch2.3_L365}"
 
     # Взрыв (SE +63)
+    # !!! звук взрыва
     $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t26")
 
     $ show_sprites("l 3 angry")
@@ -380,10 +382,10 @@ label ch2_3_after:
     voice "ch2.3_d_002"
     d "Hey, partner. …Looks like we've got a new guest."
 
-    $ show_sprites(("l 3 angry", "k 4 angry", "d 1 angry"))
     voice "ch2.3_l_028"
     l "Huh?{#ch2.3_L380}"
 
+    $ show_sprites(("l 3 angry", "k 4 angry", "d 1 angry"))
     voice "ch2.3_k_027"
     k "What?{#ch2.3_L383}"
 
@@ -468,7 +470,7 @@ label ch2_3_after:
             s "Well, of course. You're my master."
 
             voice "ch2.3_l_033"
-            l "……。{#dupmerge_0024}"
+            l "…{#dupmerge_0024}"
 
             $ show_sprites(None)
             jump ch2_4
@@ -486,11 +488,12 @@ label ch2_3_after:
             $ update_sympathy(10, char_key="kirche")
             $ tndl(-30)
 
+            #!!! добавить поддержку None в список спрайтов!!! 
             $ show_sprites(("k 4 shy", "s 4 shy"))
             voice "ch2.3_s_030"
             s "H-hey, don't cling to me."
 
-            $ show_sprites(("l 3 angry", "s 4 shy", "k 4 shy"))
+            $ show_sprites(("k 4 shy", "l 3 angry", "s 4 shy"))
             voice "ch2.3_l_034"
             l "What are you doing, clinging to him in all this confusion!? There are still enemies!"
 

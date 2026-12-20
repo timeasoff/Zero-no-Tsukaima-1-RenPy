@@ -94,7 +94,7 @@ init -1 python:
         ("normal", "right"):  (0.7857142857142857,  1.20, 1.00),
 
         ("big",    "left"):   (1.0, -0.30, 1.00),
-        ("big",    "center"): (1.0,  0.50, 0.15),
+        ("big",    "center"): (1.0,  0.50, 0.25),
         ("big",    "right"):  (1.0,  1.40, 0.95),
 
         # soldier и др. высокие спрайты (2352x1635 после даунскейла):
@@ -116,7 +116,7 @@ init -1 python:
     # Значение в экранных пикселях: -215 (в пространстве спрайта) *
     # 0.7857143 (zoom) ~= -169.
     SPRITE_XOFFSET = {
-        ("mage", "left"): -169,
+        ("mage", "left"): -230,
     }
 
     def _xo_for(img, slot):
@@ -173,6 +173,22 @@ init -1 python:
         dur  = _SLIDE_DUR * math.sqrt(max(dist, 0.0) / ref)
         dur  = dur / max(SLIDE_SPEED, 0.01)
         return max(_SLIDE_DUR_MIN, min(_SLIDE_DUR_MAX, dur))
+
+    def _move_dur(x0, x1, mode="normal"):
+        """Длительность ПЕРЕЕЗДА (mover) между слотами.
+
+        В mode="tall" слоты разнесены очень широко (-3.65 / 0.50 / 8.65),
+        поэтому дистанция переезда центра -> край доходит до ~4.15 и
+        формула _slide_dur упирается в _SLIDE_DUR_MAX (0.9 с) — переезд
+        выглядит как медленное "съезжание". Для tall держим отдельный,
+        более короткий потолок _SLIDE_DUR_TALL_MAX. Въезды/уезды
+        (entrants/leavers) считаются по-прежнему через
+        _slide_in_geom/_slide_out_geom и этим потолком не затрагиваются.
+        """
+        d = _slide_dur(x0, x1)
+        if mode == "tall":
+            d = min(d, _SLIDE_DUR_TALL_MAX)
+        return d
 
     # -------------------------------------------------------------------------
     #  [ЗАДАЧА 1] БЫСТРЫЙ "КОРОТКИЙ" СЛАЙД
@@ -266,6 +282,12 @@ define SLIDE_SPEED     = 1.3
 define _SLIDE_REF_DIST = 0.5
 define _SLIDE_DUR_MIN  = 0.3
 define _SLIDE_DUR_MAX  = 0.9
+
+# Потолок длительности ПЕРЕЕЗДА (mover: смена слота у того же персонажа)
+# для mode="tall". Слоты tall разнесены до -3.65 / 8.65, дистанция
+# центр->край ~4.15 упирается в _SLIDE_DUR_MAX и переезд тянется 0.9 с.
+# Здесь он ограничен отдельно, normal/big не затрагиваются.
+define _SLIDE_DUR_TALL_MAX = 0.45
 
 # =============================================================================
 #  [ЗАДАЧА 1] НАСТРОЙКИ БЫСТРОГО КОРОТКОГО СЛАЙДА
@@ -735,7 +757,7 @@ init -1 python:
                                tag=ntag, zorder=slot_z[ns_])
                 else:
                     z0, xa0, ya0, xo0 = _geom_for(oimg, om, os_)
-                    d = _slide_dur(xa0, xa1)
+                    d = _move_dur(xa0, xa1, mode)
                     renpy.show(nimg, at_list=[chara_move(
                         z0, xa0, ya0, z1, xa1, ya1, d, xo0, xo1)],
                                tag=ntag, zorder=slot_z[ns_])

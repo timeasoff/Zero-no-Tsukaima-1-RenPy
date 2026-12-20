@@ -113,7 +113,7 @@ label ch1:
     voice "ch1_s_008"
     s "Still, she went on a bit of a weird clothes-shopping spree this time. And it takes forever to pick anything out… Honestly, I was just killing time the whole way through…"
 
-    $ fade_fx("l_s_forest_l_speak", type="cg")
+    $ dissolve_fx("l_s_forest_l_speak", type="cg")
 
     voice "ch1_l_009"
     l "W-well, it's not like it's a bad thing! What's so wrong with me dressing up!?"

@@ -310,6 +310,9 @@ init -1 python:
             window_hide = has_cover
         if window_hide:
             store._window = False
+        
+        if "flash" in effect and "blow" in effect and sound is None:
+            sound = "blow" 
 
         # 1) Звук
         if sound is not None:

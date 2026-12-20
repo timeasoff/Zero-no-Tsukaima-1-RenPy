@@ -547,7 +547,7 @@ translate russian strings:
     new "Потихоньку… потихоньку…"
 
     old "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!"
-    new "Эта Луиза забыла, что королева запретила ей кому-либо рассказывать о «Пустоте»!"
+    new "Луиза забыла, что королева запретила ей кому-либо рассказывать о «Пустоте»!"
 
     old "Aah, Kirche had to go and say something unnecessary…!"
     new "А-ах, Кирхе вечно ляпнет что-нибудь лишнее…!"

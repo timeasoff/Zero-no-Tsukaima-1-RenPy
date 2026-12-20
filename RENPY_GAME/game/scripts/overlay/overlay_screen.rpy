@@ -3,14 +3,14 @@
 # styles presets
 default overlay_styles = {
     'black': {
-        'title': { 'size': 78, 'color': "#000000", 'outlines': [(2, "#000000", 0, 0), (1, "#000000", 2, 2)] },
-        'subtitle': { 'size': 50, 'color': "#000000", 'outlines': [(1, "#000000", 0, 0)] },
-        'line': { 'color': "#000000", 'outline_color': "#000000", 'thickness': 6, 'width': 1000 }
+        'title': { 'size': 78, 'color': "#000000", 'outlines': [(2, "#ffffff", 0, 0), (1, "#ffffff", 2, 2)] },
+        'subtitle': { 'size': 50, 'color': "#000000", 'outlines': [(1, "#ffffff", 0, 0)] },
+        'line': { 'color': "#000000", 'outline_color': "#ffffff", 'thickness': 6, 'width': 1000 }
     },
     'white': {
-        'title': { 'size': 55, 'color': "#ffffff", 'outlines': [(2, "#ffffff", 0, 0), (1, "#ffffff", 2, 2)] },
-        'subtitle': { 'size': 55, 'color': "#ffffff", 'outlines': [(1, "#ffffff", 0, 0)] },
-        'line': { 'color': "#ffffff", 'outline_color': "#ffffff", 'thickness': 6, 'width': 1000 }
+        'title': { 'size': 55, 'color': "#ffffff", 'outlines': [(2, "#333333", 0, 0), (1, "#333333", 2, 2)] },
+        'subtitle': { 'size': 55, 'color': "#ffffff", 'outlines': [(1, "#333333", 0, 0)] },
+        'line': { 'color': "#ffffff", 'outline_color': "#333333", 'thickness': 6, 'width': 1000 }
     },
     'beige': {
         'title': { 'size': 78, 'color': "#000000", 'outlines': [(2, "#d9dac6", 0, 0), (1, "#d9dac6", 2, 2)] },
@@ -18,9 +18,9 @@ default overlay_styles = {
         'line': { 'color': "#000000", 'outline_color': "#d9dac6", 'thickness': 6, 'width': 1000 }
     },
     'orange': {
-        'title': { 'size': 78, 'color': "#fe9e5e", 'outlines': [(2, "#875109", 0, 0), (1, "#875109", 2, 2)] },
-        'subtitle': { 'size': 50, 'color': "#fe9e5e", 'outlines': [(1, "#875109", 0, 0)] },
-        'line': { 'color': "#fd9754", 'outline_color': "#875109", 'thickness': 6, 'width': 1000 }
+        'title': { 'size': 78, 'color': "#fe9e5e", 'outlines': [(2, "#542d12", 0, 0), (1, "#542d12", 2, 2)] },
+        'subtitle': { 'size': 50, 'color': "#fe9e5e", 'outlines': [(1, "#542d12", 0, 0)] },
+        'line': { 'color': "#fd9754", 'outline_color': "#542d12", 'thickness': 6, 'width': 1000 }
     },
 }
 

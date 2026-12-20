@@ -9,9 +9,10 @@ default ch2_4_visited = set()
 label ch2_4:
     # ==== SCENE 99 ====
     # Взрыв: бомбист скрывается; белая вспышка, CG 100 (появление) → CG 101 (небо)
-    $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t17")
-    $ fade_fx("ak_appear", type="cg", duration=1.0, window_hide=False)
-    $ fade_fx("ak_sky", type="cg", duration=1.0, window_hide=False)
+    $ flash_fx("ak_appear", type="cg", duration=1.0, window_hide=False, stop_music=True)
+    pause(1)
+    $ scene_fx(("blow", "flash"), "ak_sky", duration=(0.7, 0.5))
+    pause(2)
     $ fade_fx("yard", new_music="t26", sprites=("s 4 angry",))
 
     voice "ch2.4_s_001"

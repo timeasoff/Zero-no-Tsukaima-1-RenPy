@@ -14990,7 +14990,7 @@ translate russian strings:
     new "У Табиты… ткань на большом блюде. Что там — совершенная загадка."
 
     old "Well then, let's start with Miss Zerbst's dish.{#ch22_c_007}"
-    new "Ну что ж, начнём с блюда мисс Цербст."
+    new "Ну что ж, начнём с блюда Фройляйн Цербст."
 
     old "Understood, Mr. Colbert.{#ch22_k_020}"
     new "Понятно, Кольбер-сэн."
@@ -15568,7 +15568,7 @@ translate russian strings:
     new "Сайто-сан…"
 
     old "Hmm, this bread really leaves you wanting more. Could I have one more, Miss Tabitha?{#ch22_o_014}"
-    new "Хм, этот хлеб и правда оставляет желать ещё. Можно ещё один, мисс Табита?"
+    new "Хм, этот хлеб и правда оставляет желать ещё. Можно ещё один, мадемуазель Табита?"
 
     old "Here.{#ch22_t_011}"
     new "Вот."
@@ -15703,7 +15703,7 @@ translate russian strings:
     new "Мне правда жаль. Но я…"
 
     old "I realized it when I saw you eating the copy bread Miss Tabitha made.{#ch22_si_078}"
-    new "Я поняла это, когда увидела, как вы едите булочку, которую сделала мисс Табита."
+    new "Я поняла это, когда увидела, как вы едите булочку, которую сделала мадемуазель Табита."
 
     old "Realized what?{#ch22_l_060}"
     new "Поняла что?"
@@ -18136,7 +18136,7 @@ translate russian strings:
     new "…Мм."
 
     old "Heh. Miss Zerbst is like Miss Tabitha's older sister, isn't she?{#ch25_si_010}"
-    new "Хи. Мисс Цербст словно старшая сестра мисс Табиты, да?"
+    new "Хи. Фройляйн Цербст словно старшая сестра мисс Табиты, да?"
 
     old "Well, we've known each other a long time.{#ch25_k_029}"
     new "Ну, мы давно знакомы."
@@ -18859,7 +18859,7 @@ translate russian strings:
     new "Мм? Сиэста, что случилось?"
 
     old "Miss Valliere! Miss Valliere and Miss Tabitha are having a fight…!{#ch26_si_004}"
-    new "Мисс Вальер! Мисс Вальер и мисс Табита ссорятся…!"
+    new "Мисс Вальер! Мисс Вальер и мадемуазель Табита ссорятся…!"
 
     old "Louise and Tabitha? Why?{#ch26_s_005}"
     new "Луиза и Табита? Почему?"
@@ -20612,7 +20612,7 @@ translate russian strings:
     new "…"
 
     old "Good morning, Miss Zerbst, Miss Tabitha, Miss Montmorency.{#ch27_si_001}"
-    new "Доброе утро, мисс Цербст, мисс Табита, мисс Монморанси."
+    new "Доброе утро, Фройляйн Цербст, мадемуазель Табита, мадемуазель Монморанси."
 
     old "Oh, you're up early today, aren't you?{#ch27_l_001}"
     new "Ох, ты сегодня рано встала, да?"
@@ -23563,8 +23563,8 @@ translate russian strings:
     new "Не отшучивайтесь. Я ведь серьёзно."
 
 
-    old "Mademoiselle Kirche!{#ch5_8_v15850}"
-    new "Мадемуазель Цербст!{#ch5_8_v15850}"
+    old "Miss Kirche!{#ch5_8_v15850}"
+    new "Фройляйн Цербст!{#ch5_8_v15850}"
 
     old "Well, naturally!{#ch5_8_v2818}"
     new "Ну конечно!{#ch5_8_v2818}"
@@ -23707,7 +23707,7 @@ translate russian strings:
     old "P-please, give me a break.{#ch5_8_v8809}"
     new "П-пощади меня.{#ch5_8_v8809}"
 
-    old "Mademoiselle Tabitha!{#ch5_8_v15854}"
+    old "Miss Tabitha!{#ch5_8_v15854}"
     new "Мадемуазель Табита!{#ch5_8_v15854}"
 
     old "Eeeeeh?!{#ch5_8_v4764}"
@@ -26897,7 +26897,7 @@ translate russian strings:
     new "Э? Тебя не было там, когда мы пришли за тобой?"
 
     old "Yes. I did let Miss Montmorency know, but as for everyone else, absolutely nothing…"
-    new "Да. Мисс Монморанси в курсе, а вот насчет остальных — ничегошеньки…"
+    new "Да. мадемуазель Монморанси в курсе, а вот насчет остальных — ничегошеньки…"
 
     old "So that leaves only one possible answer, doesn't it? Say, Montmorency?"
     new "Выходит, ответ может быть только один, не так ли? Монморанси?"
@@ -29586,7 +29586,7 @@ translate russian strings:
     new "С вашего позволения, профессор Кольбер. Но ведь стихия Огня явно превосходит остальные три — это факт."
 
     old "Hmm, Miss Zerbst. I'm aware you take pride in your own element, but…"
-    new "Хм, мадемуазель Цербст. Я знаю, что вы гордитесь своей стихией, но…"
+    new "Хм, фройляйн Цербст. Я знаю, что вы гордитесь своей стихией, но…"
 
     old "Isn't that opinion a little extreme?"
     new "Не кажется ли вам это мнение чересчур крайним?"
@@ -29610,7 +29610,7 @@ translate russian strings:
     new "Ах, и магия, и рост, и женское обаяние — всё вместе на нуле у одной особы, не так ли?"
 
     old "Who's 'Zero'!? I gave back that disgraceful nickname long ago…!"
-    new "Кто здесь нулиза?! Я давно уже отказалась от этого позорного прозвища…!"
+    new "Кто здесь Нулиза?! Я давно уже отказалась от этого позорного прозвища…!"
 
     old "Louise, shh, shh!"
     new "Луиза, тс-с, тс-с!"
@@ -29625,13 +29625,13 @@ translate russian strings:
     new "Фу… фу-фу-фу… Как раз кстати. Я со вчерашнего дня только и делала, что злилась."
 
     old "Miss Zerbst. Today I'm going to settle this once and for all."
-    new "Мадемуазель Цербст. Сегодня мы наконец покончим с этим."
+    new "Фройляйн Цербст. Сегодня мы наконец покончим с этим."
 
     old "I wonder if you can. You, of all people, 'Zero'?"
-    new "Сможешь ли? Тебе ли, нулиза?"
+    new "Сможешь ли? Ты-то, Нулиза?"
 
     old "You've said it twice now. I won't forgive you anymore…"
-    new "Ты сказала это уже дважды. Больше я тебе этого не прощу…"
+    new "Ты изрекла это уже дважды. Больше я тебе этого не прощу…"
 
     old "H-hey, wait a second…"
     new "Э-эй, погоди…"
@@ -29643,7 +29643,7 @@ translate russian strings:
     new "Почему ты меня останавливаешь?!"
 
     old "Because you're about to use magic, aren't you?"
-    new "Потому что ты собираешься колдовать, разве нет?"
+    new "Потому что ты собираешься применять магию, разве нет?"
 
     old "Of course I am. It's a noble's duel — a duel."
     new "Ещё бы. Это дуэль аристократов, дуэль."
@@ -29655,7 +29655,7 @@ translate russian strings:
     new "Угх. Это-то так, но…"
 
     old "Then isn't this the place to hold back?"
-    new "Тогда разве не здесь стоит потерпеть?"
+    new "Тогда разве не стоит перетерпеть это?"
 
     old "Ugh, ugh…"
     new "Угх, угх…"
@@ -29670,10 +29670,10 @@ translate russian strings:
     new "Перестань, Кирхе."
 
     old "Oh? I'm not the one who challenged anyone to a duel, darling."
-    new "Ах, это ведь не я вызвала на дуэль, дорогой."
+    new "Ах, это ведь не я предложила дуэль, дорогой."
 
     old "The one who challenged is your master."
-    new "Вызвала-то тебя твоя госпожа."
+    new "Предложила-то твоя госпожа."
 
     old "Please, could you stop provoking Louise?"
     new "Прошу, перестань дразнить Луизу."
@@ -29706,10 +29706,10 @@ translate russian strings:
     new "А кто ещё? Прошу, остановите этих двоих."
 
     old "Private duels within the academy are strictly forbidden. Miss Valiere, Miss Zerbst! Stop this duel at once!"
-    new "Частные дуэли в академии строго запрещены. Мадемуазель Вальер, мадемуазель Цербст! Немедленно прекратите дуэль!"
+    new "Частные дуэли в академии строго запрещены. Мадемуазель Вальер, фройляйн Цербст! Немедленно прекратите дуэль!"
 
     old "I will not permit a duel in front of my eyes. For one, it disrupts the lesson."
-    new "Я не позволю устраивать дуэль прямо у меня на глазах. Во-первых, это мешает уроку."
+    new "Я не позволю устраивать дуэль прямо у меня на глазах. В первую очередь, это мешает уроку."
 
     old "…I have no intention of disrupting the lesson."
     new "…Я не собираюсь мешать уроку."
@@ -29721,7 +29721,7 @@ translate russian strings:
     new "Хорошо. Давай выясним всё один на один."
 
     old "H-hey, wait! Miss Valiere, Miss Zerbst!"
-    new "Э-эй, подождите! Мадемуазель Вальер, мадемуазель Цербст!"
+    new "Э-эй, подождите! Мадемуазель Вальер, фройляйн Цербст!"
 
     old "It's no use…!?"
     new "Не вышло…?!"
@@ -29868,7 +29868,7 @@ translate russian strings:
     new "Если она пришла спасать товарища, то немного опоздала."
 
     old "Look out! Get away, Miss Zerbst!"
-    new "Берегись! Отойдите, мадемуазель Цербст!"
+    new "Берегись! Отойдите, фройляйн Цербст!"
 
     old "Huh?{#ch2.3_L403}"
     new "А?"
@@ -36798,8 +36798,8 @@ translate russian strings:
     old "Ahaha, I came strolling along with you!"
     new "Аха, а я к вам тоже забралась!"
 
-    old "……。{#dupmerge_0024}"
-    new "……。"
+    old "…{#dupmerge_0024}"
+    new "…"
 
 
 
@@ -39517,13 +39517,13 @@ translate russian strings:
     old "W-why, for the sake of commoners…"
     new "П-почему ради каких-то простолюдинов…."
 
-    old "Before we break, there's one thing to say. Mademoiselle Vallière!"
+    old "Before we break, there's one thing to say. Miss Vallière!"
     new "Перед перерывом у меня к вам разговор. Мадемуазель Вальер!"
 
     old "What now! More acting lessons?!"
     new "Опять! Это ещё какие-то занятия по актёрскому мастерству?!"
 
-    old "No, rather, it seems a friend of Mademoiselle Vallière wishes to take part in the performance uninvited…"
+    old "No, rather, it seems a friend of Miss Vallière wishes to take part in the performance uninvited…"
     new "Нет, скорее — знакомая мадемуазель Вальер пожелала присоединиться к спектаклю без приглашения…"
 
     old "…A friend? Who?"

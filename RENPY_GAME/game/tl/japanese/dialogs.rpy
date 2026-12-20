@@ -23569,7 +23569,7 @@ translate japanese strings:
     new "笑って誤魔化さないでください。 わたし、本気なんですよ？"
 
 
-    old "Mademoiselle Kirche!{#ch5_8_v15850}"
+    old "Miss Kirche!{#ch5_8_v15850}"
     new "ミス・ツェルプストー！"
 
     old "Well, naturally!{#ch5_8_v2818}"
@@ -23713,7 +23713,7 @@ translate japanese strings:
     old "P-please, give me a break.{#ch5_8_v8809}"
     new "か、勘弁してください。"
 
-    old "Mademoiselle Tabitha!{#ch5_8_v15854}"
+    old "Miss Tabitha!{#ch5_8_v15854}"
     new "ミス・タバサよ！"
 
     old "Eeeeeh?!{#ch5_8_v4764}"
@@ -39519,13 +39519,13 @@ translate japanese strings:
     old "W-why, for the sake of commoners…"
     new "な、なんで平民なんかのために……。"
 
-    old "Before we break, there's one thing to say. Mademoiselle Vallière!"
+    old "Before we break, there's one thing to say. Miss Vallière!"
     new "休憩の前にひとつ話しがあるの。　ミス・ヴァリエール！"
 
     old "What now! More acting lessons?!"
     new "もう、なによ！　また演技指導！？"
 
-    old "No, rather, it seems a friend of Mademoiselle Vallière wishes to take part in the performance uninvited…"
+    old "No, rather, it seems a friend of Miss Vallière wishes to take part in the performance uninvited…"
     new "いいえ、ミス・ヴァリエールの知り合いだと　いう方が、飛び入り参加を希望されてるの　だけれど……。"
 
     old "…A friend? Who?"
@@ -49074,7 +49074,7 @@ translate japanese strings:
     new "君の本当の気持ちを知りたかった。"
     old "You will live and become queen.{#dupmerge_0014}"
     new "君は生きて女王となるのだ。"
-    old "……。{#dupmerge_0024}"
+    old "…{#dupmerge_0024}"
     new "……。"
     old "────Snap.{#dupmerge_0025}"
     new "null：────ポッキン。"

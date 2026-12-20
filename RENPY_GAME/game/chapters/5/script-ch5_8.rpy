@@ -7,7 +7,7 @@ label ch5_8_r2_kirche:
     $ play_bgm("t4", fadein=1.0)
     $ show_sprites(("w 1"))
     voice "ch5.8_w_001"
-    w "Mademoiselle Kirche!{#ch5_8_v15850}"
+    w "Miss Kirche!{#ch5_8_v15850}"
     $ show_sprites(("k 2"))
     voice "ch5.8_k_001"
     k "Well, naturally!{#ch5_8_v2818}"

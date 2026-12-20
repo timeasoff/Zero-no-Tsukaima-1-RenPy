@@ -239,7 +239,7 @@ label ch1_5:
         voice "ch1.5_s_034"
         s "Wha-!? N-No, that's wro…!"
 
-        $ scene_fx("hit flash", sound="punch", duration=(0.3, 2), sprites=("si 1 sad", "s 5 sad"))
+        $ scene_fx("hit flash", sound="punch", duration=(0.3, 3), sprites=("si 1 sad", "s 5 sad"))
         pause(1)
 
         voice "ch1.5_s_035"
