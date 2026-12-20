@@ -1,4 +1,11 @@
 translate japanese strings:
+    old "Artwork"
+    new "グラフィック"
+    old "AI upscale"
+    new "AI高解像度版"
+    old "PS2 original"
+    new "PS2オリジナル版"
+
     old "Back"
     new "戻る"
 

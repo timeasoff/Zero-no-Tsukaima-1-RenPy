@@ -1,4 +1,11 @@
 translate russian strings:
+    old "Artwork"
+    new "Графика"
+    old "AI upscale"
+    new "Улучшенная с помощью ИИ"
+    old "PS2 original"
+    new "Оригинал PS2"
+
     old "Back"
     new "Назад"
 

@@ -341,37 +341,43 @@ define EMOTION_ANIM = "dissolve"
 #  ПАРАМЕТРИЧЕСКИЕ ТРАНСФОРМЫ
 # =============================================================================
 
+# Keep the anchor fixed on the sprite. Offset the position by a fraction of
+# the scene width, so a saved animation also fits the 640-pixel PS2 stage.
 transform chara_at(z, xa, ya, xo=0):
     zoom z
-    xalign xa
+    xanchor xa
+    xpos (xa + xo / float(config.screen_width))
     yalign ya
-    xoffset xo
+    xoffset 0
     alpha 1.0
 
 transform chara_slide_in(z, xa, ya, sx, dur=0.4, xo=0):
     zoom z
     yalign ya
-    xalign sx
-    xoffset xo
+    xanchor sx
+    xpos (sx + xo / float(config.screen_width))
+    xoffset 0
     alpha 0.0
-    easein dur xalign xa alpha 1.0
+    easein dur xanchor xa xpos (xa + xo / float(config.screen_width)) alpha 1.0
 
 transform chara_slide_out(z, xa, ya, ex, dur=0.4, xo=0):
     zoom z
     yalign ya
-    xalign xa
-    xoffset xo
+    xanchor xa
+    xpos (xa + xo / float(config.screen_width))
+    xoffset 0
     alpha 1.0
-    easeout dur xalign ex alpha 0.0
+    easeout dur xanchor ex xpos (ex + xo / float(config.screen_width)) alpha 0.0
 
 transform chara_move(z0, xa0, ya0, z1, xa1, ya1, dur=0.4,
                      xo0=0, xo1=0):
     zoom z0
-    xalign xa0
+    xanchor xa0
+    xpos (xa0 + xo0 / float(config.screen_width))
     yalign ya0
-    xoffset xo0
+    xoffset 0
     alpha 1.0
-    ease dur zoom z1 xalign xa1 yalign ya1 xoffset xo1
+    ease dur zoom z1 xanchor xa1 xpos (xa1 + xo1 / float(config.screen_width)) yalign ya1
 
 
 # =============================================================================

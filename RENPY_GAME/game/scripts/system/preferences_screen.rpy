@@ -48,6 +48,13 @@ screen preferences():
                 ## Additional vboxes of type "radio_pref" or "check_pref" can be
                 ## added here, to add additional creator-defined preferences.
 
+            hbox:
+                style_prefix "radio"
+                spacing 35
+                label _("Artwork")
+                textbutton _("AI upscale") action SetField(persistent, "ps2_art", False)
+                textbutton _("PS2 original") action SetField(persistent, "ps2_art", True)
+
             null height (4 * gui.pref_spacing)
 
             hbox:

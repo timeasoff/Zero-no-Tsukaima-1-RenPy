@@ -146,7 +146,7 @@ init -1 python:
 
     def _show_vignette():
         renpy.show(
-            "border",
+            "border", what=_art_switch(Null(), "border"),
             at_list=[border_left],
             tag="_fx_border_left",
             layer="master",
@@ -154,7 +154,7 @@ init -1 python:
         )
 
         renpy.show(
-            "border",
+            "border", what=_art_switch(Null(), "border"),
             at_list=[border_right],
             tag="_fx_border_right",
             layer="master",
@@ -379,7 +379,8 @@ init -1 python:
 
                 renpy.show(
                     new_bg,
-                    at_list=[position],
+                    what=_story_background(new_bg, position),
+                    at_list=[],
                     tag=_FX_BG_TAG,
                     layer="master"
                 )

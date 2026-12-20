@@ -74,6 +74,7 @@ screen qa_natural_buttons():
 testsuite qa_natural:
     testcase story:
         if eval (qa_goal and os.getenv("ZNT_TRACE")):
+            $ persistent.ps2_art = os.getenv("ZNT_ART") == "original"
             run Language(None)
             skip until screen "main_menu" timeout 30.0
             click "New Game"

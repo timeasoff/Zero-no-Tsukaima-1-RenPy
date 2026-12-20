@@ -262,9 +262,12 @@ screen portrait_choice_screen(choices, background, bg_position="center"):
 
     # Фон показываем ТОЙ ЖЕ трансформой, что и в диалогах (bg_center и т.п.) -
     # разрешение/перспектива совпадают с предыдущей сценой, без "скачка".
-    add background at _choice_bg_transform(bg_position)
+    if persistent.ps2_art:
+        add _ps2_frame(_original_bg(background))
+    else:
+        add background at _choice_bg_transform(bg_position)
 
-    if bg_position == "vignette":
+    if bg_position == "vignette" and not persistent.ps2_art:
         add "border" at border_left
         add "border" at border_right
 
@@ -318,16 +321,22 @@ screen sprite_choice_screen(choices, background, default_sprite, bg_position="ce
     default current_sprite = default_sprite
 
     # Фон показываем ТОЙ ЖЕ трансформой, что и в диалогах - без "скачка".
-    add background at _choice_bg_transform(bg_position)
-
-    # Спрайт персонажа справа (в том же масштабе, что и обычные персонажи).
-    # Показываем ТОЛЬКО если у наведённого варианта есть спрайт.
-    if current_sprite:
-        add current_sprite at _pc_sprite_swap
+    if persistent.ps2_art:
+        add _ps2_frame(_original_bg(background))
+        if current_sprite:
+            fixed:
+                xysize (640, 448)
+                align (0.5, 0.5)
+                at ps2_choice_stage
+                add current_sprite at _pc_sprite_swap
+    else:
+        add background at _choice_bg_transform(bg_position)
+        if current_sprite:
+            add current_sprite at _pc_sprite_swap
 
     # Список вариантов слева - кнопки-плашки как в обычном menu (style choice_button)
     vbox:
-        align (0.06, 0.5)
+        align (0.20 if persistent.ps2_art else 0.06, 0.5)
         spacing 10
 
         for ch in choices:
