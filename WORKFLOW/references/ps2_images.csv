@@ -385,7 +385,7 @@ chara,491,SCENEDAT.BIN_00000491.TM2_0000.PNG,si 1 happy,chara/grok/si 1 happy.we
 chara,493,SCENEDAT.BIN_00000493.TM2_0000.PNG,si 1 angry,chara/grok/si 1 angry.webp,pose+expression
 chara,495,SCENEDAT.BIN_00000495.TM2_0000.PNG,si 1 sad,chara/grok/si 1 sad.webp,pose+expression
 chara,497,SCENEDAT.BIN_00000497.TM2_0000.PNG,si 1 shy,chara/grok/si 1 shy.webp,pose+expression
-chara,500,SCENEDAT.BIN_00000500.TM2_0000.PNG,,,source-only
+chara,500,SCENEDAT.BIN_00000500.TM2_0000.PNG,si 2,chara/RealESRGAN_x4plus/si 2.webp,pose+expression
 chara,502,SCENEDAT.BIN_00000502.TM2_0000.PNG,si 2 happy,chara/grok/si 2 happy.webp,pose+expression
 chara,504,SCENEDAT.BIN_00000504.TM2_0000.PNG,si 2 angry,chara/grok/si 2 angry.webp,pose+expression
 chara,506,SCENEDAT.BIN_00000506.TM2_0000.PNG,si 2 sad,chara/grok/si 2 sad.webp,pose+expression

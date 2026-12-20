@@ -19,7 +19,7 @@ image_id,kind,filename,source,notes,uses,chapters
 10,bg,louise_room,02 [BG stage image=+10],"пиксельная сверка 2026-10-03: MAE 0.876 — ближайший следующий 1.800 (bg/room); в ch1 тот же кадр = fade_fx(""louise_room"")",160,02;03;04;05;11;12;19;21;22;23;24;29
 11,bg,louise_room_evening,11 [BG stage image=+11],пиксельная сверка 2026-10-03: MAE 0.807 (следующий 1.652 bg/room_evening),5,11
 12,bg,louise_room_night,02 [BG stage image=+12],пиксельная сверка 2026-10-03: MAE 0.824 (следующий 1.758 bg/room_night),48,02;03;10;11;17;21;22;29
-13,bg,louise_room_night,04 [BG stage image=+13],"сверка 2026-10-03: MAE 7.000 (следующий 7.582 bg/room_night) — виден ковёр (есть в louise_room_night, отсутствует в room_night), то же освещение; PROVISIONAL: по краям отличие по всему кадру, глава 4 ещё не портирована",5,04
+13,bg,louise_room_heat,04 [BG stage image=+13],PS2 catalogue 13 (ps2_images.csv),5,04
 14,bg,hallway,02 [BG stage image=+14],пиксельная сверка 2026-10-03: MAE 0.954 — ближайший следующий 15.947 (bg/hallway_evening),139,02;03;04;05;11;12;22;90
 15,bg,hallway_evening,03 [BG stage image=+15],пиксельная сверка 2026-10-03: MAE 0.812 (следующий 15.125 bg/hallway),6,03
 16,bg,hallway_night,02 [BG stage image=+16],пиксельная сверка 2026-10-03: MAE 0.753 (следующий 21.582 bg/hallway),36,02;03;17;22;29
@@ -84,8 +84,8 @@ image_id,kind,filename,source,notes,uses,chapters
 90,bg,sky_night,02 [BG stage image=+90],пиксельная сверка 2026-10-03: MAE 1.275 (следующий 57.276 bg/town_night),68,02;03;05;06;07;08;09;11;12;14;15;17;18;19;21;22;23;27;29;91
 91,bg,room,02 [BG stage image=+91],пиксельная сверка 2026-10-03: MAE 0.858 (следующий 1.796 bg/louise_room),18,02;03;04
 93,bg,room_night,03 [BG stage image=+93],пиксельная сверка 2026-10-03: MAE 0.822 (следующий 1.724 bg/louise_room_night),5,03
-94,bg,room,02 [BG stage image=+94],"сверка 2026-10-03: MAE 4.550 (следующий 5.320 bg/louise_room) — в PS2 это та же комната без стола и без ковра; сцены 1019/1021 с image=+94 в ch1 портированы как fade_fx(""bg tabitha_room"") = bg/room.webp (script-ch1_10.rpy:330,521) — имя room подтверждено авторским портом",17,02;22
-96,bg,room_night,03 [BG stage image=+96],"сверка 2026-10-03: MAE 4.230 — комната без ковра (room_night занят id93), следующий 4.950 bg/louise_room_night; PROVISIONAL: глава 3 ещё не портирована",10,03;29
+94,bg,room_empty,02 [BG stage image=+94],PS2 catalogue 94 (ps2_images.csv),17,02;22
+96,bg,room_empty_night,03 [BG stage image=+96],PS2 catalogue 96 (ps2_images.csv),10,03;29
 123,bg|cg,l_seat_4,05 [EVENT_CG event image=+123],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000123.TM2_0000 = cg/l_seat_4.webp (MAE 1.088, gap 40.911, uses 7)", decimal id),8,05
 1128,bg,overlay,02 [BG stage image=+1128],пиксельная сверка 2026-10-03: MAE 3.749 (следующий 38.704 cg/l_sick_3),1,02
 1129,bg,overlay,03 [BG stage image=+1129],пиксельная сверка 2026-10-03: MAE 4.513 (следующий 39.141 cg/l_sick_3),1,03
@@ -147,8 +147,8 @@ image_id,kind,filename,source,notes,uses,chapters
 112,cg,l_k_fight_3,03 [EVENT_CG event image=+112],znt1 (113).png → cg/l_k_fight_3.webp (webp lossless 2026-10-05),2,03;14
 113,cg,l_k_fight_4,03 [EVENT_CG event image=+113],znt1 (114).png → cg/l_k_fight_4.webp (webp lossless 2026-10-05),3,03;14
 114,cg,l_si_sleep,04 [EVENT_CG event image=+114],,2,04;06
-115,cg,SCENEDAT.BIN_00000115.TM2_0000,04 [EVENT_CG event image=+115],ORIGINAL placeholder (2026-11-25),5,04
-116,cg,SCENEDAT.BIN_00000116.TM2_0000,04 [EVENT_CG event image=+116],ORIGINAL placeholder (2026-11-25),4,04
+115,cg,s_bedding,04 [EVENT_CG event image=+115],PS2 catalogue 115 (ps2_images.csv),5,04
+116,cg,s_bedding_2,04 [EVENT_CG event image=+116],PS2 catalogue 116 (ps2_images.csv),4,04
 117,cg,k_hug_2,04 [EVENT_CG event image=+117],пиксельная сверка 2026-10-03: MAE 0.982 (следующий 6.032 cg/k_hug),5,04
 118,cg,k_hug,02 [EVENT_CG event image=+118],пиксельная сверка 2026-10-03: MAE 0.863 (следующий 6.085 cg/k_hug_2),2,02;04
 119,cg,k_hug_3,05 [EVENT_CG event image=+119],пиксельная сверка 2026-10-03: MAE 0.941 (следующий 31.274 cg/k_hug),12,05;15;17;22;27;90
@@ -190,7 +190,7 @@ image_id,kind,filename,source,notes,uses,chapters
 157,cg,ha_sick_2,03 [EVENT_CG event image=+157],пиксельная сверка 2026-10-03: MAE 0.984 (следующий 1.462 cg/ha_sick_3),9,03
 158,cg,ha_sick,02 [EVENT_CG event image=+158],пиксельная сверка 2026-10-03: MAE 0.972 (следующий 3.656 cg/ha_sick_3),1,02
 159,cg,zero,19 [EVENT_CG event image=+159],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000159.TM2_0000 = cg/zero.webp (MAE 1.873, gap 35.597, uses 5)", decimal id),5,19
-161,cg,SCENEDAT.BIN_00000161.TM2_0000,90 [EVENT_CG event image=+161],ORIGINAL placeholder (2026-11-26, decimal id),21,90
+161,cg,l_stepon_s,90 [EVENT_CG event image=+161],PS2 catalogue 161 (ps2_images.csv),21,90
 162,cg,l_stepon_s_2,90 [EVENT_CG event image=+162],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000162.TM2_0000 = cg/l_stepon_s_2.webp (MAE 1.360, gap 0.078, uses 6); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),6,90
 163,cg,l_stepon_s_3,90 [EVENT_CG event image=+163],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000163.TM2_0000 = cg/l_stepon_s_3.webp (MAE 1.334, gap 0.094, uses 10); PROVISIONAL (похожие варианты, gap < 0.5)", decimal id),10,90
 165,cg,s_dog,90 [EVENT_CG event image=+165],визуальная сверка 2026-11-21: SCENE 1539 (надевание ошейника) = cg/s_dog.webp; CG 213 = ready_to_blow (луиза с кнутом) — не ошейник,23,90
@@ -232,7 +232,7 @@ image_id,kind,filename,source,notes,uses,chapters
 202,cg,l_read_2,05 [EVENT_CG event image=+202],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000202.TM2_0000 = cg/l_read_2.webp (MAE 1.633, gap 4.250, uses 19)", decimal id),9,05
 203,cg,l_read_3,05 [EVENT_CG event image=+203],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000203.TM2_0000 = cg/l_read_3.webp (MAE 1.621, gap 4.256, uses 11)", decimal id),5,05
 204,cg,l_dress_sit,06 [EVENT_CG event image=+204],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000204.TM2_0000 = cg/l_dress_sit.webp (MAE 1.937, gap 5.497, uses 5)", decimal id),6,06
-205,cg,SCENEDAT.BIN_00000205.TM2_0000,06 [EVENT_CG event image=+205],ORIGINAL placeholder (2026-11-26, decimal id),1,06
+205,cg,l_dress_sit_2,06 [EVENT_CG event image=+205],PS2 catalogue 205 (ps2_images.csv),1,06
 206,cg,h_l_audience,05 [EVENT_CG event image=+206],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000206.TM2_0000 = cg/h_l_audience.webp (MAE 1.554, gap 7.602, uses 5)", decimal id),3,05;16;28
 207,cg,h_l_audience_2,05 [EVENT_CG event image=+207],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000207.TM2_0000 = cg/h_l_audience_2.webp (MAE 1.571, gap 7.563, uses 9)", decimal id),7,05;16;18;28
 208,cg,l_milk,03 [EVENT_CG event image=+208],,5,03
@@ -242,8 +242,8 @@ image_id,kind,filename,source,notes,uses,chapters
 214,cg,ready_to_blow_2,18 [EVENT_CG event image=+214],пиксельная сверка 2026-10-03: MAE 0.843 (следующий 19.003 cg/ready_to_blow),57,18;91
 215,cg,si_wakeup,02 [EVENT_CG event image=+215],пиксельная сверка 2026-10-03: MAE 0.804 (следующий 2.747 cg/si_wakeup_2),3,02;23
 216,cg,si_wakeup_2,02 [EVENT_CG event image=+216],пиксельная сверка 2026-10-03: MAE 0.789 (следующий 2.735 cg/si_wakeup),5,02;23
-217,cg,SCENEDAT.BIN_00000217.TM2_0000,04 [EVENT_CG event image=+217],ORIGINAL placeholder (2026-11-26, decimal id),5,04
-218,cg,SCENEDAT.BIN_00000218.TM2_0000,04 [EVENT_CG event image=+218],ORIGINAL placeholder (2026-11-26, decimal id),5,04
+217,cg,si_bag,04 [EVENT_CG event image=+217],PS2 catalogue 217 (ps2_images.csv),5,04
+218,cg,si_bag_2,04 [EVENT_CG event image=+218],PS2 catalogue 218 (ps2_images.csv),5,04
 219,cg,si_knit,04 [EVENT_CG event image=+219],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000219.TM2_0000 = cg/si_knit.webp (MAE 2.017, gap 1.017, uses 5)", decimal id),6,04
 220,cg,si_knit_2,04 [EVENT_CG event image=+220],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000220.TM2_0000 = cg/si_knit_2.webp (MAE 2.037, gap 0.989, uses 5)", decimal id),5,04
 221,cg,si_watch,06 [EVENT_CG event image=+221],"пиксельная сверка 2026-11-30: SCENEDAT.BIN_00000221.TM2_0000 = cg/si_watch.webp (MAE 1.845, gap 0.717, uses 6)", decimal id),7,06;23
@@ -326,4 +326,4 @@ image_id,kind,filename,source,notes,uses,chapters
 1174,cg,black,01 [EVENT_CG event image=+1174],"сверка 2026-10-03: титульная карточка: белый вшитый текст на чистом чёрном (mean 8.9, std 31.1); chapter_01:44 → overlay_screen(None, ""My name is Louise ... La Vallière"") — script-ch0.rpy:23; scene_name=None даёт scene black",1,01
 1175,cg,black,01 [EVENT_CG event image=+1175],"сверка 2026-10-03: титульная карточка: белый вшитый текст на чистом чёрном (mean 4.4, std 22.0); chapter_01:62 → overlay_screen(None, ""The Pentagon that governs the five powers"") — script-ch0.rpy:38; scene_name=None даёт scene black",1,01
 1176,cg,black,01 [EVENT_CG event image=+1176],"сверка 2026-10-03: титульная карточка: белый вшитый текст на чистом чёрном (mean 8.5, std 33.3); chapter_01:87 → overlay_screen(None, ""Bestow blessings ... my familiar"") — script-ch0.rpy:67; scene_name=None даёт scene black",1,01
-787,chara,SCENEDAT.BIN_00000786.TM2_0000,09 [SPRITE lay8 image=+787],ORIGINAL placeholder (2026-11-26); block 786 pos1 (pose B uses base 786), hex 00000313,1,09
+787,chara,h 3,09 [SPRITE lay8 image=+787],PS2 catalogue 786 (ps2_images.csv),1,09

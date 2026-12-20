@@ -28,10 +28,14 @@ init 999 python:
         qa_original_sprites = show_sprites
         def qa_check_sprites(chars=None, *args, **kwargs):
             result = qa_original_sprites(chars, *args, **kwargs)
-            for name in ("g 2 angry", "g 2 sad", "h 1 angry", "h 1 sad"):
+            for name in ("g 2 angry", "g 2 sad", "h 1 angry", "h 1 sad", "si 2", "si 2 sad"):
                 if name in ([chars] if isinstance(chars, str) else chars or []):
+                    assert name in renpy.list_images(), name
                     assert any(slot[1] == name for slot in store._sprite_slots.values()), name
                     print("SPRITE", name, renpy.get_filename_line(), file=qa_log)
+            if chars == "si 2" and qa_goal == "siesta" and os.getenv("ZNT_SHOTS") and renpy.get_filename_line()[0].endswith("/script-ch5_7.rpy"):
+                renpy.call_screen("qa_sprite_frame")
+                qa_art_capture("siesta_original" if persistent.ps2_art else "siesta_upscale")
             return result
         show_sprites = qa_check_sprites
         config.always_shown_screens.append("qa_natural_buttons")
@@ -66,6 +70,9 @@ init 999 python:
                     qa_visited.add(pick["target"])
                 print("MAP",pick["target"],file=qa_log)
                 return pick["target"]
+
+screen qa_sprite_frame():
+    timer 0.7 action Return(True)
 
 screen qa_natural_buttons():
     if renpy.get_screen("choice") or renpy.get_screen("sprite_choice_screen") or renpy.get_screen("portrait_choice_screen"):

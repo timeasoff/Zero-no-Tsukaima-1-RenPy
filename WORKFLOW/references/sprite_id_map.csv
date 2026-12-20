@@ -195,10 +195,10 @@ sprite_id,sprite_name,uses,first_scene,first_line,layers,notes
 766,h 1 happy,7,,,lay8,ch4 part6 (сцена 263); block 764 pos 2; поза по унифицированной пиксель-сетке (pos 2=happy) — PROVISIONAL, сверка SCENEDAT не выполнена
 768,h 1 angry,14,260,2063,lay8,SCENEDAT 768 verified; block 764 pos 4
 770,h 1 sad,29,256,1765,lay8,SCENEDAT 770 verified; block 764 pos 6
-786,h 2,16,,,lay8,ch4 part6 (сцены 1099, 1103); block 786 pos 0 — PROVISIONAL: имя блока не определено (нумерация h-сетов неизвестна, первый h-блок 764 = h 1 по ch4_5), сверка SCENEDAT не выполнена
-788,h 2 happy,6,,,lay8,ch4 part6 (сцены 1099, 1103); block 786 pos 2; поза по унифицированной пиксель-сетке (pos 2=happy) — PROVISIONAL
-792,h 2 sad,7,,,lay8,ch4 part6 (сцены 1099, 1103); block 786 pos 6; поза по унифицированной пиксель-сетке (pos 6=sad) — PROVISIONAL
-794,h 2 shy,5,412,384,lay8,ch8 part1 (сцены 405-419, только источник chapter_09: строки 384/420/460/528/549); block 786 pos 8 (поза B блока 786); поза по унифицированной пиксель-сетке (pos 8=shy) — PROVISIONAL: сверка SCENEDAT не выполнена
+786,h 3,16,,,lay8,SCENEDAT 786 (ps2_images.csv)
+788,h 3 happy,6,,,lay8,SCENEDAT 788 (ps2_images.csv)
+792,h 3 sad,7,,,lay8,SCENEDAT 792 (ps2_images.csv)
+794,h 3 shy,5,412,384,lay8,SCENEDAT 794 (ps2_images.csv)
 504,si 2 angry,1,274,,lay2,ch5 part1 (сцена 274); block 500 pos 4 — PROVISIONAL: сверка SCENEDAT не выполнена (si-блоки: 489=si 1 / 500=si 2 / 511=si 3 / 522=si 4 / 533=si 5 / 544=si 6)
 506,si 2 sad,3,274,,lay2,ch5 part1 (сцена 274); block 500 pos 6 — PROVISIONAL: сверка SCENEDAT не выполнена
 654,t 7,1,279,,lay0,ch5 part1 (сцена 275); block 654 pos 0 — PROVISIONAL: сверка SCENEDAT не выполнена (t-блоки: 588=t 1 / 599=t 2 / 610=t 3 / 621=t 4 / 632=t 5 / 643=t 6)
@@ -207,7 +207,7 @@ sprite_id,sprite_name,uses,first_scene,first_line,layers,notes
 1065,w 1 angry,5,280,,lay20,ch5 part1 (сцена 280); block 1061 pos 4 — PROVISIONAL: сверка SCENEDAT не выполнена
 1067,w 1 sad,1,280,,lay20,ch5 part1 (сцена 280); block 1061 pos 6 — PROVISIONAL: сверка SCENEDAT не выполнена
 309,l 1 sad,1,294,,lay1,ch5 part2 (сцена 294); block 302 pos 7 — PROVISIONAL: сверка SCENEDAT не выполнена (поза B блока l 1, как и 308)
-500,si 2,1,289,,lay2,ch5 part2 (сцена 289); block 489 pos 0 (база si 2) — PROVISIONAL: сверка SCENEDAT не выполнена (si-блоки: 489=si 1, 500=si 2, 511=si 3)
+500,si 2,1,289,,lay2,SCENEDAT 500 (ps2_images.csv)
 502,si 2 happy,1,321,,lay7,ch5 part5 (сцена 321); block 500 pos 2 (база si 2, +2 happy) — PROVISIONAL: сверка SCENEDAT не выполнена (si-блоки: 489=si 1, 500=si 2, 511=si 3)
 593,t 1 angry,1,294,,lay0,ch5 part2 (сцена 294); block 588 pos 5 — PROVISIONAL: сверка SCENEDAT не выполнена (t-блоки: 588=t 1, 599=t 2, 610=t 3)
 963,ha 2,1,289,,lay7,ch5 part2 (сцена 289); block 962 pos 1 — PROVISIONAL: сверка SCENEDAT не выполнена (поза B блока ha 2; 962=ha 2, 966=ha 2 angry)
@@ -219,15 +219,15 @@ sprite_id,sprite_name,uses,first_scene,first_line,layers,notes
 869,m 2 sad,1,310,,lay3,ch5 part3 (сцена 310); block 863 pos 6 — PROVISIONAL: сверка SCENEDAT не выполнена
 430,s 3 sad,1,1397,,lay5,ch5 part4 (сцена 1397); block 423 pos 7 (поза B позы 429=s 3 sad) — PROVISIONAL: сверка SCENEDAT не выполнена
 634,t 5 happy,1,1392,,lay0,ch5 part4 (сцена 1392); block 632 pos 2 — PROVISIONAL: сверка SCENEDAT не выполнена
-808,h 3,1,1393,,lay8,ch5 part4 (сцена 1393); block 808 pos 0 (база h 3) — PROVISIONAL: сверка SCENEDAT не выполнена (h-блоки: 764=h 1 / 786=h 2 / 808=h 3)
-810,h 3 happy,2,1393,,lay8,ch5 part4 (сцены 1393, 1397); block 808 pos 2 — PROVISIONAL: сверка SCENEDAT не выполнена
+808,h 5,1,1393,,lay8,SCENEDAT 808 (ps2_images.csv)
+810,h 5 happy,2,1393,,lay8,SCENEDAT 810 (ps2_images.csv)
 865,m 2 happy,2,1403,,lay3,ch5 part4 (сцены 1403, 1407); block 863 pos 2 — PROVISIONAL: сверка SCENEDAT не выполнена (m-блоки: 852=m 1 / 863=m 2 / 874=m 3 / 885=m 4)
 871,m 2 shy,1,1404,,lay3,ch5 part4 (сцена 1404); block 863 pos 8 — PROVISIONAL: сверка SCENEDAT не выполнена
 1063,w 1 happy,1,1386,,lay20,ch5 part4 (сцена 1386); block 1061 pos 2 — PROVISIONAL: сверка SCENEDAT не выполнена
 507,si 2 sad,1,1383,,lay2,ch5 part4 (сцена 1383); block 500 pos 7 (поза B позы 506=si 2 sad) — PROVISIONAL: сверка SCENEDAT не выполнена
 640,t 5 shy,1,1426,,lay0,ch5 part6 (сцена 1426); block 632 pos 8 (pos 8=shy) — PROVISIONAL: сверка SCENEDAT не выполнена
-775,h 3,1,1423,,lay8,ch5 part6 (сцены 1423, 1427); block 775 pos 0 — PROVISIONAL: сверка SCENEDAT не выполнена (lay8=h, между h2=786 и h3=808; блок 775)
-777,h 3 happy,2,1423,,lay8,ch5 part6 (сцены 1423, 1424, 1426); block 775 pos 2 — PROVISIONAL: сверка SCENEDAT не выполнена
-779,h 3 angry,1,1423,,lay8,ch5 part6 (сцена 1423); block 775 pos 4 — PROVISIONAL: сверка SCENEDAT не выполнена
-781,h 3 sad,1,1423,,lay8,ch5 part6 (сцена 1423); block 775 pos 6 — PROVISIONAL: сверка SCENEDAT не выполнена
+775,h 2,1,1423,,lay8,SCENEDAT 775 (ps2_images.csv)
+777,h 2 happy,2,1423,,lay8,SCENEDAT 777 (ps2_images.csv)
+779,h 2 angry,1,1423,,lay8,SCENEDAT 779 (ps2_images.csv)
+781,h 2 sad,1,1423,,lay8,SCENEDAT 781 (ps2_images.csv)
 787,h 2,3,417,16,lay8,PROVISIONAL токен из JA-события: block 786 pos1 (поза B носит имя базового спрайта h 2 по правилу справочника); 2026-11-30 вместо SCENEDAT-заглушки; сверка SCENEDAT не выполнена
