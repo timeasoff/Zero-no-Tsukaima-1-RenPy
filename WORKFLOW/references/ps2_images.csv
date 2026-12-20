@@ -1,0 +1,671 @@
+kind,id,original,image,upscale,match
+bg,10,SCENEDAT.BIN_00000010.TM2_0000.PNG,louise_room,bg/louise_room.webp,pixel
+bg,11,SCENEDAT.BIN_00000011.TM2_0000.PNG,louise_room_evening,bg/louise_room_evening.webp,pixel
+bg,12,SCENEDAT.BIN_00000012.TM2_0000.PNG,louise_room_night,bg/louise_room_night.webp,pixel
+bg,13,SCENEDAT.BIN_00000013.TM2_0000.PNG,louise_room_heat,bg/louise_room_heat.webp,pixel
+bg,14,SCENEDAT.BIN_00000014.TM2_0000.PNG,hallway,bg/hallway.webp,pixel
+bg,15,SCENEDAT.BIN_00000015.TM2_0000.PNG,hallway_evening,bg/hallway_evening.webp,pixel
+bg,16,SCENEDAT.BIN_00000016.TM2_0000.PNG,hallway_night,bg/hallway_night.webp,pixel
+bg,17,SCENEDAT.BIN_00000017.TM2_0000.PNG,hallway_down,bg/hallway_down.webp,pixel
+bg,18,SCENEDAT.BIN_00000018.TM2_0000.PNG,hallway_down_evening,bg/hallway_down_evening.webp,pixel
+bg,19,SCENEDAT.BIN_00000019.TM2_0000.PNG,hallway_down_night,bg/hallway_down_night.webp,pixel
+bg,20,SCENEDAT.BIN_00000020.TM2_0000.PNG,dining_hall,bg/dining_hall.webp,pixel
+bg,21,SCENEDAT.BIN_00000021.TM2_0000.PNG,dining_hall_evening,bg/dining_hall_evening.webp,pixel
+bg,22,SCENEDAT.BIN_00000022.TM2_0000.PNG,dining_hall_night,bg/dining_hall_night.webp,pixel
+bg,23,SCENEDAT.BIN_00000023.TM2_0000.PNG,classroom,bg/classroom.webp,pixel
+bg,24,SCENEDAT.BIN_00000024.TM2_0000.PNG,classroom_evening,bg/classroom_evening.webp,pixel
+bg,25,SCENEDAT.BIN_00000025.TM2_0000.PNG,classroom_night,bg/classroom_night.webp,pixel
+bg,26,SCENEDAT.BIN_00000026.TM2_0000.PNG,yard,bg/yard.webp,pixel
+bg,27,SCENEDAT.BIN_00000027.TM2_0000.PNG,yard_evening,bg/yard_evening.webp,pixel
+bg,28,SCENEDAT.BIN_00000028.TM2_0000.PNG,yard_night,bg/yard_night.webp,pixel
+bg,29,SCENEDAT.BIN_00000029.TM2_0000.PNG,osman_cabinet,bg/osman_cabinet.webp,pixel
+bg,30,SCENEDAT.BIN_00000030.TM2_0000.PNG,osman_cabinet_evening,bg/osman_cabinet_evening.webp,pixel
+bg,31,SCENEDAT.BIN_00000031.TM2_0000.PNG,osman_cabinet_night,bg/osman_cabinet_night.webp,pixel
+bg,32,SCENEDAT.BIN_00000032.TM2_0000.PNG,kitchen,bg/kitchen.webp,pixel
+bg,33,SCENEDAT.BIN_00000033.TM2_0000.PNG,kitchen_evening,bg/kitchen_evening.webp,pixel
+bg,34,SCENEDAT.BIN_00000034.TM2_0000.PNG,kitchen_night,bg/kitchen_night.webp,pixel
+bg,35,SCENEDAT.BIN_00000035.TM2_0000.PNG,royal_reception_room,bg/royal_reception_room.webp,pixel
+bg,36,SCENEDAT.BIN_00000036.TM2_0000.PNG,royal_reception_room_evening,bg/royal_reception_room_evening.webp,pixel
+bg,37,SCENEDAT.BIN_00000037.TM2_0000.PNG,royal_reception_room_night,bg/royal_reception_room_night.webp,pixel
+bg,38,SCENEDAT.BIN_00000038.TM2_0000.PNG,town,bg/town.webp,pixel
+bg,39,SCENEDAT.BIN_00000039.TM2_0000.PNG,town_evening,bg/town_evening.webp,pixel
+bg,40,SCENEDAT.BIN_00000040.TM2_0000.PNG,town_night,bg/town_night.webp,pixel
+bg,41,SCENEDAT.BIN_00000041.TM2_0000.PNG,room_bed,bg/room_bed.webp,pixel
+bg,42,SCENEDAT.BIN_00000042.TM2_0000.PNG,room_bed_evening,bg/room_bed_evening.webp,pixel
+bg,43,SCENEDAT.BIN_00000043.TM2_0000.PNG,room_bed_night,bg/room_bed_night.webp,pixel
+bg,44,SCENEDAT.BIN_00000044.TM2_0000.PNG,cafe,bg/cafe.webp,pixel
+bg,45,SCENEDAT.BIN_00000045.TM2_0000.PNG,cafe_evening,bg/cafe_evening.webp,pixel
+bg,46,SCENEDAT.BIN_00000046.TM2_0000.PNG,cafe_night,bg/cafe_night.webp,pixel
+bg,47,SCENEDAT.BIN_00000047.TM2_0000.PNG,cafe_entrance,bg/cafe_entrance.webp,pixel
+bg,48,SCENEDAT.BIN_00000048.TM2_0000.PNG,cafe_entrance_evening,bg/cafe_entrance_evening.webp,pixel
+bg,49,SCENEDAT.BIN_00000049.TM2_0000.PNG,cafe_entrance_night,bg/cafe_entrance_night.webp,pixel
+bg,50,SCENEDAT.BIN_00000050.TM2_0000.PNG,theatre_entrance,bg/theatre_entrance.webp,pixel
+bg,51,SCENEDAT.BIN_00000051.TM2_0000.PNG,theatre_entrance_evening,bg/theatre_entrance_evening.webp,pixel
+bg,52,SCENEDAT.BIN_00000052.TM2_0000.PNG,theatre_entrance_night,bg/theatre_entrance_night.webp,pixel
+bg,53,SCENEDAT.BIN_00000053.TM2_0000.PNG,theatre_inside_2,bg/theatre_inside_2.webp,pixel
+bg,54,SCENEDAT.BIN_00000054.TM2_0000.PNG,theatre_inside,bg/theatre_inside.webp,pixel
+bg,55,SCENEDAT.BIN_00000055.TM2_0000.PNG,room_table,bg/room_table.webp,pixel
+bg,56,SCENEDAT.BIN_00000056.TM2_0000.PNG,room_table_evening,bg/room_table_evening.webp,pixel
+bg,57,SCENEDAT.BIN_00000057.TM2_0000.PNG,room_table_night,bg/room_table_night.webp,pixel
+bg,58,SCENEDAT.BIN_00000058.TM2_0000.PNG,town_square,bg/town_square.webp,pixel
+bg,59,SCENEDAT.BIN_00000059.TM2_0000.PNG,town_square_evening,bg/town_square_evening.webp,pixel
+bg,60,SCENEDAT.BIN_00000060.TM2_0000.PNG,town_square_night,bg/town_square_night.webp,pixel
+bg,61,SCENEDAT.BIN_00000061.TM2_0000.PNG,town_square_ruined,bg/town_square_ruined.webp,pixel
+bg,62,SCENEDAT.BIN_00000062.TM2_0000.PNG,royal_hallway,bg/royal_hallway.webp,pixel
+bg,63,SCENEDAT.BIN_00000063.TM2_0000.PNG,royal_hallway_evening,bg/royal_hallway_evening.webp,pixel
+bg,64,SCENEDAT.BIN_00000064.TM2_0000.PNG,royal_hallway_night,bg/royal_hallway_night.webp,pixel
+bg,65,SCENEDAT.BIN_00000065.TM2_0000.PNG,library,bg/library.webp,pixel
+bg,66,SCENEDAT.BIN_00000066.TM2_0000.PNG,library_evening,bg/library_evening.webp,pixel
+bg,67,SCENEDAT.BIN_00000067.TM2_0000.PNG,library_night,bg/library_night.webp,pixel
+bg,68,SCENEDAT.BIN_00000068.TM2_0000.PNG,royal_room,bg/royal_room.webp,pixel
+bg,69,SCENEDAT.BIN_00000069.TM2_0000.PNG,royal_room_evening,bg/royal_room_evening.webp,pixel
+bg,70,SCENEDAT.BIN_00000070.TM2_0000.PNG,royal_room_night,bg/royal_room_night.webp,pixel
+bg,71,SCENEDAT.BIN_00000071.TM2_0000.PNG,tower,bg/tower.webp,pixel
+bg,72,SCENEDAT.BIN_00000072.TM2_0000.PNG,tower_evening,bg/tower_evening.webp,pixel
+bg,73,SCENEDAT.BIN_00000073.TM2_0000.PNG,tower_night,bg/tower_night.webp,pixel
+bg,74,SCENEDAT.BIN_00000074.TM2_0000.PNG,dungeon,bg/dungeon.webp,pixel
+bg,75,SCENEDAT.BIN_00000075.TM2_0000.PNG,yard_ruined,bg/yard_ruined.webp,pixel
+bg,76,SCENEDAT.BIN_00000076.TM2_0000.PNG,yard_ruined_evening,bg/yard_ruined_evening.webp,pixel
+bg,77,SCENEDAT.BIN_00000077.TM2_0000.PNG,yard_ruined_night,bg/yard_ruined_night.webp,pixel
+bg,78,SCENEDAT.BIN_00000078.TM2_0000.PNG,si_room,bg/si_room.webp,pixel
+bg,79,SCENEDAT.BIN_00000079.TM2_0000.PNG,si_room_evening,bg/si_room_evening.webp,pixel
+bg,80,SCENEDAT.BIN_00000080.TM2_0000.PNG,si_room_night,bg/si_room_night.webp,pixel
+bg,81,SCENEDAT.BIN_00000081.TM2_0000.PNG,town2,bg/town2.webp,pixel
+bg,82,SCENEDAT.BIN_00000082.TM2_0000.PNG,library_table,bg/library_table.webp,pixel
+bg,83,SCENEDAT.BIN_00000083.TM2_0000.PNG,library_table_evening,bg/library_table_evening.webp,pixel
+bg,84,SCENEDAT.BIN_00000084.TM2_0000.PNG,library_table_night,bg/library_table_night.webp,pixel
+bg,85,SCENEDAT.BIN_00000085.TM2_0000.PNG,forest,bg/forest.webp,pixel
+bg,86,SCENEDAT.BIN_00000086.TM2_0000.PNG,forest_evening,bg/forest_evening.webp,pixel
+bg,87,SCENEDAT.BIN_00000087.TM2_0000.PNG,forest_night,bg/forest_night.webp,pixel
+bg,88,SCENEDAT.BIN_00000088.TM2_0000.PNG,choice_portrait,bg/choice_portrait.webp,pixel
+bg,89,SCENEDAT.BIN_00000089.TM2_0000.PNG,sky_evening,bg/sky_evening.webp,pixel
+bg,90,SCENEDAT.BIN_00000090.TM2_0000.PNG,sky_night,bg/sky_night.webp,pixel
+bg,91,SCENEDAT.BIN_00000091.TM2_0000.PNG,room,bg/room.webp,pixel
+bg,92,SCENEDAT.BIN_00000092.TM2_0000.PNG,room_evening,bg/room_evening.webp,pixel
+bg,93,SCENEDAT.BIN_00000093.TM2_0000.PNG,room_night,bg/room_night.webp,pixel
+bg,94,SCENEDAT.BIN_00000094.TM2_0000.PNG,room_empty,bg/room_empty.webp,pixel
+bg,95,SCENEDAT.BIN_00000095.TM2_0000.PNG,room_empty_evening,bg/room_empty_evening.webp,pixel
+bg,96,SCENEDAT.BIN_00000096.TM2_0000.PNG,room_empty_night,bg/room_empty_night.webp,pixel
+bg,85,SCENEDAT.BIN_00000085.TM2_0000.PNG,forest_blurred,bg/forest_blurred.webp,variant
+bg,28,SCENEDAT.BIN_00000028.TM2_0000.PNG,yard_night_blurred,bg/yard_night_blurred.webp,variant
+bg,60,SCENEDAT.BIN_00000060.TM2_0000.PNG,town_square_night_blurred,bg/town_square_night_blurred.webp,variant
+bg,88,SCENEDAT.BIN_00000088.TM2_0000.PNG,sky,bg/sky.webp,variant
+bg,,,overlay,bg/overlay.webp,remaster-only
+cg,97,SCENEDAT.BIN_00000097.TM2_0000.PNG,terrorist,cg/terrorist.webp,pixel
+cg,98,SCENEDAT.BIN_00000098.TM2_0000.PNG,terrorist3,cg/terrorist3.webp,pixel
+cg,99,SCENEDAT.BIN_00000099.TM2_0000.PNG,terrorist2,cg/terrorist2.webp,pixel
+cg,100,SCENEDAT.BIN_00000100.TM2_0000.PNG,ak_appear,cg/ak_appear.webp,pixel
+cg,101,SCENEDAT.BIN_00000101.TM2_0000.PNG,ak_sky,cg/ak_sky.webp,pixel
+cg,102,SCENEDAT.BIN_00000102.TM2_0000.PNG,ak_appear_evening,cg/ak_appear_evening.webp,pixel
+cg,103,SCENEDAT.BIN_00000103.TM2_0000.PNG,ha_forest,cg/ha_forest.webp,pixel
+cg,104,SCENEDAT.BIN_00000104.TM2_0000.PNG,ha_forest_open,cg/ha_forest_open.webp,pixel
+cg,105,SCENEDAT.BIN_00000105.TM2_0000.PNG,,,source-only
+cg,106,SCENEDAT.BIN_00000106.TM2_0000.PNG,ha_hug,cg/ha_hug.webp,pixel
+cg,107,SCENEDAT.BIN_00000107.TM2_0000.PNG,ha_hug_2,cg/ha_hug_2.webp,pixel
+cg,108,SCENEDAT.BIN_00000108.TM2_0000.PNG,ha_hug_3,cg/ha_hug_3.webp,pixel
+cg,109,SCENEDAT.BIN_00000109.TM2_0000.PNG,l_si_agreement,cg/l_si_agreement.webp,pixel
+cg,110,SCENEDAT.BIN_00000110.TM2_0000.PNG,l_k_fight,cg/l_k_fight.webp,pixel
+cg,111,SCENEDAT.BIN_00000111.TM2_0000.PNG,l_k_fight_2,cg/l_k_fight_2.webp,pixel
+cg,112,SCENEDAT.BIN_00000112.TM2_0000.PNG,l_k_fight_3,cg/l_k_fight_3.webp,pixel
+cg,113,SCENEDAT.BIN_00000113.TM2_0000.PNG,l_k_fight_4,cg/l_k_fight_4.webp,pixel
+cg,114,SCENEDAT.BIN_00000114.TM2_0000.PNG,l_si_sleep,cg/l_si_sleep.webp,pixel
+cg,115,SCENEDAT.BIN_00000115.TM2_0000.PNG,s_bedding,cg/s_bedding.webp,pixel
+cg,116,SCENEDAT.BIN_00000116.TM2_0000.PNG,s_bedding_2,cg/s_bedding_2.webp,pixel
+cg,117,SCENEDAT.BIN_00000117.TM2_0000.PNG,k_hug_2,cg/k_hug_2.webp,pixel
+cg,118,SCENEDAT.BIN_00000118.TM2_0000.PNG,k_hug,cg/k_hug.webp,pixel
+cg,119,SCENEDAT.BIN_00000119.TM2_0000.PNG,k_hug_3,cg/k_hug_3.webp,pixel
+cg,120,SCENEDAT.BIN_00000120.TM2_0000.PNG,l_seat,cg/l_seat.webp,pixel
+cg,121,SCENEDAT.BIN_00000121.TM2_0000.PNG,l_seat_2,cg/l_seat_2.webp,pixel
+cg,122,SCENEDAT.BIN_00000122.TM2_0000.PNG,l_seat_3,cg/l_seat_3.webp,pixel
+cg,123,SCENEDAT.BIN_00000123.TM2_0000.PNG,l_seat_4,cg/l_seat_4.webp,pixel
+cg,124,SCENEDAT.BIN_00000124.TM2_0000.PNG,si_confused,cg/si_confused.webp,pixel
+cg,125,SCENEDAT.BIN_00000125.TM2_0000.PNG,si_confused_2,cg/si_confused_2.webp,pixel
+cg,126,SCENEDAT.BIN_00000126.TM2_0000.PNG,s_ha_lie,cg/s_ha_lie.webp,pixel
+cg,127,SCENEDAT.BIN_00000127.TM2_0000.PNG,s_ha_lie_2,cg/s_ha_lie_2.webp,pixel
+cg,128,SCENEDAT.BIN_00000128.TM2_0000.PNG,s_ha_lie_3,cg/s_ha_lie_3.webp,pixel
+cg,129,SCENEDAT.BIN_00000129.TM2_0000.PNG,l_s_sylphid,cg/l_s_sylphid.webp,pixel
+cg,130,SCENEDAT.BIN_00000130.TM2_0000.PNG,l_s_sylphid_2,cg/l_s_sylphid_2.webp,pixel
+cg,131,SCENEDAT.BIN_00000131.TM2_0000.PNG,cat,cg/cat.webp,pixel
+cg,132,SCENEDAT.BIN_00000132.TM2_0000.PNG,cat_2,cg/cat_2.webp,pixel
+cg,133,SCENEDAT.BIN_00000133.TM2_0000.PNG,mouse,cg/mouse.webp,pixel
+cg,134,SCENEDAT.BIN_00000134.TM2_0000.PNG,mouse_2,cg/mouse_2.webp,pixel
+cg,135,SCENEDAT.BIN_00000135.TM2_0000.PNG,h_palace,cg/h_palace.webp,pixel
+cg,136,SCENEDAT.BIN_00000136.TM2_0000.PNG,l_cast_3,cg/l_cast_3.webp,pixel
+cg,137,SCENEDAT.BIN_00000137.TM2_0000.PNG,ha_school,cg/ha_school.webp,pixel
+cg,138,SCENEDAT.BIN_00000138.TM2_0000.PNG,ha_school_2,cg/ha_school_2.webp,pixel
+cg,139,SCENEDAT.BIN_00000139.TM2_0000.PNG,cat_ak,cg/cat_ak.webp,pixel
+cg,140,SCENEDAT.BIN_00000140.TM2_0000.PNG,l_cast,cg/l_cast.webp,pixel
+cg,141,SCENEDAT.BIN_00000141.TM2_0000.PNG,l_cast_2,cg/l_cast_2.webp,pixel
+cg,142,SCENEDAT.BIN_00000142.TM2_0000.PNG,l_dress,cg/l_dress.webp,pixel
+cg,143,SCENEDAT.BIN_00000143.TM2_0000.PNG,si_dress,cg/si_dress.webp,pixel
+cg,144,SCENEDAT.BIN_00000144.TM2_0000.PNG,t_dress,cg/t_dress.webp,pixel
+cg,145,SCENEDAT.BIN_00000145.TM2_0000.PNG,k_dress,cg/k_dress.webp,pixel
+cg,146,SCENEDAT.BIN_00000146.TM2_0000.PNG,h_dress,cg/h_dress.webp,pixel
+cg,147,SCENEDAT.BIN_00000147.TM2_0000.PNG,ha_dress,cg/ha_dress.webp,pixel
+cg,148,SCENEDAT.BIN_00000148.TM2_0000.PNG,l_s_forest,cg/l_s_forest.webp,pixel
+cg,149,SCENEDAT.BIN_00000149.TM2_0000.PNG,l_s_forest_s_speak,cg/l_s_forest_s_speak.webp,pixel
+cg,150,SCENEDAT.BIN_00000150.TM2_0000.PNG,l_s_forest_l_speak,cg/l_s_forest_l_speak.webp,pixel
+cg,151,SCENEDAT.BIN_00000151.TM2_0000.PNG,l_s_forest_l_s_speak,cg/l_s_forest_l_s_speak.webp,pixel
+cg,152,SCENEDAT.BIN_00000152.TM2_0000.PNG,l_forest,cg/l_forest.webp,pixel
+cg,153,SCENEDAT.BIN_00000153.TM2_0000.PNG,butterbrot,cg/butterbrot.webp,pixel
+cg,154,SCENEDAT.BIN_00000154.TM2_0000.PNG,ha_sick_5,cg/ha_sick_5.webp,pixel
+cg,155,SCENEDAT.BIN_00000155.TM2_0000.PNG,ha_sick_3,cg/ha_sick_3.webp,pixel
+cg,156,SCENEDAT.BIN_00000156.TM2_0000.PNG,ha_sick_4,cg/ha_sick_4.webp,pixel
+cg,157,SCENEDAT.BIN_00000157.TM2_0000.PNG,ha_sick_2,cg/ha_sick_2.webp,pixel
+cg,158,SCENEDAT.BIN_00000158.TM2_0000.PNG,ha_sick,cg/ha_sick.webp,pixel
+cg,159,SCENEDAT.BIN_00000159.TM2_0000.PNG,zero,cg/zero.webp,pixel
+cg,160,SCENEDAT.BIN_00000160.TM2_0000.PNG,zero_2,cg/zero_2.webp,pixel
+cg,161,SCENEDAT.BIN_00000161.TM2_0000.PNG,l_stepon_s,cg/l_stepon_s.webp,pixel
+cg,162,SCENEDAT.BIN_00000162.TM2_0000.PNG,l_stepon_s_2,cg/l_stepon_s_2.webp,pixel
+cg,163,SCENEDAT.BIN_00000163.TM2_0000.PNG,l_stepon_s_3,cg/l_stepon_s_3.webp,pixel
+cg,164,SCENEDAT.BIN_00000164.TM2_0000.PNG,l_stepon_s_4,cg/l_stepon_s_4.webp,pixel
+cg,165,SCENEDAT.BIN_00000165.TM2_0000.PNG,s_dog,cg/s_dog.webp,pixel
+cg,166,SCENEDAT.BIN_00000166.TM2_0000.PNG,s_dog_2,cg/s_dog_2.webp,pixel
+cg,167,SCENEDAT.BIN_00000167.TM2_0000.PNG,s_dog_3,cg/s_dog_3.webp,pixel
+cg,168,SCENEDAT.BIN_00000168.TM2_0000.PNG,s_tied,cg/s_tied.webp,pixel
+cg,169,SCENEDAT.BIN_00000169.TM2_0000.PNG,s_tied_2,cg/s_tied_2.webp,pixel
+cg,170,SCENEDAT.BIN_00000170.TM2_0000.PNG,l_door,cg/l_door.webp,pixel
+cg,171,SCENEDAT.BIN_00000171.TM2_0000.PNG,l_door_2,cg/l_door_2.webp,pixel
+cg,172,SCENEDAT.BIN_00000172.TM2_0000.PNG,l_door_3,cg/l_door_3.webp,pixel
+cg,173,SCENEDAT.BIN_00000173.TM2_0000.PNG,s_dress,cg/s_dress.webp,pixel
+cg,174,SCENEDAT.BIN_00000174.TM2_0000.PNG,s_dress_2,cg/s_dress_2.webp,pixel
+cg,175,SCENEDAT.BIN_00000175.TM2_0000.PNG,s_dress_3,cg/s_dress_3.webp,pixel
+cg,176,SCENEDAT.BIN_00000176.TM2_0000.PNG,l_whip,cg/l_whip.webp,pixel
+cg,177,SCENEDAT.BIN_00000177.TM2_0000.PNG,l_whip_2,cg/l_whip_2.webp,pixel
+cg,178,SCENEDAT.BIN_00000178.TM2_0000.PNG,l_whip_3,cg/l_whip_3.webp,pixel
+cg,179,SCENEDAT.BIN_00000179.TM2_0000.PNG,l_feed,cg/l_feed.webp,pixel
+cg,180,SCENEDAT.BIN_00000180.TM2_0000.PNG,l_feed_2,cg/l_feed_2.webp,pixel
+cg,181,SCENEDAT.BIN_00000181.TM2_0000.PNG,l_feed_3,cg/l_feed_3.webp,pixel
+cg,182,SCENEDAT.BIN_00000182.TM2_0000.PNG,l_ear,cg/l_ear.webp,pixel
+cg,183,SCENEDAT.BIN_00000183.TM2_0000.PNG,l_ear_2,cg/l_ear_2.webp,pixel
+cg,184,SCENEDAT.BIN_00000184.TM2_0000.PNG,l_ear_3,cg/l_ear_3.webp,pixel
+cg,185,SCENEDAT.BIN_00000185.TM2_0000.PNG,l_s_sleep,cg/l_s_sleep.webp,pixel
+cg,186,SCENEDAT.BIN_00000186.TM2_0000.PNG,l_s_sleep_2,cg/l_s_sleep_2.webp,pixel
+cg,187,SCENEDAT.BIN_00000187.TM2_0000.PNG,l_swimsuit,cg/l_swimsuit.webp,pixel
+cg,188,SCENEDAT.BIN_00000188.TM2_0000.PNG,l_swimsuit_2,cg/l_swimsuit_2.webp,pixel
+cg,189,SCENEDAT.BIN_00000189.TM2_0000.PNG,l_swimsuit_3,cg/l_swimsuit_3.webp,pixel
+cg,190,SCENEDAT.BIN_00000190.TM2_0000.PNG,s_l_lie,cg/s_l_lie.webp,pixel
+cg,191,SCENEDAT.BIN_00000191.TM2_0000.PNG,s_l_lie_2,cg/s_l_lie_2.webp,pixel
+cg,192,SCENEDAT.BIN_00000192.TM2_0000.PNG,s_l_lie_3,cg/s_l_lie_3.webp,pixel
+cg,193,SCENEDAT.BIN_00000193.TM2_0000.PNG,l_s_stick,cg/l_s_stick.webp,pixel
+cg,194,SCENEDAT.BIN_00000194.TM2_0000.PNG,l_s_stick_2,cg/l_s_stick_2.webp,pixel
+cg,195,SCENEDAT.BIN_00000195.TM2_0000.PNG,l_s_stick_3,cg/l_s_stick_3.webp,pixel
+cg,196,SCENEDAT.BIN_00000196.TM2_0000.PNG,l_s_stick_4,cg/l_s_stick_4.webp,pixel
+cg,197,SCENEDAT.BIN_00000197.TM2_0000.PNG,l_sick,cg/l_sick.webp,pixel
+cg,198,SCENEDAT.BIN_00000198.TM2_0000.PNG,l_sick_2,cg/l_sick_2.webp,pixel
+cg,199,SCENEDAT.BIN_00000199.TM2_0000.PNG,l_sick_3,cg/l_sick_3.webp,pixel
+cg,200,SCENEDAT.BIN_00000200.TM2_0000.PNG,l_sick_4,cg/l_sick_4.webp,pixel
+cg,201,SCENEDAT.BIN_00000201.TM2_0000.PNG,l_read,cg/l_read.webp,pixel
+cg,202,SCENEDAT.BIN_00000202.TM2_0000.PNG,l_read_2,cg/l_read_2.webp,pixel
+cg,203,SCENEDAT.BIN_00000203.TM2_0000.PNG,l_read_3,cg/l_read_3.webp,pixel
+cg,204,SCENEDAT.BIN_00000204.TM2_0000.PNG,l_dress_sit,cg/l_dress_sit.webp,pixel
+cg,205,SCENEDAT.BIN_00000205.TM2_0000.PNG,l_dress_sit_2,cg/l_dress_sit_2.webp,pixel
+cg,206,SCENEDAT.BIN_00000206.TM2_0000.PNG,h_l_audience,cg/h_l_audience.webp,pixel
+cg,207,SCENEDAT.BIN_00000207.TM2_0000.PNG,h_l_audience_2,cg/h_l_audience_2.webp,pixel
+cg,208,SCENEDAT.BIN_00000208.TM2_0000.PNG,l_milk,cg/l_milk.webp,pixel
+cg,209,SCENEDAT.BIN_00000209.TM2_0000.PNG,l_milk_2,cg/l_milk_2.webp,pixel
+cg,210,SCENEDAT.BIN_00000210.TM2_0000.PNG,l_milk_3,cg/l_milk_3.webp,pixel
+cg,211,SCENEDAT.BIN_00000211.TM2_0000.PNG,l_hug_s,cg/l_hug_s.webp,pixel
+cg,212,SCENEDAT.BIN_00000212.TM2_0000.PNG,l_kiss,cg/l_kiss.webp,pixel
+cg,213,SCENEDAT.BIN_00000213.TM2_0000.PNG,ready_to_blow,cg/ready_to_blow.webp,pixel
+cg,214,SCENEDAT.BIN_00000214.TM2_0000.PNG,ready_to_blow_2,cg/ready_to_blow_2.webp,pixel
+cg,215,SCENEDAT.BIN_00000215.TM2_0000.PNG,si_wakeup,cg/si_wakeup.webp,pixel
+cg,216,SCENEDAT.BIN_00000216.TM2_0000.PNG,si_wakeup_2,cg/si_wakeup_2.webp,pixel
+cg,217,SCENEDAT.BIN_00000217.TM2_0000.PNG,si_bag,cg/si_bag.webp,pixel
+cg,218,SCENEDAT.BIN_00000218.TM2_0000.PNG,si_bag_2,cg/si_bag_2.webp,pixel
+cg,219,SCENEDAT.BIN_00000219.TM2_0000.PNG,si_knit,cg/si_knit.webp,pixel
+cg,220,SCENEDAT.BIN_00000220.TM2_0000.PNG,si_knit_2,cg/si_knit_2.webp,pixel
+cg,221,SCENEDAT.BIN_00000221.TM2_0000.PNG,si_watch,cg/si_watch.webp,pixel
+cg,222,SCENEDAT.BIN_00000222.TM2_0000.PNG,si_watch_2,cg/si_watch_2.webp,pixel
+cg,223,SCENEDAT.BIN_00000223.TM2_0000.PNG,si_cook,cg/si_cook.webp,pixel
+cg,224,SCENEDAT.BIN_00000224.TM2_0000.PNG,si_amulet,cg/si_amulet.webp,pixel
+cg,225,SCENEDAT.BIN_00000225.TM2_0000.PNG,si_amulet_2,cg/si_amulet_2.webp,pixel
+cg,226,SCENEDAT.BIN_00000226.TM2_0000.PNG,si_kiss,cg/si_kiss.webp,pixel
+cg,227,SCENEDAT.BIN_00000227.TM2_0000.PNG,si_zero,cg/si_zero.webp,pixel
+cg,228,SCENEDAT.BIN_00000228.TM2_0000.PNG,t_library_read,cg/t_library_read.webp,pixel
+cg,229,SCENEDAT.BIN_00000229.TM2_0000.PNG,t_library_read_2,cg/t_library_read_2.webp,pixel
+cg,230,SCENEDAT.BIN_00000230.TM2_0000.PNG,t_library_read_4,cg/t_library_read_4.webp,pixel
+cg,231,SCENEDAT.BIN_00000231.TM2_0000.PNG,t_library_read_3,cg/t_library_read_3.webp,pixel
+cg,232,SCENEDAT.BIN_00000232.TM2_0000.PNG,t_massage,cg/t_massage.webp,pixel
+cg,233,SCENEDAT.BIN_00000233.TM2_0000.PNG,t_massage_2,cg/t_massage_2.webp,pixel
+cg,234,SCENEDAT.BIN_00000234.TM2_0000.PNG,t_massage_3,cg/t_massage_3.webp,pixel
+cg,235,SCENEDAT.BIN_00000235.TM2_0000.PNG,,,source-only
+cg,236,SCENEDAT.BIN_00000236.TM2_0000.PNG,t_sylphid,cg/t_sylphid.webp,pixel
+cg,237,SCENEDAT.BIN_00000237.TM2_0000.PNG,t_sylphid_2,cg/t_sylphid_2.webp,pixel
+cg,238,SCENEDAT.BIN_00000238.TM2_0000.PNG,t_promise,cg/t_promise.webp,pixel
+cg,239,SCENEDAT.BIN_00000239.TM2_0000.PNG,t_promise_2,cg/t_promise_2.webp,pixel
+cg,240,SCENEDAT.BIN_00000240.TM2_0000.PNG,t_sick,cg/t_sick.webp,pixel
+cg,241,SCENEDAT.BIN_00000241.TM2_0000.PNG,t_sick_2,cg/t_sick_2.webp,pixel
+cg,242,SCENEDAT.BIN_00000242.TM2_0000.PNG,t_sick_3,cg/t_sick_3.webp,pixel
+cg,243,SCENEDAT.BIN_00000243.TM2_0000.PNG,t_sick_4,cg/t_sick_4.webp,pixel
+cg,244,SCENEDAT.BIN_00000244.TM2_0000.PNG,t_s_up,cg/t_s_up.webp,pixel
+cg,245,SCENEDAT.BIN_00000245.TM2_0000.PNG,t_kiss,cg/t_kiss.webp,pixel
+cg,246,SCENEDAT.BIN_00000246.TM2_0000.PNG,k_t,cg/k_t.webp,pixel
+cg,247,SCENEDAT.BIN_00000247.TM2_0000.PNG,k_swim,cg/k_swim.webp,pixel
+cg,248,SCENEDAT.BIN_00000248.TM2_0000.PNG,s_k_fight,cg/s_k_fight.webp,pixel
+cg,249,SCENEDAT.BIN_00000249.TM2_0000.PNG,k_lie,cg/k_lie.webp,pixel
+cg,250,SCENEDAT.BIN_00000250.TM2_0000.PNG,k_magic,cg/k_magic.webp,pixel
+cg,251,SCENEDAT.BIN_00000251.TM2_0000.PNG,k_wounded,cg/k_wounded.webp,pixel
+cg,252,SCENEDAT.BIN_00000252.TM2_0000.PNG,k_cute,cg/k_cute.webp,pixel
+cg,253,SCENEDAT.BIN_00000253.TM2_0000.PNG,k_cute_2,cg/k_cute_2.webp,pixel
+cg,254,SCENEDAT.BIN_00000254.TM2_0000.PNG,k_knee,cg/k_knee.webp,pixel
+cg,255,SCENEDAT.BIN_00000255.TM2_0000.PNG,k_cute_3,cg/k_cute_3.webp,pixel
+cg,256,SCENEDAT.BIN_00000256.TM2_0000.PNG,h_w,cg/h_w.webp,pixel
+cg,257,SCENEDAT.BIN_00000257.TM2_0000.PNG,h_hug_s,cg/h_hug_s.webp,pixel
+cg,258,SCENEDAT.BIN_00000258.TM2_0000.PNG,h_hug_s_2,cg/h_hug_s_2.webp,pixel
+cg,259,SCENEDAT.BIN_00000259.TM2_0000.PNG,s_h_lie,cg/s_h_lie.webp,pixel
+cg,260,SCENEDAT.BIN_00000260.TM2_0000.PNG,h_table,cg/h_table.webp,pixel
+cg,261,SCENEDAT.BIN_00000261.TM2_0000.PNG,h_table_2,cg/h_table_2.webp,pixel
+cg,262,SCENEDAT.BIN_00000262.TM2_0000.PNG,h_ring,cg/h_ring.webp,pixel
+cg,263,SCENEDAT.BIN_00000263.TM2_0000.PNG,h_ring_2,cg/h_ring_2.webp,pixel
+cg,264,SCENEDAT.BIN_00000264.TM2_0000.PNG,h_w_2,cg/h_w_2.webp,pixel
+cg,265,SCENEDAT.BIN_00000265.TM2_0000.PNG,h_bed,cg/h_bed.webp,pixel
+cg,266,SCENEDAT.BIN_00000266.TM2_0000.PNG,h_bed_2,cg/h_bed_2.webp,pixel
+cg,267,SCENEDAT.BIN_00000267.TM2_0000.PNG,h_kiss,cg/h_kiss.webp,pixel
+cg,268,SCENEDAT.BIN_00000268.TM2_0000.PNG,h_kiss_2,cg/h_kiss_2.webp,pixel
+cg,269,SCENEDAT.BIN_00000269.TM2_0000.PNG,s_ha_book,cg/s_ha_book.webp,pixel
+cg,270,SCENEDAT.BIN_00000270.TM2_0000.PNG,ha_zero,cg/ha_zero.webp,pixel
+cg,271,SCENEDAT.BIN_00000271.TM2_0000.PNG,ha_naked,cg/ha_naked.webp,pixel
+cg,272,SCENEDAT.BIN_00000272.TM2_0000.PNG,ha_crying,cg/ha_crying.webp,pixel
+cg,273,SCENEDAT.BIN_00000273.TM2_0000.PNG,h_moon,cg/h_moon.webp,pixel
+cg,274,SCENEDAT.BIN_00000274.TM2_0000.PNG,ha_writing,cg/ha_writing.webp,pixel
+cg,275,SCENEDAT.BIN_00000275.TM2_0000.PNG,ha_writing_2,cg/ha_writing_2.webp,pixel
+cg,276,SCENEDAT.BIN_00000276.TM2_0000.PNG,ha_kiss,cg/ha_kiss.webp,pixel
+cg,277,SCENEDAT.BIN_00000277.TM2_0000.PNG,si_earth,cg/si_earth.webp,pixel
+cg,278,SCENEDAT.BIN_00000278.TM2_0000.PNG,l_hug,cg/l_hug.webp,pixel
+cg,279,SCENEDAT.BIN_00000279.TM2_0000.PNG,l_hug_2,cg/l_hug_2.webp,pixel
+cg,280,SCENEDAT.BIN_00000280.TM2_0000.PNG,l_swimsuit_sit,cg/l_swimsuit_sit.webp,pixel
+cg,281,SCENEDAT.BIN_00000281.TM2_0000.PNG,l_swimsuit_sit_2,cg/l_swimsuit_sit_2.webp,pixel
+cg,282,SCENEDAT.BIN_00000282.TM2_0000.PNG,si_hug,cg/si_hug.webp,pixel
+cg,283,SCENEDAT.BIN_00000283.TM2_0000.PNG,si_sailor,cg/si_sailor.webp,pixel
+cg,284,SCENEDAT.BIN_00000284.TM2_0000.PNG,si_sailor_2,cg/si_sailor_2.webp,pixel
+cg,285,SCENEDAT.BIN_00000285.TM2_0000.PNG,s_t_classroom,cg/s_t_classroom.webp,pixel
+cg,286,SCENEDAT.BIN_00000286.TM2_0000.PNG,s_t_classroom_2,cg/s_t_classroom_2.webp,pixel
+cg,287,SCENEDAT.BIN_00000287.TM2_0000.PNG,t_cook,cg/t_cook.webp,pixel
+cg,288,SCENEDAT.BIN_00000288.TM2_0000.PNG,t_cook_2,cg/t_cook_2.webp,pixel
+cg,289,SCENEDAT.BIN_00000289.TM2_0000.PNG,t_cook_3,cg/t_cook_3.webp,pixel
+cg,290,SCENEDAT.BIN_00000290.TM2_0000.PNG,s_k_fireworks,cg/s_k_fireworks.webp,pixel
+cg,291,SCENEDAT.BIN_00000291.TM2_0000.PNG,s_k_lie,cg/s_k_lie.webp,pixel
+cg,292,SCENEDAT.BIN_00000292.TM2_0000.PNG,s_k_lie_2,cg/s_k_lie_2.webp,pixel
+cg,293,SCENEDAT.BIN_00000293.TM2_0000.PNG,h_kiss_3,cg/h_kiss_3.webp,pixel
+cg,294,SCENEDAT.BIN_00000294.TM2_0000.PNG,h_seat,cg/h_seat.webp,pixel
+cg,295,SCENEDAT.BIN_00000295.TM2_0000.PNG,h_seat_2,cg/h_seat_2.webp,pixel
+cg,296,SCENEDAT.BIN_00000296.TM2_0000.PNG,h_seat_3,cg/h_seat_3.webp,pixel
+cg,297,SCENEDAT.BIN_00000297.TM2_0000.PNG,ha_hug_s,cg/ha_hug_s.webp,pixel
+cg,298,SCENEDAT.BIN_00000298.TM2_0000.PNG,ha_hug_s_2,cg/ha_hug_s_2.webp,pixel
+cg,299,SCENEDAT.BIN_00000299.TM2_0000.PNG,ha_hug_s_3,cg/ha_hug_s_3.webp,pixel
+cg,273,SCENEDAT.BIN_00000273.TM2_0000.PNG,ha_moon,cg/ha_moon.webp,alias
+chara,302,SCENEDAT.BIN_00000302.TM2_0000.PNG,l 1,chara/grok/l 1.webp,pose+expression
+chara,304,SCENEDAT.BIN_00000304.TM2_0000.PNG,l 1 happy,chara/grok/l 1 happy.webp,pose+expression
+chara,306,SCENEDAT.BIN_00000306.TM2_0000.PNG,l 1 angry,chara/grok/l 1 angry.webp,pose+expression
+chara,308,SCENEDAT.BIN_00000308.TM2_0000.PNG,l 1 sad,chara/grok/l 1 sad.webp,pose+expression
+chara,310,SCENEDAT.BIN_00000310.TM2_0000.PNG,l 1 shy,chara/grok/l 1 shy.webp,pose+expression
+chara,313,SCENEDAT.BIN_00000313.TM2_0000.PNG,l 6,chara/grok/l 6.webp,pose+expression
+chara,315,SCENEDAT.BIN_00000315.TM2_0000.PNG,l 6 happy,chara/grok/l 6 happy.webp,pose+expression
+chara,317,SCENEDAT.BIN_00000317.TM2_0000.PNG,l 6 angry,chara/grok/l 6 angry.webp,pose+expression
+chara,319,SCENEDAT.BIN_00000319.TM2_0000.PNG,l 6 sad,chara/grok/l 6 sad.webp,pose+expression
+chara,321,SCENEDAT.BIN_00000321.TM2_0000.PNG,l 6 shy,chara/grok/l 6 shy.webp,pose+expression
+chara,324,SCENEDAT.BIN_00000324.TM2_0000.PNG,l 4,chara/grok/l 4.webp,pose+expression
+chara,326,SCENEDAT.BIN_00000326.TM2_0000.PNG,l 4 happy,chara/grok/l 4 happy.webp,pose+expression
+chara,328,SCENEDAT.BIN_00000328.TM2_0000.PNG,l 4 angry,chara/grok/l 4 angry.webp,pose+expression
+chara,330,SCENEDAT.BIN_00000330.TM2_0000.PNG,l 4 sad,chara/grok/l 4 sad.webp,pose+expression
+chara,332,SCENEDAT.BIN_00000332.TM2_0000.PNG,l 4 shy,chara/grok/l 4 shy.webp,pose+expression
+chara,335,SCENEDAT.BIN_00000335.TM2_0000.PNG,l 3,chara/grok/l 3.webp,pose+expression
+chara,337,SCENEDAT.BIN_00000337.TM2_0000.PNG,l 3 happy,chara/grok/l 3 happy.webp,pose+expression
+chara,339,SCENEDAT.BIN_00000339.TM2_0000.PNG,l 3 angry,chara/grok/l 3 angry.webp,pose+expression
+chara,341,SCENEDAT.BIN_00000341.TM2_0000.PNG,l 3 sad,chara/grok/l 3 sad.webp,pose+expression
+chara,343,SCENEDAT.BIN_00000343.TM2_0000.PNG,l 3 shy,chara/grok/l 3 shy.webp,pose+expression
+chara,346,SCENEDAT.BIN_00000346.TM2_0000.PNG,,,source-only
+chara,348,SCENEDAT.BIN_00000348.TM2_0000.PNG,,,source-only
+chara,350,SCENEDAT.BIN_00000350.TM2_0000.PNG,,,source-only
+chara,352,SCENEDAT.BIN_00000352.TM2_0000.PNG,,,source-only
+chara,354,SCENEDAT.BIN_00000354.TM2_0000.PNG,,,source-only
+chara,357,SCENEDAT.BIN_00000357.TM2_0000.PNG,,,source-only
+chara,359,SCENEDAT.BIN_00000359.TM2_0000.PNG,,,source-only
+chara,361,SCENEDAT.BIN_00000361.TM2_0000.PNG,,,source-only
+chara,363,SCENEDAT.BIN_00000363.TM2_0000.PNG,l 7 sad,chara/RealESRGAN_x4plus/l 7 sad.webp,pose+expression
+chara,365,SCENEDAT.BIN_00000365.TM2_0000.PNG,l 7 shy,chara/RealESRGAN_x4plus/l 7 shy.webp,pose+expression
+chara,368,SCENEDAT.BIN_00000368.TM2_0000.PNG,l 2,chara/grok/l 2.webp,pose+expression
+chara,370,SCENEDAT.BIN_00000370.TM2_0000.PNG,l 2 happy,chara/grok/l 2 happy.webp,pose+expression
+chara,372,SCENEDAT.BIN_00000372.TM2_0000.PNG,l 2 angry,chara/grok/l 2 angry.webp,pose+expression
+chara,374,SCENEDAT.BIN_00000374.TM2_0000.PNG,l 2 sad,chara/grok/l 2 sad.webp,pose+expression
+chara,376,SCENEDAT.BIN_00000376.TM2_0000.PNG,l 2 shy,chara/grok/l 2 shy.webp,pose+expression
+chara,379,SCENEDAT.BIN_00000379.TM2_0000.PNG,l 8,chara/RealESRGAN_x4plus/l 8.webp,pose+expression
+chara,381,SCENEDAT.BIN_00000381.TM2_0000.PNG,l 8 happy,chara/RealESRGAN_x4plus/l 8 happy.webp,pose+expression
+chara,383,SCENEDAT.BIN_00000383.TM2_0000.PNG,l 8 angry,chara/RealESRGAN_x4plus/l 8 angry.webp,pose+expression
+chara,385,SCENEDAT.BIN_00000385.TM2_0000.PNG,l 8 sad,chara/RealESRGAN_x4plus/l 8 sad.webp,pose+expression
+chara,387,SCENEDAT.BIN_00000387.TM2_0000.PNG,l 8 shy,chara/RealESRGAN_x4plus/l 8 shy.webp,pose+expression
+chara,390,SCENEDAT.BIN_00000390.TM2_0000.PNG,s 1,chara/manual/s 1.webp,pose+expression
+chara,392,SCENEDAT.BIN_00000392.TM2_0000.PNG,s 1 happy,chara/manual/s 1 happy.webp,pose+expression
+chara,396,SCENEDAT.BIN_00000396.TM2_0000.PNG,s 1 sad,chara/manual/s 1 sad.webp,pose+expression
+chara,401,SCENEDAT.BIN_00000401.TM2_0000.PNG,s 2,chara/RealESRGAN_x4plus/s 2.webp,pose+expression
+chara,403,SCENEDAT.BIN_00000403.TM2_0000.PNG,s 2 happy,chara/RealESRGAN_x4plus/s 2 happy.webp,pose+expression
+chara,405,SCENEDAT.BIN_00000405.TM2_0000.PNG,s 2 angry,chara/grok/s 2 angry.webp,pose+expression
+chara,407,SCENEDAT.BIN_00000407.TM2_0000.PNG,s 2 sad,chara/grok/s 2 sad.webp,pose+expression
+chara,409,SCENEDAT.BIN_00000409.TM2_0000.PNG,s 2 shy,chara/grok/s 2 shy.webp,pose+expression
+chara,412,SCENEDAT.BIN_00000412.TM2_0000.PNG,s 5,chara/manual/s 5.webp,pose+expression
+chara,416,SCENEDAT.BIN_00000416.TM2_0000.PNG,s 5 angry,chara/manual/s 5 angry.webp,pose+expression
+chara,420,SCENEDAT.BIN_00000420.TM2_0000.PNG,s 5 shy,chara/manual/s 5 shy.webp,pose+expression
+chara,423,SCENEDAT.BIN_00000423.TM2_0000.PNG,s 3,chara/grok/s 3.webp,pose+expression
+chara,425,SCENEDAT.BIN_00000425.TM2_0000.PNG,s 3 happy,chara/grok/s 3 happy.webp,pose+expression
+chara,427,SCENEDAT.BIN_00000427.TM2_0000.PNG,s 3 angry,chara/grok/s 3 angry.webp,pose+expression
+chara,429,SCENEDAT.BIN_00000429.TM2_0000.PNG,s 3 sad,chara/grok/s 3 sad.webp,pose+expression
+chara,431,SCENEDAT.BIN_00000431.TM2_0000.PNG,s 3 shy,chara/grok/s 3 shy.webp,pose+expression
+chara,434,SCENEDAT.BIN_00000434.TM2_0000.PNG,s 4,chara/grok/s 4.webp,pose+expression
+chara,436,SCENEDAT.BIN_00000436.TM2_0000.PNG,s 4 happy,chara/grok/s 4 happy.webp,pose+expression
+chara,438,SCENEDAT.BIN_00000438.TM2_0000.PNG,s 4 angry,chara/grok/s 4 angry.webp,pose+expression
+chara,440,SCENEDAT.BIN_00000440.TM2_0000.PNG,s 4 sad,chara/grok/s 4 sad.webp,pose+expression
+chara,442,SCENEDAT.BIN_00000442.TM2_0000.PNG,s 4 shy,chara/grok/s 4 shy.webp,pose+expression
+chara,445,SCENEDAT.BIN_00000445.TM2_0000.PNG,s 6,chara/grok/s 6.webp,pose+expression
+chara,447,SCENEDAT.BIN_00000447.TM2_0000.PNG,s 6 happy,chara/grok/s 6 happy.webp,pose+expression
+chara,449,SCENEDAT.BIN_00000449.TM2_0000.PNG,s 6 angry,chara/grok/s 6 angry.webp,pose+expression
+chara,451,SCENEDAT.BIN_00000451.TM2_0000.PNG,s 6 sad,chara/grok/s 6 sad.webp,pose+expression
+chara,453,SCENEDAT.BIN_00000453.TM2_0000.PNG,s 6 shy,chara/grok/s 6 shy.webp,pose+expression
+chara,456,SCENEDAT.BIN_00000456.TM2_0000.PNG,s 7,chara/RealESRGAN_x4plus/s 7 sad.webp,swapped-normal-sad
+chara,458,SCENEDAT.BIN_00000458.TM2_0000.PNG,s 7 happy,chara/grok/s 7 happy.webp,pose+expression
+chara,460,SCENEDAT.BIN_00000460.TM2_0000.PNG,s 7 angry,chara/grok/s 7 angry.webp,pose+expression
+chara,462,SCENEDAT.BIN_00000462.TM2_0000.PNG,s 7 sad,chara/RealESRGAN_x4plus/s 7.webp,swapped-normal-sad
+chara,464,SCENEDAT.BIN_00000464.TM2_0000.PNG,s 7 shy,chara/RealESRGAN_x4plus/s 7 shy.webp,pose+expression
+chara,467,SCENEDAT.BIN_00000467.TM2_0000.PNG,s 8,chara/RealESRGAN_x4plus/s 8 sad.webp,swapped-normal-sad
+chara,469,SCENEDAT.BIN_00000469.TM2_0000.PNG,s 8 happy,chara/RealESRGAN_x4plus/s 8 happy.webp,pose+expression
+chara,471,SCENEDAT.BIN_00000471.TM2_0000.PNG,s 8 angry,chara/RealESRGAN_x4plus/s 8 angry.webp,pose+expression
+chara,473,SCENEDAT.BIN_00000473.TM2_0000.PNG,s 8 sad,chara/RealESRGAN_x4plus/s 8.webp,swapped-normal-sad
+chara,475,SCENEDAT.BIN_00000475.TM2_0000.PNG,s 8 shy,chara/RealESRGAN_x4plus/s 8 shy.webp,pose+expression
+chara,478,SCENEDAT.BIN_00000478.TM2_0000.PNG,s 9,chara/grok/s 9 sad.webp,swapped-normal-sad
+chara,480,SCENEDAT.BIN_00000480.TM2_0000.PNG,s 9 happy,chara/grok/s 9 happy.webp,pose+expression
+chara,482,SCENEDAT.BIN_00000482.TM2_0000.PNG,s 9 angry,chara/grok/s 9 angry.webp,pose+expression
+chara,484,SCENEDAT.BIN_00000484.TM2_0000.PNG,s 9 sad,chara/grok/s 9.webp,swapped-normal-sad
+chara,486,SCENEDAT.BIN_00000486.TM2_0000.PNG,s 9 shy,chara/grok/s 9 shy.webp,pose+expression
+chara,489,SCENEDAT.BIN_00000489.TM2_0000.PNG,si 1,chara/grok/si 1.webp,pose+expression
+chara,491,SCENEDAT.BIN_00000491.TM2_0000.PNG,si 1 happy,chara/grok/si 1 happy.webp,pose+expression
+chara,493,SCENEDAT.BIN_00000493.TM2_0000.PNG,si 1 angry,chara/grok/si 1 angry.webp,pose+expression
+chara,495,SCENEDAT.BIN_00000495.TM2_0000.PNG,si 1 sad,chara/grok/si 1 sad.webp,pose+expression
+chara,497,SCENEDAT.BIN_00000497.TM2_0000.PNG,si 1 shy,chara/grok/si 1 shy.webp,pose+expression
+chara,500,SCENEDAT.BIN_00000500.TM2_0000.PNG,,,source-only
+chara,502,SCENEDAT.BIN_00000502.TM2_0000.PNG,si 2 happy,chara/grok/si 2 happy.webp,pose+expression
+chara,504,SCENEDAT.BIN_00000504.TM2_0000.PNG,si 2 angry,chara/grok/si 2 angry.webp,pose+expression
+chara,506,SCENEDAT.BIN_00000506.TM2_0000.PNG,si 2 sad,chara/grok/si 2 sad.webp,pose+expression
+chara,508,SCENEDAT.BIN_00000508.TM2_0000.PNG,si 2 shy,chara/grok/si 2 shy.webp,pose+expression
+chara,511,SCENEDAT.BIN_00000511.TM2_0000.PNG,si 3,chara/RealESRGAN_x4plus/si 3.webp,pose+expression
+chara,513,SCENEDAT.BIN_00000513.TM2_0000.PNG,si 3 happy,chara/RealESRGAN_x4plus/si 3 happy.webp,pose+expression
+chara,515,SCENEDAT.BIN_00000515.TM2_0000.PNG,si 3 angry,chara/RealESRGAN_x4plus/si 3 angry.webp,pose+expression
+chara,517,SCENEDAT.BIN_00000517.TM2_0000.PNG,si 3 sad,chara/RealESRGAN_x4plus/si 3 sad.webp,pose+expression
+chara,519,SCENEDAT.BIN_00000519.TM2_0000.PNG,si 3 shy,chara/RealESRGAN_x4plus/si 3 shy.webp,pose+expression
+chara,522,SCENEDAT.BIN_00000522.TM2_0000.PNG,si 4,chara/grok/si 4.webp,pose+expression
+chara,524,SCENEDAT.BIN_00000524.TM2_0000.PNG,si 4 happy,chara/grok/si 4 happy.webp,pose+expression
+chara,526,SCENEDAT.BIN_00000526.TM2_0000.PNG,si 4 angry,chara/RealESRGAN_x4plus/si 4 angry.webp,pose+expression
+chara,528,SCENEDAT.BIN_00000528.TM2_0000.PNG,si 4 sad,chara/RealESRGAN_x4plus/si 4 sad.webp,pose+expression
+chara,530,SCENEDAT.BIN_00000530.TM2_0000.PNG,si 4 shy,chara/grok/si 4 shy.webp,pose+expression
+chara,533,SCENEDAT.BIN_00000533.TM2_0000.PNG,si 5,chara/RealESRGAN_x4plus/si 5.webp,pose+expression
+chara,535,SCENEDAT.BIN_00000535.TM2_0000.PNG,si 5 happy,chara/RealESRGAN_x4plus/si 5 happy.webp,pose+expression
+chara,537,SCENEDAT.BIN_00000537.TM2_0000.PNG,si 5 angry,chara/RealESRGAN_x4plus/si 5 angry.webp,pose+expression
+chara,539,SCENEDAT.BIN_00000539.TM2_0000.PNG,si 5 sad,chara/RealESRGAN_x4plus/si 5 sad.webp,pose+expression
+chara,541,SCENEDAT.BIN_00000541.TM2_0000.PNG,si 5 shy,chara/RealESRGAN_x4plus/si 5 shy.webp,pose+expression
+chara,544,SCENEDAT.BIN_00000544.TM2_0000.PNG,si 6,chara/RealESRGAN_x4plus/si 6.webp,pose+expression
+chara,546,SCENEDAT.BIN_00000546.TM2_0000.PNG,si 6 happy,chara/RealESRGAN_x4plus/si 6 happy.webp,pose+expression
+chara,548,SCENEDAT.BIN_00000548.TM2_0000.PNG,si 6 angry,chara/RealESRGAN_x4plus/si 6 angry.webp,pose+expression
+chara,550,SCENEDAT.BIN_00000550.TM2_0000.PNG,si 6 sad,chara/RealESRGAN_x4plus/si 6 sad.webp,pose+expression
+chara,552,SCENEDAT.BIN_00000552.TM2_0000.PNG,si 6 shy,chara/RealESRGAN_x4plus/si 6 shy.webp,pose+expression
+chara,555,SCENEDAT.BIN_00000555.TM2_0000.PNG,g 1,chara/grok/g 1.webp,pose+expression
+chara,557,SCENEDAT.BIN_00000557.TM2_0000.PNG,g 1 happy,chara/grok/g 1 happy.webp,pose+expression
+chara,559,SCENEDAT.BIN_00000559.TM2_0000.PNG,g 1 angry,chara/grok/g 1 angry.webp,pose+expression
+chara,561,SCENEDAT.BIN_00000561.TM2_0000.PNG,g 1 sad,chara/grok/g 1 sad.webp,pose+expression
+chara,563,SCENEDAT.BIN_00000563.TM2_0000.PNG,g 1 shy,chara/grok/g 1 shy.webp,pose+expression
+chara,566,SCENEDAT.BIN_00000566.TM2_0000.PNG,g 2,chara/grok/g 2.webp,pose+expression
+chara,568,SCENEDAT.BIN_00000568.TM2_0000.PNG,g 2 happy,chara/grok/g 2 happy.webp,pose+expression
+chara,570,SCENEDAT.BIN_00000570.TM2_0000.PNG,g 2 angry,chara/RealESRGAN_x4plus/g 2 angry.webp,pose+expression
+chara,572,SCENEDAT.BIN_00000572.TM2_0000.PNG,g 2 sad,chara/RealESRGAN_x4plus/g 2 sad.webp,pose+expression
+chara,574,SCENEDAT.BIN_00000574.TM2_0000.PNG,g 2 shy,chara/grok/g 2 shy.webp,pose+expression
+chara,577,SCENEDAT.BIN_00000577.TM2_0000.PNG,g 3,chara/RealESRGAN_x4plus/g 3.webp,pose+expression
+chara,579,SCENEDAT.BIN_00000579.TM2_0000.PNG,g 3 happy,chara/RealESRGAN_x4plus/g 3 happy.webp,pose+expression
+chara,581,SCENEDAT.BIN_00000581.TM2_0000.PNG,g 3 angry,chara/RealESRGAN_x4plus/g 3 angry.webp,pose+expression
+chara,583,SCENEDAT.BIN_00000583.TM2_0000.PNG,g 3 sad,chara/RealESRGAN_x4plus/g 3 sad.webp,pose+expression
+chara,585,SCENEDAT.BIN_00000585.TM2_0000.PNG,g 3 shy,chara/RealESRGAN_x4plus/g 3 shy.webp,pose+expression
+chara,588,SCENEDAT.BIN_00000588.TM2_0000.PNG,t 1,chara/grok/t 1.webp,pose+expression
+chara,590,SCENEDAT.BIN_00000590.TM2_0000.PNG,t 1 happy,chara/grok/t 1 happy.webp,pose+expression
+chara,592,SCENEDAT.BIN_00000592.TM2_0000.PNG,t 1 angry,chara/grok/t 1 angry.webp,pose+expression
+chara,594,SCENEDAT.BIN_00000594.TM2_0000.PNG,t 1 sad,chara/grok/t 1 sad.webp,pose+expression
+chara,596,SCENEDAT.BIN_00000596.TM2_0000.PNG,t 1 shy,chara/grok/t 1 shy.webp,pose+expression
+chara,599,SCENEDAT.BIN_00000599.TM2_0000.PNG,t 2,chara/RealESRGAN_x4plus/t 2.webp,pose+expression
+chara,601,SCENEDAT.BIN_00000601.TM2_0000.PNG,t 2 happy,chara/RealESRGAN_x4plus/t 2 happy.webp,pose+expression
+chara,603,SCENEDAT.BIN_00000603.TM2_0000.PNG,t 2 angry,chara/RealESRGAN_x4plus/t 2 angry.webp,pose+expression
+chara,605,SCENEDAT.BIN_00000605.TM2_0000.PNG,t 2 sad,chara/RealESRGAN_x4plus/t 2 sad.webp,pose+expression
+chara,607,SCENEDAT.BIN_00000607.TM2_0000.PNG,t 2 shy,chara/RealESRGAN_x4plus/t 2 shy.webp,pose+expression
+chara,610,SCENEDAT.BIN_00000610.TM2_0000.PNG,t 3,chara/grok/t 3.webp,pose+expression
+chara,612,SCENEDAT.BIN_00000612.TM2_0000.PNG,t 3 happy,chara/grok/t 3 happy.webp,pose+expression
+chara,614,SCENEDAT.BIN_00000614.TM2_0000.PNG,t 3 angry,chara/grok/t 3 angry.webp,pose+expression
+chara,616,SCENEDAT.BIN_00000616.TM2_0000.PNG,t 3 sad,chara/RealESRGAN_x4plus/t 3 sad.webp,pose+expression
+chara,618,SCENEDAT.BIN_00000618.TM2_0000.PNG,t 3 shy,chara/RealESRGAN_x4plus/t 3 shy.webp,pose+expression
+chara,621,SCENEDAT.BIN_00000621.TM2_0000.PNG,t 4,chara/grok/t 4.webp,pose+expression
+chara,623,SCENEDAT.BIN_00000623.TM2_0000.PNG,t 4 happy,chara/grok/t 4 happy.webp,pose+expression
+chara,625,SCENEDAT.BIN_00000625.TM2_0000.PNG,t 4 angry,chara/grok/t 4 angry.webp,pose+expression
+chara,627,SCENEDAT.BIN_00000627.TM2_0000.PNG,t 4 sad,chara/grok/t 4 sad.webp,pose+expression
+chara,629,SCENEDAT.BIN_00000629.TM2_0000.PNG,,,source-only
+chara,632,SCENEDAT.BIN_00000632.TM2_0000.PNG,t 5,chara/RealESRGAN_x4plus/t 5.webp,pose+expression
+chara,634,SCENEDAT.BIN_00000634.TM2_0000.PNG,t 5 happy,chara/RealESRGAN_x4plus/t 5 happy.webp,pose+expression
+chara,636,SCENEDAT.BIN_00000636.TM2_0000.PNG,t 5 angry,chara/RealESRGAN_x4plus/t 5 angry.webp,pose+expression
+chara,638,SCENEDAT.BIN_00000638.TM2_0000.PNG,t 5 sad,chara/RealESRGAN_x4plus/t 5 sad.webp,pose+expression
+chara,640,SCENEDAT.BIN_00000640.TM2_0000.PNG,t 5 shy,chara/RealESRGAN_x4plus/t 5 shy.webp,pose+expression
+chara,643,SCENEDAT.BIN_00000643.TM2_0000.PNG,t 6,chara/RealESRGAN_x4plus/t 6.webp,pose+expression
+chara,645,SCENEDAT.BIN_00000645.TM2_0000.PNG,t 6 happy,chara/RealESRGAN_x4plus/t 6 happy.webp,pose+expression
+chara,647,SCENEDAT.BIN_00000647.TM2_0000.PNG,t 6 angry,chara/RealESRGAN_x4plus/t 6 angry.webp,pose+expression
+chara,649,SCENEDAT.BIN_00000649.TM2_0000.PNG,t 6 sad,chara/RealESRGAN_x4plus/t 6 sad.webp,pose+expression
+chara,651,SCENEDAT.BIN_00000651.TM2_0000.PNG,t 6 shy,chara/RealESRGAN_x4plus/t 6 shy.webp,pose+expression
+chara,654,SCENEDAT.BIN_00000654.TM2_0000.PNG,t 7,chara/RealESRGAN_x4plus/t 7.webp,pose+expression
+chara,656,SCENEDAT.BIN_00000656.TM2_0000.PNG,t 7 happy,chara/RealESRGAN_x4plus/t 7 happy.webp,pose+expression
+chara,658,SCENEDAT.BIN_00000658.TM2_0000.PNG,t 7 angry,chara/RealESRGAN_x4plus/t 7 angry.webp,pose+expression
+chara,660,SCENEDAT.BIN_00000660.TM2_0000.PNG,t 7 sad,chara/RealESRGAN_x4plus/t 7 sad.webp,pose+expression
+chara,662,SCENEDAT.BIN_00000662.TM2_0000.PNG,t 7 shy,chara/RealESRGAN_x4plus/t 7 shy.webp,pose+expression
+chara,665,SCENEDAT.BIN_00000665.TM2_0000.PNG,t 8,chara/RealESRGAN_x4plus/t 8.webp,pose+expression
+chara,667,SCENEDAT.BIN_00000667.TM2_0000.PNG,t 8 happy,chara/RealESRGAN_x4plus/t 8 happy.webp,pose+expression
+chara,669,SCENEDAT.BIN_00000669.TM2_0000.PNG,t 8 angry,chara/RealESRGAN_x4plus/t 8 angry.webp,pose+expression
+chara,671,SCENEDAT.BIN_00000671.TM2_0000.PNG,t 8 sad,chara/RealESRGAN_x4plus/t 8 sad.webp,pose+expression
+chara,673,SCENEDAT.BIN_00000673.TM2_0000.PNG,t 8 shy,chara/RealESRGAN_x4plus/t 8 shy.webp,pose+expression
+chara,676,SCENEDAT.BIN_00000676.TM2_0000.PNG,k 1,chara/grok/k 1.webp,pose+expression
+chara,678,SCENEDAT.BIN_00000678.TM2_0000.PNG,k 1 happy,chara/grok/k 1 happy.webp,pose+expression
+chara,680,SCENEDAT.BIN_00000680.TM2_0000.PNG,k 1 angry,chara/grok/k 1 angry.webp,pose+expression
+chara,682,SCENEDAT.BIN_00000682.TM2_0000.PNG,k 1 sad,chara/grok/k 1 sad.webp,pose+expression
+chara,684,SCENEDAT.BIN_00000684.TM2_0000.PNG,k 1 shy,chara/grok/k 1 shy.webp,pose+expression
+chara,687,SCENEDAT.BIN_00000687.TM2_0000.PNG,k 2,chara/grok/k 2.webp,pose+expression
+chara,689,SCENEDAT.BIN_00000689.TM2_0000.PNG,k 2 happy,chara/RealESRGAN_x4plus/k 2 happy.webp,pose+expression
+chara,691,SCENEDAT.BIN_00000691.TM2_0000.PNG,k 2 angry,chara/RealESRGAN_x4plus/k 2 angry.webp,pose+expression
+chara,693,SCENEDAT.BIN_00000693.TM2_0000.PNG,k 2 sad,chara/RealESRGAN_x4plus/k 2 sad.webp,pose+expression
+chara,695,SCENEDAT.BIN_00000695.TM2_0000.PNG,k 2 shy,chara/grok/k 2 shy.webp,pose+expression
+chara,698,SCENEDAT.BIN_00000698.TM2_0000.PNG,k 3,chara/RealESRGAN_x4plus/k 3.webp,pose+expression
+chara,700,SCENEDAT.BIN_00000700.TM2_0000.PNG,k 3 happy,chara/RealESRGAN_x4plus/k 3 happy.webp,pose+expression
+chara,702,SCENEDAT.BIN_00000702.TM2_0000.PNG,k 3 angry,chara/RealESRGAN_x4plus/k 3 angry.webp,pose+expression
+chara,704,SCENEDAT.BIN_00000704.TM2_0000.PNG,k 3 sad,chara/RealESRGAN_x4plus/k 3 sad.webp,pose+expression
+chara,706,SCENEDAT.BIN_00000706.TM2_0000.PNG,k 3 shy,chara/RealESRGAN_x4plus/k 3 shy.webp,pose+expression
+chara,709,SCENEDAT.BIN_00000709.TM2_0000.PNG,k 4,chara/grok/k 4.webp,pose+expression
+chara,711,SCENEDAT.BIN_00000711.TM2_0000.PNG,k 4 happy,chara/grok/k 4 happy.webp,pose+expression
+chara,713,SCENEDAT.BIN_00000713.TM2_0000.PNG,k 4 angry,chara/grok/k 4 angry.webp,pose+expression
+chara,715,SCENEDAT.BIN_00000715.TM2_0000.PNG,k 4 sad,chara/grok/k 4 sad.webp,pose+expression
+chara,717,SCENEDAT.BIN_00000717.TM2_0000.PNG,k 4 shy,chara/grok/k 4 shy.webp,pose+expression
+chara,720,SCENEDAT.BIN_00000720.TM2_0000.PNG,k 5,chara/RealESRGAN_x4plus/k 5.webp,pose+expression
+chara,722,SCENEDAT.BIN_00000722.TM2_0000.PNG,k 5 happy,chara/RealESRGAN_x4plus/k 5 happy.webp,pose+expression
+chara,724,SCENEDAT.BIN_00000724.TM2_0000.PNG,k 5 angry,chara/RealESRGAN_x4plus/k 5 angry.webp,pose+expression
+chara,726,SCENEDAT.BIN_00000726.TM2_0000.PNG,k 5 sad,chara/RealESRGAN_x4plus/k 5 sad.webp,pose+expression
+chara,728,SCENEDAT.BIN_00000728.TM2_0000.PNG,k 5 shy,chara/RealESRGAN_x4plus/k 5 shy.webp,pose+expression
+chara,731,SCENEDAT.BIN_00000731.TM2_0000.PNG,k 6,chara/RealESRGAN_x4plus/k 6.webp,pose+expression
+chara,733,SCENEDAT.BIN_00000733.TM2_0000.PNG,k 6 happy,chara/RealESRGAN_x4plus/k 6 happy.webp,pose+expression
+chara,735,SCENEDAT.BIN_00000735.TM2_0000.PNG,k 6 angry,chara/RealESRGAN_x4plus/k 6 angry.webp,pose+expression
+chara,737,SCENEDAT.BIN_00000737.TM2_0000.PNG,k 6 sad,chara/RealESRGAN_x4plus/k 6 sad.webp,pose+expression
+chara,739,SCENEDAT.BIN_00000739.TM2_0000.PNG,k 6 shy,chara/RealESRGAN_x4plus/k 6 shy.webp,pose+expression
+chara,742,SCENEDAT.BIN_00000742.TM2_0000.PNG,k 7,chara/grok/k 7.webp,pose+expression
+chara,744,SCENEDAT.BIN_00000744.TM2_0000.PNG,k 7 happy,chara/grok/k 7 happy.webp,pose+expression
+chara,746,SCENEDAT.BIN_00000746.TM2_0000.PNG,k 7 angry,chara/grok/k 7 angry.webp,pose+expression
+chara,748,SCENEDAT.BIN_00000748.TM2_0000.PNG,k 7 sad,chara/grok/k 7 sad.webp,pose+expression
+chara,750,SCENEDAT.BIN_00000750.TM2_0000.PNG,k 7 shy,chara/grok/k 7 shy.webp,pose+expression
+chara,753,SCENEDAT.BIN_00000753.TM2_0000.PNG,k 8,chara/RealESRGAN_x4plus/k 8.webp,pose+expression
+chara,755,SCENEDAT.BIN_00000755.TM2_0000.PNG,k 8 happy,chara/RealESRGAN_x4plus/k 8 happy.webp,pose+expression
+chara,757,SCENEDAT.BIN_00000757.TM2_0000.PNG,k 8 angry,chara/RealESRGAN_x4plus/k 8 angry.webp,pose+expression
+chara,759,SCENEDAT.BIN_00000759.TM2_0000.PNG,k 8 sad,chara/RealESRGAN_x4plus/k 8 sad.webp,pose+expression
+chara,761,SCENEDAT.BIN_00000761.TM2_0000.PNG,k 8 shy,chara/RealESRGAN_x4plus/k 8 shy.webp,pose+expression
+chara,764,SCENEDAT.BIN_00000764.TM2_0000.PNG,h 1,chara/RealESRGAN_x4plus/h 1.webp,pose+expression
+chara,766,SCENEDAT.BIN_00000766.TM2_0000.PNG,h 1 happy,chara/grok/h 1 happy.webp,pose+expression
+chara,768,SCENEDAT.BIN_00000768.TM2_0000.PNG,h 1 angry,chara/RealESRGAN_x4plus/h 1 angry.webp,pose+expression
+chara,770,SCENEDAT.BIN_00000770.TM2_0000.PNG,h 1 sad,chara/RealESRGAN_x4plus/h 1 sad.webp,pose+expression
+chara,772,SCENEDAT.BIN_00000772.TM2_0000.PNG,h 1 shy,chara/RealESRGAN_x4plus/h 1 shy.webp,pose+expression
+chara,775,SCENEDAT.BIN_00000775.TM2_0000.PNG,h 2,chara/RealESRGAN_x4plus/h 2.webp,pose+expression
+chara,777,SCENEDAT.BIN_00000777.TM2_0000.PNG,h 2 happy,chara/RealESRGAN_x4plus/h 2 happy.webp,pose+expression
+chara,779,SCENEDAT.BIN_00000779.TM2_0000.PNG,h 2 angry,chara/RealESRGAN_x4plus/h 2 angry.webp,pose+expression
+chara,781,SCENEDAT.BIN_00000781.TM2_0000.PNG,h 2 sad,chara/RealESRGAN_x4plus/h 2 sad.webp,pose+expression
+chara,783,SCENEDAT.BIN_00000783.TM2_0000.PNG,h 2 shy,chara/RealESRGAN_x4plus/h 2 shy.webp,pose+expression
+chara,786,SCENEDAT.BIN_00000786.TM2_0000.PNG,h 3,chara/RealESRGAN_x4plus/h 3.webp,pose+expression
+chara,788,SCENEDAT.BIN_00000788.TM2_0000.PNG,h 3 happy,chara/RealESRGAN_x4plus/h 3 happy.webp,pose+expression
+chara,790,SCENEDAT.BIN_00000790.TM2_0000.PNG,h 3 angry,chara/RealESRGAN_x4plus/h 3 angry.webp,pose+expression
+chara,792,SCENEDAT.BIN_00000792.TM2_0000.PNG,h 3 sad,chara/RealESRGAN_x4plus/h 3 sad.webp,pose+expression
+chara,794,SCENEDAT.BIN_00000794.TM2_0000.PNG,h 3 shy,chara/RealESRGAN_x4plus/h 3 shy.webp,pose+expression
+chara,797,SCENEDAT.BIN_00000797.TM2_0000.PNG,h 4,chara/grok/h 4.webp,pose+expression
+chara,799,SCENEDAT.BIN_00000799.TM2_0000.PNG,,,source-only
+chara,801,SCENEDAT.BIN_00000801.TM2_0000.PNG,h 4 angry,chara/grok/h 4 angry.webp,pose+expression
+chara,803,SCENEDAT.BIN_00000803.TM2_0000.PNG,h 4 sad,chara/grok/h 4 sad.webp,pose+expression
+chara,805,SCENEDAT.BIN_00000805.TM2_0000.PNG,h 4 shy,chara/grok/h 4 shy.webp,pose+expression
+chara,808,SCENEDAT.BIN_00000808.TM2_0000.PNG,h 5,chara/grok/h 5.webp,pose+expression
+chara,810,SCENEDAT.BIN_00000810.TM2_0000.PNG,h 5 happy,chara/grok/h 5 happy.webp,pose+expression
+chara,812,SCENEDAT.BIN_00000812.TM2_0000.PNG,h 5 angry,chara/grok/h 5 angry.webp,pose+expression
+chara,814,SCENEDAT.BIN_00000814.TM2_0000.PNG,h 5 sad,chara/RealESRGAN_x4plus/h 5 sad.webp,pose+expression
+chara,816,SCENEDAT.BIN_00000816.TM2_0000.PNG,h 5 shy,chara/RealESRGAN_x4plus/h 5 shy.webp,pose+expression
+chara,819,SCENEDAT.BIN_00000819.TM2_0000.PNG,h 6,chara/RealESRGAN_x4plus/h 6.webp,pose+expression
+chara,821,SCENEDAT.BIN_00000821.TM2_0000.PNG,h 6 happy,chara/RealESRGAN_x4plus/h 6 happy.webp,pose+expression
+chara,823,SCENEDAT.BIN_00000823.TM2_0000.PNG,h 6 angry,chara/RealESRGAN_x4plus/h 6 angry.webp,pose+expression
+chara,825,SCENEDAT.BIN_00000825.TM2_0000.PNG,h 6 sad,chara/RealESRGAN_x4plus/h 6 sad.webp,pose+expression
+chara,827,SCENEDAT.BIN_00000827.TM2_0000.PNG,h 6 shy,chara/RealESRGAN_x4plus/h 6 shy.webp,pose+expression
+chara,830,SCENEDAT.BIN_00000830.TM2_0000.PNG,h 7,chara/RealESRGAN_x4plus/h 7.webp,pose+expression
+chara,832,SCENEDAT.BIN_00000832.TM2_0000.PNG,h 7 happy,chara/RealESRGAN_x4plus/h 7 happy.webp,pose+expression
+chara,834,SCENEDAT.BIN_00000834.TM2_0000.PNG,h 7 angry,chara/RealESRGAN_x4plus/h 7 angry.webp,pose+expression
+chara,836,SCENEDAT.BIN_00000836.TM2_0000.PNG,h 7 sad,chara/RealESRGAN_x4plus/h 7 sad.webp,pose+expression
+chara,838,SCENEDAT.BIN_00000838.TM2_0000.PNG,h 7 shy,chara/RealESRGAN_x4plus/h 7 shy.webp,pose+expression
+chara,841,SCENEDAT.BIN_00000841.TM2_0000.PNG,h 8,chara/RealESRGAN_x4plus/h 8.webp,pose+expression
+chara,843,SCENEDAT.BIN_00000843.TM2_0000.PNG,h 8 happy,chara/RealESRGAN_x4plus/h 8 happy.webp,pose+expression
+chara,845,SCENEDAT.BIN_00000845.TM2_0000.PNG,h 8 angry,chara/RealESRGAN_x4plus/h 8 angry.webp,pose+expression
+chara,847,SCENEDAT.BIN_00000847.TM2_0000.PNG,h 8 sad,chara/RealESRGAN_x4plus/h 8 sad.webp,pose+expression
+chara,849,SCENEDAT.BIN_00000849.TM2_0000.PNG,h 8 shy,chara/RealESRGAN_x4plus/h 8 shy.webp,pose+expression
+chara,852,SCENEDAT.BIN_00000852.TM2_0000.PNG,m 1,chara/grok/m 1.webp,pose+expression
+chara,854,SCENEDAT.BIN_00000854.TM2_0000.PNG,m 1 happy,chara/grok/m 1 happy.webp,pose+expression
+chara,856,SCENEDAT.BIN_00000856.TM2_0000.PNG,m 1 angry,chara/grok/m 1 angry.webp,pose+expression
+chara,858,SCENEDAT.BIN_00000858.TM2_0000.PNG,m 1 sad,chara/grok/m 1 sad.webp,pose+slot-review
+chara,860,SCENEDAT.BIN_00000860.TM2_0000.PNG,m 1 shy,chara/grok/m 1 shy.webp,pose+expression
+chara,863,SCENEDAT.BIN_00000863.TM2_0000.PNG,m 2,chara/RealESRGAN_x4plus/m 2.webp,pose+expression
+chara,865,SCENEDAT.BIN_00000865.TM2_0000.PNG,m 2 happy,chara/RealESRGAN_x4plus/m 2 happy.webp,pose+expression
+chara,867,SCENEDAT.BIN_00000867.TM2_0000.PNG,m 2 angry,chara/RealESRGAN_x4plus/m 2 angry.webp,pose+expression
+chara,869,SCENEDAT.BIN_00000869.TM2_0000.PNG,m 2 sad,chara/RealESRGAN_x4plus/m 2 sad.webp,pose+expression
+chara,871,SCENEDAT.BIN_00000871.TM2_0000.PNG,m 2 shy,chara/RealESRGAN_x4plus/m 2 shy.webp,pose+expression
+chara,874,SCENEDAT.BIN_00000874.TM2_0000.PNG,m 3,chara/RealESRGAN_x4plus/m 3.webp,pose+expression
+chara,876,SCENEDAT.BIN_00000876.TM2_0000.PNG,m 3 happy,chara/RealESRGAN_x4plus/m 3 happy.webp,pose+expression
+chara,878,SCENEDAT.BIN_00000878.TM2_0000.PNG,m 3 angry,chara/RealESRGAN_x4plus/m 3 angry.webp,pose+expression
+chara,880,SCENEDAT.BIN_00000880.TM2_0000.PNG,m 3 sad,chara/RealESRGAN_x4plus/m 3 sad.webp,pose+expression
+chara,882,SCENEDAT.BIN_00000882.TM2_0000.PNG,m 3 shy,chara/RealESRGAN_x4plus/m 3 shy.webp,pose+expression
+chara,885,SCENEDAT.BIN_00000885.TM2_0000.PNG,m 4,chara/grok/m 4.webp,pose+expression
+chara,887,SCENEDAT.BIN_00000887.TM2_0000.PNG,m 4 happy,chara/grok/m 4 happy.webp,pose+expression
+chara,889,SCENEDAT.BIN_00000889.TM2_0000.PNG,m 4 angry,chara/RealESRGAN_x4plus/m 4 angry.webp,pose+expression
+chara,891,SCENEDAT.BIN_00000891.TM2_0000.PNG,m 4 sad,chara/grok/m 4 sad.webp,pose+expression
+chara,893,SCENEDAT.BIN_00000893.TM2_0000.PNG,m 4 shy,chara/grok/m 4 shy.webp,pose+expression
+chara,896,SCENEDAT.BIN_00000896.TM2_0000.PNG,m 5,chara/RealESRGAN_x4plus/m 5.webp,pose+expression
+chara,898,SCENEDAT.BIN_00000898.TM2_0000.PNG,m 5 happy,chara/RealESRGAN_x4plus/m 5 happy.webp,pose+expression
+chara,900,SCENEDAT.BIN_00000900.TM2_0000.PNG,m 5 angry,chara/RealESRGAN_x4plus/m 5 angry.webp,pose+expression
+chara,902,SCENEDAT.BIN_00000902.TM2_0000.PNG,m 5 sad,chara/RealESRGAN_x4plus/m 5 sad.webp,pose+expression
+chara,904,SCENEDAT.BIN_00000904.TM2_0000.PNG,m 5 shy,chara/RealESRGAN_x4plus/m 5 shy.webp,pose+expression
+chara,907,SCENEDAT.BIN_00000907.TM2_0000.PNG,m 6,chara/RealESRGAN_x4plus/m 6.webp,pose+expression
+chara,909,SCENEDAT.BIN_00000909.TM2_0000.PNG,m 6 happy,chara/RealESRGAN_x4plus/m 6 happy.webp,pose+expression
+chara,911,SCENEDAT.BIN_00000911.TM2_0000.PNG,m 6 angry,chara/RealESRGAN_x4plus/m 6 angry.webp,pose+expression
+chara,913,SCENEDAT.BIN_00000913.TM2_0000.PNG,m 6 sad,chara/RealESRGAN_x4plus/m 6 sad.webp,pose+expression
+chara,915,SCENEDAT.BIN_00000915.TM2_0000.PNG,m 6 shy,chara/RealESRGAN_x4plus/m 6 shy.webp,pose+expression
+chara,918,SCENEDAT.BIN_00000918.TM2_0000.PNG,o 1,chara/grok/o 1.webp,pose+expression
+chara,920,SCENEDAT.BIN_00000920.TM2_0000.PNG,o 1 happy,chara/grok/o 1 happy.webp,pose+expression
+chara,922,SCENEDAT.BIN_00000922.TM2_0000.PNG,o 1 angry,chara/grok/o 1 angry.webp,pose+expression
+chara,924,SCENEDAT.BIN_00000924.TM2_0000.PNG,o 1 sad,chara/grok/o 1 sad.webp,pose+expression
+chara,926,SCENEDAT.BIN_00000926.TM2_0000.PNG,o 1 shy,chara/grok/o 1 shy.webp,pose+expression
+chara,929,SCENEDAT.BIN_00000929.TM2_0000.PNG,c 1,chara/grok/c 1.webp,pose+expression
+chara,931,SCENEDAT.BIN_00000931.TM2_0000.PNG,c 1 happy,chara/grok/c 1 happy.webp,pose+expression
+chara,933,SCENEDAT.BIN_00000933.TM2_0000.PNG,c 1 angry,chara/grok/c 1 angry.webp,pose+expression
+chara,935,SCENEDAT.BIN_00000935.TM2_0000.PNG,c 1 sad,chara/grok/c 1 sad.webp,pose+expression
+chara,937,SCENEDAT.BIN_00000937.TM2_0000.PNG,c 1 shy,chara/grok/c 1 shy.webp,pose+expression
+chara,940,SCENEDAT.BIN_00000940.TM2_0000.PNG,d 1,chara/manual/d 1.webp,pose+expression
+chara,942,SCENEDAT.BIN_00000942.TM2_0000.PNG,d 1 happy,chara/manual/d 1 happy.webp,pose+expression
+chara,944,SCENEDAT.BIN_00000944.TM2_0000.PNG,d 1 angry,chara/manual/d 1 angry.webp,pose+expression
+chara,946,SCENEDAT.BIN_00000946.TM2_0000.PNG,d 1 sad,chara/manual/d 1 sad.webp,pose+expression
+chara,948,SCENEDAT.BIN_00000948.TM2_0000.PNG,d 1 shy,chara/manual/d 1 shy.webp,pose+slot-review
+chara,951,SCENEDAT.BIN_00000951.TM2_0000.PNG,ha 1,chara/grok/ha 1.webp,pose+expression
+chara,953,SCENEDAT.BIN_00000953.TM2_0000.PNG,ha 1 happy,chara/grok/ha 1 happy.webp,pose+expression
+chara,955,SCENEDAT.BIN_00000955.TM2_0000.PNG,ha 1 angry,chara/grok/ha 1 angry.webp,pose+expression
+chara,957,SCENEDAT.BIN_00000957.TM2_0000.PNG,ha 1 sad,chara/grok/ha 1 sad.webp,pose+expression
+chara,959,SCENEDAT.BIN_00000959.TM2_0000.PNG,ha 1 shy,chara/grok/ha 1 shy.webp,pose+expression
+chara,962,SCENEDAT.BIN_00000962.TM2_0000.PNG,ha 2,chara/RealESRGAN_x4plus/ha 2.webp,pose+expression
+chara,964,SCENEDAT.BIN_00000964.TM2_0000.PNG,ha 2 happy,chara/RealESRGAN_x4plus/ha 2 happy.webp,pose+expression
+chara,966,SCENEDAT.BIN_00000966.TM2_0000.PNG,ha 2 angry,chara/RealESRGAN_x4plus/ha 2 angry.webp,pose+expression
+chara,968,SCENEDAT.BIN_00000968.TM2_0000.PNG,ha 2 sad,chara/RealESRGAN_x4plus/ha 2 sad.webp,pose+expression
+chara,970,SCENEDAT.BIN_00000970.TM2_0000.PNG,ha 2 shy,chara/RealESRGAN_x4plus/ha 2 shy.webp,pose+expression
+chara,973,SCENEDAT.BIN_00000973.TM2_0000.PNG,ha 3,chara/RealESRGAN_x4plus/ha 3.webp,pose+expression
+chara,975,SCENEDAT.BIN_00000975.TM2_0000.PNG,ha 3 happy,chara/RealESRGAN_x4plus/ha 3 happy.webp,pose+expression
+chara,977,SCENEDAT.BIN_00000977.TM2_0000.PNG,ha 3 angry,chara/RealESRGAN_x4plus/ha 3 angry.webp,pose+expression
+chara,979,SCENEDAT.BIN_00000979.TM2_0000.PNG,ha 3 sad,chara/RealESRGAN_x4plus/ha 3 sad.webp,pose+expression
+chara,981,SCENEDAT.BIN_00000981.TM2_0000.PNG,ha 3 shy,chara/RealESRGAN_x4plus/ha 3 shy.webp,pose+expression
+chara,984,SCENEDAT.BIN_00000984.TM2_0000.PNG,ha 4,chara/grok/ha 4.webp,pose+expression
+chara,986,SCENEDAT.BIN_00000986.TM2_0000.PNG,ha 4 happy,chara/grok/ha 4 happy.webp,pose+expression
+chara,988,SCENEDAT.BIN_00000988.TM2_0000.PNG,ha 4 angry,chara/grok/ha 4 angry.webp,pose+expression
+chara,990,SCENEDAT.BIN_00000990.TM2_0000.PNG,ha 4 sad,chara/grok/ha 4 sad.webp,pose+expression
+chara,992,SCENEDAT.BIN_00000992.TM2_0000.PNG,ha 4 shy,chara/grok/ha 4 shy.webp,pose+expression
+chara,995,SCENEDAT.BIN_00000995.TM2_0000.PNG,ha 5,chara/RealESRGAN_x4plus/ha 5.webp,pose+expression
+chara,997,SCENEDAT.BIN_00000997.TM2_0000.PNG,ha 5 happy,chara/RealESRGAN_x4plus/ha 5 happy.webp,pose+expression
+chara,999,SCENEDAT.BIN_00000999.TM2_0000.PNG,ha 5 angry,chara/RealESRGAN_x4plus/ha 5 angry.webp,pose+expression
+chara,1001,SCENEDAT.BIN_00001001.TM2_0000.PNG,ha 5 sad,chara/RealESRGAN_x4plus/ha 5 sad.webp,pose+expression
+chara,1003,SCENEDAT.BIN_00001003.TM2_0000.PNG,ha 5 shy,chara/RealESRGAN_x4plus/ha 5 shy.webp,pose+expression
+chara,1006,SCENEDAT.BIN_00001006.TM2_0000.PNG,ha 6,chara/RealESRGAN_x4plus/ha 6.webp,pose+expression
+chara,1008,SCENEDAT.BIN_00001008.TM2_0000.PNG,ha 6 happy,chara/RealESRGAN_x4plus/ha 6 happy.webp,pose+expression
+chara,1010,SCENEDAT.BIN_00001010.TM2_0000.PNG,ha 6 angry,chara/RealESRGAN_x4plus/ha 6 angry.webp,pose+expression
+chara,1012,SCENEDAT.BIN_00001012.TM2_0000.PNG,ha 6 sad,chara/RealESRGAN_x4plus/ha 6 sad.webp,pose+expression
+chara,1014,SCENEDAT.BIN_00001014.TM2_0000.PNG,ha 6 shy,chara/RealESRGAN_x4plus/ha 6 shy.webp,pose+expression
+chara,1017,SCENEDAT.BIN_00001017.TM2_0000.PNG,ak 1,chara/RealESRGAN_x4plus/ak 1.webp,pose+expression
+chara,1019,SCENEDAT.BIN_00001019.TM2_0000.PNG,ak 1 happy,chara/RealESRGAN_x4plus/ak 1 happy.webp,pose+expression
+chara,1021,SCENEDAT.BIN_00001021.TM2_0000.PNG,ak 1 angry,chara/RealESRGAN_x4plus/ak 1 angry.webp,pose+expression
+chara,1023,SCENEDAT.BIN_00001023.TM2_0000.PNG,ak 1 sad,chara/RealESRGAN_x4plus/ak 1 sad.webp,pose+expression
+chara,1025,SCENEDAT.BIN_00001025.TM2_0000.PNG,ak 1 shy,chara/RealESRGAN_x4plus/ak 1 shy.webp,pose+expression
+chara,1028,SCENEDAT.BIN_00001028.TM2_0000.PNG,ak 3,chara/RealESRGAN_x4plus/ak 3.webp,pose+expression
+chara,1030,SCENEDAT.BIN_00001030.TM2_0000.PNG,ak 3 happy,chara/RealESRGAN_x4plus/ak 3 happy.webp,pose+expression
+chara,1032,SCENEDAT.BIN_00001032.TM2_0000.PNG,ak 3 angry,chara/RealESRGAN_x4plus/ak 3 angry.webp,pose+expression
+chara,1034,SCENEDAT.BIN_00001034.TM2_0000.PNG,ak 3 sad,chara/RealESRGAN_x4plus/ak 3 sad.webp,pose+expression
+chara,1036,SCENEDAT.BIN_00001036.TM2_0000.PNG,ak 3 shy,chara/RealESRGAN_x4plus/ak 3 shy.webp,pose+expression
+chara,1039,SCENEDAT.BIN_00001039.TM2_0000.PNG,ak 2,chara/RealESRGAN_x4plus/ak 2.webp,pose+expression
+chara,1041,SCENEDAT.BIN_00001041.TM2_0000.PNG,ak 2 happy,chara/RealESRGAN_x4plus/ak 2 happy.webp,pose+expression
+chara,1043,SCENEDAT.BIN_00001043.TM2_0000.PNG,ak 2 angry,chara/RealESRGAN_x4plus/ak 2 angry.webp,pose+expression
+chara,1045,SCENEDAT.BIN_00001045.TM2_0000.PNG,ak 2 sad,chara/RealESRGAN_x4plus/ak 2 sad.webp,pose+expression
+chara,1047,SCENEDAT.BIN_00001047.TM2_0000.PNG,ak 2 shy,chara/RealESRGAN_x4plus/ak 2 shy.webp,pose+expression
+chara,1050,SCENEDAT.BIN_00001050.TM2_0000.PNG,ak 4,chara/RealESRGAN_x4plus/ak 4.webp,pose+expression
+chara,1052,SCENEDAT.BIN_00001052.TM2_0000.PNG,ak 4 happy,chara/RealESRGAN_x4plus/ak 4 happy.webp,pose+expression
+chara,1054,SCENEDAT.BIN_00001054.TM2_0000.PNG,ak 4 angry,chara/RealESRGAN_x4plus/ak 4 angry.webp,pose+expression
+chara,1056,SCENEDAT.BIN_00001056.TM2_0000.PNG,ak 4 sad,chara/RealESRGAN_x4plus/ak 4 sad.webp,pose+expression
+chara,1058,SCENEDAT.BIN_00001058.TM2_0000.PNG,ak 4 shy,chara/RealESRGAN_x4plus/ak 4 shy.webp,pose+expression
+chara,1061,SCENEDAT.BIN_00001061.TM2_0000.PNG,w 1,chara/RealESRGAN_x4plus/w 1.webp,pose+expression
+chara,1063,SCENEDAT.BIN_00001063.TM2_0000.PNG,w 1 happy,chara/RealESRGAN_x4plus/w 1 happy.webp,pose+expression
+chara,1065,SCENEDAT.BIN_00001065.TM2_0000.PNG,w 1 angry,chara/RealESRGAN_x4plus/w 1 angry.webp,pose+expression
+chara,1067,SCENEDAT.BIN_00001067.TM2_0000.PNG,w 1 sad,chara/RealESRGAN_x4plus/w 1 sad.webp,pose+expression
+chara,1069,SCENEDAT.BIN_00001069.TM2_0000.PNG,w 1 shy,chara/RealESRGAN_x4plus/w 1 shy.webp,pose+expression
+chara,1072,SCENEDAT.BIN_00001072.TM2_0000.PNG,w 3,chara/RealESRGAN_x4plus/w 3.webp,pose+expression
+chara,1074,SCENEDAT.BIN_00001074.TM2_0000.PNG,w 3 happy,chara/RealESRGAN_x4plus/w 3 happy.webp,pose+expression
+chara,1076,SCENEDAT.BIN_00001076.TM2_0000.PNG,w 3 angry,chara/RealESRGAN_x4plus/w 3 angry.webp,pose+expression
+chara,1078,SCENEDAT.BIN_00001078.TM2_0000.PNG,w 3 sad,chara/RealESRGAN_x4plus/w 3 sad.webp,pose+expression
+chara,1080,SCENEDAT.BIN_00001080.TM2_0000.PNG,w 3 shy,chara/RealESRGAN_x4plus/w 3 shy.webp,pose+expression
+chara,1083,SCENEDAT.BIN_00001083.TM2_0000.PNG,w 2,chara/RealESRGAN_x4plus/w 2.webp,pose+expression
+chara,1085,SCENEDAT.BIN_00001085.TM2_0000.PNG,w 2 happy,chara/RealESRGAN_x4plus/w 2 happy.webp,pose+expression
+chara,1087,SCENEDAT.BIN_00001087.TM2_0000.PNG,w 2 angry,chara/RealESRGAN_x4plus/w 2 angry.webp,pose+expression
+chara,1089,SCENEDAT.BIN_00001089.TM2_0000.PNG,w 2 sad,chara/RealESRGAN_x4plus/w 2 sad.webp,pose+expression
+chara,1091,SCENEDAT.BIN_00001091.TM2_0000.PNG,w 2 shy,chara/RealESRGAN_x4plus/w 2 shy.webp,pose+expression
+chara,1094,SCENEDAT.BIN_00001094.TM2_0000.PNG,w 4,chara/RealESRGAN_x4plus/w 4.webp,pose+expression
+chara,1096,SCENEDAT.BIN_00001096.TM2_0000.PNG,w 4 happy,chara/RealESRGAN_x4plus/w 4 happy.webp,pose+expression
+chara,1098,SCENEDAT.BIN_00001098.TM2_0000.PNG,w 4 angry,chara/RealESRGAN_x4plus/w 4 angry.webp,pose+expression
+chara,1100,SCENEDAT.BIN_00001100.TM2_0000.PNG,w 4 sad,chara/RealESRGAN_x4plus/w 4 sad.webp,pose+expression
+chara,1102,SCENEDAT.BIN_00001102.TM2_0000.PNG,w 4 shy,chara/RealESRGAN_x4plus/w 4 shy.webp,pose+expression
+chara,1105,SCENEDAT.BIN_00001105.TM2_0000.PNG,mage,chara/grok/mage.webp,pose+expression
+chara,1108,SCENEDAT.BIN_00001108.TM2_0000.PNG,,,source-only
+chara,1111,SCENEDAT.BIN_00001111.TM2_0000.PNG,knight 2,chara/RealESRGAN_x4plus/knight 2.webp,pose+expression
+chara,1114,SCENEDAT.BIN_00001114.TM2_0000.PNG,soldier 1,chara/grok/soldier 1.webp,pose+expression
+chara,1116,SCENEDAT.BIN_00001116.TM2_0000.PNG,soldier 1 angry,chara/grok/soldier 1 angry.webp,pose+expression
+chara,1118,SCENEDAT.BIN_00001118.TM2_0000.PNG,soldier 1 sad,chara/grok/soldier 1 sad.webp,pose+expression
+chara,1121,SCENEDAT.BIN_00001121.TM2_0000.PNG,knight 1,chara/RealESRGAN_x4plus/knight 1.webp,pose+expression
+chara,1123,SCENEDAT.BIN_00001123.TM2_0000.PNG,knight 1 angry,chara/RealESRGAN_x4plus/knight 1 angry.webp,pose+expression
+chara,1125,SCENEDAT.BIN_00001125.TM2_0000.PNG,knight 1 sad,chara/RealESRGAN_x4plus/knight 1 sad.webp,pose+expression
+chara,394,,s 1 angry,chara/manual/s 1 angry.webp,missing-source
+chara,398,,s 1 shy,chara/manual/s 1 shy.webp,missing-source
+chara,414,,s 5 happy,chara/manual/s 5 happy.webp,missing-source
+chara,418,,s 5 sad,chara/manual/s 5 sad.webp,missing-source
