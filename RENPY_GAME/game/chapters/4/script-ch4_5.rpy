@@ -340,7 +340,7 @@ label ch4_5:
     voice "ch4.5_l_017"
     l "Yes — the other day the academy was attacked too, by someone who looked like the Bomb User."
 
-    # [lay8 +770 (h 1 angry) dir=1A]
+    # [lay8 +770 (h 1 sad) dir=1A]
     $ show_sprites(("s 2", "h 1 sad"))
 
     voice "ch4.5_h_026"
@@ -587,9 +587,9 @@ label ch4_5_260:
     stop music fadeout 1.0
     $ shake_fx()
 
-    # [BGM +27 → t26][lay8 +768 (h 1 sad)]
+    # [BGM +27 → t26][lay8 +768 (h 1 angry)]
     $ play_bgm("t26", fadein=1.0)
-    $ show_sprites(("s 2 angry", "h 1 sad"))
+    $ show_sprites(("s 2 angry", "h 1 angry"))
 
     voice "ch4.5_h_043"
     h "Nn…!!"
@@ -614,7 +614,7 @@ label ch4_5_260:
     voice "ch4.5_l_029"
     l "Heh, this is perfect. Let's go, Saito! Your Highness, please flee to a safe place!!"
 
-    $ show_sprites(("s 2 angry", "h 1 sad"))
+    $ show_sprites(("s 2 angry", "h 1 angry"))
 
     voice "ch4.5_h_044"
     h "Louise!!{#ch4.5_d101}"

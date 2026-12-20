@@ -266,8 +266,8 @@ label ch9:
     s "I have to run… waaah! {#ch9_s_023}"
     # JA[8147]: サイト：逃げなきゃ……って、ああっ！
     # [SPRITE lay5 hide]
-    # [SPRITE lay8 image=+768 → h 2 scared]
-    $ show_sprites(("h 2 scared"))
+    # [SPRITE lay8 image=+768 → h 1 angry]
+    $ show_sprites(("h 1 angry",))
     # アンリエッタ：きゃっ！？  [voice 271]
     voice "ch9_h_011"
     h "Kyaa!? {#ch9_h_011}"

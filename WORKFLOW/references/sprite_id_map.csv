@@ -84,7 +84,7 @@ sprite_id,sprite_name,uses,first_scene,first_line,layers,notes
 563,g 1 shy,1,59,2727,lay4,ch1; block 555 pos 8; поза по пиксель-сверке id 563 (MAE 1.36)
 566,g 2,2,54,2521,lay4,ch1; block 566 pos 0; поза по пиксель-сверке id 566 (MAE 1.32)
 568,g 2 happy,2,49,2407,lay4,ch1; block 566 pos 2; поза по пиксель-сверке id 566 (MAE 1.32)
-570,g 2 angry,1,57,2662,lay4,ch1; block 566 pos 4; поза по пиксель-сверке id 566 (MAE 1.32)
+570,g 2 angry,11,57,2662,lay4,SCENEDAT 570 verified; block 566 pos 4
 574,g 2 shy,2,54,2476,lay4,ch1; block 566 pos 8; поза по пиксель-сверке id 566 (MAE 1.32)
 676,k 1,1,73,364,lay6,
 677,k 1,1,34,1416,lay6,ch1; block 676; подтверждено script главы 1
@@ -193,7 +193,8 @@ sprite_id,sprite_name,uses,first_scene,first_line,layers,notes
 552,si 6 shy,3,,,lay2,ch4 part6 (сцена 1089); block 544 pos 8; поза по унифицированной пиксель-сетке (pos 8=shy) — PROVISIONAL, сверка SCENEDAT не выполнена
 764,h 1,20,,,lay8,ch4 part6 (сцена 263); block 764 pos 0; по конвенции ch4_5 (первый h-блок = h 1) — PROVISIONAL, сверка SCENEDAT не выполнена
 766,h 1 happy,7,,,lay8,ch4 part6 (сцена 263); block 764 pos 2; поза по унифицированной пиксель-сетке (pos 2=happy) — PROVISIONAL, сверка SCENEDAT не выполнена
-770,h 1 sad,8,,,lay8,ch4 part6 (сцена 263); block 764 pos 6; поза по унифицированной пиксель-сетке (pos 6=sad) — PROVISIONAL; в ch4_5 помечен как "h 1 angry" (комментарий без пиксель-сверки) — RECONCILE, нужна сверка
+768,h 1 angry,14,260,2063,lay8,SCENEDAT 768 verified; block 764 pos 4
+770,h 1 sad,29,256,1765,lay8,SCENEDAT 770 verified; block 764 pos 6
 786,h 2,16,,,lay8,ch4 part6 (сцены 1099, 1103); block 786 pos 0 — PROVISIONAL: имя блока не определено (нумерация h-сетов неизвестна, первый h-блок 764 = h 1 по ch4_5), сверка SCENEDAT не выполнена
 788,h 2 happy,6,,,lay8,ch4 part6 (сцены 1099, 1103); block 786 pos 2; поза по унифицированной пиксель-сетке (pos 2=happy) — PROVISIONAL
 792,h 2 sad,7,,,lay8,ch4 part6 (сцены 1099, 1103); block 786 pos 6; поза по унифицированной пиксель-сетке (pos 6=sad) — PROVISIONAL
@@ -210,7 +211,7 @@ sprite_id,sprite_name,uses,first_scene,first_line,layers,notes
 502,si 2 happy,1,321,,lay7,ch5 part5 (сцена 321); block 500 pos 2 (база si 2, +2 happy) — PROVISIONAL: сверка SCENEDAT не выполнена (si-блоки: 489=si 1, 500=si 2, 511=si 3)
 593,t 1 angry,1,294,,lay0,ch5 part2 (сцена 294); block 588 pos 5 — PROVISIONAL: сверка SCENEDAT не выполнена (t-блоки: 588=t 1, 599=t 2, 610=t 3)
 963,ha 2,1,289,,lay7,ch5 part2 (сцена 289); block 962 pos 1 — PROVISIONAL: сверка SCENEDAT не выполнена (поза B блока ha 2; 962=ha 2, 966=ha 2 angry)
-572,g 2 sad,1,300,,lay4,ch5 part3 (сцена 300); block 566 pos 6 — PROVISIONAL: сверка SCENEDAT не выполнена (g-блоки: 555=g 1 / 566=g 2)
+572,g 2 sad,18,300,1221,lay4,SCENEDAT 572 verified; block 566 pos 6
 632,t 5,1,311,,lay0,ch5 part3 (сцена 311); block 632 pos 0 (база t 5) — PROVISIONAL: сверка SCENEDAT не выполнена (t-блоки: 588=t 1 / 599=t 2 / 610=t 3 / 621=t 4 / 632=t 5 / 643=t 6)
 638,t 5 sad,1,305,,lay0,ch5 part3 (сцена 305); block 632 pos 6 — PROVISIONAL: сверка SCENEDAT не выполнена
 863,m 2,1,312,,lay3,ch5 part3 (сцена 312); block 863 pos 0 (база m 2) — PROVISIONAL: сверка SCENEDAT не выполнена (m-блоки: 852=m 1 / 863=m 2 / 874=m 3 / 885=m 4)

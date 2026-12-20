@@ -25,6 +25,15 @@ init 999 python:
             assert new == min(100, max(-100, old + value))
             return result
         update_sympathy = qa_update
+        qa_original_sprites = show_sprites
+        def qa_check_sprites(chars=None, *args, **kwargs):
+            result = qa_original_sprites(chars, *args, **kwargs)
+            for name in ("g 2 angry", "g 2 sad", "h 1 angry", "h 1 sad"):
+                if name in ([chars] if isinstance(chars, str) else chars or []):
+                    assert any(slot[1] == name for slot in store._sprite_slots.values()), name
+                    print("SPRITE", name, renpy.get_filename_line(), file=qa_log)
+            return result
+        show_sprites = qa_check_sprites
         config.always_shown_screens.append("qa_natural_buttons")
         def qa_pick():
             for name in ("choice","sprite_choice_screen","portrait_choice_screen"):
