@@ -337,14 +337,18 @@ chara,385,SCENEDAT.BIN_00000385.TM2_0000.PNG,l 8 sad,chara/RealESRGAN_x4plus/l 8
 chara,387,SCENEDAT.BIN_00000387.TM2_0000.PNG,l 8 shy,chara/RealESRGAN_x4plus/l 8 shy.webp,pose+expression
 chara,390,SCENEDAT.BIN_00000390.TM2_0000.PNG,s 1,chara/manual/s 1.webp,pose+expression
 chara,392,SCENEDAT.BIN_00000392.TM2_0000.PNG,s 1 happy,chara/manual/s 1 happy.webp,pose+expression
+chara,394,SCENEDAT.BIN_00000394.TM2_0000.PNG,s 1 angry,chara/manual/s 1 angry.webp,pose+expression
 chara,396,SCENEDAT.BIN_00000396.TM2_0000.PNG,s 1 sad,chara/manual/s 1 sad.webp,pose+expression
+chara,398,SCENEDAT.BIN_00000398.TM2_0000.PNG,s 1 shy,chara/manual/s 1 shy.webp,pose+expression
 chara,401,SCENEDAT.BIN_00000401.TM2_0000.PNG,s 2,chara/RealESRGAN_x4plus/s 2.webp,pose+expression
 chara,403,SCENEDAT.BIN_00000403.TM2_0000.PNG,s 2 happy,chara/RealESRGAN_x4plus/s 2 happy.webp,pose+expression
 chara,405,SCENEDAT.BIN_00000405.TM2_0000.PNG,s 2 angry,chara/grok/s 2 angry.webp,pose+expression
 chara,407,SCENEDAT.BIN_00000407.TM2_0000.PNG,s 2 sad,chara/grok/s 2 sad.webp,pose+expression
 chara,409,SCENEDAT.BIN_00000409.TM2_0000.PNG,s 2 shy,chara/grok/s 2 shy.webp,pose+expression
 chara,412,SCENEDAT.BIN_00000412.TM2_0000.PNG,s 5,chara/manual/s 5.webp,pose+expression
+chara,414,SCENEDAT.BIN_00000414.TM2_0000.PNG,s 5 happy,chara/manual/s 5 happy.webp,pose+expression
 chara,416,SCENEDAT.BIN_00000416.TM2_0000.PNG,s 5 angry,chara/manual/s 5 angry.webp,pose+expression
+chara,418,SCENEDAT.BIN_00000418.TM2_0000.PNG,s 5 sad,chara/manual/s 5 sad.webp,pose+expression
 chara,420,SCENEDAT.BIN_00000420.TM2_0000.PNG,s 5 shy,chara/manual/s 5 shy.webp,pose+expression
 chara,423,SCENEDAT.BIN_00000423.TM2_0000.PNG,s 3,chara/grok/s 3.webp,pose+expression
 chara,425,SCENEDAT.BIN_00000425.TM2_0000.PNG,s 3 happy,chara/grok/s 3 happy.webp,pose+expression
@@ -665,7 +669,3 @@ chara,1118,SCENEDAT.BIN_00001118.TM2_0000.PNG,soldier 1 sad,chara/grok/soldier 1
 chara,1121,SCENEDAT.BIN_00001121.TM2_0000.PNG,knight 1,chara/RealESRGAN_x4plus/knight 1.webp,pose+expression
 chara,1123,SCENEDAT.BIN_00001123.TM2_0000.PNG,knight 1 angry,chara/RealESRGAN_x4plus/knight 1 angry.webp,pose+expression
 chara,1125,SCENEDAT.BIN_00001125.TM2_0000.PNG,knight 1 sad,chara/RealESRGAN_x4plus/knight 1 sad.webp,pose+expression
-chara,394,,s 1 angry,chara/manual/s 1 angry.webp,missing-source
-chara,398,,s 1 shy,chara/manual/s 1 shy.webp,missing-source
-chara,414,,s 5 happy,chara/manual/s 5 happy.webp,missing-source
-chara,418,,s 5 sad,chara/manual/s 5 sad.webp,missing-source
