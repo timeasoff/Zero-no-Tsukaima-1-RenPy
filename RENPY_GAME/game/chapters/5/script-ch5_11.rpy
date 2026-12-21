@@ -4,13 +4,16 @@
 
 label ch5_11_date_tabitha:
     $ fade_fx("room_bed_night", new_music="t21")
-    $ show_sprites(("s 1", "t 1"))
+    $ show_sprites(("s 1",))
     voice "ch5.11_s_001"
     s "Oh, there you are.{#ch5_11_v8667}"
+    $ show_sprites(("t 1", "s 1"))
     voice "ch5.11_t_001"
     t "Would you like some tea?{#ch5_11_v15306}"
+    $ show_sprites(("t 1", "s 3"))
     voice "ch5.11_s_002"
     s "Y-yes, please.{#ch5_11_v8668}"
+    $ show_sprites(("t 1", "s 1"))
     voice "ch5.11_s_003"
     s "About the play… It must have been hard, right?{#ch5_11_v8669}"
     voice "ch5.11_t_002"
@@ -19,16 +22,17 @@ label ch5_11_date_tabitha:
     s "How so?{#ch5_11_v8670}"
     voice "ch5.11_t_003"
     t "Using my body and raising my voice so much… It was my first time.{#ch5_11_v15308}"
-    $ show_sprites(("s 3 sad", "t 5"))
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch5.11_s_005"
     s "…That does sound hard.{#ch5_11_v8671}"
     voice "ch5.11_t_004"
     t "But it was not bad.{#ch5_11_v15309}"
     voice "ch5.11_t_005"
     t "A good experience.{#ch5_11_v15310}"
-    $ show_sprites(("s 1", "t 5"))
+    $ show_sprites(("t 1", "s 3 happy"))
     voice "ch5.11_s_006"
     s "I see. I am glad you say that, Tabitha.{#ch5_11_v8672}"
+    $ show_sprites(("t 1", "s 1"))
     voice "ch5.11_s_007"
     s "But now it is finally… really over, huh.{#ch5_11_v8673}"
     voice "ch5.11_t_006"
@@ -37,25 +41,27 @@ label ch5_11_date_tabitha:
     s "Passes, huh…{#ch5_11_v8674}"
     voice "ch5.11_t_007"
     t "In happy times and painful times, what matters is knowing that moment.{#ch5_11_v15312}"
-    $ show_sprites(("s 3 sad", "t 5"))
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch5.11_s_009"
     s "Yeah. So today is the end of our special days.{#ch5_11_v8675}"
     voice "ch5.11_t_008"
     t "Yes.{#ch5_11_v15313}"
     voice "ch5.11_t_009"
     t "But, looking at it the other way, up to today we were in a special time.{#ch5_11_v15314}"
+    $ show_sprites(("t 4", "s 3 sad"))
     voice "ch5.11_t_010"
     t "…Can I ask you something?{#ch5_11_v15315}"
+    $ show_sprites(("t 4", "s 1"))
     voice "ch5.11_s_010"
     s "Hm?{#ch5_11_v8676}"
     voice "ch5.11_t_011"
     t "About your confession in the play.{#ch5_11_v15316}"
-    $ show_sprites(("s 3 sad", "t 5"))
+    $ show_sprites(("t 4", "s 3 sad"))
     voice "ch5.11_s_011"
     s "Well, that is…{#ch5_11_v8677}"
     voice "ch5.11_t_012"
     t "You dodged the question earlier.{#ch5_11_v15317}"
-    $ show_sprites(("s 4", "t 5"))
+    $ show_sprites(("t 4", "s 1 sad"))
     voice "ch5.11_s_012"
     s "Sorry.{#ch5_11_v8678}"
     voice "ch5.11_t_013"
@@ -64,7 +70,7 @@ label ch5_11_date_tabitha:
     t "I thought that in a play, you put on a visible mask and create a fictional world onstage.{#ch5_11_v15319}"
     voice "ch5.11_t_015"
     t "That is what I thought.{#ch5_11_v15320}"
-    $ show_sprites(("s 3 sad", "t 5"))
+    $ show_sprites(("t 4", "s 3 sad"))
     voice "ch5.11_s_013"
     s "Um… Tabitha?{#ch5_11_v8679}"
     voice "ch5.11_t_016"
@@ -86,60 +92,76 @@ label ch5_11_date_tabitha:
             jump ch5_11_date_tabitha_1122
 
 label ch5_11_date_tabitha_1120:
-    $ show_sprites(("s 4", "t 5"))
+    $ show_sprites(("t 4", "s 1 sad"))
     voice "ch5.11_s_015"
     s "I do not know. Honestly, I had not thought about it that deeply.{#ch5_11_v8681}"
     voice "ch5.11_t_020"
     t "I see.{#ch5_11_v15325}"
+    $ show_sprites(("t 4", "s 1"))
     voice "ch5.11_s_016"
     s "…Still, I cannot say where it began or ended.{#ch5_11_v8682}"
     voice "ch5.11_s_017"
     s "I do not think I held you because of some mask or because we were acting. Probably.{#ch5_11_v8683}"
+    $ show_sprites(("t 4 sad", "s 1"))
     voice "ch5.11_t_021"
     t "You can leave out 'probably.'{#ch5_11_v15326}"
     jump ch5_11_date_tabitha_1123
 
 label ch5_11_date_tabitha_1121:
+    $ show_sprites(("t 4", "s 1"))
     voice "ch5.11_s_018"
     s "Maybe I meant all of it.{#ch5_11_v8684}"
+    $ show_sprites(("t 4 angry", "s 1"))
     voice "ch5.11_t_022"
     t "I will recommend a good hospital.{#ch5_11_v15327}"
+    $ show_sprites(("t 4 angry", "s 3 angry"))
     voice "ch5.11_s_019"
     s "H-hey, wait!{#ch5_11_v8685}"
     voice "ch5.11_t_023"
     t "If you cannot take off your mask, that is an illness. It is very frightening.{#ch5_11_v15328}"
+    $ show_sprites(("t 4 angry", "s 3 sad"))
     voice "ch5.11_s_020"
     s "Maybe I did feel something as the character…{#ch5_11_v8686}"
     voice "ch5.11_s_021"
     s "But I think it is true that those were my feelings then…{#ch5_11_v8687}"
+    $ show_sprites(("t 4", "s 3 sad"))
     voice "ch5.11_t_024"
     t "Really?{#ch5_11_v15329}"
+    $ show_sprites(("t 4", "s 1 sad"))
     voice "ch5.11_s_022"
     s "P-probably. But I mean how I felt then.{#ch5_11_v8688}"
     jump ch5_11_date_tabitha_1123
 
 label ch5_11_date_tabitha_1122:
+    $ show_sprites(("t 4", "s 3 angry"))
     voice "ch5.11_s_023"
     s "T-Tabitha, what about you?!{#ch5_11_v8689}"
+    $ show_sprites(("t 4 sad", "s 3 angry"))
     voice "ch5.11_t_025"
     t "Me?{#ch5_11_v15330}"
     voice "ch5.11_s_024"
     s "What did you think when you heard my confession then?!{#ch5_11_v8690}"
+    $ show_sprites(("t 4 angry", "s 3 angry"))
     voice "ch5.11_t_026"
     t "It is unfair to answer a question with a question. I cannot answer.{#ch5_11_v15331}"
+    $ show_sprites(("t 4 angry", "s 1 angry"))
     voice "ch5.11_s_025"
     s "Then do not ask me.{#ch5_11_v8691}"
     voice "ch5.11_t_027"
     t "Hm.{#ch5_11_v15332}"
+    $ show_sprites(("t 4 angry", "s 1"))
     voice "ch5.11_s_026"
     s "All I can say is that it was not all acting. That is about it.{#ch5_11_v8692}"
+    $ show_sprites(("t 4", "s 1"))
     voice "ch5.11_t_028"
     t "I see. Maybe it was the same for me.{#ch5_11_v15333}"
     jump ch5_11_date_tabitha_1123
 
 label ch5_11_date_tabitha_1123:
+    $ show_sprites(("t 1", "s 1"))
     voice "ch5.11_t_029"
     t "Still, I am glad I asked.{#ch5_11_v15334}"
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch5.11_s_027"
     s "I was sweating over here. Give me a little warning next time.{#ch5_11_v8693}"
     voice "ch5.11_t_030"
@@ -148,29 +170,33 @@ label ch5_11_date_tabitha_1123:
 
 label ch5_11_date_haruna:
     $ fade_fx("theatre_inside_2", new_music="t21")
-    $ show_sprites(("ha 1"))
+    $ show_sprites(("ha 2 sad",))
     voice "ch5.11_ha_001"
     ha "Sigh… It is over now…{#ch5_11_v1661}"
-    $ show_sprites(("ha 1", "s 1"))
+    $ show_sprites(("ha 2 sad", "s 1"))
     voice "ch5.11_s_074"
     s "Haruna, there you are.{#ch5_11_v8709}"
+    $ show_sprites(("ha 2", "s 1"))
     voice "ch5.11_ha_002"
     ha "…Oh, Hiraga-kun!{#ch5_11_v1662}"
     voice "ch5.11_s_075"
     s "What are you doing here?{#ch5_11_v8710}"
     voice "ch5.11_ha_003"
     ha "Nothing, I was just feeling a little sentimental.{#ch5_11_v1663}"
+    $ show_sprites(("ha 2 sad", "s 1"))
     voice "ch5.11_ha_004"
     ha "…The festival-like bustle of our days onstage has finally come to an end.{#ch5_11_v1664}"
+    $ show_sprites(("ha 2 sad", "s 1 sad"))
     voice "ch5.11_s_076"
     s "…Yeah.{#ch5_11_v8711}"
     voice "ch5.11_ha_005"
     ha "I had never been surrounded by so many people, so I got nervous.{#ch5_11_v1665}"
     voice "ch5.11_ha_006"
     ha "…At first, I was desperately trying to imagine the audience as potatoes.{#ch5_11_v1666}"
+    $ show_sprites(("ha 2 sad", "s 1"))
     voice "ch5.11_s_077"
     s "Oh, I did that too.{#ch5_11_v8712}"
-    $ show_sprites(("ha 2", "s 1"))
+    $ show_sprites(("ha 2 happy", "s 1"))
     voice "ch5.11_ha_007"
     ha "But it was fun.{#ch5_11_v1667}"
     voice "ch5.11_ha_008"
@@ -181,9 +207,10 @@ label ch5_11_date_haruna:
     s "But we really did manage to pull it off, huh?{#ch5_11_v8714}"
     voice "ch5.11_ha_009"
     ha "Heehee.{#ch5_11_v1669}"
-    $ show_sprites(("ha 1", "s 1"))
+    $ show_sprites(("ha 2 happy", "s 1 happy"))
     voice "ch5.11_s_080"
     s "Well, you had a strong reason: getting your bag back.{#ch5_11_v8715}"
+    $ show_sprites(("ha 2 sad", "s 1 happy"))
     voice "ch5.11_ha_010"
     ha "Um, well, about that… You see… Actually…{#ch5_11_v1670}"
     voice "ch5.11_ha_011"
@@ -198,41 +225,51 @@ label ch5_11_date_haruna:
             jump ch5_11_date_haruna_1127
 
 label ch5_11_date_haruna_1125:
+    $ show_sprites(("ha 2 sad", "s 1"))
     voice "ch5.11_s_081"
     s "A picture of a pet?{#ch5_11_v8716}"
     voice "ch5.11_ha_012"
     ha "…No.{#ch5_11_v1672}"
+    $ show_sprites(("ha 2 shy", "s 1"))
     voice "ch5.11_ha_013"
     ha "I-it is a picture of you, Hiraga-kun…"
     jump ch5_11_date_haruna_1128
 
 label ch5_11_date_haruna_1126:
+    $ show_sprites(("ha 2 sad", "s 3 happy"))
     voice "ch5.11_s_082"
     s "A picture of your boyfriend, maybe?{#ch5_11_v8717}"
     th "…That would make me really jealous.{#ch5_11_th_002}"
+    $ show_sprites(("ha 2 sad", "s 1 sad"))
     voice "ch5.11_ha_014"
     ha "…No. It is similar, but different.{#ch5_11_v1674}"
+    $ show_sprites(("ha 2 shy", "s 1 sad"))
     voice "ch5.11_ha_015"
     ha "I-it is a picture of you, Hiraga-kun…"
     jump ch5_11_date_haruna_1128
 
 label ch5_11_date_haruna_1127:
+    $ show_sprites(("ha 2 sad", "s 3 shy"))
     voice "ch5.11_s_083"
     s "A picture of me?{#ch5_11_v8718}"
     th "…As if that could be it!{#ch5_11_th_003}"
+    $ show_sprites(("ha 2 angry", "s 1 shy"))
     voice "ch5.11_ha_016"
     ha "…!!!{#ch5_11_v1676}"
+    $ show_sprites(("ha 2 shy", "s 1 shy"))
     voice "ch5.11_ha_017"
     ha "H-how did you know?!{#ch5_11_v1677}"
     jump ch5_11_date_haruna_1128
 
 label ch5_11_date_haruna_1128:
+    $ show_sprites(("ha 2 shy", "s 3 sad"))
     voice "ch5.11_s_084"
     s "…Huh? Mine?{#ch5_11_v8719}"
     voice "ch5.11_ha_018"
     ha "Yes. Here.{#ch5_11_v1678}"
     $ show_sprites(())
     $ dissolve_fx("si_earth", type="cg")
+    $ show_sprites(None)
     voice "ch5.11_s_085"
     s "Oh, it really is me.{#ch5_11_v8720}"
     voice "ch5.11_s_086"
@@ -244,7 +281,7 @@ label ch5_11_date_haruna_1128:
     th "I-it is true… She kept a picture of me in her bag.{#ch5_11_th_004}"
     th "Whoa… It did not bother me before, but now that I have noticed it… I am getting embarrassed.{#ch5_11_th_005}"
     $ fade_fx("theatre_inside_2")
-    $ show_sprites(("ha 1", "s 1"))
+    $ show_sprites(("ha 2 shy", "s 1 sad"))
     voice "ch5.11_ha_020"
     ha "This is a secret just between Hiraga-kun and me, okay?{#ch5_11_v1680}"
     voice "ch5.11_s_088"
@@ -255,7 +292,7 @@ label ch5_11_date_haruna_1128:
 
 label ch5_11_date_henrietta:
     $ fade_fx("theatre_inside", new_music="t21")
-    $ show_sprites(("s 1"))
+    $ show_sprites(("s 1",))
     voice "ch5.11_s_089"
     s "…Princess, may I come in?{#ch5_11_v8724}"
     voice "ch5.11_h_001"
@@ -264,10 +301,12 @@ label ch5_11_date_henrietta:
     s "E-excuse me…{#ch5_11_v8725}"
     $ show_sprites(("h 3"))
     $ fade_fx("room_table_night")
+    $ show_sprites(("h 4",))
     voice "ch5.11_s_091"
     s "…Huh?{#ch5_11_v8726}"
     $ show_sprites(("h 3", "s 4"))
     th "…Come on. Why is the princess wearing the queen's formal dress in a room like this?!{#ch5_11_th_006}"
+    $ show_sprites(("h 4", "s 3 sad"))
     voice "ch5.11_s_092"
     s "…Er, um… Princess?{#ch5_11_v8727}"
     voice "ch5.11_h_002"
@@ -278,12 +317,15 @@ label ch5_11_date_henrietta:
     h "From now on, I must return to the castle.{#ch5_11_v350}"
     th "…That is right. Once the play is over, the princess has to return to the castle.{#ch5_11_th_007}"
     th "Maybe the time she spent onstage was what she treasured most.{#ch5_11_th_008}"
+    $ show_sprites(("h 4 sad", "s 3 sad"))
     voice "ch5.11_h_004"
     h "…You have truly helped me. I intend to thank everyone, but I also wanted to ask you something, my familiar.{#ch5_11_v351}"
+    $ show_sprites(("h 4 sad", "s 1 sad"))
     voice "ch5.11_s_094"
     s "What is it?{#ch5_11_v8729}"
     $ show_sprites(())
     $ dissolve_fx("h_hug_s", type="cg")
+    $ show_sprites(None)
     voice "ch5.11_h_005"
     h "Honestly, how much of that confession in the play did you mean?{#ch5_11_v352}"
     voice "ch5.11_s_095"
@@ -478,44 +520,53 @@ label ch5_11_date_siesta_1113:
 
 label ch5_11_date_kirche_1115:
     $ fade_fx("theatre_inside", new_music="t21")
+    $ show_sprites(("k 2 sad", "s 3 angry"))
     voice "ch5.11_s_049"
     s "Stop! Stop, Kirche!{#ch5_11_v8704}"
     voice "ch5.11_k_007"
     k "…What is it, darling?{#ch5_11_v2808}"
+    $ show_sprites(("k 2 sad", "s 3 sad"))
     voice "ch5.11_s_050"
     s "Um… That sort of thing…{#ch5_11_v8705}"
     voice "ch5.11_k_008"
     k "Honestly… That is just like you, darling.{#ch5_11_v2809}"
+    $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_015"
     k "Hm, fine. I will forgive you today.{#ch5_11_v2810}"
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1116:
     $ fade_fx("theatre_inside", new_music="t21")
+    $ show_sprites(("k 2 sad", "s 3 sad"))
     voice "ch5.11_s_051"
     s "Y-yes.{#ch5_11_v8706}"
     voice "ch5.11_k_009"
     k "Really?{#ch5_11_v2811}"
     voice "ch5.11_s_052"
     s "Really…{#ch5_11_v8707}"
+    $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_010"
     k "All right. I will forgive you today."
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1117:
     $ fade_fx("theatre_inside", new_music="t21")
+    $ show_sprites(("k 2 sad", "s 3 sad"))
     voice "ch5.11_s_053"
     s "No.{#ch5_11_v8708}"
     voice "ch5.11_k_011"
     k "…Darling.{#ch5_11_v2813}"
     th "I should not have refused here, should I?{#ch5_11_th_010}"
+    $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_012"
     k "All right. I will forgive you today."
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1118:
+    $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_013"
     k "Still, I envy a love that burns both body and soul.{#ch5_11_v2815}"
+    $ show_sprites(("k 2 shy", "s 3 sad"))
     voice "ch5.11_k_014"
     k "Do you not feel the same, darling?{#ch5_11_v2816}"
     jump ch5_11_scene_343

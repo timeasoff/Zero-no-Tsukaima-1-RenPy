@@ -28,7 +28,7 @@ init 999 python:
         qa_original_sprites = show_sprites
         def qa_check_sprites(chars=None, *args, **kwargs):
             result = qa_original_sprites(chars, *args, **kwargs)
-            for name in ("g 2 angry", "g 2 sad", "h 1 angry", "h 1 sad", "si 2", "si 2 sad"):
+            for name in ("g 2 angry", "g 2 sad", "h 1 angry", "h 1 sad", "si 2", "si 2 sad", "h 4 happy", "t 4 shy"):
                 if name in ([chars] if isinstance(chars, str) else chars or []):
                     assert name in renpy.list_images(), name
                     assert any(slot[1] == name for slot in store._sprite_slots.values()), name

@@ -86,6 +86,7 @@ label ch10_1449:
     ha "…… "
     # JA[null]: ハルナ：……。
     # （……な、なんだよ。 / この重く張り詰めた空気は？）  [voice null]
+    $ show_sprites(("t 1 angry", "ha 1 sad"))
     th "What is this? / This heavy, tense atmosphere.{#ch10_s_119b}"
     # JA[null]: （……な、なんだよ。 / この重く張り詰めた空気は？）
     $ show_sprites(("t 1 angry", "s 1 sad"))
@@ -96,6 +97,7 @@ label ch10_1449:
     th "Whoa, is Tabitha really / furious?{#ch10_s_120}"
     # JA[null]: （うわっ、あのタバサがめちゃくちゃ / 怒ってる？）
     # タバサ：棚の掃除が雑。 / 本を濡らしてはダメ。  [voice 15527]
+    $ show_sprites(("t 4 angry", "ha 1 sad"))
     voice "ch10_t_004"
     t "The shelves are cleaned sloppily. / Don't get the books wet. {#ch10_t_004}"
     # JA[15527]: タバサ：棚の掃除が雑。 / 本を濡らしてはダメ。
@@ -113,24 +115,24 @@ label ch10_1449:
     # ==== SCENE 1450 ====
 label ch10_1450:
     $ fade_fx("library", new_music="t8")
-    $ show_sprites(("s 3 sad",))
     # サイト：ごめんな。 / 春奈は、まだこういう仕事慣れてないからさ。  [voice 10178]
+    $ show_sprites(("t 4 angry", "s 3 sad"))
     voice "ch10_s_122"
     s "Sorry. / Haruna isn't used to this kind of work yet. {#ch10_s_122}"
     # JA[10178]: サイト：ごめんな。 / 春奈は、まだこういう仕事慣れてないからさ。
     $ tndl(-30)
-    $ show_sprites(("ha 1 sad",))
     # ハルナ：ご、ごめんなさい。  [voice 1967]
+    $ show_sprites(("t 4 angry", "ha 1 sad"))
     voice "ch10_h_107"
     ha "I-I'm sorry. {#ch10_h_107}"
     # JA[1967]: ハルナ：ご、ごめんなさい。
-    $ show_sprites(("t 1",))
     # タバサ：貴重な本もあるの。 / 気をつけて。  [voice 15528]
+    $ show_sprites(("t 1 angry", "ha 1 sad"))
     voice "ch10_t_005"
     t "Some of the books are rare. / Be careful. "
     # JA[15528]: タバサ：貴重な本もあるの。 / 気をつけて。
-    $ show_sprites(("ha 1 happy",))
     # ハルナ：はい！ / 気をつけます！  [voice 1968]
+    $ show_sprites(("t 1 angry", "ha 1 angry"))
     voice "ch10_h_108"
     ha "Yes! / I'll be careful! {#ch10_h_108}"
     # JA[1968]: ハルナ：はい！ / 気をつけます！
@@ -139,8 +141,8 @@ label ch10_1450:
     # ==== SCENE 1451 ====
 label ch10_1451:
     $ fade_fx("library", new_music="t8")
-    $ show_sprites(("s 1 sad", "ha 1 sad"))
     # サイト：だ、だめじゃないか、春奈！ / 本を水に濡らすなんて！  [voice 10179]
+    $ show_sprites(("s 1 angry", "ha 1 sad"))
     voice "ch10_s_123"
     s "N-No good, Haruna! / Getting the books wet! {#ch10_s_123}"
     # JA[10179]: サイト：だ、だめじゃないか、春奈！ / 本を水に濡らすなんて！
@@ -153,8 +155,8 @@ label ch10_1451:
     voice "ch10_h_110"
     ha "I'll be careful from now on! {#ch10_h_110}"
     # JA[1970]: ハルナ：これから気をつけます！
-    $ show_sprites(("t 1",))
     # タバサ：貴重な本もあるの。 / 気をつけて。  [voice 15529]
+    $ show_sprites(("t 1 angry", "ha 1 sad"))
     voice "ch10_t_006"
     t "Some of the books are rare. / Be careful. "
     # JA[15529]: タバサ：貴重な本もあるの。 / 気をつけて。
@@ -163,18 +165,18 @@ label ch10_1451:
     # ==== SCENE 1452 ====
 label ch10_1452:
     $ fade_fx("library", new_music="t8")
-    $ show_sprites(("s 3 sad",))
     # サイト：ご、ごめん。 / タバサ！  [voice 10180]
+    $ show_sprites(("t 4 angry", "s 1 sad"))
     voice "ch10_s_124"
     s "I-I'm sorry. / Tabitha! {#ch10_s_124}"
     # JA[10180]: サイト：ご、ごめん。 / タバサ！
-    $ show_sprites(("t 1 angry",))
     # タバサ：なんであなたまで謝るの？  [voice 15530]
+    $ show_sprites(("t 1", "s 1 sad"))
     voice "ch10_t_007"
     t "Why are you apologizing too? {#ch10_t_007}"
     # JA[15530]: タバサ：なんであなたまで謝るの？
-    $ show_sprites(("s 3 sad",))
     # サイト：え、ええと、 / ほら、俺、春奈の保護者みたいな……。 / そんな感じ？  [voice 10181]
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch10_s_125"
     s "W-Well, you see, I'm kind of / Haruna's guardian… / Something like that? {#ch10_s_125}"
     # JA[10181]: サイト：え、ええと、 / ほら、俺、春奈の保護者みたいな……。 / そんな感じ？
@@ -183,6 +185,7 @@ label ch10_1452:
     t "Yes. {#ch10_t_008}"
     # JA[15531]: タバサ：そう。
     # タバサ：貴重な本もあるの。 / 気をつけて。  [voice 15532]
+    $ show_sprites(("t 1 angry", "s 3 sad"))
     voice "ch10_t_009"
     t "Some of the books are rare. / Be careful. "
     # JA[15532]: タバサ：貴重な本もあるの。 / 気をつけて。
@@ -191,12 +194,13 @@ label ch10_1452:
     # ==== SCENE 1453 (конвергенция; move() → возврат к карте) ====
 label ch10_1453:
     $ fade_fx("library", new_music="t8")
-    $ show_sprites(("t 1 angry", "s 1", "ha 1 sad"))
     # タバサ：部屋に帰る。  [voice 15533]
+    $ show_sprites(("t 4 angry", "ha 1 angry"))
     voice "ch10_t_010"
     t "I'm going back to my room. {#ch10_t_010}"
     # JA[15533]: タバサ：部屋に帰る。
     # サイト：本当にすまんな。  [voice 10182]
+    $ show_sprites(("t 4 angry", "s 1 sad"))
     voice "ch10_s_126"
     s "I'm truly sorry. {#ch10_s_126}"
     # JA[10182]: サイト：本当にすまんな。
@@ -204,10 +208,12 @@ label ch10_1453:
     t "…… "
     # JA[null]: タバサ：……。
     # ハルナ：ありがとう、平賀くん。 / タバサさん本気で怒ってたの。 / 助かったわ。  [voice 1971]
+    $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch10_h_111"
     ha "Thank you, Hiraga-kun. / Tabitha was really angry. / You saved me. {#ch10_h_111}"
     # JA[1971]: ハルナ：ありがとう、平賀くん。 / タバサさん本気で怒ってたの。 / 助かったわ。
     # サイト：いいっていいって。 / んじゃ、頑張れよ。  [voice 10183]
+    $ show_sprites(("ha 1 sad", "s 3"))
     voice "ch10_s_127"
     s "It's fine, it's fine. / Well, hang in there. {#ch10_s_127}"
     # JA[10183]: サイト：いいっていいって。 / んじゃ、頑張れよ。
@@ -218,13 +224,13 @@ label ch10_1453:
     # ==== SCENE 1454 (кабинет директора) ====
 label ch10_1454:
     $ fade_fx("osman_cabinet", new_music="t31")
-    $ show_sprites(("s 1",))
     # サイト：失礼しまーす。  [voice 10184]
+    $ show_sprites(("s 1",))
     voice "ch10_s_128"
     s "Pardon me! {#ch10_s_128}"
     # JA[10184]: サイト：失礼しまーす。
-    $ show_sprites(("o 1 angry",))
     # オスマン：何じゃと！？  [voice 4359]
+    $ show_sprites(("o 1 angry",))
     voice "ch10_o_012"
     o "What was that!? {#ch10_o_012}"
     # JA[4359]: オスマン：何じゃと！？
@@ -238,13 +244,13 @@ label ch10_1454:
     voice "ch10_o_013"
     o "You threw away that envelope!? {#ch10_o_013}"
     # JA[4360]: オスマン：あの封筒を捨ててしまったじゃと！？
-    $ show_sprites(("ha 1 sad",))
     # ハルナ：も、申し訳ありません……。  [voice 1972]
+    $ show_sprites(("o 1 angry", "ha 1 sad"))
     voice "ch10_h_112"
     ha "I-I'm terribly sorry… {#ch10_h_112}"
     # JA[1972]: ハルナ：も、申し訳ありません……。
-    $ show_sprites(("o 1",))
     # オスマン：『重要書類』と書いておいたはずなんじゃが。  [voice 4361]
+    $ show_sprites(("o 1", "ha 1 sad"))
     voice "ch10_o_014"
     o "I'm sure I wrote 'Important documents' on it. {#ch10_o_014}"
     # JA[4361]: オスマン：『重要書類』と書いておいたはずなんじゃが。
@@ -253,16 +259,17 @@ label ch10_1454:
     ha "I-I'm sorry. / I still can't read the letters of this world. {#ch10_h_113}"
     # JA[1973]: ハルナ：す、すみません。 / こちらの世界の文字がまだ読めなくて。
     # オスマン：そうじゃったのう。 / メイドの修行と併せて、 / 読み書きの勉強も必要なようじゃな。  [voice 4362]
+    $ show_sprites(("o 1 sad", "ha 1 sad"))
     voice "ch10_o_015"
     o "I see. / Along with her maid training, / she'll need to study reading and writing too. {#ch10_o_015}"
     # JA[4362]: オスマン：そうじゃったのう。 / メイドの修行と併せて、 / 読み書きの勉強も必要なようじゃな。
-    $ show_sprites(("s 3 sad",))
     # サイト：あの、学院長？  [voice 10185]
+    $ show_sprites(("o 1 sad", "s 3 sad"))
     voice "ch10_s_131"
     s "Um, Headmaster? {#ch10_s_131}"
     # JA[10185]: サイト：あの、学院長？
-    $ show_sprites(("o 1",))
     # オスマン：おお、サイトくんか。  [voice 4363]
+    $ show_sprites(("o 1", "s 3 sad"))
     voice "ch10_o_016"
     o "Oh, Saito-kun? {#ch10_o_016}"
     # JA[4363]: オスマン：おお、サイトくんか。
@@ -277,8 +284,8 @@ label ch10_1454:
     # ==== SCENE 1455 ====
 label ch10_1455:
     $ fade_fx("osman_cabinet", new_music="t31")
-    $ show_sprites(("o 1", "s 3 sad"))
     # サイト：重要書類なら、まだ探しに行っても / まだ間に合うかもしれません。 / 俺も手伝いますよ。  [voice 10186]
+    $ show_sprites(("o 1", "s 1"))
     voice "ch10_s_132"
     s "If it's important documents, we might still make it / if we go look now. / I'll help too. {#ch10_s_132}"
     # JA[10186]: サイト：重要書類なら、まだ探しに行っても / まだ間に合うかもしれません。 / 俺も手伝いますよ。
@@ -291,12 +298,13 @@ label ch10_1455:
     voice "ch10_o_018"
     o "Well then, I'll go look for them, Haruna. / From now on, be more careful. {#ch10_o_018}"
     # JA[4365]: オスマン：では、わしが探しに行ってくるぞハルナ。 / これからは気を付けてくだされよ。
-    $ show_sprites(("ha 1 angry",))
     # ハルナ：は、はい。 / 学院長！  [voice 1974]
+    $ show_sprites(("o 1", "ha 1 angry"))
     voice "ch10_h_114"
     ha "Y-Yes. / Headmaster! "
     # JA[1974]: ハルナ：は、はい。 / 学院長！
     # ハルナ：じ、じゃあ平賀くん。 / 行ってきます！  [voice 1975]
+    $ show_sprites(("o 1", "ha 1"))
     voice "ch10_h_115"
     ha "W-Well then, Hiraga-kun. / I'm off! {#ch10_h_115}"
     # JA[1975]: ハルナ：じ、じゃあ平賀くん。 / 行ってきます！
@@ -305,32 +313,32 @@ label ch10_1455:
     # ==== SCENE 1456 ====
 label ch10_1456:
     $ fade_fx("osman_cabinet", new_music="t31")
-    $ show_sprites(("o 1", "s 3 sad"))
     # サイト：す、すいませんでした。 / 学院長！  [voice 10187]
+    $ show_sprites(("o 1", "s 1 sad"))
     voice "ch10_s_133"
     s "I-I'm sorry. / Headmaster! {#ch10_s_133}"
     # JA[10187]: サイト：す、すいませんでした。 / 学院長！
-    $ show_sprites(("o 1 angry",))
     # オスマン：サイトくんが謝ることでもあるまい。 / まあ、もう起こってしまったことじゃ。 / こぼしたワインはグラスに戻らないと言うしの。  [voice 4366]
     voice "ch10_o_019"
     o "It's not something you need to apologize for, Saito-kun. / Well, what's done is done. / They say spilt wine won't go back into the glass. {#ch10_o_019}"
     # JA[4366]: オスマン：サイトくんが謝ることでもあるまい。 / まあ、もう起こってしまったことじゃ。 / こぼしたワインはグラスに戻らないと言うしの。
     # オスマン：そ、それよりも、早く封筒を探しに行かねば！  [voice 4367]
+    $ show_sprites(("o 1 angry", "s 1 sad"))
     voice "ch10_o_020"
     o "M-More than that, we must find that envelope quickly! {#ch10_o_020}"
     # JA[4367]: オスマン：そ、それよりも、早く封筒を探しに行かねば！
-    $ show_sprites(("ha 1 angry",))
     # ハルナ：は、はい。 / 学院長！  [voice 1976]
+    $ show_sprites(("o 1 angry", "ha 1 angry"))
     voice "ch10_h_116"
     ha "Y-Yes. / Headmaster! "
     # JA[1976]: ハルナ：は、はい。 / 学院長！
-    $ show_sprites(("s 1",))
     # サイト：俺も手伝います。  [voice 10188]
+    $ show_sprites(("s 1", "ha 1 angry"))
     voice "ch10_s_134"
     s "I'll help too. {#ch10_s_134}"
     # JA[10188]: サイト：俺も手伝います。
-    $ show_sprites(("ha 1 shy",))
     # ハルナ：ごめんね、平賀くん……。  [voice 1977]
+    $ show_sprites(("s 1", "ha 4 sad"))
     voice "ch10_h_117"
     ha "Sorry, Hiraga-kun… {#ch10_h_117}"
     # JA[1977]: ハルナ：ごめんね、平賀くん……。
@@ -339,29 +347,29 @@ label ch10_1456:
     # ==== SCENE 1457 ====
 label ch10_1457:
     $ fade_fx("osman_cabinet", new_music="t31")
-    $ show_sprites(("o 1", "s 3 sad"))
     # サイト：春奈のことは許してやってください。  [voice 10189]
+    $ show_sprites(("o 1", "s 1 sad"))
     voice "ch10_s_135"
     s "Please forgive Haruna. {#ch10_s_135}"
     # JA[10189]: サイト：春奈のことは許してやってください。
-    $ show_sprites(("ha 1 shy",))
     # ハルナ：平賀くん……。  [voice 1978]
+    $ show_sprites(("ha 4 sad", "s 1 sad"))
     voice "ch10_h_118"
     ha "Hiraga-kun… {#ch10_h_118}"
     # JA[1978]: ハルナ：平賀くん……。
     $ tndl(-30)
-    $ show_sprites(("o 1 sad",))
     # オスマン：し、仕方がないのう。 / こちらも事情は承知のうえじゃ。  [voice 4368]
+    $ show_sprites(("o 1 sad", "s 1 sad"))
     voice "ch10_o_021"
     o "I-It can't be helped. / We know the circumstances, too. {#ch10_o_021}"
     # JA[4368]: オスマン：し、仕方がないのう。 / こちらも事情は承知のうえじゃ。
-    $ show_sprites(("s 1",))
     # サイト：あ、ありがとうございます。 / 学院長。  [voice 10190]
+    $ show_sprites(("o 1 sad", "s 1"))
     voice "ch10_s_136"
     s "Ah, thank you. / Headmaster. {#ch10_s_136}"
     # JA[10190]: サイト：あ、ありがとうございます。 / 学院長。
-    $ show_sprites(("o 1",))
     # オスマン：それよりも、封筒を探しに行く方が / よさそうじゃの。  [voice 4369]
+    $ show_sprites(("o 1", "s 1"))
     voice "ch10_o_022"
     o "More than that, we should go look for the envelope. {#ch10_o_022}"
     # JA[4369]: オスマン：それよりも、封筒を探しに行く方が / よさそうじゃの。
@@ -369,13 +377,13 @@ label ch10_1457:
     voice "ch10_o_023"
     o "Will the two of you help me? {#ch10_o_023}"
     # JA[4370]: オスマン：２人とも手伝ってもらえるかの？
-    $ show_sprites(("ha 1 angry",))
     # ハルナ：はい。 / 学院長！  [voice 1979]
+    $ show_sprites(("o 1", "ha 1 angry"))
     voice "ch10_h_119"
     ha "Yes. / Headmaster! {#ch10_h_119}"
     # JA[1979]: ハルナ：はい。 / 学院長！
-    $ show_sprites(("s 1 happy",))
     # サイト：わ、わっかりました～～！  [voice 10191]
+    $ show_sprites(("s 1 angry", "ha 1 angry"))
     voice "ch10_s_137"
     s "Y-Yes!! {#ch10_s_137}"
     # JA[10191]: サイト：わ、わっかりました～～！
@@ -397,13 +405,13 @@ label ch10_1458:
     # ==== SCENE 1459 (кухня) ====
 label ch10_1459:
     $ fade_fx("kitchen", new_music="t29")
-    $ show_sprites(("s 1",))
     # サイト：お、シエスタと春奈がいた。 / でも、何やってるんだ？ / ２人で向き合って。  [voice 10192]
+    $ show_sprites(("s 1",))
     voice "ch10_s_140"
     s "Oh, Siesta and Haruna are here. / What are you doing, / facing each other like that? {#ch10_s_140}"
     # JA[10192]: サイト：お、シエスタと春奈がいた。 / でも、何やってるんだ？ / ２人で向き合って。
-    $ show_sprites(("ha 1 angry", "si 1 angry"))
     # ハルナ：だから、平賀くんに作る分を、 / 少し手伝わせてほしいって、言ってるだけです。  [voice 1980]
+    $ show_sprites(("si 1 angry", "ha 1 angry"))
     voice "ch10_h_120"
     ha "I'm just asking her to let me help / with the part you're making for Hiraga-kun. {#ch10_h_120}"
     # JA[1980]: ハルナ：だから、平賀くんに作る分を、 / 少し手伝わせてほしいって、言ってるだけです。
@@ -412,16 +420,17 @@ label ch10_1459:
     si "Even if you ask, no means no. {#ch10_si_043}"
     # JA[14473]: シエスタ：そう言われても、ダメなものはダメです。
     # シエスタ：厨房に立つのはまだ早いですよ。  [voice 14474]
+    $ show_sprites(("si 1", "ha 1 angry"))
     voice "ch10_si_044"
     si "It's still too early for you to stand in the kitchen. {#ch10_si_044}"
     # JA[14474]: シエスタ：厨房に立つのはまだ早いですよ。
-    $ show_sprites(("s 1 sad",))
     # サイト：……。  [voice 10193]
+    $ show_sprites(("s 1 sad",))
     voice "ch10_s_141"
     s "…… "
     # JA[10193]: サイト：……。
-    $ show_sprites(("ha 1 sad", "si 1 sad"))
     # シエスタ：あ、サイトさん！ / ……あの……その……。  [voice 14475]
+    $ show_sprites(("si 1 angry", "ha 1 sad"))
     voice "ch10_si_045"
     si "Ah, Saito-san! / U-Um… that… {#ch10_si_045}"
     # JA[14475]: シエスタ：あ、サイトさん！ / ……あの……その……。
@@ -429,17 +438,18 @@ label ch10_1459:
     voice "ch10_h_121"
     ha "……T-This is… {#ch10_h_121}"
     # JA[1981]: ハルナ：……こ、これは……。
-    $ show_sprites(("s 1",))
     # サイト：つまり、シエスタが俺のために / 手料理を作ってくれてるのを見て、  [voice 10194]
+    $ show_sprites(("s 1 sad",))
     voice "ch10_s_142"
     s "So, seeing Siesta cooking for me, {#ch10_s_142}"
     # JA[10194]: サイト：つまり、シエスタが俺のために / 手料理を作ってくれてるのを見て、
     # サイト：手伝わせて欲しい、と / 春奈が言ってきたと。  [voice 10195]
+    $ show_sprites(("s 3 sad",))
     voice "ch10_s_143"
     s "Haruna asked if she could help. {#ch10_s_143}"
     # JA[10195]: サイト：手伝わせて欲しい、と / 春奈が言ってきたと。
-    $ show_sprites(("ha 1", "si 1"))
     # シエスタ：は、はい。  [voice 14476]
+    $ show_sprites(("si 1 sad", "ha 1 sad"))
     voice "ch10_si_046"
     si "Y-Yes. {#ch10_si_046}"
     # JA[14476]: シエスタ：は、はい。
@@ -458,33 +468,38 @@ label ch10_1459:
     # ==== SCENE 1460 ====
 label ch10_1460:
     $ fade_fx("kitchen", new_music="t29")
-    $ show_sprites(("s 1", "si 1 sad"))
     # サイト：シエスタ、なにか問題があるの？  [voice 10196]
+    $ show_sprites(("si 1 sad", "s 1"))
     voice "ch10_s_144"
     s "Siesta, is something wrong? {#ch10_s_144}"
     # JA[10196]: サイト：シエスタ、なにか問題があるの？
     # シエスタ：ハルナさんは……その……。 / お料理にはお詳しいみたいなんですが……。  [voice 14477]
+    $ show_sprites(("si 1", "s 1"))
     voice "ch10_si_047"
     si "Haruna-san is… well… / She seems to know a lot about cooking… {#ch10_si_047}"
     # JA[14477]: シエスタ：ハルナさんは……その……。 / お料理にはお詳しいみたいなんですが……。
-    $ show_sprites(("s 1 happy",))
     # シエスタ：実際に作る方は、 / ちょっと……苦手みたいで……。  [voice 14478]
+    $ show_sprites(("si 1 sad", "s 1"))
     voice "ch10_si_048"
     si "But when it comes to actually making things, / she's a little… hopeless… {#ch10_si_048}"
     # JA[14478]: シエスタ：実際に作る方は、 / ちょっと……苦手みたいで……。
     # サイト：ま、まあ。 / 誰にでも間違いはあるって。  [voice 10197]
+    $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch10_s_145"
     s "W-Well, / everybody makes mistakes. {#ch10_s_145}"
     # JA[10197]: サイト：ま、まあ。 / 誰にでも間違いはあるって。
     # シエスタ：そうなんですけど。  [voice 14479]
+    $ show_sprites(("si 1", "s 3 sad"))
     voice "ch10_si_049"
     si "I know, but… {#ch10_si_049}"
     # JA[14479]: シエスタ：そうなんですけど。
     # シエスタ：やっぱり火事を出しかねないのは……。  [voice 14480]
+    $ show_sprites(("si 4 sad", "s 3 sad"))
     voice "ch10_si_050"
     si "I'm just afraid she might start a fire… {#ch10_si_050}"
     # JA[14480]: シエスタ：やっぱり火事を出しかねないのは……。
     # （げっ……）  [voice null]
+    $ show_sprites(("si 4 sad", "s 1 sad"))
     th "Yikes…{#ch10_s_190}"
     # JA[null]: （げっ……）
     jump ch10_1463
@@ -492,20 +507,23 @@ label ch10_1460:
     # ==== SCENE 1461 ====
 label ch10_1461:
     $ fade_fx("kitchen", new_music="t29")
-    $ show_sprites(("s 3 sad", "si 1 angry"))
     # サイト：そんなにダメといわなくても……。  [voice 10198]
+    $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch10_s_146"
     s "You don't have to say 'no' so firmly… {#ch10_s_146}"
     # JA[10198]: サイト：そんなにダメといわなくても……。
     # シエスタ：そうなんですけど、 / とにかく見ていて危なっかしくて。  [voice 14481]
+    $ show_sprites(("si 1 angry", "s 3 sad"))
     voice "ch10_si_051"
     si "I know, but she's just too risky / to watch… {#ch10_si_051}"
     # JA[14481]: シエスタ：そうなんですけど、 / とにかく見ていて危なっかしくて。
     # シエスタ：ナイフの使い方も、カマドの使い方も……。  [voice 14482]
+    $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch10_si_052"
     si "The way she uses a knife, the way she uses the stove… {#ch10_si_052}"
     # JA[14482]: シエスタ：ナイフの使い方も、カマドの使い方も……。
     # （い、いいとこなしだな）  [voice null]
+    $ show_sprites(("si 1 sad", "s 1 sad"))
     th "Nothing she does is any good.{#ch10_s_147}"
     # JA[null]: （い、いいとこなしだな）
     jump ch10_1463
@@ -513,31 +531,34 @@ label ch10_1461:
     # ==== SCENE 1462 ====
 label ch10_1462:
     $ fade_fx("kitchen", new_music="t29")
-    $ show_sprites(("s 1", "si 1 sad"))
     # サイト：別にいいんじゃないの？  [voice 10199]
+    $ show_sprites(("si 1 sad", "s 1"))
     voice "ch10_s_148"
     s "I don't think it's a problem, do you? {#ch10_s_148}"
     # JA[10199]: サイト：別にいいんじゃないの？
     # ハルナ：そ、そうよそうよ！  [voice 1983]
+    $ show_sprites(("ha 1 angry", "s 1"))
     voice "ch10_h_123"
     ha "R-Right, right! {#ch10_h_123}"
     # JA[1983]: ハルナ：そ、そうよそうよ！
     $ tndl(-30)
-    $ show_sprites(("si 1 angry",))
     # シエスタ：ですけど……。 / ダメになった食材はしっかりお給金に / 響くわけで……。  [voice 14483]
+    $ show_sprites(("si 4 sad", "s 1"))
     voice "ch10_si_053"
     si "But… the ingredients she ruins come straight out of / her wages… {#ch10_si_053}"
     # JA[14483]: シエスタ：ですけど……。 / ダメになった食材はしっかりお給金に / 響くわけで……。
     # シエスタ：ハルナさん……。 / どうもそういうお金に無頓着みたいなんです。  [voice 14484]
+    $ show_sprites(("si 1 sad", "s 1"))
     voice "ch10_si_054"
     si "Haruna-san… / She seems completely careless about money. {#ch10_si_054}"
     # JA[14484]: シエスタ：ハルナさん……。 / どうもそういうお金に無頓着みたいなんです。
-    $ show_sprites(("s 3 sad", "si 1"))
     # サイト：そ、そうなの？  [voice 10200]
+    $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch10_s_149"
     s "R-Really? {#ch10_s_149}"
     # JA[10200]: サイト：そ、そうなの？
     # シエスタ：カマドにもどんどん薪をくべちゃって……。 / 薪代も結構バカにならないんですよ？  [voice 14485]
+    $ show_sprites(("si 1 angry", "s 3 sad"))
     voice "ch10_si_055"
     si "She keeps piling wood onto the stove… / The firewood bill is no joke, you know? {#ch10_si_055}"
     # JA[14485]: シエスタ：カマドにもどんどん薪をくべちゃって……。 / 薪代も結構バカにならないんですよ？
@@ -546,37 +567,43 @@ label ch10_1462:
     # ==== SCENE 1463 (конвергенция; move() → возврат к карте) ====
 label ch10_1463:
     $ fade_fx("kitchen", new_music="t29")
-    $ show_sprites(("ha 1 angry", "si 4 sad"))
     # ハルナ：し、仕方ないじゃないですか。 / こんなカマドなんか、初めて見るんだもの。 / 木を燃やしたりするのも……。  [voice 1984]
+    $ show_sprites(("si 4 sad", "ha 1 angry"))
     voice "ch10_h_124"
     ha "I-It can't be helped, can it? / I've never seen a stove like this before. / Even lighting the wood… {#ch10_h_124}"
     # JA[1984]: ハルナ：し、仕方ないじゃないですか。 / こんなカマドなんか、初めて見るんだもの。 / 木を燃やしたりするのも……。
     # シエスタ：それじゃあ、ますます料理なんて / お任せできません。  [voice 14486]
+    $ show_sprites(("si 1 sad", "ha 1 angry"))
     voice "ch10_si_056"
     si "Then I'm even less able to let you / handle the cooking. {#ch10_si_056}"
     # JA[14486]: シエスタ：それじゃあ、ますます料理なんて / お任せできません。
     # シエスタ：そ、それにサイトさんには、 / 美味しい料理を食べてもらいたいですし……。  [voice 14487]
+    $ show_sprites(("si 1 shy", "ha 1 angry"))
     voice "ch10_si_057"
     si "B-Besides, I want Saito-san / to eat something delicious… {#ch10_si_057}"
     # JA[14487]: シエスタ：そ、それにサイトさんには、 / 美味しい料理を食べてもらいたいですし……。
     # シエスタ：というかですね。わたしの作った料理を / 食べてもらいたい、というか…… / なんていうか……いやだもう……。  [voice 14488]
+    $ show_sprites(("si 4 shy", "ha 1 angry"))
     voice "ch10_si_058"
     si "I mean, I want you to eat what I've cooked… / or rather… I don't know… oh, never mind… {#ch10_si_058}"
     # JA[14488]: シエスタ：というかですね。わたしの作った料理を / 食べてもらいたい、というか…… / なんていうか……いやだもう……。
-    $ show_sprites(("s 1", "ha 1", "si 1"))
     # ハルナ：う……。  [voice 1985]
+    $ show_sprites(("si 4 shy", "ha 1 sad"))
     voice "ch10_h_125"
     ha "Ugh… {#ch10_h_125}"
     # JA[1985]: ハルナ：う……。
     # サイト：ま、まあまあ。 / ここはシエスタの言うことに従おうよ。 / なんていっても、メイドの先輩なんだし。  [voice 10201]
+    $ show_sprites(("s 3 sad",))
     voice "ch10_s_150"
     s "W-Wait, wait. / Let's just do what Siesta says. / She is the senior maid, after all. {#ch10_s_150}"
     # JA[10201]: サイト：ま、まあまあ。 / ここはシエスタの言うことに従おうよ。 / なんていっても、メイドの先輩なんだし。
     # ハルナ：平賀くんがそう言うなら。  [voice 1986]
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch10_h_126"
     ha "If Hiraga-kun says so… {#ch10_h_126}"
     # JA[1986]: ハルナ：平賀くんがそう言うなら。
     # サイト：シエスタが料理作るとこ見ててさ、 / 覚えたら、そのうち作ってみたらいいじゃない。  [voice 10202]
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch10_s_151"
     s "Watch Siesta cook, memorize it, / and try making it yourself one of these days. {#ch10_s_151}"
     # JA[10202]: サイト：シエスタが料理作るとこ見ててさ、 / 覚えたら、そのうち作ってみたらいいじゃない。
@@ -585,10 +612,12 @@ label ch10_1463:
     ha "Okay. "
     # JA[1987]: ハルナ：うん。
     # サイト：春奈の料理、楽しみにしてっからさ。  [voice 10203]
+    $ show_sprites(("ha 1", "s 1 happy"))
     voice "ch10_s_152"
     s "I'm looking forward to your cooking, Haruna. {#ch10_s_152}"
     # JA[10203]: サイト：春奈の料理、楽しみにしてっからさ。
     # サイト：じゃあ、今日はここで、 / シエスタの料理を勉強してから、 / 部屋に戻るとしようか。  [voice 10204]
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch10_s_153"
     s "Well then, let's learn from Siesta's cooking here, / then head back to our rooms. {#ch10_s_153}"
     # JA[10204]: サイト：じゃあ、今日はここで、 / シエスタの料理を勉強してから、 / 部屋に戻るとしようか。
@@ -603,18 +632,18 @@ label ch10_1463:
     # ==== SCENE 1464 (коридор) ====
 label ch10_1464:
     $ fade_fx("hallway", new_music="t7")
-    $ show_sprites(("ha 1 sad", "k 1"))
     # （……あれ？ / キュルケと春奈だ）  [voice null]
+    $ show_sprites(("k 1", "ha 1"))
     th "Huh? / It's Kirche and Haruna.{#ch10_s_154}"
     # JA[null]: （……あれ？ / キュルケと春奈だ）
     # （何やってんだ……２人とも……）  [voice null]
     th "What are they doing… both of them…{#ch10_s_155}"
     # JA[null]: （何やってんだ……２人とも……）
     # ハルナ：はぁ、うらやましいです。 / ふにふにのぽよぽよです。  [voice 1989]
+    $ show_sprites(("k 1", "ha 1 sad"))
     voice "ch10_h_129"
     ha "Ah, I'm so jealous. / All squishy and bouncy. {#ch10_h_129}"
     # JA[1989]: ハルナ：はぁ、うらやましいです。 / ふにふにのぽよぽよです。
-    $ show_sprites(("k 4",))
     # （……ぐはっ、女の子の秘密の会話か？）  [voice null]
     th "Ugh… are they having a secret girl talk?{#ch10_s_156}"
     # JA[null]: （……ぐはっ、女の子の秘密の会話か？）
@@ -627,6 +656,7 @@ label ch10_1464:
     ha "Really. / How do you get them so big? {#ch10_h_130}"
     # JA[1990]: ハルナ：本当。 / どうやったらそんなに大きくなれるんですか？
     # キュルケ：そうねえ……。  [voice 3094]
+    $ show_sprites(("k 4", "ha 1 sad"))
     voice "ch10_k_003"
     k "Well, let me see… {#ch10_k_003}"
     # JA[3094]: キュルケ：そうねえ……。
@@ -644,21 +674,23 @@ label ch10_1464:
     # ==== SCENE 1465 ====
 label ch10_1465:
     $ fade_fx("hallway", new_music="t7")
-    $ show_sprites(("ha 1 sad", "k 4"))
     # （……すいません、めちゃめちゃ興味あります）  [voice null]
+    $ show_sprites(("k 4", "ha 1 sad"))
     th "……Sorry, I'm intensely curious.{#ch10_s_158}"
     # JA[null]: （……すいません、めちゃめちゃ興味あります）
     $ tndl(-30)
     # キュルケ：う～ん？  [voice 3095]
+    $ show_sprites(("k 1", "ha 1 sad"))
     voice "ch10_k_004"
     k "Hmm? "
     # JA[3095]: キュルケ：う～ん？
-    $ show_sprites(("k 1 happy",))
     # ハルナ：もったいぶらないで教えてください！  [voice 1991]
+    $ show_sprites(("k 1", "ha 1 angry"))
     voice "ch10_h_131"
     ha "Don't keep us in suspense, tell me! {#ch10_h_131}"
     # JA[1991]: ハルナ：もったいぶらないで教えてください！
     # キュルケ：うふふ、じゃあ、ひとつだけね。  [voice 3096]
+    $ show_sprites(("k 1 happy", "ha 1 angry"))
     voice "ch10_k_005"
     k "Heh heh, just one thing, then. {#ch10_k_005}"
     # JA[3096]: キュルケ：うふふ、じゃあ、ひとつだけね。
@@ -667,8 +699,8 @@ label ch10_1465:
     # ==== SCENE 1466 ====
 label ch10_1466:
     $ fade_fx("hallway", new_music="t7")
-    $ show_sprites(("ha 1 sad", "k 4"))
     # （べ、別に興味なんてないさ。 / ほ、ほんとのほんとに。 / だからこれは聞いてるわけじゃなくて）  [voice null]
+    $ show_sprites(("k 4", "ha 1 sad"))
     th "N-No, I'm not curious at all. / H-Honestly, really. / So this isn't me listening in.{#ch10_s_159}"
     # JA[null]: （べ、別に興味なんてないさ。 / ほ、ほんとのほんとに。 / だからこれは聞いてるわけじゃなくて）
     # （耳に入ってきてるだけなのです。 / 神に誓って、そうなのです）  [voice null]
@@ -676,28 +708,31 @@ label ch10_1466:
     # JA[null]: （耳に入ってきてるだけなのです。 / 神に誓って、そうなのです）
     $ tndl(30)
     # キュルケ：う～ん？  [voice 3097]
+    $ show_sprites(("k 1", "ha 1 sad"))
     voice "ch10_k_006"
     k "Hmm? "
     # JA[3097]: キュルケ：う～ん？
-    $ show_sprites(("ha 1 angry",))
     # キュルケ：ライオンがどうして強いのか分かる？ / それは、もともと強いからよ。  [voice 3098]
+    $ show_sprites(("k 1 happy", "ha 1 sad"))
     voice "ch10_k_007"
     k "You know why a lion is strong? / It's because it was strong to begin with. {#ch10_k_007}"
     # JA[3098]: キュルケ：ライオンがどうして強いのか分かる？ / それは、もともと強いからよ。
-    $ show_sprites(("k 1",))
     # ハルナ：へっ？  [voice 1992]
     voice "ch10_h_132"
     ha "Huh? {#ch10_h_132}"
     # JA[1992]: ハルナ：へっ？
     # キュルケ：それと同じ。 / わたしには理由は分からないし、 / 説明もできないの。  [voice 3099]
+    $ show_sprites(("k 1", "ha 1 sad"))
     voice "ch10_k_008"
     k "It's the same. / I don't know the reason myself, / and I can't explain it. {#ch10_k_008}"
     # JA[3099]: キュルケ：それと同じ。 / わたしには理由は分からないし、 / 説明もできないの。
     # ハルナ：ええ～～っ！ / そんなぁ！  [voice 1993]
+    $ show_sprites(("k 1", "ha 1 angry"))
     voice "ch10_h_133"
     ha "Ehhh!! / No way! {#ch10_h_133}"
     # JA[1993]: ハルナ：ええ～～っ！ / そんなぁ！
     # キュルケ：まあ、そうねぇ。 / ひとつアドバイスをするなら……。  [voice 3100]
+    $ show_sprites(("k 1 happy", "ha 1 angry"))
     voice "ch10_k_009"
     k "Well, well. / If I were to give you one piece of advice… {#ch10_k_009}"
     # JA[3100]: キュルケ：まあ、そうねぇ。 / ひとつアドバイスをするなら……。
@@ -706,19 +741,22 @@ label ch10_1466:
     # ==== SCENE 1467 ====
 label ch10_1467:
     $ fade_fx("hallway", new_music="t7")
-    $ show_sprites(("ha 1 angry", "k 1 angry"))
     # （……お、女の子って大胆だなあ）  [voice null]
+    $ show_sprites(("k 4", "ha 1 sad"))
     th "Oh, girls are awfully bold, aren't they.{#ch10_s_161}"
     # JA[null]: （……お、女の子って大胆だなあ）
     # ハルナ：はあ、張りのあるふにふにのぽよぽよ。 / いったい何が詰まってるんですか！？  [voice 1994]
+    $ show_sprites(("k 4", "ha 4 sad"))
     voice "ch10_h_134"
     ha "Ah, so firm and squishy and bouncy. / What on earth is inside there!? {#ch10_h_134}"
     # JA[1994]: ハルナ：はあ、張りのあるふにふにのぽよぽよ。 / いったい何が詰まってるんですか！？
     # キュルケ：し、知らないわよ！  [voice 3101]
+    $ show_sprites(("k 1 angry", "ha 4 sad"))
     voice "ch10_k_010"
     k "I-I don't know! {#ch10_k_010}"
     # JA[3101]: キュルケ：し、知らないわよ！
     # キュルケ：分かったわ。 / ねぇ、ハルナ。 / 大きくなる方法をひとつ教えてあげる。  [voice 3102]
+    $ show_sprites(("k 1", "ha 4 sad"))
     voice "ch10_k_011"
     k "All right. / Listen, Haruna. / I'll tell you one way to make them bigger. {#ch10_k_011}"
     # JA[3102]: キュルケ：分かったわ。 / ねぇ、ハルナ。 / 大きくなる方法をひとつ教えてあげる。
@@ -727,16 +765,18 @@ label ch10_1467:
     # ==== SCENE 1468 (конвергенция; move() → возврат к карте) ====
 label ch10_1468:
     $ fade_fx("hallway", new_music="t7")
-    $ show_sprites(("ha 1 sad", "k 1 happy"))
     # キュルケ：うふふ、それはね。 / 恋よ。  [voice 3103]
+    $ show_sprites(("k 4 happy", "ha 1 angry"))
     voice "ch10_k_012"
     k "Heh heh, it's this. / It's love. {#ch10_k_012}"
     # JA[3103]: キュルケ：うふふ、それはね。 / 恋よ。
     # ハルナ：こ、恋ですか。  [voice 1995]
+    $ show_sprites(("k 4 happy", "ha 1 sad"))
     voice "ch10_h_135"
     ha "L-Love? {#ch10_h_135}"
     # JA[1995]: ハルナ：こ、恋ですか。
     # キュルケ：それもうーんと情熱的なのをね。 / 恋のドキドキが女の子をキレイに / するってこと。  [voice 3104]
+    $ show_sprites(("k 1 happy", "ha 1 sad"))
     voice "ch10_k_013"
     k "And a really passionate one, at that. / The thrill of love is what makes a girl beautiful. {#ch10_k_013}"
     # JA[3104]: キュルケ：それもうーんと情熱的なのをね。 / 恋のドキドキが女の子をキレイに / するってこと。
@@ -745,10 +785,12 @@ label ch10_1468:
     ha "B-But I think I'm already in love… {#ch10_h_136}"
     # JA[1996]: ハルナ：こ、恋ならしてると思うんだけどな……。
     # キュルケ：たぶん、情熱が足りないのよ。 / もっと恋焦がれなくっちゃ。  [voice 3105]
+    $ show_sprites(("k 4", "ha 1 sad"))
     voice "ch10_k_014"
     k "Maybe your passion isn't enough. / You have to long for someone more. {#ch10_k_014}"
     # JA[3105]: キュルケ：たぶん、情熱が足りないのよ。 / もっと恋焦がれなくっちゃ。
     # ハルナ：はい、先生！  [voice 1997]
+    $ show_sprites(("k 4", "ha 1 angry"))
     voice "ch10_h_137"
     ha "Yes, Sensei! {#ch10_h_137}"
     # JA[1997]: ハルナ：はい、先生！
@@ -763,8 +805,8 @@ label ch10_1468:
 label date_haruna_ch10:
     # portrait_choice вызывается через call → этот label обязан закончиться return.
     $ fade_fx("hallway_down_night", new_music="t16")
-    $ show_sprites(("s 1",))
     # （……劇団からの誘いの件、 / 春奈はどうするつもりなんだろう？）  [voice null]
+    $ show_sprites(("s 1 sad",))
     th "So, about the troupe's offer… / What does Haruna plan to do?{#ch10_s_163}"
     # JA[null]: （……劇団からの誘いの件、 / 春奈はどうするつもりなんだろう？）
     # （あれ？ / 書庫に明かりが……。 / こんな時間に誰かいるのか？）  [voice null]
@@ -773,6 +815,7 @@ label date_haruna_ch10:
     $ show_sprites(None)
     $ fade_fx("ha_writing_2", type="cg")
     # ハルナ：ここにｙの値を代入して……と。  [voice 1711]
+    $ show_sprites(None)
     voice "ch10_h_138"
     ha "Here I substitute the value of y… and so on. {#ch10_h_138}"
     # JA[1711]: ハルナ：ここにｙの値を代入して……と。

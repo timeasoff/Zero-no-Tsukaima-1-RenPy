@@ -14,11 +14,13 @@ label ch23_2_scene_868:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # サイト：おいおい、いきなり城に来ちゃって
+    $ show_sprites(("l 1", "s 2 sad"))
     voice "ch23_s_058"
     s "Hey, showing up at the castle so suddenly—is that all right?{#ch23_s_058}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：一刻を争うの。
+    $ show_sprites(("l 3", "s 2 sad"))
     voice "ch23_l_022"
     l "Every second counts. I can't worry about details.{#ch23_l_022}"
 
@@ -26,16 +28,19 @@ label ch23_2_scene_868:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：タバサ、ここまでつれてきてくれて
+    $ show_sprites(("l 1 happy", "t 1"))
     voice "ch23_l_023"
     l "Tabitha, thank you for bringing us this far.{#ch23_l_023}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：なんだか、学院もハルナも心配だわ。
+    $ show_sprites(("l 1", "t 1"))
     voice "ch23_l_024"
     l "I'm worried about the academy and Haruna. I want you to go back and help Kirche and the others.{#ch23_l_024}"
 
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：了解。  [voice 15651]
+    $ show_sprites(("l 1", "t 4"))
     voice "ch23_t_006"
     t "Understood.{#ch23_t_006}"
 
@@ -45,12 +50,14 @@ label ch23_2_scene_868:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：（くいくい）  [voice 15652]
+    $ show_sprites(("l 1", "t 1"))
     voice "ch23_t_007"
     th "Tug tug{#ch23_t_007}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：うん？  [voice 12317]
+    $ show_sprites(("s 2", "t 1"))
     voice "ch23_s_059"
     s "Hmm?{#ch23_s_059}"
 
@@ -60,6 +67,7 @@ label ch23_2_scene_868:
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：ああ、頑張るさ。  [voice 12318]
+    $ show_sprites(("s 4", "t 1"))
     voice "ch23_s_060"
     s "Yeah, you do that.{#ch23_s_060}"
 
@@ -67,6 +75,7 @@ label ch23_2_scene_868:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
     # 味方Ａ：待てっ、おまえ達、王宮に乗り込むとは……！  [voice 4237]
+    $ show_sprites(("soldier 1 angry",))
     voice "ch23_soldier_001"
     soldier "Halt! You there, charging into the palace…!{#ch23_soldier_001}"
 
@@ -77,27 +86,32 @@ label ch23_2_scene_868:
     # [SPRITE   lay15    level=160]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：な、ななななんですってぇ！？
+    $ show_sprites(("l 1 angry", "soldier 1 angry"))
     voice "ch23_l_026"
     l "W-What was that!? Suspicious!? That's outrageous!!{#ch23_l_026}"
 
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
     # サイト：お、落ち着け、ルイズ！  [voice 12319]
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch23_s_061"
     s "O-Oh, calm down, Louise!{#ch23_s_061}"
 
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # ルイズ：いいえ、黙っていられないわ！
+    $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch23_l_027"
     l "No! I can't stay silent! This concerns the honor of the Valliere family!{#ch23_l_027}"
 
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：わたしは、ラ・ヴァリエール公爵家の三女、
+    $ show_sprites(("l 1", "s 2 sad"))
     voice "ch23_l_028"
     l "I am Louise Francoise Le Blanc de La Valliere, third daughter of the Duke of La Valliere.{#ch23_l_028}"
 
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：俺は、平賀　才人。  [voice 12320]
+    $ show_sprites(("l 1", "s 2"))
     voice "ch23_s_062"
     s "And I'm Hiraga Saito.{#ch23_s_062}"
 
@@ -108,22 +122,26 @@ label ch23_2_scene_868:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay15    image=+1118, level=160, dir=1A]
     # 味方Ａ：う……失礼いたしましたっ！
+    $ show_sprites(("l 1", "soldier 1 sad"))
     voice "ch23_soldier_003"
     soldier "O-Oh… My apologies! Please forgive my rudeness!{#ch23_soldier_003}"
 
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：しかし、公爵家の御方が、
+    $ show_sprites(("l 1", "soldier 1"))
     voice "ch23_soldier_004"
     soldier "But why has a member of a ducal house come to the castle at a time like this?{#ch23_soldier_004}"
 
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：もう、なんで細かく聞いてくるのよ。
+    $ show_sprites(("l 1 angry", "soldier 1"))
     voice "ch23_l_030"
     l "Honestly, why are you asking so many questions? We're in a hurry!{#ch23_l_030}"
 
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：ルイズ、落ち着けって。  [voice 12321]
+    $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch23_s_063"
     s "Louise, calm down, I said.{#ch23_s_063}"
 
@@ -145,29 +163,34 @@ label ch23_2_scene_869:
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：俺が話をつける。  [voice 12322]
+    $ show_sprites(("l 1 angry", "s 2"))
     voice "ch23_s_064"
     s "I'll do the talking.{#ch23_s_064}"
 
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：あ、ちょっと、サイト！？  [voice 6695]
+    $ show_sprites(("l 1", "s 2"))
     voice "ch23_l_031"
     l "Ah, wait, Saito!?{#ch23_l_031}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+434, level=156, dir=2B]
     # サイト：あんた、隊長さん？
+    $ show_sprites(("s 4",))
     voice "ch23_s_065"
     s "You there—are you the captain? Look, we want to see the princess. Could you announce us?{#ch23_s_065}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
     # 味方Ａ：女王陛下に？
+    $ show_sprites(("soldier 1 angry", "s 4"))
     voice "ch23_soldier_005"
     soldier "To Her Majesty? No, no! She's busy right now!{#ch23_soldier_005}"
 
     # [SPRITE   lay15    hide]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：ああ、もういいわよ！
+    $ show_sprites(("l 1 angry", "s 4"))
     voice "ch23_l_032"
     l "Oh, that's enough! Saito, be quiet!{#ch23_l_032}"
 
@@ -184,28 +207,33 @@ label ch23_2_scene_870:
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：ルイズ、任せた。  [voice 12324]
+    $ show_sprites(("l 1 angry", "s 2"))
     voice "ch23_s_066"
     s "Louise, I'll leave it to you.{#ch23_s_066}"
 
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：分かったわ。  [voice 6697]
+    $ show_sprites(("l 1", "s 2"))
     voice "ch23_l_033"
     l "I understand.{#ch23_l_033}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     x=64, y=0]
     # ルイズ：姫さま……。
+    $ show_sprites(("l 1",))
     voice "ch23_l_034"
     l "Princess… No, I wish an audience with Her Majesty the Queen. Please announce me.{#ch23_l_034}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：今、女王陛下は、
+    $ show_sprites(("l 1", "soldier 1"))
     voice "ch23_soldier_006"
     soldier "Her Majesty is currently occupied with emergency deliberations. I'm sorry, but I cannot announce you.{#ch23_soldier_006}"
 
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：その緊急事態について、お会いしたいのよ！
+    $ show_sprites(("l 1 angry", "soldier 1"))
     voice "ch23_l_035"
     l "It's about that emergency that I want to see her! Never mind, just announce me!{#ch23_l_035}"
 
@@ -222,23 +250,27 @@ label ch23_2_scene_871:
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：お姫さまー！
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch23_s_067"
     s "Princess~! Princess~! Come out~!{#ch23_s_067}"
 
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # ルイズ：ちょっと、サイト！？  [voice 6700]
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch23_l_036"
     l "Hey, Saito!?{#ch23_l_036}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
     # 味方Ａ：ぬぬぬ！
+    $ show_sprites(("soldier 1 angry", "s 2 angry"))
     voice "ch23_soldier_007"
     soldier "Nu nu nu! Suspicious fellow!{#ch23_soldier_007}"
 
     # [SPRITE   lay15    hide]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：もう、いいから、あんたは黙ってなさい！  [voice 6701]
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch23_l_037"
     l "Honestly, you—just be quiet!{#ch23_l_037}"
 
@@ -257,17 +289,20 @@ label ch23_2_scene_872:
     # [SPRITE   lay15    x=144, y=416]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：もう……。
+    $ show_sprites(("l 1",))
     voice "ch23_l_038"
     l "Honestly… I have a direct warrant from Her Majesty!{#ch23_l_038}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：これは……確かに王家の紋章……。  [voice 4244]
+    $ show_sprites(("l 1", "soldier 1"))
     voice "ch23_soldier_008"
     soldier "This is… indeed the royal crest…{#ch23_soldier_008}"
 
     # [SPRITE   lay1     image=+335, level=155, dir=2A]
     # ルイズ：分かったら、早く取り次いでちょうだい。
+    $ show_sprites(("l 3", "soldier 1"))
     voice "ch23_l_039"
     l "Now that you understand, announce me at once. We have no time!{#ch23_l_039}"
 
@@ -278,16 +313,19 @@ label ch23_2_scene_872:
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：なぁ、ルイズ。
+    $ show_sprites(("l 3", "s 2"))
     voice "ch23_s_068"
     s "Say, Louise. Wouldn't it have been better to show that from the start?{#ch23_s_068}"
 
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：そう、ひょいひょい出すものじゃないわよ。
+    $ show_sprites(("l 1", "s 2"))
     voice "ch23_l_040"
     l "It's not something you flash around casually. It was supposed to be a top-secret mission.{#ch23_l_040}"
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：まぁ、そうだな。  [voice 12327]
+    $ show_sprites(("l 1", "s 4 sad"))
     voice "ch23_s_069"
     s "Well, I suppose so.{#ch23_s_069}"
 
@@ -311,6 +349,7 @@ label ch23_2_scene_873:
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # ルイズ：姫さまっご無事で！！  [voice 6705]
+    $ show_sprites(("l 1 happy", "h 1"))
     voice "ch23_l_041"
     l "Princess! Are you safe!?{#ch23_l_041}"
 
@@ -331,6 +370,7 @@ label ch23_2_scene_873:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それは姫さまのことが心配だからに
+    $ show_sprites(("l 1", "h 1"))
     voice "ch23_l_043"
     l "Because I was worried about you, of course!{#ch23_l_043}"
 
@@ -341,23 +381,27 @@ label ch23_2_scene_873:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：アンリエッタ様……。  [voice 6708]
+    $ show_sprites(("l 1 sad", "h 1"))
     voice "ch23_l_044"
     l "Henrietta-sama…{#ch23_l_044}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：それにしてもさ。
+    $ show_sprites(("l 1 sad", "s 2"))
     voice "ch23_s_071"
     s "That aside, why is the castle in such an uproar? That soldier earlier was unusually tense, too.{#ch23_s_071}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ええ。
+    $ show_sprites(("l 1", "s 2"))
     voice "ch23_l_045"
     l "Yes. For precautions against the bomber, the security seems excessive to me, though…?{#ch23_l_045}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：そのとおりです、ルイズ。
+    $ show_sprites(("l 1", "h 1"))
     voice "ch23_h_004"
     h "That's right, Louise. This whole disturbance isn't about the bomber.{#ch23_h_004}"
 
@@ -368,6 +412,7 @@ label ch23_2_scene_873:
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：どういうことなんですか？  [voice 12329]
+    $ show_sprites(("l 1", "s 2"))
     voice "ch23_s_072"
     s "What do you mean?{#ch23_s_072}"
 
@@ -375,17 +420,20 @@ label ch23_2_scene_873:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # アンリエッタ：……。  [voice 619]
+    $ show_sprites(("h 4 sad",))
     voice "ch23_h_005"
     h "…{#ch23_h_005}"
 
     # [SPRITE   lay8     image=+797, level=160, dir=2A]
     # アンリエッタ：わたくし達がこれまで敵視していた
+    $ show_sprites(("h 4",))
     voice "ch23_h_006"
     h "The 'bomber' we've been treating as our enemy appears to have been merely a pawn.{#ch23_h_006}"
 
     # [SPRITE   lay8     x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：爆弾使いが先兵？
+    $ show_sprites(("h 4", "s 2 angry"))
     voice "ch23_s_073"
     s "The bomber a pawn? You mean there's a mastermind?{#ch23_s_073}"
 
@@ -399,6 +447,7 @@ label ch23_2_scene_873:
 
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # アンリエッタ：ですが、そうではなかったのです。
+    $ show_sprites(("h 4 sad", "s 2 angry"))
     voice "ch23_h_009"
     h "But that wasn't so. Look at this map.{#ch23_h_009}"
 
@@ -409,6 +458,7 @@ label ch23_2_scene_873:
     $ dissolve_fx("s_h_lie", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：これはトリスタニアとその周辺の地図ですね。
+    $ show_sprites(None)
     voice "ch23_l_047"
     l "This is a map of Tristain and its surroundings. These marks are where the explosions occurred?{#ch23_l_047}"
 
@@ -525,23 +575,27 @@ label ch23_2_scene_874:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：やっと協議が終わったみたいだな。  [voice 12333]
+    $ show_sprites(("s 2",))
     voice "ch23_s_077"
     s "Looks like the meeting finally ended.{#ch23_s_077}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：お待たせしてしまいましたね。  [voice 639]
+    $ show_sprites(("h 1",))
     voice "ch23_h_025"
     h "Sorry to keep you waiting.{#ch23_h_025}"
 
     # [SPRITE   lay8     x=224, y=0]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：いえ。
+    $ show_sprites(("l 1 sad", "h 1"))
     voice "ch23_l_052"
     l "Not at all. Rather, you look tired, Princess…{#ch23_l_052}"
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：爆弾使いの策略にかかって、
+    $ show_sprites(("l 1 sad", "h 1 sad"))
     voice "ch23_h_026"
     h "Falling for the bomber's trick, I let the enemy into the capital. It's my lack of ability…{#ch23_h_026}"
 
@@ -551,6 +605,7 @@ label ch23_2_scene_874:
 
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：いえ、あなたがたはよくやってくれました。
+    $ show_sprites(("l 1 sad", "h 1"))
     voice "ch23_h_027"
     h "No. You did well. I'm grateful.{#ch23_h_027}"
 
@@ -577,11 +632,13 @@ label ch23_2_scene_875:
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：お姫さまは悪くなんかないさ。
+    $ show_sprites(("l 1 sad", "s 2 angry"))
     voice "ch23_s_079"
     s "The princess isn't at fault. The fault lies with the bomber and whoever's pulling his strings.{#ch23_s_079}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そうね。
+    $ show_sprites(("l 1", "s 2 angry"))
     voice "ch23_l_054"
     l "Right. We'll defeat them with our own hands, somehow.{#ch23_l_054}"
 
@@ -599,11 +656,13 @@ label ch23_2_scene_876:
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ルイズ、何かいい考えないか？
+    $ show_sprites(("l 1 sad", "s 2 angry"))
     voice "ch23_s_080"
     s "Louise, got any good ideas? We can't go on like this, can we?{#ch23_s_080}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そうね……。  [voice 6719]
+    $ show_sprites(("l 1", "s 2 angry"))
     voice "ch23_l_055"
     l "Hmm…{#ch23_l_055}"
 
@@ -621,28 +680,33 @@ label ch23_2_scene_877:
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：軍人さん達は何やってんのさ。
+    $ show_sprites(("l 1 sad", "s 2 angry"))
     voice "ch23_s_081"
     s "What are the soldiers doing? Sitting around looking important here won't help.{#ch23_s_081}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：サイト！  [voice 6720]
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch23_l_056"
     l "Saito!{#ch23_l_056}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # アンリエッタ：将校達は、いえ、末端の兵士に至るまで、
+    $ show_sprites(("h 4 sad", "s 2 angry"))
     voice "ch23_h_028"
     h "The military—down to the lowliest soldier—has done well. But given how sudden this was…{#ch23_h_028}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：そ、そうなんだ。  [voice 12338]
+    $ show_sprites(("h 4 sad", "s 4 sad"))
     voice "ch23_s_082"
     s "O-Oh. I see.{#ch23_s_082}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：何も知らないあんたが偉そうに、
+    $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch23_l_057"
     l "What do you know, putting on airs!{#ch23_l_057}"
 
@@ -659,27 +723,32 @@ label ch23_2_scene_878:
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：何か、いい考えでもあんの？  [voice 12339]
+    $ show_sprites(("l 1", "s 2"))
     voice "ch23_s_083"
     s "Got any good idea, then?{#ch23_s_083}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：無いことは無いけど……。
+    $ show_sprites(("l 3", "s 2"))
     voice "ch23_l_058"
     l "It's not that I don't… But yes. Maybe this is the only way.{#ch23_l_058}"
 
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # サイト：おおっ。
+    $ show_sprites(("l 3", "s 2 happy"))
     voice "ch23_s_084"
     s "Oh! You've thought of a plan?{#ch23_s_084}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：姫さま。
+    $ show_sprites(("l 1", "s 2 happy"))
     voice "ch23_l_059"
     l "Princess. There's something I must ask your forgiveness for.{#ch23_l_059}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：わたくしにですか？
+    $ show_sprites(("l 1", "h 1"))
     voice "ch23_h_029"
     h "Of me? What is it?{#ch23_h_029}"
 

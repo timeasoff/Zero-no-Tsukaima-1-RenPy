@@ -14,12 +14,14 @@ label ch27_2_scene_985:
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：とにかく俺は納得してないですからね。  [voice 12770]
+    $ show_sprites(("h 4", "s 3 sad"))
     voice "ch27_s_062"
     s "Anyway, I'm not convinced!{#ch27_s_062}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ちょっと、サイト。
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch27_l_045"
     l "Hey, Saito. It seems you and I have a difference of opinion about Void magic, don't we?{#ch27_l_045}"
 
@@ -29,16 +31,19 @@ label ch27_2_scene_985:
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：だーかーらぁ、そうじゃないって。
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch27_l_046"
     l "Nooo—I said we'll use a different spell. Don't worry.{#ch27_l_046}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：別の魔法？  [voice 12772]
+    $ show_sprites(("l 3 sad", "s 1 sad"))
     voice "ch27_s_064"
     s "A different spell?{#ch27_s_064}"
 
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # ルイズ：そ、別の魔法よ。  [voice 6946]
+    $ show_sprites(("l 3 happy", "s 1 sad"))
     voice "ch27_l_047"
     l "Y-Yes, a different spell.{#ch27_l_047}"
 
@@ -64,11 +69,13 @@ label ch27_2_scene_986:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なあ、いったいどうするつもりなんだよ？  [voice 12773]
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch27_s_066"
     s "Say—what are you actually planning?{#ch27_s_066}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：だーかーらぁ、サイトは心配しなくたって
+    $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch27_l_048"
     l "I've told you—you don't need to worry, Saito.{#ch27_l_048}"
 
@@ -82,21 +89,25 @@ label ch27_2_scene_986:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：あんまりしつこいこと言ってると、
+    $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch27_l_050"
     l "If you keep nagging, I'll blow you away first!{#ch27_l_050}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：あのなぁーっ！？  [voice 12775]
+    $ show_sprites(("l 3 angry", "s 3 angry"))
     voice "ch27_s_068"
     s "Hey!!{#ch27_s_068}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：ほら、みんながいるわよ。
+    $ show_sprites(("l 3", "s 3 angry"))
     voice "ch27_l_051"
     l "See? Everyone's here. Enough—this discussion is over!{#ch27_l_051}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：おしまいって……。  [voice 12776]
+    $ show_sprites(("l 3", "s 3 sad"))
     voice "ch27_s_069"
     s "Over, you say…{#ch27_s_069}"
 
@@ -107,6 +118,7 @@ label ch27_2_scene_986:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：あっ、ダーリン！  [voice 3590]
+    $ show_sprites(("k 1",))
     voice "ch27_k_022"
     k "Ah, darling!{#ch27_k_022}"
 
@@ -117,6 +129,7 @@ label ch27_2_scene_986:
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：俺がじゃなくて、ルイズがお姫さまに用が
+    $ show_sprites(("k 1", "s 1"))
     voice "ch27_s_071"
     s "It wasn't me—Louise had business with the princess.{#ch27_s_071}"
 
@@ -127,11 +140,13 @@ label ch27_2_scene_986:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：意外と、ってなによっ！
+    $ show_sprites(("l 1 angry", "s 1"))
     voice "ch27_l_052"
     l "What do you mean, 'quite'!? I'm…!!{#ch27_l_052}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：まあ、いいわ。
+    $ show_sprites(("l 1", "s 1"))
     voice "ch27_l_053"
     l "Well, whatever. More importantly, let's divide up our roles.{#ch27_l_053}"
 
@@ -142,6 +157,7 @@ label ch27_2_scene_986:
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：決まってるでしょ？
+    $ show_sprites(("l 3", "s 1"))
     voice "ch27_l_054"
     l "It's obvious. We decide who fights what.{#ch27_l_054}"
 
@@ -151,6 +167,7 @@ label ch27_2_scene_986:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：へっ？
+    $ show_sprites(("l 3", "s 3 sad"))
     voice "ch27_s_073"
     s "Huh? Shouldn't we all rush to take down Akina first?{#ch27_s_073}"
 
@@ -164,6 +181,7 @@ label ch27_2_scene_986:
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：そう言われてみればそうだな。
+    $ show_sprites(("l 3", "s 3"))
     voice "ch27_s_074"
     s "When you put it that way… Even if Akina doesn't show, we can handle the fleet first and deal with her later.{#ch27_s_074}"
 
@@ -174,6 +192,7 @@ label ch27_2_scene_986:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ねえ、ルイズ。
+    $ show_sprites(("l 3", "k 1 sad"))
     voice "ch27_k_025"
     k "Hey, Louise. Are we really okay splitting up?{#ch27_k_025}"
 
@@ -183,6 +202,7 @@ label ch27_2_scene_986:
 
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：まあ、その辺はわたしに任せてよ。
+    $ show_sprites(("l 1 happy", "k 1 sad"))
     voice "ch27_l_059"
     l "Well, leave that part to me. I have a trump card.{#ch27_l_059}"
 
@@ -197,27 +217,32 @@ label ch27_2_scene_986:
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15741]
+    $ show_sprites(("l 1 happy", "t 1"))
     voice "ch27_t_011"
     t "Mm."
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：サイトとキュルケはどうするの？  [voice 6960]
+    $ show_sprites(("l 1", "t 1"))
     voice "ch27_l_061"
     l "What about Saito and Kirche?{#ch27_l_061}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：えーっ！？
+    $ show_sprites(("l 1", "k 4 angry"))
     voice "ch27_k_028"
     k "Ehh!? I can't team up with darling!? What's the reason?{#ch27_k_028}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：理由なんてないわよ。
+    $ show_sprites(("l 3", "k 4 angry"))
     voice "ch27_l_062"
     l "There's no reason. It's my strategy.{#ch27_l_062}"
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：わ、分かったわよ。  [voice 3597]
+    $ show_sprites(("l 3", "k 4 sad"))
     voice "ch27_k_029"
     k "I-I understand.{#ch27_k_029}"
 
@@ -228,6 +253,7 @@ label ch27_2_scene_986:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（どっちと組みたいって……。
+    $ show_sprites(("l 3", "s 3 sad"))
     s "Which I want… Shouldn't it be decided by the enemy we're facing?{#ch27_s_075}"
 
     # [SPRITE   lay1     hide]
@@ -236,6 +262,7 @@ label ch27_2_scene_986:
     t "…{#ch27_t_012}"
 
     # サイト：（そうだなぁ……。
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     th "Hmm… Louise says she'll use Void, which worries me…{#ch27_s_076}"
 
     # サイト：（タバサは火傷が治ってるとはいえ、
@@ -266,6 +293,7 @@ label ch27_2_scene_987:
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：やっぱり、ルイズかな。  [voice 12782]
+    $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch27_s_080"
     s "I think… Louise, after all.{#ch27_s_080}"
 
@@ -275,11 +303,13 @@ label ch27_2_scene_987:
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：ちょっと、ダーリン！  [voice 3598]
+    $ show_sprites(("k 4 angry", "s 3 happy"))
     voice "ch27_k_030"
     k "Hey, darling!{#ch27_k_030}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：な、なんだよ……。  [voice 12783]
+    $ show_sprites(("k 4 angry", "s 3 sad"))
     voice "ch27_s_082"
     s "Wh-What is it…?{#ch27_s_082}"
 
@@ -294,12 +324,14 @@ label ch27_2_scene_987:
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：今度は大丈夫……。  [voice 15742]
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch27_t_013"
     t "It'll be fine this time…{#ch27_t_013}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：ということで、ルイズとはあたしが組むから。  [voice 3600]
+    $ show_sprites(("k 4", "s 3 sad"))
     voice "ch27_k_032"
     k "So—I'll be with Louise.{#ch27_k_032}"
 
@@ -316,6 +348,7 @@ label ch27_2_scene_988:
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：やっぱり、タバサかな。  [voice 12785]
+    $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch27_s_084"
     s "I think… Tabitha, after all.{#ch27_s_084}"
 
@@ -325,6 +358,7 @@ label ch27_2_scene_988:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（アキナの相手は急がなくちゃならないけれど、
+    $ show_sprites(("t 1 happy", "s 1"))
     th "Akina needs dealing with quickly, but the fleet won't arrive for a while yet…{#ch27_s_085}"
 
     # サイト：（それに、アキナを倒したあと、春奈の身柄を
@@ -336,11 +370,13 @@ label ch27_2_scene_988:
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：いい判断をしたわね、ダーリン。  [voice 3601]
+    $ show_sprites(("k 4", "s 1"))
     voice "ch27_k_033"
     k "Good choice, darling.{#ch27_k_033}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ん？
+    $ show_sprites(("k 4", "s 3 sad"))
     voice "ch27_s_088"
     s "Hmm? Why?{#ch27_s_088}"
 
@@ -356,17 +392,20 @@ label ch27_2_scene_988:
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：それって、わたしはどうでもいいわけ？  [voice 6963]
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch27_l_064"
     l "So I don't matter, do I?{#ch27_l_064}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：い、いやそんなこと無いって。
+    $ show_sprites(("l 3 sad", "s 1"))
     voice "ch27_s_089"
     s "N-No, that's not it! Well then—Kirche, take care of Louise, please.{#ch27_s_089}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：任せといて、ダーリン。
+    $ show_sprites(("k 1", "s 1"))
     voice "ch27_k_035"
     k "Leave it to me, darling. I'll keep a close eye on Louise.{#ch27_k_035}"
 
@@ -383,12 +422,14 @@ label ch27_2_scene_989:
     $ fade_fx("royal_hallway")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ごめん、キュルケが先に決めて。  [voice 12788]
+    $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch27_s_090"
     s "Sorry—let Kirche decide first.{#ch27_s_090}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：えーっ！？
+    $ show_sprites(("k 4 angry", "s 1 sad"))
     voice "ch27_k_036"
     k "Ehh!? In a case like this, a boy needs to decide firmly, darling!{#ch27_k_036}"
 
@@ -398,6 +439,7 @@ label ch27_2_scene_989:
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：じゃあ、ダーリンはタバサと組むべきね。  [voice 3605]
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "ch27_k_037"
     k "Then darling should team with Tabitha.{#ch27_k_037}"
 
@@ -416,11 +458,13 @@ label ch27_2_scene_989:
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：分かった。
+    $ show_sprites(("t 1 shy", "s 3"))
     voice "ch27_s_093"
     s "Got it. Tabitha, please.{#ch27_s_093}"
 
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # タバサ：うん……。  [voice 15743]
+    $ show_sprites(("t 1 happy", "s 3"))
     voice "ch27_t_017"
     t "…Mm."
 
@@ -438,27 +482,32 @@ label ch27_2_scene_990:
     $ fade_fx("royal_hallway")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：じゃあ、ダーリン、タバサ。
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch27_k_039"
     k "Well then, darling, Tabitha—take care of Haruna.{#ch27_k_039}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ああ、分かった。
+    $ show_sprites(("k 1", "s 1"))
     voice "ch27_s_094"
     s "Ah, I understand. Louise, Kirche—please.{#ch27_s_094}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：もう、バカ使い魔はご主人様を信じていれば
+    $ show_sprites(("l 3", "s 1"))
     voice "ch27_l_065"
     l "Honestly—you just need to trust your mistress, you silly familiar.{#ch27_l_065}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：それにタバサに何かしたら、
+    $ show_sprites(("l 3 angry", "s 1"))
     voice "ch27_l_066"
     l "And if you do anything to Tabitha, you'll be punished later!{#ch27_l_066}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：何もしないって。  [voice 12793]
+    $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch27_s_095"
     s "I won't do anything.{#ch27_s_095}"
 
@@ -475,6 +524,7 @@ label ch27_2_scene_990:
     # [BGM      bgm      play=+15]
     $ play_bgm("t14", fadein=1.0)
     # サイト：さて……。  [voice 12794]
+    $ show_sprites(("t 1 sad", "s 1"))
     voice "ch27_s_096"
     s "Well then…{#ch27_s_096}"
 
@@ -500,6 +550,7 @@ label ch27_2_scene_990:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：俺としては、タバサに無理はして
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch27_s_100"
     s "I don't want Tabitha to overdo it…{#ch27_s_100}"
 
@@ -523,6 +574,7 @@ label ch27_2_scene_991:
     $ fade_fx("royal_hallway")
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：……あの。  [voice 15745]
+    $ show_sprites(("t 1 shy", "s 3 sad"))
     voice "ch27_t_021"
     t "…Um.{#ch27_t_021}"
 
@@ -545,6 +597,7 @@ label ch27_2_scene_991:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：えっと、俺にできることならするけど……？  [voice 12801]
+    $ show_sprites(("t 1 shy", "s 1 sad"))
     voice "ch27_s_103"
     s "Um, I'll do what I can, but…?{#ch27_s_103}"
 
@@ -554,6 +607,7 @@ label ch27_2_scene_991:
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：そっか。
+    $ show_sprites(("t 1 shy", "s 1 happy"))
     voice "ch27_s_104"
     s "I see. Then what should I do?{#ch27_s_104}"
 
@@ -563,6 +617,7 @@ label ch27_2_scene_991:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：えっ、そんなことでいいの？
+    $ show_sprites(("t 1 shy", "s 1"))
     voice "ch27_s_105"
     s "Eh? That's all? Well then, I'll close them…{#ch27_s_105}"
 
@@ -573,6 +628,7 @@ label ch27_2_scene_991:
     t "…{#ch27_t_026}"
 
     # サイト：本当にいいのか？  [voice 12804]
+    $ show_sprites(None)
     voice "ch27_s_106"
     s "Are you sure?{#ch27_s_106}"
 
@@ -610,6 +666,7 @@ label ch27_2_scene_991:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：あ、あの……。
+    $ show_sprites(("t 1 shy", "s 3 sad"))
     voice "ch27_s_109"
     s "U-Um… There was something incredibly soft…{#ch27_s_109}"
 
@@ -618,6 +675,7 @@ label ch27_2_scene_991:
 
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：こっ、これはひょっとして……。
+    $ show_sprites(("t 1 shy", "s 3 shy"))
     voice "ch27_s_110"
     s "Th-This couldn't be… I-It's a k-k-k…{#ch27_s_110}"
 
@@ -631,6 +689,7 @@ label ch27_2_scene_991:
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：もし良かったら、今のおまじない。
+    $ show_sprites(("t 1 shy", "s 1 shy"))
     voice "ch27_s_112"
     s "If it's all right… Could you do that charm again?{#ch27_s_112}"
 
@@ -640,6 +699,7 @@ label ch27_2_scene_991:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：そ、そっか……。
+    $ show_sprites(("t 1 shy", "s 3 happy"))
     voice "ch27_s_113"
     s "O-Oh… Ha ha ha…{#ch27_s_113}"
 
@@ -662,6 +722,7 @@ label ch27_2_scene_992:
     $ fade_fx("royal_hallway")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん、大丈夫。  [voice 15754]
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch27_t_033"
     t "Mm, I'm fine."
 
@@ -689,6 +750,7 @@ label ch27_2_scene_993:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：街に出たのはいいけれど……。
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_s_115"
     s "We made it to the town—but will Akina really show up before us?{#ch27_s_115}"
 
@@ -698,6 +760,7 @@ label ch27_2_scene_993:
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：言い切ったね。  [voice 12813]
+    $ show_sprites(("t 1", "s 4"))
     voice "ch27_s_116"
     s "You sound sure.{#ch27_s_116}"
 
@@ -711,6 +774,7 @@ label ch27_2_scene_993:
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：自らエサになるって作戦か……。
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_s_117"
     s "A plan to become bait yourself…? Say—is a request always this painful?{#ch27_s_117}"
 
@@ -720,26 +784,31 @@ label ch27_2_scene_993:
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：なんで？  [voice 12815]
+    $ show_sprites(("t 1", "s 2"))
     voice "ch27_s_118"
     s "Why?{#ch27_s_118}"
 
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：サイトがいるから。  [voice 15759]
+    $ show_sprites(("t 1 shy", "s 2"))
     voice "ch27_t_038"
     t "Because Saito is here.{#ch27_t_038}"
 
     # [SPRITE   lay5     image=+409, level=160, dir=1B]
     # サイト：……。  [voice 12816]
+    $ show_sprites(("t 1 shy", "s 2 shy"))
     voice "ch27_s_119"
     s "…{#ch27_s_119}"
 
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：……来た。  [voice 15760]
+    $ show_sprites(("t 1 angry", "s 2 shy"))
     voice "ch27_t_039"
     t "…She's here.{#ch27_t_039}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：えっ？  [voice 12817]
+    $ show_sprites(("t 1 angry", "s 2 sad"))
     voice "ch27_s_120"
     s "Eh?{#ch27_s_120}"
 
@@ -749,6 +818,7 @@ label ch27_2_scene_993:
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：この声は、まさか？  [voice 12818]
+    $ show_sprites(("t 1 angry", "s 2 angry"))
     voice "ch27_s_121"
     s "That voice—could it be?{#ch27_s_121}"
 
@@ -764,17 +834,20 @@ label ch27_2_scene_993:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：アハハッ、見つけたわよーっ？  [voice 156]
+    $ show_sprites(("ak 1 happy",))
     voice "ch27_ak_004"
     ak "Ah ha—found you!{#ch27_ak_004}"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：というか、お前……。
+    $ show_sprites(("ak 1 happy", "s 2 sad"))
     voice "ch27_s_122"
     s "I mean—how did you know we were here?{#ch27_s_122}"
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：おまえ達の動向は、このあたしが逐一監視
+    $ show_sprites(("ak 1", "s 2 sad"))
     voice "ch27_ak_005"
     ak "I've been watching your every move!{#ch27_ak_005}"
 
@@ -784,23 +857,27 @@ label ch27_2_scene_993:
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：おいおい、春奈はまだ１０代だって。  [voice 12820]
+    $ show_sprites(("ak 1", "s 4 sad"))
     voice "ch27_s_123"
     s "Hey now—Haruna's still a teenager.{#ch27_s_123}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+658, level=160, dir=3A]
     # タバサ：今度は倒す。  [voice 15762]
+    $ show_sprites(("ak 1", "t 7 angry"))
     voice "ch27_t_041"
     t "This time I'll defeat you.{#ch27_t_041}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：へぇーっ、そりゃあ楽しみだね。  [voice 159]
+    $ show_sprites(("ak 1 happy", "t 7 angry"))
     voice "ch27_ak_007"
     ak "Ehh—that sounds fun.{#ch27_ak_007}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：デルフッ、抜くぞっ！  [voice 12821]
+    $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch27_s_124"
     s "Derf—draw!{#ch27_s_124}"
 

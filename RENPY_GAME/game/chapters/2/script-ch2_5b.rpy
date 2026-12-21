@@ -255,6 +255,7 @@ label kirche_room_ch2_5:
 
         "I don't really know either.{#ch2.5_m1286c}":
             # ==== SCENE 1289 ====
+            $ show_sprites(("s 3 sad", "k 3 happy"))
             voice "ch2.5_s_141"
             s "I don't really know either."
 

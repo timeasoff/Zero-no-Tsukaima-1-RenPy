@@ -53,13 +53,13 @@ label ch7_2:
     # [lay5 hide]
     $ show_sprites(None)
     # [lay20 +1061 → w 1]
-    $ show_sprites(("w 1"))
+    $ show_sprites(("w 1",))
     voice "ch7.2_w_001"
     w "And that's when it happened. Someone appeared, promising to restore me to the rank I originally held.{#ch7.2_w_001}"
     # JA[16156]: そんな時よ。 / わたしに本来の身分を取り戻してやるって / 言ってくれる人が現れたの。
     # [lay20 y=0,x=-96]
     # [lay8 +779 → h 3 angry]
-    $ show_sprites(("h 3 angry", "w 1"))
+    $ show_sprites(("w 1", "h 2 angry"))
     voice "ch7.2_h_001"
     h "Which means… your mastermind intends to grant you the standing of a noble?{#ch7.2_h_001}"
     # JA[835]: それは……あなたの黒幕が、 / あなたに貴族の身分を与えるという意味ですか？
@@ -78,6 +78,7 @@ label ch7_2:
     $ show_sprites(("mage", "mage"))
     # [BGM play=+18 → t17] — музыка раньше фона
     $ play_bgm("t17", fadein=1.0)
+    $ show_sprites(("mage", "mage"))
     voice "ch7.2_l_001"
     l "……! Since when did she have this many companions!?{#ch7.2_l_001}"
     # JA[7378]: ……！ / いつのまに、こんなに仲間が！？
@@ -93,7 +94,7 @@ label ch7_2:
     # [lay12 hide]
     # [lay20 hide]
     # [lay1 +306 → l 1 angry (level 156)]
-    $ show_sprites(("l 1 angry"))
+    $ show_sprites(("l 1 angry",))
     voice "ch7.2_l_002"
     l "Ah — stop right there!{#ch7.2_l_002}"
     # JA[7379]: あ、待ちなさいっ！
@@ -106,7 +107,7 @@ label ch7_2:
     play sound sfx_0065
     # [lay1 hide]
     # [lay5 +471 → s 8 angry — PROVISIONAL]
-    $ show_sprites(("s 8 angry"))
+    $ show_sprites(("s 8 angry",))
     voice "ch7.2_s_003"
     s "They're coming! Both of you, watch out!{#ch7.2_s_003}"
     # JA[13516]: 来るぞ！ / ２人とも気をつけろ！
@@ -134,39 +135,39 @@ label ch7_2:
     $ fade_fx("theatre_inside", new_music="t24")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1"))
+    $ show_sprites(("l 1",))
     voice "ch7.2_l_003"
     l "Come on! We must hurry after Weatherby!{#ch7.2_l_003}"
     # JA[7380]: さあっ！ / 早くウェザリーを追うわよ。
     # [lay1 hide]
     # [lay6 +680 → k 1 angry]
     # [lay0 +588 → t 1]
-    $ show_sprites(("k 1 angry", "t 1"))
+    $ show_sprites(("t 1", "k 1 angry"))
     voice "ch7.2_k_001"
     k "So it was you after all, darling! We heard the sounds of the fighting, so we came running in a panic!{#ch7.2_k_001}"
     # JA[3850]: やっぱり、ダーリンだったのね！ / 戦闘の音が聞こえたから、 / 慌てて来てみたのよ！
     # [lay6 hide]
     # [lay0 hide]
     # [lay1 +304 → l 1 happy]
-    $ show_sprites(("l 1 happy"))
+    $ show_sprites(("l 1 happy",))
     voice "ch7.2_l_004"
     l "Kirche! And Tabitha, too!{#ch7.2_l_004}"
     # JA[7381]: キュルケ！ / それに、タバサ！
     # [lay1 y=0,x=-96]
     # [lay8 +777 → h 3 happy]
-    $ show_sprites(("l 1 happy", "h 3 happy"))
+    $ show_sprites(("l 1 happy", "h 2 happy"))
     voice "ch7.2_h_002"
     h "I see you both came through unharmed.{#ch7.2_h_002}"
     # JA[836]: ２人とも、無事でしたのね。
     # [lay1 hide]
     # [lay0 +588 → t 1]
-    $ show_sprites(("t 1"))
+    $ show_sprites(("t 1", "h 2 happy"))
     voice "ch7.2_t_001"
     t "I'm fine.{#ch7.2_t_001}"
     # JA[15809]: 大丈夫。
     # [lay8 hide]
     # [lay6 +682 → k 1 sad]
-    $ show_sprites(("k 1 sad"))
+    $ show_sprites(("t 1", "k 1 sad"))
     voice "ch7.2_k_002"
     k "I had a look around the back entrance, but there was nothing in particular there.{#ch7.2_k_002}"
     # JA[3851]: 裏口からひととおり見てきたけど、 / 特に何もなかったわ。
@@ -181,7 +182,7 @@ label ch7_2:
     # [lay4 hide]
     # [lay3 hide]
     # [lay5 +405 → s 2 angry]
-    $ show_sprites(("s 2 angry"))
+    $ show_sprites(("s 2 angry",))
     voice "ch7.2_s_004"
     s "Guiche with Montmorency!? Just what happened?{#ch7.2_s_004}"
     # JA[13517]: ギーシュにモンモン！？ / いったいどうしたんだ。
@@ -213,13 +214,13 @@ label ch7_2:
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
-            $ show_sprites(("s 2 angry", "l 1"))
+            $ show_sprites(("l 1", "s 2 angry"))
             voice "ch7.2_s_006"
             s "Don't tell me Weatherby went off that way!?{#ch7.2_s_006}"
             # JA[13519]: まさか、ウェザリーがそっちに行ったのか！？
             # [lay1 hide]
             # [lay4 +561 → g 1 sad]
-            $ show_sprites(("s 2 angry", "g 1 sad"))
+            $ show_sprites(("g 1 sad", "s 2 angry"))
             voice "ch7.2_g_002"
             g "No, that's not it…!{#ch7.2_g_002}"
             # JA[1555]: いや、そうじゃなくて……！
@@ -242,24 +243,24 @@ label ch7_2:
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
-            $ show_sprites(("s 2 angry", "l 1"))
+            $ show_sprites(("l 1", "s 2 angry"))
             voice "ch7.2_s_008"
             s "Was there some kind of trap?{#ch7.2_s_008}"
             # JA[13521]: 何か罠でもあったのか？
             # [lay1 hide]
             # [lay4 +572 → g 2 sad — PROVISIONAL]
-            $ show_sprites(("s 2 angry", "g 2 sad"))
+            $ show_sprites(("g 2 sad", "s 2 angry"))
             voice "ch7.2_g_003"
             g "Close! Oh-so very close! But you're just a little off, you see.{#ch7.2_g_003}"
             # JA[1556]: 惜しい！ / 非常に惜しいね！ / でも、ちょっと違うんだなぁ。
             # [lay5 +407 → s 2 sad]
-            $ show_sprites(("s 2 sad", "g 2 sad"))
+            $ show_sprites(("g 2 sad", "s 2 sad"))
             voice "ch7.2_s_009"
             s "You really do know how to make a person mad.{#ch7.2_s_009}"
             # JA[13522]: お前、ほんとむかつくな。
             # [lay4 hide]
             # [lay8 +779 → h 3 angry]
-            $ show_sprites(("h 3 angry"))
+            $ show_sprites(("h 2 angry", "s 2 sad"))
             voice "ch7.2_h_003"
             h "Just what happened here?{#ch7.2_h_003}"
             # JA[837]: いったい、何があったのです？
@@ -279,19 +280,19 @@ label ch7_2:
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +440 → s 4 sad]
-            $ show_sprites(("s 4 sad", "l 1"))
+            $ show_sprites(("l 1", "s 4 sad"))
             voice "ch7.2_s_010"
             s "Did you have another fight with Montmorency?{#ch7.2_s_010}"
             # JA[13523]: またモンモンとケンカでもしたのか？
             # [lay1 hide]
             # [lay4 +559 → g 1 angry]
-            $ show_sprites(("s 4 sad", "g 1 angry"))
+            $ show_sprites(("g 1 angry", "s 4 sad"))
             voice "ch7.2_g_004"
             g "How could there be!{#ch7.2_g_004}"
             # JA[1557]: そんなわけあるか！
             # [lay4 hide]
             # [lay8 +779 → h 3 angry]
-            $ show_sprites(("h 3 angry"))
+            $ show_sprites(("h 2 angry", "s 4 sad"))
             voice "ch7.2_h_004"
             h "Just what happened, then?{#ch7.2_h_004}"
             # JA[838]: いったい何があったというのですか。
@@ -315,7 +316,7 @@ label ch7_2:
     $ show_sprites(None)
     # [lay8 y=416,x=464]
     # [lay3 +856 → m 1 angry]
-    $ show_sprites(("m 1 angry"))
+    $ show_sprites(("m 1 angry",))
     voice "ch7.2_m_001"
     m "We went around to the underground through the prop loading entrance — and that cellar was packed full of hidden explosives!{#ch7.2_m_001}"
     # JA[4166]: 私達は大道具の搬入口から、 / 地下に回ったんだけど、その地下室いっぱいに / 爆薬が隠されていたのよ！
@@ -347,18 +348,18 @@ label ch7_2:
     # [lay4 hide]
     # [lay3 hide]
     # [lay8 +775 → h 3]
-    $ show_sprites(("h 3"))
+    $ show_sprites(("h 2",))
     voice "ch7.2_h_005"
     h "That is the right call. For now, let us give priority to dealing with the explosives they left behind.{#ch7.2_h_005}"
     # JA[839]: それで正解です。 / 今は、まず彼女達が残していった / 爆薬の処理を優先しましょう。
     # [lay8 y=0,x=224]
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1", "h 3"))
+    $ show_sprites(("l 1", "h 2"))
     voice "ch7.2_l_006"
     l "Is it all right to leave off chasing Weatherby?{#ch7.2_l_006}"
     # JA[7383]: ウェザリーの追跡はいいんですか？
     # [lay8 +779 → h 3 angry]
-    $ show_sprites(("l 1", "h 3 angry"))
+    $ show_sprites(("l 1", "h 2 angry"))
     voice "ch7.2_h_006"
     h "Of course the pursuit is important, but if the explosives are left as they are and something is done with them, it would be a catastrophe.{#ch7.2_h_006}"
     # JA[840]: もちろん追跡は重要ですが、 / このまま爆薬を放置しておいて、 / 使われてしまっては一大事です。
@@ -380,12 +381,12 @@ label ch7_2:
     # JA[7385]: あんまりあっさり自白するものだから、 / 投降するのかと思ったくらい。
     # [lay5 hide]
     # [lay8 +781 → h 3 sad]
-    $ show_sprites(("l 1", "h 3 sad"))
+    $ show_sprites(("l 1", "h 2 sad"))
     voice "ch7.2_h_007"
     h "I expect that at least as far as the likes of us were concerned, there was no longer any point in concealing her identity and her motives.{#ch7.2_h_007}"
     # JA[841]: おそらく、正体とその動機を、少なくとも / わたくし達には隠しておく意味が / なくなったのでしょうね。
     # [lay1 +308 → l 1 sad]
-    $ show_sprites(("l 1 sad", "h 3 sad"))
+    $ show_sprites(("l 1 sad", "h 2 sad"))
     voice "ch7.2_l_009"
     l "Hm? What do you mean by…{#ch7.2_l_009}"
     # JA[7386]: え？ / それって、どういう……。
@@ -395,7 +396,7 @@ label ch7_2:
     # [BG/EVENT_CG/sprites reset — сброс вибрации]
     $ show_sprites(("l 1 sad", "h 3 sad"))
     # [lay1 +306 → l 1 angry]
-    $ show_sprites(("l 1 angry", "h 3 sad"))
+    $ show_sprites(("l 1 angry", "h 2 sad"))
     voice "ch7.2_l_010"
     l "Eek!{#ch7.2_l_010}"
     # JA[7387]: きゃあっ！
@@ -440,7 +441,7 @@ label ch7_2:
     # [BGM play=+27 → t26] — музыка входит после фона и тряски
     $ play_bgm("t26", fadein=1.0)
     # [lay5 +405 → s 2 angry]
-    $ show_sprites(("s 2 angry"))
+    $ show_sprites(("s 2 angry",))
     voice "ch7.2_s_014"
     s "Damn it, don't tell me the explosions weren't just in one place!{#ch7.2_s_014}"
     # JA[13527]: くそっ、爆発は１ヶ所じゃないのか！
@@ -504,12 +505,13 @@ label ch7_2:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
     # [MSGON      msgon()] — не портируется
+    $ show_sprites(("ak 1",))
     voice "ch7.2_ha_001"
     ha "What for? Just what you heard me say. The bomb user you've all been looking for — that was me all along.{#ch7.2_ha_001}"
     # JA[2634]: 何って、いまお前が聞いたとおりさ。 / おまえ達がずっと探してた爆弾使いってのは、 / あたしのことだったんだよ。
     # [lay21 y=0,x=-96]
     # [lay5 +405 → s 2 angry]
-    $ show_sprites(("s 2 angry"))
+    $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch7.2_s_018"
     s "Haruna is?{#ch7.2_s_018}"
     # JA[13531]: 春奈が？
@@ -529,11 +531,12 @@ label ch7_2:
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             # [lay5 +407 → s 2 sad]
-            $ show_sprites(("s 2 sad"))
+            $ show_sprites(("ak 1", "s 2 sad"))
             voice "ch7.2_s_019"
             s "You — are you really Haruna?{#ch7.2_s_019}"
             # JA[13532]: お前、本当に春奈なのか？
             # [lay21 +1019] — спрайт Акины: файла в медиа нет, не показывается
+            $ show_sprites(("ak 1 happy", "s 2 sad"))
             voice "ch7.2_ha_002"
             ha "Who can say, hmm?{#ch7.2_ha_002}"
             # JA[2635]: さあ、どうだろうねぇ？
@@ -541,7 +544,7 @@ label ch7_2:
             s "However I look at it, you aren't the Haruna we know.{#ch7.2_s_020}"
             # JA[13533]: どう考えても、お前は俺達が知ってる / 春奈じゃない。
             # [lay5 +405 → s 2 angry]
-            $ show_sprites(("s 2 angry"))
+            $ show_sprites(("ak 1 happy", "s 2 angry"))
             voice "ch7.2_s_021"
             s "I'll ask once more. Who are you?{#ch7.2_s_021}"
             # JA[13534]: もう一度聞く。 / お前は誰だ？
@@ -559,10 +562,12 @@ label ch7_2:
             $ play_bgm("t26", fadein=1.0)
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
+            $ show_sprites(("ak 1", "s 2 angry"))
             voice "ch7.2_s_022"
             s "Why would you ever take those people's side?{#ch7.2_s_022}"
             # JA[13535]: なんであいつらの味方をするんだ？
             # [lay21 +1019] — спрайт Акины: файла в медиа нет, не показывается
+            $ show_sprites(("ak 1 happy", "s 2 angry"))
             voice "ch7.2_ha_003"
             ha "Well, my mistress is Lady Weatherby, you see. There isn't any 'side' to take in the first place.{#ch7.2_ha_003}"
             # JA[2636]: そりゃ、あたしの飼い主は / ウェザリー様だからねぇ。 / 味方も、何もないんじゃない？
@@ -584,16 +589,17 @@ label ch7_2:
             # [BG +52 → theatre_entrance_night]
             $ fade_fx("theatre_entrance_night")
             # [lay5 +407 → s 2 sad]
-            $ show_sprites(("s 2 sad"))
+            $ show_sprites(("ak 1", "s 2 sad"))
             voice "ch7.2_s_024"
             s "Is someone disguised as Haruna, hoping to confuse us?{#ch7.2_s_024}"
             # JA[13537]: 俺達を混乱させようとして、 / 誰かが春奈の変装をしてるのか？
             # [lay21 +1019] — спрайт Акины: файла в медиа нет, не показывается
+            $ show_sprites(("ak 1 happy", "s 2 sad"))
             voice "ch7.2_ha_004"
             ha "Too bad, isn't it. This body of mine is genuine Haruna, through and through.{#ch7.2_ha_004}"
             # JA[2637]: 残念だねぇ。 / あたしのこの体は正真正銘、ハルナのものさ。
             # [lay5 +405 → s 2 angry]
-            $ show_sprites(("s 2 angry"))
+            $ show_sprites(("ak 1 happy", "s 2 angry"))
             voice "ch7.2_s_025"
             s "That's… a lie! Who are you!?{#ch7.2_s_025}"
             # JA[13538]: そんなの……うそだ！ / お前、誰だ！
@@ -612,11 +618,12 @@ label ch7_2:
     # [BG +52 → theatre_entrance_night]
     $ fade_fx("theatre_entrance_night")
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
+    $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch7.2_ha_005"
     ha "Then let me introduce myself all over again. I am Haruna, and yet I am not Haruna. My name is 'Akina'.{#ch7.2_ha_005}"
     # JA[2638]: 改めて名乗ってやるよ。 / あたしは、ハルナであってハルナじゃない。 / あたしの名前は『アキナ』って言うのさ。
     # [lay5 +407 → s 2 sad]
-    $ show_sprites(("s 2 sad"))
+    $ show_sprites(("ak 1", "s 2 sad"))
     voice "ch7.2_s_026"
     s "Akina…?{#ch7.2_s_026}"
     # JA[13539]: アキナ……？
@@ -627,23 +634,27 @@ label ch7_2:
     s "Her other personality?{#ch7.2_s_027}"
     # JA[13540]: もうひとつの人格？
     # [lay21 +1019] — спрайт Акины: файла в медиа нет, не показывается
+    $ show_sprites(("ak 1 happy", "s 2 sad"))
     voice "ch7.2_ak_002"
     ak "Well then, why don't I show you the trick behind it?{#ch7.2_ak_002}"
     # JA[253]: 種明かししてあげようじゃないか。
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
+    $ show_sprites(("ak 1", "s 2 sad"))
     voice "ch7.2_ak_003"
     ak "Haruna came to this Halkeginia long, long before you ever rescued her. And there, Lady Weatherby gave her shelter.{#ch7.2_ak_003}"
     # JA[254]: ハルナは、あんたに助けられるずっと前に、 / このハルケギニアにやってきてたんだ。 / そして、そこでウェザリー様に保護された。
     # [lay21 +1019] — спрайт Акины: файла в медиа нет, не показывается
+    $ show_sprites(("ak 1 happy", "s 2 sad"))
     voice "ch7.2_ak_004"
     ak "Lady Weatherby judged me of use — and brought me into being.{#ch7.2_ak_004}"
     # JA[255]: これは使えるって思ったウェザリー様が / あたしを生み出したのさ。
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
+    $ show_sprites(("ak 1", "s 2 sad"))
     voice "ch7.2_ak_005"
     ak "To gather information on you, Saito — the legendary familiar said to have appeared in Tristain — and on your master Louise.{#ch7.2_ak_005}"
     # JA[256]: トリステインに現れたっていう / 伝説の使い魔サイトと、 / その主人であるルイズの情報を集めるためにね。
     # [lay5 +405 → s 2 angry]
-    $ show_sprites(("s 2 angry"))
+    $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch7.2_s_028"
     s "Wha—!? Their sights set on me and Louise…!?{#ch7.2_s_028}"
     # JA[13541]: なっ！？ / 俺とルイズを狙って……！？
@@ -656,7 +667,7 @@ label ch7_2:
     # [lay14 +1111] — спрайт серого солдата: файла в медиа нет, не показывается
     # [lay22 +1111] — спрайт серого солдата: файла в медиа нет, не показывается
     # [lay20 +1061 → w 1 (level 147)]
-    $ show_sprites(("w 1"))
+    $ show_sprites(("knight 2", "w 1", "knight 2"))
     voice "ch7.2_s_029"
     s "Weatherby!?{#ch7.2_s_029}"
     # JA[13542]: ウェザリー！？
@@ -664,35 +675,34 @@ label ch7_2:
     # [lay22 hide]
     # [lay20 hide]
     # [lay8 +779 → h 3 angry (level 153)]
-    $ show_sprites(("h 3 angry"))
+    $ show_sprites(("h 2 angry",))
     voice "ch7.2_h_008"
     h "The ones standing behind you are Reconquista, are they not.{#ch7.2_h_008}"
     # JA[842]: あなたがたの背後にいるのは / レコン・キスタですね。
     # [lay8 hide]
     # [lay8 +779 → h 3 angry]
     # [lay1 +302 → l 1 (level 156)]
-    $ show_sprites(("l 1", "h 3 angry"))
+    $ show_sprites(("l 1", "h 2 angry"))
     voice "ch7.2_l_014"
     l "Reconquista!?{#ch7.2_l_014}"
     # JA[7391]: レコン・キスタ！？
     # [lay1 hide]
     # [lay20 +1061 → w 1 (level 147)]
-    $ show_sprites(("w 1"))
+    $ show_sprites(("w 1", "h 2 angry"))
     voice "ch7.2_w_004"
     w "Well, well, Your Highness. So it finally got through to you? But it is already too late.{#ch7.2_w_004}"
     # JA[16160]: おやおや、お姫様。 / やっと分かったのかい？ / でも、もう遅いわ。
     # [lay20 +1063 → w 1 happy]
-    $ show_sprites(("w 1 happy"))
+    $ show_sprites(("w 1 happy", "h 2 angry"))
     voice "ch7.2_w_005"
     w "Seen in the morning light it would be perfectly plain, but I'll tell you while it's still dark: I have installed cannon batteries at the sites in every district.{#ch7.2_w_005}"
     # JA[16161]: 朝になって眺めれば一目瞭然だけど、 / 今のうちに教えてあげる。 / 各地区の現場に、砲台を設置したのよ。
     # [lay8 +779 → h 3 angry]
-    $ show_sprites(("w 1 happy", "h 3 angry"))
     voice "ch7.2_h_009"
     h "What did you say!?{#ch7.2_h_009}"
     # JA[843]: なんですって！？
     # [lay20 +1061 → w 1]
-    $ show_sprites(("w 1", "h 3 angry"))
+    $ show_sprites(("w 1", "h 2 angry"))
     voice "ch7.2_w_006"
     w "I will destroy every last seat of tainted power there is.{#ch7.2_w_006}"
     # JA[16162]: わたしが穢れた権力すべてを破壊してみせる。
@@ -714,14 +724,14 @@ label ch7_2:
     # JA[16164]: さあ、行くわよアキナ。
     # [lay5 hide]
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается (level 151)
-    $ show_sprites(("w 1"))
+    $ show_sprites(("w 1", "ak 1"))
     voice "ch7.2_ak_006"
     ak "Yes, Lady Weatherby.{#ch7.2_ak_006}"
     # JA[257]: はい、ウェザリー様。
     # [lay20 hide]
     # [lay21 hide]
     # [lay1 +306 → l 1 angry (level 156)]
-    $ show_sprites(("l 1 angry"))
+    $ show_sprites(("l 1 angry",))
     voice "ch7.2_l_015"
     l "Stop right there!{#ch7.2_l_015}"
     # JA[7392]: 待ちなさい！
@@ -736,13 +746,14 @@ label ch7_2:
     $ show_sprites(None)
     # [lay14 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 149)
     # [lay22 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 148)
+    $ show_sprites(("knight 2", "knight 2"))
     voice "ch7.2_w_009"
     w "Oh my, I had almost forgotten. I've had a great many extras on standby. Do enjoy yourselves thoroughly.{#ch7.2_w_009}"
     # JA[16165]: あら、忘れてた。 / エキストラは多数用意しておいたわよ。 / しっかり、楽しんでね。
     # [lay14 hide]
     # [lay22 hide]
     # [lay3 +891 → m 4 sad (level 152)]
-    $ show_sprites(("m 4 sad"))
+    $ show_sprites(("m 4 sad",))
     voice "ch7.2_m_003"
     m "Eek!? Who are these people!?{#ch7.2_m_003}"
     # JA[4168]: きゃっ！？ / なに、この連中は！？
@@ -750,19 +761,20 @@ label ch7_2:
     # [lay14 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 149)
     # [lay22 +1111] — спрайт серого солдата: файла в медиа нет, не показывается (level 148)
     $ show_sprites(None)
+    $ show_sprites(("knight 2", "knight 2"))
     voice "ch7.2_es_001"
     es "You shall not pass from here. You will die right where you stand.{#ch7.2_es_001}"
     # JA[1409]: 貴様らを進ませるわけにはいかん。 / ここで死んでもらおう。
     # [lay14 hide]
     # [lay22 hide]
     # [lay5 +405 → s 2 angry (level 157)]
-    $ show_sprites(("s 2 angry"))
+    $ show_sprites(("s 2 angry",))
     voice "ch7.2_s_032"
     s "Ugh! So first we have to beat down this lot before anything else can be done, is that it!{#ch7.2_s_032}"
     # JA[13545]: くっ！ / まずはこいつらを倒さなきゃ、 / どうしようもないってことか！
     # [lay5 y=0,x=224]
     # [lay8 +779 → h 3 angry (level 153)]
-    $ show_sprites(("h 3 angry", "s 2 angry"))
+    $ show_sprites(("h 2 angry", "s 2 angry"))
     voice "ch7.2_h_010"
     h "We must make haste… we have to stop them before the capital is turned into a sea of flames!{#ch7.2_h_010}"
     # JA[844]: 急がないと……。 / 都が火の海になる前に、止めなくては！

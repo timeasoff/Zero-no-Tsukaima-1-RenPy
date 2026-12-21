@@ -59,7 +59,7 @@ label ch7_3:
     # JA[13546]: みんな、無事か！
     # [lay5 y=0,x=224]
     # [lay1 +306 → l 1 angry]
-    $ show_sprites(("s 2 angry", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch7.3_l_001"
     l "Hardly!{#ch7.3_l_001}"
     # JA[7394]: 無事じゃないわよ！
@@ -73,12 +73,12 @@ label ch7_3:
     # JA[1560]: は、は、は……。 / あんな連中、ぼくにかかれば赤子も同然……さ。
     # [lay4 y=0,x=224]
     # [lay3 +891 → m 4 sad]
-    $ show_sprites(("g 1 sad", "m 4 sad"))
+    $ show_sprites(("m 4 sad", "g 1 sad"))
     voice "ch7.3_m_001"
     m "Honestly — saying it while your knees are shaking doesn't exactly make it convincing.{#ch7.3_m_001}"
     # JA[4169]: もう、膝がくがくさせながら言っても / 説得力ないわよ。
     # [lay3 +858 → m 1 sad]
-    $ show_sprites(("g 1 sad", "m 1 sad"))
+    $ show_sprites(("m 1 sad", "g 1 sad"))
     voice "ch7.3_m_002"
     m "I know you tried your hardest, so don't strain yourself keeping up appearances.{#ch7.3_m_002}"
     # JA[4170]: 頑張ったのは知ってるから、 / 無理に見栄はらないで。
@@ -86,19 +86,19 @@ label ch7_3:
     # [lay3 hide]
     $ show_sprites(None)
     # [lay8 +779 → h 3 angry — PROVISIONAL]
-    $ show_sprites(("h 3 angry",))
+    $ show_sprites(("h 2 angry",))
     voice "ch7.3_h_001"
     h "This being the case, I worry about Siesta back at the inn. Let's hurry home.{#ch7.3_h_001}"
     # JA[845]: こうなると、宿のシエスタさんが心配です。 / 早く戻りましょう。
     # [lay8 y=0,x=-96]
     # [lay5 +405 → s 2 angry]
-    $ show_sprites(("s 2 angry",))
+    $ show_sprites(("h 2 angry", "s 2 angry"))
     voice "ch7.3_s_002"
     s "Right — Siesta! She should still be back at the inn with Haruna!{#ch7.3_s_002}"
     # JA[13547]: そうだ、シエスタ！ / 春奈と一緒に宿屋に残っていたはずだ！
     # [lay8 hide]
     # [lay1 +339 → l 3 angry]
-    $ show_sprites(("l 3 angry",))
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch7.3_l_002"
     l "Then, don't tell me those people…!?{#ch7.3_l_002}"
     # JA[7395]: じゃ、もしかしてあいつらに……！？
@@ -106,7 +106,7 @@ label ch7_3:
     s "Let's hurry back!{#ch7.3_s_003}"
     # JA[13548]: 急いで戻ろう！
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1",))
+    $ show_sprites(("l 1", "s 2 angry"))
     voice "ch7.3_l_003"
     l "Yes!{#ch7.3_l_003}"
     # JA[7396]: ええ！
@@ -138,17 +138,17 @@ label ch7_3:
     # JA[13549]: シエスタ！ / 無事か、シエスタ！
     # [lay5 y=0,x=224]
     # [lay2 +528 → si 4 sad]
-    $ show_sprites(("si 4 sad",))
+    $ show_sprites(("si 4 sad", "s 2 angry"))
     voice "ch7.3_si_001"
     si "Ah….{#ch7.3_si_001}"
     # JA[15159]: あ……。
     # [lay2 +495 → si 1 sad]
-    $ show_sprites(("si 1 sad",))
+    $ show_sprites(("si 1 sad", "s 2 angry"))
     voice "ch7.3_si_002"
     si "Saito-san, everyone! Weeh… weeeeh-hah!{#ch7.3_si_002}"
     # JA[15160]: サイトさん、皆さん！ / ふえ……ふえええええん！
     # [lay5 +440 → s 4 sad]
-    $ show_sprites(("s 4 sad", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 4 sad"))
     voice "ch7.3_s_005"
     s "Whoa — Siesta?{#ch7.3_s_005}"
     # JA[13550]: おっと、シエスタ？
@@ -159,7 +159,7 @@ label ch7_3:
     si "And nobody came back, and I… I…!{#ch7.3_si_004}"
     # JA[15162]: 誰も帰って来ないし、わたし、わたしぃ……！
     # [lay5 +407 → s 2 sad]
-    $ show_sprites(("s 2 sad", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 2 sad"))
     voice "ch7.3_s_006"
     s "Siesta…….{#ch7.3_s_006}"
     # JA[13551]: シエスタ……。
@@ -188,7 +188,7 @@ label ch7_3:
             # JA[15163]: サイトさあん……！
             # [lay2 hide]
             # [lay1 +310 → l 1 shy]
-            $ show_sprites(("s 2 happy", "l 1 shy"))
+            $ show_sprites(("l 1 shy", "s 2 happy"))
             voice "ch7.3_l_004"
             l "Mmgh — ugh…!{#ch7.3_l_004}"
             # JA[7397]: うー、うー！
@@ -253,7 +253,7 @@ label ch7_3:
             # JA[15165]: いいえ、サイトさんが悪いわけじゃないんです。 / ただ、わたしびっくりしてしまって……。
             # [lay2 hide]
             # [lay1 +302 → l 1]
-            $ show_sprites(("s 2 happy", "l 1"))
+            $ show_sprites(("l 1", "s 2 happy"))
             voice "ch7.3_l_007"
             l "Setting aside holding back those men — just how, concretely, are we supposed to rescue Haruna, I wonder?{#ch7.3_l_007}"
             # JA[7400]: でも、やつらを止めるのはともかく、 / 具体的にどうやったらハルナを / 助けられるのかしら。
@@ -261,7 +261,7 @@ label ch7_3:
             $ tndl(50)
             # [lay5 hide]
             # [lay8 +781 → h 3 sad — PROVISIONAL]
-            $ show_sprites(("h 3 sad",))
+            $ show_sprites(("l 1", "h 2 sad"))
             voice "ch7.3_h_002"
             h "……"
             # JA[846]: ……。
@@ -334,40 +334,40 @@ label ch7_3:
     # JA[3855]: とにかく、レコン・キスタが本格的に / 動き出すかもしれない。 / 女王陛下はお城に戻った方がいいわね。
     # [lay6 y=0,x=224]
     # [lay1 +302 → l 1]
-    $ show_sprites(("k 1", "l 1"))
+    $ show_sprites(("l 1", "k 1"))
     voice "ch7.3_l_010"
     l "In the meantime, we will stop Weatherby and Akina ourselves. We simply have to see this through to a proper reckoning.{#ch7.3_l_010}"
     # JA[7403]: その間に、私達でウェザリーとアキナを / 止めるわ。 / 落とし前はきっちりつけさせてもらわないとね。
     # [lay6 +709 → k 4]
-    $ show_sprites(("k 4", "l 1"))
+    $ show_sprites(("l 1", "k 4"))
     voice "ch7.3_k_003"
     k "That's right. They looked down on us, and that has to be paid for.{#ch7.3_k_003}"
     # JA[3856]: そうね。 / あたし達を舐めたこと、 / お返ししないといけないわね。
     # [lay1 hide]
     # [lay6 hide]
     # [lay8 +781 → h 3 sad — PROVISIONAL]
-    $ show_sprites(("h 3 sad",))
+    $ show_sprites(("h 2 sad",))
     voice "ch7.3_h_003"
     h "So in the end, there was nothing at all that I could manage, was there.{#ch7.3_h_003}"
     # JA[847]: 結局、わたくしには何もできなかった / わけですね。
     # [lay8 y=0,x=-96]
     # [lay5 +440 → s 4 sad]
-    $ show_sprites(("h 3 sad", "s 4 sad"))
+    $ show_sprites(("h 2 sad", "s 4 sad"))
     voice "ch7.3_s_013"
     s "I'm sorry, Princess. Our investigation couldn't quite keep up.{#ch7.3_s_013}"
     # JA[13558]: すみません、お姫さま。 / 俺達の調査がおいつかなくて。
     # [lay8 +775 → h 3 — PROVISIONAL]
-    $ show_sprites(("h 3", "s 4 sad"))
+    $ show_sprites(("h 2", "s 4 sad"))
     voice "ch7.3_h_004"
     h "No — if you consider how this whole affair began, it was because I was still green as a queen.{#ch7.3_h_004}"
     # JA[848]: いいえ、そもそもの発端を考えれば、 / わたくしが女王として未熟だったからです。
     # [lay8 +781 → h 3 sad — PROVISIONAL]
-    $ show_sprites(("h 3 sad", "s 4 sad"))
+    $ show_sprites(("h 2 sad", "s 4 sad"))
     voice "ch7.3_h_005"
     h "And because of that, I gave them the opening they needed to win over the nobles within our realm. {#ch7.3_h_005}"
     # JA[849]: そのために、国内の貴族達を籠絡する / 隙を与えてしまった。
     # [lay5 +401 → s 2]
-    $ show_sprites(("h 3 sad", "s 2"))
+    $ show_sprites(("h 2 sad", "s 2"))
     voice "ch7.3_s_014"
     s "None of that is something you need to brood over, Princess.{#ch7.3_s_014}"
     # JA[13559]: そんなの、お姫さまが気に病むこと / じゃないですよ。
@@ -376,12 +376,12 @@ label ch7_3:
     # JA[850]: そう言ってくれるのは嬉しいけど……。 / でも、女王である以上、わたくしはやはり / 責を負わねばなりません……。
     # [lay5 hide]
     # [lay1 +308 → l 1 sad]
-    $ show_sprites(("l 1 sad",))
+    $ show_sprites(("h 2 sad", "l 1 sad"))
     voice "ch7.3_l_011"
     l "Your Highness… please don't blame yourself so much.{#ch7.3_l_011}"
     # JA[7404]: 姫さま……そんなにご自分を責めないで / ください。
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1",))
+    $ show_sprites(("h 2 sad", "l 1"))
     voice "ch7.3_l_012"
     l "Whatever reasons there may be, the fact remains that they are in the wrong.{#ch7.3_l_012}"
     # JA[7405]: どんな理由があろうが、あいつらが悪いことは / 変わりません。
@@ -396,14 +396,14 @@ label ch7_3:
     # JA[7406]: 姫さま……。 / かなり、気にしてるわね。
     # [lay1 y=0,x=-96]
     # [lay6 +682 → k 1 sad]
-    $ show_sprites(("k 1 sad", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "k 1 sad"))
     voice "ch7.3_k_004"
     k "For tonight, let's leave her be.{#ch7.3_k_004}"
     # JA[3857]: 今晩のところは、１人にしてあげましょう。
     # [lay1 hide]
     # [lay6 hide]
     # [lay4 +572 → g 2 sad — PROVISIONAL]
-    $ show_sprites(("g 2 sad",))
+    $ show_sprites(("g 2 sad", "k 1 sad"))
     voice "ch7.3_g_002"
     g "Ahh — what a thing to happen! If only it could be me to comfort her–!{#ch7.3_g_002}"
     # JA[1561]: ああっ、なんということだ。 / ぼくがなぐさめてあげられるのならばー！
@@ -482,14 +482,14 @@ label ch7_3_s1169:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0056
     # [lay8 +792 → h 2 sad — PROVISIONAL]
-    $ show_sprites(("h 2 sad",))
     # [MSGON      msgon()] — не портируется
+    $ show_sprites(("h 3 sad",))
     voice "ch7.3_h_008"
     h "Ah… the familiar… {#ch7.3_h_008}"
     # JA[412]: あ……使い魔さん……。
     # [lay8 y=0,x=-96]
     # [lay5 +390 → s 1]
-    $ show_sprites(("h 2 sad", "s 1"))
+    $ show_sprites(("h 3 sad", "s 1"))
     voice "ch7.3_s_016"
     s "You're awake after all, I see.{#ch7.3_s_016}"
     # JA[9168]: やっぱり、起きてたんですね。
@@ -497,22 +497,22 @@ label ch7_3_s1169:
     h "Yes. I couldn't sleep…{#ch7.3_h_009}"
     # JA[413]: ええ、眠れなくて……。
     # [lay5 +429 → s 3 sad]
-    $ show_sprites(("h 2 sad", "s 3 sad"))
+    $ show_sprites(("h 3 sad", "s 3 sad"))
     voice "ch7.3_s_017"
     s "Over your thoughts?{#ch7.3_s_017}"
     # JA[9169]: 考えごとで？
     # [lay8 +786 → h 2 — PROVISIONAL]
-    $ show_sprites(("h 2", "s 3 sad"))
+    $ show_sprites(("h 3", "s 3 sad"))
     voice "ch7.3_h_010"
     h "Yes. Every time I catch myself, I begin to think it over. This entire incident was, in the end, all my…{#ch7.3_h_010}"
     # JA[414]: はい。 / ふと気がつくと、考えてしまうのです。 / 今回の事件は全てわたくしの……。
     # [lay8 +792 → h 2 sad — PROVISIONAL]
-    $ show_sprites(("h 2 sad", "s 3 sad"))
+    $ show_sprites(("h 3 sad", "s 3 sad"))
     voice "ch7.3_h_011"
     h "…that it was a blunder of my own making, I can't help but think. And when I think of that…{#ch7.3_h_011}"
     # JA[415]: わたくしの失態ではないかと……。 / それを思うと……。
     # [lay5 +390 → s 1]
-    $ show_sprites(("h 2 sad", "s 1"))
+    $ show_sprites(("h 3 sad", "s 1"))
     voice "ch7.3_s_018"
     s "…You haven't touched your supper, have you? Worrying is worrying, but you still have to eat.{#ch7.3_s_018}"
     # JA[9170]: ……夕食、手をつけてないじゃないですか。 / 悩んでても、ご飯は食べなきゃ。
@@ -520,7 +520,7 @@ label ch7_3_s1169:
     h "Yes…{#ch7.3_h_012}"
     # JA[416]: ええ……。
     # [lay5 +396 → s 1 sad]
-    $ show_sprites(("h 2 sad", "s 1 sad"))
+    $ show_sprites(("h 3 sad", "s 1 sad"))
     voice "ch7.3_s_019"
     s "Princess…"
     # JA[9171]: お姫さま……。
@@ -540,7 +540,7 @@ label ch7_3_s1169:
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
-            $ show_sprites(("h 2 sad", "s 1"))
+            $ show_sprites(("h 3 sad", "s 1"))
             voice "ch7.3_s_020"
             s "Please take better care of yourself.{#ch7.3_s_020}"
             # JA[9172]: 自分を大切にしてください。
@@ -551,17 +551,17 @@ label ch7_3_s1169:
             s "That's exactly right. So it is you too, Princess, who…{#ch7.3_s_021}"
             # JA[9173]: そうです。 / だから、お姫さまも……。
             # [lay8 +786 → h 2 — PROVISIONAL]
-            $ show_sprites(("h 2", "s 1"))
+            $ show_sprites(("h 3", "s 1"))
             voice "ch7.3_h_014"
             h "If even a tiny, tiny fragment of the care that is poured out on me…{#ch7.3_h_014}"
             # JA[418]: その、わたくしに注がれた分の / ほんのわずかでも……。
             # [lay8 +792 → h 2 sad — PROVISIONAL]
-            $ show_sprites(("h 2 sad", "s 1"))
+            $ show_sprites(("h 3 sad", "s 1"))
             voice "ch7.3_h_015"
             h "…had been given to Miss Weatherby as well — would she not then have refrained from doing what she has done?{#ch7.3_h_015}"
             # JA[419]: ミス・ウェザリーにも与えられていたなら、 / 彼女はこのようなことをしなかったの / でしょうか。
             # [lay5 +396 → s 1 sad]
-            $ show_sprites(("h 2 sad", "s 1 sad"))
+            $ show_sprites(("h 3 sad", "s 1 sad"))
             voice "ch7.3_s_022"
             s "That's…"
             # JA[9174]: それは……。
@@ -580,12 +580,13 @@ label ch7_3_s1169:
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
-            $ show_sprites(("h 2 sad", "s 1"))
+            $ show_sprites(("h 3 sad", "s 1"))
             voice "ch7.3_s_023"
             s "Thinking about needless things is a waste, you know.{#ch7.3_s_023}"
             # JA[9175]: 余計なことを考えるだけ無駄ですよ。
             # [lay8 +790] — спрайт отсутствует в справочнике (файла в медиа нет),
             #   не показывается (прецедент 1017/1111 в script-ch7_2.rpy)
+            $ show_sprites(("h 3 angry", "s 1"))
             voice "ch7.3_h_016"
             h "Needless things? Can what Miss Weatherby suffered — the unprovoked outrage done to her — really be called needless?{#ch7.3_h_016}"
             # JA[420]: 余計なこと？ / ミス・ウェザリーが受けた、いわれなき所業を、 / 余計なことと言うのですか？
@@ -593,22 +594,22 @@ label ch7_3_s1169:
             s "At the very least, for you as you are now, Princess — isn't it needless?{#ch7.3_s_024}"
             # JA[9176]: 少なくとも、今のお姫さまにとっては、 / 余計なことじゃないですか？
             # [lay5 +429 → s 3 sad]
-            $ show_sprites(("h 2 sad", "s 3 sad"))
+            $ show_sprites(("h 3 angry", "s 3 sad"))
             voice "ch7.3_s_025"
             s "Even if everything Weatherby says were true — what she is actually doing is wrong.{#ch7.3_s_025}"
             # JA[9177]: ウェザリーの言ってることが正しいとしても、 / 彼女がやってることは間違ってます。
             # [lay8 +792 → h 2 sad — PROVISIONAL]
-            $ show_sprites(("h 2 sad", "s 3 sad"))
+            $ show_sprites(("h 3 sad", "s 3 sad"))
             voice "ch7.3_h_017"
             h "That may well be so, but still.{#ch7.3_h_017}"
             # JA[421]: それは、そうですが。
             # [lay5 +394 → s 1 angry]
-            $ show_sprites(("h 2 sad", "s 1 angry"))
+            $ show_sprites(("h 3 sad", "s 1 angry"))
             voice "ch7.3_s_026"
             s "What we have to do right now is protect the realm and the town from this scheme — not sympathize with Weatherby.{#ch7.3_s_026}"
             # JA[9178]: 今、俺達がしなくちゃいけないのは、 / この企みから国や街を守ることです。 / ウェザリーに同情することじゃありません。
             # [lay8 +786 → h 2 — PROVISIONAL]
-            $ show_sprites(("h 2", "s 1 angry"))
+            $ show_sprites(("h 3", "s 1 angry"))
             voice "ch7.3_h_018"
             h "That is true, isn't it.{#ch7.3_h_018}"
             # JA[422]: そうですね。
@@ -627,7 +628,7 @@ label ch7_3_s1169:
             # [BG +43 → room_bed_night]
             $ fade_fx("room_bed_night")
             # [lay5 +390 → s 1]
-            $ show_sprites(("h 2 sad", "s 1"))
+            $ show_sprites(("h 3 sad", "s 1"))
             voice "ch7.3_s_027"
             s "Leaving food uneaten is a shame, you know.{#ch7.3_s_027}"
             # JA[9179]: 食べないとご飯がもったいないですよ。
@@ -638,7 +639,7 @@ label ch7_3_s1169:
             s "Indeed. Seven gods dwell within your bowl of rice, they say. Leaving a meal unfinished is not to be done.{#ch7.3_s_028}"
             # JA[9180]: そうです。 / ご飯には７人の神様が宿るんですよ。 / 食事は残しちゃ駄目です。
             # [lay8 +786 → h 2 — PROVISIONAL]
-            $ show_sprites(("h 2", "s 1"))
+            $ show_sprites(("h 3", "s 1"))
             voice "ch7.3_h_020"
             h "You are… rather sturdy in spirit, aren't you. I suppose that kind of strength of heart… is something I lack.{#ch7.3_h_020}"
             # JA[424]: あなたは……たくましいのですね。 / わたくしには、そんな心の強さが……、 / 足りないのでしょう。
@@ -656,6 +657,7 @@ label ch7_3_s1169:
     # [BG +43 → room_bed_night]
     $ fade_fx("room_bed_night")
     # [lay8 +792] — образ на месте (повторный вызов в источнике)
+    $ show_sprites(("h 3 sad", "s 1 sad"))
     voice "ch7.3_h_021"
     h "I know full well that thinking about it serves no purpose. And yet the regret… yes, the regret — even once I push it away, it comes floating back afterward.{#ch7.3_h_021}"
     # JA[425]: 考えても仕方がないことだとは分かっています。 / でも、後悔……そう、後悔が打ち消しても / 後から浮かんでくるのです。
@@ -667,7 +669,7 @@ label ch7_3_s1169:
     s "……"
     # JA[9181]: ……。
     # [lay8 +786 → h 2 — PROVISIONAL]
-    $ show_sprites(("h 2", "s 1 sad"))
+    $ show_sprites(("h 3", "s 1 sad"))
     voice "ch7.3_h_023"
     h "What is it… that I can do? Merely passing sentence changes nothing at all.{#ch7.3_h_023}"
     # JA[427]: わたくしは……何ができるのでしょう？ / ただ断罪するだけでは、何も変わらないのに。
@@ -675,17 +677,17 @@ label ch7_3_s1169:
     h "And even when I ask myself what it is I could do, no answer comes back to me.{#ch7.3_h_024}"
     # JA[428]: では何ができるのかと自らに問うても、 / 答えは返ってこないのに。
     # [lay5 +429 → s 3 sad]
-    $ show_sprites(("h 2", "s 3 sad"))
+    $ show_sprites(("h 3", "s 3 sad"))
     voice "ch7.3_s_030"
     s "Princess…"
     # JA[9182]: お姫さま……。
     # [lay8 +792 → h 2 sad — PROVISIONAL]
-    $ show_sprites(("h 2 sad", "s 3 sad"))
+    $ show_sprites(("h 3 sad", "s 3 sad"))
     voice "ch7.3_h_025"
     h "The familiar…! {#ch7.3_h_025}"
     # JA[429]: 使い魔さん……っ！
     # [lay5 +396 → s 1 sad]
-    $ show_sprites(("h 2 sad", "s 1 sad"))
+    $ show_sprites(("h 3 sad", "s 1 sad"))
     voice "ch7.3_s_031"
     s "P-Princess. If anyone saw me like this, I dread to think what Louise would say…{#ch7.3_s_031}"
     # JA[9183]: お、お姫さま。 / こんなとこ見られたら、 / ルイズになんて言われるか……。

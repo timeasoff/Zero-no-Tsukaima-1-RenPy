@@ -33,12 +33,14 @@ label ch24_1_scene_894:
     $ play_bgm("t6", fadein=1.0)
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：シエスタ！  [voice 7990]
+    $ show_sprites(("s 1 happy",))
     voice "ch24_s_001"
     s "Siesta!{#ch24_s_001}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：あれ、サイトさんっ。
+    $ show_sprites(("si 1", "s 1 happy"))
     voice "ch24_si_001"
     si "Oh, Saito-san. What's the matter? You look so happy today.{#ch24_si_001}"
 
@@ -48,47 +50,56 @@ label ch24_1_scene_894:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：今日はシエスタにプレゼントを
+    $ show_sprites(("si 1", "s 3 happy"))
     voice "ch24_s_003"
     s "Today I brought a present for Siesta!{#ch24_s_003}"
 
     # [SPRITE   lay2     image=+530, level=160, dir=2A]
     # シエスタ：えっ、わたしにですか？  [voice 14151]
+    $ show_sprites(("si 4 shy", "s 3 happy"))
     voice "ch24_si_002"
     si "Eh? For me?{#ch24_si_002}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：そうだよぉ～？
+    $ show_sprites(("si 4 shy", "s 1 happy"))
     voice "ch24_s_004"
     s "That's right~! Ta-daaa!! Look at this wrapping paper!!{#ch24_s_004}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：わあ、可愛い……。
+    $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch24_si_003"
     si "Wow, it's cute… What's inside?{#ch24_si_003}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：それは、受け取ってからのお楽しみってやつ。
+    $ show_sprites(("si 1 happy", "s 3 happy"))
     voice "ch24_s_005"
     s "That's for you to find out once you open it. Here, open it, open it.{#ch24_s_005}"
 
     # [SPRITE   lay2     image=+530, level=160, dir=2A]
     # シエスタ：あ、ありがとうございます……。
+    $ show_sprites(("si 4 shy", "s 3 happy"))
     voice "ch24_si_004"
     si "Ah, thank you… I'm so happy…{#ch24_si_004}"
 
     play sound sfx_0059
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：これは……水兵さんの……服？  [voice 14154]
+    $ show_sprites(("si 1", "s 3 happy"))
     voice "ch24_si_005"
     si "This is… a sailor's… clothes?{#ch24_si_005}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：正解！  [voice 7995]
+    $ show_sprites(("si 1", "s 1"))
     voice "ch24_s_006"
     s "Correct!{#ch24_s_006}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：これはセーラー服といって、日本ではシエスタ
+    $ show_sprites(("si 1", "s 1 happy"))
     voice "ch24_s_007"
     s "It's called a sailor uniform. In Japan, cute girls like Siesta wear it to study!{#ch24_s_007}"
 
@@ -98,37 +109,44 @@ label ch24_1_scene_894:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：そうさっ！
+    $ show_sprites(("si 1", "s 3 happy"))
     voice "ch24_s_008"
     s "That's right! So I want Siesta to wear it, too!{#ch24_s_008}"
 
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # シエスタ：いいんですか？  [voice 14156]
+    $ show_sprites(("si 4", "s 3 happy"))
     voice "ch24_si_007"
     si "Is that really all right?{#ch24_si_007}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：いいのいいの。
+    $ show_sprites(("si 4", "s 1"))
     voice "ch24_s_009"
     s "Of course it is. More importantly, will you put it on right now?{#ch24_s_009}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：ええっ！？
+    $ show_sprites(("si 1 angry", "s 1"))
     voice "ch24_si_008"
     si "Eh!? Right now!?{#ch24_si_008}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：うん、期待してますシエスタさん。
+    $ show_sprites(("si 1 angry", "s 1 happy"))
     voice "ch24_s_010"
     s "Yep, I'm looking forward to it, Siesta-san. Put it on. Put it on, put it on.{#ch24_s_010}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：き、期待されちゃいましたね。
+    $ show_sprites(("si 1 sad", "s 1 happy"))
     voice "ch24_si_009"
     si "W-Well, you've made me curious. Wait a moment, I'll change right away…{#ch24_si_009}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
     # サイト：（……やったぞっ！
+    $ show_sprites(("s 1 happy",))
     th "…Yes! Soon I'll get to see Siesta in a sailor uniform!!{#ch24_s_011}"
 
     # [BGM      bgm      stop=1000]
@@ -141,6 +159,7 @@ label ch24_1_scene_894:
     # [BGM      bgm      play=+13]
     $ play_bgm("t12", fadein=1.0)
     # シエスタ：サイトさんっ……お待たせしましたっ！！  [voice 14159]
+    $ show_sprites(None)
     voice "ch24_si_010"
     si "Saito-san… Sorry to keep you waiting!!{#ch24_si_010}"
 
@@ -204,6 +223,7 @@ label ch24_1_scene_894:
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
     # ルイズ：どこ見てるのよっ！！
+    $ show_sprites(None)
     voice "ch24_l_001"
     l "Just what are you looking at!? Idiot!!{#ch24_l_001}"
 
@@ -239,6 +259,7 @@ label ch24_1_scene_894:
     $ dissolve_fx("si_sailor_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サ、サイトさんっ！！
+    $ show_sprites(None)
     voice "ch24_si_016"
     si "S-Saito-san!! Pull yourself together!!{#ch24_si_016}"
 
@@ -280,6 +301,7 @@ label ch24_1_scene_895:
     $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：なにか、言ったかしら？  [voice 4561]
+    $ show_sprites(None)
     voice "ch24_l_005"
     l "Did you say something?{#ch24_l_005}"
 
@@ -324,6 +346,7 @@ label ch24_1_scene_895:
     # [SPRITE   lay2     hide, reset]
     # [SPRITE   lay5     hide, reset]
     # サイト：ぎゃあああああああっ……。  [voice 8010]
+    $ show_sprites(None)
     voice "ch24_s_022"
     s "Gyaaaaah…{#ch24_s_022}"
 
@@ -358,6 +381,7 @@ label ch24_1_scene_896:
     $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ふんっ……。
+    $ show_sprites(None)
     voice "ch24_l_007"
     l "Hmph… Well, come quickly. Or I'll tie you up with a collar and a belt.{#ch24_l_007}"
 
@@ -397,6 +421,7 @@ label ch24_1_scene_897:
     $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：は？
+    $ show_sprites(None)
     voice "ch24_l_008"
     l "Huh? What are you talking about? Or have you finally awakened something?{#ch24_l_008}"
 
@@ -430,37 +455,44 @@ label ch24_1_scene_898:
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
     # シエスタ：サイトさん……。
+    $ show_sprites(("si 1 sad",))
     voice "ch24_si_018"
     si "Saito-san… Please pull yourself together.{#ch24_si_018}"
 
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：あは……ははっ。
+    $ show_sprites(("si 1 sad", "s 3 happy"))
     voice "ch24_s_027"
     s "Ah ha… Ha ha. I'm fine, this much…{#ch24_s_027}"
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # シエスタ：せっかくのプレゼントでしたのに、残念です。  [voice 14168]
+    $ show_sprites(("si 4 sad", "s 3 happy"))
     voice "ch24_si_019"
     si "It was such a nice present, though. What a shame.{#ch24_si_019}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：でも、今度はわたしがセーラー服作りに
+    $ show_sprites(("si 1 happy", "s 3 happy"))
     voice "ch24_si_020"
     si "But next time I'll try making a sailor uniform myself. So look forward to it!{#ch24_si_020}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：そ、それは本当ですかっ！！  [voice 8016]
+    $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch24_s_028"
     s "R-Really!?{#ch24_s_028}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：はいっ、サイトさんのために頑張っちゃいます！
+    $ show_sprites(("si 4 happy", "s 1 happy"))
     voice "ch24_si_021"
     si "Yes! I'll do my best for Saito-san! Let's go on a date in matching outfits!{#ch24_si_021}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……え？  [voice 8017]
+    $ show_sprites(("si 4 happy", "s 3 sad"))
     voice "ch24_s_029"
     s "…Eh?{#ch24_s_029}"
 
@@ -493,11 +525,13 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：うん、いつまでもこの学院で……。
+    $ show_sprites(("ha 1", "s 1 angry"))
     voice "ch24_ha_001"
     ha "Yeah. I can't stay at this academy forever… It'd be wrong to keep relying on Louise and the others.{#ch24_ha_001}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこといったら、俺なんかルイズに
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch24_s_032"
     s "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
 
@@ -507,6 +541,7 @@ label ch24_1_scene_899:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そりゃそうなんだけどさ……。
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch24_s_033"
     s "I know, but… We're probably the only two Japanese people in this world."
 
@@ -516,21 +551,25 @@ label ch24_1_scene_899:
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
+    $ show_sprites(("ha 1 shy", "s 1"))
     voice "ch24_ha_003"
     ha "The thing is, Hiraga-kun… I've been scouted."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ス、スカウトって、なんの？  [voice 9220]
+    $ show_sprites(("ha 1 shy", "s 1 sad"))
     voice "ch24_s_035"
     s "S-Scouted for what?"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：劇団よ、劇団。  [voice 1783]
+    $ show_sprites(("ha 1 happy", "s 1 sad"))
     voice "ch24_ha_004"
     ha "A theater troupe, a theater troupe."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：劇団って、あのウェザリーの劇団は
+    $ show_sprites(("ha 1 happy", "s 3 sad"))
     voice "ch24_s_036"
     s "A theater troupe? I thought Weatherly's troupe was gone?{#ch24_s_036}"
 
@@ -540,21 +579,25 @@ label ch24_1_scene_899:
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：この際、いい機会だから、その劇団のお世話に
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch24_ha_006"
     ha "Now's a good chance, so I've decided to join that troupe."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：でもさ、劇団の世話になるってことは、
+    $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch24_s_037"
     s "But if you join a troupe, you'll have to go on tours to other towns, won't you?"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うん、そうだね。
+    $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch24_ha_007"
     ha "Yeah. I probably won't get to see Hiraga-kun very often anymore.{#ch24_ha_007}"
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
+    $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch24_ha_008"
     ha "But I'm looking forward to it. I get to see all sorts of towns in this world."
 
@@ -564,16 +607,19 @@ label ch24_1_scene_899:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9223]
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch24_s_038"
     s "I see. Yeah, that's right."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：だから平賀くん……。
+    $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch24_ha_010"
     ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：ああ、もちろんだとも！
+    $ show_sprites(("ha 1 happy", "s 1 happy"))
     voice "ch24_s_039"
     s "Of course I will! And let's both do our best to find a way back to Japan!"
 
@@ -588,6 +634,7 @@ label ch24_1_scene_899:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーは逃げ惑う兵隊達の中に
+    $ show_sprites(None)
     th "I hear Weatherly was caught while trying to blend in with the panicked soldiers.{#ch24_s_040}"
 
     # サイト：（ウェザリーの背後には
@@ -611,11 +658,13 @@ label ch24_1_scene_899:
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
     # ルイズ：さぁ、わたし達も帰りましょう。  [voice 4841]
+    $ show_sprites(("l 3", "s 2"))
     voice "ch24_l_010"
     l "Well then, let's head home, too.{#ch24_l_010}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：でも、ウェザリーのこととか、
+    $ show_sprites(("l 1 sad", "s 2"))
     voice "ch24_l_011"
     l "But we ended up staying so long because of Weatherly and Haruna, didn't we?{#ch24_l_011}"
 
@@ -625,6 +674,7 @@ label ch24_1_scene_899:
 
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：そうだったわね。
+    $ show_sprites(("l 1 happy", "s 2"))
     voice "ch24_l_012"
     l "Right, I suppose so. I wonder how everyone is doing right about now?{#ch24_l_012}"
 
@@ -635,6 +685,7 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # サイト：ええっ！？
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch24_s_045"
     s "Eh!? Th-That voice is…!{#ch24_s_045}"
 
@@ -648,6 +699,7 @@ label ch24_1_scene_899:
     $ dissolve_fx("si_hug", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サイトさんっ！！
+    $ show_sprites(None)
     voice "ch24_si_023"
     si "Saito-san!! I… found you!!{#ch24_si_023}"
 
@@ -692,23 +744,27 @@ label ch24_1_scene_899:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：お守りかぁ～。
+    $ show_sprites(("l 1",))
     voice "ch24_l_014"
     l "A charm, huh… Nice, isn't it… a charm.{#ch24_l_014}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：なんだよぉ、別にいいだろう？
+    $ show_sprites(("l 1", "s 4 sad"))
     voice "ch24_s_051"
     s "What's that? It's fine, isn't it? Besides, Louise is my charm, right?{#ch24_s_051}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そ、そうよっ！！
+    $ show_sprites(("l 3 shy", "s 4 sad"))
     voice "ch24_l_015"
     l "T-That's right!! My charm is only Saito!{#ch24_l_015}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：それだったら、サイトさんのお守りには、
+    $ show_sprites(("si 1 happy", "s 4 sad"))
     voice "ch24_si_027"
     si "Then I'll become Saito-san's charm!{#ch24_si_027}"
 
@@ -718,6 +774,7 @@ label ch24_1_scene_899:
     $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ええ！？  [voice 9233]
+    $ show_sprites(("si 1 happy", "s 2 angry"))
     voice "ch24_s_052"
     s "Eh!?{#ch24_s_052}"
 
@@ -738,6 +795,7 @@ label ch24_1_scene_900:
     $ fade_fx("town_square")
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：サイトさんの無事を願うためなら……。
+    $ show_sprites(("si 1 happy", "s 2 angry"))
     voice "ch24_si_028"
     si "If it's for praying for your safety… I'll kiss you again, like before!!{#ch24_si_028}"
 
@@ -745,18 +803,21 @@ label ch24_1_scene_900:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
     # ルイズ：キ……キスぅ！？  [voice 4847]
+    $ show_sprites(("l 1 angry",))
     voice "ch24_l_016"
     l "K-Kiss!?{#ch24_l_016}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：うわあ、シエスタったらっ！！  [voice 9234]
+    $ show_sprites(("s 4 sad",))
     voice "ch24_s_053"
     s "Whoa, Siesta!!{#ch24_s_053}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+497, level=160, dir=1A]
     # シエスタ：わあっ、わたしったら一体なんてコトをっ！
+    $ show_sprites(("si 1 shy", "s 4 sad"))
     voice "ch24_si_029"
     si "Oh, what have I done! To think I said I'd kissed… I'm so embarrassed!{#ch24_si_029}"
 
@@ -764,12 +825,14 @@ label ch24_1_scene_900:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+373, level=140, dir=3A]
     # ルイズ：こ、この子ったら……わたしが目を離した隙に
+    $ show_sprites(("l 2 angry",))
     voice "ch24_l_017"
     l "Th-This girl… What did she do while I wasn't looking!?{#ch24_l_017}"
 
     # [SPRITE   lay1     image=+372, level=160, dir=3A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：ひええっ……。
+    $ show_sprites(("l 2 angry", "s 2 sad"))
     voice "ch24_s_054"
     s "Eeeh… That was, um… Whoaaa!!"
 
@@ -777,6 +840,7 @@ label ch24_1_scene_900:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+373, level=140, dir=3A]
     # ルイズ：問答無用よぉ！！
+    $ show_sprites(("l 2 angry",))
     voice "ch24_l_018"
     l "No excuses! I'll beat that shameless, rotten attitude right out of you!"
 
@@ -798,12 +862,14 @@ label ch24_1_scene_900:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：こ、殺されるぅ！！  [voice 9236]
+    $ show_sprites(("s 2 angry",))
     voice "ch24_s_055"
     s "I'm going to be killed!!"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     x=224, y=0]
     # ルイズ：こらあっ、お待ちなさいっ！！
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch24_l_019"
     l "Hey! Stop right there! Don't you dare run away! Accept your fate!{#ch24_l_019}"
 
@@ -813,11 +879,13 @@ label ch24_1_scene_900:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：ゴチャゴチャうるさいわよぉ！！
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch24_l_020"
     l "Shut up! As punishment for talking back—no meals for three days!{#ch24_l_020}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：そ、そんなぁ！！
+    $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch24_s_057"
     s "T-That's too much!!{#ch24_s_057}"
 
@@ -825,6 +893,7 @@ label ch24_1_scene_900:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
     # ルイズ：ダメっ！！
+    $ show_sprites(("l 1 angry",))
     voice "ch24_l_021"
     l "No! Absolutely! No exceptions!!{#ch24_l_021}"
 
@@ -846,6 +915,7 @@ label ch24_1_scene_900:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：ぎゃああああっ！！  [voice 9239]
+    $ show_sprites(("s 2 sad",))
     voice "ch24_s_058"
     s "Gyaaaaah!!{#ch24_s_058}"
 
@@ -866,55 +936,65 @@ label ch24_1_scene_901:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：もぉ、あんた達ちょっと離れなさいってばっ！  [voice 4853]
+    $ show_sprites(("l 1 angry",))
     voice "ch24_l_022"
     l "Honestly, you two—separate yourselves already!{#ch24_l_022}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：いいえ、わたしもう決めましたっ。
+    $ show_sprites(("l 1 angry", "si 1"))
     voice "ch24_si_030"
     si "No. I've decided. From now on, I'll be Saito-san's charm!{#ch24_si_030}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：だからサイトさん、ずっと一緒に
+    $ show_sprites(("l 1 angry", "si 1 happy"))
     voice "ch24_si_031"
     si "So, Saito-san, please stay with me forever!{#ch24_si_031}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：もういい、決めたわっ！！
+    $ show_sprites(("l 3 angry", "si 1 happy"))
     voice "ch24_l_023"
     l "Enough! I've decided! Saito is forbidden from getting cozy with Siesta!{#ch24_l_023}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：はあっ？
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch24_s_059"
     s "Hah!? That's tyranny!{#ch24_s_059}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：うるさいわねぇ！！
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch24_l_024"
     l "Shut up! As punishment for talking back—no meals for a week!{#ch24_l_024}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：そんなぁっ！！  [voice 9241]
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch24_s_060"
     s "That's too much!!{#ch24_s_060}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+497, level=160, dir=1A]
     # シエスタ：それならサイトさん、わたしの部屋で
+    $ show_sprites(("si 1 shy", "s 2 sad"))
     voice "ch24_si_032"
     si "Then, Saito-san, won't you live in my room with me?{#ch24_si_032}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんですってぇ！？
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch24_l_025"
     l "What was that!? Saito—what did you do with her while I wasn't looking!?{#ch24_l_025}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ひええっ……。
+    $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch24_s_061"
     s "Eeeh… That was, um… Whoaaa!!"
 
@@ -922,6 +1002,7 @@ label ch24_1_scene_901:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+373, level=140, dir=3A]
     # ルイズ：問答無用よぉ！！
+    $ show_sprites(("l 2 angry",))
     voice "ch24_l_026"
     l "No excuses! I'll beat that shameless, rotten attitude right out of you!"
 
@@ -943,6 +1024,7 @@ label ch24_1_scene_901:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：こ、殺されるぅ！！  [voice 9243]
+    $ show_sprites(("s 2 angry",))
     voice "ch24_s_062"
     s "I'm going to be killed!!"
 
@@ -959,6 +1041,7 @@ label ch24_1_scene_902:
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # シエスタ：ああ、始祖ブリミルよ。
+    $ show_sprites(("si 4 sad",))
     voice "ch24_si_033"
     si "O great Founder Brimir. Grant a moment's peace to poor Saito.{#ch24_si_033}"
 

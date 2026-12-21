@@ -14,16 +14,19 @@ label ch18_4_scene_724:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：よし、なんとかして先生の研究室まで
+    $ show_sprites(("l 3 sad", "s 2"))
     voice "ch18_s_184"
     s "Right, let's try to reach the professor's lab somehow. We have nowhere else to go.{#ch18_s_184}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ちょっと待ってサイト！
+    $ show_sprites(("l 1", "s 2"))
     voice "ch18_l_133"
     l "Wait, Saito! That's far too dangerous.{#ch18_l_133}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：じゃあ……。
+    $ show_sprites(("l 1", "s 2 sad"))
     voice "ch18_s_185"
     s "Then… what should we do?{#ch18_s_185}"
 
@@ -40,17 +43,20 @@ label ch18_4_scene_725:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：一旦退却するしかないか。  [voice 11862]
+    $ show_sprites(("l 3 sad", "s 2"))
     voice "ch18_s_186"
     s "I guess we have to retreat for now.{#ch18_s_186}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：退却って……どこによ？  [voice 6395]
+    $ show_sprites(("l 1", "s 2"))
     voice "ch18_l_134"
     l "Retreat… to where?{#ch18_l_134}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：えーと……。
+    $ show_sprites(("l 1", "s 4 angry"))
     voice "ch18_s_187"
     s "Um… Damn, I can't think of anywhere. We're boxed in, huh.{#ch18_s_187}"
 
@@ -67,17 +73,20 @@ label ch18_4_scene_726:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：くそぉ……。
+    $ show_sprites(("l 3 sad", "s 4 angry"))
     voice "ch18_s_188"
     s "Damn it… What do we do?{#ch18_s_188}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：この場にとどまってるわけにもいかないし、
+    $ show_sprites(("l 1", "s 4 angry"))
     voice "ch18_l_135"
     l "We can't just stay here. Is there anywhere still safe?{#ch18_l_135}"
     $ tndl(30)
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：この状況じゃ、それも期待できない……か。  [voice 11865]
+    $ show_sprites(("l 1", "s 4 sad"))
     voice "ch18_s_189"
     s "In this situation, I wouldn't count on that either…{#ch18_s_189}"
 
@@ -94,6 +103,7 @@ label ch18_4_scene_727:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：そもそもゼロ戦を動かすには、
+    $ show_sprites(("l 1", "s 2"))
     voice "ch18_s_190"
     s "To fly the Zero Fighter, we need an open space in the first place.{#ch18_s_190}"
 
@@ -103,6 +113,7 @@ label ch18_4_scene_727:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：駄目よ！
+    $ show_sprites(("l 1 angry", "s 2"))
     voice "ch18_l_136"
     l "No! I have to save everyone…{#ch18_l_136}"
 
@@ -112,6 +123,7 @@ label ch18_4_scene_727:
     $ play_bgm("t25", fadein=1.0)
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：はぁ？
+    $ show_sprites(("l 1 angry", "s 4 angry"))
     voice "ch18_s_192"
     s "Hah? What are you talking about?{#ch18_s_192}"
 
@@ -125,6 +137,7 @@ label ch18_4_scene_727:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：今回だって……。
+    $ show_sprites(("l 3 angry", "s 4 angry"))
     voice "ch18_l_139"
     l "This time too… Yes—even if it costs me my life.{#ch18_l_139}"
 
@@ -136,11 +149,13 @@ label ch18_4_scene_727:
     play sound sfx_0071
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんで殴るの……？
+    $ show_sprites(("l 1 angry", "s 4 angry"))
     voice "ch18_l_140"
     l "Why did you hit me…? You familiar, you cur—hitting your mistress!{#ch18_l_140}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：あぁ、殴ったよ。
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch18_s_194"
     s "Yeah, I hit you. Look, Louise. There's one thing I just can't accept.{#ch18_s_194}"
 
@@ -150,6 +165,7 @@ label ch18_4_scene_727:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：貴族だからじゃないわ。
+    $ show_sprites(("l 1", "s 2 angry"))
     voice "ch18_l_141"
     l "It's not because I'm a noble. Unless I use Void, the crisis facing Tristain can't be stopped.{#ch18_l_141}"
 
@@ -159,26 +175,31 @@ label ch18_4_scene_727:
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ルイズ……。
+    $ show_sprites(("l 1", "s 4 sad"))
     voice "ch18_s_196"
     s "Louise… But right now, you're clearly pushing yourself too hard.{#ch18_s_196}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：……！  [voice 6404]
+    $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch18_l_143"
     l "…!"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：確かにおまえは虚無の魔法使いだよ。
+    $ show_sprites(("l 3 sad", "s 2 sad"))
     voice "ch18_s_197"
     s "Sure, you're a Void mage. Even I can see that power is incredible.{#ch18_s_197}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：だけどさ、ルイズはさ……、
+    $ show_sprites(("l 3 sad", "s 2"))
     voice "ch18_s_198"
     s "But, Louise… you're just a girl.{#ch18_s_198}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：今のおまえ……強がってるだろ？
+    $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch18_s_199"
     s "Right now you're pretending to be strong, aren't you? You're scared, aren't you? I can't stand seeing you like that.{#ch18_s_199}"
 
@@ -188,6 +209,7 @@ label ch18_4_scene_727:
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：サイト……。  [voice 6405]
+    $ show_sprites(("l 1 shy", "s 4 sad"))
     voice "ch18_l_144"
     l "Saito…{#dupmerge_0010}"
 
@@ -309,11 +331,13 @@ label ch18_4_scene_728:
     $ play_bgm("t17", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ひっ！？  [voice 6420]
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch18_l_159"
     l "Eek!?{#ch18_l_159}"
 
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：誰だっ！  [voice 11884]
+    $ show_sprites(("l 1 angry", "s 8 angry"))
     voice "ch18_s_208"
     s "Who's there!{#ch18_s_208}"
 
@@ -324,6 +348,7 @@ label ch18_4_scene_728:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+473, level=160, dir=3B]
     # ルイズ：その声……。
+    $ show_sprites(("l 1 sad", "s 8 sad"))
     voice "ch18_l_160"
     l "That voice… Mr. Colbert?{#ch18_l_160}"
 
@@ -335,6 +360,7 @@ label ch18_4_scene_728:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：その通り。
+    $ show_sprites(("c 1",))
     voice "ch18_c_015"
     c "Indeed. And I apologize for interrupting.{#ch18_c_015}"
 
@@ -345,12 +371,14 @@ label ch18_4_scene_728:
     # [SPRITE   lay9     x=-96, y=0]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：べ、別に……。
+    $ show_sprites(("c 1", "l 1 shy"))
     voice "ch18_l_161"
     l "N-Not at all… I-I'm fine!{#ch18_l_161}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：ところでコルベール先生、よく無事でしたね。  [voice 11885]
+    $ show_sprites(("c 1", "s 2"))
     voice "ch18_s_209"
     s "By the way, professor, you're safe—that's good.{#ch18_s_209}"
 
@@ -360,16 +388,19 @@ label ch18_4_scene_728:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：学院長の？  [voice 11886]
+    $ show_sprites(("c 1", "s 2 sad"))
     voice "ch18_s_210"
     s "From the headmaster?{#ch18_s_210}"
 
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：うん。
+    $ show_sprites(("c 1 sad", "s 2 sad"))
     voice "ch18_c_018"
     c "Yes. Though it seems our last hope—this Zero Fighter—is in a sorry state.{#ch18_c_018}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：えぇ、ガソリンが足りなくて……。
+    $ show_sprites(("c 1 sad", "s 4 sad"))
     voice "ch18_s_211"
     s "Eh, we're short on gasoline… Don't you have a spare, professor?{#ch18_s_211}"
 
@@ -380,11 +411,13 @@ label ch18_4_scene_728:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：そうですか……。  [voice 6423]
+    $ show_sprites(("c 1 sad", "l 1 sad"))
     voice "ch18_l_162"
     l "I see…{#ch18_l_162}"
 
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：しかし、ゼロ戦が使用不可能と分かった以上、
+    $ show_sprites(("c 1 angry", "l 1 sad"))
     voice "ch18_c_020"
     c "Still, now that the Zero Fighter is unusable, staying here is dangerous.{#ch18_c_020}"
 
@@ -394,11 +427,13 @@ label ch18_4_scene_728:
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：ひとまずゼロ戦には不可視の魔法を
+    $ show_sprites(("c 1", "l 1 sad"))
     voice "ch18_c_022"
     c "For now, let's put an invisibility spell on the Zero Fighter. We can't let it be destroyed.{#ch18_c_022}"
 
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：さて、今は身を隠すのが先決ですね。
+    $ show_sprites(("c 1 happy", "l 1 sad"))
     voice "ch18_c_023"
     c "Now, first we need to hide. And I know just the place for it.{#ch18_c_023}"
 
@@ -421,17 +456,20 @@ label ch18_4_scene_729:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：今の学院に、そんな場所があるんですか？
+    $ show_sprites(("c 1 happy", "s 2 sad"))
     voice "ch18_s_212"
     s "Is there such a place left in the academy? From what you say, we can neither flee nor hide…{#ch18_s_212}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：そ、そうですミスタ・コルベール。
+    $ show_sprites(("c 1 happy", "l 3"))
     voice "ch18_l_163"
     l "R-Right, Mr. Colbert. Isn't staying inside the academy more dangerous?{#ch18_l_163}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：おいおい、サイトくんも何度か来てる
+    $ show_sprites(("c 1", "l 3"))
     voice "ch18_c_024"
     c "Come now, Saito-kun has been there several times, haven't you? It's my lab."
 
@@ -450,24 +488,28 @@ label ch18_4_scene_730:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：もしかして、ルイズの部屋ですか？  [voice 11889]
+    $ show_sprites(("c 1 happy", "s 2"))
     voice "ch18_s_213"
     s "Could it be Louise's room?{#ch18_s_213}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：そんなはずないでしょ？
+    $ show_sprites(("l 3 angry", "s 2"))
     voice "ch18_l_164"
     l "That can't be. Why would my room be a perfect hiding place?{#ch18_l_164}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ほら、相手の裏をかくというか、
+    $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch18_s_214"
     s "Well, it's, you know, outsmarting the enemy, or…{#ch18_s_214}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：おいおい、サイトくんも何度か来てる
+    $ show_sprites(("c 1", "s 4 sad"))
     voice "ch18_c_025"
     c "Come now, Saito-kun has been there several times, haven't you? It's my lab."
 
@@ -485,17 +527,20 @@ label ch18_4_scene_731:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：まさか、先生の研究室ですか？  [voice 11891]
+    $ show_sprites(("c 1 happy", "s 2"))
     voice "ch18_s_215"
     s "Surely not the professor's lab?{#ch18_s_215}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：研究室？  [voice 6426]
+    $ show_sprites(("c 1 happy", "l 3 sad"))
     voice "ch18_l_165"
     l "The lab?{#ch18_l_165}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：そのとおり。
+    $ show_sprites(("c 1", "l 3 sad"))
     voice "ch18_c_026"
     c "Exactly. Correct, Saito-kun.{#ch18_c_026}"
     $ tndl(30)
@@ -513,6 +558,7 @@ label ch18_4_scene_732:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：え、でもコルベール先生の研究室って校舎の中
+    $ show_sprites(("c 1", "s 4 angry"))
     voice "ch18_s_216"
     s "Eh, but the professor's lab is pretty deep inside the school building… We'll be spotted, won't we?{#ch18_s_216}"
 
@@ -524,12 +570,14 @@ label ch18_4_scene_732:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ミスタ・コルベール……まさか。  [voice 6427]
+    $ show_sprites(("c 1", "l 1"))
     voice "ch18_l_166"
     l "Mr. Colbert… surely not.{#ch18_l_166}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：ご案内するよ、ミス・ヴァリエールに
+    $ show_sprites(("c 1 happy",))
     voice "ch18_c_028"
     c "Allow me to guide you, Miss Valliere and Saito-kun. This is… the shortcut to my lab.{#ch18_c_028}"
 
@@ -545,6 +593,7 @@ label ch18_4_scene_732:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：え、えぇっ？  [voice 11893]
+    $ show_sprites(("l 3 angry", "s 4 angry"))
     voice "ch18_s_217"
     s "E-Eh!?{#ch18_s_217}"
 
@@ -560,11 +609,13 @@ label ch18_4_scene_732:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：これこそがこのコルベールに、
+    $ show_sprites(("c 1",))
     voice "ch18_c_029"
     c "This is exactly why I'm called the ever-appearing Colbert, you two.{#ch18_c_029}"
 
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：さぁ、いざゆかん。
+    $ show_sprites(("c 1 happy",))
     voice "ch18_c_030"
     c "Now, onward! To my beloved lab!{#ch18_c_030}"
 
@@ -572,6 +623,7 @@ label ch18_4_scene_732:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # サイト：はは……。
+    $ show_sprites(("l 3 angry", "s 4 happy"))
     voice "ch18_s_219"
     s "Heh. This is a bit of an adventure, isn't it? Right, Louise?{#ch18_s_219}"
 
@@ -597,6 +649,7 @@ label ch18_4_scene_733:
     $ play_bgm("t31", fadein=1.0)
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：さ、むさくるしいところだが入ってくれたまえ。  [voice 1090]
+    $ show_sprites(("c 1",))
     voice "ch18_c_031"
     c "Come in, it's a bit of a mess.{#ch18_c_031}"
 
@@ -604,6 +657,7 @@ label ch18_4_scene_733:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：お邪魔します……。  [voice 11896]
+    $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch18_s_220"
     s "Pardon the intrusion…{#ch18_s_220}"
 
@@ -615,6 +669,7 @@ label ch18_4_scene_733:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：さて、早速だが。
+    $ show_sprites(("c 1",))
     voice "ch18_c_032"
     c "Right, without further ado. The academy is currently under Reconquista's control.{#ch18_c_032}"
 
@@ -654,6 +709,7 @@ label ch18_4_scene_733:
     # [SPRITE   lay9     reset]
     # [SPRITE   lay1     hide, reset]
     # ルイズ：ひっ、ネ……ネズミっ！？  [voice 6431]
+    $ show_sprites(None)
     voice "ch18_l_170"
     l "Eek, a m-mouse!?{#ch18_l_170}"
 
@@ -714,6 +770,7 @@ label ch18_4_scene_733:
     # [BGM      bgm      play=+32]
     $ play_bgm("t31", fadein=1.0)
     # コルベール：さて、重要なのはここからだ。
+    $ show_sprites(("c 1 angry",))
     voice "ch18_c_042"
     c "Now, here's the important part. Weatherly's target is the Void mage and her familiar…{#ch18_c_042}"
 
@@ -723,6 +780,7 @@ label ch18_4_scene_733:
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：さらに、学院が収集した
+    $ show_sprites(("c 1",))
     voice "ch18_c_044"
     c "Plus, seizing the magic items the academy has collected and learning how to use them.{#ch18_c_044}"
 
@@ -732,6 +790,7 @@ label ch18_4_scene_733:
 
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：それに対してウェザリーは、
+    $ show_sprites(("c 1 angry",))
     voice "ch18_c_046"
     c "In response, Weatherly threatens to wipe out everyone inside the academy, teachers and students alike, whether they resist or not. {#ch18_c_046}"
 
@@ -741,6 +800,7 @@ label ch18_4_scene_733:
 
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：聞くところによると、王都トリスタニアの方
+    $ show_sprites(("c 1 sad",))
     voice "ch18_c_048"
     c "I hear the capital, Tristain, is in terrible shape too—street fighting, the approaching Reconquista fleet.{#ch18_c_048}"
 
@@ -750,12 +810,14 @@ label ch18_4_scene_733:
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：そこで、今回、わたしは今回の事件を
+    $ show_sprites(("c 1",))
     voice "ch18_c_050"
     c "So I'd like to take charge of this incident myself.{#ch18_c_050}"
 
     # [SPRITE   lay9     x=-96, y=0]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：は、はぁ……。  [voice 11898]
+    $ show_sprites(("c 1", "s 4 sad"))
     voice "ch18_s_223"
     s "H-Haa…{#ch18_s_223}"
 
@@ -777,6 +839,7 @@ label ch18_4_scene_733:
 
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：最後に……これが問題だが、
+    $ show_sprites(("c 1 angry", "s 4 sad"))
     voice "ch18_c_055"
     c "Finally… here's the problem—the aerial ship lounging above the academy.{#ch18_c_055}"
 
@@ -787,44 +850,52 @@ label ch18_4_scene_733:
     # [SPRITE   lay9     x=-96, y=0]
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：ゼロ戦さえ動かせりゃなぁ……。
+    $ show_sprites(("c 1 angry", "s 4 angry"))
     voice "ch18_s_224"
     s "If only I could get the Zero Fighter running… One ship, I think I could manage.{#ch18_s_224}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：うーん……。  [voice 6434]
+    $ show_sprites(("l 1 sad", "s 4 angry"))
     voice "ch18_l_173"
     l "Mm…{#ch18_l_173}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：ないものねだりをしても仕方がない。
+    $ show_sprites(("l 1 sad", "c 1 sad"))
     voice "ch18_c_057"
     c "Wishing for what we don't have is pointless. We'll have to improvise…{#ch18_c_057}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：やります。  [voice 6435]
+    $ show_sprites(("l 3", "c 1 sad"))
     voice "ch18_l_174"
     l "I'll do it.{#ch18_l_174}"
 
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：ん？
+    $ show_sprites(("l 3", "c 1 angry"))
     voice "ch18_c_058"
     c "Hm? Miss Valliere, you just said…{#ch18_c_058}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：あの戦艦は、わたしが引き受けます。  [voice 6436]
+    $ show_sprites(("l 3 angry", "c 1 angry"))
     voice "ch18_l_175"
     l "I'll take that battleship.{#ch18_l_175}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ルイズ、おまえまさか……。  [voice 11900]
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch18_s_225"
     s "Louise, surely you don't mean…{#ch18_s_225}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：そうよ、虚無の魔法を使うの。
+    $ show_sprites(("l 3", "s 2 angry"))
     voice "ch18_l_176"
     l "Yes. I'll use Void magic. Fortunately, they don't seem to know exactly what my Void magic does.{#ch18_l_176}"
 
@@ -839,6 +910,7 @@ label ch18_4_scene_733:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：ふむ……そうだね。
+    $ show_sprites(("l 3", "c 1"))
     voice "ch18_c_059"
     c "Hmm… Yes, it's worth trying. But how good are our chances?{#ch18_c_059}"
 
@@ -861,17 +933,20 @@ label ch18_4_scene_734:
     # [SPRITE   lay9     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：いや、ルイズのアレは……。
+    $ show_sprites(("l 3", "s 2 sad"))
     voice "ch18_s_226"
     s "No, Louise's power is… I mean, we might turn the whole academy to ash with it.{#ch18_s_226}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：な、なんですってぇっ……！  [voice 6440]
+    $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch18_l_179"
     l "W-What was that!?{#ch18_l_179}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：いや、だってあの時もさ……。  [voice 11902]
+    $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch18_s_227"
     s "I mean, back then too…{#ch18_s_227}"
 
@@ -889,6 +964,7 @@ label ch18_4_scene_735:
     # [SPRITE   lay9     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ルイズ、おまえ……。
+    $ show_sprites(("l 3", "s 2 angry"))
     voice "ch18_s_228"
     s "Louise… what do you intend to use? Surely not that thing from the other day…?{#ch18_s_228}"
 
@@ -906,6 +982,7 @@ label ch18_4_scene_736:
     # [SPRITE   lay9     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：お、俺にも分からないんだけど。  [voice 11904]
+    $ show_sprites(("l 3", "s 2 sad"))
     voice "ch18_s_229"
     s "E-Er, I don't understand it myself.{#ch18_s_229}"
 
@@ -917,6 +994,7 @@ label ch18_4_scene_736:
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ま、まさかこのあいだのアレを……？  [voice 11905]
+    $ show_sprites(("l 3", "s 2 angry"))
     voice "ch18_s_230"
     s "Surely not that thing from the other day…?{#ch18_s_230}"
 
@@ -933,6 +1011,7 @@ label ch18_4_scene_737:
     $ fade_fx("library_table_evening")
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：あんた、まさかわたしがエクスプロージョンを
+    $ show_sprites(("l 1 sad", "s 4 sad"))
     voice "ch18_l_181"
     l "You don't think I'd use Explosion, do you?{#ch18_l_181}"
 
@@ -943,16 +1022,19 @@ label ch18_4_scene_737:
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：いくらわたしでも、学院でエクスプロージョンを
+    $ show_sprites(("l 3", "s 4 sad"))
     voice "ch18_l_182"
     l "Even I can imagine what would happen if I used Explosion in the academy.{#ch18_l_182}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：え、ということは……。  [voice 11907]
+    $ show_sprites(("l 3", "s 2 sad"))
     voice "ch18_s_232"
     s "Eh, so that means…{#ch18_s_232}"
 
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # ルイズ：新しい魔法をつかうの。
+    $ show_sprites(("l 3 happy", "s 2 sad"))
     voice "ch18_l_183"
     l "I'll use a new spell. The right magic for a situation like this.{#ch18_l_183}"
 
@@ -962,27 +1044,32 @@ label ch18_4_scene_737:
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：信じて、いいんだな？  [voice 11908]
+    $ show_sprites(("l 3 happy", "s 2 angry"))
     voice "ch18_s_233"
     s "I can trust you, right?{#ch18_s_233}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：わたしはあんたのご主人様よ。
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch18_l_185"
     l "I'm your mistress. Who else would you trust?{#ch18_l_185}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：分かったよ。
+    $ show_sprites(("l 1 angry", "s 2"))
     voice "ch18_s_234"
     s "Got it. Let's bet on my mistress, then.{#ch18_s_234}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：どうやらご主人様と使い魔で話はまとまった
+    $ show_sprites(("c 1", "s 2"))
     voice "ch18_c_060"
     c "Looks like mistress and familiar have come to an agreement. Then I'll help too.{#ch18_c_060}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：協力ですか？  [voice 11910]
+    $ show_sprites(("c 1", "s 2 sad"))
     voice "ch18_s_235"
     s "Help?{#ch18_s_235}"
 
@@ -1000,16 +1087,19 @@ label ch18_4_scene_737:
 
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：実はだね、ウェザリーは心を操る
+    $ show_sprites(("c 1 angry", "s 2 sad"))
     voice "ch18_c_063"
     c "The truth is, Weatherly seems to be a user of mind-controlling magic. She controls hearts through sound.{#ch18_c_063}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：催眠術、みたいなものですか？  [voice 11912]
+    $ show_sprites(("c 1 angry", "s 4 sad"))
     voice "ch18_s_237"
     s "Like hypnosis?{#ch18_s_237}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：わたしも見たことがない魔法だがね。
+    $ show_sprites(("c 1", "s 4 sad"))
     voice "ch18_c_064"
     c "It's magic I've never seen before. Probably unique to Weatherly.{#ch18_c_064}"
 
@@ -1031,27 +1121,32 @@ label ch18_4_scene_737:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：えと……なんでしょうか、これ？
+    $ show_sprites(("c 1", "l 1 sad"))
     voice "ch18_l_186"
     l "Um… What's this? It looks like earplugs.{#ch18_l_186}"
 
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：見てのとおり、耳栓だ。
+    $ show_sprites(("c 1 happy", "l 1 sad"))
     voice "ch18_c_067"
     c "As you see, earplugs. Though enchanted with a special wind spell.{#ch18_c_067}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：この耳栓をつけていれば、ウェザリーが
+    $ show_sprites(("c 1", "l 1 sad"))
     voice "ch18_c_068"
     c "With these in, Weatherly's magic will be nullified when she tries it.{#ch18_c_068}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：すごいですね。
+    $ show_sprites(("c 1", "s 2"))
     voice "ch18_s_239"
     s "Amazing. Made in no time…{#ch18_s_239}"
 
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：あ、いや、基本的にはオールド・オスマンの
+    $ show_sprites(("c 1 happy", "s 2"))
     voice "ch18_c_069"
     c "Ah, no—it's mostly thanks to Old Osmond's help. Quite the headmaster, isn't he?{#ch18_c_069}"
 
@@ -1061,6 +1156,7 @@ label ch18_4_scene_737:
 
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：残念ながら、それは難しいと思う。  [voice 1129]
+    $ show_sprites(("c 1 sad", "s 2"))
     voice "ch18_c_070"
     c "Sadly, that will be difficult.{#ch18_c_070}"
 
@@ -1070,11 +1166,13 @@ label ch18_4_scene_737:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：そうですか……。  [voice 11916]
+    $ show_sprites(("c 1 sad", "s 2 sad"))
     voice "ch18_s_241"
     s "I see…{#ch18_s_241}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：同じものは１０個ほど用意することができた。
+    $ show_sprites(("c 1", "s 2 sad"))
     voice "ch18_c_072"
     c "I managed to prepare about ten of these. Use them when calling on Miss Zerbst or Miss Tabitha for help.{#ch18_c_072}"
 
@@ -1085,6 +1183,7 @@ label ch18_4_scene_737:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ミスタ・コルベール。
+    $ show_sprites(("c 1", "l 1"))
     voice "ch18_l_187"
     l "Mr. Colbert, thank you for your efforts.{#ch18_l_187}"
 
@@ -1173,6 +1272,7 @@ label date_louise_ch18_4:
     play sound sfx_0042
     # [SPRITE lay5 image=+401]
     # サイト：うーん、夜の森ってのは結構不気味だな。  [voice 8908]
+    $ show_sprites(("s 2",))
     voice "ch18_s_249"
     s "Hmm, the forest at night is pretty eerie, isn't it?{#ch18_s_249}"
     # サイト：でも、夜の空気自体は嫌いじゃないな。静かで、なんか落ち着く……。  [voice 8909]
@@ -1184,6 +1284,7 @@ label date_louise_ch18_4:
     $ play_bgm("t17", fadein=1.0)
     # [SPRITE lay5 image=+405]
     # サイト：まさか……。レコン・キスタの兵士？  [voice 8910]
+    $ show_sprites(("s 2 angry",))
     voice "ch18_s_251"
     s "No way… A Reconquista soldier?{#ch18_s_251}"
     # ルイズ：うー……迷っちゃったかも。おかしいな、普段はお馴染みの場所のはずなのに……。  [voice 4788]
@@ -1191,6 +1292,7 @@ label date_louise_ch18_4:
     l "Ugh… I think I got lost. That's strange—this place should be familiar…{#ch18_l_188}"
     # [SPRITE lay5 image=+407]
     # サイト：ルイズ？  [voice 8911]
+    $ show_sprites(("s 2 sad",))
     voice "ch18_s_252"
     s "Louise?{#ch18_s_252}"
     # [BGM stop=1000] / [BGM play=+12] / [VIBRATE vibrate(1)]
@@ -1199,10 +1301,12 @@ label date_louise_ch18_4:
     $ shake_fx(duration=0.8)
     # [SPRITE lay5 x=224] / [SPRITE lay1 image=+306]
     # ルイズ：うひぃっ！？！む、むぐぅっ？  [voice 4789]
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch18_l_189"
     l "Eek!? M-Mmff!?{#ch18_l_189}"
     # [SPRITE lay5 image=+405]
     # サイト：大きな声出すな、敵が見回りでもしてたらどうすんだよ。  [voice 8912]
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch18_s_253"
     s "Don't shout. If the enemy's patrolling nearby, what are we supposed to do?{#ch18_s_253}"
     # ルイズ：ふぁ、ふぁいと……？ぷ、ぷふぁっ……！  [voice 4790]
@@ -1210,10 +1314,12 @@ label date_louise_ch18_4:
     l "Mm… fight…? Pf, pfft…!{#ch18_l_190}"
     # [SPRITE lay1 image=+339]
     # ルイズ：い、いきなり何すんのよ！口をふさがれた時は本気で心臓が止まるかって思ったんだからね！！  [voice 4791]
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch18_l_191"
     l "W-What are you doing?! When you covered my mouth I honestly thought my heart would stop!!{#ch18_l_191}"
     # [SPRITE lay5 image=+440]
     # サイト：それは悪かったよ。でも、声かけたら思いきり叫ぶから……。  [voice 8913]
+    $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch18_s_254"
     s "Sorry about that. But if I called out to you, you'd scream at the top of your lungs…{#ch18_s_254}"
     # ルイズ：誰もいない夜の森の中を歩いてて背後から名前呼ばれて、びっくりしない人間がいたら顔を拝んでみたいわよ。  [voice 4792]
@@ -1221,22 +1327,27 @@ label date_louise_ch18_4:
     l "If there's anyone who wouldn't jump out of their skin when someone calls their name from behind in an empty forest at night, I'd like to see their face.{#ch18_l_192}"
     # [SPRITE lay5 image=+407]
     # サイト：タバサとか。  [voice 8914]
+    $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch18_s_255"
     s "Tabitha, for one.{#ch18_s_255}"
     # [SPRITE lay1 image=+306]
     # ルイズ：って、即答っ！  [voice 4793]
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch18_l_193"
     l "H-Hey, that was instant!{#ch18_l_193}"
     # [SPRITE lay5 image=+405]
     # サイト：ところで、どうしてこんな時間に外をうろついてたんだ？明日は何をやるのか分かってるだろ？  [voice 8915]
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch18_s_256"
     s "Anyway, why were you wandering around outside at this hour? You know what we're doing tomorrow, don't you?{#ch18_s_256}"
     # [SPRITE lay1 image=+302]
     # ルイズ：あんたこそ、いったいどうしたのよ。  [voice 4794]
+    $ show_sprites(("l 1", "s 2 angry"))
     voice "ch18_l_194"
     l "What about you? What are you doing out here?{#ch18_l_194}"
     # [SPRITE lay5 image=+438]
     # サイト：質問に質問で返してくるか。おまえ、ひょっとして……、  [voice 8916]
+    $ show_sprites(("l 1", "s 4 angry"))
     voice "ch18_s_257"
     s "Answering a question with a question? You don't happen to…{#ch18_s_257}"
 
@@ -1250,18 +1361,22 @@ label date_louise_ch18_4:
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
             # サイト：頭でも冷やしに来たのか？  [voice 8917]
+            $ show_sprites(("l 1", "s 4 sad"))
             voice "ch18_s_258"
             s "Did you come out here to cool your head?{#ch18_s_258}"
             # [SPRITE lay1 image=+335]
             # ルイズ：な、なんかさりげなくひどいこと言うわね。わたしはいたって冷静よ。ただ……。  [voice 4795]
+            $ show_sprites(("l 3", "s 4 sad"))
             voice "ch18_l_195"
             l "W-What a casually cruel thing to say. I'm perfectly calm. It's just…{#ch18_l_195}"
             # [SPRITE lay5 image=+407]
             # サイト：ただ？  [voice 8918]
+            $ show_sprites(("l 3", "s 2 sad"))
             voice "ch18_s_259"
             s "Just?{#ch18_s_259}"
             # [SPRITE lay1 image=+302]
             # ルイズ：いろいろ考えてたらモヤモヤしてきて、ちょっと夜風に当たりに来ただけ。  [voice 4796]
+            $ show_sprites(("l 1", "s 2 sad"))
             voice "ch18_l_196"
             l "I was thinking about things and got all worked up, so I came out for a bit of night air. That's all.{#ch18_l_196}"
 
@@ -1272,14 +1387,17 @@ label date_louise_ch18_4:
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+407]
             # サイト：軍艦を偵察に来たのか？  [voice 8919]
+            $ show_sprites(("l 1", "s 2 sad"))
             voice "ch18_s_260"
             s "Did you come to scout the warship?{#ch18_s_260}"
             # [SPRITE lay1 image=+306]
             # ルイズ：ち、違うわよ！わたしは軍人じゃないんだから、軍艦なんか眺めたってよく分からないし。  [voice 4797]
+            $ show_sprites(("l 1 angry", "s 2 sad"))
             voice "ch18_l_197"
             l "N-No, I didn't! I'm not a soldier—I wouldn't know what I was looking at anyway.{#ch18_l_197}"
             # [SPRITE lay1 image=+308]
             # ルイズ：でも、こんな大きな軍艦と対峙しなきゃいけないのね……。  [voice 4798]
+            $ show_sprites(("l 1 sad", "s 2 sad"))
             voice "ch18_l_198"
             l "Still, I have to face a warship that big…{#ch18_l_198}"
 
@@ -1290,14 +1408,17 @@ label date_louise_ch18_4:
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
             # サイト：逃げ出すつもりだったとか？  [voice 8920]
+            $ show_sprites(("l 1", "s 4 sad"))
             voice "ch18_s_261"
             s "Were you thinking of running away?{#ch18_s_261}"
             # [SPRITE lay1 image=+308]
             # ルイズ：そうね。そうできたらどんなにいいだろうって、思いながら月を見上げてたわ。  [voice 4799]
+            $ show_sprites(("l 1 sad", "s 4 sad"))
             voice "ch18_l_199"
             l "Yes. I was looking up at the moon, thinking how wonderful it would be if I could.{#ch18_l_199}"
             # [SPRITE lay5 image=+407]
             # サイト：不安、か？  [voice 8921]
+            $ show_sprites(("l 1 sad", "s 2 sad"))
             voice "ch18_s_262"
             s "Are you worried?{#ch18_s_262}"
             # ルイズ：こんな状況で不安にならない人間なんて……。わたしはそんな人間にはなりたくないわよ。  [voice 4800]
@@ -1310,6 +1431,7 @@ label date_louise_ch18_4:
     $ fade_fx("forest_night")
     # [SPRITE lay1 image=+302] / [SPRITE lay5 image=+407]
     # サイト：……。  [voice 8922]
+    $ show_sprites(("l 1", "s 2 sad"))
     voice "ch18_s_263"
     s "…{#ch18_s_263}"
     # ルイズ：初めての虚無の魔法。それも失敗は絶対に許されない……。  [voice 4801]
@@ -1317,6 +1439,7 @@ label date_louise_ch18_4:
     l "My first use of Void magic. And failure is absolutely not an option…{#ch18_l_201}"
     # [SPRITE lay1 image=+308]
     # ルイズ：わたし、ちょっと前までは『ゼロのルイズ』だったのよ！  [voice 4802]
+    $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch18_l_202"
     l "Until just recently, I was 'Zero Louise'!{#ch18_l_202}"
     # ルイズ：何にもできない、何の取り柄もないからっぽのルイズ。  [voice 4803]
@@ -1324,10 +1447,12 @@ label date_louise_ch18_4:
     l "Louise the zero—good for nothing, with no talent at all.{#ch18_l_203}"
     # [SPRITE lay1 image=+302]
     # ルイズ：そんなゼロだった頃のわたしが、わたしがささやくの。  [voice 4804]
+    $ show_sprites(("l 1", "s 2 sad"))
     voice "ch18_l_204"
     l "And that zero I used to be is the one whispering to me now.{#ch18_l_204}"
     # [SPRITE lay1 image=+341]
     # ルイズ：学院のみんなやトリスタニアを救えるのか、レコン・キスタと渡り合えるのかってね。  [voice 4805]
+    $ show_sprites(("l 3 sad", "s 2 sad"))
     voice "ch18_l_205"
     l "Asking whether I can save everyone at the academy and Tristain—whether I can stand up to Reconquista.{#ch18_l_205}"
     # ルイズ：女王陛下のことも気になるし……。はぁ。  [voice 4806]
@@ -1335,14 +1460,17 @@ label date_louise_ch18_4:
     l "And I'm worried about Her Majesty too… Haaah.{#ch18_l_206}"
     # [SPRITE lay1 image=+308]
     # ルイズ：サイト……。わたし、重圧につぶれそうなの。  [voice 4807]
+    $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch18_l_207"
     l "Saito… I feel like I'm being crushed under the weight of it all.{#ch18_l_207}"
     # [SPRITE lay5 image=+434]
     # サイト：難しく考えるなよ。なるようになるって。  [voice 8923]
+    $ show_sprites(("l 1 sad", "s 4"))
     voice "ch18_s_264"
     s "Don't overthink it. Things'll work out somehow.{#ch18_s_264}"
     # [SPRITE lay1 image=+306]
     # ルイズ：何よそれ！もうちょっと気の利いたなぐさめとかはげましとか言えないの？  [voice 4808]
+    $ show_sprites(("l 1 angry", "s 4"))
     voice "ch18_l_208"
     l "What's that supposed to mean! Can't you say something nicer—some real comfort or encouragement?{#ch18_l_208}"
     # サイト：今ここにいるのが俺じゃなくて、こないだの劇の王子さまみたいな奴だったら、そーゆーことも言えたかもな。  [voice 8924]
@@ -1350,10 +1478,12 @@ label date_louise_ch18_4:
     s "If it weren't me here, but some guy like the prince from that play the other day, maybe I could say stuff like that.{#ch18_s_265}"
     # [SPRITE lay5 image=+402]
     # サイト：朝焼け色の髪をした、ボクの小さなご主人様。いつでも勝利の女神はきみのそばにひかえているよ。  [voice 8925]
+    $ show_sprites(("s 2",))
     voice "ch18_s_266"
     s "My little mistress with hair the color of sunrise. The goddess of victory is always by your side.{#ch18_s_266}"
     # [SPRITE lay5 image=+404]
     # サイト：だってほら、きみの美貌はあらゆるものを従えてしまうのだから。  [voice 8926]
+    $ show_sprites(("s 2 happy",))
     voice "ch18_s_267"
     s "After all, your beauty commands everything around you.{#ch18_s_267}"
     # サイト：たとえきみの美しさに嫉妬しているものでさえも……って。  [voice 8927]
@@ -1361,10 +1491,12 @@ label date_louise_ch18_4:
     s "Even the things that envy your beauty… or something.{#ch18_s_268}"
     # [SPRITE lay5 image=+403] / [SPRITE lay1 image=+304]
     # ルイズ：ぶ、ぶはははははははははっ！なよそれなよそれなよそれ～っ！！あははははははっ、ひーっ、ひーっ……。  [voice 4809]
+    $ show_sprites(("l 1 happy", "s 2 happy"))
     voice "ch18_l_209"
     l "B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}"
     # [SPRITE lay5 image=+438]
     # サイト：ほら見ろ、やっぱり笑われた。実際死ぬほど恥ずかしいんだぞ、こーゆー台詞考えるの。  [voice 8928]
+    $ show_sprites(("l 1 happy", "s 4 angry"))
     voice "ch18_s_269"
     s "See? I knew I'd get laughed at. Coming up with lines like that is mortifying, you know.{#ch18_s_269}"
     # ルイズ：あんた、やっぱりセンスがないわ。これからは恥ずかしいこと言うの禁止だからね。  [voice 4810]
@@ -1372,14 +1504,17 @@ label date_louise_ch18_4:
     l "You really have no taste. From now on, embarrassing lines are forbidden.{#ch18_l_210}"
     # [SPRITE lay5 image=+401]
     # サイト：言わねえって、こんなアホなこと。  [voice 8929]
+    $ show_sprites(("l 1 happy", "s 2"))
     voice "ch18_s_270"
     s "As if I'd say something that stupid.{#ch18_s_270}"
     # [SPRITE lay1 image=+310]
     # ルイズ：でも、ありがと。  [voice 4811]
+    $ show_sprites(("l 1 shy", "s 2"))
     voice "ch18_l_211"
     l "But… thank you.{#ch18_l_211}"
     # [SPRITE lay5 image=+407]
     # サイト：へ？  [voice 8930]
+    $ show_sprites(("l 1 shy", "s 2 sad"))
     voice "ch18_s_271"
     s "Huh?{#ch18_s_271}"
     # ルイズ：あなたの適当な恥ずかしい言葉のおかげで、なんだか肩から力が抜けちゃった。今なら少しはぐっすり眠れそう、かな？  [voice 4812]
@@ -1392,6 +1527,7 @@ label date_louise_ch18_4:
     s "What's that? Why are you touching my face…? Did I get something on it?{#ch18_s_272}"
     # [SPRITE lay1 image=+308]
     # ルイズ：冷たいね、サイトの顔。  [voice 4813]
+    $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch18_l_213"
     l "Your face is cold, Saito.{#ch18_l_213}"
     # サイト：……え？そりゃあ夜だし。  [voice 8932]
@@ -1399,6 +1535,7 @@ label date_louise_ch18_4:
     s "…Huh? Well, it is night.{#ch18_s_273}"
     # [SPRITE lay1 image=+310]
     # ルイズ：今だけなんだからね。  [voice 4814]
+    $ show_sprites(("l 1 shy", "s 2 sad"))
     voice "ch18_l_214"
     l "Only for now, though.{#ch18_l_214}"
     # サイト：（ルイズは、そのまま俺の頬をゆっくり撫でていく）
@@ -1408,10 +1545,12 @@ label date_louise_ch18_4:
     l "There. Warmer now, isn't it?{#ch18_l_215}"
     # [SPRITE lay5 image=+409]
     # サイト：ん？……あ、うん。  [voice 8933]
+    $ show_sprites(("l 1 shy", "s 2 shy"))
     voice "ch18_s_274"
     s "Mm? …Ah, yeah.{#ch18_s_274}"
     # [SPRITE lay1 image=+343]
     # ルイズ：いこ、サイト。ミスタ・コルベールの部屋まで送らせてあげる。光栄に思いなさいよね。  [voice 4816]
+    $ show_sprites(("l 3 shy", "s 2 shy"))
     voice "ch18_l_216"
     l "Come on, Saito. I'll have you escorted to Mr. Colbert's room. You should be honored.{#ch18_l_216}"
     # [SPRITE lay5 image=+401]
@@ -1426,10 +1565,12 @@ label date_louise_ch18_4:
     s "What?{#ch18_s_276}"
     # [SPRITE lay1 image=+335]
     # ルイズ：勝つわよ、明日は絶対。  [voice 4818]
+    $ show_sprites(("l 3", "s 2 shy"))
     voice "ch18_l_218"
     l "We'll win tomorrow. Absolutely.{#ch18_l_218}"
     # [SPRITE lay5 image=+401]
     # サイト：ああ……。  [voice 8936]
+    $ show_sprites(("l 3", "s 2"))
     voice "ch18_s_277"
     s "Yeah…{#ch18_s_277}"
 

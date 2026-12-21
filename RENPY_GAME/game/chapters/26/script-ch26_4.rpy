@@ -13,16 +13,19 @@ label ch26_4_scene_965:
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # タバサ：これが本当の任務の目的……。  [voice 15715]
+    $ show_sprites(("t 1", "s 2 sad"))
     voice "ch26_t_047"
     t "So that was the real purpose of the mission…{#ch26_t_047}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：えっ？
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch26_s_139"
     s "Eh? The mission…{#ch26_s_139}"
 
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：それは、ガリア王国がハルナが爆弾使いだと
+    $ show_sprites(("t 1", "s 4 angry"))
     voice "ch26_s_140"
     s "Are you saying Gallia knew Haruna was the bomber?{#ch26_s_140}"
 
@@ -35,6 +38,7 @@ label ch26_4_scene_965:
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ちょっと待てよ？
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch26_s_142"
     s "Wait a moment. You really intend to capture Haruna and take her to Gallia?{#ch26_s_142}"
 
@@ -53,6 +57,7 @@ label ch26_4_scene_965:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：おいおい、仲間割れかい？
+    $ show_sprites(("ak 1 happy",))
     voice "ch26_ak_017"
     ak "Hey now, infighting? You're still too soft…{#ch26_ak_017}"
 
@@ -63,6 +68,7 @@ label ch26_4_scene_965:
     # [SPRITE   lay21    hide]
     # [LAYER    lay0     image=+593, level=140, dir=1A]
     # タバサ：サイト……！！  [voice 15716]
+    $ show_sprites(("t 1 angry",))
     voice "ch26_t_050"
     t "Saito…!!{#ch26_t_050}"
 
@@ -87,23 +93,27 @@ label ch26_4_scene_965:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：なっ、タバサッ！  [voice 12654]
+    $ show_sprites(("s 2 angry",))
     voice "ch26_s_145"
     s "Wha—Tabitha!{#ch26_s_145}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：ははははははははっ。
+    $ show_sprites(("ak 1 happy",))
     voice "ch26_ak_019"
     ak "Ha ha ha ha ha! This is comedy! That Tabitha shielding Saito!{#ch26_ak_019}"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：うるさいうるさい！
+    $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch26_s_146"
     s "Shut up, shut up! Be quiet!{#ch26_s_146}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：おお怖。  [voice 147]
+    $ show_sprites(("ak 1 sad", "s 2 angry"))
     voice "ch26_ak_020"
     ak "Ooh, scary.{#ch26_ak_020}"
 
@@ -111,6 +121,7 @@ label ch26_4_scene_965:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay5     image=+408, level=140, dir=1B]
     # サイト：なんだって、俺のことをかばって……。  [voice 12656]
+    $ show_sprites(("s 2 sad",))
     voice "ch26_s_147"
     s "Why did you shield me…{#ch26_s_147}"
 
@@ -120,6 +131,7 @@ label ch26_4_scene_965:
 
     # [SPRITE   lay5     image=+402, level=140, dir=1B]
     # サイト：ああ、俺は無事だよ。
+    $ show_sprites(("s 2",))
     voice "ch26_s_148"
     s "Ah, I'm fine. I'm all right.{#ch26_s_148}"
 
@@ -129,6 +141,7 @@ label ch26_4_scene_965:
 
     # [SPRITE   lay5     image=+406, level=140, dir=1B]
     # サイト：おい、タバサッ？
+    $ show_sprites(("s 2 angry",))
     voice "ch26_s_149"
     s "Hey, Tabitha? Wake up, wake up!{#ch26_s_149}"
 
@@ -136,6 +149,7 @@ label ch26_4_scene_965:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：アハハッ、思ったとおりだよ。
+    $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch26_ak_021"
     ak "Ah ha ha, just as I thought. I knew you'd gallantly shield Saito that way.{#ch26_ak_021}"
 
@@ -145,6 +159,7 @@ label ch26_4_scene_965:
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：ああそうだよ、そのとおりさ。
+    $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch26_ak_022"
     ak "Oh yes, exactly. And sure enough—willing to risk your life to shield him. What a gallant girl.{#ch26_ak_022}"
 
@@ -166,12 +181,14 @@ label ch26_4_scene_965:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：言ったろ？
+    $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch26_ak_025"
     ak "I told you, didn't I? That kindness of yours hurts everyone. Ah ha ha, see you~!{#ch26_ak_025}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     x=64, y=0]
     # サイト：春奈の体を使ってるクセに……。
+    $ show_sprites(("s 2 angry",))
     voice "ch26_s_153"
     s "Using Haruna's body like that… What a horrible thing to do!{#ch26_s_153}"
 
@@ -210,12 +227,14 @@ label ch26_4_scene_966:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # モンモランシー：ふう……。
+    $ show_sprites(("m 1",))
     voice "ch26_m_003"
     m "Phew… She should be all right now.{#ch26_m_003}"
 
     # [SPRITE   lay3     x=-96, y=0]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：本当か？
+    $ show_sprites(("m 1", "s 1 sad"))
     voice "ch26_s_158"
     s "Really? Is she really all right?{#ch26_s_158}"
 
@@ -233,6 +252,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：分かった。
+    $ show_sprites(("m 1", "s 1"))
     voice "ch26_s_159"
     s "Got it. I'll nurse her with all my care.{#ch26_s_159}"
 
@@ -242,21 +262,25 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：ありがとな、モンモン。  [voice 12665]
+    $ show_sprites(("m 1", "s 3 happy"))
     voice "ch26_s_160"
     s "Thanks, Montmorency.{#ch26_s_160}"
 
     # [SPRITE   lay3     image=+854, level=160, dir=1A]
     # モンモランシー：良かったわよ。
+    $ show_sprites(("m 1 happy", "s 3 happy"))
     voice "ch26_m_008"
     m "Good—that we're still in the capital.{#ch26_m_008}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そうだな。  [voice 12666]
+    $ show_sprites(("m 1 happy", "s 1"))
     voice "ch26_s_161"
     s "You're right."
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # モンモランシー：この戦争みたいな騒ぎでしょ？
+    $ show_sprites(("m 1", "s 1"))
     voice "ch26_m_009"
     m "With all this war-like commotion, we couldn't leave the capital—it was a real problem.{#ch26_m_009}"
 
@@ -274,6 +298,7 @@ label ch26_4_scene_966:
     play sound sfx_0056
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 12668]
+    $ show_sprites(("s 1 sad",))
     voice "ch26_s_163"
     s "…{#ch26_s_163}"
 
@@ -285,22 +310,26 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はぁ……。
+    $ show_sprites(("s 3 sad",))
     voice "ch26_s_166"
     s "Haa… What am I…{#ch26_s_166}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：なにヘコんでるのよ？  [voice 6887]
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch26_l_065"
     l "What are you moping about?{#ch26_l_065}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：な、なんでもねーよ。  [voice 12670]
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch26_s_167"
     s "N-Nothing!{#ch26_s_167}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ふーん、そう。  [voice 6888]
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch26_l_066"
     l "Hmm. Is that so.{#ch26_l_066}"
 
@@ -314,21 +343,25 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：で、タバサの看病なんだけど、
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch26_l_068"
     l "Well—about nursing Tabitha. I'll help you, too.{#ch26_l_068}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、なんで？  [voice 12672]
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch26_s_169"
     s "Eh? Why?{#ch26_s_169}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：なんでって……。
+    $ show_sprites(("l 1 shy", "s 3 sad"))
     voice "ch26_l_069"
     l "Why? It's obvious. A familiar's mess is the mistress's responsibility.{#ch26_l_069}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：そっか。
+    $ show_sprites(("l 1 shy", "s 3"))
     voice "ch26_s_170"
     s "I see. Thanks.{#ch26_s_170}"
 
@@ -338,11 +371,13 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：タバサがこうなったのって、俺のせいだし……。  [voice 12674]
+    $ show_sprites(("l 1 shy", "s 3 sad"))
     voice "ch26_s_171"
     s "Tabitha ended up like this because of me…{#ch26_s_171}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：あんたが落ち込んだって、
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch26_l_071"
     l "You being down won't make Tabitha heal any faster, you know?{#ch26_l_071}"
 
@@ -352,6 +387,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：もう……。
+    $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch26_l_072"
     l "Honestly… I'll go change the water.{#ch26_l_072}"
 
@@ -370,6 +406,7 @@ label ch26_4_scene_966:
     # [BGM      bgm      play=+15]
     $ play_bgm("t14", fadein=1.0)
     # サイト：（タバサの手って、ちっちゃいな……）
+    $ show_sprites(None)
     th "Tabitha's hands are so small…{#ch26_s_174}"
 
     # サイト：（こうして手を握って寝顔を見てると、
@@ -392,17 +429,20 @@ label ch26_4_scene_966:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：はい、水を換えてきたわよ。  [voice 6895]
+    $ show_sprites(("l 1",))
     voice "ch26_l_073"
     l "Here, I've changed the water.{#ch26_l_073}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 12677]
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch26_s_179"
     s "…{#ch26_s_179}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：なっ、なによ？
+    $ show_sprites(("l 1 shy", "s 1 sad"))
     voice "ch26_l_074"
     l "Wh-What? Staring at my face like that.{#ch26_l_074}"
 
@@ -417,6 +457,7 @@ label ch26_4_scene_966:
     $ dissolve_fx("t_sick_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：んっ……。  [voice 15719]
+    $ show_sprites(None)
     voice "ch26_t_053"
     t "Mm…{#ch26_t_053}"
 
@@ -468,12 +509,14 @@ label ch26_4_scene_966:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     play sound sfx_0056
     # キュルケ：入るわよ？
+    $ show_sprites(("k 1",))
     voice "ch26_k_032"
     k "I'm coming in. How's Tabitha?{#ch26_k_032}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：モンモランシーの治癒の魔法のおかげで、
+    $ show_sprites(("k 1", "s 1"))
     voice "ch26_s_185"
     s "Thanks to Montmorency's healing magic, I think her condition is stable.{#ch26_s_185}"
 
@@ -483,6 +526,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なあ、キュルケ。
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch26_s_186"
     s "Say, Kirche. There's something I want to ask. Can I?{#ch26_s_186}"
 
@@ -500,6 +544,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：それはね……。
+    $ show_sprites(("k 1 sad", "s 3 sad"))
     voice "ch26_k_035"
     k "That… I'll have to tell you about Tabitha's family.{#ch26_k_035}"
 
@@ -509,6 +554,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あ……、うん。  [voice 12687]
+    $ show_sprites(("k 1 sad", "s 1 sad"))
     voice "ch26_s_189"
     s "Ah… Yeah.{#ch26_s_189}"
 
@@ -527,6 +573,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：そうなんだ……。  [voice 6898]
+    $ show_sprites(("k 1 sad", "l 1 sad"))
     voice "ch26_l_076"
     l "So that's it…{#ch26_l_076}"
 
@@ -537,21 +584,25 @@ label ch26_4_scene_966:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ひでぇな……。
+    $ show_sprites(("k 1 sad", "s 1 angry"))
     voice "ch26_s_191"
     s "That's awful… They'd go that far against family?{#ch26_s_191}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：あら、普通のことよ？
+    $ show_sprites(("k 1", "s 1 angry"))
     voice "ch26_k_040"
     k "Oh, that's normal. It happens in every country.{#ch26_k_040}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：そうなのか？  [voice 12690]
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "ch26_s_192"
     s "Is that so?{#ch26_s_192}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：でね、母親の方もタバサをかばって、
+    $ show_sprites(("k 1 sad", "s 1 sad"))
     voice "ch26_k_041"
     k "And her mother, protecting Tabitha, drank poison as well.{#ch26_k_041}"
 
@@ -561,28 +612,33 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：母親を毒で？
+    $ show_sprites(("k 1 sad", "s 1"))
     voice "ch26_s_193"
     s "Her mother—poisoned? Ah, now I remember…{#ch26_s_193}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：タバサが寝言で言っていた……。  [voice 6899]
+    $ show_sprites(("l 1", "s 1"))
     voice "ch26_l_077"
     l "The words Tabitha said in her sleep…{#ch26_l_077}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：寝言がどうかしたの？  [voice 3539]
+    $ show_sprites(("k 1 angry", "s 1"))
     voice "ch26_k_043"
     k "What about her sleep-talking?{#ch26_k_043}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：タバサが寝言で言ってたんだ。
+    $ show_sprites(("k 1 angry", "s 1 sad"))
     voice "ch26_s_194"
     s "She said—'Mother, don't drink that.'{#ch26_s_194}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：そう……。  [voice 3540]
+    $ show_sprites(("k 1 sad", "s 1 sad"))
     voice "ch26_k_044"
     k "I see…{#ch26_k_044}"
 
@@ -592,6 +648,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：依頼という形で、タバサに過酷な任務を
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "ch26_k_046"
     k "They kept dumping brutal missions on Tabitha, in the form of 'requests.' And all of them were life-threatening.{#ch26_k_046}"
 
@@ -609,6 +666,7 @@ label ch26_4_scene_966:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そうだったのか……。
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch26_s_196"
     s "I see… That's how it was…{#ch26_s_196}"
 

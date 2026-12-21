@@ -16,6 +16,7 @@ label ch26_2_scene_944:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+303, level=135, dir=1A]
     # ルイズ：わたしはラ・ヴァリエール公爵家の三女、
+    $ show_sprites(("l 1",))
     voice "ch26_l_028"
     l "I am Louise Francoise, third daughter of the Duke of La Valliere.{#ch26_l_028}"
 
@@ -24,6 +25,7 @@ label ch26_2_scene_944:
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # [SPRITE   lay1     level=151]
     # 味方Ａ：な、公爵家？  [voice 4253]
+    $ show_sprites(("l 1", "soldier 1"))
     voice "ch26_soldier_008"
     soldier "A-A Duke's family!?{#ch26_soldier_008}"
 
@@ -42,6 +44,7 @@ label ch26_2_scene_944:
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+434, level=156, dir=2B]
     # サイト：はー、公爵家ってすごいんだな。
+    $ show_sprites(("l 1", "s 4"))
     voice "ch26_s_059"
     s "Wow—being a duke's family is amazing. That soldier who was so strict folded in no time.{#ch26_s_059}"
 
@@ -73,6 +76,7 @@ label ch26_2_scene_945:
     # [SPRITE   lay15    image=+1114, level=159, dir=1A]
     # [SPRITE   lay1     level=154]
     # 味方Ａ：お待たせしました。
+    $ show_sprites(("l 1", "soldier 1"))
     voice "ch26_soldier_010"
     soldier "Sorry to keep you waiting. You're to be shown to a room at once.{#ch26_soldier_010}"
 
@@ -99,12 +103,14 @@ label ch26_2_scene_945:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # ルイズ：失礼いたします……。  [voice 6855]
+    $ show_sprites(("l 1",))
     voice "ch26_l_033"
     l "Excuse us…{#ch26_l_033}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay8     image=+766, level=153, dir=1A]
     # アンリエッタ：まあ、ルイズ・フランソワーズ！
+    $ show_sprites(("l 1", "h 1 happy"))
     voice "ch26_h_001"
     h "My, Louise Francoise! You're safe!{#ch26_h_001}"
 
@@ -112,11 +118,13 @@ label ch26_2_scene_945:
     # [SPRITE   lay8     level=152]
     # [SPRITE   lay18    image=+1121, level=159, dir=1A]
     # 将校：陛下、その者達は？  [voice 4314]
+    $ show_sprites(("knight 1", "h 1 happy"))
     voice "ch26_commander_001"
     commander "Your Majesty, who are these people?{#ch26_commander_001}"
 
     # [SPRITE   lay8     image=+764, level=152, dir=1A]
     # アンリエッタ：わたくしの幼馴染と、そのよき友人達ですわ。  [voice 647]
+    $ show_sprites(("knight 1", "h 1"))
     voice "ch26_h_002"
     h "My childhood friend and her good friends.{#ch26_h_002}"
 
@@ -129,6 +137,7 @@ label ch26_2_scene_945:
     # [SPRITE   lay1     image=+302, level=153, dir=1A]
     # [SPRITE   lay5     image=+396, level=154, dir=1A]
     # サイト：（分かってはいたけど、反応が微妙だな）
+    $ show_sprites(("l 1", "s 1 sad"))
     th "I knew it, but their reaction is lukewarm…{#ch26_s_061}"
 
     # ルイズ：（仕方ないわ。
@@ -142,6 +151,7 @@ label ch26_2_scene_945:
     $ dissolve_fx("h_palace", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：中座して失礼しました。
+    $ show_sprites(None)
     voice "ch26_h_003"
     h "Sorry to interrupt. Please continue the report.{#ch26_h_003}"
 
@@ -219,17 +229,20 @@ label ch26_2_scene_946:
 
     # [SPRITE   lay8     image=+766, level=160, dir=1A]
     # アンリエッタ：お待たせしてごめんなさいね。  [voice 653]
+    $ show_sprites(("h 1 happy",))
     voice "ch26_h_008"
     h "Sorry to keep you waiting.{#ch26_h_008}"
 
     # [SPRITE   lay8     x=224, y=0]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：こちらこそ、このような急ぎの時に押しかけ、
+    $ show_sprites(("l 1 sad", "h 1 happy"))
     voice "ch26_l_035"
     l "No, the fault is ours—to barge in at such a busy time.{#ch26_l_035}"
 
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：いいのです、ルイズ。  [voice 654]
+    $ show_sprites(("l 1 sad", "h 1"))
     voice "ch26_h_009"
     h "It's fine, Louise.{#ch26_h_009}"
 
@@ -243,6 +256,7 @@ label ch26_2_scene_946:
 
     # [SPRITE   lay8     image=+766, level=160, dir=1A]
     # アンリエッタ：あら、どうしたの？
+    $ show_sprites(("l 1 sad", "h 1 happy"))
     voice "ch26_h_011"
     h "Oh, what's wrong? It's us, isn't it? Don't hold back—tell me.{#ch26_h_011}"
 
@@ -253,17 +267,20 @@ label ch26_2_scene_946:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：それでは、この俺がお姫さまに単刀直入に……。  [voice 12573]
+    $ show_sprites(("s 3 happy", "h 1 happy"))
     voice "ch26_s_063"
     s "Then I'll be blunt with the princess myself…{#ch26_s_063}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：こっ、こらサイトっ！
+    $ show_sprites(("s 3 happy", "l 1 angry"))
     voice "ch26_l_038"
     l "H-Hey, Saito! You be quiet!!{#ch26_l_038}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だって、あんまりまどろっこしい
+    $ show_sprites(("s 3 sad", "l 1 angry"))
     voice "ch26_s_064"
     s "Well, the exchange was so roundabout, I just…{#ch26_s_064}"
 
@@ -275,12 +292,14 @@ label ch26_2_scene_946:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     image=+766, level=160, dir=1A]
     # アンリエッタ：フフフッ……。
+    $ show_sprites(("h 1 happy",))
     voice "ch26_h_012"
     h "Heh heh heh… You're still an entertaining familiar, aren't you?{#ch26_h_012}"
 
     # [SPRITE   lay8     x=224, y=0]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：もっ、申し訳ございません姫さまっ！
+    $ show_sprites(("l 1 sad", "h 1 happy"))
     voice "ch26_l_040"
     l "I'm terribly sorry, Princess! It's only because my training of him was lacking…{#ch26_l_040}"
 
@@ -290,6 +309,7 @@ label ch26_2_scene_946:
 
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：分かりました。
+    $ show_sprites(("l 1 sad", "h 1"))
     voice "ch26_h_013"
     h "I understand. Then, let me explain the state of the capital.{#ch26_h_013}"
 
@@ -303,6 +323,7 @@ label ch26_2_scene_946:
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：わたくし達が、それにもう少し早く
+    $ show_sprites(("l 1 sad", "h 1 sad"))
     voice "ch26_h_016"
     h "I can't help regretting that we didn't notice it a little earlier…{#ch26_h_016}"
 
@@ -333,6 +354,7 @@ label ch26_2_scene_947:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：元気出してくださいよ、お姫さま。  [voice 12576]
+    $ show_sprites(("s 3 happy", "h 1 sad"))
     voice "ch26_s_066"
     s "Cheer up, Princess.{#ch26_s_066}"
 
@@ -342,6 +364,7 @@ label ch26_2_scene_947:
 
     # [SPRITE   lay8     image=+766, level=160, dir=1A]
     # アンリエッタ：フフッ、そうですね。
+    $ show_sprites(("s 3 happy", "h 1 happy"))
     voice "ch26_h_017"
     h "Heh, that's true. Thank you, familiar.{#ch26_h_017}"
     $ tndl(30)
@@ -360,12 +383,14 @@ label ch26_2_scene_948:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：なってしまったものはしょうがないですよ。
+    $ show_sprites(("s 3", "h 1 sad"))
     voice "ch26_s_068"
     s "What's done is done. We should think about how to win the fighting happening now.{#ch26_s_068}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：サイト！
+    $ show_sprites(("l 1 angry", "h 1 sad"))
     voice "ch26_l_043"
     l "Saito! What are you doing, giving the Princess your opinion so boldly!?{#ch26_l_043}"
     $ tndl(-30)
@@ -373,17 +398,20 @@ label ch26_2_scene_948:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なんで怒るんだよ！
+    $ show_sprites(("s 3 sad", "h 1 sad"))
     voice "ch26_s_069"
     s "Why are you angry? I'm just speaking sense…{#ch26_s_069}"
 
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：ありがとう、使い魔さん。
+    $ show_sprites(("s 3 sad", "h 1"))
     voice "ch26_h_018"
     h "Thank you, familiar. Indeed, you're right. I nearly lost sight of what matters again.{#ch26_h_018}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ひ、姫さまがそれで良いというなら
+    $ show_sprites(("l 1 sad", "h 1"))
     voice "ch26_l_044"
     l "W-Well, if the Princess says it's fine, then it's fine…"
 
@@ -402,17 +430,20 @@ label ch26_2_scene_949:
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：お姫さまは、これからどうなるのか
+    $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch26_s_070"
     s "Do you know what will happen next, Princess?{#ch26_s_070}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：姫さまに向かって、
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch26_l_045"
     l "How dare you take that tone with the Princess! Of course she can't know!{#ch26_l_045}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：分かるはずがない……。
+    $ show_sprites(("l 1 angry", "h 1 sad"))
     voice "ch26_h_019"
     h "She can't know… You're right.{#ch26_h_019}"
 
@@ -430,6 +461,7 @@ label ch26_2_scene_949:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ひ、姫さまがそれで良いというなら
+    $ show_sprites(("l 1 sad", "h 1 sad"))
     voice "ch26_l_046"
     l "W-Well, if the Princess says it's fine, then it's fine…"
 
@@ -449,33 +481,39 @@ label ch26_2_scene_950:
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ルイズ……。
+    $ show_sprites(("s 3 sad",))
     voice "ch26_s_071"
     s "Louise… In this situation, it'll be hard to ask about Haruna, too.{#ch26_s_071}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ば、ばか。
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch26_l_047"
     l "Y-You fool. Saying unnecessary things…{#ch26_l_047}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：ハルナ……。
+    $ show_sprites(("l 1 angry", "h 1"))
     voice "ch26_h_023"
     h "Haruna… The girl you acted with in the play, was it? What happened to her?{#ch26_h_023}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：は、はい、姫さま。
+    $ show_sprites(("l 1", "h 1"))
     voice "ch26_l_048"
     l "Y-Yes, Princess. Actually, Haruna went missing around the time the fighting began…{#ch26_l_048}"
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：まぁ、行方不明ですか……。
+    $ show_sprites(("l 1", "h 1 sad"))
     voice "ch26_h_024"
     h "My, missing? That's serious.{#ch26_h_024}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ええ、探そうとしていたのですが……。
+    $ show_sprites(("l 1 sad", "h 1 sad"))
     voice "ch26_l_049"
     l "Yes, we tried searching, but… we couldn't find her. We thought if you had any information…{#ch26_l_049}"
 
@@ -493,12 +531,14 @@ label ch26_2_scene_950:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ご配慮、ありがとうございます。  [voice 6872]
+    $ show_sprites(("l 1", "h 1 sad"))
     voice "ch26_l_050"
     l "Thank you for your consideration.{#ch26_l_050}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：春奈……。
+    $ show_sprites(("s 3 sad", "h 1 sad"))
     voice "ch26_s_072"
     s "Haruna… Where did you go…{#ch26_s_072}"
 
@@ -526,6 +566,7 @@ label ch26_2_scene_951:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # ルイズ：都の状況は分かったものの、
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch26_l_051"
     l "We learned the capital's situation, but not even Haruna's, it seems.{#ch26_l_051}"
 
@@ -536,33 +577,39 @@ label ch26_2_scene_951:
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15692]
+    $ show_sprites(("t 1", "s 1 sad"))
     voice "ch26_t_020"
     t "Mm."
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：それより、キュルケのほうは
+    $ show_sprites(("t 1", "s 1"))
     voice "ch26_s_074"
     s "More importantly, I wonder how Kirche is doing…{#ch26_s_074}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：特に連絡がないところを見ると、
+    $ show_sprites(("l 1", "s 1"))
     voice "ch26_l_052"
     l "Judging by the lack of news, I'm afraid there's no good news, either.{#ch26_l_052}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 12585]
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch26_s_075"
     s "…{#ch26_s_075}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+500, level=160, dir=1B]
     # シエスタ：サイトさん、大丈夫ですよ。
+    $ show_sprites(("si 2", "s 1 sad"))
     voice "ch26_si_015"
     si "Saito-san, it's all right. I'm sure Haruna-san is safe.{#ch26_si_015}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うん……。  [voice 12586]
+    $ show_sprites(("si 2", "s 3 sad"))
     voice "ch26_s_076"
     s "Mm…{#ch26_s_076}"
 
@@ -589,6 +636,7 @@ label ch26_2_scene_951:
     # [SPRITE   lay6     hide, reset]
     # [LAYER    lay0     hide, reset]
     # キュルケ：ダーリーンッ！  [voice 3507]
+    $ show_sprites(None)
     voice "ch26_k_011"
     k "Darring!!{#ch26_k_011}"
 
@@ -623,6 +671,7 @@ label ch26_2_scene_951:
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ま、まあまあ。
+    $ show_sprites(("k 4 sad", "s 1 sad"))
     voice "ch26_s_078"
     s "W-Well, fine. More importantly—did you find Haruna?{#ch26_s_078}"
 
@@ -636,12 +685,14 @@ label ch26_2_scene_951:
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：元気出して、ダーリン。
+    $ show_sprites(("k 4", "s 1 sad"))
     voice "ch26_k_015"
     k "Cheer up, darling. I can think of one place she might be.{#ch26_k_015}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ど、どこよ？  [voice 6877]
+    $ show_sprites(("k 4", "l 1"))
     voice "ch26_l_055"
     l "W-Where?{#ch26_l_055}"
 
@@ -651,12 +702,14 @@ label ch26_2_scene_951:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：劇場？
+    $ show_sprites(("k 4", "l 1 angry"))
     voice "ch26_l_056"
     l "The theater? Why there?{#ch26_l_056}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：劇場……。  [voice 15693]
+    $ show_sprites(("k 4", "t 1"))
     voice "ch26_t_021"
     t "The theater…{#ch26_t_021}"
 
@@ -668,6 +721,7 @@ label ch26_2_scene_951:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：あ、お、おーい。  [voice 12590]
+    $ show_sprites(("k 4", "s 3 sad"))
     voice "ch26_s_080"
     s "A-Oh, wait!{#ch26_s_080}"
 
@@ -690,44 +744,52 @@ label ch26_2_scene_951:
     $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：誰もいないし、何もないっ！
+    $ show_sprites(("k 4 angry",))
     voice "ch26_k_018"
     k "Nobody's here and there's nothing here! It's completely empty. We've been played…{#ch26_k_018}"
 
     # [SPRITE   lay6     x=224, y=0]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：何がやられたの？
+    $ show_sprites(("l 1 sad", "k 4 angry"))
     voice "ch26_l_057"
     l "Played how? I'd like a proper explanation!{#ch26_l_057}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：実はね、あたしとタバサで爆弾使い
+    $ show_sprites(("l 1 sad", "k 4"))
     voice "ch26_k_019"
     k "The thing is, Tabitha and I were investigating the bomber, and we found out that a suspicious person was coming and going at the theater.{#ch26_k_019}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：ちょっと待ってよ。
+    $ show_sprites(("l 3 angry", "k 4"))
     voice "ch26_l_058"
     l "Wait a moment. Why did you two keep such an important thing to yourselves until now?{#ch26_l_058}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：証拠がない。  [voice 15694]
+    $ show_sprites(("l 3 angry", "t 1"))
     voice "ch26_t_022"
     t "No evidence.{#ch26_t_022}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：いくら証拠がないからって……。
+    $ show_sprites(("l 1", "t 1"))
     voice "ch26_l_059"
     l "Even without evidence… If you'd told us…{#ch26_l_059}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：話してくれれば、ウェザリーを問い詰めたのに
+    $ show_sprites(("l 1", "k 4"))
     voice "ch26_k_020"
     k "You'd have confronted Weatherly, wouldn't you?{#ch26_k_020}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……。  [voice 6882]
+    $ show_sprites(("l 1 sad", "k 4"))
     voice "ch26_l_060"
     l "…{#ch26_l_060}"
 
@@ -742,6 +804,7 @@ label ch26_2_scene_951:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：うーん……。  [voice 12591]
+    $ show_sprites(("s 4 sad", "k 4"))
     voice "ch26_s_081"
     s "Hmm…"
 
@@ -763,6 +826,7 @@ label ch26_2_scene_952:
     $ fade_fx("theatre_inside")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：そうだよな。
+    $ show_sprites(("s 2", "k 4"))
     voice "ch26_s_082"
     s "Right. Kirche is right.{#ch26_s_082}"
     $ tndl(-30)
@@ -777,6 +841,7 @@ label ch26_2_scene_952:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：でっしょー？
+    $ show_sprites(("s 2", "k 4 happy"))
     voice "ch26_k_023"
     k "Right!? Darling understands perfectly!{#ch26_k_023}"
 
@@ -793,12 +858,14 @@ label ch26_2_scene_953:
     $ fade_fx("theatre_inside")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：でも、話をしてくれるくらいは……。  [voice 12595]
+    $ show_sprites(("s 2 sad", "k 4"))
     voice "ch26_s_085"
     s "But, you could have at least told us…{#ch26_s_085}"
     $ tndl(30)
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：ダーリン。
+    $ show_sprites(("s 2 sad", "k 4 sad"))
     voice "ch26_k_024"
     k "Darling, I know what you'll say—but she's a professional actress. She'd notice immediately.{#ch26_k_024}"
 
@@ -808,6 +875,7 @@ label ch26_2_scene_953:
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：まぁ、そうは言っても。
+    $ show_sprites(("s 2 sad", "k 1"))
     voice "ch26_k_026"
     k "Well, be that as it may—in the end, the other side was one step ahead, and it all fell apart.{#ch26_k_026}"
 
@@ -824,6 +892,7 @@ label ch26_2_scene_954:
     $ fade_fx("theatre_inside")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：それを今言っても始まらないって。  [voice 12596]
+    $ show_sprites(("s 2", "k 4"))
     voice "ch26_s_086"
     s "Saying it now won't change anything.{#ch26_s_086}"
 
@@ -834,11 +903,13 @@ label ch26_2_scene_954:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そりゃまあそうなんだけどね……。  [voice 6883]
+    $ show_sprites(("l 1", "k 4"))
     voice "ch26_l_061"
     l "Well, yes, but…{#ch26_l_061}"
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：そういう意味では、
+    $ show_sprites(("l 1", "k 4 sad"))
     voice "ch26_k_027"
     k "In that sense, we're no different from you.{#ch26_k_027}"
 

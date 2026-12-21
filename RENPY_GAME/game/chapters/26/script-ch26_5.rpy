@@ -24,6 +24,7 @@ label ch26_5_scene_1219:
     $ play_bgm("t14", fadein=1.0)
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # サイト：あ、タバサがいる。
+    $ show_sprites(("t 1 sad",))
     voice "ch26_s_198"
     s "Ah, there's Tabitha. She seems well enough to go outside. Good.{#ch26_s_198}"
 
@@ -41,6 +42,7 @@ label ch26_5_scene_1219:
     t "…{#ch26_t_058}"
 
     # サイト：どうしたんだ？
+    $ show_sprites(("t 1 sad", "s 1"))
     voice "ch26_s_201"
     s "What's wrong? Going for a walk? You shouldn't overdo it yet, should you?{#ch26_s_201}"
 
@@ -56,17 +58,20 @@ label ch26_5_scene_1219:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ずっとうつむいたりなんかして？  [voice 9021]
+    $ show_sprites(("s 1 sad",))
     voice "ch26_s_202"
     s "You keep looking down like that?{#ch26_s_202}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
     # タバサ：考えごと。  [voice 15386]
+    $ show_sprites(("t 4 sad", "s 1 sad"))
     voice "ch26_t_060"
     t "Thinking.{#ch26_t_060}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、考えごと？
+    $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_203"
     s "Eh, thinking? Could it be…{#ch26_s_203}"
 
@@ -87,16 +92,19 @@ label ch26_5_scene_1220:
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # サイト：俺のこととか？  [voice 9023]
+    $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_204"
     s "About me, perhaps?{#ch26_s_204}"
 
     # [LAYER    lay0     image=+629, level=160, dir=2A]
     # タバサ：ちょっとだけ合ってる。  [voice 15387]
+    $ show_sprites(("t 4 shy", "s 3 sad"))
     voice "ch26_t_061"
     t "A little close.{#ch26_t_061}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：なんだ、ちょっとだけかぁ。
+    $ show_sprites(("t 4 shy", "s 1"))
     voice "ch26_s_205"
     s "What do you mean, 'a little'? So what exactly…?{#ch26_s_205}"
 
@@ -116,31 +124,37 @@ label ch26_5_scene_1221:
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # サイト：俺をかばっちゃったこと？  [voice 9025]
+    $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_206"
     s "About how I shielded you?{#ch26_s_206}"
 
     # [LAYER    lay0     image=+629, level=160, dir=2A]
     # タバサ：うん。  [voice 15389]
+    $ show_sprites(("t 4 shy", "s 3 sad"))
     voice "ch26_t_063"
     t "Mm."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：えーっと……。
+    $ show_sprites(("t 4 shy", "s 1 sad"))
     voice "ch26_s_207"
     s "Um… You mean you wish you hadn't?{#ch26_s_207}"
 
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：そうじゃない。
+    $ show_sprites(("t 4", "s 1 sad"))
     voice "ch26_t_064"
     t "No. I thought I should.{#ch26_t_064}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：ハハハ、ハハ……。  [voice 9027]
+    $ show_sprites(("t 4", "s 3 happy"))
     voice "ch26_s_208"
     s "Ha ha, ha ha…{#ch26_s_208}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちょっと複雑な気分……）
+    $ show_sprites(("t 4", "s 1 sad"))
     th "A complicated feeling…{#ch26_s_209}"
 
     # タバサ：でも……。  [voice 15391]
@@ -159,21 +173,25 @@ label ch26_5_scene_1222:
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # サイト：春奈のこととか？  [voice 9028]
+    $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_210"
     s "About Haruna, perhaps?{#ch26_s_210}"
 
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：部分的には合ってる。
+    $ show_sprites(("t 4", "s 3 sad"))
     voice "ch26_t_066"
     t "Partly right. But not quite.{#ch26_t_066}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：なんだ、違うのか。  [voice 9029]
+    $ show_sprites(("t 4", "s 3"))
     voice "ch26_s_211"
     s "What, not quite?{#ch26_s_211}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：じゃあ、何を考えたんだ？  [voice 9030]
+    $ show_sprites(("t 4", "s 1 sad"))
     voice "ch26_s_212"
     s "Then what were you thinking about?{#ch26_s_212}"
 
@@ -194,11 +212,13 @@ label ch26_5_scene_1223:
     $ fade_fx("room_bed")
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：今思えば……。
+    $ show_sprites(("t 1 sad", "s 1"))
     voice "ch26_t_068"
     t "Looking back… I could have handled it with magic.{#ch26_t_068}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：た、たしかにそうだったかも……。  [voice 9031]
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch26_s_213"
     s "T-That's true, maybe…{#ch26_s_213}"
 
@@ -216,11 +236,13 @@ label ch26_5_scene_1223:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：ハハハ……。
+    $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch26_s_215"
     s "Ha ha ha… Well then, if something like that happens again, you can just let me get hit, okay?{#ch26_s_215}"
 
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：駄目。
+    $ show_sprites(("t 1 angry", "s 3 happy"))
     voice "ch26_t_071"
     t "No. I'm sure I won't be able to ignore it…{#ch26_t_071}"
 
@@ -234,6 +256,7 @@ label ch26_5_scene_1223:
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：あ、信用してないだろ？
+    $ show_sprites(("t 1", "s 3 angry"))
     voice "ch26_s_217"
     s "Ah—you don't believe me, do you? I'm tougher than Tabitha thinks!{#ch26_s_217}"
 
@@ -242,6 +265,7 @@ label ch26_5_scene_1223:
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：だからさ、あんなことになったら、
+    $ show_sprites(("t 1", "s 3"))
     voice "ch26_s_219"
     s "So—if that happens again, just fight without worrying about me, all right?{#ch26_s_219}"
 
@@ -251,16 +275,19 @@ label ch26_5_scene_1223:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：そんな顔しないでくれよー。
+    $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch26_s_220"
     s "Don't make that face. I was more upset that you got burned than that I was safe.{#ch26_s_220}"
 
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：……うん。  [voice 15398]
+    $ show_sprites(("t 1 shy", "s 3 happy"))
     voice "ch26_t_074"
     t "…Mm.{#dupmerge_0016}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だからもうさ……。
+    $ show_sprites(("t 1 shy", "s 3 sad"))
     voice "ch26_s_221"
     s "So please… Don't do anything reckless again, okay?{#ch26_s_221}"
 
@@ -270,6 +297,7 @@ label ch26_5_scene_1223:
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：あっ、さては守る自信がないな？  [voice 9039]
+    $ show_sprites(("t 1 sad", "s 1 happy"))
     voice "ch26_s_222"
     s "Oh—so you're not sure you can protect me, are you?{#ch26_s_222}"
 
@@ -278,11 +306,13 @@ label ch26_5_scene_1223:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：じゃあ、指きりで約束しようか？  [voice 9040]
+    $ show_sprites(("t 1 sad", "s 1"))
     voice "ch26_s_223"
     s "Then, how about a pinky promise?{#ch26_s_223}"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：ゆびきり？  [voice 15399]
+    $ show_sprites(("t 1", "s 1"))
     voice "ch26_t_077"
     t "Pinky promise?{#ch26_t_077}"
 
@@ -297,6 +327,7 @@ label ch26_5_scene_1223:
     $ dissolve_fx("t_promise", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：あっ……。  [voice 15400]
+    $ show_sprites(None)
     voice "ch26_t_078"
     t "Ah…{#ch26_t_078}"
 

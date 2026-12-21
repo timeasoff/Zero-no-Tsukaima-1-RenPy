@@ -16,12 +16,14 @@ label ch18_3_scene_714:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：わ、分かった。
+    $ show_sprites(("s 2 angry",))
     voice "ch18_s_v11841"
     s "R-Right! I'll come back to help right away!{#ch18_s_163}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # ルイズ：さあ、そうと決まったら急ぐわよ、サイト！  [voice 6374]
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch18_l_113"
     l "Now that it's settled, let's hurry, Saito!{#ch18_l_113}"
     $ tndl(30)
@@ -41,17 +43,20 @@ label ch18_3_scene_715:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
     # サイト：キュルケ、タバサ……。
+    $ show_sprites(("s 2 sad",))
     voice "ch18_s_164"
     s "Kirche, Tabitha… But I…{#ch18_s_164}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：あーもう。
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch18_l_114"
     l "Ugh, enough! Go, Saito!!{#ch18_l_114}"
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：ちょっと待てよ。
+    $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch18_s_165"
     s "Wait a moment. Louise…!"
 
@@ -70,18 +75,21 @@ label ch18_3_scene_716:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：お、俺もここに残って戦う！  [voice 11844]
+    $ show_sprites(("s 2 angry",))
     voice "ch18_s_166"
     s "I'll stay here and fight too!{#ch18_s_166}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：な、なに言ってんのよサイト！
+    $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch18_l_115"
     l "What are you saying, Saito! Do you understand what Kirche meant? Let's go!{#ch18_l_115}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：ちょっと待てよ。
+    $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch18_s_167"
     s "Wait a moment. Louise…!"
 
@@ -98,6 +106,7 @@ label ch18_3_scene_717:
     $ fade_fx("hallway_down")
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # ルイズ：キュルケ！
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch18_l_116"
     l "Kirche! I'll definitely repay this debt!{#ch18_l_116}"
 
@@ -110,6 +119,7 @@ label ch18_3_scene_717:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+711, level=153, dir=2A]
     # キュルケ：縁起でもない……。
+    $ show_sprites(("k 4 happy", "t 1"))
     voice "ch18_k_v3327"
     k "Don't say such things… The slight-fever and snow-gale combo is invincible. Right, Tabitha?{#ch18_k_033}"
 
@@ -122,6 +132,7 @@ label ch18_3_scene_717:
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
     # ルイズ：そ、それじゃまかせたからね！
+    $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch18_l_118"
     l "T-Then I'm counting on you! Let's go, Saito!!{#ch18_l_118}"
 
@@ -131,16 +142,19 @@ label ch18_3_scene_717:
 
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：あの２人は敵へのおとり役を引き受けて
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch18_l_119"
     l "They volunteered as decoys for the enemy! And you still want to go back?{#ch18_l_119}"
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：……。  [voice 11847]
+    $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch18_s_169"
     s "…{#ch18_s_169}"
 
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：行くわよ、サイト。
+    $ show_sprites(("l 1", "s 4 sad"))
     voice "ch18_l_120"
     l "Let's go, Saito. If you feel sorry toward Kirche and the others…{#ch18_l_120}"
 
@@ -281,6 +295,7 @@ label ch18_3_scene_722:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay14    image=+1111, level=160, dir=1A]
     # 兵士ＭＳ：誰だ、そこにいるのは誰だ！  [voice 4236]
+    $ show_sprites(("knight 2",))
     voice "ch18_soldier_011"
     soldier "Who's there! Who is it!?{#ch18_soldier_011}"
 
@@ -288,6 +303,7 @@ label ch18_3_scene_722:
     play sound sfx_0065
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：行くぞ！
+    $ show_sprites(("s 8 angry",))
     voice "ch18_s_178"
     s "Let's go! Derf!{#ch18_s_178}"
 
@@ -314,6 +330,7 @@ label ch18_3_scene_723:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # ルイズ：なんとかなった、わね。  [voice 6389]
+    $ show_sprites(("l 1", "s 2 sad"))
     voice "ch18_l_128"
     l "We managed, didn't we.{#ch18_l_128}"
 
@@ -323,41 +340,49 @@ label ch18_3_scene_723:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：で、肝心のこれは飛ばせそうなの？  [voice 6390]
+    $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch18_l_129"
     l "So, will this thing fly?{#ch18_l_129}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：ちょっと待てよ。
+    $ show_sprites(("l 1 sad", "s 2"))
     voice "ch18_s_180"
     s "Wait a second. Let me see… No good. The instruments are fine, the flaps are fine, but…{#ch18_s_180}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：動かすために必要なガソリンが足りない。  [voice 11857]
+    $ show_sprites(("l 1 sad", "s 4 sad"))
     voice "ch18_s_181"
     s "We're short on gasoline.{#ch18_s_181}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：がそりん？  [voice 6391]
+    $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch18_l_130"
     l "Gaso-what?{#ch18_l_130}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：あー、ガソリンっていうのは魔法で言うところの
+    $ show_sprites(("l 3 sad", "s 2"))
     voice "ch18_s_182"
     s "Gasoline is like magic power for magic. Without it, the Zero Fighter won't fly.{#ch18_s_182}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：つまり、これは役に立たないってことなのね？  [voice 6392]
+    $ show_sprites(("l 1", "s 2"))
     voice "ch18_l_131"
     l "So it's useless, then?{#ch18_l_131}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：コルベール先生のところに行けば、予備の
+    $ show_sprites(("l 1", "s 4 sad"))
     voice "ch18_s_183"
     s "Colbert-sen might have a spare, but to get there we'd have to cut through the school building…{#ch18_s_183}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：それ以前に、ミスタ・コルベールが研究室に
+    $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch18_l_132"
     l "And if Mr. Colbert isn't in the lab, we can't get in… Too risky.{#ch18_l_132}"
 

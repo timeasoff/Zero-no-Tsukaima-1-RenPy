@@ -24,17 +24,20 @@ label ch18_2_scene_706:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：やはり賊は、学院長室に立てこもったか。
+    $ show_sprites(("o 1",))
     voice "ch18_o_001"
     o "So the thief has barricaded herself in the headmaster's office, eh? We can't storm it carelessly. Let me try talking her down first.{#ch18_o_001}"
 
     # [SPRITE   lay10    x=-96, y=0]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：そんな、危険です！
+    $ show_sprites(("o 1", "c 1 angry"))
     voice "ch18_c_010"
     c "That's dangerous! If anything happened to Old Osmond…{#ch18_c_010}"
 
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
     # オスマン：その言葉は嬉しいんじゃがの。
+    $ show_sprites(("o 1 happy", "c 1 angry"))
     voice "ch18_o_002"
     o "Your concern warms me, but I am the headmaster. Leave the talking to me.{#ch18_o_002}"
 
@@ -44,6 +47,7 @@ label ch18_2_scene_706:
 
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：その場合は、教師全員で攻撃でも、
+    $ show_sprites(("o 1", "c 1 angry"))
     voice "ch18_o_003"
     o "In that case, all the teachers can attack, or do whatever—right?{#ch18_o_003}"
 
@@ -53,6 +57,7 @@ label ch18_2_scene_706:
 
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：……。  [voice 1071]
+    $ show_sprites(("o 1", "c 1 sad"))
     voice "ch18_c_012"
     c "…{#ch18_c_012}"
 
@@ -63,6 +68,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay9     hide]
     # [SPRITE   lay10    x=64, y=0]
     # オスマン：おほん。
+    $ show_sprites(("o 1",))
     voice "ch18_o_006"
     o "Ahem. Akina, I'd like to have a word. May I come in?{#ch18_o_006}"
 
@@ -76,12 +82,14 @@ label ch18_2_scene_706:
 
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
     # オスマン：では行ってくる。
+    $ show_sprites(("o 1 happy",))
     voice "ch18_o_008"
     o "Well, I'm off. The rest is up to you.{#ch18_o_008}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：オールド・オスマンっ……！  [voice 1072]
+    $ show_sprites(("c 1 angry",))
     voice "ch18_c_013"
     c "Old Osmond…!{#ch18_c_013}"
 
@@ -92,6 +100,7 @@ label ch18_2_scene_706:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（一方俺達は、学院長の計らいで、
+    $ show_sprites(None)
     th "Meanwhile, we were gathered in a classroom by the headmaster's arrangement.{#ch18_s_130}"
 
     # [SPRITE   lay5     hide]
@@ -101,12 +110,14 @@ label ch18_2_scene_706:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：いったい何を話してるのかしら。
+    $ show_sprites(("k 1 sad",))
     voice "ch18_k_012"
     k "What are they talking about? I wonder.{#ch18_k_012}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：まかせて。  [voice 15590]
+    $ show_sprites(("k 1 sad", "t 1"))
     voice "ch18_t_009"
     t "Leave it to me.{#ch18_t_009}"
 
@@ -116,12 +127,14 @@ label ch18_2_scene_706:
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：あぁタバサ、やっぱりあなたは頼りになるわ！
+    $ show_sprites(("k 1 happy", "t 1"))
     voice "ch18_k_013"
     k "Ah, Tabitha, you're so reliable! Let's see…{#ch18_k_013}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # オスマン：今の状況は分かっているはずじゃ、アキナくん。  [voice 4445]
+    $ show_sprites(None)
     voice "ch18_o_009"
     o "You know the situation, Akina-kun.{#ch18_o_009}"
 
@@ -133,6 +146,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：そちらがプロならよく理解できるじゃろ。
+    $ show_sprites(("ak 1", "o 1"))
     voice "ch18_o_010"
     o "You're a professional, so you understand. We have teachers here, and students with the title of Chevalier.{#ch18_o_010}"
 
@@ -158,6 +172,7 @@ label ch18_2_scene_706:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：でも、ね。あたしはもう役目を果たしたんだ。
+    $ show_sprites(("ak 1 happy", "o 1"))
     voice "ch18_ak_027"
     ak "But see—I've already done my job. You've guessed, haven't you? I didn't come here alone.{#ch18_ak_027}"
 
@@ -174,6 +189,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # ルイズ：な、なにっ！？  [voice 6355]
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_094"
     l "W-What!?{#ch18_l_094}"
 
@@ -185,6 +201,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay5     level=156]
     # [SPRITE   lay1     level=155]
     # デルフリンガー：相棒。
+    $ show_sprites(("l 1 angry", "d 1 angry", "s 1 angry"))
     voice "ch18_d_013"
     d "Partner. Everything may have come too late.{#ch18_d_013}"
 
@@ -193,6 +210,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay19    hide]
     # [SPRITE   lay3     image=+856, level=151, dir=1A]
     # モンモランシー：大変よ、みんな！
+    $ show_sprites(("m 1 angry",))
     voice "ch18_m_010"
     m "It's terrible, everyone! Look out the window!!{#ch18_m_010}"
 
@@ -238,6 +256,7 @@ label ch18_2_scene_706:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay20    image=+1061, level=152, dir=1A]
     # ウェザリー：アキナ、お役目ご苦労様。
+    $ show_sprites(("w 1",))
     voice "ch18_w_001"
     w "Akina, well done. You've grown quite skilled at diversion, it seems.{#ch18_w_001}"
 
@@ -249,6 +268,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [SPRITE   lay5     image=+396, level=156, dir=1A]
     # サイト：この声は……。
+    $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch18_s_132"
     s "That voice… Weatherly-san?{#ch18_s_132}"
 
@@ -260,6 +280,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+682, level=153, dir=1A]
     # キュルケ：……。  [voice 3306]
+    $ show_sprites(("k 1 sad",))
     voice "ch18_k_015"
     k "…{#ch18_k_015}"
 
@@ -281,6 +302,7 @@ label ch18_2_scene_707:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：なるほど、おまえさんがこの作戦の指揮官か。
+    $ show_sprites(("w 1", "o 1"))
     voice "ch18_o_016"
     o "So you're the commander of this operation. Quite a plan.{#ch18_o_016}"
 
@@ -298,6 +320,7 @@ label ch18_2_scene_707:
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：はったりだとは思わないでいただきたい。
+    $ show_sprites(("w 1 happy", "o 1"))
     voice "ch18_w_005"
     w "Please don't think we're bluffing. We're quite serious.{#ch18_w_005}"
 
@@ -307,11 +330,13 @@ label ch18_2_scene_707:
 
     # [SPRITE   lay10    image=+924, level=160, dir=1A]
     # オスマン：一体、何が望みかね？  [voice 4453]
+    $ show_sprites(("w 1 happy", "o 1 sad"))
     voice "ch18_o_018"
     o "Just what is it you want?{#ch18_o_018}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：話が早くて助かります。  [voice 16004]
+    $ show_sprites(("w 1", "o 1 sad"))
     voice "ch18_w_006"
     w "You make it easy to talk. Good.{#ch18_w_006}"
 
@@ -321,6 +346,7 @@ label ch18_2_scene_707:
 
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：情報は、そちらのアキナくんから
+    $ show_sprites(("w 1", "o 1"))
     voice "ch18_o_019"
     o "Isn't that Akina-kun already getting you information?{#ch18_o_019}"
 
@@ -331,16 +357,19 @@ label ch18_2_scene_707:
     # [SPRITE   lay10    hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：も、申し訳ございませんウェザリー様。
+    $ show_sprites(("w 1", "ak 1 sad"))
     voice "ch18_ak_029"
     ak "I-I'm sorry, Weatherly-sama. I couldn't be of more use…{#ch18_ak_029}"
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：あなたが気に病むことはないわ。
+    $ show_sprites(("w 1 happy", "ak 1 sad"))
     voice "ch18_w_009"
     w "Don't blame yourself. You did well in such a short time.{#ch18_w_009}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：ああ、それと、オールド・オスマン。  [voice 16008]
+    $ show_sprites(("w 1", "ak 1 sad"))
     voice "ch18_w_010"
     w "Ah, and Old Osmond.{#ch18_w_010}"
 
@@ -355,11 +384,13 @@ label ch18_2_scene_707:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：ずいぶんと要求するものじゃな。
+    $ show_sprites(("w 1", "o 1"))
     voice "ch18_o_020"
     o "Quite the list of demands. Did you think I'd simply say yes?{#ch18_o_020}"
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：我々が握ってる人質……。
+    $ show_sprites(("w 1 happy", "o 1"))
     voice "ch18_w_013"
     w "We hold hostages… The lives of every student—surely that's a small price?{#ch18_w_013}"
 
@@ -372,6 +403,7 @@ label ch18_2_scene_707:
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：どうする？
+    $ show_sprites(("d 1", "s 1 sad"))
     voice "ch18_s_133"
     s "What do we do? Rush the headmaster's office?{#ch18_s_133}"
 
@@ -396,6 +428,7 @@ label ch18_2_scene_707:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # ウェザリー：どうしてもお話ししていただけないよう
+    $ show_sprites(("w 1", "o 1"))
     voice "ch18_w_014"
     w "If you refuse to talk… we'll have to take suitable measures.{#ch18_w_014}"
 
@@ -413,6 +446,7 @@ label ch18_2_scene_707:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：な、なんだっ……？  [voice 11816]
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch18_s_135"
     s "W-What was that…?{#ch18_s_135}"
 
@@ -423,12 +457,14 @@ label ch18_2_scene_707:
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：魔法止める。  [voice 15592]
+    $ show_sprites(("t 1 angry", "s 1 sad"))
     voice "ch18_t_012"
     t "Stopping the magic.{#ch18_t_012}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ど、どうしたの、タバサ。  [voice 3307]
+    $ show_sprites(("t 1 angry", "k 1 sad"))
     voice "ch18_k_016"
     k "W-What is it, Tabitha?{#ch18_k_016}"
 
@@ -444,12 +480,14 @@ label ch18_2_scene_707:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：なるほど、面白い魔法じゃな。
+    $ show_sprites(("o 1",))
     voice "ch18_o_021"
     o "I see. Interesting magic. The forbidden art that controls the heart… But it doesn't seem to work on me.{#ch18_o_021}"
 
     # [SPRITE   lay10    x=224, y=0]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：くっ、老いぼれたとはいえ、
+    $ show_sprites(("w 1 angry", "o 1"))
     voice "ch18_w_016"
     w "Tch, even old and worn, that power is the real thing, is it? Then we use the original method.{#ch18_w_016}"
 
@@ -470,12 +508,14 @@ label ch18_2_scene_707:
     o "…{#ch18_o_022}"
 
     # ウェザリー：いいでしょう。
+    $ show_sprites(("w 1 angry", "o 1 sad"))
     voice "ch18_w_020"
     w "Very well. Akina, go ahead.{#ch18_w_020}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：はい。  [voice 90]
+    $ show_sprites(("w 1 angry", "ak 1"))
     voice "ch18_ak_030"
     ak "Yes.{#ch18_ak_030}"
 
@@ -511,6 +551,7 @@ label ch18_2_scene_707:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # ルイズ：ま、また爆発……っ？  [voice 6358]
+    $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch18_l_097"
     l "A-Another explosion…!?{#ch18_l_097}"
 
@@ -527,6 +568,7 @@ label ch18_2_scene_707:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # ウェザリー：残された時間はそう多くはないということを、
+    $ show_sprites(("w 1", "o 1"))
     voice "ch18_w_021"
     w "I do hope that old head considers how little time you have left.{#ch18_w_021}"
 
@@ -547,6 +589,7 @@ label ch18_2_scene_707:
     o "…{#ch18_o_024}"
 
     # ウェザリー：では、十分お考えください。  [voice 16022]
+    $ show_sprites(("w 1", "o 1 angry"))
     voice "ch18_w_024"
     w "Then take all the time you need.{#ch18_w_024}"
 
@@ -569,6 +612,7 @@ label ch18_2_scene_708:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ハルナばかりか、ウェザリーまで
+    $ show_sprites(("t 1", "k 1 sad"))
     voice "ch18_k_017"
     k "Haruna, and now Weatherly too—both servants of Reconquista…{#ch18_k_017}"
 
@@ -578,32 +622,38 @@ label ch18_2_scene_708:
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：完全敗北。  [voice 15594]
+    $ show_sprites(("t 1 sad", "k 1 sad"))
     voice "ch18_t_014"
     t "Total defeat.{#ch18_t_014}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ちょ、ちょっと、ウェザリーが怪しいなんて
+    $ show_sprites(("l 1", "k 1 sad"))
     voice "ch18_l_098"
     l "W-Wait, since when was Weatherly suspicious…?{#ch18_l_098}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：女王陛下が来てからよ。
+    $ show_sprites(("l 1", "k 1"))
     voice "ch18_k_019"
     k "Since the Queen came. Remember when I sulked and skipped practice?{#ch18_k_019}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：あっ！  [voice 6360]
+    $ show_sprites(("l 1 sad", "k 1"))
     voice "ch18_l_099"
     l "Ah!{#ch18_l_099}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：ウェザリーの周辺が怪しかったから
+    $ show_sprites(("l 1 sad", "k 4"))
     voice "ch18_k_020"
     k "I was investigating everything around Weatherly. The Queen's visit wasn't idle either.{#ch18_k_020}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：どうして、そんな重要なことを……。  [voice 6361]
+    $ show_sprites(("l 1 angry", "k 4"))
     voice "ch18_l_100"
     l "Why didn't you tell me something so important…{#ch18_l_100}"
 
@@ -613,6 +663,7 @@ label ch18_2_scene_708:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：うぅ……、それはそうかもしれないけど……。
+    $ show_sprites(("l 1 sad", "k 4"))
     voice "ch18_l_101"
     l "Ugh… That may be true, but… But…{#ch18_l_101}"
 
@@ -630,6 +681,7 @@ label ch18_2_scene_708:
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：それであなたはどうするつもり、ルイズ？
+    $ show_sprites(("l 1 sad", "k 1"))
     voice "ch18_k_022"
     k "So what will you do, Louise? It seems their target is you two.{#ch18_k_022}"
 
@@ -639,22 +691,26 @@ label ch18_2_scene_708:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：そんなの決まってるじゃないの。
+    $ show_sprites(("l 1 angry", "k 1"))
     voice "ch18_l_102"
     l "That's obvious. Use the Zero Fighter to save Tristain. Then the academy will be saved too.{#ch18_l_102}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ちょっと待てよ。
+    $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch18_s_141"
     s "Wait a second. Isn't that backwards? Shouldn't we save the academy first?{#ch18_s_141}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：全然間違っていないわ。
+    $ show_sprites(("l 3 angry", "s 3 angry"))
     voice "ch18_l_103"
     l "I'm not wrong. If we save the academy but Tristain falls, it's all for nothing.{#ch18_l_103}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：……そうかい。
+    $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch18_s_142"
     s "…So that's the mistress's decision, is it? I refuse!{#ch18_s_142}"
 
@@ -667,6 +723,7 @@ label ch18_2_scene_708:
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # キュルケ：あらまぁ。  [voice 3315]
+    $ show_sprites(("t 1", "k 4"))
     voice "ch18_k_024"
     k "My, my.{#ch18_k_024}"
 
@@ -678,6 +735,7 @@ label ch18_2_scene_708:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：そりゃあ貴族様はお偉い人優先だろうが、
+    $ show_sprites(("l 1", "s 1 angry"))
     voice "ch18_s_143"
     s "Sure, nobles have their priorities—but I can't abandon this academy. Isn't that right!{#ch18_s_143}"
 
@@ -691,6 +749,7 @@ label ch18_2_scene_708:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：あ、あ……あんたねぇっ！
+    $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch18_l_106"
     l "Y-You! When I'm quiet, you say whatever you like…!{#ch18_l_106}"
 
@@ -703,6 +762,7 @@ label ch18_2_scene_708:
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # キュルケ：あーあー、相変わらず仲の良いこと。  [voice 3316]
+    $ show_sprites(("t 1", "k 4"))
     voice "ch18_k_025"
     k "Oh dear, you two are still on such good terms.{#ch18_k_025}"
 
@@ -713,11 +773,13 @@ label ch18_2_scene_708:
     play sound sfx_0082
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：待ってルイズ。
+    $ show_sprites(("t 1", "k 1 angry"))
     voice "ch18_k_026"
     k "Wait, Louise. Someone's coming.{#ch18_k_026}"
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：敵？  [voice 15596]
+    $ show_sprites(("t 1 sad", "k 1 angry"))
     voice "ch18_t_017"
     t "Enemy?{#ch18_t_017}"
 
@@ -729,6 +791,7 @@ label ch18_2_scene_708:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：その声はシエスタか？
+    $ show_sprites(("s 1",))
     voice "ch18_s_145"
     s "That voice—Siesta? But all commoners were told to evacuate to the cafeteria.{#ch18_s_145}"
 
@@ -743,6 +806,7 @@ label ch18_2_scene_708:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay19    image=+944, level=160, dir=1A]
     # デルフリンガー：おい相棒、ちょっと待……  [voice 1317]
+    $ show_sprites(("d 1 angry",))
     voice "ch18_d_016"
     d "Hey, partner, wait a…{#ch18_d_016}"
 
@@ -752,6 +816,7 @@ label ch18_2_scene_708:
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：シエスタ、無事で……わわっ！？  [voice 11824]
+    $ show_sprites(("s 1 sad",))
     voice "ch18_s_147"
     s "Siesta, you're safe… Waah!?{#ch18_s_147}"
 
@@ -760,21 +825,25 @@ label ch18_2_scene_708:
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # シエスタ：サイトさん死んでください！  [voice 14791]
+    $ show_sprites(("si 1 angry", "s 1 angry"))
     voice "ch18_si_003"
     si "Die, Saito-san!{#ch18_si_003}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ちょ、ちょっとシエスタ。
+    $ show_sprites(("si 1 angry", "s 3 angry"))
     voice "ch18_s_148"
     s "H-Hey, Siesta. Why are you holding a knife…?{#ch18_s_148}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：死んでください、サイトさん……。
+    $ show_sprites(("si 1 sad", "s 3 angry"))
     voice "ch18_si_004"
     si "Die, Saito-san… It's your fault…{#ch18_si_004}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：みんながピンチなのにミス・ヴァリエールと
+    $ show_sprites(("si 1 angry", "s 3 angry"))
     voice "ch18_si_005"
     si "Everyone's in danger and you're fooling around with Miss Valliere…{#ch18_si_005}"
 
@@ -784,11 +853,13 @@ label ch18_2_scene_708:
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：シ、シエスタっ！
+    $ show_sprites(("si 1 angry", "s 1 angry"))
     voice "ch18_s_149"
     s "S-Siesta! What on earth are you…{#ch18_s_149}"
 
     # [SPRITE   lay2     image=+526, level=160, dir=2A]
     # シエスタ：死んでしんでシンデ死んデ死んデ死ンデ
+    $ show_sprites(("si 4 angry", "s 1 angry"))
     voice "ch18_si_007"
     si "Die-die-die-die-die… Ufufufufufufufufu…{#ch18_si_007}"
 
@@ -796,6 +867,7 @@ label ch18_2_scene_708:
     # [SPRITE   lay5     level=156]
     # [SPRITE   lay19    image=+944, level=151, dir=1A]
     # デルフリンガー：おい相棒、少しは反撃しろっての！
+    $ show_sprites(("si 4 angry", "d 1 angry", "s 1 angry"))
     voice "ch18_d_017"
     d "Hey partner, put up a fight! We'll be killed at this rate!{#ch18_d_017}"
 
@@ -821,6 +893,7 @@ label ch18_2_scene_709:
     # [SPRITE   lay5     level=151]
     # [SPRITE   lay19    level=152]
     # サイト：で、でもシエスタを攻撃するなんて……。  [voice 11827]
+    $ show_sprites(("si 4 angry", "d 1 angry", "s 1 sad"))
     voice "ch18_s_150"
     s "B-But attacking Siesta…{#ch18_s_150}"
 
@@ -859,6 +932,7 @@ label ch18_2_scene_709:
     # [SPRITE   lay5     level=151]
     # [SPRITE   lay19    level=152]
     # サイト：そ、そんなこと言ったって……うわわっ！  [voice 11828]
+    $ show_sprites(("si 4 angry", "d 1 angry", "s 3 sad"))
     voice "ch18_s_151"
     s "B-But… Waaah!"
 
@@ -878,6 +952,7 @@ label ch18_2_scene_710:
     # [SPRITE   lay5     image=+394, level=151, dir=1A]
     # [SPRITE   lay19    level=152]
     # サイト：デルフ、なんとかならないのか！  [voice 11829]
+    $ show_sprites(("si 4 angry", "d 1 angry", "s 1 angry"))
     voice "ch18_s_152"
     s "Derf, can't you do anything!?{#ch18_s_152}"
 
@@ -885,6 +960,7 @@ label ch18_2_scene_710:
     # [SPRITE   lay5     level=152]
     # [SPRITE   lay19    image=+946, level=151, dir=1A]
     # デルフリンガー：なんとかって……。
+    $ show_sprites(("si 4 angry", "d 1 sad", "s 1 angry"))
     voice "ch18_d_020"
     d "Do something!? It's your fault for opening the door defenseless!{#ch18_d_020}"
 
@@ -930,6 +1006,7 @@ label ch18_2_scene_711:
     # [SPRITE   lay5     level=151]
     # [SPRITE   lay19    level=152]
     # サイト：だ、誰か助けて！  [voice 11831]
+    $ show_sprites(("si 4 angry", "d 1 angry", "s 1 sad"))
     voice "ch18_s_154"
     s "Somebody help!{#ch18_s_154}"
 
@@ -938,6 +1015,7 @@ label ch18_2_scene_711:
     # [SPRITE   lay1     image=+339, level=151, dir=2A]
     # [SPRITE   lay19    level=153]
     # ルイズ：なに情けない声出してるのよ！
+    $ show_sprites(("si 4 angry", "d 1 angry", "l 3 angry"))
     voice "ch18_l_108"
     l "Why are you whimpering! Somebody, er…{#ch18_l_108}"
     $ tndl(30)
@@ -965,6 +1043,7 @@ label ch18_2_scene_711:
     # [SPRITE   lay5     image=+427, level=151, dir=2A]
     # [SPRITE   lay19    level=153]
     # サイト：うわっ！？
+    $ show_sprites(("si 4 angry", "d 1 angry", "s 3 angry"))
     voice "ch18_s_155"
     s "Wah!? Siesta, stop—!{#ch18_s_155}"
 
@@ -984,6 +1063,7 @@ label ch18_2_scene_712:
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+625, level=154, dir=2A]
     # タバサ：えい。  [voice 15597]
+    $ show_sprites(("si 4 angry", "t 4 angry"))
     voice "ch18_t_018"
     t "Hah.{#ch18_t_018}"
 
@@ -992,39 +1072,46 @@ label ch18_2_scene_712:
     $ shake_fx(duration=0.8)
     # [SPRITE   lay2     image=+528, level=155, dir=2A]
     # シエスタ：あっ？
+    $ show_sprites(("si 4 sad", "t 4 angry"))
     voice "ch18_si_008"
     si "Ah? Ugh.{#ch18_si_008}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+396, level=151, dir=1A]
     # サイト：タバサ？
+    $ show_sprites(("s 1 sad", "t 4 angry"))
     voice "ch18_s_156"
     s "Tabitha? What did you…?{#ch18_s_156}"
 
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # タバサ：問題ない。
+    $ show_sprites(("s 1 sad", "t 1"))
     voice "ch18_t_019"
     t "No problem. Just knocked her out.{#ch18_t_019}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+715, level=153, dir=2A]
     # キュルケ：でも、どうしてダーリンを殺そうとした
+    $ show_sprites(("s 1 sad", "k 4 sad"))
     voice "ch18_k_027"
     k "Still, why would she try to kill darling? I can't say she has no reason, though…{#ch18_k_027}"
 
     # [SPRITE   lay5     image=+429, level=151, dir=2A]
     # サイト：いや、待てよ。
+    $ show_sprites(("s 3 sad", "k 4 sad"))
     voice "ch18_s_157"
     s "Wait. Something's wrong, isn't it? Siesta trying to kill someone…{#ch18_s_157}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # タバサ：催眠魔法。  [voice 15599]
+    $ show_sprites(("t 1", "k 4 sad"))
     voice "ch18_t_020"
     t "Hypnosis magic.{#ch18_t_020}"
 
     # [SPRITE   lay6     image=+682, level=153, dir=1A]
     # キュルケ：え？  [voice 3319]
+    $ show_sprites(("t 1", "k 1 sad"))
     voice "ch18_k_028"
     k "Eh?{#ch18_k_028}"
 
@@ -1039,12 +1126,14 @@ label ch18_2_scene_712:
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=156, dir=1A]
     # ルイズ：分からないわ。
+    $ show_sprites(("l 1", "k 1 sad"))
     voice "ch18_l_109"
     l "I don't know. What Reconquista uses and how they fight…{#ch18_l_109}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+394, level=151, dir=1A]
     # サイト：とりあえず、シエスタをどうする？
+    $ show_sprites(("l 1", "s 1 angry"))
     voice "ch18_s_158"
     s "Anyway, what do we do with Siesta? We can't just leave her.{#ch18_s_158}"
 
@@ -1054,22 +1143,26 @@ label ch18_2_scene_712:
 
     # [SPRITE   lay5     image=+429, level=151, dir=2A]
     # サイト：おいおい。  [voice 11836]
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch18_s_159"
     s "Hey now.{#ch18_s_159}"
 
     # [SPRITE   lay1     image=+335, level=156, dir=2A]
     # ルイズ：大丈夫よ。
+    $ show_sprites(("l 3", "s 3 sad"))
     voice "ch18_l_111"
     l "It's fine. Once everything's over, I'll figure something out.{#ch18_l_111}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+713, level=153, dir=2A]
     # キュルケ：それよりも、外が騒がしくなってきたし、
+    $ show_sprites(("k 4 angry", "s 3 sad"))
     voice "ch18_k_030"
     k "More importantly, it's getting noisy outside. We should move soon.{#ch18_k_030}"
 
     # [SPRITE   lay5     image=+394, level=151, dir=1A]
     # サイト：レコン・キスタの兵士か……。  [voice 11837]
+    $ show_sprites(("k 4 angry", "s 1 angry"))
     voice "ch18_s_160"
     s "Reconquista soldiers, huh…{#ch18_s_160}"
 
@@ -1092,6 +1185,7 @@ label ch18_2_scene_713:
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：はぁ、はぁ……。  [voice 11838]
+    $ show_sprites(("k 1 angry", "s 2 angry"))
     voice "ch18_s_161"
     s "Haa, haa…{#ch18_s_161}"
 
@@ -1106,6 +1200,7 @@ label ch18_2_scene_713:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：ここまで敵が侵入してるってことは、
+    $ show_sprites(("l 3", "s 2 angry"))
     voice "ch18_l_112"
     l "If they've gotten this far, things are serious. Saito, there's no time left.{#ch18_l_112}"
 
@@ -1113,6 +1208,7 @@ label ch18_2_scene_713:
     # [SPRITE   lay19    image=+940, level=152, dir=1A]
     # [SPRITE   lay1     level=155]
     # デルフリンガー：そうだな、相棒。
+    $ show_sprites(("l 3", "d 1", "s 2 angry"))
     voice "ch18_d_021"
     d "Right, partner. I know what you want to say to the noble girl—but…{#ch18_d_021}"
 
@@ -1124,38 +1220,45 @@ label ch18_2_scene_713:
     # [SPRITE   lay19    hide]
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # タバサ：今はゼロ戦の力が必要。  [voice 15601]
+    $ show_sprites(("t 1", "s 2 angry"))
     voice "ch18_t_022"
     t "We need the Zero Fighter's power now.{#ch18_t_022}"
 
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：分かった。  [voice 11839]
+    $ show_sprites(("t 1", "s 2"))
     voice "ch18_s_162"
     s "Got it.{#ch18_s_162}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+682, level=153, dir=1A]
     # キュルケ：いずれ残りの兵士がやって来るわ。
+    $ show_sprites(("k 1 sad", "s 2"))
     voice "ch18_k_033"
     k "The remaining soldiers will come eventually. We'll handle them.{#ch18_k_033}"
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：でも、キュルケ達だけじゃ……。  [voice 11840]
+    $ show_sprites(("k 1 sad", "s 4 sad"))
     voice "ch18_s_163"
     s "But Kirche and the others alone…{#ch18_s_163}"
 
     # [SPRITE   lay6     image=+711, level=153, dir=2A]
     # キュルケ：あたしとタバサのコンビなら、
+    $ show_sprites(("k 4 happy", "s 4 sad"))
     voice "ch18_k_034"
     k "Tabitha and I can hold out quite a while. Playing for time is boring, though…{#ch18_k_034}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # タバサ：でも、学院が占領されたままじゃ、
+    $ show_sprites(("k 4 happy", "t 1"))
     voice "ch18_t_023"
     t "But if the academy stays occupied, we're stuck anyway. You two move.{#ch18_t_023}"
 
     # [SPRITE   lay6     image=+676, level=153, dir=1A]
     # キュルケ：ほら、行って。
+    $ show_sprites(("k 1", "t 1"))
     voice "ch18_k_035"
     k "Now go. And bring reinforcements quickly to help us, my darling.{#ch18_k_035}"
 

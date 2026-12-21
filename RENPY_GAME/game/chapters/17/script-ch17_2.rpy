@@ -14,11 +14,13 @@ label ch17_2_scene_684:
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：ルイズと使い魔さんには、
+    $ show_sprites(("l 3 angry", "h 1 sad"))
     voice "ch17_h_023"
     h "I have a special request for Louise and her familiar. That's why I called you to the castle.{#ch17_h_023}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：姫さま……？  [voice 6290]
+    $ show_sprites(("l 1", "h 1 sad"))
     voice "ch17_l_029"
     l "Princess…?{#ch17_l_029}"
 
@@ -126,11 +128,13 @@ label ch17_2_scene_686:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ルイズ、それでいいのか？  [voice 11741]
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch17_s_045"
     s "Louise, is that okay?{#ch17_s_045}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：何言ってんのよサイト。
+    $ show_sprites(("l 3", "s 1 sad"))
     voice "ch17_l_035"
     l "What are you saying, Saito? The Princess is counting on us. Of course we'll do it.{#ch17_l_035}"
     $ tndl(30)
@@ -159,11 +163,13 @@ label ch17_2_scene_687:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：大丈夫ですよ、お姫さま。  [voice 11742]
+    $ show_sprites(("l 1", "s 1"))
     voice "ch17_s_046"
     s "It's fine, Princess.{#ch17_s_046}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：サイト！？  [voice 6298]
+    $ show_sprites(("l 1 sad", "s 1"))
     voice "ch17_l_037"
     l "Saito!?{#ch17_l_037}"
 
@@ -173,6 +179,7 @@ label ch17_2_scene_687:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：だ、誰が『こんな』なのよっ！  [voice 6299]
+    $ show_sprites(("l 1 angry", "s 1"))
     voice "ch17_l_038"
     l "Who are you calling 'such'!{#ch17_l_038}"
     $ tndl(-40)
@@ -197,16 +204,19 @@ label ch17_2_scene_688:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：お、俺達で大丈夫かな？  [voice 11744]
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch17_s_048"
     s "Are we really going to be okay?{#ch17_s_048}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：あ、あんたがそんなんでどうするのよ？
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch17_l_039"
     l "What's wrong with you? I'm the wielder of Void, and you're my familiar.{#ch17_l_039}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：姫さまがここまでおっしゃってるのに、
+    $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch17_l_040"
     l "Even after she said all that, you won't respond?"
 
@@ -223,6 +233,7 @@ label ch17_2_scene_689:
     $ fade_fx("royal_reception_room")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこと言ってもなあ、
+    $ show_sprites(("l 3", "s 3 sad"))
     voice "ch17_s_049"
     s "Even so, it's not easy for us either.{#ch17_s_049}"
 
@@ -232,16 +243,19 @@ label ch17_2_scene_689:
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：虚無の魔法使いとかいっても、
+    $ show_sprites(("l 3", "s 3"))
     voice "ch17_s_051"
     s "And even if you call her a Void mage, she runs out of mental energy instantly.{#ch17_s_051}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：……。  [voice 6302]
+    $ show_sprites(("l 1 angry", "s 3"))
     voice "ch17_l_041"
     l "…{#ch17_l_041}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：炊事洗濯がまるで駄目なうえに、
+    $ show_sprites(("l 1 angry", "s 3 happy"))
     voice "ch17_s_052"
     s "She can't cook or clean at all, and she's hopeless at everyday magic.{#ch17_s_052}"
 
@@ -251,6 +265,7 @@ label ch17_2_scene_689:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：サ～～～イ～～～～～トぉ～～～～～！  [voice 6303]
+    $ show_sprites(("l 3 angry", "s 3 happy"))
     voice "ch17_l_042"
     l "SAAAI TOOOO!{#ch17_l_042}"
 
@@ -278,6 +293,7 @@ label ch17_2_scene_689:
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
     # サイト：ぎゃーすっ！  [voice 11750]
+    $ show_sprites(None)
     voice "ch17_s_054"
     s "Gyah!{#ch17_s_054}"
 
@@ -350,11 +366,13 @@ label ch17_2_scene_690:
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0082
     # ルイズ：サイト……。
+    $ show_sprites(None)
     voice "ch17_l_046"
     l "Saito… Are you there?{#ch17_l_046}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ルイズか？  [voice 11751]
+    $ show_sprites(("s 1",))
     voice "ch17_s_061"
     s "Louise?{#ch17_s_061}"
 
@@ -366,6 +384,7 @@ label ch17_2_scene_690:
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # サイト：どうしたんだルイズ。
+    $ show_sprites(("l 1", "s 1"))
     voice "ch17_s_062"
     s "What is it, Louise? You're acting so formal.{#ch17_s_062}"
 
@@ -375,16 +394,19 @@ label ch17_2_scene_690:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ああ、さっき兵士に聞いたよ。
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch17_s_063"
     s "Yeah, I heard from a soldier. We break through the encirclement, head to the academy, then fly the Zero Fighter. That's the plan, right?{#ch17_s_063}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なぁ……ルイズ。  [voice 11754]
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch17_s_064"
     s "Say… Louise.{#ch17_s_064}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：なによ？  [voice 6310]
+    $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch17_l_049"
     l "What?{#ch17_l_049}"
 
@@ -406,16 +428,19 @@ label ch17_2_scene_691:
     $ fade_fx("royal_room_night")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：学院はどうなってるんだろう？  [voice 11755]
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch17_s_065"
     s "What's happening to the academy?{#ch17_s_065}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：そんなこと、わたしに聞かないでよ。
+    $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch17_l_050"
     l "Don't ask me. You were with Saito the whole time. How would I know? {#ch17_l_050}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：い、いやそれは分かってるんだけどさ。
+    $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch17_s_066"
     s "N-No, I know that. I just… can't stop worrying.{#ch17_s_066}"
 
@@ -425,6 +450,7 @@ label ch17_2_scene_691:
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：そりゃ、そうだけどさ……。  [voice 6312]
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch17_l_051"
     l "Well, yes, but…{#ch17_l_051}"
     $ tndl(30)
@@ -442,17 +468,20 @@ label ch17_2_scene_692:
     $ fade_fx("royal_room_night")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：敵に捕まったりするんじゃないぞ。  [voice 11758]
+    $ show_sprites(("l 1 sad", "s 3 happy"))
     voice "ch17_s_068"
     s "Don't get captured by the enemy.{#ch17_s_068}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：な……！
+    $ show_sprites(("l 3 angry", "s 3 happy"))
     voice "ch17_l_052"
     l "Wha—! What is this familiar saying to his mistress!?{#ch17_l_052}"
     $ tndl(-40)
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：だっておまえ、魔法が使えるったって、
+    $ show_sprites(("l 3 angry", "s 3"))
     voice "ch17_s_069"
     s "Even if you can use magic, they outnumber you.{#ch17_s_069}"
 
@@ -473,11 +502,13 @@ label ch17_2_scene_693:
     $ fade_fx("royal_room_night")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：おまえ……。
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch17_s_071"
     s "You… Are you really going to use Void magic?{#ch17_s_071}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：なに言ってんのよ。
+    $ show_sprites(("l 3", "s 1 sad"))
     voice "ch17_l_053"
     l "What are you saying? Of course.{#ch17_l_053}"
 
@@ -487,6 +518,7 @@ label ch17_2_scene_693:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だよ、な。
+    $ show_sprites(("l 3", "s 3 sad"))
     voice "ch17_s_072"
     s "Right. Against the enemy fleet, my Zero Fighter alone won't be enough.{#ch17_s_072}"
 
@@ -503,6 +535,7 @@ label ch17_2_scene_694:
     $ fade_fx("royal_room_night")
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：いちいちうるさいわね。
+    $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch17_l_055"
     l "You're so annoying. I'm a noble.{#ch17_l_055}"
 
@@ -512,11 +545,13 @@ label ch17_2_scene_694:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：貴族の義務、か……。
+    $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch17_s_073"
     s "Duty of a noble, huh… But if you die, there's no honor or pride left.{#ch17_s_073}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……！  [voice 6318]
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch17_l_057"
     l "…!"
 
@@ -526,6 +561,7 @@ label ch17_2_scene_694:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：今わたしとあんたがしなくちゃならないのは、
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch17_l_058"
     l "What we have to do now is one: get back to the academy at any cost. Two: fight to defend this city.{#ch17_l_058}"
 
@@ -547,6 +583,7 @@ label ch17_2_scene_694:
     play sound sfx_0056
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：なんだよ、ちくしょう。  [voice 11766]
+    $ show_sprites(("s 1 angry",))
     voice "ch17_s_076"
     s "What the hell…{#ch17_s_076}"
 
@@ -556,11 +593,13 @@ label ch17_2_scene_694:
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：……。  [voice 11768]
+    $ show_sprites(("s 3 angry",))
     voice "ch17_s_078"
     s "…{#ch17_s_078}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ま、今はあれこれ悩んでもしょうがないか。
+    $ show_sprites(("s 3 sad",))
     voice "ch17_s_079"
     s "Well, worrying won't help. Let's sleep…{#ch17_s_079}"
 
@@ -632,6 +671,7 @@ label date_louise_ch17_3:
     # [SE       se0      play=+82]
     play sound sfx_0082
     # サイト：（こんな時間に誰だろう……）
+    $ show_sprites(("s 5 sad",))
     th "Who could it be at this hour…{#ch17.3_th_001}"
 
     # [SE       se0      play=+57]
@@ -645,12 +685,14 @@ label date_louise_ch17_3:
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # ルイズ：またお前かよって何よ。
     # わたしが来ちゃ悪いの？  [voice 4769]
+    $ show_sprites(("l 4", "s 5 sad"))
     voice "ch17.3_l_001"
     l "What do you mean, 'you again'? Is it strange for me to come?{#ch17.3_l_001}"
 
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # サイト：い、いや、そんなことないけどさ……。
     # いったいどうしたの？  [voice 8883]
+    $ show_sprites(("l 4", "s 6 sad"))
     voice "ch17.3_s_002"
     s "N-No, that's not it… What's wrong?{#ch17.3_s_002}"
 
@@ -660,6 +702,7 @@ label date_louise_ch17_3:
 
     # [SPRITE   lay5     image=+449, level=160, dir=2C]
     # サイト：は？  [voice 8884]
+    $ show_sprites(("l 4", "s 6 angry"))
     voice "ch17.3_s_003"
     s "Huh?{#ch17.3_s_003}"
 
@@ -667,23 +710,27 @@ label date_louise_ch17_3:
     # ルイズ：なんだか、眠れないの。
     # だから、こうして来てあげたのよ。
     # 使い魔だったら、それくらい分かりなさい。  [voice 4771]
+    $ show_sprites(("l 4 sad", "s 6 angry"))
     voice "ch17.3_l_003"
     l "Somehow, I just can't sleep. So I came to you. As my familiar, you should understand that much.{#ch17.3_l_003}"
 
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # サイト：いや、さっぱり分かんねーけど。  [voice 8885]
+    $ show_sprites(("l 4 sad", "s 6 sad"))
     voice "ch17.3_s_004"
     s "I don't understand at all, though.{#ch17.3_s_004}"
 
     # [SPRITE   lay1     image=+328, level=160, dir=1C]
     # ルイズ：もういい、ここで寝るから。
     # サイトは床で寝なさい！  [voice 4772]
+    $ show_sprites(("l 4 angry", "s 6 sad"))
     voice "ch17.3_l_004"
     l "Enough. I'm sleeping here. You sleep on the floor!{#ch17.3_l_004}"
 
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：お前、何言ってるんだよ！
     # だったら、頼んで俺は他の部屋に寝るって。  [voice 8886]
+    $ show_sprites(("l 4 angry", "s 5 angry"))
     voice "ch17.3_s_005"
     s "What are you saying!? Then just tell me to sleep in another room.{#ch17.3_s_005}"
 
@@ -693,6 +740,7 @@ label date_louise_ch17_3:
 
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：駄目って……。  [voice 8887]
+    $ show_sprites(("l 4 angry", "s 5 sad"))
     voice "ch17.3_s_006"
     s "No, I mean…{#ch17.3_s_006}"
 
@@ -700,6 +748,7 @@ label date_louise_ch17_3:
     # ルイズ：ご主人様の命令は絶対なの。
     # この部屋で寝なさい。
     # なんなら一緒のベッドでも許してあげる。  [voice 4774]
+    $ show_sprites(("l 4", "s 5 sad"))
     voice "ch17.3_l_006"
     l "A mistress's orders are absolute. Stay in this room. If you want, I'll even allow you into my bed.{#ch17.3_l_006}"
 
@@ -710,6 +759,7 @@ label date_louise_ch17_3:
     play sound sfx_0059
     # サイト：おいおい。
     # って、もう布団に入ってるし……。  [voice 8888]
+    $ show_sprites(("s 5 sad",))
     voice "ch17.3_s_007"
     s "Hey, wait. You're already under the covers…{#ch17.3_s_007}"
 
@@ -734,6 +784,7 @@ label date_louise_ch17_3:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：何かお話して。  [voice 4776]
+    $ show_sprites(None)
     voice "ch17.3_l_008"
     l "Tell me a story.{#ch17.3_l_008}"
 
@@ -918,6 +969,7 @@ label ch17_3_scene_1198:
     $ fade_fx("royal_room_night")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # ルイズ：すぅ……。  [voice 4787]
+    $ show_sprites(("s 5",))
     voice "ch17.3_l_019"
     l "Zzz…{#ch17.3_l_019}"
 

@@ -957,6 +957,7 @@ label ch5:
     # [BG +50 → theatre_entrance]
     $ fade_fx("theatre_entrance")
     # [lay5 +429 → s 3 sad]
+    $ show_sprites(("w 1", "s 3 sad"))
     voice "ch5_s_030"
     s "U-um… excuse me, troupe leader… That bag is very precious to her. Could you somehow return it to her?"
     # JA[11614]: あ、あの……座長さん……。 / そのバッグはとても大切なものなんです。 / なんとか返してもらえませんか？

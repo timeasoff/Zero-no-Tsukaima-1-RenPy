@@ -13,12 +13,14 @@ label ch19_2_scene_750:
     $ play_bgm("t27", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それじゃみんな、手筈は分かってるわね？  [voice 6475]
+    $ show_sprites(("l 1",))
     voice "ch19_l_214"
     l "So, everyone knows the plan, right?{#ch19_l_214}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：まずはルイズとキュルケが屋上をめざす……。
+    $ show_sprites(("l 1", "s 2"))
     voice "ch19_s_286"
     s "First, Louise and Kirche head for the rooftop… Right?{#ch19_s_286}"
 
@@ -32,6 +34,7 @@ label ch19_2_scene_750:
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：そして、わたしは例の魔法を使うわ。
+    $ show_sprites(("l 3", "s 2"))
     voice "ch19_l_216"
     l "And I'll use that spell. It should throw the enemies in the academy into confusion.{#ch19_l_216}"
 
@@ -42,21 +45,25 @@ label ch19_2_scene_750:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：ねぇ、例の魔法って何？  [voice 3342]
+    $ show_sprites(("l 3", "k 4 sad"))
     voice "ch19_k_049"
     k "Hey, what is that spell?{#ch19_k_049}"
 
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # ルイズ：秘密よ。  [voice 6479]
+    $ show_sprites(("l 3 happy", "k 4 sad"))
     voice "ch19_l_218"
     l "It's a secret.{#ch19_l_218}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：何それ？  [voice 3343]
+    $ show_sprites(("l 3 happy", "k 1 sad"))
     voice "ch19_k_050"
     k "What kind of secret?{#ch19_k_050}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：当然でしょ。
+    $ show_sprites(("l 1", "k 1 sad"))
     voice "ch19_l_219"
     l "Obviously. To deceive the enemy, you first deceive your allies. Anyone could be listening.{#ch19_l_219}"
 
@@ -73,6 +80,7 @@ label ch19_2_scene_750:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # タバサ：責任重大。  [voice 15611]
+    $ show_sprites(("t 1", "s 2"))
     voice "ch19_t_034"
     t "Heavy responsibility.{#ch19_t_034}"
 
@@ -103,6 +111,7 @@ label ch19_2_scene_751:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # ルイズ：あ、あの……。
+    $ show_sprites(("l 1 sad", "s 2"))
     voice "ch19_l_222"
     l "U-Um… Wait, Saito.{#ch19_l_222}"
 
@@ -116,11 +125,13 @@ label ch19_2_scene_751:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：へ？  [voice 11958]
+    $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch19_s_290"
     s "Huh?{#ch19_s_290}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：わ、わたしとキュルケは屋上まで
+    $ show_sprites(("l 3 shy", "s 2 sad"))
     voice "ch19_l_224"
     l "W-We only have to reach the rooftop…{#ch19_l_224}"
 
@@ -130,6 +141,7 @@ label ch19_2_scene_751:
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：あんたとタバサは、レコン・キスタの兵士や
+    $ show_sprites(("l 1 shy", "s 2 sad"))
     voice "ch19_l_226"
     l "But you and Tabitha have to fight Reconquista's soldiers and Weatherly, don't you?{#ch19_l_226}"
 
@@ -155,16 +167,19 @@ label ch19_2_scene_752:
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # サイト：心配すんな。
+    $ show_sprites(("l 1 shy", "s 4 happy"))
     voice "ch19_s_291"
     s "Don't worry. Leave it to me.{#ch19_s_291}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：カッコつけてて、やられるんじゃないわよ。
+    $ show_sprites(("l 1", "s 4 happy"))
     voice "ch19_l_228"
     l "Don't act cool and get yourself hurt. You're always missing the important point…{#ch19_l_228}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：ホント心配。  [voice 6490]
+    $ show_sprites(("l 1 shy", "s 4 happy"))
     voice "ch19_l_229"
     l "I really am worried.{#ch19_l_229}"
 
@@ -181,22 +196,26 @@ label ch19_2_scene_753:
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：なんだよ、俺ってそんなに信用されてないのか？
+    $ show_sprites(("l 1 shy", "s 4 angry"))
     voice "ch19_s_292"
     s "What's that? Don't you trust me? That hurts a little.{#ch19_s_292}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：ち、違うっ……。
+    $ show_sprites(("l 3 sad", "s 4 angry"))
     voice "ch19_l_230"
     l "N-No, that's not it… It's not that I don't trust you, I just… {#ch19_l_230}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # キュルケ：あらルイズ、もしかしてダーリンのことが
+    $ show_sprites(("l 3 sad", "k 4 shy"))
     voice "ch19_k_051"
     k "Oh, Louise. Are you worried about darling?{#ch19_k_051}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：な、なによ……。
+    $ show_sprites(("l 3 shy", "k 4 shy"))
     voice "ch19_l_231"
     l "W-What… It's not as if worrying about your own familiar is a sin, is it?{#ch19_l_231}"
 
@@ -214,28 +233,33 @@ label ch19_2_scene_754:
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：なに言ってんだよルイズ。
+    $ show_sprites(("l 1 shy", "s 2 angry"))
     voice "ch19_s_293"
     s "What are you talking about, Louise? I'm more worried about you.{#ch19_s_293}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：ご、ご、ご主人様に向かって、
+    $ show_sprites(("l 3 shy", "s 2 angry"))
     voice "ch19_l_232"
     l "Wh-What are you saying to your mistress, you familiar!{#ch19_l_232}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # キュルケ：あらルイズ、ダーリンに心配されて
+    $ show_sprites(("l 3 shy", "k 4 shy"))
     voice "ch19_k_052"
     k "Oh, Louise. Are you a little happy that darling is worrying about you?{#ch19_k_052}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：動揺。  [voice 15613]
+    $ show_sprites(("l 3 shy", "t 4"))
     voice "ch19_t_036"
     t "Agitation.{#ch19_t_036}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：ち、違うわよ！
+    $ show_sprites(("l 1 shy", "t 4"))
     voice "ch19_l_233"
     l "N-No I'm not! Just because mistress showed a little concern for her familiar doesn't mean I'm pleased!{#ch19_l_233}"
 
@@ -253,16 +277,19 @@ label ch19_2_scene_755:
     $ fade_fx("hallway_down")
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # サイト：大丈夫だよ。
+    $ show_sprites(("l 1 shy", "s 4 happy"))
     voice "ch19_s_294"
     s "It'll be fine. I'm sure we'll manage somehow.{#ch19_s_294}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：どうしてそう適当なのよ、あんたは。
+    $ show_sprites(("l 3 sad", "s 4 happy"))
     voice "ch19_l_234"
     l "Why are you so casual about it? You're always like this…{#ch19_l_234}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：そもそも俺って伝説の使い魔ガンダールヴ
+    $ show_sprites(("l 3 sad", "s 2"))
     voice "ch19_s_295"
     s "After all, I'm the legendary familiar Gandalfr, right?{#ch19_s_295}"
 
@@ -274,22 +301,26 @@ label ch19_2_scene_755:
     # [SPRITE   lay1     level=156]
     # [SPRITE   lay5     level=157]
     # デルフリンガー：おいおい、うれしいこと言ってくれる
+    $ show_sprites(("l 3 sad", "d 1 happy", "s 2"))
     voice "ch19_d_032"
     d "Hey now, that's nice to hear. I'll be fired up today, you bet.{#ch19_d_032}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：今日はって、いつも張り切ってくれよ……。  [voice 11965]
+    $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch19_s_297"
     s "Today—come on, be fired up every day…{#ch19_s_297}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：なによ、なによ。
+    $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch19_l_235"
     l "What is it? You think you can do everything on your own?{#ch19_l_235}"
 
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：ル、ルイズ？  [voice 11966]
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch19_s_298"
     s "L-Louise?{#ch19_s_298}"
 
@@ -299,6 +330,7 @@ label ch19_2_scene_755:
 
     # [SPRITE   lay1     image=+310, level=156, dir=1A]
     # ルイズ：ほんと、バカなんだから！  [voice 6498]
+    $ show_sprites(("l 1 shy", "s 2 sad"))
     voice "ch19_l_237"
     l "Honestly, you're such an idiot!{#ch19_l_237}"
 
@@ -319,6 +351,7 @@ label ch19_2_scene_756:
     $ fade_fx("hallway_down")
     # [SPRITE   lay1     image=+343, level=156, dir=2A]
     # ルイズ：あんたなんか、あんたなんかっ……。  [voice 6499]
+    $ show_sprites(("l 3 shy", "s 2 sad"))
     voice "ch19_l_238"
     l "You, you…!{#ch19_l_238}"
 
@@ -381,6 +414,7 @@ label ch19_2_scene_756:
     # [LAYER    lay0     image=+629, level=155, dir=2A]
     # [SPRITE   lay6     image=+717, level=154, dir=2A]
     # タバサ：契約。  [voice 15614]
+    $ show_sprites(("t 4 shy", "k 4 shy"))
     voice "ch19_t_038"
     t "Contract.{#ch19_t_038}"
 
@@ -391,6 +425,7 @@ label ch19_2_scene_756:
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+343, level=156, dir=2A]
     # ルイズ：召喚の契約じゃないわよ。
+    $ show_sprites(("l 3 shy", "k 4 shy"))
     voice "ch19_l_244"
     l "Not a summoning contract. It's a contract that you'll come back properly!{#ch19_l_244}"
 
@@ -401,6 +436,7 @@ label ch19_2_scene_756:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+442, level=157, dir=2B]
     # サイト：……。  [voice 11969]
+    $ show_sprites(("l 3 shy", "s 4 shy"))
     voice "ch19_s_303"
     s "…{#ch19_s_303}"
 
@@ -410,6 +446,7 @@ label ch19_2_scene_756:
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：サイト、顔が真っ赤。  [voice 15615]
+    $ show_sprites(("t 1", "s 4 shy"))
     voice "ch19_t_039"
     t "Saito, your face is bright red.{#ch19_t_039}"
 
@@ -417,24 +454,28 @@ label ch19_2_scene_756:
     # [LAYER    lay0     level=155]
     # [SPRITE   lay19    image=+948, level=153, dir=1A]
     # デルフリンガー：おぅおぅ、若いねぇ相棒。
+    $ show_sprites(("t 1", "d 1 shy", "s 4 shy"))
     voice "ch19_d_033"
     d "Ooh, you're young, partner. But the rest comes after the operation.{#ch19_d_033}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：あ、あぁ。
+    $ show_sprites(("t 1", "s 2 sad"))
     voice "ch19_s_305"
     s "A-Ah. I know.{#ch19_s_305}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+335, level=156, dir=2A]
     # ルイズ：い、行くわよ、キュルケ。  [voice 6506]
+    $ show_sprites(("l 3", "s 2 sad"))
     voice "ch19_l_245"
     l "L-Let's go, Kirche.{#ch19_l_245}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=154, dir=1A]
     # キュルケ：はいはい。
+    $ show_sprites(("l 3", "k 1"))
     voice "ch19_k_056"
     k "Yes, yes. See you later, darling, Tabitha.{#ch19_k_056}"
 
@@ -458,6 +499,7 @@ label ch19_2_scene_757:
     $ fade_fx("hallway_down")
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # ルイズ：あんたは生意気でご主人様の言うことを
+    $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch19_l_246"
     l "You're a cocky familiar who doesn't listen to your mistress!{#ch19_l_246}"
 
@@ -467,27 +509,32 @@ label ch19_2_scene_757:
 
     # [SPRITE   lay1     image=+310, level=156, dir=1A]
     # ルイズ：だからそれまで、やられんじゃないわよ！  [voice 6509]
+    $ show_sprites(("l 1 shy", "s 2 sad"))
     voice "ch19_l_248"
     l "So until then, don't get yourself hurt!{#ch19_l_248}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：いい？
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch19_l_249"
     l "Got it? If you break even one of my orders, it's punishment!{#ch19_l_249}"
 
     # [SPRITE   lay5     image=+438, level=157, dir=2B]
     # サイト：お、おぅ……。
+    $ show_sprites(("l 1 angry", "s 4 angry"))
     voice "ch19_s_306"
     s "O-Oh… Got it.{#ch19_s_306}"
 
     # [SPRITE   lay1     image=+335, level=156, dir=2A]
     # ルイズ：分かればいいのよ。
+    $ show_sprites(("l 3", "s 4 angry"))
     voice "ch19_l_250"
     l "As long as you understand. Don't ever forget those words. Let's go, Kirche.{#ch19_l_250}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+715, level=154, dir=2A]
     # キュルケ：はいはい。
+    $ show_sprites(("l 3", "k 4 sad"))
     voice "ch19_k_057"
     k "Yes, yes. Well… thanks for the meal.{#ch19_k_057}"
 
@@ -496,6 +543,7 @@ label ch19_2_scene_757:
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # タバサ：サイト、わたし達も。  [voice 15616]
+    $ show_sprites(("t 1", "s 2"))
     voice "ch19_t_040"
     t "Saito, let's go too.{#ch19_t_040}"
 
@@ -506,6 +554,7 @@ label ch19_2_scene_757:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=154, dir=1A]
     # キュルケ：それじゃね、タバサ。  [voice 3351]
+    $ show_sprites(("t 1", "k 1"))
     voice "ch19_k_058"
     k "See you, Tabitha.{#ch19_k_058}"
 
@@ -544,6 +593,7 @@ label ch19_2_scene_759:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # タバサ：こっち。  [voice 15618]
+    $ show_sprites(("t 1", "s 2"))
     voice "ch19_t_042"
     t "This way.{#ch19_t_042}"
 
@@ -567,6 +617,7 @@ label ch19_2_scene_759:
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
     # キュルケ：ねぇルイズ？  [voice 3352]
+    $ show_sprites(("l 1", "k 1"))
     voice "ch19_k_059"
     k "Hey, Louise?{#ch19_k_059}"
 
@@ -599,16 +650,19 @@ label ch19_2_scene_760:
     $ fade_fx("hallway_down")
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # キュルケ：とぼけないで。
+    $ show_sprites(("l 1", "k 4 shy"))
     voice "ch19_k_061"
     k "Don't play dumb. You kissed Saito, didn't you?{#ch19_k_061}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：うぐ。  [voice 6514]
+    $ show_sprites(("l 3 sad", "k 4 shy"))
     voice "ch19_l_253"
     l "Ugh.{#ch19_l_253}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：まさか貴族の、しかもヴァリエールの
+    $ show_sprites(("l 3 sad", "k 1 happy"))
     voice "ch19_k_062"
     k "I can't believe a noble—and the daughter of a Valliere, no less—doing that to a commoner…{#ch19_k_062}"
 
@@ -618,26 +672,31 @@ label ch19_2_scene_760:
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そ、そんなこと、あんたには関係ないでしょう！  [voice 6515]
+    $ show_sprites(("l 3 shy", "k 1 happy"))
     voice "ch19_l_254"
     l "T-That's none of your business!{#ch19_l_254}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：関係あるのよねぇ。
+    $ show_sprites(("l 3 shy", "k 1"))
     voice "ch19_k_064"
     k "It does concern me. Saito is my darling, after all.{#ch19_k_064}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：か、勝手に決めないでよっ！  [voice 6516]
+    $ show_sprites(("l 1 shy", "k 1"))
     voice "ch19_l_255"
     l "D-Don't decide that on your own!{#ch19_l_255}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：んー、でもあなたが本気っていうなら、
+    $ show_sprites(("l 1 shy", "k 4"))
     voice "ch19_k_065"
     k "Mm, but if you're serious, I'll have to rethink my position too… So, are you serious?{#ch19_k_065}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：あぁもう、うるさいうるさいっ！  [voice 6517]
+    $ show_sprites(("l 3 shy", "k 4"))
     voice "ch19_l_256"
     l "Oh, shut up, shut up!{#ch19_l_256}"
 
@@ -654,11 +713,13 @@ label ch19_2_scene_761:
     $ fade_fx("hallway_down")
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：あら、あたしはばっちり聞いてたわよ。
+    $ show_sprites(("l 1", "k 4 happy"))
     voice "ch19_k_066"
     k "Oh, I heard you perfectly. You declared you'd re-educate darling.{#ch19_k_066}"
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：ダーリンも哀れよねぇ、ルイズみたいな
+    $ show_sprites(("l 1", "k 4 sad"))
     voice "ch19_k_067"
     k "Poor darling, stuck with a brutal mistress like Louise.{#ch19_k_067}"
 
@@ -668,26 +729,31 @@ label ch19_2_scene_761:
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：あぁ、かわいそうなダーリン……。  [voice 3362]
+    $ show_sprites(("l 1", "k 1 sad"))
     voice "ch19_k_069"
     k "Ah, poor darling…{#ch19_k_069}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：な、なによ……。
+    $ show_sprites(("l 3 angry", "k 1 sad"))
     voice "ch19_l_257"
     l "What… Saito is my familiar; I can do whatever I want with him!{#ch19_l_257}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ま、いいけどね。  [voice 3363]
+    $ show_sprites(("l 3 angry", "k 1"))
     voice "ch19_k_070"
     k "Well, fine.{#ch19_k_070}"
 
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # キュルケ：あなたがダーリンを虐待すればするほど、
+    $ show_sprites(("l 3 angry", "k 1 shy"))
     voice "ch19_k_071"
     k "The more you mistreat darling, the more likely he'll become only mine.{#ch19_k_071}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：な、なっ……！
+    $ show_sprites(("l 1 angry", "k 1 shy"))
     voice "ch19_l_258"
     l "W-What!? You're a noble, flirting with a commoner—aren't you ashamed?{#ch19_l_258}"
 
@@ -698,6 +764,7 @@ label ch19_2_scene_761:
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そ、そんなのだめ！
+    $ show_sprites(("l 3 shy", "k 1 shy"))
     voice "ch19_l_259"
     l "T-That's no good! Saito is only my familiar; you can't take him!{#ch19_l_259}"
 
@@ -726,21 +793,25 @@ label ch19_2_scene_762:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：あーあー。
+    $ show_sprites(("l 1 sad", "k 4 sad"))
     voice "ch19_k_073"
     k "Oh dear. You made such a fuss that the enemy gathered.{#ch19_k_073}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：な、なに言ってるのよ！
+    $ show_sprites(("l 3 shy", "k 4 sad"))
     voice "ch19_l_260"
     l "What are you talking about! It's because Kirche said something strange!{#ch19_l_260}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：もういい！
+    $ show_sprites(("l 3 angry", "k 4 sad"))
     voice "ch19_l_261"
     l "Enough! Everyone, finish them off!{#ch19_l_261}"
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：おお、怖い怖い。  [voice 3367]
+    $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch19_k_074"
     k "Ooh, scary, scary.{#ch19_k_074}"
 
@@ -763,6 +834,7 @@ label ch19_2_scene_763:
     # [BGM      bgm      play=+25]
     $ play_bgm("t24", fadein=1.0)
     # ルイズ：なんとか、やっつけたわね。  [voice 6523]
+    $ show_sprites(("l 3 angry", "k 1 angry"))
     voice "ch19_l_262"
     l "We managed to beat them, didn't we.{#ch19_l_262}"
 
@@ -816,6 +888,7 @@ label ch19_2_scene_763:
     # [LAYER    lay0     image=+623, level=160, dir=2A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # タバサ：成功みたい。  [voice 15619]
+    $ show_sprites(("t 4 happy", "s 2 sad"))
     voice "ch19_t_043"
     t "Looks like it worked.{#ch19_t_043}"
 
@@ -830,6 +903,7 @@ label ch19_2_scene_763:
     $ dissolve_fx("l_cast_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（その時俺は、我が目を疑った。
+    $ show_sprites(None)
     th "At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.{#ch19_s_311}"
 
     # サイト：（ルイズの虚無の魔法は、見事に成功したのだ）
@@ -861,6 +935,7 @@ label ch19_2_scene_763:
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # ウェザリー：な……なんだ、あの大艦隊は！
+    $ show_sprites(("w 1 angry", "ak 1 angry"))
     voice "ch19_w_001"
     w "Wh-What is that huge fleet! Where did so many…{#ch19_w_001}"
 
@@ -889,6 +964,7 @@ label ch19_2_scene_763:
     # [LAYER    lay0     image=+658, level=160, dir=3A]
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # ウェザリー：お、おまえ達はっ……！  [voice 16026]
+    $ show_sprites(("t 7 angry", "s 8 angry"))
     voice "ch19_w_004"
     w "Y-You people…!{#ch19_w_004}"
 

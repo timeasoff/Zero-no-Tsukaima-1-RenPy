@@ -62,6 +62,7 @@ label yard_ch2_4:
             voice "ch2.5_s_056"
             s "I'd worry about anyone."
 
+            $ show_sprites(("k 1", "s 2"))
             voice "ch2.5_k_005"
             k "Oh my, what a shame. I'd just hoped you'd worry about me alone…"
 

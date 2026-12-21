@@ -13,12 +13,14 @@ label ch15_4_scene_654:
     $ play_bgm("t23", fadein=1.0)
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：さあ、行きましょう！
+    $ show_sprites(("l 3 angry",))
     voice "ch15_l_084"
     l "Come on, let's go! The castle's high ground is our goal!{#ch15_l_084}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：行くぜデルフリンガー！  [voice 13119]
+    $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch15_s_105"
     s "Let's go, Derflinger!{#ch15_s_105}"
 
@@ -26,6 +28,7 @@ label ch15_4_scene_654:
     # [SPRITE   lay5     level=154]
     # [SPRITE   lay1     level=153]
     # デルフリンガー：おうよ、相棒。  [voice 1366]
+    $ show_sprites(("l 3 angry", "d 1 happy", "s 2 angry"))
     voice "ch15_d_005"
     d "Right you are, partner.{#ch15_d_005}"
 
@@ -35,6 +38,7 @@ label ch15_4_scene_654:
     # [SPRITE   lay6     image=+680, level=151, dir=1A]
     # [LAYER    lay0     image=+588, level=152, dir=1A]
     # キュルケ：そっちは任せたわよ、ダーリン！  [voice 3805]
+    $ show_sprites(("k 1 angry", "t 1"))
     voice "ch15_k_043"
     k "Leave that side to me, darling!{#ch15_k_043}"
 
@@ -44,6 +48,7 @@ label ch15_4_scene_654:
 
     # [LAYER    lay0     image=+621, level=152, dir=2A]
     # タバサ：あ、そこ敵が。  [voice 15798]
+    $ show_sprites(("k 1 angry", "t 4"))
     voice "ch15_t_007"
     t "Ah, enemies there.{#ch15_t_007}"
 
@@ -51,11 +56,13 @@ label ch15_4_scene_654:
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=153, dir=1A]
     # ルイズ：（まさか王宮が戦場になるなんて……）  [voice 7133]
+    $ show_sprites(("l 1",))
     voice "ch15_l_085"
     th "That the palace would become a battlefield…{#ch15_l_085}"
 
     # [SPRITE   lay1     image=+335, level=153, dir=2A]
     # ルイズ：（……頼んだわよ、みんな）  [voice 7134]
+    $ show_sprites(("l 3",))
     voice "ch15_l_086"
     th "I'm counting on you, everyone…{#ch15_l_086}"
 
@@ -66,29 +73,34 @@ label ch15_4_scene_654:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay4     image=+561, level=149, dir=1A]
     # ギーシュ：ひ、ひいぃーーっ！  [voice 1537]
+    $ show_sprites(("g 1 sad",))
     voice "ch15_g_002"
     g "E-Eek!{#ch15_g_002}"
 
     # [SPRITE   lay4     x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=154, dir=1B]
     # サイト：腰を抜かして立ち止まるんじゃない！
+    $ show_sprites(("g 1 sad", "s 2 angry"))
     voice "ch15_s_106"
     s "Don't freeze up and stop! If you don't want to die, run, Guiche!{#ch15_s_106}"
 
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+302, level=153, dir=1A]
     # ルイズ：頂上はもうすぐのはずだけど……。  [voice 7135]
+    $ show_sprites(("l 1", "s 2 angry"))
     voice "ch15_l_087"
     l "The summit should be close now…{#ch15_l_087}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+713, level=151, dir=2A]
     # キュルケ：ダーリン、危ないっ！  [voice 3806]
+    $ show_sprites(("k 4 angry", "s 2 angry"))
     voice "ch15_k_044"
     k "Darling, look out!"
 
     # [SPRITE   lay5     image=+438, level=154, dir=2B]
     # サイト：おわっ！  [voice 13121]
+    $ show_sprites(("k 4 angry", "s 4 angry"))
     voice "ch15_s_107"
     s "Whoa!{#ch15_s_107}"
 
@@ -209,6 +221,7 @@ label ch15_4_scene_654:
     play sound sfx_0065
     # [SPRITE   lay5     image=+472, level=134, dir=3B]
     # サイト：いくぜ！
+    $ show_sprites(("s 8 angry",))
     voice "ch15_s_109"
     s "Here I go! I won't let them interfere with Louise!{#ch15_s_109}"
 
@@ -229,6 +242,7 @@ label ch15_4_scene_655:
     $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：これまでだ、ウェザリー！
+    $ show_sprites(("s 2 angry",))
     voice "ch15_s_110"
     s "This is the end, Weatherly! Akina!{#ch15_s_110}"
 
@@ -236,6 +250,7 @@ label ch15_4_scene_655:
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # アキナ：ちくしょう！  [voice 190]
+    $ show_sprites(("ak 1 angry", "w 1 angry"))
     voice "ch15_ak_027"
     ak "Damn!{#ch15_ak_027}"
 
@@ -250,6 +265,7 @@ label ch15_4_scene_655:
     $ dissolve_fx("l_cast", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：さあ、虚無の魔法を、
+    $ show_sprites(None)
     voice "ch15_l_088"
     l "Now, feast your eyes on the magic of Void!{#ch15_l_088}"
 
@@ -306,17 +322,20 @@ label ch15_4_scene_655:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
     # ウェザリー：見事だった。
+    $ show_sprites(("w 1 sad",))
     voice "ch15_w_012"
     w "Well done. Now, bring down the curtain on this farce!{#ch15_w_012}"
 
     # [SPRITE   lay20    hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（どういうことだ？）
+    $ show_sprites(("s 2 sad",))
     th "What does she mean?{#ch15_s_113}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # デルフリンガー：（……自分を斬れっていってるんだよ）  [voice 1367]
+    $ show_sprites(("d 1", "s 2 sad"))
     voice "ch15_d_006"
     th "She's telling you to cut her down, partner.{#ch15_d_006}"
 
@@ -338,22 +357,26 @@ label ch15_4_scene_656:
     $ fade_fx("tower")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：……き、斬れって？  [voice 13126]
+    $ show_sprites(("d 1", "s 4 sad"))
     voice "ch15_s_114"
     s "…C-Cut her down?{#ch15_s_114}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：何を迷ってる？
+    $ show_sprites(("w 1 angry", "s 4 sad"))
     voice "ch15_w_013"
     w "Why hesitate? Or do you want me to throw myself from the tower like in that play?{#ch15_w_013}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：くっ……。
+    $ show_sprites(("w 1 angry", "s 2 angry"))
     voice "ch15_s_115"
     s "Tch… No. I can't let her die.{#ch15_s_115}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（お、女の子を斬れるわけねえだろう！）
+    $ show_sprites(("w 1 angry", "s 2 sad"))
     th "There's no way I could cut down a girl!{#ch15_s_116}"
 
     # → next scene 659
@@ -369,12 +392,14 @@ label ch15_4_scene_657:
     $ fade_fx("tower")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：それは無責任なんじゃないか？  [voice 13128]
+    $ show_sprites(("d 1", "s 2 angry"))
     voice "ch15_s_117"
     s "That's irresponsible, isn't it?{#ch15_s_117}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：何？  [voice 16070]
+    $ show_sprites(("w 1 angry", "s 2 angry"))
     voice "ch15_w_014"
     w "What?{#ch15_w_014}"
 
@@ -395,12 +420,14 @@ label ch15_4_scene_658:
     $ fade_fx("tower")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ダメだ。
+    $ show_sprites(("d 1", "s 2 angry"))
     voice "ch15_s_119"
     s "No. I can't let her die.{#ch15_s_119}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：そうね。
+    $ show_sprites(("k 1", "s 2 angry"))
     voice "ch15_k_049"
     k "Right. We still have use for Weatherly.{#ch15_k_049}"
 
@@ -420,23 +447,27 @@ label ch15_4_scene_659:
     # [SPRITE   lay6     x=304, y=416]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ハルナの暗示を解いてもらわないといけないし。
+    $ show_sprites(("l 1",))
     voice "ch15_l_090"
     l "We need her to lift Haruna's suggestion. And to answer for what she's done.{#ch15_l_090}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
     # ウェザリー：なるほど。
+    $ show_sprites(("l 1", "w 1 sad"))
     voice "ch15_w_015"
     w "I see. Very well, I surrender.{#ch15_w_015}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：アキナも、それでいいね？  [voice 16072]
+    $ show_sprites(("l 1", "w 1"))
     voice "ch15_w_016"
     w "Akina, that's fine with you too?{#ch15_w_016}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：あたしは、ウェザリー様に従います……。  [voice 193]
+    $ show_sprites(("ak 1 sad", "w 1"))
     voice "ch15_ak_030"
     ak "I will obey Weatherly-sama…{#ch15_ak_030}"
 
@@ -444,49 +475,58 @@ label ch15_4_scene_659:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：それじゃあ、あたし、兵士を呼んでくるわ。
+    $ show_sprites(("k 1",))
     voice "ch15_k_050"
     k "Then I'll go fetch a soldier. We need them taken into custody.{#ch15_k_050}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：ああ、頼むよ。  [voice 13131]
+    $ show_sprites(("k 1", "s 2"))
     voice "ch15_s_120"
     s "Ah, please do.{#ch15_s_120}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     x=64, y=0]
     # サイト：市街の戦いもほとんど終わったみたいだな。  [voice 13132]
+    $ show_sprites(("s 2",))
     voice "ch15_s_121"
     s "Looks like the fighting in the city is mostly over.{#ch15_s_121}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：良かった。
+    $ show_sprites(("l 1 sad", "s 2"))
     voice "ch15_l_091"
     l "Good. Phew… I'm exhausted. At my limit…{#ch15_l_091}"
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：しかし、幻を作り出すなんてな。
+    $ show_sprites(("l 1 sad", "s 4"))
     voice "ch15_s_122"
     s "Still, creating an illusion… There really is such magic.{#ch15_s_122}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：ん……。
+    $ show_sprites(("l 3 sad", "s 4"))
     voice "ch15_l_092"
     l "Mm… Even if they're enemies, it's better not to hurt anyone. That's why I chose that spell.{#ch15_l_092}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：うん。
+    $ show_sprites(("l 3 sad", "s 2"))
     voice "ch15_s_123"
     s "Yeah. You're right.{#ch15_s_123}"
 
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # サイト：とにかく、今は休みな。
+    $ show_sprites(("l 3 sad", "s 2 happy"))
     voice "ch15_s_124"
     s "Anyway, get some rest. Good work, Louise.{#ch15_s_124}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：うん……。  [voice 7141]
+    $ show_sprites(("l 1 sad", "s 2 happy"))
     voice "ch15_l_093"
     l "Mm…{#ch15_l_093}"
 

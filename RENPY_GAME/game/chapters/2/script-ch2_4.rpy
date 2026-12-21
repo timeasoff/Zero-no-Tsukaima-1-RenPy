@@ -375,11 +375,11 @@ label ch2_4_dinner:
     l "That's…"
 
     play sound open_door
-    $ show_sprites(("si 1", "s 1 happy"))
+    $ show_sprites("si 1")
     voice "ch2.4_si_008"
     si "I brought your dinner. The soup is a little lukewarm, though…"
 
-    $ show_sprites(("l 1", "s 1 happy"))
+    $ show_sprites(("si 1", "s 1 happy"))
     voice "ch2.4_s_032"
     s "Ah, Siesta, thank you."
 
@@ -451,7 +451,7 @@ label ch2_4_dinner:
     voice "ch2.4_s_037"
     s "But you're always perfectly fine, aren't you?"
 
-    $ show_sprites(("si 4 sad", "s 1 sad"))
+    $ show_sprites("si 4 sad")
     voice "ch2.4_si_012"
     si "Um, I don't think that's really the issue…"
 
@@ -462,10 +462,11 @@ label ch2_4_dinner:
     menu:
         "Do you want dinner too?{#ch2.4_m110a}":
             # ==== SCENE 111 ====
-            $ show_sprites(("l 3 angry", "s 1"))
+            $ show_sprites("s 1")
             voice "ch2.4_s_039"
             s "Do you want dinner too?{#ch2.4_s_039}"
 
+            $ show_sprites(("l 3 angry", "s 1"))
             voice "ch2.4_l_030"
             l "Hah!? Why would it come to that!?"
 
@@ -505,10 +506,11 @@ label ch2_4_dinner:
 
         "Do you want me to say 'ahh' for you too?{#ch2.4_m110b}":
             # ==== SCENE 112 ====
-            $ show_sprites(("l 1 shy", "s 3 happy"))
+            $ show_sprites("s 3 happy")
             voice "ch2.4_s_045"
             s "Do you want me to say 'ahh' for you too?{#ch2.4_s_045}"
 
+            $ show_sprites(("l 1 shy", "s 3 happy"))
             voice "ch2.4_l_035"
             l "Hah!? Wh-wh-why would it come to that!?"
 
@@ -534,10 +536,11 @@ label ch2_4_dinner:
 
         "Do you want to be laid up in bed too?{#ch2.4_m110c}":
             # ==== SCENE 113 ====
-            $ show_sprites(("l 1 angry", "s 3 sad"))
+            $ show_sprites("s 3 sad")
             voice "ch2.4_s_048"
             s "Do you want to be laid up in bed too?{#ch2.4_s_048}"
 
+            $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch2.4_l_038"
             l "Hah!? Why would it come to that!?{#ch2.4_l_038}"
 
@@ -563,7 +566,7 @@ label ch2_4_dinner:
 
 label ch2_4_after:
     # ==== SCENE 114 ====
-    $ show_sprites(("l 1 sad", "s 3"))
+    $ show_sprites(("l 1", "s 3"))
     voice "ch2.4_s_050"
     s "There's no weird meaning behind it, okay? Haruna is sick, so looking after her is only normal, right?"
 

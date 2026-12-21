@@ -13,6 +13,7 @@ label ch25_3_scene_933:
     $ play_bgm("t30", fadein=1.0)
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：サイト。
+    $ show_sprites(("l 1 sad",))
     voice "ch25_l_043"
     l "Saito. You certainly had your fun today, didn't you?{#ch25_l_043}"
 
@@ -23,6 +24,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+506, level=160, dir=1B]
     # シエスタ：知りません……。  [voice 15041]
+    $ show_sprites(("si 2 sad",))
     voice "ch25_si_008"
     si "I don't know…{#ch25_si_008}"
 
@@ -33,33 +35,39 @@ label ch25_3_scene_933:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay7     image=+968, level=160, dir=1B]
     # ハルナ：今日の平賀くんって、最低……。  [voice 2436]
+    $ show_sprites(("ha 2 sad",))
     voice "ch25_ha_008"
     ha "Hiraga-kun today was the worst…{#ch25_ha_008}"
 
     # [SPRITE   lay7     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だから、なんで春奈まで不機嫌なんだよ？  [voice 12496]
+    $ show_sprites(("ha 2 sad", "s 3 sad"))
     voice "ch25_s_116"
     s "So why are you sulking too, Haruna?{#ch25_s_116}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：大丈夫。
+    $ show_sprites(("k 1 happy", "s 3 sad"))
     voice "ch25_k_026"
     k "It's fine. I'm not in a bad mood, darling.{#ch25_k_026}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：キュルケ！  [voice 12497]
+    $ show_sprites(("k 1 happy", "s 3 happy"))
     voice "ch25_s_117"
     s "Kirche!{#ch25_s_117}"
 
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # キュルケ：だって、好きな男がモテてるのを見てると、
+    $ show_sprites(("k 1 shy", "s 3 happy"))
     voice "ch25_k_027"
     k "Well, when you watch the man you like being popular, it makes you proud—or makes you burn with jealousy.{#ch25_k_027}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：んー？
+    $ show_sprites(("k 1 shy", "s 3 sad"))
     voice "ch25_s_118"
     s "Hmm? Am I really that popular, according to you?{#ch25_s_118}"
 
@@ -67,24 +75,28 @@ label ch25_3_scene_933:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
     # ルイズ：……なっ！？  [voice 6810]
+    $ show_sprites(("l 1 angry",))
     voice "ch25_l_044"
     l "…!?{#ch25_l_044}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+505, level=140, dir=1B]
     # シエスタ：あのですね……。  [voice 15042]
+    $ show_sprites(("si 2 angry",))
     voice "ch25_si_009"
     si "You see…{#ch25_si_009}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay7     image=+967, level=140, dir=1B]
     # ハルナ：……平賀くん。  [voice 2437]
+    $ show_sprites(("ha 2 angry",))
     voice "ch25_ha_009"
     ha "…Hiraga-kun.{#ch25_ha_009}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……い、いや。
+    $ show_sprites(("s 3 sad",))
     voice "ch25_s_119"
     s "…N-No. More importantly, let's eat, eat…{#ch25_s_119}"
 
@@ -167,6 +179,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # ハルナ：あれ？
+    $ show_sprites(("l 1", "ha 2"))
     voice "ch25_ha_011"
     ha "Oh? It looks like Tabitha-san dropped something.{#ch25_ha_011}"
 
@@ -178,23 +191,27 @@ label ch25_3_scene_933:
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ふう、タバサ、よっぽど疲れたみたい。
+    $ show_sprites(("k 1",))
     voice "ch25_k_033"
     k "Phew, Tabitha must be exhausted. She's sleeping soundly. Wait—what's with all of you?{#ch25_k_033}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：こ、これ、タバサの手紙……だよな？  [voice 12502]
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch25_s_122"
     s "T-This is Tabitha's letter… right?{#ch25_s_122}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：あら、落としちゃったの？
+    $ show_sprites(("k 1 happy", "s 3 sad"))
     voice "ch25_k_034"
     k "Oh, she dropped it? What a careless girl.{#ch25_k_034}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+506, level=160, dir=1B]
     # シエスタ：ど、どうしましょう？
+    $ show_sprites(("k 1 happy", "si 2 sad"))
     voice "ch25_si_011"
     si "W-What should we do? Maybe we should return it right away…{#ch25_si_011}"
 
@@ -204,28 +221,33 @@ label ch25_3_scene_933:
 
     # [SPRITE   lay2     image=+504, level=160, dir=1B]
     # シエスタ：ええ！？  [voice 15045]
+    $ show_sprites(("k 1 happy", "si 2 angry"))
     voice "ch25_si_012"
     si "Eh!?{#ch25_si_012}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：タバサって、絶対に自分から人に頼ろうと
+    $ show_sprites(("k 1", "si 2 angry"))
     voice "ch25_k_036"
     k "Tabitha never asks anyone for help, does she? So we have to help her, right?{#ch25_k_036}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：だから、黙って手紙を見るの？  [voice 6812]
+    $ show_sprites(("k 1", "l 1 sad"))
     voice "ch25_l_046"
     l "So you want to look at the letter without telling her?{#ch25_l_046}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：あら、いや？
+    $ show_sprites(("k 1 happy", "l 1 sad"))
     voice "ch25_k_037"
     k "Oh, not interested? Then I'll take a peek by myself.{#ch25_k_037}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：しょうがないな。
+    $ show_sprites(("k 1 happy", "s 3"))
     voice "ch25_s_123"
     s "Fine. We'll all apologize later for reading it without permission. Let's look.{#ch25_s_123}"
 
@@ -236,6 +258,7 @@ label ch25_3_scene_933:
     play sound sfx_0072
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ふんふん……。  [voice 3487]
+    $ show_sprites(("k 1", "s 3"))
     voice "ch25_k_039"
     k "Hmm hmm…{#ch25_k_039}"
 
@@ -250,6 +273,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：どうしたの、キュルケ？  [voice 6813]
+    $ show_sprites(("k 1 sad", "l 1"))
     voice "ch25_l_047"
     l "What's wrong, Kirche?{#ch25_l_047}"
 
@@ -267,16 +291,19 @@ label ch25_3_scene_933:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：だから、なんなのよ？  [voice 6815]
+    $ show_sprites(("k 1 sad", "l 1 angry"))
     voice "ch25_l_049"
     l "So, what is it!?{#ch25_l_049}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：タバサはガリア王国の出身だってこと知ってる？  [voice 3490]
+    $ show_sprites(("k 1", "l 1 angry"))
     voice "ch25_k_043"
     k "Do you know Tabitha's from the Kingdom of Gallia?{#ch25_k_043}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それは知ってるけど……。  [voice 6816]
+    $ show_sprites(("k 1", "l 1"))
     voice "ch25_l_050"
     l "I know that much, but…{#ch25_l_050}"
 
@@ -299,26 +326,31 @@ label ch25_3_scene_933:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：それは捕まえる相手次第だろ？  [voice 12504]
+    $ show_sprites(("s 3", "l 1"))
     voice "ch25_s_124"
     s "That depends on who they want captured, doesn't it?{#ch25_s_124}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：簡単に捕まる相手もいるわよね。
+    $ show_sprites(("s 3", "l 1 angry"))
     voice "ch25_l_052"
     l "There are people who are easy to catch, you know. If you prepared a girl with a big chest, a dog would come wagging its tail right away.{#ch25_l_052}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ご、ご主人様。
+    $ show_sprites(("s 3 sad", "l 1 angry"))
     voice "ch25_s_125"
     s "M-Mistress… I sense something hurtful in that…{#ch25_s_125}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そう？
+    $ show_sprites(("s 3 sad", "l 1"))
     voice "ch25_l_053"
     l "Really? Maybe you're imagining it?{#ch25_l_053}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：しくしく。  [voice 12506]
+    $ show_sprites(("s 1 sad", "l 1"))
     voice "ch25_s_126"
     s "Sniff…{#ch25_s_126}"
 
@@ -329,6 +361,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ハルナ、あなたよ。  [voice 3494]
+    $ show_sprites(("k 1", "l 1"))
     voice "ch25_k_047"
     k "Haruna. It's you.{#ch25_k_047}"
 
@@ -336,18 +369,21 @@ label ch25_3_scene_933:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     image=+967, level=140, dir=1B]
     # ハルナ：えっ？  [voice 2440]
+    $ show_sprites(("ha 2 angry",))
     voice "ch25_ha_012"
     ha "Eh?{#ch25_ha_012}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
     # ルイズ：ウソ？  [voice 6821]
+    $ show_sprites(("l 1 angry",))
     voice "ch25_l_055"
     l "No way?{#ch25_l_055}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+505, level=140, dir=1B]
     # シエスタ：そんな……。  [voice 15046]
+    $ show_sprites(("si 2 angry",))
     voice "ch25_si_013"
     si "That's…{#ch25_si_013}"
 
@@ -355,18 +391,21 @@ label ch25_3_scene_933:
     # [SPRITE   lay2     image=+504, level=160, dir=1B]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：マジかよ？  [voice 12507]
+    $ show_sprites(("si 2 angry", "s 1 sad"))
     voice "ch25_s_127"
     s "Seriously?{#ch25_s_127}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay7     image=+968, level=160, dir=1B]
     # ハルナ：……。  [voice 2441]
+    $ show_sprites(("ha 2 sad", "s 1 sad"))
     voice "ch25_ha_013"
     ha "…{#ch25_ha_013}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ねぇ、ハルナ。
+    $ show_sprites(("ha 2 sad", "l 1"))
     voice "ch25_l_056"
     l "Say, Haruna. Did you do something that Tabitha would need to bring you in for?{#ch25_l_056}"
 
@@ -377,6 +416,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：でも、タバサが混乱した気持ちも分かるぜ。
+    $ show_sprites(("ha 2 sad", "s 3 sad"))
     voice "ch25_s_128"
     s "But I understand how confused Tabitha must feel. To be told something like that suddenly…{#ch25_s_128}"
 
@@ -386,6 +426,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+506, level=160, dir=1B]
     # シエスタ：そうですね……。
+    $ show_sprites(("ha 2 sad", "si 2 sad"))
     voice "ch25_si_014"
     si "Yes… It's not something we could ask others about, is it…?{#ch25_si_014}"
 
@@ -396,12 +437,14 @@ label ch25_3_scene_933:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 12509]
+    $ show_sprites(("ha 2 sad", "s 1 sad"))
     voice "ch25_s_130"
     s "…{#ch25_s_130}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：んー、とりあえず……。  [voice 3495]
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "ch25_k_048"
     k "Hmm. For now…{#ch25_k_048}"
 
@@ -415,6 +458,7 @@ label ch25_3_scene_933:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：そ、そうだな。
+    $ show_sprites(("k 1", "s 3 happy"))
     voice "ch25_s_132"
     s "R-Right. We didn't read it, and we didn't hear anything. That's how it is, right?{#ch25_s_132}"
 
@@ -425,11 +469,13 @@ label ch25_3_scene_933:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay7     image=+968, level=160, dir=1B]
     # ハルナ：でも……。  [voice 2444]
+    $ show_sprites(("ha 2 sad", "s 3 happy"))
     voice "ch25_ha_016"
     ha "But…{#ch25_ha_016}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：大丈夫だって。
+    $ show_sprites(("ha 2 sad", "s 3"))
     voice "ch25_s_134"
     s "It'll be fine. No matter that it's a mission—Tabitha would never capture Haruna, would she?{#ch25_s_134}"
 
@@ -449,6 +495,7 @@ label ch25_3_scene_933:
     $ fade_fx("sky_evening")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（と言ったものの……。
+    $ show_sprites(None)
     th "Even as I said it… What on earth is going on? Why would Gallia want Haruna…?{#ch25_s_135}"
 
     # サイト：（きっとタバサも、相当悩んじゃってるん
@@ -479,6 +526,7 @@ label ch25_3_scene_1214:
     $ play_bgm("t14", fadein=1.0)
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：やれやれ、なんだかやっかいなことに
+    $ show_sprites(("s 3 sad",))
     voice "ch25_s_137"
     s "Good grief. We've gotten ourselves into something complicated…{#ch25_s_137}"
 
@@ -493,6 +541,7 @@ label ch25_3_scene_1214:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：タバサ、起きたのか……。
+    $ show_sprites(("t 1", "s 3 happy"))
     voice "ch25_s_139"
     s "Tabitha, are you awake? You fell asleep during the meal, so I got a scare.{#ch25_s_139}"
 
@@ -501,6 +550,7 @@ label ch25_3_scene_1214:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：実は疲れてたんだってな。
+    $ show_sprites(("t 1", "s 1 sad"))
     voice "ch25_s_140"
     s "They say you were tired. Sorry I couldn't notice sooner…{#ch25_s_140}"
 
@@ -510,11 +560,13 @@ label ch25_3_scene_1214:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：で、何してたんだ？
+    $ show_sprites(("t 1 shy", "s 1"))
     voice "ch25_s_141"
     s "So, what were you doing? Watching the night sky, perhaps?{#ch25_s_141}"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15366]
+    $ show_sprites(("t 1", "s 1"))
     voice "ch25_t_059"
     t "Mm."
 
@@ -525,6 +577,7 @@ label ch25_3_scene_1214:
     $ dissolve_fx("t_s_up", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：前々から気になってたんだけど……。
+    $ show_sprites(None)
     voice "ch25_s_142"
     s "I've been curious for a while… Does this world have constellations, too?{#ch25_s_142}"
 
@@ -678,42 +731,50 @@ label ch25_3_scene_1218:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：それにしても……。  [voice 9010]
+    $ show_sprites(("s 1",))
     voice "ch25_s_156"
     s "That aside…{#ch25_s_156}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん。  [voice 15379]
+    $ show_sprites(("t 1", "s 1"))
     voice "ch25_t_072"
     t "Mm."
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：見上げて全く馴染みのない夜空ってだけで、
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch25_s_157"
     s "Just looking up at a night sky I don't recognize at all tells me this isn't my world…{#ch25_s_157}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：まあ、二つの月を見れば一目瞭然だったり
+    $ show_sprites(("t 1", "s 3 happy"))
     voice "ch25_s_158"
     s "Though two moons would give it away at a glance, too.{#ch25_s_158}"
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：さびしいの？  [voice 15380]
+    $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch25_t_073"
     t "Are you lonely?{#ch25_t_073}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：えっ？
+    $ show_sprites(("t 1 sad", "s 3"))
     voice "ch25_s_159"
     s "Eh? N-No, I… That's not it…{#ch25_s_159}"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：そう。  [voice 15381]
+    $ show_sprites(("t 1", "s 3"))
     voice "ch25_t_074"
     t "I see.{#ch25_t_074}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：はは、ははは……。  [voice 9014]
+    $ show_sprites(("t 1", "s 3 happy"))
     voice "ch25_s_160"
     s "Ha ha, ha ha ha…{#ch25_s_160}"
 
@@ -726,11 +787,13 @@ label ch25_3_scene_1218:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：う、うん？  [voice 9015]
+    $ show_sprites(("t 1", "s 1"))
     voice "ch25_s_162"
     s "U-Uh?{#ch25_s_162}"
 
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：お話聞かせて。  [voice 15383]
+    $ show_sprites(("t 1 shy", "s 1"))
     voice "ch25_t_076"
     t "Tell me more stories.{#ch25_t_076}"
 

@@ -111,6 +111,7 @@ label ch5_9_r6_haruna_1155:
     # ==== SCENE 1155 ====
     $ fade_fx("theatre_inside")
     $ play_bgm("t18", fadein=1.0)
+    $ show_sprites(("ha 6 shy",))
     voice "ch5.9_s_018"
     s "I really meant it…{#ch5_9_v8852}"
     voice "ch5.9_ha_013"
@@ -131,12 +132,15 @@ label ch5_9_r6_haruna_1157:
     # ==== SCENE 1157 ====
     $ fade_fx("theatre_inside")
     $ play_bgm("t18", fadein=1.0)
+    $ show_sprites(("ha 6 shy",))
     voice "ch5.9_s_021"
     s "A-ahaha…"
+    $ show_sprites(("ha 6 angry",))
     voice "ch5.9_ha_015"
     ha "Hm. So you are laughing it off.{#ch5_9_v1697}"
     voice "ch5.9_s_022"
     s "Sorry. I got a little carried away.{#ch5_9_v8856}"
+    $ show_sprites(("ha 6 sad",))
     voice "ch5.9_ha_016"
     ha "I-I am not angry or anything.{#ch5_9_v1698}"
     jump ch5_9_r6_haruna_1158
@@ -261,6 +265,7 @@ label ch5_9_r5_henrietta_1160:
     # ==== SCENE 1160 ====
     $ fade_fx("theatre_inside")
     $ play_bgm("t18", fadein=1.0)
+    $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_042"
     s "…Because I really meant it.{#ch5_9_v8876}"
     voice "ch5.9_h_015"
@@ -272,8 +277,10 @@ label ch5_9_r5_henrietta_1161:
     # ==== SCENE 1161 ====
     $ fade_fx("theatre_inside")
     $ play_bgm("t18", fadein=1.0)
+    $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_044"
     s "I am sorry… I got carried away by myself.{#ch5_9_v8878}"
+    $ show_sprites(("h 6",))
     voice "ch5.9_h_016"
     h "…No, you were not alone, you know?{#ch5_9_v384}"
     voice "ch5.9_s_045"
@@ -283,10 +290,13 @@ label ch5_9_r5_henrietta_1162:
     # ==== SCENE 1162 ====
     $ fade_fx("theatre_inside")
     $ play_bgm("t18", fadein=1.0)
+    $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_046"
     s "A-ahaha…"
+    $ show_sprites(("h 6 happy",))
     voice "ch5.9_h_017"
     h "Heehee.{#ch5_9_v385}"
+    $ show_sprites(("h 6",))
     voice "ch5.9_h_018"
     h "Louise is looking at you with a terrifying expression, familiar.{#ch5_9_v386}"
     voice "ch5.9_s_047"

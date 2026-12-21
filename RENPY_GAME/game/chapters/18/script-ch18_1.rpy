@@ -18,6 +18,7 @@ label ch18_1_scene_696:
     $ play_bgm("t2", fadein=1.0)
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：どうやら包囲網を抜けることができたようです。
+    $ show_sprites(("soldier 1",))
     voice "ch18_soldier_008"
     soldier "We seem to have slipped through the encirclement. That's where our escort ends, Valliere-sama, Saito-sama.{#ch18_soldier_008}"
 
@@ -28,18 +29,21 @@ label ch18_1_scene_696:
     # [SPRITE   lay15    level=160]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：ええ、ご苦労さま。
+    $ show_sprites(("l 1", "soldier 1"))
     voice "ch18_l_061"
     l "Yes, thank you. Please convey my thanks to the Queen.{#ch18_l_061}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+390, level=156, dir=1A]
     # サイト：ここまでありがとうございます。
+    $ show_sprites(("s 1", "soldier 1"))
     voice "ch18_s_083"
     s "Thanks for everything. Get back safely.{#ch18_s_083}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay15    x=0, y=0]
     # 味方Ａ：はっ、それでは……。  [voice 4235]
+    $ show_sprites(("soldier 1",))
     voice "ch18_soldier_010"
     soldier "Yes, then…{#ch18_soldier_010}"
 
@@ -67,6 +71,7 @@ label ch18_1_scene_696:
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
     # サイト：あの兵士さん、帰り大丈夫かなぁ。  [voice 11771]
+    $ show_sprites(None)
     voice "ch18_s_084"
     s "I wonder if that soldier will be all right going back…{#ch18_s_084}"
 
@@ -185,18 +190,21 @@ label ch18_1_scene_696:
     $ play_bgm("t4", fadein=1.0)
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # タバサ：見つけた。  [voice 15585]
+    $ show_sprites(("t 1",))
     voice "ch18_t_004"
     t "Found you.{#ch18_t_004}"
 
     # [LAYER    lay0     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=156, dir=1A]
     # サイト：やっぱりタバサか。
+    $ show_sprites(("t 1", "s 1"))
     voice "ch18_s_096"
     s "So it is Tabitha. Came to pick us up?{#ch18_s_096}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：ちょうどいいわ、すぐにわたし達を学院まで
+    $ show_sprites(("t 1", "l 1"))
     voice "ch18_l_073"
     l "Perfect. Take us to the academy at once. The capital is…{#ch18_l_073}"
 
@@ -206,11 +214,13 @@ label ch18_1_scene_696:
 
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：急いでって、どうして？
+    $ show_sprites(("t 1", "l 1 angry"))
     voice "ch18_l_074"
     l "Hurry? Why? Something happen at the academy?{#ch18_l_074}"
 
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # タバサ：ハルナが暴れてる。  [voice 15587]
+    $ show_sprites(("t 1 sad", "l 1 angry"))
     voice "ch18_t_006"
     t "Haruna's gone wild.{#ch18_t_006}"
 
@@ -233,6 +243,7 @@ label ch18_1_scene_697:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # サイト：な……春奈が？
+    $ show_sprites(("t 1 sad", "s 1 angry"))
     voice "ch18_s_097"
     s "Haruna? No way!{#ch18_s_097}"
 
@@ -243,6 +254,7 @@ label ch18_1_scene_697:
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：そうよ！
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_075"
     l "Right! She's just a commoner, no matter how you look at her.{#ch18_l_075}"
 
@@ -260,12 +272,14 @@ label ch18_1_scene_698:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # サイト：そ、それは本当に春奈なのか？
+    $ show_sprites(("t 1 sad", "s 1 angry"))
     voice "ch18_s_099"
     s "T-That really is Haruna? Are you sure you're not mistaken?{#ch18_s_099}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # ルイズ：そ、そうよ。
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_076"
     l "Y-Yes. A commoner throwing a tantrum couldn't beat Kirche, could she?{#ch18_l_076}"
 
@@ -283,6 +297,7 @@ label ch18_1_scene_699:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=156, dir=2A]
     # サイト：急にどうしちゃったんだ、春奈……。  [voice 11785]
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch18_s_100"
     s "What's happened to you, Haruna…?{#ch18_s_100}"
 
@@ -293,6 +308,7 @@ label ch18_1_scene_699:
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：そうよ！
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch18_l_077"
     l "Right! She was just a normal girl who couldn't use magic.{#ch18_l_077}"
 
@@ -309,18 +325,21 @@ label ch18_1_scene_700:
     $ fade_fx("forest")
     # [SPRITE   lay5     image=+396, level=156, dir=1A]
     # サイト：とにかく事情を説明してくれ。
+    $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch18_s_102"
     s "Explain what's going on. Haruna has no reason to go wild.{#ch18_s_102}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # タバサ：わたしも分からない。
+    $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch18_t_007"
     t "I don't know either. Maybe Kirche doesn't.{#ch18_t_007}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：分かったわ。
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch18_l_078"
     l "I see. Let's hurry anyway.{#ch18_l_078}"
 
@@ -374,6 +393,7 @@ label ch18_1_scene_701:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # ルイズ：これは、どういうこと？  [voice 6340]
+    $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch18_l_079"
     l "What is the meaning of this?{#ch18_l_079}"
 
@@ -381,6 +401,7 @@ label ch18_1_scene_701:
     # [SPRITE   lay19    image=+944, level=149, dir=1A]
     # [SPRITE   lay1     level=155]
     # デルフリンガー：おい相棒、こりゃあ……。  [voice 1308]
+    $ show_sprites(("l 3 angry", "d 1 angry", "s 1 angry"))
     voice "ch18_d_007"
     d "Hey, partner, this is…{#ch18_d_007}"
 
@@ -396,23 +417,27 @@ label ch18_1_scene_701:
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：急いで……。  [voice 15589]
+    $ show_sprites(("t 1",))
     voice "ch18_t_008"
     t "Hurry…{#ch18_t_008}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay3     image=+856, level=152, dir=1A]
     # モンモランシー：サイト、ルイズっ！
+    $ show_sprites(("m 1 angry",))
     voice "ch18_m_005"
     m "Saito, Louise! Thank goodness, you finally came.{#ch18_m_005}"
 
     # [SPRITE   lay3     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=149, dir=1A]
     # サイト：モンモン！
+    $ show_sprites(("m 1 angry", "s 1 angry"))
     voice "ch18_s_106"
     s "Montmon! What's happening? Tell me the situation.{#ch18_s_106}"
 
     # [SPRITE   lay3     image=+858, level=152, dir=1A]
     # モンモランシー：状況もなにも……朝食を食べてたらいきなり
+    $ show_sprites(("m 1 sad", "s 1 angry"))
     voice "ch18_m_006"
     m "The situation, I… We were eating breakfast when screams and explosions came from the plaza. Guiche and I went to see…{#ch18_m_006}"
 
@@ -426,17 +451,20 @@ label ch18_1_scene_701:
 
     # [SPRITE   lay5     image=+427, level=149, dir=2A]
     # サイト：あっけなく返り討ち、ってわけか。  [voice 11791]
+    $ show_sprites(("m 1 sad", "s 3 angry"))
     voice "ch18_s_107"
     s "Routed in no time, I suppose.{#ch18_s_107}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=156, dir=1A]
     # ルイズ：でも、学院には先生達だっているでしょう？
+    $ show_sprites(("m 1 sad", "l 1"))
     voice "ch18_l_080"
     l "But there are teachers at the academy, aren't there? One girl couldn't…{#ch18_l_080}"
 
     # [SPRITE   lay3     image=+856, level=152, dir=1A]
     # モンモランシー：それができないから困ってるんだってば！
+    $ show_sprites(("m 1 angry", "l 1"))
     voice "ch18_m_009"
     m "That's just it—they can't! Come here, quickly.{#ch18_m_009}"
 
@@ -449,6 +477,7 @@ label ch18_1_scene_701:
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # [SPRITE   lay6     image=+682, level=154, dir=1A]
     # ハルナ：あはははっ！
+    $ show_sprites(("k 1 sad", "ak 1 happy"))
     voice "ch18_ha_001"
     ha "Ahahaha! What's wrong, Kirche? Is that your great fire magic?{#ch18_ha_001}"
 
@@ -459,17 +488,20 @@ label ch18_1_scene_701:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     image=+394, level=149, dir=1A]
     # サイト：キュルケ！  [voice 11792]
+    $ show_sprites(("k 1 sad", "s 1 angry"))
     voice "ch18_s_108"
     s "Kirche!{#ch18_s_108}"
 
     # [SPRITE   lay6     image=+676, level=154, dir=1A]
     # キュルケ：ダーリン……。
+    $ show_sprites(("k 1", "s 1 angry"))
     voice "ch18_k_009"
     k "Darling… You finally came.{#ch18_k_009}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # ハルナ：はん、やっとお出ましか……。
+    $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_ha_002"
     ha "Hn, so you've come at last… The legendary Gandálfr.{#ch18_ha_002}"
 
@@ -477,12 +509,14 @@ label ch18_1_scene_701:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # ルイズ：キュルケ！
+    $ show_sprites(("l 3 angry",))
     voice "ch18_l_081"
     l "Kirche! Why are you struggling against a mere commoner!?{#ch18_l_081}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay6     image=+713, level=154, dir=2A]
     # キュルケ：呪文よりも爆破のほうが早いのよ。
+    $ show_sprites(("l 3 angry", "k 4 angry"))
     voice "ch18_k_010"
     k "Explosions are faster than spells. I've never seen anything like it!{#ch18_k_010}"
 
@@ -490,12 +524,14 @@ label ch18_1_scene_701:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+396, level=149, dir=1A]
     # サイト：春奈……。
+    $ show_sprites(("s 1 sad",))
     voice "ch18_s_109"
     s "Haruna… Why are you doing this!{#ch18_s_109}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay21    image=+1021, level=151, dir=1A]
     # ハルナ：その名前で呼ぶな！  [voice 2384]
+    $ show_sprites(("ak 1 angry", "s 1 sad"))
     voice "ch18_ha_003"
     ha "Don't call me by that name!{#ch18_ha_003}"
 
@@ -505,12 +541,14 @@ label ch18_1_scene_701:
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：あたしはハルナなんて名前じゃない。
+    $ show_sprites(("ak 1", "s 1 sad"))
     voice "ch18_ak_001"
     ak "I'm not Haruna. My name is… Akina.{#ch18_ak_001}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # ルイズ：アキナ？
+    $ show_sprites(("ak 1", "l 3 angry"))
     voice "ch18_l_082"
     l "Akina? But… you look exactly like Haruna in every way!{#ch18_l_082}"
 
@@ -518,6 +556,7 @@ label ch18_1_scene_701:
     # [SPRITE   lay19    image=+944, level=149, dir=1A]
     # [SPRITE   lay1     level=156]
     # デルフリンガー：相棒、気をつけろ。
+    $ show_sprites(("ak 1", "d 1 angry", "l 3 angry"))
     voice "ch18_d_008"
     d "Partner, careful. It looks like magic is at work.{#ch18_d_008}"
 
@@ -525,38 +564,45 @@ label ch18_1_scene_701:
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：なに！  [voice 11795]
+    $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_s_111"
     s "What!{#ch18_s_111}"
 
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：へぇ、さすがは伝説の剣だね。
+    $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_ak_002"
     ak "Heh, as expected of the legendary sword. This body is indeed Haruna's. But the one inside, moving it, is different.{#ch18_ak_002}"
 
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # サイト：まさか……二重人格？  [voice 11796]
+    $ show_sprites(("ak 1 happy", "s 3 angry"))
     voice "ch18_s_112"
     s "You don't mean… a split personality?{#ch18_s_112}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+308, level=156, dir=1A]
     # ルイズ：なによ、それ？  [voice 6344]
+    $ show_sprites(("l 1 sad", "s 3 angry"))
     voice "ch18_l_083"
     l "What's that?{#ch18_l_083}"
 
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：簡単に言うと、１人の中に２人がいるってこと。  [voice 11797]
+    $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch18_s_113"
     s "Simply put, there are two people in one body.{#ch18_s_113}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：なんてことを！
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_084"
     l "How could you! You used forbidden magic to control someone's heart!{#ch18_l_084}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：さすがに理解が早いねぇ。  [voice 63]
+    $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_ak_003"
     ak "You're quick to understand, aren't you.{#ch18_ak_003}"
 
@@ -566,6 +612,7 @@ label ch18_1_scene_701:
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：ハルナのことが心配かい？
+    $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_ak_004"
     ak "Worried about Haruna? Don't be. Haruna is alive.{#ch18_ak_004}"
 
@@ -579,6 +626,7 @@ label ch18_1_scene_701:
 
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：まったくこっけいな話だよね。  [voice 67]
+    $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_ak_007"
     ak "Quite ridiculous, isn't it.{#ch18_ak_007}"
 
@@ -588,11 +636,13 @@ label ch18_1_scene_701:
 
     # [SPRITE   lay5     image=+396, level=150, dir=1A]
     # サイト：……。  [voice 11799]
+    $ show_sprites(("ak 1 happy", "s 1 sad"))
     voice "ch18_s_115"
     s "…{#ch18_s_115}"
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：ハルナは、もうずいぶん前に
+    $ show_sprites(("ak 1", "s 1 sad"))
     voice "ch18_ak_009"
     ak "Haruna came to Halkeginia quite some time ago.{#ch18_ak_009}"
 
@@ -606,11 +656,13 @@ label ch18_1_scene_701:
 
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：お、俺とルイズのことを？  [voice 11800]
+    $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_s_116"
     s "O-Us!?{#ch18_s_116}"
 
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：ああ、そうさ。
+    $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_ak_012"
     ak "Yeah. I've been watching you all this time.{#ch18_ak_012}"
 
@@ -620,6 +672,7 @@ label ch18_1_scene_701:
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：あたしのもうひとつの役目である、
+    $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_ak_014"
     ak "On the side, while I was busy with my other job—sabotage…{#ch18_ak_014}"
 
@@ -630,33 +683,39 @@ label ch18_1_scene_701:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+713, level=154, dir=2A]
     # キュルケ：破壊活動、って……。
+    $ show_sprites(("ak 1", "k 4 angry"))
     voice "ch18_k_011"
     k "Sabotage… So the bombings everywhere were…{#ch18_k_011}"
 
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：お察しのとおり。
+    $ show_sprites(("ak 1 happy", "k 4 angry"))
     voice "ch18_ak_016"
     ak "Just as you guessed. My doing.{#ch18_ak_016}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：お前の親玉は誰なんだ！  [voice 11801]
+    $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_s_117"
     s "Who's your mastermind!?{#ch18_s_117}"
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：さぁてねぇ……。
+    $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_ak_017"
     ak "Well now… You'll find out soon enough, won't you?{#ch18_ak_017}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # ルイズ：サイト、あの娘を捕まえるわよ！  [voice 6346]
+    $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch18_l_085"
     l "Saito, we'll capture her!{#ch18_l_085}"
 
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # サイト：そ、そうは言っても、春奈を攻撃するのかよ！  [voice 11802]
+    $ show_sprites(("l 3 angry", "s 3 angry"))
     voice "ch18_s_118"
     s "B-But that means attacking Haruna!{#ch18_s_118}"
 
@@ -682,11 +741,13 @@ label ch18_1_scene_702:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：こうなりゃやってやる！
+    $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch18_s_119"
     s "If it comes to this, I'll do it! Let's go, Louise.{#ch18_s_119}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：分かってるわよ！  [voice 6348]
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_087"
     l "I know!{#ch18_l_087}"
     $ tndl(30)
@@ -695,6 +756,7 @@ label ch18_1_scene_702:
     # [SPRITE   lay1     level=156]
     # [SPRITE   lay19    image=+940, level=149, dir=1A]
     # デルフリンガー：２人とも待て！
+    $ show_sprites(("l 1 angry", "d 1", "s 1 angry"))
     voice "ch18_d_009"
     d "Both of you, wait! I can't agree to charging in without knowing how she'll act.{#ch18_d_009}"
 
@@ -703,6 +765,7 @@ label ch18_1_scene_702:
     # [SPRITE   lay1     level=156]
     # [SPRITE   lay19    level=150]
     # サイト：くっ。
+    $ show_sprites(("l 1 angry", "d 1", "s 3 sad"))
     voice "ch18_s_120"
     s "Tch. Then what should we do?{#ch18_s_120}"
 
@@ -719,11 +782,13 @@ label ch18_1_scene_703:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+396, level=150, dir=1A]
     # サイト：ど、どうすればいいんだ！  [voice 11805]
+    $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch18_s_121"
     s "W-What should we do!{#ch18_s_121}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：なに突っ立ってんのよ！
+    $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch18_l_088"
     l "Why are you standing there! Let's go!{#ch18_l_088}"
 
@@ -731,6 +796,7 @@ label ch18_1_scene_703:
     # [SPRITE   lay1     level=156]
     # [SPRITE   lay19    image=+940, level=149, dir=1A]
     # デルフリンガー：２人とも待て！
+    $ show_sprites(("l 1 angry", "d 1", "s 1 sad"))
     voice "ch18_d_010"
     d "Both of you, wait! I can't agree to charging in without knowing how she'll act.{#ch18_d_010}"
 
@@ -754,16 +820,19 @@ label ch18_1_scene_704:
     $ fade_fx("yard_ruined")
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：断る。
+    $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch18_s_122"
     s "I refuse. She may be Akina now, but she's still Haruna.{#ch18_s_122}"
 
     # [SPRITE   lay5     image=+396, level=150, dir=1A]
     # サイト：それに、本物の春奈の人格は
+    $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch18_s_123"
     s "And the real Haruna's personality isn't gone. She's just being controlled by Akina.{#ch18_s_123}"
 
     # [SPRITE   lay1     image=+308, level=156, dir=1A]
     # ルイズ：む～～っ！  [voice 6351]
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch18_l_090"
     l "Grr…{#ch18_l_090}"
     $ tndl(-30)
@@ -785,6 +854,7 @@ label ch18_1_scene_705:
     # [SPRITE   lay19    level=149]
     # [SPRITE   lay5     level=150]
     # デルフリンガー：もう少し様子を見ろ。
+    $ show_sprites(("l 1 angry", "d 1 angry", "s 3 sad"))
     voice "ch18_d_011"
     d "Watch a little longer. She might leave an opening.{#ch18_d_011}"
 
@@ -793,6 +863,7 @@ label ch18_1_scene_705:
     # [SPRITE   lay19    level=150]
     # [SPRITE   lay5     level=149]
     # サイト：……くそっ！  [voice 11808]
+    $ show_sprites(("l 1 angry", "d 1 angry", "s 3 angry"))
     voice "ch18_s_124"
     s "…Damn!{#ch18_s_124}"
 
@@ -801,6 +872,7 @@ label ch18_1_scene_705:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：あんたらがなんで、この学院に舞い戻って
+    $ show_sprites(("ak 1 happy",))
     voice "ch18_ak_018"
     ak "I know why you've come back to this academy. To use that Zero Fighter… right?{#ch18_ak_018}"
 
@@ -810,6 +882,7 @@ label ch18_1_scene_705:
 
     # [SPRITE   lay21    image=+1021, level=151, dir=1A]
     # アキナ：あんたらにもここを動かないでいてもらうよ。
+    $ show_sprites(("ak 1 angry",))
     voice "ch18_ak_020"
     ak "I'll keep you from leaving this place. If you don't listen…{#ch18_ak_020}"
 
@@ -839,12 +912,14 @@ label ch18_1_scene_705:
     # [LAYER    lay0     hide, reset]
     # [SPRITE   lay1     image=+308, level=156, dir=1A]
     # ルイズ：きゃっ！  [voice 6352]
+    $ show_sprites(("l 1 sad",))
     voice "ch18_l_091"
     l "Eek!{#ch18_l_091}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：学院中に爆弾を仕掛けさせてもらったの。
+    $ show_sprites(("ak 1 happy",))
     voice "ch18_ak_021"
     ak "I've had bombs planted all over the academy. They can be detonated anytime on my signal.{#ch18_ak_021}"
 
@@ -855,16 +930,19 @@ label ch18_1_scene_705:
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=149, dir=1A]
     # サイト：くっ……。  [voice 11809]
+    $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_s_125"
     s "Tch…{#ch18_s_125}"
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：ほら、サイト！
+    $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_ak_023"
     ak "See, Saito! Stand aside! Do you want me to blow this place up right now?{#ch18_ak_023}"
 
     # [SPRITE   lay5     image=+396, level=149, dir=1A]
     # サイト：分かった……。  [voice 11810]
+    $ show_sprites(("ak 1", "s 1 sad"))
     voice "ch18_s_126"
     s "Fine…{#ch18_s_126}"
 
@@ -881,17 +959,20 @@ label ch18_1_scene_705:
     # [SPRITE   lay19    image=+946, level=149, dir=1A]
     # [SPRITE   lay5     level=150]
     # デルフリンガー：困ったことになったな、相棒。
+    $ show_sprites(("l 1 sad", "d 1 sad", "s 1 sad"))
     voice "ch18_d_012"
     d "This is a fine mess, partner. Who'd have thought that girl was a spy.{#ch18_d_012}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：春奈はスパイなんかじゃない。
+    $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch18_s_127"
     s "Haruna isn't a spy. It's Akina—it's magic controlling her!{#ch18_s_127}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：なによなによなんなのよ！
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_092"
     l "What, what, what! We have no time to waste here, Louise and I—{#ch18_l_092}"
 

@@ -33,17 +33,20 @@ label ch28_1_scene_999:
     $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：ちょっと、ダーリン！
+    $ show_sprites(("k 1 angry",))
     voice "ch28_k_001"
     k "Hey, darling! What's the meaning of this!?{#ch28_k_001}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：どういうことって？  [voice 8018]
+    $ show_sprites(("k 1 angry", "s 3 sad"))
     voice "ch28_s_001"
     s "What do you mean, what's the meaning?{#ch28_s_001}"
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：このあたしを差し置いて、タバサと夜な夜な
+    $ show_sprites(("k 4 sad", "s 3 sad"))
     voice "ch28_k_002"
     k "Going out on intimate dates with Tabitha night after night—behind my back!{#ch28_k_002}"
 
@@ -54,62 +57,74 @@ label ch28_1_scene_999:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんですってぇーっ！
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch28_l_001"
     l "What was that!? You went behind my back and did something with Tabitha…{#ch28_l_001}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：毎晩、同じベッドで寝かせてあげてるのに、
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch28_l_002"
     l "I let you sleep in my bed every night—why would you sneak out to do that…{#ch28_l_002}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：いや、同じベッドで寝てたら、
+    $ show_sprites(("l 3 sad", "s 1 sad"))
     voice "ch28_s_003"
     s "No—if we were sleeping in the same bed, you'd normally notice me sneaking out, wouldn't you?{#ch28_s_003}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：わたしは熟睡するタイプだから、
+    $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch28_l_003"
     l "I'm a deep sleeper! Not noticing is only natural!{#ch28_l_003}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：そこまでして俺を悪人にしたいのか。  [voice 8021]
+    $ show_sprites(("l 3 angry", "s 3 angry"))
     voice "ch28_s_004"
     s "You're that determined to make me the villain?{#ch28_s_004}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：悪人ですって？
+    $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch28_l_004"
     l "Villain? Hah! You're a dog, aren't you?{#ch28_l_004}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：くっ……。
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch28_s_005"
     s "…Even as I tell the truth, Louise keeps calling me a dog…{#ch28_s_005}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ねえ、ダーリン。
+    $ show_sprites(("k 1 sad", "s 3 sad"))
     voice "ch28_k_003"
     k "Say, darling. You're really not meeting Tabitha at night?{#ch28_k_003}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：してないって！
+    $ show_sprites(("k 1 sad", "s 3 angry"))
     voice "ch28_s_006"
     s "I'm not! Absolutely not!!{#ch28_s_006}"
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：んー……。
+    $ show_sprites(("k 4 sad", "s 3 angry"))
     voice "ch28_k_004"
     k "Hmm… My intuition was wrong, after all.{#ch28_k_004}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：おいおい、キュルケ。
+    $ show_sprites(("k 4 sad", "s 1 angry"))
     voice "ch28_s_007"
     s "Hey—what was that just now?{#ch28_s_007}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：やっぱり、違ったのね、って。  [voice 2655]
+    $ show_sprites(("k 4", "s 1 angry"))
     voice "ch28_k_005"
     k "I said my intuition was wrong.{#ch28_k_005}"
 
@@ -132,11 +147,13 @@ label ch28_1_scene_999:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：で、どうしてサイトとタバサが夜な夜な
+    $ show_sprites(("k 4", "l 3"))
     voice "ch28_l_005"
     l "So why did this story about Saito and Tabitha dating at night start?{#ch28_l_005}"
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：実はね……。
+    $ show_sprites(("k 4 sad", "l 3"))
     voice "ch28_k_008"
     k "Actually… There's a rumor that Tabitha's been up to something at night lately.{#ch28_k_008}"
 
@@ -147,6 +164,7 @@ label ch28_1_scene_999:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：あのさ……。  [voice 8027]
+    $ show_sprites(("k 4 sad", "s 3 sad"))
     voice "ch28_s_010"
     s "Look here…{#ch28_s_010}"
 
@@ -174,6 +192,7 @@ label ch28_1_scene_999:
     # [BGM      bgm      play=+9]
     $ play_bgm("t8", fadein=1.0)
     # サイト：まったくもう……。
+    $ show_sprites(("s 3 sad",))
     voice "ch28_s_013"
     s "Honestly… I wonder what everyone's so worried about.{#ch28_s_013}"
 
@@ -197,6 +216,7 @@ label ch28_1_scene_999:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     play sound sfx_0056
     # タバサ：……なに？  [voice 15187]
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch28_t_002"
     t "…What is it?{#ch28_t_002}"
 
@@ -209,10 +229,12 @@ label ch28_1_scene_999:
     t "…{#ch28_t_003}"
 
     # サイト：（あっ、黙ってるけど、
+    $ show_sprites(("t 1 angry", "s 3 sad"))
     th "Ah—she's silent, but I can tell she's hiding something…{#ch28_s_016}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：じゃあさ、俺にだけ話してくれない？
+    $ show_sprites(("t 1 angry", "s 3 happy"))
     voice "ch28_s_017"
     s "Then—will you tell just me? What you do at night, Tabitha?{#ch28_s_017}"
 
@@ -222,6 +244,7 @@ label ch28_1_scene_999:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ダメかな？  [voice 8034]
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch28_s_018"
     s "No good?{#ch28_s_018}"
 
@@ -231,6 +254,7 @@ label ch28_1_scene_999:
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：えーっ、なんでー？  [voice 8035]
+    $ show_sprites(("t 1 sad", "s 3 angry"))
     voice "ch28_s_019"
     s "Ehh—why not?{#ch28_s_019}"
 
@@ -240,16 +264,19 @@ label ch28_1_scene_999:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：わ、分かったよ……。
+    $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch28_s_020"
     s "O-Okay… At least a hint, then…{#ch28_s_020}"
 
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：教えない。  [voice 15190]
+    $ show_sprites(("t 1 angry", "s 1 sad"))
     voice "ch28_t_007"
     t "I won't tell.{#ch28_t_007}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……。
+    $ show_sprites(("t 1 angry", "s 3 sad"))
     voice "ch28_s_021"
     s "…Say, Tabitha…{#ch28_s_021}"
 
@@ -271,16 +298,19 @@ label ch28_1_scene_1000:
     $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなに俺には教えたくないの？  [voice 8038]
+    $ show_sprites(("t 1 angry", "s 3 sad"))
     voice "ch28_s_022"
     s "You don't want to tell me that badly?{#ch28_s_022}"
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：うん、あなただけには絶対。  [voice 15191]
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch28_t_008"
     t "Mm. To you especially.{#ch28_t_008}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あなただけにはって……。
+    $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch28_s_023"
     s "'To me especially'… And 'absolutely', too…{#ch28_s_023}"
 
@@ -297,26 +327,31 @@ label ch28_1_scene_1001:
     $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：人に言えないことやってるの？  [voice 8040]
+    $ show_sprites(("t 1 angry", "s 3 sad"))
     voice "ch28_s_024"
     s "Are you doing something you can't tell anyone?{#ch28_s_024}"
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：そんなことはない。  [voice 15192]
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch28_t_009"
     t "No, I'm not.{#ch28_t_009}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：じゃあ……。  [voice 8041]
+    $ show_sprites(("t 1 sad", "s 3"))
     voice "ch28_s_025"
     s "Then…{#ch28_s_025}"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：でも、今は言えない。  [voice 15193]
+    $ show_sprites(("t 1", "s 3"))
     voice "ch28_t_010"
     t "But I can't tell you now.{#ch28_t_010}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、どういうこと？  [voice 8042]
+    $ show_sprites(("t 1", "s 3 sad"))
     voice "ch28_s_026"
     s "Eh? What do you mean?{#ch28_s_026}"
 
@@ -333,6 +368,7 @@ label ch28_1_scene_1002:
     $ fade_fx("room_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ひょっとして、俺のこと嫌い？  [voice 8043]
+    $ show_sprites(("t 1 angry", "s 3 sad"))
     voice "ch28_s_027"
     s "Could it be—you don't like me?{#ch28_s_027}"
 
@@ -341,6 +377,7 @@ label ch28_1_scene_1002:
     t "…{#ch28_t_011}"
 
     # サイト：（答えてくれない……。
+    $ show_sprites(("t 1 sad", "s 3 sad"))
     th "She won't answer… And she looks so troubled…{#ch28_s_028}"
 
     # サイト：えーっと、変なこと聞いてごめん。  [voice 8044]
@@ -365,6 +402,7 @@ label ch28_1_scene_1003:
     # [BG       stage    image=+96, level=200]
     $ fade_fx("room_night")
     # サイト：……。  [voice 8045]
+    $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch28_s_031"
     s "…{#ch28_s_031}"
 
@@ -373,11 +411,13 @@ label ch28_1_scene_1003:
     t "…{#ch28_t_013}"
 
     # サイト：あの……。
+    $ show_sprites(("t 1", "s 1 sad"))
     voice "ch28_s_032"
     s "Um… I'm going home now.{#ch28_s_032}"
 
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：あっ……。  [voice 15194]
+    $ show_sprites(("t 1 angry", "s 1 sad"))
     voice "ch28_t_014"
     t "Ah…{#ch28_t_014}"
 
@@ -390,6 +430,7 @@ label ch28_1_scene_1003:
     t "…{#ch28_t_015}"
 
     # サイト：……じゃあ。  [voice 8048]
+    $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch28_s_034"
     s "Well then—{#ch28_s_034}"
 
@@ -409,18 +450,21 @@ label ch28_1_scene_1003:
     play sound sfx_0057
     play sound sfx_0056
     # キュルケ：どうだった、ダーリン？  [voice 2661]
+    $ show_sprites(("k 4",))
     voice "ch28_k_011"
     k "How did it go, darling?{#ch28_k_011}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……。  [voice 8049]
+    $ show_sprites(("k 4", "s 3 sad"))
     voice "ch28_s_035"
     s "…{#ch28_s_035}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：ちょっと、サイト！
+    $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch28_l_006"
     l "Hey, Saito! Say something!{#ch28_l_006}"
 
@@ -431,17 +475,20 @@ label ch28_1_scene_1003:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ってことは……。
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch28_k_012"
     k "Meaning… She didn't tell you either, did she?{#ch28_k_012}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：それどころか……。
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "ch28_s_037"
     s "Far from it… Ugh… Can I just go to sleep now?{#ch28_s_037}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：なんか気の毒になってきたから、
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch28_l_007"
     l "You're starting to feel sorry for him, so you can go ahead and sleep first.{#ch28_l_007}"
 
@@ -455,6 +502,7 @@ label ch28_1_scene_1003:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：こら、サイト！
+    $ show_sprites(("l 3 angry",))
     voice "ch28_l_008"
     l "Hey! Saito! Why are you trying to sleep on straw on the floor! Get into bed properly…{#ch28_l_008}"
 
@@ -466,6 +514,7 @@ label ch28_1_scene_1003:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：あらあら、ダーリンったら、
+    $ show_sprites(("l 3 angry", "k 4 sad"))
     voice "ch28_k_013"
     k "Oh my—darling's become completely self-deprecating.{#ch28_k_013}"
 
@@ -475,11 +524,13 @@ label ch28_1_scene_1003:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……もう、寝ちゃった。  [voice 4574]
+    $ show_sprites(("l 1 sad", "k 4 sad"))
     voice "ch28_l_009"
     l "…He's already asleep.{#ch28_l_009}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：タバサってば……。
+    $ show_sprites(("l 1 sad", "k 1 sad"))
     voice "ch28_k_014"
     k "Tabitha really drove darling into a corner, didn't she…{#ch28_k_014}"
 
@@ -494,6 +545,7 @@ label ch28_1_scene_1003:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うう、早く寝ちゃったら、
+    $ show_sprites(("s 3 sad",))
     voice "ch28_s_041"
     s "Ugh—I fell asleep too fast and woke up before it was even morning.{#ch28_s_041}"
 
@@ -576,6 +628,7 @@ label ch28_1_scene_1004:
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("t_cook", type="cg")
     # サイト：ケーキ作りを趣味にしたんだ？  [voice 8063]
+    $ show_sprites(None)
     voice "ch28_s_049"
     s "Did you take up cake-making as a hobby?{#ch28_s_049}"
 
@@ -621,6 +674,7 @@ label ch28_1_scene_1005:
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("t_cook", type="cg")
     # サイト：俺のために作ってくれてたんだ？  [voice 8067]
+    $ show_sprites(None)
     voice "ch28_s_053"
     s "You made it for me?{#ch28_s_053}"
 
@@ -651,6 +705,7 @@ label ch28_1_scene_1006:
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("t_cook", type="cg")
     # サイト：人体実験の一環なんだ？  [voice 8069]
+    $ show_sprites(None)
     voice "ch28_s_055"
     s "Is it part of a human experiment?{#ch28_s_055}"
 
@@ -703,6 +758,7 @@ label ch28_1_scene_1007:
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("t_cook", type="cg")
     # サイト：これ、作りかけ？  [voice 8074]
+    $ show_sprites(None)
     voice "ch28_s_060"
     s "Is this still being made?{#ch28_s_060}"
 
@@ -777,6 +833,7 @@ label ch28_1_scene_1007:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（タバサが作ったこのケーキ……。
+    $ show_sprites(None)
     th "This cake Tabitha made… Word of its taste will spread from the academy kitchen to the town…{#ch28_s_068}"
 
     # サイト：（国中に一大ケーキブームを

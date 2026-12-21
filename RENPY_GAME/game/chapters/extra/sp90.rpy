@@ -38,6 +38,7 @@ label sp90_scene_1535:
     $ dissolve_fx("l_stepon_s", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # あっちにほいほい、こっちにほいほい、だらしなくしっぽを振って回ってるんじゃないわよっ！
+    $ show_sprites(None)
     voice "sp90_s1535_020"
     l "Don't trot this way and that, wagging your tail all over the place in such a shameless way!{#sp90_s1535_020}"
 
@@ -125,6 +126,7 @@ label sp90_scene_1536:
     $ dissolve_fx("l_stepon_s", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # なにニヤニヤニヤニヤしてるのよ！だらしない顔してるんじゃないわよっ！！
+    $ show_sprites(None)
     voice "sp90_s1536_020"
     l "What are you grinning away at! Don't make such a shameless face!!{#sp90_s1536_020}"
 
@@ -208,6 +210,7 @@ label sp90_scene_1537:
     $ dissolve_fx("l_stepon_s", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # あ・れ・ほ・ど！しっぽ振って回るな、って言ってるのに、まだ分からないのかしら！
+    $ show_sprites(None)
     voice "sp90_s1537_020"
     l "How many times have I told you not to go wagging your tail and spinning around? Still don't get it?!{#sp90_s1537_020}"
 
@@ -351,6 +354,7 @@ label sp90_scene_1539:
     $ dissolve_fx("s_dog", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # うふふふふふ……。新しい首輪、よく似合うわよ。……選ぶの苦労したんだからね？
+    $ show_sprites(None)
     voice "sp90_s1539_014"
     l "Ufufufufu…… The new collar suits you.…… I had a hard time picking it out, you know?{#sp90_s1539_014}"
 
@@ -399,6 +403,7 @@ label sp90_scene_1540:
     $ dissolve_fx("s_dog", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ……うううっ。なんでこんなことに。
+    $ show_sprites(None)
     voice "sp90_s1540_013"
     s "……Ugh. How did it come to this.{#sp90_s1540_013}"
 
@@ -526,6 +531,7 @@ label sp90_scene_1543:
     $ dissolve_fx("s_tied", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # さて、こんなものかしら？
+    $ show_sprites(None)
     voice "sp90_s1543_015"
     l "Now, how's this?{#sp90_s1543_015}"
 
@@ -641,16 +647,19 @@ label sp90_scene_1545:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # ……あら、どうしたのダーリン？ひょっとして、部屋を追い出されたとか？
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "sp90_s1545_022"
     k "……My, what's wrong, darling? Don't tell me you were kicked out of your room?{#sp90_s1545_022}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # ああ、よしよし。かわいそうに。
+    $ show_sprites(("k 1 sad", "s 1 sad"))
     voice "sp90_s1545_024"
     k "There, there. You poor thing.{#sp90_s1545_024}"
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # もうっ、暗い顔しないの！泣くならあたしの胸で泣きなさい。
+    $ show_sprites(("k 4 happy", "s 1 sad"))
     voice "sp90_s1545_026"
     k "Come on, don't make such a gloomy face! If you're going to cry, cry on my breast.{#sp90_s1545_026}"
 
@@ -715,6 +724,7 @@ label sp90_scene_1546:
     $ dissolve_fx("l_door", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ち、ちくしょう！なんだよ！
+    $ show_sprites(None)
     voice "sp90_s1546_017"
     s "D-Damn! What the hell!{#sp90_s1546_017}"
 
@@ -803,6 +813,7 @@ label sp90_scene_1547:
     $ dissolve_fx("s_dress", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # いっ、いやぁぁぁぁっ！！
+    $ show_sprites(None)
     voice "sp90_s1547_020"
     s "N-Noooo!!{#sp90_s1547_020}"
 
@@ -847,6 +858,7 @@ label sp90_scene_1548:
     $ dissolve_fx("s_dress_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # いっ、いやぁぁっ！やめてぇぇっ！
+    $ show_sprites(None)
     voice "sp90_s1548_012"
     s "N-Nooo! Stop ittt!"
 
@@ -910,6 +922,7 @@ label sp90_scene_1549:
     $ dissolve_fx("s_dress_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ……ひ、ひどいです、ご主人様。イ、イヤだっていったのに。
+    $ show_sprites(None)
     voice "sp90_s1549_017"
     s "…Y-You're terrible, Master. I told you I didn't want to.{#sp90_s1549_017}"
 
@@ -945,6 +958,7 @@ label sp90_scene_1549:
     $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # うふふ、みんな驚くわよっ！あら、ギーシュにモンモランシー……。
+    $ show_sprites(("l 1 happy",))
     voice "sp90_s1549_031"
     l "Ufufu, everyone will be surprised! Oh my, Guiche and Montmorency…{#sp90_s1549_031}"
 
@@ -956,6 +970,7 @@ label sp90_scene_1549:
     # [SPRITE   lay4     image=+555, level=160, dir=1A]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # ……やぁ、ルイズ。
+    $ show_sprites(("g 1", "m 1"))
     voice "sp90_s1549_036"
     th "…Oh, Louise.{#sp90_s1549_036}"
 
@@ -965,23 +980,27 @@ label sp90_scene_1549:
 
     # [SPRITE   lay3     image=+885, level=160, dir=2A]
     # ……今日はあの使い魔の彼は一緒じゃないの？
+    $ show_sprites(("g 1", "m 4"))
     voice "sp90_s1549_039"
     th "…Isn't that familiar of yours with you today?{#sp90_s1549_039}"
 
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # え、ええ。ちょっと。
+    $ show_sprites(("l 1", "m 4"))
     voice "sp90_s1549_042"
     l "Y-Y-Yes. Sort of.{#sp90_s1549_042}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay4     image=+563, level=160, dir=1A]
     # そ、そういえばこちらの美しい女性について是非……！
+    $ show_sprites(("g 1 shy", "m 4"))
     voice "sp90_s1549_045"
     th "S-Speaking of which, about this beautiful lady here, I simply must…!{#sp90_s1549_045}"
 
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # ギ、ギーシュ！
+    $ show_sprites(("g 1 shy", "m 1 angry"))
     voice "sp90_s1549_047"
     th "G-Guiche!{#sp90_s1549_047}"
 
@@ -989,22 +1008,26 @@ label sp90_scene_1549:
     th "Eep! Don't take her hand, Guiche!{#sp90_s1549_048}"
 
     # え、ええとね。こちらは……。
+    $ show_sprites(("l 1 sad", "m 1 angry"))
     voice "sp90_s1549_049"
     l "U-Um, well. This is…{#sp90_s1549_049}"
 
     # [SPRITE   lay3     image=+885, level=160, dir=2A]
     # あら？この香水はルイズと同じ……？
+    $ show_sprites(("l 1 sad", "m 4"))
     voice "sp90_s1549_051"
     th "Hm? This perfume is the same as Louise's…?{#sp90_s1549_051}"
 
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # ……んんっ？んんんん？ま、まさか！
+    $ show_sprites(("l 1 sad", "m 4 sad"))
     voice "sp90_s1549_053"
     th "…Mm? Mmmmm? N-No way!{#sp90_s1549_053}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay4     image=+555, level=160, dir=1A]
     # ど、どうした？モンモランシー？
+    $ show_sprites(("g 1", "m 4 sad"))
     voice "sp90_s1549_056"
     th "W-What's wrong, Montmorency?{#sp90_s1549_056}"
 
@@ -1016,33 +1039,39 @@ label sp90_scene_1549:
     th "…B-Busted. It's over. Goodbye, my youth!{#sp90_s1549_058}"
 
     # ……へっ？な、ななな、なんだってぇぇぇっ！
+    $ show_sprites(("g 1 angry", "m 4 sad"))
     voice "sp90_s1549_059"
     th "…Huh? W-Wh-Wh-What did you say!?{#sp90_s1549_059}"
 
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ……さ、さすがチェック厳しいわね。
+    $ show_sprites(("l 1", "m 4 sad"))
     voice "sp90_s1549_062"
     l "…Y-You certainly are thorough.{#sp90_s1549_062}"
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # 香水のモンモランシーをなめないことね。……けど、まあよく作ったものね。男の子だなんて分からないわよ。
+    $ show_sprites(("l 1", "m 1"))
     voice "sp90_s1549_064"
     th "Don't underestimate Montmorency the Fragrance. …But, well, you did a good job. No one would guess you're a boy.{#sp90_s1549_064}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay4     image=+572, level=160, dir=2A]
     # ど、どういうことだ！まさかこの女性が……サイトだなんて……。
+    $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1549_067"
     th "W-What's the meaning of this! Don't tell me this woman is… Saito…{#sp90_s1549_067}"
 
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # まったく、今日ばかりはあきれたわ。男を口説くなんて……。
+    $ show_sprites(("g 2 sad", "m 4 sad"))
     voice "sp90_s1549_069"
     th "Really, you never cease to amaze me — trying to pick up a man like that…{#sp90_s1549_069}"
 
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # こ、こんなに清楚で可憐なのに……。
+    $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1549_071"
     th "S-So neat and lovely, too…{#sp90_s1549_071}"
 
@@ -1083,6 +1112,7 @@ label sp90_scene_1550:
     $ dissolve_fx("l_whip", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # きゃいんっ！
+    $ show_sprites(None)
     voice "sp90_s1550_011"
     s "Kyaa!{#sp90_s1550_011}"
 
@@ -1764,6 +1794,7 @@ label sp90_scene_1564:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ……はぁ……はぁ……はぁ……。
+    $ show_sprites(None)
     voice "sp90_s1564_024"
     l "…Haah… haah… haah…{#sp90_s1564_024}"
 
@@ -3327,6 +3358,7 @@ label sp90_scene_1600:
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # ……さあ、お散歩はどこがいいかしら？
+    $ show_sprites(("l 1 happy", "s 1 sad"))
     voice "sp90_s1600_012"
     l "……Now, where would be a good place to walk?{#sp90_s1600_012}"
 
@@ -3336,12 +3368,14 @@ label sp90_scene_1600:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # あら？
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "sp90_s1600_015"
     l "Oh?{#sp90_s1600_015}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # こんにちは、モンモランシー。……ついでにギーシュも。
+    $ show_sprites(("l 1 happy",))
     voice "sp90_s1600_018"
     l "Hello, Montmorency.…… And Guiche too.{#sp90_s1600_018}"
 
@@ -3352,11 +3386,13 @@ label sp90_scene_1600:
     th "……{#sp90_s1600_022}"
 
     # ……。
+    $ show_sprites(("m 1", "g 1"))
     voice "sp90_s1600_023"
     th "……{#sp90_s1600_023}"
 
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # ……そ、そういうプレイ？
+    $ show_sprites(("m 4 sad", "g 1"))
     voice "sp90_s1600_025"
     th "……S-So that's the kind of 'play' you're into?{#sp90_s1600_025}"
 
@@ -3364,12 +3400,14 @@ label sp90_scene_1600:
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # なっ！バカ犬に教育しながら散歩させてるだけなんだからっ！
+    $ show_sprites(("l 1 angry",))
     voice "sp90_s1600_029"
     l "N-No! I'm just walking the stupid dog while teaching him a lesson!{#sp90_s1600_029}"
 
     # [SPRITE   lay1     x=224, y=0]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # そ、そう。倒錯してるのね。
+    $ show_sprites(("m 1 sad", "l 1 angry"))
     voice "sp90_s1600_032"
     th "I-I see. You're quite perverted, aren't you?{#sp90_s1600_032}"
 
@@ -3380,28 +3418,33 @@ label sp90_scene_1600:
     # [SPRITE   lay3     hide]
     # [SPRITE   lay4     image=+563, level=160, dir=1A]
     # くっ！な、なんだかしらんが……、ドキドキする光景だな！
+    $ show_sprites(("g 1 shy", "l 1 angry"))
     voice "sp90_s1600_036"
     th "Tch! I don't know what it is, but…… what a heart-pounding sight!{#sp90_s1600_036}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # ま、まて！妙な誤解をするんじゃない！ギーシュ！
+    $ show_sprites(("g 1 shy", "s 1 angry"))
     voice "sp90_s1600_039"
     s "W-Wait! Don't get the wrong idea! Guiche!{#sp90_s1600_039}"
 
     # [SPRITE   lay4     image=+559, level=160, dir=1A]
     # 貴様、ルイズに……。いや、羨ましくなんかないぞ！ぜんぜん羨ましくないんだからなっ！
+    $ show_sprites(("g 1 angry", "s 1 angry"))
     voice "sp90_s1600_041"
     th "You and Louise…… No, I'm not jealous! I'm not jealous at all, you hear!{#sp90_s1600_041}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay3     image=+889, level=160, dir=2A]
     # ギーシュ？あなたそれどういう意味？
+    $ show_sprites(("g 1 angry", "m 4 angry"))
     voice "sp90_s1600_044"
     th "Guiche? What do you mean by that?{#sp90_s1600_044}"
 
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # いやっ、そ、それは……。ち、違うんだモンモランシー……。
+    $ show_sprites(("g 1 sad", "m 4 angry"))
     voice "sp90_s1600_046"
     th "N-No, that was…… Th-That's not it, Montmorency……{#sp90_s1600_046}"
 
@@ -3409,12 +3452,14 @@ label sp90_scene_1600:
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # な、なに勝手に話を進めてるのよ！
+    $ show_sprites(("l 1 angry",))
     voice "sp90_s1600_050"
     l "W-What are you talking about on your own!{#sp90_s1600_050}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # そ、そうだぞ！お、俺達は……。
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "sp90_s1600_053"
     s "T-That's right! W-We're……{#sp90_s1600_053}"
 
@@ -3422,12 +3467,14 @@ label sp90_scene_1600:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # ……え、ええ。そうね。お邪魔しちゃったみたいで。
+    $ show_sprites(("m 4 sad",))
     voice "sp90_s1600_057"
     th "……Y-Yes. That's right. Looks like we interrupted.{#sp90_s1600_057}"
 
     # [SPRITE   lay3     x=-96, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # な、なによっ！そ、その生暖かい目をやめなさいっ！
+    $ show_sprites(("m 4 sad", "l 1 angry"))
     voice "sp90_s1600_060"
     l "W-What! S-Stop looking at me with those lukewarm eyes!{#sp90_s1600_060}"
 
@@ -3561,6 +3608,7 @@ label sp90_scene_1604:
     $ dissolve_fx("s_tied_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # な、なんだよ。これっ！なんで俺が縛られないとっ！
+    $ show_sprites(None)
     voice "sp90_s1604_007"
     s "W-What's this! Why do I have to be tied up!{#sp90_s1604_007}"
 
@@ -3898,6 +3946,7 @@ label sp90_scene_1612:
     $ dissolve_fx("s_tied", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # 今日はリンゴを２個。……ほら、手を出しなさい。
+    $ show_sprites(None)
     voice "sp90_s1612_007"
     l "Two apples today. …Come on, hold out your hand.{#sp90_s1612_007}"
 
@@ -4679,6 +4728,7 @@ label sp90_scene_1632:
     $ dissolve_fx("l_door_3", type="cg")
     # [SPRITE   lay1     hide]
     # もうっ、仕方ないわね。部屋に入っていいわよ。
+    $ show_sprites(None)
     voice "sp90_s1632_018"
     l "Honestly, I suppose it can't be helped. You can come back inside.{#sp90_s1632_018}"
 
@@ -4716,6 +4766,7 @@ label sp90_scene_1633:
     $ dissolve_fx("k_hug_3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ～～っ！
+    $ show_sprites(None)
     voice "sp90_s1633_009"
     s "Kircheeee!"
 
@@ -4743,6 +4794,7 @@ label sp90_scene_1634:
     $ dissolve_fx("k_hug_3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # キュルケ～～っ！
+    $ show_sprites(None)
     voice "sp90_s1634_009"
     s "Kircheeee!"
 
@@ -4774,6 +4826,7 @@ label sp90_scene_1635:
     $ dissolve_fx("k_hug_3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # あっ！ご、ごめんっ！
+    $ show_sprites(None)
     voice "sp90_s1635_009"
     s "Ah! I-I'm sorry!{#sp90_s1635_009}"
 
@@ -4841,6 +4894,7 @@ label sp90_scene_1637:
     $ dissolve_fx("l_door_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # な、なに考えてるのよ！バカ犬！
+    $ show_sprites(None)
     voice "sp90_s1637_010"
     l "W-What are you thinking?! You stupid dog!{#sp90_s1637_010}"
 
@@ -4905,6 +4959,7 @@ label sp90_scene_1638:
     $ dissolve_fx("l_door_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # な、なに考えてるのよ！キュルケ！
+    $ show_sprites(None)
     voice "sp90_s1638_012"
     l "W-What are you thinking, Kirche?!{#sp90_s1638_012}"
 
@@ -5311,6 +5366,7 @@ label sp90_scene_1648:
     $ dissolve_fx("l_door_3", type="cg")
     # [SPRITE   lay1     hide]
     # フ、フンだ！ならいいんだけど！あんたのご主人様はわたしだけなんだからね！
+    $ show_sprites(None)
     voice "sp90_s1648_016"
     l "H-Hmph! Then it's fine! Just remember I'm the only master you have!{#sp90_s1648_016}"
 
@@ -5924,31 +5980,37 @@ label sp90_scene_1665:
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # とりあえず、その手を離せギーシュ。
+    $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1665_004"
     s "Anyway, let go of my hand, Guiche.{#sp90_s1665_004}"
 
     # [SPRITE   lay4     image=+559, level=160, dir=1A]
     # き、きみはっ……！だ、駄目だ、この手を離すことができない！可憐なきみが男の子だったなんて！
+    $ show_sprites(("g 1 angry", "m 4 sad"))
     voice "sp90_s1665_006"
     th "Y-You…! N-No, I can't let go of this hand! That you, so lovely, were a boy!{#sp90_s1665_006}"
 
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # ……現実を見つめなさい。
+    $ show_sprites(("g 1 angry", "m 1 sad"))
     voice "sp90_s1665_008"
     th "…Face reality.{#sp90_s1665_008}"
 
     # [SPRITE   lay4     image=+572, level=160, dir=2A]
     # い、いや。そんなはずがない。これはきっと悪い夢だ……間違いない！
+    $ show_sprites(("g 2 sad", "m 1 sad"))
     voice "sp90_s1665_010"
     th "N-No. It can't be. This has to be a bad dream… I'm sure of it!{#sp90_s1665_010}"
 
     # [SPRITE   lay3     image=+889, level=160, dir=2A]
     # もうっ、情けないっ！
+    $ show_sprites(("g 2 sad", "m 4 angry"))
     voice "sp90_s1665_012"
     th "Honestly! Pathetic!{#sp90_s1665_012}"
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # ところで、何やってたのよ。あなた達？
+    $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1665_014"
     th "By the way, what were you two doing?{#sp90_s1665_014}"
 
@@ -5968,11 +6030,13 @@ label sp90_scene_1666:
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # いかがです。ギーシュさま？
+    $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1666_004"
     s "How's it going, Guiche-sama?{#sp90_s1666_004}"
 
     # [SPRITE   lay4     image=+559, level=160, dir=1A]
     # き、気持ち悪い声で話しかけるなぁ！
+    $ show_sprites(("g 1 angry", "m 4 sad"))
     voice "sp90_s1666_006"
     th "D-Don't talk to me in that creepy voice!{#sp90_s1666_006}"
 
@@ -5983,11 +6047,13 @@ label sp90_scene_1666:
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ……さ、さすがに声はどうしようもないか。
+    $ show_sprites(("l 1 sad", "m 4 sad"))
     voice "sp90_s1666_010"
     l "…E-Even so, the voice is beyond saving.{#sp90_s1666_010}"
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # ところで、なんであんな格好させてるの？
+    $ show_sprites(("l 1 sad", "m 1"))
     voice "sp90_s1666_012"
     th "By the way, why are you making him dress like that?{#sp90_s1666_012}"
 
@@ -6005,6 +6071,7 @@ label sp90_scene_1667:
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # ……な、なんだよ。この微妙な空気は！
+    $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1667_004"
     s "…W-What's with this awkward atmosphere!?{#sp90_s1667_004}"
 
@@ -6019,6 +6086,7 @@ label sp90_scene_1667:
 
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # な、なにしてたの？あなた達？
+    $ show_sprites(("g 1 sad", "m 1 sad"))
     voice "sp90_s1667_009"
     th "W-What were you two doing, anyway?{#sp90_s1667_009}"
 
@@ -6039,6 +6107,7 @@ label sp90_scene_1668:
     $ fade_fx("hallway")
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ええと……その……。
+    $ show_sprites(("l 1 sad", "m 1"))
     voice "sp90_s1668_005"
     l "Um… that's…{#sp90_s1668_005}"
 
@@ -6048,6 +6117,7 @@ label sp90_scene_1668:
     th "…………{#sp90_s1668_007}"
 
     # 女の子の気持ちを……ねえ。
+    $ show_sprites(("l 1 sad", "m 1 sad"))
     voice "sp90_s1668_008"
     th "A girl's feelings… you know.{#sp90_s1668_008}"
 
@@ -6058,21 +6128,25 @@ label sp90_scene_1668:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay4     image=+555, level=160, dir=1A]
     # たしかに、いい薬かもしれないな。
+    $ show_sprites(("g 1", "m 1 sad"))
     voice "sp90_s1668_012"
     th "Indeed, it might be a good medicine.{#sp90_s1668_012}"
 
     # [SPRITE   lay3     image=+885, level=160, dir=2A]
     # ……あなたにも必要よ。ギーシュ。
+    $ show_sprites(("g 1", "m 4"))
     voice "sp90_s1668_014"
     th "…You need it too, Guiche.{#sp90_s1668_014}"
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # それにしても……まるで別人ね……。
+    $ show_sprites(("g 1", "m 1"))
     voice "sp90_s1668_016"
     th "And yet… you're like a completely different person…{#sp90_s1668_016}"
 
     # [SPRITE   lay4     image=+572, level=160, dir=2A]
     # ……信じられん……。
+    $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1668_018"
     th "…I can't believe it…{#sp90_s1668_018}"
 
@@ -6104,6 +6178,7 @@ label sp90_scene_1669:
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # そ、そんなにきれいかしら……。
+    $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1669_004"
     s "A-am I really that pretty…{#sp90_s1669_004}"
 
@@ -6111,6 +6186,7 @@ label sp90_scene_1669:
     # [SPRITE   lay3     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # な、なに女言葉になってるのよっ！バカ犬っ！
+    $ show_sprites(("l 1 angry",))
     voice "sp90_s1669_008"
     l "W-what's with the girly talk?! Stupid dog!{#sp90_s1669_008}"
 
@@ -6120,11 +6196,13 @@ label sp90_scene_1669:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ……む。
+    $ show_sprites(("l 1",))
     voice "sp90_s1669_011"
     l "…Mm.{#sp90_s1669_011}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # 使い魔が女装に目覚めたなんて噂になったら大変なんだからっ。おおお、お仕置きよ！
+    $ show_sprites(("l 1 angry",))
     voice "sp90_s1669_013"
     l "If word got out that my familiar had taken up cross-dressing, it'd be a disaster! Ooh, it's punishment time!{#sp90_s1669_013}"
 
@@ -6167,6 +6245,7 @@ label sp90_scene_1670:
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # ……と、当然……かな？
+    $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1670_004"
     s "…W-well, of course… wouldn't you say?{#sp90_s1670_004}"
 
@@ -6174,6 +6253,7 @@ label sp90_scene_1670:
     # [SPRITE   lay3     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # な、なんですってぇぇ！
+    $ show_sprites(("l 1 angry",))
     voice "sp90_s1670_008"
     l "W-what did you saaay?!{#sp90_s1670_008}"
 
@@ -6224,27 +6304,32 @@ label sp90_scene_1671:
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # う、うれしくない……。
+    $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1671_004"
     s "I-I'm not happy…{#sp90_s1671_004}"
 
     # [SPRITE   lay3     image=+887, level=160, dir=2A]
     # え～っ、そうかしら？ねえ、ルイズ……。
+    $ show_sprites(("g 2 sad", "m 4 happy"))
     voice "sp90_s1671_006"
     th "Eh~? Are you sure? I mean, Louise…{#sp90_s1671_006}"
 
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # だ、だだ、誰がわたしよりですって？
+    $ show_sprites(("l 1 angry", "m 4 happy"))
     voice "sp90_s1671_009"
     l "W-who, who's better than me, did you say?!{#sp90_s1671_009}"
 
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # あら、ええと……ほら……。
+    $ show_sprites(("l 1 angry", "m 1 sad"))
     voice "sp90_s1671_011"
     th "Oh my, well… you know…{#sp90_s1671_011}"
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # ……む、胸はルイズの方があるんだからいいじゃない？
+    $ show_sprites(("l 1 angry", "m 1"))
     voice "sp90_s1671_013"
     th "…Mm, Louise has more up top, so it's fine, isn't it?{#sp90_s1671_013}"
 
@@ -6436,6 +6521,7 @@ label sp90_scene_1676:
     # [EVENT_CG event    image=+176, level=80]
     $ dissolve_fx("l_whip", type="cg")
     # 声が小さい！もっと大声で！
+    $ show_sprites(None)
     voice "sp90_s1676_013"
     l "Too quiet! Louder!{#sp90_s1676_013}"
 

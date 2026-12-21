@@ -14,6 +14,7 @@ label ch27_3_scene_994:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：……どうだーっ！！  [voice 12823]
+    $ show_sprites(("ak 1 sad", "s 8 angry"))
     voice "ch27_s_125"
     s "…How's that!?{#ch27_s_125}"
 
@@ -23,6 +24,7 @@ label ch27_3_scene_994:
 
     # [SPRITE   lay5     image=+473, level=160, dir=3B]
     # サイト：そうか……。  [voice 12824]
+    $ show_sprites(("ak 1 sad", "s 8 sad"))
     voice "ch27_s_126"
     s "I see…"
 
@@ -41,6 +43,7 @@ label ch27_3_scene_994:
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
     # キュルケ：ねえ、ルイズ。
+    $ show_sprites(None)
     voice "ch27_k_040"
     k "Hey, Louise. I don't know what spell you're chanting, but are you done yet?{#ch27_k_040}"
 
@@ -69,11 +72,13 @@ label ch27_3_scene_994:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # アキナ：くそぉ……。
+    $ show_sprites(("ak 1 sad", "s 2 sad"))
     voice "ch27_ak_008"
     ak "Damn… Losing to these guys…{#ch27_ak_008}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：でも、待ってな。
+    $ show_sprites(("ak 1 angry", "s 2 sad"))
     voice "ch27_ak_009"
     ak "But wait. Right now, this city will be surrounded by Reconquista's forces!{#ch27_ak_009}"
 
@@ -83,6 +88,7 @@ label ch27_3_scene_994:
     t "…{#ch27_t_042}"
 
     # サイト：ルイズ、まだか……？  [voice 12825]
+    $ show_sprites(("t 1", "s 2 sad"))
     voice "ch27_s_128"
     s "Louise—are you done yet?{#ch27_s_128}"
 
@@ -95,6 +101,7 @@ label ch27_3_scene_994:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # ルイズ：……！！  [voice 6966]
+    $ show_sprites(None)
     voice "ch27_l_068"
     l "…!!{#ch27_l_068}"
 
@@ -134,6 +141,7 @@ label ch27_3_scene_994:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # アキナ：なっ、なんだっ！？
+    $ show_sprites(("ak 1 angry", "s 2"))
     voice "ch27_ak_010"
     ak "Wha—what!? What did you people do!?{#ch27_ak_010}"
 
@@ -143,16 +151,19 @@ label ch27_3_scene_994:
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：見ての通りだって？
+    $ show_sprites(("ak 1 sad", "s 2"))
     voice "ch27_ak_011"
     ak "As I see it… Surely not—that many reinforcements…{#ch27_ak_011}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：あのルイズが召喚したっていうのかっ！？  [voice 164]
+    $ show_sprites(("ak 1 angry", "s 2"))
     voice "ch27_ak_012"
     ak "You mean that Louise summoned them!?{#ch27_ak_012}"
 
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # サイト：どうだ？
+    $ show_sprites(("ak 1 angry", "s 2 happy"))
     voice "ch27_s_130"
     s "Well? Isn't Louise's magic amazing?{#ch27_s_130}"
 
@@ -164,6 +175,7 @@ label ch27_3_scene_994:
     # [SPRITE   lay21    level=153]
     # [SPRITE   lay19    image=+942, level=152, dir=1A]
     # デルフリンガー：ああ、あの貴族の娘っ子は伝説だもんな。
+    $ show_sprites(("ak 1 angry", "d 1 happy", "s 2 happy"))
     voice "ch27_d_002"
     d "Ah, that noble girl is a legend, isn't she? Just like me and my partner here.{#ch27_d_002}"
 
@@ -171,6 +183,7 @@ label ch27_3_scene_994:
     # [SPRITE   lay21    hide]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # タバサ：伝説……？  [voice 15763]
+    $ show_sprites(("t 1 sad", "s 2 happy"))
     voice "ch27_t_043"
     t "Legend…?{#ch27_t_043}"
 
@@ -179,6 +192,7 @@ label ch27_3_scene_994:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
     # サイト：よーし、捕まえた。
+    $ show_sprites(("s 2 angry",))
     voice "ch27_s_132"
     s "All right—caught her. Really made me work for it.{#ch27_s_132}"
 
@@ -189,6 +203,7 @@ label ch27_3_scene_994:
 
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：タバサ……。  [voice 12830]
+    $ show_sprites(("t 1 sad", "s 2 sad"))
     voice "ch27_s_133"
     s "Tabitha…{#ch27_s_133}"
 
@@ -210,6 +225,7 @@ label ch27_3_scene_995:
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：ガリア王国には引き渡さないでくれないか。  [voice 12831]
+    $ show_sprites(("t 1 sad", "s 4 sad"))
     voice "ch27_s_134"
     s "Please—don't hand her over to Gallia.{#ch27_s_134}"
 
@@ -235,6 +251,7 @@ label ch27_3_scene_995:
 
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：あっ。  [voice 15765]
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_t_047"
     t "Ah."
 
@@ -251,11 +268,13 @@ label ch27_3_scene_996:
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # サイト：……タバサの判断に任せるよ。  [voice 12836]
+    $ show_sprites(("t 1 sad", "s 2"))
     voice "ch27_s_138"
     s "…I'll leave it to Tabitha's judgment.{#ch27_s_138}"
 
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：いいの？  [voice 15766]
+    $ show_sprites(("t 1", "s 2"))
     voice "ch27_t_048"
     t "Is that all right?{#ch27_t_048}"
 
@@ -265,16 +284,19 @@ label ch27_3_scene_996:
 
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # タバサ：うん……。  [voice 15767]
+    $ show_sprites(("t 1 sad", "s 2"))
     voice "ch27_t_049"
     t "…Mm."
 
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：それにしても、春奈も気の毒だよな。
+    $ show_sprites(("t 1 sad", "s 4 sad"))
     voice "ch27_s_140"
     s "Even so—poor Haruna. To end up like this because of a separate personality…{#ch27_s_140}"
 
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：別人格……。
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_t_050"
     t "Separate personality… Separate…{#ch27_t_050}"
 
@@ -291,6 +313,7 @@ label ch27_3_scene_997:
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：春奈には罪はないけど、アキナにはな……。  [voice 12838]
+    $ show_sprites(("t 1 sad", "s 4 sad"))
     voice "ch27_s_141"
     s "Haruna is innocent, but Akina isn't…{#ch27_s_141}"
 
@@ -300,6 +323,7 @@ label ch27_3_scene_997:
 
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：そう、アキナには……。
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_t_051"
     t "Yes—Akina… Ah.{#ch27_t_051}"
 
@@ -316,6 +340,7 @@ label ch27_3_scene_998:
     $ fade_fx("town_square_ruined")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
     # サイト：ん？
+    $ show_sprites(("t 1", "s 4"))
     voice "ch27_s_143"
     s "Hmm? What's wrong?{#ch27_s_143}"
 
@@ -326,6 +351,7 @@ label ch27_3_scene_998:
 
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：で、タバサ自身は、春奈のこと、
+    $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_s_144"
     s "So—what do you intend to do with Haruna yourself, Tabitha?{#ch27_s_144}"
 
@@ -335,6 +361,7 @@ label ch27_3_scene_998:
 
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：えっ、今か！？  [voice 12842]
+    $ show_sprites(("t 1", "s 2 sad"))
     voice "ch27_s_145"
     s "Eh, now!?{#ch27_s_145}"
 

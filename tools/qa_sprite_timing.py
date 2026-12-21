@@ -36,7 +36,8 @@ def source(n, sprites):
         if m := re.match(r'---- SCENE (\d+)', line):
             scene = int(m[1])
             layers, text = {}, ''
-        if m := re.search(r'\[SPRITE\s+(lay\d+)\s+(.*)', line):
+        # The PS2 text export calls lay0 LAYER even for Tabitha sprites.
+        if m := re.search(r'\[(?:SPRITE|LAYER)\s+(lay\d+)\s+(.*)', line):
             layer, args = m.groups()
             if 'hide' in args:
                 layers.pop(layer, None)
@@ -129,7 +130,7 @@ def audit(n, data, broad=False):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--broad', action='store_true', help='Include partial matches and multi-cue differences')
-    parser.add_argument('chapters', nargs='*', type=int, default=list(range(10)))
+    parser.add_argument('chapters', nargs='*', type=int, default=list(range(29)))
     args = parser.parse_args()
     data = tables()
     for n in args.chapters:

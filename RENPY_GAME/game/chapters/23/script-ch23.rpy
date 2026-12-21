@@ -50,6 +50,7 @@ label ch23_1_scene_849:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：サイトったら……。
+    $ show_sprites(("l 1 angry",))
     voice "ch23_l_002"
     l "Saito… Wake up already!{#ch23_l_002}"
 
@@ -90,6 +91,7 @@ label ch23_1_scene_850:
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：ご、ごめんルイズ！！
+    $ show_sprites(("l 1 angry", "s 5 sad"))
     voice "ch23_s_006"
     s "S-Sorry, Louise! I apologize for oversleeping, so please, just this once, let it go!!{#ch23_s_006}"
 
@@ -99,11 +101,13 @@ label ch23_1_scene_850:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：お仕置きなんて後っ！
+    $ show_sprites(("l 3 angry", "s 5 sad"))
     voice "ch23_l_004"
     l "Punishment later! This is no time for that!!{#ch23_l_004}"
 
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # サイト：……えっ？  [voice 12266]
+    $ show_sprites(("l 3 angry", "s 6 sad"))
     voice "ch23_s_008"
     s "…Eh?{#ch23_s_008}"
 
@@ -120,11 +124,13 @@ label ch23_1_scene_851:
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：うううっ、おはようルイズっ。
+    $ show_sprites(("l 1 angry", "s 5 sad"))
     voice "ch23_s_009"
     s "Ugh, good morning, Louise. I feel a bit sluggish today. Ah ha ha… Cough, cough… Ugh.{#ch23_s_009}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：えっ！？
+    $ show_sprites(("l 1 sad", "s 5 sad"))
     voice "ch23_l_005"
     l "Eh!? Wait a second. Do you have a fever?{#ch23_l_005}"
 
@@ -134,6 +140,7 @@ label ch23_1_scene_851:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：しっかりしてよ、もぉ……。  [voice 6671]
+    $ show_sprites(("l 1", "s 5 sad"))
     voice "ch23_l_007"
     l "Pull yourself together, honestly…{#ch23_l_007}"
 
@@ -150,11 +157,13 @@ label ch23_1_scene_852:
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+447, level=160, dir=2C]
     # サイト：ひ、平賀　才人は留守でーす。  [voice 12268]
+    $ show_sprites(("l 1 angry", "s 6 happy"))
     voice "ch23_s_010"
     s "H-Hiraga Saito is out.{#ch23_s_010}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：何バカなことやってるのよっ！
+    $ show_sprites(("l 3 angry", "s 6 happy"))
     voice "ch23_l_008"
     l "What nonsense are you spouting! This is serious!{#ch23_l_008}"
 
@@ -171,36 +180,43 @@ label ch23_1_scene_853:
     $ fade_fx("louise_room")
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：姫さまのお城が爆弾使いに襲われてるのよ！  [voice 6673]
+    $ show_sprites(("l 1 angry", "s 6 sad"))
     voice "ch23_l_009"
     l "The princess's castle has been attacked by the bomber!{#ch23_l_009}"
 
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：マジでっ！？  [voice 12269]
+    $ show_sprites(("l 1 angry", "s 5 angry"))
     voice "ch23_s_011"
     s "Seriously!?{#ch23_s_011}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：今すぐ出発よっ。  [voice 6674]
+    $ show_sprites(("l 3 angry", "s 5 angry"))
     voice "ch23_l_010"
     l "We're leaving right now.{#ch23_l_010}"
 
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：オーケー、１分１秒を争う事態なら、
+    $ show_sprites(("l 3 angry", "s 5"))
     voice "ch23_s_012"
     s "All right—if every second counts, let's take the Zero Fighter and fly there in a flash!{#ch23_s_012}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それが、ダメなのっ！  [voice 6675]
+    $ show_sprites(("l 1", "s 5"))
     voice "ch23_l_011"
     l "That's the problem!{#ch23_l_011}"
 
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：なんでさっ！？  [voice 12271]
+    $ show_sprites(("l 1", "s 5 angry"))
     voice "ch23_s_013"
     s "Why not!?{#ch23_s_013}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：爆弾使いの攻撃で、ゼロ戦も餌食に……。
+    $ show_sprites(("l 3 sad", "s 5 angry"))
     voice "ch23_l_012"
     l "The bomber's attack made the Zero Fighter prey too… It looks like it was destroyed this morning.{#ch23_l_012}"
 
@@ -213,6 +229,7 @@ label ch23_1_scene_853:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ちょっとぉ！！
+    $ show_sprites(("l 1 angry",))
     voice "ch23_l_013"
     l "Hey!! Where are you going!? Wait!!{#ch23_l_013}"
 
@@ -233,6 +250,7 @@ label ch23_1_scene_854:
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
     # サイト：マジかよ……。
+    $ show_sprites(("s 1 sad",))
     voice "ch23_s_015"
     s "No way… The right wing is blown off… There's no way this can fly…{#ch23_s_015}"
 
@@ -242,6 +260,7 @@ label ch23_1_scene_854:
     $ dissolve_fx("si_zero", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サイトさんっ！  [voice 14993]
+    $ show_sprites(None)
     voice "ch23_si_001"
     si "Saito-san!{#ch23_si_001}"
 
@@ -553,42 +572,50 @@ label ch23_1_scene_864:
     $ play_bgm("t21", fadein=1.0)
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：それから……。  [voice 15019]
+    $ show_sprites(("si 1",))
     voice "ch23_si_025"
     si "And also…{#ch23_si_025}"
 
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：なんだい、シエスタ？  [voice 12297]
+    $ show_sprites(("si 1", "s 1"))
     voice "ch23_s_038"
     s "What is it, Siesta?{#ch23_s_038}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：あとひとつだけ……。
+    $ show_sprites(("si 4 happy", "s 1"))
     voice "ch23_si_026"
     si "Just one more thing… Um, could you… let me do a little charm? A special one.{#ch23_si_026}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：とっておきかぁ。
+    $ show_sprites(("si 4 happy", "s 1 happy"))
     voice "ch23_s_039"
     s "A special one, huh? Sure, go ahead. What should I do?{#ch23_s_039}"
 
     # [SPRITE   lay2     image=+497, level=160, dir=1A]
     # シエスタ：じゃ、じゃあ……。
+    $ show_sprites(("si 1 shy", "s 1 happy"))
     voice "ch23_si_027"
     si "T-Then… Could you close your eyes for just a moment?{#ch23_si_027}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：目を？
+    $ show_sprites(("si 1 shy", "s 1"))
     voice "ch23_s_040"
     s "Close my eyes? Why?{#ch23_s_040}"
 
     # [SPRITE   lay2     image=+530, level=160, dir=2A]
     # シエスタ：ど、どうして……って、その、ええと……。
+    $ show_sprites(("si 4 shy", "s 1"))
     voice "ch23_si_028"
     si "W-Why… Well, um… It's embarrassing, that's…{#ch23_si_028}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：恥ずかしい？
+    $ show_sprites(("si 4 shy", "s 3 sad"))
     voice "ch23_s_041"
     s "Embarrassed? I don't really get it, but…{#ch23_s_041}"
 
@@ -596,6 +623,7 @@ label ch23_1_scene_864:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # サイト：これでいい？  [voice 12301]
+    $ show_sprites(None)
     voice "ch23_s_042"
     s "Is this okay?{#ch23_s_042}"
 
@@ -666,12 +694,14 @@ label ch23_1_scene_866:
     play sound sfx_0066
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：この声は、シルフィード！？  [voice 12305]
+    $ show_sprites(("s 1 angry",))
     voice "ch23_s_046"
     s "That voice is Sylphid!?{#ch23_s_046}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：あれはミス・タバサの……。  [voice 15029]
+    $ show_sprites(("si 1", "s 1 angry"))
     voice "ch23_si_035"
     si "That's Miss Tabitha's…{#ch23_si_035}"
 
@@ -680,6 +710,7 @@ label ch23_1_scene_866:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：ここにいたのねっ！
+    $ show_sprites(("l 3",))
     voice "ch23_l_014"
     l "There you are! We're taking Tabitha's Sylphid to the castle!{#ch23_l_014}"
 
@@ -701,24 +732,28 @@ label ch23_1_scene_867:
     play sound sfx_0067
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：乗って。  [voice 15646]
+    $ show_sprites(("t 1",))
     voice "ch23_t_001"
     t "Get on.{#ch23_t_001}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # モンモランシー：はあ、はあ、お待ちなさいったらっ！！  [voice 4110]
+    $ show_sprites(("m 1 angry",))
     voice "ch23_m_001"
     m "Hah, hah, wait for us!!{#ch23_m_001}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ルイズ、キュルケと、モンモンも
+    $ show_sprites(("s 1",))
     voice "ch23_s_047"
     s "Louise—are Kirche and Montmorency coming, too?{#ch23_s_047}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：いえ、違うわ。  [voice 6679]
+    $ show_sprites(("l 1", "s 1"))
     voice "ch23_l_015"
     l "No, they're not.{#ch23_l_015}"
 
@@ -728,33 +763,39 @@ label ch23_1_scene_867:
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：え、まじかよ。  [voice 12307]
+    $ show_sprites(("l 1", "s 1 angry"))
     voice "ch23_s_048"
     s "Eh, seriously?{#ch23_s_048}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # モンモランシー：その、まじ、ですわ。
+    $ show_sprites(("l 1", "m 4 sad"))
     voice "ch23_m_002"
     m "Y-Yes, seriously. Haruna vanished this morning.{#ch23_m_002}"
 
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # モンモランシー：今も探していたんですけど、
+    $ show_sprites(("l 1", "m 1 sad"))
     voice "ch23_m_003"
     m "We've been looking, but there's no trace of her anywhere.{#ch23_m_003}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：学院にも爆弾使いが来たわけだし、
+    $ show_sprites(("l 3", "m 1 sad"))
     voice "ch23_l_017"
     l "A bomber came to the academy, too, so I worried something might have happened…{#ch23_l_017}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：キュルケとモンモランシーに
+    $ show_sprites(("l 1", "m 1 sad"))
     voice "ch23_l_018"
     l "I asked Kirche and Montmorency to search for her.{#ch23_l_018}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ほんと、どこ行っちゃったのかしらね。
+    $ show_sprites(("k 1 sad", "m 1 sad"))
     voice "ch23_k_001"
     k "Honestly, where could she have gone? Even magic can't find her…{#ch23_k_001}"
 
@@ -762,11 +803,13 @@ label ch23_1_scene_867:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：とにかく、今は緊急事態だ。
+    $ show_sprites(("s 1 angry",))
     voice "ch23_s_049"
     s "Anyway, this is an emergency. Let's hurry to Tristain.{#ch23_s_049}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：キュルケ、モンモン。
+    $ show_sprites(("s 1",))
     voice "ch23_s_050"
     s "Kirche, Montmorency—can I leave Haruna to you?{#ch23_s_050}"
 
@@ -774,11 +817,13 @@ label ch23_1_scene_867:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # キュルケ：あたしがダーリンの頼みを断れると思う？
+    $ show_sprites(("k 1", "m 1"))
     voice "ch23_k_002"
     k "You think I'd refuse darling's request? We're in too deep to back out now. Right, Montmorency?{#ch23_k_002}"
 
     # [SPRITE   lay3     image=+885, level=160, dir=2A]
     # モンモランシー：仕方ありませんわね。
+    $ show_sprites(("k 1", "m 4"))
     voice "ch23_m_004"
     m "I suppose we must. I'll extend the range of my magic a little further.{#ch23_m_004}"
 
@@ -786,33 +831,39 @@ label ch23_1_scene_867:
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：ありがとう、助かる！  [voice 12310]
+    $ show_sprites(("s 3",))
     voice "ch23_s_051"
     s "Thanks. That helps.{#ch23_s_051}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：サイトさん。  [voice 15030]
+    $ show_sprites(("si 1 sad", "s 3"))
     voice "ch23_si_036"
     si "Saito-san."
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：シエスタ……。
+    $ show_sprites(("si 1 sad", "s 1 happy"))
     voice "ch23_s_052"
     s "Siesta… It's fine. We'll definitely come back. Definitely!{#ch23_s_052}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：はい！  [voice 15031]
+    $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch23_si_037"
     si "Yes!{#ch23_si_037}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：よし、行こう！
+    $ show_sprites(("si 1 happy", "s 1 angry"))
     voice "ch23_s_053"
     s "All right, let's go! Louise! Tabitha!{#ch23_s_053}"
 
     # [SPRITE   lay2     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：シルフィード。  [voice 15647]
+    $ show_sprites(("t 1", "s 1 angry"))
     voice "ch23_t_002"
     t "Sylphid."
 
@@ -829,6 +880,7 @@ label ch23_1_scene_867:
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0067
     # サイト：（俺達を乗せたシルフィードが、
+    $ show_sprites(None)
     th "Sylphid, carrying us, flapped her wings wider.{#ch23_s_054}"
 
     # [SPRITE   lay5     hide]
@@ -870,6 +922,7 @@ label ch23_1_scene_867:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # タバサ：着いた。  [voice 15649]
+    $ show_sprites(("l 1", "t 1"))
     voice "ch23_t_004"
     t "We're here.{#ch23_t_004}"
 
@@ -880,12 +933,14 @@ label ch23_1_scene_867:
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：爆弾使いのやつ、相当暴れたみたいだな。
+    $ show_sprites(("l 1", "s 2 sad"))
     voice "ch23_s_055"
     s "That bomber really went wild. The whole city's in confusion.{#ch23_s_055}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：街の人が逃げ出してる。  [voice 15650]
+    $ show_sprites(("t 1", "s 2 sad"))
     voice "ch23_t_005"
     t "People are running away.{#ch23_t_005}"
 
@@ -896,16 +951,19 @@ label ch23_1_scene_867:
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：何かって何よ！  [voice 6684]
+    $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch23_l_020"
     l "What do you mean, something!{#ch23_l_020}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：地震とか……戦争とかか？  [voice 12315]
+    $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch23_s_057"
     s "An earthquake… or a war?{#ch23_s_057}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：お城に行きましょう！
+    $ show_sprites(("l 3", "s 4 sad"))
     voice "ch23_l_021"
     l "Let's go to the castle! I'm worried about the princess!{#ch23_l_021}"
 

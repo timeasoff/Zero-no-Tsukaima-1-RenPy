@@ -24,6 +24,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # ハルナ：うん、いつまでもこの学院で……。
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch28_ha_001"
     ha "Yeah. I can't stay at this academy forever… It'd be wrong to keep relying on Louise and the others.{#ch28_ha_001}"
 
@@ -33,6 +34,7 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
+    $ show_sprites(("ha 1 happy", "s 3 sad"))
     voice "ch28_ha_002"
     ha "Hiraga-kun is Louise-san's familiar. Of course you're taken care of. But I'm not one, so…"
 
@@ -46,11 +48,13 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
+    $ show_sprites(("ha 1 shy", "s 3 sad"))
     voice "ch28_ha_003"
     ha "The thing is, Hiraga-kun… I've been scouted."
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ス、スカウトって、なんの？  [voice 9248]
+    $ show_sprites(("ha 1 shy", "s 3 angry"))
     voice "ch28_s_074"
     s "S-Scouted for what?"
 
@@ -64,6 +68,7 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：違うの。
+    $ show_sprites(("ha 1 happy", "s 3 angry"))
     voice "ch28_ha_005"
     ha "No. Someone from another troupe who saw that play liked me and scouted me.{#ch28_ha_005}"
 
@@ -73,16 +78,19 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：でもさ、劇団の世話になるってことは、
+    $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch28_s_076"
     s "But if you join a troupe, you'll have to perform in other towns, won't you?{#ch28_s_076}"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うん、そうだね。
+    $ show_sprites(("ha 1 sad", "s 1"))
     voice "ch28_ha_007"
     ha "Yeah. I probably won't get to see Hiraga-kun very often anymore."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
+    $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch28_ha_008"
     ha "But I'm looking forward to it. I get to see all sorts of towns in this world."
 
@@ -92,6 +100,7 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9251]
+    $ show_sprites(("ha 1 happy", "s 1 happy"))
     voice "ch28_s_077"
     s "I see. Yeah, that's right."
 
@@ -120,6 +129,7 @@ label ch28_2_scene_1008:
     # [BGM      bgm      play=+19]
     $ play_bgm("t18", fadein=1.0)
     # サイト：なあ、ルイズ……。
+    $ show_sprites(None)
     voice "ch28_s_079"
     s "Say, Louise… Why didn't Tabitha hand Haruna over to Gallia?{#ch28_s_079}"
 
@@ -131,6 +141,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # ルイズ：……えっ？
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch28_l_010"
     l "…Eh? You let Haruna go without knowing that?{#ch28_l_010}"
 
@@ -144,6 +155,7 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：どっちにだって、普通に聞けば教えてくれた
+    $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch28_l_011"
     l "Either way, you could have just asked normally and they'd have told you…{#ch28_l_011}"
 
@@ -153,11 +165,13 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：まあね。  [voice 4860]
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch28_l_012"
     l "Well, yes.{#ch28_l_012}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：だったら、俺にも教えてくれよ！  [voice 9257]
+    $ show_sprites(("l 1", "s 1"))
     voice "ch28_s_083"
     s "Then tell me, too!{#ch28_s_083}"
 
@@ -167,16 +181,19 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：分かったよ……。
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch28_s_084"
     s "All right… I'll go ask Tabitha, like you said…{#ch28_s_084}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：……ま、待ちなさいよ。
+    $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch28_l_014"
     l "…Wait. It'd be rude to bother Tabitha over something like that. I'll tell you myself.{#ch28_l_014}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：は、はい……。  [voice 9259]
+    $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch28_s_085"
     s "Y-Yes…"
 
@@ -185,6 +202,7 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：で、どうしてタバサはガリア王国に
+    $ show_sprites(("l 3 angry", "s 1"))
     voice "ch28_s_087"
     s "So—why didn't Tabitha hand Haruna over to Gallia?{#ch28_s_087}"
 
@@ -194,6 +212,7 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：ああ、それね。
+    $ show_sprites(("l 3", "s 1"))
     voice "ch28_l_015"
     l "Ah, that. Tabitha reported to Gallia like this.{#ch28_l_015}"
 
@@ -203,21 +222,25 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、そんな報告で向こうは納得したのか？
+    $ show_sprites(("l 3", "s 3 sad"))
     voice "ch28_s_089"
     s "Eh? They bought that report? They accepted it surprisingly easily…{#ch28_s_089}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：これはわたしの想像なんだけど……。
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch28_l_017"
     l "This is just my guess… But maybe Gallia was looking for Akina the bomber.{#ch28_l_017}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：え？  [voice 9263]
+    $ show_sprites(("l 3 sad", "s 3 angry"))
     voice "ch28_s_090"
     s "Eh?{#ch28_s_090}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：聞けば、ガリア王国でも相当の被害が
+    $ show_sprites(("l 3", "s 3 angry"))
     voice "ch28_l_018"
     l "Apparently Gallia suffered quite a bit, too.{#ch28_l_018}"
 
@@ -227,6 +250,7 @@ label ch28_2_scene_1008:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：なんだ、そうだったんだ。
+    $ show_sprites(("l 3", "s 1"))
     voice "ch28_s_091"
     s "I see. So that's how it was. I thought they knew the whole mechanism…{#ch28_s_091}"
 
@@ -247,6 +271,7 @@ label ch28_2_scene_1008:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（結局のところ、春奈の別人格であるアキナは
+    $ show_sprites(None)
     th "In the end, Akina—Haruna's other personality—still seems to linger a little.{#ch28_s_093}"
 
     # サイト：（春奈には内緒だが、魔法の薬を飲むよう、
@@ -265,6 +290,7 @@ label ch28_2_scene_1008:
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
     # サイト：（そんなわけで、学院から春奈が去ったあとは、
+    $ show_sprites(None)
     th "And so, after Haruna left the academy, life resumed much as before… But…{#ch28_s_096}"
 
     # サイト：（ひとつだけ、変わったことがあるんだ……）
@@ -279,6 +305,7 @@ label ch28_2_scene_1008:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：もうっ！
+    $ show_sprites(("l 3 angry",))
     voice "ch28_l_021"
     l "Honestly! Why does Tabitha sit next to Saito every single day!?{#ch28_l_021}"
 
@@ -294,6 +321,7 @@ label ch28_2_scene_1008:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # タバサ：座りたいから。  [voice 15403]
+    $ show_sprites(None)
     voice "ch28_t_040"
     t "Because I want to.{#ch28_t_040}"
 
@@ -397,6 +425,7 @@ label ch28_2_scene_1008:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（……というわけで、ルイズの悩みの種を
+    $ show_sprites(None)
     th "…And so Tabitha, who'd added one more worry to Louise's life, was still reading as always…{#ch28_s_105}"
 
     # サイト：（だけど、俺のすぐそばで本を読んでる

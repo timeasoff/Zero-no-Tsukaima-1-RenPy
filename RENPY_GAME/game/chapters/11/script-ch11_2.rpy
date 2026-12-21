@@ -31,6 +31,7 @@ label ch11_2:
     $ show_sprites(None)
     # [SPRITE lay5 image=+394, level=160, dir=1A]
     # サイト：（……駄目だ。 / どこにもいない）
+    $ show_sprites(("s 1 angry",))
     s "No good. / She's nowhere.{#ch11_s_013}"
     # JA(no voice): サイト：（……駄目だ。 / どこにもいない）
     # [SPRITE lay5 hide]
@@ -39,6 +40,7 @@ label ch11_2:
     $ fade_fx("classroom")
     # [SPRITE lay5 image=+396, level=160, dir=1A]
     # サイト：（どこに行ったんだよ。 / まさかホントに……）
+    $ show_sprites(("s 1 sad",))
     s "Where did she go? / Don't tell me she really…{#ch11_s_014}"
     # JA(no voice): サイト：（どこに行ったんだよ。 / まさかホントに……）
     # [SPRITE lay5 hide]
@@ -47,6 +49,7 @@ label ch11_2:
     $ fade_fx("yard")
     # [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：（……そうだ、森！ / まだ、あそこには行っていなかった！）
+    $ show_sprites(("s 1",))
     s "…That's right, the forest! / I haven't checked there yet!{#ch11_s_015}"
     # JA(no voice): サイト：（……そうだ、森！ / まだ、あそこには行っていなかった！）
     # [SPRITE lay5 hide]
@@ -63,16 +66,19 @@ label ch11_2:
     # [BGM bgm play=+17 → t16]
     $ play_bgm("t16", fadein=1.0)
     # サイト：（……いた、春奈だ！）
+    $ show_sprites(("ha 1 sad",))
     s "…There she is, Haruna!{#ch11_s_016}"
     # JA[13228]: サイト：（……いた、春奈だ！） — PROVISIONAL (dup of 13228)
     # [SPRITE lay7 image=+955, level=160, dir=1A]
     # ハルナ：平賀くん！ / どうしてこんなところに！？ [voice 2559]
+    $ show_sprites(("ha 1 angry",))
     voice "ch11_ha_001"
     ha "Hiragan-kun! / Why are you in a place like this!?{#ch11_ha_001}"
     # JA[2559]: ハルナ：平賀くん！ / どうしてこんなところに！？
     # [SPRITE lay7 x=-96, y=0]
     # [SPRITE lay5 image=+427, level=160, dir=2A]
     # サイト：どうしてこんなところにじゃないよ！ [voice 13228]
+    $ show_sprites(("ha 1 angry", "s 3 angry"))
     voice "ch11_s_017"
     s "That's not 'why are you here'!{#ch11_s_017}"
     # JA[13228]: サイト：どうしてこんなところにじゃないよ！
@@ -82,11 +88,13 @@ label ch11_2:
     # JA[13229]: サイト：春奈が急にいなくなったりするから、こっちは大騒ぎだぞ！
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # ハルナ：えっ……。 / あの、その……。 [voice 2560]
+    $ show_sprites(("ha 1 sad", "s 3 angry"))
     voice "ch11_ha_002"
     ha "Eh… / Um, well…{#ch11_ha_002}"
     # JA[2560]: ハルナ：えっ……。 / あの、その……。
     # [SPRITE lay5 image=+394, level=160, dir=1A]
     # サイト：シエスタなんか、悩んでる春奈を見てたから、 / 縁起でもないこと考えだすし……。 [voice 13230]
+    $ show_sprites(("ha 1 sad", "s 1 angry"))
     voice "ch11_s_019"
     s "Even Siesta, seeing you worried, / started thinking the worst…{#ch11_s_019}"
     # JA[13230]: サイト：シエスタなんか、悩んでる春奈を見てたから、縁起でもないこと考えだすし……。
@@ -101,6 +109,7 @@ label ch11_2:
     # JA[2561]: ハルナ：ご、ごめんなさい。 / 静かに考えたくて。
     # [SPRITE lay5 image=+396, level=160, dir=1A]
     # サイト：やっぱり、ウェザリーさんからの誘いのこと？ [voice 13232]
+    $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch11_s_021"
     s "As I thought, it's about Weatherly-san's offer?{#ch11_s_021}"
     # JA[13232]: サイト：やっぱり、ウェザリーさんからの誘いのこと？
@@ -115,6 +124,7 @@ label ch11_2:
     # CG placeholder
     $ dissolve_fx("ha_hug_s_2", type="cg")
     # ハルナ：ホントはね、最初から返事は決まってたの。 / 私がこの世界で生きてくためって考えればね。 [voice 2563]
+    $ show_sprites(None)
     voice "ch11_ha_005"
     ha "Actually, my answer was decided from the start. / If I think about living in this world…{#ch11_ha_005}"
     # JA[2563]: ハルナ：ホントはね、最初から返事は決まってたの。 / 私がこの世界で生きてくためって考えればね。
@@ -227,12 +237,14 @@ label ch11_2:
     $ play_bgm("t18", fadein=1.0)
     # [SPRITE lay7 image=+951, level=160, dir=1A]
     # ハルナ：それでは皆さん、短い間でしたが / お世話になりました。 [voice 2578]
+    $ show_sprites(("ha 1",))
     voice "ch11_ha_020"
     ha "Well then, everyone, it was short, but / thank you for everything.{#ch11_ha_020}"
     # JA[2578]: ハルナ：それでは皆さん、短い間でしたがお世話になりました。
     # [SPRITE lay7 x=-96, y=0]
     # [SPRITE lay1 image=+304, level=160, dir=1A]
     # ルイズ：劇団でも頑張ってね、ハルナ。 [voice 7168]
+    $ show_sprites(("ha 1", "l 1 happy"))
     voice "ch11_l_009"
     l "Do your best at the troupe too, Haruna.{#ch11_l_009}"
     # JA[7168]: ルイズ：劇団でも頑張ってね、ハルナ。
@@ -242,12 +254,14 @@ label ch11_2:
     # JA[2579]: ハルナ：ルイズさん、いろいろありがとうございました。平賀くんのことよろしくお願いします。
     # [SPRITE lay1 image=+337, level=160, dir=2A]
     # ルイズ：大丈夫よ。 [voice 7169]
+    $ show_sprites(("ha 1", "l 3 happy"))
     voice "ch11_l_010"
     l "It's fine.{#ch11_l_010}"
     # JA[7169]: ルイズ：大丈夫よ。
     # [SPRITE lay1 hide]
     # [SPRITE lay2 image=+495, level=160, dir=1A]
     # シエスタ：さ、さびしくなります。 / ハルナさん……。 [voice 15132]
+    $ show_sprites(("ha 1", "si 1 sad"))
     voice "ch11_si_013"
     si "It's gonna be… lonely. / Haruna-san…{#ch11_si_013}"
     # JA[15132]: シエスタ：さ、さびしくなります。ハルナさん……。
@@ -257,11 +271,13 @@ label ch11_2:
     # JA[15133]: シエスタ：た、旅先では生水とか飲んじゃダメですよ。変な人についていかないでね。それから……それから……。
     # [SPRITE lay7 image=+953, level=160, dir=1A]
     # ハルナ：もう、シエスタさんったら。 / 私、そんなに子供じゃないですよ。 [voice 2580]
+    $ show_sprites(("ha 1 happy", "si 1 sad"))
     voice "ch11_ha_022"
     ha "Geez, Siesta-san. / I'm not that much of a child.{#ch11_ha_022}"
     # JA[2580]: ハルナ：もう、シエスタさんったら。私、そんなに子供じゃないですよ。
     # [SPRITE lay2 image=+528, level=160, dir=2A]
     # シエスタ：そ、そうですよね……。 [voice 15134]
+    $ show_sprites(("ha 1 happy", "si 4 sad"))
     voice "ch11_si_015"
     si "R-right, of course…{#ch11_si_015}"
     # JA[15134]: シエスタ：そ、そうですよね……。
@@ -271,46 +287,54 @@ label ch11_2:
     # [LAYER lay0 hide] [SPRITE lay6 hide]
     # [SPRITE lay3 image=+852, level=160, dir=1A] [SPRITE lay4 image=+561, level=160, dir=1A]
     # モンモランシー：どうしたの？ / ２人とも難しい顔して。 [voice 4158]
+    $ show_sprites(("m 1", "g 1 sad"))
     voice "ch11_m_001"
     m "What's wrong? / You both have such difficult faces.{#ch11_m_001}"
     # JA[4158]: モンモランシー：どうしたの？２人とも難しい顔して。
     # [SPRITE lay4 image=+572, level=160, dir=2A]
     # ギーシュ：あんなかわいい子がいなくなるのは残念だな / って、イタタ……。 / つねらないで、モンモランシー！ [voice 1538]
+    $ show_sprites(("m 1", "g 2 sad"))
     voice "ch11_g_001"
     g "It's a shame such a cute girl is leaving / Ow… / Don't pinch me, Montmorency!{#ch11_g_001}"
     # JA[1538]: ギーシュ：あんなかわいい子がいなくなるのは残念だなって、イタタ…つねらないで、モンモランシー！
     # [SPRITE lay3 hide] [SPRITE lay4 hide]
     # [SPRITE lay20 image=+1063, level=160, dir=1A]
     # ウェザリー：あらあら、人気者なのね。 / ハルナ。 [voice 16081]
+    $ show_sprites(("w 1 happy",))
     voice "ch11_w_001"
     w "My my, you're popular. / Haruna.{#ch11_w_001}"
     # JA[16081]: ウェザリー：あらあら、人気者なのね。ハルナ。
     # [SPRITE lay20 x=224, y=0]
     # [SPRITE lay7 image=+951, level=160, dir=1A]
     # ハルナ：ウェザリーさん。 [voice 2581]
+    $ show_sprites(("ha 1", "w 1 happy"))
     voice "ch11_ha_023"
     ha "Weatherly-san.{#ch11_ha_023}"
     # JA[2581]: ハルナ：ウェザリーさん。
     # [SPRITE lay20 hide]
     # [SPRITE lay9 image=+929, level=160, dir=1A]
     # コルベール：ハルナ、体には気をつけるように。 / 旅暮らしでは、ふとしたことが大きな病気に / つながるものです。 [voice 1204]
+    $ show_sprites(("ha 1", "c 1"))
     voice "ch11_c_001"
     c "Haruna, take care of your health. / In a traveling life, small things can lead to serious illness.{#ch11_c_001}"
     # JA[1204]: コルベール：ハルナ、体には気をつけるように。旅暮らしでは、ふとしたことが大きな病気につながるものです。
     # [SPRITE lay9 hide]
     # [SPRITE lay10 image=+920, level=160, dir=1A]
     # オスマン：学院には気軽に立ち寄られよ。 / 一座のきれいどころもつれての。 [voice 4511]
+    $ show_sprites(("ha 1", "o 1 happy"))
     voice "ch11_o_001"
     o "Feel free to drop by the academy. / Bring the troupe's beauties with you.{#ch11_o_001}"
     # JA[4511]: オスマン：学院には気軽に立ち寄られよ。一座のきれいどころもつれての。
     # [SPRITE lay7 hide]
     # [SPRITE lay20 image=+1063, level=160, dir=1A]
     # ウェザリー：け、検討しておきましょう。 [voice 16082]
+    $ show_sprites(("w 1 happy", "o 1 happy"))
     voice "ch11_w_002"
     w "W-we'll consider it.{#ch11_w_002}"
     # JA[16082]: ウェザリー：け、検討しておきましょう。
     # [SPRITE lay10 image=+926, level=160, dir=1A]
     # オスマン：くれぐれもきれいどころでの。 [voice 4512]
+    $ show_sprites(("w 1 happy", "o 1 shy"))
     voice "ch11_o_002"
     o "Make sure it's the beauties.{#ch11_o_002}"
     # JA[4512]: オスマン：くれぐれもきれいどころでの。
@@ -321,6 +345,7 @@ label ch11_2:
     # [SPRITE lay10 hide] [SPRITE lay20 hide]
     # [SPRITE lay7 image=+951, level=160, dir=1A] [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：春奈……。 [voice 13242]
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch11_s_030"
     s "Haruna…{#ch11_s_030}"
     # JA[13242]: サイト：春奈…。
@@ -335,6 +360,7 @@ label ch11_2:
     # [SPRITE lay5 hide]
     # [SPRITE lay6 image=+715, level=160, dir=2A]
     # キュルケ：……。 [voice 3814]
+    $ show_sprites(("ha 1", "k 4 sad"))
     voice "ch11_k_001"
     k "…{#ch11_k_001}"
     # JA[3814]: キュルケ：…。
@@ -351,6 +377,7 @@ label ch11_2:
     # [BGM bgm play=+28 → t27]
     $ play_bgm("t27", fadein=1.0)
     # ハルナ：キュルケさん、そんなにひっぱらないで / ください。 [voice 2583]
+    $ show_sprites(("ha 1 angry", "k 1 sad"))
     voice "ch11_ha_025"
     ha "Kirche-san, please don't pull me so hard.{#ch11_ha_025}"
     # JA[2583]: ハルナ：キュルケさん、そんなにひっぱらないでください。
@@ -360,16 +387,19 @@ label ch11_2:
     # JA[3816]: キュルケ：ウェザリーに気を許してはだめよ。
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # ハルナ：えっ、それはどういう？ [voice 2584]
+    $ show_sprites(("ha 1 sad", "k 1 sad"))
     voice "ch11_ha_026"
     ha "Eh, what do you mean?{#ch11_ha_026}"
     # JA[2584]: ハルナ：えっ、それはどういう？
     # [SPRITE lay6 image=+713, level=160, dir=2A]
     # キュルケ：しっ！ / 証拠はないの。 [voice 3817]
+    $ show_sprites(("ha 1 sad", "k 4 angry"))
     voice "ch11_k_004"
     k "Shh! / There's no proof.{#ch11_k_004}"
     # JA[3817]: キュルケ：しっ！証拠はないの。
     # [SPRITE lay6 image=+711, level=160, dir=2A]
     # キュルケ：まあ、女の子の旅暮らしへの注意って / とこかしら。 / とにかくいいわね？ [voice 3818]
+    $ show_sprites(("ha 1 sad", "k 4 happy"))
     voice "ch11_k_005"
     k "Well, consider it advice for a girl's traveling life. / Anyway, got it?{#ch11_k_005}"
     # JA[3818]: キュルケ：まあ、女の子の旅暮らしへの注意ってとこかしら。とにかくいいわね？
@@ -386,6 +416,7 @@ label ch11_2:
     # [BGM bgm play=+19 → t18]
     $ play_bgm("t18", fadein=1.0)
     # ウェザリー：じゃあ、そろそろ……。 [voice 16084]
+    $ show_sprites(("ha 1 sad", "w 1"))
     voice "ch11_w_004"
     w "Well then, it's about time…{#ch11_w_004}"
     # JA[16084]: ウェザリー：じゃあ、そろそろ…。
@@ -414,11 +445,13 @@ label ch11_2_scene_474:
     # [SPRITE lay20 hide]
     # [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：じゃあ、頑張ってな。 [voice 13244]
+    $ show_sprites(("ha 1 sad", "s 1"))
     voice "ch11_s_032"
     s "Then, do your best.{#ch11_s_032}"
     # JA[13244]: サイト：じゃあ、頑張ってな。
     # [SPRITE lay7 image=+953, level=160, dir=1A]
     # ハルナ：うん……。 / 約束する。 / じゃあね、バイバイ。 [voice 2586]
+    $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch11_ha_028"
     ha "Yeah… / I promise. / Well then, bye-bye.{#ch11_ha_028}"
     # JA[2586]: ハルナ：うん…。約束する。じゃあね、バイバイ。
@@ -437,28 +470,33 @@ label ch11_2_scene_475:
     # [SPRITE lay20 hide]
     # [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：手紙、書くよ。 [voice 13245]
+    $ show_sprites(("ha 1 sad", "s 1"))
     voice "ch11_s_033"
     s "I'll write letters.{#ch11_s_033}"
     # JA[13245]: サイト：手紙、書くよ。
     # [SPRITE lay7 image=+951, level=160, dir=1A]
     # ハルナ：うん、私も。 [voice 2587]
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch11_ha_029"
     ha "Yeah, me too.{#ch11_ha_029}"
     # JA[2587]: ハルナ：うん、私も。
     # [SPRITE lay5 image=+429, level=160, dir=2A]
     # サイト：あ、でも、こっちの文字分かんないんだった。 / 郵便の人にあて先とか分かるかな？ [voice 13246]
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch11_s_034"
     s "Ah, but I don't know the writing here. / Will the postman understand the address?{#ch11_s_034}"
     # JA[13246]: サイト：あ、でも、こっちの文字分かんないんだった。郵便の人にあて先とか分かるかな？
     # [SPRITE lay7 hide]
     # [SPRITE lay1 image=+341, level=160, dir=2A]
     # ルイズ：それくらいは、わたしが書いてあげるわよ。 [voice 7170]
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch11_l_011"
     l "That much, I'll write for you.{#ch11_l_011}"
     # JA[7170]: ルイズ：それくらいは、わたしが書いてあげるわよ。
     $ tndl(30)
     # [SPRITE lay5 image=+423, level=160, dir=2A]
     # サイト：ルイズ……。 / ありがとう。 [voice 13247]
+    $ show_sprites(("l 3 sad", "s 3"))
     voice "ch11_s_035"
     s "Louise… / Thanks.{#ch11_s_035}"
     # JA[13247]: サイト：ルイズ…。ありがとう。
@@ -477,11 +515,13 @@ label ch11_2_scene_476:
     # [SPRITE lay20 hide]
     # [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：大丈夫！ / また会えるさ。 [voice 13248]
+    $ show_sprites(("ha 1 sad", "s 1"))
     voice "ch11_s_036"
     s "It's okay! / We'll meet again.{#ch11_s_036}"
     # JA[13248]: サイト：大丈夫！また会えるさ。
     # [SPRITE lay7 image=+951, level=160, dir=1A]
     # ハルナ：そうね、そうだよね！ [voice 2588]
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch11_ha_030"
     ha "Right, that's true!{#ch11_ha_030}"
     # JA[2588]: ハルナ：そうね、そうだよね！
@@ -506,12 +546,14 @@ label ch11_2_scene_477:
     $ fade_fx("yard")
     # [SPRITE lay1 image=+306, level=160, dir=1A]
     # ルイズ：まったく、なにを雰囲気だしてるのかしら。 [voice 7171]
+    $ show_sprites(("l 1 angry",))
     voice "ch11_l_012"
     l "Honestly, what's with the atmosphere?{#ch11_l_012}"
     # JA[7171]: ルイズ：まったく、なにを雰囲気だしてるのかしら。
     # [SPRITE lay1 hide]
     # [SPRITE lay20 image=+1063, level=160, dir=1A]
     # ウェザリー：では、次の舞台でのハルナの活躍を楽しみに / しておいてください。 [voice 16085]
+    $ show_sprites(("w 1 happy",))
     voice "ch11_w_005"
     w "Well then, please look forward to Haruna's performance on the next stage.{#ch11_w_005}"
     # JA[16085]: ウェザリー：では、次の舞台でのハルナの活躍を楽しみにしておいてください。
@@ -527,6 +569,7 @@ label ch11_2_scene_477:
     # [SPRITE lay20 hide]
     # [SPRITE lay5 image=+429, level=160, dir=2A]
     # サイト：春奈……。 [voice 13250]
+    $ show_sprites(("s 3 sad",))
     voice "ch11_s_038"
     s "Haruna…{#ch11_s_038}"
     # JA[13250]: サイト：春奈…。

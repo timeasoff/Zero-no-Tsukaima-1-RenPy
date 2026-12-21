@@ -73,8 +73,8 @@ label ch7:
     # [BG +41 → room_bed]
     $ fade_fx("room_bed", new_music="t4")
     # [lay1 +306 → l 1 angry]
-    $ show_sprites(("l 1 angry"))
     # [MSGON      msgon()] — не портируется
+    $ show_sprites(("l 1 angry",))
     voice "ch7_l_001"
     l "Good grief! As it turns out, we went and wasted a whole day yesterday, all for nothing!{#ch7_l_001}"
     # JA[7341]: まったくもう！ / 結局、昨日はまるまる１日、 / 無駄に過ごしちゃったじゃないの！
@@ -107,12 +107,12 @@ label ch7:
     # [lay5 hide]
     $ show_sprites(None)
     # [lay6 +676 → k 1]
-    $ show_sprites(("k 1"))
+    $ show_sprites(("k 1",))
     voice "ch7_k_001"
     k "You two are lively for this early in the morning.{#ch7_k_001}"
     # JA[3833]: 朝からにぎやかね、あんた達。
     # [lay6 +709 → k 4]
-    $ show_sprites(("k 4"))
+    $ show_sprites(("k 4",))
     voice "ch7_k_002"
     k "There's something important I want to talk about, if I may? It's about the bomb user.{#ch7_k_002}"
     # JA[3834]: 大事な話があるんだけど、いいかしら？ / 爆弾使いのことなんだけど。
@@ -133,12 +133,12 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(("k 1"))
     # [lay2 +489 → si 1]
-    $ show_sprites(("k 1", "si 1"))
+    $ show_sprites(("si 1", "k 1"))
     voice "ch7_si_001"
     si "And where is that?{#ch7_si_001}"
     # JA[15156]: それってどこですか？
     # [lay6 +709 → k 4]
-    $ show_sprites(("k 4", "si 1"))
+    $ show_sprites(("si 1", "k 4"))
     voice "ch7_k_005"
     k "The theater. Just to be thorough — I had already been looking into it since before, you know.{#ch7_k_005}"
     # JA[3837]: 劇場よ。 / 念のため、前から調べは進めていたんだけどね。
@@ -348,6 +348,7 @@ label ch7:
     $ play_bgm("t4", fadein=1.0)
     # [BG +41 → room_bed]
     $ fade_fx("room_bed")
+    $ show_sprites(("l 1 angry", "k 1"))
     voice "ch7_k_010"
     k "Louise had Louise's role, and I had mine. So please don't take it out on Her Majesty.{#ch7_k_010}"
     # JA[3842]: ルイズにはルイズの、あたしにはあたしの / 役割があったってことよ。 / そのことについて女王陛下を責めないであげて。
@@ -359,12 +360,12 @@ label ch7:
     # [lay6 hide]
     $ show_sprites(("l 1 sad"))
     # [lay8 +781 → h 3 sad]
-    $ show_sprites(("l 1 sad", "h 3 sad"))
+    $ show_sprites(("l 1 sad", "h 2 sad"))
     voice "ch7_h_001"
     h "Louise… I'm sorry.{#ch7_h_001}"
     # JA[813]: ルイズ……。 / ごめんなさい。
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1", "h 3 sad"))
+    $ show_sprites(("l 1", "h 2 sad"))
     voice "ch7_l_016"
     l "No, not at all. If that is what Your Highness has decided, I have nothing to say.{#ch7_l_016}"
     # JA[7356]: いえ、いいんです。 / それが姫さまが決めたことなら、 / わたしは何も言いません。
@@ -373,13 +374,13 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(None)
     # [lay6 +676 → k 1]
-    $ show_sprites(("k 1"))
+    $ show_sprites(("k 1",))
     voice "ch7_k_011"
     k "Now, as for what the investigation turned up…{#ch7_k_011}"
     # JA[3843]: 調査の結果判明したことだけど……。
     # [lay6 y=0,x=-96]
     # [lay5 +394 → s 1 angry]
-    $ show_sprites(("s 1 angry", "k 1"))
+    $ show_sprites(("k 1", "s 1 angry"))
     voice "ch7_s_013"
     s "So there was something suspicious after all.{#ch7_s_013}"
     # JA[13493]: なにか怪しい点があったんだな。
@@ -387,19 +388,19 @@ label ch7:
     k "Yes. For one thing, that theater sees more people coming and going than an actual production would need.{#ch7_k_012}"
     # JA[3844]: ええ。 / まず、あの劇場は、実際の公演に必要な / 人手以上に、人間の出入りがあるわ。
     # [lay6 +682 → k 1 sad]
-    $ show_sprites(("s 1 angry", "k 1 sad"))
+    $ show_sprites(("k 1 sad", "s 1 angry"))
     voice "ch7_k_013"
     k "And another thing — for a little playhouse serving commoners, quite a few people of rather high station have been coming and going there.{#ch7_k_013}"
     # JA[3845]: それにね、庶民相手の芝居小屋にしては、 / どうも身分が高そうな人達も出入りしてるの。
     # [lay5 hide]
     $ show_sprites(("k 1 sad"))
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1", "k 1 sad"))
+    $ show_sprites(("k 1 sad", "l 1"))
     voice "ch7_l_017"
     l "Huh? You mean…{#ch7_l_017}"
     # JA[7357]: え？ / それって……。
     # [lay6 +676 → k 1]
-    $ show_sprites(("l 1", "k 1"))
+    $ show_sprites(("k 1", "l 1"))
     voice "ch7_k_014"
     k "Incognito, presumably, but most likely nobles of Tristain itself.{#ch7_k_014}"
     # JA[3846]: お忍びだろうけど、おそらくトリステイン国内の / 貴族達でしょうね。
@@ -408,13 +409,13 @@ label ch7:
     # [lay1 hide]
     $ show_sprites(None)
     # [lay8 +781 → h 3 sad]
-    $ show_sprites(("h 3 sad"))
+    $ show_sprites(("h 2 sad",))
     voice "ch7_h_002"
     h "So… it is as I thought.{#ch7_h_002}"
     # JA[814]: やはり……そうですか。
     # [lay8 y=0,x=-96]
     # [lay5 +396 → s 1 sad]
-    $ show_sprites(("s 1 sad", "h 3 sad"))
+    $ show_sprites(("h 2 sad", "s 1 sad"))
     voice "ch7_s_014"
     s "Your Highness? Do you know something about this?{#ch7_s_014}"
     # JA[13494]: お姫さま？ / なんか知ってるんですか？
@@ -441,38 +442,38 @@ label ch7:
     # [BG +41 → room_bed]
     $ fade_fx("room_bed", new_music="t18")
     # [lay8 +781 → h 3 sad]
-    $ show_sprites(("h 3 sad"))
+    $ show_sprites(("h 2 sad",))
     voice "ch7_h_004"
     h "They will most likely… sell me off in exchange for their own standing.{#ch7_h_004}"
     # JA[816]: おそらく……自分の地位と引き換えに、 / わたくしを売るつもりなのでしょう。
     # [lay8 y=0,x=224]
     # [lay1 +308 → l 1 sad]
-    $ show_sprites(("l 1 sad", "h 3 sad"))
+    $ show_sprites(("l 1 sad", "h 2 sad"))
     voice "ch7_l_018"
     l "Wh-what!? How could they even…!{#ch7_l_018}"
     # JA[7358]: ええっ！？ / な、なんてことなの……。
     # [lay1 +306 → l 1 angry]
-    $ show_sprites(("l 1 angry", "h 3 sad"))
+    $ show_sprites(("l 1 angry", "h 2 sad"))
     voice "ch7_l_019"
     l "There's no one who could be that reckless, never thinking of the consequences!{#ch7_l_019}"
     # JA[7359]: いくらなんだって、そこまで後先考えない / 人がいるなんて！
     # [lay1 +339 → l 3 angry]
-    $ show_sprites(("l 3 angry", "h 3 sad"))
+    $ show_sprites(("l 3 angry", "h 2 sad"))
     voice "ch7_l_020"
     l "Destroying the royal house, descended from Founder Brimir, would only cause this land to lose Brimir's blessing!{#ch7_l_020}"
     # JA[7360]: 始祖ブリミルの後裔たる王家を滅ぼすことは、 / この国からブリミルの加護を失わせるだけです！
     # [lay8 +775 → h 3]
-    $ show_sprites(("l 3 angry", "h 3"))
+    $ show_sprites(("l 3 angry", "h 2"))
     voice "ch7_h_005"
     h "But listen, Louise. Quite a few voices wonder what a single queen can actually accomplish.{#ch7_h_005}"
     # JA[817]: でもね、ルイズ。 / 女王１人で何ができるのか、と / 疑問視する声は少なくないのです。
     # [lay8 +781 → h 3 sad]
-    $ show_sprites(("l 3 angry", "h 3 sad"))
+    $ show_sprites(("l 3 angry", "h 2 sad"))
     voice "ch7_h_006"
     h "The ones among them who were impatient have evidently moved to act. That is what this must be.{#ch7_h_006}"
     # JA[818]: その中の、事を急ぐ人達が実際の行動に出た、 / そういうことなのでしょう。
     # [lay1 +308 → l 1 sad]
-    $ show_sprites(("l 1 sad", "h 3 sad"))
+    $ show_sprites(("l 1 sad", "h 2 sad"))
     voice "ch7_l_021"
     l "How… how utterly shallow of them! The nobles who are supposed to protect Your Highness… what a disgrace!{#ch7_l_021}"
     # JA[7361]: なんて……なんて浅はかなっ！ / 姫さまを守るべき貴族が……っ！ / なんてことを！
@@ -480,7 +481,7 @@ label ch7:
     h "Louise…"
     # JA[819]: ルイズ……。
     # [lay1 +335 → l 3]
-    $ show_sprites(("l 3", "h 3 sad"))
+    $ show_sprites(("l 3", "h 2 sad"))
     voice "ch7_l_022"
     l "If that's how it is, then let's head straight to the theater!{#ch7_l_022}"
     # JA[7362]: そうと決まったら、 / さっそく劇場に行きましょう！
@@ -489,30 +490,30 @@ label ch7:
     # [lay8 hide]
     $ show_sprites(None)
     # [lay0 +588 → t 1]
-    $ show_sprites(("t 1"))
+    $ show_sprites(("t 1",))
     voice "ch7_t_001"
     t "No rushing.{#ch7_t_001}"
     # JA[15805]: 急いではだめ。
     # [lay0 y=0,x=-96]
     # [lay6 +676 → k 1]
-    $ show_sprites(("k 1", "t 1"))
+    $ show_sprites(("t 1", "k 1"))
     voice "ch7_k_015"
     k "She's right. Going while it's still daylight would accomplish nothing but danger.{#ch7_k_015}"
     # JA[3847]: そうね。 / まだ日が明るいうちに行くのは危険なだけよ。
     # [lay0 +621 → t 4]
-    $ show_sprites(("k 1", "t 4"))
+    $ show_sprites(("t 4", "k 1"))
     voice "ch7_t_002"
     t "And splitting into teams.{#ch7_t_002}"
     # JA[15806]: あと、チーム分け。
     # [lay6 hide]
     $ show_sprites(("t 4"))
     # [lay5 +390 → s 1]
-    $ show_sprites(("s 1", "t 4"))
+    $ show_sprites(("t 4", "s 1"))
     voice "ch7_s_015"
     s "So, we split into several groups and each enter the theater through one of its main entrances? That's more efficient, right?{#ch7_s_015}"
     # JA[13495]: ええと、つまり何組かに分かれて、 / 劇場の主な出入口から別々に入った方が、 / 効率的だってことか？
     # [lay0 +588 → t 1]
-    $ show_sprites(("s 1", "t 1"))
+    $ show_sprites(("t 1", "s 1"))
     voice "ch7_t_003"
     t "{i}(Nods){/i}{#ch7_t_003}"
     # JA[15807]: （こくり）
@@ -533,12 +534,12 @@ label ch7:
     # [lay4 hide]
     $ show_sprites(("k 1"))
     # [lay5 +390 → s 1]
-    $ show_sprites(("s 1", "k 1"))
+    $ show_sprites(("k 1", "s 1"))
     voice "ch7_s_016"
     s "Given the situation, pairs of two would do fine, no?{#ch7_s_016}"
     # JA[13496]: この際、２人１組でいいんじゃないか？
     # [lay6 +678 → k 1 happy]
-    $ show_sprites(("s 1", "k 1 happy"))
+    $ show_sprites(("k 1 happy", "s 1"))
     voice "ch7_k_017"
     k "True enough. Then I'm going with Tabitha.{#ch7_k_017}"
     # JA[3849]: そうね。 / それじゃ、あたしはタバサと行くわ。
@@ -556,17 +557,17 @@ label ch7:
     # [lay3 +852 → m 1]
     $ show_sprites(("m 1"))
     # [lay4 +555 → g 1]
-    $ show_sprites(("g 1", "m 1"))
+    $ show_sprites(("m 1", "g 1"))
     voice "ch7_m_001"
     m "Then that makes me and Guiche.{#ch7_m_001}"
     # JA[4164]: それじゃあ、わたしはギーシュね。
     # [lay4 +574 → g 2 shy]
-    $ show_sprites(("g 2 shy", "m 1"))
+    $ show_sprites(("m 1", "g 2 shy"))
     voice "ch7_g_002"
     g "Hmm — escorting Her Majesty myself is not a duty I would shirk, but if my beloved Montmorency asks for my support, then of course I shall go with her.{#ch7_g_002}"
     # JA[1552]: うむ、ぼくとしては女王陛下をお守りして行く / のもやぶさかではないが、愛するモンモランシー / が、ぼくを頼ってくれるなら、ぜひ同行しよう。
     # [lay3 +891 → m 4 sad]
-    $ show_sprites(("g 2 shy", "m 4 sad"))
+    $ show_sprites(("m 4 sad", "g 2 shy"))
     voice "ch7_m_002"
     m "That's Guiche for you — somebody really does have to look after him.{#ch7_m_002}"
     # JA[4165]: このノリだもの、ギーシュのお守りが / 必要でしょ。
@@ -575,7 +576,7 @@ label ch7:
     # [lay3 hide]
     $ show_sprites(None)
     # [lay1 +308 → l 1 sad]
-    $ show_sprites(("l 1 sad"))
+    $ show_sprites(("l 1 sad",))
     voice "ch7_l_023"
     l "Good. Keep a close eye on him.{#ch7_l_023}"
     # JA[7363]: そうね、よく見張ってて。
@@ -597,25 +598,25 @@ label ch7:
     # [lay5 hide]
     $ show_sprites(None)
     # [lay2 +495 → si 1 sad]
-    $ show_sprites(("si 1 sad"))
+    $ show_sprites(("si 1 sad",))
     voice "ch7_si_002"
     si "Um… and what am I supposed to do?{#ch7_si_002}"
     # JA[15157]: あの、わたしはどうしたらいいんでしょう？
     # [lay2 y=0,x=-96]
     # [lay5 +390 → s 1]
-    $ show_sprites(("s 1", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 1"))
     voice "ch7_s_018"
     s "Siesta and Haruna, you two stay here and keep the Princess company.{#ch7_s_018}"
     # JA[13498]: シエスタと春奈は、ここでお姫さまと一緒に / 留守番しててくれ。
     # [lay2 +493 → si 1 angry]
-    $ show_sprites(("s 1", "si 1 angry"))
+    $ show_sprites(("si 1 angry", "s 1"))
     voice "ch7_si_003"
     si "Y-yes.{#ch7_si_003}"
     # JA[15158]: は、はい。
     # [lay2 hide]
     $ show_sprites(("s 1"))
     # [lay7 +951 → ha 1]
-    $ show_sprites(("s 1", "ha 1"))
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch7_ha_001"
     ha "Understood. Do be careful out there, Hiraga-kun.{#ch7_ha_001}"
     # JA[2633]: 分かった。 / 平賀くん、気をつけてね。
@@ -624,18 +625,18 @@ label ch7:
     # [lay5 hide]
     $ show_sprites(None)
     # [lay8 +779 → h 3 angry]
-    $ show_sprites(("h 3 angry"))
+    $ show_sprites(("h 2 angry",))
     voice "ch7_h_008"
     h "Wait, please. I will go with them as well.{#ch7_h_008}"
     # JA[820]: 待ってください。 / わたくしも共にまいります。
     # [lay8 y=0,x=224]
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1", "h 3 angry"))
+    $ show_sprites(("l 1", "h 2 angry"))
     voice "ch7_l_024"
     l "You must not, Your Highness! We are about to storm what may well be the enemy's hideout.{#ch7_l_024}"
     # JA[7364]: それはいけませんわ！ / わたし達、これから敵のアジトかもしれない / 場所に乗り込もうとしているのですよ。
     # [lay8 +775 → h 3]
-    $ show_sprites(("l 1", "h 3"))
+    $ show_sprites(("l 1", "h 2"))
     voice "ch7_h_009"
     h "Yes, I am fully aware of it.{#ch7_h_009}"
     # JA[821]: ええ、承知しています。
@@ -670,13 +671,13 @@ label ch7:
             # [lay8 hide]
             $ show_sprites(None)
             # [lay5 +390 → s 1]
-            $ show_sprites(("s 1"))
+            $ show_sprites(("s 1",))
             voice "ch7_s_019"
             s "Promise me you won't overdo it. If it gets dangerous, you run. Understood?{#ch7_s_019}"
             # JA[13499]: 無理はしないと約束してください。 / 危なくなったら、逃げる。 / いいですね？
             # [lay5 y=0,x=224]
             # [lay8 +775 → h 3]
-            $ show_sprites(("s 1", "h 3"))
+            $ show_sprites(("h 2", "s 1"))
             voice "ch7_h_012"
             h "Then… that is acceptable, yes?{#ch7_h_012}"
             # JA[824]: では……よろしいのですね？
@@ -712,13 +713,13 @@ label ch7:
             # [lay8 hide]
             $ show_sprites(None)
             # [lay5 +390 → s 1]
-            $ show_sprites(("s 1"))
+            $ show_sprites(("s 1",))
             voice "ch7_s_021"
             s "Then it can't be helped. I will protect Your Highness.{#ch7_s_021}"
             # JA[13501]: 仕方ないです。 / お姫さまは俺が守ります。
             # [lay5 y=0,x=224]
             # [lay8 +777 → h 3 happy]
-            $ show_sprites(("s 1", "h 3 happy"))
+            $ show_sprites(("h 2 happy", "s 1"))
             voice "ch7_h_013"
             h "Oh… so it is acceptable, then?{#ch7_h_013}"
             # JA[825]: え……。 / それでは、よろしいのですね？
@@ -760,18 +761,18 @@ label ch7:
             # [lay8 hide]
             $ show_sprites(None)
             # [lay5 +394 → s 1 angry]
-            $ show_sprites(("s 1 angry"))
+            $ show_sprites(("s 1 angry",))
             voice "ch7_s_023"
             s "Just sit tight and wait here, please!{#ch7_s_023}"
             # JA[13503]: いいからおとなしく待っててください！
             # [lay5 y=0,x=224]
             # [lay8 +779 → h 3 angry]
-            $ show_sprites(("s 1 angry", "h 3 angry"))
+            $ show_sprites(("h 2 angry", "s 1 angry"))
             voice "ch7_h_014"
             h "That is not happening.{#ch7_h_014}"
             # JA[826]: そうはいきません。
             # [lay5 +396 → s 1 sad]
-            $ show_sprites(("s 1 sad", "h 3 angry"))
+            $ show_sprites(("h 2 angry", "s 1 sad"))
             voice "ch7_s_024"
             s "B-but if anything happens to Your Highness, the entire country is in jeopardy! I'm begging you, please wait here.{#ch7_s_024}"
             # JA[13504]: だ、だけど、お姫さまになにかあったら、 / この国がピンチなんですよ？ / お願いですから、ここで待っててくださいよ。
@@ -819,7 +820,7 @@ label ch7:
     # [lay5 hide]
     $ show_sprites(("l 3"))
     # [lay8 +775 → h 3]
-    $ show_sprites(("l 3", "h 3"))
+    $ show_sprites(("l 3", "h 2"))
     voice "ch7_h_016"
     h "Thank you, Louise. I am grateful. I will take care not to get in your way.{#ch7_h_016}"
     # JA[828]: ありがとう、ルイズ。 / 感謝します。 / あなたがたの邪魔にならないよう気をつけます。
@@ -828,7 +829,7 @@ label ch7:
     # [lay8 hide]
     $ show_sprites(None)
     # [lay5 +394 → s 1 angry]
-    $ show_sprites(("s 1 angry"))
+    $ show_sprites(("s 1 angry",))
     voice "ch7_s_026"
     s "Right! Then we wait for nightfall and storm the theater!{#ch7_s_026}"
     # JA[13506]: よし！ / それじゃ、夜を待って演劇場に乗り込むぞ！
@@ -860,17 +861,17 @@ label ch7:
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("l 1 sad"))
     # [lay8 +779 → h 3 angry]
-    $ show_sprites(("l 1 sad", "h 3 angry"))
+    $ show_sprites(("l 1 sad", "h 2 angry"))
     voice "ch7_h_017"
     h "Doesn't something seem off to you?{#ch7_h_017}"
     # JA[829]: おかしくありませんか？
     # [lay1 +302 → l 1]
-    $ show_sprites(("l 1", "h 3 angry"))
+    $ show_sprites(("l 1", "h 2 angry"))
     voice "ch7_l_033"
     l "Your Highness? What is the matter?{#ch7_l_033}"
     # JA[7373]: 姫さま？ / どうなさったんです？
     # [lay8 +781 → h 3 sad]
-    $ show_sprites(("l 1", "h 3 sad"))
+    $ show_sprites(("l 1", "h 2 sad"))
     voice "ch7_h_018"
     h "Even at night, there being so little as a trace of people around is…{#ch7_h_018}"
     # JA[830]: 夜とはいえ、ここまで人の気配がない / というのは……。
@@ -879,7 +880,7 @@ label ch7:
     # [lay8 hide]
     $ show_sprites(None)
     # [lay20 +1061 → w 1]
-    $ show_sprites(("w 1"))
+    $ show_sprites(("w 1",))
     voice "ch7_w_001"
     w "My, my, look who it is… What brings you here at this late hour?{#ch7_w_001}"
     # JA[16138]: おやおや、誰かと思ったら……。 / どうしたの、こんな夜更けに？
@@ -901,7 +902,7 @@ label ch7:
     # [lay5 hide]
     $ show_sprites(None)
     # [lay20 +1061 → w 1]
-    $ show_sprites(("w 1"))
+    $ show_sprites(("w 1",))
     voice "ch7_w_002"
     w "I see. Even so, sneaking in without so much as a greeting — isn't that rather rude?{#ch7_w_002}"
     # JA[16139]: なるほど。 / だからって挨拶もなしに / こっそり入って来るのは失礼じゃない？
@@ -948,6 +949,7 @@ label ch7:
     # [BACK       back()] — не портируется
     # [EVENT_CG hide] — гаснет (без перехода)
     # [MSGON      msgon()] — не портируется
+    $ show_sprites(None)
     voice "ch7_h_019"
     h "Huh…?{#ch7_h_019}"
     # JA[831]: え……？
@@ -1005,14 +1007,14 @@ label ch7:
     $ fade_fx("theatre_inside")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay20 +1065 → w 1 angry]
-    $ show_sprites(("w 1 angry"))
     # [MSGON      msgon()] — не портируется
+    $ show_sprites(("w 1 angry",))
     voice "ch7_w_016"
     w "You would know, wouldn't you, Saito? This world as seen from another world — how does it look?{#ch7_w_016}"
     # JA[16153]: サイトなら分かるでしょ？ / 異世界から見た、この世界はどう？
     # [lay20 y=0,x=-96]
     # [lay5 +407 → s 2 sad]
-    $ show_sprites(("s 2 sad", "w 1 angry"))
+    $ show_sprites(("w 1 angry", "s 2 sad"))
     voice "ch7_s_030"
     s "That's…"
     # JA[13510]: それは……。
@@ -1033,7 +1035,7 @@ label ch7:
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +440 → s 4 sad]
-            $ show_sprites(("s 4 sad", "w 1 angry"))
+            $ show_sprites(("w 1 angry", "s 4 sad"))
             voice "ch7_s_031"
             s "I think I understand her.{#ch7_s_031}"
             # JA[13511]: 分かる気がする。
@@ -1068,13 +1070,13 @@ label ch7:
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
-            $ show_sprites(("s 2 angry", "w 1 angry"))
+            $ show_sprites(("w 1 angry", "s 2 angry"))
             voice "ch7_s_032"
             s "Even so, crime is not something I can allow!{#ch7_s_032}"
             # JA[13512]: だからと言って、 / 犯罪を許すわけにはいかない！
             $ tndl(50)
             # [lay20 +1061 → w 1]
-            $ show_sprites(("s 2 angry", "w 1"))
+            $ show_sprites(("w 1", "s 2 angry"))
             voice "ch7_w_017"
             w "What's that? That we should patiently go around persuading everyone? Don't be absurd.{#ch7_w_017}"
             # JA[16154]: なにそれ？ / 辛抱強く説得でもしてまわれって言うの？ / 馬鹿言ってるんじゃないわよ。
@@ -1096,12 +1098,12 @@ label ch7:
             # [BG +54 → theatre_inside]
             $ fade_fx("theatre_inside")
             # [lay5 +405 → s 2 angry]
-            $ show_sprites(("s 2 angry", "w 1 angry"))
+            $ show_sprites(("w 1 angry", "s 2 angry"))
             voice "ch7_s_033"
             s "How should I know.{#ch7_s_033}"
             # JA[13513]: そんなこと知るか。
             # [lay20 +1061 → w 1]
-            $ show_sprites(("s 2 angry", "w 1"))
+            $ show_sprites(("w 1", "s 2 angry"))
             voice "ch7_w_018"
             w "Well, that figures. In the end, it's someone else's problem to you.{#ch7_w_018}"
             # JA[16155]: まあ、そんなところでしょうね。 / 結局は他人事だものね。

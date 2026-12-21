@@ -116,6 +116,7 @@ label ch26_4b_scene_967:
     play sound sfx_0057
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あっ、タバサ！？
+    $ show_sprites(("s 1",))
     voice "ch26_4b_s_001"
     s "Ah, Tabitha!? You woke up?{#ch26_4b_s_001}"
 
@@ -125,6 +126,7 @@ label ch26_4b_scene_967:
     t "……{#dupmerge_0019}"
 
     # サイト：良かったぁ……。
+    $ show_sprites(("t 3 shy", "s 1"))
     voice "ch26_4b_s_002"
     s "I'm so glad…… You woke up properly. Does anything hurt?{#ch26_4b_s_002}"
 
@@ -138,11 +140,13 @@ label ch26_4b_scene_967:
 
     # [LAYER    lay0     image=+616, level=160, dir=1C]
     # タバサ：トリステインは？  [voice 15733]
+    $ show_sprites(("t 3 sad", "s 1"))
     voice "ch26_4b_t_014"
     t "Tristain?{#ch26_4b_t_014}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ああ、都ではまだ市街戦が続いてる。
+    $ show_sprites(("t 3 sad", "s 3 angry"))
     voice "ch26_4b_s_004"
     s "Ah, the street fighting in the capital is still going on. I went to take a look just now, and it seems to be a complete stalemate.{#ch26_4b_s_004}"
 
@@ -152,6 +156,7 @@ label ch26_4b_scene_967:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：都を離れるわけにはいかないんだ。
+    $ show_sprites(("t 3 sad", "s 3 sad"))
     voice "ch26_4b_s_006"
     s "I can't leave the capital. Tabitha, won't you stay with us a little longer?{#ch26_4b_s_006}"
 
@@ -161,6 +166,7 @@ label ch26_4b_scene_967:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：でも、タバサ。
+    $ show_sprites(("t 3 sad", "s 1 sad"))
     voice "ch26_4b_s_007"
     s "But, Tabitha. Even if we catch Haruna…… that…… are you going to send her to that Gallia kingdom or whatever?{#ch26_4b_s_007}"
 
@@ -170,6 +176,7 @@ label ch26_4b_scene_967:
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：あっ……。
+    $ show_sprites(("t 3 angry", "s 1 shy"))
     voice "ch26_4b_s_008"
     s "Ah…… Hey, what's wrong? Suddenly grabbing my hand and……{#ch26_4b_s_008}"
 
@@ -197,6 +204,7 @@ label ch26_4b_scene_968:
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（まあいいや、黙ってこのままでいよう）
+    $ show_sprites(("t 3 angry", "s 1"))
     th "Well, fine. Let's just stay quiet like this.{#ch26_4b_s_010}"
 
     # [LAYER    lay0     image=+616, level=160, dir=1C]
@@ -222,6 +230,7 @@ label ch26_4b_scene_969:
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ひょっとして、これは……）
+    $ show_sprites(("t 3 angry", "s 1 shy"))
     th "Could this be……?{#ch26_4b_s_011}"
 
     # サイト：（タバサからのある種のメッセージ！？
@@ -230,6 +239,7 @@ label ch26_4b_scene_969:
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ダーリン……。  [voice 3557]
+    $ show_sprites(("k 1 sad", "s 1 shy"))
     voice "ch26_4b_k_013"
     k "Darling……{#ch26_4b_k_013}"
 
@@ -244,16 +254,19 @@ label ch26_4b_scene_969:
 
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：あの、なんのことでしょうか？  [voice 12704]
+    $ show_sprites(("k 1 sad", "s 3 shy"))
     voice "ch26_4b_s_014"
     s "Um, what could you mean?{#ch26_4b_s_014}"
 
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：ごまかそうとしたってダメよ。
+    $ show_sprites(("k 1 angry", "s 3 shy"))
     voice "ch26_4b_k_015"
     k "You can't bluff your way out of it. It was written all over your face.{#ch26_4b_k_015}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：す、すみません……。  [voice 12705]
+    $ show_sprites(("k 1 angry", "s 3 sad"))
     voice "ch26_4b_s_015"
     s "I-I'm sorry……{#ch26_4b_s_015}"
 
@@ -276,6 +289,7 @@ label ch26_4b_scene_970:
     $ fade_fx("room_bed")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちゃんと話の続きをしなくちゃ……）
+    $ show_sprites(("t 3 angry", "s 1 sad"))
     th "I have to properly continue the conversation……{#ch26_4b_s_016}"
 
     # サイト：で、春奈のことなんだけど……。  [voice 12706]
@@ -289,11 +303,13 @@ label ch26_4b_scene_970:
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：ちょっと、ダーリン。
+    $ show_sprites(("k 1 angry", "s 1 sad"))
     voice "ch26_4b_k_016"
     k "Now, darling. Right now you should just stay quiet and go along with her.{#ch26_4b_k_016}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、そうか……。  [voice 12707]
+    $ show_sprites(("k 1 angry", "s 3 sad"))
     voice "ch26_4b_s_018"
     s "I-I see……{#ch26_4b_s_018}"
 
@@ -366,6 +382,7 @@ label ch26_4b_scene_971:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # キュルケ：……。  [voice 3566]
+    $ show_sprites(("k 1 sad", "s 3 sad"))
     voice "ch26_4b_k_022"
     k "……{#ch26_4b_k_022}"
 

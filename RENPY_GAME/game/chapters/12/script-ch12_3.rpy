@@ -87,6 +87,7 @@ label ch12_3_scene_537:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay21    image=+1044, level=140, dir=2A]
     # ハルナ：え、えい……！  [voice 2631]
+    $ show_sprites(("ak 2 angry",))
     voice "ch12_ha_020"
     ha "E-Eii…!{#ch12_ha_020}"
 
@@ -100,18 +101,21 @@ label ch12_3_scene_537:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：へっ……？  [voice 13367]
+    $ show_sprites(("s 2 sad",))
     voice "ch12_s_071"
     s "Heh…?{#ch12_s_071}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：あ、ああああ……あたしは何を……。
+    $ show_sprites(("ak 1 sad", "s 2 sad"))
     voice "ch12_ak_051"
     ak "A-Aaaa… what did I…? Was that Haruna's doing!?{#ch12_ak_051}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ウェ、ウェザリーは！？
+    $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch12_l_068"
     l "W-Weatherly!? Did she fall!?{#ch12_l_068}"
 
@@ -127,11 +131,13 @@ label ch12_3_scene_537:
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：え？
+    $ show_sprites(("l 1 sad", "s 2 angry"))
     voice "ch12_s_074"
     s "Eh? She's alive?{#ch12_s_074}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：とっさに出窓に捕まったのよ！  [voice 7289]
+    $ show_sprites(("l 3", "s 2 angry"))
     voice "ch12_l_069"
     l "She caught hold of a bay window just in time!{#ch12_l_069}"
 
@@ -139,22 +145,26 @@ label ch12_3_scene_537:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：ウ、ウェザリー様！
+    $ show_sprites(("ak 1 angry",))
     voice "ch12_ak_052"
     ak "W-Weatherly-sama! Hold on tight!{#ch12_ak_052}"
 
     # [SPRITE   lay21    x=224, y=0]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：そうか、そういうことか……。
+    $ show_sprites(("w 1 angry", "ak 1 angry"))
     voice "ch12_w_009"
     w "So that's how it is… That she can bring her consciousness to the surface… I can't believe it.{#ch12_w_009}"
 
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
     # ウェザリー：くそ、今のショックで、
+    $ show_sprites(("w 1 sad", "ak 1 angry"))
     voice "ch12_w_010"
     w "Damn, the shock has ruined my spell… Just when I needed it…{#ch12_w_010}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：ハルナには、後でもっと強力な術を
+    $ show_sprites(("w 1", "ak 1 angry"))
     voice "ch12_w_011"
     w "I'll put a stronger spell on Haruna later. One that keeps her consciousness under forever…{#ch12_w_011}"
 
@@ -163,6 +173,7 @@ label ch12_3_scene_537:
     # [SPRITE   lay20    level=152]
     # [SPRITE   lay5     image=+471, level=150, dir=3B]
     # サイト：させるか！  [voice 13369]
+    $ show_sprites(("w 1", "s 8 angry"))
     voice "ch12_s_075"
     s "Like hell you will!{#ch12_s_075}"
 
@@ -170,6 +181,7 @@ label ch12_3_scene_537:
     # [SPRITE   lay20    hide]
     # [SPRITE   lay20    image=+1088, level=132, dir=2A]
     # ウェザリー：あなた達……覚悟しなさい！  [voice 16131]
+    $ show_sprites(("w 2 angry",))
     voice "ch12_w_012"
     w "You two… brace yourselves!{#ch12_w_012}"
 
@@ -191,28 +203,33 @@ label ch12_3_scene_538:
     $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：ぐぅっ！
+    $ show_sprites(("w 1 angry",))
     voice "ch12_w_013"
     w "Ugh! It's over, is it. Damn, I was so close…{#ch12_w_013}"
 
     # [SPRITE   lay20    x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：おとなしく縛につきなさい！  [voice 7290]
+    $ show_sprites(("l 1", "w 1 angry"))
     voice "ch12_l_070"
     l "Be quiet and let yourself be bound!{#ch12_l_070}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：……。  [voice 16133]
+    $ show_sprites(("w 1",))
     voice "ch12_w_014"
     w "…{#ch12_w_014}"
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：ふっ。
+    $ show_sprites(("w 1 happy",))
     voice "ch12_w_015"
     w "Hah. It seems the roles have reversed, haven't they?{#ch12_w_015}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：今度はサイト達が追う側で、
+    $ show_sprites(("w 1",))
     voice "ch12_w_016"
     w "Now Saito and the others are chasing, and I'm the one cornered…{#ch12_w_016}"
 
@@ -223,11 +240,13 @@ label ch12_3_scene_538:
     # [SPRITE   lay20    x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：まて、ウェザリー！  [voice 13370]
+    $ show_sprites(("w 1", "s 2 angry"))
     voice "ch12_s_076"
     s "Wait, Weatherly!{#ch12_s_076}"
 
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：さらばだ。  [voice 16137]
+    $ show_sprites(("w 1 angry", "s 2 angry"))
     voice "ch12_w_018"
     w "Farewell.{#ch12_w_018}"
 
@@ -235,6 +254,7 @@ label ch12_3_scene_538:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ウェザリー！  [voice 7291]
+    $ show_sprites(("l 1 angry",))
     voice "ch12_l_071"
     l "Weatherly!{#ch12_l_071}"
 
@@ -244,12 +264,14 @@ label ch12_3_scene_538:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様……。  [voice 249]
+    $ show_sprites(("ak 1 sad",))
     voice "ch12_ak_053"
     ak "Weatherly-sama…"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：……。  [voice 13371]
+    $ show_sprites(("ak 1 sad", "s 2 sad"))
     voice "ch12_s_078"
     s "…{#ch12_s_078}"
 
@@ -260,6 +282,7 @@ label ch12_3_scene_538:
     $ dissolve_fx("l_cast", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：サイト、これも戦いなの。
+    $ show_sprites(None)
     voice "ch12_l_072"
     l "Saito, this is a battle too. I'll use the power of Void. Watch Akina, all right?{#ch12_l_072}"
 
@@ -306,12 +329,14 @@ label ch12_3_scene_538:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：良かった……。
+    $ show_sprites(("l 1 sad",))
     voice "ch12_l_075"
     l "Thank goodness… This battle is over… at last.{#ch12_l_075}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：ああ……。
+    $ show_sprites(("l 1 sad", "s 2"))
     voice "ch12_s_083"
     s "Ah… Louise, get some rest. Void takes a lot of mental energy, doesn't it?{#ch12_s_083}"
 
@@ -357,16 +382,19 @@ label ch12_3_scene_539:
     play sound sfx_0037
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はあ、どうもお城の中っていうのは
+    $ show_sprites(("s 3 sad",))
     voice "ch12_s_085"
     s "Phew, being inside a castle really makes my shoulders stiff.{#ch12_s_085}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：さてと、春奈は元気かな？
+    $ show_sprites(("s 1",))
     voice "ch12_s_086"
     s "Well now, I wonder how Haruna's doing? Maybe it's Akina right now.{#ch12_s_086}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ややこしいな。  [voice 8093]
+    $ show_sprites(("s 1 sad",))
     voice "ch12_s_087"
     s "This is confusing.{#ch12_s_087}"
 
@@ -387,6 +415,7 @@ label ch12_3_scene_539:
     $ play_bgm("t10", fadein=1.0)
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # サイト：（あ、ポニーテール……。
+    $ show_sprites(("ak 1",))
     th "Ah, a ponytail… Which means…{#ch12_s_091}"
 
     # サイト：（今はアキナか……）
@@ -395,6 +424,7 @@ label ch12_3_scene_539:
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：やあ、アキナ。
+    $ show_sprites(("ak 1", "s 3"))
     voice "ch12_s_093"
     s "Hey, Akina. Doing well?{#ch12_s_093}"
 
@@ -413,6 +443,7 @@ label ch12_3_scene_539:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ど、どうかしたのか？
+    $ show_sprites(("ak 1", "s 1 sad"))
     voice "ch12_s_094"
     s "W-What's wrong? You're awfully worked up.{#ch12_s_094}"
 
@@ -425,16 +456,19 @@ label ch12_3_scene_539:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あれ？
+    $ show_sprites(("ak 1", "s 1"))
     voice "ch12_s_096"
     s "Huh? You stopped saying 'atashi'?{#ch12_s_096}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：な、なに言ってるんだよ！
+    $ show_sprites(("ak 1 angry", "s 1"))
     voice "ch12_ak_058"
     ak "W-What are you talking about! I'm still me!{#ch12_ak_058}"
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：つ、つまんないこと言ってないでさ。
+    $ show_sprites(("ak 1", "s 1"))
     voice "ch12_ak_059"
     ak "D-Don't say boring things. I have something important to tell you today!{#ch12_ak_059}"
 
@@ -444,6 +478,7 @@ label ch12_3_scene_539:
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：そ、そうだよ！
+    $ show_sprites(("ak 1 angry", "s 1"))
     voice "ch12_ak_060"
     ak "T-That's right! Important!{#ch12_ak_060}"
 
@@ -458,6 +493,7 @@ label ch12_3_scene_539:
     # [BGM      bgm      play=+16]
     $ play_bgm("t15", fadein=1.0)
     # サイト：いてっ！
+    $ show_sprites(None)
     voice "ch12_s_098"
     s "Ouch! If it's important, don't shove me down all of a sudden…{#ch12_s_098}"
 
@@ -632,6 +668,7 @@ label ch12_3_scene_540:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：……あ？  [voice 1581]
+    $ show_sprites(("ha 1 sad",))
     voice "ch12_ha_021"
     ha "…Eh?{#ch12_ha_021}"
 
@@ -642,22 +679,26 @@ label ch12_3_scene_540:
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：……ひ、ひどぉぉぉい！
+    $ show_sprites(("ak 1 angry",))
     voice "ch12_ak_072"
     ak "…T-That's mean! Disguising yourself as me and saying whatever you like!{#ch12_ak_072}"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……は？  [voice 8116]
+    $ show_sprites(("ak 1 angry", "s 3 sad"))
     voice "ch12_s_123"
     s "…Huh?"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ち、違うんだ。
+    $ show_sprites(("ak 1 sad", "s 3 sad"))
     voice "ch12_ak_073"
     ak "T-No, just now it was Haruna pretending to be me.{#ch12_ak_073}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ちょっと待て、何がどうなってるんだよ！  [voice 8117]
+    $ show_sprites(("ak 1 sad", "s 1 angry"))
     voice "ch12_s_124"
     s "Hold on, what's going on here!{#ch12_s_124}"
 
@@ -694,37 +735,44 @@ label ch12_3_scene_541:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：……。  [voice 1583]
+    $ show_sprites(("ha 1 sad",))
     voice "ch12_ha_023"
     ha "…{#ch12_ha_023}"
 
     # [SPRITE   lay7     image=+955, level=160, dir=1A]
     # ハルナ：……はっ、アキナったら！
+    $ show_sprites(("ha 1 angry",))
     voice "ch12_ha_024"
     ha "…Ah, Akina! What are you doing saying such things!{#ch12_ha_024}"
 
     # [SPRITE   lay7     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……え、ええっと？  [voice 8122]
+    $ show_sprites(("ha 1 angry", "s 3 sad"))
     voice "ch12_s_129"
     s "…E-Er…?{#ch12_s_129}"
 
     # [SPRITE   lay7     image=+986, level=160, dir=2A]
     # ハルナ：ご、ごめんなさい、平賀くん。
+    $ show_sprites(("ha 4 happy", "s 3 sad"))
     voice "ch12_ha_025"
     ha "S-Sorry, Hiraga-kun. Akina said something stupid!{#ch12_ha_025}"
 
     # [SPRITE   lay7     image=+992, level=160, dir=2A]
     # ハルナ：ア、アキナも平賀くんのことが好きなの。
+    $ show_sprites(("ha 4 shy", "s 3 sad"))
     voice "ch12_ha_026"
     ha "A-Akina likes Hiraga-kun too. That's why she said that…{#ch12_ha_026}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：そ、そうなのか……。  [voice 8123]
+    $ show_sprites(("ha 4 shy", "s 1 sad"))
     voice "ch12_s_130"
     s "I-Is that so…{#ch12_s_130}"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：そ、そうなの。
+    $ show_sprites(("ha 1 happy", "s 1 sad"))
     voice "ch12_ha_027"
     ha "Y-Yes. Ahahaha…{#ch12_ha_027}"
 
@@ -749,29 +797,34 @@ label ch12_3_scene_542:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うっ、ええと……あうあう。
+    $ show_sprites(("ha 1 sad",))
     voice "ch12_ha_028"
     ha "Ugh, er… au au… It's Touch.{#ch12_ha_028}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：え、ええと……。  [voice 19]
+    $ show_sprites(("ak 1 sad",))
     voice "ch12_ak_074"
     ak "E-Er…{#ch12_ak_074}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：……じ、実は３人目の「冬奈」だったりして？  [voice 20]
+    $ show_sprites(("ak 1 happy",))
     voice "ch12_ak_075"
     ak "…Could it be a third personality, 'Fuyuna'?{#ch12_ak_075}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay7     image=+986, level=160, dir=2A]
     # ハルナ：そうそう、それよ！  [voice 1589]
+    $ show_sprites(("ha 4 happy",))
     voice "ch12_ha_029"
     ha "That's it, that's it!{#ch12_ha_029}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：い、いいかげんにしろーーっ！  [voice 8125]
+    $ show_sprites(("s 1 angry",))
     voice "ch12_s_132"
     s "C-Come on, enough alreadyyy!{#ch12_s_132}"
 
@@ -790,41 +843,48 @@ label ch12_3_scene_543:
     # [SPRITE   lay7     x=304, y=416]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：まったく、もう！  [voice 8126]
+    $ show_sprites(("s 1 sad",))
     voice "ch12_s_133"
     s "Honestly, really!{#ch12_s_133}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：ちょっとあなた達！
+    $ show_sprites(("l 3",))
     voice "ch12_l_077"
     l "Hey, you two! Sitting next to us, talking about proposals and whatnot…{#ch12_l_077}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：言っておくけど、そういうのはバカ犬の
+    $ show_sprites(("l 1 angry",))
     voice "ch12_l_078"
     l "Let me tell you, I won't allow that—I'm the stupid dog's mistress!{#ch12_l_078}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     image=+956, level=140, dir=1A]
     # ハルナ：な、なによ～～！  [voice 1590]
+    $ show_sprites(("ha 1 angry",))
     voice "ch12_ha_030"
     ha "W-What!?{#ch12_ha_030}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1022, level=140, dir=1A]
     # アキナ：な、なによ～～！  [voice 21]
+    $ show_sprites(("ak 1 angry",))
     voice "ch12_ak_076"
     ak "W-What!?{#ch12_ak_076}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay8     image=+777, level=160, dir=1B]
     # アンリエッタ：あらあら、女の戦いははじまったばかり
+    $ show_sprites(("h 2 happy",))
     voice "ch12_h_015"
     h "My my, it seems the fight between the women has only just begun.{#ch12_h_015}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+430, level=140, dir=2A]
     # サイト：勘弁してくださいよ～～。  [voice 8127]
+    $ show_sprites(("s 3 sad",))
     voice "ch12_s_134"
     s "Spare me…{#ch12_s_134}"
 

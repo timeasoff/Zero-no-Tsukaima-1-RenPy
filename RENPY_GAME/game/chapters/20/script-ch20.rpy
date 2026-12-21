@@ -34,6 +34,7 @@ label ch20_scene_769:
     # [SPRITE   lay2     image=+535, level=160, dir=2B]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：いやぁ、完璧！
+    $ show_sprites(("si 5 happy", "s 3 happy"))
     voice "ch20_s_001"
     s "Ah, perfect! Good, great, perfect, Siesta!{#ch20_s_001}"
 
@@ -43,26 +44,31 @@ label ch20_scene_769:
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：何を言うかっ！
+    $ show_sprites(("si 5 happy", "s 1 angry"))
     voice "ch20_s_002"
     s "Don't say that! This was the most popular uniform in the world I came from!{#ch20_s_002}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：その名も『ブレザー』！！  [voice 7955]
+    $ show_sprites(("si 5 happy", "s 1 shy"))
     voice "ch20_s_003"
     s "And its name is 'Blazer'!!{#ch20_s_003}"
 
     # [SPRITE   lay2     image=+539, level=160, dir=2B]
     # シエスタ：ぶ、ぶれぃざぁ、ですか……。
+    $ show_sprites(("si 5 sad", "s 1 shy"))
     voice "ch20_si_002"
     si "B-Blazer, is it… A-Ah ha ha…{#ch20_si_002}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：いやぁ、この短いチェックのスカートに
+    $ show_sprites(("si 5 sad", "s 1 happy"))
     voice "ch20_s_004"
     s "Man, this short checkered skirt, the neat navy jacket, and on top of that, these navy socks!!{#ch20_s_004}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：はぁぁ、その姿を見てると元の世界に
+    $ show_sprites(("si 5 sad", "s 3 happy"))
     voice "ch20_s_005"
     s "Haaah, looking at you like this makes me think of back home…{#ch20_s_005}"
 
@@ -76,16 +82,19 @@ label ch20_scene_769:
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：いつものメイド服と似ていながらも、
+    $ show_sprites(("si 5 sad", "s 1 happy"))
     voice "ch20_s_007"
     s "It's similar to your usual maid uniform, but the shorter skirt really emphasizes how cute you are.{#ch20_s_007}"
 
     # [SPRITE   lay2     image=+541, level=160, dir=2B]
     # シエスタ：ほ、ほんとですかっ？
+    $ show_sprites(("si 5 shy", "s 1 happy"))
     voice "ch20_si_004"
     si "R-Really? Saito-san… I'm happy. Ehehe.{#ch20_si_004}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（うわ、ブレザー姿で頬を赤らめてるって……。
+    $ show_sprites(("si 5 shy", "s 1 shy"))
     th "Whoa, blushing in a blazer… That's way too moe.{#ch20_s_008}"
 
     # [BGM      bgm      stop=1000]
@@ -94,6 +103,7 @@ label ch20_scene_769:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
     # ルイズ：サ～イ～ト～！  [voice 4516]
+    $ show_sprites(("l 1 angry",))
     voice "ch20_l_001"
     l "SAAIITOOO!{#ch20_l_001}"
 
@@ -111,12 +121,14 @@ label ch20_scene_769:
     # [SPRITE   lay2     image=+533, level=160, dir=2B]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # シエスタ：サ、サイトさん！
+    $ show_sprites(("si 5", "s 3 sad"))
     voice "ch20_si_005"
     si "S-Saito-san! I have some work to do, so excuse me!{#ch20_si_005}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あぁっ、シエスタ！
+    $ show_sprites(("s 1 sad",))
     voice "ch20_s_010"
     s "Ah, Siesta! Where are you going in that blazer!{#ch20_s_010}"
 
@@ -126,6 +138,7 @@ label ch20_scene_769:
     $ dissolve_fx("ready_to_blow", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：逃がさないわよサイト！  [voice 4518]
+    $ show_sprites(None)
     voice "ch20_l_003"
     l "I won't let you escape, Saito!{#ch20_l_003}"
 
@@ -210,6 +223,7 @@ label ch20_scene_769:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（しかし……。
+    $ show_sprites(("s 1 sad",))
     th "But… In the bath with Louise… And washing Louise's back…{#ch20_s_019}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
@@ -226,6 +240,7 @@ label ch20_scene_769:
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：ほら、何ブツブツ言っているの？
+    $ show_sprites(("l 1 shy", "s 1 sad"))
     voice "ch20_l_014"
     l "Hey, what are you muttering about? Hurry up, I'll punish you. {#ch20_l_014}"
 
@@ -244,6 +259,7 @@ label ch20_scene_769:
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
     # サイト：えーと、ご主人様。
+    $ show_sprites(None)
     voice "ch20_s_024"
     s "Um, mistress. What is that swimsuit?{#ch20_s_024}"
 
@@ -410,6 +426,7 @@ label ch20_scene_769:
     $ fade_fx("sky_night")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：あー、気持ちいい。
+    $ show_sprites(None)
     voice "ch20_l_034"
     l "Aah, that feels good. Saito, you're good at washing bodies.{#ch20_l_034}"
 
@@ -499,16 +516,19 @@ label ch20_scene_770:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # ハルナ：うん、いつまでもこの学院で……。
+    $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch20_ha_001"
     ha "Yeah. I can't stay at this academy forever… I've been wondering whether it's right to keep relying on Louise and the others.{#ch20_ha_001}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこといったら、俺なんかルイズに
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch20_s_049"
     s "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
+    $ show_sprites(("ha 1 sad", "s 3 sad"))
     voice "ch20_ha_002"
     ha "Hiraga-kun is Louise's familiar. Of course you're taken care of. But I'm not one, so…{#ch20_ha_002}"
 
@@ -522,11 +542,13 @@ label ch20_scene_770:
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
+    $ show_sprites(("ha 1 shy", "s 3 sad"))
     voice "ch20_ha_003"
     ha "The thing is, Hiraga-kun… I've been scouted."
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ス、スカウトって、なんの？  [voice 9193]
+    $ show_sprites(("ha 1 shy", "s 3 angry"))
     voice "ch20_s_052"
     s "S-Scouted for what?"
 
@@ -536,11 +558,13 @@ label ch20_scene_770:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：劇団って、あのウェザリーの劇団のこと？  [voice 9194]
+    $ show_sprites(("ha 1 shy", "s 3 sad"))
     voice "ch20_s_053"
     s "A theater troupe? You mean Weatherly's troupe?{#ch20_s_053}"
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：違うの。
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch20_ha_005"
     ha "No. Someone from another troupe who saw that play liked me and scouted me.{#ch20_ha_005}"
 
@@ -554,11 +578,13 @@ label ch20_scene_770:
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うん、そうだね。
+    $ show_sprites(("ha 1 sad", "s 3 sad"))
     voice "ch20_ha_007"
     ha "Yeah. I probably won't get to see Hiraga-kun very often anymore."
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch20_ha_008"
     ha "But I'm looking forward to it. I get to see all sorts of towns in this world.{#ch20_ha_008}"
 
@@ -568,11 +594,13 @@ label ch20_scene_770:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9196]
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch20_s_055"
     s "I see. Yeah, that's right."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：だから平賀くん……。
+    $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch20_ha_010"
     ha "So, Hiraga-kun… If you don't mind, cheer me on, okay?"
 
@@ -591,6 +619,7 @@ label ch20_scene_770:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーの協力もあり、
+    $ show_sprites(None)
     th "With Weatherly's help, Haruna was completely back to her old self.{#ch20_s_057}"
 
     # サイト：（アキナのことはほとんど覚えていないようだ。
@@ -617,6 +646,7 @@ label ch20_scene_770:
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
     # サイト：ところでさ、ルイズ。  [voice 9198]
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch20_s_062"
     s "By the way, Louise.{#ch20_s_062}"
 
@@ -630,6 +660,7 @@ label ch20_scene_770:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：いい？
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch20_l_043"
     l "Listen. You are my familiar.{#ch20_l_043}"
 
@@ -655,26 +686,31 @@ label ch20_scene_770:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：と、いうわけで。
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch20_l_047"
     l "So, I've decided to re-educate you thoroughly.{#ch20_l_047}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：げっ。  [voice 9202]
+    $ show_sprites(("l 1", "s 3 angry"))
     voice "ch20_s_066"
     s "Gulp.{#ch20_s_066}"
 
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：まずは、鎖ね。
+    $ show_sprites(("l 1 happy", "s 3 angry"))
     voice "ch20_l_048"
     l "First, the chains. And restraints. What else do I need…{#ch20_l_048}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：あと、言っておくけど、返事は『はい』か
+    $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch20_l_049"
     l "And let me tell you, I only accept 'yes', 'understood', or 'roger' as a reply.{#ch20_l_049}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あ、いや……。  [voice 9203]
+    $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch20_s_067"
     s "A… No…{#ch20_s_067}"
 
@@ -693,6 +729,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     reset]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ぐは、いたー！  [voice 9204]
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch20_s_068"
     s "Guh, it hurts!{#ch20_s_068}"
 
@@ -703,6 +740,7 @@ label ch20_scene_770:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：とほほ……。  [voice 9205]
+    $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch20_s_069"
     s "Sigh…{#ch20_s_069}"
 
@@ -712,6 +750,7 @@ label ch20_scene_770:
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：なによ。  [voice 4828]
+    $ show_sprites(("l 1", "s 1 sad"))
     voice "ch20_l_051"
     l "What is it?{#ch20_l_051}"
 
@@ -729,21 +768,25 @@ label ch20_scene_770:
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：けれども、男として、ルイズを絶対守って
+    $ show_sprites(("l 1", "s 1 angry"))
     voice "ch20_s_072"
     s "But as a man, I've decided I'll absolutely protect Louise.{#ch20_s_072}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：……！  [voice 4830]
+    $ show_sprites(("l 1 shy", "s 1 angry"))
     voice "ch20_l_053"
     l "…!"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：服も洗ってやる、部屋の掃除もしてやる。
+    $ show_sprites(("l 1 shy", "s 1 sad"))
     voice "ch20_s_073"
     s "I'll wash your clothes, clean your room. I don't mind moderate food either. But could you spare me the ropes and chains?{#ch20_s_073}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……。  [voice 4831]
+    $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch20_l_054"
     l "…{#ch20_l_054}"
 
@@ -753,11 +796,13 @@ label ch20_scene_770:
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：うん？  [voice 9210]
+    $ show_sprites(("l 1 sad", "s 1 shy"))
     voice "ch20_s_074"
     s "Hm?{#ch20_s_074}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：このバカ犬ー！  [voice 4833]
+    $ show_sprites(("l 1 angry", "s 1 shy"))
     voice "ch20_l_056"
     l "You stupid dog!{#ch20_l_056}"
 
@@ -776,6 +821,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     reset]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ぐふっ。  [voice 9211]
+    $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch20_s_075"
     s "Guh!{#ch20_s_075}"
 
@@ -786,6 +832,7 @@ label ch20_scene_770:
     $ dissolve_fx("l_hug", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ほら、何ぐずぐずしてるの！
+    $ show_sprites(None)
     voice "ch20_l_057"
     l "Come on, stop dawdling! Change your clothes—help me quickly!{#ch20_l_057}"
 
@@ -844,6 +891,7 @@ label ch20_scene_770:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（……こんな感じで、
+    $ show_sprites(None)
     th "…And so, our daily life continued like this.{#ch20_s_080}"
 
     # サイト：（小さな事件も起きるけど、俺がルイズの

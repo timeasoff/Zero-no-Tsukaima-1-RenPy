@@ -517,6 +517,7 @@ label sp91_scene_1710:
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 1000)]
     # ぐはぁぁぁっ！
+    $ show_sprites(None)
     voice "sp91_s1710_017"
     s "Guhaaaah!{#sp91_s1710_017}"
 
@@ -861,6 +862,7 @@ label sp91_scene_1717:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay5     hide]
     # うん！空いてる空いてる！！
+    $ show_sprites(None)
     voice "sp91_s1717_003"
     s "Yeah! Hungry, starving!!{#sp91_s1717_003}"
 
@@ -896,6 +898,7 @@ label sp91_scene_1718:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [SPRITE   lay5     hide]
     # なんか、空いてる気がしてきた。
+    $ show_sprites(None)
     voice "sp91_s1718_003"
     s "Somehow, I'm starting to feel hungry.{#sp91_s1718_003}"
 
@@ -994,11 +997,13 @@ label sp91_scene_1720:
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # ほら……食べなさいよ。
+    $ show_sprites(("l 1 happy", "s 3"))
     voice "sp91_s1720_013"
     l "Here… eat it.{#sp91_s1720_013}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # へっ？なにこれ？
+    $ show_sprites(("l 1 happy", "s 3 sad"))
     voice "sp91_s1720_015"
     s "Huh? What's this?{#sp91_s1720_015}"
 
@@ -1018,6 +1023,7 @@ label sp91_scene_1720:
     th "It's stew, right…? Why is she giving it to me?{#sp91_s1720_019}"
 
     # あ……え、えっと、か、勘違いしないでよね！
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "sp91_s1720_020"
     l "Ah… um, don't get the wrong idea, okay?!{#sp91_s1720_020}"
 
@@ -1027,6 +1033,7 @@ label sp91_scene_1720:
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # た、ただ、その……。
+    $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "sp91_s1720_023"
     l "I-It's just, well…{#sp91_s1720_023}"
 
@@ -1036,6 +1043,7 @@ label sp91_scene_1720:
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # そ、そう！余っちゃったからっ！
+    $ show_sprites(("l 3 shy", "s 3 sad"))
     voice "sp91_s1720_026"
     l "T-That's it! I made too much!{#sp91_s1720_026}"
 
@@ -1045,16 +1053,19 @@ label sp91_scene_1720:
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # べ、別に怒ってはないけど。それで……どう？食べる？
+    $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "sp91_s1720_029"
     l "I-I'm not mad or anything. So…? Will you eat it?{#sp91_s1720_029}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # あ、うん。もらう。美味そうだし。
+    $ show_sprites(("l 3 sad", "s 3"))
     voice "sp91_s1720_031"
     s "Ah, yeah. I'll take it. It looks delicious.{#sp91_s1720_031}"
 
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # そ、それじゃあ。
+    $ show_sprites(("l 3 happy", "s 3"))
     voice "sp91_s1720_033"
     l "T-Then…{#sp91_s1720_033}"
 
@@ -1069,6 +1080,7 @@ label sp91_scene_1720:
     $ dissolve_fx("l_feed", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # はい、あーん。
+    $ show_sprites(None)
     voice "sp91_s1720_040"
     l "Here, say 'ahh'.{#sp91_s1720_040}"
 
@@ -1293,6 +1305,7 @@ label sp91_scene_1724:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # あ……。行っちゃった。
+    $ show_sprites(("s 3 sad",))
     voice "sp91_s1724_028"
     s "Ah… She left.{#sp91_s1724_028}"
 
@@ -1422,6 +1435,7 @@ label sp91_scene_1736:
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # ほら……これ。食べなさいよ。
+    $ show_sprites(("l 1 shy", "s 1"))
     voice "sp91_s1736_010"
     l "Here… this. Eat it.{#sp91_s1736_010}"
 
@@ -1436,6 +1450,7 @@ label sp91_scene_1736:
     $ dissolve_fx("l_feed", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # は、はい。あーん。
+    $ show_sprites(None)
     voice "sp91_s1736_017"
     l "H-Here. Open up.{#sp91_s1736_017}"
 
@@ -2737,6 +2752,7 @@ label sp91_scene_1771:
     th "T-The beast inside meeee!{#sp91_s1771_004}"
 
     # ……サイト、うるさい！むにゃむにゃ……。
+    $ show_sprites(None)
     voice "sp91_s1771_005"
     l "…Saito, quiet! Mumble mumble…{#sp91_s1771_005}"
 
@@ -6056,6 +6072,7 @@ label sp91_scene_1848:
     $ dissolve_fx("l_s_stick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ……。
+    $ show_sprites(None)
     voice "sp91_s1848_007"
     s "…{#sp91_s1848_007}"
 
@@ -6113,6 +6130,7 @@ label sp91_scene_1849:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # ……ルイズ？あ、あれ？一体どうしたんだろう……。
+    $ show_sprites(None)
     voice "sp91_s1849_012"
     s "…Louise? Huh? What just happened…?{#sp91_s1849_012}"
 
@@ -6134,6 +6152,7 @@ label sp91_scene_1850:
     th "────Snap."
 
     # きっ、きゃあああぁぁっっ！！
+    $ show_sprites(None)
     voice "sp91_s1850_004"
     l "K-Kyaaaaah!!"
 
@@ -6164,6 +6183,7 @@ label sp91_scene_1850:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # なんで、怒られるの？
+    $ show_sprites(None)
     voice "sp91_s1850_023"
     s "Why are you mad at me?{#sp91_s1850_023}"
 
@@ -6219,6 +6239,7 @@ label sp91_scene_1851:
     $ fade_fx("sky")
     # [TRANS trans("crossfade", 1000)]
     # そ、そりゃないよ～～！
+    $ show_sprites(None)
     voice "sp91_s1851_024"
     s "T-That's not fair…!{#sp91_s1851_024}"
 
@@ -6367,6 +6388,7 @@ label sp91_scene_1856:
     $ dissolve_fx("l_s_stick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ほ、ほらっ！……準備はいいっ？
+    $ show_sprites(None)
     voice "sp91_s1856_008"
     l "H-Here! …Ready?{#sp91_s1856_008}"
 
@@ -6466,6 +6488,7 @@ label sp91_scene_1857:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ……。
+    $ show_sprites(None)
     voice "sp91_s1857_012"
     l "…{#sp91_s1857_012}"
 
@@ -6556,6 +6579,7 @@ label sp91_scene_1858:
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 1000)]
     # って……いきなり、魔法を撃つかよ！普通っ！
+    $ show_sprites(None)
     voice "sp91_s1858_022"
     s "Huh?! Casting a spell out of nowhere!? That's not normal!{#sp91_s1858_022}"
 
@@ -6608,6 +6632,7 @@ label sp91_scene_1859:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ……サ、サイトが急に動くからよ！は、恥ずかしかったんだからぁ！
+    $ show_sprites(None)
     voice "sp91_s1859_023"
     l "…It's because Saito moved all of a sudden! I-It was embarrassing!{#sp91_s1859_023}"
 

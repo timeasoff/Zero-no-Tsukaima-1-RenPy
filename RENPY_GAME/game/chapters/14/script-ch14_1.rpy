@@ -33,12 +33,14 @@ label ch14_1_scene_578:
     $ play_bgm("t4", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それで、キュルケとのコンビの調子はどう？  [voice 7004]
+    $ show_sprites(("l 1",))
     voice "ch14_l_001"
     l "So, how's the team-up with Kirche going?{#ch14_l_001}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：ま、まずまずって感じかな。  [voice 12910]
+    $ show_sprites(("l 1", "s 3"))
     voice "ch14_s_001"
     s "Well, so-so, I guess.{#ch14_s_001}"
 
@@ -48,16 +50,19 @@ label ch14_1_scene_578:
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そ、そっちは？  [voice 12911]
+    $ show_sprites(("l 1", "s 1"))
     voice "ch14_s_002"
     s "H-How about you?{#ch14_s_002}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：教えてあげない。
+    $ show_sprites(("l 1 angry", "s 1"))
     voice "ch14_l_003"
     l "I won't tell you. You're my enemy, Saito, aren't you?{#ch14_l_003}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、そうですか。  [voice 12912]
+    $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch14_s_003"
     s "I-Is that so.{#ch14_s_003}"
 
@@ -66,6 +71,7 @@ label ch14_1_scene_578:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：と、とりあえず、これから夜の調査の準備が
+    $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch14_s_005"
     s "A-Anyway, we need to prepare for the night search…{#ch14_s_005}"
 
@@ -75,6 +81,7 @@ label ch14_1_scene_578:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     play sound sfx_0056
     # ルイズ：もうっ、バカ犬。  [voice 7007]
+    $ show_sprites(("l 1",))
     voice "ch14_l_004"
     l "Really, you stupid dog.{#ch14_l_004}"
 
@@ -99,6 +106,7 @@ label ch14_1_scene_578:
     $ play_bgm("t19", fadein=1.0)
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ふぁぁ……。
+    $ show_sprites(("s 1 sad",))
     voice "ch14_s_006"
     s "Yaaawn… Morning, Kirche.{#ch14_s_006}"
 
@@ -108,31 +116,37 @@ label ch14_1_scene_578:
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ふぁ……。
+    $ show_sprites(("k 1 sad", "s 1 sad"))
     voice "ch14_k_001"
     k "Fua… Morning, darling.{#ch14_k_001}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：どうしたんだ、キュルケ。
+    $ show_sprites(("k 1 sad", "s 1"))
     voice "ch14_s_008"
     s "What's wrong, Kirche? You look sleepy.{#ch14_s_008}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ウェザリーのことを書いた資料を
+    $ show_sprites(("k 1", "s 1"))
     voice "ch14_k_002"
     k "I was reading documents about Weatherly.{#ch14_k_002}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ウェザリーの？  [voice 12916]
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "ch14_s_009"
     s "About Weatherly?{#ch14_s_009}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：ちょっと、ある筋から仕入れて
+    $ show_sprites(("k 4", "s 1 sad"))
     voice "ch14_k_003"
     k "I got them from a certain source… But…{#ch14_k_003}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：もしかすると彼女、ただのネズミじゃないかも
+    $ show_sprites(("k 1", "s 1 sad"))
     voice "ch14_k_004"
     k "Maybe she's not just a rat.{#ch14_k_004}"
 
@@ -158,11 +172,13 @@ label ch14_1_scene_579:
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ただのネズミじゃないかも、って？  [voice 12917]
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch14_s_010"
     s "Not just a rat, you say?{#ch14_s_010}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：もしかしたら、爆弾使いよりも、
+    $ show_sprites(("k 4", "s 3 sad"))
     voice "ch14_k_006"
     k "Maybe she's a bigger rat than the bomb-thrower.{#ch14_k_006}"
 
@@ -179,22 +195,26 @@ label ch14_1_scene_580:
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：べ、別に評判の悪い貴族のところに
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch14_s_011"
     s "J-Just because she visits nobles with bad reputations…{#ch14_s_011}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：悪いことをしてるわけじゃないだろう？  [voice 12919]
+    $ show_sprites(("k 1", "s 1"))
     voice "ch14_s_012"
     s "That doesn't mean she's doing something bad, does it?{#ch14_s_012}"
     $ tndl(30)
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：ダーリンが信じたいのは分かるけど、
+    $ show_sprites(("k 4", "s 1"))
     voice "ch14_k_007"
     k "I know you want to believe, but we should be wary of Weatherly. She's black as pitch.{#ch14_k_007}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：それはそうなんだけど。  [voice 12920]
+    $ show_sprites(("k 4", "s 3 sad"))
     voice "ch14_s_013"
     s "I know, but…{#ch14_s_013}"
 
@@ -211,16 +231,19 @@ label ch14_1_scene_581:
     $ fade_fx("room_bed_night")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……疑うのはよくないのでは？  [voice 12921]
+    $ show_sprites(("k 1", "s 3 sad"))
     voice "ch14_s_014"
     s "…Isn't it wrong to suspect her?{#ch14_s_014}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：調べて疑いが晴れるのならいいじゃない。
+    $ show_sprites(("k 4", "s 3 sad"))
     voice "ch14_k_008"
     k "If investigating clears the suspicion, what's wrong with that? Or are you afraid of the truth?{#ch14_k_008}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：そ、そんなつもりじゃないけどさ……。  [voice 12922]
+    $ show_sprites(("k 4", "s 1 sad"))
     voice "ch14_s_015"
     s "T-That's not it, but…{#ch14_s_015}"
 
@@ -236,6 +259,7 @@ label ch14_1_scene_582:
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # サイト：（爆弾使いの騒動。
+    $ show_sprites(("k 4", "s 3 sad"))
     th "The bomb-thrower incident. A traveling actress who might be a spy…{#ch14_s_016}"
 
     # サイト：（いったい、トリスタニアで何が
@@ -260,6 +284,7 @@ label ch14_1_scene_583:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # キュルケ：レコン・キスタは、この前の戦いで
+    $ show_sprites(("k 1", "s 2"))
     voice "ch14_k_009"
     k "Reconquista lost many of its prized aerial fleet in the last battle, right?{#ch14_k_009}"
 
@@ -269,25 +294,30 @@ label ch14_1_scene_583:
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（もちろん、沈めたのは俺とルイズだったり
+    $ show_sprites(("k 1", "s 2 sad"))
     th "Of course, the ones who sank them were me and Louise… but it's a secret.{#ch14_s_019}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：それで、戦場で不利になったレコン・キスタは、
+    $ show_sprites(("k 4", "s 2 sad"))
     voice "ch14_k_010"
     k "So Reconquista, now at a disadvantage, changed the form of the war, I think.{#ch14_k_010}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：戦争の形を変えた？  [voice 12924]
+    $ show_sprites(("k 4", "s 2"))
     voice "ch14_s_020"
     s "Changed the form of the war?{#ch14_s_020}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：トリスタニアを爆破事件で混乱させたり、
+    $ show_sprites(("k 1", "s 2"))
     voice "ch14_k_011"
     k "They're shaking Tristain from within—sowing confusion with bombings, bribing nobles…{#ch14_k_011}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：……。  [voice 12925]
+    $ show_sprites(("k 1", "s 2 sad"))
     voice "ch14_s_021"
     s "…{#ch14_s_021}"
 
@@ -295,27 +325,32 @@ label ch14_1_scene_583:
     # [SPRITE   lay5     level=157]
     # [SPRITE   lay6     level=156]
     # デルフリンガー：なるほどな。
+    $ show_sprites(("k 1", "d 1", "s 2 sad"))
     voice "ch14_d_001"
     d "I see. Indeed, with firecrackers going off under your feet, you can't chant a proper spell.{#ch14_d_001}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # サイト：そういうことか。  [voice 12926]
+    $ show_sprites(("k 1", "s 2"))
     voice "ch14_s_022"
     s "So that's it.{#ch14_s_022}"
 
     # [SPRITE   lay6     image=+682, level=156, dir=1A]
     # キュルケ：女王陛下もそのあたりを
+    $ show_sprites(("k 1 sad", "s 2"))
     voice "ch14_k_012"
     k "I think Her Majesty is wary of that too. I wonder how much she's figured out.{#ch14_k_012}"
 
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：お姫さまが？  [voice 12927]
+    $ show_sprites(("k 1 sad", "s 4 sad"))
     voice "ch14_s_023"
     s "The Princess?{#ch14_s_023}"
 
     # [SPRITE   lay6     image=+709, level=156, dir=2A]
     # キュルケ：別に、女王陛下は遊びで一座の公演に
+    $ show_sprites(("k 4", "s 4 sad"))
     voice "ch14_k_013"
     k "The Queen didn't join a troupe for fun, you know.{#ch14_k_013}"
 
@@ -337,11 +372,13 @@ label ch14_1_scene_584:
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # サイト：つまり、ウェザリーさんはレコン・キスタが
+    $ show_sprites(("k 4", "s 2"))
     voice "ch14_s_024"
     s "So Weatherly is an agent sent by Reconquista?{#ch14_s_024}"
 
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # キュルケ：状況だけをみていれば、そうなるわね。  [voice 3705]
+    $ show_sprites(("k 1", "s 2"))
     voice "ch14_k_014"
     k "Judging by the situation, that's how it looks.{#ch14_k_014}"
     $ tndl(30)
@@ -359,16 +396,19 @@ label ch14_1_scene_585:
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
     # サイト：おいおい、あまりに話ができすぎてないか？
+    $ show_sprites(("k 4", "s 4"))
     voice "ch14_s_025"
     s "Hey, isn't this all too convenient? This isn't a play.{#ch14_s_025}"
 
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # キュルケ：確かに話ができすぎてるわね。
+    $ show_sprites(("k 1", "s 4"))
     voice "ch14_k_015"
     k "True, it's too convenient. Especially that we were written into it. There's one more thing we're missing.{#ch14_k_015}"
 
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # サイト：見過ごしてること？  [voice 12930]
+    $ show_sprites(("k 1", "s 2"))
     voice "ch14_s_026"
     s "Missing what?{#ch14_s_026}"
 
@@ -385,17 +425,20 @@ label ch14_1_scene_586:
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
     # サイト：お姫さまは遊びだろ？
+    $ show_sprites(("k 4", "s 4"))
     voice "ch14_s_027"
     s "The Princess was just playing around, right? I wanted to spend time with Louise for once.{#ch14_s_027}"
 
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # キュルケ：その冗談は笑えないわね。  [voice 3707]
+    $ show_sprites(("k 1", "s 4"))
     voice "ch14_k_016"
     k "That joke isn't funny.{#ch14_k_016}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：さ、さいですか……。  [voice 12932]
+    $ show_sprites(("k 1", "s 2 sad"))
     voice "ch14_s_028"
     s "I-I see…{#ch14_s_028}"
 
@@ -412,6 +455,7 @@ label ch14_1_scene_587:
     $ fade_fx("town_square_night")
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：でも、ここまで大事なことが分かってるなら、
+    $ show_sprites(("k 1", "s 2 sad"))
     voice "ch14_s_029"
     s "But if you know this much, why not talk to Louise?{#ch14_s_029}"
 
@@ -422,41 +466,49 @@ label ch14_1_scene_587:
 
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
     # サイト：で、でも！  [voice 12934]
+    $ show_sprites(("k 1", "s 2 angry"))
     voice "ch14_s_030"
     s "B-But!{#ch14_s_030}"
 
     # [SPRITE   lay6     image=+682, level=156, dir=1A]
     # キュルケ：だって、あのルイズよ？
+    $ show_sprites(("k 1 sad", "s 2 angry"))
     voice "ch14_k_018"
     k "It's Louise, isn't it? Tell her carelessly and she'll charge in and make a scene.{#ch14_k_018}"
 
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：うっ……確かに……。  [voice 12935]
+    $ show_sprites(("k 1 sad", "s 2 sad"))
     voice "ch14_s_031"
     s "Ugh… True…{#ch14_s_031}"
 
     # [SPRITE   lay6     image=+711, level=156, dir=2A]
     # キュルケ：うふふ……。
+    $ show_sprites(("k 4 happy", "s 2 sad"))
     voice "ch14_k_019"
     k "Ufufu… Besides, the contest is still going, you know!{#ch14_k_019}"
 
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：……へ？
+    $ show_sprites(("k 4 happy", "s 4 sad"))
     voice "ch14_s_032"
     s "…Eh? You're not putting the contest with Louise ahead of this, are you?{#ch14_s_032}"
 
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # キュルケ：さあ、ダーリン！
+    $ show_sprites(("k 1", "s 4 sad"))
     voice "ch14_k_020"
     k "Come on, darling! To the night streets again!{#ch14_k_020}"
 
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
     # サイト：ちょ、ちょっと待てーーっ！  [voice 12937]
+    $ show_sprites(("k 1", "s 2 angry"))
     voice "ch14_s_033"
     s "W-Wait a second!{#ch14_s_033}"
 
     # [SPRITE   lay6     image=+678, level=156, dir=1A]
     # キュルケ：おほほーーっ！  [voice 3712]
+    $ show_sprites(("k 1 happy", "s 2 angry"))
     voice "ch14_k_021"
     k "Ohohoho!{#ch14_k_021}"
 
@@ -479,6 +531,7 @@ label ch14_1_scene_588:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # サイト：ど、どうしたんだよ。
+    $ show_sprites(("k 1 happy", "s 2 sad"))
     voice "ch14_s_034"
     s "W-What are you doing? Pressing against me… It's embarrassing!{#ch14_s_034}"
 
@@ -488,21 +541,25 @@ label ch14_1_scene_588:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：カモフラージュよ、カモフラージュ。
+    $ show_sprites(("k 4 happy", "s 2 sad"))
     voice "ch14_k_023"
     k "It's a disguise, a disguise. If we don't act like lovers, they'll get suspicious, right?{#ch14_k_023}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：そ、そっか？  [voice 12939]
+    $ show_sprites(("k 4 happy", "s 4 sad"))
     voice "ch14_s_035"
     s "I-I see?{#ch14_s_035}"
 
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # キュルケ：うふふ、でも、２人でこうしてると、
+    $ show_sprites(("k 4 shy", "s 4 sad"))
     voice "ch14_k_024"
     k "Ufufu, but being like this with just the two of us feels like a date.{#ch14_k_024}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：うふふ、ダーリンとデート。
+    $ show_sprites(("k 1 happy", "s 4 sad"))
     voice "ch14_k_025"
     k "Ufufu, a date with darling. A date with darling.{#ch14_k_025}"
 
@@ -511,6 +568,7 @@ label ch14_1_scene_588:
 
     # [SPRITE   lay5     image=+442, level=160, dir=2B]
     # サイト：（これってモテ期が来たってことですか？）
+    $ show_sprites(("k 1 happy", "s 4 shy"))
     th "Is this my popular phase…?{#ch14_s_037}"
 
     # ルイズ：そんなはずないでしょ！
@@ -519,21 +577,25 @@ label ch14_1_scene_588:
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：……！  [voice 12940]
+    $ show_sprites(("k 1 happy", "s 2 angry"))
     voice "ch14_s_038"
     s "…!{#ch14_s_038}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：どうしたの？
+    $ show_sprites(("k 4", "s 2 angry"))
     voice "ch14_k_026"
     k "What's wrong, darling?{#ch14_k_026}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：いや、なんかこう……寒気が。  [voice 12941]
+    $ show_sprites(("k 4", "s 2 sad"))
     voice "ch14_s_039"
     s "No, it's just… a chill.{#ch14_s_039}"
 
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # キュルケ：あら、じゃあ……。
+    $ show_sprites(("k 1 shy", "s 2 sad"))
     voice "ch14_k_027"
     k "Oh, then… shall I warm you up?{#ch14_k_027}"
 
@@ -545,6 +607,7 @@ label ch14_1_scene_588:
     $ dissolve_fx("k_hug_3", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ！
+    $ show_sprites(None)
     voice "ch14_s_040"
     s "Eh! That's a bit… dangerous!{#ch14_s_040}"
 
@@ -657,12 +720,14 @@ label ch14_1_scene_593:
     # [SPRITE   lay20    hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：いたっ！
+    $ show_sprites(("s 2 angry",))
     voice "ch14_s_043"
     s "There! It's Weatherly-san!{#ch14_s_043}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：ダーリン、静かにして。
+    $ show_sprites(("k 4 angry", "s 2 angry"))
     voice "ch14_k_030"
     k "Darling, quiet. Let's watch for a bit.{#ch14_k_030}"
 
@@ -676,6 +741,7 @@ label ch14_1_scene_593:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # サイト：何をしてるんだろう？
+    $ show_sprites(("k 1", "s 2"))
     voice "ch14_s_044"
     s "What's she doing? Ah, she's moving.{#ch14_s_044}"
 
@@ -696,6 +762,7 @@ label ch14_1_scene_593:
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # サイト：キュルケ。
+    $ show_sprites(("k 1", "s 4 angry"))
     voice "ch14_s_045"
     s "Kirche. Are you walking rather slowly today?{#ch14_s_045}"
 
@@ -703,17 +770,20 @@ label ch14_1_scene_593:
     # [SPRITE   lay19    image=+940, level=153, dir=1A]
     # [SPRITE   lay6     level=156]
     # デルフリンガー：ああ、相棒。
+    $ show_sprites(("k 1", "d 1", "s 4 angry"))
     voice "ch14_d_002"
     d "Ah, partner. It's almost like she's deliberately leading us on…{#ch14_d_002}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay6     image=+680, level=156, dir=1A]
     # キュルケ：え？  [voice 3723]
+    $ show_sprites(("k 1 angry", "s 4 angry"))
     voice "ch14_k_032"
     k "Eh?{#ch14_k_032}"
 
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
     # サイト：なんだっ！？  [voice 12948]
+    $ show_sprites(("k 1 angry", "s 2 angry"))
     voice "ch14_s_046"
     s "What!?{#ch14_s_046}"
 
@@ -742,6 +812,7 @@ label ch14_1_scene_593:
 
     # [SPRITE   lay6     image=+713, level=156, dir=2A]
     # キュルケ：出てきなさい、ウェザリー！
+    $ show_sprites(("k 4 angry", "s 2 angry"))
     voice "ch14_k_034"
     k "Come out, Weatherly! You're here, aren't you?!{#ch14_k_034}"
 
@@ -757,6 +828,7 @@ label ch14_1_scene_593:
 
     # [SPRITE   lay20    image=+1061, level=152, dir=1A]
     # ウェザリー：おやおや。
+    $ show_sprites(("mage", "w 1", "mage"))
     voice "ch14_w_004"
     w "My my. What does the leading pair want with this troupe leader?{#ch14_w_004}"
 
@@ -766,6 +838,7 @@ label ch14_1_scene_593:
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
     # [SPRITE   lay6     image=+680, level=156, dir=1A]
     # サイト：ウェザリーさん！  [voice 12950]
+    $ show_sprites(("k 1 angry", "s 2 angry"))
     voice "ch14_s_048"
     s "Weatherly-san!{#ch14_s_048}"
 
@@ -781,6 +854,7 @@ label ch14_1_scene_593:
     # [SPRITE   lay12    level=153]
     # [SPRITE   lay11    level=155]
     # ウェザリー：さぁ、何もたくらんでいないわよ。  [voice 16051]
+    $ show_sprites(("mage", "w 1", "mage"))
     voice "ch14_w_005"
     w "Why, nothing at all.{#ch14_w_005}"
 
@@ -794,6 +868,7 @@ label ch14_1_scene_593:
 
     # [SPRITE   lay20    image=+1063, level=152, dir=1A]
     # ウェザリー：だって、あなた達。
+    $ show_sprites(("mage", "w 1 happy", "mage"))
     voice "ch14_w_008"
     w "Because you two will be disposed of right here.{#ch14_w_008}"
 
@@ -816,12 +891,14 @@ label ch14_1_scene_594:
     $ play_bgm("t24", fadein=1.0)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：よっし！
+    $ show_sprites(("s 2 angry",))
     voice "ch14_s_049"
     s "All right! Next is you, Weatherly!{#ch14_s_049}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：あいにく、エキストラの人手には
+    $ show_sprites(("w 1",))
     voice "ch14_w_009"
     w "Unfortunately, I'm not short on extras.{#ch14_w_009}"
 
@@ -981,11 +1058,13 @@ label ch14_1_scene_598:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：大丈夫よ、ダーリン。
+    $ show_sprites(("k 4",))
     voice "ch14_k_048"
     k "It's fine, darling. It'll work.{#ch14_k_048}"
 
     # [SPRITE   lay6     image=+746, level=160, dir=3A]
     # キュルケ：本当の『火』の魔法がどんなものか、
+    $ show_sprites(("k 7 angry",))
     voice "ch14_k_049"
     k "I'll show you what the true magic of 'fire' is—Kirche with a slight fever!{#ch14_k_049}"
 
@@ -1009,6 +1088,7 @@ label ch14_1_scene_598:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 1000)]
     # 魔導士：くっ！
+    $ show_sprites(None)
     voice "ch14_mage_004"
     mage "Tch! What is this! This steam!{#ch14_mage_004}"
 
@@ -1024,12 +1104,14 @@ label ch14_1_scene_598:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：ダーリン、今よ！！  [voice 3741]
+    $ show_sprites(("k 1 angry",))
     voice "ch14_k_050"
     k "Darling, now!!{#ch14_k_050}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：分かった！  [voice 12962]
+    $ show_sprites(("s 2 angry",))
     voice "ch14_s_060"
     s "Got it!{#ch14_s_060}"
 
