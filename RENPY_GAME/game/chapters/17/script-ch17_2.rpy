@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_18_女王の決断.txt (SCENE 684-695).
 
 label ch17_2:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch17_2_scene_684:

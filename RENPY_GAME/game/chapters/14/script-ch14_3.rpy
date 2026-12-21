@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_15_私のお兄ちゃん.txt (SCENE 599-608).
 
 label ch14_3:
-    $ tndl(None)
     $ show_sprites(None)
 
     # → next scene 599

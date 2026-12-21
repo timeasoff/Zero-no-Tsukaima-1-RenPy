@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_19_貴族の意地.txt (SCENE 724-738).
 
 label ch18_4:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch18_4_scene_724:

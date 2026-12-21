@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_27_タバサの秘密.txt (SCENE 967-971).
 
 label ch26_4b:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch26_4b_scene_967:
@@ -241,6 +240,7 @@ label ch26_4b_scene_969:
     # キュルケ：今、だらしのないこと考えてたんでしょ？  [voice 3558]
     voice "ch26_4b_k_014"
     k "You were thinking something improper just now, weren't you?{#ch26_4b_k_014}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：あの、なんのことでしょうか？  [voice 12704]

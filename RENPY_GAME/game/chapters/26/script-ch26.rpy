@@ -262,6 +262,7 @@ label ch26_1_scene_935:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：……。
     t "…{#ch26_t_006}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：頼まれたから春奈をつれてくって
@@ -296,6 +297,7 @@ label ch26_1_scene_936:
     # ルイズ：理由ってなによ？
     voice "ch26_l_007"
     l "A reason? How would you know that?{#ch26_l_007}"
+    $ tndl(-30)
 
     # サイト：そりゃ、だいたいの想像はつくさ。
     voice "ch26_s_020"
@@ -887,6 +889,7 @@ label ch26_1_scene_941:
     # ルイズ：いいわけないでしょ！
     voice "ch26_l_022"
     l "Of course not! What are you saying! Honestly, you're an idiot!{#ch26_l_022}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：で、ですよね。  [voice 12563]
@@ -934,6 +937,7 @@ label ch26_1_scene_942:
     # ルイズ：もう。
     voice "ch26_l_025"
     l "Honestly, you're utterly useless!{#ch26_l_025}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：はーい。  [voice 12567]

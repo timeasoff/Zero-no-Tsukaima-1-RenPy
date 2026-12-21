@@ -31,7 +31,7 @@ init 900 python:
     def _ps2_frame(child):
         # Compose sprites and scenery together before scaling. Crop moving
         # sprites at the edge of the PS2 stage, never at the edge of the GUI.
-        stage = Fixed(child, xysize=(640, 448))
+        stage = Fixed(Solid("#000"), child, xysize=(640, 448))
         frame = Transform(stage, crop=(0, 0, 640, 448), mesh=True, nearest=True,
                           zoom=config.screen_height / 448.0, align=(0.5, 0.5))
         margin = round((config.screen_width - 640 * config.screen_height / 448.0) / 2)

@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_14_炎の予感.txt (SCENE 568-577).
 
 label ch13_3:
-    $ tndl(None)
     $ show_sprites(None)
     # Возврат из extra-маршрутов (сцены 564–567 обработаны в частях 1/2) — в сцену 568.
     jump ch13_3_scene_568

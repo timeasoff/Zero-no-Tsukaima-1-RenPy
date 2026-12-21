@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_16_魔法の薬.txt (SCENE 643-653).
 
 label ch15_3:
-    $ tndl(None)
     $ show_sprites(None)
 
     # 【選択肢】 сцена 642 (events_full: selectItem → 643/644/645)

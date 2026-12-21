@@ -586,8 +586,8 @@ label ch8_2_scene_419:
     voice "ch8_l_046"
     l "Princess! Are you well? {#ch8_l_046}"
     # JA[7452]: 姫さま！お体はもうよろしいのですか？
-    # [SPRITE lay8 image=+777 level=160 dir=1B → h 2]
-    $ show_sprites(("h 2", "l 1"))
+    # [SPRITE lay8 image=+777 level=160 dir=1B → h 2 happy]
+    $ show_sprites(("h 2 happy", "l 1"))
     # アンリエッタ：ええ、もう大丈夫。  [voice 903]
     voice "ch8_h_052"
     h "Yes, I'm fine now. {#ch8_h_052}"

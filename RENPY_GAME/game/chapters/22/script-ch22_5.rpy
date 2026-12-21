@@ -2,10 +2,20 @@
 # Источник: ps2_source/chapters/chapter_23_料理の鉄人.txt (extra SCENE 1209-1213).
 
 label ch22_5:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch22_5_scene_1209:
+    # PS2 date(): replace this date only when an eligible slot exists.
+    if zero_tundele < 40:
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+    elif zero_tundele >= 211:
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+    else:
+        $ tndl_shown = False
+    if tndl_shown:
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch23
 
     # [BG       stage    image=+28, level=200]
     $ fade_fx("yard_night")

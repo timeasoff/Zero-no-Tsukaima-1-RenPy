@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_23_料理の鉄人.txt (SCENE 824-837).
 
 label ch22_3:
-    $ tndl(None)
     $ show_sprites(None)
 
     # [TITLE title("料理の鉄人")]
@@ -1089,6 +1088,7 @@ label ch22_3_scene_830:
     # ルイズ：でしょでしょ？
     voice "ch22_l_039"
     l "Right, right? It's delicious, isn't it? That's what I can do!{#ch22_l_039}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：具が均等に刻んであって、
@@ -1194,6 +1194,7 @@ label ch22_3_scene_832:
     # ルイズ：はあっ！？
     voice "ch22_l_046"
     l "Hah!? Why should I have to taste my own cooking!?{#ch22_l_046}"
+    $ tndl(-30)
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：わたしが作る料理の味見は、
@@ -1471,6 +1472,7 @@ label ch22_3_scene_836:
     # ルイズ：あら、随分と言ってくれるじゃないの？
     voice "ch22_l_053"
     l "Oh, you certainly do talk. I suppose my stew was just sweet, childish stew, was it!?{#ch22_l_053}"
+    $ tndl(-30)
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：もう、サイトになんか絶対に
@@ -1516,6 +1518,7 @@ label ch22_3_scene_837:
     # サイト：それに、俺の国の料理、みんなに
     voice "ch22_s_136"
     s "Besides, I want everyone to know the food of my country.{#ch22_s_136}"
+    $ tndl(30)
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：はい！

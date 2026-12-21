@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_26_手紙の秘密.txt (SCENE 933, 1214-1218).
 
 label ch25_3:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch25_3_scene_933:
@@ -461,6 +460,17 @@ label ch25_3_scene_933:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
 label ch25_3_scene_1214:
+    # PS2 date(): replace this date only when an eligible slot exists.
+    if zero_tundele < 40:
+        $ tndl_shown = tndl_call_extra(True, zero_tun_event)
+    elif zero_tundele >= 211:
+        $ tndl_shown = tndl_call_extra(False, zero_dele_event)
+    else:
+        $ tndl_shown = False
+    if tndl_shown:
+        $ fade_fx("black")
+        stop music fadeout 1.0
+        jump ch26
 
     # [BG       stage    image=+87, level=200]
     $ fade_fx("forest_night")

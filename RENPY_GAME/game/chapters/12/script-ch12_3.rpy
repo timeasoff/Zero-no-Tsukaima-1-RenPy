@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_13_もう一人のハルナ.txt (SCENE 535-543).
 
 label ch12_3:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch12_3_scene_535:

@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_28_ハルナの秘密.txt (SCENE 985-993).
 
 label ch27_2:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch27_2_scene_985:

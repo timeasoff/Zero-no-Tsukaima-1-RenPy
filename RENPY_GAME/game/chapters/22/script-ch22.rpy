@@ -190,6 +190,7 @@ label ch22_1_scene_808:
     # ルイズ：……ん、ふにゃあっ。
     voice "ch22_l_003"
     l "…Mm, nyah… Si…esta… Mornin…{#ch22_l_003}"
+    $ tndl(30)
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     hide]
@@ -261,6 +262,7 @@ label ch22_1_scene_809:
     # ルイズ：おはようルイズじゃないわよっ！
     voice "ch22_l_006"
     l "That's not 'good morning, Louise'! Why can't you wake me up normally!?{#ch22_l_006}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：ま、待て、落ち着け。  [voice 12140]
@@ -667,6 +669,7 @@ label ch22_1_scene_813:
     # ルイズ：あんたはわたしの使い魔なんだから、
     voice "ch22_l_020"
     l "You're my familiar, so pin your hopes on MY cooking! You're a useless familiar, truly!{#ch22_l_020}"
+    $ tndl(-30)
 
     # → next scene 816
     jump ch22_1_scene_816

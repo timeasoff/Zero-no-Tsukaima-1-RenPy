@@ -527,6 +527,7 @@ label ch25_1_scene_909:
     # ルイズ：でしょう？
     voice "ch25_l_021"
     l "Right? Saito's curious, too, isn't he?{#ch25_l_021}"
+    $ tndl(30)
 
     # → next scene 912
     jump ch25_1_scene_912
@@ -571,6 +572,7 @@ label ch25_1_scene_911:
     # ルイズ：別にって……。
     voice "ch25_l_023"
     l "You don't care… You're so cold.{#ch25_l_023}"
+    $ tndl(-30)
 
     # → next scene 912
     jump ch25_1_scene_912

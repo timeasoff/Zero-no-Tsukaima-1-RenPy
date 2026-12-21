@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_20_小悪魔と春風の協奏曲.txt (SCENE 764-768).
 
 label ch19_3:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch19_3_scene_764:

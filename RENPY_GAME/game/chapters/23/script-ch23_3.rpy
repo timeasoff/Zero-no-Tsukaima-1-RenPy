@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_24_沈黙の応援.txt (SCENE 879-893).
 
 label ch23_3:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch23_3_scene_879:

@@ -144,11 +144,11 @@ transform sympathy_arrow_anim(start_val, end_val, bar_width_px):
     anchor (0.5, 0.0)
     yoffset 85
     # Позиция: при 0 стрелка по центру, при -100 слева, при +100 справа
-    xoffset int(float(start_val) / 100.0 * (bar_width_px / 2.0))
+    xoffset int(max(-100, min(100, start_val)) / 100.0 * (bar_width_px / 2.0))
     alpha 0.0
     linear 0.3 alpha 1.0
     # Плавное движение к новой позиции
-    linear 1.0 xoffset int(float(end_val) / 100.0 * (bar_width_px / 2.0))
+    linear 1.0 xoffset int(max(-100, min(100, end_val)) / 100.0 * (bar_width_px / 2.0))
     pause 1.0
     linear 0.4 alpha 0.0
 
@@ -330,7 +330,7 @@ screen sympathy_status():
                     $ char_icon = char_data["icon"]
                     $ has_tsun_dere = char_data.get("has_tsun_dere", False)
                     # Для бара: преобразуем -100..+100 в 0..200 для отображения
-                    $ bar_value = current_val + 100
+                    $ bar_value = max(0, min(200, current_val + 100))
                     
                     frame:
                         xfill True
@@ -435,13 +435,13 @@ init python:
         else:
             show_sympathy_hud()
 
-    def update_sympathy(value, char_key="louise", min_val=-100, max_val=100,
+    def update_sympathy(value, char_key="louise", min_val=None, max_val=None,
                         up_sound="audio/sfx/sympathy_up.wav", 
                         down_sound="audio/sfx/sympathy_down.wav"):
         """
         Update character sympathy with animation
         
-        Диапазон: -100 (tsun) до +100 (dere), начало = 0 (нейтральный)
+        PS2 like() накапливает очки без ограничения. Ограничена только длина полосы HUD.
         
         Логика:
         - Для всех персонажей: показываем блок [Уровень симпатии] [Иконка] [UP/DOWN]
@@ -458,9 +458,12 @@ init python:
         # Получаем текущее значение (из store, не persistent - для rollback)
         old_value = getattr(renpy.store, var_name, 0)
         
-        # Вычисляем новое значение с ограничением
+        # Сохраняем полную сумму для checkRoute, включая баллы сверх края шкалы.
         new_value = old_value + value
-        new_value = max(min_val, min(max_val, new_value))
+        if min_val is not None:
+            new_value = max(min_val, new_value)
+        if max_val is not None:
+            new_value = min(max_val, new_value)
         
         # Сохраняем новое значение в store (поддерживает rollback)
         setattr(renpy.store, var_name, new_value)
@@ -519,7 +522,7 @@ init python:
         
         return getattr(renpy.store, var_name, 0)
     
-    def set_sympathy(char_key, value, min_val=-100, max_val=100):
+    def set_sympathy(char_key, value, min_val=None, max_val=None):
         """Установить значение симпатии напрямую (без анимации)"""
         char_data = sympathy_characters.get(char_key, None)
         if char_data:
@@ -527,7 +530,10 @@ init python:
         else:
             var_name = char_key + "_sympathy"
         
-        value = max(min_val, min(max_val, value))
+        if min_val is not None:
+            value = max(min_val, value)
+        if max_val is not None:
+            value = min(max_val, value)
         setattr(renpy.store, var_name, value)
         
         # Добавляем в известные
@@ -548,11 +554,7 @@ init python:
             1 = Луиза, 2 = Кюрке, 3 = Табаса, 4 = Сиеста,
             5 = Анриетта, 6 = Харуна.
         PS2 дополнительно принудительно ставит route=1 (Луиза) при
-        zero_tundele_count >= 4; счётчик тундэре-метра в ремастере ведётся
-        с 2026-10-31 (zero_tundele, zero_tundele_count в sympathy.rpy;
-        инкремент — при показе портированной extra-сцены в ch1_10), но
-        оговорка >= 4 здесь пока не применяется — зафиксировано в
-        reports/log.md (запись 2026-10-31 «правка кода главы 1»).
+        zero_tundele_count >= 4.
 
         Порядок проверок полностью повторяет checkRoute() из SCENE_0003:
         Haruna (6), Siesta (4), Henrietta (5), Tabitha (3), Kirche (2).
@@ -597,7 +599,7 @@ init python:
 # # Повысить симпатию Haruna на 15 (покажет только первый блок, без прогресс-бара)
 # $ update_sympathy(15, "haruna")
 #
-# # Получить текущую симпатию (диапазон -100 до +100)
+# # Получить текущую симпатию без ограничения значений
 # $ current = get_sympathy("louise")
 #
 # # Проверить, известен ли персонаж

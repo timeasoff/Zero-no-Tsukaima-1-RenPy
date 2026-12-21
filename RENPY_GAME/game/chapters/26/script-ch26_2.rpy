@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_27_タバサの秘密.txt (SCENE 944-954).
 
 label ch26_2:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch26_2_scene_944:
@@ -345,6 +344,7 @@ label ch26_2_scene_947:
     # アンリエッタ：フフッ、そうですね。
     voice "ch26_h_017"
     h "Heh, that's true. Thank you, familiar.{#ch26_h_017}"
+    $ tndl(30)
 
     # → next scene 950
     jump ch26_2_scene_950
@@ -368,6 +368,7 @@ label ch26_2_scene_948:
     # ルイズ：サイト！
     voice "ch26_l_043"
     l "Saito! What are you doing, giving the Princess your opinion so boldly!?{#ch26_l_043}"
+    $ tndl(-30)
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -764,6 +765,7 @@ label ch26_2_scene_952:
     # サイト：そうだよな。
     voice "ch26_s_082"
     s "Right. Kirche is right.{#ch26_s_082}"
+    $ tndl(-30)
 
     # サイト：俺達が知らなかったからこそ、
     voice "ch26_s_083"
@@ -793,6 +795,7 @@ label ch26_2_scene_953:
     # サイト：でも、話をしてくれるくらいは……。  [voice 12595]
     voice "ch26_s_085"
     s "But, you could have at least told us…{#ch26_s_085}"
+    $ tndl(30)
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：ダーリン。

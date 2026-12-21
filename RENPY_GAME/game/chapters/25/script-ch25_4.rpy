@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_26_手紙の秘密.txt (extra 1513-1532).
 
 label ch25_4:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch25_4_scene_1513:
@@ -102,6 +101,7 @@ label ch25_4_scene_1515:
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。
     t "…{#ch25_t_082}"
+    $ tndl(-30)
 
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # → next scene 1517
@@ -128,6 +128,7 @@ label ch25_4_scene_1516:
     # [LAYER    lay0     image=+603, level=160, dir=1B]
     # タバサ：……。
     t "…{#ch25_t_083}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ん？
@@ -293,6 +294,7 @@ label ch25_4_scene_1519:
     # タバサ：かも……。  [voice 15497]
     voice "ch25_t_095"
     t "Maybe.{#ch25_t_095}"
+    $ tndl(30)
 
     # サイト：だろ？  [voice 10066]
     voice "ch25_s_189"
@@ -351,6 +353,7 @@ label ch25_4_scene_1521:
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # タバサ：……。
     t "…{#ch25_t_098}"
+    $ tndl(-30)
 
     # サイト：あ、でも高級食材だったりするとか？
     voice "ch25_s_194"
@@ -500,6 +503,7 @@ label ch25_4_scene_1524:
     # サイト：えーっと、俺の国じゃ、
     voice "ch25_s_207"
     s "Well, where I come from, you're not allowed to drink until you're an adult.{#ch25_s_207}"
+    $ tndl(30)
 
     # タバサ：飲んじゃいけない？  [voice 15509]
     voice "ch25_t_109"
@@ -532,6 +536,7 @@ label ch25_4_scene_1525:
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。
     t "…{#ch25_t_111}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あのぉ……。
@@ -755,6 +760,7 @@ label ch25_4_scene_1530:
     # タバサ：そのうち。  [voice 15520]
     voice "ch25_t_127"
     t "Someday.{#ch25_t_127}"
+    $ tndl(-30)
 
     # → next scene 1532
     jump ch25_4_scene_1532
@@ -776,6 +782,7 @@ label ch25_4_scene_1531:
     # タバサ：……？  [voice 15521]
     voice "ch25_t_128"
     t "…?{#ch25_t_128}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：タバサなら、

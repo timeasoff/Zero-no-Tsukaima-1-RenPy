@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_23_料理の鉄人.txt (SCENE 838-848).
 
 label ch22_4:
-    $ tndl(None)
     $ show_sprites(None)
 
     # [TITLE title("料理の鉄人")]
@@ -1495,6 +1494,7 @@ label ch22_4_scene_845:
     # サイト：もちろん、カレーが一番美味かったよ。
     voice "ch22_s_157"
     s "Of course, the curry was the best. Siesta's curry.{#ch22_s_157}"
+    $ tndl(-30)
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：そうですか？  [voice 14943]
@@ -1547,6 +1547,7 @@ label ch22_4_scene_847:
     # サイト：いやいや、はじめはびくびくしていたけど、
     voice "ch22_s_161"
     s "No no, I was nervous at first, but everyone's cooking was great.{#ch22_s_161}"
+    $ tndl(30)
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（キュルケのは料理なのか微妙だけど……。

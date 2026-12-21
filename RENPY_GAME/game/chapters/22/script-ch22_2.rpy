@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_23_料理の鉄人.txt (SCENE 817-823).
 
 label ch22_2:
-    $ tndl(None)
     $ show_sprites(None)
 
     # [TITLE title("料理の鉄人")]
@@ -1023,6 +1022,7 @@ label ch22_2_scene_820:
     # シエスタ：うううっ。
     voice "ch22_si_039"
     si "Ugh. That's enough.{#ch22_si_039}"
+    $ tndl(-30)
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：え、まじ？  [voice 12182]
@@ -1090,6 +1090,7 @@ label ch22_2_scene_821:
     # タバサ：自滅。  [voice 15639]
     voice "ch22_t_007"
     t "Self-destruction.{#ch22_t_007}"
+    $ tndl(30)
 
     # → next scene 823
     jump ch22_2_scene_823

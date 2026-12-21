@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_22_サイトのメイド.txt (extra scenes).
 
 label ch21_4:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch21_4_scene_1493:

@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_16_魔法の薬.txt (SCENE 654-659).
 
 label ch15_4:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch15_4_scene_654:

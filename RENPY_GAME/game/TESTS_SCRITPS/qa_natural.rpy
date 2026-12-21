@@ -22,7 +22,7 @@ init 999 python:
             result = qa_original_update(value, char_key, **kwargs)
             new = get_sympathy(char_key)
             print("LIKE", char_key, old, value, new, renpy.get_filename_line(), file=qa_log)
-            assert new == min(100, max(-100, old + value))
+            assert new == old + value
             return result
         update_sympathy = qa_update
         qa_original_sprites = show_sprites

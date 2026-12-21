@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_26_手紙の秘密.txt (SCENE 918-932).
 
 label ch25_2:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch25_2_scene_918:
@@ -117,6 +116,7 @@ label ch25_2_scene_919:
 
     # タバサ：……。
     t "…{#ch25_t_026}"
+    $ tndl(-30)
 
     # → next scene 922
     jump ch25_2_scene_922
@@ -142,6 +142,7 @@ label ch25_2_scene_920:
     # サイト：ダメ。  [voice 12460]
     voice "ch25_s_079"
     s "No.{#ch25_s_079}"
+    $ tndl(30)
 
     # タバサ：ダメ？  [voice 15666]
     voice "ch25_t_028"
@@ -580,6 +581,7 @@ label ch25_2_scene_928:
     # サイト：春奈を狙った連中だな。  [voice 12483]
     voice "ch25_s_103"
     s "They're after Haruna, aren't they?{#ch25_s_103}"
+    $ tndl(30)
 
     # → next scene 931
     jump ch25_2_scene_931
@@ -610,6 +612,7 @@ label ch25_2_scene_930:
     # サイト：俺達２人に嫉妬してるな？
     voice "ch25_s_105"
     s "They're jealous of us two, aren't they? Us, the best couple of the day!{#ch25_s_105}"
+    $ tndl(-30)
 
     # → next scene 931
     jump ch25_2_scene_931

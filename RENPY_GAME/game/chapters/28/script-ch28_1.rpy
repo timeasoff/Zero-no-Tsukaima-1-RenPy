@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_29_夜の秘密.txt (SCENE 1008).
 
 label ch28_2:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch28_2_scene_1008:

@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_14_炎の予感.txt (SCENE 1184-1188).
 
 label ch13_4:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch13_4_scene_1184:

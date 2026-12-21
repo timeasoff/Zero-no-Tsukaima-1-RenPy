@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_27_タバサの秘密.txt (SCENE 965-966).
 
 label ch26_4:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch26_4_scene_965:

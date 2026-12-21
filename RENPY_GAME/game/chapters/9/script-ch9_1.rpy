@@ -83,6 +83,7 @@ label ch9:
     s "I hear she gained more support after solving the incident… / But I bet it's still hard. {#ch9_s_004}"
     # JA[8131]: サイト：今回の事件解決で、周りの支持を / 増やしたらしいけど……。 / 苦労が絶えないよなあ、本当。
     # サイト：俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。  [voice 8132]
+    $ show_sprites(("s 1 sad",))
     voice "ch9_s_005"
     s "I said I'd keep an eye on her casually… / But she's not someone easy to meet. {#ch9_s_005}"
     # JA[8132]: サイト：俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。

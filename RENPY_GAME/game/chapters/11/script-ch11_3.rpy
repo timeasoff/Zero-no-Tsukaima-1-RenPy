@@ -5,7 +5,6 @@
 # Голоса: нумерация ch11_<spk>_<NNN> продолжает части 1-2 (общая нумерация главы).
 
 label ch11_3:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch11_3_scene_478:

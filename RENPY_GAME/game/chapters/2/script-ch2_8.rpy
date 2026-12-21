@@ -92,9 +92,9 @@ label date_kirche_ch2_8:
     k "…That's it, I've decided!!"
     voice "ch2.8_s_016"
     s "Huh? So there is somewhere?"
+    $ update_sympathy(20, char_key="kirche")
     voice "ch2.8_k_005"
     k "When it comes to cooling off, it's the lake. Darling, let's go to the lake!"
-    $ update_sympathy(20, char_key="kirche")
     $ show_sprites(("s 3 happy", "k 2 happy"))
     voice "ch2.8_s_017"
     s "Huh, a lake? Is it that close?"

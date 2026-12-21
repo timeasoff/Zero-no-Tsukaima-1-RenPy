@@ -98,21 +98,27 @@ transform hit_shake(duration=0.35, strength=25, *, old_widget=None, new_widget=N
     delay duration
     new_widget
     events False
+    stage_hit(duration, strength)
+    events True
+
+transform stage_hit(duration, strength):
     linear (duration * 0.15) xoffset strength
     linear (duration * 0.20) xoffset -(strength * 0.7)
     linear (duration * 0.20) xoffset (strength * 0.45)
     linear (duration * 0.20) xoffset -(strength * 0.25)
     linear (duration * 0.25) xoffset 0
-    events True
 
 transform blow_shake(duration=0.7, strength=30, *, old_widget=None, new_widget=None):
     delay duration
     new_widget
     events False
+    stage_blow(duration, strength)
+    events True
+
+transform stage_blow(duration, strength):
     function _make_blow_shaker(strength, duration)
     xoffset 0
     yoffset 0
-    events True
 
 # =============================================================================
 #  ЭФФЕКТЫ СЦЕНЫ
@@ -414,7 +420,19 @@ init -1 python:
                 if i == commit_at:
                     _commit()
                 dur = _dur_for(duration, i, _FX_DEFAULT_DUR.get(e, 0.7))
-                renpy.with_statement(_fx_transition(e, dur, strength))
+                if persistent.ps2_art and e in ("hit", "blow") and renpy.showing("bg", layer="master"):
+                    # Animate the native scene inside its crop. The matte, frames
+                    # and GUI stay in screen coordinates throughout the transition.
+                    pixels = strength if strength is not None else (25 if e == "hit" else 30)
+                    native = round(pixels * 448.0 / config.screen_height)
+                    motion = stage_hit if e == "hit" else stage_blow
+                    renpy.show_layer_at([motion(dur, native)], layer="master")
+                    try:
+                        renpy.with_statement(Pause(dur))
+                    finally:
+                        renpy.show_layer_at([], layer="master")
+                else:
+                    renpy.with_statement(_fx_transition(e, dur, strength))
         _commit()
 
         # 6) Новый трек

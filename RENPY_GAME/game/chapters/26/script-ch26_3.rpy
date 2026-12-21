@@ -2,7 +2,6 @@
 # Источник: ps2_source/chapters/chapter_27_タバサの秘密.txt (SCENE 955-964).
 
 label ch26_3:
-    $ tndl(None)
     $ show_sprites(None)
 
 label ch26_3_scene_955:
@@ -379,6 +378,7 @@ label ch26_3_scene_958:
     # サイト：こんな春奈を放っておけるかよ。  [voice 12617]
     voice "ch26_s_107"
     s "I can't leave Haruna like this.{#ch26_s_107}"
+    $ tndl(30)
 
     # [LAYER    lay0     image=+660, level=160, dir=3A]
     # タバサ：でも……。  [voice 15704]
@@ -429,6 +429,7 @@ label ch26_3_scene_959:
     # タバサ：うん……。  [voice 15707]
     voice "ch26_t_039"
     t "Mm…{#ch26_t_039}"
+    $ tndl(-30)
 
     # → next scene 960
     jump ch26_3_scene_960

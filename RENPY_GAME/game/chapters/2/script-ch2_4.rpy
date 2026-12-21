@@ -162,28 +162,29 @@ label ch2_4_room:
     voice "ch2.4_s_010"
     s "I'm home."
 
-    $ show_sprites(("l 1", "s 1"))
+    $ show_sprites("l 1")
     voice "ch2.4_l_009"
     l "So you're back."
 
-    $ show_sprites(("si 1", "s 1"))
+    $ show_sprites("si 1 happy")
     voice "ch2.4_si_001"
     si "Good work, Saito-san. Weren't you in any danger?"
 
-    $ show_sprites(("ha 3", "s 1"))
+    $ show_sprites("ha 3")
     voice "ch2.4_ha_001"
     ha "Welcome back. How was the patrol?"
 
     th "Ah… having girls welcome me home can make me feel this happy."
 
-    $ show_sprites(("l 1 sad", "s 1"))
+    $ show_sprites("s 1")
     voice "ch2.4_s_011"
     s "Yeah. I looked around the academy all afternoon, but there was nothing unusual anywhere."
 
-    $ show_sprites(("l 1 sad", "s 1 sad"))
+    $ show_sprites(("l 1 sad", "s 1"))
     voice "ch2.4_l_010"
     l "Hmm…{#ch2.4_l_010}"
 
+    $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch2.4_s_012"
     s "And that's a reply completely devoid of interest."
 
@@ -193,11 +194,11 @@ label ch2_4_room:
     voice "ch2.4_s_013"
     s "Well, if you put it that way, you're right."
 
-    $ show_sprites(("d 1", "l 1 sad", "s 1 sad"))
+    $ show_sprites(("d 1", "l 1 sad", "s 3 sad"))
     voice "ch2.4_d_003"
     d "Hey now! I don't think it'd hurt to say a kind word of appreciation or at least one, I say."
 
-    $ show_sprites(("l 1", "s 1 sad"))
+    $ show_sprites(("l 1", "s 3 sad"))
     voice "ch2.4_l_012"
     l "Yes, yes. Good work."
 
@@ -207,7 +208,7 @@ label ch2_4_room:
     voice "ch2.4_l_013"
     l "……{#ch2.4_l_013}"
 
-    $ show_sprites(("si 1", "s 1 sad"))
+    $ show_sprites(("si 1", "s 3 sad"))
     voice "ch2.4_si_002"
     si "U-um, Miss Vallière seems tired, so…"
 
@@ -216,7 +217,7 @@ label ch2_4_room:
     menu:
         "Did something happen, Louise?{#ch2.4_m106a}":
             # ==== SCENE 107 ====
-            $ show_sprites(("l 1", "s 1 sad"))
+            $ show_sprites(("si 1", "s 1 sad"))
             voice "ch2.4_s_015"
             s "Did something happen, Louise?{#ch2.4_s_015}"
 
@@ -252,10 +253,11 @@ label ch2_4_room:
 
         "Did something happen, Siesta?{#ch2.4_m106b}":
             # ==== SCENE 108 ====
-            $ show_sprites(("si 1 sad", "s 1 sad"))
+            $ show_sprites(("si 1", "s 1 sad"))
             voice "ch2.4_s_019"
             s "Did something happen, Siesta?{#ch2.4_s_019}"
 
+            $ show_sprites(("si 1 sad", "s 1 sad"))
             voice "ch2.4_si_003"
             si "Huh, me…?"
 
@@ -521,10 +523,10 @@ label ch2_4_dinner:
             voice "ch2.4_l_036"
             l "That and this are different things! Why would I have to have you feed me?!"
 
-            $ show_sprites(("l 1", "s 1"))
             voice "ch2.4_s_047"
             s "Yeah, you're right. I think so too."
 
+            $ show_sprites(("l 1", "s 1"))
             voice "ch2.4_l_037"
             l "…As long as you understand."
 
