@@ -10,7 +10,7 @@ label ch28_2_scene_1008:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9244]
     voice "ch28_s_070"
@@ -124,7 +124,8 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     $ play_bgm("t18", fadein=1.0)
@@ -268,7 +269,8 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：（結局のところ、春奈の別人格であるアキナは
     $ show_sprites(None)
@@ -285,7 +287,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
@@ -420,7 +422,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]

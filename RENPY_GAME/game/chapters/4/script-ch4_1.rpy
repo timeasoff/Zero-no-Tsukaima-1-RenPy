@@ -22,7 +22,7 @@ label ch4:
     # [TITLE title("トリスタニアの危機")][BG 2/1145/1131/1145/2 — титульный
     # монтаж → overlay_screen выше][ITEM パン/ハーブ/エリクサー — не портируются]
     # [BGM play=+5] → t4; [BG +88 (sky)]
-    $ fade_fx("sky", new_music="t4")
+    $ fade_fx("sky", new_music="t4", type="cg")
 
     th "…Because of the Louise-and-Kirche commotion, Haruna's secret got out to the academy…{#ch4_th_219a}"
     th "…And now we have to explain the situation to the Headmaster…{#ch4_th_219b}"

@@ -27,10 +27,9 @@ label ch15_1_scene_619:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
     # サイト：ふが……。  [voice 13018]
     voice "ch15_s_001"
     s "Ugh…{#ch15_s_001}"
@@ -291,7 +290,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0062
     # [BG       stage    vibrate=7]

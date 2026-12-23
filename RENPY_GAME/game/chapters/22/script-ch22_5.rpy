@@ -264,7 +264,8 @@ label ch22_5_scene_1213:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。
     th "… … …"

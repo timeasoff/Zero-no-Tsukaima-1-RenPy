@@ -317,7 +317,7 @@ label ch24_1_scene_895:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -509,9 +509,8 @@ label ch24_1_scene_899:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t3")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9216]
     voice "ch24_s_031"
@@ -631,7 +630,7 @@ label ch24_1_scene_899:
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーは逃げ惑う兵隊達の中に
     $ show_sprites(None)

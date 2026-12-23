@@ -830,7 +830,8 @@ label ch28_1_scene_1007:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：（タバサが作ったこのケーキ……。
     $ show_sprites(None)

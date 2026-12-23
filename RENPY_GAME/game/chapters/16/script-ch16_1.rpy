@@ -137,7 +137,8 @@ label ch16_1_scene_660:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
     $ play_bgm("t12", fadein=1.0)
@@ -507,7 +508,7 @@ label ch16_1_scene_665:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("sky_evening")
+    $ fade_fx("sky_evening", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9272]
     voice "ch16_s_017"
@@ -780,7 +781,8 @@ label ch16_1_scene_665:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice)
     # [BG       stage    hide]

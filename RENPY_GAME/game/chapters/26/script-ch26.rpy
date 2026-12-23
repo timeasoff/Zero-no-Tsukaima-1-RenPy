@@ -27,7 +27,7 @@ label ch26_1_scene_934:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0069
     # [BGM      bgm      play=+5]

@@ -7,10 +7,9 @@ label ch25_2:
 label ch25_2_scene_918:
 
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t28")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
     # null：………。
     th "… … …"
 

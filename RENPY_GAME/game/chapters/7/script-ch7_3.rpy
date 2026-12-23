@@ -462,7 +462,8 @@ label ch7_3_s1169:
     $ show_sprites(None)
     # [BACK       back()] — не портируется
     # [BG +90 → sky_night]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+16 → t15]
     $ play_bgm("t15", fadein=1.0)

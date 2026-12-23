@@ -114,7 +114,8 @@ label ch5_7_r1_louise:
     $ show_sprites(())
     $ show_sprites(())
     $ show_sprites(())
-    $ fade_fx("sky_night")  # BG +90
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)  # BG +90
     th "……… …… …"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
     $ show_sprites(())
@@ -289,7 +290,8 @@ label ch5_7_r4_siesta:
     $ show_sprites(())
     $ show_sprites(())
     $ show_sprites(())
-    $ fade_fx("sky_night")  # BG +90
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)  # BG +90
     th "……… …… …{#dupmerge_0023}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#dupmerge_0001}"
     $ show_sprites(())

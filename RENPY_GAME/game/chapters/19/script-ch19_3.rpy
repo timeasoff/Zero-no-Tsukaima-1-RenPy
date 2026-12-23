@@ -815,7 +815,7 @@ label ch19_3_scene_768:
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：サイトのバカー！  [voice 6539]

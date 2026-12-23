@@ -423,7 +423,8 @@ label ch20_scene_769:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：あー、気持ちいい。
     $ show_sprites(None)
@@ -499,9 +500,8 @@ label ch20_scene_770:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t3")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9189]
     voice "ch20_s_048"
@@ -616,7 +616,7 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーの協力もあり、
     $ show_sprites(None)
@@ -886,7 +886,8 @@ label ch20_scene_770:
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
+
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]

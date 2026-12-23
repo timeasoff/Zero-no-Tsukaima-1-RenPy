@@ -241,7 +241,7 @@ label ch4_6:
     # [lay5 hide]
     # [lay19 hide]
     # [BG +89 → sky_evening]
-    $ fade_fx("sky_evening")
+    $ fade_fx("sky_evening", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "….\n….\n…."
     # JA: ………。 / ……。 / …。
@@ -1586,7 +1586,8 @@ label date_henrietta_ch4_6:
     # [BG hide]
     $ fade_fx("black")
     # [BG +90 → sky_night]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "….\n….\n…."
     # JA: ………。 / ……。 / …。

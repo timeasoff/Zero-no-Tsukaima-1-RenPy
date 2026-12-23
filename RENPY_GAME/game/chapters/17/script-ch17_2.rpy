@@ -337,7 +337,8 @@ label ch17_2_scene_689:
 label ch17_2_scene_690:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -616,7 +617,8 @@ label ch17_2_scene_695:
     # [BGM      bgm      play=+20]
     $ play_bgm("t19", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：（……だめだ、眠れない）
     th "No… I can't sleep.{#ch17_s_080}"
@@ -781,7 +783,8 @@ label date_louise_ch17_3:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：何かお話して。  [voice 4776]
     $ show_sprites(None)
@@ -820,7 +823,8 @@ label ch17_3_scene_1195:
     # [BGM      bgm      play=+12]
     $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # サイト：（それじゃ、昔話でもしようかな）
     th "I guess I'll tell an old story.{#ch17.3_th_003}"
 
@@ -861,7 +865,8 @@ label ch17_3_scene_1196:
     # [BGM      bgm      play=+12]
     $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # サイト：（それじゃ、明日の話でもしようかな？）
     th "Maybe I should talk about tomorrow?{#ch17.3_th_004}"
 
@@ -905,7 +910,8 @@ label ch17_3_scene_1197:
     # [BGM      bgm      play=+12]
     $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # サイト：（それじゃ、俺の国のことについて話すか）
     th "Then I'll talk about my country.{#ch17.3_th_005}"
 
@@ -960,7 +966,8 @@ label ch17_3_scene_1198:
     # [BGM      bgm      play=+12]
     $ play_bgm("t11", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]

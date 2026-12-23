@@ -7,10 +7,10 @@ label ch3:
     pause(2)
 
 
-     # звук птиц
+    # звук птиц
 
     # ==== SCENE 137 ====
-    $ fade_fx("sky", new_music="t4")
+    $ fade_fx("sky", type="cg", new_music="t4")
 
     voice "ch3_ha_001"
     ha "Nn— mmm… Ahh, it's so bright."

@@ -12,10 +12,9 @@ label ch13_1_scene_549:
 
     # [TITLE title("炎の予感")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。
     th "Several days have passed since the play ended. Still no trace of the bomb-thrower…{#ch13_s_001}"
 
@@ -730,7 +729,8 @@ label ch13_1_scene_558:
 label ch13_1_scene_559:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(1.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
     $ play_bgm("t19", fadein=1.0)

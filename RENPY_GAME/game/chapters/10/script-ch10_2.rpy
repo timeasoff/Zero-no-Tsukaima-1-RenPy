@@ -290,7 +290,8 @@ label ch10_2:
     # [SPRITE lay5 hide] [BG stage hide]
     # [BG stage image=+28]
     label ch10_456:
-        $ fade_fx("sky_night")
+        $ fade_fx("sky_night", type="cg")
+        pause(2.0)
         $ play_bgm("t19", fadein=1.0)
         $ fade_fx("yard_night")
         # サイト：……。  [voice 13183]
@@ -571,9 +572,10 @@ label ch10_2:
     # [SPRITE lay10 image=+918 → o 1]
     # [SPRITE lay20 image=+1061 → w 1]
     label ch10_461:
-        $ fade_fx("sky")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("sky", type="cg", new_music="t18")
+        pause(2.0)
         $ fade_fx("classroom")
+        pause(2.0)
         $ fade_fx("osman_cabinet")
         $ show_sprites(("o 1", "w 1"))
         # サイト：（そして翌日。 / いつものように授業を受けていた休み時間。 / ルイズがひとつの知らせを持ってきた）

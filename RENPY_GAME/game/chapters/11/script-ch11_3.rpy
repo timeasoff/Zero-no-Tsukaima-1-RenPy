@@ -423,7 +423,8 @@ label ch11_3_scene_483:
     # [SPRITE   lay20    hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。  (no voice — пропущено по образцу ch11_2)
     # [BG       stage    hide]
@@ -460,9 +461,8 @@ label ch11_3_scene_483:
 label ch11_3_scene_484:
 
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t26")
     # [TRANS trans("crossfade", 1000)]
     # ハルナ：はぁはぁはぁ……。  [voice 2602]
     voice "ch11_ha_045"
@@ -584,10 +584,9 @@ label ch11_3_scene_484:
 label ch11_3_scene_485:
 
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
     # サイト：（春奈に続いて、キュルケとタバサが
     s "A few days since Haruna, then Kirche and Tabitha, disappeared from the academy…{#ch11_s_052}"
 

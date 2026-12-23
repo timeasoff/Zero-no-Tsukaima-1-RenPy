@@ -55,16 +55,16 @@ label ch11_2:
     # [SPRITE lay5 hide]
     # [BG stage hide]
     # [BG stage image=+88, level=200] [TRANS 1000]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
+    stop music fadeout 1.0
+    pause(2.0)
     # null：………。 / ……。 / …。  (no voice)
     # [BGM bgm stop=1000]
-    stop music fadeout 1.0
     # [BG stage hide]
     # [BG stage image=+85, level=200] [TRANS 1000]
-    $ fade_fx("forest")
+    $ fade_fx("forest", new_music="t16")
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+17 → t16]
-    $ play_bgm("t16", fadein=1.0)
     # サイト：（……いた、春奈だ！）
     $ show_sprites(("ha 1 sad",))
     s "…There she is, Haruna!{#ch11_s_016}"

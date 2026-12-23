@@ -390,7 +390,7 @@ label ch5_3:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +88 → sky]
-    $ fade_fx("sky", new_music="t18")
+    $ fade_fx("sky", new_music="t18", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "The moment we step onto the stage, rehearsal starts out of nowhere{#ch5_3_th_007}"
     # JA: （俺達が舞台に上がると、 / 　いきなり練習が始まった）
@@ -452,7 +452,7 @@ label ch5_3:
     # [BG hide]
     $ fade_fx("black")
     # [BG +88 → sky]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "And then the hellish special training began{#ch5_3_th_008}"
     # JA: （それから、血のでるような特訓が始まった）

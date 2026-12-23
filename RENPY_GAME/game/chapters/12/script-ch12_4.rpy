@@ -8,10 +8,9 @@ label ch12_4_scene_544:
 
     # [MOVIE movie(1)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t3")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
     # サイト：（ひとたび士気と統制を失った敵の部隊は
     th "Once the enemy loses morale and discipline, their units crumble surprisingly easily…{#ch12_s_135}"
 
@@ -310,14 +309,14 @@ label ch12_4_scene_548:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice — пропущено по образцу ch11_2)
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t16")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
-    $ play_bgm("t16", fadein=1.0)
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：じゃあな、サイト。  [voice 52]
     $ show_sprites(("ak 1",))

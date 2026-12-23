@@ -163,7 +163,7 @@ label ch25_3_scene_933:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("sky_evening")
+    $ fade_fx("sky_evening", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # null：………。
     th "… … …"
@@ -492,7 +492,7 @@ label ch25_3_scene_933:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("sky_evening")
+    $ fade_fx("sky_evening", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（と言ったものの……。
     $ show_sprites(None)

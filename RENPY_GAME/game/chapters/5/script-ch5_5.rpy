@@ -37,7 +37,7 @@ label ch5_5:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +89 → sky_evening]
-    $ fade_fx("sky_evening", new_music="t18")
+    $ fade_fx("sky_evening", new_music="t18", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch5.5_l_001"
     l "Hah… practice again today. Practice again tomorrow… Even so, something still feels unresolved."
@@ -651,7 +651,7 @@ label ch5_5:
     # [BG hide]
     $ fade_fx("black")
     # [BG +88 → sky]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}"
     # JA: （そして、公演の準備と稽古にあけくれる / 　日々は瞬く間に過ぎていった）

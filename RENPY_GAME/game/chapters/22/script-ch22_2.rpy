@@ -21,10 +21,10 @@ label ch22_2:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+215, level=80]
@@ -838,10 +838,9 @@ label ch22_2_scene_817:
 label ch22_2_scene_818:
 
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # コルベール：それでは、まもなく終了時間となります。  [voice 1170]
     voice "ch22_c_004"
     c "Well then, it'll be time to finish soon.{#ch22_c_004}"

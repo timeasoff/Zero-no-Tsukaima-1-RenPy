@@ -391,7 +391,7 @@ label ch10_1457:
 
     # ==== SCENE 1458 (конвергенция; move() → возврат к карте) ====
 label ch10_1458:
-    $ fade_fx("sky", new_music="t4")
+    $ fade_fx("sky", new_music="t4", type="cg")
     # null：………。 / ……。 / …。  [voice null]
     th "……… / …… / …"
     # JA[null]: null：………。 / ……。 / …。

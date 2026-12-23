@@ -88,22 +88,23 @@ label ch14_1_scene_578:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    pause(2.0)
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t19")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ふぁぁ……。
     $ show_sprites(("s 1 sad",))
@@ -753,7 +754,8 @@ label ch14_1_scene_593:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice)
     # [BG       stage    image=+49, level=200]

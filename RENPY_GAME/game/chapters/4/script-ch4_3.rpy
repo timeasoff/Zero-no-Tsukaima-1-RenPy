@@ -31,7 +31,7 @@
 
 label ch4_3:
     # ==== SCENE 236 ==== (RESET: [SE se1 +36][BG +88 (sky)][BGM +5 → t4])
-    $ fade_fx("sky", new_music="t4")
+    $ fade_fx("sky", new_music="t4", type="cg")
 
     th "How long have I been jolted around in this carriage since leaving the academy?"
 
@@ -326,7 +326,7 @@ label ch4_3_237:
     l "Well… I suppose that's a reasonable option. It'll do, won't it?"
 
     # [lay1/lay5 hide][BG hide → BG +88 (sky)][TRANS] → 240
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
 
     jump ch4_3_240
 
@@ -361,7 +361,7 @@ label ch4_3_238:
     l "Something about that phrasing bothers me… But fine, whatever."
 
     # [lay1/lay2 hide][BG hide → BG +88 (sky)][TRANS] → 240
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
 
     jump ch4_3_240
 
@@ -416,7 +416,7 @@ label ch4_3_239:
     si "Yes, understood!"
 
     # [lay1/lay2 hide][BG hide → BG +88 (sky)][TRANS] → 240
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
 
     jump ch4_3_240
 
@@ -435,7 +435,7 @@ label ch4_3_240:
 
 label ch4_3_241:
     # ==== SCENE 241 ==== (RESET: [BG +89 (sky_evening)][TRANS][BGM +4 → t3])
-    $ fade_fx("sky_evening", new_music="t3")
+    $ fade_fx("sky_evening", new_music="t3", type="cg")
 
     voice "ch4.3_s_021"
     s "……。"
@@ -567,7 +567,7 @@ label ch4_3_244:
 label ch4_3_245:
     # ==== SCENE 245 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school];
     # затем [lay7/lay5 hide][EVENT_CG hide][wait][BG +89 (sky_evening)][TRANS])
-    $ fade_fx("sky_evening")
+    $ fade_fx("sky_evening", type="cg")
 
     th "………………{#ch4.3_null_a}"
 

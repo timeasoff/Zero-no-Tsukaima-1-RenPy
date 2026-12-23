@@ -12,7 +12,7 @@ label ch19_1_scene_739:
 
     # [TITLE title("小悪魔と春風の協奏曲")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ついに作戦開始の朝が来てしまった）
     th "The morning of the operation has finally arrived.{#ch19_s_248}"

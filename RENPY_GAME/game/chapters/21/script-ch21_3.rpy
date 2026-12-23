@@ -352,7 +352,8 @@ label ch21_3_scene_799:
 label ch21_3_scene_800:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
     $ play_bgm("t19", fadein=1.0)

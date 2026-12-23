@@ -4470,7 +4470,7 @@ label sp90_scene_1624:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ………。……。…。[BG       stage    image=+88, level=200][TRANS
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     th "………。……。…。"
 
     # ……い、生きてるか相棒？

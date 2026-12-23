@@ -141,7 +141,8 @@ label ch2_4_leave:
 
 label ch2_4_room:
     # ==== SCENE 106 ====
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     $ fade_fx("yard_night", new_music="t19")
 
     voice "ch2.4_s_008"

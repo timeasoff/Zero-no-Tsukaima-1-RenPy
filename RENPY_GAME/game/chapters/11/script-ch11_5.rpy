@@ -122,7 +122,8 @@ label ch11_5_s1179:
     voice "ch11d_ha_016"
     ha "Let me tell you an old story. You see, before…{#ch11d_ha_016}"
     # [BG +90]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(1.0)
     # サイト：（春奈から聞いた話は、俺も忘れていたものだった）
     s "The story Haruna told me was something I'd forgotten too.{#ch11d_s_018}"
     # サイト：（街で春奈が他校の高校生に絡まれて困っていた時、通りがかった俺が……）

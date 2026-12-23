@@ -21,10 +21,10 @@ label ch22_4:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+215, level=80]
@@ -528,10 +528,9 @@ label ch22_4:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+32, level=200]
@@ -1422,7 +1421,7 @@ label ch22_4_scene_844:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("sky_evening")
+    $ fade_fx("sky_evening", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)

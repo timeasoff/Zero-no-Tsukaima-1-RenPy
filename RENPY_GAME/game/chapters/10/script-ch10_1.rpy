@@ -756,7 +756,7 @@ label ch10:
         $ show_sprites(None)
         # [BG stage image=+88] [TRANS trans("crossfade", 1000)]
         # null：………。 / ……。 / …。
-        $ fade_fx("sky")
+        $ fade_fx("sky", type="cg")
         # サイト：（ふぅ、やっと干し終わった……。 / 春奈の方もそろそろ終わってるかな？ / ちょっと、行ってみるか）
         th "Phew, finally done hanging the laundry… / I wonder if Haruna's done too? / Let me go check.{#ch10_s_034}"
         # JA[null]: サイト：（ふぅ、やっと干し終わった……。 / 春奈の方もそろそろ終わってるかな？ / ちょっと、行ってみるか）

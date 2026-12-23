@@ -62,7 +62,7 @@ label ch5:
     # [ITEM item("ハーブ", 3)] — система инвентаря не реализована, вызов не переносится
     # [ITEM item("エリクサー", 3)] — система инвентаря не реализована, вызов не переносится
     # [BG +88 → sky]
-    $ fade_fx("sky", new_music="t4")
+    $ fade_fx("sky", new_music="t4", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0069
     th "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}"
@@ -447,7 +447,8 @@ label ch5:
     # [BG hide]
     $ fade_fx("black")
     # [BG +88 → sky]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
+    pause(2.0)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "……. ……. …."
     # JA: ………。 / ……。 / …。

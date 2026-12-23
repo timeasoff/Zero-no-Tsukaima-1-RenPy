@@ -237,7 +237,8 @@ label sp91_scene_1705:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # ………。……。…。
     th "………{#sp91_s1705_015}"
@@ -2508,7 +2509,8 @@ label sp91_scene_1765:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （でも、寝顔はホントかわいいよな。さすがは貴族のお嬢さま）
     th "But her sleeping face really is cute. She's a noble lady, after all.{#sp91_s1765_002}"
 
@@ -2534,7 +2536,8 @@ label sp91_scene_1766:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （ま、まずい、よこしまな考えが……）
     th "T-This is bad, these wicked thoughts…{#sp91_s1766_002}"
 
@@ -2570,7 +2573,8 @@ label sp91_scene_1767:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （……お、俺も寝よう）
     th "…I should sleep too.{#sp91_s1767_002}"
 
@@ -2596,7 +2600,8 @@ label sp91_scene_1768:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （はあ～～、信頼してくれてるのは嬉しいけど……）
     th "Phew… I'm glad she trusts me, but…{#sp91_s1768_002}"
 
@@ -2626,7 +2631,8 @@ label sp91_scene_1769:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （……ゆ、誘惑に負けてはいけないよな）
     th "…I mustn't give in to temptation.{#sp91_s1769_002}"
 
@@ -2679,7 +2685,8 @@ label sp91_scene_1770:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （……だ、駄目だって！俺！）
     th "…N-No, I said! Stop it, me!{#sp91_s1770_002}"
 
@@ -2740,7 +2747,8 @@ label sp91_scene_1771:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （や、ヤメロ！ヤメロって！）
     th "S-Stop! I said stop!{#sp91_s1771_002}"
 
@@ -2944,7 +2952,8 @@ label sp91_scene_1776:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # （……はぁ、まったく勝手だよな）
     th "……Haa, she really does as she pleases.{#sp91_s1776_019}"
@@ -2953,7 +2962,8 @@ label sp91_scene_1776:
     th "But having a girl's weight in my arms…… isn't bad at all.{#sp91_s1776_020}"
 
     # ………。……。…。[BG       stage    image=+90, level=200][TRANS
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     th "……… …… …"
 
     # ……スゥスゥ。
@@ -2979,7 +2989,8 @@ label sp91_scene_1777:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # （……そ、そおっとルイズの頭の下から腕を抜いて）
     th "……G-Gently, I slide my arm out from under Louise's head{#sp91_s1777_002}"
 
@@ -3024,7 +3035,8 @@ label sp91_scene_1778:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # ……かわいい寝顔だな。
     voice "sp91_s1778_002"
     s "……What a cute sleeping face."
@@ -3055,7 +3067,8 @@ label sp91_scene_1779:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # ちょ、ちょっと、起きろ！ルイズ！
     voice "sp91_s1779_002"
     s "H-Hey, wake up! Louise!{#sp91_s1779_002}"
@@ -3093,7 +3106,8 @@ label sp91_scene_1780:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -6127,7 +6141,7 @@ label sp91_scene_1849:
     # [EVENT_CG event    hide]
     play sound sfx_0058
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ……ルイズ？あ、あれ？一体どうしたんだろう……。
     $ show_sprites(None)
@@ -6180,7 +6194,7 @@ label sp91_scene_1850:
     # [EVENT_CG event    hide]
     play sound sfx_0058
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # なんで、怒られるの？
     $ show_sprites(None)
@@ -6236,7 +6250,7 @@ label sp91_scene_1851:
     # [EVENT_CG event    hide]
     play sound sfx_0058
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # そ、そりゃないよ～～！
     $ show_sprites(None)
@@ -6253,7 +6267,7 @@ label sp91_scene_1852:
     # [BGM      bgm      play=+4]
     $ play_bgm("t3", fadein=1.0)
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -6650,7 +6664,7 @@ label sp91_scene_1860:
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # （そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）[SE       se1      stop=1
     th "If it's that embarrassing… you shouldn't have done it in the first place.{#sp91_s1860_004}"

@@ -7,10 +7,9 @@ label ch18_2:
 label ch18_2_scene_706:
 
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
     # サイト：（アキナは結局、学院長室に
     th "Akina barricaded herself in the headmaster's office.{#ch18_s_128}"
 
@@ -97,7 +96,7 @@ label ch18_2_scene_706:
     # [SPRITE   lay21    hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（一方俺達は、学院長の計らいで、
     $ show_sprites(None)

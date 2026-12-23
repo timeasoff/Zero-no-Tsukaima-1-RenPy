@@ -408,7 +408,7 @@ label ch9:
     # [SPRITE lay1 hide]
     $ show_sprites(None)
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）  [null]
     $ show_sprites(None)
     th "In the end, the next morning we were found, / and I received / Louise's hellish punishment.{#ch9_s_038}"
@@ -429,7 +429,7 @@ label ch9:
     # [MOVIE movie(1)] — MOVIE не портируется, заглушка (не переносится)
     $ play_bgm("t3", fadein=1.0)
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # サイト：えっ、自立するってどういうことだよ？  [voice 9304]
     voice "ch9_s_035"
     s "Huh? What do you mean by 'become independent'? {#ch9_s_040}"
@@ -548,7 +548,7 @@ label ch9:
     # [BG stage hide]
     $ show_sprites(None)
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
     # サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）  [null]
     $ show_sprites(None)
     th "Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.{#ch9_s_049}"

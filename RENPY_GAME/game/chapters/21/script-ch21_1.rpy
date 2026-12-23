@@ -12,10 +12,9 @@ label ch21_1_scene_771:
 
     # [TITLE title("サイトのメイド")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。
     th "A few days have passed since the play ended. Suddenly, the bomber stopped showing up.{#ch21_s_001}"
 
@@ -766,10 +765,9 @@ label ch21_1_scene_775:
 label ch21_1_scene_776:
 
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
     # サイト：（シエスタがルイズのメイドになってから、
     th "A few more days passed quickly after Siesta became Louise's maid.{#ch21_s_039}"
 

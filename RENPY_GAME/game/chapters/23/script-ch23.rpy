@@ -27,10 +27,9 @@ label ch23_1_scene_849:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     play sound sfx_0069
     # サイト：……。  [voice 12262]
     voice "ch23_s_001"

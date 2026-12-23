@@ -27,10 +27,9 @@ label ch22_1_scene_806:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # シエスタ：サイトさん……。  [voice 14872]
     voice "ch22_si_001"
     si "Saito-san…{#ch22_si_001}"

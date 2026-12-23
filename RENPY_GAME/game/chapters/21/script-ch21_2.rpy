@@ -6,12 +6,12 @@ label ch21_2:
 
     # [TITLE title("サイトのメイド")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    pause(2.0)
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
@@ -29,10 +29,9 @@ label ch21_2:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay1     x=-96, y=0]
@@ -262,10 +261,10 @@ label ch21_2:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t18")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]

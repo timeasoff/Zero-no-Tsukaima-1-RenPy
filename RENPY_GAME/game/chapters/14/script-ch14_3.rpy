@@ -10,7 +10,8 @@ label ch14_3:
 label ch14_3_scene_599:
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(1.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -762,7 +763,8 @@ label ch14_3_scene_608:
     jump ch14_4
 
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+43, level=200]
@@ -912,7 +914,8 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4
@@ -934,7 +937,8 @@ label ch14_3_scene_608:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4
@@ -958,7 +962,8 @@ label ch14_3_scene_608:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # → next scene 618
     jump ch14_4
@@ -966,7 +971,8 @@ label ch14_3_scene_608:
     # [BGM      bgm      play=+29]
     $ play_bgm("t28", fadein=1.0)
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -1002,7 +1008,8 @@ label ch14_3_scene_608:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     stop sound
     # [BGM      bgm      stop=1000]
@@ -1010,7 +1017,8 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    #$ fade_fx("sky_night", type="cg")
+    #pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+14]
     $ play_bgm("t13", fadein=1.0)
@@ -1076,7 +1084,8 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night")
+    $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]

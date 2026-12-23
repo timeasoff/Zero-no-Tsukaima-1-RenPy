@@ -12,10 +12,9 @@ label ch17_1_scene_670:
 
     # [TITLE title("女王の決断")]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
     # サイト：（演劇が終わってから、かれこれ数日。
     th "A few days since the play ended. No leads on the bomb-thrower, only time passing…{#ch17_s_001}"
 

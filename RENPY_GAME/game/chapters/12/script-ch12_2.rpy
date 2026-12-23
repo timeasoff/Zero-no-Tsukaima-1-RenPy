@@ -411,7 +411,8 @@ label ch12_2_scene_527:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky")
+    $ fade_fx("sky", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。  (no voice — пропущено по образцу ch11_2)
     # [BG       stage    hide]
