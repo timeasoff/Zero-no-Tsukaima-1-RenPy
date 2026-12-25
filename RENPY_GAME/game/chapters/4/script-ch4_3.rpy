@@ -54,7 +54,7 @@ label ch4_3:
 
     # [BG +123 (интерьер кареты, id-заглушка)][TRANS][BGM +30 → t29][lay5 +405
     # (s 2 angry) dir=1B]
-    $ fade_fx("l_seat_4", new_music="t29", sprites=("s 2 angry",))
+    $ fade_fx("l_seat_4", type="cg", new_music="t29", sprites=("s 2 angry",))
 
     voice "ch4.3_s_001"
     s "Ugh… What a wretched road this is!!"
@@ -167,7 +167,7 @@ label ch4_3:
     th "…Hold on, Louise!! You're really pulling the bag's mouth tight!!"
 
     # [lay5 hide][BG +123 (интерьер кареты)][TRANS][lay2 +526 (si 4 angry)][msgon]
-    $ fade_fx("l_seat_4")
+    $ fade_fx("l_seat_4", type="cg")
 
     $ show_sprites(("si 4 angry",))
 
@@ -639,7 +639,7 @@ label ch4_3_245:
     # [LAYER white +2][wait][lay1 +302 (l 1)][BG +123 (интерьер кареты)]
     # [EVENT_CG hide][TRANS crossfade 0][LAYER hide][BGM +4 → t3] —
     # пробуждение: белая вспышка закрывает смену сцены
-    $ flash_fx("l_seat_4", sprites=("l 1",))
+    $ flash_fx("l_seat_4", type="cg", sprites=("l 1",))
 
     $ play_bgm("t3", fadein=1.0)
 

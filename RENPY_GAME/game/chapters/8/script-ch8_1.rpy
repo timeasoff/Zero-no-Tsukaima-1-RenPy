@@ -36,7 +36,8 @@ label ch8:
     # ==== SCENE 405 ====
     # [TITLE title("決意のお姫さま")] — входит в титульный монтаж overlay_screen
     # [BG +2/+1145/+1168/+1145/+2/+41 —タイトルモンターж → fade_fx]
-    $ show_sprites(None)
+    # [BG +41 (room_bed)][TRANS 1000][BGM +5 → t4]
+    $ fade_fx("room_bed", new_music="t4")
     # [SPRITE lay5 image=+412 → s 5]
     # サイト：朝になっちまったな。 / お姫さま、大丈夫かな……。  [voice 13560]
     $ show_sprites(("s 5",))

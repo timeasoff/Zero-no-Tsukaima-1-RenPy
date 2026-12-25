@@ -418,7 +418,7 @@ label ch20_scene_769:
     l "Honestly, praise you a little and you get cocky right away. That's Saito for you.{#ch20_l_033}"
 
     # null：………。
-    th "……… …. ..{#ch20_th_001}"
+    th "……… …… …{#ch20_th_001}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]

@@ -28,7 +28,7 @@ label date_haruna_ch11:
 label ch11_5_s1179:
     # ==== SCENE 1179 ====
     # [BG +90] [BGM play=+17 → t16]
-    $ fade_fx("sky_night", new_music="t16")
+    $ fade_fx("sky_night", type="cg", new_music="t16")
     # サイト：（目的の手帳は渡せたけどさ……。なんだか、そっけなかったよな。春奈……）
     s "I gave her the notebook, but… she seemed distant. Haruna…{#ch11d_s_001}"
     # サイト：（照れてたってワケでもなさそうだったし）

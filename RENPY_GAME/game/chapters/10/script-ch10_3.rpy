@@ -1029,6 +1029,7 @@ label ch10_1178:
     # JA[1733]: ハルナ：『でも、その後、思いもよらないことが / 起きたのだ』……ね。
     $ show_sprites(None)
     $ fade_fx("sky_night", type="cg")
+    pause(2.0)
     # null：………。 / ……。 / …。  [voice null]
     th "……… / …… / …"
     # JA[null]: null：………。 / ……。 / …。

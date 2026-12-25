@@ -33,7 +33,7 @@ label ch5_3:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +90 → sky_night]
-    $ fade_fx("sky_night", new_music="t29")
+    $ fade_fx("sky_night", type="cg", new_music="t29")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch5.3_l_001"
     l "Haaah…! You stupid dog…."

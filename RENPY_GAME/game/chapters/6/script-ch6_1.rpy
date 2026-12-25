@@ -8,6 +8,7 @@ label ch6:
     # [TITLE] титульная карточка → overlay_screen (K=26)
     call overlay_screen("overlay", "Chapter Six: 'Princess Who Left a Home'{#ch6_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_26
     pause(2)
+    $ fade_fx("sky", type="cg", new_music="t4")
     # Source scene 344
     th "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
     # JA: （演劇が終わってから、かれこれ数日。爆弾使いの手がかりは依然として、得られなかった）
@@ -15,6 +16,8 @@ label ch6:
     # JA: （調査は続けてるんだけど、どうにも有力な情報を得られない。ルイズも機嫌が悪くなってる……）
     th "How long is this going to go on…?{#ch6_344_th_003}"
     # JA: （しかし、いつまでこの状態が続くんだろう……）
+    # [BG +88 → sky (титул), BGM +5 → t4; монтаж +2/+1145/+1166 → +41 (room_bed), BGM +19 → t18]
+    $ fade_fx("room_bed", new_music="t18")
     $ show_sprites(("s 2",))
     voice "ch6_s_001"
     s "I'm home!{#ch6_s_001}"
@@ -248,6 +251,8 @@ label ch6_s348:
 
 label ch6_s349:
     # Source scene 349
+    # [BG +42 (room_bed_evening)][TRANS][BGM +28 → t27]
+    $ fade_fx("room_bed_evening", new_music="t27")
     $ show_sprites(("h 2 sad",))
     voice "ch6_h_006"
     h "As for the investigation into the bombing incidents I asked you to conduct…{#ch6_h_006}"
@@ -473,9 +478,13 @@ label ch6_s353:
 
 label ch6_s354:
     # Source scene 354
+    # [BG +90 (sky_night)][TRANS][BGM +20 → t19]
+    $ fade_fx("sky_night", type="cg", new_music="t19")
     voice "ch6_l_028"
     l "So, out you go.{#ch6_l_028}"
     # JA[7324]: と、いうわけで。 出てって。
+    # [SPRITE hide][BG hide][BG +43 (room_bed_night)][TRANS 1000]
+    $ fade_fx("room_bed_night")
     $ show_sprites(("l 1 happy", "s 1 angry"))
     voice "ch6_s_022"
     s "Wait a minute! What do you mean, ‘so’? Why am I the only one being kicked out of the room!?{#ch6_s_022}"
@@ -532,9 +541,13 @@ label ch6_s354:
 
 label ch6_s355:
     # Source scene 355
+    # [BG +88 (sky)][TRANS][BGM +5 → t4]
+    $ fade_fx("sky", type="cg", new_music="t4")
     voice "ch6_s_028"
     s "Mmm… yawn. Good grief, it's morning already.{#ch6_s_028}"
     # JA[13405]: んー……ふああ。 やれやれ、もう朝か。
+    # [BG hide][BG +41 (room_bed)][TRANS 1000]
+    $ fade_fx("room_bed")
     $ show_sprites(("s 5 sad",))
     voice "ch6_s_029"
     s "I always wake up early out of habit.{#ch6_s_029}"
@@ -595,6 +608,9 @@ label ch6_s355:
     voice "ch6_s_039"
     s "W-wait… All right, all right, just don't pull so hard!{#ch6_s_039}"
     # JA[13416]: あ、ちょっと……分かりました。 分かりましたから、そんなに 引っぱらないでください！
+    # [BGM stop=1000][SPRITE hide][BG hide] → 【移動】
+    $ fade_fx("black")
+    stop music fadeout 1.0
     menu:
         "In front of the castle":
             jump ch6_s1429
@@ -611,6 +627,8 @@ label ch6_s355:
 
 label ch6_s1429:
     # Source scene 1429
+    # [BG +58 (town_square)][TRANS][BGM +10 → t9]
+    $ fade_fx("town_square", new_music="t9")
     $ show_sprites(("h 5 happy",))
     voice "ch6_h_030"
     h "This is a spacious place.{#ch6_h_030}"
@@ -637,6 +655,8 @@ label ch6_s1429:
     voice "ch6_h_032"
     h "Yes?{#ch6_h_032}"
     # JA[478]: はい？
+    # [BGM stop=1000][BGM +30 → t29]
+    $ play_bgm("t29", fadein=1.0)
     voice "ch6_unk_002"
     unk "Hmm. Height… hair color… You match the description of the person we have orders to find. Come with me to the guard post.{#ch6_unk_002}"
     # JA[4219]: ふむ、身長……髪の色……。 捜索命令のある人物の特徴と合うな。 お前、ちょっと詰め所まで来てもらおう。
@@ -751,6 +771,8 @@ label ch6_s1433:
 
 label ch6_s1434:
     # Source scene 1434
+    # [BG +47 (cafe_entrance)][TRANS][BGM +10 → t9]
+    $ fade_fx("cafe_entrance", new_music="t9")
     $ show_sprites(("h 5",))
     voice "ch6_h_035"
     h "Oh, this is… a back street, isn't it? What a desolate road…{#ch6_h_035}"
@@ -872,6 +894,8 @@ label ch6_s1438:
 
 label ch6_s1439:
     # Source scene 1439
+    # [BG +85 (forest)][TRANS][BGM +10 → t9]
+    $ fade_fx("forest", new_music="t9")
     $ show_sprites(("h 5 happy",))
     voice "ch6_h_045"
     h "This place is so lush and green. It is wide open… What a pleasant view.{#ch6_h_045}"
@@ -1003,6 +1027,8 @@ label ch6_s1443:
 
 label ch6_s1444:
     # Source scene 1444
+    # [BG +38 (town)][TRANS][BGM +10 → t9]
+    $ fade_fx("town", new_music="t9")
     $ show_sprites(("h 5 happy",))
     voice "ch6_h_058"
     h "This is the market, isn't it? It is so lively and bustling. They sell all sorts of things here.{#ch6_h_058}"
@@ -1130,4 +1156,7 @@ label ch6_s1448:
     voice "ch6_h_070"
     h "Then let us go somewhere else as well.{#ch6_h_070}"
     # JA[515]: それでは、他の所にも行ってみましょう。
+    # [BGM stop=1000][SPRITE hide][BG hide]
+    stop music fadeout 1.0
+    $ fade_fx("black")
     jump ch6_2  # return to the continuation after route extras

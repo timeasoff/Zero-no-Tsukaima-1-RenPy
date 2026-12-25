@@ -12556,8 +12556,8 @@ translate russian strings:
     old "Honestly, praise you a little and you get cocky right away. That's Saito for you.{#ch20_l_033}"
     new "Правда, похвалишь тебя чуть — и ты сразу зазнаёшься. Такой уже Сайто."
 
-    old "……… …. ..{#ch20_th_001}"
-    new "……… … …"
+    old "……… …… …{#ch20_th_001}"
+    new "……… …… …"
 
     old "Aah, that feels good. Saito, you're good at washing bodies.{#ch20_l_034}"
     new "Аах, это приятно. Сайто, ты хорошо моешь тела."

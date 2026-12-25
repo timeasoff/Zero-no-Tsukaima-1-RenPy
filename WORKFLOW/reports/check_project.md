@@ -10,26 +10,26 @@
 
 ## WARNING (311)
 
-- W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:354: A Japanese boy who was summoned to this world by Louise.\nHe is treate
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:348: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:337: Accuracy
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:155: Advance dialogue and activate interface.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:161: Advance dialogue without making choices.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:334: Agility
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:433: Air Force
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:427: Air Needle
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:345: Attack
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:328: Attack Power
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:558: Attack type
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:371: Attacks a single enemy
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:374: Attacks all enemies
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:68: Automatic saves
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:302: Battle Participants
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:290: Battle Preparation
+- W5 465 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:344: Accuracy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:162: Advance dialogue and activate interface.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:168: Advance dialogue without making choices.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:341: Agility
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:440: Air Force
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:434: Air Needle
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:352: Attack
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:335: Attack Power
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:565: Attack type
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:378: Attacks a single enemy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:381: Attacks all enemies
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:75: Automatic saves
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:309: Battle Participants
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:297: Battle Preparation
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:467: Bread
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:245: Calibration
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:474: Bread
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:252: Calibration
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:105: Chapter Eight: 'Haruna's Secret'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:129: Chapter Eight: 'Magic Potion'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:141: Chapter Eight: 'One More Haruna'
@@ -48,129 +48,129 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:99: Chapter Six: 'The Letter's Secret'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:87: Chapter Six: 'The Queen's Decision'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:135: Chapter Six: 'Unexpected Scout'
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:296: Characters
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:285: Close
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:368: Consume
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:540: DOWN
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:331: Defense
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:273: Dere
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:269: Dialog box transparency
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:408: Dispel Magic
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:98: Display Mode
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:416: Double Slash
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:470: Elixir
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:206: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:552: Enemy - 
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:173: Enter game menu.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:170: Esc
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:437: Fire
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:443: Fire Arrow
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:440: Fire Needle
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:446: Fire Shield
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:543: GUARD
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:260: Gallery
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:546: HP
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:394: Heal
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:476: Herb
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:402: Heroism
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:200: Hide user interface.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:379: Increases accuracy of 1 ally
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:391: Increases attack power of 1 ally
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:388: Increases defense of 1 ally
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:385: Increases speed of 1 ally
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:320: Info
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:293: Items
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:230: Left Trigger\nLeft Bumper
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:360: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:357: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:549: MP
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:342: Magic
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:399: Magic Arrow
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:555: Magic type
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:405: Meteor
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:263: Music
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:303: Characters
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:292: Close
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:375: Consume
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:547: DOWN
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:338: Defense
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:280: Dere
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:276: Dialog box transparency
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:415: Dispel Magic
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:105: Display Mode
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:423: Double Slash
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:477: Elixir
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:213: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:559: Enemy - 
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:180: Enter game menu.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:177: Esc
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:444: Fire
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:450: Fire Arrow
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:447: Fire Needle
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:453: Fire Shield
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:550: GUARD
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:267: Gallery
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:553: HP
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:401: Heal
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:483: Herb
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:409: Heroism
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:207: Hide user interface.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:386: Increases accuracy of 1 ally
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:398: Increases attack power of 1 ally
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:395: Increases defense of 1 ally
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:392: Increases speed of 1 ally
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:327: Info
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:300: Items
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:237: Left Trigger\nLeft Bumper
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:367: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:364: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:556: MP
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:349: Magic
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:406: Magic Arrow
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:562: Magic type
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:412: Meteor
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:270: Music
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:48: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:282: No characters unlocked yet
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:209: Open accessibility menu.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:363: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:464: Quantity
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:71: Quick saves
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:382: Recovers HP of 1 ally
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:473: Restore HP
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:482: Restore HP and MP
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:479: Restore MP
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:299: Return to Title
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:233: Right Bumper
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:191: Roll back to earlier story point.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:197: Roll forward to later story point.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:314: Select a character to view information
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:289: No characters unlocked yet
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:216: Open accessibility menu.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:370: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:471: Quantity
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:78: Quick saves
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:389: Recovers HP of 1 ally
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:480: Restore HP
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:489: Restore HP and MP
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:486: Restore MP
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:306: Return to Title
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:240: Right Bumper
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:198: Roll back to earlier story point.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:204: Roll forward to later story point.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:321: Select a character to view information
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:120: Side Story: 'Charmed Princess'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:144: Side Story: 'Genuine Feelings'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:132: Side Story: 'Master of a Slight Fever'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:108: Side Story: 'Night's Secret'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:96: Side Story: 'Punishment of the Little Devil'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:156: Side Story: 'School Uniform's Appears'
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:179: Skip dialogue while held down.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:413: Slash
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:311: Squad selection
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:38: Start
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:305: Start Battle
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:317: Start battle?
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:279: Sympathy level
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:203: Take screenshot.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:186: Skip dialogue while held down.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:420: Slash
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:318: Squad selection
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:45: Start
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:312: Start Battle
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:324: Start battle?
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:286: Sympathy level
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:210: Take screenshot.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:42: The Familiar of Zero
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:51: The Pentagon that governs the five powers
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:351: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:185: Toggle skip mode.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:358: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:192: Toggle skip mode.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:66: Tristain Royal Palace
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:276: Tsun
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:325: Turns Wait
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:308: Unknown
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:450: Water
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:459: Water Blade
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:456: Water Hazard
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:453: Water Needle
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:224: Wheel Down
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:221: Wheel Up
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:430: Wind Break
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:419: Wind Moon Slash
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:424: Wing
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:283: Tsun
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:332: Turns Wait
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:315: Unknown
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:457: Water
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:466: Water Blade
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:463: Water Hazard
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:460: Water Needle
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:231: Wheel Down
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:228: Wheel Up
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:437: Wind Break
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:426: Wind Moon Slash
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:431: Wing
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13684: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13690: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13687: [Move] Louise's room{#ch21_th_003}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13681: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1168: [[ch26_4 has no choices]]
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:77: empty slot
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:168: {size=+14}The translation is not yet complete.{/size}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:171: {size=+14}You can actively participate in the translation!{/size}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:165: {size=+14}Congratulations!!!{/size}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:162: {size=+14}Thank you for playing!{/size}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:171: {size=+14}The translation is not yet complete.{/size}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36442: …{#dupmerge_0017}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42916: …{#dupmerge_0018}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44205: …{#dupmerge_0019}
-- W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:355: A Japanese boy who was summoned to this world by Louise.\nHe is treate
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:349: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:337: Accuracy
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:146: Advance dialogue and activate interface.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:152: Advance dialogue without making choices.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:334: Agility
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:435: Air Force
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:429: Air Needle
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:345: Attack
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:328: Attack Power
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:560: Attack type
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:373: Attacks a single enemy
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:376: Attacks all enemies
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:59: Automatic saves
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:302: Battle Participants
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:290: Battle Preparation
+- W5 465 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:346: Accuracy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:155: Advance dialogue and activate interface.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:161: Advance dialogue without making choices.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:343: Agility
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:444: Air Force
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:438: Air Needle
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:354: Attack
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:337: Attack Power
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:569: Attack type
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:382: Attacks a single enemy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:385: Attacks all enemies
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:68: Automatic saves
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:311: Battle Participants
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:299: Battle Preparation
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:469: Bread
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:236: Calibration
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:478: Bread
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:245: Calibration
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:105: Chapter Eight: 'Haruna's Secret'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:129: Chapter Eight: 'Magic Potion'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:141: Chapter Eight: 'One More Haruna'
@@ -189,109 +189,109 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:99: Chapter Six: 'The Letter's Secret'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:87: Chapter Six: 'The Queen's Decision'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:135: Chapter Six: 'Unexpected Scout'
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:296: Characters
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:285: Close
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:369: Consume
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:542: DOWN
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:331: Defense
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:273: Dere
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:269: Dialog box transparency
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:407: Dispel Magic
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:89: Display Mode
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:418: Double Slash
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:472: Elixir
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:197: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:554: Enemy - 
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:164: Enter game menu.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:161: Esc
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:440: Fire
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:446: Fire Arrow
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:443: Fire Needle
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:449: Fire Shield
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:545: GUARD
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:251: Gallery
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:548: HP
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:396: Heal
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:478: Herb
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:401: Heroism
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:191: Hide user interface.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:381: Increases accuracy of 1 ally
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:387: Increases attack power of 1 ally
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:393: Increases defense of 1 ally
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:384: Increases speed of 1 ally
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:320: Info
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:293: Items
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:221: Left Trigger\nLeft Bumper
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:361: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:551: MP
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:342: Magic
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:410: Magic Arrow
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:557: Magic type
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:404: Meteor
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:254: Music
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:305: Characters
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:294: Close
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:378: Consume
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:551: DOWN
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:340: Defense
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:282: Dere
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:278: Dialog box transparency
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:416: Dispel Magic
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:98: Display Mode
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:427: Double Slash
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:481: Elixir
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:206: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:563: Enemy - 
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:173: Enter game menu.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:170: Esc
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:449: Fire
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:455: Fire Arrow
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:452: Fire Needle
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:458: Fire Shield
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:554: GUARD
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:260: Gallery
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:557: HP
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:405: Heal
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:487: Herb
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:410: Heroism
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:200: Hide user interface.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:390: Increases accuracy of 1 ally
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:396: Increases attack power of 1 ally
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:402: Increases defense of 1 ally
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:393: Increases speed of 1 ally
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:329: Info
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:302: Items
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:230: Left Trigger\nLeft Bumper
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:370: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:367: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:560: MP
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:351: Magic
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:419: Magic Arrow
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:566: Magic type
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:413: Meteor
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:263: Music
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:48: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:282: No characters unlocked yet
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:200: Open accessibility menu.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:466: Quantity
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:62: Quick saves
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:390: Recovers HP of 1 ally
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:475: Restore HP
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:484: Restore HP and MP
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:481: Restore MP
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:299: Return to Title
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:224: Right Bumper
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:182: Roll back to earlier story point.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:188: Roll forward to later story point.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:314: Select a character to view information
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:291: No characters unlocked yet
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:209: Open accessibility menu.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:373: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:475: Quantity
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:71: Quick saves
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:399: Recovers HP of 1 ally
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:484: Restore HP
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:493: Restore HP and MP
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:490: Restore MP
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:308: Return to Title
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:233: Right Bumper
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:191: Roll back to earlier story point.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:197: Roll forward to later story point.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:323: Select a character to view information
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:120: Side Story: 'Charmed Princess'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:144: Side Story: 'Genuine Feelings'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:132: Side Story: 'Master of a Slight Fever'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:108: Side Story: 'Night's Secret'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:96: Side Story: 'Punishment of the Little Devil'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:156: Side Story: 'School Uniform's Appears'
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:170: Skip dialogue while held down.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:415: Slash
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:311: Squad selection
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:29: Start
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:305: Start Battle
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:317: Start battle?
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:279: Sympathy level
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:194: Take screenshot.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:179: Skip dialogue while held down.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:424: Slash
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:320: Squad selection
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:38: Start
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:314: Start Battle
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:326: Start battle?
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:288: Sympathy level
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:203: Take screenshot.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:42: The Familiar of Zero
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:51: The Pentagon that governs the five powers
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:352: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:176: Toggle skip mode.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:361: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:185: Toggle skip mode.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:66: Tristain Royal Palace
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:276: Tsun
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:325: Turns Wait
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:308: Unknown
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:453: Water
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:462: Water Blade
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:459: Water Hazard
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:456: Water Needle
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:215: Wheel Down
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:212: Wheel Up
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:432: Wind Break
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:421: Wind Moon Slash
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:426: Wing
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:285: Tsun
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:334: Turns Wait
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:317: Unknown
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:462: Water
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:471: Water Blade
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:468: Water Hazard
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:465: Water Needle
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:224: Wheel Down
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:221: Wheel Up
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:441: Wind Break
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:430: Wind Moon Slash
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:435: Wing
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13680: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13686: [Move] Courtyard{#ch21_th_004}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13683: [Move] Louise's room{#ch21_th_003}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13677: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1168: [[ch26_4 has no choices]]
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:68: empty slot
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:162: {size=+14}Congratulations!!!{/size}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:168: {size=+14}The translation is not yet complete.{/size}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:171: {size=+14}You can actively participate in the translation!{/size}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:174: {size=+14}You can find the contact information in the "About the Game"
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:165: {size=+14}You've reached the end of the available content!{/size}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36438: …{#dupmerge_0017}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49083: …{#dupmerge_0018}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0019}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:165: {size=+14}Congratulations!!!{/size}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:162: {size=+14}Thank you for playing!{/size}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:171: {size=+14}The translation is not yet complete.{/size}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36437: …{#dupmerge_0017}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49082: …{#dupmerge_0018}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49084: …{#dupmerge_0019}
 - W2 28 ogg not referenced by any script
 - I1 ch0: 16 script strings > 15 source talk
 - I1 ch1: 1318 script strings > 1244 source talk
@@ -329,5 +329,5 @@
 - voices: refs=15807 ogg=15829 missing=0
 - I1 ch11: strings=439 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1567 rpy=243 strings(strict=17762) tl_old=japanese:18273,russian:18300
+- labels=1570 rpy=251 strings(strict=17762) tl_old=japanese:18277,russian:18304
 

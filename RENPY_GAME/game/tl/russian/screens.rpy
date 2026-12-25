@@ -4,7 +4,7 @@ translate russian strings:
 
     old "AI upscale"
     new "ИИ Апскейл"
-    
+
     old "PS2 original"
     new "Оригинал PS2"
 

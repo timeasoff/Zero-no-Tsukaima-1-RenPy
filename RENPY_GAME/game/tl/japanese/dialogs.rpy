@@ -12560,7 +12560,7 @@ translate japanese strings:
     old "Honestly, praise you a little and you get cocky right away. That's Saito for you.{#ch20_l_033}"
     new "ルイズ：まったく、ちょっとほめたらすぐいい気になって……。これだからサイトは。"
 
-    old "……… …. ..{#ch20_th_001}"
+    old "……… …… …{#ch20_th_001}"
     new "………。……。…。"
 
     old "Aah, that feels good. Saito, you're good at washing bodies.{#ch20_l_034}"

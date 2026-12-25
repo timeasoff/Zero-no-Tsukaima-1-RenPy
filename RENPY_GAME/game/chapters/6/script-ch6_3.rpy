@@ -228,7 +228,7 @@ label ch6_3_s1168:
     # [BGM stop=1000][SPRITE hide][BG hide][WAIT waitAction skipped]
     stop music fadeout 1.0
     # [BGM play=+16 → t15][EVENT_CG event image=+263][TRANS crossfade]
-    $ dissolve_fx("h_ring_2", type="cg")
+    $ dissolve_fx("h_ring_2", type="cg", new_music="t15")
     $ show_sprites(None)
     voice "ch6.3_h_022"
     h "Ah… thank you…"

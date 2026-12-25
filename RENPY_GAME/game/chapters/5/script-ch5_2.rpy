@@ -33,7 +33,7 @@ label ch5_2:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +90 → sky_night]
-    $ fade_fx("sky_night", new_music="t19")
+    $ fade_fx("sky_night", type="cg", new_music="t19")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch5.2_k_001"
     k "Hmph. So that's how it is, then."

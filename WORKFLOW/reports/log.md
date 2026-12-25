@@ -215,3 +215,30 @@ runtime — выставить флаг внутри `tndl_call_extra()` до `r
 в исходных переводах противоречие `Нет/Да` и `いい/うん` (не следствие правки).
 **OPEN.** 2 `BRACKET_THOUGHT` в `ch8_2.rpy` (другое правило); 54 старых точки
 в REMARK (вне скоупа проверки EN-глав).
+
+## 2026-12-25 — скриптовые соответствия после 63aec8d / 57e08bb
+
+**DETECT.** Сверка скриптов с JA-источником и `ps2_images.csv`: 9 CG-вызовов
+1920×1344 без `type="cg"` (5 `sky_night`, 4 `l_seat_4`), полностью пропущенные
+фоны/BGM в `ch6_1` (сцены 344–359, 1429–1448) и t15 в `ch6_3:231`, пропущенный
+стартовый фон/BGM в `ch8_1`/`ch11_1` (в `ch11_1` t4 вместо t29), пропущенная
+пауза на ночном переходе `ch10_3:1031`, повреждённая строка многоточия
+`ch20:421` с расхождением `old`, пробельная строка в `tl/russian/screens.rpy`.
+**CLASSIFICATION.** `ERROR` в каждом пункте (отклонение от source / дефект
+парсинга), не `WARNING`.
+**INVESTIGATION.** Сопоставление `[BG stage image=+K]`, `[BGM bgm play=+K]` и
+`[voice N]` с вызовами `fade_fx`/`play_bgm`/`new_music`/`voice`; размеры
+изображений из `ps2_images.json`; запуск `qa_natural` по всем шести маршрутам
+до и после правок. Эталонные главы 0–1 и сцена 1063 (`PRESERVED — FUNCTIONAL`)
+не изменялись.
+**DECIDE.** Восстановить пропущенные вызовы по канону, привести CG-масштаб к
+`type="cg"`, синхронизировать `old` в обоих `tl/`, JA-`new` не трогать.
+**EDIT.** 13 файлов `chapters/`, `tl/japanese/dialogs.rpy`,
+`tl/russian/dialogs.rpy`, `tl/russian/screens.rpy`; отчёт
+`WORKFLOW/reports/qa/2026-12-25_script_cues.md`.
+**RECHECK.** Расхождений CG-типа 0; `check_project.py` `RESULT: OK`;
+типографика EN/RU и синтаксис OK; SDK compile rc=0; `qa_natural` 6/6 и обход
+карт, `qa_special`, `qa_likes`, `qa_shake`, `qa_i18n_live`, `qa_map_exit`,
+`qa_all_chapters` — PASSED.
+**DISPOSITION.** Все пункты `FIXED`. **RECORD.**
+`WORKFLOW/reports/qa/2026-12-25_script_cues.md`.

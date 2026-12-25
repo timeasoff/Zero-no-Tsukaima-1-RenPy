@@ -10,7 +10,7 @@
 # Фоны: white=white, louise_room=louise_room/classroom, dining_hall=corridor, yard=yard,
 #   osman_cabinet=council_room, kitchen=kitchen, forest=forest, sky=sky, overlay=overlay, overlay=overlay.
 # CG: id(K) — заглушки, требуют решения человека.
-# BGM: bgm play=+30→t29, +19→t18, +5→t4 — все есть.
+# BGM: bgm play=+30→t29, +19→t18 — все есть.
 # SE: se0 play=+57; se1 stop=1 — не переносятся (SE заглушка).
 # Не переносятся: MOVIE(1) — movie(1); beginSkip/endSkip — пропускается;
 #   waitSEStop/waitLoad/waitAction/waitTime — паузы/задержки.
@@ -27,10 +27,9 @@ label ch11:
 
     # ==== SCENE 467 ====
     # [TITLE title("ハルナの決意")] — входит в титульный монтаж overlay_screen
-    # [BG stage image=+88] [TRANS trans("crossfade", 500)]
-    # [BGM bgm play=+5 → t4]
-    $ show_sprites(None)
-    $ play_bgm("t4", fadein=1.0)
+    # [BG stage image=+88 → sky] [TRANS trans("crossfade", 500)]
+    # [BGM bgm play=+30 → t29]
+    $ fade_fx("sky", type="cg", new_music="t29")
     # シエスタ：サイトさん、ミス・ヴァリエール。
     # おはようございます！  [voice 15120]
     voice "ch11_si_001"

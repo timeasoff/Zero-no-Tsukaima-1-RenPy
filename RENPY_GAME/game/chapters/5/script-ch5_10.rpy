@@ -39,7 +39,7 @@ label ch5_10:
     ha "Y-yes! Thank you, everyone.{#ch5_10_v2381}"
     stop music fadeout 1.0
     $ show_sprites(())
-    $ fade_fx("sky_night", new_music="t19")
+    $ fade_fx("sky_night", type="cg", new_music="t19")
     voice "ch5.10_s_003"
     s "…Phew. I still feel like I have not come down from the excitement.{#ch5_10_v11704}"
     th "Who should I go see tonight…?{#ch5_10_th_001}"
