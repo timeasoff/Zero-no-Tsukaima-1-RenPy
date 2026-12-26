@@ -153,7 +153,7 @@ label ch3_4:
     s "Louise, where the heck did she go off to…"
 
     play sound sfx_0057
-    $ fade_fx("louise_room_night", new_music="t29")
+    $ fade_fx("louise_room_heat", new_music="t29", restart_music=True)
     $ show_sprites("s 1 angry")
 
     voice "ch3.4_s_002"

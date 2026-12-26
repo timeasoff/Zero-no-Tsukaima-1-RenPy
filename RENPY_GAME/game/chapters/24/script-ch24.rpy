@@ -27,10 +27,10 @@ label ch24_1_scene_894:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t6")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+7]
-    $ play_bgm("t6", fadein=1.0)
+
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：シエスタ！  [voice 7990]
     $ show_sprites(("s 1 happy",))
@@ -150,11 +150,11 @@ label ch24_1_scene_894:
     th "…Yes! Soon I'll get to see Siesta in a sailor uniform!!{#ch24_s_011}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+283, level=80]
-    $ dissolve_fx("si_sailor", type="cg")
+    $ dissolve_fx("si_sailor", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
     $ play_bgm("t12", fadein=1.0)
@@ -212,13 +212,13 @@ label ch24_1_scene_894:
     s "N-No, that's exactly what's good about it…{#ch24_s_017}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
@@ -286,9 +286,9 @@ label ch24_1_scene_894:
 label ch24_1_scene_895:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("si_sailor_2", type="cg")
+    $ dissolve_fx("si_sailor_2", type="cg", new_music="t29")
     # サイト：ううっ……シエスタがダメなら……。
     voice "ch24_s_020"
     s "Ugh… If Siesta's no good… Maybe Louise would wear it…{#ch24_s_020}"
@@ -351,11 +351,11 @@ label ch24_1_scene_895:
     s "Gyaaaaah…{#ch24_s_022}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
@@ -366,9 +366,9 @@ label ch24_1_scene_895:
 label ch24_1_scene_896:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("si_sailor_2", type="cg")
+    $ dissolve_fx("si_sailor_2", type="cg", new_music="t29")
     # サイト：なんでもないでしゅ……。  [voice 8011]
     voice "ch24_s_023"
     s "It's nothing, really…{#ch24_s_023}"
@@ -390,12 +390,12 @@ label ch24_1_scene_896:
     s "Yaah… Once I recover, I'll come at once.{#ch24_s_024}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
@@ -406,9 +406,9 @@ label ch24_1_scene_896:
 label ch24_1_scene_897:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("si_sailor_2", type="cg")
+    $ dissolve_fx("si_sailor_2", type="cg", new_music="t29")
     # サイト：俺が着る！  [voice 8013]
     voice "ch24_s_025"
     s "I'll wear it myself!{#ch24_s_025}"
@@ -434,12 +434,12 @@ label ch24_1_scene_897:
     l "Fine. Anyway, I'm confiscating this. See you.{#ch24_l_009}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
@@ -451,9 +451,9 @@ label ch24_1_scene_898:
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    $ play_bgm("t6", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t6")
     # シエスタ：サイトさん……。
     $ show_sprites(("si 1 sad",))
     voice "ch24_si_018"
@@ -646,11 +646,11 @@ label ch24_1_scene_899:
     th "With that, the whole bomber affair has come to an end.{#ch24_s_043}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -789,9 +789,9 @@ label ch24_1_scene_900:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t29")
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：サイトさんの無事を願うためなら……。
     $ show_sprites(("si 1 happy", "s 2 angry"))
@@ -928,9 +928,9 @@ label ch24_1_scene_901:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t29")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -1036,9 +1036,9 @@ label ch24_1_scene_902:
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t29")
     # シエスタ：ああ、始祖ブリミルよ。
     $ show_sprites(("si 4 sad",))
     voice "ch24_si_033"

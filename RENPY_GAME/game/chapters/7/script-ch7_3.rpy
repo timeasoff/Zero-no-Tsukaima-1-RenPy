@@ -48,10 +48,10 @@ label ch7_3:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +52 → theatre_entrance_night]
-    $ fade_fx("theatre_entrance_night")
+    $ fade_fx("theatre_entrance_night", new_music="t24")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+25 → t24]
-    $ play_bgm("t24", fadein=1.0)
+
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry",))
     voice "ch7.3_s_001"
@@ -126,10 +126,10 @@ label ch7_3:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [WAIT       waitTime(500, true)] — не портируется
     # [BG +43 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t25")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [BGM play=+26 → t25]
-    $ play_bgm("t25", fadein=1.0)
+
     play sound sfx_0057
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry",))
@@ -175,9 +175,9 @@ label ch7_3:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
-            $ play_bgm("t25", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t25")
             # [lay5 +403 → s 2 happy]
             $ show_sprites(("si 1 sad", "s 2 happy"))
             voice "ch7.3_s_007"
@@ -225,9 +225,9 @@ label ch7_3:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
-            $ play_bgm("t25", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t25")
             # [lay5 +401 → s 2]
             $ show_sprites(("si 1 sad", "s 2"))
             voice "ch7.3_s_008"
@@ -276,9 +276,9 @@ label ch7_3:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("si 1 sad", "s 2 sad"))
             # [BGM play=+26 → t25] — музыка раньше фона
-            $ play_bgm("t25", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t25")
             # [lay5 +409 → s 2 shy]
             $ show_sprites(("si 1 sad", "s 2 shy"))
             voice "ch7.3_s_011"
@@ -319,9 +319,9 @@ label ch7_3:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("t 1", "l 1 angry"))
     # [BGM play=+26 → t25] — музыка раньше фона
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG +43 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t25")
     # [lay1 hide]
     # [LAYER     lay0     hide]
     # [lay5 y=416,x=464] — offstage-позиция не портируется
@@ -537,9 +537,9 @@ label ch7_3_s1169:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
-            $ play_bgm("t15", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t15")
             # [lay5 +390 → s 1]
             $ show_sprites(("h 3 sad", "s 1"))
             voice "ch7.3_s_020"
@@ -577,9 +577,9 @@ label ch7_3_s1169:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
-            $ play_bgm("t15", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t15")
             # [lay5 +390 → s 1]
             $ show_sprites(("h 3 sad", "s 1"))
             voice "ch7.3_s_023"
@@ -625,9 +625,9 @@ label ch7_3_s1169:
             # [lay5 +396 → s 1 sad]
             $ show_sprites(("h 2 sad", "s 1 sad"))
             # [BGM play=+16 → t15] — музыка раньше фона
-            $ play_bgm("t15", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t15")
             # [lay5 +390 → s 1]
             $ show_sprites(("h 3 sad", "s 1"))
             voice "ch7.3_s_027"
@@ -654,9 +654,9 @@ label ch7_3_s1169:
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("h 2 sad", "s 1 sad"))
     # [BGM play=+16 → t15] — музыка раньше фона
-    $ play_bgm("t15", fadein=1.0)
+
     # [BG +43 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t15")
     # [lay8 +792] — образ на месте (повторный вызов в источнике)
     $ show_sprites(("h 3 sad", "s 1 sad"))
     voice "ch7.3_h_021"

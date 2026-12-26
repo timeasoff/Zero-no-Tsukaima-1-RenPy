@@ -242,3 +242,8 @@ runtime — выставить флаг внутри `tndl_call_extra()` до `r
 `qa_all_chapters` — PASSED.
 **DISPOSITION.** Все пункты `FIXED`. **RECORD.**
 `WORKFLOW/reports/qa/2026-12-25_script_cues.md`.
+
+
+## 2026-12-26 - FX music and PS2 script cues
+
+ERROR / FIXED: repeated BGM stops, missing stage/event/audio changes, CG timing and sprite cleanup. The 4-second stop in ch1_8 is now an FX argument. PRESERVED: intentional classroom in ch2_2. WARNING / ACCEPTABLE ADAPTATION: scene 426 maps three stage IDs to one ruined square. See [audit and checks](qa/2026-12-26_music_and_cues.md).

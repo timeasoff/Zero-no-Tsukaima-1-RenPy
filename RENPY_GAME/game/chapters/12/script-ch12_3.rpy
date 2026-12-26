@@ -7,9 +7,9 @@ label ch12_3:
 label ch12_3_scene_535:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg")
+    $ dissolve_fx("cat_ak", type="cg", new_music="t17")
     # サイト：アキナ！  [voice 13361]
     voice "ch12_s_065"
     s "Akina!{#ch12_s_065}"
@@ -36,9 +36,9 @@ label ch12_3_scene_535:
 label ch12_3_scene_536:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg")
+    $ dissolve_fx("cat_ak", type="cg", new_music="t17")
     # サイト：ウェザリー！
     voice "ch12_s_068"
     s "Weatherly! How could you do this to Haruna…!{#ch12_s_068}"
@@ -57,9 +57,9 @@ label ch12_3_scene_536:
 label ch12_3_scene_537:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg")
+    $ dissolve_fx("cat_ak", type="cg", new_music="t17")
     # サイト：ウェザリー……。
     voice "ch12_s_070"
     s "Weatherly… Why! For the likes of Reconquista…!{#ch12_s_070}"
@@ -77,13 +77,13 @@ label ch12_3_scene_537:
     w "If you want to stop us, then stop us with your own power!{#ch12_w_006}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay21    hide]
     # [SPRITE   lay20    hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay21    image=+1044, level=140, dir=2A]
     # ハルナ：え、えい……！  [voice 2631]
@@ -197,10 +197,10 @@ label ch12_3_scene_537:
 label ch12_3_scene_538:
 
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：ぐぅっ！
     $ show_sprites(("w 1 angry",))
@@ -299,11 +299,11 @@ label ch12_3_scene_538:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg")
+    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # サイト：な、なんだ！
     voice "ch12_s_080"
     s "W-What! An entire aerial fleet out of the clouds…!{#ch12_s_080}"
@@ -375,10 +375,10 @@ label ch12_3_scene_539:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t30")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     play sound sfx_0037
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はあ、どうもお城の中っていうのは
@@ -483,12 +483,12 @@ label ch12_3_scene_539:
     ak "T-That's right! Important!{#ch12_ak_060}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+126, level=80]
-    $ dissolve_fx("s_ha_lie", type="cg")
+    $ dissolve_fx("s_ha_lie", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+16]
     $ play_bgm("t15", fadein=1.0)
@@ -639,9 +639,9 @@ label ch12_3_scene_539:
 label ch12_3_scene_540:
 
     # [BGM      bgm      play=+16]
-    $ play_bgm("t15", fadein=1.0)
+
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("s_ha_lie_3", type="cg")
+    $ dissolve_fx("s_ha_lie_3", type="cg", new_music="t15")
     # サイト：そ、それって、ホントに春奈の望みなの？  [voice 8113]
     voice "ch12_s_120"
     s "S-So that really was Haruna's wish?{#ch12_s_120}"
@@ -716,9 +716,9 @@ label ch12_3_scene_540:
 label ch12_3_scene_541:
 
     # [BGM      bgm      play=+16]
-    $ play_bgm("t15", fadein=1.0)
+
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("s_ha_lie_3", type="cg")
+    $ dissolve_fx("s_ha_lie_3", type="cg", new_music="t15")
     # サイト：……ホントにアキナ？  [voice 8120]
     voice "ch12_s_127"
     s "…Really Akina?{#ch12_s_127}"
@@ -782,9 +782,9 @@ label ch12_3_scene_541:
 label ch12_3_scene_542:
 
     # [BGM      bgm      play=+16]
-    $ play_bgm("t15", fadein=1.0)
+
     # [EVENT_CG event    image=+128, level=80]
-    $ dissolve_fx("s_ha_lie_3", type="cg")
+    $ dissolve_fx("s_ha_lie_3", type="cg", new_music="t15")
     # サイト：……ホントは誰なの？  [voice 8124]
     voice "ch12_s_131"
     s "…Who are you really?{#ch12_s_131}"
@@ -836,9 +836,9 @@ label ch12_3_scene_543:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+16]
-    $ play_bgm("t15", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t15")
     # [SPRITE   lay21    hide]
     # [SPRITE   lay7     x=304, y=416]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]

@@ -99,9 +99,9 @@ label ch25_2_scene_919:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：そんなことより、着替えてきたんだ？  [voice 12457]
     $ show_sprites(("t 2", "s 3 happy"))
@@ -130,9 +130,9 @@ label ch25_2_scene_920:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：知る必要、ありませんっ！  [voice 12459]
     $ show_sprites(("t 2", "s 1 angry"))
@@ -216,9 +216,9 @@ label ch25_2_scene_921:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：放置プレイというのは……。  [voice 12466]
     $ show_sprites(("t 2", "s 1"))
@@ -269,9 +269,9 @@ label ch25_2_scene_922:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：で、タバサ。
     $ show_sprites(("t 2 shy", "s 1"))
@@ -375,15 +375,15 @@ label ch25_2_scene_922:
 label ch25_2_scene_923:
 
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", stop_music=True)
     # → next scene 1513
     # date event → ch25_4
     jump ch25_4
@@ -391,15 +391,15 @@ label ch25_2_scene_923:
 label ch25_2_scene_924:
 
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", stop_music=True)
     # → next scene 1518
     # date event → ch25_4
     jump ch25_4_scene_1518
@@ -407,15 +407,15 @@ label ch25_2_scene_924:
 label ch25_2_scene_925:
 
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", stop_music=True)
     # → next scene 1523
     # date event → ch25_4
     jump ch25_4_scene_1523
@@ -423,15 +423,15 @@ label ch25_2_scene_925:
 label ch25_2_scene_926:
 
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t28")
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+58, hide, level=10]
     $ fade_fx("town_square")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+58, hide, level=10]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", stop_music=True)
     # → next scene 1528
     # date event → ch25_4
     jump ch25_4_scene_1528
@@ -439,10 +439,10 @@ label ch25_2_scene_926:
 label ch25_2_scene_927:
 
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t3")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     play sound sfx_0037
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -622,9 +622,9 @@ label ch25_2_scene_928:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t17")
     # サイト：春奈を狙った連中だな。  [voice 12483]
     $ show_sprites(("mage", "mage"))
     voice "ch25_s_103"
@@ -639,9 +639,9 @@ label ch25_2_scene_929:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t17")
     # サイト：タバサを狙ってるのか？  [voice 12484]
     $ show_sprites(("mage", "mage"))
     voice "ch25_s_104"
@@ -655,9 +655,9 @@ label ch25_2_scene_930:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t17")
     # サイト：俺達２人に嫉妬してるな？
     $ show_sprites(("mage", "mage"))
     voice "ch25_s_105"
@@ -672,9 +672,9 @@ label ch25_2_scene_931:
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t17")
     # [SPRITE   lay11    hide]
     # [SPRITE   lay12    hide]
     # [LAYER    lay0     image=+669, level=150, dir=3B]
@@ -752,10 +752,10 @@ label ch25_2_scene_931:
 label ch25_2_scene_932:
 
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ふーっ。

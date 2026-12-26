@@ -7,10 +7,10 @@ label ch14_2:
 label ch14_2_scene_1485:
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("royal_hallway_night")
+    $ fade_fx("royal_hallway_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：……。  [voice 10150]
     $ show_sprites(("s 2",))
@@ -60,10 +60,10 @@ label ch14_2_scene_1485:
 label ch14_2_scene_1486:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     play sound sfx_0037
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ここには、ウェザリーはいないみたい……。  [voice 3076]
@@ -127,10 +127,10 @@ label ch14_2_scene_1486:
 label ch14_2_scene_1487:
 
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ここには、いないみたいね。  [voice 3080]
     $ show_sprites(("k 1",))
@@ -184,10 +184,10 @@ label ch14_2_scene_1487:
 label ch14_2_scene_1488:
 
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：ここに、ウェザリーさんはいないか……。  [voice 10159]
     $ show_sprites(("s 2",))
@@ -279,10 +279,10 @@ label ch14_2_scene_1488:
     jump ch14_1_scene_593
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("royal_hallway_night")
+    $ fade_fx("royal_hallway_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay2     hide]
@@ -298,12 +298,12 @@ label ch14_2_scene_1488:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -323,12 +323,12 @@ label ch14_2_scene_1488:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -351,12 +351,12 @@ label ch14_2_scene_1488:
     # [SPRITE   lay7     image=+966, level=160, dir=1B]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)

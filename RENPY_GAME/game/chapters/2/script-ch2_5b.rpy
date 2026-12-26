@@ -354,7 +354,7 @@ label tabitha_room_ch2_5:
 
     play sound open_door
 
-    $ fade_fx("room_night", sprites=("t 3",))
+    $ fade_fx("room_empty_night", sprites=("t 3",))
 
     play sound close_door
 

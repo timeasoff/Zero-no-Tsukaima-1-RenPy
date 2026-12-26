@@ -26,8 +26,8 @@ label ch11_2:
     # ==== SCENE 472 ====
     # [BG stage image=+32, level=200] [TRANS 1000]
     # [BGM bgm play=+28 → t27]
-    $ fade_fx("kitchen")
-    $ play_bgm("t27", fadein=1.0)
+    $ fade_fx("kitchen", new_music="t27")
+
     $ show_sprites(None)
     # [SPRITE lay5 image=+394, level=160, dir=1A]
     # サイト：（……駄目だ。 / どこにもいない）
@@ -197,12 +197,12 @@ label ch11_2:
     s "…{#ch11_s_039}"
     # JA[13238]: サイト：……。
     # [EVENT_CG event image=+299, level=80]
-    $ dissolve_fx("ha_hug_s_3", type="cg")
     # ハルナ：それにね、ウェザリーさんの劇団は / 旅回りだけど、トリスタニアにはよく / 来るらしいし……。 [voice 2574]
     voice "ch11_ha_016"
     ha "Weatherly-san's troupe travels around, but they say they come to Tristain often, so… {#ch11_ha_016}"
     # JA[2574]: ハルナ：それにね、ウェザリーさんの劇団は旅回りだけど、トリスタニアにはよく来るらしいし……。
     # ハルナ：平賀くんや学院のみんなには、 / いつでも会えるから……大丈夫。 [voice 2575]
+    $ dissolve_fx("ha_hug_s_3", type="cg")
     voice "ch11_ha_017"
     ha "I can see Hiragan-kun and everyone / anytime… it's okay.{#ch11_ha_017}"
     # JA[2575]: ハルナ：平賀くんや学院のみんなには、いつでも会えるから……大丈夫。
@@ -220,6 +220,7 @@ label ch11_2:
     # JA[13240]: サイト：……。
     # [EVENT_CG event image=+297, level=80]
     # ハルナ：……。 / ハルナ：いけない！ / みんな心配してくれてるんだよね。 / 戻らないと！ [voice 2577]
+    $ dissolve_fx("ha_hug_s", type="cg")
     voice "ch11_ha_019"
     ha "… / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_019}"
     # JA[2577]: ハルナ：……。いけない！みんな心配してくれてるんだよね。戻らないと！
@@ -232,9 +233,9 @@ label ch11_2:
 
     # ==== SCENE 473 ====
     # [BG stage image=+26, level=200] [TRANS 1000]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t18")
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE lay7 image=+951, level=160, dir=1A]
     # ハルナ：それでは皆さん、短い間でしたが / お世話になりました。 [voice 2578]
     $ show_sprites(("ha 1",))
@@ -369,10 +370,10 @@ label ch11_2:
     k "Hey, Haruna… / Just a moment?{#ch11_k_002}"
     # JA[3815]: キュルケ：ねえ、ハルナ…。ちょっとだけいい？
     # [BGM bgm stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE lay7 hide] [SPRITE lay6 hide] [BG stage hide]
     # [BG stage image=+23, level=200] [TRANS 1000]
-    $ fade_fx("classroom")
+    $ fade_fx("classroom", stop_music=True)
     # [SPRITE lay7 image=+955, level=160, dir=1A] [SPRITE lay6 image=+682, level=160, dir=1A]
     # [BGM bgm play=+28 → t27]
     $ play_bgm("t27", fadein=1.0)
@@ -408,10 +409,10 @@ label ch11_2:
     ha "Y-yes.{#ch11_ha_027}"
     # JA[2585]: ハルナ：は、はい。
     # [BGM bgm stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE lay7 hide] [SPRITE lay6 hide] [BG stage hide]
     # [BG stage image=+26, level=200] [TRANS 1000]
-    $ fade_fx("yard")
+    $ fade_fx("yard", stop_music=True)
     # [SPRITE lay7 image=+957, level=160, dir=1A] [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
     $ play_bgm("t18", fadein=1.0)
@@ -439,9 +440,9 @@ label ch11_2_scene_474:
     # [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG stage image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t18")
     # [SPRITE lay20 hide]
     # [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：じゃあ、頑張ってな。 [voice 13244]
@@ -464,9 +465,9 @@ label ch11_2_scene_475:
     # [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG stage image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t18")
     # [SPRITE lay20 hide]
     # [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：手紙、書くよ。 [voice 13245]
@@ -509,9 +510,9 @@ label ch11_2_scene_476:
     # [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [SPRITE lay7 image=+957, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG stage image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t18")
     # [SPRITE lay20 hide]
     # [SPRITE lay5 image=+390, level=160, dir=1A]
     # サイト：大丈夫！ / また会えるさ。 [voice 13248]
@@ -541,9 +542,9 @@ label ch11_2_scene_476:
 label ch11_2_scene_477:
     # ==== SCENE 477 ====
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG stage image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t18")
     # [SPRITE lay1 image=+306, level=160, dir=1A]
     # ルイズ：まったく、なにを雰囲気だしてるのかしら。 [voice 7171]
     $ show_sprites(("l 1 angry",))

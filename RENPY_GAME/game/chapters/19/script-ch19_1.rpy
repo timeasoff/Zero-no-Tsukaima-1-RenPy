@@ -34,11 +34,11 @@ label ch19_1_scene_739:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("library_table")
+    $ fade_fx("library_table", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # コルベール：では、状況をまとめてみましょうか。  [voice 1134]
     $ show_sprites(("c 1",))
     voice "ch19_c_075"
@@ -189,9 +189,9 @@ label ch19_1_scene_740:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("library_table")
+    $ fade_fx("library_table", new_music="t4")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：俺とルイズは、どうあっても別行動を
     $ show_sprites(("c 1", "s 1 sad"))
@@ -216,9 +216,9 @@ label ch19_1_scene_741:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("library_table")
+    $ fade_fx("library_table", new_music="t4")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：キュルケやタバサと合流できれば、
     $ show_sprites(("c 1", "s 1"))
@@ -242,9 +242,9 @@ label ch19_1_scene_742:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("library_table")
+    $ fade_fx("library_table", new_music="t4")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：一体、どちらを先にすればいいんだ……？  [voice 11923]
     $ show_sprites(("c 1", "s 3 sad"))
@@ -271,9 +271,9 @@ label ch19_1_scene_743:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+82, level=200]
-    $ fade_fx("library_table")
+    $ fade_fx("library_table", new_music="t4")
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：ああ……。
     $ show_sprites(("c 1 sad", "s 1 sad"))
@@ -370,10 +370,10 @@ label ch19_1_scene_743:
 label ch19_1_scene_744:
 
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("dungeon")
+    $ fade_fx("dungeon", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # ルイズ：あーもう、なんでこの道は暗くて狭いのよ！
@@ -416,9 +416,9 @@ label ch19_1_scene_745:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("dungeon")
+    $ fade_fx("dungeon", new_music="t27")
     # サイト：ウェザリーは、確かにそうかも
     $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch19_s_262"
@@ -456,9 +456,9 @@ label ch19_1_scene_746:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("dungeon")
+    $ fade_fx("dungeon", new_music="t27")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：彼女達にだって、やむにやまれぬ事情が
     $ show_sprites(("l 3 angry", "s 4 angry"))
@@ -485,9 +485,9 @@ label ch19_1_scene_747:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("dungeon")
+    $ fade_fx("dungeon", new_music="t27")
     # サイト：春奈は元に戻らないのかな……。  [voice 11935]
     $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch19_s_267"
@@ -517,9 +517,9 @@ label ch19_1_scene_748:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("dungeon")
+    $ fade_fx("dungeon", new_music="t27")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：俺は、春奈を絶対に元に戻してあげたいんだ。
     $ show_sprites(("l 1 sad", "s 2 angry"))
@@ -672,10 +672,10 @@ label ch19_1_scene_748:
 label ch19_1_scene_749:
 
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("dungeon")
+    $ fade_fx("dungeon", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ふぅ。
     $ show_sprites(("l 1",))

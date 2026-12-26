@@ -90,8 +90,8 @@ label ch4_4_247:
     # [TRANS 1000][SE se1 +37 loop — SE не портируется])
     # → карточка-титул по прецеденту ch0/ch1 (монтаж сворачивается в
     # overlay_screen; подзаголовок серии в текст карты не переносится)
-    $ play_bgm("t30", fadein=1.0)
-    $ fade_fx("town_square")
+
+    $ fade_fx("town_square", new_music="t30")
 
     call overlay_screen("town_square", "Tristania") from _call_overlay_screen_10
 

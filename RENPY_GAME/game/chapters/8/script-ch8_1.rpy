@@ -136,9 +136,9 @@ label ch8:
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
-            $ play_bgm("t25", fadein=1.0)
+
             # [BG stage image=+41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t25")
             # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
             # サイト：それはできません。  [voice 13567]
             $ show_sprites(("h 3 sad", "s 1 sad"))
@@ -173,9 +173,9 @@ label ch8:
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
-            $ play_bgm("t25", fadein=1.0)
+
             # [BG stage image=+41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t25")
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             # サイト：分かりました、どこに行きましょうか？  [voice 13570]
             $ show_sprites(("h 3 sad", "s 1"))
@@ -218,9 +218,9 @@ label ch8:
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("s 1", "h 2 sad"))
             # [BGM play=+26 → t25]
-            $ play_bgm("t25", fadein=1.0)
+
             # [BG stage image=+41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t25")
             # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
             # サイト：いっそ、俺の故郷に行けたら……。  [voice 13573]
             $ show_sprites(("h 3 sad", "s 1 sad"))
@@ -299,9 +299,9 @@ label ch8:
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     $ show_sprites(("s 1", "h 2 sad"))
     # [BGM play=+26 → t25]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG stage image=+41 → room_bed]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # アンリエッタ：う……ふ、ううっ……うっ、うっ……！  [voice 870]
     $ show_sprites(("h 3 sad", "s 1"))
     voice "ch8_h_019"
@@ -384,10 +384,10 @@ label ch8:
 
     # ==== SCENE 410 ====
     # [BG stage image=+41 → room_bed]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+28 → t27]
-    $ play_bgm("t27", fadein=1.0)
+
     # アンリエッタ：すう……すう……。  [voice 871]
     voice "ch8_h_020"
     h "Snore… snore…{#ch8_h_020}"
@@ -656,10 +656,10 @@ label ch8:
 
     # ==== SCENE 411 ====
     # [BG stage image=+41 → room_bed]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t21")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+22 → t21]
-    $ play_bgm("t21", fadein=1.0)
+
     play sound sfx_0055
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
     # サイト：お姫さま……？  [voice 13593]
@@ -714,10 +714,10 @@ label ch8:
 
     # ==== SCENE 412 ====
     # [EVENT_CG event image=+265 level=80]
-    $ fade_fx("h_bed", type="cg")
+    $ fade_fx("h_bed", type="cg", new_music="t15")
     # [TRANS trans("crossfade", 1000)]
     # [BGM play=+16 → t15]
-    $ play_bgm("t15", fadein=1.0)
+
     # アンリエッタ：う、ん……。  [voice 874]
     voice "ch8_h_023"
     h "Mm… hmm…"
@@ -812,9 +812,9 @@ label ch8:
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
-            $ play_bgm("t15", fadein=1.0)
+
             # [BG stage image=+42 → room_bed_evening]
-            $ fade_fx("room_bed_evening")
+            $ fade_fx("room_bed_evening", new_music="t15")
             # [SPRITE lay5 image=+398 dir=1A → s 1 shy]
             # サイト：だって、お姫さまがかわいかったし……。  [voice 13604]
             $ show_sprites(("h 3", "s 1 shy"))
@@ -841,9 +841,9 @@ label ch8:
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
-            $ play_bgm("t15", fadein=1.0)
+
             # [BG stage image=+42 → room_bed_evening]
-            $ fade_fx("room_bed_evening")
+            $ fade_fx("room_bed_evening", new_music="t15")
             # [SPRITE lay5 image=+423 dir=2A → s 3]
             # サイト：お姫さまも同じ人間だし。  [voice 13606]
             $ show_sprites(("h 3", "s 3"))
@@ -874,9 +874,9 @@ label ch8:
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             $ show_sprites(("h 2", "s 1"))
             # [BGM play=+16 → t15]
-            $ play_bgm("t15", fadein=1.0)
+
             # [BG stage image=+42 → room_bed_evening]
-            $ fade_fx("room_bed_evening")
+            $ fade_fx("room_bed_evening", new_music="t15")
             # [SPRITE lay5 image=+423 dir=2A → s 3]
             # サイト：なんとなく普通にしてるだけですよ。  [voice 13609]
             $ show_sprites(("h 3", "s 3"))
@@ -903,9 +903,9 @@ label ch8:
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
     $ show_sprites(("h 2 shy", "s 3 sad"))
     # [BGM play=+16 → t15]
-    $ play_bgm("t15", fadein=1.0)
+
     # [BG stage image=+42 → room_bed_evening]
-    $ fade_fx("room_bed_evening")
+    $ fade_fx("room_bed_evening", new_music="t15")
     # [SPRITE lay8 image=+786 dir=1C → h 2]
     # アンリエッタ：そうでしたね。 / 使い魔さんは他の世界の方でしたね。  [voice 885]
     $ show_sprites(("h 3", "s 3 sad"))

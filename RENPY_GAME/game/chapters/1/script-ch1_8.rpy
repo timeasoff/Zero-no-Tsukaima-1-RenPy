@@ -714,8 +714,8 @@ label l_room_ch1_8:
             voice "ch1.8_l_024"
             l "Words are useless!!"
 
-            stop music fadeout 4.0
-            $ scene_fx("blow flash", sound="blow_2", duration=(0.5, 4), sprites=("l 1", "s 1 sad"))
+
+            $ scene_fx("blow flash", sound="blow_2", duration=(0.5, 4), sprites=("l 1", "s 1 sad"), stop_music=True, music_fadeout=4.0)
             pause(1)
 
     stop music fadeout 1.0

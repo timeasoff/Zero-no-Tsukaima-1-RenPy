@@ -289,7 +289,7 @@ init -1 python:
             new_state[s] = (tag, img, mode, store._sprite_z)
         store._sprite_slots = new_state
 
-    def scene_fx(effect="fade", new_bg=None, duration=None, hide=None, window_hide=None, sprites=None, mode="normal", side=None, center_front=None, sound=None, hud=None, stop_music=False, music_fadeout=1.0, new_music=None, music_fadein=1.0, strength=None, bg_position="fullscreen", type="bg"):
+    def scene_fx(effect="fade", new_bg=None, duration=None, hide=None, window_hide=None, sprites=None, mode="normal", side=None, center_front=None, sound=None, hud=None, stop_music=False, music_fadeout=1.0, new_music=None, music_fadein=1.0, strength=None, bg_position="fullscreen", type="bg", restart_music=False):
         effects = _parse_effects(effect)
         has_cover = any(e in _FX_COVERING for e in effects)
 
@@ -325,8 +325,7 @@ init -1 python:
             renpy.sound.play(getattr(store.audio, sound, sound))
 
         # 2) Остановка музыки
-        if stop_music or new_music is not None:
-            renpy.music.stop(fadeout=music_fadeout)
+        pending_music = _prepare_bgm(new_music, stop_music, restart_music, music_fadeout)
 
         # 3) HUD / quick menu
         if hud is None:
@@ -436,9 +435,8 @@ init -1 python:
         _commit()
 
         # 6) Новый трек
-        if new_music is not None:
-            # if_changed: не перезапускать уже играющий трек (см. bgm_helper.rpy)
-            renpy.music.play(getattr(store.audio, new_music, new_music), fadein=music_fadein, if_changed=True)
+        if pending_music is not None:
+            play_bgm(pending_music, fadein=music_fadein, restart=restart_music or stop_music)
 
     # -------------------------------------------------------------------------
     #  ПУБЛИЧНЫЕ ФУНКЦИИ (первый аргумент — фон, без ключа)

@@ -9,9 +9,9 @@ label ch26_3_scene_955:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t27")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：はぁ……。
     $ show_sprites(("s 4 sad", "k 4 happy"))
@@ -142,10 +142,10 @@ label ch26_3_scene_955:
 label ch26_3_scene_956:
 
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t26")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -378,9 +378,9 @@ label ch26_3_scene_957:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t26")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ボーっと見てるわけにはいかないだろ。  [voice 12615]
     $ show_sprites(("t 7", "s 2 angry"))
@@ -405,9 +405,9 @@ label ch26_3_scene_958:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t26")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：こんな春奈を放っておけるかよ。  [voice 12617]
     $ show_sprites(("t 7", "s 2 angry"))
@@ -445,9 +445,9 @@ label ch26_3_scene_959:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+654, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t26")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：お前だけが戦うのを見過ごせるかよ。  [voice 12620]
     $ show_sprites(("t 7", "s 2 angry"))
@@ -481,9 +481,9 @@ label ch26_3_scene_960:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [LAYER    lay0     image=+660, level=160, dir=3A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t26")
     # サイト：（それにしても……。
     $ show_sprites(("t 7 sad", "s 2 angry"))
     th "That aside… What on earth happened to Haruna?{#ch26_s_112}"
@@ -561,10 +561,10 @@ label ch26_3_scene_960:
 label ch26_3_scene_961:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：勝った……か。  [voice 12628]
@@ -678,9 +678,9 @@ label ch26_3_scene_962:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t17")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：ウェザリーって……。  [voice 12636]
     $ show_sprites(("ak 1 happy", "s 4 sad"))
@@ -716,9 +716,9 @@ label ch26_3_scene_963:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t17")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：別人格って……。  [voice 12640]
     $ show_sprites(("ak 1 happy", "s 4 sad"))
@@ -762,9 +762,9 @@ label ch26_3_scene_964:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t17")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：爆弾使いの正体って……。  [voice 12645]
     $ show_sprites(("ak 1 happy", "s 4 sad"))

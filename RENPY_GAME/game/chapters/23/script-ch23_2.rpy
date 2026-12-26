@@ -7,10 +7,10 @@ label ch23_2:
 label ch23_2_scene_868:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # サイト：おいおい、いきなり城に来ちゃって
@@ -158,9 +158,9 @@ label ch23_2_scene_869:
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t27")
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：俺が話をつける。  [voice 12322]
     $ show_sprites(("l 1 angry", "s 2"))
@@ -202,9 +202,9 @@ label ch23_2_scene_870:
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t27")
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：ルイズ、任せた。  [voice 12324]
     $ show_sprites(("l 1 angry", "s 2"))
@@ -245,9 +245,9 @@ label ch23_2_scene_871:
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t27")
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：お姫さまー！
     $ show_sprites(("l 1 angry", "s 2 angry"))
@@ -282,9 +282,9 @@ label ch23_2_scene_872:
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [SPRITE   lay5     image=+434, level=156, dir=2B]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t27")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay15    x=144, y=416]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
@@ -342,10 +342,10 @@ label ch23_2_scene_873:
 
     play sound sfx_0057
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # ルイズ：姫さまっご無事で！！  [voice 6705]
@@ -552,10 +552,10 @@ label ch23_2_scene_873:
 label ch23_2_scene_874:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # サイト：（それから、協議は長く続いた。
     th "After that, the meeting dragged on. By any reckoning, the situation wasn't good. It was bound to take a long time.{#ch23_s_076}"
 
@@ -626,9 +626,9 @@ label ch23_2_scene_875:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t27")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：お姫さまは悪くなんかないさ。
@@ -650,9 +650,9 @@ label ch23_2_scene_876:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t27")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ルイズ、何かいい考えないか？
@@ -674,9 +674,9 @@ label ch23_2_scene_877:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t27")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：軍人さん達は何やってんのさ。
@@ -718,9 +718,9 @@ label ch23_2_scene_878:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t27")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：何か、いい考えでもあんの？  [voice 12339]
     $ show_sprites(("l 1", "s 2"))

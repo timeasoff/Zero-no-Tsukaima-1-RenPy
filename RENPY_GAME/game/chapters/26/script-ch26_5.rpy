@@ -18,10 +18,10 @@ label ch26_5_scene_1219:
         jump ch27
 
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t14")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # サイト：あ、タバサがいる。
     $ show_sprites(("t 1 sad",))
@@ -88,9 +88,9 @@ label ch26_5_scene_1220:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t14")
     # サイト：俺のこととか？  [voice 9023]
     $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_204"
@@ -120,9 +120,9 @@ label ch26_5_scene_1221:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t14")
     # サイト：俺をかばっちゃったこと？  [voice 9025]
     $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_206"
@@ -169,9 +169,9 @@ label ch26_5_scene_1222:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t14")
     # サイト：春奈のこととか？  [voice 9028]
     $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_210"
@@ -207,9 +207,9 @@ label ch26_5_scene_1223:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [LAYER    lay0     image=+629, level=160, dir=2A]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t14")
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：今思えば……。
     $ show_sprites(("t 1 sad", "s 1"))

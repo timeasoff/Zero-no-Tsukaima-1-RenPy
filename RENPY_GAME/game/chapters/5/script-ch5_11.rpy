@@ -341,16 +341,16 @@ label ch5_11_date_henrietta:
             jump ch5_11_date_henrietta_1132
 
 label ch5_11_date_henrietta_1130:
-    # [EVENT_CG event image=+258, level=80]
-    $ dissolve_fx("h_hug_s_2", type="cg")
     voice "ch5.11_s_096"
     s "I meant it.{#ch5_11_v8731}"
+    $ dissolve_fx("h_hug_s_2", type="cg")
     voice "ch5.11_h_007"
     h "…{#ch5_11_v354}"
     voice "ch5.11_s_097"
     s "…But if you ask how much, I cannot answer. You are asking where the lie begins.{#ch5_11_v8732}"
     voice "ch5.11_s_098"
     s "…I do not think I was lying. Probably.{#ch5_11_v8733}"
+    $ dissolve_fx("h_hug_s", type="cg")
     voice "ch5.11_h_008"
     h "…I see.{#ch5_11_v355}"
     jump ch5_11_date_henrietta_1133
@@ -358,12 +358,14 @@ label ch5_11_date_henrietta_1130:
 label ch5_11_date_henrietta_1131:
     voice "ch5.11_s_099"
     s "It was not just acting.{#ch5_11_v8734}"
+    $ dissolve_fx("h_hug_s_2", type="cg")
     voice "ch5.11_h_009"
     h "…{#ch5_11_v356}"
     voice "ch5.11_s_100"
     s "At the time, I saw Princess Noelle and the actress playing her as one and the same.{#ch5_11_v8735}"
     voice "ch5.11_s_101"
     s "So my confession was both a line in the play and my own words.{#ch5_11_v8736}"
+    $ dissolve_fx("h_hug_s", type="cg")
     voice "ch5.11_h_010"
     h "…I see.{#ch5_11_v357}"
     jump ch5_11_date_henrietta_1133
@@ -373,12 +375,14 @@ label ch5_11_date_henrietta_1132:
     s "I do not know.{#ch5_11_v8737}"
     voice "ch5.11_s_103"
     s "The princess and I were caught up in the whirl of the play then.{#ch5_11_v8738}"
+    $ dissolve_fx("h_hug_s_2", type="cg")
     voice "ch5.11_h_011"
     h "…{#ch5_11_v358}"
     voice "ch5.11_s_104"
     s "But even now that I am calm, I can still make that vow.{#ch5_11_v8739}"
     voice "ch5.11_s_105"
     s "Ah… Of course, if the princess permits it.{#ch5_11_v8740}"
+    $ dissolve_fx("h_hug_s", type="cg")
     voice "ch5.11_h_012"
     h "I shall think about granting permission.{#ch5_11_v359}"
     jump ch5_11_date_henrietta_1133
@@ -424,6 +428,7 @@ label ch5_11_date_louise_1105:
     $ fade_fx("l_dress_sit", type="cg", new_music="t21")
     voice "ch5.11_s_029"
     s "Y-you look prettier than usual.{#ch5_11_v8638}"
+    $ dissolve_fx("l_dress_sit_2", type="cg")
     voice "ch5.11_l_001"
     l "Really?{#ch5_11_v4740}"
     voice "ch5.11_s_030"
@@ -513,8 +518,10 @@ label ch5_11_date_siesta_1112:
     jump ch5_11_date_siesta_1113
 
 label ch5_11_date_siesta_1113:
+    $ dissolve_fx("si_watch", type="cg")
     voice "ch5.11_s_047"
     s "Thank you for the meal. It was delicious.{#ch5_11_v8666}"
+    $ dissolve_fx("si_watch_2", type="cg")
     voice "ch5.11_si_014"
     si "Hehe… You are welcome.{#ch5_11_v14283}"
     jump ch5_11_scene_343

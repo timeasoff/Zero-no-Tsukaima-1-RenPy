@@ -128,6 +128,34 @@
         }
       ],
       "closed": "2026-11-30 21:01:49"
+    },
+    {
+      "id": "T20261226-031723-4ae1",
+      "created": "2026-12-26 03:17:23",
+      "request": "Unify music transitions and audit PS2 cues",
+      "target": "6",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "6",
+          "scope": "part",
+          "title": "FX music, source audit and runtime tests",
+          "status": "done",
+          "created": "2026-12-26 03:17:35",
+          "started": "2026-12-26 03:17:40",
+          "finished": "2026-12-26 03:27:06",
+          "session": null,
+          "note": "Music and PS2 event audit. Compile and runtime suites passed.",
+          "evidence": [
+            "WORKFLOW/reports/qa/2026-12-26_music_and_cues.md"
+          ],
+          "manual": "FX music, source audit and runtime tests"
+        }
+      ],
+      "closed": "2026-12-26 03:27:06"
     }
   ]
 }

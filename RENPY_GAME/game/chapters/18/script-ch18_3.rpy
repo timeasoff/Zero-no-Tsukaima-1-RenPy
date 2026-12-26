@@ -9,9 +9,9 @@ label ch18_3_scene_714:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+676, level=153, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t27")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
@@ -36,9 +36,9 @@ label ch18_3_scene_715:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+676, level=153, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t27")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
@@ -68,9 +68,9 @@ label ch18_3_scene_716:
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # [SPRITE   lay6     image=+676, level=153, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t27")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
@@ -101,9 +101,9 @@ label ch18_3_scene_717:
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t27")
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # ルイズ：キュルケ！
     $ show_sprites(("l 3 angry", "s 2 angry"))
@@ -178,10 +178,10 @@ label ch18_3_scene_717:
 label ch18_3_scene_718:
 
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("zero", type="cg")
+    $ dissolve_fx("zero", type="cg", new_music="t17")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # サイト：あちゃあ……。  [voice 11849]
     voice "ch18_s_171"
     s "Oh boy…{#ch18_s_171}"
@@ -215,9 +215,9 @@ label ch18_3_scene_718:
 label ch18_3_scene_719:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("zero", type="cg")
+    $ dissolve_fx("zero", type="cg", new_music="t17")
     # サイト：よし、さっさと片付けるぞ！  [voice 11850]
     voice "ch18_s_174"
     s "Fine, let's clear them out fast!{#ch18_s_174}"
@@ -232,9 +232,9 @@ label ch18_3_scene_719:
 label ch18_3_scene_720:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("zero", type="cg")
+    $ dissolve_fx("zero", type="cg", new_music="t17")
     # サイト：いやまて、焦るな。  [voice 11851]
     voice "ch18_s_175"
     s "No, wait, don't rush.{#ch18_s_175}"
@@ -254,9 +254,9 @@ label ch18_3_scene_720:
 label ch18_3_scene_721:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("zero", type="cg")
+    $ dissolve_fx("zero", type="cg", new_music="t17")
     # サイト：ルイズはどう思う？  [voice 11852]
     voice "ch18_s_176"
     s "What do you think, Louise?{#ch18_s_176}"
@@ -272,9 +272,9 @@ label ch18_3_scene_721:
 label ch18_3_scene_722:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+159, level=80]
-    $ dissolve_fx("zero", type="cg")
+    $ dissolve_fx("zero", type="cg", new_music="t17")
     # サイト：そうだな。
     voice "ch18_s_177"
     s "Right. Okay…{#ch18_s_177}"
@@ -323,10 +323,10 @@ label ch18_3_scene_722:
 label ch18_3_scene_723:
 
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("yard_ruined")
+    $ fade_fx("yard_ruined", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # ルイズ：なんとかなった、わね。  [voice 6389]

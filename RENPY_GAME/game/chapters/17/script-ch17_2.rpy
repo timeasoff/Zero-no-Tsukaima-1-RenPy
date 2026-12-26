@@ -8,9 +8,9 @@ label ch17_2_scene_684:
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t17")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：ルイズと使い魔さんには、
@@ -36,10 +36,10 @@ label ch17_2_scene_684:
 label ch17_2_scene_685:
 
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("h_l_audience_2", type="cg")
+    $ dissolve_fx("h_l_audience_2", type="cg", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # アンリエッタ：ルイズ……これはお友達としてではなく、
     voice "ch17_h_024"
     h "Louise… This isn't as a friend, but as the Queen of Tristain that I ask. Is that all right?{#ch17_h_024}"
@@ -115,9 +115,9 @@ label ch17_2_scene_686:
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("h_l_audience_2", type="cg")
+    $ dissolve_fx("h_l_audience_2", type="cg", new_music="t27")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -150,9 +150,9 @@ label ch17_2_scene_687:
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("h_l_audience_2", type="cg")
+    $ dissolve_fx("h_l_audience_2", type="cg", new_music="t27")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -191,9 +191,9 @@ label ch17_2_scene_688:
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+207, level=80]
-    $ dissolve_fx("h_l_audience_2", type="cg")
+    $ dissolve_fx("h_l_audience_2", type="cg", new_music="t27")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -228,9 +228,9 @@ label ch17_2_scene_689:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t27")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこと言ってもなあ、
     $ show_sprites(("l 3", "s 3 sad"))
@@ -287,11 +287,11 @@ label ch17_2_scene_689:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # サイト：ぎゃーすっ！  [voice 11750]
     $ show_sprites(None)
     voice "ch17_s_054"
@@ -424,9 +424,9 @@ label ch17_2_scene_691:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("royal_room_night")
+    $ fade_fx("royal_room_night", new_music="t27")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：学院はどうなってるんだろう？  [voice 11755]
     $ show_sprites(("l 1 sad", "s 1 sad"))
@@ -464,9 +464,9 @@ label ch17_2_scene_692:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("royal_room_night")
+    $ fade_fx("royal_room_night", new_music="t27")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：敵に捕まったりするんじゃないぞ。  [voice 11758]
     $ show_sprites(("l 1 sad", "s 3 happy"))
@@ -498,9 +498,9 @@ label ch17_2_scene_693:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("royal_room_night")
+    $ fade_fx("royal_room_night", new_music="t27")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：おまえ……。
     $ show_sprites(("l 1 sad", "s 1 sad"))
@@ -531,9 +531,9 @@ label ch17_2_scene_694:
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("royal_room_night")
+    $ fade_fx("royal_room_night", new_music="t27")
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：いちいちうるさいわね。
     $ show_sprites(("l 3 angry", "s 3 sad"))
@@ -615,9 +615,9 @@ label ch17_2_scene_694:
 label ch17_2_scene_695:
 
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", new_music="t19")
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：（……だめだ、眠れない）
@@ -665,10 +665,10 @@ label date_louise_ch17_3:
 
     # ==== SCENE 1194 ====
     # [BG       stage    image=+70, level=200]
-    $ fade_fx("royal_room_night")
+    $ fade_fx("royal_room_night", new_music="t11")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+12]
-    $ play_bgm("t11", fadein=1.0)
+
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # [SE       se0      play=+82]
     play sound sfx_0082
@@ -821,9 +821,9 @@ label date_louise_ch17_3:
 label ch17_3_scene_1195:
 
     # [BGM      bgm      play=+12]
-    $ play_bgm("t11", fadein=1.0)
+
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", new_music="t11")
     pause(2.0)
     # サイト：（それじゃ、昔話でもしようかな）
     th "I guess I'll tell an old story.{#ch17.3_th_003}"
@@ -863,9 +863,9 @@ label ch17_3_scene_1195:
 label ch17_3_scene_1196:
 
     # [BGM      bgm      play=+12]
-    $ play_bgm("t11", fadein=1.0)
+
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", new_music="t11")
     pause(2.0)
     # サイト：（それじゃ、明日の話でもしようかな？）
     th "Maybe I should talk about tomorrow?{#ch17.3_th_004}"
@@ -908,9 +908,9 @@ label ch17_3_scene_1196:
 label ch17_3_scene_1197:
 
     # [BGM      bgm      play=+12]
-    $ play_bgm("t11", fadein=1.0)
+
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", new_music="t11")
     pause(2.0)
     # サイト：（それじゃ、俺の国のことについて話すか）
     th "Then I'll talk about my country.{#ch17.3_th_005}"
@@ -964,9 +964,9 @@ label ch17_3_scene_1197:
 label ch17_3_scene_1198:
 
     # [BGM      bgm      play=+12]
-    $ play_bgm("t11", fadein=1.0)
+
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", new_music="t11")
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     hide]

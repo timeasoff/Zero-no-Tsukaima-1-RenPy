@@ -96,9 +96,9 @@ label ch15_1_scene_620:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：ああ、よく眠れたよ。
     $ show_sprites(("k 3", "s 5"))
@@ -147,9 +147,9 @@ label ch15_1_scene_621:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：なんだか、変な夢を見た気がする……。  [voice 13024]
     $ show_sprites(("k 3", "s 5 sad"))
@@ -188,9 +188,9 @@ label ch15_1_scene_622:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：あ、あの、キュルケさん？  [voice 13027]
     $ show_sprites(("k 3", "s 5 sad"))
@@ -237,9 +237,9 @@ label ch15_1_scene_623:
     # [SPRITE   lay5     image=+447, level=160, dir=2C]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：そ、そうだ！
     $ show_sprites(("k 3", "s 5 angry"))
@@ -528,10 +528,10 @@ label ch15_1_scene_624:
     $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t26")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [SPRITE   lay21    image=+1028, level=160, dir=1B]
     # アキナ：燃えろ、燃えろ。
     $ show_sprites(("ak 3",))
@@ -646,9 +646,9 @@ label ch15_1_scene_625:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t26")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：最初から、お、俺達を騙していたのか？  [voice 13048]
     $ show_sprites(("ak 1 happy", "s 2 angry"))
@@ -675,9 +675,9 @@ label ch15_1_scene_626:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t26")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：嘘だ、ニセモノだ！
     $ show_sprites(("ak 1 happy", "s 2 angry"))
@@ -704,9 +704,9 @@ label ch15_1_scene_627:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t26")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：な、なんだよそれ？
     $ show_sprites(("ak 1 happy", "s 2 sad"))
@@ -739,9 +739,9 @@ label ch15_1_scene_628:
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t26")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -828,10 +828,10 @@ label ch15_1_scene_628:
 label ch15_1_scene_629:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：まさか、ハルナが爆弾使いだったなんて。  [voice 7060]
     $ show_sprites(("l 1 sad",))
@@ -862,9 +862,9 @@ label ch15_1_scene_630:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：春奈は俺が止めてみせる。  [voice 13056]
     $ show_sprites(("l 1 sad", "s 1 angry"))
@@ -909,9 +909,9 @@ label ch15_1_scene_631:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：悪いのはウェザリーなんだ。  [voice 13058]
     $ show_sprites(("l 1 sad", "s 1 angry"))
@@ -967,9 +967,9 @@ label ch15_1_scene_632:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：だから公演のとき、あんなに俺達を
     $ show_sprites(("l 1 sad", "s 3 sad"))

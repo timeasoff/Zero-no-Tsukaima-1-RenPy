@@ -94,7 +94,7 @@ label ch2_5_stay:
     voice "ch2.5_s_184"
     s "I told you, I won't disappear. Don't worry, just calm down."
 
-    $ fade_fx("ha_sick_2", type="cg", new_music="t21")
+    $ fade_fx("ha_sick_2", type="cg", new_music="t21", restart_music=True, music_fadeout=0.5)
 
     voice "ch2.5_ha_037"
     ha "Thank goodness…"
@@ -289,7 +289,7 @@ label ch2_5_council:
     voice "ch2.5_l_039"
     l "She's really got some nerve, hasn't she."
 
-    $ fade_fx("l_si_agreement", type="cg", new_music="t24")
+    $ fade_fx("l_si_agreement", type="cg", new_music="t24", restart_music=True, music_fadeout=0.5)
 
     voice "ch2.5_l_040"
     l "Fine. Let's call a truce — only until I've put that wicked girl in her place."
@@ -300,7 +300,7 @@ label ch2_5_council:
     voice "ch2.5_k_038"
     k "You're always doing something amusing, aren't you?"
 
-    $ fade_fx("si_room_night", new_music="t29", sprites=("l 3 angry", "k 1 happy"))
+    $ fade_fx("si_room_night", new_music="t29", sprites=("l 3 angry", "k 1 happy"), restart_music=True, music_fadeout=0.5)
     voice "ch2.5_l_041"
     l "Kirche! Why are you here!?"
 

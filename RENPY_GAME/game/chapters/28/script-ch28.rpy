@@ -27,10 +27,10 @@ label ch28_1_scene_999:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("louise_room_night")
+    $ fade_fx("louise_room_night", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：ちょっと、ダーリン！
     $ show_sprites(("k 1 angry",))
@@ -181,12 +181,12 @@ label ch28_1_scene_999:
     s "All right, all right. I'll go ask her now, then.{#ch28_s_012}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night")
+    $ fade_fx("hallway_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
@@ -210,7 +210,7 @@ label ch28_1_scene_999:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night")
+    $ fade_fx("room_empty_night")
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -293,9 +293,9 @@ label ch28_1_scene_1000:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night")
+    $ fade_fx("room_night", new_music="t8")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなに俺には教えたくないの？  [voice 8038]
     $ show_sprites(("t 1 angry", "s 3 sad"))
@@ -322,9 +322,9 @@ label ch28_1_scene_1001:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night")
+    $ fade_fx("room_night", new_music="t8")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：人に言えないことやってるの？  [voice 8040]
     $ show_sprites(("t 1 angry", "s 3 sad"))
@@ -363,9 +363,9 @@ label ch28_1_scene_1002:
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night")
+    $ fade_fx("room_night", new_music="t8")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ひょっとして、俺のこと嫌い？  [voice 8043]
     $ show_sprites(("t 1 angry", "s 3 sad"))
@@ -398,9 +398,9 @@ label ch28_1_scene_1003:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night")
+    $ fade_fx("room_night", new_music="t8")
     # サイト：……。  [voice 8045]
     $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch28_s_031"
@@ -442,11 +442,11 @@ label ch28_1_scene_1003:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("louise_room_night")
+    $ fade_fx("louise_room_night", new_music="t19")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     play sound sfx_0057
     play sound sfx_0056
     # キュルケ：どうだった、ダーリン？  [voice 2661]
@@ -535,13 +535,13 @@ label ch28_1_scene_1003:
     k "Tabitha really drove darling into a corner, didn't she…{#ch28_k_014}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night")
+    $ fade_fx("hallway_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うう、早く寝ちゃったら、
@@ -566,11 +566,11 @@ label ch28_1_scene_1003:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("t_cook", type="cg")
+    $ dissolve_fx("t_cook", type="cg", new_music="t21")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # タバサ：……。
     t "…{#ch28_t_017}"
 
@@ -622,9 +622,9 @@ label ch28_1_scene_1004:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night")
+    $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("t_cook", type="cg")
     # サイト：ケーキ作りを趣味にしたんだ？  [voice 8063]
@@ -668,9 +668,9 @@ label ch28_1_scene_1005:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night")
+    $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("t_cook", type="cg")
     # サイト：俺のために作ってくれてたんだ？  [voice 8067]
@@ -699,9 +699,9 @@ label ch28_1_scene_1006:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night")
+    $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+287, level=80]
     $ dissolve_fx("t_cook", type="cg")
     # サイト：人体実験の一環なんだ？  [voice 8069]
@@ -750,9 +750,9 @@ label ch28_1_scene_1007:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night")
+    $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+288, level=80]
     $ dissolve_fx("t_cook_2", type="cg")
     # [EVENT_CG event    image=+287, level=80]

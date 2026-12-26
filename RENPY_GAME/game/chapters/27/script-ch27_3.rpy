@@ -7,10 +7,10 @@ label ch27_3:
 label ch27_3_scene_994:
 
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：……どうだーっ！！  [voice 12823]
@@ -32,13 +32,13 @@ label ch27_3_scene_994:
     th "Now, if we can just secure Haruna's body…{#ch27_s_127}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    hide]
     # [SPRITE   lay19    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("l_cast", type="cg")
+    $ dissolve_fx("l_cast", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -108,11 +108,11 @@ label ch27_3_scene_994:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg")
+    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # キュルケ：えっ、ええーっ！？
     voice "ch27_k_044"
     k "Eh? Ehh!? What's happening!?{#ch27_k_044}"
@@ -220,9 +220,9 @@ label ch27_3_scene_995:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t4")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：ガリア王国には引き渡さないでくれないか。  [voice 12831]
     $ show_sprites(("t 1 sad", "s 4 sad"))
@@ -263,9 +263,9 @@ label ch27_3_scene_996:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t4")
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # サイト：……タバサの判断に任せるよ。  [voice 12836]
     $ show_sprites(("t 1 sad", "s 2"))
@@ -308,9 +308,9 @@ label ch27_3_scene_997:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t4")
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：春奈には罪はないけど、アキナにはな……。  [voice 12838]
     $ show_sprites(("t 1 sad", "s 4 sad"))
@@ -335,9 +335,9 @@ label ch27_3_scene_998:
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t4")
     # [SPRITE   lay5     image=+434, level=157, dir=2B]
     # サイト：ん？
     $ show_sprites(("t 1", "s 4"))

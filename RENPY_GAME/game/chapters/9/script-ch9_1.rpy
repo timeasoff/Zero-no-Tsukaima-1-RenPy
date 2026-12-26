@@ -240,8 +240,8 @@ label ch9:
     $ show_sprites(None)
     # [BG stage image=+28 → yard_night] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20 → t19]
-    $ play_bgm("t19", fadein=1.0)
-    $ fade_fx("yard_night")
+
+    $ fade_fx("yard_night", new_music="t19")
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：こ、ここなら大丈夫かな……。  [voice 8146]
     $ show_sprites(("s 1 sad",))
@@ -286,16 +286,17 @@ label ch9:
     # [BG stage hide]
     $ show_sprites(None)
     # [EVENT_CG event image=+296 → h_seat_3] — колодец, CG
-    $ dissolve_fx("h_seat_3", type="cg")
+    $ dissolve_fx("h_seat_3", type="cg", new_music="t21")
     # [TRANS trans("crossfade", 1000)] — fade_fx
     # [BGM bgm play=+22 → t21]
-    $ play_bgm("t21", fadein=1.0)
+
     # サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。  [voice 8148]
     $ show_sprites(None)
     voice "ch9_s_021"
     s "Ouch… / Are you okay, Princess? {#ch9_s_024}"
     # JA[8148]: サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。
     # [EVENT_CG event image=+295 → h_seat_2]
+    $ dissolve_fx("h_seat_2", type="cg")
     # アンリエッタ：あ、わたくしは大丈夫ですけど……。 / 使い魔さんは大丈夫でしょうか。 / わたくし、下敷きにしてしまいました。  [voice 272]
     voice "ch9_h_012"
     h "I'm fine, but… / Is my familiar all right? / I… fell on top of you. {#ch9_h_012}"
@@ -303,6 +304,7 @@ label ch9:
     # サイト：あ、平気ですよ、これくらい。 / むしろ考えようによっては役得で。  [voice 8149]
     voice "ch9_s_022"
     s "I'm fine, it's nothing. / Well, you could say it's a perk. {#ch9_s_025}"
+    $ dissolve_fx("h_seat_3", type="cg")
     # JA[8149]: サイト：あ、平気ですよ、これくらい。 / むしろ考えようによっては役得で。
     # Аンリエッタ：はい？  [voice 273]
     voice "ch9_h_013"
@@ -427,9 +429,9 @@ label ch9:
 
     # ==== SCENE 430 ====
     # [MOVIE movie(1)] — MOVIE не портируется, заглушка (не переносится)
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("sky", type="cg")
+    $ fade_fx("sky", type="cg", new_music="t3")
     # サイト：えっ、自立するってどういうことだよ？  [voice 9304]
     voice "ch9_s_035"
     s "Huh? What do you mean by 'become independent'? {#ch9_s_040}"
@@ -565,9 +567,9 @@ label ch9:
     # [BG stage hide]
     $ show_sprites(None)
     # [BG stage image=+35 → royal_reception_room] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t21")
     # [BGM bgm play=+22 → t21]
-    $ play_bgm("t21", fadein=1.0)
+
     # [SPRITE lay8 image=+797 → h 2]
     # アンриетта：そうですか、彼女も自分が / 生きていくための道を、見つけたのですね。  [voice 449]
     $ show_sprites(("h 4",))
@@ -653,10 +655,10 @@ label ch9:
     # [BG stage hide]
     $ show_sprites(None)
     # [EVENT_CG event image=+268 → h_kiss_2] — колодец, CG
-    $ dissolve_fx("h_kiss_2", type="cg")
+    $ dissolve_fx("h_kiss_2", type="cg", new_music="t16")
     # [TRANS trans("crossfade", 1000)] — fade_fx
     # [BGM bgm play=+17 → t16]
-    $ play_bgm("t16", fadein=1.0)
+
     # サイト：え？  [voice 9316]
     $ show_sprites(None)
     voice "ch9_s_047"

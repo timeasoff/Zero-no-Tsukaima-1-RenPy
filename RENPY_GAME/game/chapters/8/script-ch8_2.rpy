@@ -15,9 +15,9 @@ label ch8_2_scene_417:
     # [SPRITE lay8 image=+787 level=140 dir=1C → h 2 (PROVISIONAL: block 786 pos1)]
     $ show_sprites(("h 2"))
     # [BGM bgm play=+16 → t15]
-    $ play_bgm("t15", fadein=1.0)
+
     # [BG stage image=+42 level=200 → room_bed_evening]
-    $ fade_fx("room_bed_evening")
+    $ fade_fx("room_bed_evening", new_music="t15")
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
     play sound sfx_0059
@@ -25,10 +25,10 @@ label ch8_2_scene_417:
     $ show_sprites(None)
     $ fade_fx(None)
     # [EVENT_CG event image=+267 level=80]
-    $ dissolve_fx("h_kiss", type="cg")
+    $ dissolve_fx("h_kiss", type="cg", new_music="t21")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+22 → t21]
-    $ play_bgm("t21", fadein=1.0)
+
     # アンリエッタ：ちゅっ。  [voice 892]
     $ show_sprites(None)
     voice "ch8_h_041"
@@ -72,9 +72,9 @@ label ch8_2_scene_418:
     # [SPRITE lay8 image=+787 level=140 dir=1C → h 2 (PROVISIONAL: block 786 pos1)]
     $ show_sprites(("h 2"))
     # [BGM bgm play=+16 → t15]
-    $ play_bgm("t15", fadein=1.0)
+
     # [BG stage image=+42 level=200 → room_bed_evening]
-    $ fade_fx("room_bed_evening")
+    $ fade_fx("room_bed_evening", new_music="t15")
     # [SPRITE lay8 hide]
     $ show_sprites(None)
     # [SPRITE lay8 image=+786 level=160 dir=1C → h 2]
@@ -92,9 +92,9 @@ label ch8_2_scene_419:
     $ show_sprites(("s 3", "h 2 shy"))
     # [SPRITE lay5 image=+427 level=160 dir=2A → s 3]
     # [BGM bgm play=+22 → t21]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG stage image=+42 level=200 → room_bed_evening]
-    $ fade_fx("room_bed_evening")
+    $ fade_fx("room_bed_evening", new_music="t21")
     # ルイズ：サ～イ～ト～！！  [voice 7421]
     $ show_sprites(("h 3 shy", "s 3 angry"))
     voice "ch8_l_015"
@@ -126,10 +126,10 @@ label ch8_2_scene_419:
     $ show_sprites(None)
     $ fade_fx(None)
     # [EVENT_CG event image=+213 level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+30 → t29]
-    $ play_bgm("t29", fadein=1.0)
+
     # ルイズ：あんたってバカは、いくら言ってきかせても見境なしにふらふらと……！  [voice 7422]
     $ show_sprites(None)
     voice "ch8_l_016"
@@ -160,7 +160,7 @@ label ch8_2_scene_419:
     # [LAYER white image=+2 level=0]
     $ flash_fx("white")
     # [BGM bgm stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE lay1 hide] [SPRITE lay5 hide] [BG stage hide] [EVENT_CG event hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER white hide]
@@ -168,7 +168,7 @@ label ch8_2_scene_419:
 
     # ==== SCENE 420 ====
     # [BG stage image=+43 level=200 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20 → t19]
     $ play_bgm("t19", fadein=1.0)
@@ -409,10 +409,10 @@ label ch8_2_scene_419:
 
     # ==== SCENE 421 ====
     # [BG stage image=+43 level=200 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+28 → t27]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE lay1 image=+302 level=160 dir=1A → l 1]
     # ルイズ：そんなわけで、改めて皆に手伝ってほしいの。力を貸して、お願い。  [voice 7447]
     $ show_sprites(("l 1",))
@@ -641,9 +641,9 @@ label ch8_2_scene_419:
             $ show_sprites(("s 1", "h 2"))
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
-            $ play_bgm("t27", fadein=1.0)
+
             # [BG stage image=+43 level=200 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t27")
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # サイト：駄目ですよ、お姫さま。俺は許可できません。  [voice 13638]
             $ show_sprites(("s 1 angry", "h 2"))
@@ -673,9 +673,9 @@ label ch8_2_scene_419:
             $ show_sprites(("s 1", "h 2"))
             # [SPRITE lay5 image=+394 level=160 dir=1A → s 1]
             # [BGM bgm play=+28 → t27]
-            $ play_bgm("t27", fadein=1.0)
+
             # [BG stage image=+43 level=200 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t27")
             # [SPRITE lay5 image=+390 level=160 dir=1A → s 1]
             # サイト：分かりました。俺も手伝います。  [voice 13640]
             $ show_sprites(("s 1", "h 2"))

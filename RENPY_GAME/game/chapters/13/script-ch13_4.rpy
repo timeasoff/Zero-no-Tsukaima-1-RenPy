@@ -7,10 +7,10 @@ label ch13_4:
 label ch13_4_scene_1184:
 
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：あ～～、いいお天気……。  [voice 2838]
     $ show_sprites(("k 1 happy",))
@@ -295,9 +295,9 @@ label ch13_4_scene_1184:
 label ch13_4_scene_1185:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+250, level=80]
-    $ dissolve_fx("k_magic", type="cg")
+    $ dissolve_fx("k_magic", type="cg", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     hide]
@@ -371,9 +371,9 @@ label ch13_4_scene_1185:
 label ch13_4_scene_1186:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+250, level=80]
-    $ dissolve_fx("k_magic", type="cg")
+    $ dissolve_fx("k_magic", type="cg", new_music="t29")
     # サイト：（うわ、目を離すことができない。
     th "Wow, I can't look away. Is this what charm is…?{#ch13_s_158}"
 
@@ -450,9 +450,9 @@ label ch13_4_scene_1186:
 label ch13_4_scene_1187:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+250, level=80]
-    $ dissolve_fx("k_magic", type="cg")
+    $ dissolve_fx("k_magic", type="cg", new_music="t29")
     # サイト：……ん？
     voice "ch13_s_163"
     s "…Hm? What's with this pressure!?{#ch13_s_163}"
@@ -512,9 +512,9 @@ label ch13_4_scene_1188:
     # [SPRITE   lay7     image=+988, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t29")
     # [SPRITE   lay7     image=+955, level=160, dir=1A]
     # ハルナ：キュルケさん、別な場所で遊びません？
     $ show_sprites(("ha 1 angry", "s 3 sad"))

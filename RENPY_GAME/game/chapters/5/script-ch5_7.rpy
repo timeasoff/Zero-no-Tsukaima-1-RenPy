@@ -120,8 +120,8 @@ label ch5_7_r1_louise:
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
     $ show_sprites(())
     $ fade_fx("black")
-    $ fade_fx("l_dress", type="cg")
-    $ play_bgm("t22", fadein=1.0)
+    $ fade_fx("l_dress", type="cg", new_music="t22")
+
     voice "ch5.7_s_002"
     s "We can buy a little time here."
     voice "ch5.7_l_003"
@@ -248,8 +248,8 @@ label ch5_7_r1_rejoin:
     $ show_sprites(("l 6"))
     $ show_sprites(())
     $ fade_fx("black")
-    stop music fadeout 1.0
-    $ fade_fx("black")
+
+    $ fade_fx("black", stop_music=True)
     jump ch5_10
 label ch5_7_r4_siesta:
     $ fade_fx("theatre_inside")  # BG +54
@@ -296,8 +296,8 @@ label ch5_7_r4_siesta:
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#dupmerge_0001}"
     $ show_sprites(())
     $ fade_fx("black")
-    $ fade_fx("si_dress", type="cg")
-    $ play_bgm("t22", fadein=1.0)
+    $ fade_fx("si_dress", type="cg", new_music="t22")
+
     voice "ch5.7_s_024"
     s "We can buy a little time here."
     voice "ch5.7_si_005"
@@ -429,6 +429,6 @@ label ch5_7_r4_rejoin:
     $ show_sprites(())
     $ show_sprites(())
     $ fade_fx("black")
-    stop music fadeout 1.0
-    $ fade_fx("black")
+
+    $ fade_fx("black", stop_music=True)
     jump ch5_10

@@ -9,9 +9,9 @@ label ch12_2_scene_525:
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t17")
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：どこかの幸せな童話のように、
     $ show_sprites(("ak 1", "s 2 sad"))
@@ -135,10 +135,10 @@ label ch12_2_scene_526:
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # ルイズ：自分の危険もかえりみず、
     $ show_sprites(None)
     voice "ch12_l_033"
@@ -333,10 +333,10 @@ label ch12_2_scene_526:
 label ch12_2_scene_527:
 
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：よ、よくも……。  [voice 225]
     $ show_sprites(("ak 1 angry",))
@@ -562,9 +562,9 @@ label ch12_2_scene_528:
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("cafe_entrance")
+    $ fade_fx("cafe_entrance", new_music="t24")
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
     # サイト：よし、ルイズに……、ご主人様に任せたぜ！  [voice 13351]
     $ show_sprites(("l 1", "s 1 angry"))
@@ -585,9 +585,9 @@ label ch12_2_scene_529:
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("cafe_entrance")
+    $ fade_fx("cafe_entrance", new_music="t24")
     # [SPRITE   lay5     image=+396, level=155, dir=1A]
     # サイト：（……でも、ルイズだしなあ？）
     $ show_sprites(("l 1", "s 1 sad"))
@@ -619,9 +619,9 @@ label ch12_2_scene_530:
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("cafe_entrance")
+    $ fade_fx("cafe_entrance", new_music="t24")
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
     # サイト：分かったよ！
     $ show_sprites(("l 1", "s 1 angry"))
@@ -642,9 +642,9 @@ label ch12_2_scene_531:
     # [SPRITE   lay1     image=+304, level=154, dir=1A]
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("cafe_entrance")
+    $ fade_fx("cafe_entrance", new_music="t24")
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # サイト：それで、魔法はどこで仕掛けるんだ？
     $ show_sprites(("l 1 happy", "s 3 sad"))
@@ -675,10 +675,10 @@ label ch12_2_scene_531:
 label ch12_2_scene_532:
 
     # [BG       stage    image=+47, level=200]
-    $ fade_fx("cafe_entrance")
+    $ fade_fx("cafe_entrance", new_music="t25")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ハァハァハァハァハァ……。  [voice 229]
     $ show_sprites(("ak 1 sad",))
@@ -827,10 +827,10 @@ label ch12_2_scene_532:
 label ch12_2_scene_533:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # ルイズ：今回の魔法のためには、
@@ -914,10 +914,10 @@ label ch12_2_scene_533:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    hide]
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg")
+    $ dissolve_fx("cat_ak", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
     $ play_bgm("t17", fadein=1.0)
@@ -943,9 +943,9 @@ label ch12_2_scene_533:
 label ch12_2_scene_534:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg")
+    $ dissolve_fx("cat_ak", type="cg", new_music="t17")
     # サイト：春奈っ！  [voice 13358]
     voice "ch12_s_062"
     s "Haruna!{#ch12_s_062}"

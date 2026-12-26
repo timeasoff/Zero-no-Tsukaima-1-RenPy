@@ -25,10 +25,10 @@ label ch21_1_scene_771:
     th "Since we got no real results and still don't know who the bomber is, everyone's on edge.{#ch21_s_003}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    $ fade_fx("white", stop_music=True)
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -43,10 +43,10 @@ label ch21_1_scene_771:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：やっぱり、納得いかないわっ！
     $ show_sprites(("l 1 angry",))
@@ -126,9 +126,9 @@ label ch21_1_scene_771:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay6     hide, reset]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx("white", stop_music=True)
     # サイト：うわー！  [voice 12000]
     $ show_sprites(None)
     voice "ch21_s_005"
@@ -137,11 +137,11 @@ label ch21_1_scene_771:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("dining_hall")
+    $ fade_fx("dining_hall", new_music="t18")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # サイト：（まったく、ルイズもキュルケも……。
     $ show_sprites(("s 1 sad",))
     th "Honestly, both Louise and Kirche… Fighting won't get us anywhere, will it?{#ch21_s_006}"
@@ -536,9 +536,9 @@ label ch21_1_scene_772:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("dining_hall")
+    $ fade_fx("dining_hall", new_music="t29")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：キュルケんとこのメイドになるってのはどう？  [voice 12018]
     $ show_sprites(("l 3 angry", "s 1"))
@@ -584,9 +584,9 @@ label ch21_1_scene_773:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("dining_hall")
+    $ fade_fx("dining_hall", new_music="t29")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：タバサんとこのメイドになるってのはどう？  [voice 12021]
     $ show_sprites(("l 3 angry", "s 1"))
@@ -642,9 +642,9 @@ label ch21_1_scene_774:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("dining_hall")
+    $ fade_fx("dining_hall", new_music="t29")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ギーシュんとこのメイドになるってのはどう？  [voice 12024]
     $ show_sprites(("l 3 angry", "s 1"))
@@ -691,9 +691,9 @@ label ch21_1_scene_775:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("dining_hall")
+    $ fade_fx("dining_hall", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
@@ -849,9 +849,9 @@ label ch21_1_scene_776:
     # [SPRITE   lay2     hide]
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room_empty", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0057
     # [BGM      bgm      play=+32]
@@ -1013,9 +1013,9 @@ label ch21_1_scene_777:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room", new_music="t31")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：シエスタが来る前は俺が洗濯してたわけで……。
     $ show_sprites(("l 1 sad", "s 1 sad"))
@@ -1043,9 +1043,9 @@ label ch21_1_scene_778:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room", new_music="t31")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：もしかして、ルイズって意外と洗濯好き？  [voice 12036]
     $ show_sprites(("l 1 sad", "s 1"))
@@ -1097,9 +1097,9 @@ label ch21_1_scene_779:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room", new_music="t31")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：シエスタが元の仕事に戻ったら、
     $ show_sprites(("l 1 sad", "s 3"))

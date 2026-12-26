@@ -9,9 +9,9 @@ label ch26_2_scene_944:
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t24")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+303, level=135, dir=1A]
@@ -68,10 +68,10 @@ label ch26_2_scene_944:
 label ch26_2_scene_945:
 
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay15    image=+1114, level=159, dir=1A]
     # [SPRITE   lay1     level=154]
@@ -220,10 +220,10 @@ label ch26_2_scene_945:
 label ch26_2_scene_946:
 
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # サイト：（それからしばらくして、
     th "A while later, the princess looked quite tired after ending the meeting.{#ch26_s_062}"
 
@@ -348,9 +348,9 @@ label ch26_2_scene_947:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：元気出してくださいよ、お姫さま。  [voice 12576]
@@ -377,9 +377,9 @@ label ch26_2_scene_948:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：なってしまったものはしょうがないですよ。
@@ -424,9 +424,9 @@ label ch26_2_scene_949:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：お姫さまは、これからどうなるのか
@@ -474,9 +474,9 @@ label ch26_2_scene_950:
     # [SPRITE   lay8     image=+766, level=160, dir=1A]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay1     x=144, y=416]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -559,10 +559,10 @@ label ch26_2_scene_950:
 label ch26_2_scene_951:
 
     # [BG       stage    image=+42, level=200]
-    $ fade_fx("room_bed_evening")
+    $ fade_fx("room_bed_evening", new_music="t19")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # ルイズ：都の状況は分かったものの、
@@ -736,9 +736,9 @@ label ch26_2_scene_951:
 
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -821,9 +821,9 @@ label ch26_2_scene_952:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t27")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：そうだよな。
     $ show_sprites(("s 2", "k 4"))
@@ -853,9 +853,9 @@ label ch26_2_scene_953:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t27")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：でも、話をしてくれるくらいは……。  [voice 12595]
     $ show_sprites(("s 2 sad", "k 4"))
@@ -887,9 +887,9 @@ label ch26_2_scene_954:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t27")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：それを今言っても始まらないって。  [voice 12596]
     $ show_sprites(("s 2", "k 4"))

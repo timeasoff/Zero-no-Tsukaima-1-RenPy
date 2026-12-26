@@ -106,9 +106,9 @@ label ch26_1_scene_934:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
     $ play_bgm("t25", fadein=1.0)
@@ -267,9 +267,9 @@ label ch26_1_scene_935:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：タバサ。
     $ show_sprites(("k 1 shy", "s 1"))
@@ -303,9 +303,9 @@ label ch26_1_scene_936:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ルイズ、落ち着けよ。
     $ show_sprites(("k 1 shy", "s 1 angry"))
@@ -363,9 +363,9 @@ label ch26_1_scene_937:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：はっきり言うけど、どっちも悪いっ！  [voice 12537]
     $ show_sprites(("k 1 shy", "s 1 angry"))
@@ -420,9 +420,9 @@ label ch26_1_scene_938:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なあ、タバサ。
     $ show_sprites(("t 1", "s 3 sad"))
@@ -451,10 +451,10 @@ label ch26_1_scene_938:
 label ch26_1_scene_939:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うーん、どうしたもんかなぁ……。  [voice 12543]
     $ show_sprites(("s 3 sad",))
@@ -841,10 +841,10 @@ label ch26_1_scene_939:
 label ch26_1_scene_940:
 
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：ふーっ、ようやく城に着いたぜ。  [voice 12557]
     $ show_sprites(("s 4",))
@@ -942,9 +942,9 @@ label ch26_1_scene_941:
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t24")
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：ルイズ、こいつら、やっちゃっていい？  [voice 12562]
@@ -983,9 +983,9 @@ label ch26_1_scene_942:
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t24")
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：ルイズ、任せた！  [voice 12565]
@@ -1026,9 +1026,9 @@ label ch26_1_scene_943:
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t24")
     # [SPRITE   lay15    hide]
     # [SPRITE   lay5     image=+403, level=156, dir=1B]
     # サイト：へへへ、まあまあ兵士さん、

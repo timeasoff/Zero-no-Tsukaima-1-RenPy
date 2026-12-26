@@ -218,9 +218,9 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             # [BGM play=+5 → t4] — музыка раньше фона
-            $ play_bgm("t4", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t4")
             # [lay5 +423 → s 3]
             $ show_sprites(("l 1 angry", "s 3"))
             voice "ch7_s_006"
@@ -262,9 +262,9 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             # [BGM play=+5 → t4] — музыка раньше фона
-            $ play_bgm("t4", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t4")
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch7_s_008"
@@ -306,9 +306,9 @@ label ch7:
             # [lay1 +306 → l 1 angry]
             $ show_sprites(("l 1 angry", "s 1"))
             # [BGM play=+5 → t4] — музыка раньше фона
-            $ play_bgm("t4", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t4")
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch7_s_011"
@@ -345,9 +345,9 @@ label ch7:
     # [lay6 +676 → k 1]
     $ show_sprites(("l 1 angry", "k 1"))
     # [BGM play=+5 → t4] — музыка раньше фона
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG +41 → room_bed]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t4")
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch7_k_010"
     k "Louise had Louise's role, and I had mine. So please don't take it out on Her Majesty.{#ch7_k_010}"
@@ -663,9 +663,9 @@ label ch7:
             # [lay1 +302 → l 1]
             $ show_sprites(("l 1", "h 3"))
             # [BGM play=+19 → t18] — музыка раньше фона
-            $ play_bgm("t18", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t18")
             # [lay1 hide]
             $ show_sprites(("h 3"))
             # [lay8 hide]
@@ -705,9 +705,9 @@ label ch7:
             # [lay1 +302 → l 1]
             $ show_sprites(("l 1", "h 3"))
             # [BGM play=+19 → t18] — музыка раньше фона
-            $ play_bgm("t18", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t18")
             # [lay1 hide]
             $ show_sprites(("h 3"))
             # [lay8 hide]
@@ -753,9 +753,9 @@ label ch7:
             # [lay1 +302 → l 1]
             $ show_sprites(("l 1", "h 3"))
             # [BGM play=+19 → t18] — музыка раньше фона
-            $ play_bgm("t18", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t18")
             # [lay1 hide]
             $ show_sprites(("h 3"))
             # [lay8 hide]
@@ -804,9 +804,9 @@ label ch7:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry", "s 3 sad"))
     # [BGM play=+19 → t18] — музыка раньше фона
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG +41 → room_bed]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch7_l_030"
@@ -949,7 +949,7 @@ label ch7:
     # [BACK       back()] — не портируется
     # [EVENT_CG hide] — гаснет (без перехода)
     # [MSGON      msgon()] — не портируется
-    $ show_sprites(None)
+    $ dissolve_fx("h_w_2", type="cg", new_music="t27")
     voice "ch7_h_019"
     h "Huh…?{#ch7_h_019}"
     # JA[831]: え……？
@@ -1031,9 +1031,9 @@ label ch7:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad", "w 1 angry"))
             # [BGM play=+28 → t27] — музыка раньше фона
-            $ play_bgm("t27", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t27")
             # [lay5 +440 → s 4 sad]
             $ show_sprites(("w 1 angry", "s 4 sad"))
             voice "ch7_s_031"
@@ -1066,9 +1066,9 @@ label ch7:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad", "w 1 angry"))
             # [BGM play=+28 → t27] — музыка раньше фона
-            $ play_bgm("t27", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t27")
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("w 1 angry", "s 2 angry"))
             voice "ch7_s_032"
@@ -1094,9 +1094,9 @@ label ch7:
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("s 2 sad", "w 1 angry"))
             # [BGM play=+28 → t27] — музыка раньше фона
-            $ play_bgm("t27", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t27")
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("w 1 angry", "s 2 angry"))
             voice "ch7_s_033"

@@ -176,9 +176,9 @@ label ch14_3_scene_599:
 label ch14_3_scene_600:
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t27")
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # → next scene 1489
@@ -187,9 +187,9 @@ label ch14_3_scene_600:
 label ch14_3_scene_601:
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t27")
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # → next scene 1490
@@ -198,9 +198,9 @@ label ch14_3_scene_601:
 label ch14_3_scene_602:
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t27")
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # → next scene 1491
@@ -209,9 +209,9 @@ label ch14_3_scene_602:
 label ch14_3_scene_603:
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t27")
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # → next scene 1492
@@ -220,10 +220,10 @@ label ch14_3_scene_603:
 label ch14_3_scene_604:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：くそっ、キュルケ、
     $ show_sprites(("s 2 angry",))
@@ -392,12 +392,12 @@ label ch14_3_scene_604:
     s "Huh?{#ch14_s_097}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("k_cute", type="cg")
+    $ dissolve_fx("k_cute", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
@@ -530,9 +530,9 @@ label ch14_3_scene_605:
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t29")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：キ、キュルケは俺の妹だったらしい……。  [voice 12987]
     $ show_sprites(("si 1 sad", "s 2 sad"))
@@ -562,9 +562,9 @@ label ch14_3_scene_606:
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t29")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：な、なにかの間違いだ！
     $ show_sprites(("si 1 sad", "s 2 angry"))
@@ -614,9 +614,9 @@ label ch14_3_scene_607:
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t29")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：みんなの聞き間違いだよ。  [voice 12991]
     $ show_sprites(("si 1 sad", "s 2 sad"))
@@ -664,9 +664,9 @@ label ch14_3_scene_608:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t29")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：ま、待てルイズ。
     $ show_sprites(("l 1 angry", "s 2 sad"))
@@ -768,10 +768,10 @@ label ch14_3_scene_608:
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
@@ -790,9 +790,9 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay5     x=224, y=0]
@@ -810,9 +810,9 @@ label ch14_3_scene_608:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay5     x=224, y=0]
@@ -826,9 +826,9 @@ label ch14_3_scene_608:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
@@ -844,9 +844,9 @@ label ch14_3_scene_608:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay5     x=464, y=416]
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -883,10 +883,10 @@ label ch14_3_scene_608:
     jump ch14_4
 
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [LAYER    lay0     hide]
@@ -900,9 +900,9 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -923,9 +923,9 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -946,9 +946,9 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -969,18 +969,18 @@ label ch14_3_scene_608:
     jump ch14_4
 
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", new_music="t28")
     pause(2.0)
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # [SPRITE   lay7     x=224, y=0]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -998,7 +998,7 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    image=+254, level=80]
-    $ dissolve_fx("k_knee", type="cg")
+    $ dissolve_fx("k_knee", type="cg", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     hide]
@@ -1021,11 +1021,11 @@ label ch14_3_scene_608:
     #pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("k_cute", type="cg")
+    $ dissolve_fx("k_cute", type="cg", new_music="t13")
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -1038,9 +1038,9 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay6     hide, reset]
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("k_cute_2", type="cg")
+    $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+253, level=80]
     $ dissolve_fx("k_cute_2", type="cg")
     # [EVENT_CG event    image=+252, level=80]
@@ -1049,18 +1049,18 @@ label ch14_3_scene_608:
     jump ch14_4
 
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("k_cute_2", type="cg")
+    $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # [EVENT_CG event    image=+252, level=80]
     $ dissolve_fx("k_cute", type="cg")
     # → next scene 1193
     jump ch14_4
 
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("k_cute_2", type="cg")
+    $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # [EVENT_CG event    image=+252, level=80]
     $ dissolve_fx("k_cute", type="cg")
     # [BG       stage    vibrate=14]
@@ -1077,9 +1077,9 @@ label ch14_3_scene_608:
     jump ch14_4
 
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("k_cute", type="cg")
+    $ dissolve_fx("k_cute", type="cg", new_music="t13")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -1116,10 +1116,10 @@ label ch14_3_scene_608:
     jump ch14_4
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("royal_hallway_night")
+    $ fade_fx("royal_hallway_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -1129,12 +1129,12 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     $ play_bgm("t7", fadein=1.0)
@@ -1153,12 +1153,12 @@ label ch14_3_scene_608:
     # stop перенесён перед play: иначе sfx_0037 заглушался до проигрывания
     # (двойной stop из источника сохранён как комментарий)
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     $ play_bgm("t7", fadein=1.0)
@@ -1171,12 +1171,12 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
     $ play_bgm("t7", fadein=1.0)
@@ -1195,12 +1195,12 @@ label ch14_3_scene_608:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("royal_hallway_night")
+    $ fade_fx("royal_hallway_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -1219,12 +1219,12 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -1244,12 +1244,12 @@ label ch14_3_scene_608:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -1272,12 +1272,12 @@ label ch14_3_scene_608:
     # [SPRITE   lay7     image=+966, level=160, dir=1B]
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)

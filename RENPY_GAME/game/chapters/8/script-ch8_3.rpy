@@ -10,14 +10,15 @@ label ch8_3:
     # [SPRITE   lay8     image=+775, level=160, dir=1B]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [BGM      bgm      play=+28 → t27]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+43, level=200 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t27")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    pause(1.0)
     # [SPRITE   lay8     hide] [SPRITE   lay5     hide] [BG stage hide]
     $ show_sprites(None)
-    $ fade_fx(None)
+
     # [SPRITE   lay5     image=+426, level=140, dir=2A]
     $ show_sprites(("s 3",))
     # [SPRITE   lay8     image=+794, level=160, dir=1C → h 2 shy]
@@ -34,7 +35,7 @@ label ch8_3:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # [BGM      bgm      play=+28 → t27]
-    $ show_sprites(("s 3", "l 1", "s 2"))
+
     $ play_bgm("t27", fadein=1.0)
     # シエスタ：サイトさんが、サイトさんが……。  [voice 15176]
     $ show_sprites(("l 1", "si 4 sad"))
@@ -56,18 +57,25 @@ label ch8_3:
     # [SPRITE   lay1     hide] [SPRITE   lay5     hide] [BG stage hide]
     # [EVENT_CG event    hide]
     $ show_sprites(None)
-    $ fade_fx(None)
+    $ fade_fx("sky_night", type="cg")
     # [BG       stage    image=+90, level=200]
     # [TRANS trans("crossfade", 1000)]
     # null：………。
     # ……。
     # …。
     play sound sfx_0062
+    $ shake_fx(duration=0.8)
     # [SPRITE   lay1     hide] [SPRITE   lay5     hide] [SPRITE   lay3 vibrate=14]
     # ...  [VIBRATE vibrate(2)]
     # [BG       stage    reset]
     # ... reset commands
     play sound sfx_0061
+    $ shake_fx(duration=0.8)
+    play sound sfx_0062
+    $ shake_fx(duration=0.8)
+    play sound sfx_0061
+    $ shake_fx(duration=0.8)
+    $ fade_fx("room_bed_night")
     # ... reset commands
     # [BG       stage    image=+43, level=200]
     # [TRANS trans("crossfade", 1000)]
@@ -109,9 +117,9 @@ label ch8_3_425:
     # [SPRITE   lay8     image=+775, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+28 → t27]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+43, level=200 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t27")
     # サイト：軍の人達に合流するつもりですか？  [voice 13644]
     $ show_sprites(("s 1", "h 2"))
     voice "ch8_s_085"
@@ -185,6 +193,10 @@ label ch8_3_425:
     k "No way!? {#ch8_k_011}"
     # JA[3868]: キュルケ：まさか！？
     # 敵ＥＡ：見つけたぞ。  [voice 1386]
+    stop music fadeout 1.0
+    pause(1.0)
+    play sound sfx_0057
+    $ play_bgm("t17", fadein=1.0, restart=True)
     $ show_sprites(("mage", "mage"))
     voice "ch8_e_001"
     enemy "I found them. {#ch8_e_001}"
@@ -225,6 +237,7 @@ label ch8_3_425:
     t "All detained. Can't let you retreat. {#ch8_t_003}"
     # JA[15813]: タバサ：全員拘束。 / 帰しちゃ駄目。
     # サイト：さあっ、いくぜえっ！  [voice 13648]
+    play sound sfx_0065
     $ show_sprites(("s 7 angry",))
     voice "ch8_s_089"
     s "Alright, let's do this! {#ch8_s_089}"
@@ -235,7 +248,8 @@ label ch8_3_425:
     # [BG       stage    image=+43, level=200 → room_bed_night]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
-    $ play_bgm("t24", fadein=1.0)
+    $ fade_fx("black", stop_music=True)
+    $ fade_fx("room_bed_night", new_music="t24")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：みんな、無事か！  [voice 13649]
     $ show_sprites(("s 1 angry",))
@@ -282,6 +296,14 @@ label ch8_3_425:
     s "Yeah… {#ch8_s_092}"
     # JA[13651]: サイト：ああ……。
     # ルイズ：では、二手に分かれましょう。 / わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。  [voice 7465]
+    $ fade_fx("sky_night", type="cg", stop_music=True)
+    pause(2.0)
+    $ flash_fx("white", duration=1.0)
+    $ fade_fx("sky", type="cg")
+    pause(0.5)
+    $ fade_fx("town_square_ruined")
+    pause(1.2)
+    $ play_bgm("t27", fadein=1.0)
     $ show_sprites(("l 3",))
     voice "ch8_l_059"
     l "Then let's split up. I'll go with the Princess, Saito, and Kirche to the palace. {#ch8_l_059}"
@@ -314,14 +336,14 @@ label ch8_3_425:
     # → next scene 427
 
     # ==== SCENE 427 ====
-    # [BG       stage    image=+43, level=200 → room_bed_night]
-    # [TRANS trans("crossfade", 1000)]
-    # [BGM      bgm      play=+25 → t24]
-    $ play_bgm("t24", fadein=1.0)
+    # [BG stage image=+62: royal_hallway]
+
+
+    $ fade_fx("black", stop_music=True)
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]  # 味方Ａ (ally A)
     # [SPRITE   lay17    image=+1114, level=160, dir=1A]  # 味方Ａ
     # [BGM play=+5 → t4]
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("royal_hallway", new_music="t4")
     # 味方Ａ：陥下！ご無事で！  [voice 4278]
     $ show_sprites(("soldier 1", "soldier 1"))
     voice "ch8_a_001"
@@ -444,6 +466,7 @@ label ch8_3_425:
     # [BG       stage    hide]
     # [SPRITE   lay5     image=+403, level=156, dir=1B]
     # サイト：とっ、到着～！  [voice 13656]
+    $ fade_fx("tower")
     $ show_sprites(("s 2 sad",))
     voice "ch8_s_096"
     s "Here we come! {#ch8_s_096}"
@@ -467,7 +490,7 @@ label ch8_3_425:
     # [BGM      bgm      stop=1000]
     # [EVENT_CG event    image=+139, level=80]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    $ dissolve_fx("cat_ak", type="cg", hide=True, new_music="t17", restart_music=True)
     # ウェザリー：そうはいかない。  [voice 16166]
     $ show_sprites(None)
     voice "ch8_w_001"
@@ -550,6 +573,7 @@ label ch8_3_425:
     h "That's enough. {#ch8_h_073}"
     # JA[924]: アンリエッタ：そこまでです！
     # アキナ：あ……っ。  [voice 260]
+    $ fade_fx("tower", new_music="t27", restart_music=True)
     $ show_sprites(("ak 1 sad",))
     voice "ch8_ak_003"
     ak "Ah…! {#ch8_ak_003}"
@@ -700,6 +724,7 @@ label ch8_3_425:
     s "I guess we really have to fight then. {#ch8_s_106}"
     # JA[13666]: サイト：やっぱり戦うしかないのか。
     # サイト：くっ、これで最後にするぞ、デルフ！  [voice 13667]
+    play sound sfx_0065
     $ show_sprites(("s 8 angry",))
     voice "ch8_s_107"
     s "No more games, Derflinger! This is it! {#ch8_s_107}"
@@ -714,7 +739,8 @@ label ch8_3_425:
     # [BG       stage    image=+71, level=200 → tower]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
-    $ play_bgm("t24", fadein=1.0)
+    $ fade_fx("black", stop_music=True)
+    $ fade_fx("tower", new_music="t24")
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]  # ウェザリー
     # ウェザリー：くはっ！  [voice 16187]
     $ show_sprites(("w 1 angry",))
@@ -778,15 +804,19 @@ label ch8_3_425:
     l "Yes. Leave it to me. {#ch8_l_067}"
     # JA[7473]: ルイズ：はい。 / お任せください。
     # ルイズ：出でよ、ここになきもの……ここにあるように。  [voice 7474]
-    $ show_sprites(None)
+    $ dissolve_fx("l_cast", type="cg", hide=True)
     voice "ch8_l_068"
     l "Come forth, you who are not here… as though you were here. {#ch8_l_068}"
     # JA[7474]: ルイズ：出でよ、ここになきもの……ここにあるように。
+    stop music fadeout 1.0
+    pause(1.0)
     # ルイズ：イリュージョン！！  [voice 7475]
     voice "ch8_l_069"
     l "Illusion!! {#ch8_l_069}"
     # JA[7475]: ルイズ：イリュージョン！！
     # [BGM play=+5 → t4]
+    $ flash_fx("l_cast_2", type="cg")
+    pause(0.5)
     $ play_bgm("t4", fadein=1.0)
     # アンリエッタ：ああ……！  [voice 941]
     voice "ch8_h_089"
@@ -825,6 +855,7 @@ label ch8_3_425:
     h "The troops who saw the enemy's confusion have launched their assault. With this, the battle is decided. {#ch8_h_091}"
     # JA[943]: アンリエッタ：敵の動揺を見た各部隊が、 / 突入を開始したようですね。 / これで、勝敗は決しました。
     # ルイズ：そう……良かった……。  [voice 7478]
+    $ fade_fx("tower")
     $ show_sprites(("l 1 sad",))
     voice "ch8_l_072"
     l "Yes… That's good… {#ch8_l_072}"
@@ -880,4 +911,6 @@ label ch8_3_425:
     h "But… I will not run away. I am… the queen of this country. {#ch8_h_096}"
     # JA[948]: アンリエッタ：でも……。 / わたくしはもう逃げようなんて思いません。 / わたくしは……この国の女王なのですから。
     # → next scene 430 = начало главы 9 (script-ch9_1.rpy).
+    $ fade_fx("black", stop_music=True, music_fadeout=4.0)
+    pause(4.0)
     jump ch9

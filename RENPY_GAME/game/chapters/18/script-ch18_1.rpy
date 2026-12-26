@@ -12,10 +12,10 @@ label ch18_1_scene_696:
 
     # [TITLE title("貴族の意地")]
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("forest")
+    $ fade_fx("forest", new_music="t2")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+3]
-    $ play_bgm("t2", fadein=1.0)
+
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：どうやら包囲網を抜けることができたようです。
     $ show_sprites(("soldier 1",))
@@ -48,10 +48,10 @@ label ch18_1_scene_696:
     soldier "Yes, then…{#ch18_soldier_010}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay15    hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    $ fade_fx("white", stop_music=True)
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -66,10 +66,10 @@ label ch18_1_scene_696:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [EVENT_CG event    image=+148, level=80]
-    $ dissolve_fx("l_s_forest", type="cg")
+    $ dissolve_fx("l_s_forest", type="cg", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # サイト：あの兵士さん、帰り大丈夫かなぁ。  [voice 11771]
     $ show_sprites(None)
     voice "ch18_s_084"
@@ -176,18 +176,18 @@ label ch18_1_scene_696:
     l "It's Sylphid! Tabitha's familiar!{#ch18_l_072}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    $ fade_fx("white", stop_music=True)
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("forest")
+    $ fade_fx("forest", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [LAYER    lay0     image=+588, level=154, dir=1A]
     # タバサ：見つけた。  [voice 15585]
     $ show_sprites(("t 1",))
@@ -237,9 +237,9 @@ label ch18_1_scene_697:
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("forest")
+    $ fade_fx("forest", new_music="t4")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # サイト：な……春奈が？
@@ -266,9 +266,9 @@ label ch18_1_scene_698:
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("forest")
+    $ fade_fx("forest", new_music="t4")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # サイト：そ、それは本当に春奈なのか？
@@ -291,9 +291,9 @@ label ch18_1_scene_699:
     # [LAYER    lay0     image=+594, level=154, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("forest")
+    $ fade_fx("forest", new_music="t4")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=156, dir=2A]
     # サイト：急にどうしちゃったんだ、春奈……。  [voice 11785]
@@ -320,9 +320,9 @@ label ch18_1_scene_700:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+85, level=200]
-    $ fade_fx("forest")
+    $ fade_fx("forest", new_music="t4")
     # [SPRITE   lay5     image=+396, level=156, dir=1A]
     # サイト：とにかく事情を説明してくれ。
     $ show_sprites(("l 1 angry", "s 1 sad"))
@@ -386,10 +386,10 @@ label ch18_1_scene_701:
     $ fade_fx("yard_ruined")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("yard_ruined")
+    $ fade_fx("yard_ruined", new_music="t17")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # ルイズ：これは、どういうこと？  [voice 6340]
@@ -736,9 +736,9 @@ label ch18_1_scene_702:
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("yard_ruined")
+    $ fade_fx("yard_ruined", new_music="t17")
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：こうなりゃやってやる！
     $ show_sprites(("l 3 angry", "s 1 angry"))
@@ -777,9 +777,9 @@ label ch18_1_scene_703:
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("yard_ruined")
+    $ fade_fx("yard_ruined", new_music="t17")
     # [SPRITE   lay5     image=+396, level=150, dir=1A]
     # サイト：ど、どうすればいいんだ！  [voice 11805]
     $ show_sprites(("l 3 angry", "s 1 sad"))
@@ -815,9 +815,9 @@ label ch18_1_scene_704:
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("yard_ruined")
+    $ fade_fx("yard_ruined", new_music="t17")
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：断る。
     $ show_sprites(("l 3 angry", "s 1 angry"))
@@ -846,9 +846,9 @@ label ch18_1_scene_705:
     # [SPRITE   lay19    image=+940, level=150, dir=1A]
     # [SPRITE   lay5     image=+429, level=149, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+75, level=200]
-    $ fade_fx("yard_ruined")
+    $ fade_fx("yard_ruined", new_music="t17")
     # [SPRITE   lay19    image=+944, level=149, dir=1A]
     # [SPRITE   lay1     level=156]
     # [SPRITE   lay19    level=149]

@@ -18,10 +18,10 @@ label ch14_4_scene_609:
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：催眠暗示による幼児退行だって？  [voice 12997]
     $ show_sprites(("s 1 angry",))
@@ -109,9 +109,9 @@ label ch14_4_scene_610:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ルイズ、ここはもう手を……。  [voice 13001]
@@ -180,9 +180,9 @@ label ch14_4_scene_611:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：確かにこれは脅しだ。
@@ -224,9 +224,9 @@ label ch14_4_scene_612:
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：（しかし、『おにいちゃん』って慕ってくれる
@@ -278,9 +278,9 @@ label ch14_4_scene_613:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [SPRITE   lay5     x=464, y=416]
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -389,10 +389,10 @@ label ch14_4_scene_613:
 label ch14_4_scene_614:
 
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # タバサ：……。
@@ -459,9 +459,9 @@ label ch14_4_scene_615:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -499,9 +499,9 @@ label ch14_4_scene_616:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -543,9 +543,9 @@ label ch14_4_scene_617:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t28")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -594,16 +594,16 @@ label ch14_4_scene_617:
 label ch14_4_scene_618:
 
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", new_music="t28")
     pause(2.0)
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     $ play_bgm("t18", fadein=1.0)
@@ -742,10 +742,10 @@ label ch14_4_scene_618:
 label ch14_4_scene_1489:
 
     # [BG       stage    image=+64, level=200]
-    $ fade_fx("royal_hallway_night")
+    $ fade_fx("royal_hallway_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # シエスタ：あ、サイトさん！  [voice 14470]
@@ -814,10 +814,10 @@ label ch14_4_scene_1489:
 label ch14_4_scene_1490:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     play sound sfx_0037
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：タバサ！
@@ -886,10 +886,10 @@ label ch14_4_scene_1490:
 label ch14_4_scene_1491:
 
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（この裏路地から分かれたはずだけど、
     $ show_sprites(("s 2 sad",))
@@ -987,10 +987,10 @@ label ch14_4_scene_1491:
 label ch14_4_scene_1492:
 
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：（ここにはキュルケはいないみたいだな）
     $ show_sprites(("s 4 sad",))
@@ -1107,9 +1107,9 @@ label ch14_4_scene_1189:
 label ch14_4_scene_1190:
 
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("k_cute_2", type="cg")
+    $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # サイト：だ、大歓迎……かな？  [voice 9083]
     voice "ch14_s_169"
     s "M-More than welcome… I think?{#ch14_s_169}"
@@ -1134,9 +1134,9 @@ label ch14_4_scene_1190:
 label ch14_4_scene_1191:
 
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("k_cute_2", type="cg")
+    $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # サイト：はぁ、仕方ないか。  [voice 9085]
     voice "ch14_s_171"
     s "Sigh. All right, then.{#ch14_s_171}"
@@ -1169,9 +1169,9 @@ label ch14_4_scene_1191:
 label ch14_4_scene_1192:
 
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("k_cute_2", type="cg")
+    $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # サイト：ダメ！
     voice "ch14_s_175"
     s "No! Absolutely not!{#ch14_s_175}"
@@ -1219,9 +1219,9 @@ label ch14_4_scene_1192:
 label ch14_4_scene_1193:
 
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("k_cute", type="cg")
+    $ dissolve_fx("k_cute", type="cg", new_music="t13")
     # サイト：（体は大人、頭は子供……って
     th "Body of an adult, mind of a child… What a handful…!{#ch14_s_179}"
 

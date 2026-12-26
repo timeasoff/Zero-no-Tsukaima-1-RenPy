@@ -46,9 +46,9 @@ label ch7_2:
     # [lay1 +339 → l 3 angry]
     $ show_sprites(("s 4 sad", "l 3 angry"))
     # [BGM play=+28 → t27] — музыка раньше фона (перезапуск после jump из части 1)
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t27")
     # [lay1 hide]
     # [lay5 hide]
     $ show_sprites(None)
@@ -210,9 +210,9 @@ label ch7_2:
             # [lay1 +302 → l 1]
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
-            $ play_bgm("t24", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t24")
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("l 1", "s 2 angry"))
             voice "ch7.2_s_006"
@@ -239,9 +239,9 @@ label ch7_2:
             # [lay1 +302 → l 1]
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
-            $ play_bgm("t24", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t24")
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("l 1", "s 2 angry"))
             voice "ch7.2_s_008"
@@ -276,9 +276,9 @@ label ch7_2:
             # [lay1 +302 → l 1]
             $ show_sprites(("s 2 sad", "l 1"))
             # [BGM play=+25 → t24] — музыка раньше фона
-            $ play_bgm("t24", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t24")
             # [lay5 +440 → s 4 sad]
             $ show_sprites(("l 1", "s 4 sad"))
             voice "ch7.2_s_010"
@@ -308,9 +308,9 @@ label ch7_2:
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("g 1 sad", "s 2 angry"))
     # [BGM play=+25 → t24] — музыка раньше фона
-    $ play_bgm("t24", fadein=1.0)
+
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t24")
     # [lay5 hide]
     # [lay4 hide]
     $ show_sprites(None)
@@ -420,11 +420,11 @@ label ch7_2:
     # [MSGOFF     msgoff()] — не портируется
     stop sound
     # [BGM stop] — стоп музыки
-    stop music fadeout 1.0
+
     # [lay4 hide]
     # [lay1 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
     # [WAIT       waitTime(1000, true)] — не портируется
     # [移動] → next(395)
 
@@ -527,9 +527,9 @@ label ch7_2:
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
-            $ play_bgm("t26", fadein=1.0)
+
             # [BG +52 → theatre_entrance_night]
-            $ fade_fx("theatre_entrance_night")
+            $ fade_fx("theatre_entrance_night", new_music="t26")
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("ak 1", "s 2 sad"))
             voice "ch7.2_s_019"
@@ -559,9 +559,9 @@ label ch7_2:
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
-            $ play_bgm("t26", fadein=1.0)
+
             # [BG +52 → theatre_entrance_night]
-            $ fade_fx("theatre_entrance_night")
+            $ fade_fx("theatre_entrance_night", new_music="t26")
             $ show_sprites(("ak 1", "s 2 angry"))
             voice "ch7.2_s_022"
             s "Why would you ever take those people's side?{#ch7.2_s_022}"
@@ -585,9 +585,9 @@ label ch7_2:
             # [lay5 +405 → s 2 angry]
             $ show_sprites(("s 2 angry"))
             # [BGM play=+27 → t26] — музыка раньше фона
-            $ play_bgm("t26", fadein=1.0)
+
             # [BG +52 → theatre_entrance_night]
-            $ fade_fx("theatre_entrance_night")
+            $ fade_fx("theatre_entrance_night", new_music="t26")
             # [lay5 +407 → s 2 sad]
             $ show_sprites(("ak 1", "s 2 sad"))
             voice "ch7.2_s_024"
@@ -614,9 +614,9 @@ label ch7_2:
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry"))
     # [BGM play=+27 → t26] — музыка раньше фона
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG +52 → theatre_entrance_night]
-    $ fade_fx("theatre_entrance_night")
+    $ fade_fx("theatre_entrance_night", new_music="t26")
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch7.2_ha_005"
@@ -787,13 +787,13 @@ label ch7_2:
     # [MSGOFF     msgoff()] — не портируется
     stop sound
     # [BGM stop] — стоп музыки
-    stop music fadeout 1.0
+
     # [lay20 hide]
     # [lay7 hide]
     # [lay5 hide]
     # [lay1 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
     # [WAIT       waitTime(1000, true)] — не портируется
     # [BATTLE battleInit battleInit((0x02000000 +52))] — система боя не реализована, вызов не переносится
     # [BATTLE battleAdd  battleAdd("サイト")] — система боя не реализована, вызов не переносится

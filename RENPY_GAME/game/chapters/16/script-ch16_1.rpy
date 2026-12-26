@@ -27,10 +27,10 @@ label ch16_1_scene_660:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：やっほ～～、ダーリン。  [voice 2665]
     $ show_sprites(("k 1 happy",))
@@ -132,20 +132,20 @@ label ch16_1_scene_660:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", stop_music=True)
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # null：………。 (no voice)
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night")
+    $ fade_fx("hallway_night", new_music="t12")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # キュルケ：（うふふ。
@@ -253,10 +253,10 @@ label ch16_1_scene_660:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("louise_room_night")
+    $ fade_fx("louise_room_night", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [SPRITE   lay1     image=+329, level=140, dir=1C]
     # ルイズ：き、きゃ～～っ！  [voice 4585]
     $ show_sprites(("l 4 angry",))
@@ -341,9 +341,9 @@ label ch16_1_scene_661:
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("louise_room_night")
+    $ fade_fx("louise_room_night", new_music="t29")
     # サイト：（か、神さま……。
     $ show_sprites(("l 4", "k 3 sad"))
     th "G-God… Have I done something wrong?{#ch16_s_010}"
@@ -382,9 +382,9 @@ label ch16_1_scene_662:
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("louise_room_night")
+    $ fade_fx("louise_room_night", new_music="t29")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
@@ -429,9 +429,9 @@ label ch16_1_scene_663:
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+12, level=200]
-    $ fade_fx("louise_room_night")
+    $ fade_fx("louise_room_night", new_music="t29")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
@@ -506,9 +506,9 @@ label ch16_1_scene_665:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("sky_evening", type="cg")
+    $ fade_fx("sky_evening", type="cg", new_music="t3")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9272]
     voice "ch16_s_017"
@@ -690,12 +690,12 @@ label ch16_1_scene_665:
     k "…This is the true way to use 'fire' magic.{#ch16_k_034}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+290, level=80]
-    $ dissolve_fx("s_k_fireworks", type="cg")
+    $ dissolve_fx("s_k_fireworks", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0063
     # [BGM      bgm      play=+22]
@@ -840,9 +840,9 @@ label ch16_1_scene_666:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t21")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（も、もちろん良かったんだけどね！
     $ show_sprites(("k 1", "s 1 sad"))
@@ -866,9 +866,9 @@ label ch16_1_scene_667:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t21")
     # サイト：（うれしいような寂しいような……。
     $ show_sprites(("k 1", "s 1 sad"))
     th "Happy and sad… Mixed feelings. And that imbalance was exquisite…{#ch16_s_036}"
@@ -887,9 +887,9 @@ label ch16_1_scene_668:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t21")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：……あっちのほうが良かったかも？  [voice 9289]
     $ show_sprites(("k 1", "s 3"))
@@ -922,9 +922,9 @@ label ch16_1_scene_669:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t21")
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：もう、ダーリンったら、
     $ show_sprites(("k 4 happy", "s 1 sad"))

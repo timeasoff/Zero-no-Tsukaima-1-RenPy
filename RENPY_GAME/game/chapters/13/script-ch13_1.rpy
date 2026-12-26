@@ -25,10 +25,10 @@ label ch13_1_scene_549:
     th "How long is this going to last…?{#ch13_s_003}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    $ fade_fx("white", stop_music=True)
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -43,10 +43,10 @@ label ch13_1_scene_549:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     play sound sfx_0057
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：お帰りなさいませ。
@@ -327,9 +327,9 @@ label ch13_1_scene_550:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：おいおい、俺の意見は聞かないのかよ。  [voice 12847]
@@ -360,9 +360,9 @@ label ch13_1_scene_551:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -395,9 +395,9 @@ label ch13_1_scene_552:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -430,9 +430,9 @@ label ch13_1_scene_553:
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # ルイズ：行くわよ、みんな！  [voice 6985]
     $ show_sprites(("l 3",))
     voice "ch13_l_019"
@@ -524,10 +524,10 @@ label ch13_1_scene_553:
 label ch13_1_scene_554:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t30")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（部屋は俺とキュルケだけになってしまった）
     $ show_sprites(("s 1 sad",))
@@ -548,9 +548,9 @@ label ch13_1_scene_555:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t30")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：キュルケ！
     $ show_sprites(("s 1 happy",))
@@ -585,9 +585,9 @@ label ch13_1_scene_556:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t30")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あせっても仕方がないし、
     $ show_sprites(("s 1",))
@@ -618,9 +618,9 @@ label ch13_1_scene_557:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t30")
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：作戦会議でもしようぜ。
     $ show_sprites(("s 1 happy",))
@@ -654,9 +654,9 @@ label ch13_1_scene_557:
 label ch13_1_scene_558:
 
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t30")
     # [EVENT_CG event    image=+249, level=80]
     $ dissolve_fx("k_lie", type="cg")
     # キュルケ：大丈夫、ダーリン。
@@ -812,9 +812,9 @@ label ch13_1_scene_560:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t19")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -851,9 +851,9 @@ label ch13_1_scene_561:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t19")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -889,9 +889,9 @@ label ch13_1_scene_562:
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t19")
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -922,9 +922,9 @@ label ch13_1_scene_563:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t19")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]

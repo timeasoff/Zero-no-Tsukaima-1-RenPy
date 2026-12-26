@@ -227,8 +227,8 @@ label siesta_hallway_ch3_3:
             s "Then I'll…"
 
             # [BGM stop=1000], пауза, [EVENT_CG +218] (crossfade), [BGM play=+30] → t29
-            stop music fadeout 1.0
-            $ dissolve_fx("si_bag_2", type="cg")
+
+            $ dissolve_fx("si_bag_2", type="cg", stop_music=True)
             $ play_bgm("t29")
 
             voice "ch3.3_si_005"

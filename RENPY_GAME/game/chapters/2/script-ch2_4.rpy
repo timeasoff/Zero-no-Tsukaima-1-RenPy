@@ -155,14 +155,17 @@ label ch2_4_room:
     s "Yeah. Well then, let's head back to the room."
 
     # дверь: Сайто возвращается в комнату (SE +57 → open_door, +56 → close_door)
-    stop music fadeout 1.0
+
     call open_door("left", "louise_room_night") from _call_open_door_8
-    $ play_bgm("t3", fadein=1.0)
+
     $ show_sprites("s 1")
 
     voice "ch2.4_s_010"
     s "I'm home."
 
+    stop music fadeout 1.0
+    pause(1.0)
+    $ play_bgm("t3", fadein=1.0, restart=True)
     $ show_sprites("l 1")
     voice "ch2.4_l_009"
     l "So you're back."

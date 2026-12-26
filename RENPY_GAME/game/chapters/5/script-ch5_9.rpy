@@ -13,8 +13,8 @@ label ch5_9:
 
 label ch5_9_r6_haruna:
     # ==== SCENE 1154 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t4")
+
     $ show_sprites(("w 1"))
     voice "ch5.9_w_001"
     w "Haruna!{#ch5_9_v15858}"
@@ -32,10 +32,12 @@ label ch5_9_r6_haruna:
     t "I am a little worried.{#ch5_9_v15360}"
     voice "ch5.9_w_003"
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15860}"
+    $ fade_fx("sky_night", type="cg", stop_music=True)
+    pause(2.0)
     th "……… …… …"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
     # [EVENT_CG event image=+147, level=80]
-    $ dissolve_fx("ha_dress", type="cg")
+    $ dissolve_fx("ha_dress", type="cg", new_music="t22")
     voice "ch5.9_s_001"
     s "We can buy a little time here."
     voice "ch5.9_ha_003"
@@ -86,11 +88,15 @@ label ch5_9_r6_haruna:
     ha "…{#ch5_9_v1692}"
     voice "ch5.9_s_016"
     s "Then let us go, Noelle. I will follow you wherever you go."
+    $ flash_fx("white")
+    $ fade_fx("theatre_inside_2")
     voice "ch5.9_t_002"
     t "And so the two of them threw themselves from the tower."
     voice "ch5.9_t_003"
     t "They say white flowers eventually bloomed where the two of them fell, side by side…"
+    stop music fadeout 1.0
     th "……… …… …"
+    $ fade_fx("theatre_inside", new_music="t18")
     voice "ch5.9_ha_011"
     ha "Th-that was incredible, Hiraga-kun! Your performance was so passionate.{#ch5_9_v1693}"
     voice "ch5.9_s_017"
@@ -109,8 +115,8 @@ label ch5_9_r6_haruna:
             jump ch5_9_r6_haruna_1157
 label ch5_9_r6_haruna_1155:
     # ==== SCENE 1155 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")
+
     $ show_sprites(("ha 6 shy",))
     voice "ch5.9_s_018"
     s "I really meant it…{#ch5_9_v8852}"
@@ -121,8 +127,8 @@ label ch5_9_r6_haruna_1155:
     jump ch5_9_r6_haruna_1158
 label ch5_9_r6_haruna_1156:
     # ==== SCENE 1156 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")
+
     voice "ch5.9_s_020"
     s "I-it was only a play! Of course!{#ch5_9_v8854}"
     voice "ch5.9_ha_014"
@@ -130,8 +136,8 @@ label ch5_9_r6_haruna_1156:
     jump ch5_9_r6_haruna_1158
 label ch5_9_r6_haruna_1157:
     # ==== SCENE 1157 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")
+
     $ show_sprites(("ha 6 shy",))
     voice "ch5.9_s_021"
     s "A-ahaha…"
@@ -151,8 +157,8 @@ label ch5_9_r6_haruna_1158:
     jump ch5_10
 label ch5_9_r5_henrietta:
     # ==== SCENE 1159 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t4")
+
     $ show_sprites(("w 1"))
     voice "ch5.9_w_005"
     w "I will ask Miss Rietta to take the role.{#ch5_9_v15862}"
@@ -177,10 +183,12 @@ label ch5_9_r5_henrietta:
     h "What is decided cannot be helped. Let us do our best in the roles we were given.{#ch5_9_v370}"
     voice "ch5.9_w_007"
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15864}"
+    $ fade_fx("sky_night", type="cg", stop_music=True)
+    pause(2.0)
     th "……… …… …"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
     # [EVENT_CG event image=+146, level=80]
-    $ dissolve_fx("h_dress", type="cg")
+    $ dissolve_fx("h_dress", type="cg", new_music="t22")
     voice "ch5.9_s_023"
     s "We can buy a little time here."
     voice "ch5.9_h_003"
@@ -232,11 +240,15 @@ label ch5_9_r5_henrietta:
     h "…{#ch5_9_v378}"
     voice "ch5.9_s_038"
     s "Then let us go, Noelle. I will follow you wherever you go."
+    $ flash_fx("white")
+    $ fade_fx("theatre_inside_2")
     voice "ch5.9_t_005"
     t "And so the two of them threw themselves from the tower."
     voice "ch5.9_t_006"
     t "They say white flowers eventually bloomed where the two of them fell, side by side…"
+    stop music fadeout 1.0
     th "……… …… …"
+    $ fade_fx("theatre_inside", new_music="t18")
     voice "ch5.9_h_011"
     h "…{#ch5_9_v379}"
     voice "ch5.9_s_039"
@@ -263,8 +275,8 @@ label ch5_9_r5_henrietta:
             jump ch5_9_r5_henrietta_1162
 label ch5_9_r5_henrietta_1160:
     # ==== SCENE 1160 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")
+
     $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_042"
     s "…Because I really meant it.{#ch5_9_v8876}"
@@ -275,8 +287,8 @@ label ch5_9_r5_henrietta_1160:
     jump ch5_9_r5_henrietta_1163
 label ch5_9_r5_henrietta_1161:
     # ==== SCENE 1161 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")
+
     $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_044"
     s "I am sorry… I got carried away by myself.{#ch5_9_v8878}"
@@ -288,8 +300,8 @@ label ch5_9_r5_henrietta_1161:
     jump ch5_9_r5_henrietta_1163
 label ch5_9_r5_henrietta_1162:
     # ==== SCENE 1162 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")
+
     $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_046"
     s "A-ahaha…"

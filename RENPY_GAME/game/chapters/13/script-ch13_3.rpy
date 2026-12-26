@@ -7,64 +7,64 @@ label ch13_3:
     jump ch13_3_scene_568
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", stop_music=True)
     # → next scene 1469
     jump ch13_2_scene_1469
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", stop_music=True)
     # → next scene 1470
     jump ch13_2_scene_1470
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", stop_music=True)
     # → next scene 1475
     jump ch13_2_scene_1475
 
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t18")
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+43, hide, level=10]
     $ fade_fx("room_bed_night")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+43, hide, level=10]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", stop_music=True)
     # → next scene 1480
     jump ch13_2_scene_1480
 
 label ch13_3_scene_568:
 
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t19")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（小さな情報はいくつかあったけど、
     $ show_sprites(("s 2 sad",))
@@ -99,9 +99,9 @@ label ch13_3_scene_569:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t19")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：そ、そんなこといわれても……。  [voice 12881]
     $ show_sprites(("k 4", "s 4 sad"))
@@ -138,9 +138,9 @@ label ch13_3_scene_570:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t19")
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # サイト：よしっ、頑張ってみるか！  [voice 12883]
     $ show_sprites(("k 4", "s 2 happy"))
@@ -168,9 +168,9 @@ label ch13_3_scene_571:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t19")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：キュルケはどうなんだよ。
     $ show_sprites(("k 4", "s 4 sad"))
@@ -226,9 +226,9 @@ label ch13_3_scene_572:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+20]
-    $ play_bgm("t19", fadein=1.0)
+
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night")
+    $ fade_fx("town_square_night", new_music="t19")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：……。  [voice 12889]
     $ show_sprites(("k 4", "s 2"))
@@ -320,10 +320,10 @@ label ch13_3_scene_572:
 label ch13_3_scene_573:
 
     # [BG       stage    image=+52, level=200]
-    $ fade_fx("theatre_entrance_night")
+    $ fade_fx("theatre_entrance_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：劇場の前まで来てしまったみたいね。  [voice 3673]
     $ show_sprites(("k 1",))
@@ -458,9 +458,9 @@ label ch13_3_scene_574:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t27")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：そんなはずはないって！
     $ show_sprites(("k 1", "s 4 sad"))
@@ -480,9 +480,9 @@ label ch13_3_scene_575:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t27")
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：言われてみれば。  [voice 12904]
     $ show_sprites(("k 1", "s 2 sad"))
@@ -510,9 +510,9 @@ label ch13_3_scene_576:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t27")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：スパイって何の？  [voice 12905]
     $ show_sprites(("k 1", "s 4 sad"))
@@ -542,9 +542,9 @@ label ch13_3_scene_577:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ fade_fx("cafe_entrance_night", new_music="t27")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：身元の不確かな旅回りの一座……。
     $ show_sprites(("k 1", "s 4 sad"))

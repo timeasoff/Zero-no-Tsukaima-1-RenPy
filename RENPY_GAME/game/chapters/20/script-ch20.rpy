@@ -27,10 +27,10 @@ label ch20_scene_769:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+80, level=200]
-    $ fade_fx("si_room_night")
+    $ fade_fx("si_room_night", new_music="t6")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+7]
-    $ play_bgm("t6", fadein=1.0)
+
     # [SPRITE   lay2     image=+535, level=160, dir=2B]
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：いやぁ、完璧！
@@ -252,9 +252,9 @@ label ch20_scene_769:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [EVENT_CG event    image=+281, level=80]
-    $ dissolve_fx("l_swimsuit_sit_2", type="cg")
+    $ dissolve_fx("l_swimsuit_sit_2", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
@@ -635,11 +635,11 @@ label ch20_scene_770:
     th "And so, after Haruna left the academy, life at the academy resumed pretty much as before… But…{#ch20_s_061}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]

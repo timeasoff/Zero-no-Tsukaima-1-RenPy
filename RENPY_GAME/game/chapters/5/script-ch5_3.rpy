@@ -152,9 +152,9 @@ label ch5_3:
             $ show_sprites(("s 3 sad"))
             # [lay7 +968 → ha 2 sad]
             $ show_sprites(("ha 2 sad", "s 3 sad"))
-            $ play_bgm("t29", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t29")
             th "Persuade Siesta{#ch5_3_th_003}"
             # JA: （シエスタを説得するか）
             # [lay5 +423 → s 3]
@@ -192,9 +192,9 @@ label ch5_3:
             $ show_sprites(("ha 2 sad"))
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("ha 2 sad", "s 3 sad"))
-            $ play_bgm("t29", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t29")
             th "Persuade Louise{#ch5_3_th_004}"
             # JA: （ルイズを説得するか）
             # [lay5 +425 → s 3 happy]
@@ -231,9 +231,9 @@ label ch5_3:
             $ show_sprites(("ha 2 sad"))
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("ha 2 sad", "s 3 sad"))
-            $ play_bgm("t29", fadein=1.0)
+
             # [BG +43 → room_bed_night]
-            $ fade_fx("room_bed_night")
+            $ fade_fx("room_bed_night", new_music="t29")
             th "Persuade Kirche{#ch5_3_th_005}"
             # JA: （キュルケを説得するか）
             # [lay5 +423 → s 3]
@@ -267,9 +267,9 @@ label ch5_3:
     $ show_sprites(None)
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG +43 → room_bed_night]
-    $ fade_fx("room_bed_night")
+    $ fade_fx("room_bed_night", new_music="t29")
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("s 1 sad"))
     voice "ch5.3_s_012"
@@ -616,9 +616,9 @@ label ch5_3:
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            $ play_bgm("t29", fadein=1.0)
+
             # [EVENT_CG +256 → h_w]
-            $ fade_fx("h_w", type="cg")
+            $ fade_fx("h_w", type="cg", new_music="t29")
             voice "ch5.3_s_017"
             s "…S-so, exactly."
             # JA[11664]: ……そ、そうですね。
@@ -631,22 +631,22 @@ label ch5_3:
             th "Truly, is everything all right?{#ch5_3_th_015}"
             # JA: （ほ、本当に大丈夫なのか？）
             stop sound
-            stop music fadeout 1.0
+
             # [lay20 hide]
             # [lay8 hide]
             # [lay5 hide]
             # [lay1 hide]
             # [EVENT_CG hide]
-            $ fade_fx("black")
+            $ fade_fx("black", stop_music=True)
         "That's just how it is…":
             # JA: そりゃだって……
             # ==== SCENE 307 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            $ play_bgm("t29", fadein=1.0)
+
             # [EVENT_CG +256 → h_w]
-            $ fade_fx("h_w", type="cg")
+            $ fade_fx("h_w", type="cg", new_music="t29")
             voice "ch5.3_s_019"
             s "…That's just how it is. No one would ever expect to find you in a place like this."
             # JA[11666]: ……そりゃだって。 / まさかこんな場所におられるなんて / 誰も思いませんよ。
@@ -661,22 +661,22 @@ label ch5_3:
             th "As I thought, she really is a friend of Louise, at least…{#ch5_3_th_016}"
             # JA: （やっぱり、この人はルイズの友達なだけは / 　あるよ……）
             stop sound
-            stop music fadeout 1.0
+
             # [lay20 hide]
             # [lay8 hide]
             # [lay5 hide]
             # [lay1 hide]
             # [EVENT_CG hide]
-            $ fade_fx("black")
+            $ fade_fx("black", stop_music=True)
         "Are you sure it's all right?":
             # JA: 大丈夫なんですか？
             # ==== SCENE 308 ====
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            $ play_bgm("t29", fadein=1.0)
+
             # [EVENT_CG +256 → h_w]
-            $ fade_fx("h_w", type="cg")
+            $ fade_fx("h_w", type="cg", new_music="t29")
             voice "ch5.3_s_021"
             s "A-are you sure it's all right?"
             # JA[11668]: だ、大丈夫なんですか？
@@ -694,13 +694,13 @@ label ch5_3:
             th "Truly, is everything all right?{#ch5_3_th_017}"
             # JA: （ほ、本当に大丈夫なのかよ？）
             stop sound
-            stop music fadeout 1.0
+
             # [lay20 hide]
             # [lay8 hide]
             # [lay5 hide]
             # [lay1 hide]
             # [EVENT_CG hide]
-            $ fade_fx("black")
+            $ fade_fx("black", stop_music=True)
 
     # ==== SCENE 310 (переход после вариантов) ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
@@ -827,9 +827,9 @@ label ch5_3:
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("si 2 sad", "m 2 sad"))
-            $ play_bgm("t29", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t29")
             # [lay2 hide]
             $ show_sprites(("m 2 sad"))
             # [lay3 hide]
@@ -872,9 +872,9 @@ label ch5_3:
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("si 2 sad", "m 2 sad"))
-            $ play_bgm("t29", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t29")
             # [lay2 hide]
             $ show_sprites(("m 2 sad"))
             # [lay5 +394 → s 1 angry]
@@ -916,9 +916,9 @@ label ch5_3:
             $ show_sprites(("m 2 sad"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("si 2 sad", "m 2 sad"))
-            $ play_bgm("t29", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t29")
             # [lay2 hide]
             $ show_sprites(("m 2 sad"))
             # [lay3 hide]
@@ -936,9 +936,9 @@ label ch5_3:
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t29")
     # [lay6 +687 → k 2]
     $ show_sprites(("k 2"))
     voice "ch5.3_k_011"
@@ -994,17 +994,17 @@ label ch5_3_sc309:
     # [if         if(isJump())] — не портируется
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG +256 → h_w]
-    $ fade_fx("h_w", type="cg")
+    $ fade_fx("h_w", type="cg", new_music="t29")
     stop sound
-    stop music fadeout 1.0
+
     # [lay1 hide]
     # [lay20 hide]
     # [lay8 hide]
     # [lay5 hide]
     # [EVENT_CG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
 
     # [移動] → next(315): сцена 315 — часть 4 главы 5
     jump ch5_4

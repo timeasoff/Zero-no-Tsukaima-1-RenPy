@@ -7,10 +7,10 @@ label ch26_4b:
 label ch26_4b_scene_967:
 
     # [EVENT_CG event    image=+241, level=80]
-    $ dissolve_fx("t_sick_2", type="cg")
+    $ dissolve_fx("t_sick_2", type="cg", new_music="t3")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # タバサ：……ん。  [voice 15724]
     voice "ch26_4b_t_001"
     t "……Mm.{#ch26_4b_t_001}"
@@ -104,12 +104,12 @@ label ch26_4b_scene_967:
     k "Oh, someone's here. Come in~{#ch26_4b_k_012}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
     $ play_bgm("t8", fadein=1.0)
@@ -199,9 +199,9 @@ label ch26_4b_scene_968:
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t8")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（まあいいや、黙ってこのままでいよう）
     $ show_sprites(("t 3 angry", "s 1"))
@@ -225,9 +225,9 @@ label ch26_4b_scene_969:
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t8")
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ひょっとして、これは……）
     $ show_sprites(("t 3 angry", "s 1 shy"))
@@ -284,9 +284,9 @@ label ch26_4b_scene_970:
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t8")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちゃんと話の続きをしなくちゃ……）
     $ show_sprites(("t 3 angry", "s 1 sad"))
@@ -330,9 +330,9 @@ label ch26_4b_scene_970:
 label ch26_4b_scene_971:
 
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("t_sick", type="cg")
+    $ dissolve_fx("t_sick", type="cg", new_music="t8")
     # タバサ：……。
     t "……"
 

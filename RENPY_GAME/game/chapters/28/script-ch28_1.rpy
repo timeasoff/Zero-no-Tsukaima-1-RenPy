@@ -8,9 +8,9 @@ label ch28_2_scene_1008:
 
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg")
+    $ fade_fx("sky", type="cg", new_music="t3")
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9244]
     voice "ch28_s_070"
@@ -117,14 +117,14 @@ label ch28_2_scene_1008:
     ha "Mm!"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", stop_music=True)
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
@@ -283,11 +283,11 @@ label ch28_2_scene_1008:
     th "Weatherly has been missing since then. Probably returned to Reconquista.{#ch28_s_095}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg")
+    $ fade_fx("sky", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)

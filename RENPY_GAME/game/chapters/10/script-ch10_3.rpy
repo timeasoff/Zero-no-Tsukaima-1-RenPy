@@ -824,20 +824,20 @@ label date_haruna_ch10:
     s "W-What are you doing!? / Haruna… {#ch10_s_165}"
     # JA[9105]: サイト：な、何してるんだよ！？ / 春奈……。
     # ハルナ：あ、平賀くんっ。  [voice 1712]
+    $ fade_fx("ha_writing", type="cg")
     voice "ch10_h_139"
     ha "Ah, Hiraga-kun! {#ch10_h_139}"
     # JA[1712]: ハルナ：あ、平賀くんっ。
-    $ fade_fx("ha_writing", type="cg")
     # ハルナ：せっかく教科書も戻ってきたし、 / 学校の勉強もしておかないと……って思って。  [voice 1713]
     voice "ch10_h_140"
     ha "Now that the textbooks are back, / I thought I should keep up with my school studies… {#ch10_h_140}"
     # JA[1713]: ハルナ：せっかく教科書も戻ってきたし、 / 学校の勉強もしておかないと……って思って。
-    $ fade_fx("ha_writing_2", type="cg")
     # サイト：な、なにもこんな異世界に来てまで / 勉強しなくてもいいのに……。  [voice 9106]
     voice "ch10_s_166"
     s "W-Why push yourself to study even here, / in another world… {#ch10_s_166}"
     # JA[9106]: サイト：な、なにもこんな異世界に来てまで / 勉強しなくてもいいのに……。
     # ハルナ：でも、無事に日本に帰れた時に / 勉強が遅れていると困るし……。  [voice 1714]
+    $ fade_fx("ha_writing_2", type="cg")
     voice "ch10_h_141"
     ha "But if we return to Japan safely, / I'll be behind in my studies… {#ch10_h_141}"
     # JA[1714]: ハルナ：でも、無事に日本に帰れた時に / 勉強が遅れていると困るし……。
@@ -948,10 +948,10 @@ label ch10_1176:
     s "For now, all I can do is protect myself / and my friends from the trouble right in front of us… {#ch10_s_177}"
     # JA[9116]: サイト：とりあえず、目の前にある自分と / 仲間のピンチをしのぐのが精一杯 / なんだから……。
     # ハルナ：そっか、大切なのは、 / 『飛び込む勇気と闘い続ける力』 / なのかな。  [voice 1725]
+    $ fade_fx("ha_writing", type="cg")
     voice "ch10_h_154"
     ha "I see. So what matters is / 'the courage to jump in and the strength to keep fighting' — is that it? {#ch10_h_154}"
     # JA[1725]: ハルナ：そっか、大切なのは、 / 『飛び込む勇気と闘い続ける力』 / なのかな。
-    $ fade_fx("ha_writing", type="cg")
     # サイト：そんな立派なものじゃないよ。 / 『使い魔のことを考えない横暴なご主人様』の / せいなんだし。  [voice 9117]
     voice "ch10_s_178"
     s "It's not anything noble. / It's the doing of a 'tyrannical master who never thinks of his familiar'. {#ch10_s_178}"

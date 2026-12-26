@@ -9,9 +9,9 @@ label ch15_2_scene_633:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ふう、でも問題はこれからどうするかね。
     $ show_sprites(("l 1", "s 3 sad"))
@@ -102,10 +102,10 @@ label ch15_2_scene_633:
 label ch15_2_scene_634:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t20")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：通しなさい！
     $ show_sprites(("l 3 angry",))
@@ -234,10 +234,10 @@ label ch15_2_scene_634:
 label ch15_2_scene_635:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # アンリエッタ：それで、状況は……。  [voice 684]
     voice "ch15_h_001"
     h "So, the situation is…{#ch15_h_001}"
@@ -371,10 +371,10 @@ label ch15_2_scene_635:
 label ch15_2_scene_636:
 
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t25")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     play sound sfx_0057
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：姫さま！  [voice 7082]
@@ -493,9 +493,9 @@ label ch15_2_scene_637:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t25")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：じゃあ、俺達で砲台をつぶしに……。  [voice 13068]
@@ -533,9 +533,9 @@ label ch15_2_scene_638:
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t25")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：とにかく、敵兵を減らさないと、
@@ -573,9 +573,9 @@ label ch15_2_scene_639:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t25")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
@@ -624,9 +624,9 @@ label ch15_2_scene_640:
     # [SPRITE   lay8     image=+768, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t25")
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：しかし！  [voice 7094]
     $ show_sprites(("l 1 angry", "h 1 angry"))
@@ -723,10 +723,10 @@ label ch15_2_scene_640:
 label ch15_2_scene_641:
 
     # [EVENT_CG event    image=+206, level=80]
-    $ dissolve_fx("h_l_audience", type="cg")
+    $ dissolve_fx("h_l_audience", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # ルイズ：姫さま……いえ、女王陛下。  [voice 7097]
     voice "ch15_l_049"
     l "Princess… no, Your Majesty.{#ch15_l_049}"
@@ -870,10 +870,10 @@ label ch15_2_scene_641:
 label ch15_2_scene_642:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # サイト：なあ、ルイズ、ほんとに虚無を使うのか？  [voice 13083]

@@ -63,6 +63,7 @@ label ch11:
     #  [SPRITE lay5 image=+418, level=160, dir=1C]
     # サイト：ふぁい……。
     # こんな朝っぱらから誰？  [voice 13218]
+    $ fade_fx("louise_room")
     $ show_sprites(("s 5 sad",))
     voice "ch11_s_003"
     s "Fwaa…… who's here this early?{#ch11_s_003}"
@@ -101,8 +102,8 @@ label ch11:
     #  [BG stage image=+88, level=200]
     #  [TRANS trans("crossfade", 1000)]
     #  [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
-    $ fade_fx("classroom")
+
+    $ fade_fx("classroom", new_music="t18")
     # ルイズ：どうしたのよ、シエスタ。
     # そんな大声出して。  [voice 7161]
     $ show_sprites(("si 1 sad", "l 4"))

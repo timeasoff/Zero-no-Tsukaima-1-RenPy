@@ -294,10 +294,10 @@ label ch18_2_scene_706:
 label ch18_2_scene_707:
 
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet")
+    $ fade_fx("osman_cabinet", new_music="t25")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：なるほど、おまえさんがこの作戦の指揮官か。
@@ -604,10 +604,10 @@ label ch18_2_scene_707:
 label ch18_2_scene_708:
 
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ハルナばかりか、ウェザリーまで
@@ -884,9 +884,9 @@ label ch18_2_scene_709:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay19    image=+944, level=151, dir=1A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t26")
     # [SPRITE   lay5     image=+396, level=151, dir=1A]
     # [SPRITE   lay2     level=155]
     # [SPRITE   lay5     level=151]
@@ -944,9 +944,9 @@ label ch18_2_scene_710:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay19    image=+944, level=151, dir=1A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t26")
     # [SPRITE   lay2     level=155]
     # [SPRITE   lay5     image=+394, level=151, dir=1A]
     # [SPRITE   lay19    level=152]
@@ -997,9 +997,9 @@ label ch18_2_scene_711:
     # [SPRITE   lay5     image=+394, level=156, dir=1A]
     # [SPRITE   lay19    image=+944, level=151, dir=1A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t26")
     # [SPRITE   lay5     image=+396, level=151, dir=1A]
     # [SPRITE   lay2     level=155]
     # [SPRITE   lay5     level=151]
@@ -1055,9 +1055,9 @@ label ch18_2_scene_712:
     # [SPRITE   lay2     image=+526, level=155, dir=2A]
     # [SPRITE   lay5     image=+429, level=151, dir=2A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t26")
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+625, level=154, dir=2A]
@@ -1177,10 +1177,10 @@ label ch18_2_scene_712:
 label ch18_2_scene_713:
 
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：はぁ、はぁ……。  [voice 11838]

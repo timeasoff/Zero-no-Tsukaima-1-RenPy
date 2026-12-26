@@ -54,8 +54,8 @@ label ch10:
     # [BG stage image=+2] [TRANS trans("crossfade", 2000)]
     # [BG stage image=+10] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
-    $ fade_fx("classroom")
+
+    $ fade_fx("classroom", new_music="t18")
     # [SPRITE lay7 image=+951 → h 2]
     # ハルナ：教科書……ノート……カラーペン色々…… / ……プリ帳……タオル……制汗スプレー…… / お化粧ポーチ……文庫本……。  [voice 2456]
     $ show_sprites(("ha 1",))
@@ -340,8 +340,8 @@ label ch10:
     # [BGM bgm play=+19 → t18]
     # [SPRITE lay5 image=+390 → s 1] [SPRITE lay1 image=+302 → l 1]
     label ch10_436:
-        $ fade_fx("classroom")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("classroom", new_music="t18")
+
         # サイト：というわけでさ。 / シエスタのとこで、春奈にメイドの修行 / してもらおうかと思うんだけど、どうかな？  [voice 13149]
         $ show_sprites(("l 1", "s 1"))
         voice "ch10_s_018"
@@ -382,8 +382,8 @@ label ch10:
         # [BG stage image=+29] [TRANS trans("crossfade", 1000)]
         # [BGM bgm play=+32 → t31]
         # [SPRITE lay10 image=+918 → o 1]
-        $ play_bgm("t31", fadein=1.0)
-        $ fade_fx("osman_cabinet")
+
+        $ fade_fx("osman_cabinet", new_music="t31")
         # オスマン：ふむふむ。 / 自活のために仕事を覚えたいと……。  [voice 4500]
         $ show_sprites(("o 1",))
         voice "ch10_o_001"
@@ -499,8 +499,8 @@ label ch10:
     # [BG stage image=+29] [SPRITE lay5 image=+394 → s 1 angry]
     label ch10_437:
         $ show_sprites(("s 1"))
-        $ play_bgm("t31", fadein=1.0)
-        $ fade_fx("osman_cabinet")
+
+        $ fade_fx("osman_cabinet", new_music="t31")
         # サイト：（……ちくしょう、学院長！ / なんで肝心な時に不足してるんだよ！ / 普通は余分に用意しておくだろう！）
         $ show_sprites(("s 1 angry",))
         th "…Damn it, Headmaster! / Why is it lacking at the crucial moment! / Normally you'd prepare extra!{#ch10_s_023}"
@@ -525,8 +525,8 @@ label ch10:
     # [BG stage image=+29] [SPRITE lay5 image=+396 → s 1]
     label ch10_438:
         $ show_sprites(("s 1"))
-        $ play_bgm("t31", fadein=1.0)
-        $ fade_fx("osman_cabinet")
+
+        $ fade_fx("osman_cabinet", new_music="t31")
         $ show_sprites(("s 1"))
         # サイト：……。
         s "…{#ch10_s_025}"
@@ -564,8 +564,8 @@ label ch10:
     # [BG stage image=+29] [SPRITE lay5 image=+394 → s 1 angry]
     label ch10_439:
         $ show_sprites(("s 1"))
-        $ play_bgm("t31", fadein=1.0)
-        $ fade_fx("osman_cabinet")
+
+        $ fade_fx("osman_cabinet", new_music="t31")
         # サイト：（このじいさん……男だぜ……。 / メイド服への愛。 / こいつは本物だ！）
         $ show_sprites(("s 1 angry",))
         th "This old man… he's a man, alright… / Love for maid outfits. / He's the real deal!{#ch10_s_027}"
@@ -606,8 +606,8 @@ label ch10:
     # → next scene 441
     label ch10_440:
         $ show_sprites(("s 1"))
-        $ play_bgm("t31", fadein=1.0)
-        $ fade_fx("osman_cabinet")
+
+        $ fade_fx("osman_cabinet", new_music="t31")
         stop music fadeout 1.0
         $ show_sprites(None)
         # → next scene 441
@@ -619,8 +619,8 @@ label ch10:
     # [BGM bgm play=+19 → t18]
     # [SPRITE lay7 image=+953 → h 2 happy]
     label ch10_441:
-        $ fade_fx("dining_hall")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("dining_hall", new_music="t18")
+
         # ハルナ：さて、と！ / 準備完了！  [voice 2486]
         $ show_sprites(("ha 1 happy",))
         voice "ch10_h_032"
@@ -971,8 +971,8 @@ label ch10:
     # [SPRITE lay2 hide] [SPRITE lay5 image=+390 → s 1]
     label ch10_442:
         $ show_sprites(("h 2", "si 1"))
-        $ play_bgm("t18", fadein=1.0)
-        $ fade_fx("yard")
+
+        $ fade_fx("yard", new_music="t18")
         # サイト：どれ、洗濯だったら得意中の得意だから、 / 俺にまかせなよ。  [voice 13158]
         $ show_sprites(("ha 1", "s 1"))
         voice "ch10_s_043"
@@ -1007,8 +1007,8 @@ label ch10:
     # [SPRITE lay7 image=+951 → h 2]
     label ch10_443:
         $ show_sprites(("h 2", "si 1"))
-        $ play_bgm("t18", fadein=1.0)
-        $ fade_fx("yard")
+
+        $ fade_fx("yard", new_music="t18")
         # ハルナ：え、えっと、こうすればいいんですか？ / ごりごりっと。  [voice 2509]
         $ show_sprites(("ha 1", "si 1"))
         voice "ch10_h_055"
@@ -1052,8 +1052,8 @@ label ch10:
     # [SPRITE lay2 hide] [SPRITE lay5 image=+396 → s 1]
     label ch10_444:
         $ show_sprites(("h 2", "si 1"))
-        $ play_bgm("t18", fadein=1.0)
-        $ fade_fx("yard")
+
+        $ fade_fx("yard", new_music="t18")
         # サイト：おいおい、大丈夫か？  [voice 13161]
         $ show_sprites(("ha 1", "s 1 sad"))
         voice "ch10_s_047"
@@ -1082,8 +1082,8 @@ label ch10:
     # [SPRITE lay5 image=+390 → s 1]
     label ch10_445:
         $ show_sprites(("s 1", "h 2"))
-        $ play_bgm("t18", fadein=1.0)
-        $ fade_fx("yard")
+
+        $ fade_fx("yard", new_music="t18")
         # サイト：ほら、こうやってさ、 / 洗濯板の上でごしごしと洗って。  [voice 13163]
         $ show_sprites(("ha 1", "s 1"))
         voice "ch10_s_049"
@@ -1209,8 +1209,8 @@ label ch10:
     # [BGM bgm play=+29 → t28]
     # [SPRITE lay5 image=+396 → s 1]
     label ch10_446:
-        $ fade_fx("library")
-        $ play_bgm("t28", fadein=1.0)
+        $ fade_fx("library", new_music="t28")
+
         # サイト：（……う～ん。 / やる気があるのはいいんだけど）
         $ show_sprites(("s 1 sad",))
         th "…Hmmm. / It's good that she's motivated, but…{#ch10_s_059}"

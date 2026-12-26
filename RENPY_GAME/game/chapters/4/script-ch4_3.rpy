@@ -634,12 +634,12 @@ label ch4_3_245:
     # BG скрыт; BGM stop] — тряска до остановки музыки (порядок источника)
     $ shake_fx(duration=0.8)
 
-    stop music fadeout 1.0
+
 
     # [LAYER white +2][wait][lay1 +302 (l 1)][BG +123 (интерьер кареты)]
     # [EVENT_CG hide][TRANS crossfade 0][LAYER hide][BGM +4 → t3] —
     # пробуждение: белая вспышка закрывает смену сцены
-    $ flash_fx("l_seat_4", type="cg", sprites=("l 1",))
+    $ flash_fx("l_seat_4", type="cg", sprites=("l 1",), stop_music=True)
 
     $ play_bgm("t3", fadein=1.0)
 

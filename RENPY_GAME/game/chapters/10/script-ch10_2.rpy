@@ -36,8 +36,8 @@ label ch10_2:
     # [SPRITE lay1 image=+302 → l 1]
     label ch10_451:
         $ show_sprites(("si 1", "l 1"))
-        $ play_bgm("t18", fadein=1.0)
-        $ fade_fx("louise_room_night")
+
+        $ fade_fx("louise_room_night", new_music="t18")
         # シエスタ：ミス・ヴァリエール。 / 短い間でしたがお世話になりました。  [voice 15109]
         $ show_sprites(("si 1 happy", "l 1"))
         voice "ch10_si_032"
@@ -292,8 +292,8 @@ label ch10_2:
     label ch10_456:
         $ fade_fx("sky_night", type="cg")
         pause(2.0)
-        $ play_bgm("t19", fadein=1.0)
-        $ fade_fx("yard_night")
+
+        $ fade_fx("yard_night", new_music="t19")
         # サイト：……。  [voice 13183]
         voice "ch10_s_076"
         s "…… {#dupmerge_0021}"
@@ -308,6 +308,7 @@ label ch10_2:
         th "…I kind of slipped out but{#ch10_s_079}"
         # JA[null]: サイト：（……なんとなく、抜け出してきちゃったけど）
         # サイト：……。  [voice 13184]
+        $ fade_fx("yard_night")
         $ show_sprites(("s 1 sad",))
         voice "ch10_s_080"
         s "…… "
@@ -343,8 +344,8 @@ label ch10_2:
         ha "Ah! / Then you're the same as me. {#ch10_h_071}"
         # JA[2525]: ハルナ：あ！ / じゃあ私と同じね。
         # [EVENT_CG event image=+273]
-        $ dissolve_fx("ha_moon", type="cg")
-        $ play_bgm("t16", fadein=1.0)
+        $ dissolve_fx("ha_moon", type="cg", new_music="t16", restart_music=True)
+
         # ハルナ：きれいな月だね。 / 夜空に月が２つ。 / 不思議な光景よね……ホント。  [voice 2527]
         $ show_sprites(None)
         voice "ch10_h_072"
@@ -385,8 +386,8 @@ label ch10_2:
     # [BGM bgm play+17 → t16]
     # [EVENT_CG event image=+273]
     label ch10_457:
-        $ dissolve_fx("ha_moon", type="cg")
-        $ play_bgm("t16", fadein=1.0)
+        $ dissolve_fx("ha_moon", type="cg", new_music="t16")
+
         # サイト：最初は誰だってそんなものだよ。  [voice 13192]
         voice "ch10_s_087"
         s "At first everyone feels like that. {#ch10_s_087}"
@@ -411,8 +412,8 @@ label ch10_2:
     # [BGM bgm play+17 → t16]
     # [EVENT_CG event image=+273]
     label ch10_458:
-        $ dissolve_fx("ha_moon", type="cg")
-        $ play_bgm("t16", fadein=1.0)
+        $ dissolve_fx("ha_moon", type="cg", new_music="t16")
+
         # サイト：確かにひどかったよな。  [voice 13194]
         voice "ch10_s_089"
         s "It was indeed terribly bad. {#ch10_s_089}"
@@ -433,8 +434,8 @@ label ch10_2:
     # [BGM bgm play+17 → t16]
     # [EVENT_CG event image=+273]
     label ch10_459:
-        $ dissolve_fx("ha_moon", type="cg")
-        $ play_bgm("t16", fadein=1.0)
+        $ dissolve_fx("ha_moon", type="cg", new_music="t16")
+
         # サイト：頑張っていたとは思うよ。  [voice 13196]
         voice "ch10_s_091"
         s "I think you tried your best, though. {#ch10_s_091}"
@@ -454,8 +455,8 @@ label ch10_2:
     # [BGM bgm play+17 → t16]
     # [EVENT_CG event image=+273]
     label ch10_460:
-        $ dissolve_fx("ha_moon", type="cg")
-        $ play_bgm("t16", fadein=1.0)
+        $ dissolve_fx("ha_moon", type="cg", new_music="t16")
+
         # ハルナ：はあ、やっぱりお嬢様育ちだったのかな？ / 私。  [voice 2534]
         voice "ch10_h_079"
         ha "Haa, really, was she raised as an ojou-sama from the beginning? / Me. {#ch10_h_079}"
@@ -535,6 +536,7 @@ label ch10_2:
         # サイト：あ、ああ。  [voice 13204]
         voice "ch10_s_099"
         s "Ah, OK. {#ch10_s_099}"
+        $ fade_fx("yard_night")
         # JA[13204]: サイト：あ、ああ。
         # ハルナ：今度は平賀くんの話も聞かせてね！  [voice 2547]
         $ show_sprites(("ha 1 happy", "s 1"))
@@ -576,8 +578,8 @@ label ch10_2:
         pause(2.0)
         $ fade_fx("classroom")
         pause(2.0)
-        $ fade_fx("osman_cabinet")
-        $ show_sprites(("o 1", "w 1"))
+
+
         # サイト：（そして翌日。 / いつものように授業を受けていた休み時間。 / ルイズがひとつの知らせを持ってきた）
         th "The next day. / During lunch break as usual attending classes. / Louise brought one notice.{#ch10_s_103}"
         # JA[null]: サイト：（そして翌日。 / いつものように授業を受けていた休み時間。 / ルイズがひとつの知らせを持ってきた）
@@ -601,6 +603,7 @@ label ch10_2:
         l "Yes. {#ch10_l_017}"
         # JA[7158]: ルイズ：うん。
         # オスマン：ほう、学院の生徒達があなたの劇団で……。  [voice 4506]
+        $ fade_fx("osman_cabinet", new_music="t31", restart_music=True)
         $ show_sprites(("w 1", "o 1"))
         voice "ch10_o_007"
         o "Ho, academy students in your theater troupe… {#ch10_o_007}"
@@ -654,9 +657,11 @@ label ch10_2:
         c "Hmm. / In any case let's confirm main person's intention. {#ch10_c_004}"
         # JA[1203]: コルベール：……ふうむ。 / ともかく、本人の意思を確かめてみましょう。
         # （………。 / ……。 / …。）
+        $ fade_fx("yard")
         th "……… / …… / …{#ch10_s_119}"
         # JA[null]: （………。 / ……。 / …。）
         # オスマン：……というわけなのじゃが？ / えー、どうかの、ハルナくん。  [voice 4510]
+        $ fade_fx("osman_cabinet")
         $ show_sprites(("o 1",))
         voice "ch10_o_011"
         o "It's that way… / Well then, Haruna-kun. {#ch10_o_011}"
@@ -698,8 +703,8 @@ label ch10_2:
     # [BG stage image=+11]
     # [SPRITE lay5 image=+394 → s 1]
     label ch10_462:
-        $ fade_fx("classroom")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("classroom", new_music="t18")
+
         # サイト：劇団へのスカウト！？  [voice 13209]
         $ show_sprites(("s 1 angry",))
         voice "ch10_s_106"
@@ -750,8 +755,8 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_463:
-        $ fade_fx("classroom")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("classroom", new_music="t18")
+
         # サイト：俺もいい話だと思うけど。  [voice 13211]
         $ show_sprites(("ha 1 sad", "s 1"))
         voice "ch10_s_108"
@@ -771,8 +776,8 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_464:
-        $ fade_fx("classroom")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("classroom", new_music="t18")
+
         $ show_sprites(("s 1", "h 2"))
         # サイト：（どうなんだろう？ / それでなくても慣れない世界なのに、 / 旅をしてまわるなんて……）
         th "I wonder? / Even though unfamiliar world, / traveling around…{#ch10_s_110}"
@@ -790,8 +795,8 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_465:
-        $ fade_fx("classroom")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("classroom", new_music="t18")
+
         $ show_sprites(("s 1", "h 2"))
         # サイト：（もし、春奈が劇団に入るとして。 / 俺はそれでいいって言い切れるのか？）
         th "If Haruna joins troupe. / Can I say it's OK?{#ch10_s_112}"
@@ -835,8 +840,8 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_466:
-        $ fade_fx("classroom")
-        $ play_bgm("t18", fadein=1.0)
+        $ fade_fx("classroom", new_music="t18")
+
         # キュルケ：ウェザリーがハルナをスカウトに……ねぇ？ / どういうことかしら、タバサ。  [voice 3813]
         $ show_sprites(("k 1", "t 1"))
         voice "ch10_k_001"

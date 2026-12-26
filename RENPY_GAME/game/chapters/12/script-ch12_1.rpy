@@ -27,10 +27,10 @@ label ch12_1_scene_510:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     play sound sfx_0064
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -136,9 +136,9 @@ label ch12_1_scene_511:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：分かった。
     $ show_sprites(("l 3", "s 1 angry"))
@@ -177,9 +177,9 @@ label ch12_1_scene_512:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：でも、ルイズは……。  [voice 13315]
     $ show_sprites(("l 3", "s 3 sad"))
@@ -222,9 +222,9 @@ label ch12_1_scene_513:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、そんなこといわれても！  [voice 13317]
     $ show_sprites(("l 3", "s 3 sad"))
@@ -263,9 +263,9 @@ label ch12_1_scene_514:
     # [SPRITE   lay1     image=+335, level=156, dir=2A]
     # [SPRITE   lay5     image=+429, level=157, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -278,10 +278,10 @@ label ch12_1_scene_514:
 label ch12_1_scene_515:
 
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t25")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：（とりあえず探すなら劇場からか……）
     $ show_sprites(("s 2 angry",))
@@ -479,9 +479,9 @@ label ch12_1_scene_516:
 label ch12_1_scene_517:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0064
     # [BG       stage    vibrate=14]
@@ -741,10 +741,10 @@ label ch12_1_scene_517:
 label ch12_1_scene_518:
 
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t26")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：はぁはぁはぁ。
     $ show_sprites(("s 2 angry",))
@@ -784,16 +784,16 @@ label ch12_1_scene_519:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t26")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+276, level=80]
-    $ dissolve_fx("ha_kiss", type="cg")
+    $ dissolve_fx("ha_kiss", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
     $ play_bgm("t16", fadein=1.0)
@@ -824,9 +824,9 @@ label ch12_1_scene_519:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -863,9 +863,9 @@ label ch12_1_scene_520:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t26")
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：うふふ。
     $ show_sprites(("ha 1 happy", "s 2 angry"))
@@ -892,13 +892,13 @@ label ch12_1_scene_521:
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t27")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx("white", stop_music=True)
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay7     hide]
@@ -939,9 +939,9 @@ label ch12_1_scene_522:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t17")
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：じょ、冗談はよせよ。
@@ -967,9 +967,9 @@ label ch12_1_scene_523:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t17")
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：う、嘘だといってくれよ、春奈！  [voice 13328]
@@ -990,9 +990,9 @@ label ch12_1_scene_524:
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t17")
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：俺は信じない。

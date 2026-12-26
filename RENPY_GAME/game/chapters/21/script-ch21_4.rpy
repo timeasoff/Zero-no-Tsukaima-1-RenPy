@@ -7,10 +7,10 @@ label ch21_4:
 label ch21_4_scene_1493:
 
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t8")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（タバサってどんな料理を
     $ show_sprites(("s 1",))
@@ -42,7 +42,7 @@ label ch21_4_scene_1493:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room_empty")
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     play sound sfx_0056
@@ -95,9 +95,9 @@ label ch21_4_scene_1494:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room", new_music="t8")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（よし、ここは作戦を変えよう。
     $ show_sprites(("t 1", "s 1"))
@@ -150,9 +150,9 @@ label ch21_4_scene_1495:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room", new_music="t8")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（こうなりゃ強行突破だ。
     $ show_sprites(("t 1", "s 1"))
@@ -202,9 +202,9 @@ label ch21_4_scene_1496:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room", new_music="t8")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ふん、どうせ俺なんて……。  [voice 9994]
     $ show_sprites(("t 1", "s 1 sad"))
@@ -254,9 +254,9 @@ label ch21_4_scene_1497:
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room")
+    $ fade_fx("room", new_music="t8")
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：レビテーション。  [voice 15480]
     $ show_sprites(("t 4", "s 1 sad"))
@@ -298,10 +298,10 @@ label ch21_4_scene_1497:
 label ch21_4_scene_1498:
 
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t7")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あれ、キュルケじゃないか。
     $ show_sprites(("s 1",))
@@ -388,9 +388,9 @@ label ch21_4_scene_1499:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t7")
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：よ、喜んで。  [voice 10007]
     $ show_sprites(("k 4 happy", "s 3 shy"))
@@ -399,13 +399,13 @@ label ch21_4_scene_1499:
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx("white", stop_music=True)
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", new_music="t13")
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BG       stage    vibrate=7]
@@ -454,9 +454,9 @@ label ch21_4_scene_1500:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t7")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、それはちょっと……。  [voice 10009]
     $ show_sprites(("k 4 happy", "s 3 sad"))
@@ -508,9 +508,9 @@ label ch21_4_scene_1501:
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t7")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：それはそれとして、キュルケはどんな料理を
     $ show_sprites(("k 4 happy", "s 1"))
@@ -561,9 +561,9 @@ label ch21_4_scene_1502:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+14]
-    $ play_bgm("t13", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t13")
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：じゃあ、当日楽しみにしててね。
     $ show_sprites(("k 1 happy", "s 1"))
@@ -600,10 +600,10 @@ label ch21_4_scene_1502:
 label ch21_4_scene_1503:
 
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t5")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+6]
-    $ play_bgm("t5", fadein=1.0)
+
     play sound sfx_0057
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：むぅ。  [voice 5001]
@@ -669,9 +669,9 @@ label ch21_4_scene_1504:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+6]
-    $ play_bgm("t5", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t5")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：もしや、とても自信がある料理だったり！？
     $ show_sprites(("l 1", "s 3"))
@@ -698,9 +698,9 @@ label ch21_4_scene_1505:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+6]
-    $ play_bgm("t5", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t5")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：シチュー作ったことないとか？  [voice 10021]
     $ show_sprites(("l 1", "s 3 sad"))
@@ -726,9 +726,9 @@ label ch21_4_scene_1506:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+6]
-    $ play_bgm("t5", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t5")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：シチュー知らないとか？  [voice 10022]
     $ show_sprites(("l 1", "s 3 sad"))
@@ -761,9 +761,9 @@ label ch21_4_scene_1507:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # [BGM      bgm      play=+6]
-    $ play_bgm("t5", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t5")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ご主人様に質問です。  [voice 10023]
     $ show_sprites(("l 3 shy", "s 1"))
@@ -822,10 +822,10 @@ label ch21_4_scene_1507:
 label ch21_4_scene_1508:
 
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t10")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+11]
-    $ play_bgm("t10", fadein=1.0)
+
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # サイト：（あれ、春奈とモンモン？
@@ -867,9 +867,9 @@ label ch21_4_scene_1509:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    $ play_bgm("t10", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t10")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：カエルの黒焼きとか……？  [voice 10028]
     $ show_sprites(("ha 1", "s 3 sad"))
@@ -897,9 +897,9 @@ label ch21_4_scene_1510:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    $ play_bgm("t10", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t10")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：サラマンダーのタン……とか？  [voice 10030]
     $ show_sprites(("ha 1", "s 3 sad"))
@@ -966,9 +966,9 @@ label ch21_4_scene_1511:
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    $ play_bgm("t10", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t10")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：聞いたことないな。
     $ show_sprites(("ha 1", "s 3 sad"))
@@ -1031,9 +1031,9 @@ label ch21_4_scene_1512:
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+11]
-    $ play_bgm("t10", fadein=1.0)
+
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t10")
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # モンモランシー：でも、わたしの家ではすべて給仕が
     $ show_sprites(("m 1 sad", "s 1 sad"))

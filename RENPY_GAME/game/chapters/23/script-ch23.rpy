@@ -84,9 +84,9 @@ label ch23_1_scene_850:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t4")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：ご、ごめんルイズ！！
@@ -117,9 +117,9 @@ label ch23_1_scene_851:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t4")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # サイト：うううっ、おはようルイズっ。
@@ -150,9 +150,9 @@ label ch23_1_scene_852:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t4")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+447, level=160, dir=2C]
     # サイト：ひ、平賀　才人は留守でーす。  [voice 12268]
@@ -174,9 +174,9 @@ label ch23_1_scene_853:
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ fade_fx("louise_room", new_music="t4")
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：姫さまのお城が爆弾使いに襲われてるのよ！  [voice 6673]
     $ show_sprites(("l 1 angry", "s 6 sad"))
@@ -243,11 +243,11 @@ label ch23_1_scene_853:
 label ch23_1_scene_854:
 
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # サイト：マジかよ……。
     $ show_sprites(("s 1 sad",))
     voice "ch23_s_015"
@@ -355,9 +355,9 @@ label ch23_1_scene_854:
 label ch23_1_scene_855:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("si_zero", type="cg")
+    $ dissolve_fx("si_zero", type="cg", new_music="t27")
     # サイト：大丈夫、無茶はしないよ。  [voice 12281]
     voice "ch23_s_023"
     s "Don't worry. I won't do anything reckless.{#ch23_s_023}"
@@ -380,9 +380,9 @@ label ch23_1_scene_855:
 label ch23_1_scene_856:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("si_zero", type="cg")
+    $ dissolve_fx("si_zero", type="cg", new_music="t27")
     # サイト：ごめん、シエスタ。
     voice "ch23_s_026"
     s "Sorry, Siesta. I'm… going to fight the bomber. To protect the people I care about.{#ch23_s_026}"
@@ -401,9 +401,9 @@ label ch23_1_scene_856:
 label ch23_1_scene_857:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("si_zero", type="cg")
+    $ dissolve_fx("si_zero", type="cg", new_music="t27")
     # サイト：俺だって戦いは怖いよ。  [voice 12286]
     voice "ch23_s_028"
     s "I'm scared of fighting, too.{#ch23_s_028}"
@@ -426,9 +426,9 @@ label ch23_1_scene_857:
 label ch23_1_scene_858:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("si_zero", type="cg")
+    $ dissolve_fx("si_zero", type="cg", new_music="t27")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -441,10 +441,10 @@ label ch23_1_scene_858:
 label ch23_1_scene_859:
 
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("si_amulet", type="cg")
+    $ dissolve_fx("si_amulet", type="cg", new_music="t12")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # シエスタ：分かりました……。
     voice "ch23_si_018"
     si "I understand… Then at least, please take this charm with you…{#ch23_si_018}"
@@ -480,9 +480,9 @@ label ch23_1_scene_859:
 label ch23_1_scene_860:
 
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("si_amulet", type="cg")
+    $ dissolve_fx("si_amulet", type="cg", new_music="t12")
     # サイト：うん、ありがとう。
     voice "ch23_s_033"
     s "Yeah, thanks. When the fight's over, I'll come straight back to return it.{#ch23_s_033}"
@@ -497,9 +497,9 @@ label ch23_1_scene_860:
 label ch23_1_scene_861:
 
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("si_amulet", type="cg")
+    $ dissolve_fx("si_amulet", type="cg", new_music="t12")
     # サイト：ありがとう、シエスタ。
     voice "ch23_s_034"
     s "Thanks, Siesta. With this, not even a bomb can hit me.{#ch23_s_034}"
@@ -524,9 +524,9 @@ label ch23_1_scene_861:
 label ch23_1_scene_862:
 
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("si_amulet", type="cg")
+    $ dissolve_fx("si_amulet", type="cg", new_music="t12")
     # サイト：お守りをつけてると、
     voice "ch23_s_037"
     s "Wearing this charm makes me feel stronger. I'll do my best.{#ch23_s_037}"
@@ -543,9 +543,9 @@ label ch23_1_scene_862:
 label ch23_1_scene_863:
 
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("si_amulet", type="cg")
+    $ dissolve_fx("si_amulet", type="cg", new_music="t12")
     # → next scene 864
     $ check_kiss()
     if zero_kiss:
@@ -556,16 +556,16 @@ label ch23_1_scene_863:
 label ch23_1_scene_864:
 
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("si_amulet", type="cg")
+    $ dissolve_fx("si_amulet", type="cg", new_music="t12")
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
@@ -671,18 +671,18 @@ label ch23_1_scene_864:
 label ch23_1_scene_865:
 
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [EVENT_CG event    image=+224, level=80]
-    $ dissolve_fx("si_amulet", type="cg")
+    $ dissolve_fx("si_amulet", type="cg", new_music="t12")
     # → next scene 866
     jump ch23_1_scene_866
 
 label ch23_1_scene_866:
 
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [EVENT_CG event    image=+226, level=80]
-    $ dissolve_fx("si_kiss", type="cg")
+    $ dissolve_fx("si_kiss", type="cg", new_music="t21")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -724,10 +724,10 @@ label ch23_1_scene_866:
 label ch23_1_scene_867:
 
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard")
+    $ fade_fx("yard", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     play sound sfx_0067
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：乗って。  [voice 15646]
@@ -897,9 +897,9 @@ label ch23_1_scene_867:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", stop_music=True)
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1150, level=200]
     $ fade_fx("town_square_ruined")
@@ -914,10 +914,10 @@ label ch23_1_scene_867:
     $ fade_fx("town_square_ruined")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t26")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # タバサ：着いた。  [voice 15649]

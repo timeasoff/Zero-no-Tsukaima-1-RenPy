@@ -7,10 +7,10 @@ label ch15_4:
 label ch15_4_scene_654:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t23")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+24]
-    $ play_bgm("t23", fadein=1.0)
+
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：さあ、行きましょう！
     $ show_sprites(("l 3 angry",))
@@ -130,17 +130,17 @@ label ch15_4_scene_654:
     # [SPRITE   lay5     reset]
     # [SPRITE   lay1     hide, reset]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx("white", stop_music=True)
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg")
+    $ dissolve_fx("cat_ak", type="cg", new_music="t17")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # アキナ：……。
     ak "…{#ch15_ak_023}"
 
@@ -236,10 +236,10 @@ label ch15_4_scene_654:
 label ch15_4_scene_655:
 
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：これまでだ、ウェザリー！
     $ show_sprites(("s 2 angry",))
@@ -278,11 +278,11 @@ label ch15_4_scene_655:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg")
+    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # サイト：な、なんだ！
     voice "ch15_s_111"
     s "W-What! Out of the clouds…{#ch15_s_111}"
@@ -352,9 +352,9 @@ label ch15_4_scene_656:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：……き、斬れって？  [voice 13126]
     $ show_sprites(("d 1", "s 4 sad"))
@@ -387,9 +387,9 @@ label ch15_4_scene_657:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：それは無責任なんじゃないか？  [voice 13128]
     $ show_sprites(("d 1", "s 2 angry"))
@@ -415,9 +415,9 @@ label ch15_4_scene_658:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ダメだ。
     $ show_sprites(("d 1", "s 2 angry"))
@@ -439,9 +439,9 @@ label ch15_4_scene_659:
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay20    hide]
     # [SPRITE   lay6     x=304, y=416]

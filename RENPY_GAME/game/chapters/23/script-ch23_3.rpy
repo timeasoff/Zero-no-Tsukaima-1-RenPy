@@ -7,10 +7,10 @@ label ch23_3:
 label ch23_3_scene_879:
 
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t31")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：姫さま。
     $ show_sprites(("l 1",))
@@ -78,9 +78,9 @@ label ch23_3_scene_880:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t31")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：頑張れよ、ルイズ。
@@ -102,9 +102,9 @@ label ch23_3_scene_881:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t31")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：それで、勝算はあるのか？  [voice 12344]
@@ -137,9 +137,9 @@ label ch23_3_scene_882:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t31")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：なるほど、死なばもろともって奴だな。  [voice 12346]
@@ -172,9 +172,9 @@ label ch23_3_scene_883:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t31")
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：行くわよ、サイト！  [voice 6734]
     $ show_sprites(("l 3", "s 2"))
@@ -198,10 +198,10 @@ label ch23_3_scene_883:
 label ch23_3_scene_884:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t4")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # ルイズ：あと少しで、屋上へ抜けるわっ！！  [voice 6735]
@@ -479,9 +479,9 @@ label ch23_3_scene_885:
     # [SPRITE   lay21    image=+1017, level=154, dir=1A]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t17")
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：ああ、やれるね。
     $ show_sprites(("ak 1", "s 2 angry"))
@@ -508,9 +508,9 @@ label ch23_3_scene_886:
     # [SPRITE   lay21    image=+1017, level=154, dir=1A]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t17")
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：卑怯だぞ！  [voice 12363]
     $ show_sprites(("ak 1", "s 2 angry"))
@@ -544,9 +544,9 @@ label ch23_3_scene_887:
     # [SPRITE   lay21    image=+1017, level=154, dir=1A]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t17")
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：やれるわけねーじゃねぇか！
     $ show_sprites(("ak 1", "s 2 angry"))
@@ -580,9 +580,9 @@ label ch23_3_scene_888:
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t17")
     play sound sfx_0065
     # [SPRITE   lay5     image=+471, level=156, dir=3B]
     # サイト：行くぜ、ルイズ！  [voice 12367]
@@ -608,10 +608,10 @@ label ch23_3_scene_888:
 label ch23_3_scene_889:
 
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：んぐはぁっ……！！  [voice 128]
     $ show_sprites(("ak 1 angry",))
@@ -741,11 +741,11 @@ label ch23_3_scene_889:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg")
+    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # ルイズ：サイト！
     voice "ch23_l_091"
     l "Saito! Look at the legendary spell I chanted!{#ch23_l_091}"
@@ -798,9 +798,9 @@ label ch23_3_scene_890:
     # [SPRITE   lay5     image=+403, level=156, dir=1B]
     # [SPRITE   lay1     image=+337, level=155, dir=2A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay5     image=+434, level=156, dir=2B]
     # サイト：ひとまずお疲れさま、ルイズ。  [voice 12379]
     $ show_sprites(("l 3 happy", "s 4"))
@@ -827,9 +827,9 @@ label ch23_3_scene_891:
     # [SPRITE   lay5     image=+403, level=156, dir=1B]
     # [SPRITE   lay1     image=+337, level=155, dir=2A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay5     image=+434, level=156, dir=2B]
     # サイト：これでどうにか、約束は果たせそうだ。  [voice 12380]
     $ show_sprites(("l 3 happy", "s 4"))
@@ -886,9 +886,9 @@ label ch23_3_scene_892:
     # [SPRITE   lay5     image=+403, level=156, dir=1B]
     # [SPRITE   lay1     image=+337, level=155, dir=2A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：今日はこれでしのげたけど、
     $ show_sprites(("l 3 happy", "s 4 sad"))
@@ -921,9 +921,9 @@ label ch23_3_scene_893:
     # [SPRITE   lay1     image=+337, level=155, dir=2A]
     # [SPRITE   lay5     image=+434, level=156, dir=2B]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+71, level=200]
-    $ fade_fx("tower")
+    $ fade_fx("tower", new_music="t4")
     # [SPRITE   lay1     image=+337, level=155, dir=2A]
     # ルイズ：それじゃ行きましょ。
     $ show_sprites(("l 3 happy", "s 4"))

@@ -183,9 +183,9 @@ label ch12_4_scene_545:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t3")
     # [SPRITE   lay21    hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -226,9 +226,9 @@ label ch12_4_scene_546:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t3")
     # サイト：（ま、いいか……。
     $ show_sprites(("ak 1 happy", "h 1"))
     th "Ah, let it be… Overthinking it means I lose, right?{#ch12_s_145}"
@@ -259,9 +259,9 @@ label ch12_4_scene_547:
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t3")
     # サイト：（し、知らないぞ……。
     $ show_sprites(("ak 1 happy", "h 1"))
     th "I don't know anything… even though Haruna really can't do housework…{#ch12_s_149}"
@@ -276,9 +276,9 @@ label ch12_4_scene_548:
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t3")
     # サイト：そ、そういえば、これからの春奈とアキナの
     $ show_sprites(("s 4 sad",))
     voice "ch12_s_150"
@@ -304,12 +304,12 @@ label ch12_4_scene_548:
     s "I see.{#ch12_s_151}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg")
+    $ fade_fx("sky", type="cg", stop_music=True)
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice — пропущено по образцу ch11_2)

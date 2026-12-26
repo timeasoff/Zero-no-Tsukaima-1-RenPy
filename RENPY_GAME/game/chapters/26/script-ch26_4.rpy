@@ -9,9 +9,9 @@ label ch26_4_scene_965:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night")
+    $ fade_fx("town_night", new_music="t17")
     # タバサ：これが本当の任務の目的……。  [voice 15715]
     $ show_sprites(("t 1", "s 2 sad"))
     voice "ch26_t_047"
@@ -397,12 +397,12 @@ label ch26_4_scene_966:
     s "Mm… Please.{#ch26_s_173}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("t_sick", type="cg")
+    $ dissolve_fx("t_sick", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
     $ play_bgm("t14", fadein=1.0)

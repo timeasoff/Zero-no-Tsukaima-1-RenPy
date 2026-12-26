@@ -9,9 +9,9 @@ label ch19_3_scene_764:
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # [LAYER    lay0     image=+658, level=160, dir=3A]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet")
+    $ fade_fx("osman_cabinet", new_music="t4")
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
@@ -215,10 +215,10 @@ label ch19_3_scene_764:
 label ch19_3_scene_765:
 
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet")
+    $ fade_fx("osman_cabinet", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # ウェザリー：さあ……殺しなさい。
@@ -527,9 +527,9 @@ label ch19_3_scene_766:
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet")
+    $ fade_fx("osman_cabinet", new_music="t3")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
@@ -653,9 +653,9 @@ label ch19_3_scene_767:
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet")
+    $ fade_fx("osman_cabinet", new_music="t3")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
@@ -714,9 +714,9 @@ label ch19_3_scene_767:
 label ch19_3_scene_768:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet")
+    $ fade_fx("osman_cabinet", new_music="t29")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：あら、タバサ。

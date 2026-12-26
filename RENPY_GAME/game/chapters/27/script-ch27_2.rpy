@@ -9,9 +9,9 @@ label ch27_2_scene_985:
     # [SPRITE   lay8     image=+797, level=160, dir=2A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：とにかく俺は納得してないですからね。  [voice 12770]
     $ show_sprites(("h 4", "s 3 sad"))
@@ -62,10 +62,10 @@ label ch27_2_scene_985:
 label ch27_2_scene_986:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t2")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+3]
-    $ play_bgm("t2", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なあ、いったいどうするつもりなんだよ？  [voice 12773]
@@ -288,9 +288,9 @@ label ch27_2_scene_987:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+3]
-    $ play_bgm("t2", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t2")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：やっぱり、ルイズかな。  [voice 12782]
     $ show_sprites(("t 1 sad", "s 3 happy"))
@@ -343,9 +343,9 @@ label ch27_2_scene_988:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+3]
-    $ play_bgm("t2", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t2")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：やっぱり、タバサかな。  [voice 12785]
     $ show_sprites(("t 1 sad", "s 3 happy"))
@@ -417,9 +417,9 @@ label ch27_2_scene_989:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+3]
-    $ play_bgm("t2", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t2")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ごめん、キュルケが先に決めて。  [voice 12788]
     $ show_sprites(("t 1 sad", "s 1 sad"))
@@ -477,9 +477,9 @@ label ch27_2_scene_990:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+3]
-    $ play_bgm("t2", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t2")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：じゃあ、ダーリン、タバサ。
     $ show_sprites(("k 1", "s 3 sad"))
@@ -515,9 +515,9 @@ label ch27_2_scene_990:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -569,9 +569,9 @@ label ch27_2_scene_991:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t14")
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：……あの。  [voice 15745]
     $ show_sprites(("t 1 shy", "s 3 sad"))
@@ -717,9 +717,9 @@ label ch27_2_scene_992:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t14")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：うん、大丈夫。  [voice 15754]
     $ show_sprites(("t 1", "s 3 sad"))
@@ -743,10 +743,10 @@ label ch27_2_scene_992:
 label ch27_2_scene_993:
 
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ fade_fx("town_square_ruined", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：街に出たのはいいけれど……。

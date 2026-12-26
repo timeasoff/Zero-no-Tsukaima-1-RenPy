@@ -152,9 +152,9 @@ label ch5_6:
                     $ show_sprites(("s 1 happy"))
                     # [lay6 +687 → k 2]
                     $ show_sprites(("k 2", "s 1 happy"))
-                    $ play_bgm("t7", fadein=1.0)
+
                     # [BG +54 → theatre_inside]
-                    $ fade_fx("theatre_inside")
+                    $ fade_fx("theatre_inside", new_music="t7")
                     # [lay5 +390 → s 1]
                     $ show_sprites(("k 2", "s 1"))
                     voice "ch5.6_s_004"
@@ -180,9 +180,9 @@ label ch5_6:
                     $ show_sprites(("s 1 happy"))
                     # [lay6 +687 → k 2]
                     $ show_sprites(("k 2", "s 1 happy"))
-                    $ play_bgm("t7", fadein=1.0)
+
                     # [BG +54 → theatre_inside]
-                    $ fade_fx("theatre_inside")
+                    $ fade_fx("theatre_inside", new_music="t7")
                     # [lay5 +390 → s 1]
                     $ show_sprites(("k 2", "s 1"))
                     voice "ch5.6_s_006"
@@ -219,9 +219,9 @@ label ch5_6:
                     $ show_sprites(("s 1 happy"))
                     # [lay6 +687 → k 2]
                     $ show_sprites(("k 2", "s 1 happy"))
-                    $ play_bgm("t7", fadein=1.0)
+
                     # [BG +54 → theatre_inside]
-                    $ fade_fx("theatre_inside")
+                    $ fade_fx("theatre_inside", new_music="t7")
                     # [lay5 +425 → s 3 happy]
                     $ show_sprites(("k 2", "s 3 happy"))
                     voice "ch5.6_s_008"
@@ -255,9 +255,9 @@ label ch5_6:
             $ show_sprites(("s 1 angry"))
             # [lay6 +695 → k 2 shy]
             $ show_sprites(("k 2 shy", "s 1 angry"))
-            $ play_bgm("t7", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t7")
             # [lay5 +390 → s 1]
             $ show_sprites(("k 2 shy", "s 1"))
             voice "ch5.6_s_010"
@@ -340,9 +340,9 @@ label ch5_6:
                     $ show_sprites(("g 1"))
                     # [lay1 +313 → l 6]
                     $ show_sprites(("l 6", "g 1"))
-                    $ play_bgm("t5", fadein=1.0)
+
                     # [BG +50 → theatre_entrance]
-                    $ fade_fx("theatre_entrance")
+                    $ fade_fx("theatre_entrance", new_music="t5")
                     # [lay1 hide]
                     $ show_sprites(("g 1"))
                     # [lay4 hide]
@@ -391,9 +391,9 @@ label ch5_6:
                     $ show_sprites(("g 1"))
                     # [lay1 +313 → l 6]
                     $ show_sprites(("l 6", "g 1"))
-                    $ play_bgm("t5", fadein=1.0)
+
                     # [BG +50 → theatre_entrance]
-                    $ fade_fx("theatre_entrance")
+                    $ fade_fx("theatre_entrance", new_music="t5")
                     # [lay1 hide]
                     $ show_sprites(("g 1"))
                     # [lay4 hide]
@@ -442,9 +442,9 @@ label ch5_6:
                     $ show_sprites(("g 1"))
                     # [lay1 +313 → l 6]
                     $ show_sprites(("l 6", "g 1"))
-                    $ play_bgm("t5", fadein=1.0)
+
                     # [BG +50 → theatre_entrance]
-                    $ fade_fx("theatre_entrance")
+                    $ fade_fx("theatre_entrance", new_music="t5")
                     th "Eat this, Guiche!{#ch5.6_th_009}"
                     # JA: （喰らえ、ギーシュ！）
                     play sound sfx_0062
@@ -490,9 +490,9 @@ label ch5_6:
             $ show_sprites(("g 1 angry"))
             # [lay1 +313 → l 6]
             $ show_sprites(("l 6", "g 1 angry"))
-            $ play_bgm("t5", fadein=1.0)
+
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance")
+            $ fade_fx("theatre_entrance", new_music="t5")
             voice "ch5.6_g_003"
             g "We were just sent shopping by Weatherby-san! Honestly!{#ch5_6_v1445}"
             # JA[1445]: ぼく達はただ、ウェザリーに買い物を / 頼まれただけだ！ / まったく！
@@ -621,9 +621,9 @@ label ch5_6:
                     $ show_sprites(("m 2"))
                     # [lay2 +506 → si 2 sad]
                     $ show_sprites(("si 2 sad", "m 2"))
-                    $ play_bgm("t6", fadein=1.0)
+
                     # [BG +38 → town]
-                    $ fade_fx("town")
+                    $ fade_fx("town", new_music="t6")
                     # [lay2 hide]
                     $ show_sprites(("m 2"))
                     # [lay5 +425 → s 3 happy]
@@ -652,9 +652,9 @@ label ch5_6:
                     $ show_sprites(("m 2"))
                     # [lay2 +506 → si 2 sad]
                     $ show_sprites(("si 2 sad", "m 2"))
-                    $ play_bgm("t6", fadein=1.0)
+
                     # [BG +38 → town]
-                    $ fade_fx("town")
+                    $ fade_fx("town", new_music="t6")
                     # [lay2 hide]
                     $ show_sprites(("m 2"))
                     # [lay5 +423 → s 3]
@@ -684,9 +684,9 @@ label ch5_6:
                     $ show_sprites(("m 2"))
                     # [lay2 +506 → si 2 sad]
                     $ show_sprites(("si 2 sad", "m 2"))
-                    $ play_bgm("t6", fadein=1.0)
+
                     # [BG +38 → town]
-                    $ fade_fx("town")
+                    $ fade_fx("town", new_music="t6")
                     # [lay2 hide]
                     $ show_sprites(("m 2"))
                     # [lay5 +425 → s 3 happy]
@@ -719,9 +719,9 @@ label ch5_6:
             $ show_sprites(("m 2 angry"))
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad", "m 2 angry"))
-            $ play_bgm("t6", fadein=1.0)
+
             # [BG +38 → town]
-            $ fade_fx("town")
+            $ fade_fx("town", new_music="t6")
             # [lay2 x=144]
             $ show_sprites(("s 3 sad", "m 2 angry"))
             # [lay5 +431 → s 3 shy]
@@ -898,9 +898,9 @@ label ch5_6:
                     $ show_sprites(None)
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
-                    $ play_bgm("t9", fadein=1.0)
+
                     # [BG +41 → room_bed]
-                    $ fade_fx("room_bed")
+                    $ fade_fx("room_bed", new_music="t9")
                     # [lay5 +390 → s 1]
                     $ show_sprites(("s 1"))
                     # [lay0 +632 → t 5]
@@ -940,9 +940,9 @@ label ch5_6:
                     $ show_sprites(None)
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
-                    $ play_bgm("t9", fadein=1.0)
+
                     # [BG +41 → room_bed]
-                    $ fade_fx("room_bed")
+                    $ fade_fx("room_bed", new_music="t9")
                     # [lay5 +390 → s 1]
                     $ show_sprites(("s 1"))
                     # [lay0 +632 → t 5]
@@ -995,9 +995,9 @@ label ch5_6:
                     $ show_sprites(None)
                     # [lay5 +396 → s 1 sad]
                     $ show_sprites(("s 1 sad"))
-                    $ play_bgm("t9", fadein=1.0)
+
                     # [BG +41 → room_bed]
-                    $ fade_fx("room_bed")
+                    $ fade_fx("room_bed", new_music="t9")
                     # [lay5 +390 → s 1]
                     $ show_sprites(("s 1"))
                     # [lay0 +632 → t 5]
@@ -1040,9 +1040,9 @@ label ch5_6:
             # [if         if(isJump())] — не портируется
             # [RESET      reset()] — сброс сцены: спрайты скрываются
             $ show_sprites(None)
-            $ play_bgm("t9", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t9")
             # [lay8 +775 → h 3]
             $ show_sprites(("h 3"))
             voice "ch5.6_h_013"

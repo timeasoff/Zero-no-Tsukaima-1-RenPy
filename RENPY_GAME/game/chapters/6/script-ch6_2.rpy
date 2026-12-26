@@ -66,6 +66,7 @@ label ch6_2:
     $ show_sprites(("h 5 sad", "s 1 angry"))
     voice "ch6.2_s_007"
     s "Uh, hey! Princess, let's go look over there!"
+    $ fade_fx("town_square")
     $ show_sprites(("s 1 sad",))
     voice "ch6.2_s_008"
     s "Whew…"
@@ -187,6 +188,7 @@ label ch6_2_s365:
     voice "ch6.2_shopkeeper_001"
     shopkeeper "Here you go! Sorry to keep you waiting!"
     $ show_sprites(None)
+    $ dissolve_fx("h_table", type="cg")
     voice "ch6.2_s_025"
     s "There it is! Go on, try it. The meat dishes here are delicious!"
     voice "ch6.2_h_023"
@@ -199,8 +201,6 @@ label ch6_2_s365:
     s "A-are you going to do that here too?"
     voice "ch6.2_h_025"
     h "Then I shall partake… Munch."
-    # [EVENT_CG event image=+260, level=80]
-    $ dissolve_fx("h_table", type="cg")
     $ show_sprites(None)
     voice "ch6.2_s_028"
     s "How is it? How is it?"
@@ -211,15 +211,18 @@ label ch6_2_s365:
     h "It is delicious!"
     voice "ch6.2_s_029"
     s "See?"
+    $ dissolve_fx("h_table", type="cg")
     voice "ch6.2_h_027"
     h "Do you all always eat such delicious food?"
     voice "ch6.2_s_030"
     s "The food at the castle is probably fancier, but this place is pretty good too, right?"
     th "It seems to have cheered her up. Whether the food had anything to do with it, I have no idea."
+    $ dissolve_fx("h_table_2", type="cg")
     voice "ch6.2_h_028"
     h "You know so much, familiar."
     voice "ch6.2_s_031"
     s "Not really. I know absolutely nothing about this world… I mean, this country."
+    $ dissolve_fx("h_table", type="cg")
     voice "ch6.2_h_029"
     h "Ah, now that you mention it, that is true."
     voice "ch6.2_s_032"
@@ -352,6 +355,7 @@ label ch6_2_s370:
     voice "ch6.2_s_053"
     s "Is that how it is…?"
     th "But if I go back now, Louise will beat me to death for making her act on her honest feelings."
+    $ fade_fx("room_bed_night", new_music="t29", restart_music=True)
     $ show_sprites(("l 1 angry",))
     voice "ch6.2_l_001"
     l "Now then, my excellent familiar, would you explain how this happened?"

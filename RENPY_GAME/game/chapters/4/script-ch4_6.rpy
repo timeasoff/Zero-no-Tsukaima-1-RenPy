@@ -176,10 +176,10 @@ label ch4_6:
     voice "ch4.6_ak_002"
     unk_ak "…Heh."
     # JA[58]: ……ふっ。
-    stop music fadeout 1.0
+
     # [lay21 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
     # [BATTLE battleInit battleInit((0x02000000 +59))] — система боя не реализована, вызов не переносится
     # [BATTLE battleAdd  battleAdd("サイト")] — система боя не реализована, вызов не переносится
     # [BATTLE battleAdd  battleAdd("ルイズ")] — система боя не реализована, вызов не переносится
@@ -235,13 +235,13 @@ label ch4_6:
     voice "ch4.6_l_009"
     l "Uuaah… kuuhhh!!!"
     # JA[6144]: ぅぁ……くううっ！！！
-    stop music fadeout 1.0
+
     # [TRANS   trans("crossfade", 0)] — переход выполняется fade_fx
     # [lay1 hide]
     # [lay5 hide]
     # [lay19 hide]
     # [BG +89 → sky_evening]
-    $ fade_fx("sky_evening", type="cg")
+    $ fade_fx("sky_evening", type="cg", stop_music=True)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "….\n….\n…."
     # JA: ………。 / ……。 / …。
@@ -765,9 +765,9 @@ label date_louise_ch4_6:
         "She really is hardworking, isn't she?":
             # JA: ルイズは努力家なんだな
             # ==== SCENE 1085 ====
-            $ play_bgm("t5", fadein=1.0)
+
             # [EVENT_CG +202 → l_read_2]
-            $ fade_fx("l_read_2", type="cg")
+            $ fade_fx("l_read_2", type="cg", new_music="t5")
             voice "ch4.6_s_035"
             s "Louise really is incredibly serious, isn't she?"
             # JA[8553]: ルイズって、凄く真面目だよな。
@@ -791,9 +791,9 @@ label date_louise_ch4_6:
         "Why not try doing it without relying on books?":
             # JA: 本に頼らないってどうだ？
             # ==== SCENE 1086 ====
-            $ play_bgm("t5", fadein=1.0)
+
             # [EVENT_CG +202 → l_read_2]
-            $ fade_fx("l_read_2", type="cg")
+            $ fade_fx("l_read_2", type="cg", new_music="t5")
             # [lay5 hide]
             voice "ch4.6_s_038"
             s "Why not try doing it without relying on books?"
@@ -820,9 +820,9 @@ label date_louise_ch4_6:
         "Why not ask Tabitha about it?":
             # JA: タバサに聞いてみるのは？
             # ==== SCENE 1087 ====
-            $ play_bgm("t5", fadein=1.0)
+
             # [EVENT_CG +202 → l_read_2]
-            $ fade_fx("l_read_2", type="cg")
+            $ fade_fx("l_read_2", type="cg", new_music="t5")
             voice "ch4.6_s_040"
             s "If it's about books, maybe you should ask Tabitha about it?"
             # JA[8558]: 本のことだったらさ、タバサにでも相談した方が / いいんじゃないのか？
@@ -842,9 +842,9 @@ label date_louise_ch4_6:
             # JA[4726]: それはそうでしょうけど、まぁいいわ。 / 魔法学院に帰ったら、一度相談にのってもらう / ことにする。
 
     # ==== SCENE 1088 (переход после вариантов) ====
-    $ play_bgm("t5", fadein=1.0)
+
     # [EVENT_CG +202 → l_read_2]
-    $ fade_fx("l_read_2", type="cg")
+    $ fade_fx("l_read_2", type="cg", new_music="t5")
     voice "ch4.6_s_042"
     s "You're going to start investigating the Bomb User tomorrow, aren't you?"
     # JA[8560]: どうせ明日から、爆弾使いの調査を / 始めるんだろ？
@@ -1042,9 +1042,9 @@ label date_siesta_ch4_6:
             # ==== SCENE 1090 ====
             # [lay2 +546 → si 6 happy]
             # [lay5 +418 → s 5 sad]
-            $ play_bgm("t6", fadein=1.0)
+
             # [BG +70 → royal_room_night]
-            $ fade_fx("royal_room_night")
+            $ fade_fx("royal_room_night", new_music="t6")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_054"
@@ -1075,9 +1075,9 @@ label date_siesta_ch4_6:
             $ show_sprites(("si 6 happy", "s 5 happy"))
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
-            $ play_bgm("t6", fadein=1.0)
+
             # [BG +70 → royal_room_night]
-            $ fade_fx("royal_room_night")
+            $ fade_fx("royal_room_night", new_music="t6")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_057"
@@ -1106,9 +1106,9 @@ label date_siesta_ch4_6:
             $ show_sprites(("si 6 happy", "s 6 sad"))
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("si 6 happy", "s 5 sad"))
-            $ play_bgm("t6", fadein=1.0)
+
             # [BG +70 → royal_room_night]
-            $ fade_fx("royal_room_night")
+            $ fade_fx("royal_room_night", new_music="t6")
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_059"
@@ -1125,9 +1125,9 @@ label date_siesta_ch4_6:
     # [lay2 +550 → si 6 sad]
     # [lay5 +414 → s 5 happy]
     $ show_sprites(("si 6 sad", "s 5 happy"))
-    $ play_bgm("t6", fadein=1.0)
+
     # [BG +70 → royal_room_night]
-    $ fade_fx("royal_room_night")
+    $ fade_fx("royal_room_night", new_music="t6")
     # [lay5 +445 → s 6]
     $ show_sprites(("si 6 sad", "s 6"))
     voice "ch4.6_s_060"
@@ -1321,9 +1321,9 @@ label date_haruna_ch4_6:
             # ==== SCENE 1095 ====
             # [lay7 +973 → ha 3]
             # [lay5 +445 → s 6]
-            $ play_bgm("t10", fadein=1.0)
+
             # [BG +70 → royal_room_night]
-            $ fade_fx("royal_room_night")
+            $ fade_fx("royal_room_night", new_music="t10")
             # [lay5 +414 → s 5 happy]
             $ show_sprites(("ha 3", "s 5 happy"))
             voice "ch4.6_s_077"
@@ -1356,9 +1356,9 @@ label date_haruna_ch4_6:
             $ show_sprites(("ha 3", "s 6 happy"))
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
-            $ play_bgm("t10", fadein=1.0)
+
             # [BG +70 → royal_room_night]
-            $ fade_fx("royal_room_night")
+            $ fade_fx("royal_room_night", new_music="t10")
             # [lay5 +412 → s 5]
             $ show_sprites(("ha 3", "s 5"))
             voice "ch4.6_s_080"
@@ -1391,9 +1391,9 @@ label date_haruna_ch4_6:
             # [lay7 +973 → ha 3]
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3", "s 6"))
-            $ play_bgm("t10", fadein=1.0)
+
             # [BG +70 → royal_room_night]
-            $ fade_fx("royal_room_night")
+            $ fade_fx("royal_room_night", new_music="t10")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("ha 3", "s 6 sad"))
             voice "ch4.6_s_083"
@@ -1426,9 +1426,9 @@ label date_haruna_ch4_6:
     $ show_sprites(("ha 3 happy", "s 6"))
     # [lay5 +447 → s 6 happy]
     $ show_sprites(("ha 3 happy", "s 6 happy"))
-    $ play_bgm("t10", fadein=1.0)
+
     # [BG +70 → royal_room_night]
-    $ fade_fx("royal_room_night")
+    $ fade_fx("royal_room_night", new_music="t10")
     # [lay7 +973 → ha 3]
     $ show_sprites(("ha 3", "s 6 happy"))
     voice "ch4.6_ha_026"
@@ -1681,9 +1681,9 @@ label date_henrietta_ch4_6:
             # ==== SCENE 1100 ====
             # [lay8 +786 → h 2]
             # [lay5 +418 → s 5 sad]
-            $ play_bgm("t9", fadein=1.0)
+
             # [BG +64 → royal_hallway_night]
-            $ fade_fx("royal_hallway_night")
+            $ fade_fx("royal_hallway_night", new_music="t9")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 2", "s 6 sad"))
             voice "ch4.6_s_101"
@@ -1716,9 +1716,9 @@ label date_henrietta_ch4_6:
             # [lay8 +786 → h 2]
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
-            $ play_bgm("t9", fadein=1.0)
+
             # [BG +64 → royal_hallway_night]
-            $ fade_fx("royal_hallway_night")
+            $ fade_fx("royal_hallway_night", new_music="t9")
             # [lay5 +412 → s 5]
             $ show_sprites(("h 2", "s 5"))
             voice "ch4.6_s_104"
@@ -1751,9 +1751,9 @@ label date_henrietta_ch4_6:
             $ show_sprites(("h 2", "s 6 sad"))
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 2", "s 5 sad"))
-            $ play_bgm("t9", fadein=1.0)
+
             # [BG +64 → royal_hallway_night]
-            $ fade_fx("royal_hallway_night")
+            $ fade_fx("royal_hallway_night", new_music="t9")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 2", "s 6 sad"))
             voice "ch4.6_s_106"
@@ -1798,9 +1798,9 @@ label date_henrietta_ch4_6:
     # ==== SCENE 1103 (переход после вариантов) ====
     # [lay8 +786 → h 2]
     # [lay5 +451 → s 6 sad]
-    $ play_bgm("t9", fadein=1.0)
+
     # [BG +64 → royal_hallway_night]
-    $ fade_fx("royal_hallway_night")
+    $ fade_fx("royal_hallway_night", new_music="t9")
     # [lay8 +786 → h 2]
     voice "ch4.6_h_032"
     h "Ah, we've arrived. This is your room, familiar."

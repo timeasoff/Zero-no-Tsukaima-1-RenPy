@@ -46,9 +46,9 @@ label ch5_4:
     $ fade_fx("black", new_music="t27")
     # [BG hide]
     $ fade_fx("black")
-    stop music fadeout 1.0
+
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
 
     # [移動] → next(1383): extra-блок ch5_4_a
     call ch5_4_a from _call_ch5_4_a
@@ -61,9 +61,9 @@ label ch5_4:
     $ fade_fx("black", new_music="t27")
     # [BG hide]
     $ fade_fx("black")
-    stop music fadeout 1.0
+
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
 
     # [移動] → next(1388): extra-блок ch5_4_b
     call ch5_4_b from _call_ch5_4_b
@@ -76,9 +76,9 @@ label ch5_4:
     $ fade_fx("black", new_music="t27")
     # [BG hide]
     $ fade_fx("black")
-    stop music fadeout 1.0
+
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
 
     # [移動] → next(1393): extra-блок ch5_4_c
     call ch5_4_c from _call_ch5_4_c
@@ -91,9 +91,9 @@ label ch5_4:
     $ fade_fx("black", new_music="t27")
     # [BG hide]
     $ fade_fx("black")
-    stop music fadeout 1.0
+
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
 
     # [移動] → next(1398): extra-блок ch5_4_d
     call ch5_4_d from _call_ch5_4_d
@@ -106,9 +106,9 @@ label ch5_4:
     $ fade_fx("black", new_music="t27")
     # [BG hide]
     $ fade_fx("black")
-    stop music fadeout 1.0
+
     # [BG hide]
-    $ fade_fx("black")
+    $ fade_fx("black", stop_music=True)
 
     # [移動] → next(1403): extra-блок ch5_4_e
     call ch5_4_e from _call_ch5_4_e
@@ -171,9 +171,9 @@ label ch5_4_a:
             $ show_sprites(("w 1 angry"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
-            $ play_bgm("t6", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t6")
             # [lay2 hide]
             $ show_sprites(("w 1 angry"))
             # [lay5 +394 → s 1 angry]
@@ -223,9 +223,9 @@ label ch5_4_a:
             $ show_sprites(("w 1 angry"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
-            $ play_bgm("t6", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t6")
             # [lay2 hide]
             $ show_sprites(("w 1 angry"))
             # [lay5 +390 → s 1]
@@ -260,9 +260,9 @@ label ch5_4_a:
             $ show_sprites(("w 1 angry"))
             # [lay2 +506 → si 2 sad]
             $ show_sprites(("w 1 angry", "si 2 sad"))
-            $ play_bgm("t6", fadein=1.0)
+
             # [BG +54 → theatre_inside]
-            $ fade_fx("theatre_inside")
+            $ fade_fx("theatre_inside", new_music="t6")
             # [lay2 hide]
             $ show_sprites(("w 1 angry"))
             # [lay5 +427 → s 3 angry]
@@ -285,9 +285,9 @@ label ch5_4_a:
     $ show_sprites(("w 1 sad"))
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("w 1 sad", "s 1 sad"))
-    $ play_bgm("t6", fadein=1.0)
+
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t6")
     # [lay20 hide]
     $ show_sprites(("s 1 sad"))
     # [lay2 +500 → si 2]
@@ -364,9 +364,9 @@ label ch5_4_b:
             $ show_sprites(None)
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
-            $ play_bgm("t8", fadein=1.0)
+
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance")
+            $ fade_fx("theatre_entrance", new_music="t8")
             th "What book could she be reading? L-let me just peek…{#ch5_4_th_010}"
             # JA: （どんな本を読んでるんだろう？ / 　そ、そぉっと覗いてみて……）
             voice "ch5.4_t_001"
@@ -386,9 +386,9 @@ label ch5_4_b:
             $ show_sprites(None)
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
-            $ play_bgm("t8", fadein=1.0)
+
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance")
+            $ fade_fx("theatre_entrance", new_music="t8")
             th "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}"
             # JA: （読書の邪魔をしたら悪いな……。 / 　こりゃ撤退したほうがいいかな？）
             voice "ch5.4_t_002"
@@ -410,9 +410,9 @@ label ch5_4_b:
             $ show_sprites(None)
             # [lay0 +632 → t 5]
             $ show_sprites(("t 5"))
-            $ play_bgm("t8", fadein=1.0)
+
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance")
+            $ fade_fx("theatre_entrance", new_music="t8")
             th "She's reading it with such dedication…{#ch5_4_th_012}"
             # JA: （ずいぶんと熱心に読んでるなぁ……）
             th "Tabitha, quietly reading a book like this… she's like a princess from some country, like a doll…{#ch5_4_th_013}"
@@ -441,9 +441,9 @@ label ch5_4_b:
     $ show_sprites(("s 1 angry"))
     # [lay0 +632 → t 5]
     $ show_sprites(("t 5", "s 1 angry"))
-    $ play_bgm("t8", fadein=1.0)
+
     # [BG +50 → theatre_entrance]
-    $ fade_fx("theatre_entrance")
+    $ fade_fx("theatre_entrance", new_music="t8")
     # [lay5 +390 → s 1]
     $ show_sprites(("t 5", "s 1"))
     voice "ch5.4_s_012"
@@ -631,9 +631,9 @@ label ch5_4_c:
             $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
-            $ play_bgm("t9", fadein=1.0)
+
             # [BG +58 → town_square]
-            $ fade_fx("town_square")
+            $ fade_fx("town_square", new_music="t9")
             # [lay19 x=304]
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
@@ -678,9 +678,9 @@ label ch5_4_c:
             $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
-            $ play_bgm("t9", fadein=1.0)
+
             # [BG +58 → town_square]
-            $ fade_fx("town_square")
+            $ fade_fx("town_square", new_music="t9")
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             voice "ch5.4_s_024"
@@ -708,9 +708,9 @@ label ch5_4_c:
             $ show_sprites(None)
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("s 3 sad"))
-            $ play_bgm("t9", fadein=1.0)
+
             # [BG +58 → town_square]
-            $ fade_fx("town_square")
+            $ fade_fx("town_square", new_music="t9")
             # [lay5 +390 → s 1]
             $ show_sprites(("s 1"))
             voice "ch5.4_s_026"
@@ -743,9 +743,9 @@ label ch5_4_c:
     $ show_sprites(("ha 2 sad"))
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("ha 2 sad", "s 3 sad"))
-    $ play_bgm("t9", fadein=1.0)
+
     # [BG +58 → town_square]
-    $ fade_fx("town_square")
+    $ fade_fx("town_square", new_music="t9")
     # [lay7 hide]
     $ show_sprites(("s 3 sad"))
     # [lay1 +313 → l 6]
@@ -845,9 +845,9 @@ label ch5_4_d:
             $ show_sprites(("s 3 sad"))
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
-            $ play_bgm("t7", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t7")
             # [lay5 +427 → s 3 angry]
             $ show_sprites(("k 2 sad", "s 3 angry"))
             voice "ch5.4_s_033"
@@ -874,9 +874,9 @@ label ch5_4_d:
             $ show_sprites(("s 3 sad"))
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
-            $ play_bgm("t7", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t7")
             # [lay5 +429 → s 3 sad]
             voice "ch5.4_s_035"
             s "Hey, come back to rehearsal…"
@@ -913,9 +913,9 @@ label ch5_4_d:
             $ show_sprites(("s 3 sad"))
             # [lay6 +693 → k 2 sad]
             $ show_sprites(("k 2 sad", "s 3 sad"))
-            $ play_bgm("t7", fadein=1.0)
+
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed")
+            $ fade_fx("room_bed", new_music="t7")
             # [lay5 +429 → s 3 sad]
             voice "ch5.4_s_038"
             s "W-well, I want to slack off too, but…"
@@ -946,9 +946,9 @@ label ch5_4_d:
     $ show_sprites(("s 3 angry"))
     # [lay6 +689 → k 2 happy]
     $ show_sprites(("k 2 happy", "s 3 angry"))
-    $ play_bgm("t7", fadein=1.0)
+
     # [BG +41 → room_bed]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t7")
     # [lay6 +687 → k 2]
     $ show_sprites(("k 2", "s 3 angry"))
     voice "ch5.4_k_010"
@@ -1045,9 +1045,9 @@ label ch5_4_e:
             $ show_sprites(("s 1 sad"))
             # [lay4 +570 → g 2 angry]
             $ show_sprites(("g 2 angry", "s 1 sad"))
-            $ play_bgm("t18", fadein=1.0)
+
             # [BG +38 → town]
-            $ fade_fx("town")
+            $ fade_fx("town", new_music="t18")
             # [lay5 +390 → s 1]
             $ show_sprites(("g 2 angry", "s 1"))
             voice "ch5.4_s_046"
@@ -1098,9 +1098,9 @@ label ch5_4_e:
             $ show_sprites(("s 1 sad"))
             # [lay4 +570 → g 2 angry]
             $ show_sprites(("g 2 angry", "s 1 sad"))
-            $ play_bgm("t18", fadein=1.0)
+
             # [BG +38 → town]
-            $ fade_fx("town")
+            $ fade_fx("town", new_music="t18")
             # [lay5 +390 → s 1]
             $ show_sprites(("g 2 angry", "s 1"))
             voice "ch5.4_s_048"
@@ -1140,9 +1140,9 @@ label ch5_4_e:
             $ show_sprites(("s 1 sad"))
             # [lay4 +570 → g 2 angry]
             $ show_sprites(("g 2 angry", "s 1 sad"))
-            $ play_bgm("t18", fadein=1.0)
+
             # [BG +38 → town]
-            $ fade_fx("town")
+            $ fade_fx("town", new_music="t18")
             # [lay5 +396 → s 1 sad]
             voice "ch5.4_s_050"
             s "It's always like that, isn't it?"
@@ -1185,9 +1185,9 @@ label ch5_4_e:
     $ show_sprites(("m 2 sad"))
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1", "m 2 sad"))
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG +38 → town]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t18")
     voice "ch5.4_s_053"
     s "Hey, aren't you going back to rehearse on the stage?"
     # JA[9925]: なあ、舞台の練習に戻らないのか？

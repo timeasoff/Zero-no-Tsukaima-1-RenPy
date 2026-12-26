@@ -25,10 +25,10 @@ label ch17_1_scene_670:
     th "No real results, and we still don't know who the bomb-thrower is—everyone's on edge…{#ch17_s_003}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    $ fade_fx("white", stop_music=True)
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -43,10 +43,10 @@ label ch17_1_scene_670:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("classroom")
+    $ fade_fx("classroom", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：もう一度言ってみなさいよ、キュルケ？  [voice 6259]
     $ show_sprites(("l 1 angry",))
@@ -90,9 +90,9 @@ label ch17_1_scene_671:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("classroom")
+    $ fade_fx("classroom", new_music="t29")
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ルイズ、いい加減にしろよ。
@@ -126,9 +126,9 @@ label ch17_1_scene_672:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("classroom")
+    $ fade_fx("classroom", new_music="t29")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：なあ、キュルケ。
@@ -157,9 +157,9 @@ label ch17_1_scene_673:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("classroom")
+    $ fade_fx("classroom", new_music="t29")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：タバサ、２人を止めてくれよ。  [voice 11710]
@@ -192,9 +192,9 @@ label ch17_1_scene_674:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("classroom")
+    $ fade_fx("classroom", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     x=144, y=416]
     # [LAYER    lay0     x=304, y=416]
@@ -298,9 +298,9 @@ label ch17_1_scene_674:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
@@ -465,12 +465,12 @@ label ch17_1_scene_674:
     c "No, no. Come anytime.{#ch17_c_009}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet")
+    $ fade_fx("osman_cabinet", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
@@ -508,10 +508,10 @@ label ch17_1_scene_674:
 label ch17_1_scene_675:
 
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：女王陛下、ラ・ヴァリエール公爵家三女、
     $ show_sprites(("soldier 1",))
@@ -608,9 +608,9 @@ label ch17_1_scene_675:
     # [SPRITE   lay15    hide]
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
     $ play_bgm("t27", fadein=1.0)
@@ -732,9 +732,9 @@ label ch17_1_scene_675:
 label ch17_1_scene_676:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("s_h_lie", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg", new_music="t27")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
@@ -782,9 +782,9 @@ label ch17_1_scene_676:
 label ch17_1_scene_677:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("s_h_lie", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg", new_music="t27")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -820,9 +820,9 @@ label ch17_1_scene_677:
 label ch17_1_scene_678:
 
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("s_h_lie", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg", new_music="t27")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -864,9 +864,9 @@ label ch17_1_scene_679:
 
     # [SPRITE   lay8     image=+803, level=154, dir=2A]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t27")
     # アンリエッタ：おそらくですが、これを機会に、
     $ show_sprites(("h 4 sad",))
     voice "ch17_h_015"
@@ -942,10 +942,10 @@ label ch17_1_scene_679:
 label ch17_1_scene_680:
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", new_music="t17")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # 将校：爆破事件の犯人が、城を狙ってきたのか？  [voice 4309]
     voice "ch17_commander_012"
     commander "Has the bomber come for the castle?{#ch17_commander_012}"
@@ -1024,9 +1024,9 @@ label ch17_1_scene_680:
 label ch17_1_scene_681:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", new_music="t17")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -1054,9 +1054,9 @@ label ch17_1_scene_681:
 label ch17_1_scene_682:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", new_music="t17")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -1089,9 +1089,9 @@ label ch17_1_scene_682:
 label ch17_1_scene_683:
 
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", new_music="t17")
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]

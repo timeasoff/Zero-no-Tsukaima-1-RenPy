@@ -656,7 +656,9 @@ label ch6_s1429:
     h "Yes?{#ch6_h_032}"
     # JA[478]: はい？
     # [BGM stop=1000][BGM +30 → t29]
-    $ play_bgm("t29", fadein=1.0)
+    stop music fadeout 1.0
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     voice "ch6_unk_002"
     unk "Hmm. Height… hair color… You match the description of the person we have orders to find. Come with me to the guard post.{#ch6_unk_002}"
     # JA[4219]: ふむ、身長……髪の色……。 捜索命令のある人物の特徴と合うな。 お前、ちょっと詰め所まで来てもらおう。
@@ -1157,6 +1159,6 @@ label ch6_s1448:
     h "Then let us go somewhere else as well.{#ch6_h_070}"
     # JA[515]: それでは、他の所にも行ってみましょう。
     # [BGM stop=1000][SPRITE hide][BG hide]
-    stop music fadeout 1.0
-    $ fade_fx("black")
+
+    $ fade_fx("black", stop_music=True)
     jump ch6_2  # return to the continuation after route extras

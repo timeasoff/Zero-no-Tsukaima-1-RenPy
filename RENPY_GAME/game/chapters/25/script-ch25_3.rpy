@@ -7,10 +7,10 @@ label ch25_3:
 label ch25_3_scene_933:
 
     # [BG       stage    image=+45, level=200]
-    $ fade_fx("cafe_evening")
+    $ fade_fx("cafe_evening", new_music="t30")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：サイト。
     $ show_sprites(("l 1 sad",))
@@ -109,9 +109,9 @@ label ch25_3_scene_933:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [EVENT_CG event    image=+246, level=80]
-    $ dissolve_fx("k_t", type="cg")
+    $ dissolve_fx("k_t", type="cg", new_music="t14")
     # [TRANS trans("crossfade", 1000)]
     # タバサ：……。
     t "…{#ch25_t_053}"
@@ -169,10 +169,10 @@ label ch25_3_scene_933:
     th "… … …"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [BG       stage    hide]
     # [BG       stage    image=+45, level=200]
-    $ fade_fx("cafe_evening")
+    $ fade_fx("cafe_evening", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
     $ play_bgm("t30", fadein=1.0)
@@ -520,10 +520,10 @@ label ch25_3_scene_1214:
         jump ch26
 
     # [BG       stage    image=+87, level=200]
-    $ fade_fx("forest_night")
+    $ fade_fx("forest_night", new_music="t14")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：やれやれ、なんだかやっかいなことに
     $ show_sprites(("s 3 sad",))
@@ -620,9 +620,9 @@ label ch25_3_scene_1214:
 label ch25_3_scene_1215:
 
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("t_s_up", type="cg")
+    $ dissolve_fx("t_s_up", type="cg", new_music="t14")
     # サイト：旅の目印に使ってたのかな。  [voice 9000]
     voice "ch25_s_146"
     s "Maybe they used them as landmarks while traveling.{#ch25_s_146}"
@@ -649,9 +649,9 @@ label ch25_3_scene_1215:
 label ch25_3_scene_1216:
 
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("t_s_up", type="cg")
+    $ dissolve_fx("t_s_up", type="cg", new_music="t14")
     # サイト：占いに使われてるね。  [voice 9003]
     voice "ch25_s_149"
     s "They're used for fortune-telling.{#ch25_s_149}"
@@ -687,9 +687,9 @@ label ch25_3_scene_1216:
 label ch25_3_scene_1217:
 
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("t_s_up", type="cg")
+    $ dissolve_fx("t_s_up", type="cg", new_music="t14")
     # サイト：時刻とか見たり。  [voice 9007]
     voice "ch25_s_153"
     s "To tell the time, and such.{#ch25_s_153}"
@@ -720,9 +720,9 @@ label ch25_3_scene_1217:
 label ch25_3_scene_1218:
 
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("t_s_up", type="cg")
+    $ dissolve_fx("t_s_up", type="cg", new_music="t14")
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [EVENT_CG event    hide]

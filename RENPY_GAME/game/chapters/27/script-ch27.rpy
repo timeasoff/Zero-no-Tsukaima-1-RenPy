@@ -12,10 +12,10 @@ label ch27_1_scene_972:
 
     # [TITLE title("ハルナの秘密")]
     # [EVENT_CG event    image=+98, level=80]
-    $ dissolve_fx("terrorist3", type="cg")
+    $ dissolve_fx("terrorist3", type="cg", new_music="t17")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # アキナ：アハハハハハハハッ！
     voice "ch27_ak_001"
     ak "A-ha-ha-ha-ha! Burn, break, crumble away!{#ch27_ak_001}"
@@ -71,10 +71,10 @@ label ch27_1_scene_972:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay21    hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    $ fade_fx("white", stop_music=True)
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1145, level=200]
@@ -90,10 +90,10 @@ label ch27_1_scene_972:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     play sound sfx_0082
     play sound sfx_0057
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -258,9 +258,9 @@ label ch27_1_scene_973:
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：トリステインを助けるためってことはないか？  [voice 12719]
     $ show_sprites(("g 1 sad", "s 1 sad"))
@@ -286,9 +286,9 @@ label ch27_1_scene_974:
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：トリステインの混乱に乗じて攻める気か。  [voice 12721]
     $ show_sprites(("g 1 sad", "s 3 sad"))
@@ -357,9 +357,9 @@ label ch27_1_scene_975:
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：実は黒幕がレコン・キスタだった？  [voice 12724]
     $ show_sprites(("g 1 sad", "s 3 sad"))
@@ -410,9 +410,9 @@ label ch27_1_scene_976:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：っていうかさ。
@@ -528,9 +528,9 @@ label ch27_1_scene_977:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：タバサに任せた方がいいって。  [voice 12732]
     $ show_sprites(("l 1 angry", "s 1"))
@@ -603,9 +603,9 @@ label ch27_1_scene_978:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：アキナに勝ったあとのことが心配なんだ。  [voice 12736]
     $ show_sprites(("l 1 angry", "s 1 sad"))
@@ -642,9 +642,9 @@ label ch27_1_scene_979:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：みんなのことが心配なんだ。  [voice 12739]
     $ show_sprites(("l 1 angry", "s 1 sad"))
@@ -716,9 +716,9 @@ label ch27_1_scene_980:
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t17")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：……。
     t "…{#ch27_t_007}"
@@ -788,10 +788,10 @@ label ch27_1_scene_980:
 label ch27_1_scene_981:
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ fade_fx("royal_hallway", new_music="t20")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：で、ルイズ……。
@@ -965,9 +965,9 @@ label ch27_1_scene_982:
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：反対ですよ、絶対反対っ！！  [voice 12757]
     $ show_sprites(("h 4 sad", "s 1 angry"))
@@ -1020,9 +1020,9 @@ label ch27_1_scene_983:
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：お姫さまが許可を出すのなら、まあ……。  [voice 12762]
     $ show_sprites(("h 4 sad", "s 1 sad"))
@@ -1071,9 +1071,9 @@ label ch27_1_scene_984:
     # [SPRITE   lay8     image=+803, level=160, dir=2A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [BGM      bgm      play=+21]
-    $ play_bgm("t20", fadein=1.0)
+
     # [BG       stage    image=+35, level=200]
-    $ fade_fx("royal_reception_room")
+    $ fade_fx("royal_reception_room", new_music="t20")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：使う場所が問題だって言ってるんです！  [voice 12765]
     $ show_sprites(("h 4 sad", "s 1 angry"))

@@ -140,8 +140,8 @@ label hallway_ch2_2:
     l "Ah, no, it's nothing. M-my stupid familiar just said something about the toilet, ohohoho."
 
     ## а тут черный экран
-    stop music fadeout 1.0
-    $ fade_fx("black")
+
+    $ fade_fx("black", stop_music=True)
 
     th "I've got a feeling I'm in for quite a scolding when I get back…"
 
@@ -253,7 +253,7 @@ label l_room_ch2_2:
 
     play sound open_door
 
-    $ fade_fx("louise_room", new_music="t29", sprites=("si 1 angry",))
+    $ fade_fx("louise_room", new_music="t29", sprites=("si 1 angry",), restart_music=True)
     voice "ch2.2_si_002"
     si "Haruna-san, how are you feeling? W-wait, why on earth is Saito-san here!?"
 

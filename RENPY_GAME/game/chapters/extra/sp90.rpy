@@ -8,10 +8,10 @@ label sp90_scene_1534:
 label sp90_scene_1535:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # この、バカ犬っ！
     voice "sp90_s1535_003"
     l "You stupid dog!"
@@ -96,10 +96,10 @@ label sp90_scene_1535:
 label sp90_scene_1536:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # この、バカ犬っ！
     voice "sp90_s1536_003"
     l "You stupid dog!"
@@ -180,10 +180,10 @@ label sp90_scene_1536:
 label sp90_scene_1537:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ほんっとうにっ！！何度言っても分からないバカ犬ねっっ！！
     voice "sp90_s1537_003"
     l "Really now!! You're a stupid dog who never listens, no matter how many times I tell you!!{#sp90_s1537_003}"
@@ -277,10 +277,10 @@ label sp90_scene_1537:
 label sp90_scene_1538:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ホントにうちのバカ犬ときたら、節操がないんだから……。
     voice "sp90_s1538_003"
     l "Honestly, my stupid dog has no shame at all……{#sp90_s1538_003}"
@@ -319,10 +319,10 @@ label sp90_scene_1538:
 label sp90_scene_1539:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # やっぱり、バカ犬に首輪をつけるのは飼い主としての義務のようね。
     voice "sp90_s1539_003"
     l "After all, putting a collar on a stupid dog seems to be a pet owner's duty.{#sp90_s1539_003}"
@@ -372,10 +372,10 @@ label sp90_scene_1539:
 label sp90_scene_1540:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ……くっ、首輪よ！やっぱりバカ犬には首輪が必要なようね！
     voice "sp90_s1540_003"
     l "……Kuh, a collar! It seems a stupid dog really does need a collar!{#sp90_s1540_003}"
@@ -425,10 +425,10 @@ label sp90_scene_1540:
 label sp90_scene_1541:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # 魔法の特訓をするわ！
     voice "sp90_s1541_003"
     l "We're going to do some special magic training!{#sp90_s1541_003}"
@@ -462,10 +462,10 @@ label sp90_scene_1541:
 label sp90_scene_1542:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # 今日はいいお天気だし、すこし外に出ない？
     voice "sp90_s1542_003"
     l "It's nice weather today, so how about we go outside a bit?{#sp90_s1542_003}"
@@ -492,10 +492,10 @@ label sp90_scene_1542:
 label sp90_scene_1543:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ……そういえば、今日はいいお天気ね。
     voice "sp90_s1543_003"
     l "……Come to think of it, it's nice weather today.{#sp90_s1543_003}"
@@ -573,10 +573,10 @@ label sp90_scene_1543:
 label sp90_scene_1544:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # さて、今日はどんなお仕置きをしてあげようかしら？
     voice "sp90_s1544_003"
     l "Now, what kind of punishment shall I give you today?{#sp90_s1544_003}"
@@ -595,10 +595,10 @@ label sp90_scene_1544:
 label sp90_scene_1545:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # 部屋から、出て行きなさいっ！
     voice "sp90_s1545_003"
     l "Get out of the room!{#sp90_s1545_003}"
@@ -677,10 +677,10 @@ label sp90_scene_1545:
 label sp90_scene_1546:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ……。
     voice "sp90_s1546_003"
     l "……"
@@ -754,10 +754,10 @@ label sp90_scene_1546:
 label sp90_scene_1547:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # うふふ……。……いいことを思いついたわ。
     voice "sp90_s1547_003"
     l "Ufufu…… ……I've thought of a good idea.{#sp90_s1547_003}"
@@ -831,10 +831,10 @@ label sp90_scene_1547:
 label sp90_scene_1548:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ……まだ教育が足りなかったようね。少しは女の子の気持ちが分かるように、教育してあげるっ！
     voice "sp90_s1548_003"
     l "…It seems my lessons weren't enough. I'll teach you some more, so you'll finally understand a girl's feelings!{#sp90_s1548_003}"
@@ -876,10 +876,10 @@ label sp90_scene_1548:
 label sp90_scene_1549:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # まだまだだわ。バカ犬にはもう少し女の子の気持ちを教えるべきね。
     voice "sp90_s1549_003"
     l "You've still got a long way to go. I should teach this stupid dog a little more about a girl's feelings.{#sp90_s1549_003}"
@@ -947,12 +947,12 @@ label sp90_scene_1549:
     s "That's a bad idea in more ways than one, I think.{#sp90_s1549_022}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
@@ -1089,10 +1089,10 @@ label sp90_scene_1549:
 label sp90_scene_1550:
 
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ……なにか言い訳は？わたしは寛大だから、言い訳くらい聞いてあげるわ！
     voice "sp90_s1550_003"
     l "…Any excuses? I'm generous, so I'll hear you out.{#sp90_s1550_003}"
@@ -1146,10 +1146,10 @@ label sp90_scene_1550:
 label sp90_scene_1551:
 
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # 少しは反省したらどうなのっ！
     voice "sp90_s1551_003"
     l "Don't you think you should show some remorse?!{#sp90_s1551_003}"
@@ -1196,10 +1196,10 @@ label sp90_scene_1551:
 label sp90_scene_1552:
 
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # 聞きなさい。あなた、このまえの洗濯のときの模様をみちゃったの。
     voice "sp90_s1552_003"
     l "Listen. I saw the way you looked while doing the laundry the other day.{#sp90_s1552_003}"
@@ -1246,9 +1246,9 @@ label sp90_scene_1552:
 label sp90_scene_1553:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 話せば分かる！
     voice "sp90_s1553_002"
     s "If you'd just talk to me, you'd understand!{#sp90_s1553_002}"
@@ -1280,9 +1280,9 @@ label sp90_scene_1553:
 label sp90_scene_1554:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 横暴だぞっ！
     voice "sp90_s1554_002"
     s "That's tyrannical!{#sp90_s1554_002}"
@@ -1314,9 +1314,9 @@ label sp90_scene_1554:
 label sp90_scene_1555:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # （ここは無抵抗主義で……）
     th "Non-resistance, that's the way to go…{#sp90_s1555_002}"
 
@@ -1363,9 +1363,9 @@ label sp90_scene_1555:
 label sp90_scene_1556:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 馬鹿っ！馬鹿っ！
     voice "sp90_s1556_002"
     l "Idiot! Idiot!{#sp90_s1556_002}"
@@ -1471,9 +1471,9 @@ label sp90_scene_1556:
 label sp90_scene_1557:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+163, level=80]
-    $ dissolve_fx("l_stepon_s_3", type="cg")
+    $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # 美しく可憐なルイズ様です。
     voice "sp90_s1557_002"
     s "The beautiful and lovely Louise-sama.{#sp90_s1557_002}"
@@ -1510,9 +1510,9 @@ label sp90_scene_1557:
 label sp90_scene_1558:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+163, level=80]
-    $ dissolve_fx("l_stepon_s_3", type="cg")
+    $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # 聡明で寛容なルイズ様です。
     voice "sp90_s1558_002"
     s "The wise and forgiving Louise-sama.{#sp90_s1558_002}"
@@ -1539,9 +1539,9 @@ label sp90_scene_1558:
 label sp90_scene_1559:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+163, level=80]
-    $ dissolve_fx("l_stepon_s_3", type="cg")
+    $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # 凶暴で貧乳のルイズ様です。
     voice "sp90_s1559_002"
     s "The violent and flat-chested Louise-sama.{#sp90_s1559_002}"
@@ -1601,9 +1601,9 @@ label sp90_scene_1559:
 label sp90_scene_1560:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+162, level=80]
-    $ dissolve_fx("l_stepon_s_2", type="cg")
+    $ dissolve_fx("l_stepon_s_2", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -1617,9 +1617,9 @@ label sp90_scene_1560:
 label sp90_scene_1561:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # す、隙あり！
     voice "sp90_s1561_002"
     s "An opening!{#sp90_s1561_002}"
@@ -1651,9 +1651,9 @@ label sp90_scene_1561:
 label sp90_scene_1562:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # む、無茶な命令には反対する権利があるっっっ！！
     voice "sp90_s1562_002"
     s "I have the right to object to unreasonable orders!!{#sp90_s1562_002}"
@@ -1685,9 +1685,9 @@ label sp90_scene_1562:
 label sp90_scene_1563:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # キャインキャイン！
     voice "sp90_s1563_002"
     s "Kyah! Kyah!{#sp90_s1563_002}"
@@ -1743,9 +1743,9 @@ label sp90_scene_1563:
 label sp90_scene_1564:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 反省して、わたしに謝りなさい！
     voice "sp90_s1564_002"
     l "Reflect on it and apologize to me!{#sp90_s1564_002}"
@@ -1824,9 +1824,9 @@ label sp90_scene_1564:
 label sp90_scene_1565:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 俺のかわいいご主人様です！
     voice "sp90_s1565_002"
     s "My cute mistress!{#sp90_s1565_002}"
@@ -1873,9 +1873,9 @@ label sp90_scene_1565:
 label sp90_scene_1566:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 俺の優しいご主人様です！
     voice "sp90_s1566_002"
     s "My kind mistress!{#sp90_s1566_002}"
@@ -1912,9 +1912,9 @@ label sp90_scene_1566:
 label sp90_scene_1567:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 俺の理不尽なご主人様です。
     voice "sp90_s1567_002"
     s "My unreasonable mistress.{#sp90_s1567_002}"
@@ -1984,9 +1984,9 @@ label sp90_scene_1567:
 label sp90_scene_1568:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+162, level=80]
-    $ dissolve_fx("l_stepon_s_2", type="cg")
+    $ dissolve_fx("l_stepon_s_2", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -2000,9 +2000,9 @@ label sp90_scene_1568:
 label sp90_scene_1569:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # （脱出するっっ！！）
     th "I'm getting out of here!!{#sp90_s1569_002}"
 
@@ -2037,9 +2037,9 @@ label sp90_scene_1569:
 label sp90_scene_1570:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # （……そ、そうだ。こんなときは相手をひるませて、脱出路を作るのだ！）
     th "…Th-that's it. In a case like this, you stun your opponent and create an escape route!{#sp90_s1570_002}"
 
@@ -2082,9 +2082,9 @@ label sp90_scene_1570:
 label sp90_scene_1571:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # ひっ、ひぃぃぃっ！！……バタッ。
     voice "sp90_s1571_002"
     s "H-hiiii!! …Thud.{#sp90_s1571_002}"
@@ -2128,9 +2128,9 @@ label sp90_scene_1571:
 label sp90_scene_1572:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # そ、そんなしっぽ……。
     voice "sp90_s1572_002"
     l "T-that tail of yours…{#sp90_s1572_002}"
@@ -2244,9 +2244,9 @@ label sp90_scene_1572:
 label sp90_scene_1573:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+163, level=80]
-    $ dissolve_fx("l_stepon_s_3", type="cg")
+    $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # ……お、俺のご主人様は、
     voice "sp90_s1573_002"
     s "…M-my mistress is,"
@@ -2273,9 +2273,9 @@ label sp90_scene_1573:
 label sp90_scene_1574:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+163, level=80]
-    $ dissolve_fx("l_stepon_s_3", type="cg")
+    $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # ル、ルイズ様は俺の……、麗しのご主人様です！
     voice "sp90_s1574_002"
     s "L-Louise-sama is my… lovely mistress!{#sp90_s1574_002}"
@@ -2322,9 +2322,9 @@ label sp90_scene_1574:
 label sp90_scene_1575:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+163, level=80]
-    $ dissolve_fx("l_stepon_s_3", type="cg")
+    $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # ……お、俺のご主人様は、
     voice "sp90_s1575_002"
     s "…M-my mistress is,"
@@ -2384,9 +2384,9 @@ label sp90_scene_1575:
 label sp90_scene_1576:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+162, level=80]
-    $ dissolve_fx("l_stepon_s_2", type="cg")
+    $ dissolve_fx("l_stepon_s_2", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -2400,9 +2400,9 @@ label sp90_scene_1576:
 label sp90_scene_1577:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # に、逃げるに決まってるだろっ！って、鍵が開かない！！
     voice "sp90_s1577_002"
     s "O-of course I'm going to escape! But the lock won't open!!{#sp90_s1577_002}"
@@ -2434,9 +2434,9 @@ label sp90_scene_1577:
 label sp90_scene_1578:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # く、首を洗って覚悟を決めるか……。
     voice "sp90_s1578_002"
     s "K-Kuh… wash your neck and brace yourself…{#sp90_s1578_002}"
@@ -2465,9 +2465,9 @@ label sp90_scene_1578:
 label sp90_scene_1579:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # ち、ちくしょうっ！今でも犬の生活じゃないかっ！
     voice "sp90_s1579_002"
     s "D-Damn it! This is still a dog's life!{#sp90_s1579_002}"
@@ -2488,9 +2488,9 @@ label sp90_scene_1579:
 label sp90_scene_1580:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
@@ -2593,9 +2593,9 @@ label sp90_scene_1580:
 label sp90_scene_1581:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+167, level=80]
-    $ dissolve_fx("s_dog_3", type="cg")
+    $ dissolve_fx("s_dog_3", type="cg", new_music="t29")
     # ふざけるな、ルイズ！これ以上、付き合うほどお人よしじゃねーぞ。
     voice "sp90_s1581_002"
     s "Don't mess with me, Louise! I'm not good-natured enough to put up with this any longer!{#sp90_s1581_002}"
@@ -2620,9 +2620,9 @@ label sp90_scene_1581:
 label sp90_scene_1582:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+167, level=80]
-    $ dissolve_fx("s_dog_3", type="cg")
+    $ dissolve_fx("s_dog_3", type="cg", new_music="t29")
     # わんわんわん！
     voice "sp90_s1582_002"
     s "Woof woof woof!{#sp90_s1582_002}"
@@ -2652,9 +2652,9 @@ label sp90_scene_1582:
 label sp90_scene_1583:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+167, level=80]
-    $ dissolve_fx("s_dog_3", type="cg")
+    $ dissolve_fx("s_dog_3", type="cg", new_music="t29")
     # ご主人様っ、トイレっ！
     voice "sp90_s1583_002"
     s "Master! I need the bathroom!{#sp90_s1583_002}"
@@ -2697,9 +2697,9 @@ label sp90_scene_1583:
 label sp90_scene_1584:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+167, level=80]
-    $ dissolve_fx("s_dog_3", type="cg")
+    $ dissolve_fx("s_dog_3", type="cg", new_music="t29")
     # えいっ！えいっ！えいっ！
     voice "sp90_s1584_002"
     l "Ei! Ei! Ei!{#sp90_s1584_002}"
@@ -2753,9 +2753,9 @@ label sp90_scene_1584:
 label sp90_scene_1585:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……わ、わん！
     voice "sp90_s1585_002"
     s "……W-Woof!{#sp90_s1585_002}"
@@ -2796,9 +2796,9 @@ label sp90_scene_1585:
 label sp90_scene_1586:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……あ、ありがとうございます。
     voice "sp90_s1586_002"
     s "……Ah, thank you.{#sp90_s1586_002}"
@@ -2819,9 +2819,9 @@ label sp90_scene_1586:
 label sp90_scene_1587:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # そ、そんな労力は使わないでください。
     voice "sp90_s1587_002"
     s "P-Please don't go to so much trouble.{#sp90_s1587_002}"
@@ -2854,9 +2854,9 @@ label sp90_scene_1587:
 label sp90_scene_1588:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ふんっ！それでいいのよっ！
     voice "sp90_s1588_002"
     l "Hmph! That's more like it!{#sp90_s1588_002}"
@@ -2891,9 +2891,9 @@ label sp90_scene_1588:
 label sp90_scene_1589:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # （し、仕方ない。やってやる！やってやるよぉっ！）
     th "F-Fine. I'll do it! I'll do it, I tell you!{#sp90_s1589_002}"
 
@@ -2960,9 +2960,9 @@ label sp90_scene_1589:
 label sp90_scene_1590:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # お、俺にもプライドってものが……。
     voice "sp90_s1590_002"
     s "I-I've got my pride too, you know…{#sp90_s1590_002}"
@@ -3011,9 +3011,9 @@ label sp90_scene_1590:
 label sp90_scene_1591:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……３回まわってワン！
     voice "sp90_s1591_002"
     s "……Spin three times and woof!{#sp90_s1591_002}"
@@ -3074,9 +3074,9 @@ label sp90_scene_1591:
 label sp90_scene_1592:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+166, level=80]
-    $ dissolve_fx("s_dog_2", type="cg")
+    $ dissolve_fx("s_dog_2", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -3090,9 +3090,9 @@ label sp90_scene_1592:
 label sp90_scene_1593:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # お、俺は犬じゃないっ！
     voice "sp90_s1593_002"
     s "Oh, I'm not a dog!{#sp90_s1593_002}"
@@ -3127,9 +3127,9 @@ label sp90_scene_1593:
 label sp90_scene_1594:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # も、文句はないです……ワン！
     voice "sp90_s1594_002"
     s "N-No complaints…… Woof!{#sp90_s1594_002}"
@@ -3146,9 +3146,9 @@ label sp90_scene_1594:
 label sp90_scene_1595:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ち、ちくしょう！い、いつかはルイズに……逆に……。
     voice "sp90_s1595_002"
     s "D-Damn it! S-Someday I'll turn the tables on Louise……{#sp90_s1595_002}"
@@ -3205,9 +3205,9 @@ label sp90_scene_1595:
 label sp90_scene_1596:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # そう、ね……。
     voice "sp90_s1596_002"
     l "Yes……{#sp90_s1596_002}"
@@ -3250,9 +3250,9 @@ label sp90_scene_1596:
 label sp90_scene_1597:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……う、うれしいですワン！
     voice "sp90_s1597_002"
     s "……I-I'm happy, woof!{#sp90_s1597_002}"
@@ -3276,9 +3276,9 @@ label sp90_scene_1597:
 label sp90_scene_1598:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # あ、あれ？
     voice "sp90_s1598_002"
     s "H-Huh?{#sp90_s1598_002}"
@@ -3322,9 +3322,9 @@ label sp90_scene_1598:
 label sp90_scene_1599:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # と、友達に噂されると恥ずかしいし……。
     voice "sp90_s1599_002"
     s "B-Besides, it'd be embarrassing if my friends heard about it……{#sp90_s1599_002}"
@@ -3341,9 +3341,9 @@ label sp90_scene_1599:
 label sp90_scene_1600:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -3351,10 +3351,10 @@ label sp90_scene_1600:
     # [EVENT_CG event    hide]
     play sound sfx_0057
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # ……さあ、お散歩はどこがいいかしら？
@@ -3495,9 +3495,9 @@ label sp90_scene_1600:
 label sp90_scene_1601:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # ま、まあ少しは進歩したんでは……。
     voice "sp90_s1601_002"
     s "W-Well, you have improved a little, haven't you……{#sp90_s1601_002}"
@@ -3518,9 +3518,9 @@ label sp90_scene_1601:
 label sp90_scene_1602:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # いや、立派だと思うぜっ！
     voice "sp90_s1602_002"
     s "No, I think you're magnificent!{#sp90_s1602_002}"
@@ -3557,9 +3557,9 @@ label sp90_scene_1602:
 label sp90_scene_1603:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # まあ、本当に無駄な努力だよな……。
     voice "sp90_s1603_002"
     s "Well, it really is a waste of effort, isn't it……{#sp90_s1603_002}"
@@ -3598,9 +3598,9 @@ label sp90_scene_1603:
 label sp90_scene_1604:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
@@ -3692,9 +3692,9 @@ label sp90_scene_1604:
 label sp90_scene_1605:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # ……あ、諦めたらおしまいなんだぁっ！
     voice "sp90_s1605_002"
     s "……Ah, if you give up, it's all over!{#sp90_s1605_002}"
@@ -3729,9 +3729,9 @@ label sp90_scene_1605:
 label sp90_scene_1606:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # も、もうダメだーーーっ！
     voice "sp90_s1606_002"
     s "I-I'm done for——!{#sp90_s1606_002}"
@@ -3766,9 +3766,9 @@ label sp90_scene_1606:
 label sp90_scene_1607:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # ルイズっ！し、信じたからなーーーっ！
     voice "sp90_s1607_002"
     s "Louise! I trusted you, you know——!{#sp90_s1607_002}"
@@ -3803,9 +3803,9 @@ label sp90_scene_1607:
 label sp90_scene_1608:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [TRANS trans("crossfade", 0)]
@@ -3855,9 +3855,9 @@ label sp90_scene_1608:
 label sp90_scene_1609:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # て、手伝わせていただきますですっ！
     voice "sp90_s1609_002"
     s "L-Let me help you, I insist!{#sp90_s1609_002}"
@@ -3878,9 +3878,9 @@ label sp90_scene_1609:
 label sp90_scene_1610:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # で、デートで忙しいので……。
     voice "sp90_s1610_002"
     s "A-And I'm busy with a date, so…{#sp90_s1610_002}"
@@ -3905,9 +3905,9 @@ label sp90_scene_1610:
 label sp90_scene_1611:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # 訓練なんて無駄な努力を……。
     voice "sp90_s1611_002"
     s "Training's just a waste of effort…{#sp90_s1611_002}"
@@ -3936,9 +3936,9 @@ label sp90_scene_1611:
 label sp90_scene_1612:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -3982,9 +3982,9 @@ label sp90_scene_1612:
 label sp90_scene_1613:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+169, level=80]
-    $ dissolve_fx("s_tied_2", type="cg")
+    $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
     # （に、逃げ出さないと……って……）[EVENT_CG event    image=+168, level=8
     $ dissolve_fx("s_tied", type="cg")
     th "I-I have to run… but…{#sp90_s1613_002}"
@@ -4018,9 +4018,9 @@ label sp90_scene_1613:
 label sp90_scene_1614:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+169, level=80]
-    $ dissolve_fx("s_tied_2", type="cg")
+    $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg")
     # せ、せめて最後になにか一言を……。
@@ -4061,9 +4061,9 @@ label sp90_scene_1614:
 label sp90_scene_1615:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+169, level=80]
-    $ dissolve_fx("s_tied_2", type="cg")
+    $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
     # ち、ちくしょうっ！さあ撃ちやがれっ！
     voice "sp90_s1615_002"
     s "D-Damn it! Go ahead and shoot!{#sp90_s1615_002}"
@@ -4084,9 +4084,9 @@ label sp90_scene_1615:
 label sp90_scene_1616:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+169, level=80]
-    $ dissolve_fx("s_tied_2", type="cg")
+    $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
     play sound sfx_0095
     play sound sfx_0095
     # [BG       stage    vibrate=14]
@@ -4128,9 +4128,9 @@ label sp90_scene_1616:
 label sp90_scene_1617:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # （ホ、ホントに成功……するかも？）
     th "R-Really… it might actually succeed?{#sp90_s1617_002}"
 
@@ -4157,9 +4157,9 @@ label sp90_scene_1617:
 label sp90_scene_1618:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # （……し、失敗したらどうなるの？）
     th "…I-If it fails, what'll happen?{#sp90_s1618_002}"
 
@@ -4222,9 +4222,9 @@ label sp90_scene_1618:
 label sp90_scene_1619:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # い、嫌な予感がする……。
     voice "sp90_s1619_002"
     s "I-I've got a bad feeling…{#sp90_s1619_002}"
@@ -4255,9 +4255,9 @@ label sp90_scene_1619:
 label sp90_scene_1620:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+169, level=80]
-    $ dissolve_fx("s_tied_2", type="cg")
+    $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg")
     # ……そ、そもそも。
@@ -4302,9 +4302,9 @@ label sp90_scene_1620:
 label sp90_scene_1621:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # ストップ！ストップ！ストーップ！
     voice "sp90_s1621_002"
     s "Stop! Stop! Stoooop!{#sp90_s1621_002}"
@@ -4339,9 +4339,9 @@ label sp90_scene_1621:
 label sp90_scene_1622:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # ……。
     voice "sp90_s1622_002"
     s "…{#sp90_s1622_002}"
@@ -4366,9 +4366,9 @@ label sp90_scene_1622:
 label sp90_scene_1623:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("s_tied_2", type="cg")
     # ……ち、ちくしょう！か、覚悟決めてやるよぉっ！
@@ -4397,9 +4397,9 @@ label sp90_scene_1623:
 label sp90_scene_1624:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # ……。
     voice "sp90_s1624_002"
     l "…{#sp90_s1624_002}"
@@ -4494,9 +4494,9 @@ label sp90_scene_1624:
 label sp90_scene_1625:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # ち、違うっ！誤解だっ！冤罪でありますぅっ！
     voice "sp90_s1625_002"
     s "N-No, that's not it! It's a misunderstanding! It's a false accusation!{#sp90_s1625_002}"
@@ -4513,9 +4513,9 @@ label sp90_scene_1625:
 label sp90_scene_1626:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # （に、逃げるが勝ちだよなっ！）
     th "Heh, running away is the winning move, right?!{#sp90_s1626_002}"
 
@@ -4535,9 +4535,9 @@ label sp90_scene_1626:
 label sp90_scene_1627:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # お、俺のご主人様は、こ、これ以上ないってぐらい可愛いです。
     voice "sp90_s1627_002"
     s "Ah, my mistress is—c-cuter than anything!{#sp90_s1627_002}"
@@ -4554,9 +4554,9 @@ label sp90_scene_1627:
 label sp90_scene_1628:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # まったくもう、このバカ犬は。少しはご主人様のありがたみってものを感じてもらう必要があるみたいね。
     voice "sp90_s1628_002"
     l "Honestly, this stupid dog. I suppose I need to make him feel a little gratitude toward his mistress.{#sp90_s1628_002}"
@@ -4590,9 +4590,9 @@ label sp90_scene_1628:
 label sp90_scene_1629:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # キャインキャイン！
     voice "sp90_s1629_002"
     s "Yip yip!{#sp90_s1629_002}"
@@ -4625,9 +4625,9 @@ label sp90_scene_1629:
 label sp90_scene_1630:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # ……もう犬と呼んでくださいワン。
     voice "sp90_s1630_002"
     s "…Just call me a dog from now on. Woof.{#sp90_s1630_002}"
@@ -4648,9 +4648,9 @@ label sp90_scene_1630:
 label sp90_scene_1631:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # お、俺は犬じゃねえっ！
     voice "sp90_s1631_002"
     s "H-Hey, I'm not a dog!{#sp90_s1631_002}"
@@ -4679,9 +4679,9 @@ label sp90_scene_1631:
 label sp90_scene_1632:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -4756,9 +4756,9 @@ label sp90_scene_1633:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
@@ -4784,9 +4784,9 @@ label sp90_scene_1634:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
@@ -4816,9 +4816,9 @@ label sp90_scene_1635:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
@@ -4854,9 +4854,9 @@ label sp90_scene_1635:
 label sp90_scene_1636:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", new_music="t29")
     # ねえ、ここじゃなんだし……。あたしの部屋においでなさいよ？ダーリンのこと暖めてあげるわよ？
     voice "sp90_s1636_002"
     k "Hey, this is no place for it… Why don't you come to my room? I'll warm darling up for you.{#sp90_s1636_002}"
@@ -4875,9 +4875,9 @@ label sp90_scene_1636:
 label sp90_scene_1637:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", new_music="t29")
     # ……お、お邪魔しちゃおうかな？
     voice "sp90_s1637_002"
     s "…I-I suppose I'll intrude, then?{#sp90_s1637_002}"
@@ -4932,9 +4932,9 @@ label sp90_scene_1637:
 label sp90_scene_1638:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", new_music="t29")
     # ……え、遠慮します。
     voice "sp90_s1638_002"
     s "……E-Eh, I'll pass.{#sp90_s1638_002}"
@@ -5006,9 +5006,9 @@ label sp90_scene_1638:
 label sp90_scene_1639:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", new_music="t29")
     # ……ど、どうしようかな？
     voice "sp90_s1639_002"
     s "……W-What should I do?{#sp90_s1639_002}"
@@ -5078,9 +5078,9 @@ label sp90_scene_1639:
 label sp90_scene_1640:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+172, level=80]
-    $ dissolve_fx("l_door_3", type="cg")
+    $ dissolve_fx("l_door_3", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -5095,9 +5095,9 @@ label sp90_scene_1640:
 label sp90_scene_1641:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     # みんなのところに転がり込んだら……、ルイズはまたへそを曲げるよなあ。
     voice "sp90_s1641_002"
     s "If I move in with the others…… Louise will just sulk again, I bet.{#sp90_s1641_002}"
@@ -5124,9 +5124,9 @@ label sp90_scene_1641:
 label sp90_scene_1642:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     # 廊下生活か……。まあ、食事の心配がないだけましだよな。
     voice "sp90_s1642_002"
     s "Living in the hallway, huh…… Well, at least I don't have to worry about food.{#sp90_s1642_002}"
@@ -5153,9 +5153,9 @@ label sp90_scene_1642:
 label sp90_scene_1643:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     # ……女の子のところに転がり込もうかな？
     voice "sp90_s1643_002"
     s "……Maybe I should go crash at one of the girls' places?{#sp90_s1643_002}"
@@ -5185,9 +5185,9 @@ label sp90_scene_1643:
 label sp90_scene_1644:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+170, level=80][TRANS
@@ -5227,9 +5227,9 @@ label sp90_scene_1644:
 label sp90_scene_1645:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     # 俺は平凡に日本で暮らしてたのにさ……。
     voice "sp90_s1645_002"
     s "I was just living an ordinary life in Japan……{#sp90_s1645_002}"
@@ -5254,9 +5254,9 @@ label sp90_scene_1645:
 label sp90_scene_1646:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     # 日本は良かったな……。
     voice "sp90_s1646_002"
     s "Japan was nice, wasn't it……{#sp90_s1646_002}"
@@ -5289,9 +5289,9 @@ label sp90_scene_1646:
 label sp90_scene_1647:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     # ここもいいところだよ。
     voice "sp90_s1647_002"
     s "This place is nice too.{#sp90_s1647_002}"
@@ -5316,9 +5316,9 @@ label sp90_scene_1647:
 label sp90_scene_1648:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", new_music="t29")
     play sound sfx_0057
     # [EVENT_CG event    image=+171, level=80]
     $ dissolve_fx("l_door_2", type="cg")
@@ -5384,9 +5384,9 @@ label sp90_scene_1648:
 label sp90_scene_1649:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # つ、付き合ってられるかっ！
     voice "sp90_s1649_002"
     s "T-There's no way I can take this!{#sp90_s1649_002}"
@@ -5419,9 +5419,9 @@ label sp90_scene_1649:
 label sp90_scene_1650:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # （……が、我慢だ！）
     th "……But I've got to put up with it!{#sp90_s1650_002}"
 
@@ -5447,9 +5447,9 @@ label sp90_scene_1650:
 label sp90_scene_1651:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # ……こ、これが、ボク？
     voice "sp90_s1651_002"
     s "……Th-This is me…?{#sp90_s1651_002}"
@@ -5478,9 +5478,9 @@ label sp90_scene_1651:
 label sp90_scene_1652:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # ううっ、しかし……。
     voice "sp90_s1652_002"
     s "Ugh. But still……{#sp90_s1652_002}"
@@ -5530,9 +5530,9 @@ label sp90_scene_1652:
 label sp90_scene_1653:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # 胸がないからルイズの服を借りても違和感がないのかなぁ……と思って。
     voice "sp90_s1653_002"
     s "I was thinking… since I don't have a chest, maybe borrowing Louise's clothes wouldn't look strange at all…{#sp90_s1653_002}"
@@ -5584,9 +5584,9 @@ label sp90_scene_1653:
 label sp90_scene_1654:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # 胸がなくても、かわいいものはかわいいな、と……。
     voice "sp90_s1654_002"
     s "Even without a chest, cute is still cute, I figured…{#sp90_s1654_002}"
@@ -5626,9 +5626,9 @@ label sp90_scene_1654:
 label sp90_scene_1655:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # もしかして、俺の方が胸が大きくない？
     voice "sp90_s1655_002"
     s "Wait… do I actually have bigger breasts than you?{#sp90_s1655_002}"
@@ -5668,9 +5668,9 @@ label sp90_scene_1655:
 label sp90_scene_1656:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", new_music="t29")
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    hide]
@@ -5684,9 +5684,9 @@ label sp90_scene_1656:
 label sp90_scene_1657:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", new_music="t29")
     # こ、これが……俺？
     voice "sp90_s1657_002"
     s "T-This is… 'ore'?{#sp90_s1657_002}"
@@ -5713,9 +5713,9 @@ label sp90_scene_1657:
 label sp90_scene_1658:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", new_music="t29")
     # こ、これが……ボク？
     voice "sp90_s1658_002"
     s "T-This is… 'boku'?{#sp90_s1658_002}"
@@ -5742,9 +5742,9 @@ label sp90_scene_1658:
 label sp90_scene_1659:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", new_music="t29")
     # ……俺、汚れちゃった。汚されちゃったよ。
     voice "sp90_s1659_002"
     s "…I got dirty. I've been defiled.{#sp90_s1659_002}"
@@ -5763,9 +5763,9 @@ label sp90_scene_1659:
 label sp90_scene_1660:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+175, level=80]
-    $ dissolve_fx("s_dress_3", type="cg")
+    $ dissolve_fx("s_dress_3", type="cg", new_music="t29")
     # はあ……まったく、もう！
     voice "sp90_s1660_002"
     l "Haa… honestly, really!{#sp90_s1660_002}"
@@ -5845,9 +5845,9 @@ label sp90_scene_1660:
 label sp90_scene_1661:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", new_music="t29")
     # （……やってやる！やってやるよっ！）
     th "…I'll do it! I'll do it, I tell you!{#sp90_s1661_002}"
 
@@ -5880,9 +5880,9 @@ label sp90_scene_1661:
 label sp90_scene_1662:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", new_music="t29")
     # か、勘弁してください。
     voice "sp90_s1662_002"
     s "P-Please, spare me…{#sp90_s1662_002}"
@@ -5925,9 +5925,9 @@ label sp90_scene_1662:
 label sp90_scene_1663:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", new_music="t29")
     # ……え、え～と、ご、ご主人様は見たいんですか？
     voice "sp90_s1663_002"
     s "…U-Um, do you want to see, master?{#sp90_s1663_002}"
@@ -5976,9 +5976,9 @@ label sp90_scene_1665:
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # とりあえず、その手を離せギーシュ。
     $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1665_004"
@@ -6026,9 +6026,9 @@ label sp90_scene_1666:
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # いかがです。ギーシュさま？
     $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1666_004"
@@ -6067,9 +6067,9 @@ label sp90_scene_1667:
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # ……な、なんだよ。この微妙な空気は！
     $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1667_004"
@@ -6102,9 +6102,9 @@ label sp90_scene_1668:
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ええと……その……。
     $ show_sprites(("l 1 sad", "m 1"))
@@ -6174,9 +6174,9 @@ label sp90_scene_1669:
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # [SPRITE   lay4     image=+572, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # そ、そんなにきれいかしら……。
     $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1669_004"
@@ -6241,9 +6241,9 @@ label sp90_scene_1670:
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # [SPRITE   lay4     image=+572, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # ……と、当然……かな？
     $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1670_004"
@@ -6300,9 +6300,9 @@ label sp90_scene_1671:
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # [SPRITE   lay4     image=+572, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    $ fade_fx("hallway", new_music="t29")
     # う、うれしくない……。
     $ show_sprites(("g 2 sad", "m 1"))
     voice "sp90_s1671_004"
@@ -6362,9 +6362,9 @@ label sp90_scene_1671:
 label sp90_scene_1672:
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx("white", new_music="t29")
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+14, level=200]
     $ fade_fx("hallway")
     # [BGM      bgm      stop=1000]
@@ -6383,9 +6383,9 @@ label sp90_scene_1672:
 label sp90_scene_1673:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # お、横暴だっ！
     voice "sp90_s1673_002"
     s "H-hey, that's domineering!{#sp90_s1673_002}"
@@ -6423,9 +6423,9 @@ label sp90_scene_1673:
 label sp90_scene_1674:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # わ、わん！ご主人様っ！
     voice "sp90_s1674_002"
     s "W-woof! Master!{#sp90_s1674_002}"
@@ -6456,9 +6456,9 @@ label sp90_scene_1674:
 label sp90_scene_1675:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # お、俺は何もしてないっ！
     voice "sp90_s1675_002"
     s "I-I didn't do anything!{#sp90_s1675_002}"
@@ -6504,9 +6504,9 @@ label sp90_scene_1675:
 label sp90_scene_1676:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+178, level=80]
-    $ dissolve_fx("l_whip_3", type="cg")
+    $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
     play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -6578,9 +6578,9 @@ label sp90_scene_1676:
 label sp90_scene_1677:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+178, level=80]
-    $ dissolve_fx("l_whip_3", type="cg")
+    $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
     # ど、どんな顔しろっていうんだよっ！
     voice "sp90_s1677_002"
     s "W-what kind of face do you want me to make?!{#sp90_s1677_002}"
@@ -6616,9 +6616,9 @@ label sp90_scene_1677:
 label sp90_scene_1678:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+178, level=80]
-    $ dissolve_fx("l_whip_3", type="cg")
+    $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
     # ……つ、使い魔らしい顔って？
     voice "sp90_s1678_002"
     s "…W-what do you mean, a familiar-like face?{#sp90_s1678_002}"
@@ -6662,9 +6662,9 @@ label sp90_scene_1678:
 label sp90_scene_1679:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+178, level=80]
-    $ dissolve_fx("l_whip_3", type="cg")
+    $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
     # わんっ！こ、こうですかっ？ご主人様っ！
     voice "sp90_s1679_002"
     s "Woof! L-like this? Master!{#sp90_s1679_002}"
@@ -6694,9 +6694,9 @@ label sp90_scene_1679:
 label sp90_scene_1680:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+178, level=80]
-    $ dissolve_fx("l_whip_3", type="cg")
+    $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -6710,9 +6710,9 @@ label sp90_scene_1680:
 label sp90_scene_1681:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # ……ご主人様への数々の失礼な態度、まことに申し訳ありませんでしたぁっ！
     voice "sp90_s1681_002"
     s "…I'm truly sorry for all the disrespectful behavior I showed you, Master!{#sp90_s1681_002}"
@@ -6736,9 +6736,9 @@ label sp90_scene_1681:
 label sp90_scene_1682:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # ……ご主人様の数々の失礼な態度、まことに申し訳ありませんでしたぁっ！
     voice "sp90_s1682_002"
     s "…I'm truly sorry for Master's countless rude behaviors!{#sp90_s1682_002}"
@@ -6782,9 +6782,9 @@ label sp90_scene_1682:
 label sp90_scene_1683:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # 失礼なご主人様の数々の態度……。
     voice "sp90_s1683_002"
     s "My master's rude behavior, one thing after another…{#sp90_s1683_002}"
@@ -6832,9 +6832,9 @@ label sp90_scene_1683:
 label sp90_scene_1684:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # それと……。反省の言葉を教えてあげるから、わたしの後について復唱しなさい！
     voice "sp90_s1684_002"
     l "And also… I'll teach you the words of repentance, so repeat after me!{#sp90_s1684_002}"
@@ -6900,9 +6900,9 @@ label sp90_scene_1684:
 label sp90_scene_1685:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # わ、わんっ！
     voice "sp90_s1685_002"
     s "W-Woof!{#sp90_s1685_002}"
@@ -6933,9 +6933,9 @@ label sp90_scene_1685:
 label sp90_scene_1686:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # さ、最後のは取り消しては……？
     voice "sp90_s1686_002"
     s "Well, could I take back the last one…?{#sp90_s1686_002}"
@@ -6977,9 +6977,9 @@ label sp90_scene_1686:
 label sp90_scene_1687:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", new_music="t29")
     # ルイズの反省はないのかよ。
     voice "sp90_s1687_002"
     s "Don't you feel any remorse, Louise?{#sp90_s1687_002}"
@@ -7008,9 +7008,9 @@ label sp90_scene_1687:
 label sp90_scene_1688:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+178, level=80]
-    $ dissolve_fx("l_whip_3", type="cg")
+    $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -7024,9 +7024,9 @@ label sp90_scene_1688:
 label sp90_scene_1689:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+177, level=80]
-    $ dissolve_fx("l_whip_2", type="cg")
+    $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
     # （……逃げるんだ！地平線の果てまで）
     s "…I'll run away! To the ends of the earth!{#sp90_s1689_002}"
 
@@ -7063,9 +7063,9 @@ label sp90_scene_1689:
 label sp90_scene_1690:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+177, level=80]
-    $ dissolve_fx("l_whip_2", type="cg")
+    $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
     # ご、ごめんなちゃい。
     voice "sp90_s1690_002"
     s "S-Sorry 'bout that.{#sp90_s1690_002}"
@@ -7111,9 +7111,9 @@ label sp90_scene_1690:
 label sp90_scene_1691:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+177, level=80]
-    $ dissolve_fx("l_whip_2", type="cg")
+    $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
     # ナ、ナンのコトでしょう。るいずサマ？
     voice "sp90_s1691_002"
     s "W-What could you mean? Louise-sama?{#sp90_s1691_002}"
@@ -7151,9 +7151,9 @@ label sp90_scene_1691:
 label sp90_scene_1692:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+178, level=80]
-    $ dissolve_fx("l_whip_3", type="cg")
+    $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
     # [EVENT_CG event    image=+177, level=80]
     $ dissolve_fx("l_whip_2", type="cg")
     # まったく、もうっ！
@@ -7194,9 +7194,9 @@ label sp90_scene_1692:
 label sp90_scene_1693:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+177, level=80]
-    $ dissolve_fx("l_whip_2", type="cg")
+    $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
     # い、いつから覗いてたんですか！
     voice "sp90_s1693_002"
     s "S-Since when have you been watching?!{#sp90_s1693_002}"
@@ -7279,9 +7279,9 @@ label sp90_scene_1693:
 label sp90_scene_1694:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+177, level=80]
-    $ dissolve_fx("l_whip_2", type="cg")
+    $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
     # だったら最初から洗わせるな！
     voice "sp90_s1694_002"
     s "Then don't make me wash them in the first place!{#sp90_s1694_002}"
@@ -7349,9 +7349,9 @@ label sp90_scene_1694:
 label sp90_scene_1695:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+177, level=80]
-    $ dissolve_fx("l_whip_2", type="cg")
+    $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
     # 夢だ……。夢だ、夢だ、夢だ！あれは悪い夢だったんです！
     voice "sp90_s1695_002"
     s "It's a dream… A dream, a dream, a dream! It was a bad dream!{#sp90_s1695_002}"
@@ -7396,9 +7396,9 @@ label sp90_scene_1695:
 label sp90_scene_1696:
 
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [EVENT_CG event    image=+177, level=80]
-    $ dissolve_fx("l_whip_2", type="cg")
+    $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0

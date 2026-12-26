@@ -18,10 +18,10 @@ label ch22_5_scene_1209:
         jump ch23
 
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("yard_night")
+    $ fade_fx("yard_night", new_music="t12")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # デルフリンガー：相棒、ずいぶん寂しい表情してるじゃねーか。  [voice 1218]
@@ -140,9 +140,9 @@ label ch22_5_scene_1210:
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("yard_night")
+    $ fade_fx("yard_night", new_music="t12")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：うん、行くよ。  [voice 8973]
     $ show_sprites(("si 4", "s 1"))
@@ -163,9 +163,9 @@ label ch22_5_scene_1211:
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("yard_night")
+    $ fade_fx("yard_night", new_music="t12")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：いや、行かない。  [voice 8974]
     $ show_sprites(("si 4", "s 3 sad"))
@@ -210,9 +210,9 @@ label ch22_5_scene_1212:
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("yard_night")
+    $ fade_fx("yard_night", new_music="t12")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うーん、どうしようかなぁ？  [voice 8977]
     $ show_sprites(("si 4", "s 3 sad"))
@@ -257,9 +257,9 @@ label ch22_5_scene_1213:
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # [BG       stage    image=+28, level=200]
-    $ fade_fx("yard_night")
+    $ fade_fx("yard_night", new_music="t12")
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]

@@ -7,10 +7,10 @@ label ch19_2:
 label ch19_2_scene_750:
 
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それじゃみんな、手筈は分かってるわね？  [voice 6475]
     $ show_sprites(("l 1",))
@@ -104,10 +104,10 @@ label ch19_2_scene_750:
 label ch19_2_scene_751:
 
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t21")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # ルイズ：あ、あの……。
@@ -162,9 +162,9 @@ label ch19_2_scene_752:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t21")
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # サイト：心配すんな。
     $ show_sprites(("l 1 shy", "s 4 happy"))
@@ -191,9 +191,9 @@ label ch19_2_scene_753:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t21")
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：なんだよ、俺ってそんなに信用されてないのか？
     $ show_sprites(("l 1 shy", "s 4 angry"))
@@ -228,9 +228,9 @@ label ch19_2_scene_754:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t21")
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：なに言ってんだよルイズ。
     $ show_sprites(("l 1 shy", "s 2 angry"))
@@ -272,9 +272,9 @@ label ch19_2_scene_755:
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t21")
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # サイト：大丈夫だよ。
     $ show_sprites(("l 1 shy", "s 4 happy"))
@@ -346,9 +346,9 @@ label ch19_2_scene_756:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [SPRITE   lay1     image=+310, level=156, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t21")
     # [SPRITE   lay1     image=+343, level=156, dir=2A]
     # ルイズ：あんたなんか、あんたなんかっ……。  [voice 6499]
     $ show_sprites(("l 3 shy", "s 2 sad"))
@@ -494,9 +494,9 @@ label ch19_2_scene_757:
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # [SPRITE   lay1     image=+310, level=156, dir=1A]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t21")
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # ルイズ：あんたは生意気でご主人様の言うことを
     $ show_sprites(("l 3 angry", "s 2 sad"))
@@ -586,10 +586,10 @@ label ch19_2_scene_758:
 label ch19_2_scene_759:
 
     # [BG       stage    image=+20, level=200]
-    $ fade_fx("dining_hall")
+    $ fade_fx("dining_hall", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # タバサ：こっち。  [voice 15618]
@@ -605,12 +605,12 @@ label ch19_2_scene_759:
     th "I wonder if Louise is all right…{#ch19_s_309}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -645,9 +645,9 @@ label ch19_2_scene_760:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t29")
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # キュルケ：とぼけないで。
     $ show_sprites(("l 1", "k 4 shy"))
@@ -708,9 +708,9 @@ label ch19_2_scene_761:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t29")
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：あら、あたしはばっちり聞いてたわよ。
     $ show_sprites(("l 1", "k 4 happy"))
@@ -776,9 +776,9 @@ label ch19_2_scene_762:
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down")
+    $ fade_fx("hallway_down", new_music="t29")
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
@@ -827,12 +827,12 @@ label ch19_2_scene_762:
 label ch19_2_scene_763:
 
     # [BG       stage    image=+81, level=200]
-    $ fade_fx("town2")
+    $ fade_fx("town2", new_music="t24")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # [BGM      bgm      play=+25]
-    $ play_bgm("t24", fadein=1.0)
+
     # ルイズ：なんとか、やっつけたわね。  [voice 6523]
     $ show_sprites(("l 3 angry", "k 1 angry"))
     voice "ch19_l_262"
@@ -869,11 +869,11 @@ label ch19_2_scene_763:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx("white")
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg")
+    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
-    $ play_bgm("t4", fadein=1.0)
+
     # キュルケ：な……。
     voice "ch19_k_077"
     k "Wha… Such a thing!{#ch19_k_077}"

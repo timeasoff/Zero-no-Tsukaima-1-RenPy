@@ -3,8 +3,8 @@
 
 label ch5_8_r2_kirche:
     # ==== SCENE 1144 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t4")
+
     $ show_sprites(("w 1"))
     voice "ch5.8_w_001"
     w "Miss Kirche!{#ch5_8_v15850}"
@@ -32,12 +32,12 @@ label ch5_8_r2_kirche:
 
 label ch5_8_kirche_play:
     # ==== SCENE 1144 continuation ====
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", stop_music=True)
     pause(2.0)
     th "……… …… …{#ch5.8_th_001}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_002}"
-    $ fade_fx("k_dress", type="cg")
-    $ play_bgm("t22", fadein=1.0)
+    $ fade_fx("k_dress", type="cg", new_music="t22")
+
     voice "ch5.8_s_001"
     s "We can buy a little time here.{#ch5_8_v8788}"
     voice "ch5.8_k_003"
@@ -94,8 +94,8 @@ label ch5_8_kirche_play:
     t "And so the two of them threw themselves from the tower…{#ch5_8_v15341}"
     voice "ch5.8_t_002"
     t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_8_v15342}"
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18", restart_music=True)
+
     $ show_sprites(("k 4"))
     voice "ch5.8_k_011"
     k "That was quite a passionate performance, wasn't it?{#ch5_8_v2828}"
@@ -136,8 +136,8 @@ label ch5_8_r2_end:
 
 label ch5_8_r3_tabitha:
     # ==== SCENE 1149 ====
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t4")
+
     $ show_sprites(("w 1"))
     voice "ch5.8_w_005"
     w "Miss Tabitha!{#ch5_8_v15854}"
@@ -165,12 +165,12 @@ label ch5_8_r3_tabitha:
 
 label ch5_8_tabitha_play:
     # ==== SCENE 1149 continuation ====
-    $ fade_fx("sky_night", type="cg")
+    $ fade_fx("sky_night", type="cg", stop_music=True)
     pause(2.0)
     th "……… …… …{#ch5.8_th_006}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_007}"
-    $ fade_fx("t_dress", type="cg")
-    $ play_bgm("t22", fadein=1.0)
+    $ fade_fx("t_dress", type="cg", new_music="t22")
+
     voice "ch5.8_s_023"
     s "We can buy a little time here.{#ch5_8_v8810}"
     voice "ch5.8_t_004"
@@ -226,8 +226,8 @@ label ch5_8_tabitha_play:
     t "And so the two of them threw themselves from the tower.{#ch5_8_v15351}"
     voice "ch5.8_t_013"
     t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_8_v15352}"
-    $ fade_fx("theatre_inside")
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18", restart_music=True)
+
     $ show_sprites(("t 6"))
     voice "ch5.8_s_039"
     s "She really looked like a princess. She seemed like a different person from the usual Tabitha.{#ch5_8_v8826}"

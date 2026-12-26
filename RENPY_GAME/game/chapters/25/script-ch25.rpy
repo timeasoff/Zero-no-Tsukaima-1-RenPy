@@ -28,10 +28,10 @@ label ch25_1_scene_903:
     th "But how long will this go on…?{#ch25_s_004}"
 
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    $ fade_fx("white", stop_music=True)
     # [TRANS trans("crossfade", 500)]
     # [BG       stage    image=+1145, level=200]
     $ fade_fx("overlay")
@@ -46,10 +46,10 @@ label ch25_1_scene_903:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：なぁ、ルイズ。
     $ show_sprites(("s 1 sad",))
@@ -272,9 +272,9 @@ label ch25_1_scene_904:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：タバサって、魔法使いかと思ったら
     $ show_sprites(("t 1 sad", "s 3 happy"))
@@ -320,9 +320,9 @@ label ch25_1_scene_905:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：実は……料理人だったのか？  [voice 12404]
     $ show_sprites(("t 1 sad", "s 3 happy"))
@@ -371,9 +371,9 @@ label ch25_1_scene_906:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # サイト：もしかして、魔法使いの称号なのか？  [voice 12407]
     $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch25_s_026"
@@ -408,9 +408,9 @@ label ch25_1_scene_907:
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t18")
     # ルイズ：ということは……。
     $ show_sprites(("l 1", "s 3"))
     voice "ch25_l_015"
@@ -520,10 +520,10 @@ label ch25_1_scene_907:
 label ch25_1_scene_908:
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t28")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：やっぱり、あの手紙のことを聞いたのが
     $ show_sprites(("l 1 sad",))
@@ -564,9 +564,9 @@ label ch25_1_scene_909:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t28")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そりゃあ、俺だって少しは……。  [voice 12415]
@@ -588,9 +588,9 @@ label ch25_1_scene_910:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t28")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：でも、人には人の事情があるわけなんだし。  [voice 12416]
@@ -612,9 +612,9 @@ label ch25_1_scene_911:
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t28")
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：いや、別に。  [voice 12417]
@@ -637,9 +637,9 @@ label ch25_1_scene_912:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [BGM      bgm      play=+29]
-    $ play_bgm("t28", fadein=1.0)
+
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t28")
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ダーリン。  [voice 3461]
@@ -768,10 +768,10 @@ label ch25_1_scene_912:
 label ch25_1_scene_913:
 
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t30")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：タバサのヤツ……。
     $ show_sprites(("s 3 sad",))
@@ -800,9 +800,9 @@ label ch25_1_scene_914:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t30")
     # サイト：まぁ、あんまり考えてもしかたがないよな。
     $ show_sprites(("t 1",))
     voice "ch25_s_045"
@@ -819,9 +819,9 @@ label ch25_1_scene_915:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t30")
     # サイト：しばらく、そっとしておいてやるか。
     $ show_sprites(("t 1",))
     voice "ch25_s_047"
@@ -842,9 +842,9 @@ label ch25_1_scene_916:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t30")
     # サイト：あの手紙ってなんだったんだろう。
     $ show_sprites(("t 1",))
     voice "ch25_s_050"
@@ -877,9 +877,9 @@ label ch25_1_scene_917:
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [BG       stage    image=+38, level=200]
-    $ fade_fx("town")
+    $ fade_fx("town", new_music="t30")
     # [LAYER    lay0     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # タバサ：何？  [voice 15656]
