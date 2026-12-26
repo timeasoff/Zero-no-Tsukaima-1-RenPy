@@ -565,10 +565,10 @@ label ch23_1_scene_864:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard", stop_music=True)
+    $ fade_fx("yard", new_music="t21", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：それから……。  [voice 15019]
     $ show_sprites(("si 1",))

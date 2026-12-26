@@ -371,7 +371,8 @@ label ch2_7_tabitha_1046:
     voice "ch2.7_s_061"
     s "Pfft - sour, but good."
     stop music fadeout 1.0
-    $ play_bgm("t14", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t14", fadein=1.0, restart=True)
     $ show_sprites(("t 1 happy", "s 3 happy"))
     th "…{#ch2.7_th1046b}"
     $ update_sympathy(15, char_key="tabitha")
@@ -381,9 +382,6 @@ label ch2_7_tabitha_1046:
     $ show_sprites(("t 1 shy", "s 1"))
     voice "ch2.7_t_020"
     t "…Nothing."
-    # Сц. 1048 в источнике начинается с play=+9 (t8); после смены на t14
-    # в ветке 1046 возвращаем t8 (на ветках 1045/1047 t8 уже звучит).
-    stop music fadeout 1.0
-    $ play_bgm("t8", fadein=1.0)
+    # Scene 1048 sets t8 for all three incoming paths.
     jump ch2_8_tabitha_1048
 

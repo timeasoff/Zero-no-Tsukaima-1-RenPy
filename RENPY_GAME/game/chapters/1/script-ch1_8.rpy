@@ -382,6 +382,8 @@ label k_room_ch1_8:
             voice "ch1.8_k_012"
             k "Hup!"
             
+            stop music fadeout 1.0
+            pause(1.0)
             $ play_bgm("t29", fadein=1.0)
             
             th "Wha—!? What are these two soft, warm, and absolutely blissful sensations pressing against my chest—!?"
@@ -424,6 +426,7 @@ label k_room_ch1_8:
             voice "ch1.8_k_018"
             k "In that case, want to get a closer look?"
 
+            stop music fadeout 1.0
             pause(1)
             $ play_bgm("t29", fadein=1.0)
             $ show_sprites(("k 3 shy", "s 1 angry"))
@@ -441,6 +444,8 @@ label k_room_ch1_8:
             s "Uh… yeah…"
 
         "Scold her.":
+            stop music fadeout 1.0
+            pause(1.0)
             $ play_bgm("t29", fadein=1.0)
 
             voice "ch1.8_s_040"
@@ -568,6 +573,8 @@ label l_room_ch1_8:
     voice "ch1.8_s_055"
     s "Hey, um… There's something I want to ask you."
     
+    stop music fadeout 1.0
+    pause(1.0)
     $ play_bgm("t29", fadein=1.0)
     $ show_sprites(("l 1 angry", "s 3 shy")) 
 
@@ -719,6 +726,7 @@ label l_room_ch1_8:
             pause(1)
 
     stop music fadeout 1.0
+    pause(1.0)
     $ show_sprites(("l 1", "s 1 sad")) 
     $ play_bgm("t18", fadein=1.0)
 

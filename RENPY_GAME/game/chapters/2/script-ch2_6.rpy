@@ -321,7 +321,8 @@ label date_louise_ch2_6:
             voice "ch2.6_s_035"
             s "Bigger where, exactly?"
             stop music fadeout 1.0
-            $ play_bgm("t29", fadein=1.0)
+            pause(1.0)
+            $ play_bgm("t29", fadein=1.0, restart=True)
             $ show_sprites(("l 6 shy", "s 1 angry"))
             voice "ch2.6_l_021"
             l "W-where…?"
@@ -350,7 +351,8 @@ label date_louise_ch2_6:
             voice "ch2.6_s_039"
             s "You don't have to push yourself, you know."
             stop music fadeout 1.0
-            $ play_bgm("t29", fadein=1.0)
+            pause(1.0)
+            $ play_bgm("t29", fadein=1.0, restart=True)
             $ show_sprites(("l 6 angry", "s 3 happy"))
             voice "ch2.6_l_025"
             l "Hah? What do you mean, push myself!"
@@ -391,7 +393,8 @@ label date_louise_ch2_6:
             voice "ch2.6_s_046"
             s "Give me some too."
             stop music fadeout 1.0
-            $ play_bgm("t29", fadein=1.0)
+            pause(1.0)
+            $ play_bgm("t29", fadein=1.0, restart=True)
             $ show_sprites(("l 6 angry", "s 1 angry"))
             voice "ch2.6_l_032"
             l "Huh?{#ch2.6_l_032}"

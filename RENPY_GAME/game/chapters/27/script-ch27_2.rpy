@@ -517,12 +517,12 @@ label ch27_2_scene_990:
     # [BGM      bgm      stop=1000]
 
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway", stop_music=True)
+    $ fade_fx("royal_hallway", new_music="t14", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # サイト：さて……。  [voice 12794]
     $ show_sprites(("t 1 sad", "s 1"))
     voice "ch27_s_096"
@@ -829,7 +829,8 @@ label ch27_2_scene_993:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]

@@ -775,7 +775,8 @@ label ch5_3:
     k "I'm not in the mood today. I'll go up ahead."
     # JA[3268]: 今日は気が乗らないの。 / 先に上がらせてもらうわ。
     stop music fadeout 1.0
-    $ play_bgm("t29", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     # [lay20 +1067 → w 1 sad]
     $ show_sprites(("k 2 sad", "w 1 sad"))
     voice "ch5.3_w_031"

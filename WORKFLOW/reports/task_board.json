@@ -156,6 +156,34 @@
         }
       ],
       "closed": "2026-12-26 03:27:06"
+    },
+    {
+      "id": "T20261226-033333-bd0d",
+      "created": "2026-12-26 03:33:33",
+      "request": "Review all 204 standalone BGM calls and consolidate FX",
+      "target": "21",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "21",
+          "scope": "part",
+          "title": "Source alignment and BGM refactor",
+          "status": "done",
+          "created": "2026-12-26 03:33:53",
+          "started": "2026-12-26 03:33:53",
+          "finished": "2026-12-26 03:40:03",
+          "session": null,
+          "note": "Reviewed 204 BGM calls. 80 remain standalone.",
+          "evidence": [
+            "WORKFLOW/reports/qa/2026-12-26_bgm_calls.md"
+          ],
+          "manual": "Source alignment and BGM refactor"
+        }
+      ],
+      "closed": "2026-12-26 03:40:03"
     }
   ]
 }

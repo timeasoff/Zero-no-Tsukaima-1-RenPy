@@ -373,10 +373,10 @@ label ch11_2:
 
     # [SPRITE lay7 hide] [SPRITE lay6 hide] [BG stage hide]
     # [BG stage image=+23, level=200] [TRANS 1000]
-    $ fade_fx("classroom", stop_music=True)
+    $ fade_fx("classroom", new_music="t27", restart_music=True)
     # [SPRITE lay7 image=+955, level=160, dir=1A] [SPRITE lay6 image=+682, level=160, dir=1A]
     # [BGM bgm play=+28 → t27]
-    $ play_bgm("t27", fadein=1.0)
+
     # ハルナ：キュルケさん、そんなにひっぱらないで / ください。 [voice 2583]
     $ show_sprites(("ha 1 angry", "k 1 sad"))
     voice "ch11_ha_025"
@@ -412,10 +412,10 @@ label ch11_2:
 
     # [SPRITE lay7 hide] [SPRITE lay6 hide] [BG stage hide]
     # [BG stage image=+26, level=200] [TRANS 1000]
-    $ fade_fx("yard", stop_music=True)
+    $ fade_fx("yard", new_music="t18", restart_music=True)
     # [SPRITE lay7 image=+957, level=160, dir=1A] [SPRITE lay20 image=+1061, level=160, dir=1A]
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
+
     # ウェザリー：じゃあ、そろそろ……。 [voice 16084]
     $ show_sprites(("ha 1 sad", "w 1"))
     voice "ch11_w_004"

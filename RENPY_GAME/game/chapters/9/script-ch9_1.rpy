@@ -42,7 +42,7 @@ label ch9:
     # [BG stage image=+2] [TRANS trans("crossfade", 2000)]
     # [BG stage image=+12] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("louise_room_night", new_music="t18")
     $ show_sprites(None)
     # Восстановлены две реплики Луизы в начале сцены 429 (voice 4601/4602),
     # пропущенные исходным портом; пары name↔id уже есть в voice_id_map.csv.
@@ -97,7 +97,8 @@ label ch9:
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [BGM bgm play=+10 → t9]
-    $ play_bgm("t9", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t9", fadein=1.0, restart=True)
     play sound sfx_0056
     # [SPRITE lay5 x=224, y=0]
     # [SPRITE lay8 image=+797 → h 2]
@@ -705,7 +706,8 @@ label ch9:
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [BGM bgm play=+30 → t29]
-    $ play_bgm("t29", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     # [SPRITE lay8 hide]
     $ show_sprites(("s 3 angry"))
     # [SPRITE lay1 image=+306 → l 1 angry]

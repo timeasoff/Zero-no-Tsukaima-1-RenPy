@@ -2,8 +2,8 @@
 # Generated from ps2_source/events_full/chapter_06_本当の想い.txt.
 
 label ch5_7:
-    $ fade_fx("theatre_inside_2")  # BG +53
-    $ play_bgm("t27", fadein=1.0)
+    $ fade_fx("theatre_inside_2", new_music="t27")  # BG +53
+
     th "And at last, the day of the casting announcement had arrived.{#ch5.7_th_001}"
     $ show_sprites(())
     $ fade_fx("black")
@@ -76,8 +76,8 @@ label ch5_7:
         jump ch5_9
 
 label ch5_7_r1_louise:
-    $ fade_fx("theatre_inside")  # BG +54
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t4")  # BG +54
+
     $ show_sprites(("w 1"))  # lay20 +1061
     voice "ch5.7_w_005"
     w "I choose Miss Vallière.{#ch5_7_v15842}"
@@ -190,8 +190,8 @@ label ch5_7_r1_louise:
     $ show_sprites(())
     $ fade_fx("black")
     th "……… …… …{#dupmerge_0022}"
-    $ fade_fx("theatre_inside")  # BG +54
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
+
     $ show_sprites(("l 6"))  # lay1 +359
     voice "ch5.7_l_011"
     l "That was quite a passionate performance.{#ch5_7_v4756}"
@@ -206,8 +206,8 @@ label ch5_7_r1_louise:
     menu:
         "I meant it...{#ch5_7_c1135}":
             $ show_sprites(("l 6"))  # lay1 +365
-            $ play_bgm("t18", fadein=1.0)
-            $ fade_fx("theatre_inside")  # BG +54
+
+            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_019"
             s "I was pretty serious about it…{#ch5_7_v8760}"
             $ show_sprites(())
@@ -219,8 +219,8 @@ label ch5_7_r1_louise:
             jump ch5_7_r1_rejoin
         "It was only a play!{#ch5_7_c1136}":
             $ show_sprites(("l 6"))  # lay1 +365
-            $ play_bgm("t18", fadein=1.0)
-            $ fade_fx("theatre_inside")  # BG +54
+
+            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_021"
             s "I-it was only acting!{#ch5_7_v8762}"
             $ show_sprites(("l 6"))  # lay1 +363
@@ -229,8 +229,8 @@ label ch5_7_r1_louise:
             jump ch5_7_r1_rejoin
         "Change the subject{#ch5_7_c1137}":
             $ show_sprites(("l 6"))  # lay1 +365
-            $ play_bgm("t18", fadein=1.0)
-            $ fade_fx("theatre_inside")  # BG +54
+
+            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_022"
             s "Ahahaha…{#ch5_7_v8763}"
             $ show_sprites(("l 6"))  # lay1 +361
@@ -241,8 +241,8 @@ label ch5_7_r1_louise:
             jump ch5_7_r1_rejoin
 label ch5_7_r1_rejoin:
     $ show_sprites(("l 6"))  # lay1 +366
-    $ play_bgm("t18", fadein=1.0)
-    $ fade_fx("theatre_inside")  # BG +54
+
+    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
     stop music fadeout 1.0
     $ show_sprites(("l 6"))
     $ show_sprites(("l 6"))
@@ -252,8 +252,8 @@ label ch5_7_r1_rejoin:
     $ fade_fx("black", stop_music=True)
     jump ch5_10
 label ch5_7_r4_siesta:
-    $ fade_fx("theatre_inside")  # BG +54
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t4")  # BG +54
+
     $ show_sprites(("w 1"))  # lay20 +1061
     voice "ch5.7_w_008"
     w "Siesta!{#ch5_7_v15845}"
@@ -366,8 +366,8 @@ label ch5_7_r4_siesta:
     $ show_sprites(())
     $ fade_fx("black")
     th "……… …… …"
-    $ fade_fx("theatre_inside")  # BG +54
-    $ play_bgm("t18", fadein=1.0)
+    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
+
     $ show_sprites(("si 1"))  # lay2 +511
     voice "ch5.7_s_040"
     s "You looked like a real princess. It was as if you were a different Siesta.{#ch5_7_v8781}"
@@ -383,8 +383,8 @@ label ch5_7_r4_siesta:
     menu:
         "Maybe I was serious?":
             $ show_sprites(("si 1"))  # lay2 +519
-            $ play_bgm("t18", fadein=1.0)
-            $ fade_fx("theatre_inside")  # BG +54
+
+            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_041"
             s "Maybe I was serious?"
             $ show_sprites(())
@@ -396,8 +396,8 @@ label ch5_7_r4_siesta:
             jump ch5_7_r4_rejoin
         "It was only acting!":
             $ show_sprites(("si 1"))  # lay2 +519
-            $ play_bgm("t18", fadein=1.0)
-            $ fade_fx("theatre_inside")  # BG +54
+
+            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_043"
             s "It was only acting!"
             $ show_sprites(("si 1"))  # lay2 +517
@@ -410,8 +410,8 @@ label ch5_7_r4_siesta:
             jump ch5_7_r4_rejoin
         "Laugh it off{#ch5_7_c1142}":
             $ show_sprites(("si 1"))  # lay2 +519
-            $ play_bgm("t18", fadein=1.0)
-            $ fade_fx("theatre_inside")  # BG +54
+
+            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_045"
             s "A-ahaha…"
             $ show_sprites(("si 1"))  # lay2 +516
@@ -422,8 +422,8 @@ label ch5_7_r4_siesta:
             jump ch5_7_r4_rejoin
 label ch5_7_r4_rejoin:
     $ show_sprites(("si 1"))  # lay2 +520
-    $ play_bgm("t18", fadein=1.0)
-    $ fade_fx("theatre_inside")  # BG +54
+
+    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
     stop music fadeout 1.0
     $ show_sprites(("si 1"))
     $ show_sprites(())

@@ -639,9 +639,9 @@ label ch4_3_245:
     # [LAYER white +2][wait][lay1 +302 (l 1)][BG +123 (интерьер кареты)]
     # [EVENT_CG hide][TRANS crossfade 0][LAYER hide][BGM +4 → t3] —
     # пробуждение: белая вспышка закрывает смену сцены
-    $ flash_fx("l_seat_4", type="cg", sprites=("l 1",), stop_music=True)
+    $ flash_fx("l_seat_4", type="cg", sprites=("l 1",), new_music="t3", restart_music=True)
 
-    $ play_bgm("t3", fadein=1.0)
+
 
     voice "ch4.3_l_020"
     l "Saito? What's wrong? You were asleep one moment, and now you suddenly cry out."

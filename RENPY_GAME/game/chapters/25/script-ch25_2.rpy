@@ -596,7 +596,8 @@ label ch25_2_scene_927:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay11    image=+1105, level=152, dir=1A]

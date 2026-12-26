@@ -56,12 +56,12 @@ label ch8:
     # [BG stage hide]
     $ show_sprites(None)
     # [BG stage image=+41 → room_bed]
-    $ fade_fx("room_bed")
+    $ fade_fx("room_bed", new_music="t25")
     # [TRANS trans("crossfade", 1000)] → fade_fx
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     $ show_sprites(("s 1"))
     # [BGM play=+26 → t25]
-    $ play_bgm("t25", fadein=1.0)
+
     # サイト：お姫さまー、失礼しますよー。  [voice 13562]
     $ show_sprites(("s 1",))
     voice "ch8_s_003"
@@ -330,7 +330,8 @@ label ch8:
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [BGM play=+30 → t29]
-    $ play_bgm("t29", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     # [SPRITE lay1 image=+302 dir=1A → l 1]
     $ show_sprites(("l 1"))
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]

@@ -120,7 +120,8 @@ label ch18_4_scene_727:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t25", fadein=1.0, restart=True)
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：はぁ？
     $ show_sprites(("l 1 angry", "s 4 angry"))
@@ -326,9 +327,9 @@ label ch18_4_scene_728:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     play sound sfx_0075
     # [VIBRATE vibrate(1)]
-    $ shake_fx(duration=0.8)
+    $ shake_fx(duration=0.8, new_music="t17")
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ひっ！？  [voice 6420]
     $ show_sprites(("l 1 angry", "s 2 sad"))
@@ -355,7 +356,8 @@ label ch18_4_scene_728:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t31", fadein=1.0, restart=True)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
@@ -586,10 +588,10 @@ label ch18_4_scene_732:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+74, level=200]
-    $ fade_fx("dungeon", stop_music=True)
+    $ fade_fx("dungeon", new_music="t18", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [SPRITE   lay5     image=+438, level=160, dir=2B]
     # サイト：え、えぇっ？  [voice 11893]
@@ -764,11 +766,11 @@ label ch18_4_scene_733:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+83, level=200]
-    $ fade_fx("library_table_evening", stop_music=True)
+    $ fade_fx("library_table_evening", new_music="t31", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # コルベール：さて、重要なのはここからだ。
     $ show_sprites(("c 1 angry",))
     voice "ch18_c_042"
@@ -1281,6 +1283,7 @@ label date_louise_ch18_4:
     s "Still, I don't mind the night air. It's quiet, and kind of calming…{#ch18_s_250}"
     # [BGM stop=1000] / [SE se0 play=+75] / [BGM play=+18]
     stop music fadeout 1.0
+    pause(1.0)
     play sound sfx_0075
     $ play_bgm("t17", fadein=1.0)
     # [SPRITE lay5 image=+405]
@@ -1298,7 +1301,8 @@ label date_louise_ch18_4:
     s "Louise?{#ch18_s_252}"
     # [BGM stop=1000] / [BGM play=+12] / [VIBRATE vibrate(1)]
     stop music fadeout 1.0
-    $ play_bgm("t11", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t11", fadein=1.0, restart=True)
     $ shake_fx(duration=0.8)
     # [SPRITE lay5 x=224] / [SPRITE lay1 image=+306]
     # ルイズ：うひぃっ！？！む、むぐぅっ？  [voice 4789]
@@ -1357,7 +1361,7 @@ label date_louise_ch18_4:
         "Did you come to cool your head?{#ch18_4_c_1199_1}":
             # ==== SCENE 1200 ====
             # [BGM play=+12] / [SE se1 play=+42] / [BG +87]
-            $ play_bgm("t11", fadein=1.0)
+
             play sound sfx_0042
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
@@ -1383,7 +1387,7 @@ label date_louise_ch18_4:
 
         "Did you come to scout the warship?{#ch18_4_c_1199_2}":
             # ==== SCENE 1201 ====
-            $ play_bgm("t11", fadein=1.0)
+
             play sound sfx_0042
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+407]
@@ -1404,7 +1408,7 @@ label date_louise_ch18_4:
 
         "Were you thinking of running away?{#ch18_4_c_1199_3}":
             # ==== SCENE 1202 ====
-            $ play_bgm("t11", fadein=1.0)
+
             play sound sfx_0042
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
@@ -1427,7 +1431,7 @@ label date_louise_ch18_4:
             l "Anyone who isn't worried in a situation like this… I don't want to be that kind of person.{#ch18_l_200}"
 
     # ==== SCENE 1203 (общая ветка) ====
-    $ play_bgm("t11", fadein=1.0)
+
     play sound sfx_0042
     $ fade_fx("forest_night")
     # [SPRITE lay1 image=+302] / [SPRITE lay5 image=+407]

@@ -347,13 +347,13 @@ label ch12_1_scene_516:
     # [SPRITE   lay15    vibrate=14]
     # [SPRITE   lay1     vibrate=14]
     # [VIBRATE vibrate(2)]
-    $ shake_fx(duration=0.8)
+    $ shake_fx(duration=0.8, new_music="t27")
     # [BG       stage    reset]
     # [EVENT_CG event    hide, reset]
     # [SPRITE   lay15    hide, reset]
     # [SPRITE   lay1     hide, reset]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ゲホゲホ、王宮近くまで砲撃ですって！  [voice 7235]
     $ show_sprites(("l 1 angry",))
@@ -793,10 +793,10 @@ label ch12_1_scene_519:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+276, level=80]
-    $ dissolve_fx("ha_kiss", type="cg", stop_music=True)
+    $ dissolve_fx("ha_kiss", type="cg", new_music="t16", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
-    $ play_bgm("t16", fadein=1.0)
+
     # ハルナ：うふふっ……。  [voice 2613]
     $ show_sprites(None)
     voice "ch12_ha_002"
@@ -826,10 +826,10 @@ label ch12_1_scene_519:
     # [BGM      bgm      stop=1000]
 
     # [BG       stage    image=+50, level=200]
-    $ fade_fx("theatre_entrance", stop_music=True)
+    $ fade_fx("theatre_entrance", new_music="t27", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：うふふ。
     $ show_sprites(("ha 1 happy",))
@@ -898,14 +898,14 @@ label ch12_1_scene_521:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+    $ flash_fx("white", new_music="t17", restart_music=True)
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay7     hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # アキナ：あたしはアキナ……。  [voice 198]
     $ show_sprites(("ak 1 happy",))
     voice "ch12_ak_001"

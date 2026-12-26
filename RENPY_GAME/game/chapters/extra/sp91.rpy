@@ -114,10 +114,10 @@ label sp91_scene_1703:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("l_ear", type="cg", stop_music=True)
+    $ dissolve_fx("l_ear", type="cg", new_music="t3", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # ……ねえ、サイト？わたしと一緒にいるのはそんなにいや？
     voice "sp91_s1703_004"
     l "…Hey, Saito? Is being with me really that unpleasant?{#sp91_s1703_004}"
@@ -156,10 +156,10 @@ label sp91_scene_1704:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("l_ear", type="cg", stop_music=True)
+    $ dissolve_fx("l_ear", type="cg", new_music="t3", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # ……サ、サイトの馬鹿っ！どうしていつもそうなの？
     voice "sp91_s1704_004"
     l "…S-Saito, you idiot! Why are you always like that?{#sp91_s1704_004}"
@@ -270,10 +270,10 @@ label sp91_scene_1706:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("ready_to_blow_2", type="cg", stop_music=True)
+    $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # ……外出禁止よ！
     voice "sp91_s1706_004"
     l "…You're not allowed out!{#sp91_s1706_004}"
@@ -710,10 +710,10 @@ label sp91_scene_1714:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("ready_to_blow_2", type="cg", stop_music=True)
+    $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+
     # ……いいわよ！罰ゲームよ！
     voice "sp91_s1714_004"
     l "……Fine! It's a punishment game!{#sp91_s1714_004}"

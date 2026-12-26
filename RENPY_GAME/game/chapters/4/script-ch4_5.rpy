@@ -585,10 +585,10 @@ label ch4_5_260:
     play sound sfx_0063
     # [BGM stop=1000][SE se0 play=+63][BG vibrate=14] — SE не портируется
     stop music fadeout 1.0
-    $ shake_fx()
+    $ shake_fx(new_music="t26")
 
     # [BGM +27 → t26][lay8 +768 (h 1 angry)]
-    $ play_bgm("t26", fadein=1.0)
+
     $ show_sprites(("s 2 angry", "h 1 angry"))
 
     voice "ch4.5_h_043"

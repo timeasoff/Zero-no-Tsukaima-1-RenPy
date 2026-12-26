@@ -109,10 +109,10 @@ label ch26_4b_scene_967:
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed", stop_music=True)
+    $ fade_fx("room_bed", new_music="t8", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     play sound sfx_0057
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あっ、タバサ！？

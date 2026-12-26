@@ -254,6 +254,8 @@ label ch11_x_1886:
     voice "ch11x_s_037"
     s "Ugh, sorry to interrupt a good moment…{#ch11x_s_037}"
     # [BGM stop] [BGM play=+30 → t29]
+    stop music fadeout 1.0
+    pause(1.0)
     $ play_bgm("t29", fadein=1.0)
     voice "ch11x_s_038"
     s "Did either of you see Haruna?{#ch11x_s_038}"

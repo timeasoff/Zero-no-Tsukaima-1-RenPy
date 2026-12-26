@@ -34,7 +34,7 @@ label ch2_8_tabitha_1047:
 
 label ch2_8_tabitha_1048:
     # ==== SCENE 1048 ====
-    $ fade_fx("town_evening", sprites=("t 1", "s 1"))
+    $ fade_fx("town_evening", new_music="t8", sprites=("t 1", "s 1"))
     voice "ch2.8_s_006"
     s "So? Feeling better?"
     $ show_sprites(("t 1 happy", "s 1"))

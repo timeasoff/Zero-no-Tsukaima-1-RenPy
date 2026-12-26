@@ -738,10 +738,10 @@ label ch26_2_scene_951:
     # [BGM      bgm      stop=1000]
 
     # [BG       stage    image=+54, level=200]
-    $ fade_fx("theatre_inside", stop_music=True)
+    $ fade_fx("theatre_inside", new_music="t27", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：誰もいないし、何もないっ！
     $ show_sprites(("k 4 angry",))

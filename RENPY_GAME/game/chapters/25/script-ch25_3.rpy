@@ -172,10 +172,10 @@ label ch25_3_scene_933:
 
     # [BG       stage    hide]
     # [BG       stage    image=+45, level=200]
-    $ fade_fx("cafe_evening", stop_music=True)
+    $ fade_fx("cafe_evening", new_music="t30", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # ハルナ：あれ？
@@ -269,7 +269,8 @@ label ch25_3_scene_933:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t27", fadein=1.0, restart=True)
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：どうしたの、キュルケ？  [voice 6813]

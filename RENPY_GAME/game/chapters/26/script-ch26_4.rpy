@@ -402,10 +402,10 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("t_sick", type="cg", stop_music=True)
+    $ dissolve_fx("t_sick", type="cg", new_music="t14", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
-    $ play_bgm("t14", fadein=1.0)
+
     # サイト：（タバサの手って、ちっちゃいな……）
     $ show_sprites(None)
     th "Tabitha's hands are so small…{#ch26_s_174}"

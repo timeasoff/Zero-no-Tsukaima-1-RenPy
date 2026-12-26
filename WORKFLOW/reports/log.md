@@ -247,3 +247,7 @@ runtime — выставить флаг внутри `tndl_call_extra()` до `r
 ## 2026-12-26 - FX music and PS2 script cues
 
 ERROR / FIXED: repeated BGM stops, missing stage/event/audio changes, CG timing and sprite cleanup. The 4-second stop in ch1_8 is now an FX argument. PRESERVED: intentional classroom in ch2_2. WARNING / ACCEPTABLE ADAPTATION: scene 426 maps three stage IDs to one ruined square. See [audit and checks](qa/2026-12-26_music_and_cues.md).
+
+## 2026-12-26 - Standalone BGM review
+
+ERROR / FIXED: PS2 stop timing (including reference ch1_8), openings 9/10, stage IDs 10 and 94, repeated scene intros at 21_2 and 22_2 through 22_4. Removed unreachable FX tails after final jumps in 14_2, 14_3 and 21_3. WARNING / FIXED: adjacent FX and redundant branch requests. See [all 204 decisions](qa/2026-12-26_bgm_calls.md).

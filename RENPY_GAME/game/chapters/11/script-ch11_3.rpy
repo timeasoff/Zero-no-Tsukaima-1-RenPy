@@ -499,7 +499,8 @@ label ch11_3_scene_484:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # [SPRITE   lay7     hide]
     # [SPRITE   lay11    image=+1105, level=160, dir=1A]
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
@@ -792,10 +793,10 @@ label ch11_3_scene_489:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+277, level=80]
-    $ dissolve_fx("si_earth", type="cg", stop_music=True)
+    $ dissolve_fx("si_earth", type="cg", new_music="t21", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # サイト：（……俺の写真！？
     $ show_sprites(None)
     s "…My photo!? In a place like this…{#ch11_s_072}"

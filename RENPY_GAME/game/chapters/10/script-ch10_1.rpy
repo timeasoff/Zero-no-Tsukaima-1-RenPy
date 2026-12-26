@@ -34,7 +34,7 @@ label ch10:
     # [BG stage image=+88] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+5 → t4]
     $ show_sprites(None)
-    $ play_bgm("t4", fadein=1.0)
+    $ fade_fx("sky", type="cg", new_music="t4")
     # サイト：（演劇が終わってから、かれこれ数日。 / いきなり、爆弾使いが現れなく / なってしまった）
     th "A few days since the play ended. / The bomb user suddenly vanished…{#ch10_s_001}"
     # JA[null]: サイト：（演劇が終わってから、かれこれ数日。 / いきなり、爆弾使いが現れなく / なってしまった）
@@ -55,7 +55,7 @@ label ch10:
     # [BG stage image=+10] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
 
-    $ fade_fx("classroom", new_music="t18")
+    $ fade_fx("louise_room", new_music="t18")
     # [SPRITE lay7 image=+951 → h 2]
     # ハルナ：教科書……ノート……カラーペン色々…… / ……プリ帳……タオル……制汗スプレー…… / お化粧ポーチ……文庫本……。  [voice 2456]
     $ show_sprites(("ha 1",))
@@ -156,7 +156,7 @@ label ch10:
     # [BG stage image=+10] [SPRITE lay5 image=+392 → s 1]
     label ch10_432:
         $ show_sprites(("s 1", "h 2"))
-        $ play_bgm("t18", fadein=1.0)
+
         # サイト：うわ、それ、ケータイじゃん！ / なっつかし……。  [voice 13138]
         $ show_sprites(("ha 1", "s 1 happy"))
         voice "ch10_s_006"
@@ -196,7 +196,7 @@ label ch10:
     # [BG stage image=+10] [SPRITE lay5 image=+392 → s 1]
     label ch10_433:
         $ show_sprites(("s 1", "h 2"))
-        $ play_bgm("t18", fadein=1.0)
+
         # サイト：あ、その手帳は？  [voice 13141]
         $ show_sprites(("ha 1", "s 1 happy"))
         voice "ch10_s_009"
@@ -223,7 +223,7 @@ label ch10:
     # [BG stage image=+10] [SPRITE lay5 image=+396 → s 1]
     label ch10_434:
         $ show_sprites(("s 1", "h 2"))
-        $ play_bgm("t18", fadein=1.0)
+
         # サイト：うっ、教科書か……。  [voice 13143]
         $ show_sprites(("ha 1", "s 1 sad"))
         voice "ch10_s_011"
@@ -253,11 +253,11 @@ label ch10:
     # null：………。 / ……。 / …。
     label ch10_435:
         $ show_sprites(("s 1", "h 2"))
-        $ play_bgm("t18", fadein=1.0)
+
         $ show_sprites(None)
         # [BG stage image=+10] [TRANS trans("crossfade", 1000)]
         # [SPRITE lay7 image=+953 → h 2 happy] [SPRITE lay5 image=+390 → s 1]
-        $ fade_fx("classroom")
+        $ fade_fx("louise_room")
         # ハルナ：鞄、見つかって良かった。 / ホントに。  [voice 2473]
         $ show_sprites(("ha 1 happy", "s 1"))
         voice "ch10_h_018"
@@ -340,7 +340,7 @@ label ch10:
     # [BGM bgm play=+19 → t18]
     # [SPRITE lay5 image=+390 → s 1] [SPRITE lay1 image=+302 → l 1]
     label ch10_436:
-        $ fade_fx("classroom", new_music="t18")
+        $ fade_fx("louise_room", new_music="t18")
 
         # サイト：というわけでさ。 / シエスタのとこで、春奈にメイドの修行 / してもらおうかと思うんだけど、どうかな？  [voice 13149]
         $ show_sprites(("l 1", "s 1"))

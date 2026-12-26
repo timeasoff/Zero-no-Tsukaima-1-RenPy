@@ -308,7 +308,8 @@ label ch23_3_scene_884:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # [SPRITE   lay21    image=+1017, level=154, dir=1A]
     # アキナ：やはり、ウェザリー様の言う通り、
     $ show_sprites(("ak 1",))

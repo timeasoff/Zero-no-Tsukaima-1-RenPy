@@ -72,7 +72,8 @@ label ch4_6:
     s "I thought she'd run off over this way, though."
     # JA[11558]: こっちの方に走り去ったと思ったんだけどなぁ。
     stop music fadeout 1.0
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     voice "ch4.6_ak_001"
     unk_ak "Hahaha… Seriously, I can't help but admire how dedicated you two are to your work."
     # JA[57]: ははははっ……。 / まったく、君達の仕事熱心さには / 頭がさがるよ。
@@ -1511,7 +1512,8 @@ label date_henrietta_ch4_6:
     # [lay19 hide]
     $ show_sprites(None)
     stop music fadeout 1.0
-    $ play_bgm("t9", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t9", fadein=1.0, restart=True)
     voice "ch4.6_h_008"
     unk_h "Oh…? That voice…"
     # JA[321]: あら……その声はっ……。

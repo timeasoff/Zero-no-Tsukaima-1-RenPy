@@ -66,7 +66,7 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_452:
         $ show_sprites(("si 1", "l 1"))
-        $ play_bgm("t18", fadein=1.0)
+
         $ show_sprites(("si 1"))
         # サイト：そういえば、シエスタの部屋って。  [voice 13170]
         $ show_sprites(("si 1", "s 1"))
@@ -114,7 +114,7 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_453:
         $ show_sprites(("si 3", "l 1"))
-        $ play_bgm("t18", fadein=1.0)
+
         # サイト：そっか……。 / じゃあ、引越しの手伝いをするよ。  [voice 13172]
         $ show_sprites(("si 1", "s 3"))
         voice "ch10_s_065"
@@ -148,7 +148,7 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_454:
         $ show_sprites(("si 1", "l 3"))
-        $ play_bgm("t18", fadein=1.0)
+
         $ show_sprites(("si 1"))
         # サイト：そっか……。 / 部屋が新しくなって良かったよな。  [voice 13174]
         $ show_sprites(("si 1", "s 1"))
@@ -201,7 +201,7 @@ label ch10_2:
     # [BG stage image=+12]
     label ch10_455:
         $ show_sprites(("l 1"))
-        $ play_bgm("t18", fadein=1.0)
+
         # シエスタ：……あっ！ / そ、それでですね！ / もしよろしかったら、  [voice 15115]
         $ show_sprites(("si 1",))
         voice "ch10_si_038"

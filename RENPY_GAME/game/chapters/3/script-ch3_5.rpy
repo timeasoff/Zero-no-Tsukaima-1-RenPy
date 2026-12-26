@@ -705,7 +705,8 @@ label ch3_5_1327:
 
     # [BGM stop=1000] + [BGM play=+32] → t31
     stop music fadeout 1.0
-    $ play_bgm("t31", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t31", fadein=1.0, restart=True)
 
     $ show_sprites("c 1")
 

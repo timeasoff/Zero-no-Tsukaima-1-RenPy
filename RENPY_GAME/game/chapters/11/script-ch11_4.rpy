@@ -183,7 +183,7 @@ label ch11_4_scene_501:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -209,7 +209,7 @@ label ch11_4_scene_502:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -244,7 +244,7 @@ label ch11_4_scene_503:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -280,7 +280,7 @@ label ch11_4_scene_504:
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+31]
-    $ play_bgm("t30", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
@@ -339,7 +339,7 @@ label ch11_4_scene_504:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+    $ flash_fx("white", new_music="t17", restart_music=True)
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
@@ -348,7 +348,7 @@ label ch11_4_scene_504:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # アキナ：あいかわらず馬鹿な奴ら。  [voice 194]
     $ show_sprites(("w 1", "ak 1"))
     voice "ch11_ak_002"

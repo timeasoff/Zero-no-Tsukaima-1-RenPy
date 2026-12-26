@@ -186,11 +186,11 @@ label ch28_1_scene_999:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night", stop_music=True)
+    $ fade_fx("hallway_night", new_music="t8", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     # サイト：まったくもう……。
     $ show_sprites(("s 3 sad",))
     voice "ch28_s_013"

@@ -608,7 +608,8 @@ label ch26_3_scene_961:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # サイト：春奈じゃないって……。
     voice "ch26_s_122"
     s "Not Haruna…? You look exactly like Haruna to me!{#ch26_s_122}"

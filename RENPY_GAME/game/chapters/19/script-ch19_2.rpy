@@ -578,7 +578,7 @@ label ch19_2_scene_758:
     $ play_bgm("t21", fadein=1.0)
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+    $ fade_fx("black", stop_music=True)
     # [BG       stage    hide]
     # → next scene 759
     jump ch19_2_scene_759
@@ -610,12 +610,12 @@ label ch19_2_scene_759:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down", stop_music=True)
+    $ fade_fx("hallway_down", new_music="t29", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # キュルケ：ねぇルイズ？  [voice 3352]
     $ show_sprites(("l 1", "k 1"))
     voice "ch19_k_059"
@@ -782,7 +782,8 @@ label ch19_2_scene_762:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [SPRITE   lay11    image=+1105, level=160, dir=1A]

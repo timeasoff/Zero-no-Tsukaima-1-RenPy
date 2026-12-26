@@ -487,10 +487,10 @@ label ch15_3_scene_651:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed", stop_music=True)
+    $ fade_fx("room_bed", new_music="t18", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay6     image=+676, level=151, dir=1A]
     # キュルケ：ひくっ！
     $ show_sprites(("k 1",))
@@ -671,6 +671,7 @@ label ch15_3_scene_653:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    pause(1.0)
     play sound sfx_0057
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]

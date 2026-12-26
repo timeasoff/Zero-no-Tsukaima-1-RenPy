@@ -396,6 +396,7 @@ label ch22_1_scene_811:
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    pause(1.0)
     play sound sfx_0057
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)

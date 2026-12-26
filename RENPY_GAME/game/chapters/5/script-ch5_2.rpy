@@ -604,11 +604,11 @@ label ch5_2:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", new_music="t22")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay1 +303 → l 1]
     $ show_sprites(("l 1"))
-    $ play_bgm("t22", fadein=1.0)
+
     voice "ch5.2_l_011"
     l "The stage is still lit. And I can hear voices."
     # JA[6202]: 舞台は明かりがついたままよ。 / それに声が聞こえるわ。

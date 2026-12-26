@@ -300,11 +300,11 @@ label ch17_1_scene_674:
     # [BGM      bgm      stop=1000]
 
     # [BG       stage    image=+17, level=200]
-    $ fade_fx("hallway_down", stop_music=True)
+    $ fade_fx("hallway_down", new_music="t18", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # サイト：（ふぅ……。
     $ show_sprites(("s 1",))
     th "Phew… I wasn't actually called by Colbert-sen…{#ch17_s_015}"
@@ -470,12 +470,12 @@ label ch17_1_scene_674:
     # [SPRITE   lay9     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+29, level=200]
-    $ fade_fx("osman_cabinet", stop_music=True)
+    $ fade_fx("osman_cabinet", new_music="t31", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # [BGM      bgm      play=+32]
-    $ play_bgm("t31", fadein=1.0)
+
     # ルイズ：姫さまが、わたし達に？  [voice 6270]
     $ show_sprites(("l 1", "o 1"))
     voice "ch17_l_012"
@@ -610,10 +610,10 @@ label ch17_1_scene_675:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg", stop_music=True)
+    $ dissolve_fx("h_palace", type="cg", new_music="t27", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # アンリエッタ：ありがとう。
     $ show_sprites(None)
     voice "ch17_h_004"

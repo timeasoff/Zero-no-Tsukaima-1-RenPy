@@ -603,10 +603,10 @@ label ch14_4_scene_618:
     # [BGM      bgm      stop=1000]
 
     # [BG       stage    image=+43, level=200]
-    $ fade_fx("room_bed_night", stop_music=True)
+    $ fade_fx("room_bed_night", new_music="t18", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+
     # [SPRITE   lay7     image=+962, level=160, dir=1B]
     # ハルナ：平賀くん、キュルケさんにつきっきりですね。  [voice 2451]
     $ show_sprites(("ha 2",))

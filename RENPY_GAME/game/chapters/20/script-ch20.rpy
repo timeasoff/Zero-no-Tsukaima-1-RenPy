@@ -254,10 +254,10 @@ label ch20_scene_769:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+281, level=80]
-    $ dissolve_fx("l_swimsuit_sit_2", type="cg", stop_music=True)
+    $ dissolve_fx("l_swimsuit_sit_2", type="cg", new_music="t21", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # サイト：えーと、ご主人様。
     $ show_sprites(None)
     voice "ch20_s_024"
@@ -639,12 +639,12 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room", stop_music=True)
+    $ fade_fx("louise_room", new_music="t29", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # サイト：ところでさ、ルイズ。  [voice 9198]
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch20_s_062"
@@ -757,7 +757,8 @@ label ch20_scene_770:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t21", fadein=1.0, restart=True)
     # サイト：確かに、俺は使い魔としては、
     voice "ch20_s_071"
     s "I'm probably the worst familiar there is. I know that.{#ch20_s_071}"

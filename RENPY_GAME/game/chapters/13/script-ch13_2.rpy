@@ -674,7 +674,7 @@ label ch13_2_scene_1481:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
@@ -722,7 +722,7 @@ label ch13_2_scene_1482:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
@@ -762,7 +762,7 @@ label ch13_2_scene_1483:
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
@@ -823,7 +823,7 @@ label ch13_2_scene_1484:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [BGM      bgm      play=+8]
-    $ play_bgm("t7", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")

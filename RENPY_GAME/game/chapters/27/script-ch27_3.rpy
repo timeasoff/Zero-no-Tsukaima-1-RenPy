@@ -38,10 +38,10 @@ label ch27_3_scene_994:
     # [SPRITE   lay19    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("l_cast", type="cg", stop_music=True)
+    $ dissolve_fx("l_cast", type="cg", new_music="t27", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # キュルケ：ねえ、ルイズ。
     $ show_sprites(None)
     voice "ch27_k_040"

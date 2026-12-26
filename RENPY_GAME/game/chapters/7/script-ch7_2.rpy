@@ -68,7 +68,7 @@ label ch7_2:
     # JA[16157]: 本来、わたしが受けとっていた身分。 / それを取り戻すだけよ。 / それに、村も復興させるって約束だしね。
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
-    # [WAIT       waitTime(1000, true)] — не портируется
+    pause(1.0)
     # [lay8 hide]
     # [lay20 hide]
     $ show_sprites(None)
@@ -437,9 +437,9 @@ label ch7_2:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0063
     # [VIBRATE vibrate(2)] — тряска (SE +63)
-    $ shake_fx(duration=0.8)
+    $ shake_fx(duration=0.8, new_music="t26")
     # [BGM play=+27 → t26] — музыка входит после фона и тряски
-    $ play_bgm("t26", fadein=1.0)
+
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry",))
     voice "ch7.2_s_014"

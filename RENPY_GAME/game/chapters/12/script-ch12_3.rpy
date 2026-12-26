@@ -412,7 +412,8 @@ label ch12_3_scene_539:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+11]
-    $ play_bgm("t10", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t10", fadein=1.0, restart=True)
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # サイト：（あ、ポニーテール……。
     $ show_sprites(("ak 1",))
@@ -488,10 +489,10 @@ label ch12_3_scene_539:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+126, level=80]
-    $ dissolve_fx("s_ha_lie", type="cg", stop_music=True)
+    $ dissolve_fx("s_ha_lie", type="cg", new_music="t15", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+16]
-    $ play_bgm("t15", fadein=1.0)
+
     # サイト：いてっ！
     $ show_sprites(None)
     voice "ch12_s_098"

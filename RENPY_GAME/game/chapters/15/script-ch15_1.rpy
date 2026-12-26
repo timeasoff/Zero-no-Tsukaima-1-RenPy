@@ -431,7 +431,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay1     vibrate=14]
     # [SPRITE   lay6     vibrate=14]
     # [VIBRATE vibrate(2)]
-    $ shake_fx(duration=0.8)
+    $ shake_fx(duration=0.8, new_music="t27")
     # [BG       stage    reset]
     # [EVENT_CG event    hide, reset]
     # [SPRITE   lay3     reset]
@@ -439,7 +439,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay6     hide, reset]
     # [BGM      bgm      play=+28]
-    $ play_bgm("t27", fadein=1.0)
+
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # モンモランシー：きゃあっ！  [voice 4146]
     $ show_sprites(("m 1 angry", "s 1 sad"))

@@ -414,7 +414,8 @@ label ch19_3_scene_765:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+4]
-    $ play_bgm("t3", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t3", fadein=1.0, restart=True)
     # [SPRITE   lay10    hide]
     # [SPRITE   lay19    hide]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
@@ -533,7 +534,8 @@ label ch19_3_scene_766:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：なんか変ですね２人とも。
@@ -659,7 +661,8 @@ label ch19_3_scene_767:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+497, level=160, dir=1A]
     # シエスタ：サイトさん！

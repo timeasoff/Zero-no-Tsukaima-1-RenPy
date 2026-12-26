@@ -794,7 +794,8 @@ label ch14_1_scene_593:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # [SPRITE   lay11    image=+1105, level=154, dir=1A]
     # [SPRITE   lay12    image=+1105, level=160, dir=1A]
     # 魔導士：……。
@@ -909,10 +910,10 @@ label ch14_1_scene_594:
     # [SPRITE   lay20    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+248, level=80]
-    $ dissolve_fx("s_k_fight", type="cg", stop_music=True)
+    $ dissolve_fx("s_k_fight", type="cg", new_music="t26", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # 魔導士：……。
     mage "…{#ch14_mage_002}"
 

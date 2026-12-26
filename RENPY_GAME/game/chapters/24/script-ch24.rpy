@@ -154,10 +154,10 @@ label ch24_1_scene_894:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+283, level=80]
-    $ dissolve_fx("si_sailor", type="cg", stop_music=True)
+    $ dissolve_fx("si_sailor", type="cg", new_music="t12", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
-    $ play_bgm("t12", fadein=1.0)
+
     # シエスタ：サイトさんっ……お待たせしましたっ！！  [voice 14159]
     $ show_sprites(None)
     voice "ch24_si_010"
@@ -218,10 +218,10 @@ label ch24_1_scene_894:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg", stop_music=True)
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # ルイズ：どこ見てるのよっ！！
     $ show_sprites(None)
     voice "ch24_l_001"
@@ -355,11 +355,11 @@ label ch24_1_scene_895:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard", stop_music=True)
+    $ fade_fx("yard", new_music="t6", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    $ play_bgm("t6", fadein=1.0)
+
     # → next scene 898
     jump ch24_1_scene_898
 
@@ -395,11 +395,11 @@ label ch24_1_scene_896:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard", stop_music=True)
+    $ fade_fx("yard", new_music="t6", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    $ play_bgm("t6", fadein=1.0)
+
     # → next scene 898
     jump ch24_1_scene_898
 
@@ -439,11 +439,11 @@ label ch24_1_scene_897:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+26, level=200]
-    $ fade_fx("yard", stop_music=True)
+    $ fade_fx("yard", new_music="t6", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # [BGM      bgm      play=+7]
-    $ play_bgm("t6", fadein=1.0)
+
     # → next scene 898
     jump ch24_1_scene_898
 
@@ -650,12 +650,12 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square", stop_music=True)
+    $ fade_fx("town_square", new_music="t21", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # ルイズ：さぁ、わたし達も帰りましょう。  [voice 4841]
     $ show_sprites(("l 3", "s 2"))
     voice "ch24_l_010"
@@ -770,7 +770,8 @@ label ch24_1_scene_899:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ええ！？  [voice 9233]
     $ show_sprites(("si 1 happy", "s 2 angry"))

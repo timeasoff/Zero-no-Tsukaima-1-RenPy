@@ -463,7 +463,8 @@ label ch5_5:
     k "Oh my? Then I might still have a shot at the lead?"
     # JA[3272]: あら？ / じゃあまだ主役を狙えたりするの？
     stop music fadeout 1.0
-    $ play_bgm("t4", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t4", fadein=1.0, restart=True)
     # [lay6 x=224]
     # [lay1 +317 → l 6 angry]
     $ show_sprites(("l 6 angry", "k 2 happy"))

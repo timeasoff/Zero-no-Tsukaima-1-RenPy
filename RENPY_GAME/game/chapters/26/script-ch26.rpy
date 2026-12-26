@@ -108,10 +108,10 @@ label ch26_1_scene_934:
     # [BGM      bgm      stop=1000]
 
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed", stop_music=True)
+    $ fade_fx("room_bed", new_music="t25", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+26]
-    $ play_bgm("t25", fadein=1.0)
+
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # ルイズ：……。  [voice 6823]
@@ -548,7 +548,7 @@ label ch26_1_scene_939:
     # [SPRITE   lay6     vibrate=7]
     # [LAYER    lay0     vibrate=7]
     # [VIBRATE vibrate(1)]
-    $ shake_fx(duration=0.8)
+    $ shake_fx(duration=0.8, new_music="t26")
     # [BG       stage    reset]
     # [EVENT_CG event    hide, reset]
     # [SPRITE   lay15    hide, reset]
@@ -559,7 +559,7 @@ label ch26_1_scene_939:
     # [SPRITE   lay6     hide, reset]
     # [LAYER    lay0     hide, reset]
     # [BGM      bgm      play=+27]
-    $ play_bgm("t26", fadein=1.0)
+
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：……！？  [voice 15688]

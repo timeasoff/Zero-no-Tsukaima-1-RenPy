@@ -952,10 +952,10 @@ label sp90_scene_1549:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway", stop_music=True)
+    $ fade_fx("hallway", new_music="t29", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # うふふ、みんな驚くわよっ！あら、ギーシュにモンモランシー……。
     $ show_sprites(("l 1 happy",))

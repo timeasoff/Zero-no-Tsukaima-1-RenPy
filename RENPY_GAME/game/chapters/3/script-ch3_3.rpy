@@ -228,8 +228,8 @@ label siesta_hallway_ch3_3:
 
             # [BGM stop=1000], пауза, [EVENT_CG +218] (crossfade), [BGM play=+30] → t29
 
-            $ dissolve_fx("si_bag_2", type="cg", stop_music=True)
-            $ play_bgm("t29")
+            $ dissolve_fx("si_bag_2", type="cg", new_music="t29", music_fadein=0.0, restart_music=True)
+
 
             voice "ch3.3_si_005"
             si "N-no! I said no — stooop!?"

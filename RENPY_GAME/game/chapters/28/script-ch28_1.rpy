@@ -287,10 +287,10 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg", stop_music=True)
+    $ fade_fx("sky", type="cg", new_music="t21", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
-    $ play_bgm("t21", fadein=1.0)
+
     # サイト：（そんなわけで、学院から春奈が去ったあとは、
     $ show_sprites(None)
     th "And so, after Haruna left the academy, life resumed much as before… But…{#ch28_s_096}"

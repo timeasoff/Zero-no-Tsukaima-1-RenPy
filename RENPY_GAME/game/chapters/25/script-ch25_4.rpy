@@ -305,7 +305,7 @@ label ch25_4_scene_1519:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
@@ -341,7 +341,7 @@ label ch25_4_scene_1520:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
@@ -369,7 +369,7 @@ label ch25_4_scene_1521:
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
@@ -405,7 +405,7 @@ label ch25_4_scene_1522:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # [BGM      bgm      play=+9]
-    $ play_bgm("t8", fadein=1.0)
+
     play sound sfx_0037
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")

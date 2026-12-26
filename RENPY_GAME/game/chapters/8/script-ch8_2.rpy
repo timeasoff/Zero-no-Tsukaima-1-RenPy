@@ -168,10 +168,10 @@ label ch8_2_scene_419:
 
     # ==== SCENE 420 ====
     # [BG stage image=+43 level=200 → room_bed_night]
-    $ fade_fx("room_bed_night", stop_music=True)
+    $ fade_fx("room_bed_night", new_music="t19", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+20 → t19]
-    $ play_bgm("t19", fadein=1.0)
+
     # [SPRITE lay1 image=+306 level=160 dir=1A → l 1]
     # ルイズ：どう、少しは反省した？  [voice 7424]
     $ show_sprites(("l 1 angry",))

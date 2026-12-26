@@ -560,7 +560,8 @@ label ch19_1_scene_748:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t17", fadein=1.0, restart=True)
     # [SPRITE   lay5     level=157]
     # [SPRITE   lay1     level=156]
     # [SPRITE   lay19    image=+940, level=153, dir=1A]

@@ -161,7 +161,8 @@ label ch21_4_scene_1495:
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+30]
-    $ play_bgm("t29", fadein=1.0)
+    pause(1.0)
+    $ play_bgm("t29", fadein=1.0, restart=True)
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # [LAYER    lay0     level=156]
     # サイト：おりゃ。  [voice 9991]

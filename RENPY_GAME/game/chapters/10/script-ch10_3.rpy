@@ -41,8 +41,8 @@ label ch10_loc_library:
 label ch10_447:
     # [BG stage +14 hide] [BGM play=+19 → t18] / [BGM stop=1000] / [BG stage hide] → next 1449
     $ play_bgm("t18", fadein=0.5)
-    pause(1.0)
     stop music fadeout 1.0
+    pause(1.0)
     jump ch10_1449
 
 # ==== SCENE 448 → 1454 ====
@@ -51,8 +51,8 @@ label ch10_loc_office:
 
 label ch10_448:
     $ play_bgm("t18", fadein=0.5)
-    pause(1.0)
     stop music fadeout 1.0
+    pause(1.0)
     jump ch10_1454
 
 # ==== SCENE 449 → 1459 ====
@@ -61,8 +61,8 @@ label ch10_loc_kitchen:
 
 label ch10_449:
     $ play_bgm("t18", fadein=0.5)
-    pause(1.0)
     stop music fadeout 1.0
+    pause(1.0)
     jump ch10_1459
 
 # ==== SCENE 450 → 1464 ====
@@ -71,8 +71,8 @@ label ch10_loc_corridor:
 
 label ch10_450:
     $ play_bgm("t18", fadein=0.5)
-    pause(1.0)
     stop music fadeout 1.0
+    pause(1.0)
     jump ch10_1464
 
     # ==== SCENE 1449 (библиотека) ====

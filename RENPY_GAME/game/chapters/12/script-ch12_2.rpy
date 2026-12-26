@@ -917,10 +917,10 @@ label ch12_2_scene_533:
 
     # [BG       stage    hide]
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg", stop_music=True)
+    $ dissolve_fx("cat_ak", type="cg", new_music="t17", restart_music=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+18]
-    $ play_bgm("t17", fadein=1.0)
+
     # アキナ：……。
     ak "…{#ch12_ak_047}"
 
