@@ -1,17 +1,21 @@
 testsuite qa_cg_transitions:
-    testcase chapter_17_flash:
+    testcase in_game:
         run Language(None)
+        skip until screen "main_menu" timeout 30.0
+        click "New Game"
+        skip until screen "choice" timeout 45.0
+
+        # Chapter 17: shake and flash into CG.
         run Jump("ch17_2_scene_689")
         advance until "SAAAI TOOOO!" timeout 30.0
         assert eval (len(store._sprite_slots) == 2)
         advance until "Gyah!" timeout 15.0
-        assert eval (store._fx_bg_name == "ready_to_blow")
+        assert eval (store._fx_bg_name == "ready_to_blow" and store._window)
         assert eval (not store._sprite_slots)
         assert eval (not store._sprite_full_replace_pending)
         assert eval (renpy.music.get_playing(channel="music") == store.audio.t29)
 
-    testcase chapter_11_keep_location:
-        run Language(None)
+        # chapter_11_keep_location
         run Jump("ch11_3_scene_484")
         advance until "N-Nooooooo!" timeout 30.0
         assert eval (store._fx_bg_name == "cafe_entrance")
@@ -19,9 +23,15 @@ testsuite qa_cg_transitions:
         assert eval (store._fx_bg_name == "cafe_entrance")
         assert eval (len(store._sprite_slots) == 1)
 
-    testcase chapter_5_theatre:
-        run Language(None)
+        # chapter_5_theatre
         run Jump("ch5_7_r1_louise")
         advance until "And so the two of them threw themselves from the tower…" timeout 45.0
         assert eval (store._fx_bg_name == "theatre_inside_2")
         assert eval (not store._sprite_slots)
+
+        # Chapter 23: both CG holds must be unobstructed.
+        run Jump("ch23_1_scene_865")
+        pause 1.25
+        assert eval (store._fx_bg_name == "si_amulet" and not store._window)
+        pause 2.5
+        assert eval (store._fx_bg_name == "si_kiss" and not store._window)

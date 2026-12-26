@@ -19,3 +19,9 @@ ERROR / FIXED. Перед голосом 11750 оригинал задаёт т�
 Сравнение с базой подтвердило неизменность реплик, voice, label, jump, меню, симпатий и последовательности названий музыкальных треков. Проверка последовательных CG через обычные jump не нашла оставшихся мгновенных замен. Динамические переходы и субъективная длительность всех анимаций вручную не проверялись.
 
 Компиляция, автоматические этапы chapter_pipeline для 5, 8, 9, 17 и extra, check_project (0 ошибок, 311 предупреждений), qa_all_chapters, qa_special, qa_shake, qa_likes, qa_map_exit, qa_i18n_live, шесть маршрутов и обход карт прошли. После последних изменений повторно пройдены compile, qa_special, обход карт и qa_cg_transitions. Новый набор проверяет сцены глав 5, 11 и 17, всего 10 утверждений. Автоматическое продвижение проверяет состояние сцены, без измерения времени показа на мониторе.
+
+## 2026-12-26 - In-game frame review
+
+ERROR / FIXED. Empty dialogue box during the chapter 17 shake, outgoing flashes (5 theatre, 11 cafe), and chapter 23 CG holds. Use window auto hide None before the shake and its Ren'Py equivalent in FX. Start the regression test through New Game to avoid a menu overlay.
+Final capture at about 20 Hz (427 samples). Reviewed contact sheets and compared consecutive PNG hashes. Chapter 17 white plateau 2456-2906 ms, then ready_to_blow and dialogue. Chapter 11 keeps the cafe. Chapter 5 returns to the theatre. Chapter 23 identical samples at 556-2506 and 3056-5006 ms confirm two approximately 2 s holds without a box. Test jumps isolate scenes, not their entry routes.
+Chapter 17 pipeline, project check (0 errors, 311 warnings), SDK compile and qa_cg_transitions (12 assertions) passed.

@@ -281,6 +281,7 @@ label ch17_2_scene_689:
     # [SPRITE   lay5     vibrate=21]
     # [SPRITE   lay1     vibrate=21]
     # [VIBRATE vibrate(3)]
+    window auto hide None
     $ shake_fx(duration=1.1)
     # [BG       stage    reset]
     # [EVENT_CG event    hide, reset]

@@ -255,3 +255,9 @@ ERROR / FIXED: PS2 stop timing (including reference ch1_8), openings 9/10, stage
 ## 2026-12-26 - CG and white-layer timing
 
 ERROR / FIXED: PS2 white overlay timing, chapter 17 scene 689, false CG cues in scene 430, vibration and theatre transitions. WARNING / FIXED: holds, duplicate images across jumps and sprite clears. See [visual audit](qa/2026-12-26_cg_transitions.md).
+
+## 2026-12-26 - In-game frame review
+
+ERROR / FIXED. Empty dialogue box during the chapter 17 shake, outgoing flashes (5 theatre, 11 cafe), and chapter 23 CG holds. Use window auto hide None before the shake and its Ren'Py equivalent in FX. Start the regression test through New Game to avoid a menu overlay.
+Final capture at about 20 Hz (427 samples). Reviewed contact sheets and compared consecutive PNG hashes. Chapter 17 white plateau 2456-2906 ms, then ready_to_blow and dialogue. Chapter 11 keeps the cafe. Chapter 5 returns to the theatre. Chapter 23 identical samples at 556-2506 and 3056-5006 ms confirm two approximately 2 s holds without a box. Test jumps isolate scenes, not their entry routes.
+Chapter 17 pipeline, project check (0 errors, 311 warnings), SDK compile and qa_cg_transitions (12 assertions) passed.

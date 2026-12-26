@@ -313,9 +313,10 @@ init -1 python:
         # Окно не возвращаем обратно вручную: следующая реплика (window auto)
         # покажет его сама.
         if window_hide is None:
-            window_hide = has_cover
+            window_hide = has_cover or type == "cg"
         if window_hide:
-            store._window = False
+            # window auto hide None: restore the window on the next line.
+            store._window_hide(None, auto=True)
         
         if "flash" in effect and "blow" in effect and sound is None:
             sound = "blow" 
