@@ -2642,6 +2642,7 @@ label sp90_scene_1582:
     th "Tch, damn it!{#sp90_s1582_006}"
 
     # なによその目はっ！歯向かうなら、即お仕置きよ！
+    $ dissolve_fx("s_dog_3", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp90_s1582_007"
     l "What's with that look?! If you're going to defy me, that's an instant punishment!{#sp90_s1582_007}"
 
@@ -5044,6 +5045,7 @@ label sp90_scene_1639:
     th "U-Ugh…… I want to just let myself be swept away……{#sp90_s1639_007}"
 
     # ちゃんと断りなさい！！バカ犬っ！
+    $ dissolve_fx("l_door_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp90_s1639_008"
     l "Refuse her properly!! You stupid dog!{#sp90_s1639_008}"
 
@@ -7350,6 +7352,7 @@ label sp90_scene_1694:
     s "…Damn it, I'm not the one at fault! That devilish scrap of cloth… it's getting the better of me…{#sp90_s1694_016}"
 
     # ホントにおバカなんだから……。
+    $ dissolve_fx("l_whip_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp90_s1694_017"
     l "You really are such an idiot…{#sp90_s1694_017}"
 

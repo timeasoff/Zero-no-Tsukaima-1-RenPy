@@ -5,10 +5,7 @@
 
 label ch6:
     $ tndl(None)  # TNDL events_full L6 (null, старт главы)
-    # [TITLE] титульная карточка → overlay_screen (K=26)
-    call overlay_screen("overlay", "Chapter Six: 'Princess Who Left a Home'{#ch6_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_26
-    pause(2)
-    $ fade_fx("sky", type="cg", new_music="t4")
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t4")
     # Source scene 344
     th "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
     # JA: （演劇が終わってから、かれこれ数日。爆弾使いの手がかりは依然として、得られなかった）
@@ -17,7 +14,13 @@ label ch6:
     th "How long is this going to go on…?{#ch6_344_th_003}"
     # JA: （しかし、いつまでこの状態が続くんだろう……）
     # [BG +88 → sky (титул), BGM +5 → t4; монтаж +2/+1145/+1166 → +41 (room_bed), BGM +19 → t18]
-    $ fade_fx("room_bed", new_music="t18")
+    window auto hide None
+    stop music fadeout 1.0
+    $ dissolve_fx("white", duration=0.5)
+    $ dissolve_fx("overlay", duration=1.0)
+    call overlay_screen("overlay", "Chapter Six: 'Princess Who Left a Home'{#ch6_title}", isUseBlur=False, text_mode="black", delay=1.2) from _call_overlay_screen_26
+    $ dissolve_fx("white", duration=2.0)
+    $ dissolve_fx("room_bed", duration=1.0, new_music="t18")
     $ show_sprites(("s 2",))
     voice "ch6_s_001"
     s "I'm home!{#ch6_s_001}"

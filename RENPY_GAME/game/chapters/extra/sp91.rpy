@@ -2709,6 +2709,7 @@ label sp91_scene_1770:
     th "T-Trouble!{#sp91_s1770_009}"
 
     # んっ……サイト……？
+    $ dissolve_fx("l_s_sleep", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1770_010"
     l "Mm… Saito…?{#sp91_s1770_010}"
 
@@ -5851,6 +5852,7 @@ label sp91_scene_1841:
     th "────Snap."
 
     # も、もうっ！いきなり何するのよっ！びっくりするじゃないっ！
+    $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1841_006"
     l "H-Hey! What were you thinking, doing that out of nowhere?! You made me jump!{#sp91_s1841_006}"
 
@@ -5886,6 +5888,7 @@ label sp91_scene_1842:
     th "────Snap.{#dupmerge_0025}"
 
     # （そんなっ！もうおしまいっ！？お、俺のドキドキを返せぇっ！）
+    $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     s "No way! It's over already!? G-Give me back my pounding heart!{#sp91_s1842_007}"
 
     # ご、ごめん。
@@ -5923,6 +5926,7 @@ label sp91_scene_1843:
     th "────Snap."
 
     # いたたた……。
+    $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1843_007"
     s "Ow ow…{#sp91_s1843_007}"
 
@@ -6129,6 +6133,7 @@ label sp91_scene_1849:
     th "────Snap."
 
     # ……って。き、きゃあっ！え、ええと。ご、ごめんなさいっ！
+    $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1849_006"
     l "…Huh? E-Eep! U-Um… I-I'm sorry!{#sp91_s1849_006}"
 
@@ -6223,6 +6228,7 @@ label sp91_scene_1851:
     th "────Snap."
 
     # きっ、きゃあああぁぁっっ！！
+    $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1851_007"
     l "K-Kyaaaaah!!"
 
@@ -6568,6 +6574,7 @@ label sp91_scene_1858:
     th "Here, finish the rest in one go!{#sp91_s1858_005}"
 
     # ……ダ、ダメっ！もう限界っ！耐えられないっ！
+    $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1858_006"
     l "…N-No! I can't take it anymore! I can't hold back!{#sp91_s1858_006}"
 
@@ -6619,6 +6626,7 @@ label sp91_scene_1859:
     th "Pulling back would be rude, I guess… Let me lean in a little…{#sp91_s1859_005}"
 
     # きっ、きゃあああぁぁっっ！！近すぎー！
+    $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1859_006"
     l "K-Kyaaaaah!! Too close—!{#sp91_s1859_006}"
 
