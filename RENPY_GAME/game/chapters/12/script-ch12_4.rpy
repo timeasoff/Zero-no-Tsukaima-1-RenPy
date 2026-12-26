@@ -50,14 +50,14 @@ label ch12_4_scene_544:
     h "More precisely, we need the Akina inside you.{#ch12_h_017}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(sprites=("ak 1 happy", "h 1"), flash_timing=(1.0, 0.0, 1.0))
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay7     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # アキナ：このあたしをどうしようっていうんだい？  [voice 43]
-    $ show_sprites(("ak 1 happy", "h 1"))
+
     voice "ch12_ak_077"
     ak "What do you want with me?{#ch12_ak_077}"
 
@@ -324,13 +324,13 @@ label ch12_4_scene_548:
     ak "Well then, see you, Saito.{#ch12_ak_087}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(sprites=("ha 4 sad",), flash_timing=(1.0, 0.0, 1.0))
     # [SPRITE   lay21    hide]
     # [SPRITE   lay7     image=+990, level=160, dir=2A]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ハルナ：いろいろ迷惑かけちゃって……ごめんね。  [voice 1823]
-    $ show_sprites(("ha 4 sad",))
+
     voice "ch12_ha_032"
     ha "I'm sorry for all the trouble I caused…{#ch12_ha_032}"
 

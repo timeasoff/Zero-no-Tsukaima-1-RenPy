@@ -172,6 +172,7 @@ label sp_d1_scene_1728:
 
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -305,7 +306,6 @@ label sp_d1_scene_1729:
     s "A-Ahh…"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("l_feed", type="cg")
     # → next scene 1732
     jump sp_d1_scene_1732
     return
@@ -357,7 +357,6 @@ label sp_d1_scene_1730:
     s "…Aahn.{#sp_d1_d_059}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("l_feed", type="cg")
     # → next scene 1732
     jump sp_d1_scene_1732
     return

@@ -680,10 +680,10 @@ label ch12_1_scene_517:
     # [SPRITE   lay18    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("s_h_lie", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：……。  [voice 7251]
-    $ show_sprites(None)
+
     voice "ch12_l_031"
     l "…{#ch12_l_031}"
 
@@ -793,12 +793,12 @@ label ch12_1_scene_519:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+276, level=80]
-    $ dissolve_fx("ha_kiss", type="cg", new_music="t16", restart_music=True)
+    $ dissolve_fx("ha_kiss", type="cg", new_music="t16", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+17]
 
     # ハルナ：うふふっ……。  [voice 2613]
-    $ show_sprites(None)
+
     voice "ch12_ha_002"
     ha "Ufufu…{#ch12_ha_002}"
 
@@ -898,7 +898,7 @@ label ch12_1_scene_521:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", new_music="t17", restart_music=True)
+    $ flash_fx(sprites=("ak 1 happy",), new_music="t17", restart_music=True, flash_timing=(1.0, 0.0, 1.0))
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # [SPRITE   lay7     hide]
@@ -907,7 +907,7 @@ label ch12_1_scene_521:
     # [BGM      bgm      play=+18]
 
     # アキナ：あたしはアキナ……。  [voice 198]
-    $ show_sprites(("ak 1 happy",))
+
     voice "ch12_ak_001"
     ak "I am Akina…{#ch12_ak_001}"
 

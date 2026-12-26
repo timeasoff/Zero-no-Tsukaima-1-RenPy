@@ -377,7 +377,7 @@ label ch5_2:
 
     # ==== SCENE 290 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +52 → theatre_entrance_night]
     $ fade_fx("theatre_entrance_night", new_music="t27")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -602,7 +602,7 @@ label ch5_2:
 
     # ==== SCENE 295 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside", new_music="t22")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx

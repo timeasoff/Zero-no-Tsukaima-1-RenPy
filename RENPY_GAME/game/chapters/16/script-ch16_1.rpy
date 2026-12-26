@@ -177,10 +177,10 @@ label ch16_1_scene_660:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+291, level=80]
-    $ dissolve_fx("s_k_lie", type="cg")
+    $ dissolve_fx("s_k_lie", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：うふ、ダーリン、あたしよ、あたし。
-    $ show_sprites(None)
+
     voice "ch16_k_011"
     k "Ufu, darling, it's me, me. I've come.{#ch16_k_011}"
 

@@ -132,9 +132,9 @@ label ch15_4_scene_654:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+
     # [EVENT_CG event    image=+139, level=80]
-    $ dissolve_fx("cat_ak", type="cg", new_music="t17")
+    $ flash_fx("cat_ak", type="cg", new_music="t17", flash_timing=(1.0, 0.0, 1.0), stop_music=True)
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     hide]
     # [TRANS trans("crossfade", 0)]
@@ -262,10 +262,10 @@ label ch15_4_scene_655:
     # [SPRITE   lay21    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("l_cast", type="cg")
+    $ dissolve_fx("l_cast", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：さあ、虚無の魔法を、
-    $ show_sprites(None)
+
     voice "ch15_l_088"
     l "Now, feast your eyes on the magic of Void!{#ch15_l_088}"
 
@@ -276,9 +276,9 @@ label ch15_4_scene_655:
     l "Illusion!!"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
+    $ flash_fx("l_cast_2", type="cg", new_music="t4", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]

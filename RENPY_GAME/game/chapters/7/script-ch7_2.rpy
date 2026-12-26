@@ -51,7 +51,7 @@ label ch7_2:
     $ fade_fx("theatre_inside", new_music="t27")
     # [lay1 hide]
     # [lay5 hide]
-    $ show_sprites(None)
+
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1",))
     voice "ch7.2_w_001"
@@ -129,7 +129,7 @@ label ch7_2:
 
     # ==== SCENE 390 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BACK       back()] — не портируется
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside", new_music="t24")
@@ -313,7 +313,7 @@ label ch7_2:
     $ fade_fx("theatre_inside", new_music="t24")
     # [lay5 hide]
     # [lay4 hide]
-    $ show_sprites(None)
+
     # [lay8 y=416,x=464]
     # [lay3 +856 → m 1 angry]
     $ show_sprites(("m 1 angry",))
@@ -430,7 +430,7 @@ label ch7_2:
 
     # ==== SCENE 395 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BACK       back()] — не портируется
     # [BG +52 → theatre_entrance_night]
     $ fade_fx("theatre_entrance_night")

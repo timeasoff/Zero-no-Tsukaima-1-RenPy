@@ -339,7 +339,7 @@ label ch11_4_scene_504:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", new_music="t17", restart_music=True)
+    $ flash_fx(sprites=("w 1", "ak 1"), new_music="t17", restart_music=True, flash_timing=(1.0, 0.5, 1.0))
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
@@ -350,7 +350,7 @@ label ch11_4_scene_504:
     # [BGM      bgm      play=+18]
 
     # アキナ：あいかわらず馬鹿な奴ら。  [voice 194]
-    $ show_sprites(("w 1", "ak 1"))
+
     voice "ch11_ak_002"
     ak "The same stupid fools as ever.{#ch11_ak_002}"
 

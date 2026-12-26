@@ -344,10 +344,10 @@ label ch10_2:
         ha "Ah! / Then you're the same as me. {#ch10_h_071}"
         # JA[2525]: ハルナ：あ！ / じゃあ私と同じね。
         # [EVENT_CG event image=+273]
-        $ dissolve_fx("ha_moon", type="cg", new_music="t16", restart_music=True)
+        $ dissolve_fx("ha_moon", type="cg", new_music="t16", restart_music=True, hide=True)
 
         # ハルナ：きれいな月だね。 / 夜空に月が２つ。 / 不思議な光景よね……ホント。  [voice 2527]
-        $ show_sprites(None)
+
         voice "ch10_h_072"
         ha "A beautiful moon. / Two moons in the night sky. / Mysterious scene, isn't it… really. {#ch10_h_072}"
         # JA[2527]: ハルナ：きれいな月だね。 / 夜空に月が２つ。 / 不思議な光景よね……ホント。

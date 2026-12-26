@@ -43,7 +43,7 @@ label ch9:
     # [BG stage image=+12] [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+19 → t18]
     $ fade_fx("louise_room_night", new_music="t18")
-    $ show_sprites(None)
+
     # Восстановлены две реплики Луизы в начале сцены 429 (voice 4601/4602),
     # пропущенные исходным портом; пары name↔id уже есть в voice_id_map.csv.
     # [SPRITE lay1 image=+302 → l 1]
@@ -287,12 +287,12 @@ label ch9:
     # [BG stage hide]
     $ show_sprites(None)
     # [EVENT_CG event image=+296 → h_seat_3] — колодец, CG
-    $ dissolve_fx("h_seat_3", type="cg", new_music="t21")
+    $ dissolve_fx("h_seat_3", type="cg", new_music="t21", hide=True)
     # [TRANS trans("crossfade", 1000)] — fade_fx
     # [BGM bgm play=+22 → t21]
 
     # サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。  [voice 8148]
-    $ show_sprites(None)
+
     voice "ch9_s_021"
     s "Ouch… / Are you okay, Princess? {#ch9_s_024}"
     # JA[8148]: サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。
@@ -413,7 +413,7 @@ label ch9:
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ fade_fx("sky", type="cg")
     # サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）  [null]
-    $ show_sprites(None)
+
     th "In the end, the next morning we were found, / and I received / Louise's hellish punishment.{#ch9_s_038}"
     # JA[null]: サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）
     # サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）  [null]
@@ -553,7 +553,7 @@ label ch9:
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ fade_fx("sky", type="cg")
     # サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）  [null]
-    $ show_sprites(None)
+
     th "Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.{#ch9_s_049}"
     # JA[null]: サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）
     # サイト：（それから、アキナが再び現れることも /　なくなり……）  [null]
@@ -656,12 +656,12 @@ label ch9:
     # [BG stage hide]
     $ show_sprites(None)
     # [EVENT_CG event image=+268 → h_kiss_2] — колодец, CG
-    $ dissolve_fx("h_kiss_2", type="cg", new_music="t16")
+    $ dissolve_fx("h_kiss_2", type="cg", new_music="t16", hide=True)
     # [TRANS trans("crossfade", 1000)] — fade_fx
     # [BGM bgm play=+17 → t16]
 
     # サイト：え？  [voice 9316]
-    $ show_sprites(None)
+
     voice "ch9_s_047"
     s "Huh? {#ch9_s_055}"
     # JA[9316]: サイト：え？
@@ -744,56 +744,56 @@ label ch9:
     l "No questions asked! {#ch9_l_008}"
     # JA[4892]: ルイズ：問答無用！
     # [SPRITE lay1 hide]
-    $ show_sprites(None)
+
     play sound sfx_0095
-    # [BG stage vibrate=14] — flash_fx("white")
-    # [EVENT_CG event vibrate=14] — flash_fx("white")
-    # [SPRITE lay8 vibrate=14] — flash_fx("white")
-    # [SPRITE lay5 vibrate=14] — flash_fx("white")
-    # [SPRITE lay19 vibrate=14] — flash_fx("white")
-    # [SPRITE lay1 vibrate=14] — flash_fx("white")
-    # [SPRITE lay7 vibrate=14] — flash_fx("white")
-    # [VIBRATE vibrate(3)] — flash_fx("white")
-    $ flash_fx("white")
+    # [BG stage vibrate=21] — shake_fx()
+    # [EVENT_CG event vibrate=21] — shake_fx()
+    # [SPRITE lay8 vibrate=21] — shake_fx()
+    # [SPRITE lay5 vibrate=21] — shake_fx()
+    # [SPRITE lay19 vibrate=21] — shake_fx()
+    # [SPRITE lay1 vibrate=21] — shake_fx()
+    # [SPRITE lay7 vibrate=21] — shake_fx()
+    # [VIBRATE vibrate(3)] — shake_fx()
+    $ shake_fx(duration=1.1)
     # WAIT waitTime(1100, true) — pause
-    pause(1.1)
+
     # [BG stage show=1,reset=1] — reset layers
     $ show_sprites(None)
     # [EVENT_CG event show=0,reset=1] — reset event
-    $ dissolve_fx("h_kiss_2", type="cg")
+
     # [SPRITE lay8 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay5 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay19 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay1 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay7 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # WAIT waitTime(0, true)
     # サイト：おあーっ！  [voice 9320]
     voice "ch9_s_051"
     s "Ooh! {#ch9_s_061}"
     # JA[9320]: サイト：おあーっ！
     # [MSGOFF msgoff()] — msgoff()
-    # [LAYER white image=+2, level=0] — flash_fx("white")
-    $ flash_fx("white")
+    # [LAYER white image=+2, level=0]
+    $ flash_fx(sprites=("h 2 happy",), flash_timing=(1.0, 1.0, 1.0))
     # WAIT waitAction(null, true) — pause
-    pause(1.0)
+
     # BACK back()
     # WAIT waitTime(1000, true) — pause
-    pause(1.0)
+
     # [SPRITE lay8 image=+766 → h 2 happy]
-    $ show_sprites(("h 2 happy"))
+
     # [SPRITE lay5 y=0, show=0, x=224]
     # [TRANS trans("crossfade", 0)] — fade_fx(0)
-    # [LAYER white hide] — flash_fx("white", hide)
-    $ flash_fx("white")
+    # [LAYER white hide]
+
     # WAIT waitAction(null, true) — pause
-    pause(0.5)
+
     # アンриетта：あらまあ、ルイズったら。  [voice 457]
-    $ show_sprites(("h 1 happy",))
+
     voice "ch9_h_031"
     h "Oh my, Louise. {#ch9_h_031}"
     # JA[457]: アンриетта：あらまあ、ルイズったら。
@@ -829,31 +829,31 @@ label ch9:
     # JA[4893]: ルイズ：このバカっ！ / このバカっ！ / この大バカっ！！
     play sound sfx_0062
     play sound sfx_0061
-    # [BG stage vibrate=14] — flash_fx("white")
-    # [EVENT_CG event vibrate=14] — flash_fx("white")
-    # [SPRITE lay8 vibrate=14] — flash_fx("white")
-    # [SPRITE lay5 vibrate=14] — flash_fx("white")
-    # [SPRITE lay19 vibrate=14] — flash_fx("white")
-    # [SPRITE lay1 vibrate=14] — flash_fx("white")
-    # [SPRITE lay7 vibrate=14] — flash_fx("white")
-    # [VIBRATE vibrate(2)] — flash_fx("white")
-    $ flash_fx("white")
+    # [BG stage vibrate=14] — shake_fx()
+    # [EVENT_CG event vibrate=14] — shake_fx()
+    # [SPRITE lay8 vibrate=14] — shake_fx()
+    # [SPRITE lay5 vibrate=14] — shake_fx()
+    # [SPRITE lay19 vibrate=14] — shake_fx()
+    # [SPRITE lay1 vibrate=14] — shake_fx()
+    # [SPRITE lay7 vibrate=14] — shake_fx()
+    # [VIBRATE vibrate(2)] — shake_fx()
+    $ shake_fx(duration=0.8)
     # WAIT waitTime(800, true) — pause
-    pause(0.8)
+
     # [BG stage show=1,reset=1] — reset layers
-    $ show_sprites(None)
+
     # [EVENT_CG event show=0,reset=1] — reset event
-    $ dissolve_fx("h_seat", type="cg")
+
     # [SPRITE lay8 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay5 show=1,reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay19 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay1 show=1,reset=1] — reset layer
-    $ show_sprites(None)
+
     # [SPRITE lay7 hide, reset=1] — reset layer
-    $ show_sprites(None)
+
     # WAIT waitTime(0, true)
     # [SPRITE lay5 image=+394 → s 1 angry]
     # サイト：のおおぉーっ！！！  [voice 9321]
@@ -867,9 +867,9 @@ label ch9:
     # [SPRITE lay5 hide]
     # [SPRITE lay1 hide]
     # [BG stage hide]
-    $ show_sprites(None)
-    # [EVENT_CG event image=+296 → h_seat_3]
-    $ dissolve_fx("h_seat_3", type="cg")
+
+    # Stage fades to black before setClear().
+    $ fade_fx("black")
     # Конец chapter_10: → next scene в источнике нет (setClear()+syssave()).
     # Вход в сц. 430 — из сц. 428 (гл. 8); сц. 429 — корень без входящих рёбер (??? в routes.md).
     # jump game_end — единый финал (game_end → attention, см. attention.rpy).

@@ -99,7 +99,7 @@ label ch18_2_scene_706:
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（一方俺達は、学院長の計らいで、
-    $ show_sprites(None)
+
     th "Meanwhile, we were gathered in a classroom by the headmaster's arrangement.{#ch18_s_130}"
 
     # [SPRITE   lay5     hide]
@@ -214,9 +214,9 @@ label ch18_2_scene_706:
     m "It's terrible, everyone! Look out the window!!{#ch18_m_010}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+136, level=80]
-    $ dissolve_fx("l_cast_3", type="cg")
+    $ flash_fx("l_cast_3", type="cg", flash_timing=(1.0, 0.5, 1.0))
     # [SPRITE   lay3     hide]
     # [SPRITE   lay20    x=304, y=416]
     # [LAYER    lay0     hide]

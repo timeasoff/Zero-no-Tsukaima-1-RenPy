@@ -625,10 +625,10 @@ label ch21_3_scene_804:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：問答無用よ！  [voice 6602]
-    $ show_sprites(None)
+
     voice "ch21_l_063"
     l "No questions asked!{#ch21_l_063}"
 

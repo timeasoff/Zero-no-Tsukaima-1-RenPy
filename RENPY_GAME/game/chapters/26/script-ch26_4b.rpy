@@ -215,7 +215,6 @@ label ch26_4b_scene_968:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("t_sick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 971
     jump ch26_4b_scene_971
@@ -274,7 +273,6 @@ label ch26_4b_scene_969:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("t_sick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 971
     jump ch26_4b_scene_971
@@ -322,7 +320,6 @@ label ch26_4b_scene_970:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("t_sick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # → next scene 971
     jump ch26_4b_scene_971

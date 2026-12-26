@@ -669,10 +669,10 @@ label ch14_4_scene_618:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    image=+254, level=80]
-    $ dissolve_fx("k_knee", type="cg")
+    $ dissolve_fx("k_knee", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：おにいちゃんのおひざ、あったかーい。
-    $ show_sprites(None)
+
     voice "ch14_k_094"
     k "Big brother's lap is warmmm. Good niiight…{#ch14_k_094}"
 

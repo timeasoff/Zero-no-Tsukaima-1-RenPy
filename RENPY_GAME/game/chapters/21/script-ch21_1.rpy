@@ -128,9 +128,9 @@ label ch21_1_scene_771:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+    $ dissolve_fx("white", duration=1.0, hide=True, stop_music=True)
     # サイト：うわー！  [voice 12000]
-    $ show_sprites(None)
+
     voice "ch21_s_005"
     s "Wah!{#ch21_s_005}"
 

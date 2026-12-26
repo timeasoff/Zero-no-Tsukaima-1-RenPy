@@ -43,9 +43,9 @@ label ch22_1_scene_806:
     si "Saito-san… Saito-san.{#ch22_si_002}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+215, level=80]
-    $ dissolve_fx("si_wakeup", type="cg")
+    $ flash_fx("si_wakeup", type="cg", flash_timing=(1.0, 0.0, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     play sound sfx_0069

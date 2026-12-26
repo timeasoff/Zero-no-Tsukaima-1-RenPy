@@ -455,10 +455,10 @@ label ch23_2_scene_873:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("s_h_lie", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：これはトリスタニアとその周辺の地図ですね。
-    $ show_sprites(None)
+
     voice "ch23_l_047"
     l "This is a map of Tristain and its surroundings. These marks are where the explosions occurred?{#ch23_l_047}"
 

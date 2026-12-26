@@ -88,8 +88,8 @@ label ch5_8_kirche_play:
     k "…….{#ch5_8_v2827}"
     voice "ch5.8_s_016"
     s "Then let us go, Noelle. I will follow you wherever you go.{#ch5_8_v8803}"
-    $ flash_fx("white")
-    $ fade_fx("theatre_inside_2")
+
+    $ flash_fx("theatre_inside_2", flash_timing=(1.0, 1.0, 1.0))
     voice "ch5.8_t_001"
     t "And so the two of them threw themselves from the tower…{#ch5_8_v15341}"
     voice "ch5.8_t_002"
@@ -220,8 +220,8 @@ label ch5_8_tabitha_play:
     t "Come.{#ch5_8_v15350}"
     voice "ch5.8_s_038"
     s "Then let us go, Noelle. I will follow you wherever you go.{#ch5_8_v8825}"
-    $ flash_fx("white")
-    $ fade_fx("theatre_inside_2")
+
+    $ flash_fx("theatre_inside_2", flash_timing=(1.0, 1.0, 1.0))
     voice "ch5.8_t_012"
     t "And so the two of them threw themselves from the tower.{#ch5_8_v15351}"
     voice "ch5.8_t_013"

@@ -87,13 +87,13 @@ label ch26_4_scene_965:
     # [SPRITE   lay5     hide, reset]
     # [LAYER    lay0     hide, reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(sprites=("s 2 angry",), flash_timing=(1.0, 0.5, 1.0))
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # [LAYER    lay0     hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：なっ、タバサッ！  [voice 12654]
-    $ show_sprites(("s 2 angry",))
+
     voice "ch26_s_145"
     s "Wha—Tabitha!{#ch26_s_145}"
 
@@ -402,12 +402,12 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+240, level=80]
-    $ dissolve_fx("t_sick", type="cg", new_music="t14", restart_music=True)
+    $ dissolve_fx("t_sick", type="cg", new_music="t14", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+15]
 
     # サイト：（タバサの手って、ちっちゃいな……）
-    $ show_sprites(None)
+
     th "Tabitha's hands are so small…{#ch26_s_174}"
 
     # サイト：（こうして手を握って寝顔を見てると、
@@ -455,10 +455,10 @@ label ch26_4_scene_966:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+241, level=80]
-    $ dissolve_fx("t_sick_2", type="cg")
+    $ dissolve_fx("t_sick_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # タバサ：んっ……。  [voice 15719]
-    $ show_sprites(None)
+
     voice "ch26_t_053"
     t "Mm…{#ch26_t_053}"
 

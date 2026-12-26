@@ -78,9 +78,9 @@ label ch5:
     # JA[2316]: 今日も一日良い日でありますように。 / って思ったのに……。 / ……ううっ、結局３人で寝てる……。
 
     # [LAYER white +2] → flash_fx("white")
-    $ flash_fx("white", stop_music=True)
+
     # [EVENT_CG +114 → l_si_sleep]
-    $ fade_fx("l_si_sleep", type="cg", new_music="t29")
+    $ flash_fx("l_si_sleep", type="cg", new_music="t29", flash_timing=(1.0, 0.5, 1.0), stop_music=True)
     # [TRANS   trans("crossfade", 0)] — переход выполняется fade_fx
     # [LAYER white hide] — вспышка гаснет (fade)
     voice "ch5_ha_003"
@@ -140,7 +140,7 @@ label ch5:
 
     # ==== SCENE 270 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +44 → cafe]
     $ fade_fx("cafe", new_music="t30")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -398,7 +398,7 @@ label ch5:
 
     # ==== SCENE 275 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +58 → town_square]
     $ fade_fx("town_square", new_music="t29")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -553,7 +553,7 @@ label ch5:
     $ fade_fx("cafe_entrance", new_music="t17")
     # [lay11 hide]
     # [lay12 hide]
-    $ show_sprites(None)
+
     # [lay19 +940 → d 1]
     $ show_sprites(("d 1"))
     # [lay1 +306 → l 1 angry]
@@ -676,7 +676,7 @@ label ch5:
 
     # ==== SCENE 280 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +47 → cafe_entrance]
     $ fade_fx("cafe_entrance", new_music="t24")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx

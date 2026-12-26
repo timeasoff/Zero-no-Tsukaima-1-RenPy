@@ -108,12 +108,7 @@ label ch5_7_r1_louise:
     stop music fadeout 1.0
     $ show_sprites(())
     $ fade_fx("black")
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
+
     $ fade_fx("sky_night", type="cg")
     pause(2.0)  # BG +90
     th "……… …… …"
@@ -172,22 +167,15 @@ label ch5_7_r1_louise:
     l "……."
     voice "ch5.7_s_017"
     s "Then let us go, Noelle. I will follow you wherever you go."
-    $ flash_fx("white")
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ fade_fx("theatre_inside_2")  # BG +53
-    $ fade_fx("black")
-    $ flash_fx("white")
+    $ flash_fx("theatre_inside_2", flash_timing=(1.0, 1.0, 1.0))
+
     voice "ch5.7_t_002"
     t "And so the two of them threw themselves from the tower…{#ch5_7_v15337}"
     voice "ch5.7_t_003"
     t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_7_v15338}"
     stop music fadeout 1.0
     $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
+
     $ fade_fx("black")
     th "……… …… …{#dupmerge_0022}"
     $ fade_fx("theatre_inside", new_music="t18")  # BG +54
@@ -286,10 +274,7 @@ label ch5_7_r4_siesta:
     $ show_sprites(("h 3"))
     $ show_sprites(())
     $ fade_fx("black")
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
+
     $ fade_fx("sky_night", type="cg")
     pause(2.0)  # BG +90
     th "……… …… …{#dupmerge_0023}"
@@ -348,22 +333,15 @@ label ch5_7_r4_siesta:
     si "……."
     voice "ch5.7_s_039"
     s "Then let us go, Noelle. I will follow you wherever you go.{#dupmerge_0012}"
-    $ flash_fx("white")
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ fade_fx("theatre_inside_2")  # BG +53
-    $ fade_fx("black")
-    $ flash_fx("white")
+    $ flash_fx("theatre_inside_2", flash_timing=(1.0, 1.0, 1.0))
+
     voice "ch5.7_t_004"
     t "And so the two of them threw themselves from the tower.{#ch5_7_v15339}"
     voice "ch5.7_t_005"
     t "They say white flowers eventually bloomed where the two of them fell, side by side.{#ch5_7_v15340}"
     stop music fadeout 1.0
     $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
-    $ show_sprites(())
+
     $ fade_fx("black")
     th "……… …… …"
     $ fade_fx("theatre_inside", new_music="t18")  # BG +54
@@ -427,7 +405,7 @@ label ch5_7_r4_rejoin:
     stop music fadeout 1.0
     $ show_sprites(("si 1"))
     $ show_sprites(())
-    $ show_sprites(())
+
     $ fade_fx("black")
 
     $ fade_fx("black", stop_music=True)

@@ -269,10 +269,10 @@ label ch14_3_scene_604:
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+251, level=80]
-    $ dissolve_fx("k_wounded", type="cg")
+    $ dissolve_fx("k_wounded", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # サイト：キュルケ！
-    $ show_sprites(None)
+
     voice "ch14_s_089"
     s "Kirche! Are you all right!{#ch14_s_089}"
 
@@ -397,12 +397,12 @@ label ch14_3_scene_604:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("k_cute", type="cg", new_music="t29", restart_music=True)
+    $ dissolve_fx("k_cute", type="cg", new_music="t29", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
 
     # キュルケ：おにいちゃ～～ん！  [voice 3746]
-    $ show_sprites(None)
+
     voice "ch14_k_078"
     k "Big broooother!{#ch14_k_078}"
 
@@ -449,10 +449,10 @@ label ch14_3_scene_604:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("k_cute", type="cg")
+    $ dissolve_fx("k_cute", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ほら、キュルケ。
-    $ show_sprites(None)
+
     voice "ch14_l_018"
     l "Come on, Kirche. Stop with the bad joke!{#ch14_l_018}"
 
@@ -627,10 +627,10 @@ label ch14_3_scene_607:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+252, level=80]
-    $ dissolve_fx("k_cute", type="cg")
+    $ dissolve_fx("k_cute", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：おにいちゃん。
-    $ show_sprites(None)
+
     voice "ch14_k_082"
     k "Big brother. Big brother.{#ch14_k_082}"
 
@@ -731,10 +731,10 @@ label ch14_3_scene_608:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+253, level=80]
-    $ dissolve_fx("k_cute_2", type="cg")
+    $ dissolve_fx("k_cute_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：お、おにいちゃんをいじめないで……。  [voice 3752]
-    $ show_sprites(None)
+
     voice "ch14_k_084"
     k "O-Onii-chan. Don't be mean to him…{#ch14_k_084}"
 

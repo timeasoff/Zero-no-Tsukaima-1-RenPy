@@ -154,12 +154,12 @@ label ch24_1_scene_894:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+283, level=80]
-    $ dissolve_fx("si_sailor", type="cg", new_music="t12", restart_music=True)
+    $ dissolve_fx("si_sailor", type="cg", new_music="t12", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
 
     # シエスタ：サイトさんっ……お待たせしましたっ！！  [voice 14159]
-    $ show_sprites(None)
+
     voice "ch24_si_010"
     si "Saito-san… Sorry to keep you waiting!!{#ch24_si_010}"
 
@@ -218,12 +218,12 @@ label ch24_1_scene_894:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29", restart_music=True)
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+30]
 
     # ルイズ：どこ見てるのよっ！！
-    $ show_sprites(None)
+
     voice "ch24_l_001"
     l "Just what are you looking at!? Idiot!!{#ch24_l_001}"
 
@@ -256,10 +256,10 @@ label ch24_1_scene_894:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+284, level=80]
-    $ dissolve_fx("si_sailor_2", type="cg")
+    $ dissolve_fx("si_sailor_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サ、サイトさんっ！！
-    $ show_sprites(None)
+
     voice "ch24_si_016"
     si "S-Saito-san!! Pull yourself together!!{#ch24_si_016}"
 
@@ -298,10 +298,10 @@ label ch24_1_scene_895:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：なにか、言ったかしら？  [voice 4561]
-    $ show_sprites(None)
+
     voice "ch24_l_005"
     l "Did you say something?{#ch24_l_005}"
 
@@ -378,10 +378,10 @@ label ch24_1_scene_896:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ふんっ……。
-    $ show_sprites(None)
+
     voice "ch24_l_007"
     l "Hmph… Well, come quickly. Or I'll tie you up with a collar and a belt.{#ch24_l_007}"
 
@@ -418,10 +418,10 @@ label ch24_1_scene_897:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：は？
-    $ show_sprites(None)
+
     voice "ch24_l_008"
     l "Huh? What are you talking about? Or have you finally awakened something?{#ch24_l_008}"
 
@@ -633,7 +633,7 @@ label ch24_1_scene_899:
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーは逃げ惑う兵隊達の中に
-    $ show_sprites(None)
+
     th "I hear Weatherly was caught while trying to blend in with the panicked soldiers.{#ch24_s_040}"
 
     # サイト：（ウェザリーの背後には
@@ -695,10 +695,10 @@ label ch24_1_scene_899:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    image=+282, level=80]
-    $ dissolve_fx("si_hug", type="cg")
+    $ dissolve_fx("si_hug", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サイトさんっ！！
-    $ show_sprites(None)
+
     voice "ch24_si_023"
     si "Saito-san!! I… found you!!{#ch24_si_023}"
 

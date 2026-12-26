@@ -308,7 +308,7 @@ label ch13_4_scene_1185:
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：み、見ちゃダメだ！  [voice 9064]
-    $ show_sprites(None)
+
     voice "ch13_s_154"
     s "D-Don't look!{#ch13_s_154}"
 

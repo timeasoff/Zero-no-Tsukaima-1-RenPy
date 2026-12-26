@@ -651,13 +651,13 @@ label ch27_2_scene_991:
     s "Eh? Ehh!? W-What did you just do!?{#ch27_s_108}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # [BG       stage    image=+62, level=200]
-    $ fade_fx("royal_hallway")
+    $ flash_fx("royal_hallway", flash_timing=(2.0, 0.0, 1.0))
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]

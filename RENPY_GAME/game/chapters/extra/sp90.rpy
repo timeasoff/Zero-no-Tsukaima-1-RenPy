@@ -35,10 +35,10 @@ label sp90_scene_1535:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # あっちにほいほい、こっちにほいほい、だらしなくしっぽを振って回ってるんじゃないわよっ！
-    $ show_sprites(None)
+
     voice "sp90_s1535_020"
     l "Don't trot this way and that, wagging your tail all over the place in such a shameless way!{#sp90_s1535_020}"
 
@@ -123,10 +123,10 @@ label sp90_scene_1536:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # なにニヤニヤニヤニヤしてるのよ！だらしない顔してるんじゃないわよっ！！
-    $ show_sprites(None)
+
     voice "sp90_s1536_020"
     l "What are you grinning away at! Don't make such a shameless face!!{#sp90_s1536_020}"
 
@@ -207,10 +207,10 @@ label sp90_scene_1537:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ dissolve_fx("l_stepon_s", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # あ・れ・ほ・ど！しっぽ振って回るな、って言ってるのに、まだ分からないのかしら！
-    $ show_sprites(None)
+
     voice "sp90_s1537_020"
     l "How many times have I told you not to go wagging your tail and spinning around? Still don't get it?!{#sp90_s1537_020}"
 
@@ -351,10 +351,10 @@ label sp90_scene_1539:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # うふふふふふ……。新しい首輪、よく似合うわよ。……選ぶの苦労したんだからね？
-    $ show_sprites(None)
+
     voice "sp90_s1539_014"
     l "Ufufufufu…… The new collar suits you.…… I had a hard time picking it out, you know?{#sp90_s1539_014}"
 
@@ -400,10 +400,10 @@ label sp90_scene_1540:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
+    $ dissolve_fx("s_dog", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ……うううっ。なんでこんなことに。
-    $ show_sprites(None)
+
     voice "sp90_s1540_013"
     s "……Ugh. How did it come to this.{#sp90_s1540_013}"
 
@@ -528,10 +528,10 @@ label sp90_scene_1543:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # さて、こんなものかしら？
-    $ show_sprites(None)
+
     voice "sp90_s1543_015"
     l "Now, how's this?{#sp90_s1543_015}"
 
@@ -721,10 +721,10 @@ label sp90_scene_1546:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+170, level=80]
-    $ dissolve_fx("l_door", type="cg")
+    $ dissolve_fx("l_door", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ち、ちくしょう！なんだよ！
-    $ show_sprites(None)
+
     voice "sp90_s1546_017"
     s "D-Damn! What the hell!{#sp90_s1546_017}"
 
@@ -810,10 +810,10 @@ label sp90_scene_1547:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+173, level=80]
-    $ dissolve_fx("s_dress", type="cg")
+    $ dissolve_fx("s_dress", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # いっ、いやぁぁぁぁっ！！
-    $ show_sprites(None)
+
     voice "sp90_s1547_020"
     s "N-Noooo!!{#sp90_s1547_020}"
 
@@ -855,10 +855,10 @@ label sp90_scene_1548:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # いっ、いやぁぁっ！やめてぇぇっ！
-    $ show_sprites(None)
+
     voice "sp90_s1548_012"
     s "N-Nooo! Stop ittt!"
 
@@ -919,10 +919,10 @@ label sp90_scene_1549:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+174, level=80]
-    $ dissolve_fx("s_dress_2", type="cg")
+    $ dissolve_fx("s_dress_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ……ひ、ひどいです、ご主人様。イ、イヤだっていったのに。
-    $ show_sprites(None)
+
     voice "sp90_s1549_017"
     s "…Y-You're terrible, Master. I told you I didn't want to.{#sp90_s1549_017}"
 
@@ -1109,10 +1109,10 @@ label sp90_scene_1550:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # きゃいんっ！
-    $ show_sprites(None)
+
     voice "sp90_s1550_011"
     s "Kyaa!{#sp90_s1550_011}"
 
@@ -1788,13 +1788,13 @@ label sp90_scene_1564:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay5     hide, reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+161, level=80]
-    $ dissolve_fx("l_stepon_s", type="cg")
+    $ flash_fx("l_stepon_s", type="cg", flash_timing=(1.0, 0.0, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ……はぁ……はぁ……はぁ……。
-    $ show_sprites(None)
+
     voice "sp90_s1564_024"
     l "…Haah… haah… haah…{#sp90_s1564_024}"
 
@@ -2491,6 +2491,7 @@ label sp90_scene_1580:
 
     # [EVENT_CG event    image=+213, level=80]
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
+    pause(2.0)
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
@@ -3196,7 +3197,6 @@ label sp90_scene_1595:
     s "Kya-in, kya-in!{#sp90_s1595_024}"
 
     # [EVENT_CG event    image=+165, level=80]
-    $ dissolve_fx("s_dog", type="cg")
     # → next scene 1596
     jump sp90_scene_1596
     return
@@ -3344,6 +3344,7 @@ label sp90_scene_1600:
 
     # [EVENT_CG event    image=+165, level=80]
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
+    pause(1.0)
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -3601,14 +3602,15 @@ label sp90_scene_1604:
 
     # [EVENT_CG event    image=+213, level=80]
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
+    pause(2.0)
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+169, level=80]
-    $ dissolve_fx("s_tied_2", type="cg")
+    $ dissolve_fx("s_tied_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # な、なんだよ。これっ！なんで俺が縛られないとっ！
-    $ show_sprites(None)
+
     voice "sp90_s1604_007"
     s "W-What's this! Why do I have to be tied up!{#sp90_s1604_007}"
 
@@ -3806,8 +3808,9 @@ label sp90_scene_1608:
 
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg", new_music="t29")
+    pause(2.0)
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(flash_timing=(1.0, 1.0, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ……。
@@ -3939,14 +3942,15 @@ label sp90_scene_1612:
 
     # [EVENT_CG event    image=+213, level=80]
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+168, level=80]
-    $ dissolve_fx("s_tied", type="cg")
+    $ dissolve_fx("s_tied", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # 今日はリンゴを２個。……ほら、手を出しなさい。
-    $ show_sprites(None)
+
     voice "sp90_s1612_007"
     l "Two apples today. …Come on, hold out your hand.{#sp90_s1612_007}"
 
@@ -3985,6 +3989,7 @@ label sp90_scene_1613:
 
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
+    pause(2.0)
     # （に、逃げ出さないと……って……）[EVENT_CG event    image=+168, level=8
     $ dissolve_fx("s_tied", type="cg")
     th "I-I have to run… but…{#sp90_s1613_002}"
@@ -4021,6 +4026,7 @@ label sp90_scene_1614:
 
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
+    pause(2.0)
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg")
     # せ、せめて最後になにか一言を……。
@@ -4087,6 +4093,7 @@ label sp90_scene_1616:
 
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
+    pause(2.0)
     play sound sfx_0095
     play sound sfx_0095
     # [BG       stage    vibrate=14]
@@ -4100,7 +4107,7 @@ label sp90_scene_1616:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay5     hide, reset]
     # ドドォォーン！[LAYER    white    image=+2, level=0][TRANS tran
-    $ flash_fx("white")
+    $ flash_fx(flash_timing=(1.0, 0.5, 1.0))
     th "Dodoooon!{#sp90_s1616_013}"
 
     # ぐ、ぐわぁぁぁーーっっ！
@@ -4191,6 +4198,7 @@ label sp90_scene_1618:
 
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg")
+    pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("s_tied_2", type="cg")
@@ -4258,6 +4266,7 @@ label sp90_scene_1620:
 
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("s_tied_2", type="cg", new_music="t29")
+    pause(2.0)
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg")
     # ……そ、そもそも。
@@ -4369,6 +4378,7 @@ label sp90_scene_1623:
 
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg", new_music="t29")
+    pause(2.0)
     # [EVENT_CG event    image=+169, level=80]
     $ dissolve_fx("s_tied_2", type="cg")
     # ……ち、ちくしょう！か、覚悟決めてやるよぉっ！
@@ -4462,7 +4472,7 @@ label sp90_scene_1624:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay9     hide, reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(flash_timing=(1.0, 0.5, 1.0))
     # [SPRITE   lay19    hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -4682,6 +4692,7 @@ label sp90_scene_1632:
 
     # [EVENT_CG event    image=+213, level=80]
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -4725,10 +4736,10 @@ label sp90_scene_1632:
     s "Thanks to you, I can't sleep a wink… The hallway's hard and cold, too.{#sp90_s1632_015}"
 
     # [EVENT_CG event    image=+172, level=80]
-    $ dissolve_fx("l_door_3", type="cg")
+    $ dissolve_fx("l_door_3", type="cg", hide=True)
     # [SPRITE   lay1     hide]
     # もうっ、仕方ないわね。部屋に入っていいわよ。
-    $ show_sprites(None)
+
     voice "sp90_s1632_018"
     l "Honestly, I suppose it can't be helped. You can come back inside.{#sp90_s1632_018}"
 
@@ -4763,10 +4774,10 @@ label sp90_scene_1633:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ～～っ！
-    $ show_sprites(None)
+
     voice "sp90_s1633_009"
     s "Kircheeee!"
 
@@ -4791,10 +4802,10 @@ label sp90_scene_1634:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ～～っ！
-    $ show_sprites(None)
+
     voice "sp90_s1634_009"
     s "Kircheeee!"
 
@@ -4823,10 +4834,10 @@ label sp90_scene_1635:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # あっ！ご、ごめんっ！
-    $ show_sprites(None)
+
     voice "sp90_s1635_009"
     s "Ah! I-I'm sorry!{#sp90_s1635_009}"
 
@@ -4891,10 +4902,10 @@ label sp90_scene_1637:
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+171, level=80]
-    $ dissolve_fx("l_door_2", type="cg")
+    $ dissolve_fx("l_door_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # な、なに考えてるのよ！バカ犬！
-    $ show_sprites(None)
+
     voice "sp90_s1637_010"
     l "W-What are you thinking?! You stupid dog!{#sp90_s1637_010}"
 
@@ -4956,10 +4967,10 @@ label sp90_scene_1638:
     # [SPRITE   lay6     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+171, level=80]
-    $ dissolve_fx("l_door_2", type="cg")
+    $ dissolve_fx("l_door_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # な、なに考えてるのよ！キュルケ！
-    $ show_sprites(None)
+
     voice "sp90_s1638_012"
     l "W-What are you thinking, Kirche?!{#sp90_s1638_012}"
 
@@ -5319,6 +5330,7 @@ label sp90_scene_1648:
 
     # [EVENT_CG event    image=+170, level=80]
     $ dissolve_fx("l_door", type="cg", new_music="t29")
+    pause(2.0)
     play sound sfx_0057
     # [EVENT_CG event    image=+171, level=80]
     $ dissolve_fx("l_door_2", type="cg")
@@ -5363,10 +5375,10 @@ label sp90_scene_1648:
     s "N-Nothing at all?{#sp90_s1648_013}"
 
     # [EVENT_CG event    image=+172, level=80]
-    $ dissolve_fx("l_door_3", type="cg")
+    $ dissolve_fx("l_door_3", type="cg", hide=True)
     # [SPRITE   lay1     hide]
     # フ、フンだ！ならいいんだけど！あんたのご主人様はわたしだけなんだからね！
-    $ show_sprites(None)
+
     voice "sp90_s1648_016"
     l "H-Hmph! Then it's fine! Just remember I'm the only master you have!{#sp90_s1648_016}"
 
@@ -5671,6 +5683,7 @@ label sp90_scene_1656:
 
     # [EVENT_CG event    image=+173, level=80]
     $ dissolve_fx("s_dress", type="cg", new_music="t29")
+    pause(2.0)
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    hide]
@@ -6112,7 +6125,7 @@ label sp90_scene_1668:
     l "Um… that's…{#sp90_s1668_005}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(flash_timing=(1.0, 1.0, 1.0))
     # ………………[SPRITE   lay3     image=+858, level=160, dir=1A]
     th "…………{#sp90_s1668_007}"
 
@@ -6230,7 +6243,7 @@ label sp90_scene_1669:
     # [SPRITE   lay4     hide, reset]
     # [SPRITE   lay1     reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ dissolve_fx("white", duration=1.0, hide=True)
     # → next scene 1672
     jump sp90_scene_1672
     return
@@ -6289,7 +6302,7 @@ label sp90_scene_1670:
     # [SPRITE   lay4     hide, reset]
     # [SPRITE   lay1     reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ dissolve_fx("white", duration=1.0, hide=True)
     # → next scene 1672
     jump sp90_scene_1672
     return
@@ -6353,7 +6366,7 @@ label sp90_scene_1671:
     # [SPRITE   lay4     hide, reset]
     # [SPRITE   lay1     reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ dissolve_fx("white", duration=1.0, hide=True)
     # → next scene 1672
     jump sp90_scene_1672
     return
@@ -6362,13 +6375,13 @@ label sp90_scene_1671:
 label sp90_scene_1672:
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", new_music="t29")
+    $ play_bgm("t29", fadein=1.0)
     # [BGM      bgm      play=+30]
 
     # [BG       stage    image=+14, level=200]
-    $ fade_fx("hallway")
+    pause(1.0)
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+    $ dissolve_fx("black", duration=1.0, stop_music=True)
     # [BG       stage    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
@@ -6519,9 +6532,9 @@ label sp90_scene_1676:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
+    $ dissolve_fx("l_whip", type="cg", hide=True)
     # 声が小さい！もっと大声で！
-    $ show_sprites(None)
+
     voice "sp90_s1676_013"
     l "Too quiet! Louder!{#sp90_s1676_013}"
 
@@ -6773,7 +6786,6 @@ label sp90_scene_1682:
     s "Kyaah!{#sp90_s1682_017}"
 
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
     # → next scene 1684
     jump sp90_scene_1684
     return
@@ -6823,7 +6835,6 @@ label sp90_scene_1683:
     s "Yip!{#sp90_s1683_018}"
 
     # [EVENT_CG event    image=+176, level=80]
-    $ dissolve_fx("l_whip", type="cg")
     # → next scene 1684
     jump sp90_scene_1684
     return
@@ -7154,6 +7165,7 @@ label sp90_scene_1692:
 
     # [EVENT_CG event    image=+178, level=80]
     $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
+    pause(2.0)
     # [EVENT_CG event    image=+177, level=80]
     $ dissolve_fx("l_whip_2", type="cg")
     # まったく、もうっ！

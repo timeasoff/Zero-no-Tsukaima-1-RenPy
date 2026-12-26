@@ -555,7 +555,7 @@ label ch11_3_scene_484:
     ha "N-Nooooooo!{#ch11_ha_053}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(sprites=("w 1",), flash_timing=(1.0, 0.0, 1.0))
     # null：………。  (no voice — пропущено по образцу ch11_2)
     # [SPRITE   lay12    hide]
     # [SPRITE   lay20    image=+1061, level=154, dir=1A]
@@ -564,7 +564,7 @@ label ch11_3_scene_484:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ウェザリー：しかし、よく頑張ったものね。
-    $ show_sprites(("w 1",))
+
     voice "ch11_w_027"
     w "Still, you did well—to run this far through the pursuit.{#ch11_w_027}"
 
@@ -793,12 +793,12 @@ label ch11_3_scene_489:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+277, level=80]
-    $ dissolve_fx("si_earth", type="cg", new_music="t21", restart_music=True)
+    $ dissolve_fx("si_earth", type="cg", new_music="t21", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
 
     # サイト：（……俺の写真！？
-    $ show_sprites(None)
+
     s "…My photo!? In a place like this…{#ch11_s_072}"
 
     # シエスタ：どうしたんです？

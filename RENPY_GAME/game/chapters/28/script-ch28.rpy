@@ -564,9 +564,9 @@ label ch28_1_scene_1003:
 
     play sound sfx_0055
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("t_cook", type="cg", new_music="t21")
+    $ flash_fx("t_cook", type="cg", new_music="t21", flash_timing=(2.0, 0.2, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+22]
@@ -626,9 +626,9 @@ label ch28_1_scene_1004:
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("t_cook", type="cg")
+    $ dissolve_fx("t_cook", type="cg", hide=True)
     # サイト：ケーキ作りを趣味にしたんだ？  [voice 8063]
-    $ show_sprites(None)
+
     voice "ch28_s_049"
     s "Did you take up cake-making as a hobby?{#ch28_s_049}"
 
@@ -672,9 +672,9 @@ label ch28_1_scene_1005:
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("t_cook", type="cg")
+    $ dissolve_fx("t_cook", type="cg", hide=True)
     # サイト：俺のために作ってくれてたんだ？  [voice 8067]
-    $ show_sprites(None)
+
     voice "ch28_s_053"
     s "You made it for me?{#ch28_s_053}"
 
@@ -703,9 +703,9 @@ label ch28_1_scene_1006:
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("t_cook", type="cg")
+    $ dissolve_fx("t_cook", type="cg", hide=True)
     # サイト：人体実験の一環なんだ？  [voice 8069]
-    $ show_sprites(None)
+
     voice "ch28_s_055"
     s "Is it part of a human experiment?{#ch28_s_055}"
 
@@ -755,10 +755,11 @@ label ch28_1_scene_1007:
     $ fade_fx("hallway_night", new_music="t21")
     # [EVENT_CG event    image=+288, level=80]
     $ dissolve_fx("t_cook_2", type="cg")
+    pause(2.0)
     # [EVENT_CG event    image=+287, level=80]
-    $ dissolve_fx("t_cook", type="cg")
+    $ dissolve_fx("t_cook", type="cg", hide=True)
     # サイト：これ、作りかけ？  [voice 8074]
-    $ show_sprites(None)
+
     voice "ch28_s_060"
     s "Is this still being made?{#ch28_s_060}"
 

@@ -28,7 +28,7 @@ label ch11_2:
     # [BGM bgm play=+28 → t27]
     $ fade_fx("kitchen", new_music="t27")
 
-    $ show_sprites(None)
+
     # [SPRITE lay5 image=+394, level=160, dir=1A]
     # サイト：（……駄目だ。 / どこにもいない）
     $ show_sprites(("s 1 angry",))
@@ -122,9 +122,9 @@ label ch11_2:
     # [BG stage hide]
     # [EVENT_CG event image=+298, level=80] [TRANS 1000]
     # CG placeholder
-    $ dissolve_fx("ha_hug_s_2", type="cg")
+    $ dissolve_fx("ha_hug_s_2", type="cg", hide=True)
     # ハルナ：ホントはね、最初から返事は決まってたの。 / 私がこの世界で生きてくためって考えればね。 [voice 2563]
-    $ show_sprites(None)
+
     voice "ch11_ha_005"
     ha "Actually, my answer was decided from the start. / If I think about living in this world…{#ch11_ha_005}"
     # JA[2563]: ハルナ：ホントはね、最初から返事は決まってたの。 / 私がこの世界で生きてくためって考えればね。

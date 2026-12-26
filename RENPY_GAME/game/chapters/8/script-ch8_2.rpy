@@ -25,12 +25,12 @@ label ch8_2_scene_417:
     $ show_sprites(None)
     $ fade_fx(None)
     # [EVENT_CG event image=+267 level=80]
-    $ dissolve_fx("h_kiss", type="cg", new_music="t21")
+    $ dissolve_fx("h_kiss", type="cg", new_music="t21", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+22 → t21]
 
     # アンリエッタ：ちゅっ。  [voice 892]
-    $ show_sprites(None)
+
     voice "ch8_h_041"
     h "Mwah. {#ch8_h_041}"
     # JA[892]: ちゅっ。
@@ -76,7 +76,7 @@ label ch8_2_scene_418:
     # [BG stage image=+42 level=200 → room_bed_evening]
     $ fade_fx("room_bed_evening", new_music="t15")
     # [SPRITE lay8 hide]
-    $ show_sprites(None)
+
     # [SPRITE lay8 image=+786 level=160 dir=1C → h 2]
     $ show_sprites(("h 2",))
     # [SPRITE lay5 image=+427 level=160 dir=2A → s 3]
@@ -126,12 +126,12 @@ label ch8_2_scene_419:
     $ show_sprites(None)
     $ fade_fx(None)
     # [EVENT_CG event image=+213 level=80]
-    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
+    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM bgm play=+30 → t29]
 
     # ルイズ：あんたってバカは、いくら言ってきかせても見境なしにふらふらと……！  [voice 7422]
-    $ show_sprites(None)
+
     voice "ch8_l_016"
     l "You idiot, no matter how much I tell you, you keep wandering without limit…! {#ch8_l_016}"
     # JA[7422]: あんたってバカは、いくら言ってきかせても見境なしにふらふらと……！
@@ -150,15 +150,14 @@ label ch8_2_scene_419:
     # [SPRITE lay8 vibrate=14]
     # [SPRITE lay5 hide, vibrate=14]
     # [VIBRATE vibrate(2)]
+    $ shake_fx(duration=0.8)
     # [BG stage hide, reset]
     # [EVENT_CG event reset]
     # [SPRITE lay1 hide, reset]
     # [SPRITE lay8 hide, reset]
     # [SPRITE lay5 hide, reset]
-    $ show_sprites(None)
-    $ fade_fx(None)
     # [LAYER white image=+2 level=0]
-    $ flash_fx("white")
+    $ flash_fx("black", flash_timing=(1.0, 0.0, 1.0))
     # [BGM bgm stop=1000]
 
     # [SPRITE lay1 hide] [SPRITE lay5 hide] [BG stage hide] [EVENT_CG event hide]

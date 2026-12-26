@@ -324,10 +324,10 @@ label ch26_5_scene_1223:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+238, level=80]
-    $ dissolve_fx("t_promise", type="cg")
+    $ dissolve_fx("t_promise", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # タバサ：あっ……。  [voice 15400]
-    $ show_sprites(None)
+
     voice "ch26_t_078"
     t "Ah…{#ch26_t_078}"
 

@@ -268,8 +268,8 @@ label ch5_11_date_haruna_1128:
     voice "ch5.11_ha_018"
     ha "Yes. Here.{#ch5_11_v1678}"
     $ show_sprites(())
-    $ dissolve_fx("si_earth", type="cg")
-    $ show_sprites(None)
+    $ dissolve_fx("si_earth", type="cg", hide=True)
+
     voice "ch5.11_s_085"
     s "Oh, it really is me.{#ch5_11_v8720}"
     voice "ch5.11_s_086"
@@ -324,8 +324,8 @@ label ch5_11_date_henrietta:
     voice "ch5.11_s_094"
     s "What is it?{#ch5_11_v8729}"
     $ show_sprites(())
-    $ dissolve_fx("h_hug_s", type="cg")
-    $ show_sprites(None)
+    $ dissolve_fx("h_hug_s", type="cg", hide=True)
+
     voice "ch5.11_h_005"
     h "Honestly, how much of that confession in the play did you mean?{#ch5_11_v352}"
     voice "ch5.11_s_095"

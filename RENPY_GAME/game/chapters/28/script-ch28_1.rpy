@@ -292,18 +292,18 @@ label ch28_2_scene_1008:
     # [BGM      bgm      play=+22]
 
     # サイト：（そんなわけで、学院から春奈が去ったあとは、
-    $ show_sprites(None)
+
     th "And so, after Haruna left the academy, life resumed much as before… But…{#ch28_s_096}"
 
     # サイト：（ひとつだけ、変わったことがあるんだ……）
     th "There's just one thing that's changed…{#ch28_s_097}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+340, level=140, dir=2A]
     # [BG       stage    image=+23, level=200]
-    $ fade_fx("classroom")
+    $ flash_fx("classroom", flash_timing=(1.0, 0.2, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：もうっ！
@@ -312,9 +312,9 @@ label ch28_2_scene_1008:
     l "Honestly! Why does Tabitha sit next to Saito every single day!?{#ch28_l_021}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+285, level=80]
-    $ dissolve_fx("s_t_classroom", type="cg")
+    $ flash_fx("s_t_classroom", type="cg", flash_timing=(1.0, 0.2, 1.0))
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     x=304, y=416]
     # [SPRITE   lay1     hide]
@@ -323,7 +323,7 @@ label ch28_2_scene_1008:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # タバサ：座りたいから。  [voice 15403]
-    $ show_sprites(None)
+
     voice "ch28_t_040"
     t "Because I want to.{#ch28_t_040}"
 
@@ -416,18 +416,18 @@ label ch28_2_scene_1008:
     th "Oh—she's rather pleased…{#ch28_s_104}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg")
+    $ flash_fx("sky", type="cg", flash_timing=(1.0, 0.0, 1.0))
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（……というわけで、ルイズの悩みの種を
-    $ show_sprites(None)
+
     th "…And so Tabitha, who'd added one more worry to Louise's life, was still reading as always…{#ch28_s_105}"
 
     # サイト：（だけど、俺のすぐそばで本を読んでる

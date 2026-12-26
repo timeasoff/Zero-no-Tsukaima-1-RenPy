@@ -118,6 +118,7 @@ label ch17_2_scene_686:
 
     # [EVENT_CG event    image=+207, level=80]
     $ dissolve_fx("h_l_audience_2", type="cg", new_music="t27")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -153,6 +154,7 @@ label ch17_2_scene_687:
 
     # [EVENT_CG event    image=+207, level=80]
     $ dissolve_fx("h_l_audience_2", type="cg", new_music="t27")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -194,6 +196,7 @@ label ch17_2_scene_688:
 
     # [EVENT_CG event    image=+207, level=80]
     $ dissolve_fx("h_l_audience_2", type="cg", new_music="t27")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [EVENT_CG event    hide]
@@ -278,22 +281,22 @@ label ch17_2_scene_689:
     # [SPRITE   lay5     vibrate=21]
     # [SPRITE   lay1     vibrate=21]
     # [VIBRATE vibrate(3)]
-    $ shake_fx(duration=0.8)
+    $ shake_fx(duration=1.1)
     # [BG       stage    reset]
     # [EVENT_CG event    hide, reset]
     # [SPRITE   lay8     hide, reset]
     # [SPRITE   lay5     reset]
     # [SPRITE   lay1     reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
+    $ flash_fx("ready_to_blow", type="cg", new_music="t29", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]
 
     # サイト：ぎゃーすっ！  [voice 11750]
-    $ show_sprites(None)
+
     voice "ch17_s_054"
     s "Gyah!{#ch17_s_054}"
 

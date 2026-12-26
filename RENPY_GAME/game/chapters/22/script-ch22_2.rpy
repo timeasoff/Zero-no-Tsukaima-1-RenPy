@@ -185,10 +185,10 @@ label ch22_2_scene_817:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+223, level=80]
-    $ dissolve_fx("si_cook", type="cg")
+    $ dissolve_fx("si_cook", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # サイト：（次は、シエスタだ）
-    $ show_sprites(None)
+
     th "Next is Siesta.{#ch22_s_048}"
 
     play sound sfx_0081

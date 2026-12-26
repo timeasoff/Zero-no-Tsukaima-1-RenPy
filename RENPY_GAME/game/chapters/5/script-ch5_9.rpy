@@ -88,8 +88,8 @@ label ch5_9_r6_haruna:
     ha "…{#ch5_9_v1692}"
     voice "ch5.9_s_016"
     s "Then let us go, Noelle. I will follow you wherever you go."
-    $ flash_fx("white")
-    $ fade_fx("theatre_inside_2")
+
+    $ flash_fx("theatre_inside_2", flash_timing=(1.0, 1.0, 1.0))
     voice "ch5.9_t_002"
     t "And so the two of them threw themselves from the tower."
     voice "ch5.9_t_003"
@@ -240,8 +240,8 @@ label ch5_9_r5_henrietta:
     h "…{#ch5_9_v378}"
     voice "ch5.9_s_038"
     s "Then let us go, Noelle. I will follow you wherever you go."
-    $ flash_fx("white")
-    $ fade_fx("theatre_inside_2")
+
+    $ flash_fx("theatre_inside_2", flash_timing=(1.0, 1.0, 1.0))
     voice "ch5.9_t_005"
     t "And so the two of them threw themselves from the tower."
     voice "ch5.9_t_006"

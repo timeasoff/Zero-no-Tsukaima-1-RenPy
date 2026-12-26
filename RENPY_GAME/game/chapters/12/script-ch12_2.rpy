@@ -124,7 +124,7 @@ label ch12_2_scene_526:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 1000)]
     # アキナ：きゃあぁぁぁっ！  [voice 214]
-    $ show_sprites(None)
+
     voice "ch12_ak_017"
     ak "Eeeeeek!{#ch12_ak_017}"
 
@@ -140,7 +140,7 @@ label ch12_2_scene_526:
     # [BGM      bgm      play=+28]
 
     # ルイズ：自分の危険もかえりみず、
-    $ show_sprites(None)
+
     voice "ch12_l_033"
     l "Rushing out to meet Saito without a thought for my own danger… and what are you two playing at!? {#ch12_l_033}"
 

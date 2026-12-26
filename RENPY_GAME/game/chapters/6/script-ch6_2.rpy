@@ -205,8 +205,8 @@ label ch6_2_s365:
     voice "ch6.2_s_028"
     s "How is it? How is it?"
     # [EVENT_CG event image=+261, level=80]
-    $ dissolve_fx("h_table_2", type="cg")
-    $ show_sprites(None)
+    $ dissolve_fx("h_table_2", type="cg", hide=True)
+
     voice "ch6.2_h_026"
     h "It is delicious!"
     voice "ch6.2_s_029"

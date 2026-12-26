@@ -437,7 +437,7 @@ label ch7:
 
     # ==== SCENE 380 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BACK       back()] — не портируется
     # [BG +41 → room_bed]
     $ fade_fx("room_bed", new_music="t18")
@@ -846,7 +846,7 @@ label ch7:
 
     # ==== SCENE 385 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BACK       back()] — не портируется
     # [BG +53 → theatre_inside_2]
     $ fade_fx("theatre_inside_2", new_music="t19")

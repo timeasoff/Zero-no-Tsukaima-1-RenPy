@@ -356,9 +356,9 @@ label ch19_2_scene_756:
     l "You, you…!{#ch19_l_238}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+212, level=80]
-    $ dissolve_fx("l_kiss", type="cg")
+    $ flash_fx("l_kiss", type="cg", flash_timing=(1.0, 0.2, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：わ、わぷっ！？  [voice 11967]
@@ -848,9 +848,9 @@ label ch19_2_scene_763:
     l "I know.{#ch19_l_263}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("l_cast", type="cg")
+    $ flash_fx("l_cast", type="cg", flash_timing=(1.0, 0.2, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # キュルケ：ルイズ、まだ？  [voice 3369]
@@ -868,9 +868,9 @@ label ch19_2_scene_763:
     l "Illusion!!"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
+    $ flash_fx("l_cast_2", type="cg", new_music="t4", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
@@ -901,10 +901,10 @@ label ch19_2_scene_763:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg")
+    $ dissolve_fx("l_cast_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # サイト：（その時俺は、我が目を疑った。
-    $ show_sprites(None)
+
     th "At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.{#ch19_s_311}"
 
     # サイト：（ルイズの虚無の魔法は、見事に成功したのだ）

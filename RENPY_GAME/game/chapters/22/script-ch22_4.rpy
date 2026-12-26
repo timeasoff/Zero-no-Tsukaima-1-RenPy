@@ -450,7 +450,7 @@ label ch22_4_scene_844:
     # [BGM      bgm      play=+28]
 
     # コルベール：集計が終わりました。
-    $ show_sprites(None)
+
     voice "ch22_c_022"
     c "The count is complete. I'll announce the results.{#ch22_c_022}"
 

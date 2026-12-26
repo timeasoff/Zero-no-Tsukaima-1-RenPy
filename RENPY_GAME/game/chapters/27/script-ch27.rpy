@@ -864,10 +864,10 @@ label ch27_1_scene_981:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+206, level=80]
-    $ dissolve_fx("h_l_audience", type="cg")
+    $ dissolve_fx("h_l_audience", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：姫さま、たびたびの急な訪問、
-    $ show_sprites(None)
+
     voice "ch27_l_033"
     l "Princess, I'm sorry to drop in so often. Today I've come with a request.{#ch27_l_033}"
 

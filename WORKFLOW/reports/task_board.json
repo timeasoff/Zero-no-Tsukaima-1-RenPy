@@ -184,6 +184,34 @@
         }
       ],
       "closed": "2026-12-26 03:40:03"
+    },
+    {
+      "id": "T20261226-034925-20e7",
+      "created": "2026-12-26 03:49:25",
+      "request": "Audit consecutive CG, white flashes and sprite clearing",
+      "target": "17",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "17",
+          "scope": "part",
+          "title": "Audit PS2 white layer, sprite state and consecutive illustrations",
+          "status": "done",
+          "created": "2026-12-26 03:49:42",
+          "started": "2026-12-26 03:49:42",
+          "finished": "2026-12-26 03:57:25",
+          "session": null,
+          "note": "CG transitions, original white timings, sprite cleanup. 10 runtime assertions passed.",
+          "evidence": [
+            "WORKFLOW/reports/qa/2026-12-26_cg_transitions.md"
+          ],
+          "manual": "Audit PS2 white layer, sprite state and consecutive illustrations"
+        }
+      ],
+      "closed": "2026-12-26 03:57:25"
     }
   ]
 }

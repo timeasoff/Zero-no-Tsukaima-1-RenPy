@@ -120,10 +120,10 @@ label ch13_1_scene_549:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+112, level=80]
-    $ dissolve_fx("l_k_fight_3", type="cg")
+    $ dissolve_fx("l_k_fight_3", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：むっ、なによ！  [voice 3618]
-    $ show_sprites(None)
+
     voice "ch13_k_004"
     k "Hmph, what's that!?{#ch13_k_004}"
 
@@ -559,10 +559,10 @@ label ch13_1_scene_555:
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
-    $ dissolve_fx("k_lie", type="cg")
+    $ dissolve_fx("k_lie", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：ふぁ……。
-    $ show_sprites(None)
+
     voice "ch13_k_018"
     k "Haa… I'm tired…{#ch13_k_018}"
 
@@ -596,10 +596,10 @@ label ch13_1_scene_556:
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
-    $ dissolve_fx("k_lie", type="cg")
+    $ dissolve_fx("k_lie", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：あら、考えが一致したわね、ダーリン。  [voice 3634]
-    $ show_sprites(None)
+
     voice "ch13_k_020"
     k "My, we think alike, darling.{#ch13_k_020}"
 
@@ -629,10 +629,10 @@ label ch13_1_scene_557:
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
-    $ dissolve_fx("k_lie", type="cg")
+    $ dissolve_fx("k_lie", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # キュルケ：あら、ダーリン。
-    $ show_sprites(None)
+
     voice "ch13_k_022"
     k "My, darling. I do have a plan.{#ch13_k_022}"
 

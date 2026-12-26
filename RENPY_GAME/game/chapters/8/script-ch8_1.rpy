@@ -16,7 +16,7 @@
 # Меню 【選択肢】: две развилки по три варианта (сцены 405 и 412) —
 #   варианты разворачиваются внутрь пунктов меню, слияние — общие сцены (409 и 416).
 # Не портируются: ITEM ××, SE (se1 stop), MSGON/MSGOFF, beginSkip/endSkip,
-#   TRANS (выполняется fade_fx), BGU, TNDL — переносится (as tndl), VIBRATE → flash_fx("white").
+#   TRANS (выполняется fade_fx), BGU, TNDL — переносится (as tndl), VIBRATE → shake_fx().
 #
 # К обращению Анриетты: по addresses.md — «Ваше Высочество / мадемуазель»
 #   (принцесса до восшествия на престол). В JA Сайто говорит «アンリエッта», Луиза — «姫さま»,
@@ -356,13 +356,13 @@ label ch8:
     $ show_sprites(("s 1 angry"))
     # [SPRITE lay5 x=64, y=0]
     play sound sfx_0062
-    # [BG stage vibrate=14] → flash_fx("white")
-    $ flash_fx("white")
-    # [EVENT_CG event vibrate=14] → flash_fx("white")
+    # [BG stage vibrate=14] → shake_fx()
+    $ shake_fx(duration=0.8)
+    # [EVENT_CG event vibrate=14] → shake_fx()
     # [SPRITE lay1 vibrate=14]
     # [SPRITE lay5 vibrate=14]
     # [SPRITE lay8 vibrate=14]
-    # [VIBRATE vibrate(2)] → flash_fx("white")
+    # [VIBRATE vibrate(2)] → shake_fx()
     # [BG stage reset]
     # [EVENT_CG event hide, reset]
     # [SPRITE lay8 hide, reset]
@@ -407,8 +407,8 @@ label ch8:
     l "There've been so many big incidents these past few months. / And being a queen is already such a heavy responsibility…{#ch8_l_003}"
     # JA[7409]: この数ヶ月、大事件が立て続きに起きてたしね。 / 女王ってだけでも、大変な責務だって / いうのに……。
     play sound sfx_0064
-    # [BG stage vibrate=14] → flash_fx("white")
-    $ flash_fx("white")
+    # [BG stage vibrate=14] → shake_fx()
+    $ shake_fx(duration=0.8)
     # [EVENT_CG event vibrate=14]
     # [SPRITE lay3 vibrate=14]
     # [SPRITE lay2 vibrate=14]
@@ -676,7 +676,7 @@ label ch8:
     $ fade_fx("h_bed", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：う、ん……。  [voice 872]
-    $ show_sprites(None)
+
     voice "ch8_h_021"
     h "Mm… hmm…"
     # JA[872]: う、ん……。

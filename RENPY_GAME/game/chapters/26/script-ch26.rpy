@@ -57,7 +57,7 @@ label ch26_1_scene_934:
     si "Honestly, don't sleep-talk! It's serious!{#ch26_si_003}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     x=304, y=416]
@@ -65,7 +65,7 @@ label ch26_1_scene_934:
     # [SPRITE   lay6     x=304, y=416]
     # [SPRITE   lay2     image=+505, level=140, dir=1B]
     # [BG       stage    image=+41, level=200]
-    $ fade_fx("room_bed")
+    $ flash_fx("room_bed", flash_timing=(1.0, 0.0, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：んん？

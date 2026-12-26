@@ -610,12 +610,12 @@ label ch17_1_scene_675:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg", new_music="t27", restart_music=True)
+    $ dissolve_fx("h_palace", type="cg", new_music="t27", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
 
     # アンリエッタ：ありがとう。
-    $ show_sprites(None)
+
     voice "ch17_h_004"
     h "Thank you. About the bombings occurring around the capital lately…{#ch17_h_004}"
 
@@ -686,10 +686,10 @@ label ch17_1_scene_675:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+259, level=80]
-    $ dissolve_fx("s_h_lie", type="cg")
+    $ dissolve_fx("s_h_lie", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：地図を見てください。
-    $ show_sprites(None)
+
     voice "ch17_h_010"
     h "Look at the map. These are the sites of the bombings so far. First here, then here…{#ch17_h_010}"
 
@@ -735,6 +735,7 @@ label ch17_1_scene_676:
 
     # [EVENT_CG event    image=+259, level=80]
     $ dissolve_fx("s_h_lie", type="cg", new_music="t27")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
@@ -785,6 +786,7 @@ label ch17_1_scene_677:
 
     # [EVENT_CG event    image=+259, level=80]
     $ dissolve_fx("s_h_lie", type="cg", new_music="t27")
+    pause(2.0)
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -823,6 +825,7 @@ label ch17_1_scene_678:
 
     # [EVENT_CG event    image=+259, level=80]
     $ dissolve_fx("s_h_lie", type="cg", new_music="t27")
+    pause(2.0)
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -1027,6 +1030,7 @@ label ch17_1_scene_681:
 
     # [EVENT_CG event    image=+135, level=80]
     $ dissolve_fx("h_palace", type="cg", new_music="t17")
+    pause(2.0)
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -1057,6 +1061,7 @@ label ch17_1_scene_682:
 
     # [EVENT_CG event    image=+135, level=80]
     $ dissolve_fx("h_palace", type="cg", new_music="t17")
+    pause(2.0)
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]
@@ -1092,6 +1097,7 @@ label ch17_1_scene_683:
 
     # [EVENT_CG event    image=+135, level=80]
     $ dissolve_fx("h_palace", type="cg", new_music="t17")
+    pause(2.0)
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay18    hide]

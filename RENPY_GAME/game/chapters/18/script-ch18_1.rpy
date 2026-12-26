@@ -66,12 +66,12 @@ label ch18_1_scene_696:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 2000)]
     # [EVENT_CG event    image=+148, level=80]
-    $ dissolve_fx("l_s_forest", type="cg", new_music="t27")
+    $ dissolve_fx("l_s_forest", type="cg", new_music="t27", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
 
     # サイト：あの兵士さん、帰り大丈夫かなぁ。  [voice 11771]
-    $ show_sprites(None)
+
     voice "ch18_s_084"
     s "I wonder if that soldier will be all right going back…{#ch18_s_084}"
 
@@ -349,10 +349,10 @@ label ch18_1_scene_700:
 
     play sound sfx_0067
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     play sound sfx_0066
     # [EVENT_CG event    image=+130, level=80]
-    $ dissolve_fx("l_s_sylphid_2", type="cg")
+    $ flash_fx("l_s_sylphid_2", type="cg", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（俺達はタバサのシルフィードに乗って、

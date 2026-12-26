@@ -195,9 +195,9 @@ label ch26_3_scene_956:
     s "What's wrong?{#ch26_s_095}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+98, level=80]
-    $ dissolve_fx("terrorist3", type="cg")
+    $ flash_fx("terrorist3", type="cg", flash_timing=(1.0, 0.0, 1.0))
     # [SPRITE   lay21    x=304, y=416]
     # [SPRITE   lay19    x=304, y=416]
     # [SPRITE   lay1     x=304, y=416]
@@ -211,11 +211,11 @@ label ch26_3_scene_956:
     ak "…{#ch26_ak_001}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night")
+    $ flash_fx("cafe_entrance_night", flash_timing=(1.0, 0.2, 1.0))
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]

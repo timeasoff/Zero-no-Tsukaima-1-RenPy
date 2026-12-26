@@ -815,7 +815,7 @@ label date_haruna_ch10:
     $ show_sprites(None)
     $ fade_fx("ha_writing_2", type="cg")
     # ハルナ：ここにｙの値を代入して……と。  [voice 1711]
-    $ show_sprites(None)
+
     voice "ch10_h_138"
     ha "Here I substitute the value of y… and so on. {#ch10_h_138}"
     # JA[1711]: ハルナ：ここにｙの値を代入して……と。

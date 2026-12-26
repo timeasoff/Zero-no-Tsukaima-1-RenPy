@@ -46,9 +46,9 @@ label ch5_5:
     play sound sfx_0057
 
     # [LAYER white +2] → flash_fx("white")
-    $ flash_fx("white", stop_music=True)
+
     # [EVENT_CG +271 → ha_naked]
-    $ fade_fx("ha_naked", type="cg", new_music="t29")
+    $ flash_fx("ha_naked", type="cg", new_music="t29", flash_timing=(1.0, 0.0, 1.0), stop_music=True)
     # [TRANS   trans("crossfade", 0)] — переход выполняется fade_fx
     # [LAYER white hide] — вспышка гаснет (fade)
     voice "ch5.5_l_002"
@@ -174,7 +174,7 @@ label ch5_5:
 
     # ==== SCENE 321 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +53 → theatre_inside_2]
     $ fade_fx("theatre_inside_2", new_music="t18")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -664,7 +664,7 @@ label ch5_5:
 
     # ==== SCENE 330 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +54 → theatre_inside]
     $ fade_fx("theatre_inside", new_music="t18")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx

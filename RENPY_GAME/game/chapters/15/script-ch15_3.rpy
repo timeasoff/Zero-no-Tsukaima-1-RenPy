@@ -444,9 +444,9 @@ label ch15_3_scene_651:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+
     # [EVENT_CG event    image=+255, level=80]
-    $ dissolve_fx("k_cute_3", type="cg", new_music="t13")
+    $ flash_fx("k_cute_3", type="cg", new_music="t13", flash_timing=(1.0, 0.5, 1.0), stop_music=True)
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+14]
@@ -629,7 +629,7 @@ label ch15_3_scene_653:
 
     play sound sfx_0094
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(sprites=("k 1 sad", "s 2 sad"), flash_timing=(1.0, 0.0, 1.0))
     # [SPRITE   lay16    x=304, y=416]
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     image=+407, level=154, dir=1B]
@@ -642,7 +642,7 @@ label ch15_3_scene_653:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # キュルケ：ううっ、まだ頭がボーッとするわ。  [voice 3802]
-    $ show_sprites(("k 1 sad", "s 2 sad"))
+
     voice "ch15_k_040"
     k "Ugh, my head is still spinning.{#ch15_k_040}"
 

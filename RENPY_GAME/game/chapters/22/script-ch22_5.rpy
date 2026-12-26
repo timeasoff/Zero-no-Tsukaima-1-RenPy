@@ -326,10 +326,10 @@ label ch22_5_scene_1213:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+221, level=80]
-    $ dissolve_fx("si_watch", type="cg")
+    $ dissolve_fx("si_watch", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # サイト：シエスタって、なんかすごく家庭的だよね？  [voice 8983]
-    $ show_sprites(None)
+
     voice "ch22_s_190"
     s "You're so domestic, Siesta, aren't you?{#ch22_s_190}"
 

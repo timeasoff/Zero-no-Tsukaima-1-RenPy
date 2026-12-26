@@ -532,6 +532,7 @@ label ch4_3_242:
 
     # [EVENT_CG +137 (id-заглушка)][waitLoad] → 245
     $ dissolve_fx("ha_school", type="cg")
+    pause(2.0)
 
     jump ch4_3_245
 

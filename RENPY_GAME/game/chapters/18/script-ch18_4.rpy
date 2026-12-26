@@ -221,9 +221,9 @@ label ch18_4_scene_727:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+
     # [EVENT_CG event    image=+211, level=80]
-    $ dissolve_fx("l_hug_s", type="cg", new_music="t21")
+    $ flash_fx("l_hug_s", type="cg", new_music="t21", flash_timing=(1.0, 0.2, 1.0), stop_music=True)
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+22]
@@ -690,9 +690,9 @@ label ch18_4_scene_733:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+
     # [EVENT_CG event    image=+133, level=80]
-    $ dissolve_fx("mouse", type="cg", new_music="t29")
+    $ flash_fx("mouse", type="cg", new_music="t29", flash_timing=(1.0, 0.2, 1.0), stop_music=True)
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+30]

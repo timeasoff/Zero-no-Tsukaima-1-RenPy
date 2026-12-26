@@ -279,10 +279,10 @@ label ch12_3_scene_538:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("l_cast", type="cg")
+    $ dissolve_fx("l_cast", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：サイト、これも戦いなの。
-    $ show_sprites(None)
+
     voice "ch12_l_072"
     l "Saito, this is a battle too. I'll use the power of Void. Watch Akina, all right?{#ch12_l_072}"
 
@@ -297,9 +297,9 @@ label ch12_3_scene_538:
     l "Illusion!!"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
+    $ flash_fx("l_cast_2", type="cg", new_music="t4", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
@@ -489,12 +489,12 @@ label ch12_3_scene_539:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+126, level=80]
-    $ dissolve_fx("s_ha_lie", type="cg", new_music="t15", restart_music=True)
+    $ dissolve_fx("s_ha_lie", type="cg", new_music="t15", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+16]
 
     # サイト：いてっ！
-    $ show_sprites(None)
+
     voice "ch12_s_098"
     s "Ouch! If it's important, don't shove me down all of a sudden…{#ch12_s_098}"
 

@@ -119,12 +119,12 @@ label ch7_3:
     # [BG hide]
     # [BG +60 → town_square_night]
     $ fade_fx("town_square_night")
+    pause(0.5)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [WAIT       waitTime(500, true)] — не портируется
     # [BG +40 → town_night]
     $ fade_fx("town_night")
+    pause(0.5)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [WAIT       waitTime(500, true)] — не портируется
     # [BG +43 → room_bed_night]
     $ fade_fx("room_bed_night", new_music="t25")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -326,7 +326,7 @@ label ch7_3:
     # [LAYER     lay0     hide]
     # [lay5 y=416,x=464] — offstage-позиция не портируется
     # [lay8 y=416,x=144] — offstage-позиция не портируется
-    $ show_sprites(None)
+
     # [lay6 +676 → k 1]
     $ show_sprites(("k 1",))
     voice "ch7.3_k_002"

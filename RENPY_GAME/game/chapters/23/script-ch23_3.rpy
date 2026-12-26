@@ -722,10 +722,10 @@ label ch23_3_scene_889:
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("l_cast", type="cg")
+    $ dissolve_fx("l_cast", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：必ず成功させるから。
-    $ show_sprites(None)
+
     voice "ch23_l_089"
     l "I'll make it succeed, for sure. Watch closely!{#ch23_l_089}"
 
@@ -740,9 +740,9 @@ label ch23_3_scene_889:
     l "Illusion!!"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
+    $ flash_fx("l_cast_2", type="cg", new_music="t4", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]

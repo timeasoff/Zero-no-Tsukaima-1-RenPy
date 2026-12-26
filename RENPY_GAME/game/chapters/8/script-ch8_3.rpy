@@ -298,8 +298,8 @@ label ch8_3_425:
     # ルイズ：では、二手に分かれましょう。 / わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。  [voice 7465]
     $ fade_fx("sky_night", type="cg", stop_music=True)
     pause(2.0)
-    $ flash_fx("white", duration=1.0)
-    $ fade_fx("sky", type="cg")
+
+    $ flash_fx("sky", type="cg", flash_timing=(1.0, 1.0, 1.0))
     pause(0.5)
     $ fade_fx("town_square_ruined")
     pause(1.2)
@@ -492,7 +492,7 @@ label ch8_3_425:
     # [BGM      bgm      play=+18]
     $ dissolve_fx("cat_ak", type="cg", hide=True, new_music="t17", restart_music=True)
     # ウェザリー：そうはいかない。  [voice 16166]
-    $ show_sprites(None)
+
     voice "ch8_w_001"
     w "You won't get away with this. {#ch8_w_001}"
     # JA[16166]: ウェザリー：そうはいかない。

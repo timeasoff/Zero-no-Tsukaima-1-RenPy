@@ -605,10 +605,10 @@ label ch14_1_scene_588:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg")
+    $ dissolve_fx("k_hug_3", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ！
-    $ show_sprites(None)
+
     voice "ch14_s_040"
     s "Eh! That's a bit… dangerous!{#ch14_s_040}"
 
@@ -1052,6 +1052,7 @@ label ch14_1_scene_598:
 
     # [EVENT_CG event    image=+248, level=80]
     $ dissolve_fx("s_k_fight", type="cg", new_music="t26")
+    pause(2.0)
     # [SPRITE   lay11    hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -1091,7 +1092,7 @@ label ch14_1_scene_598:
     $ fade_fx("white")
     # [TRANS trans("crossfade", 1000)]
     # 魔導士：くっ！
-    $ show_sprites(None)
+
     voice "ch14_mage_004"
     mage "Tch! What is this! This steam!{#ch14_mage_004}"
 

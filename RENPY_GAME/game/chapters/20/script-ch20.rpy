@@ -135,10 +135,10 @@ label ch20_scene_769:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+213, level=80]
-    $ dissolve_fx("ready_to_blow", type="cg")
+    $ dissolve_fx("ready_to_blow", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：逃がさないわよサイト！  [voice 4518]
-    $ show_sprites(None)
+
     voice "ch20_l_003"
     l "I won't let you escape, Saito!{#ch20_l_003}"
 
@@ -254,12 +254,12 @@ label ch20_scene_769:
     # [BGM      bgm      stop=1000]
 
     # [EVENT_CG event    image=+281, level=80]
-    $ dissolve_fx("l_swimsuit_sit_2", type="cg", new_music="t21", restart_music=True)
+    $ dissolve_fx("l_swimsuit_sit_2", type="cg", new_music="t21", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
 
     # サイト：えーと、ご主人様。
-    $ show_sprites(None)
+
     voice "ch20_s_024"
     s "Um, mistress. What is that swimsuit?{#ch20_s_024}"
 
@@ -619,7 +619,7 @@ label ch20_scene_770:
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーの協力もあり、
-    $ show_sprites(None)
+
     th "With Weatherly's help, Haruna was completely back to her old self.{#ch20_s_057}"
 
     # サイト：（アキナのことはほとんど覚えていないようだ。
@@ -830,10 +830,10 @@ label ch20_scene_770:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+278, level=80]
-    $ dissolve_fx("l_hug", type="cg")
+    $ dissolve_fx("l_hug", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ルイズ：ほら、何ぐずぐずしてるの！
-    $ show_sprites(None)
+
     voice "ch20_l_057"
     l "Come on, stop dawdling! Change your clothes—help me quickly!{#ch20_l_057}"
 
@@ -882,18 +882,18 @@ label ch20_scene_770:
     s "Yeees."
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg")
+    $ flash_fx("sky", type="cg", flash_timing=(1.0, 0.0, 1.0))
 
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（……こんな感じで、
-    $ show_sprites(None)
+
     th "…And so, our daily life continued like this.{#ch20_s_080}"
 
     # サイト：（小さな事件も起きるけど、俺がルイズの

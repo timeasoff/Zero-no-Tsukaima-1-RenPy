@@ -402,9 +402,9 @@ label ch21_4_scene_1499:
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white", stop_music=True)
+
     # [EVENT_CG event    image=+119, level=80]
-    $ dissolve_fx("k_hug_3", type="cg", new_music="t13")
+    $ flash_fx("k_hug_3", type="cg", new_music="t13", flash_timing=(1.0, 0.0, 1.0), stop_music=True)
     # [BGM      bgm      play=+14]
 
     # [TRANS trans("crossfade", 0)]

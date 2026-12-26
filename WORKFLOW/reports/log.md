@@ -251,3 +251,7 @@ ERROR / FIXED: repeated BGM stops, missing stage/event/audio changes, CG timing 
 ## 2026-12-26 - Standalone BGM review
 
 ERROR / FIXED: PS2 stop timing (including reference ch1_8), openings 9/10, stage IDs 10 and 94, repeated scene intros at 21_2 and 22_2 through 22_4. Removed unreachable FX tails after final jumps in 14_2, 14_3 and 21_3. WARNING / FIXED: adjacent FX and redundant branch requests. See [all 204 decisions](qa/2026-12-26_bgm_calls.md).
+
+## 2026-12-26 - CG and white-layer timing
+
+ERROR / FIXED: PS2 white overlay timing, chapter 17 scene 689, false CG cues in scene 430, vibration and theatre transitions. WARNING / FIXED: holds, duplicate images across jumps and sprite clears. See [visual audit](qa/2026-12-26_cg_transitions.md).

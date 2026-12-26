@@ -42,11 +42,11 @@ label ch25_2_scene_918:
     s "That's quite possible, a neglect play…{#ch25_s_071}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [BG       stage    image=+58, level=200]
-    $ fade_fx("town_square")
+    $ flash_fx("town_square", flash_timing=(1.0, 0.2, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # タバサ：放置プレイってなに？  [voice 15661]

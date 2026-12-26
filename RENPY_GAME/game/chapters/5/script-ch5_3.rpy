@@ -388,7 +388,7 @@ label ch5_3:
 
     # ==== SCENE 305 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
+
     # [BG +88 → sky]
     $ fade_fx("sky", new_music="t18", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
@@ -998,6 +998,7 @@ label ch5_3_sc309:
 
     # [EVENT_CG +256 → h_w]
     $ fade_fx("h_w", type="cg", new_music="t29")
+    pause(2.0)
     stop sound
 
     # [lay1 hide]

@@ -38,12 +38,12 @@ label ch27_3_scene_994:
     # [SPRITE   lay19    hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+140, level=80]
-    $ dissolve_fx("l_cast", type="cg", new_music="t27", restart_music=True)
+    $ dissolve_fx("l_cast", type="cg", new_music="t27", restart_music=True, hide=True)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+28]
 
     # キュルケ：ねえ、ルイズ。
-    $ show_sprites(None)
+
     voice "ch27_k_040"
     k "Hey, Louise. I don't know what spell you're chanting, but are you done yet?{#ch27_k_040}"
 
@@ -106,9 +106,9 @@ label ch27_3_scene_994:
     l "…!!{#ch27_l_068}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+141, level=80]
-    $ dissolve_fx("l_cast_2", type="cg", new_music="t4")
+    $ flash_fx("l_cast_2", type="cg", new_music="t4", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # [BGM      bgm      play=+5]
@@ -126,7 +126,7 @@ label ch27_3_scene_994:
     k "L-Louise…? What did you do!?{#ch27_k_046}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay21    hide]
@@ -136,7 +136,7 @@ label ch27_3_scene_994:
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
+    $ flash_fx("town_square_ruined", flash_timing=(1.0, 0.0, 1.0))
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]

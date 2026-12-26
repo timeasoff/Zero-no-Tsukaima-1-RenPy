@@ -148,10 +148,10 @@ label ch26_2_scene_945:
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+135, level=80]
-    $ dissolve_fx("h_palace", type="cg")
+    $ dissolve_fx("h_palace", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # アンリエッタ：中座して失礼しました。
-    $ show_sprites(None)
+
     voice "ch26_h_003"
     h "Sorry to interrupt. Please continue the report.{#ch26_h_003}"
 

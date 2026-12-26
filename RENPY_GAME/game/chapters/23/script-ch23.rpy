@@ -40,12 +40,12 @@ label ch23_1_scene_849:
     l "Saito!{#ch23_l_001}"
 
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
     # [BG       stage    image=+10, level=200]
-    $ fade_fx("louise_room")
+    $ flash_fx("louise_room", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：サイトったら……。
@@ -256,10 +256,10 @@ label ch23_1_scene_854:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+227, level=80]
-    $ dissolve_fx("si_zero", type="cg")
+    $ dissolve_fx("si_zero", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # シエスタ：サイトさんっ！  [voice 14993]
-    $ show_sprites(None)
+
     voice "ch23_si_001"
     si "Saito-san!{#ch23_si_001}"
 
@@ -429,6 +429,7 @@ label ch23_1_scene_858:
 
     # [EVENT_CG event    image=+227, level=80]
     $ dissolve_fx("si_zero", type="cg", new_music="t27")
+    pause(2.0)
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -559,6 +560,7 @@ label ch23_1_scene_864:
 
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg", new_music="t12")
+    pause(2.0)
     # [BGM      bgm      stop=1000]
 
     # [SPRITE   lay2     hide]
@@ -674,6 +676,7 @@ label ch23_1_scene_865:
 
     # [EVENT_CG event    image=+224, level=80]
     $ dissolve_fx("si_amulet", type="cg", new_music="t12")
+    pause(2.0)
     # → next scene 866
     jump ch23_1_scene_866
 
@@ -683,6 +686,7 @@ label ch23_1_scene_866:
 
     # [EVENT_CG event    image=+226, level=80]
     $ dissolve_fx("si_kiss", type="cg", new_music="t21")
+    pause(2.0)
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]

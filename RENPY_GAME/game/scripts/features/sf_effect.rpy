@@ -289,7 +289,7 @@ init -1 python:
             new_state[s] = (tag, img, mode, store._sprite_z)
         store._sprite_slots = new_state
 
-    def scene_fx(effect="fade", new_bg=None, duration=None, hide=None, window_hide=None, sprites=None, mode="normal", side=None, center_front=None, sound=None, hud=None, stop_music=False, music_fadeout=1.0, new_music=None, music_fadein=1.0, strength=None, bg_position="fullscreen", type="bg", restart_music=False):
+    def scene_fx(effect="fade", new_bg=None, duration=None, hide=None, window_hide=None, sprites=None, mode="normal", side=None, center_front=None, sound=None, hud=None, stop_music=False, music_fadeout=1.0, new_music=None, music_fadein=1.0, strength=None, bg_position="fullscreen", type="bg", restart_music=False, flash_timing=None):
         effects = _parse_effects(effect)
         has_cover = any(e in _FX_COVERING for e in effects)
 
@@ -430,6 +430,10 @@ init -1 python:
                         renpy.with_statement(Pause(dur))
                     finally:
                         renpy.show_layer_at([], layer="master")
+                elif e == "flash" and flash_timing is not None:
+                    # PS2 white layer: cover, hold while swapping the scene, reveal.
+                    cover, hold, reveal = flash_timing
+                    renpy.with_statement(Fade(cover, hold, reveal, color="#ffffff"))
                 else:
                     renpy.with_statement(_fx_transition(e, dur, strength))
         _commit()

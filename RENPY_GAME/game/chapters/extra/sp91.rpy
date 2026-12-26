@@ -518,7 +518,7 @@ label sp91_scene_1710:
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 1000)]
     # ぐはぁぁぁっ！
-    $ show_sprites(None)
+
     voice "sp91_s1710_017"
     s "Guhaaaah!{#sp91_s1710_017}"
 
@@ -860,10 +860,10 @@ label sp91_scene_1717:
     # [BGM      bgm      play=+4]
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
+    $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3", hide=True)
     # [SPRITE   lay5     hide]
     # うん！空いてる空いてる！！
-    $ show_sprites(None)
+
     voice "sp91_s1717_003"
     s "Yeah! Hungry, starving!!{#sp91_s1717_003}"
 
@@ -896,10 +896,10 @@ label sp91_scene_1718:
     # [BGM      bgm      play=+4]
 
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
+    $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3", hide=True)
     # [SPRITE   lay5     hide]
     # なんか、空いてる気がしてきた。
-    $ show_sprites(None)
+
     voice "sp91_s1718_003"
     s "Somehow, I'm starting to feel hungry.{#sp91_s1718_003}"
 
@@ -1078,10 +1078,10 @@ label sp91_scene_1720:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("l_feed", type="cg")
+    $ dissolve_fx("l_feed", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # はい、あーん。
-    $ show_sprites(None)
+
     voice "sp91_s1720_040"
     l "Here, say 'ahh'.{#sp91_s1720_040}"
 
@@ -1145,7 +1145,6 @@ label sp91_scene_1721:
     s "A-Ahh…{#sp91_s1721_009}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("l_feed", type="cg")
     # → next scene 1724
     jump sp91_scene_1724
     return
@@ -1188,7 +1187,6 @@ label sp91_scene_1722:
     s "I-I got it.{#sp91_s1722_009}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("l_feed", type="cg")
     # → next scene 1724
     jump sp91_scene_1724
     return
@@ -1448,10 +1446,10 @@ label sp91_scene_1736:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("l_feed", type="cg")
+    $ dissolve_fx("l_feed", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # は、はい。あーん。
-    $ show_sprites(None)
+
     voice "sp91_s1736_017"
     l "H-Here. Open up.{#sp91_s1736_017}"
 
@@ -1683,7 +1681,6 @@ label sp91_scene_1739:
     s "N-No!! Nothing at all!!{#sp91_s1739_009}"
 
     # [EVENT_CG event    image=+179, level=80]
-    $ dissolve_fx("l_feed", type="cg")
     # → next scene 1740
     jump sp91_scene_1740
     return
@@ -2050,7 +2047,6 @@ label sp91_scene_1750:
     s "N-No! I mean, how should I put it…{#sp91_s1750_005}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("l_ear", type="cg")
     # → next scene 1752
     jump sp91_scene_1752
     return
@@ -2334,6 +2330,7 @@ label sp91_scene_1760:
 
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
+    pause(2.0)
     # [EVENT_CG event    image=+184, level=80]
     $ dissolve_fx("l_ear_3", type="cg")
     # [VIBRATE vibrate(1)]
@@ -2441,7 +2438,6 @@ label sp91_scene_1762:
     s "Aah… M-Masterrrr!{#sp91_s1762_010}"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("l_ear", type="cg")
     # → next scene 1764
     jump sp91_scene_1764
     return
@@ -2470,7 +2466,6 @@ label sp91_scene_1763:
     s "…Louise… D-Don't!"
 
     # [EVENT_CG event    image=+182, level=80]
-    $ dissolve_fx("l_ear", type="cg")
     # → next scene 1764
     jump sp91_scene_1764
     return
@@ -2905,6 +2900,7 @@ label sp91_scene_1776:
 
     # [EVENT_CG event    image=+185, level=80]
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
+    pause(2.0)
     play sound sfx_0059
     # [EVENT_CG event    image=+186, level=80]
     $ dissolve_fx("l_s_sleep_2", type="cg")
@@ -3693,7 +3689,6 @@ label sp91_scene_1793:
     s "G-Guaaaaaah!{#sp91_s1793_017}"
 
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("l_swimsuit", type="cg")
     # → next scene 1796
     jump sp91_scene_1796
     return
@@ -3790,7 +3785,6 @@ label sp91_scene_1795:
     s "G-Ginyaaaah!"
 
     # [EVENT_CG event    image=+187, level=80]
-    $ dissolve_fx("l_swimsuit", type="cg")
     # → next scene 1796
     jump sp91_scene_1796
     return
@@ -3928,6 +3922,7 @@ label sp91_scene_1800:
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg", new_music="t3")
+    pause(2.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # さっきから見ていれば……。何をぶつぶつ言ってるの？
@@ -4124,6 +4119,7 @@ label sp91_scene_1804:
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg", new_music="t3")
+    pause(2.0)
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # （……ああ、でも本当に気持ちいいな）
@@ -4558,6 +4554,7 @@ label sp91_scene_1812:
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg", new_music="t3")
+    pause(2.0)
     # [BG       stage    image=+2, level=200]
     $ fade_fx("white")
     # [EVENT_CG event    hide]
@@ -4676,7 +4673,6 @@ label sp91_scene_1814:
     l "I-If you're my familiar, then look only at me!{#sp91_s1814_009}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1816
     jump sp91_scene_1816
     return
@@ -4710,7 +4706,6 @@ label sp91_scene_1815:
     s "No, nothing.{#sp91_s1815_007}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1816
     jump sp91_scene_1816
     return
@@ -5012,7 +5007,6 @@ label sp91_scene_1823:
     s "I-It seems kind of hard.{#sp91_s1823_007}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1824
     jump sp91_scene_1824
     return
@@ -5301,7 +5295,6 @@ label sp91_scene_1829:
     l "W-What!? You're making a girl say that!?{#sp91_s1829_006}"
 
     # [EVENT_CG event    image=+190, level=80]
-    $ dissolve_fx("s_l_lie", type="cg")
     # → next scene 1832
     jump sp91_scene_1832
     return
@@ -5784,6 +5777,7 @@ label sp91_scene_1840:
 
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -6079,14 +6073,15 @@ label sp91_scene_1848:
 
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
+    pause(2.0)
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("l_s_stick", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ……。
-    $ show_sprites(None)
+
     voice "sp91_s1848_007"
     s "…{#sp91_s1848_007}"
 
@@ -6144,7 +6139,7 @@ label sp91_scene_1849:
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # ……ルイズ？あ、あれ？一体どうしたんだろう……。
-    $ show_sprites(None)
+
     voice "sp91_s1849_012"
     s "…Louise? Huh? What just happened…?{#sp91_s1849_012}"
 
@@ -6197,7 +6192,7 @@ label sp91_scene_1850:
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # なんで、怒られるの？
-    $ show_sprites(None)
+
     voice "sp91_s1850_023"
     s "Why are you mad at me?{#sp91_s1850_023}"
 
@@ -6253,7 +6248,7 @@ label sp91_scene_1851:
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # そ、そりゃないよ～～！
-    $ show_sprites(None)
+
     voice "sp91_s1851_024"
     s "T-That's not fair…!{#sp91_s1851_024}"
 
@@ -6394,15 +6389,16 @@ label sp91_scene_1856:
 
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
+    pause(2.0)
     # [SPRITE   lay19    hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+193, level=80]
-    $ dissolve_fx("l_s_stick", type="cg")
+    $ dissolve_fx("l_s_stick", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ほ、ほらっ！……準備はいいっ？
-    $ show_sprites(None)
+
     voice "sp91_s1856_008"
     l "H-Here! …Ready?{#sp91_s1856_008}"
 
@@ -6499,10 +6495,10 @@ label sp91_scene_1857:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("ready_to_blow_2", type="cg")
+    $ dissolve_fx("ready_to_blow_2", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # ……。
-    $ show_sprites(None)
+
     voice "sp91_s1857_012"
     l "…{#sp91_s1857_012}"
 
@@ -6593,7 +6589,7 @@ label sp91_scene_1858:
     # [EVENT_CG event    hide]
     # [TRANS trans("crossfade", 1000)]
     # って……いきなり、魔法を撃つかよ！普通っ！
-    $ show_sprites(None)
+
     voice "sp91_s1858_022"
     s "Huh?! Casting a spell out of nowhere!? That's not normal!{#sp91_s1858_022}"
 
@@ -6640,13 +6636,13 @@ label sp91_scene_1859:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay5     hide, reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [EVENT_CG event    image=+214, level=80]
-    $ dissolve_fx("ready_to_blow_2", type="cg")
+    $ flash_fx("ready_to_blow_2", type="cg", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ……サ、サイトが急に動くからよ！は、恥ずかしかったんだからぁ！
-    $ show_sprites(None)
+
     voice "sp91_s1859_023"
     l "…It's because Saito moved all of a sudden! I-It was embarrassing!{#sp91_s1859_023}"
 

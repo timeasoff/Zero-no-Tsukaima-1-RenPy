@@ -496,7 +496,7 @@ label ch25_3_scene_933:
     $ fade_fx("sky_evening", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：（と言ったものの……。
-    $ show_sprites(None)
+
     th "Even as I said it… What on earth is going on? Why would Gallia want Haruna…?{#ch25_s_135}"
 
     # サイト：（きっとタバサも、相当悩んじゃってるん
@@ -575,10 +575,10 @@ label ch25_3_scene_1214:
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
     # [EVENT_CG event    image=+244, level=80]
-    $ dissolve_fx("t_s_up", type="cg")
+    $ dissolve_fx("t_s_up", type="cg", hide=True)
     # [TRANS trans("crossfade", 1000)]
     # サイト：前々から気になってたんだけど……。
-    $ show_sprites(None)
+
     voice "ch25_s_142"
     s "I've been curious for a while… Does this world have constellations, too?{#ch25_s_142}"
 
@@ -724,6 +724,7 @@ label ch25_3_scene_1218:
 
     # [EVENT_CG event    image=+244, level=80]
     $ dissolve_fx("t_s_up", type="cg", new_music="t14")
+    pause(2.0)
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [EVENT_CG event    hide]

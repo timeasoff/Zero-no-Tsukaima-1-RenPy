@@ -84,13 +84,13 @@ label ch19_3_scene_764:
 
     play sound sfx_0094
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+    $ flash_fx(sprites=("w 1 angry", "ak 1 sad"), flash_timing=(1.0, 0.2, 1.0))
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ウェザリー：なっ！
-    $ show_sprites(("w 1 angry", "ak 1 sad"))
+
     voice "ch19_w_011"
     w "What! Why isn't it working?{#ch19_w_011}"
 
@@ -806,7 +806,7 @@ label ch19_3_scene_768:
     # [SPRITE   lay6     hide, reset]
     # [LAYER    lay0     hide, reset]
     # [LAYER    white    image=+2, level=0]
-    $ flash_fx("white")
+
     # [SPRITE   lay10    hide]
     # [SPRITE   lay21    x=464, y=416]
     # [SPRITE   lay1     hide]
@@ -818,11 +818,11 @@ label ch19_3_scene_768:
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg")
+    $ flash_fx("sky", type="cg", flash_timing=(1.0, 0.5, 1.0))
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # ルイズ：サイトのバカー！  [voice 6539]
-    $ show_sprites(None)
+
     voice "ch19_l_278"
     l "Saito, you idiot!{#ch19_l_278}"
 
