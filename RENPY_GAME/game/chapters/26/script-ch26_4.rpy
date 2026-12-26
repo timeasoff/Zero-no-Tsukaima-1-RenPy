@@ -297,6 +297,7 @@ label ch26_4_scene_966:
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     x=64, y=0]
     play sound sfx_0056
+    $ ps2_wait_se0()
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 12668]
     $ show_sprites(("s 1 sad",))
@@ -504,11 +505,13 @@ label ch26_4_scene_966:
     # [BG       stage    hide]
     # [EVENT_CG event    hide]
     play sound sfx_0082
+    $ ps2_wait_se0()
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     play sound sfx_0056
+    $ ps2_wait_se0()
     # キュルケ：入るわよ？
     $ show_sprites(("k 1",))
     voice "ch26_k_032"

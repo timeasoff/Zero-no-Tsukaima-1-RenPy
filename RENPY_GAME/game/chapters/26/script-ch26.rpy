@@ -462,11 +462,13 @@ label ch26_1_scene_939:
     s "Hmm, what should we do…{#ch26_s_031}"
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     # シエスタ：サイトさんっ！  [voice 15054]
     voice "ch26_si_007"
     si "Saito-san!{#ch26_si_007}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+504, level=160, dir=1B]
     # サイト：シエスタどうしたんだ？  [voice 12544]
@@ -640,6 +642,7 @@ label ch26_1_scene_939:
     # [SPRITE   lay6     hide, reset]
     # [LAYER    lay0     hide, reset]
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]

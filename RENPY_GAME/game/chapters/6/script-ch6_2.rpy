@@ -5,6 +5,7 @@
 label ch6_2:
     # Source scene 360
     $ fade_fx("town", new_music="t30")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5",))
     voice "ch6.2_h_001"
     h "This place is even livelier than anywhere we've been so far."
@@ -66,7 +67,9 @@ label ch6_2:
     $ show_sprites(("h 5 sad", "s 1 angry"))
     voice "ch6.2_s_007"
     s "Uh, hey! Princess, let's go look over there!"
+    stop se1
     $ fade_fx("town_square")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("s 1 sad",))
     voice "ch6.2_s_008"
     s "Whew…"
@@ -174,12 +177,13 @@ label ch6_2_s364:
     s "You shouldn't look so down… Wait! I know just the place to take you!"
     voice "ch6.2_h_021"
     h "Huh? Oh, familiar, wait for me!"
+    stop se1
     jump ch6_2_s365
 
 label ch6_2_s365:
     # Source scene 365
     $ fade_fx("cafe", new_music="t20")
-    play sound "audio/sfx/sfx_0043.ogg" loop
+    $ ps2_ambience("audio/sfx/sfx_0043.ogg")
     $ show_sprites(("h 5",))
     voice "ch6.2_h_022"
     h "Is this the place that is supposed to cheer me up…? This is a dining hall, isn't it?"
@@ -313,7 +317,7 @@ label ch6_2_s369:
     h "I cannot imagine a world without kings. So there are countries like that in other worlds."
     voice "ch6.2_s_047"
     s "I-I don't know if it's really that amazing."
-    stop sound
+    stop se1
     window auto hide None
     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     jump ch6_2_s370

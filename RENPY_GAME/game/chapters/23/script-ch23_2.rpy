@@ -341,6 +341,7 @@ label ch23_2_scene_872:
 label ch23_2_scene_873:
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room", new_music="t20")
     # [TRANS trans("crossfade", 1000)]

@@ -1,0 +1,37 @@
+# extra90 — BGM
+
+PS2 187 · Ren’Py 186 · pairs 185
+
+- AMBIGUOUS 1
+- FADE_DIFFERENCE 19
+- MATCH 165
+- POSSIBLE_MISSING_STOP 2
+- POSSIBLE_RESTART 1
+
+## Review
+
+| Scene | PS2 line | Port | Status | Flags |
+|---|---|---|---|---|
+| 1535 | 15 | sp90.rpy 11 | FADE_DIFFERENCE |  |
+| 1536 | 64 | sp90.rpy 99 | FADE_DIFFERENCE |  |
+| 1537 | 112 | sp90.rpy 183 | FADE_DIFFERENCE |  |
+| 1538 | 182 | sp90.rpy 280 | FADE_DIFFERENCE |  |
+| 1539 | 202 | sp90.rpy 322 | FADE_DIFFERENCE |  |
+| 1540 | 233 | sp90.rpy 375 | FADE_DIFFERENCE |  |
+| 1541 | 264 | sp90.rpy 428 | FADE_DIFFERENCE |  |
+| 1542 | 283 | sp90.rpy 465 | FADE_DIFFERENCE |  |
+| 1543 | 300 | sp90.rpy 495 | FADE_DIFFERENCE |  |
+| 1544 | 338 | sp90.rpy 576 | FADE_DIFFERENCE |  |
+| 1545 | 353 | sp90.rpy 598 | FADE_DIFFERENCE |  |
+| 1546 | 404 | sp90.rpy 680 | FADE_DIFFERENCE |  |
+| 1547 | 441 | sp90.rpy 757 | FADE_DIFFERENCE |  |
+| 1548 | 478 | sp90.rpy 834 | FADE_DIFFERENCE |  |
+| 1549 | 507 | sp90.rpy 879 | FADE_DIFFERENCE |  |
+| 1549 | 544 | sp90.rpy 955 | POSSIBLE_RESTART | FADE_DIFFERENCE |
+| 1550 | 603 | sp90.rpy 1092 | FADE_DIFFERENCE |  |
+| 1551 | 635 | sp90.rpy 1149 | FADE_DIFFERENCE |  |
+| 1552 | 657 | sp90.rpy 1199 | FADE_DIFFERENCE |  |
+| 1600 | 1854 | sp90.rpy 3356 | FADE_DIFFERENCE |  |
+| 1608 | 2105 |   | POSSIBLE_MISSING_STOP |  |
+| 1662 | 3187 |   | POSSIBLE_MISSING_STOP |  |
+|  |  | sp_l1.rpy 5 | AMBIGUOUS |  |

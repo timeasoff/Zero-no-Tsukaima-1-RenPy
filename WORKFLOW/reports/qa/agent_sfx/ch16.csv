@@ -1,0 +1,8 @@
+﻿chapter,scene,source_line,source_channel,source_action,source_sound_id,source_loop,source_fade_ms,renpy_file,renpy_line,renpy_action,renpy_channel,renpy_sound,renpy_fade_ms,renpy_loop,status,evidence,comment,flags,label,helper,fadeout_ms,resource_problem
+ch16,660,99,se0,PLAY,57,0,,RENPY_GAME/game/chapters/16/script-ch16_1.rpy,165,PLAY,sound,sfx_0057,0,0,MATCH,"both 2673,2674",,,ch16_1_scene_660,play sound,,
+ch16,660,116,se0,PLAY,59,0,,RENPY_GAME/game/chapters/16/script-ch16_1.rpy,191,PLAY,sound,sfx_0059,0,0,MATCH,"both 2676,4580",,,ch16_1_scene_660,play sound,,
+ch16,661,195,se1,STOP,,0,1,RENPY_GAME/game/chapters/16/script-ch16_1.rpy,370,STOP,sound,,0,0,MATCH,stop_prev 2686,,,ch16_1_scene_661,stop sound,,
+ch16,662,225,se1,STOP,,0,1,RENPY_GAME/game/chapters/16/script-ch16_1.rpy,418,STOP,sound,,0,0,MATCH,stop_prev 2688,,,ch16_1_scene_662,stop sound,,
+ch16,663,267,se1,STOP,,0,1,RENPY_GAME/game/chapters/16/script-ch16_1.rpy,494,STOP,sound,,0,0,MATCH,stop_prev 4598,,,ch16_1_scene_663,stop sound,,
+ch16,665,364,se0,PLAY,63,0,,RENPY_GAME/game/chapters/16/script-ch16_1.rpy,700,PLAY,sound,sfx_0063,0,0,MATCH,"both 2886,1816",,,ch16_1_scene_665,play sound,,
+ch16,669,534,se1,STOP,,0,1,RENPY_GAME/game/chapters/16/script-ch16_1.rpy,993,STOP,sound,,0,0,MATCH,stop_prev 2900,,,ch16_1_scene_669,stop sound,,

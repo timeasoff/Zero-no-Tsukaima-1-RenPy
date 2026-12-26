@@ -95,7 +95,9 @@ label ch27_1_scene_972:
     # [BGM      bgm      play=+28]
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：おはよう……。
     $ show_sprites(("k 1",))
@@ -195,6 +197,7 @@ label ch27_1_scene_972:
     t "…{#ch27_t_002}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay4     image=+559, level=160, dir=1A]

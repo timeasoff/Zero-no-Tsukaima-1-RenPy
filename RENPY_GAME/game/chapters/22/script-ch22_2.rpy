@@ -96,6 +96,7 @@ label ch22_2_scene_817:
     l "Hi-yah! Ta-yah! Toooh!{#ch22_l_022}"
 
     play sound sfx_0085
+    $ ps2_wait_se0()
     play sound sfx_0088
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -109,6 +110,7 @@ label ch22_2_scene_817:
     # [SPRITE   lay6     vibrate=14]
     # [VIBRATE vibrate(2)]
     $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     # [BG       stage    reset]
     # [EVENT_CG event    hide, reset]
     # [SPRITE   lay10    hide, reset]
@@ -419,6 +421,7 @@ label ch22_2_scene_817:
     th "…Is that really a vegetable? Or something that shouldn't exist in this world…{#ch22_s_067}"
 
     play sound sfx_0064
+    $ ps2_wait_se0()
     # [SPRITE   lay7     image=+955, level=160, dir=1A]
     # ハルナ：ひゃあっ！！
     $ show_sprites(("ha 1 angry",))

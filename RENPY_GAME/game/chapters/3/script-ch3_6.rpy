@@ -16,9 +16,12 @@
 
 label ch3_6:
     # ==== SCENE 183 ====
-    # [BG image=+10] louise_room, [BGM play=+21] → t20; SE +57/+56 дверь — не портируется
+    # [BG image=+10] louise_room, [BGM play=+21] → t20; SE +57/+56
     $ fade_fx("louise_room", new_music="t20")
     # [lay5 +390]
+    play sound sfx_0057
+    $ ps2_wait_se0()
+    play sound sfx_0056
     $ show_sprites("s 1")
 
     voice "ch3.6_s_001"

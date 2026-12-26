@@ -64,7 +64,7 @@ label ch14_2_scene_1486:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ここには、ウェザリーはいないみたい……。  [voice 3076]
     $ show_sprites(("k 1",))
@@ -114,7 +114,7 @@ label ch14_2_scene_1486:
     voice "ch14_s_067"
     s "Phew…{#ch14_s_067}"
 
-    stop sound
+    stop se1
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0

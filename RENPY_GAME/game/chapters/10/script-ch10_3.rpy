@@ -391,7 +391,7 @@ label ch10_1457:
 
     # ==== SCENE 1458 (конвергенция; move() → возврат к карте) ====
 label ch10_1458:
-    $ fade_fx("sky", new_music="t4", type="cg")
+    $ fade_fx("sky", type="cg")
     # null：………。 / ……。 / …。  [voice null]
     th "……… / …… / …"
     # JA[null]: null：………。 / ……。 / …。
@@ -406,6 +406,7 @@ label ch10_1458:
 label ch10_1459:
     $ fade_fx("kitchen", new_music="t29")
     # サイト：お、シエスタと春奈がいた。 / でも、何やってるんだ？ / ２人で向き合って。  [voice 10192]
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("s 1",))
     voice "ch10_s_140"
     s "Oh, Siesta and Haruna are here. / What are you doing, / facing each other like that? {#ch10_s_140}"
@@ -625,6 +626,7 @@ label ch10_1463:
     voice "ch10_h_128"
     ha "Okay. "
     # JA[1988]: ハルナ：うん。
+    stop se1
     stop music fadeout 1.0
     $ show_sprites(None)
     return

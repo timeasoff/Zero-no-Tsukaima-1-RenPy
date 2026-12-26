@@ -443,7 +443,7 @@ label ch25_2_scene_927:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：むふふ。
@@ -547,7 +547,7 @@ label ch25_2_scene_927:
     voice "ch25_l_035"
     l "Looks like the tailing is over, too.{#ch25_l_035}"
 
-    stop sound
+    stop se1
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]

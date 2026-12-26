@@ -35,6 +35,7 @@ label ch2_8_tabitha_1047:
 label ch2_8_tabitha_1048:
     # ==== SCENE 1048 ====
     $ fade_fx("town_evening", new_music="t8", sprites=("t 1", "s 1"))
+    $ ps2_ambience(audio.sfx_0037)
     voice "ch2.8_s_006"
     s "So? Feeling better?"
     $ show_sprites(("t 1 happy", "s 1"))
@@ -60,6 +61,7 @@ label ch2_8_tabitha_1048:
     $ show_sprites(("t 1", "s 1"))
     voice "ch2.8_t_006"
     t "…Yeah."
+    stop se1
     stop music fadeout 1.0
     pause(1.0)
     return
@@ -209,8 +211,10 @@ label ch2_8_kirche_1053:
     voice "ch2.8_s_033"
     s "Wow, she really left me. She must have wanted to swim that badly."
     $ flash_fx("k_swim", type="cg", new_music="t13", restart_music=True)
+    $ ps2_ambience("audio/sfx/sfx_0045.ogg")
     voice "ch2.8_k_020"
     k "Here I go-o!!"
+    play sound "audio/sfx/sfx_0074.ogg"
     voice "ch2.8_k_021"
     k "Come on, Darling! Hurry up and get here!"
     voice "ch2.8_s_034"
@@ -235,6 +239,7 @@ label ch2_8_kirche_1053:
     k "You're all red. I could just eat you up!"
     voice "ch2.8_s_039"
     s "Please don't eat me…"
+    stop se1
     stop music fadeout 1.0
     pause(1.0)
     return

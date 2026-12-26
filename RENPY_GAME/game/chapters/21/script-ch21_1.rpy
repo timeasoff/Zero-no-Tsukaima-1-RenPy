@@ -854,6 +854,7 @@ label ch21_1_scene_776:
     $ fade_fx("room_empty", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [BGM      bgm      play=+32]
     $ play_bgm("t31", fadein=1.0)
     # [SPRITE   lay1     image=+302, level=160, dir=1A]

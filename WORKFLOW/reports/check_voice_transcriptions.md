@@ -1,25 +1,10 @@
 # Проверка озвучки по transcriptions_ja_ru.csv
 
-Дата: 2026-11-30 20:59
+Дата: 2026-12-26 19:43
 
-## WARNING (1157)
+## WARNING (1065)
 
 - [WARNING] transcriptions_ja_ru.csv: NO_FILE — Файл transcriptions_ja_ru.csv не найден
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_001 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_002 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_003 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_004 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_un_001 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_005 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_006 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_un_002 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_007 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_un_003 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_008 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_un_004 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_009 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_010 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\0\script-ch0.rpy: VOICE_NOT_IN_MAP — Голос ch0_soldier_011 не найден в voice_id_map.csv
 - [WARNING] RENPY_GAME\game\chapters\1\script-ch1_1.rpy: VOICE_NOT_IN_MAP — Голос ch1_s_001 не найден в voice_id_map.csv
 - [WARNING] RENPY_GAME\game\chapters\1\script-ch1_1.rpy: VOICE_NOT_IN_MAP — Голос ch1_l_001 не найден в voice_id_map.csv
 - [WARNING] RENPY_GAME\game\chapters\1\script-ch1_1.rpy: VOICE_NOT_IN_MAP — Голос ch1_s_002 не найден в voice_id_map.csv
@@ -1084,90 +1069,13 @@
 - [WARNING] RENPY_GAME\game\chapters\1\script-ch1_9.rpy: VOICE_NOT_IN_MAP — Голос ch1.9_unds_003 не найден в voice_id_map.csv
 - [WARNING] RENPY_GAME\game\chapters\1\script-ch1_9.rpy: VOICE_NOT_IN_MAP — Голос ch1.9_unk_003 не найден в voice_id_map.csv
 - [WARNING] RENPY_GAME\game\chapters\1\script-ch1_9.rpy: VOICE_NOT_IN_MAP — Голос ch1.9_unds_004 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_001 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_001 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_002 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_002 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_003-2 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_008 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_003 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_004 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_003 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_005 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_004 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_003-3 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_008 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_009 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_009 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_010 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_010 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_011 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_011 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_005 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_006 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_006 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_007 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_007 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_012 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_012 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_013 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_014 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_013 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_014 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_015 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_015 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_016 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_016 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_017 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_017 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_018 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_018 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_019 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_019 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_020 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_020 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_032 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_031 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_033 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_032 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_034 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_033 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_035 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_031 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_030 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_021 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_021 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_022 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_022 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_023 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_023 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_024 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_025 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_024 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_026 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_025 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_027 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_026 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_028 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_027 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_029 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_028 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_030 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_029 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_036 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_034 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_037 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_035 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_038 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_l_036 не найден в voice_id_map.csv
-- [WARNING] RENPY_GAME\game\chapters\extra\sp_l1.rpy: VOICE_NOT_IN_MAP — Голос sp_l1_s_039 не найден в voice_id_map.csv
 
 ## Статистика
 
-- manifest_ids_row_consumed: 14642
+- manifest_ids_row_consumed: 14644
 - manifest_ids_row_in_queue: 0
-- manifest_pairs: 14647
-- voices_used_in_scripts: 14640
-- voices_used_row_consumed: 14640
+- manifest_pairs: 14650
+- voices_used_in_scripts: 1
+- voices_used_row_consumed: 1
 - voices_used_row_still_in_queue: 0
 

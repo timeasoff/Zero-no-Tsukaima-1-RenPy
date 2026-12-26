@@ -171,6 +171,7 @@ label ch22_4_scene_839:
     # [SPRITE   lay6     x=224, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     play sound sfx_0072
+    $ ps2_wait_se0()
     # タバサ：秘密。  [voice 15642]
     $ show_sprites(("t 1", "k 1 happy"))
     voice "ch22_t_010"

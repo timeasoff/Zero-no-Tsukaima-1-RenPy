@@ -654,6 +654,7 @@ label ch5_2:
     w "The words of love on your lips…"
     # JA[15903]: あなたの口唇に愛の言葉を……。
     play sound sfx_0055
+    $ ps2_wait_se0()
     voice "ch5.2_s_020"
     s "…Oops, busted."
     # JA[11636]: ……うわっ、しまった。

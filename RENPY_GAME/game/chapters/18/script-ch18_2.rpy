@@ -770,6 +770,7 @@ label ch18_2_scene_708:
     t "Waste of time."
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：待ってルイズ。
     $ show_sprites(("t 1", "k 1 angry"))
@@ -1069,6 +1070,7 @@ label ch18_2_scene_712:
     play sound sfx_0062
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     # [SPRITE   lay2     image=+528, level=155, dir=2A]
     # シエスタ：あっ？
     $ show_sprites(("si 4 sad", "t 4 angry"))

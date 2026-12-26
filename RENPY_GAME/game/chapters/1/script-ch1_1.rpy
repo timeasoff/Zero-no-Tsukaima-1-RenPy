@@ -449,7 +449,8 @@ label ch1:
     voice "ch1_mage_004"
     mage "Hmph… How foolish. A mere commoner dares to stand in our way? Very well — then you shall receive a fitting recompense."
 
-    play sound take_sword
+    play sound sfx_0065
+    $ ps2_wait_se0()
     $ show_sprites(("mage", "s 7 angry"))    
     voice "ch1_s_035"
     s "Louise! I'm counting on you!"
@@ -520,7 +521,8 @@ label ch1:
     voice "ch1_l_037"
     l "You're so persistent!"
 
-    $ hit_fx(type="cg")
+    $ hit_fx(type="cg", sound="sfx_0062")
+    $ ps2_wait_se0()
     voice "ch1_s_041"
     s "Ooow! My head hurts like hell, like it's about to burst!"
 

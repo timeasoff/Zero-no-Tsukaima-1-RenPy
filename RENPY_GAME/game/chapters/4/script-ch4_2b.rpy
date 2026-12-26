@@ -25,9 +25,8 @@
 
 label date_siesta_ch4_2:
     # ==== SCENE 1347 (кухня) ====
-    play sound sfx_0044
-    # [BG +32 (kitchen)][TRANS][BGM play=+7 → t6][SE se1 +44 — SE не портируется]
     $ fade_fx("kitchen", new_music="t6")
+    $ ps2_ambience(audio.sfx_0044)
 
     th "Siesta seemed awfully down. I wonder if she's all right…"
     th "I mean, after everything she did for Haruna, being told to stay behind…"
@@ -172,9 +171,10 @@ label ch4_2b_siesta_1350:
 
 label ch4_2b_siesta_1351:
     # ==== SCENE 1351 (общее схождение) ====
-    play sound sfx_0044
+    $ ps2_ambience(audio.sfx_0044)
     # [lay2 +528][lay5 +396][BGM +7][SE se1 +44] — состояние на конец ветки;
     play sound sfx_0077
+    $ ps2_wait_se0()
     # [lay2 +491 (si 1 happy)][SE se0 +77 — SE не портируется]
     $ show_sprites(("si 1 happy", "s 1 sad"))
 
@@ -205,7 +205,7 @@ label ch4_2b_siesta_1351:
     voice "ch4.2_s_054"
     s "Well, if you say so…"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay2 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("kitchen")
@@ -622,6 +622,7 @@ label ch4_2b_tabitha_1361:
 label date_haruna_ch4_2:
     # ==== SCENE 1362 (комната Луизы) ====
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [BGM play=+11 → t10][lay7 +964 (ha 2 happy) dir=1B]
     $ fade_fx("louise_room", new_music="t10", sprites=("ha 2 happy",))
 

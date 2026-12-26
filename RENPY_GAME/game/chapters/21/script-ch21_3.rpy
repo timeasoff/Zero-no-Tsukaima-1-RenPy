@@ -470,6 +470,7 @@ label ch21_3_scene_800:
     stop music fadeout 1.0
     pause(1.0)
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]

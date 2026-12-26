@@ -1,0 +1,25 @@
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + qa_asset_lookup
+[rpytest] [exc]     - resources
+[rpytest] [exc]     - resources (0.006 s)
+[rpytest] [exc]   + qa_ps2_audio
+[rpytest] [exc]     - routes
+PS2 wait elapsed 0.5620000000344589
+[rpytest] [exc]     - routes (44.851 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:    87 |     3 passed |     0 xfailed |     0 failed |     0 xpassed |    84 skipped |     0 not run
+[rpytest] Test cases : 15452 |     2 passed |     0 xfailed |     0 failed |     0 xpassed | 15450 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    33 |    33 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 45.975 s
+[rpytest] Status: PASSED 
+

@@ -43,6 +43,7 @@ label ch5_5:
     l "Hah… practice again today. Practice again tomorrow… Even so, something still feels unresolved."
     # JA[6231]: はぁ、今日も練習。 / 明日も練習……。 / それにしても、なにか釈然としないわね。
     play sound sfx_0082
+    $ ps2_wait_se0()
     play sound sfx_0057
 
     # [LAYER white +2] → flash_fx("white")

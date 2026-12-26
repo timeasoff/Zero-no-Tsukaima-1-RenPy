@@ -1,0 +1,4 @@
+﻿chapter,scene,source_line,source_channel,source_action,source_sound_id,source_loop,source_fade_ms,renpy_file,renpy_line,renpy_action,renpy_channel,renpy_sound,renpy_fade_ms,renpy_loop,status,evidence,comment,flags,label,helper,fadeout_ms,resource_problem
+ch00,5,34,se0,PLAY,63,0,,,,,,,,,POSSIBLE_MISSING,,,,,,,
+ch00,,,,,,,,RENPY_GAME/game/chapters/0/script-ch0.rpy,6,PLAY,sound,sfx_0063,0,0,AMBIGUOUS,reverse scan,,,ch0,play sound,,
+ch00,,,,,,,,RENPY_GAME/game/chapters/0/script-ch0.rpy,7,PLAY,sound,blow,,0,AMBIGUOUS,reverse scan,,,ch0,blow_fx,,

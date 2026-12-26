@@ -386,7 +386,8 @@ label date_tabitha_1:
     voice "ch1.10_s_043"
     s "Is that so?{#ver2}"
 
-    play sound read
+    play sound sfx_0072
+    $ ps2_wait_se0()
 
     voice "ch1.10_t_004"
     t "…Yes."

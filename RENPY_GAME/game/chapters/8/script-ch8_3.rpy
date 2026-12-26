@@ -65,16 +65,20 @@ label ch8_3:
     # …。
     play sound sfx_0062
     $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     # [SPRITE   lay1     hide] [SPRITE   lay5     hide] [SPRITE   lay3 vibrate=14]
     # ...  [VIBRATE vibrate(2)]
     # [BG       stage    reset]
     # ... reset commands
     play sound sfx_0061
     $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     play sound sfx_0062
     $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     play sound sfx_0061
     $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     $ fade_fx("room_bed_night")
     # ... reset commands
     # [BG       stage    image=+43, level=200]
@@ -196,6 +200,7 @@ label ch8_3_425:
     stop music fadeout 1.0
     pause(1.0)
     play sound sfx_0057
+    $ ps2_wait_se0()
     $ play_bgm("t17", fadein=1.0, restart=True)
     $ show_sprites(("mage", "mage"))
     voice "ch8_e_001"
@@ -637,14 +642,14 @@ label ch8_3_425:
     voice "ch8_w_013"
     w "This is a secret art passed down in my family! It shouldn't be breakable by someone like you! {#ch8_w_013}"
     # JA[16178]: ウェザリー：これは、わたしが一族から学んだ秘術のはず！ / お前ごときに破れるはずがない！
-    # アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。  [voice 928]
-    voice "ch8_h_077"
+    # アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。  [voice 928+929]
+    voice "ch8_h_077_full"
     h "It can be broken, you see. I know you are giving orders through a sound humans cannot hear. {#ch8_h_077}"
-    # JA[928]: アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
-    # アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。  [voice 929]
-    voice "ch8_h_078"
+    # JA[928+929]: アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
+    # アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。  [voice 930]
+    voice "ch8_h_078_full"
     h "I simply used magic to make that sound inaudible. {#ch8_h_078}"
-    # JA[929]: アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。
+    # JA[930]: アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。
     # ウェザリー：う、嘘だ……嘘だ！ / この魔法はわたしの一族にしか使えない / 特別なもの！  [voice 16179]
     voice "ch8_w_014"
     w "No, that's a lie…! This magic is a special art that only my family can use! {#ch8_w_014}"

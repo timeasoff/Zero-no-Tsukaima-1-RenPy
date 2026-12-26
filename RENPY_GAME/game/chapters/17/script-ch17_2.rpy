@@ -370,6 +370,7 @@ label ch17_2_scene_690:
     $ fade_fx("royal_room_night")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0082
+    $ ps2_wait_se0()
     # ルイズ：サイト……。
     $ show_sprites(None)
     voice "ch17_l_046"
@@ -386,6 +387,7 @@ label ch17_2_scene_690:
     l "I'm coming in.{#ch17_l_047}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # サイト：どうしたんだルイズ。
@@ -585,6 +587,7 @@ label ch17_2_scene_694:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     x=64, y=0]
     play sound sfx_0057
+    $ ps2_wait_se0()
     play sound sfx_0056
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：なんだよ、ちくしょう。  [voice 11766]
@@ -682,6 +685,7 @@ label date_louise_ch17_3:
 
     # [SE       se0      play=+57]
     play sound sfx_0057
+    $ ps2_wait_se0()
     # サイト：はーい。
     # って、ルイズ、またお前かよ。  [voice 8882]
     voice "ch17.3_s_001"

@@ -197,6 +197,7 @@ label ch28_1_scene_999:
     s "Honestly… I wonder what everyone's so worried about.{#ch28_s_013}"
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     # サイト：えーっと、サイトだけど……。  [voice 8031]
     voice "ch28_s_014"
     s "Um—this is Saito…{#ch28_s_014}"
@@ -435,6 +436,7 @@ label ch28_1_scene_1003:
     s "Well then—{#ch28_s_034}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     play sound sfx_0056
@@ -448,6 +450,7 @@ label ch28_1_scene_1003:
     # [BGM      bgm      play=+20]
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     play sound sfx_0056
     # キュルケ：どうだった、ダーリン？  [voice 2661]
     $ show_sprites(("k 4",))
@@ -554,6 +557,7 @@ label ch28_1_scene_1003:
     s "Huh? The kitchen light's still on. It's not time for prep yet…{#ch28_s_042}"
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     # タバサ：あっ。  [voice 15195]
     voice "ch28_t_016"
     t "Ah."

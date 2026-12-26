@@ -118,6 +118,8 @@ label ch6:
     voice "ch6_s_005"
     s "Hmm…{#ch6_s_005}"
     # JA[13382]: うーん……。
+    play sound sfx_0082
+    $ ps2_wait_se0()
     $ show_sprites(("l 1 sad", "s 4 sad"))
     voice "ch6_s_006"
     s "Hm?{#ch6_s_006}"
@@ -162,6 +164,8 @@ label ch6_s345:
     voice "ch6_l_010"
     l "We have to welcome her, no matter what!{#ch6_l_010}"
     # JA[7306]: と、とにかくお迎えしないと！
+    play sound sfx_0057
+    $ ps2_wait_se0()
     jump ch6_s348
 
 label ch6_s346:
@@ -183,6 +187,8 @@ label ch6_s346:
     voice "ch6_l_012"
     l "W-we have to welcome her, no matter what!{#ch6_l_012}"
     # JA[7308]: と、とにかく、お迎えしないと！
+    play sound sfx_0057
+    $ ps2_wait_se0()
     jump ch6_s348
 
 label ch6_s347:
@@ -200,6 +206,8 @@ label ch6_s347:
     voice "ch6_s_012"
     s "Aww, it was only a little joke…{#ch6_s_012}"
     # JA[13389]: うう、お茶目な冗談だったのにぃ……。
+    play sound sfx_0057
+    $ ps2_wait_se0()
     jump ch6_s348
 
 label ch6_s348:
@@ -223,6 +231,9 @@ label ch6_s348:
     voice "ch6_g_005"
     g "Ah, Your Majesty! You came all this way just to see me!{#ch6_g_005}"
     # JA[1543]: ああ、女王陛下！ ぼくに会いに来るためにわざわざ！
+    play sound sfx_0062
+    $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     $ show_sprites(("g 1 sad", "m 1 angry"))
     voice "ch6_m_003"
     m "Save your daydreams for when you're asleep.{#ch6_m_003}"
@@ -566,6 +577,8 @@ label ch6_s355:
     voice "ch6_s_031"
     s "That's nobles for you…{#ch6_s_031}"
     # JA[13408]: 本当に貴族ってやつはぁ……。
+    play sound sfx_0082
+    $ ps2_wait_se0()
     $ show_sprites(("s 5",))
     voice "ch6_s_032"
     s "Hm? Who is it?{#ch6_s_032}"
@@ -577,7 +590,10 @@ label ch6_s355:
     voice "ch6_s_033"
     s "Princess?"
     # JA[13410]: お姫さま？
+    play sound sfx_0057
+    $ ps2_wait_se0()
     $ show_sprites(("h 5 happy", "s 5 angry"))
+    play sound sfx_0056
     voice "ch6_h_027"
     h "Good, you were already awake.{#ch6_h_027}"
     # JA[760]: 良かった、もう起きてらっしゃいましたね。
@@ -632,6 +648,7 @@ label ch6_s1429:
     # Source scene 1429
     # [BG +58 (town_square)][TRANS][BGM +10 → t9]
     $ fade_fx("town_square", new_music="t9")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 happy",))
     voice "ch6_h_030"
     h "This is a spacious place.{#ch6_h_030}"
@@ -651,6 +668,7 @@ label ch6_s1429:
     # JA: （ああっ、遅かった！）
     # JA[10266]: そんなのんびりしてる状況じゃないですって。 お姫さまを探してるんだから……。 とにかく、早く移動しましょう。
     $ show_sprites(("soldier 1",))
+    stop se1
     voice "ch6_unk_001"
     unk "Hey, you there.{#ch6_unk_001}"
     # JA[4218]: おい、そこの。
@@ -1034,6 +1052,7 @@ label ch6_s1444:
     # Source scene 1444
     # [BG +38 (town)][TRANS][BGM +10 → t9]
     $ fade_fx("town", new_music="t9")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 happy",))
     voice "ch6_h_058"
     h "This is the market, isn't it? It is so lively and bustling. They sell all sorts of things here.{#ch6_h_058}"
@@ -1163,5 +1182,6 @@ label ch6_s1448:
     # JA[515]: それでは、他の所にも行ってみましょう。
     # [BGM stop=1000][SPRITE hide][BG hide]
 
+    stop se1
     $ fade_fx("black", stop_music=True)
     jump ch6_2  # return to the continuation after route extras

@@ -225,6 +225,7 @@ label ch23_1_scene_853:
     s "…Damn it!!{#ch23_s_014}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ちょっとぉ！！
@@ -694,7 +695,9 @@ label ch23_1_scene_866:
     $ fade_fx("yard")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0067
+    $ ps2_wait_se0()
     play sound sfx_0066
+    $ ps2_wait_se0()
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：この声は、シルフィード！？  [voice 12305]
     $ show_sprites(("s 1 angry",))
@@ -709,6 +712,7 @@ label ch23_1_scene_866:
     si "That's Miss Tabitha's…{#ch23_si_035}"
 
     play sound sfx_0066
+    $ ps2_wait_se0()
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
@@ -733,6 +737,7 @@ label ch23_1_scene_867:
     # [BGM      bgm      play=+28]
 
     play sound sfx_0067
+    $ ps2_wait_se0()
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：乗って。  [voice 15646]
     $ show_sprites(("t 1",))
@@ -875,6 +880,7 @@ label ch23_1_scene_867:
     t "Tristain. Hurry.{#ch23_t_003}"
 
     play sound sfx_0066
+    $ ps2_wait_se0()
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
@@ -882,6 +888,7 @@ label ch23_1_scene_867:
     $ dissolve_fx("l_s_sylphid_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0067
+    $ ps2_wait_se0()
     # サイト：（俺達を乗せたシルフィードが、
     $ show_sprites(None)
     th "Sylphid, carrying us, flapped her wings wider.{#ch23_s_054}"

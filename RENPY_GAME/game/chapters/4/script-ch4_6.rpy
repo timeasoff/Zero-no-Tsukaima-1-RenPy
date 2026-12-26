@@ -576,7 +576,8 @@ label ch4_6:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +403 → s 2 happy]
     $ show_sprites(("s 2 happy"))
-    # [waitSEStop waitSEStop(null, true)] — не портируется
+    play sound sfx_0077
+    $ ps2_wait_se0()
     voice "ch4.6_s_027"
     s "Haruna! I think that's a great idea too!"
     # JA[11583]: 春奈っ！ / それは、グッドアイデアだと俺も思うぞ！
@@ -725,7 +726,8 @@ label date_louise_ch4_6:
     voice "ch4.6_s_031"
     s "Ah, sorry. Whoa, that's a mountain of books. Have you read all of these?"
     # JA[8549]: あ、ごめん。 / って、すごい山だな。 / これ全部読んでるのか？
-    # [waitSEStop waitSEStop(null, true)] — не портируется
+    play sound sfx_0072
+    $ ps2_wait_se0()
     voice "ch4.6_l_030"
     l "They're books on magic. Some of them are valuable works written down from the legends of Founder Brimir Valtori, from long ago."
     # JA[4712]: 魔法に関する本よ。 / 古くは、始祖ブリミル・ヴァルトリの伝承から / 書きつづられた貴重な書物もあるわ。
@@ -919,7 +921,8 @@ label date_siesta_ch4_6:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
-    # [waitSEStop waitSEStop(null, true)] — не портируется
+    play sound sfx_0082
+    $ ps2_wait_se0()
     voice "ch4.6_s_047"
     s "Good evening, Siesta."
     # JA[8565]: こんばんは、シエスタ。

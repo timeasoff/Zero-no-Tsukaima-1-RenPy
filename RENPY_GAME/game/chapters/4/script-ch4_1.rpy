@@ -665,6 +665,7 @@ label ch4_1_224:
     c "Y-yes."
 
     play sound sfx_0056
+    $ ps2_wait_se0()
     # [lay9 hide][lay10 x=64 — сдвиг][SE se0 play=+56 — SE не портируется]
     $ show_sprites(("o 1",))
 

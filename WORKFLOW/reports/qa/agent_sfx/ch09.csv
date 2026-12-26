@@ -1,0 +1,10 @@
+﻿chapter,scene,source_line,source_channel,source_action,source_sound_id,source_loop,source_fade_ms,renpy_file,renpy_line,renpy_action,renpy_channel,renpy_sound,renpy_fade_ms,renpy_loop,status,evidence,comment,flags,label,helper,fadeout_ms,resource_problem
+ch09,429,36,se0,PLAY,57,0,,,,,,,,,POSSIBLE_MISSING,,,,,,,
+ch09,429,38,se0,PLAY,56,0,,,,,,,,,POSSIBLE_MISSING,,,,,,,
+ch09,429,48,se0,PLAY,57,0,,RENPY_GAME/game/chapters/9/script-ch9_1.rpy,90,PLAY,sound,sfx_0057,0,0,MATCH,"both 8132,8133",,,ch9,play sound,,
+ch09,429,55,se0,PLAY,56,0,,RENPY_GAME/game/chapters/9/script-ch9_1.rpy,102,PLAY,sound,sfx_0056,0,0,MATCH,"both 8133,261",,,ch9,play sound,,
+ch09,429,197,se1,STOP,,0,1,RENPY_GAME/game/chapters/9/script-ch9_1.rpy,422,STOP,sound,,0,0,MATCH,stop_prev 8161,,,ch9,stop sound,,
+ch09,430,357,se0,PLAY,95,0,,RENPY_GAME/game/chapters/9/script-ch9_1.rpy,748,PLAY,sound,sfx_0095,0,0,MATCH,"both 4892,9320",,,ch9,play sound,,
+ch09,430,400,se0,PLAY,62,0,,RENPY_GAME/game/chapters/9/script-ch9_1.rpy,830,PLAY,sound,sfx_0062,0,0,MATCH,"both 4893,9321",,,ch9,play sound,,
+ch09,430,402,se0,PLAY,61,0,,RENPY_GAME/game/chapters/9/script-ch9_1.rpy,831,PLAY,sound,sfx_0061,0,0,MATCH,"both 4893,9321",,,ch9,play sound,,
+ch09,430,423,se1,STOP,,0,1,RENPY_GAME/game/chapters/9/script-ch9_1.rpy,864,STOP,sound,,0,0,MATCH,stop_prev 9321,,,ch9,stop sound,,

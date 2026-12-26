@@ -238,7 +238,7 @@ label ch25_4_scene_1518:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+9]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：へぇー、市場はやっぱり活気が違うなぁ。
@@ -306,7 +306,7 @@ label ch25_4_scene_1519:
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -342,7 +342,7 @@ label ch25_4_scene_1520:
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -370,7 +370,7 @@ label ch25_4_scene_1521:
     # [LAYER    lay0     image=+601, level=160, dir=1B]
     # [BGM      bgm      play=+9]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -406,7 +406,7 @@ label ch25_4_scene_1522:
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # [BGM      bgm      play=+9]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+38, level=200]
     $ fade_fx("town")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -441,7 +441,7 @@ label ch25_4_scene_1522:
     voice "ch25_t_102"
     t "???{#ch25_t_102}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

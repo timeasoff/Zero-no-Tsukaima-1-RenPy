@@ -1,0 +1,85 @@
+﻿chapter,scene,source_line,source_channel,source_action,source_sound_id,source_loop,source_fade_ms,renpy_file,renpy_line,renpy_action,renpy_channel,renpy_sound,renpy_fade_ms,renpy_loop,status,evidence,comment,flags,label,helper,fadeout_ms,resource_problem,source_end_in_scene,source_end_in_scene_renpy_file,source_end_in_scene_renpy_line,source_end_in_scene_status
+ch02,1044,3480,se1,PLAY,37,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,3495,,,POSSIBLE_MISSING
+ch02,1044,3495,se1,PLAY,37,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,,,,
+ch02,1045,3528,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch02,1046,3554,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch02,1047,3604,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch02,1048,3627,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,3641,,,POSSIBLE_MISSING
+ch02,1048,3641,se1,PLAY,37,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,3659,,,MISSING_STOP
+ch02,1053,3829,se1,PLAY,45,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,3846,,,MISSING_STOP
+ch02,1261,4134,se1,PLAY,44,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,,,,
+ch02,1262,4172,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch02,1263,4200,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch02,1264,4233,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch02,1265,4262,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,4270,,,MISSING_STOP
+ch03,1337,4343,se1,PLAY,44,1,,RENPY_GAME/game/chapters/3/script-ch3_5.rpy,986,PLAY,sound,sfx_0044,0,0,MISSING_LOOP,next 1418,,,ch3_5_1337,play sound,,,,,,
+ch03,1338,4370,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch03,1339,4391,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch03,1340,4411,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch03,1341,4430,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,4447,,,MISSING_STOP
+ch04,236,857,se1,PLAY,36,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,,,,
+ch04,237,1029,se1,PLAY,36,1,,RENPY_GAME/game/chapters/4/script-ch4_3.rpy,269,PLAY,sound,sfx_0036,0,0,MISSING_LOOP,next 11496,conditional isJump entry,,ch4_3_237,play sound,,,,,,
+ch04,238,1070,se1,PLAY,36,1,,RENPY_GAME/game/chapters/4/script-ch4_3.rpy,336,PLAY,sound,sfx_0036,0,0,MISSING_LOOP,next 11499,conditional isJump entry,,ch4_3_238,play sound,,,,,,
+ch04,239,1098,se1,PLAY,36,1,,RENPY_GAME/game/chapters/4/script-ch4_3.rpy,371,PLAY,sound,sfx_0036,0,0,MISSING_LOOP,next 11500,conditional isJump entry,,ch4_3_239,play sound,,,,,,
+ch04,240,1131,se1,PLAY,36,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,1134,,,AMBIGUOUS
+ch04,247,1390,se1,PLAY,37,1,,RENPY_GAME/game/chapters/4/script-ch4_4.rpy,89,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 14752,,,ch4_4_247,play sound,,,,,,
+ch04,248,1425,se1,PLAY,37,1,,RENPY_GAME/game/chapters/4/script-ch4_4.rpy,162,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 11527,conditional isJump entry,,ch4_4_248,play sound,,,,,,
+ch04,249,1448,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch04,250,1479,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch04,251,1499,se1,PLAY,37,1,,RENPY_GAME/game/chapters/4/script-ch4_4.rpy,279,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 11532,conditional isJump entry,,ch4_4_251,play sound,,,1517,RENPY_GAME/game/chapters/4/script-ch4_4.rpy,319,MATCH
+ch04,1347,3347,se1,PLAY,44,1,,RENPY_GAME/game/chapters/4/script-ch4_2b.rpy,28,PLAY,sound,sfx_0044,0,0,MISSING_LOOP,next 14430,,,date_siesta_ch4_2,play sound,,,,,,
+ch04,1348,3370,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch04,1349,3397,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch04,1350,3420,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch04,1351,3438,se1,PLAY,44,1,,RENPY_GAME/game/chapters/4/script-ch4_2b.rpy,175,PLAY,sound,sfx_0044,0,0,MISSING_LOOP,next 14437,conditional isJump entry, CHANNEL_CONFLICT,ch4_2b_siesta_1351,play sound,,,3452,RENPY_GAME/game/chapters/4/script-ch4_2b.rpy,208,MATCH
+ch06,360,647,se1,PLAY,37,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,691,,,MISSING_STOP
+ch06,360,700,se1,PLAY,37,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,,,,
+ch06,361,721,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,362,743,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,363,770,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,364,795,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,802,,,MISSING_STOP
+ch06,365,818,se1,PLAY,43,1,,RENPY_GAME/game/chapters/6/script-ch6_2.rpy,182,PLAY,sound,sfx_0043,0,1,MATCH,next 784,loop enabled,,ch6_2_s365,play sound,,,,,,
+ch06,366,884,se1,PLAY,43,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,367,897,se1,PLAY,43,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,368,910,se1,PLAY,43,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,369,927,se1,PLAY,43,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,940,RENPY_GAME/game/chapters/6/script-ch6_2.rpy,316,MATCH
+ch06,1164,1156,se1,PLAY,37,1,,RENPY_GAME/game/chapters/6/script-ch6_3.rpy,104,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,"both 395,396",,,ch6_3_s1164,play sound,,,,,,
+ch06,1165,1190,se1,PLAY,37,1,,RENPY_GAME/game/chapters/6/script-ch6_3.rpy,154,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 9157,conditional isJump entry,,ch6_3_s1165,play sound,,,,,,
+ch06,1166,1208,se1,PLAY,37,1,,RENPY_GAME/game/chapters/6/script-ch6_3.rpy,174,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 9159,conditional isJump entry,,ch6_3_s1166,play sound,,,,,,
+ch06,1167,1227,se1,PLAY,37,1,,RENPY_GAME/game/chapters/6/script-ch6_3.rpy,196,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 9161,conditional isJump entry,,ch6_3_s1167,play sound,,,,,,
+ch06,1168,1245,se1,PLAY,37,1,,RENPY_GAME/game/chapters/6/script-ch6_3.rpy,215,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 9163,conditional isJump entry,,ch6_3_s1168,play sound,,,1278,RENPY_GAME/game/chapters/6/script-ch6_3.rpy,249,MATCH
+ch06,1429,1294,se1,PLAY,37,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,1306,,,MISSING_STOP
+ch06,1444,1630,se1,PLAY,37,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,,,,
+ch06,1445,1657,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,1446,1676,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,1447,1701,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch06,1448,1721,se1,PLAY,37,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,1727,,,MISSING_STOP
+ch10,1459,1605,se1,PLAY,44,1,,,,,,,,,POSSIBLE_MISSING,,,,,,,,,,,
+ch10,1460,1647,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch10,1461,1672,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch10,1462,1691,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,,,,
+ch10,1463,1717,se1,PLAY,44,1,,,,,,,,,AMBIGUOUS,,conditional isJump entry,,,,,,1745,,,MISSING_STOP
+ch11,500,1147,se1,PLAY,37,1,,RENPY_GAME/game/chapters/11/script-ch11_4.rpy,17,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 13289,,,ch11_4_scene_500,play sound,,,,,,
+ch11,501,1220,se1,PLAY,37,1,,RENPY_GAME/game/chapters/11/script-ch11_4.rpy,187,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 13297,conditional isJump entry,,ch11_4_scene_501,play sound,,,,,,
+ch11,502,1236,se1,PLAY,37,1,,RENPY_GAME/game/chapters/11/script-ch11_4.rpy,213,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 13298,conditional isJump entry,,ch11_4_scene_502,play sound,,,,,,
+ch11,503,1255,se1,PLAY,37,1,,RENPY_GAME/game/chapters/11/script-ch11_4.rpy,248,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 7204,conditional isJump entry,,ch11_4_scene_503,play sound,,,,,,
+ch11,504,1276,se1,PLAY,37,1,,RENPY_GAME/game/chapters/11/script-ch11_4.rpy,284,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 16114,conditional isJump entry,,ch11_4_scene_504,play sound,,,1298,RENPY_GAME/game/chapters/11/script-ch11_4.rpy,338,MATCH
+ch12,539,1306,se1,PLAY,37,1,,RENPY_GAME/game/chapters/12/script-ch12_3.rpy,382,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 8091,,,ch12_3_scene_539,play sound,,,1318,RENPY_GAME/game/chapters/12/script-ch12_3.rpy,411,MATCH
+ch13,1480,1503,se1,PLAY,37,1,,RENPY_GAME/game/chapters/13/script-ch13_2.rpy,614,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 3060,,,ch13_2_scene_1480,play sound,,,,,,
+ch13,1481,1533,se1,PLAY,37,1,,RENPY_GAME/game/chapters/13/script-ch13_2.rpy,678,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10140,conditional isJump entry,,ch13_2_scene_1481,play sound,,,,,,
+ch13,1482,1555,se1,PLAY,37,1,,RENPY_GAME/game/chapters/13/script-ch13_2.rpy,726,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10143,conditional isJump entry,,ch13_2_scene_1482,play sound,,,,,,
+ch13,1483,1575,se1,PLAY,37,1,,RENPY_GAME/game/chapters/13/script-ch13_2.rpy,766,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10146,conditional isJump entry,,ch13_2_scene_1483,play sound,,,,,,
+ch13,1484,1602,se1,PLAY,37,1,,RENPY_GAME/game/chapters/13/script-ch13_2.rpy,827,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,label ,conditional isJump entry,,ch13_2_scene_1484,play sound,,,1606,RENPY_GAME/game/chapters/13/script-ch13_2.rpy,835,MATCH
+ch14,1486,1701,se1,PLAY,37,1,,RENPY_GAME/game/chapters/14/script-ch14_2.rpy,67,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 3076,,,ch14_2_scene_1486,play sound,,,1719,RENPY_GAME/game/chapters/14/script-ch14_2.rpy,117,MATCH
+ch18,1199,2053,se1,PLAY,42,1,,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1275,PLAY,sound,sfx_0042,0,0,MISSING_LOOP,next 8908,, CHANNEL_CONFLICT,date_louise_ch18_4,play sound,,,,,,
+ch18,1200,2105,se1,PLAY,42,1,,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1365,PLAY,sound,sfx_0042,0,0,MISSING_LOOP,next 8917,conditional isJump entry,,date_louise_ch18_4,play sound,,,,,,
+ch18,1201,2123,se1,PLAY,42,1,,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1391,PLAY,sound,sfx_0042,0,0,MISSING_LOOP,next 8919,conditional isJump entry,,date_louise_ch18_4,play sound,,,,,,
+ch18,1202,2139,se1,PLAY,42,1,,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1412,PLAY,sound,sfx_0042,0,0,MISSING_LOOP,next 8920,conditional isJump entry,,date_louise_ch18_4,play sound,,,,,,
+ch18,1203,2156,se1,PLAY,42,1,,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1435,PLAY,sound,sfx_0042,0,0,MISSING_LOOP,next 8922,conditional isJump entry,,date_louise_ch18_4,play sound,,,2217,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1583,MATCH
+ch22,812,283,se1,PLAY,39,1,,RENPY_GAME/game/chapters/22/script-ch22.rpy,494,PLAY,sound,sfx_0039,0,0,MISSING_LOOP,next 14888,,,ch22_1_scene_812,play sound,,,321,RENPY_GAME/game/chapters/22/script-ch22.rpy,588,MATCH
+ch25,927,729,se1,PLAY,37,1,,RENPY_GAME/game/chapters/25/script-ch25_2.rpy,446,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 3468,,,ch25_2_scene_927,play sound,,,768,RENPY_GAME/game/chapters/25/script-ch25_2.rpy,550,MATCH
+ch25,1518,1437,se1,PLAY,37,1,,RENPY_GAME/game/chapters/25/script-ch25_4.rpy,241,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10059,,,ch25_4_scene_1518,play sound,,,,,,
+ch25,1519,1467,se1,PLAY,37,1,,RENPY_GAME/game/chapters/25/script-ch25_4.rpy,309,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10065,conditional isJump entry,,ch25_4_scene_1519,play sound,,,,,,
+ch25,1520,1485,se1,PLAY,37,1,,RENPY_GAME/game/chapters/25/script-ch25_4.rpy,345,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10067,conditional isJump entry,,ch25_4_scene_1520,play sound,,,,,,
+ch25,1521,1500,se1,PLAY,37,1,,RENPY_GAME/game/chapters/25/script-ch25_4.rpy,373,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10069,conditional isJump entry,,ch25_4_scene_1521,play sound,,,,,,
+ch25,1522,1518,se1,PLAY,37,1,,RENPY_GAME/game/chapters/25/script-ch25_4.rpy,409,PLAY,sound,sfx_0037,0,0,MISSING_LOOP,next 10072,conditional isJump entry,,ch25_4_scene_1522,play sound,,,1531,RENPY_GAME/game/chapters/25/script-ch25_4.rpy,444,MATCH

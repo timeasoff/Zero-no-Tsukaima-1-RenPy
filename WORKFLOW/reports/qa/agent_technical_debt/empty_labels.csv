@@ -1,0 +1,10 @@
+﻿file,line,category,matched_text,context,classification,comment
+RENPY_GAME/game/chapters/16/script-ch16_1.rpy,503,empty_label,label ch16_1_scene_664:,502:  | 503: label ch16_1_scene_664: | 504: ,LIKELY_INTENTIONAL,Соседняя метка без тела: вероятный алиас/переход к следующему label.
+RENPY_GAME/game/chapters/extra/script-ch11_extra.rpy,724,return_only_label,label ch11_x_1909:,723:  | 724: label ch11_x_1909: | 725: # ==== SCENE 1909 (пустая) ====,LIKELY_INTENTIONAL,Тело содержит только return. Возврат может быть корректным концом ветки.
+RENPY_GAME/game/chapters/extra/script-ch11_extra.rpy,785,return_only_label,label ch11_x_1914:,784:  | 785: label ch11_x_1914: | 786: # ==== SCENE 1914 (пустая) ====,LIKELY_INTENTIONAL,Тело содержит только return. Возврат может быть корректным концом ветки.
+RENPY_GAME/game/chapters/extra/sp90.rpy,4,empty_label,label sp90_scene_1533:,3:  | 4: label sp90_scene_1533: | 5: ,LIKELY_INTENTIONAL,Соседняя метка без тела: вероятный алиас/переход к следующему label.
+RENPY_GAME/game/chapters/extra/sp90.rpy,6,empty_label,label sp90_scene_1534:,5:  | 6: label sp90_scene_1534: | 7: ,LIKELY_INTENTIONAL,Соседняя метка без тела: вероятный алиас/переход к следующему label.
+RENPY_GAME/game/chapters/extra/sp91.rpy,4,empty_label,label sp91_scene_1697:,3:  | 4: label sp91_scene_1697: | 5: ,LIKELY_INTENTIONAL,Соседняя метка без тела: вероятный алиас/переход к следующему label.
+RENPY_GAME/game/chapters/extra/sp91.rpy,6,empty_label,label sp91_scene_1698:,5:  | 6: label sp91_scene_1698: | 7: ,LIKELY_INTENTIONAL,Соседняя метка без тела: вероятный алиас/переход к следующему label.
+RENPY_GAME/game/scripts/menus/game_menu_screen.rpy,151,return_only_label,label gallery:,150:  | 151: label gallery: | 152: # Логика просмотра галереи/CG,CANDIDATE,Только return; соответствующие пункты Gallery/Music закомментированы в navigation_screen.rpy.
+RENPY_GAME/game/scripts/menus/game_menu_screen.rpy,155,return_only_label,label music:,154:  | 155: label music: | 156: # Логика теста звука / музыкальный плеер,CANDIDATE,Только return; соответствующие пункты Gallery/Music закомментированы в navigation_screen.rpy.

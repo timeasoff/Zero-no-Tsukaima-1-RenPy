@@ -662,6 +662,7 @@ label ch8:
     # [BGM play=+22 → t21]
 
     play sound sfx_0055
+    $ ps2_wait_se0()
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
     # サイト：お姫さま……？  [voice 13593]
     $ show_sprites(("s 1 sad",))

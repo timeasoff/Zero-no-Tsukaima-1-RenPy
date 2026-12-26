@@ -166,6 +166,7 @@ label ch25_1_scene_903:
     th "Whatever you say, they're all just frustrated about having no clues…{#ch25_s_012}"
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -504,6 +505,7 @@ label ch25_1_scene_907:
     s "Ah, Tabitha…{#ch25_s_032}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     play sound sfx_0056
     # サイト：出てっちゃったよ……。  [voice 12414]
     voice "ch25_s_033"

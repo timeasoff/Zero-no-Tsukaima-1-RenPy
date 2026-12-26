@@ -61,6 +61,9 @@ label ch9:
     # [SPRITE lay1 hide]
     $ show_sprites(None)
     # [SPRITE lay5 image=+423 → s 3]
+    play sound sfx_0057
+    $ ps2_wait_se0()
+    play sound sfx_0056
     # サイト：ふう……。 / あれからしばらく経つのに、 / まだ根に持ってるな、ルイズのやつ。  [voice 8128]
     $ show_sprites(("s 1 sad",))
     voice "ch9_s_001"
@@ -88,6 +91,7 @@ label ch9:
     s "I said I'd keep an eye on her casually… / But she's not someone easy to meet. {#ch9_s_005}"
     # JA[8132]: サイト：俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE lay5 image=+423 → s 3]
     # サイト：あれ、ルイズ。 / なんか忘れ物か？  [voice 8133]
     $ show_sprites(("s 3",))
@@ -828,6 +832,7 @@ label ch9:
     l "This idiot! / This idiot! / This big idiot!! {#ch9_l_009}"
     # JA[4893]: ルイズ：このバカっ！ / このバカっ！ / この大バカっ！！
     play sound sfx_0062
+    $ ps2_wait_se0()
     play sound sfx_0061
     # [BG stage vibrate=14] — shake_fx()
     # [EVENT_CG event vibrate=14] — shake_fx()

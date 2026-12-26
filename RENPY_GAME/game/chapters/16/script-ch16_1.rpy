@@ -163,6 +163,7 @@ label ch16_1_scene_660:
     $ fade_fx("louise_room_night")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay6     image=+700, level=160, dir=1C]
     # キュルケ：ダーリンは……？
     $ show_sprites(("k 3 happy",))
@@ -698,6 +699,7 @@ label ch16_1_scene_665:
     $ dissolve_fx("s_k_fireworks", type="cg", stop_music=True)
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0063
+    $ ps2_wait_se0()
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
     # ハルナ：花火だ。  [voice 1816]

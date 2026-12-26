@@ -266,6 +266,7 @@ label date_tabitha_ch2_7:
     voice "ch2.7_s_039"
     s "Roger, roger."
     $ fade_fx("town", sprites=("t 1", "s 1"))
+    $ ps2_ambience(audio.sfx_0037)
     voice "ch2.7_s_040"
     s "Phew, as lively as ever. So, which way is the bookstore?"
     voice "ch2.7_t_008"
@@ -273,6 +274,7 @@ label date_tabitha_ch2_7:
     voice "ch2.7_s_041"
     s "Okay. Let's go."
     $ fade_fx("cafe_entrance", sprites=("t 1", "s 1"))
+    $ ps2_ambience(audio.sfx_0037)
     voice "ch2.7_t_009"
     t "…Just around this corner."
     voice "ch2.7_s_042"

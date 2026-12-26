@@ -31,6 +31,7 @@
 
 label ch4_3:
     # ==== SCENE 236 ==== (RESET: [SE se1 +36][BG +88 (sky)][BGM +5 → t4])
+    $ ps2_ambience(audio.sfx_0036)
     $ fade_fx("sky", new_music="t4", type="cg")
 
     th "How long have I been jolted around in this carriage since leaving the academy?"
@@ -266,7 +267,7 @@ label ch4_3:
 
 label ch4_3_237:
     # ==== SCENE 237 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
-    play sound sfx_0036
+    $ ps2_ambience(audio.sfx_0036)
     # уже t29][SE se1 +36 — SE не портируется][BG +123 (интерьер кареты)];
     # далее [lay5 +442 (s 4 shy) dir=2B] перед репликой)
     $ show_sprites(("l 1", "s 4 shy"))
@@ -333,7 +334,7 @@ label ch4_3_237:
 
 label ch4_3_238:
     # ==== SCENE 238 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
-    play sound sfx_0036
+    $ ps2_ambience(audio.sfx_0036)
     # уже t29][SE se1 +36 — SE не портируется][BG +123];
     # далее [lay5 +401 (s 2) dir=1B] перед репликой)
     $ show_sprites(("l 1", "s 2"))
@@ -368,7 +369,7 @@ label ch4_3_238:
 
 label ch4_3_239:
     # ==== SCENE 239 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
-    play sound sfx_0036
+    $ ps2_ambience(audio.sfx_0036)
     # уже t29][SE se1 +36 — SE не портируется][BG +123];
     # далее [lay5 +440 (s 4 sad) dir=2B] перед репликой)
     $ show_sprites(("l 1", "s 4 sad"))
@@ -426,7 +427,7 @@ label ch4_3_240:
     # возможность переутверждена веткой) — мысль Сайто, затем остановки.
     th "Well, and that's how it went… In the end, the three of us — Louise, Haruna, and Siesta — set off for the royal palace."
 
-    stop sound
+    stop se1
     # [SE se1 stop ×2 — SE не портируются][BGM stop=1000][lay5 hide][BG hide]
     stop music fadeout 1.0
 

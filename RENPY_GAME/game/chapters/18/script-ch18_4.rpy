@@ -148,6 +148,7 @@ label ch18_4_scene_727:
     s "You stupid idiot!{#ch18_s_193}"
 
     play sound sfx_0071
+    $ ps2_wait_se0()
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんで殴るの……？
     $ show_sprites(("l 1 angry", "s 4 angry"))
@@ -328,6 +329,7 @@ label ch18_4_scene_728:
     play sound sfx_0075
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8, new_music="t17")
+    $ ps2_wait_se0()
     # [BGM      bgm      play=+18]
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -698,6 +700,7 @@ label ch18_4_scene_733:
     # [BGM      bgm      play=+30]
 
     play sound sfx_0068
+    $ ps2_wait_se0()
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
     # [SPRITE   lay5     vibrate=7]
@@ -1272,7 +1275,7 @@ label date_louise_ch18_4:
     # [BGM bgm play=+20]
 
     # [SE se1 play=+42, loop]
-    play sound sfx_0042
+    $ ps2_ambience(audio.sfx_0042)
     # [SPRITE lay5 image=+401]
     # サイト：うーん、夜の森ってのは結構不気味だな。  [voice 8908]
     $ show_sprites(("s 2",))
@@ -1285,6 +1288,7 @@ label date_louise_ch18_4:
     stop music fadeout 1.0
     pause(1.0)
     play sound sfx_0075
+    $ ps2_wait_se0()
     $ play_bgm("t17", fadein=1.0)
     # [SPRITE lay5 image=+405]
     # サイト：まさか……。レコン・キスタの兵士？  [voice 8910]
@@ -1362,7 +1366,7 @@ label date_louise_ch18_4:
             # ==== SCENE 1200 ====
             # [BGM play=+12] / [SE se1 play=+42] / [BG +87]
 
-            play sound sfx_0042
+            $ ps2_ambience(audio.sfx_0042)
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
             # サイト：頭でも冷やしに来たのか？  [voice 8917]
@@ -1388,7 +1392,7 @@ label date_louise_ch18_4:
         "Did you come to scout the warship?{#ch18_4_c_1199_2}":
             # ==== SCENE 1201 ====
 
-            play sound sfx_0042
+            $ ps2_ambience(audio.sfx_0042)
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+407]
             # サイト：軍艦を偵察に来たのか？  [voice 8919]
@@ -1409,7 +1413,7 @@ label date_louise_ch18_4:
         "Were you thinking of running away?{#ch18_4_c_1199_3}":
             # ==== SCENE 1202 ====
 
-            play sound sfx_0042
+            $ ps2_ambience(audio.sfx_0042)
             $ fade_fx("forest_night")
             # [SPRITE lay5 image=+440]
             # サイト：逃げ出すつもりだったとか？  [voice 8920]
@@ -1432,7 +1436,7 @@ label date_louise_ch18_4:
 
     # ==== SCENE 1203 (общая ветка) ====
 
-    play sound sfx_0042
+    $ ps2_ambience(audio.sfx_0042)
     $ fade_fx("forest_night")
     # [SPRITE lay1 image=+302] / [SPRITE lay5 image=+407]
     # サイト：……。  [voice 8922]
@@ -1580,7 +1584,7 @@ label date_louise_ch18_4:
     s "Yeah…{#ch18_s_277}"
 
     # [SE se1 stop=1]
-    stop sound
+    stop se1
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay1 hide] / [SPRITE lay5 hide] / [BG hide]

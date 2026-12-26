@@ -49,7 +49,9 @@ except Exception:
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # Источник wav: восстановленная папка wav_files/ (декодированные STV),
 # fallback — старое имя wav_source/
-WAV_DIR = os.path.join(ROOT, "wav_files")
+WAV_DIR = os.path.join(ROOT, "SOURCE", "converted_resourses", "sounds_wav")
+if not os.path.isdir(WAV_DIR):
+    WAV_DIR = os.path.join(ROOT, "wav_files")
 if not os.path.isdir(WAV_DIR):
     WAV_DIR = os.path.join(ROOT, "wav_source")
 OUT_DIR = os.path.join(ROOT, "RENPY_GAME", "game", "audio", "voices")
@@ -342,14 +344,17 @@ def cmd_check(args):
 
 
 # ---------------------------------------------------------------- convert
-def convert_one(wav_path, out_path):
+def convert_one(wav_path, out_path, continuation=None):
     codec = {"ogg": ["-c:a", "libvorbis", "-q:a", "5"],
              "opus": ["-c:a", "libopus", "-b:a", "128k"],
              "mp3": ["-c:a", "libmp3lame", "-q:a", "2"],
              "flac": ["-c:a", "flac"],
              "wav": ["-c:a", "pcm_s16le"]}.get(OUTPUT_FORMAT, [])
-    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error",
-           "-i", wav_path, *codec, "-y", out_path]
+    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", wav_path]
+    if continuation:
+        cmd += ["-i", continuation, "-filter_complex",
+                "[0:a][1:a]concat=n=2:v=0:a=1[joined]", "-map", "[joined]"]
+    cmd += [*codec, "-y", out_path]
     try:
         subprocess.run(cmd, check=True, capture_output=True, text=True)
     except FileNotFoundError:
@@ -390,10 +395,19 @@ def cmd_convert(args):
             wav_name = state[name]["wav"]
             wav_path = os.path.join(WAV_DIR, wav_name)
             out_path = os.path.join(args.out, name + "." + OUTPUT_FORMAT)
-            jobs.append((name, wav_path, out_path))
+            # One translated line can span two consecutive PS2 voice clips.
+            extra = re.fullmatch(r"append_voice_id=(\d+)", manifest[name]["notes"])
+            continuation = None
+            if extra:
+                tail = wavs.get(int(extra[1]))
+                if not tail:
+                    failed.append((name, "Missing continuation " + extra[1]))
+                    continue
+                continuation = os.path.join(WAV_DIR, tail)
+            jobs.append((name, wav_path, out_path, continuation))
         with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
-            futures = [pool.submit(convert_one, w, o) for _n, w, o in jobs]
-            for (name, _w, _o), fut in zip(jobs, futures):
+            futures = [pool.submit(convert_one, w, o, tail) for _n, w, o, tail in jobs]
+            for (name, _w, _o, _tail), fut in zip(jobs, futures):
                 _out, err = fut.result()
                 if err:
                     failed.append((name, err))

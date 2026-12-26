@@ -111,6 +111,7 @@ label ch10:
     ha "What was I expecting? / I'm such an idiot. {#ch10_h_010}"
     # JA[2465]: ハルナ：なに期待してたんだろ。 / バカみたい。
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE lay7 x=-96, y=0]
     # [SPRITE lay5 image=+390 → s 1]
     # サイト：あれ？ / なにしてるの、春奈？  [voice 13136]

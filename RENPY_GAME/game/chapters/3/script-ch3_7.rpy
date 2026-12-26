@@ -218,6 +218,7 @@ label ch3_7_196:
     l "Hmph! Say all you want while you still can!"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [lay2 +493]
     $ show_sprites("si 1 angry")
 
@@ -225,6 +226,7 @@ label ch3_7_196:
     si "Ah! Please wait, both of you—!"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     th "Siesta too…{#ch3.7_th_196}"
 
     stop sound

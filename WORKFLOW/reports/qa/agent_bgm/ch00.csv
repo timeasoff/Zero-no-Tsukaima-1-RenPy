@@ -1,0 +1,6 @@
+﻿chapter,scene,source_line,source_channel,source_action,source_track,source_fade_ms,renpy_file,renpy_line,renpy_action,renpy_channel,renpy_track,renpy_fade_ms,status,evidence,comment,flags,label,helper,fadeout_ms,resource_problem
+ch00,5,44,bgm,PLAY,t23,0,,,,,,,POSSIBLE_MISSING_PLAY,,,,,,,
+ch00,5,131,bgm,STOP,,1000,,,,,,,POSSIBLE_MISSING_STOP,,,,,,,
+ch00,,,,,,,RENPY_GAME/game/chapters/0/script-ch0.rpy,3,STOP,music,,2000,AMBIGUOUS,reverse scan,,,ch0,stop music,,
+ch00,,,,,,,RENPY_GAME/game/chapters/0/script-ch0.rpy,7,PLAY,music,t23,2000,AMBIGUOUS,reverse scan,,,ch0,blow_fx,1000,
+ch00,,,,,,,RENPY_GAME/game/chapters/0/script-ch0.rpy,71,STOP,music,,1000,AMBIGUOUS,reverse scan,,,ch0,stop music,,

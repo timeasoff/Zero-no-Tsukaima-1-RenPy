@@ -76,6 +76,7 @@ label ch14_1_scene_578:
     s "A-Anyway, we need to prepare for the night search…{#ch14_s_005}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]

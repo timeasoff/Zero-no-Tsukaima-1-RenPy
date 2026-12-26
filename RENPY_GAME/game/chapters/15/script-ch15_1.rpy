@@ -453,6 +453,7 @@ label ch15_1_scene_623:
     s "W-What was that!{#ch15_s_024}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]

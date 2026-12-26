@@ -1,0 +1,2160 @@
+diff --git a/RENPY_GAME/game/chapters/1/script-ch1_1.rpy b/RENPY_GAME/game/chapters/1/script-ch1_1.rpy
+index ddbf02a..78b48c9 100644
+--- a/RENPY_GAME/game/chapters/1/script-ch1_1.rpy
++++ b/RENPY_GAME/game/chapters/1/script-ch1_1.rpy
+@@ -449,7 +449,8 @@ label ch1:
+     voice "ch1_mage_004"
+     mage "Hmph… How foolish. A mere commoner dares to stand in our way? Very well — then you shall receive a fitting recompense."
+ 
+-    play sound take_sword
++    play sound sfx_0065
++    $ ps2_wait_se0()
+     $ show_sprites(("mage", "s 7 angry"))    
+     voice "ch1_s_035"
+     s "Louise! I'm counting on you!"
+@@ -520,7 +521,8 @@ label ch1:
+     voice "ch1_l_037"
+     l "You're so persistent!"
+ 
+-    $ hit_fx(type="cg")
++    $ hit_fx(type="cg", sound="sfx_0062")
++    $ ps2_wait_se0()
+     voice "ch1_s_041"
+     s "Ooow! My head hurts like hell, like it's about to burst!"
+ 
+diff --git a/RENPY_GAME/game/chapters/1/script-ch1_10.rpy b/RENPY_GAME/game/chapters/1/script-ch1_10.rpy
+index 3e2cc0e..46ae44b 100644
+--- a/RENPY_GAME/game/chapters/1/script-ch1_10.rpy
++++ b/RENPY_GAME/game/chapters/1/script-ch1_10.rpy
+@@ -386,7 +386,8 @@ label date_tabitha_1:
+     voice "ch1.10_s_043"
+     s "Is that so?{#ver2}"
+ 
+-    play sound read
++    play sound sfx_0072
++    $ ps2_wait_se0()
+ 
+     voice "ch1.10_t_004"
+     t "…Yes."
+diff --git a/RENPY_GAME/game/chapters/1/script-ch1_2.rpy b/RENPY_GAME/game/chapters/1/script-ch1_2.rpy
+index d990c53..b1aedfb 100644
+--- a/RENPY_GAME/game/chapters/1/script-ch1_2.rpy
++++ b/RENPY_GAME/game/chapters/1/script-ch1_2.rpy
+@@ -184,6 +184,9 @@ label ch1_2:
+     voice "ch1.2_m_013"
+     m "…Well, fine. I'll keep your secret. Now then, I'm heading back to my room."
+ 
++    play sound sfx_0057
++    $ ps2_wait_se0()
++    play sound sfx_0056
+     $ show_sprites(("si 1", "l 3 sad"))
+     voice "ch1.2_si_05"
+     si "That's a relief. Saito-san, Miss Vallière."
+diff --git a/RENPY_GAME/game/chapters/1/script-ch1_3.rpy b/RENPY_GAME/game/chapters/1/script-ch1_3.rpy
+index 52dc503..6f9f013 100644
+--- a/RENPY_GAME/game/chapters/1/script-ch1_3.rpy
++++ b/RENPY_GAME/game/chapters/1/script-ch1_3.rpy
+@@ -234,6 +234,7 @@ label l_room_ch1_3:
+     l "Saito… Do you… want to go back home? To your world?"
+ 
+     $ show_sprites(("l 1 sad", "s 3 sad"))
++    voice "ch1.3_s_056"
+     s "Huh…?"
+ 
+     menu:
+@@ -465,4 +466,4 @@ label hallway_ch1_3:
+     voice "ch1.3_s_013"
+     s "Phew, what a relief. But… I wonder if it's really going to be okay…"
+                 
+-    return
+\ No newline at end of file
++    return
+diff --git a/RENPY_GAME/game/chapters/1/script-ch1_7.rpy b/RENPY_GAME/game/chapters/1/script-ch1_7.rpy
+index 464939f..7825d78 100644
+--- a/RENPY_GAME/game/chapters/1/script-ch1_7.rpy
++++ b/RENPY_GAME/game/chapters/1/script-ch1_7.rpy
+@@ -311,8 +311,8 @@ label ch1_7:
+             voice "ch1.7_o_016-3"
+             o "Now, now, just consider it extra lessons while the repairs are underway."
+ 
+-            l "…Understood."
+             voice "ch1.7_l_015"
++            l "…Understood."
+ 
+     $ show_sprites(("si 1 happy"), anim_in="slide_right", anim_out="slide_right")
+     voice "ch1.7_si_006"
+diff --git a/RENPY_GAME/game/chapters/10/script-ch10_1.rpy b/RENPY_GAME/game/chapters/10/script-ch10_1.rpy
+index c4e9924..1851f18 100644
+--- a/RENPY_GAME/game/chapters/10/script-ch10_1.rpy
++++ b/RENPY_GAME/game/chapters/10/script-ch10_1.rpy
+@@ -111,6 +111,7 @@ label ch10:
+     ha "What was I expecting? / I'm such an idiot. {#ch10_h_010}"
+     # JA[2465]: ハルナ：なに期待してたんだろ。 / バカみたい。
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE lay7 x=-96, y=0]
+     # [SPRITE lay5 image=+390 → s 1]
+     # サイト：あれ？ / なにしてるの、春奈？  [voice 13136]
+diff --git a/RENPY_GAME/game/chapters/10/script-ch10_3.rpy b/RENPY_GAME/game/chapters/10/script-ch10_3.rpy
+index ae43d99..a08b824 100644
+--- a/RENPY_GAME/game/chapters/10/script-ch10_3.rpy
++++ b/RENPY_GAME/game/chapters/10/script-ch10_3.rpy
+@@ -391,7 +391,7 @@ label ch10_1457:
+ 
+     # ==== SCENE 1458 (конвергенция; move() → возврат к карте) ====
+ label ch10_1458:
+-    $ fade_fx("sky", new_music="t4", type="cg")
++    $ fade_fx("sky", type="cg")
+     # null：………。 / ……。 / …。  [voice null]
+     th "……… / …… / …"
+     # JA[null]: null：………。 / ……。 / …。
+@@ -406,6 +406,7 @@ label ch10_1458:
+ label ch10_1459:
+     $ fade_fx("kitchen", new_music="t29")
+     # サイト：お、シエスタと春奈がいた。 / でも、何やってるんだ？ / ２人で向き合って。  [voice 10192]
++    $ ps2_ambience(audio.sfx_0044)
+     $ show_sprites(("s 1",))
+     voice "ch10_s_140"
+     s "Oh, Siesta and Haruna are here. / What are you doing, / facing each other like that? {#ch10_s_140}"
+@@ -625,6 +626,7 @@ label ch10_1463:
+     voice "ch10_h_128"
+     ha "Okay. "
+     # JA[1988]: ハルナ：うん。
++    stop se1
+     stop music fadeout 1.0
+     $ show_sprites(None)
+     return
+diff --git a/RENPY_GAME/game/chapters/11/script-ch11_4.rpy b/RENPY_GAME/game/chapters/11/script-ch11_4.rpy
+index c95f1e7..1cc574e 100644
+--- a/RENPY_GAME/game/chapters/11/script-ch11_4.rpy
++++ b/RENPY_GAME/game/chapters/11/script-ch11_4.rpy
+@@ -14,7 +14,7 @@ label ch11_4_scene_500:
+     # [TRANS trans("crossfade", 1000)]
+     # [BGM      bgm      play=+31]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [SPRITE   lay1     image=+306, level=160, dir=1A]
+     # [SPRITE   lay5     image=+390, level=160, dir=1A]
+     # サイト：ふぅ、やっとトリスタニアについたな。  [voice 13289]
+@@ -184,7 +184,7 @@ label ch11_4_scene_501:
+     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
+     # [BGM      bgm      play=+31]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+59, level=200]
+     $ fade_fx("town_square_evening")
+     # [SPRITE   lay1     hide]
+@@ -210,7 +210,7 @@ label ch11_4_scene_502:
+     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
+     # [BGM      bgm      play=+31]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+59, level=200]
+     $ fade_fx("town_square_evening")
+     # [SPRITE   lay1     hide]
+@@ -245,7 +245,7 @@ label ch11_4_scene_503:
+     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
+     # [BGM      bgm      play=+31]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+59, level=200]
+     $ fade_fx("town_square_evening")
+     # [SPRITE   lay1     hide]
+@@ -281,7 +281,7 @@ label ch11_4_scene_504:
+     # [SPRITE   lay1     image=+339, level=160, dir=2A]
+     # [BGM      bgm      play=+31]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+59, level=200]
+     $ fade_fx("town_square_evening")
+     # [SPRITE   lay5     hide]
+@@ -335,7 +335,7 @@ label ch11_4_scene_504:
+     # ハルナ：……。
+     ha "…{#ch11_ha_058}"
+ 
+-    stop sound
++    stop se1
+     # [BGM      bgm      stop=1000]
+ 
+     # [LAYER    white    image=+2, level=0]
+diff --git a/RENPY_GAME/game/chapters/12/script-ch12_3.rpy b/RENPY_GAME/game/chapters/12/script-ch12_3.rpy
+index 7b4c12f..25365d7 100644
+--- a/RENPY_GAME/game/chapters/12/script-ch12_3.rpy
++++ b/RENPY_GAME/game/chapters/12/script-ch12_3.rpy
+@@ -379,7 +379,7 @@ label ch12_3_scene_539:
+     # [TRANS trans("crossfade", 1000)]
+     # [BGM      bgm      play=+31]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [SPRITE   lay5     image=+429, level=160, dir=2A]
+     # サイト：はあ、どうもお城の中っていうのは
+     $ show_sprites(("s 3 sad",))
+@@ -408,7 +408,7 @@ label ch12_3_scene_539:
+     th "Even the Princess, who laughed at first, is said to be clutching her head lately…{#ch12_s_090}"
+ 
+     # [SPRITE   lay5     hide]
+-    stop sound
++    stop se1
+     # [BGM      bgm      stop=1000]
+     stop music fadeout 1.0
+     # [BGM      bgm      play=+11]
+diff --git a/RENPY_GAME/game/chapters/13/script-ch13_1.rpy b/RENPY_GAME/game/chapters/13/script-ch13_1.rpy
+index a7dbeb0..12b7d76 100644
+--- a/RENPY_GAME/game/chapters/13/script-ch13_1.rpy
++++ b/RENPY_GAME/game/chapters/13/script-ch13_1.rpy
+@@ -71,6 +71,7 @@ label ch13_1_scene_549:
+     # [SPRITE   lay2     hide]
+     # [SPRITE   lay1     hide]
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # キュルケ：今、戻ったわ。  [voice 3615]
+     $ show_sprites(("k 1",))
+@@ -480,6 +481,7 @@ label ch13_1_scene_553:
+     t "Goodbye.{#ch13_t_004}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     hide]
+     # [LAYER    lay0     hide]
+     play sound sfx_0056
+diff --git a/RENPY_GAME/game/chapters/13/script-ch13_2.rpy b/RENPY_GAME/game/chapters/13/script-ch13_2.rpy
+index bd411a2..52a81e9 100644
+--- a/RENPY_GAME/game/chapters/13/script-ch13_2.rpy
++++ b/RENPY_GAME/game/chapters/13/script-ch13_2.rpy
+@@ -611,7 +611,7 @@ label ch13_2_scene_1480:
+     # [TRANS trans("crossfade", 1000)]
+     # [BGM      bgm      play=+8]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # キュルケ：こんな時間なのに、結構、人がいるわね。  [voice 3060]
+     $ show_sprites(("k 1",))
+@@ -675,7 +675,7 @@ label ch13_2_scene_1481:
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # [BGM      bgm      play=+8]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+40, level=200]
+     $ fade_fx("town_night")
+     # [SPRITE   lay5     image=+401, level=160, dir=1B]
+@@ -723,7 +723,7 @@ label ch13_2_scene_1482:
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # [BGM      bgm      play=+8]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+40, level=200]
+     $ fade_fx("town_night")
+     # [SPRITE   lay5     image=+440, level=160, dir=2B]
+@@ -763,7 +763,7 @@ label ch13_2_scene_1483:
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # [BGM      bgm      play=+8]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+40, level=200]
+     $ fade_fx("town_night")
+     # [SPRITE   lay5     image=+401, level=160, dir=1B]
+@@ -824,7 +824,7 @@ label ch13_2_scene_1484:
+     # [SPRITE   lay6     image=+678, level=160, dir=1A]
+     # [BGM      bgm      play=+8]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+40, level=200]
+     $ fade_fx("town_night")
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+@@ -832,7 +832,7 @@ label ch13_2_scene_1484:
+     $ show_sprites(("k 1", "s 2 sad"))
+     th "Is it really all right…?{#ch13_s_099}"
+ 
+-    stop sound
++    stop se1
+     stop sound
+     # [BGM      bgm      stop=1000]
+     stop music fadeout 1.0
+diff --git a/RENPY_GAME/game/chapters/14/script-ch14_1.rpy b/RENPY_GAME/game/chapters/14/script-ch14_1.rpy
+index e55bd2c..58700f0 100644
+--- a/RENPY_GAME/game/chapters/14/script-ch14_1.rpy
++++ b/RENPY_GAME/game/chapters/14/script-ch14_1.rpy
+@@ -76,6 +76,7 @@ label ch14_1_scene_578:
+     s "A-Anyway, we need to prepare for the night search…{#ch14_s_005}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     hide]
+     # [SPRITE   lay1     hide]
+     # [SPRITE   lay1     image=+302, level=160, dir=1A]
+diff --git a/RENPY_GAME/game/chapters/14/script-ch14_2.rpy b/RENPY_GAME/game/chapters/14/script-ch14_2.rpy
+index 095104e..ed62434 100644
+--- a/RENPY_GAME/game/chapters/14/script-ch14_2.rpy
++++ b/RENPY_GAME/game/chapters/14/script-ch14_2.rpy
+@@ -64,7 +64,7 @@ label ch14_2_scene_1486:
+     # [TRANS trans("crossfade", 1000)]
+     # [BGM      bgm      play=+8]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # キュルケ：ここには、ウェザリーはいないみたい……。  [voice 3076]
+     $ show_sprites(("k 1",))
+@@ -114,7 +114,7 @@ label ch14_2_scene_1486:
+     voice "ch14_s_067"
+     s "Phew…{#ch14_s_067}"
+ 
+-    stop sound
++    stop se1
+     stop sound
+     # [BGM      bgm      stop=1000]
+     stop music fadeout 1.0
+diff --git a/RENPY_GAME/game/chapters/14/script-ch14_4.rpy b/RENPY_GAME/game/chapters/14/script-ch14_4.rpy
+index dc6a091..fde78da 100644
+--- a/RENPY_GAME/game/chapters/14/script-ch14_4.rpy
++++ b/RENPY_GAME/game/chapters/14/script-ch14_4.rpy
+@@ -814,11 +814,10 @@ label ch14_4_scene_1489:
+ label ch14_4_scene_1490:
+ 
+     # [BG       stage    image=+40, level=200]
+-    $ fade_fx("town_night", new_music="t7")
++    $ fade_fx("town_night", new_music="t27")
+     # [TRANS trans("crossfade", 1000)]
+-    # [BGM      bgm      play=+8]
++    # [BGM      bgm      play=+28]
+ 
+-    play sound sfx_0037
+     # [SPRITE   lay5     image=+405, level=160, dir=1B]
+     # サイト：タバサ！
+     $ show_sprites(("s 2 angry",))
+@@ -886,9 +885,9 @@ label ch14_4_scene_1490:
+ label ch14_4_scene_1491:
+ 
+     # [BG       stage    image=+49, level=200]
+-    $ fade_fx("cafe_entrance_night", new_music="t7")
++    $ fade_fx("cafe_entrance_night", new_music="t27")
+     # [TRANS trans("crossfade", 1000)]
+-    # [BGM      bgm      play=+8]
++    # [BGM      bgm      play=+28]
+ 
+     # [SPRITE   lay5     image=+407, level=160, dir=1B]
+     # サイト：（この裏路地から分かれたはずだけど、
+@@ -987,9 +986,9 @@ label ch14_4_scene_1491:
+ label ch14_4_scene_1492:
+ 
+     # [BG       stage    image=+60, level=200]
+-    $ fade_fx("town_square_night", new_music="t7")
++    $ fade_fx("town_square_night", new_music="t27")
+     # [TRANS trans("crossfade", 1000)]
+-    # [BGM      bgm      play=+8]
++    # [BGM      bgm      play=+28]
+ 
+     # [SPRITE   lay5     image=+440, level=160, dir=2B]
+     # サイト：（ここにはキュルケはいないみたいだな）
+diff --git a/RENPY_GAME/game/chapters/15/script-ch15_1.rpy b/RENPY_GAME/game/chapters/15/script-ch15_1.rpy
+index f9530a4..155d727 100644
+--- a/RENPY_GAME/game/chapters/15/script-ch15_1.rpy
++++ b/RENPY_GAME/game/chapters/15/script-ch15_1.rpy
+@@ -453,6 +453,7 @@ label ch15_1_scene_623:
+     s "W-What was that!{#ch15_s_024}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay3     hide]
+     # [SPRITE   lay5     hide]
+     # [SPRITE   lay1     image=+306, level=160, dir=1A]
+diff --git a/RENPY_GAME/game/chapters/15/script-ch15_2.rpy b/RENPY_GAME/game/chapters/15/script-ch15_2.rpy
+index 3813068..d9577be 100644
+--- a/RENPY_GAME/game/chapters/15/script-ch15_2.rpy
++++ b/RENPY_GAME/game/chapters/15/script-ch15_2.rpy
+@@ -376,6 +376,7 @@ label ch15_2_scene_636:
+     # [BGM      bgm      play=+26]
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     image=+304, level=160, dir=1A]
+     # ルイズ：姫さま！  [voice 7082]
+     $ show_sprites(("l 1 happy",))
+diff --git a/RENPY_GAME/game/chapters/15/script-ch15_3.rpy b/RENPY_GAME/game/chapters/15/script-ch15_3.rpy
+index 1929c7a..4607571 100644
+--- a/RENPY_GAME/game/chapters/15/script-ch15_3.rpy
++++ b/RENPY_GAME/game/chapters/15/script-ch15_3.rpy
+@@ -673,6 +673,7 @@ label ch15_3_scene_653:
+     stop music fadeout 1.0
+     pause(1.0)
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     hide]
+     # [SPRITE   lay6     hide]
+     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
+diff --git a/RENPY_GAME/game/chapters/16/script-ch16_1.rpy b/RENPY_GAME/game/chapters/16/script-ch16_1.rpy
+index 6cf3330..1ff9fde 100644
+--- a/RENPY_GAME/game/chapters/16/script-ch16_1.rpy
++++ b/RENPY_GAME/game/chapters/16/script-ch16_1.rpy
+@@ -163,6 +163,7 @@ label ch16_1_scene_660:
+     $ fade_fx("louise_room_night")
+     # [TRANS trans("crossfade", 1000)]
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay6     image=+700, level=160, dir=1C]
+     # キュルケ：ダーリンは……？
+     $ show_sprites(("k 3 happy",))
+@@ -698,6 +699,7 @@ label ch16_1_scene_665:
+     $ dissolve_fx("s_k_fireworks", type="cg", stop_music=True)
+     # [TRANS trans("crossfade", 1000)]
+     play sound sfx_0063
++    $ ps2_wait_se0()
+     # [BGM      bgm      play=+22]
+     $ play_bgm("t21", fadein=1.0)
+     # ハルナ：花火だ。  [voice 1816]
+diff --git a/RENPY_GAME/game/chapters/17/script-ch17_1.rpy b/RENPY_GAME/game/chapters/17/script-ch17_1.rpy
+index 4add16a..8feea01 100644
+--- a/RENPY_GAME/game/chapters/17/script-ch17_1.rpy
++++ b/RENPY_GAME/game/chapters/17/script-ch17_1.rpy
+@@ -315,7 +315,9 @@ label ch17_1_scene_674:
+     th "I'll ask him to hide me until things cool down…{#ch17_s_016}"
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     x=224, y=0]
+     # [SPRITE   lay9     image=+929, level=160, dir=1A]
+     # コルベール：おや、サイトくん。
+@@ -600,7 +602,7 @@ label ch17_1_scene_675:
+     h "True. This is urgent. A map of the capital, here.{#ch17_h_003}"
+ 
+     # 味方Ａ：は。  [voice 4227]
+-    # voice id 4227 — нет аудиодорожки, строка voice пропущена
++    voice "ch17_soldier_002"
+     soldier "Yes.{#ch17_soldier_002}"
+ 
+     # [SPRITE   lay8     hide]
+diff --git a/RENPY_GAME/game/chapters/17/script-ch17_2.rpy b/RENPY_GAME/game/chapters/17/script-ch17_2.rpy
+index 0475c19..f8eeae1 100644
+--- a/RENPY_GAME/game/chapters/17/script-ch17_2.rpy
++++ b/RENPY_GAME/game/chapters/17/script-ch17_2.rpy
+@@ -370,6 +370,7 @@ label ch17_2_scene_690:
+     $ fade_fx("royal_room_night")
+     # [TRANS trans("crossfade", 1000)]
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # ルイズ：サイト……。
+     $ show_sprites(None)
+     voice "ch17_l_046"
+@@ -386,6 +387,7 @@ label ch17_2_scene_690:
+     l "I'm coming in.{#ch17_l_047}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     x=224, y=0]
+     # [SPRITE   lay1     image=+302, level=160, dir=1A]
+     # サイト：どうしたんだルイズ。
+@@ -585,6 +587,7 @@ label ch17_2_scene_694:
+     # [SPRITE   lay1     hide]
+     # [SPRITE   lay5     x=64, y=0]
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     play sound sfx_0056
+     # [SPRITE   lay5     image=+394, level=160, dir=1A]
+     # サイト：なんだよ、ちくしょう。  [voice 11766]
+@@ -682,6 +685,7 @@ label date_louise_ch17_3:
+ 
+     # [SE       se0      play=+57]
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # サイト：はーい。
+     # って、ルイズ、またお前かよ。  [voice 8882]
+     voice "ch17.3_s_001"
+diff --git a/RENPY_GAME/game/chapters/18/script-ch18_1.rpy b/RENPY_GAME/game/chapters/18/script-ch18_1.rpy
+index 8561751..e080426 100644
+--- a/RENPY_GAME/game/chapters/18/script-ch18_1.rpy
++++ b/RENPY_GAME/game/chapters/18/script-ch18_1.rpy
+@@ -162,6 +162,7 @@ label ch18_1_scene_696:
+     l "If you're my familiar, you should at least… Ah, what's that!?{#ch18_l_071}"
+ 
+     play sound sfx_0067
++    $ ps2_wait_se0()
+     play sound sfx_0066
+     # [EVENT_CG event    image=+148, level=80]
+     $ dissolve_fx("l_s_forest", type="cg")
+diff --git a/RENPY_GAME/game/chapters/18/script-ch18_2.rpy b/RENPY_GAME/game/chapters/18/script-ch18_2.rpy
+index e549829..71b398c 100644
+--- a/RENPY_GAME/game/chapters/18/script-ch18_2.rpy
++++ b/RENPY_GAME/game/chapters/18/script-ch18_2.rpy
+@@ -770,6 +770,7 @@ label ch18_2_scene_708:
+     t "Waste of time."
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # [SPRITE   lay6     image=+680, level=160, dir=1A]
+     # キュルケ：待ってルイズ。
+     $ show_sprites(("t 1", "k 1 angry"))
+@@ -1069,6 +1070,7 @@ label ch18_2_scene_712:
+     play sound sfx_0062
+     # [VIBRATE vibrate(1)]
+     $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     # [SPRITE   lay2     image=+528, level=155, dir=2A]
+     # シエスタ：あっ？
+     $ show_sprites(("si 4 sad", "t 4 angry"))
+diff --git a/RENPY_GAME/game/chapters/18/script-ch18_3.rpy b/RENPY_GAME/game/chapters/18/script-ch18_3.rpy
+index 6cee022..15830ce 100644
+--- a/RENPY_GAME/game/chapters/18/script-ch18_3.rpy
++++ b/RENPY_GAME/game/chapters/18/script-ch18_3.rpy
+@@ -282,6 +282,7 @@ label ch18_3_scene_722:
+     play sound sfx_0075
+     # [VIBRATE vibrate(1)]
+     $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     # ルイズ：もう、バカサイト！  [voice 6388]
+     voice "ch18_l_127"
+     l "Honestly, you stupid Saito!{#ch18_l_127}"
+@@ -301,6 +302,7 @@ label ch18_3_scene_722:
+ 
+     # [SPRITE   lay14    hide]
+     play sound sfx_0065
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     image=+471, level=160, dir=3B]
+     # サイト：行くぞ！
+     $ show_sprites(("s 8 angry",))
+diff --git a/RENPY_GAME/game/chapters/18/script-ch18_4.rpy b/RENPY_GAME/game/chapters/18/script-ch18_4.rpy
+index 13a9b7c..2a4f5c4 100644
+--- a/RENPY_GAME/game/chapters/18/script-ch18_4.rpy
++++ b/RENPY_GAME/game/chapters/18/script-ch18_4.rpy
+@@ -148,6 +148,7 @@ label ch18_4_scene_727:
+     s "You stupid idiot!{#ch18_s_193}"
+ 
+     play sound sfx_0071
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     image=+306, level=160, dir=1A]
+     # ルイズ：なんで殴るの……？
+     $ show_sprites(("l 1 angry", "s 4 angry"))
+@@ -328,6 +329,7 @@ label ch18_4_scene_728:
+     play sound sfx_0075
+     # [VIBRATE vibrate(1)]
+     $ shake_fx(duration=0.8, new_music="t17")
++    $ ps2_wait_se0()
+     # [BGM      bgm      play=+18]
+ 
+     # [SPRITE   lay1     image=+306, level=160, dir=1A]
+@@ -698,6 +700,7 @@ label ch18_4_scene_733:
+     # [BGM      bgm      play=+30]
+ 
+     play sound sfx_0068
++    $ ps2_wait_se0()
+     # [BG       stage    vibrate=7]
+     # [EVENT_CG event    vibrate=7]
+     # [SPRITE   lay5     vibrate=7]
+@@ -1272,7 +1275,7 @@ label date_louise_ch18_4:
+     # [BGM bgm play=+20]
+ 
+     # [SE se1 play=+42, loop]
+-    play sound sfx_0042
++    $ ps2_ambience(audio.sfx_0042)
+     # [SPRITE lay5 image=+401]
+     # サイト：うーん、夜の森ってのは結構不気味だな。  [voice 8908]
+     $ show_sprites(("s 2",))
+@@ -1285,6 +1288,7 @@ label date_louise_ch18_4:
+     stop music fadeout 1.0
+     pause(1.0)
+     play sound sfx_0075
++    $ ps2_wait_se0()
+     $ play_bgm("t17", fadein=1.0)
+     # [SPRITE lay5 image=+405]
+     # サイト：まさか……。レコン・キスタの兵士？  [voice 8910]
+@@ -1362,7 +1366,7 @@ label date_louise_ch18_4:
+             # ==== SCENE 1200 ====
+             # [BGM play=+12] / [SE se1 play=+42] / [BG +87]
+ 
+-            play sound sfx_0042
++            $ ps2_ambience(audio.sfx_0042)
+             $ fade_fx("forest_night")
+             # [SPRITE lay5 image=+440]
+             # サイト：頭でも冷やしに来たのか？  [voice 8917]
+@@ -1388,7 +1392,7 @@ label date_louise_ch18_4:
+         "Did you come to scout the warship?{#ch18_4_c_1199_2}":
+             # ==== SCENE 1201 ====
+ 
+-            play sound sfx_0042
++            $ ps2_ambience(audio.sfx_0042)
+             $ fade_fx("forest_night")
+             # [SPRITE lay5 image=+407]
+             # サイト：軍艦を偵察に来たのか？  [voice 8919]
+@@ -1409,7 +1413,7 @@ label date_louise_ch18_4:
+         "Were you thinking of running away?{#ch18_4_c_1199_3}":
+             # ==== SCENE 1202 ====
+ 
+-            play sound sfx_0042
++            $ ps2_ambience(audio.sfx_0042)
+             $ fade_fx("forest_night")
+             # [SPRITE lay5 image=+440]
+             # サイト：逃げ出すつもりだったとか？  [voice 8920]
+@@ -1432,7 +1436,7 @@ label date_louise_ch18_4:
+ 
+     # ==== SCENE 1203 (общая ветка) ====
+ 
+-    play sound sfx_0042
++    $ ps2_ambience(audio.sfx_0042)
+     $ fade_fx("forest_night")
+     # [SPRITE lay1 image=+302] / [SPRITE lay5 image=+407]
+     # サイト：……。  [voice 8922]
+@@ -1580,7 +1584,7 @@ label date_louise_ch18_4:
+     s "Yeah…{#ch18_s_277}"
+ 
+     # [SE se1 stop=1]
+-    stop sound
++    stop se1
+     # [BGM bgm stop=1000]
+     stop music fadeout 1.0
+     # [SPRITE lay1 hide] / [SPRITE lay5 hide] / [BG hide]
+diff --git a/RENPY_GAME/game/chapters/19/script-ch19_1.rpy b/RENPY_GAME/game/chapters/19/script-ch19_1.rpy
+index c6de064..41b8072 100644
+--- a/RENPY_GAME/game/chapters/19/script-ch19_1.rpy
++++ b/RENPY_GAME/game/chapters/19/script-ch19_1.rpy
+@@ -655,6 +655,7 @@ label ch19_1_scene_748:
+ 
+     # [SPRITE   lay5     image=+471, level=153, dir=3B]
+     play sound sfx_0065
++    $ ps2_wait_se0()
+     # サイト：くそっ。
+     $ show_sprites(("l 1 sad", "s 8 angry"))
+     voice "ch19_s_276"
+diff --git a/RENPY_GAME/game/chapters/19/script-ch19_3.rpy b/RENPY_GAME/game/chapters/19/script-ch19_3.rpy
+index 06fe79b..dc920f5 100644
+--- a/RENPY_GAME/game/chapters/19/script-ch19_3.rpy
++++ b/RENPY_GAME/game/chapters/19/script-ch19_3.rpy
+@@ -827,6 +827,7 @@ label ch19_3_scene_768:
+     l "Saito, you idiot!{#ch19_l_278}"
+ 
+     play sound sfx_0062
++    $ ps2_wait_se0()
+     play sound sfx_0061
+     # [BG       stage    vibrate=14]
+     # [EVENT_CG event    vibrate=14]
+diff --git a/RENPY_GAME/game/chapters/2/script-ch2_4.rpy b/RENPY_GAME/game/chapters/2/script-ch2_4.rpy
+index e44fcc1..7c0aef6 100644
+--- a/RENPY_GAME/game/chapters/2/script-ch2_4.rpy
++++ b/RENPY_GAME/game/chapters/2/script-ch2_4.rpy
+@@ -381,7 +381,8 @@ label ch2_4_dinner:
+     voice "ch2.4_l_024"
+     l "That's…"
+ 
+-    play sound open_door
++    play sound sfx_0057
++    $ ps2_wait_se0()
+     $ show_sprites("si 1")
+     voice "ch2.4_si_008"
+     si "I brought your dinner. The soup is a little lukewarm, though…"
+@@ -621,10 +622,12 @@ label ch2_4_after:
+     l "Honestly, I don't care anymore!"
+ 
+     # Луиза убегает: дверь (SE +57 → open_door, +58 → close_door) + тряска
+-    play sound open_door
++    play sound sfx_0057
++    $ ps2_wait_se0()
+     $ show_sprites(None)
+-    play sound close_door
++    play sound sfx_0058
+     $ shake_fx(duration=0.4)
++    $ ps2_wait_se0()
+ 
+     $ fade_fx("black", stop_music=True)
+     jump ch2_5
+diff --git a/RENPY_GAME/game/chapters/2/script-ch2_4b.rpy b/RENPY_GAME/game/chapters/2/script-ch2_4b.rpy
+index 846c2da..051b367 100644
+--- a/RENPY_GAME/game/chapters/2/script-ch2_4b.rpy
++++ b/RENPY_GAME/game/chapters/2/script-ch2_4b.rpy
+@@ -185,6 +185,7 @@ label kitchen_ch2_4:
+     # ==== SCENE 1261 ====
+     $ fade_fx("kitchen_evening", new_music="t6", sprites=("s 2",))
+ 
++    $ ps2_ambience(audio.sfx_0044)
+     voice "ch2.5_s_022"
+     s "Looks like there's nothing particularly wrong here…"
+ 
+@@ -385,5 +386,6 @@ label kitchen_ch2_4:
+     voice "ch2.5_s_048"
+     s "Thank you."
+ 
++    stop se1
+     $ ch2_4_visited.add("kitchen")
+     return
+diff --git a/RENPY_GAME/game/chapters/2/script-ch2_5.rpy b/RENPY_GAME/game/chapters/2/script-ch2_5.rpy
+index d24a91a..37a54e3 100644
+--- a/RENPY_GAME/game/chapters/2/script-ch2_5.rpy
++++ b/RENPY_GAME/game/chapters/2/script-ch2_5.rpy
+@@ -44,8 +44,9 @@ label ch2_5:
+     voice "ch2.5_s_179"
+     s "Ah, Siesta…"
+ 
+-    play sound open_door
+-    play sound close_door
++    play sound sfx_0057
++    $ ps2_wait_se0()
++    play sound sfx_0056
+     $ show_sprites(("s 3 sad",))
+     voice "ch2.5_s_180"
+     s "Well then, maybe I should go look for Louise too… Siesta told me to stay, but somehow I feel like this is my fault too…"
+@@ -416,8 +417,9 @@ label ch2_5_after:
+     voice "ch2.5_s_194"
+     s "I'll be right back, so don't worry. Now get some rest."
+ 
+-    play sound open_door
+-    play sound close_door
++    play sound sfx_0057
++    $ ps2_wait_se0()
++    play sound sfx_0056
+ 
+     voice "ch2.5_ha_046"
+     ha "…Sigh. Why is Hiraga-kun so kind to everyone, anyway?"
+diff --git a/RENPY_GAME/game/chapters/2/script-ch2_7.rpy b/RENPY_GAME/game/chapters/2/script-ch2_7.rpy
+index 2fdeaf6..1c6b70c 100644
+--- a/RENPY_GAME/game/chapters/2/script-ch2_7.rpy
++++ b/RENPY_GAME/game/chapters/2/script-ch2_7.rpy
+@@ -266,6 +266,7 @@ label date_tabitha_ch2_7:
+     voice "ch2.7_s_039"
+     s "Roger, roger."
+     $ fade_fx("town", sprites=("t 1", "s 1"))
++    $ ps2_ambience(audio.sfx_0037)
+     voice "ch2.7_s_040"
+     s "Phew, as lively as ever. So, which way is the bookstore?"
+     voice "ch2.7_t_008"
+@@ -273,6 +274,7 @@ label date_tabitha_ch2_7:
+     voice "ch2.7_s_041"
+     s "Okay. Let's go."
+     $ fade_fx("cafe_entrance", sprites=("t 1", "s 1"))
++    $ ps2_ambience(audio.sfx_0037)
+     voice "ch2.7_t_009"
+     t "…Just around this corner."
+     voice "ch2.7_s_042"
+diff --git a/RENPY_GAME/game/chapters/2/script-ch2_8.rpy b/RENPY_GAME/game/chapters/2/script-ch2_8.rpy
+index b3da247..6ffcee8 100644
+--- a/RENPY_GAME/game/chapters/2/script-ch2_8.rpy
++++ b/RENPY_GAME/game/chapters/2/script-ch2_8.rpy
+@@ -35,6 +35,7 @@ label ch2_8_tabitha_1047:
+ label ch2_8_tabitha_1048:
+     # ==== SCENE 1048 ====
+     $ fade_fx("town_evening", new_music="t8", sprites=("t 1", "s 1"))
++    $ ps2_ambience(audio.sfx_0037)
+     voice "ch2.8_s_006"
+     s "So? Feeling better?"
+     $ show_sprites(("t 1 happy", "s 1"))
+@@ -60,6 +61,7 @@ label ch2_8_tabitha_1048:
+     $ show_sprites(("t 1", "s 1"))
+     voice "ch2.8_t_006"
+     t "…Yeah."
++    stop se1
+     stop music fadeout 1.0
+     pause(1.0)
+     return
+@@ -209,8 +211,10 @@ label ch2_8_kirche_1053:
+     voice "ch2.8_s_033"
+     s "Wow, she really left me. She must have wanted to swim that badly."
+     $ flash_fx("k_swim", type="cg", new_music="t13", restart_music=True)
++    $ ps2_ambience("audio/sfx/sfx_0045.ogg")
+     voice "ch2.8_k_020"
+     k "Here I go-o!!"
++    play sound "audio/sfx/sfx_0074.ogg"
+     voice "ch2.8_k_021"
+     k "Come on, Darling! Hurry up and get here!"
+     voice "ch2.8_s_034"
+@@ -235,6 +239,7 @@ label ch2_8_kirche_1053:
+     k "You're all red. I could just eat you up!"
+     voice "ch2.8_s_039"
+     s "Please don't eat me…"
++    stop se1
+     stop music fadeout 1.0
+     pause(1.0)
+     return
+diff --git a/RENPY_GAME/game/chapters/21/script-ch21_1.rpy b/RENPY_GAME/game/chapters/21/script-ch21_1.rpy
+index 0f35b18..ae79c97 100644
+--- a/RENPY_GAME/game/chapters/21/script-ch21_1.rpy
++++ b/RENPY_GAME/game/chapters/21/script-ch21_1.rpy
+@@ -854,6 +854,7 @@ label ch21_1_scene_776:
+     $ fade_fx("room_empty", stop_music=True)
+     # [TRANS trans("crossfade", 1000)]
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [BGM      bgm      play=+32]
+     $ play_bgm("t31", fadein=1.0)
+     # [SPRITE   lay1     image=+302, level=160, dir=1A]
+diff --git a/RENPY_GAME/game/chapters/21/script-ch21_2.rpy b/RENPY_GAME/game/chapters/21/script-ch21_2.rpy
+index 6f5f52e..1216afb 100644
+--- a/RENPY_GAME/game/chapters/21/script-ch21_2.rpy
++++ b/RENPY_GAME/game/chapters/21/script-ch21_2.rpy
+@@ -565,6 +565,7 @@ label ch21_2_scene_786:
+     l "Siesta. I'm back.{#ch21_l_048}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     hide]
+     # [BG       stage    hide]
+     # [BG       stage    image=+10, level=200]
+diff --git a/RENPY_GAME/game/chapters/21/script-ch21_3.rpy b/RENPY_GAME/game/chapters/21/script-ch21_3.rpy
+index d260bf8..d17baa4 100644
+--- a/RENPY_GAME/game/chapters/21/script-ch21_3.rpy
++++ b/RENPY_GAME/game/chapters/21/script-ch21_3.rpy
+@@ -470,6 +470,7 @@ label ch21_3_scene_800:
+     stop music fadeout 1.0
+     pause(1.0)
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay2     hide]
+     # [SPRITE   lay5     hide]
+     # [SPRITE   lay1     image=+306, level=160, dir=1A]
+diff --git a/RENPY_GAME/game/chapters/21/script-ch21_4.rpy b/RENPY_GAME/game/chapters/21/script-ch21_4.rpy
+index cb69f79..aeb2fc7 100644
+--- a/RENPY_GAME/game/chapters/21/script-ch21_4.rpy
++++ b/RENPY_GAME/game/chapters/21/script-ch21_4.rpy
+@@ -17,6 +17,7 @@ label ch21_4_scene_1493:
+     th "I wonder what Tabitha's planning to cook…{#ch21_s_168}"
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # タバサ：誰？  [voice 15471]
+     voice "ch21_t_052"
+     t "Who is it?{#ch21_t_052}"
+@@ -606,6 +607,7 @@ label ch21_4_scene_1503:
+     # [BGM      bgm      play=+6]
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     image=+302, level=160, dir=1A]
+     # ルイズ：むぅ。  [voice 5001]
+     $ show_sprites(("l 1",))
+diff --git a/RENPY_GAME/game/chapters/22/script-ch22.rpy b/RENPY_GAME/game/chapters/22/script-ch22.rpy
+index f415b6a..57072d1 100644
+--- a/RENPY_GAME/game/chapters/22/script-ch22.rpy
++++ b/RENPY_GAME/game/chapters/22/script-ch22.rpy
+@@ -398,6 +398,7 @@ label ch22_1_scene_811:
+     stop music fadeout 1.0
+     pause(1.0)
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [BGM      bgm      play=+30]
+     $ play_bgm("t29", fadein=1.0)
+     # [SPRITE   lay1     hide]
+@@ -491,7 +492,7 @@ label ch22_1_scene_812:
+     # [TRANS trans("crossfade", 1000)]
+     # [BGM      bgm      play=+19]
+ 
+-    play sound sfx_0039
++    $ ps2_ambience(audio.sfx_0039)
+     # [SPRITE   lay2     image=+489, level=160, dir=1A]
+     # シエスタ：なんだか、おおごとになってしまいましたね。  [voice 14888]
+     $ show_sprites(("si 1",))
+@@ -585,7 +586,7 @@ label ch22_1_scene_812:
+     voice "ch22_s_023"
+     s "What's that supposed to mean?{#ch22_s_023}"
+ 
+-    stop sound
++    stop se1
+     # [LAYER    lay0     hide]
+     # [SPRITE   lay5     hide]
+     # [BG       stage    hide]
+diff --git a/RENPY_GAME/game/chapters/22/script-ch22_2.rpy b/RENPY_GAME/game/chapters/22/script-ch22_2.rpy
+index 18134ef..59f6bb2 100644
+--- a/RENPY_GAME/game/chapters/22/script-ch22_2.rpy
++++ b/RENPY_GAME/game/chapters/22/script-ch22_2.rpy
+@@ -96,6 +96,7 @@ label ch22_2_scene_817:
+     l "Hi-yah! Ta-yah! Toooh!{#ch22_l_022}"
+ 
+     play sound sfx_0085
++    $ ps2_wait_se0()
+     play sound sfx_0088
+     # [BG       stage    vibrate=14]
+     # [EVENT_CG event    vibrate=14]
+@@ -109,6 +110,7 @@ label ch22_2_scene_817:
+     # [SPRITE   lay6     vibrate=14]
+     # [VIBRATE vibrate(2)]
+     $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     # [BG       stage    reset]
+     # [EVENT_CG event    hide, reset]
+     # [SPRITE   lay10    hide, reset]
+@@ -419,6 +421,7 @@ label ch22_2_scene_817:
+     th "…Is that really a vegetable? Or something that shouldn't exist in this world…{#ch22_s_067}"
+ 
+     play sound sfx_0064
++    $ ps2_wait_se0()
+     # [SPRITE   lay7     image=+955, level=160, dir=1A]
+     # ハルナ：ひゃあっ！！
+     $ show_sprites(("ha 1 angry",))
+diff --git a/RENPY_GAME/game/chapters/22/script-ch22_4.rpy b/RENPY_GAME/game/chapters/22/script-ch22_4.rpy
+index 629d148..4af9ef5 100644
+--- a/RENPY_GAME/game/chapters/22/script-ch22_4.rpy
++++ b/RENPY_GAME/game/chapters/22/script-ch22_4.rpy
+@@ -171,6 +171,7 @@ label ch22_4_scene_839:
+     # [SPRITE   lay6     x=224, y=0]
+     # [LAYER    lay0     image=+588, level=160, dir=1A]
+     play sound sfx_0072
++    $ ps2_wait_se0()
+     # タバサ：秘密。  [voice 15642]
+     $ show_sprites(("t 1", "k 1 happy"))
+     voice "ch22_t_010"
+diff --git a/RENPY_GAME/game/chapters/23/script-ch23.rpy b/RENPY_GAME/game/chapters/23/script-ch23.rpy
+index 8365d0d..c3c2859 100644
+--- a/RENPY_GAME/game/chapters/23/script-ch23.rpy
++++ b/RENPY_GAME/game/chapters/23/script-ch23.rpy
+@@ -225,6 +225,7 @@ label ch23_1_scene_853:
+     s "…Damn it!!{#ch23_s_014}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     hide]
+     # [SPRITE   lay1     image=+306, level=160, dir=1A]
+     # ルイズ：ちょっとぉ！！
+@@ -694,7 +695,9 @@ label ch23_1_scene_866:
+     $ fade_fx("yard")
+     # [TRANS trans("crossfade", 1000)]
+     play sound sfx_0067
++    $ ps2_wait_se0()
+     play sound sfx_0066
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     image=+394, level=160, dir=1A]
+     # サイト：この声は、シルフィード！？  [voice 12305]
+     $ show_sprites(("s 1 angry",))
+@@ -709,6 +712,7 @@ label ch23_1_scene_866:
+     si "That's Miss Tabitha's…{#ch23_si_035}"
+ 
+     play sound sfx_0066
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     hide]
+     # [SPRITE   lay2     hide]
+     # [SPRITE   lay1     image=+335, level=160, dir=2A]
+@@ -733,6 +737,7 @@ label ch23_1_scene_867:
+     # [BGM      bgm      play=+28]
+ 
+     play sound sfx_0067
++    $ ps2_wait_se0()
+     # [LAYER    lay0     image=+588, level=160, dir=1A]
+     # タバサ：乗って。  [voice 15646]
+     $ show_sprites(("t 1",))
+@@ -875,6 +880,7 @@ label ch23_1_scene_867:
+     t "Tristain. Hurry.{#ch23_t_003}"
+ 
+     play sound sfx_0066
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     hide]
+     # [LAYER    lay0     hide]
+     # [BG       stage    hide]
+@@ -882,6 +888,7 @@ label ch23_1_scene_867:
+     $ dissolve_fx("l_s_sylphid_2", type="cg")
+     # [TRANS trans("crossfade", 1000)]
+     play sound sfx_0067
++    $ ps2_wait_se0()
+     # サイト：（俺達を乗せたシルフィードが、
+     $ show_sprites(None)
+     th "Sylphid, carrying us, flapped her wings wider.{#ch23_s_054}"
+diff --git a/RENPY_GAME/game/chapters/23/script-ch23_2.rpy b/RENPY_GAME/game/chapters/23/script-ch23_2.rpy
+index 987bbf0..80d9576 100644
+--- a/RENPY_GAME/game/chapters/23/script-ch23_2.rpy
++++ b/RENPY_GAME/game/chapters/23/script-ch23_2.rpy
+@@ -341,6 +341,7 @@ label ch23_2_scene_872:
+ label ch23_2_scene_873:
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [BG       stage    image=+35, level=200]
+     $ fade_fx("royal_reception_room", new_music="t20")
+     # [TRANS trans("crossfade", 1000)]
+diff --git a/RENPY_GAME/game/chapters/25/script-ch25.rpy b/RENPY_GAME/game/chapters/25/script-ch25.rpy
+index f8ec210..c140efd 100644
+--- a/RENPY_GAME/game/chapters/25/script-ch25.rpy
++++ b/RENPY_GAME/game/chapters/25/script-ch25.rpy
+@@ -166,6 +166,7 @@ label ch25_1_scene_903:
+     th "Whatever you say, they're all just frustrated about having no clues…{#ch25_s_012}"
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     hide]
+     # [SPRITE   lay2     hide]
+     # [SPRITE   lay5     image=+429, level=160, dir=2A]
+@@ -504,6 +505,7 @@ label ch25_1_scene_907:
+     s "Ah, Tabitha…{#ch25_s_032}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     play sound sfx_0056
+     # サイト：出てっちゃったよ……。  [voice 12414]
+     voice "ch25_s_033"
+diff --git a/RENPY_GAME/game/chapters/25/script-ch25_2.rpy b/RENPY_GAME/game/chapters/25/script-ch25_2.rpy
+index 4ca4fcc..b20c826 100644
+--- a/RENPY_GAME/game/chapters/25/script-ch25_2.rpy
++++ b/RENPY_GAME/game/chapters/25/script-ch25_2.rpy
+@@ -443,7 +443,7 @@ label ch25_2_scene_927:
+     # [TRANS trans("crossfade", 1000)]
+     # [BGM      bgm      play=+4]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [SPRITE   lay1     image=+308, level=160, dir=1A]
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # キュルケ：むふふ。
+@@ -547,7 +547,7 @@ label ch25_2_scene_927:
+     voice "ch25_l_035"
+     l "Looks like the tailing is over, too.{#ch25_l_035}"
+ 
+-    stop sound
++    stop se1
+     # [SPRITE   lay1     hide]
+     # [SPRITE   lay6     hide]
+     # [BG       stage    hide]
+diff --git a/RENPY_GAME/game/chapters/25/script-ch25_4.rpy b/RENPY_GAME/game/chapters/25/script-ch25_4.rpy
+index 6c699fc..865bdd0 100644
+--- a/RENPY_GAME/game/chapters/25/script-ch25_4.rpy
++++ b/RENPY_GAME/game/chapters/25/script-ch25_4.rpy
+@@ -238,7 +238,7 @@ label ch25_4_scene_1518:
+     # [TRANS trans("crossfade", 1000)]
+     # [BGM      bgm      play=+9]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [LAYER    lay0     image=+599, level=160, dir=1B]
+     # [SPRITE   lay5     image=+390, level=160, dir=1A]
+     # サイト：へぇー、市場はやっぱり活気が違うなぁ。
+@@ -306,7 +306,7 @@ label ch25_4_scene_1519:
+     # [LAYER    lay0     image=+601, level=160, dir=1B]
+     # [BGM      bgm      play=+9]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+38, level=200]
+     $ fade_fx("town")
+     # [SPRITE   lay5     image=+396, level=160, dir=1A]
+@@ -342,7 +342,7 @@ label ch25_4_scene_1520:
+     # [LAYER    lay0     image=+601, level=160, dir=1B]
+     # [BGM      bgm      play=+9]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+38, level=200]
+     $ fade_fx("town")
+     # [SPRITE   lay5     image=+390, level=160, dir=1A]
+@@ -370,7 +370,7 @@ label ch25_4_scene_1521:
+     # [LAYER    lay0     image=+601, level=160, dir=1B]
+     # [BGM      bgm      play=+9]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+38, level=200]
+     $ fade_fx("town")
+     # [SPRITE   lay5     image=+390, level=160, dir=1A]
+@@ -406,7 +406,7 @@ label ch25_4_scene_1522:
+     # [LAYER    lay0     image=+605, level=160, dir=1B]
+     # [BGM      bgm      play=+9]
+ 
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BG       stage    image=+38, level=200]
+     $ fade_fx("town")
+     # [SPRITE   lay5     image=+390, level=160, dir=1A]
+@@ -441,7 +441,7 @@ label ch25_4_scene_1522:
+     voice "ch25_t_102"
+     t "???{#ch25_t_102}"
+ 
+-    stop sound
++    stop se1
+     # [BGM      bgm      stop=1000]
+     stop music fadeout 1.0
+     # [SPRITE   lay5     hide]
+diff --git a/RENPY_GAME/game/chapters/26/script-ch26.rpy b/RENPY_GAME/game/chapters/26/script-ch26.rpy
+index 097450a..329aa30 100644
+--- a/RENPY_GAME/game/chapters/26/script-ch26.rpy
++++ b/RENPY_GAME/game/chapters/26/script-ch26.rpy
+@@ -462,11 +462,13 @@ label ch26_1_scene_939:
+     s "Hmm, what should we do…{#ch26_s_031}"
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # シエスタ：サイトさんっ！  [voice 15054]
+     voice "ch26_si_007"
+     si "Saito-san!{#ch26_si_007}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     x=224, y=0]
+     # [SPRITE   lay2     image=+504, level=160, dir=1B]
+     # サイト：シエスタどうしたんだ？  [voice 12544]
+@@ -640,6 +642,7 @@ label ch26_1_scene_939:
+     # [SPRITE   lay6     hide, reset]
+     # [LAYER    lay0     hide, reset]
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay2     hide]
+     # [SPRITE   lay5     hide]
+     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
+diff --git a/RENPY_GAME/game/chapters/26/script-ch26_4.rpy b/RENPY_GAME/game/chapters/26/script-ch26_4.rpy
+index e249125..5555944 100644
+--- a/RENPY_GAME/game/chapters/26/script-ch26_4.rpy
++++ b/RENPY_GAME/game/chapters/26/script-ch26_4.rpy
+@@ -297,6 +297,7 @@ label ch26_4_scene_966:
+     # [SPRITE   lay3     hide]
+     # [SPRITE   lay5     x=64, y=0]
+     play sound sfx_0056
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     image=+396, level=160, dir=1A]
+     # サイト：……。  [voice 12668]
+     $ show_sprites(("s 1 sad",))
+@@ -504,11 +505,13 @@ label ch26_4_scene_966:
+     # [BG       stage    hide]
+     # [EVENT_CG event    hide]
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # [BG       stage    image=+43, level=200]
+     $ fade_fx("room_bed_night")
+     # [TRANS trans("crossfade", 1000)]
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     play sound sfx_0056
++    $ ps2_wait_se0()
+     # キュルケ：入るわよ？
+     $ show_sprites(("k 1",))
+     voice "ch26_k_032"
+diff --git a/RENPY_GAME/game/chapters/26/script-ch26_4b.rpy b/RENPY_GAME/game/chapters/26/script-ch26_4b.rpy
+index e62243c..1005be8 100644
+--- a/RENPY_GAME/game/chapters/26/script-ch26_4b.rpy
++++ b/RENPY_GAME/game/chapters/26/script-ch26_4b.rpy
+@@ -99,6 +99,7 @@ label ch26_4b_scene_967:
+     k "Ahaha, don't be so mad.{#ch26_4b_k_011}"
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # キュルケ：あら、誰か来たみたい。
+     voice "ch26_4b_k_012"
+     k "Oh, someone's here. Come in~{#ch26_4b_k_012}"
+@@ -114,6 +115,7 @@ label ch26_4b_scene_967:
+     # [BGM      bgm      play=+9]
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay5     image=+390, level=160, dir=1A]
+     # サイト：あっ、タバサ！？
+     $ show_sprites(("s 1",))
+diff --git a/RENPY_GAME/game/chapters/27/script-ch27.rpy b/RENPY_GAME/game/chapters/27/script-ch27.rpy
+index 667df46..fb205e7 100644
+--- a/RENPY_GAME/game/chapters/27/script-ch27.rpy
++++ b/RENPY_GAME/game/chapters/27/script-ch27.rpy
+@@ -95,7 +95,9 @@ label ch27_1_scene_972:
+     # [BGM      bgm      play=+28]
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay6     image=+676, level=160, dir=1A]
+     # キュルケ：おはよう……。
+     $ show_sprites(("k 1",))
+@@ -195,6 +197,7 @@ label ch27_1_scene_972:
+     t "…{#ch27_t_002}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     hide]
+     # [LAYER    lay0     hide]
+     # [SPRITE   lay4     image=+559, level=160, dir=1A]
+diff --git a/RENPY_GAME/game/chapters/28/script-ch28.rpy b/RENPY_GAME/game/chapters/28/script-ch28.rpy
+index 083fad5..e68c07c 100644
+--- a/RENPY_GAME/game/chapters/28/script-ch28.rpy
++++ b/RENPY_GAME/game/chapters/28/script-ch28.rpy
+@@ -197,6 +197,7 @@ label ch28_1_scene_999:
+     s "Honestly… I wonder what everyone's so worried about.{#ch28_s_013}"
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # サイト：えーっと、サイトだけど……。  [voice 8031]
+     voice "ch28_s_014"
+     s "Um—this is Saito…{#ch28_s_014}"
+@@ -435,6 +436,7 @@ label ch28_1_scene_1003:
+     s "Well then—{#ch28_s_034}"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [BGM      bgm      stop=1000]
+     stop music fadeout 1.0
+     play sound sfx_0056
+@@ -448,6 +450,7 @@ label ch28_1_scene_1003:
+     # [BGM      bgm      play=+20]
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     play sound sfx_0056
+     # キュルケ：どうだった、ダーリン？  [voice 2661]
+     $ show_sprites(("k 4",))
+@@ -554,6 +557,7 @@ label ch28_1_scene_1003:
+     s "Huh? The kitchen light's still on. It's not time for prep yet…{#ch28_s_042}"
+ 
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     # タバサ：あっ。  [voice 15195]
+     voice "ch28_t_016"
+     t "Ah."
+diff --git a/RENPY_GAME/game/chapters/3/script-ch3_2.rpy b/RENPY_GAME/game/chapters/3/script-ch3_2.rpy
+index 1889f3f..076beca 100644
+--- a/RENPY_GAME/game/chapters/3/script-ch3_2.rpy
++++ b/RENPY_GAME/game/chapters/3/script-ch3_2.rpy
+@@ -218,6 +218,7 @@ label ch3_151:
+     l "And you, Haruna! You're a patient, so you'd better stay put and rest, okay!?"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # Луиза уходит: [SPRITE lay1/lay5 hide] + [SE se0 play=+57]
+     # (waitSEStop не портируется — нереализуемый вызов)
+     play sound open_door
+diff --git a/RENPY_GAME/game/chapters/3/script-ch3_5.rpy b/RENPY_GAME/game/chapters/3/script-ch3_5.rpy
+index 785d8c8..b30bf38 100644
+--- a/RENPY_GAME/game/chapters/3/script-ch3_5.rpy
++++ b/RENPY_GAME/game/chapters/3/script-ch3_5.rpy
+@@ -137,6 +137,7 @@ label ch3_5_173:
+     $ dissolve_fx("louise_room", duration=1.0, new_music="t20")
+ 
+     play sound sfx_0059
++    $ ps2_wait_se0()
+     # [SE se0 play=+59/+55] — не портируется (см. отчёт)
+     th "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down."
+ 
+@@ -338,6 +339,7 @@ label ch3_5_177:
+     l "Oh, I intend to."
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # спрайт сайто меняется на s 3 sad (один в кадре)
+     $ shake_fx(duration=1.0)
+     $ show_sprites("s 3 sad")
+@@ -513,6 +515,8 @@ label ch3_5_1322:
+     # ==== SCENE 1322 ====
+     # [BG stage=+10] louise_room, crossfade, [BGM play=+11] → t10
+     $ dissolve_fx("louise_room", duration=1.0, new_music="t10")
++    play sound sfx_0057
++    $ ps2_wait_se0()
+     $ show_sprites("ha 3 happy")
+ 
+     voice "ch3.5_ha_002"
+@@ -520,6 +524,7 @@ label ch3_5_1322:
+ 
+     $ update_sympathy(20, char_key="haruna")
+ 
++    play sound sfx_0056
+     $ show_sprites(("ha 3 shy", "s 1"))
+ 
+     voice "ch3.5_s_028"
+@@ -983,8 +988,8 @@ label ch3_5_1336:
+ label ch3_5_1337:
+     # ==== SCENE 1337 ====
+     # [BG stage=+32] kitchen, crossfade, [BGM play=+19] → t18
+-    play sound sfx_0044
+     $ dissolve_fx("kitchen", duration=1.0, new_music="t18")
++    $ ps2_ambience(audio.sfx_0044)
+ 
+     th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
+ 
+@@ -1150,6 +1155,7 @@ label ch3_5_1341:
+     voice "ch3.5_s_082"
+     s "Well, see you."
+ 
++    stop se1
+     stop music fadeout 1.0
+     $ show_sprites(None)
+ 
+diff --git a/RENPY_GAME/game/chapters/3/script-ch3_6.rpy b/RENPY_GAME/game/chapters/3/script-ch3_6.rpy
+index eb0b22c..269ade8 100644
+--- a/RENPY_GAME/game/chapters/3/script-ch3_6.rpy
++++ b/RENPY_GAME/game/chapters/3/script-ch3_6.rpy
+@@ -16,9 +16,12 @@
+ 
+ label ch3_6:
+     # ==== SCENE 183 ====
+-    # [BG image=+10] louise_room, [BGM play=+21] → t20; SE +57/+56 дверь — не портируется
++    # [BG image=+10] louise_room, [BGM play=+21] → t20; SE +57/+56
+     $ fade_fx("louise_room", new_music="t20")
+     # [lay5 +390]
++    play sound sfx_0057
++    $ ps2_wait_se0()
++    play sound sfx_0056
+     $ show_sprites("s 1")
+ 
+     voice "ch3.6_s_001"
+diff --git a/RENPY_GAME/game/chapters/3/script-ch3_7.rpy b/RENPY_GAME/game/chapters/3/script-ch3_7.rpy
+index 85d34a8..722354d 100644
+--- a/RENPY_GAME/game/chapters/3/script-ch3_7.rpy
++++ b/RENPY_GAME/game/chapters/3/script-ch3_7.rpy
+@@ -218,6 +218,7 @@ label ch3_7_196:
+     l "Hmph! Say all you want while you still can!"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [lay2 +493]
+     $ show_sprites("si 1 angry")
+ 
+@@ -225,6 +226,7 @@ label ch3_7_196:
+     si "Ah! Please wait, both of you—!"
+ 
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     th "Siesta too…{#ch3.7_th_196}"
+ 
+     stop sound
+diff --git a/RENPY_GAME/game/chapters/4/script-ch4_1.rpy b/RENPY_GAME/game/chapters/4/script-ch4_1.rpy
+index 88b1d9d..fc5bfb2 100644
+--- a/RENPY_GAME/game/chapters/4/script-ch4_1.rpy
++++ b/RENPY_GAME/game/chapters/4/script-ch4_1.rpy
+@@ -665,6 +665,7 @@ label ch4_1_224:
+     c "Y-yes."
+ 
+     play sound sfx_0056
++    $ ps2_wait_se0()
+     # [lay9 hide][lay10 x=64 — сдвиг][SE se0 play=+56 — SE не портируется]
+     $ show_sprites(("o 1",))
+ 
+diff --git a/RENPY_GAME/game/chapters/4/script-ch4_2.rpy b/RENPY_GAME/game/chapters/4/script-ch4_2.rpy
+index f1e1e7b..7c02136 100644
+--- a/RENPY_GAME/game/chapters/4/script-ch4_2.rpy
++++ b/RENPY_GAME/game/chapters/4/script-ch4_2.rpy
+@@ -321,6 +321,7 @@ label ch4_2_leave:
+ label date_louise_ch4_2:
+     # ==== SCENES 1342–1346 (дата с Луизой, «ルイズの部屋») ====
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [BG +10 (louise_room)][TRANS][BGM play=+6 → t5][SE se0 +57 — SE не портируется]
+     # [waitSEStop — не портируется][lay5 +396 (s 1 sad)]
+     $ fade_fx("louise_room", new_music="t5", sprites=("s 1 sad",))
+diff --git a/RENPY_GAME/game/chapters/4/script-ch4_2b.rpy b/RENPY_GAME/game/chapters/4/script-ch4_2b.rpy
+index 755fbbb..215bdd5 100644
+--- a/RENPY_GAME/game/chapters/4/script-ch4_2b.rpy
++++ b/RENPY_GAME/game/chapters/4/script-ch4_2b.rpy
+@@ -25,9 +25,8 @@
+ 
+ label date_siesta_ch4_2:
+     # ==== SCENE 1347 (кухня) ====
+-    play sound sfx_0044
+-    # [BG +32 (kitchen)][TRANS][BGM play=+7 → t6][SE se1 +44 — SE не портируется]
+     $ fade_fx("kitchen", new_music="t6")
++    $ ps2_ambience(audio.sfx_0044)
+ 
+     th "Siesta seemed awfully down. I wonder if she's all right…"
+     th "I mean, after everything she did for Haruna, being told to stay behind…"
+@@ -172,9 +171,10 @@ label ch4_2b_siesta_1350:
+ 
+ label ch4_2b_siesta_1351:
+     # ==== SCENE 1351 (общее схождение) ====
+-    play sound sfx_0044
++    $ ps2_ambience(audio.sfx_0044)
+     # [lay2 +528][lay5 +396][BGM +7][SE se1 +44] — состояние на конец ветки;
+     play sound sfx_0077
++    $ ps2_wait_se0()
+     # [lay2 +491 (si 1 happy)][SE se0 +77 — SE не портируется]
+     $ show_sprites(("si 1 happy", "s 1 sad"))
+ 
+@@ -205,7 +205,7 @@ label ch4_2b_siesta_1351:
+     voice "ch4.2_s_054"
+     s "Well, if you say so…"
+ 
+-    stop sound
++    stop se1
+     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay2 hide][lay5 hide][BG hide]
+     stop music fadeout 1.0
+     $ ch4_2_visited.add("kitchen")
+@@ -622,6 +622,7 @@ label ch4_2b_tabitha_1361:
+ label date_haruna_ch4_2:
+     # ==== SCENE 1362 (комната Луизы) ====
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [BGM play=+11 → t10][lay7 +964 (ha 2 happy) dir=1B]
+     $ fade_fx("louise_room", new_music="t10", sprites=("ha 2 happy",))
+ 
+diff --git a/RENPY_GAME/game/chapters/4/script-ch4_3.rpy b/RENPY_GAME/game/chapters/4/script-ch4_3.rpy
+index 277830b..389fc85 100644
+--- a/RENPY_GAME/game/chapters/4/script-ch4_3.rpy
++++ b/RENPY_GAME/game/chapters/4/script-ch4_3.rpy
+@@ -31,6 +31,7 @@
+ 
+ label ch4_3:
+     # ==== SCENE 236 ==== (RESET: [SE se1 +36][BG +88 (sky)][BGM +5 → t4])
++    $ ps2_ambience(audio.sfx_0036)
+     $ fade_fx("sky", new_music="t4", type="cg")
+ 
+     th "How long have I been jolted around in this carriage since leaving the academy?"
+@@ -266,7 +267,7 @@ label ch4_3:
+ 
+ label ch4_3_237:
+     # ==== SCENE 237 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
+-    play sound sfx_0036
++    $ ps2_ambience(audio.sfx_0036)
+     # уже t29][SE se1 +36 — SE не портируется][BG +123 (интерьер кареты)];
+     # далее [lay5 +442 (s 4 shy) dir=2B] перед репликой)
+     $ show_sprites(("l 1", "s 4 shy"))
+@@ -333,7 +334,7 @@ label ch4_3_237:
+ 
+ label ch4_3_238:
+     # ==== SCENE 238 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
+-    play sound sfx_0036
++    $ ps2_ambience(audio.sfx_0036)
+     # уже t29][SE se1 +36 — SE не портируется][BG +123];
+     # далее [lay5 +401 (s 2) dir=1B] перед репликой)
+     $ show_sprites(("l 1", "s 2"))
+@@ -368,7 +369,7 @@ label ch4_3_238:
+ 
+ label ch4_3_239:
+     # ==== SCENE 239 ==== (RESET: [lay1 +302 (l 1)][lay5 +407 (s 2 sad)][BGM +30 —
+-    play sound sfx_0036
++    $ ps2_ambience(audio.sfx_0036)
+     # уже t29][SE se1 +36 — SE не портируется][BG +123];
+     # далее [lay5 +440 (s 4 sad) dir=2B] перед репликой)
+     $ show_sprites(("l 1", "s 4 sad"))
+@@ -426,7 +427,7 @@ label ch4_3_240:
+     # возможность переутверждена веткой) — мысль Сайто, затем остановки.
+     th "Well, and that's how it went… In the end, the three of us — Louise, Haruna, and Siesta — set off for the royal palace."
+ 
+-    stop sound
++    stop se1
+     # [SE se1 stop ×2 — SE не портируются][BGM stop=1000][lay5 hide][BG hide]
+     stop music fadeout 1.0
+ 
+diff --git a/RENPY_GAME/game/chapters/4/script-ch4_4.rpy b/RENPY_GAME/game/chapters/4/script-ch4_4.rpy
+index a08ffe4..f15acc0 100644
+--- a/RENPY_GAME/game/chapters/4/script-ch4_4.rpy
++++ b/RENPY_GAME/game/chapters/4/script-ch4_4.rpy
+@@ -86,8 +86,7 @@ label ch4_4_247:
+     # [TRANS 500][BG +1149 (титульный размытый)][500][BG +1140 — титульная
+     # карточка «トリスタニア» + подзаголовок «ゼロの使い魔»][750][BG +1149]
+     # [TRANS][BG +58][TRANS 2000][BG 58 repeat][BG hide] → [BG +38 (town)]
+-    play sound sfx_0037
+-    # [TRANS 1000][SE se1 +37 loop — SE не портируется])
++    # [TRANS 1000][SE se1 +37 loop]
+     # → карточка-титул по прецеденту ch0/ch1 (монтаж сворачивается в
+     # overlay_screen; подзаголовок серии в текст карты не переносится)
+ 
+@@ -96,6 +95,7 @@ label ch4_4_247:
+     call overlay_screen("town_square", "Tristania") from _call_overlay_screen_10
+ 
+     $ fade_fx("town", sprites=("si 1 happy",))
++    $ ps2_ambience(audio.sfx_0037)
+ 
+     voice "ch4.4_si_002"
+     si "As far as the eye can see, it's nothing but buildings and people."
+@@ -159,7 +159,7 @@ label ch4_4_247:
+ 
+ label ch4_4_248:
+     # ==== SCENE 248 ==== (начало ветки = конец 247: [lay1 +302][lay7 +968]
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # [BGM +31 re-assert][SE se1 +37][BG +38][lay1 hide][lay5 +401 (s 2) 1B])
+     $ show_sprites(("s 2", "ha 2 sad"))
+ 
+@@ -276,7 +276,7 @@ label ch4_4_250:
+ 
+ label ch4_4_251:
+     # ==== SCENE 251 ==== (сход веток; RESET: [lay2 +491][lay7 +962][BGM +31
+-    play sound sfx_0037
++    $ ps2_ambience(audio.sfx_0037)
+     # re-assert][SE se1 +37][BG +38][lay2 hide][lay1 x=144 y=416 — без x/y
+     # копирования][lay5 +401 (s 2) 1B])
+     # BGM +31 / SE se1 +37 — re-assert, не дублируются (продолжают звучать).
+@@ -316,7 +316,7 @@ label ch4_4_251:
+     voice "ch4.4_ha_012"
+     ha "Yes… Thank you, everyone."
+ 
+-    stop sound
++    stop se1
+     # [SE se1 stop=1 — SE не портируется][lay1 hide][lay7 hide]
+     $ show_sprites(None)
+ 
+diff --git a/RENPY_GAME/game/chapters/4/script-ch4_6.rpy b/RENPY_GAME/game/chapters/4/script-ch4_6.rpy
+index 86d6fe4..e260934 100644
+--- a/RENPY_GAME/game/chapters/4/script-ch4_6.rpy
++++ b/RENPY_GAME/game/chapters/4/script-ch4_6.rpy
+@@ -576,7 +576,8 @@ label ch4_6:
+     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+     # [lay5 +403 → s 2 happy]
+     $ show_sprites(("s 2 happy"))
+-    # [waitSEStop waitSEStop(null, true)] — не портируется
++    play sound sfx_0077
++    $ ps2_wait_se0()
+     voice "ch4.6_s_027"
+     s "Haruna! I think that's a great idea too!"
+     # JA[11583]: 春奈っ！ / それは、グッドアイデアだと俺も思うぞ！
+@@ -725,7 +726,8 @@ label date_louise_ch4_6:
+     voice "ch4.6_s_031"
+     s "Ah, sorry. Whoa, that's a mountain of books. Have you read all of these?"
+     # JA[8549]: あ、ごめん。 / って、すごい山だな。 / これ全部読んでるのか？
+-    # [waitSEStop waitSEStop(null, true)] — не портируется
++    play sound sfx_0072
++    $ ps2_wait_se0()
+     voice "ch4.6_l_030"
+     l "They're books on magic. Some of them are valuable works written down from the legends of Founder Brimir Valtori, from long ago."
+     # JA[4712]: 魔法に関する本よ。 / 古くは、始祖ブリミル・ヴァルトリの伝承から / 書きつづられた貴重な書物もあるわ。
+@@ -919,7 +921,8 @@ label date_siesta_ch4_6:
+     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+     # [lay5 +412 → s 5]
+     $ show_sprites(("s 5"))
+-    # [waitSEStop waitSEStop(null, true)] — не портируется
++    play sound sfx_0082
++    $ ps2_wait_se0()
+     voice "ch4.6_s_047"
+     s "Good evening, Siesta."
+     # JA[8565]: こんばんは、シエスタ。
+diff --git a/RENPY_GAME/game/chapters/5/script-ch5_1.rpy b/RENPY_GAME/game/chapters/5/script-ch5_1.rpy
+index 73b3130..e479b78 100644
+--- a/RENPY_GAME/game/chapters/5/script-ch5_1.rpy
++++ b/RENPY_GAME/game/chapters/5/script-ch5_1.rpy
+@@ -582,6 +582,7 @@ label ch5:
+     $ fade_fx("l_s_sylphid_2", type="cg")
+     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+     play sound sfx_0067
++    $ ps2_wait_se0()
+     th "The shadow just now…?{#ch5_th_011}"
+     # JA: （い、いまの影は？）
+     # [lay5 hide]
+@@ -594,6 +595,7 @@ label ch5:
+     $ fade_fx("l_s_sylphid", type="cg", new_music="t4")
+     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+     play sound sfx_0067
++    $ ps2_wait_se0()
+     voice "ch5_k_001"
+     unk_k "Oh-ho. It does look like something interesting is happening, doesn't it?"
+     # JA[3239]: あーら。 / やっぱり、面白そうなことになってるじゃない！
+diff --git a/RENPY_GAME/game/chapters/5/script-ch5_2.rpy b/RENPY_GAME/game/chapters/5/script-ch5_2.rpy
+index c586b0e..17539de 100644
+--- a/RENPY_GAME/game/chapters/5/script-ch5_2.rpy
++++ b/RENPY_GAME/game/chapters/5/script-ch5_2.rpy
+@@ -654,6 +654,7 @@ label ch5_2:
+     w "The words of love on your lips…"
+     # JA[15903]: あなたの口唇に愛の言葉を……。
+     play sound sfx_0055
++    $ ps2_wait_se0()
+     voice "ch5.2_s_020"
+     s "…Oops, busted."
+     # JA[11636]: ……うわっ、しまった。
+diff --git a/RENPY_GAME/game/chapters/5/script-ch5_4.rpy b/RENPY_GAME/game/chapters/5/script-ch5_4.rpy
+index 8950413..f31834c 100644
+--- a/RENPY_GAME/game/chapters/5/script-ch5_4.rpy
++++ b/RENPY_GAME/game/chapters/5/script-ch5_4.rpy
+@@ -1235,6 +1235,7 @@ label ch5_4_e:
+     # [VIBRATE    vibrate(2)] — SE не портируется
+     # [EVENT_CG hide]
+     $ fade_fx("black", new_music="t29")
++    $ ps2_wait_se0()
+     # [lay5 hide]
+     voice "ch5.4_g_012"
+     g "Gah!"
+diff --git a/RENPY_GAME/game/chapters/5/script-ch5_5.rpy b/RENPY_GAME/game/chapters/5/script-ch5_5.rpy
+index 0ad6f7c..d48fe76 100644
+--- a/RENPY_GAME/game/chapters/5/script-ch5_5.rpy
++++ b/RENPY_GAME/game/chapters/5/script-ch5_5.rpy
+@@ -43,6 +43,7 @@ label ch5_5:
+     l "Hah… practice again today. Practice again tomorrow… Even so, something still feels unresolved."
+     # JA[6231]: はぁ、今日も練習。 / 明日も練習……。 / それにしても、なにか釈然としないわね。
+     play sound sfx_0082
++    $ ps2_wait_se0()
+     play sound sfx_0057
+ 
+     # [LAYER white +2] → flash_fx("white")
+diff --git a/RENPY_GAME/game/chapters/6/script-ch6_1.rpy b/RENPY_GAME/game/chapters/6/script-ch6_1.rpy
+index 8433c03..cd00a31 100644
+--- a/RENPY_GAME/game/chapters/6/script-ch6_1.rpy
++++ b/RENPY_GAME/game/chapters/6/script-ch6_1.rpy
+@@ -118,6 +118,8 @@ label ch6:
+     voice "ch6_s_005"
+     s "Hmm…{#ch6_s_005}"
+     # JA[13382]: うーん……。
++    play sound sfx_0082
++    $ ps2_wait_se0()
+     $ show_sprites(("l 1 sad", "s 4 sad"))
+     voice "ch6_s_006"
+     s "Hm?{#ch6_s_006}"
+@@ -162,6 +164,8 @@ label ch6_s345:
+     voice "ch6_l_010"
+     l "We have to welcome her, no matter what!{#ch6_l_010}"
+     # JA[7306]: と、とにかくお迎えしないと！
++    play sound sfx_0057
++    $ ps2_wait_se0()
+     jump ch6_s348
+ 
+ label ch6_s346:
+@@ -183,6 +187,8 @@ label ch6_s346:
+     voice "ch6_l_012"
+     l "W-we have to welcome her, no matter what!{#ch6_l_012}"
+     # JA[7308]: と、とにかく、お迎えしないと！
++    play sound sfx_0057
++    $ ps2_wait_se0()
+     jump ch6_s348
+ 
+ label ch6_s347:
+@@ -200,6 +206,8 @@ label ch6_s347:
+     voice "ch6_s_012"
+     s "Aww, it was only a little joke…{#ch6_s_012}"
+     # JA[13389]: うう、お茶目な冗談だったのにぃ……。
++    play sound sfx_0057
++    $ ps2_wait_se0()
+     jump ch6_s348
+ 
+ label ch6_s348:
+@@ -223,6 +231,9 @@ label ch6_s348:
+     voice "ch6_g_005"
+     g "Ah, Your Majesty! You came all this way just to see me!{#ch6_g_005}"
+     # JA[1543]: ああ、女王陛下！ ぼくに会いに来るためにわざわざ！
++    play sound sfx_0062
++    $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     $ show_sprites(("g 1 sad", "m 1 angry"))
+     voice "ch6_m_003"
+     m "Save your daydreams for when you're asleep.{#ch6_m_003}"
+@@ -566,6 +577,8 @@ label ch6_s355:
+     voice "ch6_s_031"
+     s "That's nobles for you…{#ch6_s_031}"
+     # JA[13408]: 本当に貴族ってやつはぁ……。
++    play sound sfx_0082
++    $ ps2_wait_se0()
+     $ show_sprites(("s 5",))
+     voice "ch6_s_032"
+     s "Hm? Who is it?{#ch6_s_032}"
+@@ -577,7 +590,10 @@ label ch6_s355:
+     voice "ch6_s_033"
+     s "Princess?"
+     # JA[13410]: お姫さま？
++    play sound sfx_0057
++    $ ps2_wait_se0()
+     $ show_sprites(("h 5 happy", "s 5 angry"))
++    play sound sfx_0056
+     voice "ch6_h_027"
+     h "Good, you were already awake.{#ch6_h_027}"
+     # JA[760]: 良かった、もう起きてらっしゃいましたね。
+@@ -632,6 +648,7 @@ label ch6_s1429:
+     # Source scene 1429
+     # [BG +58 (town_square)][TRANS][BGM +10 → t9]
+     $ fade_fx("town_square", new_music="t9")
++    $ ps2_ambience(audio.sfx_0037)
+     $ show_sprites(("h 5 happy",))
+     voice "ch6_h_030"
+     h "This is a spacious place.{#ch6_h_030}"
+@@ -651,6 +668,7 @@ label ch6_s1429:
+     # JA: （ああっ、遅かった！）
+     # JA[10266]: そんなのんびりしてる状況じゃないですって。 お姫さまを探してるんだから……。 とにかく、早く移動しましょう。
+     $ show_sprites(("soldier 1",))
++    stop se1
+     voice "ch6_unk_001"
+     unk "Hey, you there.{#ch6_unk_001}"
+     # JA[4218]: おい、そこの。
+@@ -1034,6 +1052,7 @@ label ch6_s1444:
+     # Source scene 1444
+     # [BG +38 (town)][TRANS][BGM +10 → t9]
+     $ fade_fx("town", new_music="t9")
++    $ ps2_ambience(audio.sfx_0037)
+     $ show_sprites(("h 5 happy",))
+     voice "ch6_h_058"
+     h "This is the market, isn't it? It is so lively and bustling. They sell all sorts of things here.{#ch6_h_058}"
+@@ -1163,5 +1182,6 @@ label ch6_s1448:
+     # JA[515]: それでは、他の所にも行ってみましょう。
+     # [BGM stop=1000][SPRITE hide][BG hide]
+ 
++    stop se1
+     $ fade_fx("black", stop_music=True)
+     jump ch6_2  # return to the continuation after route extras
+diff --git a/RENPY_GAME/game/chapters/6/script-ch6_2.rpy b/RENPY_GAME/game/chapters/6/script-ch6_2.rpy
+index 0df3cca..30714d3 100644
+--- a/RENPY_GAME/game/chapters/6/script-ch6_2.rpy
++++ b/RENPY_GAME/game/chapters/6/script-ch6_2.rpy
+@@ -5,6 +5,7 @@
+ label ch6_2:
+     # Source scene 360
+     $ fade_fx("town", new_music="t30")
++    $ ps2_ambience(audio.sfx_0037)
+     $ show_sprites(("h 5",))
+     voice "ch6.2_h_001"
+     h "This place is even livelier than anywhere we've been so far."
+@@ -66,7 +67,9 @@ label ch6_2:
+     $ show_sprites(("h 5 sad", "s 1 angry"))
+     voice "ch6.2_s_007"
+     s "Uh, hey! Princess, let's go look over there!"
++    stop se1
+     $ fade_fx("town_square")
++    $ ps2_ambience(audio.sfx_0037)
+     $ show_sprites(("s 1 sad",))
+     voice "ch6.2_s_008"
+     s "Whew…"
+@@ -174,12 +177,13 @@ label ch6_2_s364:
+     s "You shouldn't look so down… Wait! I know just the place to take you!"
+     voice "ch6.2_h_021"
+     h "Huh? Oh, familiar, wait for me!"
++    stop se1
+     jump ch6_2_s365
+ 
+ label ch6_2_s365:
+     # Source scene 365
+     $ fade_fx("cafe", new_music="t20")
+-    play sound "audio/sfx/sfx_0043.ogg" loop
++    $ ps2_ambience("audio/sfx/sfx_0043.ogg")
+     $ show_sprites(("h 5",))
+     voice "ch6.2_h_022"
+     h "Is this the place that is supposed to cheer me up…? This is a dining hall, isn't it?"
+@@ -313,7 +317,7 @@ label ch6_2_s369:
+     h "I cannot imagine a world without kings. So there are countries like that in other worlds."
+     voice "ch6.2_s_047"
+     s "I-I don't know if it's really that amazing."
+-    stop sound
++    stop se1
+     window auto hide None
+     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+     jump ch6_2_s370
+diff --git a/RENPY_GAME/game/chapters/6/script-ch6_3.rpy b/RENPY_GAME/game/chapters/6/script-ch6_3.rpy
+index 56a04ee..bfe842e 100644
+--- a/RENPY_GAME/game/chapters/6/script-ch6_3.rpy
++++ b/RENPY_GAME/game/chapters/6/script-ch6_3.rpy
+@@ -101,9 +101,9 @@ label ch6_3_s1164:
+     $ show_sprites(("h 5 happy", "s 5 sad"))
+     th "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday."
+     # [SPRITE hide][BG stage hide][WAIT waitAction skipped]
+-    play sound sfx_0037
+-    # [BG stage image=+40][TRANS][SE se1 play=+37 skipped][SPRITE lay8 +810]
++    # [BG stage image=+40][TRANS][SE se1 play=+37][SPRITE lay8 +810]
+     $ fade_fx("town_night")
++    $ ps2_ambience(audio.sfx_0037)
+     $ show_sprites(("h 5 happy",))
+     voice "ch6.3_h_010"
+     h "My…!{#ch6_3_d003}"
+@@ -151,8 +151,8 @@ label ch6_3_s1164:
+ 
+ label ch6_3_s1165:
+     # Source scene 1165 (src L1263-1278): "I'll buy it for you" branch.
+-    play sound sfx_0037
+-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
++    $ ps2_ambience(audio.sfx_0037)
++    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
+     $ fade_fx("town_night", new_music="t9")
+     $ show_sprites(("h 5", "s 3"))
+     voice "ch6.3_s_011"
+@@ -171,8 +171,8 @@ label ch6_3_s1165:
+ 
+ label ch6_3_s1166:
+     # Source scene 1166 (src L1280-1299): "You must have better ones" branch.
+-    play sound sfx_0037
+-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
++    $ ps2_ambience(audio.sfx_0037)
++    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
+     $ fade_fx("town_night", new_music="t9")
+     $ show_sprites(("h 5", "s 3 sad"))
+     voice "ch6.3_s_013"
+@@ -193,8 +193,8 @@ label ch6_3_s1166:
+ 
+ label ch6_3_s1167:
+     # Source scene 1167 (src L1301-1318): "See other shops" branch.
+-    play sound sfx_0037
+-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
++    $ ps2_ambience(audio.sfx_0037)
++    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
+     $ fade_fx("town_night", new_music="t9")
+     $ show_sprites(("h 5", "s 3"))
+     voice "ch6.3_s_015"
+@@ -212,8 +212,8 @@ label ch6_3_s1167:
+ 
+ label ch6_3_s1168:
+     # Source scene 1168 (src L1320-1360): buying the ring, CG, tail of the date.
+-    play sound sfx_0037
+-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
++    $ ps2_ambience(audio.sfx_0037)
++    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
+     $ fade_fx("town_night", new_music="t9")
+     $ show_sprites(("h 5 sad", "s 3"))
+     voice "ch6.3_s_017"
+@@ -246,7 +246,7 @@ label ch6_3_s1168:
+     s "Hm?{#ch6_3_d008}"
+     voice "ch6.3_h_025"
+     h "Nothing at all. Heh heh."
+-    stop sound
++    stop se1
+     stop music fadeout 1.0
+     # [COFFEE → $ pause(1.0), AGENTS.md §6; not ported literally]
+     pause 1.0
+diff --git a/RENPY_GAME/game/chapters/8/script-ch8_1.rpy b/RENPY_GAME/game/chapters/8/script-ch8_1.rpy
+index 5076a80..274a8cf 100644
+--- a/RENPY_GAME/game/chapters/8/script-ch8_1.rpy
++++ b/RENPY_GAME/game/chapters/8/script-ch8_1.rpy
+@@ -662,6 +662,7 @@ label ch8:
+     # [BGM play=+22 → t21]
+ 
+     play sound sfx_0055
++    $ ps2_wait_se0()
+     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
+     # サイト：お姫さま……？  [voice 13593]
+     $ show_sprites(("s 1 sad",))
+diff --git a/RENPY_GAME/game/chapters/8/script-ch8_3.rpy b/RENPY_GAME/game/chapters/8/script-ch8_3.rpy
+index 3ed939a..89eb007 100644
+--- a/RENPY_GAME/game/chapters/8/script-ch8_3.rpy
++++ b/RENPY_GAME/game/chapters/8/script-ch8_3.rpy
+@@ -65,16 +65,20 @@ label ch8_3:
+     # …。
+     play sound sfx_0062
+     $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     # [SPRITE   lay1     hide] [SPRITE   lay5     hide] [SPRITE   lay3 vibrate=14]
+     # ...  [VIBRATE vibrate(2)]
+     # [BG       stage    reset]
+     # ... reset commands
+     play sound sfx_0061
+     $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     play sound sfx_0062
+     $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     play sound sfx_0061
+     $ shake_fx(duration=0.8)
++    $ ps2_wait_se0()
+     $ fade_fx("room_bed_night")
+     # ... reset commands
+     # [BG       stage    image=+43, level=200]
+@@ -196,6 +200,7 @@ label ch8_3_425:
+     stop music fadeout 1.0
+     pause(1.0)
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     $ play_bgm("t17", fadein=1.0, restart=True)
+     $ show_sprites(("mage", "mage"))
+     voice "ch8_e_001"
+@@ -637,14 +642,14 @@ label ch8_3_425:
+     voice "ch8_w_013"
+     w "This is a secret art passed down in my family! It shouldn't be breakable by someone like you! {#ch8_w_013}"
+     # JA[16178]: ウェザリー：これは、わたしが一族から学んだ秘術のはず！ / お前ごときに破れるはずがない！
+-    # アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。  [voice 928]
+-    voice "ch8_h_077"
++    # アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。  [voice 928+929]
++    voice "ch8_h_077_full"
+     h "It can be broken, you see. I know you are giving orders through a sound humans cannot hear. {#ch8_h_077}"
+-    # JA[928]: アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
+-    # アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。  [voice 929]
+-    voice "ch8_h_078"
++    # JA[928+929]: アンリエッタ：それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。
++    # アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。  [voice 930]
++    voice "ch8_h_078_full"
+     h "I simply used magic to make that sound inaudible. {#ch8_h_078}"
+-    # JA[929]: アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。
++    # JA[930]: アンリエッタ：わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。
+     # ウェザリー：う、嘘だ……嘘だ！ / この魔法はわたしの一族にしか使えない / 特別なもの！  [voice 16179]
+     voice "ch8_w_014"
+     w "No, that's a lie…! This magic is a special art that only my family can use! {#ch8_w_014}"
+diff --git a/RENPY_GAME/game/chapters/9/script-ch9_1.rpy b/RENPY_GAME/game/chapters/9/script-ch9_1.rpy
+index c5bb10e..4e41ee9 100644
+--- a/RENPY_GAME/game/chapters/9/script-ch9_1.rpy
++++ b/RENPY_GAME/game/chapters/9/script-ch9_1.rpy
+@@ -61,6 +61,9 @@ label ch9:
+     # [SPRITE lay1 hide]
+     $ show_sprites(None)
+     # [SPRITE lay5 image=+423 → s 3]
++    play sound sfx_0057
++    $ ps2_wait_se0()
++    play sound sfx_0056
+     # サイト：ふう……。 / あれからしばらく経つのに、 / まだ根に持ってるな、ルイズのやつ。  [voice 8128]
+     $ show_sprites(("s 1 sad",))
+     voice "ch9_s_001"
+@@ -88,6 +91,7 @@ label ch9:
+     s "I said I'd keep an eye on her casually… / But she's not someone easy to meet. {#ch9_s_005}"
+     # JA[8132]: サイト：俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。
+     play sound sfx_0057
++    $ ps2_wait_se0()
+     # [SPRITE lay5 image=+423 → s 3]
+     # サイト：あれ、ルイズ。 / なんか忘れ物か？  [voice 8133]
+     $ show_sprites(("s 3",))
+@@ -828,6 +832,7 @@ label ch9:
+     l "This idiot! / This idiot! / This big idiot!! {#ch9_l_009}"
+     # JA[4893]: ルイズ：このバカっ！ / このバカっ！ / この大バカっ！！
+     play sound sfx_0062
++    $ ps2_wait_se0()
+     play sound sfx_0061
+     # [BG stage vibrate=14] — shake_fx()
+     # [EVENT_CG event vibrate=14] — shake_fx()
+diff --git a/RENPY_GAME/game/chapters/extra/sp91.rpy b/RENPY_GAME/game/chapters/extra/sp91.rpy
+index 75bc353..ede0fbb 100644
+--- a/RENPY_GAME/game/chapters/extra/sp91.rpy
++++ b/RENPY_GAME/game/chapters/extra/sp91.rpy
+@@ -6140,6 +6140,7 @@ label sp91_scene_1849:
+     # [SPRITE   lay1     hide]
+     # [EVENT_CG event    hide]
+     play sound sfx_0058
++    $ ps2_wait_se0()
+     # [BG       stage    image=+88, level=200]
+     $ fade_fx("sky", type="cg")
+     # [TRANS trans("crossfade", 1000)]
+@@ -6196,6 +6197,7 @@ label sp91_scene_1850:
+     # [SPRITE   lay5     hide]
+     # [EVENT_CG event    hide]
+     play sound sfx_0058
++    $ ps2_wait_se0()
+     # [BG       stage    image=+88, level=200]
+     $ fade_fx("sky", type="cg")
+     # [TRANS trans("crossfade", 1000)]
+@@ -6253,6 +6255,7 @@ label sp91_scene_1851:
+     # [SPRITE   lay1     hide]
+     # [EVENT_CG event    hide]
+     play sound sfx_0058
++    $ ps2_wait_se0()
+     # [BG       stage    image=+88, level=200]
+     $ fade_fx("sky", type="cg")
+     # [TRANS trans("crossfade", 1000)]
+diff --git a/WORKFLOW/references/voice_id_map.csv b/WORKFLOW/references/voice_id_map.csv
+index bd779f5..b77601b 100644
+--- a/WORKFLOW/references/voice_id_map.csv
++++ b/WORKFLOW/references/voice_id_map.csv
+@@ -14695,3 +14695,6 @@ ch10_h_162,1733,,
+ ch11x_rat_001,4280,,# どぶねずみ：チュウ。 [voice 4280] (S7: EN/tl уже есть, добавлена пара name↔id)
+ ch18_s_v11841,11841,,# サイト：わ、分かった。すぐに助けに戻るからな！ [voice 11841] (S7)
+ ch18_k_v3327,3327,,# キュルケ：縁起でもない……。微熱と雪風のコンビは無敵よ。そうでしょタバサ？ [voice 3327] (S7)
++ch1.3_s_056,9348,,scene 1229
++ch8_h_077_full,928,,append_voice_id=929
++ch8_h_078_full,930,,scene 427
+diff --git a/tools/media/audio_converter.py b/tools/media/audio_converter.py
+index 637503c..0a99d24 100644
+--- a/tools/media/audio_converter.py
++++ b/tools/media/audio_converter.py
+@@ -49,7 +49,9 @@ except Exception:
+ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ # Источник wav: восстановленная папка wav_files/ (декодированные STV),
+ # fallback — старое имя wav_source/
+-WAV_DIR = os.path.join(ROOT, "wav_files")
++WAV_DIR = os.path.join(ROOT, "SOURCE", "converted_resourses", "sounds_wav")
++if not os.path.isdir(WAV_DIR):
++    WAV_DIR = os.path.join(ROOT, "wav_files")
+ if not os.path.isdir(WAV_DIR):
+     WAV_DIR = os.path.join(ROOT, "wav_source")
+ OUT_DIR = os.path.join(ROOT, "RENPY_GAME", "game", "audio", "voices")
+@@ -342,14 +344,17 @@ def cmd_check(args):
+ 
+ 
+ # ---------------------------------------------------------------- convert
+-def convert_one(wav_path, out_path):
++def convert_one(wav_path, out_path, continuation=None):
+     codec = {"ogg": ["-c:a", "libvorbis", "-q:a", "5"],
+              "opus": ["-c:a", "libopus", "-b:a", "128k"],
+              "mp3": ["-c:a", "libmp3lame", "-q:a", "2"],
+              "flac": ["-c:a", "flac"],
+              "wav": ["-c:a", "pcm_s16le"]}.get(OUTPUT_FORMAT, [])
+-    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error",
+-           "-i", wav_path, *codec, "-y", out_path]
++    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", wav_path]
++    if continuation:
++        cmd += ["-i", continuation, "-filter_complex",
++                "[0:a][1:a]concat=n=2:v=0:a=1[joined]", "-map", "[joined]"]
++    cmd += [*codec, "-y", out_path]
+     try:
+         subprocess.run(cmd, check=True, capture_output=True, text=True)
+     except FileNotFoundError:
+@@ -390,10 +395,19 @@ def cmd_convert(args):
+             wav_name = state[name]["wav"]
+             wav_path = os.path.join(WAV_DIR, wav_name)
+             out_path = os.path.join(args.out, name + "." + OUTPUT_FORMAT)
+-            jobs.append((name, wav_path, out_path))
++            # One translated line can span two consecutive PS2 voice clips.
++            extra = re.fullmatch(r"append_voice_id=(\d+)", manifest[name]["notes"])
++            continuation = None
++            if extra:
++                tail = wavs.get(int(extra[1]))
++                if not tail:
++                    failed.append((name, "Missing continuation " + extra[1]))
++                    continue
++                continuation = os.path.join(WAV_DIR, tail)
++            jobs.append((name, wav_path, out_path, continuation))
+         with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
+-            futures = [pool.submit(convert_one, w, o) for _n, w, o in jobs]
+-            for (name, _w, _o), fut in zip(jobs, futures):
++            futures = [pool.submit(convert_one, w, o, tail) for _n, w, o, tail in jobs]
++            for (name, _w, _o, _tail), fut in zip(jobs, futures):
+                 _out, err = fut.result()
+                 if err:
+                     failed.append((name, err))
+diff --git a/RENPY_GAME/game/TESTS_SCRITPS/qa_asset_lookup.rpy b/RENPY_GAME/game/TESTS_SCRITPS/qa_asset_lookup.rpy
+new file mode 100644
+index 0000000..e5f99ae
+--- /dev/null
++++ b/RENPY_GAME/game/TESTS_SCRITPS/qa_asset_lookup.rpy
+@@ -0,0 +1,18 @@
++init python:
++    def qa_asset_lookup():
++        import os, csv
++        folder = os.environ.get("ZNT_SHOTS")
++        if not folder:
++            return
++        report = os.path.join(config.basedir, "..", "WORKFLOW", "reports", "qa", "agent_technical_debt", "placeholders.csv")
++        with open(report, encoding="utf-8-sig") as src:
++            paths = sorted(set(r["matched_text"] for r in csv.DictReader(src) if r["category"] == "image_file_unresolved"))
++        with open(os.path.join(folder, "asset_lookup.csv"), "w", newline="", encoding="utf-8-sig") as dst:
++            writer = csv.writer(dst)
++            writer.writerow(["path", "loadable"])
++            for p in paths:
++                writer.writerow([p, renpy.loadable(p)])
++
++testsuite qa_asset_lookup:
++    testcase resources:
++        $ qa_asset_lookup()
+diff --git a/RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy b/RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy
+new file mode 100644
+index 0000000..356a1c5
+--- /dev/null
++++ b/RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy
+@@ -0,0 +1,139 @@
++testsuite qa_ps2_audio:
++    testcase routes:
++        run Language(None)
++        skip until screen "main_menu" timeout 30.0
++        click "New Game"
++        skip until screen "choice" timeout 45.0
++        run Jump("ch14_4_scene_1490")
++        pause 2.5
++        assert eval (renpy.music.get_playing(channel="music") == store.audio.t27)
++        $ qa_art_capture("bgm_1490")
++        run Jump("ch14_4_scene_1491")
++        pause 2.5
++        assert eval (renpy.music.get_playing(channel="music") == store.audio.t27)
++        $ qa_art_capture("bgm_1491")
++        run Jump("ch14_4_scene_1492")
++        pause 2.5
++        assert eval (renpy.music.get_playing(channel="music") == store.audio.t27)
++        $ qa_art_capture("bgm_1492")
++        run Jump("ch2_8_kirche_1053")
++        advance until "Come on, Darling! Hurry up and get here!" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0045.ogg")
++        $ qa_art_capture("se1_1053")
++        run Jump("date_siesta_ch4_2")
++        skip until screen "choice" timeout 30.0
++        click "Tell her it's a dangerous mission."
++        advance until "You're right!" timeout 30.0
++        assert eval (store._fx_bg_name == "kitchen")
++        assert eval (renpy.music.get_playing(channel="se1") == store.audio.sfx_0044)
++        $ qa_art_capture("se1_1351")
++        run Jump("date_louise_ch18_4")
++        advance until "No way" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") == store.audio.sfx_0042)
++        $ qa_art_capture("se1_1199")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch8_3_425")
++        advance until "It can be broken" timeout 60.0
++        assert eval (store._last_voice_play == "audio/voices/ch8_h_077_full.ogg")
++        advance until "I simply used magic" timeout 15.0
++        assert eval (store._last_voice_play == "audio/voices/ch8_h_078_full.ogg")
++        run Jump("ch17_1_scene_675")
++        advance until "A map of the capital" timeout 30.0
++        advance until "Yes." timeout 10.0
++        assert eval (store._last_voice_play == "audio/voices/ch17_soldier_002.ogg")
++        run Jump("ch10_1455")
++        advance until "We managed to find it" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="music") == store.audio.t31)
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch4_3")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0036.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch4_4_247")
++        advance until "As far as the eye can see" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch6_2")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch6_2_s365")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0043.ogg")
++        run Jump("ch6_2_s369")
++        advance until "This was supposed to be a morning walk" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") is None)
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch6_s1429")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch6_s1444")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch10_1459")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0044.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch11_4_scene_500")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch13_2_scene_1480")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch14_2_scene_1486")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch22_1_scene_812")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0039.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch25_2_scene_927")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch25_4_scene_1518")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch3_5_1337")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0044.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("kitchen_ch2_4")
++        pause 2.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0044.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("date_tabitha_ch2_7")
++        advance until "as lively as ever" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch6_3_s1164")
++        advance until "Is something the matter?" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        $ renpy.music.stop(channel="se1", fadeout=0)
++        run Jump("ch12_3_scene_539")
++        advance until "being inside a castle" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
++        advance until "a ponytail" timeout 30.0
++        assert eval (renpy.music.get_playing(channel="se1") is None)
++
++        run Jump("qa_channel_wait")
++        pause 2.0
++        assert eval (0.4 < store.qa_wait_elapsed < 1.0)
++        assert eval (renpy.music.get_playing(channel="se1") == store.audio.sfx_0044)
++
++label qa_channel_wait:
++    $ ps2_ambience(audio.sfx_0044)
++    play sound sfx_0082
++    $ qa_wait_start = __import__("time").monotonic()
++    $ ps2_wait_se0()
++    $ qa_wait_elapsed = __import__("time").monotonic() - qa_wait_start
++    $ print("PS2 wait elapsed", qa_wait_elapsed)
++    "Wait complete"
++    stop se1
++    return
+diff --git a/RENPY_GAME/game/scripts/ps2_ambience.rpy b/RENPY_GAME/game/scripts/ps2_ambience.rpy
+new file mode 100644
+index 0000000..2369e6e
+--- /dev/null
++++ b/RENPY_GAME/game/scripts/ps2_ambience.rpy
+@@ -0,0 +1,17 @@
++init -5 python:
++    renpy.music.register_channel("se1", mixer="sfx", loop=True, stop_on_mute=True)
++
++    def ps2_ambience(filename):
++        # Scene entry and RESET may reassert a loop already playing.
++        renpy.music.play(filename, channel="se1", loop=True, if_changed=True, fadeout=0.0)
++
++    def ps2_wait_se0():
++        # waitSEStop(null, true) only waits for the one-shot channel.
++        if renpy.is_skipping():
++            return
++        renpy.music.pump()
++        # get_duration() can still describe the previous clip after a switch.
++        store._window_hide(None, auto=True)
++        while renpy.music.is_playing("sound") and not renpy.is_skipping():
++            if renpy.pause(0.05, hard=False, checkpoint=False):
++                break

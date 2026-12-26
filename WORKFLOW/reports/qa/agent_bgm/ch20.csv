@@ -1,0 +1,13 @@
+﻿chapter,scene,source_line,source_channel,source_action,source_track,source_fade_ms,renpy_file,renpy_line,renpy_action,renpy_channel,renpy_track,renpy_fade_ms,status,evidence,comment,flags,label,helper,fadeout_ms,resource_problem
+ch20,769,29,bgm,PLAY,t6,0,RENPY_GAME/game/chapters/20/script-ch20.rpy,30,PLAY,music,t6,1000,FADE_DIFFERENCE,next 7953,,,ch20_scene_769,fade_fx,1000,
+ch20,769,53,bgm,STOP,,1000,RENPY_GAME/game/chapters/20/script-ch20.rpy,101,STOP,music,,1000,MATCH,"stop_both 14148,4516",,,ch20_scene_769,stop music,,
+ch20,769,59,bgm,PLAY,t29,0,RENPY_GAME/game/chapters/20/script-ch20.rpy,111,PLAY,music,t29,1000,FADE_DIFFERENCE,"both 4516,7960",,,ch20_scene_769,play_bgm,,
+ch20,769,123,bgm,STOP,,1000,RENPY_GAME/game/chapters/20/script-ch20.rpy,257,STOP,music,,1000,MATCH,"stop_both 7970,7971",,,ch20_scene_769,dissolve_fx,,
+ch20,769,129,bgm,PLAY,t21,0,RENPY_GAME/game/chapters/20/script-ch20.rpy,257,PLAY,music,t21,1000,POSSIBLE_RESTART,"both 7970,7971",,FADE_DIFFERENCE,ch20_scene_769,restart,1000,
+ch20,769,221,bgm,STOP,,1000,RENPY_GAME/game/chapters/20/script-ch20.rpy,495,STOP,music,,1000,MATCH,stop_prev 4556,,,ch20_scene_769,stop music,,
+ch20,770,231,bgm,PLAY,t3,0,RENPY_GAME/game/chapters/20/script-ch20.rpy,504,PLAY,music,t3,1000,FADE_DIFFERENCE,next 9189,,,ch20_scene_770,fade_fx,1000,
+ch20,770,292,bgm,STOP,,1000,RENPY_GAME/game/chapters/20/script-ch20.rpy,642,STOP,music,,1000,MATCH,"stop_both 1779,9198",,,ch20_scene_770,fade_fx,,
+ch20,770,302,bgm,PLAY,t29,0,RENPY_GAME/game/chapters/20/script-ch20.rpy,642,PLAY,music,t29,1000,POSSIBLE_RESTART,"both 1779,9198",,FADE_DIFFERENCE,ch20_scene_770,restart,1000,
+ch20,770,347,bgm,STOP,,1000,RENPY_GAME/game/chapters/20/script-ch20.rpy,758,STOP,music,,1000,MATCH,"stop_both 4828,9207",,,ch20_scene_770,stop music,,
+ch20,770,349,bgm,PLAY,t21,0,RENPY_GAME/game/chapters/20/script-ch20.rpy,761,PLAY,music,t21,1000,POSSIBLE_RESTART,"both 4828,9207",,FADE_DIFFERENCE,ch20_scene_770,restart,,
+ch20,770,426,bgm,STOP,,1000,RENPY_GAME/game/chapters/20/script-ch20.rpy,907,STOP,music,,1000,MATCH,stop_prev 9215,,,ch20_scene_770,stop music,,

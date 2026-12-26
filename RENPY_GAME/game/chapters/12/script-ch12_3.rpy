@@ -379,7 +379,7 @@ label ch12_3_scene_539:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はあ、どうもお城の中っていうのは
     $ show_sprites(("s 3 sad",))
@@ -408,7 +408,7 @@ label ch12_3_scene_539:
     th "Even the Princess, who laughed at first, is said to be clutching her head lately…{#ch12_s_090}"
 
     # [SPRITE   lay5     hide]
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BGM      bgm      play=+11]

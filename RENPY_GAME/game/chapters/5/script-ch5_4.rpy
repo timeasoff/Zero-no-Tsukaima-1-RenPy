@@ -1235,6 +1235,7 @@ label ch5_4_e:
     # [VIBRATE    vibrate(2)] — SE не портируется
     # [EVENT_CG hide]
     $ fade_fx("black", new_music="t29")
+    $ ps2_wait_se0()
     # [lay5 hide]
     voice "ch5.4_g_012"
     g "Gah!"

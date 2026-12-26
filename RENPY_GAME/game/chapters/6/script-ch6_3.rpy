@@ -101,9 +101,9 @@ label ch6_3_s1164:
     $ show_sprites(("h 5 happy", "s 5 sad"))
     th "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday."
     # [SPRITE hide][BG stage hide][WAIT waitAction skipped]
-    play sound sfx_0037
-    # [BG stage image=+40][TRANS][SE se1 play=+37 skipped][SPRITE lay8 +810]
+    # [BG stage image=+40][TRANS][SE se1 play=+37][SPRITE lay8 +810]
     $ fade_fx("town_night")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 happy",))
     voice "ch6.3_h_010"
     h "My…!{#ch6_3_d003}"
@@ -151,8 +151,8 @@ label ch6_3_s1164:
 
 label ch6_3_s1165:
     # Source scene 1165 (src L1263-1278): "I'll buy it for you" branch.
-    play sound sfx_0037
-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
+    $ ps2_ambience(audio.sfx_0037)
+    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     $ show_sprites(("h 5", "s 3"))
     voice "ch6.3_s_011"
@@ -171,8 +171,8 @@ label ch6_3_s1165:
 
 label ch6_3_s1166:
     # Source scene 1166 (src L1280-1299): "You must have better ones" branch.
-    play sound sfx_0037
-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
+    $ ps2_ambience(audio.sfx_0037)
+    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6.3_s_013"
@@ -193,8 +193,8 @@ label ch6_3_s1166:
 
 label ch6_3_s1167:
     # Source scene 1167 (src L1301-1318): "See other shops" branch.
-    play sound sfx_0037
-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
+    $ ps2_ambience(audio.sfx_0037)
+    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     $ show_sprites(("h 5", "s 3"))
     voice "ch6.3_s_015"
@@ -212,8 +212,8 @@ label ch6_3_s1167:
 
 label ch6_3_s1168:
     # Source scene 1168 (src L1320-1360): buying the ring, CG, tail of the date.
-    play sound sfx_0037
-    # [BGM play=+10][SE se1 play=+37 skipped][BG stage image=+40]
+    $ ps2_ambience(audio.sfx_0037)
+    # [BGM play=+10][SE se1 play=+37][BG stage image=+40]
     $ fade_fx("town_night", new_music="t9")
     $ show_sprites(("h 5 sad", "s 3"))
     voice "ch6.3_s_017"
@@ -246,7 +246,7 @@ label ch6_3_s1168:
     s "Hm?{#ch6_3_d008}"
     voice "ch6.3_h_025"
     h "Nothing at all. Heh heh."
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [COFFEE → $ pause(1.0), AGENTS.md §6; not ported literally]
     pause 1.0

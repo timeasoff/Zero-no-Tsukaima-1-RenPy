@@ -376,6 +376,7 @@ label ch15_2_scene_636:
     # [BGM      bgm      play=+26]
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：姫さま！  [voice 7082]
     $ show_sprites(("l 1 happy",))

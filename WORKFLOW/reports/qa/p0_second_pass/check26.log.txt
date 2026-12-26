@@ -1,0 +1,3 @@
+labels=1572 overlayK=34 strings=19175 voices=15809
+errors=0 warnings=311 info=6
+RESULT: OK

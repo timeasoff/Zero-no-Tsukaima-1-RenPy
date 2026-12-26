@@ -14,7 +14,7 @@ label ch11_4_scene_500:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+31]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ふぅ、やっとトリスタニアについたな。  [voice 13289]
@@ -184,7 +184,7 @@ label ch11_4_scene_501:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay1     hide]
@@ -210,7 +210,7 @@ label ch11_4_scene_502:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay1     hide]
@@ -245,7 +245,7 @@ label ch11_4_scene_503:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # [BGM      bgm      play=+31]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay1     hide]
@@ -281,7 +281,7 @@ label ch11_4_scene_504:
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # [BGM      bgm      play=+31]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+59, level=200]
     $ fade_fx("town_square_evening")
     # [SPRITE   lay5     hide]
@@ -335,7 +335,7 @@ label ch11_4_scene_504:
     # ハルナ：……。
     ha "…{#ch11_ha_058}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
 
     # [LAYER    white    image=+2, level=0]

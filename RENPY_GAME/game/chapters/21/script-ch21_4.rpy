@@ -17,6 +17,7 @@ label ch21_4_scene_1493:
     th "I wonder what Tabitha's planning to cook…{#ch21_s_168}"
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     # タバサ：誰？  [voice 15471]
     voice "ch21_t_052"
     t "Who is it?{#ch21_t_052}"
@@ -606,6 +607,7 @@ label ch21_4_scene_1503:
     # [BGM      bgm      play=+6]
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：むぅ。  [voice 5001]
     $ show_sprites(("l 1",))

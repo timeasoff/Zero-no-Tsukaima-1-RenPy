@@ -1,0 +1,4 @@
+﻿chapter,scene,loop_line,loop_id,se0_line,se0_id,loop_file,loop_port,se0_file,se0_port,status
+ch02,1053,3829,45,3832,74,,,,,AMBIGUOUS
+ch04,1351,3438,44,3441,77,RENPY_GAME/game/chapters/4/script-ch4_2b.rpy,175,RENPY_GAME/game/chapters/4/script-ch4_2b.rpy,177,CHANNEL_CONFLICT
+ch18,1199,2053,42,2060,75,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1275,RENPY_GAME/game/chapters/18/script-ch18_4.rpy,1287,CHANNEL_CONFLICT

@@ -655,6 +655,7 @@ label ch19_1_scene_748:
 
     # [SPRITE   lay5     image=+471, level=153, dir=3B]
     play sound sfx_0065
+    $ ps2_wait_se0()
     # サイト：くそっ。
     $ show_sprites(("l 1 sad", "s 8 angry"))
     voice "ch19_s_276"

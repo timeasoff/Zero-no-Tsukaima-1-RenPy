@@ -1,0 +1,13 @@
+﻿chapter,scene,source_line,source_channel,source_action,source_sound_id,source_loop,source_fade_ms,renpy_file,renpy_line,renpy_action,renpy_channel,renpy_sound,renpy_fade_ms,renpy_loop,status,evidence,comment,flags,label,helper,fadeout_ms,resource_problem
+ch28,999,95,se0,PLAY,82,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,199,PLAY,sound,sfx_0082,0,0,MATCH,"both 8030,8031",,,ch28_1_scene_999,play sound,,
+ch28,999,99,se0,PLAY,57,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,208,PLAY,sound,sfx_0057,0,0,MATCH,"both 15186,15187",,,ch28_1_scene_999,play sound,,
+ch28,999,111,se0,PLAY,56,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,217,PLAY,sound,sfx_0056,0,0,MATCH,"both 15186,15187",,,ch28_1_scene_999,play sound,,
+ch28,1003,207,se0,PLAY,57,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,437,PLAY,sound,sfx_0057,0,0,MATCH,"both 8048,2661",,,ch28_1_scene_1003,play sound,,
+ch28,1003,210,se0,PLAY,56,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,440,PLAY,sound,sfx_0056,0,0,MATCH,"both 8048,2661",,,ch28_1_scene_1003,play sound,,
+ch28,1003,222,se0,PLAY,57,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,450,PLAY,sound,sfx_0057,0,0,MATCH,"both 8048,2661",,,ch28_1_scene_1003,play sound,,
+ch28,1003,224,se0,PLAY,56,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,451,PLAY,sound,sfx_0056,0,0,MATCH,"both 8048,2661",,,ch28_1_scene_1003,play sound,,
+ch28,1003,244,se0,PLAY,59,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,501,PLAY,sound,sfx_0059,0,0,MATCH,"both 8052,4573",,,ch28_1_scene_1003,play sound,,
+ch28,1003,273,se0,PLAY,82,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,556,PLAY,sound,sfx_0082,0,0,MATCH,"both 8056,15195",,,ch28_1_scene_1003,play sound,,
+ch28,1003,277,se0,PLAY,55,0,,RENPY_GAME/game/chapters/28/script-ch28.rpy,565,PLAY,sound,sfx_0055,0,0,MATCH,"both 8057,8058",,,ch28_1_scene_1003,play sound,,
+ch28,1007,407,se1,STOP,,0,1,RENPY_GAME/game/chapters/28/script-ch28.rpy,844,STOP,sound,,0,0,MATCH,stop_prev 15215,,,ch28_1_scene_1007,stop sound,,
+ch28,1008,622,se1,STOP,,0,1,RENPY_GAME/game/chapters/28/script-ch28_1.rpy,436,STOP,sound,,0,0,MATCH,stop_prev 4876,,,ch28_2_scene_1008,stop sound,,

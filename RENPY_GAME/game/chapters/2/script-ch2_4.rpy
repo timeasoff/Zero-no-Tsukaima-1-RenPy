@@ -381,7 +381,8 @@ label ch2_4_dinner:
     voice "ch2.4_l_024"
     l "That's…"
 
-    play sound open_door
+    play sound sfx_0057
+    $ ps2_wait_se0()
     $ show_sprites("si 1")
     voice "ch2.4_si_008"
     si "I brought your dinner. The soup is a little lukewarm, though…"
@@ -621,10 +622,12 @@ label ch2_4_after:
     l "Honestly, I don't care anymore!"
 
     # Луиза убегает: дверь (SE +57 → open_door, +58 → close_door) + тряска
-    play sound open_door
+    play sound sfx_0057
+    $ ps2_wait_se0()
     $ show_sprites(None)
-    play sound close_door
+    play sound sfx_0058
     $ shake_fx(duration=0.4)
+    $ ps2_wait_se0()
 
     $ fade_fx("black", stop_music=True)
     jump ch2_5

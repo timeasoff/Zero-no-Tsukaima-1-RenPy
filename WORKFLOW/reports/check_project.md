@@ -8,9 +8,9 @@
 
 - нет
 
-## WARNING (311)
+## WARNING (284)
 
-- W5 465 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 467 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:344: Accuracy
@@ -137,10 +137,10 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:426: Wind Moon Slash
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:431: Wing
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13684: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13690: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13687: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13681: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13687: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13693: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13690: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13684: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1168: [[ch26_4 has no choices]]
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:165: {size=+14}Congratulations!!!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:162: {size=+14}Thank you for playing!{/size}
@@ -148,10 +148,10 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36442: …{#dupmerge_0017}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42916: …{#dupmerge_0018}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44205: …{#dupmerge_0019}
-- W5 465 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36445: …{#dupmerge_0017}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42919: …{#dupmerge_0018}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44208: …{#dupmerge_0019}
+- W5 467 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:346: Accuracy
@@ -278,10 +278,10 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:430: Wind Moon Slash
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:435: Wing
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13680: [Move] Courtyard{#ch21_th_002}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13686: [Move] Courtyard{#ch21_th_004}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13683: [Move] Louise's room{#ch21_th_003}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13677: [Move] Tabitha's room{#ch21_th_001}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13683: [Move] Courtyard{#ch21_th_002}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13689: [Move] Courtyard{#ch21_th_004}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13686: [Move] Louise's room{#ch21_th_003}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13680: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1168: [[ch26_4 has no choices]]
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:165: {size=+14}Congratulations!!!{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:162: {size=+14}Thank you for playing!{/size}
@@ -289,45 +289,17 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36437: …{#dupmerge_0017}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49082: …{#dupmerge_0018}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49084: …{#dupmerge_0019}
-- W2 28 ogg not referenced by any script
-- I1 ch0: 16 script strings > 15 source talk
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36440: …{#dupmerge_0017}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0018}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49087: …{#dupmerge_0019}
+- W2 29 ogg not referenced by any script
 - I1 ch1: 1318 script strings > 1244 source talk
-- I1 ch2: 1468 script strings > 1382 source talk
-- I1 ch3: 1175 script strings > 1078 source talk
-- I1 ch4: 1143 script strings > 1072 source talk
-- I1 ch5: 1569 script strings > 1470 source talk
-- I1 ch6: 466 script strings > 431 source talk
-- I1 ch7: 358 script strings > 336 source talk
-- I1 ch8: 385 script strings > 378 source talk
-- I1 ch9: 121 script strings > 120 source talk
-- I1 ch10: 530 script strings > 492 source talk
-- I1 ch12: 466 script strings > 450 source talk
-- I1 ch13: 425 script strings > 396 source talk
-- I1 ch14: 470 script strings > 444 source talk
-- I1 ch15: 425 script strings > 407 source talk
-- I1 ch16: 143 script strings > 138 source talk
-- I1 ch17: 302 script strings > 282 source talk
-- I1 ch18: 618 script strings > 589 source talk
-- I1 ch19: 388 script strings > 378 source talk
-- I1 ch20: 163 script strings > 162 source talk
-- I1 ch21: 579 script strings > 541 source talk
-- I1 ch22: 540 script strings > 512 source talk
-- I1 ch23: 379 script strings > 354 source talk
-- I1 ch24: 137 script strings > 133 source talk
-- I1 ch25: 542 script strings > 507 source talk
-- I1 ch26: 637 script strings > 612 source talk
-- I1 ch27: 362 script strings > 346 source talk
-- I1 ch28: 213 script strings > 206 source talk
 
-## INFO (6)
+## INFO (5)
 
 - speakers defined: 40
 - overlay K: max=36 used=34 next_free=37
-- voices: refs=15807 ogg=15829 missing=0
-- I1 ch11: strings=439 source_talk=618 (gap expected)
+- voices: refs=15809 ogg=15832 missing=0
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1570 rpy=252 strings(strict=17762) tl_old=japanese:18277,russian:18304
+- labels=1572 rpy=259 strings(strict=17763) tl_old=japanese:18278,russian:18305
 

@@ -582,6 +582,7 @@ label ch5:
     $ fade_fx("l_s_sylphid_2", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0067
+    $ ps2_wait_se0()
     th "The shadow just now…?{#ch5_th_011}"
     # JA: （い、いまの影は？）
     # [lay5 hide]
@@ -594,6 +595,7 @@ label ch5:
     $ fade_fx("l_s_sylphid", type="cg", new_music="t4")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0067
+    $ ps2_wait_se0()
     voice "ch5_k_001"
     unk_k "Oh-ho. It does look like something interesting is happening, doesn't it?"
     # JA[3239]: あーら。 / やっぱり、面白そうなことになってるじゃない！

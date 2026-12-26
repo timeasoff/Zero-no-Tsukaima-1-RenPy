@@ -311,8 +311,8 @@ label ch1_7:
             voice "ch1.7_o_016-3"
             o "Now, now, just consider it extra lessons while the repairs are underway."
 
-            l "…Understood."
             voice "ch1.7_l_015"
+            l "…Understood."
 
     $ show_sprites(("si 1 happy"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_si_006"

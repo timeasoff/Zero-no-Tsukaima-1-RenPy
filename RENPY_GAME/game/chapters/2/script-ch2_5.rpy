@@ -44,8 +44,9 @@ label ch2_5:
     voice "ch2.5_s_179"
     s "Ah, Siesta…"
 
-    play sound open_door
-    play sound close_door
+    play sound sfx_0057
+    $ ps2_wait_se0()
+    play sound sfx_0056
     $ show_sprites(("s 3 sad",))
     voice "ch2.5_s_180"
     s "Well then, maybe I should go look for Louise too… Siesta told me to stay, but somehow I feel like this is my fault too…"
@@ -416,8 +417,9 @@ label ch2_5_after:
     voice "ch2.5_s_194"
     s "I'll be right back, so don't worry. Now get some rest."
 
-    play sound open_door
-    play sound close_door
+    play sound sfx_0057
+    $ ps2_wait_se0()
+    play sound sfx_0056
 
     voice "ch2.5_ha_046"
     ha "…Sigh. Why is Hiraga-kun so kind to everyone, anyway?"

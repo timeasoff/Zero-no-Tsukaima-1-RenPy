@@ -611,7 +611,7 @@ label ch13_2_scene_1480:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+8]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：こんな時間なのに、結構、人がいるわね。  [voice 3060]
     $ show_sprites(("k 1",))
@@ -675,7 +675,7 @@ label ch13_2_scene_1481:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -723,7 +723,7 @@ label ch13_2_scene_1482:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -763,7 +763,7 @@ label ch13_2_scene_1483:
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # [BGM      bgm      play=+8]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -824,7 +824,7 @@ label ch13_2_scene_1484:
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # [BGM      bgm      play=+8]
 
-    play sound sfx_0037
+    $ ps2_ambience(audio.sfx_0037)
     # [BG       stage    image=+40, level=200]
     $ fade_fx("town_night")
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -832,7 +832,7 @@ label ch13_2_scene_1484:
     $ show_sprites(("k 1", "s 2 sad"))
     th "Is it really all right…?{#ch13_s_099}"
 
-    stop sound
+    stop se1
     stop sound
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0

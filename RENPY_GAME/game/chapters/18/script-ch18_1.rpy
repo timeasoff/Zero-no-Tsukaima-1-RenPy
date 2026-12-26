@@ -162,6 +162,7 @@ label ch18_1_scene_696:
     l "If you're my familiar, you should at least… Ah, what's that!?{#ch18_l_071}"
 
     play sound sfx_0067
+    $ ps2_wait_se0()
     play sound sfx_0066
     # [EVENT_CG event    image=+148, level=80]
     $ dissolve_fx("l_s_forest", type="cg")

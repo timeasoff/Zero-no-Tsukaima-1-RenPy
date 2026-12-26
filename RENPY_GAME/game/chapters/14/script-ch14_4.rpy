@@ -814,11 +814,10 @@ label ch14_4_scene_1489:
 label ch14_4_scene_1490:
 
     # [BG       stage    image=+40, level=200]
-    $ fade_fx("town_night", new_music="t7")
+    $ fade_fx("town_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
-    # [BGM      bgm      play=+8]
+    # [BGM      bgm      play=+28]
 
-    play sound sfx_0037
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：タバサ！
     $ show_sprites(("s 2 angry",))
@@ -886,9 +885,9 @@ label ch14_4_scene_1490:
 label ch14_4_scene_1491:
 
     # [BG       stage    image=+49, level=200]
-    $ fade_fx("cafe_entrance_night", new_music="t7")
+    $ fade_fx("cafe_entrance_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
-    # [BGM      bgm      play=+8]
+    # [BGM      bgm      play=+28]
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（この裏路地から分かれたはずだけど、
@@ -987,9 +986,9 @@ label ch14_4_scene_1491:
 label ch14_4_scene_1492:
 
     # [BG       stage    image=+60, level=200]
-    $ fade_fx("town_square_night", new_music="t7")
+    $ fade_fx("town_square_night", new_music="t27")
     # [TRANS trans("crossfade", 1000)]
-    # [BGM      bgm      play=+8]
+    # [BGM      bgm      play=+28]
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：（ここにはキュルケはいないみたいだな）

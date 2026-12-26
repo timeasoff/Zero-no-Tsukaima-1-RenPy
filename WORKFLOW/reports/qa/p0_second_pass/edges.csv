@@ -1,0 +1,501 @@
+﻿chapter,scenes,edges,prev,next,source_lines,source_order,port_path,port_prior,port_order,result,review,trace,orders,incoming,outgoing,prev_locations,next_locations,bounds
+01,5 6,GOTO@134,5018,5542,6:10 6:13 6:16 6:20 6:23 6:33 6:36 6:39 6:43 6:46 6:51,white overlay overlay overlay white forest forest_blurred forest forest_blurred forest l_s_forest,,,,unmatched,NO_PATH,,,,CHOICE:7 CHOICE:8 CHOICE:9,,,00
+02,6 7,CHOICE@139,5551,10789,7:148,l_s_forest_l_speak,,,,unmatched,NO_PATH,,,5,GOTO:10,script-ch1_1:118@ch1,script-ch1_1:135@ch1,11
+02,6 8,CHOICE@140,5551,10791,8:166 8:168,l_s_forest_l_speak l_s_forest_l_s_speak,,,,unmatched,NO_PATH,,,5,GOTO:10,script-ch1_1:118@ch1,script-ch1_1:160@ch1,11
+02,6 9,CHOICE@141,5551,10792,9:179,l_s_forest_l_speak,,,,unmatched,NO_PATH,,,5,GOTO:10,script-ch1_1:118@ch1,script-ch1_1:152@ch1,11
+02,7 10,GOTO@160,10790,5553,7:158 10:188,l_s_forest_l_speak l_s_forest_l_speak,,,,unmatched,NO_PATH,,,6,GOTO:11,script-ch1_1:146@ch1,script-ch1_1:174@ch1,11
+02,8 10,GOTO@173,10791,5553,10:188,l_s_forest_l_speak,,,,unmatched,NO_PATH,,,6,GOTO:11,script-ch1_1:160@ch1,script-ch1_1:174@ch1,11
+02,9 10,GOTO@182,10793,5553,10:188,l_s_forest_l_speak,,,,unmatched,NO_PATH,,,6,GOTO:11,script-ch1_1:155@ch1,script-ch1_1:174@ch1,11
+02,10 11,GOTO@248,10798,5559,11:254,l_s_forest_l_s_speak,,,,unmatched,INFERRED_SAME,script-ch1_1:249 script-ch1_1:263,l_s_forest_l_s_speak,7 8 9,CHOICE:12 CHOICE:13 CHOICE:14,script-ch1_1:249@ch1,script-ch1_1:263@ch1,11
+02,11 12,CHOICE@344,10810,10811,12:355,forest,,,,unmatched,NO_PATH,,,10,GOTO:15,script-ch1_1:369@ch1,script-ch1_1:384@ch1,11
+02,11 13,CHOICE@345,10810,10812,13:370,forest,,,,unmatched,NO_PATH,,,10,GOTO:15,script-ch1_1:369@ch1,script-ch1_1:413@ch1,11
+02,11 14,CHOICE@346,10810,10814,14:389,forest,,,,unmatched,NO_PATH,,,10,GOTO:15,script-ch1_1:369@ch1,script-ch1_1:398@ch1,11
+02,12 15,GOTO@362,5571,10816,15:405,forest,,,,unmatched,NO_PATH,,,11,GOTO:16,script-ch1_1:389@ch1,script-ch1_1:438@ch1,11
+02,13 15,GOTO@381,5573,10816,15:405,forest,,,,unmatched,CHECK_PATH,script-ch1_1:433 script-ch1_1:438,,11,GOTO:16,script-ch1_1:433@ch1,script-ch1_1:438@ch1,11
+02,14 15,GOTO@397,10815,10816,15:405,forest,,,,unmatched,NO_PATH,,,11,GOTO:16,script-ch1_1:409@ch1,script-ch1_1:438@ch1,11
+02,15 16,GOTO@444,1261,3934,16:449,forest,,,,unmatched,NO_PATH,,,12 13 14,CHOICE:17 CHOICE:18,script-ch1_1:464@ch1,script-ch1_1:478@ch1,11
+02,16 17,CHOICE@575,5586,10828,17:585,forest,,,,unmatched,NO_PATH,,,15,GOTO:19,script-ch1_1:579@ch1,script-ch1_1:638@ch1,11
+02,16 18,CHOICE@576,5586,10836,18:618,forest,,,,unmatched,NO_PATH,,,15,GOTO:19,script-ch1_1:579@ch1,script-ch1_1:592@ch1,11
+02,17 19,GOTO@610,10835,5598,19:673,forest,,,,unmatched,NO_PATH,,,16,GOTO:20,script-ch1_1:687@ch1,script-ch1_1:693@ch1,11
+02,18 19,GOTO@665,10842,5598,19:673,forest,,,,unmatched,CHECK_PATH,script-ch1_1:690 script-ch1_1:693,,16,GOTO:20,script-ch1_1:690@ch1,script-ch1_1:693@ch1,11
+02,19 20,GOTO@685,5600,10844,20:692 20:695 20:698 20:702 20:705 20:709 20:714 20:726,yard_night yard_night_blurred yard_night yard_night_blurred yard_night yard_night ha_sick si_room_night,,,,unmatched,NO_PATH,,,17 18,CHOICE:21 CHOICE:22 CHOICE:23,script-ch1_1:702@ch1,script-ch1_2:13@ch1_2,11
+02,20 21,CHOICE@779,10847,10848,21:790,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_2:81 script-ch1_2:86 script-ch1_2:88,,19,GOTO:24,script-ch1_2:81@ch1_2,script-ch1_2:88@ch1_2,11
+02,20 22,CHOICE@780,10847,10849,22:810,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_2:81 script-ch1_2:128 script-ch1_2:130,,19,GOTO:24,script-ch1_2:81@ch1_2,script-ch1_2:130@ch1_2,11
+02,20 23,CHOICE@781,10847,10850,23:832,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_2:81 script-ch1_2:108 script-ch1_2:110,,19,GOTO:24,script-ch1_2:81@ch1_2,script-ch1_2:110@ch1_2,11
+02,21 24,GOTO@802,4031,4035,24:851,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_2:103 script-ch1_2:151,,20,MOVEINIT:28 MAPDEST:1224 MAPDEST:1229 MAPDEST:1234,script-ch1_2:103@ch1_2,script-ch1_2:151@ch1_2,11
+02,22 24,GOTO@824,4032,4035,24:851,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_2:144 script-ch1_2:151,,20,MOVEINIT:28 MAPDEST:1224 MAPDEST:1229 MAPDEST:1234,script-ch1_2:144@ch1_2,script-ch1_2:151@ch1_2,11
+02,23 24,GOTO@843,4034,4035,24:851,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_2:124 script-ch1_2:151,,20,MOVEINIT:28 MAPDEST:1224 MAPDEST:1229 MAPDEST:1234,script-ch1_2:124@ch1_2,script-ch1_2:151@ch1_2,11
+02,25 1224,GOTO@967,,14372,25:954 25:960 25:964 1224:3635,hallway_night hallway_night hallway_night hallway_night,,,,unbounded,NO_PREV,,,,CHOICE:1225 CHOICE:1226 CHOICE:1227,,script-ch1_3:25@si_room_ch1_3,X1
+02,26 1229,GOTO@986,,9341,26:973 26:979 26:983 1229:3772,hallway_night hallway_night hallway_night louise_room_night,,,,unbounded,NO_PREV,,,,CHOICE:1230 CHOICE:1231 CHOICE:1232,,script-ch1_3:181@l_room_ch1_3,X1
+02,27 1234,GOTO@1005,,3956,27:992 27:998 27:1002 1234:3897,hallway_night hallway_night hallway_night hallway_down_night,,,,unbounded,NO_PREV,,,,CHOICE:1235 CHOICE:1236 CHOICE:1237,,script-ch1_3:333@hallway_ch1_3,X1
+02,28 29,GOTO@1068,5621,10870,29:1073,sky,,,,unmatched,INFERRED_SAME,script-ch1_4:89 script-ch1_4:92>ch1_5 script-ch1_5:2=ch1_5 script-ch1_5:4,sky,24,CHOICE:30 CHOICE:31 CHOICE:32,script-ch1_4:89@ch1_4,script-ch1_5:4@ch1_5,11
+02,29 30,CHOICE@1130,10884,10885,30:1139,si_wakeup_2,,,,unmatched,CHECK_PATH,script-ch1_5:85 script-ch1_5:90 script-ch1_5:91,,28,GOTO:33,script-ch1_5:85@ch1_5,script-ch1_5:91@ch1_5,11
+02,29 31,CHOICE@1131,10884,10889,31:1168,si_wakeup_2,,,,unmatched,CHECK_PATH,script-ch1_5:85 script-ch1_5:190 script-ch1_5:193,,28,GOTO:33,script-ch1_5:85@ch1_5,script-ch1_5:193@ch1_5,11
+02,29 32,CHOICE@1132,10884,10896,32:1237,si_wakeup_2,,,,unmatched,CHECK_PATH,script-ch1_5:85 script-ch1_5:115 script-ch1_5:118,,28,GOTO:33,script-ch1_5:85@ch1_5,script-ch1_5:118@ch1_5,11
+02,30 33,GOTO@1162,5624,14525,33:1286,louise_room,,,,unmatched,NO_PATH,,,29,GOTO:34,script-ch1_5:259@ch1_5,script-ch1_5:267@ch1_5,11
+02,31 33,GOTO@1231,5629,14525,33:1286,louise_room,,,,unmatched,NO_PATH,,,29,GOTO:34,script-ch1_5:252@ch1_5,script-ch1_5:267@ch1_5,11
+02,32 33,GOTO@1278,5632,14525,33:1286,louise_room,,,,unmatched,CHECK_PATH,script-ch1_5:261 script-ch1_5:267,,29,GOTO:34,script-ch1_5:261@ch1_5,script-ch1_5:267@ch1_5,11
+02,33 34,GOTO@1307,14527,10907,34:1312,si_room,,,,unmatched,INFERRED_SAME,script-ch1_5:286 script-ch1_5:291>ch1_6 script-ch1_6:2=ch1_6 script-ch1_6:5,si_room,30 31 32,CHOICE:35 CHOICE:36 CHOICE:37 CHOICE:38,script-ch1_5:286@ch1_5,script-ch1_6:5@ch1_6,11
+02,34 35,CHOICE@1366,5634,10913,35:1378,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:49 script-ch1_6:170 script-ch1_6:173,,33,GOTO:39,script-ch1_6:49@ch1_6,script-ch1_6:173@ch1_6,11
+02,34 36,CHOICE@1367,5634,10915,36:1408,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:49 script-ch1_6:68 script-ch1_6:70,,33,GOTO:39,script-ch1_6:49@ch1_6,script-ch1_6:70@ch1_6,11
+02,34 37,CHOICE@1368,5634,10918,37:1429,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:49 script-ch1_6:88 script-ch1_6:90,,33,GOTO:39,script-ch1_6:49@ch1_6,script-ch1_6:90@ch1_6,11
+02,34 38,CHOICE@1369,5634,10921,38:1466,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:49 script-ch1_6:128 script-ch1_6:130,,33,GOTO:39,script-ch1_6:49@ch1_6,script-ch1_6:130@ch1_6,11
+02,35 39,GOTO@1400,5636,5643,39:1502,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:200 script-ch1_6:206,,34,GOTO:40,script-ch1_6:200@ch1_6,script-ch1_6:206@ch1_6,11
+02,36 39,GOTO@1421,10917,5643,39:1502,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:85 script-ch1_6:206,,34,GOTO:40,script-ch1_6:85@ch1_6,script-ch1_6:206@ch1_6,11
+02,37 39,GOTO@1458,10920,5643,39:1502,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:125 script-ch1_6:206,,34,GOTO:40,script-ch1_6:125@ch1_6,script-ch1_6:206@ch1_6,11
+02,38 39,GOTO@1496,3113,5643,39:1502,si_room,,,,unmatched,CHECK_PATH,script-ch1_6:165 script-ch1_6:206,,34,GOTO:40,script-ch1_6:165@ch1_6,script-ch1_6:206@ch1_6,11
+02,39 40,GOTO@1603,14533,5653,40:1609 40:1611,ha_hug_2 ha_hug_3,,,,unmatched,CHECK_PATH,script-ch1_6:322 script-ch1_6:328,ha_hug_3,35 36 37 38,CHOICE:41 CHOICE:42,script-ch1_6:322@ch1_6,script-ch1_6:328@ch1_6,11
+02,40 41,CHOICE@1732,10932,10933,41:1740,butterbrot,,,,unmatched,CHECK_PATH,script-ch1_6:431 script-ch1_6:435 script-ch1_6:436,,39,GOTO:43,script-ch1_6:431@ch1_6,script-ch1_6:436@ch1_6,11
+02,40 42,CHOICE@1733,10932,10935,42:1834,butterbrot,,,,unmatched,CHECK_PATH,script-ch1_6:431 script-ch1_6:465 script-ch1_6:466,,39,GOTO:43,script-ch1_6:431@ch1_6,script-ch1_6:466@ch1_6,11
+02,41 43,GOTO@1828,5663,5666,43:1867,ready_to_blow,,,,unmatched,CHECK_PATH,script-ch1_6:462 script-ch1_6:495,,40,GOTO:44,script-ch1_6:462@ch1_6,script-ch1_6:495@ch1_6,11
+02,42 43,GOTO@1861,10937,5666,43:1867,ready_to_blow,,,,unmatched,CHECK_PATH,script-ch1_6:492 script-ch1_6:495,,40,GOTO:44,script-ch1_6:492@ch1_6,script-ch1_6:495@ch1_6,11
+02,43 44,GOTO@1914,15549,4371,44:1919,yard,,,,unmatched,INFERRED_SAME,script-ch1_6:515 script-ch1_6:518>ch1_7 script-ch1_7:2=ch1_7 script-ch1_7:4,yard,41 42,CHOICE:45 CHOICE:46 CHOICE:47,script-ch1_6:515@ch1_6,script-ch1_7:4@ch1_7,11
+02,44 45,CHOICE@2013,4381,10943,45:2023,osman_cabinet,,,,unmatched,CHECK_PATH,script-ch1_7:118 script-ch1_7:261 script-ch1_7:263,,43,GOTO:48,script-ch1_7:118@ch1_7,script-ch1_7:263@ch1_7,11
+02,44 46,CHOICE@2014,4381,10946,46:2064,osman_cabinet,,,,unmatched,CHECK_PATH,script-ch1_7:118 script-ch1_7:164 script-ch1_7:166,,43,GOTO:48,script-ch1_7:118@ch1_7,script-ch1_7:166@ch1_7,11
+02,44 47,CHOICE@2015,4381,10950,47:2137,osman_cabinet,,,,unmatched,CHECK_PATH,script-ch1_7:118 script-ch1_7:124 script-ch1_7:126,,43,GOTO:48,script-ch1_7:118@ch1_7,script-ch1_7:126@ch1_7,11
+02,45 48,GOTO@2057,5679,14548,48:2166,osman_cabinet,,,,unmatched,NO_PATH,,,44,GOTO:49,script-ch1_7:314@ch1_7,script-ch1_7:318@ch1_7,11
+02,46 48,GOTO@2130,14545,14548,48:2166,osman_cabinet,,,,unmatched,CHECK_PATH,script-ch1_7:255 script-ch1_7:318,,44,GOTO:49,script-ch1_7:255@ch1_7,script-ch1_7:318@ch1_7,11
+02,47 48,GOTO@2160,5686,14548,48:2166,osman_cabinet,,,,unmatched,CHECK_PATH,script-ch1_7:161 script-ch1_7:318,,44,GOTO:49,script-ch1_7:161@ch1_7,script-ch1_7:318@ch1_7,11
+02,48 49,GOTO@2182,5687,1461,49:2187,hallway_down,,,,unmatched,CHECK_PATH,script-ch1_7:325 script-ch1_7:330>ch1_8 script-ch1_8:2=ch1_8 script-ch1_8:5,hallway_down_night,45 46 47,MOVEINIT:54 MAPDEST:1240 MAPDEST:1245 MAPDEST:1250 MAPDEST:1255,script-ch1_7:325@ch1_7,script-ch1_8:5@ch1_8,11
+02,50 1240,GOTO@2293,,9378,50:2280 50:2286 50:2290 1240:4019,hallway_down hallway_down hallway_down library,,,,unbounded,NO_PREV,,,,CHOICE:1241 CHOICE:1242 CHOICE:1243,,script-ch1_8:129@library_ch1_8,X1
+02,51 1245,GOTO@2312,,9405,51:2299 51:2305 51:2309 1245:4169,hallway_down hallway_down hallway_down hallway_down,,,,unbounded,NO_PREV,,,,CHOICE:1246 CHOICE:1247 CHOICE:1248,,script-ch1_8:308@k_room_ch1_8,X1
+02,52 1250,GOTO@2329,,1837,52:2318 52:2321 52:2326 1250:4341,hallway_down hallway_down hallway_down louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1251 CHOICE:1252 CHOICE:1253,,script-ch1_8:502@l_room_ch1_8,X1
+02,53 1255,GOTO@2348,,9453,53:2335 53:2341 53:2345 1255:4548,hallway_down hallway_down hallway_down hallway_down,,,,unbounded,NO_PREV,,,,,,script-ch1_8:755@hallway_ch1_8,X1
+02,54 55,CHOICE@2406,10957,10958,55:2416,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:80 script-ch1_9:101 script-ch1_9:103,,49,GOTO:57,script-ch1_9:80@ch1_9,script-ch1_9:103@ch1_9,11
+02,54 56,CHOICE@2407,10957,10960,56:2431,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:80 script-ch1_9:84 script-ch1_9:86,,49,GOTO:57,script-ch1_9:80@ch1_9,script-ch1_9:86@ch1_9,11
+02,55 57,GOTO@2423,10959,5703,57:2448,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:113 script-ch1_9:117,,54,CHOICE:58 CHOICE:59,script-ch1_9:113@ch1_9,script-ch1_9:117@ch1_9,11
+02,56 57,GOTO@2440,10961,5703,57:2448,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:95 script-ch1_9:117,,54,CHOICE:58 CHOICE:59,script-ch1_9:95@ch1_9,script-ch1_9:117@ch1_9,11
+02,57 58,CHOICE@2535,10973,10974,58:2545,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:264 script-ch1_9:318 script-ch1_9:320,,55 56,GOTO:60,script-ch1_9:264@ch1_9,script-ch1_9:320@ch1_9,11
+02,57 59,CHOICE@2536,10973,10976,59:2562,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:264 script-ch1_9:268 script-ch1_9:270,,55 56,GOTO:60,script-ch1_9:264@ch1_9,script-ch1_9:270@ch1_9,11
+02,58 60,GOTO@2554,10975,10979,60:2598,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:330 script-ch1_9:333,,57,GOTO:61,script-ch1_9:330@ch1_9,script-ch1_9:333@ch1_9,11
+02,59 60,GOTO@2590,5716,10979,60:2598,louise_room,,,,unmatched,CHECK_PATH,script-ch1_9:315 script-ch1_9:333,,57,GOTO:61,script-ch1_9:315@ch1_9,script-ch1_9:333@ch1_9,11
+02,60 61,GOTO@2631,3144,15883,61:2636,sky_night,,,,unmatched,INFERRED_SAME,script-ch1_9:365 script-ch1_9:369,sky_night,58 59,GOTO:62,script-ch1_9:365@ch1_9,script-ch1_9:369@ch1_9,11
+02,61 62,GOTO@2654,14144,,62:2659,sky,,,,unbounded,NO_NEXT,,,60,DATE:1009 DATE:1014 DATE:1019 DATE:1024 DATE:1029 DATE:68,script-ch1_9:387@ch1_9,,1X
+02,63 1009,GOTO@2707,,8200,63:2689 63:2697 63:2699 1009:2824,louise_room black black louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1010 CHOICE:1011 CHOICE:1012,,script-ch1_10:50@date_louise_1,X1
+02,64 1014,GOTO@2735,,14171,64:2717 64:2725 64:2727 1014:2954,louise_room black black forest,,,,unbounded,NO_PREV,,,,CHOICE:1015 CHOICE:1016 CHOICE:1017,,script-ch1_10:197@date_siesta_1,X1
+02,65 1019,GOTO@2763,,8237,65:2745 65:2753 65:2755 1019:3078,louise_room black black room_empty,,,,unbounded,NO_PREV,,,,CHOICE:1020 CHOICE:1021 CHOICE:1022,,script-ch1_10:352@date_tabitha_1,X1
+02,66 1024,GOTO@2791,,8263,66:2773 66:2781 66:2783 1024:3289,louise_room black black room,,,,unbounded,NO_PREV,,,,CHOICE:1025 CHOICE:1026 CHOICE:1027,,script-ch1_10:589@date_kirche_1,X1
+02,67 1029,GOTO@2819,,8287,67:2801 67:2809 67:2811 1029:3474,louise_room black black louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1030 CHOICE:1031 CHOICE:1032,,script-ch1_10:815@date_haruna_1,X1
+02,1009 1010,CHOICE@2852,8205,8206,1010:2863,louise_room,,,,unmatched,NO_PATH,,,62 63,GOTO:1013,script-ch1_10:95@date_louise_1,script-ch1_10:100@date_louise_1,11
+02,1009 1011,CHOICE@2853,8205,8209,1011:2882,louise_room,,,,unmatched,CHECK_PATH,script-ch1_10:95 script-ch1_10:147 script-ch1_10:149,,62 63,GOTO:1013,script-ch1_10:95@date_louise_1,script-ch1_10:149@date_louise_1,11
+02,1009 1012,CHOICE@2854,8205,8213,1012:2903,louise_room,,,,unmatched,NO_PATH,,,62 63,GOTO:1013,script-ch1_10:95@date_louise_1,script-ch1_10:124@date_louise_1,11
+02,1010 1013,GOTO@2874,4649,8216,1013:2922,louise_room,,,,unmatched,CHECK_PATH,script-ch1_10:119 script-ch1_10:177,,1009,GOTO:68,script-ch1_10:119@date_louise_1,script-ch1_10:177@date_louise_1,11
+02,1011 1013,GOTO@2895,4653,8216,1013:2922,louise_room,,,,unmatched,CHECK_PATH,script-ch1_10:173 script-ch1_10:177,,1009,GOTO:68,script-ch1_10:173@date_louise_1,script-ch1_10:177@date_louise_1,11
+02,1012 1013,GOTO@2914,4656,8216,1013:2922,louise_room,,,,unmatched,CHECK_PATH,script-ch1_10:144 script-ch1_10:177,,1009,GOTO:68,script-ch1_10:144@date_louise_1,script-ch1_10:177@date_louise_1,11
+02,1013 68,GOTO@2949,8217,10982,1013:2936 68:10 68:13 68:16 68:20 68:23 68:30 68:34,hallway white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1010 1011 1012,CHOICE:69 CHOICE:70 CHOICE:71,script-ch1_10:183@date_louise_1,script-ch2_1:14@ch2,11
+02,1014 1015,CHOICE@2982,8223,8224,1015:2993,forest,,,,unmatched,CHECK_PATH,script-ch1_10:242 script-ch1_10:246 script-ch1_10:248,,62 64,GOTO:1018,script-ch1_10:242@date_siesta_1,script-ch1_10:248@date_siesta_1,11
+02,1014 1016,CHOICE@2983,8223,8230,1016:3020,forest,,,,unmatched,CHECK_PATH,script-ch1_10:242 script-ch1_10:307 script-ch1_10:308,,62 64,GOTO:1018,script-ch1_10:242@date_siesta_1,script-ch1_10:308@date_siesta_1,11
+02,1014 1017,CHOICE@2984,8223,8233,1017:3040,forest,,,,unmatched,CHECK_PATH,script-ch1_10:242 script-ch1_10:286 script-ch1_10:287,,62 64,GOTO:1018,script-ch1_10:242@date_siesta_1,script-ch1_10:287@date_siesta_1,11
+02,1015 1018,GOTO@3012,8229,14188,1018:3058,forest,,,,unmatched,CHECK_PATH,script-ch1_10:283 script-ch1_10:334,,1014,GOTO:68,script-ch1_10:283@date_siesta_1,script-ch1_10:334@date_siesta_1,11
+02,1016 1018,GOTO@3032,14184,14188,1018:3058,forest,,,,unmatched,CHECK_PATH,script-ch1_10:330 script-ch1_10:334,,1014,GOTO:68,script-ch1_10:330@date_siesta_1,script-ch1_10:334@date_siesta_1,11
+02,1017 1018,GOTO@3050,8235,14188,1018:3058,forest,,,,unmatched,CHECK_PATH,script-ch1_10:304 script-ch1_10:334,,1014,GOTO:68,script-ch1_10:304@date_siesta_1,script-ch1_10:334@date_siesta_1,11
+02,1018 68,GOTO@3073,14189,10982,68:10 68:13 68:16 68:20 68:23 68:30 68:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1015 1016 1017,CHOICE:69 CHOICE:70 CHOICE:71,script-ch1_10:342@date_siesta_1,script-ch2_1:14@ch2,11
+02,1019 1020,CHOICE@3115,8242,8243,1020:3124,t_library_read,,,,unmatched,CHECK_PATH,script-ch1_10:397 script-ch1_10:401 script-ch1_10:402,,62 65,GOTO:1023,script-ch1_10:397@date_tabitha_1,script-ch1_10:402@date_tabitha_1,11
+02,1019 1021,CHOICE@3116,8242,8249,1021:3161,t_library_read,,,,unmatched,CHECK_PATH,script-ch1_10:397 script-ch1_10:524 script-ch1_10:525,,62 65,GOTO:1023,script-ch1_10:397@date_tabitha_1,script-ch1_10:525@date_tabitha_1,11
+02,1019 1022,CHOICE@3117,8242,8255,1022:3211,t_library_read,,,,unmatched,CHECK_PATH,script-ch1_10:397 script-ch1_10:458 script-ch1_10:459,,62 65,GOTO:1023,script-ch1_10:397@date_tabitha_1,script-ch1_10:459@date_tabitha_1,11
+02,1020 1023 68,GOTO@3155 GOTO@3284,8248,10982,1023:3272 68:10 68:13 68:16 68:20 68:23 68:30 68:34,t_library_read white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1019,CHOICE:69 CHOICE:70 CHOICE:71,script-ch1_10:447@date_tabitha_1,script-ch2_1:14@ch2,11
+02,1021 1023 68,GOTO@3205 GOTO@3284,8254,10982,1021:3199 1023:3272 68:10 68:13 68:16 68:20 68:23 68:30 68:34,t_library_read t_library_read white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1019,CHOICE:69 CHOICE:70 CHOICE:71,script-ch1_10:572@date_tabitha_1,script-ch2_1:14@ch2,11
+02,1022 1023 68,GOTO@3266 GOTO@3284,8262,10982,1022:3263 1023:3272 68:10 68:13 68:16 68:20 68:23 68:30 68:34,t_library_read t_library_read white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1019,CHOICE:69 CHOICE:70 CHOICE:71,script-ch1_10:516@date_tabitha_1,script-ch2_1:14@ch2,11
+02,1023 68,GOTO@3284,,10982,1023:3272 68:10 68:13 68:16 68:20 68:23 68:30 68:34,t_library_read white overlay overlay overlay white white sky,,,,unbounded,NO_PREV,,,1020 1021 1022,CHOICE:69 CHOICE:70 CHOICE:71,,script-ch2_1:14@ch2,X1
+02,1024 1025,CHOICE@3380,8274,8275,1025:3391,town_square,,,,unmatched,CHECK_PATH,script-ch1_10:703 script-ch1_10:707 script-ch1_10:708,,62 66,GOTO:1028,script-ch1_10:703@date_kirche_1,script-ch1_10:708@date_kirche_1,11
+02,1024 1026,CHOICE@3381,8274,8279,1026:3414,town_square,,,,unmatched,CHECK_PATH,script-ch1_10:703 script-ch1_10:767 script-ch1_10:768,,62 66,GOTO:1028,script-ch1_10:703@date_kirche_1,script-ch1_10:768@date_kirche_1,11
+02,1024 1027,CHOICE@3382,8274,8283,1027:3436,town_square,,,,unmatched,CHECK_PATH,script-ch1_10:703 script-ch1_10:740 script-ch1_10:741,,62 66,GOTO:1028,script-ch1_10:703@date_kirche_1,script-ch1_10:741@date_kirche_1,11
+02,1025 1028,GOTO@3406,8278,2755,1028:3456,town_square,,,,unmatched,CHECK_PATH,script-ch1_10:735 script-ch1_10:801,,1024,GOTO:68,script-ch1_10:735@date_kirche_1,script-ch1_10:801@date_kirche_1,11
+02,1026 1028,GOTO@3428,2751,2755,1028:3456,town_square,,,,unmatched,CHECK_PATH,script-ch1_10:795 script-ch1_10:801,,1024,GOTO:68,script-ch1_10:795@date_kirche_1,script-ch1_10:801@date_kirche_1,11
+02,1027 1028,GOTO@3448,2754,2755,1028:3456,town_square,,,,unmatched,CHECK_PATH,script-ch1_10:762 script-ch1_10:801,,1024,GOTO:68,script-ch1_10:762@date_kirche_1,script-ch1_10:801@date_kirche_1,11
+02,1028 68,GOTO@3469,8286,10982,68:10 68:13 68:16 68:20 68:23 68:30 68:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1025 1026 1027,CHOICE:69 CHOICE:70 CHOICE:71,script-ch1_10:805@date_kirche_1,script-ch2_1:14@ch2,11
+02,1029 1030,CHOICE@3531,8297,8298,1030:3542,yard_night,,,,unmatched,CHECK_PATH,script-ch1_10:876 script-ch1_10:880 script-ch1_10:881,,62 67,GOTO:1033,script-ch1_10:876@date_haruna_1,script-ch1_10:881@date_haruna_1,11
+02,1029 1031,CHOICE@3532,8297,8300,1031:3557,yard_night,,,,unmatched,CHECK_PATH,script-ch1_10:876 script-ch1_10:918 script-ch1_10:919,,62 67,GOTO:1033,script-ch1_10:876@date_haruna_1,script-ch1_10:919@date_haruna_1,11
+02,1029 1032,CHOICE@3533,8297,8302,1032:3572,yard_night,,,,unmatched,NO_PATH,,,62 67,GOTO:1033,script-ch1_10:876@date_haruna_1,script-ch1_10:897@date_haruna_1,11
+02,1030 1033,GOTO@3549,8299,1602,1033:3590 1033:3598,yard_night ha_moon,,,,unmatched,CHECK_PATH,script-ch1_10:893 script-ch1_10:936,ha_moon,1029,GOTO:68,script-ch1_10:893@date_haruna_1,script-ch1_10:936@date_haruna_1,11
+02,1031 1033,GOTO@3564,1598,1602,1033:3590 1033:3598,yard_night ha_moon,,,,unmatched,CHECK_PATH,script-ch1_10:931 script-ch1_10:936,ha_moon,1029,GOTO:68,script-ch1_10:931@date_haruna_1,script-ch1_10:936@date_haruna_1,11
+02,1032 1033,GOTO@3582,1601,1602,1033:3590 1033:3598,yard_night ha_moon,,,,unmatched,CHECK_PATH,script-ch1_10:915 script-ch1_10:936,ha_moon,1029,GOTO:68,script-ch1_10:915@date_haruna_1,script-ch1_10:936@date_haruna_1,11
+02,1033 68,GOTO@3630,1605,10982,68:10 68:13 68:16 68:20 68:23 68:30 68:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1030 1031 1032,CHOICE:69 CHOICE:70 CHOICE:71,script-ch1_10:959@date_haruna_1,script-ch2_1:14@ch2,11
+02,1224 1225,CHOICE@3681,9329,9330,1225:3692,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:87 script-ch1_3:91 script-ch1_3:92,,24 25,GOTO:1228,script-ch1_3:87@si_room_ch1_3,script-ch1_3:92@si_room_ch1_3,11
+02,1224 1226,CHOICE@3682,9329,9333,1226:3709,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:87 script-ch1_3:118 script-ch1_3:119,,24 25,GOTO:1228,script-ch1_3:87@si_room_ch1_3,script-ch1_3:119@si_room_ch1_3,11
+02,1224 1227,CHOICE@3683,9329,9335,1227:3727,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:87 script-ch1_3:111 script-ch1_3:113,,24 25,GOTO:1228,script-ch1_3:87@si_room_ch1_3,script-ch1_3:113@si_room_ch1_3,11
+02,1225 1228,GOTO@3701,14383,14387,1228:3739,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:108 script-ch1_3:138,,1224,,script-ch1_3:108@si_room_ch1_3,script-ch1_3:138@si_room_ch1_3,11
+02,1226 1228,GOTO@3719,14385,14387,1228:3739,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:134 script-ch1_3:138,,1224,,script-ch1_3:134@si_room_ch1_3,script-ch1_3:138@si_room_ch1_3,11
+02,1227 1228,GOTO@3731,14386,14387,1228:3739,si_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:116 script-ch1_3:138,,1224,,script-ch1_3:116@si_room_ch1_3,script-ch1_3:138@si_room_ch1_3,11
+02,1229 1230,CHOICE@3805,9348,9349,1230:3816,louise_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:237 script-ch1_3:241 script-ch1_3:243,,24 26,GOTO:1233,script-ch1_3:237@l_room_ch1_3,script-ch1_3:243@l_room_ch1_3,11
+02,1229 1231,CHOICE@3806,9348,9351,1231:3832,louise_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:237 script-ch1_3:288 script-ch1_3:289,,24 26,GOTO:1233,script-ch1_3:237@l_room_ch1_3,script-ch1_3:289@l_room_ch1_3,11
+02,1229 1232,CHOICE@3807,9348,9354,1232:3851,louise_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:237 script-ch1_3:256 script-ch1_3:258,,24 26,GOTO:1233,script-ch1_3:237@l_room_ch1_3,script-ch1_3:258@l_room_ch1_3,11
+02,1230 1233,GOTO@3824,4903,4910,1233:3876,louise_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:253 script-ch1_3:312,,1229,,script-ch1_3:253@l_room_ch1_3,script-ch1_3:312@l_room_ch1_3,11
+02,1231 1233,GOTO@3843,4905,4910,1233:3876,louise_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:304 script-ch1_3:312,,1229,,script-ch1_3:304@l_room_ch1_3,script-ch1_3:312@l_room_ch1_3,11
+02,1232 1233,GOTO@3868,4909,4910,1233:3876,louise_room_night,,,,unmatched,CHECK_PATH,script-ch1_3:285 script-ch1_3:312,,1229,,script-ch1_3:285@l_room_ch1_3,script-ch1_3:312@l_room_ch1_3,11
+02,1234 1235,CHOICE@3924,9365,9366,1235:3935,hallway_down_night,,,,unmatched,NO_PATH,,,24 27,GOTO:1238,script-ch1_3:377@hallway_ch1_3,script-ch1_3:423@hallway_ch1_3,11
+02,1234 1236,CHOICE@3925,9365,9369,1236:3954,hallway_down_night,,,,unmatched,NO_PATH,,,24 27,GOTO:1238,script-ch1_3:377@hallway_ch1_3,script-ch1_3:404@hallway_ch1_3,11
+02,1234 1237,CHOICE@3926,9365,9372,1237:3972,hallway_down_night,,,,unmatched,NO_PATH,,,24 27,GOTO:1238,script-ch1_3:377@hallway_ch1_3,script-ch1_3:382@hallway_ch1_3,11
+02,1235 1238,GOTO@3946,9368,3969,1238:3991,hallway_down_night,,,,unmatched,CHECK_PATH,script-ch1_3:440 script-ch1_3:444,,1234,,script-ch1_3:440@hallway_ch1_3,script-ch1_3:444@hallway_ch1_3,11
+02,1236 1238,GOTO@3964,9371,3969,1238:3991,hallway_down_night,,,,unmatched,CHECK_PATH,script-ch1_3:419 script-ch1_3:444,,1234,,script-ch1_3:419@hallway_ch1_3,script-ch1_3:444@hallway_ch1_3,11
+02,1237 1238,GOTO@3983,9374,3969,1238:3991,hallway_down_night,,,,unmatched,CHECK_PATH,script-ch1_3:399 script-ch1_3:444,,1234,,script-ch1_3:399@hallway_ch1_3,script-ch1_3:444@hallway_ch1_3,11
+02,1240 1241,CHOICE@4056,9383,9384,1241:4065,t_library_read,,,,unmatched,CHECK_PATH,script-ch1_8:159 script-ch1_8:169 script-ch1_8:172,,49 50,GOTO:1244,script-ch1_8:159@library_ch1_8,script-ch1_8:172@library_ch1_8,11
+02,1240 1242,CHOICE@4057,9383,9390,1242:4088,t_library_read,,,,unmatched,NO_PATH,,,49 50,GOTO:1244,script-ch1_8:159@library_ch1_8,script-ch1_8:205@library_ch1_8,11
+02,1240 1243,CHOICE@4058,9383,9396,1243:4121,t_library_read,,,,unmatched,CHECK_PATH,script-ch1_8:159 script-ch1_8:244 script-ch1_8:247,,49 50,GOTO:1244,script-ch1_8:159@library_ch1_8,script-ch1_8:247@library_ch1_8,11
+02,1241 1244,GOTO@4082,15410,9403,1244:4152,t_library_read_2,,,,unmatched,CHECK_PATH,script-ch1_8:199 script-ch1_8:290,,1240,,script-ch1_8:199@library_ch1_8,script-ch1_8:290@library_ch1_8,11
+02,1242 1244,GOTO@4115,9395,9403,1242:4110 1244:4152,t_library_read t_library_read_2,,,,unmatched,CHECK_PATH,script-ch1_8:236 script-ch1_8:290,t_library_read,1240,,script-ch1_8:236@library_ch1_8,script-ch1_8:290@library_ch1_8,11
+02,1243 1244,GOTO@4146,15416,9403,1244:4152,t_library_read_2,,,,unmatched,CHECK_PATH,script-ch1_8:286 script-ch1_8:290,,1240,,script-ch1_8:286@library_ch1_8,script-ch1_8:290@library_ch1_8,11
+02,1245 1246,CHOICE@4202,9410,2905,1246:4213,room,,,,unmatched,CHECK_PATH,script-ch1_8:344 script-ch1_8:348 script-ch1_8:352,black,49 51,GOTO:1249,script-ch1_8:344@k_room_ch1_8,script-ch1_8:352@k_room_ch1_8,11
+02,1245 1247,CHOICE@4203,9410,2912,1247:4252,room,,,,unmatched,CHECK_PATH,script-ch1_8:344 script-ch1_8:399 script-ch1_8:405,,49 51,GOTO:1249,script-ch1_8:344@k_room_ch1_8,script-ch1_8:405@k_room_ch1_8,11
+02,1245 1248,CHOICE@4204,9410,9420,1248:4283,room,,,,unmatched,CHECK_PATH,script-ch1_8:344 script-ch1_8:446 script-ch1_8:451,,49 51,GOTO:1249,script-ch1_8:344@k_room_ch1_8,script-ch1_8:451@k_room_ch1_8,11
+02,1246 1249,GOTO@4244,9416,9424,1246:4240 1249:4306,room room,,,,unmatched,NO_PATH,,,1245,,script-ch1_8:394@k_room_ch1_8,script-ch1_8:477@k_room_ch1_8,11
+02,1247 1249,GOTO@4275,9419,9424,1249:4306,room,,,,unmatched,CHECK_PATH,script-ch1_8:443 script-ch1_8:477,,1245,,script-ch1_8:443@k_room_ch1_8,script-ch1_8:477@k_room_ch1_8,11
+02,1248 1249,GOTO@4298,9423,9424,1249:4306,room,,,,unmatched,CHECK_PATH,script-ch1_8:474 script-ch1_8:477,,1245,,script-ch1_8:474@k_room_ch1_8,script-ch1_8:477@k_room_ch1_8,11
+02,1250 1251,CHOICE@4396,9438,9439,1251:4407,louise_room,,,,unmatched,CHECK_PATH,script-ch1_8:602 script-ch1_8:606 script-ch1_8:607,,49 52,GOTO:1254,script-ch1_8:602@l_room_ch1_8,script-ch1_8:607@l_room_ch1_8,11
+02,1250 1252,CHOICE@4397,9438,9445,1252:4437,louise_room,,,,unmatched,CHECK_PATH,script-ch1_8:602 script-ch1_8:693 script-ch1_8:695,,49 52,GOTO:1254,script-ch1_8:602@l_room_ch1_8,script-ch1_8:695@l_room_ch1_8,11
+02,1250 1253,CHOICE@4398,9438,9448,1253:4489,louise_room,,,,unmatched,CHECK_PATH,script-ch1_8:602 script-ch1_8:647 script-ch1_8:648,,49 52,GOTO:1254,script-ch1_8:602@l_room_ch1_8,script-ch1_8:648@l_room_ch1_8,11
+02,1251 1254,GOTO@4429,9444,4926,1254:4525,louise_room,,,,unmatched,CHECK_PATH,script-ch1_8:644 script-ch1_8:733,,1250,,script-ch1_8:644@l_room_ch1_8,script-ch1_8:733@l_room_ch1_8,11
+02,1252 1254,GOTO@4481,4921,4926,1254:4525,louise_room,,,,unmatched,NO_PATH,,,1250,,script-ch1_8:721@l_room_ch1_8,script-ch1_8:733@l_room_ch1_8,11
+02,1253 1254,GOTO@4517,1849,4926,1254:4525,louise_room,,,,unmatched,CHECK_PATH,script-ch1_8:687 script-ch1_8:733,,1250,,script-ch1_8:687@l_room_ch1_8,script-ch1_8:733@l_room_ch1_8,11
+03,101 1256,GOTO@1685,,9455,101:1672 101:1678 101:1682 1256:3996,hallway_down_evening hallway_down_evening hallway_down_evening hallway_evening,,,,unbounded,NO_PREV,,,,CHOICE:1257 CHOICE:1258 CHOICE:1259,,script-ch2_4b:10@hallway_ch2_4,X1
+03,102 1261,GOTO@1704,,9477,102:1691 102:1697 102:1701 1261:4131,hallway_down_evening hallway_down_evening hallway_down_evening kitchen_evening,,,,unbounded,NO_PREV,,,,CHOICE:1262 CHOICE:1263 CHOICE:1264,,script-ch2_4b:189@kitchen_ch2_4,X1
+03,103 1266,GOTO@1723,,9504,103:1710 103:1716 103:1720 1266:4283,hallway_down_evening hallway_down_evening hallway_down_evening yard_evening,,,,unbounded,NO_PREV,,,,CHOICE:1267 CHOICE:1268 CHOICE:1269,,script-ch2_4c:11@yard_ch2_4,X1
+03,104 1271,GOTO@1742,,9524,104:1729 104:1735 104:1739 1271:4409,hallway_down_evening hallway_down_evening hallway_down_evening classroom_evening,,,,unbounded,NO_PREV,,,,CHOICE:1272 CHOICE:1273 CHOICE:1274,,script-ch2_4c:173@classroom_ch2_4,X1
+03,105 1276,GOTO@1761,,1850,105:1748 105:1754 105:1758 1276:4545,hallway_down_evening hallway_down_evening hallway_down_evening ha_sick_3,,,,unbounded,NO_PREV,,,,CHOICE:1277 CHOICE:1278 CHOICE:1279,,script-ch2_4c:357@l_room_ch2_4,X1
+03,121 1281,GOTO@2599,,1868,121:2586 121:2592 121:2596 1281:4650,hallway_night hallway_night hallway_night ha_sick_3,,,,unbounded,NO_PREV,,,,CHOICE:1282 CHOICE:1283 CHOICE:1284,,script-ch2_5b:12@l_room_ch2_5,X1
+03,122 1286,GOTO@2618,,9584,122:2605 122:2611 122:2615 1286:4747,hallway_night hallway_night hallway_night hallway_night,,,,unbounded,NO_PREV,,,,CHOICE:1287 CHOICE:1288 CHOICE:1289,,script-ch2_5b:144@kirche_room_ch2_5,X1
+03,123 1291,GOTO@2637,,9605,123:2624 123:2630 123:2634 1291:4894,hallway_night hallway_night hallway_night hallway_night,,,,unbounded,NO_PREV,,,,CHOICE:1292 CHOICE:1293 CHOICE:1294,,script-ch2_5b:340@tabitha_room_ch2_5,X1
+03,124 1296,GOTO@2656,,9629,124:2643 124:2649 124:2653 1296:5041,hallway_night hallway_night hallway_night hallway_down_night,,,,unbounded,NO_PREV,,,,,,script-ch2_5b:534@corridor_ch2_5,X1
+03,129 130,GOTO@2839,,4393,129:2825 130:2844,louise_room_night yard_night,,,,unbounded,NO_PREV,,,126 127 128,GOTO:131,,script-ch2_6:159@ch2_6_cabinet,X1
+03,130 131,GOTO@2897,4402,,131:2902,sky,,,,unbounded,NO_NEXT,,,129,DATE:1034 DATE:1039 DATE:1044 DATE:1049 DATE:1054 DATE:137,script-ch2_6:211@ch2_6_cabinet,,1X
+03,132 1034,GOTO@2942,,8308,132:2929 132:2935 132:2939 1034:3023,sky sky sky yard,,,,unbounded,NO_PREV,,,,CHOICE:1035 CHOICE:1036 CHOICE:1037,,script-ch2_6:258@date_louise_ch2_6,X1
+03,133 1039,GOTO@2961,,14190,133:2948 133:2954 133:2958 1039:3253,sky sky sky dining_hall,,,,unbounded,NO_PREV,,,,CHOICE:1040 CHOICE:1041 CHOICE:1042,,script-ch2_7:31@date_siesta_ch2_7,X1
+03,134 1044,GOTO@2980,,8365,134:2967 134:2973 134:2977 1044:3439,sky sky sky hallway,,,,unbounded,NO_PREV,,,,CHOICE:1045 CHOICE:1046 CHOICE:1047,,script-ch2_7:223@date_tabitha_ch2_7,X1
+03,135 1049,GOTO@2999,,8409,135:2986 135:2992 135:2996 1049:3673,sky sky sky hallway,,,,unbounded,NO_PREV,,,,CHOICE:1050 CHOICE:1051 CHOICE:1052,,script-ch2_8:73@date_kirche_ch2_8,X1
+03,136 1054,GOTO@3018,,1606,136:3005 136:3011 136:3015 1054:3859,sky sky sky louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1055 CHOICE:1056 CHOICE:1057,,script-ch2_8:250@date_haruna_ch2_8,X1
+03,1038 137,GOTO@3248,4692,2141,137:10 137:13 137:16 137:20 137:23 137:30 137:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1035 1036 1037,CHOICE:138 CHOICE:139 CHOICE:140,script-ch2_7:20@date_louise_ch2_7,script-ch3_1:15@ch3,11
+03,1043 137,GOTO@3434,14222,2141,137:10 137:13 137:16 137:20 137:23 137:30 137:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1040 1041 1042,CHOICE:138 CHOICE:139 CHOICE:140,script-ch2_7:214@ch2_7_siesta_kitchen,script-ch3_1:15@ch3,11
+03,1048 137,GOTO@3668,15293,2141,137:10 137:13 137:16 137:20 137:23 137:30 137:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1045 1046 1047,CHOICE:138 CHOICE:139 CHOICE:140,script-ch2_8:62@ch2_8_tabitha_1048,script-ch3_1:15@ch3,11
+03,1053 137,GOTO@3854,8436,2141,137:10 137:13 137:16 137:20 137:23 137:30 137:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1050 1051 1052,CHOICE:138 CHOICE:139 CHOICE:140,script-ch2_8:240@ch2_8_kirche_1053,script-ch3_1:15@ch3,11
+03,1058 137,GOTO@3991,8457,2141,137:10 137:13 137:16 137:20 137:23 137:30 137:34,white overlay overlay overlay white white sky,,,,unmatched,NO_PATH,,,1055 1056 1057,CHOICE:138 CHOICE:139 CHOICE:140,script-ch2_8:378@ch2_8_haruna_1058,script-ch3_1:15@ch3,11
+04,158 1297,GOTO@787,,9631,158:774 158:780 158:784 1297:3432,classroom classroom classroom hallway_down,,,,unbounded,NO_PREV,,,,CHOICE:1298 CHOICE:1299 CHOICE:1300,,script-ch3_3:18@hallway_ch3_3,X1
+04,159 1302,GOTO@806,,9644,159:793 159:799 159:803 1302:3542,classroom classroom classroom hallway,,,,unbounded,NO_PREV,,,,CHOICE:1303 CHOICE:1304 CHOICE:1305,,script-ch3_3:171@siesta_hallway_ch3_3,X1
+04,160 1307,GOTO@825,,9662,160:812 160:818 160:822 1307:3663,classroom classroom classroom classroom,,,,unbounded,NO_PREV,,,,CHOICE:1308 CHOICE:1309 CHOICE:1310,,script-ch3_3:339@classroom_ch3_3,X1
+04,161 1312,GOTO@844,,9683,161:831 161:837 161:841 1312:3798,classroom classroom classroom yard,,,,unbounded,NO_PREV,,,,CHOICE:1313 CHOICE:1314 CHOICE:1315,,script-ch3_3:595@courtyard_ch3_3,X1
+04,162 1317,GOTO@863,,9695,162:850 162:856 162:860 1317:3897,classroom classroom classroom louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1318 CHOICE:1319 CHOICE:1320,,script-ch3_3:740@l_room_ch3_3,X1
+04,179 1322,GOTO@1590,,1890,179:1577 179:1583 179:1587 1322:4017,hallway hallway hallway louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1323 CHOICE:1324 CHOICE:1325,,script-ch3_5:522@ch3_5_1322,X1
+04,180 1327,GOTO@1609,,959,180:1596 180:1602 180:1606 1327:4141,hallway hallway hallway hallway,,,,unbounded,NO_PREV,,,,CHOICE:1328 CHOICE:1329 CHOICE:1330,,script-ch3_5:718@ch3_5_1327,X1
+04,181 1332,GOTO@1628,,3973,181:1615 181:1621 181:1625 1332:4235,hallway hallway hallway hallway,,,,unbounded,NO_PREV,,,,CHOICE:1333 CHOICE:1334 CHOICE:1335,,script-ch3_5:841@ch3_5_1332,X1
+04,182 1337,GOTO@1647,,1418,182:1634 182:1640 182:1644 1337:4340,hallway hallway hallway kitchen,,,,unbounded,NO_PREV,,,,CHOICE:1338 CHOICE:1339 CHOICE:1340,,script-ch3_5:998@ch3_5_1337,X1
+04,212 213,GOTO@2647,14723,,213:2652 213:2660,sky hallway,,,,unbounded,NO_NEXT,,,211,DATE:1059 DATE:1064 DATE:1069 DATE:1074 DATE:1079 DATE:219,script-ch3_8:386@ch3_8_212,,1X
+04,214 1059,GOTO@2703,,8458,214:2687 214:2696 214:2700 1059:2808,hallway hallway hallway louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1060 CHOICE:1061 CHOICE:1062,,script-ch3_8:506@date_louise_ch3_8,X1
+04,215 1064,GOTO@2728,,8482,215:2712 215:2721 215:2725 1064:2972,hallway hallway hallway yard,,,,unbounded,NO_PREV,,,,CHOICE:1065 CHOICE:1066 CHOICE:1067,,script-ch3_9:26@date_siesta_ch3_9,X1
+04,216 1069,GOTO@2753,,8499,216:2737 216:2746 216:2750 1069:3091,hallway hallway hallway yard,,,,unbounded,NO_PREV,,,,CHOICE:1070 CHOICE:1071 CHOICE:1072,,script-ch3_9:206@date_tabitha_ch3_9,X1
+04,217 1074,GOTO@2778,,8519,217:2762 217:2771 217:2775 1074:3217,hallway hallway hallway hallway,,,,unbounded,NO_PREV,,,,CHOICE:1075 CHOICE:1076 CHOICE:1077,,script-ch3_9:386@date_kirche_ch3_9,X1
+04,218 1079,GOTO@2803,,8532,218:2787 218:2796 218:2800 1079:3338,hallway hallway hallway louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1080 CHOICE:1081 CHOICE:1082,,script-ch3_9:589@date_haruna_ch3_9,X1
+04,1060 219,GOTO@2902,8472,1028,219:10 219:13 219:16 219:20 219:23 219:31 219:43,white overlay overlay overlay white sky osman_cabinet,,,,unmatched,NO_PATH,,,1059,CHOICE:220 CHOICE:221 CHOICE:222,script-ch3_8:639@ch3_8_l_1060,script-ch4_1:38@ch4,11
+04,1061 219,GOTO@2934,8476,1028,219:10 219:13 219:16 219:20 219:23 219:31 219:43,white overlay overlay overlay white sky osman_cabinet,,,,unmatched,NO_PATH,,,1059,CHOICE:220 CHOICE:221 CHOICE:222,script-ch3_8:681@ch3_8_l_1061,script-ch4_1:38@ch4,11
+04,1062 219,GOTO@2967,8481,1028,219:10 219:13 219:16 219:20 219:23 219:31 219:43,white overlay overlay overlay white sky osman_cabinet,,,,unmatched,NO_PATH,,,1059,CHOICE:220 CHOICE:221 CHOICE:222,script-ch3_8:717@ch3_8_l_1062,script-ch4_1:38@ch4,11
+04,1068 219,GOTO@3086,14239,1028,219:10 219:13 219:16 219:20 219:23 219:31 219:43,white overlay overlay overlay white sky osman_cabinet,,,,unmatched,NO_PATH,,,1065 1066 1067,CHOICE:220 CHOICE:221 CHOICE:222,script-ch3_9:191@ch3_9_si_1068,script-ch4_1:38@ch4,11
+04,1073 219,GOTO@3212,8518,1028,219:10 219:13 219:16 219:20 219:23 219:31 219:43,white overlay overlay overlay white sky osman_cabinet,,,,unmatched,NO_PATH,,,1070 1071 1072,CHOICE:220 CHOICE:221 CHOICE:222,script-ch3_9:368@ch3_9_t_1073,script-ch4_1:38@ch4,11
+04,1078 219,GOTO@3333,8531,1028,219:10 219:13 219:16 219:20 219:23 219:31 219:43,white overlay overlay overlay white sky osman_cabinet,,,,unmatched,NO_PATH,,,1075 1076 1077,CHOICE:220 CHOICE:221 CHOICE:222,script-ch3_9:574@ch3_9_k_1078,script-ch4_1:38@ch4,11
+04,1083 219,GOTO@3427,8546,1028,219:10 219:13 219:16 219:20 219:23 219:31 219:43,white overlay overlay overlay white sky osman_cabinet,,,,unmatched,NO_PATH,,,1080 1081 1082,CHOICE:220 CHOICE:221 CHOICE:222,script-ch3_9:710@ch3_9_ha_1083,script-ch4_1:38@ch4,11
+05,226 1342,GOTO@571,,9768,226:558 226:564 226:568 1342:3213,hallway hallway hallway louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1343 CHOICE:1344 CHOICE:1345,,script-ch4_2:329@date_louise_ch4_2,X1
+05,227 1347,GOTO@590,,14430,227:577 227:583 227:587 1347:3344,hallway hallway hallway kitchen,,,,unbounded,NO_PREV,,,,CHOICE:1348 CHOICE:1349 CHOICE:1350,,script-ch4_2b:38@date_siesta_ch4_2,X1
+05,228 1352,GOTO@609,,2974,228:596 228:602 228:606 1352:3465,hallway hallway hallway yard,,,,unbounded,NO_PREV,,,,CHOICE:1353 CHOICE:1354 CHOICE:1355,,script-ch4_2b:221@date_kirche_ch4_2,X1
+05,229 1357,GOTO@628,,15445,229:615 229:621 229:625 1357:3580,hallway hallway hallway hallway,,,,unbounded,NO_PREV,,,,CHOICE:1358 CHOICE:1359 CHOICE:1360,,script-ch4_2b:406@date_tabitha_ch4_2,X1
+05,230 1362,GOTO@647,,1901,230:634 230:640 230:644 1362:3733,hallway hallway hallway louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1363 CHOICE:1364 CHOICE:1365,,script-ch4_2b:629@date_haruna_ch4_2,X1
+05,240 241,GOTO@1141,,11502,240:1132 241:1146,sky sky_evening,,,,unbounded,NO_PREV,,,237 238 239,CHOICE:242 CHOICE:243 CHOICE:244,,script-ch4_3:441@ch4_3_241,X1
+05,246 247,GOTO@1359,6095,14752,247:1367 247:1370 247:1373 247:1377 247:1380 247:1384 247:1388,town_square town_square town_square town_square town_square town_square town,,,,unmatched,NO_PATH,,,245,CHOICE:248 CHOICE:249 CHOICE:250,script-ch4_4:73@ch4_4,script-ch4_4:100@ch4_4_247,11
+05,247 248,CHOICE@1414,2296,11527,248:1426,town,,,,unmatched,NO_PATH,,,246,GOTO:251,script-ch4_4:145@ch4_4_247,script-ch4_4:166@ch4_4_248,11
+05,247 249,CHOICE@1415,2296,11528,249:1449,town,,,,unmatched,NO_PATH,,,246,GOTO:251,script-ch4_4:145@ch4_4_247,script-ch4_4:197@ch4_4_249,11
+05,247 250,CHOICE@1416,2296,11530,250:1480,town,,,,unmatched,NO_PATH,,,246,GOTO:251,script-ch4_4:145@ch4_4_247,script-ch4_4:251@ch4_4_250,11
+05,252 1367,GOTO@1554,,1917,252:1541 252:1547 252:1551 1367:3858,town_square town_square town_square town,,,,unbounded,NO_PREV,,,,CHOICE:1368 CHOICE:1369 CHOICE:1370,,script-ch4_4:375@date_haruna_ch4_4,X1
+05,253 1372,GOTO@1573,,4971,253:1560 253:1566 253:1570 1372:4009,town_square town_square town_square town,,,,unbounded,NO_PREV,,,,CHOICE:1373 CHOICE:1374 CHOICE:1375,,script-ch4_4:683@date_louise_ch4_4,X1
+05,254 1377,GOTO@1592,,14440,254:1579 254:1585 254:1589 1377:4151,town_square town_square town_square town,,,,unbounded,NO_PREV,,,,CHOICE:1378 CHOICE:1379 CHOICE:1380,,script-ch4_4:907@date_siesta_ch4_4,X1
+05,255 1382,GOTO@1611,,9872,255:1598 255:1604 255:1608 1382:4273,town_square town_square town_square town,,,,unbounded,NO_PREV,,,,,,script-ch4_4:1140@date_street_ch4_4,X1
+05,256 257,CHOICE@1866,11544,11545,257:1877,royal_reception_room_evening,,,,unmatched,NO_PATH,,,251,GOTO:260,script-ch4_5:436@ch4_5,script-ch4_5:453@ch4_5_257,11
+05,256 258,CHOICE@1867,11544,11547,258:1896,royal_reception_room_evening,,,,unmatched,NO_PATH,,,251,GOTO:260,script-ch4_5:436@ch4_5,script-ch4_5:480@ch4_5_258,11
+05,256 259,CHOICE@1868,11544,11550,259:1945,royal_reception_room_evening,,,,unmatched,NO_PATH,,,251,GOTO:260,script-ch4_5:436@ch4_5,script-ch4_5:526@ch4_5_259,11
+05,263 264,GOTO@2409,2314,,264:2414,royal_hallway_night,,,,unbounded,NO_NEXT,,,262,DATE:1084 DATE:1089 DATE:1094 DATE:1099 DATE:269,script-ch4_6:622@ch4_6,,1X
+05,265 1084,GOTO@2458,,8547,265:2442 265:2451 265:2455 1084:2553,royal_room_night royal_room_night royal_room_night library_night,,,,unbounded,NO_PREV,,,,CHOICE:1085 CHOICE:1086 CHOICE:1087,,script-ch4_6:706@date_louise_ch4_6,X1
+05,266 1089,GOTO@2483,,8565,266:2467 266:2476 266:2480 1089:2702,royal_room_night royal_room_night royal_room_night royal_hallway_night,,,,unbounded,NO_PREV,,,,CHOICE:1090 CHOICE:1091 CHOICE:1092,,script-ch4_6:926@date_siesta_ch4_6,X1
+05,267 1094,GOTO@2508,,1639,267:2492 267:2501 267:2505 1094:2854,royal_room_night royal_room_night royal_room_night royal_hallway_night,,,,unbounded,NO_PREV,,,,CHOICE:1095 CHOICE:1096 CHOICE:1097,,script-ch4_6:1201@date_haruna_ch4_6,X1
+05,268 1099,GOTO@2533,,8606,268:2517 268:2526 268:2530 1099:3004,royal_room_night royal_room_night royal_room_night royal_hallway_night,,,,unbounded,NO_PREV,,,,CHOICE:1100 CHOICE:1101 CHOICE:1102,,script-ch4_6:1484@date_henrietta_ch4_6,X1
+05,1063 219,GOTO@2548,,1028,1063:2539 219:10 219:13 219:16 219:20 219:23 219:31 219:43,l_sick_3 white overlay overlay overlay white sky osman_cabinet,,,,unbounded,NO_PREV,,,,CHOICE:220 CHOICE:221 CHOICE:222,,script-ch4_1:38@ch4,X1
+05,1088 269,GOTO@2697,4731,2315,269:10 269:13 269:16 269:20 269:23 269:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1085 1086 1087,GOTO:270,script-ch4_6:896@date_louise_ch4_6,script-ch5_1:73@ch5,11
+05,1093 269,GOTO@2849,14262,2315,269:10 269:13 269:16 269:20 269:23 269:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1090 1091 1092,GOTO:270,script-ch4_6:1175@date_siesta_ch4_6,script-ch5_1:73@ch5,11
+05,1098 269,GOTO@2999,1660,2315,269:10 269:13 269:16 269:20 269:23 269:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1095 1096 1097,GOTO:270,script-ch4_6:1456@date_haruna_ch4_6,script-ch5_1:73@ch5,11
+05,1103 269,GOTO@3208,8630,2315,269:10 269:13 269:16 269:20 269:23 269:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1100 1101 1102,GOTO:270,script-ch4_6:1837@date_henrietta_ch4_6,script-ch5_1:73@ch5,11
+05,1367 1368,CHOICE@3901,3947,9843,1368:3912,town,,,,unmatched,NO_PATH,,,251 252,GOTO:1371,script-ch4_4:477@date_haruna_ch4_4,script-ch4_4:499@ch4_4_haruna_1368,11
+05,1367 1369,CHOICE@3902,3947,9845,1369:3934,town,,,,unmatched,NO_PATH,,,251 252,GOTO:1371,script-ch4_4:477@date_haruna_ch4_4,script-ch4_4:537@ch4_4_haruna_1369,11
+05,1367 1370,CHOICE@3903,3947,9847,1370:3956,town,,,,unmatched,NO_PATH,,,251 252,GOTO:1371,script-ch4_4:477@date_haruna_ch4_4,script-ch4_4:575@ch4_4_haruna_1370,11
+05,1372 1373 1376,CHOICE@4022 GOTO@4035,4972,4973,1373:4032 1376:4064,town town,,,,unmatched,NO_PATH,,,251 253,,script-ch4_4:691@date_louise_ch4_4,script-ch4_4:749@ch4_4_louise_1376,11
+05,1372 1374 1376,CHOICE@4023 GOTO@4046,4972,4973,1374:4042 1376:4064,town town,,,,unmatched,NO_PATH,,,251 253,,script-ch4_4:691@date_louise_ch4_4,script-ch4_4:749@ch4_4_louise_1376,11
+05,1372 1375 1376,CHOICE@4024 GOTO@4057,4972,4973,1375:4053 1376:4064,town town,,,,unmatched,NO_PATH,,,251 253,,script-ch4_4:691@date_louise_ch4_4,script-ch4_4:749@ch4_4_louise_1376,11
+05,1373 1376,GOTO@4035,,4973,1373:4032 1376:4064,town town,,,,unbounded,NO_PREV,,,1372,,,script-ch4_4:749@ch4_4_louise_1376,X1
+05,1374 1376,GOTO@4046,,4973,1374:4042 1376:4064,town town,,,,unbounded,NO_PREV,,,1372,,,script-ch4_4:749@ch4_4_louise_1376,X1
+05,1375 1376,GOTO@4057,,4973,1375:4053 1376:4064,town town,,,,unbounded,NO_PREV,,,1372,,,script-ch4_4:749@ch4_4_louise_1376,X1
+05,1377 1378,CHOICE@4183,14447,9864,1378:4194,town,,,,unmatched,NO_PATH,,,251 254,GOTO:1381,script-ch4_4:983@date_siesta_ch4_4,script-ch4_4:1003@ch4_4_siesta_1378,11
+05,1377 1379,CHOICE@4184,14447,9866,1379:4214,town,,,,unmatched,NO_PATH,,,251 254,GOTO:1381,script-ch4_4:983@date_siesta_ch4_4,script-ch4_4:1037@ch4_4_siesta_1379,11
+05,1377 1380,CHOICE@4185,14447,9868,1380:4233,town,,,,unmatched,NO_PATH,,,251 254,GOTO:1381,script-ch4_4:983@date_siesta_ch4_4,script-ch4_4:1068@ch4_4_siesta_1380,11
+06,275 276 279,CHOICE@282 GOTO@296,11604,1304,276:293 279:326,cafe_entrance cafe_entrance,,,,ambiguous,BRANCH_ORDER_VERIFIED,script-ch5_1:497-550,cafe_entrance cafe_entrance,274,GOTO:280,script-ch5_1:489@ch5,script-ch5_1:563@ch5,11
+06,275 277 279,CHOICE@283 GOTO@307,11604,1304,277:304 279:326,cafe_entrance cafe_entrance,,,,ambiguous,BRANCH_ORDER_VERIFIED,script-ch5_1:497-550,cafe_entrance cafe_entrance,274,GOTO:280,script-ch5_1:489@ch5,script-ch5_1:563@ch5,11
+06,275 278 279,CHOICE@284 GOTO@318,11604,1304,278:315 279:326,cafe_entrance cafe_entrance,,,,ambiguous,BRANCH_ORDER_VERIFIED,script-ch5_1:497-550,cafe_entrance cafe_entrance,274,GOTO:280,script-ch5_1:489@ch5,script-ch5_1:563@ch5,11
+06,276 279,GOTO@296,,1304,276:293 279:326,cafe_entrance cafe_entrance,,,,unbounded,NO_PREV,,,275,GOTO:280,,script-ch5_1:563@ch5,X1
+06,277 279,GOTO@307,,1304,277:304 279:326,cafe_entrance cafe_entrance,,,,unbounded,NO_PREV,,,275,GOTO:280,,script-ch5_1:563@ch5,X1
+06,278 279,GOTO@318,,1304,278:315 279:326,cafe_entrance cafe_entrance,,,,unbounded,NO_PREV,,,275,GOTO:280,,script-ch5_1:563@ch5,X1
+06,309 310,GOTO@1504,,15949,309:1494 310:1509,h_w theatre_inside,,,,unbounded,NO_PREV,,,,CHOICE:311 CHOICE:312 CHOICE:313,,script-ch5_3:713@ch5_3,X1
+06,313 314,GOTO@1623,,3270,313:1616 314:1629,theatre_inside theatre_inside,,,,unbounded,NO_PREV,,,310,MOVEINIT:320 MAPDEST:1383 MAPDEST:1388 MAPDEST:1393 MAPDEST:1398 MAPDEST:1403,,script-ch5_3:945@ch5_3,X1
+06,315 1383,GOTO@1680,,15866,315:1667 315:1673 315:1677 1383:4450,theatre_inside_2 theatre_inside_2 theatre_inside_2 theatre_inside,,,,unbounded,NO_PREV,,,,CHOICE:1384 CHOICE:1385 CHOICE:1386,,script-ch5_4:133@ch5_4_a,X1
+06,316 1388 1389,GOTO@1699 CHOICE@4583,,15452,316:1686 316:1692 316:1696 1388:4572 1389:4593,theatre_inside_2 theatre_inside_2 theatre_inside_2 theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,,GOTO:1392,,script-ch5_4:372@ch5_4_b,X1
+06,316 1388 1390,GOTO@1699 CHOICE@4584,,15453,316:1686 316:1692 316:1696 1388:4572 1390:4606,theatre_inside_2 theatre_inside_2 theatre_inside_2 theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,,GOTO:1392,,script-ch5_4:394@ch5_4_b,X1
+06,316 1388 1391,GOTO@1699 CHOICE@4585,,15454,316:1686 316:1692 316:1696 1388:4572 1391:4621,theatre_inside_2 theatre_inside_2 theatre_inside_2 theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,,GOTO:1392,,script-ch5_4:424@ch5_4_b,X1
+06,317 1393,GOTO@1718,,4986,317:1705 317:1711 317:1715 1393:4682,theatre_inside_2 theatre_inside_2 theatre_inside_2 town_square,,,,unbounded,NO_PREV,,,,CHOICE:1394 CHOICE:1395 CHOICE:1396,,script-ch5_4:534@ch5_4_c,X1
+06,318 1398,GOTO@1737,,9902,318:1724 318:1730 318:1734 1398:4835,theatre_inside_2 theatre_inside_2 theatre_inside_2 room_bed,,,,unbounded,NO_PREV,,,,CHOICE:1399 CHOICE:1400 CHOICE:1401,,script-ch5_4:807@ch5_4_d,X1
+06,319 1403,GOTO@1756,,9916,319:1743 319:1749 319:1753 1403:4946,theatre_inside_2 theatre_inside_2 theatre_inside_2 town,,,,unbounded,NO_PREV,,,,CHOICE:1404 CHOICE:1405 CHOICE:1406,,script-ch5_4:1012@ch5_4_e,X1
+06,334 335,GOTO@2233,3291,,335:2238,town_square,,,,unbounded,NO_NEXT,,,331 332 333,MOVEINIT:341 MAPDEST:1408 MAPDEST:1413 MAPDEST:1418 MAPDEST:1423 MAPDEST:1428,script-ch5_5:888@ch5_5,,1X
+06,336 1408,GOTO@2280,,2999,336:2267 336:2273 336:2277 1408:5111,town_square town_square town_square theatre_inside,,,,unbounded,NO_PREV,,,,CHOICE:1409 CHOICE:1410 CHOICE:1411,,script-ch5_6:101@ch5_6,X1
+06,337 1413 1414,GOTO@2299 CHOICE@5245,,9943,337:2286 337:2292 337:2296 1413:5236 1414:5256,town_square town_square town_square theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,,GOTO:1417,,script-ch5_6:352@ch5_6,X1
+06,337 1413 1415,GOTO@2299 CHOICE@5246,,9945,337:2286 337:2292 337:2296 1413:5236 1415:5283,town_square town_square town_square theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,,GOTO:1417,,script-ch5_6:403@ch5_6,X1
+06,337 1413 1416,GOTO@2299 CHOICE@5247,,1444,337:2286 337:2292 337:2296 1413:5236 1416:5309,town_square town_square town_square theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,,GOTO:1417,,script-ch5_6:458@ch5_6,X1
+06,338 1418,GOTO@2318,,14463,338:2305 338:2311 338:2315 1418:5384,town_square town_square town_square town,,,,unbounded,NO_PREV,,,,CHOICE:1419 CHOICE:1420 CHOICE:1421,,script-ch5_6:579@ch5_6,X1
+06,339 1423,GOTO@2337,,463,339:2324 339:2330 339:2334 1423:5497,town_square town_square town_square room_bed,,,,unbounded,NO_PREV,,,,CHOICE:1424 CHOICE:1425 CHOICE:1426,,script-ch5_6:779@ch5_6,X1
+06,340 1428,GOTO@2356,,9975,340:2343 340:2349 340:2353 1428:5674,town_square town_square town_square town,,,,unbounded,NO_PREV,,,,,,script-ch5_6:1094@ch5_6,X1
+06,341 1134,GOTO@2420,578,15842,1134:3297,theatre_inside,,,,unmatched,NO_PATH,,,335,CHOICE:1135 CHOICE:1136 CHOICE:1137,script-ch5_7:58@ch5_7,script-ch5_7:82@ch5_7_r1_louise,11
+06,341 1144,GOTO@2421,578,15850,1144:3668,theatre_inside,,,,unmatched,NO_PATH,,,335,CHOICE:1145 CHOICE:1146 CHOICE:1147,script-ch5_7:58@ch5_7,script-ch5_8:9@ch5_8_r2_kirche,11
+06,341 1149,GOTO@2422,578,15854,1149:3856,theatre_inside,,,,unmatched,NO_PATH,,,335,CHOICE:1150 CHOICE:1151 CHOICE:1152,script-ch5_7:58@ch5_7,script-ch5_8:142@ch5_8_r3_tabitha,11
+06,341 1139,GOTO@2423,578,15845,1139:3481,theatre_inside,,,,unmatched,NO_PATH,,,335,CHOICE:1140 CHOICE:1141 CHOICE:1142,script-ch5_7:58@ch5_7,script-ch5_7:233@ch5_7_r4_siesta,11
+06,341 1159,GOTO@2424,578,15862,1159:4243,theatre_inside,,,,unmatched,NO_PATH,,,335,CHOICE:1160 CHOICE:1161 CHOICE:1162,script-ch5_7:58@ch5_7,script-ch5_9:158@ch5_9_r5_henrietta,11
+06,341 1154,GOTO@2425,578,15858,1154:4052,theatre_inside,,,,unmatched,NO_PATH,,,335,CHOICE:1155 CHOICE:1156 CHOICE:1157,script-ch5_7:58@ch5_7,script-ch5_9:19@ch5_9_r6_haruna,11
+06,342 1870,GOTO@2483,11704,,,,,,,unbounded,NO_NEXT,,,1138 1143 1148 1153 1158 1163,DATE:1104 DATE:343,script-ch5_10:52@ch5_10,,1X
+06,342 1871,GOTO@2484,11704,,,,,,,unbounded,NO_NEXT,,,1138 1143 1148 1153 1158 1163,DATE:1114 DATE:343,script-ch5_10:52@ch5_10,,1X
+06,342 1872,GOTO@2485,11704,,,,,,,unbounded,NO_NEXT,,,1138 1143 1148 1153 1158 1163,DATE:1119 DATE:343,script-ch5_10:52@ch5_10,,1X
+06,342 1873,GOTO@2486,11704,,,,,,,unbounded,NO_NEXT,,,1138 1143 1148 1153 1158 1163,DATE:1109 DATE:343,script-ch5_10:52@ch5_10,,1X
+06,342 1874,GOTO@2487,11704,,,,,,,unbounded,NO_NEXT,,,1138 1143 1148 1153 1158 1163,DATE:1129 DATE:343,script-ch5_10:52@ch5_10,,1X
+06,342 1875,GOTO@2488,11704,,,,,,,unbounded,NO_NEXT,,,1138 1143 1148 1153 1158 1163,DATE:1124 DATE:343,script-ch5_10:52@ch5_10,,1X
+06,343 670,GOTO@2493,,6259,670:8 670:21 670:24 670:27 670:31 670:34 670:41,sky white overlay overlay overlay white classroom,,,,unbounded,NO_PREV,,,1108 1113 1118 1123 1128 1133 1870 1871 1872 1873 1874 1875,CHOICE:671 CHOICE:672 CHOICE:673,,script-ch17_1:53@ch17_1_scene_670,X1
+06,343 549,GOTO@2494,,15067,549:8 549:21 549:24 549:27 549:31 549:34 549:41,sky white overlay overlay overlay white room_bed,,,,unbounded,NO_PREV,,,1108 1113 1118 1123 1128 1133 1870 1871 1872 1873 1874 1875,CHOICE:550 CHOICE:551 CHOICE:552,,script-ch13_1:54@ch13_1_scene_549,X1
+06,343 903,GOTO@2495,,12388,903:8 903:22 903:25 903:28 903:32 903:35 903:42,sky white overlay overlay overlay white room_bed,,,,unbounded,NO_PREV,,,1108 1113 1118 1123 1128 1133 1870 1871 1872 1873 1874 1875,CHOICE:904 CHOICE:905 CHOICE:906,,script-ch25:56@ch25_1_scene_903,X1
+06,343 771,GOTO@2496,,6540,771:8 771:21 771:24 771:27 771:31 771:34 771:41,sky white overlay overlay overlay white louise_room,,,,unbounded,NO_PREV,,,1108 1113 1118 1123 1128 1133 1870 1871 1872 1873 1874 1875,CHOICE:772 CHOICE:773 CHOICE:774,,script-ch21_1:53@ch21_1_scene_771,X1
+06,343 344,GOTO@2497,,13378,344:8 344:21 344:24 344:27 344:31 344:34 344:41,sky white overlay overlay overlay white room_bed,,,,unbounded,NO_PREV,,,1108 1113 1118 1123 1128 1133 1870 1871 1872 1873 1874 1875,CHOICE:345 CHOICE:346 CHOICE:347,,script-ch6_1:25@ch6,X1
+06,343 431,GOTO@2498,,2456,431:8 431:21 431:24 431:27 431:31 431:34 431:41,sky white overlay overlay overlay white louise_room,,,,unbounded,NO_PREV,,,1108 1113 1118 1123 1128 1133 1870 1871 1872 1873 1874 1875,CHOICE:432 CHOICE:433 CHOICE:434,,script-ch10_1:62@ch10,X1
+06,1108 343 670,GOTO@2603 GOTO@2493,4746,6259,670:8 670:21 670:24 670:27 670:31 670:34 670:41,sky white overlay overlay overlay white classroom,,,,unmatched,NO_PATH,,,1105 1106 1107,CHOICE:671 CHOICE:672 CHOICE:673,script-ch5_11:472@ch5_11_date_louise_1108,script-ch17_1:53@ch17_1_scene_670,11
+06,1108 343 549,GOTO@2603 GOTO@2494,4746,15067,549:8 549:21 549:24 549:27 549:31 549:34 549:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1105 1106 1107,CHOICE:550 CHOICE:551 CHOICE:552,script-ch5_11:472@ch5_11_date_louise_1108,script-ch13_1:54@ch13_1_scene_549,11
+06,1108 343 903,GOTO@2603 GOTO@2495,4746,12388,903:8 903:22 903:25 903:28 903:32 903:35 903:42,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1105 1106 1107,CHOICE:904 CHOICE:905 CHOICE:906,script-ch5_11:472@ch5_11_date_louise_1108,script-ch25:56@ch25_1_scene_903,11
+06,1108 343 771,GOTO@2603 GOTO@2496,4746,6540,771:8 771:21 771:24 771:27 771:31 771:34 771:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1105 1106 1107,CHOICE:772 CHOICE:773 CHOICE:774,script-ch5_11:472@ch5_11_date_louise_1108,script-ch21_1:53@ch21_1_scene_771,11
+06,1108 343 344,GOTO@2603 GOTO@2497,4746,13378,344:8 344:21 344:24 344:27 344:31 344:34 344:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1105 1106 1107,CHOICE:345 CHOICE:346 CHOICE:347,script-ch5_11:472@ch5_11_date_louise_1108,script-ch6_1:25@ch6,11
+06,1108 343 431,GOTO@2603 GOTO@2498,4746,2456,431:8 431:21 431:24 431:27 431:31 431:34 431:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1105 1106 1107,CHOICE:432 CHOICE:433 CHOICE:434,script-ch5_11:472@ch5_11_date_louise_1108,script-ch10_1:62@ch10,11
+06,1113 343 670,GOTO@2725 GOTO@2493,14283,6259,670:8 670:21 670:24 670:27 670:31 670:34 670:41,sky white overlay overlay overlay white classroom,,,,unmatched,NO_PATH,,,1110 1111 1112,CHOICE:671 CHOICE:672 CHOICE:673,script-ch5_11:525@ch5_11_date_siesta_1113,script-ch17_1:53@ch17_1_scene_670,11
+06,1113 343 549,GOTO@2725 GOTO@2494,14283,15067,549:8 549:21 549:24 549:27 549:31 549:34 549:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1110 1111 1112,CHOICE:550 CHOICE:551 CHOICE:552,script-ch5_11:525@ch5_11_date_siesta_1113,script-ch13_1:54@ch13_1_scene_549,11
+06,1113 343 903,GOTO@2725 GOTO@2495,14283,12388,903:8 903:22 903:25 903:28 903:32 903:35 903:42,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1110 1111 1112,CHOICE:904 CHOICE:905 CHOICE:906,script-ch5_11:525@ch5_11_date_siesta_1113,script-ch25:56@ch25_1_scene_903,11
+06,1113 343 771,GOTO@2725 GOTO@2496,14283,6540,771:8 771:21 771:24 771:27 771:31 771:34 771:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1110 1111 1112,CHOICE:772 CHOICE:773 CHOICE:774,script-ch5_11:525@ch5_11_date_siesta_1113,script-ch21_1:53@ch21_1_scene_771,11
+06,1113 343 344,GOTO@2725 GOTO@2497,14283,13378,344:8 344:21 344:24 344:27 344:31 344:34 344:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1110 1111 1112,CHOICE:345 CHOICE:346 CHOICE:347,script-ch5_11:525@ch5_11_date_siesta_1113,script-ch6_1:25@ch6,11
+06,1113 343 431,GOTO@2725 GOTO@2498,14283,2456,431:8 431:21 431:24 431:27 431:31 431:34 431:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1110 1111 1112,CHOICE:432 CHOICE:433 CHOICE:434,script-ch5_11:525@ch5_11_date_siesta_1113,script-ch10_1:62@ch10,11
+06,1118 343 670,GOTO@2857 GOTO@2493,2816,6259,670:8 670:21 670:24 670:27 670:31 670:34 670:41,sky white overlay overlay overlay white classroom,,,,unmatched,NO_PATH,,,1115 1116 1117,CHOICE:671 CHOICE:672 CHOICE:673,script-ch5_11:578@ch5_11_date_kirche_1118,script-ch17_1:53@ch17_1_scene_670,11
+06,1118 343 549,GOTO@2857 GOTO@2494,2816,15067,549:8 549:21 549:24 549:27 549:31 549:34 549:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1115 1116 1117,CHOICE:550 CHOICE:551 CHOICE:552,script-ch5_11:578@ch5_11_date_kirche_1118,script-ch13_1:54@ch13_1_scene_549,11
+06,1118 343 903,GOTO@2857 GOTO@2495,2816,12388,903:8 903:22 903:25 903:28 903:32 903:35 903:42,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1115 1116 1117,CHOICE:904 CHOICE:905 CHOICE:906,script-ch5_11:578@ch5_11_date_kirche_1118,script-ch25:56@ch25_1_scene_903,11
+06,1118 343 771,GOTO@2857 GOTO@2496,2816,6540,771:8 771:21 771:24 771:27 771:31 771:34 771:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1115 1116 1117,CHOICE:772 CHOICE:773 CHOICE:774,script-ch5_11:578@ch5_11_date_kirche_1118,script-ch21_1:53@ch21_1_scene_771,11
+06,1118 343 344,GOTO@2857 GOTO@2497,2816,13378,344:8 344:21 344:24 344:27 344:31 344:34 344:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1115 1116 1117,CHOICE:345 CHOICE:346 CHOICE:347,script-ch5_11:578@ch5_11_date_kirche_1118,script-ch6_1:25@ch6,11
+06,1118 343 431,GOTO@2857 GOTO@2498,2816,2456,431:8 431:21 431:24 431:27 431:31 431:34 431:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1115 1116 1117,CHOICE:432 CHOICE:433 CHOICE:434,script-ch5_11:578@ch5_11_date_kirche_1118,script-ch10_1:62@ch10,11
+06,1123 343 670,GOTO@3002 GOTO@2493,15335,6259,670:8 670:21 670:24 670:27 670:31 670:34 670:41,sky white overlay overlay overlay white classroom,,,,unmatched,NO_PATH,,,1120 1121 1122,CHOICE:671 CHOICE:672 CHOICE:673,script-ch5_11:167@ch5_11_date_tabitha_1123,script-ch17_1:53@ch17_1_scene_670,11
+06,1123 343 549,GOTO@3002 GOTO@2494,15335,15067,549:8 549:21 549:24 549:27 549:31 549:34 549:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1120 1121 1122,CHOICE:550 CHOICE:551 CHOICE:552,script-ch5_11:167@ch5_11_date_tabitha_1123,script-ch13_1:54@ch13_1_scene_549,11
+06,1123 343 903,GOTO@3002 GOTO@2495,15335,12388,903:8 903:22 903:25 903:28 903:32 903:35 903:42,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1120 1121 1122,CHOICE:904 CHOICE:905 CHOICE:906,script-ch5_11:167@ch5_11_date_tabitha_1123,script-ch25:56@ch25_1_scene_903,11
+06,1123 343 771,GOTO@3002 GOTO@2496,15335,6540,771:8 771:21 771:24 771:27 771:31 771:34 771:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1120 1121 1122,CHOICE:772 CHOICE:773 CHOICE:774,script-ch5_11:167@ch5_11_date_tabitha_1123,script-ch21_1:53@ch21_1_scene_771,11
+06,1123 343 344,GOTO@3002 GOTO@2497,15335,13378,344:8 344:21 344:24 344:27 344:31 344:34 344:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1120 1121 1122,CHOICE:345 CHOICE:346 CHOICE:347,script-ch5_11:167@ch5_11_date_tabitha_1123,script-ch6_1:25@ch6,11
+06,1123 343 431,GOTO@3002 GOTO@2498,15335,2456,431:8 431:21 431:24 431:27 431:31 431:34 431:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1120 1121 1122,CHOICE:432 CHOICE:433 CHOICE:434,script-ch5_11:167@ch5_11_date_tabitha_1123,script-ch10_1:62@ch10,11
+06,1128 343 670,GOTO@3144 GOTO@2493,1681,6259,670:8 670:21 670:24 670:27 670:31 670:34 670:41,sky white overlay overlay overlay white classroom,,,,unmatched,NO_PATH,,,1125 1126 1127,CHOICE:671 CHOICE:672 CHOICE:673,script-ch5_11:289@ch5_11_date_haruna_1128,script-ch17_1:53@ch17_1_scene_670,11
+06,1128 343 549,GOTO@3144 GOTO@2494,1681,15067,549:8 549:21 549:24 549:27 549:31 549:34 549:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1125 1126 1127,CHOICE:550 CHOICE:551 CHOICE:552,script-ch5_11:289@ch5_11_date_haruna_1128,script-ch13_1:54@ch13_1_scene_549,11
+06,1128 343 903,GOTO@3144 GOTO@2495,1681,12388,903:8 903:22 903:25 903:28 903:32 903:35 903:42,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1125 1126 1127,CHOICE:904 CHOICE:905 CHOICE:906,script-ch5_11:289@ch5_11_date_haruna_1128,script-ch25:56@ch25_1_scene_903,11
+06,1128 343 771,GOTO@3144 GOTO@2496,1681,6540,771:8 771:21 771:24 771:27 771:31 771:34 771:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1125 1126 1127,CHOICE:772 CHOICE:773 CHOICE:774,script-ch5_11:289@ch5_11_date_haruna_1128,script-ch21_1:53@ch21_1_scene_771,11
+06,1128 343 344,GOTO@3144 GOTO@2497,1681,13378,344:8 344:21 344:24 344:27 344:31 344:34 344:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1125 1126 1127,CHOICE:345 CHOICE:346 CHOICE:347,script-ch5_11:289@ch5_11_date_haruna_1128,script-ch6_1:25@ch6,11
+06,1128 343 431,GOTO@3144 GOTO@2498,1681,2456,431:8 431:21 431:24 431:27 431:31 431:34 431:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1125 1126 1127,CHOICE:432 CHOICE:433 CHOICE:434,script-ch5_11:289@ch5_11_date_haruna_1128,script-ch10_1:62@ch10,11
+06,1133 343 670,GOTO@3292 GOTO@2493,364,6259,670:8 670:21 670:24 670:27 670:31 670:34 670:41,sky white overlay overlay overlay white classroom,,,,unmatched,NO_PATH,,,1130 1131 1132,CHOICE:671 CHOICE:672 CHOICE:673,script-ch5_11:407@ch5_11_date_henrietta_1133,script-ch17_1:53@ch17_1_scene_670,11
+06,1133 343 549,GOTO@3292 GOTO@2494,364,15067,549:8 549:21 549:24 549:27 549:31 549:34 549:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1130 1131 1132,CHOICE:550 CHOICE:551 CHOICE:552,script-ch5_11:407@ch5_11_date_henrietta_1133,script-ch13_1:54@ch13_1_scene_549,11
+06,1133 343 903,GOTO@3292 GOTO@2495,364,12388,903:8 903:22 903:25 903:28 903:32 903:35 903:42,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1130 1131 1132,CHOICE:904 CHOICE:905 CHOICE:906,script-ch5_11:407@ch5_11_date_henrietta_1133,script-ch25:56@ch25_1_scene_903,11
+06,1133 343 771,GOTO@3292 GOTO@2496,364,6540,771:8 771:21 771:24 771:27 771:31 771:34 771:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1130 1131 1132,CHOICE:772 CHOICE:773 CHOICE:774,script-ch5_11:407@ch5_11_date_henrietta_1133,script-ch21_1:53@ch21_1_scene_771,11
+06,1133 343 344,GOTO@3292 GOTO@2497,364,13378,344:8 344:21 344:24 344:27 344:31 344:34 344:41,sky white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1130 1131 1132,CHOICE:345 CHOICE:346 CHOICE:347,script-ch5_11:407@ch5_11_date_henrietta_1133,script-ch6_1:25@ch6,11
+06,1133 343 431,GOTO@3292 GOTO@2498,364,2456,431:8 431:21 431:24 431:27 431:31 431:34 431:41,sky white overlay overlay overlay white louise_room,,,,unmatched,NO_PATH,,,1130 1131 1132,CHOICE:432 CHOICE:433 CHOICE:434,script-ch5_11:407@ch5_11_date_henrietta_1133,script-ch10_1:62@ch10,11
+06,1138 342,GOTO@3476,,15995,1138:3462 342:2430,theatre_inside room_table_night,,,,unbounded,NO_PREV,,,1135 1136 1137,GOTO:1870 GOTO:1871 GOTO:1872 GOTO:1873 GOTO:1874 GOTO:1875,,script-ch5_10:18@ch5_10,X1
+06,1143 342,GOTO@3663,,15995,1143:3649 342:2430,theatre_inside room_table_night,,,,unbounded,NO_PREV,,,1140 1141 1142,GOTO:1870 GOTO:1871 GOTO:1872 GOTO:1873 GOTO:1874 GOTO:1875,,script-ch5_10:18@ch5_10,X1
+06,1148 342,GOTO@3851,,15995,1148:3837 342:2430,theatre_inside room_table_night,,,,unbounded,NO_PREV,,,1145 1146 1147,GOTO:1870 GOTO:1871 GOTO:1872 GOTO:1873 GOTO:1874 GOTO:1875,,script-ch5_10:18@ch5_10,X1
+06,1153 342,GOTO@4047,,15995,1153:4033 342:2430,theatre_inside room_table_night,,,,unbounded,NO_PREV,,,1150 1151 1152,GOTO:1870 GOTO:1871 GOTO:1872 GOTO:1873 GOTO:1874 GOTO:1875,,script-ch5_10:18@ch5_10,X1
+06,1158 342,GOTO@4238,,15995,1158:4224 342:2430,theatre_inside room_table_night,,,,unbounded,NO_PREV,,,1155 1156 1157,GOTO:1870 GOTO:1871 GOTO:1872 GOTO:1873 GOTO:1874 GOTO:1875,,script-ch5_10:18@ch5_10,X1
+06,1163 342,GOTO@4445,,15995,1163:4431 342:2430,theatre_inside room_table_night,,,,unbounded,NO_PREV,,,1160 1161 1162,GOTO:1870 GOTO:1871 GOTO:1872 GOTO:1873 GOTO:1874 GOTO:1875,,script-ch5_10:18@ch5_10,X1
+06,1388 1389,CHOICE@4583,,15452,1388:4572 1389:4593,theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,314 316,GOTO:1392,,script-ch5_4:372@ch5_4_b,X1
+06,1388 1390,CHOICE@4584,,15453,1388:4572 1390:4606,theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,314 316,GOTO:1392,,script-ch5_4:394@ch5_4_b,X1
+06,1388 1391,CHOICE@4585,,15454,1388:4572 1391:4621,theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,314 316,GOTO:1392,,script-ch5_4:424@ch5_4_b,X1
+06,1413 1414,CHOICE@5245,,9943,1413:5236 1414:5256,theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,335 337,GOTO:1417,,script-ch5_6:352@ch5_6,X1
+06,1413 1415,CHOICE@5246,,9945,1413:5236 1415:5283,theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,335 337,GOTO:1417,,script-ch5_6:403@ch5_6,X1
+06,1413 1416,CHOICE@5247,,1444,1413:5236 1416:5309,theatre_entrance theatre_entrance,,,,unbounded,NO_PREV,,,335 337,GOTO:1417,,script-ch5_6:458@ch5_6,X1
+07,356 1429,GOTO@582,,476,356:569 356:575 356:579 1429:1291,room_bed room_bed room_bed town_square,,,,unbounded,NO_PREV,,,,CHOICE:1430 CHOICE:1431 CHOICE:1432,,script-ch6_1:653@ch6_s1429,X1
+07,357 1434,GOTO@601,,480,357:588 357:594 357:598 1434:1414,room_bed room_bed room_bed cafe_entrance,,,,unbounded,NO_PREV,,,,CHOICE:1435 CHOICE:1436 CHOICE:1437,,script-ch6_1:800@ch6_s1434,X1
+07,358 1439,GOTO@620,,490,358:607 358:613 358:617 1439:1518,room_bed room_bed room_bed forest,,,,unbounded,NO_PREV,,,,CHOICE:1440 CHOICE:1441 CHOICE:1442,,script-ch6_1:923@ch6_s1439,X1
+07,359 1444,GOTO@639,,503,359:626 359:632 359:636 1444:1627,room_bed room_bed room_bed town,,,,unbounded,NO_PREV,,,,CHOICE:1445 CHOICE:1446 CHOICE:1447,,script-ch6_1:1057@ch6_s1444,X1
+07,1168 375,GOTO@1286,411,7341,375:10 375:13 375:16 375:20 375:23 375:30,white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1165 1166 1167,CHOICE:376 CHOICE:377 CHOICE:378,script-ch6_3:247@ch6_3_s1168,script-ch7_1:78@ch7,11
+08,1173 405,GOTO@1379,9188,13560,405:10 405:13 405:16 405:20 405:23 405:30,white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1170 1171 1172,CHOICE:406 CHOICE:407 CHOICE:408,script-ch7_3:723@ch7_3_s1169,script-ch8_1:44@ch8,11
+09,416 417,GOTO@491,13616,892,417:499 417:510,room_bed_evening h_kiss,,,,unmatched,NO_PATH,,,413 414 415,GOTO:419,script-ch8_1:984@ch8,script-ch8_2:34@ch8_2_scene_417,11
+09,416 418 419,GOTO@492 GOTO@544,13616,7421,418:539 419:552,room_bed_evening room_bed_evening,,,,unmatched,NO_PATH,,,413 414 415,GOTO:420,script-ch8_1:984@ch8,script-ch8_2:100@ch8_2_scene_419,11
+09,418 419,GOTO@544,,7421,418:539 419:552,room_bed_evening room_bed_evening,,,,unbounded,NO_PREV,,,416,GOTO:420,,script-ch8_2:100@ch8_2_scene_419,X1
+09,428 430,GOTO@1491,948,9304,430:209,sky,,,,unmatched,NO_PATH,,,427,,script-ch8_3:915@ch8_3_425,script-ch9_1:441@ch9,11
+11,437 441,GOTO@274,,2486,437:263 441:344,osman_cabinet dining_hall,,,,unbounded,NO_PREV,,,436,CHOICE:442 CHOICE:443 CHOICE:444,,script-ch10_1:627@ch10_441,X1
+11,440 441,GOTO@339,,2486,440:332 441:344,osman_cabinet dining_hall,,,,unbounded,NO_PREV,,,,CHOICE:442 CHOICE:443 CHOICE:444,,script-ch10_1:627@ch10_441,X1
+11,445 446,GOTO@620,13169,,446:625,hallway,,,,unbounded,NO_NEXT,,,442 443 444,MOVEINIT:451 MAPDEST:1449 MAPDEST:1454 MAPDEST:1459 MAPDEST:1464,script-ch10_1:1196@ch10_445,,1X
+11,447 1449,GOTO@664,,15527,447:651 447:657 447:661 1449:1357,hallway hallway hallway library,,,,unbounded,NO_PREV,,,,CHOICE:1450 CHOICE:1451 CHOICE:1452,,script-ch10_3:101@ch10_1449,X1
+11,448 1454,GOTO@683,,10184,448:670 448:676 448:680 1454:1466,hallway hallway hallway osman_cabinet,,,,unbounded,NO_PREV,,,,CHOICE:1455 CHOICE:1456 CHOICE:1457,,script-ch10_3:229@ch10_1454,X1
+11,449 1459,GOTO@702,,10192,449:689 449:695 449:699 1459:1602,hallway hallway hallway kitchen,,,,unbounded,NO_PREV,,,,CHOICE:1460 CHOICE:1461 CHOICE:1462,,script-ch10_3:411@ch10_1459,X1
+11,450 1464,GOTO@721,,1989,450:708 450:714 450:718 1464:1758,hallway hallway hallway hallway,,,,unbounded,NO_PREV,,,,CHOICE:1465 CHOICE:1466 CHOICE:1467,,script-ch10_3:646@ch10_1464,X1
+11,464 466,GOTO@1162,,3813,464:1156 466:1195,louise_room_evening louise_room_evening,,,,unbounded,NO_PREV,,,462,DATE:1174 DATE:467,,script-ch10_2:845@ch10_466,X1
+11,1178 467,GOTO@1352,1733,15120,1178:1339 467:10 467:13 467:16 467:20 467:23 467:30,sky_night white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1175 1176 1177,CHOICE:468 CHOICE:469 CHOICE:470,script-ch10_3:1029@ch10_1178,script-ch11_1:35@ch11,11
+11,1455 1458,GOTO@1517,1975,,1458:1581 1458:1586,osman_cabinet sky,,,,unbounded,NO_NEXT,,,1454,,script-ch10_3:308@ch10_1455,,1X
+11,1456 1458,GOTO@1543,1977,,1458:1581 1458:1586,osman_cabinet sky,,,,unbounded,NO_NEXT,,,1454,,script-ch10_3:342@ch10_1456,,1X
+11,1457 1458,GOTO@1575,10191,,1458:1581 1458:1586,osman_cabinet sky,,,,unbounded,NO_NEXT,,,1454,,script-ch10_3:387@ch10_1457,,1X
+12,490 491 495,CHOICE@960 GOTO@978,13279,7184,491:970 495:1028,yard louise_room,,,,ambiguous,BRANCH_ORDER_VERIFIED,script-ch11_3:900-990,yard louise_room,489,CHOICE:496 CHOICE:497 CHOICE:498,script-ch11_3:902@ch11_3_scene_490,script-ch11_3:999@ch11_3_scene_495,11
+12,490 492 495,CHOICE@961 GOTO@993,13279,7184,492:985 495:1028,yard louise_room,,,,ambiguous,BRANCH_ORDER_VERIFIED,script-ch11_3:900-990,yard louise_room,489,CHOICE:496 CHOICE:497 CHOICE:498,script-ch11_3:902@ch11_3_scene_490,script-ch11_3:999@ch11_3_scene_495,11
+12,490 493 495,CHOICE@962 GOTO@1009,13279,7184,493:1000 495:1028,yard louise_room,,,,ambiguous,BRANCH_ORDER_VERIFIED,script-ch11_3:900-990,yard louise_room,489,CHOICE:496 CHOICE:497 CHOICE:498,script-ch11_3:902@ch11_3_scene_490,script-ch11_3:999@ch11_3_scene_495,11
+12,491 495,GOTO@978,,7184,491:970 495:1028,yard louise_room,,,,unbounded,NO_PREV,,,490,CHOICE:496 CHOICE:497 CHOICE:498,,script-ch11_3:999@ch11_3_scene_495,X1
+12,492 495,GOTO@993,,7184,492:985 495:1028,yard louise_room,,,,unbounded,NO_PREV,,,490,CHOICE:496 CHOICE:497 CHOICE:498,,script-ch11_3:999@ch11_3_scene_495,X1
+12,493 495,GOTO@1009,,7184,493:1000 495:1028,yard louise_room,,,,unbounded,NO_PREV,,,490,CHOICE:496 CHOICE:497 CHOICE:498,,script-ch11_3:999@ch11_3_scene_495,X1
+12,494 495,GOTO@1023,,7184,494:1016 495:1028,yard louise_room,,,,unbounded,NO_PREV,,,,CHOICE:496 CHOICE:497 CHOICE:498,,script-ch11_3:999@ch11_3_scene_495,X1
+12,499 500,GOTO@1139,,13289,499:1131 500:1144,louise_room town_square_evening,,,,unbounded,NO_PREV,,,,CHOICE:501 CHOICE:502 CHOICE:503,,script-ch11_4:22@ch11_4_scene_500,X1
+12,1183 510,GOTO@1674,1768,13309,510:10 510:13 510:16 510:20 510:23 510:30,white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1180 1181 1182,CHOICE:511 CHOICE:512 CHOICE:513,script-ch11_5:233@ch11_5_s1183,script-ch12_1:48@ch12_1_scene_510,11
+12,1887 1889,GOTO@1962,1458,,1889:1998,yard,,,,unbounded,NO_NEXT,,,1886,,script-ch11_extra:319@ch11_x_1887,,1X
+12,1888 1889,GOTO@1990,1460,,1889:1998,yard,,,,unbounded,NO_NEXT,,,1886,,script-ch11_extra:348@ch11_x_1888,,1X
+12,1901 1904,GOTO@2288,2024,,1901:2279,sky,,,,unbounded,NO_NEXT,,,1900,,script-ch11_extra:604@ch11_x_1901,,1X
+12,1902 1904,GOTO@2308,3927,,,,,,,unbounded,NO_NEXT,,,1900,,script-ch11_extra:614@ch11_x_1902,,1X
+12,1903 1904,GOTO@2348,2032,,,,,,,unbounded,NO_NEXT,,,1900,,script-ch11_extra:641@ch11_x_1903,,1X
+12,1906 1909,GOTO@2398,2040,,,,,,,unbounded,NO_NEXT,,,1905,,script-ch11_extra:686@ch11_x_1906,,1X
+12,1907 1909,GOTO@2415,2042,,,,,,,unbounded,NO_NEXT,,,1905,,script-ch11_extra:697@ch11_x_1907,,1X
+12,1908 1909,GOTO@2444,2047,,,,,,,unbounded,NO_NEXT,,,1905,,script-ch11_extra:718@ch11_x_1908,,1X
+12,1911 1914,GOTO@2488,2050,,,,,,,unbounded,NO_NEXT,,,1910,,script-ch11_extra:751@ch11_x_1911,,1X
+12,1912 1914,GOTO@2508,2053,,,,,,,unbounded,NO_NEXT,,,1910,,script-ch11_extra:765@ch11_x_1912,,1X
+12,1913 1914,GOTO@2529,2056,,,,,,,unbounded,NO_NEXT,,,1910,,script-ch11_extra:779@ch11_x_1913,,1X
+13,514 515,GOTO@171,,13319,514:163 515:176 515:187,room_bed town town_square,,,,unbounded,NO_PREV,,,,GOTO:516,,script-ch12_1:301@ch12_1_scene_515,X1
+13,518 519,GOTO@442,13323,2613,519:451 519:460,theatre_entrance ha_kiss,,,,unmatched,NO_PATH,,,517,GOTO:521,script-ch12_1:770@ch12_1_scene_518,script-ch12_1:802@ch12_1_scene_519,11
+13,518 520,GOTO@443,13323,2618,520:500,theatre_entrance,,,,unmatched,NO_PATH,,,517,GOTO:521,script-ch12_1:770@ch12_1_scene_518,script-ch12_1:872@ch12_1_scene_520,11
+13,547 548,GOTO@1691,,9297,547:1686 548:1698,royal_reception_room royal_reception_room,,,,unbounded,NO_PREV,,,544,,,script-ch12_4:284@ch12_4_scene_548,X1
+14,554 555,CHOICE@288,,12856,554:281 555:298,room_bed room_bed,,,,unbounded,NO_PREV,,,553,GOTO:558,,script-ch13_1:559@ch13_1_scene_555,X1
+14,554 556,CHOICE@289,,12859,554:281 556:319,room_bed room_bed,,,,unbounded,NO_PREV,,,553,GOTO:558,,script-ch13_1:596@ch13_1_scene_556,X1
+14,554 557,CHOICE@290,,12861,554:281 557:339,room_bed room_bed,,,,unbounded,NO_PREV,,,553,GOTO:558,,script-ch13_1:629@ch13_1_scene_557,X1
+14,564 1469,GOTO@575,,10110,564:562 564:568 564:572 1469:1216,room_bed_night room_bed_night room_bed_night royal_hallway_night,,,,unbounded,NO_PREV,,,,,,script-ch13_2:17@ch13_2_scene_1469,X1
+14,565 1470,GOTO@594,,10112,565:581 565:587 565:591 1470:1271,room_bed_night room_bed_night room_bed_night town_square_night,,,,unbounded,NO_PREV,,,,CHOICE:1471 CHOICE:1472 CHOICE:1473,,script-ch13_2:139@ch13_2_scene_1470,X1
+14,566 1475,GOTO@613,,3048,566:600 566:606 566:610 1475:1395,room_bed_night room_bed_night room_bed_night cafe_entrance_night,,,,unbounded,NO_PREV,,,,CHOICE:1476 CHOICE:1477 CHOICE:1478,,script-ch13_2:404@ch13_2_scene_1475,X1
+14,567 1480,GOTO@632,,3060,567:619 567:625 567:629 1480:1500,room_bed_night room_bed_night room_bed_night town_night,,,,unbounded,NO_PREV,,,,CHOICE:1481 CHOICE:1482 CHOICE:1483,,script-ch13_2:618@ch13_2_scene_1480,X1
+14,1188 578,GOTO@1211,9077,7004,578:10 578:13 578:16 578:20 578:23 578:30,white overlay overlay overlay white room_bed,,,,unmatched,NO_PATH,,,1185 1186 1187,CHOICE:579 CHOICE:580 CHOICE:581,script-ch13_4:554@ch13_4_scene_1188,script-ch14_1:37@ch14_1_scene_578,11
+14,1481 1484,GOTO@1547,10142,,1484:1603,town_night,,,,unbounded,NO_NEXT,,,1480,,script-ch13_2:714@ch13_2_scene_1481,,1X
+14,1482 1484,GOTO@1567,10145,,1484:1603,town_night,,,,unbounded,NO_NEXT,,,1480,,script-ch13_2:754@ch13_2_scene_1482,,1X
+14,1483 1484,GOTO@1594,3072,,1484:1603,town_night,,,,unbounded,NO_NEXT,,,1480,,script-ch13_2:815@ch13_2_scene_1483,,1X
+15,582 583,GOTO@165,,3700,582:155 583:170,room_bed_night town_square_night,,,,unbounded,NO_PREV,,,579 580 581,CHOICE:584 CHOICE:585 CHOICE:586,,script-ch14_1:290@ch14_1_scene_583,X1
+15,589 1485,GOTO@365,,10150,589:352 589:358 589:362 1485:1670,town_square_night town_square_night town_square_night royal_hallway_night,,,,unbounded,NO_PREV,,,,,,script-ch14_2:17@ch14_2_scene_1485,X1
+15,590 1486,GOTO@384,,3076,590:371 590:377 590:381 1486:1698,town_square_night town_square_night town_square_night town_night,,,,unbounded,NO_PREV,,,,,,script-ch14_2:71@ch14_2_scene_1486,X1
+15,591 1487,GOTO@403,,3080,591:390 591:396 591:400 1487:1732,town_square_night town_square_night town_square_night cafe_entrance_night,,,,unbounded,NO_PREV,,,,,,script-ch14_2:137@ch14_2_scene_1487,X1
+15,592 1488,GOTO@422,,10159,592:409 592:415 592:419 1488:1761,town_square_night town_square_night town_square_night town_square_night,,,,unbounded,NO_PREV,,,,,,script-ch14_2:194@ch14_2_scene_1488,X1
+15,600 1489,GOTO@764,,14470,600:756 1489:1803,room_bed_night royal_hallway_night,,,,unbounded,NO_PREV,,,,,,script-ch14_4:753@ch14_4_scene_1489,X1
+15,601 1490,GOTO@778,,10168,601:770 1490:1840,room_bed_night town_night,,,,unbounded,NO_PREV,,,,,,script-ch14_4:824@ch14_4_scene_1490,X1
+15,602 1491,GOTO@792,,10172,602:784 1491:1878,room_bed_night cafe_entrance_night,,,,unbounded,NO_PREV,,,,,,script-ch14_4:900@ch14_4_scene_1491,X1
+15,603 1492,GOTO@806,,,603:798 1492:1924,room_bed_night town_square_night,,,,unbounded,BOTH_OPEN,,,,,,,XX
+15,1193 619,GOTO@1665,2877,13018,619:10 619:13 619:16 619:20 619:23 619:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1190 1191 1192,CHOICE:620 CHOICE:621 CHOICE:622,script-ch14_4:1339@ch14_4_scene_1193,script-ch15_1:34@ch15_1_scene_619,11
+16,646 647 648,GOTO@1141 CHOICE@1152,3784,3785,647:1150 648:1163,room_bed room_bed,,,,unmatched,NO_PATH,,,643 644 645,GOTO:651,script-ch15_3:247@ch15_3_scene_646,script-ch15_3:284@ch15_3_scene_648,11
+16,646 647 649,GOTO@1141 CHOICE@1153,3784,3788,647:1150 649:1188,room_bed room_bed,,,,unmatched,NO_PATH,,,643 644 645,GOTO:651,script-ch15_3:247@ch15_3_scene_646,script-ch15_3:339@ch15_3_scene_649,11
+16,646 647 650,GOTO@1141 CHOICE@1154,3784,13109,647:1150 650:1216,room_bed room_bed,,,,unmatched,NO_PATH,,,643 644 645,GOTO:651,script-ch15_3:247@ch15_3_scene_646,script-ch15_3:404@ch15_3_scene_650,11
+16,646 652,GOTO@1142,3784,7124,652:1283,room_bed,,,,unmatched,NO_PATH,,,643 644 645,GOTO:653,script-ch15_3:247@ch15_3_scene_646,script-ch15_3:516@ch15_3_scene_652,11
+16,647 648,CHOICE@1152,,3785,647:1150 648:1163,room_bed room_bed,,,,unbounded,NO_PREV,,,646,GOTO:651,,script-ch15_3:284@ch15_3_scene_648,X1
+16,647 649,CHOICE@1153,,3788,647:1150 649:1188,room_bed room_bed,,,,unbounded,NO_PREV,,,646,GOTO:651,,script-ch15_3:339@ch15_3_scene_649,X1
+16,647 650,CHOICE@1154,,13109,647:1150 650:1216,room_bed room_bed,,,,unbounded,NO_PREV,,,646,GOTO:651,,script-ch15_3:404@ch15_3_scene_650,X1
+16,659 665,GOTO@1707,7141,9272,665:284,sky_evening,,,,unmatched,NO_PATH,,,656 657 658,CHOICE:666 CHOICE:667 CHOICE:668,script-ch15_4:530@ch15_4_scene_659,script-ch16_1:515@ch16_1_scene_665,11
+17,661 664,GOTO@203,2686,,,,,,,unbounded,NO_NEXT,,,660,,script-ch16_1:365@ch16_1_scene_661,,1X
+17,662 664,GOTO@232,2688,,,,,,,unbounded,NO_NEXT,,,660,,script-ch16_1:416@ch16_1_scene_662,,1X
+17,663 664,GOTO@274,4598,,,,,,,unbounded,NO_NEXT,,,660,,script-ch16_1:492@ch16_1_scene_663,,1X
+18,694 695,GOTO@955,11769,,695:961,sky_night,,,,unbounded,NO_NEXT,,,691 692 693,DATE:1194 DATE:696,script-ch17_2:611@ch17_2_scene_694,,1X
+18,1198 696,GOTO@1112,8907,4233,696:8,forest,,,,unmatched,NO_PATH,,,1195 1196 1197,CHOICE:697 CHOICE:698 CHOICE:699,script-ch17_2:999@ch17_3_scene_1198,script-ch18_1:22@ch18_1_scene_696,11
+19,737 738,GOTO@2022,1133,,738:2027,sky_night,,,,unbounded,NO_NEXT,,,734 735 736,DATE:1199 DATE:739,script-ch18_4:1196@ch18_4_scene_737,,1X
+19,1203 739,GOTO@2224,8936,1134,739:8 739:17 739:20 739:23 739:27 739:30 739:37,sky white overlay overlay overlay white library_table,,,,unmatched,NO_PATH,,,1200 1201 1202,CHOICE:740 CHOICE:741 CHOICE:742,script-ch18_4:1583@date_louise_ch18_4,script-ch19_1:44@ch19_1_scene_739,11
+20,755 756,GOTO@602,6498,6499,756:611,hallway_down,,,,unmatched,NO_PATH,,,752 753 754,GOTO:759,script-ch19_2:334@ch19_2_scene_755,script-ch19_2:355@ch19_2_scene_756,11
+20,755 757,GOTO@603,6498,6507,757:693,hallway_down,,,,unmatched,NO_PATH,,,752 753 754,GOTO:759,script-ch19_2:334@ch19_2_scene_755,script-ch19_2:503@ch19_2_scene_757,11
+20,758 759,GOTO@739,,15618,759:744,dining_hall,,,,unbounded,NO_PREV,,,,GOTO:760 GOTO:761,,script-ch19_2:597@ch19_2_scene_759,X1
+20,759 760,GOTO@771,6513,3354,760:780,hallway_down,,,,unmatched,NO_PATH,,,756 757 758,GOTO:762,script-ch19_2:633@ch19_2_scene_759,script-ch19_2:654@ch19_2_scene_760,11
+20,759 761,GOTO@772,6513,3359,761:806,hallway_down,,,,unmatched,NO_PATH,,,756 757 758,GOTO:762,script-ch19_2:633@ch19_2_scene_759,script-ch19_2:717@ch19_2_scene_761,11
+20,765 766,GOTO@1185,6529,14800,766:1194,osman_cabinet,,,,unmatched,NO_PATH,,,764,GOTO:768,script-ch19_3:516@ch19_3_scene_765,script-ch19_3:543@ch19_3_scene_766,11
+20,765 767,GOTO@1186,6529,14807,767:1252,osman_cabinet,,,,unmatched,NO_PATH,,,764,GOTO:768,script-ch19_3:516@ch19_3_scene_765,script-ch19_3:670@ch19_3_scene_767,11
+20,768 770,GOTO@1393,11998,9189,770:233,sky,,,,unmatched,NO_PATH,,,766 767,,script-ch19_3:859@ch19_3_scene_768,script-ch20:507@ch20_scene_770,11
+22,785 786,GOTO@859,,6587,785:850 786:864,room_empty hallway,,,,unbounded,NO_PREV,,,782 783 784,CHOICE:787 CHOICE:788 CHOICE:789,,script-ch21_2:564@ch21_2_scene_786,X1
+22,796 1493,GOTO@1206,,15471,796:1193 796:1199 796:1203 1493:1686,hallway hallway hallway hallway,,,,unbounded,NO_PREV,,,,CHOICE:1494 CHOICE:1495 CHOICE:1496,,script-ch21_4:22@ch21_4_scene_1493,X1
+22,797 1498,GOTO@1225,,10001,797:1212 797:1218 797:1222 1498:1841,hallway hallway hallway yard,,,,unbounded,NO_PREV,,,,CHOICE:1499 CHOICE:1500 CHOICE:1501,,script-ch21_4:310@ch21_4_scene_1498,X1
+22,798 1503,GOTO@1244,,5001,798:1231 798:1237 798:1241 1503:2010,hallway hallway hallway louise_room,,,,unbounded,NO_PREV,,,,CHOICE:1504 CHOICE:1505 CHOICE:1506,,script-ch21_4:614@ch21_4_scene_1503,X1
+22,799 1508,GOTO@1263,,4001,799:1250 799:1256 799:1260 1508:2126,hallway hallway hallway yard,,,,unbounded,NO_PREV,,,,CHOICE:1509 CHOICE:1510 CHOICE:1511,,script-ch21_4:839@ch21_4_scene_1508,X1
+22,1208 806,GOTO@1681,14329,14872,806:10 806:13 806:16 806:20 806:23 806:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1205 1206 1207,CHOICE:807 CHOICE:808 CHOICE:809,script-ch21_3:1203@ch21_3_scene_1208,script-ch22:34@ch22_1_scene_806,11
+23,822 823,GOTO@990,,12186,822:988 823:998,dining_hall dining_hall,,,,unbounded,NO_PREV,,,819,GOTO:824,,script-ch22_2:868@ch22_2_scene_823,X1
+23,1213 849,GOTO@2123,8990,12262,849:10 849:13 849:16 849:20 849:23 849:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1210 1211 1212,CHOICE:850 CHOICE:851 CHOICE:852,script-ch22_5:420@ch22_5_scene_1213,script-ch23:35@ch23_1_scene_849,11
+24,858 859,GOTO@233,,15012,858:225 859:239,si_zero si_amulet,,,,unbounded,NO_PREV,,,855 856 857,CHOICE:860 CHOICE:861 CHOICE:862,,script-ch23:451@ch23_1_scene_859,X1
+24,860 863 864,GOTO@261 GOTO@295,15016,15019,863:293 864:302 864:310,si_amulet si_amulet yard,,,,unmatched,NO_PATH,,,859,GOTO:866,script-ch23:493@ch23_1_scene_860,script-ch23:578@ch23_1_scene_864,11
+24,860 863 865 866,GOTO@261 GOTO@296 GOTO@359,15016,12305,863:293 865:358 866:365 866:372,si_amulet si_amulet si_kiss yard,,,,unmatched,NO_PATH,,,859,GOTO:867,script-ch23:493@ch23_1_scene_860,script-ch23:704@ch23_1_scene_866,11
+24,861 863 864,GOTO@275 GOTO@295,12295,15019,863:293 864:302 864:310,si_amulet si_amulet yard,,,,unmatched,NO_PATH,,,859,GOTO:866,script-ch23:520@ch23_1_scene_861,script-ch23:578@ch23_1_scene_864,11
+24,861 863 865 866,GOTO@275 GOTO@296 GOTO@359,12295,12305,863:293 865:358 866:365 866:372,si_amulet si_amulet si_kiss yard,,,,unmatched,NO_PATH,,,859,GOTO:867,script-ch23:520@ch23_1_scene_861,script-ch23:704@ch23_1_scene_866,11
+24,862 863 864,GOTO@287 GOTO@295,15018,15019,863:293 864:302 864:310,si_amulet si_amulet yard,,,,unmatched,NO_PATH,,,859,GOTO:866,script-ch23:539@ch23_1_scene_862,script-ch23:578@ch23_1_scene_864,11
+24,862 863 865 866,GOTO@287 GOTO@296 GOTO@359,15018,12305,863:293 865:358 866:365 866:372,si_amulet si_amulet si_kiss yard,,,,unmatched,NO_PATH,,,859,GOTO:867,script-ch23:539@ch23_1_scene_862,script-ch23:704@ch23_1_scene_866,11
+24,863 864,GOTO@295,,15019,863:293 864:302 864:310,si_amulet si_amulet yard,,,,unbounded,NO_PREV,,,860 861 862,GOTO:866,,script-ch23:578@ch23_1_scene_864,X1
+24,863 865 866,GOTO@296 GOTO@359,,12305,863:293 865:358 866:365 866:372,si_amulet si_amulet si_kiss yard,,,,unbounded,NO_PREV,,,860 861 862,GOTO:867,,script-ch23:704@ch23_1_scene_866,X1
+24,865 866,GOTO@359,,12305,865:358 866:365 866:372,si_amulet si_kiss yard,,,,unbounded,NO_PREV,,,863,GOTO:867,,script-ch23:704@ch23_1_scene_866,X1
+24,893 899,GOTO@1387,12387,9216,899:321,sky,,,,unmatched,NO_PATH,,,890 891 892,GOTO:900 GOTO:901,script-ch23_3:936@ch23_3_scene_893,script-ch24:516@ch24_1_scene_899,11
+25,899 900,GOTO@443,9233,14365,900:452,town_square,,,,unmatched,NO_PATH,,,893,GOTO:902,script-ch24:778@ch24_1_scene_899,script-ch24:799@ch24_1_scene_900,11
+25,899 901,GOTO@444,9233,4853,901:536,town_square,,,,unmatched,NO_PATH,,,893,GOTO:902,script-ch24:778@ch24_1_scene_899,script-ch24:940@ch24_1_scene_901,11
+26,923 1513,GOTO@664,,10041,923:651 923:657 923:661 1513:1322,town_square town_square town_square theatre_entrance,,,,unbounded,NO_PREV,,,,CHOICE:1514 CHOICE:1515 CHOICE:1516,,script-ch25_4:17@ch25_4_scene_1513,X1
+26,924 1518,GOTO@683,,10059,924:670 924:676 924:680 1518:1434,town_square town_square town_square town,,,,unbounded,NO_PREV,,,,CHOICE:1519 CHOICE:1520 CHOICE:1521,,script-ch25_4:246@ch25_4_scene_1518,X1
+26,925 1523,GOTO@702,,10075,925:689 925:695 925:699 1523:1542,town_square town_square town_square cafe_entrance,,,,unbounded,NO_PREV,,,,CHOICE:1524 CHOICE:1525 CHOICE:1526,,script-ch25_4:461@ch25_4_scene_1523,X1
+26,926 1528,GOTO@721,,10095,926:708 926:714 926:718 1528:1661,town_square town_square town_square forest,,,,unbounded,NO_PREV,,,,CHOICE:1529 CHOICE:1530 CHOICE:1531,,script-ch25_4:715@ch25_4_scene_1528,X1
+26,1218 934,GOTO@1317,15384,12514,934:10 934:13 934:16 934:20 934:23 934:30,white overlay overlay overlay white sky,,,,unmatched,NO_PATH,,,1215 1216 1217,CHOICE:935 CHOICE:936 CHOICE:937,script-ch25_3:807@ch25_3_scene_1218,script-ch26:36@ch26_1_scene_934,11
+27,968 971,GOTO@1898,,12708,968:1883 968:1895 971:1970,room_bed t_sick t_sick,,,,unbounded,NO_PREV,,,967,DATE:1219 DATE:972,,script-ch26_4b:339@ch26_4b_scene_971,X1
+27,1223 972,GOTO@2177,9047,153,972:9,terrorist3,,,,unmatched,NO_PATH,,,1220 1221 1222,CHOICE:973 CHOICE:974 CHOICE:975,script-ch26_5:371@ch26_5_scene_1223,script-ch27:20@ch27_1_scene_972,11
+28,990 991,GOTO@805,12798,15745,991:814,royal_hallway,,,,unmatched,NO_PATH,,,987 988 989,GOTO:993,script-ch27_2:554@ch27_2_scene_990,script-ch27_2:578@ch27_2_scene_991,11
+28,990 992,GOTO@806,12798,15754,992:889,royal_hallway,,,,unmatched,NO_PATH,,,987 988 989,GOTO:993,script-ch27_2:554@ch27_2_scene_990,script-ch27_2:726@ch27_2_scene_992,11
+28,998 1008,GOTO@1179,15772,9244,1008:419,sky,,,,unmatched,NO_PATH,,,995 996 997,,script-ch27_3:369@ch27_3_scene_998,script-ch28_1:16@ch28_2_scene_1008,11
+90,1557 1560,GOTO@824,7524,,1560:873,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1556,,sp90:1500@sp90_scene_1557,,1X
+90,1558 1560,GOTO@838,7526,,1560:873,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1556,,sp90:1531@sp90_scene_1558,,1X
+90,1559 1560,GOTO@867,13789,,1560:873,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1556,,sp90:1593@sp90_scene_1559 sp90:2376@sp90_scene_1575,,*X
+90,1565 1568,GOTO@1020,7556,,1568:1074,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1564,,sp90:1865@sp90_scene_1565,,1X
+90,1566 1568,GOTO@1034,13752,,1568:1074,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1564,,sp90:1904@sp90_scene_1566,,1X
+90,1567 1568,GOTO@1068,13757,,1568:1074,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1564,,sp90:1976@sp90_scene_1567,,1X
+90,1573 1576,GOTO@1236,7587,,1576:1290,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1572,,sp90:2265@sp90_scene_1573,,1X
+90,1574 1576,GOTO@1255,13783,,1576:1290,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1572,,sp90:2314@sp90_scene_1574,,1X
+90,1575 1576,GOTO@1284,13789,,1576:1290,l_stepon_s_2,,,,unbounded,NO_NEXT,,,1572,,sp90:1593@sp90_scene_1559 sp90:2376@sp90_scene_1575,,*X
+90,1589 1592,GOTO@1634,13829,,1592:1701,s_dog_2,,,,unbounded,NO_NEXT,,,1588,,sp90:2954@sp90_scene_1589,,1X
+90,1590 1592,GOTO@1663,13832,,1592:1701,s_dog_2,,,,unbounded,NO_NEXT,,,1588,,sp90:3005@sp90_scene_1590,,1X
+90,1591 1592,GOTO@1695,7646,,1592:1701,s_dog_2,,,,unbounded,NO_NEXT,,,1588,,sp90:3068@sp90_scene_1591,,1X
+90,1637 1640,GOTO@2694,7772,,1640:2778,l_door_3,,,,unbounded,NO_NEXT,,,1636,,sp90:4936@sp90_scene_1637,,1X
+90,1638 1640,GOTO@2730,7777,,1640:2778,l_door_3,,,,unbounded,NO_NEXT,,,1636,,sp90:5010@sp90_scene_1638,,1X
+90,1639 1640,GOTO@2772,3902,,1640:2778,l_door_3,,,,unbounded,NO_NEXT,,,1636,,sp90:5083@sp90_scene_1639,,1X
+90,1653 1656,GOTO@3007,14026,,1656:3061 1656:3064,s_dress white,,,,unbounded,NO_NEXT,,,1652,,sp90:5590@sp90_scene_1653,,1X
+90,1654 1656,GOTO@3031,14029,,1656:3061 1656:3064,s_dress white,,,,unbounded,NO_NEXT,,,1652,,sp90:5632@sp90_scene_1654,,1X
+90,1655 1656,GOTO@3055,7819,,1656:3061 1656:3064,s_dress white,,,,unbounded,NO_NEXT,,,1652,,sp90:5674@sp90_scene_1655,,1X
+90,1661 1664,GOTO@3164,14046,,,,,,,unbounded,NO_NEXT,,,1660,,sp90:5881@sp90_scene_1661,,1X
+90,1662 1664,GOTO@3192,7839,,,,,,,unbounded,NO_NEXT,,,1660,,sp90:5929@sp90_scene_1662,,1X
+90,1663 1664,GOTO@3214,7842,,,,,,,unbounded,NO_NEXT,,,1660,,sp90:5965@sp90_scene_1663,,1X
+90,1669 1672,GOTO@3365,7864,,1672:3452,hallway,,,,unbounded,NO_NEXT,,,1668,,sp90:6229@sp90_scene_1669,,1X
+90,1670 1672,GOTO@3404,7868,,1672:3452,hallway,,,,unbounded,NO_NEXT,,,1668,,sp90:6288@sp90_scene_1670,,1X
+90,1671 1672,GOTO@3445,7870,,1672:3452,hallway,,,,unbounded,NO_NEXT,,,1668,,sp90:6352@sp90_scene_1671,,1X
+90,1677 1680,GOTO@3607,7887,,1680:3658,l_whip_3,,,,unbounded,NO_NEXT,,,1676,,sp90:6623@sp90_scene_1677,,1X
+90,1678 1680,GOTO@3637,14088,,1680:3658,l_whip_3,,,,unbounded,NO_NEXT,,,1676,,sp90:6669@sp90_scene_1678,,1X
+90,1679 1680,GOTO@3652,7891,,1680:3658,l_whip_3,,,,unbounded,NO_NEXT,,,1676,,sp90:6701@sp90_scene_1679,,1X
+90,1685 1688,GOTO@3778,14108,,1688:3823,l_whip_3,,,,unbounded,NO_NEXT,,,1684,,sp90:6938@sp90_scene_1685,,1X
+90,1686 1688,GOTO@3805,7915,,1688:3823,l_whip_3,,,,unbounded,NO_NEXT,,,1684,,sp90:6971@sp90_scene_1686,,1X
+90,1687 1688,GOTO@3817,14113,,1688:3823,l_whip_3,,,,unbounded,NO_NEXT,,,1684,,sp90:7013@sp90_scene_1687,,1X
+90,1693 1696,GOTO@3968,7940,,1696:4025,l_whip_2,,,,unbounded,NO_NEXT,,,1692,,sp90:7285@sp90_scene_1693,,1X
+90,1694 1696,GOTO@3998,7948,,1696:4025,l_whip_2,,,,unbounded,NO_NEXT,,,1692,,sp90:7356@sp90_scene_1694,,1X
+90,1695 1696,GOTO@4019,7952,,1696:4025,l_whip_2,,,,unbounded,NO_NEXT,,,1692,,sp90:7403@sp90_scene_1695,,1X
+91,1745 1748,GOTO@1148,10451,,1748:1193,l_ear,,,,unbounded,NO_NEXT,,,1744,,sp91:1887@sp91_scene_1745,,1X
+91,1746 1748,GOTO@1167,10454,,1748:1193,l_ear,,,,unbounded,NO_NEXT,,,1744,,sp91:1926@sp91_scene_1746,,1X
+91,1747 1748,GOTO@1187,10456,,1748:1193,l_ear,,,,unbounded,NO_NEXT,,,1744,,sp91:1966@sp91_scene_1747,,1X
+91,1753 1756,GOTO@1279,5175,,1756:1323,l_ear,,,,unbounded,NO_NEXT,,,1752,,sp91:2151@sp91_scene_1753,,1X
+91,1754 1756,GOTO@1296,5177,,1756:1323,l_ear,,,,unbounded,NO_NEXT,,,1752,,sp91:2182@sp91_scene_1754,,1X
+91,1755 1756,GOTO@1317,5181,,1756:1323,l_ear,,,,unbounded,NO_NEXT,,,1752,,sp91:2229@sp91_scene_1755,,1X
+91,1769 1772,GOTO@1552,5211,,1772:1619,l_s_sleep,,,,unbounded,NO_NEXT,,,1768,,sp91:2670@sp91_scene_1769,,1X
+91,1770 1772,GOTO@1583,5217,,1772:1619,l_s_sleep,,,,unbounded,NO_NEXT,,,1768,,sp91:2733@sp91_scene_1770,,1X
+91,1771 1772,GOTO@1613,5221,,1772:1619,l_s_sleep,,,,unbounded,NO_NEXT,,,1768,,sp91:2785@sp91_scene_1771,,1X
+91,1777 1780,GOTO@1729,10519,,1780:1763,sky_night,,,,unbounded,NO_NEXT,,,1776,,sp91:3020@sp91_scene_1777,,1X
+91,1778 1780,GOTO@1742,10521,,1780:1763,sky_night,,,,unbounded,NO_NEXT,,,1776,,sp91:3052@sp91_scene_1778,,1X
+91,1779 1780,GOTO@1757,5245,,1780:1763,sky_night,,,,unbounded,NO_NEXT,,,1776,,sp91:3088@sp91_scene_1779,,1X
+91,1785 1788,GOTO@1849,5265,,1788:1887,l_s_sleep,,,,unbounded,NO_NEXT,,,1784,,sp91:3315@sp91_scene_1785,,1X
+91,1786 1788,GOTO@1867,5270,,1788:1887,l_s_sleep,,,,unbounded,NO_NEXT,,,1784,,sp91:3370@sp91_scene_1786,,1X
+91,1787 1788,GOTO@1881,10555,,1788:1887,l_s_sleep,,,,unbounded,NO_NEXT,,,1784,,sp91:3409@sp91_scene_1787,,1X
+91,1825 1828,GOTO@2736,10684,,1828:2788,s_l_lie,,,,unbounded,NO_NEXT,,,1824,,sp91:5140@sp91_scene_1825,,1X
+91,1826 1828,GOTO@2760,10691,,1828:2788,s_l_lie,,,,unbounded,NO_NEXT,,,1824,,sp91:5199@sp91_scene_1826,,1X
+91,1827 1828,GOTO@2782,5432,,1828:2788,s_l_lie,,,,unbounded,NO_NEXT,,,1824,,sp91:5250@sp91_scene_1827,,1X
+91,1833 1836,GOTO@2913,5459,,1836:2978,s_l_lie_3,,,,unbounded,NO_NEXT,,,1832,,sp91:5524@sp91_scene_1833,,1X
+91,1834 1836,GOTO@2935,10719,,1836:2978,s_l_lie_3,,,,unbounded,NO_NEXT,,,1832,,sp91:5584@sp91_scene_1834,,1X
+91,1835 1836,GOTO@2972,5469,,1836:2978,s_l_lie_3,,,,unbounded,NO_NEXT,,,1832,,sp91:5664@sp91_scene_1835,,1X
+91,1849 1852,GOTO@3243,10749,,1852:3343,sky,,,,unbounded,NO_NEXT,,,1848,,sp91:6149@sp91_scene_1849,,1X
+91,1850 1852,GOTO@3290,10751,,1852:3343,sky,,,,unbounded,NO_NEXT,,,1848,,sp91:6206@sp91_scene_1850,,1X
+91,1851 1852,GOTO@3337,10752,,1852:3343,sky,,,,unbounded,NO_NEXT,,,1848,,sp91:6264@sp91_scene_1851,,1X
+91,1857 1860,GOTO@3490,10774,,1857:3487 1860:3592 1860:3594,white white sky,,,,unbounded,NO_NEXT,,,1856,,sp91:6537@sp91_scene_1857,,1X
+91,1858 1860,GOTO@3534,10777,,1860:3592 1860:3594,white sky,,,,unbounded,NO_NEXT,,,1856,,sp91:6606@sp91_scene_1858,,1X
+91,1859 1860,GOTO@3586,5541,,1860:3592 1860:3594,white sky,,,,unbounded,NO_NEXT,,,1856,,sp91:6660@sp91_scene_1859,,1X

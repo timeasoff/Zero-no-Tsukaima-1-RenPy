@@ -137,6 +137,7 @@ label ch3_5_173:
     $ dissolve_fx("louise_room", duration=1.0, new_music="t20")
 
     play sound sfx_0059
+    $ ps2_wait_se0()
     # [SE se0 play=+59/+55] — не портируется (см. отчёт)
     th "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down."
 
@@ -338,6 +339,7 @@ label ch3_5_177:
     l "Oh, I intend to."
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # спрайт сайто меняется на s 3 sad (один в кадре)
     $ shake_fx(duration=1.0)
     $ show_sprites("s 3 sad")
@@ -513,6 +515,8 @@ label ch3_5_1322:
     # ==== SCENE 1322 ====
     # [BG stage=+10] louise_room, crossfade, [BGM play=+11] → t10
     $ dissolve_fx("louise_room", duration=1.0, new_music="t10")
+    play sound sfx_0057
+    $ ps2_wait_se0()
     $ show_sprites("ha 3 happy")
 
     voice "ch3.5_ha_002"
@@ -520,6 +524,7 @@ label ch3_5_1322:
 
     $ update_sympathy(20, char_key="haruna")
 
+    play sound sfx_0056
     $ show_sprites(("ha 3 shy", "s 1"))
 
     voice "ch3.5_s_028"
@@ -983,8 +988,8 @@ label ch3_5_1336:
 label ch3_5_1337:
     # ==== SCENE 1337 ====
     # [BG stage=+32] kitchen, crossfade, [BGM play=+19] → t18
-    play sound sfx_0044
     $ dissolve_fx("kitchen", duration=1.0, new_music="t18")
+    $ ps2_ambience(audio.sfx_0044)
 
     th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
 
@@ -1150,6 +1155,7 @@ label ch3_5_1341:
     voice "ch3.5_s_082"
     s "Well, see you."
 
+    stop se1
     stop music fadeout 1.0
     $ show_sprites(None)
 

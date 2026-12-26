@@ -6140,6 +6140,7 @@ label sp91_scene_1849:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     play sound sfx_0058
+    $ ps2_wait_se0()
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
@@ -6196,6 +6197,7 @@ label sp91_scene_1850:
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
     play sound sfx_0058
+    $ ps2_wait_se0()
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]
@@ -6253,6 +6255,7 @@ label sp91_scene_1851:
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]
     play sound sfx_0058
+    $ ps2_wait_se0()
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky", type="cg")
     # [TRANS trans("crossfade", 1000)]

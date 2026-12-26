@@ -398,6 +398,7 @@ label ch22_1_scene_811:
     stop music fadeout 1.0
     pause(1.0)
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
     # [SPRITE   lay1     hide]
@@ -491,7 +492,7 @@ label ch22_1_scene_812:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
 
-    play sound sfx_0039
+    $ ps2_ambience(audio.sfx_0039)
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：なんだか、おおごとになってしまいましたね。  [voice 14888]
     $ show_sprites(("si 1",))
@@ -585,7 +586,7 @@ label ch22_1_scene_812:
     voice "ch22_s_023"
     s "What's that supposed to mean?{#ch22_s_023}"
 
-    stop sound
+    stop se1
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]

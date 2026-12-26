@@ -282,6 +282,7 @@ label ch18_3_scene_722:
     play sound sfx_0075
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
+    $ ps2_wait_se0()
     # ルイズ：もう、バカサイト！  [voice 6388]
     voice "ch18_l_127"
     l "Honestly, you stupid Saito!{#ch18_l_127}"
@@ -301,6 +302,7 @@ label ch18_3_scene_722:
 
     # [SPRITE   lay14    hide]
     play sound sfx_0065
+    $ ps2_wait_se0()
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：行くぞ！
     $ show_sprites(("s 8 angry",))

@@ -315,7 +315,9 @@ label ch17_1_scene_674:
     th "I'll ask him to hide me until things cool down…{#ch17_s_016}"
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：おや、サイトくん。
@@ -600,7 +602,7 @@ label ch17_1_scene_675:
     h "True. This is urgent. A map of the capital, here.{#ch17_h_003}"
 
     # 味方Ａ：は。  [voice 4227]
-    # voice id 4227 — нет аудиодорожки, строка voice пропущена
+    voice "ch17_soldier_002"
     soldier "Yes.{#ch17_soldier_002}"
 
     # [SPRITE   lay8     hide]

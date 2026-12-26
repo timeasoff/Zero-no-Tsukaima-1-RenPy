@@ -827,6 +827,7 @@ label ch19_3_scene_768:
     l "Saito, you idiot!{#ch19_l_278}"
 
     play sound sfx_0062
+    $ ps2_wait_se0()
     play sound sfx_0061
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]

@@ -99,6 +99,7 @@ label ch26_4b_scene_967:
     k "Ahaha, don't be so mad.{#ch26_4b_k_011}"
 
     play sound sfx_0082
+    $ ps2_wait_se0()
     # キュルケ：あら、誰か来たみたい。
     voice "ch26_4b_k_012"
     k "Oh, someone's here. Come in~{#ch26_4b_k_012}"
@@ -114,6 +115,7 @@ label ch26_4b_scene_967:
     # [BGM      bgm      play=+9]
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あっ、タバサ！？
     $ show_sprites(("s 1",))

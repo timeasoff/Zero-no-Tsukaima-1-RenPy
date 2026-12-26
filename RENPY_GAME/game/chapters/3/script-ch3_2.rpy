@@ -218,6 +218,7 @@ label ch3_151:
     l "And you, Haruna! You're a patient, so you'd better stay put and rest, okay!?"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # Луиза уходит: [SPRITE lay1/lay5 hide] + [SE se0 play=+57]
     # (waitSEStop не портируется — нереализуемый вызов)
     play sound open_door

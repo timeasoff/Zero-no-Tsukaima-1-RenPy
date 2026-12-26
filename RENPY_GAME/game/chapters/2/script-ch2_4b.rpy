@@ -185,6 +185,7 @@ label kitchen_ch2_4:
     # ==== SCENE 1261 ====
     $ fade_fx("kitchen_evening", new_music="t6", sprites=("s 2",))
 
+    $ ps2_ambience(audio.sfx_0044)
     voice "ch2.5_s_022"
     s "Looks like there's nothing particularly wrong here…"
 
@@ -385,5 +386,6 @@ label kitchen_ch2_4:
     voice "ch2.5_s_048"
     s "Thank you."
 
+    stop se1
     $ ch2_4_visited.add("kitchen")
     return

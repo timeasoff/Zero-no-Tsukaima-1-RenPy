@@ -234,6 +234,7 @@ label l_room_ch1_3:
     l "Saito… Do you… want to go back home? To your world?"
 
     $ show_sprites(("l 1 sad", "s 3 sad"))
+    voice "ch1.3_s_056"
     s "Huh…?"
 
     menu:

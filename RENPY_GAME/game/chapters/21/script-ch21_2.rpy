@@ -565,6 +565,7 @@ label ch21_2_scene_786:
     l "Siesta. I'm back.{#ch21_l_048}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay1     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+10, level=200]

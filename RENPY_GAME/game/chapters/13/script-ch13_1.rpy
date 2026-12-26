@@ -71,6 +71,7 @@ label ch13_1_scene_549:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     hide]
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：今、戻ったわ。  [voice 3615]
     $ show_sprites(("k 1",))
@@ -480,6 +481,7 @@ label ch13_1_scene_553:
     t "Goodbye.{#ch13_t_004}"
 
     play sound sfx_0057
+    $ ps2_wait_se0()
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     hide]
     play sound sfx_0056
