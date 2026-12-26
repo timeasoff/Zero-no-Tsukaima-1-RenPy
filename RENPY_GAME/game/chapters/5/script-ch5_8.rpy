@@ -132,7 +132,7 @@ label ch5_8_kirche_play:
 
 label ch5_8_r2_end:
     # ==== SCENE 1148 ====
-    jump ch5_10
+    jump ch5_theatre_exit
 
 label ch5_8_r3_tabitha:
     # ==== SCENE 1149 ====
@@ -274,4 +274,4 @@ label ch5_8_tabitha_play:
 
 label ch5_8_r3_end:
     # ==== SCENE 1153 ====
-    jump ch5_10
+    jump ch5_theatre_exit

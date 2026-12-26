@@ -1086,9 +1086,9 @@ chapter,scene,line,layer,id,name,window,port_order,result
 06,0341,2361,stage,53,theatre_inside_2,,,unanchored
 06,0341,2371,stage,54,theatre_inside,,,unanchored
 06,0342,2430,stage,57,room_table_night,,,unanchored
-06,0342,2471,stage,90,sky_night,script-ch5_10:38-43,sky_night,equal
+06,0342,2471,stage,90,sky_night,script-ch5_10:47-52,sky_night,equal
 06,1104,2503,stage,46,cafe_night,,,unanchored
-06,1104,2532,event,204,l_dress_sit,script-ch5_10:106-110,l_dress_sit,equal
+06,1104,2532,event,204,l_dress_sit,script-ch5_10:115-119,l_dress_sit,equal
 06,1105,2551,event,204,l_dress_sit,,,unanchored
 06,1105,2554,event,205,l_dress_sit_2,script-ch5_11:429-432,l_dress_sit_2,equal
 06,1105,2559,event,204,l_dress_sit,,,unanchored
@@ -1096,15 +1096,15 @@ chapter,scene,line,layer,id,name,window,port_order,result
 06,1107,2577,event,204,l_dress_sit,,,unanchored
 06,1108,2589,event,204,l_dress_sit,,,unanchored
 06,1109,2608,stage,46,cafe_night,,,unanchored
-06,1109,2631,event,221,si_watch,script-ch5_10:145-149,si_watch,equal
-06,1109,2654,event,221,si_watch,script-ch5_10:167-171,si_watch,equal
+06,1109,2631,event,221,si_watch,script-ch5_10:154-158,si_watch,equal
+06,1109,2654,event,221,si_watch,script-ch5_10:176-180,si_watch,equal
 06,1110,2674,event,221,si_watch,,,unanchored
 06,1111,2686,event,221,si_watch,,,unanchored
 06,1112,2699,event,221,si_watch,,,unanchored
 06,1113,2711,event,221,si_watch,,,unanchored
 06,1113,2714,event,222,si_watch_2,script-ch5_11:522-525,si_watch_2,equal
 06,1114,2730,stage,54,theatre_inside,,,unanchored
-06,1114,2767,stage,54,theatre_inside,script-ch5_10:235-239,theatre_inside,equal
+06,1114,2767,stage,54,theatre_inside,script-ch5_10:244-248,theatre_inside,equal
 06,1115,2794,stage,54,theatre_inside,,,unanchored
 06,1116,2812,stage,54,theatre_inside,,,unanchored
 06,1117,2829,stage,54,theatre_inside,,,unanchored
@@ -1145,10 +1145,10 @@ chapter,scene,line,layer,id,name,window,port_order,result
 06,1137,3450,stage,54,theatre_inside,,,unanchored
 06,1138,3462,stage,54,theatre_inside,,,unanchored
 06,1139,3481,stage,54,theatre_inside,,,unanchored
-06,1139,3518,stage,90,sky_night,script-ch5_7:271-286,black sky_night black si_dress,review
-06,1139,3529,event,143,si_dress,script-ch5_7:271-286,black sky_night black si_dress,review
-06,1139,3567,stage,53,theatre_inside_2,script-ch5_7:334-338,theatre_inside_2,equal
-06,1139,3588,stage,54,theatre_inside,script-ch5_7:340-350,black theatre_inside,review
+06,1139,3518,stage,90,sky_night,script-ch5_7:258-273,black sky_night black si_dress,review
+06,1139,3529,event,143,si_dress,script-ch5_7:258-273,black sky_night black si_dress,review
+06,1139,3567,stage,53,theatre_inside_2,script-ch5_7:321-325,theatre_inside_2,equal
+06,1139,3588,stage,54,theatre_inside,script-ch5_7:327-337,black theatre_inside,review
 06,1140,3611,stage,54,theatre_inside,,,unanchored
 06,1141,3624,stage,54,theatre_inside,,,unanchored
 06,1142,3637,stage,54,theatre_inside,,,unanchored
@@ -1181,10 +1181,10 @@ chapter,scene,line,layer,id,name,window,port_order,result
 06,1157,4208,stage,54,theatre_inside,,,unanchored
 06,1158,4224,stage,54,theatre_inside,,,unanchored
 06,1159,4243,stage,54,theatre_inside,,,unanchored
-06,1159,4294,stage,90,sky_night,script-ch5_9:184-192,sky_night h_dress,equal
-06,1159,4305,event,146,h_dress,script-ch5_9:184-192,sky_night h_dress,equal
-06,1159,4344,stage,53,theatre_inside_2,script-ch5_9:241-245,theatre_inside_2,equal
-06,1159,4365,stage,54,theatre_inside,script-ch5_9:247-252,theatre_inside,equal
+06,1159,4294,stage,90,sky_night,script-ch5_9:179-187,sky_night h_dress,equal
+06,1159,4305,event,146,h_dress,script-ch5_9:179-187,sky_night h_dress,equal
+06,1159,4344,stage,53,theatre_inside_2,script-ch5_9:236-240,theatre_inside_2,equal
+06,1159,4365,stage,54,theatre_inside,script-ch5_9:242-247,theatre_inside,equal
 06,1160,4392,stage,54,theatre_inside,,,unanchored
 06,1161,4405,stage,54,theatre_inside,,,unanchored
 06,1162,4417,stage,54,theatre_inside,,,unanchored

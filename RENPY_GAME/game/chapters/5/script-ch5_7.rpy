@@ -195,7 +195,6 @@ label ch5_7_r1_louise:
         "I meant it...{#ch5_7_c1135}":
             $ show_sprites(("l 6"))  # lay1 +365
 
-            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_019"
             s "I was pretty serious about it…{#ch5_7_v8760}"
             $ show_sprites(())
@@ -208,7 +207,6 @@ label ch5_7_r1_louise:
         "It was only a play!{#ch5_7_c1136}":
             $ show_sprites(("l 6"))  # lay1 +365
 
-            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_021"
             s "I-it was only acting!{#ch5_7_v8762}"
             $ show_sprites(("l 6"))  # lay1 +363
@@ -218,7 +216,6 @@ label ch5_7_r1_louise:
         "Change the subject{#ch5_7_c1137}":
             $ show_sprites(("l 6"))  # lay1 +365
 
-            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_022"
             s "Ahahaha…{#ch5_7_v8763}"
             $ show_sprites(("l 6"))  # lay1 +361
@@ -228,17 +225,7 @@ label ch5_7_r1_louise:
             s "Please, spare me."
             jump ch5_7_r1_rejoin
 label ch5_7_r1_rejoin:
-    $ show_sprites(("l 6"))  # lay1 +366
-
-    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
-    stop music fadeout 1.0
-    $ show_sprites(("l 6"))
-    $ show_sprites(("l 6"))
-    $ show_sprites(())
-    $ fade_fx("black")
-
-    $ fade_fx("black", stop_music=True)
-    jump ch5_10
+    jump ch5_theatre_exit
 label ch5_7_r4_siesta:
     $ fade_fx("theatre_inside", new_music="t4")  # BG +54
 
@@ -362,7 +349,6 @@ label ch5_7_r4_siesta:
         "Maybe I was serious?":
             $ show_sprites(("si 1"))  # lay2 +519
 
-            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_041"
             s "Maybe I was serious?"
             $ show_sprites(())
@@ -375,7 +361,6 @@ label ch5_7_r4_siesta:
         "It was only acting!":
             $ show_sprites(("si 1"))  # lay2 +519
 
-            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_043"
             s "It was only acting!"
             $ show_sprites(("si 1"))  # lay2 +517
@@ -389,7 +374,6 @@ label ch5_7_r4_siesta:
         "Laugh it off{#ch5_7_c1142}":
             $ show_sprites(("si 1"))  # lay2 +519
 
-            $ fade_fx("theatre_inside", new_music="t18")  # BG +54
             voice "ch5.7_s_045"
             s "A-ahaha…"
             $ show_sprites(("si 1"))  # lay2 +516
@@ -399,14 +383,4 @@ label ch5_7_r4_siesta:
             s "Please, spare me."
             jump ch5_7_r4_rejoin
 label ch5_7_r4_rejoin:
-    $ show_sprites(("si 1"))  # lay2 +520
-
-    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
-    stop music fadeout 1.0
-    $ show_sprites(("si 1"))
-    $ show_sprites(())
-
-    $ fade_fx("black")
-
-    $ fade_fx("black", stop_music=True)
-    jump ch5_10
+    jump ch5_theatre_exit

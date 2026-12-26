@@ -115,7 +115,6 @@ label ch5_9_r6_haruna:
             jump ch5_9_r6_haruna_1157
 label ch5_9_r6_haruna_1155:
     # ==== SCENE 1155 ====
-    $ fade_fx("theatre_inside", new_music="t18")
 
     $ show_sprites(("ha 6 shy",))
     voice "ch5.9_s_018"
@@ -127,7 +126,6 @@ label ch5_9_r6_haruna_1155:
     jump ch5_9_r6_haruna_1158
 label ch5_9_r6_haruna_1156:
     # ==== SCENE 1156 ====
-    $ fade_fx("theatre_inside", new_music="t18")
 
     voice "ch5.9_s_020"
     s "I-it was only a play! Of course!{#ch5_9_v8854}"
@@ -136,7 +134,6 @@ label ch5_9_r6_haruna_1156:
     jump ch5_9_r6_haruna_1158
 label ch5_9_r6_haruna_1157:
     # ==== SCENE 1157 ====
-    $ fade_fx("theatre_inside", new_music="t18")
 
     $ show_sprites(("ha 6 shy",))
     voice "ch5.9_s_021"
@@ -152,9 +149,7 @@ label ch5_9_r6_haruna_1157:
     jump ch5_9_r6_haruna_1158
 label ch5_9_r6_haruna_1158:
     # ==== SCENE 1158 ====
-    stop music fadeout 1.0
-    $ show_sprites(())
-    jump ch5_10
+    jump ch5_theatre_exit
 label ch5_9_r5_henrietta:
     # ==== SCENE 1159 ====
     $ fade_fx("theatre_inside", new_music="t4")
@@ -275,7 +270,6 @@ label ch5_9_r5_henrietta:
             jump ch5_9_r5_henrietta_1162
 label ch5_9_r5_henrietta_1160:
     # ==== SCENE 1160 ====
-    $ fade_fx("theatre_inside", new_music="t18")
 
     $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_042"
@@ -287,7 +281,6 @@ label ch5_9_r5_henrietta_1160:
     jump ch5_9_r5_henrietta_1163
 label ch5_9_r5_henrietta_1161:
     # ==== SCENE 1161 ====
-    $ fade_fx("theatre_inside", new_music="t18")
 
     $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_044"
@@ -300,7 +293,6 @@ label ch5_9_r5_henrietta_1161:
     jump ch5_9_r5_henrietta_1163
 label ch5_9_r5_henrietta_1162:
     # ==== SCENE 1162 ====
-    $ fade_fx("theatre_inside", new_music="t18")
 
     $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_046"
@@ -316,6 +308,4 @@ label ch5_9_r5_henrietta_1162:
     jump ch5_9_r5_henrietta_1163
 label ch5_9_r5_henrietta_1163:
     # ==== SCENE 1163 ====
-    stop music fadeout 1.0
-    $ show_sprites(())
-    jump ch5_10
+    jump ch5_theatre_exit

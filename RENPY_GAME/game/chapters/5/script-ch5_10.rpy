@@ -3,8 +3,17 @@
 # Scene 343 is not ported here. Local dates therefore forward to the
 # future ch5_11 scene-343 dispatcher; 1872/1874/1875 remain external S11 routes.
 
+label ch5_theatre_exit:
+    # PS2 1138/1143/1148/1153/1158/1163, then scene 342.
+    window auto hide None
+    $ show_sprites(None, anim="slide_right")
+    $ dissolve_fx("black", duration=2.0, hide=True, stop_music=True)
+    stop sound
+    pause(1.0)
+    jump ch5_10
+
 label ch5_10:
-    $ fade_fx("room_table_night", new_music="t28")
+    $ dissolve_fx("room_table_night", duration=1.0, hide=True, window_hide=True, new_music="t28")
     $ show_sprites(("w 1"))
     voice "ch5.10_w_001"
     w "It is a relief that it worked out.{#ch5_10_v15995}"
