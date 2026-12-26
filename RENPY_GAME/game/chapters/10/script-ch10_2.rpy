@@ -290,10 +290,8 @@ label ch10_2:
     # [SPRITE lay5 hide] [BG stage hide]
     # [BG stage image=+28]
     label ch10_456:
-        $ fade_fx("sky_night", type="cg")
-        pause(2.0)
-
-        $ fade_fx("yard_night", new_music="t19")
+        $ fade_fx("sky_night", type="cg", new_music="t19")
+        # Stage 90 remains until voice 13184.
         # サイト：……。  [voice 13183]
         voice "ch10_s_076"
         s "…… {#dupmerge_0021}"
@@ -703,7 +701,7 @@ label ch10_2:
     # [BG stage image=+11]
     # [SPRITE lay5 image=+394 → s 1]
     label ch10_462:
-        $ fade_fx("classroom", new_music="t18")
+        $ fade_fx("louise_room_evening", new_music="t18")
 
         # サイト：劇団へのスカウト！？  [voice 13209]
         $ show_sprites(("s 1 angry",))
@@ -755,7 +753,7 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_463:
-        $ fade_fx("classroom", new_music="t18")
+        $ fade_fx("louise_room_evening", new_music="t18")
 
         # サイト：俺もいい話だと思うけど。  [voice 13211]
         $ show_sprites(("ha 1 sad", "s 1"))
@@ -776,7 +774,7 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_464:
-        $ fade_fx("classroom", new_music="t18")
+        $ fade_fx("louise_room_evening", new_music="t18")
 
         $ show_sprites(("s 1", "h 2"))
         # サイト：（どうなんだろう？ / それでなくても慣れない世界なのに、 / 旅をしてまわるなんて……）
@@ -795,7 +793,7 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_465:
-        $ fade_fx("classroom", new_music="t18")
+        $ fade_fx("louise_room_evening", new_music="t18")
 
         $ show_sprites(("s 1", "h 2"))
         # サイト：（もし、春奈が劇団に入るとして。 / 俺はそれでいいって言い切れるのか？）
@@ -840,7 +838,7 @@ label ch10_2:
     # [BGM bgm play+19 → t18]
     # [BG stage image=+11]
     label ch10_466:
-        $ fade_fx("classroom", new_music="t18")
+        $ fade_fx("louise_room_evening", new_music="t18")
 
         # キュルケ：ウェザリーがハルナをスカウトに……ねぇ？ / どういうことかしら、タバサ。  [voice 3813]
         $ show_sprites(("k 1", "t 1"))

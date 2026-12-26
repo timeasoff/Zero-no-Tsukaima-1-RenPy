@@ -6163,10 +6163,12 @@ label sp91_scene_1850:
     th "If I finish this pocky stick… then right after that comes Louise's… W-What do I do!{#sp91_s1850_002}"
 
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
+    window auto hide None
+    $ shake_fx(duration=0.8)
     th "────Snap."
 
     # きっ、きゃあああぁぁっっ！！
-    $ show_sprites(None)
+    $ fade_fx("ready_to_blow_2", duration=2.0, type="cg")
     voice "sp91_s1850_004"
     l "K-Kyaaaaah!!"
 
@@ -6176,6 +6178,7 @@ label sp91_scene_1850:
     # [SPRITE   lay1     hide, vibrate=14]
     # [SPRITE   lay5     vibrate=14]
     # [VIBRATE vibrate(2)]
+    window auto hide None
     $ shake_fx(duration=0.8)
     # [BG       stage    hide, reset]
     # [EVENT_CG event    reset]

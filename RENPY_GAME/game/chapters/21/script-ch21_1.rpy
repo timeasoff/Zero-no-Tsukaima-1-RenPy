@@ -1015,7 +1015,7 @@ label ch21_1_scene_777:
     # [BGM      bgm      play=+32]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t31")
+    $ fade_fx("room_empty", new_music="t31")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：シエスタが来る前は俺が洗濯してたわけで……。
     $ show_sprites(("l 1 sad", "s 1 sad"))
@@ -1045,7 +1045,7 @@ label ch21_1_scene_778:
     # [BGM      bgm      play=+32]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t31")
+    $ fade_fx("room_empty", new_music="t31")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：もしかして、ルイズって意外と洗濯好き？  [voice 12036]
     $ show_sprites(("l 1 sad", "s 1"))
@@ -1099,7 +1099,7 @@ label ch21_1_scene_779:
     # [BGM      bgm      play=+32]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t31")
+    $ fade_fx("room_empty", new_music="t31")
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：シエスタが元の仕事に戻ったら、
     $ show_sprites(("l 1 sad", "s 3"))

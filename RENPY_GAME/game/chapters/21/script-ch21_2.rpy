@@ -183,7 +183,7 @@ label ch21_2_scene_780:
 label ch21_2_scene_781:
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t18")
+    $ fade_fx("room_empty", new_music="t18")
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
 
@@ -417,7 +417,7 @@ label ch21_2_scene_782:
     # [BGM      bgm      play=+19]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t18")
+    $ fade_fx("room_empty", new_music="t18")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # サイト：いったい何をするつもりなんだよ、キュルケ？  [voice 12059]
@@ -463,7 +463,7 @@ label ch21_2_scene_783:
     # [BGM      bgm      play=+19]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t18")
+    $ fade_fx("room_empty", new_music="t18")
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ちょっと落ち着いてくれよ、ルイズ。
@@ -507,7 +507,7 @@ label ch21_2_scene_784:
     # [BGM      bgm      play=+19]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t18")
+    $ fade_fx("room_empty", new_music="t18")
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：お願いだ、タバサっ！
@@ -537,7 +537,7 @@ label ch21_2_scene_785:
     # [BGM      bgm      play=+19]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t18")
+    $ fade_fx("room_empty", new_music="t18")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（こいつはきっとしばらくの間、
     $ show_sprites(("s 3 sad",))

@@ -179,6 +179,7 @@ label ch6_2_s364:
 label ch6_2_s365:
     # Source scene 365
     $ fade_fx("cafe", new_music="t20")
+    play sound "audio/sfx/sfx_0043.ogg" loop
     $ show_sprites(("h 5",))
     voice "ch6.2_h_022"
     h "Is this the place that is supposed to cheer me up…? This is a dining hall, isn't it?"
@@ -187,8 +188,9 @@ label ch6_2_s365:
     s "That's right. When you're feeling down, the best thing is to eat!"
     voice "ch6.2_shopkeeper_001"
     shopkeeper "Here you go! Sorry to keep you waiting!"
+    window auto hide None
     $ show_sprites(None)
-    $ dissolve_fx("h_table", type="cg")
+    $ dissolve_fx("h_table", duration=1.0, type="cg")
     voice "ch6.2_s_025"
     s "There it is! Go on, try it. The meat dishes here are delicious!"
     voice "ch6.2_h_023"
@@ -245,7 +247,7 @@ label ch6_2_s365:
 
 label ch6_2_s366:
     # Source scene 366
-    $ fade_fx("cafe", new_music="t20")
+    # PS2 event 260 remains above stage 44 through the choice and join.
     voice "ch6.2_s_035"
     s "It is a world without kings."
     voice "ch6.2_h_032"
@@ -258,7 +260,7 @@ label ch6_2_s366:
 
 label ch6_2_s367:
     # Source scene 367
-    $ fade_fx("cafe", new_music="t20")
+    # PS2 event 260 remains above stage 44 through the choice and join.
     voice "ch6.2_s_037"
     s "It is a world without magic."
     voice "ch6.2_h_034"
@@ -271,7 +273,7 @@ label ch6_2_s367:
 
 label ch6_2_s368:
     # Source scene 368
-    $ fade_fx("cafe", new_music="t20")
+    # PS2 event 260 remains above stage 44 through the choice and join.
     voice "ch6.2_s_039"
     s "A world without night, so to speak."
     voice "ch6.2_h_036"
@@ -292,7 +294,7 @@ label ch6_2_s368:
 
 label ch6_2_s369:
     # Source scene 369
-    $ fade_fx("cafe", new_music="t20")
+    # PS2 event 260 remains above stage 44 through the choice and join.
     voice "ch6.2_h_040"
     h "Who rules your world?"
     voice "ch6.2_s_043"
@@ -311,6 +313,9 @@ label ch6_2_s369:
     h "I cannot imagine a world without kings. So there are countries like that in other worlds."
     voice "ch6.2_s_047"
     s "I-I don't know if it's really that amazing."
+    stop sound
+    window auto hide None
+    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     jump ch6_2_s370
 
 label ch6_2_s370:

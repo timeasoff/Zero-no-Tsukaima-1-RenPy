@@ -295,7 +295,7 @@ label ch28_1_scene_1000:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night", new_music="t8")
+    $ fade_fx("room_empty_night", new_music="t8")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなに俺には教えたくないの？  [voice 8038]
     $ show_sprites(("t 1 angry", "s 3 sad"))
@@ -324,7 +324,7 @@ label ch28_1_scene_1001:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night", new_music="t8")
+    $ fade_fx("room_empty_night", new_music="t8")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：人に言えないことやってるの？  [voice 8040]
     $ show_sprites(("t 1 angry", "s 3 sad"))
@@ -365,7 +365,7 @@ label ch28_1_scene_1002:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night", new_music="t8")
+    $ fade_fx("room_empty_night", new_music="t8")
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ひょっとして、俺のこと嫌い？  [voice 8043]
     $ show_sprites(("t 1 angry", "s 3 sad"))
@@ -400,7 +400,7 @@ label ch28_1_scene_1003:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+96, level=200]
-    $ fade_fx("room_night", new_music="t8")
+    $ fade_fx("room_empty_night", new_music="t8")
     # サイト：……。  [voice 8045]
     $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch28_s_031"

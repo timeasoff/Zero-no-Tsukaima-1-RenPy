@@ -97,7 +97,7 @@ label ch21_4_scene_1494:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t8")
+    $ fade_fx("room_empty", new_music="t8")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（よし、ここは作戦を変えよう。
     $ show_sprites(("t 1", "s 1"))
@@ -152,7 +152,7 @@ label ch21_4_scene_1495:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t8")
+    $ fade_fx("room_empty", new_music="t8")
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（こうなりゃ強行突破だ。
     $ show_sprites(("t 1", "s 1"))
@@ -205,7 +205,7 @@ label ch21_4_scene_1496:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t8")
+    $ fade_fx("room_empty", new_music="t8")
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ふん、どうせ俺なんて……。  [voice 9994]
     $ show_sprites(("t 1", "s 1 sad"))
@@ -257,7 +257,7 @@ label ch21_4_scene_1497:
     # [BGM      bgm      play=+9]
 
     # [BG       stage    image=+94, level=200]
-    $ fade_fx("room", new_music="t8")
+    $ fade_fx("room_empty", new_music="t8")
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：レビテーション。  [voice 15480]
     $ show_sprites(("t 4", "s 1 sad"))
