@@ -9,11 +9,11 @@ default ch2_4_visited = set()
 label ch2_4:
     # ==== SCENE 99 ====
     # Взрыв: бомбист скрывается; белая вспышка, CG 100 (появление) → CG 101 (небо)
-    $ flash_fx("ak_appear", type="cg", duration=1.0, window_hide=False, stop_music=True)
-    pause(1)
-    $ scene_fx(("blow", "flash"), "ak_sky", duration=(0.7, 0.5))
-    pause(2)
-    $ fade_fx("yard", new_music="t26", sprites=("s 4 angry",))
+    $ flash_fx("ak_appear", type="cg", flash_timing=(1.0, 0.5, 1.0), stop_music=True)
+    $ blow_fx(duration=1.1, sound="sfx_0063")
+    $ flash_fx("ak_sky", type="cg", flash_timing=(1.0, 0.0, 1.0))
+    pause(1.0)
+    $ fade_fx("yard", duration=2.0, new_music="t26", sprites=("s 4 angry",))
 
     voice "ch2.4_s_001"
     s "Damn it! The bomb user got away…!? Nowhere in sight."
@@ -114,6 +114,9 @@ label ch2_4:
     # в script-ch2_4b.rpy (廊下/厨房) и script-ch2_4c.rpy (中庭/教室/ルイズの部屋),
     # сцены 1256–1280. После визита локация убирается из карты;
     # «Leave» → сцена 106 (ch2_4_room).
+    window auto hide None
+    stop sound
+    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     jump ch2_4_map
     return
 
@@ -132,7 +135,7 @@ label ch2_4_map:
 
     if ch2_4_visited:
         $ choices.append({"text": "Leave", "target": "ch2_4_leave", "jump": True})
-    $ sprite_choice(choices)
+    $ sprite_choice(choices, background="images/bg/hallway_down_evening.webp")
     jump ch2_4_map
     return
 

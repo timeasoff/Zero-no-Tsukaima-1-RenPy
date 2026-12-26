@@ -3023,6 +3023,9 @@ translate russian strings:
     old "She didn't seem embarrassed, either.{#ch11d_s_002}"
     new "И смущённой она тоже не выглядела."
 
+    old "…{#ch11d_ha_silent}"
+    new "…"
+
     old "Huh? Was that outside the window…?{#ch11d_s_003}"
     new "Эй? Что это я видел за окном…?"
 

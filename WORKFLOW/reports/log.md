@@ -265,3 +265,7 @@ Chapter 17 pipeline, project check (0 errors, 311 warnings), SDK compile and qa_
 ## 2026-12-26 P0 stage order
 
 ERROR / FIXED. Scene 344 title and music stop, missing event changes in 1582, 1639, 1694, 1770, 1841, 1842, 1843, 1849, 1851, 1858, 1859. See qa/2026-12-26_stage_windows.md for PS2 evidence, test results and open coverage. PROVISIONAL timing for localized title helper. CANDIDATE / ??? for unresolved rows in qa/stage_windows.csv.
+
+## 2026-12-26 P0 — главы 2 и 11
+
+ERROR / FIXED — 99, 130, 1043, 467–471, 1179, 1901, 1903, 1910 и четыре входа в карты. В 1179 возвращена неозвученная реплика Харуны по L1477 без правок существующих японских строк. PASS / FALSE POSITIVE — 82, 106, 125, 1049. WARNING / USER DECISION — 81, оставлен класс. Подробности и незакрытые сигналы в qa/2026-12-26_routes_2_11.md и qa/stage_edges.csv.

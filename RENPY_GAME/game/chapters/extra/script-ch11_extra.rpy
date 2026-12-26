@@ -596,6 +596,7 @@ label ch11_x_1901:
     $ show_sprites(("ha 1 angry",))
     voice "ch11x_ha_025"
     ha "L-Let's get out of here!{#ch11x_ha_025}"
+    $ fade_fx("cafe_entrance", duration=2.0)
     $ show_sprites(("mage",))
     voice "ch11x_mage_003"
     mage "There she is! This way!"
@@ -633,6 +634,7 @@ label ch11_x_1903:
     $ show_sprites(("mage", "mage"))
     voice "ch11x_mage_006"
     mage "Ah, there she is! That way! After her!{#ch11x_mage_006}"
+    $ fade_fx("cafe_entrance", duration=2.0)
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_032"
     ha "D-Did you see the size of that?! It was a rat! About thirty centimeters!{#ch11x_ha_032}"
@@ -726,10 +728,11 @@ label ch11_x_1909:
 label ch11_x_1910:
     # ==== SCENE 1910 (劇場 — театр) ====
     # [BG +50] [BGM play=+28 → t27]
-    $ fade_fx("theatre_entrance", new_music="t27")
+    $ fade_fx("town", new_music="t27")
     $ show_sprites(("ha 4 angry",))
     voice "ch11x_ha_049"
     ha "Where should I run? I'm all alone in this city.{#ch11x_ha_049}"
+    $ fade_fx("theatre_entrance", duration=2.0)
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_050"
     ha "I ended up here after all… But I can't stay here forever.{#ch11x_ha_050}"

@@ -185,6 +185,7 @@ label ch2_7_siesta_kitchen:
     s "I can't wait for them to be done."
     voice "ch2.7_si_027"
     si "Yes.{#ch2.7_si_027}"
+    $ fade_fx("kitchen", duration=2.0)
     $ show_sprites(("si 1",))
     voice "ch2.7_si_028"
     si "I wonder if they're about ready."

@@ -3025,6 +3025,9 @@ translate japanese strings:
     old "She didn't seem embarrassed, either.{#ch11d_s_002}"
     new "サイト：（照れてたってワケでもなさそうだったし）"
 
+    old "…{#ch11d_ha_silent}"
+    new "ハルナ：……。"
+
     old "Huh? Was that outside the window…?{#ch11d_s_003}"
     new "サイト：あれっ？いま窓の外に見えたのは……。"
 

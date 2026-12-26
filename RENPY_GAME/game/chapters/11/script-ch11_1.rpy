@@ -93,17 +93,7 @@ label ch11:
     voice "ch11_s_005"
     s "What? No, she hasn't.{#ch11_s_005}"
     # JA[13220]: サイト：えっ、いや来てないけど？
-    #  [BG stage hide]
-    #  [BG stage image=+2] [TRANS trans("crossfade", 500)]
-    #  [BG stage image=+1145] [TRANS trans("crossfade", 1000)]
-    #  [BG stage image=+1170] [TRANS trans("crossfade", 1000)]
-    #  [BG stage image=+1145] [TRANS trans("crossfade", 1000)]
-    #  [BG stage image=+2] [TRANS trans("crossfade", 2000)]
-    #  [BG stage image=+88, level=200]
-    #  [TRANS trans("crossfade", 1000)]
-    #  [BGM bgm play=+19 → t18]
-
-    $ fade_fx("classroom", new_music="t18")
+    # events_full 12:60-72 changes only sprites. Keep room 10 and BGM 30.
     # ルイズ：どうしたのよ、シエスタ。
     # そんな大声出して。  [voice 7161]
     $ show_sprites(("si 1 sad", "l 4"))
@@ -267,12 +257,15 @@ label ch11_1_scene_471:
     # JA[13227]: サイト：（やっぱり春奈は悩んでたんだ） / （春奈を見つけて、俺は何て言えばいいんだろう？） / ……。
     #  【移動】廊下 → 1876; 教室 → 1881; 中庭 → 1886; 食堂 → 1890
     #  ( sprite_choice вызывает лейбл через renpy.call; лейблы extra заканчиваются return )
+    window auto hide None
+    stop sound
+    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     $ sprite_choice([
         {"char": "saito",       "text": "Corridor",    "target": "ch11_x_1876"},
         {"char": "tabitha",     "text": "Classroom{#ch11_map_471_2}",   "target": "ch11_x_1881"},
         {"char": "montmorency", "text": "Courtyard",   "target": "ch11_x_1886"},
         {"char": "siesta",      "text": "Dining hall{#ch11_map_471_4}", "target": "ch11_x_1890"},
-    ])
+    ], music="t26", background="images/bg/louise_room.webp")
     #  → jump ch11_2 (scene 472 — поиск, ハルナ発見; возврат с карты)
 
     # ==== КОНЕЦ ГЛАВЫ 11, ЧАСТИ 1 ====

@@ -426,6 +426,9 @@ label ch2_5_after:
 
     th "Well then. I said all that, but where did Louise run off to?"
 
+    window auto hide None
+    stop sound
+    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     jump ch2_5_map
 
 label ch2_5_map:

@@ -36,11 +36,15 @@ label ch11_5_s1179:
     # ハルナ：……。 (no voice)
     # [BG +40]
     $ fade_fx("town_night")
+    $ show_sprites(("ha 4 sad",))
+    ha "…{#ch11d_ha_silent}"
+    $ fade_fx("room_bed_night", duration=2.0)
     $ show_sprites(("s 1 sad",))
     voice "ch11d_s_003"
     s "Huh? Was that outside the window…?{#ch11d_s_003}"
     voice "ch11d_s_004"
     s "…Haruna?{#ch11d_s_004}"
+    $ fade_fx("town_night", duration=2.0)
     $ show_sprites(("ha 4 happy",))
     voice "ch11d_ha_001"
     ha "Ehehe, you found me.{#ch11d_ha_001}"

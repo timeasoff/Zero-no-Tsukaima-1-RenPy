@@ -1,4 +1,5 @@
 """Export PS2 stage/event cues between unique consecutive voice IDs for manual review."""
+import ast
 import csv
 import re
 from collections import defaultdict, Counter
@@ -17,6 +18,26 @@ def lines(path):
     return enumerate(path.read_text(encoding="utf-8-sig").splitlines(), 1)
 
 
+def background(line):
+    if m := re.match(r'\$ (?:fade|flash|dissolve)_fx\("([^"]+)"', line):
+        return m[1]
+    if m := re.match(r'call open_door\("[^"]+",\s*"(?:bg )?([^"]+)"', line):
+        return m[1]
+    if re.match(r'call open_door\("(?:left|right)"\)', line):
+        return "black"
+    if line.startswith("$ scene_fx("):
+        try:
+            call = ast.parse(line[2:], mode="eval").body
+        except SyntaxError:
+            return
+        if isinstance(call, ast.Call):
+            bg = next((kw.value for kw in call.keywords if kw.arg == "new_bg"), None)
+            if len(call.args) > 1:
+                bg = call.args[1]
+            if isinstance(bg, ast.Constant) and isinstance(bg.value, str):
+                return bg.value
+
+
 def main():
     images = {r[0]: r[2] for r in rows("image_id_map.csv") if len(r) >= 3}
     voices = {r[0]: r[1] for r in rows("voice_id_map.csv") if len(r) >= 2}
@@ -32,8 +53,8 @@ def main():
                 if prev and cur:
                     windows[prev, cur].append((f"{path.stem}:{start}-{i}", cues))
                 prev, start, cues = cur, i, []
-            elif prev and (m := re.match(r'\$ (?:fade|flash|dissolve)_fx\("([^"]+)"', line)):
-                cues.append(m[1])
+            elif prev and (name := background(line)):
+                cues.append(name)
 
     with (root / "WORKFLOW/reports/qa/stage_windows.csv").open("w", newline="", encoding="utf8") as out:
         writer = csv.writer(out)

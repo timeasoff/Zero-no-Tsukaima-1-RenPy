@@ -155,9 +155,10 @@ label ch2_6_night:
     jump ch2_6_cabinet
 label ch2_6_cabinet:
     # ==== SCENE 130 ====
-    $ fade_fx("osman_cabinet_night", new_music="t31")
+    $ fade_fx("yard_night", new_music="t31")
     voice "ch2.6_o_001"
     o "So, how did it go? Was there anything at the blast site?"
+    $ fade_fx("osman_cabinet_night", duration=2.0)
     $ show_sprites(("c 1", "o 1"))
     voice "ch2.6_c_001"
     c "Yes. Examining the blast site, we recovered what appears to be residue from the bomb."

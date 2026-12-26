@@ -445,9 +445,10 @@ label ch11_3_scene_483:
     voice "ch11_ha_044"
     ha "Help me! Hiragan-kun!{#ch11_ha_044}"
 
+    window auto hide None
     stop sound
     # [BGM      bgm      stop=1000]
-    stop music fadeout 1.0
+    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # 【移動】表通り → 1895; 裏通り → 1900; 街道 → 1905; 劇場 → 1910
@@ -457,7 +458,7 @@ label ch11_3_scene_483:
         {"text": "Back alley{#ch11_map_483_2}",  "target": "ch11_x_1900"},
         {"text": "Highway{#ch11_map_483_3}",     "target": "ch11_x_1905"},
         {"text": "Theater",     "target": "ch11_x_1910"},
-    ], music=None)
+    ], music="t26", background="images/bg/cafe_entrance.webp")
 label ch11_3_scene_484:
 
     # [BGM      bgm      play=+27]

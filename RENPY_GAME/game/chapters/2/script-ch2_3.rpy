@@ -472,6 +472,7 @@ label ch2_3_after:
             voice "ch2.3_l_033"
             l "…{#dupmerge_0024}"
 
+            window auto hide None
             $ show_sprites(None)
             jump ch2_4
 
@@ -501,6 +502,7 @@ label ch2_3_after:
             voice "ch2.3_k_033"
             k "Yes, yes."
 
+            window auto hide None
             $ show_sprites(None)
             jump ch2_4
 
@@ -537,5 +539,6 @@ label ch2_3_after:
             voice "ch2.3_s_034"
             s "Huh, why?"
 
+            window auto hide None
             $ show_sprites(None)
             jump ch2_4
