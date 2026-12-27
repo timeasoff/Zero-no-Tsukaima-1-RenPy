@@ -212,6 +212,34 @@
         }
       ],
       "closed": "2026-12-26 03:57:25"
+    },
+    {
+      "id": "T20261227-101831-a447",
+      "created": "2026-12-27 10:18:31",
+      "request": "Release QA 1141/1150 and map exits",
+      "target": "",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "Compare map and image evidence",
+          "status": "done",
+          "created": "2026-12-27 10:18:36",
+          "started": null,
+          "finished": "2026-12-27 10:22:51",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_routes/maps_and_cards.md"
+          ],
+          "manual": "Compare map and image evidence"
+        }
+      ],
+      "closed": "2026-12-27 10:22:51"
     }
   ]
 }
