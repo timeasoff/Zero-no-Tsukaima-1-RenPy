@@ -293,7 +293,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0018}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49087: …{#dupmerge_0019}
 - W2 29 ogg not referenced by any script
-- I1 ch28: 213 script strings > 206 source talk
+- I1 ch1: 1318 script strings > 1244 source talk
 
 ## INFO (5)
 

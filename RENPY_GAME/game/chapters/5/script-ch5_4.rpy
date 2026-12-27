@@ -464,8 +464,8 @@ label ch5_4_c:
     $ show_sprites(None)
     # [lay1 +317 → l 6 angry]
     $ show_sprites(("l 6 angry"))
-    # [lay8 +808 → h 3]
-    $ show_sprites(("l 6 angry", "h 3"))
+    # [lay8 +808 → h 5]
+    $ show_sprites(("l 6 angry", "h 5"))
     voice "ch5.4_l_001"
     l "Why on earth did you join a troupe like this?!"
     # JA[4986]: なんで、こんな劇団においでに / なったんですか！？
@@ -478,7 +478,7 @@ label ch5_4_c:
     th "It's gotten hard to walk away, somehow. Maybe I should retreat…{#ch5_4_th_019}"
     # JA: （なんか、出て行きにくくなっちゃったな。 / 　退散するか……）
     # [lay1 hide]
-    $ show_sprites(("h 3"))
+    $ show_sprites(("h 5"))
     # [lay8 hide]
     $ show_sprites(None)
     # [lay7 +962 → ha 2]
@@ -494,31 +494,31 @@ label ch5_4_c:
     # JA[9890]: ……ど、どもッス。
     # [lay7 hide]
     $ show_sprites(("s 3 happy"))
-    # [lay8 +808 → h 3]
-    $ show_sprites(("h 3", "s 3 happy"))
+    # [lay8 +808 → h 5]
+    $ show_sprites(("h 5", "s 3 happy"))
     voice "ch5.4_h_002"
     h "Thank you for your hard work. Familiar-san."
     # JA[460]: お疲れさまです。 / 使い魔さん。
     $ update_sympathy(50, char_key="henrietta")
     # [lay5 +429 → s 3 sad]
-    $ show_sprites(("h 3", "s 3 sad"))
+    $ show_sprites(("h 5", "s 3 sad"))
     voice "ch5.4_s_019"
     s "Are you really all right? Doing something like this."
     # JA[9891]: 本当に大丈夫なんですか？ / こんなことをしてて。
     # [lay5 hide]
-    $ show_sprites(("h 3"))
+    $ show_sprites(("h 5"))
     # [lay1 +317 → l 6 angry]
-    $ show_sprites(("h 3", "l 6 angry"))
+    $ show_sprites(("h 5", "l 6 angry"))
     voice "ch5.4_l_003"
     l "O-of course I'm not!"
     # JA[4988]: だ、大丈夫なワケないでしょ！
-    # [lay8 +810 → h 3 happy]
-    $ show_sprites(("h 3 happy", "l 6 angry"))
+    # [lay8 +810 → h 5 happy]
+    $ show_sprites(("h 5 happy", "l 6 angry"))
     voice "ch5.4_h_003"
     h "It's fine… As long as the commoners don't find out."
     # JA[461]: 大丈夫ですよ……。 / 民衆にバレなければ。
     # [lay1 +319 → l 6 sad]
-    $ show_sprites(("h 3 happy", "l 6 sad"))
+    $ show_sprites(("h 5 happy", "l 6 sad"))
     voice "ch5.4_l_004"
     l "S-such a sloppy thing!"
     # JA[4989]: そ、そんないい加減な！
@@ -702,15 +702,15 @@ label ch5_4_c:
     # JA[1948]: そ、そうですね。 / 平賀くんにも頑張ってもらわないと！
     # [lay5 hide]
     $ show_sprites(("ha 2"))
-    # [lay8 +810 → h 3 happy]
-    $ show_sprites(("ha 2", "h 3 happy"))
+    # [lay8 +810 → h 5 happy]
+    $ show_sprites(("ha 2", "h 5 happy"))
     voice "ch5.4_h_004"
     h "Then I'll help out as well."
     # JA[462]: じゃあ、わたくしもお手伝いするわ。
     # [lay1 hide]
     # [lay19 x=304]
     # [lay7 hide]
-    $ show_sprites(("h 3 happy"))
+    $ show_sprites(("h 5 happy"))
     # [lay8 hide]
     $ show_sprites(None)
     # [lay5 hide]

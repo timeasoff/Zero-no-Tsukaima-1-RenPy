@@ -49,7 +49,7 @@ label ch3_8:
     l "Haruna! What are you doing here?"
 
     # [lay7 hide][lay5 +429]
-    $ show_sprites(("s 3 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.8_s_002"
     s "She's been here the whole time, apparently."
@@ -99,7 +99,7 @@ label ch3_8:
     $ fade_fx("yard")
 
     # [lay7 +990][lay5 +396]
-    $ show_sprites(("s 1 sad", "ha 4 sad"))
+    $ show_sprites(("ha 4 sad", "s 1 sad"))
 
     voice "ch3.8_s_004"
     s "Y'know, that's me all right. When I see a girl crying…"
@@ -119,19 +119,19 @@ label ch3_8_208:
     # ==== SCENE 208 ==== (RESET: [lay7 +990][lay5 +396][BGM +17][BG +26]
     # = текущее состояние)
     # [lay5 +390]
-    $ show_sprites(("s 1", "ha 4 sad"))
+    $ show_sprites(("ha 4 sad", "s 1"))
 
     voice "ch3.8_s_005"
     s "…I just want to protect her."
 
     # [lay7 hide][lay1 +308]
-    $ show_sprites(("s 1", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_l_005"
     l "That's exactly what being fooled looks like! If you rush to defend every girl's tears, you'll wear yourself out!"
 
     # [lay5 +429]
-    $ show_sprites(("s 3 sad", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 3 sad"))
 
     voice "ch3.8_s_006"
     s "Well, yeah, I guess. …Just instinct, y'know."
@@ -142,13 +142,13 @@ label ch3_8_209:
     # ==== SCENE 209 ==== (RESET: [lay5 +396][lay7 +990][BGM +17][BG +26]
     # = текущее состояние)
     # [lay5 +390]
-    $ show_sprites(("s 1", "ha 4 sad"))
+    $ show_sprites(("ha 4 sad", "s 1"))
 
     voice "ch3.8_s_007"
     s "…I want to believe her unconditionally."
 
     # [lay7 hide][lay1 +308]
-    $ show_sprites(("s 1", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_l_006"
     l "With that, you'll just get fooled again. Absolutely."
@@ -157,7 +157,7 @@ label ch3_8_209:
     $ tndl(-30)
 
     # [lay5 +429]
-    $ show_sprites(("s 3 sad", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 3 sad"))
 
     voice "ch3.8_s_008"
     s "Nah, I think I can at least tell the obvious fake tears."
@@ -171,13 +171,13 @@ label ch3_8_210:
     # ==== SCENE 210 ==== (RESET: [lay5 +396][lay7 +990][BGM +17][BG +26]
     # = текущее состояние)
     # [lay5 +423]
-    $ show_sprites(("s 3", "ha 4 sad"))
+    $ show_sprites(("ha 4 sad", "s 3"))
 
     voice "ch3.8_s_009"
     s "…It kind of sends a chill down my spine."
 
     # [lay7 hide][lay1 +308]
-    $ show_sprites(("s 3", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 3"))
 
     voice "ch3.8_l_008"
     l "Um… are you saying that in all seriousness?"
@@ -186,13 +186,13 @@ label ch3_8_210:
     $ tndl(-30)
 
     # [lay5 +427]
-    $ show_sprites(("s 3 angry", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 3 angry"))
 
     voice "ch3.8_s_010"
     s "Kidding! A total joke!! Don't go taking it seriously!"
 
     # [lay1 hide][lay0 +627]
-    $ show_sprites(("s 3 angry", "t 4 sad"))
+    $ show_sprites(("t 4 sad", "s 3 angry"))
 
     voice "ch3.8_t_001"
     t "…Pervert."
@@ -200,20 +200,20 @@ label ch3_8_210:
     $ update_sympathy(-15, char_key="tabitha")
 
     # [lay0 hide][lay1 +302]
-    $ show_sprites(("s 3 angry", "l 1"))
+    $ show_sprites(("l 1", "s 3 angry"))
 
     jump ch3_8_211
 
 label ch3_8_211:
     # ==== SCENE 211 ==== (RESET: [lay1 +308][lay5 +429][BGM +17][BG +26]
     # = нормализация состояния прихода из веток → [lay1 +302])
-    $ show_sprites(("s 3 sad", "l 1"))
+    $ show_sprites(("l 1", "s 3 sad"))
 
     voice "ch3.8_l_009"
     l "It's because you're like that, Saito — I didn't catch on that Haruna was faking the whole time!"
 
     # [lay1 +306]
-    $ show_sprites(("s 3 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.8_l_010"
     l "Haruna tried to fool all of us — just so she could keep you all to herself!"
@@ -222,13 +222,13 @@ label ch3_8_211:
     l "Why can't you understand something that obvious?!"
 
     # [lay1 x=-96 — сдвиг не копируется][lay5 +390]
-    $ show_sprites(("s 1", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 1"))
 
     voice "ch3.8_s_011"
     s "I get that you're mad, Louise. But hear me out, okay?"
 
     # [lay1 +308]
-    $ show_sprites(("s 1", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_l_012"
     l "W-what… Making that serious face all of a sudden!"
@@ -243,7 +243,7 @@ label ch3_8_211:
     s "Surrounded by scenery I'd never seen, with nobody anywhere who knew me."
 
     # [lay5 +429]
-    $ show_sprites(("s 3 sad", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 3 sad"))
 
     voice "ch3.8_s_015"
     s "You can all imagine just how scary that is, right?"
@@ -252,13 +252,13 @@ label ch3_8_211:
     s "In that situation, if there's someone you know — it's only natural you'd want to lean on them, don't you think?"
 
     # [lay5 +396]
-    $ show_sprites(("s 1 sad", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 1 sad"))
 
     voice "ch3.8_s_017"
     s "Sure, I know what Haruna did wasn't something to praise."
 
     # [lay5 +390]
-    $ show_sprites(("s 1", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_s_018"
     s "That's why she's apologizing. She's asking if you can find it in you to forgive her."
@@ -267,49 +267,49 @@ label ch3_8_211:
     s "But I'm really grateful to you, Louise."
 
     # [lay1 +310]
-    $ show_sprites(("s 1", "l 1 shy"))
+    $ show_sprites(("l 1 shy", "s 1"))
 
     voice "ch3.8_l_013"
     l "R-really…?"
 
     # [lay5 +396]
-    $ show_sprites(("s 1 sad", "l 1 shy"))
+    $ show_sprites(("l 1 shy", "s 1 sad"))
 
     voice "ch3.8_s_020"
     s "I mean, at first you maybe didn't treat me like a human… but still…"
 
     # [lay5 +390]
-    $ show_sprites(("s 1", "l 1 shy"))
+    $ show_sprites(("l 1 shy", "s 1"))
 
     voice "ch3.8_s_021"
     s "Because you acknowledged that I'm allowed to be here — that's why I have this life now. So… that's why…"
 
     # [lay1 +343]
-    $ show_sprites(("s 1", "l 3 shy"))
+    $ show_sprites(("l 3 shy", "s 1"))
 
     voice "ch3.8_l_014"
     l "F-fine! I get it already! I just have to forgive Haruna, right?"
 
     # [lay1 +302]
-    $ show_sprites(("s 1", "l 1"))
+    $ show_sprites(("l 1", "s 1"))
 
     voice "ch3.8_l_015"
     l "And I sort of understand why she faked being sick…"
 
     # [lay1 hide][lay2 +491]
-    $ show_sprites(("s 1", "si 1 happy"))
+    $ show_sprites(("si 1 happy", "s 1"))
 
     voice "ch3.8_si_002"
     si "I forgive Haruna-san too, you know."
 
     # [lay2 hide][lay6 +676]
-    $ show_sprites(("s 1", "k 1"))
+    $ show_sprites(("k 1", "s 1"))
 
     voice "ch3.8_k_004"
     k "If Darling puts it that way, I've got no reason to be upset."
 
     # [lay6 hide][lay0 +588]
-    $ show_sprites(("s 1", "t 1"))
+    $ show_sprites(("t 1", "s 1"))
 
     voice "ch3.8_t_002"
     t "I was never mad to begin with."

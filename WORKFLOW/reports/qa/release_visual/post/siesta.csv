@@ -1,0 +1,5 @@
+﻿mode,trace
+kirche-original,"FRAME script-ch1_3.rpy 49 1 [('left', 'si 4 shy'), ('right', 's 3')] [('_fx_black', ()), ('bg', ()), ('black', ()), ('s', ('3',)), ('si', ('4', 'shy'))]"
+kirche-original,"FRAME script-ch1_3.rpy 54 1 [('left', 'si 4 shy'), ('right', 's 3')] [('_fx_black', ()), ('bg', ()), ('black', ()), ('s', ('3',)), ('si', ('4', 'shy'))]"
+kirche-upscale,"FRAME script-ch1_3.rpy 49 0 [('left', 'si 4 shy'), ('right', 's 3')] [('_fx_black', ()), ('bg', ()), ('black', ()), ('s', ('3',)), ('si', ('4', 'shy'))]"
+kirche-upscale,"FRAME script-ch1_3.rpy 54 0 [('left', 'si 4 shy'), ('right', 's 3')] [('_fx_black', ()), ('bg', ()), ('black', ()), ('s', ('3',)), ('si', ('4', 'shy'))]"

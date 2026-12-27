@@ -159,14 +159,14 @@ label ch2_6_cabinet:
     voice "ch2.6_o_001"
     o "So, how did it go? Was there anything at the blast site?"
     $ fade_fx("osman_cabinet_night", duration=2.0)
-    $ show_sprites(("c 1", "o 1"))
+    $ show_sprites(("o 1", "c 1"))
     voice "ch2.6_c_001"
     c "Yes. Examining the blast site, we recovered what appears to be residue from the bomb."
     voice "ch2.6_o_002"
     o "Hmm."
     voice "ch2.6_c_002"
     c "A full analysis will take time, but a preliminary examination has already turned up a few things."
-    $ show_sprites(("c 1", "o 1 sad"))
+    $ show_sprites(("o 1 sad", "c 1"))
     voice "ch2.6_o_003"
     o "Such as?"
     voice "ch2.6_c_003"
@@ -175,19 +175,19 @@ label ch2_6_cabinet:
     c "The destructive power, the blast radius — everything is different. I'd say it's unmistakably military."
     voice "ch2.6_o_004"
     o "…Hmm. Are you certain?"
-    $ show_sprites(("c 1 angry", "o 1 sad"))
+    $ show_sprites(("o 1 sad", "c 1 angry"))
     voice "ch2.6_c_005"
     c "Yes, I'm certain."
-    $ show_sprites(("c 1 angry", "o 1 angry"))
+    $ show_sprites(("o 1 angry", "c 1 angry"))
     voice "ch2.6_o_005"
     o "You mean to say… that a country — or an army — is behind this incident?"
-    $ show_sprites(("c 1 sad", "o 1 angry"))
+    $ show_sprites(("o 1 angry", "c 1 sad"))
     voice "ch2.6_c_006"
     c "No, I can't say that for certain yet…"
-    $ show_sprites(("c 1", "o 1 angry"))
+    $ show_sprites(("o 1 angry", "c 1"))
     voice "ch2.6_c_007"
     c "But if we deduce the bomb's structure and compare it with the bomb technology of every country, including our own…"
-    $ show_sprites(("c 1", "o 1"))
+    $ show_sprites(("o 1", "c 1"))
     voice "ch2.6_o_006"
     o "Then we can narrow down which country the culprit is from — or which organization they belong to."
     voice "ch2.6_c_008"
@@ -196,15 +196,15 @@ label ch2_6_cabinet:
     o "Understood. I'm counting on you."
     voice "ch2.6_o_008"
     o "If we had the time, I'd have you dig into this at leisure — but that isn't possible."
-    $ show_sprites(("c 1 sad", "o 1"))
+    $ show_sprites(("o 1", "c 1 sad"))
     voice "ch2.6_c_009"
     c "But… what in the world is going on?"
     voice "ch2.6_c_010"
     c "Between that war with the Reconquista army the other day, everything has become so unsettled."
-    $ show_sprites(("c 1 sad", "o 1 angry"))
+    $ show_sprites(("o 1 angry", "c 1 sad"))
     voice "ch2.6_o_009"
     o "That lies beyond what we should be speculating about. First we must devote all our effort to the students' safety."
-    $ show_sprites(("c 1 angry", "o 1 angry"))
+    $ show_sprites(("o 1 angry", "c 1 angry"))
     voice "ch2.6_c_011"
     c "R-right. I'll get on with the investigation at once."
     $ show_sprites(("o 1",))

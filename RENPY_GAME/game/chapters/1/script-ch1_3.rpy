@@ -33,18 +33,18 @@ label si_room_ch1_3:
 
     call open_door("right", "si_room_night") from _call_open_door_1
 
-    $ show_sprites(("s 1", "si 1"), anim="slide_right")
+    $ show_sprites(("si 1", "s 1"), anim="slide_right")
     voice "ch1.3_si_003"
     si "What's the matter, Saito? Did you happen to forget something, perhaps?"
 
     voice "ch1.3_s_020"
     s "No, not really… I just felt like dropping by, I guess."
 
-    $ show_sprites(("s 3", "si 1"))
+    $ show_sprites(("si 1", "s 3"))
     voice "ch1.3_s_021"
     s "I just wanted to drop by one last time before bed, that's all. Hope I'm not bothering you?"
 
-    $ show_sprites(("s 3", "si 1 shy"))
+    $ show_sprites(("si 4 shy", "s 3"))
     voice "ch1.3_si_004"
     si "Oh, no, not at all! I could never think of you as a bother. I… well, actually, you are more than welcome."
 
@@ -53,14 +53,14 @@ label si_room_ch1_3:
     voice "ch1.3_s_022"
     s "R-really? But I'm sorry about that… dropping a sick person on you so suddenly and all."
 
-    $ show_sprites(("s 3", "si 1"))
+    $ show_sprites(("si 1", "s 3"))
     voice "ch1.3_si_005"
     si "No, please don't worry about that. We help each other out in times of need. Besides, I'm worried too, since she still hasn't woken up."
 
     voice "ch1.3_si_006"
     si "I'll nurse her whenever I have a free moment from my chores. So please, Saito-san, just go to sleep and don't worry about a thing."
 
-    $ show_sprites(("s 1", "si 1"))
+    $ show_sprites(("si 1", "s 1"))
     voice "ch1.3_s_023"
     s "Got it. Thank you, Siesta."
 
@@ -70,11 +70,11 @@ label si_room_ch1_3:
     voice "ch1.3_s_024"
     s "Yeah. But I just really felt like I had to thank you, you know?"
 
-    $ show_sprites(("s 1", "si 1 happy"))
+    $ show_sprites(("si 1 happy", "s 1"))
     voice "ch1.3_si_008"
     si "…Hehe."
 
-    $ show_sprites(("s 1", "si 1"))
+    $ show_sprites(("si 1", "s 1"))
     voice "ch1.3_si_009"
     si "But… This person's hair and skin color. They're the same as Saito-san's and mine, aren't they?"
     
@@ -98,7 +98,7 @@ label si_room_ch1_3:
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
 
-            $ show_sprites(("s 3 sad", "si 1"))
+            $ show_sprites(("si 1", "s 3 sad"))
             voice "ch1.3_s_028"
             s "Eh? W-well, yeah."
 
@@ -112,24 +112,24 @@ label si_room_ch1_3:
             voice "ch1.3_s_036"
             s "I wonder… I don't really understand it myself either."
 
-            $ show_sprites(("s 1", "si 1 sad"))
+            $ show_sprites(("si 1 sad", "s 1"))
             voice "ch1.3_si_019"
             si "Is that so?"
 
             $ update_sympathy(-10, char_key="siesta")
             $ tndl(30)
 
-            $ show_sprites(("s 3 sad", "si 1 sad"))
+            $ show_sprites(("si 1 sad", "s 3 sad"))
             voice "ch1.3_s_037"
             s "Just like Siesta, there's also the possibility that their grandfather or father was from the same country as me. But you won't know unless you ask."
 
-            $ show_sprites(("s 3 sad", "si 1"))
+            $ show_sprites(("si 1", "s 3 sad"))
             voice "ch1.3_si_020"
             si "Ah, you're right."
 
 
         "I doubt it's just a coincidence.":
-            $ show_sprites(("s 3 sad", "si 1"))
+            $ show_sprites(("si 1", "s 3 sad"))
             voice "ch1.3_s_035"
             s "I don't think it's a coincidence. I doubt there are many people in the same circumstances as me."
 
@@ -138,11 +138,11 @@ label si_room_ch1_3:
     voice "ch1.3_si_013"
     si "This hair color and skin color. And also, the clothes from Saito-san's hometown…"
 
-    $ show_sprites(("s 3 sad", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch1.3_si_014"
     si "…That's a bit too much of a coincidence to just be a coincidence, don't you think?"
 
-    $ show_sprites(("s 1", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 1"))
     voice "ch1.3_s_030"
     s "Yeah. Maybe. But I don't want to get my hopes up just to be let down."
 
@@ -156,15 +156,15 @@ label si_room_ch1_3:
     si "Your original world… is that so?"
 
     
-    $ show_sprites(("s 3 sad", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch1.3_s_032"
     s "Ah, oh no. Is it already this late?"
 
-    $ show_sprites(("s 3", "si 1 sad"))
+    $ show_sprites(("si 1 sad", "s 3"))
     voice "ch1.3_s_033"
     s "Sorry for showing up so late. Anyway, see you tomorrow."
 
-    $ show_sprites(("s 3", "si 1"))
+    $ show_sprites(("si 1", "s 3"))
     voice "ch1.3_si_017"
     si "Ah, right. Good night, Saito-san."
 
