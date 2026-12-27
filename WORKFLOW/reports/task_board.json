@@ -355,6 +355,34 @@
         }
       ],
       "closed": "2026-12-27 15:04:59"
+    },
+    {
+      "id": "T20261227-152118-5fcd",
+      "created": "2026-12-27 15:21:18",
+      "request": "Track cleared routes only",
+      "target": "",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "Implement and test persistent route flags",
+          "status": "done",
+          "created": "2026-12-27 15:21:26",
+          "started": "2026-12-27 15:21:26",
+          "finished": "2026-12-27 15:23:57",
+          "session": null,
+          "note": "7 endings, 2 isolated profile checks, compile passed",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_routes/persistence.md"
+          ],
+          "manual": "Implement and test persistent route flags"
+        }
+      ],
+      "closed": "2026-12-27 15:23:57"
     }
   ]
 }

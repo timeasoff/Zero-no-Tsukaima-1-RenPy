@@ -158,11 +158,16 @@ testsuite qa_natural:
             $ persistent.ps2_art = os.getenv("ZNT_ART") == "original"
             run Language(None)
             skip until screen "main_menu" timeout 30.0
+            if eval (os.getenv("ZNT_CLEAR_BEFORE") is not None):
+                assert eval (persistent.completed_routes == set(map(int, os.environ["ZNT_CLEAR_BEFORE"])))
             if eval (os.getenv("ZNT_SAVE_TEST") == "restart"):
                 run Function(renpy.load, "qa-" + qa_goal + "-" + os.getenv("ZNT_LEGACY_SLOT", "route"))
             else:
                 click "New Game"
             skip fast until "Return to the main menu" timeout 180.0
+            assert eval (zero_route in persistent.completed_routes)
+            if eval (os.getenv("ZNT_CLEAR_BEFORE") is not None):
+                assert eval (persistent.completed_routes == set(map(int, os.environ["ZNT_CLEAR_BEFORE"])) | {zero_route})
             assert eval (zero_route == (1 if zero_tundele_count >= 4 else max([6,4,5,3,2,1], key=lambda n: qa_values()[n-1])))
             assert eval (qa_explore or zero_route == qa_names.index(qa_goal)+1)
             assert eval (os.getenv("ZNT_SAVE_TEST") != "roundtrip" or qa_roundtrip.state["count"] == 2)
