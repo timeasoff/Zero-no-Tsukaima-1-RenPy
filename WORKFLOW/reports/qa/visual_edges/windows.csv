@@ -1,0 +1,38 @@
+﻿scene,source_line,image_id,expected,prev,next,window,calls,classification,disposition
+168,1165,10,louise_room,5943,14687,script-ch3_4:404-418,"415 $ dissolve_fx(""louise_room"", duration=1.0, hide=True, window_hide=True, new_music=""t18"")",PASS,PRESERVED — FUNCTIONAL
+256,1736,36,royal_reception_room_evening,525,526,script-ch4_5:177-188,"185 $ dissolve_fx(""royal_reception_room_evening"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+261,2094,59,town_square_evening,6138,11561,script-ch4_6:108-124,"118 $ dissolve_fx(""town_square_evening"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+262,2192,89,sky_evening,6144,6145,script-ch4_6:236-260,"245 $ dissolve_fx(""sky_evening"", duration=1.0, hide=True, window_hide=True, type=""cg"", stop_music=True)",PASS,PRESERVED — FUNCTIONAL
+262,2203,59,town_square_evening,6144,6145,script-ch4_6:236-260,"256 $ dissolve_fx(""town_square_evening"", duration=1.0, hide=True, window_hide=True, new_music=""t5"")",PASS,PRESERVED — FUNCTIONAL
+263,2301,70,royal_room_night,568,14760,script-ch4_6:409-423,"419 $ dissolve_fx(""royal_room_night"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+263,2377,70,royal_room_night,11582,11583,script-ch4_6:556-581,"575 $ dissolve_fx(""royal_room_night"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+1089,2720,70,royal_room_night,14241,14242,script-ch4_6:935-950,"946 $ dissolve_fx(""royal_room_night"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+1094,2866,70,royal_room_night,8583,1640,script-ch4_6:1206-1218,"1214 $ dissolve_fx(""royal_room_night"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+1099,3065,90,sky_night,8613,327,script-ch4_6:1584-1607,"1594 $ dissolve_fx(""sky_night"", duration=1.0, hide=True, window_hide=True, type=""cg"")",PASS,PRESERVED — FUNCTIONAL
+1099,3073,64,royal_hallway_night,8613,327,script-ch4_6:1584-1607,"1601 $ dissolve_fx(""royal_hallway_night"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+269,73,41,room_bed,6165,2324,script-ch5_1:116-131,"127 $ dissolve_fx(""room_bed"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+275,251,88,sky,11602,11603,script-ch5_1:442-463,"450 $ dissolve_fx(""sky"", duration=1.0, hide=True, window_hide=True, type=""cg"")",PASS,PRESERVED — FUNCTIONAL
+275,261,47,cafe_entrance,11602,11603,script-ch5_1:442-463,"459 $ dissolve_fx(""cafe_entrance"", duration=1.0, hide=True, window_hide=True, new_music=""t17"")",PASS,PRESERVED — FUNCTIONAL
+279,350,130,l_s_sylphid_2,11605,3239,script-ch5_1:569-598,"583 $ dissolve_fx(""l_s_sylphid_2"", duration=1.0, hide=True, window_hide=True, type=""cg"")",PASS,PRESERVED — FUNCTIONAL
+279,363,129,l_s_sylphid,11605,3239,script-ch5_1:569-598,"594 $ dissolve_fx(""l_s_sylphid"", duration=1.0, hide=True, window_hide=True, type=""cg"", new_music=""t4"")",PASS,PRESERVED — FUNCTIONAL
+280,446,50,theatre_entrance,3245,4072,script-ch5_1:707-724,"720 $ dissolve_fx(""theatre_entrance"", duration=1.0, hide=True, window_hide=True, new_music=""t18"")",PASS,PRESERVED — FUNCTIONAL
+285,603,43,room_bed_night,3246,11617,script-ch5_2:38-56,"45 $ dissolve_fx(""room_bed_night"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+295,947,54,theatre_inside,2353,15905,script-ch5_2:666-680,"676 $ dissolve_fx(""theatre_inside"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+305,1340,88,sky,15938,6221,script-ch5_3:445-471,"455 $ dissolve_fx(""sky"", duration=1.0, hide=True, window_hide=True, type=""cg"")",PASS,PRESERVED — FUNCTIONAL
+305,1351,54,theatre_inside,15938,6221,script-ch5_3:445-471,"467 $ dissolve_fx(""theatre_inside"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+320,1817,54,theatre_inside,2375,11676,script-ch5_5:139-154,"148 $ dissolve_fx(""theatre_inside"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+1134,3334,90,sky_night,15843,8743,script-ch5_7:106-120,"113 $ dissolve_fx(""sky_night"", duration=1.0, hide=True, window_hide=True, type=""cg"")",PASS,PRESERVED — FUNCTIONAL
+1134,3345,142,l_dress,15843,8743,script-ch5_7:106-120,"118 $ dissolve_fx(""l_dress"", duration=1.0, hide=True, window_hide=True, type=""cg"", new_music=""t22"")",PASS,PRESERVED — FUNCTIONAL
+1134,3404,54,theatre_inside,15338,4756,script-ch5_7:174-184,"181 $ dissolve_fx(""theatre_inside"", duration=1.0, hide=True, window_hide=True, new_music=""t18"")  # BG +54",PASS,PRESERVED — FUNCTIONAL
+1139,3518,90,sky_night,15848,8765,script-ch5_7:258-273,"266 $ dissolve_fx(""sky_night"", duration=1.0, hide=True, window_hide=True, type=""cg"")",PASS,PRESERVED — FUNCTIONAL
+1139,3529,143,si_dress,15848,8765,script-ch5_7:258-273,"271 $ dissolve_fx(""si_dress"", duration=1.0, hide=True, window_hide=True, type=""cg"", new_music=""t22"")",PASS,PRESERVED — FUNCTIONAL
+1139,3588,54,theatre_inside,15340,8781,script-ch5_7:327-337,"334 $ dissolve_fx(""theatre_inside"", duration=1.0, hide=True, window_hide=True, new_music=""t18"")  # BG +54",PASS,PRESERVED — FUNCTIONAL
+1392,4663,54,theatre_inside,15458,9889,script-ch5_4:401-413,"409 $ dissolve_fx(""theatre_inside"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+1428,5692,55,room_table,15874,9976,script-ch5_6:1101-1119,"1113 $ dissolve_fx(""room_table"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+385,456,264,h_w_2,16142,831,script-ch7_1:934-953,"952 $ dissolve_fx(""h_w_2"", duration=1.0, hide=True, window_hide=True, type=""cg"", new_music=""t27"")",PASS,PRESERVED — FUNCTIONAL
+395,821,97,terrorist,13528,13529,script-ch7_2:454-474,"467 $ dissolve_fx(""terrorist"", duration=1.0, hide=True, window_hide=True, type=""cg"")",PASS,PRESERVED — FUNCTIONAL
+395,844,52,theatre_entrance_night,13530,2634,script-ch7_2:493-509,"504 $ dissolve_fx(""theatre_entrance_night"", duration=1.0, hide=True, window_hide=True)",PASS,PRESERVED — FUNCTIONAL
+426,1097,90,sky_night,13651,7465,script-ch8_3:300-314,"305 $ dissolve_fx(""sky_night"", duration=1.0, hide=True, window_hide=True, type=""cg"", stop_music=True)",WARNING,???
+426,1110,88,sky,13651,7465,script-ch8_3:300-314,"308 $ flash_fx(""sky"", type=""cg"", flash_timing=(1.0, 1.0, 1.0))",WARNING,???
+426,1131,61,town_square_ruined,13651,7465,script-ch8_3:300-314,"310 $ dissolve_fx(""town_square_ruined"", duration=0.5, hide=True, window_hide=True)",WARNING,???
+426,1135,61,town_square_ruined,13651,7465,script-ch8_3:300-314,"310 $ dissolve_fx(""town_square_ruined"", duration=0.5, hide=True, window_hide=True)",WARNING,???

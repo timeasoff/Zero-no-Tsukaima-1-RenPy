@@ -25,7 +25,7 @@ label ch10_446_map:
         {"text": "Corridor", "target": "ch10_loc_corridor"},
         {"text": "Leave", "target": "ch10_446_leave", "jump": True},
     ]
-    $ sprite_choice(choices)
+    $ sprite_choice(choices, background="images/bg/hallway.webp")
     jump ch10_446_map
     return
 

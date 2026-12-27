@@ -301,12 +301,13 @@ label ch8_3_425:
     s "Yeah… {#ch8_s_092}"
     # JA[13651]: サイト：ああ……。
     # ルイズ：では、二手に分かれましょう。 / わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。  [voice 7465]
-    $ fade_fx("sky_night", type="cg", stop_music=True)
-    pause(2.0)
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
+    $ dissolve_fx("sky_night", duration=1.0, hide=True, window_hide=True, type="cg", stop_music=True)
+    th "……… …… …"
 
     $ flash_fx("sky", type="cg", flash_timing=(1.0, 1.0, 1.0))
     pause(0.5)
-    $ fade_fx("town_square_ruined")
+    $ dissolve_fx("town_square_ruined", duration=0.5, hide=True, window_hide=True)
     pause(1.2)
     $ play_bgm("t27", fadein=1.0)
     $ show_sprites(("l 3",))

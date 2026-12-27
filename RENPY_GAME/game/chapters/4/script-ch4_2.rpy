@@ -309,7 +309,7 @@ label ch4_2_map:
     if "h_room" not in ch4_2_visited:
         $ choices.append({"char": "haruna", "text": "Louise's Room", "target": "date_haruna_ch4_2"})
     $ choices.append({"text": "Leave{#ch4.2_leave}", "target": "ch4_2_leave", "jump": True})
-    $ sprite_choice(choices)
+    $ sprite_choice(choices, background="images/bg/hallway.webp")
     jump ch4_2_map
     return
 

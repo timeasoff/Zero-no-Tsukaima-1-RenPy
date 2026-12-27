@@ -112,11 +112,11 @@ label ch4_6:
     # [lay1 hide]
     # [lay5 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [EVENT_CG hide] — поглощается переходом на фон
     # [BG +59 → town_square_evening]
-    $ fade_fx("town_square_evening")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("town_square_evening", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry"))
     # [lay1 +308 → l 1 sad]
@@ -237,13 +237,13 @@ label ch4_6:
     l "Uuaah… kuuhhh!!!"
     # JA[6144]: ぅぁ……くううっ！！！
 
-    # [TRANS   trans("crossfade", 0)] — переход выполняется fade_fx
+    # [TRANS   trans("crossfade", 0)] — переход выполняется dissolve_fx
     # [lay1 hide]
     # [lay5 hide]
     # [lay19 hide]
     # [BG +89 → sky_evening]
-    $ fade_fx("sky_evening", type="cg", stop_music=True)
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("sky_evening", duration=1.0, hide=True, window_hide=True, type="cg", stop_music=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     th "….\n….\n…."
     # JA: ………。 / ……。 / …。
     th "In the end, we missed catching the Bomb User by just one step.{#ch4.6_th_002}"
@@ -251,10 +251,10 @@ label ch4_6:
     # [lay5 hide]
     # [lay19 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +59 → town_square_evening]
-    $ fade_fx("town_square_evening", new_music="t5")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("town_square_evening", duration=1.0, hide=True, window_hide=True, new_music="t5")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     voice "ch4.6_l_010"
@@ -414,10 +414,10 @@ label ch4_6:
     # [lay1 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +70 → royal_room_night]
-    $ fade_fx("royal_room_night")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("royal_room_night", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay2 +491 → si 1 happy]
     $ show_sprites(("si 1 happy"))
     voice "ch4.6_si_001"
@@ -567,13 +567,13 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     th "….{#ch4.6_th_007}"
     # JA: ………。
     # [lay5 hide]
     # [BG +70 → royal_room_night]
-    $ fade_fx("royal_room_night")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("royal_room_night", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay5 +403 → s 2 happy]
     $ show_sprites(("s 2 happy"))
     play sound sfx_0077
@@ -941,10 +941,10 @@ label date_siesta_ch4_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +70 → royal_room_night]
-    $ fade_fx("royal_room_night")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("royal_room_night", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay2 +550 → si 6 sad]
     $ show_sprites(("si 6 sad"))
     voice "ch4.6_si_009"
@@ -1209,10 +1209,10 @@ label date_haruna_ch4_6:
     # [lay7 hide]
     # [lay5 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +70 → royal_room_night]
-    $ fade_fx("royal_room_night")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("royal_room_night", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay7 +977 → ha 3 angry]
     $ show_sprites(("ha 3 angry"))
     voice "ch4.6_ha_008"
@@ -1589,18 +1589,17 @@ label date_henrietta_ch4_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +90 → sky_night]
-    $ fade_fx("sky_night", type="cg")
-    pause(2.0)
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("sky_night", duration=1.0, hide=True, window_hide=True, type="cg")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     th "….\n….\n…."
     # JA: ………。 / ……。 / …。
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +64 → royal_hallway_night]
-    $ fade_fx("royal_hallway_night")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("royal_hallway_night", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
     # [lay8 +792 → h 2 sad]

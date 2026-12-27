@@ -407,12 +407,12 @@ label ch3_4_168:
     # [BGM stop=1000], затемнение
     stop music fadeout 1.0
     $ show_sprites(None)
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
 
     th "………………"
 
     # [BG image=+10] louise_room, [BGM play=+19] → t18 — Сиеста приходит в себя
-    $ fade_fx("louise_room", new_music="t18")
+    $ dissolve_fx("louise_room", duration=1.0, hide=True, window_hide=True, new_music="t18")
     $ show_sprites("si 1 sad")
 
     voice "ch3.4_si_029"

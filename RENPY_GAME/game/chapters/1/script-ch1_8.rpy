@@ -1,6 +1,6 @@
 # встреча с Гишем
 label ch1_8:
-    $ fade_fx("hallway_down_night", new_music="t18", sprites=("g 1"))
+    $ fade_fx("hallway_down", new_music="t18", sprites=("g 1"))
 
     voice "ch1.8_g_001"
     g "Oh? I hear the four of you have been summoned by the Headmaster. What on earth happened?"
@@ -110,14 +110,14 @@ label ch1_8:
     th "Classes… They’re useless to me. It’s just lessons on this world’s magic and history, after all."
     th "Sorry to Louise, but I think I’ll take a short walk."
 
-    $ fade_fx("hallway_night", new_music="t3")
+    $ fade_fx("hallway", new_music="t3")
 
     $ sprite_choice([
         {"char": "tabitha",      "text": "Library", "target": "library_ch1_8"},
         {"char": "kirche",      "text": "Kirche's Room", "target": "k_room_ch1_8"},
         {"char": "haruna",      "text": "Louise's Room", "target": "l_room_ch1_8"},
         {"text": "Hallway",       "target": "hallway_ch1_8"},
-    ])
+    ], background="images/bg/hallway.webp")
 
     jump ch1_9
     return
@@ -299,7 +299,7 @@ label library_ch1_8:
     return
 
 label k_room_ch1_8:
-    $ fade_fx("hallway_down_night", new_music="t7")
+    $ fade_fx("hallway_down", new_music="t7")
     $ show_sprites('s 1', anim="slide_right") 
 
     play sound knock_door
@@ -484,7 +484,7 @@ label k_room_ch1_8:
 
     call open_door("left") from _call_open_door_4
 
-    $ fade_fx("hallway_down_night")
+    $ fade_fx("hallway_down")
     $ show_sprites(("s 1 angry"), anim="slide_left") 
     
     th "Haa… haa… haa… Phew, that was a dangerous situation."
@@ -498,7 +498,7 @@ label k_room_ch1_8:
     return
 
 label l_room_ch1_8:
-    $ fade_fx("louise_room_night", new_music="t10", sprites=("ha 3 shy"))
+    $ fade_fx("louise_room", new_music="t10", sprites=("ha 3 shy"))
     voice "ch1.8_ha_001"
     ha "Ah…"
 
@@ -749,7 +749,7 @@ label l_room_ch1_8:
 
 
 label hallway_ch1_8:
-    $ fade_fx("hallway_down_night", new_music="t18")
+    $ fade_fx("hallway_down", new_music="t18")
     
     $ show_sprites(("s 1"))
     voice "ch1.8_s_073"

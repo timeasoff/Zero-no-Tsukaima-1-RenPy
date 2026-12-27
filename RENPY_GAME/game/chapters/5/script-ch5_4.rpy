@@ -1,121 +1,36 @@
-# Глава 5, часть 4 (основная линия 315–319 + extra-сцены
-# 1383–1407): пять техпереходов, каждый вызывает свой extra-блок; в блоках —
-# разговоры Сайто с Уэзерби, Табитой, Луизой с Анриеттой и Харуной, Кирхе,
-# Гишем и Монморанси.
-# Источник: ps2_source/chapters/chapter_06_本当の想い.txt (SCENE 315–319,
-#   SCENE 1383–1407; «extra scenes: 1104..1875»).
-# Точные аргументы: ps2_source/events_full/chapter_06_本当の想い.txt.
-# Скелет собран генератором tools/gen_ch5_4_script.py (EN — tools/ch5_4_en.py,
-#   RU — tools/ch5_4_ru.py), поэтому порядок реплик, голоса, спрайты и
-#   события совпадают с источником дословно.
-#
-# Вход — jump ch5_4 из script-ch5_3.rpy; выход — jump ch5_5 (сцена 320) —
-#   E7 «forward debt», закроется частью 5.
-#
-# Extra-блоки живут в части, где встретились (AGENTS §3): каждый блок —
-#   отдельная метка (ch5_4_a … ch5_4_e), вызов из основной линии — `call`,
-#   конец блока — `return`.
-#
-# Голоса: ch5.4_<spk>_<NNN> — новая группа части 4, нумерация с 001 по
-#   говорящему, порядок порта (315 → 1383–1387 → 316 → 1388–1392 → 317 →
-#   1393–1397 → 318 → 1398–1402 → 319 → 1403–1407).
-#
-# Не портируются: item() (инвентарь не реализован), TNDL, SE, waitAction/
-#   waitTime/waitSEStop/waitLoad, msgon/msgoff, back(), beginSkip, MOVE/
-#   MOVEINIT (карта переходов PS2).
-#
-# Фоны: bg 38 = town, bg 58 = town_square; room_bed, theatre_entrance, theatre_inside_2, theatre_inside —
-#   имена пусты в image_id_map.csv (заглушки). CG нет.
-#
-# Спрайты 430, 507, 634, 808, 810, 865, 871 — PROVISIONAL (пиксель-сверка
-#   SCENEDAT невозможна, архив PS2 не смонтирован): имена выведены по
-#   блок-правилу справочника (база B = id - ((id - 5) mod 11); 0/1 — база,
-#   2/3 — happy, 4/5 — angry, 6/7 — sad, 8/9 — shy).
-
+# SCENE 314: moveInit(320, 53, 3, 4), moveItem destinations 1383..1403.
+default ch5_4_seen = set()
 
 label ch5_4:
-    # Часть 4: основная линия 315–319 — пять техпереходов, каждый из
-    # которых вызывает extra-блок (1383–1407). Сами блоки оформлены
-    # отдельными метками с `return`: вызов из основной линии — `call`.
+    $ ch5_4_seen = set()
 
-    # ==== SCENE 315 ====
-    # [if         if(isJump())] — не портируется
-    # [RESET      reset()] — сброс сцены: спрайты скрываются
+label ch5_4_map:
+    if len(ch5_4_seen) >= 3:
+        jump ch5_5
     $ show_sprites(None)
-    # [BG hide]
-    $ fade_fx("black", new_music="t27")
-    # [BG hide]
-    $ fade_fx("black")
-
-    # [BG hide]
-    $ fade_fx("black", stop_music=True)
-
-    # [移動] → next(1383): extra-блок ch5_4_a
-    call ch5_4_a from _call_ch5_4_a
-
-    # ==== SCENE 316 ====
-    # [if         if(isJump())] — не портируется
-    # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
-    # [BG hide]
-    $ fade_fx("black", new_music="t27")
-    # [BG hide]
-    $ fade_fx("black")
-
-    # [BG hide]
-    $ fade_fx("black", stop_music=True)
-
-    # [移動] → next(1388): extra-блок ch5_4_b
-    call ch5_4_b from _call_ch5_4_b
-
-    # ==== SCENE 317 ====
-    # [if         if(isJump())] — не портируется
-    # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
-    # [BG hide]
-    $ fade_fx("black", new_music="t27")
-    # [BG hide]
-    $ fade_fx("black")
-
-    # [BG hide]
-    $ fade_fx("black", stop_music=True)
-
-    # [移動] → next(1393): extra-блок ch5_4_c
-    call ch5_4_c from _call_ch5_4_c
-
-    # ==== SCENE 318 ====
-    # [if         if(isJump())] — не портируется
-    # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
-    # [BG hide]
-    $ fade_fx("black", new_music="t27")
-    # [BG hide]
-    $ fade_fx("black")
-
-    # [BG hide]
-    $ fade_fx("black", stop_music=True)
-
-    # [移動] → next(1398): extra-блок ch5_4_d
-    call ch5_4_d from _call_ch5_4_d
-
-    # ==== SCENE 319 ====
-    # [if         if(isJump())] — не портируется
-    # [RESET      reset()] — сброс сцены: спрайты скрываются
-    $ show_sprites(None)
-    # [BG hide]
-    $ fade_fx("black", new_music="t27")
-    # [BG hide]
-    $ fade_fx("black")
-
-    # [BG hide]
-    $ fade_fx("black", stop_music=True)
-
-    # [移動] → next(1403): extra-блок ch5_4_e
-    call ch5_4_e from _call_ch5_4_e
-
-    # [移動] → next(320): сцена 320 — часть 5 главы 5
-    jump ch5_5
-    return
+    $ fade_fx("theatre_inside_2", new_music="t3", window_hide=True)
+    menu:
+        "Stage{#map314}" if "a" not in ch5_4_seen:
+            $ ch5_4_seen.add("a")
+            stop music fadeout 0.5
+            call ch5_4_a from _call_ch5_4_a
+        "Theatre{#map314}" if "b" not in ch5_4_seen:
+            $ ch5_4_seen.add("b")
+            stop music fadeout 0.5
+            call ch5_4_b from _call_ch5_4_b
+        "Castle entrance{#map314}" if "c" not in ch5_4_seen:
+            $ ch5_4_seen.add("c")
+            stop music fadeout 0.5
+            call ch5_4_c from _call_ch5_4_c
+        "Inn{#map314}" if "d" not in ch5_4_seen:
+            $ ch5_4_seen.add("d")
+            stop music fadeout 0.5
+            call ch5_4_d from _call_ch5_4_d
+        "Main street{#map314}" if "e" not in ch5_4_seen:
+            $ ch5_4_seen.add("e")
+            stop music fadeout 0.5
+            call ch5_4_e from _call_ch5_4_e
+    jump ch5_4_map
 
 label ch5_4_a:
     # ==== SCENE 1383 ====
@@ -489,10 +404,10 @@ label ch5_4_b:
     # [lay0 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay5 +392 → s 1 happy]
     $ show_sprites(("s 1 happy"))
     voice "ch5.4_s_017"

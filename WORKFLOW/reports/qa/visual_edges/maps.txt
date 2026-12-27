@@ -1,0 +1,27 @@
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + qa_visual_edges
+[rpytest] [exc]     - graph
+[rpytest] [exc]     - graph (0.689 s)
+[rpytest] [exc]   + qa_map_edges
+[rpytest] [exc]     - maps
+MAP AUDIO audio/bgm/t3.ogg
+MAP AUDIO audio/bgm/t3.ogg
+MAP AUDIO audio/bgm/t3.ogg
+MAP AUDIO audio/bgm/t3.ogg
+MAP AUDIO audio/bgm/t3.ogg
+[rpytest] [exc]     - maps (12.209 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:    90 |     3 passed |     0 xfailed |     0 failed |     0 xpassed |    87 skipped |     0 not run
+[rpytest] Test cases : 15455 |     2 passed |     0 xfailed |     0 failed |     0 xpassed | 15453 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    16 |    16 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 14.004 s
+[rpytest] Status: PASSED

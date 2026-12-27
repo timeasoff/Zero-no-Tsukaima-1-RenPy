@@ -156,7 +156,7 @@ label ch1:
         s "Just one thing though: don't go dumping any extra hassle on me, alright?"
     elif choise_result == "bad":
 
-        $ dissolve_fx("l_s_forest_s_speak", type="cg")
+        $ dissolve_fx("l_s_forest_l_s_speak", type="cg")
         voice "ch1_s_013"
         s "Of course it's no good, right? Do you really want to dress up so badly that you'd go to the trouble of putting me through all this, huh?"
 

@@ -107,15 +107,15 @@ label ch5_7_r1_louise:
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…"
     stop music fadeout 1.0
     $ show_sprites(())
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=2.0, hide=True, window_hide=True)
+    pause(0.5)
 
-    $ fade_fx("sky_night", type="cg")
-    pause(2.0)  # BG +90
+    $ dissolve_fx("sky_night", duration=1.0, hide=True, window_hide=True, type="cg")
     th "……… …… …"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
     $ show_sprites(())
-    $ fade_fx("black")
-    $ fade_fx("l_dress", type="cg", new_music="t22")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
+    $ dissolve_fx("l_dress", duration=1.0, hide=True, window_hide=True, type="cg", new_music="t22")
 
     voice "ch5.7_s_002"
     s "We can buy a little time here."
@@ -176,9 +176,9 @@ label ch5_7_r1_louise:
     stop music fadeout 1.0
     $ show_sprites(())
 
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=2.0, hide=True, window_hide=True)
     th "……… …… …{#dupmerge_0022}"
-    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
+    $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True, new_music="t18")  # BG +54
 
     $ show_sprites(("l 6"))  # lay1 +359
     voice "ch5.7_l_011"
@@ -260,15 +260,15 @@ label ch5_7_r4_siesta:
     stop music fadeout 1.0
     $ show_sprites(("h 3"))
     $ show_sprites(())
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=2.0, hide=True, window_hide=True)
+    pause(0.5)
 
-    $ fade_fx("sky_night", type="cg")
-    pause(2.0)  # BG +90
+    $ dissolve_fx("sky_night", duration=1.0, hide=True, window_hide=True, type="cg")
     th "……… …… …{#dupmerge_0023}"
     th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#dupmerge_0001}"
     $ show_sprites(())
-    $ fade_fx("black")
-    $ fade_fx("si_dress", type="cg", new_music="t22")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
+    $ dissolve_fx("si_dress", duration=1.0, hide=True, window_hide=True, type="cg", new_music="t22")
 
     voice "ch5.7_s_024"
     s "We can buy a little time here."
@@ -329,9 +329,9 @@ label ch5_7_r4_siesta:
     stop music fadeout 1.0
     $ show_sprites(())
 
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=2.0, hide=True, window_hide=True)
     th "……… …… …"
-    $ fade_fx("theatre_inside", new_music="t18")  # BG +54
+    $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True, new_music="t18")  # BG +54
 
     $ show_sprites(("si 1"))  # lay2 +511
     voice "ch5.7_s_040"

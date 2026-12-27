@@ -179,10 +179,10 @@ label ch4_5:
 
     $ show_sprites(None)
  # [BG hide] (пустой тайм-скип: 3 строки канона) [BG hide][BG +36 (royal_reception_room_evening)][TRANS]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     th "………………{#ch4.5_null_a}"
 
-    $ fade_fx("royal_reception_room_evening")
+    $ dissolve_fx("royal_reception_room_evening", duration=1.0, hide=True, window_hide=True)
     $ show_sprites(("s 2", "h 1"))
 
     voice "ch4.5_h_010"

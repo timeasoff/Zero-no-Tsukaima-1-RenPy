@@ -121,11 +121,11 @@ label ch5:
     # [lay5 hide]
     # [lay1 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [EVENT_CG hide] — поглощается переходом на фон
     # [BG +41 → room_bed]
-    $ fade_fx("room_bed")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("room_bed", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay7 +979 → ha 3 sad]
     $ show_sprites(("ha 3 sad"))
     voice "ch5_ha_010"
@@ -445,19 +445,19 @@ label ch5:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +88 → sky]
-    $ fade_fx("sky", type="cg")
-    pause(2.0)
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("sky", duration=1.0, hide=True, window_hide=True, type="cg")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     th "……. ……. …."
     # JA: ………。 / ……。 / …。
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
+    pause(1.0)
     stop music fadeout 1.0
     # [BG +47 → cafe_entrance]
-    $ fade_fx("cafe_entrance", new_music="t17")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("cafe_entrance", duration=1.0, hide=True, window_hide=True, new_music="t17")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("s 1 angry"))
     voice "ch5_s_019"
@@ -579,21 +579,20 @@ label ch5:
     $ show_sprites(None)
     # [BG hide] — поглощается переходом на CG
     # [EVENT_CG +130 → l_s_sylphid_2]
-    $ fade_fx("l_s_sylphid_2", type="cg")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
+    $ dissolve_fx("l_s_sylphid_2", duration=1.0, hide=True, window_hide=True, type="cg")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     play sound sfx_0067
     $ ps2_wait_se0()
     th "The shadow just now…?{#ch5_th_011}"
     # JA: （い、いまの影は？）
     # [lay5 hide]
-    # [BG hide]
-    $ fade_fx("black")
     # [EVENT_CG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     stop music fadeout 1.0
     # [EVENT_CG +129 → l_s_sylphid]
-    $ fade_fx("l_s_sylphid", type="cg", new_music="t4")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("l_s_sylphid", duration=1.0, hide=True, window_hide=True, type="cg", new_music="t4")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     play sound sfx_0067
     $ ps2_wait_se0()
     voice "ch5_k_001"
@@ -714,12 +713,12 @@ label ch5:
     # [lay6 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     th "……. ……. …."
     # JA: ………。 / ……。 / …。
     # [BG +50 → theatre_entrance]
-    $ fade_fx("theatre_entrance", new_music="t18")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("theatre_entrance", duration=1.0, hide=True, window_hide=True, new_music="t18")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay3 +852 → m 1]
     $ show_sprites(("m 1"))
     voice "ch5_m_001"

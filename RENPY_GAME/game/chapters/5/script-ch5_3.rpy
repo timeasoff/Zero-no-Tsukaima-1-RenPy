@@ -450,10 +450,10 @@ label ch5_3:
     # [lay2 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +88 → sky]
-    $ fade_fx("sky", type="cg")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("sky", duration=1.0, hide=True, window_hide=True, type="cg")
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     th "And then the hellish special training began{#ch5_3_th_008}"
     # JA: （それから、血のでるような特訓が始まった）
     th "Walking practice, then pronunciation practice{#ch5_3_th_009}"
@@ -462,10 +462,10 @@ label ch5_3:
     # JA: （演劇部でよく見た光景だけど。 / 　まさか、自分がやらされるとは思っても / 　みなかったな）
     # [lay5 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay1 +317 → l 6 angry]
     $ show_sprites(("l 6 angry"))
     voice "ch5.3_l_012"
@@ -977,13 +977,13 @@ label ch5_3:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    # [MOVEINIT   moveInit((0x01000000 +320),(0x02000000 +53),3,(0x03000000 +4))] — не портируется
-    # [MAPDEST    moveItem("舞台", (0x02000000 +500), (0x01000000 +1383))] — не портируется
-    # [MAPDEST    moveItem("劇場", (0x02000000 +632), (0x01000000 +1388))] — не портируется
-    # [MAPDEST    moveItem("城前", (0x02000000 +962), (0x01000000 +1393))] — не портируется
-    # [MAPDEST    moveItem("宿", (0x02000000 +687), (0x01000000 +1398))] — не портируется
-    # [MAPDEST    moveItem("表通り", (0x02000000 +863), (0x01000000 +1403))] — не портируется
-    # [MOVE       move()] — не портируется
+    # [MOVEINIT   moveInit((0x01000000 +320),(0x02000000 +53),3,(0x03000000 +4))] — см. ch5_4
+    # [MAPDEST    moveItem("舞台", (0x02000000 +500), (0x01000000 +1383))] — см. ch5_4
+    # [MAPDEST    moveItem("劇場", (0x02000000 +632), (0x01000000 +1388))] — см. ch5_4
+    # [MAPDEST    moveItem("城前", (0x02000000 +962), (0x01000000 +1393))] — см. ch5_4
+    # [MAPDEST    moveItem("宿", (0x02000000 +687), (0x01000000 +1398))] — см. ch5_4
+    # [MAPDEST    moveItem("表通り", (0x02000000 +863), (0x01000000 +1403))] — см. ch5_4
+    # [MOVE       move()] — см. ch5_4
 
     # [移動] → next(315): сцена 315 — часть 4 главы 5
     jump ch5_4

@@ -40,10 +40,10 @@ label ch5_2:
     # JA[3246]: ふーん。 / そういうことがあったのね。
     # [lay6 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [BG +43 → room_bed_night]
-    $ fade_fx("room_bed_night")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("room_bed_night", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay6 +676 → k 1]
     $ show_sprites(("k 1"))
     th "We'd gone back to the inn, and Kirche had us cornered there…{#ch5_2_th_001}"
@@ -670,11 +670,11 @@ label ch5_2:
     # [lay5 hide]
     # [lay7 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [EVENT_CG hide] — поглощается переходом на фон
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay20 +1065 → w 1 angry]
     $ show_sprites(("w 1 angry"))
     voice "ch5.2_w_010"

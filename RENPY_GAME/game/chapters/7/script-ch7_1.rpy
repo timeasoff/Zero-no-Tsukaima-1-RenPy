@@ -943,13 +943,13 @@ label ch7:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [WAIT       waitAction(null, true)] — не портируется
     # [MSGOFF     msgoff()] — не портируется
     # [BACK       back()] — не портируется
     # [EVENT_CG hide] — гаснет (без перехода)
     # [MSGON      msgon()] — не портируется
-    $ dissolve_fx("h_w_2", type="cg", new_music="t27")
+    $ dissolve_fx("h_w_2", duration=1.0, hide=True, window_hide=True, type="cg", new_music="t27")
     voice "ch7_h_019"
     h "Huh…?{#ch7_h_019}"
     # JA[831]: え……？

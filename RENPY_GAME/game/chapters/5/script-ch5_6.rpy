@@ -1106,12 +1106,12 @@ label ch5_6:
             # [lay5 hide]
             $ show_sprites(None)
             # [BG hide]
-            $ fade_fx("black")
+            $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
             th "………. ……. ….{#ch5.6_th_021}"
             # JA: ………。 / ……。 / …。
             # [BG +55 → room_table]
-            $ fade_fx("room_table")
-            # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+            $ dissolve_fx("room_table", duration=1.0, hide=True, window_hide=True)
+            # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
             # [lay20 +1061 → w 1]
             $ show_sprites(("w 1"))
             # [lay5 +390 → s 1]

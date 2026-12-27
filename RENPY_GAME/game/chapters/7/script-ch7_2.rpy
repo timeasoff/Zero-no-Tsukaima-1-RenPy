@@ -459,12 +459,12 @@ label ch7_2:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [WAIT       waitAction(null, true)] — не портируется
     # [MSGOFF     msgoff()] — не портируется
     # [BACK       back()] — не портируется
     # [EVENT_CG +97 → terrorist (level 80)]
-    $ dissolve_fx("terrorist", type="cg")
+    $ dissolve_fx("terrorist", duration=1.0, hide=True, window_hide=True, type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [MSGON      msgon()] — не портируется
     # [lay21] Акины во время CG не показывается — спрайта в медиа нет
@@ -496,13 +496,13 @@ label ch7_2:
     # [MSGOFF     msgoff()] — не портируется
     # [lay21/lay1/lay5/lay6 hide] — спрайты не показывались
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [EVENT_CG hide] — гаснет (без перехода)
     # [WAIT       waitAction(null, true)] — не портируется
     # [BACK       back()] — не портируется
     # [BG +52 → theatre_entrance_night]
-    $ fade_fx("theatre_entrance_night")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("theatre_entrance_night", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay21 +1017] — спрайт Акины: файла в медиа нет, не показывается
     # [MSGON      msgon()] — не портируется
     $ show_sprites(("ak 1",))

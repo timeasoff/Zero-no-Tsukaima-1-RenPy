@@ -142,11 +142,11 @@ label ch5_5:
     # [lay1 hide]
     # [lay7 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     # [EVENT_CG hide] — поглощается переходом на фон
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside")
-    # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
+    $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True)
+    # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
     # [lay19 +940 → d 1]
