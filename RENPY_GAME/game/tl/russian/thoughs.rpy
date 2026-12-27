@@ -213,23 +213,23 @@ translate russian strings:
     old "My name is Hiraga Saito. I was supposed to be just an ordinary high school student… or so I thought."
     new "Моё имя — Хирага Сайто. Я был самым обычным старшеклассником… или, по крайней мере, должен был быть."
 
-    old "But now, I'm with this willful master — Louise Françoise Le Blanc de La Vallière…"
-    new "А теперь я при этой капризной хозяйке — Луизе Франсуазе Ле Блан де ла Вальер…"
+    old "But now my master is a spoiled girl named Louise Françoise Le Blanc de La Vallière…"
+    new "А теперь моя хозяйка — эта капризная Луиза Франсуаза Ле Блан де Ла Вальер…"
 
-    old "Long story short: thanks to Louise's summoning spell, I — who got called here as a familiar — am now living in her room."
-    new "Если коротко: из-за призывного заклинания Луизы я, которого вызвали в качестве фамильяра, теперь живу в её комнате."
+    old "Louise for short. She summoned me as her familiar, and now I live in her room."
+    new "Если покороче — Луиза. Своим заклинанием она призвала меня в фамильяры, и теперь я живу у неё в комнате."
 
-    old "In another world, \"Halkeginia\", where mages rule the land as nobility… It was a world entirely unlike Japan."
-    new "В ином мире под названием «Халкегиния», где маги правят страной в качестве знати… Это был мир, совершенно непохожий на Японию."
+    old "Halkeginia is another world, where mages rule as nobles… It's nothing like Japan."
+    new "Халкегиния — другой мир, где правят знатные маги… Здесь всё совсем не так, как в Японии."
 
-    old "What's more, the country we live in—Tristain—suddenly came under invasion from \"Reconquista\"."
-    new "Более того, страна, в которой мы живём — Тристейн — внезапно подверглась вторжению со стороны «Реконкисты»."
+    old "And then Reconquista suddenly invaded Tristain, the country we live in."
+    new "А потом Реконкиста внезапно вторглась в Тристейн, страну, в которой мы живём."
 
     old "Using the Zero fighter found in Siesta's hometown and the power of Louise's \"Void\" magic, we somehow managed to repel Reconquista's massive fleet."
-    new "С помощью истребителя «Зеро», найденного в родной деревне Сиесты, и силы «Пустоты» Луизы, нам чудом удалось отбить атаку огромного флота Реконкисты."
+    new "С помощью истребителя «Зеро», найденного в родной деревне Сиесты, и силы «Пустоты» Луизы мы кое-как отбили атаку огромного флота Реконкисты."
 
-    old "Having suffered devastating losses, Reconquista won't be launching another invasion anytime soon."
-    new "После столь серьёзных потерь Реконкиста вряд ли скоро предпримет новое вторжение."
+    old "Reconquista suffered such heavy losses that there won't be another invasion."
+    new "Реконкиста понесла такие тяжёлые потери, что нового вторжения не будет."
 
     old "Well, I guess this is what they call a fleeting moment of peace…"
     new "Ну что ж, наверное, это и есть то, что называют «недолгим затишьем»…"
@@ -240,8 +240,8 @@ translate russian strings:
     old "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…"
     new "Ну что ж, как-нибудь всё уладится… В конце концов, так было всегда…"
 
-    old "Then again, my lower back really aches… I still haven't gotten used to riding a horse…"
-    new "И всё-таки, поясница просто ноет… Так и не привык я ездить верхом…"
+    old "Man, my back aches… I'm still not used to riding a horse…"
+    new "Ну и ноет же поясница… Так я и не привык ездить верхом…"
 
     old "Louise actually looks really nice…"
     new "Луиза-то какая нарядная…"
@@ -483,14 +483,14 @@ translate russian strings:
     old "Huh, why are you two agreeing all of a sudden?!"
     new "Э-э, и чего вы вдруг сговорились?!"
 
-    old "Can't be helped, I guess… Putting Siesta's bed into Louise's room made it two beds, and that's fine, but…"
+    old "Can't be helped, I guess… We moved Siesta's bed into Louise's room, so now there are two beds. That's great, but…"
     new "Ничего не поделать… Перенесли кровать Сиесты в комнату Луизы — получилось две, и это хорошо, но…"
 
-    old "Counting Haruna, who isn't feeling well, to having a bed to herself…"
+    old "Haruna isn't feeling well, so let's say she gets one bed to herself…"
     new "С Харуной всё понятно: ей нездоровится, так что кровать для неё нужна своя…"
 
-    old "The other bed must be for Louise and Siesta, right? Surely not all three of us getting into one bed…"
-    new "Значит, вторая — на двоих: Луиза и Сиеста… Втроём на одной кровати — уж точно нет…"
+    old "That leaves the other one for Louise and Siesta, right? I can't very well squeeze in there with them…"
+    new "Тогда на второй спят Луиза и Сиеста, да? Не ложиться же нам втроём в одну кровать…"
 
     old "Well, I did move back to the straw on my own, but… it feels kind of lonely…"
     new "Ладно, я ведь сам вернулся на солому… но как-то одиноко…"

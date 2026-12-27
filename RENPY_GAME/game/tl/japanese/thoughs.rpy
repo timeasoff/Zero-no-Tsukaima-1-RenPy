@@ -215,22 +215,22 @@ translate japanese strings:
     old "My name is Hiraga Saito. I was supposed to be just an ordinary high school student… or so I thought."
     new "（俺の名前は『平賀　才人』。　平凡な高校生……だったはずなのに）"
 
-    old "But now, I'm with this willful master — Louise Françoise Le Blanc de La Vallière…"
+    old "But now my master is a spoiled girl named Louise Françoise Le Blanc de La Vallière…"
     new "（今は、このワガママなご主人様－　ルイズ・フランソワーズ・ル・ブラン・　ド・ラ・ヴァリエール……）"
 
-    old "Long story short: thanks to Louise's summoning spell, I — who got called here as a familiar — am now living in her room."
+    old "Louise for short. She summoned me as her familiar, and now I live in her room."
     new "（略すと『ルイズ』の召喚魔法のせいで、　使い魔として召喚されてしまった俺は、　今、ルイズの部屋で暮らしてる）"
 
-    old "In another world, \"Halkeginia\", where mages rule the land as nobility… It was a world entirely unlike Japan."
+    old "Halkeginia is another world, where mages rule as nobles… It's nothing like Japan."
     new "（魔法を使うメイジが貴族として国を支配する　異世界、『ハルケギニア』……。　そこは日本とはまったく違う世界だった）"
 
-    old "What's more, the country we live in—Tristain—suddenly came under invasion from \"Reconquista\"."
+    old "And then Reconquista suddenly invaded Tristain, the country we live in."
     new "（しかも、俺達が住んでる国　『トリステイン』は、突然、　『レコン・キスタ』からの侵略を受けた）"
 
     old "Using the Zero fighter found in Siesta's hometown and the power of Louise's \"Void\" magic, we somehow managed to repel Reconquista's massive fleet."
     new "（シエスタの故郷で見つけたゼロ戦と、　ルイズの『虚無』の力をもって、俺達は　レコン・キスタの大艦隊をなんとか撃退）"
 
-    old "Having suffered devastating losses, Reconquista won't be launching another invasion anytime soon."
+    old "Reconquista suffered such heavy losses that there won't be another invasion."
     new "（大損害を受けたレコン・キスタから　次の侵略はない）"
 
     old "Well, I guess this is what they call a fleeting moment of peace…"
@@ -242,7 +242,7 @@ translate japanese strings:
     old "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…"
     new "（まぁ、なるようになるか……。　今までもずっとそうだったし……）"
 
-    old "Then again, my lower back really aches… I still haven't gotten used to riding a horse…"
+    old "Man, my back aches… I'm still not used to riding a horse…"
     new "（それにしても、腰が痛いなぁ……。　馬に乗るのは未だに慣れないよ……）"
 
     old "Louise actually looks really nice…"
@@ -491,13 +491,13 @@ translate japanese strings:
     old "Huh, why are you two agreeing all of a sudden?!"
     new "(ええっ、なんでそこで意気投合しちゃうの?)"
 
-    old "Can't be helped, I guess… Putting Siesta's bed into Louise's room made it two beds, and that's fine, but…"
+    old "Can't be helped, I guess… We moved Siesta's bed into Louise's room, so now there are two beds. That's great, but…"
     new "しょうがないよな……。　ルイズの部屋にシエスタのベッドを入れて　２つのベッドになったのはいいけど……"
 
-    old "Counting Haruna, who isn't feeling well, to having a bed to herself…"
+    old "Haruna isn't feeling well, so let's say she gets one bed to herself…"
     new "具合が悪い春奈がベッドを１人で使う　として……"
 
-    old "The other bed must be for Louise and Siesta, right? Surely not all three of us getting into one bed…"
+    old "That leaves the other one for Louise and Siesta, right? I can't very well squeeze in there with them…"
     new "もうひとつのベッドはルイズとシエスタだろ？　まさか、３人でベッドに入るわけにも　いかないし……"
 
     old "Well, I did move back to the straw on my own, but… it feels kind of lonely…"

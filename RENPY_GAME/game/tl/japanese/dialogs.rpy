@@ -25564,10 +25564,10 @@ translate japanese strings:
     old "Where did the explosion happen?"
     new "どこで爆発だ！"
 
-    old "Sir—on the street facing the main avenue, multiple explosions involving explosive materials have been confirmed."
+    old "Sir! We've confirmed that explosives went off several times on the street leading onto the main avenue."
     new "は、大通りに面した通りで数回、爆薬による爆発が確認されています。"
 
-    old "Hurry up and dispatch the fire response team. Do not let the damage escalate."
+    old "Get the fire crew over there, quick! Don't let the damage spread!"
     new "はやく消火班をまわせ。これ以上被害を増やすな！"
 
     old "Yes, Sir!"
@@ -25582,25 +25582,25 @@ translate japanese strings:
     old "Sir, he's on top of that mansion."
     new "隊長、あの屋敷の上にいます。"
 
-    old "Let's call it a day. Hurry up and put out the fire."
+    old "That's enough for today. Now hurry up and put that fire out."
     new "今日はここまでにしておこう。とっとと、消火でもしておくんだな。"
 
-    old "You—what's your objective?"
+    old "You there! What are you after?"
     new "貴様、何が目的だ！"
 
-    old "Objective? To dismantle every rule this country stands on."
+    old "What am I after? I want to tear down everything this country stands for!"
     new "目的？この国のすべてのことわりを破壊することさ！"
 
     old "Huh?"
     new "な……！"
 
-    old "Until then, you'll just have to cherish your mundane lives, won't you?"
+    old "Enjoy your everyday lives while you still can. See you!"
     new "せいぜい、その時まで、日々の生活を大切にするんだね。それじゃ。"
 
-    old "He… did he just vanish?"
+    old "H-he vanished!"
     new "き、消えた。"
 
-    old "Hey! Apprehend him immediately!"
+    old "A-after him! Catch him at once!"
     new "お、追え。今すぐに捕まえろ！"
 
     old "…Hey, Louise-san, can you hear me?"
@@ -25609,16 +25609,16 @@ translate japanese strings:
     old "What?"
     new "なによ。"
 
-    old "I was wondering…"
+    old "Could I ask you something?"
     new "ちょっとお聞きしたいんですけど？"
 
-    old "…go ahead and say it."
+    old "…Go ahead."
     new "……言ってごらんなさい。"
 
-    old "If I recall correctly, this morning you said, {i}'It's been forever since I've gone out shopping in town on a day off!'{/i}"
+    old "Didn't you say this morning, {i}'It's been ages since I last went shopping in town on a day off!'{/i}"
     new "たしか今朝は、『休日に街に出て買い物するのって、　久しぶりー！』"
 
-    old "…or something along those lines, didn't you say? I seem to recall it sounded like you were having quite a bit of fun."
+    old "…Or something like that? I seem to remember you looking pretty happy."
     new "……とか言ってませんでしたっけ。結構、楽しそうだった覚えがあるんですが。"
 
     old "I wonder if something like that really happened…"
@@ -28893,7 +28893,7 @@ translate japanese strings:
     old "ERR"
     new "ERR"
 
-    old "Mmm… Ahh— what a stretch."
+    old "Mmm… Haaah…"
     new "んんー……ふああーあ。"
 
     old "Morning, huh… It's been a while since I slept on straw. My whole body aches…"

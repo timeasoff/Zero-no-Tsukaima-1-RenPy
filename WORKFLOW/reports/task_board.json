@@ -383,6 +383,31 @@
         }
       ],
       "closed": "2026-12-27 15:23:57"
+    },
+    {
+      "id": "T20261228-015224-758b",
+      "created": "2026-12-28 01:52:24",
+      "request": "P1_release_translation",
+      "target": "",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "JA_EN_RU_0_28_extra",
+          "status": "pending",
+          "created": "2026-12-28 01:52:30",
+          "started": null,
+          "finished": null,
+          "session": null,
+          "note": "",
+          "evidence": [],
+          "manual": "JA_EN_RU_0_28_extra"
+        }
+      ]
     }
   ]
 }

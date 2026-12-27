@@ -15,10 +15,10 @@ label ch0:
     $ show_sprites(("soldier 1 angry", "soldier 1 angry"), mode="tall")
 
     voice "ch0_soldier_002"
-    soldier "Sir—on the street facing the main avenue, multiple explosions involving explosive materials have been confirmed."
+    soldier "Sir! We've confirmed that explosives went off several times on the street leading onto the main avenue."
 
     voice "ch0_soldier_003"
-    commander "Hurry up and dispatch the fire response team. Do not let the damage escalate."
+    commander "Get the fire crew over there, quick! Don't let the damage spread!"
 
     voice "ch0_soldier_004"
     soldier "Yes, Sir!"
@@ -42,27 +42,27 @@ label ch0:
     $ fade_fx("terrorist", type="cg")
 
     voice "ch0_un_002"
-    unk "Let's call it a day. Hurry up and put out the fire."
+    unk "That's enough for today. Now hurry up and put that fire out."
 
     voice "ch0_soldier_007"
-    commander "You—what's your objective?"
+    commander "You there! What are you after?"
 
     voice "ch0_un_003"
-    unk "Objective? To dismantle every rule this country stands on."
+    unk "What am I after? I want to tear down everything this country stands for!"
 
     voice "ch0_soldier_008"
     commander "Huh?"
 
     voice "ch0_un_004"
-    unk "Until then, you'll just have to cherish your mundane lives, won't you?"
+    unk "Enjoy your everyday lives while you still can. See you!"
 
     $ flash_fx("terrorist2", type="cg")
 
     voice "ch0_soldier_009"
-    soldier "He… did he just vanish?"
+    soldier "H-he vanished!"
 
     voice "ch0_soldier_010"
-    commander "Hey! Apprehend him immediately!"
+    commander "A-after him! Catch him at once!"
 
     voice "ch0_soldier_011"
     soldier "Yes, Sir!"

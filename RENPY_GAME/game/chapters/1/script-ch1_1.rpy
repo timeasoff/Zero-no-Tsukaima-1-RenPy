@@ -40,18 +40,18 @@ label ch1:
     l "What?"
 
     voice "ch1_s_002"
-    s "I was wondering…"
+    s "Could I ask you something?"
 
     $ dissolve_fx("l_s_forest_l_speak", type="cg")
 
     voice "ch1_l_002"
-    l "…go ahead and say it."
+    l "…Go ahead."
 
     voice "ch1_s_003"
-    s "If I recall correctly, this morning you said, {i}'It's been forever since I've gone out shopping in town on a day off!'{/i}"
+    s "Didn't you say this morning, {i}'It's been ages since I last went shopping in town on a day off!'{/i}"
 
     voice "ch1_s_004"
-    s "…or something along those lines, didn't you say? I seem to recall it sounded like you were having quite a bit of fun."
+    s "…Or something like that? I seem to remember you looking pretty happy."
 
     $ dissolve_fx("l_s_forest", type="cg")
 
@@ -96,18 +96,18 @@ label ch1:
 
     th "My name is Hiraga Saito. I was supposed to be just an ordinary high school student… or so I thought."
     $ show_sprites("l 1", mode="big")
-    th "But now, I'm with this willful master — Louise Françoise Le Blanc de La Vallière…"
-    th "Long story short: thanks to Louise's summoning spell, I — who got called here as a familiar — am now living in her room."
+    th "But now my master is a spoiled girl named Louise Françoise Le Blanc de La Vallière…"
+    th "Louise for short. She summoned me as her familiar, and now I live in her room."
     $ fade_fx("sky", type="cg")
 
-    th "In another world, \"Halkeginia\", where mages rule the land as nobility… It was a world entirely unlike Japan."
-    th "What's more, the country we live in—Tristain—suddenly came under invasion from \"Reconquista\"."
+    th "Halkeginia is another world, where mages rule as nobles… It's nothing like Japan."
+    th "And then Reconquista suddenly invaded Tristain, the country we live in."
     th "Using the Zero fighter found in Siesta's hometown and the power of Louise's \"Void\" magic, we somehow managed to repel Reconquista's massive fleet."
-    th "Having suffered devastating losses, Reconquista won't be launching another invasion anytime soon."
+    th "Reconquista suffered such heavy losses that there won't be another invasion."
     th "Well, I guess this is what they call a fleeting moment of peace…"
     th "But when will I ever be able to return to Japan…"
     th "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…"
-    th "Then again, my lower back really aches… I still haven't gotten used to riding a horse…"
+    th "Man, my back aches… I'm still not used to riding a horse…"
 
     $ fade_fx("l_s_forest", type="cg")
 

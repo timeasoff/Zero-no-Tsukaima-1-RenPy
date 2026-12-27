@@ -12,7 +12,7 @@ label ch2:
     play sound sfx_0069
 
     voice "ch2_s_001"
-    s "Mmm… Ahh— what a stretch."
+    s "Mmm… Haaah…"
 
     $ fade_fx("louise_room")
 
@@ -20,11 +20,11 @@ label ch2:
     voice "ch2_s_002"
     s "Morning, huh… It's been a while since I slept on straw. My whole body aches…"
 
-    th "Can't be helped, I guess… Putting Siesta's bed into Louise's room made it two beds, and that's fine, but…"
+    th "Can't be helped, I guess… We moved Siesta's bed into Louise's room, so now there are two beds. That's great, but…"
 
-    th "Counting Haruna, who isn't feeling well, to having a bed to herself…"
+    th "Haruna isn't feeling well, so let's say she gets one bed to herself…"
 
-    th "The other bed must be for Louise and Siesta, right? Surely not all three of us getting into one bed…"
+    th "That leaves the other one for Louise and Siesta, right? I can't very well squeeze in there with them…"
 
     th "Well, I did move back to the straw on my own, but… it feels kind of lonely…"
 

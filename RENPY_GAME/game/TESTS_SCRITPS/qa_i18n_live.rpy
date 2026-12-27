@@ -54,5 +54,5 @@ testsuite qa_i18n_live:
         advance until "どこで爆発だ！" timeout 30.0
         assert eval (qa_tl_pair("russian", "Where did the explosion happen?") != qa_tl_pair("japanese", "Where did the explosion happen?"))
         advance until "は、大通りに面した通りで数回、爆薬による爆発が確認されています。" timeout 30.0
-        assert eval (qa_tl_pair("japanese", "Sir—on the street facing the main avenue, multiple explosions involving explosive materials have been confirmed.") == "は、大通りに面した通りで数回、爆薬による爆発が確認されています。")
+        assert eval (qa_tl_pair("japanese", "Sir! We've confirmed that explosives went off several times on the street leading onto the main avenue.") == "は、大通りに面した通りで数回、爆薬による爆発が確認されています。")
 

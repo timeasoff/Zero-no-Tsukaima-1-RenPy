@@ -25558,11 +25558,11 @@ translate russian strings:
     old "Where did the explosion happen?"
     new "Где произошёл взрыв?"
 
-    old "Sir—on the street facing the main avenue, multiple explosions involving explosive materials have been confirmed."
-    new "Докладываю! На улице, выходящей на главный проспект, зафиксировано несколько взрывов с применением взрывчатки."
+    old "Sir! We've confirmed that explosives went off several times on the street leading onto the main avenue."
+    new "Докладываю! На улице, выходящей на главный проспект, несколько раз сработала взрывчатка."
 
-    old "Hurry up and dispatch the fire response team. Do not let the damage escalate."
-    new "Поторопись и отправь пожарный расчёт. Нельзя допустить дальнейший ущерб."
+    old "Get the fire crew over there, quick! Don't let the damage spread!"
+    new "Скорее отправь туда пожарный расчёт! Не допусти, чтобы огонь причинил ещё больше вреда!"
 
     old "Yes, Sir!"
     new "Так точно!"
@@ -25574,28 +25574,28 @@ translate russian strings:
     new "Где он?"
 
     old "Sir, he's on top of that mansion."
-    new "Командир! Он в том особняке."
+    new "Командир! Он на крыше вон того особняка!"
 
-    old "Let's call it a day. Hurry up and put out the fire."
-    new "На сегодня хватит. Поторопитесь потушить пожар."
+    old "That's enough for today. Now hurry up and put that fire out."
+    new "На сегодня хватит. А вы бы поторопились пожар потушить."
 
-    old "You—what's your objective?"
-    new "Ты… Какова твоя цель?"
+    old "You there! What are you after?"
+    new "Эй, ты! Чего ты добиваешься?!"
 
-    old "Objective? To dismantle every rule this country stands on."
-    new "Цель? Разрушить все устои, на которых держится эта страна."
+    old "What am I after? I want to tear down everything this country stands for!"
+    new "Чего я добиваюсь? Хочу разрушить все устои этой страны!"
 
     old "Huh?"
     new "Ха?"
 
-    old "Until then, you'll just have to cherish your mundane lives, won't you?"
-    new "А до тех пор вам остаётся лишь ценить свою обыденную жизнь, верно?"
+    old "Enjoy your everyday lives while you still can. See you!"
+    new "Наслаждайтесь своей привычной жизнью, пока можете. Ну, бывайте!"
 
-    old "He… did he just vanish?"
-    new "Он… только что исчез?"
+    old "H-he vanished!"
+    new "И-исчез!"
 
-    old "Hey! Apprehend him immediately!"
-    new "Эй! Немедленно задержите его!"
+    old "A-after him! Catch him at once!"
+    new "З-за ним! Немедленно схватите его!"
 
     old "…Hey, Louise-san, can you hear me?"
     new "…Эй, Луиза-сан, ты меня слышишь?"
@@ -25603,17 +25603,17 @@ translate russian strings:
     old "What?"
     new "Что?"
 
-    old "I was wondering…"
-    new "Я тут хотел поинтересоваться…"
+    old "Could I ask you something?"
+    new "Можно кое о чём спросить?"
 
-    old "…go ahead and say it."
-    new "…пожалуйста, говори."
+    old "…Go ahead."
+    new "…Ну, говори."
 
-    old "If I recall correctly, this morning you said, {i}'It's been forever since I've gone out shopping in town on a day off!'{/i}"
-    new "Если память не изменяет, сегодня утром прозвучало: {i}«Я так давно не выбиралась за покупками в город в выходной!»{/i}"
+    old "Didn't you say this morning, {i}'It's been ages since I last went shopping in town on a day off!'{/i}"
+    new "Ты ведь утром сказала: {i}«Я так давно не выбиралась в город за покупками в выходной!»{/i}"
 
-    old "…or something along those lines, didn't you say? I seem to recall it sounded like you were having quite a bit of fun."
-    new "…или что-то в этом роде, разве нет? Мне запомнилось, потому что ты выглядела довольной."
+    old "…Or something like that? I seem to remember you looking pretty happy."
+    new "…Ну или что-то в этом роде, да? Помнится, ты была очень довольна."
 
     old "I wonder if something like that really happened…"
     new "Может, и случалось нечто подобное…"
@@ -25622,7 +25622,7 @@ translate russian strings:
     new "Нет-нет-нет, ещё бы меня это не интересовало! Ты тогда выглядела такой довольной — почему же сейчас ты не в духе?"
 
     old "Well, of course YOU had a great time. You were going all lovey-dovey with every girl in sight…"
-    new "Ну конечно, тебе-то было весело. Ты же вокруг каждой встречной девушки вилял хвостом…"
+    new "Ну конечно, тебе-то было весело. Ты же перед каждой встречной девушкой хвостом вилял…"
 
     old "Really, nothing could be more unseemly!"
     new "Что за позор — слов нет!"
@@ -28893,8 +28893,8 @@ translate russian strings:
     old "ERR"
     new "ERR"
 
-    old "Mmm… Ahh— what a stretch."
-    new "М-м… А-а, вот это растянулся…"
+    old "Mmm… Haaah…"
+    new "М-м-м… Уа-а-ах…"
 
     old "Morning, huh… It's been a while since I slept on straw. My whole body aches…"
     new "Утро, значит… Давно не спал на соломе — всё тело ноет…"

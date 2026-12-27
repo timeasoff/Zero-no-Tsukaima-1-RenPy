@@ -537,7 +537,7 @@ testsuite qa_routes:
         description "Вход в главу 2 (ch2) -> первая реплика; проверка запуска главы"
         $ qa_reset_state()
         run Jump("ch2")
-        advance until "Mmm… Ahh— what a stretch." timeout 30.0
+        advance until "Mmm… Haaah…" timeout 30.0
 
     testcase ch3_entry:
         description "Вход в главу 3 (ch3) -> первая реплика"

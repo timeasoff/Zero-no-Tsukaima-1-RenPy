@@ -7,11 +7,11 @@ testsuite qa_i18n_dialog_russian_ch2:
         exit
 
     testcase d_0000:
-        description "chapters/2/script-ch2_1.rpy:15 М-м… А-а, вот это растянулся…"
+        description "chapters/2/script-ch2_1.rpy:15 М-м-м… Уа-а-ах…"
         $ qa_reset_state()
         run Jump("ch2")
-        advance until "М-м… А-а, вот это растянулся…" timeout 60.0
-        assert "М-м… А-а, вот это растянулся…"
+        advance until "М-м-м… Уа-а-ах…" timeout 60.0
+        assert "М-м-м… Уа-а-ах…"
     testcase d_0001:
         description "chapters/2/script-ch2_1.rpy:21 Утро, значит… Давно не спал на соломе — всё "
         $ qa_reset_state()
@@ -34,8 +34,8 @@ testsuite qa_i18n_dialog_russian_ch2:
         description "chapters/2/script-ch2_1.rpy:27 Значит, вторая — на двоих: Луиза и Сиеста… В"
         $ qa_reset_state()
         run Jump("ch2")
-        advance until "Значит, вторая — на двоих: Луиза и Сиеста… Втроём на одной кровати — уж точно нет…" timeout 60.0
-        assert "Значит, вторая — на двоих: Луиза и Сиеста… Втроём на одной кровати — уж точно нет…"
+        advance until "Тогда на второй спят Луиза и Сиеста, да? Не ложиться же нам втроём в одну кровать…" timeout 60.0
+        assert "Тогда на второй спят Луиза и Сиеста, да? Не ложиться же нам втроём в одну кровать…"
     testcase d_0005:
         description "chapters/2/script-ch2_1.rpy:29 Ладно, я ведь сам вернулся на солому… но как"
         $ qa_reset_state()
