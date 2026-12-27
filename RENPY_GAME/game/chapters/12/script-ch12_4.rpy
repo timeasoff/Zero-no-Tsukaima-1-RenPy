@@ -6,7 +6,7 @@ label ch12_4:
 
 label ch12_4_scene_544:
 
-    # [MOVIE movie(1)]
+    call ps2_movie_1 from _call_movie_1_544
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky", type="cg", new_music="t3")
     # [TRANS trans("crossfade", 1000)]

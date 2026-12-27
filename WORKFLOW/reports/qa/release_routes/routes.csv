@@ -1,0 +1,7 @@
+route,id,epilogue,louise,kirche,tabitha,siesta,henrietta,haruna,tundele_at_save,updates,menus,map_choices,restart_random_menus,result
+louise,1,ch20_scene_770,210,40,90,-20,80,10,3,71,94,20,same,PASS
+kirche,2,ch16_1_scene_665,20,190,60,10,80,10,1,71,98,32,different,PASS
+tabitha,3,ch28_2_scene_1008,20,40,330,10,80,10,2,71,98,23,different,PASS
+siesta,4,ch24_1_scene_899,-10,40,90,170,80,10,1,73,101,25,same,PASS
+henrietta,5,ch9_scene_430,90,40,90,10,160,10,1,69,90,24,same,PASS
+haruna,6,ch12_4_scene_544,-10,40,60,10,80,220,1,73,107,34,same,PASS

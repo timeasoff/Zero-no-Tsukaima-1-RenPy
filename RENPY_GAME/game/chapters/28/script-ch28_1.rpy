@@ -6,7 +6,7 @@ label ch28_2:
 
 label ch28_2_scene_1008:
 
-    # [MOVIE movie(1)]
+    call ps2_movie_1 from _call_movie_1_1008
     # [BGM      bgm      play=+4]
 
     # [BG       stage    image=+88, level=200]

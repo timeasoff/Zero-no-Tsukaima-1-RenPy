@@ -9,6 +9,8 @@ init 999 python:
         def qa_values():
             return [get_sympathy(c) for c in qa_names]
         def qa_seen(name, abnormal):
+            if name == "start" and os.getenv("ZNT_QA_SEED"):
+                renpy.random.seed(int(os.environ["ZNT_QA_SEED"]))
             if name == "game_end":
                 print("END", zero_route, qa_goal, file=qa_log)
                 assert zero_route == qa_names.index(qa_goal)+1 or qa_explore
@@ -39,11 +41,58 @@ init 999 python:
             return result
         show_sprites = qa_check_sprites
         config.always_shown_screens.append("qa_natural_buttons")
+        # Test-only slots in an isolated --savedir. Keep the driver outside rollback.
+        def qa_roundtrip(name, sc):
+            mode = os.getenv("ZNT_SAVE_TEST")
+            if mode not in ("roundtrip", "restart"):
+                return
+            checkpoint = qa_roundtrip.state
+            options = ([str(i.caption) for i in sc.scope["items"]] if name == "choice"
+                       else [o["target"] for o in sc.scope["choices"]])
+            snapshot = (renpy.get_filename_line(), name, options, list(qa_values()),
+                        zero_route, zero_tundele_count, renpy.call_stack_depth(),
+                        sorted(ch5_4_seen), sorted(ch5_6_seen), zero_tundele,
+                        list(zero_tun_event), list(zero_dele_event), zero_kiss,
+                        sorted(known_characters))
+            if mode == "restart":
+                if checkpoint["count"] == 0:
+                    import ast
+                    slot = "qa-" + qa_goal + "-route"
+                    prefix = "SAVE " + slot + " "
+                    with open(os.environ["ZNT_SAVED_TRACE"], encoding="utf8") as source:
+                        expected = next(line[len(prefix):] for line in source if line.startswith(prefix))
+                    print("RESTART", slot, snapshot, file=qa_log)
+                    assert snapshot == ast.literal_eval(expected)
+                    checkpoint["count"] = 1
+                return
+            if checkpoint["phase"] == "resume":
+                print("RESUME", checkpoint["slot"], snapshot, file=qa_log)
+                assert snapshot == checkpoint["snapshot"], (snapshot, checkpoint["snapshot"])
+                checkpoint.update(phase="ready", count=checkpoint["count"]+1)
+            elif checkpoint["phase"] == "saved" and snapshot[0] != checkpoint["snapshot"][0]:
+                checkpoint["phase"] = "resume"
+                renpy.load(checkpoint["slot"])
+            elif checkpoint["phase"] == "ready":
+                if checkpoint["count"] == 0 and name == "sprite_choice_screen" and len(ch5_4_seen) == 1:
+                    slot = "map"
+                elif (checkpoint["count"] == 1 and name == "choice"
+                      and "/chapters/%s/" % [17,13,25,21,6,10][qa_names.index(qa_goal)] in snapshot[0][0]):
+                    assert zero_route == qa_names.index(qa_goal)+1
+                    slot = "route"
+                else:
+                    return
+                slot = "qa-" + qa_goal + "-" + slot
+                checkpoint.update(phase="saved", slot=slot, snapshot=snapshot)
+                print("SAVE", slot, snapshot, file=qa_log)
+                renpy.save(slot, include_screenshot=False)
+                assert renpy.can_load(slot)
+        qa_roundtrip.state = dict(phase="ready", count=0)
         def qa_pick():
             for name in ("choice","sprite_choice_screen","portrait_choice_screen"):
                 sc = renpy.get_screen(name)
                 if not sc:
                     continue
+                qa_roundtrip(name, sc)
                 if name == "choice":
                     opts = list(sc.scope["items"])
                     texts = [i.caption for i in opts]
@@ -84,10 +133,15 @@ testsuite qa_natural:
             $ persistent.ps2_art = os.getenv("ZNT_ART") == "original"
             run Language(None)
             skip until screen "main_menu" timeout 30.0
-            click "New Game"
+            if eval (os.getenv("ZNT_SAVE_TEST") == "restart"):
+                run Function(renpy.load, "qa-" + qa_goal + "-route")
+            else:
+                click "New Game"
             skip fast until "Return to the main menu" timeout 180.0
             assert eval (zero_route == (1 if zero_tundele_count >= 4 else max([6,4,5,3,2,1], key=lambda n: qa_values()[n-1])))
             assert eval (qa_explore or zero_route == qa_names.index(qa_goal)+1)
+            assert eval (os.getenv("ZNT_SAVE_TEST") != "roundtrip" or qa_roundtrip.state["count"] == 2)
+            assert eval (os.getenv("ZNT_SAVE_TEST") != "restart" or qa_roundtrip.state["count"] == 1)
             click "Return to the main menu"
             skip until screen "main_menu" timeout 15.0
             assert screen "main_menu"

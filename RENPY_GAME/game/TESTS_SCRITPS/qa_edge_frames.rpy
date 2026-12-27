@@ -87,7 +87,7 @@ testsuite qa_edge_frames:
         pause 0.5
         $ qa_edge_begin("426b")
         keysym "K_SPACE"
-        pause 10.5
+        pause 11.5
         $ config.periodic_callbacks.remove(qa_edge_frame)
         assert eval (store._fx_bg_name == "town_square_ruined")
         assert eval (len(store._sprite_slots) == 1)

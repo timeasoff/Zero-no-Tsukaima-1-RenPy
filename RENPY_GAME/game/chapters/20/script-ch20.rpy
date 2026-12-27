@@ -484,7 +484,7 @@ label ch20_scene_769:
     # [BG       stage    hide]
 label ch20_scene_770:
 
-    # [MOVIE movie(1)]
+    call ps2_movie_1 from _call_movie_1_770
     # [BGM      bgm      play=+4]
     # [BG       stage    image=+88, level=200]
     $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)

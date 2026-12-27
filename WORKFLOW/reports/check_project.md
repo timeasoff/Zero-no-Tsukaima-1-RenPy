@@ -329,5 +329,5 @@
 - voices: refs=15809 ogg=15832 missing=0
 - I1 ch11: strings=440 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1599 rpy=265 strings(strict=17768) tl_old=japanese:18283,russian:18310
+- labels=1600 rpy=267 strings(strict=17768) tl_old=japanese:18283,russian:18310
 

@@ -10,7 +10,7 @@
 #   renpy /workspace/game test qa_languages --report-detailed
 #   renpy /workspace/game test qa_visual --report-detailed
 # RENPY_SKIP_SPLASHSCREEN — штатная опция SDK: пропускает 93-секундный
-# intro.webm из label splashscreen, не меняя поведение обычной игры.
+# ZERO.webm из label splashscreen, не меняя поведение обычной игры.
 
 init python:
     # Таймаут одного testcase: ветки главы 1 идут через сотни реплик.

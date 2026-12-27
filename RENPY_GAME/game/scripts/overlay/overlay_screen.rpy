@@ -77,11 +77,17 @@ label overlay_screen(scene_name=None, title_text="", show_subtitle=False, text_m
         window auto hide None
         $ current_style = overlay_styles["white"]
         hide screen chapter_title_overlay
-        if renpy.has_image("bg " + scene_name + "_blurred", exact=True):
+        if scene_name == "town_square_ruined" and renpy.loadable("images/bg/ps2_1150.webp"):
+            scene expression _story_background("images/bg/ps2_1150.webp", fullscreen) as bg with Dissolve(0.5)
+        elif renpy.has_image("bg " + scene_name + "_blurred", exact=True):
             scene expression _story_background("bg " + scene_name + "_blurred", fullscreen) as bg with Dissolve(0.5)
         else:
             scene expression Transform(_story_background("bg " + scene_name, fullscreen), blur=8.0) as bg with Dissolve(0.5)
-        if title_text:
+        if scene_name == "town_square_ruined" and renpy.loadable("images/bg/ps2_1141.webp"):
+            show expression _story_background("images/bg/ps2_1141.webp", fullscreen) as ps2_card with Dissolve(0.5)
+            pause 1.2
+            hide ps2_card with Dissolve(0.75)
+        elif title_text:
             show screen chapter_title_overlay(title_text=title_text, show_subtitle=False, style_dict=current_style)
             with Dissolve(0.5)
             pause 1.2
@@ -91,6 +97,9 @@ label overlay_screen(scene_name=None, title_text="", show_subtitle=False, text_m
             # PS2 1141 is missing. Preserve its duration without inventing a caption.
             pause 2.45
         scene expression _story_background("bg " + scene_name, fullscreen) as bg with Dissolve(2.0)
+        if scene_name == "town_square_ruined":
+            # endSkip: stage 61 is repeated for 1000 ms before the audio cue.
+            pause 1.0
         return
 
     if ps2_title:

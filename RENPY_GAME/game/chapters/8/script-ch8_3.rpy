@@ -309,7 +309,7 @@ label ch8_3_425:
     pause(0.5)
     $ dissolve_fx("town_square_ruined", duration=0.5, hide=True, window_hide=True)
     call overlay_screen("town_square_ruined", ps2_location=True) from _call_ps2_location_426
-    $ play_bgm("t27", fadein=1.0)
+    $ play_bgm("t27", fadein=0.0)
     $ show_sprites(("l 3",))
     voice "ch8_l_059"
     l "Then let's split up. I'll go with the Princess, Saito, and Kirche to the palace. {#ch8_l_059}"

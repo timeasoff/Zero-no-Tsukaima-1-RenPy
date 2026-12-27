@@ -693,24 +693,8 @@ label ch26_1_scene_939:
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
-    # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1150, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1141, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1150, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 750)]
-    # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 2000)]
-    # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 1000)]
+    $ dissolve_fx("town_square_ruined", duration=0.5, hide=True, window_hide=True)
+    call overlay_screen("town_square_ruined", ps2_location=True) from _call_ps2_location_939
     play sound sfx_0063
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]

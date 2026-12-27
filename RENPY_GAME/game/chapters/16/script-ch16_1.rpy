@@ -491,7 +491,7 @@ label ch16_1_scene_664:
 
 label ch16_1_scene_665:
 
-    # [MOVIE movie(1)]
+    call ps2_movie_1 from _call_movie_1_665
     # [BGM      bgm      play=+4]
 
     # [BG       stage    image=+89, level=200]

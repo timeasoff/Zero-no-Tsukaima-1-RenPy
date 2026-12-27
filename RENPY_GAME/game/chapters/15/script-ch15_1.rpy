@@ -499,24 +499,9 @@ label ch15_1_scene_623:
 
 label ch15_1_scene_624:
 
-    # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1150, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1141, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1150, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 750)]
-    # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined")
-    # [TRANS trans("crossfade", 2000)]
-    # [BG       stage    image=+61, level=200]
-    $ fade_fx("town_square_ruined", new_music="t26")
-    # [TRANS trans("crossfade", 1000)]
+    $ dissolve_fx("town_square_ruined", duration=0.5, hide=True, window_hide=True)
+    call overlay_screen("town_square_ruined", ps2_location=True) from _call_ps2_location_624
+    $ play_bgm("t26", fadein=0.0)
     # [BGM      bgm      play=+27]
 
     # [SPRITE   lay21    image=+1028, level=160, dir=1B]

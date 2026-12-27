@@ -432,7 +432,7 @@ label ch9:
 
 
 label ch9_scene_430:
-    # [MOVIE movie(1)] — MOVIE не портируется, заглушка (не переносится)
+    call ps2_movie_1 from _call_movie_1_430
 
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
     $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)

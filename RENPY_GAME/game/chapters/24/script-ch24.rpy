@@ -493,7 +493,7 @@ label ch24_1_scene_898:
     # [BG       stage    hide]
 label ch24_1_scene_899:
 
-    # [MOVIE movie(1)]
+    call ps2_movie_1 from _call_movie_1_899
     # [BGM      bgm      play=+4]
     # [BG       stage    image=+88, level=200]
     $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
