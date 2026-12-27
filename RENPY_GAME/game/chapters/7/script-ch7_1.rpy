@@ -39,8 +39,7 @@
 label ch7:
     $ tndl(None)
     # Титульный монтаж (BG 2/1145/1167/1145/2) → overlay_screen (образ «overlay»).
-    call overlay_screen("overlay", "Chapter Seven: 'The Disappointed Princess'{#ch7_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_12
-    pause(2)
+    call overlay_screen("overlay", "Chapter Seven: 'The Disappointed Princess'{#ch7_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_12
 
 
     # ==== SCENE 375 ====

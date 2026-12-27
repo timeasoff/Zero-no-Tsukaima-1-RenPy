@@ -21,8 +21,7 @@
 label ch11:
     $ tndl(None)
     # Титульный монтаж → overlay_screen (образ «overlay»).
-    call overlay_screen("overlay", "Chapter Eleven: 'Haruna's Decision'{#ch11_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_18
-    pause(2)
+    call overlay_screen("overlay", "Chapter Eleven: 'Haruna's Decision'{#ch11_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_18
 
 
     # ==== SCENE 467 ====
@@ -246,6 +245,8 @@ label ch11_1_scene_470:
     # JA[13226]: サイト：わ、分かったって！ / 俺も探しにいくから。
     jump ch11_1_scene_471
 
+default ch11_map_seen = set()
+
 label ch11_1_scene_471:
     # ==== SCENE 471 ====
     # サイト：（やっぱり春奈は悩んでたんだ）
@@ -260,17 +261,16 @@ label ch11_1_scene_471:
     window auto hide None
     stop sound
     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+    $ ch11_map_seen = set()
+
+label ch11_map471:
+    if len(ch11_map_seen) >= 4:
+        jump ch11_2
+    $ show_sprites(None)
     $ sprite_choice([
-        {"char": "saito",       "text": "Corridor",    "target": "ch11_x_1876"},
+        {"sprite": "c 1",       "text": "Corridor",    "target": "ch11_x_1876"},
         {"char": "tabitha",     "text": "Classroom{#ch11_map_471_2}",   "target": "ch11_x_1881"},
         {"char": "montmorency", "text": "Courtyard",   "target": "ch11_x_1886"},
         {"char": "siesta",      "text": "Dining hall{#ch11_map_471_4}", "target": "ch11_x_1890"},
-    ], music="t26", background="images/bg/louise_room.webp")
-    #  → jump ch11_2 (scene 472 — поиск, ハルナ発見; возврат с карты)
-
-    # ==== КОНЕЦ ГЛАВЫ 11, ЧАСТИ 1 ====
-    # Дальше — SCENE 472 (ハルナ発見), voice: 2559-2577.
-
-    # → jump ch11_2
-    jump ch11_2
-    return
+    ], visited=ch11_map_seen, music="t26", background="images/bg/louise_room.webp")
+    jump ch11_map471

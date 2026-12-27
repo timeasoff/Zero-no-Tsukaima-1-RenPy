@@ -126,6 +126,8 @@ label ch13_2_scene_1469:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    jump ch13_1_map563
+
 label ch13_2_scene_1470:
 
     # [BG       stage    image=+60, level=200]
@@ -391,6 +393,8 @@ label ch13_2_scene_1474:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    jump ch13_1_map563
+
 label ch13_2_scene_1475:
 
     # [BG       stage    image=+49, level=200]
@@ -604,6 +608,8 @@ label ch13_2_scene_1479:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
+    jump ch13_1_map563
+
 label ch13_2_scene_1480:
 
     # [BG       stage    image=+40, level=200]
@@ -840,6 +846,6 @@ label ch13_2_scene_1484:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # ==== КОНЕЦ ЧАСТИ 2 ====
-    jump ch13_3
+    jump ch13_1_map563
     return
 

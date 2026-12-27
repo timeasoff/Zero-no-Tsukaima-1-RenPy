@@ -90,9 +90,9 @@ label ch4_4_247:
     # → карточка-титул по прецеденту ch0/ch1 (монтаж сворачивается в
     # overlay_screen; подзаголовок серии в текст карты не переносится)
 
-    $ fade_fx("town_square", new_music="t30")
+    $ dissolve_fx("town_square", duration=0.5, new_music="t30", window_hide=True)
 
-    call overlay_screen("town_square", "Tristania") from _call_overlay_screen_10
+    call overlay_screen("town_square", "Tristania", ps2_location=True) from _call_overlay_screen_10
 
     $ fade_fx("town", sprites=("si 1 happy",))
     $ ps2_ambience(audio.sfx_0037)
@@ -334,10 +334,14 @@ label ch4_4_251:
     stop music fadeout 1.0
     # 【移動】表通り ×4 → сцены 1367 / 1372 / 1377 / 1382
     # → карта-хаб (moveInit +256 → leave-цель 256)
+    $ ch4_4_visited = set()
     jump ch4_4_map
 
 
 label ch4_4_map:
+    if len(ch4_4_visited) >= 3:
+        jump ch4_4_leave
+    $ show_sprites(None)
     # ==== Карта-хаб 【移動】 (сцена 251) ====
     # Цели (events_full, SCENE 251 MOVEINIT/MAPDEST): все «表通り» (Main Street)
     #   1367 — иконка 962 (ha 2), 1372 — 302 (l 1), 1377 — 489 (si 1),

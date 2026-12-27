@@ -809,7 +809,7 @@ label ch14_4_scene_1489:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # → next scene 1489 (стаб) → продолжение основной линии, сцена 604
-    jump ch14_3_scene_604
+    jump ch14_3_map599
 
 label ch14_4_scene_1490:
 
@@ -880,7 +880,7 @@ label ch14_4_scene_1490:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # → next scene 1490 (стаб) → продолжение основной линии, сцена 604
-    jump ch14_3_scene_604
+    jump ch14_3_map599
 
 label ch14_4_scene_1491:
 
@@ -981,7 +981,7 @@ label ch14_4_scene_1491:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # → next scene 1491 (стаб) → продолжение основной линии, сцена 604
-    jump ch14_3_scene_604
+    jump ch14_3_map599
 
 label ch14_4_scene_1492:
 
@@ -1016,7 +1016,7 @@ label ch14_4_scene_1492:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # → next scene 1492 (стаб) → продолжение основной линии, сцена 604
-    jump ch14_3_scene_604
+    jump ch14_3_map599
 
 # ---------------------------------------------------------------------------
 # Дейт Кирке 1189–1193 (源码 SCENE 1189–1193); после него — сцена 619 = ch15.

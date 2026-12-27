@@ -944,11 +944,11 @@ label ch23_3_scene_893:
 
     stop sound
     # [BGM      bgm      stop=4000]
-    stop music fadeout 1.0
-    # [SPRITE   lay5     hide]
-    # [BG       stage    hide]
-    # → next scene 899
-    jump ch24
+label ps2_exit_893:
+    $ show_sprites(None)
+    $ dissolve_fx("black", duration=4.0, stop_music=True, music_fadeout=4.0, window_hide=True)
+    pause 1.0
+    jump ch24_1_scene_899
 
     # ==== КОНЕЦ ГЛАВЫ 23 ====
     jump ch24

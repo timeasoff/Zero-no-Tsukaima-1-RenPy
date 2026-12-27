@@ -231,6 +231,8 @@ label ch25_4_scene_1517:
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
+    jump ch25_2_map922
+
 label ch25_4_scene_1518:
 
     # [BG       stage    image=+38, level=200]
@@ -447,6 +449,8 @@ label ch25_4_scene_1522:
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
+    jump ch25_2_map922
+
 label ch25_4_scene_1523:
 
     # [BG       stage    image=+47, level=200]
@@ -701,6 +705,8 @@ label ch25_4_scene_1527:
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [BG       stage    hide]
+    jump ch25_2_map922
+
 label ch25_4_scene_1528:
 
     # [BG       stage    image=+85, level=200]
@@ -922,6 +928,6 @@ label ch25_4_scene_1532:
     # [BG       stage    hide]
     # move(): возврат в сцену 927 (moveInit в 922)
     # ==== КОНЕЦ ЧАСТИ 4 ====
-    jump ch25_2_scene_927
+    jump ch25_2_map922
     return
 

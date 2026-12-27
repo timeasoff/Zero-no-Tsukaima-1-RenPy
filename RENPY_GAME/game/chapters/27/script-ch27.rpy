@@ -4,8 +4,6 @@
 label ch27:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=24)
-    call overlay_screen("overlay", "Chapter Twenty-Seven: 'Haruna's Secret'{#ch27_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_24
-    pause(2)
     $ show_sprites(None)
 
 label ch27_1_scene_972:
@@ -74,20 +72,8 @@ label ch27_1_scene_972:
 
     # [SPRITE   lay21    hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white", stop_music=True)
-    # [EVENT_CG event    hide]
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1156, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    stop music fadeout 1.0
+    call overlay_screen("overlay", "Chapter Twenty-Seven: 'Haruna's Secret'{#ch27_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_24
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed", new_music="t27")

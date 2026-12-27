@@ -702,7 +702,7 @@ label ch1:
     voice "ch1_l_052"
     l "Honestly… why am I the one stuck doing this…?"
 
-    $ fade_fx("yard_night_blurred", stop_music=True)
+    $ dissolve_fx("yard_night", duration=0.5, stop_music=True, window_hide=True)
 
     jump ch1_2
 

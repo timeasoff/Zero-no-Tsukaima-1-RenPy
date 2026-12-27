@@ -297,6 +297,8 @@ label ch21_4_scene_1497:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
+    jump ch21_3_map795
+
 label ch21_4_scene_1498:
 
     # [BG       stage    image=+26, level=200]
@@ -599,6 +601,8 @@ label ch21_4_scene_1502:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
+    jump ch21_3_map795
+
 label ch21_4_scene_1503:
 
     # [BG       stage    image=+10, level=200]
@@ -822,6 +826,8 @@ label ch21_4_scene_1507:
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
+    jump ch21_3_map795
+
 label ch21_4_scene_1508:
 
     # [BG       stage    image=+26, level=200]
@@ -1091,6 +1097,6 @@ label ch21_4_scene_1512:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # ==== возврат в сцену 800 (moveInit в 795) ====
-    jump ch21_3_scene_800
+    jump ch21_3_map795
     return
 

@@ -7,6 +7,8 @@ label ch14_3:
     # → next scene 599
     jump ch14_3_scene_599
 
+default ch14_3_map599_seen = set()
+
 label ch14_3_scene_599:
 
     # [BG       stage    image=+90, level=200]
@@ -158,15 +160,18 @@ label ch14_3_scene_599:
 
     # 【移動】廊下/表通り/裏通り/城前 → 600/601/602/603 → extra 1489/1490/1491/1492
     # (пустые стабы 600–603 из источника сохранены как узлы перехода)
-    menu:
-        "Corridor":
-            jump ch14_3_scene_600
-        "The main street":
-            jump ch14_3_scene_601
-        "The back alley":
-            jump ch14_3_scene_602
-        "In front of the castle":
-            jump ch14_3_scene_603
+    $ ch14_3_map599_seen = set()
+
+label ch14_3_map599:
+    if len(ch14_3_map599_seen) >= 4:
+        jump ch14_3_scene_604
+    $ show_sprites(None)
+    $ sprite_choice([
+        {"sprite": "si 1", "text": "Corridor", "target": "ch14_4_scene_1489", "jump": True},
+        {"sprite": "t 1", "text": "The main street", "target": "ch14_4_scene_1490", "jump": True},
+        {"sprite": "g 1", "text": "The back alley", "target": "ch14_4_scene_1491", "jump": True},
+        {"text": "In front of the castle", "target": "ch14_4_scene_1492", "jump": True},
+    ], music="t26", background="images/bg/room_bed_night.webp", visited=ch14_3_map599_seen)
 
     stop sound
     # [BGM      bgm      stop=1000]

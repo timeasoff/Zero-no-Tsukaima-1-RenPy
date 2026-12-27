@@ -4,27 +4,13 @@
 label ch16:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=30)
-    call overlay_screen("overlay", "Chapter Sixteen: 'Master of a Slight Fever'{#ch16_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_30
-    pause(2)
     $ show_sprites(None)
 
 label ch16_1_scene_660:
 
     # [TITLE title("微熱の使い手")]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1161, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    call overlay_screen("overlay", "Chapter Sixteen: 'Master of a Slight Fever'{#ch16_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_30
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard", new_music="t7")
@@ -509,7 +495,7 @@ label ch16_1_scene_665:
     # [BGM      bgm      play=+4]
 
     # [BG       stage    image=+89, level=200]
-    $ fade_fx("sky_evening", type="cg", new_music="t3")
+    $ dissolve_fx("sky_evening", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9272]
     voice "ch16_s_017"

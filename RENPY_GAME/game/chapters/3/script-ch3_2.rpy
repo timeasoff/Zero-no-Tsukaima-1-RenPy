@@ -527,9 +527,13 @@ label ch3_157:
 
     # [BGM stop=1000] перед картой (moveInit)
     stop music fadeout 1.0
+    $ ch3_2_visited = set()
     jump ch3_2_map
 
 label ch3_2_map:
+    if len(ch3_2_visited) >= 1:
+        jump ch3_2_leave
+    $ show_sprites(None)
     # ==== SCENE 157 → 【移動】====
     # 5 целей PS2 (moveItem): 廊下→1297, 廊下→1302, 教室→1307, 中庭→1312,
     # ルイズの部屋→1317; плюс «Leave» (шаблон ch2_4) → ch3_2_leave → ch3_4.

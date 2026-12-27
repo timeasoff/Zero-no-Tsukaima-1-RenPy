@@ -40,8 +40,7 @@
 label ch5:
     $ tndl(None)
     # Титульный монтаж (BG 2/1145/1132/1145/2) → overlay_screen (образ «overlay»).
-    call overlay_screen("overlay", "Chapter Five: 'True Feelings'", isUseBlur=False, text_mode="black") from _call_overlay_screen_11
-    pause(2)
+    call overlay_screen("overlay", "Chapter Five: 'True Feelings'", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_11
 
     # ==== SCENE 269 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются

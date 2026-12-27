@@ -4,8 +4,6 @@
 label ch17:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=31)
-    call overlay_screen("overlay", "Chapter Seventeen: 'The Queen's Decision'{#ch17_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_31
-    pause(2)
     $ show_sprites(None)
 
 label ch17_1_scene_670:
@@ -28,19 +26,8 @@ label ch17_1_scene_670:
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white", stop_music=True)
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1133, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    stop music fadeout 1.0
+    call overlay_screen("overlay", "Chapter Seventeen: 'The Queen's Decision'{#ch17_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_31
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+23, level=200]
     $ fade_fx("classroom", new_music="t29")

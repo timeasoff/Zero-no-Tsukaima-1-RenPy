@@ -4,8 +4,6 @@
 label ch13:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=27)
-    call overlay_screen("overlay", "Chapter Thirteen: 'Flame Premonition'{#ch13_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_27
-    pause(2)
     $ show_sprites(None)
 
 label ch13_1_scene_549:
@@ -28,19 +26,8 @@ label ch13_1_scene_549:
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white", stop_music=True)
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1158, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    stop music fadeout 1.0
+    call overlay_screen("overlay", "Chapter Thirteen: 'Flame Premonition'{#ch13_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_27
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed", new_music="t18")
@@ -919,6 +906,8 @@ label ch13_1_scene_562:
     # → next scene 563
     jump ch13_1_scene_563
 
+default ch13_1_map563_seen = set()
+
 label ch13_1_scene_563:
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -1058,15 +1047,18 @@ label ch13_1_scene_563:
     k "Now, darling. Where shall we go?{#ch13_k_041}"
 
     # 【移動】城前/街道/裏通り/表通り → 1469/1470/1475/1480 (extra-сцены не портированы)
-    menu:
-        "In front of the castle":
-            jump ch13_2_scene_1469
-        "The street{#ch13_1_c_563_2}":
-            jump ch13_2_scene_1470
-        "The back alley":
-            jump ch13_2_scene_1475
-        "The main street":
-            jump ch13_2_scene_1480
+    $ ch13_1_map563_seen = set()
+
+label ch13_1_map563:
+    if len(ch13_1_map563_seen) >= 4:
+        jump ch13_3
+    $ show_sprites(None)
+    $ sprite_choice([
+        {"sprite": "k 1", "text": "In front of the castle", "target": "ch13_2_scene_1469", "jump": True},
+        {"sprite": "k 1", "text": "The street{#ch13_1_c_563_2}", "target": "ch13_2_scene_1470", "jump": True},
+        {"sprite": "k 1", "text": "The back alley", "target": "ch13_2_scene_1475", "jump": True},
+        {"sprite": "k 1", "text": "The main street", "target": "ch13_2_scene_1480", "jump": True},
+    ], music="t3", background="images/bg/town_night.webp", visited=ch13_1_map563_seen)
 
     stop sound
     # [BGM      bgm      stop=1000]

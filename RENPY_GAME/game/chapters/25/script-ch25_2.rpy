@@ -264,6 +264,8 @@ label ch25_2_scene_921:
     # → next scene 922
     jump ch25_2_scene_922
 
+default ch25_2_map922_seen = set()
+
 label ch25_2_scene_922:
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
@@ -362,15 +364,18 @@ label ch25_2_scene_922:
     # 【移動】 карта сцены 922 (moveInit → сцена 927): 4 пункта из source / events_full.
     # 劇場 → 1513 (via ch25_4), 表通り → 1518, 裏通り → 1523, 街道 → 1528.
     # Возврат из date-событий ch25_4 → ch25_2_scene_927 (move(): back() в source).
-    menu:
-        "Theater":
-            jump ch25_2_scene_923
-        "Main street":
-            jump ch25_2_scene_924
-        "Back street{#ch25_2_c_922_3}":
-            jump ch25_2_scene_925
-        "Highway{#ch25_2_c_922_4}":
-            jump ch25_2_scene_926
+    $ ch25_2_map922_seen = set()
+
+label ch25_2_map922:
+    if len(ch25_2_map922_seen) >= 4:
+        jump ch25_2_scene_927
+    $ show_sprites(None)
+    $ sprite_choice([
+        {"sprite": "t 2", "text": "Theater", "target": "ch25_4_scene_1513", "jump": True},
+        {"sprite": "t 2", "text": "Main street", "target": "ch25_4_scene_1518", "jump": True},
+        {"sprite": "t 2", "text": "Back street{#ch25_2_c_922_3}", "target": "ch25_4_scene_1523", "jump": True},
+        {"sprite": "t 2", "text": "Highway{#ch25_2_c_922_4}", "target": "ch25_4_scene_1528", "jump": True},
+    ], music="t3", background="images/bg/town_square.webp", visited=ch25_2_map922_seen)
 
 label ch25_2_scene_923:
 

@@ -15,8 +15,7 @@
 
 label ch4:
     $ tndl(None)
-    call overlay_screen("overlay", "Chapter Four: 'Crisis in Tristania'", isUseBlur=False, text_mode="black") from _call_overlay_screen_9
-    pause(2)
+    call overlay_screen("overlay", "Chapter Four: 'Crisis in Tristania'", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_9
 
     # ==== SCENE 219 ====
     # [TITLE title("トリスタニアの危機")][BG 2/1145/1131/1145/2 — титульный

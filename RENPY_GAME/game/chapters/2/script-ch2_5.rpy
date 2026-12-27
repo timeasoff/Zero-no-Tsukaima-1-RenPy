@@ -431,9 +431,13 @@ label ch2_5_after:
     window auto hide None
     stop sound
     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+    $ ch2_5_visited = set()
     jump ch2_5_map
 
 label ch2_5_map:
+    if len(ch2_5_visited) >= 1:
+        jump ch2_5_leave
+    $ show_sprites(None)
     # Выбор локации round 2 (【移動】 после сцены 120): цель Leave по moveInit —
     # сцена 125 (jump ch2_6). Контент локаций (сцены 1281–1296) —
     # в script-ch2_5b.rpy; после визита локация убирается из карты.

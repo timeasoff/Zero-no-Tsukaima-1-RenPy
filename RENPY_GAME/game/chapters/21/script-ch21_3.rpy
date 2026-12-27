@@ -251,6 +251,8 @@ label ch21_3_scene_794:
     # → next scene 795
     jump ch21_3_scene_795
 
+default ch21_3_map795_seen = set()
+
 label ch21_3_scene_795:
 
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
@@ -275,15 +277,18 @@ label ch21_3_scene_795:
     # 【移動】中庭 → scene 676  ((0x01000000 +1498))
     # 【移動】ルイズの部屋 → scene 302  ((0x01000000 +1503))
     # 【移動】中庭 → scene 951  ((0x01000000 +1508))
-    menu:
-        "Tabitha's room{#ch21_3_c_795_1}":
-            jump ch21_3_scene_796
-        "Courtyard":
-            jump ch21_3_scene_797
-        "Louise's room":
-            jump ch21_3_scene_798
-        "Courtyard":
-            jump ch21_3_scene_799
+    $ ch21_3_map795_seen = set()
+
+label ch21_3_map795:
+    if len(ch21_3_map795_seen) >= 4:
+        jump ch21_3_scene_800
+    $ show_sprites(None)
+    $ sprite_choice([
+        {"sprite": "t 1", "text": "Tabitha's room{#ch21_3_c_795_1}", "target": "ch21_4_scene_1493", "jump": True},
+        {"sprite": "k 1", "text": "Courtyard", "target": "ch21_4_scene_1498", "jump": True},
+        {"sprite": "l 1", "text": "Louise's room", "target": "ch21_4_scene_1503", "jump": True},
+        {"sprite": "ha 1", "text": "Courtyard", "target": "ch21_4_scene_1508", "jump": True},
+    ], music="t3", background="images/bg/hallway.webp", visited=ch21_3_map795_seen)
 
 label ch21_3_scene_796:
 

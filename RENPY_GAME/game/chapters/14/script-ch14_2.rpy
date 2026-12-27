@@ -55,7 +55,7 @@ label ch14_2_scene_1485:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # → next scene 1485 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
-    jump ch14_1_scene_593
+    jump ch14_1_map588
 
 label ch14_2_scene_1486:
 
@@ -122,7 +122,7 @@ label ch14_2_scene_1486:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # → next scene 1486 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
-    jump ch14_1_scene_593
+    jump ch14_1_map588
 
 label ch14_2_scene_1487:
 
@@ -179,7 +179,7 @@ label ch14_2_scene_1487:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # → next scene 1487 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
-    jump ch14_1_scene_593
+    jump ch14_1_map588
 
 label ch14_2_scene_1488:
 
@@ -276,4 +276,4 @@ label ch14_2_scene_1488:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # → next scene 1488 (стаб) → продолжение: слежка за Уэзерби (сцена 593)
-    jump ch14_1_scene_593
+    jump ch14_1_map588

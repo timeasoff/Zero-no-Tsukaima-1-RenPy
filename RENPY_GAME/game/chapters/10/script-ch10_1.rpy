@@ -25,8 +25,6 @@
 label ch10:
     $ tndl(None)
     # Титульный монтаж → overlay_screen (образ «overlay»).
-    call overlay_screen("overlay", "Chapter Ten: 'The Sudden Scout'{#ch10_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_15
-    pause(2)
 
 
     # ==== SCENE 431 ====
@@ -47,6 +45,7 @@ label ch10:
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
+    call overlay_screen("overlay", "Chapter Ten: 'The Sudden Scout'{#ch10_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_15
     # [BG stage image=+2] [TRANS trans("crossfade", 500)]
     # [BG stage image=+1145] [TRANS trans("crossfade", 1000)]
     # [BG stage image=+1170] [TRANS trans("crossfade", 1000)]

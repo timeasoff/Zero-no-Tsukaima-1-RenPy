@@ -4,27 +4,13 @@
 label ch26:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=23)
-    call overlay_screen("overlay", "Chapter Twenty-Six: 'Tabitha's Secret'{#ch26_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_23
-    pause(2)
     $ show_sprites(None)
 
 label ch26_1_scene_934:
 
     # [TITLE title("タバサの秘密")]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1155, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    call overlay_screen("overlay", "Chapter Twenty-Six: 'Tabitha's Secret'{#ch26_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_23
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky", type="cg")

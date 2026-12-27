@@ -308,7 +308,7 @@ label ch8_3_425:
     $ flash_fx("sky", type="cg", flash_timing=(1.0, 1.0, 1.0))
     pause(0.5)
     $ dissolve_fx("town_square_ruined", duration=0.5, hide=True, window_hide=True)
-    pause(1.2)
+    call overlay_screen("town_square_ruined", ps2_location=True) from _call_ps2_location_426
     $ play_bgm("t27", fadein=1.0)
     $ show_sprites(("l 3",))
     voice "ch8_l_059"
@@ -916,7 +916,8 @@ label ch8_3_425:
     voice "ch8_h_096"
     h "But… I will not run away. I am… the queen of this country. {#ch8_h_096}"
     # JA[948]: アンリエッタ：でも……。 / わたくしはもう逃げようなんて思いません。 / わたくしは……この国の女王なのですから。
-    # → next scene 430 = начало главы 9 (script-ch9_1.rpy).
-    $ fade_fx("black", stop_music=True, music_fadeout=4.0)
-    pause(4.0)
-    jump ch9
+label ps2_exit_428:
+    $ show_sprites(None)
+    $ dissolve_fx("black", duration=4.0, stop_music=True, music_fadeout=4.0, window_hide=True)
+    pause 1.0
+    jump ch9_scene_430

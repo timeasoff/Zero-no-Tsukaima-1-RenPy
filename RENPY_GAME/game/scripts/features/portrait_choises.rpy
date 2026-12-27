@@ -157,6 +157,8 @@ init python:
     def _choice_sprite_of(ch):
         # Спрайт варианта (или None, если у пункта нет "char" или у персонажа
         # не задан "sprite"). Именно это даёт "вариант без спрайта".
+        if "sprite" in ch:
+            return ch["sprite"]
         key = ch.get("char")
         if not key:
             return None
@@ -202,12 +204,14 @@ init python:
         renpy.call(target)
 
     def sprite_choice(choices, music=CHOICE_DEFAULT_MUSIC,
-                      background=SPRITE_CHOICE_BG, bg_position=SPRITE_CHOICE_BG_POS):
+                      background=SPRITE_CHOICE_BG, bg_position=SPRITE_CHOICE_BG_POS, visited=None):
         """
         Экран выбора со списком вариантов слева и спрайтом персонажа справа.
         При наведении на вариант справа меняется спрайт (или пропадает, если
         у пункта нет спрайта). При выборе -> уходим в чёрный и CALL на target.
         """
+        if visited is not None:
+            choices = [c for c in choices if c["target"] not in visited]
         _choice_play_music(music)
         default_sprite = _choice_sprite_of(choices[0]) if choices else None
         target = renpy.call_screen(
@@ -217,6 +221,8 @@ init python:
             bg_position=bg_position,
             default_sprite=default_sprite,
         )
+        if visited is not None:
+            visited.add(target)
         _choice_cut_to_black()
         # Выход продолжает сюжет. Только посещение локации возвращает на карту.
         if any(c.get("jump") and c["target"] == target for c in choices):

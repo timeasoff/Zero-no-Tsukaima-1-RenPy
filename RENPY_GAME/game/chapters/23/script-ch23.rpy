@@ -4,27 +4,13 @@
 label ch23:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=20)
-    call overlay_screen("overlay", "Chapter Twenty-Three: 'Silent Support'{#ch23_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_20
-    pause(2)
     $ show_sprites(None)
 
 label ch23_1_scene_849:
 
     # [TITLE title("沈黙の応援")]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1164, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    call overlay_screen("overlay", "Chapter Twenty-Three: 'Silent Support'{#ch23_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_20
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+88, level=200]
     $ fade_fx("sky", type="cg", new_music="t4")

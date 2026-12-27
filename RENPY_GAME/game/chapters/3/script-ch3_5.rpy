@@ -497,18 +497,20 @@ label ch3_5_178:
 
     # ==== CHOICE (scene 178)【移動】→ ветки поиска ====
     # сцены 179–182 — переходные заглушки, не портируются
-    menu:
-        "Louise's room":
-            jump ch3_5_1322
+    $ ch3_map178_seen = set()
 
-        "Kirche's room{#ch3_m178b}":
-            jump ch3_5_1327
+default ch3_map178_seen = set()
 
-        "Tabitha's room{#ch3_m178c}":
-            jump ch3_5_1332
-
-        "The kitchen{#ch3_m178d}":
-            jump ch3_5_1337
+label ch3_map178:
+    if len(ch3_map178_seen) >= 3:
+        jump ch3_6
+    $ show_sprites(None)
+    $ sprite_choice([
+        {"sprite": "ha 3", "text": "Louise's room", "target": "ch3_5_1322", "jump": True},
+        {"sprite": "c 1", "text": "Kirche's room{#ch3_m178b}", "target": "ch3_5_1327", "jump": True},
+        {"sprite": "m 1", "text": "Tabitha's room{#ch3_m178c}", "target": "ch3_5_1332", "jump": True},
+        {"sprite": "g 1", "text": "The kitchen{#ch3_m178d}", "target": "ch3_5_1337", "jump": True},
+    ], music="t3", background="images/bg/hallway.webp", visited=ch3_map178_seen)
 
 # ==== ВЕТКА ПОИСКА 1: комната Луизы (сцены 1322–1326) ====
 label ch3_5_1322:
@@ -698,7 +700,7 @@ label ch3_5_1326:
     stop music fadeout 1.0
     $ show_sprites(None)
 
-    jump ch3_6
+    jump ch3_map178
 
 # ==== ВЕТКА ПОИСКА 2: коридор / Кольбер (сцены 1327–1331) ====
 label ch3_5_1327:
@@ -826,7 +828,7 @@ label ch3_5_1331:
     stop music fadeout 1.0
     $ show_sprites(None)
 
-    jump ch3_6
+    jump ch3_map178
 
 # ==== ВЕТКА ПОИСКА 3: комната Табиты / Монморанси (сцены 1332–1336) ====
 label ch3_5_1332:
@@ -982,7 +984,7 @@ label ch3_5_1336:
     stop music fadeout 1.0
     $ show_sprites(None)
 
-    jump ch3_6
+    jump ch3_map178
 
 # ==== ВЕТКА ПОИСКА 4: кухня / Гиш (сцены 1337–1341) ====
 label ch3_5_1337:
@@ -1159,4 +1161,4 @@ label ch3_5_1341:
     stop music fadeout 1.0
     $ show_sprites(None)
 
-    jump ch3_6
+    jump ch3_map178

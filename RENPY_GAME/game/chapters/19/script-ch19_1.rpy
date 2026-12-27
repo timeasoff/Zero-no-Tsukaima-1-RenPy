@@ -4,8 +4,6 @@
 label ch19:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=33)
-    call overlay_screen("overlay", "Chapter Nineteen: 'The Little Devil and Spring Breeze Concerto'{#ch19_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_33
-    pause(2)
     $ show_sprites(None)
 
 label ch19_1_scene_739:
@@ -19,19 +17,7 @@ label ch19_1_scene_739:
 
     # [SPRITE   lay5     hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1135, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    call overlay_screen("overlay", "Chapter Nineteen: 'The Little Devil and Spring Breeze Concerto'{#ch19_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_33
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+82, level=200]
     $ fade_fx("library_table", new_music="t4")

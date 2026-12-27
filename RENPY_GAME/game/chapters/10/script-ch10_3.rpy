@@ -12,20 +12,25 @@
 # BGM t{K-1}: +8→t7, +9→t8, +17→t16, +19→t18, +29→t28, +30→t29, +32→t31.
 # MOVIE/COFFEE/waitTime/sync/create — не переносятся (COFFEE → $ pause(1.0)).
 
+default ch10_map_seen = set()
+
 label ch10_3:
+    $ ch10_map_seen = set()
     jump ch10_446_map
     return
 
 # ==== Карта-хаб сцены 446 (moveInit → сцена 451 = ch10_2) ====
 label ch10_446_map:
+    if len(ch10_map_seen) >= 4:
+        jump ch10_446_leave
+    $ show_sprites(None)
     $ choices = [
-        {"text": "Library", "target": "ch10_loc_library"},
-        {"text": "Headmaster's Office", "target": "ch10_loc_office"},
-        {"text": "Kitchen", "target": "ch10_loc_kitchen"},
-        {"text": "Corridor", "target": "ch10_loc_corridor"},
-        {"text": "Leave", "target": "ch10_446_leave", "jump": True},
+        {"text": "Library", "sprite": "t 1", "target": "ch10_1449"},
+        {"text": "Headmaster's Office", "sprite": "o 1", "target": "ch10_1454"},
+        {"text": "Kitchen", "sprite": "si 1", "target": "ch10_1459"},
+        {"text": "Corridor", "sprite": "k 1", "target": "ch10_1464"},
     ]
-    $ sprite_choice(choices, background="images/bg/hallway.webp")
+    $ sprite_choice(choices, visited=ch10_map_seen, background="images/bg/hallway.webp")
     jump ch10_446_map
     return
 

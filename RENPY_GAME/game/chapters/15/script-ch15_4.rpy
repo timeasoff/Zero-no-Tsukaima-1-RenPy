@@ -532,12 +532,11 @@ label ch15_4_scene_659:
 
     stop sound
     # [BGM      bgm      stop=4000]
-    stop music fadeout 1.0
-    # [SPRITE   lay5     hide]
-    # [SPRITE   lay1     hide]
-    # [BG       stage    hide]
-    # → next scene 665
-    jump ch16
+label ps2_exit_659:
+    $ show_sprites(None)
+    $ dissolve_fx("black", duration=4.0, stop_music=True, music_fadeout=4.0, window_hide=True)
+    pause 1.0
+    jump ch16_1_scene_665
 
     # ==== КОНЕЦ ГЛАВЫ 15 ====
     jump ch16

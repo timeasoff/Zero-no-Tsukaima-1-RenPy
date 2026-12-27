@@ -374,12 +374,11 @@ label ch27_3_scene_998:
 
     stop sound
     # [BGM      bgm      stop=4000]
-    stop music fadeout 1.0
-    # [SPRITE   lay5     hide]
-    # [LAYER    lay0     hide]
-    # [BG       stage    hide]
-    # → next scene 1008
-    jump ch28
+label ps2_exit_998:
+    $ show_sprites(None)
+    $ dissolve_fx("black", duration=4.0, stop_music=True, music_fadeout=4.0, window_hide=True)
+    pause 1.0
+    jump ch28_2_scene_1008
 
     # ==== КОНЕЦ ГЛАВЫ 27 ====
     jump ch28

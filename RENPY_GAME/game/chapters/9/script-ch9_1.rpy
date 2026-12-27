@@ -29,8 +29,7 @@
 label ch9:
     $ tndl(None)
     # Титульный монтаж → overlay_screen (образ «overlay»).
-    call overlay_screen("overlay", "Chapter Nine: 'The Enchanting Princess'{#ch9_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_14
-    pause(2)
+    call overlay_screen("overlay", "Chapter Nine: 'The Enchanting Princess'{#ch9_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_14
 
 
     # ==== SCENE 429 ====
@@ -432,11 +431,11 @@ label ch9:
     # [SYSSAVE] — не переносится (система системных сохранений PS2 не реализована)
 
 
-    # ==== SCENE 430 ====
+label ch9_scene_430:
     # [MOVIE movie(1)] — MOVIE не портируется, заглушка (не переносится)
 
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
-    $ fade_fx("sky", type="cg", new_music="t3")
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
     # サイト：えっ、自立するってどういうことだよ？  [voice 9304]
     voice "ch9_s_035"
     s "Huh? What do you mean by 'become independent'? {#ch9_s_040}"

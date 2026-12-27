@@ -286,10 +286,14 @@ label ch4_2:
     stop music fadeout 1.0
 
     # 【移動】-хаб — карта дат (сцена 225): leave-цель moveInit = сцена 231.
+    $ ch4_2_visited = set()
     jump ch4_2_map
 
 
 label ch4_2_map:
+    if len(ch4_2_visited) >= 1:
+        jump ch4_2_leave
+    $ show_sprites(None)
     # ==== Карта-хаб 【移動】 (сцена 225) ====
     # Цели: 1342 (Луиза), 1347 (Сиеста), 1352 (Кирхе), 1357 (Табита),
     # 1362 (Харуна). После визита локация убирается из карты (как ch2_4_map);

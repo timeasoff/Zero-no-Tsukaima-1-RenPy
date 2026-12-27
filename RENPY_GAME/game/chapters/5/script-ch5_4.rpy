@@ -9,27 +9,47 @@ label ch5_4_map:
         jump ch5_5
     $ show_sprites(None)
     $ fade_fx("theatre_inside_2", new_music="t3", window_hide=True)
-    menu:
-        "Stage{#map314}" if "a" not in ch5_4_seen:
-            $ ch5_4_seen.add("a")
-            stop music fadeout 0.5
-            call ch5_4_a from _call_ch5_4_a
-        "Theatre{#map314}" if "b" not in ch5_4_seen:
-            $ ch5_4_seen.add("b")
-            stop music fadeout 0.5
-            call ch5_4_b from _call_ch5_4_b
-        "Castle entrance{#map314}" if "c" not in ch5_4_seen:
-            $ ch5_4_seen.add("c")
-            stop music fadeout 0.5
-            call ch5_4_c from _call_ch5_4_c
-        "Inn{#map314}" if "d" not in ch5_4_seen:
-            $ ch5_4_seen.add("d")
-            stop music fadeout 0.5
-            call ch5_4_d from _call_ch5_4_d
-        "Main street{#map314}" if "e" not in ch5_4_seen:
-            $ ch5_4_seen.add("e")
-            stop music fadeout 0.5
-            call ch5_4_e from _call_ch5_4_e
+    $ choices = []
+    if "a" not in ch5_4_seen:
+        $ choices.append({"sprite": "si 2", "text": "Stage{#map314}", "target": "ch5_4_visit_a", "jump": True})
+    if "b" not in ch5_4_seen:
+        $ choices.append({"sprite": "t 5", "text": "Theatre{#map314}", "target": "ch5_4_visit_b", "jump": True})
+    if "c" not in ch5_4_seen:
+        $ choices.append({"sprite": "ha 2", "text": "Castle entrance{#map314}", "target": "ch5_4_visit_c", "jump": True})
+    if "d" not in ch5_4_seen:
+        $ choices.append({"sprite": "k 2", "text": "Inn{#map314}", "target": "ch5_4_visit_d", "jump": True})
+    if "e" not in ch5_4_seen:
+        $ choices.append({"sprite": "m 2", "text": "Main street{#map314}", "target": "ch5_4_visit_e", "jump": True})
+    $ sprite_choice(choices, music=None, background="images/bg/theatre_inside_2.webp", bg_position="fullscreen")
+
+label ch5_4_visit_a:
+    $ ch5_4_seen.add("a")
+    stop music fadeout 0.5
+    call ch5_4_a from _call_ch5_4_a
+    jump ch5_4_map
+
+label ch5_4_visit_b:
+    $ ch5_4_seen.add("b")
+    stop music fadeout 0.5
+    call ch5_4_b from _call_ch5_4_b
+    jump ch5_4_map
+
+label ch5_4_visit_c:
+    $ ch5_4_seen.add("c")
+    stop music fadeout 0.5
+    call ch5_4_c from _call_ch5_4_c
+    jump ch5_4_map
+
+label ch5_4_visit_d:
+    $ ch5_4_seen.add("d")
+    stop music fadeout 0.5
+    call ch5_4_d from _call_ch5_4_d
+    jump ch5_4_map
+
+label ch5_4_visit_e:
+    $ ch5_4_seen.add("e")
+    stop music fadeout 0.5
+    call ch5_4_e from _call_ch5_4_e
     jump ch5_4_map
 
 label ch5_4_a:

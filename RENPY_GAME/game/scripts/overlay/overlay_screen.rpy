@@ -35,10 +35,11 @@ screen chapter_title_overlay(title_text, show_subtitle=False, style_dict={}):
 
         # Заголовок
         text title_text:
+            xmaximum 1440
             xalign 0.5
             text_align 0.5
             antialias True
-            size style_dict['title']['size']
+            size (min(style_dict['title']['size'], 62) if persistent.ps2_art else style_dict['title']['size'])
             color style_dict['title']['color']
             outlines style_dict['title']['outlines']
 
@@ -68,9 +69,42 @@ screen chapter_title_overlay(title_text, show_subtitle=False, style_dict={}):
 
 
 # overlay func
-label overlay_screen(scene_name=None, title_text="", show_subtitle=False, text_mode='beige', delay=2.0, isUseBlur=True, sound_path=None):
+label overlay_screen(scene_name=None, title_text="", show_subtitle=False, text_mode='beige', delay=2.0, isUseBlur=True, sound_path=None, ps2_title=False, ps2_location=False):
     # get Style from presets
     $ current_style = overlay_styles.get(text_mode, overlay_styles['beige'])
+
+    if ps2_location:
+        window auto hide None
+        $ current_style = overlay_styles["white"]
+        hide screen chapter_title_overlay
+        if renpy.has_image("bg " + scene_name + "_blurred", exact=True):
+            scene expression _story_background("bg " + scene_name + "_blurred", fullscreen) as bg with Dissolve(0.5)
+        else:
+            scene expression Transform(_story_background("bg " + scene_name, fullscreen), blur=8.0) as bg with Dissolve(0.5)
+        if title_text:
+            show screen chapter_title_overlay(title_text=title_text, show_subtitle=False, style_dict=current_style)
+            with Dissolve(0.5)
+            pause 1.2
+            hide screen chapter_title_overlay
+            with Dissolve(0.75)
+        else:
+            # PS2 1141 is missing. Preserve its duration without inventing a caption.
+            pause 2.45
+        scene expression _story_background("bg " + scene_name, fullscreen) as bg with Dissolve(2.0)
+        return
+
+    if ps2_title:
+        window auto hide None
+        hide screen chapter_title_overlay
+        $ dissolve_fx("white", duration=0.5, window_hide=True, hide=True)
+        $ dissolve_fx("overlay", duration=1.0, window_hide=True)
+        show screen chapter_title_overlay(title_text=title_text, show_subtitle=False, style_dict=current_style)
+        with Dissolve(1.0)
+        $ renpy.pause(delay)
+        hide screen chapter_title_overlay
+        with Dissolve(1.0)
+        $ dissolve_fx("white", duration=2.0, window_hide=True)
+        return
 
     # clear old
     hide screen chapter_title_overlay

@@ -4,8 +4,6 @@
 label ch18:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=32)
-    call overlay_screen("overlay", "Chapter Eighteen: 'Noble's Pride'{#ch18_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_32
-    pause(2)
     $ show_sprites(None)
 
 label ch18_1_scene_696:
@@ -51,19 +49,8 @@ label ch18_1_scene_696:
 
     # [SPRITE   lay15    hide]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white", stop_music=True)
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1134, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    stop music fadeout 1.0
+    call overlay_screen("overlay", "Chapter Eighteen: 'Noble's Pride'{#ch18_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_32
     # [TRANS trans("crossfade", 2000)]
     # [EVENT_CG event    image=+148, level=80]
     $ dissolve_fx("l_s_forest", type="cg", new_music="t27", hide=True)

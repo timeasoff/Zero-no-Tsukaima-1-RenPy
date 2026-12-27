@@ -861,12 +861,11 @@ label ch19_3_scene_768:
 
     stop sound
     # [BGM      bgm      stop=4000]
-    stop music fadeout 1.0
-    # [SPRITE   lay1     hide]
-    # [SPRITE   lay5     hide]
-    # [BG       stage    hide]
-    # → next scene 770
-    jump ch20
+label ps2_exit_768:
+    $ show_sprites(None)
+    $ dissolve_fx("black", duration=4.0, stop_music=True, music_fadeout=4.0, window_hide=True)
+    pause 1.0
+    jump ch20_scene_770
 
     # ==== КОНЕЦ ГЛАВЫ 19 ====
     jump ch20

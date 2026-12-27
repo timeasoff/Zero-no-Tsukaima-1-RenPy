@@ -453,12 +453,21 @@ label ch11_3_scene_483:
     # [BG       stage    hide]
     # 【移動】表通り → 1895; 裏通り → 1900; 街道 → 1905; 劇場 → 1910
     # (только events_full; sprite_choice вызывает лейбл через renpy.call → return)
+    $ ch11_map483_seen = set()
+
+default ch11_map483_seen = set()
+
+label ch11_map483:
+    if len(ch11_map483_seen) >= 4:
+        jump ch11_3_scene_484
+    $ show_sprites(None)
     $ sprite_choice([
         {"text": "Main street", "target": "ch11_x_1895"},
         {"text": "Back alley{#ch11_map_483_2}",  "target": "ch11_x_1900"},
         {"text": "Highway{#ch11_map_483_3}",     "target": "ch11_x_1905"},
         {"text": "Theater",     "target": "ch11_x_1910"},
-    ], music="t26", background="images/bg/cafe_entrance.webp")
+    ], visited=ch11_map483_seen, music="t26", background="images/bg/cafe_entrance.webp")
+    jump ch11_map483
 label ch11_3_scene_484:
 
     # [BGM      bgm      play=+27]

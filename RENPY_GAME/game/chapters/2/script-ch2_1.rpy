@@ -2,8 +2,7 @@
 
 label ch2:
     $ tndl(None)
-    call overlay_screen("overlay",  "Chapter Two: 'The Black-Haired Visitor'", isUseBlur=False, text_mode="black") from _call_overlay_screen_7
-    pause(2)
+    call overlay_screen("overlay",  "Chapter Two: 'The Black-Haired Visitor'", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_7
 
 
      # звук птиц

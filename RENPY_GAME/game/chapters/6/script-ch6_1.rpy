@@ -16,10 +16,7 @@ label ch6:
     # [BG +88 → sky (титул), BGM +5 → t4; монтаж +2/+1145/+1166 → +41 (room_bed), BGM +19 → t18]
     window auto hide None
     stop music fadeout 1.0
-    $ dissolve_fx("white", duration=0.5)
-    $ dissolve_fx("overlay", duration=1.0)
-    call overlay_screen("overlay", "Chapter Six: 'Princess Who Left a Home'{#ch6_title}", isUseBlur=False, text_mode="black", delay=1.2) from _call_overlay_screen_26
-    $ dissolve_fx("white", duration=2.0)
+    call overlay_screen("overlay", "Chapter Six: 'Princess Who Left a Home'{#ch6_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_26
     $ dissolve_fx("room_bed", duration=1.0, new_music="t18")
     $ show_sprites(("s 2",))
     voice "ch6_s_001"
@@ -630,19 +627,20 @@ label ch6_s355:
     # [BGM stop=1000][SPRITE hide][BG hide] → 【移動】
     $ fade_fx("black")
     stop music fadeout 1.0
-    menu:
-        "In front of the castle":
-            jump ch6_s1429
-            # JA: 城前
-        "Down a back street":
-            jump ch6_s1434
-            # JA: 裏通り
-        "Along the highway":
-            jump ch6_s1439
-            # JA: 街道
-        "On the main street":
-            jump ch6_s1444
-            # JA: 表通り
+    $ ch6_map_seen = set()
+
+default ch6_map_seen = set()
+
+label ch6_map355:
+    if len(ch6_map_seen) >= 4:
+        jump ch6_2
+    $ show_sprites(None)
+    $ sprite_choice([
+        {"sprite": "h 5", "text": "In front of the castle", "target": "ch6_s1429", "jump": True},
+        {"sprite": "h 5", "text": "Down a back street", "target": "ch6_s1434", "jump": True},
+        {"sprite": "h 5", "text": "Along the highway", "target": "ch6_s1439", "jump": True},
+        {"sprite": "h 5", "text": "On the main street", "target": "ch6_s1444", "jump": True},
+    ], music="t3", background="images/bg/town_square.webp", visited=ch6_map_seen)
 
 label ch6_s1429:
     # Source scene 1429
@@ -792,6 +790,8 @@ label ch6_s1433:
     h "Yes, indeed.{#ch6_h_034}"
     # JA[502]: ええ。 そうですね。
 
+    jump ch6_map355
+
 label ch6_s1434:
     # Source scene 1434
     # [BG +47 (cafe_entrance)][TRANS][BGM +10 → t9]
@@ -914,6 +914,8 @@ label ch6_s1438:
     voice "ch6_h_044"
     h "All right.{#ch6_h_044}"
     # JA[489]: 分かりました。
+
+    jump ch6_map355
 
 label ch6_s1439:
     # Source scene 1439
@@ -1047,6 +1049,8 @@ label ch6_s1443:
     voice "ch6_h_057"
     h "Yes, let us.{#ch6_h_057}"
     # JA[502]: ええ、そうですね。
+
+    jump ch6_map355
 
 label ch6_s1444:
     # Source scene 1444
@@ -1184,4 +1188,4 @@ label ch6_s1448:
 
     stop se1
     $ fade_fx("black", stop_music=True)
-    jump ch6_2  # return to the continuation after route extras
+    jump ch6_map355

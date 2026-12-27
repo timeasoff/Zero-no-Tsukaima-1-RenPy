@@ -4,27 +4,13 @@
 label ch20:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=34)
-    call overlay_screen("overlay", "Chapter Twenty: 'Punishment of the Little Devil'{#ch20_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_34
-    pause(2)
     $ show_sprites(None)
 
 label ch20_scene_769:
 
     # [TITLE title("小悪魔のおしおき")]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1136, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    call overlay_screen("overlay", "Chapter Twenty: 'Punishment of the Little Devil'{#ch20_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_34
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+80, level=200]
     $ fade_fx("si_room_night", new_music="t6")
@@ -501,7 +487,7 @@ label ch20_scene_770:
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg", new_music="t3")
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9189]
     voice "ch20_s_048"

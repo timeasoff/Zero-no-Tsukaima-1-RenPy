@@ -4,27 +4,13 @@
 label ch24:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=21)
-    call overlay_screen("overlay", "Chapter Twenty-Four: 'Uniform's Appeal'{#ch24_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_21
-    pause(2)
     $ show_sprites(None)
 
 label ch24_1_scene_894:
 
     # [TITLE title("制服の魅力")]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1165, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    call overlay_screen("overlay", "Chapter Twenty-Four: 'Uniform's Appeal'{#ch24_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_21
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard", new_music="t6")
@@ -510,7 +496,7 @@ label ch24_1_scene_899:
     # [MOVIE movie(1)]
     # [BGM      bgm      play=+4]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg", new_music="t3")
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9216]
     voice "ch24_s_031"

@@ -4,27 +4,13 @@
 label ch14:
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=28)
-    call overlay_screen("overlay", "Chapter Fourteen: 'My Older Brother'{#ch14_title}", isUseBlur=False, text_mode="black") from _call_overlay_screen_28
-    pause(2)
     $ show_sprites(None)
 
 label ch14_1_scene_578:
 
     # [TITLE title("私のお兄ちゃん")]
     # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
-    # [TRANS trans("crossfade", 500)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1159, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+1145, level=200]
-    $ fade_fx("overlay")
-    # [TRANS trans("crossfade", 1000)]
-    # [BG       stage    image=+2, level=200]
-    $ fade_fx("white")
+    call overlay_screen("overlay", "Chapter Fourteen: 'My Older Brother'{#ch14_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_28
     # [TRANS trans("crossfade", 2000)]
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed", new_music="t4")
@@ -523,6 +509,8 @@ label ch14_1_scene_587:
     # → next scene 588
     jump ch14_1_scene_588
 
+default ch14_1_map588_seen = set()
+
 label ch14_1_scene_588:
 
     # [BG       stage    image=+40, level=200]
@@ -631,15 +619,18 @@ label ch14_1_scene_588:
 
     # 【移動】城前/表通り/裏通り/街道 → 589/590/591/592 → extra 1485/1486/1487/1488
     # (пустые стабы 589–592 из источника сохранены как узлы перехода)
-    menu:
-        "In front of the castle":
-            jump ch14_1_scene_589
-        "The main street":
-            jump ch14_1_scene_590
-        "The back alley":
-            jump ch14_1_scene_591
-        "The street{#ch14_1_c_588_4}":
-            jump ch14_1_scene_592
+    $ ch14_1_map588_seen = set()
+
+label ch14_1_map588:
+    if len(ch14_1_map588_seen) >= 4:
+        jump ch14_1_scene_593
+    $ show_sprites(None)
+    $ sprite_choice([
+        {"sprite": "k 1", "text": "In front of the castle", "target": "ch14_2_scene_1485", "jump": True},
+        {"sprite": "k 1", "text": "The main street", "target": "ch14_2_scene_1486", "jump": True},
+        {"sprite": "k 1", "text": "The back alley", "target": "ch14_2_scene_1487", "jump": True},
+        {"sprite": "k 1", "text": "The street{#ch14_1_c_588_4}", "target": "ch14_2_scene_1488", "jump": True},
+    ], music="t3", background="images/bg/town_square_night.webp", visited=ch14_1_map588_seen)
 
     stop sound
     # [BGM      bgm      stop=1000]

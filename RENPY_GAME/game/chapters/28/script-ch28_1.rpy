@@ -10,7 +10,7 @@ label ch28_2_scene_1008:
     # [BGM      bgm      play=+4]
 
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg", new_music="t3")
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9244]
     voice "ch28_s_070"

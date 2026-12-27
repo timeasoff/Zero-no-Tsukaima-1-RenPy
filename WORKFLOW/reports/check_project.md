@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (284)
+## WARNING (311)
 
 - W5 467 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
@@ -293,13 +293,41 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0018}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49087: …{#dupmerge_0019}
 - W2 29 ogg not referenced by any script
+- I1 ch0: 16 script strings > 15 source talk
 - I1 ch1: 1318 script strings > 1244 source talk
+- I1 ch2: 1468 script strings > 1382 source talk
+- I1 ch3: 1175 script strings > 1078 source talk
+- I1 ch4: 1143 script strings > 1072 source talk
+- I1 ch5: 1574 script strings > 1470 source talk
+- I1 ch6: 466 script strings > 431 source talk
+- I1 ch7: 358 script strings > 336 source talk
+- I1 ch8: 386 script strings > 378 source talk
+- I1 ch9: 121 script strings > 120 source talk
+- I1 ch10: 529 script strings > 492 source talk
+- I1 ch12: 466 script strings > 450 source talk
+- I1 ch13: 425 script strings > 396 source talk
+- I1 ch14: 470 script strings > 444 source talk
+- I1 ch15: 425 script strings > 407 source talk
+- I1 ch16: 143 script strings > 138 source talk
+- I1 ch17: 302 script strings > 282 source talk
+- I1 ch18: 618 script strings > 589 source talk
+- I1 ch19: 388 script strings > 378 source talk
+- I1 ch20: 163 script strings > 162 source talk
+- I1 ch21: 579 script strings > 541 source talk
+- I1 ch22: 540 script strings > 512 source talk
+- I1 ch23: 379 script strings > 354 source talk
+- I1 ch24: 137 script strings > 133 source talk
+- I1 ch25: 542 script strings > 507 source talk
+- I1 ch26: 637 script strings > 612 source talk
+- I1 ch27: 362 script strings > 346 source talk
+- I1 ch28: 213 script strings > 206 source talk
 
-## INFO (5)
+## INFO (6)
 
 - speakers defined: 40
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15809 ogg=15832 missing=0
+- I1 ch11: strings=440 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1572 rpy=259 strings(strict=17763) tl_old=japanese:18278,russian:18305
+- labels=1599 rpy=265 strings(strict=17768) tl_old=japanese:18283,russian:18310
 

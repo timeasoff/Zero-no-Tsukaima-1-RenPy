@@ -117,10 +117,14 @@ label ch2_4:
     window auto hide None
     stop sound
     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+    $ ch2_4_visited = set()
     jump ch2_4_map
     return
 
 label ch2_4_map:
+    if len(ch2_4_visited) >= 3:
+        jump ch2_4_leave
+    $ show_sprites(None)
     $ choices = []
     if "hallway" not in ch2_4_visited:
         $ choices.append({"char": "louise", "text": "Hallway", "target": "hallway_ch2_4"})
