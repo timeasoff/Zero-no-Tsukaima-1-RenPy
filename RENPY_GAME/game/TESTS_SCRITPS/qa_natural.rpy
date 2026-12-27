@@ -6,6 +6,11 @@ init 999 python:
         qa_visited = set()
         qa_log = open(os.environ["ZNT_TRACE"], "w", encoding="utf8", buffering=1)
         qa_names = "louise kirche tabitha siesta henrietta haruna".split()
+        def qa_position():
+            path, line = renpy.get_filename_line()
+            if "/game/chapters/" in path:
+                path = "game/chapters/" + path.rsplit("/game/chapters/", 1)[1]
+            return (path.removesuffix("c") if path.endswith(".rpyc") else path, line)
         def qa_values():
             return [get_sympathy(c) for c in qa_names]
         def qa_seen(name, abnormal):
@@ -50,7 +55,7 @@ init 999 python:
             checkpoint = qa_roundtrip.state
             options = ([str(i.caption) for i in sc.scope["items"]] if name == "choice"
                        else [o["target"] for o in sc.scope["choices"]])
-            snapshot = (renpy.get_filename_line(), name, options, list(qa_values()),
+            snapshot = (qa_position(), name, options, list(qa_values()),
                         zero_route, zero_tundele_count, renpy.call_stack_depth(),
                         sorted(ch5_4_seen), sorted(ch5_6_seen), zero_tundele,
                         list(zero_tun_event), list(zero_dele_event), zero_kiss,
@@ -58,12 +63,18 @@ init 999 python:
             if mode == "restart":
                 if checkpoint["count"] == 0:
                     import ast
-                    slot = "qa-" + qa_goal + "-route"
+                    slot = "qa-" + qa_goal + "-" + os.getenv("ZNT_LEGACY_SLOT", "route")
                     prefix = "SAVE " + slot + " "
                     with open(os.environ["ZNT_SAVED_TRACE"], encoding="utf8") as source:
                         expected = next(line[len(prefix):] for line in source if line.startswith(prefix))
                     print("RESTART", slot, snapshot, file=qa_log)
-                    assert snapshot == ast.literal_eval(expected)
+                    original = ast.literal_eval(expected)
+                    if os.getenv("ZNT_LEGACY_SLOT"):
+                        assert len(original) == len(snapshot) - 1
+                        assert snapshot[:-1] == original, (snapshot[:-1], original)
+                        assert type(zero_extra_rng) is type(renpy.random.Random()) and snapshot[-1] is not None
+                    else:
+                        assert snapshot == original
                     checkpoint["count"] = 1
                 return
             if checkpoint["phase"] == "resume":
@@ -98,7 +109,7 @@ init 999 python:
                     opts = list(sc.scope["items"])
                     texts = [i.caption for i in opts]
                     idx = 0
-                    file, line = renpy.get_filename_line()
+                    file, line = qa_position()
                     if file.endswith("attention.rpy"):
                         return
                     if qa_goal == "louise" and (file.split("/")[-1], line) in [
@@ -137,7 +148,8 @@ screen qa_sprite_frame():
     timer 0.7 action Return(True)
 
 screen qa_natural_buttons():
-    if renpy.get_screen("choice") or renpy.get_screen("sprite_choice_screen") or renpy.get_screen("portrait_choice_screen"):
+    # Old QA slots include this screen even when loaded without the route driver.
+    if os.getenv("ZNT_ROUTE") and os.getenv("ZNT_TRACE") and (renpy.get_screen("choice") or renpy.get_screen("sprite_choice_screen") or renpy.get_screen("portrait_choice_screen")):
         timer 0.02 repeat True action Function(qa_pick)
 
 testsuite qa_natural:
@@ -147,7 +159,7 @@ testsuite qa_natural:
             run Language(None)
             skip until screen "main_menu" timeout 30.0
             if eval (os.getenv("ZNT_SAVE_TEST") == "restart"):
-                run Function(renpy.load, "qa-" + qa_goal + "-route")
+                run Function(renpy.load, "qa-" + qa_goal + "-" + os.getenv("ZNT_LEGACY_SLOT", "route"))
             else:
                 click "New Game"
             skip fast until "Return to the main menu" timeout 180.0

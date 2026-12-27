@@ -327,6 +327,34 @@
         }
       ],
       "closed": "2026-12-27 10:56:56"
+    },
+    {
+      "id": "T20261227-110610-36b4",
+      "created": "2026-12-27 11:06:10",
+      "request": "P0 saves rollback settings unlocks",
+      "target": "",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "SDK regression with isolated slots",
+          "status": "done",
+          "created": "2026-12-27 11:06:18",
+          "started": "2026-12-27 11:06:18",
+          "finished": "2026-12-27 15:04:59",
+          "session": null,
+          "note": "12 legacy slots, 57 assertions and 3 display launches passed. Missing unlocks tracked separately.",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_routes/persistence.md"
+          ],
+          "manual": "SDK regression with isolated slots"
+        }
+      ],
+      "closed": "2026-12-27 15:04:59"
     }
   ]
 }
