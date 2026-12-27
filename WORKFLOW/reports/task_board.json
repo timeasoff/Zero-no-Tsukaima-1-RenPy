@@ -240,6 +240,34 @@
         }
       ],
       "closed": "2026-12-27 10:22:51"
+    },
+    {
+      "id": "T20261227-103037-bd31",
+      "created": "2026-12-27 10:30:37",
+      "request": "Verify SCENEDAT 1141 and 1150",
+      "target": "",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "Verify original frames and runtime",
+          "status": "done",
+          "created": "2026-12-27 10:30:45",
+          "started": null,
+          "finished": "2026-12-27 10:32:18",
+          "session": null,
+          "note": "",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_routes/maps_and_cards.md"
+          ],
+          "manual": "Verify original frames and runtime"
+        }
+      ],
+      "closed": "2026-12-27 10:32:19"
     }
   ]
 }

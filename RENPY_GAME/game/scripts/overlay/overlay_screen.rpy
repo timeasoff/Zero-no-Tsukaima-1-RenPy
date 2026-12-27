@@ -87,14 +87,16 @@ label overlay_screen(scene_name=None, title_text="", show_subtitle=False, text_m
             show expression _story_background("images/bg/ps2_1141.webp", fullscreen) as ps2_card with Dissolve(0.5)
             pause 1.2
             hide ps2_card with Dissolve(0.75)
-        elif title_text:
+        elif title_text or scene_name == "town_square_ruined":
+            if not title_text:
+                $ title_text = "Tristania"
             show screen chapter_title_overlay(title_text=title_text, show_subtitle=False, style_dict=current_style)
             with Dissolve(0.5)
             pause 1.2
             hide screen chapter_title_overlay
             with Dissolve(0.75)
         else:
-            # PS2 1141 is missing. Preserve its duration without inventing a caption.
+            # Keep the transition duration for unnamed locations.
             pause 2.45
         scene expression _story_background("bg " + scene_name, fullscreen) as bg with Dissolve(2.0)
         if scene_name == "town_square_ruined":
