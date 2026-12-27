@@ -90,6 +90,7 @@ label ch6_2:
 label ch6_2_s361:
     # Source scene 361
     $ fade_fx("town_square", new_music="t30")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1 happy"))
     voice "ch6.2_s_010"
     s "Don't let it get to you."
@@ -112,6 +113,7 @@ label ch6_2_s361:
 label ch6_2_s362:
     # Source scene 362
     $ fade_fx("town_square", new_music="t30")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1 happy"))
     voice "ch6.2_s_014"
     s "What matters is what you do from here on."
@@ -141,6 +143,7 @@ label ch6_2_s362:
 label ch6_2_s363:
     # Source scene 363
     $ fade_fx("town_square", new_music="t30")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1 happy"))
     voice "ch6.2_s_018"
     s "There are all kinds of people in the world."
@@ -169,6 +172,7 @@ label ch6_2_s363:
 label ch6_2_s364:
     # Source scene 364
     $ fade_fx("town_square", new_music="t30")
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6.2_h_020"
     h "In any case, I still have a long way to go as queen, don't I…?"
@@ -252,6 +256,7 @@ label ch6_2_s365:
 label ch6_2_s366:
     # Source scene 366
     # PS2 event 260 remains above stage 44 through the choice and join.
+    $ ps2_ambience("audio/sfx/sfx_0043.ogg")
     voice "ch6.2_s_035"
     s "It is a world without kings."
     voice "ch6.2_h_032"
@@ -265,6 +270,7 @@ label ch6_2_s366:
 label ch6_2_s367:
     # Source scene 367
     # PS2 event 260 remains above stage 44 through the choice and join.
+    $ ps2_ambience("audio/sfx/sfx_0043.ogg")
     voice "ch6.2_s_037"
     s "It is a world without magic."
     voice "ch6.2_h_034"
@@ -278,6 +284,7 @@ label ch6_2_s367:
 label ch6_2_s368:
     # Source scene 368
     # PS2 event 260 remains above stage 44 through the choice and join.
+    $ ps2_ambience("audio/sfx/sfx_0043.ogg")
     voice "ch6.2_s_039"
     s "A world without night, so to speak."
     voice "ch6.2_h_036"
@@ -299,6 +306,7 @@ label ch6_2_s368:
 label ch6_2_s369:
     # Source scene 369
     # PS2 event 260 remains above stage 44 through the choice and join.
+    $ ps2_ambience("audio/sfx/sfx_0043.ogg")
     voice "ch6.2_h_040"
     h "Who rules your world?"
     voice "ch6.2_s_043"
@@ -457,6 +465,7 @@ label ch6_2_s374:
     voice "ch6.2_l_012"
     l "What would you have done if something had happened to the princess? You stupid mutt!"
     $ show_sprites(("s 1 angry",))
+    play sound sfx_0095
     voice "ch6.2_s_064"
     s "Aaaaaaagh!"
     # 【デート】アンリエッタ → 1164 (unconditional; the postdate-skip +375 belongs to

@@ -233,7 +233,7 @@ label ch11_5_s1183:
     voice "ch11d_ha_035"
     ha "Take care, Hiragan-kun… Bye-bye.{#ch11d_ha_035}"
     # [SE se1 stop=1] [BGM stop]
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [COFFEE] → $ pause(1.0)
     pause 1.0

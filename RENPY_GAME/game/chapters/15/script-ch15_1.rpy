@@ -488,7 +488,7 @@ label ch15_1_scene_623:
     voice "ch15_s_027"
     s "O-Okay!{#ch15_s_027}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -788,7 +788,7 @@ label ch15_1_scene_628:
     voice "ch15_ak_022"
     ak "Ahahaha, bye bye~~!{#ch15_ak_022}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay21    hide]

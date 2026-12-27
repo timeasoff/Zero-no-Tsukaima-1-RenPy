@@ -225,7 +225,7 @@ label ch25_4_scene_1517:
     voice "ch25_s_181"
     s "Why are you turning red?{#ch25_s_181}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -699,7 +699,7 @@ label ch25_4_scene_1527:
     voice "ch25_t_119"
     t "Mm."
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -920,7 +920,7 @@ label ch25_4_scene_1532:
     voice "ch25_s_234"
     s "O-Of course it is. Ha ha, ha ha…{#ch25_s_234}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

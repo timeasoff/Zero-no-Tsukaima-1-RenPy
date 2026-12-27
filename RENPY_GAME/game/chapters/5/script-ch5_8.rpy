@@ -72,6 +72,7 @@ label ch5_8_kirche_play:
     s "My love for you was worth the price. If only… just once…{#ch5_8_v8799}"
     voice "ch5.8_s_013"
     s "I wanted to know what you truly felt.{#ch5_8_v8800}"
+    play sound sfx_0064
     voice "ch5.8_s_014"
     s "The enemy soldiers have reached the tower… There is no time left.{#ch5_8_v8801}"
     voice "ch5.8_k_007"
@@ -204,6 +205,7 @@ label ch5_8_tabitha_play:
     s "My love for you was worth the price. If only… just once…{#ch5_8_v8821}"
     voice "ch5.8_s_035"
     s "I wanted to know what you truly felt.{#ch5_8_v8822}"
+    play sound sfx_0064
     voice "ch5.8_s_036"
     s "The enemy soldiers have reached the tower… There is no time left.{#ch5_8_v8823}"
     voice "ch5.8_t_008"

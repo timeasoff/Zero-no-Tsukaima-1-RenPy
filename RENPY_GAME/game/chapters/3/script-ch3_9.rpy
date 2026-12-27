@@ -191,7 +191,7 @@ label ch3_9_si_1068:
     voice "ch3.9_si_016"
     si "Then I'll knit my heart out!"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay2/lay5 hide — не
     # показаны (всё действие на CG)][EVENT_CG hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0
@@ -368,7 +368,7 @@ label ch3_9_t_1073:
     voice "ch3.9_s_037"
     s "Got it. Thanks."
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide — не
     # показан][LAYER lay0 hide — защитный сброс PS2 (Табита только в CG)]
     # [EVENT_CG hide][COFFEE → pause(1.0)]
@@ -574,7 +574,7 @@ label ch3_9_k_1078:
     voice "ch3.9_s_050"
     s "Hah-hah-hah-hah…"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5/lay6 hide][BG
     # hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0
@@ -710,7 +710,7 @@ label ch3_9_ha_1083:
     voice "ch3.9_s_065"
     s "…Yeah. That's right.{#ch3.9_s_065}"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay7/lay5 hide — не
     # показаны (действие на CG)][EVENT_CG hide][COFFEE → pause(1.0)]
     stop music fadeout 1.0

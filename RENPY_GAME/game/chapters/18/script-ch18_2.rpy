@@ -283,7 +283,7 @@ label ch18_2_scene_706:
     voice "ch18_k_015"
     k "…{#ch18_k_015}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -592,7 +592,7 @@ label ch18_2_scene_707:
     voice "ch18_w_024"
     w "Then take all the time you need.{#ch18_w_024}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -1167,7 +1167,7 @@ label ch18_2_scene_712:
     voice "ch18_s_160"
     s "Reconquista soldiers, huh…{#ch18_s_160}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

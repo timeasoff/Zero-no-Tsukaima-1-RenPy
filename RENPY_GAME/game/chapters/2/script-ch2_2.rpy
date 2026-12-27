@@ -152,8 +152,8 @@ label l_room_ch2_2:
     # ==== SCENE 82 ====
     $ fade_fx("hallway", new_music="t10", sprites=("s 1",))
 
-    play sound knock_door
-    pause(1)
+    play sound sfx_0082
+    $ ps2_wait_se0()
     voice "ch2.2_s_011"
     s "Haruna? It's me, Saito…"
     voice "ch2.2_ha_001"
@@ -246,12 +246,12 @@ label l_room_ch2_2:
     ha "Hmm, is that so?"
 
     # дверь: Сиеста стучит, затем открывает (звук) — до показа её спрайта
-    play sound knock_door
-    pause(1.0)
+    play sound sfx_0082
+    $ ps2_wait_se0()
     voice "ch2.2_si_001"
     si "Excuse me."
 
-    play sound open_door
+    play sound sfx_0057
 
     $ fade_fx("louise_room", new_music="t29", sprites=("si 1 angry",), restart_music=True)
     voice "ch2.2_si_002"
@@ -468,7 +468,7 @@ label back_class_ch2_2:
             voice "ch2.2_l_015"
             l "You… you flirt!"
 
-            $ hit_fx(sprites=("l 3 angry", "s 3 sad"))
+            $ hit_fx(sound="sfx_0062", sprites=("l 3 angry", "s 3 sad"))
             voice "ch2.2_s_051"
             s "Gwoooh! My head is splitting!"
             voice "ch2.2_l_016"

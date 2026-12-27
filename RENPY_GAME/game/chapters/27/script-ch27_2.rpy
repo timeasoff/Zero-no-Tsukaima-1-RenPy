@@ -50,7 +50,7 @@ label ch27_2_scene_985:
     # サイト：（別な魔法って、一体どんな魔法だよ……）
     th "What kind of 'different spell' could that be…?{#ch27_s_065}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -703,7 +703,7 @@ label ch27_2_scene_991:
     voice "ch27_s_113"
     s "O-Oh… Ha ha ha…{#ch27_s_113}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -731,7 +731,7 @@ label ch27_2_scene_992:
     voice "ch27_s_114"
     s "Then that's fine… But don't overdo it, okay?{#ch27_s_114}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -882,7 +882,7 @@ label ch27_2_scene_993:
     voice "ch27_s_124"
     s "Derf—draw!{#ch27_s_124}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

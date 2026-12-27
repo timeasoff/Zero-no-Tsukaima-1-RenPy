@@ -485,7 +485,7 @@ label ch24_1_scene_898:
     # サイト：（シエスタ自作のセーラー服に期待を膨らませ
     th "Even as I looked forward to Siesta's handmade sailor uniform, I felt a little uneasy.{#ch24_s_030}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -1034,7 +1034,7 @@ label ch24_1_scene_902:
     # サイト：（ブルドンネ街の昼下がりに、
     th "On a summer afternoon in Buldone, my screams, Louise's shouts and Siesta's prayers echoed up to the sky.{#ch24_s_063}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]

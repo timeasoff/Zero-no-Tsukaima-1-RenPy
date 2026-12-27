@@ -831,7 +831,7 @@ label ch28_1_scene_1007:
     # サイト：（国中に一大ケーキブームを
     th "…and spark a cake craze across the country. But that's another story.{#ch28_s_069}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

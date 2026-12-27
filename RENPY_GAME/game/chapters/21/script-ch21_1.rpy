@@ -740,7 +740,7 @@ label ch21_1_scene_775:
     # サイト：（こうしてシエスタは、ルイズの給仕を
     th "And so, Siesta began serving Louise.{#ch21_s_038}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]

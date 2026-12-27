@@ -259,7 +259,7 @@ label ch11_1_scene_471:
     #  【移動】廊下 → 1876; 教室 → 1881; 中庭 → 1886; 食堂 → 1890
     #  ( sprite_choice вызывает лейбл через renpy.call; лейблы extra заканчиваются return )
     window auto hide None
-    stop sound
+    stop se1
     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     $ ch11_map_seen = set()
 

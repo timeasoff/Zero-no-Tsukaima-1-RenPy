@@ -486,7 +486,7 @@ label ch22_2_scene_817:
     # サイト：（後は、料理の完成をゆっくりと
     th "All that's left is to wait patiently for the food to be done… Gaku gaku buru buru…{#ch22_s_072}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]
@@ -656,7 +656,7 @@ label ch22_2_scene_818:
     # サイト：（さて、いよいよか……）
     th "Well, here we go…{#ch22_s_079}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -983,7 +983,7 @@ label ch22_2_scene_823:
     voice "ch22_s_094"
     s "Th-That's not cooking at all.{#ch22_s_094}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

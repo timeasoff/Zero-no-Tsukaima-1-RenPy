@@ -313,6 +313,7 @@ label date_tabitha_ch2_7:
 label ch2_7_tabitha_1045:
     # ==== SCENE 1045 ====
     $ fade_fx("cafe_entrance", sprites=("t 1 sad", "s 3"))
+    $ ps2_ambience(audio.sfx_0037)
     voice "ch2.7_s_048"
     s "Days like this happen."
     th "…{#ch2.7_th1045a}"
@@ -342,6 +343,7 @@ label ch2_7_tabitha_1045:
 label ch2_7_tabitha_1046:
     # ==== SCENE 1046 ====
     $ fade_fx("cafe_entrance", sprites=("t 1 sad", "s 3 happy"))
+    $ ps2_ambience(audio.sfx_0037)
     voice "ch2.7_s_054"
     s "I'll buy you something."
     $ show_sprites(("t 1", "s 3 happy"))

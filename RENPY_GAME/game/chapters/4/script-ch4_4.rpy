@@ -75,7 +75,7 @@ label ch4_4:
 
     th "We had made it to Tristania, safe and sound."
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 ×2 — SE не портируются][BGM stop=1000]
     # [lay1 hide][lay7 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
@@ -192,6 +192,7 @@ label ch4_4_248:
 
 label ch4_4_249:
     # ==== SCENE 249 ==== (начало ветки = конец 247: [lay1 +302][lay7 +968])
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("l 1", "ha 2 sad"))
 
     voice "ch4.4_s_004"
@@ -246,6 +247,7 @@ label ch4_4_249:
 
 label ch4_4_250:
     # ==== SCENE 250 ==== (начало ветки = конец 247: [lay1 +302][lay7 +968])
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("s 2", "ha 2 sad"))
 
     voice "ch4.4_s_006"
@@ -329,7 +331,7 @@ label ch4_4_251:
 
     th "Now then—what should I do?"
 
-    stop sound
+    stop se1
     # [SE se1 stop; BGM stop=1000][lay5 hide][BG hide]
     stop music fadeout 1.0
     # 【移動】表通り ×4 → сцены 1367 / 1372 / 1377 / 1382
@@ -666,7 +668,7 @@ label ch4_4_haruna_1371:
     voice "ch4.4_s_026"
     s "Hah hah hah hah…"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][lay7 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_4_visited.add("store")
@@ -894,7 +896,7 @@ label ch4_4_louise_1376:
     voice "ch4.4_d_006"
     d "Oh no, no—it was nothing at all."
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000]
     # [lay5 hide][lay19 hide][lay1 hide][BG hide]
     stop music fadeout 1.0
@@ -1125,7 +1127,7 @@ label ch4_4_siesta_1381:
     voice "ch4.4_s_045"
     s "Yes.{#ch4.4_x9871}"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000]
     # [lay2 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
@@ -1146,7 +1148,7 @@ label date_street_ch4_4:
 
     th "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_4_visited.add("street")

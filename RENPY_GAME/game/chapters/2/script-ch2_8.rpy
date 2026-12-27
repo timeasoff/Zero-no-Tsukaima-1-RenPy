@@ -10,6 +10,7 @@
 label ch2_8_tabitha_1047:
     # ==== SCENE 1047 ====
     $ fade_fx("cafe_entrance", sprites=("t 1 sad", "s 1"))
+    $ ps2_ambience(audio.sfx_0037)
     voice "ch2.8_s_001"
     s "Come on, let's look around some other places too."
     voice "ch2.8_t_001"
@@ -69,7 +70,7 @@ label ch2_8_tabitha_1048:
 label date_kirche_ch2_8:
     # ==== SCENE 1049 ====
     $ fade_fx("hallway", new_music="t7", sprites=("s 1",), side="left")
-    play sound knock_door
+    play sound sfx_0082
     voice "ch2.8_s_012"
     s "Kirche, you in?"
     call open_door("left", "room") from _call_open_door_10

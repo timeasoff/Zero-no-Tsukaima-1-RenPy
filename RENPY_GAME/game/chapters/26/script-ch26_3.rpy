@@ -130,7 +130,7 @@ label ch26_3_scene_955:
     voice "ch26_k_029"
     k "Looks bad. Everyone, get outside!{#ch26_k_029}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -549,7 +549,7 @@ label ch26_3_scene_960:
     voice "ch26_ak_008"
     ak "Well, has the chat finished? Then, I'm coming!{#ch26_ak_008}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay21    hide]

@@ -149,7 +149,7 @@ label ch12_1_scene_511:
     voice "ch12_l_009"
     l "Come on, what are you dawdling for! Go already.{#ch12_l_009}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -194,7 +194,7 @@ label ch12_1_scene_512:
     voice "ch12_l_012"
     l "Don't tell me what to do! You be careful!{#ch12_l_012}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -235,7 +235,7 @@ label ch12_1_scene_513:
     voice "ch12_l_014"
     l "Good. Now get going!{#ch12_l_014}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -252,7 +252,7 @@ label ch12_1_scene_514:
 
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed", new_music="t27")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -314,7 +314,7 @@ label ch12_1_scene_515:
     voice "ch12_s_017"
     s "Get out of my wayyy!{#ch12_s_017}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -713,7 +713,7 @@ label ch12_1_scene_517:
     voice "ch12_l_032"
     l "…{#ch12_l_032}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]

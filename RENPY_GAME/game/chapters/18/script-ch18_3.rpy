@@ -166,7 +166,7 @@ label ch18_3_scene_717:
     voice "ch18_s_170"
     s "O-Okay…{#ch18_s_170}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -313,7 +313,7 @@ label ch18_3_scene_722:
     voice "ch18_d_025"
     d "Well, here we go.{#ch18_d_025}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

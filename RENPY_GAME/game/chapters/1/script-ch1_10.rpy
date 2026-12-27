@@ -1,10 +1,14 @@
 # утро. с кем его провести
 label ch1_10:
-    $ fade_fx("sky", new_music="t4", type="cg")
+    $ fade_fx("sky", new_music="t18", music_fadein=0.0, type="cg")
+    play sound sfx_0069
     
     th "Ahhh… Hmm, what a nice morning."
     th "Louise has finished her morning routine and headed out somewhere too… Hmm, it's a truly pleasant morning."
     th "Well then… what should I do next?"
+    stop se1
+    stop music fadeout 1.0
+    pause 1.0
 
     # Дэре/тундэре-событие вместо даты — как date() в SCENE_0003.txt:2551-2585:
     # zero_tundele >= 211 → getDeleScene() (chapter_91, дэре), < 40 → getTunScene()
@@ -183,7 +187,10 @@ label date_louise_1:
     voice "ch1.10_s_011"
     s "Ah… yeah."
 
-    call open_door("right", "hallway") from _call_open_door
+    play sound sfx_0057
+    $ ps2_wait_se0()
+    call open_door("right", "hallway", scripted_audio=True) from _call_open_door
+    play sound sfx_0056
     $ show_sprites(("s 1 sad"))
 
     th "Did I say something wrong…?"  
@@ -374,7 +381,7 @@ label date_tabitha_1:
 
     th "Wait, the conversation's already over, and she's reading a book!"
 
-    play sound read
+    play sound sfx_0072
     t "…"
 
     voice "ch1.10_s_042"
@@ -424,18 +431,18 @@ label date_tabitha_1:
             t "…Yes."
 
             $ dissolve_fx("t_library_read", type="cg")
-            play sound read
+            play sound sfx_0072
             t "…"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             th "Hmm. I don't really get it, but she reads at a pretty fast pace."
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             voice "ch1.10_s_049"
@@ -447,12 +454,12 @@ label date_tabitha_1:
             voice "ch1.10_s_050"
             s "I see."
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             th "Somehow, I feel like just watching Tabitha read like this isn't such a bad idea."
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
         "Let me hold you.":
@@ -479,17 +486,17 @@ label date_tabitha_1:
             voice "ch1.10_s_062"
             s "How's this?"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             s "…"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             s "…"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             s "…"
@@ -508,7 +515,7 @@ label date_tabitha_1:
 
             $ fade_fx("t_library_read", type="cg")
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
         "Let me massage your shoulders.":
@@ -529,24 +536,24 @@ label date_tabitha_1:
 
             th "Rub, rub, rub…"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             voice "ch1.10_s_054"
             s "Whoa, you've got quite a lot of tension in your shoulders! Is your posture usually not very good?"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             th "Rub, rub, rub, rub…"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             voice "ch1.10_s_055"
             s "Hmm, maybe around here…"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             th "Rub, rub, rub, rub, rub…"
@@ -566,18 +573,18 @@ label date_tabitha_1:
             th "Rub, rub, rub, rub, rub, rub…"
 
             $ dissolve_fx("t_massage_3", type="cg")
-            play sound read
+            play sound sfx_0072
             t "…"
 
             voice "ch1.10_s_058"
             s "Like this?"
 
-            play sound read
+            play sound sfx_0072
             t "…"
 
             $ fade_fx("t_library_read", type="cg")
 
-    play sound read
+    play sound sfx_0072
     t "…"
     th "In the end, all I did was watch Tabitha read her book. Well, I guess some days are like this."
     return
@@ -890,7 +897,7 @@ label date_haruna_1:
             ha "You know, I was looking at the sky."
 
             $ show_sprites(("ha 1", "s 1 sad"))
-            voice "ch1.10_s_101-2"
+            voice "ch1.10_s_101"
             s "The sky?"
 
         "You were looking at the night sky.":
@@ -924,7 +931,7 @@ label date_haruna_1:
             ha "You know, I was looking at the sky."
 
             $ show_sprites(("ha 4 sad", "s 1 sad"))
-            voice "ch1.10_s_101"
+            voice "ch1.10_s_101-2"
             s "The sky?"
 
             $ show_sprites(("ha 4", "s 1 sad"))

@@ -422,7 +422,7 @@ label ch7:
     h "……"
     # JA[815]: ……。
     # [MSGOFF     msgoff()] — не портируется
-    stop sound
+    stop se1
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay8 hide]
@@ -833,7 +833,7 @@ label ch7:
     s "Right! Then we wait for nightfall and storm the theater!{#ch7_s_026}"
     # JA[13506]: よし！ / それじゃ、夜を待って演劇場に乗り込むぞ！
     # [MSGOFF     msgoff()] — не портируется
-    stop sound
+    stop se1
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]

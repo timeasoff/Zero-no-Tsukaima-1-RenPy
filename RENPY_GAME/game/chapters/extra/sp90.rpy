@@ -1604,7 +1604,7 @@ label sp90_scene_1560:
 
     # [EVENT_CG event    image=+162, level=80]
     $ dissolve_fx("l_stepon_s_2", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1987,7 +1987,7 @@ label sp90_scene_1568:
 
     # [EVENT_CG event    image=+162, level=80]
     $ dissolve_fx("l_stepon_s_2", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2387,7 +2387,7 @@ label sp90_scene_1576:
 
     # [EVENT_CG event    image=+162, level=80]
     $ dissolve_fx("l_stepon_s_2", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -2742,7 +2742,7 @@ label sp90_scene_1584:
     voice "sp90_s1584_019"
     s "Have mercy… please…{#sp90_s1584_019}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -3079,7 +3079,7 @@ label sp90_scene_1592:
 
     # [EVENT_CG event    image=+166, level=80]
     $ dissolve_fx("s_dog_2", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -3484,7 +3484,7 @@ label sp90_scene_1600:
     voice "sp90_s1600_061"
     l "I-I really was just taking the stupid dog for a walk, you know!{#sp90_s1600_061}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -4123,7 +4123,7 @@ label sp90_scene_1616:
     voice "sp90_s1616_016"
     s "…I-Is that all you have to say?{#sp90_s1616_016}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -4492,7 +4492,7 @@ label sp90_scene_1624:
     voice "sp90_s1624_037"
     s "…Yeah. Maybe.{#sp90_s1624_037}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]
@@ -4752,7 +4752,7 @@ label sp90_scene_1632:
     voice "sp90_s1632_020"
     l "Really… Honestly!{#sp90_s1632_020}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]
@@ -5094,7 +5094,7 @@ label sp90_scene_1640:
 
     # [EVENT_CG event    image=+172, level=80]
     $ dissolve_fx("l_door_3", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5384,7 +5384,7 @@ label sp90_scene_1648:
     voice "sp90_s1648_016"
     l "H-Hmph! Then it's fine! Just remember I'm the only master you have!{#sp90_s1648_016}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5881,7 +5881,7 @@ label sp90_scene_1661:
     voice "sp90_s1661_006"
     s "T-That's not true! Master~!!{#sp90_s1661_006}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5929,7 +5929,7 @@ label sp90_scene_1662:
     voice "sp90_s1662_010"
     l "Haa~~, no, no… Okay, once more!{#sp90_s1662_010}"
 
-    stop sound
+    stop se1
     # （ち、ちくしょうぉぉ～～っ！）[SE       se1      stop=1][BGM      bgm 
     th "D-Damn iiit~~!!{#sp90_s1662_011}"
     # → next scene 1664
@@ -5965,7 +5965,7 @@ label sp90_scene_1663:
     voice "sp90_s1663_007"
     l "What a thing to say! You stupid dog! Pervert!{#sp90_s1663_007}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -5978,7 +5978,7 @@ label sp90_scene_1663:
 
 label sp90_scene_1664:
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    hide]
@@ -6387,7 +6387,7 @@ label sp90_scene_1672:
     # [BG       stage    hide]
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    hide]
@@ -6712,7 +6712,7 @@ label sp90_scene_1680:
 
     # [EVENT_CG event    image=+178, level=80]
     $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -7024,7 +7024,7 @@ label sp90_scene_1688:
 
     # [EVENT_CG event    image=+178, level=80]
     $ dissolve_fx("l_whip_3", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -7414,7 +7414,7 @@ label sp90_scene_1696:
 
     # [EVENT_CG event    image=+177, level=80]
     $ dissolve_fx("l_whip_2", type="cg", new_music="t29")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

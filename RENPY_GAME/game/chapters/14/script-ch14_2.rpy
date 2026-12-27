@@ -48,7 +48,7 @@ label ch14_2_scene_1485:
     voice "ch14_s_063"
     s "Y-Yes, I guess…{#ch14_s_063}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -115,7 +115,7 @@ label ch14_2_scene_1486:
     s "Phew…{#ch14_s_067}"
 
     stop se1
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -172,7 +172,7 @@ label ch14_2_scene_1487:
     voice "ch14_k_062"
     k "Yeah…{#ch14_k_062}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -269,7 +269,7 @@ label ch14_2_scene_1488:
     voice "ch14_k_070"
     k "Come on, darling. Let's try the next place. Next!{#ch14_k_070}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

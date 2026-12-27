@@ -112,7 +112,7 @@ label ch7_2:
     s "They're coming! Both of you, watch out!{#ch7.2_s_003}"
     # JA[13516]: 来るぞ！ / ２人とも気をつけろ！
     # [MSGOFF     msgoff()] — не портируется
-    stop sound
+    stop se1
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]
@@ -418,7 +418,7 @@ label ch7_2:
     l "Let's go and see!{#ch7.2_l_011}"
     # JA[7388]: 行ってみましょう！
     # [MSGOFF     msgoff()] — не портируется
-    stop sound
+    stop se1
     # [BGM stop] — стоп музыки
 
     # [lay4 hide]
@@ -785,7 +785,7 @@ label ch7_2:
     l "We'll sweep them aside in short order. All right?{#ch7.2_l_016}"
     # JA[7393]: さっさと蹴散らすわよ、いいわね！
     # [MSGOFF     msgoff()] — не портируется
-    stop sound
+    stop se1
     # [BGM stop] — стоп музыки
 
     # [lay20 hide]

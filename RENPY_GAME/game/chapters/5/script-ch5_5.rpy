@@ -164,7 +164,7 @@ label ch5_5:
     voice "ch5.5_s_002"
     s "What's that supposed to mean?{#ch5_5_v11677}"
     # JA[11677]: なんだそりゃ。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay19 hide]
     $ show_sprites(("s 1 sad"))
@@ -657,7 +657,7 @@ label ch5_5:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     th "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}"
     # JA: （そして、公演の準備と稽古にあけくれる / 　日々は瞬く間に過ぎていった）
-    stop sound
+    stop se1
 
     # [lay5 hide]
     # [BG hide]
@@ -888,7 +888,7 @@ label ch5_5:
     voice "ch5.5_k_020"
     k "Honestly, my darling."
     # JA[3291]: もう、ダーリンったら。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(("k 2 happy"))

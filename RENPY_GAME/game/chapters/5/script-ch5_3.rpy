@@ -377,7 +377,7 @@ label ch5_3:
     voice "ch5.3_l_011"
     l "Good, everyone. We start working hard from tomorrow!"
     # JA[6220]: いい、みんな。 / 明日から頑張るんだからね！
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay1 hide]
     $ show_sprites(("ha 2"))
@@ -630,7 +630,7 @@ label ch5_3:
             # JA[11665]: は、はあ……。
             th "Truly, is everything all right?{#ch5_3_th_015}"
             # JA: （ほ、本当に大丈夫なのか？）
-            stop sound
+            stop se1
 
             # [lay20 hide]
             # [lay8 hide]
@@ -660,7 +660,7 @@ label ch5_3:
             $ tndl(-30)
             th "As I thought, she really is a friend of Louise, at least…{#ch5_3_th_016}"
             # JA: （やっぱり、この人はルイズの友達なだけは / 　あるよ……）
-            stop sound
+            stop se1
 
             # [lay20 hide]
             # [lay8 hide]
@@ -693,7 +693,7 @@ label ch5_3:
             # JA[11669]: は、はいっ！
             th "Truly, is everything all right?{#ch5_3_th_017}"
             # JA: （ほ、本当に大丈夫なのかよ？）
-            stop sound
+            stop se1
 
             # [lay20 hide]
             # [lay8 hide]
@@ -971,7 +971,7 @@ label ch5_3_sc310:
     # JA: （はぁ……困ったなぁ。 / 　今日の練習はなんとか終わったけど、 / 　キュルケが限界とは……）
     th "Now, what should I do?{#ch5_3_th_023}"
     # JA: （さて、どうしようかな？）
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)
@@ -999,7 +999,7 @@ label ch5_3_sc309:
     # [EVENT_CG +256 → h_w]
     $ fade_fx("h_w", type="cg", new_music="t29")
     pause(2.0)
-    stop sound
+    stop se1
 
     # [lay1 hide]
     # [lay20 hide]

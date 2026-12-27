@@ -503,7 +503,7 @@ label ch1_6:
     $ flash_fx("white", duration=1)
     pause(0.5)
     # Взрыв
-    play sound blow_2
+    play sound sfx_0095
     pause(1)
 
     voice "ch1.6_s_029"

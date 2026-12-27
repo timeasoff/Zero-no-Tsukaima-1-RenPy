@@ -352,7 +352,7 @@ label classroom_ch2_4:
 label l_room_ch2_4:
     # ==== SCENE 1276 ====
     $ fade_fx("ha_sick_3", new_music="t10", type="cg")
-    play sound open_door
+    play sound sfx_0057
 
     voice "ch2.5_ha_001"
     ha "Kyaa!?"
@@ -489,7 +489,7 @@ label l_room_ch2_4:
     voice "ch2.5_s_113"
     s "Yeah."
 
-    play sound open_door
+    play sound sfx_0057
 
     $ ch2_4_visited.add("l_room")
     return

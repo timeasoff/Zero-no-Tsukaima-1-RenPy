@@ -371,7 +371,7 @@ label ch26_5_scene_1223:
     voice "ch26_s_230"
     s "Ha ha ha… 'Try' won't do, you know…{#ch26_s_230}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

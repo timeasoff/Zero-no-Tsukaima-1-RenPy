@@ -228,6 +228,7 @@ label ch10_1453:
 
     # ==== SCENE 1454 (кабинет директора) ====
 label ch10_1454:
+    play sound sfx_0055
     $ fade_fx("osman_cabinet", new_music="t31")
     # サイト：失礼しまーす。  [voice 10184]
     $ show_sprites(("s 1",))
@@ -474,6 +475,7 @@ label ch10_1459:
     # ==== SCENE 1460 ====
 label ch10_1460:
     $ fade_fx("kitchen", new_music="t29")
+    $ ps2_ambience(audio.sfx_0044)
     # サイト：シエスタ、なにか問題があるの？  [voice 10196]
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch10_s_144"
@@ -513,6 +515,7 @@ label ch10_1460:
     # ==== SCENE 1461 ====
 label ch10_1461:
     $ fade_fx("kitchen", new_music="t29")
+    $ ps2_ambience(audio.sfx_0044)
     # サイト：そんなにダメといわなくても……。  [voice 10198]
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch10_s_146"
@@ -537,6 +540,7 @@ label ch10_1461:
     # ==== SCENE 1462 ====
 label ch10_1462:
     $ fade_fx("kitchen", new_music="t29")
+    $ ps2_ambience(audio.sfx_0044)
     # サイト：別にいいんじゃないの？  [voice 10199]
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch10_s_148"
@@ -573,6 +577,7 @@ label ch10_1462:
     # ==== SCENE 1463 (конвергенция; move() → возврат к карте) ====
 label ch10_1463:
     $ fade_fx("kitchen", new_music="t29")
+    $ ps2_ambience(audio.sfx_0044)
     # ハルナ：し、仕方ないじゃないですか。 / こんなカマドなんか、初めて見るんだもの。 / 木を燃やしたりするのも……。  [voice 1984]
     $ show_sprites(("si 4 sad", "ha 1 angry"))
     voice "ch10_h_124"

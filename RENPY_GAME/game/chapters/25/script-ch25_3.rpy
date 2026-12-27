@@ -502,7 +502,7 @@ label ch25_3_scene_933:
     # サイト：（きっとタバサも、相当悩んじゃってるん
     th "Tabitha must be worrying a lot, too… I want to help somehow…{#ch25_s_136}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -807,7 +807,7 @@ label ch25_3_scene_1218:
     voice "ch25_t_077"
     t "Mm."
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

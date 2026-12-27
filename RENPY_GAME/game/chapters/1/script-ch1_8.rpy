@@ -152,14 +152,14 @@ label library_ch1_8:
 
     $ dissolve_fx("t_library_read", type="cg")
     pause(0.5)
-    play sound read
+    play sound sfx_0072
     t "…"
     th "She's gotten absorbed in her book again."
 
     voice "ch1.8_s_008"
     s "Tabitha? Tabitha-san, hellooo?"
 
-    play sound read
+    play sound sfx_0072
     pause(0.5)
     t "…"
     th "Hmm. To be this unresponsive… I have to applaud her."
@@ -302,7 +302,7 @@ label k_room_ch1_8:
     $ fade_fx("hallway_down", new_music="t7")
     $ show_sprites('s 1', anim="slide_right") 
 
-    play sound knock_door
+    play sound sfx_0082
     pause(1)
     
     voice "ch1.8_s_023"
@@ -482,7 +482,11 @@ label k_room_ch1_8:
     voice "ch1.8_k_014"
     k "Oh, Darling, you're so adorable when you're this innocent <3. Do come back again."
 
-    call open_door("left") from _call_open_door_4
+    play sound sfx_0057
+    $ ps2_wait_se0()
+    call open_door("left", scripted_audio=True) from _call_open_door_4
+    pause 1.0
+    play sound sfx_0058
 
     $ fade_fx("hallway_down")
     $ show_sprites(("s 1 angry"), anim="slide_left") 
@@ -676,7 +680,7 @@ label l_room_ch1_8:
             l "Words are useless!!"
 
 
-            $ scene_fx("blow flash", sound="blow_2", duration=(0.5, 4), sprites=("l 1", "s 1 sad"), stop_music=True, music_fadeout=4.0)
+            $ scene_fx("blow flash", sound="sfx_0095", duration=(0.5, 4), sprites=("l 1", "s 1 sad"), stop_music=True, music_fadeout=4.0)
             pause(1)
 
         "Nothing special.":
@@ -749,7 +753,7 @@ label l_room_ch1_8:
 
 
 label hallway_ch1_8:
-    $ fade_fx("hallway_down", new_music="t18")
+    $ fade_fx("hallway_down", new_music="t28", music_fadein=0.0)
     
     $ show_sprites(("s 1"))
     voice "ch1.8_s_073"
@@ -759,4 +763,6 @@ label hallway_ch1_8:
     s "…"
     th "Then again, I don't really have any business here. I suppose I should just head back."    
 
+    stop se1
+    stop music fadeout 1.0
     return

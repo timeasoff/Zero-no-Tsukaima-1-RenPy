@@ -308,7 +308,7 @@ label ch13_3_scene_572:
     voice "ch13_s_116"
     s "Yeah, yeah.{#ch13_s_116}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -597,7 +597,7 @@ label ch13_3_scene_577:
     voice "ch13_k_124"
     k "In this town… I can sense fire.{#ch13_k_124}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

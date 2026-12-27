@@ -420,7 +420,7 @@ label ch7_3:
     th "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     # JA: （お姫さま……真面目なだけに、 / 　こういうときは辛いんだろうな……）
     # [MSGOFF     msgoff()] — не портируется
-    stop sound
+    stop se1
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay5 hide]
@@ -724,7 +724,7 @@ label ch7_3_s1169:
     s "Good night, Princess…{#ch7.3_s_036}"
     # JA[9188]: おやすみなさい、お姫さま……。
     # [MSGOFF     msgoff()] — не портируется
-    stop sound
+    stop se1
     # [BGM stop] — стоп музыки
     stop music fadeout 1.0
     # [lay8 hide]

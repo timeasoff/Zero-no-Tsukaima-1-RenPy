@@ -1,0 +1,226 @@
+qa_ps2_audio
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + qa_ps2_audio
+[rpytest] [exc]     - routes
+PS2 wait elapsed 0.5629999999655411
+[rpytest] [exc]     - routes (43.283 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   102 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |   100 skipped |     0 not run
+[rpytest] Test cases : 15468 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15467 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    33 |    33 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 44.527 s
+[rpytest] Status: PASSED 
+
+
+qa_ps2_films
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + qa_ps2_films
+[rpytest] [exc]     - playback
+OP <from 1.000 to 91.535>video/ZERO.webm audio/bgm/t1.ogg 8.58 7.57
+ED <from 0.000 to 129.500>video/ZEROED.webm audio/bgm/t32.ogg 16.0 15.95
+[rpytest] [exc]     - playback (38.706 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   100 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |    98 skipped |     0 not run
+[rpytest] Test cases : 15466 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15465 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    11 |    11 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 39.922 s
+[rpytest] Status: PASSED 
+
+
+p0probe
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + p0probe
+[rpytest] [exc]     - voice
+[rpytest] [exc]     - voice (2.494 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   101 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |    99 skipped |     0 not run
+[rpytest] Test cases : 15467 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15466 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     6 |     6 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 3.730 s
+[rpytest] Status: PASSED 
+
+
+p0takes
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + p0takes
+[rpytest] [exc]     - takes
+wait57 0.6099999999860302 False None
+[rpytest] [exc]     - takes (2.967 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   101 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |    99 skipped |     0 not run
+[rpytest] Test cases : 15467 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15466 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     9 |     9 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 4.168 s
+[rpytest] Status: PASSED 
+
+
+p0cards
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + p0cards
+[rpytest] [exc]     - cards
+[rpytest] [exc]     - cards (8.541 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   102 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |   100 skipped |     0 not run
+[rpytest] Test cases : 15468 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15467 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     4 |     4 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 9.909 s
+[rpytest] Status: PASSED 
+
+
+testsuite p0probe:
+    testcase voice:
+        skip until screen "main_menu" timeout 35.0
+        run Start("p0_voice")
+        pause 0.45
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1_l_000.ogg"))
+        advance
+        pause 0.35
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch12_ak_055.ogg"))
+        advance
+        pause 0.35
+        assert eval (not renpy.music.get_playing("voice"))
+        $ renpy.save("qa-audio")
+        advance
+        pause 0.45
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1_l_049_good.ogg"))
+        assert eval (renpy.music.get_playing("music") == store.audio.t3)
+        $ renpy.load("qa-audio")
+        pause 0.8
+        assert eval (renpy.music.get_playing("music") == store.audio.t18)
+label p0_voice:
+    play music t18
+    voice "ch1_l_000"
+    l "One"
+    voice "ch12_ak_055"
+    ak "Two"
+    s "Three"
+    play music t3
+    voice "ch1_l_049_good"
+    l "Four"
+    return
+
+testsuite p0takes:
+    testcase takes:
+        skip until screen "main_menu" timeout 35.0
+        $ _preferences.text_cps = 0
+        run Start("p0_takes")
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.10_s_101.ogg"))
+        advance
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.10_s_101-2.ogg"))
+        advance
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.7_o_017.ogg"))
+        advance
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.7_o_018.ogg"))
+        advance
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.7_o_016-2.ogg"))
+        advance
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.7_o_017-2.ogg"))
+        advance
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.7_o_018-2.ogg"))
+        advance
+        pause 0.22
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch1.7_o_016-3.ogg"))
+        keysym "K_RETURN"
+        pause 1.1
+        assert eval (store.takes_waited)
+label p0_takes:
+    voice "ch1.10_s_101"
+    s "The sky?"
+    voice "ch1.10_s_101-2"
+    s "The sky?"
+    voice "ch1.7_o_017"
+    o "That's enough, Miss Vallière."
+    voice "ch1.7_o_018"
+    o "She has nowhere to go and is in quite a predicament. You are to look after her until the repairs are completed."
+    voice "ch1.7_o_016-2"
+    o "Now, now, just consider it extra lessons while the repairs are underway."
+    voice "ch1.7_o_017-2"
+    o "That's enough, Miss Vallière."
+    voice "ch1.7_o_018-2"
+    o "She has nowhere to go and is in quite a predicament. You are to look after her until the repairs are completed."
+    voice "ch1.7_o_016-3"
+    o "Now, now, just consider it extra lessons while the repairs are underway."
+    play sound sfx_0057
+    $ qa_start = __import__("time").monotonic()
+    $ ps2_wait_se0()
+    $ print("wait57", __import__("time").monotonic()-qa_start, renpy.is_skipping(), renpy.music.get_playing("sound"))
+    $ takes_waited = not renpy.music.is_playing("sound")
+    play sound sfx_0058
+    "End"
+    return
+
+testsuite p0cards:
+    testcase cards:
+        skip until screen "main_menu" timeout 35.0
+        run Start("p0cards_start")
+        pause 2.0
+        assert eval ((renpy.music.get_playing("voice") or "").endswith("ch0_l_003.ogg"))
+        pause 4.0
+        assert screen "chapter_title_overlay"
+        pause 2.5
+        assert eval (not renpy.music.is_playing("voice"))
+        assert eval (store.cards_returned)
+label p0cards_start:
+    $ cards_returned = False
+    call overlay_screen(None, "Test", delay=4.953, text_mode="white", sound_path="ch0_l_003")
+    $ cards_returned = True
+    "End"
+    return
+

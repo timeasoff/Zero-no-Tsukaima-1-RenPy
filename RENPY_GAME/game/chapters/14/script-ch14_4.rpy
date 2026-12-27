@@ -377,7 +377,7 @@ label ch14_4_scene_613:
     voice "ch14_l_045"
     l "Let me think a little… What are they really planning?{#ch14_l_045}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -710,7 +710,7 @@ label ch14_4_scene_618:
     $ show_sprites(None)
     th "Sigh… What am I supposed to do? At this rate, I won't last…{#ch14_s_142}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -802,7 +802,7 @@ label ch14_4_scene_1489:
     voice "ch14_s_145"
     s "Yeah, I understand.{#ch14_s_145}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -873,7 +873,7 @@ label ch14_4_scene_1490:
     $ show_sprites(("m 1 sad", "s 2 angry"))
     th "She'll be fine. It's Kirche, after all… Yeah… Kirche will be fine!{#ch14_s_150}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]
@@ -974,7 +974,7 @@ label ch14_4_scene_1491:
     voice "ch14_ha_013"
     ha "Hang in there, Hiraga-kun!{#ch14_ha_013}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
@@ -1010,7 +1010,7 @@ label ch14_4_scene_1492:
     # サイト：（無事で待っててくれよ、キュルケ！）
     th "Stay safe and wait for me, Kirche!{#ch14_s_162}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1342,7 +1342,7 @@ label ch14_4_scene_1193:
     # サイト：（もう、俺はどうしたらいいんですか！）
     th "What am I supposed to do!{#ch14_s_195}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]

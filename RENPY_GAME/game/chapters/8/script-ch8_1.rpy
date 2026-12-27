@@ -40,6 +40,7 @@ label ch8:
     # [SPRITE lay5 image=+412 → s 5]
     # サイト：朝になっちまったな。 / お姫さま、大丈夫かな……。  [voice 13560]
     $ show_sprites(("s 5",))
+    play sound sfx_0069
     voice "ch8_s_001"
     s "Morning came, huh? / I wonder if the Princess is all right…{#ch8_s_001}"
     # JA[13560]: 朝になっちまったな。 / お姫さま、大丈夫かな……。
@@ -372,7 +373,7 @@ label ch8:
     voice "ch8_s_023"
     s "Uwaaah!{#ch8_s_023}"
     # JA[13582]: うぎゃー。
-    stop sound
+    stop se1
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
@@ -644,7 +645,7 @@ label ch8:
     voice "ch8_s_033"
     s "Phew… / Take the Princess to the castle, and then… / What will happen, I wonder.{#ch8_s_033}"
     # JA[13592]: ふう……。 / お姫さまを城まで送って、その後か……。 / 一体どうなるんだろう。
-    stop sound
+    stop se1
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
@@ -701,7 +702,7 @@ label ch8:
     voice "ch8_s_038"
     s "If only I could be even a little bit useful to the Princess…{#ch8_s_038}"
     # JA[13597]: せめて、少しでもお姫さまのお役に立つことが / あればいいのにな……。
-    stop sound
+    stop se1
     # [BGM stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay8 hide]

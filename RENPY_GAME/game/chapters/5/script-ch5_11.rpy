@@ -292,6 +292,7 @@ label ch5_11_date_haruna_1128:
 
 label ch5_11_date_henrietta:
     $ fade_fx("theatre_inside", new_music="t21")
+    play sound sfx_0082
     $ show_sprites(("s 1",))
     voice "ch5.11_s_089"
     s "…Princess, may I come in?{#ch5_11_v8724}"
@@ -299,9 +300,11 @@ label ch5_11_date_henrietta:
     h "Is that you, my familiar? Please come in.{#ch5_11_v348}"
     voice "ch5.11_s_090"
     s "E-excuse me…{#ch5_11_v8725}"
+    play sound sfx_0057
     $ show_sprites(("h 3"))
     $ fade_fx("room_table_night")
     $ show_sprites(("h 4",))
+    play sound sfx_0056
     voice "ch5.11_s_091"
     s "…Huh?{#ch5_11_v8726}"
     $ show_sprites(("h 3", "s 4"))

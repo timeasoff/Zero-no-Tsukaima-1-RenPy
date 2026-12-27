@@ -120,7 +120,7 @@ label ch13_2_scene_1469:
     $ show_sprites(("k 1", "s 2 sad"))
     th "Mom, men are sad creatures.{#ch13_s_055}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -387,7 +387,7 @@ label ch13_2_scene_1474:
     voice "ch13_s_074"
     s "Really?{#ch13_s_074}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -602,7 +602,7 @@ label ch13_2_scene_1479:
     voice "ch13_k_075"
     k "Shall we look around a bit more?{#ch13_k_075}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -839,7 +839,7 @@ label ch13_2_scene_1484:
     th "Is it really all right…?{#ch13_s_099}"
 
     stop se1
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

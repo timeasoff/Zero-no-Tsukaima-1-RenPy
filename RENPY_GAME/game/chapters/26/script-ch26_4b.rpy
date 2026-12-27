@@ -401,7 +401,7 @@ label ch26_4b_scene_971:
     voice "ch26_4b_k_024"
     k "Honestly……{#ch26_4b_k_024}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]

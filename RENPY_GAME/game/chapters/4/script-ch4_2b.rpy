@@ -65,6 +65,7 @@ label date_siesta_ch4_2:
 label ch4_2b_siesta_1348:
     # ==== SCENE 1348 ==== (RESET: [lay19 +946][lay2 +495][BG +32][BGM +7] —
     # состояние на конец 1347; далее [lay19 hide] и [lay5 +396 (s 1 sad)])
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("si 1 sad", "s 1 sad"))
 
     voice "ch4.2_s_044"
@@ -113,6 +114,7 @@ label ch4_2b_siesta_1348:
 label ch4_2b_siesta_1349:
     # ==== SCENE 1349 ==== (RESET: [lay19 +946][lay2 +495][BG +32][BGM +7] —
     # состояние на конец 1347; далее [lay19 hide] и [lay5 +390 (s 1)])
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("si 1 sad", "s 1"))
 
     voice "ch4.2_s_048"
@@ -149,6 +151,7 @@ label ch4_2b_siesta_1349:
 label ch4_2b_siesta_1350:
     # ==== SCENE 1350 ==== (RESET: [lay19 +946][lay2 +495][BG +32][BGM +7] —
     # состояние на конец 1347; далее [lay19 hide] и [lay5 +390 (s 1)])
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("si 1 sad", "s 1"))
 
     voice "ch4.2_s_051"
@@ -389,7 +392,7 @@ label ch4_2b_kirche_1356:
     voice "ch4.2_s_066"
     s "H-have mercy on me…"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][lay6 hide][BG hide][EVENT_CG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("yard")
@@ -612,7 +615,7 @@ label ch4_2b_tabitha_1361:
 
     th "Hmm, but when did I ever tell Tabitha that I'd be meeting a noble?"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][lay0 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("hallway")
@@ -851,7 +854,7 @@ label ch4_2b_haruna_1366:
     voice "ch4.2_s_094"
     s "N-no, spare me that…"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay7 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("h_room")

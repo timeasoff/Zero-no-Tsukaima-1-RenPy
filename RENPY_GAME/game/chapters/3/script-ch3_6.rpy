@@ -396,7 +396,7 @@ label ch3_6_191:
     voice "ch3.6_l_014"
     l "Wha—!?"
 
-    stop sound
+    stop se1
     stop music fadeout 1.0
 
     jump ch3_6_192

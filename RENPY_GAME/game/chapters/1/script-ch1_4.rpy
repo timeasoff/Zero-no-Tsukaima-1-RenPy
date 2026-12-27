@@ -38,6 +38,7 @@ label ch1_4:
     voice "ch1.4_s_005"
     s "Y-yeah."
 
+    play sound sfx_0059
     window hide
     $ show_sprites(None, anim="slide_right") 
     pause(2)

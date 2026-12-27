@@ -219,7 +219,7 @@ label ch23_1_scene_853:
     voice "ch23_l_013"
     l "Hey!! Where are you going!? Wait!!{#ch23_l_013}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -417,7 +417,7 @@ label ch23_1_scene_858:
     # [EVENT_CG event    image=+227, level=80]
     $ dissolve_fx("si_zero", type="cg", new_music="t27")
     pause(2.0)
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -707,7 +707,7 @@ label ch23_1_scene_866:
     voice "ch23_l_014"
     l "There you are! We're taking Tabitha's Sylphid to the castle!{#ch23_l_014}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -948,7 +948,7 @@ label ch23_1_scene_867:
     voice "ch23_l_021"
     l "Let's go to the castle! I'm worried about the princess!{#ch23_l_021}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

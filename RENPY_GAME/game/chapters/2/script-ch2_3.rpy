@@ -260,7 +260,7 @@ label ch2_3_battle:
 
     # Взрыв (SE +63)
     # !!! - нет звука взрыва!!!
-    $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t27")
+    $ scene_fx(("blow", "flash"), None, sound="sfx_0063", duration=(0.7, 0.5), stop_music=True, new_music="t27")
 
     $ show_sprites("s 1 angry")
     voice "ch2.3_s_016"
@@ -297,7 +297,7 @@ label ch2_3_battle:
     voice "ch2.3_l_021"
     l "Hmph. Suit yourself."
 
-    play sound take_sword
+    play sound sfx_0065
     $ show_sprites("s 7")
     voice "ch2.3_d_001"
     d "Heh heh, now this is turning into something fun, eh? Well, we oughta thank the guy just for stopping the girls' squabble!"
@@ -372,7 +372,7 @@ label ch2_3_after:
 
     # Взрыв (SE +63)
     # !!! звук взрыва
-    $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5), stop_music=True, new_music="t26")
+    $ scene_fx(("blow", "flash"), None, sound="sfx_0063", duration=(0.7, 0.5), stop_music=True, new_music="t26")
 
     $ show_sprites("l 3 angry")
     voice "ch2.3_l_027"
@@ -414,7 +414,7 @@ label ch2_3_after:
 
     # Взрыв (SE +63)
     $ show_sprites(None)
-    $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5))
+    $ scene_fx(("blow", "flash"), None, sound="sfx_0063", duration=(0.7, 0.5))
 
     voice "ch2.3_k_031"
     k "Kyaa!"
@@ -436,7 +436,7 @@ label ch2_3_after:
 
     # Взрыв (SE +63)
     $ show_sprites(None)
-    $ scene_fx(("blow", "flash"), None, duration=(0.7, 0.5))
+    $ scene_fx(("blow", "flash"), None, sound="sfx_0063", duration=(0.7, 0.5))
 
     $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch2.3_l_030"

@@ -719,7 +719,7 @@ label ch15_3_scene_653:
     voice "ch15_l_083"
     l "Fine. I'll make that Weatherly regret this.{#ch15_l_083}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay4     hide]

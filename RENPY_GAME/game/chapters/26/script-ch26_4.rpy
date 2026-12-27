@@ -192,7 +192,7 @@ label ch26_4_scene_965:
     voice "ch26_s_153"
     s "Using Haruna's body like that… What a horrible thing to do!{#ch26_s_153}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -677,7 +677,7 @@ label ch26_4_scene_966:
     # サイト：（これじゃあ、春奈をガリア王国へ
     th "Then I can't tell her to stop taking Haruna to Gallia…{#ch26_s_197}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

@@ -398,7 +398,7 @@ label ch8_2_scene_419:
     voice "ch8_l_040"
     l "Yes! {#ch8_l_040}"
     # JA[7446]: はいっ！
-    stop sound
+    stop se1
     # [BGM bgm stop=1000]
     stop music fadeout 1.0
     # [SPRITE lay8 hide] [SPRITE lay1 hide] [BG stage hide]

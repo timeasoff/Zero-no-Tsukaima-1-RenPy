@@ -211,8 +211,9 @@ label ch4_6:
     # [lay21 hide]
     # [lay5 hide]
     $ show_sprites(None)
-    # [VIBRATE    vibrate(3)] — SE не портируется
+    # PS2 scene 262: SE 63 before vibration.
     # [EVENT_CG hide]
+    play sound sfx_0063
     $ fade_fx("black")
     # [lay5 hide]
     # [lay21 hide]

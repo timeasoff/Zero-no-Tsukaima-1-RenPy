@@ -8,7 +8,7 @@ label ch5_theatre_exit:
     window auto hide None
     $ show_sprites(None, anim="slide_right")
     $ dissolve_fx("black", duration=2.0, hide=True, stop_music=True)
-    stop sound
+    stop se1
     pause(1.0)
     jump ch5_10
 

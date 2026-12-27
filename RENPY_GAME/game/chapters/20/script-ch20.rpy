@@ -476,7 +476,7 @@ label ch20_scene_769:
     voice "ch20_l_041"
     l "Open your eyes! Saito, Saito, Saitooooooo!!!!{#ch20_l_041}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -888,7 +888,7 @@ label ch20_scene_770:
     # サイト：（結局、今日も俺はルイズの使い魔なのです）
     th "After all, today too I am Louise's familiar.{#ch20_s_082}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

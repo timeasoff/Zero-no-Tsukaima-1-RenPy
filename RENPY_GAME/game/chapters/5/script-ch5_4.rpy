@@ -259,7 +259,7 @@ label ch5_4_a:
     # JA: （ウェザリーさんは素人に主役を任せるような、 / 　そんなアバウトな事をよしとする人には / 　見えないんだけど……）
     th "Well, fine, I guess.{#ch5_4_th_006}"
     # JA: （まぁ、いいか）
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay20 hide]
     $ show_sprites(("si 2 angry"))
@@ -440,7 +440,7 @@ label ch5_4_b:
     voice "ch5.4_d_001"
     th "…Hey, partner. Aren't you being a bit too simple?"
     # JA[1246]: （……あ、相棒。 / 　ちと、単純すぎねーか？）
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay19 hide]
     $ show_sprites(None)
@@ -719,7 +719,7 @@ label ch5_4_c:
     voice "ch5.4_s_029"
     s "H-help meee!"
     # JA[9901]: た、助けてぇぇぇっ！
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)
@@ -918,7 +918,7 @@ label ch5_4_d:
     voice "ch5.4_s_043"
     s "Ahh, I feel like I've been caught in the smoke."
     # JA[9915]: あ～あ、なんだか煙にまかれちゃったな。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)
@@ -1216,7 +1216,7 @@ label ch5_4_e:
     voice "ch5.4_s_059"
     s "Ahh! They got away."
     # JA[9931]: ああっ！ / 逃げられた。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)

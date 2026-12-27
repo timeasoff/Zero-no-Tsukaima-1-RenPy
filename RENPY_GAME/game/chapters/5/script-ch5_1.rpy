@@ -130,7 +130,7 @@ label ch5:
     voice "ch5_ha_010"
     ha "I-I'm not going to lose! Tomorrow I will definitely sleep next to Hiraga-kun! …if I can muster the courage."
     # JA[2324]: ま、負けないもん。 / 明日こそは平賀くんの隣に寝てみるんだから！ / ……勇気が出たらね。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay7 hide]
     $ show_sprites(None)
@@ -387,7 +387,7 @@ label ch5:
     voice "ch5_si_006"
     si "Y-yes… Understood."
     # JA[14771]: は、はい……。 / 分かりました。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay7 hide]
     # [lay2 hide]
@@ -657,7 +657,7 @@ label ch5:
     voice "ch5_t_002"
     t "Watch this. Sylphid."
     # JA[15574]: いくよ。 / シルフィード。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay6 hide]
     $ show_sprites(("t 7"))
@@ -985,7 +985,7 @@ label ch5:
     voice "ch5_ha_028"
     ha "Y-yeah…"
     # JA[2342]: う、うん……。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(("ha 2 sad"))

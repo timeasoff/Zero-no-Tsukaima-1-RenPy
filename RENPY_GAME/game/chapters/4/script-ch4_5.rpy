@@ -31,7 +31,7 @@
 #   259 «Другая информация» → сход на 260.
 
 label ch4_5:
-    stop sound
+    stop se1
     # ==== SCENE 256 ==== (RESET: [SE se1 stop][BGM +21 → t20][BG +62
  # (royal_hallway)][TRANS 500][BG +1151 (??? — нет имени)][TRANS 500]
     # [BG +1142 (??? — нет имени)][TRANS 500][BG +1151][TRANS 750]
@@ -660,7 +660,7 @@ label ch4_5_260:
     voice "ch4.5_l_033"
     l "Gh… Just you wait, Bomb User. I will definitely catch you!!"
 
-    stop sound
+    stop se1
     stop music fadeout 1.0
     $ show_sprites(None)
     # → next scene 261

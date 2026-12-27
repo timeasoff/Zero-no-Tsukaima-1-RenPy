@@ -203,7 +203,7 @@ label ch19_3_scene_764:
     voice "ch19_t_046"
     t "They're coming.{#ch19_t_046}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -859,7 +859,7 @@ label ch19_3_scene_768:
     voice "ch19_s_336"
     s "Gyaaah!!!{#ch19_s_336}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=4000]
 label ps2_exit_768:
     $ show_sprites(None)

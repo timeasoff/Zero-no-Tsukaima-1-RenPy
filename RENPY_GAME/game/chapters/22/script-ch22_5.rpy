@@ -420,7 +420,7 @@ label ch22_5_scene_1213:
     voice "ch22_s_197"
     s "Yeah, truly…{#ch22_s_197}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]

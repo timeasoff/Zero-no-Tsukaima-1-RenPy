@@ -372,7 +372,7 @@ label ch27_3_scene_998:
     # サイト：（春奈のこと……。
     th "Haruna… What are you planning to do…?{#ch27_s_146}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=4000]
 label ps2_exit_998:
     $ show_sprites(None)

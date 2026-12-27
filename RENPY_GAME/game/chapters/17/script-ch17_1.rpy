@@ -485,7 +485,7 @@ label ch17_1_scene_674:
     voice "ch17_s_029"
     s "I've got a bad feeling about this…{#ch17_s_029}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -923,7 +923,7 @@ label ch17_1_scene_679:
     voice "ch17_commander_011"
     commander "W-What was that!?{#ch17_commander_011}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay18    hide]

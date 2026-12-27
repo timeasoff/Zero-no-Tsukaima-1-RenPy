@@ -48,7 +48,7 @@ label ch22_4_scene_838:
     # サイト：（このカレーの感動は、きっと死ぬまで
     th "I'll never forget the impression this curry made, I think… Not until I die.{#ch22_s_139}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -370,7 +370,7 @@ label ch22_4_scene_843:
     voice "ch22_t_011"
     t "Here.{#ch22_t_011}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [LAYER    lay0     hide]
@@ -822,7 +822,7 @@ label ch22_4_scene_848:
     voice "ch22_t_012"
     t "Case closed.{#ch22_t_012}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [LAYER    lay0     hide]

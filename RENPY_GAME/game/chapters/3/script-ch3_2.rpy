@@ -29,7 +29,6 @@ label ch3_2:
     si "Then, if you'll excuse me."
 
     play sound sfx_0057
-    play sound open_door
     $ show_sprites(("l 1 happy", "si 1", "s 1"))
 
     voice "ch3.2_s_001"
@@ -47,7 +46,6 @@ label ch3_2:
     si "Yes, I will. Well then."
 
     play sound sfx_0056
-    play sound close_door
     $ show_sprites(("l 1", "s 1"))
 
     voice "ch3.2_l_002"
@@ -220,8 +218,7 @@ label ch3_151:
     play sound sfx_0057
     $ ps2_wait_se0()
     # Луиза уходит: [SPRITE lay1/lay5 hide] + [SE se0 play=+57]
-    # (waitSEStop не портируется — нереализуемый вызов)
-    play sound open_door
+    # The source waits once before hiding the sprites.
     $ show_sprites("ha 3 sad")
 
     voice "ch3.2_ha_003"
@@ -254,7 +251,7 @@ label ch3_151:
 
 label ch3_152:
     # ==== SCENE 152 ====
-    stop sound
+    stop se1
     # [BG stage image=+32] kitchen, [BGM play=+30] → t29
     $ fade_fx("kitchen", new_music="t29")
     $ show_sprites(("l 1 angry", "si 1"))
@@ -340,7 +337,7 @@ label ch3_152:
 
 label ch3_153:
     # ==== SCENE 153 ====
-    stop sound
+    stop se1
     # [BG stage image=+23] classroom, [BGM play=+32] → t31
     $ fade_fx("classroom", new_music="t31")
 

@@ -1,6 +1,7 @@
 # Сиеста спалила Сайто и Луизу
 label ch1_5:
     $ fade_fx("sky", new_music="t4", type="cg")
+    play sound sfx_0069
     voice "ch1.5_s_001"
     s "Hmm… {i}yawns{/i}. It's already morning, huh… I wonder what time it is?"
 
@@ -13,8 +14,8 @@ label ch1_5:
     
     $ fade_fx("louise_room")
     pause(0.2)
-    play sound knock_door
-    pause(1)
+    play sound sfx_0082
+    $ ps2_wait_se0()
 
     voice "ch1.5_s_004"
     s "Huh…?{#ha}" 
@@ -239,7 +240,7 @@ label ch1_5:
         voice "ch1.5_s_034"
         s "Wha-!? N-No, that's wro…!"
 
-        $ scene_fx("hit flash", sound="punch", duration=(0.3, 3), sprites=("si 1 sad", "s 5 sad"))
+        $ scene_fx("hit flash", sound="sfx_0087", duration=(0.3, 3), sprites=("si 1 sad", "s 5 sad"))
         pause(1)
 
         voice "ch1.5_s_035"

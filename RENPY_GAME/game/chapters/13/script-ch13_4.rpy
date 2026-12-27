@@ -554,7 +554,7 @@ label ch13_4_scene_1188:
     voice "ch13_s_168"
     s "Ahahaha…{#ch13_s_168}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]

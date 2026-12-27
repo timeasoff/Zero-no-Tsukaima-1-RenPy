@@ -355,7 +355,7 @@ label ch25_2_scene_922:
     voice "ch25_s_098"
     s "Um…{#ch25_s_098}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -745,7 +745,7 @@ label ch25_2_scene_931:
     # タバサ：……。
     t "…{#ch25_t_048}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -869,7 +869,7 @@ label ch25_2_scene_932:
     voice "ch25_l_042"
     l "Ah ha, ha ha…{#ch25_l_042}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

@@ -128,7 +128,7 @@ label ch28_2_scene_1008:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=1.0)
+    $ play_bgm("t18", fadein=0.0)
     # サイト：なあ、ルイズ……。
     $ show_sprites(None)
     voice "ch28_s_079"
@@ -287,7 +287,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg", new_music="t21", restart_music=True)
+    $ fade_fx("sky", type="cg", new_music="t21", restart_music=True, music_fadein=0.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
 
@@ -433,7 +433,7 @@ label ch28_2_scene_1008:
     # サイト：（だけど、俺のすぐそばで本を読んでる
     th "But—watching Tabitha read right beside me, I found myself feeling oddly at ease.{#ch28_s_106}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

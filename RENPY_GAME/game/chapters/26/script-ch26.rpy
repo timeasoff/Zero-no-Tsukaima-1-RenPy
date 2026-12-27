@@ -425,7 +425,7 @@ label ch26_1_scene_938:
     voice "ch26_s_030"
     s "I see… This is bad…{#ch26_s_030}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -801,7 +801,7 @@ label ch26_1_scene_939:
     voice "ch26_th_002"
     th "Understood, partner. I thought I'd end up unable to speak at this rate.{#ch26_th_002}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

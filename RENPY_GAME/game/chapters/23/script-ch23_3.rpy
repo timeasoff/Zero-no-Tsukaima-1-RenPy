@@ -186,7 +186,7 @@ label ch23_3_scene_883:
     voice "ch23_s_092"
     s "Right!{#ch23_s_092}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -597,7 +597,7 @@ label ch23_3_scene_888:
     voice "ch23_l_082"
     l "Yes, I understand.{#ch23_l_082}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -942,7 +942,7 @@ label ch23_3_scene_893:
     $ show_sprites(("s 2",))
     th "Siesta, I kept my promise.{#ch23_s_135}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=4000]
 label ps2_exit_893:
     $ show_sprites(None)

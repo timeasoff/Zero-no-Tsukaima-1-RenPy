@@ -329,7 +329,7 @@ label ch23_2_scene_872:
     voice "ch23_s_069"
     s "Well, I suppose so.{#ch23_s_069}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -539,7 +539,7 @@ label ch23_2_scene_873:
     voice "ch23_l_051"
     l "Understood.{#ch23_l_051}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -753,7 +753,7 @@ label ch23_2_scene_878:
     voice "ch23_h_029"
     h "Of me? What is it?{#ch23_h_029}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]

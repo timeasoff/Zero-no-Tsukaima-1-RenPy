@@ -121,7 +121,7 @@ label ch11_x_1880:
     $ show_sprites(("c 1", "s 1"))
     voice "ch11x_s_016"
     s "Thank you, Professor! I'll check elsewhere!{#ch11x_s_016}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     return
 
@@ -223,7 +223,7 @@ label ch11_x_1885:
     t "…{#ch11x_t_011}"
     voice "ch11x_t_012"
     t "Good luck.{#ch11x_t_012}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     return
 
@@ -352,7 +352,7 @@ label ch11_x_1888:
 label ch11_x_1889:
     # ==== SCENE 1889 ====
     s "I'll keep looking a bit longer…{#ch11x_s_048}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     return
 
@@ -456,7 +456,7 @@ label ch11_x_1894:
     $ show_sprites(("si 1", "s 1"))
     voice "ch11x_si_013"
     si "Yes.{#ch11x_si_013}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     return
 
@@ -553,7 +553,7 @@ label ch11_x_1899:
     ha "…Haa, haa, haa.{#ch11x_ha_017}"
     voice "ch11x_ha_018"
     ha "Help me, Hiragan-kun…{#ch11x_ha_018}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     return
 
@@ -644,7 +644,7 @@ label ch11_x_1903:
 
 label ch11_x_1904:
     # ==== SCENE 1904 (пустая) ====
-    stop sound
+    stop se1
     stop music fadeout 1.0
     return
 
@@ -685,7 +685,7 @@ label ch11_x_1906:
     ha "She's lying in wait so I can't reach the academy…{#ch11x_ha_040}"
     voice "ch11x_ha_041"
     ha "No. I have to go back…{#ch11x_ha_041}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     jump ch11_x_1909
 
@@ -696,7 +696,7 @@ label ch11_x_1907:
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_043"
     ha "No. I have to turn back…{#ch11x_ha_043}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     jump ch11_x_1909
 
@@ -717,7 +717,7 @@ label ch11_x_1908:
     ha "She's cordoned off the area so I can't reach the academy…{#ch11x_ha_047}"
     voice "ch11x_ha_048"
     ha "It's no use. I have to go back…{#ch11x_ha_048}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     jump ch11_x_1909
 
@@ -750,7 +750,7 @@ label ch11_x_1911:
     $ show_sprites(("ha 4 angry",))
     voice "ch11x_ha_051"
     ha "I have to get out of here, quickly!{#ch11x_ha_051}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     jump ch11_x_1914
 
@@ -764,7 +764,7 @@ label ch11_x_1912:
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_054"
     ha "…And I have to tell Hiragan-kun who Weatherly really is!{#ch11x_ha_054}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     jump ch11_x_1914
 
@@ -778,7 +778,7 @@ label ch11_x_1913:
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_058"
     ha "…I have to get out of here!{#ch11x_ha_058}"
-    stop sound
+    stop se1
     stop music fadeout 1.0
     jump ch11_x_1914
 

@@ -92,7 +92,7 @@ label ch19_2_scene_750:
     voice "ch19_t_035"
     t "Mm."
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [LAYER    lay0     hide]
@@ -482,7 +482,7 @@ label ch19_2_scene_756:
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    hide]
@@ -565,7 +565,7 @@ label ch19_2_scene_757:
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [BG       stage    hide]
@@ -576,7 +576,7 @@ label ch19_2_scene_758:
 
     # [BGM      bgm      play=+22]
     $ play_bgm("t21", fadein=1.0)
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     $ fade_fx("black", stop_music=True)
     # [BG       stage    hide]
@@ -816,7 +816,7 @@ label ch19_2_scene_762:
     voice "ch19_k_074"
     k "Ooh, scary, scary.{#ch19_k_074}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

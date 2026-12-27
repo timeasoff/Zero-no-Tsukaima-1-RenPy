@@ -353,11 +353,11 @@ label ch8_3_425:
     # 味方Ａ：陥下！ご無事で！  [voice 4278]
     $ show_sprites(("soldier 1", "soldier 1"))
     voice "ch8_a_001"
-    man_a "Your Majesty! Are you safe!? {#ch8_a_001}"
+    soldier "Your Majesty! Are you safe!? {#ch8_a_001}"
     # JA[4278]: 味方Ａ：陥下！ご無事で！
     # 味方Ａ：陥下が戻られた！ / これで、我々の勝利だ！  [voice 4279]
     voice "ch8_a_002"
-    man_a "Your Majesty has returned! Now, we have won! {#ch8_a_002}"
+    soldier "Your Majesty has returned! Now, we have won! {#ch8_a_002}"
     # JA[4279]: 味方Ａ：陥下が戻られた！ / これで、我々の勝利だ！
     # [SPRITE   lay15    hide] [SPRITE   lay17    hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]  # サイト

@@ -309,7 +309,7 @@ label ch18_4_scene_727:
     voice "ch18_l_158"
     l "…{#ch18_l_158}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -635,7 +635,7 @@ label ch18_4_scene_732:
     voice "ch18_l_168"
     l "Don't ask me.{#ch18_l_168}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1196,7 +1196,7 @@ label ch18_4_scene_737:
     voice "ch18_c_074"
     c "Good. Now that we have a countermeasure, let's hold a real strategy meeting.{#ch18_c_074}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -1231,7 +1231,7 @@ label ch18_4_scene_738:
     # サイト：（俺ってつくづくワンパターンな行動しか
     th "I really only ever act the same way, don't I…{#ch18_s_247}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

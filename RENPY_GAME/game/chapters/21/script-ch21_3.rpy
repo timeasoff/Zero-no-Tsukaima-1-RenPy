@@ -48,7 +48,7 @@ label ch21_3_scene_790:
     voice "ch21_ha_011"
     ha "All right, I'll do my best!!{#ch21_ha_011}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]
@@ -268,7 +268,7 @@ label ch21_3_scene_795:
     voice "ch21_s_111"
     s "I'm getting a little worried. Maybe I should go check on them…{#ch21_s_111}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -684,7 +684,7 @@ label ch21_3_scene_804:
     voice "ch21_s_132"
     s "Guh… Giiih… Ugh.{#ch21_s_132}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]
@@ -765,7 +765,7 @@ label ch21_3_scene_805:
     voice "ch21_s_139"
     s "Well, I guess I'll go for a walk to clear my head…{#ch21_s_139}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay19    hide]
@@ -1208,7 +1208,7 @@ label ch21_3_scene_1208:
     voice "ch21_si_089"
     si "Yes, prince.{#ch21_si_089}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay2     hide]

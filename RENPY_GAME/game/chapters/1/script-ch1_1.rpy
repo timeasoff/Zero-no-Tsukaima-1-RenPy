@@ -31,6 +31,7 @@ label ch1:
     pause(1)
     $ dissolve_fx("l_s_forest", type="cg")
 
+    voice "ch1_l_000"
     l "….."
     voice "ch1_s_001"
     s "…Hey, Louise-san, can you hear me?"
@@ -306,7 +307,7 @@ label ch1:
     voice "ch1_s_023"
     s "First, check pulse and heartbeat…, loosen her clothes to keep the airway clear…"
 
-    $ hit_fx()
+    $ hit_fx(sound="sfx_0062")
     pause(0.5)
 
     voice "ch1_l_023"
@@ -603,7 +604,7 @@ label ch1:
 
         voice "ch1_l_045"
         l "No arguments!"
-        $ hit_fx(sprites=("l 1 angry", "s 3 angry"))
+        $ hit_fx(sound="sfx_0062", sprites=("l 1 angry", "s 3 angry"))
         voice "ch1_s_050"
         s "Nooooooo!"
 
@@ -680,7 +681,10 @@ label ch1:
 
 
     $ show_sprites(("l 1", "s 1"))
-    voice "ch1_l_049"
+    if choise_result == "good":
+        voice "ch1_l_049_good"
+    else:
+        voice "ch1_l_049"
     l "Those people from earlier might attack again, so I'm putting this girl on my horse. I'll move the luggage attached here over to your side, alright?"
     
     if choise_result == "good":

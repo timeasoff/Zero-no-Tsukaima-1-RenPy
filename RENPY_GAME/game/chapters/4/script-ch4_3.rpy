@@ -425,6 +425,7 @@ label ch4_3_239:
 label ch4_3_240:
     # ==== SCENE 240 ==== (RESET: [BGM +30 — уже t29][SE se1 +36][BG +88 (sky)] —
     # возможность переутверждена веткой) — мысль Сайто, затем остановки.
+    $ ps2_ambience(audio.sfx_0036)
     th "Well, and that's how it went… In the end, the three of us — Louise, Haruna, and Siesta — set off for the royal palace."
 
     stop se1
@@ -689,7 +690,7 @@ label ch4_3_245:
 
     th "………………{#ch4.3_null_b}"
 
-    stop sound
+    stop se1
     # [SE se1 stop ×2 — SE не портируются][BGM stop=1000][BG stage hide]
     stop music fadeout 1.0
 

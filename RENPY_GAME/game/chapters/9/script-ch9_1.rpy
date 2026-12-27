@@ -422,7 +422,7 @@ label ch9:
     # サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）  [null]
     th "Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.{#ch9_s_039}"
     # JA[null]: サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）
-    stop sound
+    stop se1
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [SPRITE lay5 hide]
@@ -865,7 +865,7 @@ label ch9_scene_430:
     voice "ch9_s_052"
     s "Oooh! {#ch9_s_062}"
     # JA[9321]: サイト：のおおぉーっ！！！
-    stop sound
+    stop se1
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
     # [SPRITE lay5 hide]

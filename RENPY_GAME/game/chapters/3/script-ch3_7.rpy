@@ -220,6 +220,7 @@ label ch3_7_196:
     play sound sfx_0057
     $ ps2_wait_se0()
     # [lay2 +493]
+    play sound sfx_0056
     $ show_sprites("si 1 angry")
 
     voice "ch3.7_si_006"
@@ -227,9 +228,10 @@ label ch3_7_196:
 
     play sound sfx_0057
     $ ps2_wait_se0()
+    play sound sfx_0056
     th "Siesta too…{#ch3.7_th_196}"
 
-    stop sound
+    stop se1
     stop music fadeout 1.0
 
     jump ch3_7_197
@@ -506,7 +508,7 @@ label ch3_7_201:
     voice "ch3.7_s_038"
     s "Hurry, as in… Oh, right! I have to go stop Louise's duel right now!!"
 
-    stop sound
+    stop se1
     stop music fadeout 1.0
 
     jump ch3_7_202
@@ -742,7 +744,7 @@ label ch3_7_206:
     voice "ch3.7_k_002"
     k "Sure~ I'll even give you a handicap. Come at me with everything you've got!"
 
-    stop sound
+    stop se1
     # battleEnemy("中", "敵キュルケ", image +746)/battle() — система боя не реализована,
     # вызовы не портируются (сводка в отчёте части); сцена 207 — часть 8.
     stop music fadeout 1.0

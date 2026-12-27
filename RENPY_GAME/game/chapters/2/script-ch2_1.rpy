@@ -9,6 +9,7 @@ label ch2:
 
     # ==== SCENE 68 ====
     $ fade_fx("sky", new_music="t4", type="cg")
+    play sound sfx_0069
 
     voice "ch2_s_001"
     s "Mmm… Ahh— what a stretch."

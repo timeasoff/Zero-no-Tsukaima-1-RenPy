@@ -225,7 +225,7 @@ label ch15_4_scene_654:
     voice "ch15_s_109"
     s "Here I go! I won't let them interfere with Louise!{#ch15_s_109}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -530,7 +530,7 @@ label ch15_4_scene_659:
     voice "ch15_l_093"
     l "Mm…{#ch15_l_093}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=4000]
 label ps2_exit_659:
     $ show_sprites(None)

@@ -115,7 +115,7 @@ label ch2_4:
     # сцены 1256–1280. После визита локация убирается из карты;
     # «Leave» → сцена 106 (ch2_4_room).
     window auto hide None
-    stop sound
+    stop se1
     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     $ ch2_4_visited = set()
     jump ch2_4_map

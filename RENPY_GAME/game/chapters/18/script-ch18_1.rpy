@@ -346,7 +346,7 @@ label ch18_1_scene_700:
     # サイト：（俺達はタバサのシルフィードに乗って、
     th "We rode Tabitha's Sylphid to the academy. What on earth happened…?{#ch18_s_104}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -968,7 +968,7 @@ label ch18_1_scene_705:
     voice "ch18_l_093"
     l "—no time to waste in a place like this!!{#ch18_l_093}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

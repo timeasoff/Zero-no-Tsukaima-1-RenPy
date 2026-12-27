@@ -344,7 +344,7 @@ label ch19_1_scene_743:
     voice "ch19_c_105"
     c "Now go. Once I've confirmed you're outside, I'll make a little commotion outside myself.{#ch19_c_105}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -647,7 +647,7 @@ label ch19_1_scene_748:
     voice "ch19_s_276"
     s "Damn. I can't hold back, then!{#ch19_s_276}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -888,7 +888,7 @@ label ch19_1_scene_749:
     voice "ch19_t_033"
     t "Thank you.{#ch19_t_033}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [LAYER    lay0     hide]

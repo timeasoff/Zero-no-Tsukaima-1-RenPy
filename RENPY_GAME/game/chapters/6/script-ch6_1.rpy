@@ -554,6 +554,7 @@ label ch6_s355:
     # Source scene 355
     # [BG +88 (sky)][TRANS][BGM +5 → t4]
     $ fade_fx("sky", type="cg", new_music="t4")
+    play sound sfx_0069
     voice "ch6_s_028"
     s "Mmm… yawn. Good grief, it's morning already.{#ch6_s_028}"
     # JA[13405]: んー……ふああ。 やれやれ、もう朝か。
@@ -668,7 +669,7 @@ label ch6_s1429:
     $ show_sprites(("soldier 1",))
     stop se1
     voice "ch6_unk_001"
-    unk "Hey, you there.{#ch6_unk_001}"
+    soldier "Hey, you there.{#ch6_unk_001}"
     # JA[4218]: おい、そこの。
     $ show_sprites(("h 5", "soldier 1"))
     voice "ch6_h_032"
@@ -679,7 +680,7 @@ label ch6_s1429:
     pause(1.0)
     $ play_bgm("t29", fadein=1.0, restart=True)
     voice "ch6_unk_002"
-    unk "Hmm. Height… hair color… You match the description of the person we have orders to find. Come with me to the guard post.{#ch6_unk_002}"
+    soldier "Hmm. Height… hair color… You match the description of the person we have orders to find. Come with me to the guard post.{#ch6_unk_002}"
     # JA[4219]: ふむ、身長……髪の色……。 捜索命令のある人物の特徴と合うな。 お前、ちょっと詰め所まで来てもらおう。
     $ show_sprites(("s 3 sad", "soldier 1"))
     voice "ch6_s_042"
@@ -704,7 +705,7 @@ label ch6_s1430:
     # JA[10268]: 俺のいとこがどうかしましたか？
     $ show_sprites(("s 1", "soldier 1 sad"))
     voice "ch6_unk_003"
-    unk "Your cousin?{#ch6_unk_003}"
+    soldier "Your cousin?{#ch6_unk_003}"
     # JA[4220]: いとこ？
     voice "ch6_s_044"
     s "Yes. She is my cousin from the frontier. She only arrived in the city this morning.{#ch6_s_044}"
@@ -719,7 +720,7 @@ label ch6_s1430:
     # JA[10271]: すいません、本当、街に慣れてないもんで。
     $ show_sprites(("s 1", "soldier 1"))
     voice "ch6_unk_004"
-    unk "Hm? Oh, all right. You may pass.{#ch6_unk_004}"
+    soldier "Hm? Oh, all right. You may pass.{#ch6_unk_004}"
     # JA[4221]: ん？ ああ、いや、分かった。 通ってよし。
     $ show_sprites(("s 1 happy", "soldier 1"))
     voice "ch6_s_047"
@@ -735,7 +736,7 @@ label ch6_s1431:
     # JA[10273]: 俺の義姉がどうかしましたか？
     $ show_sprites(("s 1", "soldier 1 sad"))
     voice "ch6_unk_005"
-    unk "Is that so? Still, we should question her, just in case…{#ch6_unk_005}"
+    soldier "Is that so? Still, we should question her, just in case…{#ch6_unk_005}"
     # JA[4222]: そうなのか？ だが、一応取り調べを……。
     $ show_sprites(("h 5", "soldier 1 sad"))
     voice "ch6_h_033"
@@ -743,7 +744,7 @@ label ch6_s1431:
     # JA[479]: あら、わたくしこれから夫の用事で、 ヴァリエール公爵様のお屋敷に行かねば いけないのですけれど。
     $ show_sprites(("h 5", "soldier 1"))
     voice "ch6_unk_006"
-    unk "The Duke of Vallière's estate? Hmm… In that case, perhaps I will ask at the duke's residence later.{#ch6_unk_006}"
+    soldier "The Duke of Vallière's estate? Hmm… In that case, perhaps I will ask at the duke's residence later.{#ch6_unk_006}"
     # JA[4223]: ヴァリエール公爵邸に？ ううむ……。 そういうことなら、後ほど公爵邸に尋ねるか。
     $ show_sprites(("s 1 happy", "soldier 1"))
     voice "ch6_s_049"
@@ -759,7 +760,7 @@ label ch6_s1432:
     # JA[10275]: 俺の許嫁がどうかしましたか？
     $ show_sprites(("s 1", "soldier 1 sad"))
     voice "ch6_unk_007"
-    unk "Your fiancée?{#ch6_unk_007}"
+    soldier "Your fiancée?{#ch6_unk_007}"
     # JA[4224]: 許嫁だと？
     $ tndl(-30)  # TNDL events_full L1379 (sc 1432, ch6_unk_007)
     voice "ch6_s_051"
@@ -771,7 +772,7 @@ label ch6_s1432:
     # JA[10277]: 今まで辺境に住んでた娘で、 結婚式の前に家族に紹介するために、 今朝この街に着いたばかりなんですよ。
     $ show_sprites(("s 3", "soldier 1"))
     voice "ch6_unk_008"
-    unk "Is that so? Ah, congratulations.{#ch6_unk_008}"
+    soldier "Is that so? Ah, congratulations.{#ch6_unk_008}"
     # JA[4225]: そうなのか？ あー、おめでとう。
     $ show_sprites(("s 1 happy", "soldier 1"))
     voice "ch6_s_053"
@@ -922,6 +923,7 @@ label ch6_s1439:
     # [BG +85 (forest)][TRANS][BGM +10 → t9]
     $ fade_fx("forest", new_music="t9")
     $ show_sprites(("h 5 happy",))
+    play sound sfx_0069
     voice "ch6_h_045"
     h "This place is so lush and green. It is wide open… What a pleasant view.{#ch6_h_045}"
     # JA[490]: ここは、緑が豊かな場所ですね。 広々として……気持ちの良い光景です。
@@ -1097,6 +1099,7 @@ label ch6_s1444:
 
 label ch6_s1445:
     # Source scene 1445
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_085"
     s "Even if it was coincidence, isn't it enough that the outcome was good?{#ch6_s_085}"
@@ -1118,6 +1121,7 @@ label ch6_s1445:
 
 label ch6_s1446:
     # Source scene 1446
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_087"
     s "Our efforts were not a coincidence.{#ch6_s_087}"
@@ -1153,6 +1157,7 @@ label ch6_s1446:
 
 label ch6_s1447:
     # Source scene 1447
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_091"
     s "I do not know what the princess regrets, but it will be all right next time.{#ch6_s_091}"
@@ -1176,6 +1181,7 @@ label ch6_s1447:
 
 label ch6_s1448:
     # Source scene 1448
+    $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 happy", "s 1"))
     voice "ch6_s_094"
     s "We should move on. If we keep standing here, we will only block the way.{#ch6_s_094}"

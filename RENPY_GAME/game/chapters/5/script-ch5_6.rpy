@@ -61,7 +61,7 @@ label ch5_6:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +58 → town_square]
-    $ fade_fx("town_square", new_music="t30")
+    $ fade_fx("town_square", new_music="t30", music_fadein=0.0)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1"))
@@ -77,7 +77,7 @@ label ch5_6:
     $ show_sprites(("s 1"))
     th "It's a rare day off… what should I do?{#ch5.6_th_004}"
     # JA: （せっかくの休みだけど、どうしよ？）
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(None)
@@ -327,7 +327,7 @@ label ch5_6_visit_1408:
     voice "ch5.6_ha_007"
     ha "Yes…"
     # JA[1955]: はい……。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay7 hide]
     $ show_sprites(("k 2 happy"))
@@ -579,7 +579,7 @@ label ch5_6_visit_1413:
     voice "ch5.6_s_021"
     s "H-haaai! Your ladyship!{#ch5_6_v9952}"
     # JA[9952]: は、は～～い！ / ご主人様！
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay1 hide]
     $ show_sprites(("s 1"))
@@ -785,7 +785,7 @@ label ch5_6_visit_1418:
     voice "ch5.6_s_029"
     s "Mmm, let's go with that.{#ch5_6_v9960}"
     # JA[9960]: まぁ、そういうことにしておきますか。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay2 hide]
     $ show_sprites(("s 1"))
@@ -1108,7 +1108,7 @@ label ch5_6_visit_1423:
     t "Yes.{#ch5_6_v15470}"
     # JA[15470]: うん。
     $ update_sympathy(30, char_key="tabitha")
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay5 hide]
     $ show_sprites(("t 5 happy"))
@@ -1215,7 +1215,7 @@ label ch5_6_visit_1428:
     voice "ch5.6_w_009"
     w "I think I talked too much. I'll go rest over there…{#ch5_6_v15882}"
     # JA[15882]: 少し話しすぎたみたいだな。 / わたしは奥で休んでることにしよう……。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay20 hide]
     $ show_sprites(("s 1 sad"))

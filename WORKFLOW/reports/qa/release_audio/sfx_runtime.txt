@@ -1,0 +1,267 @@
+p0isol/sfx100
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + sfx100
+[rpytest] [exc]     - files
+SFX100 blow.ogg sound audio/sfx/blow.ogg 0.05 0.21
+SFX100 blow_2.ogg sound audio/sfx/blow_2.ogg 0.05 0.21
+SFX100 close_door.ogg sound audio/sfx/close_door.ogg 0.05 0.21
+SFX100 door.ogg sound audio/sfx/door.ogg 0.04 0.2
+SFX100 knock_door.ogg sound audio/sfx/knock_door.ogg 0.05 0.21
+SFX100 open_door.ogg sound audio/sfx/open_door.ogg 0.05 0.21
+SFX100 punch.ogg sound audio/sfx/punch.ogg 0.04 0.2
+SFX100 read.ogg sound audio/sfx/read.ogg 0.05 0.21
+SFX100 sfx_0002.ogg sound audio/sfx/sfx_0002.ogg 0.05 0.21
+SFX100 sfx_0003.ogg sound audio/sfx/sfx_0003.ogg 0.05 0.21
+SFX100 sfx_0004.ogg sound audio/sfx/sfx_0004.ogg 0.04 0.2
+SFX100 sfx_0005.ogg sound audio/sfx/sfx_0005.ogg 0.05 0.21
+SFX100 sfx_0006.ogg sound audio/sfx/sfx_0006.ogg 0.05 0.21
+SFX100 sfx_0007.ogg sound audio/sfx/sfx_0007.ogg 0.04 0.2
+SFX100 sfx_0008.ogg sound audio/sfx/sfx_0008.ogg 0.05 0.21
+SFX100 sfx_0009.ogg sound audio/sfx/sfx_0009.ogg 0.05 0.21
+SFX100 sfx_0010.ogg sound audio/sfx/sfx_0010.ogg 0.04 0.2
+SFX100 sfx_0011.ogg sound audio/sfx/sfx_0011.ogg 0.05 0.21
+SFX100 sfx_0012.ogg sound audio/sfx/sfx_0012.ogg 0.05 0.21
+SFX100 sfx_0013.ogg sound audio/sfx/sfx_0013.ogg 0.04 0.2
+SFX100 sfx_0014.ogg sound audio/sfx/sfx_0014.ogg 0.05 0.21
+SFX100 sfx_0015.ogg sound audio/sfx/sfx_0015.ogg 0.05 0.21
+SFX100 sfx_0016.ogg sound audio/sfx/sfx_0016.ogg 0.04 0.2
+SFX100 sfx_0017.ogg sound audio/sfx/sfx_0017.ogg 0.05 0.21
+SFX100 sfx_0018.ogg sound audio/sfx/sfx_0018.ogg 0.05 0.21
+SFX100 sfx_0019.ogg sound audio/sfx/sfx_0019.ogg 0.04 0.2
+SFX100 sfx_0020.ogg sound audio/sfx/sfx_0020.ogg 0.05 0.21
+SFX100 sfx_0021.ogg sound audio/sfx/sfx_0021.ogg 0.05 0.21
+SFX100 sfx_0022.ogg sound audio/sfx/sfx_0022.ogg 0.04 0.2
+SFX100 sfx_0023.ogg sound audio/sfx/sfx_0023.ogg 0.05 0.21
+SFX100 sfx_0024.ogg sound audio/sfx/sfx_0024.ogg 0.05 0.21
+SFX100 sfx_0025.ogg sound audio/sfx/sfx_0025.ogg 0.04 0.2
+SFX100 sfx_0026.ogg sound audio/sfx/sfx_0026.ogg 0.05 0.21
+SFX100 sfx_0027.ogg sound audio/sfx/sfx_0027.ogg 0.05 0.21
+SFX100 sfx_0028.ogg sound audio/sfx/sfx_0028.ogg 0.04 0.2
+SFX100 sfx_0029.ogg sound audio/sfx/sfx_0029.ogg 0.05 0.21
+SFX100 sfx_0030.ogg sound audio/sfx/sfx_0030.ogg 0.05 0.21
+SFX100 sfx_0031.ogg sound audio/sfx/sfx_0031.ogg 0.04 0.2
+SFX100 sfx_0032.ogg sound audio/sfx/sfx_0032.ogg 0.05 0.21
+SFX100 sfx_0036.ogg se1 audio/sfx/sfx_0036.ogg 0.04 0.2
+SFX100 sfx_0037.ogg se1 audio/sfx/sfx_0037.ogg 0.04 0.2
+SFX100 sfx_0038.ogg sound audio/sfx/sfx_0038.ogg 0.05 0.21
+SFX100 sfx_0039.ogg se1 audio/sfx/sfx_0039.ogg 0.05 0.21
+SFX100 sfx_0040.ogg sound audio/sfx/sfx_0040.ogg 0.04 0.2
+SFX100 sfx_0041.ogg sound audio/sfx/sfx_0041.ogg 0.05 0.21
+SFX100 sfx_0042.ogg se1 audio/sfx/sfx_0042.ogg 0.02 0.18
+SFX100 sfx_0043.ogg se1 audio/sfx/sfx_0043.ogg 0.02 0.19
+SFX100 sfx_0044.ogg se1 audio/sfx/sfx_0044.ogg 0.03 0.19
+SFX100 sfx_0045.ogg se1 audio/sfx/sfx_0045.ogg 0.04 0.2
+SFX100 sfx_0047.ogg sound audio/sfx/sfx_0047.ogg 0.05 None
+SFX100 sfx_0048.ogg sound audio/sfx/sfx_0048.ogg 0.04 0.2
+SFX100 sfx_0049.ogg sound audio/sfx/sfx_0049.ogg 0.05 0.21
+SFX100 sfx_0050.ogg sound audio/sfx/sfx_0050.ogg 0.05 0.21
+SFX100 sfx_0051.ogg sound audio/sfx/sfx_0051.ogg 0.04 0.2
+SFX100 sfx_0052.ogg sound audio/sfx/sfx_0052.ogg 0.05 0.21
+SFX100 sfx_0053.ogg sound audio/sfx/sfx_0053.ogg 0.05 0.21
+SFX100 sfx_0054.ogg sound audio/sfx/sfx_0054.ogg 0.04 0.2
+SFX100 sfx_0055.ogg sound audio/sfx/sfx_0055.ogg 0.05 0.21
+SFX100 sfx_0056.ogg sound audio/sfx/sfx_0056.ogg 0.05 0.21
+SFX100 sfx_0057.ogg sound audio/sfx/sfx_0057.ogg 0.04 0.2
+SFX100 sfx_0058.ogg sound audio/sfx/sfx_0058.ogg 0.05 0.21
+SFX100 sfx_0059.ogg sound audio/sfx/sfx_0059.ogg 0.05 0.21
+SFX100 sfx_0060.ogg sound audio/sfx/sfx_0060.ogg 0.04 0.2
+SFX100 sfx_0061.ogg sound audio/sfx/sfx_0061.ogg 0.05 0.21
+SFX100 sfx_0062.ogg sound audio/sfx/sfx_0062.ogg 0.05 0.21
+SFX100 sfx_0063.ogg sound audio/sfx/sfx_0063.ogg 0.04 0.2
+SFX100 sfx_0064.ogg sound audio/sfx/sfx_0064.ogg 0.05 0.21
+SFX100 sfx_0065.ogg sound audio/sfx/sfx_0065.ogg 0.04 0.21
+SFX100 sfx_0066.ogg sound audio/sfx/sfx_0066.ogg 0.04 0.2
+SFX100 sfx_0067.ogg sound audio/sfx/sfx_0067.ogg 0.05 0.21
+SFX100 sfx_0068.ogg sound audio/sfx/sfx_0068.ogg 0.04 0.21
+SFX100 sfx_0069.ogg sound audio/sfx/sfx_0069.ogg 0.04 0.2
+SFX100 sfx_0070.ogg sound audio/sfx/sfx_0070.ogg 0.05 0.21
+SFX100 sfx_0071.ogg sound audio/sfx/sfx_0071.ogg 0.05 0.21
+SFX100 sfx_0072.ogg sound audio/sfx/sfx_0072.ogg 0.04 0.2
+SFX100 sfx_0073.ogg sound audio/sfx/sfx_0073.ogg 0.05 0.21
+SFX100 sfx_0074.ogg sound audio/sfx/sfx_0074.ogg 0.05 0.21
+SFX100 sfx_0075.ogg sound audio/sfx/sfx_0075.ogg 0.04 0.2
+SFX100 sfx_0076.ogg sound audio/sfx/sfx_0076.ogg 0.05 0.21
+SFX100 sfx_0077.ogg sound audio/sfx/sfx_0077.ogg 0.05 0.21
+SFX100 sfx_0078.ogg sound audio/sfx/sfx_0078.ogg 0.04 0.2
+SFX100 sfx_0080.ogg sound audio/sfx/sfx_0080.ogg 0.05 0.21
+SFX100 sfx_0081.ogg sound audio/sfx/sfx_0081.ogg 0.05 0.21
+SFX100 sfx_0082.ogg sound audio/sfx/sfx_0082.ogg 0.04 0.2
+SFX100 sfx_0085.ogg sound audio/sfx/sfx_0085.ogg 0.05 0.21
+SFX100 sfx_0086.ogg sound audio/sfx/sfx_0086.ogg 0.05 0.21
+SFX100 sfx_0087.ogg sound audio/sfx/sfx_0087.ogg 0.04 0.2
+SFX100 sfx_0088.ogg sound audio/sfx/sfx_0088.ogg 0.05 0.21
+SFX100 sfx_0089.ogg sound audio/sfx/sfx_0089.ogg 0.05 0.21
+SFX100 sfx_0090.ogg sound audio/sfx/sfx_0090.ogg 0.04 0.2
+SFX100 sfx_0091.ogg sound audio/sfx/sfx_0091.ogg 0.05 0.21
+SFX100 sfx_0092.ogg sound audio/sfx/sfx_0092.ogg 0.05 0.21
+SFX100 sfx_0093.ogg sound audio/sfx/sfx_0093.ogg 0.04 0.2
+SFX100 sfx_0094.ogg sound audio/sfx/sfx_0094.ogg 0.05 0.21
+SFX100 sfx_0095.ogg sound audio/sfx/sfx_0095.ogg 0.05 0.21
+SFX100 sfx_0101.ogg sound audio/sfx/sfx_0101.ogg 0.04 None
+SFX100 sfx_0102.ogg sound audio/sfx/sfx_0102.ogg 0.05 0.21
+SFX100 sfx_0103.ogg sound audio/sfx/sfx_0103.ogg 0.05 0.21
+SFX100 sfx_0104.ogg sound audio/sfx/sfx_0104.ogg 0.04 0.2
+SFX100 take_sword.ogg sound audio/sfx/take_sword.ogg 0.05 0.21
+[rpytest] [exc]     - files (42.039 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   103 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |   101 skipped |     0 not run
+[rpytest] Test cases : 15469 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15468 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 43.274 s
+[rpytest] Status: PASSED 
+
+
+sfxbird/bird13
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + bird13
+[rpytest] [exc]     - verify
+BIRD ch1_10: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch1_5: audio/sfx/sfx_0069.ogg 0.19
+BIRD ch2: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch2_6_morning: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch22_1_scene_806: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch23_1_scene_849: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch26_1_scene_934: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch3: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch3_8_213: audio/sfx/sfx_0069.ogg 0.19
+BIRD ch5: audio/sfx/sfx_0069.ogg 0.19
+BIRD ch6_s355: audio/sfx/sfx_0069.ogg 0.18
+BIRD ch6_s1439: audio/sfx/sfx_0069.ogg 0.19
+BIRD ch8: audio/sfx/sfx_0069.ogg 0.18
+LOOP script-ch10_3.rpy:415 audio/sfx/sfx_0044.ogg 0.09
+LOOP script-ch10_3.rpy:478 audio/sfx/sfx_0044.ogg 0.19
+LOOP script-ch10_3.rpy:518 audio/sfx/sfx_0044.ogg 0.29
+LOOP script-ch10_3.rpy:543 audio/sfx/sfx_0044.ogg 0.39
+LOOP script-ch10_3.rpy:580 audio/sfx/sfx_0044.ogg 0.48
+LOOP script-ch11_4.rpy:17 audio/sfx/sfx_0037.ogg 0.1
+LOOP script-ch11_4.rpy:187 audio/sfx/sfx_0037.ogg 0.2
+LOOP script-ch11_4.rpy:213 audio/sfx/sfx_0037.ogg 0.3
+LOOP script-ch11_4.rpy:248 audio/sfx/sfx_0037.ogg 0.39
+LOOP script-ch11_4.rpy:284 audio/sfx/sfx_0037.ogg 0.49
+LOOP script-ch12_3.rpy:382 audio/sfx/sfx_0037.ogg 0.59
+LOOP script-ch13_2.rpy:620 audio/sfx/sfx_0037.ogg 0.68
+LOOP script-ch13_2.rpy:684 audio/sfx/sfx_0037.ogg 0.78
+LOOP script-ch13_2.rpy:732 audio/sfx/sfx_0037.ogg 0.88
+LOOP script-ch13_2.rpy:772 audio/sfx/sfx_0037.ogg 0.98
+LOOP script-ch13_2.rpy:833 audio/sfx/sfx_0037.ogg 1.07
+LOOP script-ch14_2.rpy:67 audio/sfx/sfx_0037.ogg 1.17
+LOOP script-ch18_4.rpy:1278 audio/sfx/sfx_0042.ogg 0.1
+LOOP script-ch18_4.rpy:1369 audio/sfx/sfx_0042.ogg 0.2
+LOOP script-ch18_4.rpy:1395 audio/sfx/sfx_0042.ogg 0.29
+LOOP script-ch18_4.rpy:1416 audio/sfx/sfx_0042.ogg 0.39
+LOOP script-ch18_4.rpy:1439 audio/sfx/sfx_0042.ogg 0.49
+LOOP script-ch2_4b.rpy:188 audio/sfx/sfx_0044.ogg 0.1
+LOOP script-ch2_4b.rpy:243 audio/sfx/sfx_0044.ogg 0.19
+LOOP script-ch2_4b.rpy:285 audio/sfx/sfx_0044.ogg 0.29
+LOOP script-ch2_4b.rpy:337 audio/sfx/sfx_0044.ogg 0.39
+LOOP script-ch2_4b.rpy:381 audio/sfx/sfx_0044.ogg 0.49
+LOOP script-ch2_7.rpy:269 audio/sfx/sfx_0037.ogg 0.09
+LOOP script-ch2_7.rpy:277 audio/sfx/sfx_0037.ogg 0.19
+LOOP script-ch2_7.rpy:316 audio/sfx/sfx_0037.ogg 0.29
+LOOP script-ch2_7.rpy:346 audio/sfx/sfx_0037.ogg 0.39
+LOOP script-ch2_8.rpy:13 audio/sfx/sfx_0037.ogg 0.48
+LOOP script-ch2_8.rpy:39 audio/sfx/sfx_0037.ogg 0.58
+LOOP script-ch2_8.rpy:215 audio/sfx/sfx_0045.ogg 0.1
+LOOP script-ch22.rpy:481 audio/sfx/sfx_0039.ogg 0.1
+LOOP script-ch25_2.rpy:451 audio/sfx/sfx_0037.ogg 0.09
+LOOP script-ch25_4.rpy:243 audio/sfx/sfx_0037.ogg 0.19
+LOOP script-ch25_4.rpy:311 audio/sfx/sfx_0037.ogg 0.29
+LOOP script-ch25_4.rpy:347 audio/sfx/sfx_0037.ogg 0.38
+LOOP script-ch25_4.rpy:375 audio/sfx/sfx_0037.ogg 0.48
+LOOP script-ch25_4.rpy:411 audio/sfx/sfx_0037.ogg 0.58
+LOOP script-ch3_5.rpy:1005 audio/sfx/sfx_0044.ogg 0.1
+LOOP script-ch3_5.rpy:1053 audio/sfx/sfx_0044.ogg 0.19
+LOOP script-ch3_5.rpy:1083 audio/sfx/sfx_0044.ogg 0.29
+LOOP script-ch3_5.rpy:1112 audio/sfx/sfx_0044.ogg 0.39
+LOOP script-ch3_5.rpy:1138 audio/sfx/sfx_0044.ogg 0.49
+LOOP script-ch4_2b.rpy:29 audio/sfx/sfx_0044.ogg 0.58
+LOOP script-ch4_2b.rpy:68 audio/sfx/sfx_0044.ogg 0.68
+LOOP script-ch4_2b.rpy:117 audio/sfx/sfx_0044.ogg 0.78
+LOOP script-ch4_2b.rpy:154 audio/sfx/sfx_0044.ogg 0.87
+LOOP script-ch4_2b.rpy:177 audio/sfx/sfx_0044.ogg 0.97
+LOOP script-ch4_3.rpy:34 audio/sfx/sfx_0036.ogg 0.1
+LOOP script-ch4_3.rpy:270 audio/sfx/sfx_0036.ogg 0.2
+LOOP script-ch4_3.rpy:337 audio/sfx/sfx_0036.ogg 0.29
+LOOP script-ch4_3.rpy:372 audio/sfx/sfx_0036.ogg 0.39
+LOOP script-ch4_3.rpy:428 audio/sfx/sfx_0036.ogg 0.49
+LOOP script-ch4_4.rpy:98 audio/sfx/sfx_0037.ogg 0.1
+LOOP script-ch4_4.rpy:162 audio/sfx/sfx_0037.ogg 0.19
+LOOP script-ch4_4.rpy:195 audio/sfx/sfx_0037.ogg 0.29
+LOOP script-ch4_4.rpy:250 audio/sfx/sfx_0037.ogg 0.39
+LOOP script-ch4_4.rpy:281 audio/sfx/sfx_0037.ogg 0.49
+LOOP script-ch6_1.rpy:650 audio/sfx/sfx_0037.ogg 0.58
+LOOP script-ch6_1.rpy:1061 audio/sfx/sfx_0037.ogg 0.68
+LOOP script-ch6_1.rpy:1102 audio/sfx/sfx_0037.ogg 0.78
+LOOP script-ch6_1.rpy:1124 audio/sfx/sfx_0037.ogg 0.88
+LOOP script-ch6_1.rpy:1160 audio/sfx/sfx_0037.ogg 0.97
+LOOP script-ch6_1.rpy:1184 audio/sfx/sfx_0037.ogg 1.07
+LOOP script-ch6_2.rpy:8 audio/sfx/sfx_0037.ogg 1.17
+LOOP script-ch6_2.rpy:72 audio/sfx/sfx_0037.ogg 1.26
+LOOP script-ch6_2.rpy:93 audio/sfx/sfx_0037.ogg 1.36
+LOOP script-ch6_2.rpy:116 audio/sfx/sfx_0037.ogg 1.46
+LOOP script-ch6_2.rpy:146 audio/sfx/sfx_0037.ogg 1.56
+LOOP script-ch6_2.rpy:175 audio/sfx/sfx_0037.ogg 1.65
+LOOP script-ch6_2.rpy:190 audio/sfx/sfx_0043.ogg 0.09
+LOOP script-ch6_2.rpy:259 audio/sfx/sfx_0043.ogg 0.19
+LOOP script-ch6_2.rpy:273 audio/sfx/sfx_0043.ogg 0.29
+LOOP script-ch6_2.rpy:287 audio/sfx/sfx_0043.ogg 0.38
+LOOP script-ch6_2.rpy:309 audio/sfx/sfx_0043.ogg 0.48
+LOOP script-ch6_3.rpy:106 audio/sfx/sfx_0037.ogg 0.1
+LOOP script-ch6_3.rpy:154 audio/sfx/sfx_0037.ogg 0.2
+LOOP script-ch6_3.rpy:174 audio/sfx/sfx_0037.ogg 0.29
+LOOP script-ch6_3.rpy:196 audio/sfx/sfx_0037.ogg 0.39
+LOOP script-ch6_3.rpy:215 audio/sfx/sfx_0037.ogg 0.49
+SFX_END 13 83 True
+[rpytest] [exc]     - verify (97.479 s [01:37])
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   100 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |    98 skipped |     0 not run
+[rpytest] Test cases : 15466 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15465 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     3 |     3 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 98.731 s [01:38]
+[rpytest] Status: PASSED 
+
+
+p0isol/test
+
+[rpytest] Starting test run
+[rpytest] Platform:      Windows-11-10.0.26100-SP0
+[rpytest] Python:        3.12.7
+[rpytest] Ren'Py:        Ren'Py 8.6.3.26121502+nightly
+[rpytest] Game Version:  0.1.2
+
+[rpytest] [exc] + global
+[rpytest] [exc]   + qa_ps2_audio
+[rpytest] [exc]     - routes
+PS2 wait elapsed 0.5619999999762513
+[rpytest] [exc]     - routes (43.223 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:   103 |     2 passed |     0 xfailed |     0 failed |     0 xpassed |   101 skipped |     0 not run
+[rpytest] Test cases : 15469 |     1 passed |     0 xfailed |     0 failed |     0 xpassed | 15468 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    33 |    33 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 44.451 s
+[rpytest] Status: PASSED 
+
+

@@ -292,7 +292,7 @@ label ch21_4_scene_1497:
     $ show_sprites(("s 1 sad",))
     th "What on earth could be so secret that she'd go this far?{#ch21_s_191}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -596,7 +596,7 @@ label ch21_4_scene_1502:
     $ show_sprites(("s 1 angry",))
     th "Wait—I never found out about the herbs!{#ch21_s_209}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -821,7 +821,7 @@ label ch21_4_scene_1507:
     voice "ch21_s_225"
     s "Whoa, she left the room… What's going to become of me…{#ch21_s_225}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1091,7 +1091,7 @@ label ch21_4_scene_1512:
     $ show_sprites(("s 1 sad",))
     th "Haruna… What are they going to teach you…{#ch21_s_242}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

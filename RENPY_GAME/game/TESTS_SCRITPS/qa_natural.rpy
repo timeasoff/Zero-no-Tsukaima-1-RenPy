@@ -14,6 +14,10 @@ init 999 python:
         def qa_values():
             return [get_sympathy(c) for c in qa_names]
         def qa_seen(name, abnormal):
+            if name == "ch5_7":
+                # Extra events can change the count after the route has been locked.
+                store.qa_route_at_choice = 1 if zero_tundele_count >= 4 else max(
+                    [6,4,5,3,2,1], key=lambda n: qa_values()[n-1])
             if name == "start" and os.getenv("ZNT_QA_SEED"):
                 renpy.random.seed(int(os.environ["ZNT_QA_SEED"]))
                 zero_extra_rng.seed(int(os.environ["ZNT_QA_SEED"]))
@@ -168,7 +172,7 @@ testsuite qa_natural:
             assert eval (zero_route in persistent.completed_routes)
             if eval (os.getenv("ZNT_CLEAR_BEFORE") is not None):
                 assert eval (persistent.completed_routes == set(map(int, os.environ["ZNT_CLEAR_BEFORE"])) | {zero_route})
-            assert eval (zero_route == (1 if zero_tundele_count >= 4 else max([6,4,5,3,2,1], key=lambda n: qa_values()[n-1])))
+            assert eval (zero_route == getattr(store, "qa_route_at_choice", 1 if zero_tundele_count >= 4 else max([6,4,5,3,2,1], key=lambda n: qa_values()[n-1])))
             assert eval (qa_explore or zero_route == qa_names.index(qa_goal)+1)
             assert eval (os.getenv("ZNT_SAVE_TEST") != "roundtrip" or qa_roundtrip.state["count"] == 2)
             assert eval (os.getenv("ZNT_SAVE_TEST") != "restart" or qa_roundtrip.state["count"] == 1)

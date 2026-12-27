@@ -56,7 +56,7 @@ label ch26_2_scene_944:
     voice "ch26_s_060"
     s "Yeess.{#ch26_s_060}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -207,7 +207,7 @@ label ch26_2_scene_945:
     voice "ch26_h_007"
     h "I see…{#ch26_h_007}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]
@@ -548,7 +548,7 @@ label ch26_2_scene_950:
     # タバサ：……。
     t "…{#ch26_t_019}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [LAYER    lay0     hide]

@@ -185,7 +185,7 @@ label ch12_3_scene_537:
     voice "ch12_w_012"
     w "You two… brace yourselves!{#ch12_w_012}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -348,9 +348,11 @@ label ch12_3_scene_538:
     voice "ch12_s_084"
     s "Good work… Louise.{#ch12_s_084}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=4000]
-    stop music fadeout 1.0
+    $ show_sprites(None)
+    $ dissolve_fx("black", duration=4.0, stop_music=True, music_fadeout=4.0, window_hide=True)
+    pause 1.0
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -435,7 +437,7 @@ label ch12_3_scene_539:
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：よ、よお、サイト。  [voice 0]
-    # voice id 0 — нет аудио, строка voice пропущена
+    voice "ch12_ak_055"
     ak "H-Hey, Saito.{#ch12_ak_055}"
 
     # アキナ：あいかわらずバカ面を下げているわね。  [voice 1]
@@ -889,7 +891,7 @@ label ch12_3_scene_543:
     voice "ch12_s_134"
     s "Spare me…{#ch12_s_134}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

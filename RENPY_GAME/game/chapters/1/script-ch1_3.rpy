@@ -20,8 +20,8 @@ label ch1_3:
 label si_room_ch1_3:
     $ fade_fx("hallway_night", new_music="t6", sprites=("s 1"))
     
-    play sound knock_door
-    pause(1)
+    play sound sfx_0082
+    $ ps2_wait_se0()
     voice "ch1.3_si_001"
     si "Yes?"
 
@@ -171,7 +171,12 @@ label si_room_ch1_3:
     voice "ch1.3_s_034"
     s "Ah, good night, Siesta."
 
-    call open_door("left", stop_music=True) from _call_open_door_2
+    play sound sfx_0057
+    $ ps2_wait_se0()
+    play sound sfx_0056
+    stop se1
+    stop music fadeout 1.0
+    call open_door("left", scripted_audio=True) from _call_open_door_2
 
     return
 label l_room_ch1_3:

@@ -281,7 +281,7 @@ label ch4_2:
 
     th "Now then, what should I do…{#ch4.2_th_225}"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][BG hide]
     stop music fadeout 1.0
 
@@ -568,7 +568,7 @@ label ch4_2_l_1346:
 
     th "What on earth's gotten into her?"
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay1 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
     $ ch4_2_visited.add("louise_room")
@@ -903,7 +903,7 @@ label ch4_2_235:
 
     th "And so, at last, we set out from the Academy of Magic."
 
-    stop sound
+    stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay10 hide][lay5 hide][BG hide]
     stop music fadeout 1.0
 

@@ -1,0 +1,102 @@
+﻿path,line,before,after
+RENPY_GAME\game\chapters\0\script-ch0.rpy,7,"$ blow_fx(new_music=""t23"", music_fadein=2)","$ blow_fx(sound=None, new_music=""t23"", music_fadein=2)"
+RENPY_GAME\game\chapters\1\script-ch1_1.rpy,310,$ hit_fx(),"$ hit_fx(sound=""sfx_0062"")"
+RENPY_GAME\game\chapters\1\script-ch1_1.rpy,607,"$ hit_fx(sprites=(""l 1 angry"", ""s 3 angry""))","$ hit_fx(sound=""sfx_0062"", sprites=(""l 1 angry"", ""s 3 angry""))"
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,4,,    play sound sfx_0069
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,381,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,431,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,434,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,439,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,442,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,454,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,459,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,486,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,491,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,496,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,515,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,536,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,542,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,547,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,553,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,573,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,579,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_10.rpy,584,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_4.rpy,41,,    play sound sfx_0059
+RENPY_GAME\game\chapters\1\script-ch1_5.rpy,4,,    play sound sfx_0069
+RENPY_GAME\game\chapters\1\script-ch1_5.rpy,243,"$ scene_fx(""hit flash"", sound=""punch"", duration=(0.3, 3), sprites=(""si 1 sad"", ""s 5 sad""))","$ scene_fx(""hit flash"", sound=""sfx_0087"", duration=(0.3, 3), sprites=(""si 1 sad"", ""s 5 sad""))"
+RENPY_GAME\game\chapters\1\script-ch1_6.rpy,506,play sound blow_2,play sound sfx_0095
+RENPY_GAME\game\chapters\1\script-ch1_8.rpy,155,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_8.rpy,162,play sound read,play sound sfx_0072
+RENPY_GAME\game\chapters\1\script-ch1_8.rpy,305,play sound knock_door,play sound sfx_0082
+RENPY_GAME\game\chapters\1\script-ch1_8.rpy,683,"$ scene_fx(""blow flash"", sound=""blow_2"", duration=(0.5, 4), sprites=(""l 1"", ""s 1 sad""), stop_music=True, music_fadeout=4.0)","$ scene_fx(""blow flash"", sound=""sfx_0095"", duration=(0.5, 4), sprites=(""l 1"", ""s 1 sad""), stop_music=True, music_fadeout=4.0)"
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,231,,    play sound sfx_0055
+RENPY_GAME\game\chapters\2\script-ch2_1.rpy,12,,    play sound sfx_0069
+RENPY_GAME\game\chapters\2\script-ch2_2.rpy,254,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_2.rpy,471,"$ hit_fx(sprites=(""l 3 angry"", ""s 3 sad""))","$ hit_fx(sound=""sfx_0062"", sprites=(""l 3 angry"", ""s 3 sad""))"
+RENPY_GAME\game\chapters\2\script-ch2_3.rpy,263,"$ scene_fx((""blow"", ""flash""), None, duration=(0.7, 0.5), stop_music=True, new_music=""t27"")","$ scene_fx((""blow"", ""flash""), None, sound=""sfx_0063"", duration=(0.7, 0.5), stop_music=True, new_music=""t27"")"
+RENPY_GAME\game\chapters\2\script-ch2_3.rpy,300,play sound take_sword,play sound sfx_0065
+RENPY_GAME\game\chapters\2\script-ch2_3.rpy,375,"$ scene_fx((""blow"", ""flash""), None, duration=(0.7, 0.5), stop_music=True, new_music=""t26"")","$ scene_fx((""blow"", ""flash""), None, sound=""sfx_0063"", duration=(0.7, 0.5), stop_music=True, new_music=""t26"")"
+RENPY_GAME\game\chapters\2\script-ch2_3.rpy,417,"$ scene_fx((""blow"", ""flash""), None, duration=(0.7, 0.5))","$ scene_fx((""blow"", ""flash""), None, sound=""sfx_0063"", duration=(0.7, 0.5))"
+RENPY_GAME\game\chapters\2\script-ch2_3.rpy,439,"$ scene_fx((""blow"", ""flash""), None, duration=(0.7, 0.5))","$ scene_fx((""blow"", ""flash""), None, sound=""sfx_0063"", duration=(0.7, 0.5))"
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,355,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,492,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_5.rpy,156,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_5.rpy,162,play sound close_door,play sound sfx_0056
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,10,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,142,play sound knock_door,play sound sfx_0082
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,156,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,160,play sound close_door,play sound sfx_0056
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,323,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,327,play sound close_door,play sound sfx_0056
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,338,play sound knock_door,play sound sfx_0082
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,355,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,359,play sound close_door,play sound sfx_0056
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,515,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,519,play sound close_door,play sound sfx_0056
+RENPY_GAME\game\chapters\2\script-ch2_6.rpy,217,"$ fade_fx(""sky"", new_music=""t4"", type=""cg"")","$ fade_fx(""sky"", type=""cg"")"
+RENPY_GAME\game\chapters\2\script-ch2_6.rpy,218,,    play sound sfx_0069
+RENPY_GAME\game\chapters\2\script-ch2_6.rpy,219,,"    $ play_bgm(""t4"", fadein=0.0)"
+RENPY_GAME\game\chapters\2\script-ch2_6.rpy,344,"# Удар (SE +62, vibrate(2), +61) + белая вспышка — спрайты меняются под ней","# PS2 1035: SE 62, vibration, SE 61."
+RENPY_GAME\game\chapters\2\script-ch2_6.rpy,345,,            play sound sfx_0062
+RENPY_GAME\game\chapters\2\script-ch2_6.rpy,346,,            pause 0.1
+RENPY_GAME\game\chapters\2\script-ch2_6.rpy,347,"$ scene_fx(""hit flash"", sound=""punch"", duration=(0.3, 2), sprites=(""l 6 angry"", ""s 3 sad""))","$ scene_fx(""hit flash"", sound=""sfx_0061"", duration=(0.3, 2), sprites=(""l 6 angry"", ""s 3 sad""))"
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,72,play sound knock_door,play sound sfx_0082
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,13,,    play sound sfx_0069
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,262,play sound close_door,play sound sfx_0056
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,32,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,50,play sound close_door,play sound sfx_0056
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,224,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,18,,    play sound sfx_0057
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,160,,    play sound sfx_0056
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,141,,    play sound sfx_0055
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,345,,    play sound sfx_0058
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,369,# Кирхэ говорит изнутри комнаты — спрайта ещё нет,"# PS2 scene 178: three knocks, spaced 500 ms apart."
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,370,,    play sound sfx_0082
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,371,,    pause 0.5
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,372,,    play sound sfx_0082
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,373,,    pause 0.5
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,374,,    play sound sfx_0082
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,388,,    play sound sfx_0056
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,704,,    play sound sfx_0057
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,705,,    pause 1.0
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,706,,    play sound sfx_0056
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,223,,    play sound sfx_0056
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,231,,    play sound sfx_0056
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,234,stop sound,stop se1
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,214,# [VIBRATE    vibrate(3)] — SE не портируется,# PS2 scene 262: SE 63 before vibration.
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,216,,    play sound sfx_0063
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,295,,    play sound sfx_0082
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,303,,    play sound sfx_0057
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,307,,    play sound sfx_0056
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,154,,    play sound sfx_0064
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,308,,    play sound sfx_0064
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,75,,    play sound sfx_0064
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,208,,    play sound sfx_0064
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,75,,    play sound sfx_0064
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,223,,    play sound sfx_0064
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,557,,    play sound sfx_0069
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,926,,    play sound sfx_0069
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,460,,    play sound sfx_0095
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,43,,    play sound sfx_0069
+RENPY_GAME\game\scripts\features\helpers.rpy,16,play sound open_door,play sound sfx_0057
+RENPY_GAME\game\scripts\features\helpers.rpy,27,play sound close_door,play sound sfx_0056

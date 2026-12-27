@@ -173,7 +173,7 @@ label ch14_3_map599:
         {"text": "In front of the castle", "target": "ch14_4_scene_1492", "jump": True},
     ], music="t26", background="images/bg/room_bed_night.webp", visited=ch14_3_map599_seen)
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -755,7 +755,7 @@ label ch14_3_scene_608:
     voice "ch14_m_009"
     m "I-I'm checking now, wait a moment!{#ch14_m_009}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay3     hide]

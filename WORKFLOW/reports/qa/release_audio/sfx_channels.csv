@@ -1,0 +1,343 @@
+﻿path,prior_line,line,before,after,source_candidates
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,329,329,stop sound,stop se1,11/0435@171
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,513,513,stop sound,stop se1,11/0437@269
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,552,552,stop sound,stop se1,11/0438@293
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,592,592,stop sound,stop se1,11/0439@319 11/0440@334
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,605,605,stop sound,stop se1,11/0439@319 11/0440@334
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,1198,1198,stop sound,stop se1,11/0445@614 11/0446@635
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,1229,1229,stop sound,stop se1,11/0445@614 11/0446@635
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,478,478,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,517,518,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,541,543,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,577,580,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\11\script-ch11_1.rpy,262,262,stop sound,stop se1,12/0471@161
+RENPY_GAME\game\chapters\11\script-ch11_2.rpy,231,231,stop sound,stop se1,12/0472@286
+RENPY_GAME\game\chapters\11\script-ch11_2.rpy,577,577,stop sound,stop se1,12/0477@485
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,286,286,stop sound,stop se1,12/0482@627
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,449,449,stop sound,stop se1,12/0483@702
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,587,587,stop sound,stop se1,12/0484@784
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,868,868,stop sound,stop se1,12/0489@934
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,933,933,stop sound,stop se1,12/0491@973 12/0492@988 12/0493@1004 12/0494@1018
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,952,952,stop sound,stop se1,12/0491@973 12/0492@988 12/0493@1004 12/0494@1018
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,974,974,stop sound,stop se1,12/0491@973 12/0492@988 12/0493@1004 12/0494@1018
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,989,989,stop sound,stop se1,12/0491@973 12/0492@988 12/0493@1004 12/0494@1018
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,1097,1097,stop sound,stop se1,12/0496@1072
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,1138,1138,stop sound,stop se1,12/0497@1096
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,1167,1167,stop sound,stop se1,12/0498@1117 12/0499@1133
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,1184,1184,stop sound,stop se1,12/0498@1117 12/0499@1133
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,390,390,stop sound,stop se1,12/0504@1327
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,503,503,stop sound,stop se1,12/0506@1383
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,537,537,stop sound,stop se1,12/0507@1407
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,573,573,stop sound,stop se1,12/0508@1432 12/0509@1450
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,590,590,stop sound,stop se1,12/0508@1432 12/0509@1450
+RENPY_GAME\game\chapters\11\script-ch11_5.rpy,236,236,stop sound,stop se1,12/1183@1667
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,152,152,stop sound,stop se1,13/0511@100
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,197,197,stop sound,stop se1,13/0512@125
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,238,238,stop sound,stop se1,13/0513@149 13/0514@165
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,255,255,stop sound,stop se1,13/0513@149 13/0514@165
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,317,317,stop sound,stop se1,13/0515@206
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,716,716,stop sound,stop se1,13/0517@415
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,92,92,stop sound,stop se1,13/0525@621
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,325,325,stop sound,stop se1,13/0526@747
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,666,666,stop sound,stop se1,13/0531@928
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,819,819,stop sound,stop se1,13/0532@995
+RENPY_GAME\game\chapters\12\script-ch12_3.rpy,188,188,stop sound,stop se1,13/0537@1176
+RENPY_GAME\game\chapters\12\script-ch12_3.rpy,351,351,stop sound,stop se1,13/0538@1273
+RENPY_GAME\game\chapters\12\script-ch12_3.rpy,892,892,stop sound,stop se1,13/0543@1547
+RENPY_GAME\game\chapters\12\script-ch12_4.rpy,430,430,stop sound,stop se1,13/0548@1775
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,504,504,stop sound,stop se1,14/0553@270
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,708,708,stop sound,stop se1,14/0558@377
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,1063,1063,stop sound,stop se1,14/0563@545
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,123,123,stop sound,stop se1,14/1469@1260
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,390,390,stop sound,stop se1,14/1474@1384
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,605,605,stop sound,stop se1,14/1479@1489
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,842,842,stop sound,stop se1,14/1484@1606 14/1484@1608
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,311,311,stop sound,stop se1,14/0572@747
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,600,600,stop sound,stop se1,14/0577@895
+RENPY_GAME\game\chapters\13\script-ch13_4.rpy,557,557,stop sound,stop se1,14/1188@1204
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,256,256,stop sound,stop se1,15/0582@159
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,503,503,stop sound,stop se1,15/0587@279
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,635,635,stop sound,stop se1,15/0588@334
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,870,870,stop sound,stop se1,15/0593@520
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,1114,1114,stop sound,stop se1,15/0598@669
+RENPY_GAME\game\chapters\14\script-ch14_2.rpy,51,51,stop sound,stop se1,15/1485@1687
+RENPY_GAME\game\chapters\14\script-ch14_2.rpy,118,118,stop sound,stop se1,15/1486@1719 15/1486@1721
+RENPY_GAME\game\chapters\14\script-ch14_2.rpy,175,175,stop sound,stop se1,15/1487@1750
+RENPY_GAME\game\chapters\14\script-ch14_2.rpy,272,272,stop sound,stop se1,15/1488@1792
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,176,176,stop sound,stop se1,15/0599@740
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,758,758,stop sound,stop se1,15/0608@1102
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,380,380,stop sound,stop se1,15/0613@1287
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,713,713,stop sound,stop se1,15/0618@1486 15/1488@1792
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,805,805,stop sound,stop se1,15/1489@1829
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,876,876,stop sound,stop se1,15/1490@1867
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,977,977,stop sound,stop se1,15/0618@1486 15/1491@1913 15/1492@1936
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,1013,1013,stop sound,stop se1,15/0618@1486 15/1491@1913 15/1492@1936
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,1345,1345,stop sound,stop se1,15/1193@1658
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,491,491,stop sound,stop se1,16/0623@294
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,791,791,stop sound,stop se1,16/0628@456
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,94,94,stop sound,stop se1,16/0633@589
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,225,225,stop sound,stop se1,16/0634@667
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,362,362,stop sound,stop se1,16/0635@741
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,715,715,stop sound,stop se1,16/0640@914
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,862,862,stop sound,stop se1,16/0641@983
+RENPY_GAME\game\chapters\15\script-ch15_3.rpy,722,722,stop sound,stop se1,16/0653@1391
+RENPY_GAME\game\chapters\15\script-ch15_4.rpy,228,228,stop sound,stop se1,16/0654@1524
+RENPY_GAME\game\chapters\15\script-ch15_4.rpy,533,533,stop sound,stop se1,16/0659@1701
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,357,357,stop sound,stop se1,17/0661@195
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,405,405,stop sound,stop se1,17/0662@225
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,481,481,stop sound,stop se1,17/0663@267
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,981,981,stop sound,stop se1,17/0669@534
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,488,488,stop sound,stop se1,18/0674@269
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,926,926,stop sound,stop se1,18/0679@510
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,27,27,stop sound,stop se1,18/0684@634
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,330,330,stop sound,stop se1,18/0689@810
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,614,614,stop sound,stop se1,18/0694@950 18/0695@968
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,639,639,stop sound,stop se1,18/0694@950 18/0695@968
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,1006,1006,stop sound,stop se1,18/1198@1105
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,349,349,stop sound,stop se1,19/0700@209
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,971,971,stop sound,stop se1,19/0705@531
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,286,286,stop sound,stop se1,19/0706@706
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,595,595,stop sound,stop se1,19/0707@879
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,1170,1170,stop sound,stop se1,19/0712@1182
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,169,169,stop sound,stop se1,19/0717@1328
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,316,316,stop sound,stop se1,19/0722@1415
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,312,312,stop sound,stop se1,19/0727@1590
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,638,638,stop sound,stop se1,19/0732@1759
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,1199,1199,stop sound,stop se1,19/0737@2016 19/0738@2038
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,1234,1234,stop sound,stop se1,19/0737@2016 19/0738@2038
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,347,347,stop sound,stop se1,20/0743@171
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,650,650,stop sound,stop se1,20/0748@324
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,891,891,stop sound,stop se1,20/0749@439
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,95,95,stop sound,stop se1,20/0750@483
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,485,485,stop sound,stop se1,20/0756@681
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,568,568,stop sound,stop se1,20/0757@724 20/0758@735
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,579,579,stop sound,stop se1,20/0757@724 20/0758@735
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,819,819,stop sound,stop se1,20/0762@853
+RENPY_GAME\game\chapters\19\script-ch19_3.rpy,206,206,stop sound,stop se1,20/0764@1050
+RENPY_GAME\game\chapters\19\script-ch19_3.rpy,862,862,stop sound,stop se1,20/0768@1387
+RENPY_GAME\game\chapters\2\script-ch2_4.rpy,118,118,stop sound,stop se1,03/0100@1655
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,243,243,,            $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,284,285,,            $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,335,337,,            $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,378,381,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\2\script-ch2_5.rpy,432,432,stop sound,stop se1,03/0120@2570
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,316,316,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,345,346,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,13,13,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\20\script-ch20.rpy,479,479,stop sound,stop se1,21/0769@220
+RENPY_GAME\game\chapters\20\script-ch20.rpy,891,891,stop sound,stop se1,21/0770@425
+RENPY_GAME\game\chapters\21\script-ch21_1.rpy,743,743,stop sound,stop se1,22/0775@386
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,174,174,stop sound,stop se1,22/0780@676
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,546,546,stop sound,stop se1,22/0785@854
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,51,51,stop sound,stop se1,22/0790@1069
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,271,271,stop sound,stop se1,22/0795@1177
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,687,687,stop sound,stop se1,22/0804@1446
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,768,768,stop sound,stop se1,22/0805@1484
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,1211,1211,stop sound,stop se1,22/1208@1674
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,295,295,stop sound,stop se1,22/1497@1831
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,599,599,stop sound,stop se1,22/1502@2000
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,824,824,stop sound,stop se1,22/1507@2116
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,1094,1094,stop sound,stop se1,22/1512@2250
+RENPY_GAME\game\chapters\22\script-ch22.rpy,319,319,stop sound,stop se1,23/0810@201
+RENPY_GAME\game\chapters\22\script-ch22.rpy,465,465,stop sound,stop se1,23/0811@269
+RENPY_GAME\game\chapters\22\script-ch22.rpy,894,894,stop sound,stop se1,23/0816@513
+RENPY_GAME\game\chapters\22\script-ch22_2.rpy,489,489,stop sound,stop se1,23/0817@795
+RENPY_GAME\game\chapters\22\script-ch22_2.rpy,659,659,stop sound,stop se1,23/0818@881
+RENPY_GAME\game\chapters\22\script-ch22_2.rpy,986,986,stop sound,stop se1,23/0823@1072
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,330,330,stop sound,stop se1,23/0828@1237
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,665,665,stop sound,stop se1,23/0833@1395
+RENPY_GAME\game\chapters\22\script-ch22_4.rpy,51,51,stop sound,stop se1,23/0838@1544
+RENPY_GAME\game\chapters\22\script-ch22_4.rpy,373,373,stop sound,stop se1,23/0843@1705
+RENPY_GAME\game\chapters\22\script-ch22_4.rpy,825,825,stop sound,stop se1,23/0848@1917
+RENPY_GAME\game\chapters\22\script-ch22_5.rpy,423,423,stop sound,stop se1,23/1213@2116
+RENPY_GAME\game\chapters\23\script-ch23.rpy,222,222,stop sound,stop se1,24/0853@137
+RENPY_GAME\game\chapters\23\script-ch23.rpy,420,420,stop sound,stop se1,24/0858@227
+RENPY_GAME\game\chapters\23\script-ch23.rpy,710,710,stop sound,stop se1,24/0866@391
+RENPY_GAME\game\chapters\23\script-ch23.rpy,951,951,stop sound,stop se1,24/0867@531
+RENPY_GAME\game\chapters\23\script-ch23_2.rpy,332,332,stop sound,stop se1,24/0872@688
+RENPY_GAME\game\chapters\23\script-ch23_2.rpy,542,542,stop sound,stop se1,24/0873@773
+RENPY_GAME\game\chapters\23\script-ch23_2.rpy,756,756,stop sound,stop se1,24/0878@891
+RENPY_GAME\game\chapters\23\script-ch23_3.rpy,189,189,stop sound,stop se1,24/0883@993
+RENPY_GAME\game\chapters\23\script-ch23_3.rpy,600,600,stop sound,stop se1,24/0888@1199
+RENPY_GAME\game\chapters\23\script-ch23_3.rpy,945,945,stop sound,stop se1,24/0893@1382
+RENPY_GAME\game\chapters\24\script-ch24.rpy,488,488,stop sound,stop se1,25/0898@308
+RENPY_GAME\game\chapters\24\script-ch24.rpy,1037,1037,stop sound,stop se1,25/0902@599
+RENPY_GAME\game\chapters\25\script-ch25.rpy,501,501,stop sound,stop se1,26/0907@251
+RENPY_GAME\game\chapters\25\script-ch25.rpy,748,748,stop sound,stop se1,26/0912@377
+RENPY_GAME\game\chapters\25\script-ch25.rpy,963,963,stop sound,stop se1,26/0917@477
+RENPY_GAME\game\chapters\25\script-ch25_2.rpy,358,358,stop sound,stop se1,26/0922@634
+RENPY_GAME\game\chapters\25\script-ch25_2.rpy,748,748,stop sound,stop se1,26/0931@881
+RENPY_GAME\game\chapters\25\script-ch25_2.rpy,872,872,stop sound,stop se1,26/0932@947
+RENPY_GAME\game\chapters\25\script-ch25_3.rpy,505,505,stop sound,stop se1,26/0933@1173
+RENPY_GAME\game\chapters\25\script-ch25_3.rpy,810,810,stop sound,stop se1,26/1218@1310
+RENPY_GAME\game\chapters\25\script-ch25_4.rpy,228,228,stop sound,stop se1,26/1517@1423
+RENPY_GAME\game\chapters\25\script-ch25_4.rpy,702,702,stop sound,stop se1,26/1527@1650
+RENPY_GAME\game\chapters\25\script-ch25_4.rpy,923,923,stop sound,stop se1,26/1532@1762
+RENPY_GAME\game\chapters\26\script-ch26.rpy,428,428,stop sound,stop se1,27/0938@226
+RENPY_GAME\game\chapters\26\script-ch26.rpy,804,804,stop sound,stop se1,27/0939@483
+RENPY_GAME\game\chapters\26\script-ch26_2.rpy,59,59,stop sound,stop se1,27/0944@635
+RENPY_GAME\game\chapters\26\script-ch26_2.rpy,210,210,stop sound,stop se1,27/0945@715
+RENPY_GAME\game\chapters\26\script-ch26_2.rpy,551,551,stop sound,stop se1,27/0950@875
+RENPY_GAME\game\chapters\26\script-ch26_3.rpy,133,133,stop sound,stop se1,27/0955@1150
+RENPY_GAME\game\chapters\26\script-ch26_3.rpy,552,552,stop sound,stop se1,27/0960@1377
+RENPY_GAME\game\chapters\26\script-ch26_4.rpy,195,195,stop sound,stop se1,27/0965@1581
+RENPY_GAME\game\chapters\26\script-ch26_4.rpy,680,680,stop sound,stop se1,27/0966@1789
+RENPY_GAME\game\chapters\26\script-ch26_4b.rpy,404,404,stop sound,stop se1,27/0971@1999
+RENPY_GAME\game\chapters\26\script-ch26_5.rpy,374,374,stop sound,stop se1,27/1223@2169
+RENPY_GAME\game\chapters\27\script-ch27.rpy,768,768,stop sound,stop se1,28/0980@398
+RENPY_GAME\game\chapters\27\script-ch27_2.rpy,53,53,stop sound,stop se1,28/0985@582
+RENPY_GAME\game\chapters\27\script-ch27_2.rpy,706,706,stop sound,stop se1,28/0991@875
+RENPY_GAME\game\chapters\27\script-ch27_2.rpy,734,734,stop sound,stop se1,28/0992@895
+RENPY_GAME\game\chapters\27\script-ch27_2.rpy,885,885,stop sound,stop se1,28/0993@959
+RENPY_GAME\game\chapters\27\script-ch27_3.rpy,375,375,stop sound,stop se1,28/0998@1173
+RENPY_GAME\game\chapters\28\script-ch28.rpy,834,834,stop sound,stop se1,29/1007@407
+RENPY_GAME\game\chapters\28\script-ch28_1.rpy,436,436,stop sound,stop se1,29/1008@622
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,32,,play sound sfx_0057,,duplicate in 147/151
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,50,,play sound sfx_0056,,duplicate in 147/151
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,223,221,# (waitSEStop не портируется — нереализуемый вызов),# The source waits once before hiding the sprites.,
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,224,,play sound sfx_0057,,duplicate in 147/151
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,257,254,stop sound,stop se1,04/0151@580
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,343,340,stop sound,stop se1,04/0152@627
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,142,142,# [SE se0 play=+59/+55] — не портируется (см. отчёт),# SE 59 completes before SE 55.,
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,710,710,stop sound,stop se1,04/1326@4131
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,1053,1053,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,1082,1083,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,1110,1112,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,1135,1138,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,399,399,stop sound,stop se1,04/0191@1930
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,511,511,stop sound,stop se1,04/0201@2252
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,747,747,stop sound,stop se1,04/0206@2404
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,323,323,stop sound,stop se1,04/0211@2598
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,389,389,stop sound,stop se1,04/0212@2641 04/0213@2667
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,410,410,stop sound,stop se1,04/0212@2641 04/0213@2667
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,642,642,stop sound,stop se1,04/1060@2895
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,684,684,stop sound,stop se1,04/1061@2927
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,720,720,stop sound,stop se1,04/1062@2960
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,194,194,stop sound,stop se1,04/1068@3079
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,371,371,stop sound,stop se1,04/1073@3205
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,577,577,stop sound,stop se1,04/1078@3326
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,713,713,stop sound,stop se1,04/1083@3420
+RENPY_GAME\game\chapters\4\script-ch4_1.rpy,506,506,stop sound,stop se1,05/0223@276
+RENPY_GAME\game\chapters\4\script-ch4_1.rpy,743,743,stop sound,stop se1,05/0224@403
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,284,284,stop sound,stop se1,05/0225@541 05/1103@3201
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,571,571,stop sound,stop se1,05/0225@541 05/1346@3333
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,906,906,stop sound,stop se1,05/0235@847
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,68,68,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,116,117,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,152,154,,    $ ps2_ambience(audio.sfx_0044),SE1 reset
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,392,395,stop sound,stop se1,05/1356@3568
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,615,618,stop sound,stop se1,05/1361@3720
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,854,857,stop sound,stop se1,05/1366@3847
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,428,428,,    $ ps2_ambience(audio.sfx_0036),SE1 reset
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,692,693,stop sound,stop se1,05/0245@1324 05/0245@1326
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,78,78,stop sound,stop se1,05/0246@1350 05/0246@1352
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,195,195,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,249,250,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,332,334,stop sound,stop se1,05/0251@1517 05/0251@1525 05/1366@3847
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,669,671,stop sound,stop se1,05/1371@3998
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,897,899,stop sound,stop se1,05/1376@4139
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,1128,1130,stop sound,stop se1,05/1381@4262
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,1149,1151,stop sound,stop se1,05/1382@4281
+RENPY_GAME\game\chapters\4\script-ch4_5.rpy,34,34,stop sound,stop se1,05/0251@1517 05/0251@1525
+RENPY_GAME\game\chapters\4\script-ch4_5.rpy,663,663,stop sound,stop se1,05/0260@2041
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,133,133,stop sound,stop se1,06/0269@79
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,390,390,stop sound,stop se1,06/0274@214
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,660,660,stop sound,stop se1,06/0279@401
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,988,988,stop sound,stop se1,06/0284@583
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,11,11,stop sound,stop se1,06/0341@2414
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,369,369,stop sound,stop se1,06/0289@763
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,596,596,stop sound,stop se1,06/0294@892
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,1013,1013,stop sound,stop se1,06/0299@1108
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,380,380,stop sound,stop se1,06/0304@1294
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,633,633,stop sound,stop se1,06/0306@1435
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,663,663,stop sound,stop se1,06/0307@1457
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,696,696,stop sound,stop se1,06/0308@1480 06/0309@1496
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,974,974,stop sound,stop se1,06/0314@1650
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,1002,1002,stop sound,stop se1,06/0314@1650
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,262,262,stop sound,stop se1,06/1387@4560
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,443,443,stop sound,stop se1,06/1392@4672
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,722,722,stop sound,stop se1,06/1397@4825
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,921,921,stop sound,stop se1,06/1402@4936
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,1219,1219,stop sound,stop se1,06/1407@5101
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,167,167,stop sound,stop se1,06/0320@1828
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,660,660,stop sound,stop se1,06/0329@2098
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,891,891,stop sound,stop se1,06/0334@2227 06/0335@2250
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,80,80,stop sound,stop se1,06/1407@5101
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,330,330,stop sound,stop se1,06/1412@5225
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,582,582,stop sound,stop se1,06/1417@5373
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,788,788,stop sound,stop se1,06/1422@5486
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,1111,1111,stop sound,stop se1,06/1427@5663
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,1218,1218,stop sound,stop se1,06/1428@5721
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,1102,1102,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,1123,1124,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,1158,1160,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,1181,1184,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,93,93,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,115,116,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,144,146,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,172,175,,    $ ps2_ambience(audio.sfx_0037),SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,255,259,,"    $ ps2_ambience(""audio/sfx/sfx_0043.ogg"")",SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,268,273,,"    $ ps2_ambience(""audio/sfx/sfx_0043.ogg"")",SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,281,287,,"    $ ps2_ambience(""audio/sfx/sfx_0043.ogg"")",SE1 reset
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,302,309,,"    $ ps2_ambience(""audio/sfx/sfx_0043.ogg"")",SE1 reset
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,425,425,stop sound,stop se1,08/0379@197
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,836,836,stop sound,stop se1,08/0384@396
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,115,115,stop sound,stop se1,08/0389@582
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,421,421,stop sound,stop se1,08/0394@770
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,788,788,stop sound,stop se1,08/0399@994
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,423,423,stop sound,stop se1,08/0404@1232
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,727,727,stop sound,stop se1,08/1173@1372
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,376,376,stop sound,stop se1,09/0409@192
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,648,648,stop sound,stop se1,09/0410@318
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,705,705,stop sound,stop se1,09/0411@354
+RENPY_GAME\game\chapters\8\script-ch8_2.rpy,401,401,stop sound,stop se1,09/0420@687
+RENPY_GAME\game\chapters\9\script-ch9_1.rpy,425,425,stop sound,stop se1,10/0429@197
+RENPY_GAME\game\chapters\9\script-ch9_1.rpy,868,868,stop sound,stop se1,10/0430@423
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,124,124,stop sound,stop se1,12/1880@1776
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,226,226,stop sound,stop se1,12/1885@1876
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,355,355,stop sound,stop se1,12/1889@2004
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,459,459,stop sound,stop se1,12/1894@2114
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,556,556,stop sound,stop se1,12/1899@2217
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,647,647,stop sound,stop se1,12/1903@2343
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,688,688,stop sound,stop se1,12/1906@2393
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,699,699,stop sound,stop se1,12/1907@2410
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,720,720,stop sound,stop se1,12/1908@2439
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,753,753,stop sound,stop se1,12/1911@2483
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,767,767,stop sound,stop se1,12/1912@2503
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,781,781,stop sound,stop se1,12/1913@2524
+RENPY_GAME\game\chapters\extra\sp90.rpy,1607,1607,stop sound,stop se1,90/1560@875 90/1576@1292
+RENPY_GAME\game\chapters\extra\sp90.rpy,1990,1990,stop sound,stop se1,90/1568@1076
+RENPY_GAME\game\chapters\extra\sp90.rpy,2390,2390,stop sound,stop se1,90/1560@875 90/1576@1292
+RENPY_GAME\game\chapters\extra\sp90.rpy,2745,2745,stop sound,stop se1,90/1584@1526
+RENPY_GAME\game\chapters\extra\sp90.rpy,3082,3082,stop sound,stop se1,90/1592@1703
+RENPY_GAME\game\chapters\extra\sp90.rpy,3487,3487,stop sound,stop se1,90/1600@1909
+RENPY_GAME\game\chapters\extra\sp90.rpy,4126,4126,stop sound,stop se1,90/1616@2257
+RENPY_GAME\game\chapters\extra\sp90.rpy,4495,4495,stop sound,stop se1,90/1624@2451
+RENPY_GAME\game\chapters\extra\sp90.rpy,4755,4755,stop sound,stop se1,90/1632@2576
+RENPY_GAME\game\chapters\extra\sp90.rpy,5097,5097,stop sound,stop se1,90/1640@2780
+RENPY_GAME\game\chapters\extra\sp90.rpy,5387,5387,stop sound,stop se1,90/1648@2915
+RENPY_GAME\game\chapters\extra\sp90.rpy,5884,5884,stop sound,stop se1,90/1661@3158
+RENPY_GAME\game\chapters\extra\sp90.rpy,5932,5932,stop sound,stop se1,90/1662@3186
+RENPY_GAME\game\chapters\extra\sp90.rpy,5968,5968,stop sound,stop se1,90/1663@3208 90/1664@3220
+RENPY_GAME\game\chapters\extra\sp90.rpy,5981,5981,stop sound,stop se1,90/1663@3208 90/1664@3220
+RENPY_GAME\game\chapters\extra\sp90.rpy,6390,6390,stop sound,stop se1,90/1672@3460
+RENPY_GAME\game\chapters\extra\sp90.rpy,6715,6715,stop sound,stop se1,90/1680@3660
+RENPY_GAME\game\chapters\extra\sp90.rpy,7027,7027,stop sound,stop se1,90/1688@3825
+RENPY_GAME\game\chapters\extra\sp90.rpy,7417,7417,stop sound,stop se1,90/1696@4027
+RENPY_GAME\game\chapters\extra\sp91.rpy,1311,1311,stop sound,stop se1,91/1724@668 91/1732@867
+RENPY_GAME\game\chapters\extra\sp91.rpy,1743,1743,stop sound,stop se1,91/1740@1076
+RENPY_GAME\game\chapters\extra\sp91.rpy,1980,1980,stop sound,stop se1,91/1748@1195
+RENPY_GAME\game\chapters\extra\sp91.rpy,2243,2243,stop sound,stop se1,91/1756@1325
+RENPY_GAME\game\chapters\extra\sp91.rpy,2492,2492,stop sound,stop se1,91/1764@1461
+RENPY_GAME\game\chapters\extra\sp91.rpy,2799,2799,stop sound,stop se1,91/1772@1621
+RENPY_GAME\game\chapters\extra\sp91.rpy,3108,3108,stop sound,stop se1,91/1780@1765
+RENPY_GAME\game\chapters\extra\sp91.rpy,3423,3423,stop sound,stop se1,91/1788@1889
+RENPY_GAME\game\chapters\extra\sp91.rpy,3818,3818,stop sound,stop se1,91/1796@2098
+RENPY_GAME\game\chapters\extra\sp91.rpy,4168,4168,stop sound,stop se1,91/1804@2265
+RENPY_GAME\game\chapters\extra\sp91.rpy,4585,4585,stop sound,stop se1,91/1812@2452
+RENPY_GAME\game\chapters\extra\sp91.rpy,4908,4908,stop sound,stop se1,91/1820@2625
+RENPY_GAME\game\chapters\extra\sp91.rpy,5264,5264,stop sound,stop se1,91/1828@2790
+RENPY_GAME\game\chapters\extra\sp91.rpy,5678,5678,stop sound,stop se1,91/1836@2980
+RENPY_GAME\game\chapters\extra\sp91.rpy,5967,5967,stop sound,stop se1,91/1844@3140
+RENPY_GAME\game\chapters\extra\sp91.rpy,6278,6278,stop sound,stop se1,91/1852@3345
+RENPY_GAME\game\chapters\extra\sp_d1.rpy,464,464,stop sound,stop se1,91/1732@867

@@ -765,7 +765,7 @@ label ch27_1_scene_980:
     voice "ch27_l_026"
     l "Obviously—to the castle. We need the princess's permission.{#ch27_l_026}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

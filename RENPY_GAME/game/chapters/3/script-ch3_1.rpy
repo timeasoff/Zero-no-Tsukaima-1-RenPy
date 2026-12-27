@@ -10,6 +10,7 @@ label ch3:
 
     # ==== SCENE 137 ====
     $ fade_fx("sky", type="cg", new_music="t4")
+    play sound sfx_0069
 
     voice "ch3_ha_001"
     ha "Nn— mmm… Ahh, it's so bright."
@@ -258,7 +259,7 @@ label ch3_141:
     $ show_sprites(None)
 
     # ==== SCENE 142 ====
-    play sound close_door
+    play sound sfx_0056
     $ fade_fx("hallway", new_music="t18")
 
     $ show_sprites("s 1", side="right")

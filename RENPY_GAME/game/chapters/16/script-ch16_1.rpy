@@ -354,7 +354,7 @@ label ch16_1_scene_661:
     # サイト：（……た、助けて。
     th "…H-Help me, God!{#ch16_s_011}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -402,7 +402,7 @@ label ch16_1_scene_662:
     voice "ch16_k_024"
     k "Gladly! Come outside!{#ch16_k_024}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -478,7 +478,7 @@ label ch16_1_scene_663:
     voice "ch16_l_024"
     l "…such an idiot.{#ch16_l_024}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -978,7 +978,7 @@ label ch16_1_scene_669:
     voice "ch16_k_049"
     k "Ufufu!{#ch16_k_049}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

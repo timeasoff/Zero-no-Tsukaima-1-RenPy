@@ -316,7 +316,7 @@ label ch22_1_scene_810:
     voice "ch22_s_019"
     s "Gyaaaaaah!{#ch22_s_019}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -462,7 +462,7 @@ label ch22_1_scene_811:
     voice "ch22_k_005"
     k "I'll look forward to it. See you then.{#ch22_k_005}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay6     hide]
@@ -891,7 +891,7 @@ label ch22_1_scene_816:
     # サイト：（これで料理がまともだったら、
     th "If the food turns out decent after all, this will be a nice story… I wonder how it'll turn out…{#ch22_s_034}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]

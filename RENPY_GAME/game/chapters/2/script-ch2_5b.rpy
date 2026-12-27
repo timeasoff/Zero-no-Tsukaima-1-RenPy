@@ -7,7 +7,7 @@
 label l_room_ch2_5:
     # ==== SCENE 1281 ====
     $ fade_fx("ha_sick_3", new_music="t10", type="cg")
-    play sound open_door
+    play sound sfx_0057
 
     voice "ch2.5_ha_019"
     ha "Ah…{#ch2.5_ha1868}"
@@ -139,7 +139,7 @@ label l_room_ch2_5:
 label kirche_room_ch2_5:
     # ==== SCENE 1286 ====
     $ fade_fx("hallway_night", new_music="t7", sprites=("s 1",))
-    play sound knock_door
+    play sound sfx_0082
 
     voice "ch2.5_s_129"
     s "Hey, Kirche, you there?"
@@ -153,11 +153,11 @@ label kirche_room_ch2_5:
     voice "ch2.5_s_130"
     s "Pardon the intrusion~!"
 
-    play sound open_door
+    play sound sfx_0057
 
     $ fade_fx("room_night", sprites=("k 3",))
 
-    play sound close_door
+    play sound sfx_0056
 
     voice "ch2.5_k_020"
     k "What's wrong, Darling?"
@@ -320,11 +320,11 @@ label kirche_room_ch2_5:
     voice "ch2.5_k_037"
     k "You're welcome.{#ch2.5_k2957}"
 
-    play sound open_door
+    play sound sfx_0057
 
     $ fade_fx("hallway_night", sprites=("s 1 sad",))
 
-    play sound close_door
+    play sound sfx_0056
 
     voice "ch2.5_s_149"
     s "Alright, maybe I'll head back to my room for a bit."
@@ -335,7 +335,7 @@ label kirche_room_ch2_5:
 label tabitha_room_ch2_5:
     # ==== SCENE 1291 ====
     $ fade_fx("hallway_night", new_music="t8", sprites=("s 1",))
-    play sound knock_door
+    play sound sfx_0082
 
     voice "ch2.5_s_150"
     s "Hey, Tabitha, you there?"
@@ -352,11 +352,11 @@ label tabitha_room_ch2_5:
     voice "ch2.5_s_153"
     s "Sorry, coming in."
 
-    play sound open_door
+    play sound sfx_0057
 
     $ fade_fx("room_empty_night", sprites=("t 3",))
 
-    play sound close_door
+    play sound sfx_0056
 
     t "……。"
 
@@ -512,11 +512,11 @@ label tabitha_room_ch2_5:
     voice "ch2.5_t_025"
     t "…Well then.{#ch2.5_t15441}"
 
-    play sound open_door
+    play sound sfx_0057
 
     $ fade_fx("hallway_night", sprites=("s 3 sad",))
 
-    play sound close_door
+    play sound sfx_0056
 
     voice "ch2.5_s_172"
     s "Hmm? What was that about?"

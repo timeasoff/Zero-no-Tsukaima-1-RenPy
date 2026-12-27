@@ -72,6 +72,7 @@ label ch5_9_r6_haruna:
     s "My love for you was worth the price. If only… just once…"
     voice "ch5.9_s_013"
     s "I wanted to know what you truly felt."
+    play sound sfx_0064
     voice "ch5.9_s_014"
     s "Ah, the enemy soldiers have reached the tower… There is no time left."
     voice "ch5.9_ha_007"
@@ -219,6 +220,7 @@ label ch5_9_r5_henrietta:
     s "My love for you was worth the price. If only… just once…"
     voice "ch5.9_s_035"
     s "I wanted to know what you truly felt."
+    play sound sfx_0064
     voice "ch5.9_s_036"
     s "Ah, the enemy soldiers have reached the tower… There is no time left."
     voice "ch5.9_h_007"

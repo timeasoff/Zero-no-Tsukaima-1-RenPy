@@ -89,7 +89,7 @@ label ch12_2_scene_525:
     voice "ch12_ak_016"
     ak "…! What's this presence!?{#ch12_ak_016}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay21    hide]
@@ -322,7 +322,7 @@ label ch12_2_scene_526:
     voice "ch12_s_041"
     s "D-Damn it!{#ch12_s_041}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -663,7 +663,7 @@ label ch12_2_scene_531:
     voice "ch12_l_063"
     l "The very top of the palace!{#ch12_l_063}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -816,7 +816,7 @@ label ch12_2_scene_532:
     voice "ch12_ha_019"
     th "No, no… it isn't like that!{#ch12_ha_019}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay7     hide]

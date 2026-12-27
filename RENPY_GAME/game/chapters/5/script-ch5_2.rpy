@@ -366,7 +366,7 @@ label ch5_2:
     voice "ch5.2_l_006"
     l "B-but it's not for Haruna's sake, you know. I just want this whole troublesome business settled quickly."
     # JA[6197]: べ、べつにハルナのためじゃないんだからね。 / 面倒なことは早く済ませたいだけよ。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay1 hide]
     $ show_sprites(("ha 2"))
@@ -593,7 +593,7 @@ label ch5_2:
     voice "ch5.2_l_010"
     l "Mmph, I could do that much too…"
     # JA[6201]: むぅ、わたしだってそれぐらい……。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay1 hide]
     $ show_sprites(None)
@@ -1010,7 +1010,7 @@ label ch5_2:
     voice "ch5.2_ha_018"
     ha "So… it seems."
     # JA[2360]: そう……、ですか。
-    stop sound
+    stop se1
     stop music fadeout 1.0
     # [lay20 hide]
     $ show_sprites(("ha 2 sad"))

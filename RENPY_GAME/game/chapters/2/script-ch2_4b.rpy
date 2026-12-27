@@ -240,6 +240,7 @@ label kitchen_ch2_4:
     menu:
         "A suspicious person infiltrated.{#ch2.5_m1261a}":
             # ==== SCENE 1262 ====
+            $ ps2_ambience(audio.sfx_0044)
             $ show_sprites(("si 1", "s 2 angry"))
             voice "ch2.5_s_028"
             s "A suspicious person infiltrated."
@@ -281,6 +282,7 @@ label kitchen_ch2_4:
 
         "That Louise did it again.{#ch2.5_m1261b}":
             # ==== SCENE 1263 ====
+            $ ps2_ambience(audio.sfx_0044)
             $ show_sprites(("si 1", "s 4 happy"))
             voice "ch2.5_s_034"
             s "That Louise did it again."
@@ -332,6 +334,7 @@ label kitchen_ch2_4:
 
         "I don't know either.{#ch2.5_m1261c}":
             # ==== SCENE 1264 ====
+            $ ps2_ambience(audio.sfx_0044)
             $ show_sprites(("si 1", "s 2 sad"))
             voice "ch2.5_s_041"
             s "I don't know either."
@@ -375,6 +378,7 @@ label kitchen_ch2_4:
             si "Oh, stop it. It's nothing that big."
 
     # ==== SCENE 1265 ====
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("si 4 shy", "s 2"))
     voice "ch2.5_s_047"
     s "Well then, if you see anyone unfamiliar or acting suspiciously, could you let me or the academy teachers know?"

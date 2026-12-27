@@ -138,7 +138,8 @@ label ch3_5_173:
 
     play sound sfx_0059
     $ ps2_wait_se0()
-    # [SE se0 play=+59/+55] — не портируется (см. отчёт)
+    play sound sfx_0055
+    # SE 59 completes before SE 55.
     th "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down."
 
     $ show_sprites("s 3 sad")
@@ -341,6 +342,7 @@ label ch3_5_177:
     play sound sfx_0057
     $ ps2_wait_se0()
     # спрайт сайто меняется на s 3 sad (один в кадре)
+    play sound sfx_0058
     $ shake_fx(duration=1.0)
     $ show_sprites("s 3 sad")
 
@@ -364,7 +366,12 @@ label ch3_5_178:
     voice "ch3.5_l_019"
     l "…Kirche! It's me, Louise!!"
 
-    # Кирхэ говорит изнутри комнаты — спрайта ещё нет
+    # PS2 scene 178: three knocks, spaced 500 ms apart.
+    play sound sfx_0082
+    pause 0.5
+    play sound sfx_0082
+    pause 0.5
+    play sound sfx_0082
     voice "ch3.5_k_001"
     k "Hold on, Louise. Is there really no better way to knock?"
 
@@ -378,6 +385,7 @@ label ch3_5_178:
     $ dissolve_fx("room", duration=1.0)
     $ show_sprites(("si 1", "l 1"))
 
+    play sound sfx_0056
     voice "ch3.5_si_010"
     si "Miss Vallière. How did things go with Saito-san and the others?"
 
@@ -693,10 +701,13 @@ label ch3_5_1326:
 
     $ show_sprites("ha 3 sad")
 
+    play sound sfx_0057
+    pause 1.0
+    play sound sfx_0056
     voice "ch3.5_ha_012"
     ha "…Hiraga-kun, you idiot."
 
-    stop sound
+    stop se1
     stop music fadeout 1.0
     $ show_sprites(None)
 
@@ -1039,6 +1050,7 @@ label ch3_5_1337:
 
 label ch3_5_1338:
     # ==== SCENE 1338 ====
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("g 1", "s 1"))
 
     voice "ch3.5_s_072"
@@ -1068,6 +1080,7 @@ label ch3_5_1338:
 
 label ch3_5_1339:
     # ==== SCENE 1339 ====
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("g 1", "s 3"))
 
     voice "ch3.5_s_074"
@@ -1096,6 +1109,7 @@ label ch3_5_1339:
 
 label ch3_5_1340:
     # ==== SCENE 1340 ====
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("g 1", "s 3"))
 
     voice "ch3.5_s_076"
@@ -1121,6 +1135,7 @@ label ch3_5_1340:
 label ch3_5_1341:
     # ==== SCENE 1341 ====
     # [BGM play=+19] → t18 (уже играет)
+    $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("g 1", "s 1"))
 
     voice "ch3.5_s_078"

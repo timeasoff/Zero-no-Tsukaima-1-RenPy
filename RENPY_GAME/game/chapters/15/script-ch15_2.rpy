@@ -91,7 +91,7 @@ label ch15_2_scene_633:
     voice "ch15_l_027"
     l "A-Anyway, let's get to the castle! I'm worried about the Princess! Hurry!{#ch15_l_027}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]
@@ -222,7 +222,7 @@ label ch15_2_scene_634:
     voice "ch15_soldier_005"
     soldier "P-Please wait a moment!{#ch15_soldier_005}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay15    hide]
@@ -359,7 +359,7 @@ label ch15_2_scene_635:
     voice "ch15_commander_010"
     commander "…Yes.{#ch15_commander_010}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]
@@ -712,7 +712,7 @@ label ch15_2_scene_640:
     voice "ch15_s_058"
     s "Hey, Louise. You've gone quiet—what's wrong?{#ch15_s_058}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -859,7 +859,7 @@ label ch15_2_scene_641:
     voice "ch15_s_068"
     s "Everyone's power?{#ch15_s_068}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

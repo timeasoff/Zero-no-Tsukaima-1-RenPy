@@ -24,7 +24,7 @@ label ch17_2_scene_684:
     voice "ch17_l_029"
     l "Princess…?{#ch17_l_029}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]
@@ -327,7 +327,7 @@ label ch17_2_scene_689:
     voice "ch17_h_035"
     h "Louise, familiar. The future of this country… I entrust it to you.{#ch17_h_035}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay8     hide]
@@ -611,7 +611,7 @@ label ch17_2_scene_694:
     voice "ch17_s_079"
     s "Well, worrying won't help. Let's sleep…{#ch17_s_079}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -636,7 +636,7 @@ label ch17_2_scene_695:
     # サイト：（外じゃ、まだ戦闘が続いているみたいだけど、
     th "The fighting is still going on outside, but it shouldn't reach here yet. Probably…{#ch17_s_082}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1003,7 +1003,7 @@ label ch17_3_scene_1198:
     th "Good night, Louise.{#ch17.3_th_006}"
 
     # [SE       se1      stop=1]
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

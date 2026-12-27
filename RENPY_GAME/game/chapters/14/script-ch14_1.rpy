@@ -253,7 +253,7 @@ label ch14_1_scene_582:
     # サイト：（いったい、トリスタニアで何が
     th "What's about to happen in Tristain…?{#ch14_s_017}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -500,7 +500,7 @@ label ch14_1_scene_587:
     voice "ch14_k_021"
     k "Ohohoho!{#ch14_k_021}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -632,7 +632,7 @@ label ch14_1_map588:
         {"sprite": "k 1", "text": "The street{#ch14_1_c_588_4}", "target": "ch14_2_scene_1488", "jump": True},
     ], music="t3", background="images/bg/town_square_night.webp", visited=ch14_1_map588_seen)
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -867,7 +867,7 @@ label ch14_1_scene_593:
     voice "ch14_w_008"
     w "Because you two will be disposed of right here.{#ch14_w_008}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -1111,7 +1111,7 @@ label ch14_1_scene_598:
     voice "ch14_s_060"
     s "Got it!{#ch14_s_060}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

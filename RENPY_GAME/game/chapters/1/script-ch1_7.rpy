@@ -161,17 +161,17 @@ label ch1_7:
             l "My familiar shouldn't bring other people into the room without my permission!"
 
             $ show_sprites(("l 1 angry", "o 1"))
-            voice "ch1.7_o_017-2"
+            voice "ch1.7_o_017"
             o "That's enough, Miss Vallière."
 
-            voice "ch1.7_o_018-2"
+            voice "ch1.7_o_018"
             o "She has nowhere to go and is in quite a predicament. You are to look after her until the repairs are completed."
 
             $ show_sprites(("l 1 sad", "o 1"))
             voice "ch1.7_l_014-2"
             l "But…!"
 
-            voice "ch1.7_o_016-3"
+            voice "ch1.7_o_016-2"
             o "Now, now, just consider it extra lessons while the repairs are underway."
 
             voice "ch1.7_l_015"
@@ -251,17 +251,17 @@ label ch1_7:
             l "That might be a fair point, but that's exactly why I refuse!"
 
             $ show_sprites(("o 1", "l 1 angry"))
-            voice "ch1.7_o_017"
+            voice "ch1.7_o_017-2"
             o "That's enough, Miss Vallière."
 
-            voice "ch1.7_o_018"
+            voice "ch1.7_o_018-2"
             o "She has nowhere to go and is in quite a predicament. You are to look after her until the repairs are completed."
 
             $ show_sprites(("o 1", "l 1 sad"))
             voice "ch1.7_l_014"
             l "But…!"
 
-            voice "ch1.7_o_016-2"
+            voice "ch1.7_o_016-3"
             o "Now, now, just consider it extra lessons while the repairs are underway."
 
             $ show_sprites(("k 4 happy", "si 1"), anim_in="slide_right", anim_out="slide_right")

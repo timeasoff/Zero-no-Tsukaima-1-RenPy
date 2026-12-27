@@ -15,6 +15,7 @@ label ch3_4:
     si "Haruna-san, pardon me~!"
 
     # спрайты скрываются, включается CG «Сиеста с грудой вещей»
+    play sound sfx_0057
     $ show_sprites(None)
     $ fade_fx("s_bedding", type="cg")
 
@@ -156,6 +157,7 @@ label ch3_4:
     $ fade_fx("louise_room_heat", new_music="t29", restart_music=True)
     $ show_sprites("s 1 angry")
 
+    play sound sfx_0056
     voice "ch3.4_s_002"
     s "Wh-wha—!? W-what the—!?"
 

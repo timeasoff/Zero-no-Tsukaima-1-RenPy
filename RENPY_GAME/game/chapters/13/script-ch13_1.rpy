@@ -501,7 +501,7 @@ label ch13_1_scene_553:
     voice "ch13_s_020"
     s "Really…?{#ch13_s_020}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -705,7 +705,7 @@ label ch13_1_scene_558:
     voice "ch13_k_031"
     k "Oh, what a pity.{#ch13_k_031}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -1060,7 +1060,7 @@ label ch13_1_map563:
         {"sprite": "k 1", "text": "The main street", "target": "ch13_2_scene_1480", "jump": True},
     ], music="t3", background="images/bg/town_night.webp", visited=ch13_1_map563_seen)
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

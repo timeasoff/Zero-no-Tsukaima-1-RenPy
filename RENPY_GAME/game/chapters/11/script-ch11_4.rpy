@@ -387,7 +387,7 @@ label ch11_4_scene_504:
     # アキナ：……。
     ak "…{#ch11_ak_005}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay20    hide]
@@ -500,7 +500,7 @@ label ch11_4_scene_506:
     voice "ch11_l_058"
     l "For now, let's investigate again starting tomorrow.{#ch11_l_058}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -534,7 +534,7 @@ label ch11_4_scene_507:
     voice "ch11_l_060"
     l "Maybe I'm just tired. I…{#ch11_l_060}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -570,7 +570,7 @@ label ch11_4_scene_508:
     voice "ch11_l_062"
     l "For now, let's carefully investigate again starting tomorrow.{#ch11_l_062}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -587,7 +587,7 @@ label ch11_4_scene_509:
 
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night", new_music="t19")
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay1     hide]

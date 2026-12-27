@@ -498,7 +498,7 @@ label ch25_1_scene_907:
     voice "ch25_s_033"
     s "She left…{#ch25_s_033}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -745,7 +745,7 @@ label ch25_1_scene_912:
     voice "ch25_s_042"
     s "Yes, yes…{#ch25_s_042}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -960,7 +960,7 @@ label ch25_1_scene_917:
     voice "ch25_s_064"
     s "Wait—and she walked off somewhere!!{#ch25_s_064}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

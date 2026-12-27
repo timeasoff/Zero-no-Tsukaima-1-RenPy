@@ -151,6 +151,7 @@ label ch5_7_r1_louise:
     s "My love for you was worth the price. If only… just once…"
     voice "ch5.7_s_014"
     s "I wanted to know what you truly felt.{#dupmerge_0004}"
+    play sound sfx_0064
     voice "ch5.7_s_015"
     s "The enemy soldiers have reached the tower… There is no time left."
     voice "ch5.7_l_007"
@@ -304,6 +305,7 @@ label ch5_7_r4_siesta:
     s "My love for you was worth the price. If only… just once…{#dupmerge_0007}"
     voice "ch5.7_s_036"
     s "I wanted to know what you truly felt."
+    play sound sfx_0064
     voice "ch5.7_s_037"
     s "The enemy soldiers have reached the tower… There is no time left."
     voice "ch5.7_si_009"

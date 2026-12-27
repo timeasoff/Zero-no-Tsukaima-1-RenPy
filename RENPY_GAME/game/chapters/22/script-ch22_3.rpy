@@ -327,7 +327,7 @@ label ch22_3_scene_828:
     # サイト：（コルベール先生と、オスマン学院長は
     th "Colbert-sen and Headmaster Osmond are eating it properly. Fearsome, this fantasy world.{#ch22_s_109}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]
@@ -662,7 +662,7 @@ label ch22_3_scene_833:
     # サイト：（まぁ、ルイズのイメージからすれば、
     th "Well, judging by Louise's standards, that was better than expected. Still, she looks dissatisfied…{#ch22_s_123}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay10    hide]

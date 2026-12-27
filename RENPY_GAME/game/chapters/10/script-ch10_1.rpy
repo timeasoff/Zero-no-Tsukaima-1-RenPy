@@ -326,7 +326,7 @@ label ch10:
         voice "ch10_s_017"
         s "How about learning to be a maid / at Siesta's place, for starters? {#ch10_s_017}"
         # JA[13148]: サイト：とりあえず、シエスタのところで / メイドの仕事を覚えてみるとか、どうかな？
-        stop sound
+        stop se1
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay7 hide] [SPRITE lay5 hide] [BG stage hide]
@@ -510,7 +510,7 @@ label ch10:
         $ show_sprites(("s 1 sad",))
         th "Why is the fantasy element / so thin at the crucial moment{#ch10_s_024}"
         # JA[null]: サイト：（なんで、肝心なときにファンタジー要素が / 薄いんだよ）
-        stop sound
+        stop se1
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [BG stage hide]
@@ -549,7 +549,7 @@ label ch10:
         voice "ch10_l_006"
         l "Hmph. {#ch10_l_006}"
         # JA[7147]: ルイズ：ふーん。
-        stop sound
+        stop se1
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [SPRITE lay1 hide] [BG stage hide]
@@ -589,7 +589,7 @@ label ch10:
         voice "ch10_l_008"
         l "Just those two. / Without a doubt. {#ch10_l_008}"
         # JA[7149]: ルイズ：この２人だけよ。 / 間違いなく。
-        stop sound
+        stop se1
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay7 hide] [SPRITE lay1 hide] [BG stage hide]
@@ -602,7 +602,7 @@ label ch10:
     # [SPRITE lay5 image=+396 → s 1]
     # [BGM bgm play=+32 → t31]
     # [BG stage image=+29]
-    stop sound
+    stop se1
     # → next scene 441
     label ch10_440:
         $ show_sprites(("s 1"))
@@ -1195,7 +1195,7 @@ label ch10:
         voice "ch10_s_058"
         s "Do your best, Haruna. {#ch10_s_058}"
         # JA[13169]: サイト：頑張れよ、春奈。
-        stop sound
+        stop se1
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [SPRITE lay7 hide] [BG stage hide]
@@ -1226,7 +1226,7 @@ label ch10:
         $ show_sprites(("s 1",))
         th "I'm getting worried. / Let me go check on her!{#ch10_s_062}"
         # JA[null]: サイト：（心配になってきた。 / ちょっと様子を見てこよう！）
-        stop sound
+        stop se1
         # [BGM bgm stop=1000] → fadeout
         stop music fadeout 1.0
         # [SPRITE lay5 hide] [BG stage hide]

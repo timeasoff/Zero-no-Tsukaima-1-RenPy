@@ -144,6 +144,12 @@ label overlay_screen(scene_name=None, title_text="", show_subtitle=False, text_m
     
     # pause
     $ renpy.pause(delay, hard=True)
+    if sound_path is not None:
+        # Prologue: delay covers the recording even when muted. PS2 then waits 500 ms.
+        while renpy.music.is_playing("voice") and not renpy.is_skipping():
+            voice sustain
+            $ renpy.pause(0.05, hard=True, checkpoint=False)
+        $ renpy.pause(0.5, hard=True, checkpoint=False)
 
     # hide title
     hide screen chapter_title_overlay

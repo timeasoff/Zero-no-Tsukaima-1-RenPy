@@ -214,7 +214,9 @@ label ch2_6_cabinet:
     jump ch2_6_morning
 label ch2_6_morning:
     # ==== SCENE 131 ====
-    $ fade_fx("sky", new_music="t4", type="cg")
+    $ fade_fx("sky", type="cg")
+    play sound sfx_0069
+    $ play_bgm("t4", fadein=0.0)
     th "Ugh, good grief… It's morning already?"
     th "I feel like all I've done lately is get tired…"
     th "Well then… what should I do now? Maybe I'll invite someone and go somewhere."
@@ -339,8 +341,10 @@ label date_louise_ch2_6:
             voice "ch2.6_l_023"
             l "Shut up! It's none of your business!!"
             $ update_sympathy(-10, char_key="louise")
-            # Удар (SE +62, vibrate(2), +61) + белая вспышка — спрайты меняются под ней
-            $ scene_fx("hit flash", sound="punch", duration=(0.3, 2), sprites=("l 6 angry", "s 3 sad"))
+            # PS2 1035: SE 62, vibration, SE 61.
+            play sound sfx_0062
+            pause 0.1
+            $ scene_fx("hit flash", sound="sfx_0061", duration=(0.3, 2), sprites=("l 6 angry", "s 3 sad"))
             voice "ch2.6_s_038"
             s "Guh! Ouch! I'm done for—!!"
             voice "ch2.6_l_024"

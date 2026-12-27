@@ -171,7 +171,7 @@ label ch21_2_scene_780:
     voice "ch21_t_004"
     t "Temporary suspension.{#ch21_t_004}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]
@@ -543,7 +543,7 @@ label ch21_2_scene_785:
     $ show_sprites(("s 3 sad",))
     th "Looks like this is going to get really ugly over Siesta for a while.{#ch21_s_080}"
 
-    stop sound
+    stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
     # [SPRITE   lay5     hide]

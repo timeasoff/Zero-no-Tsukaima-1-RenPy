@@ -153,13 +153,13 @@ label ch2_5_council:
     voice "ch2.5_l_025"
     l "That's no reason to go and make such a fool of myself, though… How am I even supposed to face them when I get back…"
 
-    play sound open_door
+    play sound sfx_0057
 
     voice "ch2.5_l_026"
     l "……？{#ch2.5_l5865}"
 
     $ show_sprites(("l 1 sad", "si 1"))
-    play sound close_door
+    play sound sfx_0056
 
     voice "ch2.5_si_029"
     si "Miss Vallière. So you were here. I've been looking everywhere for you."
@@ -429,7 +429,7 @@ label ch2_5_after:
     th "Well then. I said all that, but where did Louise run off to?"
 
     window auto hide None
-    stop sound
+    stop se1
     $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
     $ ch2_5_visited = set()
     jump ch2_5_map
