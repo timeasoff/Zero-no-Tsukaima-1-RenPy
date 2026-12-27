@@ -137,9 +137,9 @@ source_chapter,scene,target,result,candidates,voices,ordered_caption_candidates
 6,305,306,caption+target,ch5_3,3,ch5_3
 6,305,307,caption+target,ch5_3,3,ch5_3
 6,305,308,caption+target,ch5_3,4,ch5_3
-6,310,311,caption+target,ch5_3,4,ch5_3
-6,310,312,caption+target,ch5_3,5,ch5_3
-6,310,313,manual,ch5_3,0,ch5_3
+6,310,311,caption+target,ch5_3_sc310,4,ch5_3_sc310
+6,310,312,caption+target,ch5_3_sc310,5,ch5_3_sc310
+6,310,313,manual,ch5_3_sc310,0,ch5_3_sc310
 6,321,322,caption+target,ch5_5,7,ch5_5
 6,321,323,caption+target,ch5_5,4,ch5_5
 6,321,324,caption+target,ch5_5,4,ch5_5

@@ -1,4 +1,16 @@
 # Direct-entry probes are separate from qa_natural. They prove playability only.
+testsuite qa_scene309:
+    testcase theatre_rejoin:
+        run Language(None)
+        skip until screen "main_menu" timeout 30.0
+        click "New Game"
+        skip until screen "choice" timeout 45.0
+        run Jump("ch5_3_sc309")
+        advance until "The young Princess Noelle, caught up in a struggle for power in a neighboring country, was secretly smuggled away by a loyal retainer." timeout 30.0
+        assert eval (store._fx_bg_name == "theatre_inside")
+        skip fast until screen "choice" timeout 30.0
+        assert eval (renpy.get_filename_line()[0].endswith("script-ch5_3.rpy"))
+
 testsuite qa_ps2_access:
     testcase optional_chapters:
         run Language(None)

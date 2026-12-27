@@ -297,6 +297,36 @@
         }
       ],
       "closed": "2026-12-27 10:46:22"
+    },
+    {
+      "id": "T20261227-104943-8c81",
+      "created": "2026-12-27 10:49:43",
+      "request": "Resolve 462 transfers and extra replay",
+      "target": "",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "Trace edges and test RNG restoration",
+          "status": "done",
+          "created": "2026-12-27 10:49:49",
+          "started": "2026-12-27 10:49:49",
+          "finished": "2026-12-27 10:56:56",
+          "session": null,
+          "note": "478 edges, 18 SDK runs and direct 309 passed",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_routes/branch_paths.md",
+            "WORKFLOW/reports/qa/release_routes/branch_paths.csv",
+            "WORKFLOW/reports/qa/release_routes/branch_replay.csv"
+          ],
+          "manual": "Trace edges and test RNG restoration"
+        }
+      ],
+      "closed": "2026-12-27 10:56:56"
     }
   ]
 }

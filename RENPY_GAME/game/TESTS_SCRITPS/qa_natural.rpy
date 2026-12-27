@@ -11,6 +11,7 @@ init 999 python:
         def qa_seen(name, abnormal):
             if name == "start" and os.getenv("ZNT_QA_SEED"):
                 renpy.random.seed(int(os.environ["ZNT_QA_SEED"]))
+                zero_extra_rng.seed(int(os.environ["ZNT_QA_SEED"]))
             if name == "game_end":
                 print("END", zero_route, qa_goal, file=qa_log)
                 assert zero_route == qa_names.index(qa_goal)+1 or qa_explore
@@ -53,7 +54,7 @@ init 999 python:
                         zero_route, zero_tundele_count, renpy.call_stack_depth(),
                         sorted(ch5_4_seen), sorted(ch5_6_seen), zero_tundele,
                         list(zero_tun_event), list(zero_dele_event), zero_kiss,
-                        sorted(known_characters))
+                        sorted(known_characters), zero_extra_rng.getstate())
             if mode == "restart":
                 if checkpoint["count"] == 0:
                     import ast

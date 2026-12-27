@@ -702,7 +702,7 @@ label ch5_3:
             # [EVENT_CG hide]
             $ fade_fx("black", stop_music=True)
 
-    # ==== SCENE 310 (переход после вариантов) ====
+label ch5_3_sc310:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +54 → theatre_inside]
@@ -1008,6 +1008,6 @@ label ch5_3_sc309:
     # [EVENT_CG hide]
     $ fade_fx("black", stop_music=True)
 
-    # [移動] → next(315): сцена 315 — часть 4 главы 5
-    jump ch5_4
+    # PS2 next(310), including direct entry via 309.
+    jump ch5_3_sc310
     return

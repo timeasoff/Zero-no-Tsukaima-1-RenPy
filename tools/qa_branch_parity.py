@@ -111,7 +111,7 @@ for label,body in labels.items():
                       "I'll wake up Louise and let her explain it herself.":31,
                       "We need a witness's testimony here!":32},
         }.get(label,{}).get(en)
-        if label in ('ch5','ch5_3') and not ids and (mark:=re.search(r'==== SCENE (276|277|278|313) ',text)):
+        if label in ('ch5','ch5_3_sc310') and not ids and (mark:=re.search(r'==== SCENE (276|277|278|313) ',text)):
             manual = int(mark[1])
         if manual:
             assert not dest
@@ -217,6 +217,7 @@ def extra_test():
     store = SimpleNamespace()
     calls = []
     api = SimpleNamespace(store=store,call=calls.append,random=SimpleNamespace(choice=lambda pool: pool))
+    store.zero_extra_rng = api.random
     ns = dict(renpy=api,store=store)
     for fn in ('tndl','tndl_pick','tndl_scene_label','tndl_call_extra','check_kiss'):
         block = re.search(r'^    def '+fn+r'\(.*?\n(?:^        .*\n|^\s*\n)*',code,re.M)

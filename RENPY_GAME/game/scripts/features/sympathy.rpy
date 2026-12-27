@@ -54,6 +54,8 @@ default zero_tundele = 127
 default zero_tundele_count = 0
 default zero_tun_event = [0, 0, 0, 0, 0, 0]
 default zero_dele_event = [0, 0, 0, 0, 0, 0]
+# Keep future extra draws in the save, independent of the process-wide RNG.
+default zero_extra_rng = renpy.random.Random()
 # Флаг «extra-сцена показана». Выставляется tndl_call_extra() ДО renpy.call(),
 # потому что renpy.call() прерывает текущий Python-блок: присваивание
 # `$ tndl_shown = tndl_call_extra(...)` в вызывающем сценарии не успевает
@@ -642,9 +644,9 @@ init python:
             elif ev == 2:
                 level2.append(i)
         if level2:
-            return renpy.random.choice(level2)
+            return store.zero_extra_rng.choice(level2)
         if level1:
-            return renpy.random.choice(level1)
+            return store.zero_extra_rng.choice(level1)
         return None
 # ============================================
 

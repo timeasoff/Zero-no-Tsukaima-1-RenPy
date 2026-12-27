@@ -62,13 +62,10 @@ def verify(folder, route):
     if events(baseline) != events(loaded):
         raise ValueError(f"{route}: decisions or sympathy changed after load")
     ix = restart.index("RESTART " + slot + " " + snapshot)
-    # A new process may roll another future tndl_pick. Compare every main
-    # decision and every point change, and report optional menus separately.
+    # The saved extra RNG must reproduce future menus across processes.
     expected = events(baseline)[len(events(loaded[:start])):]
     actual = events(restart[ix + 1:])
-    def main_events(rows):
-        return [r for r in rows if not r.startswith("MENU game/chapters/extra/sp")]
-    if main_events(actual) != main_events(expected):
+    if actual != expected:
         raise ValueError(f"{route}: restarted path differs")
     state = ast.literal_eval(snapshot)
     return [route, number, ROUTES[route], *state[3], state[5],
