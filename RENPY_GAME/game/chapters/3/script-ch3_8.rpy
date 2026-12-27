@@ -336,25 +336,25 @@ label ch3_8_212:
 
     # [lay7 hide — не показан][BG hide][BG +10 (louise_room)][TRANS]
     # [lay5 +390][lay7 +953]
-    $ fade_fx("louise_room", sprites=("s 1", "ha 1 happy"))
+    $ fade_fx("louise_room", sprites=("ha 1 happy", "s 1"))
 
     voice "ch3.8_s_022"
     s "What's up?"
 
     # [lay7 +951]
-    $ show_sprites(("s 1", "ha 1"))
+    $ show_sprites(("ha 1", "s 1"))
 
     voice "ch3.8_ha_009"
     ha "Louise asked me to organize this shelf, but I'm stumped — I can't figure it out."
 
     # [lay5 +392]
-    $ show_sprites(("s 1 happy", "ha 1"))
+    $ show_sprites(("ha 1", "s 1 happy"))
 
     voice "ch3.8_s_023"
     s "Let me see… If it's something I can do, just say the word."
 
     # [lay7 +953]
-    $ show_sprites(("s 1 happy", "ha 1 happy"))
+    $ show_sprites(("ha 1 happy", "s 1 happy"))
 
     voice "ch3.8_ha_010"
     ha "Thank you! Well then…"

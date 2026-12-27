@@ -13,6 +13,8 @@ testsuite qa_cg_transitions:
         assert eval (store._fx_bg_name == "ready_to_blow" and store._window)
         assert eval (not store._sprite_slots)
         assert eval (not store._sprite_full_replace_pending)
+        # The audio thread may still report t27 on the first frame after the flash.
+        pause 0.3
         assert eval (renpy.music.get_playing(channel="music") == store.audio.t29)
 
         # chapter_11_keep_location
@@ -35,3 +37,11 @@ testsuite qa_cg_transitions:
         assert eval (store._fx_bg_name == "si_amulet" and not store._window)
         pause 2.5
         assert eval (store._fx_bg_name == "si_kiss" and not store._window)
+
+        # Enter an extra directly from a scene with two active character layers.
+        run Jump("ch17_2_scene_689")
+        advance until "SAAAI TOOOO!" timeout 30.0
+        assert eval (len(store._sprite_slots) == 2)
+        run Jump("sp90_scene_1538")
+        advance until "Honestly, my stupid dog has no shame at all" timeout 15.0
+        assert eval (store._fx_bg_name == "ready_to_blow" and not store._sprite_slots)

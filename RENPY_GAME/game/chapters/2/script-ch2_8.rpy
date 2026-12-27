@@ -77,20 +77,20 @@ label date_kirche_ch2_8:
     $ show_sprites(("k 2 angry",), side="right")
     voice "ch2.8_k_001"
     k "I am, yees. What do you want?"
-    $ show_sprites(("s 3 sad", "k 2 angry"))
+    $ show_sprites(("k 2 angry", "s 3 sad"))
     voice "ch2.8_s_013"
     s "…You seem sort of in a bad mood. What's wrong?"
     voice "ch2.8_k_002"
     k "It's hoooot! Seriously, what is this heat? And there's not even a breeze…"
     voice "ch2.8_s_014"
     s "Kirche, you can't stand the heat? Kirche the Ardent… what would that even be?"
-    $ show_sprites(("s 3 sad", "k 2 sad"))
+    $ show_sprites(("k 2 sad", "s 3 sad"))
     voice "ch2.8_k_003"
     k "Not at all. Ugh, isn't there somewhere cool?"
-    $ show_sprites(("s 1 sad", "k 2 sad"))
+    $ show_sprites(("k 2 sad", "s 1 sad"))
     voice "ch2.8_s_015"
     s "Hmm. Was there somewhere…?"
-    $ show_sprites(("s 1 sad", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 1 sad"))
     voice "ch2.8_k_004"
     k "…That's it, I've decided!!"
     voice "ch2.8_s_016"
@@ -98,15 +98,15 @@ label date_kirche_ch2_8:
     $ update_sympathy(20, char_key="kirche")
     voice "ch2.8_k_005"
     k "When it comes to cooling off, it's the lake. Darling, let's go to the lake!"
-    $ show_sprites(("s 3 happy", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 3 happy"))
     voice "ch2.8_s_017"
     s "Huh, a lake? Is it that close?"
     voice "ch2.8_k_006"
     k "Exactly. Then it's decided - let's hurry up and go. Come on, come on, come on."
-    $ show_sprites(("s 3 sad", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 3 sad"))
     voice "ch2.8_s_018"
     s "Wait. What are we even going to do at the lake?"
-    $ show_sprites(("s 3 sad", "k 2 shy"))
+    $ show_sprites(("k 2 shy", "s 3 sad"))
     voice "ch2.8_k_007"
     k "What do you mean? If you go to the lake, there's only one thing to do."
     voice "ch2.8_s_019"
@@ -122,28 +122,28 @@ label date_kirche_ch2_8:
 label ch2_8_kirche_1050:
     # ==== SCENE 1050 ====
     $ fade_fx("room", sprites=("s 3 sad", "k 2 shy"))
-    $ show_sprites(("s 1 happy", "k 2 shy"))
+    $ show_sprites(("k 2 shy", "s 1 happy"))
     voice "ch2.8_s_020"
     s "Fishing!"
-    $ show_sprites(("s 1 happy", "k 2 angry"))
+    $ show_sprites(("k 2 angry", "s 1 happy"))
     voice "ch2.8_k_008"
     k "How do you get that?!"
     $ update_sympathy(-10, char_key="kirche")
-    $ show_sprites(("s 1 sad", "k 2 angry"))
+    $ show_sprites(("k 2 angry", "s 1 sad"))
     voice "ch2.8_s_021"
     s "Huh, I was wrong?"
     voice "ch2.8_k_009"
     k "Sit there zoning out in the sun on a gorgeous day, waiting for a fish to bite? In your dreams."
-    $ show_sprites(("s 3 happy", "k 2 angry"))
+    $ show_sprites(("k 2 angry", "s 3 happy"))
     voice "ch2.8_s_022"
     s "Oh, right. That would be hot."
-    $ show_sprites(("s 3 happy", "k 2"))
+    $ show_sprites(("k 2", "s 3 happy"))
     voice "ch2.8_k_010"
     k "Besides, neither of us has any fishing gear anyway."
-    $ show_sprites(("s 1", "k 2"))
+    $ show_sprites(("k 2", "s 1"))
     voice "ch2.8_s_023"
     s "Ha, now that you mention it, you're right!"
-    $ show_sprites(("s 1", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 1"))
     voice "ch2.8_k_011"
     k "If we're going to the lake, there's only one thing to do. Obviously we're swimming."
     voice "ch2.8_s_024"
@@ -159,14 +159,14 @@ label ch2_8_kirche_1050:
 label ch2_8_kirche_1051:
     # ==== SCENE 1051 ====
     $ fade_fx("room", sprites=("s 3 sad", "k 2 shy"))
-    $ show_sprites(("s 3 happy", "k 2 shy"))
+    $ show_sprites(("k 2 shy", "s 3 happy"))
     voice "ch2.8_s_026"
     s "Let's swim!"
-    $ show_sprites(("s 3 happy", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 3 happy"))
     voice "ch2.8_k_014"
     k "Straight to the point, as ever."
     $ update_sympathy(10, char_key="kirche")
-    $ show_sprites(("s 1 happy", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 1 happy"))
     voice "ch2.8_s_027"
     s "Yep. When it's hot, nothing beats a swim in the sea or the pool."
     jump ch2_8_kirche_1053
@@ -174,16 +174,16 @@ label ch2_8_kirche_1051:
 label ch2_8_kirche_1052:
     # ==== SCENE 1052 ====
     $ fade_fx("room", sprites=("s 3 sad", "k 2 shy"))
-    $ show_sprites(("s 3 shy", "k 2 shy"))
+    $ show_sprites(("k 2 shy", "s 3 shy"))
     voice "ch2.8_s_028"
     s "An adventure in the shade!"
     voice "ch2.8_k_015"
     k "Oh? That has its own appeal, actually."
-    $ show_sprites(("s 1 shy", "k 2 shy"))
+    $ show_sprites(("k 2 shy", "s 1 shy"))
     voice "ch2.8_s_029"
     s "Wait, really?"
     th "How much of that was serious…? Or am I just being toyed with?"
-    $ show_sprites(("s 1 shy", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 1 shy"))
     voice "ch2.8_k_016"
     k "But since we're going all the way to the lake, we have to swim first!"
     $ show_sprites(("s 1 sad", "k 2 happy"))
@@ -192,20 +192,20 @@ label ch2_8_kirche_1052:
 
 label ch2_8_kirche_1053:
     # ==== SCENE 1053 ====
-    $ fade_fx("room", sprites=("s 3 sad", "k 2 happy"))
+    $ fade_fx("room", sprites=("k 2 happy", "s 3 sad"))
     voice "ch2.8_s_030"
     s "Okay, so we're going to the lake to swim. But what about supplies and all…"
     voice "ch2.8_k_017"
     k "We don't need any of that. We're going as we are! Come on, let's go!"
-    $ show_sprites(("s 3 angry", "k 2 happy"))
+    $ show_sprites(("k 2 happy", "s 3 angry"))
     voice "ch2.8_s_031"
     s "Whaaat!?"
-    $ fade_fx("forest", sprites=("s 3 sad", "k 2"))
+    $ fade_fx("forest", sprites=("k 2", "s 3 sad"))
     voice "ch2.8_k_018"
     k "Come on, just a little further."
     voice "ch2.8_s_032"
     s "Sorry, I need a break. I'm worn out from walking."
-    $ show_sprites(("s 3 sad", "k 2 sad"))
+    $ show_sprites(("k 2 sad", "s 3 sad"))
     voice "ch2.8_k_019"
     k "Honestly, Darling, you're such a laggard. I'm going on ahead."
     $ show_sprites(("s 3 sad",), side="left")
@@ -251,13 +251,13 @@ label date_haruna_ch2_8:
     voice "ch2.8_ha_001"
     ha "Ah… Hiraga-kun.{#ellip_001_b}"
     $ update_sympathy(20, char_key="haruna")
-    $ show_sprites(("s 1", "ha 1"))
+    $ show_sprites(("ha 1", "s 1"))
     voice "ch2.8_s_040"
     s "Hey, Haruna… You were reading something, weren't you? What was it?"
-    $ show_sprites(("s 1", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 1"))
     voice "ch2.8_ha_002"
     ha "Um…"
-    $ show_sprites(("s 3", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 3"))
     voice "ch2.8_s_041"
     s "Ah, wait - let me guess?"
     voice "ch2.8_ha_003"
@@ -274,16 +274,16 @@ label date_haruna_ch2_8:
 
 label ch2_8_haruna_1055:
     # ==== SCENE 1055 ====
-    $ fade_fx("louise_room", sprites=("s 3", "ha 1 sad"))
+    $ fade_fx("louise_room", sprites=("ha 1 sad", "s 3"))
     voice "ch2.8_s_043"
     s "A diary, of course."
-    $ show_sprites(("s 3", "ha 1 shy"))
+    $ show_sprites(("ha 1 shy", "s 3"))
     voice "ch2.8_ha_004"
     ha "Nope, not that."
-    $ show_sprites(("s 3", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 3"))
     voice "ch2.8_ha_005"
     ha "I did have a bag with me, but I lost it when we escaped."
-    $ show_sprites(("s 1 sad", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch2.8_s_044"
     s "I-I see…"
     voice "ch2.8_ha_006"
@@ -299,14 +299,14 @@ label ch2_8_haruna_1056:
     $ fade_fx("louise_room", sprites=("s 3", "ha 1 sad"))
     voice "ch2.8_s_046"
     s "A student handbook, of course."
-    $ show_sprites(("s 3", "ha 4 happy"))
+    $ show_sprites(("ha 4 happy", "s 3"))
     voice "ch2.8_ha_008"
     ha "Bingo. I'd tucked it into my uniform pocket, so it barely made it."
     $ update_sympathy(10, char_key="haruna")
-    $ show_sprites(("s 3", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 3"))
     voice "ch2.8_ha_009"
     ha "I did have a bag with me, but I lost it when we escaped."
-    $ show_sprites(("s 1 sad", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch2.8_s_047"
     s "I-I see…"
     jump ch2_8_haruna_1058
@@ -316,24 +316,24 @@ label ch2_8_haruna_1057:
     $ fade_fx("louise_room", sprites=("s 3", "ha 1 sad"))
     voice "ch2.8_s_048"
     s "A letter from someone, of course?"
-    $ show_sprites(("s 3", "ha 4 shy"))
+    $ show_sprites(("ha 4 shy", "s 3"))
     voice "ch2.8_ha_010"
     ha "W-wha!? N-no, it's nothing like that!"
     voice "ch2.8_s_049"
     s "Oh, I was sure it was a love letter from somebody."
-    $ show_sprites(("s 3", "ha 4 angry"))
+    $ show_sprites(("ha 4 angry", "s 3"))
     voice "ch2.8_ha_011"
     ha "I told you, no! This - this right here. See, you recognize it?"
     $ update_sympathy(-10, char_key="haruna")
-    $ show_sprites(("s 3 sad", "ha 4 angry"))
+    $ show_sprites(("ha 4 angry", "s 3 sad"))
     voice "ch2.8_s_050"
     s "The student handbook? You were reading that? Even after coming here, you're still the model student."
-    $ show_sprites(("s 3 sad", "ha 1"))
+    $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch2.8_ha_012"
     ha "It's not really like that, though."
     voice "ch2.8_ha_013"
     ha "I did have a bag with me, but I lost it when we escaped."
-    $ show_sprites(("s 3 sad", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "s 3 sad"))
     voice "ch2.8_ha_014"
     ha "This is the only thing I have left… I think."
     voice "ch2.8_s_051"
@@ -342,7 +342,7 @@ label ch2_8_haruna_1057:
 
 label ch2_8_haruna_1058:
     # ==== SCENE 1058 ====
-    $ fade_fx("louise_room", sprites=("s 1 sad", "ha 1 sad"))
+    $ fade_fx("louise_room", sprites=("ha 1 sad", "s 1 sad"))
     voice "ch2.8_ha_015"
     ha "Words work just fine in this world, but I can't read a single character."
     voice "ch2.8_s_052"

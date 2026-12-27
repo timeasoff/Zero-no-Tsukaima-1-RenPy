@@ -164,22 +164,22 @@ label kirche_room_ch2_5:
 
     $ update_sympathy(20, char_key="kirche")
 
-    $ show_sprites(("s 1", "k 3"))
+    $ show_sprites(("k 3", "s 1"))
 
     voice "ch2.5_s_131"
     s "Say, Kirche. Has Louise come by here?"
 
-    $ show_sprites(("s 1", "k 3 sad"))
+    $ show_sprites(("k 3 sad", "s 1"))
 
     voice "ch2.5_k_021"
     k "Louise? No, she hasn't come to this room."
 
-    $ show_sprites(("s 3 sad", "k 3 sad"))
+    $ show_sprites(("k 3 sad", "s 3 sad"))
 
     voice "ch2.5_s_132"
     s "I see… Where on earth did she go?"
 
-    $ show_sprites(("s 3 sad", "k 3 happy"))
+    $ show_sprites(("k 3 happy", "s 3 sad"))
 
     voice "ch2.5_k_022"
     k "…Hey, Darling."
@@ -202,39 +202,39 @@ label kirche_room_ch2_5:
             voice "ch2.5_s_136"
             s "But why does it bug her that I'm looking after Haruna…? Maybe it's because I'm a familiar."
 
-            $ show_sprites(("s 3 sad", "k 3 sad"))
+            $ show_sprites(("k 3 sad", "s 3 sad"))
 
             voice "ch2.5_k_024"
             k "Sigh… You really don't get it, do you."
 
-            $ show_sprites(("s 1 sad", "k 3 sad"))
+            $ show_sprites(("k 3 sad", "s 1 sad"))
 
             voice "ch2.5_s_137"
             s "I don't get it?"
 
-            $ show_sprites(("s 1 sad", "k 3"))
+            $ show_sprites(("k 3", "s 1 sad"))
 
             voice "ch2.5_k_025"
             k "It'd be tactless for me to say it myself. Why don't you ask the person herself what the reason is?"
 
-            $ show_sprites(("s 3 angry", "k 3"))
+            $ show_sprites(("k 3", "s 3 angry"))
 
             voice "ch2.5_s_138"
             s "Th-there's no way I can do that. If I did, I'd get punished."
 
-            $ show_sprites(("s 3 angry", "k 3 sad"))
+            $ show_sprites(("k 3 sad", "s 3 angry"))
 
             voice "ch2.5_k_026"
             k "Sigh, oh dear. Well, this is Louise's own fault too, I suppose."
 
         "It's Louise's usual tantrum.{#ch2.5_m1286b}":
             # ==== SCENE 1288 ====
-            $ show_sprites(("s 3 angry", "k 3 happy"))
+            $ show_sprites(("k 3 happy", "s 3 angry"))
 
             voice "ch2.5_s_139"
             s "It's Louise's usual tantrum."
 
-            $ show_sprites(("s 3 angry", "k 3"))
+            $ show_sprites(("k 3", "s 3 angry"))
 
             voice "ch2.5_k_027"
             k "I see… So that's what you think, Darling."
@@ -243,23 +243,23 @@ label kirche_room_ch2_5:
             voice "ch2.5_s_140"
             s "But Louise blows up out of nowhere all the time, right?"
 
-            $ show_sprites(("s 3 angry", "k 3 sad"))
+            $ show_sprites(("k 3 sad", "s 3 angry"))
 
             voice "ch2.5_k_028"
             k "That may be how it looks from your side… Sigh, I guess you're both alike."
 
-            $ show_sprites(("s 3 angry", "k 3"))
+            $ show_sprites(("k 3", "s 3 angry"))
 
             voice "ch2.5_k_029"
             k "I'm keeping quiet because anything I say here won't help. But try to think about Louise a little too."
 
         "I don't really know either.{#ch2.5_m1286c}":
             # ==== SCENE 1289 ====
-            $ show_sprites(("s 3 sad", "k 3 happy"))
+            $ show_sprites(("k 3 happy", "s 3 sad"))
             voice "ch2.5_s_141"
             s "I don't really know either."
 
-            $ show_sprites(("s 3 sad", "k 3 sad"))
+            $ show_sprites(("k 3 sad", "s 3 sad"))
 
             voice "ch2.5_k_030"
             k "Really?{#ch2.5_k2950}"
@@ -273,12 +273,12 @@ label kirche_room_ch2_5:
             s "She's also seemed oddly sullen since this morning. Maybe she wasn't feeling well?"
             $ tndl(30)
 
-            $ show_sprites(("s 3 sad", "k 3"))
+            $ show_sprites(("k 3", "s 3 sad"))
 
             voice "ch2.5_k_031"
             k "Hmm… Well, in your own way you're thinking about Louise. Even if you're a little off."
 
-            $ show_sprites(("s 3", "k 3"))
+            $ show_sprites(("k 3", "s 3"))
 
             voice "ch2.5_s_144"
             s "Huh? I'm off?"
@@ -287,7 +287,7 @@ label kirche_room_ch2_5:
             k "Hmm… Personally, I'd rather you stayed off the mark. It's a little complicated…"
 
     # ==== SCENE 1290 ====
-    $ show_sprites(("s 3", "k 3 sad"))
+    $ show_sprites(("k 3 sad", "s 3"))
 
     voice "ch2.5_s_145"
     s "Say… Kirche, you know why Louise got angry, don't you?"
@@ -295,7 +295,7 @@ label kirche_room_ch2_5:
     voice "ch2.5_k_033"
     k "Mm, more or less."
 
-    $ show_sprites(("s 1", "k 3 sad"))
+    $ show_sprites(("k 3 sad", "s 1"))
 
     voice "ch2.5_s_146"
     s "C-could you tell me?"
@@ -315,7 +315,7 @@ label kirche_room_ch2_5:
     voice "ch2.5_s_148"
     s "Yeah… I'll try that. Thanks, Kirche."
 
-    $ show_sprites(("s 1", "k 3 happy"))
+    $ show_sprites(("k 3 happy", "s 1"))
 
     voice "ch2.5_k_037"
     k "You're welcome.{#ch2.5_k2957}"
@@ -362,7 +362,7 @@ label tabitha_room_ch2_5:
 
     $ update_sympathy(30, char_key="tabitha")
 
-    $ show_sprites(("s 3", "t 3"))
+    $ show_sprites(("t 3", "s 3"))
 
     voice "ch2.5_s_154"
     s "Good, you're here. Say, has Louise come this way?"
@@ -370,7 +370,7 @@ label tabitha_room_ch2_5:
     voice "ch2.5_t_014"
     t "…No.{#ch2.5_t15430}"
 
-    $ show_sprites(("s 3 sad", "t 3"))
+    $ show_sprites(("t 3", "s 3 sad"))
 
     voice "ch2.5_s_155"
     s "I… see.{#ch2.5_s9610}"
@@ -380,7 +380,7 @@ label tabitha_room_ch2_5:
     voice "ch2.5_t_015"
     t "…What?{#ch2.5_t15431}"
 
-    $ show_sprites(("s 1 sad", "t 3"))
+    $ show_sprites(("t 3", "s 1 sad"))
 
     voice "ch2.5_s_156"
     s "Ah, no…{#ch2.5_s9611}"
@@ -388,7 +388,7 @@ label tabitha_room_ch2_5:
     menu:
         "What were you doing?{#ch2.5_m1291a}":
             # ==== SCENE 1292 ====
-            $ show_sprites(("s 1", "t 3"))
+            $ show_sprites(("t 3", "s 1"))
 
             voice "ch2.5_s_157"
             s "What were you doing?"
@@ -405,7 +405,7 @@ label tabitha_room_ch2_5:
             voice "ch2.5_t_018"
             t "…That star is the Hunter of the North. Remember it, and you won't lose your way."
 
-            $ show_sprites(("s 3 sad", "t 3"))
+            $ show_sprites(("t 3", "s 3 sad"))
 
             voice "ch2.5_s_159"
             s "Umm, where is it roughly?"
@@ -420,7 +420,7 @@ label tabitha_room_ch2_5:
             voice "ch2.5_s_160"
             s "…Whoa."
 
-            $ show_sprites(("s 1", "t 3"))
+            $ show_sprites(("t 3", "s 1"))
 
             voice "ch2.5_s_161"
             s "The stars are pretty, but I've got to go look for Louise."
@@ -437,7 +437,7 @@ label tabitha_room_ch2_5:
 
         "Why did you unlock the door?{#ch2.5_m1291b}":
             # ==== SCENE 1293 ====
-            $ show_sprites(("s 1", "t 3"))
+            $ show_sprites(("t 3", "s 1"))
 
             voice "ch2.5_s_163"
             s "Why did you unlock the door?"
@@ -445,7 +445,7 @@ label tabitha_room_ch2_5:
             voice "ch2.5_t_020"
             t "…Because you were looking for Louise."
 
-            $ show_sprites(("s 3", "t 3"))
+            $ show_sprites(("t 3", "s 3"))
 
             voice "ch2.5_s_164"
             s "Huh? Ah, no, I was looking for her, sure. But that's it?"
@@ -453,29 +453,29 @@ label tabitha_room_ch2_5:
             voice "ch2.5_t_021"
             t "…Right. But that's what matters."
 
-            $ show_sprites(("s 3 sad", "t 3"))
+            $ show_sprites(("t 3", "s 3 sad"))
 
             voice "ch2.5_s_165"
             s "Huh? Sorry, I seriously don't get it."
 
-            $ show_sprites(("s 3 sad", "t 3 sad"))
+            $ show_sprites(("t 3 sad", "s 3 sad"))
 
             voice "ch2.5_t_022"
             t "…If you don't get it, fine."
 
-            $ show_sprites(("s 3 happy", "t 3 sad"))
+            $ show_sprites(("t 3 sad", "s 3 happy"))
 
             voice "ch2.5_s_166"
             s "Umm, yeah, got it. I don't really get it, but got it."
 
-            $ show_sprites(("s 1", "t 3 sad"))
+            $ show_sprites(("t 3 sad", "s 1"))
 
             voice "ch2.5_s_167"
             s "Well, I should get going."
 
         "Do you really not know where Louise is?{#ch2.5_m1291c}":
             # ==== SCENE 1294 ====
-            $ show_sprites(("s 1", "t 3"))
+            $ show_sprites(("t 3", "s 1"))
 
             voice "ch2.5_s_168"
             s "Do you really not know where Louise is?"
@@ -486,25 +486,25 @@ label tabitha_room_ch2_5:
             $ update_sympathy(-15, char_key="tabitha")
             $ tndl(30)
 
-            $ show_sprites(("s 3", "t 3"))
+            $ show_sprites(("t 3", "s 3"))
 
             voice "ch2.5_s_169"
             s "I see. Sorry for barging in on you."
 
             t "……。"
 
-            $ show_sprites(("s 1", "t 3"))
+            $ show_sprites(("t 3", "s 1"))
 
             voice "ch2.5_s_170"
             s "Um, looks like I'm in the way, so I'll get going."
 
     # ==== SCENE 1295 ====
-    $ show_sprites(("s 1", "t 3"))
+    $ show_sprites(("t 3", "s 1"))
 
     voice "ch2.5_t_024"
     t "…Remain alert."
 
-    $ show_sprites(("s 3 sad", "t 3"))
+    $ show_sprites(("t 3", "s 3 sad"))
 
     voice "ch2.5_s_171"
     s "Huh? Not 'be careful'?"

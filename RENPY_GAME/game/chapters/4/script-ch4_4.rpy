@@ -282,7 +282,7 @@ label ch4_4_251:
     # re-assert][SE se1 +37][BG +38][lay2 hide][lay1 x=144 y=416 — без x/y
     # копирования][lay5 +401 (s 2) 1B])
     # BGM +31 / SE se1 +37 — re-assert, не дублируются (продолжают звучать).
-    $ show_sprites(("s 2",))
+    $ show_sprites(("s 2", "ha 2"))
 
     voice "ch4.4_s_008"
     s "Well, either way. Until we can get back to our own world, we'll have to live in this one."

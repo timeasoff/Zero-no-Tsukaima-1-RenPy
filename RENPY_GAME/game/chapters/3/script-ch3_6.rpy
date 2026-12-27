@@ -28,7 +28,7 @@ label ch3_6:
     s "Huh? Louise, you're back already."
 
     # [lay1 +306]
-    $ show_sprites(("s 1", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 1"))
 
     voice "ch3.6_l_001"
     l "I'm back — is that a problem?"
@@ -37,13 +37,13 @@ label ch3_6:
     s "N-no, that's not what I meant…! Huh? Siesta's here too… What about work?"
 
     # [lay1 hide][lay2 +489]
-    $ show_sprites(("s 1", "si 1"))
+    $ show_sprites(("si 1", "s 1"))
 
     voice "ch3.6_si_001"
     si "I'm on a break from work right now."
 
     # [lay5 +429]
-    $ show_sprites(("s 3 sad", "si 1"))
+    $ show_sprites(("si 1", "s 3 sad"))
 
     voice "ch3.6_s_003"
     s "Kirche — and Tabitha, no less?"
@@ -63,7 +63,7 @@ label ch3_6:
     s "Hey, Haruna — nobody's done anything to you, have they?"
 
     # [lay5 x=224 — сдвиг не копируется][lay7 +973]
-    $ show_sprites(("s 1 sad", "ha 3"))
+    $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.6_ha_001"
     ha "N-no, nothing in particular."
@@ -72,19 +72,19 @@ label ch3_6:
     s "Really? You don't have to worry about anyone else here, okay?"
 
     # [lay7 hide][lay1 +306]
-    $ show_sprites(("s 1 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch3.6_l_002"
     l "How rude! We haven't done anything!"
 
     # [lay5 +429]
-    $ show_sprites(("s 3 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.6_s_006"
     s "Good, then… By the way — what have you all got planned?"
 
     # [lay1 hide][lay6 +711]
-    $ show_sprites(("s 3 sad", "k 4 happy"))
+    $ show_sprites(("k 4 happy", "s 3 sad"))
 
     voice "ch3.6_k_002"
     k "My, Darling — so it's ME you're curious about?"
@@ -96,25 +96,25 @@ label ch3_6:
         "Do you need Louise for something?{#ch3_m183a}":
             # ==== SCENE 184 ==== (RESET: состояние сцены 183 сохранено)
             # [lay5 +390]
-            $ show_sprites(("s 1", "k 4 happy"))
+            $ show_sprites(("k 4 happy", "s 1"))
 
             voice "ch3.6_s_008"
             s "Need Louise for something?"
 
             # [lay6 +676]
-            $ show_sprites(("s 1", "k 1"))
+            $ show_sprites(("k 1", "s 1"))
 
             voice "ch3.6_k_003"
             k "Not really. I don't have any business with Louise."
 
             # [lay5 +396]
-            $ show_sprites(("s 1 sad", "k 1"))
+            $ show_sprites(("k 1", "s 1 sad"))
 
             voice "ch3.6_s_009"
             s "Then why?"
 
             # [lay6 +709]
-            $ show_sprites(("s 1 sad", "k 4"))
+            $ show_sprites(("k 4", "s 1 sad"))
 
             voice "ch3.6_k_004"
             k "Well, you see…{#ellip_015_b}"
@@ -124,13 +124,13 @@ label ch3_6:
         "Or did you come to see Haruna?{#ch3_m183b}":
             # ==== SCENE 185 ==== (RESET: состояние сцены 183 сохранено)
             # [lay5 +390]
-            $ show_sprites(("s 1", "k 4 happy"))
+            $ show_sprites(("k 4 happy", "s 1"))
 
             voice "ch3.6_s_010"
             s "You came to see Haruna, then?"
 
             # [lay6 +676]
-            $ show_sprites(("s 1", "k 1"))
+            $ show_sprites(("k 1", "s 1"))
 
             voice "ch3.6_k_005"
             k "Half-right, maybe. But no — my real purpose is…"
@@ -140,13 +140,13 @@ label ch3_6:
         "Don't tell me you came to see me?{#ch3_m183c}":
             # ==== SCENE 186 ==== (RESET: состояние сцены 183 сохранено)
             # [lay5 +423]
-            $ show_sprites(("s 3", "k 4 happy"))
+            $ show_sprites(("k 4 happy", "s 3"))
 
             voice "ch3.6_s_011"
             s "You came to see me? Pfft, couldn't be."
 
             # [lay6 +684]
-            $ show_sprites(("s 3", "k 1 shy"))
+            $ show_sprites(("k 1 shy", "s 3"))
 
             voice "ch3.6_k_006"
             k "And what if I did?"
@@ -155,19 +155,19 @@ label ch3_6:
             $ tndl(-30)
 
             # [lay5 +429]
-            $ show_sprites(("s 3 sad", "k 1 shy"))
+            $ show_sprites(("k 1 shy", "s 3 sad"))
 
             voice "ch3.6_s_012"
             s "Wh-what would I do, even…"
 
             # [lay6 hide][lay1 +308]
-            $ show_sprites(("s 3 sad", "l 1 sad"))
+            $ show_sprites(("l 1 sad", "s 3 sad"))
 
             voice "ch3.6_l_003"
             l "…{#ch3.6_l_v01}"
 
             # [lay1 hide][lay6 +709]
-            $ show_sprites(("s 3 sad", "k 4"))
+            $ show_sprites(("k 4", "s 3 sad"))
 
             voice "ch3.6_k_007"
             k "I see. My real purpose is…"
@@ -427,37 +427,37 @@ label ch3_6_192:
     k "Mms… I wanted to feel Darling a little longer…"
 
     # [lay6 x=224 — сдвиг не копируется][lay1 +306]
-    $ show_sprites(("k 4 shy", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "k 4 shy"))
 
     voice "ch3.6_l_016"
     l "You said it was part of your plan, so I held back and held back — but that's it!"
 
     # [lay1 +339]
-    $ show_sprites(("k 4 shy", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "k 4 shy"))
 
     voice "ch3.6_l_017"
     l "That duel from before — we let it slide, but looks like it's time to settle it!"
 
     # [lay6 +676]
-    $ show_sprites(("k 1", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "k 1"))
 
     voice "ch3.6_k_027"
     k "My? A duel — anytime you like. Shall we settle it right now?"
 
     # [lay1 +306]
-    $ show_sprites(("k 1", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "k 1"))
 
     voice "ch3.6_l_018"
     l "Bring it on!"
 
     # [lay6 hide][lay2 +493][lay1 +302]
-    $ show_sprites(("si 1 angry", "l 1"))
+    $ show_sprites(("l 1", "si 1 angry"))
 
     voice "ch3.6_si_003"
     si "Both of you, stop! Duels between nobles aren't permitted!"
 
     # [lay1 +306]
-    $ show_sprites(("si 1 angry", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "si 1 angry"))
 
     voice "ch3.6_l_019"
     l "This isn't a fight as nobles — it's a fight as girls, for our pride!"
@@ -466,7 +466,7 @@ label ch3_6_192:
     si "That's absurd! Miss Vallière!!"
 
     # [lay2 +495]
-    $ show_sprites(("si 1 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "si 1 sad"))
 
     voice "ch3.6_si_005"
     si "Saito-san — you too, please tell them both to call off the duel."

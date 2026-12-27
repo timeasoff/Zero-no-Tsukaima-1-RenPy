@@ -286,26 +286,26 @@ label l_room_ch1_3:
             voice "ch1.3_s_049"
             s "I've already forgotten about my original world. This place is my home now."
 
-            $ show_sprites(("l 3", "s 1"))
+            $ show_sprites(("l 3 sad", "s 1"))
             voice "ch1.3_l_013"
             l "…Liar.{#ellip_020_a}"
 
             $update_sympathy(-10)
             $ tndl(-30)
-            $ show_sprites(("l 3", "s 3 angry"))
+            $ show_sprites(("l 3 sad", "s 3 angry"))
             voice "ch1.3_s_050"
             s "What's with that? I thought you were gonna ask me a question, but instead you're calling me a liar."
 
             voice "ch1.3_l_014"
             l "Saying you don't want to go back to your original world is obviously a lie."
-            $ show_sprites(("l 3", "s 3 sad"))
+            $ show_sprites(("l 3 sad", "s 3 sad"))
             voice "ch1.3_s_051"
             s "…That is, well…"
 
             voice "ch1.3_l_015"
             l "You shouldn't tell such transparent lies. You realize how disrespectful that is, right?"
 
-            $ show_sprites(("l 3", "s 1 sad"))
+            $ show_sprites(("l 3 sad", "s 1 sad"))
             voice "ch1.3_s_052"
             s "…Sorry."
 
@@ -405,7 +405,7 @@ label hallway_ch1_3:
             s "Thaaat's wroong tooo!"
 
         "Why do you think that?":
-            $ show_sprites(("m 1 shy", "s 3 sad"))
+            $ show_sprites(("m 1 happy", "s 3 sad"))
             voice "ch1.3_s_016"
             s "Why would you think that? I just happened to save that girl who collapsed on the road, that's all, right?"
 

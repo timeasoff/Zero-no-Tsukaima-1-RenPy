@@ -14,31 +14,31 @@ label ch5_theatre_exit:
 
 label ch5_10:
     $ dissolve_fx("room_table_night", duration=1.0, hide=True, window_hide=True, new_music="t28")
-    $ show_sprites(("w 1"))
+    $ show_sprites(("w 1 happy"))
     voice "ch5.10_w_001"
     w "It is a relief that it worked out.{#ch5_10_v15995}"
-    $ show_sprites(("w 1", "s 1"))
+    $ show_sprites(("w 1 happy", "s 3 angry"))
     voice "ch5.10_s_001"
     s "That was completely reckless! Almost all the main actors were amateurs!{#ch5_10_v11702}"
     voice "ch5.10_w_002"
     w "Oh, do not say that. The audience would get bored if every performance were the same.{#ch5_10_v15996}"
-    $ show_sprites(("h 1"))
+    $ show_sprites(("w 1 happy", "h 2"))
     voice "ch5.10_h_001"
     h "So it is over… Looking back, those were happy days.{#ch5_10_v579}"
     voice "ch5.10_w_003"
     w "Here is the bag I promised you.{#ch5_10_v15997}"
-    $ show_sprites(("ha 1"))
+    $ show_sprites(("w 1 happy", "ha 2 happy"))
     voice "ch5.10_ha_001"
     ha "Oh, thank you very much!{#ch5_10_v2378}"
     voice "ch5.10_ha_002"
     ha "Hiraga-kun, look! My purse was in this hidden pocket!{#ch5_10_v2379}"
-    $ show_sprites(("w 1", "ha 1"))
+    $ show_sprites(("w 1", "ha 2 happy"))
     voice "ch5.10_w_004"
     w "I see. It certainly is Haruna's. I am sorry for all the things I said.{#ch5_10_v15998}"
-    $ show_sprites(("ha 2"))
+    $ show_sprites(("w 1", "ha 2 shy"))
     voice "ch5.10_ha_003"
     ha "No, it is all right… It came back to me like this, after all.{#ch5_10_v2380}"
-    $ show_sprites(("s 1"))
+    $ show_sprites(("s 1 happy", "ha 2 shy"))
     voice "ch5.10_s_002"
     s "That is great, Haruna!{#ch5_10_v11703}"
     $ show_sprites(("l 1", "ha 1"))
@@ -201,20 +201,20 @@ label ch5_10_date_siesta:
 
 label ch5_10_date_kirche:
     $ fade_fx("theatre_inside", new_music="t21")
-    $ show_sprites(("k 1"))
+    $ show_sprites(("k 2"))
     voice "ch5.10_k_001"
     k "Ah, my beloved. How deeply I loved you.{#ch5_10_v2795}"
     voice "ch5.10_k_002"
     k "Love blinds everyone and drives them mad. The noblemen who whispered love to you all met ruin trying to answer your riddles.{#ch5_10_v2796}"
     voice "ch5.10_k_003"
     k "But I will no longer laugh at their foolishness. I wagered this kingdom for you, and destroyed it myself!{#ch5_10_v2797}"
-    $ show_sprites(("k 2"))
+    $ show_sprites(("k 2 sad"))
     voice "ch5.10_k_004"
     k "Men are such fools.{#ch5_10_v2798}"
-    $ show_sprites(("k 1", "s 1"))
+    $ show_sprites(("k 2 sad", "s 1"))
     voice "ch5.10_s_022"
     s "Kirche. I wondered where you were…{#ch5_10_v8694}"
-    $ show_sprites(("k 1", "s 1"))
+    $ show_sprites(("k 2", "s 1"))
     voice "ch5.10_k_005"
     k "…Oh, darling?{#ch5_10_v2799}"
     voice "ch5.10_s_023"
@@ -225,10 +225,10 @@ label ch5_10_date_kirche:
     k "The days onstage, with all that festival excitement, are finally over.{#ch5_10_v2801}"
     voice "ch5.10_s_024"
     s "Yeah.{#ch5_10_v8696}"
-    $ show_sprites(("k 3", "s 1"))
+    $ show_sprites(("k 2 happy", "s 1"))
     voice "ch5.10_k_008"
     k "I had never been surrounded by so many people, so I got nervous.{#ch5_10_v2802}"
-    $ show_sprites(("k 3", "s 3 sad"))
+    $ show_sprites(("k 2 happy", "s 3 sad"))
     voice "ch5.10_s_025"
     s "Really?{#ch5_10_v8697}"
     voice "ch5.10_k_009"
@@ -240,16 +240,16 @@ label ch5_10_date_kirche:
     k "Hey, darling. Shall we perform the climax again?{#ch5_10_v2804}"
     voice "ch5.10_k_011"
     k "On a stage with only the two of us…{#ch5_10_v2805}"
-    $ show_sprites(("k 1", "s 1 happy"))
+    $ show_sprites(("k 2", "s 1 happy"))
     voice "ch5.10_s_027"
     s "Sure, why not.{#ch5_10_v8699}"
-    $ show_sprites(("k 1", "s 3"))
+    $ show_sprites(("k 2", "s 1 angry"))
     $ fade_fx("theatre_inside")
     voice "ch5.10_s_028"
     s "My beloved. But I shall not regret it.{#ch5_10_v8700}"
     voice "ch5.10_s_029"
     s "My love for you was worth that price. If only… just once…{#ch5_10_v8701}"
-    $ show_sprites(("k 1", "s 1"))
+    $ show_sprites(("k 2", "s 1"))
     voice "ch5.10_s_030"
     s "I wanted to know what you truly felt."
     $ show_sprites(("k 3", "s 1"))
@@ -257,7 +257,7 @@ label ch5_10_date_kirche:
     k "Hey? Do you really want to know? Do you want to know how I feel?{#ch5_10_v2806}"
     voice "ch5.10_s_031"
     s "W-wait a minute. That is not Kirche's next line, is it?{#ch5_10_v8703}"
-    $ show_sprites(("k 2", "s 1"))
+    $ show_sprites(("k 2 sad", "s 3 sad"))
     voice "ch5.10_k_013"
     k "Do not dodge the question. Answer yes or no.{#ch5_10_v2807}"
     menu:

@@ -471,13 +471,13 @@ label ch5_6_visit_1413:
             $ show_sprites(("l 6", "g 1"))
 
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance", new_music="t5")
+            $ fade_fx("theatre_entrance", new_music="t5", sprites=("l 6", "g 1"))
             th "Eat this, Guiche!{#ch5.6_th_009}"
             # JA: （喰らえ、ギーシュ！）
             play sound sfx_0062
-            # [VIBRATE    vibrate(1)] — SE не портируется
-            # [EVENT_CG hide]
-            $ fade_fx("black")
+            # PS2 1416: reset vibration without hiding the stage.
+            $ shake_fx(duration=0.5, strength=7)
+
             # [lay5 hide]
             $ show_sprites(("l 6", "g 1"))
             # [lay4 +559 → g 1 angry]
@@ -807,8 +807,8 @@ label ch5_6_visit_1423:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay0 +632 → t 5]
     $ show_sprites(("t 5"))
-    # [lay8 +781 → h 3 sad]
-    $ show_sprites(("h 3 sad", "t 5"))
+    # [lay8 +781 → h 2 sad]
+    $ show_sprites(("h 2 sad", "t 5"))
     th "Huh? Tabitha and the princess are here. The princess looks quite troubled…{#ch5.6_th_013}"
     # JA: （あれ、タバサと、お姫さまがいる。 / 　ずいぶんお姫さまが困ってる / 　みたいだけど……）
     voice "ch5.6_h_001"
@@ -832,20 +832,20 @@ label ch5_6_visit_1423:
     # JA: （な、なんだよ。 / 　この気まずい雰囲気は！）
     # [lay0 hide]
     $ show_sprites(("h 3 sad"))
-    # [lay8 +779 → h 3 angry]
-    $ show_sprites(("h 3 angry"))
+    # [lay8 +779 → h 2 angry]
+    $ show_sprites(("h 2 angry"))
     voice "ch5.6_h_004"
     h "U-um, familiar~! You've come at just the right time.{#ch5_6_v466}"
     # JA[466]: つ、使い魔さん！ / いいところに来てくれました。
     # [lay8 x=-96]
     $ show_sprites(("h 3 angry"))
     # [lay5 +429 → s 3 sad]
-    $ show_sprites(("h 3 angry", "s 3 sad"))
+    $ show_sprites(("h 2 angry", "s 3 sad"))
     voice "ch5.6_s_030"
     s "W-what's wrong, Your Highness? You're pulling me along… You were talking to Tabitha, weren't you?{#ch5_6_v9961}"
     # JA[9961]: ど、どうしたんですか、お姫さま。 / 俺のことひっぱって……。 / タバサと話をしていたんじゃないですか？
-    # [lay8 +781 → h 3 sad]
-    $ show_sprites(("h 3 sad", "s 3 sad"))
+    # [lay8 +781 → h 2 sad]
+    $ show_sprites(("h 2 sad", "s 3 sad"))
     voice "ch5.6_h_005"
     h "I just couldn't keep the conversation going…{#ch5_6_v467}"
     # JA[467]: ど、どうしても会話が続かなくて……。
@@ -865,15 +865,15 @@ label ch5_6_visit_1423:
     $ show_sprites(None)
     # [lay5 +423 → s 3]
     $ show_sprites(("s 3"))
-    # [lay8 +781 → h 3 sad]
-    $ show_sprites(("h 3 sad", "s 3"))
+    # [lay8 +781 → h 2 sad]
+    $ show_sprites(("h 2 sad", "s 3"))
     voice "ch5.6_s_032"
     s "Alright. Let me try to fix it.{#ch5_6_v9963}"
     # JA[9963]: 分かりました。 / 俺がなんとかしてみましょう。
     # [lay0 hide]
     $ show_sprites(("h 3 sad", "s 3"))
-    # [lay8 +777 → h 3 happy]
-    $ show_sprites(("h 3 happy", "s 3"))
+    # [lay8 +777 → h 2 happy]
+    $ show_sprites(("h 2 happy", "s 3"))
     voice "ch5.6_h_006"
     h "Thank you very much!{#ch5_6_v468}"
     # JA[468]: ありがとうございます！
@@ -895,8 +895,8 @@ label ch5_6_visit_1423:
     # JA: （い、いきなりそれか？）
     # [lay5 hide]
     $ show_sprites(("t 5"))
-    # [lay8 +777 → h 3 happy]
-    $ show_sprites(("t 5", "h 3 happy"))
+    # [lay8 +777 → h 2 happy]
+    $ show_sprites(("t 5", "h 2 happy"))
     voice "ch5.6_h_007"
     h "Right. Everyone's working hard, so anyone could be chosen.{#ch5_6_v469}"
     # JA[469]: そ、そうですよね。 / みんな頑張っていますし、 / 誰に決まってもおかしくないですわ。
@@ -905,12 +905,12 @@ label ch5_6_visit_1423:
     # [lay0 hide]
     $ show_sprites(("h 3 happy"))
     # [lay5 +396 → s 1 sad]
-    $ show_sprites(("s 1 sad", "h 3 happy"))
+    $ show_sprites(("s 1 sad", "h 2 happy"))
     voice "ch5.6_s_034"
     s "……."
     # JA[9965]: ……。
-    # [lay8 +781 → h 3 sad]
-    $ show_sprites(("s 1 sad", "h 3 sad"))
+    # [lay8 +781 → h 2 sad]
+    $ show_sprites(("s 1 sad", "h 2 sad"))
     voice "ch5.6_h_008"
     h "Familiar~, that's not good, is it? The situation hasn't improved at all.{#ch5_6_v470}"
     # JA[470]: 使い魔さん、駄目じゃないですか？ / あまり状況が好転していませんよ。
@@ -948,8 +948,8 @@ label ch5_6_visit_1423:
             # JA[15462]: 晴れ。
             # [lay5 hide]
             $ show_sprites(("t 5"))
-            # [lay8 +777 → h 3 happy]
-            $ show_sprites(("t 5", "h 3 happy"))
+            # [lay8 +777 → h 2 happy]
+            $ show_sprites(("t 5", "h 2 happy"))
             voice "ch5.6_h_009"
             h "Yes, it's nice weather. On days like this, I want to run around in the fields.{#ch5_6_v471}"
             # JA[471]: ええ、いい天気ですね。 / こういう天気の時は野原を / 駆け回りたいですね。
@@ -1045,8 +1045,8 @@ label ch5_6_visit_1423:
             # JA[15467]: うん。
             # [lay5 hide]
             $ show_sprites(("t 5"))
-            # [lay8 +777 → h 3 happy]
-            $ show_sprites(("t 5", "h 3 happy"))
+            # [lay8 +777 → h 2 happy]
+            $ show_sprites(("t 5", "h 2 happy"))
             voice "ch5.6_h_011"
             h "Then why don't you come visit the royal palace library sometime?{#ch5_6_v473}"
             # JA[473]: だったら、今度王宮の書庫に来てみては / いかがですか？
@@ -1054,7 +1054,7 @@ label ch5_6_visit_1423:
             h "There are books that can't be taken out or shown, but I think I can show you a fair number of them.{#ch5_6_v474}"
             # JA[474]: 持ち出しや、見せることができない本も / ありますが、ある程度の本は / お見せできると思いますよ。
             # [lay0 +640 → t 5 shy]
-            $ show_sprites(("t 5 shy", "h 3 happy"))
+            $ show_sprites(("t 5 shy", "h 2 happy"))
             voice "ch5.6_t_010"
             t "……."
             # JA[15468]: ……。
@@ -1078,15 +1078,15 @@ label ch5_6_visit_1423:
 
     # [BG +41 → room_bed]
     $ fade_fx("room_bed", new_music="t9")
-    # [lay8 +775 → h 3]
-    $ show_sprites(("h 3"))
+    # [lay8 +775 → h 2]
+    $ show_sprites(("h 2"))
     voice "ch5.6_h_013"
     h "Hmm. I think I have some idea now of how to talk to Tabitha-san.{#ch5_6_v475}"
     # JA[475]: うーん。 / なんとなくタバサさんとの会話の方法、 / 分かったような気がします。
     # [lay8 x=-96]
     $ show_sprites(("h 3"))
     # [lay5 +425 → s 3 happy]
-    $ show_sprites(("h 3", "s 3 happy"))
+    $ show_sprites(("h 2", "s 3 happy"))
     voice "ch5.6_s_042"
     s "R-really?{#ch5_6_v9973}"
     # JA[9973]: そ、そうですか？

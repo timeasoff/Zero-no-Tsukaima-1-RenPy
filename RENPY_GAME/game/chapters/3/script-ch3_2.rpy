@@ -29,7 +29,7 @@ label ch3_2:
     si "Then, if you'll excuse me."
 
     play sound sfx_0057
-    $ show_sprites(("l 1 happy", "si 1", "s 1"))
+    $ show_sprites(("s 1", "si 1"))
 
     voice "ch3.2_s_001"
     s "Ah, Siesta — you're off to work?"
@@ -40,7 +40,7 @@ label ch3_2:
     voice "ch3.2_s_002"
     s "Good luck at work!"
 
-    $ show_sprites(("l 1 happy", "si 1 happy", "s 1"))
+    $ show_sprites(("s 1", "si 1 happy"))
 
     voice "ch3.2_si_004"
     si "Yes, I will. Well then."
@@ -74,7 +74,7 @@ label ch3_2:
     voice "ch3.2_s_006"
     s "Come to think of it, Haruna — how are you feeling?"
 
-    $ show_sprites(("l 3", "s 1", "ha 3"))
+    $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.2_ha_001"
     ha "Yeah, I'm fine. Sorry for making you worry, Hiraga-kun."
@@ -82,7 +82,7 @@ label ch3_2:
     voice "ch3.2_s_007"
     s "Glad to hear it… Don't push yourself. There are no classes anyway, so take it easy."
 
-    $ show_sprites(("l 3", "s 1", "ha 3 shy"))
+    $ show_sprites(("ha 3 shy", "s 1"))
 
     voice "ch3.2_ha_002"
     ha "Yeah… Thanks."
@@ -367,7 +367,7 @@ label ch3_153:
     voice "ch3.2_s_023"
     s "Really? You're really not hiding anything from me?"
 
-    $ show_sprites(("l 1", "s 3 sad"))
+    $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.2_l_025"
     l "I-I'm not hiding anything."

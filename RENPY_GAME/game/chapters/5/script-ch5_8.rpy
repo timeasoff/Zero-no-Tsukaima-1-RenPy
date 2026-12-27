@@ -11,18 +11,18 @@ label ch5_8_r2_kirche:
     $ show_sprites(("k 2"))
     voice "ch5.8_k_001"
     k "Well, naturally!{#ch5_8_v2818}"
-    $ show_sprites(("l 6"))
+    $ show_sprites(("l 6 angry"))
     voice "ch5.8_l_001"
     l "W-wait! Why does it have to be her? Of all people, Kirche?!{#ch5_8_v4762}"
-    $ show_sprites(("w 1"))
+    $ show_sprites(("l 6 angry", "w 1"))
     voice "ch5.8_w_002"
     w "Her performance was especially good when she deftly turned down the young nobles' proposals. I knew she had the talent for it.{#ch5_8_v15851}"
-    $ show_sprites(("k 3"))
+    $ show_sprites(("l 6 angry", "k 2 happy"))
     voice "ch5.8_k_002"
     k "Heehee… Well, it was talent!{#ch5_8_v2819}"
     voice "ch5.8_l_003"
     l "I can't accept this!{#ch5_8_v4763}"
-    $ show_sprites(("h 3"))
+    $ show_sprites(("l 6 angry", "h 2"))
     voice "ch5.8_h_001"
     h "What is decided cannot be helped. Let us do our best in the roles we were given.{#ch5_8_v367}"
     $ show_sprites(("w 1"))
@@ -142,21 +142,21 @@ label ch5_8_r3_tabitha:
     $ show_sprites(("w 1"))
     voice "ch5.8_w_005"
     w "Miss Tabitha!{#ch5_8_v15854}"
-    $ show_sprites(("l 6"))
+    $ show_sprites(("l 6 angry"))
     voice "ch5.8_l_002"
     l "Eeeeeh?!{#ch5_8_v4764}"
     $ show_sprites(("t 5"))
     t "…….{#ch5.8_th_004}"
-    $ show_sprites(("w 1"))
+    $ show_sprites(("t 5", "w 1"))
     voice "ch5.8_w_006"
     w "Her dignity, or perhaps her mysterious air, is perfect. It may be a bit of a gamble, though.{#ch5_8_v15855}"
-    $ show_sprites(("k 2"))
+    $ show_sprites(("t 5", "k 2 sad"))
     voice "ch5.8_k_017"
     k "…Are you really sure this is all right?{#ch5_8_v2834}"
     voice "ch5.8_t_003"
     t "It is all right.{#ch5_8_v15343}"
     th "Really?!{#ch5.8_th_005}"
-    $ show_sprites(("h 3"))
+    $ show_sprites(("t 5", "h 2"))
     voice "ch5.8_h_002"
     h "What is decided cannot be helped. Let us do our best in the roles we were given.{#ch5_8_v368}"
     $ show_sprites(("w 1"))

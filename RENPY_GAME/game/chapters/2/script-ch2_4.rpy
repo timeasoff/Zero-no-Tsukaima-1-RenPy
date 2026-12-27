@@ -24,14 +24,14 @@ label ch2_4:
     voice "ch2.4_s_002"
     s "Huh… Aah! Those guys have vanished too!?"
 
-    $ show_sprites(("k 1 angry", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "k 1 angry"))
     voice "ch2.4_k_001"
     k "Whaaat? When did they…!"
 
     voice "ch2.4_l_001"
     l "They slipped away in that explosion? Then that bomb user really was their accomplice?"
 
-    $ show_sprites(("k 1 sad", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "k 1 sad"))
     voice "ch2.4_k_002"
     k "That's very likely. Someone curious enough to sneak into the academy — a chance encounter would be too convenient."
 
@@ -205,7 +205,7 @@ label ch2_4_room:
     voice "ch2.4_s_013"
     s "Well, if you put it that way, you're right."
 
-    $ show_sprites(("d 1", "l 1 sad", "s 3 sad"))
+    $ show_sprites(("l 1 sad", "d 1", "s 3 sad"))
     voice "ch2.4_d_003"
     d "Hey now! I don't think it'd hurt to say a kind word of appreciation or at least one, I say."
 

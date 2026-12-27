@@ -1,0 +1,1542 @@
+﻿file,line,label,run_count,runs
+script-ch0.rpy,1,ch0,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_1.rpy,3,forest_battle,0,
+script-ch1_1.rpy,24,ch1,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_10.rpy,2,ch1_10,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_10.rpy,49,date_louise_1,0,
+script-ch1_10.rpy,200,date_siesta_1,0,
+script-ch1_10.rpy,354,date_tabitha_1,0,
+script-ch1_10.rpy,592,date_kirche_1,0,
+script-ch1_10.rpy,818,date_haruna_1,0,
+script-ch1_2.rpy,2,ch1_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_3.rpy,2,ch1_3,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_3.rpy,20,si_room_ch1_3,10,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_3.rpy,182,l_room_ch1_3,2,louise-original louise-upscale
+script-ch1_3.rpy,335,hallway_ch1_3,0,
+script-ch1_4.rpy,2,ch1_4,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_5.rpy,2,ch1_5,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_6.rpy,2,ch1_6,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_7.rpy,2,ch1_7,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_8.rpy,2,ch1_8,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_8.rpy,125,library_ch1_8,8,henrietta-original henrietta-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch1_8.rpy,301,k_room_ch1_8,2,kirche-original kirche-upscale
+script-ch1_8.rpy,504,l_room_ch1_8,2,haruna-original haruna-upscale
+script-ch1_8.rpy,755,hallway_ch1_8,0,
+script-ch1_9.rpy,2,ch1_9,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch10_1.rpy,25,ch10,2,haruna-original haruna-upscale
+script-ch10_2.rpy,28,ch10_2,2,haruna-original haruna-upscale
+script-ch10_3.rpy,17,ch10_3,2,haruna-original haruna-upscale
+script-ch10_3.rpy,23,ch10_446_map,2,haruna-original haruna-upscale
+script-ch10_3.rpy,37,ch10_446_leave,2,haruna-original haruna-upscale
+script-ch10_3.rpy,43,ch10_loc_library,0,
+script-ch10_3.rpy,46,ch10_447,0,
+script-ch10_3.rpy,54,ch10_loc_office,0,
+script-ch10_3.rpy,57,ch10_448,0,
+script-ch10_3.rpy,64,ch10_loc_kitchen,0,
+script-ch10_3.rpy,67,ch10_449,0,
+script-ch10_3.rpy,74,ch10_loc_corridor,0,
+script-ch10_3.rpy,77,ch10_450,0,
+script-ch10_3.rpy,84,ch10_1449,2,haruna-original haruna-upscale
+script-ch10_3.rpy,121,ch10_1450,2,haruna-original haruna-upscale
+script-ch10_3.rpy,147,ch10_1451,0,
+script-ch10_3.rpy,171,ch10_1452,0,
+script-ch10_3.rpy,200,ch10_1453,2,haruna-original haruna-upscale
+script-ch10_3.rpy,230,ch10_1454,2,haruna-original haruna-upscale
+script-ch10_3.rpy,291,ch10_1455,2,haruna-original haruna-upscale
+script-ch10_3.rpy,320,ch10_1456,0,
+script-ch10_3.rpy,354,ch10_1457,0,
+script-ch10_3.rpy,399,ch10_1458,2,haruna-original haruna-upscale
+script-ch10_3.rpy,412,ch10_1459,2,haruna-original haruna-upscale
+script-ch10_3.rpy,476,ch10_1460,2,haruna-original haruna-upscale
+script-ch10_3.rpy,516,ch10_1461,0,
+script-ch10_3.rpy,541,ch10_1462,0,
+script-ch10_3.rpy,578,ch10_1463,2,haruna-original haruna-upscale
+script-ch10_3.rpy,645,ch10_1464,2,haruna-original haruna-upscale
+script-ch10_3.rpy,687,ch10_1465,2,haruna-original haruna-upscale
+script-ch10_3.rpy,712,ch10_1466,0,
+script-ch10_3.rpy,754,ch10_1467,0,
+script-ch10_3.rpy,778,ch10_1468,2,haruna-original haruna-upscale
+script-ch10_3.rpy,817,date_haruna_ch10,2,haruna-original haruna-upscale
+script-ch10_3.rpy,923,ch10_1175,2,haruna-original haruna-upscale
+script-ch10_3.rpy,952,ch10_1176,0,
+script-ch10_3.rpy,974,ch10_1177,0,
+script-ch10_3.rpy,996,ch10_1178,2,haruna-original haruna-upscale
+script-ch11_1.rpy,21,ch11,2,haruna-original haruna-upscale
+script-ch11_1.rpy,144,ch11_1_scene_468,2,haruna-original haruna-upscale
+script-ch11_1.rpy,175,ch11_1_scene_469,0,
+script-ch11_1.rpy,208,ch11_1_scene_470,0,
+script-ch11_1.rpy,250,ch11_1_scene_471,2,haruna-original haruna-upscale
+script-ch11_1.rpy,266,ch11_map471,2,haruna-original haruna-upscale
+script-ch11_2.rpy,24,ch11_2,2,haruna-original haruna-upscale
+script-ch11_2.rpy,438,ch11_2_scene_474,2,haruna-original haruna-upscale
+script-ch11_2.rpy,463,ch11_2_scene_475,0,
+script-ch11_2.rpy,508,ch11_2_scene_476,0,
+script-ch11_2.rpy,542,ch11_2_scene_477,2,haruna-original haruna-upscale
+script-ch11_3.rpy,7,ch11_3,2,haruna-original haruna-upscale
+script-ch11_3.rpy,10,ch11_3_scene_478,2,haruna-original haruna-upscale
+script-ch11_3.rpy,117,ch11_3_scene_479,2,haruna-original haruna-upscale
+script-ch11_3.rpy,171,ch11_3_scene_480,0,
+script-ch11_3.rpy,215,ch11_3_scene_481,0,
+script-ch11_3.rpy,260,ch11_3_scene_482,2,haruna-original haruna-upscale
+script-ch11_3.rpy,295,ch11_3_scene_483,2,haruna-original haruna-upscale
+script-ch11_3.rpy,460,ch11_map483,2,haruna-original haruna-upscale
+script-ch11_3.rpy,471,ch11_3_scene_484,2,haruna-original haruna-upscale
+script-ch11_3.rpy,595,ch11_3_scene_485,2,haruna-original haruna-upscale
+script-ch11_3.rpy,646,ch11_3_scene_486,2,haruna-original haruna-upscale
+script-ch11_3.rpy,712,ch11_3_scene_487,0,
+script-ch11_3.rpy,750,ch11_3_scene_488,0,
+script-ch11_3.rpy,792,ch11_3_scene_489,2,haruna-original haruna-upscale
+script-ch11_3.rpy,877,ch11_3_scene_490,2,haruna-original haruna-upscale
+script-ch11_3.rpy,922,ch11_3_scene_491,2,haruna-original haruna-upscale
+script-ch11_3.rpy,941,ch11_3_scene_492,0,
+script-ch11_3.rpy,960,ch11_3_scene_493,0,
+script-ch11_3.rpy,982,ch11_3_scene_494,0,
+script-ch11_3.rpy,997,ch11_3_scene_495,2,haruna-original haruna-upscale
+script-ch11_3.rpy,1066,ch11_3_scene_496,2,haruna-original haruna-upscale
+script-ch11_3.rpy,1106,ch11_3_scene_497,0,
+script-ch11_3.rpy,1147,ch11_3_scene_498,0,
+script-ch11_3.rpy,1176,ch11_3_scene_499,0,
+script-ch11_4.rpy,7,ch11_4,2,haruna-original haruna-upscale
+script-ch11_4.rpy,10,ch11_4_scene_500,2,haruna-original haruna-upscale
+script-ch11_4.rpy,181,ch11_4_scene_501,2,haruna-original haruna-upscale
+script-ch11_4.rpy,207,ch11_4_scene_502,0,
+script-ch11_4.rpy,242,ch11_4_scene_503,0,
+script-ch11_4.rpy,278,ch11_4_scene_504,2,haruna-original haruna-upscale
+script-ch11_4.rpy,399,ch11_4_scene_505,2,haruna-original haruna-upscale
+script-ch11_4.rpy,477,ch11_4_scene_506,2,haruna-original haruna-upscale
+script-ch11_4.rpy,512,ch11_4_scene_507,0,
+script-ch11_4.rpy,546,ch11_4_scene_508,0,
+script-ch11_4.rpy,582,ch11_4_scene_509,0,
+script-ch11_5.rpy,9,date_haruna_ch11,2,haruna-original haruna-upscale
+script-ch11_5.rpy,28,ch11_5_s1179,2,haruna-original haruna-upscale
+script-ch11_5.rpy,171,ch11_5_s1180,2,haruna-original haruna-upscale
+script-ch11_5.rpy,188,ch11_5_s1181,0,
+script-ch11_5.rpy,203,ch11_5_s1182,0,
+script-ch11_5.rpy,224,ch11_5_s1183,2,haruna-original haruna-upscale
+script-ch12_1.rpy,5,ch12,2,haruna-original haruna-upscale
+script-ch12_1.rpy,9,ch12_1_scene_510,2,haruna-original haruna-upscale
+script-ch12_1.rpy,120,ch12_1_scene_511,2,haruna-original haruna-upscale
+script-ch12_1.rpy,161,ch12_1_scene_512,0,
+script-ch12_1.rpy,206,ch12_1_scene_513,0,
+script-ch12_1.rpy,247,ch12_1_scene_514,0,
+script-ch12_1.rpy,264,ch12_1_scene_515,2,haruna-original haruna-upscale
+script-ch12_1.rpy,325,ch12_1_scene_516,2,haruna-original haruna-upscale
+script-ch12_1.rpy,465,ch12_1_scene_517,2,haruna-original haruna-upscale
+script-ch12_1.rpy,727,ch12_1_scene_518,2,haruna-original haruna-upscale
+script-ch12_1.rpy,768,ch12_1_scene_519,2,haruna-original haruna-upscale
+script-ch12_1.rpy,847,ch12_1_scene_520,0,
+script-ch12_1.rpy,876,ch12_1_scene_521,2,haruna-original haruna-upscale
+script-ch12_1.rpy,924,ch12_1_scene_522,2,haruna-original haruna-upscale
+script-ch12_1.rpy,952,ch12_1_scene_523,0,
+script-ch12_1.rpy,975,ch12_1_scene_524,0,
+script-ch12_2.rpy,4,ch12_2,2,haruna-original haruna-upscale
+script-ch12_2.rpy,7,ch12_2_scene_525,2,haruna-original haruna-upscale
+script-ch12_2.rpy,103,ch12_2_scene_526,2,haruna-original haruna-upscale
+script-ch12_2.rpy,333,ch12_2_scene_527,2,haruna-original haruna-upscale
+script-ch12_2.rpy,560,ch12_2_scene_528,2,haruna-original haruna-upscale
+script-ch12_2.rpy,583,ch12_2_scene_529,0,
+script-ch12_2.rpy,617,ch12_2_scene_530,0,
+script-ch12_2.rpy,640,ch12_2_scene_531,2,haruna-original haruna-upscale
+script-ch12_2.rpy,675,ch12_2_scene_532,2,haruna-original haruna-upscale
+script-ch12_2.rpy,827,ch12_2_scene_533,2,haruna-original haruna-upscale
+script-ch12_2.rpy,943,ch12_2_scene_534,2,haruna-original haruna-upscale
+script-ch12_3.rpy,4,ch12_3,0,
+script-ch12_3.rpy,7,ch12_3_scene_535,0,
+script-ch12_3.rpy,36,ch12_3_scene_536,0,
+script-ch12_3.rpy,57,ch12_3_scene_537,2,haruna-original haruna-upscale
+script-ch12_3.rpy,197,ch12_3_scene_538,2,haruna-original haruna-upscale
+script-ch12_3.rpy,362,ch12_3_scene_539,0,
+script-ch12_3.rpy,642,ch12_3_scene_540,0,
+script-ch12_3.rpy,719,ch12_3_scene_541,0,
+script-ch12_3.rpy,785,ch12_3_scene_542,0,
+script-ch12_3.rpy,837,ch12_3_scene_543,0,
+script-ch12_4.rpy,4,ch12_4,2,haruna-original haruna-upscale
+script-ch12_4.rpy,7,ch12_4_scene_544,2,haruna-original haruna-upscale
+script-ch12_4.rpy,181,ch12_4_scene_545,2,haruna-original haruna-upscale
+script-ch12_4.rpy,224,ch12_4_scene_546,0,
+script-ch12_4.rpy,257,ch12_4_scene_547,0,
+script-ch12_4.rpy,275,ch12_4_scene_548,2,haruna-original haruna-upscale
+script-ch13.rpy,4,ch13_stub,0,
+script-ch13_1.rpy,4,ch13,2,kirche-original kirche-upscale
+script-ch13_1.rpy,9,ch13_1_scene_549,2,kirche-original kirche-upscale
+script-ch13_1.rpy,313,ch13_1_scene_550,2,kirche-original kirche-upscale
+script-ch13_1.rpy,346,ch13_1_scene_551,0,
+script-ch13_1.rpy,381,ch13_1_scene_552,0,
+script-ch13_1.rpy,417,ch13_1_scene_553,2,kirche-original kirche-upscale
+script-ch13_1.rpy,513,ch13_1_scene_554,2,kirche-original kirche-upscale
+script-ch13_1.rpy,536,ch13_1_scene_555,2,kirche-original kirche-upscale
+script-ch13_1.rpy,573,ch13_1_scene_556,0,
+script-ch13_1.rpy,606,ch13_1_scene_557,0,
+script-ch13_1.rpy,643,ch13_1_scene_558,2,kirche-original kirche-upscale
+script-ch13_1.rpy,718,ch13_1_scene_559,2,kirche-original kirche-upscale
+script-ch13_1.rpy,799,ch13_1_scene_560,2,kirche-original kirche-upscale
+script-ch13_1.rpy,838,ch13_1_scene_561,0,
+script-ch13_1.rpy,876,ch13_1_scene_562,0,
+script-ch13_1.rpy,911,ch13_1_scene_563,2,kirche-original kirche-upscale
+script-ch13_1.rpy,1052,ch13_1_map563,2,kirche-original kirche-upscale
+script-ch13_2.rpy,4,ch13_2,0,
+script-ch13_2.rpy,7,ch13_2_scene_1469,2,kirche-original kirche-upscale
+script-ch13_2.rpy,131,ch13_2_scene_1470,2,kirche-original kirche-upscale
+script-ch13_2.rpy,182,ch13_2_scene_1471,2,kirche-original kirche-upscale
+script-ch13_2.rpy,232,ch13_2_scene_1472,0,
+script-ch13_2.rpy,300,ch13_2_scene_1473,0,
+script-ch13_2.rpy,370,ch13_2_scene_1474,2,kirche-original kirche-upscale
+script-ch13_2.rpy,398,ch13_2_scene_1475,2,kirche-original kirche-upscale
+script-ch13_2.rpy,496,ch13_2_scene_1476,2,kirche-original kirche-upscale
+script-ch13_2.rpy,532,ch13_2_scene_1477,0,
+script-ch13_2.rpy,562,ch13_2_scene_1478,0,
+script-ch13_2.rpy,592,ch13_2_scene_1479,2,kirche-original kirche-upscale
+script-ch13_2.rpy,613,ch13_2_scene_1480,2,kirche-original kirche-upscale
+script-ch13_2.rpy,678,ch13_2_scene_1481,2,kirche-original kirche-upscale
+script-ch13_2.rpy,726,ch13_2_scene_1482,0,
+script-ch13_2.rpy,766,ch13_2_scene_1483,0,
+script-ch13_2.rpy,827,ch13_2_scene_1484,2,kirche-original kirche-upscale
+script-ch13_3.rpy,4,ch13_3,2,kirche-original kirche-upscale
+script-ch13_3.rpy,61,ch13_3_scene_568,2,kirche-original kirche-upscale
+script-ch13_3.rpy,97,ch13_3_scene_569,2,kirche-original kirche-upscale
+script-ch13_3.rpy,136,ch13_3_scene_570,0,
+script-ch13_3.rpy,166,ch13_3_scene_571,0,
+script-ch13_3.rpy,224,ch13_3_scene_572,2,kirche-original kirche-upscale
+script-ch13_3.rpy,320,ch13_3_scene_573,2,kirche-original kirche-upscale
+script-ch13_3.rpy,456,ch13_3_scene_574,2,kirche-original kirche-upscale
+script-ch13_3.rpy,478,ch13_3_scene_575,0,
+script-ch13_3.rpy,508,ch13_3_scene_576,0,
+script-ch13_3.rpy,540,ch13_3_scene_577,2,kirche-original kirche-upscale
+script-ch13_4.rpy,4,ch13_4,0,
+script-ch13_4.rpy,7,ch13_4_scene_1184,0,
+script-ch13_4.rpy,296,ch13_4_scene_1185,0,
+script-ch13_4.rpy,372,ch13_4_scene_1186,0,
+script-ch13_4.rpy,451,ch13_4_scene_1187,0,
+script-ch13_4.rpy,511,ch13_4_scene_1188,0,
+script-ch14.rpy,4,ch14_stub,0,
+script-ch14_1.rpy,4,ch14,2,kirche-original kirche-upscale
+script-ch14_1.rpy,9,ch14_1_scene_578,2,kirche-original kirche-upscale
+script-ch14_1.rpy,153,ch14_1_scene_579,2,kirche-original kirche-upscale
+script-ch14_1.rpy,176,ch14_1_scene_580,0,
+script-ch14_1.rpy,212,ch14_1_scene_581,0,
+script-ch14_1.rpy,241,ch14_1_scene_582,2,kirche-original kirche-upscale
+script-ch14_1.rpy,265,ch14_1_scene_583,2,kirche-original kirche-upscale
+script-ch14_1.rpy,353,ch14_1_scene_584,2,kirche-original kirche-upscale
+script-ch14_1.rpy,377,ch14_1_scene_585,0,
+script-ch14_1.rpy,406,ch14_1_scene_586,0,
+script-ch14_1.rpy,436,ch14_1_scene_587,2,kirche-original kirche-upscale
+script-ch14_1.rpy,514,ch14_1_scene_588,2,kirche-original kirche-upscale
+script-ch14_1.rpy,624,ch14_1_map588,2,kirche-original kirche-upscale
+script-ch14_1.rpy,642,ch14_1_scene_589,0,
+script-ch14_1.rpy,657,ch14_1_scene_590,0,
+script-ch14_1.rpy,672,ch14_1_scene_591,0,
+script-ch14_1.rpy,687,ch14_1_scene_592,0,
+script-ch14_1.rpy,702,ch14_1_scene_593,2,kirche-original kirche-upscale
+script-ch14_1.rpy,880,ch14_1_scene_594,2,kirche-original kirche-upscale
+script-ch14_1.rpy,956,ch14_1_scene_595,2,kirche-original kirche-upscale
+script-ch14_1.rpy,978,ch14_1_scene_596,0,
+script-ch14_1.rpy,1012,ch14_1_scene_597,0,
+script-ch14_1.rpy,1041,ch14_1_scene_598,2,kirche-original kirche-upscale
+script-ch14_2.rpy,4,ch14_2,0,
+script-ch14_2.rpy,7,ch14_2_scene_1485,2,kirche-original kirche-upscale
+script-ch14_2.rpy,60,ch14_2_scene_1486,2,kirche-original kirche-upscale
+script-ch14_2.rpy,127,ch14_2_scene_1487,2,kirche-original kirche-upscale
+script-ch14_2.rpy,184,ch14_2_scene_1488,2,kirche-original kirche-upscale
+script-ch14_3.rpy,4,ch14_3,2,kirche-original kirche-upscale
+script-ch14_3.rpy,12,ch14_3_scene_599,2,kirche-original kirche-upscale
+script-ch14_3.rpy,165,ch14_3_map599,2,kirche-original kirche-upscale
+script-ch14_3.rpy,181,ch14_3_scene_600,0,
+script-ch14_3.rpy,192,ch14_3_scene_601,0,
+script-ch14_3.rpy,203,ch14_3_scene_602,0,
+script-ch14_3.rpy,214,ch14_3_scene_603,0,
+script-ch14_3.rpy,225,ch14_3_scene_604,2,kirche-original kirche-upscale
+script-ch14_3.rpy,533,ch14_3_scene_605,2,kirche-original kirche-upscale
+script-ch14_3.rpy,565,ch14_3_scene_606,0,
+script-ch14_3.rpy,617,ch14_3_scene_607,0,
+script-ch14_3.rpy,667,ch14_3_scene_608,2,kirche-original kirche-upscale
+script-ch14_4.rpy,4,ch14_4,2,kirche-original kirche-upscale
+script-ch14_4.rpy,7,ch14_4_scene_609,2,kirche-original kirche-upscale
+script-ch14_4.rpy,108,ch14_4_scene_610,2,kirche-original kirche-upscale
+script-ch14_4.rpy,179,ch14_4_scene_611,0,
+script-ch14_4.rpy,223,ch14_4_scene_612,0,
+script-ch14_4.rpy,276,ch14_4_scene_613,2,kirche-original kirche-upscale
+script-ch14_4.rpy,389,ch14_4_scene_614,2,kirche-original kirche-upscale
+script-ch14_4.rpy,457,ch14_4_scene_615,2,kirche-original kirche-upscale
+script-ch14_4.rpy,497,ch14_4_scene_616,0,
+script-ch14_4.rpy,541,ch14_4_scene_617,0,
+script-ch14_4.rpy,594,ch14_4_scene_618,2,kirche-original kirche-upscale
+script-ch14_4.rpy,742,ch14_4_scene_1489,2,kirche-original kirche-upscale
+script-ch14_4.rpy,814,ch14_4_scene_1490,2,kirche-original kirche-upscale
+script-ch14_4.rpy,885,ch14_4_scene_1491,2,kirche-original kirche-upscale
+script-ch14_4.rpy,986,ch14_4_scene_1492,2,kirche-original kirche-upscale
+script-ch14_4.rpy,1025,ch14_4_scene_1189,2,kirche-original kirche-upscale
+script-ch14_4.rpy,1106,ch14_4_scene_1190,2,kirche-original kirche-upscale
+script-ch14_4.rpy,1133,ch14_4_scene_1191,0,
+script-ch14_4.rpy,1168,ch14_4_scene_1192,0,
+script-ch14_4.rpy,1218,ch14_4_scene_1193,2,kirche-original kirche-upscale
+script-ch15.rpy,4,ch15_stub,0,
+script-ch15_1.rpy,4,ch15,2,kirche-original kirche-upscale
+script-ch15_1.rpy,9,ch15_1_scene_619,2,kirche-original kirche-upscale
+script-ch15_1.rpy,80,ch15_1_scene_620,2,kirche-original kirche-upscale
+script-ch15_1.rpy,131,ch15_1_scene_621,0,
+script-ch15_1.rpy,172,ch15_1_scene_622,0,
+script-ch15_1.rpy,221,ch15_1_scene_623,2,kirche-original kirche-upscale
+script-ch15_1.rpy,500,ch15_1_scene_624,2,kirche-original kirche-upscale
+script-ch15_1.rpy,616,ch15_1_scene_625,2,kirche-original kirche-upscale
+script-ch15_1.rpy,645,ch15_1_scene_626,0,
+script-ch15_1.rpy,674,ch15_1_scene_627,0,
+script-ch15_1.rpy,709,ch15_1_scene_628,2,kirche-original kirche-upscale
+script-ch15_1.rpy,800,ch15_1_scene_629,2,kirche-original kirche-upscale
+script-ch15_1.rpy,832,ch15_1_scene_630,2,kirche-original kirche-upscale
+script-ch15_1.rpy,879,ch15_1_scene_631,0,
+script-ch15_1.rpy,937,ch15_1_scene_632,0,
+script-ch15_2.rpy,4,ch15_2,2,kirche-original kirche-upscale
+script-ch15_2.rpy,7,ch15_2_scene_633,2,kirche-original kirche-upscale
+script-ch15_2.rpy,102,ch15_2_scene_634,2,kirche-original kirche-upscale
+script-ch15_2.rpy,234,ch15_2_scene_635,2,kirche-original kirche-upscale
+script-ch15_2.rpy,371,ch15_2_scene_636,2,kirche-original kirche-upscale
+script-ch15_2.rpy,492,ch15_2_scene_637,2,kirche-original kirche-upscale
+script-ch15_2.rpy,532,ch15_2_scene_638,0,
+script-ch15_2.rpy,572,ch15_2_scene_639,0,
+script-ch15_2.rpy,623,ch15_2_scene_640,2,kirche-original kirche-upscale
+script-ch15_2.rpy,724,ch15_2_scene_641,2,kirche-original kirche-upscale
+script-ch15_2.rpy,871,ch15_2_scene_642,2,kirche-original kirche-upscale
+script-ch15_3.rpy,4,ch15_3,2,kirche-original kirche-upscale
+script-ch15_3.rpy,16,ch15_3_scene_643,2,kirche-original kirche-upscale
+script-ch15_3.rpy,60,ch15_3_scene_644,0,
+script-ch15_3.rpy,96,ch15_3_scene_645,0,
+script-ch15_3.rpy,132,ch15_3_scene_646,2,kirche-original kirche-upscale
+script-ch15_3.rpy,256,ch15_3_scene_647,2,kirche-original kirche-upscale
+script-ch15_3.rpy,273,ch15_3_scene_648,2,kirche-original kirche-upscale
+script-ch15_3.rpy,328,ch15_3_scene_649,0,
+script-ch15_3.rpy,393,ch15_3_scene_650,0,
+script-ch15_3.rpy,421,ch15_3_scene_651,2,kirche-original kirche-upscale
+script-ch15_3.rpy,503,ch15_3_scene_652,0,
+script-ch15_3.rpy,577,ch15_3_scene_653,2,kirche-original kirche-upscale
+script-ch15_4.rpy,4,ch15_4,2,kirche-original kirche-upscale
+script-ch15_4.rpy,7,ch15_4_scene_654,2,kirche-original kirche-upscale
+script-ch15_4.rpy,236,ch15_4_scene_655,2,kirche-original kirche-upscale
+script-ch15_4.rpy,350,ch15_4_scene_656,2,kirche-original kirche-upscale
+script-ch15_4.rpy,385,ch15_4_scene_657,0,
+script-ch15_4.rpy,413,ch15_4_scene_658,0,
+script-ch15_4.rpy,437,ch15_4_scene_659,2,kirche-original kirche-upscale
+script-ch15_4.rpy,535,ps2_exit_659,2,kirche-original kirche-upscale
+script-ch16.rpy,4,ch16_stub,0,
+script-ch16_1.rpy,4,ch16,0,
+script-ch16_1.rpy,9,ch16_1_scene_660,0,
+script-ch16_1.rpy,326,ch16_1_scene_661,0,
+script-ch16_1.rpy,367,ch16_1_scene_662,0,
+script-ch16_1.rpy,414,ch16_1_scene_663,0,
+script-ch16_1.rpy,490,ch16_1_scene_664,0,
+script-ch16_1.rpy,492,ch16_1_scene_665,2,kirche-original kirche-upscale
+script-ch16_1.rpy,826,ch16_1_scene_666,2,kirche-original kirche-upscale
+script-ch16_1.rpy,852,ch16_1_scene_667,0,
+script-ch16_1.rpy,873,ch16_1_scene_668,0,
+script-ch16_1.rpy,908,ch16_1_scene_669,2,kirche-original kirche-upscale
+script-ch17.rpy,4,ch17_stub,0,
+script-ch17_1.rpy,4,ch17,2,louise-original louise-upscale
+script-ch17_1.rpy,9,ch17_1_scene_670,2,louise-original louise-upscale
+script-ch17_1.rpy,76,ch17_1_scene_671,2,louise-original louise-upscale
+script-ch17_1.rpy,112,ch17_1_scene_672,0,
+script-ch17_1.rpy,143,ch17_1_scene_673,0,
+script-ch17_1.rpy,177,ch17_1_scene_674,2,louise-original louise-upscale
+script-ch17_1.rpy,497,ch17_1_scene_675,2,louise-original louise-upscale
+script-ch17_1.rpy,721,ch17_1_scene_676,2,louise-original louise-upscale
+script-ch17_1.rpy,772,ch17_1_scene_677,0,
+script-ch17_1.rpy,811,ch17_1_scene_678,0,
+script-ch17_1.rpy,855,ch17_1_scene_679,2,louise-original louise-upscale
+script-ch17_1.rpy,934,ch17_1_scene_680,2,louise-original louise-upscale
+script-ch17_1.rpy,1016,ch17_1_scene_681,2,louise-original louise-upscale
+script-ch17_1.rpy,1047,ch17_1_scene_682,0,
+script-ch17_1.rpy,1083,ch17_1_scene_683,0,
+script-ch17_2.rpy,4,ch17_2,2,louise-original louise-upscale
+script-ch17_2.rpy,7,ch17_2_scene_684,2,louise-original louise-upscale
+script-ch17_2.rpy,36,ch17_2_scene_685,2,louise-original louise-upscale
+script-ch17_2.rpy,114,ch17_2_scene_686,2,louise-original louise-upscale
+script-ch17_2.rpy,150,ch17_2_scene_687,0,
+script-ch17_2.rpy,192,ch17_2_scene_688,0,
+script-ch17_2.rpy,229,ch17_2_scene_689,2,louise-original louise-upscale
+script-ch17_2.rpy,341,ch17_2_scene_690,2,louise-original louise-upscale
+script-ch17_2.rpy,428,ch17_2_scene_691,2,louise-original louise-upscale
+script-ch17_2.rpy,468,ch17_2_scene_692,0,
+script-ch17_2.rpy,502,ch17_2_scene_693,0,
+script-ch17_2.rpy,535,ch17_2_scene_694,2,louise-original louise-upscale
+script-ch17_2.rpy,622,ch17_2_scene_695,2,louise-original louise-upscale
+script-ch17_2.rpy,655,date_louise_ch17_3,2,louise-original louise-upscale
+script-ch17_2.rpy,829,ch17_3_scene_1195,2,louise-original louise-upscale
+script-ch17_2.rpy,871,ch17_3_scene_1196,0,
+script-ch17_2.rpy,916,ch17_3_scene_1197,0,
+script-ch17_2.rpy,972,ch17_3_scene_1198,2,louise-original louise-upscale
+script-ch18.rpy,4,ch18_stub,0,
+script-ch18_1.rpy,4,ch18,2,louise-original louise-upscale
+script-ch18_1.rpy,9,ch18_1_scene_696,2,louise-original louise-upscale
+script-ch18_1.rpy,223,ch18_1_scene_697,2,louise-original louise-upscale
+script-ch18_1.rpy,252,ch18_1_scene_698,0,
+script-ch18_1.rpy,277,ch18_1_scene_699,0,
+script-ch18_1.rpy,306,ch18_1_scene_700,2,louise-original louise-upscale
+script-ch18_1.rpy,359,ch18_1_scene_701,2,louise-original louise-upscale
+script-ch18_1.rpy,722,ch18_1_scene_702,2,louise-original louise-upscale
+script-ch18_1.rpy,763,ch18_1_scene_703,0,
+script-ch18_1.rpy,801,ch18_1_scene_704,0,
+script-ch18_1.rpy,831,ch18_1_scene_705,2,louise-original louise-upscale
+script-ch18_2.rpy,4,ch18_2,2,louise-original louise-upscale
+script-ch18_2.rpy,7,ch18_2_scene_706,2,louise-original louise-upscale
+script-ch18_2.rpy,294,ch18_2_scene_707,2,louise-original louise-upscale
+script-ch18_2.rpy,604,ch18_2_scene_708,2,louise-original louise-upscale
+script-ch18_2.rpy,882,ch18_2_scene_709,2,louise-original louise-upscale
+script-ch18_2.rpy,942,ch18_2_scene_710,0,
+script-ch18_2.rpy,995,ch18_2_scene_711,0,
+script-ch18_2.rpy,1053,ch18_2_scene_712,2,louise-original louise-upscale
+script-ch18_2.rpy,1179,ch18_2_scene_713,2,louise-original louise-upscale
+script-ch18_3.rpy,4,ch18_3,0,
+script-ch18_3.rpy,7,ch18_3_scene_714,2,louise-original louise-upscale
+script-ch18_3.rpy,34,ch18_3_scene_715,0,
+script-ch18_3.rpy,66,ch18_3_scene_716,0,
+script-ch18_3.rpy,99,ch18_3_scene_717,2,louise-original louise-upscale
+script-ch18_3.rpy,178,ch18_3_scene_718,2,louise-original louise-upscale
+script-ch18_3.rpy,215,ch18_3_scene_719,2,louise-original louise-upscale
+script-ch18_3.rpy,232,ch18_3_scene_720,0,
+script-ch18_3.rpy,254,ch18_3_scene_721,0,
+script-ch18_3.rpy,272,ch18_3_scene_722,2,louise-original louise-upscale
+script-ch18_3.rpy,325,ch18_3_scene_723,2,louise-original louise-upscale
+script-ch18_4.rpy,4,ch18_4,0,
+script-ch18_4.rpy,7,ch18_4_scene_724,2,louise-original louise-upscale
+script-ch18_4.rpy,36,ch18_4_scene_725,0,
+script-ch18_4.rpy,66,ch18_4_scene_726,0,
+script-ch18_4.rpy,96,ch18_4_scene_727,2,louise-original louise-upscale
+script-ch18_4.rpy,322,ch18_4_scene_728,2,louise-original louise-upscale
+script-ch18_4.rpy,452,ch18_4_scene_729,2,louise-original louise-upscale
+script-ch18_4.rpy,484,ch18_4_scene_730,0,
+script-ch18_4.rpy,523,ch18_4_scene_731,0,
+script-ch18_4.rpy,556,ch18_4_scene_732,2,louise-original louise-upscale
+script-ch18_4.rpy,647,ch18_4_scene_733,2,louise-original louise-upscale
+script-ch18_4.rpy,930,ch18_4_scene_734,2,louise-original louise-upscale
+script-ch18_4.rpy,961,ch18_4_scene_735,0,
+script-ch18_4.rpy,979,ch18_4_scene_736,0,
+script-ch18_4.rpy,1009,ch18_4_scene_737,2,louise-original louise-upscale
+script-ch18_4.rpy,1208,ch18_4_scene_738,2,louise-original louise-upscale
+script-ch18_4.rpy,1269,date_louise_ch18_4,2,louise-original louise-upscale
+script-ch19_1.rpy,4,ch19,2,louise-original louise-upscale
+script-ch19_1.rpy,9,ch19_1_scene_739,2,louise-original louise-upscale
+script-ch19_1.rpy,173,ch19_1_scene_740,2,louise-original louise-upscale
+script-ch19_1.rpy,200,ch19_1_scene_741,0,
+script-ch19_1.rpy,226,ch19_1_scene_742,0,
+script-ch19_1.rpy,255,ch19_1_scene_743,2,louise-original louise-upscale
+script-ch19_1.rpy,356,ch19_1_scene_744,2,louise-original louise-upscale
+script-ch19_1.rpy,400,ch19_1_scene_745,2,louise-original louise-upscale
+script-ch19_1.rpy,440,ch19_1_scene_746,0,
+script-ch19_1.rpy,469,ch19_1_scene_747,0,
+script-ch19_1.rpy,501,ch19_1_scene_748,2,louise-original louise-upscale
+script-ch19_1.rpy,660,ch19_1_scene_749,2,louise-original louise-upscale
+script-ch19_2.rpy,4,ch19_2,2,louise-original louise-upscale
+script-ch19_2.rpy,7,ch19_2_scene_750,2,louise-original louise-upscale
+script-ch19_2.rpy,104,ch19_2_scene_751,2,louise-original louise-upscale
+script-ch19_2.rpy,160,ch19_2_scene_752,2,louise-original louise-upscale
+script-ch19_2.rpy,189,ch19_2_scene_753,0,
+script-ch19_2.rpy,226,ch19_2_scene_754,0,
+script-ch19_2.rpy,270,ch19_2_scene_755,2,louise-original louise-upscale
+script-ch19_2.rpy,344,ch19_2_scene_756,2,louise-original louise-upscale
+script-ch19_2.rpy,492,ch19_2_scene_757,0,
+script-ch19_2.rpy,575,ch19_2_scene_758,0,
+script-ch19_2.rpy,586,ch19_2_scene_759,2,louise-original louise-upscale
+script-ch19_2.rpy,643,ch19_2_scene_760,2,louise-original louise-upscale
+script-ch19_2.rpy,706,ch19_2_scene_761,0,
+script-ch19_2.rpy,774,ch19_2_scene_762,2,louise-original louise-upscale
+script-ch19_2.rpy,828,ch19_2_scene_763,2,louise-original louise-upscale
+script-ch19_3.rpy,4,ch19_3,2,louise-original louise-upscale
+script-ch19_3.rpy,7,ch19_3_scene_764,2,louise-original louise-upscale
+script-ch19_3.rpy,215,ch19_3_scene_765,2,louise-original louise-upscale
+script-ch19_3.rpy,526,ch19_3_scene_766,2,louise-original louise-upscale
+script-ch19_3.rpy,653,ch19_3_scene_767,0,
+script-ch19_3.rpy,717,ch19_3_scene_768,2,louise-original louise-upscale
+script-ch19_3.rpy,864,ps2_exit_768,2,louise-original louise-upscale
+script-ch2_1.rpy,3,ch2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_2.rpy,5,ch2_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_2.rpy,124,hallway_ch2_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_2.rpy,151,l_room_ch2_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_2.rpy,344,derf_ch2_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_2.rpy,412,back_class_ch2_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_3.rpy,6,ch2_3,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_3.rpy,205,ch2_3_battle,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_3.rpy,326,ch2_3_after,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_4.rpy,9,ch2_4,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_4.rpy,124,ch2_4_map,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_4.rpy,146,ch2_4_leave,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_4.rpy,149,ch2_4_room,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_4.rpy,320,ch2_4_dinner,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_4.rpy,579,ch2_4_after,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_4b.rpy,6,hallway_ch2_4,4,henrietta-original henrietta-upscale louise-original louise-upscale
+script-ch2_4b.rpy,184,kitchen_ch2_4,2,siesta-original siesta-upscale
+script-ch2_4c.rpy,7,yard_ch2_4,2,kirche-original kirche-upscale
+script-ch2_4c.rpy,169,classroom_ch2_4,2,tabitha-original tabitha-upscale
+script-ch2_4c.rpy,352,l_room_ch2_4,2,haruna-original haruna-upscale
+script-ch2_5.rpy,11,ch2_5,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_5.rpy,73,ch2_5_chase,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_5.rpy,90,ch2_5_stay,0,
+script-ch2_5.rpy,114,ch2_5_dinner,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_5.rpy,132,ch2_5_council,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_5.rpy,368,ch2_5_after,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_5.rpy,437,ch2_5_map,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_5.rpy,458,ch2_5_leave,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_5b.rpy,7,l_room_ch2_5,2,haruna-original haruna-upscale
+script-ch2_5b.rpy,139,kirche_room_ch2_5,2,kirche-original kirche-upscale
+script-ch2_5b.rpy,335,tabitha_room_ch2_5,2,tabitha-original tabitha-upscale
+script-ch2_5b.rpy,530,corridor_ch2_5,0,
+script-ch2_6.rpy,10,ch2_6,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_6.rpy,148,ch2_6_night,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_6.rpy,156,ch2_6_cabinet,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_6.rpy,215,ch2_6_morning,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch2_6.rpy,257,date_louise_ch2_6,2,henrietta-original henrietta-upscale
+script-ch2_7.rpy,8,date_louise_ch2_7,2,henrietta-original henrietta-upscale
+script-ch2_7.rpy,27,date_siesta_ch2_7,2,siesta-original siesta-upscale
+script-ch2_7.rpy,66,ch2_7_siesta_refuse,2,siesta-original siesta-upscale
+script-ch2_7.rpy,89,ch2_7_siesta_join,0,
+script-ch2_7.rpy,107,ch2_7_siesta_taste,0,
+script-ch2_7.rpy,138,ch2_7_siesta_kitchen,2,siesta-original siesta-upscale
+script-ch2_7.rpy,220,date_tabitha_ch2_7,0,
+script-ch2_7.rpy,313,ch2_7_tabitha_1045,0,
+script-ch2_7.rpy,343,ch2_7_tabitha_1046,0,
+script-ch2_8.rpy,10,ch2_8_tabitha_1047,0,
+script-ch2_8.rpy,36,ch2_8_tabitha_1048,0,
+script-ch2_8.rpy,70,date_kirche_ch2_8,2,kirche-original kirche-upscale
+script-ch2_8.rpy,122,ch2_8_kirche_1050,2,kirche-original kirche-upscale
+script-ch2_8.rpy,159,ch2_8_kirche_1051,0,
+script-ch2_8.rpy,174,ch2_8_kirche_1052,0,
+script-ch2_8.rpy,193,ch2_8_kirche_1053,2,kirche-original kirche-upscale
+script-ch2_8.rpy,248,date_haruna_ch2_8,2,haruna-original haruna-upscale
+script-ch2_8.rpy,275,ch2_8_haruna_1055,2,haruna-original haruna-upscale
+script-ch2_8.rpy,297,ch2_8_haruna_1056,0,
+script-ch2_8.rpy,314,ch2_8_haruna_1057,0,
+script-ch2_8.rpy,343,ch2_8_haruna_1058,2,haruna-original haruna-upscale
+script-ch20.rpy,4,ch20,0,
+script-ch20.rpy,9,ch20_scene_769,0,
+script-ch20.rpy,485,ch20_scene_770,2,louise-original louise-upscale
+script-ch21_1.rpy,4,ch21,2,siesta-original siesta-upscale
+script-ch21_1.rpy,9,ch21_1_scene_771,2,siesta-original siesta-upscale
+script-ch21_1.rpy,521,ch21_1_scene_772,2,siesta-original siesta-upscale
+script-ch21_1.rpy,569,ch21_1_scene_773,0,
+script-ch21_1.rpy,627,ch21_1_scene_774,0,
+script-ch21_1.rpy,676,ch21_1_scene_775,2,siesta-original siesta-upscale
+script-ch21_1.rpy,752,ch21_1_scene_776,2,siesta-original siesta-upscale
+script-ch21_1.rpy,999,ch21_1_scene_777,2,siesta-original siesta-upscale
+script-ch21_1.rpy,1029,ch21_1_scene_778,0,
+script-ch21_1.rpy,1083,ch21_1_scene_779,0,
+script-ch21_2.rpy,4,ch21_2,2,siesta-original siesta-upscale
+script-ch21_2.rpy,7,ch21_2_scene_780,2,siesta-original siesta-upscale
+script-ch21_2.rpy,183,ch21_2_scene_781,2,siesta-original siesta-upscale
+script-ch21_2.rpy,414,ch21_2_scene_782,2,siesta-original siesta-upscale
+script-ch21_2.rpy,460,ch21_2_scene_783,0,
+script-ch21_2.rpy,504,ch21_2_scene_784,0,
+script-ch21_2.rpy,535,ch21_2_scene_785,2,siesta-original siesta-upscale
+script-ch21_2.rpy,554,ch21_2_scene_786,2,siesta-original siesta-upscale
+script-ch21_2.rpy,765,ch21_2_scene_787,2,siesta-original siesta-upscale
+script-ch21_2.rpy,806,ch21_2_scene_788,0,
+script-ch21_2.rpy,879,ch21_2_scene_789,0,
+script-ch21_3.rpy,4,ch21_3,2,siesta-original siesta-upscale
+script-ch21_3.rpy,7,ch21_3_scene_790,2,siesta-original siesta-upscale
+script-ch21_3.rpy,60,ch21_3_scene_791,2,siesta-original siesta-upscale
+script-ch21_3.rpy,138,ch21_3_scene_792,2,siesta-original siesta-upscale
+script-ch21_3.rpy,165,ch21_3_scene_793,0,
+script-ch21_3.rpy,219,ch21_3_scene_794,0,
+script-ch21_3.rpy,256,ch21_3_scene_795,2,siesta-original siesta-upscale
+script-ch21_3.rpy,282,ch21_3_map795,2,siesta-original siesta-upscale
+script-ch21_3.rpy,293,ch21_3_scene_796,0,
+script-ch21_3.rpy,309,ch21_3_scene_797,0,
+script-ch21_3.rpy,325,ch21_3_scene_798,0,
+script-ch21_3.rpy,341,ch21_3_scene_799,0,
+script-ch21_3.rpy,357,ch21_3_scene_800,2,siesta-original siesta-upscale
+script-ch21_3.rpy,533,ch21_3_scene_801,2,siesta-original siesta-upscale
+script-ch21_3.rpy,563,ch21_3_scene_802,0,
+script-ch21_3.rpy,592,ch21_3_scene_803,0,
+script-ch21_3.rpy,622,ch21_3_scene_804,2,siesta-original siesta-upscale
+script-ch21_3.rpy,698,ch21_3_scene_805,2,siesta-original siesta-upscale
+script-ch21_3.rpy,774,ch21_3_scene_1204,2,siesta-original siesta-upscale
+script-ch21_3.rpy,996,ch21_3_scene_1205,2,siesta-original siesta-upscale
+script-ch21_3.rpy,1029,ch21_3_scene_1206,0,
+script-ch21_3.rpy,1080,ch21_3_scene_1207,0,
+script-ch21_3.rpy,1133,ch21_3_scene_1208,2,siesta-original siesta-upscale
+script-ch21_4.rpy,4,ch21_4,0,
+script-ch21_4.rpy,7,ch21_4_scene_1493,2,siesta-original siesta-upscale
+script-ch21_4.rpy,94,ch21_4_scene_1494,2,siesta-original siesta-upscale
+script-ch21_4.rpy,149,ch21_4_scene_1495,0,
+script-ch21_4.rpy,202,ch21_4_scene_1496,0,
+script-ch21_4.rpy,254,ch21_4_scene_1497,2,siesta-original siesta-upscale
+script-ch21_4.rpy,302,ch21_4_scene_1498,2,siesta-original siesta-upscale
+script-ch21_4.rpy,390,ch21_4_scene_1499,2,siesta-original siesta-upscale
+script-ch21_4.rpy,456,ch21_4_scene_1500,0,
+script-ch21_4.rpy,510,ch21_4_scene_1501,0,
+script-ch21_4.rpy,563,ch21_4_scene_1502,2,siesta-original siesta-upscale
+script-ch21_4.rpy,606,ch21_4_scene_1503,2,siesta-original siesta-upscale
+script-ch21_4.rpy,674,ch21_4_scene_1504,2,siesta-original siesta-upscale
+script-ch21_4.rpy,703,ch21_4_scene_1505,0,
+script-ch21_4.rpy,731,ch21_4_scene_1506,0,
+script-ch21_4.rpy,766,ch21_4_scene_1507,2,siesta-original siesta-upscale
+script-ch21_4.rpy,831,ch21_4_scene_1508,2,siesta-original siesta-upscale
+script-ch21_4.rpy,874,ch21_4_scene_1509,2,siesta-original siesta-upscale
+script-ch21_4.rpy,904,ch21_4_scene_1510,0,
+script-ch21_4.rpy,973,ch21_4_scene_1511,0,
+script-ch21_4.rpy,1038,ch21_4_scene_1512,2,siesta-original siesta-upscale
+script-ch22.rpy,4,ch22,2,siesta-original siesta-upscale
+script-ch22.rpy,9,ch22_1_scene_806,2,siesta-original siesta-upscale
+script-ch22.rpy,100,ch22_1_scene_807,2,siesta-original siesta-upscale
+script-ch22.rpy,145,ch22_1_scene_808,0,
+script-ch22.rpy,223,ch22_1_scene_809,0,
+script-ch22.rpy,283,ch22_1_scene_810,2,siesta-original siesta-upscale
+script-ch22.rpy,327,ch22_1_scene_811,2,siesta-original siesta-upscale
+script-ch22.rpy,474,ch22_1_scene_812,2,siesta-original siesta-upscale
+script-ch22.rpy,663,ch22_1_scene_813,2,siesta-original siesta-upscale
+script-ch22.rpy,734,ch22_1_scene_814,0,
+script-ch22.rpy,781,ch22_1_scene_815,0,
+script-ch22.rpy,852,ch22_1_scene_816,2,siesta-original siesta-upscale
+script-ch22_2.rpy,4,ch22_2,2,siesta-original siesta-upscale
+script-ch22_2.rpy,7,ch22_2_scene_817,2,siesta-original siesta-upscale
+script-ch22_2.rpy,499,ch22_2_scene_818,2,siesta-original siesta-upscale
+script-ch22_2.rpy,669,ch22_2_scene_819,2,siesta-original siesta-upscale
+script-ch22_2.rpy,728,ch22_2_scene_820,2,siesta-original siesta-upscale
+script-ch22_2.rpy,767,ch22_2_scene_821,0,
+script-ch22_2.rpy,837,ch22_2_scene_822,0,
+script-ch22_2.rpy,852,ch22_2_scene_823,2,siesta-original siesta-upscale
+script-ch22_3.rpy,4,ch22_3,2,siesta-original siesta-upscale
+script-ch22_3.rpy,7,ch22_3_scene_824,2,siesta-original siesta-upscale
+script-ch22_3.rpy,127,ch22_3_scene_825,2,siesta-original siesta-upscale
+script-ch22_3.rpy,192,ch22_3_scene_826,0,
+script-ch22_3.rpy,252,ch22_3_scene_827,0,
+script-ch22_3.rpy,314,ch22_3_scene_828,2,siesta-original siesta-upscale
+script-ch22_3.rpy,340,ch22_3_scene_829,2,siesta-original siesta-upscale
+script-ch22_3.rpy,392,ch22_3_scene_830,2,siesta-original siesta-upscale
+script-ch22_3.rpy,458,ch22_3_scene_831,0,
+script-ch22_3.rpy,519,ch22_3_scene_832,0,
+script-ch22_3.rpy,573,ch22_3_scene_833,2,siesta-original siesta-upscale
+script-ch22_3.rpy,675,ch22_3_scene_834,2,siesta-original siesta-upscale
+script-ch22_3.rpy,815,ch22_3_scene_835,2,siesta-original siesta-upscale
+script-ch22_3.rpy,844,ch22_3_scene_836,0,
+script-ch22_3.rpy,877,ch22_3_scene_837,0,
+script-ch22_4.rpy,4,ch22_4,2,siesta-original siesta-upscale
+script-ch22_4.rpy,7,ch22_4_scene_838,2,siesta-original siesta-upscale
+script-ch22_4.rpy,60,ch22_4_scene_839,2,siesta-original siesta-upscale
+script-ch22_4.rpy,245,ch22_4_scene_840,2,siesta-original siesta-upscale
+script-ch22_4.rpy,280,ch22_4_scene_841,0,
+script-ch22_4.rpy,309,ch22_4_scene_842,0,
+script-ch22_4.rpy,350,ch22_4_scene_843,2,siesta-original siesta-upscale
+script-ch22_4.rpy,382,ch22_4_scene_844,2,siesta-original siesta-upscale
+script-ch22_4.rpy,575,ch22_4_scene_845,2,siesta-original siesta-upscale
+script-ch22_4.rpy,604,ch22_4_scene_846,0,
+script-ch22_4.rpy,632,ch22_4_scene_847,0,
+script-ch22_4.rpy,660,ch22_4_scene_848,2,siesta-original siesta-upscale
+script-ch22_5.rpy,4,ch22_5,2,siesta-original siesta-upscale
+script-ch22_5.rpy,7,ch22_5_scene_1209,2,siesta-original siesta-upscale
+script-ch22_5.rpy,138,ch22_5_scene_1210,2,siesta-original siesta-upscale
+script-ch22_5.rpy,161,ch22_5_scene_1211,0,
+script-ch22_5.rpy,208,ch22_5_scene_1212,0,
+script-ch22_5.rpy,255,ch22_5_scene_1213,2,siesta-original siesta-upscale
+script-ch23.rpy,4,ch23,2,siesta-original siesta-upscale
+script-ch23.rpy,9,ch23_1_scene_849,2,siesta-original siesta-upscale
+script-ch23.rpy,69,ch23_1_scene_850,2,siesta-original siesta-upscale
+script-ch23.rpy,102,ch23_1_scene_851,0,
+script-ch23.rpy,135,ch23_1_scene_852,0,
+script-ch23.rpy,158,ch23_1_scene_853,2,siesta-original siesta-upscale
+script-ch23.rpy,230,ch23_1_scene_854,2,siesta-original siesta-upscale
+script-ch23.rpy,342,ch23_1_scene_855,2,siesta-original siesta-upscale
+script-ch23.rpy,367,ch23_1_scene_856,0,
+script-ch23.rpy,388,ch23_1_scene_857,0,
+script-ch23.rpy,413,ch23_1_scene_858,2,siesta-original siesta-upscale
+script-ch23.rpy,429,ch23_1_scene_859,2,siesta-original siesta-upscale
+script-ch23.rpy,468,ch23_1_scene_860,2,siesta-original siesta-upscale
+script-ch23.rpy,485,ch23_1_scene_861,0,
+script-ch23.rpy,512,ch23_1_scene_862,0,
+script-ch23.rpy,531,ch23_1_scene_863,2,siesta-original siesta-upscale
+script-ch23.rpy,544,ch23_1_scene_864,2,siesta-original siesta-upscale
+script-ch23.rpy,660,ch23_1_scene_865,0,
+script-ch23.rpy,670,ch23_1_scene_866,2,siesta-original siesta-upscale
+script-ch23.rpy,718,ch23_1_scene_867,2,siesta-original siesta-upscale
+script-ch23_2.rpy,4,ch23_2,2,siesta-original siesta-upscale
+script-ch23_2.rpy,7,ch23_2_scene_868,2,siesta-original siesta-upscale
+script-ch23_2.rpy,156,ch23_2_scene_869,2,siesta-original siesta-upscale
+script-ch23_2.rpy,200,ch23_2_scene_870,0,
+script-ch23_2.rpy,243,ch23_2_scene_871,0,
+script-ch23_2.rpy,280,ch23_2_scene_872,2,siesta-original siesta-upscale
+script-ch23_2.rpy,341,ch23_2_scene_873,2,siesta-original siesta-upscale
+script-ch23_2.rpy,553,ch23_2_scene_874,2,siesta-original siesta-upscale
+script-ch23_2.rpy,625,ch23_2_scene_875,2,siesta-original siesta-upscale
+script-ch23_2.rpy,649,ch23_2_scene_876,0,
+script-ch23_2.rpy,673,ch23_2_scene_877,0,
+script-ch23_2.rpy,717,ch23_2_scene_878,2,siesta-original siesta-upscale
+script-ch23_3.rpy,4,ch23_3,2,siesta-original siesta-upscale
+script-ch23_3.rpy,7,ch23_3_scene_879,2,siesta-original siesta-upscale
+script-ch23_3.rpy,76,ch23_3_scene_880,2,siesta-original siesta-upscale
+script-ch23_3.rpy,100,ch23_3_scene_881,0,
+script-ch23_3.rpy,135,ch23_3_scene_882,0,
+script-ch23_3.rpy,170,ch23_3_scene_883,2,siesta-original siesta-upscale
+script-ch23_3.rpy,198,ch23_3_scene_884,2,siesta-original siesta-upscale
+script-ch23_3.rpy,478,ch23_3_scene_885,2,siesta-original siesta-upscale
+script-ch23_3.rpy,507,ch23_3_scene_886,0,
+script-ch23_3.rpy,543,ch23_3_scene_887,0,
+script-ch23_3.rpy,579,ch23_3_scene_888,2,siesta-original siesta-upscale
+script-ch23_3.rpy,609,ch23_3_scene_889,2,siesta-original siesta-upscale
+script-ch23_3.rpy,797,ch23_3_scene_890,2,siesta-original siesta-upscale
+script-ch23_3.rpy,826,ch23_3_scene_891,0,
+script-ch23_3.rpy,885,ch23_3_scene_892,0,
+script-ch23_3.rpy,920,ch23_3_scene_893,2,siesta-original siesta-upscale
+script-ch23_3.rpy,947,ps2_exit_893,2,siesta-original siesta-upscale
+script-ch24.rpy,4,ch24,0,
+script-ch24.rpy,9,ch24_1_scene_894,0,
+script-ch24.rpy,272,ch24_1_scene_895,0,
+script-ch24.rpy,352,ch24_1_scene_896,0,
+script-ch24.rpy,392,ch24_1_scene_897,0,
+script-ch24.rpy,436,ch24_1_scene_898,0,
+script-ch24.rpy,494,ch24_1_scene_899,2,siesta-original siesta-upscale
+script-ch24.rpy,774,ch24_1_scene_900,2,siesta-original siesta-upscale
+script-ch24.rpy,913,ch24_1_scene_901,0,
+script-ch24.rpy,1022,ch24_1_scene_902,2,siesta-original siesta-upscale
+script-ch25.rpy,4,ch25,2,tabitha-original tabitha-upscale
+script-ch25.rpy,9,ch25_1_scene_903,2,tabitha-original tabitha-upscale
+script-ch25.rpy,258,ch25_1_scene_904,2,tabitha-original tabitha-upscale
+script-ch25.rpy,306,ch25_1_scene_905,0,
+script-ch25.rpy,357,ch25_1_scene_906,0,
+script-ch25.rpy,394,ch25_1_scene_907,2,tabitha-original tabitha-upscale
+script-ch25.rpy,509,ch25_1_scene_908,2,tabitha-original tabitha-upscale
+script-ch25.rpy,551,ch25_1_scene_909,2,tabitha-original tabitha-upscale
+script-ch25.rpy,575,ch25_1_scene_910,0,
+script-ch25.rpy,599,ch25_1_scene_911,0,
+script-ch25.rpy,624,ch25_1_scene_912,2,tabitha-original tabitha-upscale
+script-ch25.rpy,757,ch25_1_scene_913,2,tabitha-original tabitha-upscale
+script-ch25.rpy,788,ch25_1_scene_914,2,tabitha-original tabitha-upscale
+script-ch25.rpy,807,ch25_1_scene_915,0,
+script-ch25.rpy,830,ch25_1_scene_916,0,
+script-ch25.rpy,865,ch25_1_scene_917,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,4,ch25_2,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,7,ch25_2_scene_918,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,97,ch25_2_scene_919,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,128,ch25_2_scene_920,0,
+script-ch25_2.rpy,214,ch25_2_scene_921,0,
+script-ch25_2.rpy,269,ch25_2_scene_922,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,369,ch25_2_map922,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,380,ch25_2_scene_923,0,
+script-ch25_2.rpy,396,ch25_2_scene_924,0,
+script-ch25_2.rpy,412,ch25_2_scene_925,0,
+script-ch25_2.rpy,428,ch25_2_scene_926,0,
+script-ch25_2.rpy,444,ch25_2_scene_927,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,626,ch25_2_scene_928,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,643,ch25_2_scene_929,0,
+script-ch25_2.rpy,659,ch25_2_scene_930,0,
+script-ch25_2.rpy,676,ch25_2_scene_931,2,tabitha-original tabitha-upscale
+script-ch25_2.rpy,758,ch25_2_scene_932,2,tabitha-original tabitha-upscale
+script-ch25_3.rpy,4,ch25_3,2,tabitha-original tabitha-upscale
+script-ch25_3.rpy,7,ch25_3_scene_933,2,tabitha-original tabitha-upscale
+script-ch25_3.rpy,510,ch25_3_scene_1214,2,tabitha-original tabitha-upscale
+script-ch25_3.rpy,621,ch25_3_scene_1215,0,
+script-ch25_3.rpy,650,ch25_3_scene_1216,0,
+script-ch25_3.rpy,688,ch25_3_scene_1217,0,
+script-ch25_3.rpy,721,ch25_3_scene_1218,0,
+script-ch25_4.rpy,4,ch25_4,0,
+script-ch25_4.rpy,7,ch25_4_scene_1513,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,53,ch25_4_scene_1514,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,80,ch25_4_scene_1515,0,
+script-ch25_4.rpy,117,ch25_4_scene_1516,0,
+script-ch25_4.rpy,156,ch25_4_scene_1517,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,236,ch25_4_scene_1518,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,305,ch25_4_scene_1519,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,341,ch25_4_scene_1520,0,
+script-ch25_4.rpy,369,ch25_4_scene_1521,0,
+script-ch25_4.rpy,405,ch25_4_scene_1522,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,454,ch25_4_scene_1523,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,531,ch25_4_scene_1524,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,571,ch25_4_scene_1525,0,
+script-ch25_4.rpy,602,ch25_4_scene_1526,0,
+script-ch25_4.rpy,647,ch25_4_scene_1527,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,710,ch25_4_scene_1528,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,780,ch25_4_scene_1529,2,tabitha-original tabitha-upscale
+script-ch25_4.rpy,816,ch25_4_scene_1530,0,
+script-ch25_4.rpy,840,ch25_4_scene_1531,0,
+script-ch25_4.rpy,894,ch25_4_scene_1532,2,tabitha-original tabitha-upscale
+script-ch26.rpy,4,ch26,2,tabitha-original tabitha-upscale
+script-ch26.rpy,9,ch26_1_scene_934,2,tabitha-original tabitha-upscale
+script-ch26.rpy,251,ch26_1_scene_935,2,tabitha-original tabitha-upscale
+script-ch26.rpy,287,ch26_1_scene_936,0,
+script-ch26.rpy,347,ch26_1_scene_937,0,
+script-ch26.rpy,404,ch26_1_scene_938,2,tabitha-original tabitha-upscale
+script-ch26.rpy,437,ch26_1_scene_939,2,tabitha-original tabitha-upscale
+script-ch26.rpy,814,ch26_1_scene_940,2,tabitha-original tabitha-upscale
+script-ch26.rpy,913,ch26_1_scene_941,2,tabitha-original tabitha-upscale
+script-ch26.rpy,954,ch26_1_scene_942,0,
+script-ch26.rpy,997,ch26_1_scene_943,0,
+script-ch26_2.rpy,4,ch26_2,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,7,ch26_2_scene_944,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,68,ch26_2_scene_945,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,220,ch26_2_scene_946,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,346,ch26_2_scene_947,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,375,ch26_2_scene_948,0,
+script-ch26_2.rpy,422,ch26_2_scene_949,0,
+script-ch26_2.rpy,472,ch26_2_scene_950,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,559,ch26_2_scene_951,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,819,ch26_2_scene_952,2,tabitha-original tabitha-upscale
+script-ch26_2.rpy,851,ch26_2_scene_953,0,
+script-ch26_2.rpy,885,ch26_2_scene_954,0,
+script-ch26_3.rpy,4,ch26_3,2,tabitha-original tabitha-upscale
+script-ch26_3.rpy,7,ch26_3_scene_955,2,tabitha-original tabitha-upscale
+script-ch26_3.rpy,142,ch26_3_scene_956,2,tabitha-original tabitha-upscale
+script-ch26_3.rpy,376,ch26_3_scene_957,2,tabitha-original tabitha-upscale
+script-ch26_3.rpy,403,ch26_3_scene_958,0,
+script-ch26_3.rpy,443,ch26_3_scene_959,0,
+script-ch26_3.rpy,479,ch26_3_scene_960,2,tabitha-original tabitha-upscale
+script-ch26_3.rpy,561,ch26_3_scene_961,2,tabitha-original tabitha-upscale
+script-ch26_3.rpy,677,ch26_3_scene_962,2,tabitha-original tabitha-upscale
+script-ch26_3.rpy,715,ch26_3_scene_963,0,
+script-ch26_3.rpy,761,ch26_3_scene_964,0,
+script-ch26_4.rpy,4,ch26_4,2,tabitha-original tabitha-upscale
+script-ch26_4.rpy,7,ch26_4_scene_965,2,tabitha-original tabitha-upscale
+script-ch26_4.rpy,204,ch26_4_scene_966,2,tabitha-original tabitha-upscale
+script-ch26_4b.rpy,4,ch26_4b,2,tabitha-original tabitha-upscale
+script-ch26_4b.rpy,7,ch26_4b_scene_967,2,tabitha-original tabitha-upscale
+script-ch26_4b.rpy,199,ch26_4b_scene_968,2,tabitha-original tabitha-upscale
+script-ch26_4b.rpy,224,ch26_4b_scene_969,0,
+script-ch26_4b.rpy,282,ch26_4b_scene_970,0,
+script-ch26_4b.rpy,329,ch26_4b_scene_971,2,tabitha-original tabitha-upscale
+script-ch26_5.rpy,4,ch26_5,2,tabitha-original tabitha-upscale
+script-ch26_5.rpy,7,ch26_5_scene_1219,2,tabitha-original tabitha-upscale
+script-ch26_5.rpy,86,ch26_5_scene_1220,2,tabitha-original tabitha-upscale
+script-ch26_5.rpy,118,ch26_5_scene_1221,0,
+script-ch26_5.rpy,167,ch26_5_scene_1222,0,
+script-ch26_5.rpy,205,ch26_5_scene_1223,2,tabitha-original tabitha-upscale
+script-ch27.rpy,4,ch27,2,tabitha-original tabitha-upscale
+script-ch27.rpy,9,ch27_1_scene_972,2,tabitha-original tabitha-upscale
+script-ch27.rpy,245,ch27_1_scene_973,2,tabitha-original tabitha-upscale
+script-ch27.rpy,273,ch27_1_scene_974,0,
+script-ch27.rpy,344,ch27_1_scene_975,0,
+script-ch27.rpy,397,ch27_1_scene_976,2,tabitha-original tabitha-upscale
+script-ch27.rpy,515,ch27_1_scene_977,2,tabitha-original tabitha-upscale
+script-ch27.rpy,590,ch27_1_scene_978,0,
+script-ch27.rpy,629,ch27_1_scene_979,0,
+script-ch27.rpy,704,ch27_1_scene_980,2,tabitha-original tabitha-upscale
+script-ch27.rpy,777,ch27_1_scene_981,2,tabitha-original tabitha-upscale
+script-ch27.rpy,952,ch27_1_scene_982,2,tabitha-original tabitha-upscale
+script-ch27.rpy,1007,ch27_1_scene_983,0,
+script-ch27.rpy,1058,ch27_1_scene_984,0,
+script-ch27_2.rpy,4,ch27_2,2,tabitha-original tabitha-upscale
+script-ch27_2.rpy,7,ch27_2_scene_985,2,tabitha-original tabitha-upscale
+script-ch27_2.rpy,62,ch27_2_scene_986,2,tabitha-original tabitha-upscale
+script-ch27_2.rpy,286,ch27_2_scene_987,2,tabitha-original tabitha-upscale
+script-ch27_2.rpy,341,ch27_2_scene_988,0,
+script-ch27_2.rpy,415,ch27_2_scene_989,0,
+script-ch27_2.rpy,475,ch27_2_scene_990,2,tabitha-original tabitha-upscale
+script-ch27_2.rpy,567,ch27_2_scene_991,0,
+script-ch27_2.rpy,715,ch27_2_scene_992,2,tabitha-original tabitha-upscale
+script-ch27_2.rpy,743,ch27_2_scene_993,2,tabitha-original tabitha-upscale
+script-ch27_3.rpy,4,ch27_3,2,tabitha-original tabitha-upscale
+script-ch27_3.rpy,7,ch27_3_scene_994,2,tabitha-original tabitha-upscale
+script-ch27_3.rpy,218,ch27_3_scene_995,2,tabitha-original tabitha-upscale
+script-ch27_3.rpy,261,ch27_3_scene_996,0,
+script-ch27_3.rpy,306,ch27_3_scene_997,0,
+script-ch27_3.rpy,333,ch27_3_scene_998,2,tabitha-original tabitha-upscale
+script-ch27_3.rpy,377,ps2_exit_998,2,tabitha-original tabitha-upscale
+script-ch28.rpy,4,ch28,0,
+script-ch28.rpy,9,ch28_1_scene_999,0,
+script-ch28.rpy,278,ch28_1_scene_1000,0,
+script-ch28.rpy,307,ch28_1_scene_1001,0,
+script-ch28.rpy,348,ch28_1_scene_1002,0,
+script-ch28.rpy,383,ch28_1_scene_1003,0,
+script-ch28.rpy,611,ch28_1_scene_1004,0,
+script-ch28.rpy,657,ch28_1_scene_1005,0,
+script-ch28.rpy,688,ch28_1_scene_1006,0,
+script-ch28.rpy,739,ch28_1_scene_1007,0,
+script-ch28_1.rpy,4,ch28_2,0,
+script-ch28_1.rpy,7,ch28_2_scene_1008,2,tabitha-original tabitha-upscale
+script-ch3_1.rpy,4,ch3,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_1.rpy,186,ch3_141,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_1.rpy,445,ch3_146,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_2.rpy,14,ch3_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_2.rpy,190,ch3_151,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_2.rpy,252,ch3_152,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_2.rpy,338,ch3_153,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_2.rpy,495,ch3_157,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_2.rpy,530,ch3_2_map,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_2.rpy,553,ch3_2_leave,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_3.rpy,12,hallway_ch3_3,2,louise-original louise-upscale
+script-ch3_3.rpy,151,ch3_1301,2,louise-original louise-upscale
+script-ch3_3.rpy,165,siesta_hallway_ch3_3,2,siesta-original siesta-upscale
+script-ch3_3.rpy,303,ch3_1306,2,siesta-original siesta-upscale
+script-ch3_3.rpy,333,classroom_ch3_3,2,kirche-original kirche-upscale
+script-ch3_3.rpy,557,ch3_1311,2,kirche-original kirche-upscale
+script-ch3_3.rpy,590,courtyard_ch3_3,2,tabitha-original tabitha-upscale
+script-ch3_3.rpy,704,ch3_1316,2,tabitha-original tabitha-upscale
+script-ch3_3.rpy,734,l_room_ch3_3,2,haruna-original haruna-upscale
+script-ch3_3.rpy,909,ch3_1321,2,haruna-original haruna-upscale
+script-ch3_4.rpy,7,ch3_4,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_4.rpy,337,ch3_4_168,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,13,ch3_5_169,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,51,ch3_5_170,0,
+script-ch3_5.rpy,89,ch3_5_171,0,
+script-ch3_5.rpy,114,ch3_5_172,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,134,ch3_5_173,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,247,ch3_5_174,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,272,ch3_5_175,0,
+script-ch3_5.rpy,302,ch3_5_176,0,
+script-ch3_5.rpy,324,ch3_5_177,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,357,ch3_5_178,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,512,ch3_map178,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,524,ch3_5_1322,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,590,ch3_5_1323,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,619,ch3_5_1324,0,
+script-ch3_5.rpy,648,ch3_5_1325,0,
+script-ch3_5.rpy,682,ch3_5_1326,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,717,ch3_5_1327,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,760,ch3_5_1328,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,774,ch3_5_1329,0,
+script-ch3_5.rpy,796,ch3_5_1330,0,
+script-ch3_5.rpy,827,ch3_5_1331,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,845,ch3_5_1332,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,891,ch3_5_1333,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,908,ch3_5_1334,0,
+script-ch3_5.rpy,937,ch3_5_1335,0,
+script-ch3_5.rpy,983,ch3_5_1336,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_5.rpy,1001,ch3_5_1337,0,
+script-ch3_5.rpy,1051,ch3_5_1338,0,
+script-ch3_5.rpy,1081,ch3_5_1339,0,
+script-ch3_5.rpy,1110,ch3_5_1340,0,
+script-ch3_5.rpy,1135,ch3_5_1341,0,
+script-ch3_6.rpy,17,ch3_6,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_6.rpy,177,ch3_6_187,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_6.rpy,370,ch3_6_191,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_6.rpy,404,ch3_6_192,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_7.rpy,17,ch3_7_193,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_7.rpy,97,ch3_7_194,0,
+script-ch3_7.rpy,150,ch3_7_195,0,
+script-ch3_7.rpy,203,ch3_7_196,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_7.rpy,239,ch3_7_197,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_7.rpy,457,ch3_7_201,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_7.rpy,516,ch3_7_202,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_7.rpy,641,ch3_7_206,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_8.rpy,22,ch3_8,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_8.rpy,118,ch3_8_208,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_8.rpy,141,ch3_8_209,0,
+script-ch3_8.rpy,170,ch3_8_210,0,
+script-ch3_8.rpy,207,ch3_8_211,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_8.rpy,329,ch3_8_212,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_8.rpy,395,ch3_8_213,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch3_8.rpy,449,ch3_8_214,4,henrietta-original henrietta-upscale louise-original louise-upscale
+script-ch3_8.rpy,461,ch3_8_215,2,siesta-original siesta-upscale
+script-ch3_8.rpy,471,ch3_8_216,2,tabitha-original tabitha-upscale
+script-ch3_8.rpy,481,ch3_8_217,2,kirche-original kirche-upscale
+script-ch3_8.rpy,491,ch3_8_218,2,haruna-original haruna-upscale
+script-ch3_8.rpy,501,date_louise_ch3_8,4,henrietta-original henrietta-upscale louise-original louise-upscale
+script-ch3_8.rpy,604,ch3_8_l_1060,4,henrietta-original henrietta-upscale louise-original louise-upscale
+script-ch3_8.rpy,649,ch3_8_l_1061,0,
+script-ch3_8.rpy,691,ch3_8_l_1062,0,
+script-ch3_9.rpy,21,date_siesta_ch3_9,2,siesta-original siesta-upscale
+script-ch3_9.rpy,98,ch3_9_si_1065,2,siesta-original siesta-upscale
+script-ch3_9.rpy,129,ch3_9_si_1066,0,
+script-ch3_9.rpy,154,ch3_9_si_1067,0,
+script-ch3_9.rpy,176,ch3_9_si_1068,2,siesta-original siesta-upscale
+script-ch3_9.rpy,201,date_tabitha_ch3_9,2,tabitha-original tabitha-upscale
+script-ch3_9.rpy,269,ch3_9_t_1070,2,tabitha-original tabitha-upscale
+script-ch3_9.rpy,291,ch3_9_t_1071,0,
+script-ch3_9.rpy,316,ch3_9_t_1072,0,
+script-ch3_9.rpy,341,ch3_9_t_1073,2,tabitha-original tabitha-upscale
+script-ch3_9.rpy,379,date_kirche_ch3_9,2,kirche-original kirche-upscale
+script-ch3_9.rpy,434,ch3_9_k_1075,2,kirche-original kirche-upscale
+script-ch3_9.rpy,470,ch3_9_k_1076,0,
+script-ch3_9.rpy,502,ch3_9_k_1077,0,
+script-ch3_9.rpy,531,ch3_9_k_1078,2,kirche-original kirche-upscale
+script-ch3_9.rpy,584,date_haruna_ch3_9,2,haruna-original haruna-upscale
+script-ch3_9.rpy,651,ch3_9_ha_1080,2,haruna-original haruna-upscale
+script-ch3_9.rpy,673,ch3_9_ha_1081,0,
+script-ch3_9.rpy,686,ch3_9_ha_1082,0,
+script-ch3_9.rpy,705,ch3_9_ha_1083,2,haruna-original haruna-upscale
+script-ch4_1.rpy,16,ch4,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_1.rpy,332,ch4_1_220,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_1.rpy,353,ch4_1_221,0,
+script-ch4_1.rpy,376,ch4_1_222,0,
+script-ch4_1.rpy,404,ch4_1_223,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_1.rpy,513,ch4_1_224,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_2.rpy,22,ch4_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_2.rpy,293,ch4_2_map,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_2.rpy,321,ch4_2_leave,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_2.rpy,325,date_louise_ch4_2,2,louise-original louise-upscale
+script-ch4_2.rpy,378,ch4_2_l_1343,2,louise-original louise-upscale
+script-ch4_2.rpy,415,ch4_2_l_1344,0,
+script-ch4_2.rpy,432,ch4_2_l_1345,0,
+script-ch4_2.rpy,465,ch4_2_l_1346,2,louise-original louise-upscale
+script-ch4_2.rpy,580,ch4_2_231,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_2.rpy,682,ch4_2_232,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_2.rpy,719,ch4_2_233,0,
+script-ch4_2.rpy,754,ch4_2_234,0,
+script-ch4_2.rpy,778,ch4_2_235,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_2b.rpy,26,date_siesta_ch4_2,2,siesta-original siesta-upscale
+script-ch4_2b.rpy,65,ch4_2b_siesta_1348,2,siesta-original siesta-upscale
+script-ch4_2b.rpy,114,ch4_2b_siesta_1349,0,
+script-ch4_2b.rpy,151,ch4_2b_siesta_1350,0,
+script-ch4_2b.rpy,175,ch4_2b_siesta_1351,2,siesta-original siesta-upscale
+script-ch4_2b.rpy,219,date_kirche_ch4_2,2,kirche-original kirche-upscale
+script-ch4_2b.rpy,282,ch4_2b_kirche_1353,2,kirche-original kirche-upscale
+script-ch4_2b.rpy,305,ch4_2b_kirche_1354,0,
+script-ch4_2b.rpy,332,ch4_2b_kirche_1355,0,
+script-ch4_2b.rpy,359,ch4_2b_kirche_1356,2,kirche-original kirche-upscale
+script-ch4_2b.rpy,402,date_tabitha_ch4_2,2,tabitha-original tabitha-upscale
+script-ch4_2b.rpy,453,ch4_2b_tabitha_1358,2,tabitha-original tabitha-upscale
+script-ch4_2b.rpy,483,ch4_2b_tabitha_1359,0,
+script-ch4_2b.rpy,519,ch4_2b_tabitha_1360,0,
+script-ch4_2b.rpy,551,ch4_2b_tabitha_1361,2,tabitha-original tabitha-upscale
+script-ch4_2b.rpy,625,date_haruna_ch4_2,2,haruna-original haruna-upscale
+script-ch4_2b.rpy,689,ch4_2b_haruna_1363,2,haruna-original haruna-upscale
+script-ch4_2b.rpy,722,ch4_2b_haruna_1364,0,
+script-ch4_2b.rpy,757,ch4_2b_haruna_1365,0,
+script-ch4_2b.rpy,795,ch4_2b_haruna_1366,2,haruna-original haruna-upscale
+script-ch4_3.rpy,32,ch4_3,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_3.rpy,268,ch4_3_237,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_3.rpy,335,ch4_3_238,0,
+script-ch4_3.rpy,370,ch4_3_239,0,
+script-ch4_3.rpy,425,ch4_3_240,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_3.rpy,438,ch4_3_241,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_3.rpy,520,ch4_3_242,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_3.rpy,542,ch4_3_243,0,
+script-ch4_3.rpy,559,ch4_3_244,0,
+script-ch4_3.rpy,570,ch4_3_245,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_4.rpy,47,ch4_4,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_4.rpy,84,ch4_4_247,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_4.rpy,160,ch4_4_248,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_4.rpy,193,ch4_4_249,0,
+script-ch4_4.rpy,248,ch4_4_250,0,
+script-ch4_4.rpy,279,ch4_4_251,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_4.rpy,343,ch4_4_map,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_4.rpy,369,ch4_4_leave,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_4.rpy,374,date_haruna_ch4_4,2,haruna-original haruna-upscale
+script-ch4_4.rpy,500,ch4_4_haruna_1368,2,haruna-original haruna-upscale
+script-ch4_4.rpy,539,ch4_4_haruna_1369,0,
+script-ch4_4.rpy,577,ch4_4_haruna_1370,0,
+script-ch4_4.rpy,615,ch4_4_haruna_1371,2,haruna-original haruna-upscale
+script-ch4_4.rpy,679,date_louise_ch4_4,2,louise-original louise-upscale
+script-ch4_4.rpy,718,ch4_4_louise_1373,2,louise-original louise-upscale
+script-ch4_4.rpy,728,ch4_4_louise_1374,0,
+script-ch4_4.rpy,739,ch4_4_louise_1375,0,
+script-ch4_4.rpy,750,ch4_4_louise_1376,2,louise-original louise-upscale
+script-ch4_4.rpy,908,date_siesta_ch4_4,2,siesta-original siesta-upscale
+script-ch4_4.rpy,1004,ch4_4_siesta_1378,2,siesta-original siesta-upscale
+script-ch4_4.rpy,1039,ch4_4_siesta_1379,0,
+script-ch4_4.rpy,1070,ch4_4_siesta_1380,0,
+script-ch4_4.rpy,1098,ch4_4_siesta_1381,2,siesta-original siesta-upscale
+script-ch4_4.rpy,1139,date_street_ch4_4,0,
+script-ch4_5.rpy,33,ch4_5,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_5.rpy,449,ch4_5_257,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_5.rpy,476,ch4_5_258,0,
+script-ch4_5.rpy,522,ch4_5_259,0,
+script-ch4_5.rpy,548,ch4_5_260,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_6.rpy,45,ch4_6,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch4_6.rpy,695,date_louise_ch4_6,6,kirche-original kirche-upscale louise-original louise-upscale tabitha-original tabitha-upscale
+script-ch4_6.rpy,913,date_siesta_ch4_6,2,siesta-original siesta-upscale
+script-ch4_6.rpy,1192,date_haruna_ch4_6,2,haruna-original haruna-upscale
+script-ch4_6.rpy,1473,date_henrietta_ch4_6,2,henrietta-original henrietta-upscale
+script-ch5_1.rpy,40,ch5,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_10.rpy,6,ch5_theatre_exit,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_10.rpy,15,ch5_10,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_10.rpy,58,ch5_10_date_menu,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_10.rpy,92,ch5_10_date_louise,0,
+script-ch5_10.rpy,139,ch5_10_date_siesta,0,
+script-ch5_10.rpy,202,ch5_10_date_kirche,0,
+script-ch5_11.rpy,5,ch5_11_date_tabitha,0,
+script-ch5_11.rpy,94,ch5_11_date_tabitha_1120,0,
+script-ch5_11.rpy,110,ch5_11_date_tabitha_1121,0,
+script-ch5_11.rpy,135,ch5_11_date_tabitha_1122,0,
+script-ch5_11.rpy,160,ch5_11_date_tabitha_1123,0,
+script-ch5_11.rpy,171,ch5_11_date_haruna,0,
+script-ch5_11.rpy,227,ch5_11_date_haruna_1125,0,
+script-ch5_11.rpy,238,ch5_11_date_haruna_1126,0,
+script-ch5_11.rpy,251,ch5_11_date_haruna_1127,0,
+script-ch5_11.rpy,264,ch5_11_date_haruna_1128,0,
+script-ch5_11.rpy,293,ch5_11_date_henrietta,0,
+script-ch5_11.rpy,346,ch5_11_date_henrietta_1130,0,
+script-ch5_11.rpy,361,ch5_11_date_henrietta_1131,0,
+script-ch5_11.rpy,376,ch5_11_date_henrietta_1132,0,
+script-ch5_11.rpy,393,ch5_11_date_henrietta_1133,0,
+script-ch5_11.rpy,414,ch5_11_scene_343,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_11.rpy,430,ch5_11_date_louise_1105,0,
+script-ch5_11.rpy,441,ch5_11_date_louise_1106,0,
+script-ch5_11.rpy,451,ch5_11_date_louise_1107,0,
+script-ch5_11.rpy,465,ch5_11_date_louise_1108,0,
+script-ch5_11.rpy,479,ch5_11_date_siesta_1110,0,
+script-ch5_11.rpy,493,ch5_11_date_siesta_1111,0,
+script-ch5_11.rpy,509,ch5_11_date_siesta_1112,0,
+script-ch5_11.rpy,523,ch5_11_date_siesta_1113,0,
+script-ch5_11.rpy,532,ch5_11_date_kirche_1115,0,
+script-ch5_11.rpy,549,ch5_11_date_kirche_1116,0,
+script-ch5_11.rpy,563,ch5_11_date_kirche_1117,0,
+script-ch5_11.rpy,576,ch5_11_date_kirche_1118,0,
+script-ch5_2.rpy,28,ch5_2,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_3.rpy,28,ch5_3,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_3.rpy,705,ch5_3_sc310,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_3.rpy,991,ch5_3_sc309,0,
+script-ch5_4.rpy,4,ch5_4,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,7,ch5_4_map,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,25,ch5_4_visit_a,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,31,ch5_4_visit_b,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,37,ch5_4_visit_c,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,43,ch5_4_visit_d,0,
+script-ch5_4.rpy,49,ch5_4_visit_e,0,
+script-ch5_4.rpy,55,ch5_4_a,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,274,ch5_4_b,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,452,ch5_4_c,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_4.rpy,731,ch5_4_d,0,
+script-ch5_4.rpy,930,ch5_4_e,0,
+script-ch5_5.rpy,30,ch5_5,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_6.rpy,52,ch5_6,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_6.rpy,90,ch5_6_map,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_6.rpy,108,ch5_6_visit_1408,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_6.rpy,340,ch5_6_visit_1413,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_6.rpy,592,ch5_6_visit_1418,0,
+script-ch5_6.rpy,798,ch5_6_visit_1423,0,
+script-ch5_6.rpy,1121,ch5_6_visit_1428,0,
+script-ch5_7.rpy,4,ch5_7,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch5_7.rpy,78,ch5_7_r1_louise,2,louise-original louise-upscale
+script-ch5_7.rpy,228,ch5_7_r1_rejoin,2,louise-original louise-upscale
+script-ch5_7.rpy,230,ch5_7_r4_siesta,2,siesta-original siesta-upscale
+script-ch5_7.rpy,387,ch5_7_r4_rejoin,2,siesta-original siesta-upscale
+script-ch5_8.rpy,4,ch5_8_r2_kirche,2,kirche-original kirche-upscale
+script-ch5_8.rpy,33,ch5_8_kirche_play,2,kirche-original kirche-upscale
+script-ch5_8.rpy,134,ch5_8_r2_end,2,kirche-original kirche-upscale
+script-ch5_8.rpy,138,ch5_8_r3_tabitha,2,tabitha-original tabitha-upscale
+script-ch5_8.rpy,167,ch5_8_tabitha_play,2,tabitha-original tabitha-upscale
+script-ch5_8.rpy,277,ch5_8_r3_end,2,tabitha-original tabitha-upscale
+script-ch5_9.rpy,8,ch5_9,4,haruna-original haruna-upscale henrietta-original henrietta-upscale
+script-ch5_9.rpy,14,ch5_9_r6_haruna,2,haruna-original haruna-upscale
+script-ch5_9.rpy,117,ch5_9_r6_haruna_1155,2,haruna-original haruna-upscale
+script-ch5_9.rpy,128,ch5_9_r6_haruna_1156,0,
+script-ch5_9.rpy,136,ch5_9_r6_haruna_1157,0,
+script-ch5_9.rpy,151,ch5_9_r6_haruna_1158,2,haruna-original haruna-upscale
+script-ch5_9.rpy,154,ch5_9_r5_henrietta,2,henrietta-original henrietta-upscale
+script-ch5_9.rpy,273,ch5_9_r5_henrietta_1160,2,henrietta-original henrietta-upscale
+script-ch5_9.rpy,284,ch5_9_r5_henrietta_1161,0,
+script-ch5_9.rpy,296,ch5_9_r5_henrietta_1162,0,
+script-ch5_9.rpy,311,ch5_9_r5_henrietta_1163,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,6,ch6,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,146,ch6_s345,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,168,ch6_s346,0,
+script-ch6_1.rpy,191,ch6_s347,0,
+script-ch6_1.rpy,210,ch6_s348,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,263,ch6_s349,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,354,ch6_s350,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,370,ch6_s351,0,
+script-ch6_1.rpy,387,ch6_s352,0,
+script-ch6_1.rpy,400,ch6_s353,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,490,ch6_s354,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,553,ch6_s355,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,635,ch6_map355,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,646,ch6_s1429,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,700,ch6_s1430,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,731,ch6_s1431,0,
+script-ch6_1.rpy,755,ch6_s1432,0,
+script-ch6_1.rpy,783,ch6_s1433,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,796,ch6_s1434,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,835,ch6_s1435,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,857,ch6_s1436,0,
+script-ch6_1.rpy,885,ch6_s1437,0,
+script-ch6_1.rpy,909,ch6_s1438,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,921,ch6_s1439,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,968,ch6_s1440,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,989,ch6_s1441,0,
+script-ch6_1.rpy,1009,ch6_s1442,0,
+script-ch6_1.rpy,1045,ch6_s1443,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,1057,ch6_s1444,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,1100,ch6_s1445,2,henrietta-original henrietta-upscale
+script-ch6_1.rpy,1122,ch6_s1446,0,
+script-ch6_1.rpy,1158,ch6_s1447,0,
+script-ch6_1.rpy,1182,ch6_s1448,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,5,ch6_2,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,90,ch6_2_s361,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,113,ch6_2_s362,0,
+script-ch6_2.rpy,143,ch6_2_s363,0,
+script-ch6_2.rpy,172,ch6_2_s364,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,187,ch6_2_s365,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,256,ch6_2_s366,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,270,ch6_2_s367,0,
+script-ch6_2.rpy,284,ch6_2_s368,0,
+script-ch6_2.rpy,306,ch6_2_s369,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,333,ch6_2_s370,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,406,ch6_2_s371,2,henrietta-original henrietta-upscale
+script-ch6_2.rpy,423,ch6_2_s372,0,
+script-ch6_2.rpy,440,ch6_2_s373,0,
+script-ch6_2.rpy,461,ch6_2_s374,2,henrietta-original henrietta-upscale
+script-ch6_3.rpy,11,ch6_3,2,henrietta-original henrietta-upscale
+script-ch6_3.rpy,40,ch6_3_s1164,2,henrietta-original henrietta-upscale
+script-ch6_3.rpy,152,ch6_3_s1165,2,henrietta-original henrietta-upscale
+script-ch6_3.rpy,172,ch6_3_s1166,0,
+script-ch6_3.rpy,194,ch6_3_s1167,0,
+script-ch6_3.rpy,213,ch6_3_s1168,2,henrietta-original henrietta-upscale
+script-ch7_1.rpy,39,ch7,2,henrietta-original henrietta-upscale
+script-ch7_2.rpy,38,ch7_2,2,henrietta-original henrietta-upscale
+script-ch7_3.rpy,45,ch7_3,2,henrietta-original henrietta-upscale
+script-ch7_3.rpy,459,ch7_3_s1169,2,henrietta-original henrietta-upscale
+script-ch8_1.rpy,29,ch8,2,henrietta-original henrietta-upscale
+script-ch8_2.rpy,5,ch8_2,2,henrietta-original henrietta-upscale
+script-ch8_2.rpy,13,ch8_2_scene_417,2,henrietta-original henrietta-upscale
+script-ch8_2.rpy,70,ch8_2_scene_418,0,
+script-ch8_2.rpy,89,ch8_2_scene_419,2,henrietta-original henrietta-upscale
+script-ch8_3.rpy,5,ch8_3,0,
+script-ch8_3.rpy,119,ch8_3_425,2,henrietta-original henrietta-upscale
+script-ch8_3.rpy,919,ps2_exit_428,2,henrietta-original henrietta-upscale
+script-ch9_1.rpy,29,ch9,0,
+script-ch9_1.rpy,434,ch9_scene_430,2,henrietta-original henrietta-upscale
+attention.rpy,16,game_end,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+attention.rpy,21,attention,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+script-ch11_extra.rpy,12,ch11_x_1876,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,66,ch11_x_1877,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,74,ch11_x_1878,0,
+script-ch11_extra.rpy,82,ch11_x_1879,0,
+script-ch11_extra.rpy,91,ch11_x_1880,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,128,ch11_x_1881,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,175,ch11_x_1882,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,188,ch11_x_1883,0,
+script-ch11_extra.rpy,207,ch11_x_1884,0,
+script-ch11_extra.rpy,217,ch11_x_1885,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,230,ch11_x_1886,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,300,ch11_x_1887,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,323,ch11_x_1888,0,
+script-ch11_extra.rpy,352,ch11_x_1889,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,359,ch11_x_1890,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,391,ch11_x_1891,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,404,ch11_x_1892,0,
+script-ch11_extra.rpy,418,ch11_x_1893,0,
+script-ch11_extra.rpy,438,ch11_x_1894,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,463,ch11_x_1895,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,487,ch11_x_1896,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,502,ch11_x_1897,0,
+script-ch11_extra.rpy,518,ch11_x_1898,0,
+script-ch11_extra.rpy,536,ch11_x_1899,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,560,ch11_x_1900,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,595,ch11_x_1901,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,609,ch11_x_1902,0,
+script-ch11_extra.rpy,618,ch11_x_1903,0,
+script-ch11_extra.rpy,645,ch11_x_1904,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,651,ch11_x_1905,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,672,ch11_x_1906,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,692,ch11_x_1907,0,
+script-ch11_extra.rpy,703,ch11_x_1908,0,
+script-ch11_extra.rpy,724,ch11_x_1909,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,728,ch11_x_1910,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,749,ch11_x_1911,2,haruna-original haruna-upscale
+script-ch11_extra.rpy,757,ch11_x_1912,0,
+script-ch11_extra.rpy,771,ch11_x_1913,0,
+script-ch11_extra.rpy,785,ch11_x_1914,2,haruna-original haruna-upscale
+sp90.rpy,4,sp90_scene_1533,0,
+sp90.rpy,6,sp90_scene_1534,0,
+sp90.rpy,8,sp90_scene_1535,0,
+sp90.rpy,96,sp90_scene_1536,0,
+sp90.rpy,180,sp90_scene_1537,0,
+sp90.rpy,277,sp90_scene_1538,4,kirche-original kirche-upscale tabitha-original tabitha-upscale
+sp90.rpy,319,sp90_scene_1539,0,
+sp90.rpy,372,sp90_scene_1540,0,
+sp90.rpy,425,sp90_scene_1541,2,louise-original louise-upscale
+sp90.rpy,462,sp90_scene_1542,0,
+sp90.rpy,492,sp90_scene_1543,0,
+sp90.rpy,573,sp90_scene_1544,0,
+sp90.rpy,595,sp90_scene_1545,0,
+sp90.rpy,677,sp90_scene_1546,0,
+sp90.rpy,754,sp90_scene_1547,10,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp90.rpy,831,sp90_scene_1548,0,
+sp90.rpy,876,sp90_scene_1549,0,
+sp90.rpy,1089,sp90_scene_1550,0,
+sp90.rpy,1146,sp90_scene_1551,0,
+sp90.rpy,1196,sp90_scene_1552,0,
+sp90.rpy,1246,sp90_scene_1553,0,
+sp90.rpy,1280,sp90_scene_1554,0,
+sp90.rpy,1314,sp90_scene_1555,0,
+sp90.rpy,1363,sp90_scene_1556,0,
+sp90.rpy,1471,sp90_scene_1557,0,
+sp90.rpy,1510,sp90_scene_1558,0,
+sp90.rpy,1539,sp90_scene_1559,0,
+sp90.rpy,1601,sp90_scene_1560,0,
+sp90.rpy,1617,sp90_scene_1561,0,
+sp90.rpy,1651,sp90_scene_1562,0,
+sp90.rpy,1685,sp90_scene_1563,0,
+sp90.rpy,1743,sp90_scene_1564,0,
+sp90.rpy,1824,sp90_scene_1565,0,
+sp90.rpy,1873,sp90_scene_1566,0,
+sp90.rpy,1912,sp90_scene_1567,0,
+sp90.rpy,1984,sp90_scene_1568,0,
+sp90.rpy,2000,sp90_scene_1569,0,
+sp90.rpy,2037,sp90_scene_1570,0,
+sp90.rpy,2082,sp90_scene_1571,0,
+sp90.rpy,2128,sp90_scene_1572,0,
+sp90.rpy,2244,sp90_scene_1573,0,
+sp90.rpy,2273,sp90_scene_1574,0,
+sp90.rpy,2322,sp90_scene_1575,0,
+sp90.rpy,2384,sp90_scene_1576,0,
+sp90.rpy,2400,sp90_scene_1577,4,kirche-original kirche-upscale tabitha-original tabitha-upscale
+sp90.rpy,2434,sp90_scene_1578,0,
+sp90.rpy,2465,sp90_scene_1579,0,
+sp90.rpy,2488,sp90_scene_1580,4,kirche-original kirche-upscale tabitha-original tabitha-upscale
+sp90.rpy,2594,sp90_scene_1581,4,kirche-original kirche-upscale tabitha-original tabitha-upscale
+sp90.rpy,2621,sp90_scene_1582,0,
+sp90.rpy,2654,sp90_scene_1583,0,
+sp90.rpy,2699,sp90_scene_1584,4,kirche-original kirche-upscale tabitha-original tabitha-upscale
+sp90.rpy,2755,sp90_scene_1585,0,
+sp90.rpy,2798,sp90_scene_1586,0,
+sp90.rpy,2821,sp90_scene_1587,0,
+sp90.rpy,2856,sp90_scene_1588,0,
+sp90.rpy,2893,sp90_scene_1589,0,
+sp90.rpy,2962,sp90_scene_1590,0,
+sp90.rpy,3013,sp90_scene_1591,0,
+sp90.rpy,3076,sp90_scene_1592,0,
+sp90.rpy,3092,sp90_scene_1593,0,
+sp90.rpy,3129,sp90_scene_1594,0,
+sp90.rpy,3148,sp90_scene_1595,0,
+sp90.rpy,3206,sp90_scene_1596,0,
+sp90.rpy,3251,sp90_scene_1597,0,
+sp90.rpy,3277,sp90_scene_1598,0,
+sp90.rpy,3323,sp90_scene_1599,0,
+sp90.rpy,3342,sp90_scene_1600,0,
+sp90.rpy,3497,sp90_scene_1601,2,louise-original louise-upscale
+sp90.rpy,3520,sp90_scene_1602,0,
+sp90.rpy,3559,sp90_scene_1603,0,
+sp90.rpy,3600,sp90_scene_1604,2,louise-original louise-upscale
+sp90.rpy,3695,sp90_scene_1605,2,louise-original louise-upscale
+sp90.rpy,3732,sp90_scene_1606,0,
+sp90.rpy,3769,sp90_scene_1607,0,
+sp90.rpy,3806,sp90_scene_1608,2,louise-original louise-upscale
+sp90.rpy,3859,sp90_scene_1609,0,
+sp90.rpy,3882,sp90_scene_1610,0,
+sp90.rpy,3909,sp90_scene_1611,0,
+sp90.rpy,3940,sp90_scene_1612,0,
+sp90.rpy,3987,sp90_scene_1613,0,
+sp90.rpy,4024,sp90_scene_1614,0,
+sp90.rpy,4068,sp90_scene_1615,0,
+sp90.rpy,4091,sp90_scene_1616,0,
+sp90.rpy,4136,sp90_scene_1617,0,
+sp90.rpy,4165,sp90_scene_1618,0,
+sp90.rpy,4231,sp90_scene_1619,0,
+sp90.rpy,4264,sp90_scene_1620,0,
+sp90.rpy,4312,sp90_scene_1621,0,
+sp90.rpy,4349,sp90_scene_1622,0,
+sp90.rpy,4376,sp90_scene_1623,0,
+sp90.rpy,4408,sp90_scene_1624,0,
+sp90.rpy,4505,sp90_scene_1625,0,
+sp90.rpy,4524,sp90_scene_1626,0,
+sp90.rpy,4546,sp90_scene_1627,0,
+sp90.rpy,4565,sp90_scene_1628,0,
+sp90.rpy,4601,sp90_scene_1629,0,
+sp90.rpy,4636,sp90_scene_1630,0,
+sp90.rpy,4659,sp90_scene_1631,0,
+sp90.rpy,4690,sp90_scene_1632,0,
+sp90.rpy,4766,sp90_scene_1633,0,
+sp90.rpy,4794,sp90_scene_1634,0,
+sp90.rpy,4826,sp90_scene_1635,0,
+sp90.rpy,4866,sp90_scene_1636,0,
+sp90.rpy,4887,sp90_scene_1637,0,
+sp90.rpy,4944,sp90_scene_1638,0,
+sp90.rpy,5018,sp90_scene_1639,0,
+sp90.rpy,5091,sp90_scene_1640,0,
+sp90.rpy,5108,sp90_scene_1641,0,
+sp90.rpy,5137,sp90_scene_1642,0,
+sp90.rpy,5166,sp90_scene_1643,0,
+sp90.rpy,5198,sp90_scene_1644,0,
+sp90.rpy,5240,sp90_scene_1645,0,
+sp90.rpy,5267,sp90_scene_1646,0,
+sp90.rpy,5302,sp90_scene_1647,0,
+sp90.rpy,5329,sp90_scene_1648,0,
+sp90.rpy,5398,sp90_scene_1649,10,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp90.rpy,5433,sp90_scene_1650,0,
+sp90.rpy,5461,sp90_scene_1651,0,
+sp90.rpy,5492,sp90_scene_1652,10,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp90.rpy,5544,sp90_scene_1653,10,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp90.rpy,5598,sp90_scene_1654,0,
+sp90.rpy,5640,sp90_scene_1655,0,
+sp90.rpy,5682,sp90_scene_1656,10,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp90.rpy,5699,sp90_scene_1657,0,
+sp90.rpy,5728,sp90_scene_1658,0,
+sp90.rpy,5757,sp90_scene_1659,0,
+sp90.rpy,5778,sp90_scene_1660,0,
+sp90.rpy,5860,sp90_scene_1661,0,
+sp90.rpy,5895,sp90_scene_1662,0,
+sp90.rpy,5940,sp90_scene_1663,0,
+sp90.rpy,5979,sp90_scene_1664,0,
+sp90.rpy,5989,sp90_scene_1665,0,
+sp90.rpy,6039,sp90_scene_1666,0,
+sp90.rpy,6080,sp90_scene_1667,0,
+sp90.rpy,6115,sp90_scene_1668,0,
+sp90.rpy,6187,sp90_scene_1669,0,
+sp90.rpy,6254,sp90_scene_1670,0,
+sp90.rpy,6313,sp90_scene_1671,0,
+sp90.rpy,6377,sp90_scene_1672,0,
+sp90.rpy,6398,sp90_scene_1673,0,
+sp90.rpy,6438,sp90_scene_1674,0,
+sp90.rpy,6471,sp90_scene_1675,0,
+sp90.rpy,6519,sp90_scene_1676,0,
+sp90.rpy,6593,sp90_scene_1677,0,
+sp90.rpy,6631,sp90_scene_1678,0,
+sp90.rpy,6677,sp90_scene_1679,0,
+sp90.rpy,6709,sp90_scene_1680,0,
+sp90.rpy,6725,sp90_scene_1681,0,
+sp90.rpy,6751,sp90_scene_1682,0,
+sp90.rpy,6796,sp90_scene_1683,0,
+sp90.rpy,6845,sp90_scene_1684,0,
+sp90.rpy,6913,sp90_scene_1685,0,
+sp90.rpy,6946,sp90_scene_1686,0,
+sp90.rpy,6990,sp90_scene_1687,0,
+sp90.rpy,7021,sp90_scene_1688,0,
+sp90.rpy,7037,sp90_scene_1689,0,
+sp90.rpy,7076,sp90_scene_1690,0,
+sp90.rpy,7124,sp90_scene_1691,0,
+sp90.rpy,7164,sp90_scene_1692,0,
+sp90.rpy,7208,sp90_scene_1693,0,
+sp90.rpy,7293,sp90_scene_1694,0,
+sp90.rpy,7364,sp90_scene_1695,0,
+sp90.rpy,7411,sp90_scene_1696,0,
+sp91.rpy,4,sp91_scene_1697,0,
+sp91.rpy,6,sp91_scene_1698,0,
+sp91.rpy,8,sp91_scene_1699,0,
+sp91.rpy,42,sp91_scene_1701,0,
+sp91.rpy,68,sp91_scene_1702,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp91.rpy,112,sp91_scene_1703,4,louise-original louise-upscale tabitha-original tabitha-upscale
+sp91.rpy,154,sp91_scene_1704,0,
+sp91.rpy,201,sp91_scene_1705,0,
+sp91.rpy,268,sp91_scene_1706,0,
+sp91.rpy,334,sp91_scene_1707,0,
+sp91.rpy,408,sp91_scene_1708,0,
+sp91.rpy,454,sp91_scene_1709,0,
+sp91.rpy,494,sp91_scene_1710,0,
+sp91.rpy,551,sp91_scene_1711,0,
+sp91.rpy,603,sp91_scene_1712,0,
+sp91.rpy,674,sp91_scene_1713,0,
+sp91.rpy,708,sp91_scene_1714,0,
+sp91.rpy,770,sp91_scene_1715,0,
+sp91.rpy,808,sp91_scene_1716,0,
+sp91.rpy,858,sp91_scene_1717,0,
+sp91.rpy,894,sp91_scene_1718,0,
+sp91.rpy,918,sp91_scene_1719,0,
+sp91.rpy,970,sp91_scene_1720,0,
+sp91.rpy,1111,sp91_scene_1721,0,
+sp91.rpy,1153,sp91_scene_1722,0,
+sp91.rpy,1195,sp91_scene_1723,0,
+sp91.rpy,1217,sp91_scene_1724,0,
+sp91.rpy,1317,sp91_scene_1733,0,
+sp91.rpy,1344,sp91_scene_1734,0,
+sp91.rpy,1379,sp91_scene_1735,0,
+sp91.rpy,1418,sp91_scene_1736,0,
+sp91.rpy,1586,sp91_scene_1737,0,
+sp91.rpy,1611,sp91_scene_1738,0,
+sp91.rpy,1646,sp91_scene_1739,0,
+sp91.rpy,1689,sp91_scene_1740,0,
+sp91.rpy,1753,sp91_scene_1741,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp91.rpy,1772,sp91_scene_1742,0,
+sp91.rpy,1791,sp91_scene_1743,0,
+sp91.rpy,1812,sp91_scene_1744,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp91.rpy,1872,sp91_scene_1745,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp91.rpy,1895,sp91_scene_1746,0,
+sp91.rpy,1934,sp91_scene_1747,0,
+sp91.rpy,1974,sp91_scene_1748,12,haruna-original haruna-upscale henrietta-original henrietta-upscale kirche-original kirche-upscale louise-original louise-upscale siesta-original siesta-upscale tabitha-original tabitha-upscale
+sp91.rpy,1990,sp91_scene_1749,4,louise-original louise-upscale tabitha-original tabitha-upscale
+sp91.rpy,2029,sp91_scene_1750,0,
+sp91.rpy,2055,sp91_scene_1751,0,
+sp91.rpy,2080,sp91_scene_1752,4,louise-original louise-upscale tabitha-original tabitha-upscale
+sp91.rpy,2116,sp91_scene_1753,4,louise-original louise-upscale tabitha-original tabitha-upscale
+sp91.rpy,2159,sp91_scene_1754,0,
+sp91.rpy,2190,sp91_scene_1755,0,
+sp91.rpy,2237,sp91_scene_1756,4,louise-original louise-upscale tabitha-original tabitha-upscale
+sp91.rpy,2253,sp91_scene_1757,0,
+sp91.rpy,2279,sp91_scene_1758,0,
+sp91.rpy,2301,sp91_scene_1759,0,
+sp91.rpy,2327,sp91_scene_1760,0,
+sp91.rpy,2371,sp91_scene_1761,0,
+sp91.rpy,2406,sp91_scene_1762,0,
+sp91.rpy,2446,sp91_scene_1763,0,
+sp91.rpy,2474,sp91_scene_1764,0,
+sp91.rpy,2502,sp91_scene_1765,0,
+sp91.rpy,2529,sp91_scene_1766,0,
+sp91.rpy,2566,sp91_scene_1767,0,
+sp91.rpy,2593,sp91_scene_1768,0,
+sp91.rpy,2624,sp91_scene_1769,0,
+sp91.rpy,2678,sp91_scene_1770,0,
+sp91.rpy,2741,sp91_scene_1771,0,
+sp91.rpy,2793,sp91_scene_1772,0,
+sp91.rpy,2809,sp91_scene_1773,0,
+sp91.rpy,2828,sp91_scene_1774,0,
+sp91.rpy,2855,sp91_scene_1775,0,
+sp91.rpy,2898,sp91_scene_1776,0,
+sp91.rpy,2984,sp91_scene_1777,0,
+sp91.rpy,3030,sp91_scene_1778,0,
+sp91.rpy,3062,sp91_scene_1779,0,
+sp91.rpy,3101,sp91_scene_1780,0,
+sp91.rpy,3118,sp91_scene_1781,0,
+sp91.rpy,3153,sp91_scene_1782,0,
+sp91.rpy,3197,sp91_scene_1783,0,
+sp91.rpy,3239,sp91_scene_1784,0,
+sp91.rpy,3278,sp91_scene_1785,0,
+sp91.rpy,3323,sp91_scene_1786,0,
+sp91.rpy,3378,sp91_scene_1787,0,
+sp91.rpy,3417,sp91_scene_1788,0,
+sp91.rpy,3433,sp91_scene_1789,0,
+sp91.rpy,3472,sp91_scene_1790,0,
+sp91.rpy,3511,sp91_scene_1791,0,
+sp91.rpy,3546,sp91_scene_1792,0,
+sp91.rpy,3650,sp91_scene_1793,0,
+sp91.rpy,3698,sp91_scene_1794,0,
+sp91.rpy,3746,sp91_scene_1795,0,
+sp91.rpy,3794,sp91_scene_1796,0,
+sp91.rpy,3828,sp91_scene_1797,0,
+sp91.rpy,3865,sp91_scene_1798,0,
+sp91.rpy,3893,sp91_scene_1799,0,
+sp91.rpy,3920,sp91_scene_1800,0,
+sp91.rpy,3992,sp91_scene_1801,0,
+sp91.rpy,4043,sp91_scene_1802,0,
+sp91.rpy,4072,sp91_scene_1803,0,
+sp91.rpy,4117,sp91_scene_1804,0,
+sp91.rpy,4178,sp91_scene_1805,0,
+sp91.rpy,4222,sp91_scene_1806,0,
+sp91.rpy,4259,sp91_scene_1807,0,
+sp91.rpy,4304,sp91_scene_1808,0,
+sp91.rpy,4422,sp91_scene_1809,0,
+sp91.rpy,4469,sp91_scene_1810,0,
+sp91.rpy,4510,sp91_scene_1811,0,
+sp91.rpy,4552,sp91_scene_1812,0,
+sp91.rpy,4596,sp91_scene_1813,0,
+sp91.rpy,4642,sp91_scene_1814,0,
+sp91.rpy,4682,sp91_scene_1815,0,
+sp91.rpy,4715,sp91_scene_1816,0,
+sp91.rpy,4764,sp91_scene_1817,0,
+sp91.rpy,4803,sp91_scene_1818,0,
+sp91.rpy,4840,sp91_scene_1819,0,
+sp91.rpy,4884,sp91_scene_1820,0,
+sp91.rpy,4918,sp91_scene_1821,0,
+sp91.rpy,4955,sp91_scene_1822,0,
+sp91.rpy,4984,sp91_scene_1823,0,
+sp91.rpy,5016,sp91_scene_1824,0,
+sp91.rpy,5093,sp91_scene_1825,0,
+sp91.rpy,5148,sp91_scene_1826,0,
+sp91.rpy,5207,sp91_scene_1827,0,
+sp91.rpy,5258,sp91_scene_1828,0,
+sp91.rpy,5274,sp91_scene_1829,0,
+sp91.rpy,5304,sp91_scene_1830,0,
+sp91.rpy,5335,sp91_scene_1831,0,
+sp91.rpy,5374,sp91_scene_1832,0,
+sp91.rpy,5462,sp91_scene_1833,0,
+sp91.rpy,5534,sp91_scene_1834,0,
+sp91.rpy,5592,sp91_scene_1835,0,
+sp91.rpy,5672,sp91_scene_1836,0,
+sp91.rpy,5689,sp91_scene_1837,0,
+sp91.rpy,5720,sp91_scene_1838,0,
+sp91.rpy,5745,sp91_scene_1839,0,
+sp91.rpy,5775,sp91_scene_1840,0,
+sp91.rpy,5836,sp91_scene_1841,0,
+sp91.rpy,5868,sp91_scene_1842,0,
+sp91.rpy,5907,sp91_scene_1843,0,
+sp91.rpy,5957,sp91_scene_1844,0,
+sp91.rpy,5977,sp91_scene_1845,0,
+sp91.rpy,6008,sp91_scene_1846,0,
+sp91.rpy,6039,sp91_scene_1847,0,
+sp91.rpy,6074,sp91_scene_1848,0,
+sp91.rpy,6116,sp91_scene_1849,0,
+sp91.rpy,6157,sp91_scene_1850,0,
+sp91.rpy,6214,sp91_scene_1851,0,
+sp91.rpy,6272,sp91_scene_1852,0,
+sp91.rpy,6287,sp91_scene_1853,0,
+sp91.rpy,6328,sp91_scene_1854,0,
+sp91.rpy,6371,sp91_scene_1855,0,
+sp91.rpy,6398,sp91_scene_1856,0,
+sp91.rpy,6483,sp91_scene_1857,0,
+sp91.rpy,6562,sp91_scene_1858,0,
+sp91.rpy,6614,sp91_scene_1859,0,
+sp91.rpy,6670,sp91_scene_1860,0,
+sp_d1.rpy,4,sp_d1,0,
+sp_d1.rpy,10,sp_d1_scene_1700,0,
+sp_d1.rpy,43,sp_d1_scene_1725,0,
+sp_d1.rpy,82,sp_d1_scene_1726,0,
+sp_d1.rpy,121,sp_d1_scene_1727,0,
+sp_d1.rpy,169,sp_d1_scene_1728,0,
+sp_d1.rpy,267,sp_d1_scene_1729,0,
+sp_d1.rpy,314,sp_d1_scene_1730,0,
+sp_d1.rpy,365,sp_d1_scene_1731,0,
+sp_d1.rpy,387,sp_d1_scene_1732,0,
+sp_l1.rpy,2,sp_l1,0,

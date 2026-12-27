@@ -79,13 +79,13 @@ label ch4_2:
     si "Yes, understood."
 
     # [lay1 hide][lay5 +390 (s 1)]
-    $ show_sprites(("si 1", "s 1"))
+    $ show_sprites(("s 1", "si 1"))
 
     voice "ch4.2_s_004"
     s "And on top of that, the Headmaster asked me to introduce Haruna to Her Highness, so Haruna's coming along too."
 
     # [lay2 +495 (si 1 sad)]
-    $ show_sprites(("si 1 sad", "s 1"))
+    $ show_sprites(("s 1", "si 1 sad"))
 
     voice "ch4.2_si_004"
     si "Is that so…"
@@ -97,19 +97,19 @@ label ch4_2:
     ha "Um… Louise-san."
 
     # [lay7 x=224 — сдвиг][lay1 +302 (l 1)]
-    $ show_sprites(("ha 1 sad", "l 1"))
+    $ show_sprites(("l 1", "ha 1 sad"))
 
     voice "ch4.2_l_005"
     l "What is it, Haruna?{#ch4.2_l_005}"
 
     # [lay7 +951 (ha 1)]
-    $ show_sprites(("ha 1", "l 1"))
+    $ show_sprites(("l 1", "ha 1"))
 
     voice "ch4.2_ha_002"
     ha "Louise-san, are you acquainted with Her Majesty the Queen?"
 
     # [lay1 +304 (l 1 happy)]
-    $ show_sprites(("ha 1", "l 1 happy"))
+    $ show_sprites(("l 1 happy", "ha 1"))
 
     voice "ch4.2_l_006"
     l "Yes. When I was little, I served as Her Highness's playmate."
@@ -166,7 +166,7 @@ label ch4_2:
     s "It'll be fine, Haruna. If it comes to it, I'll protect you."
 
     # [lay5 level=157][lay19 +942 (d 1 happy)][lay7 level=154]
-    $ show_sprites(("s 1 happy", "ha 1 sad", "d 1 happy"))
+    $ show_sprites(("s 1 happy", "d 1 happy", "ha 1 sad"))
 
     voice "ch4.2_d_001"
     d "Oho, as expected of my partner. Aren't you the cool one."
@@ -698,7 +698,7 @@ label ch4_2_232:
     $ tndl(30)
 
     # [lay1 hide][lay7 +968 (ha 2 sad) dir=1B]
-    $ show_sprites(("s 4", "ha 2 sad"))
+    $ show_sprites(("ha 2 sad", "s 4"))
 
     voice "ch4.2_ha_008"
     ha "Mm…"
@@ -785,7 +785,7 @@ label ch4_2_235:
     t "A bloodbath."
 
     # [lay0 x=224 — сдвиг][lay6 +676 (k 1) dir=1A]
-    $ show_sprites(("t 1", "k 1"))
+    $ show_sprites(("k 1", "t 1"))
 
     voice "ch4.2_k_001"
     k "Aww. Darling, sneaking off on us like that — how cold of you."
@@ -797,7 +797,7 @@ label ch4_2_235:
     s "Kirche, Tabitha."
 
     # [lay5 x=224 — сдвиг][lay4 +566 (g 2) dir=2A]
-    $ show_sprites(("s 2", "g 2"))
+    $ show_sprites(("g 2", "s 2"))
 
     voice "ch4.2_g_001"
     g "Hey there, don't go forgetting about us, either."

@@ -398,19 +398,19 @@ label date_kirche_ch3_9:
     $ update_sympathy(20, char_key="kirche")
 
     # [lay6 x=-96 — сдвиг не копируется][lay5 +390]
-    $ show_sprites(("s 1", "k 5"))
+    $ show_sprites(("k 5", "s 1"))
 
     voice "ch3.9_s_039"
     s "Oh — you're not in uniform. Kirche out of uniform — it's a whole new look."
 
     # [lay6 +722 (k 5 happy)]
-    $ show_sprites(("s 1", "k 5 happy"))
+    $ show_sprites(("k 5 happy", "s 1"))
 
     voice "ch3.9_k_002"
     k "My, aren't you sweet. Complimenting a girl's clothes is step one of getting along with girls."
 
     # [lay6 +720 (k 5)]
-    $ show_sprites(("s 1", "k 5"))
+    $ show_sprites(("k 5", "s 1"))
 
     voice "ch3.9_k_003"
     k "So — can you guess why I'm dressed like this?"
@@ -435,7 +435,7 @@ label ch3_9_k_1075:
     # ==== SCENE 1075 ==== (RESET: [lay5 +390][lay6 +720][BGM +8]/[BG +91
     # (room)] = текущее состояние)
     # [lay5 +429 (s 3 sad)]
-    $ show_sprites(("s 3 sad", "k 5"))
+    $ show_sprites(("k 5", "s 3 sad"))
 
     voice "ch3.9_s_041"
     s "Because you're an exhibitionist?"
@@ -448,19 +448,19 @@ label ch3_9_k_1075:
     $ update_sympathy(-10, char_key="kirche")
 
     # [lay5 +396 (s 1 sad)]
-    $ show_sprites(("s 1 sad", "k 5"))
+    $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_s_042"
     s "N-no, I'm good."
 
     # [lay6 +726 (k 5 sad)]
-    $ show_sprites(("s 1 sad", "k 5 sad"))
+    $ show_sprites(("k 5 sad", "s 1 sad"))
 
     voice "ch3.9_k_005"
     k "Mm-oh, you're no fun~"
 
     # [lay6 +720 (k 5)]
-    $ show_sprites(("s 1 sad", "k 5"))
+    $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_k_006"
     k "The real answer: stress relief. Uniforms are stuffy, aren't they? The stress just piles up, you knoow…"
@@ -471,13 +471,13 @@ label ch3_9_k_1076:
     # ==== SCENE 1076 ==== (RESET: [lay5 +390][lay6 +720][BGM +8]/[BG +91
     # (room)] = текущее состояние)
     # [lay5 +392 (s 1 happy)]
-    $ show_sprites(("s 1 happy", "k 5"))
+    $ show_sprites(("k 5", "s 1 happy"))
 
     voice "ch3.9_s_043"
     s "To let off steam?"
 
     # [lay6 +722 (k 5 happy)]
-    $ show_sprites(("s 1 happy", "k 5 happy"))
+    $ show_sprites(("k 5 happy", "s 1 happy"))
 
     voice "ch3.9_k_007"
     k "That's exactly it, Darling! The academy uniform is so tight — this body of mine just doesn't fit…"
@@ -486,13 +486,13 @@ label ch3_9_k_1076:
     $ update_sympathy(10, char_key="kirche")
 
     # [lay5 +390 (s 1)]
-    $ show_sprites(("s 1", "k 5 happy"))
+    $ show_sprites(("k 5 happy", "s 1"))
 
     voice "ch3.9_s_044"
     s "…Yeah, that does look tight."
 
     # [lay6 +720 (k 5)]
-    $ show_sprites(("s 1", "k 5"))
+    $ show_sprites(("k 5", "s 1"))
 
     voice "ch3.9_k_008"
     k "And I have to wear it all the time — so the stress just builds and builds, you knoow…"
@@ -503,25 +503,25 @@ label ch3_9_k_1077:
     # ==== SCENE 1077 ==== (RESET: [lay5 +390][lay6 +720][BGM +8]/[BG +91
     # (room)] = текущее состояние)
     # [lay5 +423 (s 3)]
-    $ show_sprites(("s 3", "k 5"))
+    $ show_sprites(("k 5", "s 3"))
 
     voice "ch3.9_s_045"
     s "Some wish to become someone else?"
 
     # [lay6 +726 (k 5 sad)]
-    $ show_sprites(("s 3", "k 5 sad"))
+    $ show_sprites(("k 5 sad", "s 3"))
 
     voice "ch3.9_k_009"
     k "Hmm~ Not wrong — but not right either?"
 
     # [lay5 +396 (s 1 sad)]
-    $ show_sprites(("s 1 sad", "k 5 sad"))
+    $ show_sprites(("k 5 sad", "s 1 sad"))
 
     voice "ch3.9_s_046"
     s "Hmm… I give up."
 
     # [lay6 +720 (k 5)]
-    $ show_sprites(("s 1 sad", "k 5"))
+    $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_k_010"
     k "The real answer: stress relief. Uniforms are stuffy, aren't they? The stress just piles up, you knoow…{#ch3.9_k_010}"
@@ -533,43 +533,43 @@ label ch3_9_k_1078:
     # (room)] = текущее состояние в ветках 1075/1077; ветка 1076 заканчивается
     # s 1 — показ s 1 sad на входе делает вход идентичным. [lay6 +720] повтор
     # в каноне — no-op)
-    $ show_sprites(("s 1 sad", "k 5"))
+    $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_k_011"
     k "So now and then I dress up in something else like this… Does Louise never do that?"
 
     # [lay5 +390 (s 1)]
-    $ show_sprites(("s 1", "k 5"))
+    $ show_sprites(("k 5", "s 1"))
 
     voice "ch3.9_s_047"
     s "Louise? She's got plenty of clothes in her room."
 
     # [lay5 +396 (s 1 sad)]
-    $ show_sprites(("s 1 sad", "k 5"))
+    $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_s_048"
     s "At the academy, though, I mostly only see her in uniform or her nightgown."
 
     # [lay6 +726 (k 5 sad)]
-    $ show_sprites(("s 1 sad", "k 5 sad"))
+    $ show_sprites(("k 5 sad", "s 1 sad"))
 
     voice "ch3.9_k_012"
     k "Sigh… I see. You have it tough too, Saito."
 
     # [lay5 +429 (s 3 sad)]
-    $ show_sprites(("s 3 sad", "k 5 sad"))
+    $ show_sprites(("k 5 sad", "s 3 sad"))
 
     voice "ch3.9_s_049"
     s "R-really?{#ch3.9_s_049}"
 
     # [lay6 +722 (k 5 happy)]
-    $ show_sprites(("s 3 sad", "k 5 happy"))
+    $ show_sprites(("k 5 happy", "s 3 sad"))
 
     voice "ch3.9_k_013"
     k "When you get tired of Louise, come to me right away — I'm waiting anytime!"
 
     # [lay5 +425 (s 3 happy)]
-    $ show_sprites(("s 3 happy", "k 5 happy"))
+    $ show_sprites(("k 5 happy", "s 3 happy"))
 
     voice "ch3.9_s_050"
     s "Hah-hah-hah-hah…"
@@ -590,7 +590,7 @@ label date_haruna_ch3_9:
     s "Hey, Haruna — want to step out into the courtyard for a bit?"
 
     # [lay5 x=224 — сдвиг не копируется][lay7 +951 (ha 1)]
-    $ show_sprites(("s 1", "ha 1"))
+    $ show_sprites(("ha 1", "s 1"))
 
     voice "ch3.9_ha_001"
     ha "Sure, okay."
@@ -599,7 +599,7 @@ label date_haruna_ch3_9:
     s "There's something I've been wanting to show you, Haruna."
 
     # [lay7 +953 (ha 1 happy)]
-    $ show_sprites(("s 1", "ha 1 happy"))
+    $ show_sprites(("ha 1 happy", "s 1"))
 
     voice "ch3.9_ha_002"
     ha "Ooh, what is it? Now I'm excited~"

@@ -28,7 +28,7 @@
 #   town_square_evening, library_night, sky_night, white — имена заполнены.
 # Спрайты: id → имя по references/sprite_id_map.csv; PROVISIONAL:
 #   420 = s 5 shy, 471 = s 8 angry, 552 = si 6 shy, 764 = h 1, 766 = h 1 happy,
-#   770 = h 1 sad, 786 = h 2, 788 = h 2 happy, 792 = h 2 sad.
+#   770 = h 1 sad, 786 = h 3, 788 = h 3 happy, 792 = h 3 sad.
 #   [471 в ch4_5 показан как "s 4 angry" — не соответствует биекции блоков
 #    спрайтов (434 = единственный s 4); см. отчёт части 6 и журнал.]
 #   [SCENEDAT 768 = h 1 angry, 770 = h 1 sad.]
@@ -198,7 +198,7 @@ label ch4_6:
     # JA[59]: ……くっ！！！！ / こんな相手に……。
     # [lay21 x=-96]
     # [lay5 +405 → s 2 angry]
-    $ show_sprites(("s 2 angry"))
+    $ show_sprites(("ak 3 angry", "s 2 angry"))
     voice "ch4.6_s_010"
     s "How about… giving up? If you keep this up, you don't stand a chance."
     # JA[11566]: そろそろ……降参したらどうだぁ？ / このまま続けても、おまえに勝ち目はない。
@@ -1527,61 +1527,61 @@ label date_henrietta_ch4_6:
     s "Eh?{#ch4.6_v8609}"
     # JA[8609]: え？
     # [lay5 x=224]
-    # [lay8 +788 → h 2 happy]
-    $ show_sprites(("h 2 happy", "s 5 sad"))
+    # [lay8 +788 → h 3 happy]
+    $ show_sprites(("h 3 happy", "s 5 sad"))
     voice "ch4.6_h_009"
     h "Well, as I thought! Good evening, familiar."
     # JA[322]: まぁ、やっぱり！ / こんばんは、使い魔さん。
     $ update_sympathy(50, char_key="henrietta")
     # [lay5 +412 → s 5]
-    $ show_sprites(("h 2 happy", "s 5"))
+    $ show_sprites(("h 3 happy", "s 5"))
     voice "ch4.6_s_092"
     s "Good evening, Your Highness."
     # JA[8610]: こんばんは、お姫さま。
-    # [lay8 +786 → h 2]
-    $ show_sprites(("h 2", "s 5"))
+    # [lay8 +786 → h 3]
+    $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_h_010"
     h "What is the matter? Walking about the castle in the middle of the night like this…"
     # JA[323]: どうしたんですか？ / こんな夜更けに城内を歩いてるなんて。
     # [lay5 +451 → s 6 sad]
-    $ show_sprites(("h 2", "s 6 sad"))
+    $ show_sprites(("h 3", "s 6 sad"))
     voice "ch4.6_s_093"
     s "N-no, it's, um…"
     # JA[8611]: いえ、その、あの。
     # [lay19 +946 → d 1 sad]
-    $ show_sprites(("h 2", "d 1 sad", "s 6 sad"))
+    $ show_sprites(("h 3", "d 1 sad", "s 6 sad"))
     voice "ch4.6_d_012"
     d "Listen, Your Majesty. It seems my poor partner has gotten himself lost in the castle."
     # JA[1212]: 聞いてくださいよ、女王陛下。 / あわれな相棒が、城の中で迷子に / なっちまったみたいなんです。
-    # [lay8 +788 → h 2 happy]
-    $ show_sprites(("h 2 happy", "d 1 sad", "s 6 sad"))
+    # [lay8 +788 → h 3 happy]
+    $ show_sprites(("h 3 happy", "d 1 sad", "s 6 sad"))
     voice "ch4.6_h_011"
     h "Oh my. Does this sword talk?"
     # JA[324]: あらあら。 / この剣はしゃべるのかしら？
     # [lay19 +948 → d 1 shy]
-    $ show_sprites(("h 2 happy", "d 1 shy", "s 6 sad"))
+    $ show_sprites(("h 3 happy", "d 1 shy", "s 6 sad"))
     voice "ch4.6_d_013"
     d "What an honor for a nobody like me to have your attention. My name is Derflinger."
     # JA[1213]: 俺っちに気をかけてくれるとは / なんとすばらしい。 / デルフリンガーと申します。
     # [lay19 hide]
     $ show_sprites(("h 2 happy", "s 6 sad"))
     # [lay5 +416 → s 5 angry]
-    $ show_sprites(("h 2 happy", "s 5 angry"))
+    $ show_sprites(("h 3 happy", "s 5 angry"))
     voice "ch4.6_s_094"
     s "Hey! Delphy, don't say things you shouldn't!"
     # JA[8612]: こら！ / デルフ、余計なことを言うなって。
-    # [lay8 +786 → h 2]
-    $ show_sprites(("h 2", "s 5 angry"))
+    # [lay8 +786 → h 3]
+    $ show_sprites(("h 3", "s 5 angry"))
     voice "ch4.6_h_012"
     h "Well, Louise seems to gather interesting people around her. I envy that."
     # JA[325]: まあ、ルイズの周りは面白い人が多くて、 / うらやましいです。
-    # [lay8 +788 → h 2 happy]
-    $ show_sprites(("h 2 happy", "s 5 angry"))
+    # [lay8 +788 → h 3 happy]
+    $ show_sprites(("h 3 happy", "s 5 angry"))
     voice "ch4.6_h_013"
     h "Very well. Then I shall show you the way. Do make sure you follow me, won't you?"
     # JA[326]: 分かりました。 / それでは案内しますわ。 / ちゃんと、わたくしに付いてきてくださいね？
     # [lay5 +412 → s 5]
-    $ show_sprites(("h 2 happy", "s 5"))
+    $ show_sprites(("h 3 happy", "s 5"))
     voice "ch4.6_s_095"
     s "Y-yes. Thank you."
     # JA[8613]: は、はい。 / よろしくお願いします。
@@ -1603,58 +1603,58 @@ label date_henrietta_ch4_6:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     # [lay5 +412 → s 5]
     $ show_sprites(("s 5"))
-    # [lay8 +792 → h 2 sad]
-    $ show_sprites(("h 2 sad", "s 5"))
+    # [lay8 +792 → h 3 sad]
+    $ show_sprites(("h 3 sad", "s 5"))
     voice "ch4.6_h_014"
     h "Familiar. Louise looks tough, but she is a fragile girl who needs someone to support her."
     # JA[327]: 使い魔さん。 / ルイズは、ああ見えて誰かが / 支えてあげないといけない弱い子だから。
-    # [lay8 +786 → h 2]
-    $ show_sprites(("h 2", "s 5"))
+    # [lay8 +786 → h 3]
+    $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_h_015"
     h "Please keep being good to Louise from now on, yes?"
     # JA[328]: ルイズとは、これからも仲良くしてやって / くださいね？
     # [lay5 +451 → s 6 sad]
-    $ show_sprites(("h 2", "s 6 sad"))
+    $ show_sprites(("h 3", "s 6 sad"))
     voice "ch4.6_s_096"
     s "…That Louise? Huh. No matter how you look at her, she doesn't seem fragile at all."
     # JA[8614]: ……あのルイズが、ですか？ / ふーん、どう見ても弱い子には見えないけど。
-    # [lay8 +792 → h 2 sad]
-    $ show_sprites(("h 2 sad", "s 6 sad"))
+    # [lay8 +792 → h 3 sad]
+    $ show_sprites(("h 3 sad", "s 6 sad"))
     voice "ch4.6_h_016"
     h "It is true. You can plainly see how she is taken aback by the power of the Void she holds."
     # JA[329]: 本当です。 / 正直、虚無の力を手にして戸惑っている姿が / 見て分かります。
-    # [lay8 +786 → h 2]
-    $ show_sprites(("h 2", "s 6 sad"))
+    # [lay8 +786 → h 3]
+    $ show_sprites(("h 3", "s 6 sad"))
     voice "ch4.6_h_017"
     h "Louise doesn't say so herself, but she must be fighting her fears every single day."
     # JA[330]: ルイズは自らあまり言いませんが、 / 本当は日々不安と戦ってるはずなのです。
     # [lay5 +412 → s 5]
-    $ show_sprites(("h 2", "s 5"))
+    $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_s_097"
     s "I understand. If Your Highness says so, I want to believe it… I want to…"
     # JA[8615]: 分かりました。 / お姫さまがそこまでいうのなら、信じる…… / ようにしたいなぁ……。
-    # [lay8 +788 → h 2 happy]
-    $ show_sprites(("h 2 happy", "s 5"))
+    # [lay8 +788 → h 3 happy]
+    $ show_sprites(("h 3 happy", "s 5"))
     voice "ch4.6_h_018"
     h "Well, you are honest, aren't you, familiar."
     # JA[331]: まぁ、使い魔さんって正直なんですね。
     # [lay5 +445 → s 6]
-    $ show_sprites(("h 2 happy", "s 6"))
+    $ show_sprites(("h 3 happy", "s 6"))
     voice "ch4.6_s_098"
     s "Ahhh…"
     # JA[8616]: いやぁ……。
-    # [lay8 +792 → h 2 sad]
-    $ show_sprites(("h 2 sad", "s 6"))
+    # [lay8 +792 → h 3 sad]
+    $ show_sprites(("h 3 sad", "s 6"))
     voice "ch4.6_h_019"
     h "I envy Louise. To have such a kind familiar as you. I am always alone…"
     # JA[332]: ルイズはうらやましいです。 / こんな優しい使い魔さんが居てくれて。 / わたくしはいつも１人ぼっち……。
     # [lay5 +412 → s 5]
-    $ show_sprites(("h 2 sad", "s 5"))
+    $ show_sprites(("h 3 sad", "s 5"))
     voice "ch4.6_s_099"
     s "Eh? You don't have any other friends?"
     # JA[8617]: え？ / 他に友達はいないんですか？
-    # [lay8 +786 → h 2]
-    $ show_sprites(("h 2", "s 5"))
+    # [lay8 +786 → h 3]
+    $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_h_020"
     h "No. When one is a queen, even her subjects — everything around her is like an enemy."
     # JA[333]: ええ。 / 女王ともなると、臣下も含めて、周りのすべてが / 敵のようなものですから。
@@ -1662,17 +1662,17 @@ label date_henrietta_ch4_6:
     h "If only I had someone I could open up to, there is so much that would ease my mind…"
     # JA[334]: せめて、気を許せる話し相手でもいれば / 気も紛れる事だって、多々あるのですけどね。
     # [lay5 +418 → s 5 sad]
-    $ show_sprites(("h 2", "s 5 sad"))
+    $ show_sprites(("h 3", "s 5 sad"))
     voice "ch4.6_s_100"
     s "Everything an enemy… huh. Somehow it makes me feel that being a princess isn't easy either."
     # JA[8618]: すべてが敵……かぁ。 / なんだかお姫さまも楽じゃないなぁって、 / 気がしてきますよ。
-    # [lay8 +792 → h 2 sad]
-    $ show_sprites(("h 2 sad", "s 5 sad"))
+    # [lay8 +792 → h 3 sad]
+    $ show_sprites(("h 3 sad", "s 5 sad"))
     voice "ch4.6_h_022"
     h "The days change so dizzyingly that even my memories of playing as a child have all faded away."
     # JA[335]: 幼き頃、遊戯にいそしんでいた記憶も / どこかにかすんでしまう程に、 / 日々がめまぐるしく変わっているのです。
-    # [lay8 +786 → h 2]
-    $ show_sprites(("h 2", "s 5 sad"))
+    # [lay8 +786 → h 3]
+    $ show_sprites(("h 3", "s 5 sad"))
     voice "ch4.6_h_023"
     h "Saying all this to you doesn't change anything, I suppose. I'm sorry — I seem to be complaining."
     # JA[336]: こんな事をあなたに対して言ったところで、 / 何にもならないんですけどね。 / ごめんなさい、なんだか愚痴っぽくて。
@@ -1690,28 +1690,28 @@ label date_henrietta_ch4_6:
             # [BG +64 → royal_hallway_night]
             $ fade_fx("royal_hallway_night", new_music="t9")
             # [lay5 +451 → s 6 sad]
-            $ show_sprites(("h 2", "s 6 sad"))
+            $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_s_101"
             s "At the very least, I'm on the princess's side. If anything troublesome comes up, I can lend a hand?"
             # JA[8619]: 俺はその、少なくともお姫さまの味方ですから。 / 何か困ったことがあったら、お力になれますよ？
             # [lay5 +412 → s 5]
-            $ show_sprites(("h 2", "s 5"))
+            $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_s_102"
             s "Louise probably thinks so too. At least, I believe she does."
             # JA[8620]: たぶん、ルイズもそう思っているはずです。 / 少なくとも、俺はそう信じていますし。
-            # [lay8 +788 → h 2 happy]
-            $ show_sprites(("h 2 happy", "s 5"))
+            # [lay8 +788 → h 3 happy]
+            $ show_sprites(("h 3 happy", "s 5"))
             voice "ch4.6_h_024"
             h "Well, thank you so much!"
             # JA[337]: まぁ、ありがとうございますっ！
             $ update_sympathy(30, char_key="henrietta")
-            # [lay8 +786 → h 2]
-            $ show_sprites(("h 2", "s 5"))
+            # [lay8 +786 → h 3]
+            $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_h_025"
             h "But just having you, familiar, listen to my rambling has lightened my heart a good deal."
             # JA[338]: でも、使い魔さんに、このとりとめのない話を / 聞いていただいただけでも、 / 随分と気持ちが楽になりました。
             # [lay5 +451 → s 6 sad]
-            $ show_sprites(("h 2", "s 6 sad"))
+            $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_s_103"
             s "I see… But if it made the princess happy, that's enough for me."
             # JA[8621]: そうですか……。 / でも、お姫さまが喜んでくれたのならそれで / 充分です。
@@ -1725,27 +1725,27 @@ label date_henrietta_ch4_6:
             # [BG +64 → royal_hallway_night]
             $ fade_fx("royal_hallway_night", new_music="t9")
             # [lay5 +412 → s 5]
-            $ show_sprites(("h 2", "s 5"))
+            $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_s_104"
             s "Wouldn't it be better to have Louise stay at the princess's side?"
             # JA[8622]: ルイズの事を、お姫さまの側近に置いてあげる / というのではダメなんですか？
-            # [lay8 +792 → h 2 sad]
-            $ show_sprites(("h 2 sad", "s 5"))
+            # [lay8 +792 → h 3 sad]
+            $ show_sprites(("h 3 sad", "s 5"))
             voice "ch4.6_h_026"
             h "…In truth, I want nothing more. But that would be far too selfish of me."
             # JA[339]: ……本当はそうしたくて仕方がないのですけど。 / それは余りにもわたくしの身勝手 / というものです。
-            # [lay8 +786 → h 2]
-            $ show_sprites(("h 2", "s 5"))
+            # [lay8 +786 → h 3]
+            $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_h_027"
             h "I want Louise to live freely."
             # JA[340]: ルイズには、自由に生活して欲しいのです。
-            # [lay8 +792 → h 2 sad]
-            $ show_sprites(("h 2 sad", "s 5"))
+            # [lay8 +792 → h 3 sad]
+            $ show_sprites(("h 3 sad", "s 5"))
             voice "ch4.6_h_028"
             h "I could never make Louise live day after day imprisoned by stone walls and a magical cage, like I do."
             # JA[341]: こうして日々、石壁と魔法の檻に囚われた生活を / ルイズにもさせるなんて、 / わたくしにはとてもできませんから。
             # [lay5 +451 → s 6 sad]
-            $ show_sprites(("h 2 sad", "s 6 sad"))
+            $ show_sprites(("h 3 sad", "s 6 sad"))
             voice "ch4.6_s_105"
             s "I see.{#ch4.6_v8623}"
             # JA[8623]: そっかぁ。
@@ -1760,7 +1760,7 @@ label date_henrietta_ch4_6:
             # [BG +64 → royal_hallway_night]
             $ fade_fx("royal_hallway_night", new_music="t9")
             # [lay5 +451 → s 6 sad]
-            $ show_sprites(("h 2", "s 6 sad"))
+            $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_s_106"
             s "I shouldn't say this, but doesn't that depend on how Your Highness sees it yourself?"
             # JA[8624]: 俺が言うのも何ですけど、 / それはお姫さま自身の考え方次第 / じゃないですか？
@@ -1769,33 +1769,33 @@ label date_henrietta_ch4_6:
             h "On how I see it…?"
             # JA[342]: 考え方次第……ですか？
             # [lay5 +412 → s 5]
-            $ show_sprites(("h 2", "s 5"))
+            $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_s_107"
             s "Unless you reach out to them first, I thought they'd stay enemies forever."
             # JA[8625]: お姫さまから近寄っていかないと、 / いつまでも周りは敵のままじゃないかと / 思うんです。
-            # [lay8 +792 → h 2 sad]
-            $ show_sprites(("h 2 sad", "s 5"))
+            # [lay8 +792 → h 3 sad]
+            $ show_sprites(("h 3 sad", "s 5"))
             voice "ch4.6_h_030"
             h "…."
             # JA[343]: ……。
             $ update_sympathy(-30, char_key="henrietta")
             # [lay5 +418 → s 5 sad]
-            $ show_sprites(("h 2 sad", "s 5 sad"))
+            $ show_sprites(("h 3 sad", "s 5 sad"))
             voice "ch4.6_s_108"
             s "Well, I'm not a princess, so I don't know what the cause of it is."
             # JA[8626]: そりゃ、俺はお姫さまじゃないから、 / 何が原因なのかは分かりませんけど。
             # [lay5 +412 → s 5]
-            $ show_sprites(("h 2 sad", "s 5"))
+            $ show_sprites(("h 3 sad", "s 5"))
             voice "ch4.6_s_109"
             s "But at least, the people who fought in the last war must have been fighting for you."
             # JA[8627]: でも、少なくとも前の戦争で戦ってくれた / 人達は、お姫さまのために戦ってくれた / はずです。
             # [lay5 +451 → s 6 sad]
-            $ show_sprites(("h 2 sad", "s 6 sad"))
+            $ show_sprites(("h 3 sad", "s 6 sad"))
             voice "ch4.6_s_110"
             s "Sorry. I don't even know what I'm saying."
             # JA[8628]: すいません。 / 何言ってるんだか俺にも分からないや。
-            # [lay8 +786 → h 2]
-            $ show_sprites(("h 2", "s 6 sad"))
+            # [lay8 +786 → h 3]
+            $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_h_031"
             h "No. I've taken that feeling to heart. I must do my best as well."
             # JA[344]: いいえ。 / その気持ち、確かにいただきました。 / わたくしも頑張らなければなりませんね。
@@ -1811,29 +1811,29 @@ label date_henrietta_ch4_6:
     h "Ah, we've arrived. This is your room, familiar."
     # JA[345]: あ、着きましたね。 / ここが使い魔さんのお部屋です。
     # [lay5 +418 → s 5 sad]
-    $ show_sprites(("h 2", "s 5 sad"))
+    $ show_sprites(("h 3", "s 5 sad"))
     voice "ch4.6_s_111"
     s "Huh, we're already here? …Why was I so lost earlier?"
     # JA[8629]: あれ、もう着いたんですか。 / ……俺、なんであんなに迷ってたんだろ？
     # [lay19 +946 → d 1 sad]
-    $ show_sprites(("h 2", "d 1 sad", "s 5 sad"))
+    $ show_sprites(("h 3", "d 1 sad", "s 5 sad"))
     voice "ch4.6_d_014"
     d "Haaah… pitiful, that was."
     # JA[1214]: はぁ～あ、情けねぇこった。
     # [lay19 hide]
     $ show_sprites(("h 2", "s 5 sad"))
-    # [lay8 +788 → h 2 happy]
-    $ show_sprites(("h 2 happy", "s 5 sad"))
+    # [lay8 +788 → h 3 happy]
+    $ show_sprites(("h 3 happy", "s 5 sad"))
     voice "ch4.6_h_033"
     h "Hehe, there are so many similar places inside the castle. It can't be helped."
     # JA[346]: ふふ、お城の中は似たような場所が / 多いですから、仕方ありませんよ。
-    # [lay8 +786 → h 2]
-    $ show_sprites(("h 2", "s 5 sad"))
+    # [lay8 +786 → h 3]
+    $ show_sprites(("h 3", "s 5 sad"))
     voice "ch4.6_h_034"
     h "Then good night, familiar."
     # JA[347]: それでは使い魔さん、おやすみなさい。
     # [lay5 +412 → s 5]
-    $ show_sprites(("h 2", "s 5"))
+    $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_s_112"
     s "Thank you so much. Good night, Your Highness."
     # JA[8630]: どうもありがとうございました。 / おやすみなさい、お姫さま。

@@ -71,7 +71,7 @@ label ch4:
     c "But the academy has rules. Academy life is about observing those rules…"
 
     # [lay9 x=224 — сдвиг][lay10 +918 (o 1)]
-    $ show_sprites(("c 1", "o 1"))
+    $ show_sprites(("o 1", "c 1"))
 
     voice "ch4_o_001"
     o "Professor Colbert, that will be quite enough."
@@ -83,13 +83,13 @@ label ch4:
     o "There were reasons. Surely that's so."
 
     # [lay9 +935 (c 1 sad)]
-    $ show_sprites(("c 1 sad", "o 1"))
+    $ show_sprites(("o 1", "c 1 sad"))
 
     voice "ch4_c_005"
     c "No, but Headmaster…"
 
     # [lay10 +920 (o 1 happy)]
-    $ show_sprites(("c 1 sad", "o 1 happy"))
+    $ show_sprites(("o 1 happy", "c 1 sad"))
 
     voice "ch4_o_004"
     o "Er, the young lady over there. Might I ask your name once more?"
@@ -143,13 +143,13 @@ label ch4:
     s "And so I asked Louise, and she let me stay here."
 
     # [lay10 hide][lay9 +933 (c 1 angry)]
-    $ show_sprites(("s 1", "c 1 angry"))
+    $ show_sprites(("c 1 angry", "s 1"))
 
     voice "ch4_c_006"
     c "What — from the same world as you, Saito?"
 
     # [lay9 +929 (c 1)]
-    $ show_sprites(("s 1", "c 1"))
+    $ show_sprites(("c 1", "s 1"))
 
     voice "ch4_c_007"
     c "Then it's possible that Haruna, too, is a familiar summoned to this world."
@@ -176,25 +176,25 @@ label ch4:
     c "For the record, your arrival was certainly due to Miss Vallière's summoning magic."
 
     # [lay9 hide][lay10 +918 (o 1)]
-    $ show_sprites(("ha 1 sad", "o 1"))
+    $ show_sprites(("o 1", "ha 1 sad"))
 
     voice "ch4_o_010"
     o "Then, Haruna. Can you explain how you came to this world?"
 
     # [lay7 +951 (ha 1)]
-    $ show_sprites(("ha 1", "o 1"))
+    $ show_sprites(("o 1", "ha 1"))
 
     voice "ch4_ha_006"
     ha "No — I was walking home from school when everything went bright, and then I was here. So I don't know the details."
 
     # [lay7 +957 (ha 1 sad)]
-    $ show_sprites(("ha 1 sad", "o 1"))
+    $ show_sprites(("o 1", "ha 1 sad"))
 
     voice "ch4_ha_007"
     ha "After that, strangers grabbed me, I ran away…"
 
     # [lay7 +951 (ha 1)]
-    $ show_sprites(("ha 1", "o 1"))
+    $ show_sprites(("o 1", "ha 1"))
 
     voice "ch4_ha_008"
     ha "Just when I had no idea what would happen, Hiraga-kun, Louise, and Siesta saved me."
@@ -286,13 +286,13 @@ label ch4:
     g "And then you bestow the oath's kiss upon the familiar…"
 
     # [lay4 x=224 — сдвиг][lay7 +955 (ha 1 angry)]
-    $ show_sprites(("g 2", "ha 1 angry"))
+    $ show_sprites(("ha 1 angry", "g 2"))
 
     voice "ch4_ha_012"
     ha "A-a kiss!?"
 
     # [lay7 hide][lay1 +306 (l 1 angry)]
-    $ show_sprites(("g 2", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "g 2"))
 
     voice "ch4_l_004"
     l "Gh… Quiet, Guiche!! You had to go and remember that tedious bit!!"
@@ -339,7 +339,7 @@ label ch4_1_220:
     s "Th-that was an accident. It was necessary for the familiar ritual."
 
     # [lay7 hide][lay1 +343 (l 3 shy)]
-    $ show_sprites(("s 1 sad", "l 3 shy"))
+    $ show_sprites(("l 3 shy", "s 1 sad"))
 
     voice "ch4_l_006"
     l "Th-that's right. I only kissed you because the ritual required it. There was nothing else to it."
@@ -360,13 +360,13 @@ label ch4_1_221:
     s "Louise was the one who asked for it, you see…"
 
     # [lay7 hide][lay1 +306 (l 1 angry)]
-    $ show_sprites(("s 1 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch4_l_007"
     l "Y-you idiot. It was obviously for the ritual, wasn't it? There was nothing else to it."
 
     # [lay1 +343 (l 3 shy)]
-    $ show_sprites(("s 1 sad", "l 3 shy"))
+    $ show_sprites(("l 3 shy", "s 1 sad"))
 
     voice "ch4_l_008"
     l "Where else would you find someone demanding a kiss from a commoner who appeared out of nowhere?"
@@ -390,7 +390,7 @@ label ch4_1_222:
     $ update_sympathy(-10, char_key="haruna")
 
     # [lay7 hide][lay1 +343 (l 3 shy)]
-    $ show_sprites(("s 1 shy", "l 3 shy"))
+    $ show_sprites(("l 3 shy", "s 1 shy"))
 
     voice "ch4_l_009"
     l "Y-you idiot, what are you saying. It was obviously for the ritual, wasn't it? There was nothing else to it."
@@ -411,7 +411,7 @@ label ch4_1_223:
     ha "I-is that so…"
 
     # [lay1 hide][lay9 +929 (c 1)]
-    $ show_sprites(("ha 1 sad", "c 1"))
+    $ show_sprites(("c 1", "ha 1 sad"))
 
     voice "ch4_c_018"
     c "It is. It was an act performed in a sacred ritual. Please calm yourself, Haruna."
@@ -471,13 +471,13 @@ label ch4_1_223:
     o "No, no, that was a joke. We'll leave it to one of the female teachers."
 
     # [lay9 hide][lay3 +852 (m 1)]
-    $ show_sprites(("o 1 happy", "m 1"))
+    $ show_sprites(("m 1", "o 1 happy"))
 
     voice "ch4_m_001"
     m "Um, Old Osmond. When I was looking after Takanagi Haruna…"
 
     # [lay3 +891 (m 4 sad)]
-    $ show_sprites(("o 1 happy", "m 4 sad"))
+    $ show_sprites(("m 4 sad", "o 1 happy"))
 
     voice "ch4_m_002"
     m "I examined her body, but I didn't find any such crest."
@@ -547,7 +547,7 @@ label ch4_1_224:
     c "Furthermore, we will deliberate on Haruna's custody within the academy. Refrain from any rash actions."
 
     # [lay9 x=224 — сдвиг][lay7 +957 (ha 1 sad)]
-    $ show_sprites(("c 1", "ha 1 sad"))
+    $ show_sprites(("ha 1 sad", "c 1"))
 
     voice "ch4_ha_018"
     ha "Yes… I'm sorry."
@@ -625,7 +625,7 @@ label ch4_1_224:
     o "Miss Vallière, Saito, Haruna. Could the three of you stay behind?"
 
     # [lay10 x=224 — сдвиг][lay1 +302 (l 1)]
-    $ show_sprites(("o 1", "l 1"))
+    $ show_sprites(("l 1", "o 1"))
 
     voice "ch4_l_014"
     l "The three of us…?"
@@ -675,19 +675,19 @@ label ch4_1_224:
     o "Her Majesty the Queen has commanded that Miss Vallière and her familiar be sent to the royal palace."
 
     # [lay10 x=224 — сдвиг][lay1 +302 (l 1)]
-    $ show_sprites(("o 1", "l 1"))
+    $ show_sprites(("l 1", "o 1"))
 
     voice "ch4_l_015"
     l "Her Majesty — me and Saito?"
 
     # [lay1 hide][lay5 +390 (s 1)]
-    $ show_sprites(("o 1", "s 1"))
+    $ show_sprites(("s 1", "o 1"))
 
     voice "ch4_s_013"
     s "The princess?"
 
     # [lay5 hide][lay7 +951 (ha 1)]
-    $ show_sprites(("o 1", "ha 1"))
+    $ show_sprites(("ha 1", "o 1"))
 
     voice "ch4_ha_022"
     ha "The Queen?"

@@ -226,30 +226,30 @@ label ch3_141:
     voice "ch3_l_008"
     l "Then you have to get proper rest, don't you?"
 
-    $ show_sprites(("ha 3", "si 6"))
+    $ show_sprites(("si 6", "ha 3"))
     voice "ch3_si_008"
     si "That's right, Haruna-san. If you don't rest properly, even an illness that would heal on its own won't get better."
 
-    $ show_sprites(("ha 3 sad", "si 6"))
+    $ show_sprites(("si 6", "ha 3 sad"))
     voice "ch3_ha_018"
     ha "Nn… R-right… I'll be good and stay put."
 
     $ show_sprites("si 6", side="right")
-    $ show_sprites(("l 4 happy", "si 6"))
+    $ show_sprites(("si 6", "l 4 happy"))
     voice "ch3_l_009"
     l "Now then, don't hold back— sleep, sleeeep."
 
-    $ show_sprites(("l 4 happy", "si 6 happy"))
+    $ show_sprites(("si 6 happy", "l 4 happy"))
     voice "ch3_si_009"
     si "That's right. If you don't lie down, it'll be bad for your health—"
 
     th "…Why is it that, even though they're both smiling, I feel something scary?"
 
-    $ show_sprites(("l 4 happy", "d 1 sad", "si 6 happy"))
+    $ show_sprites(("si 6 happy", "d 1 sad", "l 4 happy"))
     voice "ch3_d_001"
     d "Good grief, women are terrifying, aren't they…"
 
-    $ show_sprites(("l 4", "d 1 sad", "si 6 happy"))
+    $ show_sprites(("si 6 happy", "d 1 sad", "l 4"))
     voice "ch3_l_010"
     l "What was that?"
 

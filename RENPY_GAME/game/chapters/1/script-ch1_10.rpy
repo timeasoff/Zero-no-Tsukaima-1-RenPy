@@ -125,7 +125,7 @@ label date_louise_1:
 
 
         "You don't seem like Louise.":
-            $ show_sprites(("l 6 sad", "s 1"))
+            $ show_sprites(("l 6 angry", "s 1"))
             voice "ch1.10_s_015"
             s "Somehow, it doesn't feel like you're Louise."
 
@@ -135,7 +135,7 @@ label date_louise_1:
             voice "ch1.10_s_016"
             s "No, I think it suits you. It's just that I'm not at all used to seeing you dressed like that…"
 
-            $ show_sprites(("l 6 sad", "s 3"))
+            $ show_sprites(("l 6 angry", "s 3"))
             voice "ch1.10_s_017"
             s "It just doesn't feel like you're the Louise I'm used to."
 
@@ -261,7 +261,7 @@ label date_siesta_1:
 
             $ update_sympathy(10, char_key="siesta")
 
-            $ show_sprites(("si 1 happy", "s 1"))
+            $ show_sprites(("si 4 shy", "s 1"))
             voice "ch1.10_s_027"
             s "Hm? What's wrong?"
 
@@ -294,7 +294,7 @@ label date_siesta_1:
             voice "ch1.10_s_036"
             s "You're pretty thrifty, Siesta."
 
-            $ show_sprites(("si 1", "s 1"))
+            $ show_sprites(("si 1", "s 1 happy"))
 
             voice "ch1.10_si_017"
             si "It's not really about being thrifty… It just seems like such a waste when something is perfectly edible."
@@ -326,11 +326,11 @@ label date_siesta_1:
             voice "ch1.10_s_034"
             s "Really? Is that okay?"
 
-            $ show_sprites(("si 4 shy", "s 1"))
+            $ show_sprites(("si 4 shy", "s 1 happy"))
             voice "ch1.10_si_015"
             si "Yes. You seem to enjoy the dishes from my hometown, Saito-san."
 
-            $ show_sprites(("si 4 happy", "s 1"))
+            $ show_sprites(("si 4 happy", "s 1 happy"))
             voice "ch1.10_si_016"
             si "I know quite a few wild-vegetable recipes that my mother and the others taught me, so I can make all sorts of things."
 
@@ -352,7 +352,7 @@ label date_siesta_1:
     return
 
 label date_tabitha_1:
-    $ fade_fx("room", new_music="t8", sprites=("s 1"))
+    $ fade_fx("room_empty", new_music="t8", sprites=("s 1"))
 
     # （そうだな、こんないい天気だし、 / たまにはタバサも誘って外に出てみようかな）
     th "Right, it's such nice weather today — maybe I'll invite Tabitha and go outside for once."
@@ -480,7 +480,7 @@ label date_tabitha_1:
             voice "ch1.10_s_061"
             s "All right! Up you go."
 
-            $ fade_fx("room")
+            $ fade_fx("room_empty")
             t "…"
 
             voice "ch1.10_s_062"
@@ -727,7 +727,7 @@ label date_kirche_1:
             voice "ch1.10_k_016"
             k "Oh, what a shame. But I suppose I can tell you anyway."
 
-            $ show_sprites(("k 1", "s 1"))
+            $ show_sprites(("k 1", "s 3 shy"))
             voice "ch1.10_k_017"
             k "It's not like I have a particular type… If I had to name just one thing, though."
 
@@ -742,7 +742,7 @@ label date_kirche_1:
             voice "ch1.10_s_080"
             s "I-I see."
 
-            $ show_sprites(("k 4 happy", "s 1"))
+            $ show_sprites(("k 1", "s 1"))
 
         "Have you ever truly fallen in love with someone?":
             voice "ch1.10_s_085"
@@ -775,7 +775,7 @@ label date_kirche_1:
             voice "ch1.10_k_026"
             k "That's how it works."
 
-            $ show_sprites(("k 4 happy", "s 1"))
+            $ show_sprites(("k 1", "s 1"))
 
 
         "What do you think of me?":
@@ -803,7 +803,7 @@ label date_kirche_1:
             voice "ch1.10_k_022"
             k "Oh, you silly. I'm always serious. Of course, it all depends on how you feel, Darling."
 
-            $ show_sprites(("k 4 happy", "s 3 shy"))
+            $ show_sprites(("k 4 happy", "s 1"))
 
     voice "ch1.10_k_019"
     k "Anyway, let's go check out that shop over there next. There's a clothing store I like."

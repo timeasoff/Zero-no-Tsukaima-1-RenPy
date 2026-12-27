@@ -180,11 +180,11 @@ label ch1_6:
             voice "ch1.6_s_009"
             s "Eh?{#e?}"
 
-            $ show_sprites(("l 3", "s 3 sad"))
+            $ show_sprites(("l 3 sad", "s 3 sad"))
             voice "ch1.6_l_004"
             l  "Tell me, Siesta. It wasn't this bustling before you came to fetch us, was it?"
 
-            $ show_sprites(("l 3", "si 1 sad"))
+            $ show_sprites(("l 3 sad", "si 1 sad"))
             voice "ch1.6_si_002-2"
             si "Yes. I did let Miss Montmorency know, but as for everyone else, absolutely nothing…"
 
@@ -266,7 +266,7 @@ label ch1_6:
     voice "ch1.6_l_012"
     l "Well, never mind. So, how did you get here?"
     
-    $ show_sprites(("l 1 angry", "ha 1"))
+    $ show_sprites(("l 1 angry", "ha 1 sad"))
     voice "ch1.6_ha_009"
     ha "How… well, even if you ask me how… Out of nowhere, on a perfectly normal day, a round, mirror-like thing just appeared right before my eyes…"
     
@@ -284,18 +284,18 @@ label ch1_6:
     voice "ch1.6_ha_012"
     ha "They put me in a locked room and shut me inside, just like that…"
     
-    $ show_sprites(("l 1 sad", "ha 1"))
+    $ show_sprites(("l 1 sad", "ha 1 sad"))
     voice "ch1.6_l_014"
     l "Oh? That sounds like a rather grim tale, don't you think?"
     
-    $ show_sprites(("k 1 sad", "ha 1"))
+    $ show_sprites(("k 1 sad", "ha 1 sad"))
     voice "ch1.6_k_008"
     k "By all logic, that woman should be the mage who summoned the girl, but I can't say for certain."
     
     voice "ch1.6_ha_013"
     ha "Since I was kept confined all that while, I seized an opportunity to slip away. However…"
     
-    $ show_sprites(("l 1", "ha 1"))
+    $ show_sprites(("l 1", "ha 1 sad"))
     voice "ch1.6_l_015"
     l "With no acquaintances and nowhere to head to, you were simply wandering aimlessly… I guess you probably would've passed out eventually."
     
@@ -338,22 +338,22 @@ label ch1_6:
     voice "ch1.6_l_017"
     l "Urgh!"
 
-    $ show_sprites(("k 1 sad", "ha 1 angry"))
+    $ show_sprites(("k 1 sad", "ha 4 angry"))
     voice "ch1.6_k_009"
     k "Well, normally, one wouldn't think that a human is being used as a familiar."
     
-    $ show_sprites(("l 3 angry", "ha 1 angry"))
+    $ show_sprites(("l 3 angry", "ha 4 angry"))
     voice "ch1.6_l_018"
     l "Bystanders, stay quiet!"
     
-    $ show_sprites(("l 3", "ha 1 angry"))
+    $ show_sprites(("l 3", "ha 4 angry"))
     voice "ch1.6_l_019"
     l "Um, this is an extremely unusual situation, but… I called Saito forth with the magic used to summon familiars, and we established a contract."
     
     voice "ch1.6_l_020"
     l "So, even though Saito is human, he’s still my familiar. See? He has the familiar’s rune on his left hand."
     
-    $ show_sprites(("l 3", "ha 1"))
+    $ show_sprites(("l 3", "ha 4"))
     voice "ch1.6_ha_018"
     ha "…That much I understand."
     
@@ -383,7 +383,7 @@ label ch1_6:
     voice "ch1.6_s_018"
     s "Ah, yeah… Haruna, huh…"
 
-    $ show_sprites(("l 1 angry", "ha 1 happy"))
+    $ show_sprites(("l 3 angry", "ha 1 happy"))
     voice "ch1.6_l_023"
     l "Wha—?!"
 

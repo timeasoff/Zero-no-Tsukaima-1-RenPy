@@ -385,7 +385,7 @@ label ch2_3_after:
     voice "ch2.3_l_028"
     l "Huh?{#ch2.3_L380}"
 
-    $ show_sprites(("l 3 angry", "k 4 angry", "d 1 angry"))
+    $ show_sprites(("l 3 angry", "d 1 angry", "k 4 angry"))
     voice "ch2.3_k_027"
     k "What?{#ch2.3_L383}"
 

@@ -13,11 +13,11 @@ label ch1_8:
     voice "ch1.8_l_001"
     l "Listen… There was an unfortunate accident."
 
-    $ show_sprites(("k 1", "g 1"))
+    $ show_sprites(("k 1 happy", "g 1"))
     voice "ch1.8_k_001"
     k "Oh, right. Louise just accidentally destroyed a commoner's room with her magic."
     
-    $ show_sprites(("k 1", "g 1 happy"))
+    $ show_sprites(("k 1 happy", "g 1 happy"))
     voice "ch1.8_g_002"
     g "Hahaha. Some things never change with Louise."
 

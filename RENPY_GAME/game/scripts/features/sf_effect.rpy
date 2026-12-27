@@ -306,7 +306,9 @@ init -1 python:
         # По умолчанию перекрывающие эффекты (fade/flash) убирают персонажей,
         # тряска (hit/blow) — оставляет.
         if hide is None:
-            hide = has_cover
+            # A full CG replaces the previous cast even on a crossfade.
+            # Explicit hide=False and sprites supplied for the new scene still win.
+            hide = has_cover or (type == "cg" and new_bg is not None and "dissolve" in effects)
 
         # window hide (скрытие диалогового окна).
         # По умолчанию: для fade/flash — True, для остальных (hit/blow/dissolve) — False.

@@ -82,7 +82,7 @@ label ch1:
     voice "ch1_l_007"
     l "If my stupid familiar goes around causing trouble everywhere, it'll reflect badly on me—your master! It's not like I'm jealous or anything, okay!"
 
-    $ dissolve_fx("l_s_forest_s_speak", type="cg")
+    $ dissolve_fx("l_s_forest_l_s_speak", type="cg")
     
     voice "ch1_s_007"
     s "Is that so, huh?"
@@ -203,11 +203,11 @@ label ch1:
     voice "ch1_d_001"
     d "Hah hah haa! Still getting bossed around by her, huh, partner?"
 
-    $ show_sprites(("l 3 angry", "d 1"))
+    $ show_sprites(("d 1",))
     voice "ch1_l_015"
     l "I do NOT boss him around!"
 
-    $ show_sprites(("l 3 angry", "d 1", "s 3 angry"))
+    $ show_sprites(("d 1",))
     voice "ch1_s_017"
     s "I'm NOT being bossed around, okay?!"
 
@@ -237,11 +237,11 @@ label ch1:
     else:
         d "C'mon, partner — a real man at least offers a gentle word when it counts, yeah?"
 
-    $ show_sprites(("l 3 angry", "d 1 shy"))
+    $ show_sprites(("d 1 shy",))
     voice "ch1_l_016"
     l "If you run your mouth one more time, I'll melt you down into scrap iron and bury you in the academy's backyard — got it?!"
 
-    $ show_sprites(("l 3 angry", "d 1 sad"))
+    $ show_sprites(("d 1 sad",))
     voice "ch1_d_006"
     d "Whoa, scary! Partner, I'll just take a little nap for now — so when my cue comes, give me a holler, yeah?"
 
@@ -412,11 +412,11 @@ label ch1:
 
     elif choise_result == "bad":
         voice "ch1_s_037"
-        $ show_sprites(("mage", "s 1 sad"))
+        $ show_sprites(("mage", "s 1 angry"))
 
         s "Understood. You can have this girl."
         
-        $ show_sprites(("l 3 angry", "s 1 sad"))
+        $ show_sprites(("l 3 angry", "s 1 angry"))
 
         voice "ch1_l_032"
         l "Wait, Saito! You can't possibly mean you're going to entrust this girl to these suspicious strangers we know nothing about?!"
@@ -487,7 +487,7 @@ label ch1:
     voice "ch1_s_063"
     s "Ah!?"
 
-    $ show_sprites(("d 1 angry", "s 1 angry")) 
+    $ show_sprites(("l 3 angry", "d 1 angry", "s 1 angry"))
     voice "ch1_d_009"
     d "Hey now. They've escaped."
 
@@ -538,11 +538,11 @@ label ch1:
     voice "ch1_s_043"
     l "If those guys were targeting her for a reason, then she's not just an ordinary girl, right? It's not certain that we can handle this on our own."
 
-    $ show_sprites(("l 3 sad", "s 1 angry"))
+    $ show_sprites(("l 3 sad", "s 1"))
     voice "ch1_l_039"
     l "There's also the option of heading back to town once and asking them to put this girl under protection, right?"
 
-    $ show_sprites(("l 3 sad", "d 1", "s 1 angry"))
+    $ show_sprites(("l 3 sad", "d 1", "s 1"))
     voice "ch1_d_012"
     d "Well, that's the common-sense judgment, I suppose."
 
@@ -576,7 +576,7 @@ label ch1:
     voice "ch1_s_047"
     s "Uh! If you put it that way… I suppose you're right."
 
-    $ show_sprites(("l 3 angry", "s 3 angry"))
+    $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch1_l_043"
     l "Alright, spill it! What exactly have you done to her, huh?!"
 
@@ -610,7 +610,7 @@ label ch1:
 
         voice "ch1_l_046"
         l "Haa… haa… haa…"
-        $ show_sprites(("l 1 angry", "d 1 happy", "s 3 angry"))
+        $ show_sprites(("l 1 angry", "d 1", "s 3 angry"))
         voice "ch1_d_013"
         d "…Haa. Hey, you still alive there, partner?"
 
@@ -618,7 +618,7 @@ label ch1:
         voice "ch1_s_051"
         s "…I'm dead."
 
-        $ show_sprites(("l 1", "s 1 sad"))
+        $ show_sprites(("l 1 angry", "s 1 sad"))
         voice "ch1_l_047"
         l "Oh well, it's fine. I was planning to do that anyway, so let's just take her to the academy for now."
 

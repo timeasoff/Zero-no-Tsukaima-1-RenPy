@@ -15,7 +15,7 @@ label ch5_7:
     voice "ch5.7_g_001"
     g "I-I wouldn't get a part anyway…{#ch5_7_v1517}"
     $ show_sprites(("g 2 sad"))
-    $ show_sprites(("g 2 sad", "m 2 sad"))  # lay3 +869
+    $ show_sprites(("m 2 sad", "g 2 sad"))  # lay3 +869
     voice "ch5.7_m_001"
     m "W-well, well.{#ch5_7_v4086}"
     $ show_sprites(("m 2 sad"))
@@ -94,7 +94,7 @@ label ch5_7_r1_louise:
     voice "ch5.7_k_001"
     k "Aww, I was hoping to win the heroine's part and make Louise stamp her feet.{#ch5_7_v2817}"
     $ show_sprites(())
-    $ show_sprites(("h 3"))  # lay8 +775
+    $ show_sprites(("h 2"))  # lay8 +775
     voice "ch5.7_h_002"
     h "Well, what is decided cannot be helped. Let us do our best in the roles we were given."
     $ show_sprites(())
@@ -253,7 +253,7 @@ label ch5_7_r4_siesta:
     voice "ch5.7_si_004"
     si "Th-thank you very much.{#ch5_7_v14286}"
     $ show_sprites(("w 1"))
-    $ show_sprites(("w 1", "h 3"))  # lay8 +775
+    $ show_sprites(("h 2", "w 1"))  # lay8 +775
     voice "ch5.7_h_003"
     h "Well, what is decided cannot be helped. Let us do our best in the roles we were given."
     voice "ch5.7_w_011"

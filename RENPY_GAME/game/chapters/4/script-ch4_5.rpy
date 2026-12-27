@@ -54,32 +54,32 @@ label ch4_5:
 
     th "Well, we'll find another way someday."
 
-    $ show_sprites(("s 2", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 2"))
 
     voice "ch4.5_l_001"
     l "Hey, Saito, be quiet. And don't call her 'the princess' so casually!"
 
-    $ show_sprites(("s 4", "l 3 angry"))
+    $ show_sprites(("l 1 angry", "s 4"))
 
     voice "ch4.5_s_002"
     s "But isn't she already an acquaintance of ours?"
 
-    $ show_sprites(("s 4", "l 1"))
+    $ show_sprites(("l 3 angry", "s 4"))
 
     voice "ch4.5_l_002"
     l "You fool, that's extremely rude! The princess is now the queen who supports an entire nation!"
 
-    $ show_sprites(("s 4", "l 1"))
+    $ show_sprites(("l 1", "s 4"))
 
     voice "ch4.5_l_003"
     l "You may be my familiar, but to others you're a commoner. You must be more respectful!"
 
-    $ show_sprites(("s 4", "l 1 angry"))
+    $ show_sprites(("l 1", "s 4"))
 
     voice "ch4.5_l_004"
     l "Otherwise, you'll be charged with insulting the queen, and it will go badly for you!"
 
-    $ show_sprites(("s 4", "l 1"))
+    $ show_sprites(("l 1", "s 2"))
 
     voice "ch4.5_s_003"
     s "Yeah, I know."
@@ -124,47 +124,47 @@ label ch4_5:
     voice "ch4.5_s_004"
     s "Ah… yes. It is an honor to meet you again."
 
-    $ show_sprites(("s 2", "h 1 happy"))
+    $ show_sprites(("s 2", "h 1"))
 
     voice "ch4.5_h_005"
     h "And this woman here?"
 
-    $ show_sprites(("s 2", "si 1"))
+    $ show_sprites(("si 1", "h 1"))
 
     voice "ch4.5_si_001"
     si "Yes, it is I. I am Siesta, a maid serving at the academy."
 
-    $ show_sprites(("s 2", "l 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_l_007"
     l "Um, well… This time I have brought her as my servant to the castle."
 
-    $ show_sprites(("s 2", "h 1 happy"))
+    $ show_sprites(("l 1", "h 1 happy"))
 
     voice "ch4.5_h_006"
     h "They call you Siesta? It's a pleasure to meet you."
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_h_007"
     h "And this other girl here… I don't often see a face like hers around here."
 
-    $ show_sprites(("s 2", "l 3 sad"))
+    $ show_sprites(("l 3 sad", "h 1"))
 
     voice "ch4.5_l_008"
     l "Ah, um, this girl is…"
 
-    $ show_sprites(("s 2", "ha 1"))
+    $ show_sprites(("ha 2", "h 1"))
 
     voice "ch4.5_ha_001"
     ha "Um… It is my first time meeting you. I am Haruna Takanagi."
 
-    $ show_sprites(("s 2", "h 1 happy"))
+    $ show_sprites(("ha 2", "h 1 happy"))
 
     voice "ch4.5_h_008"
     h "So you are Miss Takanagi Haruna. Are you perhaps the person from another world that the headmaster reported?"
 
-    $ show_sprites(("s 2", "l 1"))
+    $ show_sprites(("l 1", "h 1 happy"))
 
     voice "ch4.5_l_009"
     l "Regarding that, I will tell you everything now."
@@ -172,7 +172,7 @@ label ch4_5:
     voice "ch4.5_l_010"
     l "Princess. Please, calm down and lend me your ear."
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_h_009"
     h "Very well, Louise. I will listen to your confession with an open heart."
@@ -183,7 +183,7 @@ label ch4_5:
     th "………………{#ch4.5_null_a}"
 
     $ dissolve_fx("royal_reception_room_evening", duration=1.0, hide=True, window_hide=True)
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_h_010"
     h "I see. I understand the general situation."
@@ -197,27 +197,27 @@ label ch4_5:
     voice "ch4.5_l_011"
     l "Yes."
 
-    $ show_sprites(("s 2", "h 1 happy"))
+    $ show_sprites(("l 1", "h 1 happy"))
 
     voice "ch4.5_h_013"
     h "Very well. I will continue to entrust Takanagi Haruna's care to you, Louise Françoise."
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_h_014"
     h "However, given the circumstances, I must forbid you to make it public that she came from another world."
 
-    $ show_sprites(("s 2", "h 1 sad"))
+    $ show_sprites(("l 1", "h 1 sad"))
 
     voice "ch4.5_h_015"
     h "There is a risk she may be exploited by those who harbor dark conspiracies."
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1 happy", "h 1"))
 
     voice "ch4.5_l_012"
     l "Your Highness, please allow me to express my deepest gratitude for your understanding."
 
-    $ show_sprites(("s 2", "ha 1 happy"))
+    $ show_sprites(("ha 2 happy", "h 1"))
 
     voice "ch4.5_ha_002"
     ha "Thank you, Your Majesty."
@@ -230,27 +230,27 @@ label ch4_5:
     voice "ch4.5_ha_003"
     ha "Yes.{#ch4.5_d036}"
 
-    $ show_sprites(("s 2", "ha 1 happy"))
+    $ show_sprites(("ha 2", "h 1 happy"))
 
     voice "ch4.5_h_017"
     h "Life in another world right from the start. It may be difficult, but please do your best."
 
-    $ show_sprites(("s 2", "ha 1"))
+    $ show_sprites(("ha 2", "h 1"))
 
     voice "ch4.5_h_018"
     h "As with this familiar of yours, the day will surely come when you can return."
 
-    $ show_sprites(("s 2", "ha 1 happy"))
+    $ show_sprites(("ha 2 happy", "h 1"))
 
     voice "ch4.5_ha_004"
     ha "Thank you very much.{#ch4.5_d039}"
 
-    $ show_sprites(("s 2", "si 1 happy"))
+    $ show_sprites(("si 1 happy",))
 
     voice "ch4.5_si_002"
     si "I'm so relieved. Is everything settled now?"
 
-    $ show_sprites(("s 2", "s 2"))
+    $ show_sprites(("si 1 happy", "s 2"))
 
     voice "ch4.5_s_005"
     s "Yeah, I guess so.{#ch4.5_d041}"
@@ -260,32 +260,32 @@ label ch4_5:
 
  # ==== SCENE 256 (продолжение) ==== (BG hide → BG +36 (royal_reception_room_evening), TRANS 1000;
     # BGM не меняется — t9 продолжается до stop в 1842)
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("h 1",))
 
     voice "ch4.5_h_019"
     h "By the way, there is another reason I called you all here like this."
 
-    $ show_sprites(("s 2", "l 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_l_013"
     l "Eh… What do you mean!?"
 
-    $ show_sprites(("s 2", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "h 1"))
 
     voice "ch4.5_l_014"
     l "I thought it was because of Haruna!"
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1 sad", "h 1"))
 
     voice "ch4.5_h_020"
     h "No. This is the first I have heard of Miss Haruna."
 
-    $ show_sprites(("s 2", "h 1 sad"))
+    $ show_sprites(("l 1 sad", "h 1 sad"))
 
     voice "ch4.5_h_021"
     h "What I am about to tell you is, in a sense, a grave problem."
 
-    $ show_sprites(("s 2",))
+    $ show_sprites(("s 2", "h 1 sad"))
 
     voice "ch4.5_s_006"
     s "What is this grave problem?"
@@ -298,7 +298,7 @@ label ch4_5:
     voice "ch4.5_l_016"
     l "I am terribly sorry, Your Majesty. The fault is entirely mine as his master…"
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_h_022"
     h "Louise, it is fine. Let us speak."
@@ -306,12 +306,12 @@ label ch4_5:
     voice "ch4.5_h_023"
     h "Miss Haruna, Miss Siesta. I am sorry, but could you please excuse us for a moment?"
 
-    $ show_sprites(("s 2", "ha 1"))
+    $ show_sprites(("ha 2 sad", "h 1"))
 
     voice "ch4.5_ha_005"
     ha "Yes, of course."
 
-    $ show_sprites(("s 2", "si 1"))
+    $ show_sprites(("si 1", "h 1"))
 
     voice "ch4.5_si_003"
     si "Then, we will take our leave."
@@ -324,114 +324,114 @@ label ch4_5:
     $ fade_fx("royal_reception_room_evening", new_music="t27")
 
     # ==== SCENE 256 (завершение) ==== (BGM +28 → t27)
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("h 1",))
 
     voice "ch4.5_h_024"
     h "Now then, to the main topic."
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("h 1",))
 
     voice "ch4.5_h_025"
     h "Recently, there have been rumors of a person called the 'Bomb User' operating in the shadows. Louise, and you, familiar—surely you have heard of them?"
 
     # [lay8 x=224 — точечный сдвиг не копируется][lay1 +302 (l 1) dir=1A]
-    $ show_sprites(("s 2", "l 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_l_017"
     l "Yes — the other day the academy was attacked too, by someone who looked like the Bomb User."
 
     # [lay8 +770 (h 1 sad) dir=1A]
-    $ show_sprites(("s 2", "h 1 sad"))
+    $ show_sprites(("l 1", "h 1 sad"))
 
     voice "ch4.5_h_026"
     h "Is that so… Louise, did you see who that person was?"
 
-    $ show_sprites(("s 2", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "h 1 sad"))
 
     voice "ch4.5_l_018"
     l "Yes… But I could not see their face."
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1 sad", "h 1 sad"))
 
     voice "ch4.5_h_027"
     h "That is unfortunate. We, for our part, are trying to identify the suspect and have conducted an investigation."
 
-    $ show_sprites(("s 2", "h 1 happy"))
+    $ show_sprites(("l 1 sad", "h 1"))
 
     voice "ch4.5_h_028"
     h "As a result, we were able to narrow down the suspects from the characteristics of the perpetrator and the areas where the incidents occurred."
 
-    $ show_sprites(("s 2", "s 2"))
+    $ show_sprites(("s 2 happy", "h 1"))
 
     voice "ch4.5_s_007"
     s "Oh, that's quick. So we just need to find that culprit and bring them to you, right, Princess?"
 
-    $ show_sprites(("s 2", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "h 1"))
 
     voice "ch4.5_l_019"
     l "Hey, don't just decide the story yourself!"
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 3 angry", "h 1"))
 
     voice "ch4.5_h_029"
     h "That's right. The gist of it is as the familiar says."
 
-    $ show_sprites(("s 2", "h 1 sad"))
+    $ show_sprites(("l 3 angry", "h 1"))
 
     voice "ch4.5_h_030"
     h "The characteristics of the culprit are that they are relatively small and agile, and that they wore a robe draped over their entire head."
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 3 angry", "h 1"))
 
     voice "ch4.5_h_031"
     h "So the intelligence agency believes the culprit is a small-statured boy."
 
-    $ show_sprites(("s 2", "l 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_l_020"
     l "A boy… you say?"
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_h_032"
     h "This is just my own conjecture, but judging by the culprit's appearance, I also think they might be a woman."
 
-    $ show_sprites(("s 2", "h 1 happy"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_h_033"
     h "And so, when we cross-referenced the culprit's appearance with women, one person came to mind."
 
-    $ show_sprites(("s 2",))
+    $ show_sprites(("s 2", "h 1"))
 
     voice "ch4.5_s_008"
     s "Hmm-hmm."
 
-    $ show_sprites(("s 2", "h 1 sad"))
+    $ show_sprites(("s 2", "h 1"))
 
     voice "ch4.5_h_034"
     h "There are two characteristics for identifying the culprit. One is 'explosions.' And if it is a woman, then 'the girl with no chest.'"
 
-    $ show_sprites(("s 2", "l 1 shy"))
+    $ show_sprites(("l 1 angry", "h 1"))
 
     voice "ch4.5_l_021"
     l "M-me!?{#ch4.5_d071}"
 
-    $ show_sprites(("s 2", "h 1"))
+    $ show_sprites(("l 1 angry", "h 1 sad"))
 
     voice "ch4.5_h_035"
     h "N-no. I haven't said anything about you yet…"
 
-    $ show_sprites(("s 2", "s 2 happy"))
+    $ show_sprites(("l 1 angry", "s 4 happy"))
 
     voice "ch4.5_s_009"
     s "Ahahahaha!! That's definitely Louise and no one else!"
 
-    $ show_sprites(("s 2", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "s 4 happy"))
 
     voice "ch4.5_l_022"
     l "To dare call your own master the culprit… What an impertinent dog you are!"
 
-    $ show_sprites(("s 2", "s 2 sad"))
+    $ show_sprites(("l 3 angry", "s 2 sad"))
 
     voice "ch4.5_s_010"
     s "N-no, Louise. Calm down. Let's think about this a bit more."
@@ -448,12 +448,12 @@ label ch4_5:
 
 label ch4_5_257:
     # ==== SCENE 257 ==== (ветка «Луиза невиновна»)
-    $ show_sprites(("s 2 sad", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "s 2"))
 
     voice "ch4.5_s_011"
     s "Louise is not the culprit."
 
-    $ show_sprites(("s 2", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "s 2 happy"))
 
     voice "ch4.5_s_012"
     s "When the Bomb User appeared at the academy, Louise was with me. Louise has an alibi."
@@ -462,7 +462,7 @@ label ch4_5_257:
     $ update_sympathy(10, char_key="louise")
     $ tndl(30)
 
-    $ show_sprites(("h 1", "l 3 angry"))
+    $ show_sprites(("h 1", "s 2 happy"))
 
     voice "ch4.5_h_036"
     h "I see. That is important testimony."
@@ -475,7 +475,7 @@ label ch4_5_257:
 
 label ch4_5_258:
     # ==== SCENE 258 ==== (ветка «Луиза виновна»)
-    $ show_sprites(("s 2 sad", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "s 2"))
 
     voice "ch4.5_s_013"
     s "The Bomb User is Louise. No mistake."
@@ -501,7 +501,7 @@ label ch4_5_258:
     voice "ch4.5_s_015"
     s "W-whoa… I've really done it now."
 
-    $ show_sprites(("s 2 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "s 2 sad"))
 
     voice "ch4.5_l_023"
     l "Id-diot! Watch what you're saying! In front of Her Majesty!"
@@ -510,7 +510,7 @@ label ch4_5_258:
     $ update_sympathy(-10, char_key="louise")
     $ tndl(-30)
 
-    $ show_sprites(("h 1 sad", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "h 1 sad"))
 
     voice "ch4.5_h_038"
     h "Louise, calm down. I believe in you."
@@ -521,22 +521,22 @@ label ch4_5_258:
 
 label ch4_5_259:
     # ==== SCENE 259 ==== (ветка «Другая информация»)
-    $ show_sprites(("s 2 sad", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "s 2 sad"))
 
     voice "ch4.5_s_016"
     s "Isn't there any other information? With just this, we can't tell if it's Louise or someone else."
 
-    $ show_sprites(("s 2 sad", "l 1"))
+    $ show_sprites(("l 1", "s 2 sad"))
 
     voice "ch4.5_l_024"
     l "It's not me!"
 
-    $ show_sprites(("s 4 sad", "l 1"))
+    $ show_sprites(("l 1", "s 4 sad"))
 
     voice "ch4.5_s_017"
     s "I know that.{#ch4.5_d087}"
 
-    $ show_sprites(("s 4 sad", "h 1"))
+    $ show_sprites(("h 1", "s 4 sad"))
 
     voice "ch4.5_h_039"
     h "That's exactly right. It is as the familiar says."
@@ -547,37 +547,37 @@ label ch4_5_259:
 
 label ch4_5_260:
     # ==== SCENE 260 ==== (сход веток; BGM +28 → t27)
-    $ show_sprites(("s 2 happy", "h 1"))
+    $ show_sprites(("h 1",))
 
     voice "ch4.5_h_040"
     h "Louise, and you, familiar. I would like to ask the two of you to investigate and capture the Bomb User."
 
-    $ show_sprites(("s 2 happy", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "h 1"))
 
     voice "ch4.5_l_025"
     l "There is no need to ask such a thing!"
 
-    $ show_sprites(("s 2 happy", "l 1"))
+    $ show_sprites(("l 1", "h 1"))
 
     voice "ch4.5_l_026"
     l "As the third daughter of the House of La Vallière, Louise Françoise will bring the Bomb User before Your Majesty, in the name of the nobility."
 
-    $ show_sprites(("s 2 happy", "h 1 sad"))
+    $ show_sprites(("l 1", "h 1 sad"))
 
     voice "ch4.5_h_041"
     h "If this were truly the case, I would not wish to entrust such a dangerous task to my friend Louise…"
 
-    $ show_sprites(("s 2 happy", "l 1 happy"))
+    $ show_sprites(("l 1", "h 1 sad"))
 
     voice "ch4.5_l_027"
     l "What a thing to say. We will surely meet Your Highness's expectations."
 
-    $ show_sprites(("s 2 happy",))
+    $ show_sprites(("s 2", "h 1 sad"))
 
     voice "ch4.5_s_018"
     s "Princess, just you wait for our good news."
 
-    $ show_sprites(("s 2 happy", "h 1 happy"))
+    $ show_sprites(("s 2", "h 1 happy"))
 
     voice "ch4.5_h_042"
     h "My, how reassuring. I believe in the efforts of Louise and her familiar."
@@ -589,17 +589,17 @@ label ch4_5_260:
 
     # [BGM +27 → t26][lay8 +768 (h 1 angry)]
 
-    $ show_sprites(("s 2 angry", "h 1 angry"))
+    $ show_sprites(("s 2", "h 1 angry"))
 
     voice "ch4.5_h_043"
     h "Nn…!!"
 
-    $ show_sprites(("s 2 angry", "l 1"))
+    $ show_sprites(("l 1 angry", "h 1 angry"))
 
     voice "ch4.5_l_028"
     l "Kyaah!!"
 
-    $ show_sprites(("s 2 angry",))
+    $ show_sprites(("l 1 angry", "s 2 angry"))
 
     voice "ch4.5_s_019"
     s "What!?{#ch4.5_d098}"
@@ -609,53 +609,53 @@ label ch4_5_260:
     voice "ch4.5_s_020"
     s "Speaking of the devil… Is that it!"
 
-    $ show_sprites(("s 2 angry", "l 3 angry"))
+    $ show_sprites(("l 3 angry", "s 2 angry"))
 
     voice "ch4.5_l_029"
     l "Heh, this is perfect. Let's go, Saito! Your Highness, please flee to a safe place!!"
 
-    $ show_sprites(("s 2 angry", "h 1 angry"))
+    $ show_sprites(("l 3 angry", "h 1 angry"))
 
     voice "ch4.5_h_044"
     h "Louise!!{#ch4.5_d101}"
 
-    $ show_sprites(("s 2 angry", "l 1"))
+    $ show_sprites(("l 1", "h 1 angry"))
 
     voice "ch4.5_l_030"
     l "……!?"
 
-    $ show_sprites(("s 2 angry", "h 1 sad"))
+    $ show_sprites(("l 1", "h 1 sad"))
 
     voice "ch4.5_h_045"
     h "Louise. Promise me you won't do anything reckless."
 
-    $ show_sprites(("s 2 angry", "l 3"))
+    $ show_sprites(("l 3", "h 1 sad"))
 
     voice "ch4.5_l_031"
     l "Of course. Now, quickly, to the back!!"
 
-    $ show_sprites(("s 2 angry", "s 4 angry"))
+    $ show_sprites(("l 3", "s 4 angry"))
 
     voice "ch4.5_s_021"
     s "Derflinger, from here on it's our turn."
 
     play sound sfx_0065
-    $ show_sprites(("s 8 angry", "d 1"))
+    $ show_sprites(("l 3", "s 8 angry"))
 
     voice "ch4.5_d_001"
     d "You called, partner! Don't let your guard down, yeah?"
 
-    $ show_sprites(("s 2 angry",))
+    $ show_sprites(("l 3", "s 2 angry"))
 
     voice "ch4.5_s_022"
     s "Louise, this way!"
 
-    $ show_sprites(("s 4 angry", "l 1 angry"))
+    $ show_sprites(("l 1 angry",))
 
     voice "ch4.5_l_032"
     l "H-hey! Wait a minute!"
 
-    $ show_sprites(("s 4 angry", "l 3 angry"))
+    $ show_sprites(("l 3 angry",))
 
     voice "ch4.5_l_033"
     l "Gh… Just you wait, Bomb User. I will definitely catch you!!"

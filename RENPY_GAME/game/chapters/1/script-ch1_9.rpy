@@ -14,7 +14,7 @@ label ch1_9:
     voice "ch1.9_g_001"
     g "Oh, lovely young lady. Would you be willing to become my personal maid?"
 
-    $ show_sprites(("g 2 shy", "ha 1 sad"))
+    $ show_sprites(("g 2 shy", "ha 4 sad"))
     voice "ch1.9_ha_001"
     ha "Eh, umm…"
 
@@ -207,11 +207,11 @@ label ch1_9:
     voice "ch1.9_s_012"
     s "Huh? N-No, I didn't do anything…"
 
-    $ show_sprites(("ha 1 happy", "s 3 happy"))
+    $ show_sprites(("ha 1 happy", "s 3"))
     voice "ch1.9_s_013"
     s "I mean, being thrown into this world all alone is tough, isn't it?"
 
-    $ show_sprites(("g 1", "s 3 happy"))
+    $ show_sprites(("g 1", "s 3"))
     voice "ch1.9_g_007"
     g "But if she came from the same place as Saito, {i}'Japan'{/i}, doesn't she have a master who summoned her?"
 
@@ -333,7 +333,7 @@ label ch1_9:
     voice "ch1.9_s_022"
     s "Well, but if we hear her full story, it might give a clue on how to return to Japan."
 
-    $ show_sprites(("l 1", "s 3 happy"))
+    $ show_sprites(("k 1", "s 3 happy"))
     voice "ch1.9_s_023"
     s "Anyway, I'll do whatever I can to help. So let's cheer up."
 

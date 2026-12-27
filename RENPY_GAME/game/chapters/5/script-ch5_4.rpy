@@ -1122,7 +1122,7 @@ label ch5_4_e:
     $ show_sprites(("s 1", "m 2 sad"))
 
     # [BG +38 → town]
-    $ fade_fx("town", new_music="t18")
+    $ fade_fx("town", new_music="t18", sprites=("s 1", "m 2 sad"))
     voice "ch5.4_s_053"
     s "Hey, aren't you going back to rehearse on the stage?"
     # JA[9925]: なあ、舞台の練習に戻らないのか？
@@ -1167,10 +1167,10 @@ label ch5_4_e:
     # JA[3990]: バカっ！
     stop music fadeout 1.0
     play sound sfx_0062
-    # [VIBRATE    vibrate(2)] — SE не портируется
-    # [EVENT_CG hide]
-    $ fade_fx("black", new_music="t29")
+    # PS2 1407: keep the stage and both visible layers.
+    $ shake_fx(duration=0.8, strength=14)
     $ ps2_wait_se0()
+    play music t29
     # [lay5 hide]
     voice "ch5.4_g_012"
     g "Gah!"

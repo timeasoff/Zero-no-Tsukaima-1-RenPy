@@ -67,7 +67,7 @@ label ch1_7:
     voice "ch1.7_o_005"
     o "Hmm… an experiment, huh? And you all participated in it too?"
 
-    $ show_sprites(("m 1"), anim_in="slide_right", anim_out="slide_right")
+    $ show_sprites(("m 1 sad"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.7_m_002"
     m "Y-yes."
 
@@ -126,14 +126,14 @@ label ch1_7:
             voice "ch1.7_s_010"
             s "In that case, you can stay in my room."
 
-            $ show_sprites(("si 1 shy", "s 1"))
+            $ show_sprites(("si 4 shy", "s 1"))
             voice "ch1.7_si_005"
             si "Huh?{#he?}"
 
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
 
-            $ show_sprites(("si 1 shy", "l 3 angry"))
+            $ show_sprites(("si 4 shy", "l 3 angry"))
             voice "ch1.7_l_016"
             l "Hey Saito! What are you talking about?!"
 
@@ -191,7 +191,7 @@ label ch1_7:
             voice "ch1.7_k_003"
             k "Hmm, it's not a bad idea, but isn't it a bit too intense for her?"
 
-            $ show_sprites(("si 1 shy", "k 4 sad"))
+            $ show_sprites(("si 4 shy", "k 4 sad"))
             voice "ch1.7_si_005-3"
             si "Eh? Eh? Eeh?!"
 
@@ -216,14 +216,14 @@ label ch1_7:
             voice "ch1.7_k_006"
             k "I suppose this girl would find Louise's room much more to her liking than mine, right?"
 
-            $ show_sprites(("si 1 shy", "l 1 angry"), anim_in="slide_right", anim_out="slide_right")
+            $ show_sprites(("si 4 shy", "l 1 angry"), anim_in="slide_right", anim_out="slide_right")
             voice "ch1.7_si_005-4"
             si "Huh?{#he?}"
 
             voice "ch1.7_l_011"
             l "Hey Kirche! What are you talking about?!"
 
-            $ show_sprites(("si 1 shy", "s 3 angry"))
+            $ show_sprites(("si 4 shy", "s 3 angry"))
             voice "ch1.7_s_008"
             s "Y-y-yes, that's right, Kirche! I am also in Louise's room, you know!?"
 
@@ -293,7 +293,7 @@ label ch1_7:
             voice "ch1.7_o_014"
             o "Miss Vallière. You're to look after her in your room until the repairs are done."
 
-            $ show_sprites(("o 1", "si 1 shy"))
+            $ show_sprites(("o 1", "si 4 shy"))
             voice "ch1.7_si_005-2"
             si "Huh?{#he?}"
 

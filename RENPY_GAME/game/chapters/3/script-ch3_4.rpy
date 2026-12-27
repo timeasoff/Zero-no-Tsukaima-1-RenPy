@@ -192,39 +192,39 @@ label ch3_4:
             voice "ch3.4_s_006"
             s "Are you okay, Haruna?"
 
-            $ show_sprites(("s 1 sad", "ha 3 sad"))
+            $ show_sprites(("ha 3 sad", "s 1 sad"))
 
             voice "ch3.4_ha_020"
             ha "Ah, Hiraga-kun… I'm fine…"
             $ update_sympathy(10, char_key="haruna")
             $ tndl(-30)
 
-            $ show_sprites(("s 1 angry", "ha 3 sad"))
+            $ show_sprites(("ha 3 sad", "s 1 angry"))
 
             voice "ch3.4_s_007"
             s "No, no, no—what are you saying? This doesn't look fine at all!"
 
-            $ show_sprites(("s 1 sad", "ha 3 sad"))
+            $ show_sprites(("ha 3 sad", "s 1 sad"))
 
             voice "ch3.4_s_008"
             s "You're drenched in sweat—how many quilts do you have on you?"
 
-            $ show_sprites(("s 1 sad", "ha 3"))
+            $ show_sprites(("ha 3", "s 1 sad"))
 
             voice "ch3.4_ha_021"
             ha "Th-that's…"
 
-            $ show_sprites(("s 1", "ha 3"))
+            $ show_sprites(("ha 3", "s 1"))
 
             voice "ch3.4_s_009"
             s "That's?"
 
-            $ show_sprites(("s 1 sad", "ha 3 sad"))
+            $ show_sprites(("ha 3 sad", "s 1"))
 
             voice "ch3.4_ha_022"
             ha "It's nothing…"
 
-            $ show_sprites("s 1 sad")
+            $ show_sprites(("ha 3 sad", "s 1 sad"))
 
             voice "ch3.4_s_010"
             s "That's the thing—'it's nothing' can't cover a situation like this, right?"
@@ -238,34 +238,34 @@ label ch3_4:
             voice "ch3.4_s_011"
             s "Siesta, you okay?"
 
-            $ show_sprites(("s 1 sad", "si 4 shy"))
+            $ show_sprites(("si 4 shy", "s 1 sad"))
 
             voice "ch3.4_si_019"
             si "Ah, Saito-san… Ufufufu…"
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
 
-            $ show_sprites(("s 3 sad", "si 4 shy"))
+            $ show_sprites(("si 4 shy", "s 3 sad"))
 
             voice "ch3.4_s_012"
             s "No, I don't mean 'Saito-san'—"
 
-            $ show_sprites(("s 3 sad", "si 1 happy"))
+            $ show_sprites(("si 1 happy", "s 3 sad"))
 
             voice "ch3.4_si_020"
             si "Yees. I'm fiiine."
 
-            $ show_sprites(("s 1 sad", "si 1 happy"))
+            $ show_sprites(("si 1 happy", "s 1 sad"))
 
             voice "ch3.4_s_013"
             s "You don't look fine at all… More importantly, what are you two doing?"
 
-            $ show_sprites(("s 1 sad", "si 1"))
+            $ show_sprites(("si 1", "s 1 sad"))
 
             voice "ch3.4_si_021"
             si "W-well, you see… I was just warming up the room a little…"
 
-            $ show_sprites(("s 1", "si 1"))
+            $ show_sprites(("si 1", "s 1 sad"))
 
             voice "ch3.4_s_014"
             s "Warming it? Why?"
@@ -281,7 +281,7 @@ label ch3_4:
             voice "ch3.4_si_023"
             si "Ufufufu…"
 
-            $ show_sprites(("s 1 sad", "si 4 happy"))
+            $ show_sprites(("si 4 happy", "s 1 sad"))
 
             voice "ch3.4_s_016"
             s "No, I don't mean 'ufufu'—"
@@ -420,7 +420,7 @@ label ch3_4_168:
     voice "ch3.4_si_029"
     si "S-sorry. I actually passed out…"
 
-    $ show_sprites(("si 1 sad", "l 1 happy"))
+    $ show_sprites(("l 1 happy", "si 1 sad"))
 
     voice "ch3.4_l_007"
     l "Ah, you're okay. Thank goodness…"
@@ -438,7 +438,7 @@ label ch3_4_168:
     voice "ch3.4_s_026"
     s "And you, Siesta…"
 
-    $ show_sprites(("s 1 angry", "si 1 angry"))
+    $ show_sprites(("si 1 angry", "s 1 angry"))
 
     voice "ch3.4_si_030"
     si "Y-yes!"
@@ -446,7 +446,7 @@ label ch3_4_168:
     voice "ch3.4_s_027"
     s "What exactly did you two do?"
 
-    $ show_sprites(("s 1 angry", "l 3 sad"))
+    $ show_sprites(("l 3 sad", "s 1 angry"))
 
     voice "ch3.4_l_009"
     l "I didn't do anything…"
@@ -454,7 +454,7 @@ label ch3_4_168:
     voice "ch3.4_s_028"
     s "You did plenty! Heating up the room like idiots with Siesta—what were you thinking!"
 
-    $ show_sprites(("s 1 angry", "l 1 sad"))
+    $ show_sprites(("l 1 sad", "s 1 angry"))
 
     voice "ch3.4_s_029"
     s "Haruna's sick! Even if she weren't, doing this to someone would break their body, you know?!"

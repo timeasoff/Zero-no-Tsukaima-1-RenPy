@@ -1,0 +1,2656 @@
+﻿file,line,effect,image,options,original,upscale,equal
+script-ch0.rpy,27,fade,town_square_night,"{'sprites': ['soldier 1', 'soldier 1'], 'mode': 'tall'}",ok,ok,True
+script-ch0.rpy,42,fade,terrorist,{'type': 'cg'},ok,ok,True
+script-ch0.rpy,59,flash,terrorist2,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,28,dissolve,forest,{},ok,ok,True
+script-ch1_1.rpy,32,dissolve,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,45,dissolve,l_s_forest_l_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,56,dissolve,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,61,dissolve,l_s_forest_s_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,72,dissolve,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,77,dissolve,l_s_forest_l_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,85,dissolve,l_s_forest_l_s_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,93,fade,forest,{},ok,ok,True
+script-ch1_1.rpy,101,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,112,fade,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,117,dissolve,l_s_forest_l_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,139,dissolve,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,160,dissolve,l_s_forest_l_s_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,173,dissolve,l_s_forest_l_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,189,dissolve,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,191,dissolve,l_s_forest_l_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,199,fade,forest,{},ok,ok,True
+script-ch1_1.rpy,260,fade,l_s_forest_l_s_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,270,dissolve,l_s_forest_s_speak,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,278,dissolve,l_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,283,fade,ha_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,344,fade,forest,{},ok,ok,True
+script-ch1_1.rpy,471,fade,black,{},ok,ok,True
+script-ch1_1.rpy,477,fade,forest,"{'sprites': ['mage', 's 1 angry']}",ok,ok,True
+script-ch1_1.rpy,517,fade,ha_forest,{'type': 'cg'},ok,ok,True
+script-ch1_1.rpy,533,fade,forest,"{'sprites': ['l 1 sad', 's 1 angry']}",ok,ok,True
+script-ch1_1.rpy,709,dissolve,yard_night,{},ok,ok,True
+script-ch1_10.rpy,3,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,24,fade,black,{},ok,ok,True
+script-ch1_10.rpy,30,fade,black,{},ok,ok,True
+script-ch1_10.rpy,44,fade,black,{},ok,ok,True
+script-ch1_10.rpy,50,fade,louise_room,{},ok,ok,True
+script-ch1_10.rpy,201,fade,forest,"{'sprites': ['si 1', 's 1']}",ok,ok,True
+script-ch1_10.rpy,355,fade,room_empty,{'sprites': 's 1'},ok,ok,True
+script-ch1_10.rpy,362,fade,t_library_read_2,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,379,dissolve,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,418,dissolve,t_library_read_2,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,433,dissolve,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,483,fade,room_empty,{},ok,ok,True
+script-ch1_10.rpy,516,fade,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,533,fade,t_massage,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,561,dissolve,t_massage_2,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,575,dissolve,t_massage_3,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,585,fade,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,593,fade,room,{'sprites': 's 1'},ok,ok,True
+script-ch1_10.rpy,616,fade,town_square,{},ok,ok,True
+script-ch1_10.rpy,649,fade,town,{},ok,ok,True
+script-ch1_10.rpy,676,fade,cafe_entrance,{},ok,ok,True
+script-ch1_10.rpy,701,fade,town_square,{},ok,ok,True
+script-ch1_10.rpy,819,fade,louise_room,{'sprites': 's 1'},ok,ok,True
+script-ch1_10.rpy,842,fade,hallway_down_night,{},ok,ok,True
+script-ch1_10.rpy,854,fade,yard_night,{'sprites': 'ha 1 sad'},ok,ok,True
+script-ch1_10.rpy,941,fade,ha_moon,{'type': 'cg'},ok,ok,True
+script-ch1_10.rpy,958,fade,yard_night,"{'sprites': ['ha 1', 's 3']}",ok,ok,True
+script-ch1_2.rpy,4,fade,ha_sick,{'type': 'cg'},ok,ok,True
+script-ch1_2.rpy,9,fade,si_room_night,"{'sprites': ['m 1', 's 1']}",ok,ok,True
+script-ch1_3.rpy,3,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch1_3.rpy,5,fade,hallway_night,{},ok,ok,True
+script-ch1_3.rpy,21,fade,hallway_night,{'sprites': 's 1'},ok,ok,True
+script-ch1_3.rpy,183,fade,louise_room_night,{},ok,ok,True
+script-ch1_3.rpy,336,fade,hallway_down_night,{},ok,ok,True
+script-ch1_4.rpy,3,fade,louise_room_night,{'sprites': 's 5'},ok,ok,True
+script-ch1_4.rpy,61,dissolve,sky_night,{'type': 'cg'},ok,ok,True
+script-ch1_5.rpy,3,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch1_5.rpy,15,fade,louise_room,{},ok,ok,True
+script-ch1_5.rpy,34,fade,si_wakeup,{'type': 'cg'},ok,ok,True
+script-ch1_5.rpy,64,dissolve,si_wakeup_2,{'type': 'cg'},ok,ok,True
+script-ch1_5.rpy,232,fade,louise_room,{},ok,ok,True
+script-ch1_6.rpy,3,fade,si_room,"{'sprites': ['ha 1 sad', 's 1']}",ok,ok,True
+script-ch1_6.rpy,310,fade,ha_hug,{'type': 'cg'},ok,ok,True
+script-ch1_6.rpy,321,dissolve,ha_hug_2,{'type': 'cg'},ok,ok,True
+script-ch1_6.rpy,325,dissolve,ha_hug_3,{'type': 'cg'},ok,ok,True
+script-ch1_6.rpy,337,fade,si_room,"{'sprites': ['l 1 angry', 'ha 1 angry']}",ok,ok,True
+script-ch1_6.rpy,394,fade,k_hug,{'type': 'cg'},ok,ok,True
+script-ch1_6.rpy,412,dissolve,butterbrot,{'type': 'cg'},ok,ok,True
+script-ch1_6.rpy,461,fade,ready_to_blow,{'type': 'cg'},ok,ok,True
+script-ch1_6.rpy,488,fade,ready_to_blow,{'type': 'cg'},ok,ok,True
+script-ch1_6.rpy,503,flash,white,{},ok,ok,True
+script-ch1_6.rpy,512,flash,sky,{'type': 'cg'},ok,ok,True
+script-ch1_7.rpy,3,fade,yard,{},ok,ok,True
+script-ch1_7.rpy,7,fade,osman_cabinet,{'sprites': 'o 1'},ok,ok,True
+script-ch1_8.rpy,3,fade,hallway_down,{'sprites': 'g 1'},ok,ok,True
+script-ch1_8.rpy,113,fade,hallway,{},ok,ok,True
+script-ch1_8.rpy,126,fade,library,{},ok,ok,True
+script-ch1_8.rpy,135,fade,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,146,dissolve,t_library_read_2,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,153,dissolve,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,182,dissolve,t_library_read_2,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,208,dissolve,t_library_read_3,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,222,dissolve,t_library_read_4,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,239,dissolve,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,268,dissolve,t_library_read_2,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,285,dissolve,t_library_read,{'type': 'cg'},ok,ok,True
+script-ch1_8.rpy,302,fade,hallway_down,{},ok,ok,True
+script-ch1_8.rpy,351,fade,black,{},ok,ok,True
+script-ch1_8.rpy,397,fade,room,"{'sprites': ['k 3', 's 1 sad']}",ok,ok,True
+script-ch1_8.rpy,491,fade,hallway_down,{},ok,ok,True
+script-ch1_8.rpy,505,fade,louise_room,{'sprites': 'ha 3 shy'},ok,ok,True
+script-ch1_8.rpy,756,fade,hallway_down,{},ok,ok,True
+script-ch1_9.rpy,3,fade,louise_room,{'sprites': 'l 1'},ok,ok,True
+script-ch1_9.rpy,368,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch10_1.rpy,35,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch10_1.rpy,57,fade,louise_room,{},ok,ok,True
+script-ch10_1.rpy,260,fade,louise_room,{},ok,ok,True
+script-ch10_1.rpy,343,fade,louise_room,{},ok,ok,True
+script-ch10_1.rpy,386,fade,osman_cabinet,{},ok,ok,True
+script-ch10_1.rpy,503,fade,osman_cabinet,{},ok,ok,True
+script-ch10_1.rpy,529,fade,osman_cabinet,{},ok,ok,True
+script-ch10_1.rpy,568,fade,osman_cabinet,{},ok,ok,True
+script-ch10_1.rpy,610,fade,osman_cabinet,{},ok,ok,True
+script-ch10_1.rpy,622,fade,dining_hall,{},ok,ok,True
+script-ch10_1.rpy,711,fade,kitchen,{},ok,ok,True
+script-ch10_1.rpy,759,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch10_1.rpy,767,fade,kitchen,{},ok,ok,True
+script-ch10_1.rpy,887,fade,dining_hall,{},ok,ok,True
+script-ch10_1.rpy,920,fade,yard,{},ok,ok,True
+script-ch10_1.rpy,975,fade,yard,{},ok,ok,True
+script-ch10_1.rpy,1011,fade,yard,{},ok,ok,True
+script-ch10_1.rpy,1056,fade,yard,{},ok,ok,True
+script-ch10_1.rpy,1086,fade,yard,{},ok,ok,True
+script-ch10_1.rpy,1212,fade,library,{},ok,ok,True
+script-ch10_2.rpy,40,fade,louise_room_night,{},ok,ok,True
+script-ch10_2.rpy,293,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch10_2.rpy,309,fade,yard_night,{},ok,ok,True
+script-ch10_2.rpy,345,dissolve,ha_moon,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch10_2.rpy,387,dissolve,ha_moon,{'type': 'cg'},ok,ok,True
+script-ch10_2.rpy,413,dissolve,ha_moon,{'type': 'cg'},ok,ok,True
+script-ch10_2.rpy,435,dissolve,ha_moon,{'type': 'cg'},ok,ok,True
+script-ch10_2.rpy,456,dissolve,ha_moon,{'type': 'cg'},ok,ok,True
+script-ch10_2.rpy,537,fade,yard_night,{},ok,ok,True
+script-ch10_2.rpy,575,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch10_2.rpy,577,fade,classroom,{},ok,ok,True
+script-ch10_2.rpy,604,fade,osman_cabinet,{},ok,ok,True
+script-ch10_2.rpy,658,fade,yard,{},ok,ok,True
+script-ch10_2.rpy,662,fade,osman_cabinet,{},ok,ok,True
+script-ch10_2.rpy,704,fade,louise_room_evening,{},ok,ok,True
+script-ch10_2.rpy,756,fade,louise_room_evening,{},ok,ok,True
+script-ch10_2.rpy,777,fade,louise_room_evening,{},ok,ok,True
+script-ch10_2.rpy,796,fade,louise_room_evening,{},ok,ok,True
+script-ch10_2.rpy,841,fade,louise_room_evening,{},ok,ok,True
+script-ch10_2.rpy,873,fade,black,{},ok,ok,True
+script-ch10_2.rpy,879,fade,black,{},ok,ok,True
+script-ch10_2.rpy,888,fade,black,{},ok,ok,True
+script-ch10_3.rpy,85,fade,library,{},ok,ok,True
+script-ch10_3.rpy,122,fade,library,{},ok,ok,True
+script-ch10_3.rpy,148,fade,library,{},ok,ok,True
+script-ch10_3.rpy,172,fade,library,{},ok,ok,True
+script-ch10_3.rpy,201,fade,library,{},ok,ok,True
+script-ch10_3.rpy,232,fade,osman_cabinet,{},ok,ok,True
+script-ch10_3.rpy,292,fade,osman_cabinet,{},ok,ok,True
+script-ch10_3.rpy,321,fade,osman_cabinet,{},ok,ok,True
+script-ch10_3.rpy,355,fade,osman_cabinet,{},ok,ok,True
+script-ch10_3.rpy,400,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,413,fade,kitchen,{},ok,ok,True
+script-ch10_3.rpy,477,fade,kitchen,{},ok,ok,True
+script-ch10_3.rpy,517,fade,kitchen,{},ok,ok,True
+script-ch10_3.rpy,542,fade,kitchen,{},ok,ok,True
+script-ch10_3.rpy,579,fade,kitchen,{},ok,ok,True
+script-ch10_3.rpy,646,fade,hallway,{},ok,ok,True
+script-ch10_3.rpy,688,fade,hallway,{},ok,ok,True
+script-ch10_3.rpy,713,fade,hallway,{},ok,ok,True
+script-ch10_3.rpy,755,fade,hallway,{},ok,ok,True
+script-ch10_3.rpy,779,fade,hallway,{},ok,ok,True
+script-ch10_3.rpy,819,fade,hallway_down_night,{},ok,ok,True
+script-ch10_3.rpy,828,fade,ha_writing_2,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,839,fade,ha_writing,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,852,fade,ha_writing_2,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,924,fade,ha_writing_2,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,945,fade,ha_writing,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,953,fade,ha_writing_2,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,963,fade,ha_writing,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,975,fade,ha_writing_2,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,988,fade,ha_writing,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,997,fade,ha_writing,{'type': 'cg'},ok,ok,True
+script-ch10_3.rpy,1043,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch11_1.rpy,31,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch11_1.rpy,65,fade,louise_room,{},ok,ok,True
+script-ch11_1.rpy,263,dissolve,black,{'hide': True},ok,ok,True
+script-ch11_2.rpy,29,fade,kitchen,{},ok,ok,True
+script-ch11_2.rpy,40,fade,classroom,{},ok,ok,True
+script-ch11_2.rpy,49,fade,yard,{},ok,ok,True
+script-ch11_2.rpy,58,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch11_2.rpy,65,fade,forest,{},ok,ok,True
+script-ch11_2.rpy,125,dissolve,ha_hug_s_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch11_2.rpy,168,dissolve,ha_hug_s_3,{'type': 'cg'},ok,ok,True
+script-ch11_2.rpy,178,dissolve,ha_hug_s,{'type': 'cg'},ok,ok,True
+script-ch11_2.rpy,205,dissolve,ha_hug_s_3,{'type': 'cg'},ok,ok,True
+script-ch11_2.rpy,223,dissolve,ha_hug_s,{'type': 'cg'},ok,ok,True
+script-ch11_2.rpy,236,fade,yard,{},ok,ok,True
+script-ch11_2.rpy,376,fade,classroom,{},ok,ok,True
+script-ch11_2.rpy,415,fade,yard,{},ok,ok,True
+script-ch11_2.rpy,445,fade,yard,{},ok,ok,True
+script-ch11_2.rpy,470,fade,yard,{},ok,ok,True
+script-ch11_2.rpy,515,fade,yard,{},ok,ok,True
+script-ch11_2.rpy,547,fade,yard,{},ok,ok,True
+script-ch11_3.rpy,13,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,124,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,178,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,222,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,265,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,298,fade,theatre_inside,{},ok,ok,True
+script-ch11_3.rpy,426,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch11_3.rpy,432,fade,cafe_entrance,{},ok,ok,True
+script-ch11_3.rpy,451,dissolve,black,{'hide': True},ok,ok,True
+script-ch11_3.rpy,475,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch11_3.rpy,501,fade,cafe_entrance,{},ok,ok,True
+script-ch11_3.rpy,598,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch11_3.rpy,613,fade,hallway_down,{},ok,ok,True
+script-ch11_3.rpy,653,fade,hallway_down,{},ok,ok,True
+script-ch11_3.rpy,719,fade,hallway_down,{},ok,ok,True
+script-ch11_3.rpy,757,fade,hallway_down,{},ok,ok,True
+script-ch11_3.rpy,799,fade,hallway_down,{},ok,ok,True
+script-ch11_3.rpy,806,dissolve,si_earth,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch11_3.rpy,843,fade,hallway_down,{},ok,ok,True
+script-ch11_3.rpy,880,fade,yard,{},ok,ok,True
+script-ch11_3.rpy,928,fade,yard,{},ok,ok,True
+script-ch11_3.rpy,947,fade,yard,{},ok,ok,True
+script-ch11_3.rpy,966,fade,yard,{},ok,ok,True
+script-ch11_3.rpy,988,fade,yard,{},ok,ok,True
+script-ch11_3.rpy,1000,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,1073,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,1113,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,1154,fade,louise_room,{},ok,ok,True
+script-ch11_3.rpy,1183,fade,louise_room,{},ok,ok,True
+script-ch11_4.rpy,13,fade,town_square_evening,{},ok,ok,True
+script-ch11_4.rpy,189,fade,town_square_evening,{},ok,ok,True
+script-ch11_4.rpy,215,fade,town_square_evening,{},ok,ok,True
+script-ch11_4.rpy,250,fade,town_square_evening,{},ok,ok,True
+script-ch11_4.rpy,286,fade,town_square_evening,{},ok,ok,True
+script-ch11_4.rpy,402,fade,room_bed_night,{},ok,ok,True
+script-ch11_4.rpy,484,fade,room_bed_night,{},ok,ok,True
+script-ch11_4.rpy,519,fade,room_bed_night,{},ok,ok,True
+script-ch11_4.rpy,553,fade,room_bed_night,{},ok,ok,True
+script-ch11_4.rpy,589,fade,room_bed_night,{},ok,ok,True
+script-ch11_5.rpy,18,fade,black,{},ok,ok,True
+script-ch11_5.rpy,24,fade,black,{},ok,ok,True
+script-ch11_5.rpy,31,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch11_5.rpy,38,fade,town_night,{},ok,ok,True
+script-ch11_5.rpy,41,fade,room_bed_night,{},ok,ok,True
+script-ch11_5.rpy,47,fade,town_night,{},ok,ok,True
+script-ch11_5.rpy,52,fade,room_bed_night,{},ok,ok,True
+script-ch11_5.rpy,61,fade,town_night,{},ok,ok,True
+script-ch11_5.rpy,129,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch11_5.rpy,140,fade,town_night,{},ok,ok,True
+script-ch12_1.rpy,16,fade,room_bed,{},ok,ok,True
+script-ch12_1.rpy,127,fade,room_bed,{},ok,ok,True
+script-ch12_1.rpy,168,fade,room_bed,{},ok,ok,True
+script-ch12_1.rpy,213,fade,room_bed,{},ok,ok,True
+script-ch12_1.rpy,254,fade,room_bed,{},ok,ok,True
+script-ch12_1.rpy,267,fade,town,{},ok,ok,True
+script-ch12_1.rpy,282,fade,town_square,{},ok,ok,True
+script-ch12_1.rpy,328,fade,royal_hallway,{},ok,ok,True
+script-ch12_1.rpy,470,fade,royal_reception_room,{},ok,ok,True
+script-ch12_1.rpy,544,fade,royal_reception_room,{},ok,ok,True
+script-ch12_1.rpy,669,dissolve,s_h_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch12_1.rpy,730,fade,theatre_entrance,{},ok,ok,True
+script-ch12_1.rpy,775,fade,theatre_entrance,{},ok,ok,True
+script-ch12_1.rpy,782,dissolve,ha_kiss,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch12_1.rpy,815,fade,theatre_entrance,{},ok,ok,True
+script-ch12_1.rpy,854,fade,theatre_entrance,{},ok,ok,True
+script-ch12_1.rpy,883,fade,theatre_entrance,{},ok,ok,True
+script-ch12_1.rpy,930,fade,theatre_entrance,{},ok,ok,True
+script-ch12_1.rpy,958,fade,theatre_entrance,{},ok,ok,True
+script-ch12_1.rpy,981,fade,theatre_entrance,{},ok,ok,True
+script-ch12_2.rpy,14,fade,theatre_entrance,{},ok,ok,True
+script-ch12_2.rpy,106,fade,theatre_entrance,{},ok,ok,True
+script-ch12_2.rpy,124,fade,white,{},ok,ok,True
+script-ch12_2.rpy,138,fade,theatre_entrance,{},ok,ok,True
+script-ch12_2.rpy,336,fade,theatre_entrance,{},ok,ok,True
+script-ch12_2.rpy,414,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch12_2.rpy,420,fade,cafe_entrance,{},ok,ok,True
+script-ch12_2.rpy,567,fade,cafe_entrance,{},ok,ok,True
+script-ch12_2.rpy,590,fade,cafe_entrance,{},ok,ok,True
+script-ch12_2.rpy,624,fade,cafe_entrance,{},ok,ok,True
+script-ch12_2.rpy,647,fade,cafe_entrance,{},ok,ok,True
+script-ch12_2.rpy,678,fade,cafe_entrance,{},ok,ok,True
+script-ch12_2.rpy,830,fade,royal_hallway,{},ok,ok,True
+script-ch12_2.rpy,862,fade,tower,{},ok,ok,True
+script-ch12_2.rpy,920,dissolve,cat_ak,{'type': 'cg'},ok,ok,True
+script-ch12_2.rpy,948,dissolve,cat_ak,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,12,dissolve,cat_ak,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,41,dissolve,cat_ak,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,62,dissolve,cat_ak,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,86,fade,tower,{},ok,ok,True
+script-ch12_3.rpy,200,fade,tower,{},ok,ok,True
+script-ch12_3.rpy,282,dissolve,l_cast,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch12_3.rpy,302,flash,l_cast_2,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,328,fade,tower,{},ok,ok,True
+script-ch12_3.rpy,354,dissolve,black,{},ok,ok,True
+script-ch12_3.rpy,365,fade,white,{},ok,ok,True
+script-ch12_3.rpy,368,fade,overlay,{},ok,ok,True
+script-ch12_3.rpy,371,fade,overlay,{},ok,ok,True
+script-ch12_3.rpy,374,fade,overlay,{},ok,ok,True
+script-ch12_3.rpy,377,fade,white,{},ok,ok,True
+script-ch12_3.rpy,380,fade,town_square,{},ok,ok,True
+script-ch12_3.rpy,494,dissolve,s_ha_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch12_3.rpy,531,dissolve,s_ha_lie_3,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,541,dissolve,s_ha_lie_2,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,562,dissolve,s_ha_lie_3,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,568,dissolve,s_ha_lie,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,578,dissolve,s_ha_lie_2,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,596,dissolve,s_ha_lie,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,602,dissolve,s_ha_lie_3,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,647,dissolve,s_ha_lie_3,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,657,dissolve,s_ha_lie_2,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,670,fade,town_square,{},ok,ok,True
+script-ch12_3.rpy,724,dissolve,s_ha_lie_3,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,737,fade,town_square,{},ok,ok,True
+script-ch12_3.rpy,790,dissolve,s_ha_lie_3,{'type': 'cg'},ok,ok,True
+script-ch12_3.rpy,799,fade,town_square,{},ok,ok,True
+script-ch12_3.rpy,844,fade,town_square,{},ok,ok,True
+script-ch12_4.rpy,11,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch12_4.rpy,33,fade,royal_reception_room,{},ok,ok,True
+script-ch12_4.rpy,188,fade,royal_reception_room,{},ok,ok,True
+script-ch12_4.rpy,231,fade,royal_reception_room,{},ok,ok,True
+script-ch12_4.rpy,264,fade,royal_reception_room,{},ok,ok,True
+script-ch12_4.rpy,281,fade,royal_reception_room,{},ok,ok,True
+script-ch12_4.rpy,312,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch12_4.rpy,317,fade,royal_hallway,{},ok,ok,True
+script-ch13_1.rpy,13,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch13_1.rpy,33,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,111,dissolve,l_k_fight_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch13_1.rpy,127,dissolve,l_k_fight_4,{'type': 'cg'},ok,ok,True
+script-ch13_1.rpy,137,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,320,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,353,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,388,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,423,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,516,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,542,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,551,dissolve,k_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch13_1.rpy,579,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,588,dissolve,k_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch13_1.rpy,612,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,621,dissolve,k_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch13_1.rpy,648,fade,room_bed,{},ok,ok,True
+script-ch13_1.rpy,650,dissolve,k_lie,{'type': 'cg'},ok,ok,True
+script-ch13_1.rpy,721,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch13_1.rpy,737,fade,room_bed_night,{},ok,ok,True
+script-ch13_1.rpy,806,fade,room_bed_night,{},ok,ok,True
+script-ch13_1.rpy,845,fade,room_bed_night,{},ok,ok,True
+script-ch13_1.rpy,883,fade,room_bed_night,{},ok,ok,True
+script-ch13_1.rpy,918,fade,room_bed_night,{},ok,ok,True
+script-ch13_2.rpy,10,fade,royal_hallway_night,{},ok,ok,True
+script-ch13_2.rpy,134,fade,town_square_night,{},ok,ok,True
+script-ch13_2.rpy,188,fade,town_square_night,{},ok,ok,True
+script-ch13_2.rpy,238,fade,town_square_night,{},ok,ok,True
+script-ch13_2.rpy,306,fade,town_square_night,{},ok,ok,True
+script-ch13_2.rpy,377,fade,town_square_night,{},ok,ok,True
+script-ch13_2.rpy,401,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_2.rpy,503,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_2.rpy,539,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_2.rpy,569,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_2.rpy,599,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_2.rpy,616,fade,town_night,{},ok,ok,True
+script-ch13_2.rpy,686,fade,town_night,{},ok,ok,True
+script-ch13_2.rpy,734,fade,town_night,{},ok,ok,True
+script-ch13_2.rpy,774,fade,town_night,{},ok,ok,True
+script-ch13_2.rpy,835,fade,town_night,{},ok,ok,True
+script-ch13_3.rpy,10,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,14,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,18,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,23,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,27,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,31,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,36,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,40,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,44,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,49,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,53,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,57,fade,room_bed_night,{},ok,ok,True
+script-ch13_3.rpy,64,fade,town_square_night,{},ok,ok,True
+script-ch13_3.rpy,104,fade,town_square_night,{},ok,ok,True
+script-ch13_3.rpy,143,fade,town_square_night,{},ok,ok,True
+script-ch13_3.rpy,173,fade,town_square_night,{},ok,ok,True
+script-ch13_3.rpy,231,fade,town_square_night,{},ok,ok,True
+script-ch13_3.rpy,323,fade,theatre_entrance_night,{},ok,ok,True
+script-ch13_3.rpy,421,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch13_3.rpy,427,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_3.rpy,463,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_3.rpy,485,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_3.rpy,515,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_3.rpy,547,fade,cafe_entrance_night,{},ok,ok,True
+script-ch13_3.rpy,613,fade,black,{},ok,ok,True
+script-ch13_3.rpy,619,fade,black,{},ok,ok,True
+script-ch13_4.rpy,10,fade,town_square,{},ok,ok,True
+script-ch13_4.rpy,125,fade,town_square,{},ok,ok,True
+script-ch13_4.rpy,253,dissolve,k_magic,{'type': 'cg'},ok,ok,True
+script-ch13_4.rpy,301,dissolve,k_magic,{'type': 'cg'},ok,ok,True
+script-ch13_4.rpy,308,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch13_4.rpy,323,fade,town_square,{},ok,ok,True
+script-ch13_4.rpy,377,dissolve,k_magic,{'type': 'cg'},ok,ok,True
+script-ch13_4.rpy,390,fade,town_square,{},ok,ok,True
+script-ch13_4.rpy,456,dissolve,k_magic,{'type': 'cg'},ok,ok,True
+script-ch13_4.rpy,466,fade,town_square,{},ok,ok,True
+script-ch13_4.rpy,518,fade,town_square,{},ok,ok,True
+script-ch14_1.rpy,16,fade,room_bed,{},ok,ok,True
+script-ch14_1.rpy,78,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,86,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,92,fade,room_bed_night,{},ok,ok,True
+script-ch14_1.rpy,160,fade,room_bed_night,{},ok,ok,True
+script-ch14_1.rpy,183,fade,room_bed_night,{},ok,ok,True
+script-ch14_1.rpy,219,fade,room_bed_night,{},ok,ok,True
+script-ch14_1.rpy,248,fade,room_bed_night,{},ok,ok,True
+script-ch14_1.rpy,268,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,360,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,384,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,413,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,443,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,517,fade,town_night,{},ok,ok,True
+script-ch14_1.rpy,597,dissolve,k_hug_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch14_1.rpy,645,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,649,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,653,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,660,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,664,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,668,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,675,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,679,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,683,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,690,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,694,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,698,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,705,fade,town_square_night,{},ok,ok,True
+script-ch14_1.rpy,749,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,754,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_1.rpy,883,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_1.rpy,905,dissolve,s_k_fight,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,961,dissolve,s_k_fight,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,983,dissolve,s_k_fight,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,1017,dissolve,s_k_fight,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,1046,dissolve,s_k_fight,{'type': 'cg'},ok,ok,True
+script-ch14_1.rpy,1053,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_1.rpy,1084,fade,white,{},ok,ok,True
+script-ch14_1.rpy,1099,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_2.rpy,10,fade,royal_hallway_night,{},ok,ok,True
+script-ch14_2.rpy,63,fade,town_night,{},ok,ok,True
+script-ch14_2.rpy,130,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_2.rpy,187,fade,town_square_night,{},ok,ok,True
+script-ch14_3.rpy,15,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_3.rpy,29,fade,room_bed_night,{},ok,ok,True
+script-ch14_3.rpy,184,fade,room_bed_night,{},ok,ok,True
+script-ch14_3.rpy,195,fade,room_bed_night,{},ok,ok,True
+script-ch14_3.rpy,206,fade,room_bed_night,{},ok,ok,True
+script-ch14_3.rpy,217,fade,room_bed_night,{},ok,ok,True
+script-ch14_3.rpy,228,fade,town_night,{},ok,ok,True
+script-ch14_3.rpy,273,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,277,dissolve,k_wounded,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch14_3.rpy,323,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,405,dissolve,k_cute,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch14_3.rpy,425,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,457,dissolve,k_cute,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch14_3.rpy,465,dissolve,k_cute_2,{'type': 'cg'},ok,ok,True
+script-ch14_3.rpy,487,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,540,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,572,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,624,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,635,dissolve,k_cute,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch14_3.rpy,651,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,674,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_3.rpy,739,dissolve,k_cute_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch14_4.rpy,10,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,21,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,114,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,185,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,229,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,283,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,392,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,464,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,491,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,504,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,535,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,548,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,588,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,599,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,606,fade,room_bed_night,{},ok,ok,True
+script-ch14_4.rpy,672,dissolve,k_knee,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch14_4.rpy,706,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,726,fade,black,{},ok,ok,True
+script-ch14_4.rpy,732,fade,black,{},ok,ok,True
+script-ch14_4.rpy,745,fade,royal_hallway_night,{},ok,ok,True
+script-ch14_4.rpy,817,fade,town_night,{},ok,ok,True
+script-ch14_4.rpy,888,fade,cafe_entrance_night,{},ok,ok,True
+script-ch14_4.rpy,989,fade,town_square_night,{},ok,ok,True
+script-ch14_4.rpy,1028,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1039,dissolve,k_cute,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1069,dissolve,k_cute_2,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1111,dissolve,k_cute_2,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1117,dissolve,k_cute,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1138,dissolve,k_cute_2,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1148,dissolve,k_cute,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1173,dissolve,k_cute_2,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1195,dissolve,k_cute,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1223,dissolve,k_cute,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1258,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch14_4.rpy,1264,fade,room_bed_night,{},ok,ok,True
+script-ch15_1.rpy,16,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch15_1.rpy,45,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,87,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,138,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,179,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,228,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,279,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch15_1.rpy,312,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,361,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,502,dissolve,town_square_ruined,{'hide': True},ok,ok,True
+script-ch15_1.rpy,623,fade,town_square_ruined,{},ok,ok,True
+script-ch15_1.rpy,652,fade,town_square_ruined,{},ok,ok,True
+script-ch15_1.rpy,681,fade,town_square_ruined,{},ok,ok,True
+script-ch15_1.rpy,716,fade,town_square_ruined,{},ok,ok,True
+script-ch15_1.rpy,803,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,839,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,886,fade,room_bed,{},ok,ok,True
+script-ch15_1.rpy,944,fade,room_bed,{},ok,ok,True
+script-ch15_2.rpy,14,fade,room_bed,{},ok,ok,True
+script-ch15_2.rpy,105,fade,royal_hallway,{},ok,ok,True
+script-ch15_2.rpy,237,dissolve,h_palace,{'type': 'cg'},ok,ok,True
+script-ch15_2.rpy,292,dissolve,s_h_lie,{'type': 'cg'},ok,ok,True
+script-ch15_2.rpy,309,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,374,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,415,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,499,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,539,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,579,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,630,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,727,dissolve,h_l_audience,{'type': 'cg'},ok,ok,True
+script-ch15_2.rpy,758,dissolve,h_l_audience_2,{'type': 'cg'},ok,ok,True
+script-ch15_2.rpy,790,fade,royal_reception_room,{},ok,ok,True
+script-ch15_2.rpy,874,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,23,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,67,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,103,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,140,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,146,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,263,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,280,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,335,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,400,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,428,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,449,flash,k_cute_3,{'type': 'cg'},ok,ok,True
+script-ch15_3.rpy,490,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,510,fade,room_bed,{},ok,ok,True
+script-ch15_3.rpy,584,fade,room_bed,{},ok,ok,True
+script-ch15_4.rpy,10,fade,royal_hallway,{},ok,ok,True
+script-ch15_4.rpy,72,fade,royal_hallway,{},ok,ok,True
+script-ch15_4.rpy,137,flash,cat_ak,{'type': 'cg'},ok,ok,True
+script-ch15_4.rpy,219,fade,tower,{},ok,ok,True
+script-ch15_4.rpy,239,fade,tower,{},ok,ok,True
+script-ch15_4.rpy,265,dissolve,l_cast,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch15_4.rpy,281,flash,l_cast_2,{'type': 'cg'},ok,ok,True
+script-ch15_4.rpy,321,fade,tower,{},ok,ok,True
+script-ch15_4.rpy,357,fade,tower,{},ok,ok,True
+script-ch15_4.rpy,392,fade,tower,{},ok,ok,True
+script-ch15_4.rpy,420,fade,tower,{},ok,ok,True
+script-ch15_4.rpy,444,fade,tower,{},ok,ok,True
+script-ch15_4.rpy,537,dissolve,black,{},ok,ok,True
+script-ch16_1.rpy,16,fade,yard,{},ok,ok,True
+script-ch16_1.rpy,126,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch16_1.rpy,134,fade,hallway_night,{},ok,ok,True
+script-ch16_1.rpy,149,fade,louise_room_night,{},ok,ok,True
+script-ch16_1.rpy,167,dissolve,s_k_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch16_1.rpy,204,dissolve,s_k_lie_2,{'type': 'cg'},ok,ok,True
+script-ch16_1.rpy,226,dissolve,s_k_lie,{'type': 'cg'},ok,ok,True
+script-ch16_1.rpy,243,fade,louise_room_night,{},ok,ok,True
+script-ch16_1.rpy,333,fade,louise_room_night,{},ok,ok,True
+script-ch16_1.rpy,374,fade,louise_room_night,{},ok,ok,True
+script-ch16_1.rpy,421,fade,louise_room_night,{},ok,ok,True
+script-ch16_1.rpy,498,dissolve,sky_evening,{'type': 'cg'},ok,ok,True
+script-ch16_1.rpy,507,fade,town_square_evening,{},ok,ok,True
+script-ch16_1.rpy,685,dissolve,s_k_fireworks,{'type': 'cg'},ok,ok,True
+script-ch16_1.rpy,733,fade,town_square_night,{},ok,ok,True
+script-ch16_1.rpy,772,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch16_1.rpy,778,fade,town_square_night,{},ok,ok,True
+script-ch16_1.rpy,833,fade,town_square_night,{},ok,ok,True
+script-ch16_1.rpy,859,fade,town_square_night,{},ok,ok,True
+script-ch16_1.rpy,880,fade,town_square_night,{},ok,ok,True
+script-ch16_1.rpy,915,fade,town_square_night,{},ok,ok,True
+script-ch16_1.rpy,926,dissolve,k_hug_3,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,13,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,33,fade,classroom,{},ok,ok,True
+script-ch17_1.rpy,82,fade,classroom,{},ok,ok,True
+script-ch17_1.rpy,118,fade,classroom,{},ok,ok,True
+script-ch17_1.rpy,149,fade,classroom,{},ok,ok,True
+script-ch17_1.rpy,184,fade,classroom,{},ok,ok,True
+script-ch17_1.rpy,290,fade,hallway_down,{},ok,ok,True
+script-ch17_1.rpy,331,fade,yard,{},ok,ok,True
+script-ch17_1.rpy,335,fade,library_table,{},ok,ok,True
+script-ch17_1.rpy,462,fade,osman_cabinet,{},ok,ok,True
+script-ch17_1.rpy,500,fade,royal_reception_room,{},ok,ok,True
+script-ch17_1.rpy,602,dissolve,h_palace,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch17_1.rpy,678,dissolve,s_h_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch17_1.rpy,726,dissolve,s_h_lie,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,733,fade,royal_reception_room,{},ok,ok,True
+script-ch17_1.rpy,777,dissolve,s_h_lie,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,784,fade,royal_reception_room,{},ok,ok,True
+script-ch17_1.rpy,816,dissolve,s_h_lie,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,823,fade,royal_reception_room,{},ok,ok,True
+script-ch17_1.rpy,861,fade,royal_reception_room,{},ok,ok,True
+script-ch17_1.rpy,937,dissolve,h_palace,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,1021,dissolve,h_palace,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,1030,fade,royal_reception_room,{},ok,ok,True
+script-ch17_1.rpy,1052,dissolve,h_palace,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,1061,fade,royal_reception_room,{},ok,ok,True
+script-ch17_1.rpy,1088,dissolve,h_palace,{'type': 'cg'},ok,ok,True
+script-ch17_1.rpy,1097,fade,royal_reception_room,{},ok,ok,True
+script-ch17_2.rpy,13,fade,royal_reception_room,{},ok,ok,True
+script-ch17_2.rpy,39,dissolve,h_l_audience_2,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,120,dissolve,h_l_audience_2,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,127,fade,royal_reception_room,{},ok,ok,True
+script-ch17_2.rpy,156,dissolve,h_l_audience_2,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,163,fade,royal_reception_room,{},ok,ok,True
+script-ch17_2.rpy,198,dissolve,h_l_audience_2,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,205,fade,royal_reception_room,{},ok,ok,True
+script-ch17_2.rpy,236,fade,royal_reception_room,{},ok,ok,True
+script-ch17_2.rpy,294,flash,ready_to_blow,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,321,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,344,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,370,fade,royal_room_night,{},ok,ok,True
+script-ch17_2.rpy,435,fade,royal_room_night,{},ok,ok,True
+script-ch17_2.rpy,475,fade,royal_room_night,{},ok,ok,True
+script-ch17_2.rpy,509,fade,royal_room_night,{},ok,ok,True
+script-ch17_2.rpy,542,fade,royal_room_night,{},ok,ok,True
+script-ch17_2.rpy,627,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,663,fade,black,{},ok,ok,True
+script-ch17_2.rpy,669,fade,black,{},ok,ok,True
+script-ch17_2.rpy,675,fade,royal_room_night,{},ok,ok,True
+script-ch17_2.rpy,794,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,834,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,876,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,921,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,977,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch17_2.rpy,984,fade,royal_room_night,{},ok,ok,True
+script-ch18_1.rpy,13,fade,forest,{},ok,ok,True
+script-ch18_1.rpy,56,dissolve,l_s_forest,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch18_1.rpy,70,dissolve,l_s_forest_s_speak,{'type': 'cg'},ok,ok,True
+script-ch18_1.rpy,88,dissolve,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch18_1.rpy,124,dissolve,l_s_forest_l_speak,{'type': 'cg'},ok,ok,True
+script-ch18_1.rpy,138,dissolve,l_s_forest_l_s_speak,{'type': 'cg'},ok,ok,True
+script-ch18_1.rpy,155,dissolve,l_s_forest,{'type': 'cg'},ok,ok,True
+script-ch18_1.rpy,161,dissolve,l_s_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch18_1.rpy,171,fade,white,{},ok,ok,True
+script-ch18_1.rpy,175,fade,forest,{},ok,ok,True
+script-ch18_1.rpy,230,fade,forest,{},ok,ok,True
+script-ch18_1.rpy,259,fade,forest,{},ok,ok,True
+script-ch18_1.rpy,284,fade,forest,{},ok,ok,True
+script-ch18_1.rpy,313,fade,forest,{},ok,ok,True
+script-ch18_1.rpy,343,flash,l_s_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch18_1.rpy,362,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,365,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,368,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,371,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,374,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,377,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,463,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,729,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,770,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,808,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,839,fade,yard_ruined,{},ok,ok,True
+script-ch18_1.rpy,942,fade,yard_ruined,{},ok,ok,True
+script-ch18_2.rpy,10,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch18_2.rpy,22,fade,hallway_down,{},ok,ok,True
+script-ch18_2.rpy,99,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch18_2.rpy,108,fade,classroom,{},ok,ok,True
+script-ch18_2.rpy,143,fade,osman_cabinet,{},ok,ok,True
+script-ch18_2.rpy,186,fade,classroom,{},ok,ok,True
+script-ch18_2.rpy,219,flash,l_cast_3,{'type': 'cg'},ok,ok,True
+script-ch18_2.rpy,254,fade,osman_cabinet,{},ok,ok,True
+script-ch18_2.rpy,265,fade,classroom,{},ok,ok,True
+script-ch18_2.rpy,297,fade,osman_cabinet,{},ok,ok,True
+script-ch18_2.rpy,400,fade,classroom,{},ok,ok,True
+script-ch18_2.rpy,425,fade,osman_cabinet,{},ok,ok,True
+script-ch18_2.rpy,443,fade,classroom,{},ok,ok,True
+script-ch18_2.rpy,478,fade,osman_cabinet,{},ok,ok,True
+script-ch18_2.rpy,548,fade,classroom,{},ok,ok,True
+script-ch18_2.rpy,565,fade,osman_cabinet,{},ok,ok,True
+script-ch18_2.rpy,607,fade,louise_room,{},ok,ok,True
+script-ch18_2.rpy,890,fade,louise_room,{},ok,ok,True
+script-ch18_2.rpy,950,fade,louise_room,{},ok,ok,True
+script-ch18_2.rpy,1003,fade,louise_room,{},ok,ok,True
+script-ch18_2.rpy,1061,fade,louise_room,{},ok,ok,True
+script-ch18_2.rpy,1182,fade,hallway_down,{},ok,ok,True
+script-ch18_3.rpy,14,fade,hallway_down,{},ok,ok,True
+script-ch18_3.rpy,41,fade,hallway_down,{},ok,ok,True
+script-ch18_3.rpy,73,fade,hallway_down,{},ok,ok,True
+script-ch18_3.rpy,106,fade,hallway_down,{},ok,ok,True
+script-ch18_3.rpy,181,dissolve,zero,{'type': 'cg'},ok,ok,True
+script-ch18_3.rpy,220,dissolve,zero,{'type': 'cg'},ok,ok,True
+script-ch18_3.rpy,237,dissolve,zero,{'type': 'cg'},ok,ok,True
+script-ch18_3.rpy,259,dissolve,zero,{'type': 'cg'},ok,ok,True
+script-ch18_3.rpy,277,dissolve,zero,{'type': 'cg'},ok,ok,True
+script-ch18_3.rpy,295,fade,yard_ruined,{},ok,ok,True
+script-ch18_3.rpy,328,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,14,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,43,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,73,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,103,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,227,flash,l_hug_s,{'type': 'cg'},ok,ok,True
+script-ch18_4.rpy,325,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,459,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,491,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,530,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,562,fade,yard_ruined,{},ok,ok,True
+script-ch18_4.rpy,593,fade,dungeon,{},ok,ok,True
+script-ch18_4.rpy,650,fade,library_table_evening,{},ok,ok,True
+script-ch18_4.rpy,697,flash,mouse,{'type': 'cg'},ok,ok,True
+script-ch18_4.rpy,746,dissolve,mouse_2,{'type': 'cg'},ok,ok,True
+script-ch18_4.rpy,756,dissolve,mouse,{'type': 'cg'},ok,ok,True
+script-ch18_4.rpy,772,fade,library_table_evening,{},ok,ok,True
+script-ch18_4.rpy,937,fade,library_table_evening,{},ok,ok,True
+script-ch18_4.rpy,968,fade,library_table_evening,{},ok,ok,True
+script-ch18_4.rpy,986,fade,library_table_evening,{},ok,ok,True
+script-ch18_4.rpy,1016,fade,library_table_evening,{},ok,ok,True
+script-ch18_4.rpy,1211,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch18_4.rpy,1247,fade,black,{},ok,ok,True
+script-ch18_4.rpy,1253,fade,black,{},ok,ok,True
+script-ch18_4.rpy,1273,fade,forest_night,{},ok,ok,True
+script-ch18_4.rpy,1370,fade,forest_night,{},ok,ok,True
+script-ch18_4.rpy,1396,fade,forest_night,{},ok,ok,True
+script-ch18_4.rpy,1417,fade,forest_night,{},ok,ok,True
+script-ch18_4.rpy,1440,fade,forest_night,{},ok,ok,True
+script-ch19_1.rpy,13,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch19_1.rpy,23,fade,library_table,{},ok,ok,True
+script-ch19_1.rpy,180,fade,library_table,{},ok,ok,True
+script-ch19_1.rpy,207,fade,library_table,{},ok,ok,True
+script-ch19_1.rpy,233,fade,library_table,{},ok,ok,True
+script-ch19_1.rpy,262,fade,library_table,{},ok,ok,True
+script-ch19_1.rpy,359,fade,dungeon,{},ok,ok,True
+script-ch19_1.rpy,407,fade,dungeon,{},ok,ok,True
+script-ch19_1.rpy,447,fade,dungeon,{},ok,ok,True
+script-ch19_1.rpy,476,fade,dungeon,{},ok,ok,True
+script-ch19_1.rpy,508,fade,dungeon,{},ok,ok,True
+script-ch19_1.rpy,663,fade,dungeon,{},ok,ok,True
+script-ch19_1.rpy,745,fade,dungeon,{},ok,ok,True
+script-ch19_2.rpy,10,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,107,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,167,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,196,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,233,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,277,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,351,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,361,flash,l_kiss,{'type': 'cg'},ok,ok,True
+script-ch19_2.rpy,412,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,499,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,581,fade,black,{},ok,ok,True
+script-ch19_2.rpy,589,fade,dining_hall,{},ok,ok,True
+script-ch19_2.rpy,613,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,650,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,713,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,781,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,831,fade,town2,{},ok,ok,True
+script-ch19_2.rpy,853,flash,l_cast,{'type': 'cg'},ok,ok,True
+script-ch19_2.rpy,873,flash,l_cast_2,{'type': 'cg'},ok,ok,True
+script-ch19_2.rpy,887,fade,hallway_down,{},ok,ok,True
+script-ch19_2.rpy,904,dissolve,l_cast_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch19_2.rpy,934,fade,osman_cabinet,{},ok,ok,True
+script-ch19_3.rpy,14,fade,osman_cabinet,{},ok,ok,True
+script-ch19_3.rpy,218,fade,osman_cabinet,{},ok,ok,True
+script-ch19_3.rpy,533,fade,osman_cabinet,{},ok,ok,True
+script-ch19_3.rpy,660,fade,osman_cabinet,{},ok,ok,True
+script-ch19_3.rpy,722,fade,osman_cabinet,{},ok,ok,True
+script-ch19_3.rpy,821,flash,sky,{'type': 'cg'},ok,ok,True
+script-ch19_3.rpy,866,dissolve,black,{},ok,ok,True
+script-ch2_1.rpy,11,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch2_1.rpy,17,fade,louise_room,{},ok,ok,True
+script-ch2_1.rpy,224,dissolve,ha_sick_5,{'type': 'cg'},ok,ok,True
+script-ch2_1.rpy,244,fade,louise_room,"{'sprites': ['m 3 sad', 's 5 sad']}",ok,ok,True
+script-ch2_1.rpy,300,dissolve,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_1.rpy,305,fade,louise_room,{'sprites': ['m 3 sad']},ok,ok,True
+script-ch2_1.rpy,337,fade,classroom,"{'sprites': ['l 1 angry', 's 3 angry']}",ok,ok,True
+script-ch2_2.rpy,7,fade,classroom,{'sprites': ['c 1']},ok,ok,True
+script-ch2_2.rpy,144,fade,black,{},ok,ok,True
+script-ch2_2.rpy,153,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch2_2.rpy,184,dissolve,ha_sick_5,{'type': 'cg'},ok,ok,True
+script-ch2_2.rpy,192,dissolve,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_2.rpy,198,dissolve,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_2.rpy,224,dissolve,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_2.rpy,236,dissolve,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_2.rpy,256,fade,louise_room,{'sprites': ['si 1 angry']},ok,ok,True
+script-ch2_2.rpy,406,fade,hallway,{'sprites': ['s 3 sad']},ok,ok,True
+script-ch2_2.rpy,414,fade,classroom,{},ok,ok,True
+script-ch2_3.rpy,8,fade,classroom,{'sprites': ['c 1']},ok,ok,True
+script-ch2_3.rpy,43,fade,l_k_fight,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,50,dissolve,l_k_fight_2,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,59,dissolve,l_k_fight,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,69,dissolve,l_k_fight_2,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,85,dissolve,l_k_fight_2,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,101,dissolve,l_k_fight,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,117,dissolve,l_k_fight_2,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,126,dissolve,l_k_fight_2,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,133,dissolve,l_k_fight_3,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,146,dissolve,l_k_fight,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,156,dissolve,l_k_fight_2,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,160,dissolve,l_k_fight_4,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,169,fade,classroom,"{'sprites': ['c 1 sad', 's 1 angry']}",ok,ok,True
+script-ch2_3.rpy,188,fade,l_k_fight_4,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,207,dissolve,l_k_fight_2,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,224,fade,classroom,"{'sprites': ['c 1 sad', 's 1 angry']}",ok,ok,True
+script-ch2_3.rpy,233,fade,yard,"{'sprites': ['l 2 angry', 'k 7 happy']}",ok,ok,True
+script-ch2_3.rpy,321,fade,black,{},ok,ok,True
+script-ch2_3.rpy,328,fade,yard,"{'sprites': ['l 2 angry', 'k 7 happy']}",ok,ok,True
+script-ch2_3.rpy,392,flash,ak_appear,{'type': 'cg'},ok,ok,True
+script-ch2_3.rpy,398,fade,yard,{'sprites': ['k 1 angry']},ok,ok,True
+script-ch2_4.rpy,12,flash,ak_appear,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,14,flash,ak_sky,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,16,fade,yard,{'sprites': ['s 4 angry']},ok,ok,True
+script-ch2_4.rpy,79,fade,yard_evening,{},ok,ok,True
+script-ch2_4.rpy,86,fade,hallway_evening,"{'sprites': ['l 3 sad', 's 1 sad']}",ok,ok,True
+script-ch2_4.rpy,110,fade,hallway_down_evening,{'sprites': ['s 1']},ok,ok,True
+script-ch2_4.rpy,119,dissolve,black,{'hide': True},ok,ok,True
+script-ch2_4.rpy,151,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,153,fade,yard_night,{},ok,ok,True
+script-ch2_4.rpy,292,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,313,dissolve,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,317,fade,louise_room_night,"{'sprites': ['s 1', 'si 1 sad']}",ok,ok,True
+script-ch2_4.rpy,348,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,352,fade,louise_room_night,"{'sprites': ['l 3 angry', 's 1']}",ok,ok,True
+script-ch2_4.rpy,402,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,429,dissolve,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,436,fade,louise_room_night,{'sprites': ['l 3 angry']},ok,ok,True
+script-ch2_4.rpy,454,fade,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,458,fade,louise_room_night,"{'sprites': ['l 3 angry', 's 1 sad']}",ok,ok,True
+script-ch2_4.rpy,569,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,573,fade,louise_room_night,"{'sprites': ['l 1 sad', 's 1']}",ok,ok,True
+script-ch2_4.rpy,597,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_4.rpy,610,fade,louise_room_night,{'sprites': ['l 3 angry']},ok,ok,True
+script-ch2_4.rpy,636,fade,black,{},ok,ok,True
+script-ch2_4b.rpy,8,fade,hallway_evening,"{'sprites': ['d 1', 's 2']}",ok,ok,True
+script-ch2_4b.rpy,186,fade,kitchen_evening,{'sprites': ['s 2']},ok,ok,True
+script-ch2_4c.rpy,9,fade,yard_evening,"{'sprites': ['d 1', 's 2']}",ok,ok,True
+script-ch2_4c.rpy,171,fade,classroom_evening,{'sprites': ['s 2']},ok,ok,True
+script-ch2_4c.rpy,354,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_4c.rpy,407,dissolve,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_4c.rpy,426,dissolve,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_4c.rpy,439,dissolve,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_4c.rpy,443,dissolve,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,13,fade,louise_room_night,{'sprites': ['s 1 sad']},ok,ok,True
+script-ch2_5.rpy,22,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,25,fade,louise_room_night,"{'sprites': ['si 4 sad', 's 3 sad']}",ok,ok,True
+script-ch2_5.rpy,54,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,98,fade,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,110,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,134,fade,si_room_night,{'sprites': ['l 1 sad']},ok,ok,True
+script-ch2_5.rpy,293,fade,l_si_agreement,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,304,fade,si_room_night,"{'sprites': ['l 3 angry', 'k 1 happy']}",ok,ok,True
+script-ch2_5.rpy,352,fade,l_si_agreement,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,370,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_5.rpy,427,fade,hallway_night,{'sprites': ['s 1']},ok,ok,True
+script-ch2_5.rpy,433,dissolve,black,{'hide': True},ok,ok,True
+script-ch2_5b.rpy,9,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_5b.rpy,17,dissolve,ha_sick_2,{'type': 'cg'},ok,ok,True
+script-ch2_5b.rpy,25,dissolve,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_5b.rpy,141,fade,hallway_night,{'sprites': ['s 1']},ok,ok,True
+script-ch2_5b.rpy,158,fade,room_night,{'sprites': ['k 3']},ok,ok,True
+script-ch2_5b.rpy,325,fade,hallway_night,{'sprites': ['s 1 sad']},ok,ok,True
+script-ch2_5b.rpy,337,fade,hallway_night,{'sprites': ['s 1']},ok,ok,True
+script-ch2_5b.rpy,357,fade,room_empty_night,{'sprites': ['t 3']},ok,ok,True
+script-ch2_5b.rpy,517,fade,hallway_night,{'sprites': ['s 3 sad']},ok,ok,True
+script-ch2_5b.rpy,532,fade,hallway_down_night,"{'sprites': ['d 1', 's 3 sad']}",ok,ok,True
+script-ch2_6.rpy,12,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_6.rpy,70,fade,ha_sick_3,{'type': 'cg'},ok,ok,True
+script-ch2_6.rpy,79,fade,louise_room_night,{'sprites': ['s 3 sad']},ok,ok,True
+script-ch2_6.rpy,158,fade,yard_night,{},ok,ok,True
+script-ch2_6.rpy,161,fade,osman_cabinet_night,{},ok,ok,True
+script-ch2_6.rpy,217,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch2_6.rpy,235,fade,black,{},ok,ok,True
+script-ch2_6.rpy,241,fade,black,{},ok,ok,True
+script-ch2_6.rpy,253,fade,black,{},ok,ok,True
+script-ch2_6.rpy,259,fade,yard,{'sprites': ['s 3']},ok,ok,True
+script-ch2_6.rpy,275,fade,forest,"{'sprites': ['l 6 happy', 's 1']}",ok,ok,True
+script-ch2_6.rpy,283,fade,l_milk,{'type': 'cg'},ok,ok,True
+script-ch2_6.rpy,323,fade,forest,"{'sprites': ['l 6 happy', 's 1 angry']}",ok,ok,True
+script-ch2_6.rpy,355,fade,forest,"{'sprites': ['l 6 happy', 's 3 happy']}",ok,ok,True
+script-ch2_6.rpy,397,fade,forest,"{'sprites': ['l 6 happy', 's 1 angry']}",ok,ok,True
+script-ch2_7.rpy,10,fade,l_milk,{'type': 'cg'},ok,ok,True
+script-ch2_7.rpy,29,fade,dining_hall,{'sprites': ['si 1']},ok,ok,True
+script-ch2_7.rpy,68,fade,dining_hall,"{'sprites': ['si 1 happy', 's 3']}",ok,ok,True
+script-ch2_7.rpy,91,fade,dining_hall,"{'sprites': ['si 1 happy', 's 3 happy']}",ok,ok,True
+script-ch2_7.rpy,109,fade,dining_hall,"{'sprites': ['si 1 happy', 's 3 sad']}",ok,ok,True
+script-ch2_7.rpy,140,fade,kitchen,"{'sprites': ['si 1 happy', 's 1']}",ok,ok,True
+script-ch2_7.rpy,188,fade,kitchen,{},ok,ok,True
+script-ch2_7.rpy,222,fade,hallway,"{'sprites': ['t 1', 's 3 happy']}",ok,ok,True
+script-ch2_7.rpy,268,fade,town,"{'sprites': ['t 1', 's 1']}",ok,ok,True
+script-ch2_7.rpy,276,fade,cafe_entrance,"{'sprites': ['t 1', 's 1']}",ok,ok,True
+script-ch2_7.rpy,315,fade,cafe_entrance,"{'sprites': ['t 1 sad', 's 3']}",ok,ok,True
+script-ch2_7.rpy,345,fade,cafe_entrance,"{'sprites': ['t 1 sad', 's 3 happy']}",ok,ok,True
+script-ch2_7.rpy,359,fade,town,"{'sprites': ['t 1', 's 3']}",ok,ok,True
+script-ch2_8.rpy,12,fade,cafe_entrance,"{'sprites': ['t 1 sad', 's 1']}",ok,ok,True
+script-ch2_8.rpy,38,fade,town_evening,"{'sprites': ['t 1', 's 1']}",ok,ok,True
+script-ch2_8.rpy,72,fade,hallway,"{'sprites': ['s 1'], 'side': 'left'}",ok,ok,True
+script-ch2_8.rpy,124,fade,room,"{'sprites': ['s 3 sad', 'k 2 shy']}",ok,ok,True
+script-ch2_8.rpy,161,fade,room,"{'sprites': ['s 3 sad', 'k 2 shy']}",ok,ok,True
+script-ch2_8.rpy,176,fade,room,"{'sprites': ['s 3 sad', 'k 2 shy']}",ok,ok,True
+script-ch2_8.rpy,195,fade,room,"{'sprites': ['k 2 happy', 's 3 sad']}",ok,ok,True
+script-ch2_8.rpy,203,fade,forest,"{'sprites': ['k 2', 's 3 sad']}",ok,ok,True
+script-ch2_8.rpy,214,flash,k_swim,{'type': 'cg'},ok,ok,True
+script-ch2_8.rpy,250,fade,louise_room,"{'sprites': ['ha 1'], 'side': 'right'}",ok,ok,True
+script-ch2_8.rpy,277,fade,louise_room,"{'sprites': ['ha 1 sad', 's 3']}",ok,ok,True
+script-ch2_8.rpy,299,fade,louise_room,"{'sprites': ['s 3', 'ha 1 sad']}",ok,ok,True
+script-ch2_8.rpy,316,fade,louise_room,"{'sprites': ['s 3', 'ha 1 sad']}",ok,ok,True
+script-ch2_8.rpy,345,fade,louise_room,"{'sprites': ['ha 1 sad', 's 1 sad']}",ok,ok,True
+script-ch2_8.rpy,354,fade,s_ha_book,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,16,fade,si_room_night,{},ok,ok,True
+script-ch20.rpy,124,dissolve,ready_to_blow,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch20.rpy,208,fade,louise_room_night,{},ok,ok,True
+script-ch20.rpy,243,dissolve,l_swimsuit_sit_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch20.rpy,277,dissolve,l_swimsuit_sit,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,287,dissolve,l_swimsuit_sit_2,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,297,dissolve,l_swimsuit_sit,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,412,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,490,dissolve,sky,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,500,fade,yard,{},ok,ok,True
+script-ch20.rpy,605,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,628,fade,louise_room,{},ok,ok,True
+script-ch20.rpy,819,dissolve,l_hug,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch20.rpy,835,dissolve,l_hug_2,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,853,dissolve,l_hug,{'type': 'cg'},ok,ok,True
+script-ch20.rpy,876,flash,sky,{'type': 'cg'},ok,ok,True
+script-ch21_1.rpy,13,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch21_1.rpy,33,fade,louise_room,{},ok,ok,True
+script-ch21_1.rpy,118,dissolve,white,{'hide': True},ok,ok,True
+script-ch21_1.rpy,127,fade,dining_hall,{},ok,ok,True
+script-ch21_1.rpy,528,fade,dining_hall,{},ok,ok,True
+script-ch21_1.rpy,576,fade,dining_hall,{},ok,ok,True
+script-ch21_1.rpy,634,fade,dining_hall,{},ok,ok,True
+script-ch21_1.rpy,683,fade,dining_hall,{},ok,ok,True
+script-ch21_1.rpy,755,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch21_1.rpy,764,fade,louise_room,{},ok,ok,True
+script-ch21_1.rpy,841,fade,room_empty,{},ok,ok,True
+script-ch21_1.rpy,1006,fade,room_empty,{},ok,ok,True
+script-ch21_1.rpy,1036,fade,room_empty,{},ok,ok,True
+script-ch21_1.rpy,1090,fade,room_empty,{},ok,ok,True
+script-ch21_2.rpy,14,fade,room_empty,{},ok,ok,True
+script-ch21_2.rpy,186,fade,room_empty,{},ok,ok,True
+script-ch21_2.rpy,420,fade,room_empty,{},ok,ok,True
+script-ch21_2.rpy,466,fade,room_empty,{},ok,ok,True
+script-ch21_2.rpy,510,fade,room_empty,{},ok,ok,True
+script-ch21_2.rpy,540,fade,room_empty,{},ok,ok,True
+script-ch21_2.rpy,557,fade,hallway,{},ok,ok,True
+script-ch21_2.rpy,572,fade,louise_room,{},ok,ok,True
+script-ch21_2.rpy,771,fade,louise_room,{},ok,ok,True
+script-ch21_2.rpy,812,fade,louise_room,{},ok,ok,True
+script-ch21_2.rpy,885,fade,louise_room,{},ok,ok,True
+script-ch21_3.rpy,14,fade,louise_room,{},ok,ok,True
+script-ch21_3.rpy,63,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,145,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,172,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,226,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,263,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,296,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,300,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,304,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,312,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,316,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,320,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,328,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,332,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,336,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,344,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,348,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,352,fade,hallway,{},ok,ok,True
+script-ch21_3.rpy,360,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch21_3.rpy,372,fade,louise_room_night,{},ok,ok,True
+script-ch21_3.rpy,540,fade,louise_room_night,{},ok,ok,True
+script-ch21_3.rpy,570,fade,louise_room_night,{},ok,ok,True
+script-ch21_3.rpy,599,fade,louise_room_night,{},ok,ok,True
+script-ch21_3.rpy,629,fade,louise_room_night,{},ok,ok,True
+script-ch21_3.rpy,634,dissolve,ready_to_blow,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch21_3.rpy,701,fade,hallway_night,{},ok,ok,True
+script-ch21_3.rpy,782,fade,black,{},ok,ok,True
+script-ch21_3.rpy,788,fade,black,{},ok,ok,True
+script-ch21_3.rpy,793,fade,hallway_down_night,{},ok,ok,True
+script-ch21_3.rpy,833,fade,yard_night,{},ok,ok,True
+script-ch21_3.rpy,1003,fade,yard_night,{},ok,ok,True
+script-ch21_3.rpy,1036,fade,yard_night,{},ok,ok,True
+script-ch21_3.rpy,1087,fade,yard_night,{},ok,ok,True
+script-ch21_3.rpy,1140,fade,yard_night,{},ok,ok,True
+script-ch21_4.rpy,10,fade,hallway,{},ok,ok,True
+script-ch21_4.rpy,46,fade,room_empty,{},ok,ok,True
+script-ch21_4.rpy,101,fade,room_empty,{},ok,ok,True
+script-ch21_4.rpy,156,fade,room_empty,{},ok,ok,True
+script-ch21_4.rpy,209,fade,room_empty,{},ok,ok,True
+script-ch21_4.rpy,261,fade,room_empty,{},ok,ok,True
+script-ch21_4.rpy,288,fade,hallway,{},ok,ok,True
+script-ch21_4.rpy,305,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,397,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,410,flash,k_hug_3,{'type': 'cg'},ok,ok,True
+script-ch21_4.rpy,449,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,463,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,517,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,570,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,587,fade,hallway_down,{},ok,ok,True
+script-ch21_4.rpy,609,fade,louise_room,{},ok,ok,True
+script-ch21_4.rpy,681,fade,louise_room,{},ok,ok,True
+script-ch21_4.rpy,710,fade,louise_room,{},ok,ok,True
+script-ch21_4.rpy,738,fade,louise_room,{},ok,ok,True
+script-ch21_4.rpy,773,fade,louise_room,{},ok,ok,True
+script-ch21_4.rpy,834,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,881,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,911,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,980,fade,yard,{},ok,ok,True
+script-ch21_4.rpy,1045,fade,yard,{},ok,ok,True
+script-ch22.rpy,16,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch22.rpy,34,flash,si_wakeup,{'type': 'cg'},ok,ok,True
+script-ch22.rpy,61,dissolve,si_wakeup_2,{'type': 'cg'},ok,ok,True
+script-ch22.rpy,68,dissolve,si_wakeup,{'type': 'cg'},ok,ok,True
+script-ch22.rpy,84,fade,louise_room,{},ok,ok,True
+script-ch22.rpy,106,fade,louise_room,{},ok,ok,True
+script-ch22.rpy,151,fade,louise_room,{},ok,ok,True
+script-ch22.rpy,229,fade,louise_room,{},ok,ok,True
+script-ch22.rpy,290,fade,louise_room,{},ok,ok,True
+script-ch22.rpy,330,fade,louise_room,{},ok,ok,True
+script-ch22.rpy,477,fade,dining_hall,{},ok,ok,True
+script-ch22.rpy,580,fade,dining_hall,{},ok,ok,True
+script-ch22.rpy,670,fade,dining_hall,{},ok,ok,True
+script-ch22.rpy,741,fade,dining_hall,{},ok,ok,True
+script-ch22.rpy,788,fade,dining_hall,{},ok,ok,True
+script-ch22.rpy,859,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,10,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,23,fade,kitchen,{},ok,ok,True
+script-ch22_2.rpy,84,fade,kitchen,{},ok,ok,True
+script-ch22_2.rpy,190,dissolve,si_cook,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch22_2.rpy,291,fade,kitchen,{},ok,ok,True
+script-ch22_2.rpy,406,fade,kitchen,{},ok,ok,True
+script-ch22_2.rpy,444,fade,kitchen,{},ok,ok,True
+script-ch22_2.rpy,473,fade,kitchen,{},ok,ok,True
+script-ch22_2.rpy,502,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch22_2.rpy,512,fade,kitchen,{},ok,ok,True
+script-ch22_2.rpy,672,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,735,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,774,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,806,fade,black,{},ok,ok,True
+script-ch22_2.rpy,816,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,844,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,859,fade,dining_hall,{},ok,ok,True
+script-ch22_2.rpy,894,fade,black,{},ok,ok,True
+script-ch22_2.rpy,906,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,10,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,134,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,199,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,259,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,321,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,343,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,399,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,465,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,526,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,580,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,678,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,822,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,851,fade,dining_hall,{},ok,ok,True
+script-ch22_3.rpy,884,fade,dining_hall,{},ok,ok,True
+script-ch22_4.rpy,14,fade,dining_hall,{},ok,ok,True
+script-ch22_4.rpy,63,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,252,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,287,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,316,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,357,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,385,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,449,fade,sky_evening,{'type': 'cg'},ok,ok,True
+script-ch22_4.rpy,461,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,582,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,611,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,639,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_4.rpy,667,fade,dining_hall_evening,{},ok,ok,True
+script-ch22_5.rpy,16,fade,black,{},ok,ok,True
+script-ch22_5.rpy,21,fade,yard_night,{},ok,ok,True
+script-ch22_5.rpy,145,fade,yard_night,{},ok,ok,True
+script-ch22_5.rpy,168,fade,yard_night,{},ok,ok,True
+script-ch22_5.rpy,215,fade,yard_night,{},ok,ok,True
+script-ch22_5.rpy,262,fade,yard_night,{},ok,ok,True
+script-ch22_5.rpy,267,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch22_5.rpy,274,fade,kitchen_night,{},ok,ok,True
+script-ch22_5.rpy,329,dissolve,si_watch,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch22_5.rpy,381,dissolve,si_watch_2,{'type': 'cg'},ok,ok,True
+script-ch22_5.rpy,395,fade,kitchen_night,{},ok,ok,True
+script-ch23.rpy,16,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,34,flash,louise_room,{},ok,ok,True
+script-ch23.rpy,75,fade,louise_room,{},ok,ok,True
+script-ch23.rpy,108,fade,louise_room,{},ok,ok,True
+script-ch23.rpy,141,fade,louise_room,{},ok,ok,True
+script-ch23.rpy,165,fade,louise_room,{},ok,ok,True
+script-ch23.rpy,233,fade,yard,{},ok,ok,True
+script-ch23.rpy,246,dissolve,si_zero,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch23.rpy,347,dissolve,si_zero,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,372,dissolve,si_zero,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,393,dissolve,si_zero,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,418,dissolve,si_zero,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,432,dissolve,si_amulet,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,473,dissolve,si_amulet,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,490,dissolve,si_amulet,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,500,dissolve,si_amulet_2,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,517,dissolve,si_amulet,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,523,dissolve,si_amulet_2,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,536,dissolve,si_amulet,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,549,dissolve,si_amulet,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,557,fade,yard,{},ok,ok,True
+script-ch23.rpy,631,dissolve,si_kiss,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,665,dissolve,si_amulet,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,675,dissolve,si_kiss,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,681,fade,yard,{},ok,ok,True
+script-ch23.rpy,721,fade,yard,{},ok,ok,True
+script-ch23.rpy,874,dissolve,l_s_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch23.rpy,898,dissolve,town_square_ruined,{'hide': True},ok,ok,True
+script-ch23_2.rpy,10,fade,royal_hallway,{},ok,ok,True
+script-ch23_2.rpy,163,fade,royal_hallway,{},ok,ok,True
+script-ch23_2.rpy,207,fade,royal_hallway,{},ok,ok,True
+script-ch23_2.rpy,250,fade,royal_hallway,{},ok,ok,True
+script-ch23_2.rpy,287,fade,royal_hallway,{},ok,ok,True
+script-ch23_2.rpy,346,fade,royal_reception_room,{},ok,ok,True
+script-ch23_2.rpy,459,dissolve,s_h_lie,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch23_2.rpy,556,dissolve,h_palace,{'type': 'cg'},ok,ok,True
+script-ch23_2.rpy,575,fade,royal_reception_room,{},ok,ok,True
+script-ch23_2.rpy,632,fade,royal_reception_room,{},ok,ok,True
+script-ch23_2.rpy,656,fade,royal_reception_room,{},ok,ok,True
+script-ch23_2.rpy,680,fade,royal_reception_room,{},ok,ok,True
+script-ch23_2.rpy,724,fade,royal_reception_room,{},ok,ok,True
+script-ch23_3.rpy,10,fade,royal_reception_room,{},ok,ok,True
+script-ch23_3.rpy,83,fade,royal_reception_room,{},ok,ok,True
+script-ch23_3.rpy,107,fade,royal_reception_room,{},ok,ok,True
+script-ch23_3.rpy,142,fade,royal_reception_room,{},ok,ok,True
+script-ch23_3.rpy,177,fade,royal_reception_room,{},ok,ok,True
+script-ch23_3.rpy,201,fade,royal_hallway,{},ok,ok,True
+script-ch23_3.rpy,227,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,485,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,514,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,550,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,586,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,612,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,725,dissolve,l_cast,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch23_3.rpy,745,flash,l_cast_2,{'type': 'cg'},ok,ok,True
+script-ch23_3.rpy,774,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,804,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,833,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,892,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,927,fade,tower,{},ok,ok,True
+script-ch23_3.rpy,949,dissolve,black,{},ok,ok,True
+script-ch24.rpy,16,fade,yard,{},ok,ok,True
+script-ch24.rpy,143,dissolve,si_sailor,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch24.rpy,169,dissolve,si_sailor_2,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,183,dissolve,si_sailor,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,207,dissolve,ready_to_blow,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch24.rpy,245,dissolve,si_sailor_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch24.rpy,277,dissolve,si_sailor_2,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,287,dissolve,ready_to_blow,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch24.rpy,306,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,344,fade,yard,{},ok,ok,True
+script-ch24.rpy,357,dissolve,si_sailor_2,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,367,dissolve,ready_to_blow,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch24.rpy,384,fade,yard,{},ok,ok,True
+script-ch24.rpy,397,dissolve,si_sailor_2,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,407,dissolve,ready_to_blow,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch24.rpy,428,fade,yard,{},ok,ok,True
+script-ch24.rpy,442,fade,yard,{},ok,ok,True
+script-ch24.rpy,499,dissolve,sky,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,508,fade,royal_hallway,{},ok,ok,True
+script-ch24.rpy,619,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch24.rpy,639,fade,town_square,{},ok,ok,True
+script-ch24.rpy,684,dissolve,si_hug,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch24.rpy,728,fade,town_square,{},ok,ok,True
+script-ch24.rpy,781,fade,town_square,{},ok,ok,True
+script-ch24.rpy,920,fade,town_square,{},ok,ok,True
+script-ch24.rpy,1028,fade,town_square,{},ok,ok,True
+script-ch25.rpy,13,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch25.rpy,36,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,265,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,313,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,364,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,401,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,512,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,558,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,582,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,606,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,631,fade,room_bed,{},ok,ok,True
+script-ch25.rpy,760,fade,town,{},ok,ok,True
+script-ch25.rpy,794,fade,town,{},ok,ok,True
+script-ch25.rpy,813,fade,town,{},ok,ok,True
+script-ch25.rpy,836,fade,town,{},ok,ok,True
+script-ch25.rpy,871,fade,town,{},ok,ok,True
+script-ch25_2.rpy,10,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch25_2.rpy,49,flash,town_square,{},ok,ok,True
+script-ch25_2.rpy,104,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,135,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,221,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,276,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,383,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,387,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,391,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,399,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,403,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,407,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,415,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,419,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,423,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,431,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,435,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,439,fade,town_square,{},ok,ok,True
+script-ch25_2.rpy,447,fade,town,{},ok,ok,True
+script-ch25_2.rpy,560,fade,town,{},ok,ok,True
+script-ch25_2.rpy,633,fade,town,{},ok,ok,True
+script-ch25_2.rpy,650,fade,town,{},ok,ok,True
+script-ch25_2.rpy,666,fade,town,{},ok,ok,True
+script-ch25_2.rpy,683,fade,town,{},ok,ok,True
+script-ch25_2.rpy,761,fade,town,{},ok,ok,True
+script-ch25_3.rpy,10,fade,cafe_evening,{},ok,ok,True
+script-ch25_3.rpy,114,dissolve,k_t,{'type': 'cg'},ok,ok,True
+script-ch25_3.rpy,166,fade,sky_evening,{'type': 'cg'},ok,ok,True
+script-ch25_3.rpy,175,fade,cafe_evening,{},ok,ok,True
+script-ch25_3.rpy,496,fade,sky_evening,{'type': 'cg'},ok,ok,True
+script-ch25_3.rpy,519,fade,black,{},ok,ok,True
+script-ch25_3.rpy,524,fade,forest_night,{},ok,ok,True
+script-ch25_3.rpy,578,dissolve,t_s_up,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch25_3.rpy,626,dissolve,t_s_up,{'type': 'cg'},ok,ok,True
+script-ch25_3.rpy,655,dissolve,t_s_up,{'type': 'cg'},ok,ok,True
+script-ch25_3.rpy,693,dissolve,t_s_up,{'type': 'cg'},ok,ok,True
+script-ch25_3.rpy,726,dissolve,t_s_up,{'type': 'cg'},ok,ok,True
+script-ch25_3.rpy,732,fade,forest_night,{},ok,ok,True
+script-ch25_4.rpy,10,fade,theatre_entrance,{},ok,ok,True
+script-ch25_4.rpy,60,fade,theatre_entrance,{},ok,ok,True
+script-ch25_4.rpy,87,fade,theatre_entrance,{},ok,ok,True
+script-ch25_4.rpy,124,fade,theatre_entrance,{},ok,ok,True
+script-ch25_4.rpy,163,fade,theatre_entrance,{},ok,ok,True
+script-ch25_4.rpy,239,fade,town,{},ok,ok,True
+script-ch25_4.rpy,313,fade,town,{},ok,ok,True
+script-ch25_4.rpy,349,fade,town,{},ok,ok,True
+script-ch25_4.rpy,377,fade,town,{},ok,ok,True
+script-ch25_4.rpy,413,fade,town,{},ok,ok,True
+script-ch25_4.rpy,457,fade,cafe_entrance,{},ok,ok,True
+script-ch25_4.rpy,538,fade,cafe_entrance,{},ok,ok,True
+script-ch25_4.rpy,578,fade,cafe_entrance,{},ok,ok,True
+script-ch25_4.rpy,609,fade,cafe_entrance,{},ok,ok,True
+script-ch25_4.rpy,654,fade,cafe_entrance,{},ok,ok,True
+script-ch25_4.rpy,713,fade,forest,{},ok,ok,True
+script-ch25_4.rpy,787,fade,forest,{},ok,ok,True
+script-ch25_4.rpy,823,fade,forest,{},ok,ok,True
+script-ch25_4.rpy,847,fade,forest,{},ok,ok,True
+script-ch25_4.rpy,901,fade,forest,{},ok,ok,True
+script-ch26.rpy,16,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch26.rpy,54,flash,room_bed,{},ok,ok,True
+script-ch26.rpy,97,fade,room_bed,{},ok,ok,True
+script-ch26.rpy,258,fade,room_bed,{},ok,ok,True
+script-ch26.rpy,294,fade,room_bed,{},ok,ok,True
+script-ch26.rpy,354,fade,room_bed,{},ok,ok,True
+script-ch26.rpy,411,fade,room_bed,{},ok,ok,True
+script-ch26.rpy,440,fade,room_bed,{},ok,ok,True
+script-ch26.rpy,696,dissolve,town_square_ruined,{'hide': True},ok,ok,True
+script-ch26.rpy,817,fade,town,{},ok,ok,True
+script-ch26.rpy,920,fade,town,{},ok,ok,True
+script-ch26.rpy,961,fade,town,{},ok,ok,True
+script-ch26.rpy,1004,fade,town,{},ok,ok,True
+script-ch26_2.rpy,14,fade,town,{},ok,ok,True
+script-ch26_2.rpy,71,fade,town,{},ok,ok,True
+script-ch26_2.rpy,95,fade,royal_hallway,{},ok,ok,True
+script-ch26_2.rpy,102,fade,royal_reception_room,{},ok,ok,True
+script-ch26_2.rpy,151,dissolve,h_palace,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch26_2.rpy,223,fade,royal_reception_room,{},ok,ok,True
+script-ch26_2.rpy,353,fade,royal_reception_room,{},ok,ok,True
+script-ch26_2.rpy,382,fade,royal_reception_room,{},ok,ok,True
+script-ch26_2.rpy,429,fade,royal_reception_room,{},ok,ok,True
+script-ch26_2.rpy,479,fade,royal_reception_room,{},ok,ok,True
+script-ch26_2.rpy,562,fade,room_bed_evening,{},ok,ok,True
+script-ch26_2.rpy,620,dissolve,k_hug_3,{'type': 'cg'},ok,ok,True
+script-ch26_2.rpy,669,fade,room_bed_evening,{},ok,ok,True
+script-ch26_2.rpy,732,fade,theatre_entrance_evening,{},ok,ok,True
+script-ch26_2.rpy,741,fade,theatre_inside,{},ok,ok,True
+script-ch26_2.rpy,826,fade,theatre_inside,{},ok,ok,True
+script-ch26_2.rpy,858,fade,theatre_inside,{},ok,ok,True
+script-ch26_2.rpy,892,fade,theatre_inside,{},ok,ok,True
+script-ch26_3.rpy,14,fade,theatre_inside,{},ok,ok,True
+script-ch26_3.rpy,145,fade,cafe_entrance_night,{},ok,ok,True
+script-ch26_3.rpy,200,flash,terrorist3,{'type': 'cg'},ok,ok,True
+script-ch26_3.rpy,218,flash,cafe_entrance_night,{},ok,ok,True
+script-ch26_3.rpy,274,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,383,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,410,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,450,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,486,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,564,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,684,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,722,fade,town_night,{},ok,ok,True
+script-ch26_3.rpy,768,fade,town_night,{},ok,ok,True
+script-ch26_4.rpy,14,fade,town_night,{},ok,ok,True
+script-ch26_4.rpy,207,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch26_4.rpy,227,fade,room_bed_night,{},ok,ok,True
+script-ch26_4.rpy,406,dissolve,t_sick,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch26_4.rpy,430,fade,room_bed_night,{},ok,ok,True
+script-ch26_4.rpy,459,dissolve,t_sick_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch26_4.rpy,510,fade,room_bed_night,{},ok,ok,True
+script-ch26_4b.rpy,10,dissolve,t_sick_2,{'type': 'cg'},ok,ok,True
+script-ch26_4b.rpy,19,dissolve,t_sick_4,{'type': 'cg'},ok,ok,True
+script-ch26_4b.rpy,113,fade,room_bed,{},ok,ok,True
+script-ch26_4b.rpy,206,fade,room_bed,{},ok,ok,True
+script-ch26_4b.rpy,231,fade,room_bed,{},ok,ok,True
+script-ch26_4b.rpy,289,fade,room_bed,{},ok,ok,True
+script-ch26_4b.rpy,334,dissolve,t_sick,{'type': 'cg'},ok,ok,True
+script-ch26_4b.rpy,379,fade,room_bed,{},ok,ok,True
+script-ch26_5.rpy,16,fade,black,{},ok,ok,True
+script-ch26_5.rpy,21,fade,town_square,{},ok,ok,True
+script-ch26_5.rpy,57,fade,room_bed,{},ok,ok,True
+script-ch26_5.rpy,93,fade,room_bed,{},ok,ok,True
+script-ch26_5.rpy,125,fade,room_bed,{},ok,ok,True
+script-ch26_5.rpy,174,fade,room_bed,{},ok,ok,True
+script-ch26_5.rpy,212,fade,room_bed,{},ok,ok,True
+script-ch26_5.rpy,327,dissolve,t_promise,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch26_5.rpy,358,dissolve,t_promise_2,{'type': 'cg'},ok,ok,True
+script-ch27.rpy,13,dissolve,terrorist3,{'type': 'cg'},ok,ok,True
+script-ch27.rpy,79,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,252,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,280,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,351,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,404,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,522,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,597,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,636,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,710,fade,room_bed,{},ok,ok,True
+script-ch27.rpy,780,fade,royal_hallway,{},ok,ok,True
+script-ch27.rpy,856,dissolve,h_l_audience,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch27.rpy,872,dissolve,h_l_audience_2,{'type': 'cg'},ok,ok,True
+script-ch27.rpy,910,fade,royal_reception_room,{},ok,ok,True
+script-ch27.rpy,959,fade,royal_reception_room,{},ok,ok,True
+script-ch27.rpy,1014,fade,royal_reception_room,{},ok,ok,True
+script-ch27.rpy,1065,fade,royal_reception_room,{},ok,ok,True
+script-ch27_2.rpy,14,fade,royal_reception_room,{},ok,ok,True
+script-ch27_2.rpy,65,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,293,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,348,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,422,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,482,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,520,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,574,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,643,dissolve,t_kiss,{'type': 'cg'},ok,ok,True
+script-ch27_2.rpy,660,flash,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,722,fade,royal_hallway,{},ok,ok,True
+script-ch27_2.rpy,746,fade,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,10,fade,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,41,dissolve,l_cast,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch27_3.rpy,70,fade,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,99,dissolve,l_cast,{'type': 'cg'},ok,ok,True
+script-ch27_3.rpy,111,flash,l_cast_2,{'type': 'cg'},ok,ok,True
+script-ch27_3.rpy,139,flash,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,225,fade,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,268,fade,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,313,fade,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,340,fade,town_square_ruined,{},ok,ok,True
+script-ch27_3.rpy,379,dissolve,black,{},ok,ok,True
+script-ch28.rpy,16,fade,louise_room_night,{},ok,ok,True
+script-ch28.rpy,175,fade,hallway_night,{},ok,ok,True
+script-ch28.rpy,200,fade,room_empty_night,{},ok,ok,True
+script-ch28.rpy,285,fade,room_empty_night,{},ok,ok,True
+script-ch28.rpy,314,fade,room_empty_night,{},ok,ok,True
+script-ch28.rpy,355,fade,room_empty_night,{},ok,ok,True
+script-ch28.rpy,390,fade,room_empty_night,{},ok,ok,True
+script-ch28.rpy,433,fade,louise_room_night,{},ok,ok,True
+script-ch28.rpy,533,fade,hallway_night,{},ok,ok,True
+script-ch28.rpy,559,flash,t_cook,{'type': 'cg'},ok,ok,True
+script-ch28.rpy,617,fade,hallway_night,{},ok,ok,True
+script-ch28.rpy,619,dissolve,t_cook,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch28.rpy,641,dissolve,t_cook_2,{'type': 'cg'},ok,ok,True
+script-ch28.rpy,663,fade,hallway_night,{},ok,ok,True
+script-ch28.rpy,665,dissolve,t_cook,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch28.rpy,672,dissolve,t_cook_2,{'type': 'cg'},ok,ok,True
+script-ch28.rpy,694,fade,hallway_night,{},ok,ok,True
+script-ch28.rpy,696,dissolve,t_cook,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch28.rpy,719,dissolve,t_cook_2,{'type': 'cg'},ok,ok,True
+script-ch28.rpy,745,fade,hallway_night,{},ok,ok,True
+script-ch28.rpy,747,dissolve,t_cook_2,{'type': 'cg'},ok,ok,True
+script-ch28.rpy,750,dissolve,t_cook,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch28.rpy,772,dissolve,t_cook_2,{'type': 'cg'},ok,ok,True
+script-ch28.rpy,814,dissolve,t_cook_3,{'type': 'cg'},ok,ok,True
+script-ch28.rpy,824,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,13,dissolve,sky,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,22,fade,louise_room,{},ok,ok,True
+script-ch28_1.rpy,127,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,140,fade,louise_room,{},ok,ok,True
+script-ch28_1.rpy,272,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,290,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,306,flash,classroom,{},ok,ok,True
+script-ch28_1.rpy,317,flash,s_t_classroom,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,375,dissolve,s_t_classroom_2,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,385,dissolve,s_t_classroom,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,411,dissolve,s_t_classroom_2,{'type': 'cg'},ok,ok,True
+script-ch28_1.rpy,425,flash,sky,{'type': 'cg'},ok,ok,True
+script-ch3_1.rpy,12,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch3_1.rpy,18,fade,louise_room,{},ok,ok,True
+script-ch3_1.rpy,41,dissolve,l_si_sleep,{'type': 'cg'},ok,ok,True
+script-ch3_1.rpy,52,fade,louise_room,{},ok,ok,True
+script-ch3_1.rpy,263,fade,hallway,{},ok,ok,True
+script-ch3_2.rpy,17,fade,louise_room,{},ok,ok,True
+script-ch3_2.rpy,256,fade,kitchen,{},ok,ok,True
+script-ch3_2.rpy,342,fade,classroom,{},ok,ok,True
+script-ch3_2.rpy,511,fade,classroom,{},ok,ok,True
+script-ch3_3.rpy,15,fade,hallway_down,{},ok,ok,True
+script-ch3_3.rpy,46,fade,hallway,{},ok,ok,True
+script-ch3_3.rpy,168,fade,hallway,{},ok,ok,True
+script-ch3_3.rpy,185,fade,si_bag,{'type': 'cg'},ok,ok,True
+script-ch3_3.rpy,197,dissolve,si_bag_2,{'type': 'cg'},ok,ok,True
+script-ch3_3.rpy,206,dissolve,si_bag,{'type': 'cg'},ok,ok,True
+script-ch3_3.rpy,231,dissolve,si_bag_2,{'type': 'cg'},ok,ok,True
+script-ch3_3.rpy,255,dissolve,si_bag_2,{'type': 'cg'},ok,ok,True
+script-ch3_3.rpy,290,dissolve,si_bag_2,{'type': 'cg'},ok,ok,True
+script-ch3_3.rpy,322,fade,hallway,{},ok,ok,True
+script-ch3_3.rpy,336,fade,classroom,{},ok,ok,True
+script-ch3_3.rpy,593,fade,yard,{},ok,ok,True
+script-ch3_3.rpy,737,fade,louise_room,{},ok,ok,True
+script-ch3_4.rpy,10,fade,louise_room,{},ok,ok,True
+script-ch3_4.rpy,20,fade,s_bedding,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,50,dissolve,s_bedding_2,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,62,dissolve,s_bedding,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,76,dissolve,s_bedding_2,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,81,dissolve,s_bedding,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,92,dissolve,s_bedding_2,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,100,dissolve,s_bedding,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,129,dissolve,s_bedding_2,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,137,dissolve,s_bedding,{'type': 'cg'},ok,ok,True
+script-ch3_4.rpy,150,fade,hallway,{},ok,ok,True
+script-ch3_4.rpy,157,fade,louise_room_heat,{},ok,ok,True
+script-ch3_4.rpy,412,dissolve,black,{'hide': True},ok,ok,True
+script-ch3_4.rpy,417,dissolve,louise_room,{'hide': True},ok,ok,True
+script-ch3_5.rpy,16,fade,louise_room,{},ok,ok,True
+script-ch3_5.rpy,53,fade,louise_room,{},ok,ok,True
+script-ch3_5.rpy,91,fade,louise_room,{},ok,ok,True
+script-ch3_5.rpy,137,dissolve,louise_room,{},ok,ok,True
+script-ch3_5.rpy,187,dissolve,louise_room,{},ok,ok,True
+script-ch3_5.rpy,360,dissolve,hallway,{},ok,ok,True
+script-ch3_5.rpy,385,dissolve,room,{},ok,ok,True
+script-ch3_5.rpy,497,dissolve,hallway,{},ok,ok,True
+script-ch3_5.rpy,527,dissolve,louise_room,{},ok,ok,True
+script-ch3_5.rpy,720,dissolve,hallway,{},ok,ok,True
+script-ch3_5.rpy,848,dissolve,hallway,{},ok,ok,True
+script-ch3_5.rpy,1004,dissolve,kitchen,{},ok,ok,True
+script-ch3_6.rpy,20,fade,louise_room,{},ok,ok,True
+script-ch3_6.rpy,181,fade,k_hug,{'type': 'cg'},ok,ok,True
+script-ch3_6.rpy,195,dissolve,k_hug_2,{'type': 'cg'},ok,ok,True
+script-ch3_6.rpy,407,fade,louise_room,{},ok,ok,True
+script-ch3_7.rpy,241,fade,louise_room,{},ok,ok,True
+script-ch3_7.rpy,518,fade,hallway,{},ok,ok,True
+script-ch3_7.rpy,655,fade,yard,{},ok,ok,True
+script-ch3_8.rpy,25,fade,yard,"{'sprites': ['l 1 sad', 'k 1 sad']}",ok,ok,True
+script-ch3_8.rpy,62,fade,ha_crying,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,99,fade,yard,{},ok,ok,True
+script-ch3_8.rpy,332,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,339,fade,louise_room,"{'sprites': ['ha 1 happy', 's 1']}",ok,ok,True
+script-ch3_8.rpy,399,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,404,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch3_8.rpy,424,fade,black,{},ok,ok,True
+script-ch3_8.rpy,430,fade,black,{},ok,ok,True
+script-ch3_8.rpy,445,fade,black,{},ok,ok,True
+script-ch3_8.rpy,452,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch3_8.rpy,463,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch3_8.rpy,473,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch3_8.rpy,483,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch3_8.rpy,493,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch3_8.rpy,504,fade,louise_room,"{'sprites': ['l 1', 's 1']}",ok,ok,True
+script-ch3_8.rpy,558,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,564,fade,l_sick_3,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,579,dissolve,l_sick_2,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,622,dissolve,l_sick_4,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,631,dissolve,l_sick_3,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,655,dissolve,l_sick_4,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,667,dissolve,l_sick_2,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,676,dissolve,l_sick_4,{'type': 'cg'},ok,ok,True
+script-ch3_8.rpy,703,dissolve,l_sick_3,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,24,fade,yard,{'sprites': ['s 1']},ok,ok,True
+script-ch3_9.rpy,55,fade,si_knit,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,64,dissolve,si_knit_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,73,dissolve,si_knit,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,119,dissolve,si_knit_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,147,dissolve,si_knit_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,163,dissolve,si_knit_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,183,dissolve,si_knit,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,204,fade,yard,{'sprites': ['s 3']},ok,ok,True
+script-ch3_9.rpy,211,fade,t_sylphid,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,226,dissolve,t_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,244,dissolve,t_sylphid,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,275,dissolve,t_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,284,dissolve,t_sylphid,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,297,dissolve,t_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,309,dissolve,t_sylphid,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,322,dissolve,t_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,334,dissolve,t_sylphid,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,345,dissolve,t_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,354,dissolve,t_sylphid,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,363,dissolve,t_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch3_9.rpy,384,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch3_9.rpy,392,fade,room,{'sprites': ['k 5']},ok,ok,True
+script-ch3_9.rpy,587,fade,louise_room,{'sprites': ['s 1']},ok,ok,True
+script-ch3_9.rpy,614,fade,ha_zero,{'type': 'cg'},ok,ok,True
+script-ch4_1.rpy,24,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch4_1.rpy,32,fade,osman_cabinet,{},ok,ok,True
+script-ch4_1.rpy,520,fade,osman_cabinet,{},ok,ok,True
+script-ch4_2.rpy,25,fade,louise_room,{'sprites': ['l 1 sad']},ok,ok,True
+script-ch4_2.rpy,280,fade,hallway,{'sprites': ['s 1']},ok,ok,True
+script-ch4_2.rpy,331,fade,louise_room,{'sprites': ['s 1 sad']},ok,ok,True
+script-ch4_2.rpy,583,fade,yard,{'sprites': ['c 1']},ok,ok,True
+script-ch4_2.rpy,646,fade,l_seat_4,{'type': 'cg'},ok,ok,True
+script-ch4_2.rpy,651,dissolve,l_seat,{'type': 'cg'},ok,ok,True
+script-ch4_2.rpy,656,dissolve,l_seat_2,{'type': 'cg'},ok,ok,True
+script-ch4_2.rpy,665,fade,yard,{'sprites': ['s 4 sad']},ok,ok,True
+script-ch4_2b.rpy,28,fade,kitchen,{},ok,ok,True
+script-ch4_2b.rpy,222,fade,yard,{'sprites': ['k 4']},ok,ok,True
+script-ch4_2b.rpy,378,fade,k_hug_3,{'type': 'cg'},ok,ok,True
+script-ch4_2b.rpy,405,fade,hallway,{'sprites': ['t 1']},ok,ok,True
+script-ch4_2b.rpy,630,fade,louise_room,{'sprites': ['ha 2 happy']},ok,ok,True
+script-ch4_3.rpy,35,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,58,fade,l_seat_4,"{'type': 'cg', 'sprites': ['s 2 angry']}",ok,ok,True
+script-ch4_3.rpy,110,fade,l_seat_3,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,125,fade,si_confused,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,142,dissolve,si_confused_2,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,151,fade,l_seat_3,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,171,fade,l_seat_4,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,330,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,365,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,420,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,440,fade,sky_evening,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,458,fade,ha_school,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,484,dissolve,ha_school_2,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,493,dissolve,ha_school,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,527,dissolve,ha_school_2,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,536,dissolve,ha_school,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,573,fade,sky_evening,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,578,fade,ha_school,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,628,dissolve,ha_school_2,{'type': 'cg'},ok,ok,True
+script-ch4_3.rpy,645,flash,l_seat_4,"{'type': 'cg', 'sprites': ['l 1']}",ok,ok,True
+script-ch4_4.rpy,50,fade,l_seat_4,"{'type': 'cg', 'sprites': ['si 1 happy']}",ok,ok,True
+script-ch4_4.rpy,93,dissolve,town_square,{},ok,ok,True
+script-ch4_4.rpy,97,fade,town,{'sprites': ['si 1 happy']},ok,ok,True
+script-ch4_4.rpy,377,fade,town,{'sprites': ['ha 2']},ok,ok,True
+script-ch4_4.rpy,682,fade,town,{},ok,ok,True
+script-ch4_4.rpy,911,fade,town,{'sprites': ['si 1 happy']},ok,ok,True
+script-ch4_4.rpy,1142,fade,town,{'sprites': ['s 2']},ok,ok,True
+script-ch4_5.rpy,42,fade,royal_hallway_evening,{},ok,ok,True
+script-ch4_5.rpy,89,fade,royal_reception_room_evening,{},ok,ok,True
+script-ch4_5.rpy,99,fade,h_l_audience,{'type': 'cg'},ok,ok,True
+script-ch4_5.rpy,111,fade,h_l_audience_2,{'type': 'cg'},ok,ok,True
+script-ch4_5.rpy,121,fade,royal_reception_room_evening,{},ok,ok,True
+script-ch4_5.rpy,182,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_5.rpy,185,dissolve,royal_reception_room_evening,{'hide': True},ok,ok,True
+script-ch4_5.rpy,259,fade,royal_reception_room_evening,{},ok,ok,True
+script-ch4_5.rpy,324,fade,royal_reception_room_evening,{},ok,ok,True
+script-ch4_6.rpy,49,fade,town_square_evening,{},ok,ok,True
+script-ch4_6.rpy,94,fade,ak_appear_evening,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,115,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,118,dissolve,town_square_evening,{'hide': True},ok,ok,True
+script-ch4_6.rpy,183,fade,black,{},ok,ok,True
+script-ch4_6.rpy,193,fade,town_square_evening,{},ok,ok,True
+script-ch4_6.rpy,217,fade,black,{},ok,ok,True
+script-ch4_6.rpy,223,fade,white,{},ok,ok,True
+script-ch4_6.rpy,246,dissolve,sky_evening,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch4_6.rpy,255,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,257,dissolve,town_square_evening,{'hide': True},ok,ok,True
+script-ch4_6.rpy,343,fade,black,{},ok,ok,True
+script-ch4_6.rpy,347,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,353,fade,black,{},ok,ok,True
+script-ch4_6.rpy,355,fade,royal_reception_room_night,{},ok,ok,True
+script-ch4_6.rpy,418,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,420,dissolve,royal_room_night,{'hide': True},ok,ok,True
+script-ch4_6.rpy,571,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,576,dissolve,royal_room_night,{'hide': True},ok,ok,True
+script-ch4_6.rpy,632,fade,black,{},ok,ok,True
+script-ch4_6.rpy,636,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,652,fade,black,{},ok,ok,True
+script-ch4_6.rpy,670,fade,black,{},ok,ok,True
+script-ch4_6.rpy,676,fade,black,{},ok,ok,True
+script-ch4_6.rpy,687,fade,black,{},ok,ok,True
+script-ch4_6.rpy,703,fade,library_night,{},ok,ok,True
+script-ch4_6.rpy,719,fade,l_read,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,726,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,751,fade,l_read_3,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,759,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,774,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,779,fade,l_read_3,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,794,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,800,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,806,fade,l_read_3,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,817,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,829,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,834,fade,l_read_3,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,843,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,851,fade,l_read_2,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,859,fade,l_read_3,{'type': 'cg'},ok,ok,True
+script-ch4_6.rpy,876,fade,library_night,{},ok,ok,True
+script-ch4_6.rpy,906,fade,black,{},ok,ok,True
+script-ch4_6.rpy,921,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,945,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,947,dissolve,royal_room_night,{'hide': True},ok,ok,True
+script-ch4_6.rpy,1052,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1085,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1116,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1135,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1185,fade,black,{},ok,ok,True
+script-ch4_6.rpy,1200,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,1213,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,1215,dissolve,royal_room_night,{'hide': True},ok,ok,True
+script-ch4_6.rpy,1331,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1366,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1401,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1436,fade,royal_room_night,{},ok,ok,True
+script-ch4_6.rpy,1466,fade,black,{},ok,ok,True
+script-ch4_6.rpy,1481,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,1593,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,1595,dissolve,sky_night,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch4_6.rpy,1600,dissolve,black,{'hide': True},ok,ok,True
+script-ch4_6.rpy,1602,dissolve,royal_hallway_night,{'hide': True},ok,ok,True
+script-ch4_6.rpy,1691,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,1726,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,1761,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,1808,fade,royal_hallway_night,{},ok,ok,True
+script-ch4_6.rpy,1846,fade,black,{},ok,ok,True
+script-ch5_1.rpy,64,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch5_1.rpy,82,flash,l_si_sleep,{'type': 'cg'},ok,ok,True
+script-ch5_1.rpy,123,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_1.rpy,126,dissolve,room_bed,{'hide': True},ok,ok,True
+script-ch5_1.rpy,138,fade,black,{},ok,ok,True
+script-ch5_1.rpy,144,fade,cafe,{},ok,ok,True
+script-ch5_1.rpy,182,fade,cafe,{},ok,ok,True
+script-ch5_1.rpy,214,fade,cafe,{},ok,ok,True
+script-ch5_1.rpy,235,fade,cafe,{},ok,ok,True
+script-ch5_1.rpy,264,fade,cafe,{},ok,ok,True
+script-ch5_1.rpy,396,fade,black,{},ok,ok,True
+script-ch5_1.rpy,402,fade,town_square,{},ok,ok,True
+script-ch5_1.rpy,447,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_1.rpy,449,dissolve,sky,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_1.rpy,454,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_1.rpy,458,dissolve,cafe_entrance,{'hide': True},ok,ok,True
+script-ch5_1.rpy,505,fade,cafe_entrance,{},ok,ok,True
+script-ch5_1.rpy,521,fade,cafe_entrance,{},ok,ok,True
+script-ch5_1.rpy,537,fade,cafe_entrance,{},ok,ok,True
+script-ch5_1.rpy,552,fade,cafe_entrance,{},ok,ok,True
+script-ch5_1.rpy,581,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_1.rpy,582,dissolve,l_s_sylphid_2,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_1.rpy,590,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_1.rpy,593,dissolve,l_s_sylphid,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_1.rpy,617,fade,cafe_entrance,{},ok,ok,True
+script-ch5_1.rpy,667,fade,black,{},ok,ok,True
+script-ch5_1.rpy,681,fade,cafe_entrance,{},ok,ok,True
+script-ch5_1.rpy,715,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_1.rpy,719,dissolve,theatre_entrance,{'hide': True},ok,ok,True
+script-ch5_1.rpy,856,fade,theatre_entrance,{},ok,ok,True
+script-ch5_1.rpy,894,fade,theatre_entrance,{},ok,ok,True
+script-ch5_1.rpy,929,fade,theatre_entrance,{},ok,ok,True
+script-ch5_1.rpy,959,fade,theatre_entrance,{},ok,ok,True
+script-ch5_1.rpy,995,fade,black,{},ok,ok,True
+script-ch5_10.rpy,10,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_10.rpy,16,dissolve,room_table_night,{'hide': True},ok,ok,True
+script-ch5_10.rpy,51,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_10.rpy,69,fade,black,{},ok,ok,True
+script-ch5_10.rpy,75,fade,black,{},ok,ok,True
+script-ch5_10.rpy,93,fade,cafe_night,{},ok,ok,True
+script-ch5_10.rpy,118,dissolve,l_dress_sit,{'type': 'cg'},ok,ok,True
+script-ch5_10.rpy,140,fade,cafe_night,{},ok,ok,True
+script-ch5_10.rpy,157,dissolve,si_watch,{'type': 'cg'},ok,ok,True
+script-ch5_10.rpy,179,dissolve,si_watch,{'type': 'cg'},ok,ok,True
+script-ch5_10.rpy,203,fade,theatre_inside,{},ok,ok,True
+script-ch5_10.rpy,247,fade,theatre_inside,{},ok,ok,True
+script-ch5_11.rpy,6,fade,room_bed_night,{},ok,ok,True
+script-ch5_11.rpy,172,fade,theatre_inside_2,{},ok,ok,True
+script-ch5_11.rpy,271,dissolve,si_earth,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch5_11.rpy,283,fade,theatre_inside_2,{},ok,ok,True
+script-ch5_11.rpy,294,fade,theatre_inside,{},ok,ok,True
+script-ch5_11.rpy,305,fade,room_table_night,{},ok,ok,True
+script-ch5_11.rpy,330,dissolve,h_hug_s,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch5_11.rpy,349,dissolve,h_hug_s_2,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,356,dissolve,h_hug_s,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,364,dissolve,h_hug_s_2,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,371,dissolve,h_hug_s,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,381,dissolve,h_hug_s_2,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,388,dissolve,h_hug_s,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,404,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,431,fade,l_dress_sit,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,434,dissolve,l_dress_sit_2,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,442,fade,l_dress_sit,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,452,fade,l_dress_sit,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,466,dissolve,l_dress_sit,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,480,dissolve,si_watch,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,494,dissolve,si_watch,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,510,dissolve,si_watch,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,524,dissolve,si_watch,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,527,dissolve,si_watch_2,{'type': 'cg'},ok,ok,True
+script-ch5_11.rpy,533,fade,theatre_inside,{},ok,ok,True
+script-ch5_11.rpy,550,fade,theatre_inside,{},ok,ok,True
+script-ch5_11.rpy,564,fade,theatre_inside,{},ok,ok,True
+script-ch5_2.rpy,36,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_2.rpy,43,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_2.rpy,45,dissolve,room_bed_night,{'hide': True},ok,ok,True
+script-ch5_2.rpy,195,fade,room_bed_night,{},ok,ok,True
+script-ch5_2.rpy,220,fade,room_bed_night,{},ok,ok,True
+script-ch5_2.rpy,258,fade,room_bed_night,{},ok,ok,True
+script-ch5_2.rpy,294,fade,room_bed_night,{},ok,ok,True
+script-ch5_2.rpy,376,fade,black,{},ok,ok,True
+script-ch5_2.rpy,382,fade,theatre_entrance_night,{},ok,ok,True
+script-ch5_2.rpy,412,fade,theatre_entrance_night,{},ok,ok,True
+script-ch5_2.rpy,465,fade,theatre_entrance_night,{},ok,ok,True
+script-ch5_2.rpy,513,fade,theatre_entrance_night,{},ok,ok,True
+script-ch5_2.rpy,568,fade,theatre_entrance_night,{},ok,ok,True
+script-ch5_2.rpy,601,fade,black,{},ok,ok,True
+script-ch5_2.rpy,607,fade,theatre_inside,{},ok,ok,True
+script-ch5_2.rpy,633,fade,cat,{'type': 'cg'},ok,ok,True
+script-ch5_2.rpy,662,fade,cat_2,{'type': 'cg'},ok,ok,True
+script-ch5_2.rpy,673,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_2.rpy,676,dissolve,theatre_inside,{'hide': True},ok,ok,True
+script-ch5_2.rpy,707,fade,theatre_inside,{},ok,ok,True
+script-ch5_2.rpy,732,fade,theatre_inside,{},ok,ok,True
+script-ch5_2.rpy,762,fade,theatre_inside,{},ok,ok,True
+script-ch5_2.rpy,795,fade,theatre_inside,{},ok,ok,True
+script-ch5_2.rpy,1021,fade,black,{},ok,ok,True
+script-ch5_3.rpy,36,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_3.rpy,47,fade,room_bed_night,{},ok,ok,True
+script-ch5_3.rpy,157,fade,room_bed_night,{},ok,ok,True
+script-ch5_3.rpy,197,fade,room_bed_night,{},ok,ok,True
+script-ch5_3.rpy,236,fade,room_bed_night,{},ok,ok,True
+script-ch5_3.rpy,272,fade,room_bed_night,{},ok,ok,True
+script-ch5_3.rpy,387,fade,black,{},ok,ok,True
+script-ch5_3.rpy,393,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch5_3.rpy,399,fade,black,{},ok,ok,True
+script-ch5_3.rpy,401,fade,theatre_inside,{},ok,ok,True
+script-ch5_3.rpy,453,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_3.rpy,455,dissolve,sky,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_3.rpy,465,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_3.rpy,467,dissolve,theatre_inside,{'hide': True},ok,ok,True
+script-ch5_3.rpy,564,fade,h_w,{'type': 'cg'},ok,ok,True
+script-ch5_3.rpy,621,fade,h_w,{'type': 'cg'},ok,ok,True
+script-ch5_3.rpy,640,fade,black,{},ok,ok,True
+script-ch5_3.rpy,649,fade,h_w,{'type': 'cg'},ok,ok,True
+script-ch5_3.rpy,670,fade,black,{},ok,ok,True
+script-ch5_3.rpy,679,fade,h_w,{'type': 'cg'},ok,ok,True
+script-ch5_3.rpy,703,fade,black,{},ok,ok,True
+script-ch5_3.rpy,709,fade,theatre_inside,{},ok,ok,True
+script-ch5_3.rpy,833,fade,theatre_inside,{},ok,ok,True
+script-ch5_3.rpy,878,fade,theatre_inside,{},ok,ok,True
+script-ch5_3.rpy,922,fade,theatre_inside,{},ok,ok,True
+script-ch5_3.rpy,942,fade,theatre_inside,{},ok,ok,True
+script-ch5_3.rpy,964,fade,black,{},ok,ok,True
+script-ch5_3.rpy,966,fade,theatre_inside,{},ok,ok,True
+script-ch5_3.rpy,979,fade,black,{},ok,ok,True
+script-ch5_3.rpy,1000,fade,h_w,{'type': 'cg'},ok,ok,True
+script-ch5_3.rpy,1009,fade,black,{},ok,ok,True
+script-ch5_4.rpy,11,fade,theatre_inside_2,{},ok,ok,True
+script-ch5_4.rpy,60,fade,theatre_inside,{},ok,ok,True
+script-ch5_4.rpy,111,fade,theatre_inside,{},ok,ok,True
+script-ch5_4.rpy,163,fade,theatre_inside,{},ok,ok,True
+script-ch5_4.rpy,200,fade,theatre_inside,{},ok,ok,True
+script-ch5_4.rpy,225,fade,theatre_inside,{},ok,ok,True
+script-ch5_4.rpy,270,fade,black,{},ok,ok,True
+script-ch5_4.rpy,279,fade,theatre_entrance,{},ok,ok,True
+script-ch5_4.rpy,304,fade,theatre_entrance,{},ok,ok,True
+script-ch5_4.rpy,326,fade,theatre_entrance,{},ok,ok,True
+script-ch5_4.rpy,350,fade,theatre_entrance,{},ok,ok,True
+script-ch5_4.rpy,381,fade,theatre_entrance,{},ok,ok,True
+script-ch5_4.rpy,427,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_4.rpy,429,dissolve,theatre_inside,{'hide': True},ok,ok,True
+script-ch5_4.rpy,448,fade,black,{},ok,ok,True
+script-ch5_4.rpy,457,fade,town_square,{},ok,ok,True
+script-ch5_4.rpy,571,fade,town_square,{},ok,ok,True
+script-ch5_4.rpy,618,fade,town_square,{},ok,ok,True
+script-ch5_4.rpy,648,fade,town_square,{},ok,ok,True
+script-ch5_4.rpy,683,fade,town_square,{},ok,ok,True
+script-ch5_4.rpy,727,fade,black,{},ok,ok,True
+script-ch5_4.rpy,736,fade,room_bed,{},ok,ok,True
+script-ch5_4.rpy,785,fade,room_bed,{},ok,ok,True
+script-ch5_4.rpy,814,fade,room_bed,{},ok,ok,True
+script-ch5_4.rpy,853,fade,room_bed,{},ok,ok,True
+script-ch5_4.rpy,886,fade,room_bed,{},ok,ok,True
+script-ch5_4.rpy,926,fade,black,{},ok,ok,True
+script-ch5_4.rpy,935,fade,town,{},ok,ok,True
+script-ch5_4.rpy,985,fade,town,{},ok,ok,True
+script-ch5_4.rpy,1038,fade,town,{},ok,ok,True
+script-ch5_4.rpy,1080,fade,town,{},ok,ok,True
+script-ch5_4.rpy,1125,fade,town,"{'sprites': ['s 1', 'm 2 sad']}",ok,ok,True
+script-ch5_4.rpy,1224,fade,black,{},ok,ok,True
+script-ch5_5.rpy,40,fade,sky_evening,{'type': 'cg'},ok,ok,True
+script-ch5_5.rpy,52,flash,ha_naked,{'type': 'cg'},ok,ok,True
+script-ch5_5.rpy,145,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_5.rpy,148,dissolve,theatre_inside,{'hide': True},ok,ok,True
+script-ch5_5.rpy,174,fade,black,{},ok,ok,True
+script-ch5_5.rpy,180,fade,theatre_inside_2,{},ok,ok,True
+script-ch5_5.rpy,191,fade,black,{},ok,ok,True
+script-ch5_5.rpy,193,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,284,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,341,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,381,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,411,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,527,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,582,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,614,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,642,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,654,fade,black,{},ok,ok,True
+script-ch5_5.rpy,656,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch5_5.rpy,664,fade,black,{},ok,ok,True
+script-ch5_5.rpy,670,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,743,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,768,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,797,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,823,fade,theatre_inside,{},ok,ok,True
+script-ch5_5.rpy,898,fade,black,{},ok,ok,True
+script-ch5_6.rpy,64,fade,town_square,{},ok,ok,True
+script-ch5_6.rpy,85,fade,black,{},ok,ok,True
+script-ch5_6.rpy,94,fade,town_square,{},ok,ok,True
+script-ch5_6.rpy,116,fade,theatre_inside,{},ok,ok,True
+script-ch5_6.rpy,180,fade,theatre_inside,{},ok,ok,True
+script-ch5_6.rpy,208,fade,theatre_inside,{},ok,ok,True
+script-ch5_6.rpy,247,fade,theatre_inside,{},ok,ok,True
+script-ch5_6.rpy,283,fade,theatre_inside,{},ok,ok,True
+script-ch5_6.rpy,337,fade,black,{},ok,ok,True
+script-ch5_6.rpy,348,fade,theatre_entrance,{},ok,ok,True
+script-ch5_6.rpy,372,fade,theatre_entrance,{},ok,ok,True
+script-ch5_6.rpy,423,fade,theatre_entrance,{},ok,ok,True
+script-ch5_6.rpy,474,fade,theatre_entrance,"{'sprites': ['l 6', 'g 1']}",ok,ok,True
+script-ch5_6.rpy,522,fade,theatre_entrance,{},ok,ok,True
+script-ch5_6.rpy,589,fade,black,{},ok,ok,True
+script-ch5_6.rpy,600,fade,town,{},ok,ok,True
+script-ch5_6.rpy,657,fade,town,{},ok,ok,True
+script-ch5_6.rpy,688,fade,town,{},ok,ok,True
+script-ch5_6.rpy,720,fade,town,{},ok,ok,True
+script-ch5_6.rpy,755,fade,town,{},ok,ok,True
+script-ch5_6.rpy,795,fade,black,{},ok,ok,True
+script-ch5_6.rpy,806,fade,room_bed,{},ok,ok,True
+script-ch5_6.rpy,938,fade,room_bed,{},ok,ok,True
+script-ch5_6.rpy,980,fade,room_bed,{},ok,ok,True
+script-ch5_6.rpy,1005,fade,l_s_sylphid_2,{'type': 'cg'},ok,ok,True
+script-ch5_6.rpy,1020,fade,black,{},ok,ok,True
+script-ch5_6.rpy,1023,fade,room_bed,{},ok,ok,True
+script-ch5_6.rpy,1035,fade,room_bed,{},ok,ok,True
+script-ch5_6.rpy,1080,fade,room_bed,{},ok,ok,True
+script-ch5_6.rpy,1118,fade,black,{},ok,ok,True
+script-ch5_6.rpy,1129,fade,town,{},ok,ok,True
+script-ch5_6.rpy,1148,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_6.rpy,1152,dissolve,room_table,{'hide': True},ok,ok,True
+script-ch5_6.rpy,1225,fade,black,{},ok,ok,True
+script-ch5_7.rpy,5,fade,theatre_inside_2,{},ok,ok,True
+script-ch5_7.rpy,9,fade,black,{},ok,ok,True
+script-ch5_7.rpy,10,fade,theatre_inside,{},ok,ok,True
+script-ch5_7.rpy,62,fade,black,{},ok,ok,True
+script-ch5_7.rpy,79,fade,theatre_inside,{},ok,ok,True
+script-ch5_7.rpy,110,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_7.rpy,113,dissolve,sky_night,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_7.rpy,117,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_7.rpy,118,dissolve,l_dress,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_7.rpy,171,flash,theatre_inside_2,{},ok,ok,True
+script-ch5_7.rpy,180,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_7.rpy,182,dissolve,theatre_inside,{'hide': True},ok,ok,True
+script-ch5_7.rpy,231,fade,theatre_inside,{},ok,ok,True
+script-ch5_7.rpy,264,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_7.rpy,267,dissolve,sky_night,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_7.rpy,271,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_7.rpy,272,dissolve,si_dress,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch5_7.rpy,325,flash,theatre_inside_2,{},ok,ok,True
+script-ch5_7.rpy,334,dissolve,black,{'hide': True},ok,ok,True
+script-ch5_7.rpy,336,dissolve,theatre_inside,{'hide': True},ok,ok,True
+script-ch5_8.rpy,6,fade,theatre_inside,{},ok,ok,True
+script-ch5_8.rpy,35,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_8.rpy,39,fade,k_dress,{'type': 'cg'},ok,ok,True
+script-ch5_8.rpy,93,flash,theatre_inside_2,{},ok,ok,True
+script-ch5_8.rpy,98,fade,theatre_inside,{},ok,ok,True
+script-ch5_8.rpy,140,fade,theatre_inside,{},ok,ok,True
+script-ch5_8.rpy,169,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_8.rpy,173,fade,t_dress,{'type': 'cg'},ok,ok,True
+script-ch5_8.rpy,226,flash,theatre_inside_2,{},ok,ok,True
+script-ch5_8.rpy,231,fade,theatre_inside,{},ok,ok,True
+script-ch5_9.rpy,16,fade,theatre_inside,{},ok,ok,True
+script-ch5_9.rpy,35,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_9.rpy,40,dissolve,ha_dress,{'type': 'cg'},ok,ok,True
+script-ch5_9.rpy,93,flash,theatre_inside_2,{},ok,ok,True
+script-ch5_9.rpy,100,fade,theatre_inside,{},ok,ok,True
+script-ch5_9.rpy,156,fade,theatre_inside,{},ok,ok,True
+script-ch5_9.rpy,182,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch5_9.rpy,187,dissolve,h_dress,{'type': 'cg'},ok,ok,True
+script-ch5_9.rpy,241,flash,theatre_inside_2,{},ok,ok,True
+script-ch5_9.rpy,248,fade,theatre_inside,{},ok,ok,True
+script-ch6_1.rpy,8,dissolve,sky,{'type': 'cg'},ok,ok,True
+script-ch6_1.rpy,20,dissolve,room_bed,{},ok,ok,True
+script-ch6_1.rpy,266,fade,room_bed_evening,{},ok,ok,True
+script-ch6_1.rpy,493,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch6_1.rpy,498,fade,room_bed_night,{},ok,ok,True
+script-ch6_1.rpy,556,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch6_1.rpy,562,fade,room_bed,{},ok,ok,True
+script-ch6_1.rpy,629,fade,black,{},ok,ok,True
+script-ch6_1.rpy,649,fade,town_square,{},ok,ok,True
+script-ch6_1.rpy,799,fade,cafe_entrance,{},ok,ok,True
+script-ch6_1.rpy,924,fade,forest,{},ok,ok,True
+script-ch6_1.rpy,1060,fade,town,{},ok,ok,True
+script-ch6_1.rpy,1196,fade,black,{},ok,ok,True
+script-ch6_2.rpy,7,fade,town,{},ok,ok,True
+script-ch6_2.rpy,71,fade,town_square,{},ok,ok,True
+script-ch6_2.rpy,92,fade,town_square,{},ok,ok,True
+script-ch6_2.rpy,115,fade,town_square,{},ok,ok,True
+script-ch6_2.rpy,145,fade,town_square,{},ok,ok,True
+script-ch6_2.rpy,174,fade,town_square,{},ok,ok,True
+script-ch6_2.rpy,189,fade,cafe,{},ok,ok,True
+script-ch6_2.rpy,201,dissolve,h_table,{'type': 'cg'},ok,ok,True
+script-ch6_2.rpy,218,dissolve,h_table_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch6_2.rpy,224,dissolve,h_table,{'type': 'cg'},ok,ok,True
+script-ch6_2.rpy,230,dissolve,h_table_2,{'type': 'cg'},ok,ok,True
+script-ch6_2.rpy,235,dissolve,h_table,{'type': 'cg'},ok,ok,True
+script-ch6_2.rpy,330,dissolve,black,{'hide': True},ok,ok,True
+script-ch6_2.rpy,335,fade,town_square_night,{},ok,ok,True
+script-ch6_2.rpy,375,fade,room_bed_night,{},ok,ok,True
+script-ch6_2.rpy,408,fade,room_bed_night,{},ok,ok,True
+script-ch6_2.rpy,425,fade,room_bed_night,{},ok,ok,True
+script-ch6_2.rpy,442,fade,room_bed_night,{},ok,ok,True
+script-ch6_2.rpy,463,fade,room_bed_night,{},ok,ok,True
+script-ch6_3.rpy,22,fade,black,{},ok,ok,True
+script-ch6_3.rpy,31,fade,black,{},ok,ok,True
+script-ch6_3.rpy,45,fade,room_bed_night,{},ok,ok,True
+script-ch6_3.rpy,105,fade,town_night,{},ok,ok,True
+script-ch6_3.rpy,156,fade,town_night,{},ok,ok,True
+script-ch6_3.rpy,176,fade,town_night,{},ok,ok,True
+script-ch6_3.rpy,198,fade,town_night,{},ok,ok,True
+script-ch6_3.rpy,217,fade,town_night,{},ok,ok,True
+script-ch6_3.rpy,231,dissolve,h_ring_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch6_3.rpy,236,dissolve,h_ring,{'type': 'cg'},ok,ok,True
+script-ch6_3.rpy,242,dissolve,h_ring_2,{'type': 'cg'},ok,ok,True
+script-ch7_1.rpy,73,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,222,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,266,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,310,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,349,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,433,fade,black,{},ok,ok,True
+script-ch7_1.rpy,442,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,667,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,709,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,757,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,808,fade,room_bed,{},ok,ok,True
+script-ch7_1.rpy,842,fade,black,{},ok,ok,True
+script-ch7_1.rpy,851,fade,theatre_inside_2,{},ok,ok,True
+script-ch7_1.rpy,858,fade,theatre_inside,{},ok,ok,True
+script-ch7_1.rpy,945,dissolve,black,{'hide': True},ok,ok,True
+script-ch7_1.rpy,951,dissolve,h_w_2,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch7_1.rpy,1006,fade,theatre_inside,{},ok,ok,True
+script-ch7_1.rpy,1035,fade,theatre_inside,{},ok,ok,True
+script-ch7_1.rpy,1070,fade,theatre_inside,{},ok,ok,True
+script-ch7_1.rpy,1098,fade,theatre_inside,{},ok,ok,True
+script-ch7_2.rpy,51,fade,theatre_inside,{},ok,ok,True
+script-ch7_2.rpy,121,fade,black,{},ok,ok,True
+script-ch7_2.rpy,135,fade,theatre_inside,{},ok,ok,True
+script-ch7_2.rpy,215,fade,theatre_inside,{},ok,ok,True
+script-ch7_2.rpy,244,fade,theatre_inside,{},ok,ok,True
+script-ch7_2.rpy,281,fade,theatre_inside,{},ok,ok,True
+script-ch7_2.rpy,313,fade,theatre_inside,{},ok,ok,True
+script-ch7_2.rpy,427,fade,black,{},ok,ok,True
+script-ch7_2.rpy,436,fade,theatre_entrance_night,{},ok,ok,True
+script-ch7_2.rpy,462,dissolve,black,{'hide': True},ok,ok,True
+script-ch7_2.rpy,467,dissolve,terrorist,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch7_2.rpy,483,dissolve,terrorist3,{'type': 'cg'},ok,ok,True
+script-ch7_2.rpy,499,dissolve,black,{'hide': True},ok,ok,True
+script-ch7_2.rpy,504,dissolve,theatre_entrance_night,{'hide': True},ok,ok,True
+script-ch7_2.rpy,532,fade,theatre_entrance_night,{},ok,ok,True
+script-ch7_2.rpy,564,fade,theatre_entrance_night,{},ok,ok,True
+script-ch7_2.rpy,590,fade,theatre_entrance_night,{},ok,ok,True
+script-ch7_2.rpy,619,fade,theatre_entrance_night,{},ok,ok,True
+script-ch7_2.rpy,796,fade,black,{},ok,ok,True
+script-ch7_3.rpy,51,fade,theatre_entrance_night,{},ok,ok,True
+script-ch7_3.rpy,121,fade,town_square_night,{},ok,ok,True
+script-ch7_3.rpy,125,fade,town_night,{},ok,ok,True
+script-ch7_3.rpy,129,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,180,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,230,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,281,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,324,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,429,fade,black,{},ok,ok,True
+script-ch7_3.rpy,445,fade,black,{},ok,ok,True
+script-ch7_3.rpy,452,fade,black,{},ok,ok,True
+script-ch7_3.rpy,465,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch7_3.rpy,482,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,542,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,582,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,630,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,659,fade,room_bed_night,{},ok,ok,True
+script-ch7_3.rpy,734,fade,black,{},ok,ok,True
+script-ch8_1.rpy,39,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,59,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,141,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,178,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,223,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,304,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,382,fade,black,{},ok,ok,True
+script-ch8_1.rpy,388,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,474,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,654,fade,black,{},ok,ok,True
+script-ch8_1.rpy,660,fade,room_bed,{},ok,ok,True
+script-ch8_1.rpy,677,fade,h_bed,{'type': 'cg'},ok,ok,True
+script-ch8_1.rpy,713,fade,black,{},ok,ok,True
+script-ch8_1.rpy,719,fade,h_bed,{'type': 'cg'},ok,ok,True
+script-ch8_1.rpy,728,fade,h_bed_2,{'type': 'cg'},ok,ok,True
+script-ch8_1.rpy,742,fade,room_bed_evening,{},ok,ok,True
+script-ch8_1.rpy,819,fade,room_bed_evening,{},ok,ok,True
+script-ch8_1.rpy,848,fade,room_bed_evening,{},ok,ok,True
+script-ch8_1.rpy,881,fade,room_bed_evening,{},ok,ok,True
+script-ch8_1.rpy,910,fade,room_bed_evening,{},ok,ok,True
+script-ch8_2.rpy,20,fade,room_bed_evening,{},ok,ok,True
+script-ch8_2.rpy,28,dissolve,h_kiss,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch8_2.rpy,53,fade,room_bed_evening,{},ok,ok,True
+script-ch8_2.rpy,77,fade,room_bed_evening,{},ok,ok,True
+script-ch8_2.rpy,97,fade,room_bed_evening,{},ok,ok,True
+script-ch8_2.rpy,129,dissolve,ready_to_blow,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch8_2.rpy,160,flash,black,{},ok,ok,True
+script-ch8_2.rpy,170,fade,room_bed_night,{},ok,ok,True
+script-ch8_2.rpy,411,fade,room_bed_night,{},ok,ok,True
+script-ch8_2.rpy,645,fade,room_bed_night,{},ok,ok,True
+script-ch8_2.rpy,677,fade,room_bed_night,{},ok,ok,True
+script-ch8_3.rpy,15,fade,room_bed_night,{},ok,ok,True
+script-ch8_3.rpy,60,fade,sky_night,{'type': 'cg'},ok,ok,True
+script-ch8_3.rpy,82,fade,room_bed_night,{},ok,ok,True
+script-ch8_3.rpy,126,fade,room_bed_night,{},ok,ok,True
+script-ch8_3.rpy,256,fade,black,{},ok,ok,True
+script-ch8_3.rpy,257,fade,room_bed_night,{},ok,ok,True
+script-ch8_3.rpy,304,dissolve,black,{'hide': True},ok,ok,True
+script-ch8_3.rpy,305,dissolve,sky_night,"{'hide': True, 'type': 'cg'}",ok,ok,True
+script-ch8_3.rpy,308,flash,sky,{'type': 'cg'},ok,ok,True
+script-ch8_3.rpy,310,dissolve,town_square_ruined,{'hide': True},ok,ok,True
+script-ch8_3.rpy,348,fade,black,{},ok,ok,True
+script-ch8_3.rpy,352,fade,royal_hallway,{},ok,ok,True
+script-ch8_3.rpy,475,fade,tower,{},ok,ok,True
+script-ch8_3.rpy,499,dissolve,cat_ak,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch8_3.rpy,582,fade,tower,{},ok,ok,True
+script-ch8_3.rpy,748,fade,black,{},ok,ok,True
+script-ch8_3.rpy,749,fade,tower,{},ok,ok,True
+script-ch8_3.rpy,813,dissolve,l_cast,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch8_3.rpy,824,flash,l_cast_2,{'type': 'cg'},ok,ok,True
+script-ch8_3.rpy,864,fade,tower,{},ok,ok,True
+script-ch8_3.rpy,921,dissolve,black,{},ok,ok,True
+script-ch9_1.rpy,44,fade,louise_room_night,{},ok,ok,True
+script-ch9_1.rpy,248,fade,yard_night,{},ok,ok,True
+script-ch9_1.rpy,293,dissolve,h_seat_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch9_1.rpy,303,dissolve,h_seat_2,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,311,dissolve,h_seat_3,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,358,dissolve,h_seat,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,372,dissolve,h_seat_3,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,394,dissolve,h_seat_2,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,400,dissolve,h_seat,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,417,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,438,dissolve,sky,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,447,fade,town_square,{},ok,ok,True
+script-ch9_1.rpy,557,fade,sky,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,574,fade,royal_reception_room,{},ok,ok,True
+script-ch9_1.rpy,662,dissolve,h_kiss_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+script-ch9_1.rpy,680,dissolve,h_kiss_3,{'type': 'cg'},ok,ok,True
+script-ch9_1.rpy,695,fade,royal_reception_room,{},ok,ok,True
+script-ch9_1.rpy,876,fade,black,{},ok,ok,True
+attention.rpy,23,fade,black,{},ok,ok,True
+script-ch11_extra.rpy,15,fade,hallway_down,{},ok,ok,True
+script-ch11_extra.rpy,131,fade,classroom,{},ok,ok,True
+script-ch11_extra.rpy,233,fade,yard,{},ok,ok,True
+script-ch11_extra.rpy,362,fade,hallway,{},ok,ok,True
+script-ch11_extra.rpy,367,fade,dining_hall,{},ok,ok,True
+script-ch11_extra.rpy,466,fade,town,{},ok,ok,True
+script-ch11_extra.rpy,550,fade,town,{},ok,ok,True
+script-ch11_extra.rpy,563,fade,cafe_entrance,{},ok,ok,True
+script-ch11_extra.rpy,599,fade,cafe_entrance,{},ok,ok,True
+script-ch11_extra.rpy,637,fade,cafe_entrance,{},ok,ok,True
+script-ch11_extra.rpy,654,fade,forest,{},ok,ok,True
+script-ch11_extra.rpy,731,fade,town,{},ok,ok,True
+script-ch11_extra.rpy,735,fade,theatre_entrance,{},ok,ok,True
+sp90.rpy,11,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,38,dissolve,l_stepon_s,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,99,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,126,dissolve,l_stepon_s,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,183,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,210,dissolve,l_stepon_s,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,280,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,322,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,354,dissolve,s_dog,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,375,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,403,dissolve,s_dog,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,428,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,465,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,495,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,531,dissolve,s_tied,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,576,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,598,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,635,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,645,fade,hallway,{},ok,ok,True
+sp90.rpy,680,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,724,dissolve,l_door,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,757,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,813,dissolve,s_dress,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,834,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,858,dissolve,s_dress_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,879,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,922,dissolve,s_dress_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,955,fade,hallway,{},ok,ok,True
+sp90.rpy,1092,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,1112,dissolve,l_whip,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,1149,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,1199,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,1223,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,1251,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1285,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1319,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1368,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1451,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,1476,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,1482,dissolve,l_stepon_s_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,1515,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,1521,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1544,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,1606,dissolve,l_stepon_s_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,1622,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1656,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1690,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1748,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1766,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,1793,flash,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1829,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1835,dissolve,l_stepon_s_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,1878,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1917,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,1943,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,1989,dissolve,l_stepon_s_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,2005,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,2042,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,2087,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,2133,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,2220,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2249,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2259,dissolve,l_stepon_s_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,2278,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2304,dissolve,l_stepon_s,{'type': 'cg'},ok,ok,True
+sp90.rpy,2327,dissolve,l_stepon_s_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2389,dissolve,l_stepon_s_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,2405,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,2439,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,2470,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,2493,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,2499,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2571,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2599,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2626,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2632,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2645,dissolve,s_dog_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,2659,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2704,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,2736,dissolve,s_dog_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,2760,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2774,dissolve,s_dog_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,2784,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2803,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2826,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2861,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2898,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2937,dissolve,s_dog_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,2967,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,2985,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,3018,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3040,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,3081,dissolve,s_dog_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,3097,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3103,dissolve,s_dog_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,3113,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3134,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3153,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3166,dissolve,s_dog_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,3176,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,3211,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3256,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3282,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3300,dissolve,s_dog_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,3313,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3328,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3347,dissolve,s_dog,{'type': 'cg'},ok,ok,True
+sp90.rpy,3356,fade,hallway,{},ok,ok,True
+sp90.rpy,3502,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3525,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3564,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3605,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3611,dissolve,s_tied_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,3635,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,3700,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,3737,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,3774,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,3811,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,3834,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,3864,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3887,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3914,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3945,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,3951,dissolve,s_tied,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,3971,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,3992,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,3995,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4014,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4029,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4032,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4058,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4073,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4096,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4141,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4153,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4170,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4201,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4205,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4236,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4246,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4269,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4272,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4317,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4354,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4381,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4384,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4394,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4413,dissolve,s_tied,{'type': 'cg'},ok,ok,True
+sp90.rpy,4435,dissolve,s_tied_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4484,fade,sky,{'type': 'cg'},ok,ok,True
+sp90.rpy,4510,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4529,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4551,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4570,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4606,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4641,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4664,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4695,dissolve,ready_to_blow,{'type': 'cg'},ok,ok,True
+sp90.rpy,4701,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,4730,dissolve,l_door_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,4740,dissolve,l_door_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,4773,fade,hallway,{},ok,ok,True
+sp90.rpy,4778,dissolve,k_hug_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,4801,fade,hallway,{},ok,ok,True
+sp90.rpy,4806,dissolve,k_hug_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,4833,fade,hallway,{},ok,ok,True
+sp90.rpy,4838,dissolve,k_hug_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,4871,dissolve,k_hug_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,4892,dissolve,k_hug_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,4906,dissolve,l_door_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,4926,dissolve,l_door_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,4949,dissolve,k_hug_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,4971,dissolve,l_door_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,4996,dissolve,l_door_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5023,dissolve,k_hug_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5048,dissolve,l_door_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,5065,dissolve,l_door_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5096,dissolve,l_door_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5113,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5142,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5171,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5203,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5245,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5272,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5307,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5334,dissolve,l_door,{'type': 'cg'},ok,ok,True
+sp90.rpy,5338,dissolve,l_door_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5380,dissolve,l_door_3,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,5403,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5438,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5466,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5497,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5549,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5603,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5645,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5687,dissolve,s_dress,{'type': 'cg'},ok,ok,True
+sp90.rpy,5690,fade,white,{},ok,ok,True
+sp90.rpy,5704,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5718,dissolve,s_dress_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5733,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5747,dissolve,s_dress_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5762,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5768,dissolve,s_dress_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5783,dissolve,s_dress_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5789,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5807,dissolve,s_dress_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5833,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5865,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5900,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5906,dissolve,s_dress_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5927,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5945,dissolve,s_dress_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,5959,dissolve,s_dress_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,5996,fade,hallway,{},ok,ok,True
+sp90.rpy,6046,fade,hallway,{},ok,ok,True
+sp90.rpy,6087,fade,hallway,{},ok,ok,True
+sp90.rpy,6122,fade,hallway,{},ok,ok,True
+sp90.rpy,6194,fade,hallway,{},ok,ok,True
+sp90.rpy,6248,dissolve,white,{'hide': True},ok,ok,True
+sp90.rpy,6261,fade,hallway,{},ok,ok,True
+sp90.rpy,6307,dissolve,white,{'hide': True},ok,ok,True
+sp90.rpy,6320,fade,hallway,{},ok,ok,True
+sp90.rpy,6371,dissolve,white,{'hide': True},ok,ok,True
+sp90.rpy,6386,dissolve,black,{},ok,ok,True
+sp90.rpy,6403,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6409,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6443,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6457,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6476,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6505,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6524,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6537,dissolve,l_whip,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,6567,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6598,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6636,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6642,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6652,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6682,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6688,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6714,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6730,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6756,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6770,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6801,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6807,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6850,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6918,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6932,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,6951,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,6965,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,6995,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,7026,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7042,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7055,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7081,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7103,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7129,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7143,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7169,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7172,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7213,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7235,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7245,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,7275,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7281,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7298,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7320,dissolve,l_whip_3,{'type': 'cg'},ok,ok,True
+sp90.rpy,7326,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,7355,dissolve,l_whip_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp90.rpy,7369,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7383,dissolve,l_whip,{'type': 'cg'},ok,ok,True
+sp90.rpy,7401,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp90.rpy,7416,dissolve,l_whip_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,11,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,45,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,71,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,117,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,159,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,204,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,240,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,273,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,301,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,337,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,357,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,411,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,457,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,473,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,497,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,517,fade,white,{},ok,ok,True
+sp91.rpy,526,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,554,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,581,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,587,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,606,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,658,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,677,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,713,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,773,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,811,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,863,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,899,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,923,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,975,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,996,fade,dining_hall,{},ok,ok,True
+sp91.rpy,1081,dissolve,l_feed,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,1116,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1122,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,1158,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1164,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,1200,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1222,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1244,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1270,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,1303,fade,dining_hall,{},ok,ok,True
+sp91.rpy,1322,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1349,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1384,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1423,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1432,fade,dining_hall,{},ok,ok,True
+sp91.rpy,1449,dissolve,l_feed,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,1541,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1555,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1591,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1616,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1622,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1632,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1651,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1656,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1694,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1720,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1734,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp91.rpy,1758,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1777,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1796,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1817,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1846,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1852,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1877,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1900,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1906,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1916,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1939,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1944,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,1960,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1979,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,1995,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2009,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,2019,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2034,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2040,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,2060,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2085,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2121,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2164,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2170,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,2180,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2195,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2201,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,2227,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2242,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2258,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2284,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2306,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2332,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2335,dissolve,l_ear_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,2347,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2376,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2382,dissolve,l_ear_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,2392,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2411,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2421,dissolve,l_ear_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,2429,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2435,dissolve,l_ear_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,2451,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2461,dissolve,l_ear_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,2479,dissolve,l_ear,{'type': 'cg'},ok,ok,True
+sp91.rpy,2485,dissolve,l_ear_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,2507,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2534,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2571,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2598,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2629,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2658,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,2683,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2712,dissolve,l_s_sleep,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,2746,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2798,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,2814,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,2833,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,2860,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,2903,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,2907,dissolve,l_s_sleep_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,2952,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2962,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,2989,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,3035,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,3067,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,3106,fade,sky_night,{'type': 'cg'},ok,ok,True
+sp91.rpy,3123,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3158,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3202,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3244,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3283,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3328,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3383,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3422,dissolve,l_s_sleep,{'type': 'cg'},ok,ok,True
+sp91.rpy,3438,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3477,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3516,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3551,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3568,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3655,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3665,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3703,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3751,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3765,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3799,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3813,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3833,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3855,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3870,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3881,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3898,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3910,dissolve,l_swimsuit_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,3925,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,3928,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3942,dissolve,l_swimsuit_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,3952,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,3997,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,4023,dissolve,l_swimsuit_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4029,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4048,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,4054,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4077,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,4095,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4122,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4125,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,4149,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4163,dissolve,l_swimsuit_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4183,fade,white,{},ok,ok,True
+sp91.rpy,4185,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4227,fade,white,{},ok,ok,True
+sp91.rpy,4229,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4264,fade,white,{},ok,ok,True
+sp91.rpy,4266,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4309,fade,white,{},ok,ok,True
+sp91.rpy,4311,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4340,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,4374,dissolve,l_swimsuit_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4388,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,4406,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4427,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4474,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4515,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4524,dissolve,l_swimsuit_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4538,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4557,dissolve,l_swimsuit_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4560,fade,white,{},ok,ok,True
+sp91.rpy,4564,dissolve,l_swimsuit,{'type': 'cg'},ok,ok,True
+sp91.rpy,4580,dissolve,l_swimsuit_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4601,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4607,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4625,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4647,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4653,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4667,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4687,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4697,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4720,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4726,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4738,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4748,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4769,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4775,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4789,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4808,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4814,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4828,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4845,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4851,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4861,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4874,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4889,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,4899,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4923,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4941,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4960,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4970,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,4989,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,4995,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5001,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5021,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5035,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5041,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5098,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5120,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5134,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5153,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5175,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5189,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5212,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5242,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5248,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5263,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5279,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5293,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5309,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5315,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5325,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5340,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5346,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5364,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5379,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5385,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5421,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5431,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5467,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5503,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5539,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5574,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5597,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5606,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5620,dissolve,s_l_lie,{'type': 'cg'},ok,ok,True
+sp91.rpy,5638,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5648,dissolve,s_l_lie_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5654,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5677,dissolve,s_l_lie_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,5694,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5725,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5750,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5780,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5786,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,5841,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,5855,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,5873,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,5891,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,5912,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,5929,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,5962,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,5982,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6013,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6044,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6079,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6085,dissolve,l_s_stick,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,6121,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,6136,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,6145,fade,sky,{'type': 'cg'},ok,ok,True
+sp91.rpy,6162,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,6172,fade,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6202,fade,sky,{'type': 'cg'},ok,ok,True
+sp91.rpy,6219,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,6236,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,6260,fade,sky,{'type': 'cg'},ok,ok,True
+sp91.rpy,6277,fade,sky,{'type': 'cg'},ok,ok,True
+sp91.rpy,6292,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6333,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6376,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6403,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6410,dissolve,l_s_stick,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,6441,dissolve,l_s_stick_3,{'type': 'cg'},ok,ok,True
+sp91.rpy,6451,dissolve,l_s_stick_4,{'type': 'cg'},ok,ok,True
+sp91.rpy,6488,dissolve,l_s_stick_4,{'type': 'cg'},ok,ok,True
+sp91.rpy,6493,dissolve,l_s_stick_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6501,dissolve,l_s_stick,{'type': 'cg'},ok,ok,True
+sp91.rpy,6510,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,6554,fade,white,{},ok,ok,True
+sp91.rpy,6567,dissolve,l_s_stick_4,{'type': 'cg'},ok,ok,True
+sp91.rpy,6583,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,6601,fade,white,{},ok,ok,True
+sp91.rpy,6619,dissolve,l_s_stick_4,{'type': 'cg'},ok,ok,True
+sp91.rpy,6635,dissolve,ready_to_blow_2,"{'type': 'cg', 'hide': True}",ok,ok,True
+sp91.rpy,6655,flash,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp91.rpy,6675,fade,white,{},ok,ok,True
+sp91.rpy,6677,fade,sky,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,13,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,49,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,87,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,126,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,174,dissolve,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,180,fade,dining_hall,{},ok,ok,True
+sp_d1.rpy,239,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,273,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,279,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,319,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,325,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,346,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,370,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,392,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,414,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,424,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,434,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp_d1.rpy,452,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,5,fade,ready_to_blow_2,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,88,fade,dining_hall,{},ok,ok,True
+sp_l1.rpy,147,fade,l_feed,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,165,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,188,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,216,dissolve,l_feed,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,232,dissolve,l_feed_2,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,251,dissolve,l_feed_3,{'type': 'cg'},ok,ok,True
+sp_l1.rpy,274,fade,dining_hall,{'sprites': 's 3 sad'},ok,ok,True
