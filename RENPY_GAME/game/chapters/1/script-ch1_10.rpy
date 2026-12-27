@@ -118,31 +118,7 @@ label date_louise_1:
             $ show_sprites(("l 6 angry", "s 3 shy"))
             voice "ch1.10_l_009"
             l "Ugh… It's fine! Just stay quiet!"
-            
 
-        "I don't really get it.":
-            voice "ch1.10_s_012"
-            s "I don't really get it."
-
-            $ show_sprites(("l 6 sad", "s 1 sad"))
-            voice "ch1.10_l_011"
-            l "…Huh?{#a?}"
-
-            $ update_sympathy(-10, char_key="louise")
-
-            voice "ch1.10_s_013"
-            s "I mean, I don't know anything about women's clothes, so when you ask me what I think, I just don't know what to tell you."
-
-            voice "ch1.10_l_012"
-            l "S-Surely you have something to say. Like, 'You look cute,' 'You look pretty,' or 'It suits you'—something like that."
-
-            $ show_sprites(("l 6 sad", "s 3 sad"))
-            voice "ch1.10_s_014"
-            s "But what am I supposed to say?"
-
-            $ show_sprites(("l 6 angry", "s 3 sad"))
-            voice "ch1.10_l_013"
-            l "Ugh… that's enough! You're so dense!"
 
         "You don't seem like Louise.":
             $ show_sprites(("l 6 sad", "s 1"))
@@ -172,6 +148,30 @@ label date_louise_1:
 
             voice "ch1.10_l_017"
             l "I went out of my way to show you my new outfit, and that's all you have to say!?"
+
+        "I don't really get it.":
+            voice "ch1.10_s_012"
+            s "I don't really get it."
+
+            $ show_sprites(("l 6 sad", "s 1 sad"))
+            voice "ch1.10_l_011"
+            l "…Huh?{#a?}"
+
+            $ update_sympathy(-10, char_key="louise")
+
+            voice "ch1.10_s_013"
+            s "I mean, I don't know anything about women's clothes, so when you ask me what I think, I just don't know what to tell you."
+
+            voice "ch1.10_l_012"
+            l "S-Surely you have something to say. Like, 'You look cute,' 'You look pretty,' or 'It suits you'—something like that."
+
+            $ show_sprites(("l 6 sad", "s 3 sad"))
+            voice "ch1.10_s_014"
+            s "But what am I supposed to say?"
+
+            $ show_sprites(("l 6 angry", "s 3 sad"))
+            voice "ch1.10_l_013"
+            l "Ugh… that's enough! You're so dense!"
 
     $ show_sprites(("l 6 angry", "s 1 sad"))
     voice "ch1.10_s_010"
@@ -283,27 +283,6 @@ label date_siesta_1:
             voice "ch1.10_s_031"
             s "Huh? Yeah, I'll look forward to it."
 
-        "Is that delicious?":
-            voice "ch1.10_s_033"
-            s "Is that tasty?"
-
-            voice "ch1.10_si_014"
-            si "It is. It's just right. I'll make some for you next time."
-
-            voice "ch1.10_s_034"
-            s "Really? Is that okay?"
-
-            $ show_sprites(("si 4 shy", "s 1"))
-            voice "ch1.10_si_015"
-            si "Yes. You seem to enjoy the dishes from my hometown, Saito-san."
-
-            $ show_sprites(("si 4 happy", "s 1"))
-            voice "ch1.10_si_016"
-            si "I know quite a few wild-vegetable recipes that my mother and the others taught me, so I can make all sorts of things."
-
-            voice "ch1.10_s_035"
-            s "Oh, that's something to look forward to."
-
         "So you're a thrifty person.":
             voice "ch1.10_s_036"
             s "You're pretty thrifty, Siesta."
@@ -329,6 +308,27 @@ label date_siesta_1:
             $ show_sprites(("si 4 sad", "s 1"))
             voice "ch1.10_si_019"
             si "I see… I thought this was just normal."
+
+        "Is that delicious?":
+            voice "ch1.10_s_033"
+            s "Is that tasty?"
+
+            voice "ch1.10_si_014"
+            si "It is. It's just right. I'll make some for you next time."
+
+            voice "ch1.10_s_034"
+            s "Really? Is that okay?"
+
+            $ show_sprites(("si 4 shy", "s 1"))
+            voice "ch1.10_si_015"
+            si "Yes. You seem to enjoy the dishes from my hometown, Saito-san."
+
+            $ show_sprites(("si 4 happy", "s 1"))
+            voice "ch1.10_si_016"
+            si "I know quite a few wild-vegetable recipes that my mother and the others taught me, so I can make all sorts of things."
+
+            voice "ch1.10_s_035"
+            s "Oh, that's something to look forward to."
 
     $ show_sprites(("si 1", "s 1"))
     voice "ch1.10_si_012"
@@ -419,7 +419,7 @@ label date_tabitha_1:
             voice "ch1.10_s_048"
             s "Then I'll watch you for a while so I can get a feel for your pace, Tabitha."
 
-                
+
             voice "ch1.10_t_007"
             t "…Yes."
 
@@ -451,6 +451,62 @@ label date_tabitha_1:
             t "…"
 
             th "Somehow, I feel like just watching Tabitha read like this isn't such a bad idea."
+
+            play sound read
+            t "…"
+
+        "Let me hold you.":
+            voice "ch1.10_s_059"
+            s "Want me to carry you?"
+
+            voice "ch1.10_t_011"
+            t "…No."
+
+            $ update_sympathy(-15, char_key="tabitha")
+
+            voice "ch1.10_s_060"
+            s "Don't be shy."
+
+            voice "ch1.10_t_012"
+            t "…I'm not."
+
+            voice "ch1.10_s_061"
+            s "All right! Up you go."
+
+            $ fade_fx("room")
+            t "…"
+
+            voice "ch1.10_s_062"
+            s "How's this?"
+
+            play sound read
+            t "…"
+
+            s "…"
+
+            play sound read
+            t "…"
+
+            s "…"
+
+            play sound read
+            t "…"
+
+            s "…"
+
+            voice "ch1.10_t_013"
+            t "…It's hard to read."
+
+            voice "ch1.10_s_063"
+            s "I see.{#ver2}"
+
+            voice "ch1.10_t_014"
+            t "…Put me down."
+
+            voice "ch1.10_s_064"
+            s "Okay."
+
+            $ fade_fx("t_library_read", type="cg")
 
             play sound read
             t "…"
@@ -520,62 +576,6 @@ label date_tabitha_1:
             t "…"
 
             $ fade_fx("t_library_read", type="cg")
-               
-        "Let me hold you.":
-            voice "ch1.10_s_059"
-            s "Want me to carry you?"
-
-            voice "ch1.10_t_011"
-            t "…No."
-
-            $ update_sympathy(-15, char_key="tabitha")
-
-            voice "ch1.10_s_060"
-            s "Don't be shy."
-
-            voice "ch1.10_t_012"
-            t "…I'm not."
-
-            voice "ch1.10_s_061"
-            s "All right! Up you go."
-
-            $ fade_fx("room")
-            t "…"
-
-            voice "ch1.10_s_062"
-            s "How's this?"
-
-            play sound read 
-            t "…"
-
-            s "…"
-
-            play sound read 
-            t "…"
-
-            s "…"
-
-            play sound read 
-            t "…"
-
-            s "…"
-
-            voice "ch1.10_t_013"
-            t "…It's hard to read."
-
-            voice "ch1.10_s_063"
-            s "I see.{#ver2}"
-
-            voice "ch1.10_t_014"
-            t "…Put me down."
-
-            voice "ch1.10_s_064"
-            s "Okay."
-
-            $ fade_fx("t_library_read", type="cg")
-
-            play sound read
-            t "…"
 
     play sound read
     t "…"
@@ -737,33 +737,6 @@ label date_kirche_1:
 
             $ show_sprites(("k 4 happy", "s 1"))
 
-        "What do you think of me?":
-            voice "ch1.10_s_082"
-            s "What do you think of me?"
-
-            $ show_sprites(("k 4 happy", "s 1"))
-            voice "ch1.10_k_020"
-            k "Oh, are you curious?"
-
-            $ update_sympathy(10, char_key="kirche")
-
-            voice "ch1.10_s_083"
-            s "Hmm, I guess so."
-
-            $ show_sprites(("k 4 shy", "s 1"))
-            voice "ch1.10_k_021"
-            k "Well, I like you. I really like you."
-
-            $ show_sprites(("k 4 shy", "s 3 shy"))
-            voice "ch1.10_s_084"
-            s "Seriously?"
-
-            $ show_sprites(("k 1", "s 3 shy"))
-            voice "ch1.10_k_022"
-            k "Oh, you silly. I'm always serious. Of course, it all depends on how you feel, Darling."
-
-            $ show_sprites(("k 4 happy", "s 3 shy"))
-
         "Have you ever truly fallen in love with someone?":
             voice "ch1.10_s_085"
             s "Kirche, have you ever truly fallen in love with someone?"
@@ -797,7 +770,34 @@ label date_kirche_1:
 
             $ show_sprites(("k 4 happy", "s 1"))
 
-        
+
+        "What do you think of me?":
+            voice "ch1.10_s_082"
+            s "What do you think of me?"
+
+            $ show_sprites(("k 4 happy", "s 1"))
+            voice "ch1.10_k_020"
+            k "Oh, are you curious?"
+
+            $ update_sympathy(10, char_key="kirche")
+
+            voice "ch1.10_s_083"
+            s "Hmm, I guess so."
+
+            $ show_sprites(("k 4 shy", "s 1"))
+            voice "ch1.10_k_021"
+            k "Well, I like you. I really like you."
+
+            $ show_sprites(("k 4 shy", "s 3 shy"))
+            voice "ch1.10_s_084"
+            s "Seriously?"
+
+            $ show_sprites(("k 1", "s 3 shy"))
+            voice "ch1.10_k_022"
+            k "Oh, you silly. I'm always serious. Of course, it all depends on how you feel, Darling."
+
+            $ show_sprites(("k 4 happy", "s 3 shy"))
+
     voice "ch1.10_k_019"
     k "Anyway, let's go check out that shop over there next. There's a clothing store I like."
 
@@ -893,6 +893,22 @@ label date_haruna_1:
             voice "ch1.10_s_101-2"
             s "The sky?"
 
+        "You were looking at the night sky.":
+            voice "ch1.10_s_107"
+            s "You were looking at the night sky.{#var2}"
+
+            $ show_sprites(("ha 4 happy", "s 1"))
+            voice "ch1.10_ha_012"
+            ha "Wow, Hiraga-kun, how did you know?"
+
+            $ update_sympathy(10, char_key="haruna")
+
+            voice "ch1.10_s_108"
+            s "I know the feeling. I was like that every day when I first came to this world, too."
+
+            voice "ch1.10_ha_013"
+            ha "Ah… I see.{#ver2}"
+
         "I don't know.":
             voice "ch1.10_s_106"
             s "I don't know."
@@ -910,26 +926,10 @@ label date_haruna_1:
             $ show_sprites(("ha 4 sad", "s 1 sad"))
             voice "ch1.10_s_101"
             s "The sky?"
-                
+
             $ show_sprites(("ha 4", "s 1 sad"))
             voice "ch1.10_ha_014"
             ha "That's right. I was looking at the moon in the night sky."
-
-        "You were looking at the night sky.":
-            voice "ch1.10_s_107"
-            s "You were looking at the night sky.{#var2}" 
-
-            $ show_sprites(("ha 4 happy", "s 1"))
-            voice "ch1.10_ha_012"
-            ha "Wow, Hiraga-kun, how did you know?"
-
-            $ update_sympathy(10, char_key="haruna")
-
-            voice "ch1.10_s_108"
-            s "I know the feeling. I was like that every day when I first came to this world, too."
-
-            voice "ch1.10_ha_013"
-            ha "Ah… I see.{#ver2}"
 
     $ fade_fx("ha_moon", type="cg")
 

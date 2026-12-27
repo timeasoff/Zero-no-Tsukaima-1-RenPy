@@ -111,7 +111,48 @@ label ch1_5:
 
             voice "ch1.5_l_002"
             l "Mmm… {i}yaaaawn{/i}… Huh, Saito…?"
-        
+
+        "I'll wake up Louise and let her explain it herself.":
+            $ result = "WAKE UP!"
+
+            voice "ch1.5_s_029"
+            s "Uh, um. In a situation like this, rather than me saying it, it's probably better to let Louise herself explain it, yeah."
+
+            voice "ch1.5_s_030"
+            s "Hey, Louise, Louise! I'm begging you, wake up and explain this situation! Or rather, prove my innocence!"
+
+            voice "ch1.5_l_006"
+            l "Mmm… mm…"
+
+            voice "ch1.5_s_031"
+            s "Louise! Come on, wake up!"
+
+            voice "ch1.5_l_007"
+            l "Mmm…"
+
+            voice "ch1.5_si_016"
+            si "!!!!!"
+
+            $ update_sympathy(-10, char_key="siesta")
+            $ tndl(30)
+
+            voice "ch1.5_s_032"
+            s "Lu-, Louise!? Wait a minute, there's a limit to sleep-hugging! Don't cling to me, don't squeeze me!"
+
+            voice "ch1.5_si_017"
+            si "Sa… Saito-san…"
+
+            voice "ch1.5_s_033"
+            s "!!!!! Wait, Siesta, I swear it's a misunderstanding!"
+
+            voice "ch1.5_si_018"
+            si "To think that you and Miss Vallière had become that close… I had no idea at all."
+
+            th "What am I supposed to do now!?"
+
+            voice "ch1.5_l_002-2"
+            l "Mmm… {i}Yawns{/i}… Huh, Saito…?"
+
         "We need a witness's testimony here!":
             $ result = 'TESTIMONY!!!'
 
@@ -186,47 +227,6 @@ label ch1_5:
 
             voice "ch1.5_l_005"
             l "{i}Yawns{/i}… Ugh, you're so noisy first thing in the morning, Saito. Now I've ended up waking up because of you…"
-
-        "I'll wake up Louise and let her explain it herself.":
-            $ result = "WAKE UP!"
-
-            voice "ch1.5_s_029"
-            s "Uh, um. In a situation like this, rather than me saying it, it's probably better to let Louise herself explain it, yeah."
-
-            voice "ch1.5_s_030"
-            s "Hey, Louise, Louise! I'm begging you, wake up and explain this situation! Or rather, prove my innocence!"
-
-            voice "ch1.5_l_006"
-            l "Mmm… mm…"
-
-            voice "ch1.5_s_031"
-            s "Louise! Come on, wake up!"
-
-            voice "ch1.5_l_007"
-            l "Mmm…"
-
-            voice "ch1.5_si_016"
-            si "!!!!!"
-
-            $ update_sympathy(-10, char_key="siesta")
-            $ tndl(30)
-
-            voice "ch1.5_s_032"
-            s "Lu-, Louise!? Wait a minute, there's a limit to sleep-hugging! Don't cling to me, don't squeeze me!"
-
-            voice "ch1.5_si_017"
-            si "Sa… Saito-san…"
-
-            voice "ch1.5_s_033"
-            s "!!!!! Wait, Siesta, I swear it's a misunderstanding!"
-
-            voice "ch1.5_si_018"
-            si "To think that you and Miss Vallière had become that close… I had no idea at all."
-
-            th "What am I supposed to do now!?"
-
-            voice "ch1.5_l_002-2"
-            l "Mmm… {i}Yawns{/i}… Huh, Saito…?"
 
     $ fade_fx("louise_room")
     pause(1)

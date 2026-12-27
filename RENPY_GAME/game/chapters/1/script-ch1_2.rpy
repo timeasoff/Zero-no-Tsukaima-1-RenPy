@@ -103,26 +103,6 @@ label ch1_2:
             m "Hmm… Well, she certainly does look terribly exhausted. If that's the case, I suppose it can't be helped."
 
             th "Nice one, Louise!"
-            
-        "Try to cover it up yourself":
-            $ show_sprites(("l 1", "s 3 sad"))
-            voice "ch1.2_s_007"
-            s "Um, um, y-yeah, that's right! I ran into her in town, and she looked like she was going through a lot, so I just brought her along!"
-
-            $ tndl(-30)
-
-            $ show_sprites(("m 1 sad", "s 3 sad"))
-            voice "ch1.2_m_014"
-            m "Is that so? But bringing a commoner along so suddenly like that is quite improper, you know."
-
-            $ show_sprites(("m 1 sad", "s 3 happy"))
-            voice "ch1.2_s_011"
-            s "Hahaha. I'm such a naughty boy, huh…"
-
-            $ show_sprites(("m 4 sad", "s 3 happy"))
-            voice "ch1.2_m_015"
-            m "…Well, I'll do you the favor of just leaving it at that."
-            
 
         "Blame it on Siesta":
             $ show_sprites(("l 1", "s 3 sad"))
@@ -146,7 +126,27 @@ label ch1_2:
             $ show_sprites(("m 4 angry", "s 3 happy"))
 
             th "Thank you, Siesta!"
-            
+
+        "Try to cover it up yourself":
+            $ show_sprites(("l 1", "s 3 sad"))
+            voice "ch1.2_s_007"
+            s "Um, um, y-yeah, that's right! I ran into her in town, and she looked like she was going through a lot, so I just brought her along!"
+
+            $ tndl(-30)
+
+            $ show_sprites(("m 1 sad", "s 3 sad"))
+            voice "ch1.2_m_014"
+            m "Is that so? But bringing a commoner along so suddenly like that is quite improper, you know."
+
+            $ show_sprites(("m 1 sad", "s 3 happy"))
+            voice "ch1.2_s_011"
+            s "Hahaha. I'm such a naughty boy, huh…"
+
+            $ show_sprites(("m 4 sad", "s 3 happy"))
+            voice "ch1.2_m_015"
+            m "…Well, I'll do you the favor of just leaving it at that."
+
+
     voice "ch1.2_m_009"
     m "For now, just let her get some rest. I doubt her condition will change anytime soon, but let me know if anything happens."
 

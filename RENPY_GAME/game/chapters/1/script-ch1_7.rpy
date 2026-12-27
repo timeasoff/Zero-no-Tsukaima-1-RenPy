@@ -121,44 +121,60 @@ label ch1_7:
     th "In that case…"
 
     menu:
-        "Can't something be done, Headmaster?":
-            $ show_sprites(("o 1 sad", "s 1 angry"))
-            voice "ch1.7_s_004"
-            s "Isn't there a way to resolve this, Headmaster?"
+        "You can come to my room.":
+            $ show_sprites(("si 1 sad", "s 1"), anim_in="slide_right", anim_out="slide_right")
+            voice "ch1.7_s_010"
+            s "In that case, you can stay in my room."
 
-            voice "ch1.7_o_012"
-            o "Hmm. Let's see…"
-
-            $ show_sprites(("o 1", "s 1 angry"))
-            voice "ch1.7_o_013"
-            o "May I make that decision?"
-
-            $ show_sprites(("o 1", "si 1"))
-            voice "ch1.7_si_004"
-            si "Oh, yes. Please do."
-
-            voice "ch1.7_o_014"
-            o "Miss Vallière. You're to look after her in your room until the repairs are done."
-
-            $ show_sprites(("o 1", "si 1 shy"))
-            voice "ch1.7_si_005-2"
+            $ show_sprites(("si 1 shy", "s 1"))
+            voice "ch1.7_si_005"
             si "Huh?{#he?}"
 
-            $ show_sprites(("o 1", "l 1 angry"))
-            voice "ch1.7_l_007"
-            l "H-hold on, Old Osmond! That's going too far, I mean…!"
+            $ update_sympathy(10, char_key="siesta")
+            $ tndl(-30)
 
-            voice "ch1.7_o_015"
-            o "Hmm? Is there a problem with that?"
+            $ show_sprites(("si 1 shy", "l 3 angry"))
+            voice "ch1.7_l_016"
+            l "Hey Saito! What are you talking about?!"
 
-            $ show_sprites(("o 1", "l 1 sad"))
-            voice "ch1.7_l_008"
-            l "Uh, um…"
 
-            voice "ch1.7_o_016"
+            $ show_sprites(("si 1 sad", "l 3 angry"))
+            voice "ch1.7_si_009"
+            si "But, but is that really okay?"
+
+            $ show_sprites(("si 1 sad", "s 1 happy"))
+            voice "ch1.7_s_011"
+            s "Come on, it's fine. After all, my master is the one who wrecked Siesta's room, right?"
+
+            $ show_sprites(("l 3 angry", "s 1 happy"))
+            voice "ch1.7_l_017"
+            l "That's a completely different issue! And for the record, it's my room, not yours!"
+
+            voice "ch1.7_s_012"
+            s "Well, you could say that."
+
+            $ show_sprites(("l 1 angry", "s 1 happy"))
+            voice "ch1.7_l_018"
+            l "What's with this calm response! I'm the owner of this room! You're just the familiar!"
+
+            voice "ch1.7_l_019"
+            l "My familiar shouldn't bring other people into the room without my permission!"
+
+            $ show_sprites(("l 1 angry", "o 1"))
+            voice "ch1.7_o_017-2"
+            o "That's enough, Miss Vallière."
+
+            voice "ch1.7_o_018-2"
+            o "She has nowhere to go and is in quite a predicament. You are to look after her until the repairs are completed."
+
+            $ show_sprites(("l 1 sad", "o 1"))
+            voice "ch1.7_l_014-2"
+            l "But…!"
+
+            voice "ch1.7_o_016-3"
             o "Now, now, just consider it extra lessons while the repairs are underway."
 
-            voice "ch1.7_l_009"
+            voice "ch1.7_l_015"
             l "…Understood."
 
         "What about Kirche's room?":
@@ -178,7 +194,7 @@ label ch1_7:
             $ show_sprites(("si 1 shy", "k 4 sad"))
             voice "ch1.7_si_005-3"
             si "Eh? Eh? Eeh?!"
-            
+
             $ show_sprites(("t 1", "k 4 sad"))
             voice "ch1.7_t_002"
             t "…Kirche."
@@ -258,60 +274,44 @@ label ch1_7:
             $ show_sprites(("s 3 sad"), anim_in="slide_right", anim_out="slide_right")
             th "What are you talking about…?"
 
-        "You can come to my room.":
-            $ show_sprites(("si 1 sad", "s 1"), anim_in="slide_right", anim_out="slide_right")
-            voice "ch1.7_s_010"
-            s "In that case, you can stay in my room."
+        "Can't something be done, Headmaster?":
+            $ show_sprites(("o 1 sad", "s 1 angry"))
+            voice "ch1.7_s_004"
+            s "Isn't there a way to resolve this, Headmaster?"
 
-            $ show_sprites(("si 1 shy", "s 1"))
-            voice "ch1.7_si_005"
+            voice "ch1.7_o_012"
+            o "Hmm. Let's see…"
+
+            $ show_sprites(("o 1", "s 1 angry"))
+            voice "ch1.7_o_013"
+            o "May I make that decision?"
+
+            $ show_sprites(("o 1", "si 1"))
+            voice "ch1.7_si_004"
+            si "Oh, yes. Please do."
+
+            voice "ch1.7_o_014"
+            o "Miss Vallière. You're to look after her in your room until the repairs are done."
+
+            $ show_sprites(("o 1", "si 1 shy"))
+            voice "ch1.7_si_005-2"
             si "Huh?{#he?}"
 
-            $ update_sympathy(10, char_key="siesta")
-            $ tndl(-30)
+            $ show_sprites(("o 1", "l 1 angry"))
+            voice "ch1.7_l_007"
+            l "H-hold on, Old Osmond! That's going too far, I mean…!"
 
-            $ show_sprites(("si 1 shy", "l 3 angry"))
-            voice "ch1.7_l_016"
-            l "Hey Saito! What are you talking about?!"
+            voice "ch1.7_o_015"
+            o "Hmm? Is there a problem with that?"
 
+            $ show_sprites(("o 1", "l 1 sad"))
+            voice "ch1.7_l_008"
+            l "Uh, um…"
 
-            $ show_sprites(("si 1 sad", "l 3 angry"))
-            voice "ch1.7_si_009"
-            si "But, but is that really okay?"
-
-            $ show_sprites(("si 1 sad", "s 1 happy"))
-            voice "ch1.7_s_011"
-            s "Come on, it's fine. After all, my master is the one who wrecked Siesta's room, right?"
-
-            $ show_sprites(("l 3 angry", "s 1 happy"))
-            voice "ch1.7_l_017"
-            l "That's a completely different issue! And for the record, it's my room, not yours!"
-
-            voice "ch1.7_s_012"
-            s "Well, you could say that."
-
-            $ show_sprites(("l 1 angry", "s 1 happy"))
-            voice "ch1.7_l_018"
-            l "What's with this calm response! I'm the owner of this room! You're just the familiar!"
-
-            voice "ch1.7_l_019"
-            l "My familiar shouldn't bring other people into the room without my permission!"
-
-            $ show_sprites(("l 1 angry", "o 1"))
-            voice "ch1.7_o_017-2"
-            o "That's enough, Miss Vallière."
-
-            voice "ch1.7_o_018-2"
-            o "She has nowhere to go and is in quite a predicament. You are to look after her until the repairs are completed."
-
-            $ show_sprites(("l 1 sad", "o 1"))
-            voice "ch1.7_l_014-2"
-            l "But…!"
-
-            voice "ch1.7_o_016-3"
+            voice "ch1.7_o_016"
             o "Now, now, just consider it extra lessons while the repairs are underway."
 
-            voice "ch1.7_l_015"
+            voice "ch1.7_l_009"
             l "…Understood."
 
     $ show_sprites(("si 1 happy"), anim_in="slide_right", anim_out="slide_right")

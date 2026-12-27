@@ -607,11 +607,11 @@ label l_room_ch1_8:
             voice "ch1.8_s_059"
             s "Nah, I just realized I haven't done any room cleaning or anything at all today."
 
-            $ show_sprites(("l 3 angry", "s 1 happy")) 
+            $ show_sprites(("l 3 angry", "s 1 happy"))
             voice "ch1.8_s_060"
             s "I figured I might as well do it while my Master is busy with her studies, you know."
 
-            $ show_sprites(("l 3 happy", "s 1 happy")) 
+            $ show_sprites(("l 3 happy", "s 1 happy"))
             voice "ch1.8_l_012"
             l "Oh, really?{#ver2}"
 
@@ -628,21 +628,56 @@ label l_room_ch1_8:
             voice "ch1.8_l_014"
             l "Still, it's not like it's something you should do without my knowing…"
 
-            $ show_sprites(("l 3 happy", "s 3 happy")) 
+            $ show_sprites(("l 3 happy", "s 3 happy"))
             voice "ch1.8_s_063"
             s "No, look. A good familiar is someone who takes care of things before being asked, isn't he?"
 
-            $ show_sprites(("l 3", "s 3 happy")) 
+            $ show_sprites(("l 3", "s 3 happy"))
             voice "ch1.8_l_015"
             l "Hmmm. Well, I'll accept that explanation for today."
 
-            $ show_sprites(("ha 3 sad", "s 3 happy")) 
+            $ show_sprites(("ha 3 sad", "s 3 happy"))
             voice "ch1.8_ha_008"
             ha "Hiraga-kun… Totally whipped…"
 
-            $ show_sprites(("ha 3 sad", "s 1 sad")) 
+            $ show_sprites(("ha 3 sad", "s 1 sad"))
             voice "ch1.8_s_066"
             s "Wh-what!? Ah, no, that's not true… I'd like to think so."
+
+        "There's something I want to ask Haruna right away...":
+            $ show_sprites(("l 3 angry", "s 1"))
+            voice "ch1.8_s_070"
+            s "I had something I needed to ask Haruna right away. I couldn't just wait until class ended."
+
+            $ show_sprites(("ha 3 shy", "s 1"))
+            voice "ch1.8_ha_013"
+            ha "Hiraga-kun…"
+
+            $ update_sympathy(10, char_key="haruna")
+            $ tndl(-30)
+
+            $ show_sprites(("l 1 angry", "s 1"))
+            voice "ch1.8_l_022"
+            l "Hmmm. So what exactly do you want to ask? Go ahead and ask it right now, with me watching."
+
+            $ show_sprites(("l 1 angry", "s 1 sad"))
+            voice "ch1.8_s_071"
+            s "N-no, the thing is… Nothing's coming to me. So, you see, I'm stuck."
+
+            $ show_sprites(("l 3 angry", "s 1 sad"))
+            voice "ch1.8_l_023"
+            l "So, you were trying to ask something you didn't want me to find out about, weren't you?"
+
+            voice "ch1.8_s_072"
+            s "E-eh, what!? W-wait a minute…"
+
+            $ show_sprites(("l 2 angry", "s 1 sad"))
+            voice "ch1.8_l_024"
+            l "Words are useless!!"
+
+
+            $ scene_fx("blow flash", sound="blow_2", duration=(0.5, 4), sprites=("l 1", "s 1 sad"), stop_music=True, music_fadeout=4.0)
+            pause(1)
 
         "Nothing special.":
             voice "ch1.8_s_067"
@@ -651,7 +686,7 @@ label l_room_ch1_8:
             voice "ch1.8_l_018"
             l "Huh?{#a}"
 
-            $ show_sprites(("ha 3 angry", "s 3 sad")) 
+            $ show_sprites(("ha 3 angry", "s 3 sad"))
             voice "ch1.8_ha_009"
             ha "Eh?{#e?}"
 
@@ -663,7 +698,7 @@ label l_room_ch1_8:
             voice "ch1.8_ha_010"
             ha "Hiraga-kun…"
 
-            $ update_sympathy(-10, char_key="haruna")  
+            $ update_sympathy(-10, char_key="haruna")
 
             $ show_sprites(("l 3 angry", "s 1"))
             voice "ch1.8_l_019"
@@ -689,41 +724,6 @@ label l_room_ch1_8:
 
             $ show_sprites(("l 1 sad", "s 1 sad"))
             th "Huh, why are you two agreeing all of a sudden?!"
-        
-        "There's something I want to ask Haruna right away...":
-            $ show_sprites(("l 3 angry", "s 1")) 
-            voice "ch1.8_s_070"
-            s "I had something I needed to ask Haruna right away. I couldn't just wait until class ended."
-
-            $ show_sprites(("ha 3 shy", "s 1")) 
-            voice "ch1.8_ha_013"
-            ha "Hiraga-kun…"
-
-            $ update_sympathy(10, char_key="haruna")  
-            $ tndl(-30)
-
-            $ show_sprites(("l 1 angry", "s 1")) 
-            voice "ch1.8_l_022"
-            l "Hmmm. So what exactly do you want to ask? Go ahead and ask it right now, with me watching."
-
-            $ show_sprites(("l 1 angry", "s 1 sad")) 
-            voice "ch1.8_s_071"
-            s "N-no, the thing is… Nothing's coming to me. So, you see, I'm stuck."
-
-            $ show_sprites(("l 3 angry", "s 1 sad")) 
-            voice "ch1.8_l_023"
-            l "So, you were trying to ask something you didn't want me to find out about, weren't you?"
-
-            voice "ch1.8_s_072"
-            s "E-eh, what!? W-wait a minute…"
-
-            $ show_sprites(("l 2 angry", "s 1 sad")) 
-            voice "ch1.8_l_024"
-            l "Words are useless!!"
-
-
-            $ scene_fx("blow flash", sound="blow_2", duration=(0.5, 4), sprites=("l 1", "s 1 sad"), stop_music=True, music_fadeout=4.0)
-            pause(1)
 
     stop music fadeout 1.0
     pause(1.0)

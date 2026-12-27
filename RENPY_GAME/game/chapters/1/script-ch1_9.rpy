@@ -81,6 +81,21 @@ label ch1_9:
     s "You…"
 
     menu: 
+        "Don't say such awful things!":
+            $ show_sprites(("l 1 angry", "s 1 angry"))
+            voice "ch1.9_s_005-2"
+            s "Don't say such awful things!"
+
+            voice "ch1.9_l_005-2"
+            l "What's awful about it? I'm just stating the obvious."
+
+            $ update_sympathy(-10, char_key="louise")
+            $ tndl(-30)
+
+            $ show_sprites(("l 1 angry", "s 3 angry"))
+            voice "ch1.9_s_006-2"
+            s "You want to leave her all alone in this world! That's exactly what I mean when I say 'awful'!"
+
         "Come on, can't something be done about that?":
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch1.9_s_005"
@@ -97,21 +112,6 @@ label ch1_9:
 
             $ update_sympathy(10, char_key="louise")
             $ tndl(30)
-
-        "Don't say such awful things!":
-            $ show_sprites(("l 1 angry", "s 1 angry"))
-            voice "ch1.9_s_005-2"
-            s "Don't say such awful things!"
-
-            voice "ch1.9_l_005-2"
-            l "What's awful about it? I'm just stating the obvious."
-
-            $ update_sympathy(-10, char_key="louise")
-            $ tndl(-30)
-
-            $ show_sprites(("l 1 angry", "s 3 angry"))
-            voice "ch1.9_s_006-2"
-            s "You want to leave her all alone in this world! That's exactly what I mean when I say 'awful'!"
 
     $ show_sprites(("l 1", "s 3 angry"))
     voice "ch1.9_l_007"
@@ -265,10 +265,25 @@ label ch1_9:
     s "Then that means…"  
 
     menu:
+        "Was it by chance that she came to this world?":
+            $ show_sprites(("m 1", "s 1"))
+            voice "ch1.9_s_025"
+            s "Does that mean she ended up in this world by coincidence? That instead of being summoned like me, she just happened to stumble in here?"
+
+            voice "ch1.9_m_008"
+            m "I'm just saying that's a possibility. At the very least, she isn't a contracted familiar."
+
+            $ show_sprites(("k 1", "s 1 sad"))
+            voice "ch1.9_k_014"
+            k "For instance, maybe she was summoned but fled before the contract was finalized. That's a possibility too."
+
+            voice "ch1.9_s_026"
+            s "Hmmm…"
+
         "Isn't it possible that we overlooked something?":
             $ show_sprites(("m 1", "s 1"))
             voice "ch1.9_s_019"
-            s "Is it possible Monmon overlooked it?" 
+            s "Is it possible Monmon overlooked it?"
 
             $ show_sprites(("m 4 angry", "s 1"))
             voice "ch1.9_m_005"
@@ -294,7 +309,7 @@ label ch1_9:
 
             $ show_sprites(("m 4 angry", "g 2 shy"))
             voice "ch1.9_m_007"
-            m "If you were there, I'd have thrown you out of the room!"  
+            m "If you were there, I'd have thrown you out of the room!"
 
             $ show_sprites(("m 4 angry", "s 3 shy"))
             th "Right, so while I was waiting out in the hall, Montmorency was up to that… Ah, I feel a nosebleed coming on."
@@ -314,21 +329,6 @@ label ch1_9:
             $ show_sprites(("l 1", "s 1"))
             voice "ch1.9_l_020"
             l "I can't say for sure, but that seems to be the case."
-
-        "Was it by chance that she came to this world?":
-            $ show_sprites(("m 1", "s 1"))
-            voice "ch1.9_s_025"
-            s "Does that mean she ended up in this world by coincidence? That instead of being summoned like me, she just happened to stumble in here?" 
-
-            voice "ch1.9_m_008"
-            m "I'm just saying that's a possibility. At the very least, she isn't a contracted familiar." 
-
-            $ show_sprites(("k 1", "s 1 sad"))
-            voice "ch1.9_k_014"
-            k "For instance, maybe she was summoned but fled before the contract was finalized. That's a possibility too."
-
-            voice "ch1.9_s_026"
-            s "Hmmm…"
 
     voice "ch1.9_s_022"
     s "Well, but if we hear her full story, it might give a clue on how to return to Japan."

@@ -125,11 +125,11 @@ label ch1:
     menu:
         "I think it's good!":
             $ choise_result = "good"
-        "I don't care.":
-            $ choise_result = "neutral"
         "It's terrible!":
             $ choise_result = "bad"
 
+        "I don't care.":
+            $ choise_result = "neutral"
     if choise_result == "good":
 
         voice "ch1_s_009"
@@ -373,13 +373,13 @@ label ch1:
     $ choise_result = None
     $ louise = "l 1 angry"
     menu:
-        "Let me think for a moment.":
-            $ choise_result = "neutral"
         "Like hell I'd do that!":
             $ choise_result = "good"
         "Alright... I'll hand her over.":
-            $ choise_result = "bad" 
+            $ choise_result = "bad"
 
+        "Let me think for a moment.":
+            $ choise_result = "neutral"
     if choise_result == "good":
         voice "ch1_s_036"
         s "Like hell I can do that! You just pop out of nowhere, dressed all suspiciously — did you really think I'd just hand her over without a second thought?!"
@@ -582,11 +582,11 @@ label ch1:
     # ==== CHOISE 3 ==== 
     $ choise_result = None
     menu:
-        "I don't recall.":
-            $ choise_result = "bad"
         "I didn't do anything!":
             $ choise_result = "good"
 
+        "I don't recall.":
+            $ choise_result = "bad"
     if choise_result == "bad":
         $ show_sprites(("l 3 angry", "s 3 happy"))
         voice "ch1_s_048"

@@ -106,6 +106,18 @@ init 999 python:
                         ("script-ch5_1.rpy",170),("script-ch5_4.rpy",625),
                         ("script-ch5_5.rpy",270),("script-ch5_5.rpy",512)]:
                         idx = 1
+                    # Preserve the baseline answers after restoring PS2 menu order.
+                    if "/chapters/1/" in "/" + file and not qa_explore:
+                        legacy_order = {
+                            ("script-ch1_1.rpy", 375): (2, 0, 1),
+                            ("script-ch1_1.rpy", 584): (1, 0),
+                            ("script-ch1_3.rpy", 380): (2, 1, 0),
+                            ("script-ch1_6.rpy", 67): (1, 2, 3, 0),
+                            ("script-ch1_7.rpy", 123): (2, 1, 0),
+                            ("script-ch1_9.rpy", 83): (1, 0),
+                            ("script-ch1_9.rpy", 267): (1, 0),
+                        }
+                        idx = legacy_order.get((file.split("/")[-1], line), range(len(opts)))[idx]
                     if qa_explore:
                         idx = len(opts)-1
                     print("MENU",file,line,idx,texts,qa_values(),file=qa_log)

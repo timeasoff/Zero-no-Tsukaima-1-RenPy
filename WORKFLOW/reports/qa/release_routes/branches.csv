@@ -1,0 +1,1729 @@
+source_chapter,scene,label,kind,ps2,renpy,result
+1,5,,GOTO,6,,inline
+2,6,,CHOICE,7 8 9,,inline
+2,7,,GOTO,10,,inline
+2,8,,GOTO,10,,inline
+2,9,,GOTO,10,,inline
+2,10,,GOTO,11,,inline
+2,11,,CHOICE,12 13 14,,inline
+2,12,,GOTO,15,,inline
+2,13,,GOTO,15,,inline
+2,14,,GOTO,15,,inline
+2,15,,GOTO,16,,inline
+2,16,,CHOICE,17 18,,inline
+2,17,,GOTO,19,,inline
+2,18,,GOTO,19,,inline
+2,19,,GOTO,20,,inline
+2,20,,CHOICE,21 22 23,,inline
+2,21,,GOTO,24,,inline
+2,22,,GOTO,24,,inline
+2,23,,GOTO,24,,inline
+2,25,,GOTO,1224,,inline
+2,26,,GOTO,1229,,inline
+2,27,,GOTO,1234,,inline
+2,28,,GOTO,29,,inline
+2,29,,CHOICE,30 31 32,,inline
+2,30,,GOTO,33,,inline
+2,31,,GOTO,33,,inline
+2,32,,GOTO,33,,inline
+2,33,,GOTO,34,,inline
+2,34,,CHOICE,35 36 37 38,,inline
+2,35,,GOTO,39,,inline
+2,36,,GOTO,39,,inline
+2,37,,GOTO,39,,inline
+2,38,,GOTO,39,,inline
+2,39,,GOTO,40,,inline
+2,40,,CHOICE,41 42,,inline
+2,41,,GOTO,43,,inline
+2,42,,GOTO,43,,inline
+2,43,,GOTO,44,,inline
+2,44,,CHOICE,45 46 47,,inline
+2,45,,GOTO,48,,inline
+2,46,,GOTO,48,,inline
+2,47,,GOTO,48,,inline
+2,48,,GOTO,49,,inline
+2,50,,GOTO,1240,,inline
+2,51,,GOTO,1245,,inline
+2,52,,GOTO,1250,,inline
+2,53,,GOTO,1255,,inline
+2,54,,CHOICE,55 56,,inline
+2,55,,GOTO,57,,inline
+2,56,,GOTO,57,,inline
+2,57,,CHOICE,58 59,,inline
+2,58,,GOTO,60,,inline
+2,59,,GOTO,60,,inline
+2,60,,GOTO,61,,inline
+2,61,,GOTO,62,,inline
+2,63,,GOTO,1009,,inline
+2,64,,GOTO,1014,,inline
+2,65,,GOTO,1019,,inline
+2,66,,GOTO,1024,,inline
+2,67,,GOTO,1029,,inline
+3,68,,CHOICE,69 70 71,,inline
+3,69,,GOTO,72,,inline
+3,70,,GOTO,72,,inline
+3,71,,GOTO,72,,inline
+3,72,,GOTO,73,,inline
+3,73,,CHOICE,74 75,,inline
+3,74,,GOTO,76,,inline
+3,75,,GOTO,76,,inline
+3,76,,GOTO,77,,inline
+3,77,,CHOICE,78 79 80,,inline
+3,78,,GOTO,81,,inline
+3,79,,GOTO,81,,inline
+3,80,,GOTO,81,,inline
+3,81,,GOTO,82,,inline
+3,82,,CHOICE,83 84,,inline
+3,83,,GOTO,85,,inline
+3,84,,GOTO,85,,inline
+3,85,,GOTO,86,,inline
+3,86,,CHOICE,87 88 89,,inline
+3,87,,GOTO,90,,inline
+3,88,,GOTO,90,,inline
+3,89,,GOTO,90,,inline
+3,90,,CHOICE,91 92 93,,inline
+3,91,,GOTO,94,,inline
+3,92,,GOTO,94,,inline
+3,93,,GOTO,94,,inline
+3,94,,GOTO,95,,inline
+3,95,,CHOICE,96 97 98,,inline
+3,96,,GOTO,99,,inline
+3,97,,GOTO,99,,inline
+3,98,,GOTO,99,,inline
+3,99,,GOTO,100,,inline
+3,101,,GOTO,1256,,inline
+3,102,,GOTO,1261,,inline
+3,103,,GOTO,1266,,inline
+3,104,,GOTO,1271,,inline
+3,105,,GOTO,1276,,inline
+3,106,,CHOICE,107 108 109,,inline
+3,107,,GOTO,110,,inline
+3,108,,GOTO,110,,inline
+3,109,,GOTO,110,,inline
+3,110,,CHOICE,111 112 113,,inline
+3,111,,GOTO,114,,inline
+3,112,,GOTO,114,,inline
+3,113,,GOTO,114,,inline
+3,114,,GOTO,115,,inline
+3,115,,CHOICE,116 117,,inline
+3,116,,GOTO,118,,inline
+3,117,,GOTO,118,,inline
+3,118,,GOTO,119,,inline
+3,119,,GOTO,120,,inline
+3,121,,GOTO,1281,,inline
+3,122,,GOTO,1286,,inline
+3,123,,GOTO,1291,,inline
+3,124,,GOTO,1296,,inline
+3,125,,CHOICE,126 127 128,,inline
+3,126,,GOTO,129,,inline
+3,127,,GOTO,129,,inline
+3,128,,GOTO,129,,inline
+3,129,,GOTO,130,,inline
+3,130,,GOTO,131,,inline
+3,132,,GOTO,1034,,inline
+3,133,,GOTO,1039,,inline
+3,134,,GOTO,1044,,inline
+3,135,,GOTO,1049,,inline
+3,136,,GOTO,1054,,inline
+4,137,,CHOICE,138 139 140,,inline
+4,138,,GOTO,141,,inline
+4,139,,GOTO,141,,inline
+4,140,,GOTO,141,,inline
+4,141,ch3_141,GOTO,142,146 146 146,review
+4,142,,CHOICE,143 144 145,,inline
+4,143,,GOTO,146,,inline
+4,144,,GOTO,146,,inline
+4,145,,GOTO,146,,inline
+4,146,ch3_146,GOTO,147,ch3_2,review
+4,147,,CHOICE,148 149 150,,inline
+4,148,,GOTO,151,,inline
+4,149,,GOTO,151,,inline
+4,150,,GOTO,151,,inline
+4,151,ch3_151,GOTO,152,152,match
+4,152,ch3_152,GOTO,153,153,match
+4,153,ch3_153,CHOICE,154 155 156,157 157 157,review
+4,154,,GOTO,157,,inline
+4,155,,GOTO,157,,inline
+4,156,,GOTO,157,,inline
+4,158,,GOTO,1297,,inline
+4,159,,GOTO,1302,,inline
+4,160,,GOTO,1307,,inline
+4,161,,GOTO,1312,,inline
+4,162,,GOTO,1317,,inline
+4,163,,GOTO,164,,inline
+4,164,,CHOICE,165 166 167,,inline
+4,165,,GOTO,168,,inline
+4,166,,GOTO,168,,inline
+4,167,,GOTO,168,,inline
+4,168,ch3_4_168,CHOICE,169 170 171,169 170 171,match
+4,169,ch3_5_169,GOTO,172,172,match
+4,170,ch3_5_170,GOTO,172,172,match
+4,171,ch3_5_171,GOTO,172,172,match
+4,172,ch3_5_172,GOTO,173,173,match
+4,173,ch3_5_173,CHOICE,174 175 176,174 175 176,match
+4,174,ch3_5_174,GOTO,177,177,match
+4,175,ch3_5_175,GOTO,177,177,match
+4,176,ch3_5_176,GOTO,177,177,match
+4,177,ch3_5_177,GOTO,178,178,match
+4,179,,GOTO,1322,,inline
+4,180,,GOTO,1327,,inline
+4,181,,GOTO,1332,,inline
+4,182,,GOTO,1337,,inline
+4,183,,CHOICE,184 185 186,,inline
+4,184,,GOTO,187,,inline
+4,185,,GOTO,187,,inline
+4,186,,GOTO,187,,inline
+4,187,ch3_6_187,CHOICE,188 189 190,191 191 191,review
+4,188,,GOTO,191,,inline
+4,189,,GOTO,191,,inline
+4,190,,GOTO,191,,inline
+4,191,ch3_6_191,GOTO,192,192,match
+4,192,ch3_6_192,CHOICE,193 194 195,193 194 195,match
+4,193,ch3_7_193,GOTO,196,196,match
+4,194,ch3_7_194,GOTO,196,196,match
+4,195,ch3_7_195,GOTO,196,196,match
+4,196,ch3_7_196,GOTO,197,197,match
+4,197,ch3_7_197,CHOICE,198 199 200,201 201 201,review
+4,198,,GOTO,201,,inline
+4,199,,GOTO,201,,inline
+4,200,,GOTO,201,,inline
+4,201,ch3_7_201,GOTO,202,202,match
+4,202,ch3_7_202,CHOICE,203 204 205,206 206 206,review
+4,203,,GOTO,206,,inline
+4,204,,GOTO,206,,inline
+4,205,,GOTO,206,,inline
+4,206,ch3_7_206,GOTO,207,ch3_8,review
+4,207,,CHOICE,208 209 210,,inline
+4,208,ch3_8_208,GOTO,211,211,match
+4,209,ch3_8_209,GOTO,211,211,match
+4,210,ch3_8_210,GOTO,211,211,match
+4,211,ch3_8_211,GOTO,212,212,match
+4,212,ch3_8_212,GOTO,213,213,match
+4,214,ch3_8_214,GOTO,1059,,review
+4,215,ch3_8_215,GOTO,1064,,review
+4,216,ch3_8_216,GOTO,1069,,review
+4,217,ch3_8_217,GOTO,1074,,review
+4,218,ch3_8_218,GOTO,1079,,review
+5,219,,CHOICE,220 221 222,,inline
+5,220,ch4_1_220,GOTO,223,223,match
+5,221,ch4_1_221,GOTO,223,223,match
+5,222,ch4_1_222,GOTO,223,223,match
+5,223,ch4_1_223,GOTO,224,224,match
+5,224,ch4_1_224,GOTO,225,ch4_2,review
+5,226,,GOTO,1342,,inline
+5,227,,GOTO,1347,,inline
+5,228,,GOTO,1352,,inline
+5,229,,GOTO,1357,,inline
+5,230,,GOTO,1362,,inline
+5,231,ch4_2_231,CHOICE,232 233 234,232 233 234,match
+5,232,ch4_2_232,GOTO,235,235,match
+5,233,ch4_2_233,GOTO,235,235,match
+5,234,ch4_2_234,GOTO,235,235,match
+5,235,ch4_2_235,GOTO,236,ch4_3,review
+5,236,,CHOICE,237 238 239,,inline
+5,237,ch4_3_237,GOTO,240,240,match
+5,238,ch4_3_238,GOTO,240,240,match
+5,239,ch4_3_239,GOTO,240,240,match
+5,240,ch4_3_240,GOTO,241,241,match
+5,241,ch4_3_241,CHOICE,242 243 244,242 243 244,match
+5,242,ch4_3_242,GOTO,245,245,match
+5,243,ch4_3_243,GOTO,245,245,match
+5,244,ch4_3_244,GOTO,245,245,match
+5,245,ch4_3_245,GOTO,246,ch4_4,review
+5,246,,GOTO,247,,inline
+5,247,ch4_4_247,CHOICE,248 249 250,248 249 250,match
+5,248,ch4_4_248,GOTO,251,251,match
+5,249,ch4_4_249,GOTO,251,251,match
+5,250,ch4_4_250,GOTO,251,251,match
+5,252,,GOTO,1367,,inline
+5,253,,GOTO,1372,,inline
+5,254,,GOTO,1377,,inline
+5,255,,GOTO,1382,,inline
+5,256,,CHOICE,257 258 259,,inline
+5,257,ch4_5_257,GOTO,260,260,match
+5,258,ch4_5_258,GOTO,260,260,match
+5,259,ch4_5_259,GOTO,260,260,match
+5,260,ch4_5_260,GOTO,261,ch4_6,review
+5,261,,GOTO,262,,inline
+5,262,,GOTO,263,,inline
+5,263,,GOTO,264,,inline
+5,265,,GOTO,1084,,inline
+5,266,,GOTO,1089,,inline
+5,267,,GOTO,1094,,inline
+5,268,,GOTO,1099,,inline
+6,269,,GOTO,270,,inline
+6,270,,CHOICE,271 272 273,,inline
+6,271,,GOTO,274,,inline
+6,272,,GOTO,274,,inline
+6,273,,GOTO,274,,inline
+6,274,,GOTO,275,,inline
+6,275,,CHOICE,276 277 278,,inline
+6,276,,GOTO,279,,inline
+6,277,,GOTO,279,,inline
+6,278,,GOTO,279,,inline
+6,279,,GOTO,280,,inline
+6,280,,CHOICE,281 282 283,,inline
+6,281,,GOTO,284,,inline
+6,282,,GOTO,284,,inline
+6,283,,GOTO,284,,inline
+6,284,,GOTO,285,,inline
+6,285,,CHOICE,286 287 288,,inline
+6,286,,GOTO,289,,inline
+6,287,,GOTO,289,,inline
+6,288,,GOTO,289,,inline
+6,289,,GOTO,290,,inline
+6,290,,CHOICE,291 292 293,,inline
+6,291,,GOTO,294,,inline
+6,292,,GOTO,294,,inline
+6,293,,GOTO,294,,inline
+6,294,,GOTO,295,,inline
+6,295,,CHOICE,296 297 298,,inline
+6,296,,GOTO,299,,inline
+6,297,,GOTO,299,,inline
+6,298,,GOTO,299,,inline
+6,299,,GOTO,300,,inline
+6,300,,CHOICE,301 302 303,,inline
+6,301,,GOTO,304,,inline
+6,302,,GOTO,304,,inline
+6,303,,GOTO,304,,inline
+6,304,,GOTO,305,,inline
+6,305,,CHOICE,306 307 308,,inline
+6,306,,GOTO,310,,inline
+6,307,,GOTO,310,,inline
+6,308,,GOTO,310,,inline
+6,309,,GOTO,310,,inline
+6,310,,CHOICE,311 312 313,,inline
+6,311,,GOTO,314,,inline
+6,312,,GOTO,314,,inline
+6,313,,GOTO,314,,inline
+6,315,,GOTO,1383,,inline
+6,316,,GOTO,1388,,inline
+6,317,,GOTO,1393,,inline
+6,318,,GOTO,1398,,inline
+6,319,,GOTO,1403,,inline
+6,320,,GOTO,321,,inline
+6,321,,CHOICE,322 323 324,,inline
+6,322,,GOTO,325,,inline
+6,323,,GOTO,325,,inline
+6,324,,GOTO,325,,inline
+6,325,,CHOICE,326 327 328,,inline
+6,326,,GOTO,329,,inline
+6,327,,GOTO,329,,inline
+6,328,,GOTO,329,,inline
+6,329,,GOTO,330,,inline
+6,330,,CHOICE,331 332 333,,inline
+6,331,,GOTO,334,,inline
+6,332,,GOTO,334,,inline
+6,333,,GOTO,334,,inline
+6,334,,GOTO,335,,inline
+6,336,,GOTO,1408,,inline
+6,337,,GOTO,1413,,inline
+6,338,,GOTO,1418,,inline
+6,339,,GOTO,1423,,inline
+6,340,,GOTO,1428,,inline
+6,341,,GOTO,1134 1144 1149 1139 1159 1154,,inline
+6,342,,GOTO,1870 1871 1872 1873 1874 1875,,inline
+6,343,ch5_11_scene_343,GOTO,670 549 903 771 344 431,ch17 ch13 ch25 ch21 ch6 ch10,review
+7,344,,CHOICE,345 346 347,,inline
+7,345,ch6_s345,GOTO,348,348,match
+7,346,ch6_s346,GOTO,348,348,match
+7,347,ch6_s347,GOTO,348,348,match
+7,348,ch6_s348,GOTO,349,349,match
+7,349,ch6_s349,CHOICE,350 351 352,350 351 352,match
+7,350,ch6_s350,GOTO,353,353,match
+7,351,ch6_s351,GOTO,353,353,match
+7,352,ch6_s352,GOTO,353,353,match
+7,353,ch6_s353,GOTO,354,354,match
+7,354,ch6_s354,GOTO,355,355,match
+7,356,,GOTO,1429,,inline
+7,357,,GOTO,1434,,inline
+7,358,,GOTO,1439,,inline
+7,359,,GOTO,1444,,inline
+7,360,,CHOICE,361 362 363,,inline
+7,361,ch6_2_s361,GOTO,364,364,match
+7,362,ch6_2_s362,GOTO,364,364,match
+7,363,ch6_2_s363,GOTO,364,364,match
+7,364,ch6_2_s364,GOTO,365,365,match
+7,365,ch6_2_s365,CHOICE,366 367 368,366 367 368,match
+7,366,ch6_2_s366,GOTO,369,369,match
+7,367,ch6_2_s367,GOTO,369,369,match
+7,368,ch6_2_s368,GOTO,369,369,match
+7,369,ch6_2_s369,GOTO,370,370,match
+7,370,ch6_2_s370,CHOICE,371 372 373,371 372 373,match
+7,371,ch6_2_s371,GOTO,374,374,match
+7,372,ch6_2_s372,GOTO,374,374,match
+7,373,ch6_2_s373,GOTO,374,374,match
+8,375,,CHOICE,376 377 378,,inline
+8,376,,GOTO,379,,inline
+8,377,,GOTO,379,,inline
+8,378,,GOTO,379,,inline
+8,379,,GOTO,380,,inline
+8,380,,CHOICE,381 382 383,,inline
+8,381,,GOTO,384,,inline
+8,382,,GOTO,384,,inline
+8,383,,GOTO,384,,inline
+8,384,,GOTO,385,,inline
+8,385,,CHOICE,386 387 388,,inline
+8,386,,GOTO,389,,inline
+8,387,,GOTO,389,,inline
+8,388,,GOTO,389,,inline
+8,389,,GOTO,390,,inline
+8,390,,CHOICE,391 392 393,,inline
+8,391,,GOTO,394,,inline
+8,392,,GOTO,394,,inline
+8,393,,GOTO,394,,inline
+8,394,,GOTO,395,,inline
+8,395,,CHOICE,396 397 398,,inline
+8,396,,GOTO,399,,inline
+8,397,,GOTO,399,,inline
+8,398,,GOTO,399,,inline
+8,399,,GOTO,400,,inline
+8,400,,CHOICE,401 402 403,,inline
+8,401,,GOTO,404,,inline
+8,402,,GOTO,404,,inline
+8,403,,GOTO,404,,inline
+9,405,,CHOICE,406 407 408,,inline
+9,406,,GOTO,409,,inline
+9,407,,GOTO,409,,inline
+9,408,,GOTO,409,,inline
+9,409,,GOTO,410,,inline
+9,410,,GOTO,411,,inline
+9,411,,GOTO,412,,inline
+9,412,,CHOICE,413 414 415,,inline
+9,413,,GOTO,416,,inline
+9,414,,GOTO,416,,inline
+9,415,,GOTO,416,,inline
+9,416,,GOTO,417 418,,inline
+9,417,ch8_2_scene_417,GOTO,419,419,match
+9,418,ch8_2_scene_418,GOTO,419,419,match
+9,419,ch8_2_scene_419,GOTO,420,425 425 424,review
+9,420,,GOTO,421,,inline
+9,421,,CHOICE,422 423 424,,inline
+9,422,,GOTO,425,,inline
+9,423,,GOTO,425,,inline
+9,424,,GOTO,425,,inline
+9,425,ch8_3_425,GOTO,426,,review
+9,426,,GOTO,427,,inline
+9,427,,GOTO,428,,inline
+9,428,ps2_exit_428,GOTO,430,430,match
+11,431,,CHOICE,432 433 434,,inline
+11,432,ch10_432,GOTO,435,435,match
+11,433,ch10_433,GOTO,435,435,match
+11,434,ch10_434,GOTO,435,435,match
+11,435,ch10_435,GOTO,436,436,match
+11,436,ch10_436,CHOICE,437 438 439,437 438 439,match
+11,437,ch10_437,GOTO,441,441,match
+11,438,ch10_438,GOTO,441,441,match
+11,439,ch10_439,GOTO,441,441,match
+11,440,ch10_440,GOTO,441,441,match
+11,441,ch10_441,CHOICE,442 443 444,442 443 444,match
+11,442,ch10_442,GOTO,445,445,match
+11,443,ch10_443,GOTO,445,445,match
+11,444,ch10_444,GOTO,445,445,match
+11,445,ch10_445,GOTO,446,446,match
+11,447,ch10_447,GOTO,1449,1449,match
+11,448,ch10_448,GOTO,1454,1454,match
+11,449,ch10_449,GOTO,1459,1459,match
+11,450,ch10_450,GOTO,1464,1464,match
+11,451,ch10_451,CHOICE,452 453 454,452 453 454,match
+11,452,ch10_452,GOTO,455,455,match
+11,453,ch10_453,GOTO,455,455,match
+11,454,ch10_454,GOTO,455,455,match
+11,455,ch10_455,GOTO,456,456,match
+11,456,ch10_456,CHOICE,457 458 459,457 458 459,match
+11,457,ch10_457,GOTO,460,460,match
+11,458,ch10_458,GOTO,460,460,match
+11,459,ch10_459,GOTO,460,460,match
+11,460,ch10_460,GOTO,461,461,match
+11,461,ch10_461,GOTO,462,462,match
+11,462,ch10_462,CHOICE,463 464 465,463 464 465,match
+11,463,ch10_463,GOTO,466,466,match
+11,464,ch10_464,GOTO,466,466,match
+11,465,ch10_465,GOTO,466,466,match
+12,467,,CHOICE,468 469 470,,inline
+12,468,ch11_1_scene_468,GOTO,471,471,match
+12,469,ch11_1_scene_469,GOTO,471,471,match
+12,470,ch11_1_scene_470,GOTO,471,471,match
+12,472,,GOTO,473,,inline
+12,473,,CHOICE,474 475 476,,inline
+12,474,ch11_2_scene_474,GOTO,477,477,match
+12,475,ch11_2_scene_475,GOTO,477,477,match
+12,476,ch11_2_scene_476,GOTO,477,477,match
+12,477,ch11_2_scene_477,GOTO,478,478,match
+12,478,ch11_3_scene_478,CHOICE,479 480 481,479 480 481,match
+12,479,ch11_3_scene_479,GOTO,482,482,match
+12,480,ch11_3_scene_480,GOTO,482,482,match
+12,481,ch11_3_scene_481,GOTO,482,482,match
+12,482,ch11_3_scene_482,GOTO,483,483,match
+12,484,ch11_3_scene_484,GOTO,485,485,match
+12,485,ch11_3_scene_485,CHOICE,486 487 488,486 487 488,match
+12,486,ch11_3_scene_486,GOTO,489,489,match
+12,487,ch11_3_scene_487,GOTO,489,489,match
+12,488,ch11_3_scene_488,GOTO,489,489,match
+12,489,ch11_3_scene_489,GOTO,490,490,match
+12,490,ch11_3_scene_490,CHOICE,491 492 493,491 492 493,match
+12,491,ch11_3_scene_491,GOTO,495,495,match
+12,492,ch11_3_scene_492,GOTO,495,495,match
+12,493,ch11_3_scene_493,GOTO,495,495,match
+12,494,ch11_3_scene_494,GOTO,495,495,match
+12,495,ch11_3_scene_495,CHOICE,496 497 498,496 497 498,match
+12,496,ch11_3_scene_496,GOTO,500,500,match
+12,497,ch11_3_scene_497,GOTO,500,500,match
+12,498,ch11_3_scene_498,GOTO,500,500,match
+12,499,ch11_3_scene_499,GOTO,500,500,match
+12,500,ch11_4_scene_500,CHOICE,501 502 503,501 502 503,match
+12,501,ch11_4_scene_501,GOTO,504,504,match
+12,502,ch11_4_scene_502,GOTO,504,504,match
+12,503,ch11_4_scene_503,GOTO,504,504,match
+12,504,ch11_4_scene_504,GOTO,505,505,match
+12,505,ch11_4_scene_505,CHOICE,506 507 508,506 507 508,match
+13,510,ch12_1_scene_510,CHOICE,511 512 513,511 512 513,match
+13,511,ch12_1_scene_511,GOTO,515,515,match
+13,512,ch12_1_scene_512,GOTO,515,515,match
+13,513,ch12_1_scene_513,GOTO,515,515,match
+13,514,ch12_1_scene_514,GOTO,515,515,match
+13,515,ch12_1_scene_515,GOTO,516,516,match
+13,516,ch12_1_scene_516,GOTO,517,517,match
+13,517,ch12_1_scene_517,GOTO,518,518,match
+13,518,ch12_1_scene_518,GOTO,519 520,519 520,match
+13,519,ch12_1_scene_519,GOTO,521,521,match
+13,520,ch12_1_scene_520,GOTO,521,521,match
+13,521,ch12_1_scene_521,CHOICE,522 523 524,522 523 524,match
+13,522,ch12_1_scene_522,GOTO,525,525,match
+13,523,ch12_1_scene_523,GOTO,525,525,match
+13,524,ch12_1_scene_524,GOTO,525,525,match
+13,525,ch12_2_scene_525,GOTO,526,526,match
+13,526,ch12_2_scene_526,GOTO,527,527,match
+13,527,ch12_2_scene_527,CHOICE,528 529 530,528 529 530,match
+13,528,ch12_2_scene_528,GOTO,531,531,match
+13,529,ch12_2_scene_529,GOTO,531,531,match
+13,530,ch12_2_scene_530,GOTO,531,531,match
+13,531,ch12_2_scene_531,GOTO,532,532,match
+13,532,ch12_2_scene_532,GOTO,533,533,match
+13,533,ch12_2_scene_533,CHOICE,534 535 536,534 535 536,match
+13,534,ch12_2_scene_534,GOTO,537,537,match
+13,535,ch12_3_scene_535,GOTO,537,537,match
+13,536,ch12_3_scene_536,GOTO,537,537,match
+13,537,ch12_3_scene_537,GOTO,538,538,match
+13,538,ch12_3_scene_538,GOTO,544,544,match
+13,539,ch12_3_scene_539,CHOICE,540 541 542,540 541 542,match
+13,540,ch12_3_scene_540,GOTO,543,543,match
+13,541,ch12_3_scene_541,GOTO,543,543,match
+13,542,ch12_3_scene_542,GOTO,543,543,match
+13,544,ch12_4_scene_544,CHOICE,545 546 547,545 546 547,match
+13,545,ch12_4_scene_545,GOTO,548,548,match
+13,546,ch12_4_scene_546,GOTO,548,548,match
+13,547,ch12_4_scene_547,GOTO,548,548,match
+14,549,ch13_1_scene_549,CHOICE,550 551 552,550 551 552,match
+14,550,ch13_1_scene_550,GOTO,553,553,match
+14,551,ch13_1_scene_551,GOTO,553,553,match
+14,552,ch13_1_scene_552,GOTO,553,553,match
+14,553,ch13_1_scene_553,GOTO,554,554,match
+14,554,ch13_1_scene_554,CHOICE,555 556 557,555 556 557,match
+14,555,ch13_1_scene_555,GOTO,558,558,match
+14,556,ch13_1_scene_556,GOTO,558,558,match
+14,557,ch13_1_scene_557,GOTO,558,558,match
+14,558,ch13_1_scene_558,GOTO,559,559,match
+14,559,ch13_1_scene_559,CHOICE,560 561 562,560 561 562,match
+14,560,ch13_1_scene_560,GOTO,563,563,match
+14,561,ch13_1_scene_561,GOTO,563,563,match
+14,562,ch13_1_scene_562,GOTO,563,563,match
+14,564,,GOTO,1469,,inline
+14,565,,GOTO,1470,,inline
+14,566,,GOTO,1475,,inline
+14,567,,GOTO,1480,,inline
+14,568,ch13_3_scene_568,CHOICE,569 570 571,569 570 571,match
+14,569,ch13_3_scene_569,GOTO,572,572,match
+14,570,ch13_3_scene_570,GOTO,572,572,match
+14,571,ch13_3_scene_571,GOTO,572,572,match
+14,572,ch13_3_scene_572,GOTO,573,573,match
+14,573,ch13_3_scene_573,CHOICE,574 575 576,574 575 576,match
+14,574,ch13_3_scene_574,GOTO,577,577,match
+14,575,ch13_3_scene_575,GOTO,577,577,match
+14,576,ch13_3_scene_576,GOTO,577,577,match
+15,578,ch14_1_scene_578,CHOICE,579 580 581,579 580 581,match
+15,579,ch14_1_scene_579,GOTO,582,582,match
+15,580,ch14_1_scene_580,GOTO,582,582,match
+15,581,ch14_1_scene_581,GOTO,582,582,match
+15,582,ch14_1_scene_582,GOTO,583,583,match
+15,583,ch14_1_scene_583,CHOICE,584 585 586,584 585 586,match
+15,584,ch14_1_scene_584,GOTO,587,587,match
+15,585,ch14_1_scene_585,GOTO,587,587,match
+15,586,ch14_1_scene_586,GOTO,587,587,match
+15,587,ch14_1_scene_587,GOTO,588,588,match
+15,589,ch14_1_scene_589,GOTO,1485,1485,match
+15,590,ch14_1_scene_590,GOTO,1486,1486,match
+15,591,ch14_1_scene_591,GOTO,1487,1487,match
+15,592,ch14_1_scene_592,GOTO,1488,1488,match
+15,593,ch14_1_scene_593,GOTO,594,594,match
+15,594,ch14_1_scene_594,CHOICE,595 596 597,595 596 597,match
+15,595,ch14_1_scene_595,GOTO,598,598,match
+15,596,ch14_1_scene_596,GOTO,598,598,match
+15,597,ch14_1_scene_597,GOTO,598,598,match
+15,598,ch14_1_scene_598,GOTO,599,ch14_3,review
+15,600,ch14_3_scene_600,GOTO,1489,1489,match
+15,601,ch14_3_scene_601,GOTO,1490,1490,match
+15,602,ch14_3_scene_602,GOTO,1491,1491,match
+15,603,ch14_3_scene_603,GOTO,1492,1492,match
+15,604,ch14_3_scene_604,CHOICE,605 606 607,605 606 607,match
+15,605,ch14_3_scene_605,GOTO,608,608,match
+15,606,ch14_3_scene_606,GOTO,608,608,match
+15,607,ch14_3_scene_607,GOTO,608,608,match
+15,608,ch14_3_scene_608,GOTO,609,609,match
+15,609,ch14_4_scene_609,CHOICE,610 611 612,610 611 612,match
+15,610,ch14_4_scene_610,GOTO,613,613,match
+15,611,ch14_4_scene_611,GOTO,613,613,match
+15,612,ch14_4_scene_612,GOTO,613,613,match
+15,613,ch14_4_scene_613,GOTO,614,614,match
+15,614,ch14_4_scene_614,CHOICE,615 616 617,615 616 617,match
+15,615,ch14_4_scene_615,GOTO,618,618,match
+15,616,ch14_4_scene_616,GOTO,618,618,match
+15,617,ch14_4_scene_617,GOTO,618,618,match
+16,619,ch15_1_scene_619,CHOICE,620 621 622,620 621 622,match
+16,620,ch15_1_scene_620,GOTO,623,623,match
+16,621,ch15_1_scene_621,GOTO,623,623,match
+16,622,ch15_1_scene_622,GOTO,623,623,match
+16,623,ch15_1_scene_623,GOTO,624,624,match
+16,624,ch15_1_scene_624,CHOICE,625 626 627,625 626 627,match
+16,625,ch15_1_scene_625,GOTO,628,628,match
+16,626,ch15_1_scene_626,GOTO,628,628,match
+16,627,ch15_1_scene_627,GOTO,628,628,match
+16,628,ch15_1_scene_628,GOTO,629,629,match
+16,629,ch15_1_scene_629,CHOICE,630 631 632,630 631 632,match
+16,630,ch15_1_scene_630,GOTO,633,633,match
+16,631,ch15_1_scene_631,GOTO,633,633,match
+16,632,ch15_1_scene_632,GOTO,633,633,match
+16,633,ch15_2_scene_633,GOTO,634,634,match
+16,634,ch15_2_scene_634,GOTO,635,635,match
+16,635,ch15_2_scene_635,GOTO,636,636,match
+16,636,ch15_2_scene_636,CHOICE,637 638 639,637 638 639,match
+16,637,ch15_2_scene_637,GOTO,640,640,match
+16,638,ch15_2_scene_638,GOTO,640,640,match
+16,639,ch15_2_scene_639,GOTO,640,640,match
+16,640,ch15_2_scene_640,GOTO,641,641,match
+16,641,ch15_2_scene_641,GOTO,642,642,match
+16,642,ch15_2_scene_642,CHOICE,643 644 645,ch15_3,review
+16,643,ch15_3_scene_643,GOTO,646,646,match
+16,644,ch15_3_scene_644,GOTO,646,646,match
+16,645,ch15_3_scene_645,GOTO,646,646,match
+16,646,ch15_3_scene_646,GOTO,647 652,647 652,match
+16,647,ch15_3_scene_647,CHOICE,648 649 650,648 649 650,match
+16,648,ch15_3_scene_648,GOTO,651,651,match
+16,649,ch15_3_scene_649,GOTO,651,651,match
+16,650,ch15_3_scene_650,GOTO,651,651,match
+16,651,ch15_3_scene_651,GOTO,653,653,match
+16,652,ch15_3_scene_652,GOTO,653,653,match
+16,653,ch15_3_scene_653,GOTO,654,654,match
+16,654,ch15_4_scene_654,GOTO,655,655,match
+16,655,ch15_4_scene_655,CHOICE,656 657 658,656 657 658,match
+16,656,ch15_4_scene_656,GOTO,659,659,match
+16,657,ch15_4_scene_657,GOTO,659,659,match
+16,658,ch15_4_scene_658,GOTO,659,659,match
+16,659,ch15_4_scene_659,GOTO,665,,review
+16,659,ps2_exit_659,GOTO,665,665,match
+17,660,ch16_1_scene_660,CHOICE,661 662 663,661 662 663,match
+17,661,ch16_1_scene_661,GOTO,664,664,match
+17,662,ch16_1_scene_662,GOTO,664,664,match
+17,663,ch16_1_scene_663,GOTO,664,664,match
+17,665,ch16_1_scene_665,CHOICE,666 667 668,666 667 668,match
+17,666,ch16_1_scene_666,GOTO,669,669,match
+17,667,ch16_1_scene_667,GOTO,669,669,match
+17,668,ch16_1_scene_668,GOTO,669,669,match
+18,670,ch17_1_scene_670,CHOICE,671 672 673,671 672 673,match
+18,671,ch17_1_scene_671,GOTO,674,674,match
+18,672,ch17_1_scene_672,GOTO,674,674,match
+18,673,ch17_1_scene_673,GOTO,674,674,match
+18,674,ch17_1_scene_674,GOTO,675,675,match
+18,675,ch17_1_scene_675,CHOICE,676 677 678,676 677 678,match
+18,676,ch17_1_scene_676,GOTO,679,679,match
+18,677,ch17_1_scene_677,GOTO,679,679,match
+18,678,ch17_1_scene_678,GOTO,679,679,match
+18,679,ch17_1_scene_679,GOTO,680,680,match
+18,680,ch17_1_scene_680,CHOICE,681 682 683,681 682 683,match
+18,681,ch17_1_scene_681,GOTO,684,684,match
+18,682,ch17_1_scene_682,GOTO,684,684,match
+18,683,ch17_1_scene_683,GOTO,684,684,match
+18,684,ch17_2_scene_684,GOTO,685,685,match
+18,685,ch17_2_scene_685,CHOICE,686 687 688,686 687 688,match
+18,686,ch17_2_scene_686,GOTO,689,689,match
+18,687,ch17_2_scene_687,GOTO,689,689,match
+18,688,ch17_2_scene_688,GOTO,689,689,match
+18,689,ch17_2_scene_689,GOTO,690,690,match
+18,690,ch17_2_scene_690,CHOICE,691 692 693,691 692 693,match
+18,691,ch17_2_scene_691,GOTO,694,694,match
+18,692,ch17_2_scene_692,GOTO,694,694,match
+18,693,ch17_2_scene_693,GOTO,694,694,match
+18,694,ch17_2_scene_694,GOTO,695,695,match
+19,696,ch18_1_scene_696,CHOICE,697 698 699,697 698 699,match
+19,697,ch18_1_scene_697,GOTO,700,700,match
+19,698,ch18_1_scene_698,GOTO,700,700,match
+19,699,ch18_1_scene_699,GOTO,700,700,match
+19,700,ch18_1_scene_700,GOTO,701,701,match
+19,701,ch18_1_scene_701,CHOICE,702 703 704,702 703 704,match
+19,702,ch18_1_scene_702,GOTO,705,705,match
+19,703,ch18_1_scene_703,GOTO,705,705,match
+19,704,ch18_1_scene_704,GOTO,705,705,match
+19,705,ch18_1_scene_705,GOTO,706,706,match
+19,706,ch18_2_scene_706,GOTO,707,707,match
+19,707,ch18_2_scene_707,GOTO,708,708,match
+19,708,ch18_2_scene_708,CHOICE,709 710 711,709 710 711,match
+19,709,ch18_2_scene_709,GOTO,712,712,match
+19,710,ch18_2_scene_710,GOTO,712,712,match
+19,711,ch18_2_scene_711,GOTO,712,712,match
+19,712,ch18_2_scene_712,GOTO,713,713,match
+19,713,ch18_2_scene_713,CHOICE,714 715 716,714 715 716 714,review
+19,714,ch18_3_scene_714,GOTO,717,717,match
+19,715,ch18_3_scene_715,GOTO,717,717,match
+19,716,ch18_3_scene_716,GOTO,717,717,match
+19,717,ch18_3_scene_717,GOTO,718,718,match
+19,718,ch18_3_scene_718,CHOICE,719 720 721,719 720 721,match
+19,719,ch18_3_scene_719,GOTO,722,722,match
+19,720,ch18_3_scene_720,GOTO,722,722,match
+19,721,ch18_3_scene_721,GOTO,722,722,match
+19,722,ch18_3_scene_722,GOTO,723,723,match
+19,723,ch18_3_scene_723,CHOICE,724 725 726,724 725 726 724,review
+19,724,ch18_4_scene_724,GOTO,727,727,match
+19,725,ch18_4_scene_725,GOTO,727,727,match
+19,726,ch18_4_scene_726,GOTO,727,727,match
+19,727,ch18_4_scene_727,GOTO,728,728,match
+19,728,ch18_4_scene_728,CHOICE,729 730 731,729 730 731,match
+19,729,ch18_4_scene_729,GOTO,732,732,match
+19,730,ch18_4_scene_730,GOTO,732,732,match
+19,731,ch18_4_scene_731,GOTO,732,732,match
+19,732,ch18_4_scene_732,GOTO,733,733,match
+19,733,ch18_4_scene_733,CHOICE,734 735 736,734 735 736,match
+19,734,ch18_4_scene_734,GOTO,737,737,match
+19,735,ch18_4_scene_735,GOTO,737,737,match
+19,736,ch18_4_scene_736,GOTO,737,737,match
+19,737,ch18_4_scene_737,GOTO,738,738,match
+20,739,ch19_1_scene_739,CHOICE,740 741 742,740 741 742,match
+20,740,ch19_1_scene_740,GOTO,743,743,match
+20,741,ch19_1_scene_741,GOTO,743,743,match
+20,742,ch19_1_scene_742,GOTO,743,743,match
+20,743,ch19_1_scene_743,GOTO,744,744,match
+20,744,ch19_1_scene_744,CHOICE,745 746 747,745 746 747,match
+20,745,ch19_1_scene_745,GOTO,748,748,match
+20,746,ch19_1_scene_746,GOTO,748,748,match
+20,747,ch19_1_scene_747,GOTO,748,748,match
+20,748,ch19_1_scene_748,GOTO,749,749,match
+20,749,ch19_1_scene_749,GOTO,750,750,match
+20,750,ch19_2_scene_750,GOTO,751,751,match
+20,751,ch19_2_scene_751,CHOICE,752 753 754,752 753 754,match
+20,752,ch19_2_scene_752,GOTO,755,755,match
+20,753,ch19_2_scene_753,GOTO,755,755,match
+20,754,ch19_2_scene_754,GOTO,755,755,match
+20,755,ch19_2_scene_755,GOTO,756 757,756 757,match
+20,756,ch19_2_scene_756,GOTO,759,759,match
+20,757,ch19_2_scene_757,GOTO,759,759,match
+20,758,ch19_2_scene_758,GOTO,759,759,match
+20,759,ch19_2_scene_759,GOTO,760 761,760 761,match
+20,760,ch19_2_scene_760,GOTO,762,762,match
+20,761,ch19_2_scene_761,GOTO,762,762,match
+20,762,ch19_2_scene_762,GOTO,763,763,match
+20,763,ch19_2_scene_763,GOTO,764,764,match
+20,764,ch19_3_scene_764,GOTO,765,765,match
+20,765,ch19_3_scene_765,GOTO,766 767,766 767,match
+20,766,ch19_3_scene_766,GOTO,768,768,match
+20,767,ch19_3_scene_767,GOTO,768,768,match
+20,768,ch19_3_scene_768,GOTO,770,,review
+20,768,ps2_exit_768,GOTO,770,770,match
+22,771,ch21_1_scene_771,CHOICE,772 773 774,772 773 774,match
+22,772,ch21_1_scene_772,GOTO,775,775,match
+22,773,ch21_1_scene_773,GOTO,775,775,match
+22,774,ch21_1_scene_774,GOTO,775,775,match
+22,775,ch21_1_scene_775,GOTO,776,776,match
+22,776,ch21_1_scene_776,CHOICE,777 778 779,777 778 779,match
+22,777,ch21_1_scene_777,GOTO,780,780,match
+22,778,ch21_1_scene_778,GOTO,780,780,match
+22,779,ch21_1_scene_779,GOTO,780,780,match
+22,780,ch21_2_scene_780,GOTO,781,781,match
+22,781,ch21_2_scene_781,CHOICE,782 783 784,782 783 784,match
+22,782,ch21_2_scene_782,GOTO,785,785,match
+22,783,ch21_2_scene_783,GOTO,785,785,match
+22,784,ch21_2_scene_784,GOTO,785,785,match
+22,785,ch21_2_scene_785,GOTO,786,786,match
+22,786,ch21_2_scene_786,CHOICE,787 788 789,787 788 789,match
+22,787,ch21_2_scene_787,GOTO,790,790,match
+22,788,ch21_2_scene_788,GOTO,790,790,match
+22,789,ch21_2_scene_789,GOTO,790,790,match
+22,790,ch21_3_scene_790,GOTO,791,791,match
+22,791,ch21_3_scene_791,CHOICE,792 793 794,792 793 794,match
+22,792,ch21_3_scene_792,GOTO,795,795,match
+22,793,ch21_3_scene_793,GOTO,795,795,match
+22,794,ch21_3_scene_794,GOTO,795,795,match
+22,796,ch21_3_scene_796,GOTO,1493,1493,match
+22,797,ch21_3_scene_797,GOTO,1498,1498,match
+22,798,ch21_3_scene_798,GOTO,1503,1503,match
+22,799,ch21_3_scene_799,GOTO,1508,1508,match
+22,800,ch21_3_scene_800,CHOICE,801 802 803,801 802 803,match
+22,801,ch21_3_scene_801,GOTO,804,804,match
+22,802,ch21_3_scene_802,GOTO,804,804,match
+22,803,ch21_3_scene_803,GOTO,804,804,match
+22,804,ch21_3_scene_804,GOTO,805,805,match
+23,806,ch22_1_scene_806,CHOICE,807 808 809,807 808 809,match
+23,807,ch22_1_scene_807,GOTO,810,810,match
+23,808,ch22_1_scene_808,GOTO,810,810,match
+23,809,ch22_1_scene_809,GOTO,810,810,match
+23,810,ch22_1_scene_810,GOTO,811,811,match
+23,811,ch22_1_scene_811,GOTO,812,812,match
+23,812,ch22_1_scene_812,CHOICE,813 814 815,813 814 815,match
+23,813,ch22_1_scene_813,GOTO,816,816,match
+23,814,ch22_1_scene_814,GOTO,816,816,match
+23,815,ch22_1_scene_815,GOTO,816,816,match
+23,816,ch22_1_scene_816,GOTO,817,817,match
+23,817,ch22_2_scene_817,GOTO,818,818,match
+23,818,ch22_2_scene_818,GOTO,819,819,match
+23,819,ch22_2_scene_819,CHOICE,820 821 822,820 821 822,match
+23,820,ch22_2_scene_820,GOTO,823,823,match
+23,821,ch22_2_scene_821,GOTO,823,823,match
+23,822,ch22_2_scene_822,GOTO,823,823,match
+23,823,ch22_2_scene_823,GOTO,824,824,match
+23,824,ch22_3_scene_824,CHOICE,825 826 827,825 826 827,match
+23,825,ch22_3_scene_825,GOTO,828,828,match
+23,826,ch22_3_scene_826,GOTO,828,828,match
+23,827,ch22_3_scene_827,GOTO,828,828,match
+23,828,ch22_3_scene_828,GOTO,829,829,match
+23,829,ch22_3_scene_829,CHOICE,830 831 832,830 831 832,match
+23,830,ch22_3_scene_830,GOTO,833,833,match
+23,831,ch22_3_scene_831,GOTO,833,833,match
+23,832,ch22_3_scene_832,GOTO,833,833,match
+23,833,ch22_3_scene_833,GOTO,834,834,match
+23,834,ch22_3_scene_834,CHOICE,835 836 837,835 836 837,match
+23,835,ch22_3_scene_835,GOTO,838,838,match
+23,836,ch22_3_scene_836,GOTO,838,838,match
+23,837,ch22_3_scene_837,GOTO,838,838,match
+23,838,ch22_4_scene_838,GOTO,839,839,match
+23,839,ch22_4_scene_839,CHOICE,840 841 842,840 841 842,match
+23,840,ch22_4_scene_840,GOTO,843,843,match
+23,841,ch22_4_scene_841,GOTO,843,843,match
+23,842,ch22_4_scene_842,GOTO,843,843,match
+23,843,ch22_4_scene_843,GOTO,844,844,match
+23,844,ch22_4_scene_844,CHOICE,845 846 847,845 846 847,match
+23,845,ch22_4_scene_845,GOTO,848,848,match
+23,846,ch22_4_scene_846,GOTO,848,848,match
+23,847,ch22_4_scene_847,GOTO,848,848,match
+24,849,ch23_1_scene_849,CHOICE,850 851 852,850 851 852,match
+24,850,ch23_1_scene_850,GOTO,853,853,match
+24,851,ch23_1_scene_851,GOTO,853,853,match
+24,852,ch23_1_scene_852,GOTO,853,853,match
+24,853,ch23_1_scene_853,GOTO,854,854,match
+24,854,ch23_1_scene_854,CHOICE,855 856 857,855 856 857,match
+24,855,ch23_1_scene_855,GOTO,858,858,match
+24,856,ch23_1_scene_856,GOTO,858,858,match
+24,857,ch23_1_scene_857,GOTO,858,858,match
+24,858,ch23_1_scene_858,GOTO,859,859,match
+24,859,ch23_1_scene_859,CHOICE,860 861 862,860 861 862,match
+24,860,ch23_1_scene_860,GOTO,863,863,match
+24,861,ch23_1_scene_861,GOTO,863,863,match
+24,862,ch23_1_scene_862,GOTO,863,863,match
+24,863,ch23_1_scene_863,GOTO,864 865,864 865,match
+24,864,ch23_1_scene_864,GOTO,866,866,match
+24,865,ch23_1_scene_865,GOTO,866,866,match
+24,866,ch23_1_scene_866,GOTO,867,867,match
+24,867,ch23_1_scene_867,GOTO,868,868,match
+24,868,ch23_2_scene_868,CHOICE,869 870 871,869 870 871,match
+24,869,ch23_2_scene_869,GOTO,872,872,match
+24,870,ch23_2_scene_870,GOTO,872,872,match
+24,871,ch23_2_scene_871,GOTO,872,872,match
+24,872,ch23_2_scene_872,GOTO,873,873,match
+24,873,ch23_2_scene_873,GOTO,874,874,match
+24,874,ch23_2_scene_874,CHOICE,875 876 877,875 876 877,match
+24,875,ch23_2_scene_875,GOTO,878,878,match
+24,876,ch23_2_scene_876,GOTO,878,878,match
+24,877,ch23_2_scene_877,GOTO,878,878,match
+24,878,ch23_2_scene_878,GOTO,879,879,match
+24,879,ch23_3_scene_879,CHOICE,880 881 882,880 881 882,match
+24,880,ch23_3_scene_880,GOTO,883,883,match
+24,881,ch23_3_scene_881,GOTO,883,883,match
+24,882,ch23_3_scene_882,GOTO,883,883,match
+24,883,ch23_3_scene_883,GOTO,884,884,match
+24,884,ch23_3_scene_884,CHOICE,885 886 887,885 886 887,match
+24,885,ch23_3_scene_885,GOTO,888,888,match
+24,886,ch23_3_scene_886,GOTO,888,888,match
+24,887,ch23_3_scene_887,GOTO,888,888,match
+24,888,ch23_3_scene_888,GOTO,889,889,match
+24,889,ch23_3_scene_889,CHOICE,890 891 892,890 891 892,match
+24,890,ch23_3_scene_890,GOTO,893,893,match
+24,891,ch23_3_scene_891,GOTO,893,893,match
+24,892,ch23_3_scene_892,GOTO,893,893,match
+24,893,ch23_3_scene_893,GOTO,899,,review
+24,893,ps2_exit_893,GOTO,899,899,match
+25,894,ch24_1_scene_894,CHOICE,895 896 897,895 896 897,match
+25,895,ch24_1_scene_895,GOTO,898,898,match
+25,896,ch24_1_scene_896,GOTO,898,898,match
+25,897,ch24_1_scene_897,GOTO,898,898,match
+25,899,ch24_1_scene_899,GOTO,900 901,900 901,match
+25,900,ch24_1_scene_900,GOTO,902,902,match
+25,901,ch24_1_scene_901,GOTO,902,902,match
+26,903,ch25_1_scene_903,CHOICE,904 905 906,904 905 906,match
+26,904,ch25_1_scene_904,GOTO,907,907,match
+26,905,ch25_1_scene_905,GOTO,907,907,match
+26,906,ch25_1_scene_906,GOTO,907,907,match
+26,907,ch25_1_scene_907,GOTO,908,908,match
+26,908,ch25_1_scene_908,CHOICE,909 910 911,909 910 911,match
+26,909,ch25_1_scene_909,GOTO,912,912,match
+26,910,ch25_1_scene_910,GOTO,912,912,match
+26,911,ch25_1_scene_911,GOTO,912,912,match
+26,912,ch25_1_scene_912,GOTO,913,913,match
+26,913,ch25_1_scene_913,CHOICE,914 915 916,914 915 916,match
+26,914,ch25_1_scene_914,GOTO,917,917,match
+26,915,ch25_1_scene_915,GOTO,917,917,match
+26,916,ch25_1_scene_916,GOTO,917,917,match
+26,917,ch25_1_scene_917,GOTO,918,918,match
+26,918,ch25_2_scene_918,CHOICE,919 920 921,919 920 921,match
+26,919,ch25_2_scene_919,GOTO,922,922,match
+26,920,ch25_2_scene_920,GOTO,922,922,match
+26,921,ch25_2_scene_921,GOTO,922,922,match
+26,923,ch25_2_scene_923,GOTO,1513,1513,match
+26,924,ch25_2_scene_924,GOTO,1518,1518,match
+26,925,ch25_2_scene_925,GOTO,1523,1523,match
+26,926,ch25_2_scene_926,GOTO,1528,1528,match
+26,927,ch25_2_scene_927,CHOICE,928 929 930,928 929 930,match
+26,928,ch25_2_scene_928,GOTO,931,931,match
+26,929,ch25_2_scene_929,GOTO,931,931,match
+26,930,ch25_2_scene_930,GOTO,931,931,match
+26,931,ch25_2_scene_931,GOTO,932,932,match
+26,932,ch25_2_scene_932,GOTO,933,933,match
+27,934,ch26_1_scene_934,CHOICE,935 936 937,935 936 937,match
+27,935,ch26_1_scene_935,GOTO,938,938,match
+27,936,ch26_1_scene_936,GOTO,938,938,match
+27,937,ch26_1_scene_937,GOTO,938,938,match
+27,938,ch26_1_scene_938,GOTO,939,939,match
+27,939,ch26_1_scene_939,GOTO,940,940,match
+27,940,ch26_1_scene_940,CHOICE,941 942 943,941 942 943,match
+27,941,ch26_1_scene_941,GOTO,944,944,match
+27,942,ch26_1_scene_942,GOTO,944,944,match
+27,943,ch26_1_scene_943,GOTO,944,944,match
+27,944,ch26_2_scene_944,GOTO,945,945,match
+27,945,ch26_2_scene_945,GOTO,946,946,match
+27,946,ch26_2_scene_946,CHOICE,947 948 949,947 948 949,match
+27,947,ch26_2_scene_947,GOTO,950,950,match
+27,948,ch26_2_scene_948,GOTO,950,950,match
+27,949,ch26_2_scene_949,GOTO,950,950,match
+27,950,ch26_2_scene_950,GOTO,951,951,match
+27,951,ch26_2_scene_951,CHOICE,952 953 954,952 953 954,match
+27,952,ch26_2_scene_952,GOTO,955,955,match
+27,953,ch26_2_scene_953,GOTO,955,955,match
+27,954,ch26_2_scene_954,GOTO,955,955,match
+27,955,ch26_3_scene_955,GOTO,956,956,match
+27,956,ch26_3_scene_956,CHOICE,957 958 959,957 958 959,match
+27,957,ch26_3_scene_957,GOTO,960,960,match
+27,958,ch26_3_scene_958,GOTO,960,960,match
+27,959,ch26_3_scene_959,GOTO,960,960,match
+27,960,ch26_3_scene_960,GOTO,961,961,match
+27,961,ch26_3_scene_961,CHOICE,962 963 964,962 963 964,match
+27,962,ch26_3_scene_962,GOTO,965,965,match
+27,963,ch26_3_scene_963,GOTO,965,965,match
+27,964,ch26_3_scene_964,GOTO,965,965,match
+27,965,ch26_4_scene_965,GOTO,966,966,match
+27,966,ch26_4_scene_966,GOTO,967,967,match
+27,967,ch26_4b_scene_967,CHOICE,968 969 970,968 969 970,match
+27,968,ch26_4b_scene_968,GOTO,971,971,match
+27,969,ch26_4b_scene_969,GOTO,971,971,match
+27,970,ch26_4b_scene_970,GOTO,971,971,match
+28,972,ch27_1_scene_972,CHOICE,973 974 975,973 974 975,match
+28,973,ch27_1_scene_973,GOTO,976,976,match
+28,974,ch27_1_scene_974,GOTO,976,976,match
+28,975,ch27_1_scene_975,GOTO,976,976,match
+28,976,ch27_1_scene_976,CHOICE,977 978 979,977 978 979,match
+28,977,ch27_1_scene_977,GOTO,980,980,match
+28,978,ch27_1_scene_978,GOTO,980,980,match
+28,979,ch27_1_scene_979,GOTO,980,980,match
+28,980,ch27_1_scene_980,GOTO,981,981,match
+28,981,ch27_1_scene_981,CHOICE,982 983 984,982 983 984,match
+28,982,ch27_1_scene_982,GOTO,985,985,match
+28,983,ch27_1_scene_983,GOTO,985,985,match
+28,984,ch27_1_scene_984,GOTO,985,985,match
+28,985,ch27_2_scene_985,GOTO,986,986,match
+28,986,ch27_2_scene_986,CHOICE,987 988 989,987 988 989,match
+28,987,ch27_2_scene_987,GOTO,990,990,match
+28,988,ch27_2_scene_988,GOTO,990,990,match
+28,989,ch27_2_scene_989,GOTO,990,990,match
+28,990,ch27_2_scene_990,GOTO,991 992,991 992,match
+28,991,ch27_2_scene_991,GOTO,993,993,match
+28,992,ch27_2_scene_992,GOTO,993,993,match
+28,993,ch27_2_scene_993,GOTO,994,994,match
+28,994,ch27_3_scene_994,CHOICE,995 996 997,995 996 997,match
+28,995,ch27_3_scene_995,GOTO,998,998,match
+28,996,ch27_3_scene_996,GOTO,998,998,match
+28,997,ch27_3_scene_997,GOTO,998,998,match
+28,998,ch27_3_scene_998,GOTO,1008,,review
+28,998,ps2_exit_998,GOTO,1008,1008,match
+29,999,ch28_1_scene_999,CHOICE,1000 1001 1002,1000 1001 1002,match
+29,1000,ch28_1_scene_1000,GOTO,1003,1003,match
+29,1001,ch28_1_scene_1001,GOTO,1003,1003,match
+29,1002,ch28_1_scene_1002,GOTO,1003,1003,match
+29,1003,ch28_1_scene_1003,CHOICE,1004 1005 1006,1004 1005 1006,match
+29,1004,ch28_1_scene_1004,GOTO,1007,1007,match
+29,1005,ch28_1_scene_1005,GOTO,1007,1007,match
+29,1006,ch28_1_scene_1006,GOTO,1007,1007,match
+2,1009,,CHOICE,1010 1011 1012,,inline
+2,1010,,GOTO,1013,,inline
+2,1011,,GOTO,1013,,inline
+2,1012,,GOTO,1013,,inline
+2,1013,,GOTO,68,,inline
+2,1014,,CHOICE,1015 1016 1017,,inline
+2,1015,,GOTO,1018,,inline
+2,1016,,GOTO,1018,,inline
+2,1017,,GOTO,1018,,inline
+2,1018,,GOTO,68,,inline
+2,1019,,CHOICE,1020 1021 1022,,inline
+2,1020,,GOTO,1023,,inline
+2,1021,,GOTO,1023,,inline
+2,1022,,GOTO,1023,,inline
+2,1023,,GOTO,68,,inline
+2,1024,,CHOICE,1025 1026 1027,,inline
+2,1025,,GOTO,1028,,inline
+2,1026,,GOTO,1028,,inline
+2,1027,,GOTO,1028,,inline
+2,1028,,GOTO,68,,inline
+2,1029,,CHOICE,1030 1031 1032,,inline
+2,1030,,GOTO,1033,,inline
+2,1031,,GOTO,1033,,inline
+2,1032,,GOTO,1033,,inline
+2,1033,,GOTO,68,,inline
+3,1034,,CHOICE,1035 1036 1037,,inline
+3,1035,,GOTO,1038,,inline
+3,1036,,GOTO,1038,,inline
+3,1037,,GOTO,1038,,inline
+3,1038,,GOTO,137,,inline
+3,1039,,CHOICE,1040 1041 1042,,inline
+3,1040,,GOTO,1043,,inline
+3,1041,,GOTO,1043,,inline
+3,1042,,GOTO,1043,,inline
+3,1043,,GOTO,137,,inline
+3,1044,,CHOICE,1045 1046 1047,,inline
+3,1045,ch2_7_tabitha_1045,GOTO,1048,1048,match
+3,1046,ch2_7_tabitha_1046,GOTO,1048,1048,match
+3,1047,ch2_8_tabitha_1047,GOTO,1048,1048,match
+3,1048,ch2_8_tabitha_1048,GOTO,137,,review
+3,1049,,CHOICE,1050 1051 1052,,inline
+3,1050,ch2_8_kirche_1050,GOTO,1053,1053,match
+3,1051,ch2_8_kirche_1051,GOTO,1053,1053,match
+3,1052,ch2_8_kirche_1052,GOTO,1053,1053,match
+3,1053,ch2_8_kirche_1053,GOTO,137,,review
+3,1054,,CHOICE,1055 1056 1057,,inline
+3,1055,ch2_8_haruna_1055,GOTO,1058,1058,match
+3,1056,ch2_8_haruna_1056,GOTO,1058,1058,match
+3,1057,ch2_8_haruna_1057,GOTO,1058,1058,match
+3,1058,ch2_8_haruna_1058,GOTO,137,,review
+4,1059,,CHOICE,1060 1061 1062,,inline
+4,1060,ch3_8_l_1060,GOTO,219,,review
+4,1061,ch3_8_l_1061,GOTO,219,,review
+4,1062,ch3_8_l_1062,GOTO,219,,review
+5,1063,,GOTO,219,,inline
+4,1064,,CHOICE,1065 1066 1067,,inline
+4,1065,ch3_9_si_1065,GOTO,1068,1068,match
+4,1066,ch3_9_si_1066,GOTO,1068,1068,match
+4,1067,ch3_9_si_1067,GOTO,1068,1068,match
+4,1068,ch3_9_si_1068,GOTO,219,,review
+4,1069,,CHOICE,1070 1071 1072,,inline
+4,1070,ch3_9_t_1070,GOTO,1073,1073,match
+4,1071,ch3_9_t_1071,GOTO,1073,1073,match
+4,1072,ch3_9_t_1072,GOTO,1073,1073,match
+4,1073,ch3_9_t_1073,GOTO,219,,review
+4,1074,,CHOICE,1075 1076 1077,,inline
+4,1075,ch3_9_k_1075,GOTO,1078,1078,match
+4,1076,ch3_9_k_1076,GOTO,1078,1078,match
+4,1077,ch3_9_k_1077,GOTO,1078,1078,match
+4,1078,ch3_9_k_1078,GOTO,219,,review
+4,1079,,CHOICE,1080 1081 1082,,inline
+4,1080,ch3_9_ha_1080,GOTO,1083,1083,match
+4,1081,ch3_9_ha_1081,GOTO,1083,1083,match
+4,1082,ch3_9_ha_1082,GOTO,1083,1083,match
+4,1083,ch3_9_ha_1083,GOTO,219,,review
+5,1084,,CHOICE,1085 1086 1087,,inline
+5,1085,,GOTO,1088,,inline
+5,1086,,GOTO,1088,,inline
+5,1087,,GOTO,1088,,inline
+5,1088,,GOTO,269,,inline
+5,1089,,CHOICE,1090 1091 1092,,inline
+5,1090,,GOTO,1093,,inline
+5,1091,,GOTO,1093,,inline
+5,1092,,GOTO,1093,,inline
+5,1093,,GOTO,269,,inline
+5,1094,,CHOICE,1095 1096 1097,,inline
+5,1095,,GOTO,1098,,inline
+5,1096,,GOTO,1098,,inline
+5,1097,,GOTO,1098,,inline
+5,1098,,GOTO,269,,inline
+5,1099,,CHOICE,1100 1101 1102,,inline
+5,1100,,GOTO,1103,,inline
+5,1101,,GOTO,1103,,inline
+5,1102,,GOTO,1103,,inline
+5,1103,,GOTO,269,,inline
+6,1104,,CHOICE,1105 1106 1107,,inline
+6,1105,ch5_11_date_louise_1105,GOTO,1108,1108,match
+6,1106,ch5_11_date_louise_1106,GOTO,1108,1108,match
+6,1107,ch5_11_date_louise_1107,GOTO,1108,1108,match
+6,1108,ch5_11_date_louise_1108,GOTO,343,343,match
+6,1109,,CHOICE,1110 1111 1112,,inline
+6,1110,ch5_11_date_siesta_1110,GOTO,1113,1113,match
+6,1111,ch5_11_date_siesta_1111,GOTO,1113,1113,match
+6,1112,ch5_11_date_siesta_1112,GOTO,1113,1113,match
+6,1113,ch5_11_date_siesta_1113,GOTO,343,343,match
+6,1114,,CHOICE,1115 1116 1117,,inline
+6,1115,ch5_11_date_kirche_1115,GOTO,1118,1118,match
+6,1116,ch5_11_date_kirche_1116,GOTO,1118,1118,match
+6,1117,ch5_11_date_kirche_1117,GOTO,1118,1118,match
+6,1118,ch5_11_date_kirche_1118,GOTO,343,343,match
+6,1119,,CHOICE,1120 1121 1122,,inline
+6,1120,ch5_11_date_tabitha_1120,GOTO,1123,1123,match
+6,1121,ch5_11_date_tabitha_1121,GOTO,1123,1123,match
+6,1122,ch5_11_date_tabitha_1122,GOTO,1123,1123,match
+6,1123,ch5_11_date_tabitha_1123,GOTO,343,343,match
+6,1124,,CHOICE,1125 1126 1127,,inline
+6,1125,ch5_11_date_haruna_1125,GOTO,1128,1128,match
+6,1126,ch5_11_date_haruna_1126,GOTO,1128,1128,match
+6,1127,ch5_11_date_haruna_1127,GOTO,1128,1128,match
+6,1128,ch5_11_date_haruna_1128,GOTO,343,343,match
+6,1129,,CHOICE,1130 1131 1132,,inline
+6,1130,ch5_11_date_henrietta_1130,GOTO,1133,1133,match
+6,1131,ch5_11_date_henrietta_1131,GOTO,1133,1133,match
+6,1132,ch5_11_date_henrietta_1132,GOTO,1133,1133,match
+6,1133,ch5_11_date_henrietta_1133,GOTO,343,343,match
+6,1134,,CHOICE,1135 1136 1137,,inline
+6,1135,,GOTO,1138,,inline
+6,1136,,GOTO,1138,,inline
+6,1137,,GOTO,1138,,inline
+6,1138,,GOTO,342,,inline
+6,1139,,CHOICE,1140 1141 1142,,inline
+6,1140,,GOTO,1143,,inline
+6,1141,,GOTO,1143,,inline
+6,1142,,GOTO,1143,,inline
+6,1143,,GOTO,342,,inline
+6,1144,,CHOICE,1145 1146 1147,,inline
+6,1145,,GOTO,1148,,inline
+6,1146,,GOTO,1148,,inline
+6,1147,,GOTO,1148,,inline
+6,1148,,GOTO,342,,inline
+6,1149,,CHOICE,1150 1151 1152,,inline
+6,1150,,GOTO,1153,,inline
+6,1151,,GOTO,1153,,inline
+6,1152,,GOTO,1153,,inline
+6,1153,,GOTO,342,,inline
+6,1154,,CHOICE,1155 1156 1157,,inline
+6,1155,ch5_9_r6_haruna_1155,GOTO,1158,1158,match
+6,1156,ch5_9_r6_haruna_1156,GOTO,1158,1158,match
+6,1157,ch5_9_r6_haruna_1157,GOTO,1158,1158,match
+6,1158,ch5_9_r6_haruna_1158,GOTO,342,ch5_theatre_exit,review
+6,1159,,CHOICE,1160 1161 1162,,inline
+6,1160,ch5_9_r5_henrietta_1160,GOTO,1163,1163,match
+6,1161,ch5_9_r5_henrietta_1161,GOTO,1163,1163,match
+6,1162,ch5_9_r5_henrietta_1162,GOTO,1163,1163,match
+6,1163,ch5_9_r5_henrietta_1163,GOTO,342,ch5_theatre_exit,review
+7,1164,ch6_3_s1164,CHOICE,1165 1166 1167,1165 1166 1167,match
+7,1165,ch6_3_s1165,GOTO,1168,1168,match
+7,1166,ch6_3_s1166,GOTO,1168,1168,match
+7,1167,ch6_3_s1167,GOTO,1168,1168,match
+7,1168,ch6_3_s1168,GOTO,375,ch7,review
+8,1169,ch7_3_s1169,CHOICE,1170 1171 1172,ch8,review
+8,1170,,GOTO,1173,,inline
+8,1171,,GOTO,1173,,inline
+8,1172,,GOTO,1173,,inline
+8,1173,,GOTO,405,,inline
+11,1174,,CHOICE,1175 1176 1177,,inline
+11,1175,ch10_1175,GOTO,1178,1178,match
+11,1176,ch10_1176,GOTO,1178,1178,match
+11,1177,ch10_1177,GOTO,1178,1178,match
+11,1178,ch10_1178,GOTO,467,,review
+12,1179,ch11_5_s1179,CHOICE,1180 1181 1182,1180 1181 1182,match
+12,1180,ch11_5_s1180,GOTO,1183,1183,match
+12,1181,ch11_5_s1181,GOTO,1183,1183,match
+12,1182,ch11_5_s1182,GOTO,1183,1183,match
+12,1183,ch11_5_s1183,GOTO,510,ch12,review
+14,1184,ch13_4_scene_1184,CHOICE,1185 1186 1187,1185 1186 1187,match
+14,1185,ch13_4_scene_1185,GOTO,1188,1188,match
+14,1186,ch13_4_scene_1186,GOTO,1188,1188,match
+14,1187,ch13_4_scene_1187,GOTO,1188,1188,match
+14,1188,ch13_4_scene_1188,GOTO,578,ch14,review
+15,1189,ch14_4_scene_1189,CHOICE,1190 1191 1192,1190 1191 1192,match
+15,1190,ch14_4_scene_1190,GOTO,1193,1193,match
+15,1191,ch14_4_scene_1191,GOTO,1193,1193,match
+15,1192,ch14_4_scene_1192,GOTO,1193,1193,match
+15,1193,ch14_4_scene_1193,GOTO,619,ch15,review
+18,1194,,CHOICE,1195 1196 1197,,inline
+18,1195,ch17_3_scene_1195,GOTO,1198,1198,match
+18,1196,ch17_3_scene_1196,GOTO,1198,1198,match
+18,1197,ch17_3_scene_1197,GOTO,1198,1198,match
+18,1198,ch17_3_scene_1198,GOTO,696,ch18,review
+19,1199,,CHOICE,1200 1201 1202,,inline
+19,1200,,GOTO,1203,,inline
+19,1201,,GOTO,1203,,inline
+19,1202,,GOTO,1203,,inline
+19,1203,,GOTO,739,,inline
+22,1204,ch21_3_scene_1204,CHOICE,1205 1206 1207,ch22 ch22 1205 1206 1207,review
+22,1205,ch21_3_scene_1205,GOTO,1208,1208,match
+22,1206,ch21_3_scene_1206,GOTO,1208,1208,match
+22,1207,ch21_3_scene_1207,GOTO,1208,1208,match
+22,1208,ch21_3_scene_1208,GOTO,806,ch22,review
+23,1209,ch22_5_scene_1209,CHOICE,1210 1211 1212,ch23 1210 1211 1212,review
+23,1210,ch22_5_scene_1210,GOTO,1213,1213,match
+23,1211,ch22_5_scene_1211,GOTO,1213,1213,match
+23,1212,ch22_5_scene_1212,GOTO,1213,1213,match
+23,1213,ch22_5_scene_1213,GOTO,849,ch23,review
+26,1214,ch25_3_scene_1214,CHOICE,1215 1216 1217,ch26 1215 1216 1217,review
+26,1215,ch25_3_scene_1215,GOTO,1218,1218,match
+26,1216,ch25_3_scene_1216,GOTO,1218,1218,match
+26,1217,ch25_3_scene_1217,GOTO,1218,1218,match
+26,1218,ch25_3_scene_1218,GOTO,934,ch26,review
+27,1219,ch26_5_scene_1219,CHOICE,1220 1221 1222,ch27 1220 1221 1222,review
+27,1220,ch26_5_scene_1220,GOTO,1223,1223,match
+27,1221,ch26_5_scene_1221,GOTO,1223,1223,match
+27,1222,ch26_5_scene_1222,GOTO,1223,1223,match
+27,1223,ch26_5_scene_1223,GOTO,972,ch27,review
+2,1224,,CHOICE,1225 1226 1227,,inline
+2,1225,,GOTO,1228,,inline
+2,1226,,GOTO,1228,,inline
+2,1227,,GOTO,1228,,inline
+2,1229,,CHOICE,1230 1231 1232,,inline
+2,1230,,GOTO,1233,,inline
+2,1231,,GOTO,1233,,inline
+2,1232,,GOTO,1233,,inline
+2,1234,,CHOICE,1235 1236 1237,,inline
+2,1235,,GOTO,1238,,inline
+2,1236,,GOTO,1238,,inline
+2,1237,,GOTO,1238,,inline
+2,1240,,CHOICE,1241 1242 1243,,inline
+2,1241,,GOTO,1244,,inline
+2,1242,,GOTO,1244,,inline
+2,1243,,GOTO,1244,,inline
+2,1245,,CHOICE,1246 1247 1248,,inline
+2,1246,,GOTO,1249,,inline
+2,1247,,GOTO,1249,,inline
+2,1248,,GOTO,1249,,inline
+2,1250,,CHOICE,1251 1252 1253,,inline
+2,1251,,GOTO,1254,,inline
+2,1252,,GOTO,1254,,inline
+2,1253,,GOTO,1254,,inline
+3,1256,,CHOICE,1257 1258 1259,,inline
+3,1257,,GOTO,1260,,inline
+3,1258,,GOTO,1260,,inline
+3,1259,,GOTO,1260,,inline
+3,1261,,CHOICE,1262 1263 1264,,inline
+3,1262,,GOTO,1265,,inline
+3,1263,,GOTO,1265,,inline
+3,1264,,GOTO,1265,,inline
+3,1266,,CHOICE,1267 1268 1269,,inline
+3,1267,,GOTO,1270,,inline
+3,1268,,GOTO,1270,,inline
+3,1269,,GOTO,1270,,inline
+3,1271,,CHOICE,1272 1273 1274,,inline
+3,1272,,GOTO,1275,,inline
+3,1273,,GOTO,1275,,inline
+3,1274,,GOTO,1275,,inline
+3,1276,,CHOICE,1277 1278 1279,,inline
+3,1277,,GOTO,1280,,inline
+3,1278,,GOTO,1280,,inline
+3,1279,,GOTO,1280,,inline
+3,1281,,CHOICE,1282 1283 1284,,inline
+3,1282,,GOTO,1285,,inline
+3,1283,,GOTO,1285,,inline
+3,1284,,GOTO,1285,,inline
+3,1286,,CHOICE,1287 1288 1289,,inline
+3,1287,,GOTO,1290,,inline
+3,1288,,GOTO,1290,,inline
+3,1289,,GOTO,1290,,inline
+3,1291,,CHOICE,1292 1293 1294,,inline
+3,1292,,GOTO,1295,,inline
+3,1293,,GOTO,1295,,inline
+3,1294,,GOTO,1295,,inline
+4,1297,,CHOICE,1298 1299 1300,,inline
+4,1298,,GOTO,1301,,inline
+4,1299,,GOTO,1301,,inline
+4,1300,,GOTO,1301,,inline
+4,1302,,CHOICE,1303 1304 1305,,inline
+4,1303,,GOTO,1306,,inline
+4,1304,,GOTO,1306,,inline
+4,1305,,GOTO,1306,,inline
+4,1307,,CHOICE,1308 1309 1310,,inline
+4,1308,,GOTO,1311,,inline
+4,1309,,GOTO,1311,,inline
+4,1310,,GOTO,1311,,inline
+4,1312,,CHOICE,1313 1314 1315,,inline
+4,1313,,GOTO,1316,,inline
+4,1314,,GOTO,1316,,inline
+4,1315,,GOTO,1316,,inline
+4,1317,,CHOICE,1318 1319 1320,,inline
+4,1318,,GOTO,1321,,inline
+4,1319,,GOTO,1321,,inline
+4,1320,,GOTO,1321,,inline
+4,1322,ch3_5_1322,CHOICE,1323 1324 1325,1323 1324 1325,match
+4,1323,ch3_5_1323,GOTO,1326,1326,match
+4,1324,ch3_5_1324,GOTO,1326,1326,match
+4,1325,ch3_5_1325,GOTO,1326,1326,match
+4,1327,ch3_5_1327,CHOICE,1328 1329 1330,1328 1329 1330,match
+4,1328,ch3_5_1328,GOTO,1331,1331,match
+4,1329,ch3_5_1329,GOTO,1331,1331,match
+4,1330,ch3_5_1330,GOTO,1331,1331,match
+4,1332,ch3_5_1332,CHOICE,1333 1334 1335,1333 1334 1335,match
+4,1333,ch3_5_1333,GOTO,1336,1336,match
+4,1334,ch3_5_1334,GOTO,1336,1336,match
+4,1335,ch3_5_1335,GOTO,1336,1336,match
+4,1337,ch3_5_1337,CHOICE,1338 1339 1340,1338 1339 1340,match
+4,1338,ch3_5_1338,GOTO,1341,1341,match
+4,1339,ch3_5_1339,GOTO,1341,1341,match
+4,1340,ch3_5_1340,GOTO,1341,1341,match
+5,1342,,CHOICE,1343 1344 1345,,inline
+5,1343,ch4_2_l_1343,GOTO,1346,1346,match
+5,1344,ch4_2_l_1344,GOTO,1346,1346,match
+5,1345,ch4_2_l_1345,GOTO,1346,1346,match
+5,1347,,CHOICE,1348 1349 1350,,inline
+5,1348,ch4_2b_siesta_1348,GOTO,1351,1351,match
+5,1349,ch4_2b_siesta_1349,GOTO,1351,1351,match
+5,1350,ch4_2b_siesta_1350,GOTO,1351,1351,match
+5,1352,,CHOICE,1353 1354 1355,,inline
+5,1353,ch4_2b_kirche_1353,GOTO,1356,1356,match
+5,1354,ch4_2b_kirche_1354,GOTO,1356,1356,match
+5,1355,ch4_2b_kirche_1355,GOTO,1356,1356,match
+5,1357,,CHOICE,1358 1359 1360,,inline
+5,1358,ch4_2b_tabitha_1358,GOTO,1361,1361,match
+5,1359,ch4_2b_tabitha_1359,GOTO,1361,1361,match
+5,1360,ch4_2b_tabitha_1360,GOTO,1361,1361,match
+5,1362,,CHOICE,1363 1364 1365,,inline
+5,1363,ch4_2b_haruna_1363,GOTO,1366,1366,match
+5,1364,ch4_2b_haruna_1364,GOTO,1366,1366,match
+5,1365,ch4_2b_haruna_1365,GOTO,1366,1366,match
+5,1367,,CHOICE,1368 1369 1370,,inline
+5,1368,ch4_4_haruna_1368,GOTO,1371,1371,match
+5,1369,ch4_4_haruna_1369,GOTO,1371,1371,match
+5,1370,ch4_4_haruna_1370,GOTO,1371,1371,match
+5,1372,,CHOICE,1373 1374 1375,,inline
+5,1373,ch4_4_louise_1373,GOTO,1376,1376,match
+5,1374,ch4_4_louise_1374,GOTO,1376,1376,match
+5,1375,ch4_4_louise_1375,GOTO,1376,1376,match
+5,1377,,CHOICE,1378 1379 1380,,inline
+5,1378,ch4_4_siesta_1378,GOTO,1381,1381,match
+5,1379,ch4_4_siesta_1379,GOTO,1381,1381,match
+5,1380,ch4_4_siesta_1380,GOTO,1381,1381,match
+6,1383,,CHOICE,1384 1385 1386,,inline
+6,1384,,GOTO,1387,,inline
+6,1385,,GOTO,1387,,inline
+6,1386,,GOTO,1387,,inline
+6,1388,,CHOICE,1389 1390 1391,,inline
+6,1389,,GOTO,1392,,inline
+6,1390,,GOTO,1392,,inline
+6,1391,,GOTO,1392,,inline
+6,1393,,CHOICE,1394 1395 1396,,inline
+6,1394,,GOTO,1397,,inline
+6,1395,,GOTO,1397,,inline
+6,1396,,GOTO,1397,,inline
+6,1398,,CHOICE,1399 1400 1401,,inline
+6,1399,,GOTO,1402,,inline
+6,1400,,GOTO,1402,,inline
+6,1401,,GOTO,1402,,inline
+6,1403,,CHOICE,1404 1405 1406,,inline
+6,1404,,GOTO,1407,,inline
+6,1405,,GOTO,1407,,inline
+6,1406,,GOTO,1407,,inline
+6,1408,ch5_6_visit_1408,CHOICE,1409 1410 1411,ch5_6_map,review
+6,1409,,GOTO,1412,,inline
+6,1410,,GOTO,1412,,inline
+6,1411,,GOTO,1412,,inline
+6,1413,ch5_6_visit_1413,CHOICE,1414 1415 1416,ch5_6_map,review
+6,1414,,GOTO,1417,,inline
+6,1415,,GOTO,1417,,inline
+6,1416,,GOTO,1417,,inline
+6,1418,ch5_6_visit_1418,CHOICE,1419 1420 1421,ch5_6_map,review
+6,1419,,GOTO,1422,,inline
+6,1420,,GOTO,1422,,inline
+6,1421,,GOTO,1422,,inline
+6,1423,ch5_6_visit_1423,CHOICE,1424 1425 1426,ch5_6_map,review
+6,1424,,GOTO,1427,,inline
+6,1425,,GOTO,1427,,inline
+6,1426,,GOTO,1427,,inline
+7,1429,ch6_s1429,CHOICE,1430 1431 1432,1430 1431 1432,match
+7,1430,ch6_s1430,GOTO,1433,1433,match
+7,1431,ch6_s1431,GOTO,1433,1433,match
+7,1432,ch6_s1432,GOTO,1433,1433,match
+7,1434,ch6_s1434,CHOICE,1435 1436 1437,1435 1436 1437,match
+7,1435,ch6_s1435,GOTO,1438,1438,match
+7,1436,ch6_s1436,GOTO,1438,1438,match
+7,1437,ch6_s1437,GOTO,1438,1438,match
+7,1439,ch6_s1439,CHOICE,1440 1441 1442,1440 1441 1442,match
+7,1440,ch6_s1440,GOTO,1443,1443,match
+7,1441,ch6_s1441,GOTO,1443,1443,match
+7,1442,ch6_s1442,GOTO,1443,1443,match
+7,1444,ch6_s1444,CHOICE,1445 1446 1447,1445 1446 1447,match
+7,1445,ch6_s1445,GOTO,1448,1448,match
+7,1446,ch6_s1446,GOTO,1448,1448,match
+7,1447,ch6_s1447,GOTO,1448,1448,match
+11,1449,ch10_1449,CHOICE,1450 1451 1452,1450 1451 1452,match
+11,1450,ch10_1450,GOTO,1453,1453,match
+11,1451,ch10_1451,GOTO,1453,1453,match
+11,1452,ch10_1452,GOTO,1453,1453,match
+11,1454,ch10_1454,CHOICE,1455 1456 1457,1455 1456 1457,match
+11,1455,ch10_1455,GOTO,1458,1458,match
+11,1456,ch10_1456,GOTO,1458,1458,match
+11,1457,ch10_1457,GOTO,1458,1458,match
+11,1459,ch10_1459,CHOICE,1460 1461 1462,1460 1461 1462,match
+11,1460,ch10_1460,GOTO,1463,1463,match
+11,1461,ch10_1461,GOTO,1463,1463,match
+11,1462,ch10_1462,GOTO,1463,1463,match
+11,1464,ch10_1464,CHOICE,1465 1466 1467,1465 1466 1467,match
+11,1465,ch10_1465,GOTO,1468,1468,match
+11,1466,ch10_1466,GOTO,1468,1468,match
+11,1467,ch10_1467,GOTO,1468,1468,match
+14,1470,ch13_2_scene_1470,CHOICE,1471 1472 1473,1471 1472 1473,match
+14,1471,ch13_2_scene_1471,GOTO,1474,1474,match
+14,1472,ch13_2_scene_1472,GOTO,1474,1474,match
+14,1473,ch13_2_scene_1473,GOTO,1474,1474,match
+14,1475,ch13_2_scene_1475,CHOICE,1476 1477 1478,1476 1477 1478,match
+14,1476,ch13_2_scene_1476,GOTO,1479,1479,match
+14,1477,ch13_2_scene_1477,GOTO,1479,1479,match
+14,1478,ch13_2_scene_1478,GOTO,1479,1479,match
+14,1480,ch13_2_scene_1480,CHOICE,1481 1482 1483,1481 1482 1483,match
+14,1481,ch13_2_scene_1481,GOTO,1484,1484,match
+14,1482,ch13_2_scene_1482,GOTO,1484,1484,match
+14,1483,ch13_2_scene_1483,GOTO,1484,1484,match
+22,1493,ch21_4_scene_1493,CHOICE,1494 1495 1496,1494 1495 1496,match
+22,1494,ch21_4_scene_1494,GOTO,1497,1497,match
+22,1495,ch21_4_scene_1495,GOTO,1497,1497,match
+22,1496,ch21_4_scene_1496,GOTO,1497,1497,match
+22,1498,ch21_4_scene_1498,CHOICE,1499 1500 1501,1499 1500 1501,match
+22,1499,ch21_4_scene_1499,GOTO,1502,1502,match
+22,1500,ch21_4_scene_1500,GOTO,1502,1502,match
+22,1501,ch21_4_scene_1501,GOTO,1502,1502,match
+22,1503,ch21_4_scene_1503,CHOICE,1504 1505 1506,1504 1505 1506,match
+22,1504,ch21_4_scene_1504,GOTO,1507,1507,match
+22,1505,ch21_4_scene_1505,GOTO,1507,1507,match
+22,1506,ch21_4_scene_1506,GOTO,1507,1507,match
+22,1508,ch21_4_scene_1508,CHOICE,1509 1510 1511,1509 1510 1511,match
+22,1509,ch21_4_scene_1509,GOTO,1512,1512,match
+22,1510,ch21_4_scene_1510,GOTO,1512,1512,match
+22,1511,ch21_4_scene_1511,GOTO,1512,1512,match
+26,1513,ch25_4_scene_1513,CHOICE,1514 1515 1516,1514 1515 1516,match
+26,1514,ch25_4_scene_1514,GOTO,1517,1517,match
+26,1515,ch25_4_scene_1515,GOTO,1517,1517,match
+26,1516,ch25_4_scene_1516,GOTO,1517,1517,match
+26,1518,ch25_4_scene_1518,CHOICE,1519 1520 1521,1519 1520 1521,match
+26,1519,ch25_4_scene_1519,GOTO,1522,1522,match
+26,1520,ch25_4_scene_1520,GOTO,1522,1522,match
+26,1521,ch25_4_scene_1521,GOTO,1522,1522,match
+26,1523,ch25_4_scene_1523,CHOICE,1524 1525 1526,1524 1525 1526,match
+26,1524,ch25_4_scene_1524,GOTO,1527,1527,match
+26,1525,ch25_4_scene_1525,GOTO,1527,1527,match
+26,1526,ch25_4_scene_1526,GOTO,1527,1527,match
+26,1528,ch25_4_scene_1528,CHOICE,1529 1530 1531,1529 1530 1531,match
+26,1529,ch25_4_scene_1529,GOTO,1532,1532,match
+26,1530,ch25_4_scene_1530,GOTO,1532,1532,match
+26,1531,ch25_4_scene_1531,GOTO,1532,1532,match
+90,1535,sp90_scene_1535,CHOICE,1553 1554 1555,1553 1554 1555,match
+90,1536,sp90_scene_1536,CHOICE,1561 1562 1563,1561 1562 1563,match
+90,1537,sp90_scene_1537,CHOICE,1569 1570 1571,1569 1570 1571,match
+90,1538,sp90_scene_1538,CHOICE,1577 1578 1579,1577 1578 1579,match
+90,1539,sp90_scene_1539,CHOICE,1585 1586 1587,1585 1586 1587,match
+90,1540,sp90_scene_1540,CHOICE,1593 1594 1595,1593 1594 1595,match
+90,1541,sp90_scene_1541,CHOICE,1601 1602 1603,1601 1602 1603,match
+90,1542,sp90_scene_1542,CHOICE,1609 1610 1611,1609 1610 1611,match
+90,1543,sp90_scene_1543,CHOICE,1617 1618 1619,1617 1618 1619,match
+90,1544,sp90_scene_1544,CHOICE,1625 1626 1627,1625 1626 1627,match
+90,1545,sp90_scene_1545,CHOICE,1633 1634 1635,1633 1634 1635,match
+90,1546,sp90_scene_1546,CHOICE,1641 1642 1643,1641 1642 1643,match
+90,1547,sp90_scene_1547,CHOICE,1649 1650 1651,1649 1650 1651,match
+90,1548,sp90_scene_1548,CHOICE,1657 1658 1659,1657 1658 1659,match
+90,1549,sp90_scene_1549,CHOICE,1665 1666 1667,1665 1666 1667,match
+90,1550,sp90_scene_1550,CHOICE,1673 1674 1675,1673 1674 1675,match
+90,1551,sp90_scene_1551,CHOICE,1681 1682 1683,1681 1682 1683,match
+90,1552,sp90_scene_1552,CHOICE,1689 1690 1691,1689 1690 1691,match
+90,1553,sp90_scene_1553,GOTO,1556,1556,match
+90,1554,sp90_scene_1554,GOTO,1556,1556,match
+90,1555,sp90_scene_1555,GOTO,1556,1556,match
+90,1556,sp90_scene_1556,CHOICE,1557 1558 1559,1557 1558 1559,match
+90,1557,sp90_scene_1557,GOTO,1560,1560,match
+90,1558,sp90_scene_1558,GOTO,1560,1560,match
+90,1559,sp90_scene_1559,GOTO,1560,1560,match
+90,1561,sp90_scene_1561,GOTO,1564,1564,match
+90,1562,sp90_scene_1562,GOTO,1564,1564,match
+90,1563,sp90_scene_1563,GOTO,1564,1564,match
+90,1564,sp90_scene_1564,CHOICE,1565 1566 1567,1565 1566 1567,match
+90,1565,sp90_scene_1565,GOTO,1568,1568,match
+90,1566,sp90_scene_1566,GOTO,1568,1568,match
+90,1567,sp90_scene_1567,GOTO,1568,1568,match
+90,1569,sp90_scene_1569,GOTO,1572,1572,match
+90,1570,sp90_scene_1570,GOTO,1572,1572,match
+90,1571,sp90_scene_1571,GOTO,1572,1572,match
+90,1572,sp90_scene_1572,CHOICE,1573 1574 1575,1573 1574 1575,match
+90,1573,sp90_scene_1573,GOTO,1576,1576,match
+90,1574,sp90_scene_1574,GOTO,1576,1576,match
+90,1575,sp90_scene_1575,GOTO,1576,1576,match
+90,1577,sp90_scene_1577,GOTO,1580,1580,match
+90,1578,sp90_scene_1578,GOTO,1580,1580,match
+90,1579,sp90_scene_1579,GOTO,1580,1580,match
+90,1580,sp90_scene_1580,CHOICE,1581 1582 1583,1581 1582 1583,match
+90,1581,sp90_scene_1581,GOTO,1584,1584,match
+90,1582,sp90_scene_1582,GOTO,1584,1584,match
+90,1583,sp90_scene_1583,GOTO,1584,1584,match
+90,1585,sp90_scene_1585,GOTO,1588,1588,match
+90,1586,sp90_scene_1586,GOTO,1588,1588,match
+90,1587,sp90_scene_1587,GOTO,1588,1588,match
+90,1588,sp90_scene_1588,CHOICE,1589 1590 1591,1589 1590 1591,match
+90,1589,sp90_scene_1589,GOTO,1592,1592,match
+90,1590,sp90_scene_1590,GOTO,1592,1592,match
+90,1591,sp90_scene_1591,GOTO,1592,1592,match
+90,1593,sp90_scene_1593,GOTO,1596,1596,match
+90,1594,sp90_scene_1594,GOTO,1596,1596,match
+90,1595,sp90_scene_1595,GOTO,1596,1596,match
+90,1596,sp90_scene_1596,CHOICE,1597 1598 1599,1597 1598 1599,match
+90,1597,sp90_scene_1597,GOTO,1600,1600,match
+90,1598,sp90_scene_1598,GOTO,1600,1600,match
+90,1599,sp90_scene_1599,GOTO,1600,1600,match
+90,1601,sp90_scene_1601,GOTO,1604,1604,match
+90,1602,sp90_scene_1602,GOTO,1604,1604,match
+90,1603,sp90_scene_1603,GOTO,1604,1604,match
+90,1604,sp90_scene_1604,CHOICE,1605 1606 1607,1605 1606 1607,match
+90,1605,sp90_scene_1605,GOTO,1608,1608,match
+90,1606,sp90_scene_1606,GOTO,1608,1608,match
+90,1607,sp90_scene_1607,GOTO,1608,1608,match
+90,1609,sp90_scene_1609,GOTO,1612,1612,match
+90,1610,sp90_scene_1610,GOTO,1612,1612,match
+90,1611,sp90_scene_1611,GOTO,1612,1612,match
+90,1612,sp90_scene_1612,CHOICE,1613 1614 1615,1613 1614 1615,match
+90,1613,sp90_scene_1613,GOTO,1616,1616,match
+90,1614,sp90_scene_1614,GOTO,1616,1616,match
+90,1615,sp90_scene_1615,GOTO,1616,1616,match
+90,1617,sp90_scene_1617,GOTO,1620,1620,match
+90,1618,sp90_scene_1618,GOTO,1620,1620,match
+90,1619,sp90_scene_1619,GOTO,1620,1620,match
+90,1620,sp90_scene_1620,CHOICE,1621 1622 1623,1621 1622 1623,match
+90,1621,sp90_scene_1621,GOTO,1624,1624,match
+90,1622,sp90_scene_1622,GOTO,1624,1624,match
+90,1623,sp90_scene_1623,GOTO,1624,1624,match
+90,1625,sp90_scene_1625,GOTO,1628,1628,match
+90,1626,sp90_scene_1626,GOTO,1628,1628,match
+90,1627,sp90_scene_1627,GOTO,1628,1628,match
+90,1628,sp90_scene_1628,CHOICE,1629 1630 1631,1629 1630 1631,match
+90,1629,sp90_scene_1629,GOTO,1632,1632,match
+90,1630,sp90_scene_1630,GOTO,1632,1632,match
+90,1631,sp90_scene_1631,GOTO,1632,1632,match
+90,1633,sp90_scene_1633,GOTO,1636,1636,match
+90,1634,sp90_scene_1634,GOTO,1636,1636,match
+90,1635,sp90_scene_1635,GOTO,1636,1636,match
+90,1636,sp90_scene_1636,CHOICE,1637 1638 1639,1637 1638 1639,match
+90,1637,sp90_scene_1637,GOTO,1640,1640,match
+90,1638,sp90_scene_1638,GOTO,1640,1640,match
+90,1639,sp90_scene_1639,GOTO,1640,1640,match
+90,1641,sp90_scene_1641,GOTO,1644,1644,match
+90,1642,sp90_scene_1642,GOTO,1644,1644,match
+90,1643,sp90_scene_1643,GOTO,1644,1644,match
+90,1644,sp90_scene_1644,CHOICE,1645 1646 1647,1645 1646 1647,match
+90,1645,sp90_scene_1645,GOTO,1648,1648,match
+90,1646,sp90_scene_1646,GOTO,1648,1648,match
+90,1647,sp90_scene_1647,GOTO,1648,1648,match
+90,1649,sp90_scene_1649,GOTO,1652,1652,match
+90,1650,sp90_scene_1650,GOTO,1652,1652,match
+90,1651,sp90_scene_1651,GOTO,1652,1652,match
+90,1652,sp90_scene_1652,CHOICE,1653 1654 1655,1653 1654 1655,match
+90,1653,sp90_scene_1653,GOTO,1656,1656,match
+90,1654,sp90_scene_1654,GOTO,1656,1656,match
+90,1655,sp90_scene_1655,GOTO,1656,1656,match
+90,1657,sp90_scene_1657,GOTO,1660,1660,match
+90,1658,sp90_scene_1658,GOTO,1660,1660,match
+90,1659,sp90_scene_1659,GOTO,1660,1660,match
+90,1660,sp90_scene_1660,CHOICE,1661 1662 1663,1661 1662 1663,match
+90,1661,sp90_scene_1661,GOTO,1664,1664,match
+90,1662,sp90_scene_1662,GOTO,1664,1664,match
+90,1663,sp90_scene_1663,GOTO,1664,1664,match
+90,1665,sp90_scene_1665,GOTO,1668,1668,match
+90,1666,sp90_scene_1666,GOTO,1668,1668,match
+90,1667,sp90_scene_1667,GOTO,1668,1668,match
+90,1668,sp90_scene_1668,CHOICE,1669 1670 1671,1669 1670 1671,match
+90,1669,sp90_scene_1669,GOTO,1672,1672,match
+90,1670,sp90_scene_1670,GOTO,1672,1672,match
+90,1671,sp90_scene_1671,GOTO,1672,1672,match
+90,1673,sp90_scene_1673,GOTO,1676,1676,match
+90,1674,sp90_scene_1674,GOTO,1676,1676,match
+90,1675,sp90_scene_1675,GOTO,1676,1676,match
+90,1676,sp90_scene_1676,CHOICE,1677 1678 1679,1677 1678 1679,match
+90,1677,sp90_scene_1677,GOTO,1680,1680,match
+90,1678,sp90_scene_1678,GOTO,1680,1680,match
+90,1679,sp90_scene_1679,GOTO,1680,1680,match
+90,1681,sp90_scene_1681,GOTO,1684,1684,match
+90,1682,sp90_scene_1682,GOTO,1684,1684,match
+90,1683,sp90_scene_1683,GOTO,1684,1684,match
+90,1684,sp90_scene_1684,CHOICE,1685 1686 1687,1685 1686 1687,match
+90,1685,sp90_scene_1685,GOTO,1688,1688,match
+90,1686,sp90_scene_1686,GOTO,1688,1688,match
+90,1687,sp90_scene_1687,GOTO,1688,1688,match
+90,1689,sp90_scene_1689,GOTO,1692,1692,match
+90,1690,sp90_scene_1690,GOTO,1692,1692,match
+90,1691,sp90_scene_1691,GOTO,1692,1692,match
+90,1692,sp90_scene_1692,CHOICE,1693 1694 1695,1693 1694 1695,match
+90,1693,sp90_scene_1693,GOTO,1696,1696,match
+90,1694,sp90_scene_1694,GOTO,1696,1696,match
+90,1695,sp90_scene_1695,GOTO,1696,1696,match
+91,1699,sp91_scene_1699,CHOICE,1717 1718 1719,1717 1718 1719,match
+91,1700,sp_d1_scene_1700,CHOICE,1725 1726 1727,1725 1726 1727,match
+91,1701,sp91_scene_1701,CHOICE,1733 1734 1735,1733 1734 1735,match
+91,1702,sp91_scene_1702,CHOICE,1741 1742 1743,1741 1742 1743,match
+91,1703,sp91_scene_1703,CHOICE,1749 1750 1751,1749 1750 1751,match
+91,1704,sp91_scene_1704,CHOICE,1757 1758 1759,1757 1758 1759,match
+91,1705,sp91_scene_1705,CHOICE,1765 1766 1767,1765 1766 1767,match
+91,1706,sp91_scene_1706,CHOICE,1773 1774 1775,1773 1774 1775,match
+91,1707,sp91_scene_1707,CHOICE,1781 1782 1783,1781 1782 1783,match
+91,1708,sp91_scene_1708,CHOICE,1789 1790 1791,1789 1790 1791,match
+91,1709,sp91_scene_1709,CHOICE,1797 1798 1799,1797 1798 1799,match
+91,1710,sp91_scene_1710,CHOICE,1805 1806 1807,1805 1806 1807,match
+91,1711,sp91_scene_1711,CHOICE,1813 1814 1815,1813 1814 1815,match
+91,1712,sp91_scene_1712,CHOICE,1821 1822 1823,1821 1822 1823,match
+91,1713,sp91_scene_1713,CHOICE,1829 1830 1831,1829 1830 1831,match
+91,1714,sp91_scene_1714,CHOICE,1837 1838 1839,1837 1838 1839,match
+91,1715,sp91_scene_1715,CHOICE,1845 1846 1847,1845 1846 1847,match
+91,1716,sp91_scene_1716,CHOICE,1853 1854 1855,1853 1854 1855,match
+91,1717,sp91_scene_1717,GOTO,1720,1720,match
+91,1718,sp91_scene_1718,GOTO,1720,1720,match
+91,1719,sp91_scene_1719,GOTO,1720,1720,match
+91,1720,sp91_scene_1720,CHOICE,1721 1722 1723,1721 1722 1723,match
+91,1721,sp91_scene_1721,GOTO,1724,1724,match
+91,1722,sp91_scene_1722,GOTO,1724,1724,match
+91,1723,sp91_scene_1723,GOTO,1724,1724,match
+91,1725,sp_d1_scene_1725,GOTO,1728,1728,match
+91,1726,sp_d1_scene_1726,GOTO,1728,1728,match
+91,1727,sp_d1_scene_1727,GOTO,1728,1728,match
+91,1728,sp_d1_scene_1728,CHOICE,1729 1730 1731,1729 1730 1731,match
+91,1729,sp_d1_scene_1729,GOTO,1732,1732,match
+91,1730,sp_d1_scene_1730,GOTO,1732,1732,match
+91,1731,sp_d1_scene_1731,GOTO,1732,1732,match
+91,1733,sp91_scene_1733,GOTO,1736,1736,match
+91,1734,sp91_scene_1734,GOTO,1736,1736,match
+91,1735,sp91_scene_1735,GOTO,1736,1736,match
+91,1736,sp91_scene_1736,CHOICE,1737 1738 1739,1737 1738 1739,match
+91,1737,sp91_scene_1737,GOTO,1740,1740,match
+91,1738,sp91_scene_1738,GOTO,1740,1740,match
+91,1739,sp91_scene_1739,GOTO,1740,1740,match
+91,1741,sp91_scene_1741,GOTO,1744,1744,match
+91,1742,sp91_scene_1742,GOTO,1744,1744,match
+91,1743,sp91_scene_1743,GOTO,1744,1744,match
+91,1744,sp91_scene_1744,CHOICE,1745 1746 1747,1745 1746 1747,match
+91,1745,sp91_scene_1745,GOTO,1748,1748,match
+91,1746,sp91_scene_1746,GOTO,1748,1748,match
+91,1747,sp91_scene_1747,GOTO,1748,1748,match
+91,1749,sp91_scene_1749,GOTO,1752,1752,match
+91,1750,sp91_scene_1750,GOTO,1752,1752,match
+91,1751,sp91_scene_1751,GOTO,1752,1752,match
+91,1752,sp91_scene_1752,CHOICE,1753 1754 1755,1753 1754 1755,match
+91,1753,sp91_scene_1753,GOTO,1756,1756,match
+91,1754,sp91_scene_1754,GOTO,1756,1756,match
+91,1755,sp91_scene_1755,GOTO,1756,1756,match
+91,1757,sp91_scene_1757,GOTO,1760,1760,match
+91,1758,sp91_scene_1758,GOTO,1760,1760,match
+91,1759,sp91_scene_1759,GOTO,1760,1760,match
+91,1760,sp91_scene_1760,CHOICE,1761 1762 1763,1761 1762 1763,match
+91,1761,sp91_scene_1761,GOTO,1764,1764,match
+91,1762,sp91_scene_1762,GOTO,1764,1764,match
+91,1763,sp91_scene_1763,GOTO,1764,1764,match
+91,1765,sp91_scene_1765,GOTO,1768,1768,match
+91,1766,sp91_scene_1766,GOTO,1768,1768,match
+91,1767,sp91_scene_1767,GOTO,1768,1768,match
+91,1768,sp91_scene_1768,CHOICE,1769 1770 1771,1769 1770 1771,match
+91,1769,sp91_scene_1769,GOTO,1772,1772,match
+91,1770,sp91_scene_1770,GOTO,1772,1772,match
+91,1771,sp91_scene_1771,GOTO,1772,1772,match
+91,1773,sp91_scene_1773,GOTO,1776,1776,match
+91,1774,sp91_scene_1774,GOTO,1776,1776,match
+91,1775,sp91_scene_1775,GOTO,1776,1776,match
+91,1776,sp91_scene_1776,CHOICE,1777 1778 1779,1777 1778 1779,match
+91,1777,sp91_scene_1777,GOTO,1780,1780,match
+91,1778,sp91_scene_1778,GOTO,1780,1780,match
+91,1779,sp91_scene_1779,GOTO,1780,1780,match
+91,1781,sp91_scene_1781,GOTO,1784,1784,match
+91,1782,sp91_scene_1782,GOTO,1784,1784,match
+91,1783,sp91_scene_1783,GOTO,1784,1784,match
+91,1784,sp91_scene_1784,CHOICE,1785 1786 1787,1785 1786 1787,match
+91,1785,sp91_scene_1785,GOTO,1788,1788,match
+91,1786,sp91_scene_1786,GOTO,1788,1788,match
+91,1787,sp91_scene_1787,GOTO,1788,1788,match
+91,1789,sp91_scene_1789,GOTO,1792,1792,match
+91,1790,sp91_scene_1790,GOTO,1792,1792,match
+91,1791,sp91_scene_1791,GOTO,1792,1792,match
+91,1792,sp91_scene_1792,CHOICE,1793 1794 1795,1793 1794 1795,match
+91,1793,sp91_scene_1793,GOTO,1796,1796,match
+91,1794,sp91_scene_1794,GOTO,1796,1796,match
+91,1795,sp91_scene_1795,GOTO,1796,1796,match
+91,1797,sp91_scene_1797,GOTO,1800,1800,match
+91,1798,sp91_scene_1798,GOTO,1800,1800,match
+91,1799,sp91_scene_1799,GOTO,1800,1800,match
+91,1800,sp91_scene_1800,CHOICE,1801 1802 1803,1801 1802 1803,match
+91,1801,sp91_scene_1801,GOTO,1804,1804,match
+91,1802,sp91_scene_1802,GOTO,1804,1804,match
+91,1803,sp91_scene_1803,GOTO,1804,1804,match
+91,1805,sp91_scene_1805,GOTO,1808,1808,match
+91,1806,sp91_scene_1806,GOTO,1808,1808,match
+91,1807,sp91_scene_1807,GOTO,1808,1808,match
+91,1808,sp91_scene_1808,CHOICE,1809 1810 1811,1809 1810 1811,match
+91,1809,sp91_scene_1809,GOTO,1812,1812,match
+91,1810,sp91_scene_1810,GOTO,1812,1812,match
+91,1811,sp91_scene_1811,GOTO,1812,1812,match
+91,1813,sp91_scene_1813,GOTO,1816,1816,match
+91,1814,sp91_scene_1814,GOTO,1816,1816,match
+91,1815,sp91_scene_1815,GOTO,1816,1816,match
+91,1816,sp91_scene_1816,CHOICE,1817 1818 1819,1817 1818 1819,match
+91,1817,sp91_scene_1817,GOTO,1820,1820,match
+91,1818,sp91_scene_1818,GOTO,1820,1820,match
+91,1819,sp91_scene_1819,GOTO,1820,1820,match
+91,1821,sp91_scene_1821,GOTO,1824,1824,match
+91,1822,sp91_scene_1822,GOTO,1824,1824,match
+91,1823,sp91_scene_1823,GOTO,1824,1824,match
+91,1824,sp91_scene_1824,CHOICE,1825 1826 1827,1825 1826 1827,match
+91,1825,sp91_scene_1825,GOTO,1828,1828,match
+91,1826,sp91_scene_1826,GOTO,1828,1828,match
+91,1827,sp91_scene_1827,GOTO,1828,1828,match
+91,1829,sp91_scene_1829,GOTO,1832,1832,match
+91,1830,sp91_scene_1830,GOTO,1832,1832,match
+91,1831,sp91_scene_1831,GOTO,1832,1832,match
+91,1832,sp91_scene_1832,CHOICE,1833 1834 1835,1833 1834 1835,match
+91,1833,sp91_scene_1833,GOTO,1836,1836,match
+91,1834,sp91_scene_1834,GOTO,1836,1836,match
+91,1835,sp91_scene_1835,GOTO,1836,1836,match
+91,1837,sp91_scene_1837,GOTO,1840,1840,match
+91,1838,sp91_scene_1838,GOTO,1840,1840,match
+91,1839,sp91_scene_1839,GOTO,1840,1840,match
+91,1840,sp91_scene_1840,CHOICE,1841 1842 1843,1841 1842 1843,match
+91,1841,sp91_scene_1841,GOTO,1844,1844,match
+91,1842,sp91_scene_1842,GOTO,1844,1844,match
+91,1843,sp91_scene_1843,GOTO,1844,1844,match
+91,1845,sp91_scene_1845,GOTO,1848,1848,match
+91,1846,sp91_scene_1846,GOTO,1848,1848,match
+91,1847,sp91_scene_1847,GOTO,1848,1848,match
+91,1848,sp91_scene_1848,CHOICE,1849 1850 1851,1849 1850 1851,match
+91,1849,sp91_scene_1849,GOTO,1852,1852,match
+91,1850,sp91_scene_1850,GOTO,1852,1852,match
+91,1851,sp91_scene_1851,GOTO,1852,1852,match
+91,1853,sp91_scene_1853,GOTO,1856,1856,match
+91,1854,sp91_scene_1854,GOTO,1856,1856,match
+91,1855,sp91_scene_1855,GOTO,1856,1856,match
+91,1856,sp91_scene_1856,CHOICE,1857 1858 1859,1857 1858 1859,match
+91,1857,sp91_scene_1857,GOTO,1860,1860,match
+91,1858,sp91_scene_1858,GOTO,1860,1860,match
+91,1859,sp91_scene_1859,GOTO,1860,1860,match
+12,1876,ch11_x_1876,CHOICE,1877 1878 1879,1877 1878 1879,match
+12,1877,ch11_x_1877,GOTO,1880,1880,match
+12,1878,ch11_x_1878,GOTO,1880,1880,match
+12,1879,ch11_x_1879,GOTO,1880,1880,match
+12,1881,ch11_x_1881,CHOICE,1882 1883 1884,1882 1883 1884,match
+12,1882,ch11_x_1882,GOTO,1885,1885,match
+12,1883,ch11_x_1883,GOTO,1885,1885,match
+12,1884,ch11_x_1884,GOTO,1885,1885,match
+12,1886,ch11_x_1886,CHOICE,1887 1888,1887 1888,match
+12,1887,ch11_x_1887,GOTO,1889,1889,match
+12,1888,ch11_x_1888,GOTO,1889,1889,match
+12,1890,ch11_x_1890,CHOICE,1891 1892 1893,1891 1892 1893,match
+12,1891,ch11_x_1891,GOTO,1894,1894,match
+12,1892,ch11_x_1892,GOTO,1894,1894,match
+12,1893,ch11_x_1893,GOTO,1894,1894,match
+12,1895,ch11_x_1895,CHOICE,1896 1897 1898,1896 1897 1898,match
+12,1896,ch11_x_1896,GOTO,1899,1899,match
+12,1897,ch11_x_1897,GOTO,1899,1899,match
+12,1898,ch11_x_1898,GOTO,1899,1899,match
+12,1900,ch11_x_1900,CHOICE,1901 1902 1903,1901 1902 1903,match
+12,1901,ch11_x_1901,GOTO,1904,1904,match
+12,1902,ch11_x_1902,GOTO,1904,1904,match
+12,1903,ch11_x_1903,GOTO,1904,1904,match
+12,1905,ch11_x_1905,CHOICE,1906 1907 1908,1906 1907 1908,match
+12,1906,ch11_x_1906,GOTO,1909,1909,match
+12,1907,ch11_x_1907,GOTO,1909,1909,match
+12,1908,ch11_x_1908,GOTO,1909,1909,match
+12,1910,ch11_x_1910,CHOICE,1911 1912 1913,1911 1912 1913,match
+12,1911,ch11_x_1911,GOTO,1914,1914,match
+12,1912,ch11_x_1912,GOTO,1914,1914,match
+12,1913,ch11_x_1913,GOTO,1914,1914,match

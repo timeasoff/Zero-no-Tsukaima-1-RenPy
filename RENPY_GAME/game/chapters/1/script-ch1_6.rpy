@@ -65,6 +65,41 @@ label ch1_6:
     th "I wonder why they came here…"
 
     menu:
+        "Ask Kirche":
+            $ show_sprites(("k 1", "s 3 sad"))
+
+            voice "ch1.6_s_007"
+            s "Hey, Kirche. Why are you here?"
+
+            voice "ch1.6_k_006"
+            k "Oh, there's no particular reason, really."
+
+            $ update_sympathy(10, char_key="kirche")
+            $ tndl(-30)
+
+            voice "ch1.6_k_007"
+            k "I heard you and Louise were doing something amusing, so I just dropped by to see for myself."
+
+            voice "ch1.6_s_013"
+            s "Heard it…? From whom?"
+
+            $ show_sprites(("k 1", "l 3 angry"))
+            voice "ch1.6_l_006-3"
+            l "It goes without saying, doesn’t it? Say, Montmorency?"
+
+            $ show_sprites(("k 1", "m 4 happy", "l 3 angry"), center_front=True)
+            voice "ch1.6_m_002-3"
+            m "…Ohohoho."
+
+            $ show_sprites(("k 1", "l 3 angry"))
+            voice "ch1.6_k_004-2"
+            k "Now, now. I don't know the circumstances, but it seems like it's turning into something fun, doesn't it?"
+
+            voice "ch1.6_l_007"
+            l "There's nothing fun about it, really."
+
+            $ show_sprites(("l 1"))
+
         "Ask Tabitha":
             $ show_sprites(("s 3 sad", "t 1"))
             voice "ch1.6_s_007-2"
@@ -89,31 +124,31 @@ label ch1_6:
             $ show_sprites(("si 1 sad", "s 3 sad"), anim_out="slide_right", anim_in="slide_right")
             voice "ch1.6_s_007-3"
             s "Hey, Siesta. Why are there so many people here?"
-            
+
             voice "ch1.6_si_001"
             si "I-I don't know either."
 
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
-            
+
             voice "ch1.6_s_012"
             s "Huh? Weren't you there when we came to call for you?"
-            
+
             voice "ch1.6_si_002"
             si "Yes. I did let Miss Montmorency know, but as for everyone else, absolutely nothing…"
-            
+
             $ show_sprites(("si 1 sad", "l 1 angry"))
             voice "ch1.6_l_006"
             l "So that leaves only one possible answer, doesn't it? Say, Montmorency?"
-            
+
             $ show_sprites(("m 4 happy", "l 1 angry"))
             voice "ch1.6_m_002"
             m "…Hohoho."
-            
+
             $ show_sprites(("k 1", "l 1 angry"))
             voice "ch1.6_k_004"
             k "Now, now. I don't know the circumstances, but it seems like it's turning into something fun, doesn't it?"
-            
+
             voice "ch1.6_l_007-2"
             l "There's nothing fun about it, really."
 
@@ -124,7 +159,7 @@ label ch1_6:
             $ show_sprites(("t 1", "s 3 sad"))
             voice "ch1.6_s_011-2"
             s "Oh, really?"
-            
+
         "Ask Louise":
             $ show_sprites(("l 3 angry", "s 3 sad"), anim_out="slide_right", anim_in="slide_right")
             voice "ch1.6_s_007-4"
@@ -166,41 +201,6 @@ label ch1_6:
             k "Well, why not. Depending on what we're dealing with, we can give a hand too."
 
             t "…"
-
-        "Ask Kirche":
-            $ show_sprites(("k 1", "s 3 sad"))
-
-            voice "ch1.6_s_007"
-            s "Hey, Kirche. Why are you here?"
-
-            voice "ch1.6_k_006"
-            k "Oh, there's no particular reason, really."
-
-            $ update_sympathy(10, char_key="kirche")
-            $ tndl(-30)
-
-            voice "ch1.6_k_007"
-            k "I heard you and Louise were doing something amusing, so I just dropped by to see for myself."
-
-            voice "ch1.6_s_013"
-            s "Heard it…? From whom?"
-
-            $ show_sprites(("k 1", "l 3 angry"))
-            voice "ch1.6_l_006-3"
-            l "It goes without saying, doesn’t it? Say, Montmorency?"
-            
-            $ show_sprites(("k 1", "m 4 happy", "l 3 angry"), center_front=True)
-            voice "ch1.6_m_002-3"
-            m "…Ohohoho."
-
-            $ show_sprites(("k 1", "l 3 angry"))
-            voice "ch1.6_k_004-2"
-            k "Now, now. I don't know the circumstances, but it seems like it's turning into something fun, doesn't it?"
-            
-            voice "ch1.6_l_007"
-            l "There's nothing fun about it, really."
-
-            $ show_sprites(("l 1"))
 
     $ show_sprites(("l 1"), anim_out="slide_right")
     voice "ch1.6_l_005"

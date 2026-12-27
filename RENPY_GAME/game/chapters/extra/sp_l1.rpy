@@ -15,15 +15,6 @@ label sp_l1:
     s "Ah… well… uh…"
 
     menu:
-        "Looks like I'm actually getting hungry…":
-            voice "sp_l1_s_003-2"
-            s "Looks like I'm actually getting hungry…"
-
-            th "Looks like it's best not to argue right now. If she gets mad, it'll just be a huge hassle."
-
-            voice "sp_l1_l_008"
-            l "Yes, exactly. There's no need to hold back just because you're a familiar."
-        
         "Yep! Starving, totally starving!!":
             voice "sp_l1_s_003"
             s "Yep! Starving, totally starving!!"
@@ -41,6 +32,15 @@ label sp_l1:
 
             voice "sp_l1_l_004"
             l "Oh, no. Never mind."
+
+        "Looks like I'm actually getting hungry…":
+            voice "sp_l1_s_003-2"
+            s "Looks like I'm actually getting hungry…"
+
+            th "Looks like it's best not to argue right now. If she gets mad, it'll just be a huge hassle."
+
+            voice "sp_l1_l_008"
+            l "Yes, exactly. There's no need to hold back just because you're a familiar."
 
         "Not hungry one bit.":
             voice "sp_l1_s_003-3"
@@ -181,15 +181,6 @@ label sp_l1:
             voice "sp_l1_s_035"
             "Ah, ahh…"
 
-        "Ahh…":
-            voice "sp_l1_s_031"
-            s "Ahh…"
-
-            th "I have no idea what she's scheming, but… it's best not to cross her."
-
-            voice "sp_l1_l_030"
-            l "Oh, my, you're not being very honest with yourself today. I wish it were always like this."
-        
         "Does this have poison in it or something?":
             voice "sp_l1_s_021"
             s "Does this have poison in it or something?"
@@ -212,6 +203,15 @@ label sp_l1:
 
             voice "sp_l1_s_024"
             s "A-alright, I understand."
+
+        "Ahh…":
+            voice "sp_l1_s_031"
+            s "Ahh…"
+
+            th "I have no idea what she's scheming, but… it's best not to cross her."
+
+            voice "sp_l1_l_030"
+            l "Oh, my, you're not being very honest with yourself today. I wish it were always like this."
 
     $ dissolve_fx("l_feed", type="cg")
     voice "sp_l1_s_025"

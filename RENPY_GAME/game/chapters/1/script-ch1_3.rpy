@@ -108,13 +108,6 @@ label si_room_ch1_3:
             voice "ch1.3_si_012"
             si "I suppose so."
         #neutral
-        "I doubt it's just a coincidence.":
-            $ show_sprites(("s 3 sad", "si 1"))
-            voice "ch1.3_s_035"
-            s "I don't think it's a coincidence. I doubt there are many people in the same circumstances as me."
-
-            voice "ch1.3_si_018"
-            si "I suppose so."
         "I don't really know.{#var2}":
             voice "ch1.3_s_036"
             s "I wonder… I don't really understand it myself either."
@@ -135,6 +128,13 @@ label si_room_ch1_3:
             si "Ah, you're right."
 
 
+        "I doubt it's just a coincidence.":
+            $ show_sprites(("s 3 sad", "si 1"))
+            voice "ch1.3_s_035"
+            s "I don't think it's a coincidence. I doubt there are many people in the same circumstances as me."
+
+            voice "ch1.3_si_018"
+            si "I suppose so."
     voice "ch1.3_si_013"
     si "This hair color and skin color. And also, the clothes from Saito-san's hometown…"
 
@@ -253,6 +253,29 @@ label l_room_ch1_3:
             voice "ch1.3_l_010"
             l "It's nothing!"
 
+        "I don't really know.":
+            voice "ch1.3_s_053"
+            s "«I don't really know right now. I mean, of course I want to go back, but…"
+
+            voice "ch1.3_l_017"
+            l "But?"
+
+            $ show_sprites(("l 1 sad", "s 3 happy"))
+            voice "ch1.3_s_054"
+            s "Looks like I've already finished everything I was supposed to do in this world."
+
+            $ show_sprites(("l 1 sad", "s 1"))
+            voice "ch1.3_s_055"
+            s "Honestly, I don't know if it's right to just abandon everything here and go back."
+
+            $ show_sprites(("l 1", "s 1"))
+            voice "ch1.3_l_018"
+            l "Hmm.."
+
+            $update_sympathy(10)
+            $ tndl(30)
+
+
         "I've already forgotten about my world.":
             $ show_sprites(("l 1 sad", "s 1"))
             voice "ch1.3_s_049"
@@ -285,29 +308,6 @@ label l_room_ch1_3:
             voice "ch1.3_l_016"
             l "Just forget it."
 
-        "I don't really know.":
-            voice "ch1.3_s_053"
-            s "«I don't really know right now. I mean, of course I want to go back, but…"
-
-            voice "ch1.3_l_017"
-            l "But?"
-
-            $ show_sprites(("l 1 sad", "s 3 happy"))
-            voice "ch1.3_s_054"
-            s "Looks like I've already finished everything I was supposed to do in this world."
-
-            $ show_sprites(("l 1 sad", "s 1"))
-            voice "ch1.3_s_055"
-            s "Honestly, I don't know if it's right to just abandon everything here and go back."
-
-            $ show_sprites(("l 1", "s 1"))
-            voice "ch1.3_l_018"
-            l "Hmm.."
-
-            $update_sympathy(10)
-            $ tndl(30)
-
-            
     $ show_sprites(("l 3", "s 1"))
     voice "ch1.3_l_011"
     l "Right then. You still have business to attend to, so hurry up and get to it!"
@@ -378,47 +378,6 @@ label hallway_ch1_3:
     s "Eh!?"
 
     menu:
-        "How did you know!?{#var1}":
-            voice "ch1.3_s_008"
-            s "How did you know!?{#var1}"
-
-            $ show_sprites(("m 1 shy", "s 3 shy"))
-            voice "ch1.3_m_008"
-            m "Oh my? So it really was true? I was just trying to fish for a reaction…"
-            $ tndl(-30)
-
-            $ show_sprites(("m 1 shy", "s 3"))
-            voice "ch1.3_s_009"
-            s "No, no, it's just a joke. We just met today, so there's no way that's true, right?"
-
-            $ show_sprites(("m 4", "s 3"))
-            voice "ch1.3_m_009"
-            m "My, my, my. I wonder if that's really true?"
-
-            $ show_sprites(("m 4", "s 1 angry"))
-            voice "ch1.3_s_010"
-            s "Yeah, it's got absolutely nothing to do with it."
-
-        "Why do you think that?":
-            $ show_sprites(("m 1 shy", "s 3 sad"))
-            voice "ch1.3_s_016"
-            s "Why would you think that? I just happened to save that girl who collapsed on the road, that's all, right?"  
-
-            $ show_sprites(("m 1 sad", "s 3 sad"))  
-            voice "ch1.3_m_016"
-            m "I wonder if it was really just a coincidence? Or did you actually arrange it all beforehand and stage a little play to get her into the academy… or something?"
-
-            voice "ch1.3_s_017"
-            s "Why would I go through all that trouble? Besides, Louise would be totally against it, right?"
-
-            $ show_sprites(("m 4 sad", "s 3 sad"))
-            voice "ch1.3_m_017"
-            m "Hmmm?"
-
-            $ show_sprites(("m 4 sad", "s 1 angry"))
-            voice "ch1.3_s_018"
-            s "Just believe me!"
-
         "Th-there's no way that's true, right?":
             voice "ch1.3_s_007"
             s "T-there's no way that's true, right?"
@@ -439,6 +398,47 @@ label hallway_ch1_3:
             $ show_sprites(("m 4", "s 1 angry"))
             voice "ch1.3_s_015"
             s "Thaaat's wroong tooo!"
+
+        "Why do you think that?":
+            $ show_sprites(("m 1 shy", "s 3 sad"))
+            voice "ch1.3_s_016"
+            s "Why would you think that? I just happened to save that girl who collapsed on the road, that's all, right?"
+
+            $ show_sprites(("m 1 sad", "s 3 sad"))
+            voice "ch1.3_m_016"
+            m "I wonder if it was really just a coincidence? Or did you actually arrange it all beforehand and stage a little play to get her into the academy… or something?"
+
+            voice "ch1.3_s_017"
+            s "Why would I go through all that trouble? Besides, Louise would be totally against it, right?"
+
+            $ show_sprites(("m 4 sad", "s 3 sad"))
+            voice "ch1.3_m_017"
+            m "Hmmm?"
+
+            $ show_sprites(("m 4 sad", "s 1 angry"))
+            voice "ch1.3_s_018"
+            s "Just believe me!"
+
+        "How did you know!?{#var1}":
+            voice "ch1.3_s_008"
+            s "How did you know!?{#var1}"
+
+            $ show_sprites(("m 1 shy", "s 3 shy"))
+            voice "ch1.3_m_008"
+            m "Oh my? So it really was true? I was just trying to fish for a reaction…"
+            $ tndl(-30)
+
+            $ show_sprites(("m 1 shy", "s 3"))
+            voice "ch1.3_s_009"
+            s "No, no, it's just a joke. We just met today, so there's no way that's true, right?"
+
+            $ show_sprites(("m 4", "s 3"))
+            voice "ch1.3_m_009"
+            m "My, my, my. I wonder if that's really true?"
+
+            $ show_sprites(("m 4", "s 1 angry"))
+            voice "ch1.3_s_010"
+            s "Yeah, it's got absolutely nothing to do with it."
 
     $ show_sprites(("m 4 happy", "s 1 angry"))
     voice "ch1.3_m_010"
