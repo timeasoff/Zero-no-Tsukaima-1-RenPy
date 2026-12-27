@@ -334,7 +334,7 @@ label ch1_6:
     voice "ch1.6_ha_017"
     ha "To call him a familiar like that… Who do you think you are?!"
     
-    $ fade_fx("si_room", new_music="t27", sprites=("l 1 angry", "ha 1 angry"))
+    $ fade_fx("si_room", new_music="t27", sprites=("l 3 angry", "ha 4 angry"))
     voice "ch1.6_l_017"
     l "Urgh!"
 

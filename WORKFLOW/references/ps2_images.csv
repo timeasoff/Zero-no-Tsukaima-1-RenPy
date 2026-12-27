@@ -320,9 +320,9 @@ chara,348,SCENEDAT.BIN_00000348.TM2_0000.PNG,,,source-only
 chara,350,SCENEDAT.BIN_00000350.TM2_0000.PNG,,,source-only
 chara,352,SCENEDAT.BIN_00000352.TM2_0000.PNG,,,source-only
 chara,354,SCENEDAT.BIN_00000354.TM2_0000.PNG,,,source-only
-chara,357,SCENEDAT.BIN_00000357.TM2_0000.PNG,,,source-only
-chara,359,SCENEDAT.BIN_00000359.TM2_0000.PNG,,,source-only
-chara,361,SCENEDAT.BIN_00000361.TM2_0000.PNG,,,source-only
+chara,357,SCENEDAT.BIN_00000357.TM2_0000.PNG,l 7,original/chara/SCENEDAT.BIN_00000357.TM2_0000.PNG,source-only
+chara,359,SCENEDAT.BIN_00000359.TM2_0000.PNG,l 7 happy,original/chara/SCENEDAT.BIN_00000359.TM2_0000.PNG,source-only
+chara,361,SCENEDAT.BIN_00000361.TM2_0000.PNG,l 7 angry,original/chara/SCENEDAT.BIN_00000361.TM2_0000.PNG,source-only
 chara,363,SCENEDAT.BIN_00000363.TM2_0000.PNG,l 7 sad,chara/RealESRGAN_x4plus/l 7 sad.webp,pose+expression
 chara,365,SCENEDAT.BIN_00000365.TM2_0000.PNG,l 7 shy,chara/RealESRGAN_x4plus/l 7 shy.webp,pose+expression
 chara,368,SCENEDAT.BIN_00000368.TM2_0000.PNG,l 2,chara/grok/l 2.webp,pose+expression

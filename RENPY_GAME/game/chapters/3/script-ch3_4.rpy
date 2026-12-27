@@ -273,11 +273,11 @@ label ch3_4:
             voice "ch3.4_si_022"
             si "Well, how should I put it…"
 
-            $ show_sprites(("s 1", "si 4 happy"))
+            $ show_sprites(("si 1", "s 1",))
 
             voice "ch3.4_s_015"
             s "How should you put it?"
-
+            $ show_sprites(("si 4 happy", "s 1",))
             voice "ch3.4_si_023"
             si "Ufufufu…"
 

@@ -52,7 +52,7 @@ init 900 python:
 
     def _register_story_sprites():
         for name, (up, raw) in _art_index.items():
-            if not up.startswith("chara/"):
+            if not up.startswith(("chara/", "original/chara/")):
                 continue
             # Retain the same ATL slot footprint for slides and swaps. The
             # inner image cancels the normal ATL zoom so PS2 pixels stay 1:1.
@@ -61,6 +61,8 @@ init 900 python:
             tall = name.startswith(("mage", "knight", "soldier"))
             sprite = Transform(art, zoom=scale, nearest=True, align=(0.5, 1.0))
             slot = Fixed(sprite, xysize=(784 if tall else 514, round(448 * scale)))
-            renpy.image(name, _art_switch(slot, "images/" + up))
+            # Source-only expressions use the same height as the other 3x sprites.
+            upscale = Transform(art, zoom=3.0) if up == raw else "images/" + up
+            renpy.image(name, _art_switch(slot, upscale))
 
     _register_story_sprites()

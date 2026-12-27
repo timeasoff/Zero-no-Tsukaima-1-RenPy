@@ -113,7 +113,7 @@ label ch3_5_171:
 # ==== ОБЩАЯ ЛИНИЯ: сцены 172–178 ====
 label ch3_5_172:
     # ==== SCENE 172 ====
-    # [SPRITE lay5=394] s 1 angry — состояние спрайта сохраняется из ветки;
+    $ show_sprites(("s 1 angry",))
     # [BGM play=+19] → t18 (уже играет), [BG stage=+10] — фон не меняется
     voice "ch3.5_s_009"
     s "I'm being serious here, you know! I'm really angry!"

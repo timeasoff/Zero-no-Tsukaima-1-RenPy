@@ -796,7 +796,7 @@ label ch9_scene_430:
     # WAIT waitAction(null, true) — pause
 
     # アンриетта：あらまあ、ルイズったら。  [voice 457]
-
+    $ show_sprites(("h 1 happy",))
     voice "ch9_h_031"
     h "Oh my, Louise. {#ch9_h_031}"
     # JA[457]: アンриетта：あらまあ、ルイズったら。

@@ -639,7 +639,7 @@ label ch5_5:
     $ show_sprites(("w 1"))
 
     # [BG +54 → theatre_inside]
-    $ fade_fx("theatre_inside", new_music="t4")
+    $ fade_fx("theatre_inside", new_music="t4", sprites=("w 1",))
     voice "ch5.5_w_030"
     w "…The final roles, including the rest of the cast, will be announced another day."
     # JA[15989]: ……その他のキャストを含めた最終的な役は、 / 後日発表します。

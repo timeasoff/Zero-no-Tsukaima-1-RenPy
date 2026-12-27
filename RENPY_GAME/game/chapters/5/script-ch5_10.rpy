@@ -41,9 +41,10 @@ label ch5_10:
     $ show_sprites(("s 1 happy", "ha 2 shy"))
     voice "ch5.10_s_002"
     s "That is great, Haruna!{#ch5_10_v11703}"
-    $ show_sprites(("l 1", "ha 1"))
+    $ show_sprites(("l 6", "ha 2 shy",))
     voice "ch5.10_l_001"
     l "Well, I suppose that is good.{#ch5_10_v6258}"
+    $ show_sprites(("l 6", "ha 2 happy",))
     voice "ch5.10_ha_004"
     ha "Y-yes! Thank you, everyone.{#ch5_10_v2381}"
     stop music fadeout 1.0
@@ -91,25 +92,26 @@ label ch5_10_date_menu:
 
 label ch5_10_date_louise:
     $ fade_fx("cafe_night", new_music="t21")
-    $ show_sprites(("l 1", "s 1"))
+    $ show_sprites(("l 7 happy",))
     voice "ch5.10_l_002"
     l "Oh, Saito. You came at just the right time…{#ch5_10_v4732}"
+    $ show_sprites(("l 7 happy", "s 3 sad",))
     voice "ch5.10_s_004"
     s "L-Louise, what is that dress…?{#ch5_10_v8631}"
     voice "ch5.10_l_003"
     l "Heehee. Since today's performance is the last one, they lent it to me.{#ch5_10_v4733}"
     voice "ch5.10_l_004"
     l "So, let us have dinner. They had the food prepared, too.{#ch5_10_v4734}"
-    $ show_sprites(("l 1", "s 1 sad"))
+    $ show_sprites(("l 7 happy", "s 1 sad",))
     voice "ch5.10_s_005"
     s "Yeah…{#ch5_10_v8632}"
-    $ show_sprites(("l 2", "s 1 sad"))
+    $ show_sprites(("l 7 angry", "s 1 sad",))
     voice "ch5.10_l_005"
     l "You are so tactless. Escort me properly, will you?{#ch5_10_v4735}"
-    $ show_sprites(("l 2", "s 1"))
+    $ show_sprites(("l 7 angry", "s 3 sad",))
     voice "ch5.10_s_006"
     s "S-sorry.{#ch5_10_v8633}"
-    $ show_sprites(("l 3", "s 1"))
+    $ show_sprites(("l 7", "s 3 sad",))
     voice "ch5.10_l_006"
     l "I thought you might be a little cool in the play, so why are you like this in real life?{#ch5_10_v4736}"
     voice "ch5.10_s_007"
@@ -138,9 +140,10 @@ label ch5_10_date_louise:
 
 label ch5_10_date_siesta:
     $ fade_fx("cafe_night", new_music="t21")
-    $ show_sprites(("si 1", "s 1"))
+    $ show_sprites(("si 1",))
     voice "ch5.10_si_001"
     si "Oh, Saito-san. You came at just the right time…{#ch5_10_v14263}"
+    $ show_sprites(("si 1", "s 1",))
     voice "ch5.10_s_011"
     s "Huh? Siesta, is something wrong?{#ch5_10_v8647}"
     voice "ch5.10_si_002"
@@ -233,9 +236,10 @@ label ch5_10_date_kirche:
     s "Really?{#ch5_10_v8697}"
     voice "ch5.10_k_009"
     k "Yes. Besides, the atmosphere onstage is quite unique, is it not?{#ch5_10_v2803}"
-    $ show_sprites(("k 3", "s 1"))
+    $ show_sprites(("k 2 happy", "s 1",))
     voice "ch5.10_s_026"
     s "Yeah, it certainly is…{#ch5_10_v8698}"
+    $ show_sprites(("k 2", "s 1",))
     voice "ch5.10_k_010"
     k "Hey, darling. Shall we perform the climax again?{#ch5_10_v2804}"
     voice "ch5.10_k_011"
@@ -244,7 +248,7 @@ label ch5_10_date_kirche:
     voice "ch5.10_s_027"
     s "Sure, why not.{#ch5_10_v8699}"
     $ show_sprites(("k 2", "s 1 angry"))
-    $ fade_fx("theatre_inside")
+    $ fade_fx("theatre_inside", sprites=("k 2", "s 1 angry",))
     voice "ch5.10_s_028"
     s "My beloved. But I shall not regret it.{#ch5_10_v8700}"
     voice "ch5.10_s_029"
@@ -252,9 +256,10 @@ label ch5_10_date_kirche:
     $ show_sprites(("k 2", "s 1"))
     voice "ch5.10_s_030"
     s "I wanted to know what you truly felt."
-    $ show_sprites(("k 3", "s 1"))
+    $ show_sprites(("k 2 happy", "s 1",))
     voice "ch5.10_k_012"
     k "Hey? Do you really want to know? Do you want to know how I feel?{#ch5_10_v2806}"
+    $ show_sprites(("k 2 happy", "s 3 sad",))
     voice "ch5.10_s_031"
     s "W-wait a minute. That is not Kirche's next line, is it?{#ch5_10_v8703}"
     $ show_sprites(("k 2 sad", "s 3 sad"))

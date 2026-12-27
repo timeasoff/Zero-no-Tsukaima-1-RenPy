@@ -808,7 +808,7 @@ label date_kirche_1:
     voice "ch1.10_k_019"
     k "Anyway, let's go check out that shop over there next. There's a clothing store I like."
 
-    $ show_sprites(("s 3 sad"), side="right")
+    $ show_sprites(("k 4 happy", "s 3 sad",))
     voice "ch1.10_s_081"
     s "Ah, Kirche. Wait up."
     $ show_sprites(None, anim_out="slide_left")
@@ -847,7 +847,7 @@ label date_haruna_1:
 
     voice "ch1.10_s_094"
     s "Louise doesn't have to work me to the bone even on my days off."
-
+    $ show_sprites(("s 1",))
     voice "ch1.10_s_095"
     s "Oh, Haruna."
 
@@ -904,7 +904,7 @@ label date_haruna_1:
             voice "ch1.10_s_107"
             s "You were looking at the night sky.{#var2}"
 
-            $ show_sprites(("ha 4 happy", "s 1"))
+            $ show_sprites(("ha 1 happy", "s 1",))
             voice "ch1.10_ha_012"
             ha "Wow, Hiraga-kun, how did you know?"
 

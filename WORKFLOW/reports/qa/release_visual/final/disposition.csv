@@ -1,0 +1,80 @@
+﻿scene,file,line,background,class,ps2,renpy,voice,classification,disposition,evidence
+0641,script-ch15_2.rpy,747,h_l_audience,cast,"[(224, 'h 1', 764)]",[],715,PASS,FALSE POSITIVE,Opaque PS2 event +206 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,751,h_l_audience,cast,"[(224, 'h 1', 764)]",[],13074,PASS,FALSE POSITIVE,Opaque PS2 event +206 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,755,h_l_audience,cast,"[(224, 'h 1', 764)]",[],13075,PASS,FALSE POSITIVE,Opaque PS2 event +206 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,761,h_l_audience_2,cast,"[(224, 'h 1', 764)]",[],7099,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,766,h_l_audience_2,cast,"[(224, 'h 1', 764)]",[],13076,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,770,h_l_audience_2,cast,"[(224, 'h 1', 764)]",[],7100,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,774,h_l_audience_2,cast,"[(224, 'h 1', 764)]",[],7101,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,778,h_l_audience_2,cast,"[(224, 'h 1', 764)]",[],716,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0641,script-ch15_2.rpy,782,h_l_audience_2,cast,"[(224, 'h 1', 764)]",[],717,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0651,script-ch15_3.rpy,456,k_cute_3,cast,"[(-96, 'l 1 angry', 306), (224, 's 2 angry', 405)]",[],7122,PASS,FALSE POSITIVE,Opaque PS2 event +255 above character layers; same CG in SDK
+0651,script-ch15_3.rpy,460,k_cute_3,cast,"[(-96, 'l 1 angry', 306), (224, 's 2 angry', 405)]",[],13112,PASS,FALSE POSITIVE,Opaque PS2 event +255 above character layers; same CG in SDK
+0651,script-ch15_3.rpy,464,k_cute_3,cast,"[(-96, 'l 1 angry', 306), (224, 's 2 angry', 405)]",[],3791,PASS,FALSE POSITIVE,Opaque PS2 event +255 above character layers; same CG in SDK
+0651,script-ch15_3.rpy,468,k_cute_3,cast,"[(-96, 'l 1 angry', 306), (224, 's 2 angry', 405)]",[],3792,PASS,FALSE POSITIVE,Opaque PS2 event +255 above character layers; same CG in SDK
+0651,script-ch15_3.rpy,472,k_cute_3,cast,"[(-96, 'l 1 angry', 306), (224, 's 2 angry', 405)]",[],7123,PASS,FALSE POSITIVE,Opaque PS2 event +255 above character layers; same CG in SDK
+0651,script-ch15_3.rpy,476,k_cute_3,cast,"[(-96, 'l 1 angry', 306), (224, 's 2 angry', 405)]",[],13113,PASS,FALSE POSITIVE,Opaque PS2 event +255 above character layers; same CG in SDK
+0651,script-ch15_3.rpy,480,k_cute_3,cast,"[(-96, 'l 1 angry', 306), (224, 's 2 angry', 405)]",[],3793,PASS,FALSE POSITIVE,Opaque PS2 event +255 above character layers; same CG in SDK
+0685,script-ch17_2.rpy,79,h_l_audience_2,cast,"[(224, 'h 1 sad', 770)]",[],607,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0685,script-ch17_2.rpy,83,h_l_audience_2,cast,"[(224, 'h 1 sad', 770)]",[],608,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0685,script-ch17_2.rpy,87,h_l_audience_2,cast,"[(224, 'h 1 sad', 770)]",[],609,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0685,script-ch17_2.rpy,92,h_l_audience_2,cast,"[(224, 'h 1 sad', 770)]",[],6294,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0685,script-ch17_2.rpy,96,h_l_audience_2,cast,"[(224, 'h 1 sad', 770)]",[],610,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0685,script-ch17_2.rpy,100,h_l_audience_2,cast,"[(224, 'h 1 sad', 770)]",[],611,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0685,script-ch17_2.rpy,104,h_l_audience_2,cast,"[(224, 'h 1 sad', 770)]",[],6295,PASS,FALSE POSITIVE,Opaque PS2 event +207 above character layers; same CG in SDK
+0689,script-ch17_2.rpy,302,ready_to_blow,cast,"[(-96, 'l 3 angry', 339), (224, 's 3 happy', 425)]",[],11750,PASS,FALSE POSITIVE,Opaque PS2 event +213 above character layers; same CG in SDK
+0689,script-ch17_2.rpy,306,ready_to_blow,cast,"[(-96, 'l 3 angry', 339), (224, 's 3 happy', 425)]",[],6304,PASS,FALSE POSITIVE,Opaque PS2 event +213 above character layers; same CG in SDK
+0689,script-ch17_2.rpy,310,ready_to_blow,cast,"[(-96, 'l 3 angry', 339), (224, 's 3 happy', 425)]",[],612,PASS,FALSE POSITIVE,Opaque PS2 event +213 above character layers; same CG in SDK
+0689,script-ch17_2.rpy,314,ready_to_blow,cast,"[(-96, 'l 3 angry', 339), (224, 's 3 happy', 425)]",[],6305,PASS,FALSE POSITIVE,Opaque PS2 event +213 above character layers; same CG in SDK
+0689,script-ch17_2.rpy,318,ready_to_blow,cast,"[(-96, 'l 3 angry', 339), (224, 's 3 happy', 425)]",[],613,PASS,FALSE POSITIVE,Opaque PS2 event +213 above character layers; same CG in SDK
+0689,script-ch17_2.rpy,324,ready_to_blow_2,cast,"[(-96, 'l 3 angry', 339), (224, 's 3 happy', 425)]",[],6306,PASS,FALSE POSITIVE,Opaque PS2 event +214 above character layers; same CG in SDK
+0689,script-ch17_2.rpy,328,ready_to_blow_2,cast,"[(-96, 'l 3 angry', 339), (224, 's 3 happy', 425)]",[],614,PASS,FALSE POSITIVE,Opaque PS2 event +214 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,234,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6406,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,238,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],11878,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,242,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6407,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,246,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6408,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,250,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6409,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,254,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],11879,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,258,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6410,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,262,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6411,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,266,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6412,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,270,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6413,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,274,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6414,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,278,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6415,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,282,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],11880,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,286,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6416,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,290,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6417,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,294,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],11881,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,298,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6418,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,302,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],11882,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,306,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],11883,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0727,script-ch18_4.rpy,310,l_hug_s,cast,"[(-96, 'l 1 shy', 310), (224, 's 4 sad', 440)]",[],6419,PASS,FALSE POSITIVE,Opaque PS2 event +211 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,719,mouse,cast,"[(64, 'c 1', 929)]",[],6431,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,723,mouse,cast,"[(64, 'c 1', 929)]",[],1095,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,727,mouse,cast,"[(64, 'c 1', 929)]",[],1096,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,731,mouse,cast,"[(64, 'c 1', 929)]",[],6432,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,735,mouse,cast,"[(64, 'c 1', 929)]",[],1097,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,739,mouse,cast,"[(64, 'c 1', 929)]",[],6433,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,743,mouse,cast,"[(64, 'c 1', 929)]",[],1098,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,749,mouse_2,cast,"[(64, 'c 1', 929)]",[],1099,PASS,FALSE POSITIVE,Opaque PS2 event +134 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,753,mouse_2,cast,"[(64, 'c 1', 929)]",[],1100,PASS,FALSE POSITIVE,Opaque PS2 event +134 above character layers; same CG in SDK
+0733,script-ch18_4.rpy,759,mouse,cast,"[(64, 'c 1', 929)]",[],11897,PASS,FALSE POSITIVE,Opaque PS2 event +133 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,366,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],11967,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,370,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],3346,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,380,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],6500,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,387,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],11968,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,391,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],6501,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,395,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],6502,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,399,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],6503,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0756,script-ch19_2.rpy,403,l_kiss,cast,"[(-96, 'l 3 shy', 343), (224, 's 2 sad', 407)]",[],6504,PASS,FALSE POSITIVE,Opaque PS2 event +212 above character layers; same CG in SDK
+0763,script-ch19_2.rpy,858,l_cast,cast,"[(-96, 'l 3 angry', 339), (224, 'k 1 angry', 680)]",[],3369,PASS,FALSE POSITIVE,Opaque PS2 event +140 above character layers; same CG in SDK
+0763,script-ch19_2.rpy,862,l_cast,cast,"[(-96, 'l 3 angry', 339), (224, 'k 1 angry', 680)]",[],6525,PASS,FALSE POSITIVE,Opaque PS2 event +140 above character layers; same CG in SDK
+0763,script-ch19_2.rpy,868,l_cast,cast,"[(-96, 'l 3 angry', 339), (224, 'k 1 angry', 680)]",[],6526,PASS,FALSE POSITIVE,Opaque PS2 event +140 above character layers; same CG in SDK
+0763,script-ch19_2.rpy,880,l_cast_2,cast,"[(-96, 'l 3 angry', 339), (224, 'k 1 angry', 680)]",[],3370,PASS,FALSE POSITIVE,Opaque PS2 event +141 above character layers; same CG in SDK
+0771,script-ch21_1.rpy,85,louise_room,order,"[(-96, 'k 4 happy', 711), (-96, 'l 2 angry', 372), (224, 's 1 angry', 394)]","['l 2 angry', 'k 4 happy', 's 1 angry']",3380,PASS,ACCEPTABLE ADAPTATION,Louise and Kirche share PS2 x=-96. Separate slots preserve visibility. See 771.jpg
+1499,script-ch21_4.rpy,428,k_hug_3,cast,"[(-96, 'k 1 happy', 678), (224, 's 3 shy', 431)]",[],3015,PASS,FALSE POSITIVE,Opaque PS2 event +119 above character layers; same CG in SDK
+1499,script-ch21_4.rpy,433,k_hug_3,cast,"[(-96, 'k 1 happy', 678), (224, 's 3 shy', 431)]",[],10008,PASS,FALSE POSITIVE,Opaque PS2 event +119 above character layers; same CG in SDK
+1499,script-ch21_4.rpy,437,k_hug_3,cast,"[(-96, 'k 1 happy', 678), (224, 's 3 shy', 431)]",[],3016,PASS,FALSE POSITIVE,Opaque PS2 event +119 above character layers; same CG in SDK
+1499,script-ch21_4.rpy,442,k_hug_3,cast,"[(-96, 'k 1 happy', 678), (224, 's 3 shy', 431)]",[],3017,PASS,FALSE POSITIVE,Opaque PS2 event +119 above character layers; same CG in SDK
+0867,script-ch23.rpy,887,l_s_sylphid_2,cast,"[(64, 'si 1 angry', 493)]",[],15032,PASS,FALSE POSITIVE,Opaque PS2 event +130 above character layers; same CG in SDK
+0867,script-ch23.rpy,891,l_s_sylphid_2,cast,"[(64, 'si 1 angry', 493)]",[],15033,PASS,FALSE POSITIVE,Opaque PS2 event +130 above character layers; same CG in SDK

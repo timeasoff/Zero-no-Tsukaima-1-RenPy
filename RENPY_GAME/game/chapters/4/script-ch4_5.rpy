@@ -222,11 +222,11 @@ label ch4_5:
     voice "ch4.5_ha_002"
     ha "Thank you, Your Majesty."
 
-    $ show_sprites(("s 2", "ha 1"))
+    $ show_sprites(("ha 2 happy", "h 1",))
 
     voice "ch4.5_h_016"
     h "Miss Haruna."
-
+    $ show_sprites(("ha 2", "h 1",))
     voice "ch4.5_ha_003"
     ha "Yes.{#ch4.5_d036}"
 
@@ -290,11 +290,11 @@ label ch4_5:
     voice "ch4.5_s_006"
     s "What is this grave problem?"
 
-    $ show_sprites(("s 2", "l 1 angry"))
+    $ show_sprites(("l 1 angry", "h 1 sad",))
 
     voice "ch4.5_l_015"
     l "Saito! How many times must I tell you not to speak so familiarly!"
-
+    $ show_sprites(("l 1", "h 1 sad",))
     voice "ch4.5_l_016"
     l "I am terribly sorry, Your Majesty. The fault is entirely mine as his master…"
 
@@ -480,7 +480,7 @@ label ch4_5_258:
     voice "ch4.5_s_013"
     s "The Bomb User is Louise. No mistake."
 
-    $ show_sprites(("h 1 shy", "l 3 angry"))
+    $ show_sprites(("h 4 angry", "s 2",))
 
     voice "ch4.5_h_037"
     h "What did you say!? Familiar, keep your jokes to yourself."
@@ -488,7 +488,7 @@ label ch4_5_258:
     # 【好感度】アンリエッタ -30
     $ update_sympathy(-30, char_key="henrietta")
 
-    $ show_sprites(("s 4", "l 3 angry"))
+    $ show_sprites(("h 4 angry", "s 4",))
 
     voice "ch4.5_s_014"
     s "Explosions and a chest. The only one who fits these conditions in all of Tristania is Louise."

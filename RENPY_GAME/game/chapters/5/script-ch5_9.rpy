@@ -18,18 +18,24 @@ label ch5_9_r6_haruna:
     $ show_sprites(("w 1"))
     voice "ch5.9_w_001"
     w "Haruna!{#ch5_9_v15858}"
+    $ show_sprites(("ha 2",))
     voice "ch5.9_ha_001"
     ha "Huh?! Whaaaat?! M-me?!{#ch5_9_v1683}"
+    $ show_sprites(("ha 2", "l 6 angry",))
     voice "ch5.9_l_001"
     l "W-wait! How did you come to that?!{#ch5_9_v4765}"
+    $ show_sprites(("ha 2", "w 1",))
     voice "ch5.9_w_002"
     w "Oh, I do not play favorites. I simply chose the best person for the role.{#ch5_9_v15859}"
+    $ show_sprites(("ha 2 sad", "w 1",))
     voice "ch5.9_ha_002"
     ha "I am the heroine… I am the heroine…{#ch5_9_v1684}"
+    $ show_sprites(("k 2 sad", "t 5 sad",))
     voice "ch5.9_k_001"
     k "…Are you really sure this is all right?{#ch5_9_v2834}"
     voice "ch5.9_t_001"
     t "I am a little worried.{#ch5_9_v15360}"
+    $ show_sprites(("w 1",))
     voice "ch5.9_w_003"
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15860}"
     $ fade_fx("sky_night", type="cg", stop_music=True)
@@ -97,13 +103,14 @@ label ch5_9_r6_haruna:
     t "They say white flowers eventually bloomed where the two of them fell, side by side…"
     stop music fadeout 1.0
     th "……… …… …"
-    $ fade_fx("theatre_inside", new_music="t18")
+    $ fade_fx("theatre_inside", new_music="t18", sprites=("ha 6",))
     voice "ch5.9_ha_011"
     ha "Th-that was incredible, Hiraga-kun! Your performance was so passionate.{#ch5_9_v1693}"
     voice "ch5.9_s_017"
     s "W-well, maybe a little.{#ch5_9_v8851}"
     voice "ch5.9_w_004"
     w "Ladies and gentlemen, please give them one more grand round of applause!"
+    $ show_sprites(("ha 6 shy",))
     voice "ch5.9_ha_012"
     ha "Hey, Hiraga-kun. I almost thought that confession was real.{#ch5_9_v1694}"
     th "What am I supposed to say to that…{#ch5_9_s1154_42}"
@@ -120,6 +127,7 @@ label ch5_9_r6_haruna_1155:
     $ show_sprites(("ha 6 shy",))
     voice "ch5.9_s_018"
     s "I really meant it…{#ch5_9_v8852}"
+    $ show_sprites(("ha 6 shy",), mode="big")
     voice "ch5.9_ha_013"
     ha "Huh?{#ch5_9_v1695}"
     voice "ch5.9_s_019"
@@ -130,6 +138,7 @@ label ch5_9_r6_haruna_1156:
 
     voice "ch5.9_s_020"
     s "I-it was only a play! Of course!{#ch5_9_v8854}"
+    $ show_sprites(("ha 6",))
     voice "ch5.9_ha_014"
     ha "Y-yes, of course.{#ch5_9_v1696}"
     jump ch5_9_r6_haruna_1158
@@ -158,25 +167,35 @@ label ch5_9_r5_henrietta:
     $ show_sprites(("w 1"))
     voice "ch5.9_w_005"
     w "I will ask Miss Rietta to take the role.{#ch5_9_v15862}"
+    $ show_sprites(("h 2",))
     voice "ch5.9_h_001"
     h "…What? Me?{#ch5_9_v369}"
+    $ show_sprites(("l 6 angry",))
     voice "ch5.9_l_002"
     l "What, whaaaat?!{#ch5_9_v4766}"
     th "A reigning queen playing a princess? No matter how you look at it, that cannot be right.{#ch5_9_s1159_55}"
+    $ show_sprites(("l 6 angry", "w 1 sad",))
     voice "ch5.9_w_006"
     w "…Was that really so surprising? Given her ability, she was the obvious choice.{#ch5_9_v15863}"
+    $ show_sprites(("l 6 angry", "k 2 happy",))
     voice "ch5.9_k_002"
     k "Oh, no. Louise was simply silly enough to think she would get the part.{#ch5_9_v2836}"
+    $ show_sprites(("l 6 sad", "k 2 happy",))
     voice "ch5.9_l_003"
     l "Y-yes. I jumped to conclusions…{#ch5_9_v4767}"
+    $ show_sprites(("l 6 angry", "k 2 happy",))
     voice "ch5.9_l_004"
     l "Just you wait.{#ch5_9_v4768}"
+    $ show_sprites(("l 6 angry", "k 2 angry",))
     voice "ch5.9_k_003"
     k "That is my line.{#ch5_9_v2837}"
+    $ show_sprites(("l 6 angry", "t 5", "k 2 angry",))
     voice "ch5.9_t_004"
     t "No fighting.{#ch5_9_v15363}"
+    $ show_sprites(("h 2",))
     voice "ch5.9_h_002"
     h "What is decided cannot be helped. Let us do our best in the roles we were given.{#ch5_9_v370}"
+    $ show_sprites(("w 1",))
     voice "ch5.9_w_007"
     w "Then I will announce the rest of the casting. The old nobleman who raised him will be…{#ch5_9_v15864}"
     $ fade_fx("sky_night", type="cg", stop_music=True)
@@ -245,7 +264,7 @@ label ch5_9_r5_henrietta:
     t "They say white flowers eventually bloomed where the two of them fell, side by side…"
     stop music fadeout 1.0
     th "……… …… …"
-    $ fade_fx("theatre_inside", new_music="t18")
+    $ fade_fx("theatre_inside", new_music="t18", sprites=("h 6",))
     voice "ch5.9_h_011"
     h "…{#ch5_9_v379}"
     voice "ch5.9_s_039"
@@ -256,10 +275,12 @@ label ch5_9_r5_henrietta:
     s "…{#ch5_9_v8874}"
     voice "ch5.9_w_008"
     w "Ladies and gentlemen, please give them one more grand round of applause!"
+    $ show_sprites(("h 6 happy",))
     voice "ch5.9_h_013"
     h "Hey, familiar. You were thinking about something else, were you not?{#ch5_9_v381}"
     voice "ch5.9_s_041"
     s "Huh?{#ch5_9_v8875}"
+    $ show_sprites(("h 6 shy",))
     voice "ch5.9_h_014"
     h "That was quite a passionate confession.{#ch5_9_v382}"
     th "What am I supposed to say to that…{#ch5_9_s1159_103}"
@@ -276,6 +297,7 @@ label ch5_9_r5_henrietta_1160:
     $ show_sprites(("h 6 shy",))
     voice "ch5.9_s_042"
     s "…Because I really meant it.{#ch5_9_v8876}"
+    $ show_sprites(("h 6 shy",), mode="big")
     voice "ch5.9_h_015"
     h "Huh?{#ch5_9_v383}"
     voice "ch5.9_s_043"

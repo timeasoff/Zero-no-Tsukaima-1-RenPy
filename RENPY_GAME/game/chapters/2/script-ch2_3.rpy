@@ -381,7 +381,7 @@ label ch2_3_after:
     $ show_sprites(("l 3 angry", "d 1 angry"))
     voice "ch2.3_d_002"
     d "Hey, partner. …Looks like we've got a new guest."
-
+    $ show_sprites(("l 3 angry", "d 1 angry", "k 4 angry",))
     voice "ch2.3_l_028"
     l "Huh?{#ch2.3_L380}"
 

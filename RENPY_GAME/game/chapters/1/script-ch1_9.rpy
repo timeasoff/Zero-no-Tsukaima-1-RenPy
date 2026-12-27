@@ -273,10 +273,10 @@ label ch1_9:
             voice "ch1.9_m_008"
             m "I'm just saying that's a possibility. At the very least, she isn't a contracted familiar."
 
-            $ show_sprites(("k 1", "s 1 sad"))
+            $ show_sprites(("k 1", "s 1",))
             voice "ch1.9_k_014"
             k "For instance, maybe she was summoned but fled before the contract was finalized. That's a possibility too."
-
+            $ show_sprites(("k 1", "s 1 sad"))
             voice "ch1.9_s_026"
             s "Hmmm…"
 
@@ -329,7 +329,7 @@ label ch1_9:
             $ show_sprites(("l 1", "s 1"))
             voice "ch1.9_l_020"
             l "I can't say for sure, but that seems to be the case."
-
+    $ show_sprites(("k 1", "s 1",))
     voice "ch1.9_s_022"
     s "Well, but if we hear her full story, it might give a clue on how to return to Japan."
 

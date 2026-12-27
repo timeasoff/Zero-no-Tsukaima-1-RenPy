@@ -32,29 +32,29 @@ label ch5_7:
     voice "ch5.7_w_004"
     w "Now, about the heroine, Princess Noelle…{#ch5_7_v15994}"
     $ show_sprites(())
-    $ show_sprites(("l 6"))  # lay1 +314
+    $ show_sprites(("l 6",), mode="big")  # lay1 +314
     voice "ch5.7_l_001"
     l "……."
     $ show_sprites(())
-    $ show_sprites(("ha 2"))  # lay7 +963
+    $ show_sprites(("ha 2",), mode="big")  # lay7 +963
     voice "ch5.7_ha_001"
     ha "……."
     $ show_sprites(())
-    $ show_sprites(("si 1"))  # lay2 +501
+    $ show_sprites(("si 2",), mode="big")  # lay2 +501
     voice "ch5.7_si_001"
     si "……."
     $ show_sprites(())
-    $ show_sprites(("k 1"))  # lay6 +688
+    $ show_sprites(("k 2",), mode="big")  # lay6 +688
     k "……."
     $ show_sprites(())
-    $ show_sprites(("t 1"))  # lay0 +633
+    $ show_sprites(("t 5",), mode="big")  # lay0 +633
     t "……."
     $ show_sprites(())
-    $ show_sprites(("m 2"))  # lay3 +864
+    $ show_sprites(("m 2",), mode="big")  # lay3 +864
     voice "ch5.7_m_002"
     m "……."
     $ show_sprites(())
-    $ show_sprites(("h 3"))  # lay8 +776
+    $ show_sprites(("h 2",), mode="big")  # lay8 +776
     voice "ch5.7_h_001"
     h "……."
     stop music fadeout 1.0
@@ -181,45 +181,45 @@ label ch5_7_r1_louise:
     th "……… …… …{#dupmerge_0022}"
     $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True, new_music="t18")  # BG +54
 
-    $ show_sprites(("l 6"))  # lay1 +359
+    $ show_sprites(("l 7 happy",))  # lay1 +359
     voice "ch5.7_l_011"
     l "That was quite a passionate performance.{#ch5_7_v4756}"
     voice "ch5.7_s_018"
     s "…Well, just a little.{#ch5_7_v8759}"
     voice "ch5.7_w_007"
     w "Ladies and gentlemen, please give them one more grand round of applause!"
-    $ show_sprites(("l 6"))  # lay1 +365
+    $ show_sprites(("l 7 shy",))  # lay1 +365
     voice "ch5.7_l_012"
     l "Saito, tell me… Was that confession real?{#ch5_7_v4757}"
     th "What am I supposed to say to that…"
     menu:
         "I meant it...{#ch5_7_c1135}":
-            $ show_sprites(("l 6"))  # lay1 +365
+            $ show_sprites(("l 7 shy",))  # lay1 +365
 
             voice "ch5.7_s_019"
             s "I was pretty serious about it…{#ch5_7_v8760}"
             $ show_sprites(())
-            $ show_sprites(("l 6"))  # lay1 +366
+            $ show_sprites(("l 7 shy",), mode="big")  # lay1 +366
             voice "ch5.7_l_013"
             l "Huh?{#ch5_7_v4758}"
             voice "ch5.7_s_020"
             s "N-no, it was nothing!{#ch5_7_v8761}"
             jump ch5_7_r1_rejoin
         "It was only a play!{#ch5_7_c1136}":
-            $ show_sprites(("l 6"))  # lay1 +365
+            $ show_sprites(("l 7 shy",))  # lay1 +365
 
             voice "ch5.7_s_021"
             s "I-it was only acting!{#ch5_7_v8762}"
-            $ show_sprites(("l 6"))  # lay1 +363
+            $ show_sprites(("l 7 sad",))  # lay1 +363
             voice "ch5.7_l_014"
             l "R-right. …Of course I knew that.{#ch5_7_v4759}"
             jump ch5_7_r1_rejoin
         "Change the subject{#ch5_7_c1137}":
-            $ show_sprites(("l 6"))  # lay1 +365
+            $ show_sprites(("l 7 shy",))  # lay1 +365
 
             voice "ch5.7_s_022"
             s "Ahahaha…{#ch5_7_v8763}"
-            $ show_sprites(("l 6"))  # lay1 +361
+            $ show_sprites(("l 7 angry",))  # lay1 +361
             voice "ch5.7_l_015"
             l "Are you trying to laugh your way out of it?{#ch5_7_v4760}"
             voice "ch5.7_s_023"
@@ -335,37 +335,37 @@ label ch5_7_r4_siesta:
     th "……… …… …"
     $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True, new_music="t18")  # BG +54
 
-    $ show_sprites(("si 1"))  # lay2 +511
+    $ show_sprites(("si 3",))  # lay2 +511
     voice "ch5.7_s_040"
     s "You looked like a real princess. It was as if you were a different Siesta.{#ch5_7_v8781}"
-    $ show_sprites(("si 1"))  # lay2 +513
+    $ show_sprites(("si 3 happy",))  # lay2 +513
     voice "ch5.7_si_013"
     si "R-really? Hearing that from you makes me happy.{#ch5_7_v14295}"
     voice "ch5.7_w_012"
     w "Ladies and gentlemen, please give them one more grand round of applause!{#dupmerge_0005}"
-    $ show_sprites(("si 1"))  # lay2 +519
+    $ show_sprites(("si 3 shy",))  # lay2 +519
     voice "ch5.7_si_014"
     si "Saito-san, tell me… Was that proposal real?{#ch5_7_v14296}"
     th "What am I supposed to say to that…"
     menu:
         "Maybe I was serious?":
-            $ show_sprites(("si 1"))  # lay2 +519
+            $ show_sprites(("si 3 shy",))  # lay2 +519
 
             voice "ch5.7_s_041"
             s "Maybe I was serious?"
             $ show_sprites(())
-            $ show_sprites(("si 1"))  # lay2 +520
+            $ show_sprites(("si 3 shy",), mode="big")  # lay2 +520
             voice "ch5.7_si_015"
             si "Really? If that is what you want, Saito-san, then anytime…{#ch5_7_v14297}"
             voice "ch5.7_s_042"
             s "S-stop! Stop!{#ch5_7_v8783}"
             jump ch5_7_r4_rejoin
         "It was only acting!":
-            $ show_sprites(("si 1"))  # lay2 +519
+            $ show_sprites(("si 3 shy",))  # lay2 +519
 
             voice "ch5.7_s_043"
             s "It was only acting!"
-            $ show_sprites(("si 1"))  # lay2 +517
+            $ show_sprites(("si 3 sad",))  # lay2 +517
             voice "ch5.7_si_016"
             si "I-I thought so. Someone like me…{#ch5_7_v14298}"
             voice "ch5.7_si_017"
@@ -374,11 +374,11 @@ label ch5_7_r4_siesta:
             s "N-no, that is not what I meant!{#ch5_7_v8785}"
             jump ch5_7_r4_rejoin
         "Laugh it off{#ch5_7_c1142}":
-            $ show_sprites(("si 1"))  # lay2 +519
+            $ show_sprites(("si 3 shy",))  # lay2 +519
 
             voice "ch5.7_s_045"
             s "A-ahaha…"
-            $ show_sprites(("si 1"))  # lay2 +516
+            $ show_sprites(("si 3 angry",), mode="big")  # lay2 +516
             voice "ch5.7_si_018"
             si "Please do not laugh it off. I am serious, you know?{#ch5_7_v14300}"
             voice "ch5.7_s_046"

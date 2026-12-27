@@ -510,7 +510,7 @@ label ch5_2:
             $ show_sprites(("k 1", "s 1"))
 
             # [BG +52 → theatre_entrance_night]
-            $ fade_fx("theatre_entrance_night", new_music="t27")
+            $ fade_fx("theatre_entrance_night", new_music="t27", sprites=("k 1", "s 1",))
             # [lay5 +390 → s 1]
             voice "ch5.2_s_018"
             s "Derf. Can you smash that door down?"

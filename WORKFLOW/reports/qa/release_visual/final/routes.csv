@@ -1,0 +1,13 @@
+﻿route,mode,passed,frames,wrong_mode
+haruna,original,True,4425,0
+haruna,upscale,True,4425,0
+henrietta,original,True,4167,0
+henrietta,upscale,True,4167,0
+kirche,original,True,4250,0
+kirche,upscale,True,4250,0
+louise,original,True,4357,0
+louise,upscale,True,4357,0
+siesta,original,True,4388,0
+siesta,upscale,True,4388,0
+tabitha,original,True,4446,0
+tabitha,upscale,True,4446,0

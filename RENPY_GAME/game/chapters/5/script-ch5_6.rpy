@@ -519,7 +519,7 @@ label ch5_6_visit_1413:
     $ show_sprites(("l 6", "g 1 angry"))
 
     # [BG +50 → theatre_entrance]
-    $ fade_fx("theatre_entrance", new_music="t5")
+    $ fade_fx("theatre_entrance", new_music="t5", sprites=("l 6", "g 1 angry",))
     voice "ch5.6_g_003"
     g "We were just sent shopping by Weatherby-san! Honestly!{#ch5_6_v1445}"
     # JA[1445]: ぼく達はただ、ウェザリーに買い物を / 頼まれただけだ！ / まったく！

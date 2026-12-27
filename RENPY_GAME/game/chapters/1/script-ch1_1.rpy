@@ -245,7 +245,7 @@ label ch1:
     voice "ch1_d_006"
     d "Whoa, scary! Partner, I'll just take a little nap for now — so when my cue comes, give me a holler, yeah?"
 
-    $ show_sprites(("l 3 angry", "s 1 sad"))
+    $ show_sprites(None)
 
     voice "ch1_s_018"
     s "Sheesh…"
@@ -482,7 +482,7 @@ label ch1:
     voice "ch1_s_039"
     s "Hey, wait! Don't you run away!"
 
-    $ flash_fx(sprites=("s 1 angry"), side="right")
+    $ flash_fx(sprites=("l 3 angry", "s 1 angry"))
 
     voice "ch1_s_063"
     s "Ah!?"
@@ -509,7 +509,7 @@ label ch1:
     d "If we go charging after them without thinking and they've got reinforcements waiting, we could end up on the receiving end. Let's call it good that we scared them off and leave it at that."
 
     # Луиза на первый план
-    $ show_sprites(("l 1 sad", "d 1 happy", "s 1 angry"))
+    $ show_sprites(("l 1 sad", "d 1 happy", "s 1",))
     voice "ch1_l_036"
     l "…Well, I suppose you might be right. But still, something about this just doesn't sit right with me."
 
@@ -530,7 +530,7 @@ label ch1:
     voice "ch1_l_038"
     l "If you try that again, I really will break (your head). Anyway, Saito, what do we do now?"
 
-    $ fade_fx("forest", sprites=("l 1 sad", "s 1 angry"))
+    $ fade_fx("forest", sprites=("l 1 sad", "s 1"))
 
     voice "ch1_s_042"
     s "Huh? What do you mean, {i}'what do we do?'{/i}… About what, exactly?"
@@ -572,7 +572,7 @@ label ch1:
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch1_l_042"
     l "You've known her for five minutes and you're already acting like this! She's got a big chest — which is exactly what you like — AND black hair just like Siesta's! Coincidence? I think not!"    
-    
+    $ show_sprites(("l 1 angry", "s 3 sad",))
     voice "ch1_s_047"
     s "Uh! If you put it that way… I suppose you're right."
 
@@ -614,7 +614,7 @@ label ch1:
         voice "ch1_d_013"
         d "…Haa. Hey, you still alive there, partner?"
 
-        $ show_sprites(("l 1 angry", "d 1", "s 1 sad"))
+        $ show_sprites(("l 1 angry", "s 1 sad",))
         voice "ch1_s_051"
         s "…I'm dead."
 
@@ -680,20 +680,20 @@ label ch1:
         s "I'm sorry to ask, but… please."
 
 
-    $ show_sprites(("l 1", "s 1"))
+    $ show_sprites(("l 1", "s 1" if choise_result == "good" else "s 3 sad"))
     if choise_result == "good":
         voice "ch1_l_049_good"
     else:
         voice "ch1_l_049"
     l "Those people from earlier might attack again, so I'm putting this girl on my horse. I'll move the luggage attached here over to your side, alright?"
-    
     if choise_result == "good":
         voice "ch1_s_064"
         s "Yeah."
     if choise_result == "bad":
+        $ show_sprites(("l 1", "s 1 sad",))
         voice "ch1_s_054"
         s "…Alright…"
-
+    $ show_sprites(("l 1", "s 1",))
     voice "ch1_l_050"
     l "But, I know the circumstances are… well, complicated. Still, just letting a commoner into the academy on our own — if the teachers find out, that could be real trouble, probably."
 

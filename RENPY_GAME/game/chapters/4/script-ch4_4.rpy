@@ -65,7 +65,7 @@ label ch4_4:
     ha "Whoa… What an incredible view. So this is the…"
 
     # [lay2 hide][lay1 +304 (l 1 happy) 1A]
-    $ show_sprites(("l 1 happy",))
+    $ show_sprites(("l 1 happy", "ha 2 happy",))
 
     voice "ch4.4_l_001"
     l "Right. The royal capital, Tristania."
@@ -193,7 +193,7 @@ label ch4_4_248:
 label ch4_4_249:
     # ==== SCENE 249 ==== (начало ветки = конец 247: [lay1 +302][lay7 +968])
     $ ps2_ambience(audio.sfx_0037)
-    $ show_sprites(("l 1", "ha 2 sad"))
+    $ show_sprites(("s 2", "ha 2 sad",))
 
     voice "ch4.4_s_004"
     s "Don't worry. As for how we get back to my world—Louise will track down a way for us."

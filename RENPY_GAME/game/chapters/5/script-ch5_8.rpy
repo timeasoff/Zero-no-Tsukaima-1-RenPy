@@ -97,13 +97,14 @@ label ch5_8_kirche_play:
     t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_8_v15342}"
     $ fade_fx("theatre_inside", new_music="t18", restart_music=True)
 
-    $ show_sprites(("k 4"))
+    $ show_sprites(("k 6 happy",))
     voice "ch5.8_k_011"
     k "That was quite a passionate performance, wasn't it?{#ch5_8_v2828}"
     voice "ch5.8_s_017"
     s "W-was it? I was just carried away.{#ch5_8_v8804}"
     voice "ch5.8_w_004"
     w "Ladies and gentlemen, please give them one more grand round of applause!{#ch5_8_v15853}"
+    $ show_sprites(("k 6 shy",))
     voice "ch5.8_k_012"
     k "Hey, darling. I almost thought that confession was real.{#ch5_8_v2829}"
     th "What am I supposed to say to that…{#ch5.8_th_003}"
@@ -111,6 +112,7 @@ label ch5_8_kirche_play:
         "Maybe I really meant it…{#ch5_8_c1145}":
             voice "ch5.8_s_018"
             s "Maybe I was actually serious…{#ch5_8_v8805}"
+            $ show_sprites(("k 6 happy",), mode="big")
             voice "ch5.8_k_013"
             k "Oh? Really!{#ch5_8_v2830}"
             voice "ch5.8_s_019"
@@ -118,13 +120,16 @@ label ch5_8_kirche_play:
         "It was only a play!{#ch5_8_c1146}":
             voice "ch5.8_s_020"
             s "I-it was only a play!{#ch5_8_v8807}"
+            $ show_sprites(("k 6",))
             voice "ch5.8_k_014"
             k "I see. Of course it was～～.{#ch5_8_v2831}"
+            $ show_sprites(("k 6 happy",))
             voice "ch5.8_k_015"
             k "Though perhaps truth can come from a lie.{#ch5_8_v2832}"
         "Laugh it off{#ch5_8_c1147}":
             voice "ch5.8_s_021"
             s "A-ahaha…{#ch5_8_v8808}"
+            $ show_sprites(("k 6 sad",))
             voice "ch5.8_k_016"
             k "…Oh, you're laughing it off? What a shame.{#ch5_8_v2833}"
             voice "ch5.8_s_022"
@@ -236,6 +241,7 @@ label ch5_8_tabitha_play:
     t "…….{#ch5_8_th_009}"
     voice "ch5.8_w_008"
     w "Ladies and gentlemen, please give them one more grand round of applause!{#ch5_8_v15857}"
+    $ show_sprites(("t 6 shy",))
     voice "ch5.8_t_015"
     t "So confessions really happen.{#ch5_8_v15353}"
     voice "ch5.8_s_040"
@@ -251,6 +257,7 @@ label ch5_8_tabitha_play:
             t "Yes.{#ch5_8_v15355}"
             voice "ch5.8_s_042"
             s "When you just go along with it like that, it makes me sad.{#ch5_8_v8829}"
+            $ show_sprites(("t 6 sad",), mode="big")
             voice "ch5.8_t_018"
             t "…Were you joking?{#ch5_8_v15356}"
             voice "ch5.8_s_043"
@@ -258,6 +265,7 @@ label ch5_8_tabitha_play:
         "It was only a play!{#ch5_8_c1151}":
             voice "ch5.8_s_044"
             s "I-it was only a play!{#ch5_8_v8831}"
+            $ show_sprites(("t 6 sad",))
             voice "ch5.8_t_019"
             t "Yes. A play?{#ch5_8_v15357}"
             voice "ch5.8_s_045"
@@ -266,10 +274,12 @@ label ch5_8_tabitha_play:
             s "…….{#ch5_8_th_011}"
             voice "ch5.8_s_047"
             s "A-ahaha…{#ch5_8_v8833}"
+            $ show_sprites(("t 6 angry",))
             voice "ch5.8_t_020"
             t "I dislike evasiveness.{#ch5_8_v15358}"
             voice "ch5.8_s_048"
             s "No, I mean, well…{#ch5_8_v8834}"
+            $ show_sprites(("t 6",))
             voice "ch5.8_t_021"
             t "A lie.{#ch5_8_v15359}"
     jump ch5_8_r3_end

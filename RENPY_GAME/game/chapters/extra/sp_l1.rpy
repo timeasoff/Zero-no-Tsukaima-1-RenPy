@@ -137,7 +137,7 @@ label sp_l1:
     voice "sp_l1_s_017"
     s "Ah, yeah. I'll have some. It looks delicious, after all."
 
-    $ show_sprites(("l 3", "s 3"))
+    $ show_sprites(("l 3 happy", "s 3",))
     voice "sp_l1_l_018"
     l "W-well then…"
 

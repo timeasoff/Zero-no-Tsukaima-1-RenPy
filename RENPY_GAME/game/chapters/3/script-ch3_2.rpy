@@ -46,11 +46,11 @@ label ch3_2:
     si "Yes, I will. Well then."
 
     play sound sfx_0056
-    $ show_sprites(("l 1", "s 1"))
+    $ show_sprites(("l 1",))
 
     voice "ch3.2_l_002"
     l "Saito, I'm sorry for making you go outside."
-
+    $ show_sprites(("l 1", "s 1"))
     voice "ch3.2_s_003"
     s "Louise, don't worry about it."
 
@@ -372,11 +372,11 @@ label ch3_153:
     voice "ch3.2_l_025"
     l "I-I'm not hiding anything."
 
-    $ show_sprites(("l 1", "s 1"))
+    $ show_sprites(("l 1", "s 3 sad"))
 
     voice "ch3.2_l_026"
     l "Besides, Saito — you're the one who's dying to know how Haruna is, aren't you!?"
-
+    $ show_sprites(("l 1", "s 1"))
     voice "ch3.2_s_024"
     s "What's with you, Louise? Bringing up Haruna out of nowhere…"
 

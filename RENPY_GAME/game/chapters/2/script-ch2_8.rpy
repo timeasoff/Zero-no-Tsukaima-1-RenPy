@@ -296,7 +296,7 @@ label ch2_8_haruna_1055:
 
 label ch2_8_haruna_1056:
     # ==== SCENE 1056 ====
-    $ fade_fx("louise_room", sprites=("s 3", "ha 1 sad"))
+    $ fade_fx("louise_room", sprites=("ha 1 sad", "s 3"))
     voice "ch2.8_s_046"
     s "A student handbook, of course."
     $ show_sprites(("ha 4 happy", "s 3"))
@@ -313,7 +313,7 @@ label ch2_8_haruna_1056:
 
 label ch2_8_haruna_1057:
     # ==== SCENE 1057 ====
-    $ fade_fx("louise_room", sprites=("s 3", "ha 1 sad"))
+    $ fade_fx("louise_room", sprites=("ha 1 sad", "s 3"))
     voice "ch2.8_s_048"
     s "A letter from someone, of course?"
     $ show_sprites(("ha 4 shy", "s 3"))

@@ -301,7 +301,7 @@ label ch5_4_b:
             $ show_sprites(("t 5"))
 
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance", new_music="t8")
+            $ fade_fx("theatre_entrance", new_music="t8", sprites=("t 5",))
             th "What book could she be reading? L-let me just peek…{#ch5_4_th_010}"
             # JA: （どんな本を読んでるんだろう？ / 　そ、そぉっと覗いてみて……）
             voice "ch5.4_t_001"
@@ -323,7 +323,7 @@ label ch5_4_b:
             $ show_sprites(("t 5"))
 
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance", new_music="t8")
+            $ fade_fx("theatre_entrance", new_music="t8", sprites=("t 5",))
             th "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}"
             # JA: （読書の邪魔をしたら悪いな……。 / 　こりゃ撤退したほうがいいかな？）
             voice "ch5.4_t_002"
@@ -347,7 +347,7 @@ label ch5_4_b:
             $ show_sprites(("t 5"))
 
             # [BG +50 → theatre_entrance]
-            $ fade_fx("theatre_entrance", new_music="t8")
+            $ fade_fx("theatre_entrance", new_music="t8", sprites=("t 5",))
             th "She's reading it with such dedication…{#ch5_4_th_012}"
             # JA: （ずいぶんと熱心に読んでるなぁ……）
             th "Tabitha, quietly reading a book like this… she's like a princess from some country, like a doll…{#ch5_4_th_013}"
@@ -811,7 +811,7 @@ label ch5_4_d:
             $ show_sprites(("k 2 sad", "s 3 sad"))
 
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed", new_music="t7")
+            $ fade_fx("room_bed", new_music="t7", sprites=("k 2 sad", "s 3 sad",))
             # [lay5 +429 → s 3 sad]
             voice "ch5.4_s_035"
             s "Hey, come back to rehearsal…"
@@ -850,7 +850,7 @@ label ch5_4_d:
             $ show_sprites(("k 2 sad", "s 3 sad"))
 
             # [BG +41 → room_bed]
-            $ fade_fx("room_bed", new_music="t7")
+            $ fade_fx("room_bed", new_music="t7", sprites=("k 2 sad", "s 3 sad",))
             # [lay5 +429 → s 3 sad]
             voice "ch5.4_s_038"
             s "W-well, I want to slack off too, but…"
@@ -1077,7 +1077,7 @@ label ch5_4_e:
             $ show_sprites(("g 2 angry", "s 1 sad"))
 
             # [BG +38 → town]
-            $ fade_fx("town", new_music="t18")
+            $ fade_fx("town", new_music="t18", sprites=("g 2 angry", "s 1 sad",))
             # [lay5 +396 → s 1 sad]
             voice "ch5.4_s_050"
             s "It's always like that, isn't it?"

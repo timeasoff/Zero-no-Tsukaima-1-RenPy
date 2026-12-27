@@ -37,7 +37,7 @@ label hallway_ch3_3:
     s "Hey, Louiise!"
 
     # [lay1 hide]
-    $ show_sprites("s 1")
+    $ show_sprites(None)
 
     voice "ch3.3_s_004"
     s "Why're you running!? Geez — don't make me chase you…"

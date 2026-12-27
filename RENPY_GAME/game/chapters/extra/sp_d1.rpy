@@ -182,6 +182,7 @@ label sp_d1_scene_1728:
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # ほら……これ。
+    $ show_sprites(("l 1 shy", "s 1",))
     voice "sp_d1_d_028"
     l "Here… this.{#sp_d1_d_028}"
 
@@ -195,16 +196,19 @@ label sp_d1_scene_1728:
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # え？作らせた？
+    $ show_sprites(("l 1 shy", "s 3 sad",))
     voice "sp_d1_d_031"
     s "Eh? You had it made?{#sp_d1_d_031}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ……えっ？あっっ！？
+    $ show_sprites(("l 3 shy", "s 3 sad",))
     voice "sp_d1_d_032"
     l "…Eh? Ah!{#sp_d1_d_032}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ち、違うわよっ！何言ってるのっ！！
+    $ show_sprites(("l 3 angry", "s 3 sad",))
     voice "sp_d1_d_033"
     l "N-No, that's not it! Don't say weird things!{#sp_d1_d_033}"
 
@@ -214,21 +218,25 @@ label sp_d1_scene_1728:
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # わ、わた、わたしが、何でわざわざあんたのために作ってもらわないといけないのよっ！
+    $ show_sprites(("l 1 angry", "s 3 sad",))
     voice "sp_d1_d_035"
     l "W-Why do I have to specially order food for you anyway!{#sp_d1_d_035}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # あ……うん。分かった分かった。それで……これ、もらっていいのか？
+    $ show_sprites(("l 1 angry", "s 1",))
     voice "sp_d1_d_036"
     s "Ah… Okay, okay. I get it. So… can I take this?{#sp_d1_d_036}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # だ、だからそう言ってるでしょ！目の前に置いてお預け、なんて言わないわよ。
+    $ show_sprites(("l 3 angry", "s 1",))
     voice "sp_d1_d_037"
     l "T-That's what I'm saying! I'm not one to dangle food in front of you!{#sp_d1_d_037}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # うん。それじゃ、いただきまーす。
+    $ show_sprites(("l 3 angry", "s 1 happy",))
     voice "sp_d1_d_038"
     s "Mm. Then, let's dig in.{#sp_d1_d_038}"
 

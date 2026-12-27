@@ -240,7 +240,7 @@ label ch1_5:
         voice "ch1.5_s_034"
         s "Wha-!? N-No, that's wro…!"
 
-        $ scene_fx("hit flash", sound="sfx_0087", duration=(0.3, 3), sprites=("si 1 sad", "s 5 sad"))
+        $ scene_fx("hit flash", sound="sfx_0087", duration=(0.3, 3), sprites=("s 5 sad", "si 1 sad"))
         pause(1)
 
         voice "ch1.5_s_035"
@@ -249,11 +249,11 @@ label ch1_5:
         voice "ch1.5_si_019"
         si "Y-Yes… I sincerely apologize for having doubted you."
 
-        $ show_sprites(("l 4 angry", "s 5 sad"))
+        $ show_sprites(("l 4 angry", "si 1 sad",))
         voice "ch1.5_l_009"
         l "Geez, that's fine now, whatever! More importantly, why is Siesta in my room!?"
     else:
-        $ show_sprites(("l 4 angry", "s 5"))
+        $ show_sprites(("l 4 angry", "si 1",))
         pause(0.5)
 
         if result == 'TESTIMONY!!!':

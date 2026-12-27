@@ -232,7 +232,7 @@ label ch5:
             $ show_sprites(("l 1 angry", "s 3 sad"))
 
             # [BG +44 → cafe]
-            $ fade_fx("cafe", new_music="t30")
+            $ fade_fx("cafe", new_music="t30", sprites=("l 1 angry", "s 3 sad",))
             voice "ch5_s_007"
             s "I'm not making a sour face at all.{#ch5_v11591}"
             # JA[11591]: 別に不満そうな顔なんてしてねーよ。
@@ -480,7 +480,7 @@ label ch5:
     # [lay19 hide]
     $ show_sprites(None)
     # [lay11 +1105 → mage]
-    $ show_sprites(("mage"))
+    $ show_sprites(("mage", "mage",))
     # [lay12 +1105 → mage]
     voice "ch5_l_018"
     l "Who are you people…? I don't suppose you'd answer if I asked, would you?"

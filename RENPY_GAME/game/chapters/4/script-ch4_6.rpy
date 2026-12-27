@@ -173,7 +173,7 @@ label ch4_6:
     $ show_sprites(("l 1 angry"))
     # [lay1 hide]
     $ show_sprites(None)
-    # [lay21 +1028] — спрайт Акины: файла в медиа нет, не показывается
+    $ show_sprites(("ak 3",))
     voice "ch4.6_ak_002"
     unk_ak "…Heh."
     # JA[58]: ……ふっ。
@@ -192,7 +192,7 @@ label ch4_6:
     # [BG +59 → town_square_evening]
     $ fade_fx("town_square_evening", new_music="t24")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
-    # [lay21 +1032] — спрайт Акины: файла в медиа нет, не показывается
+    $ show_sprites(("ak 3 angry",))
     voice "ch4.6_ak_003"
     unk_ak "…Tch!!!! Against an opponent like this…"
     # JA[59]: ……くっ！！！！ / こんな相手に……。
@@ -1805,7 +1805,7 @@ label date_henrietta_ch4_6:
     # [lay5 +451 → s 6 sad]
 
     # [BG +64 → royal_hallway_night]
-    $ fade_fx("royal_hallway_night", new_music="t9")
+    $ fade_fx("royal_hallway_night", new_music="t9", sprites=("h 3", "s 6 sad",))
     # [lay8 +786 → h 2]
     voice "ch4.6_h_032"
     h "Ah, we've arrived. This is your room, familiar."
