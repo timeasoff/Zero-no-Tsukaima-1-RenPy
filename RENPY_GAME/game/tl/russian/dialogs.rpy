@@ -30358,11 +30358,11 @@ translate russian strings:
     old "I've had it with you!"
     new "Всё, знать тебя не хочу!"
 
-    old "Because of the commotion earlier, the whole academy feels restless."
-    new "Из-за переполоха раньше вся академия будто волнуется."
+    old "The whole Academy seems on edge after all that commotion."
+    new "После такой суматохи вся Академия как на иголках."
 
-    old "Well, can't be helped. With a ruckus that flashy, you'd hear it even if you didn't see it."
-    new "Что поделать. При таком шумном переполохе его услышишь, даже если не видел."
+    old "Can you blame 'em? With a racket like that, even the folks who didn't see it must've heard it."
+    new "А ты чего ждал? Такой грохот стоял, что уж кто не видел, тот наверняка слышал."
 
     old "Yeah?"
     new "А?"
@@ -30370,102 +30370,102 @@ translate russian strings:
     old "Saito!"
     new "Сайто!"
 
-    old "Because I don't know when that bomb user might come back."
-    new "Потому что я не знаю, когда этот бомбист может вернуться."
+    old "Well, that bomber could be back any minute."
+    new "Да ведь этот бомбист в любой момент может вернуться."
 
-    old "That's why I thought someone ought to keep a lookout."
-    new "Поэтому я подумал, что кто-то должен патрулировать."
+    old "I figured someone ought to make the rounds, just in case."
+    new "Вот я и подумал, что кому-то надо на всякий случай всё тут обойти."
 
-    old "I wondered where you were wandering off to, and here you are."
-    new "Я думала, куда ты бродишь, а вот ты где."
+    old "So this is where you've been! I was wondering where you'd wandered off to."
+    new "Так вот ты где! А я-то думала, куда ты запропастился."
 
-    old "Good grief, wandering off on your own away from your master — what are you thinking?"
-    new "Господи, бродишь сам по себе вдали от своей госпожи — о чём ты думаешь?"
+    old "Honestly, what were you thinking, leaving your master to go wandering off on your own?"
+    new "Вот скажи, о чём ты думал, когда бросил хозяйку и пошёл шляться где вздумается?"
 
     old "Uh, that was thoughtless of me. Sorry."
-    new "Это было бездумно с моей стороны. Прости."
+    new "Ну да, тут я виноват. Прости."
 
-    old "If it were really the case, I'd blast those suspicious types away with my magic and catch them."
-    new "На самом деле я бы тех подозрительных типов снесла своей магией и поймала."
+    old "If I had my way, I'd just blast those creeps with a spell and round them up."
+    new "Будь моя воля, я бы этих типов одним заклинанием разметала, а потом переловила!"
 
-    old "I understand that, but… at least talk to me before you go. I'd worry if I didn't know where you were, you know?"
-    new "Я понимаю, но… тогда хотя бы предупреди меня заранее. Я ведь буду волноваться, не зная, куда ты пропал, понимаешь?"
+    old "I know, but… you could at least have talked to me first. Of course I worry when you disappear like that!"
+    new "Я понимаю, но… Мог бы хоть посоветоваться со мной! Ты пропадаешь невесть куда, а я волнуюсь!"
 
-    old "No, no, if you blast them away with magic, their lives would be in danger."
-    new "Нет-нет, если ты снесёшь их магией, их жизни окажутся в опасности."
+    old "Whoa, hold on. Hit them with one of your spells and they might not live to tell the tale."
+    new "Эй, полегче! Они ж после твоего заклинания могут и не выжить!"
 
-    old "First of all, your magic isn't something others can know about, right? You're not supposed to use it so casually."
-    new "Во-первых, твоя магия — это то, что другие не должны знать, верно? Тебе нельзя использовать её так легкомысленно."
+    old "Besides, aren't you supposed to keep your magic a secret? You can't just go around casting spells whenever you like."
+    new "И потом, про твою магию ведь никто не должен знать? Нельзя же колдовать направо и налево."
 
-    old "I know that without you telling me, Saito. That the 'Void' is something I must never tell anyone."
-    new "Я знаю это и без твоих слов, Сайто. Что «Пустоту» я никому не должна рассказывать."
+    old "You don't have to tell me, Saito. I know I can't tell anyone about the Void."
+    new "Я и без тебя знаю, Сайто, что о Пустоте никому говорить нельзя."
 
-    old "But everyone thinks I can't use magic well. To everyone, I'm 'Louise the Zero.'"
-    new "Но все думают, что я не умею хорошо использовать магию. Для всех я «Луиза-Нулиза»."
+    old "But everyone thinks I'm hopeless at magic. To them, I'm still Louise the Zero."
+    new "Но все думают, что я никудышная волшебница. Для них я всё та же Луиза-Нулиза."
 
-    old "I know."
-    new "Я знаю."
+    old "Well, I know the truth."
+    new "А я-то знаю правду."
 
-    old "Wh-what, all of a sudden?"
-    new "Ч-что, вдруг?"
+    old "Wh-where did that come from?"
+    new "Т-ты это к чему вдруг?"
 
-    old "Even if no one else in this world knows, I know. So don't make that face."
-    new "Даже если больше никто в этом мире не знает, я знаю. Так что не делай такое лицо."
+    old "Even if no one else in the whole world knows, I do, don't I? So don't look so down."
+    new "Пусть хоть весь мир об этом не знает, я-то знаю, верно? Так что не вешай нос."
 
     old "Sa… Saito?"
     new "Са… Сайто?"
 
-    old "I said, don't make that teary-eyed face. It's not like you, Louise."
-    new "Я сказал, не делай такое плачущее лицо. Это не похоже на тебя, Луиза."
+    old "Hey, don't look like you're about to cry. That's not like you, Louise."
+    new "Ну же, не надо так, а то сейчас расплачешься. Не похоже это на тебя, Луиза."
 
-    old "Wh-who's making a teary-eyed face! I'm not!"
-    new "К-кто делает плачущее лицо! Я не такая!"
+    old "Wh-who says I'm about to cry?! I'm not!"
+    new "К-кто тут собрался плакать?! Я и не думала!"
 
     old "Don't worry about that."
     new "Не беспокойся об этом."
 
-    old "…You say that awfully casually."
-    new "…Ты говоришь это уже слишком легкомысленно."
+    old "…Easy for you to say."
+    new "…Легко тебе говорить."
 
-    old "It's not casual. Well, I can't understand a noble's pride and all that."
-    new "Это не легкомысленно. Ну, я не понимаю дворянскую гордость и всё такое."
+    old "Hey, I'm taking this seriously. Sure, I don't know much about saving face and all that noble stuff…"
+    new "Да я серьёзно. Конечно, что я понимаю в вашей дворянской чести…"
 
-    old "You yourself know that you're not 'Louise the Zero.' No matter what the others say, that's certain."
-    new "Ты сама знаешь, что ты не «Луиза-Нулиза». Что бы ни говорили другие, это точно."
+    old "But you know you're no Louise the Zero. Whatever anyone else says, they can't change that, can they?"
+    new "Но ты-то сама знаешь, что никакая ты не Луиза-Нулиза. И что бы там ни болтали остальные, этого не изменить, правда?"
 
-    old "Yeah… that's right. That's true."
-    new "Да… это так. Это правда."
+    old "Yeah… You're right about that."
+    new "Ну да… Тут ты прав."
 
-    old "Someday, the day will come when you can tell."
-    new "Когда-нибудь настанет день, когда ты сможешь рассказать."
+    old "One day you'll be able to tell everyone."
+    new "Когда-нибудь ты сможешь всем рассказать."
 
 
-    old "Right now, you're the only 'Void' user in this country, so…"
-    new "Сейчас ты единственный носитель «Пустоты» в этой стране, так что…"
+    old "Right now you're the only Void wielder in the whole country…"
+    new "Пока что во всей стране ты одна владеешь магией Пустоты…"
 
-    old "If that were known, you might be taken advantage of for ill, so you have to keep it secret, right?"
-    new "Если бы это стало известно, тобой могли бы воспользоваться во зло, поэтому ты должна держать это в секрете, верно?"
+    old "And if word got out, someone might use you for their own ends. That's why you have to keep it a secret, right?"
+    new "Если об этом узнают, кто-нибудь может использовать твою силу во зло. Вот почему ты должна молчать, так?"
 
     old "Y-yes. Her Highness said that, but…"
-    new "Д-да. Её Высочество говорила это, но…"
+    new "Д-да, так и сказала Её Высочество, но…"
 
-    old "So in other words, once the people who'd think to take advantage of you are gone, you can openly declare it, right?"
-    new "То есть, другими словами, когда люди, которые подумают воспользоваться тобой, исчезнут, ты сможешь открыто заявить об этом, верно?"
+    old "So once there's no one left who'd try to use you, you can tell the whole world who you are, right?"
+    new "Выходит, как только не останется желающих тобой воспользоваться, ты сможешь во всеуслышание заявить, кто ты такая?"
 
     old "Y-yes. In theory that's how it works."
     new "Д-да. Теоретически так и есть."
 
-    old "Then what you should do is hone your magic and grow strong. If you can serve Her Highness, everything's OK."
-    new "Тогда то, что тебе следует делать, — оттачивать магию и становиться сильнее. Если ты сможешь служить Её Высочеству, всё будет в порядке."
+    old "Then why not work on your magic and get stronger? If you can help the princess that way, you're all set."
+    new "Так, может, тебе стоит побольше упражняться в магии, чтобы стать сильнее? Поможешь принцессе — и всё в порядке!"
 
-    old "…Hearing you talk, the world seems awfully simple."
-    new "…Когда я тебя слушаю, мир кажется ужасно простым."
+    old "…You make everything sound so simple."
+    new "…Послушать тебя, так всё на свете проще простого."
 
-    old "What, that's a bad thing?"
-    new "Что, это плохо?"
+    old "What's that mean, exactly?"
+    new "Это ты к чему?"
 
-    old "If things went that easily, no one would have to struggle."
-    new "Если бы всё шло так легко, никому не пришлось бы бороться."
+    old "I mean, if it were that easy, we'd have nothing to worry about."
+    new "К тому, что будь всё так просто, мы бы и горя не знали."
 
     old "I feel like you've somehow talked your way out of this, but from now on, make sure you tell me these things."
     new "Кажется, ты ловко увёл разговор в сторону, но в следующий раз обязательно всё со мной обсуждай."
@@ -30473,14 +30473,14 @@ translate russian strings:
     old "Yeah, got it."
     new "Да, понял."
 
-    old "Well then, I'll head back to my room. You do your best on your patrol."
-    new "Тогда я вернусь в комнату. Ты постарайся на патруле."
+    old "Well, I'm going back to my room. You keep a good lookout."
+    new "Ладно, я к себе. А ты тут смотри в оба."
 
-    old "Understood. I'll patrol thoroughly."
-    new "Понял. Я тщательно патрулирую."
+    old "Will do. I'll make sure I don't miss a thing."
+    new "Есть! Всё как следует проверю."
 
-    old "Looks like there's nothing particularly wrong here…"
-    new "Похоже, здесь ничего особенно плохого нет…"
+    old "Everything seems quiet here…"
+    new "Здесь вроде всё спокойно…"
 
     old "Ah, Saito-san!"
     new "А, Сайто-сан!"
@@ -30489,106 +30489,106 @@ translate russian strings:
     new "А, привет, Сиеста."
 
     old "Thank goodness, Saito-san, you're safe."
-    new "Слава богу, Сайто-сан, ты в безопасности."
+    new "Слава богу, Сайто-сан, с вами всё в порядке!"
 
     old "Huh? Safe?"
-    new "А? В безопасности?"
+    new "А? А что со мной могло случиться?"
 
-    old "Earlier, there was a loud explosion outside, wasn't there?"
-    new "Раньше снаружи был громкий взрыв, не так ли?"
+    old "You heard that awful bang outside a little while ago, didn't you?"
+    new "Вы ведь слышали, как недавно на улице что-то взорвалось?"
 
-    old "Then the academy teachers said, 'Commoners are not to go outside'…"
-    new "Потом учителя академии сказали: «Простолюдинам не выходить наружу»…"
+    old "Then the teachers told all the commoners to stay indoors…"
+    new "А потом преподаватели велели всем простолюдинам оставаться в здании…"
 
     old "So I had no idea what happened outside."
     new "Поэтому я понятия не имела, что произошло снаружи."
 
-    old "I was so worried, thinking what if something happened to you, Saito-san…"
-    new "Я так волновалась, думая, а вдруг с тобой что-то случилось, Сайто-сан…"
+    old "I kept thinking, what if something happened to you, Saito-san? I was so worried…"
+    new "Я места себе не находила. Вдруг с вами что-нибудь случилось, Сайто-сан?.."
 
-    old "I'm fine, as you can see. Right now I'm patrolling to check if there's any danger."
-    new "Я в порядке, как видишь. Сейчас я патрулирую, чтобы проверить, нет ли опасности."
+    old "As you can see, I'm fine. I'm just making the rounds to make sure it's safe."
+    new "Как видишь, я цел и невредим. Вот, делаю обход, проверяю, всё ли спокойно."
 
-    old "Is that so. Saito-san, you really are dependable."
-    new "Неужели. Сайто-сан, ты правда надёжный."
+    old "Oh, I see. We really can count on you, Saito-san."
+    new "Вот оно что. На вас всегда можно положиться, Сайто-сан."
 
     old "I-is that so? Ahaha…"
     new "П-правда? Аха-ха…"
 
     old "But what on earth happened?"
-    new "Но что, чёрт возьми, произошло?"
+    new "Но что же всё-таки случилось?"
 
     old "Ah, that's…"
     new "А, это…"
 
-    old "A suspicious person infiltrated."
-    new "Подозрительный человек проник внутрь."
+    old "Someone suspicious got into the Academy."
+    new "В Академию пробрался какой-то подозрительный тип."
 
     old "A suspicious person?"
-    new "Подозрительный человек?"
+    new "Подозрительный тип?"
 
-    old "Yeah. The guy who tried to take Haruna yesterday, and his accomplice who uses bombs."
-    new "Да. Парень, который вчера пытался забрать Харуну, и его сообщник, который использует бомбы."
+    old "Yeah. The guy who tried to take Haruna away yesterday, and that bomber who's working with him."
+    new "Ага. Тот, что вчера пытался увести Харуну, и его сообщник, бомбист."
 
-    old "Those people infiltrated the academy grounds!?"
-    new "Эти люди проникли на территорию академии!?"
+    old "They got onto the Academy grounds?!"
+    new "Они пробрались на территорию Академии?!"
 
-    old "Ah, yeah. Me and Louise and the others beat them, but they got away."
-    new "А, да. Я, Луиза и остальные побили их, но они сбежали."
+    old "Yeah. Louise and the rest of us fought them off, but they got away."
+    new "Да. Мы с Луизой и остальными их одолели, да они улизнули."
 
-    old "So I'm patrolling to see if they've come back again."
-    new "Поэтому я патрулирую, чтобы проверить, не вернулись ли они снова."
+    old "That's why I'm out here checking they haven't come back."
+    new "Вот и проверяю, не вернулись ли они."
 
-    old "Is that so. As expected of you, Saito-san."
-    new "Неужели. Как и подобает тебе, Сайто-сан."
+    old "Oh, I see. I knew we could count on you, Saito-san."
+    new "Так вот в чём дело! Я знала, что на вас можно положиться, Сайто-сан."
 
-    old "No, it's nothing that big. I can only do this much."
-    new "Нет, это не так уж важно. Я могу только столько."
+    old "Aw, it's no big deal. It's about all I can do."
+    new "Да что ты, пустяки. Я ведь больше ничем и помочь не могу."
 
-    old "No, that IS a big deal. And yet you don't boast about it… You're so humble, Saito-san."
-    new "Нет, это ВАЖНО. И всё же ты не хвастаешься этим… Ты так скромен, Сайто-сан."
+    old "But it is a big deal! And you don't even boast about it… You're so modest, Saito-san."
+    new "Ну что вы, какие же это пустяки! А вы ещё и не хвастаетесь… Какой вы скромный, Сайто-сан."
 
     old "Ah, no, hahaha…"
     new "А, нет, ха-ха-ха…"
 
-    old "That Louise did it again."
-    new "Эта Луиза снова натворила."
+    old "Louise is at it again."
+    new "Луиза опять дел натворила."
 
     old "Oh my, Miss Vallière?"
-    new "О боже, мадемуазель Вальер?"
+    new "Ах, мадемуазель Вальер?"
 
-    old "That's right, she once again let her magic run wild. She blew a huge hole in the courtyard."
-    new "Именно, она снова позволила магии выйти из-под контроля. Она проделала огромную дыру во дворе."
+    old "Yeah, her magic got out of hand again. You should see the crater she left in the courtyard!"
+    new "Ага, у неё опять магия из-под контроля вышла. Во дворе теперь воронка — будь здоров!"
 
     old "Oh my."
     new "О боже."
 
-    old "So right now, they're in the middle of restoring the courtyard outside."
-    new "Поэтому сейчас они как раз восстанавливают двор снаружи."
+    old "They're out there fixing up the courtyard now."
+    new "Вот двор сейчас и приводят в порядок."
 
-    old "I think they're telling people not to go outside because it's dangerous underfoot there."
-    new "Думаю, они говорят людям не выходить наружу, потому что там опасно под ногами."
+    old "I guess they don't want anyone going outside and falling in."
+    new "Наверное, потому и велели не выходить, чтобы никто туда не свалился."
 
-    old "That's a lie, isn't it?"
-    new "Это ложь, не так ли?"
+    old "You just made that up, didn't you?"
+    new "Вы ведь всё это придумали, да?"
 
     old "Wh-what? Why would you think that?"
     new "Ч-что? Почему ты так думаешь?"
 
     old "Because if that earlier explosion was Miss Vallière's doing, there'd be no need for you to patrol, Saito-san."
-    new "Потому что если тот недавний взрыв был делом мадемуазель Вальер, тебе незачем было бы патрулировать, Сайто-сан."
+    new "Если это мадемуазель Вальер устроила взрыв, зачем же вам тогда делать обход, Сайто-сан?"
 
     old "You told that lie on purpose to keep me from worrying, didn't you, Saito-san?"
-    new "Ты соврал специально, чтобы я не волновалась, не так ли, Сайто-сан?"
+    new "Вы ведь нарочно так сказали, чтобы я не волновалась, правда, Сайто-сан?"
 
     old "Hmm, you've seen right through me. Sorry, Siesta. You're right, that was all a lie."
     new "Хм, ты меня раскусила. Прости, Сиеста. Ты права, это была сплошная ложь."
 
-    old "Ufufu… Saito-san, you're so kind."
-    new "У-фу-фу… Сайто-сан, ты так добр."
+    old "Hee hee… You're very kind, Saito-san."
+    new "Хи-хи… Какой же вы добрый, Сайто-сан."
 
-    old "Ah, no. It's nothing big."
-    new "А, нет. Это не так уж важно."
+    old "Oh, come on. It was nothing."
+    new "Да ну, что ты. Пустяки."
 
     old "I don't know either."
     new "Я тоже не знаю."
@@ -30596,38 +30596,38 @@ translate russian strings:
     old "Is that so?{#ch2.5_si019}"
     new "Неужели?"
 
-    old "I know a huge explosion happened outside, but unfortunately I didn't see what actually happened…"
-    new "Я знаю, что снаружи произошёл огромный взрыв, но, к сожалению, я не видел, что именно случилось…"
+    old "I know there was a huge blast outside, but I didn't actually see what happened…"
+    new "Знаю только, что на улице здорово рвануло. А что именно случилось, я, к сожалению, не видел…"
 
-    old "Is that so. I wonder what on earth happened."
-    new "Неужели. Интересно, что, чёрт возьми, произошло."
+    old "I see… I wonder what happened."
+    new "Вот как… Что же там всё-таки случилось?"
 
-    old "I don't know, but if it wasn't an accident and someone suspicious snuck in, it'd be a problem."
-    new "Я не знаю, но если это был не несчастный случай и кто-то подозрительный проник внутрь, это было бы проблемой."
+    old "Beats me. But what if it wasn't an accident? If someone snuck in, we could be in trouble."
+    new "Не знаю. А вдруг это не случайность? Если к нам кто-то пробрался, жди беды."
 
-    old "So I'm patrolling like this."
-    new "Поэтому я вот так патрулирую."
+    old "That's why I'm making the rounds."
+    new "Вот я и решил всё тут обойти."
 
     old "Really? It must be hard for you too, Saito-san."
-    new "Правда? Тебе тоже должно быть нелегко, Сайто-сан."
+    new "Вот оно что. Нелегко же и вам приходится, Сайто-сан."
 
-    old "No, it's the least I can do."
-    new "Это меньшее, что я могу сделать."
+    old "Nah, it's about all I can do."
+    new "Да я ведь больше ничего и не умею."
 
-    old "It's fine. People are here to do what they can. That's what I think."
-    new "Всё в порядке. Люди здесь, чтобы делать то, что могут. Вот что я думаю."
+    old "That's all right. I think we're all here to do what we can."
+    new "Ну и что же? По-моему, каждый для того и живёт, чтобы делать то, что ему по силам."
 
-    old "Yeah, you're right. As expected of Siesta. You say good things."
-    new "Да, ты права. Как и подобает Сиесте. Ты говоришь хорошие вещи."
+    old "Yeah, you're right. Trust you to put it so well, Siesta."
+    new "А ведь ты права. До чего же хорошо ты это сказала, Сиеста!"
 
-    old "Oh, stop it. It's nothing that big."
-    new "О, перестань. Это не так уж важно."
+    old "Oh, don't flatter me. I didn't say anything special."
+    new "Ну что вы, ничего особенного я не сказала."
 
-    old "Well then, if you see anyone unfamiliar or acting suspiciously, could you let me or the academy teachers know?"
-    new "Тогда, если увидишь кого-то незнакомого или подозрительного, не мог бы ты сообщить мне или учителям академии?"
+    old "If you spot a stranger or see anyone acting suspiciously, could you let me or one of the teachers know?"
+    new "Если увидишь незнакомца или заметишь, что кто-то ведёт себя подозрительно, скажешь мне или кому-нибудь из преподавателей?"
 
-    old "Yes, understood. You take care too, Saito-san."
-    new "Да, поняла. Ты тоже береги себя, Сайто-сан."
+    old "Of course. Take care of yourself too, Saito-san."
+    new "Хорошо. Вы тоже берегите себя, Сайто-сан."
 
     old "Thank you."
     new "Спасибо."
@@ -30635,20 +30635,20 @@ translate russian strings:
     old "Because of the commotion earlier, there's hardly anyone around."
     new "Из-за той суматохи тут почти никого и нет."
 
-    old "To any regular person, nobody's gonna stick their neck into something that troublesome on purpose."
-    new "Любой обычный человек и думать не станет совать нос во что-то столь хлопотное."
+    old "Most folks have more sense than to go lookin' for trouble."
+    new "Нормальный человек сам на рожон не полезет."
 
     old "Yeah, true."
     new "Ну, это тоже верно."
 
-    old "Except that rare exception happens to be you, partner."
-    new "Только вот редкое исключение — это ты, напарник."
+    old "Then again, you're one of the rare exceptions, partner."
+    new "Хотя вот ты, напарник, у нас редкое исключение."
 
     old "Shut up."
     new "Заткнись."
 
-    old "Oh my, if it isn't Darling. What are you doing in a place like this?"
-    new "Ох, это же Дорогой. Что ты делаешь в таком месте?"
+    old "Why, hello, Darling! What brings you here?"
+    new "Какая встреча, Дорогой! Ты какими судьбами здесь?"
 
     old "Kirche? What are you doing here?"
     new "Кирхе? Что ты тут делаешь?"
@@ -30656,32 +30656,32 @@ translate russian strings:
     old "What are YOU doing here, Darling?"
     new "А ты что здесь делаешь, Дорогой?"
 
-    old "I was worried those guys might come back, so I was doing a bit of patrolling."
-    new "Я переживал, что те снова вернутся, так что немного патрулировал."
+    old "I was worried those guys might come back, so I thought I'd take a look around."
+    new "Боюсь, как бы они не вернулись. Вот и решил всё тут обойти."
 
-    old "My, as expected of Darling. The brave side of you gives me a thrill too!"
-    new "Ну и, само собой, Дорогой! И смелая твоя сторона меня тоже заводит!"
+    old "That's my Darling! I do love that brave streak of yours!"
+    new "Узнаю своего Дорогого! А как мне нравится твоя отвага!"
 
     old "But what about you, Kirche — why did you come back? They might still be here."
-    new "А что насчёт тебя, Кирхе — почему ты вернулась? Те ещё могут быть здесь."
+    new "А ты-то зачем вернулась, Кирхе? Вдруг они ещё здесь?"
 
-    old "My, are you worried about me? I'm happy, Darling."
+    old "Oh, are you worried about me? How sweet of you, Darling!"
     new "Ох, ты обо мне переживаешь? Как приятно, Дорогой."
 
     old "Look…"
     new "Слушай-ка…"
 
     old "I'd worry about anyone."
-    new "Побеспокоился бы о любом."
+    new "Я бы за любого волновался."
 
     old "Oh my, what a shame. I'd just hoped you'd worry about me alone…"
     new "Ох, как жаль. Я-то надеялась, что ты будешь переживать только обо мне…"
 
-    old "Like I could. At the very least, if it's people I know, anyone would worry."
-    new "Как я мог бы? По крайней мере, если это кто-то из знакомых, переживать будет любой."
+    old "How could I do that? If I saw someone I knew here, of course I'd worry about them."
+    new "Ну как я могу? Увидел бы здесь кого-нибудь из знакомых — конечно, стал бы волноваться."
 
-    old "Huh. Darling really is broad-minded."
-    new "Хм. Дорогой, у тебя действительно широкие взгляды."
+    old "My, you really do have a big heart, Darling."
+    new "Какое же у тебя большое сердце, Дорогой."
 
     old "Is that so?{#ch2.5_s9513}"
     new "Правда?"
@@ -30689,66 +30689,66 @@ translate russian strings:
     old "That's right."
     new "Именно так."
 
-    old "Because it's you, Kirche, I'm worried."
-    new "Потому что это ты, Кирхе, я и волнуюсь."
+    old "It's you I'm worried about, Kirche."
+    new "Вот за тебя-то я и волнуюсь, Кирхе."
 
-    old "My, you're not being honest, are you?"
-    new "Ах, какой же ты неоткровенный."
+    old "My, how very frank of you!"
+    new "Надо же, какая откровенность!"
 
-    old "At least take me seriously. I know you're strong, Kirche, but your opponents are unknowns."
-    new "Хоть бы серьёзно отнёсся. Я знаю, что ты сильна, Кирхе, но противники — неизвестные."
+    old "Come on, take this seriously. I know you're strong, Kirche, but we don't even know who we're up against."
+    new "Да послушай ты, я серьёзно! Знаю, Кирхе, ты сильная, но мы ведь даже не знаем, с кем имеем дело!"
 
-    old "I never let my guard down. A fight can happen anytime. …But I'm happy about your honest feelings, Darling."
-    new "Я не расслабляюсь. Бой может случиться в любую минуту. …Но твои откровенные слова меня радуют, Дорогой."
+    old "I never let my guard down. A fight could break out at any moment. But I'm glad you told me how you feel, Darling."
+    new "Я всегда начеку. Бой может начаться в любую минуту. Но мне приятно, что ты так откровенен со мной, Дорогой."
 
     old "Hah."
     new "Фух."
 
-    old "There's no girl who wouldn't be happy to have a knight who cherishes her."
-    new "Нет девчонки, которая не обрадовалась бы рыцарю, дорожащему ею."
+    old "What girl wouldn't be happy to have a knight who cares about her?"
+    new "Какая же девушка не обрадуется, если рыцарь так о ней заботится?"
 
     old "It's not like I'm worried about you."
-    new "Это не то чтобы я волновался за тебя."
+    new "Да я за тебя и не волнуюсь."
 
     old "What's that supposed to mean?"
     new "Что это значит?"
 
-    old "Well, you're pretty strong among the mages I've met, Kirche. Wouldn't worrying about you be rude?"
-    new "Ну, из встреченных мной магов ты довольно сильная, Кирхе. Разве не будет неучтиво волноваться о тебе?"
+    old "Well, you're one of the stronger mages I've met, Kirche. Wouldn't it be an insult to worry about you?"
+    new "Ты же одна из самых сильных волшебниц, каких я встречал, Кирхе. Разве ты не обиделась бы, если бы я за тебя волновался?"
 
-    old "That assessment is fair enough, but putting it that way is rude."
-    new "Оценка в целом верна, но выражаться так неучтиво."
+    old "You've got a point, but saying it like that is an insult."
+    new "Насчёт моих сил ты прав, а вот так говорить и правда обидно."
 
-    old "Gah. R-right. Sorry."
-    new "Ух. П-правда. Прости."
+    old "Oh. I-is it? Sorry."
+    new "Ой. Д-да? Прости."
 
-    old "It's fine. Just be careful from now on."
-    new "Ничего. Только впредь будь осторожнее."
+    old "Never mind. Just watch what you say next time."
+    new "Да ладно. Только впредь думай, что говоришь."
 
 
-    old "In the end, why are you here, Kirche?"
-    new "В конце концов, что ты тут делаешь, Кирхе?"
+    old "So what are you doing here, Kirche?"
+    new "Так что же ты здесь делаешь, Кирхе?"
 
-    old "I was wondering whether any clues from those guys were left behind, even a little. I was looking around."
-    new "Я подумала, не осталось ли следов тех людей, хоть немного. Просто осматривалась."
+    old "I thought those men might have left some little clue behind, so I was having a look around."
+    new "Вот, осматриваюсь. Вдруг эти типы оставили хоть какой-нибудь след?"
 
     old "So, did you find anything, Kirche?"
-    new "И что-нибудь поняла, Кирхе?"
+    new "Ну и как, Кирхе? Удалось что-нибудь выяснить?"
 
-    old "About that explosion — I can say there are no traces of a bomb or magic having been used. That much, anyway."
-    new "Насчёт взрыва — следов применения бомбы или магии нет. Ну, по крайней мере это."
+    old "Well, that explosion was caused by a bomb. There's no trace of magic. That's about all I can tell you."
+    new "Пока могу сказать только одно. Взорвалась бомба, а следов магии нет."
 
-    old "Though Professor Colbert took the surrounding soil to his research room, so he's probably planning to examine that as well."
-    new "Правда, профессор Кольбер забрал землю вокруг в свою исследовательскую комнату, так что, вероятно, он тоже намерен кое-что проверить."
+    old "Professor Colbert did take some soil samples back to his lab, though. I imagine he plans to run some tests of his own."
+    new "Правда, профессор Кольбер взял отсюда немного земли и унёс к себе в лабораторию. Наверное, тоже хочет кое-что проверить."
 
     old "I see. If you find anything, let me know too."
     new "Понятно. Если узнаешь что-нибудь — скажи и мне."
 
-    old "Understood. Do your best on your patrol too, Darling."
-    new "Поняла. И тебе удачи в патруле, Дорогой."
+    old "I will. Good luck on your rounds, Darling!"
+    new "Конечно. Удачного обхода, Дорогой!"
 
-    old "Looks like there's no particular damage here. …Hey, Tabitha's here."
-    new "Похоже, здесь особого ущерба нет. …Эй, тут Табита."
+    old "Doesn't look like anything got damaged here. Oh, there's Tabitha."
+    new "Здесь вроде ничего не пострадало. О, Табита!"
 
 
     old "Hey, Tabitha. Was the classroom all right?"
@@ -30757,19 +30757,19 @@ translate russian strings:
     old "…All right?"
     new "…В порядке?"
 
-    old "The explosion just now. There was a huge noise outside, right?"
-    new "Тот взрыв только что. Слышен был сильный шум снаружи, помнишь?"
+    old "I mean the explosion. You heard that loud bang outside, right?"
+    new "Я про взрыв. Слышала, как там снаружи грохнуло?"
 
-    old "…Mm-hm."
-    new "…Угу."
+    old "…(Nods.)"
+    new "…(Кивает.)"
 
-    old "Tabitha, were you okay?"
+    old "And you, Tabitha? Are you all right?"
     new "Табита, с тобой всё в порядке?"
 
     old "…Yes. Why?"
     new "…Да. Почему?"
 
-    old "Why do you ask…?"
+    old "What do you mean, 'why'…?"
     new "Почему, спрашиваешь…?"
 
     old "…Why do you ask that?"
@@ -30778,8 +30778,8 @@ translate russian strings:
     old "Because…"
     new "Потому что…"
 
-    old "Because I was worried about Tabitha."
-    new "Потому что я переживал за Табиту."
+    old "Because I was worried about you, Tabitha."
+    new "Потому что я за тебя волновался, Табита."
 
     old "…I see.{#ch2.5_t15421}"
     new "…Понятно."
@@ -30794,8 +30794,8 @@ translate russian strings:
     new "А?"
 
 
-    old "You ask why… I guess because I was curious."
-    new "Спросишь «почему»… наверное, просто стало любопытно."
+    old "Why…? I guess I just couldn't help wondering if you were okay."
+    new "Почему?.. Наверное, просто хотел убедиться, что с тобой всё в порядке."
 
     old "…I see.{#ch2.5_t15423}"
     new "…Понятно."
@@ -30810,8 +30810,8 @@ translate russian strings:
     old "…Everyone's fine."
     new "…Все целы."
 
-    old "Ah… right.{#ch2.5_s9536}"
-    new "А…… Так."
+    old "Oh… I see.{#ch2.5_s9536}"
+    new "А… Понятно."
 
 
 
@@ -30821,54 +30821,54 @@ translate russian strings:
     old "…I see.{#ch2.5_t15425}"
     new "…Понятно."
 
-    old "U-um."
-    new "Н-да…"
+    old "Uh… yeah."
+    new "А-ага."
 
 
 
     old "…What?{#ch2.5_t15426}"
     new "…Что?"
 
-    old "N-no, nothing in particular… nothing."
-    new "Н-нет, ничего такого… просто ничего."
+    old "Oh, nothing… Nothing in particular."
+    new "Да так… Ничего особенного."
 
     old "Um, did I interrupt? Sorry about that."
-    new "Э-это, я не помешал? Извини."
+    new "Слушай, я тебе, наверное, помешал. Извини."
 
     old "…So, what are you doing?"
     new "…И что ты тут делаешь?"
 
-    old "Huh? Ah, um, I'm patrolling the academy."
-    new "А? А, э-э, я патрулирую академию."
+    old "Huh? Oh, um… I'm making the rounds of the Academy."
+    new "А? Да я тут… Обхожу Академию, смотрю, всё ли в порядке."
 
-    old "…I see. Do your best."
-    new "…Так. Удачи."
+    old "…I see. Good luck."
+    new "…Ясно. Удачи."
 
     old "R-right.{#ch2.5_s9544}"
     new "А-ага."
 
-    old "Hmm. I don't quite get it, but I'm pretty sure there's nothing wrong with this place."
-    new "Хмм. Ничего не понятно, но то, что здесь всё в порядке, я уяснил."
+    old "Hmm… I'm still not sure what to make of her, but at least I know everything's fine here."
+    new "М-да… Так я ничего и не понял. Одно ясно — здесь всё в порядке."
 
-    old "Wouldn't it be more likely that that girl just hasn't noticed?"
-    new "Скорее всего, та просто не заметила, а?"
+    old "Isn't it more likely the lass just didn't notice anything?"
+    new "А может, девчонка просто ничего не заметила, а?"
 
-    old "…I believe in Tabitha."
-    new "…Я верю в Табиту."
+    old "…I trust Tabitha."
+    new "…Я верю Табите."
 
-    old "Your eyes are totally swimming, partner."
-    new "Глаза у тебя метутся, напарник."
+    old "Your eyes are darting all over the place, partner."
+    new "Что-то у тебя глаза бегают, напарник."
 
 
 
     old "Well then. Time to get moving."
     new "Так, идём дальше."
 
-    old "Kyaa!?"
-    new "А-а!?"
+    old "Eek?!"
+    new "Ай!"
 
-    old "Whoa!?{#ch2.5_s9549}"
-    new "Ой!?"
+    old "Whoa?!{#ch2.5_s9549}"
+    new "Ой!"
 
     old "Ah, Hiraga-kun."
     new "А, Хирага-кун."
@@ -30876,50 +30876,50 @@ translate russian strings:
     old "Sorry. I startled you."
     new "Прости. Напугал тебя."
 
-    old "Ah, no. The door suddenly opened, so I was just a little startled. But what's wrong?"
-    new "А, нет. Дверь вдруг открылась, я просто немного испугалась. Но что случилось?"
+    old "Oh, no. It's just that the door flew open and startled me a little. Is something wrong?"
+    new "Да нет, просто дверь так неожиданно открылась… Я и вздрогнула. Что-то случилось?"
 
-    old "Yeah, there was a big noise just now, right?"
-    new "Да, сейчас был сильный шум, верно?"
+    old "Well, you heard that loud bang earlier, right?"
+    new "Ты ведь слышала, как недавно грохнуло?"
 
-    old "Yes. There was a big noise, like fireworks."
-    new "Да. Сильный шум, как от фейерверка."
+    old "Yes. It sounded like fireworks."
+    new "Да. Как будто фейерверк запустили."
 
     old "Actually, there was an explosion out in the courtyard."
-    new "На самом деле, во дворе произошёл взрыв."
+    new "Так это во внутреннем дворе что-то взорвалось."
 
-    old "An explosion!?"
-    new "Взрыв!?"
+    old "An explosion?!"
+    new "Взрыв?!"
 
-    old "Yeah. …Those guys who came after you yesterday — they snuck into the academy."
-    new "Да. …Те, кто преследовал тебя вчера, проникли в академию."
+    old "Yeah… Remember those guys who came after you yesterday? They sneaked into the Academy."
+    new "Да… Помнишь тех, кто вчера за тобой охотился? Они пробрались в Академию."
 
-    old "I-see… so that's what it was."
+    old "Oh… I see."
     new "Понятно… вот что это было."
 
-    old "We managed to drive them off, but… they might come back, so I was patrolling the academy."
-    new "Мы их отогнали, но… они могут вернуться, так что я патрулировал академию."
+    old "We drove them off for now, but they might come back. That's why I was making the rounds."
+    new "Пока мы их прогнали, но вдруг они вернутся? Вот я и обхожу Академию."
 
     old "Ah… yes, I understand. Hiraga-kun, is there anything I should be careful about…?"
-    new "А…… Да, поняла. Хирага-кун, есть ли что-то, о чём мне стоит помнить…?"
+    new "А… Да, поняла. Хирага-кун, мне стоит чего-нибудь опасаться?.."
 
     old "Let's see…{#ellip_009_a}"
     new "Ну-у…"
 
-    old "At any rate, I'm just glad you're safe, Haruna."
-    new "Как бы то ни было, я рад, что ты в порядке, Харуна."
+    old "For now, I'm just glad you're safe, Haruna."
+    new "Главное, что ты цела, Харуна."
 
     old "Eh?{#ch2.5_h1857}"
     new "Э?"
 
-    old "Those guys were after you, weren't they? I thought it'd be terrible if you were found."
-    new "Те охотились на тебя, правда? Мне показалось, будет беда, если тебя найдут."
+    old "They were after you, remember? I kept thinking what might happen if they found you."
+    new "Они ведь за тобой охотились. Я всё думал, что будет, если они тебя найдут."
 
     old "Hiraga-kun… you were worried about me."
     new "Хирага-кун… ты обо мне переживал."
 
-    old "Of course I was. That goes without saying, right?"
-    new "Конечно. Это же очевидно, верно?"
+    old "Of course I was. How could I not be?"
+    new "А как же! Как тут не волноваться?"
 
     old "…Thank you."
     new "…Спасибо."
@@ -30927,8 +30927,8 @@ translate russian strings:
     old "Make sure nobody else finds you."
     new "Только не попадайся другим на глаза."
 
-    old "Yes, I'll be careful. Siesta-san warned me too that I mustn't be seen by the academy's people."
-    new "Да, я буду осторожна. Сиеста-сан тоже предупредила меня, что меня не должны увидеть люди из академии."
+    old "I will. Siesta-san warned me, too. I can't let anyone at the Academy see me."
+    new "Да, буду осторожна. Сиеста-сан тоже меня предупредила, чтобы я никому в Академии на глаза не попадалась."
 
     old "That's good, but… everyone here uses magic, so you can't judge by appearances."
     new "Это хорошо, но… все здесь используют магию, так что нельзя судить по внешности."
@@ -30939,23 +30939,23 @@ translate russian strings:
     old "Just stay put, okay?"
     new "Просто сиди тихо, ладно?"
 
-    old "Eh, yes. I intend to stay in this room just as I was told."
-    new "Да. Я, как мне сказали, не собираюсь выходить из этой комнаты."
+    old "Oh, okay. I wasn't planning to leave this room anyway. They told me to stay here."
+    new "А, да. Мне ведь велели оставаться здесь. Я и не собиралась выходить."
 
     old "Good, then you'll be fine."
-    new "Хорошо, тогда всё будет хорошо."
+    new "Ну, тогда всё в порядке."
 
-    old "It's just… the girls around me tend to be the charge-ahead type, so… I've started to worry."
-    new "Просто… девушки вокруг меня в основном рвутся вперёд, так что… я начал беспокоиться."
+    old "It's just that most of the girls I know tend to rush headlong into things. I guess that's why I was worried."
+    new "Просто большинство моих знакомых девчонок сперва что-нибудь сделают, а потом уже думают. Вот я и забеспокоился."
 
     old "Hiraga-kun… do you date that many girls?"
-    new "Хирага-кун… ты действительно встречаешься со множеством девушек?"
+    new "Хирага-кун… Ты что, встречаешься сразу со столькими девушками?"
 
-    old "N-no… I'm not dating anyone. Louise mostly just treats me as her familiar anyway."
-    new "Н-нет… я ни с кем не встречаюсь. Впрочем, Луиза в основном обращается со мной как с фамильяром."
+    old "N-no… I'm not dating anyone! Take Louise, for instance. She pretty much sees me as just her familiar."
+    new "Н-нет… Ни с кем я не встречаюсь! Вот взять хоть Луизу. Я для неё вообще-то просто фамильяр."
 
-    old "But… you seem to be on good terms with all sorts of girls…"
-    new "Но… вроде ты ладишь со всеми девушками…"
+    old "But… you seem awfully close to quite a few girls…"
+    new "Но… Ты ведь со многими девушками так близок…"
 
     old "I-is that so…? Hahahaha."
     new "П-правда…? Ха-ха-ха-ха."
@@ -30966,14 +30966,14 @@ translate russian strings:
     old "Anyway, don't leave this room. If a stranger calls out, don't answer."
     new "В общем, не выходи из этой комнаты. Если кто-то незнакомый окликнет — не отвечай."
 
-    old "Yes, understood.{#ch2.5_h1866}"
+    old "Okay, I understand.{#ch2.5_h1866}"
     new "Да, поняла."
 
-    old "Well, I'm off to patrol the rest."
-    new "Ладно, я пойду, патрулирую остальное."
+    old "Well, I'd better go check the rest of the grounds."
+    new "Ладно, пойду посмотрю, что там в других местах."
 
     old "You be careful too, Hiraga-kun."
-    new "Ты тоже берегись, Хирага-кун."
+    new "Ты тоже будь осторожен, Хирага-кун."
 
 
     old "Louise… What happened, anyway?"
@@ -31270,8 +31270,8 @@ translate russian strings:
     old "You're back?"
     new "Ты вернулся?"
 
-    old "Ah, no. Has Louise come back?"
-    new "А, нет. Луиза ещё не возвращалась?"
+    old "Well, not exactly. Has Louise been back?"
+    new "Да я только спросить. Луиза не возвращалась?"
 
     old "…Not yet."
     new "…Ещё нет."
@@ -31908,23 +31908,23 @@ translate russian strings:
     old "You don't have to force it. Why not give it time and let nature take its course?"
     new "Да не надо так стараться, чтобы вырасти. Подожди немного, само всё вырастет."
 
-    old "I'm not saying trying is bad — but you're fine just the way you are without overreaching."
-    new "Я не говорю, что стремиться плохо — но и без лишних попыток ты уже хороша."
+    old "There's nothing wrong with trying. But you don't have to go to such lengths. You're fine just the way you are."
+    new "Я же не говорю, что стараться плохо. Просто зачем из кожи вон лезть? Ты и так хороша."
 
-    old "Eh… um, um, Saito?"
-    new "Э… э-эм, Сайто?"
+    old "Huh…? Um, Saito…?"
+    new "А… Сайто, ты это…"
 
-    old "If you strain yourself and hurt your body, that defeats the whole point, doesn't it? Just take it easy."
-    new "Если из-за лишнего напряжения повредишь себе — вообще выйдет боком, верно? Расслабься немного."
+    old "What good would it do you if you made yourself sick in the process? Just take it easy, okay?"
+    new "А ну как перестараешься и заболеешь? И какой тогда во всём этом смысл? Ты уж полегче, ладно?"
 
-    old "Ah… yeah. I wasn't planning to force myself…"
-    new "А… да. Я и не собиралась напрягаться…"
+    old "Oh… Right. I wasn't going to overdo it…"
+    new "А… Ну да. Я и не собиралась так уж стараться…"
 
     old "I mean, um, well… I just wanted to try it, that's all."
     new "То есть, э-э… я всего лишь хотела попробовать."
 
-    old "And besides, you… I mean, men — they say they like them bigger, don't they?"
-    new "И ещё… ты… то есть, мужчины же говорят, что любят побольше?"
+    old "Besides, you… I mean, they say men like them bigger, don't they?"
+    new "И потом, ты же… То есть говорят, мужчинам больше нравятся те, у кого побольше, правда?"
 
     old "Do they? I think that varies from person to person."
     new "Правда? Кажется, тут у всех вкусы разные."
@@ -31932,8 +31932,8 @@ translate russian strings:
     old "Eh? But I'm pretty sure you said you like them bigger…"
     new "А? Но ты ведь говорил, что тебе нравится побольше…"
 
-    old "Huh? I said that?"
-    new "А? Я так говорил?"
+    old "Huh? I like them bigger?"
+    new "А? Мне нравится, когда побольше?"
 
     old "N-nothing! Don't ask weird questions!"
     new "Н-ничего! Не задавай странных вопросов!"
@@ -31944,14 +31944,14 @@ translate russian strings:
     old "Huh?{#ch2.6_l_032}"
     new "Что?"
 
-    old "No, I'm saying — pour me some of the milk too."
-    new "Нет, ну я же говорю: налей мне тоже молока."
+    old "I said I'd like some milk, too."
+    new "Молока, говорю, мне тоже налей."
 
     old "Wh-why?"
     new "П-почему?"
 
-    old "Well, it just looks fresh and tasty… Is there some other reason?"
-    new "Да просто кажется свежим и вкусным… А какая ещё должна быть причина?"
+    old "It just looks good, that's all. Fresh milk… What other reason would I have?"
+    new "Да просто молоко парное, вкусное, наверное… А что ещё?"
 
     old "No."
     new "Нет."
@@ -31959,26 +31959,26 @@ translate russian strings:
     old "Why not!?"
     new "Почему нельзя!?"
 
-    old "There's none to spare for you. I had to ask the ranchers for this specially, you know."
-    new "Тебе-то не отолью. Я же у хозяев фермы специально выпрашивала."
+    old "I haven't got any to spare. I had to go and ask the folks at the farm for this, you know!"
+    new "Мне и самой-то в самый раз. Я ведь за этим молоком специально к хозяевам фермы ходила, просила!"
 
-    old "Tch… I guess that's how it is."
-    new "Чё… ну ладно, понятно."
+    old "Aw, man… Oh well, can't be helped."
+    new "Эх… Ну ладно, ничего не поделаешь."
 
-    old "Anyway! I'm going to drink. Just watch me!"
-    new "В любом случае! Я пью. Только смотрите!"
+    old "In. Any. Case. I'm drinking this milk. Just you watch!"
+    new "Так или иначе, я это молоко выпью! Вот увидишь, выпью!"
 
-    old "You'll see! I'll grow so big that Kirche and Siesta won't even reach my feet!"
-    new "Увидите! Я вырасту так, что Кирхе и Сиеста не дотянутся и до моих пят!"
+    old "Just wait and see! I'll grow so much that Kirche and Siesta won't even come close!"
+    new "Вот увидишь, я ещё так вырасту, что и Кирхе, и Сиесте до меня будет далеко!"
 
     old "Sure, but don't drink too much and upset your stomach, okay?"
-    new "Ладно, только не пей слишком много, а то расстроишь живот, хорошо?"
+    new "Ладно, только не переборщи, а то живот заболит."
 
     old "No! Once I've made up my mind, the only way is forward!"
     new "Нет! Раз решила — только вперёд!"
 
-    old "Even if I collapse, it'll be face-first! That's how the House of Vallière lives!"
-    new "Даже если упаду — то лицом вперёд! Таков обычай дома Вальер!"
+    old "Even if I fall, I'll fall forward! That's the way of House La Vallière!"
+    new "А если и упаду, то только вперёд! Так уж заведено в доме Ла Вальер!"
 
     old "Ah, good morning, Saito-san."
     new "А, доброе утро, Сайто-сан."
@@ -31987,28 +31987,28 @@ translate russian strings:
     new "Привет, Сиеста. Вот где ты."
 
     old "Busy with work today?"
-    new "Сегодня на работе много дела?"
+    new "У тебя сегодня много работы?"
 
-    old "No. I have the day off, so I thought I'd try my hand at baking sweets."
-    new "Нет. Сегодня у меня выходной, я подумала попробовать испечь что-нибудь сладкое."
+    old "No, I've got the day off, so I thought I'd bake something sweet."
+    new "Нет, мне дали выходной. Вот я и решила испечь что-нибудь сладкое."
 
-    old "Heh, that sounds like you. So, what are you making?"
-    new "Ишь ты, в духе Сиесты. Ну и что печёшь?"
+    old "Ha, that's just like you, Siesta. So, what are you making?"
+    new "Ха, узнаю тебя, Сиеста! Ну и что испечёшь?"
 
     old "I was thinking of making cookies today."
     new "Сегодня, пожалуй, испеку печенье."
 
-    old "Cookies, huh. Yeah, yeah - fresh out of the oven they smell great and taste even better."
-    new "Печенье, ага. Угу-угу — из печи свежее ароматное да ещё и вкусное."
+    old "Cookies, huh? Nothing beats the smell of cookies fresh out of the oven. Or the taste!"
+    new "Печенье? М-м, как же оно пахнет, когда только из печи! А вкусное-то какое!"
 
     old "Oh, that's right. Saito-san, why don't you make cookies with me?"
     new "А, точно. Сайто-сан, не хотите ли вместе испечь печенье?"
 
     old "Huh? Me too?"
-    new "А? Мне тоже?"
+    new "А? И я?"
 
-    old "Yes. It's sure to be fun."
-    new "Да. Забавно будет точно."
+    old "Yes! It'll be fun, I promise."
+    new "Да! Вот увидите, будет весело!"
 
     old "Well, I guess…"
     new "Ну, пожалуй…"
@@ -32016,32 +32016,32 @@ translate russian strings:
     old "Nah, I'll pass."
     new "Не, я лучше воздержусь."
 
-    old "Is that… no good?"
-    new "Неужели нельзя…?"
+    old "You… don't want to?"
+    new "Вы… не хотите?"
 
     old "I appreciate the offer, but I'd only get in your way, Siesta."
-    new "Ценю предложение, но я тебе только помехой буду."
+    new "Спасибо, конечно, но я тебе только мешать буду, Сиеста."
 
-    old "Ah, um, it's not as if I could make anything that special - and Saito-san, you can do things too, you know."
-    new "Э-эм, я ведь ничего особенного не умею, а вы, Сайто-сан, тоже можете кое-что."
+    old "Oh, um… It's not as if I'm making anything fancy. I'm sure there's something you can do, too, Saito-san!"
+    new "Ну… Я ведь ничего сложного не готовлю. Уверена, и для вас найдётся дело, Сайто-сан!"
 
     old "Hmm… you've got a point. Alright, let's give it a try."
-    new "Хм… верно-то. Ладно, попробуем."
+    new "М-м… Ну да, пожалуй. Ладно, давай попробуем."
 
     old "That's right. Let's do it together."
     new "Вот именно. Давайте вместе."
 
-    old "Sounds like fun - let's do it."
-    new "Звучит занятно — давай."
+    old "Sounds like fun. Let's do it."
+    new "Давай, будет весело!"
 
     old "Really?!"
     new "Правда?!"
 
     old "Well, I don't know a thing about cooking, so I might just be dead weight."
-    new "Ну, я на кухне ни бельмеса, так что, возможно, буду только тормозить."
+    new "Только я в готовке ни бельмеса. Как бы от меня одних помех не вышло."
 
-    old "Not at all. Let's do our best together, okay?"
-    new "Ни в коем случае. Давайте стараться вместе, хорошо?"
+    old "Oh, don't say that! We'll manage just fine together."
+    new "Да что вы! Мы с вами вдвоём справимся!"
 
     old "Yeah.{#ch2.7_s_013}"
     new "Ага."
@@ -32050,22 +32050,22 @@ translate russian strings:
     new "Э-э… Значит, я отвечаю за дегустацию."
 
     old "Is that so…? What a shame."
-    new "Так…? Как жаль."
+    new "Вот… как? Жаль."
 
-    old "And here I thought Saito-san and I could make cookies together…"
-    new "А я думала, мы с Сайто-саном будем печь печенье вместе…"
+    old "And here I thought we'd get to bake cookies together, Saito-san…"
+    new "А я-то думала, мы с вами вместе испечём печенье, Сайто-сан…"
 
     old "N-no, I mean, I'm terrible at cooking and all…"
     new "Н-нет, ну, я же готовить не умею и всё такое…"
 
-    old "Tug, tug…"
-    new "Тянет-потянет…"
+    old "*pouts*"
+    new "*дуется*"
 
     old "…{#ch2.7_s_016}"
     new "…{#ch2.7_s_016}"
 
-    old "Tug, tug…{#ch2.7_si_014}"
-    new "Тянет-потянет…{#ch2.7_si_014}"
+    old "*pouts*{#ch2.7_si_014}"
+    new "*дуется*{#ch2.7_si_014}"
 
     old "Alright. I'll help out too."
     new "Ладно. Я тоже помогу."
@@ -32073,8 +32073,8 @@ translate russian strings:
     old "Really? Then let's do it together!"
     new "Правда? Тогда давайте вместе!"
 
-    old "Then please knead this butter until it's soft and paste-like. I'll get the flour ready in the meantime."
-    new "Тогда, пожалуйста, разотрите это масло до мягкого пастообразного состояния. А пока я подготовлю муку."
+    old "Could you work the butter until it's soft and creamy? I'll get the flour ready while you do that."
+    new "Тогда разотрите, пожалуйста, масло, чтобы оно стало мягким, как крем. А я пока подготовлю муку."
 
     old "Mm, got it."
     new "Мм, понял."
@@ -32088,32 +32088,32 @@ translate russian strings:
     old "Ah, yeah. Sort of."
     new "А, да. В общем, да."
 
-    old "Next, add the sugar and egg yolk, and stir well again."
-    new "Дальше добавьте сахар и желток и снова хорошо размешайте."
+    old "Next come the sugar and the egg yolk. Give it another good stir."
+    new "Теперь добавим сахар и яичный желток. Снова всё хорошенько перемешайте."
 
-    old "Sugar in first - and once it's mixed well, then the yolk."
-    new "Сначала сахар, а когда хорошо перемешается — только потом желток."
+    old "Sugar first. Once that's mixed in, add the yolk."
+    new "Сначала сахар. А когда хорошенько размешаете, добавьте желток."
 
     old "Roger!"
     new "Принято!"
 
-    old "How is it?"
-    new "Как?"
+    old "How's it coming along?"
+    new "Ну, как там?"
 
-    old "I think I stirred it."
+    old "I think it's all mixed in."
     new "Кажется, размешал."
 
     old "Let's see, let's see."
     new "Ну-ка, ну-ка."
 
     old "…Yep, this should be fine."
-    new "…Да, так сойдёт."
+    new "…Да, вот так в самый раз."
 
     old "Then I'll fold in the flour and mix."
     new "Тогда я сама всыплю муку и перемешаю."
 
     old "Sure, thanks."
-    new "Ага, на тебя."
+    new "Ага, дальше ты."
 
     old "Alright."
     new "Хорошо."
@@ -32121,11 +32121,11 @@ translate russian strings:
     old "Now I'll lay out the dough… and put it in the oven…"
     new "Теперь раскладываю тесто… и в духовку…"
 
-    old "Now we just wait for it to bake right."
-    new "Осталось дождаться, пока хорошо испечётся."
+    old "Now we just have to wait for the cookies to bake."
+    new "Осталось только подождать, пока печенье испечётся."
 
     old "I can't wait for them to be done."
-    new "Не терпится дождаться готового."
+    new "Скорей бы уже попробовать!"
 
     old "Yes.{#ch2.7_si_027}"
     new "Да."
@@ -32142,38 +32142,38 @@ translate russian strings:
     old "Saito-san, go ahead and have a taste."
     new "Сайто-сан, пробуйте."
 
-    old "Then I won't hold back."
-    new "Что ж, без церемоний."
+    old "Don't mind if I do!"
+    new "Ну, уговаривать меня не надо!"
 
-    old "Mm! This is delicious! As expected of Siesta - they're great."
-    new "Мм! Вкусно! Как и ожидалось от Сиесты — правда вкусно."
+    old "Mmm, these are great! I knew they'd be good, Siesta!"
+    new "М-м, вкуснотища! Сиеста, я так и знал, что у тебя получится!"
 
     old "Thank you… I'm sure it's because you were here, Saito-san."
     new "Спасибо… Уверена, всё вышло потому, что вы были рядом, Сайто-сан."
 
     old "Nah, in the end I didn't actually do anything useful. But these cookies really are good."
-    new "Да нет, по сути я тут ничего полезного не сделал. Но печенье правда вкусное."
+    new "Да какой там, от меня и толку-то не было. А печенье и правда вкусное!"
 
-    old "Fufu, eat as much as you like."
-    new "Уфуфу, ешьте сколько угодно."
+    old "Hee hee! Help yourself to as many as you like."
+    new "Хи-хи, угощайтесь, не стесняйтесь!"
 
-    old "It'd be a waste for me to eat them all. Let's share, Siesta."
-    new "Жалко, если съем один. Давай вместе, Сиеста."
+    old "It'd be a shame to eat them all by myself. Come on, Siesta, have some with me."
+    new "Что ж я один-то всё съем? Давай и ты, Сиеста!"
 
     old "Ah, yes!"
     new "А, да!"
 
-    old "Hey, Tabitha - it's nice out today. Want to go somewhere for once?"
-    new "Эй, Табита — сегодня хорошая погода. Не пойти ли нам куда-нибудь?"
+    old "Hey, Tabitha, it's a beautiful day. How about going out for a change?"
+    new "Слушай, Табита, погода-то какая! Может, выберемся куда-нибудь для разнообразия?"
 
-    old "…Already on my schedule."
-    new "…У меня уже в планах."
+    old "…I was going to."
+    new "…Я и собиралась."
 
-    old "…Whaat?! Tabitha is going outside!?"
-    new "…Что?! Табита выходит на улицу!?"
+    old "…What?! You're going out, Tabitha?!"
+    new "…Что?! Табита, ты сама собралась куда-то пойти?!"
 
-    old "Ah, no - I'm not saying it's weird to go out. It's just, I came to invite you and you beat me to it…"
-    new "А, нет, я не говорю, что странно выходить. Просто я хотел позвать, а меня опередили…"
+    old "Oh, no, I didn't mean it was weird for you to go out! I just came to ask you, and you beat me to it…"
+    new "Да нет, я же не говорю, что это странно! Просто я сам пришёл тебя позвать, а ты меня уже опередила…"
 
     old "Ah, whatever. So, where are you headed? I can come along, if you want."
     new "Да ладно. И куда идёшь? Могу составить компанию."
@@ -32182,13 +32182,13 @@ translate russian strings:
     new "…В город, купить книги."
 
     old "Oh… sorry, that makes perfect sense."
-    new "А… прости, всё как раз объяснилось."
+    new "А… Прости, теперь всё понятно."
 
     old "…So I can't come along today."
-    new "…Поэтому сегодня я не могу пойти."
+    new "…Так что сегодня я с тобой не смогу."
 
-    old "Hahaha. Come on, in that case I'll at least carry your bags."
-    new "Ха-ха-ха. Ну, раз так — я хоть сумки подержу."
+    old "Ha ha! Well, in that case, I can at least carry your books for you."
+    new "Ха-ха! Тогда давай я тебе хоть книги помогу донести."
 
     old "…You don't mind?"
     new "…Ты не против?"
@@ -32197,7 +32197,7 @@ translate russian strings:
     new "Конечно, это ерунда."
 
     old "…They'll get pretty heavy, though."
-    new "…Только их станет довольно тяжело носить."
+    new "…Только будет довольно тяжело."
 
     old "Er… how heavy?"
     new "Э-э… насколько?"
@@ -32205,23 +32205,23 @@ translate russian strings:
     old "…Usually I only buy what fits in my bag."
     new "…Обычно я беру столько, сколько влезет в сумку."
 
-    old "Oh, I can handle that much. Don't worry, leeeave it to me."
-    new "А, такое я уж точно потащу. Не переживай, полааагайся на меня."
+    old "Oh, even I can carry that much. Don't worry, leave it to me!"
+    new "Да столько даже я унесу! Не волнуйся, положись на меня!"
 
-    old "…Alright. Please."
-    new "…Ладно. Прошу."
+    old "…All right. I'm counting on you."
+    new "…Ладно. Рассчитываю на тебя."
 
     old "Roger, roger."
     new "Принято-принято."
 
     old "Phew, as lively as ever. So, which way is the bookstore?"
-    new "Фух, как всегда шумно. Итак, в какую сторону книжный?"
+    new "Уф, шумно тут, как всегда. А где книжная лавка?"
 
     old "…This way."
     new "…Сюда."
 
     old "Okay. Let's go."
-    new "Ок. Поехали."
+    new "Ладно, идём!"
 
     old "…Just around this corner."
     new "…За этим углом."
@@ -32229,11 +32229,11 @@ translate russian strings:
     old "Let's see."
     new "Ну-ка."
 
-    old "This one here - the shop with the sign out front?"
-    new "Вот это, где вывеска висит?"
+    old "Is it this one? The shop with the sign out front?"
+    new "Вот эта лавка, с табличкой у входа?"
 
     old "…Sign?"
-    new "…Вывеска?"
+    new "…С табличкой?"
 
     old "Something's written on it. I can't read it, though."
     new "Там что-то написано. Только прочитать не могу."
@@ -32250,26 +32250,26 @@ translate russian strings:
     old "…The shop is closed."
     new "…Магазин закрыт."
 
-    old "Great. Talk about bad luck."
-    new "Здорово. Везёт же."
+    old "Oh, man. That's bad luck."
+    new "Вот не повезло-то…"
 
-    old "Days like this happen."
-    new "Бывает и так."
+    old "It's just one of those days."
+    new "Бывает и такое."
 
-    old "Come on, it's not like today's the only day you can buy books. You can just come again next time."
-    new "Ну, не будешь же ты покупать книги только сегодня. Можно прийти в другой раз."
+    old "Hey, it's not like you have to buy your books today, right? You can always come back another day."
+    new "Ну, за книгами ведь необязательно именно сегодня идти. Придёшь в другой раз."
 
-    old "…There's no guarantee the book I want will still be in stock by next time."
-    new "…Нет гарантии, что нужная книга дождётся до следующего раза."
+    old "…The book I want might be sold out by then."
+    new "…К тому времени книгу, которая мне нужна, уже могут раскупить."
 
     old "Oof. Fair point, but…"
-    new "Угх. Верно, но…"
+    new "М-да. Оно, конечно, так, но…"
 
     old "…{#ch2.7_s_051}"
     new "…{#ch2.7_s_051}"
 
-    old "Ah, tell you what - next time I'll sneak out on your errand. Tell me the title and I'll buy it for you."
-    new "А, вот что: в следующий раз я тихонько сбегаю вместо тебя. Назови название — куплю."
+    old "Tell you what, I could slip out here for you sometime. Just tell me the title and I'll pick it up."
+    new "Слушай, давай я как-нибудь тайком сюда сбегаю. Ты только скажи, как книга называется, а я её тебе куплю."
 
     old "…Are you sure?"
     new "…Ты правда не против?"
@@ -32280,17 +32280,17 @@ translate russian strings:
     old "…Thanks."
     new "…Спасибо."
 
-    old "I'll buy you something."
+    old "Let me treat you to something."
     new "Я тебя угощу."
 
     old "…Huh?{#ch2.7_t_016}"
     new "…А?"
 
-    old "Er, well, it's such nice weather and your throat must be dry, right?"
-    new "Э-э, ну, погода-то отличная, и наверняка пересохло в горле, верно?"
+    old "Well, uh… It's such a nice day. You must be thirsty, right?"
+    new "Ну, это… В такой-то погожий денёк тебе небось уже пить хочется?"
 
     old "That stall over there sells juice, so I'll go grab some."
-    new "Там у лотка продают сок, сбегаю принесу."
+    new "Вон там с лотка сок продают. Я сбегаю куплю."
 
     old "Ah…{#ch2.7_t_017}"
     new "А…"
@@ -32298,8 +32298,8 @@ translate russian strings:
     old "Here, sorry to keep you waiting. This one's yours, Tabitha."
     new "На, извини, что заставил ждать. Это твоё, Табита."
 
-    old "Oh - come to think of it, what juice is this? I couldn't read the menu so I just grabbed something, hope it's fine."
-    new "А, кстати, это какой сок? Меню прочитать не смог, так что взял наугад — не страшно?"
+    old "Hang on, what kind of juice is this, anyway? I couldn't read the menu, so I just picked something at random. Hope that's okay…"
+    new "Кстати, а что это за сок? Я же меню прочитать не смог, вот и взял наугад. Надеюсь, ничего?.."
 
     old "…That's wild grape juice."
     new "…Это сок дикого винограда."
@@ -32307,14 +32307,14 @@ translate russian strings:
     old "Wild grapes, huh. Oh, and what's yours?"
     new "Дикий виноград, ага. А что у тебя?"
 
-    old "…This one is mountain cranberry juice."
-    new "…А это сок брусники."
+    old "…This one's lingonberry juice."
+    new "…А у меня брусничный."
 
-    old "Huh… I have no idea what mountain cranberries are, but… oh well, dig in!"
-    new "Ишь ты… Не знаю я, что за брусника такая… Да ладно, приступаю!"
+    old "Huh… No idea what a lingonberry is, but… oh well. Cheers!"
+    new "Надо же… Понятия не имею, что это за брусника такая… Ну да ладно, попробуем!"
 
-    old "Pfft - sour, but good."
-    new "Пф — кислый, но вкусный."
+    old "Ahh! Tart, but good!"
+    new "Ух! Кисло, зато вкусно!"
 
     old "Hmm? What's wrong?"
     new "Мм? Что такое?"
@@ -32322,26 +32322,26 @@ translate russian strings:
     old "…Nothing."
     new "…Ничего."
 
-    old "Come on, let's look around some other places too."
-    new "Давай обойдём и другие места."
+    old "Let's try a few shops besides the bookstore."
+    new "Давай и в другие лавки заглянем, не только в книжную."
 
     old "…I'm not interested in anything but the bookstore."
     new "…Меня интересует только книжный."
 
-    old "I figured. But on a day like this, window shopping'll do - let's just stroll around."
-    new "Да ладно. В такой день можно и по витринам походить — давай погуляем."
+    old "I figured. But since we're here, why don't we do a little window-shopping?"
+    new "Я так и думал. Но раз уж мы здесь, как насчёт небольшого шопинга? Можно ведь и просто поглазеть."
 
     old "…Win-dow… what?"
-    new "…Вин-дау… что?"
+    new "…Шо… чего?"
 
     old "Huh? Er…"
     new "А? Э-э…"
 
-    old "It's a word from my country - it means wandering past the shops and looking in the windows, even if you're not buying."
-    new "Это слово из моей страны — значит, пройтись по магазинам и заглянуть в витрины, даже если не покупаешь."
+    old "That's what we call it back home when you go around looking at things in shops without buying anything."
+    new "У нас так называют поход по магазинам. Вот ходишь, смотришь, что продают… А покупать вовсе не обязательно."
 
     old "…I don't mind."
-    new "…Мне всё равно."
+    new "…Я не против."
 
     old "Alright, let's go look around."
     new "Хорошо, тогда погуляем."
@@ -32350,16 +32350,16 @@ translate russian strings:
     new "Ну как? Настроение поднялось?"
 
     old "I see. That's good."
-    new "Понятно. Рад."
+    new "Вот и хорошо."
 
     old "So, what now? Want to look around a bit more?"
     new "И что дальше? Ещё погуляем?"
 
-    old "…I'm going home now."
-    new "…Я сегодня домой."
+    old "…I've had enough for today. I'm going back."
+    new "…На сегодня хватит. Я возвращаюсь."
 
-    old "I see… Well, um."
-    new "Понятно… Ну, дело в том."
+    old "I see… Well, listen…"
+    new "Ясно… Слушай, я вот что хотел сказать…"
 
     old "It's a shame about the book, but don't mope too much about it."
     new "Жаль, что с книгой не вышло, но не стоит слишком уж горевать."
@@ -32367,51 +32367,51 @@ translate russian strings:
     old "…I know. And… today was fun."
     new "…Понимаю. И вообще, сегодня было весело."
 
-    old "Hm? I'm glad to hear that. Shall we head back to the academy?"
-    new "А? Рад. Ну что ж, вернёмся в академию."
+    old "Oh? I'm glad you had fun. Well, let's head back to the Academy."
+    new "Да? Ну и здорово. Тогда пошли обратно в Академию."
 
 
     old "Kirche, you in?"
     new "Кирхе, ты тут?"
 
-    old "I am, yees. What do you want?"
-    new "Тууут. И что такое?"
+    old "Yeees? What is it?"
+    new "Ту-ут. Тебе чего?"
 
-    old "…You seem sort of in a bad mood. What's wrong?"
+    old "…You seem a little out of sorts. What's wrong?"
     new "…Кажется, ты как-то не в духе. Что случилось?"
 
-    old "It's hoooot! Seriously, what is this heat? And there's not even a breeze…"
-    new "Жааарко! Ну и жара. И ветра совсем нет…"
+    old "It's so hot! What's with this heat? There's not even a breeze…"
+    new "Жа-а-арко! Что за пекло такое? Хоть бы ветерок подул…"
 
-    old "Kirche, you can't stand the heat? Kirche the Ardent… what would that even be?"
-    new "Кирхе, тебе жара не по нраву? Кирхе Обжигающая… что это вообще?"
+    old "You can't take the heat? Aren't you supposed to be Kirche the Ardent?"
+    new "Ты не выносишь жару? А как же «Кирхе Обжигающая»?"
 
-    old "Not at all. Ugh, isn't there somewhere cool?"
-    new "Совсем не могу. Ах, разве нет какого-нибудь прохладного места?"
+    old "I can't stand it. Ugh, isn't there somewhere we can cool off?"
+    new "Терпеть не могу. Ах, где бы нам найти местечко попрохладнее?"
 
-    old "Hmm. Was there somewhere…?"
-    new "Хм. Было ли где-нибудь…?"
+    old "Hmm… Where could we go…?"
+    new "Хм… Где же у нас прохладно?.."
 
-    old "…That's it, I've decided!!"
-    new "…Точно, решила!!"
+    old "…I know! I've made up my mind!"
+    new "…Точно! Решено!"
 
     old "Huh? So there is somewhere?"
     new "А? Значит, есть?"
 
-    old "When it comes to cooling off, it's the lake. Darling, let's go to the lake!"
-    new "Если хочешь прохлады — озеро. Дорогой, поедем на озеро!"
+    old "The lake's the perfect place to cool off. Darling, let's go to the lake!"
+    new "Где же ещё освежиться, как не на озере? Дорогой, пойдём на озеро!"
 
-    old "Huh, a lake? Is it that close?"
-    new "Озеро? Рядом что ли?"
+    old "Huh? There's a lake nearby?"
+    new "Озеро? А что, здесь поблизости есть озеро?"
 
-    old "Exactly. Then it's decided - let's hurry up and go. Come on, come on, come on."
-    new "Вот и договорились. Раз решили — поторопимся. Ну же, ну же, ну же."
+    old "Yes, that's what we'll do! Now that it's settled, let's hurry. Come on, come on, come on!"
+    new "Да, так и поступим! Раз решили, надо спешить. Ну же, ну же, ну же!"
 
     old "Wait. What are we even going to do at the lake?"
     new "Погоди. И что мы будем на озере делать?"
 
     old "What do you mean? If you go to the lake, there's only one thing to do."
-    new "Ну а что? Раз едем на озеро — дело только одно."
+    new "Что за вопрос? На озеро ходят только за одним!"
 
     old "Such as…?"
     new "А именно…?"
@@ -32419,68 +32419,68 @@ translate russian strings:
     old "Fishing!"
     new "Рыбалка!"
 
-    old "How do you get that?!"
+    old "How did you get fishing out of that?!"
     new "Почему сразу рыбалка?!"
 
     old "Huh, I was wrong?"
     new "А, не так?"
 
-    old "Sit there zoning out in the sun on a gorgeous day, waiting for a fish to bite? In your dreams."
-    new "В такой прекрасный день просидеть на солнце, тупо ожидая, пока клюнет? И речи быть не может."
+    old "You expect me to sit out in the blazing sun all day waiting for a fish to bite? Not a chance!"
+    new "Хочешь, чтобы я в такую погоду сидела на самом солнцепёке и ждала, пока клюнет? Ещё чего!"
 
     old "Oh, right. That would be hot."
-    new "А, точно. Действительно жарко."
+    new "А, точно. Жарковато будет."
 
-    old "Besides, neither of us has any fishing gear anyway."
-    new "И во-первых, ни у тебя, ни у меня нет снастей."
+    old "Besides, Darling, neither of us even has any fishing gear."
+    new "Да и потом, Дорогой, ни у тебя, ни у меня даже снастей нет."
 
     old "Ha, now that you mention it, you're right!"
-    new "Ха, точно подмечено!"
+    new "Ах да! А ведь и правда!"
 
-    old "If we're going to the lake, there's only one thing to do. Obviously we're swimming."
-    new "Раз едем на озеро — только и дела, что купаться."
+    old "What else would we do at the lake? Go swimming, of course!"
+    new "Что ещё делать на озере? Купаться, конечно!"
 
     old "Oh, now that sounds fun."
     new "О, это уже интересно."
 
-    old "Oh, just to check - you can swim, can't you, Darling?"
-    new "А, для порядка: ты ведь умеешь плавать, Дорогой?"
+    old "Just checking, Darling… You can swim, can't you?"
+    new "На всякий случай спрошу, Дорогой… Ты ведь умеешь плавать?"
 
     old "I can swim about as well as the next person."
     new "Думаю, плаваю как все."
 
-    old "Good. It'd be no fun if you were stuck all alone on the shore."
-    new "Хорошо. Скучно бы было, если бы ты остался один на берегу."
+    old "Good. It'd be no fun if you had to sit on the shore all by yourself, Darling."
+    new "Вот и хорошо, Дорогой. А то было бы скучно, если бы тебе пришлось одному сидеть на берегу."
 
     old "Let's swim!"
     new "Пошли купаться!"
 
-    old "Straight to the point, as ever."
-    new "Сразу к делу, как всегда."
+    old "Now you're talking! I knew you'd catch on."
+    new "Вот и славно! Ты меня с полуслова понимаешь."
 
     old "Yep. When it's hot, nothing beats a swim in the sea or the pool."
-    new "В том-то и дело. В жару лучше всего искупаться в море или бассейне."
+    new "Ага. В жару лучше всего искупаться в море или в бассейне."
 
-    old "An adventure in the shade!"
-    new "Приключение в тени!"
+    old "A little romance under the trees!"
+    new "Романтика в тени деревьев!"
 
     old "Oh? That has its own appeal, actually."
-    new "Ишь ты, это тоже может быть неплохо."
+    new "А что, и это неплохая мысль."
 
     old "Wait, really?"
     new "А, правда?"
 
     old "But since we're going all the way to the lake, we have to swim first!"
-    new "Но раз уж едем на озеро — сначала надо искупаться!"
+    new "Но раз уж идём на озеро, сперва надо искупаться!"
 
-    old "Okay, so we're going to the lake to swim. But what about supplies and all…"
-    new "Ладно, идём на озеро купаться. А вот с приготовлениями…"
+    old "Okay, so we're going swimming in the lake. But don't we need to get ready first…?"
+    new "Ладно, идём купаться на озеро. А собраться не надо?.."
 
     old "We don't need any of that. We're going as we are! Come on, let's go!"
     new "Ни к чему. Идём как есть! Ну же, пошли!"
 
-    old "Whaaat!?"
-    new "Чтооо!?"
+    old "Whaaat?!"
+    new "Что-о-о?!"
 
     old "Come on, just a little further."
     new "Ну же, ещё немного."
@@ -32488,20 +32488,20 @@ translate russian strings:
     old "Sorry, I need a break. I'm worn out from walking."
     new "Прости, передохну. Ноги уже не несут."
 
-    old "Honestly, Darling, you're such a laggard. I'm going on ahead."
-    new "Ну ты и растяпа, Дорогой. Я вперёд."
+    old "Oh, Darling, worn out already? I'm going on ahead."
+    new "Ну и слабак же ты, Дорогой! Я пошла вперёд."
 
-    old "Wow, she really left me. She must have wanted to swim that badly."
-    new "И правда ушла. Уж очень хотела поплавать."
+    old "She really did leave me behind. She must've been dying to go for a swim."
+    new "И правда ушла. Вот уж не терпелось ей искупаться."
 
-    old "Here I go-o!!"
-    new "Вооот я!!"
+    old "Here I go!"
+    new "Эх, была не была!"
 
     old "Come on, Darling! Hurry up and get here!"
     new "Ну же, Дорогой! Быстрее сюда!"
 
-    old "I-I can't just come when you tell me to! Kirche, you're not wearing anything, are you!?"
-    new "Я-я не могу вот так «сейчас приду»! Кирхе, на тебе же ничего нет, да!?"
+    old "H-how am I supposed to do that?! Kirche, you're not wearing a thing!"
+    new "Д-да как я к тебе подойду?! Кирхе, на тебе же ничего нет!"
 
     old "Of course not. You don't swim in your clothes."
     new "Конечно нет — в одежде не купаются."
@@ -32512,23 +32512,23 @@ translate russian strings:
     old "Darling…"
     new "Ну-у, Дорогой…"
 
-    old "Waaah! Stop coming at me like that!"
-    new "Ааа! Перестань так на меня наваливаться!"
+    old "Whoa! Wait! Don't come any closer like that!"
+    new "А-а-а! Стой! Не подходи ко мне в таком виде!"
 
-    old "Huh? What's wrong? You just dropped to your knees all of a sudden."
-    new "А? Что такое? Вдруг присел на корточки."
+    old "Huh? What's wrong? Why'd you suddenly squat down?"
+    new "А? Что случилось? Ты чего это вдруг на корточки присел?"
 
     old "Well, you see, a phenomenon particular to men has occurred."
-    new "Ну это, случилось то, что бывает только с мужчинами."
+    new "Дело в том, что… произошло одно сугубо мужское явление."
 
-    old "Oh, that? Fufu, Darling, you're so innocent. Adorable!"
-    new "А, это? Уфуфу, Дорогой, какой ты наивный. Милый!"
+    old "Oh, is that it? Hee hee… You're so innocent, Darling. How cute!"
+    new "А, вот оно что! Хи-хи… До чего же ты неопытный, Дорогой. Какой милашка!"
 
-    old "A-a-adorable… I see."
-    new "М-м-милый… Понятно."
+    old "C-cute… you say?"
+    new "М-милашка… говорите?"
 
     old "You're all red. I could just eat you up!"
-    new "Совсем покраснел. Прямо съем!"
+    new "Весь покраснел! Так бы тебя и съела!"
 
     old "Please don't eat me…"
     new "Только не ешьте…"
@@ -32537,34 +32537,34 @@ translate russian strings:
     new "А… Хирага-кун."
 
     old "Hey, Haruna… You were reading something, weren't you? What was it?"
-    new "Привет, Харуна… Похоже, ты что-то читала. Что?"
+    new "Привет, Харуна… Ты что-то читала? А что, если не секрет?"
 
     old "Um…"
     new "Эм…"
 
-    old "Ah, wait - let me guess?"
-    new "А, стой, дай я угадаю?"
+    old "Wait, can I guess?"
+    new "Погоди, дай угадаю!"
 
     old "H-huh…?"
     new "А-а…?"
 
     old "So, my guess is…"
-    new "Итак, по-моему…"
+    new "Так, дай подумать…"
 
-    old "A diary, of course."
-    new "Дневник, разумеется."
+    old "I bet it's a diary."
+    new "Держу пари, дневник!"
 
     old "Nope, not that."
     new "Нет, не то."
 
-    old "I did have a bag with me, but I lost it when we escaped."
-    new "Сумка у меня была, но я её потеряла, когда бежала."
+    old "I had my bag with me, too, but I lost it when I ran away."
+    new "У меня ещё сумка была, но я её потеряла, когда убегала."
 
     old "I-I see…"
-    new "А-а так…"
+    new "А-а… Понятно…"
 
-    old "I still have a few things with me, but this is my treasure now."
-    new "Кое-что осталось со мной, но теперь моё сокровище — вот это."
+    old "I've still got a few of my things, but this is what I treasure most now."
+    new "У меня ещё кое-какие вещи остались, но вот эта мне теперь дороже всего."
 
     old "Is that a student handbook?"
     new "Это ученический справочник?"
@@ -32572,80 +32572,80 @@ translate russian strings:
     old "Mm-hm."
     new "Мгм."
 
-    old "A student handbook, of course."
-    new "Ученический справочник, разумеется."
+    old "I bet it's your student handbook."
+    new "Знаю! Ученический справочник!"
 
-    old "Bingo. I'd tucked it into my uniform pocket, so it barely made it."
-    new "Точно. Он был в кармане формы, поэтому едва уцелел."
+    old "You got it. I only managed to hang on to it because it was in my uniform pocket."
+    new "Угадал. Только потому и не потеряла, что он лежал в кармане школьной формы."
 
 
 
-    old "A letter from someone, of course?"
-    new "Письмо от кого-нибудь, разумеется?"
+    old "Did someone write you a letter?"
+    new "Тебе кто-то написал письмо?"
 
-    old "W-wha!? N-no, it's nothing like that!"
-    new "А-аа!? Н-нет, совсем не то!"
+    old "W-what?! N-no, it's nothing like that!"
+    new "Ч-что?! Н-нет, ты совсем не то подумал!"
 
-    old "Oh, I was sure it was a love letter from somebody."
-    new "А, не так? Я-то думал, любовное письмо от кого-то."
+    old "No? I was sure someone had sent you a love letter."
+    new "Нет? А я-то думал, кто-то прислал тебе любовное письмо."
 
-    old "I told you, no! This - this right here. See, you recognize it?"
-    new "Да нет же! Вот, вот он. Узнаёшь?"
+    old "I said no! Here, look. Recognize it?"
+    new "Да нет же! Вот, смотри. Узнаёшь?"
 
     old "The student handbook? You were reading that? Even after coming here, you're still the model student."
-    new "Ученический справочник? Ты его читала? И тут остаёшься прилежной."
+    new "Ученический справочник? Ты что, его читала? Даже здесь ты всё такая же прилежная ученица."
 
     old "It's not really like that, though."
     new "Только дело не в этом."
 
 
     old "This is the only thing I have left… I think."
-    new "Это моё единственное имущество… наверное?"
+    new "Наверное, это всё, что у меня осталось…"
 
-    old "Words work just fine in this world, but I can't read a single character."
-    new "Слова здесь понятны, но буквы я совсем не читаю."
+    old "I can talk to people here just fine, but I can't read a single word of their writing."
+    new "Здесь я со всеми могу спокойно разговаривать, а прочитать не могу ни слова."
 
     old "Same as me…"
     new "Как и я…"
 
-    old "I never used to read the handbook. But if I don't read it now, I'm afraid I'll forget Japanese before long… it scares me."
-    new "Раньше я его не читала. А теперь — если не читать, боюсь, скоро забуду японский…"
+    old "I never used to read my student handbook. But now, if I don't read it, I start worrying that one day I'll forget Japanese…"
+    new "Раньше я в этот справочник и не заглядывала. А теперь, когда не читаю, мне страшно… Вдруг я со временем забуду японский?"
 
     old "I see… Come to think of it, I never really read the handbook properly either."
     new "Понятно… Кстати, я и сам толком его не читал."
 
-    old "Let's see, there was something funny in here… Um… 'Do not dress too showily'?"
-    new "Ну-ка, тут было что-то смешное… Э-э… «Не носить излишне яркую одежду»?"
+    old "Let's see… Anything interesting in here? Hmm… 'Avoid flashy clothing'?"
+    new "Ну-ка, что тут у нас интересного? Так… «Не носить слишком броскую одежду»?"
 
-    old "Hee hee. 'Do not take detours on the way to or from school'!"
-    new "Хи-хи. «По дороге в школу и из школы не отвлекаться на лишние дела»!"
+    old "Hee hee. 'Go straight to school and straight home afterwards!'"
+    new "Хи-хи! «По дороге в школу и обратно никуда не заходить»!"
 
-    old "'Diligent study and a regular lifestyle' - there's a line like that in here."
-    new "Тут и такое есть: «Учиться усердно и вести правильный образ жизни»."
+    old "'Study hard and stick to a regular routine.' I didn't know that was in here!"
+    new "«Учитесь прилежно и соблюдайте режим дня». Надо же, и такое тут есть!"
 
-    old "The school song and the cheering song are in here too."
-    new "Тут и гимн школы, и болельщицкая песня."
+    old "They even printed the school anthem and our fight song."
+    new "Тут даже гимн школы и песня, которой мы поддерживали нашу команду."
 
     old "Ugh, I can't sing either of them at all."
-    new "Ой, я совсем не умею их петь."
+    new "Ой, да я ни одну из них не спою!"
 
-    old "Fufu."
-    new "Уфуфу."
+    old "Hee hee."
+    new "Хи-хи."
 
-    old "Come to think of it, wasn't the button on the far right of the school vending machine always sold out?"
-    new "Кстати, в школьном автомате кнопка справа всегда была пустой?"
+    old "Hey, remember the vending machine at school? Didn't the button on the far right always say 'Sold out'?"
+    new "Кстати, помнишь автомат в школе? Там же над крайней правой кнопкой вечно горело «Распродано», да?"
 
     old "It was! It was!"
     new "Да-да! Всегда!"
 
-    old "Wonder why the vendor never fixed it."
-    new "И почему поставщик её не чинит?"
+    old "I wonder if the vending machine company will ever fix it."
+    new "Интересно, они когда-нибудь его починят?"
 
-    old "Actually, that button? If you press it, you can buy juice just fine. Did you know?"
-    new "На самом деле этой кнопкой можно купить сок. Знаешь?"
+    old "Actually, if you press that button, you still get your juice. Did you know that?"
+    new "А знаешь, если всё-таки нажать на эту кнопку, автомат как ни в чём не бывало выдаст сок."
 
-    old "Gah! Who knew there was a hidden trick like that!"
-    new "Гах! Не знал, что есть такая потайная кнопка!"
+    old "What?! I never knew that trick!"
+    new "Да ладно! А я и не знал про такую хитрость!"
 
     old "Really! Hee hee, ahaha!"
     new "Правда! Хи-хи, ахаха!"

@@ -8,10 +8,10 @@ label hallway_ch2_4:
     $ fade_fx("hallway_evening", new_music="t5", sprites=("d 1", "s 2"))
 
     voice "ch2.5_s_001"
-    s "Because of the commotion earlier, the whole academy feels restless."
+    s "The whole Academy seems on edge after all that commotion."
 
     voice "ch2.5_d_001"
-    d "Well, can't be helped. With a ruckus that flashy, you'd hear it even if you didn't see it."
+    d "Can you blame 'em? With a racket like that, even the folks who didn't see it must've heard it."
 
     $ show_sprites(("l 1 angry", "s 2"), anim_out="slide_right")
     voice "ch2.5_l_001"
@@ -23,21 +23,21 @@ label hallway_ch2_4:
     s "Yeah?"
 
     voice "ch2.5_l_002"
-    l "I wondered where you were wandering off to, and here you are."
+    l "So this is where you've been! I was wondering where you'd wandered off to."
 
     voice "ch2.5_l_003"
-    l "Good grief, wandering off on your own away from your master — what are you thinking?"
+    l "Honestly, what were you thinking, leaving your master to go wandering off on your own?"
 
     $ show_sprites(("l 1 angry", "s 4"))
     voice "ch2.5_s_003"
-    s "Because I don't know when that bomb user might come back."
+    s "Well, that bomber could be back any minute."
 
     voice "ch2.5_s_004"
-    s "That's why I thought someone ought to keep a lookout."
+    s "I figured someone ought to make the rounds, just in case."
 
     $ show_sprites(("l 3 sad", "s 4"))
     voice "ch2.5_l_004"
-    l "I understand that, but… at least talk to me before you go. I'd worry if I didn't know where you were, you know?"
+    l "I know, but… you could at least have talked to me first. Of course I worry when you disappear like that!"
  
     $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch2.5_s_005"
@@ -45,44 +45,44 @@ label hallway_ch2_4:
 
     $ show_sprites(("l 3", "s 4 sad"))
     voice "ch2.5_l_005"
-    l "If it were really the case, I'd blast those suspicious types away with my magic and catch them."
+    l "If I had my way, I'd just blast those creeps with a spell and round them up."
 
     $ show_sprites(("l 3", "d 1 sad", "s 4 sad"))
     voice "ch2.5_d_002"
-    d "No, no, if you blast them away with magic, their lives would be in danger."
+    d "Whoa, hold on. Hit them with one of your spells and they might not live to tell the tale."
 
     $ show_sprites(("l 3", "s 2"))
     voice "ch2.5_s_006"
-    s "First of all, your magic isn't something others can know about, right? You're not supposed to use it so casually."
+    s "Besides, aren't you supposed to keep your magic a secret? You can't just go around casting spells whenever you like."
 
     $ show_sprites(("l 1", "s 2"))
     voice "ch2.5_l_006"
-    l "I know that without you telling me, Saito. That the 'Void' is something I must never tell anyone."
+    l "You don't have to tell me, Saito. I know I can't tell anyone about the Void."
 
     $ show_sprites(("l 1 sad", "s 2"))
     voice "ch2.5_l_007"
-    l "But everyone thinks I can't use magic well. To everyone, I'm 'Louise the Zero.'"
+    l "But everyone thinks I'm hopeless at magic. To them, I'm still Louise the Zero."
 
     $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch2.5_s_007"
-    s "Louise…"
+    s "Louise…{#dupmerge_0006}"
 
     menu:
-        "I know.{#ch2.5_m1256a}":
+        "But I know.{#ch2.5_m1256a}":
             # ==== SCENE 1257 ====
             $ show_sprites(("l 1 sad", "s 2"))
             voice "ch2.5_s_008"
-            s "I know."
+            s "Well, I know the truth."
 
             $ show_sprites(("l 3 shy", "s 2"))
             voice "ch2.5_l_008"
-            l "Wh-what, all of a sudden?"
+            l "Wh-where did that come from?"
 
             $ update_sympathy(10, char_key="louise")
             $ tndl(30)
 
             voice "ch2.5_s_009"
-            s "Even if no one else in this world knows, I know. So don't make that face."
+            s "Even if no one else in the whole world knows, I do, don't I? So don't look so down."
 
             $ show_sprites(("l 1 shy", "s 2"))
             voice "ch2.5_l_009"
@@ -90,11 +90,11 @@ label hallway_ch2_4:
 
             $ show_sprites(("l 1 shy", "s 4"))
             voice "ch2.5_s_010"
-            s "I said, don't make that teary-eyed face. It's not like you, Louise."
+            s "Hey, don't look like you're about to cry. That's not like you, Louise."
 
             $ show_sprites(("l 1 angry", "s 4"))
             voice "ch2.5_l_010"
-            l "Wh-who's making a teary-eyed face! I'm not!"
+            l "Wh-who says I'm about to cry?! I'm not!"
             $ show_sprites(("l 1", "s 4"))
 
         "Don't worry about that.{#ch2.5_m1256b}":
@@ -105,63 +105,63 @@ label hallway_ch2_4:
 
             $ show_sprites(("l 3 angry", "s 2 sad"))
             voice "ch2.5_l_011"
-            l "…You say that awfully casually."
+            l "…Easy for you to say."
 
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
 
             $ show_sprites(("l 3 angry", "s 4 sad"))
             voice "ch2.5_s_012"
-            s "It's not casual. Well, I can't understand a noble's pride and all that."
+            s "Hey, I'm taking this seriously. Sure, I don't know much about saving face and all that noble stuff…"
 
             $ show_sprites(("l 3 angry", "s 4"))
             voice "ch2.5_s_013"
-            s "You yourself know that you're not 'Louise the Zero.' No matter what the others say, that's certain."
+            s "But you know you're no Louise the Zero. Whatever anyone else says, they can't change that, can they?"
 
             $ show_sprites(("l 1", "s 4"))
             voice "ch2.5_l_012"
-            l "Yeah… that's right. That's true."
+            l "Yeah… You're right about that."
 
-        "Someday you'll be able to tell.{#ch2.5_m1256c}":
+        "One day you'll be able to tell everyone.{#ch2.5_m1256c}":
             # ==== SCENE 1259 ====
             $ show_sprites(("l 1 sad", "s 2"))
             voice "ch2.5_s_014"
-            s "Someday, the day will come when you can tell."
+            s "One day you'll be able to tell everyone."
 
             $ show_sprites(("l 1", "s 2"))
             voice "ch2.5_l_013"
             l "Eh…?"
 
             voice "ch2.5_s_015"
-            s "Right now, you're the only 'Void' user in this country, so…"
+            s "Right now you're the only Void wielder in the whole country…"
 
             voice "ch2.5_s_016"
-            s "If that were known, you might be taken advantage of for ill, so you have to keep it secret, right?"
+            s "And if word got out, someone might use you for their own ends. That's why you have to keep it a secret, right?"
 
             $ show_sprites(("l 1 sad", "s 2"))
             voice "ch2.5_l_014"
             l "Y-yes. Her Highness said that, but…"
 
             voice "ch2.5_s_017"
-            s "So in other words, once the people who'd think to take advantage of you are gone, you can openly declare it, right?"
+            s "So once there's no one left who'd try to use you, you can tell the whole world who you are, right?"
 
             voice "ch2.5_l_015"
             l "Y-yes. In theory that's how it works."
 
             $ show_sprites(("l 1 sad", "s 4"))
             voice "ch2.5_s_018"
-            s "Then what you should do is hone your magic and grow strong. If you can serve Her Highness, everything's OK."
+            s "Then why not work on your magic and get stronger? If you can help the princess that way, you're all set."
 
             $ show_sprites(("l 1", "s 4"))
             voice "ch2.5_l_016"
-            l "…Hearing you talk, the world seems awfully simple."
+            l "…You make everything sound so simple."
 
             $ show_sprites(("l 1", "s 4 sad"))
             voice "ch2.5_s_019"
-            s "What, that's a bad thing?"
+            s "What's that mean, exactly?"
 
             voice "ch2.5_l_017"
-            l "If things went that easily, no one would have to struggle."
+            l "I mean, if it were that easy, we'd have nothing to worry about."
 
 
     # ==== SCENE 1260 ====
@@ -173,10 +173,10 @@ label hallway_ch2_4:
     s "Yeah, got it."
 
     voice "ch2.5_l_019"
-    l "Well then, I'll head back to my room. You do your best on your patrol."
+    l "Well, I'm going back to my room. You keep a good lookout."
 
     voice "ch2.5_s_021"
-    s "Understood. I'll patrol thoroughly."
+    s "Will do. I'll make sure I don't miss a thing."
 
     $ ch2_4_visited.add("hallway")
     return
@@ -187,7 +187,7 @@ label kitchen_ch2_4:
 
     $ ps2_ambience(audio.sfx_0044)
     voice "ch2.5_s_022"
-    s "Looks like there's nothing particularly wrong here…"
+    s "Everything seems quiet here…"
 
     $ show_sprites(("si 1", "s 2"))
     voice "ch2.5_si_001"
@@ -207,25 +207,25 @@ label kitchen_ch2_4:
 
     $ show_sprites(("si 1 sad", "s 4 sad"))
     voice "ch2.5_si_003"
-    si "Earlier, there was a loud explosion outside, wasn't there?"
+    si "You heard that awful bang outside a little while ago, didn't you?"
 
     voice "ch2.5_si_004"
-    si "Then the academy teachers said, 'Commoners are not to go outside'…"
+    si "Then the teachers told all the commoners to stay indoors…"
 
     voice "ch2.5_si_005"
     si "So I had no idea what happened outside."
 
     $ show_sprites(("si 4 sad", "s 4 sad"))
     voice "ch2.5_si_006"
-    si "I was so worried, thinking what if something happened to you, Saito-san…"
+    si "I kept thinking, what if something happened to you, Saito-san? I was so worried…"
 
     $ show_sprites(("si 4 sad", "s 4 happy"))
     voice "ch2.5_s_025"
-    s "I'm fine, as you can see. Right now I'm patrolling to check if there's any danger."
+    s "As you can see, I'm fine. I'm just making the rounds to make sure it's safe."
 
     $ show_sprites(("si 1 shy", "s 4 happy"))
     voice "ch2.5_si_007"
-    si "Is that so. Saito-san, you really are dependable."
+    si "Oh, I see. We really can count on you, Saito-san."
 
     voice "ch2.5_s_026"
     s "I-is that so? Ahaha…"
@@ -238,12 +238,12 @@ label kitchen_ch2_4:
     s "Ah, that's…"
 
     menu:
-        "A suspicious person infiltrated.{#ch2.5_m1261a}":
+        "Someone broke in.{#ch2.5_m1261a}":
             # ==== SCENE 1262 ====
             $ ps2_ambience(audio.sfx_0044)
             $ show_sprites(("si 1", "s 2 angry"))
             voice "ch2.5_s_028"
-            s "A suspicious person infiltrated."
+            s "Someone suspicious got into the Academy."
 
             $ show_sprites(("si 1 sad", "s 2 angry"))
             voice "ch2.5_si_009"
@@ -251,62 +251,62 @@ label kitchen_ch2_4:
 
             $ show_sprites(("si 1 sad", "s 2"))
             voice "ch2.5_s_029"
-            s "Yeah. The guy who tried to take Haruna yesterday, and his accomplice who uses bombs."
+            s "Yeah. The guy who tried to take Haruna away yesterday, and that bomber who's working with him."
 
             $ show_sprites(("si 4 angry", "s 2"))
             voice "ch2.5_si_010"
-            si "Those people infiltrated the academy grounds!?"
+            si "They got onto the Academy grounds?!"
 
             voice "ch2.5_s_030"
-            s "Ah, yeah. Me and Louise and the others beat them, but they got away."
+            s "Yeah. Louise and the rest of us fought them off, but they got away."
 
             voice "ch2.5_s_031"
-            s "So I'm patrolling to see if they've come back again."
+            s "That's why I'm out here checking they haven't come back."
 
             $ show_sprites(("si 1 shy", "s 2"))
             voice "ch2.5_si_011"
-            si "Is that so. As expected of you, Saito-san."
+            si "Oh, I see. I knew we could count on you, Saito-san."
 
             voice "ch2.5_s_032"
-            s "No, it's nothing that big. I can only do this much."
+            s "Aw, it's no big deal. It's about all I can do."
 
             $ show_sprites(("si 4 shy", "s 2"))
             voice "ch2.5_si_012"
-            si "No, that IS a big deal. And yet you don't boast about it… You're so humble, Saito-san."
+            si "But it is a big deal! And you don't even boast about it… You're so modest, Saito-san."
 
             $ show_sprites(("si 4 shy", "s 4 happy"))
             voice "ch2.5_s_033"
             s "Ah, no, hahaha…"
 
-            th "If I get praised so openly, I'll get embarrassed."
+            th "All this praise is making me blush."
 
-        "That Louise did it again.{#ch2.5_m1261b}":
+        "Louise is at it again.{#ch2.5_m1261b}":
             # ==== SCENE 1263 ====
             $ ps2_ambience(audio.sfx_0044)
             $ show_sprites(("si 1", "s 4 happy"))
             voice "ch2.5_s_034"
-            s "That Louise did it again."
+            s "Louise is at it again."
 
             voice "ch2.5_si_013"
             si "Oh my, Miss Vallière?"
             $ tndl(-30)
 
             voice "ch2.5_s_035"
-            s "That's right, she once again let her magic run wild. She blew a huge hole in the courtyard."
+            s "Yeah, her magic got out of hand again. You should see the crater she left in the courtyard!"
 
             $ show_sprites(("si 4 happy", "s 4 happy"))
             voice "ch2.5_si_014"
             si "Oh my."
 
             voice "ch2.5_s_036"
-            s "So right now, they're in the middle of restoring the courtyard outside."
+            s "They're out there fixing up the courtyard now."
 
             voice "ch2.5_s_037"
-            s "I think they're telling people not to go outside because it's dangerous underfoot there."
+            s "I guess they don't want anyone going outside and falling in."
 
             $ show_sprites(("si 1 happy", "s 4 happy"))
             voice "ch2.5_si_015"
-            si "That's a lie, isn't it?"
+            si "You just made that up, didn't you?"
 
             $ show_sprites(("si 1 happy", "s 4 sad"))
             voice "ch2.5_s_038"
@@ -325,12 +325,12 @@ label kitchen_ch2_4:
 
             $ show_sprites(("si 4 happy", "s 4"))
             voice "ch2.5_si_018"
-            si "Ufufu… Saito-san, you're so kind."
+            si "Hee hee… You're very kind, Saito-san."
 
             $ update_sympathy(10, char_key="siesta")
 
             voice "ch2.5_s_040"
-            s "Ah, no. It's nothing big."
+            s "Oh, come on. It was nothing."
 
         "I don't know either.{#ch2.5_m1261c}":
             # ==== SCENE 1264 ====
@@ -347,45 +347,45 @@ label kitchen_ch2_4:
             $ tndl(30)
 
             voice "ch2.5_s_042"
-            s "I know a huge explosion happened outside, but unfortunately I didn't see what actually happened…"
+            s "I know there was a huge blast outside, but I didn't actually see what happened…"
 
             voice "ch2.5_si_020"
-            si "Is that so. I wonder what on earth happened."
+            si "I see… I wonder what happened."
 
             voice "ch2.5_s_043"
-            s "I don't know, but if it wasn't an accident and someone suspicious snuck in, it'd be a problem."
+            s "Beats me. But what if it wasn't an accident? If someone snuck in, we could be in trouble."
 
             voice "ch2.5_s_044"
-            s "So I'm patrolling like this."
+            s "That's why I'm making the rounds."
 
             voice "ch2.5_si_021"
             si "Really? It must be hard for you too, Saito-san."
 
             $ show_sprites(("si 1 sad", "s 4 sad"))
             voice "ch2.5_s_045"
-            s "No, it's the least I can do."
+            s "Nah, it's about all I can do."
 
             $ show_sprites(("si 1", "s 4 sad"))
             voice "ch2.5_si_022"
-            si "It's fine. People are here to do what they can. That's what I think."
+            si "That's all right. I think we're all here to do what we can."
 
             $ show_sprites(("si 1", "s 4"))
             voice "ch2.5_s_046"
-            s "Yeah, you're right. As expected of Siesta. You say good things."
+            s "Yeah, you're right. Trust you to put it so well, Siesta."
 
             $ show_sprites(("si 4 shy", "s 4"))
             voice "ch2.5_si_023"
-            si "Oh, stop it. It's nothing that big."
+            si "Oh, don't flatter me. I didn't say anything special."
 
     # ==== SCENE 1265 ====
     $ ps2_ambience(audio.sfx_0044)
     $ show_sprites(("si 4 shy", "s 2"))
     voice "ch2.5_s_047"
-    s "Well then, if you see anyone unfamiliar or acting suspiciously, could you let me or the academy teachers know?"
+    s "If you spot a stranger or see anyone acting suspiciously, could you let me or one of the teachers know?"
 
     $ show_sprites(("si 1", "s 2"))
     voice "ch2.5_si_024"
-    si "Yes, understood. You take care too, Saito-san."
+    si "Of course. Take care of yourself too, Saito-san."
 
     voice "ch2.5_s_048"
     s "Thank you."

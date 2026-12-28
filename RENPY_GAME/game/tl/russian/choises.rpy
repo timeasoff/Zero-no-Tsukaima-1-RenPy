@@ -1689,20 +1689,20 @@ translate russian strings:
     old "Do you want to be laid up in bed too?{#ch2.4_m110c}"
     new "Тебе тоже хочется слечь?{#ch2.4_m110c}"
 
-    old "I know.{#ch2.5_m1256a}"
-    new "Я знаю.{#ch2.5_m1256a}"
+    old "But I know.{#ch2.5_m1256a}"
+    new "А я-то знаю.{#ch2.5_m1256a}"
 
     old "Don't worry about that.{#ch2.5_m1256b}"
     new "Не беспокойся об этом.{#ch2.5_m1256b}"
 
-    old "Someday you'll be able to tell.{#ch2.5_m1256c}"
-    new "Когда-нибудь ты сможешь рассказать.{#ch2.5_m1256c}"
+    old "One day you'll be able to tell everyone.{#ch2.5_m1256c}"
+    new "Когда-нибудь ты сможешь всем рассказать.{#ch2.5_m1256c}"
 
-    old "A suspicious person infiltrated.{#ch2.5_m1261a}"
-    new "Подозрительный человек проник внутрь.{#ch2.5_m1261a}"
+    old "Someone broke in.{#ch2.5_m1261a}"
+    new "К нам кто-то пробрался.{#ch2.5_m1261a}"
 
-    old "That Louise did it again.{#ch2.5_m1261b}"
-    new "Эта Луиза снова натворила.{#ch2.5_m1261b}"
+    old "Louise is at it again.{#ch2.5_m1261b}"
+    new "Луиза опять дел натворила.{#ch2.5_m1261b}"
 
     old "I don't know either.{#ch2.5_m1261c}"
     new "Я тоже не знаю.{#ch2.5_m1261c}"
@@ -1720,16 +1720,16 @@ translate russian strings:
 
 
     old "I'd worry about anyone.{#ch2.5_m1266a}"
-    new "Побеспокоился бы о любом."
+    new "Я бы за любого волновался."
 
     old "I'm worried because it's you, Kirche.{#ch2.5_m1266b}"
-    new "Я волнуюсь, потому что это ты, Кирхе."
+    new "Вот за тебя-то я и волнуюсь, Кирхе."
 
     old "It's not like I'm worried about you.{#ch2.5_m1266c}"
-    new "Это не то чтобы я волновался за тебя."
+    new "Да я за тебя и не волнуюсь."
 
-    old "I was worried about Tabitha.{#ch2.5_m1271a}"
-    new "Я волновался за Табиту."
+    old "I was worried about you.{#ch2.5_m1271a}"
+    new "Я за тебя волновался."
 
     old "I was worried about everyone in the classroom.{#ch2.5_m1271b}"
     new "Я волновался за всех, кто был в классе."
@@ -1738,7 +1738,7 @@ translate russian strings:
     new "Особой причины нет."
 
     old "At least I'm glad you're safe, Haruna.{#ch2.5_m1276a}"
-    new "Главное — рад, что ты в порядке, Харуна."
+    new "Главное, что ты цела, Харуна."
 
     old "Make sure nobody else finds you.{#ch2.5_m1276b}"
     new "Только не попадайся другим на глаза."
@@ -1811,20 +1811,20 @@ translate russian strings:
     old "Nah, I'll pass.{#ch2.7_m1039a}"
     new "Не, я лучше воздержусь.{#ch2.7_m1039a}"
 
-    old "Sounds like fun - let's do it.{#ch2.7_m1039b}"
-    new "Звучит занятно — давай.{#ch2.7_m1039b}"
+    old "Sounds like fun. Let's do it.{#ch2.7_m1039b}"
+    new "Давай, будет весело!{#ch2.7_m1039b}"
 
     old "I'll be in charge of tasting.{#ch2.7_m1039c}"
     new "Я отвечаю за дегустацию.{#ch2.7_m1039c}"
 
-    old "Such days happen.{#ch2.7_m1044a}"
-    new "Бывает и так.{#ch2.7_m1044a}"
+    old "It's just one of those days.{#ch2.7_m1044a}"
+    new "Бывает и такое.{#ch2.7_m1044a}"
 
-    old "I'll buy you something.{#ch2.7_m1044b}"
+    old "Let me treat you to something.{#ch2.7_m1044b}"
     new "Я тебя угощу.{#ch2.7_m1044b}"
 
-    old "Let's see more than just the bookstore.{#ch2.7_m1044c}"
-    new "Давай осмотрим и другие места, а не только книжный.{#ch2.7_m1044c}"
+    old "Let's look around the other shops, too.{#ch2.7_m1044c}"
+    new "Давай и в другие лавки заглянем.{#ch2.7_m1044c}"
 
     old "Fishing!{#ch2.8_m1049a}"
     new "Рыбалка!{#ch2.8_m1049a}"
@@ -1832,8 +1832,8 @@ translate russian strings:
     old "Let's swim!{#ch2.8_m1049b}"
     new "Пошли купаться!{#ch2.8_m1049b}"
 
-    old "An adventure in the shade!{#ch2.8_m1049c}"
-    new "Приключение в тени!{#ch2.8_m1049c}"
+    old "A little romance under the trees!{#ch2.8_m1049c}"
+    new "Романтика в тени деревьев!{#ch2.8_m1049c}"
 
     old "A diary, of course.{#ch2.8_m1054a}"
     new "Дневник, разумеется.{#ch2.8_m1054a}"
@@ -1842,7 +1842,7 @@ translate russian strings:
     new "Ученический справочник.{#ch2.8_m1054b}"
 
     old "A letter from someone.{#ch2.8_m1054c}"
-    new "Письмо от кого-нибудь.{#ch2.8_m1054c}"
+    new "Письмо от кого-то.{#ch2.8_m1054c}"
 
     old "I didn't think it was a bother.{#ch3_m137a}"
     new "Я и не думал, что это проблема.{#ch3_m137a}"

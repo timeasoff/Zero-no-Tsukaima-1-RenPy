@@ -20,7 +20,7 @@ label l_room_ch2_5:
     ha "You're back?"
 
     voice "ch2.5_s_114"
-    s "Ah, no. Has Louise come back?"
+    s "Well, not exactly. Has Louise been back?"
 
     $ dissolve_fx("ha_sick_3", type="cg")
 
@@ -30,10 +30,10 @@ label l_room_ch2_5:
     voice "ch2.5_s_115"
     s "I see…{#ch2.5_s9570}"
 
-    th "How far did that girl go anyway?"
+    th "Where on earth did she go?"
 
     voice "ch2.5_ha_022"
-    ha "……。"
+    ha "…{#dots}"
 
     voice "ch2.5_s_116"
     s "Hey, Haruna…{#ellip_004_a}"

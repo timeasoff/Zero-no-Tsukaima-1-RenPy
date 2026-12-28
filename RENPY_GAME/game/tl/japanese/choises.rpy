@@ -1689,19 +1689,19 @@ translate japanese strings:
     old "Do you want to be laid up in bed too?{#ch2.4_m110c}"
     new "おまえも寝込んでいたいのか"
 
-    old "I know.{#ch2.5_m1256a}"
+    old "But I know.{#ch2.5_m1256a}"
     new "俺が知ってるから"
 
     old "Don't worry about that.{#ch2.5_m1256b}"
     new "そんなこと気にすんな"
 
-    old "Someday you'll be able to tell.{#ch2.5_m1256c}"
+    old "One day you'll be able to tell everyone.{#ch2.5_m1256c}"
     new "いつか、言える日が来るさ"
 
-    old "A suspicious person infiltrated.{#ch2.5_m1261a}"
+    old "Someone broke in.{#ch2.5_m1261a}"
     new "怪しい奴が侵入したんだ"
 
-    old "That Louise did it again.{#ch2.5_m1261b}"
+    old "Louise is at it again.{#ch2.5_m1261b}"
     new "ルイズの奴がまたやらかしたんだ"
 
     old "I don't know either.{#ch2.5_m1261c}"
@@ -1728,7 +1728,7 @@ translate japanese strings:
     old "It's not like I'm worried about you.{#ch2.5_m1266c}"
     new "別にキュルケの心配はしてない"
 
-    old "I was worried about Tabitha.{#ch2.5_m1271a}"
+    old "I was worried about you.{#ch2.5_m1271a}"
     new "タバサのことが心配"
 
     old "I was worried about everyone in the classroom.{#ch2.5_m1271b}"
@@ -1811,19 +1811,19 @@ translate japanese strings:
     old "Nah, I'll pass.{#ch2.7_m1039a}"
     new "いや、遠慮しておくよ"
 
-    old "Sounds like fun - let's do it.{#ch2.7_m1039b}"
+    old "Sounds like fun. Let's do it.{#ch2.7_m1039b}"
     new "面白そうだな、やろうか"
 
     old "I'll be in charge of tasting.{#ch2.7_m1039c}"
     new "俺は味見専門ということで"
 
-    old "Such days happen.{#ch2.7_m1044a}"
+    old "It's just one of those days.{#ch2.7_m1044a}"
     new "こんな日もあるって"
 
-    old "I'll buy you something.{#ch2.7_m1044b}"
+    old "Let me treat you to something.{#ch2.7_m1044b}"
     new "なんかおごってやるよ"
 
-    old "Let's see more than just the bookstore.{#ch2.7_m1044c}"
+    old "Let's look around the other shops, too.{#ch2.7_m1044c}"
     new "本屋以外も見て回ろう"
 
     old "Fishing!{#ch2.8_m1049a}"
@@ -1832,7 +1832,7 @@ translate japanese strings:
     old "Let's swim!{#ch2.8_m1049b}"
     new "泳ぐか！"
 
-    old "An adventure in the shade!{#ch2.8_m1049c}"
+    old "A little romance under the trees!{#ch2.8_m1049c}"
     new "木陰でアバンチュール！"
 
     old "A diary, of course.{#ch2.8_m1054a}"

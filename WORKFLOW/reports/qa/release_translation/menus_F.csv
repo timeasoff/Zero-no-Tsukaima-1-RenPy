@@ -1,0 +1,28 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,59,03,3277,1040,いや、遠慮しておくよ,"Nah, I'll pass.{#ch2.7_m1039a}","Не, я лучше воздержусь.{#ch2.7_m1039a}",いや、遠慮しておくよ,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,61,03,3278,1041,面白そうだな、やろうか,Sounds like fun. Let's do it.{#ch2.7_m1039b},"Давай, будет весело!{#ch2.7_m1039b}",面白そうだな、やろうか,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,63,03,3279,1042,俺は味見専門ということで,I'll be in charge of tasting.{#ch2.7_m1039c},Я отвечаю за дегустацию.{#ch2.7_m1039c},俺は味見専門ということで,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,306,03,3517,1045,こんな日もあるって,It's just one of those days.{#ch2.7_m1044a},Бывает и такое.{#ch2.7_m1044a},こんな日もあるって,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,308,03,3518,1046,なんかおごってやるよ,Let me treat you to something.{#ch2.7_m1044b},Я тебя угощу.{#ch2.7_m1044b},なんかおごってやるよ,FIXED,PASS
+RENPY_GAME\game\chapters\2\script-ch2_7.rpy,310,03,3519,1047,本屋以外も見て回ろう,"Let's look around the other shops, too.{#ch2.7_m1044c}",Давай и в другие лавки заглянем.{#ch2.7_m1044c},本屋以外も見て回ろう,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,115,03,3716,1050,釣りか！,Fishing!{#ch2.8_m1049a},Рыбалка!{#ch2.8_m1049a},釣りか！,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,117,03,3717,1051,泳ぐか！,Let's swim!{#ch2.8_m1049b},Пошли купаться!{#ch2.8_m1049b},泳ぐか！,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,119,03,3718,1052,木陰でアバンチュール！,A little romance under the trees!{#ch2.8_m1049c},Романтика в тени деревьев!{#ch2.8_m1049c},木陰でアバンチュール！,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,268,03,3876,1055,ずばり、日記,"A diary, of course.{#ch2.8_m1054a}","Дневник, разумеется.{#ch2.8_m1054a}",ずばり、日記,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,270,03,3877,1056,ずばり、生徒手帳,A student handbook.{#ch2.8_m1054b},Ученический справочник.{#ch2.8_m1054b},ずばり、生徒手帳,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_8.rpy,272,03,3878,1057,ずばり、誰かからの手紙,A letter from someone.{#ch2.8_m1054c},Письмо от кого-то.{#ch2.8_m1054c},ずばり、誰かからの手紙,PASS,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,71,03,4034,1257,俺が知ってるから,But I know.{#ch2.5_m1256a},А я-то знаю.{#ch2.5_m1256a},俺が知ってるから,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,100,03,4035,1258,そんなこと気にすんな,Don't worry about that.{#ch2.5_m1256b},Не беспокойся об этом.{#ch2.5_m1256b},そんなこと気にすんな,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,125,03,4036,1259,いつか、言える日が来るさ,One day you'll be able to tell everyone.{#ch2.5_m1256c},Когда-нибудь ты сможешь всем рассказать.{#ch2.5_m1256c},いつか、言える日が来るさ,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,241,03,4161,1262,怪しい奴が侵入したんだ,Someone broke in.{#ch2.5_m1261a},К нам кто-то пробрался.{#ch2.5_m1261a},怪しい奴が侵入したんだ,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,283,03,4162,1263,ルイズの奴がまたやらかしたんだ,Louise is at it again.{#ch2.5_m1261b},Луиза опять дел натворила.{#ch2.5_m1261b},ルイズの奴がまたやらかしたんだ,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,335,03,4163,1264,俺にも分からない,I don't know either.{#ch2.5_m1261c},Я тоже не знаю.{#ch2.5_m1261c},俺にも分からない,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,59,03,4311,1267,誰がいたって心配するさ,I'd worry about anyone.{#ch2.5_m1266a},Я бы за любого волновался.,誰がいたって心配するさ,PASS,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,84,03,4312,1268,キュルケだから心配なんだ,"I'm worried because it's you, Kirche.{#ch2.5_m1266b}","Вот за тебя-то я и волнуюсь, Кирхе.",キュルケだから心配なんだ,PASS,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,112,03,4313,1269,別にキュルケの心配はしてない,It's not like I'm worried about you.{#ch2.5_m1266c},Да я за тебя и не волнуюсь.,別にキュルケの心配はしてない,PASS,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,211,03,4430,1272,タバサのことが心配,I was worried about you.{#ch2.5_m1271a},Я за тебя волновался.,タバサのことが心配,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,256,03,4431,1273,教室にいたみんなが心配,I was worried about everyone in the classroom.{#ch2.5_m1271b},"Я волновался за всех, кто был в классе.",教室にいたみんなが心配,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,276,03,4432,1274,特に意味はない,No particular reason.{#ch2.5_m1271c},Особой причины нет.,特に意味はない,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,402,03,4564,1277,とりあえず春奈が無事で良かった,"At least I'm glad you're safe, Haruna.{#ch2.5_m1276a}","Главное, что ты цела, Харуна.",とりあえず春奈が無事で良かった,PASS,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,428,03,4565,1278,ほかの人に見つからないようにな,Make sure nobody else finds you.{#ch2.5_m1276b},Только не попадайся другим на глаза.,ほかの人に見つからないようにな,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,445,03,4566,1279,おとなしくしててくれよ,"Just stay put, okay?{#ch2.5_m1276c}","Просто сиди тихо, ладно?",おとなしくしててくれよ,PASS,PASS

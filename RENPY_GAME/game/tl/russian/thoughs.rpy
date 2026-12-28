@@ -588,29 +588,29 @@ translate russian strings:
     old "…Everyone's being so polite. Why does it feel so tense in here?"
     new "…Вроде бы так мило беседуют, а у меня аж мурашки по коже."
 
-    old "If I get praised so openly, I'll get embarrassed."
-    new "Если меня так открыто хвалят, я смущусь."
+    old "All this praise is making me blush."
+    new "Она меня так нахваливает, что я уже краснею."
 
-    old "She's reading a book completely normally. Like that commotion earlier never even happened."
-    new "Она просто читает книгу, как ни в чём не бывало. Будто той суматохи вообще не было."
+    old "She's got her nose in a book as usual, as if all that commotion had never happened."
+    new "Сидит себе читает, будто и не было всей этой суматохи."
 
-    old "Being ignored this skillfully is honestly kind of refreshing…"
-    new "Когда тебя так мастерски игнорируют, это даже освежает…"
+    old "Wow. She brushed me off so neatly, it's almost refreshing…"
+    new "Ну и ну… Так ловко от меня отмахнулась, что даже приятно."
 
-    old "Um… I'm not imagining things, right?"
-    new "Эм… это, кажется, не моё воображение, да?"
+    old "Wait… I didn't just imagine that, did I?"
+    new "Так… Мне ведь не послышалось?"
 
-    old "Um, um… I have no idea how I'm supposed to react!"
-    new "Эм, эм… я понятия не имею, как на это реагировать!"
+    old "Uh… um… What am I supposed to say to that?!"
+    new "Э-э… Ну… И что мне теперь говорить?!"
 
-    old "Doesn't seem like she hates me, but…"
-    new "Кажется, она меня не ненавидит, но…"
+    old "I don't think she dislikes me, but…"
+    new "Вроде я ей не так уж противен, но…"
 
-    old "Ugh, I can't keep the silence going."
-    new "Уф, такую паузу я не выдерживаю."
+    old "Ugh, I'm running out of things to say."
+    new "Ух, и о чём теперь говорить?"
 
-    old "Don't know why, but maybe she's in a bad mood. Or maybe I'm interrupting her reading."
-    new "Не знаю почему, но, может, она не в духе. Или я мешаю её чтению."
+    old "Is she in a bad mood or something? Or am I just keeping her from her book?"
+    new "Может, она не в духе? Или я просто мешаю ей читать?"
 
     old "I'm worried about Louise. She must've gotten the wrong idea about something, sulked, then blown up."
     new "Переживаю за Луизу. Она точно что-то не так поняла, надулась и взорвалась."
@@ -636,8 +636,8 @@ translate russian strings:
     old "Or maybe it's Louise. She can be so stubborn about the strangest things… Maybe she wants to come back but can't bring herself to."
     new "А может, дело в Луизе? Она ведь порой из-за такой ерунды упрётся… Небось и сама уже хочет вернуться, да гордость не позволяет."
 
-    old "How far did that girl go anyway?"
-    new "А куда это ушла?"
+    old "Where on earth did she go?"
+    new "И куда же она запропастилась?"
 
     old "What's wrong? She's in a really foul mood."
     new "Что ж такое? Прямо не в духе."
@@ -697,19 +697,19 @@ translate russian strings:
     new "Ну, чем займёмся?.. Может, позвать кого-нибудь прогуляться?"
 
     old "Whew… Louise has it rough too, in her own way. I really do admire that grit of hers."
-    new "Фух… И у Луизы трудности. За такое упрямство — уважаю, честно."
+    new "Эх, и Луизе ведь тоже несладко… Вот за упорство я её уважаю, честное слово."
 
-    old "She's turned it into a whole life creed… come on."
-    new "Уже образ жизни в кредо превратила, слушай."
+    old "Wow. Now it's a whole way of life."
+    new "Ничего себе, уже и до семейных традиций дошло…"
 
-    old "Dammit - did Siesta just set me up?"
-    new "Блин — Сиеста меня только что подставила?"
+    old "Wait a minute… Did Siesta just play me?"
+    new "Стоп… Сиеста меня что, вокруг пальца обвела?"
 
-    old "Even unbaked, it already smells pretty good."
-    new "Ещё не печётся, а уже неплохо пахнет."
+    old "Smells pretty good already, and we haven't even baked them yet."
+    new "Ещё и в печь не ставили, а уже вкусно пахнет."
 
-    old "Mm-mm-mm. How quick and deft she is."
-    new "Мм-мм-мм. Как она проворно и ловко всё делает."
+    old "Wow… She makes it look so easy!"
+    new "Вот это да… Как же у неё всё легко и ловко получается!"
 
     old "…{#ch2.7_th1044a}"
     new "…"
@@ -720,8 +720,8 @@ translate russian strings:
     old "…{#ch2.7_th1044c}"
     new "…"
 
-    old "Wow, Tabitha is so disappointed it's obvious just to look at. She must have been looking forward to it a lot."
-    new "Ваа, Табита расстроена так, что видно невооружённым глазом. Значит, очень ждала."
+    old "Wow, even I can tell how disappointed Tabitha is. She must've really been looking forward to this…"
+    new "Надо же, у Табиты прямо на лице написано, как она расстроилась. До чего же она, видно, ждала этой поездки…"
 
     old "…{#ch2.7_th1045a}"
     new "…"
@@ -738,14 +738,14 @@ translate russian strings:
     old "…{#ch2.8_th1048}"
     new "…{#ch2.8_th1048}"
 
-    old "How much of that was serious…? Or am I just being toyed with?"
-    new "Серьёзно ли она это…? Или со мной просто развлекаются?"
+    old "Wait, is she serious…? Or is she just teasing me?"
+    new "Интересно, насколько она сейчас всерьёз?.. Или просто дразнит меня?"
 
     old "…Yeah, fair enough."
     new "…Ну да, верно."
 
-    old "She laughed… I guess talking about memories of Japan is what makes Haruna happiest."
-    new "Она рассмеялась… Видно, рассказы о Японии — самое приятное для Харуны."
+    old "Oh, she laughed. Maybe Haruna's happiest when we're reminiscing about Japan."
+    new "А вот и рассмеялась. Может, Харуна больше всего любит, когда мы вместе вспоминаем Японию?"
 
     old "What is Louise even saying… She's the one who dragged me into bed by force yesterday…"
     new "О чём это Луиза говорит… Вчера-то она сама силой втянула меня в кровать…"

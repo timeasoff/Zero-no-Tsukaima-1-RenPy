@@ -367,27 +367,27 @@ label date_louise_ch2_6:
             voice "ch2.6_s_041"
             s "You don't have to force it. Why not give it time and let nature take its course?"
             voice "ch2.6_s_042"
-            s "I'm not saying trying is bad — but you're fine just the way you are without overreaching."
+            s "There's nothing wrong with trying. But you don't have to go to such lengths. You're fine just the way you are."
             $ show_sprites(("l 6 shy", "s 1"))
             voice "ch2.6_l_026"
-            l "Eh… um, um, Saito?"
+            l "Huh…? Um, Saito…?"
             $ update_sympathy(10, char_key="louise")
             $ show_sprites(("l 6 shy", "s 3"))
             voice "ch2.6_s_043"
-            s "If you strain yourself and hurt your body, that defeats the whole point, doesn't it? Just take it easy."
+            s "What good would it do you if you made yourself sick in the process? Just take it easy, okay?"
             voice "ch2.6_l_027"
-            l "Ah… yeah. I wasn't planning to force myself…"
+            l "Oh… Right. I wasn't going to overdo it…"
             voice "ch2.6_l_028"
             l "I mean, um, well… I just wanted to try it, that's all."
             voice "ch2.6_l_029"
-            l "And besides, you… I mean, men — they say they like them bigger, don't they?"
+            l "Besides, you… I mean, they say men like them bigger, don't they?"
             voice "ch2.6_s_044"
             s "Do they? I think that varies from person to person."
             voice "ch2.6_l_030"
             l "Eh? But I'm pretty sure you said you like them bigger…"
             $ show_sprites(("l 6 shy", "s 1 angry"))
             voice "ch2.6_s_045"
-            s "Huh? I said that?"
+            s "Huh? I like them bigger?"
             $ show_sprites(("l 6 angry", "s 1 angry"))
             voice "ch2.6_l_031"
             l "N-nothing! Don't ask weird questions!"
@@ -405,13 +405,13 @@ label date_louise_ch2_6:
             l "Huh?{#ch2.6_l_032}"
             $ show_sprites(("l 6 angry", "s 1 sad"))
             voice "ch2.6_s_047"
-            s "No, I'm saying — pour me some of the milk too."
+            s "I said I'd like some milk, too."
             $ show_sprites(("l 6 sad", "s 1 sad"))
             voice "ch2.6_l_033"
             l "Wh-why?"
             $ show_sprites(("l 6 sad", "s 3 happy"))
             voice "ch2.6_s_048"
-            s "Well, it just looks fresh and tasty… Is there some other reason?"
+            s "It just looks good, that's all. Fresh milk… What other reason would I have?"
             $ show_sprites(("l 6 angry", "s 3 happy"))
             voice "ch2.6_l_034"
             l "No."
@@ -419,8 +419,8 @@ label date_louise_ch2_6:
             voice "ch2.6_s_049"
             s "Why not!?"
             voice "ch2.6_l_035"
-            l "There's none to spare for you. I had to ask the ranchers for this specially, you know."
+            l "I haven't got any to spare. I had to go and ask the folks at the farm for this, you know!"
             $ show_sprites(("l 6 angry", "s 3 sad"))
             voice "ch2.6_s_050"
-            s "Tch… I guess that's how it is."
+            s "Aw, man… Oh well, can't be helped."
             jump date_louise_ch2_7

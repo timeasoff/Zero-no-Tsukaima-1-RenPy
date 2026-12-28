@@ -596,28 +596,28 @@ translate japanese strings:
     old "…Everyone's being so polite. Why does it feel so tense in here?"
     new "（……なんか、なごやかなはずなのに妙に空気が重いな）"
 
-    old "If I get praised so openly, I'll get embarrassed."
+    old "All this praise is making me blush."
     new "（あんまりべた褒めされると、照れるなあ）"
 
-    old "She's reading a book completely normally. Like that commotion earlier never even happened."
+    old "She's got her nose in a book as usual, as if all that commotion had never happened."
     new "（なんか、ごく普通に本を読んでるな。　さっきの騒ぎなんて、　まるでなかったみたいだ）"
 
-    old "Being ignored this skillfully is honestly kind of refreshing…"
+    old "Wow. She brushed me off so neatly, it's almost refreshing…"
     new "（ここまで見事にスルーされると、　いっそ清々しい気分になるなー……）"
 
-    old "Um… I'm not imagining things, right?"
+    old "Wait… I didn't just imagine that, did I?"
     new "（ええと、気のせいじゃないよな）"
 
-    old "Um, um… I have no idea how I'm supposed to react!"
+    old "Uh… um… What am I supposed to say to that?!"
     new "（ええと、ええと……。　どうリアクションしていいか分かんねえよ！）"
 
-    old "Doesn't seem like she hates me, but…"
+    old "I don't think she dislikes me, but…"
     new "（嫌われてるわけじゃなさそうだけど……）"
 
-    old "Ugh, I can't keep the silence going."
+    old "Ugh, I'm running out of things to say."
     new "（ううっ、間がもたない）"
 
-    old "Don't know why, but maybe she's in a bad mood. Or maybe I'm interrupting her reading."
+    old "Is she in a bad mood or something? Or am I just keeping her from her book?"
     new "（なんだか知らないけど、機嫌悪いのかな。　それとも、読書の邪魔ってことか）"
 
     old "I'm worried about Louise. She must've gotten the wrong idea about something, sulked, then blown up."
@@ -644,7 +644,7 @@ translate japanese strings:
     old "Or maybe it's Louise. She can be so stubborn about the strangest things… Maybe she wants to come back but can't bring herself to."
     new "（それとも、ルイズのやつ　変なところで強情だからなぁ……。　帰るに帰れなくなってるかもしれない）"
 
-    old "How far did that girl go anyway?"
+    old "Where on earth did she go?"
     new "（どこまで行ったんだ、あいつは）"
 
     old "What's wrong? She's in a really foul mood."
@@ -707,16 +707,16 @@ translate japanese strings:
     old "Whew… Louise has it rough too, in her own way. I really do admire that grit of hers."
     new "（はあ……ルイズも、いろいろ苦労して　るんだなぁ。　その根性には感心するわ、本当）"
 
-    old "She's turned it into a whole life creed… come on."
+    old "Wow. Now it's a whole way of life."
     new "（生き様にまで発展してるよ、おい）"
 
-    old "Dammit - did Siesta just set me up?"
+    old "Wait a minute… Did Siesta just play me?"
     new "（しまった、シエスタにはめられた？）"
 
-    old "Even unbaked, it already smells pretty good."
+    old "Smells pretty good already, and we haven't even baked them yet."
     new "（まだ焼いてないのに、　それなりにいい匂いがするな）"
 
-    old "Mm-mm-mm. How quick and deft she is."
+    old "Wow… She makes it look so easy!"
     new "（うーむむむ。　実に手際が良くて軽やかだ）"
 
     old "…{#ch2.7_th1044a}"
@@ -728,7 +728,7 @@ translate japanese strings:
     old "…{#ch2.7_th1044c}"
     new "……。"
 
-    old "Wow, Tabitha is so disappointed it's obvious just to look at. She must have been looking forward to it a lot."
+    old "Wow, even I can tell how disappointed Tabitha is. She must've really been looking forward to this…"
     new "（うわー、タバサが見てて分かるくらい　ガッカリしてるよ。　よっぽど楽しみにしてたんだな）"
 
     old "…{#ch2.7_th1045a}"
@@ -746,13 +746,13 @@ translate japanese strings:
     old "…{#ch2.8_th1048}"
     new "……。"
 
-    old "How much of that was serious…? Or am I just being toyed with?"
+    old "Wait, is she serious…? Or is she just teasing me?"
     new "（どこまで本気の発言なんだろう……。　いや、単に俺、遊ばれてる？）"
 
     old "…Yeah, fair enough."
     new "（……まあ、そうだよな）"
 
-    old "She laughed… I guess talking about memories of Japan is what makes Haruna happiest."
+    old "Oh, she laughed. Maybe Haruna's happiest when we're reminiscing about Japan."
     new "（あ、笑った。　やっぱり、日本の思い出を話してる時が、　春奈には一番楽しいのかな）"
 
     old "What is Louise even saying… She's the one who dragged me into bed by force yesterday…"
