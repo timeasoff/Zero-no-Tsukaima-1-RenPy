@@ -8,11 +8,11 @@ testsuite qa_choice_matrix:
         exit
 
     testcase cv_0000:
-        description "chapters/1/script-ch1_1.rpy:125 -> I think it's good!"
+        description "chapters/1/script-ch1_1.rpy:125 -> I think it's great!"
         $ qa_reset_state()
         run Jump("ch1")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "I think it's good!"
+        click "I think it's great!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0001:
@@ -24,11 +24,11 @@ testsuite qa_choice_matrix:
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0002:
-        description "chapters/1/script-ch1_1.rpy:125 -> It's terrible!"
+        description "chapters/1/script-ch1_1.rpy:125 -> Plenty!"
         $ qa_reset_state()
         run Jump("ch1")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "It's terrible!"
+        click "Plenty!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0003:
@@ -60,7 +60,7 @@ testsuite qa_choice_matrix:
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0005:
-        description "chapters/1/script-ch1_1.rpy:375 -> Alright... I'll hand her over."
+        description "chapters/1/script-ch1_1.rpy:375 -> All right, I'll hand her over."
         $ qa_reset_state()
         run Jump("ch1")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
@@ -70,7 +70,7 @@ testsuite qa_choice_matrix:
         else:
             click pos (0.5, 0.97)
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Alright... I'll hand her over."
+        click "All right, I'll hand her over."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0006:

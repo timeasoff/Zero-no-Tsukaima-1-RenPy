@@ -1404,14 +1404,14 @@ translate russian strings:
     old "Laugh it off{#ch5_9_c1162}"
     new "Отшутиться"
 
-    old "I think it's good!"
-    new "Думаю, неплохо!"
+    old "I think it's great!"
+    new "По-моему, здорово!"
 
     old "I don't care."
     new "Мне всё равно."
 
-    old "It's terrible!"
-    new "Ужасно!"
+    old "Plenty!"
+    new "А то, что я мучаюсь!"
 
     old "I don't recall."
     new "Не припоминаю."

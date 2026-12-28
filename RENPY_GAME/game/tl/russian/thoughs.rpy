@@ -243,11 +243,11 @@ translate russian strings:
     old "Man, my back aches… I'm still not used to riding a horse…"
     new "Ну и ноет же поясница… Так я и не привык ездить верхом…"
 
-    old "Louise actually looks really nice…"
-    new "Луиза-то какая нарядная…"
+    old "Louise, all dressed up, huh…"
+    new "Луиза, значит, решила принарядиться…"
 
-    old "Jeez… She's got such a cute look going for her. If only her personality had even a tiny bit of that same charm, I wouldn't have a single complaint…"
-    new "Эх… У нее такая милая внешность. Если бы ещё характер хоть чуточку был помягче да поуютнее — цены бы ей не было…"
+    old "Man… She's so cute. If only she were just a little sweeter, too, I'd have nothing to complain about."
+    new "Эх, такая милашка с виду… Была бы ещё хоть чуточку поласковее — цены бы ей не было."
 
     old "Montmorency is Louise's classmate. She specializes in water magic. Her nickname is \"Montmorency the Fragrance.\""
     new "Монморанси — одноклассница Луизы. Специализируется на магии воды. Её прозвище — «Монморанси Благоухающая»."
@@ -261,50 +261,50 @@ translate russian strings:
     old "She's kind, great at cooking… I wish my master would take a page out of her book."
     new "Она такая добрая и прекрасно готовит… Вот бы моей госпоже взять с неё пример, хоть чуточку."
 
-    old "This is Derflinger. As you can see, a talking sword. Well, he's my partner, I guess."
-    new "Это Дерфлингер. Как видишь, это говорящий меч. Ну, можно сказать, он мой напарник."
+    old "That's Derflinger. As you can see, he's a talking sword. My partner, I guess."
+    new "А это Дерфлингер. Как видите, говорящий меч. Ну, в общем, мой напарник."
 
-    old "It's good that he told me I'm the legendary familiar 'Gandálfr', but he just won't give me any details."
-    new "Конечно, хорошо, что он прояснил, что я легендарный фамильяр „Гандальв“, но вот полной картины это всё равно не рисует."
+    old "He's the one who told me I'm Gandálfr, the legendary familiar. But try getting any details out of him…"
+    new "Это он рассказал мне, что я Гандальв, легендарный фамильяр. А вот подробностей из него не вытянешь…"
 
-    old "Partner says he's simply forgotten everything, but… I wonder if he'll remember anything at all…"
-    new "Напарник говорит, что просто все забыл, но… интересно, вспомнит ли он хоть что-нибудь…"
+    old "The man himself… er, the sword himself says he just forgot. I wonder when he'll remember…"
+    new "Сам господин… тьфу, сам меч говорит, что просто забыл. И когда же он вспомнит…"
 
     old "My master, Louise… she's stubborn, fiercely proud, and quick to anger…"
     new "Моя хозяйка Луиза… она упрямая, гордая до невозможности и вспыльчивая…"
 
-    old "Well, regarding the fact that she… ahem, has no chest… since she seriously stresses over it, I'd better keep quiet…"
-    new "Ну, касательно того факта, что у неё… кхм, нет груди… поскольку она сильно загоняется из-за этого, лучше промолчу…"
+    old "As for her flat chest… Well, she's really sensitive about that, so let's skip it…"
+    new "А насчёт того, что грудь у неё плоская… Ладно, она и так из-за этого переживает. Пропустим…"
 
-    old "But sometimes she's unexpectedly gentle… and honestly, she looks pretty cute at times."
-    new "Но иногда она бывает неожиданно нежной… и честно, порой она выглядит правда мило."
+    old "But sometimes she's so sweet out of the blue, I can't help thinking how cute she is."
+    new "А иной раз вдруг станет такой ласковой… И до чего же она тогда милая!"
 
-    old "Anyway, I just can't leave her be… Must be the classic curse of a guy who's lost his heart."
-    new "В любом случае, не могу я её бросить… Должно быть, классическое проклятие влюблённого мужика."
+    old "Still, whatever I say, I can't just leave Louise on her own. I guess that's what happens when you fall for someone…"
+    new "А что ни говори, не могу я оставить Луизу одну. Видно, так уж мы, влюблённые, устроены…"
 
     old "Hm…? Someone's collapsed."
     new "Хм…? Кто-то лежит…"
 
-    old "That blazer she's wearing… now that I look closer, isn't that the uniform from the school I used to go to?"
-    new "Пиджак, который одет на ней… если присмотреться, это же форма из моей школы!"
+    old "That blazer… Now that I get a good look at it, that's my old school uniform!"
+    new "А пиджак-то на ней… Погоди, да это же форма из моей школы!"
 
-    old "Why is this girl wearing these clothes? Could it be… she's from Japan too, just like me…?"
+    old "Why is she wearing it? Could she be from Japan, too…?"
     new "Почему на ней эта одежда? Неужели она, как и я, из Японии…?"
 
-    old "No, no… this girl… It’s like I’ve met her somewhere before…"
-    new "Нет, нет… эта девушка… Такое чувство, будто где-то я уже видел её…"
+    old "Wait a minute… I feel like I've met her somewhere before…"
+    new "Погоди-ка… Мне кажется, я её где-то уже видел…"
 
     old "Where, exactly? Back at my school in Japan?"
     new "Где именно? Неужели в школе… в Японии?"
 
-    old "I remember now. No doubt about it. She’s \"Haruna Takana\", our class representative…?"
-    new "Вспомнил. Ошибки нет. Это же «Такана Харуна», наша староста класса…?"
+    old "Now I remember! There's no mistaking her. Isn't that Haruna Takanagi-san, our class rep?"
+    new "Вспомнил! Ну точно! Это же Харуна Таканаги-сан, староста нашего класса?"
 
-    old "No, wait… Get a grip, me. What the hell is Takana-san doing in this world?"
-    new "Стоп, нет… Возьми себя в руки. Какого чёрта Такана-сан оказалась в этом мире?"
+    old "No, wait… Get a grip, Saito. How on earth could Takanagi-san have ended up in this world?"
+    new "Так, спокойно, Сайто… Откуда в этом мире взяться Таканаги-сан?"
 
-    old "Like hell I'd give this important clue to getting back to Japan to these sketchy characters!"
-    new "Как будто я отдам эту важную зацепку для возвращения в Японию таким мутным типам!"
+    old "She could be my ticket back to Japan! Like hell I'm handing her over to the likes of them!"
+    new "Она же может помочь мне найти дорогу в Японию! Да я её этим типам ни за что не отдам!"
 
     old "In the end, Siesta kindly let us keep the girl we'd brought back hidden in her room."
     new "В итоге Сиеста любезно согласилась приютить привезённую нами девушку у себя в комнате."

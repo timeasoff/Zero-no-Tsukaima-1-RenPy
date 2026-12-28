@@ -35,7 +35,7 @@ testsuite qa_artwork:
         assert eval (persistent.ps2_art)
         pause 0.6
         $ qa_art_capture("raw")
-        click "I think it's good!"
+        click "I think it's great!"
         skip until screen "choice" timeout 45.0
         pause 0.6
         $ qa_art_capture("raw2")

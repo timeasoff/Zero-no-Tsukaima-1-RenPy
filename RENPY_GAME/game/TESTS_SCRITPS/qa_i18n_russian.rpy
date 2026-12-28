@@ -11,8 +11,8 @@ testsuite qa_i18n_russian:
         $ qa_reset_state()
         run Jump("ch1")
         advance until screen "choice" timeout 30.0
-        assert "Думаю, неплохо!"
-        click "Думаю, неплохо!"
+        assert "По-моему, здорово!"
+        click "По-моему, здорово!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0001:
@@ -29,8 +29,8 @@ testsuite qa_i18n_russian:
         $ qa_reset_state()
         run Jump("ch1")
         advance until screen "choice" timeout 30.0
-        assert "Ужасно!"
-        click "Ужасно!"
+        assert "А то, что я мучаюсь!"
+        click "А то, что я мучаюсь!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0003:
@@ -62,8 +62,8 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Понял… отдам её."
-        click "Понял… отдам её."
+        assert "Ладно, отдам её."
+        click "Ладно, отдам её."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0006:

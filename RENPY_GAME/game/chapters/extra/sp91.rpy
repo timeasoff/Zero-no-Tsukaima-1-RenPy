@@ -1010,11 +1010,11 @@ label sp91_scene_1720:
 
     # 何って、シチューよ。これが本に見える？
     voice "sp91_s1720_016"
-    l "What do you mean, it's stew. Does this look like a book to you?{#sp91_s1720_016}"
+    l "What do you mean, 'what'? It's a stew. Doesn't it look like one?{#sp91_s1720_016}"
 
     # いや、見えないけど。
     voice "sp91_s1720_017"
-    s "No, it doesn't.{#sp91_s1720_017}"
+    s "Well, it doesn't look like it.{#sp91_s1720_017}"
 
     # でも、どうして？
     voice "sp91_s1720_018"

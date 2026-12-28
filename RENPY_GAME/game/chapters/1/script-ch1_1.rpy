@@ -112,21 +112,21 @@ label ch1:
     $ fade_fx("l_s_forest", type="cg")
 
     voice "ch1_s_008"
-    s "Still, she went on a bit of a weird clothes-shopping spree this time. And it takes forever to pick anything out… Honestly, I was just killing time the whole way through…"
+    s "You sure bought a lot of clothes this time. And you took forever picking them out… I was bored out of my mind…"
 
     $ dissolve_fx("l_s_forest_l_speak", type="cg")
 
     voice "ch1_l_009"
-    l "W-well, it's not like it's a bad thing! What's so wrong with me dressing up!?"
+    l "S-so what? What's wrong with wanting to dress up?!"
 
-    th "Louise actually looks really nice…"
+    th "Louise, all dressed up, huh…"
 
     # ==== CHOISE 1 ====
     $ choise_result = None
     menu:
-        "I think it's good!":
+        "I think it's great!":
             $ choise_result = "good"
-        "It's terrible!":
+        "Plenty!":
             $ choise_result = "bad"
 
         "I don't care.":
@@ -134,12 +134,12 @@ label ch1:
     if choise_result == "good":
 
         voice "ch1_s_009"
-        s "I think it's great! You've got good looks to begin with. So paying more attention to your appearance is totally fine."
+        s "I think it's great! You're pretty to begin with. Why not make the most of it?"
 
         $ dissolve_fx("l_s_forest", type="cg")
 
         voice "ch1_l_010"
-        l "I-is that so…?"
+        l "Y-you think so…?"
 
         $ update_sympathy(10)
         $ tndl(30)
@@ -151,15 +151,15 @@ label ch1:
         ## симпатия луизы не меняется
 
         voice "ch1_s_011"
-        s "Either one's fine. It's got nothing to do with me, anyway."
+        s "I don't care either way. It's got nothing to do with me."
 
         voice "ch1_s_012"
-        s "Just one thing though: don't go dumping any extra hassle on me, alright?"
+        s "Just don't make any more work for me, okay?"
     elif choise_result == "bad":
 
         $ dissolve_fx("l_s_forest_l_s_speak", type="cg")
         voice "ch1_s_013"
-        s "Of course it's no good, right? Do you really want to dress up so badly that you'd go to the trouble of putting me through all this, huh?"
+        s "Plenty! You want to dress up so badly you're willing to put me through all that?"
 
         $ update_sympathy(-10)
         $ tndl(-30)
@@ -173,25 +173,25 @@ label ch1:
     $ dissolve_fx("l_s_forest_l_speak", type="cg")
 
     voice "ch1_l_011"
-    l "Ugh, what is it, what is it?! You've done nothing but complain this whole time! Hello? You're my familiar, aren't you? So stop whining and get to work!"
+    l "Ugh, what's your problem? You've been whining this whole time! You're my familiar, aren't you? Then quit complaining and get to work!"
 
     voice "ch1_l_012"
-    l "For one thing, I go out of my way to try on clothes at the shop, and you can't even bother to look properly—or tell me what you think!"
+    l "Besides, I went to all that trouble trying things on, and you barely even looked at me. You didn't say what you thought, either…"
 
     voice "ch1_s_014"
     s "Hm? What was that?"
 
     voice "ch1_l_013"
-    l "It's nothing, really! I've been making sure you eat properly these days, so the least you can do is obediently listen to your master!"
+    l "Nothing! I've been feeding you properly lately, so the least you can do is obey your master!"
 
     voice "ch1_s_015"
-    s "Yeah yeah, sure thing~"
+    s "Yeah, yeah…"
     $ dissolve_fx("l_s_forest", type="cg")
-    th "Jeez… She's got such a cute look going for her. If only her personality had even a tiny bit of that same charm, I wouldn't have a single complaint…"
+    th "Man… She's so cute. If only she were just a little sweeter, too, I'd have nothing to complain about."
     $ dissolve_fx("l_s_forest_l_speak", type="cg")
 
     voice "ch1_l_014"
-    l "Did you say something!?"
+    l "Did you say something?!"
 
     voice "ch1_s_016"
     s "N-no, nothing at all!"
@@ -201,49 +201,49 @@ label ch1:
     $ show_sprites("d 1 happy")
     pause(0.2)
     voice "ch1_d_001"
-    d "Hah hah haa! Still getting bossed around by her, huh, partner?"
+    d "Ha ha ha! Still under her thumb, eh, partner?"
 
     $ show_sprites(("d 1",))
     voice "ch1_l_015"
-    l "I do NOT boss him around!"
+    l "I do NOT have him under my thumb!"
 
     $ show_sprites(("d 1",))
     voice "ch1_s_017"
-    s "I'm NOT being bossed around, okay?!"
+    s "I'm NOT under her thumb!"
 
     $ show_sprites("d 1", mode="big", anim="slide")
 
-    th "This is Derflinger. As you can see, a talking sword. Well, he's my partner, I guess."
-    th "It's good that he told me I'm the legendary familiar 'Gandálfr', but he just won't give me any details."
-    th "Partner says he's simply forgotten everything, but… I wonder if he'll remember anything at all…"
+    th "That's Derflinger. As you can see, he's a talking sword. My partner, I guess."
+    th "He's the one who told me I'm Gandálfr, the legendary familiar. But try getting any details out of him…"
+    th "The man himself… er, the sword himself says he just forgot. I wonder when he'll remember…"
 
     $ show_sprites("d 1 happy")
     voice "ch1_d_002"
-    d "Well, well, you two are getting along nicely, huh? I was starting to sweat, wondering when my turn would ever come!"
+    d "Well, well, aren't you two getting along! Had me on edge there, wondering when I'd have to step in."
 
     $ show_sprites("d 1")
     voice "ch1_d_003"
-    d "See, a mage and their familiar—they're one-of-a-kind partners, that's the thing. So you two getting along? That's a good thing, y'know!"
+    d "A mage and a familiar are partners, see? Nobody else can take their place. So it's good to see you two getting along!"
 
     voice "ch1_d_004"
-    d "Besides, when a noble young lady goes out of her way to dress up for her partner's sake — that's quite the gesture, y'know!"
+    d "Besides, partner, the young noblewoman says she's getting all dolled up just for you."
 
     $ show_sprites("d 1 shy")
     voice "ch1_d_005"
 
     # !!!
     if choise_result == "good":
-        d "See? That’s it. A real man knows to offer a gentle word when it counts—that’s what being a man’s all about, huh?"
+        d "That's the spirit, partner! A man's got to say something nice to her, right?"
     else:
-        d "C'mon, partner — a real man at least offers a gentle word when it counts, yeah?"
+        d "Come on, partner, the least a man can do is say something nice to her, right?"
 
     $ show_sprites(("d 1 shy",))
     voice "ch1_l_016"
-    l "If you run your mouth one more time, I'll melt you down into scrap iron and bury you in the academy's backyard — got it?!"
+    l "One more wisecrack and I'll melt you down for scrap and bury you behind the Academy!"
 
     $ show_sprites(("d 1 sad",))
     voice "ch1_d_006"
-    d "Whoa, scary! Partner, I'll just take a little nap for now — so when my cue comes, give me a holler, yeah?"
+    d "Yikes! Think I'll take a little nap, partner. Give me a holler when you need me!"
 
     $ show_sprites(None)
 
@@ -252,9 +252,9 @@ label ch1:
 
     $ show_sprites("l 3", mode="big")
     th "My master, Louise… she's stubborn, fiercely proud, and quick to anger…"
-    th "Well, regarding the fact that she… ahem, has no chest… since she seriously stresses over it, I'd better keep quiet…"
-    th "But sometimes she's unexpectedly gentle… and honestly, she looks pretty cute at times."
-    th "Anyway, I just can't leave her be… Must be the classic curse of a guy who's lost his heart."
+    th "As for her flat chest… Well, she's really sensitive about that, so let's skip it…"
+    th "But sometimes she's so sweet out of the blue, I can't help thinking how cute she is."
+    th "Still, whatever I say, I can't just leave Louise on her own. I guess that's what happens when you fall for someone…"
 
     # ==== SUBCHAPTER 2 ====
     $ fade_fx("l_s_forest_l_s_speak", new_music="t27", type="cg")
@@ -265,7 +265,7 @@ label ch1:
     l "Hey, Saito? What's wrong?"
 
     voice "ch1_s_019"
-    s "Over there… Isn't someone lying at the foot of that tree?"
+    s "Over there… Isn't that someone lying under that tree?"
 
     $ dissolve_fx("l_s_forest_s_speak", type="cg")
 
@@ -273,39 +273,39 @@ label ch1:
     l "What? Where?"
 
     voice "ch1_s_020"
-    s "Hey, over there… nah, better to see for myself. My bad, Louise! I'm going first!"
+    s "Look, right over… Oh, it'll be quicker if I just go and see. Sorry, Louise! I'm riding on ahead!"
 
     $ dissolve_fx("l_forest", type="cg")
 
     voice "ch1_l_019"
-    l "Ah—wait, Saito! Ugh, what is wrong with you?!"
+    l "Hey, wait, Saito! Ugh, what's gotten into him?"
 
     $ fade_fx("ha_forest", type="cg")
 
     voice "ch1_s_021"
-    s "Just as I thought… There really is someone collapsed… I wonder if she is okay… wait—huh, hey!?"
+    s "I was right… Someone really is lying here. Is she all right…? Wait, what?! Hey!"
 
     voice "ch1_l_020"
-    l "Seriously, Saito! What are you doing leaving your master behind?! …Wait, there really is someone collapsed…"
+    l "Honestly, Saito! How dare you leave your master behind! …Oh, there really is someone lying here…"
 
     voice "ch1_l_021"
     l "This girl… she's wearing such unfamiliar clothes. Just what country could she be from, I wonder?"
 
-    th "That blazer she's wearing… now that I look closer, isn't that the uniform from the school I used to go to?"
-    th "Why is this girl wearing these clothes? Could it be… she's from Japan too, just like me…?"
-    th "No, no… this girl… It’s like I’ve met her somewhere before…"
+    th "That blazer… Now that I get a good look at it, that's my old school uniform!"
+    th "Why is she wearing it? Could she be from Japan, too…?"
+    th "Wait a minute… I feel like I've met her somewhere before…"
     th "Where, exactly? Back at my school in Japan?"
-    th "I remember now. No doubt about it. She’s \"Haruna Takana\", our class representative…?"
-    th "No, wait… Get a grip, me. What the hell is Takana-san doing in this world?"
+    th "Now I remember! There's no mistaking her. Isn't that Haruna Takanagi-san, our class rep?"
+    th "No, wait… Get a grip, Saito. How on earth could Takanagi-san have ended up in this world?"
 
     voice "ch1_l_022"
-    l "Hey, Saito. What's with you staring at this girl so intently?"
+    l "Hey, Saito. Why are you staring at her like that?"
 
     voice "ch1_s_022"
-    s "Ah, uh—my bad, my bad. First things first, I should help her out…"
+    s "Oh, uh, sorry. I'd better see what I can do for her…"
 
     voice "ch1_s_023"
-    s "First, check pulse and heartbeat…, loosen her clothes to keep the airway clear…"
+    s "First, check her pulse and listen to her heart… Then loosen her clothes and make sure she can breathe…"
 
     $ hit_fx(sound="sfx_0062")
     pause(0.5)
@@ -314,7 +314,7 @@ label ch1:
     l "Saito, what do you think you're doing?! Trying to take off a girl's clothes?!"
 
     voice "ch1_s_024"
-    s "Huh!? I-It's a misunderstanding! I was just trying to take care of this girl!"
+    s "Huh?! Y-you've got it all wrong! I was only trying to help her!"
 
     voice "ch1_l_024"
     l "It doesn't look that way at all! I'll examine her myself, so you just go away!"
@@ -323,21 +323,21 @@ label ch1:
     s "…Yeah, yeah."
 
     voice "ch1_l_025"
-    l "It looks like she's just unconscious. No head trauma… Saito, hurry and head to the academy!"
+    l "She seems to be unconscious, that's all. It doesn't look like she hurt her head… Saito, ride back to the Academy! Hurry!"
 
     voice "ch1_s_026"
     s "Eh?"
 
     voice "ch1_l_026"
-    l "No time for 'Eh?' — we can't exactly drag an unconscious person along, can we?"
+    l "What do you mean, 'Eh?' We're on horseback! How are we supposed to take her with us when she's out cold?"
 
     voice "ch1_l_027"
-    l "I meant we should call for reinforcements! Surely you don't need me to spell out every last detail before you get it, right?"
+    l "I'm telling you to go get help! Do I really have to spell everything out for you?"
 
     voice "ch1_s_027"
     s "Ah, yeah… You're right."
 
-    th "There's a lot I want to ask… but first things first — her condition."
+    th "I've got a ton of questions for her, but first I need to make sure she's okay."
 
     # ==== SUBCHAPTER 3 ====
 
@@ -365,7 +365,7 @@ label ch1:
     s "Who are you people? Do you know this girl?"
 
     voice "ch1_mage_003"
-    mage "You have no need to know. Leave quietly, and we'll spare your lives."
+    mage "That's none of your concern. Leave quietly and we'll spare your lives."
 
     voice "ch1_s_030"
     s "What did you just say?!{#ver1}"
@@ -376,14 +376,14 @@ label ch1:
     menu:
         "Like hell I'd do that!":
             $ choise_result = "good"
-        "Alright... I'll hand her over.":
+        "All right, I'll hand her over.":
             $ choise_result = "bad"
 
         "Let me think for a moment.":
             $ choise_result = "neutral"
     if choise_result == "good":
         voice "ch1_s_036"
-        s "Like hell I can do that! You just pop out of nowhere, dressed all suspiciously — did you really think I'd just hand her over without a second thought?!"
+        s "Like hell I'd do that! You show up out of nowhere dressed like that, and you expect me to just hand her over?"
         
         $ louise = "l 1 sad"
         $ show_sprites((louise, "s 1 angry"))
@@ -403,7 +403,7 @@ label ch1:
         $ show_sprites((louise, "s 1 sad"))
         
         voice "ch1_l_029"
-        l "What are you even thinking about?! This is obviously a 'no way' situation, got it?!"
+        l "What's there to think about?! Just tell them no!"
 
         $ show_sprites((louise, "s 3 sad"))
 
@@ -414,12 +414,12 @@ label ch1:
         voice "ch1_s_037"
         $ show_sprites(("mage", "s 1 angry"))
 
-        s "Understood. You can have this girl."
+        s "All right. I'll hand her over to you."
         
         $ show_sprites(("l 3 angry", "s 1 angry"))
 
         voice "ch1_l_032"
-        l "Wait, Saito! You can't possibly mean you're going to entrust this girl to these suspicious strangers we know nothing about?!"
+        l "Saito, wait! You're really going to leave her with them? We don't even know who they are!"
         
         $ update_sympathy(-10)
         $ tndl(-30)
@@ -437,18 +437,18 @@ label ch1:
     $ show_sprites((louise, "s 1 angry"))    
 
     voice "ch1_s_033"
-    s "Hey, you guys! Listen up good."
+    s "Hey, you lot! Listen carefully."
 
     voice "ch1_s_034"
     s "I'm not handing this girl over to you. Leave — now!"
 
     $ show_sprites((louise, "d 1 happy", "s 1 angry"), center_front=True)    
     voice "ch1_d_007"
-    d "Heh heh heh… That's what I like to see, partner! Thought my edge'd never see action again."
+    d "Heh heh! Raring to go, eh, partner? I was starting to think I'd lose my edge sitting around doing nothing."
 
     $ show_sprites(("mage", "d 1", "s 1 angry"))    
     voice "ch1_mage_004"
-    mage "Hmph… How foolish. A mere commoner dares to stand in our way? Very well — then you shall receive a fitting recompense."
+    mage "Hmph… Fool. A mere commoner dares to stand in our way? Very well. You'll pay for your insolence."
 
     play sound sfx_0065
     $ ps2_wait_se0()
@@ -458,12 +458,12 @@ label ch1:
 
     $ show_sprites(("l 2 angry", "s 7 angry")) 
     voice "ch1_l_030"
-    l "I know! Getting dragged into something like this… Saito, you're going to pay for this later!"
+    l "I know! Dragging me into this mess… Saito, I'll get you for this later!"
 
-    th "Like hell I'd give this important clue to getting back to Japan to these sketchy characters!"
+    th "She could be my ticket back to Japan! Like hell I'm handing her over to the likes of them!"
 
     voice "ch1_d_008"
-    d "Seems like the other side's fixin' to act, partner."  
+    d "Looks like they're about to make their move, partner."
 
     # call screen battle_menu
 
@@ -477,10 +477,10 @@ label ch1:
     $ fade_fx("forest", new_music="t24", sprites=("mage", "s 1 angry"))
 
     voice "ch1_mage_005"
-    mage "To think I'd struggle against such a little girl and a commoner… Retreat!"
+    mage "To think a mere girl and a commoner could give us this much trouble… Fall back!"
 
     voice "ch1_s_039"
-    s "Hey, wait! Don't you run away!"
+    s "Hey, wait! Don't run away!"
 
     $ flash_fx(sprites=("l 3 angry", "s 1 angry"))
 
@@ -494,7 +494,7 @@ label ch1:
     $ show_sprites(("l 3 angry", "d 1 angry", "s 1 angry")) 
 
     voice "ch1_l_034"
-    l "As if I'd let them get away! We're pursuing them, Saito!"
+    l "Not if I can help it! After them, Saito!"
 
     $ show_sprites(("l 3 angry", "d 1", "s 1 angry"), center_front=True) 
     voice "ch1_d_010"
@@ -502,53 +502,53 @@ label ch1:
 
     $ show_sprites(("l 3 angry", "d 1", "s 1 angry")) 
     voice "ch1_l_035"
-    l "Hey, are you really planning to just leave them alone?"
+    l "Wait, you're just going to let them go?"
 
     $ show_sprites(("l 3 angry", "d 1 happy", "s 1 angry"), center_front=True) 
     voice "ch1_d_011"
-    d "If we go charging after them without thinking and they've got reinforcements waiting, we could end up on the receiving end. Let's call it good that we scared them off and leave it at that."
+    d "What if we rush after them and run straight into their friends? We could be the ones in trouble. We've driven them off. Let's leave it at that."
 
     # Луиза на первый план
     $ show_sprites(("l 1 sad", "d 1 happy", "s 1",))
     voice "ch1_l_036"
-    l "…Well, I suppose you might be right. But still, something about this just doesn't sit right with me."
+    l "…Well, maybe you're right. But I'm still mad!"
 
     #$ fade_clear("cg ha_forest")
     $ fade_fx("ha_forest", type="cg")
 
     voice "ch1_s_040"
-    s "There, there. But more importantly, I think what we really need here is artificial respiration…"
+    s "Easy, easy. Now, about that mouth-to-mouth…"
 
     voice "ch1_l_037"
-    l "You're so persistent!"
+    l "Give it a rest!"
 
     $ hit_fx(type="cg", sound="sfx_0062")
     $ ps2_wait_se0()
     voice "ch1_s_041"
-    s "Ooow! My head hurts like hell, like it's about to burst!"
+    s "Ow! My head's splitting!"
 
     voice "ch1_l_038"
-    l "If you try that again, I really will break (your head). Anyway, Saito, what do we do now?"
+    l "Try that again and I'll split it for you! Anyway, Saito, what do we do now?"
 
     $ fade_fx("forest", sprites=("l 1 sad", "s 1"))
 
     voice "ch1_s_042"
-    s "Huh? What do you mean, {i}'what do we do?'{/i}… About what, exactly?"
+    s "Huh? {i}'What do we do?'{/i} About what?"
 
     voice "ch1_s_043"
-    l "If those guys were targeting her for a reason, then she's not just an ordinary girl, right? It's not certain that we can handle this on our own."
+    l "If people like that are after her, she can't be just any girl, can she? We might be in over our heads."
 
     $ show_sprites(("l 3 sad", "s 1"))
     voice "ch1_l_039"
-    l "There's also the option of heading back to town once and asking them to put this girl under protection, right?"
+    l "Couldn't we go back to town and ask someone there to keep her safe?"
 
     $ show_sprites(("l 3 sad", "d 1", "s 1"))
     voice "ch1_d_012"
-    d "Well, that's the common-sense judgment, I suppose."
+    d "Well, that'd be the sensible thing to do."
 
     $ show_sprites(("l 3 sad", "s 1 angry"))
     voice "ch1_s_044"
-    s "N-no, we can't! We can't just abandon this girl halfway!"
+    s "N-no! We can't just leave her now!"
 
     voice "ch1_l_040"
     l "…Why do you care so much about her, anyway?"
@@ -557,7 +557,7 @@ label ch1:
     $ show_sprites(("l 3 sad", "s 3 sad"))
     pause(0.2)
     voice "ch1_s_045"
-    s "W-well, that's… Once we've gotten involved, it's only right to see things through to the end and take care of her, isn't it?"
+    s "W-well… We got involved, didn't we? We owe it to her to see this through."
 
     th "Besides, who knows… maybe this could give me a clue on how to get back to Japan."
 
@@ -567,14 +567,14 @@ label ch1:
 
     $ show_sprites(("l 3 angry", "s 3 angry"))
     voice "ch1_s_046"
-    s "N-no, hold on! What are you even saying I did to this girl we just found a moment ago?!"
+    s "H-hang on! We only just found her! What do you think I could've done to her?!"
 
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch1_l_042"
-    l "You've known her for five minutes and you're already acting like this! She's got a big chest — which is exactly what you like — AND black hair just like Siesta's! Coincidence? I think not!"    
+    l "For someone you just met, you sure are taken with her! She's got a big bust, just the way you like it, and black hair like that maid, too!"
     $ show_sprites(("l 1 angry", "s 3 sad",))
     voice "ch1_s_047"
-    s "Uh! If you put it that way… I suppose you're right."
+    s "Urk! Well, when you put it like that… you've got a point."
 
     $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch1_l_043"
@@ -591,10 +591,10 @@ label ch1:
     if choise_result == "bad":
         $ show_sprites(("l 3 angry", "s 3 happy"))
         voice "ch1_s_048"
-        s "I have absolutely no recollection of that. No, truly. Seriously!"
+        s "I have no recollection of the incident. No, really. I'm serious!"
         $ show_sprites(("l 1 angry", "s 3 happy"))
         voice "ch1_l_044"
-        l "…It's exactly that way of speaking that makes me unable to trust you. You don't even intend to answer seriously, do you? Is that how it is?"
+        l "…And you wonder why I don't believe you. You can't even give me a straight answer, can you?"
         $ update_sympathy(-10)
         $ tndl(-30)
 
@@ -620,7 +620,7 @@ label ch1:
 
         $ show_sprites(("l 1 angry", "s 1 sad"))
         voice "ch1_l_047"
-        l "Oh well, it's fine. I was planning to do that anyway, so let's just take her to the academy for now."
+        l "Oh, never mind. Let's take her to the Academy for now. I was going to do that anyway."
 
         voice "ch1_s_052"
         s "…Please."
@@ -637,21 +637,21 @@ label ch1:
     if choise_result == "good":
         $ show_sprites(("l 3 angry", "s 3 angry"))
         voice "ch1_s_056"
-        s "I didn't do anything! This girl — I swear, I just met her for the first time!"
+        s "I didn't do anything! I swear I've never seen her before!"
 
         $ show_sprites(("l 3 sad", "s 3 angry"))
         voice "ch1_l_053"
-        l "…Really? Then why are you so eager about it, hmm?"
+        l "…Really? Then why are you so worried about her?"
 
         $ show_sprites(("l 3 sad", "s 1"))
         voice "ch1_s_057"
-        s "This girl… she really reminds me of a classmate from my hometown."
+        s "She looks a lot like a girl I went to school with back home."
         voice "ch1_s_058"
-        s "So basically… if this isn't just some crazy person's prank, then…"
+        s "So unless someone's playing some kind of sick joke…"
 
         $ show_sprites(("l 3 sad", "s 1 sad"))
         voice "ch1_s_059"
-        s "There's a chance she holds a key to my world… that's what I'm thinking."
+        s "…she might know something that could point me back to my world."
 
         pause(0.2)
         $ show_sprites(("l 1 sad", "s 1 sad"))
@@ -663,7 +663,7 @@ label ch1:
         $ tndl(30)
         $ show_sprites(("l 1 sad", "s 1 angry"))
         voice "ch1_s_060"
-        s "I want any clue I can get to return to my original world. …Ah, but of course, it's also true that I really do want to help her. That part's completely genuine."
+        s "I need something to go on if I'm ever going to get home. Oh, and I really do want to help her, too. I meant that."
 
         voice "ch1_l_055"
         l "…"
@@ -674,7 +674,7 @@ label ch1:
 
         $ show_sprites(("l 1 angry", "s 1"))
         voice "ch1_l_056"
-        l "Ugh, fine, I get it! I was planning to do that anyway, so let's just take her to the Academy for now."
+        l "Oh, all right, I get it! Let's take her to the Academy for now. I was going to do that anyway."
 
         voice "ch1_s_062"
         s "I'm sorry to ask, but… please."
@@ -685,7 +685,7 @@ label ch1:
         voice "ch1_l_049_good"
     else:
         voice "ch1_l_049"
-    l "Those people from earlier might attack again, so I'm putting this girl on my horse. I'll move the luggage attached here over to your side, alright?"
+    l "Those men might come back, so she'll ride with me. I'll move my bags over to your horse."
     if choise_result == "good":
         voice "ch1_s_064"
         s "Yeah."
@@ -695,7 +695,7 @@ label ch1:
         s "…Alright…"
     $ show_sprites(("l 1", "s 1",))
     voice "ch1_l_050"
-    l "But, I know the circumstances are… well, complicated. Still, just letting a commoner into the academy on our own — if the teachers find out, that could be real trouble, probably."
+    l "I know it's an emergency, but we could still get in trouble if the teachers find out we brought a commoner into the Academy without permission."
 
     voice "ch1_l_051"
     l "She does need treatment, but… I wonder what we should do about it."

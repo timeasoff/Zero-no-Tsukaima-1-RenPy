@@ -1404,13 +1404,13 @@ translate japanese strings:
     old "Laugh it off{#ch5_9_c1162}"
     new "誤魔化す"
 
-    old "I think it's good!"
+    old "I think it's great!"
     new "いいと思うぜ"
 
     old "I don't care."
     new "どっちでもいい"
 
-    old "It's terrible!"
+    old "Plenty!"
     new "悪い！"
 
     old "I don't recall."

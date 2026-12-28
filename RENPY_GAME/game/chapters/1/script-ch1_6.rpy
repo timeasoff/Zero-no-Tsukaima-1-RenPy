@@ -240,17 +240,17 @@ label ch1_6:
     
     $ show_sprites(("l 1", "ha 1"))
     voice "ch1.6_ha_005"
-    unk_ha "Y-yes. I am Haruna… Haruna Takanaqi."
+    unk_ha "Y-yes. I'm Haruna… Haruna Takanagi."
     
     $ show_sprites(("s 1 happy", "ha 1"))
     voice "ch1.6_s_015"
-    s "Just as I thought, Takanaqi-san…"
+    s "I knew it was you, Takanagi-san…"
     
     voice "ch1.6_ha_006"
     ha "You know about me? Saito… could you possibly be Hiraga Saito-kun?"
     
     voice "ch1.6_s_016"
-    s "Ah, that's right, I'm Saito Hiraga. It’s been a while, Takanaqi-san."
+    s "Oh, it's me, Saito Hiraga. It's been a while, Takanagi-san."
     
     $ show_sprites(("s 1 happy", "ha 1 happy"))
     voice "ch1.6_ha_007"

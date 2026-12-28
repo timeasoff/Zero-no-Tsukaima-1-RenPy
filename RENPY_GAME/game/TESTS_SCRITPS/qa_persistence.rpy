@@ -43,7 +43,7 @@ testsuite qa_persistence:
             run QuickSave()
             pause 0.5
             assert eval (renpy.can_load("quick-1"))
-            click "I think it's good!"
+            click "I think it's great!"
             advance until "But why do girls take so long just picking out clothes? I just don't get it at all…" timeout 20.0
             assert eval (choise_result == "good" and zero_tundele == 157)
             assert eval (louise_sympathy == 10)
@@ -55,8 +55,8 @@ testsuite qa_persistence:
             assert screen "choice"
             assert eval (choise_result is None and zero_tundele == 127)
             assert eval (qa_profile_snapshot("quick"))
-            click "It's terrible!"
-            advance until "Ugh, what is it, what is it?! You've done nothing but complain this whole time! Hello? You're my familiar, aren't you? So stop whining and get to work!" timeout 20.0
+            click "Plenty!"
+            advance until "Ugh, what's your problem? You've been whining this whole time! You're my familiar, aren't you? Then quit complaining and get to work!" timeout 20.0
             assert eval (choise_result == "bad" and zero_tundele == 97)
             assert eval (louise_sympathy == -10)
             $ qa_profile_snapshot("auto", True)

@@ -245,10 +245,10 @@ translate japanese strings:
     old "Man, my back aches… I'm still not used to riding a horse…"
     new "（それにしても、腰が痛いなぁ……。　馬に乗るのは未だに慣れないよ……）"
 
-    old "Louise actually looks really nice…"
+    old "Louise, all dressed up, huh…"
     new "（ルイズがオシャレねえ……）"
 
-    old "Jeez… She's got such a cute look going for her. If only her personality had even a tiny bit of that same charm, I wouldn't have a single complaint…"
+    old "Man… She's so cute. If only she were just a little sweeter, too, I'd have nothing to complain about."
     new "(ったく、せっかく外見は可愛いんだから、 性格がもうちょっとだけでも 可愛げがあれば文句ないんだけどなあ)"
 
     old "Montmorency is Louise's classmate. She specializes in water magic. Her nickname is \"Montmorency the Fragrance.\""
@@ -263,52 +263,52 @@ translate japanese strings:
     old "She's kind, great at cooking… I wish my master would take a page out of her book."
     new "(やさしくて、料理が上手で......。 ウチのご主人様も少しは見習って ほしいものだ)"
 
-    old "This is Derflinger. As you can see, a talking sword. Well, he's my partner, I guess."
+    old "That's Derflinger. As you can see, he's a talking sword. My partner, I guess."
     new "(こいつは『デルフリンガー』。 見た通り、しゃべる剣。 まぁ、俺の相棒だな)"
 
-    old "It's good that he told me I'm the legendary familiar 'Gandálfr', but he just won't give me any details."
+    old "He's the one who told me I'm Gandálfr, the legendary familiar. But try getting any details out of him…"
     new "(俺が伝説の使い魔-『ガンダールヴ』 だと教えてくれたのはいいけど、 どうにも詳しいことを教えてくれない)"
 
-    old "Partner says he's simply forgotten everything, but… I wonder if he'll remember anything at all…"
+    old "The man himself… er, the sword himself says he just forgot. I wonder when he'll remember…"
     new "(本人(本剣?)は忘れてるだけだと 言ってるけど、いつ思い出して くれるんだろう......)"
 
     old "My master, Louise… she's stubborn, fiercely proud, and quick to anger…"
     new "(俺のご主人様-ルイズは、 意地っ張りでプライドが高くて 怒りっぽくて......)"
 
-    old "Well, regarding the fact that she… ahem, has no chest… since she seriously stresses over it, I'd better keep quiet…"
+    old "As for her flat chest… Well, she's really sensitive about that, so let's skip it…"
     new "(まぁ、胸がないところについては......、 本人が本気で気にしてるので おいておいて......)"
 
-    old "But sometimes she's unexpectedly gentle… and honestly, she looks pretty cute at times."
+    old "But sometimes she's so sweet out of the blue, I can't help thinking how cute she is."
     new "(だけど、ときどき妙に優しくって、 可愛く見えるときがあるんだよな)"
 
-    old "Anyway, I just can't leave her be… Must be the classic curse of a guy who's lost his heart."
+    old "Still, whatever I say, I can't just leave Louise on her own. I guess that's what happens when you fall for someone…"
     new "(まぁ、なんだかんだ言っても、 ルイズのことはほっとけないし、 これは惚れた男のサガなんだろうなぁ)"
 
     old "Hm…? Someone's collapsed."
     new "(ん......? 誰か、倒れてる)"
 
-    old "That blazer she's wearing… now that I look closer, isn't that the uniform from the school I used to go to?"
+    old "That blazer… Now that I get a good look at it, that's my old school uniform!"
     new "(この娘が着てるブレザー、 よく見たら俺の通ってた学校の制服じゃん)"
 
-    old "Why is this girl wearing these clothes? Could it be… she's from Japan too, just like me…?"
+    old "Why is she wearing it? Could she be from Japan, too…?"
     new "(なんでこの娘がこの服を着てるんだ? もしかして、俺と同じ日本から......?)"
 
-    old "No, no… this girl… It’s like I’ve met her somewhere before…"
+    old "Wait a minute… I feel like I've met her somewhere before…"
     new "(いやいや、この娘......。 どっかで会ったことがあるような......)"
 
     old "Where, exactly? Back at my school in Japan?"
     new "(どこ? 日本の学校で?)"
 
-    old "I remember now. No doubt about it. She’s \"Haruna Takana\", our class representative…?"
+    old "Now I remember! There's no mistaking her. Isn't that Haruna Takanagi-san, our class rep?"
     new "(思い出した。 間違いない。 クラスの委員長だった「高凪 春奈」さん?)"
 
-    old "No, wait… Get a grip, me. What the hell is Takana-san doing in this world?"
+    old "No, wait… Get a grip, Saito. How on earth could Takanagi-san have ended up in this world?"
     new "(いやいや......。 落ち着け、俺。 なんで高凪さんがこの世界に来ているんだよ)"
 
-    old "There's a lot I want to ask… but first things first — her condition."
+    old "I've got a ton of questions for her, but first I need to make sure she's okay."
     new "(いろいろ聞きたいことはあるけど、 まずは容態だよな)"
 
-    old "Like hell I'd give this important clue to getting back to Japan to these sketchy characters!"
+    old "She could be my ticket back to Japan! Like hell I'm handing her over to the likes of them!"
     new "(日本に戻るための大事な手がかりを、 こんな怪しい連中に渡せるかよ!)"
 
     old "In the end, Siesta kindly let us keep the girl we'd brought back hidden in her room."

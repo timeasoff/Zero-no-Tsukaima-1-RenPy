@@ -50,10 +50,10 @@ testsuite qa_ps2_access:
         skip until screen "main_menu" timeout 30.0
         click "New Game"
         skip until screen "choice" timeout 45.0
-        click "I think it's good!"
+        click "I think it's great!"
         advance until screen "choice" timeout 45.0
         click "Like hell I'd do that!"
-        advance until "Seems like the other side's fixin' to act, partner." timeout 30.0
+        advance until "Looks like they're about to make their move, partner." timeout 30.0
         $ print("BATTLE_API", renpy.has_screen("battle_menu"), renpy.has_screen("battle_screen"), hasattr(store, "init_battle"), hasattr(store, "characters"), hasattr(store, "battle"))
         $ store.qa_forest_depth = renpy.call_stack_depth()
         advance until "To think I'd struggle against such a little girl and a commoner" timeout 20.0
