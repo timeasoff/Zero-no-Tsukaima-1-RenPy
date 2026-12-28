@@ -3,7 +3,7 @@ label ch1_2:
     call overlay_screen("yard_night", "Tristain Academy of Magic", ps2_location=True) from _call_overlay_screen_6
     $ fade_fx("ha_sick", new_music="t28", type="cg")
 
-    th "In the end, Siesta kindly let us keep the girl we'd brought back hidden in her room."
+    th "In the end, Siesta agreed to hide the girl we'd brought back in her room."
     th "Since calling a doctor was out of the question, we decided to have Montmorency examine her."
 
     $ fade_fx("si_room_night", sprites=("m 1", "s 1"))
@@ -13,22 +13,22 @@ label ch1_2:
     s "Hey, how'd it go? Is she hurt anywhere? Any signs of illness? Nothing… serious, right?"
 
     voice "ch1.2_m_001"
-    m "Saito, calm down. I gave her a quick check-up, and there's nothing particularly wrong. I think she's just exhausted from built-up fatigue."
+    m "Calm down, Saito. I gave her a quick checkup and couldn't find anything wrong. I think she's just worn out."
 
     voice "ch1.2_m_002"
-    m "Wouldn't it be fine to just let her sleep like this?"
+    m "Why don't we just let her sleep?"
 
     voice "ch1.2_s_002"
     s "I see… That's a relief. Thanks, Monmon."
 
     $ show_sprites(("m 1 angry", "s 1"))
     voice "ch1.2_m_003"
-    m "My name is Montmorency! I've told you not to make up weird nicknames for me!"
+    m "My name is Montmorency! How many times have I told you not to shorten it like that?"
 
     $ show_sprites(("m 1"), mode="big")
 
     th "Montmorency is Louise's classmate. She specializes in water magic. Her nickname is \"Montmorency the Fragrance.\""
-    th "I call her Monmon, but she doesn't seem too fond of the nickname"
+    th "I call her Monmon, but she doesn't seem too fond of the nickname."
 
     $ show_sprites(("m 1", "s 1 sad"))
 
@@ -40,23 +40,23 @@ label ch1_2:
 
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch1.2_l_001"
-    l "Anyway, Siesta. I apologize for dragging a sick person into the room without warning."
+    l "Oh, and Siesta… I'm sorry we brought a sick girl into your room without any warning."
 
     $ show_sprites(("l 1", "si 1"))
 
     voice "ch1.2_si_01"
-    si "Oh, it's quite alright. Please don't worry about it, Miss Vallière. After all, it's for the sake of helping someone in need."
+    si "Oh, it's quite all right. Please don't worry, Miss Vallière. Someone needed our help, after all."
 
     $ show_sprites(("si 1"), mode="big")
     
-    th "Siesta is a maid working at this academy. She feels a sense of kinship with me since we're both commoners."
+    th "Siesta works as a maid at the Academy. She's taken a liking to me because we're both commoners."
     th "She's kind, great at cooking… I wish my master would take a page out of her book."
 
     $ show_sprites(("l 1", "si 1"))
     $ show_sprites(("l 1", "si 4 shy"))
 
     voice "ch1.2_si_02"
-    si "Besides… it's what Saito asked for."
+    si "Besides… Saito-san asked me to."
 
     $ show_sprites(("l 1 angry", "si 4 shy"))
     voice "ch1.2_l_002"
@@ -64,7 +64,7 @@ label ch1_2:
 
     $ show_sprites(("l 1 angry", "m 1 sad"))
     voice "ch1.2_m_005"
-    m "But this girl… I don't recognize her from the academy. Just where on earth did you pick up this commoner?"
+    m "But this girl… I've never seen her at the Academy. Where on earth did you pick up this commoner?"
 
     $ show_sprites(("l 1", "m 1 sad"))
     voice "ch1.2_l_003"
@@ -72,9 +72,9 @@ label ch1_2:
     
     $ show_sprites(("l 1", "m 1 angry"))
     voice "ch1.2_m_006"
-    m "Don't just 'eh' at me. I'll have you know I remember the faces of almost all the commoners working at the academy."
+    m "Don't give me that 'eh.' I know practically every commoner who works at the Academy by sight."
     voice "ch1.2_m_007"
-    m "Listen… Saito. Where exactly did you bring this girl from?"
+    m "So, Saito… Where exactly did you find her?"
 
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch1.2_s_004"
@@ -82,14 +82,14 @@ label ch1_2:
 
     $ result = None
     menu:
-        "Blame it on Louise":
+        "Let Louise explain":
             $ show_sprites(("l 1", "s 3 happy"))
             voice "ch1.2_s_005"
-            s "Um… Louise, what was our story again?"
+            s "Um… How did it happen again, Louise?"
 
             $ show_sprites(("l 3", "s 3 happy"))
             voice "ch1.2_l_004"
-            l "Um, th-that's right! I met her today when I went out to town. Apparently, she's a commoner from my hometown!"
+            l "Um, oh, r-right! I met her in town today. Apparently she's a commoner from back home."
 
             $ update_sympathy(10)
             $ tndl(30)
@@ -104,10 +104,10 @@ label ch1_2:
 
             th "Nice one, Louise!"
 
-        "Blame it on Siesta":
+        "Let Siesta explain":
             $ show_sprites(("l 1", "s 3 sad"))
             voice "ch1.2_s_006"
-            s "Um… Siesta, what was our story again?"
+            s "Um… How did it happen again, Siesta?"
 
             $ show_sprites(("si 1 angry", "s 3 sad"))
             voice "ch1.2_si_03"
@@ -121,7 +121,7 @@ label ch1_2:
 
             $ show_sprites(("m 4 angry", "s 3 sad"))
             voice "ch1.2_m_016"
-            m "Hmm… Well, I suppose you're right. You two do have the exact same eye color and everything. If she really is a relative, then I suppose it can't be helped."
+            m "Hmm… Well, you do have the same eyes, for one thing. If she's family, I suppose it can't be helped."
 
             $ show_sprites(("m 4 angry", "s 3 happy"))
 
@@ -136,7 +136,7 @@ label ch1_2:
 
             $ show_sprites(("m 1 sad", "s 3 sad"))
             voice "ch1.2_m_014"
-            m "Is that so? But bringing a commoner along so suddenly like that is quite improper, you know."
+            m "Is that so? Still, you can't just bring a commoner here out of the blue. It's simply not done."
 
             $ show_sprites(("m 1 sad", "s 3 happy"))
             voice "ch1.2_s_011"
@@ -144,7 +144,7 @@ label ch1_2:
 
             $ show_sprites(("m 4 sad", "s 3 happy"))
             voice "ch1.2_m_015"
-            m "…Well, I'll do you the favor of just leaving it at that."
+            m "…Well, if you say so. I'll let it slide."
 
 
     voice "ch1.2_m_009"
@@ -168,7 +168,7 @@ label ch1_2:
 
     $ show_sprites(("m 1", "s 3 sad"))
     voice "ch1.2_s_010"
-    s "Actually, I'd like to keep her presence here a secret from the others at the academy."
+    s "I'd like you to keep this between us. Don't tell anyone else at the Academy about her."
 
     $ show_sprites(("m 1 angry", "s 3 sad"))
     voice "ch1.2_m_012"
@@ -188,13 +188,13 @@ label ch1_2:
     play sound sfx_0056
     $ show_sprites(("si 1", "l 3 sad"))
     voice "ch1.2_si_05"
-    si "That's a relief. Saito-san, Miss Vallière."
+    si "What a relief, Saito-san, Miss Vallière!"
 
     $ show_sprites(("si 1", "s 3"))
     voice "ch1.2_s_012"
     s "Well, at least her life isn't in danger, right? That's a relief."
 
-    th "But could she really be Takanagi-san? If that's the case… how did she end up in this world…"
+    th "But is it really Takanagi-san? If it is… how did she get here?"
     th "Well, once she wakes up, I'll be able to figure everything out…"
 
     $ show_sprites(("l 1 sad", "s 3"))
@@ -206,11 +206,11 @@ label ch1_2:
     si "I'll stay here and look after her. You two should get some rest now."
 
     voice "ch1.2_s_013"
-    s "Is that so? Sorry about that, Siesta. I'm causing you a lot of trouble."
+    s "You will? Sorry to put you to so much trouble, Siesta."
 
     $ show_sprites(("l 1 sad", "s 3"))
     voice "ch1.2_l_008"
-    l "Really, I know I'm causing you extra trouble because of Saito, but I'm counting on you."
+    l "I'm sorry Saito's made so much extra work for you. We're counting on you."
 
     $ show_sprites(("si 4 shy", "s 3"))
     voice "ch1.2_si_07"
@@ -222,7 +222,7 @@ label ch1_2:
 
     $ show_sprites(("l 1 angry", "s 3 shy"))
     voice "ch1.2_l_009"
-    l "Come on, Saito! Siesta went out of her way to be nice about it, so we're heading back to the room!"
+    l "Come on, Saito! Since Siesta's kindly offered to stay, let's go back to our room!"
 
     ## тряска и персонажи исчезают
     $ hit_fx(sound=None)

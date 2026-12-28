@@ -6,12 +6,12 @@ label ch1_8:
     g "Oh? I hear the four of you have been summoned by the Headmaster. What on earth happened?"
 
     $ show_sprites(("g 1"), mode="big")
-    th "Guiche is Louise's classmate. He specializes in Earth system magic. He's known as 'Guiche the Bronze'."
+    th "Guiche is in Louise's class. He specializes in earth magic, and they call him Guiche the Bronze."
     th "He's a womanizer and a show-off, but you just can't hate the guy."
 
     $ show_sprites(("l 1", "g 1"))
     voice "ch1.8_l_001"
-    l "Listen… There was an unfortunate accident."
+    l "Well… There was a little accident."
 
     $ show_sprites(("k 1 happy", "g 1"))
     voice "ch1.8_k_001"
@@ -25,10 +25,10 @@ label ch1_8:
     voice "ch1.8_l_002"
     l "Tch…!"
     
-    th "Unable to retort, just stewing in rage. I need to make a run for it before things blow up."
+    th "She's got no comeback, so she's just seething. I'd better get out of here before she explodes."
     
     voice "ch1.8_g_003"
-    g "By the way, where is that commoner? I, Guiche, would like to lay eyes on him just once."
+    g "By the way, where's this commoner I've heard so much about? I, Guiche, should like to see her at least once."
     
     $ show_sprites(("l 1 angry", "m 1 sad"))
     voice "ch1.8_m_001"
@@ -36,28 +36,28 @@ label ch1_8:
 
     $ show_sprites(("l 3 happy", "m 1 sad"))
     voice "ch1.8_l_003"
-    l "By the way, Montmorency… I have a question I'd like to ask you once more."
+    l "Say, Montmorency… There's something I'd like to ask you again."
     
     voice "ch1.8_m_002"
     m "W-what is it?"
     
     $ show_sprites(("l 3", "m 1 sad"))
     voice "ch1.8_l_004"
-    l "Why do you avoid eye contact, I wonder?"
+    l "…Why are you looking away, I wonder?"
 
     voice "ch1.8_m_003"
-    m "No, not really. Just doing some neck exercises, that's all."
+    m "…Oh, nothing. Just stretching my neck."
 
     $ show_sprites(("l 3 angry", "m 1 sad"))
     voice "ch1.8_l_005"
-    l "Didn't I tell you to stay silent? Why are we being found out like this!"
+    l "I told you to keep your mouth shut! How come everyone knows about it?!"
 
     $ show_sprites(("l 3 angry", "m 1 happy"))
     voice "ch1.8_m_004"
-    m "Ah, ahaha… Sorry, I couldn't help it."
+    m "Ah, ha ha… Sorry, it just slipped out."
 
     voice "ch1.8_l_006"
-    l "Don't give me that 'slipped out' excuse. I said it was a secret! If this keeps up, our future looks bleak."
+    l "What do you mean, 'it slipped out'?! I told you it was a secret! I hate to think what'll happen next."
 
     $ show_sprites(("g 1 happy", "m 1 happy"))
     voice "ch1.8_g_004"
@@ -65,11 +65,11 @@ label ch1_8:
 
     $ show_sprites(("g 1 happy", "m 1 sad"))
     voice "ch1.8_m_005"
-    m "Sorry, Louise. I wish I hadn't said a word just now."
+    m "…Sorry, Louise. Now, for the first time, I actually regret telling him."
 
     $ show_sprites(("g 1 sad", "m 1 sad"))
     voice "ch1.8_g_005"
-    g "Eh? Did I do something wrong to you!?"
+    g "What? Have I done something to offend you?!"
 
     $ show_sprites(("l 1 sad", "m 1 sad"))
     voice "ch1.8_l_007"
@@ -81,15 +81,15 @@ label ch1_8:
 
     $ show_sprites(("g 1 angry", "m 1 sad"))
     voice "ch1.8_g_006"
-    g "Whaaat!? Why is everyone ganging up on me like this!?"
+    g "Whaaat?! Now you're all against me! What did I do?"
 
     $ show_sprites(("g 1 angry", "m 1"))
     voice "ch1.8_m_006"
-    m "Anyway, putting that aside. We should go see how she’s doing later. She’s due for a check-up soon."
+    m "Anyway, let's go check on her later. It's about time I examined her again."
     
     $ show_sprites(("l 1", "m 1"))
     voice "ch1.8_l_008"
-    l "Agreed. Since I have a lecture, let’s agree to gather everyone once it finishes. Is that fine?"
+    l "Right. I've got class now. Shall we all meet up afterwards?"
     
     voice "ch1.8_m_007"
     m "It’s fine with me."
@@ -105,10 +105,10 @@ label ch1_8:
 
     $ show_sprites(("s 3"),  anim_in="slide_right", anim_out="slide_right")
     voice "ch1.8_s_002"
-    s "It's okay by me as well… if you say so."
+    s "…Fine by me too, I guess."
 
     th "Classes… They’re useless to me. It’s just lessons on this world’s magic and history, after all."
-    th "Sorry to Louise, but I think I’ll take a short walk."
+    th "Sorry, Louise, but I think I'll slip out for a bit."
 
     $ fade_fx("hallway", new_music="t3")
 
@@ -677,7 +677,7 @@ label l_room_ch1_8:
 
             $ show_sprites(("l 2 angry", "s 1 sad"))
             voice "ch1.8_l_024"
-            l "Words are useless!!"
+            l "Enough excuses!"
 
 
             $ scene_fx("blow flash", sound="sfx_0095", duration=(0.5, 4), sprites=("l 1", "s 1 sad"), stop_music=True, music_fadeout=4.0)

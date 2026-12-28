@@ -1,0 +1,38 @@
+﻿part,line,event_line_02,target,source_JA,key,text_RU,tl_JA,EN,RU
+2,85,779,21,ルイズに振る,Let Louise explain,Пусть объяснит Луиза,ルイズに振る,FIXED,FIXED
+2,107,780,22,シエスタに振る,Let Siesta explain,Пусть объяснит Сиеста,シエスタに振る,FIXED,FIXED
+2,130,781,23,自分でごまかしてみる,Try to cover it up yourself,Попытаться выкрутиться самому,自分でごまかしてみる,PASS,PASS
+3,91,3681,1225,たぶん、そうかもしれない,You might be right.,"Наверное, так и есть.",たぶん、そうかもしれない,PASS,PASS
+3,111,3682,1226,よく分からない,I don't really know.{#var2},Сам не знаю.,よく分からない,PASS,PASS
+3,131,3683,1227,偶然じゃないかな,Maybe it's just a coincidence.,"Может, это просто совпадение.",偶然じゃないかな,FIXED,FIXED
+5,91,1130,30,ルイズが寝ぼけたんだ！,Louise is just half-asleep!,Луиза просто спросонья!,ルイスが寝ぼけたんだ！,PASS,PASS
+5,116,1131,31,ルイズを起こして説明させよう,I'll wake up Louise and let her explain it herself.,"Разбужу-ка я Луизу, пусть сама всё объяснит.",ルイスを起こして説明させよう,PASS,FIXED
+5,157,1132,32,ここは第三者の証言を！,We need a witness's testimony here!,Тут нужны показания свидетеля!,ここは第三者の証言を！,PASS,PASS
+6,68,1366,35,キュルケに訊ねる,Ask Kirche,Спросить у Кирхе,キュルケに訊ねる,PASS,PASS
+6,103,1367,36,タバサに訊ねる,Ask Tabitha,Спросить у Табиты,タバサに訊ねる,PASS,PASS
+6,123,1368,37,シエスタに訊ねる,Ask Siesta,Спросить у Сиесты,シエスタに訊ねる,PASS,PASS
+6,163,1369,38,ルイズに訊ねる,Ask Louise,Спросить у Луизы,ルイズに訊ねる,PASS,PASS
+6,435,1732,41,はい,Yeah.{#v2},Ага.,はい,PASS,PASS
+6,465,1733,42,いいえ,Nope.,Не-а.,いいえ,PASS,PASS
+7,124,2013,45,俺の部屋に来るといいよ,You can stay in my room.,Поживи у меня в комнате.,俺の部屋に来るといいよ,FIXED,FIXED
+7,180,2014,46,キュルケの部屋はどうだ,What about Kirche's room?,А как насчёт комнаты Кирхе?,キュルケの部屋はどうだ,PASS,FIXED
+7,277,2015,47,なんとかなりませんか学院長,"Can't something be done, Headmaster?","Может, вы что-нибудь придумаете, господин ректор?",なんとかなりませんか学院長,PASS,FIXED
+9,84,2406,55,そんなひどいこと言うなよ！,Don't say such awful things!,Не говори таких ужасных вещей!,そんなひどいこと言うなよ！,PASS,PASS
+9,99,2407,56,そこをなんとかならないか？,"Come on, can't something be done about that?",Ну нельзя ли как-нибудь это уладить?,そこをなんとかならないか？,PASS,PASS
+9,268,2535,58,彼女がこの世界に来たのは偶然？,Was it by chance that she came to this world?,Неужели она попала в этот мир случайно?,彼女がこの世界に来たのは偶然？,PASS,PASS
+9,283,2536,59,見落としたってことはないのか？,Isn't it possible that we overlooked something?,А не упустили ли мы что-то из виду?,見落としたってことはないのか？,PASS,PASS
+10,102,2852,1010,すっごくきれいだ,You look really beautiful.,Ты очень красивая.,すっごくきれいだ,PASS,PASS
+10,127,2853,1011,ルイズじゃないみたいだ,You don't seem like Louise.,Ты не похожа на Луизу.,ルイズじゃないみたいだ,PASS,PASS
+10,156,2854,1012,よく分かんねえ,I don't really get it.,Не очень понимаю.,よく分かんねえ,PASS,PASS
+10,253,2982,1015,いいお嫁さんになれるよ,You'll make an excellent wife.,Из тебя получится отличная жена.,いいお嫁さんになれるよ,PASS,PASS
+10,293,2983,1016,節約家なんだね,You're pretty thrifty.,А ты экономная.,節約家なんだね,FIXED,FIXED
+10,319,2984,1017,それ、おいしいの？,Is it any good?,Это вкусно?,それ、おいしいの？,FIXED,PASS
+10,408,3115,1020,本をめくってあげよう,Let me turn the pages for you.,Давай я буду переворачивать страницы.,本をめくってあげよう,PASS,FIXED
+10,465,3116,1021,抱っこしてあげよう,Let me hold you.,Давай я возьму тебя на руки.,抱っこしてあげよう,PASS,PASS
+10,521,3117,1022,肩を揉んであげよう,Let me massage your shoulders.,Давай я помассирую тебе плечи.,肩を揉んであげよう,PASS,PASS
+10,714,3380,1025,どんな男性が好みなんだ？,What kind of men do you like?,Какие мужчины тебе нравятся?,どんな男性が好みなんだ？,PASS,PASS
+10,747,3381,1026,本気で人を好きになったことは？,Have you ever truly fallen in love with someone?,Ты хоть раз влюблялась по-настоящему?,本気で人を好きになったことは？,PASS,FIXED
+10,781,3382,1027,俺のこと、どう思ってる？,What do you think of me?,Что ты обо мне думаешь?,俺のこと、どう思ってる？,PASS,PASS
+10,887,3531,1030,外を歩いてた,You were walking outside.,Ты гуляла на улице.,外を歩いてた,PASS,PASS
+10,903,3532,1031,夜空を見てた,You were looking at the night sky.,Ты смотрела на ночное небо.,夜空を見てた,PASS,PASS
+10,919,3533,1032,分からない,I don't know.,Не знаю.,分からない,PASS,PASS

@@ -9,11 +9,11 @@ label ch1_4:
     l "Hey, Saito. What are you doing over there in the corner of the room?"
 
     voice "ch1.4_s_002"
-    s "Huh? I mean, my sleeping spot is just straw on the floor…"
+    s "Huh? But I sleep on the straw on the floor…"
 
     $ show_sprites(("l 4 shy", "s 5"))
     voice "ch1.4_l_002"
-    l "I-if you don't mind taking the corner, I'll let you sleep in my bed with me!"
+    l "I-if you don't mind sleeping on the edge, I'll let you share my bed!"
 
     voice "ch1.4_s_003"
     s "Huh…? Are you sure?"
@@ -27,10 +27,10 @@ label ch1_4:
     s "Ah… ahh… yeah."
 
     # sitos dreams
-    th "When I was first summoned, I was told, 'Because you're a familiar,' and had to sleep on a pile of straw… and to think how things have changed…"
+    th "When I first got here, Louise made me sleep on straw because I was her familiar…"
     th "To think I'm actually sharing a bed with Louise!"
     th "Does this mean she's secretly into me, even just a little? Or is it the exact opposite… and I'm completely out of the running?"
-    th "… But whatever. Being able to sleep in a warm bed is just pure bliss, yeah."
+    th "…Oh well. Just getting to sleep in a warm bed is bliss."
 
     voice "ch1.4_l_004"
     l "What are you muttering about? Come on, hurry up and go to sleep!"
@@ -56,24 +56,24 @@ label ch1_4:
     s "It's just that I can see the moon really well from this angle… I just couldn't help myself."
 
     voice "ch1.4_l_007"
-    l "W-what's with you…? You're suddenly saying all these weird things."
+    l "W-what's gotten into you…? That's a strange thing to say out of the blue."
 
     $ dissolve_fx("sky_night", type="cg")
     voice "ch1.4_s_008"
-    s "Louise. There are two moons in this world, aren't there?"
+    s "Louise, there are two moons in this world, right?"
 
     voice "ch1.4_l_008"
-    l "Obviously. You don't need to state the obvious."
+    l "Of course there are. Why say something so obvious?"
 
     voice "ch1.4_s_009"
-    s "Yeah, I guess. To you, it's just completely normal, huh."
+    s "Yeah… I guess it seems perfectly normal to you, huh?"
 
     voice "ch1.4_l_009"
     l "Geez… you're such a weirdo."
 
-    th "Yeah. It might be completely normal for Louise, but for me… two moons is anything but ordinary."
-    th "It really hits me all over again… this truly is another world."
-    th "And now a classmate has actually appeared in this other world… What on earth is going on…?"
+    th "To Louise, two moons are perfectly normal. To me, though…"
+    th "It hits me all over again… I really am in another world."
+    th "And now one of my classmates has turned up here… How is that even possible?"
 
     voice "ch1.4_s_010"
     s "…"

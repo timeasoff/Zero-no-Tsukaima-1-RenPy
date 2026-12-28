@@ -254,10 +254,10 @@ translate japanese strings:
     old "Montmorency is Louise's classmate. She specializes in water magic. Her nickname is \"Montmorency the Fragrance.\""
     new "(モンモランシーは、ルイズのクラスメイト。 水の系統の魔法が得意。 二つ名は「香水のモンモランシー」)"
 
-    old "I call her Monmon, but she doesn't seem too fond of the nickname"
+    old "I call her Monmon, but she doesn't seem too fond of the nickname."
     new "(俺はモンモンと呼んでいるが、 どうもその呼び方を気に入っていないようだ)"
 
-    old "Siesta is a maid working at this academy. She feels a sense of kinship with me since we're both commoners."
+    old "Siesta works as a maid at the Academy. She's taken a liking to me because we're both commoners."
     new "(シエスタは、この学校で給仕をしている メイド。俺が同じ平民であることから 親近感を持ってくれている)"
 
     old "She's kind, great at cooking… I wish my master would take a page out of her book."
@@ -311,7 +311,7 @@ translate japanese strings:
     old "She could be my ticket back to Japan! Like hell I'm handing her over to the likes of them!"
     new "(日本に戻るための大事な手がかりを、 こんな怪しい連中に渡せるかよ!)"
 
-    old "In the end, Siesta kindly let us keep the girl we'd brought back hidden in her room."
+    old "In the end, Siesta agreed to hide the girl we'd brought back in her room."
     new "(結局、俺達が連れて帰った娘は、 シエスタの部屋にかくまってもらった)"
 
     old "Since calling a doctor was out of the question, we decided to have Montmorency examine her."
@@ -320,7 +320,7 @@ translate japanese strings:
     old "Nice one, Louise!"
     new "(ルイズ、ナイスだ!)"
 
-    old "But could she really be Takanagi-san? If that's the case… how did she end up in this world…"
+    old "But is it really Takanagi-san? If it is… how did she get here?"
     new "(でも、本当に彼女は高凪さんなんだろうか? だったら、どうしてこの世界に......)"
 
     old "Well, once she wakes up, I'll be able to figure everything out…"
@@ -335,7 +335,7 @@ translate japanese strings:
     old "Maybe I should go somewhere before going to bed?"
     new "(寝る前にどこかに行ってみようかな?)"
 
-    old "When I was first summoned, I was told, 'Because you're a familiar,' and had to sleep on a pile of straw… and to think how things have changed…"
+    old "When I first got here, Louise made me sleep on straw because I was her familiar…"
     new "(召喚されたばかりの頃は、 使い魔なんだからって言われて、 ワラを敷いて寝てたのに......)"
 
     old "To think I'm actually sharing a bed with Louise!"
@@ -344,79 +344,79 @@ translate japanese strings:
     old "Does this mean she's secretly into me, even just a little? Or is it the exact opposite… and I'm completely out of the running?"
     new "(これは、俺にそこはかとなく気があるって ことなのか? それとも逆に、俺は対象外ってこと?)"
 
-    old "… But whatever. Being able to sleep in a warm bed is just pure bliss, yeah."
+    old "…Oh well. Just getting to sleep in a warm bed is bliss."
     new "(......。 でもまあ、温かいベッドで寝られるのは 単純に幸せだよな、うん)"
 
-    old "Yeah. It might be completely normal for Louise, but for me… two moons is anything but ordinary."
+    old "To Louise, two moons are perfectly normal. To me, though…"
     new "(そう、ルイズには当たり前のことだけど、 月が2つあるのは、俺にとっては当たり前 じゃないんだ)"
 
-    old "It really hits me all over again… this truly is another world."
+    old "It hits me all over again… I really am in another world."
     new "(改めて思うけど、ここは異世界なんだな)"
 
-    old "And now a classmate has actually appeared in this other world… What on earth is going on…?"
+    old "And now one of my classmates has turned up here… How is that even possible?"
     new "(その異世界にクラスメイトが現れた......。 一体、どういうことなんだろう......)"
 
-    old "Wait, I'm still sleeping in the same bed as Louise!!"
+    old "Wait a second! I'm still in bed with Louise!"
     new "(って、俺まだルイズと一緒のベッドで 寝てるわけですがー!!)"
 
     old "S-scary… It's terrifying how she's still smiling…"
     new "(こ、怖い......笑顔のままなのが怖い......)"
 
-    old "W-w-why the hell is Louise sleeping while clinging to me!?"
+    old "W-w-why is Louise hanging on to my shirt in her sleep?!"
     new "(ななな、なんでルイズのやつ、 俺の服を掴みながら寝てるんだ!?)"
 
-    old "Come to think of it, I wonder why Siesta came at this time?"
+    old "Come to think of it, what brings Siesta here so early?"
     new "(そう言えば、なんでシエスタがこんな時間に 来たんだろう?)"
 
-    old "What am I supposed to do now!?"
+    old "What am I supposed to do now?!"
     new "(俺はどうしたらいいんだー!?)"
 
-    old "Kirche and Tabitha are Louise's classmates, having arrived as exchange students from Germania and Gallia, respectively."
+    old "Kirche and Tabitha are in Louise's class. They both came here to study, Kirche from Germania and Tabitha from Gallia."
     new "(キュルケはゲルマニア、タバサはガリアから の留学生で、ルイズのクラスメイトだ)"
 
-    old "Kirche excels in the fire element of magic. She is known as 'Kirche the Ardent'."
+    old "Kirche's specialty is fire magic. They call her Kirche the Ardent."
     new "(キュルケは、火の系統の魔法が得意。 二つ名は「微熱のキュルケ」)"
 
-    old "She and Louise are simply on bad terms because of some ongoing friction over family lineage or place of origin."
+    old "She and Louise just can't get along. Something to do with their families or where they come from."
     new "(ルイズとは、家柄だか、出身地やらの いざこざでどうにも仲が悪い)"
 
-    old "Tabitha excels in the wind element of magic. She is known as 'Tabitha the Snowstorm'."
+    old "Tabitha's specialty is wind magic. They call her Tabitha the Snowstorm."
     new "(タバサは風の系統の魔法が得意。 二つ名は「雪風のタバサ」)"
 
-    old "Always taciturn and devoid of expression. What goes on in her mind is a mystery. Yet, she and Kirche are surprisingly close…"
+    old "She hardly says a word, and her face never gives a thing away. I can never tell what she's thinking. She and Kirche get along great, though…"
     new "(いつも無口で無表情。 何を考えているのか、分からない。 でも、キュルケとは仲がいいんだよな......)"
 
-    old "Kirche being curious is one thing, but it's rare for Tabitha, who is always quietly reading a book, to actually show up."
+    old "I can see why Kirche's here. She's curious about everything. But Tabitha? She's usually got her nose buried in a book."
     new "(好奇心旺盛なキュルケはともかく、 いつも黙って本を読んでるタバサが 顔を出すのは珍しいよな)"
 
     old "I wonder why they came here…"
     new "(なんでここに来たんだろう......)"
 
-    old "She looks bewildered, unable to make sense of what's going on. Not surprising, though."
+    old "She looks lost. I can't blame her. She has no idea what's going on."
     new "(状況が把握できなくて戸惑ってるようだな。 当然だろうけど)"
 
-    old "A round mirror… The same as what happened to me."
+    old "A round mirror… Just like when I came here."
     new "(丸い鏡......俺の時と同じだ)"
 
-    old "Wh-what is going on here!? I'm surrounded by something soft and warm… This is, this situation is……!"
+    old "Wh-what's going on?! Something soft and warm on every side… This is… This is…!"
     new "(な、なんだこの状況!? 柔らかくて暖かいものに囲まれて...。 これは、この状況は......!)"
 
-    old "Even if you say that…"
+    old "Easy for him to say…"
     new "(って言われてもなあ)"
 
-    old "If I tell the truth, I’ll give Haruna away, so I can't really say anything…"
+    old "I can't very well tell him the truth. That'd give Haruna away…"
     new "(正直に話そうとすると、 春奈のことがばれちまうから、 話すに話せないし......)"
 
-    old "Hmm, as expected of the Headmaster."
+    old "Hmm. That's our headmaster for you."
     new "(うーむ、さすが学院長)"
 
-    old "You've figured out at a glance that the magic that destroyed Siesta's room was Louise's, and you're trying to get an explanation or a confession from her!"
+    old "One look and he knew it was Louise's spell that wrecked Siesta's room. Now he's trying to get her to explain… or confess!"
     new "(シエスタの部屋を破壊した魔法が、 ルイズのものだと一目で見抜いて、 説明あるいは自白させようというつもりか!)"
 
-    old "Well, that's true. She can't really say, 'I let magic get out of control out of some inexplicable jealousy.'"
+    old "Well, of course. She can hardly say she got jealous over nothing and lost control of her magic."
     new "(ま、そりゃそうか。 わけの分からんヤキモチやいて魔法を 暴走させましたとは言えないもんな)"
 
-    old "For some reason, I get the sense that the Headmaster knows it all and is feigning ignorance… Conveniently enough, though."
+    old "I get the feeling the headmaster knows exactly what happened and is just playing dumb… Fine by me, though."
     new "(なんか学院長、実は全部知っててとぼけてる 気がするなあ......その方が都合がいいけど)"
 
     old "What a relief…"
@@ -428,7 +428,7 @@ translate japanese strings:
     old "I just hope nothing goes wrong…"
     new "(何も起きなければいいんだけどな......)"
 
-    old "What are you talking about…?"
+    old "Her best at what…?"
     new "(何をだよ......)"
 
     old "I don't really understand it, but… I guess I should stay on her good side for now."
@@ -455,19 +455,19 @@ translate japanese strings:
     old "Why is she getting so mad anyway, she's such a weirdo…"
     new "(何怒ってるんだよ、変な奴......)"
 
-    old "Guiche is Louise's classmate. He specializes in Earth system magic. He's known as 'Guiche the Bronze'."
+    old "Guiche is in Louise's class. He specializes in earth magic, and they call him Guiche the Bronze."
     new "(ギーシュは、ルイズのクラスメイト。 土の系統の魔法が得意。 二つ名は「青銅のギーシュ」)"
 
     old "He's a womanizer and a show-off, but you just can't hate the guy."
     new "(女たらしで、キザだが、 どうにも憎めないヤツだ)"
 
-    old "Unable to retort, just stewing in rage. I need to make a run for it before things blow up."
+    old "She's got no comeback, so she's just seething. I'd better get out of here before she explodes."
     new "(言い返せなくて怒りを溜め込んでるなあ。 爆発しないうちに逃げたいぞ、俺は)"
 
     old "Classes… They’re useless to me. It’s just lessons on this world’s magic and history, after all."
     new "(授業って、俺には役に立たない この世界の魔法や歴史の授業ばかり なんだよね)"
 
-    old "Sorry to Louise, but I think I’ll take a short walk."
+    old "Sorry, Louise, but I think I'll slip out for a bit."
     new "(ルイズには悪いけど、 ちょっと出かけてきますか)"
 
     old "Let's see what's written here… I suppose I'll just borrow it for a moment."
@@ -1404,13 +1404,13 @@ translate japanese strings:
     old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     new "（お姫さま……真面目なだけに、　こういうときは辛いんだろうな……）"
 
-    old "Right, if I leave her alone she'll only make a fuss — maybe I'll call on my master."
+    old "My master'll only complain if I ignore her. Maybe I'll go see what she's up to."
     new "（そうだな、放っとくとなにかとうるさいし、 / ここはご主人様に声かけてみるか）"
 
-    old "Right, if she's done with work for now, maybe I'll invite Siesta."
+    old "If Siesta's got the day off, maybe I'll ask her along."
     new "（そうだな、仕事が休みのようなら、 / シエスタを誘ってみるか）"
 
-    old "Right, it's such nice weather today — maybe I'll invite Tabitha and go outside for once."
+    old "It's such a nice day. Maybe I'll ask Tabitha to come out for a walk with me for a change."
     new "（そうだな、こんないい天気だし、 / たまにはタバサも誘って外に出てみようかな）"
 
     old "Right, since I've got the chance, maybe I'll invite Kirche."

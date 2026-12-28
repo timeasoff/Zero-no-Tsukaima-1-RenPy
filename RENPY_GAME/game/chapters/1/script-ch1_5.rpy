@@ -9,7 +9,7 @@ label ch1_5:
     s "I'd better get everything ready for washing up before Louise wakes up… {i}yawns{/i}."
 
     voice "ch1.5_s_003"
-    s "Ah… But this bed, which I haven't slept in for a long time, is so comfortable… I can't get up…"
+    s "Ah… It's been so long since I slept in a real bed… It's so comfy I can't make myself get up…"
 
     
     $ fade_fx("louise_room")
@@ -26,10 +26,10 @@ label ch1_5:
     voice "ch1.5_s_005"
     s "Eh, Siesta?"
 
-    th "Wait, I'm still sleeping in the same bed as Louise!!"
+    th "Wait a second! I'm still in bed with Louise!"
 
     voice "ch1.5_si_002"
-    si "I'm sorry to bother you so early in the morning, but actually, about last night…"
+    si "I'm sorry to bother you so early. It's about last night…"
 
     $ fade_fx("si_wakeup", new_music="t29", type="cg")
     pause(2)
@@ -46,19 +46,19 @@ label ch1_5:
     s "Ah, no, wait!"
 
     voice "ch1.5_s_008"
-    s "I don't know what kind of misunderstanding you've got, but there's no romance, no {i}'moe'{/i} moments, or anything like that you're imagining."
+    s "I don't know what you're imagining, Siesta, but there's no romance, no {i}lovey-dovey stuff{/i}, nothing like that going on!"
 
     voice "ch1.5_s_009"
-    s "It's hard to sleep on the straw that is technically my proper bed, right?"
+    s "You know how I usually sleep on straw? Well, it's not exactly comfortable, is it?"
 
     voice "ch1.5_s_010"
-    s "Then my master told me to get into the corner of the bed, so I just did what I was told…"
+    s "So my master told me to take the edge of the bed, and I just did as I was told…"
 
     voice "ch1.5_s_011"
-    s "See, if I don't obey, I'll get punished, you know."
+    s "You know what happens if I disobey. I get punished!"
 
     voice "ch1.5_s_012"
-    s "So I was like, 'this is annoying,' but I still got into the same bed anyway. Just thinking to myself, {i}'man, this is a pain…'{/i} or whatever."
+    s "So even though I really didn't want to, I got into bed with her. And I was thinking, {i}'Oh, what a pain…'{/i} Or something like that."
 
     pause(1)
     $ dissolve_fx("si_wakeup_2", type="cg")
@@ -69,12 +69,12 @@ label ch1_5:
     th "S-scary… It's terrifying how she's still smiling…"
 
     voice "ch1.5_si_006"
-    si "I get all that. But then, what about that hand tightly gripping your clothes, Saito-san?"
+    si "I understand that much. But then whose hand is that clutching your shirt, Saito-san?"
 
     voice "ch1.5_s_013"
     s "Eh!?{#e}"
     
-    th "W-w-why the hell is Louise sleeping while clinging to me!?"
+    th "W-w-why is Louise hanging on to my shirt in her sleep?!"
 
     voice "ch1.5_s_014"
     s "Th-th-this!"
@@ -90,16 +90,16 @@ label ch1_5:
     menu:
         "Louise is just half-asleep!":
             voice "ch1.5_s_016"
-            s "That Louise is just half-asleep…"
+            s "Louise is just holding on to me in her sleep…"
 
             voice "ch1.5_s_017"
-            s "If this keeps up, I might be stuck in bed for the rest of my life, hehe… Or so I could say… How does that sound?"
+            s "At this rate, I'll never get out of bed. Heh heh… Something like that… Buying it?"
 
             voice "ch1.5_si_008"
-            si "That must be a dreadful situation."
+            si "Oh dear. How awful for you."
 
             voice "ch1.5_si_009"
-            si "How on earth did he manage to catch the attention of Miss Vallière… I'm quite curious."
+            si "I wonder how you managed to win over Miss Vallière of all people… I really am curious."
 
             voice "ch1.5_s_018"
             s "S-Siesta…"
@@ -108,7 +108,7 @@ label ch1_5:
             l "Mmm…"
 
             voice "ch1.5_s_019"
-            s "Ah, looks like Louise is waking up."
+            s "Oh, is Louise waking up too?"
 
             voice "ch1.5_l_002"
             l "Mmm… {i}yaaaawn{/i}… Huh, Saito…?"
@@ -117,10 +117,10 @@ label ch1_5:
             $ result = "WAKE UP!"
 
             voice "ch1.5_s_029"
-            s "Uh, um. In a situation like this, rather than me saying it, it's probably better to let Louise herself explain it, yeah."
+            s "Uh… You know what? I think I'd better let Louise explain this herself."
 
             voice "ch1.5_s_030"
-            s "Hey, Louise, Louise! I'm begging you, wake up and explain this situation! Or rather, prove my innocence!"
+            s "Louise! Hey, Louise! Please wake up and explain what's going on! I mean, prove I'm innocent!"
 
             voice "ch1.5_l_006"
             l "Mmm… mm…"
@@ -138,18 +138,18 @@ label ch1_5:
             $ tndl(30)
 
             voice "ch1.5_s_032"
-            s "Lu-, Louise!? Wait a minute, there's a limit to sleep-hugging! Don't cling to me, don't squeeze me!"
+            s "L-Louise?! Hey, I know you're half asleep, but this is too much! Let go! Stop squeezing me!"
 
             voice "ch1.5_si_017"
             si "Sa… Saito-san…"
 
             voice "ch1.5_s_033"
-            s "!!!!! Wait, Siesta, I swear it's a misunderstanding!"
+            s "Wait, Siesta! You've got it all wrong, I swear!"
 
             voice "ch1.5_si_018"
             si "To think that you and Miss Vallière had become that close… I had no idea at all."
 
-            th "What am I supposed to do now!?"
+            th "What am I supposed to do now?!"
 
             voice "ch1.5_l_002-2"
             l "Mmm… {i}Yawns{/i}… Huh, Saito…?"
@@ -161,7 +161,7 @@ label ch1_5:
             s "At this juncture, it is my intention to prove my innocence through the testimony of a third party!"
 
             voice "ch1.5_si_012"
-            si "A third party…? But currently, there is no one else in this room besides Saito-san, myself, and Miss Vallière."
+            si "A third party…? But there's only you, me and Miss Vallière here, Saito-san."
 
             voice "ch1.5_s_022"
             s "I have my partner with me! Hey, Derf!"
@@ -170,16 +170,16 @@ label ch1_5:
             d "What's up, partner? What do you need from me this early in the morning?"
 
             voice "ch1.5_d_002"
-            d "Hold on, what's going on here? Sneaking around with a village girl in a noble's bedroom? You're as reckless as ever, partner."
+            d "Well, well! A secret tryst with a village girl in a noblewoman's room? You sure like living dangerously, partner!"
 
             voice "ch1.5_si_013"
-            si "W-What!? No, I'm not mentally ready for something like that!"
+            si "W-what?! But I'm not ready for that yet!"
 
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
 
             voice "ch1.5_s_023"
-            s "That's not it! Don't say things that will be completely misunderstood!"
+            s "No! Don't make it sound like that!"
 
             voice "ch1.5_d_003"
             d "Tch, what a drag. Anyway, what do you really need?"
@@ -191,7 +191,7 @@ label ch1_5:
             d "Yeah, I suppose."
 
             voice "ch1.5_s_025"
-            s "Sorry to ask, but could you vouch for my innocence to Siesta?"
+            s "Do me a favor, will you? Tell Siesta I'm innocent."
 
             voice "ch1.5_d_005"
             d "Eh?{#e?}"
@@ -200,13 +200,13 @@ label ch1_5:
             s "I'm begging you. My honor is on the line."
 
             voice "ch1.5_d_006"
-            d "My, my. You're as stubbornly by-the-book as always, partner. Oh well, whatever."
+            d "Well, aren't you a stickler for doing things right, partner? All right, then."
 
             voice "ch1.5_d_007"
-            d "The noble girl gave my partner permission to use the bed."
+            d "The young noblewoman gave my partner permission to sleep in her bed."
 
             voice "ch1.5_d_008"
-            d "She told him he could share the bed as long as he stuck to the corner. And I ain't making this up."
+            d "Said he could share it with her if he didn't mind sleeping on the edge. That's the honest truth."
 
             voice "ch1.5_si_014"
             si "…Is that really true?"
@@ -218,16 +218,16 @@ label ch1_5:
             d "Well, naturally. Though what dirty thoughts my partner had when he got into that bed is none of my business."
 
             voice "ch1.5_s_027"
-            s "Like I said! Stop adding unnecessary commentary!"
+            s "Hey! You could've left that part out!"
 
             voice "ch1.5_l_001-2"
             l "Mmm…"
 
             voice "ch1.5_s_028"
-            s "Huh? Louise, did you wake up?"
+            s "Oh, Louise, are you awake?"
 
             voice "ch1.5_l_005"
-            l "{i}Yawns{/i}… Ugh, you're so noisy first thing in the morning, Saito. Now I've ended up waking up because of you…"
+            l "{i}Yawns{/i}… What are you making such a racket for this early, Saito? You woke me up…"
 
     $ fade_fx("louise_room")
     pause(1)
@@ -235,23 +235,23 @@ label ch1_5:
     if result == "WAKE UP!":
         $ show_sprites(("l 4 angry", "s 5 sad"))
         voice "ch1.5_l_008"
-        l "…Wait, huh!? Why are you clinging to me!?"
+        l "…Wait, what?! Why are you hugging me?!"
 
         voice "ch1.5_s_034"
-        s "Wha-!? N-No, that's wro…!"
+        s "Whaaat?! N-no, I wasn't…!"
 
         $ scene_fx("hit flash", sound="sfx_0087", duration=(0.3, 3), sprites=("s 5 sad", "si 1 sad"))
         pause(1)
 
         voice "ch1.5_s_035"
-        s "A-Anyway, at least my name has been cleared, right?"
+        s "S-so that clears my name, right?"
 
         voice "ch1.5_si_019"
-        si "Y-Yes… I sincerely apologize for having doubted you."
+        si "Y-yes… I'm terribly sorry I doubted you."
 
         $ show_sprites(("l 4 angry", "si 1 sad",))
         voice "ch1.5_l_009"
-        l "Geez, that's fine now, whatever! More importantly, why is Siesta in my room!?"
+        l "Oh, enough about that! What's Siesta doing in my room, anyway?!"
     else:
         $ show_sprites(("l 4 angry", "si 1",))
         pause(0.5)
@@ -260,28 +260,28 @@ label ch1_5:
             voice "ch1.5_l_003-2"
         else:
             voice "ch1.5_l_003"
-        l "Wait… wha-!? Why is Siesta in my room!?"
+        l "Wait… what?! What's Siesta doing in my room?!"
 
-    th "Come to think of it, I wonder why Siesta came at this time?"
+    th "Come to think of it, what brings Siesta here so early?"
 
     $ show_sprites(("l 4 angry", "si 1"))
     voice "ch1.5_si_010"
-    si "Right. I came regarding that girl."
+    si "Oh, right! I came to tell you about that girl."
 
     $ show_sprites(("s 5 angry", "si 1"))
     voice "ch1.5_s_038"
     s "Eh?{#e?}"
 
     voice "ch1.5_si_011"
-    si "That girl woke up just now. So, I thought I should come and inform Saito-san and Miss Vallière…"
+    si "She just woke up! I thought I'd come and let you and Miss Vallière know, Saito-san…"
 
     $ show_sprites(("s 5 happy", "si 1"))
     voice "ch1.5_s_036"
-    s "Really!? Got it, I'll go right away!"
+    s "Really?! I'll be right there!"
 
     $ show_sprites(("l 4 angry", "si 1"))
     voice "ch1.5_l_010"
-    l "Eh, ah, wait a sec, Saito!? Wait until I get changed!!"
+    l "H-hey, Saito! Wait for me to get dressed!"
 
     $ show_sprites(("l 4 angry", "si 1 angry"))
     voice "ch1.5_si_020"

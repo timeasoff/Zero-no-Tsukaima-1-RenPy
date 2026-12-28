@@ -2,11 +2,11 @@
 label ch1_9:
     $ fade_fx("louise_room", new_music="t18", sprites=("l 1"), duration=2)
     voice "ch1.9_l_001"
-    l "Right then, everyone is assembled."
+    l "Well, everyone's here, then."
 
     $ show_sprites(("k 1", "t 1"), anim_in="slide_right", anim_out="slide_right")
     voice "ch1.9_k_001"
-    k "Yes, everyone has gathered."
+    k "Yes, we're all here."
 
     t "…"
 
@@ -20,18 +20,18 @@ label ch1_9:
 
     $ show_sprites(("g 2 shy", "m 4 angry"))
     voice "ch1.9_m_001"
-    m "Guiche! You're drooling over every girl you see again!"
+    m "Guiche! There you go again, flirting with every girl you see!"
 
     $ show_sprites(("g 2 happy", "m 4 angry"))
     voice "ch1.9_g_002"
-    g "Oh my, are you jealous? My dear Montmorency."
+    g "Oh, are you jealous, my dear Montmorency?"
 
     voice "ch1.9_g_003"
     g "But don't worry. My heart will never forget you."
 
     $ show_sprites(("g 2 happy", "m 1 angry"))
     voice "ch1.9_m_002"
-    m "All you do is say you won't forget me, but then you're immediately checking out other girls! How am I supposed not to worry after that?"
+    m "You may not forget me, but that doesn't stop your eyes from wandering! How is that supposed to reassure me?"
 
     $ show_sprites(("g 2 happy", "s 1 angry"))
     voice "ch1.9_s_001"
@@ -39,7 +39,7 @@ label ch1_9:
 
     $ show_sprites(("g 1 sad", "s 1 angry"))
     voice "ch1.9_g_004"
-    g "What an impolite tone. I'm offering to lend you my strength, so you shouldn't speak to me like that."
+    g "How rude! Is that any way to speak to someone who's offering to help?"
 
     $ show_sprites(("g 1 sad", "l 1 sad"))
     voice "ch1.9_l_002"
@@ -51,23 +51,23 @@ label ch1_9:
 
     $ show_sprites(("g 1 angry", "k 1"))
     voice "ch1.9_k_002"
-    k "Yes, yes. That's enough commotion."
+    k "All right, all right. That's enough of that."
 
     voice "ch1.9_k_003"
-    k "First, we need to decide where she should stay… That's the biggest problem."
+    k "First things first… Where's she going to stay? That could be a problem."
 
     $ show_sprites(("g 1 angry", "s 3 sad"))
     voice "ch1.9_s_002"
-    s "Where she should stay… Can't it be here?"
+    s "Where's she going to stay? What's wrong with here?"
 
     $ show_sprites(("g 2", "s 3 sad"))
     voice "ch1.9_g_006"
-    g "Hiding a commoner in secret is a serious matter. In any case, it seems to me that this situation is beyond our capabilities."
+    g "Keeping a commoner hidden won't be easy. I rather doubt we can manage it on our own."
 
 
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch1.9_l_003"
-    l "Oh, it's fine. We'll have this girl leave right away."
+    l "Oh, don't worry. I'll ask her to leave right away."
 
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch1.9_s_003"
@@ -94,7 +94,7 @@ label ch1_9:
 
             $ show_sprites(("l 1 angry", "s 3 angry"))
             voice "ch1.9_s_006-2"
-            s "You want to leave her all alone in this world! That's exactly what I mean when I say 'awful'!"
+            s "You're going to leave her to fend for herself in a world she doesn't know! That's what's awful!"
 
         "Come on, can't something be done about that?":
             $ show_sprites(("l 1 angry", "s 3 sad"))
@@ -105,27 +105,27 @@ label ch1_9:
             l "What do you mean by 'something'?"
 
             voice "ch1.9_l_006"
-            l "Do you seriously think we're capable of hiding a commoner? That's just unrealistic."
+            l "You expect us to hide a commoner here all by ourselves? We can't do that."
 
             voice "ch1.9_s_006"
-            s "B-but isn't that cruel?"
+            s "B-but don't you feel sorry for her?"
 
             $ update_sympathy(10, char_key="louise")
             $ tndl(30)
 
     $ show_sprites(("l 1", "s 3 angry"))
     voice "ch1.9_l_007"
-    l "Actually, we brought this girl to the academy to look after her, since she had passed out on the road."
+    l "We found her unconscious by the road and brought her to the Academy to look after her, right?"
 
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch1.9_s_007"
     s "W-well, yeah. That's true, but…"
 
     voice "ch1.9_l_008"
-    l "She seems to have recovered after resting for the night, so it is improper for an outsider to remain at the academy."
+    l "She seems to be feeling better after a good night's sleep. What business does an outsider have staying at the Academy now?"
 
     voice "ch1.9_l_009"
-    l "Am I saying something wrong?"
+    l "Am I wrong?"
 
     voice "ch1.9_s_008"
     s "T-That's… Your logic isn't wrong, but… but that's just heartless!"
@@ -143,7 +143,7 @@ label ch1_9:
 
     $ show_sprites(("l 1 angry", "si 1 sad"))
     voice "ch1.9_si_001"
-    si "U-Um, Saito-san, Miss Valliere, please calm down."
+    si "P-please, Saito-san, Miss Vallière, calm down."
 
     $ show_sprites(("l 1 angry", "k 4"))
     voice "ch1.9_k_004"
@@ -158,26 +158,26 @@ label ch1_9:
 
     $ show_sprites(("l 1 angry", "k 1 happy"))
     voice "ch1.9_k_006"
-    k "Are you trying to kick her out just because Saito is so devoted to her?"
+    k "Are you trying to get rid of her because Saito's so taken with her?"
 
     $ show_sprites(("l 3 angry", "k 1 happy"))
     voice "ch1.9_l_013"
-    l "Wha…! I-I-I don't mean it like that!"
+    l "Wha…! Th-th-that's not it at all!"
 
     $ show_sprites(("l 3 angry", "k 1"))
     voice "ch1.9_k_007"
-    k "After all, sheltering her doesn't mean we can keep it up indefinitely, right?"
+    k "It's not as if we'd have to hide her forever, is it?"
 
     voice "ch1.9_k_008"
-    k "Still, that level of desperation is nothing short of jealousy!"
+    k "So why else would you be so desperate to get rid of her? You're jealous!"
 
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch1.9_l_014"
-    l "That can't be! Why would I be jealous of this Saito!"
+    l "No way! Why would I get jealous over Saito of all people?!"
 
     $ show_sprites(("l 1 angry", "k 1 happy"))
     voice "ch1.9_k_009"
-    k "Then that's fine. Even if it's just for a while, why not shelter her?" 
+    k "Then what's the problem? Why not hide her here for a little while?"
 
     $ show_sprites(("l 1 sad", "k 1 happy"))
     voice "ch1.9_l_015"
@@ -189,7 +189,7 @@ label ch1_9:
 
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch1.9_l_016"
-    l "Fine! We just need to hide her for a while, right!"
+    l "All right, all right! We'll hide her for a while. Happy now?"
 
     $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch1.9_k_010"
@@ -220,15 +220,15 @@ label ch1_9:
     s "Eh?{#e?}"
 
     voice "ch1.9_g_008"
-    g "I'm just saying that, just like Louise, she might have a master who summoned her."
+    g "I mean, maybe someone summoned her, just like Louise summoned you."
 
     $ show_sprites(("g 1", "s 1"))
     voice "ch1.9_s_015"
-    s "Ah… I see. That possibility does exist, doesn't it." 
+    s "Oh… Right. I guess that's possible, too."
 
     $ show_sprites(("g 1", "l 1 angry"))
     voice "ch1.9_l_017"
-    l "So you're saying the people who attacked us are actually the mages who summoned her, or their subordinates?"
+    l "So you think we were attacked by the mage who summoned her, or by his men?"
 
     $ show_sprites(("g 2 angry", "l 1 angry"))
     voice "ch1.9_g_009"
@@ -236,7 +236,7 @@ label ch1_9:
 
     $ show_sprites(("g 2 angry", "s 3 happy"))
     voice "ch1.9_s_016"
-    s "Well, it's nothing you need to worry about." 
+    s "Well, you don't need to know about that."
 
     $ show_sprites(("k 1 angry", "s 3 happy"))
     voice "ch1.9_k_011"
@@ -246,7 +246,7 @@ label ch1_9:
     voice "ch1.9_s_017"
     s "A special ability… like mine?"
 
-    th "My special ability as a familiar, the power to master any weapon… Could Haruna have that kind of ability too…?"
+    th "As a familiar, I can wield any weapon… Could Haruna have a special ability like that too?"
 
     $ show_sprites(("m 1 angry", "s 3 angry"))
     voice "ch1.9_m_003"
@@ -258,7 +258,7 @@ label ch1_9:
 
     $ show_sprites(("m 1", "l 1"))
     voice "ch1.9_m_004"
-    m "Yes. That is for sure."
+    m "Yes, I'm sure of it."
 
     $ show_sprites(("m 1", "s 3 sad"))
     voice "ch1.9_s_018"
@@ -287,17 +287,17 @@ label ch1_9:
 
             $ show_sprites(("m 4 angry", "s 1"))
             voice "ch1.9_m_005"
-            m "How rude. I looked properly, all over her body. But there was no crest anywhere."
+            m "How rude! I checked her from head to toe. There wasn't a mark anywhere."
 
             $ show_sprites(("m 4 angry", "g 1 shy"))
             voice "ch1.9_g_010"
             g "W-what, h-her whole body?"
 
             voice "ch1.9_g_011"
-            g "Th-then, Montmorency, you looked at every single corner of this girl's body, didn't you?"
+            g "Th-then, Montmorency, you examined every inch of her?"
 
             voice "ch1.9_g_012"
-            g "With your own eyes, leaving nothing unseen!"
+            g "You saw it all with your own eyes!"
 
             $ show_sprites(("m 1 sad", "g 1 shy"))
             voice "ch1.9_m_006"
@@ -305,11 +305,11 @@ label ch1_9:
 
             $ show_sprites(("m 1 sad", "g 2 shy"))
             voice "ch1.9_g_013"
-            g "Aaaah. What an exquisite scenario! Ah, why wasn't I there too!"
+            g "Oh, what a delightful thought! Why, oh why wasn't I there?!"
 
             $ show_sprites(("m 4 angry", "g 2 shy"))
             voice "ch1.9_m_007"
-            m "If you were there, I'd have thrown you out of the room!"
+            m "If you'd been there, I'd have thrown you out!"
 
             $ show_sprites(("m 4 angry", "s 3 shy"))
             th "Right, so while I was waiting out in the hall, Montmorency was up to that… Ah, I feel a nosebleed coming on."
@@ -331,11 +331,11 @@ label ch1_9:
             l "I can't say for sure, but that seems to be the case."
     $ show_sprites(("k 1", "s 1",))
     voice "ch1.9_s_022"
-    s "Well, but if we hear her full story, it might give a clue on how to return to Japan."
+    s "Still, if we hear her side of the story, we might find a way for both of us to get back to Japan."
 
     $ show_sprites(("k 1", "s 3 happy"))
     voice "ch1.9_s_023"
-    s "Anyway, I'll do whatever I can to help. So let's cheer up."
+    s "Anyway, I'll help however I can. So keep your chin up."
 
     $ show_sprites(("ha 1 shy", "s 3 happy"))
     voice "ch1.9_ha_003"
@@ -355,34 +355,34 @@ label ch1_9:
 
     $ show_sprites(("k 4 happy"), anim_out="slide_right")
     voice "ch1.9_k_012"
-    k "Oh my. It seems things are going to get quite interesting from here on out."
+    k "Oh my. This is going to get interesting, isn't it?"
 
     $ show_sprites(("g 2", "k 4 happy"))
     voice "ch1.9_g_014"
-    g "Eh? What is?"
+    g "Huh? What is?"
 
     $ show_sprites(("g 2", "k 1"))
     voice "ch1.9_k_013"
-    k "No, it's just my own business." 
+    k "Oh, nothing. Just thinking out loud."
 
     $ fade_fx("sky_night", new_music="t17", type="cg")
     voice "ch1.9_unk_001"
     unk "What's the situation with that girl?"
 
     voice "ch1.9_unds_001"
-    unds "We found her collapsed on the road, but before we could make contact, a pair got to her first. We engaged in battle and were defeated." 
+    unds "We found her unconscious on the road, but two people reached her before we did. We engaged them and lost."
 
     voice "ch1.9_unk_002"
     unk "Two people?"
 
     voice "ch1.9_unds_002"
-    unds "Yes, a young noble girl and a commoner with an intelligence sword."
+    unds "Yes. A young noblewoman and a commoner armed with an Intelligence sword."
 
     voice "ch1.9_unds_003"
-    unds "It seems the girl was taken by those two and went to the Tristain Magical Academy."
+    unds "It appears the two of them took her to the Tristain Academy of Magic."
 
     voice "ch1.9_unk_003"
-    unk "Understood. Continue your surveillance as is. We will make our next move when the time is right."
+    unk "Understood. Keep watching them. We'll make our next move when the time is right."
 
     voice "ch1.9_unds_004"
     unds "Yes, sir."

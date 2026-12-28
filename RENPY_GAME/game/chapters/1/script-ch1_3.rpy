@@ -35,10 +35,10 @@ label si_room_ch1_3:
 
     $ show_sprites(("si 1", "s 1"), anim="slide_right")
     voice "ch1.3_si_003"
-    si "What's the matter, Saito? Did you happen to forget something, perhaps?"
+    si "Is something wrong, Saito-san? Did you forget something?"
 
     voice "ch1.3_s_020"
-    s "No, not really… I just felt like dropping by, I guess."
+    s "No, nothing like that…"
 
     $ show_sprites(("si 1", "s 3"))
     voice "ch1.3_s_021"
@@ -46,26 +46,26 @@ label si_room_ch1_3:
 
     $ show_sprites(("si 4 shy", "s 3"))
     voice "ch1.3_si_004"
-    si "Oh, no, not at all! I could never think of you as a bother. I… well, actually, you are more than welcome."
+    si "Oh, no, you're not bothering me at all! I… well, I'm actually very glad you're here."
 
     $ update_sympathy(20, char_key="siesta")
     
     voice "ch1.3_s_022"
-    s "R-really? But I'm sorry about that… dropping a sick person on you so suddenly and all."
+    s "R-really? Still, I'm sorry we brought a sick girl in here without warning."
 
     $ show_sprites(("si 1", "s 3"))
     voice "ch1.3_si_005"
     si "No, please don't worry about that. We help each other out in times of need. Besides, I'm worried too, since she still hasn't woken up."
 
     voice "ch1.3_si_006"
-    si "I'll nurse her whenever I have a free moment from my chores. So please, Saito-san, just go to sleep and don't worry about a thing."
+    si "I'll look after her whenever I get a break from work. You can rest easy, Saito-san."
 
     $ show_sprites(("si 1", "s 1"))
     voice "ch1.3_s_023"
     s "Got it. Thank you, Siesta."
 
     voice "ch1.3_si_007"
-    si "Oh, geez. I've told you time and time again, but please don't worry about it at all, okay?"
+    si "Oh, really, how many times do I have to tell you? Please don't worry about it."
 
     voice "ch1.3_s_024"
     s "Yeah. But I just really felt like I had to thank you, you know?"
@@ -76,24 +76,24 @@ label si_room_ch1_3:
 
     $ show_sprites(("si 1", "s 1"))
     voice "ch1.3_si_009"
-    si "But… This person's hair and skin color. They're the same as Saito-san's and mine, aren't they?"
+    si "But… Have you noticed, Saito-san? Her hair and skin are the same color as ours."
     
     voice "ch1.3_s_025"
     s "Yeah…{#ellip_016_a}"
 
     voice "ch1.3_si_010"
-    si "This is just my imagination… but is this person from the same country as Saito-san and my great-grandfather?"
+    si "It's just a thought, but… could she be from the same country as you and my great-grandfather, Saito-san?"
 
     voice "ch1.3_s_026"
-    s "That is…"
+    s "Let's see…"
 
     menu:
         "You might be right.":
             voice "ch1.3_s_027"
-            s "Probably, that might be the case. But you won't know the details unless you ask the person themselves."
+            s "You might be right. We won't know for sure until we ask her, though."
 
             voice "ch1.3_si_011"
-            si "Is that so… Someone from the same country as Saito-san… Then, Saito-san must be curious too, right?"
+            si "I see… She's from your country, Saito-san… No wonder you're so curious about her."
 
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
@@ -110,7 +110,7 @@ label si_room_ch1_3:
         #neutral
         "I don't really know.{#var2}":
             voice "ch1.3_s_036"
-            s "I wonder… I don't really understand it myself either."
+            s "Hard to say. I'm not sure myself."
 
             $ show_sprites(("si 1 sad", "s 1"))
             voice "ch1.3_si_019"
@@ -121,44 +121,44 @@ label si_room_ch1_3:
 
             $ show_sprites(("si 1 sad", "s 3 sad"))
             voice "ch1.3_s_037"
-            s "Just like Siesta, there's also the possibility that their grandfather or father was from the same country as me. But you won't know unless you ask."
+            s "Or she might be like you, Siesta. Maybe her father or grandfather came from my country. We'll have to ask her."
 
             $ show_sprites(("si 1", "s 3 sad"))
             voice "ch1.3_si_020"
             si "Ah, you're right."
 
 
-        "I doubt it's just a coincidence.":
+        "Maybe it's just a coincidence.":
             $ show_sprites(("si 1", "s 3 sad"))
             voice "ch1.3_s_035"
-            s "I don't think it's a coincidence. I doubt there are many people in the same circumstances as me."
+            s "Maybe it's just a coincidence. There can't be that many people who've been through what I have."
 
             voice "ch1.3_si_018"
             si "I suppose so."
     voice "ch1.3_si_013"
-    si "This hair color and skin color. And also, the clothes from Saito-san's hometown…"
+    si "But her hair, her complexion… And those clothes are from your country, Saito-san…"
 
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch1.3_si_014"
-    si "…That's a bit too much of a coincidence to just be a coincidence, don't you think?"
+    si "…Isn't that a little too much to put down to chance?"
 
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch1.3_s_030"
     s "Yeah. Maybe. But I don't want to get my hopes up just to be let down."
 
     voice "ch1.3_si_015"
-    si "I thought so… You still want to keep hoping, don't you?"
+    si "I thought so… You do want to believe it, don't you?"
 
     voice "ch1.3_s_031"
     s "W-well, I guess. It could be the lead I need to get back to my own world."
 
     voice "ch1.3_si_016"
-    si "Your original world… is that so?"
+    si "…The world you came from…"
 
     
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch1.3_s_032"
-    s "Ah, oh no. Is it already this late?"
+    s "Oh, shoot! Is it that late already?"
 
     $ show_sprites(("si 1 sad", "s 3"))
     voice "ch1.3_s_033"
@@ -169,7 +169,7 @@ label si_room_ch1_3:
     si "Ah, right. Good night, Saito-san."
 
     voice "ch1.3_s_034"
-    s "Ah, good night, Siesta."
+    s "Good night, Siesta."
 
     play sound sfx_0057
     $ ps2_wait_se0()

@@ -1419,14 +1419,14 @@ translate russian strings:
     old "I didn't do anything!"
     new "Я ничего не делал!"
 
-    old "Blame it on Louise"
-    new "Свалить на Луизу"
+    old "Let Louise explain"
+    new "Пусть объяснит Луиза"
 
     old "Try to cover it up yourself"
     new "Попытаться выкрутиться самому"
 
-    old "Blame it on Siesta"
-    new "Свалить на Сиесту"
+    old "Let Siesta explain"
+    new "Пусть объяснит Сиеста"
 
     old "Siesta's Room"
     new "Комната Сиесты"
@@ -1449,8 +1449,8 @@ translate russian strings:
     old "You might be right."
     new "Наверное, так и есть."
 
-    old "I doubt it's just a coincidence."
-    new "Вряд ли это просто совпадение."
+    old "Maybe it's just a coincidence."
+    new "Может, это просто совпадение."
 
     old "I don't really know."
     new "Не знаю точно."
@@ -1471,7 +1471,7 @@ translate russian strings:
     new "Тут нужны показания свидетеля!"
 
     old "I'll wake up Louise and let her explain it herself."
-    new "Разбужу-ка я Луизу, пусть сама все объяснит."
+    new "Разбужу-ка я Луизу, пусть сама всё объяснит."
 
     old "Ask Tabitha"
     new "Спросить у Табиты"
@@ -1492,13 +1492,13 @@ translate russian strings:
     new "Не-а."
 
     old "Can't something be done, Headmaster?"
-    new "Нельзя ли что-нибудь предпринять, директор?"
+    new "Может, вы что-нибудь придумаете, господин ректор?"
 
     old "What about Kirche's room?"
-    new "А как насчет комнаты Кирхе?"
+    new "А как насчёт комнаты Кирхе?"
 
-    old "You can come to my room."
-    new "Можешь прийти в мою комнату."
+    old "You can stay in my room."
+    new "Поживи у меня в комнате."
 
     old "Library"
     new "Библиотека"
@@ -1581,14 +1581,14 @@ translate russian strings:
     old "You'll make an excellent wife."
     new "Из тебя получится отличная жена."
 
-    old "Is that delicious?"
+    old "Is it any good?"
     new "Это вкусно?"
 
-    old "So you're a thrifty person."
-    new "Значит, ты экономная."
+    old "You're pretty thrifty."
+    new "А ты экономная."
 
     old "Let me turn the pages for you."
-    new "Давай я полистаю тебе книгу."
+    new "Давай я буду переворачивать страницы."
 
     old "Let me massage your shoulders."
     new "Давай я помассирую тебе плечи."
@@ -1603,7 +1603,7 @@ translate russian strings:
     new "Что ты обо мне думаешь?"
 
     old "Have you ever truly fallen in love with someone?"
-    new "Ты когда-нибудь по-настоящему влюблялась в кого-нибудь?"
+    new "Ты хоть раз влюблялась по-настоящему?"
 
     old "You were walking outside."
     new "Ты гуляла на улице."

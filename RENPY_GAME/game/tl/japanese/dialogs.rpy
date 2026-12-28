@@ -25999,7 +25999,7 @@ translate japanese strings:
     old "Hey, how'd it go? Is she hurt anywhere? Any signs of illness? Nothing… serious, right?"
     new "なあ、どうだった?どこか怪我してるとか、なにか病気とか、大変なことになってないか?"
 
-    old "Saito, calm down. I gave her a quick check-up, and there's nothing particularly wrong. I think she's just exhausted from built-up fatigue."
+    old "Calm down, Saito. I gave her a quick checkup and couldn't find anything wrong. I think she's just worn out."
     new "サイト、落ち着きなさい。軽く診察したけど、特に異常はないわ。単に疲労がたまってるだけだと思うの。"
 
     old "I didn't do anything! I swear I've never seen her before!"
@@ -26041,13 +26041,13 @@ translate japanese strings:
     old "Yeah."
     new "ああ。"
 
-    old "Wouldn't it be fine to just let her sleep like this?"
+    old "Why don't we just let her sleep?"
     new "このまま寝かせておけばいいんじゃないかしら。"
 
     old "I see… That's a relief. Thanks, Monmon."
     new "そっか......良かった。ありがとな、モンモン。"
 
-    old "My name is Montmorency! I've told you not to make up weird nicknames for me!"
+    old "My name is Montmorency! How many times have I told you not to shorten it like that?"
     new "わたしの名前はモンモランシー!勝手に変な省略しないでって言ってるでしょ。"
 
     old "Ah, yeah. But seriously, thanks."
@@ -26056,34 +26056,34 @@ translate japanese strings:
     old "You're welcome. It's not like I'm under any obligation to do this, but I simply can't abandon someone who's sick."
     new "どういたしまして。わたしが引き受ける義理なんてないんだけど、病人を見捨てる真似なんてできないしね。"
 
-    old "Anyway, Siesta. I apologize for dragging a sick person into the room without warning."
+    old "Oh, and Siesta… I'm sorry we brought a sick girl into your room without any warning."
     new "それより、シエスタ。いきなり部屋に病人を担ぎ込んじゃってすまなかったわね。"
 
-    old "Oh, it's quite alright. Please don't worry about it, Miss Vallière. After all, it's for the sake of helping someone in need."
+    old "Oh, it's quite all right. Please don't worry, Miss Vallière. Someone needed our help, after all."
     new "ああ、いいんです。気にしないでくださいミス・ヴァリエール。困ってる人を助けるためですもの。"
 
-    old "Besides… it's what Saito asked for."
+    old "Besides… Saito-san asked me to."
     new "それに......サイトさんの頼みですし。"
 
     old "…I see."
     new "......ほおお。"
 
-    old "But this girl… I don't recognize her from the academy. Just where on earth did you pick up this commoner?"
+    old "But this girl… I've never seen her at the Academy. Where on earth did you pick up this commoner?"
     new "でも、この娘。学院じゃ見ない顔よね。いったいどこの平民を拾ってきたの?"
 
-    old "Don't just 'eh' at me. I'll have you know I remember the faces of almost all the commoners working at the academy."
+    old "Don't give me that 'eh.' I know practically every commoner who works at the Academy by sight."
     new "え、じゃないわよ。わたしだって、学院で働いてる平民の顔くらいはだいたい覚えてるつもりよ。"
 
-    old "Listen… Saito. Where exactly did you bring this girl from?"
+    old "So, Saito… Where exactly did you find her?"
     new "ねぇ......サイト。この娘、いったいどこから連れてきたの?"
 
     old "Uh, um…"
     new "え、ええと......。"
 
-    old "Um… Louise, what was our story again?"
+    old "Um… How did it happen again, Louise?"
     new "えーと、どうしたんだっけルイズ?"
 
-    old "Um, th-that's right! I met her today when I went out to town. Apparently, she's a commoner from my hometown!"
+    old "Um, oh, r-right! I met her in town today. Apparently she's a commoner from back home."
     new "ええと、そ、そう!今日、街に出たときに会ったんだけど、どうやらわたしの故郷から来た平民らしいの。"
 
     old "She said her purse was stolen on the way and she had nowhere to go, so I thought I'd take her in for a while."
@@ -26107,7 +26107,7 @@ translate japanese strings:
     old "What is it?"
     new "なあに?"
 
-    old "Actually, I'd like to keep her presence here a secret from the others at the academy."
+    old "I'd like you to keep this between us. Don't tell anyone else at the Academy about her."
     new "実は、彼女のことは、学院の他の連中には、秘密にしておいてほしいんだ。"
 
     old "A secret? Why should I have to promise you anything?!"
@@ -26119,7 +26119,7 @@ translate japanese strings:
     old "…Well, fine. I'll keep your secret. Now then, I'm heading back to my room."
     new "......まあ、いいわ。約束してあげる。じゃ、わたしは部屋に戻るわね。"
 
-    old "That's a relief. Saito-san, Miss Vallière."
+    old "What a relief, Saito-san, Miss Vallière!"
     new "良かったですね。サイトさん、ミス・ヴァリエール。"
 
     old "Well, at least her life isn't in danger, right? That's a relief."
@@ -26131,16 +26131,16 @@ translate japanese strings:
     old "Um, um, y-yeah, that's right! I ran into her in town, and she looked like she was going through a lot, so I just brought her along!"
     new "えーと、えーと、そ、そう!街で見かけて、いろいろと大変そうだから連れて来ちゃったんだよ!"
 
-    old "Is that so? But bringing a commoner along so suddenly like that is quite improper, you know."
+    old "Is that so? Still, you can't just bring a commoner here out of the blue. It's simply not done."
     new "そうなの?でも、平民をいきなり連れてくるなんて、非常識ね。"
 
     old "Hahaha. I'm such a naughty boy, huh…"
     new "はははっ。俺は、イケナイ子だなぁ......。"
 
-    old "…Well, I'll do you the favor of just leaving it at that."
+    old "…Well, if you say so. I'll let it slide."
     new "......。ま、そういうことにしておいてあげましょ。"
 
-    old "Um… Siesta, what was our story again?"
+    old "Um… How did it happen again, Siesta?"
     new "えーと、どうしたんだっけシエスタ?"
 
     old "Um, y-yes, that's right! She's a distant relative from my home village."
@@ -26149,16 +26149,16 @@ translate japanese strings:
     old "She ran away from home, so I figured I'd let her stay for a few days."
     new "家出してきたんで、何日か泊めようと思って。"
 
-    old "Hmm… Well, I suppose you're right. You two do have the exact same eye color and everything. If she really is a relative, then I suppose it can't be helped."
+    old "Hmm… Well, you do have the same eyes, for one thing. If she's family, I suppose it can't be helped."
     new "ふーん。まあ、確かに目の色とかそっくりだし、親戚ってことならしょうがないわね。"
 
     old "I'll stay here and look after her. You two should get some rest now."
     new "ここはわたしが看病しておきます。お2人は、もうお休みになってくださいな。"
 
-    old "Is that so? Sorry about that, Siesta. I'm causing you a lot of trouble."
+    old "You will? Sorry to put you to so much trouble, Siesta."
     new "そうか?悪いな、シエスタ。面倒かけちゃって。"
 
-    old "Really, I know I'm causing you extra trouble because of Saito, but I'm counting on you."
+    old "I'm sorry Saito's made so much extra work for you. We're counting on you."
     new "本当に、サイトのせいで余計な面倒をかけちゃうけど、よろしくね。"
 
     old "It's really no trouble at all. I'm just glad I can be of help to Saito-san."
@@ -26167,7 +26167,7 @@ translate japanese strings:
     old "Huh? Ah, th-thanks…"
     new "え。あ、ありがと......。"
 
-    old "Come on, Saito! Siesta went out of her way to be nice about it, so we're heading back to the room!"
+    old "Come on, Saito! Since Siesta's kindly offered to stay, let's go back to our room!"
     new "ほら、サイト!せっかくシエスタがああ言ってくれてるんだから、部屋に戻るわよ!"
 
     old "Hey, wait! Don't pull me so hard! Ow, ow, ow! I said it hurts!"
@@ -26251,10 +26251,10 @@ translate japanese strings:
     old "Hey, Saito. What are you doing over there in the corner of the room?"
     new "ちょっとサイト。なに、部屋の隅に行ってんのよ。"
 
-    old "Huh? I mean, my sleeping spot is just straw on the floor…"
+    old "Huh? But I sleep on the straw on the floor…"
     new "へ?だって、俺の寝床は床のワラ......。"
 
-    old "I-if you don't mind taking the corner, I'll let you sleep in my bed with me!"
+    old "I-if you don't mind sleeping on the edge, I'll let you share my bed!"
     new "す、隅っこでいいなら、一緒にベッドを使わせてあげるわよ!"
 
     old "Huh…? Are you sure?"
@@ -26284,16 +26284,16 @@ translate japanese strings:
     old "It's just that I can see the moon really well from this angle… I just couldn't help myself."
     new "こうすると、月がよく見えるからさ......。つい。"
 
-    old "W-what's with you…? You're suddenly saying all these weird things."
+    old "W-what's gotten into you…? That's a strange thing to say out of the blue."
     new "な、なによ......急に変なこと言い出して。"
 
-    old "Louise. There are two moons in this world, aren't there?"
+    old "Louise, there are two moons in this world, right?"
     new "ルイズ。この世界には月が2つあるんだよな。"
 
-    old "Obviously. You don't need to state the obvious."
+    old "Of course there are. Why say something so obvious?"
     new "そうよ。当たり前のこと言わないでよ。"
 
-    old "Yeah, I guess. To you, it's just completely normal, huh."
+    old "Yeah… I guess it seems perfectly normal to you, huh?"
     new "そうだよなあ。おまえには、当たり前のことなんだよな。"
 
     old "Geez… you're such a weirdo."
@@ -26350,31 +26350,31 @@ translate japanese strings:
     old "Ah, Saito-san? Please, come in."
     new "あ、サイトさん?どうぞ。"
 
-    old "What's the matter, Saito? Did you happen to forget something, perhaps?"
+    old "Is something wrong, Saito-san? Did you forget something?"
     new "どうしたんですか、サイトさん。なにか、忘れ物でも?"
 
-    old "No, not really… I just felt like dropping by, I guess."
+    old "No, nothing like that…"
     new "いや、なんとなく......。"
 
     old "I just wanted to drop by one last time before bed, that's all. Hope I'm not bothering you?"
     new "寝る前にもう一度来ておきたかっただけなんだ。迷惑だったかな?"
 
-    old "Oh, no, not at all! I could never think of you as a bother. I… well, actually, you are more than welcome."
+    old "Oh, no, you're not bothering me at all! I… well, I'm actually very glad you're here."
     new "いえ、そんな、迷惑だなんて。わたしは......その、むしろ大歓迎です。"
 
-    old "R-really? But I'm sorry about that… dropping a sick person on you so suddenly and all."
+    old "R-really? Still, I'm sorry we brought a sick girl in here without warning."
     new "そ、そうか?でも悪かったな。いきなり病人を担ぎ込んだりして。"
 
     old "No, please don't worry about that. We help each other out in times of need. Besides, I'm worried too, since she still hasn't woken up."
     new "いいえ、それは構いません。困った時はお互い様です。それに、目を覚まさないのはやはり心配です。"
 
-    old "I'll nurse her whenever I have a free moment from my chores. So please, Saito-san, just go to sleep and don't worry about a thing."
+    old "I'll look after her whenever I get a break from work. You can rest easy, Saito-san."
     new "仕事の空いた時間だけですが、看護はしますので、サイトさんは安心してお休みください。"
 
     old "Got it. Thank you, Siesta."
     new "そっか。シエスタ、ありがとう。"
 
-    old "Oh, geez. I've told you time and time again, but please don't worry about it at all, okay?"
+    old "Oh, really, how many times do I have to tell you? Please don't worry about it."
     new "もう。何度も言いましたけど、本当に気にしないでくださいね。"
 
     old "Yeah. But I just really felt like I had to thank you, you know?"
@@ -26383,22 +26383,22 @@ translate japanese strings:
     old "…Hehe."
     new "......ふふっ。"
 
-    old "But… This person's hair and skin color. They're the same as Saito-san's and mine, aren't they?"
+    old "But… Have you noticed, Saito-san? Her hair and skin are the same color as ours."
     new "でも......。この方の髪の色や、肌の色。サイトさんやわたしと同じなんですよね。"
 
     old "Yeah…{#ellip_016_a}"
     new "うん......。"
 
-    old "This is just my imagination… but is this person from the same country as Saito-san and my great-grandfather?"
+    old "It's just a thought, but… could she be from the same country as you and my great-grandfather, Saito-san?"
     new "これはわたしの想像なんですが......。この方は、サイトさんや、わたしのひいおじいちゃんと同じ国の方なんでしょうか?"
 
-    old "That is…"
+    old "Let's see…"
     new "それは......。"
 
-    old "Probably, that might be the case. But you won't know the details unless you ask the person themselves."
+    old "You might be right. We won't know for sure until we ask her, though."
     new "たぶん、そうかもしれない。詳しいことは、本人に聞いてみないと分かんないけど。"
 
-    old "Is that so… Someone from the same country as Saito-san… Then, Saito-san must be curious too, right?"
+    old "I see… She's from your country, Saito-san… No wonder you're so curious about her."
     new "そうですか......。サイトさんと、同じ国の人......。それじゃ、サイトさんも気になりますよね。"
 
     old "Eh? W-well, yeah."
@@ -26410,25 +26410,25 @@ translate japanese strings:
     old "I suppose so."
     new "そうですね。"
 
-    old "This hair color and skin color. And also, the clothes from Saito-san's hometown…"
+    old "But her hair, her complexion… And those clothes are from your country, Saito-san…"
     new "この髪の色に肌の色。それに、サイトさんの故郷の服......。"
 
-    old "…That's a bit too much of a coincidence to just be a coincidence, don't you think?"
+    old "…Isn't that a little too much to put down to chance?"
     new "......偶然にしては、ちょっと重なりすぎじゃないでしょうか。"
 
     old "Yeah. Maybe. But I don't want to get my hopes up just to be let down."
     new "うん。そうかもしれない。でも、下手に期待してはずしてもイヤだしさ。"
 
-    old "I thought so… You still want to keep hoping, don't you?"
+    old "I thought so… You do want to believe it, don't you?"
     new "やっぱり......期待していたいんですね......。"
 
     old "W-well, I guess. It could be the lead I need to get back to my own world."
     new "ま、まぁな。俺が元の世界に戻るための手がかりになるかもしれないしね。"
 
-    old "Your original world… is that so?"
+    old "…The world you came from…"
     new "元の世界......、ですか。"
 
-    old "Ah, oh no. Is it already this late?"
+    old "Oh, shoot! Is it that late already?"
     new "あ、いっけね。もうこんな時間か。"
 
     old "Sorry for showing up so late. Anyway, see you tomorrow."
@@ -26437,19 +26437,19 @@ translate japanese strings:
     old "Ah, right. Good night, Saito-san."
     new "あ、はい。おやすみなさい、サイトさん。"
 
-    old "Ah, good night, Siesta."
+    old "Good night, Siesta."
     new "ああ、おやすみ。シエスタ。"
 
-    old "I don't think it's a coincidence. I doubt there are many people in the same circumstances as me."
+    old "Maybe it's just a coincidence. There can't be that many people who've been through what I have."
     new "偶然じゃないかな。さすがに俺と同じような境遇の人間が、何人もいるとは思えないもんな。"
 
-    old "I wonder… I don't really understand it myself either."
+    old "Hard to say. I'm not sure myself."
     new "どうなんだろう。俺にもよく分からない。"
 
     old "Is that so?"
     new "そうなんですか?"
 
-    old "Just like Siesta, there's also the possibility that their grandfather or father was from the same country as me. But you won't know unless you ask."
+    old "Or she might be like you, Siesta. Maybe her father or grandfather came from my country. We'll have to ask her."
     new "シエスタみたいに、お祖父さんやお父さんが俺と同じ国の人だったって可能性もある。やっぱり聞いてみないと分からないさ。"
 
     old "Ah, you're right."
@@ -26563,7 +26563,7 @@ translate japanese strings:
     old "I'd better get everything ready for washing up before Louise wakes up… {i}yawns{/i}."
     new "ルイズが起きる前に、洗顔の準備でもしなきゃ......。ふああ。"
 
-    old "Ah… But this bed, which I haven't slept in for a long time, is so comfortable… I can't get up…"
+    old "Ah… It's been so long since I slept in a real bed… It's so comfy I can't make myself get up…"
     new "ああ...。でも、久しぶりのベッドが心地よくて...、起きることができない......。"
 
     old "Huh…?{#ha}"
@@ -26575,7 +26575,7 @@ translate japanese strings:
     old "Eh, Siesta?"
     new "え、シエスタ?"
 
-    old "I'm sorry to bother you so early in the morning, but actually, about last night…"
+    old "I'm sorry to bother you so early. It's about last night…"
     new "朝早くにすみません、実は昨夜の......。"
 
     old "Ah… G-good morning… Siesta…"
@@ -26587,25 +26587,25 @@ translate japanese strings:
     old "Ah, no, wait!"
     new "あーいや待った!"
 
-    old "I don't know what kind of misunderstanding you've got, but there's no romance, no {i}'moe'{/i} moments, or anything like that you're imagining."
+    old "I don't know what you're imagining, Siesta, but there's no romance, no {i}lovey-dovey stuff{/i}, nothing like that going on!"
     new "どんな誤解をしてるのか分からないけど、シエスタが想像してるようなラブとか、萌えとか、そんなことぜんぜんないから。"
 
-    old "It's hard to sleep on the straw that is technically my proper bed, right?"
+    old "You know how I usually sleep on straw? Well, it's not exactly comfortable, is it?"
     new "俺の本来の寝床であるところのワラじゃ寝づらいだろ?"
 
-    old "Then my master told me to get into the corner of the bed, so I just did what I was told…"
+    old "So my master told me to take the edge of the bed, and I just did as I was told…"
     new "そこで俺のご主人様がベッドの隅っこに入りなさいーっ、ていうから入ったわけで......。"
 
-    old "See, if I don't obey, I'll get punished, you know."
+    old "You know what happens if I disobey. I get punished!"
     new "ほら、言うこと聞かないとお仕置きされるだろ、俺。"
 
-    old "So I was like, 'this is annoying,' but I still got into the same bed anyway. Just thinking to myself, {i}'man, this is a pain…'{/i} or whatever."
+    old "So even though I really didn't want to, I got into bed with her. And I was thinking, {i}'Oh, what a pain…'{/i} Or something like that."
     new "だから嫌だなーとは思ったけど、一緒のベッドに入ったわけ。いやー、困ったなぁ......とか。"
 
     old "…Is that so?"
     new "......へえ?"
 
-    old "I get all that. But then, what about that hand tightly gripping your clothes, Saito-san?"
+    old "I understand that much. But then whose hand is that clutching your shirt, Saito-san?"
     new "そこまでは分かりました。でしたら、サイトさんの服を掴んでいる、それは?"
 
     old "Eh!?{#e}"
@@ -26617,16 +26617,16 @@ translate japanese strings:
     old "Well, the thing is…"
     new "これはだなあ......。"
 
-    old "That Louise is just half-asleep…"
+    old "Louise is just holding on to me in her sleep…"
     new "ルイズのやつが寝ぼけて、俺のことを掴んでるだけで......。"
 
-    old "If this keeps up, I might be stuck in bed for the rest of my life, hehe… Or so I could say… How does that sound?"
+    old "At this rate, I'll never get out of bed. Heh heh… Something like that… Buying it?"
     new "このままだと一生ベッドから出られないかもなー、てへ......。とか......どうっすか?"
 
-    old "That must be a dreadful situation."
+    old "Oh dear. How awful for you."
     new "それは大変ですね。"
 
-    old "How on earth did he manage to catch the attention of Miss Vallière… I'm quite curious."
+    old "I wonder how you managed to win over Miss Vallière of all people… I really am curious."
     new "一体どうやって、あのミス・ヴァリエールの気を引かせたのかなぁ......。気になるなぁ。"
 
     old "S-Siesta…"
@@ -26635,28 +26635,28 @@ translate japanese strings:
     old "Mmm…"
     new "ううーん......。"
 
-    old "Ah, looks like Louise is waking up."
+    old "Oh, is Louise waking up too?"
     new "あ、ルイズも起きたか?"
 
     old "Mmm… {i}yaaaawn{/i}… Huh, Saito…?"
     new "ん......ふわああ......。あれ、サイト......?"
 
-    old "Wait… wha-!? Why is Siesta in my room!?"
+    old "Wait… what?! What's Siesta doing in my room?!"
     new "......って、ええっ!?なんでシエスタがわたしの部屋にいるのよっ!"
 
-    old "Right. I came regarding that girl."
+    old "Oh, right! I came to tell you about that girl."
     new "そうです。あの娘のことで来たんです。"
 
     old "Eh?{#e?}"
     new "え?"
 
-    old "That girl woke up just now. So, I thought I should come and inform Saito-san and Miss Vallière…"
+    old "She just woke up! I thought I'd come and let you and Miss Vallière know, Saito-san…"
     new "あの娘がさっき目を覚ましたんです。それでわたし、サイトさんとミス・ヴァリエールにお知らせしようと思って......。"
 
     old "At this juncture, it is my intention to prove my innocence through the testimony of a third party!"
     new "ここは、第三者の証言をもって俺の無実を証明しようと考える次第であります!"
 
-    old "A third party…? But currently, there is no one else in this room besides Saito-san, myself, and Miss Vallière."
+    old "A third party…? But there's only you, me and Miss Vallière here, Saito-san."
     new "第三者......って、今この部屋にはサイトさんとわたし。ミス・ヴァリエールしかいませんよ。"
 
     old "I have my partner with me! Hey, Derf!"
@@ -26665,13 +26665,13 @@ translate japanese strings:
     old "What's up, partner? What do you need from me this early in the morning?"
     new "なんだよ、相棒。こんな朝っぱらから、俺っちになんの用だい。"
 
-    old "Hold on, what's going on here? Sneaking around with a village girl in a noble's bedroom? You're as reckless as ever, partner."
+    old "Well, well! A secret tryst with a village girl in a noblewoman's room? You sure like living dangerously, partner!"
     new "って、なんでえ。貴族の娘っこの部屋で、村娘と逢い引きかい?相棒も相変わらず命知らずだねえ。"
 
-    old "W-What!? No, I'm not mentally ready for something like that!"
+    old "W-what?! But I'm not ready for that yet!"
     new "え、ええっ!?そんな、わたしまだ心の準備が!"
 
-    old "That's not it! Don't say things that will be completely misunderstood!"
+    old "No! Don't make it sound like that!"
     new "違う!人聞きの悪いこと言うな!"
 
     old "Tch, what a drag. Anyway, what do you really need?"
@@ -26683,19 +26683,19 @@ translate japanese strings:
     old "Yeah, I suppose."
     new "そりゃ、まあな。"
 
-    old "Sorry to ask, but could you vouch for my innocence to Siesta?"
+    old "Do me a favor, will you? Tell Siesta I'm innocent."
     new "すまないけど。俺の無実をシエスタに証明してくれないか。"
 
     old "I'm begging you. My honor is on the line."
     new "頼む。俺の名誉がかかってるんだ。"
 
-    old "My, my. You're as stubbornly by-the-book as always, partner. Oh well, whatever."
+    old "Well, aren't you a stickler for doing things right, partner? All right, then."
     new "なんとまあ。相変わらず律儀な相棒だねえ。ま、いいか。"
 
-    old "The noble girl gave my partner permission to use the bed."
+    old "The young noblewoman gave my partner permission to sleep in her bed."
     new "貴族の娘っこが、相棒にベッドの使用を許可したんだよ。"
 
-    old "She told him he could share the bed as long as he stuck to the corner. And I ain't making this up."
+    old "Said he could share it with her if he didn't mind sleeping on the edge. That's the honest truth."
     new "隅っこでいいなら一緒にベッドを使わせてあげるってな。こいつぁ嘘じゃねえ。"
 
     old "…Is that really true?"
@@ -26707,19 +26707,19 @@ translate japanese strings:
     old "Well, naturally. Though what dirty thoughts my partner had when he got into that bed is none of my business."
     new "ま、もちろん。相棒がどんな下心でベッドに入ったのかまでは、俺の関知するところじゃねえけど。"
 
-    old "Like I said! Stop adding unnecessary commentary!"
+    old "Hey! You could've left that part out!"
     new "だからっ!そこで余計なことを言わない!"
 
-    old "Huh? Louise, did you wake up?"
+    old "Oh, Louise, are you awake?"
     new "あ?ルイズ、起きたのか?"
 
-    old "{i}Yawns{/i}… Ugh, you're so noisy first thing in the morning, Saito. Now I've ended up waking up because of you…"
+    old "{i}Yawns{/i}… What are you making such a racket for this early, Saito? You woke me up…"
     new "ふわああ......。もう、朝からうるさいわよサイト。おかげで目が覚めちゃったじゃ......。"
 
-    old "Uh, um. In a situation like this, rather than me saying it, it's probably better to let Louise herself explain it, yeah."
+    old "Uh… You know what? I think I'd better let Louise explain this herself."
     new "え、えーと。こういう場合は俺が言うより、ルイズ本人に説明させた方がいいよな、うん。"
 
-    old "Hey, Louise, Louise! I'm begging you, wake up and explain this situation! Or rather, prove my innocence!"
+    old "Louise! Hey, Louise! Please wake up and explain what's going on! I mean, prove I'm innocent!"
     new "おい、ルイズ、ルイズ!頼むから起きてこの状況を説明してくれ!っていうか俺の冤罪を証明してくれ!"
 
     old "Mmm… mm…"
@@ -26728,13 +26728,13 @@ translate japanese strings:
     old "Louise! Come on, wake up!"
     new "ルイズ!こらー起きろー!"
 
-    old "Lu-, Louise!? Wait a minute, there's a limit to sleep-hugging! Don't cling to me, don't squeeze me!"
+    old "L-Louise?! Hey, I know you're half asleep, but this is too much! Let go! Stop squeezing me!"
     new "ルっ、ルイズ!?ちょっと待て、寝ぼけるにもほどがあるだろ!抱きつくな、ギュッってするな!"
 
     old "Sa… Saito-san…"
     new "サ......サイトさん......。"
 
-    old "!!!!! Wait, Siesta, I swear it's a misunderstanding!"
+    old "Wait, Siesta! You've got it all wrong, I swear!"
     new "!!!!!待ってシエスタ、本当に誤解なんだ!"
 
     old "To think that you and Miss Vallière had become that close… I had no idea at all."
@@ -26743,25 +26743,25 @@ translate japanese strings:
     old "Mmm… {i}Yawns{/i}… Huh, Saito…?"
     new "ん......ふわああ......。あれ、サイト......?"
 
-    old "…Wait, huh!? Why are you clinging to me!?"
+    old "…Wait, what?! Why are you hugging me?!"
     new "......って、ええっ!?あんたなんでわたしに抱きついてんのよーっ!"
 
-    old "Wha-!? N-No, that's wro…!"
+    old "Whaaat?! N-no, I wasn't…!"
     new "えええっ!?ち、違......!"
 
-    old "A-Anyway, at least my name has been cleared, right?"
+    old "S-so that clears my name, right?"
     new "と、とりあえず、俺の濡れ衣ははらせたよな?"
 
-    old "Y-Yes… I sincerely apologize for having doubted you."
+    old "Y-yes… I'm terribly sorry I doubted you."
     new "は、はい......疑ったりして、申し訳ございません。"
 
-    old "Geez, that's fine now, whatever! More importantly, why is Siesta in my room!?"
+    old "Oh, enough about that! What's Siesta doing in my room, anyway?!"
     new "もう、そのことはいいでしょ、別に!それより、なんでシエスタがわたしの部屋にいるのよっ!"
 
-    old "Really!? Got it, I'll go right away!"
+    old "Really?! I'll be right there!"
     new "本当!?分かった、すぐに行くよ!"
 
-    old "Eh, ah, wait a sec, Saito!? Wait until I get changed!!"
+    old "H-hey, Saito! Wait for me to get dressed!"
     new "え、あ、ちょっとサイト!?わたしが着替えるまで待ちなさいよ!!"
 
     old "Ah, Saito-san. Please wait!"
@@ -26779,16 +26779,16 @@ translate japanese strings:
     old "Ah, um, wait a moment…"
     new "あ、あの、ちょっと待って......。"
 
-    old "Honestly, Darling. Bombarding a woman with questions all at once is a total no-no."
+    old "Really, Darling! You can't just bombard a lady with questions like that."
     new "もう、ダーリン。女性にいっぺんに質問するなんて、ぜんぜんダメよ。"
 
-    old "Be gentler. A man must elegantly lead a woman, you know."
+    old "Gently, now. A gentleman knows how to take the lead with a little grace."
     new "もっと優しく。男性が優雅に女性をリードしてあげないとね。"
 
     old "I-is that so? I'll be careful."
     new "そ、そうなのか。気をつける。"
 
-    old "Hold on a second! Hey, Kirche. What are you doing here?"
+    old "Wait a second! Kirche, what are you doing here?"
     new "って、ちょっと待った!なあ、キュルケ。なんでここにいるんだ?"
 
     old "Oh, please, I'm not the only one, you know. See?"
@@ -26797,7 +26797,7 @@ translate japanese strings:
     old "Umm… Ah, right, right. Looks like she's doing well now."
     new "ええと......。ああ、そうそう。彼女、元気になってるみたいね。"
 
-    old "Why have so many people gathered here since this morning!"
+    old "What's everyone doing here this early in the morning?!"
     new "なんで、朝からこんなに大勢集まってるのよ!"
 
     old "Hey, Kirche. Why are you here?"
@@ -26812,31 +26812,31 @@ translate japanese strings:
     old "Hey, Louise. Why are there so many people here?"
     new "なあ、ルイズ。なんでこんなに人がいるんだ?"
 
-    old "As if I'd know, considering I came here with you!"
+    old "How should I know?! I got here at the same time you did!"
     new "あんたと一緒に来たわたしに、そんなこと分かるわけないでしょ!"
 
-    old "Yeah, that's a perfectly valid point, but I thought that perhaps only Louise could share this feeling of having nowhere to turn."
+    old "Yeah, fair enough. I just figured you were the only one who'd understand how frustrating this is."
     new "うん、そりゃごもっともな言い分だけど、このやり場のない思いを共有できそうなのはルイズだけかなって思って。"
 
-    old "Well, I suppose that's true. But I know what the cause is."
+    old "Well, I suppose I do. But I know who's behind it."
     new "ああ、それはそうね。でも、原因は分かってるわ。"
 
-    old "Tell me, Siesta. It wasn't this bustling before you came to fetch us, was it?"
+    old "Siesta, it wasn't this crowded before you came to get us, was it?"
     new "ねえ、シエスタ。あなたがわたし達を呼びに来る前は、こんなに賑やかじゃなかったんでしょ?"
 
-    old "…I asked Montmorency, and Kirche brought me here."
+    old "…I heard about it from Montmorency. Kirche brought me."
     new "......モンモランシーに聞いて、キュルケに連れて来られた。"
 
     old "Thank you for the clear answer."
     new "明快な返答をありがとう。"
 
-    old "…But I do have an interest."
+    old "…I am curious, though."
     new "......でも、興味はある。"
 
     old "Oh, really?"
     new "え、そうなの?"
 
-    old "Well, fine. It's like talking to a brick wall. I don't think any of you are leaving."
+    old "Oh, fine. I doubt any of you will leave no matter what I say."
     new "まあ、いいわ。何を言ったところで別に帰るとは思えないし。"
 
     old "Oh, there's no particular reason, really."
@@ -26848,7 +26848,7 @@ translate japanese strings:
     old "Heard it…? From whom?"
     new "聞いたって......誰から?"
 
-    old "It goes without saying, doesn’t it? Say, Montmorency?"
+    old "Isn't it obvious? Right, Montmorency?"
     new "そんなの決まってるじゃない。ねえ、モンモランシー?"
 
     old "…Ohohoho."
@@ -26860,13 +26860,13 @@ translate japanese strings:
     old "Umm…? Excuse me, what on earth am I doing here…?"
     new "ええと......?すみません、私はいったい......?"
 
-    old "More importantly, the problem is who this girl is."
+    old "What we need to find out is who this girl is."
     new "それより、この娘が誰なのかが問題なの。"
 
-    old "Well, let's see… To explain, Louise and I found you collapsed on the outskirts of town yesterday and brought you here."
+    old "Well, here's what happened. Yesterday, Louise and I found you unconscious on the outskirts of town and brought you here."
     new "ええとだな。説明すると、昨日、町外れで倒れてたきみを、俺とルイズが拾って、ここに連れて来たんだ。"
 
-    old "Incidentally, Siesta is the one who laid you in bed, and Montmorency examined you."
+    old "Siesta put you to bed, by the way, and Montmorency looked you over."
     new "ちなみに、ベッドに寝かせたのはシエスタで、容態を診たのはモンモランシーよ。"
 
     old "Oh, s-so that's how it was? My apologies, and thank you so much."
@@ -26875,7 +26875,7 @@ translate japanese strings:
     old "Ah, no, I didn't really do anything…"
     new "あ、いえ、わたしは別になにも......。"
 
-    old "Since you seemed exhausted, I simply instructed you to stay in bed and rest. That’s all I did."
+    old "You looked exhausted, so I told them to let you rest. That's all I did."
     new "疲れてるようだったんで、そのまま休ませるように言っただけよ。それ以上はなにもしてないわ。"
 
     old "Now, I’d like to ask you something. Where do you come from? What’s your name?"
@@ -26887,7 +26887,7 @@ translate japanese strings:
     old "I knew it was you, Takanagi-san…"
     new "やっぱり高凪さんか......。"
 
-    old "You know about me? Saito… could you possibly be Hiraga Saito-kun?"
+    old "You know me? Saito… Wait, are you Saito Hiraga-kun?"
     new "私のことを知っている?サイトって、もしかして『平賀 才人』くん?"
 
     old "Oh, it's me, Saito Hiraga. It's been a while, Takanagi-san."
@@ -26896,67 +26896,67 @@ translate japanese strings:
     old "I-I don't know either."
     new "わ、わたしにも分かりません。"
 
-    old "Huh? Weren't you there when we came to call for you?"
+    old "Huh? They weren't here when you came to get us?"
     new "え、俺達を呼びに来たときはいなかったのか?"
 
-    old "Yes. I did let Miss Montmorency know, but as for everyone else, absolutely nothing…"
+    old "That's right. I told Miss Montmorency, but I didn't say a word to anyone else…"
     new "はい。ミス・モンモランシーにはお知らせしましたけど、他の方々は全然......。"
 
-    old "So that leaves only one possible answer, doesn't it? Say, Montmorency?"
+    old "That leaves only one explanation. Right, Montmorency?"
     new "ってことは、答えはひとつよね。ねえ、モンモランシー?"
 
     old "…Hohoho."
     new "......ほほほ。"
 
-    old "Now, now. I don't know the circumstances, but it seems like it's turning into something fun, doesn't it?"
+    old "Now, now. I don't know the whole story, but it looks like you're having some fun here!"
     new "まあまあ。事情は知らないけど、なにやら楽しいことになってるようじゃない?"
 
-    old "I'm so happy… To think we'd meet in a place like this!!"
+    old "I'm so glad to see you… Who'd have thought we'd meet here of all places?!"
     new "うれしい......。こんなところで会えるなんて!!"
 
-    old "I knew it! So you already know Saito!"
+    old "I knew it! Saito did know you after all!"
     new "やっぱりサイトが知っている娘だったんじゃない!"
 
-    old "Yes. I shared a class with Saito-kun and acted as our class president."
+    old "Yes. Hiraga-kun and I were in the same class. I was the class rep."
     new "はい。平賀くんと同じクラスで、クラスの委員長をやってました。"
 
     old "Well, never mind. So, how did you get here?"
     new "まあいいわ。で、あなたはどうやってここに来たの?"
 
-    old "How… well, even if you ask me how… Out of nowhere, on a perfectly normal day, a round, mirror-like thing just appeared right before my eyes…"
+    old "How…? Well, one day I was just going about my business when something like a round mirror appeared right in front of me…"
     new "どう......と言われましても......。普通に過ごしていたある日突然、目の前に丸い鏡のようなものが現れて......。"
 
-    old "The moment I touched it, it seems I ended up in this world."
+    old "I think I ended up in this world the moment I touched it."
     new "それに触れたとたん、こっちの世界に来ちゃったみたいで。"
 
-    old "I had no idea where I was and was completely at a loss, when a woman who just happened to pass by stopped to help me…"
+    old "I had no idea where I was or what to do. A woman I'd never met happened to come by and help me, but…"
     new "ここがどこかも分からないし途方に暮れていたところを、たまたま通りかかった見知らぬ女性に助けてもらったんですけど。"
 
     old "But…?"
     new "けど?"
 
-    old "They put me in a locked room and shut me inside, just like that…"
+    old "I was locked in a room and left there…"
     new "鍵のかかった部屋に入れられて、そのまま閉じこめられちゃって。"
 
-    old "Oh? That sounds like a rather grim tale, don't you think?"
+    old "Oh? That sounds rather sinister."
     new "ふうん?ずいぶんと剣呑な話ね。"
 
-    old "By all logic, that woman should be the mage who summoned the girl, but I can't say for certain."
+    old "You'd think that woman was the mage who summoned her. I'm not so sure, though."
     new "その人がこの娘を召喚した魔法使いだろうと、普通は考えるところなんだけど。ちょっと確信はないわねえ。"
 
-    old "Since I was kept confined all that while, I seized an opportunity to slip away. However…"
+    old "They kept me locked up until I finally got a chance to slip out. But…"
     new "ずっと閉じ込められたままだったんで、なんとか隙を見て逃げ出したんです。だけど......。"
 
-    old "With no acquaintances and nowhere to head to, you were simply wandering aimlessly… I guess you probably would've passed out eventually."
+    old "You didn't know anyone and had nowhere to go, so you wandered around until you collapsed. Is that what happened?"
     new "知ってる人もいないし、行く当てもないし、そのまま放浪していたら、倒れちゃったってところかしら。"
 
     old "Y-yes."
     new "は、はい。"
 
-    old "And it was you two who rescued her at that point. What incredible luck she had, honestly."
+    old "And that's when you two came to her rescue. She really was lucky!"
     new "そこをお2人が助けられたんですね。運が良かったです、本当に。"
 
-    old "Ugh… Hiraga-kun!"
+    old "Oh… Hiraga-kun!"
     new "うっ......。平賀くんっ!"
 
     old "Whoa!?"
@@ -26965,7 +26965,7 @@ translate japanese strings:
     old "Wah!?"
     new "うぁっ!?"
 
-    old "W-what is the meaning of this?! Why are you suddenly clinging to my familiar like that?! Get away from him!"
+    old "W-what are you doing throwing your arms around my familiar?! Let go of him!"
     new "な、なに、なんでいきなりわたしの使い魔に抱きつくのよ!離れなさい!"
 
     old "A familiar? What exactly is a 'familiar'? Hiraga-kun is a perfectly normal human being!"
@@ -26977,37 +26977,37 @@ translate japanese strings:
     old "Urgh!"
     new "うっ!"
 
-    old "Well, normally, one wouldn't think that a human is being used as a familiar."
+    old "Well, who'd ever guess a human could be someone's familiar?"
     new "ま、普通、人間を使い魔にしてるなんて思わないわよねえ。"
 
-    old "Bystanders, stay quiet!"
+    old "Stay out of this!"
     new "外野は黙ってて!"
 
-    old "Um, this is an extremely unusual situation, but… I called Saito forth with the magic used to summon familiars, and we established a contract."
+    old "Well, it's a very, very unusual case, but… I cast a spell to summon a familiar, and Saito appeared. Then we made a contract."
     new "ええと、すごーく特別な例なんだけど、サイトはわたしが使い魔を召喚する魔法で呼び出して、契約を交わしたの。"
 
-    old "So, even though Saito is human, he’s still my familiar. See? He has the familiar’s rune on his left hand."
+    old "So Saito may be human, but he's still my familiar. See the mark on his left hand?"
     new "だから、サイトは人間だけどわたしの使い魔なの。ほら、左手に使い魔の印があるでしょ。"
 
     old "…That much I understand."
     new "......それは分かりました。"
 
-    old "I understand that, but… You have no right to interfere with me hugging Hiraga-kun!"
+    old "I understand, but that doesn't give you the right to stop me from hugging Hiraga-kun!"
     new "分かりましたけど。あなたに、私が平賀くんに抱きつくのを邪魔する権利はありません!"
 
     old "What did you just say?!{#ver2}"
     new "なんですってえ!?"
 
-    old "Hiraga-kun is the only acquaintance I have met since coming to this world. What's wrong with being happy about our reunion!?"
+    old "Hiraga-kun is the first and only familiar face I've seen since I got here! What's wrong with being glad to see him again?!"
     new "平賀くんは、私がこの世界に来てから初めて会った、ただ1人の知り合いなんです。再会を喜んで、なんでいけないんですか!?"
 
-    old "I-It's not exactly wrong, but there's a problem with the way you're expressing it…"
+    old "N-nothing! It's just… do you have to show it quite like that?"
     new "い、いけなくはないけど、表現方法に問題が......。"
 
-    old "Well, why not. Depending on what we're dealing with, we can give a hand too."
+    old "Oh, what's the harm? We might even be able to help, depending on what's going on."
     new "まあ、いいじゃない。話によっては、あたし達も手を貸すわよ。"
 
-    old "What’s so wrong with a hug?! It’s truly strange to get so upset merely because someone embraced your familiar!"
+    old "What's wrong with a hug? Someone hugs your familiar and you get this upset? That's just strange!"
     new "抱きつくことのなにがいけないんですか?自分の使い魔に誰かが抱きついただけでそんなに怒るなんて、変です!"
 
     old "Also, feel free to call me Haruna, Hiraga-kun."
@@ -27019,7 +27019,7 @@ translate japanese strings:
     old "Wha—?!"
     new "な......!"
 
-    old "Well, that’s a fair point. Besides, it doesn't matter who hugs Darling, there's nothing wrong with that!"
+    old "She's got a point. Anyone can give Darling a hug, right?"
     new "そうね、それは正論だわ。別にダーリンに誰が抱きついてもいいはずよね!"
 
     old "Huh?!{#var2}"
@@ -27031,7 +27031,7 @@ translate japanese strings:
     old "W-w-what the—?!"
     new "な、な、な......!?"
 
-    old "I-I won't lose either!"
+    old "I-I'm not about to be outdone!"
     new "わ、わたしだって負けません!"
 
     old "Ohaa!?"
@@ -27040,49 +27040,49 @@ translate japanese strings:
     old "…Hell on earth."
     new "......地獄絵図。"
 
-    old "Aah! Tabitha, when did you get into the corner of the room!?"
+    old "Ah! Tabitha, when did you sneak off into that corner?!"
     new "ああっ!タバサ、いつのまに部屋の隅に!?"
 
     old "…Saito. Please, step away from those women immediately."
     new "......サイト。お願いだから今すぐその女達から離れなさい。"
 
-    old "She says to get away…"
+    old "Get away from them…?"
     new "離れろって......。"
 
     old "Yes, right away."
     new "はい、ただいま。"
 
-    old "No! And here I was, so happy to finally meet Hiraga-kun again…!"
+    old "No! I've only just found Hiraga-kun again…!"
     new "いやっ!せっかく平賀くんと会えたのに......!"
 
-    old "If we back off now, we lose!"
+    old "If I let go now, I lose!"
     new "ここで離れたら、負けです!"
 
-    old "Ohoho! If you can pull away, then go ahead and try! Look, look!"
+    old "Ohoho! Go on, pull away if you can! Come on, then!"
     new "おほほ、離れられるものなら離れてご覧なさーい。ほおら、ほら。"
 
-    old "Whoa! It feels like I'm surrounded by marshmallows, and they just won't let go of my face and body!"
+    old "Whoa! It's like I'm buried up to my face in marshmallows, and they won't let go!"
     new "うわあ。なんかこうマシュマロのような感触が俺の顔と体を取り巻いて離れませんよ!?"
 
-    old "Fufufu, fufufu… I see. So you’ve decided to simply shamelessly embrace this, have you, Saito?"
+    old "Heh… Heh heh heh… I see. So you're not even going to pretend you're sorry, Saito?"
     new "ふ、ふふふ、ふふふ......。そう、サイトはあくまで開き直るつもりなのね?"
 
-    old "Fufufu, fufufu… Ah, I see. So Saito has absolutely no intention of pulling away?"
+    old "Heh… Heh heh heh… I see. So you're determined to stay right where you are, Saito?"
     new "ふ、ふふふ、ふふふ......。そう、サイトはあくまで離れないつもりなのね?"
 
-    old "No, it's not that I don't want to pull away, it's that they won't let me go, do you understand!?"
+    old "I'm trying to get away! They're the ones who won't let go!"
     new "いやだから離れないんじゃなくて離してくれないんだってば!?"
 
-    old "Fine!!! Then I'll force you away from them!!"
+    old "Fine! Then I'll pry you loose myself!"
     new "分かった!!!だったら、力ずくで離してあげるわっ!!"
 
     old "W-wait a minute! If you use magic in a place like this…!"
     new "って、ちょっと待て!こんなところで魔法なんか使ったら......!"
 
-    old "Words are useless!!"
+    old "Enough excuses!"
     new "問答無用ー!!"
 
-    old "Gwaaah!!"
+    old "Gwaaah!"
     new "どわああっ!!"
 
     old "The damage is extensive…"
@@ -27097,37 +27097,37 @@ translate japanese strings:
     old "No, look closely! I can't move a muscle, even if I wanted to get away!"
     new "いや、よく見ろって。離れようにも、俺身動きとれねえって。"
 
-    old "Hiraga-kun…~"
+    old "Hiraga-kun…!"
     new "平賀くん......っ。"
 
     old "Saito-san!"
     new "サイトさんっ。"
 
-    old "Vallière. You’ve lost. There isn't even a gap left to hug him now."
+    old "You lose, Vallière. There's no room left for you to squeeze in and hug him now."
     new "ヴァリエール。あなたの負けね。今からじゃ抱きつく隙間もないわよ。"
 
     old "So? What exactly happened here?"
     new "で?いったい何があったのかね?"
 
-    old "Granted, it is only a detached building, but having one room completely wrecked is a serious matter indeed."
+    old "It may only be an annex, but an entire room has been reduced to rubble. This is no small matter."
     new "離れとはいえ、部屋がひとつ全壊状態というのは、ただごとではないのぅ。"
 
     old "I won't understand a thing if you just stay silent, you know."
     new "黙っていては分からんのだがのぅ。"
 
-    old "Judging by the state of the room… Yes, indeed… What exactly happened, Miss Vallière?"
+    old "Judging by the state of the room… Hmm, let me see… Perhaps you could tell us what happened, Miss Vallière?"
     new "部屋の惨状からすると......。そうじゃの......。何が起きたのかな、ミス・ヴァリエール?"
 
     old "Yes! Um, well…"
     new "は、はい!ええと、その......。"
 
-    old "During a magic experiment, the magic accidentally went out of control and caused an explosion."
+    old "I was conducting an experiment when my spell got out of hand and caused an explosion."
     new "魔法の実験中、つい魔法が暴走してしまい、爆発してしまいました。"
 
     old "Huh?{#e}"
     new "えっ!?"
 
-    old "Saito!? Is something wrong?"
+    old "Saito?! Did I get something wrong?!"
     new "サイト!?なにか、間違いでも!?"
 
     old "No, it's nothing."
@@ -27136,55 +27136,55 @@ translate japanese strings:
     old "Hmm… an experiment, huh? And you all participated in it too?"
     new "ふうむ......実験か。君達も、それに参加していたと申すのじゃな?"
 
-    old "Oh, I was just an observer."
+    old "I-I was just watching."
     new "あ、あたしは見学で。"
 
-    old "The same."
+    old "…Same here."
     new "......右に同じ。"
 
     old "Well, I…"
     new "ええと、わたしは......。"
 
-    old "Ah… As for the fact that you provided this room, there is no need to trouble yourself with forced explanations."
+    old "Ah… You needn't explain how they came to use your room."
     new "ああ......。場所の提供者になってしまったことについては無理に説明せんでもよい。"
 
-    old "I am indeed quite curious as to what kind of experiment you were conducting…"
+    old "I must say, I'm most curious to know just what kind of experiment this was…"
     new "いったいどんな実験をしていたのか、実に興味深いんじゃが......。"
 
-    old "However, if it had been the main building, that would be one thing, but wrecking a commoner's private room is hardly commendable."
+    old "Still, damaging the school building is one thing. Wrecking a commoner's own room is quite another. I can't approve of that."
     new "しかし、校舎ならまだしも平民の私室を壊すのは、感心せんのぅ。"
 
     old "I-I'm sorry."
     new "す、すみません。"
 
-    old "Well, think nothing of it. If it was indeed a magical experiment, then it is, after all, a student's proper duty."
+    old "Very well. Experiments in magic are part of your studies, after all."
     new "まあよい。魔法の実験なら、生徒の本分でもある。"
 
-    old "The academy will cover the costs of repairing the room. Make sure to be more careful from now on."
+    old "The Academy will pay for the repairs. Do be more careful in future."
     new "部屋の修理費については、学院で面倒を見よう。以後、気をつけるように。"
 
     old "Y-yes! Thank you so much!"
     new "は、はい!ありがとうございます!"
 
-    old "Um… Headmaster. What am I supposed to do while the repairs are underway?"
+    old "Um… Headmaster, where am I to stay until the repairs are finished?"
     new "あの......、学院長。修理が終わるまで、わたしはどうしたらよろしいんでしょう?"
 
     old "Hmm? Indeed… I hadn't thought that far ahead."
     new "ふむ?そうじゃの......。そこまでは考えてなかったわい。"
 
-    old "Isn't there a way to resolve this, Headmaster?"
+    old "Can't you do something, Headmaster?"
     new "なんとかなりませんか学院長。"
 
     old "Hmm. Let's see…"
     new "ふむ。そうじゃのう......。"
 
-    old "May I make that decision?"
+    old "So you're leaving it up to me?"
     new "わしが決めてよいのか?"
 
     old "Oh, yes. Please do."
     new "あ、はい。お願いします。"
 
-    old "Miss Vallière. You're to look after her in your room until the repairs are done."
+    old "Miss Vallière, you'll have her stay in your room and look after her until the repairs are done."
     new "ミス・ヴァリエール。修理が終わるまで、きみの部屋で彼女の世話をするように。"
 
     old "Huh?{#he?}"
@@ -27196,25 +27196,25 @@ translate japanese strings:
     old "Hmm? Is there a problem with that?"
     new "ん?なにか問題があるかの?"
 
-    old "Now, now, just consider it extra lessons while the repairs are underway."
+    old "Think of it as a little extra homework until the repairs are done."
     new "まぁ、修理が終わるまでの、補習と思いなさい。"
 
     old "…Understood."
     new "......分かりました。"
 
-    old "Ah, um! Forgive my impertinence, but I’m counting on you both. Mr. Saito! Miss Vallière!"
+    old "Um, well… I hope I won't be too much trouble. Please take good care of me, Saito-san, Miss Vallière!"
     new "あの、あのっ!ふつつかものですけど、よろしくお願いします。サイトさん! ミス・ヴァリエール!"
 
-    old "Ah, aah… likewise…"
+    old "Uh, yeah… Likewise…"
     new "あ、ああ、よろしく......。"
 
-    old "What about using Kirche's room?"
+    old "What about Kirche's room, then?"
     new "キュルケの部屋はどうだ?"
 
     old "Huh, my room?"
     new "え、あたしの部屋?"
 
-    old "Hmm, it's not a bad idea, but isn't it a bit too intense for her?"
+    old "Hmm, I wouldn't mind, but don't you think that might be a bit much for her?"
     new "んー、別に悪くはないけど、その娘にはちょっと刺激が強いんじゃない?"
 
     old "Eh? Eh? Eeh?!"
@@ -27226,7 +27226,7 @@ translate japanese strings:
     old "Huh? What's wrong, Tabitha?"
     new "え?どうしたの、タバサ。"
 
-    old "Oh, right. I'm sorry. My room is definitely not a good idea."
+    old "Oh, right. Sorry. On second thought, my room won't do."
     new "あ、そうか。ごめんなさい。やっぱりあたしの部屋はまずいわ。"
 
     old "Eh, is that so?"
@@ -27238,22 +27238,22 @@ translate japanese strings:
     old "I suppose this girl would find Louise's room much more to her liking than mine, right?"
     new "あたしの部屋より、ルイズの部屋の方がこの娘も喜ぶわよねえ?"
 
-    old "Hey Kirche! What are you talking about?!"
+    old "Kirche! What's gotten into you?!"
     new "ちょっとキュルケ!何を言いだすのよ!"
 
-    old "Y-y-yes, that's right, Kirche! I am also in Louise's room, you know!?"
+    old "Y-y-yeah, Kirche! You know I live in Louise's room too, right?!"
     new "そそそ、そうだぞキュルケ!ルイズの部屋には俺もいるんだぞ!?"
 
-    old "Ah, I don't mind that at all; rather, it is exactly what I desire! But is that really alright?"
+    old "Oh, I don't mind one bit! In fact, I'd like that even better! But are you sure it's all right?"
     new "あ、それはわたし全然かまいませんけどっ、むしろ望むところなんですが!でもいいんですか?"
 
-    old "It's fine, it's fine. After all, it was Louise who destroyed your room. She really ought to take responsibility."
+    old "Of course it is! Louise wrecked your room, didn't she? She ought to take responsibility."
     new "いいの、いいの。あんたの部屋を壊したの、ルイズだものねえ。責任とらなきゃいけないわよね。"
 
     old "That's a completely different matter!"
     new "それとこれとは話が違うでしょ!"
 
-    old "Hehehe, how naive of you, Louise. Do you honestly believe I would stop merely because it's something you'd dislike?"
+    old "Hee hee! You really are naive, Louise. You think I'd pass up a chance to annoy you?"
     new "ふふふ、甘いわよルイズ。このあたしが、あんたの嫌がりそうなことを前にやめると思う?"
 
     old "Well, that's a fair point."
@@ -27265,46 +27265,46 @@ translate japanese strings:
     old "That's enough, Miss Vallière."
     new "そこまでにしなさい。ミス・ヴァリエール。"
 
-    old "She has nowhere to go and is in quite a predicament. You are to look after her until the repairs are completed."
+    old "The poor girl has nowhere to go. You'll look after her until her room is repaired."
     new "彼女は行くところがなくて困っておる。修理が終わるまでは、きみが面倒を見るように。"
 
     old "But…!"
     new "し、しかし......!"
 
-    old "So with that said, do your best."
+    old "Well then, do your best!"
     new "そういうことで、頑張りなさいよー。"
 
     old "Yes! I will do my best!"
     new "はい!頑張ります!"
 
-    old "In that case, you can stay in my room."
+    old "Then why don't you stay in my room?"
     new "だったら、俺の部屋に来るといいよ。"
 
-    old "Hey Saito! What are you talking about?!"
+    old "Wait a minute, Saito! What are you saying?!"
     new "ちょっとサイト!何を言いだすのよ!"
 
-    old "But, but is that really okay?"
+    old "B-but are you sure that's all right?"
     new "で、でも、いいんですか?"
 
-    old "Come on, it's fine. After all, my master is the one who wrecked Siesta's room, right?"
+    old "Of course! My master's the one who wrecked your room, isn't she?"
     new "いいっていいって。シエスタの部屋を壊したの、俺のご主人様だろ?"
 
-    old "That's a completely different issue! And for the record, it's my room, not yours!"
+    old "That's beside the point! And it's my room, not yours!"
     new "それとこれとは話が違うでしょ!だいたい、あんたの部屋じゃなくてわたしの部屋でしょうが!"
 
     old "Well, you could say that."
     new "まあ、そうとも言う。"
 
-    old "What's with this calm response! I'm the owner of this room! You're just the familiar!"
+    old "How can you say that with a straight face?! It's my room! You're my familiar!"
     new "何を冷静に答えてるのよ!部屋の主はわたし!あんたは使い魔なの!"
 
-    old "My familiar shouldn't bring other people into the room without my permission!"
+    old "You don't get to invite people into my room without asking me!"
     new "使い魔が勝手に部屋に仲間を連れこまないで!"
 
     old "Oh? I hear the four of you have been summoned by the Headmaster. What on earth happened?"
     new "おや?4人そろって、学院長に呼ばれたらしいが、いったいどうしたんだい?"
 
-    old "Listen… There was an unfortunate accident."
+    old "Well… There was a little accident."
     new "......ちょっと、ね。不幸な事故があったの。"
 
     old "Oh, right. Louise just accidentally destroyed a commoner's room with her magic."
@@ -27316,7 +27316,7 @@ translate japanese strings:
     old "Tch…!"
     new "くっ......!"
 
-    old "By the way, where is that commoner? I, Guiche, would like to lay eyes on him just once."
+    old "By the way, where's this commoner I've heard so much about? I, Guiche, should like to see her at least once."
     new "ところで、例の平民はどこにいるんだい?このギーシュ。一度は見てみたいと思ったんだけど。"
 
     old "Hey, um, Saito. Are you hungry?"
@@ -27511,34 +27511,34 @@ translate japanese strings:
     old "Oh… She ran off."
     new "あ......。行っちゃった。"
 
-    old "By the way, Montmorency… I have a question I'd like to ask you once more."
+    old "Say, Montmorency… There's something I'd like to ask you again."
     new "ところでモンモランシー?改めて尋ねたいことがあるんだけど。"
 
     old "W-what is it?"
     new "な、なにかしら?"
 
-    old "Why do you avoid eye contact, I wonder?"
+    old "…Why are you looking away, I wonder?"
     new "......なんで目線をそらすのかしら。"
 
-    old "No, not really. Just doing some neck exercises, that's all."
+    old "…Oh, nothing. Just stretching my neck."
     new "......いえ、別に。ちょっと首の体操をしてるだけよ。"
 
-    old "Didn't I tell you to stay silent? Why are we being found out like this!"
+    old "I told you to keep your mouth shut! How come everyone knows about it?!"
     new "ちゃんと黙っててって言ったでしょ!なんでこんなにばれまくってるのよ!"
 
-    old "Ah, ahaha… Sorry, I couldn't help it."
+    old "Ah, ha ha… Sorry, it just slipped out."
     new "あ、あはは......。ごめんなさい、つい。"
 
-    old "Don't give me that 'slipped out' excuse. I said it was a secret! If this keeps up, our future looks bleak."
+    old "What do you mean, 'it slipped out'?! I told you it was a secret! I hate to think what'll happen next."
     new "つい、じゃないわよ、もう。秘密って言ったのにこれじゃ、先が思いやられるわ。"
 
     old "Eh, why is it a secret? There's no way the beautiful Montmorency would keep things from me!"
     new "え、なんで秘密なんだい?麗しのモンモランシーがぼくに隠し事をするはずがないじゃないか?"
 
-    old "Sorry, Louise. I wish I hadn't said a word just now."
+    old "…Sorry, Louise. Now, for the first time, I actually regret telling him."
     new "......ごめんなさい、ルイズ。今初めて話しちゃったことを後悔したわ、わたし。"
 
-    old "Eh? Did I do something wrong to you!?"
+    old "What? Have I done something to offend you?!"
     new "ええ?ぼくが、きみに何か悪いことをしたのかい!?"
 
     old "Montmorency. I feel for you."
@@ -27547,13 +27547,13 @@ translate japanese strings:
     old "I agree completely."
     new "右に同じ。"
 
-    old "Whaaat!? Why is everyone ganging up on me like this!?"
+    old "Whaaat?! Now you're all against me! What did I do?"
     new "えええ!?みんなして、ぼくが何をしたと言うんだ?"
 
-    old "Anyway, putting that aside. We should go see how she’s doing later. She’s due for a check-up soon."
+    old "Anyway, let's go check on her later. It's about time I examined her again."
     new "まぁ、それはおいておいて。後でもう一度、彼女の様子を見に行きましょ。そろそろ検査の必要もあるしね。"
 
-    old "Agreed. Since I have a lecture, let’s agree to gather everyone once it finishes. Is that fine?"
+    old "Right. I've got class now. Shall we all meet up afterwards?"
     new "そうね。じゃあ、わたしは授業があるから、終わったら全員で集合ってことでいい?"
 
     old "It’s fine with me."
@@ -27565,7 +27565,7 @@ translate japanese strings:
     old "Understood."
     new "分かったわ。"
 
-    old "It's okay by me as well… if you say so."
+    old "…Fine by me too, I guess."
     new "俺も......いいけどさ。"
 
     old "Not a sound… Libraries are quiet no matter what world you're in."
@@ -27983,10 +27983,10 @@ translate japanese strings:
     old "E-eh, what!? W-wait a minute…"
     new "え、ええー!?ちょ、ちょっと待って......。"
 
-    old "Right then, everyone is assembled."
+    old "Well, everyone's here, then."
     new "さて、みんな集まったわね。"
 
-    old "Yes, everyone has gathered."
+    old "Yes, we're all here."
     new "ええ、集まったわよ。"
 
     old "Oh, lovely young lady. Would you be willing to become my personal maid?"
@@ -27995,22 +27995,22 @@ translate japanese strings:
     old "Eh, umm…"
     new "え、えっと......。"
 
-    old "Guiche! You're drooling over every girl you see again!"
+    old "Guiche! There you go again, flirting with every girl you see!"
     new "ギーシュ!あなた、また見境なく色目を使って!"
 
-    old "Oh my, are you jealous? My dear Montmorency."
+    old "Oh, are you jealous, my dear Montmorency?"
     new "ふふっ、ヤキモチをやいてくれるのかい?ぼくのモンモランシー。"
 
     old "But don't worry. My heart will never forget you."
     new "だが、安心してくれ。ぼくの心は常にきみを忘れたりはしないから。"
 
-    old "All you do is say you won't forget me, but then you're immediately checking out other girls! How am I supposed not to worry after that?"
+    old "You may not forget me, but that doesn't stop your eyes from wandering! How is that supposed to reassure me?"
     new "わたしのことを忘れないだけで、すぐ他の娘にふらふらと目移りするでしょ!どこが安心できるのよ。"
 
     old "Listen, did you even need to come? Take one look, and that's it—goodbye."
     new "っていうか、おまえまで来る必要あるのか?一回見たら、すぐ帰れよ。"
 
-    old "What an impolite tone. I'm offering to lend you my strength, so you shouldn't speak to me like that."
+    old "How rude! Is that any way to speak to someone who's offering to help?"
     new "失敬な言い方だな。ぼくが力を貸してやろうというのに、その言い方はないだろう。"
 
     old "It can't be helped. Montmorency let it slip. Since it's come to this, I'll accept your help."
@@ -28019,19 +28019,19 @@ translate japanese strings:
     old "Mmmmm… That's a rather humiliating way to put it, but… fine…"
     new "むむむむむ......。何だか、屈辱的な言い回しだが、まぁ、いいだろう......。"
 
-    old "Yes, yes. That's enough commotion."
+    old "All right, all right. That's enough of that."
     new "はいはい。騒ぎもそこまで。"
 
-    old "First, we need to decide where she should stay… That's the biggest problem."
+    old "First things first… Where's she going to stay? That could be a problem."
     new "まず、どこに居てもらうか......、それが問題になりそうね。"
 
-    old "Where she should stay… Can't it be here?"
+    old "Where's she going to stay? What's wrong with here?"
     new "居場所って......ここじゃ駄目なのか?"
 
-    old "Hiding a commoner in secret is a serious matter. In any case, it seems to me that this situation is beyond our capabilities."
+    old "Keeping a commoner hidden won't be easy. I rather doubt we can manage it on our own."
     new "平民を隠し通すなんて、大変なことだろう。少なくとも、ぼくらの手に負える事態じゃないような気がするんだが?"
 
-    old "Oh, it's fine. We'll have this girl leave right away."
+    old "Oh, don't worry. I'll ask her to leave right away."
     new "あら、大丈夫よ。この娘には、すぐに出てってもらうから。"
 
     old "What!? Wait, Louise!"
@@ -28046,25 +28046,25 @@ translate japanese strings:
     old "What's awful about it? I'm just stating the obvious."
     new "なにがひどいのよ。わたしは当たり前のことを言ってるだけよ。"
 
-    old "You want to leave her all alone in this world! That's exactly what I mean when I say 'awful'!"
+    old "You're going to leave her to fend for herself in a world she doesn't know! That's what's awful!"
     new "彼女を1人でこの世界に放り出すつもりかよ!それがひどいって言ってんじゃねえか。"
 
-    old "Actually, we brought this girl to the academy to look after her, since she had passed out on the road."
+    old "We found her unconscious by the road and brought her to the Academy to look after her, right?"
     new "元々は、この娘が道ばたで倒れてたから介抱するために学院まで連れてきたわけでしょ。"
 
     old "W-well, yeah. That's true, but…"
     new "お、おう。そうだけど......。"
 
-    old "Do you seriously think we're capable of hiding a commoner? That's just unrealistic."
+    old "You expect us to hide a commoner here all by ourselves? We can't do that."
     new "平民1人をわたし達だけでかくまえって言うの?そんなの無理だわ。"
 
-    old "B-but isn't that cruel?"
+    old "B-but don't you feel sorry for her?"
     new "だ、だけど、可哀相じゃないか。"
 
     old "Ahhh… Hmm, what a nice morning."
     new "(ふわああ......。 んー、いい朝だなあ)"
 
-    old "Louise has finished her morning routine and headed out somewhere too… Hmm, it's a truly pleasant morning."
+    old "Louise got ready and went off somewhere… Mmm, what a great morning."
     new "(ルイズも朝の支度を終えて どっか出て行ったし、 うーむ、気持ちの良い朝だ)"
 
     old "Well then… what should I do next?"
@@ -28085,7 +28085,7 @@ translate japanese strings:
     old "No, no, never mind… well, actually…"
     new "い、いや、なんでもない、ん、だが......。"
 
-    old "She's wearing something different from her usual outfit. I feel like this is the first time I've ever seen Louise in casual clothes…"
+    old "That's not what she usually wears. I don't think I've ever seen Louise in casual clothes before…"
     new "(いつも見てる服装と違う。 ルイズの私服なんて初めて見るような 気がする......)"
 
     old "It's strange… just changing her outfit makes her seem like a completely different person."
@@ -28097,7 +28097,7 @@ translate japanese strings:
     old "Huh? Oh, what?"
     new "え?あ、なに?"
 
-    old "It's not just 'what'. Don't you have anything to say?"
+    old "Don't give me that 'what'! Haven't you got anything to say?"
     new "なに?じゃないわよ。なにか言うことはないの?"
 
     old "Like, what exactly am I supposed to say…?"
@@ -28106,31 +28106,31 @@ translate japanese strings:
     old "Geez!"
     new "もう!"
 
-    old "If you're my familiar, when you notice your master is wearing something different than usual, you should at least say something, right?"
+    old "You're my familiar! When you see your master in a new outfit, the least you can do is tell her what you think!"
     new "使い魔だったら、ご主人様がいつもと違った格好してるって気づいたら、何か意見くらい言いなさいよね!"
 
     old "An opinion, huh…"
     new "意見ねえ。"
 
-    old "Huh? W-what's with the sudden…?"
+    old "Huh? W-where did that come from…?"
     new "え?な、なによ急に......。"
 
-    old "You told me to give my opinion all of a sudden, so I just said honestly what I was thinking."
+    old "You're the one who put me on the spot. I just told you what I honestly thought."
     new "急に意見言えっていうから、思ったとおり、正直に言っただけだぞ。"
 
-    old "H-honestly…? I-is that so. Th…thank you."
+    old "H-honestly…? Oh, I-I see. Th-thank you."
     new "しょ、正直に......?そ、そうなの。あ......ありがとう。"
 
-    old "No, I don't think it's something you need to thank me for."
+    old "Well, I don't think you need to thank me for that."
     new "いや、お礼を言われることじゃないと思うけど。"
 
     old "Ugh… It's fine! Just stay quiet!"
     new "う......、いいのっ!あんたは黙ってなさい!"
 
-    old "…? Why are you getting angry?"
+    old "…Huh? What are you mad about?"
     new "......?なに怒ってんだ?"
 
-    old "Who knows! Enough is enough, just go outside!"
+    old "Figure it out yourself! Just get out of here!"
     new "知らない!いいから出て行きなさい!"
 
     old "Ah… yeah."
@@ -28139,10 +28139,10 @@ translate japanese strings:
     old "Did I say something wrong…?"
     new "(なんか、悪いこと言っちゃったかなぁ......)"
 
-    old "She seems to have recovered after resting for the night, so it is improper for an outsider to remain at the academy."
+    old "She seems to be feeling better after a good night's sleep. What business does an outsider have staying at the Academy now?"
     new "一晩休んで疲れはとれたみたいだし、なら部外者が学院にいるのはおかしいの。"
 
-    old "Am I saying something wrong?"
+    old "Am I wrong?"
     new "わたし、なにか間違ったこと言ってる?"
 
     old "T-That's… Your logic isn't wrong, but… but that's just heartless!"
@@ -28157,7 +28157,7 @@ translate japanese strings:
     old "What did you say…?!"
     new "なんだとお......!"
 
-    old "U-Um, Saito-san, Miss Valliere, please calm down."
+    old "P-please, Saito-san, Miss Vallière, calm down."
     new "あのあの、サイトさんも、ミス・ヴァリエールも、落ち着いてください。"
 
     old "Hmph…"
@@ -28166,22 +28166,22 @@ translate japanese strings:
     old "Hey, Louise? Could it be… you're jealous?"
     new "ねぇ、ルイズ？あなたもしかして、嫉妬してるわけ？"
 
-    old "Are you trying to kick her out just because Saito is so devoted to her?"
+    old "Are you trying to get rid of her because Saito's so taken with her?"
     new "サイトが彼女にご執心だから、そのまま追い出そうとしてるの?"
 
-    old "Wha…! I-I-I don't mean it like that!"
+    old "Wha…! Th-th-that's not it at all!"
     new "な......っ!そ、そ、そんなんじゃないわよ!"
 
-    old "After all, sheltering her doesn't mean we can keep it up indefinitely, right?"
+    old "It's not as if we'd have to hide her forever, is it?"
     new "だって、かくまうったってこの先ずっとってわけじゃないんでしょ?"
 
-    old "Still, that level of desperation is nothing short of jealousy!"
+    old "So why else would you be so desperate to get rid of her? You're jealous!"
     new "なのにそこまで必死になってるのは、嫉妬以外なにものでもないじゃない!"
 
-    old "That can't be! Why would I be jealous of this Saito!"
+    old "No way! Why would I get jealous over Saito of all people?!"
     new "そんなはずない!なんで、このサイトに嫉妬なんて、しなくちゃならないのよ!"
 
-    old "Then that's fine. Even if it's just for a while, why not shelter her?"
+    old "Then what's the problem? Why not hide her here for a little while?"
     new "じゃあ、いいじゃない。当分の間でいいんでしょ、かくまってあげれば?"
 
     old "Ugh…"
@@ -28190,7 +28190,7 @@ translate japanese strings:
     old "Louise, please. Just let her stay for a while."
     new "ルイズ、頼む。彼女を、しばらくでいい、置いてやってくれ。"
 
-    old "Fine! We just need to hide her for a while, right!"
+    old "All right, all right! We'll hide her for a while. Happy now?"
     new "分かったわよ!当分の間かくまえばいいんでしょ!"
 
     old "That settles it."
@@ -28211,19 +28211,19 @@ translate japanese strings:
     old "But if she came from the same place as Saito, {i}'Japan'{/i}, doesn't she have a master who summoned her?"
     new "でも、サイトと同じニホンってところから来たのなら、彼女を召喚した主がいるんじゃないのか?"
 
-    old "I'm just saying that, just like Louise, she might have a master who summoned her."
+    old "I mean, maybe someone summoned her, just like Louise summoned you."
     new "ルイズと同じ、召喚した主がいるのかもしれないだろってことだよ。"
 
-    old "Ah… I see. That possibility does exist, doesn't it."
+    old "Oh… Right. I guess that's possible, too."
     new "あ......そうか、その可能性もあるんだよな。"
 
-    old "So you're saying the people who attacked us are actually the mages who summoned her, or their subordinates?"
+    old "So you think we were attacked by the mage who summoned her, or by his men?"
     new "襲ってきた連中が、実は彼女を召喚した魔法使いかその部下ってこと?"
 
     old "The people who attacked?"
     new "襲ってきた連中?"
 
-    old "Well, it's nothing you need to worry about."
+    old "Well, you don't need to know about that."
     new "まあ、おまえは知らなくていいから。"
 
     old "That could very well be. If so, she could possess a special ability just like Darling."
@@ -28232,7 +28232,7 @@ translate japanese strings:
     old "A special ability… like mine?"
     new "俺みたいな、特殊能力......。"
 
-    old "My special ability as a familiar, the power to master any weapon… Could Haruna have that kind of ability too…?"
+    old "As a familiar, I can wield any weapon… Could Haruna have a special ability like that too?"
     new "(俺の使い魔としての特殊能力、あらゆる武器を 使いこなすという能力......そんな能力が、 春奈にもある......?)"
 
     old "Oh, I actually looked into that. There's no mark of a familiar contract anywhere on her."
@@ -28241,7 +28241,7 @@ translate japanese strings:
     old "Ah, is that so?"
     new "あ、そうなの?"
 
-    old "Yes. That is for sure."
+    old "Yes, I'm sure of it."
     new "ええ。それは確かよ。"
 
     old "Then that means…"
@@ -28250,25 +28250,25 @@ translate japanese strings:
     old "Is it possible Monmon overlooked it?"
     new "モンモンが見落としたってことはないのか?"
 
-    old "How rude. I looked properly, all over her body. But there was no crest anywhere."
+    old "How rude! I checked her from head to toe. There wasn't a mark anywhere."
     new "失礼ね。ちゃんと見たわよ、体中。でも、紋章はどこにもなかったわ。"
 
     old "W-what, h-her whole body?"
     new "なに、か、体中?"
 
-    old "Th-then, Montmorency, you looked at every single corner of this girl's body, didn't you?"
+    old "Th-then, Montmorency, you examined every inch of her?"
     new "じゃ、じゃあ、モンモランシー、きみはこの娘の体の隅から隅までをくまなく見たんだね?"
 
-    old "With your own eyes, leaving nothing unseen!"
+    old "You saw it all with your own eyes!"
     new "その目で、余すところなく!"
 
     old "Uh, yes…"
     new "え、ええ......。"
 
-    old "Aaaah. What an exquisite scenario! Ah, why wasn't I there too!"
+    old "Oh, what a delightful thought! Why, oh why wasn't I there?!"
     new "むふー。なんという素敵なシチュエーションじゃないか!ああ、何故その場にぼくもいなかったのか!"
 
-    old "If you were there, I'd have thrown you out of the room!"
+    old "If you'd been there, I'd have thrown you out!"
     new "あなたがいたら、部屋から叩き出してるわよ!"
 
     old "Right, so while I was waiting out in the hall, Montmorency was up to that… Ah, I feel a nosebleed coming on."
@@ -28286,10 +28286,10 @@ translate japanese strings:
     old "I can't say for sure, but that seems to be the case."
     new "断言はできないけど、そういうことになるわね。"
 
-    old "Well, but if we hear her full story, it might give a clue on how to return to Japan."
+    old "Still, if we hear her side of the story, we might find a way for both of us to get back to Japan."
     new "ま、でも、詳しい話を聞けば、お互い日本に戻る手がかりになるかもしれないしな。"
 
-    old "Anyway, I'll do whatever I can to help. So let's cheer up."
+    old "Anyway, I'll help however I can. So keep your chin up."
     new "とりあえず、俺で良かったら力になるからさ。元気だしていこうぜ。"
 
     old "Yeah… Thank you, Hiraga-kun. Just having you here makes me feel so much more at ease."
@@ -28298,13 +28298,13 @@ translate japanese strings:
     old "R-really?"
     new "そ、そうか?"
 
-    old "Oh my. It seems things are going to get quite interesting from here on out."
+    old "Oh my. This is going to get interesting, isn't it?"
     new "へええ。これから面白いことになりそうじゃない。"
 
-    old "Eh? What is?"
+    old "Huh? What is?"
     new "え?なにがだい?"
 
-    old "No, it's just my own business."
+    old "Oh, nothing. Just thinking out loud."
     new "いいえ、こっちの話。"
 
     old "What's the situation with that girl?"
@@ -28322,19 +28322,19 @@ translate japanese strings:
     old "Hmmm…"
     new "うーん......。"
 
-    old "We found her collapsed on the road, but before we could make contact, a pair got to her first. We engaged in battle and were defeated."
+    old "We found her unconscious on the road, but two people reached her before we did. We engaged them and lost."
     new "道に倒れていたのを発見しましたが、我々が接触する前に2人連れが先に接触。戦闘になり、敗退しました。"
 
     old "Two people?"
     new "2人連れ?"
 
-    old "Yes, a young noble girl and a commoner with an intelligence sword."
+    old "Yes. A young noblewoman and a commoner armed with an Intelligence sword."
     new "はい、若い貴族の娘とインテリジェンスソードを持った平民の2人連れです。"
 
-    old "It seems the girl was taken by those two and went to the Tristain Magical Academy."
+    old "It appears the two of them took her to the Tristain Academy of Magic."
     new "例の娘はその2人連れに連れられて、トリステインの魔法学院に行ったようです。"
 
-    old "Understood. Continue your surveillance as is. We will make our next move when the time is right."
+    old "Understood. Keep watching them. We'll make our next move when the time is right."
     new "分かった。そのまま監視を続けろ。時を見て、次の行動に移る。"
 
     old "Yes, sir."
@@ -28352,7 +28352,7 @@ translate japanese strings:
     old "Ugh… that's enough! You're so dense!"
     new "うー......もういいわよ!この鈍感!"
 
-    old "Somehow, it doesn't feel like you're Louise."
+    old "It's like you're a whole different Louise."
     new "なんだか、ルイズじゃないみたいだ。"
 
     old "What's that supposed to mean?! Are you saying clothes like this don't suit me?!"
@@ -28370,19 +28370,19 @@ translate japanese strings:
     old "So you're saying I don't look like my usual self!?"
     new "つまり、普段のわたしっぽくないって言いたいわけ!?"
 
-    old "Now that you put it that way, maybe you're right. Though maybe I'm just not used to seeing you like this… Well, I guess your usual outfit is the best after all."
+    old "I guess so, now that you mention it. Maybe I'm just not used to it… I think I like your usual outfit best."
     new "そう言われてみればそうかもな。単に見慣れてないだけかもしれないけど......。ま、いつもの格好が一番かな。"
 
     old "I went out of my way to show you my new outfit, and that's all you have to say!?"
     new "せっかく、新しい服を見せてあげたのに、そういうことしか言えないの、あんたは!"
 
-    old "I'm sorry, Saito-san, for making you come all the way here with me."
+    old "Sorry to make you come all this way with me, Saito-san."
     new "すみません、サイトさん。こんなところまでついて来てもらって。"
 
     old "It's okay. I was the one who decided to tag along, even though you were busy with work."
     new "ああ、構わないよ。シエスタが仕事で忙しいのに、俺が勝手についてくって言ったんだからさ。"
 
-    old "But you come out to this forest alone every time?"
+    old "Do you always come out here in the woods on your own?"
     new "でも、シエスタはこんな森にいつも1人で来るわけ?"
 
     old "Yes. Since this area is close to the Academy, there's no particular danger."
@@ -28391,7 +28391,7 @@ translate japanese strings:
     old "Hmm. Siesta, it seems like you're always working."
     new "ふーん。でも、シエスタってずっと働きっぱなしなんだな。"
 
-    old "Well, it's my job. Besides, I do take proper breaks between work quite often."
+    old "Well, it's my job. And I do get plenty of breaks, you know."
     new "それは、お仕事ですから。それに、結構仕事の合間にちゃんと休憩とかしてるんですよ。"
 
     old "So I'm fine. Besides, Saito-san, you work nonstop too, don't you?"
@@ -28400,13 +28400,13 @@ translate japanese strings:
     old "Ah, well, I'm basically a househusband, so I don't really think much of it."
     new "あー。まぁ、あれは主夫みたいなもんだしな。あまり気にしてないよ。"
 
-    old "{i}Sighs{/i}… Oh, there it is. Saito-san, I found it."
+    old "{i}Oh…{/i} Ah, there! Saito-san, I found some!"
     new "はぁ......。あ、あった。サイトさん、ありましたよ。"
 
-    old "Oh, wild edible plants."
+    old "Oh, wild greens?"
     new "へえ、山菜か。"
 
-    old "Yes. The kinds you can gather differ depending on the season, but I often come here like this to pick wild edible plants."
+    old "Yes. I often come here to pick wild greens. What I find depends on the season."
     new "ええ。季節によって採れる種類は違いますけど、よくこうして山菜を摘みに来るんです。"
 
     old "The nobles don't seem to care for them, but we often use them in our cooking. If they're prepared properly, they're actually pretty good."
@@ -28424,19 +28424,19 @@ translate japanese strings:
     old "U-Um… S-Saito-san, what did you just say…?"
     new "え、ええっと......。サ、サイトさん今なんて......。"
 
-    old "I just said you'd make a good wife. You're good at cooking, but you're good at housework too, and you're so dependable…"
+    old "I said you'd make a great wife. You're a good cook, you're handy around the house, and I can always count on you…"
     new "いいお嫁さんになれるなあって。料理もだけど家事とか上手だし、しっかりしてるし......。"
 
-    old "I think the guy who marries Siesta is definitely going to be a lucky man."
+    old "Whoever marries you is going to be one lucky guy."
     new "シエスタを奥さんにもらうヤツって絶対、幸せ者だと思うなー。"
 
-    old "N-No, don't say that… Saito-san…"
+    old "O-oh, Saito-san, you do say the sweetest things…"
     new "そ、そんな......。やだ、サイトさんたら......。"
 
     old "What's wrong, Siesta? Your face looks kind of red."
     new "どうかしたのシエスタ?なんだか顔が赤いよ?"
 
-    old "I-I… well… N-Next time, I'll make some dishes with wild mountain greens for you too, Saito-san!"
+    old "I-I… um… N-next time, I'll make you something with these greens too, Saito-san!"
     new "わ、わたし......、その......。こっ、今度サイトさんにも山菜料理をご馳走しますね!"
 
     old "Huh? Yeah, I'll look forward to it."
@@ -28448,22 +28448,22 @@ translate japanese strings:
     old "Got it. I'll carry the wild greens we pick, so don't hold back."
     new "分かった。摘んだ山菜は俺が持つから、遠慮しなくていいからな。"
 
-    old "Thank you. Ufufu… I'll pick lots of them today."
+    old "Thank you! Hee hee… Then I'll pick plenty today!"
     new "ありがとうございます。うふふ......。今日は、いっぱい摘んじゃいますね。"
 
-    old "Is that tasty?"
+    old "Does it taste good?"
     new "それ、おいしいの?"
 
-    old "It is. It's just right. I'll make some for you next time."
+    old "It does! I know, I'll make you some next time."
     new "おいしいですよ。ちょうどいいです。今度、ご馳走しますよ。"
 
     old "Really? Is that okay?"
     new "え、いいの?"
 
-    old "Yes. You seem to enjoy the dishes from my hometown, Saito-san."
+    old "Of course. You seem to like our home cooking, Saito-san."
     new "はい。サイトさん、わたしの実家の料理を気に入っていただいているようですし。"
 
-    old "I know quite a few wild-vegetable recipes that my mother and the others taught me, so I can make all sorts of things."
+    old "My mother and the others taught me all sorts of ways to cook wild greens. You'll have plenty to choose from!"
     new "母さんとかから教わった山菜料理のレパートリー。結構ありますから、いろいろ作れますよ。"
 
     old "Oh, that's something to look forward to."
@@ -28472,7 +28472,7 @@ translate japanese strings:
     old "You're pretty thrifty, Siesta."
     new "シエスタって節約家なんだね。"
 
-    old "It's not really about being thrifty… It just seems like such a waste when something is perfectly edible."
+    old "Well, it's not so much that… It just seems a shame to let perfectly good food go to waste."
     new "節約っていうか......。せっかく食べられるのに、なんだかもったいないじゃないですか。"
 
     old "I think that's what you call being thrifty, though."
@@ -28490,7 +28490,7 @@ translate japanese strings:
     old "…What do you want?"
     new "......何か用?"
 
-    old "Hmm, well, not really anything in particular, but since we're here, why don't we go somewhere?"
+    old "Well, nothing in particular. But since I'm here, want to go somewhere together?"
     new "んー、まあ特にはないんだけど、せっかくだし、どこかに出かけないか?"
 
     old "…I'd rather read a book."
@@ -28500,13 +28500,13 @@ translate japanese strings:
     old "Books, huh… I still can't read the writing here."
     new "(本はなあ......。 俺、未だにこっちの文字読めないんだよな)"
 
-    old "Wait, the conversation's already over, and she's reading a book!"
+    old "Wait, that's it? She's already gone back to her book!"
     new "(って、もう話が終了して、本を読んでるし!)"
 
     old "…Hey. Is there anything I can help you with?"
     new "......なあ。何か手伝うことはないか?"
 
-    old "…Everything that needs to be done can be done with magic. So, not really."
+    old "…I can do everything I need to with magic. So, no."
     new "......必要なことは、全部魔法でできる。だから、特にない。"
 
     old "Is that so?{#ver2}"
@@ -28515,7 +28515,7 @@ translate japanese strings:
     old "…Yes."
     new "......そう。"
 
-    old "Even so… If I just go home like this, I'll feel like an idiot."
+    old "Still… I'll feel like an idiot if I just turn around and leave."
     new "(と言ってもなあ。 このまま帰ったら、なんだか馬鹿みたいだし)"
 
     old "Oh, that's right."
@@ -28530,7 +28530,7 @@ translate japanese strings:
     old "Don't be shy."
     new "遠慮するなよ。"
 
-    old "…I don't think you could turn the pages at the same speed I read."
+    old "…I don't think you could keep up with me."
     new "......わたしの読書速度に合わせてページをめくることが、できると思えない。"
 
     old "Hmph. When you put it that way, I guess I'm not so sure."
@@ -28551,7 +28551,7 @@ translate japanese strings:
     old "I see."
     new "そうか。"
 
-    old "Somehow, I feel like just watching Tabitha read like this isn't such a bad idea."
+    old "You know, just watching Tabitha read is kind of nice."
     new "(なんか、こうして本を読んでるタバサを 見てるだけってのもアリのような気は するなあ)"
 
     old "In the end, all I did was watch Tabitha read her book. Well, I guess some days are like this."
@@ -28569,7 +28569,7 @@ translate japanese strings:
     old "Rub, rub, rub…"
     new "(もみもみもみ......)"
 
-    old "Whoa, you've got quite a lot of tension in your shoulders! Is your posture usually not very good?"
+    old "My, my, ma'am, your shoulders are all knots! Do you tend to slouch?"
     new "うわ、お客さん結構凝ってますね!普段の姿勢、あまり良くないとか?"
 
     old "Rub, rub, rub, rub…"
@@ -28593,7 +28593,7 @@ translate japanese strings:
     old "Like this?"
     new "こんな感じ?"
 
-    old "Want me to carry you?"
+    old "Want me to pick you up?"
     new "抱っこしてあげようか?"
 
     old "…I'm not."
@@ -28620,13 +28620,13 @@ translate japanese strings:
     old "Hey, Kirche, are you there?"
     new "おーいキュルケ、いるかー?"
 
-    old "Oh, isn't it my Darling? What is it? Are you asking me out on a date?"
+    old "Why, hello, Darling! What's this? Are you asking me out?"
     new "あら、ダーリンじゃない。なあに?デートのお誘い?"
 
     old "Uh, no, not exactly, but something like that. I was thinking maybe we could go into town together."
     new "あー、違うけど、そんな感じ。街にでも一緒にどうかなぁって。"
 
-    old "Oh, you indecisive Darling, you're adorable. All right! Let's go right now!"
+    old "You're adorable even when you can't make up your mind, Darling. All right, let's go right now!"
     new "もう、煮え切らないダーリンも素敵。分かったわ!今すぐでかけましょう!"
 
     old "Ah, wait! Don't pull me so hard…"
@@ -28635,19 +28635,19 @@ translate japanese strings:
     old "So, where shall we go?"
     new "それじゃあどこに行こうかしら?"
 
-    old "Wherever you say… It's just, I still don't really know the shops in town very well."
+    old "Where, huh… Come to think of it, I still don't know my way around the shops in town."
     new "どこって言われても......。考えたら俺、まだ街の店とかよく分かんないんだよな。"
 
     old "Oh, is that so?"
     new "あら、そうなの?"
 
-    old "Yeah. I only really go into town when I have to accompany Louise while she goes shopping on her days off."
+    old "Yeah. I pretty much only come here when Louise drags me along shopping on our days off."
     new "うん。街に出るのって、休日にルイズの買い出しに付き合わされるときくらいかな?"
 
-    old "Oh my, what a poor thing. Well then, I guess I'll show you around today."
+    old "Oh, you poor thing! I suppose I'll have to show you around today, then."
     new "あらら、それは可哀相な話ねえ。じゃ、今日はあたしが案内してあげよっかな。"
 
-    old "Oh, miss, you're quite a beauty. How about you and I go to that tea house over there…"
+    old "Hey there, beautiful! How about a cup of tea with me over at that teahouse…"
     new "おっ、そこのお姉さん、きれいだね。どう、俺とそこの茶房で......。"
 
     old "Sorry. I'm with someone today. Maybe another time."
@@ -28668,19 +28668,19 @@ translate japanese strings:
     old "Huh."
     new "へえ。"
 
-    old "As you'd expect, they're pretty expensive too… I can't afford any of this with what I have."
+    old "Bet they cost a pretty penny, too… Way more than I've got on me."
     new "(さすがにその分、高そうだな......。 俺の手持ちじゃ手が出ないよ)"
 
-    old "Oh, young lady. My ring whispers that it wishes to be with you."
+    old "Ah, miss! My ring is whispering to me that it longs to be yours."
     new "おお、そこのお嬢さん。私の指輪が、あなたと共にいたいと囁いておりますよ。"
 
-    old "Oh, what an honor. Perhaps we'll be able to be together when our paths cross again."
+    old "Why, I'm flattered. Perhaps the next time we meet, we can be together."
     new "あら、それは光栄ね。次に巡り会えたとき、ご一緒できたらいいわね。"
 
     old "Ah, how cold of you…"
     new "おお、なんとつれない......。"
 
-    old "That's a tavern over there. The shops around here serve regular drinks during the day. Some of them are pretty nice."
+    old "That's a tavern over there. During the day, the places around here serve soft drinks. Some of them are quite lovely."
     new "あっちは酒場、この辺の店は昼の間は普通の飲み物を出すの。結構いい感じのところもあるわ。"
 
     old "Huh. So, kind of like a café?"
@@ -28695,7 +28695,7 @@ translate japanese strings:
     old "H-hey…"
     new "お、おい......。"
 
-    old "I know it's nothing new, but Kirche, you're really popular, aren't you?"
+    old "I know I'm stating the obvious, Kirche, but you sure are popular with the guys."
     new "改めて言うのもなんだけど、キュルケってもてるよな。"
 
     old "Hehe, I'll take that as a compliment."
@@ -28716,19 +28716,19 @@ translate japanese strings:
     old "Oh, what a shame. But I suppose I can tell you anyway."
     new "なんだ、残念。でも、まあ教えてあげてもいいか。"
 
-    old "It's not like I have a particular type… If I had to name just one thing, though."
+    old "I don't really have a type… Well, there is one thing I look for."
     new "特別にどんなタイプ......、って決まってるわけじゃないわね。しいてあげるなら、たったひとつ。"
 
     old "One thing? What?"
     new "ひとつ?どんな?"
 
-    old "A man who can make me fall for him. Anything less than that just doesn't interest me."
+    old "He has to be able to sweep me off my feet. Otherwise, why would I be interested?"
     new "あたしを惚れさせる男。それくらいじゃないと、興味がないのよねー。"
 
     old "I-I see."
     new "そ、そうか。"
 
-    old "Anyway, let's go check out that shop over there next. There's a clothing store I like."
+    old "Anyway, let's head over there next. There's a lovely little dress shop I want to show you."
     new "それより、今度はあっちの店に行ってみましょ。割といい感じの洋服屋があるのよ。"
 
     old "Ah, Kirche. Wait up."
@@ -28746,7 +28746,7 @@ translate japanese strings:
     old "Seriously?"
     new "本気?"
 
-    old "Oh, you silly. I'm always serious. Of course, it all depends on how you feel, Darling."
+    old "Don't be silly. I'm always serious. Of course, it depends on how you feel, too, Darling."
     new "やあねえ、あたしはいつでも本気よ?もちろん、ダーリンの気持ち次第だけどね。"
 
     old "Kirche, have you ever truly fallen in love with someone?"
@@ -28758,10 +28758,10 @@ translate japanese strings:
     old "Ah, no, I phrased that badly. Sorry."
     new "あ、いや、聞き方が悪かったな。ごめん。"
 
-    old "Whenever I'm with a gentleman who tells me he loves me, I'm always serious."
+    old "When a gentleman declares his love and I return his affections, I always mean it."
     new "好きだと言ってくる殿方の相手をしてるときは、いつも本気よ。"
 
-    old "But you also ignore some of them and brush them off, like you did earlier."
+    old "But sometimes you just brush them off, like you did back there."
     new "でも、さっきみたいに相手にしないでスルーしたりもするわけだろ。"
 
     old "Of course. If he's not a man I could fall for, then he never stood a chance with me in the first place."
@@ -28776,7 +28776,7 @@ translate japanese strings:
     old "Yeah, maybe I should invite Haruna…"
     new "そうだな、春奈を誘おうっか......。"
 
-    old "Then again, with all these people around during the day, I guess we can't really go out."
+    old "Then again, we can't go out in broad daylight. Too many people would see her."
     new "っていっても、昼の間は人目があるから、外を出歩けないか。"
 
     old "Hey, Saito! What are you spacing out for? You haven't finished cleaning the room yet, have you?"
@@ -28794,7 +28794,7 @@ translate japanese strings:
     old "Huff, huff, huff… Good grief, that was rough."
     new "ぜい、ぜい、ぜい......。やれやれ、ひどい目にあった。"
 
-    old "Louise doesn't have to work me to the bone even on my days off."
+    old "Does Louise really have to work me to the bone even on my day off?"
     new "ルイズのやつ、休みの日まで俺をこき使うことはないだろ。"
 
     old "Oh, Haruna."
@@ -28809,7 +28809,7 @@ translate japanese strings:
     old "Ah… Hiraga-kun.{#ellip_001_a}"
     new "あ......平賀くん。"
 
-    old "If you stay here, the students will find out about you, right? Come on, let's get back to the room."
+    old "The other students don't know you're here. What if they see you? Let's get back to the room, quick."
     new "ここにいると、なにも知らない学院の生徒達にばれちまうだろ?早く、部屋に戻ろうぜ。"
 
     old "And you're still not feeling completely better, right? You'll catch a cold."
@@ -28827,7 +28827,7 @@ translate japanese strings:
     old "You were walking outside… maybe?"
     new "外を歩いてた。......とか?"
 
-    old "That's right… You weren't far off…"
+    old "Well… you're not wrong…"
     new "そうだね......。外れじゃない......。"
 
     old "You know, I was looking at the sky."
@@ -28842,7 +28842,7 @@ translate japanese strings:
     old "…Yeah. That's right."
     new "......ああ。そうだな。"
 
-    old "When I looked at the moon and realized that, I thought, {i}'Ah, this really isn't Earth. This is another world.'{/i}"
+    old "When I looked up and saw them both, I thought, {i}'This really isn't Earth. I'm in another world.'{/i}"
     new "月を見て、それを知ったとき思ったの。ああ、本当にここは地球じゃないんだ、別の世界なんだ、って。"
 
     old "Yeah… I thought the same thing when I first came here."
@@ -28851,10 +28851,10 @@ translate japanese strings:
     old "I see…{#ellip_007_b}"
     new "そうなんだ......。"
 
-    old "Come on, I think that's enough for now, don't you?"
+    old "Well, shall we head back?"
     new "さっ、そろそろいいだろ?"
 
-    old "Louise and Siesta will be worried too, so let's get back to the room."
+    old "We'd better get back to the room before Louise and Siesta start to worry."
     new "ルイズや、シエスタも心配するし、早く部屋に戻ろうぜ。"
 
     old "Yeah. You're right."
@@ -28869,7 +28869,7 @@ translate japanese strings:
     old "Wow, Hiraga-kun, how did you know?"
     new "すごい、平賀くんなんで分かったの？"
 
-    old "I know the feeling. I was like that every day when I first came to this world, too."
+    old "Just a hunch. I did the same thing every night when I first got here."
     new "ちょっと、な。俺も、この世界に来た時、毎日そうだったから。"
 
     old "Ah… I see.{#ver2}"

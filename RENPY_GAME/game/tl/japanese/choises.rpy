@@ -1419,13 +1419,13 @@ translate japanese strings:
     old "I didn't do anything!"
     new "なにもしていない！"
 
-    old "Blame it on Louise"
+    old "Let Louise explain"
     new "ルイズに振る"
 
     old "Try to cover it up yourself"
     new "自分でごまかしてみる"
 
-    old "Blame it on Siesta"
+    old "Let Siesta explain"
     new "シエスタに振る"
 
     old "Siesta's Room"
@@ -1446,7 +1446,7 @@ translate japanese strings:
     old "You might be right."
     new "たぶん、そうかもしれない"
 
-    old "I doubt it's just a coincidence."
+    old "Maybe it's just a coincidence."
     new "偶然じゃないかな"
 
     old "I don't really know."
@@ -1494,7 +1494,7 @@ translate japanese strings:
     old "What about Kirche's room?"
     new "キュルケの部屋はどうだ"
 
-    old "You can come to my room."
+    old "You can stay in my room."
     new "俺の部屋に来るといいよ"
 
     old "Library"
@@ -1581,10 +1581,10 @@ translate japanese strings:
     old "You'll make an excellent wife."
     new "いいお嫁さんになれるよ"
 
-    old "Is that delicious?"
+    old "Is it any good?"
     new "それ、おいしいの？"
 
-    old "So you're a thrifty person."
+    old "You're pretty thrifty."
     new "節約家なんだね"
 
     old "Let me turn the pages for you."

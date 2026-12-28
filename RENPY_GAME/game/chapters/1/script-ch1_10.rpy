@@ -4,7 +4,7 @@ label ch1_10:
     play sound sfx_0069
     
     th "Ahhh… Hmm, what a nice morning."
-    th "Louise has finished her morning routine and headed out somewhere too… Hmm, it's a truly pleasant morning."
+    th "Louise got ready and went off somewhere… Mmm, what a great morning."
     th "Well then… what should I do next?"
     stop se1
     stop music fadeout 1.0
@@ -49,7 +49,7 @@ label ch1_10:
 label date_louise_1:
     $ fade_fx("louise_room", new_music="t5")
     # （そうだな、放っとくとなにかとうるさいし、 / ここはご主人様に声かけてみるか）
-    th "Right, if I leave her alone she'll only make a fuss — maybe I'll call on my master."
+    th "My master'll only complain if I ignore her. Maybe I'll go see what she's up to."
     $ show_sprites(("s 1"))
     voice "ch1.10_s_001"
     s "Hey, Louise! You in there?"
@@ -72,7 +72,7 @@ label date_louise_1:
     s "No, no, never mind… well, actually…"
 
 
-    th "She's wearing something different from her usual outfit. I feel like this is the first time I've ever seen Louise in casual clothes…"
+    th "That's not what she usually wears. I don't think I've ever seen Louise in casual clothes before…"
     th "It's strange… just changing her outfit makes her seem like a completely different person."
 
     $ show_sprites(("l 6 angry", "s 3 shy"))
@@ -84,7 +84,7 @@ label date_louise_1:
     s "Huh? Oh, what?"
 
     voice "ch1.10_l_004"
-    l "It's not just 'what'. Don't you have anything to say?"
+    l "Don't give me that 'what'! Haven't you got anything to say?"
 
     $ show_sprites(("l 6 angry", "s 1 sad"))
     voice "ch1.10_s_005"
@@ -94,7 +94,7 @@ label date_louise_1:
     l "Geez!"
 
     voice "ch1.10_l_006"
-    l "If you're my familiar, when you notice your master is wearing something different than usual, you should at least say something, right?"
+    l "You're my familiar! When you see your master in a new outfit, the least you can do is tell her what you think!"
 
     voice "ch1.10_s_006"
     s "An opinion, huh…"
@@ -106,18 +106,18 @@ label date_louise_1:
 
             $ show_sprites(("l 6 shy", "s 3 shy"))
             voice "ch1.10_l_007"
-            l "Huh? W-what's with the sudden…?"
+            l "Huh? W-where did that come from…?"
 
             $ update_sympathy(10, char_key="louise")
 
             voice "ch1.10_s_008"
-            s "You told me to give my opinion all of a sudden, so I just said honestly what I was thinking."
+            s "You're the one who put me on the spot. I just told you what I honestly thought."
 
             voice "ch1.10_l_008"
-            l "H-honestly…? I-is that so. Th…thank you."
+            l "H-honestly…? Oh, I-I see. Th-thank you."
 
             voice "ch1.10_s_009"
-            s "No, I don't think it's something you need to thank me for."
+            s "Well, I don't think you need to thank me for that."
 
             $ show_sprites(("l 6 angry", "s 3 shy"))
             voice "ch1.10_l_009"
@@ -127,7 +127,7 @@ label date_louise_1:
         "You don't seem like Louise.":
             $ show_sprites(("l 6 angry", "s 1"))
             voice "ch1.10_s_015"
-            s "Somehow, it doesn't feel like you're Louise."
+            s "It's like you're a whole different Louise."
 
             voice "ch1.10_l_014"
             l "What's that supposed to mean?! Are you saying clothes like this don't suit me?!"
@@ -148,7 +148,7 @@ label date_louise_1:
             l "So you're saying I don't look like my usual self!?"
 
             voice "ch1.10_s_018"
-            s "Now that you put it that way, maybe you're right. Though maybe I'm just not used to seeing you like this… Well, I guess your usual outfit is the best after all."
+            s "I guess so, now that you mention it. Maybe I'm just not used to it… I think I like your usual outfit best."
 
             voice "ch1.10_l_017"
             l "I went out of my way to show you my new outfit, and that's all you have to say!?"
@@ -179,10 +179,10 @@ label date_louise_1:
 
     $ show_sprites(("l 6 angry", "s 1 sad"))
     voice "ch1.10_s_010"
-    s "…? Why are you getting angry?"
+    s "…Huh? What are you mad about?"
 
     voice "ch1.10_l_010"
-    l "Who knows! Enough is enough, just go outside!"
+    l "Figure it out yourself! Just get out of here!"
 
     voice "ch1.10_s_011"
     s "Ah… yeah."
@@ -200,9 +200,9 @@ label date_louise_1:
 label date_siesta_1:
     $ fade_fx("forest", new_music="t6", sprites=("si 1", "s 1"))
     # （そうだな、仕事が休みのようなら、 / シエスタを誘ってみるか）
-    th "Right, if she's done with work for now, maybe I'll invite Siesta."
+    th "If Siesta's got the day off, maybe I'll ask her along."
     voice "ch1.10_si_001"
-    si "I'm sorry, Saito-san, for making you come all the way here with me."
+    si "Sorry to make you come all this way with me, Saito-san."
 
     $ update_sympathy(20, char_key="siesta")
 
@@ -212,7 +212,7 @@ label date_siesta_1:
 
     $ show_sprites(("si 1", "s 1"))
     voice "ch1.10_s_021"
-    s "But you come out to this forest alone every time?"
+    s "Do you always come out here in the woods on your own?"
 
     voice "ch1.10_si_002"
     si "Yes. Since this area is close to the Academy, there's no particular danger."
@@ -222,7 +222,7 @@ label date_siesta_1:
 
     $ show_sprites(("si 1 happy", "s 1"))
     voice "ch1.10_si_003"
-    si "Well, it's my job. Besides, I do take proper breaks between work quite often."
+    si "Well, it's my job. And I do get plenty of breaks, you know."
 
     voice "ch1.10_si_004"
     si "So I'm fine. Besides, Saito-san, you work nonstop too, don't you?"
@@ -233,14 +233,14 @@ label date_siesta_1:
 
     $ show_sprites(("si 1", "s 3 happy"))
     voice "ch1.10_si_005"
-    si "{i}Sighs{/i}… Oh, there it is. Saito-san, I found it."
+    si "{i}Oh…{/i} Ah, there! Saito-san, I found some!"
 
     $ show_sprites(("si 1", "s 1 happy"))
     voice "ch1.10_s_024"
-    s "Oh, wild edible plants."
+    s "Oh, wild greens?"
 
     voice "ch1.10_si_006"
-    si "Yes. The kinds you can gather differ depending on the season, but I often come here like this to pick wild edible plants."
+    si "Yes. I often come here to pick wild greens. What I find depends on the season."
 
     $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch1.10_si_007"
@@ -270,34 +270,34 @@ label date_siesta_1:
             si "U-Um… S-Saito-san, what did you just say…?"
 
             voice "ch1.10_s_028"
-            s "I just said you'd make a good wife. You're good at cooking, but you're good at housework too, and you're so dependable…"
+            s "I said you'd make a great wife. You're a good cook, you're handy around the house, and I can always count on you…"
 
             voice "ch1.10_s_029"
-            s "I think the guy who marries Siesta is definitely going to be a lucky man."
+            s "Whoever marries you is going to be one lucky guy."
 
             $ show_sprites(("si 4 shy", "s 1"))
             voice "ch1.10_si_010"
-            si "N-No, don't say that… Saito-san…"
+            si "O-oh, Saito-san, you do say the sweetest things…"
 
             $ show_sprites(("si 4 shy", "s 1 sad"))
             voice "ch1.10_s_030"
             s "What's wrong, Siesta? Your face looks kind of red."
 
             voice "ch1.10_si_011"
-            si "I-I… well… N-Next time, I'll make some dishes with wild mountain greens for you too, Saito-san!"
+            si "I-I… um… N-next time, I'll make you something with these greens too, Saito-san!"
 
             $ show_sprites(("si 4 shy", "s 1"))
             voice "ch1.10_s_031"
             s "Huh? Yeah, I'll look forward to it."
 
-        "So you're a thrifty person.":
+        "You're pretty thrifty.":
             voice "ch1.10_s_036"
             s "You're pretty thrifty, Siesta."
 
             $ show_sprites(("si 1", "s 1 happy"))
 
             voice "ch1.10_si_017"
-            si "It's not really about being thrifty… It just seems like such a waste when something is perfectly edible."
+            si "Well, it's not so much that… It just seems a shame to let perfectly good food go to waste."
 
             $ update_sympathy(-10, char_key="siesta")
 
@@ -316,23 +316,23 @@ label date_siesta_1:
             voice "ch1.10_si_019"
             si "I see… I thought this was just normal."
 
-        "Is that delicious?":
+        "Is it any good?":
             voice "ch1.10_s_033"
-            s "Is that tasty?"
+            s "Does it taste good?"
 
             voice "ch1.10_si_014"
-            si "It is. It's just right. I'll make some for you next time."
+            si "It does! I know, I'll make you some next time."
 
             voice "ch1.10_s_034"
             s "Really? Is that okay?"
 
             $ show_sprites(("si 4 shy", "s 1 happy"))
             voice "ch1.10_si_015"
-            si "Yes. You seem to enjoy the dishes from my hometown, Saito-san."
+            si "Of course. You seem to like our home cooking, Saito-san."
 
             $ show_sprites(("si 4 happy", "s 1 happy"))
             voice "ch1.10_si_016"
-            si "I know quite a few wild-vegetable recipes that my mother and the others taught me, so I can make all sorts of things."
+            si "My mother and the others taught me all sorts of ways to cook wild greens. You'll have plenty to choose from!"
 
             voice "ch1.10_s_035"
             s "Oh, that's something to look forward to."
@@ -347,7 +347,7 @@ label date_siesta_1:
 
     $ show_sprites(("si 1 happy", "s 3 happy"))
     voice "ch1.10_si_013"
-    si "Thank you. Ufufu… I'll pick lots of them today."
+    si "Thank you! Hee hee… Then I'll pick plenty today!"
 
     return
 
@@ -355,7 +355,7 @@ label date_tabitha_1:
     $ fade_fx("room_empty", new_music="t8", sprites=("s 1"))
 
     # （そうだな、こんないい天気だし、 / たまにはタバサも誘って外に出てみようかな）
-    th "Right, it's such nice weather today — maybe I'll invite Tabitha and go outside for once."
+    th "It's such a nice day. Maybe I'll ask Tabitha to come out for a walk with me for a change."
     voice "ch1.10_s_039"
     s "Yo, Tabitha."
 
@@ -366,7 +366,7 @@ label date_tabitha_1:
     $ update_sympathy(30, char_key="tabitha")
 
     voice "ch1.10_s_040"
-    s "Hmm, well, not really anything in particular, but since we're here, why don't we go somewhere?"
+    s "Well, nothing in particular. But since I'm here, want to go somewhere together?"
 
     voice "ch1.10_t_002"
     t "…I'd rather read a book."
@@ -379,7 +379,7 @@ label date_tabitha_1:
     $ dissolve_fx("t_library_read", type="cg")
     t "…"
 
-    th "Wait, the conversation's already over, and she's reading a book!"
+    th "Wait, that's it? She's already gone back to her book!"
 
     play sound sfx_0072
     t "…"
@@ -388,7 +388,7 @@ label date_tabitha_1:
     s "…Hey. Is there anything I can help you with?"
 
     voice "ch1.10_t_003"
-    t "…Everything that needs to be done can be done with magic. So, not really."
+    t "…I can do everything I need to with magic. So, no."
 
     voice "ch1.10_s_043"
     s "Is that so?{#ver2}"
@@ -399,7 +399,7 @@ label date_tabitha_1:
     voice "ch1.10_t_004"
     t "…Yes."
 
-    th "Even so… If I just go home like this, I'll feel like an idiot."
+    th "Still… I'll feel like an idiot if I just turn around and leave."
 
     voice "ch1.10_s_044"
     s "Oh, that's right."
@@ -418,7 +418,7 @@ label date_tabitha_1:
             $ dissolve_fx("t_library_read_2", type="cg")
 
             voice "ch1.10_t_006"
-            t "…I don't think you could turn the pages at the same speed I read."
+            t "…I don't think you could keep up with me."
 
             voice "ch1.10_s_047"
             s "Hmph. When you put it that way, I guess I'm not so sure."
@@ -457,14 +457,14 @@ label date_tabitha_1:
             play sound sfx_0072
             t "…"
 
-            th "Somehow, I feel like just watching Tabitha read like this isn't such a bad idea."
+            th "You know, just watching Tabitha read is kind of nice."
 
             play sound sfx_0072
             t "…"
 
         "Let me hold you.":
             voice "ch1.10_s_059"
-            s "Want me to carry you?"
+            s "Want me to pick you up?"
 
             voice "ch1.10_t_011"
             t "…No."
@@ -517,7 +517,7 @@ label date_tabitha_1:
 
             play sound sfx_0072
             t "…"
-
+            s "…"
         "Let me massage your shoulders.":
             voice "ch1.10_s_051"
             s "I'll give your shoulders a massage."
@@ -540,7 +540,7 @@ label date_tabitha_1:
             t "…"
 
             voice "ch1.10_s_054"
-            s "Whoa, you've got quite a lot of tension in your shoulders! Is your posture usually not very good?"
+            s "My, my, ma'am, your shoulders are all knots! Do you tend to slouch?"
 
             play sound sfx_0072
             t "…"
@@ -598,7 +598,7 @@ label date_kirche_1:
 
     $ show_sprites(("k 1", "s 1"))
     voice "ch1.10_k_001"
-    k "Oh, isn't it my Darling? What is it? Are you asking me out on a date?"
+    k "Why, hello, Darling! What's this? Are you asking me out?"
 
     $ update_sympathy(20, char_key="kirche")
     $ show_sprites(("k 1", "s 3"))
@@ -607,7 +607,7 @@ label date_kirche_1:
 
     $ show_sprites(("k 4 shy", "s 3"))
     voice "ch1.10_k_002"
-    k "Oh, you indecisive Darling, you're adorable. All right! Let's go right now!"
+    k "You're adorable even when you can't make up your mind, Darling. All right, let's go right now!"
 
     $ show_sprites(("k 4 shy", "s 3 sad"))
     voice "ch1.10_s_067"
@@ -620,19 +620,19 @@ label date_kirche_1:
     k "So, where shall we go?"
 
     voice "ch1.10_s_068"
-    s "Wherever you say… It's just, I still don't really know the shops in town very well."
+    s "Where, huh… Come to think of it, I still don't know my way around the shops in town."
 
     voice "ch1.10_k_004"
     k "Oh, is that so?"
 
     voice "ch1.10_s_069"
-    s "Yeah. I only really go into town when I have to accompany Louise while she goes shopping on her days off."
+    s "Yeah. I pretty much only come here when Louise drags me along shopping on our days off."
 
     voice "ch1.10_k_005"
-    k "Oh my, what a poor thing. Well then, I guess I'll show you around today."
+    k "Oh, you poor thing! I suppose I'll have to show you around today, then."
 
     voice "ch1.10_villager_001"
-    villager "Oh, miss, you're quite a beauty. How about you and I go to that tea house over there…"
+    villager "Hey there, beautiful! How about a cup of tea with me over at that teahouse…"
 
     voice "ch1.10_k_006"
     k "Sorry. I'm with someone today. Maybe another time."
@@ -655,13 +655,13 @@ label date_kirche_1:
     voice "ch1.10_s_071"
     s "Huh."
 
-    th "As you'd expect, they're pretty expensive too… I can't afford any of this with what I have."
+    th "Bet they cost a pretty penny, too… Way more than I've got on me."
 
     voice "ch1.10_villager_003"
-    villager "Oh, young lady. My ring whispers that it wishes to be with you."
+    villager "Ah, miss! My ring is whispering to me that it longs to be yours."
 
     voice "ch1.10_k_009"
-    k "Oh, what an honor. Perhaps we'll be able to be together when our paths cross again."  
+    k "Why, I'm flattered. Perhaps the next time we meet, we can be together."
 
     voice "ch1.10_villager_004"
     villager "Ah, how cold of you…"
@@ -677,7 +677,7 @@ label date_kirche_1:
     $ show_sprites(("k 1", "s 1"), anim_in="slide_right")
 
     voice "ch1.10_k_011"
-    k "That's a tavern over there. The shops around here serve regular drinks during the day. Some of them are pretty nice." 
+    k "That's a tavern over there. During the day, the places around here serve soft drinks. Some of them are quite lovely."
 
     voice "ch1.10_s_073"
     s "Huh. So, kind of like a café?"
@@ -702,7 +702,7 @@ label date_kirche_1:
     $ show_sprites(("k 1", "s 1"), anim_in="slide_right")
 
     voice "ch1.10_s_075"
-    s "I know it's nothing new, but Kirche, you're really popular, aren't you?"
+    s "I know I'm stating the obvious, Kirche, but you sure are popular with the guys."
 
     voice "ch1.10_k_014"
     k "Hehe, I'll take that as a compliment."
@@ -729,7 +729,7 @@ label date_kirche_1:
 
             $ show_sprites(("k 1", "s 3 shy"))
             voice "ch1.10_k_017"
-            k "It's not like I have a particular type… If I had to name just one thing, though."
+            k "I don't really have a type… Well, there is one thing I look for."
 
             $ show_sprites(("k 1", "s 1"))
             voice "ch1.10_s_079"
@@ -737,7 +737,7 @@ label date_kirche_1:
 
             $ show_sprites(("k 1 shy", "s 1"))
             voice "ch1.10_k_018"
-            k "A man who can make me fall for him. Anything less than that just doesn't interest me."
+            k "He has to be able to sweep me off my feet. Otherwise, why would I be interested?"
 
             voice "ch1.10_s_080"
             s "I-I see."
@@ -760,11 +760,11 @@ label date_kirche_1:
 
             $ show_sprites(("k 1", "s 3 sad"))
             voice "ch1.10_k_024"
-            k "Whenever I'm with a gentleman who tells me he loves me, I'm always serious."
+            k "When a gentleman declares his love and I return his affections, I always mean it."
 
             $ show_sprites(("k 1", "s 1"))
             voice "ch1.10_s_087"
-            s "But you also ignore some of them and brush them off, like you did earlier."
+            s "But sometimes you just brush them off, like you did back there."
 
             voice "ch1.10_k_025"
             k "Of course. If he's not a man I could fall for, then he never stood a chance with me in the first place."
@@ -801,12 +801,12 @@ label date_kirche_1:
 
             $ show_sprites(("k 1", "s 3 shy"))
             voice "ch1.10_k_022"
-            k "Oh, you silly. I'm always serious. Of course, it all depends on how you feel, Darling."
+            k "Don't be silly. I'm always serious. Of course, it depends on how you feel, too, Darling."
 
             $ show_sprites(("k 4 happy", "s 1"))
 
     voice "ch1.10_k_019"
-    k "Anyway, let's go check out that shop over there next. There's a clothing store I like."
+    k "Anyway, let's head over there next. There's a lovely little dress shop I want to show you."
 
     $ show_sprites(("k 4 happy", "s 3 sad",))
     voice "ch1.10_s_081"
@@ -823,7 +823,7 @@ label date_haruna_1:
     s "Yeah, maybe I should invite Haruna…"
 
     voice "ch1.10_s_090"
-    s "Then again, with all these people around during the day, I guess we can't really go out."
+    s "Then again, we can't go out in broad daylight. Too many people would see her."
 
     $ show_sprites(("l 1 angry", "s 1"))
     voice "ch1.10_l_018"
@@ -846,7 +846,7 @@ label date_haruna_1:
     s "Huff, huff, huff… Good grief, that was rough."
 
     voice "ch1.10_s_094"
-    s "Louise doesn't have to work me to the bone even on my days off."
+    s "Does Louise really have to work me to the bone even on my day off?"
     $ show_sprites(("s 1",))
     voice "ch1.10_s_095"
     s "Oh, Haruna."
@@ -865,7 +865,7 @@ label date_haruna_1:
     $ update_sympathy(20, char_key="haruna")
 
     voice "ch1.10_s_096"
-    s "If you stay here, the students will find out about you, right? Come on, let's get back to the room."
+    s "The other students don't know you're here. What if they see you? Let's get back to the room, quick."
 
     voice "ch1.10_s_097"
     s  "And you're still not feeling completely better, right? You'll catch a cold."
@@ -881,7 +881,7 @@ label date_haruna_1:
     ha "Do you know what I was doing?"
 
     voice "ch1.10_s_099"
-    s "That is…" 
+    s "Let's see…"
 
     menu:
         "You were walking outside.":
@@ -889,7 +889,7 @@ label date_haruna_1:
             s "You were walking outside… maybe?"
 
             voice "ch1.10_ha_005"
-            ha "That's right… You weren't far off…"
+            ha "Well… you're not wrong…"
 
             $ show_sprites(("ha 1", "s 1"))
 
@@ -911,7 +911,7 @@ label date_haruna_1:
             $ update_sympathy(10, char_key="haruna")
 
             voice "ch1.10_s_108"
-            s "I know the feeling. I was like that every day when I first came to this world, too."
+            s "Just a hunch. I did the same thing every night when I first got here."
 
             voice "ch1.10_ha_013"
             ha "Ah… I see.{#ver2}"
@@ -947,7 +947,7 @@ label date_haruna_1:
     s "…Yeah. That's right."
 
     voice "ch1.10_ha_008"
-    ha "When I looked at the moon and realized that, I thought, {i}'Ah, this really isn't Earth. This is another world.'{/i}"
+    ha "When I looked up and saw them both, I thought, {i}'This really isn't Earth. I'm in another world.'{/i}"
 
     voice "ch1.10_s_103"
     s "Yeah… I thought the same thing when I first came here." 
@@ -957,10 +957,10 @@ label date_haruna_1:
 
     $ fade_fx("yard_night", sprites=("ha 1", "s 3"))
     voice "ch1.10_s_104"
-    s "Come on, I think that's enough for now, don't you?"
+    s "Well, shall we head back?"
 
     voice "ch1.10_s_105"
-    s "Louise and Siesta will be worried too, so let's get back to the room."
+    s "We'd better get back to the room before Louise and Siesta start to worry."
 
     $ show_sprites(("ha 4", "s 3"))
     voice "ch1.10_ha_010"

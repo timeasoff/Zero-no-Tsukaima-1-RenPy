@@ -252,14 +252,14 @@ translate russian strings:
     old "Montmorency is Louise's classmate. She specializes in water magic. Her nickname is \"Montmorency the Fragrance.\""
     new "Монморанси — одноклассница Луизы. Специализируется на магии воды. Её прозвище — «Монморанси Благоухающая»."
 
-    old "I call her Monmon, but she doesn't seem too fond of the nickname"
+    old "I call her Monmon, but she doesn't seem too fond of the nickname."
     new "Я зову её Монмон, но, похоже, ей такое обращение совсем не по душе."
 
-    old "Siesta is a maid working at this academy. She feels a sense of kinship with me since we're both commoners."
-    new "Сиеста — горничная, прислуживающая в этой академии. Она чувствует ко мне особую близость, ведь мы с ней оба простолюдины."
+    old "Siesta works as a maid at the Academy. She's taken a liking to me because we're both commoners."
+    new "Сиеста работает горничной в Академии. Мы с ней оба простолюдины, вот она и видит во мне родственную душу."
 
     old "She's kind, great at cooking… I wish my master would take a page out of her book."
-    new "Она такая добрая и прекрасно готовит… Вот бы моей госпоже взять с неё пример, хоть чуточку."
+    new "Она такая добрая, готовит замечательно… Вот бы и моя хозяйка хоть чуточку брала с неё пример."
 
     old "That's Derflinger. As you can see, he's a talking sword. My partner, I guess."
     new "А это Дерфлингер. Как видите, говорящий меч. Ну, в общем, мой напарник."
@@ -306,17 +306,17 @@ translate russian strings:
     old "She could be my ticket back to Japan! Like hell I'm handing her over to the likes of them!"
     new "Она же может помочь мне найти дорогу в Японию! Да я её этим типам ни за что не отдам!"
 
-    old "In the end, Siesta kindly let us keep the girl we'd brought back hidden in her room."
-    new "В итоге Сиеста любезно согласилась приютить привезённую нами девушку у себя в комнате."
+    old "In the end, Siesta agreed to hide the girl we'd brought back in her room."
+    new "В конце концов Сиеста согласилась спрятать у себя в комнате девушку, которую мы привезли."
 
     old "Since calling a doctor was out of the question, we decided to have Montmorency examine her."
-    new "Поскольку обратиться к врачу было невозможно, мы решили доверить её осмотр Монморанси."
+    new "Позвать врача мы, ясное дело, не могли, так что решили попросить Монморанси её осмотреть."
 
     old "Nice one, Louise!"
     new "Луиза, умничка!"
 
-    old "But could she really be Takanagi-san? If that's the case… how did she end up in this world…"
-    new "Но неужели она и вправду Таканаги-сан? Если это так… каким образом она попала в этот мир…"
+    old "But is it really Takanagi-san? If it is… how did she get here?"
+    new "Но неужели это и правда Таканаги-сан? Если да, то как она попала в этот мир?"
 
     old "Well, once she wakes up, I'll be able to figure everything out…"
     new "Ну, когда она очнётся, я всё выясню…"
@@ -330,86 +330,86 @@ translate russian strings:
     old "Maybe I should go somewhere before going to bed?"
     new "Может, сходить куда-нибудь перед сном?"
 
-    old "When I was first summoned, I was told, 'Because you're a familiar,' and had to sleep on a pile of straw… and to think how things have changed…"
+    old "When I first got here, Louise made me sleep on straw because I was her familiar…"
     new "Когда меня только призвали, мне сказали: «Ты же всего лишь фамильяр», и я спал на соломе на полу… а теперь вот…"
 
     old "To think I'm actually sharing a bed with Louise!"
     new "Подумать только, я в одной постели с Луизой!"
 
     old "Does this mean she's secretly into me, even just a little? Or is it the exact opposite… and I'm completely out of the running?"
-    new "Это что, значит, я ей хоть немного, но симпатичен? Или наоборот… я вообще не рассматриваюсь как вариант?"
+    new "Я что, всё-таки ей немножко нравлюсь? Или наоборот… она во мне вообще парня не видит?"
 
-    old "… But whatever. Being able to sleep in a warm bed is just pure bliss, yeah."
-    new "… Да и неважно. Главное — я сплю в тёплой постели, и это просто блаженство, ей-богу."
+    old "…Oh well. Just getting to sleep in a warm bed is bliss."
+    new "…А впрочем, как же здорово просто спать в тёплой постели."
 
-    old "Yeah. It might be completely normal for Louise, but for me… two moons is anything but ordinary."
-    new "Да. Для Луизы это само собой разумеется, но для меня… две луны — это далеко не обыденность."
+    old "To Louise, two moons are perfectly normal. To me, though…"
+    new "Для Луизы две луны в небе — дело обычное. А я вот до сих пор не привык."
 
-    old "It really hits me all over again… this truly is another world."
-    new "И снова осознаёшь… это ведь и правда другой мир."
+    old "It hits me all over again… I really am in another world."
+    new "И тут я снова понимаю… Я ведь и правда в другом мире."
 
-    old "And now a classmate has actually appeared in this other world… What on earth is going on…?"
-    new "А тут еще и одноклассница объявилась в этом другом мире… Что бы это всё значило…?"
+    old "And now one of my classmates has turned up here… How is that even possible?"
+    new "А теперь здесь ещё и моя одноклассница объявилась… Как такое вообще возможно?"
 
-    old "Wait, I'm still sleeping in the same bed as Louise!!"
-    new "Погодите, я ведь всё ещё сплю в одной кровати с Луизой!!"
+    old "Wait a second! I'm still in bed with Louise!"
+    new "Стоп! Так я же до сих пор в одной постели с Луизой!"
 
     old "S-scary… It's terrifying how she's still smiling…"
     new "С-страшно… Жутко от того, что она при этом всё ещё улыбается…"
 
-    old "W-w-why the hell is Louise sleeping while clinging to me!?"
-    new "К-к-какого чёрта эта Луиза спит, вцепившись в меня!?"
+    old "W-w-why is Louise hanging on to my shirt in her sleep?!"
+    new "С-с чего это Луиза во сне вцепилась в мою рубашку?!"
 
-    old "What am I supposed to do now!?"
-    new "И что мне теперь делать!?"
+    old "What am I supposed to do now?!"
+    new "И что мне теперь делать?!"
 
-    old "Kirche and Tabitha are Louise's classmates, having arrived as exchange students from Germania and Gallia, respectively."
-    new "Кирхе и Табита — одноклассницы Луизы, прибывшие по обмену из Германии и Галлии соответственно."
+    old "Kirche and Tabitha are in Louise's class. They both came here to study, Kirche from Germania and Tabitha from Gallia."
+    new "Кирхе и Табита — одноклассницы Луизы. Кирхе приехала сюда учиться из Германии, а Табита — из Галлии."
 
-    old "Kirche excels in the fire element of magic. She is known as 'Kirche the Ardent'."
-    new "Кирхе искусна в магии огня. Её прозвище — «Кирхе Тлеющая»."
+    old "Kirche's specialty is fire magic. They call her Kirche the Ardent."
+    new "Кирхе сильна в магии огня. Её прозвали Кирхе Обжигающей."
 
-    old "She and Louise are simply on bad terms because of some ongoing friction over family lineage or place of origin."
-    new "С Луизой у них вечно возникают трения из-за происхождения или знатности рода."
+    old "She and Louise just can't get along. Something to do with their families or where they come from."
+    new "С Луизой они на дух друг друга не переносят. То ли их семьи что-то не поделили, то ли дело в том, откуда они родом."
 
-    old "Tabitha excels in the wind element of magic. She is known as 'Tabitha the Snowstorm'."
+    old "Tabitha's specialty is wind magic. They call her Tabitha the Snowstorm."
     new "Табита искусна в магии ветра. Её прозвище — «Табита Вьюга»."
 
-    old "Always taciturn and devoid of expression. What goes on in her mind is a mystery. Yet, she and Kirche are surprisingly close…"
-    new "Всегда безмолвна и беспристрастна. Неизвестно, какие мысли таятся в её голове. Тем не менее, с Кирхе у них на удивление хорошие отношения…"
+    old "She hardly says a word, and her face never gives a thing away. I can never tell what she's thinking. She and Kirche get along great, though…"
+    new "Она вечно молчит, а по лицу ничего не прочтёшь. Поди догадайся, что у неё на уме. Зато с Кирхе они отлично ладят…"
 
-    old "Kirche being curious is one thing, but it's rare for Tabitha, who is always quietly reading a book, to actually show up."
-    new "Любопытство Кирхе ещё можно понять, но вот появление Табиты, которая вечно молча сидит с книгой, — это уже большая редкость."
+    old "I can see why Kirche's here. She's curious about everything. But Tabitha? She's usually got her nose buried in a book."
+    new "Ну, Кирхе-то до всего есть дело. А вот Табиту здесь редко увидишь. Она обычно сидит себе тихонько, уткнувшись в книгу."
 
     old "I wonder why they came here…"
     new "Интересно, зачем они вообще сюда пришли…"
 
-    old "She looks bewildered, unable to make sense of what's going on. Not surprising, though."
-    new "Кажется, она в замешательстве от непонимания происходящего. Что ж, неудивительно"
+    old "She looks lost. I can't blame her. She has no idea what's going on."
+    new "Похоже, она совсем растерялась. Ещё бы, ничего ведь не понимает."
 
-    old "A round mirror… The same as what happened to me."
-    new "Круглое зеркало… Прямо как было и со мной!"
+    old "A round mirror… Just like when I came here."
+    new "Круглое зеркало… Как у меня тогда."
 
-    old "Wh-what is going on here!? I'm surrounded by something soft and warm… This is, this situation is……!"
-    new "Ч-что это за ситуация!? Меня окружило что-то мягкое и тёплое… Да что же это такое…!"
+    old "Wh-what's going on?! Something soft and warm on every side… This is… This is…!"
+    new "Ч-что происходит?! Кругом всё такое мягкое, тёплое… Да это же… Это же…!"
 
-    old "Even if you say that…"
-    new "Даже если Вы так говорите…"
+    old "Easy for him to say…"
+    new "Легко ему говорить…"
 
-    old "If I tell the truth, I’ll give Haruna away, so I can't really say anything…"
-    new "Если я попытаюсь сказать правду, то выдам Харуну, так что мне просто нечего сказать…"
+    old "I can't very well tell him the truth. That'd give Haruna away…"
+    new "А как я ему правду скажу? Тогда ведь про Харуну всё и выплывет…"
 
-    old "Hmm, as expected of the Headmaster."
-    new "Хм, как и следовало ожидать от директора."
+    old "Hmm. That's our headmaster for you."
+    new "Хм, недаром он ректор."
 
-    old "You've figured out at a glance that the magic that destroyed Siesta's room was Louise's, and you're trying to get an explanation or a confession from her!"
-    new "Вы с первого взгляда догадались, что магия, разрушившая комнату Сиесты, принадлежала Луизе, и теперь пытаетесь получить от неё объяснение или признание!"
+    old "One look and he knew it was Louise's spell that wrecked Siesta's room. Now he's trying to get her to explain… or confess!"
+    new "Сразу смекнул, что комнату Сиесты разнесло заклинанием Луизы. Вот и хочет, чтобы она всё объяснила… или сама во всём созналась!"
 
-    old "Well, that's true. She can't really say, 'I let magic get out of control out of some inexplicable jealousy.'"
-    new "Ну, это верно. Она ведь не может заявить: «Я из-за какой-то необъяснимой ревности позволила магии выйти из-под контроля»."
+    old "Well, of course. She can hardly say she got jealous over nothing and lost control of her magic."
+    new "А что ей ещё сказать? Что приревновала меня ни с того ни с сего и не совладала с магией?"
 
-    old "For some reason, I get the sense that the Headmaster knows it all and is feigning ignorance… Conveniently enough, though."
-    new "Мне почему-то кажется, что директор в курсе всего и притворяется, будто ничего не знает… Впрочем, так даже лучше."
+    old "I get the feeling the headmaster knows exactly what happened and is just playing dumb… Fine by me, though."
+    new "По-моему, ректор всё знает и только делает вид, будто ни о чём не догадывается… Нам же лучше."
 
     old "What a relief…"
     new "Ну и слава богу…"
@@ -420,8 +420,8 @@ translate russian strings:
     old "I just hope nothing goes wrong…"
     new "Надеюсь, обойдется без происшествий…"
 
-    old "What are you talking about…?"
-    new "О чем вы говорите…?"
+    old "Her best at what…?"
+    new "В чём это она собралась стараться?.."
 
     old "I don't really understand it, but… I guess I should stay on her good side for now."
     new "Хоть я и не до конца понимаю ситуацию… но… похоже, сейчас лучше не портить ей настроение."
@@ -447,20 +447,20 @@ translate russian strings:
     old "Why is she getting so mad anyway, she's such a weirdo…"
     new "И чего это она злится, странная она всё-таки…"
 
-    old "Guiche is Louise's classmate. He specializes in Earth system magic. He's known as 'Guiche the Bronze'."
-    new "Гиш — одноклассник Луизы. Специалист по магии земли. Его прозвище — «Бронзовый Гиш"
+    old "Guiche is in Louise's class. He specializes in earth magic, and they call him Guiche the Bronze."
+    new "Гиш — одноклассник Луизы. Он силён в магии земли. Прозвище у него — «Гиш Бронзовый»."
 
     old "He's a womanizer and a show-off, but you just can't hate the guy."
-    new "Он типичный плейбой и позёр, но как-то не выходит его ненавидеть."
+    new "Бабник и позёр, а всё-таки на него невозможно долго сердиться."
 
-    old "Unable to retort, just stewing in rage. I need to make a run for it before things blow up."
-    new "Не может ответить и копит злость внутри. Надо уносить ноги, пока её не прорвало."
+    old "She's got no comeback, so she's just seething. I'd better get out of here before she explodes."
+    new "Возразить-то нечего, вот она и кипит от злости. Смыться бы, пока не взорвалась."
 
     old "Classes… They’re useless to me. It’s just lessons on this world’s magic and history, after all."
     new "Эти лекции мне ни к чему. Всё время только про местную магию и историю."
 
-    old "Sorry to Louise, but I think I’ll take a short walk."
-    new "Хоть и неудобно перед Луизой, думаю, прогуляюсь немного."
+    old "Sorry, Louise, but I think I'll slip out for a bit."
+    new "Пусть Луиза меня простит, а я, пожалуй, прогуляюсь."
 
     old "Let's see what's written here… I suppose I'll just borrow it for a moment."
     new "Что же тут написано… Пожалуй, одолжу-ка это на минутку."
@@ -1396,17 +1396,17 @@ translate russian strings:
     old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
     new "Принцесса… для той, что всё воспринимает всерьёз, такие минуты, наверное, проходят тем тяжелее…"
 
-    old "Right, if I leave her alone she'll only make a fuss — maybe I'll call on my master."
-    new "Ладно, если оставить всё как есть — одни неприятности. Позову-ка я свою госпожу."
+    old "My master'll only complain if I ignore her. Maybe I'll go see what she's up to."
+    new "Оставишь хозяйку без внимания — потом ворчания не оберёшься. Загляну-ка к ней."
 
-    old "Right, if she's done with work for now, maybe I'll invite Siesta."
-    new "Ладно, если она сейчас свободна — позову Сиесту."
+    old "If Siesta's got the day off, maybe I'll ask her along."
+    new "Если у Сиесты сегодня выходной, позову-ка я её с собой."
 
-    old "Right, it's such nice weather today — maybe I'll invite Tabitha and go outside for once."
-    new "Ладно, погода сегодня прекрасная — может, позову Табиту и выйду наконец из комнаты."
+    old "It's such a nice day. Maybe I'll ask Tabitha to come out for a walk with me for a change."
+    new "Погода чудесная… Может, для разнообразия позвать Табиту на прогулку?"
 
     old "Right, since I've got the chance, maybe I'll invite Kirche."
-    new "Ладно, раз представился случай — позову Кирке."
+    new "Раз уж представился случай, позову-ка я Кирхе."
 
     old "Right, she must be bored all by herself — maybe I'll invite Haruna."
     new "Ладно, одной ей наверняка скучно — позову Харуну."

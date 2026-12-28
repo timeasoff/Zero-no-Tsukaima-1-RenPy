@@ -184,833 +184,833 @@
 1,02,0019,675,5599,RENPY_GAME\game\chapters\1\script-ch1_1.rpy,701,PASS,PASS,
 1,02,0019,676,10843,RENPY_GAME\game\chapters\1\script-ch1_1.rpy,704,PASS,PASS,
 1,02,0019,677,5600,RENPY_GAME\game\chapters\1\script-ch1_1.rpy,707,PASS,PASS,
-1,02,0020,718,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,719,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,731,10844,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,732,4024,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,733,4025,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,734,10845,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,736,4026,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,740,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,742,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,746,10846,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,748,4027,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,751,5601,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,754,14502,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,758,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,760,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,764,14503,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,766,5602,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,769,4028,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,771,5603,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,773,4029,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,774,4030,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0020,777,10847,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0021,792,10848,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0021,794,5604,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0021,797,5605,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0021,800,4031,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0021,801,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0022,812,10849,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0022,815,14504,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0022,818,14505,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0022,821,4032,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0022,823,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0023,834,10850,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0023,838,4033,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0023,840,10851,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0023,842,4034,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,852,4035,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,854,10852,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,856,4036,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,858,10853,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,859,4037,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,861,10854,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,863,4038,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,866,5606,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,868,4039,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,874,14506,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,877,10855,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,878,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,879,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,882,5607,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,885,14507,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,886,10856,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,889,5608,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,892,14508,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,894,10857,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,897,5609,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,915,10858,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,,OPEN,OPEN,
-1,02,0024,927,,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,0024,937,,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,0028,1015,10859,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1018,5610,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1019,10860,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1021,5611,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1022,10861,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1024,5612,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1026,10862,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1027,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1028,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1029,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1030,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1032,5613,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1033,10863,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1037,5614,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1038,10864,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1039,5615,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1040,10865,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1041,5616,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1049,10866,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1050,5617,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1051,10867,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1052,5618,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1053,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1054,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1055,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1056,10868,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1057,5619,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1058,10869,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1059,5620,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0028,1060,5621,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,,OPEN,OPEN,
-1,02,0029,1078,10870,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1079,10871,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1080,10872,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1091,10873,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1092,14509,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1093,10874,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1094,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1095,14510,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1109,14511,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1110,10875,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1111,14512,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1112,10876,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1113,10877,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1114,10878,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1115,10879,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1116,10880,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1117,10881,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1121,14513,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1122,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1123,14514,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1124,10882,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1125,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1126,10883,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1127,14515,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0029,1128,10884,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1140,10885,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1141,10886,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1142,14516,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1143,14517,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1144,10887,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1145,5622,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1146,10888,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1147,5623,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1160,5624,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0030,1161,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1169,10889,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1170,10890,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1171,5625,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1172,10891,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1173,5626,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1174,14518,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1177,10892,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1178,14519,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1179,10893,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1180,14520,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1181,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1182,5627,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1195,5628,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1196,10894,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1225,10895,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1226,14521,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1229,5629,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0031,1230,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1238,10896,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1239,14522,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1240,10897,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1241,1267,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1242,1268,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1243,14523,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1246,10898,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1247,1269,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1248,10899,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1249,1270,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1250,10900,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1251,1271,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1252,10901,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1253,1272,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1254,1273,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1255,1274,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1256,14524,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1257,10902,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1258,1275,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1259,10903,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1260,5630,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1261,10904,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1262,5631,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1276,5632,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0032,1277,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0033,1288,14525,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0033,1291,10905,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0033,1292,14526,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0033,1294,10906,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0033,1297,5633,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0033,1299,14527,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,,OPEN,OPEN,
-1,02,0034,1318,10907,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1319,2057,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1320,10908,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1321,2058,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1322,3106,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1324,10909,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1327,3107,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1329,10910,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1331,10911,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1332,3108,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1333,10912,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1338,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1339,4040,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1344,5634,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1349,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1354,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1355,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1358,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1359,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1363,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0034,1364,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1382,10913,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1383,3109,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1386,3110,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1387,10914,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1390,5635,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1394,4041,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1396,3111,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0035,1397,5636,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0036,1412,10915,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0036,1413,15545,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0036,1416,10916,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0036,1417,15546,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0036,1418,10917,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1434,10918,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1435,14528,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1438,10919,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1439,14529,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1442,5637,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1445,4042,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1448,3112,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1449,5638,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1452,15547,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0037,1455,10920,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1471,10921,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1472,5639,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1473,10922,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1474,5640,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1477,10923,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1479,5641,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1482,14530,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1484,5642,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1487,4043,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1492,3113,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0038,1493,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1504,5643,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1505,5644,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1508,2059,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1511,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1512,10924,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1513,5645,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1516,2060,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1519,14531,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1522,4044,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1525,5646,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
+1,02,0020,718,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,6,FIXED,FIXED,かくまう = спрятать
+1,02,0020,719,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,7,PASS,FIXED,канцеляризм
+1,02,0020,731,10844,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,13,PASS,FIXED,тревога Сайто
+1,02,0020,732,4024,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,16,FIXED,FIXED,тавтология fatigue
+1,02,0020,733,4025,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,19,FIXED,FIXED,このまま
+1,02,0020,734,10845,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,22,PASS,PASS,PASS
+1,02,0020,736,4026,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,26,FIXED,FIXED,"省略, реакция на Монмон"
+1,02,0020,740,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,30,PASS,PASS,PASS
+1,02,0020,742,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,31,FIXED,PASS,нет точки
+1,02,0020,746,10846,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,36,PASS,FIXED,本当に
+1,02,0020,748,4027,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,39,PASS,PASS,PASS
+1,02,0020,751,5601,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,43,FIXED,FIXED,"пол девушки, твоя комната"
+1,02,0020,754,14502,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,48,FIXED,FIXED,"вежливость, калька"
+1,02,0020,758,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,52,FIXED,FIXED,"親近感, Академия"
+1,02,0020,760,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,53,PASS,FIXED,ご主人様
+1,02,0020,764,14503,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,59,FIXED,FIXED,пропущен -сан
+1,02,0020,766,5602,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,63,PASS,PASS,PASS
+1,02,0020,769,4028,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,67,FIXED,FIXED,学院
+1,02,0020,771,5603,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,71,PASS,PASS,PASS RECONCILE JA
+1,02,0020,773,4029,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,75,FIXED,FIXED,"学院, awkward «э»кать"
+1,02,0020,774,4030,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,77,FIXED,FIXED,уточнение
+1,02,0020,777,10847,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,81,PASS,PASS,PASS
+1,02,0021,792,10848,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,88,FIXED,PASS,не выдаёт выдумку
+1,02,0021,794,5604,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,92,FIXED,FIXED,"らしい предположение, 故郷 без города"
+1,02,0021,797,5605,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,98,PASS,PASS,PASS
+1,02,0021,800,4031,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,103,PASS,PASS,PASS
+1,02,0021,801,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,105,PASS,PASS,PASS
+1,02,0022,812,10849,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,110,FIXED,PASS,не выдаёт выдумку
+1,02,0022,815,14504,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,114,PASS,FIXED,故郷の村
+1,02,0022,818,14505,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,119,PASS,PASS,PASS
+1,02,0022,821,4032,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,124,FIXED,FIXED,нет второго предположения
+1,02,0022,823,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,128,PASS,PASS,PASS
+1,02,0023,834,10850,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,133,PASS,FIXED,устная отговорка
+1,02,0023,838,4033,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,139,FIXED,FIXED,"平民 пол, 非常識"
+1,02,0023,840,10851,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,143,PASS,PASS,PASS
+1,02,0023,842,4034,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,147,FIXED,FIXED,そういうことにしておく
+1,02,0024,852,4035,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,151,PASS,PASS,PASS
+1,02,0024,854,10852,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,156,PASS,FIXED,恩にきる
+1,02,0024,856,4036,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,160,PASS,PASS,PASS
+1,02,0024,858,10853,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,164,PASS,PASS,PASS
+1,02,0024,859,4037,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,167,PASS,PASS,PASS
+1,02,0024,861,10854,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,171,FIXED,FIXED,просьба к собеседнице
+1,02,0024,863,4038,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,175,PASS,PASS,PASS
+1,02,0024,866,5606,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,179,PASS,PASS,PASS
+1,02,0024,868,4039,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,184,PASS,PASS,PASS
+1,02,0024,874,14506,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,191,FIXED,FIXED,разорванное обращение
+1,02,0024,877,10855,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,195,PASS,FIXED,ちょっと安心
+1,02,0024,878,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,197,FIXED,FIXED,вопрос
+1,02,0024,879,,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,198,PASS,PASS,PASS
+1,02,0024,882,5607,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,202,PASS,PASS,PASS
+1,02,0024,885,14507,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,206,PASS,PASS,PASS
+1,02,0024,886,10856,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,209,FIXED,FIXED,そうか и речевой стиль
+1,02,0024,889,5608,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,213,FIXED,FIXED,лишнее я
+1,02,0024,892,14508,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,217,PASS,FIXED,адреса -сан / склонение
+1,02,0024,894,10857,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,221,PASS,PASS,PASS
+1,02,0024,897,5609,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,225,FIXED,PASS,добровольное предложение
+1,02,0024,915,10858,RENPY_GAME\game\chapters\1\script-ch1_2.rpy,232,PASS,PASS,PASS
+1,02,0024,927,,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,4,PASS,PASS,PASS
+1,02,0024,937,,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,8,PASS,PASS,PASS
+1,02,0028,1015,10859,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,5,PASS,PASS,PASS
+1,02,0028,1018,5610,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,9,PASS,PASS,PASS
+1,02,0028,1019,10860,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,12,FIXED,PASS,寝床
+1,02,0028,1021,5611,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,16,FIXED,PASS,隅っこ
+1,02,0028,1022,10861,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,19,PASS,PASS,PASS
+1,02,0028,1024,5612,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,23,PASS,PASS,PASS
+1,02,0028,1026,10862,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,27,PASS,PASS,PASS
+1,02,0028,1027,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,30,FIXED,PASS,связь со следующей
+1,02,0028,1028,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,31,PASS,PASS,PASS
+1,02,0028,1029,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,32,PASS,FIXED,対象外
+1,02,0028,1030,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,33,FIXED,FIXED,без добавленного ей-богу
+1,02,0028,1032,5613,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,36,PASS,PASS,PASS
+1,02,0028,1033,10863,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,39,PASS,PASS,PASS
+1,02,0028,1037,5614,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,47,PASS,FIXED,もぞもぞ
+1,02,0028,1038,10864,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,50,PASS,PASS,PASS
+1,02,0028,1039,5615,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,53,PASS,PASS,PASS
+1,02,0028,1040,10865,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,56,PASS,PASS,PASS
+1,02,0028,1041,5616,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,59,FIXED,FIXED,変なこと
+1,02,0028,1049,10866,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,63,FIXED,FIXED,обращение
+1,02,0028,1050,5617,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,66,FIXED,FIXED,当たり前
+1,02,0028,1051,10867,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,69,FIXED,FIXED,当たり前
+1,02,0028,1052,5618,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,72,PASS,PASS,PASS
+1,02,0028,1053,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,74,FIXED,FIXED,естественный контраст
+1,02,0028,1054,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,75,FIXED,FIXED,1 лицо
+1,02,0028,1055,,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,76,FIXED,FIXED,повтор мира
+1,02,0028,1056,10868,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,79,PASS,PASS,PASS
+1,02,0028,1057,5619,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,82,PASS,PASS,PASS
+1,02,0028,1058,10869,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,85,PASS,FIXED,"すぅ тихое дыхание, не храп"
+1,02,0028,1059,5620,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,88,PASS,PASS,PASS
+1,02,0028,1060,5621,RENPY_GAME\game\chapters\1\script-ch1_4.rpy,91,PASS,FIXED,もう
+1,02,0029,1078,10870,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,6,PASS,PASS,PASS
+1,02,0029,1079,10871,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,9,PASS,PASS,PASS
+1,02,0029,1080,10872,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,12,FIXED,FIXED,久しぶり не конкретная кровать
+1,02,0029,1091,10873,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,21,PASS,PASS,PASS
+1,02,0029,1092,14509,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,24,PASS,PASS,PASS
+1,02,0029,1093,10874,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,27,PASS,PASS,PASS
+1,02,0029,1094,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,29,FIXED,FIXED,уже проснулся
+1,02,0029,1095,14510,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,32,FIXED,FIXED,связность
+1,02,0029,1109,14511,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,37,PASS,PASS,PASS
+1,02,0029,1110,10875,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,40,PASS,PASS,PASS
+1,02,0029,1111,14512,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,43,PASS,PASS,PASS
+1,02,0029,1112,10876,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,46,PASS,PASS,PASS
+1,02,0029,1113,10877,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,49,FIXED,FIXED,"萌え адаптация, не буквальный термин"
+1,02,0029,1114,10878,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,52,FIXED,FIXED,разговорное объяснение
+1,02,0029,1115,10879,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,55,FIXED,FIXED,повтор 隅っこ
+1,02,0029,1116,10880,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,58,FIXED,FIXED,аргумент
+1,02,0029,1117,10881,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,61,FIXED,FIXED,наигранное оправдание
+1,02,0029,1121,14513,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,67,PASS,PASS,PASS
+1,02,0029,1122,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,69,PASS,PASS,PASS
+1,02,0029,1123,14514,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,72,FIXED,FIXED,掴んでいる
+1,02,0029,1124,10882,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,75,PASS,PASS,PASS
+1,02,0029,1125,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,77,FIXED,FIXED,服 не обнимает
+1,02,0029,1126,10883,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,80,PASS,PASS,PASS
+1,02,0029,1127,14515,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,84,PASS,PASS,PASS
+1,02,0029,1128,10884,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,87,PASS,PASS,PASS
+1,02,0030,1140,10885,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,93,FIXED,FIXED,пропущено 掴んで
+1,02,0030,1141,10886,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,96,FIXED,FIXED,どうっすか
+1,02,0030,1142,14516,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,99,FIXED,FIXED,ирония
+1,02,0030,1143,14517,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,102,FIXED,FIXED,あのミス
+1,02,0030,1144,10887,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,105,PASS,PASS,PASS
+1,02,0030,1145,5622,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,108,PASS,PASS,PASS
+1,02,0030,1146,10888,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,111,FIXED,FIXED,вопрос
+1,02,0030,1147,5623,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,114,PASS,PASS,PASS
+1,02,0030,1160,5624,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,263,FIXED,FIXED,порядок ?!
+1,02,0030,1161,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,265,FIXED,FIXED,そう言えば
+1,02,0031,1169,10889,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,120,FIXED,FIXED,калька
+1,02,0031,1170,10890,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,123,FIXED,FIXED,冤罪
+1,02,0031,1171,5625,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,126,PASS,PASS,PASS
+1,02,0031,1172,10891,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,129,PASS,PASS,PASS
+1,02,0031,1173,5626,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,132,PASS,PASS,PASS
+1,02,0031,1174,14518,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,135,PASS,PASS,"PRESERVED — JA. RECONCILE 6 знаков PS2, 5 в JA tl, EN и RU"
+1,02,0031,1177,10892,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,141,FIXED,FIXED,寝ぼける и повтор
+1,02,0031,1178,14519,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,144,PASS,PASS,PASS
+1,02,0031,1179,10893,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,147,FIXED,FIXED,пять ! перед словами
+1,02,0031,1180,14520,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,150,PASS,PASS,PASS
+1,02,0031,1181,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,152,FIXED,FIXED,порядок ?!
+1,02,0031,1182,5627,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,155,PASS,PASS,PASS
+1,02,0031,1195,5628,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,238,FIXED,FIXED,зеркальная реплика 抱きつく
+1,02,0031,1196,10894,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,241,FIXED,FIXED,заикание
+1,02,0031,1225,10895,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,247,FIXED,FIXED,濡れ衣
+1,02,0031,1226,14521,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,250,FIXED,FIXED,вежливая интонация
+1,02,0031,1229,5629,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,254,FIXED,FIXED,それより
+1,02,0031,1230,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,265,FIXED,FIXED,そう言えば
+1,02,0032,1238,10896,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,161,PASS,PASS,PASS
+1,02,0032,1239,14522,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,164,FIXED,FIXED,устранено 3 лицо
+1,02,0032,1240,10897,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,167,PASS,PASS,PASS
+1,02,0032,1241,1267,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,170,PASS,PASS,PASS
+1,02,0032,1242,1268,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,173,FIXED,FIXED,"逢い引き свидание, не роман"
+1,02,0032,1243,14523,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,176,FIXED,FIXED,心の準備
+1,02,0032,1246,10898,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,182,FIXED,FIXED,人聞きの悪い
+1,02,0032,1247,1269,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,185,PASS,PASS,PASS
+1,02,0032,1248,10899,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,188,PASS,PASS,PASS
+1,02,0032,1249,1270,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,191,PASS,FIXED,речь меча
+1,02,0032,1250,10900,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,194,FIXED,FIXED,無実
+1,02,0032,1251,1271,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,197,PASS,PASS,PASS
+1,02,0032,1252,10901,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,200,PASS,PASS,PASS
+1,02,0032,1253,1272,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,203,FIXED,FIXED,律儀
+1,02,0032,1254,1273,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,206,FIXED,FIXED,ベッドの使用
+1,02,0032,1255,1274,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,209,FIXED,FIXED,эхо 247
+1,02,0032,1256,14524,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,212,PASS,PASS,PASS
+1,02,0032,1257,10902,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,215,PASS,PASS,PASS
+1,02,0032,1258,1275,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,218,PASS,PASS,PASS
+1,02,0032,1259,10903,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,221,FIXED,FIXED,лишнее замечание
+1,02,0032,1260,5630,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,224,PASS,PASS,PRESERVED — JA. RECONCILE んん и ううーん сведены к одному междометию RECONCILE JA
+1,02,0032,1261,10904,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,227,FIXED,PASS,естественный вопрос
+1,02,0032,1262,5631,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,230,FIXED,FIXED,жалоба на шум
+1,02,0032,1276,5632,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,263,FIXED,FIXED,порядок ?!
+1,02,0032,1277,,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,265,FIXED,FIXED,そう言えば
+1,02,0033,1288,14525,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,269,FIXED,FIXED,смена темы
+1,02,0033,1291,10905,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,273,PASS,PASS,PASS
+1,02,0033,1292,14526,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,276,FIXED,FIXED,目を覚ました после потери сознания
+1,02,0033,1294,10906,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,280,FIXED,FIXED,реакция
+1,02,0033,1297,5633,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,284,FIXED,FIXED,着替える
+1,02,0033,1299,14527,RENPY_GAME\game\chapters\1\script-ch1_5.rpy,288,PASS,PASS,PASS
+1,02,0034,1318,10907,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,6,PASS,PASS,PASS
+1,02,0034,1319,2057,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,9,PASS,PASS,PASS
+1,02,0034,1320,10908,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,12,PASS,PASS,PASS
+1,02,0034,1321,2058,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,15,PASS,PASS,PASS
+1,02,0034,1322,3106,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,18,FIXED,FIXED,いっぺんに／Дорогой
+1,02,0034,1324,10909,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,22,PASS,PASS,PASS
+1,02,0034,1327,3107,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,26,FIXED,FIXED,リード／разговор
+1,02,0034,1329,10910,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,30,PASS,PASS,PASS
+1,02,0034,1331,10911,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,34,FIXED,FIXED,って
+1,02,0034,1332,3108,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,37,PASS,PASS,PASS
+1,02,0034,1333,10912,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,40,PASS,PASS,PASS
+1,02,0034,1338,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,43,PASS,PASS,PASS
+1,02,0034,1339,4040,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,46,PASS,PASS,PASS
+1,02,0034,1344,5634,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,50,FIXED,FIXED,朝から
+1,02,0034,1349,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,54,FIXED,FIXED,留学生 не обязательно обмен
+1,02,0034,1354,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,57,FIXED,FIXED,dictionary 微熱のキュルケ
+1,02,0034,1355,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,58,FIXED,FIXED,家柄だか／出身地
+1,02,0034,1358,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,60,FIXED,PASS,風の系統
+1,02,0034,1359,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,61,FIXED,FIXED,無表情 не беспристрастна
+1,02,0034,1363,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,64,FIXED,FIXED,好奇心旺盛
+1,02,0034,1364,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,65,PASS,PASS,PASS
+1,02,0035,1382,10913,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,72,PASS,PASS,PASS
+1,02,0035,1383,3109,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,75,PASS,FIXED,別に
+1,02,0035,1386,3110,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,81,PASS,PASS,PASS
+1,02,0035,1387,10914,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,84,PASS,PASS,PASS
+1,02,0035,1390,5635,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,88,FIXED,FIXED,ねえ
+1,02,0035,1394,4041,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,92,PASS,FIXED,пунктуация
+1,02,0035,1396,3111,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,96,FIXED,FIXED,まあまあ
+1,02,0035,1397,5636,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,99,PASS,PASS,PASS
+1,02,0036,1412,10915,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,106,PASS,PASS,PASS
+1,02,0036,1413,15545,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,109,FIXED,FIXED,聞いて по 383/395
+1,02,0036,1416,10916,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,115,PASS,PASS,PASS
+1,02,0036,1417,15546,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,118,FIXED,FIXED,興味
+1,02,0036,1418,10917,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,121,PASS,PASS,PASS
+1,02,0037,1434,10918,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,126,PASS,PASS,PASS
+1,02,0037,1435,14528,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,129,PASS,PASS,PASS
+1,02,0037,1438,10919,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,135,FIXED,FIXED,俺達を呼びに来た／обратный субъект
+1,02,0037,1439,14529,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,138,FIXED,FIXED,お知らせしました
+1,02,0037,1442,5637,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,142,FIXED,FIXED,答えはひとつ
+1,02,0037,1445,4042,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,146,PASS,PASS,PASS
+1,02,0037,1448,3112,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,150,FIXED,FIXED,まあまあ
+1,02,0037,1449,5638,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,153,PASS,PASS,PASS
+1,02,0037,1452,15547,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,157,FIXED,FIXED,興味
+1,02,0037,1455,10920,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,161,PASS,PASS,PASS
+1,02,0038,1471,10921,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,166,PASS,PASS,PASS
+1,02,0038,1472,5639,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,169,FIXED,FIXED,一緒
+1,02,0038,1473,10922,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,172,FIXED,FIXED,やり場のない思い
+1,02,0038,1474,5640,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,175,FIXED,FIXED,原因
+1,02,0038,1477,10923,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,181,PASS,PASS,PASS
+1,02,0038,1479,5641,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,185,FIXED,PASS,賑やか
+1,02,0038,1482,14530,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,189,FIXED,FIXED,お知らせしました RECONCILE JA
+1,02,0038,1484,5642,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,193,FIXED,FIXED,答えはひとつ
+1,02,0038,1487,4043,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,197,PASS,PASS,PASS
+1,02,0038,1492,3113,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,201,FIXED,FIXED,話によっては
+1,02,0038,1493,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,203,PASS,PASS,PASS
+1,02,0039,1504,5643,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,207,FIXED,FIXED,思えないし
+1,02,0039,1505,5644,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,210,FIXED,FIXED,誰なのか
+1,02,0039,1508,2059,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,214,PASS,PASS,PASS
+1,02,0039,1511,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,216,FIXED,FIXED,戸惑ってる
+1,02,0039,1512,10924,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,220,FIXED,FIXED,連れて来た／верхом
+1,02,0039,1513,5645,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,223,FIXED,FIXED,容態を診た
+1,02,0039,1516,2060,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,227,PASS,PASS,PASS
+1,02,0039,1519,14531,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,231,PASS,PASS,PASS
+1,02,0039,1522,4044,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,235,FIXED,FIXED,休ませる велела остальным
+1,02,0039,1525,5646,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,239,PASS,FIXED,名前は
 1,02,0039,1527,2061,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,243,FIXED,PASS,高凪 PROVISIONAL
 1,02,0039,1530,10925,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,247,FIXED,PASS,高凪 PROVISIONAL
-1,02,0039,1531,2062,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
+1,02,0039,1531,2062,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,250,FIXED,FIXED,知っている／EN 426
 1,02,0039,1532,10926,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,253,FIXED,PASS,高凪 PROVISIONAL
-1,02,0039,1534,2063,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1537,5647,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1539,2064,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1541,5648,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1543,2065,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1544,2066,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1545,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1546,2067,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1547,5649,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1548,2068,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1550,5650,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1553,3114,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1554,2069,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1557,5651,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1558,2070,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1561,14532,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1597,2071,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1598,10927,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0039,1602,14533,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1613,5653,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1614,2072,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1615,2073,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1632,5654,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1635,3115,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1638,5655,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1640,5656,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1641,5657,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1643,2074,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1645,2075,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1647,5658,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1648,2076,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1650,5659,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1651,2077,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1653,2078,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1656,10928,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1659,5660,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1662,3116,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1697,10929,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1698,3117,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1699,5661,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1700,14534,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1725,10930,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1726,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1727,15548,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1728,10931,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1729,5662,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0040,1730,10932,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0041,1741,10933,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0041,1743,2079,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0041,1766,14535,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0041,1789,3118,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0041,1812,10934,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0041,1827,5663,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1835,10935,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1836,5664,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1838,10936,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1839,2080,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1841,14536,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1843,3119,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1859,5665,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0042,1860,10937,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0043,1868,5666,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0043,1869,10938,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0043,1870,5667,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0043,1899,10939,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0043,1905,15549,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,,OPEN,OPEN,
-1,02,0044,1923,4371,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1933,4372,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1937,10940,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1938,5668,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1941,14537,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1944,,,,OPEN,OPEN,
-1,02,0044,1947,,,,OPEN,OPEN,
-1,02,0044,1950,4045,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1954,4373,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1955,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1956,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1957,4374,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1961,5669,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1962,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1963,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1964,5670,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1966,10941,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1968,5671,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1970,10942,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1971,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1975,4375,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1978,4046,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1982,3120,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1983,15550,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1987,14538,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1990,4376,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1991,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1992,4377,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1993,4378,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1996,5672,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,1999,4379,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,2000,4380,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,2004,5673,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,2005,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,2006,14539,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,2010,4381,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0044,2011,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2027,10943,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2029,14540,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2034,5674,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2036,14541,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2039,10944,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2042,5675,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2043,10945,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2045,5676,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2046,5677,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2049,4382,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2050,4383,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2052,5678,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2053,4384,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0045,2054,5679,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2068,10946,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2072,3121,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2074,3122,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2076,14542,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2079,15551,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2081,3123,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2083,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2084,3124,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2087,10947,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2088,3125,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2093,14543,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2094,5680,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2097,10948,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2098,14544,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2101,3126,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2104,5681,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2106,3127,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2109,10949,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2111,5682,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2114,4385,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2115,4386,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2117,5683,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2118,4387,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2123,3128,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2124,14545,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0046,2128,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2140,10950,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2141,4388,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2143,4389,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2146,14546,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2147,4390,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2149,14547,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2152,5684,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2153,4391,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2155,5685,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2156,4392,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0047,2157,5686,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0048,2168,14548,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0048,2172,10951,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0048,2173,5687,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0048,2174,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,,OPEN,OPEN,
-1,02,0049,2192,1461,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2195,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2197,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2201,5688,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2204,3129,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2206,1462,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2209,5689,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2210,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2211,1463,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2214,4047,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2216,5690,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2217,4048,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2219,5691,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2220,4049,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2222,5692,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2224,4050,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2225,5693,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2228,1464,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2230,4051,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2232,1465,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2235,5694,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2238,10952,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2241,1466,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2243,4052,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2246,5695,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2247,4053,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2250,1467,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2255,3130,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2256,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2260,10953,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2261,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0049,2262,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,0054,2357,5696,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2361,3131,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2362,,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2367,1468,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2369,2081,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2372,4054,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2374,1469,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2375,1470,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2377,4055,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2380,10954,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2382,1471,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2385,5697,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2387,1472,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2390,3132,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2391,3133,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2394,10955,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2396,1473,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2399,5698,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2401,10956,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2403,5699,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0054,2404,10957,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0055,2417,10958,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0055,2418,5700,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0055,2422,10959,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0056,2433,10960,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0056,2434,5701,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0056,2435,5702,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0056,2437,10961,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2450,5703,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2452,10962,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2453,5704,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2454,5705,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2455,10963,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2457,5706,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2458,5707,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2460,10964,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2463,14549,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2466,3134,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2468,3135,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2469,5708,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2471,3136,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2473,5709,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2475,3137,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2476,3138,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2478,5710,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2480,3139,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2482,5711,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2485,10965,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2487,5712,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2490,3140,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2493,10966,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2496,2082,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2498,10967,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2500,10968,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2503,1474,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2505,10969,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2506,1475,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2508,10970,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2511,5713,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2513,1476,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2516,10971,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2519,3141,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2521,10972,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2522,,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2525,4056,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2528,5714,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2530,4057,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0057,2533,10973,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0058,2547,10974,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0058,2548,4058,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0058,2551,3142,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0058,2553,10975,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2564,10976,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2566,4059,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2569,1477,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2570,1478,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2571,1479,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2573,4060,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2575,1480,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2577,4061,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2580,,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2583,5715,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2585,10977,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2587,10978,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0059,2589,5716,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2600,10979,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2602,10980,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2606,2083,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2608,10981,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2612,5717,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2615,14550,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2618,3143,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2621,1481,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0060,2623,3144,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0061,2640,15883,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0061,2641,14141,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0061,2642,15884,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0061,2643,14142,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0061,2644,14143,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0061,2645,15885,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0061,2646,14144,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,,OPEN,OPEN,
-1,02,0062,2663,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,0062,2664,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,0062,2666,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,0063,2691,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,0064,2719,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,0065,2747,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,0066,2775,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,0067,2803,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2829,8200,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2832,4641,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2835,8201,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2836,4642,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2838,8202,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2839,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2840,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2842,4643,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2844,8203,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2845,4644,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2847,8204,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2848,4645,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2849,4646,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1009,2850,8205,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1010,2865,8206,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1010,2867,4647,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1010,2869,8207,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1010,2870,4648,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1010,2871,8208,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1010,2873,4649,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2884,8209,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2885,4650,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2886,8210,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2888,8211,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2890,4651,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2892,4652,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2893,8212,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1011,2894,4653,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1012,2904,8213,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1012,2906,4654,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1012,2908,8214,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1012,2909,4655,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1012,2911,8215,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1012,2913,4656,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1013,2924,8216,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1013,2925,4657,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1013,2926,8217,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1013,2941,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2960,14171,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2963,8218,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2965,8219,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2966,14172,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2967,8220,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2969,14173,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2970,14174,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2972,8221,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2974,14175,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2976,8222,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2977,14176,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2979,14177,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1014,2980,8223,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,2995,8224,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,2997,14178,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3000,8225,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3002,14179,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3003,8226,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3004,8227,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3006,14180,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3008,8228,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3009,14181,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1015,3011,8229,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1016,3021,8230,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1016,3023,14182,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1016,3026,8231,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1016,3027,14183,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1016,3029,8232,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1016,3031,14184,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1017,3041,8233,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1017,3042,14185,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1017,3044,8234,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1017,3046,14186,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1017,3048,14187,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1017,3049,8235,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1018,3060,14188,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1018,3062,8236,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1018,3064,14189,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3083,8237,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3093,15254,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3095,8238,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3096,15255,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3097,8239,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3098,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3102,,,,OPEN,OPEN,
-1,02,1019,3103,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3105,,,,OPEN,OPEN,
-1,02,1019,3106,8240,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3107,15256,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3108,8241,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3111,15257,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3112,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1019,3113,8242,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3125,8243,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3126,15258,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3127,8244,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3131,15259,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3132,8245,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3133,8246,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3134,15260,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3139,,,,OPEN,OPEN,
-1,02,1020,3141,,,,OPEN,OPEN,
-1,02,1020,3142,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3144,,,,OPEN,OPEN,
-1,02,1020,3146,,,,OPEN,OPEN,
-1,02,1020,3147,8247,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3148,15261,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3149,8248,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3151,,,,OPEN,OPEN,
-1,02,1020,3152,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1020,3154,,,,OPEN,OPEN,
-1,02,1021,3162,8249,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3163,15262,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3165,8250,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3166,15263,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3167,8251,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3177,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3178,8252,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3180,,,,OPEN,OPEN,
-1,02,1021,3181,,,,OPEN,OPEN,
-1,02,1021,3183,,,,OPEN,OPEN,
-1,02,1021,3184,,,,OPEN,OPEN,
-1,02,1021,3186,,,,OPEN,OPEN,
-1,02,1021,3187,,,,OPEN,OPEN,
-1,02,1021,3188,15264,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3189,8253,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3190,15265,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3191,8254,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3203,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1021,3204,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3212,8255,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3213,15266,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3214,8256,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3215,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3226,8257,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3227,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3229,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3230,8258,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3232,,,,OPEN,OPEN,
-1,02,1022,3233,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3235,,,,OPEN,OPEN,
-1,02,1022,3236,8259,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3238,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3239,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3243,15267,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3245,8260,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3246,8261,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3247,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3252,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3253,8262,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1022,3255,,,,OPEN,OPEN,
-1,02,1023,3274,,,,OPEN,OPEN,
-1,02,1023,3275,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3294,8263,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3297,2730,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3300,8264,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3302,2731,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3304,8265,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3316,2732,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3317,8266,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3318,2733,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3319,8267,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3320,2734,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3321,4281,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3322,2735,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3323,4282,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3324,2736,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3325,8268,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3337,2737,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3338,8269,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3339,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3340,4289,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3341,2738,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3342,4290,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3343,2739,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3345,8270,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3357,2740,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3358,8271,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3359,4296,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3360,2741,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3361,4297,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3362,2742,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3364,8272,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3376,8273,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3377,2743,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1024,3378,8274,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3392,8275,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3394,2744,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3396,8276,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3398,2745,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3400,2746,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3402,8277,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3404,2747,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1025,3405,8278,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3415,8279,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3417,2748,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3420,8280,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3422,2749,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3424,8281,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3425,2750,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3426,8282,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1026,3427,2751,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1027,3437,8283,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1027,3439,2752,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1027,3441,8284,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1027,3443,2753,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1027,3445,8285,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1027,3447,2754,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1028,3458,2755,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1028,3460,8286,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3479,8287,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3480,8288,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3483,4658,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3485,8289,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3486,4659,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3487,8290,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3503,8291,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3504,8292,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3506,8293,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3516,1591,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3519,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3521,1592,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3523,8294,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3524,8295,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3526,1593,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3527,8296,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3528,1594,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1029,3529,8297,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1030,3543,8298,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1030,3544,1595,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1030,3546,1596,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1030,3548,8299,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1031,3558,8300,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1031,3560,1597,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1031,3562,8301,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1031,3563,1598,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1032,3573,8302,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1032,3575,1599,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1032,3577,1600,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1032,3579,8303,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1032,3581,1601,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3601,1602,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3602,8304,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3603,1603,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3604,8305,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3605,1604,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3618,8306,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3619,8307,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1033,3621,1605,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,,OPEN,OPEN,
-1,02,1224,3642,14372,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3643,9322,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3644,14373,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3658,14374,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3659,9323,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3661,9324,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3663,14375,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3665,9325,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3667,14376,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3668,14377,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3670,9326,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3671,14378,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3672,9327,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3674,14379,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3676,14380,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3677,9328,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3678,14381,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1224,3679,9329,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1225,3693,9330,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1225,3694,14382,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1225,3698,9331,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1225,3699,9332,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1225,3700,14383,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1226,3710,9333,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1226,3712,14384,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1226,3716,9334,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1226,3718,14385,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1227,3729,9335,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1227,3730,14386,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3740,14387,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3742,14388,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3744,9336,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3745,14389,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3746,9337,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3747,14390,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3749,9338,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3751,9339,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3753,14391,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
-1,02,1228,3754,9340,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
+1,02,0039,1534,2063,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,257,FIXED,FIXED,うれしい
+1,02,0039,1537,5647,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,261,FIXED,FIXED,サイトが知っている
+1,02,0039,1539,2064,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,264,FIXED,FIXED,平賀くん
+1,02,0039,1541,5648,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,267,PASS,PASS,PASS
+1,02,0039,1543,2065,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,271,FIXED,FIXED,丸い鏡
+1,02,0039,1544,2066,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,274,FIXED,FIXED,みたいで
+1,02,0039,1545,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,276,FIXED,FIXED,俺の時
+1,02,0039,1546,2067,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,279,FIXED,FIXED,けど подхват But
+1,02,0039,1547,5649,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,282,PASS,PASS,PASS
+1,02,0039,1548,2068,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,285,FIXED,FIXED,閉じこめられた
+1,02,0039,1550,5650,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,289,FIXED,FIXED,剣呑
+1,02,0039,1553,3114,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,293,FIXED,FIXED,確信はない／повтор я
+1,02,0039,1554,2069,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,296,FIXED,FIXED,隙を見て
+1,02,0039,1557,5651,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,300,FIXED,FIXED,ところかしら／не условное
+1,02,0039,1558,2070,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,303,PASS,PASS,PASS
+1,02,0039,1561,14532,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,307,FIXED,FIXED,運が良かった
+1,02,0039,1597,2071,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,316,FIXED,FIXED,うっ слёзы
+1,02,0039,1598,10927,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,319,PASS,PASS,PASS
+1,02,0039,1602,14533,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,323,PASS,PASS,PASS
+1,02,0040,1613,5653,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,329,FIXED,FIXED,抱きつく
+1,02,0040,1614,2072,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,332,PASS,PASS,PASS
+1,02,0040,1615,2073,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,335,PASS,PASS,PASS
+1,02,0040,1632,5654,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,339,PASS,PASS,PASS
+1,02,0040,1635,3115,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,343,FIXED,FIXED,普通
+1,02,0040,1638,5655,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,347,FIXED,PASS,外野
+1,02,0040,1640,5656,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,351,FIXED,FIXED,召喚／契約
+1,02,0040,1641,5657,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,354,FIXED,FIXED,印
+1,02,0040,1643,2074,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,358,PASS,PASS,PASS
+1,02,0040,1645,2075,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,362,FIXED,FIXED,権利 / склонение
+1,02,0040,1647,5658,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,366,PASS,PASS,PASS
+1,02,0040,1648,2076,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,369,FIXED,FIXED,初めて／ただ１人
+1,02,0040,1650,5659,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,373,FIXED,FIXED,表現方法
+1,02,0040,1651,2077,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,376,FIXED,FIXED,вежливое вы
+1,02,0040,1653,2078,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,380,PASS,PASS,PASS
+1,02,0040,1656,10928,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,384,PASS,PASS,PASS
+1,02,0040,1659,5660,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,388,PASS,PASS,PASS
+1,02,0040,1662,3116,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,392,FIXED,FIXED,ダーリン／ведь это в этом
+1,02,0040,1697,10929,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,400,PASS,PASS,PASS
+1,02,0040,1698,3117,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,403,PASS,PASS,PASS
+1,02,0040,1699,5661,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,406,PASS,PASS,PASS
+1,02,0040,1700,14534,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,409,FIXED,FIXED,負けません
+1,02,0040,1725,10930,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,418,PASS,PASS,PASS
+1,02,0040,1726,,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,420,FIXED,FIXED,これは подхват 470
+1,02,0040,1727,15548,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,423,PASS,FIXED,地獄絵図
+1,02,0040,1728,10931,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,426,FIXED,FIXED,いつのまに
+1,02,0040,1729,5662,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,429,PASS,PASS,PASS
+1,02,0040,1730,10932,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,432,FIXED,FIXED,離れろって
+1,02,0041,1741,10933,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,437,PASS,PASS,PASS
+1,02,0041,1743,2079,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,441,FIXED,FIXED,せっかく / склонение
+1,02,0041,1766,14535,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,447,FIXED,FIXED,負け／единственное число
+1,02,0041,1789,3118,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,453,FIXED,FIXED,ほら
+1,02,0041,1812,10934,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,459,FIXED,FIXED,マシュマロ
+1,02,0041,1827,5663,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,463,FIXED,FIXED,開き直る
+1,02,0042,1835,10935,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,467,PASS,PASS,PASS
+1,02,0042,1836,5664,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,470,PASS,FIXED,なんですって
+1,02,0042,1838,10936,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,474,PASS,PASS,PASS
+1,02,0042,1839,2080,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,477,FIXED,FIXED,лишняя тильда
+1,02,0042,1841,14536,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,481,PASS,PASS,PASS
+1,02,0042,1843,3119,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,485,FIXED,FIXED,隙間
+1,02,0042,1859,5665,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,490,FIXED,FIXED,離れない
+1,02,0042,1860,10937,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,493,FIXED,FIXED,離してくれない
+1,02,0043,1868,5666,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,496,FIXED,FIXED,力ずく
+1,02,0043,1869,10938,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,499,PASS,PASS,PASS
+1,02,0043,1870,5667,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,502,FIXED,FIXED,問答無用
+1,02,0043,1899,10939,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,510,FIXED,FIXED,крик
+1,02,0043,1905,15549,RENPY_GAME\game\chapters\1\script-ch1_6.rpy,516,PASS,PASS,PASS
+1,02,0044,1923,4371,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,5,PASS,PASS,PASS
+1,02,0044,1933,4372,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,9,FIXED,FIXED,全壊
+1,02,0044,1937,10940,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,13,PASS,PASS,PASS
+1,02,0044,1938,5668,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,16,PASS,PASS,PASS
+1,02,0044,1941,14537,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,20,PASS,PASS,PASS
+1,02,0044,1944,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,23,PASS,PASS,PASS
+1,02,0044,1947,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,26,PASS,PASS,PASS
+1,02,0044,1950,4045,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,30,PASS,PASS,PASS
+1,02,0044,1954,4373,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,34,PASS,PASS,PASS
+1,02,0044,1955,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,36,FIXED,FIXED,って言われても
+1,02,0044,1956,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,37,FIXED,FIXED,話すに話せない
+1,02,0044,1957,4374,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,40,FIXED,FIXED,そうじゃの／вызов Луизы
+1,02,0044,1961,5669,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,44,PASS,PASS,PASS
+1,02,0044,1962,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,46,FIXED,FIXED,さすが / 学院長 — ректор
+1,02,0044,1963,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,47,FIXED,FIXED,внутренний монолог
+1,02,0044,1964,5670,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,50,FIXED,FIXED,魔法の実験
+1,02,0044,1966,10941,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,54,PASS,PASS,PASS
+1,02,0044,1968,5671,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,58,FIXED,FIXED,間違い
+1,02,0044,1970,10942,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,62,PASS,PASS,PASS
+1,02,0044,1971,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,64,FIXED,FIXED,ヤキモチ
+1,02,0044,1975,4375,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,68,PASS,PASS,PASS
+1,02,0044,1978,4046,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,72,PASS,PASS,PASS
+1,02,0044,1982,3120,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,76,FIXED,FIXED,見学
+1,02,0044,1983,15550,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,79,FIXED,FIXED,右に同じ／грамматика
+1,02,0044,1987,14538,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,83,PASS,PASS,PASS
+1,02,0044,1990,4376,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,87,FIXED,FIXED,提供者
+1,02,0044,1991,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,89,FIXED,FIXED,とぼけてる / 学院長 — ректор
+1,02,0044,1992,4377,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,92,FIXED,FIXED,実験
+1,02,0044,1993,4378,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,95,FIXED,FIXED,校舎／комната Сиесты
+1,02,0044,1996,5672,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,99,PASS,PASS,PASS
+1,02,0044,1999,4379,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,103,FIXED,FIXED,本分
+1,02,0044,2000,4380,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,106,FIXED,FIXED,修理費
+1,02,0044,2004,5673,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,110,PASS,PASS,PASS
+1,02,0044,2005,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,112,PASS,PASS,PASS
+1,02,0044,2006,14539,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,115,FIXED,FIXED,どうしたら／жильё / 学院長 — ректор
+1,02,0044,2010,4381,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,119,PASS,PASS,PASS
+1,02,0044,2011,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,121,PASS,PASS,PASS
+1,02,0045,2027,10943,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,127,FIXED,FIXED,来る
+1,02,0045,2029,14540,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,131,PASS,PASS,PASS
+1,02,0045,2034,5674,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,138,FIXED,FIXED,何を言いだす
+1,02,0045,2036,14541,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,143,FIXED,FIXED,いいんですか
+1,02,0045,2039,10944,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,147,FIXED,FIXED,ご主人様／обращение к Сиесте
+1,02,0045,2042,5675,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,151,FIXED,FIXED,それとこれ
+1,02,0045,2043,10945,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,154,PASS,PASS,PASS
+1,02,0045,2045,5676,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,158,FIXED,FIXED,冷静／使い魔
+1,02,0045,2046,5677,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,161,FIXED,FIXED,勝手に
+1,02,0045,2049,4382,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,165,PASS,PASS,PASS
+1,02,0045,2050,4383,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,168,FIXED,FIXED,困っておる
+1,02,0045,2052,5678,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,172,PASS,PASS,PASS
+1,02,0045,2053,4384,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,175,FIXED,FIXED,補習
+1,02,0045,2054,5679,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,178,PASS,PASS,PASS
+1,02,0046,2068,10946,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,183,FIXED,FIXED,どうだ
+1,02,0046,2072,3121,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,188,PASS,PASS,PASS
+1,02,0046,2074,3122,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,192,FIXED,FIXED,刺激／пропуск для
+1,02,0046,2076,14542,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,196,PASS,PASS,PASS
+1,02,0046,2079,15551,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,200,PASS,PASS,PASS
+1,02,0046,2081,3123,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,204,PASS,PASS,PASS
+1,02,0046,2083,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,207,PASS,PASS,PASS
+1,02,0046,2084,3124,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,210,FIXED,FIXED,まずい
+1,02,0046,2087,10947,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,214,PASS,PASS,PASS
+1,02,0046,2088,3125,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,217,PASS,PASS,PASS
+1,02,0046,2093,14543,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,221,PASS,PASS,PASS
+1,02,0046,2094,5680,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,224,FIXED,FIXED,何を言いだす
+1,02,0046,2097,10948,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,228,FIXED,FIXED,俺もいる
+1,02,0046,2098,14544,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,231,FIXED,FIXED,望むところ
+1,02,0046,2101,3126,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,235,FIXED,FIXED,責任
+1,02,0046,2104,5681,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,239,PASS,PASS,PASS
+1,02,0046,2106,3127,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,243,FIXED,FIXED,嫌がりそうなこと
+1,02,0046,2109,10949,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,247,PASS,PASS,PASS
+1,02,0046,2111,5682,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,251,PASS,PASS,PASS
+1,02,0046,2114,4385,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,255,PASS,PASS,PASS
+1,02,0046,2115,4386,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,258,FIXED,FIXED,困っておる
+1,02,0046,2117,5683,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,262,PASS,PASS,PASS
+1,02,0046,2118,4387,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,265,FIXED,FIXED,補習
+1,02,0046,2123,3128,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,269,FIXED,FIXED,頑張りなさい
+1,02,0046,2124,14545,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,272,PASS,PASS,PASS
+1,02,0046,2128,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,275,FIXED,FIXED,何を подхват 頑張ります
+1,02,0047,2140,10950,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,280,FIXED,FIXED,なんとか / 学院長 — ректор
+1,02,0047,2141,4388,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,283,PASS,PASS,PASS
+1,02,0047,2143,4389,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,287,FIXED,FIXED,決めてよい
+1,02,0047,2146,14546,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,291,PASS,PASS,PASS
+1,02,0047,2147,4390,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,294,FIXED,FIXED,きみ／единое ты с 540
+1,02,0047,2149,14547,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,298,PASS,PASS,PASS
+1,02,0047,2152,5684,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,302,PASS,PASS,PASS
+1,02,0047,2153,4391,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,305,PASS,PASS,PASS
+1,02,0047,2155,5685,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,309,PASS,PASS,PASS
+1,02,0047,2156,4392,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,312,FIXED,FIXED,補習
+1,02,0047,2157,5686,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,315,PASS,PASS,PASS
+1,02,0048,2168,14548,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,319,FIXED,FIXED,ふつつかもの／サイトさん
+1,02,0048,2172,10951,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,323,FIXED,FIXED,よろしく
+1,02,0048,2173,5687,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,326,PASS,PASS,PASS
+1,02,0048,2174,,RENPY_GAME\game\chapters\1\script-ch1_7.rpy,328,PASS,PASS,PASS
+1,02,0049,2192,1461,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,6,PASS,FIXED,"おや, калька Оя"
+1,02,0049,2195,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,9,FIXED,FIXED,"青銅のギーシュ, словарь и незакрытая кавычка"
+1,02,0049,2197,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,10,PASS,FIXED,"憎めない, голос Сайто"
+1,02,0049,2201,5688,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,14,FIXED,FIXED,"ちょっとね — уклонение, не призыв слушать"
+1,02,0049,2204,3129,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,18,PASS,FIXED,"Комната Сиесты, род"
+1,02,0049,2206,1462,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,22,PASS,PASS,PASS
+1,02,0049,2209,5689,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,26,PASS,PASS,PASS
+1,02,0049,2210,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,28,FIXED,FIXED,"爆発, шутка о Луизе"
+1,02,0049,2211,1463,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,31,FIXED,FIXED,"例の平民 — Харуна, ср. 608 и 620"
+1,02,0049,2214,4047,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,35,PASS,PASS,PASS
+1,02,0049,2216,5690,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,39,FIXED,FIXED,"改めて, канцеляризм"
+1,02,0049,2217,4048,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,42,PASS,PASS,PASS
+1,02,0049,2219,5691,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,46,FIXED,PASS,"目線, конкретное движение"
+1,02,0049,2220,4049,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,49,FIXED,FIXED,"首の体操, отговорка"
+1,02,0049,2222,5692,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,53,FIXED,FIXED,"ばれまくってる, разглашение"
+1,02,0049,2224,4050,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,57,FIXED,FIXED,"つい, подхват в 601"
+1,02,0049,2225,5693,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,60,FIXED,FIXED,"つい, 先が思いやられる"
+1,02,0049,2228,1464,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,64,PASS,PASS,PASS
+1,02,0049,2230,4051,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,68,FIXED,FIXED,"今初めて — только теперь, а не только что рассказала"
+1,02,0049,2232,1465,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,72,FIXED,FIXED,"Гиш, вежливый тон"
+1,02,0049,2235,5694,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,76,PASS,PASS,PASS
+1,02,0049,2238,10952,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,80,PASS,PASS,PASS
+1,02,0049,2241,1466,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,84,FIXED,FIXED,"何をした, потерян вопрос"
+1,02,0049,2243,4052,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,88,FIXED,FIXED,"検査, Монморанси обращается к группе"
+1,02,0049,2246,5695,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,92,FIXED,FIXED,"授業, тавтология"
+1,02,0049,2247,4053,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,95,PASS,PASS,PASS
+1,02,0049,2250,1467,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,99,PASS,PASS,PASS
+1,02,0049,2255,3130,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,103,PASS,PASS,PASS
+1,02,0049,2256,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,104,PASS,PASS,PASS
+1,02,0049,2260,10953,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,108,FIXED,FIXED,"いいけど, без if you say so"
+1,02,0049,2261,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,110,PASS,PASS,PASS
+1,02,0049,2262,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,111,FIXED,FIXED,"ルイズには悪いけど, калька Sorry to"
+1,02,0054,2357,5696,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,5,FIXED,PASS,"集まった, разговорная речь"
+1,02,0054,2361,3131,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,9,FIXED,FIXED,"集まった, ответ"
+1,02,0054,2362,,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,11,PASS,PASS,PASS
+1,02,0054,2367,1468,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,15,PASS,PASS,PASS
+1,02,0054,2369,2081,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,19,PASS,PASS,PASS
+1,02,0054,2372,4054,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,23,FIXED,FIXED,色目を使う — флирт
+1,02,0054,2374,1469,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,27,FIXED,FIXED,"ふふっ — смех, а не отвращение"
+1,02,0054,2375,1470,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,30,PASS,FIXED,"忘れたり, тон Гиша"
+1,02,0054,2377,4055,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,34,FIXED,FIXED,"忘れないだけ, возражение"
+1,02,0054,2380,10954,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,38,PASS,PASS,PASS
+1,02,0054,2382,1471,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,42,FIXED,FIXED,"力を貸す, идиома"
+1,02,0054,2385,5697,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,46,PASS,PASS,PASS
+1,02,0054,2387,1472,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,50,PASS,FIXED,"言い回し, калька"
+1,02,0054,2390,3132,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,54,FIXED,FIXED,"騒ぎ, прерывание перепалки"
+1,02,0054,2391,3133,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,57,FIXED,FIXED,"問題になりそう, добавлен превосходный уровень"
+1,02,0054,2394,10955,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,61,FIXED,FIXED,"居場所, подхват"
+1,02,0054,2396,1473,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,65,FIXED,FIXED,"隠し通す, тавтология"
+1,02,0054,2399,5698,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,70,FIXED,FIXED,"出てってもらう, инициатива Луизы"
+1,02,0054,2401,10956,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,74,PASS,PASS,PASS
+1,02,0054,2403,5699,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,78,PASS,PASS,PASS
+1,02,0054,2404,10957,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,81,PASS,PASS,PASS
+1,02,0055,2417,10958,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,87,PASS,PASS,PASS
+1,02,0055,2418,5700,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,90,PASS,FIXED,"なにがひどい, ответ"
+1,02,0055,2422,10959,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,97,FIXED,FIXED,"放り出す, разговорный акцент"
+1,02,0056,2433,10960,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,102,PASS,PASS,PASS
+1,02,0056,2434,5701,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,105,PASS,PASS,PASS
+1,02,0056,2435,5702,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,108,FIXED,FIXED,"わたし達だけで, потеря ограничения"
+1,02,0056,2437,10961,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,111,FIXED,PASS,可哀相 — жалость
+1,02,0057,2450,5703,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,118,FIXED,FIXED,"道ばた, перевозили верхом"
+1,02,0057,2452,10962,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,122,PASS,PASS,PASS
+1,02,0057,2453,5704,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,125,FIXED,FIXED,"みたい, модальность"
+1,02,0057,2454,5705,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,128,FIXED,FIXED,"間違った, разговорный регистр"
+1,02,0057,2455,10963,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,131,PASS,PASS,PASS
+1,02,0057,2457,5706,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,135,PASS,PASS,PASS
+1,02,0057,2458,5707,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,138,PASS,FIXED,"無理, лишняя метафора ноши"
+1,02,0057,2460,10964,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,142,PASS,PASS,PASS
+1,02,0057,2463,14549,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,146,FIXED,PASS,"Vallière, словарь"
+1,02,0057,2466,3134,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,150,PASS,PASS,PASS
+1,02,0057,2468,3135,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,154,PASS,PASS,PASS
+1,02,0057,2469,5708,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,157,PASS,PASS,PASS
+1,02,0057,2471,3136,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,161,FIXED,FIXED,"ご執心, увлечение"
+1,02,0057,2473,5709,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,165,FIXED,FIXED,そんなんじゃない — отрицает мотив
+1,02,0057,2475,3137,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,169,FIXED,FIXED,"ずっと, речь о временном укрытии"
+1,02,0057,2476,3138,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,172,FIXED,FIXED,"必死, Кирхе дразнит Луизу"
+1,02,0057,2478,5710,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,176,FIXED,FIXED,"嫉妬, Сайто объект чувств, не соперник"
+1,02,0057,2480,3139,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,180,FIXED,FIXED,"かくまってあげれば, предложение"
+1,02,0057,2482,5711,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,184,PASS,PASS,PASS
+1,02,0057,2485,10965,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,188,PASS,PASS,PASS
+1,02,0057,2487,5712,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,192,FIXED,PASS,"ばいいんでしょ, уступка"
+1,02,0057,2490,3140,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,196,PASS,PASS,PASS
+1,02,0057,2493,10966,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,200,PASS,PASS,PASS
+1,02,0057,2496,2082,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,204,PASS,PASS,PASS
+1,02,0057,2498,10967,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,208,PASS,PASS,PASS
+1,02,0057,2500,10968,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,212,PASS,FIXED,"１人きり, личный опыт Сайто"
+1,02,0057,2503,1474,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,216,PASS,PASS,PASS
+1,02,0057,2505,10969,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,220,PASS,PASS,PASS
+1,02,0057,2506,1475,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,223,FIXED,FIXED,"ルイズと同じ, в EN Луиза ошибочно фамильяр"
+1,02,0057,2508,10970,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,227,FIXED,PASS,"可能性, калька"
+1,02,0057,2511,5713,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,231,FIXED,FIXED,"魔法使いかその部下, вопрос о нападавших"
+1,02,0057,2513,1476,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,235,PASS,PASS,PASS
+1,02,0057,2516,10971,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,239,FIXED,FIXED,"おまえ, Гиш на ты"
+1,02,0057,2519,3141,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,243,PASS,FIXED,"特殊能力, речь Кирхе"
+1,02,0057,2521,10972,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,247,PASS,PASS,PASS
+1,02,0057,2522,,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,249,FIXED,FIXED,"能力, тавтология"
+1,02,0057,2525,4056,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,253,PASS,PASS,PASS
+1,02,0057,2528,5714,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,257,PASS,PASS,PASS
+1,02,0057,2530,4057,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,261,FIXED,PASS,"確か, естественность"
+1,02,0057,2533,10973,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,265,PASS,PASS,PASS
+1,02,0058,2547,10974,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,271,PASS,PASS,PASS
+1,02,0058,2548,4058,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,274,PASS,FIXED,"契約された, канцеляризм"
+1,02,0058,2551,3142,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,278,PASS,PASS,PASS
+1,02,0058,2553,10975,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,281,PASS,PASS,PASS
+1,02,0059,2564,10976,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,286,PASS,FIXED,"モンモン, устоявшееся прозвище"
+1,02,0059,2566,4059,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,290,FIXED,FIXED,"紋章, единообразие с 681"
+1,02,0059,2569,1477,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,294,PASS,PASS,PASS
+1,02,0059,2570,1478,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,297,FIXED,FIXED,"隅から隅まで, идиома"
+1,02,0059,2571,1479,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,300,FIXED,FIXED,"余すところなく, усиление"
+1,02,0059,2573,4060,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,304,PASS,PASS,PASS
+1,02,0059,2575,1480,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,308,FIXED,FIXED,"シチュエーション, голос Гиша"
+1,02,0059,2577,4061,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,312,FIXED,PASS,условное прошедшее
+1,02,0059,2580,,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,315,PASS,FIXED,"鼻血, идиома"
+1,02,0059,2583,5715,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,319,PASS,PASS,PASS
+1,02,0059,2585,10977,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,323,PASS,PASS,PASS
+1,02,0059,2587,10978,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,327,PASS,FIXED,"俺みたいに, повтор как"
+1,02,0059,2589,5716,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,331,PASS,PASS,PASS
+1,02,0060,2600,10979,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,334,FIXED,FIXED,"お互い, пропало обоим"
+1,02,0060,2602,10980,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,338,FIXED,PASS,"元気だして, ободрение"
+1,02,0060,2606,2083,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,342,PASS,FIXED,"いてくれる, устранена номинализация"
+1,02,0060,2608,10981,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,346,PASS,PASS,PASS
+1,02,0060,2612,5717,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,350,PASS,PASS,PASS
+1,02,0060,2615,14550,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,354,PASS,PASS,PASS
+1,02,0060,2618,3143,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,358,FIXED,FIXED,"面白い, намёк Кирхе"
+1,02,0060,2621,1481,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,362,FIXED,PASS,え
+1,02,0060,2623,3144,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,366,FIXED,PASS,"こっちの話, идиома"
+1,02,0061,2640,15883,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,370,PASS,PASS,PASS
+1,02,0061,2641,14141,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,373,FIXED,FIXED,"接触, повтор"
+1,02,0061,2642,15884,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,376,PASS,PASS,PASS
+1,02,0061,2643,14142,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,379,FIXED,FIXED,"貴族 и インテリジェンスソード, словарь"
+1,02,0061,2644,14143,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,382,FIXED,FIXED,"トリステイン魔法学院, канон"
+1,02,0061,2645,15885,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,385,FIXED,PASS,"そのまま, приказ"
+1,02,0061,2646,14144,RENPY_GAME\game\chapters\1\script-ch1_9.rpy,388,PASS,PASS,PASS
+1,02,0062,2663,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,6,PASS,PASS,PASS
+1,02,0062,2664,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,7,FIXED,FIXED,"朝の支度, нет тоже"
+1,02,0062,2666,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,8,PASS,PASS,PASS
+1,02,0063,2691,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,52,FIXED,FIXED,"放っとく, реакция Луизы"
+1,02,0064,2719,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,203,FIXED,FIXED,"仕事が休み, выходной"
+1,02,0065,2747,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,358,FIXED,FIXED,"たまには, не затворничество"
+1,02,0066,2775,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,595,PASS,FIXED,"キュルケ, словарь"
+1,02,0067,2803,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,821,PASS,PASS,PASS
+1,02,1009,2829,8200,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,55,PASS,PASS,PASS
+1,02,1009,2832,4641,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,59,PASS,PASS,PASS
+1,02,1009,2835,8201,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,65,PASS,PASS,PASS
+1,02,1009,2836,4642,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,68,PASS,PASS,PASS
+1,02,1009,2838,8202,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,72,PASS,PASS,PASS
+1,02,1009,2839,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,75,FIXED,FIXED,"私服, не домашняя одежда"
+1,02,1009,2840,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,76,PASS,FIXED,"雰囲気, тяжеловесность"
+1,02,1009,2842,4643,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,80,PASS,PASS,PASS
+1,02,1009,2844,8203,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,84,PASS,PASS,PASS
+1,02,1009,2845,4644,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,87,FIXED,FIXED,"なに, реплика-подхват"
+1,02,1009,2847,8204,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,91,PASS,PASS,PASS
+1,02,1009,2848,4645,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,94,PASS,PASS,PASS
+1,02,1009,2849,4646,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,97,FIXED,FIXED,"使い魔, ご主人様, 意見"
+1,02,1009,2850,8205,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,100,PASS,FIXED,"意見, связь с 738"
+1,02,1010,2865,8206,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,105,PASS,PASS,PASS
+1,02,1010,2867,4647,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,109,FIXED,PASS,"急に, калька"
+1,02,1010,2869,8207,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,114,FIXED,FIXED,"急に, связность"
+1,02,1010,2870,4648,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,117,FIXED,FIXED,"そうなの, запинка"
+1,02,1010,2871,8208,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,120,FIXED,FIXED,"お礼, разговорный ответ"
+1,02,1010,2873,4649,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,124,PASS,PASS,PASS
+1,02,1011,2884,8209,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,130,FIXED,FIXED,"ルイズ, обращение в лицо"
+1,02,1011,2885,4650,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,133,PASS,PASS,PASS
+1,02,1011,2886,8210,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,136,PASS,PASS,PASS
+1,02,1011,2888,8211,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,140,PASS,FIXED,"同じルイズ, калька"
+1,02,1011,2890,4651,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,144,PASS,PASS,PASS
+1,02,1011,2892,4652,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,148,PASS,PASS,PASS
+1,02,1011,2893,8212,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,151,FIXED,FIXED,"いつもの格好, разговорный регистр"
+1,02,1011,2894,4653,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,154,PASS,PASS,PASS
+1,02,1012,2904,8213,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,158,PASS,PASS,PASS
+1,02,1012,2906,4654,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,162,PASS,PASS,PASS
+1,02,1012,2908,8214,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,167,PASS,FIXED,"意見とか感想, естественность"
+1,02,1012,2909,4655,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,170,PASS,FIXED,"可愛い, примеры комплиментов"
+1,02,1012,2911,8215,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,174,PASS,PASS,PASS
+1,02,1012,2913,4656,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,178,PASS,FIXED,"鈍感, сердитая Луиза"
+1,02,1013,2924,8216,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,182,FIXED,FIXED,ошибочное ..?
+1,02,1013,2925,4657,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,185,FIXED,FIXED,"出て行きなさい, выгоняет"
+1,02,1013,2926,8217,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,188,PASS,PASS,PASS
+1,02,1013,2941,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,196,PASS,FIXED,"かな, вопрос"
+1,02,1014,2960,14171,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,205,FIXED,FIXED,"こんなところまで, естественность"
+1,02,1014,2963,8218,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,211,PASS,PASS,PASS
+1,02,1014,2965,8219,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,215,FIXED,FIXED,"森, порядок слов"
+1,02,1014,2966,14172,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,218,PASS,PASS,PASS
+1,02,1014,2967,8220,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,221,PASS,PASS,PASS
+1,02,1014,2969,14173,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,225,FIXED,FIXED,"仕事の合間, тавтология"
+1,02,1014,2970,14174,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,228,PASS,FIXED,"じゃないですか, вопрос"
+1,02,1014,2972,8221,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,232,PASS,PASS,PASS
+1,02,1014,2974,14175,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,236,FIXED,FIXED,"はぁ, заменить ремарку на междометие"
+1,02,1014,2976,8222,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,240,FIXED,FIXED,"山菜, бытовая лексика"
+1,02,1014,2977,14176,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,243,FIXED,FIXED,"山菜, убрать канцеляризм"
+1,02,1014,2979,14177,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,247,PASS,FIXED,"貴族, 料理しだい, словарь"
+1,02,1014,2980,8223,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,250,PASS,PASS,PASS
+1,02,1015,2995,8224,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,256,PASS,FIXED,"感心, естественная похвала"
+1,02,1015,2997,14178,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,260,PASS,PASS,PASS
+1,02,1015,3000,8225,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,266,PASS,PASS,PASS
+1,02,1015,3002,14179,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,270,PASS,PASS,PASS
+1,02,1015,3003,8226,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,273,FIXED,FIXED,しっかり
+1,02,1015,3004,8227,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,276,FIXED,FIXED,адресат Сиеста
+1,02,1015,3006,14180,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,280,FIXED,PASS,смущение
+1,02,1015,3008,8228,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,284,PASS,PASS,PASS
+1,02,1015,3009,14181,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,287,FIXED,FIXED,山菜
+1,02,1015,3011,8229,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,291,PASS,PASS,PASS
+1,02,1016,3021,8230,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,295,PASS,PASS,PASS
+1,02,1016,3023,14182,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,300,FIXED,FIXED,"не выбрасывает, собирает"
+1,02,1016,3026,8231,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,306,PASS,FIXED,節約家
+1,02,1016,3027,14183,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,309,PASS,PASS,PASS
+1,02,1016,3029,8232,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,313,PASS,PASS,PASS
+1,02,1016,3031,14184,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,317,PASS,FIXED,普通
+1,02,1017,3041,8233,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,321,FIXED,PASS,речь
+1,02,1017,3042,14185,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,324,FIXED,FIXED,ちょうどいい
+1,02,1017,3044,8234,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,327,PASS,PASS,PASS
+1,02,1017,3046,14186,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,331,FIXED,FIXED,実家
+1,02,1017,3048,14187,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,335,FIXED,FIXED,山菜料理
+1,02,1017,3049,8235,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,338,PASS,PASS,PASS
+1,02,1018,3060,14188,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,342,PASS,PASS,PASS
+1,02,1018,3062,8236,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,346,PASS,PASS,PASS
+1,02,1018,3064,14189,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,350,FIXED,FIXED,いっぱい
+1,02,1019,3083,8237,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,360,PASS,FIXED,よっ
+1,02,1019,3093,15254,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,364,PASS,PASS,PASS
+1,02,1019,3095,8238,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,369,FIXED,FIXED,せっかく
+1,02,1019,3096,15255,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,372,PASS,PASS,PASS
+1,02,1019,3097,8239,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,375,PASS,PASS,PASS RECONCILE JA
+1,02,1019,3098,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,377,PASS,PASS,PASS
+1,02,1019,3102,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,380,PASS,PASS,PASS
+1,02,1019,3103,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,382,FIXED,FIXED,終了
+1,02,1019,3105,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,385,PASS,PASS,PASS
+1,02,1019,3106,8240,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,388,PASS,FIXED,речь
+1,02,1019,3107,15256,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,391,FIXED,FIXED,魔法
+1,02,1019,3108,8241,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,394,PASS,PASS,PASS
+1,02,1019,3111,15257,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,400,PASS,PASS,PASS
+1,02,1019,3112,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,402,FIXED,FIXED,帰ったら
+1,02,1019,3113,8242,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,405,PASS,PASS,PASS
+1,02,1020,3125,8243,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,410,PASS,FIXED,めくる
+1,02,1020,3126,15258,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,413,PASS,PASS,PASS
+1,02,1020,3127,8244,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,416,PASS,PASS,PASS
+1,02,1020,3131,15259,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,421,FIXED,FIXED,読書速度
+1,02,1020,3132,8245,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,424,PASS,PASS,PASS
+1,02,1020,3133,8246,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,427,PASS,FIXED,ペース
+1,02,1020,3134,15260,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,431,PASS,PASS,PASS
+1,02,1020,3139,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,435,PASS,PASS,PASS
+1,02,1020,3141,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,438,PASS,PASS,PASS
+1,02,1020,3142,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,440,PASS,PASS,PASS
+1,02,1020,3144,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,443,PASS,PASS,PASS
+1,02,1020,3146,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,446,PASS,PASS,PASS
+1,02,1020,3147,8247,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,449,PASS,PASS,PASS
+1,02,1020,3148,15261,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,452,PASS,PASS,PASS
+1,02,1020,3149,8248,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,455,PASS,PASS,PASS
+1,02,1020,3151,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,458,PASS,PASS,PASS
+1,02,1020,3152,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,460,FIXED,FIXED,独白
+1,02,1020,3154,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,463,PASS,PASS,PASS
+1,02,1021,3162,8249,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,467,FIXED,PASS,抱っこ
+1,02,1021,3163,15262,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,470,PASS,PASS,PASS
+1,02,1021,3165,8250,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,475,PASS,PASS,PASS
+1,02,1021,3166,15263,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,478,PASS,PASS,PASS
+1,02,1021,3167,8251,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,481,PASS,FIXED,よいしょ
+1,02,1021,3177,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,484,PASS,PASS,PASS
+1,02,1021,3178,8252,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,487,PASS,PASS,PASS
+1,02,1021,3180,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,490,PASS,PASS,PASS
+1,02,1021,3181,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,492,PASS,PASS,PASS
+1,02,1021,3183,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,495,PASS,PASS,PASS
+1,02,1021,3184,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,497,PASS,PASS,PASS
+1,02,1021,3186,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,500,PASS,PASS,PASS
+1,02,1021,3187,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,502,PASS,PASS,PASS
+1,02,1021,3188,15264,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,505,PASS,PASS,PASS
+1,02,1021,3189,8253,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,508,PASS,PASS,PASS
+1,02,1021,3190,15265,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,511,PASS,PASS,PASS
+1,02,1021,3191,8254,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,514,PASS,PASS,PASS
+1,02,1021,3203,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,519,PASS,PASS,PASS
+1,02,1021,3204,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,520,FIXED,FIXED,ERROR FIXED missing Saito silence 3204
+1,02,1022,3212,8255,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,523,PASS,PASS,PASS
+1,02,1022,3213,15266,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,526,PASS,PASS,PASS
+1,02,1022,3214,8256,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,529,PASS,PASS,PASS
+1,02,1022,3215,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,531,PASS,PASS,PASS
+1,02,1022,3226,8257,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,535,PASS,PASS,PASS
+1,02,1022,3227,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,537,PASS,PASS,PASS
+1,02,1022,3229,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,540,PASS,PASS,PASS
+1,02,1022,3230,8258,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,543,FIXED,FIXED,お客さん играет массажиста
+1,02,1022,3232,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,546,PASS,PASS,PASS
+1,02,1022,3233,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,548,PASS,PASS,PASS
+1,02,1022,3235,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,551,PASS,PASS,PASS
+1,02,1022,3236,8259,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,554,PASS,PASS,PASS
+1,02,1022,3238,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,557,PASS,PASS,PASS
+1,02,1022,3239,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,559,PASS,PASS,PASS
+1,02,1022,3243,15267,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,563,PASS,PASS,PASS
+1,02,1022,3245,8260,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,568,PASS,PASS,PASS
+1,02,1022,3246,8261,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,571,PASS,PASS,PASS
+1,02,1022,3247,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,573,PASS,PASS,PASS
+1,02,1022,3252,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,577,PASS,PASS,PASS
+1,02,1022,3253,8262,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,580,PASS,PASS,PASS
+1,02,1022,3255,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,583,PASS,PASS,PASS
+1,02,1023,3274,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,588,PASS,PASS,PASS
+1,02,1023,3275,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,589,PASS,PASS,PASS
+1,02,1024,3294,8263,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,597,PASS,PASS,PASS
+1,02,1024,3297,2730,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,601,FIXED,FIXED,ダーリン
+1,02,1024,3300,8264,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,606,PASS,PASS,PASS
+1,02,1024,3302,2731,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,610,FIXED,FIXED,煮え切らない
+1,02,1024,3304,8265,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,614,PASS,PASS,PASS
+1,02,1024,3316,2732,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,620,PASS,PASS,PASS
+1,02,1024,3317,8266,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,623,FIXED,FIXED,どこって
+1,02,1024,3318,2733,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,626,PASS,PASS,PASS
+1,02,1024,3319,8267,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,629,FIXED,FIXED,付き合わされる
+1,02,1024,3320,2734,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,632,FIXED,PASS,poor thing
+1,02,1024,3321,4281,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,635,FIXED,FIXED,茶房
+1,02,1024,3322,2735,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,638,PASS,PASS,PASS
+1,02,1024,3323,4282,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,641,PASS,PASS,PASS
+1,02,1024,3324,2736,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,644,PASS,PASS,PASS
+1,02,1024,3325,8268,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,647,PASS,PASS,PASS
+1,02,1024,3337,2737,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,653,PASS,PASS,PASS
+1,02,1024,3338,8269,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,656,PASS,PASS,PASS
+1,02,1024,3339,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,658,FIXED,FIXED,高そう
+1,02,1024,3340,4289,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,661,FIXED,FIXED,お嬢さん вежливость
+1,02,1024,3341,2738,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,664,FIXED,FIXED,巡り会えた
+1,02,1024,3342,4290,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,667,PASS,PASS,PASS
+1,02,1024,3343,2739,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,670,PASS,PASS,PASS
+1,02,1024,3345,8270,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,674,PASS,PASS,PASS
+1,02,1024,3357,2740,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,680,FIXED,FIXED,昼の間
+1,02,1024,3358,8271,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,683,PASS,PASS,PASS
+1,02,1024,3359,4296,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,686,PASS,PASS,PASS
+1,02,1024,3360,2741,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,689,PASS,PASS,PASS
+1,02,1024,3361,4297,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,692,PASS,PASS,PASS
+1,02,1024,3362,2742,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,695,PASS,PASS,PASS
+1,02,1024,3364,8272,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,699,PASS,PASS,PASS
+1,02,1024,3376,8273,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,705,FIXED,FIXED,もてる
+1,02,1024,3377,2743,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,708,PASS,PASS,PASS
+1,02,1024,3378,8274,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,711,PASS,PASS,PASS
+1,02,1025,3392,8275,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,716,PASS,PASS,PASS
+1,02,1025,3394,2744,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,720,PASS,PASS,PASS
+1,02,1025,3396,8276,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,724,PASS,PASS,PASS
+1,02,1025,3398,2745,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,728,PASS,PASS,PASS
+1,02,1025,3400,2746,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,732,FIXED,FIXED,ひとつ
+1,02,1025,3402,8277,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,736,PASS,FIXED,ひとつ
+1,02,1025,3404,2747,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,740,FIXED,FIXED,惚れさせる
+1,02,1025,3405,8278,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,743,PASS,PASS,PASS
+1,02,1026,3415,8279,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,749,PASS,FIXED,本気
+1,02,1026,3417,2748,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,753,PASS,PASS,PASS
+1,02,1026,3420,8280,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,759,PASS,PASS,PASS
+1,02,1026,3422,2749,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,763,FIXED,FIXED,相手をする
+1,02,1026,3424,8281,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,767,FIXED,FIXED,スルー
+1,02,1026,3425,2750,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,770,PASS,FIXED,はなから
+1,02,1026,3426,8282,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,773,PASS,FIXED,речь
+1,02,1026,3427,2751,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,776,PASS,PASS,PASS
+1,02,1027,3437,8283,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,783,PASS,PASS,PASS
+1,02,1027,3439,2752,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,787,PASS,PASS,PASS
+1,02,1027,3441,8284,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,792,PASS,PASS,PASS
+1,02,1027,3443,2753,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,796,PASS,PASS,PASS
+1,02,1027,3445,8285,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,800,PASS,PASS,PASS
+1,02,1027,3447,2754,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,804,FIXED,FIXED,本気
+1,02,1028,3458,2755,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,809,FIXED,FIXED,洋服屋
+1,02,1028,3460,8286,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,813,PASS,PASS,PASS
+1,02,1029,3479,8287,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,823,PASS,PASS,PASS
+1,02,1029,3480,8288,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,826,FIXED,FIXED,人目
+1,02,1029,3483,4658,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,830,PASS,PASS,PASS
+1,02,1029,3485,8289,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,834,PASS,PASS,PASS
+1,02,1029,3486,4659,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,837,PASS,PASS,PASS
+1,02,1029,3487,8290,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,840,PASS,PASS,PASS
+1,02,1029,3503,8291,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,846,PASS,PASS,PASS
+1,02,1029,3504,8292,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,849,FIXED,PASS,ぼやき
+1,02,1029,3506,8293,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,852,PASS,PASS,PASS
+1,02,1029,3516,1591,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,856,PASS,PASS,PASS
+1,02,1029,3519,,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,859,PASS,PASS,PASS
+1,02,1029,3521,1592,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,863,PASS,PASS,PASS
+1,02,1029,3523,8294,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,868,FIXED,FIXED,なにも知らない
+1,02,1029,3524,8295,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,871,PASS,PASS,PASS
+1,02,1029,3526,1593,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,875,PASS,PASS,PASS
+1,02,1029,3527,8296,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,878,PASS,PASS,PASS
+1,02,1029,3528,1594,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,881,PASS,PASS,PASS
+1,02,1029,3529,8297,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,884,FIXED,FIXED,それは
+1,02,1030,3543,8298,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,889,PASS,PASS,PASS
+1,02,1030,3544,1595,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,892,FIXED,FIXED,外れじゃない
+1,02,1030,3546,1596,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,897,PASS,PASS,PASS
+1,02,1030,3548,8299,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,901,PASS,PASS,PASS
+1,02,1031,3558,8300,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,905,PASS,PASS,PASS
+1,02,1031,3560,1597,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,909,PASS,PASS,PASS
+1,02,1031,3562,8301,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,914,FIXED,FIXED,毎日
+1,02,1031,3563,1598,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,917,PASS,PASS,PASS
+1,02,1032,3573,8302,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,921,PASS,PASS,PASS
+1,02,1032,3575,1599,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,926,PASS,PASS,PASS
+1,02,1032,3577,1600,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,931,PASS,PASS,PASS
+1,02,1032,3579,8303,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,935,PASS,PASS,PASS
+1,02,1032,3581,1601,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,939,PASS,PASS,PASS
+1,02,1033,3601,1602,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,944,PASS,PASS,PASS
+1,02,1033,3602,8304,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,947,PASS,PASS,PASS
+1,02,1033,3603,1603,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,950,FIXED,FIXED,月が２つ
+1,02,1033,3604,8305,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,953,PASS,PASS,PASS
+1,02,1033,3605,1604,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,956,PASS,PASS,PASS
+1,02,1033,3618,8306,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,960,FIXED,FIXED,そろそろ
+1,02,1033,3619,8307,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,963,FIXED,FIXED,心配
+1,02,1033,3621,1605,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,967,PASS,PASS,PASS
+1,02,1224,3642,14372,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,26,PASS,PASS,PASS
+1,02,1224,3643,9322,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,29,PASS,PASS,PASS
+1,02,1224,3644,14373,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,32,PASS,PASS,PASS
+1,02,1224,3658,14374,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,38,FIXED,FIXED,пропущен -сан
+1,02,1224,3659,9323,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,41,FIXED,FIXED,повтор со следующей
+1,02,1224,3661,9324,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,45,PASS,PASS,PASS
+1,02,1224,3663,14375,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,49,FIXED,FIXED,речь Сиесты
+1,02,1224,3665,9325,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,54,FIXED,FIXED,"калька, связность"
+1,02,1224,3667,14376,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,58,PASS,FIXED,связность
+1,02,1224,3668,14377,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,61,FIXED,FIXED,看護
+1,02,1224,3670,9326,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,65,PASS,PASS,PASS
+1,02,1224,3671,14378,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,68,FIXED,FIXED,вежливый тон
+1,02,1224,3672,9327,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,71,PASS,PASS,PASS
+1,02,1224,3674,14379,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,75,PASS,PASS,PASS
+1,02,1224,3676,14380,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,79,FIXED,FIXED,обращение вместо 3 лица
+1,02,1224,3677,9328,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,82,PASS,PASS,PASS
+1,02,1224,3678,14381,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,85,FIXED,FIXED,想像
+1,02,1224,3679,9329,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,88,FIXED,FIXED,それは
+1,02,1225,3693,9330,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,93,FIXED,FIXED,本人
+1,02,1225,3694,14382,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,96,FIXED,FIXED,同じ国
+1,02,1225,3698,9331,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,103,PASS,PASS,PASS
+1,02,1225,3699,9332,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,106,PASS,PASS,PASS
+1,02,1225,3700,14383,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,109,PASS,PASS,PASS
+1,02,1226,3710,9333,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,113,FIXED,FIXED,分からない
+1,02,1226,3712,14384,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,117,PASS,PASS,PASS
+1,02,1226,3716,9334,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,124,FIXED,FIXED,父／祖父
+1,02,1226,3718,14385,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,128,PASS,PASS,PASS
+1,02,1227,3729,9335,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,134,FIXED,FIXED,偶然じゃないかな
+1,02,1227,3730,14386,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,137,PASS,PASS,PASS
+1,02,1228,3740,14387,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,139,FIXED,FIXED,髪／肌／服
+1,02,1228,3742,14388,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,143,FIXED,FIXED,偶然
+1,02,1228,3744,9336,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,147,PASS,PASS,PASS
+1,02,1228,3745,14389,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,150,FIXED,FIXED,вежливость
+1,02,1228,3746,9337,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,153,PASS,PASS,PASS
+1,02,1228,3747,14390,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,156,FIXED,FIXED,元の世界
+1,02,1228,3749,9338,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,161,FIXED,FIXED,いっけね
+1,02,1228,3751,9339,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,165,PASS,FIXED,押しかけて
+1,02,1228,3753,14391,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,169,PASS,PASS,PASS
+1,02,1228,3754,9340,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,172,FIXED,FIXED,речь
 1,02,1229,3777,9341,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
 1,02,1229,3781,4894,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
 1,02,1229,3783,9342,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
@@ -1085,7 +1085,7 @@
 1,02,1238,4007,9377,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,,OPEN,OPEN,
 1,02,1240,4023,9378,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
 1,02,1240,4024,9379,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,1240,4034,9380,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
+1,02,1240,4034,9380,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,137,PASS,FIXED,よっ
 1,02,1240,4035,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
 1,02,1240,4037,,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
 1,02,1240,4038,9381,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
@@ -1237,7 +1237,7 @@
 1,02,1252,4449,9446,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
 1,02,1252,4451,4920,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
 1,02,1252,4452,9447,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
-1,02,1252,4454,4921,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
+1,02,1252,4454,4921,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,680,FIXED,FIXED,問答無用
 1,02,1253,4491,9448,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
 1,02,1253,4493,4922,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,
 1,02,1253,4496,1846,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,,OPEN,OPEN,

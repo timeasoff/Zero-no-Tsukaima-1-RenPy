@@ -10,7 +10,7 @@
 
 ## WARNING (284)
 
-- W5 467 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:344: Accuracy
@@ -151,7 +151,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36445: …{#dupmerge_0017}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42919: …{#dupmerge_0018}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44208: …{#dupmerge_0019}
-- W5 467 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:346: Accuracy
@@ -293,7 +293,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0018}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49087: …{#dupmerge_0019}
 - W2 29 ogg not referenced by any script
-- I1 ch1: 1318 script strings > 1244 source talk
+- I1 ch1: 1319 script strings > 1244 source talk
 
 ## INFO (5)
 
