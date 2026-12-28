@@ -11,47 +11,47 @@ label ch2_3:
     c "Now then, let's get back to our discussion."
 
     voice "ch2.3_c_002"
-    c "The Fire element is thought to be the most aggressive of the four, but it isn't specialized for combat, nor is it especially strong."
+    c "Of the four elements, Fire is often thought of as particularly aggressive. Yet it is neither exclusively suited to combat nor especially powerful."
 
     voice "ch2.3_c_003"
-    c "It's true that among the four, Fire is the easiest to turn to attack — but between skilled wielders, there's no superiority among Fire, Water, Wind, and Earth."
+    c "True, Fire lends itself readily to attack. But in the hands of skilled mages, Fire, Water, Wind and Earth are all equally formidable."
 
     $ show_sprites(("c 1", "k 1"))
     voice "ch2.3_k_001"
-    k "With all due respect, Professor Colbert. It's a fact that the Fire element is clearly superior to the other three."
+    k "With all due respect, Professor Colbert, surely Fire is clearly superior to the other three elements."
 
     voice "ch2.3_c_004"
     c "Hmm, Miss Zerbst. I'm aware you take pride in your own element, but…"
 
     voice "ch2.3_c_005"
-    c "Isn't that opinion a little extreme?"
+    c "…don't you think that's going a little too far?"
 
     voice "ch2.3_k_002"
-    k "My, but it's a fact. There are individual differences, so I won't say it's absolute…"
+    k "But it's true! Of course, much depends on the mage, so I wouldn't claim that it holds in every case…"
 
     voice "ch2.3_k_003"
-    k "The element that can wield the most beautiful and most powerful magic is Fire."
+    k "Still, it's Fire that lets us cast the most beautiful and powerful spells."
 
     $ show_sprites(("c 1", "k 1 happy"))
     voice "ch2.3_k_004"
     k "Of course, that doesn't mean the other elements are ugly or weak. It's simply that Fire is the best."
 
     voice "ch2.3_k_005"
-    k "But some people can't even get as far as having an element. Isn't that right, 'Louise the Zero'?"
+    k "Of course, with some people, it's a little early to be talking about elements. Isn't that right, Louise the Zero?"
 
     # Первый CG сцены — fade_fx (не dissolve): покрывающий переход сам убирает спрайты. В оригинале здесь fade
     $ fade_fx("l_k_fight", stop_music=True, new_music="t29", type="cg")
     voice "ch2.3_l_001"
-    l "…It's been a while since I heard someone say something so stupid. I wonder who the fool could be?"
+    l "…It's been a while since I heard anything quite so stupid. I wonder which little fool said that?"
 
     voice "ch2.3_k_006"
-    k "Oh? Magic, growth, and feminine charm — all of them zero. I wonder who that could be?"
+    k "Oh, don't you mean a certain someone who scores a big fat zero in magic, figure and feminine charm?"
 
     $ dissolve_fx("l_k_fight_2", type="cg")
     voice "ch2.3_l_002"
-    l "Who's 'Zero'!? I gave back that disgraceful nickname long ago…!"
+    l "Who are you calling Zero?! I put that awful nickname behind me ages ago…!"
 
-    th "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!"
+    th "Louise has forgotten the Queen told her not to breathe a word about the Void!"
 
     voice "ch2.3_s_001"
     s "Louise, shh, shh!"
@@ -61,20 +61,20 @@ label ch2_3:
     l "Huh, what? …Ah!"
 
     voice "ch2.3_k_007"
-    k "What's wrong? You're making a strange face. Could you be preparing to run away?"
+    k "What's with that look? Don't tell me you're getting ready to run away."
 
     voice "ch2.3_l_004"
-    l "Fu… fu, fu, fu… This is just perfect. I've been irritated since yesterday."
+    l "Heh… heh heh heh… Perfect. I've been in a foul mood since yesterday."
 
     $ dissolve_fx("l_k_fight_2", type="cg")
     voice "ch2.3_l_005"
-    l "Miss Zerbst. Today I'm going to settle this once and for all."
+    l "Miss Zerbst, today we settle this once and for all."
 
     voice "ch2.3_k_008"
     k "I wonder if you can. You, of all people, 'Zero'?"
 
     voice "ch2.3_l_006"
-    l "You've said it twice now. I won't forgive you anymore…"
+    l "That's twice you've called me that. Now you've really gone too far…"
 
     voice "ch2.3_s_002"
     s "H-hey, wait a second…"
@@ -93,7 +93,7 @@ label ch2_3:
             s "Because you're about to use magic, aren't you?"
 
             voice "ch2.3_l_008"
-            l "Of course I am. It's a noble's duel — a duel."
+            l "Of course I am! We're nobles. This is a duel, a duel!"
 
             voice "ch2.3_s_005"
             s "That's exactly what's wrong. Your magic isn't something you can just use in front of people."
@@ -106,19 +106,19 @@ label ch2_3:
             $ tndl(30)
 
             voice "ch2.3_s_006"
-            s "Then isn't this the place to hold back?"
+            s "Then don't you think you should let it go this time?"
 
             voice "ch2.3_l_010"
             l "Ugh, ugh…"
 
             voice "ch2.3_k_009"
-            k "What's this? After all that big talk, you're running away after all?"
+            k "What's this? All that big talk and now you're running away?"
 
             $ dissolve_fx("l_k_fight_2", type="cg")
             voice "ch2.3_l_011"
             l "What did you say!? I'm not running away!"
 
-            th "Aah, Kirche had to go and say something unnecessary…!"
+            th "Oh, great! Kirche just had to open her mouth!"
             jump ch2_3_battle
 
         "Stop it, Kirche":
@@ -128,11 +128,11 @@ label ch2_3:
             s "Stop it, Kirche."
 
             voice "ch2.3_k_010"
-            k "Oh? I'm not the one who challenged anyone to a duel, darling."
+            k "Why, I'm not the one who issued the challenge, Darling."
 
             $ dissolve_fx("l_k_fight_3", type="cg")
             voice "ch2.3_k_011"
-            k "The one who challenged is your master."
+            k "It was your master who challenged me."
 
             voice "ch2.3_s_008"
             s "Please, could you stop provoking Louise?"
@@ -141,11 +141,11 @@ label ch2_3:
             s "Besides, she seems to be in a bad mood today."
 
             voice "ch2.3_k_012"
-            k "Mood?"
+            k "A bad mood?"
 
             $ dissolve_fx("l_k_fight", type="cg")
             voice "ch2.3_k_013"
-            k "I don't really care about Louise's mood either way. But I don't mean to cause you trouble, darling."
+            k "I couldn't care less what mood Louise is in. But I wouldn't want to cause you any trouble, Darling."
 
             $ update_sympathy(10, char_key="kirche")
             $ tndl(-30)
@@ -155,13 +155,13 @@ label ch2_3:
 
             $ dissolve_fx("l_k_fight_2", type="cg")
             voice "ch2.3_l_012"
-            l "Don't go whispering unnecessary things into someone else's familiar. And what's this? After all that lofty talk, you're going to run?"
+            l "Stop putting ideas into my familiar's head! And what's this? After all that boasting, you're going to run away?"
 
             $ dissolve_fx("l_k_fight_4", type="cg")
             voice "ch2.3_k_014"
             k "Who said anything about running?"
 
-            th "Aah, they're getting more and more heated…!"
+            th "Oh no, now they're even more fired up!"
             jump ch2_3_battle
 
         "Please stop them, Professor":
@@ -179,10 +179,10 @@ label ch2_3:
 
             $ show_sprites("c 1 angry")
             voice "ch2.3_c_007"
-            c "Private duels within the academy are strictly forbidden. Miss Valiere, Miss Zerbst! Stop this duel at once!"
+            c "Private duels are strictly forbidden on Academy grounds. Miss Vallière, Miss Zerbst! Stop this at once!"
 
             voice "ch2.3_c_008"
-            c "I will not permit a duel in front of my eyes. For one, it disrupts the lesson."
+            c "I won't have anyone dueling right under my nose. For one thing, you're disrupting my class."
 
             # Первый CG сцены — fade_fx (не dissolve): покрывающий переход сам убирает спрайты. В оригинале здесь fade
             $ fade_fx("l_k_fight_4", type="cg")
@@ -196,7 +196,7 @@ label ch2_3:
             k "Fine. Let's settle this between just the two of us."
 
             voice "ch2.3_c_009"
-            c "H-hey, wait! Miss Valiere, Miss Zerbst!"
+            c "H-hey, wait! Miss Vallière, Miss Zerbst!"
 
             voice "ch2.3_s_013"
             s "It's no use…!?"
@@ -207,26 +207,26 @@ label ch2_3_battle:
     $ dissolve_fx("l_k_fight_2", type="cg")
 
     voice "ch2.3_c_010"
-    c "No, no, you two! Private duels are forbidden by the school rules."
+    c "Absolutely not, girls! Academy rules forbid private duels!"
 
     voice "ch2.3_l_014"
-    l "In that case, let's say Professor Colbert knew nothing about it."
+    l "In that case, Professor Colbert, let's just say you knew nothing about it."
 
     voice "ch2.3_k_017"
-    k "That's right. Two students were simply absent from class, so don't worry about it."
+    k "Precisely. Just mark two students absent and think nothing of it."
 
     voice "ch2.3_l_015"
     l "Let's go.{#ch2.3_L214}"
 
     voice "ch2.3_k_018"
-    k "No need to tell me."
+    k "You don't have to tell me twice."
 
     $ fade_fx("classroom", sprites=("c 1 sad", "s 1 angry"))
     voice "ch2.3_s_014"
-    s "Oh, man, can't be helped. Sorry, Professor. I'll go and try to stop them."
+    s "Aw, man. Guess it's up to me. Sorry, Professor. I'll go see if I can stop them."
 
     voice "ch2.3_c_011"
-    c "A-ah. Do your best."
+    c "Y-yes, do what you can."
 
     th "Good grief, is this part of a familiar's job too? …No, definitely not."
 
@@ -238,7 +238,7 @@ label ch2_3_battle:
     l "Sorry, but I don't think I can go easy on you today. Or rather, I don't intend to. Prepare yourself."
 
     voice "ch2.3_k_020"
-    k "Fufufu. Your big mouth is almost refreshing when it goes that far."
+    k "Hee hee! You know, there's something almost refreshing about such shameless boasting."
 
     $ show_sprites(("l 2 angry", "s 1 angry"))
     voice "ch2.3_s_015"
@@ -246,7 +246,7 @@ label ch2_3_battle:
 
     $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch2.3_l_017"
-    l "You be quiet. As if that weren't enough, I've been in a bad mood since this morning."
+    l "You keep quiet. I've been in a bad enough mood all morning as it is."
 
     $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch2.3_k_021"
@@ -268,31 +268,31 @@ label ch2_3_battle:
 
     $ show_sprites("mage")
     voice "ch2.3_mage_001"
-    mage "Hmph, I'd heard this was a magic academy, but the protection is nothing impressive."
+    mage "Hmph. For an Academy of Magic, this place has remarkably weak defenses."
 
     $ show_sprites(("l 3 angry", "k 4 angry"))
     voice "ch2.3_l_019"
-    l "Wha— the mage from back then… Did they follow us all the way here?"
+    l "Wait, that mage from before… Did he follow us all the way here?"
 
     voice "ch2.3_k_022"
-    k "What? They infiltrated the academy?"
+    k "What? He broke into the Academy?!"
 
     $ show_sprites("mage")
     voice "ch2.3_mage_002"
-    mage "Hand over that girl quietly. Otherwise, you'll get hurt."
+    mage "Hand over the girl without a fuss or you'll regret it."
 
     voice "ch2.3_s_017"
-    s "Heh, wasn't it you who ran away with a lesson last time?"
+    s "Heh. Last time, weren't you the one who took a beating and ran off?"
 
     voice "ch2.3_mage_003"
-    mage "Very well. If you won't hand her over, I'll just use force to get an answer."
+    mage "Very well. If you won't hand her over, I'll beat her whereabouts out of you."
 
     $ show_sprites(("l 2 angry", "k 7 angry"))
     voice "ch2.3_l_020"
-    l "Kirche. Wait here for a moment. It seems I have to deal with these guys."
+    l "Kirche, our duel will have to wait. Looks like I've got to deal with these people first."
 
     voice "ch2.3_k_023"
-    k "Oh, then I'll help. I absolutely hate this sort of boorish crowd."
+    k "Oh, then I'll lend you a hand. I can't stand boors like these."
 
     voice "ch2.3_l_021"
     l "Hmph. Suit yourself."
@@ -300,7 +300,7 @@ label ch2_3_battle:
     play sound sfx_0065
     $ show_sprites("s 7")
     voice "ch2.3_d_001"
-    d "Heh heh, now this is turning into something fun, eh? Well, we oughta thank the guy just for stopping the girls' squabble!"
+    d "Heh heh, this is getting interesting! Guess we owe 'em a thank-you, if only for breaking up the girls' little spat!"
 
     $ show_sprites("s 7 angry")
     voice "ch2.3_s_018"
@@ -308,7 +308,7 @@ label ch2_3_battle:
 
     $ show_sprites("mage")
     voice "ch2.3_mage_004"
-    mage "This time it won't go like last time. Minions, attack!"
+    mage "Things will be different this time. Men, attack!"
 
     # ==== BATTLE (PS2 scene 94) ====
     # PS2: battleInit(26) / battleAdd("サイト","ルイズ","キュルケ") /
@@ -331,7 +331,7 @@ label ch2_3_after:
     l "What's the matter, giving up already!?"
 
     voice "ch2.3_k_024"
-    k "Fufun, it was more fun than I expected, but… this is the end."
+    k "Heh! That was more fun than I expected… but it's over now."
 
     $ show_sprites("s 7 happy")
     voice "ch2.3_s_019"
@@ -339,14 +339,14 @@ label ch2_3_after:
 
     $ show_sprites("mage")
     voice "ch2.3_mage_005"
-    mage "Ugh. To mere children…"
+    mage "Gah… Beaten by mere children…"
 
     $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch2.3_l_023"
-    l "Hmph, 'children'? There's a limit to how much you can underestimate a magic academy student."
+    l "Hmph, children? You really shouldn't underestimate students of the Academy of Magic."
 
     voice "ch2.3_k_025"
-    k "That's right. Some students may look like children, but basically we're adults."
+    k "Exactly. Some of us may look like children, but by and large, we're adults."
 
     $ show_sprites(("l 1 angry", "k 4 happy"))
     voice "ch2.3_l_024"
@@ -356,11 +356,11 @@ label ch2_3_after:
     k "Oh? I didn't mean you, Louise."
 
     voice "ch2.3_l_025"
-    l "Ugh… I'll deal with that matter later."
+    l "Grr… We'll talk about that later."
 
     $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch2.3_l_026"
-    l "Now then, where shall we start? At the very least, you'll tell me your identity and why you're after that girl, right now."
+    l "Now, where shall we start? First, tell me who you are and why you're after that girl. And I mean now."
 
     $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch2.3_s_020"
@@ -390,21 +390,21 @@ label ch2_3_after:
     k "What?{#ch2.3_L383}"
 
     $ flash_fx("ak_appear", type="cg", stop_music=True, new_music="t17")
-    unk "……。"
+    unk "…{#dots}"
 
     voice "ch2.3_s_021"
-    s "Looks like that explosion just now was this one's doing."
+    s "Looks like our new guest set off that explosion."
 
     $ fade_fx("yard", sprites=("k 1 angry",))
     voice "ch2.3_k_028"
-    k "I doubt she's one of Louise's kind, so I'd say she's a Fire user."
+    k "I doubt there's another Louise out there. My guess is we're dealing with a Fire mage."
 
     voice "ch2.3_k_029"
-    k "If she came to save her comrade, she's a little late."
+    k "If you came to save your friend, you're a little late."
 
     $ show_sprites("c 1 angry")
     voice "ch2.3_c_012"
-    c "Look out! Get away, Miss Zerbst!"
+    c "Look out, Miss Zerbst! Get back!"
 
     voice "ch2.3_k_030"
     k "Huh?{#ch2.3_L403}"
@@ -428,7 +428,7 @@ label ch2_3_after:
 
     $ show_sprites("c 1 sad")
     voice "ch2.3_c_013"
-    c "This is the power of a bomb… It must be the rumored bomb user."
+    c "Only a bomb could have done that… It must be that bomber everyone's talking about."
 
     $ show_sprites(("c 1 sad", "s 2 angry"))
     voice "ch2.3_s_024"
@@ -461,7 +461,7 @@ label ch2_3_after:
 
             $ show_sprites(("l 1 shy", "s 4"))
             voice "ch2.3_s_027"
-            s "I-I see, then that's good."
+            s "O-oh, good. I'm glad."
 
             voice "ch2.3_l_032"
             l "So you were worried about me."
@@ -484,7 +484,7 @@ label ch2_3_after:
 
             $ show_sprites(("k 4 shy", "s 2 sad"))
             voice "ch2.3_k_032"
-            k "Aahh, darling was worried about me — I'm so moved!"
+            k "Oh, Darling, you were worried about me? I'm touched!"
 
             $ update_sympathy(10, char_key="kirche")
             $ tndl(-30)
@@ -496,7 +496,7 @@ label ch2_3_after:
 
             $ show_sprites(("k 4 shy", "l 3 angry", "s 4 shy"))
             voice "ch2.3_l_034"
-            l "What are you doing, clinging to him in all this confusion!? There are still enemies!"
+            l "Hey! Don't use all this commotion as an excuse to hug him! The enemy's still here!"
 
             $ show_sprites(("k 1", "s 4 shy"))
             voice "ch2.3_k_033"
@@ -533,7 +533,7 @@ label ch2_3_after:
 
             $ show_sprites(("l 1 angry", "s 2 sad"))
             voice "ch2.3_l_037"
-            l "…It seems you'll need a proper scolding later."
+            l "…Looks like I'll need to teach you some manners later."
 
             $ show_sprites(("l 1 angry", "s 4 sad"))
             voice "ch2.3_s_034"

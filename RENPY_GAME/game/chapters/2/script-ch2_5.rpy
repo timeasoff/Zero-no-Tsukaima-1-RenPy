@@ -17,10 +17,10 @@ label ch2_5:
 
     $ show_sprites(("si 4 sad", "s 1 sad"))
     voice "ch2.5_si_025"
-    si "……。"
+    si "…{#dots}"
 
     $ fade_fx("ha_sick_3", type="cg")
-    ha "……。"
+    ha "…{#dots}"
 
     $ fade_fx("louise_room_night", sprites=("si 4 sad", "s 3 sad"))
     voice "ch2.5_s_177"
@@ -28,14 +28,14 @@ label ch2_5:
 
     $ show_sprites(("si 1", "s 3 sad"))
     voice "ch2.5_si_026"
-    si "I'll be going now."
+    si "I'll go."
 
     $ show_sprites(("si 1", "s 1 sad"))
     voice "ch2.5_s_178"
-    s "Go…?"
+    s "Go where…?"
 
     voice "ch2.5_si_027"
-    si "To look for Miss Vallière… I think it would be better if I spoke with her rather than Saito-san."
+    si "To look for Miss Vallière… I think it might be better if I talked to her instead of you, Saito-san."
 
     voice "ch2.5_si_028"
     si "I'll find her and bring her back. You wait here, Saito-san."
@@ -49,7 +49,7 @@ label ch2_5:
     play sound sfx_0056
     $ show_sprites(("s 3 sad",))
     voice "ch2.5_s_180"
-    s "Well then, maybe I should go look for Louise too… Siesta told me to stay, but somehow I feel like this is my fault too…"
+    s "Maybe I should go look for Louise, too… I know Siesta told me to wait here, but I can't shake the feeling this is my fault…"
 
     $ fade_fx("ha_sick_3", type="cg")
     voice "ch2.5_ha_033"
@@ -65,7 +65,7 @@ label ch2_5:
     s "Haruna…"
 
     menu:
-        "Chase after Siesta{#ch2.5_m115a}":
+        "Go with Siesta to look for Louise{#ch2.5_m115a}":
             jump ch2_5_chase
         "Stay by Haruna's side{#ch2.5_m115b}":
             jump ch2_5_stay
@@ -80,7 +80,7 @@ label ch2_5_chase:
     voice "ch2.5_s_183"
     s "Haruna…"
 
-    th "I'm worried about Louise. That idiot definitely misunderstood something, got in a huff, and blew up."
+    th "I'm worried about Louise. She must've gotten the wrong idea about something, sulked, then blown up."
     $ tndl(30)
 
     th "But… I can't leave Haruna all alone right now… can I?"
@@ -103,9 +103,9 @@ label ch2_5_stay:
     $ update_sympathy(10, char_key="haruna")
     $ tndl(-30)
 
-    th "Ever since I came to this world, I haven't had a single acquaintance, or anyone willing to help me."
+    th "When Haruna came to this world, she didn't know a soul. There was no one to help her, either."
 
-    th "So having me around — someone she already knows — must really matter that much."
+    th "No wonder it means so much to her to have a familiar face around."
 
     $ fade_fx("ha_sick_3", type="cg", new_music="t19")
 
@@ -137,7 +137,7 @@ label ch2_5_council:
     l "…What am I even thinking? I don't even know myself."
 
     voice "ch2.5_l_021"
-    l "Saito didn't do anything wrong in the first place… and I still went and said that. I'm really the worst…"
+    l "Saito didn't even do anything wrong… and I still said all that to him. I'm awful…"
 
     $ show_sprites(("l 1 angry",))
     voice "ch2.5_l_022"
@@ -147,29 +147,29 @@ label ch2_5_council:
     l "Being from the same world as Saito means she's a commoner."
 
     voice "ch2.5_l_024"
-    l "I couldn't forgive a commoner speaking to me like that… but still…"
+    l "I couldn't just let a commoner speak to me like that, but…"
 
     $ show_sprites(("l 1 sad",))
     voice "ch2.5_l_025"
-    l "That's no reason to go and make such a fool of myself, though… How am I even supposed to face them when I get back…"
+    l "Still, I didn't have to make such a fool of myself… How am I supposed to face them now?"
 
     play sound sfx_0057
 
     voice "ch2.5_l_026"
-    l "……？{#ch2.5_l5865}"
+    l "…?{#ch2.5_l5865}"
 
     $ show_sprites(("l 1 sad", "si 1"))
     play sound sfx_0056
 
     voice "ch2.5_si_029"
-    si "Miss Vallière. So you were here. I've been looking everywhere for you."
+    si "There you are, Miss Vallière! I've been looking for you."
 
     $ show_sprites(("l 3 angry", "si 1"))
     voice "ch2.5_l_027"
     l "Siesta… W-what do you want, commoner?"
 
     voice "ch2.5_si_030"
-    si "I had Saito-san wait in his room. It's only me and Miss Vallière here — no one else will hear us."
+    si "I asked Saito-san to stay in the room. It's just the two of us, Miss Vallière. No one else can hear us."
 
     $ show_sprites(("l 3", "si 1"))
     voice "ch2.5_l_028"
@@ -184,49 +184,49 @@ label ch2_5_council:
 
     $ show_sprites(("l 3 sad", "si 1 sad"))
     voice "ch2.5_si_032"
-    si "Right now, since Haruna showed up, Saito-san thinks about nothing but her…"
+    si "Ever since Haruna-san showed up, Saito-san hasn't thought about anyone else…"
 
     $ show_sprites(("l 3 sad", "si 1 angry"))
     voice "ch2.5_si_033"
-    si "No, even that's putting it too strongly — but right now he's putting Haruna first of all."
+    si "Well, perhaps that's going too far. But Haruna-san does come first with him right now."
 
     $ show_sprites(("l 3 sad", "si 1 sad"))
     voice "ch2.5_si_034"
-    si "Of course, I know that's just Saito-san's kindness at heart."
+    si "I know Saito-san is just being his usual kind self, of course."
 
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch2.5_l_030"
-    l "……。"
+    l "…{#dots}"
 
     $ show_sprites(("l 1 sad", "si 1"))
     voice "ch2.5_si_035"
-    si "However you look at it, I'm certain Haruna has feelings for Saito-san."
+    si "There's no doubt in my mind that Haruna-san has feelings for Saito-san."
 
     voice "ch2.5_si_036"
-    si "If this goes on, Haruna will take Saito-san away from us. No — if it were only that, it would still be fine, but…"
+    si "At this rate, Haruna-san will steal Saito-san away from us. And if that were all, I could live with it…"
 
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch2.5_si_037"
-    si "At worst, he might leave the academy with Haruna to look for a way back to the original world."
+    si "What if he leaves the Academy with Haruna-san to look for a way back to their world? That's what I fear most."
 
     $ show_sprites(("l 1 sad", "si 1"))
     voice "ch2.5_si_038"
-    si "Miss Vallière, let me be blunt. Shall we join forces — just for now?"
+    si "I'll be frank, Miss Vallière. Why don't we join forces for the time being?"
 
     $ show_sprites(("l 1", "si 1"))
     voice "ch2.5_l_031"
-    l "I understand what you're saying. But I think it's absurd for a commoner to be giving me orders."
+    l "I see your point. But since when does a commoner get to tell me what to do?"
 
     $ show_sprites(("l 1", "si 1 sad"))
     voice "ch2.5_si_039"
-    si "Miss Vallière. I don't intend to meddle with your creed, but things aren't that forgiving right now."
+    si "Miss Vallière, I won't question your principles, but I'm afraid things are more serious than you think."
 
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch2.5_l_032"
-    l "……。"
+    l "…{#dots}"
 
     voice "ch2.5_si_040"
-    si "Haruna is from the same world as Saito-san."
+    si "Haruna-san comes from the same world as Saito-san."
 
     voice "ch2.5_l_033"
     l "Th-that's true, but…"
@@ -235,75 +235,75 @@ label ch2_5_council:
     si "Saito-san won't say it, but I'm sure he's homesick even now."
 
     voice "ch2.5_si_042"
-    si "And for Saito-san like that, Haruna is his hometown."
+    si "And to Saito-san, Haruna-san is a little piece of home."
 
     voice "ch2.5_si_043"
-    si "I'm sure he must have special feelings for Haruna."
+    si "I'm sure Saito-san feels something special for Haruna-san."
 
     $ show_sprites(("l 1 sad", "si 1 angry"))
     voice "ch2.5_si_044"
-    si "And what's worse, Haruna senses her hometown in Saito-san too. And she's trying to use it."
+    si "And to make matters worse, Saito-san reminds Haruna-san of home, too. And she's trying to use that to her advantage."
 
     $ show_sprites(("l 3 angry", "si 1 angry"))
     voice "ch2.5_l_034"
-    l "U-use!?"
+    l "U-use it?!"
 
     $ show_sprites(("l 3 angry", "si 1"))
     voice "ch2.5_si_045"
-    si "For example, Haruna's illness. It had probably already healed by nighttime."
+    si "Take Haruna-san, for instance. She should've been feeling better by this evening."
 
     $ show_sprites(("l 3", "si 1"))
     voice "ch2.5_l_035"
     l "Really?{#ch2.5_l5874}"
 
     voice "ch2.5_si_046"
-    si "Yes, really. I'll grant she really was in bad shape that morning."
+    si "Yes. I do believe she was quite ill this morning."
 
     voice "ch2.5_si_047"
-    si "But I've been watching her, and an illness so severe she can't leave bed — no matter how you look at it, that's a lie."
+    si "But I've been watching her. When she says she's too ill to get out of bed, she's lying. I'm sure of it."
 
     $ show_sprites(("l 3 angry", "si 1"))
     voice "ch2.5_l_036"
-    l "…So then what? You're saying that girl is using a fake illness to exploit Saito's kindness?"
+    l "…So you're saying she's playing sick to take advantage of Saito's kindness?"
 
     voice "ch2.5_si_048"
-    si "Exactly. Honest, kind, and easy to fool — Saito-san hasn't noticed it."
+    si "Exactly. Saito-san is so honest, so kind and so easy to fool that he hasn't noticed a thing."
 
     $ show_sprites(("l 3 sad", "si 1"))
     voice "ch2.5_l_037"
-    l "That's a rather barbed way to put it…"
+    l "Was that a little dig at him…?"
 
     voice "ch2.5_si_049"
-    si "Haruna has been using the fake illness to monopolize Saito-san even more."
+    si "Haruna-san's been playing sick to keep Saito-san all to herself."
 
     voice "ch2.5_si_050"
     si "I believe she saw the relationship between us and Saito-san, and decided to make her move."
 
     voice "ch2.5_si_051"
-    si "If we leave this alone, it's exactly what Haruna wants."
+    si "If we do nothing, we'll be playing right into Haruna-san's hands."
 
     $ show_sprites(("l 3 happy", "si 1"))
     voice "ch2.5_l_038"
-    l "F-fufu… To think she expected such behavior to be allowed in my room…"
+    l "Heh… So she thought she could get away with that in my own room…"
 
     $ show_sprites(("l 3 angry", "si 1"))
     voice "ch2.5_l_039"
-    l "She's really got some nerve, hasn't she."
+    l "She must really take me for a fool."
 
     $ fade_fx("l_si_agreement", type="cg", new_music="t24", restart_music=True, music_fadeout=0.5)
 
     voice "ch2.5_l_040"
-    l "Fine. Let's call a truce — only until I've put that wicked girl in her place."
+    l "Fine. A truce, then. But only until we put that nasty little schemer in her place."
 
     voice "ch2.5_si_052"
-    si "Then the alliance is formed."
+    si "Then we have an alliance."
 
     voice "ch2.5_k_038"
-    k "You're always doing something amusing, aren't you?"
+    k "You two are up to something interesting again, I see."
 
     $ fade_fx("si_room_night", new_music="t29", sprites=("l 3 angry", "k 1 happy"), restart_music=True, music_fadeout=0.5)
     voice "ch2.5_l_041"
-    l "Kirche! Why are you here!?"
+    l "Kirche! What are you doing here?!"
 
     voice "ch2.5_k_039"
     k "Oh, I'm not the only one."
@@ -325,22 +325,22 @@ label ch2_5_council:
 
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch2.5_k_041"
-    k "Don't misunderstand me. I'm saying I'll help."
+    k "Don't get the wrong idea. I'm offering to help."
 
     $ show_sprites(("si 1 sad", "k 1"))
     voice "ch2.5_si_053"
     si "Miss Zerbst?"
 
     voice "ch2.5_k_042"
-    k "I won't get in your way. And of course, I'll keep it quiet from Darling and Haruna."
+    k "I won't get in your way. And of course I won't breathe a word to Darling or Haruna."
 
     $ show_sprites(("si 1 sad", "k 1 happy"))
     voice "ch2.5_k_043"
-    k "In return, though, I get to observe. How about it?"
+    k "In return, I get to watch. Do we have a deal?"
 
     $ show_sprites(("l 1", "k 1 happy"))
     voice "ch2.5_l_044"
-    l "I have my serious doubts about how much protection I'd get. Understood."
+    l "I seriously doubt you'll keep your word, but… all right."
 
     voice "ch2.5_k_044"
     k "Then do your best for me too. Good night."
@@ -352,13 +352,13 @@ label ch2_5_council:
     $ fade_fx("l_si_agreement", type="cg")
 
     voice "ch2.5_l_045"
-    l "For now, let's put off the strategy meeting. I won't let Haruna keep putting on airs."
+    l "We'll work out a plan later. I'm not letting Haruna act like she owns the place forever."
 
     voice "ch2.5_si_054"
     si "Yes, Miss Vallière! For Saito-san's sake too!"
 
     voice "ch2.5_l_046"
-    l "S-Saito has nothing to do with it! He never gives a thought to his master! About that stupid familiar…"
+    l "I-I don't care about Saito! He never gives his master a second thought. As if I'd care about that stupid familiar…"
 
     voice "ch2.5_si_055"
     si "R-right…"
@@ -381,11 +381,11 @@ label ch2_5_after:
     voice "ch2.5_s_188"
     s "Nah, it's nothing."
 
-    th "Still, those two are taking their sweet time coming back…"
+    th "What's keeping those two, anyway…?"
 
     th "I wonder if Siesta can't find Louise?"
 
-    th "Or maybe it's Louise — she's stubborn in the oddest ways… She might not be able to make herself come back."
+    th "Or maybe it's Louise. She can be so stubborn about the strangest things… Maybe she wants to come back but can't bring herself to."
 
     voice "ch2.5_ha_042"
     ha "Hiraga-kun, what's wrong? You're spacing out."
@@ -406,13 +406,13 @@ label ch2_5_after:
     s "To look for Louise."
 
     voice "ch2.5_ha_045"
-    ha "Even if you don't go yourself, Hiraga-kun — Louise-san will be right back, won't she? It looked like Siesta went to meet her."
+    ha "Do you really have to go, Hiraga-kun? Louise-san will be back soon, won't she? I think Siesta-san already went to get her."
 
     voice "ch2.5_s_192"
-    s "No, she won't. My master is one stubborn customer."
+    s "No, she won't. My master's too stubborn for that."
 
     voice "ch2.5_s_193"
-    s "If I don't go meet her myself, she can't bring herself to come back straight. What a troublesome girl."
+    s "Unless I go and get her, she'll be too proud to come back on her own. She's a real handful."
 
     voice "ch2.5_s_194"
     s "I'll be right back, so don't worry. Now get some rest."
@@ -422,11 +422,11 @@ label ch2_5_after:
     play sound sfx_0056
 
     voice "ch2.5_ha_046"
-    ha "…Sigh. Why is Hiraga-kun so kind to everyone, anyway?"
+    ha "…Oh, Hiraga-kun… Why does he have to be so kind to everyone?"
 
     $ fade_fx("hallway_night", new_music="t19", sprites=("s 1",))
 
-    th "Well then. I said all that, but where did Louise run off to?"
+    th "Right… Easier said than done. Where did Louise get to, anyway?"
 
     window auto hide None
     stop se1

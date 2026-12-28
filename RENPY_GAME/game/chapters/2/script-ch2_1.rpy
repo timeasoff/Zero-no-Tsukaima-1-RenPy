@@ -41,19 +41,19 @@ label ch2:
     si "I always have work in the mornings, so I'm up at this hour."
 
     voice "ch2_s_004"
-    s "As usual, Siesta. I really admire you."
+    s "That's what I admire about you, Siesta."
 
     $ show_sprites(("si 1 shy", "s 6 happy"))
     voice "ch2_si_003"
-    si "Ah, um, that's too kind… I'm still far from that…"
+    si "O-oh, you flatter me… I've still got so much to learn…"
 
     $ show_sprites(("si 1 shy", "s 5"))
     voice "ch2_s_005"
-    s "Ah, right— is Louise still asleep? I'd better help with her morning routine while I can…"
+    s "Oh, by the way, is Louise still asleep? I'd better get everything ready before she wakes up…"
 
     $ show_sprites(("si 1", "s 5"))
     voice "ch2_si_004"
-    si "Ah, Miss Valiere is…"
+    si "Oh, Miss Vallière…"
 
     $ show_sprites(None)
     $ show_sprites("l 4 angry")
@@ -62,83 +62,83 @@ label ch2:
 
     $ show_sprites(("l 4 angry", "s 5 angry"))
     voice "ch2_s_006"
-    s "Wh— what!?"
+    s "Wh-what?!"
 
     $ show_sprites(("l 4 angry", "s 5 angry"))
     voice "ch2_l_002"
-    l "Honestly, leaving your master behind and just snoring away— what do you think you're doing?"
+    l "Well, really! Who do you think you are, snoring away while your master has to fend for herself?"
 
     voice "ch2_s_007"
-    s "Geez, why are you up early today of all days… It's usually your sleeping time!"
+    s "Aw, why'd you have to get up early today of all days? You're usually still asleep at this hour!"
 
     voice "ch2_l_003"
-    l "U-uh, be quiet. I actually get up this early."
+    l "Oh, sh-shut up! This is when I normally get up!"
 
     $ show_sprites(("l 4 angry", "s 6 sad"))
-    th "Is that really true…"
+    th "Oh, really now…"
 
     $ show_sprites(("si 1", "s 6 sad"))
     voice "ch2_si_005"
-    si "Miss Valiere was up even before I got up."
+    si "Miss Vallière was already up when I woke up."
 
     $ show_sprites(("si 1", "s 5 sad"))
-    th "Wh— what!? That's really early! What's going on?"
+    th "What?! That's practically the crack of dawn! What's gotten into her?"
 
     # ==== CHOISE (scene 68) ====
     menu:
-        "Couldn't sleep because of an all-nighter or something":
+        "Did you stay up all night?":
             # ==== SCENE 69 ====
             voice "ch2_s_008"
             s "You didn't stay up all night, did you?"
 
             $ show_sprites(("l 4 angry", "s 5 sad"))
             voice "ch2_l_004"
-            l "N-no, that's not it at all. I slept just fine."
+            l "O-of course not! I slept just fine!"
 
             $ show_sprites(("l 4 angry", "s 5 sad"))
             voice "ch2_s_009"
-            s "If you fall asleep in class, it'd be shameful as a familiar, so get proper rest."
+            s "Make sure you get enough sleep. If you doze off in class, I'll be embarrassed to call myself your familiar."
 
             $ show_sprites(("l 4 angry", "s 5 sad"))
             voice "ch2_l_005"
-            l "I told you I slept just fine! Besides, you're the one who's always asleep!"
+            l "I told you, I get plenty of sleep! Besides, you're the one who's always nodding off in class!"
 
             $ show_sprites(("si 4 sad", "s 5 sad"))
             voice "ch2_si_006"
-            si "Eh? Saito-san, you sleep in class?"
+            si "What? You sleep in class, Saito-san?"
 
             $ show_sprites(("si 4 sad", "s 6 sad"))
             voice "ch2_s_010"
-            s "I-I mean, um… You see, I can't read the writing of this world, so I can't take part in class…"
+            s "W-well, it's just… I can't read the writing here, so I can't really follow along…"
 
             $ show_sprites(("l 4", "s 6 sad"))
             voice "ch2_l_006"
-            l "Hmph, you just lack the will."
+            l "Hmph. You just don't try hard enough."
 
-        "Couldn't sleep because that female guest was on her mind":
+        "Were you up worrying about our guest?":
             # ==== SCENE 70 ====
             $ show_sprites(("si 1", "s 5 sad"))
             voice "ch2_s_011"
-            s "Couldn't sleep because that female guest was on your mind?"
+            s "Were you too worried about our guest to sleep?"
 
             $ show_sprites(("si 1 sad", "s 5 sad"))
             voice "ch2_si_007"
-            si "Ah, was I in the way?"
+            si "Oh… Was it me? Did I disturb you?"
 
             $ show_sprites(None)
             $ show_sprites("l 4 shy")
             voice "ch2_l_007"
-            l "U… no, that's not it. It's just that the room's population density was high, so I had a little trouble sleeping."
+            l "N-no, of course not! It was just a little crowded in here, so I had trouble sleeping."
 
             $ update_sympathy(10, char_key="louise")
             $ tndl(30)
 
             $ show_sprites(("l 4 shy", "si 1 sad"))
             voice "ch2_si_008"
-            si "If that's the case, that's fine, though…"
+            si "Oh, well, as long as that was all…"
 
             voice "ch2_si_009"
-            si "If I was the reason you woke up early or something, I don't know how I should apologize…"
+            si "If I woke you up so early, I wouldn't know how to begin to apologize…"
 
             $ show_sprites(None)
             $ show_sprites("s 5")
@@ -147,11 +147,11 @@ label ch2:
 
             $ show_sprites(("l 4 angry", "s 5"))
             voice "ch2_l_008"
-            l "What do you mean by that!"
+            l "What's that supposed to mean?!"
 
             $ show_sprites(("l 4 angry", "s 6"))
             voice "ch2_s_013"
-            s "Ah, no, I mean it's that nothing ruffles her. Hey, Siesta!"
+            s "Oh, no, I mean nothing ever fazes her! Right, Siesta?"
 
             $ show_sprites(("si 4", "s 6"))
             voice "ch2_si_010"
@@ -161,11 +161,11 @@ label ch2:
             voice "ch2_l_009"
             l "Is that really true? Well, if that's the case, then it's fine."
 
-        "Couldn't sleep because she was keeping watch on me":
+        "Were you up keeping an eye on me?":
             # ==== SCENE 71 ====
             $ show_sprites(("si 1", "s 5 sad"))
             voice "ch2_s_014"
-            s "You were keeping watch on me, or something?"
+            s "Were you keeping an eye on me or something?"
 
             $ show_sprites(("l 4", "s 5 sad"))
             voice "ch2_l_010"
@@ -173,18 +173,18 @@ label ch2:
 
             $ show_sprites(("l 4", "s 5 sad"))
             voice "ch2_s_015"
-            s "I figured you were keeping watch out of worry for Siesta and Haruna."
+            s "I thought you were worried about Siesta and Haruna, so you stayed up to keep an eye on me."
 
             $ show_sprites(("l 4 angry", "s 5 sad"))
             voice "ch2_l_011"
-            l "Why would I have to monitor every move of my familiar! And besides— Saito, were you planning to do something?"
+            l "Why should I have to watch my familiar's every move?! Wait a minute, Saito. Were you planning something?"
 
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
 
             $ show_sprites(("l 4 angry", "s 6 sad"))
             voice "ch2_s_016"
-            s "No, it's nothing like that… I couldn't possibly do something so out of line. Yes, I swear on my fate."
+            s "No, certainly not… I would never dream of behaving so disgracefully. Heaven is my witness!"
 
             $ show_sprites(("l 4", "s 6 sad"))
             voice "ch2_l_012"
@@ -192,12 +192,12 @@ label ch2:
 
             $ show_sprites(("l 4", "s 6 sad"))
             voice "ch2_l_013"
-            l "If you were going to stir up trouble, you'll have to accept the punishment that comes with it."
+            l "Because if you did try anything with either of them, I'd have to punish you accordingly."
 
     # ==== SCENE 72 ====
     $ show_sprites(("l 4", "s 5"))
     voice "ch2_s_017"
-    s "Ah, right— what about Haruna?"
+    s "Oh, by the way, how's Haruna?"
 
     $ show_sprites(("si 1", "s 5"))
     voice "ch2_si_011"
@@ -205,16 +205,16 @@ label ch2:
 
     $ show_sprites(("l 4", "s 5"))
     voice "ch2_l_014"
-    l "Hmph, looks like there's a bigger sleephead than me."
+    l "Well, well. Looks like we've got an even bigger sleepyhead than me!"
 
     $ show_sprites(("l 4", "s 6 sad"))
     voice "ch2_s_018"
-    s "No, that's not something to boast about at all, is it?"
+    s "You know, that's hardly something to brag about."
 
     $ show_sprites(None)
     $ show_sprites("si 1")
     voice "ch2_si_012"
-    si "Ah, Haruna-san… …Oh?"
+    si "Um, Haruna-san… Oh?"
 
     $ show_sprites(("si 1", "s 5"))
     voice "ch2_s_019"
@@ -224,36 +224,36 @@ label ch2:
     $ dissolve_fx("ha_sick_5", stop_music=True, new_music="t27", type="cg")
 
     voice "ch2_si_013"
-    si "Haruna-san, your face is pale. Besides, it looks like you have a fever too…"
+    si "Haruna-san looks pale. I think she's running a fever, too…"
 
     voice "ch2_ha_001"
     ha "…Hiraga-kun… Louise-san, Siesta-san… I'm sorry."
 
     voice "ch2_l_015"
-    l "W-why are you apologizing! Pull yourself together!"
+    l "W-what are you apologizing for?! Hang in there!"
 
     voice "ch2_ha_002"
-    ha "My body feels heavy, and I can't muster any strength…"
+    ha "I feel so weak… I can barely move…"
 
     voice "ch2_s_020"
-    s "I get it, so stop talking. Sorry, Siesta— could you wake Montmorency up?"
+    s "Okay, save your strength. Sorry, Siesta, could you wake Montmorency for me?"
 
     voice "ch2_si_014"
     si "Yes, understood."
 
     $ fade_fx("louise_room", sprites=("m 3 sad", "s 5 sad"))
     voice "ch2_m_001"
-    m "Honestly, waking people up first thing in the morning— you really are a troublesome bunch. I did say I'd cooperate… though."
+    m "Honestly, dragging me out of bed at this hour! You're a handful, the lot of you. Though I suppose I did promise to help…"
 
     voice "ch2_s_021"
-    s "Sorry, Montmorency. So— how is Haruna doing!"
+    s "Sorry, Montmorency. How's Haruna?!"
 
     $ show_sprites(("m 3", "s 5 sad"))
     voice "ch2_m_002"
-    m "Hmm. She still hasn't adjusted to the change of environment, it seems, and that's why she has a fever."
+    m "Hmm. I think she's running a fever because she's still getting used to her new surroundings."
 
     voice "ch2_m_003"
-    m "She seemed to feel better yesterday, so I let my guard down. She'd better rest for a while."
+    m "She seemed better yesterday, so I thought the worst was over. She'd better stay in bed for a while."
 
     voice "ch2_ha_003"
     ha "I'm sorry for causing you trouble."
@@ -266,7 +266,7 @@ label ch2:
 
     $ show_sprites(("m 3", "l 4 sad"))
     voice "ch2_l_016"
-    l "Besides, it's about time to head to class."
+    l "Anyway, it's almost time for class."
 
     voice "ch2_m_005"
     m "Oh my. I need to hurry back to my room and get ready."
@@ -281,15 +281,15 @@ label ch2:
 
     $ show_sprites(("l 4 angry", "s 5 angry"))
     voice "ch2_s_023"
-    s "Huh—? A, ow! I'm telling you, stop pulling! And you haven't changed yet, have you!"
+    s "Wha— Ow, ow! I said quit pulling! You haven't even changed yet!"
 
     $ show_sprites(("l 4 shy", "s 5 angry"))
     voice "ch2_l_018"
-    l "A…!! I'll change right now, so get out of the room!"
+    l "Oh…! I'll change right now. Out!"
 
     $ show_sprites(("l 4 shy", "s 6 angry"))
     voice "ch2_s_024"
-    s "Huh? I'm the one who's supposed to dress her?"
+    s "Huh? Aren't I supposed to help you get dressed?"
 
     $ show_sprites(None)
     $ show_sprites("si 1 sad")
@@ -305,7 +305,7 @@ label ch2:
     $ fade_fx("louise_room", sprites=("m 3 sad",))
     $ show_sprites("m 3 sad")
     voice "ch2_m_006"
-    m "You're the lowest…"
+    m "You're the worst…"
 
     $ show_sprites(None)
     $ show_sprites("s 6 sad")
@@ -315,10 +315,10 @@ label ch2:
     $ show_sprites(None)
     $ show_sprites(("l 4 angry", "si 1"))
     voice "ch2_l_019"
-    l "Get out of the room quickly! Siesta will change for me."
+    l "Get out already! Siesta can help me get dressed."
 
     voice "ch2_si_016"
-    si "Yes, understood. Saito-san, I'm sorry, but could you wait outside the room for a while?"
+    si "Of course. Saito-san, would you mind waiting outside for a moment?"
 
     voice "ch2_l_020"
     l "Stop dawdling and get out!"
@@ -326,59 +326,59 @@ label ch2:
     $ show_sprites(None)
     $ show_sprites("s 6 sad")
     voice "ch2_s_026"
-    s "Y-yes.{#h}"
+    s "All riiight…{#h}"
 
     call open_door("right", "hallway") from _call_open_door_5
 
     $ show_sprites("s 6 sad", anim="slide_right")
-    th "Honestly, minding other people's eyes… What's wrong with Louise today?"
+    th "Since when does Louise care what other people think? What's gotten into her today?"
 
     # ==== SCENE 73 ====
     $ fade_fx("classroom", new_music="t31", sprites=("l 1 angry", "s 3 angry"))
     voice "ch2_s_027"
-    s "In the end, we were late after all."
+    s "See? We're late anyway!"
 
     voice "ch2_l_021"
-    l "Hmph, we were late because Saito wouldn't get out of the room quickly, right?"
+    l "Well, Saito, if you'd left the room when I told you to, we'd have been on time!"
 
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch2_s_028"
-    s "It's my fault, huh!"
+    s "Oh, so now it's my fault?!"
 
     $ show_sprites(("l 1 angry", "c 1"))
     voice "ch2_c_001"
-    c "Miss Valiere. What seems to be the problem this morning?"
+    c "Miss Vallière, what's all this fuss so early in the morning?"
 
     $ show_sprites(("l 1", "c 1"))
     voice "ch2_l_022"
-    l "E…eh!? Ah, no, um, nothing. Professor Colbert."
+    l "W-what?! Oh, no, it's nothing, Mr. Colbert."
 
     voice "ch2_c_002"
-    c "I see. Well, that's fine, but class is about to begin, so please refrain from private conversation."
+    c "Very well. Class is about to begin, so please save your conversation for later."
 
     voice "ch2_l_023"
     l "Yes."
 
     $ show_sprites("c 1")
     voice "ch2_c_003"
-    c "Ahem. Before we get into class, there's something I want to warn everyone about."
+    c "Ahem. Before we begin, I have a word of warning for you all."
 
     voice "ch2_c_004"
-    c "Recently, some of you must have heard about the bomber…"
+    c "Some of you may already have heard about the bomber…"
 
     $ show_sprites("k 1")
     voice "ch2_k_001"
-    k "Professor Colbert? Ah, you mean the one who's been carrying out bombing attacks around Tristania?"
+    k "Mr. Colbert, do you mean the one who's been setting off bombs in Tristania?"
 
     $ show_sprites("c 1")
     voice "ch2_c_005"
     c "That's right… It's about that bomber."
 
     voice "ch2_c_006"
-    c "Over the past few months, several buildings in Tristania have been blown up with bombs. Their true identity remains unknown."
+    c "Over the past few months, the bomber has destroyed several buildings in Tristania. We still don't know who it is."
 
     voice "ch2_c_007"
-    c "I don't think the damage will reach the academy, but I've been ordered to be extremely careful when heading into Tristania."
+    c "I doubt the Academy is in any danger, but we've been instructed to take extra care when visiting Tristania."
 
     $ show_sprites("c 1 sad")
     voice "ch2_c_008"
@@ -405,7 +405,7 @@ label ch2:
 
             $ show_sprites(("l 3 sad", "s 1"))
             voice "ch2_l_025"
-            l "Hear people out, will you. Professor Colbert just said we shouldn't do anything reckless like that."
+            l "Were you even listening? Mr. Colbert just told us not to do anything that reckless!"
 
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
@@ -416,19 +416,19 @@ label ch2:
 
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch2_l_026"
-            l "Then don't say anything extra. Understood?"
+            l "Then don't go suggesting things like that. Got it?"
 
             $ show_sprites(("l 1 angry", "s 3"))
             voice "ch2_s_033"
-            s "Y-yes.{#h2}"
+            s "Yes, ma'am…{#h2}"
 
             jump ch2_2
 
-        "I'd like to eat breakfast":
+        "I'd like some breakfast.":
             # ==== SCENE 75 ====
             $ show_sprites(("l 1", "s 3 sad"))
             voice "ch2_s_034"
-            s "Besides, I'd like to eat breakfast."
+            s "You know what I'd really like? Breakfast."
 
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch2_l_027"
@@ -436,7 +436,7 @@ label ch2:
             $ tndl(30)
 
             voice "ch2_s_035"
-            s "You see, between this and that, I never had time to eat breakfast after I woke up. I'm hungry, you know."
+            s "Well, what with one thing and another, I never got a chance to eat this morning. I'm starving!"
 
             $ show_sprites(("l 3 angry", "s 3 sad"))
             voice "ch2_l_028"
@@ -444,18 +444,18 @@ label ch2:
 
             $ show_sprites(("l 3 angry", "s 1 sad"))
             voice "ch2_s_036"
-            s "Geez, I didn't do anything wrong— am I going without food?"
+            s "Aww, I'm losing a meal when I haven't even done anything wrong?"
 
             voice "ch2_s_037"
             s "If it's going to be like this, I should have asked Siesta to bring me something."
 
             $ show_sprites(("l 1 angry", "s 1 sad"))
             voice "ch2_l_029"
-            l "Aaah, fine. Behave yourself, or I'll skip your lunch too!"
+            l "Oh, for goodness' sake! One more word and you'll go without lunch, too!"
 
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch2_s_038"
-            s "Y-yes.{#h3}"
+            s "All riiight, all right…{#h3}"
 
             jump ch2_2
 

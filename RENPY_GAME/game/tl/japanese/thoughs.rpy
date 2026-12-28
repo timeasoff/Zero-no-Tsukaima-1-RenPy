@@ -479,13 +479,13 @@ translate japanese strings:
     old "Then again, I don't really have any business here. I suppose I should just head back."
     new "(まぁ、何をするわけでもないし、 とりあえず、帰りますか)"
 
-    old "Ugh, this is so awkward… Or rather, I can't stand these gaps in the conversation!"
+    old "Ugh, this is awkward! How am I supposed to keep the conversation going?!"
     new "(うおおーっ、気まずいっつーか 会話の間が持たねえー!)"
 
     old "Even though there's so much I want to ask, I just don't know where to start…"
     new "(そもそも、聞きたいことは いくらでもあるのに、 何を聞いていいのか分かんねえ......)"
 
-    old "Waaah! Super awkward!"
+    old "Aaargh! This is so awkward!"
     new "(うわーっ! すっげー気まずい)"
 
     old "Huh, why are you two agreeing all of a sudden?!"
@@ -503,37 +503,37 @@ translate japanese strings:
     old "Well, I did move back to the straw on my own, but… it feels kind of lonely…"
     new "まぁ、自主的にワラに戻ったんだけど、　なんだか寂しいよなぁ……"
 
-    old "Is that really true…"
+    old "Oh, really now…"
     new "本当かよ……"
 
-    old "Wh— what!? That's really early! What's going on?"
+    old "What?! That's practically the crack of dawn! What's gotten into her?"
     new "ええっ！？　それ、めちゃくちゃ早いじゃないか！　いったいどうしたんだ？"
 
-    old "Honestly, minding other people's eyes… What's wrong with Louise today?"
+    old "Since when does Louise care what other people think? What's gotten into her today?"
     new "まったく、他人の目を気にするなんて、　今日のルイズはどうしちゃったんだ？"
 
-    old "But for me, this class is boring. Hearing it won't make me able to use magic anyway."
+    old "I'm bored out of my mind, though. It's not like listening to a lecture will teach me to cast spells."
     new "（でも、俺にとっては退屈な授業なんだよなあ。　聞いたからって、魔法が使えるようになる　わけじゃないし）"
 
     old "Come to think of it, how is Haruna doing?"
     new "（そういえば、春奈の容態って　どうなんだろう？）"
 
-    old "I left her care to Siesta, but even Siesta can't check on her while she's at work…"
+    old "I left Siesta to look after her, but she can't keep an eye on her while she's working…"
     new "（彼女の面倒はシエスタに任せてきちゃったけど、　シエスタだって仕事に行ってる間は　様子を見れてないわけだし……）"
 
     old "Hmm…{#ellip_006_b}"
     new "（うーん……）"
 
-    old "All right, now that that's decided, right away…"
+    old "Right, that settles it. No time like the present…"
     new "（よし、そうと決めたら、さっそく……）"
 
-    old "Still, I am worried. Maybe I'll go check on Haruna…"
+    old "Easy for me to say… I'm still worried about Haruna. Maybe I'll go check on her after all…"
     new "（とは言ったものの、やっぱり心配だし。　春奈のところに行ってみるか……）"
 
     old "I've decided to leave it to Siesta, so I'll just quietly listen to class."
     new "（シエスタに任せるって決めてるわけだし、　ここはおとなしく授業を聞いていよう）"
 
-    old "Nope, I still don't understand a thing. If I can't use magic, I just can't get interested."
+    old "Nope, I still don't get a word of it. Hard to care about magic when you can't use it."
     new "（駄目だ、やっぱり全然分からん。　魔法が使えないと、どうにも興味が出ないな）"
 
     old "I'm still worried. Maybe I'll go check on Haruna…"
@@ -545,22 +545,22 @@ translate japanese strings:
     old "I've got a feeling I'm in for quite a scolding when I get back…"
     new "（こりゃ、帰った後、　相当怒られそうだな……）"
 
-    old "I ended up taking quite a while. This might be more than just skipping a meal."
+    old "That took longer than I thought. I might get off lightly if all I lose is lunch…"
     new "（相当時間かけちまったな。　こりゃ、飯抜きだけじゃすまないかもな）"
 
-    old "Looks like Professor Colbert's class is still going. Maybe I'll slip in quietly…"
+    old "Looks like Mr. Colbert's still teaching. I'll just sneak back in…"
     new "（どうやら、コルベール先生の授業は　まだ続いてるみたいだな。　こっそり入るか……）"
 
     old "Quietly… quietly…"
     new "（こっそり……。　こっそり……と）"
 
-    old "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!"
+    old "Louise has forgotten the Queen told her not to breathe a word about the Void!"
     new "（ルイズのやつ、「虚無」のことは他人に　喋っちゃいけないって女王様に　言われてるの忘れてる！）"
 
-    old "Aah, Kirche had to go and say something unnecessary…!"
+    old "Oh, great! Kirche just had to open her mouth!"
     new "（ああっ、キュルケが余計なことをー！）"
 
-    old "Aah, they're getting more and more heated…!"
+    old "Oh no, now they're even more fired up!"
     new "（ああっ、ますますヒートアップしてるー！）"
 
     old "Good grief, is this part of a familiar's job too? …No, definitely not."
@@ -572,28 +572,28 @@ translate japanese strings:
     old "In the end, we didn't find a single clue about the intruders."
     new "（結局、侵入者の手がかりは一切発見できなかった）"
 
-    old "The ease with which the academy was infiltrated seems to be an issue — the teachers have started a meeting."
+    old "The teachers have called a meeting. Apparently they're worried about how easily the intruders got into the Academy."
     new "（学院に簡単に侵入されたことが問題になったらしく、先生達は会議を始めてる）"
 
-    old "So we're left not knowing the details after all. I just can't feel at ease."
+    old "So we still don't know what really happened. That's going to bug me."
     new "（結局、詳しいことは分からずじまいか。どうにもすっきりしないな）"
 
-    old "More than that, I'm bothered by how persistently those guys were after Haruna… I doubt they've given up after today."
+    old "What really worries me is how determined those guys are to get their hands on Haruna… I doubt today's little setback will stop them."
     new "（それ以上に、あいつらがしつこく春奈を狙っていたのが気になる……。今日だって、あれで諦めたとは思えない）"
 
-    old "And if that bomb user comes back again, it won't be a joke."
+    old "And if that bomber comes back, we'll be in real trouble."
     new "（しかも、あの爆弾使いが、またやって来たとしたらシャレになんねえ）"
 
-    old "Now then. Even if I patrol, where should I start?"
+    old "Okay, so I'm on patrol. Where do I start?"
     new "（さて、と。見回ると言っても、どこから行くべきかな）"
 
-    old "Ah… having girls welcome me home can make me feel this happy."
+    old "Ah… I never knew it felt this good to come home to a welcome like that from the girls."
     new "（ああ……女の子達が出迎えてくれるのって、こんなに幸せな気分になれるんだなあ）"
 
     old "I-is that so?"
     new "（そ、そうなのか？）"
 
-    old "…It should be a warm atmosphere, but somehow the air feels strangely heavy."
+    old "…Everyone's being so polite. Why does it feel so tense in here?"
     new "（……なんか、なごやかなはずなのに妙に空気が重いな）"
 
     old "If I get praised so openly, I'll get embarrassed."
@@ -620,28 +620,28 @@ translate japanese strings:
     old "Don't know why, but maybe she's in a bad mood. Or maybe I'm interrupting her reading."
     new "（なんだか知らないけど、機嫌悪いのかな。　それとも、読書の邪魔ってことか）"
 
-    old "I'm worried about Louise. That idiot definitely misunderstood something, got in a huff, and blew up."
+    old "I'm worried about Louise. She must've gotten the wrong idea about something, sulked, then blown up."
     new "（ルイズが心配だ。　絶対あいつ、なんか誤解して、むくれて、　爆発しちまったわけだし）"
 
     old "But… I can't leave Haruna all alone right now… can I?"
     new "（でも、今春奈を１人ぼっちにする　わけには……いかないか）"
 
-    old "Ever since I came to this world, I haven't had a single acquaintance, or anyone willing to help me."
+    old "When Haruna came to this world, she didn't know a soul. There was no one to help her, either."
     new "（この世界に来てから、知り合いも助けてくれる　人もいなかったんだもんな）"
 
-    old "So having me around — someone she already knows — must really matter that much."
+    old "No wonder it means so much to her to have a familiar face around."
     new "（顔見知りの俺がいることが、　よっぽど大事ってことか）"
 
     old "I'll leave Louise to Siesta for now. She'll probably be fine."
     new "（ルイズのことは、とりあえずシエスタに　任せよう。　たぶん、大丈夫だろ）"
 
-    old "Still, those two are taking their sweet time coming back…"
+    old "What's keeping those two, anyway…?"
     new "（それにしても、　２人ともなかなか帰って来ないな……）"
 
     old "I wonder if Siesta can't find Louise?"
     new "（シエスタ、ルイズを見つけられないで　いるのかな？）"
 
-    old "Or maybe it's Louise — she's stubborn in the oddest ways… She might not be able to make herself come back."
+    old "Or maybe it's Louise. She can be so stubborn about the strangest things… Maybe she wants to come back but can't bring herself to."
     new "（それとも、ルイズのやつ　変なところで強情だからなぁ……。　帰るに帰れなくなってるかもしれない）"
 
     old "How far did that girl go anyway?"
@@ -671,22 +671,22 @@ translate japanese strings:
     old "The night sky here looks nothing like the one in Japan. Well, obviously."
     new "（日本で見る星空と全然違うな。　当たり前だけど）"
 
-    old "Well then. I said all that, but where did Louise run off to?"
+    old "Right… Easier said than done. Where did Louise get to, anyway?"
     new "（さあて、と。　ああは言ったものの、　ルイズのやつ、どこに行ったもんだか）"
 
     old "Where did those two go? Louise I'd expect, but for Siesta to be gone too…"
     new "（いったい、２人ともどこに行ったんだ？　ルイズならまだしも、シエスタも　戻ってこないなんて……）"
 
-    old "Should I go look for them again? Maybe I'll swing by outside this time…"
+    old "Should I go look for them again? Maybe I should check outside this time…"
     new "（もう一度、探しに行くか？　今度は外の方まで回ってみて……）"
 
-    old "An important talk between women…? That has a rather thrilling ring to it."
+    old "An important talk, just between girls… Sounds kind of exciting."
     new "（女同士の大事な話か……。　ちょっとドキドキする響きかもしれない）"
 
-    old "Louise suddenly started being nice out of nowhere… Which somehow creeps me out — no, downright scares me."
+    old "What's with Louise being so nice all of a sudden? It's kind of unsettling… Actually, it's downright scary."
     new "（ルイズのヤツ、急に優しそうなことを　言い出したな。　かえって不気味、っつーか怖いな）"
 
-    old "Still, rather than being in a good mood, she just seems… gracious."
+    old "Come to think of it, Louise doesn't seem especially cheerful… She's just being awfully nice."
     new "（それにしても……上機嫌って言うより、　愛想が良いって感じだな）"
 
     old "If she's going to get along with Haruna, I couldn't ask for more, but…"
@@ -695,13 +695,13 @@ translate japanese strings:
     old "I just hope nothing else strange happens."
     new "（これ以上、変なことが起きなきゃいいなあ）"
 
-    old "Ugh, good grief… It's morning already?"
+    old "Ugh… Morning already?"
     new "（うー、やれやれ。　もう朝なのか）"
 
-    old "I feel like all I've done lately is get tired…"
+    old "I'm tired all the time lately…"
     new "（なんか、最近疲れてばっかりだなぁ……）"
 
-    old "Well then… what should I do now? Maybe I'll invite someone and go somewhere."
+    old "Now what…? Maybe I could ask someone out."
     new "（さて……これからどうしよう。　誰かを誘って、どっかに行こうか）"
 
     old "Whew… Louise has it rough too, in her own way. I really do admire that grit of hers."

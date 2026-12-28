@@ -587,7 +587,7 @@ testsuite qa_routes:
         $ qa_reset_state()
         run Jump("ch2")
         advance until screen "choice" timeout 30.0
-        click "Couldn't sleep because of an all-nighter or something"
+        click "Did you stay up all night?"
         advance until "You didn't stay up all night, did you?" timeout 30.0
 
     testcase ch3_choice_first:

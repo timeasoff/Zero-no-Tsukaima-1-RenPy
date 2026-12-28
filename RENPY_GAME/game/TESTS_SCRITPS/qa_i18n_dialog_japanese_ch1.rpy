@@ -3277,11 +3277,11 @@ testsuite qa_i18n_dialog_japanese_ch1:
         advance until "うるさいうるさい!早く仕事するの!" timeout 60.0
         assert "うるさいうるさい!早く仕事するの!"
     testcase d_0545:
-        description "chapters/1/script-ch1_3.rpy:324 そう、そう。"
+        description "chapters/1/script-ch1_3.rpy:324 へいへい。"
         $ qa_reset_state()
         run Jump("l_room_ch1_3")
-        advance until "そう、そう。" timeout 60.0
-        assert "そう、そう。"
+        advance until "へいへい。" timeout 60.0
+        assert "へいへい。"
     testcase d_0546:
         description "chapters/1/script-ch1_3.rpy:333 あら?こんなところで何をやってるの?"
         $ qa_reset_state()

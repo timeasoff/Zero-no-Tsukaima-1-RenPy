@@ -1440,7 +1440,7 @@ translate japanese strings:
     old "Why do you think that?"
     new "なんでそう思うんだ？"
 
-    old "Th-there's no way that's true, right?"
+    old "N-no way!"
     new "そ、そんなはずないだろ？"
 
     old "You might be right."
@@ -1527,7 +1527,7 @@ translate japanese strings:
     old "See what's in the book"
     new "本をのぞきこむ"
 
-    old "Inquire about the book"
+    old "Ask what the book is about"
     new "本の内容を訊ねる"
 
     old "Snatch the book"
@@ -1536,7 +1536,7 @@ translate japanese strings:
     old "I thought I might clean the room a bit..."
     new "部屋の片付けでもしようかと"
 
-    old "Nothing special."
+    old "Just because."
     new "なんとなく"
 
     old "There's something I want to ask Haruna right away..."
@@ -1614,28 +1614,28 @@ translate japanese strings:
     old "You were looking at the night sky."
     new "夜空を見てた"
 
-    old "Couldn't sleep because of an all-nighter or something"
+    old "Did you stay up all night?"
     new "徹夜とかして眠れなかった"
 
-    old "Couldn't sleep because that female guest was on her mind"
+    old "Were you up worrying about our guest?"
     new "女性客が気になって眠れなかった"
 
-    old "Couldn't sleep because she was keeping watch on me"
+    old "Were you up keeping an eye on me?"
     new "俺を見張って眠れなかった"
 
     old "Shall we go catch him too?"
     new "俺達も捕まえに行くか？"
 
-    old "I'd like to eat breakfast"
+    old "I'd like some breakfast."
     new "朝食食べたいんだけど"
 
-    old "Going back to my room"
+    old "Go back to the room"
     new "部屋に戻る"
 
-    old "Not going back to my room"
+    old "Stay in class"
     new "部屋に戻らない"
 
-    old "What should I do..."
+    old "What should I do…?"
     new "どうしよう……"
 
     old "I was worried about Haruna"
@@ -1683,7 +1683,7 @@ translate japanese strings:
     old "Do you want dinner too?{#ch2.4_m110a}"
     new "おまえもご飯食べたいのか"
 
-    old "Do you want me to say 'ahh' for you too?{#ch2.4_m110b}"
+    old "Do you want me to feed you too?{#ch2.4_m110b}"
     new "おまえも『あーん』してほしいのか"
 
     old "Do you want to be laid up in bed too?{#ch2.4_m110c}"
@@ -1746,7 +1746,7 @@ translate japanese strings:
     old "Just stay put, okay?{#ch2.5_m1276c}"
     new "おとなしくしててくれよ"
 
-    old "Chase after Siesta{#ch2.5_m115a}"
+    old "Go with Siesta to look for Louise{#ch2.5_m115a}"
     new "シエスタと一緒に追いかける"
 
     old "Stay by Haruna's side{#ch2.5_m115b}"
@@ -1799,10 +1799,10 @@ translate japanese strings:
     old "Could you take the dishes back?"
     new "食器、戻しておいてくれない？"
 
-    old "Bigger where, exactly?{#ch2.6_m1034a}"
+    old "What exactly is supposed to grow?{#ch2.6_m1034a}"
     new "大きくって、どこが？"
 
-    old "You don't have to push yourself.{#ch2.6_m1034b}"
+    old "You don't have to try so hard.{#ch2.6_m1034b}"
     new "無理しなくたっていいじゃん"
 
     old "Give me some too.{#ch2.6_m1034c}"

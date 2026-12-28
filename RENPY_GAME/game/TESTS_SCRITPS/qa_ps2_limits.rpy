@@ -11,7 +11,7 @@ testsuite qa_ps2_limits:
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)
         $ store.ch2_4_visited = set(['hallway', 'kitchen', 'yard'])
         run Jump("ch2_4_map")
-        advance until "Man, it's already this late. It's already deep into the night." timeout 20.0
+        advance until "Yikes, look at the time! It's the middle of the night already." timeout 20.0
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)
         $ store.ch2_5_visited = set(['corridor'])
         run Jump("ch2_5_map")

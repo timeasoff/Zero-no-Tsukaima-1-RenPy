@@ -11,26 +11,26 @@ label ch2_2:
 
     # ==== SCENE 77 ====
     voice "ch2.2_c_002"
-    c "Ah yes, it was the review of the general theory of the four attributes…"
+    c "Ah, yes. We were reviewing the basics of the four elements…"
     voice "ch2.2_c_003"
-    c "Today, then, let me explain each attribute in a little more detail."
+    c "Today we'll look at each element in a little more detail."
     voice "ch2.2_c_004"
-    c "You all surely know your own attribute from experience, but it is important to grasp each attribute properly."
+    c "No doubt you've learned a fair bit about your own element through practice, but it's important to understand all four."
 
     $ show_sprites("s 1")
     voice "ch2.2_s_001"
     s "As expected, everyone's taking the lesson seriously. I don't see anyone fooling around."
 
-    th "But for me, this class is boring. Hearing it won't make me able to use magic anyway."
+    th "I'm bored out of my mind, though. It's not like listening to a lecture will teach me to cast spells."
     th "Come to think of it, how is Haruna doing?"
-    th "I left her care to Siesta, but even Siesta can't check on her while she's at work…"
+    th "I left Siesta to look after her, but she can't keep an eye on her while she's working…"
     th "Hmm…{#ellip_006_a}"
 
     # ==== CHOISE (scene 77) ====
     menu:
-        "Going back to my room":
+        "Go back to the room":
             # ==== SCENE 78 ====
-            th "All right, now that that's decided, right away…"
+            th "Right, that settles it. No time like the present…"
 
             $ show_sprites(("l 1", "s 1"))
             voice "ch2.2_l_001"
@@ -42,28 +42,28 @@ label ch2_2:
 
             $ show_sprites(("l 1 angry", "s 3 happy"))
             voice "ch2.2_l_002"
-            l "Wait, what are you saying? A familiar skipping his master's class—do you think that's allowed?"
+            l "Excuse me? You think a familiar can just walk out in the middle of his master's lesson?"
 
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
 
             voice "ch2.2_s_003"
-            s "Why not? If you look around, there are familiars who don't attend anyway."
+            s "Why not? Look around. Some familiars don't even come to class."
 
             $ show_sprites(("l 3 angry", "s 3 happy"))
             voice "ch2.2_l_003"
-            l "That's for familiars who can't even enter the classroom. You're human, so stay put and keep quiet."
+            l "Only the ones who can't fit through the door! You're human, so sit there and keep quiet."
 
             $ show_sprites(("l 3 angry", "s 1"))
             voice "ch2.2_s_004"
             s "Okaaay."
 
             $ show_sprites("s 3 sad")
-            th "Still, I am worried. Maybe I'll go check on Haruna…"
+            th "Easy for me to say… I'm still worried about Haruna. Maybe I'll go check on her after all…"
 
             jump hallway_ch2_2
 
-        "Not going back to my room":
+        "Stay in class":
             # ==== SCENE 79 ====
             th "I've decided to leave it to Siesta, so I'll just quietly listen to class."
 
@@ -71,21 +71,21 @@ label ch2_2:
             $ tndl(30)
 
             voice "ch2.2_s_005"
-            s "…#dots"
+            s "…{#dots}"
 
             $ show_sprites("c 1")
             voice "ch2.2_c_005"
-            c "Yes—what people often do is let themselves be trapped by the image a word carries, and narrow the diversity of an attribute themselves…"
+            c "You see, we often let the name of an element dictate how we think of it. As a result, we overlook many of its possible uses…"
 
             $ show_sprites("s 1 sad")
-            th "Nope, I still don't understand a thing. If I can't use magic, I just can't get interested."
+            th "Nope, I still don't get a word of it. Hard to care about magic when you can't use it."
 
             $ show_sprites("s 3 sad")
             th "I'm still worried. Maybe I'll go check on Haruna…"
 
             jump hallway_ch2_2
 
-        "What should I do...":
+        "What should I do…?":
             # ==== SCENE 80 ====
             th "I'm worried about Haruna, but I decided to leave it to Siesta, and skipping class would be wrong…"
 
@@ -102,21 +102,21 @@ label ch2_2:
 
             $ show_sprites(("l 1 angry", "s 3 sad"))
             voice "ch2.2_l_005"
-            l "Wait, what are you saying? A familiar skipping his master's class—do you think that's allowed?"
+            l "Excuse me? You think a familiar can just walk out in the middle of his master's lesson?"
 
             voice "ch2.2_s_008"
-            s "Why not? If you look around, there are familiars who don't attend anyway."
+            s "Why not? Look around. Some familiars don't even come to class."
 
             $ show_sprites(("l 3 angry", "s 3 sad"))
             voice "ch2.2_l_006"
-            l "That's for familiars who can't even enter the classroom. You're human, so stay put and keep quiet."
+            l "Only the ones who can't fit through the door! You're human, so sit there and keep quiet."
 
             $ show_sprites(("l 3 angry", "s 1"))
             voice "ch2.2_s_009"
             s "Okaaay."
 
             $ show_sprites("s 3 sad")
-            th "Still, I am worried. Maybe I'll go check on Haruna…"
+            th "Easy for me to say… I'm still worried about Haruna. Maybe I'll go check on her after all…"
 
             jump hallway_ch2_2
 
@@ -125,7 +125,7 @@ label hallway_ch2_2:
     # ==== SCENE 81 ====
     $ show_sprites("s 3 happy", side="right")
     voice "ch2.2_s_010"
-    s "Well then, that's how it is—I'll leave the rest to you."
+    s "Anyway, I'm off. Cover for me, will you?"
 
     $ show_sprites(None)
 
@@ -133,11 +133,11 @@ label hallway_ch2_2:
     ##$ fade_fx("hallway_down")
 
     voice "ch2.2_l_007"
-    l "'Leave it to you' nothing! Ah, hey!"
+    l "What do you mean, 'cover for me'?! Hey, come back!"
     voice "ch2.2_c_006"
-    c "Hm? Is something the matter, Miss Valiere?"
+    c "Hmm? Is something the matter, Miss Vallière?"
     voice "ch2.2_l_008"
-    l "Ah, no, it's nothing. M-my stupid familiar just said something about the toilet, ohohoho."
+    l "Oh, no, nothing at all! M-my idiot familiar said he needed the bathroom. Oh ho ho ho!"
 
     ## а тут черный экран
 
@@ -157,7 +157,7 @@ label l_room_ch2_2:
     voice "ch2.2_s_011"
     s "Haruna? It's me, Saito…"
     voice "ch2.2_ha_001"
-    ha "Ah, Hiraga-kun!? W-wait a moment. I'll unlock the door now."
+    ha "Oh, Hiraga-kun?! J-just a second! I'll unlock the door."
 
     # дверь: Харуна открывает — open_door (slide + звук + смена фона), затем показ Харуны
     call open_door("right", "bg louise_room") from _call_open_door_6
@@ -170,13 +170,13 @@ label l_room_ch2_2:
     voice "ch2.2_s_012"
     s "I came to see how you were… Are you okay? You're still flushed."
     voice "ch2.2_ha_003"
-    ha "Ah, ah… yeah. I'm sorry. I still seem to be unwell."
+    ha "Oh… um, yeah. Sorry. I guess I'm still not feeling too well."
     voice "ch2.2_s_013"
-    s "That's not good, you need to rest properly. Though I'm the one who woke you. Sorry."
+    s "Then you should be in bed! Oh, wait, I'm the one who woke you up. Sorry."
     voice "ch2.2_ha_004"
-    ha "Ah, no. It's not like that."
+    ha "Oh, no, you didn't!"
     voice "ch2.2_s_014"
-    s "Never mind, get back in bed. You need to rest quietly."
+    s "Come on, back to bed. You need your rest."
     voice "ch2.2_ha_005"
     ha "O-okay."
 
@@ -185,9 +185,9 @@ label l_room_ch2_2:
 
     voice "ch2.2_s_015"
     s "Uh, let's see… the water's in the basin. A towel, a towel…"
-    ha "…#dots"
+    ha "…{#dots}"
     voice "ch2.2_s_016"
-    s "Here, does cooling your forehead with the towel make it a bit better?"
+    s "Here, let's put this cool towel on your forehead. Does that help?"
 
     $ dissolve_fx("ha_sick_2", type="cg")
     voice "ch2.2_ha_006"
@@ -201,21 +201,21 @@ label l_room_ch2_2:
     voice "ch2.2_s_018"
     s "Huh?{#un}"
     voice "ch2.2_ha_008"
-    ha "Is it true that you're a familiar, Hiraga-kun? The same as that dragon-like monster."
+    ha "Hiraga-kun, are you really a familiar? Just like that creature that looks like a dragon?"
     voice "ch2.2_s_019"
     s "Hmm. Well, that's a long story, but for now I'm Louise's familiar."
     voice "ch2.2_s_020"
-    s "Well, even if I'm a familiar, I do laundry, cleaning… I guess I'm kind of like a maid?"
+    s "I say 'familiar,' but I do the laundry, clean the room… I guess I'm more of a maid, huh?"
     voice "ch2.2_ha_009"
     ha "Louise-san's… maid?"
     voice "ch2.2_s_021"
-    s "N-no… S-sometimes I fight with a sword too. Really only occasionally… though."
+    s "N-no, wait! I fight with a sword sometimes, too! Well… once in a blue moon."
     voice "ch2.2_ha_010"
     ha "Fighting…"
     voice "ch2.2_s_022"
     s "There have been some dangerous moments, though…"
     voice "ch2.2_s_023"
-    s "Even so, in this world I know nothing about, she's been keeping me alive, so… I guess she really is my master."
+    s "Still, she keeps me fed and gives me a roof over my head in a world that's completely foreign to me. So yeah, I guess she really is my master."
     voice "ch2.2_ha_011"
     ha "Hey… Hiraga-kun."
     voice "ch2.2_s_024"
@@ -227,19 +227,19 @@ label l_room_ch2_2:
     voice "ch2.2_s_025"
     s "Something weird? Well, sure…"
     voice "ch2.2_ha_013"
-    ha "You know, in this world you seem to be having a lot of fun surrounded by girls. It's a little… lonely."
+    ha "You seem so happy here, Hiraga-kun, with all those girls around you. It makes me feel a little… lonely."
     voice "ch2.2_s_026"
     s "What!?"
     voice "ch2.2_s_027"
-    s "No, really, it's not that much fun at all. I mean it."
+    s "No, no, it's no fun at all! Honest. I swear."
 
     $ dissolve_fx("ha_sick_3", type="cg")
     voice "ch2.2_ha_014"
     ha "Is that so?{#haru}"
     voice "ch2.2_ha_015"
-    ha "You don't seem to mind Louise-san at all, and you looked pretty close with that Siesta-san too."
+    ha "You seem pretty fond of Louise-san, and you and Siesta-san looked awfully close, too."
     voice "ch2.2_ha_016"
-    ha "Somehow, I started feeling lonely, wondering if you'd end up becoming a person of this world."
+    ha "I got to thinking, what if you end up feeling more at home here, Hiraga-kun? And I felt so lonely."
     voice "ch2.2_s_028"
     s "N-no, that's not true. It just happened. Yeah, it just happened to look that way."
     voice "ch2.2_ha_017"
@@ -255,11 +255,11 @@ label l_room_ch2_2:
 
     $ fade_fx("louise_room", new_music="t29", sprites=("si 1 angry",), restart_music=True)
     voice "ch2.2_si_002"
-    si "Haruna-san, how are you feeling? W-wait, why on earth is Saito-san here!?"
+    si "How are you feeling, Haruna-san? Wait… S-Saito-san?! What are you doing here?"
 
     $ show_sprites("si 4 angry")
     voice "ch2.2_si_003"
-    si "Ah, don't tell me you were sneaking in for a night visit while I and Miss Valiere were away!?"
+    si "Don't tell me you waited until Miss Vallière and I were gone to sneak in for a midnight tryst?!"
 
     $ show_sprites(("si 4 angry", "s 3 sad"))
     voice "ch2.2_s_029"
@@ -280,7 +280,7 @@ label l_room_ch2_2:
 
             $ show_sprites(("si 4", "s 3 sad"))
             voice "ch2.2_si_005"
-            si "Hmm… is that so."
+            si "Hmm… Is that so?"
 
             $ update_sympathy(-10, char_key="siesta")
             $ tndl(-30)
@@ -288,13 +288,13 @@ label l_room_ch2_2:
 
             $ show_sprites("ha 3 shy")
             voice "ch2.2_ha_018"
-            ha "…#dots"
+            ha "…{#dots}"
 
             $ update_sympathy(10, char_key="haruna")
 
             $ show_sprites(("si 1 sad", "ha 3 shy"))
             voice "ch2.2_si_006"
-            si "Skipping class, just the two of you…"
+            si "You slipped out of class… and now you're here alone with her…"
             voice "ch2.2_s_032"
             s "Uh, um, Siesta?"
 
@@ -304,7 +304,7 @@ label l_room_ch2_2:
 
             $ show_sprites(("si 4 sad", "ha 3"))
             voice "ch2.2_si_007"
-            si "Just the two of you… In a room where no one's watching, just the two of you…"
+            si "Alone together… Just the two of you, where nobody can see you…"
 
             $ show_sprites(("si 4 sad", "s 3 sad"))
             voice "ch2.2_s_033"
@@ -328,7 +328,7 @@ label l_room_ch2_2:
 
             $ show_sprites(("si 1 sad", "s 3 happy"))
             voice "ch2.2_si_009"
-            si "Something you forgot? Did Miss Valiere forget something?"
+            si "Did Miss Vallière leave something behind?"
             voice "ch2.2_s_036"
             s "Ah, no, I forgot it."
             voice "ch2.2_si_010"
@@ -345,28 +345,28 @@ label derf_ch2_2:
     # ==== SCENE 85 ====
     $ show_sprites(("si 1 sad", "d 1 angry", "s 1"))
     voice "ch2.2_d_001"
-    d "Whoa whoa whoa, you're throwing this at me right away!?"
+    d "Whoa, whoa! Since when am I part of this?!"
 
     voice "ch2.2_s_038"
     s "Hey, Derflinger. I just came back to the room and was talking with Haruna, right?"
 
     $ show_sprites(("si 1 sad", "d 1", "s 1"))
     voice "ch2.2_d_002"
-    d "Relax, partner here really was just talking. He didn't do anything shady."
+    d "Relax. My partner here was just talking. Nothing shady going on, I swear."
 
     $ show_sprites(("si 1", "d 1", "s 1"))
     voice "ch2.2_si_011"
-    si "Is that so? I'm relieved…"
+    si "Oh, really? What a relief…"
     voice "ch2.2_d_003"
-    d "Really, really. You finally had the room to yourselves, and one of you was even in bed."
+    d "Honest! Just imagine, the two of them all alone in a room, with one of them already in bed…"
 
     $ show_sprites(("si 1", "d 1 happy", "s 1"))
     voice "ch2.2_d_004"
-    d "You'd think he'd at least get in the mood… Honestly, you've got no guts, partner."
+    d "You'd think he'd at least be tempted… No gumption at all, eh, partner?"
 
     $ show_sprites(("si 1", "s 3 angry"))
     voice "ch2.2_s_039"
-    s "'No guts' was uncalled for. …Anyway, that's how it is. You get it?"
+    s "You could've left out the part about 'no gumption.' …Anyway, that's what happened. Do you believe me now?"
 
     $ show_sprites(("si 1 happy", "s 3 angry"))
     voice "ch2.2_si_012"
@@ -374,11 +374,11 @@ label derf_ch2_2:
 
     $ show_sprites(("si 1 happy", "s 1 shy"))
     voice "ch2.2_s_040"
-    s "Ah, no no, as long as you understand."
+    s "No, no, it's fine. I'm just glad you believe me."
 
     $ show_sprites(("si 1", "s 1 shy"))
     voice "ch2.2_si_013"
-    si "But if you don't get back to class soon, Miss Valiere will be furious, you know?"
+    si "But you'd better get back to class soon, or Miss Vallière will be furious."
 
     $ show_sprites(("si 1", "s 1 sad"))
     voice "ch2.2_s_041"
@@ -404,7 +404,7 @@ label derf_ch2_2:
     call open_door("left") from _call_open_door_7
 
     $ fade_fx("hallway", sprites=("s 3 sad",))
-    th "I ended up taking quite a while. This might be more than just skipping a meal."
+    th "That took longer than I thought. I might get off lightly if all I lose is lunch…"
 
     jump back_class_ch2_2
 
@@ -414,7 +414,7 @@ label back_class_ch2_2:
     $ fade_fx("classroom", new_music="t31")
     $ show_sprites("s 1")
 
-    th "Looks like Professor Colbert's class is still going. Maybe I'll slip in quietly…"
+    th "Looks like Mr. Colbert's still teaching. I'll just sneak back in…"
     th "Quietly… quietly…"
 
     $ show_sprites("l 1 angry")
@@ -423,11 +423,11 @@ label back_class_ch2_2:
     voice "ch2.2_s_044"
     s "…Ah, yeah."
     voice "ch2.2_l_010"
-    l "And just what errand did you go out for?"
+    l "And where, pray tell, did you have to go?"
 
     $ show_sprites("l 3 angry")
     voice "ch2.2_l_011"
-    l "Leaving your master behind and skipping class on your own—it must have been a terribly important errand, hmm?"
+    l "It must have been terribly important for you to sneak out of class and leave your master all alone like that."
     voice "ch2.2_s_045"
     s "Ahaha, well, that's…"
 
@@ -456,29 +456,29 @@ label back_class_ch2_2:
 
             $ show_sprites(("l 1 angry", "s 3"))
             voice "ch2.2_s_049"
-            s "Anyway, just as we were talking, Siesta came to check on her too, so I figured it was fine and came back."
+            s "We'd barely had a chance to talk when Siesta came to check on her, so I figured I could head back."
 
             $ show_sprites(("l 1 sad", "s 3"))
             voice "ch2.2_l_014"
-            l "…#dots"
+            l "…{#dots}"
             voice "ch2.2_s_050"
             s "Huh, what's wrong, Louise? You suddenly went quiet."
 
             $ show_sprites(("l 3 angry", "s 3"))
             voice "ch2.2_l_015"
-            l "You… you flirt!"
+            l "You… you show-off!"
 
             $ hit_fx(sound="sfx_0062", sprites=("l 3 angry", "s 3 sad"))
             voice "ch2.2_s_051"
-            s "Gwoooh! My head is splitting!"
+            s "Owww! My head's splitting!"
             voice "ch2.2_l_016"
             l "You start flirting with any girl you see—have some decency! Decency!"
             voice "ch2.2_s_052"
-            s "Ugh… My master, have mercy…"
+            s "Ugh… Have mercy, Master…"
 
             $ show_sprites(("l 3 angry", "c 1"))
             voice "ch2.2_c_007"
-            c "Ah, Miss Valiere. Disciplining your familiar is all well and good, but class is in session. Quiet down."
+            c "Ahem, Miss Vallière. By all means discipline your familiar, but we're in the middle of a lesson. Please keep your voice down."
 
             $ show_sprites(("l 1 sad", "c 1"))
             voice "ch2.2_l_017"
@@ -500,38 +500,38 @@ label back_class_ch2_2:
 
             $ show_sprites(("l 1", "d 1 happy", "s 1"))
             voice "ch2.2_d_005"
-            d "Partner here just left me lying around, y'know. I was so lonely I was about to start singing to myself."
+            d "My partner here left me all by my lonesome. I was about ready to start singing to myself, I was that lonely!"
 
             $ show_sprites(("l 3 sad", "s 1"))
             voice "ch2.2_l_019"
-            l "No, please don't. I don't want rumors that suspicious singing is coming from my room."
+            l "Please don't! The last thing I need is a rumor going around about strange singing coming from my room."
 
             $ show_sprites(("l 1", "s 1"))
             voice "ch2.2_l_020"
             l "But why? Derflinger has nothing to do with class."
             voice "ch2.2_s_055"
-            s "You never know whether it's related or not, right?"
+            s "Well, you never know, do you?"
             voice "ch2.2_s_056"
             s "An enemy could show up out of nowhere. If that happens and I'm unarmed, I'd be useless, wouldn't I?"
 
             $ show_sprites(("l 3 shy", "s 1"))
             voice "ch2.2_l_021"
-            l "H-heh. For you, that's a rather admirable attitude. I suppose I'll give you some credit."
+            l "W-well, that's surprisingly thoughtful of you. I'll give you that much."
 
             $ update_sympathy(10, char_key="louise")
             $ tndl(30)
 
             $ show_sprites(("l 3 shy", "s 3 happy"))
             voice "ch2.2_s_057"
-            s "So with that, relax and focus on class."
+            s "So don't worry about a thing. Just concentrate on the lesson."
 
             $ show_sprites(("l 3", "s 3 happy"))
             voice "ch2.2_l_022"
-            l "Yeah, yeah. I'll focus properly even without being told!"
+            l "Yes, yes. I don't need you to tell me to pay attention!"
 
             $ show_sprites(("l 3", "c 1"))
             voice "ch2.2_c_008"
-            c "Miss Valiere? Are you listening to me?"
+            c "Miss Vallière? Are you listening?"
 
             $ show_sprites(("l 1", "c 1"))
             voice "ch2.2_l_023"
@@ -545,7 +545,7 @@ label back_class_ch2_2:
             # ==== SCENE 89 ====
             $ show_sprites(("l 3 angry", "s 1"))
             voice "ch2.2_s_058"
-            s "I was in the toilet."
+            s "I went to the bathroom."
 
             $ show_sprites(("l 3", "s 1"))
             voice "ch2.2_l_024"
@@ -555,7 +555,7 @@ label back_class_ch2_2:
             voice "ch2.2_s_059"
             s "Ehh. Is that the kind of thing you have to announce every single time?"
             voice "ch2.2_l_025"
-            l "I'm saying that disappearing without a word is the problem!"
+            l "I'm saying you can't just disappear without a word!"
             voice "ch2.2_l_026"
             l "A-anyway, you've taken care of your business now, right?"
             voice "ch2.2_s_060"
@@ -567,7 +567,7 @@ label back_class_ch2_2:
 
             $ show_sprites(("l 3 sad", "c 1"))
             voice "ch2.2_c_010"
-            c "Ah, Miss Valiere. Disciplining your familiar is all well and good, but class is in session. Quiet down."
+            c "Ahem, Miss Vallière. By all means discipline your familiar, but we're in the middle of a lesson. Please keep your voice down."
 
             $ show_sprites(("l 1 sad", "c 1"))
             voice "ch2.2_l_028"

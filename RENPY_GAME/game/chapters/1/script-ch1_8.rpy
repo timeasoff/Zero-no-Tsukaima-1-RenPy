@@ -145,7 +145,7 @@ label library_ch1_8:
 
     $ dissolve_fx("t_library_read_2", type="cg")
     voice "ch1.8_t_001"
-    t "…Silence."
+    t "…Keep quiet."
 
     voice "ch1.8_s_007"
     s "Ah, sorry.{#var2}"
@@ -162,12 +162,12 @@ label library_ch1_8:
     play sound sfx_0072
     pause(0.5)
     t "…"
-    th "Hmm. To be this unresponsive… I have to applaud her."
-    th "Still, just what is in a book that can captivate someone so completely?"
+    th "Wow. You've got to admire her ability to tune me out."
+    th "What's so fascinating about that book, anyway?"
 
     menu:
         "See what's in the book":
-            th "I'm curious what's inside. Shall I sneak a look from behind her?"
+            th "Maybe I'll take a peek over her shoulder…"
             
             voice "ch1.8_s_009"
             s "Well now, what do we have here…?"
@@ -177,21 +177,21 @@ label library_ch1_8:
 
             voice "ch1.8_s_011"
             s "Can't read a word of this."
-            th "Come to think of it, I can understand the language here, but I can't read the writing at all."
+            th "Oh, right. I can understand what people say here, but I can't read a single letter."
             
             $ dissolve_fx("t_library_read_2", type="cg")
             voice "ch1.8_t_002"
-            t "…A general overview of the latest theories and discussions from various countries regarding the special effects that occur when superimposing the 'fire' system onto the 'wind' system."
+            t "…A survey of recent theories and debates in various countries on the unusual effects of layering Fire magic over Wind magic."
             
             voice "ch1.8_s_012"
             s "Eh?{#e?}"
 
             voice "ch1.8_t_003"
-            t "…That's why it's pointless for you to read it."
+            t "…So there's no point in you reading it."
 
             voice "ch1.8_s_013"
             s "Ah… I see."
-            th "On top of not being able to read it in the first place, if it's a thesis on magic, then yeah, it really is meaningless to me."
+            th "I can't even read the alphabet, and it's a paper on magic to boot. Yeah, not much use to me."
             
             voice "ch1.8_s_014"
             s "Sorry for disturbing you."
@@ -217,48 +217,48 @@ label library_ch1_8:
             voice "ch1.8_s_021"
             s "What the heck is this? I can't make out a single word of what's written here."
 
-            th "Come to think of it, I can understand the language here, but I can't read the writing at all."
+            th "Oh, right. I can understand what people say here, but I can't read a single letter."
             
             $ dissolve_fx("t_library_read_4", type="cg")
             voice "ch1.8_t_002-2"
-            t "…A general overview of the latest theories and discussions from various countries regarding the special effects that occur when superimposing the 'fire' system onto the 'wind' system."
+            t "…A survey of recent theories and debates in various countries on the unusual effects of layering Fire magic over Wind magic."
             
             voice "ch1.8_s_012-2"
             s "Eh?"
 
             voice "ch1.8_t_003-2"
-            t "…It's something you don't need to understand."
+            t "…You don't need to understand it."
 
             voice "ch1.8_s_013-2"
             s "Ah… I see."
-            th "On top of not being able to read it in the first place, if it's a thesis on magic, then yeah, it really is meaningless to me."
+            th "I can't even read the alphabet, and it's a paper on magic to boot. Yeah, not much use to me."
             
             voice "ch1.8_s_022"
             s "My bad for interrupting. Here's the book."
 
             $ dissolve_fx("t_library_read", type="cg")
             t "…"
-            th "Can't read her expressionless face, but I wonder if she's actually angry."
-            th "Now that I think about it, grabbing a book out of someone's hands without warning is pretty rude. Guess I really stepped in it."
+            th "I can't tell from her face… Could she be mad at me?"
+            th "Come to think of it, anyone would be annoyed if I snatched a book out of their hands mid-page. Did I mess up?"
 
-        "Inquire about the book":
+        "Ask what the book is about":
             th "Maybe I should ask Tabitha what's written in it?"
             
             voice "ch1.8_s_017"
             s "Hey, what's actually written in this thing?"
 
             voice "ch1.8_t_005"
-            t "…It's something you don't need to know."
+            t "…You don't need to know."
             
             $ update_sympathy(15, char_key="tabitha")
             $ tndl(-30)
             
             voice "ch1.8_s_018"
-            s "…I mean, yeah, perhaps. But…"
+            s "…Well, maybe you're right, but…"
             th "Come to think of it, I can't read the writing anyway."
 
             voice "ch1.8_s_019"
-            s "Umm… could you at least give me an explanation?"
+            s "Um… Could you at least tell me what it's about?"
             
             t "…"
 
@@ -267,17 +267,17 @@ label library_ch1_8:
 
             $ dissolve_fx("t_library_read_2", type="cg")
             voice "ch1.8_t_002-3"
-            t "…A general overview of the latest theories and discussions from various countries regarding the special effects that occur when superimposing the 'fire' system onto the 'wind' system."
+            t "…A survey of recent theories and debates in various countries on the unusual effects of layering Fire magic over Wind magic."
             
             voice "ch1.8_s_012-3"
             s "Eh?"
 
             voice "ch1.8_t_003-3"
-            t "…That's why it's pointless for you to read it."
+            t "…So there's no point in you reading it."
 
             voice "ch1.8_s_013-3"
             s "Ah… I see."
-            th "On top of not being able to read it in the first place, if it's a thesis on magic, then yeah, it really is meaningless to me."
+            th "I can't even read the alphabet, and it's a paper on magic to boot. Yeah, not much use to me."
             
             voice "ch1.8_s_014-3"
             s "Sorry for disturbing you."
@@ -291,7 +291,7 @@ label library_ch1_8:
     s "Well then, I'll be going."
 
     t "…"
-    th "Did she just nod a little?… So she confirmed it?"
+    th "I think she just gave me a little nod… Is that her way of saying okay?"
     
     voice "ch1.8_s_016"
     s "Well, whatever."
@@ -324,33 +324,33 @@ label k_room_ch1_8:
     $ update_sympathy(20, char_key="kirche")
 
     voice "ch1.8_s_025"
-    s "Well, I don't really have any business here, but… uh…"
+    s "Oh, I just dropped by to… uh…"
     voice "ch1.8_s_026"
 
     $ show_sprites(("k 3 happy", "s 1 angry"))
-    s "Wha—wha-what!?"
+    s "Wh-wh-WHAT?!"
 
     $ show_sprites(("k 3 angry", "s 1 angry"))
     voice "ch1.8_k_005"
-    k "Eh? What's going on!?"
+    k "Huh? What's wrong?!"
 
     voice "ch1.8_s_027"
-    s "What's with that outfit-!?"
+    s "What are you wearing?!"
 
     $ show_sprites(("k 3", "s 1 angry"))
     voice "ch1.8_k_006"
     k "Huh? Is something wrong with this outfit?"
 
     voice "ch1.8_s_028"
-    s "Don't give me that 'is something wrong' crap—!"
+    s "What do you mean, 'is something wrong'?!"
     
     menu:
         "Act like a gentleman and close my eyes.":
-            th "R-right, in situations like this, it's only polite to close your eyes like a gentleman. As a true gentleman!"
+            th "R-right. A gentleman would close his eyes in a situation like this. And I'm a gentleman!"
 
             $ fade_fx("black")
             voice "ch1.8_k_007"
-            k "Oh my, what's wrong, Darling? Closing your eyes all of a sudden like that."
+            k "Why, Darling, what's the matter? Why'd you close your eyes all of a sudden?"
 
             voice "ch1.8_s_029"
             s "Anyway, hurry up and get dressed. I've got my eyes closed. If you want, I can even step outside."
@@ -365,10 +365,10 @@ label k_room_ch1_8:
             k "Ah… don't tell me you're turned on?"
             
             voice "ch1.8_s_031"
-            s "If I'm honest, I'm scared of what happens next, so I'll deliberately keep my mouth shut!"
+            s "I'm afraid of the consequences if I answer honestly, so I invoke my right to remain silent!"
             
             voice "ch1.8_k_010"
-            k "What happens next'… Oh! You mean you're scared of Louise finding out!"
+            k "Consequences…? Oh, you're afraid Louise will find out!"
             
             voice "ch1.8_s_032"
             s "…I didn't say anything, you know?"
@@ -386,10 +386,10 @@ label k_room_ch1_8:
             pause(1.0)
             $ play_bgm("t29", fadein=1.0)
             
-            th "Wha—!? What are these two soft, warm, and absolutely blissful sensations pressing against my chest—!?"
+            th "Wha—?! What's this pressing against my chest? Two soft, warm… Oh, bliss!"
             
             voice "ch1.8_k_013"
-            k "Hehe… Do you still intend not to open your eyes, even now?"
+            k "Hehe… Still going to keep your eyes shut?"
             
             voice "ch1.8_s_034"
             s "Ugh—!? No good, I can't hold back anymore!"
@@ -397,8 +397,8 @@ label k_room_ch1_8:
             $ fade_fx("room", sprites=("k 3", "s 1 sad"))
 
         "Take this opportunity to get a good look.":
-            th "Th-this is my chance? I should take this moment to enjoy the view… No, wait, observe!"
-            th "…stares intently."
+            th "Th-this is my chance! Might as well enjoy the view… I mean, observe!"
+            th "…Staaare…"
 
             $ show_sprites(("k 3 happy", "s 1 angry"))
 
@@ -408,7 +408,7 @@ label k_room_ch1_8:
             $ update_sympathy(10, char_key="kirche")
             $ tndl(-30)
 
-            th "Seeing it up close again, how should I put it… it's amazing… Like 'boom, squeeze, boom!' or something."
+            th "Now that I get a good look… Wow. Talk about an hourglass figure!"
             
             voice "ch1.8_k_016"
             k "Fufu, what do you think? Are you getting turned on?"
@@ -437,7 +437,7 @@ label k_room_ch1_8:
             $ show_sprites(("k 3 happy", "s 1 angry"))
 
             voice "ch1.8_k_019"
-            k "Oh, I'm just teasing, Darling. Let's just focus on building up the tension between us today, shall we?"
+            k "I'm teasing, Darling. Let's leave each other wanting more for today, shall we?"
             
             $ show_sprites(("k 3 happy", "s 1"))
             voice "ch1.8_s_039"
@@ -449,7 +449,7 @@ label k_room_ch1_8:
             $ play_bgm("t29", fadein=1.0)
 
             voice "ch1.8_s_040"
-            s "You mustn't go out in public dressed so sloppily! Besides, it's unseemly for a girl your age to act like that!"
+            s "You can't just let people see you dressed like that! A girl your age ought to know better!"
             
             $ show_sprites(("k 3 angry", "s 1 angry")) 
             voice "ch1.8_k_020"
@@ -466,21 +466,21 @@ label k_room_ch1_8:
             
             $ show_sprites(("k 3 angry", "s 1 sad")) 
             voice "ch1.8_s_042"
-            s "Is that really how it works?"
+            s "Is it really that hot?"
             
             voice "ch1.8_k_022"
-            k "That's just how it is!"
+            k "It certainly is!"
             
             voice "ch1.8_s_043"
             s "Well, I guess there's no helping it then…"
 
     voice "ch1.8_s_044"
-    s "W-well, in any case… I'll be heading back now."
+    s "A-anyway. I shall now take my leave."
 
     $ show_sprites(("k 3 shy", "s 1 sad"))
     
     voice "ch1.8_k_014"
-    k "Oh, Darling, you're so adorable when you're this innocent <3. Do come back again."
+    k "Oh, Darling, you're so sweet when you're shy. Come see me again!"
 
     play sound sfx_0057
     $ ps2_wait_se0()
@@ -491,13 +491,13 @@ label k_room_ch1_8:
     $ fade_fx("hallway_down")
     $ show_sprites(("s 1 angry"), anim="slide_left") 
     
-    th "Haa… haa… haa… Phew, that was a dangerous situation."
+    th "Huff… huff… huff… Th-that was close!"
     
-    th "My reason was about to be swept away by youthful passions that had exceeded all limits…"
+    th "I almost let my raging teenage hormones get the better of me…"
     
     voice "ch1.8_s_045"
     $ show_sprites(("s 1 sad")) 
-    s "…Better go back and behave myself."
+    s "…I'd better just head back."
 
     return
 
@@ -514,11 +514,11 @@ label l_room_ch1_8:
     s "H-hey there."
 
     voice "ch1.8_s_047"
-    s "Is it really alright for you to stay awake? If you're feeling weary, I believe you should lie down."
+    s "Are you sure you should be up? If you're tired, maybe you should lie down and rest."
 
     $ show_sprites(("ha 3", "s 1")) 
     voice "ch1.8_ha_002"
-    ha "No, I'm fine. It's nothing serious, doesn't seem to be any real problem."
+    ha "No, I'm fine. I think I can manage this much."
 
     voice "ch1.8_s_048"
     s "R-right."
@@ -535,7 +535,7 @@ label l_room_ch1_8:
 
     $ show_sprites(("ha 3 shy", "s 3 sad")) 
 
-    th "Ugh, this is so awkward… Or rather, I can't stand these gaps in the conversation!"
+    th "Ugh, this is awkward! How am I supposed to keep the conversation going?!"
     th "Even though there's so much I want to ask, I just don't know where to start…"
 
     voice "ch1.8_ha_004"
@@ -555,13 +555,13 @@ label l_room_ch1_8:
 
     $ show_sprites(("ha 3 shy", "s 3 sad")) 
     voice "ch1.8_ha_006"
-    ha "Um, no, Hiraga-kun should go first."
+    ha "Oh, no, you go first, Hiraga-kun."
 
     $ show_sprites(("ha 3 shy", "s 3 shy")) 
     voice "ch1.8_s_052"
     s "No, not at all… You can go first."
 
-    th "Waaah! Super awkward!"
+    th "Aaargh! This is so awkward!"
     
     voice "ch1.8_ha_007"
     ha "Ah… um, well… It's really nothing, so…"
@@ -587,7 +587,7 @@ label l_room_ch1_8:
 
     $ show_sprites(("l 1 angry", "s 3 angry")) 
     voice "ch1.8_s_056"
-    s "Huh, whoa!?"
+    s "Wha—whoa?!"
 
     $ show_sprites(("l 1 angry", "s 1 angry")) 
     voice "ch1.8_s_057"
@@ -595,12 +595,12 @@ label l_room_ch1_8:
 
     $ show_sprites(("l 1 happy", "s 1 angry")) 
     voice "ch1.8_l_010"
-    l "Somebody somewhere was acting awfully suspicious, so I got worried and came back to check on the room. Good thing I came back!"
+    l "Well, a certain someone was acting suspiciously, so I came back to see what was going on. Looks like I was right to check!"
 
 
     $ show_sprites(("l 3 angry", "s 1 angry")) 
     voice "ch1.8_l_011"
-    l "I wonder what exactly you were trying to do while your Master was in class?"
+    l "And just what were you up to while your master was in class?"
 
     $ show_sprites(("l 3 angry", "s 3 sad")) 
     voice "ch1.8_s_058"
@@ -609,11 +609,11 @@ label l_room_ch1_8:
     menu:
         "I thought I might clean the room a bit...":
             voice "ch1.8_s_059"
-            s "Nah, I just realized I haven't done any room cleaning or anything at all today."
+            s "Well, see, I just remembered I hadn't cleaned the room yet today."
 
             $ show_sprites(("l 3 angry", "s 1 happy"))
             voice "ch1.8_s_060"
-            s "I figured I might as well do it while my Master is busy with her studies, you know."
+            s "I thought I'd get it done while my master was hard at work studying…"
 
             $ show_sprites(("l 3 happy", "s 1 happy"))
             voice "ch1.8_l_012"
@@ -624,21 +624,21 @@ label l_room_ch1_8:
             s "Yeah, yeah.{#dada}"
 
             voice "ch1.8_l_013"
-            l "That's rather commendable attitude for a familiar, I must say."
+            l "What a commendable attitude for a familiar."
 
             voice "ch1.8_s_062"
             s "Heh-heh, maybe."
 
             voice "ch1.8_l_014"
-            l "Still, it's not like it's something you should do without my knowing…"
+            l "But why the need for secrecy, I wonder…?"
 
             $ show_sprites(("l 3 happy", "s 3 happy"))
             voice "ch1.8_s_063"
-            s "No, look. A good familiar is someone who takes care of things before being asked, isn't he?"
+            s "But a good familiar doesn't wait for his master to ask, does he?"
 
             $ show_sprites(("l 3", "s 3 happy"))
             voice "ch1.8_l_015"
-            l "Hmmm. Well, I'll accept that explanation for today."
+            l "Hmm… Well, I'll take your word for it this time."
 
             $ show_sprites(("ha 3 sad", "s 3 happy"))
             voice "ch1.8_ha_008"
@@ -646,7 +646,7 @@ label l_room_ch1_8:
 
             $ show_sprites(("ha 3 sad", "s 1 sad"))
             voice "ch1.8_s_066"
-            s "Wh-what!? Ah, no, that's not true… I'd like to think so."
+            s "Wh-what?! No, that's not true… At least, I'd like to think it isn't."
 
         "There's something I want to ask Haruna right away...":
             $ show_sprites(("l 3 angry", "s 1"))
@@ -666,11 +666,11 @@ label l_room_ch1_8:
 
             $ show_sprites(("l 1 angry", "s 1 sad"))
             voice "ch1.8_s_071"
-            s "N-no, the thing is… Nothing's coming to me. So, you see, I'm stuck."
+            s "W-well, the thing is… My mind's gone blank. That's the problem."
 
             $ show_sprites(("l 3 angry", "s 1 sad"))
             voice "ch1.8_l_023"
-            l "So, you were trying to ask something you didn't want me to find out about, weren't you?"
+            l "See? You wanted to ask her something you didn't want me to hear!"
 
             voice "ch1.8_s_072"
             s "E-eh, what!? W-wait a minute…"
@@ -683,9 +683,9 @@ label l_room_ch1_8:
             $ scene_fx("blow flash", sound="sfx_0095", duration=(0.5, 4), sprites=("l 1", "s 1 sad"), stop_music=True, music_fadeout=4.0)
             pause(1)
 
-        "Nothing special.":
+        "Just because.":
             voice "ch1.8_s_067"
-            s "Um… nothing."
+            s "Um… I just felt like it."
 
             voice "ch1.8_l_018"
             l "Huh?{#a}"
@@ -696,7 +696,7 @@ label l_room_ch1_8:
 
             $ show_sprites(("ha 3 angry", "s 1"))
             voice "ch1.8_s_068"
-            s "No, really. I just felt like it, so I came here. There's no particular reason, that's just how it is."
+            s "Really! I just felt like coming here. No particular reason."
 
             $ show_sprites(("ha 3 sad", "s 1"))
             voice "ch1.8_ha_010"
@@ -706,7 +706,7 @@ label l_room_ch1_8:
 
             $ show_sprites(("l 3 angry", "s 1"))
             voice "ch1.8_l_019"
-            l "What's that supposed to mean. Think of a better reason, would you!"
+            l "What kind of answer is that? At least come up with a decent excuse!"
 
             $ show_sprites(("l 3 angry", "s 3 sad"))
             voice "ch1.8_s_069"
@@ -714,7 +714,7 @@ label l_room_ch1_8:
 
             $ show_sprites(("l 1 sad", "s 3 sad"))
             voice "ch1.8_l_020"
-            l "Haa… Getting really mad over something like this… it's ridiculous."
+            l "Honestly… I feel silly getting so worked up over an idiot like him."
 
             $ show_sprites(("l 1 sad", "ha 3 sad"))
             voice "ch1.8_ha_011"
@@ -735,7 +735,7 @@ label l_room_ch1_8:
     $ play_bgm("t18", fadein=1.0)
 
     voice "ch1.8_l_016"
-    l "Well, fine. We can't get back to class now anyway, so let's wait here for the others."
+    l "Oh, never mind. It's too late for me to go back to class now. Let's wait here until the others come."
 
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch1.8_s_064"
@@ -747,7 +747,7 @@ label l_room_ch1_8:
 
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch1.8_s_065"
-    s "…n-none."
+    s "…None at all."
 
     return
 

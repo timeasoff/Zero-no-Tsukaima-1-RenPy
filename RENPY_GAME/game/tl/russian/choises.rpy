@@ -1443,8 +1443,8 @@ translate russian strings:
     old "Why do you think that?"
     new "Почему ты так думаешь?"
 
-    old "Th-there's no way that's true, right?"
-    new "Н-нет, не может этого быть, не правда ли?"
+    old "N-no way!"
+    new "Д-да ты что?!"
 
     old "You might be right."
     new "Наверное, так и есть."
@@ -1527,7 +1527,7 @@ translate russian strings:
     old "See what's in the book"
     new "Посмотреть, что в книге"
 
-    old "Inquire about the book"
+    old "Ask what the book is about"
     new "Расспросить о книге"
 
     old "Snatch the book"
@@ -1536,8 +1536,8 @@ translate russian strings:
     old "I thought I might clean the room a bit..."
     new "Думал, может, немного прибрать в комнате…"
 
-    old "Nothing special."
-    new "Ничего особенного."
+    old "Just because."
+    new "Да просто так."
 
     old "There's something I want to ask Haruna right away..."
     new "Мне нужно кое-что спросить у Харуны, и поскорее…"
@@ -1614,28 +1614,28 @@ translate russian strings:
     old "You were looking at the night sky."
     new "Ты смотрела на ночное небо."
 
-    old "Couldn't sleep because of an all-nighter or something"
-    new "Не уснула из-за бессонной ночи или чего-то такого"
+    old "Did you stay up all night?"
+    new "Ты что, всю ночь не спала?"
 
-    old "Couldn't sleep because that female guest was on her mind"
-    new "Не уснула из-за мыслей о той гостье"
+    old "Were you up worrying about our guest?"
+    new "Не спалось из-за нашей гостьи?"
 
-    old "Couldn't sleep because she was keeping watch on me"
-    new "Не уснула из-за того, что следила за мной"
+    old "Were you up keeping an eye on me?"
+    new "Всю ночь за мной следила?"
 
     old "Shall we go catch him too?"
     new "Мы тоже пойдём его ловить?"
 
-    old "I'd like to eat breakfast"
+    old "I'd like some breakfast."
     new "Я бы позавтракал"
 
-    old "Going back to my room"
+    old "Go back to the room"
     new "Вернуться в комнату"
 
-    old "Not going back to my room"
-    new "Не возвращаться в комнату"
+    old "Stay in class"
+    new "Остаться на занятиях"
 
-    old "What should I do..."
+    old "What should I do…?"
     new "Как же поступить…"
 
     old "I was worried about Haruna"
@@ -1683,11 +1683,11 @@ translate russian strings:
     old "Do you want dinner too?{#ch2.4_m110a}"
     new "Ты тоже хочешь ужинать?{#ch2.4_m110a}"
 
-    old "Do you want me to say 'ahh' for you too?{#ch2.4_m110b}"
-    new "Ты тоже хочешь, чтобы я сказал «открой ротик»?{#ch2.4_m110b}"
+    old "Do you want me to feed you too?{#ch2.4_m110b}"
+    new "Тебя тоже с ложечки покормить?{#ch2.4_m110b}"
 
     old "Do you want to be laid up in bed too?{#ch2.4_m110c}"
-    new "Ты тоже хочешь быть прикованной к кровати?{#ch2.4_m110c}"
+    new "Тебе тоже хочется слечь?{#ch2.4_m110c}"
 
     old "I know.{#ch2.5_m1256a}"
     new "Я знаю.{#ch2.5_m1256a}"
@@ -1746,8 +1746,8 @@ translate russian strings:
     old "Just stay put, okay?{#ch2.5_m1276c}"
     new "Просто сиди тихо, ладно?"
 
-    old "Chase after Siesta{#ch2.5_m115a}"
-    new "Пойти за Сиестой"
+    old "Go with Siesta to look for Louise{#ch2.5_m115a}"
+    new "Пойти с Сиестой искать Луизу"
 
     old "Stay by Haruna's side{#ch2.5_m115b}"
     new "Остаться рядом с Харуной"
@@ -1799,11 +1799,11 @@ translate russian strings:
     old "Could you take the dishes back?"
     new "Отнесёшь посуду обратно?"
 
-    old "Bigger where, exactly?{#ch2.6_m1034a}"
-    new "Где именно стало больше?"
+    old "What exactly is supposed to grow?{#ch2.6_m1034a}"
+    new "И что именно должно вырасти?"
 
-    old "You don't have to push yourself.{#ch2.6_m1034b}"
-    new "Не нужно так себя напрягать."
+    old "You don't have to try so hard.{#ch2.6_m1034b}"
+    new "Зачем так стараться?"
 
     old "Give me some too.{#ch2.6_m1034c}"
     new "Дай и мне."

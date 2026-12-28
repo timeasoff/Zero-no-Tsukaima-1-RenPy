@@ -463,7 +463,7 @@ translate russian strings:
     new "Пусть Луиза меня простит, а я, пожалуй, прогуляюсь."
 
     old "Let's see what's written here… I suppose I'll just borrow it for a moment."
-    new "Что же тут написано… Пожалуй, одолжу-ка это на минутку."
+    new "Что же там написано? Дай-ка я на минутку возьму книжку."
 
     old "Looks like I don't know anyone here."
     new "Похоже, знакомых тут нет."
@@ -471,17 +471,17 @@ translate russian strings:
     old "Then again, I don't really have any business here. I suppose I should just head back."
     new "Впрочем, делать мне тут нечего. Пожалуй, пойду-ка обратно."
 
-    old "Ugh, this is so awkward… Or rather, I can't stand these gaps in the conversation!"
-    new "Ууух, как же неловко… Вернее, паузы в разговоре просто невыносимы!"
+    old "Ugh, this is awkward! How am I supposed to keep the conversation going?!"
+    new "Ух, как неловко! И о чём теперь говорить?!"
 
     old "Even though there's so much I want to ask, I just don't know where to start…"
     new "Хотя спросить хочется о многом, я даже не знаю, с чего начать…"
 
-    old "Waaah! Super awkward!"
-    new "Уа-а-а! Чертовски неловко!"
+    old "Aaargh! This is so awkward!"
+    new "А-а-а! Как же неловко!"
 
     old "Huh, why are you two agreeing all of a sudden?!"
-    new "Э-э, и чего вы вдруг сговорились?!"
+    new "Эй, с чего это вы вдруг так спелись?!"
 
     old "Can't be helped, I guess… We moved Siesta's bed into Louise's room, so now there are two beds. That's great, but…"
     new "Ничего не поделать… Перенесли кровать Сиесты в комнату Луизы — получилось две, и это хорошо, но…"
@@ -495,38 +495,38 @@ translate russian strings:
     old "Well, I did move back to the straw on my own, but… it feels kind of lonely…"
     new "Ладно, я ведь сам вернулся на солому… но как-то одиноко…"
 
-    old "Is that really true…"
-    new "Точно ли…"
+    old "Oh, really now…"
+    new "Ну да, как же…"
 
-    old "Wh— what!? That's really early! What's going on?"
-    new "Ч-что?! Это совсем рано! Что происходит?!"
+    old "What?! That's practically the crack of dawn! What's gotten into her?"
+    new "Ч-что?! Это ж ни свет ни заря! Что на неё нашло?"
 
-    old "Honestly, minding other people's eyes… What's wrong with Louise today?"
-    new "Совсем она волнуется из-за чужого взгляда… Что сегодня с Луизой не так?"
+    old "Since when does Louise care what other people think? What's gotten into her today?"
+    new "С каких это пор Луизу волнует, что подумают другие? Что на неё сегодня нашло?"
 
-    old "But for me, this class is boring. Hearing it won't make me able to use magic anyway."
-    new "Но для меня этот урок скучный. Даже если послушаю, магию всё равно не освою."
+    old "I'm bored out of my mind, though. It's not like listening to a lecture will teach me to cast spells."
+    new "А мне-то скука смертная. Сколько ни слушай, колдовать от этого не научишься."
 
     old "Come to think of it, how is Haruna doing?"
     new "Кстати, как там Харуна?"
 
-    old "I left her care to Siesta, but even Siesta can't check on her while she's at work…"
-    new "Я оставил заботу о ней Сиесте, но и Сиеста, пока на работе, не может за ней присмотреть…"
+    old "I left Siesta to look after her, but she can't keep an eye on her while she's working…"
+    new "Я, конечно, попросил Сиесту за ней приглядеть, но пока она на работе, Харуна ведь одна…"
 
     old "Hmm…{#ellip_006_b}"
     new "Хм…"
 
-    old "All right, now that that's decided, right away…"
-    new "Так, раз решено, то сразу же…"
+    old "Right, that settles it. No time like the present…"
+    new "Ну, решено. Чего тянуть…"
 
-    old "Still, I am worried. Maybe I'll go check on Haruna…"
-    new "Хотя сказал, но всё же волнуюсь. Может, сходить проведать Харуну…"
+    old "Easy for me to say… I'm still worried about Haruna. Maybe I'll go check on her after all…"
+    new "Сказать-то я сказал… А всё-таки тревожно за Харуну. Может, всё же сходить проведать её?.."
 
     old "I've decided to leave it to Siesta, so I'll just quietly listen to class."
     new "Раз уж решил оставить всё Сиесте, буду спокойно слушать урок."
 
-    old "Nope, I still don't understand a thing. If I can't use magic, I just can't get interested."
-    new "Нет, всё равно ничего не понимаю. Если не могу колдовать, интерес не появляется."
+    old "Nope, I still don't get a word of it. Hard to care about magic when you can't use it."
+    new "Нет, всё равно ни слова не понимаю. Как тут заинтересуешься магией, если сам колдовать не можешь?"
 
     old "I'm still worried. Maybe I'll go check on Haruna…"
     new "Всё-таки волнуюсь. Может, сходить проведать Харуну…"
@@ -537,23 +537,23 @@ translate russian strings:
     old "I've got a feeling I'm in for quite a scolding when I get back…"
     new "Ох, по возвращении мне, похоже, здорово влетит…"
 
-    old "I ended up taking quite a while. This might be more than just skipping a meal."
-    new "Я потратил довольно много времени. Похоже, одним пропущенным обедом не отделаюсь."
+    old "That took longer than I thought. I might get off lightly if all I lose is lunch…"
+    new "Что-то я задержался. Боюсь, одним пропущенным обедом не отделаюсь…"
 
-    old "Looks like Professor Colbert's class is still going. Maybe I'll slip in quietly…"
+    old "Looks like Mr. Colbert's still teaching. I'll just sneak back in…"
     new "Кажется, урок профессора Кольбера ещё идёт. Проберусь потихоньку…"
 
     old "Quietly… quietly…"
     new "Потихоньку… потихоньку…"
 
-    old "That Louise — she's forgotten the Queen told her not to tell anyone about the 'Void'!"
+    old "Louise has forgotten the Queen told her not to breathe a word about the Void!"
     new "Луиза забыла, что королева запретила ей кому-либо рассказывать о «Пустоте»!"
 
-    old "Aah, Kirche had to go and say something unnecessary…!"
-    new "А-ах, Кирхе вечно ляпнет что-нибудь лишнее…!"
+    old "Oh, great! Kirche just had to open her mouth!"
+    new "Ну вот, и надо же было Кирхе ляпнуть такое!"
 
-    old "Aah, they're getting more and more heated…!"
-    new "А-ах, они всё сильнее распаляются…!"
+    old "Oh no, now they're even more fired up!"
+    new "Ой, да они ещё пуще разошлись!"
 
     old "Good grief, is this part of a familiar's job too? …No, definitely not."
     new "Вот напасть, неужели и это входит в обязанности фамильяра? …Нет, точно нет."
@@ -562,31 +562,31 @@ translate russian strings:
     new "А-а-а, что же мне делать…!"
 
     old "In the end, we didn't find a single clue about the intruders."
-    new "В итоге мы не нашли ни одной улики о вторгшихся."
+    new "В конце концов мы так и не нашли ни единой зацепки, которая вывела бы нас на незваных гостей."
 
-    old "The ease with which the academy was infiltrated seems to be an issue — the teachers have started a meeting."
-    new "Лёгкость, с которой в академию проникли, кажется, стала проблемой — профессора начали совещание."
+    old "The teachers have called a meeting. Apparently they're worried about how easily the intruders got into the Academy."
+    new "Преподаватели собрались на совещание. Похоже, их встревожило, что в Академию так легко проникли посторонние."
 
-    old "So we're left not knowing the details after all. I just can't feel at ease."
-    new "Так что мы остались, не зная деталей. Я просто не могу чувствовать себя спокойно."
+    old "So we still don't know what really happened. That's going to bug me."
+    new "Так ничего толком и не выяснили. Ну и паршиво же на душе."
 
-    old "More than that, I'm bothered by how persistently those guys were after Haruna… I doubt they've given up after today."
-    new "Больше всего меня беспокоит, как настойчиво эти ребята охотились за Харуной… Я сомневаюсь, что они сдались после сегодняшнего дня."
+    old "What really worries me is how determined those guys are to get their hands on Haruna… I doubt today's little setback will stop them."
+    new "И всё же больше всего меня тревожит, с каким упорством эти типы охотятся за Харуной… Не думаю, что после сегодняшней неудачи они отступятся."
 
-    old "And if that bomb user comes back again, it won't be a joke."
-    new "И если этот бомбист вернётся снова, это уже не шутка."
+    old "And if that bomber comes back, we'll be in real trouble."
+    new "А уж если бомбист вернётся, нам точно будет не до смеха."
 
-    old "Now then. Even if I patrol, where should I start?"
-    new "Теперь. Даже если я патрулирую, с чего начать?"
+    old "Okay, so I'm on patrol. Where do I start?"
+    new "Так, в обход-то я пошёл. А с чего начать?"
 
-    old "Ah… having girls welcome me home can make me feel this happy."
-    new "Ах… когда девушки встречают меня дома, я могу чувствовать себя так счастливым."
+    old "Ah… I never knew it felt this good to come home to a welcome like that from the girls."
+    new "Эх, до чего же приятно, когда тебя дома вот так встречают девушки…"
 
     old "I-is that so?"
     new "П-правда?"
 
-    old "…It should be a warm atmosphere, but somehow the air feels strangely heavy."
-    new "…Это должна быть тёплая атмосфера, но почему-то воздух кажется странно тяжёлым."
+    old "…Everyone's being so polite. Why does it feel so tense in here?"
+    new "…Вроде бы так мило беседуют, а у меня аж мурашки по коже."
 
     old "If I get praised so openly, I'll get embarrassed."
     new "Если меня так открыто хвалят, я смущусь."
@@ -612,29 +612,29 @@ translate russian strings:
     old "Don't know why, but maybe she's in a bad mood. Or maybe I'm interrupting her reading."
     new "Не знаю почему, но, может, она не в духе. Или я мешаю её чтению."
 
-    old "I'm worried about Louise. That idiot definitely misunderstood something, got in a huff, and blew up."
+    old "I'm worried about Louise. She must've gotten the wrong idea about something, sulked, then blown up."
     new "Переживаю за Луизу. Она точно что-то не так поняла, надулась и взорвалась."
 
     old "But… I can't leave Haruna all alone right now… can I?"
     new "Но ведь нельзя оставить Харуну сейчас совсем одну…"
 
-    old "Ever since I came to this world, I haven't had a single acquaintance, or anyone willing to help me."
-    new "С тех пор как я попал в этот мир, у меня не было ни знакомых, ни того, кто мог бы помочь."
+    old "When Haruna came to this world, she didn't know a soul. There was no one to help her, either."
+    new "Ведь когда Харуна попала в этот мир, она тут никого не знала. И помочь ей было некому."
 
-    old "So having me around — someone she already knows — must really matter that much."
-    new "Значит, очень важно, чтобы рядом был я — уже знакомый человек."
+    old "No wonder it means so much to her to have a familiar face around."
+    new "Вот почему ей так важно, чтобы рядом был хоть кто-то знакомый. То есть я."
 
     old "I'll leave Louise to Siesta for now. She'll probably be fine."
-    new "Луизу пока оставлю Сиесте — наверное, она справится."
+    new "Пусть пока Сиеста разберётся с Луизой. Думаю, всё обойдётся."
 
-    old "Still, those two are taking their sweet time coming back…"
-    new "И всё же они вдвоём не возвращаются…"
+    old "What's keeping those two, anyway…?"
+    new "И где они обе так долго ходят?.."
 
     old "I wonder if Siesta can't find Louise?"
     new "Может, Сиеста так и не нашла Луизу?"
 
-    old "Or maybe it's Louise — she's stubborn in the oddest ways… She might not be able to make herself come back."
-    new "Или Луиза на редкость упрямая… Может, она уже не может заставить себя вернуться."
+    old "Or maybe it's Louise. She can be so stubborn about the strangest things… Maybe she wants to come back but can't bring herself to."
+    new "А может, дело в Луизе? Она ведь порой из-за такой ерунды упрётся… Небось и сама уже хочет вернуться, да гордость не позволяет."
 
     old "How far did that girl go anyway?"
     new "А куда это ушла?"
@@ -663,38 +663,38 @@ translate russian strings:
     old "The night sky here looks nothing like the one in Japan. Well, obviously."
     new "Звёздное небо тут совсем не как в Японии. Ну, это и так понятно."
 
-    old "Well then. I said all that, but where did Louise run off to?"
-    new "Ну что ж. Хоть я и наговорил, а куда это Луиза подевалась?"
+    old "Right… Easier said than done. Where did Louise get to, anyway?"
+    new "Так… Сказать-то я сказал, а где теперь искать Луизу?"
 
     old "Where did those two go? Louise I'd expect, but for Siesta to be gone too…"
     new "Куда это подевались обе? С Луизой ещё ладно, но чтобы и Сиеста не вернулась…"
 
-    old "Should I go look for them again? Maybe I'll swing by outside this time…"
-    new "Сходить поискать ещё раз? На этот раз загляну и на улицу…"
+    old "Should I go look for them again? Maybe I should check outside this time…"
+    new "Может, ещё раз сходить поискать? Теперь и снаружи всё обойду…"
 
-    old "An important talk between women…? That has a rather thrilling ring to it."
-    new "Важный разговор между женщинами…? Звучит даже как-то волнующе."
+    old "An important talk, just between girls… Sounds kind of exciting."
+    new "Важный разговор, да ещё и о девичьем… Звучит как-то волнующе."
 
-    old "Louise suddenly started being nice out of nowhere… Which somehow creeps me out — no, downright scares me."
-    new "Луиза ни с того ни с сего стала доброй… Это даже пугает — вернее, прям-таки жутко."
+    old "What's with Louise being so nice all of a sudden? It's kind of unsettling… Actually, it's downright scary."
+    new "С чего это Луиза вдруг так ласково заговорила? Даже не по себе как-то… Да что там, страшно!"
 
-    old "Still, rather than being in a good mood, she just seems… gracious."
-    new "Впрочем, это не столько хорошее расположение духа, сколько просто приветливость."
+    old "Come to think of it, Louise doesn't seem especially cheerful… She's just being awfully nice."
+    new "А ведь Луиза, похоже, вовсе не в таком уж хорошем настроении… Просто уж очень она любезна."
 
     old "If she's going to get along with Haruna, I couldn't ask for more, but…"
-    new "Раз уж она наладит отношения с Харуной, лучшего и не пожелаешь, но…"
+    new "Если они с Харуной поладят, лучшего и не пожелаешь, но…"
 
     old "I just hope nothing else strange happens."
     new "Лишь бы больше ничего странного не случилось."
 
-    old "Ugh, good grief… It's morning already?"
-    new "Ух, ну и ну… Уже утро?"
+    old "Ugh… Morning already?"
+    new "Ох… Уже утро?"
 
-    old "I feel like all I've done lately is get tired…"
-    new "Кажется, в последнее время я только и делаю, что устаю…"
+    old "I'm tired all the time lately…"
+    new "Что-то я в последнее время вечно усталый…"
 
-    old "Well then… what should I do now? Maybe I'll invite someone and go somewhere."
-    new "Что ж… что теперь? Может, кого-нибудь позвать и куда-нибудь сходить."
+    old "Now what…? Maybe I could ask someone out."
+    new "Ну, чем займёмся?.. Может, позвать кого-нибудь прогуляться?"
 
     old "Whew… Louise has it rough too, in her own way. I really do admire that grit of hers."
     new "Фух… И у Луизы трудности. За такое упрямство — уважаю, честно."
