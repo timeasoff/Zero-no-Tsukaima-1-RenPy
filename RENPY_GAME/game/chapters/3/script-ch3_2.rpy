@@ -35,7 +35,7 @@ label ch3_2:
     s "Ah, Siesta — you're off to work?"
 
     voice "ch3.2_si_003"
-    si "Ah, Saito-san. Pardon me."
+    si "Oh, Saito-san. Excuse me."
 
     voice "ch3.2_s_002"
     s "Good luck at work!"
@@ -43,7 +43,7 @@ label ch3_2:
     $ show_sprites(("s 1", "si 1 happy"))
 
     voice "ch3.2_si_004"
-    si "Yes, I will. Well then."
+    si "Thanks, I'll do my best. See you later."
 
     play sound sfx_0056
     $ show_sprites(("l 1",))
@@ -80,7 +80,7 @@ label ch3_2:
     ha "Yeah, I'm fine. Sorry for making you worry, Hiraga-kun."
 
     voice "ch3.2_s_007"
-    s "Glad to hear it… Don't push yourself. There are no classes anyway, so take it easy."
+    s "Glad to hear it… Don't push yourself. You don't have to go to class, so take it easy."
 
     $ show_sprites(("ha 3 shy", "s 1"))
 
@@ -90,7 +90,7 @@ label ch3_2:
     $ show_sprites(("l 1", "s 1"))
 
     voice "ch3.2_l_004"
-    l "Uuuugh."
+    l "Grrrr…"
 
     voice "ch3.2_s_008"
     s "What's wrong, Louise?"
@@ -108,12 +108,12 @@ label ch3_2:
             $ show_sprites(("l 1 angry", "s 1 sad"))
 
             voice "ch3.2_l_005"
-            l "O-of course not! I was just humming a little."
+            l "O-of course not! I just growled a little."
 
             $ show_sprites(("l 1 angry", "s 1"))
 
             voice "ch3.2_s_010"
-            s "You wouldn't just hum for no reason, right?"
+            s "You wouldn't growl like that for no reason, would you?"
 
             $ show_sprites(("l 1", "s 1"))
 
@@ -148,12 +148,12 @@ label ch3_2:
             $ show_sprites(("l 1 angry", "s 3 sad"))
 
             voice "ch3.2_s_013"
-            s "Nah. Just a feeling."
+            s "Oh, just a feeling."
 
             $ show_sprites(("l 1", "s 3 sad"))
 
             voice "ch3.2_l_009"
-            l "Don't go deciding how someone feels just on a whim."
+            l "Don't assume you know how I feel just because you've got a hunch!"
             # [好感度] ルイズ -10
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
@@ -175,7 +175,7 @@ label ch3_2:
             $ show_sprites(("l 1 angry", "s 1 sad"))
 
             voice "ch3.2_l_010"
-            l "It's not like I'm starving like you. Don't lump me in with you!"
+            l "I'm not a glutton like you. Don't lump me in with you!"
             # [好感度] ルイズ -20
             $ update_sympathy(-20, char_key="louise")
             $ tndl(-30)
@@ -193,7 +193,7 @@ label ch3_151:
     $ show_sprites(("l 3", "s 1"))
 
     voice "ch3.2_l_011"
-    l "Well then, I've got things to do, so I'm heading out first. Saito, come to the classroom after."
+    l "Well, I've got something to take care of, so I'll go on ahead. Saito, meet me in class later."
 
     $ show_sprites(("l 3", "s 3 sad"))
 
@@ -203,17 +203,17 @@ label ch3_151:
     $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.2_l_012"
-    l "…A-anyway, you don't have to come, Saito!"
+    l "…A-anyway, you're not coming with me, Saito!"
 
     $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch3.2_s_018"
-    s "That's not even a reason."
+    s "That doesn't explain anything."
 
     $ show_sprites(("l 3 angry", "s 1 sad"))
 
     voice "ch3.2_l_013"
-    l "And you, Haruna! You're a patient, so you'd better stay put and rest, okay!?"
+    l "And Haruna! You're sick, so you'd better stay in bed and rest, understood!?"
 
     play sound sfx_0057
     $ ps2_wait_se0()
@@ -227,7 +227,7 @@ label ch3_151:
     $ show_sprites(("ha 3 sad", "s 1"))
 
     voice "ch3.2_s_019"
-    s "Louise — she's worried about Haruna, in her own way, isn't she."
+    s "I guess Louise really is worried about Haruna after all."
 
     voice "ch3.2_ha_004"
     ha "Do you think so…"
@@ -245,7 +245,7 @@ label ch3_151:
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.2_s_021"
-    s "Still — what do you suppose Louise is up to?"
+    s "Still, I wonder what Louise has to take care of…"
 
     jump ch3_152
 
@@ -257,7 +257,7 @@ label ch3_152:
     $ show_sprites(("l 1 angry", "si 1"))
 
     voice "ch3.2_l_014"
-    l "Grr, this is no fun! For all that he's my familiar, all he does is fuss over Haruna!!"
+    l "Ugh, this is so unfair! He's supposed to be my familiar, but all he does is fuss over Haruna!!"
 
     voice "ch3.2_l_015"
     l "Siesta, you think so too, right?"
@@ -270,7 +270,7 @@ label ch3_152:
     $ show_sprites(("l 1 angry", "si 4 shy"))
 
     voice "ch3.2_si_006"
-    si "But maybe I'm a little happy about it. Thanks to that I got to sleep next to Saito-san… …Hehe."
+    si "Still, I suppose I'm a little glad she did. I got to sleep next to Saito-san, after all… Hehe…"
 
     $ show_sprites(("l 1", "si 4 shy"))
 
@@ -285,10 +285,10 @@ label ch3_152:
     $ show_sprites(("l 1 angry", "si 1"))
 
     voice "ch3.2_l_017"
-    l "Unforgivable~! Saito didn't have to get taken in by Haruna's little feigned illness like that!!"
+    l "I can't stand it! How could Saito fall for that act of Haruna's!? It's so obvious she's faking it!"
 
     voice "ch3.2_si_008"
-    si "Miss Vallière. I believe we should make Haruna-san confess that she's faking."
+    si "Miss Vallière, I'd like Haruna-san to admit she's only pretending to be sick."
 
     $ show_sprites(("l 1", "si 1"))
 
@@ -298,7 +298,7 @@ label ch3_152:
     $ show_sprites(("l 1", "si 1 sad"))
 
     voice "ch3.2_si_009"
-    si "Do you think so? In the end, it's someone else's illness. There's no way others could tell."
+    si "Do you think so? She's the one who's ill, after all. How could anyone else know for sure?"
 
     $ show_sprites(("l 3 happy", "si 1 sad"))
 
@@ -318,7 +318,7 @@ label ch3_152:
     $ show_sprites(("l 1 happy", "si 1"))
 
     voice "ch3.2_si_011"
-    si "What if we…….……how does that sound?"
+    si "What if we… … … How does that sound?"
 
     $ show_sprites(("l 3 happy", "si 1"))
 
@@ -331,7 +331,7 @@ label ch3_152:
     $ show_sprites(("l 1 happy", "si 1"))
 
     voice "ch3.2_l_022"
-    l "Nfufufufu… Just you watch, Haruna! I'll expose your fake illness completely, I swear it~!!"
+    l "Heh heh heh… Just you wait, Haruna! I'll prove you're only pretending to be sick!"
 
     jump ch3_153
 
@@ -343,7 +343,7 @@ label ch3_153:
 
     th "As always, I have no idea what the lesson's about."
 
-    th "Nobles who sit through lessons like this every day really have it tough. Well, I mostly sleep through it myself, but…"
+    th "Must be tough being a noble, sitting through this every day. Me, I sleep through most of it…"
 
     th "But Louise seems to be enjoying today's lesson an awful lot. Did something fun happen or what?"
 
@@ -360,7 +360,7 @@ label ch3_153:
     $ show_sprites(("l 1 angry", "s 1"))
 
     voice "ch3.2_l_024"
-    l "Ghk. N-nothing at all!"
+    l "Eep! N-nothing at all!"
 
     $ show_sprites(("l 1 angry", "s 3 sad"))
 
@@ -388,7 +388,7 @@ label ch3_153:
             $ show_sprites(("l 1", "s 3 sad"))
 
             voice "ch3.2_s_025"
-            s "I mean… she's probably fine."
+            s "Not really… I mean, she's probably fine."
 
             $ show_sprites(("l 1 happy", "s 3 sad"))
 
@@ -401,7 +401,7 @@ label ch3_153:
             $ show_sprites(("l 1 happy", "s 1"))
 
             voice "ch3.2_s_026"
-            s "What's there to be serious about? She's sleeping in your room, so there's no problem, right?"
+            s "Of course I do. She's asleep in your room. What could go wrong?"
 
             voice "ch3.2_s_027"
             s "Besides, Siesta said she'd look after her whenever she has free time…"
@@ -423,7 +423,7 @@ label ch3_153:
             $ show_sprites(("l 1 angry", "s 3 sad"))
 
             voice "ch3.2_l_029"
-            l "Muuu…"
+            l "Uuugh…"
 
             $ show_sprites(("l 1 angry", "s 1"))
 
@@ -451,7 +451,7 @@ label ch3_153:
             $ show_sprites(("l 1 angry", "s 1"))
 
             voice "ch3.2_s_032"
-            s "Hm? What's wrong, glaring at me like that?"
+            s "Huh? What's wrong? Why are you glaring at me like that?"
 
             $ show_sprites(("l 1", "s 1"))
 
@@ -463,12 +463,12 @@ label ch3_153:
 
             jump ch3_157
 
-        "Yeah, it does bug me.{#ch3_m153c}":
+        "Yeah, I am worried about her.{#ch3_m153c}":
             # ==== SCENE 156 ====
             $ show_sprites(("l 1", "s 1"))
 
             voice "ch3.2_s_033"
-            s "Yeah… you're right, it does bug me."
+            s "Yeah, you're right. I am worried about her."
 
             $ show_sprites(("l 1 angry", "s 1"))
 
@@ -478,7 +478,7 @@ label ch3_153:
             $ show_sprites(("l 1 angry", "s 3"))
 
             voice "ch3.2_s_034"
-            s "To Haruna, I'm the only person she knows in this world — I've got to look after her."
+            s "I'm the only person Haruna knows in this world. I've got to look after her."
 
             $ show_sprites(("l 1 angry", "s 1"))
 
@@ -503,7 +503,7 @@ label ch3_157:
     $ show_sprites(("l 1 sad", "s 1 sad"))
 
     voice "ch3.2_l_035"
-    l "Nope, you didn't say anything."
+    l "No, you didn't say anything wrong."
 
     # Конец урока: [msgoff] + [BG stage hide] + повторный [TRANS crossfade]
     # того же фона (сцена 23) — пауза во времени
@@ -518,7 +518,7 @@ label ch3_157:
     $ show_sprites("s 3 sad")
 
     voice "ch3.2_s_038"
-    s "Huh? Where did Louise go? She up and ditched me without saying a word…"
+    s "Huh? Where'd Louise go? She just went and left me behind…"
 
     th "Now then, what should I do…"
 

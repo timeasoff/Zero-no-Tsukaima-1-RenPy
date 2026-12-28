@@ -7,23 +7,23 @@ testsuite qa_i18n_dialog_russian_ch3:
         exit
 
     testcase d_0000:
-        description "chapters/3/script-ch3_1.rpy:16 Нн… нмм… Ах, светло."
+        description "chapters/3/script-ch3_1.rpy:16 М-м… Ух, как ярко…"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Нн… нмм… Ах, светло." timeout 60.0
-        assert "Нн… нмм… Ах, светло."
+        advance until "М-м… Ух, как ярко…" timeout 60.0
+        assert "М-м… Ух, как ярко…"
     testcase d_0001:
-        description "chapters/3/script-ch3_1.rpy:22 Ха… Утро снова наступило…"
+        description "chapters/3/script-ch3_1.rpy:22 Эх… Вот и опять утро…"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Ха… Утро снова наступило…" timeout 60.0
-        assert "Ха… Утро снова наступило…"
+        advance until "Эх… Вот и опять утро…" timeout 60.0
+        assert "Эх… Вот и опять утро…"
     testcase d_0002:
         description "chapters/3/script-ch3_1.rpy:26 Утренний свет ничем не отличается от японско"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Утренний свет ничем не отличается от японского…" timeout 60.0
-        assert "Утренний свет ничем не отличается от японского…"
+        advance until "А ведь солнце по утрам светит совсем как в Японии…" timeout 60.0
+        assert "А ведь солнце по утрам светит совсем как в Японии…"
     testcase d_0003:
         description "chapters/3/script-ch3_1.rpy:29 Когда же я привыкну к жизни в этом мире…"
         $ qa_reset_state()
@@ -34,8 +34,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:33 Но всё в порядке. Сейчас рядом со мной Хираг"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Но всё в порядке. Сейчас рядом со мной Хирага-кун…!?" timeout 60.0
-        assert "Но всё в порядке. Сейчас рядом со мной Хирага-кун…!?"
+        advance until "Но ничего. Ведь теперь со мной рядом Хирага-кун…!?" timeout 60.0
+        assert "Но ничего. Ведь теперь со мной рядом Хирага-кун…!?"
     testcase d_0005:
         description "chapters/3/script-ch3_1.rpy:37 Э…?"
         $ qa_reset_state()
@@ -46,8 +46,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:44 Почему Хирага-кун спит между Луиза-сан и Сие"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Почему Хирага-кун спит между Луиза-сан и Сиеста-сан!? Он же вроде бы спал на полу?!" timeout 60.0
-        assert "Почему Хирага-кун спит между Луиза-сан и Сиеста-сан!? Он же вроде бы спал на полу?!"
+        advance until "Почему Хирага-кун спит между Луизой-сан и Сиестой-сан!? Он же вроде на полу спал?" timeout 60.0
+        assert "Почему Хирага-кун спит между Луизой-сан и Сиестой-сан!? Он же вроде на полу спал?"
     testcase d_0007:
         description "chapters/3/script-ch3_1.rpy:47 Просыпайся, просыпайся! Хирага-кун, просыпай"
         $ qa_reset_state()
@@ -61,11 +61,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "А-а! А-а-а!? Что происходит!?" timeout 60.0
         assert "А-а! А-а-а!? Что происходит!?"
     testcase d_0009:
-        description "chapters/3/script-ch3_1.rpy:60 Ну и что такое? Какая же ты шумная…"
+        description "chapters/3/script-ch3_1.rpy:60 Ну что ещё? Чего так шуметь-то…"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Ну и что такое? Какая же ты шумная…" timeout 60.0
-        assert "Ну и что такое? Какая же ты шумная…"
+        advance until "Ну что ещё? Чего так шуметь-то…" timeout 60.0
+        assert "Ну что ещё? Чего так шуметь-то…"
     testcase d_0010:
         description "chapters/3/script-ch3_1.rpy:64 …А, доброе утро."
         $ qa_reset_state()
@@ -82,26 +82,26 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:73 Почему? Да это же очевидно. Сайто — мой фами"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Почему? Да это же очевидно. Сайто — мой фамильяр, так что спать вместе — само собой разумеется." timeout 60.0
-        assert "Почему? Да это же очевидно. Сайто — мой фамильяр, так что спать вместе — само собой разумеется."
+        advance until "Почему? А сама-то как думаешь? Сайто — мой фамильяр. Конечно, мы спим вместе." timeout 60.0
+        assert "Почему? А сама-то как думаешь? Сайто — мой фамильяр. Конечно, мы спим вместе."
     testcase d_0013:
         description "chapters/3/script-ch3_1.rpy:75 О чём это Луиза говорит… Вчера-то она сама с"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "О чём это Луиза говорит… Вчера-то она сама силой втянула меня в кровать…" timeout 60.0
-        assert "О чём это Луиза говорит… Вчера-то она сама силой втянула меня в кровать…"
+        advance until "Чего это Луиза несёт? Сама же вчера силком затащила меня в постель…" timeout 60.0
+        assert "Чего это Луиза несёт? Сама же вчера силком затащила меня в постель…"
     testcase d_0014:
         description "chapters/3/script-ch3_1.rpy:77 Хуже того — и Луиза, и Сиеста требуют, чтобы"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Хуже того — и Луиза, и Сиеста требуют, чтобы я подкладывал им руку под голову…" timeout 60.0
-        assert "Хуже того — и Луиза, и Сиеста требуют, чтобы я подкладывал им руку под голову…"
+        advance until "Да ещё и Луиза с Сиестой обе потребовали, чтобы я подставил им руки вместо подушек…" timeout 60.0
+        assert "Да ещё и Луиза с Сиестой обе потребовали, чтобы я подставил им руки вместо подушек…"
     testcase d_0015:
-        description "chapters/3/script-ch3_1.rpy:79 Спасибо им, рука болит невыносимо, но…"
+        description "chapters/3/script-ch3_1.rpy:79 Теперь у меня руки просто отваливаются…"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Спасибо им, рука болит невыносимо, но…" timeout 60.0
-        assert "Спасибо им, рука болит невыносимо, но…"
+        advance until "Теперь у меня руки просто отваливаются…" timeout 60.0
+        assert "Теперь у меня руки просто отваливаются…"
     testcase d_0016:
         description "chapters/3/script-ch3_1.rpy:82 Т-тогда почему Сиеста-сан здесь!?"
         $ qa_reset_state()
@@ -112,14 +112,14 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:86 Я изначально решила спать на одной кровати с"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Я изначально решила спать на одной кровати с мадемуазель Вальер, так что, по-моему, проблемы нет." timeout 60.0
-        assert "Я изначально решила спать на одной кровати с мадемуазель Вальер, так что, по-моему, проблемы нет."
+        advance until "Я с самого начала собиралась спать в одной постели с мадемуазель Вальер. По-моему, всё в порядке." timeout 60.0
+        assert "Я с самого начала собиралась спать в одной постели с мадемуазель Вальер. По-моему, всё в порядке."
     testcase d_0018:
         description "chapters/3/script-ch3_1.rpy:90 Даже если кровать большая, если спать втроём"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Даже если кровать большая, если спать втроём, Хирага-кун всё равно мешает, да?" timeout 60.0
-        assert "Даже если кровать большая, если спать втроём, Хирага-кун всё равно мешает, да?"
+        advance until "Какой бы большой ни была кровать, втроём ведь тесно. Тебе же тоже было неудобно, Хирага-кун?" timeout 60.0
+        assert "Какой бы большой ни была кровать, втроём ведь тесно. Тебе же тоже было неудобно, Хирага-кун?"
     testcase d_0019:
         description "chapters/3/script-ch3_1.rpy:94 А? Я…"
         $ qa_reset_state()
@@ -127,17 +127,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "А? Я…" timeout 60.0
         assert "А? Я…"
     testcase d_0020:
-        description "chapters/3/script-ch3_1.rpy:101 Я и не думал, что это проблема."
+        description "chapters/3/script-ch3_1.rpy:101 А мне было нормально."
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Я и не думал, что это проблема." timeout 60.0
-        assert "Я и не думал, что это проблема."
+        advance until "А мне было нормально." timeout 60.0
+        assert "А мне было нормально."
     testcase d_0021:
         description "chapters/3/script-ch3_1.rpy:105 Даже если втроём — сам факт, что можно спать"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Даже если втроём — сам факт, что можно спать на кровати, для меня уже счастье." timeout 60.0
-        assert "Даже если втроём — сам факт, что можно спать на кровати, для меня уже счастье."
+        advance until "Да хоть и втроём! Я уже счастлив, что сплю на кровати." timeout 60.0
+        assert "Да хоть и втроём! Я уже счастлив, что сплю на кровати."
     testcase d_0022:
         description "chapters/3/script-ch3_1.rpy:110 Сайто-сан…"
         $ qa_reset_state()
@@ -157,29 +157,29 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Хирага-кун…" timeout 60.0
         assert "Хирага-кун…"
     testcase d_0025:
-        description "chapters/3/script-ch3_1.rpy:121 А? Все смотрят на меня с жалостью…"
+        description "chapters/3/script-ch3_1.rpy:121 А? Чего это все смотрят на меня с такой жалостью…"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "А? Все смотрят на меня с жалостью…" timeout 60.0
-        assert "А? Все смотрят на меня с жалостью…"
+        advance until "А? Чего это все смотрят на меня с такой жалостью…" timeout 60.0
+        assert "А? Чего это все смотрят на меня с такой жалостью…"
     testcase d_0026:
         description "chapters/3/script-ch3_1.rpy:129 Теперь, когда так сказали — пожалуй, тесно б"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Теперь, когда так сказали — пожалуй, тесно было." timeout 60.0
-        assert "Теперь, когда так сказали — пожалуй, тесно было."
+        advance until "Хотя да, пожалуй, было тесновато." timeout 60.0
+        assert "Хотя да, пожалуй, было тесновато."
     testcase d_0027:
-        description "chapters/3/script-ch3_1.rpy:132 Как я и думала — это проблема, верно!"
+        description "chapters/3/script-ch3_1.rpy:132 Вот видишь! Тебе же было неудобно!"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Как я и думала — это проблема, верно!" timeout 60.0
-        assert "Как я и думала — это проблема, верно!"
+        advance until "Вот видишь! Тебе же было неудобно!" timeout 60.0
+        assert "Вот видишь! Тебе же было неудобно!"
     testcase d_0028:
         description "chapters/3/script-ch3_1.rpy:136 Но это не моя кровать, так что тесно или про"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Но это не моя кровать, так что тесно или просторно — решать не мне." timeout 60.0
-        assert "Но это не моя кровать, так что тесно или просторно — решать не мне."
+        advance until "Но кровать-то не моя, куда уж мне жаловаться, что места мало." timeout 60.0
+        assert "Но кровать-то не моя, куда уж мне жаловаться, что места мало."
     testcase d_0029:
         description "chapters/3/script-ch3_1.rpy:140 Ну, я спал на соломе, так что, наверное, мог"
         $ qa_reset_state()
@@ -187,17 +187,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Ну, я спал на соломе, так что, наверное, могу спать где угодно. Аха-ха-ха…" timeout 60.0
         assert "Ну, я спал на соломе, так что, наверное, могу спать где угодно. Аха-ха-ха…"
     testcase d_0030:
-        description "chapters/3/script-ch3_1.rpy:144 Т-так это…"
+        description "chapters/3/script-ch3_1.rpy:144 А-а, вот как…"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Т-так это…" timeout 60.0
-        assert "Т-так это…"
+        advance until "А-а, вот как…" timeout 60.0
+        assert "А-а, вот как…"
     testcase d_0031:
-        description "chapters/3/script-ch3_1.rpy:153 Как насчёт попробовать поспать вчетвером?"
+        description "chapters/3/script-ch3_1.rpy:153 А давайте попробуем спать вчетвером?"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Как насчёт попробовать поспать вчетвером?" timeout 60.0
-        assert "Как насчёт попробовать поспать вчетвером?"
+        advance until "А давайте попробуем спать вчетвером?" timeout 60.0
+        assert "А давайте попробуем спать вчетвером?"
     testcase d_0032:
         description "chapters/3/script-ch3_1.rpy:157 Ха?"
         $ qa_reset_state()
@@ -205,29 +205,29 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Ха?" timeout 60.0
         assert "Ха?"
     testcase d_0033:
-        description "chapters/3/script-ch3_1.rpy:163 Мадемуазель Вальер. Сайто-сан, Сайто-сан!!"
+        description "chapters/3/script-ch3_1.rpy:163 Мадемуазель Вальер! Сайто-сан… Сайто-сан!!"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Мадемуазель Вальер. Сайто-сан, Сайто-сан!!" timeout 60.0
-        assert "Мадемуазель Вальер. Сайто-сан, Сайто-сан!!"
+        advance until "Мадемуазель Вальер! Сайто-сан… Сайто-сан!!" timeout 60.0
+        assert "Мадемуазель Вальер! Сайто-сан… Сайто-сан!!"
     testcase d_0034:
         description "chapters/3/script-ch3_1.rpy:169 Погоди-ка. Мы же ещё втроём помещались на кр"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Погоди-ка. Мы же ещё втроём помещались на кровати, да?" timeout 60.0
-        assert "Погоди-ка. Мы же ещё втроём помещались на кровати, да?"
+        advance until "Да погодите вы! Мы же втроём легли, а места ещё сколько осталось!" timeout 60.0
+        assert "Да погодите вы! Мы же втроём легли, а места ещё сколько осталось!"
     testcase d_0035:
-        description "chapters/3/script-ch3_1.rpy:173 Я подумал, может, и вчетвером попробовать…"
+        description "chapters/3/script-ch3_1.rpy:173 Я и подумал, может, и вчетвером поместимся…"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Я подумал, может, и вчетвером попробовать…" timeout 60.0
-        assert "Я подумал, может, и вчетвером попробовать…"
+        advance until "Я и подумал, может, и вчетвером поместимся…" timeout 60.0
+        assert "Я и подумал, может, и вчетвером поместимся…"
     testcase d_0036:
-        description "chapters/3/script-ch3_1.rpy:177 Хирага-кун, ты хуже всех!"
+        description "chapters/3/script-ch3_1.rpy:177 Хирага-кун, ну ты и гад!"
         $ qa_reset_state()
         run Jump("ch3")
-        advance until "Хирага-кун, ты хуже всех!" timeout 60.0
-        assert "Хирага-кун, ты хуже всех!"
+        advance until "Хирага-кун, ну ты и гад!" timeout 60.0
+        assert "Хирага-кун, ну ты и гад!"
     testcase d_0037:
         description "chapters/3/script-ch3_1.rpy:182 Ч-что!? …А?"
         $ qa_reset_state()
@@ -238,38 +238,38 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:193 Вот видишь? Я же говорила. Скажу, что можно "
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Вот видишь? Я же говорила. Скажу, что можно — значит, можно." timeout 60.0
-        assert "Вот видишь? Я же говорила. Скажу, что можно — значит, можно."
+        advance until "Вот видишь? Я же говорила. Раз я сказала, что можно, значит, можно." timeout 60.0
+        assert "Вот видишь? Я же говорила. Раз я сказала, что можно, значит, можно."
     testcase d_0039:
         description "chapters/3/script-ch3_1.rpy:197 Именно, Харуна-сан. Мы ведь живём в комнате "
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Именно, Харуна-сан. Мы ведь живём в комнате мадемуазель Вальер как прихлебатели." timeout 60.0
-        assert "Именно, Харуна-сан. Мы ведь живём в комнате мадемуазель Вальер как прихлебатели."
+        advance until "Именно, Харуна-сан. Мадемуазель Вальер и так приютила нас у себя." timeout 60.0
+        assert "Именно, Харуна-сан. Мадемуазель Вальер и так приютила нас у себя."
     testcase d_0040:
         description "chapters/3/script-ch3_1.rpy:200 Не стоит слишком много себе позволять, верно"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Не стоит слишком много себе позволять, верно?" timeout 60.0
-        assert "Не стоит слишком много себе позволять, верно?"
+        advance until "Нам ли ещё привередничать?" timeout 60.0
+        assert "Нам ли ещё привередничать?"
     testcase d_0041:
-        description "chapters/3/script-ch3_1.rpy:205 Разве это роскошь?"
+        description "chapters/3/script-ch3_1.rpy:205 И это называется привередничать?"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Разве это роскошь?" timeout 60.0
-        assert "Разве это роскошь?"
+        advance until "И это называется привередничать?" timeout 60.0
+        assert "И это называется привередничать?"
     testcase d_0042:
-        description "chapters/3/script-ch3_1.rpy:209 Ещё какая роскошь!"
+        description "chapters/3/script-ch3_1.rpy:209 А как же! Ещё как!"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Ещё какая роскошь!" timeout 60.0
-        assert "Ещё какая роскошь!"
+        advance until "А как же! Ещё как!" timeout 60.0
+        assert "А как же! Ещё как!"
     testcase d_0043:
-        description "chapters/3/script-ch3_1.rpy:214 Гораздо важнее — Харуна!"
+        description "chapters/3/script-ch3_1.rpy:214 Ладно, хватит об этом! Харуна!"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Гораздо важнее — Харуна!" timeout 60.0
-        assert "Гораздо важнее — Харуна!"
+        advance until "Ладно, хватит об этом! Харуна!" timeout 60.0
+        assert "Ладно, хватит об этом! Харуна!"
     testcase d_0044:
         description "chapters/3/script-ch3_1.rpy:218 Д-да."
         $ qa_reset_state()
@@ -289,47 +289,47 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Да, но…" timeout 60.0
         assert "Да, но…"
     testcase d_0047:
-        description "chapters/3/script-ch3_1.rpy:227 Тогда тебе надо как следует выспаться!"
+        description "chapters/3/script-ch3_1.rpy:227 Так почему ты не в постели?"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Тогда тебе надо как следует выспаться!" timeout 60.0
-        assert "Тогда тебе надо как следует выспаться!"
+        advance until "Так почему ты не в постели?" timeout 60.0
+        assert "Так почему ты не в постели?"
     testcase d_0048:
         description "chapters/3/script-ch3_1.rpy:231 Именно, Харуна-сан. Без полноценного сна даж"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Именно, Харуна-сан. Без полноценного сна даже болезнь, что проходит сама, не пойдёт на поправку." timeout 60.0
-        assert "Именно, Харуна-сан. Без полноценного сна даже болезнь, что проходит сама, не пойдёт на поправку."
+        advance until "Верно, Харуна-сан. Если не отлежитесь как следует, даже лёгкая болезнь может затянуться." timeout 60.0
+        assert "Верно, Харуна-сан. Если не отлежитесь как следует, даже лёгкая болезнь может затянуться."
     testcase d_0049:
-        description "chapters/3/script-ch3_1.rpy:235 Уф. Д-да… Буду сидеть смирно."
+        description "chapters/3/script-ch3_1.rpy:235 Ой. Д-да, вы правы… Буду лежать смирно."
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Уф. Д-да… Буду сидеть смирно." timeout 60.0
-        assert "Уф. Д-да… Буду сидеть смирно."
+        advance until "Ой. Д-да, вы правы… Буду лежать смирно." timeout 60.0
+        assert "Ой. Д-да, вы правы… Буду лежать смирно."
     testcase d_0050:
-        description "chapters/3/script-ch3_1.rpy:240 Ну же, не церемонься — спи, спи!"
+        description "chapters/3/script-ch3_1.rpy:240 Ну же, не стесняйся! Ложись, ложись!"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Ну же, не церемонься — спи, спи!" timeout 60.0
-        assert "Ну же, не церемонься — спи, спи!"
+        advance until "Ну же, не стесняйся! Ложись, ложись!" timeout 60.0
+        assert "Ну же, не стесняйся! Ложись, ложись!"
     testcase d_0051:
-        description "chapters/3/script-ch3_1.rpy:244 Именно. Не ляжешь — вредно для здоровья—"
+        description "chapters/3/script-ch3_1.rpy:244 Вот именно. Вам лучше прилечь, а то ещё хуже станет."
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Именно. Не ляжешь — вредно для здоровья—" timeout 60.0
-        assert "Именно. Не ляжешь — вредно для здоровья—"
+        advance until "Вот именно. Вам лучше прилечь, а то ещё хуже станет." timeout 60.0
+        assert "Вот именно. Вам лучше прилечь, а то ещё хуже станет."
     testcase d_0052:
         description "chapters/3/script-ch3_1.rpy:246 …Почему это? Обе улыбаются, а мне становится"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "…Почему это? Обе улыбаются, а мне становится страшно." timeout 60.0
-        assert "…Почему это? Обе улыбаются, а мне становится страшно."
+        advance until "…И чего мне так не по себе? Обе ведь улыбаются…" timeout 60.0
+        assert "…И чего мне так не по себе? Обе ведь улыбаются…"
     testcase d_0053:
-        description "chapters/3/script-ch3_1.rpy:250 Ничего себе, женщины — страшное дело…"
+        description "chapters/3/script-ch3_1.rpy:250 Да уж, женщины — страшная сила…"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Ничего себе, женщины — страшное дело…" timeout 60.0
-        assert "Ничего себе, женщины — страшное дело…"
+        advance until "Да уж, женщины — страшная сила…" timeout 60.0
+        assert "Да уж, женщины — страшная сила…"
     testcase d_0054:
         description "chapters/3/script-ch3_1.rpy:254 Ты что-то сказал?"
         $ qa_reset_state()
@@ -346,56 +346,56 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:266 С тех пор как Сиеста и Харуна стали приходит"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "С тех пор как Сиеста и Харуна стали приходить в комнату Луизы, стало привычкой ждать снаружи, пока они переодеваются." timeout 60.0
-        assert "С тех пор как Сиеста и Харуна стали приходить в комнату Луизы, стало привычкой ждать снаружи, пока они переодеваются."
+        advance until "С тех пор как Сиеста и Харуна поселились у Луизы, я каждый день жду в коридоре, пока они переоденутся." timeout 60.0
+        assert "С тех пор как Сиеста и Харуна поселились у Луизы, я каждый день жду в коридоре, пока они переоденутся."
     testcase d_0057:
         description "chapters/3/script-ch3_1.rpy:269 А в чём же была моя роль всё это время, пока"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "А в чём же была моя роль всё это время, пока я помогал Луизе переодеваться…" timeout 60.0
-        assert "А в чём же была моя роль всё это время, пока я помогал Луизе переодеваться…"
+        advance until "А ведь раньше я сам помогал Луизе одеваться… За кого она меня тогда принимала?" timeout 60.0
+        assert "А ведь раньше я сам помогал Луизе одеваться… За кого она меня тогда принимала?"
     testcase d_0058:
-        description "chapters/3/script-ch3_1.rpy:272 Привет. Что ты делаешь в таком месте?"
+        description "chapters/3/script-ch3_1.rpy:272 Приветствую! А ты что здесь делаешь?"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Привет. Что ты делаешь в таком месте?" timeout 60.0
-        assert "Привет. Что ты делаешь в таком месте?"
+        advance until "Приветствую! А ты что здесь делаешь?" timeout 60.0
+        assert "Приветствую! А ты что здесь делаешь?"
     testcase d_0059:
-        description "chapters/3/script-ch3_1.rpy:276 М?… А, это ты, Гиш."
+        description "chapters/3/script-ch3_1.rpy:276 М? А, это ты, Гиш."
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "М?… А, это ты, Гиш." timeout 60.0
-        assert "М?… А, это ты, Гиш."
+        advance until "М? А, это ты, Гиш." timeout 60.0
+        assert "М? А, это ты, Гиш."
     testcase d_0060:
-        description "chapters/3/script-ch3_1.rpy:280 «Что значит „что“» — ты вдруг груб."
+        description "chapters/3/script-ch3_1.rpy:280 «А, это ты»? Что за невежливое приветствие!"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "«Что значит „что“» — ты вдруг груб." timeout 60.0
-        assert "«Что значит „что“» — ты вдруг груб."
+        advance until "«А, это ты»? Что за невежливое приветствие!" timeout 60.0
+        assert "«А, это ты»? Что за невежливое приветствие!"
     testcase d_0061:
         description "chapters/3/script-ch3_1.rpy:284 …Ладно. Аристократ не вспыхивает по пустякам"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "…Ладно. Аристократ не вспыхивает по пустякам. Благодарите за мою снисходительность." timeout 60.0
-        assert "…Ладно. Аристократ не вспыхивает по пустякам. Благодарите за мою снисходительность."
+        advance until "…Впрочем, ладно. Аристократ не станет сердиться по пустякам. Будь благодарен мне за великодушие." timeout 60.0
+        assert "…Впрочем, ладно. Аристократ не станет сердиться по пустякам. Будь благодарен мне за великодушие."
     testcase d_0062:
         description "chapters/3/script-ch3_1.rpy:288 Да-да, спасибо-спасибо… Кстати, а что Гиш ту"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Да-да, спасибо-спасибо… Кстати, а что Гиш тут делает? Это же женское общежитие, верно?" timeout 60.0
-        assert "Да-да, спасибо-спасибо… Кстати, а что Гиш тут делает? Это же женское общежитие, верно?"
+        advance until "Да-да, спасибо, спасибо… Ты-то что здесь делаешь, Гиш? Это же женское общежитие." timeout 60.0
+        assert "Да-да, спасибо, спасибо… Ты-то что здесь делаешь, Гиш? Это же женское общежитие."
     testcase d_0063:
         description "chapters/3/script-ch3_1.rpy:292 Меня позвала Монморанси. Ах, быть таким попу"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Меня позвала Монморанси. Ах, быть таким популярным — головная боль!" timeout 60.0
-        assert "Меня позвала Монморанси. Ах, быть таким популярным — головная боль!"
+        advance until "Меня позвала Монморанси. Ах, как же нелегко быть любимцем дам!" timeout 60.0
+        assert "Меня позвала Монморанси. Ах, как же нелегко быть любимцем дам!"
     testcase d_0064:
         description "chapters/3/script-ch3_1.rpy:294 Ну, наверное, Монмон уличила его в измене ил"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Ну, наверное, Монмон уличила его в измене или в чём-то подобном — вот его и вызвали…" timeout 60.0
-        assert "Ну, наверное, Монмон уличила его в измене или в чём-то подобном — вот его и вызвали…"
+        advance until "Небось Монмон опять поймала его на измене, вот и вызвала к себе…" timeout 60.0
+        assert "Небось Монмон опять поймала его на измене, вот и вызвала к себе…"
     testcase d_0065:
         description "chapters/3/script-ch3_1.rpy:298 Что-то говорил?"
         $ qa_reset_state()
@@ -403,11 +403,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Что-то говорил?" timeout 60.0
         assert "Что-то говорил?"
     testcase d_0066:
-        description "chapters/3/script-ch3_1.rpy:302 Не-не, да нет ничего."
+        description "chapters/3/script-ch3_1.rpy:302 Да нет, ничего я не сказал."
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Не-не, да нет ничего." timeout 60.0
-        assert "Не-не, да нет ничего."
+        advance until "Да нет, ничего я не сказал." timeout 60.0
+        assert "Да нет, ничего я не сказал."
     testcase d_0067:
         description "chapters/3/script-ch3_1.rpy:305 Кстати, а почему тебя выгнали из комнаты? Оп"
         $ qa_reset_state()
@@ -418,8 +418,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:309 Я её совсем не злил. Просто они переодеваютс"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Я её совсем не злил. Просто они переодеваются внутри, а меня выставили наружу." timeout 60.0
-        assert "Я её совсем не злил. Просто они переодеваются внутри, а меня выставили наружу."
+        advance until "Да не злил я её. Просто Луиза с девчонками переодеваются, вот меня и выставили за дверь." timeout 60.0
+        assert "Да не злил я её. Просто Луиза с девчонками переодеваются, вот меня и выставили за дверь."
     testcase d_0069:
         description "chapters/3/script-ch3_1.rpy:313 Хм, неприятная история…"
         $ qa_reset_state()
@@ -442,8 +442,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:326 Н-не неси чушь. Я бы на такое страшное дело "
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Н-не неси чушь. Я бы на такое страшное дело не решился." timeout 60.0
-        assert "Н-не неси чушь. Я бы на такое страшное дело не решился."
+        advance until "Н-не говори ерунды! Да я в жизни на такое не решусь!" timeout 60.0
+        assert "Н-не говори ерунды! Да я в жизни на такое не решусь!"
     testcase d_0073:
         description "chapters/3/script-ch3_1.rpy:330 Почему это страшно? Говорят же, ты помогал Л"
         $ qa_reset_state()
@@ -484,8 +484,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:354 Ты же всегда держишь рядом несколько девушек"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Ты же всегда держишь рядом несколько девушек, разве нет?" timeout 60.0
-        assert "Ты же всегда держишь рядом несколько девушек, разве нет?"
+        advance until "И это говорит тот, вокруг кого вечно вьются девчонки." timeout 60.0
+        assert "И это говорит тот, вокруг кого вечно вьются девчонки."
     testcase d_0080:
         description "chapters/3/script-ch3_1.rpy:358 А? Ты что-то сказала?"
         $ qa_reset_state()
@@ -496,14 +496,14 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:362 Да нет. А вообще — с чего бы мне такое нелов"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Да нет. А вообще — с чего бы мне такое неловкое говорить?" timeout 60.0
-        assert "Да нет. А вообще — с чего бы мне такое неловкое говорить?"
+        advance until "Не-е-ет. Да и как я тебе такое скажу? Стыдно же!" timeout 60.0
+        assert "Не-е-ет. Да и как я тебе такое скажу? Стыдно же!"
     testcase d_0082:
-        description "chapters/3/script-ch3_1.rpy:366 Разве мы не свои? Расскажешь потихоньку?"
+        description "chapters/3/script-ch3_1.rpy:366 Мы же с тобой друзья. Скажешь мне по секрету?"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Разве мы не свои? Расскажешь потихоньку?" timeout 60.0
-        assert "Разве мы не свои? Расскажешь потихоньку?"
+        advance until "Мы же с тобой друзья. Скажешь мне по секрету?" timeout 60.0
+        assert "Мы же с тобой друзья. Скажешь мне по секрету?"
     testcase d_0083:
         description "chapters/3/script-ch3_1.rpy:370 Н-ну да…"
         $ qa_reset_state()
@@ -514,20 +514,20 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:378 Наверное, всё-таки Луиза. Хотя просто потому"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Наверное, всё-таки Луиза. Хотя просто потому, что Луиза — моя хозяйка. Никаких странных чувств у меня нет." timeout 60.0
-        assert "Наверное, всё-таки Луиза. Хотя просто потому, что Луиза — моя хозяйка. Никаких странных чувств у меня нет."
+        advance until "Наверное, всё-таки Луиза. Но только потому, что она моя хозяйка! Ты там ничего такого не подумай, я в неё не влюблён." timeout 60.0
+        assert "Наверное, всё-таки Луиза. Но только потому, что она моя хозяйка! Ты там ничего такого не подумай, я в неё не влюблён."
     testcase d_0085:
         description "chapters/3/script-ch3_1.rpy:382 Понятно. Значит, как фамильяр, ты поставил х"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Понятно. Значит, как фамильяр, ты поставил хозяйку выше всего?" timeout 60.0
-        assert "Понятно. Значит, как фамильяр, ты поставил хозяйку выше всего?"
+        advance until "Понимаю. Как и подобает фамильяру, ты отдал предпочтение хозяйке." timeout 60.0
+        assert "Понимаю. Как и подобает фамильяру, ты отдал предпочтение хозяйке."
     testcase d_0086:
         description "chapters/3/script-ch3_1.rpy:387 Ну да, верно. Не думаю, чтобы простолюдин вр"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Ну да, верно. Не думаю, чтобы простолюдин вроде тебя мог что-то сделать с аристократкой Луизой." timeout 60.0
-        assert "Ну да, верно. Не думаю, чтобы простолюдин вроде тебя мог что-то сделать с аристократкой Луизой."
+        advance until "Впрочем, вряд ли у такого простолюдина, как ты, есть хоть какие-то шансы с аристократкой вроде Луизы." timeout 60.0
+        assert "Впрочем, вряд ли у такого простолюдина, как ты, есть хоть какие-то шансы с аристократкой вроде Луизы."
     testcase d_0087:
         description "chapters/3/script-ch3_1.rpy:391 Да-да, простите-простите."
         $ qa_reset_state()
@@ -538,26 +538,26 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:399 Даже если Сиеста занимает мои мысли… это про"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Даже если Сиеста занимает мои мысли… это просто мысли — между нами ничего нет." timeout 60.0
-        assert "Даже если Сиеста занимает мои мысли… это просто мысли — между нами ничего нет."
+        advance until "Пожалуй, меня интересует Сиеста. Только интересует, и всё! Между нами ничего нет." timeout 60.0
+        assert "Пожалуй, меня интересует Сиеста. Только интересует, и всё! Между нами ничего нет."
     testcase d_0089:
         description "chapters/3/script-ch3_1.rpy:402 Понятно, значит, горничная. Кажется, она чес"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Понятно, значит, горничная. Кажется, она честная и надёжная — тебе бы подошла?" timeout 60.0
-        assert "Понятно, значит, горничная. Кажется, она честная и надёжная — тебе бы подошла?"
+        advance until "А, та горничная. Похоже, она честная и порядочная. Чем тебе не пара?" timeout 60.0
+        assert "А, та горничная. Похоже, она честная и порядочная. Чем тебе не пара?"
     testcase d_0090:
         description "chapters/3/script-ch3_1.rpy:406 Кстати, а у тебя в комнате нет горничной или"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Кстати, а у тебя в комнате нет горничной или кого-то вроде того? Всё-таки ты дворянин, да?" timeout 60.0
-        assert "Кстати, а у тебя в комнате нет горничной или кого-то вроде того? Всё-таки ты дворянин, да?"
+        advance until "Кстати, а у тебя разве нет своей горничной? Ты ведь тоже вроде как аристократ?" timeout 60.0
+        assert "Кстати, а у тебя разве нет своей горничной? Ты ведь тоже вроде как аристократ?"
     testcase d_0091:
         description "chapters/3/script-ch3_1.rpy:410 Я не настолько богат, чтобы тащить с собой с"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Я не настолько богат, чтобы тащить с собой слугу. В академию я его не привёз." timeout 60.0
-        assert "Я не настолько богат, чтобы тащить с собой слугу. В академию я его не привёз."
+        advance until "Видишь ли, я не настолько богат, чтобы повсюду возить с собой слугу. Вот и в академию приехал без него." timeout 60.0
+        assert "Видишь ли, я не настолько богат, чтобы повсюду возить с собой слугу. Вот и в академию приехал без него."
     testcase d_0092:
         description "chapters/3/script-ch3_1.rpy:414 А-а…"
         $ qa_reset_state()
@@ -574,8 +574,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:426 Хотя всё лишь в мыслях — между нами ничего н"
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Хотя всё лишь в мыслях — между нами ничего нет." timeout 60.0
-        assert "Хотя всё лишь в мыслях — между нами ничего нет."
+        advance until "Но она мне просто небезразлична, и всё! Между нами ничего нет." timeout 60.0
+        assert "Но она мне просто небезразлична, и всё! Между нами ничего нет."
     testcase d_0095:
         description "chapters/3/script-ch3_1.rpy:430 Харуна? А, та самая девушка. В ней есть что-"
         $ qa_reset_state()
@@ -592,8 +592,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:437 Да. Девушки вроде её обычно многое скрывают "
         $ qa_reset_state()
         run Jump("ch3_141")
-        advance until "Да. Девушки вроде её обычно многое скрывают о себе — так что будь осторожен, Сайто." timeout 60.0
-        assert "Да. Девушки вроде её обычно многое скрывают о себе — так что будь осторожен, Сайто."
+        advance until "Да. Такие девушки часто многое о себе скрывают. Будь осторожен, Сайто." timeout 60.0
+        assert "Да. Такие девушки часто многое о себе скрывают. Будь осторожен, Сайто."
     testcase d_0098:
         description "chapters/3/script-ch3_1.rpy:441 Ладно, учту."
         $ qa_reset_state()
@@ -601,11 +601,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Ладно, учту." timeout 60.0
         assert "Ладно, учту."
     testcase d_0099:
-        description "chapters/3/script-ch3_1.rpy:450 Сайтооо~ Я закончила переодеваться, заходи."
+        description "chapters/3/script-ch3_1.rpy:450 Сайто-о-о! Мы уже переоделись, заходи!"
         $ qa_reset_state()
         run Jump("ch3_146")
-        advance until "Сайтооо~ Я закончила переодеваться, заходи." timeout 60.0
-        assert "Сайтооо~ Я закончила переодеваться, заходи."
+        advance until "Сайто-о-о! Мы уже переоделись, заходи!" timeout 60.0
+        assert "Сайто-о-о! Мы уже переоделись, заходи!"
     testcase d_0100:
         description "chapters/3/script-ch3_1.rpy:454 Ох, хозяйка зовёт тебя, Сайто."
         $ qa_reset_state()
@@ -622,20 +622,20 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_1.rpy:462 Кстати, о том, что было только что — никому "
         $ qa_reset_state()
         run Jump("ch3_146")
-        advance until "Кстати, о том, что было только что — никому не рассказывай." timeout 60.0
-        assert "Кстати, о том, что было только что — никому не рассказывай."
+        advance until "И смотри, о нашем разговоре никому ни слова!" timeout 60.0
+        assert "И смотри, о нашем разговоре никому ни слова!"
     testcase d_0103:
         description "chapters/3/script-ch3_1.rpy:466 Понял, понял. Я ведь тоже из тех, кто держит"
         $ qa_reset_state()
         run Jump("ch3_146")
-        advance until "Понял, понял. Я ведь тоже из тех, кто держит язык за зубами." timeout 60.0
-        assert "Понял, понял. Я ведь тоже из тех, кто держит язык за зубами."
+        advance until "Знаю, знаю. Представь себе, я умею хранить секреты." timeout 60.0
+        assert "Знаю, знаю. Представь себе, я умею хранить секреты."
     testcase d_0104:
         description "chapters/3/script-ch3_1.rpy:469 Монмон тоже говорила то же самое, а потом бо"
         $ qa_reset_state()
         run Jump("ch3_146")
-        advance until "Монмон тоже говорила то же самое, а потом болтала без умолку…" timeout 60.0
-        assert "Монмон тоже говорила то же самое, а потом болтала без умолку…"
+        advance until "Монмон тоже так говорила, а потом всё разболтала…" timeout 60.0
+        assert "Монмон тоже так говорила, а потом всё разболтала…"
     testcase d_0105:
         description "chapters/3/script-ch3_1.rpy:473 Ну, рассчитываю на тебя. Пока."
         $ qa_reset_state()
@@ -646,8 +646,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:21 Ну что ж, мадемуазель Вальер. Харуна-сан, у "
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Ну что ж, мадемуазель Вальер. Харуна-сан, у меня дела, так что пойду вперёд." timeout 60.0
-        assert "Ну что ж, мадемуазель Вальер. Харуна-сан, у меня дела, так что пойду вперёд."
+        advance until "Что ж, мадемуазель Вальер, Харуна-сан, с вашего позволения, я пойду. Мне пора на работу." timeout 60.0
+        assert "Что ж, мадемуазель Вальер, Харуна-сан, с вашего позволения, я пойду. Мне пора на работу."
     testcase d_0107:
         description "chapters/3/script-ch3_2.rpy:26 Хорошо. Работай усердно."
         $ qa_reset_state()
@@ -667,11 +667,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "А, Сиеста — ты на работу?" timeout 60.0
         assert "А, Сиеста — ты на работу?"
     testcase d_0110:
-        description "chapters/3/script-ch3_2.rpy:39 А, Сайто-сан. Прошу прощения."
+        description "chapters/3/script-ch3_2.rpy:39 А, Сайто-сан. Позвольте пройти."
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "А, Сайто-сан. Прошу прощения." timeout 60.0
-        assert "А, Сайто-сан. Прошу прощения."
+        advance until "А, Сайто-сан. Позвольте пройти." timeout 60.0
+        assert "А, Сайто-сан. Позвольте пройти."
     testcase d_0111:
         description "chapters/3/script-ch3_2.rpy:42 Удачи на работе!"
         $ qa_reset_state()
@@ -679,17 +679,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Удачи на работе!" timeout 60.0
         assert "Удачи на работе!"
     testcase d_0112:
-        description "chapters/3/script-ch3_2.rpy:47 Да, постараюсь. Тогда пойду."
+        description "chapters/3/script-ch3_2.rpy:47 Спасибо, я постараюсь. До встречи."
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Да, постараюсь. Тогда пойду." timeout 60.0
-        assert "Да, постараюсь. Тогда пойду."
+        advance until "Спасибо, я постараюсь. До встречи." timeout 60.0
+        assert "Спасибо, я постараюсь. До встречи."
     testcase d_0113:
-        description "chapters/3/script-ch3_2.rpy:54 Сайто, виновата, что заставила тебя выйти."
+        description "chapters/3/script-ch3_2.rpy:54 Сайто, прости, что я тебя выставила за дверь."
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Сайто, виновата, что заставила тебя выйти." timeout 60.0
-        assert "Сайто, виновата, что заставила тебя выйти."
+        advance until "Сайто, прости, что я тебя выставила за дверь." timeout 60.0
+        assert "Сайто, прости, что я тебя выставила за дверь."
     testcase d_0114:
         description "chapters/3/script-ch3_2.rpy:57 Луиза, не переживай."
         $ qa_reset_state()
@@ -700,8 +700,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:62 Я даже немного рад — думал, ты понемногу нач"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Я даже немного рад — думал, ты понемногу начинаешь смотреть на меня как на мужчину." timeout 60.0
-        assert "Я даже немного рад — думал, ты понемногу начинаешь смотреть на меня как на мужчину."
+        advance until "Я даже немного рад. Может, ты наконец-то начинаешь видеть во мне мужчину." timeout 60.0
+        assert "Я даже немного рад. Может, ты наконец-то начинаешь видеть во мне мужчину."
     testcase d_0116:
         description "chapters/3/script-ch3_2.rpy:67 Я ничего такого не думала. Дело в приличиях "
         $ qa_reset_state()
@@ -709,29 +709,29 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Я ничего такого не думала. Дело в приличиях — в приличиях!" timeout 60.0
         assert "Я ничего такого не думала. Дело в приличиях — в приличиях!"
     testcase d_0117:
-        description "chapters/3/script-ch3_2.rpy:72 Угу-угу. Неужели…"
+        description "chapters/3/script-ch3_2.rpy:72 Угу, угу. Вот как…"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Угу-угу. Неужели…" timeout 60.0
-        assert "Угу-угу. Неужели…"
+        advance until "Угу, угу. Вот как…" timeout 60.0
+        assert "Угу, угу. Вот как…"
     testcase d_0118:
-        description "chapters/3/script-ch3_2.rpy:77 Кстати, Харуна — как ты себя чувствуешь?"
+        description "chapters/3/script-ch3_2.rpy:77 Кстати, Харуна, как ты себя чувствуешь?"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Кстати, Харуна — как ты себя чувствуешь?" timeout 60.0
-        assert "Кстати, Харуна — как ты себя чувствуешь?"
+        advance until "Кстати, Харуна, как ты себя чувствуешь?" timeout 60.0
+        assert "Кстати, Харуна, как ты себя чувствуешь?"
     testcase d_0119:
         description "chapters/3/script-ch3_2.rpy:82 Да, в порядке. Хирага-кун, прости, что из-за"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Да, в порядке. Хирага-кун, прости, что из-за меня волновался." timeout 60.0
-        assert "Да, в порядке. Хирага-кун, прости, что из-за меня волновался."
+        advance until "Да, всё хорошо. Прости, что заставила тебя волноваться, Хирага-кун." timeout 60.0
+        assert "Да, всё хорошо. Прости, что заставила тебя волноваться, Хирага-кун."
     testcase d_0120:
         description "chapters/3/script-ch3_2.rpy:85 Раз так хорошо… Не перенапрягайся. Занятий-т"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Раз так хорошо… Не перенапрягайся. Занятий-то всё равно нет — отдыхай спокойно." timeout 60.0
-        assert "Раз так хорошо… Не перенапрягайся. Занятий-то всё равно нет — отдыхай спокойно."
+        advance until "Ну и хорошо… Только не перенапрягайся. Тебе ведь на занятия не надо, так что отдыхай." timeout 60.0
+        assert "Ну и хорошо… Только не перенапрягайся. Тебе ведь на занятия не надо, так что отдыхай."
     testcase d_0121:
         description "chapters/3/script-ch3_2.rpy:90 Да… Спасибо."
         $ qa_reset_state()
@@ -739,11 +739,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Да… Спасибо." timeout 60.0
         assert "Да… Спасибо."
     testcase d_0122:
-        description "chapters/3/script-ch3_2.rpy:95 Уууу."
+        description "chapters/3/script-ch3_2.rpy:95 У-у-у…"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Уууу." timeout 60.0
-        assert "Уууу."
+        advance until "У-у-у…" timeout 60.0
+        assert "У-у-у…"
     testcase d_0123:
         description "chapters/3/script-ch3_2.rpy:98 Что такое, Луиза?"
         $ qa_reset_state()
@@ -757,17 +757,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Может, тебе нездоровится?" timeout 60.0
         assert "Может, тебе нездоровится?"
     testcase d_0125:
-        description "chapters/3/script-ch3_2.rpy:113 К-конечно, нет! Я просто пробурчала."
+        description "chapters/3/script-ch3_2.rpy:113 К-конечно нет! Просто поворчала немного."
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "К-конечно, нет! Я просто пробурчала." timeout 60.0
-        assert "К-конечно, нет! Я просто пробурчала."
+        advance until "К-конечно нет! Просто поворчала немного." timeout 60.0
+        assert "К-конечно нет! Просто поворчала немного."
     testcase d_0126:
-        description "chapters/3/script-ch3_2.rpy:118 Без причины же не пробурчешь, да?"
+        description "chapters/3/script-ch3_2.rpy:118 Но ты же не станешь ворчать просто так?"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Без причины же не пробурчешь, да?" timeout 60.0
-        assert "Без причины же не пробурчешь, да?"
+        advance until "Но ты же не станешь ворчать просто так?" timeout 60.0
+        assert "Но ты же не станешь ворчать просто так?"
     testcase d_0127:
         description "chapters/3/script-ch3_2.rpy:123 Всё в порядке, не переживай."
         $ qa_reset_state()
@@ -778,8 +778,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:126 Ну, ладно… Если нездорова — сразу говори, ла"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Ну, ладно… Если нездорова — сразу говори, ладно?" timeout 60.0
-        assert "Ну, ладно… Если нездорова — сразу говори, ладно?"
+        advance until "Ну ладно… Только если тебе станет плохо, сразу скажи." timeout 60.0
+        assert "Ну ладно… Только если тебе станет плохо, сразу скажи."
     testcase d_0129:
         description "chapters/3/script-ch3_2.rpy:131 Понятно!"
         $ qa_reset_state()
@@ -787,11 +787,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Понятно!" timeout 60.0
         assert "Понятно!"
     testcase d_0130:
-        description "chapters/3/script-ch3_2.rpy:143 Может, клонит в сон?"
+        description "chapters/3/script-ch3_2.rpy:143 Спать хочешь?"
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Может, клонит в сон?" timeout 60.0
-        assert "Может, клонит в сон?"
+        advance until "Спать хочешь?" timeout 60.0
+        assert "Спать хочешь?"
     testcase d_0131:
         description "chapters/3/script-ch3_2.rpy:148 Откуда ты это взял?"
         $ qa_reset_state()
@@ -799,17 +799,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Откуда ты это взял?" timeout 60.0
         assert "Откуда ты это взял?"
     testcase d_0132:
-        description "chapters/3/script-ch3_2.rpy:153 Да нет. Просто так."
+        description "chapters/3/script-ch3_2.rpy:153 Да так, показалось."
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Да нет. Просто так." timeout 60.0
-        assert "Да нет. Просто так."
+        advance until "Да так, показалось." timeout 60.0
+        assert "Да так, показалось."
     testcase d_0133:
         description "chapters/3/script-ch3_2.rpy:158 Не решай за других, как они себя чувствуют, "
         $ qa_reset_state()
         run Jump("ch3_2")
-        advance until "Не решай за других, как они себя чувствуют, просто по наитию!" timeout 60.0
-        assert "Не решай за других, как они себя чувствуют, просто по наитию!"
+        advance until "Тебе показалось, а ты уже за меня решил, как я себя чувствую!" timeout 60.0
+        assert "Тебе показалось, а ты уже за меня решил, как я себя чувствую!"
     testcase d_0134:
         description "chapters/3/script-ch3_2.rpy:166 Да-да."
         $ qa_reset_state()
@@ -838,8 +838,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:198 Ну а у меня дела, так что пойду вперёд. Сайт"
         $ qa_reset_state()
         run Jump("ch3_151")
-        advance until "Ну а у меня дела, так что пойду вперёд. Сайто, приходи в класс потом." timeout 60.0
-        assert "Ну а у меня дела, так что пойду вперёд. Сайто, приходи в класс потом."
+        advance until "Ну, у меня ещё дела, так что я пойду. Сайто, ты приходи в класс попозже." timeout 60.0
+        assert "Ну, у меня ещё дела, так что я пойду. Сайто, ты приходи в класс попозже."
     testcase d_0139:
         description "chapters/3/script-ch3_2.rpy:203 А? Почему?"
         $ qa_reset_state()
@@ -847,23 +847,23 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "А? Почему?" timeout 60.0
         assert "А? Почему?"
     testcase d_0140:
-        description "chapters/3/script-ch3_2.rpy:208 …В-в общем, тебе идти необязательно, Сайто!"
+        description "chapters/3/script-ch3_2.rpy:208 …В-в общем, со мной ты не пойдёшь, Сайто!"
         $ qa_reset_state()
         run Jump("ch3_151")
-        advance until "…В-в общем, тебе идти необязательно, Сайто!" timeout 60.0
-        assert "…В-в общем, тебе идти необязательно, Сайто!"
+        advance until "…В-в общем, со мной ты не пойдёшь, Сайто!" timeout 60.0
+        assert "…В-в общем, со мной ты не пойдёшь, Сайто!"
     testcase d_0141:
-        description "chapters/3/script-ch3_2.rpy:213 Это даже не причина."
+        description "chapters/3/script-ch3_2.rpy:213 Ничего ты так и не объяснила."
         $ qa_reset_state()
         run Jump("ch3_151")
-        advance until "Это даже не причина." timeout 60.0
-        assert "Это даже не причина."
+        advance until "Ничего ты так и не объяснила." timeout 60.0
+        assert "Ничего ты так и не объяснила."
     testcase d_0142:
         description "chapters/3/script-ch3_2.rpy:218 И ты, Харуна! Ты больная — так что лежи смир"
         $ qa_reset_state()
         run Jump("ch3_151")
-        advance until "И ты, Харуна! Ты больная — так что лежи смирно и отдыхай, ясно!?" timeout 60.0
-        assert "И ты, Харуна! Ты больная — так что лежи смирно и отдыхай, ясно!?"
+        advance until "А ты, Харуна! Ты ведь болеешь, так что лежи смирно и отдыхай, ясно!?" timeout 60.0
+        assert "А ты, Харуна! Ты ведь болеешь, так что лежи смирно и отдыхай, ясно!?"
     testcase d_0143:
         description "chapters/3/script-ch3_2.rpy:226 Д-да…"
         $ qa_reset_state()
@@ -895,17 +895,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Нет, ничего." timeout 60.0
         assert "Нет, ничего."
     testcase d_0148:
-        description "chapters/3/script-ch3_2.rpy:249 Впрочем, что это за дела у Луизы, интересно?"
+        description "chapters/3/script-ch3_2.rpy:249 Интересно всё-таки, что там у Луизы за дела…"
         $ qa_reset_state()
         run Jump("ch3_151")
-        advance until "Впрочем, что это за дела у Луизы, интересно?" timeout 60.0
-        assert "Впрочем, что это за дела у Луизы, интересно?"
+        advance until "Интересно всё-таки, что там у Луизы за дела…" timeout 60.0
+        assert "Интересно всё-таки, что там у Луизы за дела…"
     testcase d_0149:
         description "chapters/3/script-ch3_2.rpy:261 Фу, неинтересно! Мой фамильяр, а заботится л"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Фу, неинтересно! Мой фамильяр, а заботится лишь о Харуне!!" timeout 60.0
-        assert "Фу, неинтересно! Мой фамильяр, а заботится лишь о Харуне!!"
+        advance until "Ну вот, как же обидно! Он же мой фамильяр, а только и делает, что носится с Харуной!!" timeout 60.0
+        assert "Ну вот, как же обидно! Он же мой фамильяр, а только и делает, что носится с Харуной!!"
     testcase d_0150:
         description "chapters/3/script-ch3_2.rpy:264 Сиеста, ты ведь тоже так думаешь?"
         $ qa_reset_state()
@@ -916,14 +916,14 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:269 Д-да… Это нечестно со стороны Харуна-сан — с"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Д-да… Это нечестно со стороны Харуна-сан — симулировать и устраивать, чтобы Сайто-сан о ней заботился." timeout 60.0
-        assert "Д-да… Это нечестно со стороны Харуна-сан — симулировать и устраивать, чтобы Сайто-сан о ней заботился."
+        advance until "Д-да… Нечестно со стороны Харуны-сан притворяться больной, чтобы Сайто-сан за ней ухаживал." timeout 60.0
+        assert "Д-да… Нечестно со стороны Харуны-сан притворяться больной, чтобы Сайто-сан за ней ухаживал."
     testcase d_0152:
         description "chapters/3/script-ch3_2.rpy:274 Но мне, может, даже немного радостно — благо"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Но мне, может, даже немного радостно — благодаря этому я могла спать рядом с Сайто-сан… …Уфуфу." timeout 60.0
-        assert "Но мне, может, даже немного радостно — благодаря этому я могла спать рядом с Сайто-сан… …Уфуфу."
+        advance until "Хотя я, пожалуй, даже немного рада. Зато мне удалось поспать рядом с Сайто-сан… Хи-хи…" timeout 60.0
+        assert "Хотя я, пожалуй, даже немного рада. Зато мне удалось поспать рядом с Сайто-сан… Хи-хи…"
     testcase d_0153:
         description "chapters/3/script-ch3_2.rpy:279 А? Что-то сказала?"
         $ qa_reset_state()
@@ -940,26 +940,26 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:289 Непростимо-о! Сайто ведь мог и не вестись на"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Непростимо-о! Сайто ведь мог и не вестись на такую симуляцию Харуны!!" timeout 60.0
-        assert "Непростимо-о! Сайто ведь мог и не вестись на такую симуляцию Харуны!!"
+        advance until "Ну как тут не злиться! И как только Сайто мог купиться на этот спектакль!? Сразу же видно, что Харуна притворяется!" timeout 60.0
+        assert "Ну как тут не злиться! И как только Сайто мог купиться на этот спектакль!? Сразу же видно, что Харуна притворяется!"
     testcase d_0156:
         description "chapters/3/script-ch3_2.rpy:292 Мадемуазель Вальер. Я бы хотела, чтобы Харун"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Мадемуазель Вальер. Я бы хотела, чтобы Харуна-сан созналась, что симулирует." timeout 60.0
-        assert "Мадемуазель Вальер. Я бы хотела, чтобы Харуна-сан созналась, что симулирует."
+        advance until "Мадемуазель Вальер, я бы хотела, чтобы Харуна-сан сама призналась, что притворяется больной." timeout 60.0
+        assert "Мадемуазель Вальер, я бы хотела, чтобы Харуна-сан сама призналась, что притворяется больной."
     testcase d_0157:
-        description "chapters/3/script-ch3_2.rpy:297 Но разве быстрее не сказать это Сайто самим?"
+        description "chapters/3/script-ch3_2.rpy:297 А не проще ли нам самим всё рассказать Сайто?"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Но разве быстрее не сказать это Сайто самим?" timeout 60.0
-        assert "Но разве быстрее не сказать это Сайто самим?"
+        advance until "А не проще ли нам самим всё рассказать Сайто?" timeout 60.0
+        assert "А не проще ли нам самим всё рассказать Сайто?"
     testcase d_0158:
         description "chapters/3/script-ch3_2.rpy:302 Вы уверены? Это всё-таки болезнь другого чел"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Вы уверены? Это всё-таки болезнь другого человека. Посторонние вряд ли её распознают." timeout 60.0
-        assert "Вы уверены? Это всё-таки болезнь другого человека. Посторонние вряд ли её распознают."
+        advance until "Вы думаете? Ведь только она сама знает, как себя чувствует. Откуда это знать нам?" timeout 60.0
+        assert "Вы думаете? Ведь только она сама знает, как себя чувствует. Откуда это знать нам?"
     testcase d_0159:
         description "chapters/3/script-ch3_2.rpy:307 Тогда просто используем магию. Наверняка най"
         $ qa_reset_state()
@@ -979,11 +979,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "А? Какая, какая!?" timeout 60.0
         assert "А? Какая, какая!?"
     testcase d_0162:
-        description "chapters/3/script-ch3_2.rpy:322 А если…….…… Как вам такое?"
+        description "chapters/3/script-ch3_2.rpy:322 А что, если мы… … … Как вам такая идея?"
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "А если…….…… Как вам такое?" timeout 60.0
-        assert "А если…….…… Как вам такое?"
+        advance until "А что, если мы… … … Как вам такая идея?" timeout 60.0
+        assert "А что, если мы… … … Как вам такая идея?"
     testcase d_0163:
         description "chapters/3/script-ch3_2.rpy:327 …Мне нравится! Хорошо, приступим!"
         $ qa_reset_state()
@@ -1000,8 +1000,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:335 Нфуфуфуфу… Погляди-ка, Харуна! Я непременно "
         $ qa_reset_state()
         run Jump("ch3_152")
-        advance until "Нфуфуфуфу… Погляди-ка, Харуна! Я непременно разоблачу твою симуляцию~!!" timeout 60.0
-        assert "Нфуфуфуфу… Погляди-ка, Харуна! Я непременно разоблачу твою симуляцию~!!"
+        advance until "Хи-хи-хи… Ну погоди, Харуна! Уж я-то докажу, что ты только притворяешься больной!" timeout 60.0
+        assert "Хи-хи-хи… Ну погоди, Харуна! Уж я-то докажу, что ты только притворяешься больной!"
     testcase d_0166:
         description "chapters/3/script-ch3_2.rpy:345 Как обычно, я понятия не имею, о чём этот ур"
         $ qa_reset_state()
@@ -1012,32 +1012,32 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:347 Аристократам, что каждый день ходят на такие"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Аристократам, что каждый день ходят на такие уроки, правда непросто. Ну, я в основном сплю, но…" timeout 60.0
-        assert "Аристократам, что каждый день ходят на такие уроки, правда непросто. Ну, я в основном сплю, но…"
+        advance until "Тяжело же аристократам каждый день сидеть на таких уроках. Я-то почти всё время сплю…" timeout 60.0
+        assert "Тяжело же аристократам каждый день сидеть на таких уроках. Я-то почти всё время сплю…"
     testcase d_0168:
         description "chapters/3/script-ch3_2.rpy:349 Но Луиза сегодня на уроке какая-то слишком в"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Но Луиза сегодня на уроке какая-то слишком весёлая. Не случилось ли чего забавного?" timeout 60.0
-        assert "Но Луиза сегодня на уроке какая-то слишком весёлая. Не случилось ли чего забавного?"
+        advance until "А Луиза сегодня прямо сияет на уроке. Случилось у неё что-нибудь хорошее, что ли?" timeout 60.0
+        assert "А Луиза сегодня прямо сияет на уроке. Случилось у неё что-нибудь хорошее, что ли?"
     testcase d_0169:
         description "chapters/3/script-ch3_2.rpy:354 …А? Чего мне в лицо уставился? У меня что-то"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "…А? Чего мне в лицо уставился? У меня что-то прилипло?" timeout 60.0
-        assert "…А? Чего мне в лицо уставился? У меня что-то прилипло?"
+        advance until "…М? Ты чего так на меня уставился? У меня что-то на лице?" timeout 60.0
+        assert "…М? Ты чего так на меня уставился? У меня что-то на лице?"
     testcase d_0170:
         description "chapters/3/script-ch3_2.rpy:359 Нет, просто ты сегодня на уроке веселишься б"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Нет, просто ты сегодня на уроке веселишься больше обычного. Что-то забавное случилось?" timeout 60.0
-        assert "Нет, просто ты сегодня на уроке веселишься больше обычного. Что-то забавное случилось?"
+        advance until "Да нет, просто ты сегодня на уроке веселее обычного. Случилось что-нибудь хорошее?" timeout 60.0
+        assert "Да нет, просто ты сегодня на уроке веселее обычного. Случилось что-нибудь хорошее?"
     testcase d_0171:
-        description "chapters/3/script-ch3_2.rpy:364 Гх. Н-ничего такого!"
+        description "chapters/3/script-ch3_2.rpy:364 Ой! Д-да ничего такого!"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Гх. Н-ничего такого!" timeout 60.0
-        assert "Гх. Н-ничего такого!"
+        advance until "Ой! Д-да ничего такого!" timeout 60.0
+        assert "Ой! Д-да ничего такого!"
     testcase d_0172:
         description "chapters/3/script-ch3_2.rpy:369 Правда? Ты правда ничего от меня не скрываеш"
         $ qa_reset_state()
@@ -1054,32 +1054,32 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:379 И вообще, Сайто — сам ты не можешь не думать"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "И вообще, Сайто — сам ты не можешь не думать о Харуне, не так ли!?" timeout 60.0
-        assert "И вообще, Сайто — сам ты не можешь не думать о Харуне, не так ли!?"
+        advance until "Лучше скажи, Сайто, ты же сам места себе не находишь, всё думаешь, как там Харуна!?" timeout 60.0
+        assert "Лучше скажи, Сайто, ты же сам места себе не находишь, всё думаешь, как там Харуна!?"
     testcase d_0175:
         description "chapters/3/script-ch3_2.rpy:382 Что с тобой, Луиза? Вдруг ни с чего про Хару"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Что с тобой, Луиза? Вдруг ни с чего про Харуну…" timeout 60.0
-        assert "Что с тобой, Луиза? Вдруг ни с чего про Харуну…"
+        advance until "Ты чего, Луиза? С чего это ты вдруг про Харуну…" timeout 60.0
+        assert "Ты чего, Луиза? С чего это ты вдруг про Харуну…"
     testcase d_0176:
-        description "chapters/3/script-ch3_2.rpy:392 Ну… она вроде бы в порядке."
+        description "chapters/3/script-ch3_2.rpy:392 Да не особо… Думаю, с ней всё в порядке."
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Ну… она вроде бы в порядке." timeout 60.0
-        assert "Ну… она вроде бы в порядке."
+        advance until "Да не особо… Думаю, с ней всё в порядке." timeout 60.0
+        assert "Да не особо… Думаю, с ней всё в порядке."
     testcase d_0177:
-        description "chapters/3/script-ch3_2.rpy:397 А? Сайто — ты это всерьёз говоришь?"
+        description "chapters/3/script-ch3_2.rpy:397 Что? Сайто, ты это серьёзно?"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "А? Сайто — ты это всерьёз говоришь?" timeout 60.0
-        assert "А? Сайто — ты это всерьёз говоришь?"
+        advance until "Что? Сайто, ты это серьёзно?" timeout 60.0
+        assert "Что? Сайто, ты это серьёзно?"
     testcase d_0178:
         description "chapters/3/script-ch3_2.rpy:405 Не о чём тут волноваться — она же в твоей ко"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Не о чём тут волноваться — она же в твоей комнате спит, всё в порядке, да?" timeout 60.0
-        assert "Не о чём тут волноваться — она же в твоей комнате спит, всё в порядке, да?"
+        advance until "А что такого? Она же спит у тебя в комнате. Что с ней станется?" timeout 60.0
+        assert "А что такого? Она же спит у тебя в комнате. Что с ней станется?"
     testcase d_0179:
         description "chapters/3/script-ch3_2.rpy:408 К тому же Сиеста говорила, что будет навещат"
         $ qa_reset_state()
@@ -1087,29 +1087,29 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "К тому же Сиеста говорила, что будет навещать её, когда освободится…" timeout 60.0
         assert "К тому же Сиеста говорила, что будет навещать её, когда освободится…"
     testcase d_0180:
-        description "chapters/3/script-ch3_2.rpy:413 Н-ну, если так сказать… Может, и в порядке."
+        description "chapters/3/script-ch3_2.rpy:413 Н-ну да, ты прав. Может, с ней и правда всё в порядке."
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Н-ну, если так сказать… Может, и в порядке." timeout 60.0
-        assert "Н-ну, если так сказать… Может, и в порядке."
+        advance until "Н-ну да, ты прав. Может, с ней и правда всё в порядке." timeout 60.0
+        assert "Н-ну да, ты прав. Может, с ней и правда всё в порядке."
     testcase d_0181:
         description "chapters/3/script-ch3_2.rpy:422 Ну да, немного волнуюсь. Она же болеет и леж"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Ну да, немного волнуюсь. Она же болеет и лежит." timeout 60.0
-        assert "Ну да, немного волнуюсь. Она же болеет и лежит."
+        advance until "Ну да, немного волнуюсь. Она ведь слегла." timeout 60.0
+        assert "Ну да, немного волнуюсь. Она ведь слегла."
     testcase d_0182:
-        description "chapters/3/script-ch3_2.rpy:427 Мууу…"
+        description "chapters/3/script-ch3_2.rpy:427 У-у…"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Мууу…" timeout 60.0
-        assert "Мууу…"
+        advance until "У-у…" timeout 60.0
+        assert "У-у…"
     testcase d_0183:
         description "chapters/3/script-ch3_2.rpy:432 Но это, похоже, не болезнь, угрожающая жизни"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Но это, похоже, не болезнь, угрожающая жизни, и я думаю, от отдыха пройдёт, так что особо не волнуюсь." timeout 60.0
-        assert "Но это, похоже, не болезнь, угрожающая жизни, и я думаю, от отдыха пройдёт, так что особо не волнуюсь."
+        advance until "Но её жизни вроде ничего не угрожает. Думаю, отлежится и поправится, так что я не особо переживаю." timeout 60.0
+        assert "Но её жизни вроде ничего не угрожает. Думаю, отлежится и поправится, так что я не особо переживаю."
     testcase d_0184:
         description "chapters/3/script-ch3_2.rpy:437 Э, неужели?"
         $ qa_reset_state()
@@ -1120,8 +1120,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:440 Ага, я ведь волнованием не ускорю её выздоро"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Ага, я ведь волнованием не ускорю её выздоровление." timeout 60.0
-        assert "Ага, я ведь волнованием не ускорю её выздоровление."
+        advance until "Ага. Сколько ни волнуйся, быстрее она от этого не поправится." timeout 60.0
+        assert "Ага. Сколько ни волнуйся, быстрее она от этого не поправится."
     testcase d_0186:
         description "chapters/3/script-ch3_2.rpy:445 Но всё равно хочется, чтобы она скорее попра"
         $ qa_reset_state()
@@ -1135,23 +1135,23 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "…" timeout 60.0
         assert "…"
     testcase d_0188:
-        description "chapters/3/script-ch3_2.rpy:455 А? Что такое, чего на меня уставилась?"
+        description "chapters/3/script-ch3_2.rpy:455 Что такое? Чего ты так на меня зыркаешь?"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "А? Что такое, чего на меня уставилась?" timeout 60.0
-        assert "А? Что такое, чего на меня уставилась?"
+        advance until "Что такое? Чего ты так на меня зыркаешь?" timeout 60.0
+        assert "Что такое? Чего ты так на меня зыркаешь?"
     testcase d_0189:
-        description "chapters/3/script-ch3_2.rpy:460 Вовсе не смотрю с ненавистью…"
+        description "chapters/3/script-ch3_2.rpy:460 Ничего я не зыркаю…"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Вовсе не смотрю с ненавистью…" timeout 60.0
-        assert "Вовсе не смотрю с ненавистью…"
+        advance until "Ничего я не зыркаю…" timeout 60.0
+        assert "Ничего я не зыркаю…"
     testcase d_0190:
-        description "chapters/3/script-ch3_2.rpy:472 Да… ты прав, меня это тоже волнует."
+        description "chapters/3/script-ch3_2.rpy:472 Да, ты права. Я и правда за неё волнуюсь."
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Да… ты прав, меня это тоже волнует." timeout 60.0
-        assert "Да… ты прав, меня это тоже волнует."
+        advance until "Да, ты права. Я и правда за неё волнуюсь." timeout 60.0
+        assert "Да, ты права. Я и правда за неё волнуюсь."
     testcase d_0191:
         description "chapters/3/script-ch3_2.rpy:477 Ммм…"
         $ qa_reset_state()
@@ -1162,20 +1162,20 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:482 Для Харуны я единственный знакомый в этом ми"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Для Харуны я единственный знакомый в этом мире — о ней ведь надо заботиться." timeout 60.0
-        assert "Для Харуны я единственный знакомый в этом мире — о ней ведь надо заботиться."
+        advance until "Харуна в этом мире только меня и знает. Я же должен о ней позаботиться." timeout 60.0
+        assert "Харуна в этом мире только меня и знает. Я же должен о ней позаботиться."
     testcase d_0193:
         description "chapters/3/script-ch3_2.rpy:487 Но я доставляю немало хлопот тебе и Сиесте —"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Но я доставляю немало хлопот тебе и Сиесте — и мне это неприятно." timeout 60.0
-        assert "Но я доставляю немало хлопот тебе и Сиесте — и мне это неприятно."
+        advance until "Но из-за меня у вас с Сиестой и правда прибавилось хлопот. Прости." timeout 60.0
+        assert "Но из-за меня у вас с Сиестой и правда прибавилось хлопот. Прости."
     testcase d_0194:
-        description "chapters/3/script-ch3_2.rpy:492 Н-ну… Это, впрочем, меня не смущает…"
+        description "chapters/3/script-ch3_2.rpy:492 Д-да… Да я вообще-то не против…"
         $ qa_reset_state()
         run Jump("ch3_153")
-        advance until "Н-ну… Это, впрочем, меня не смущает…" timeout 60.0
-        assert "Н-ну… Это, впрочем, меня не смущает…"
+        advance until "Д-да… Да я вообще-то не против…" timeout 60.0
+        assert "Д-да… Да я вообще-то не против…"
     testcase d_0195:
         description "chapters/3/script-ch3_2.rpy:502 Что такое? Я что-то не то сказал?"
         $ qa_reset_state()
@@ -1183,11 +1183,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Что такое? Я что-то не то сказал?" timeout 60.0
         assert "Что такое? Я что-то не то сказал?"
     testcase d_0196:
-        description "chapters/3/script-ch3_2.rpy:507 Нет, ты ничего не сказал."
+        description "chapters/3/script-ch3_2.rpy:507 Нет, ничего такого ты не сказал."
         $ qa_reset_state()
         run Jump("ch3_157")
-        advance until "Нет, ты ничего не сказал." timeout 60.0
-        assert "Нет, ты ничего не сказал."
+        advance until "Нет, ничего такого ты не сказал." timeout 60.0
+        assert "Нет, ничего такого ты не сказал."
     testcase d_0197:
         description "chapters/3/script-ch3_2.rpy:517 О, урок окончен. Ну что ж, Луиза… мм?"
         $ qa_reset_state()
@@ -1198,8 +1198,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_2.rpy:522 Э? Куда это Луиза делась? И вот так ушла, ос"
         $ qa_reset_state()
         run Jump("ch3_157")
-        advance until "Э? Куда это Луиза делась? И вот так ушла, оставив меня одного…" timeout 60.0
-        assert "Э? Куда это Луиза делась? И вот так ушла, оставив меня одного…"
+        advance until "А? Куда это Луиза подевалась? Взяла и ушла без меня…" timeout 60.0
+        assert "А? Куда это Луиза подевалась? Взяла и ушла без меня…"
     testcase d_0199:
         description "chapters/3/script-ch3_2.rpy:524 И что теперь делать…"
         $ qa_reset_state()
@@ -2083,17 +2083,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "…А, точно? Ну, тогда до встречи." timeout 60.0
         assert "…А, точно? Ну, тогда до встречи."
     testcase d_0346:
-        description "chapters/3/script-ch3_4.rpy:15 Харуна-сан, не буду мешать~."
+        description "chapters/3/script-ch3_4.rpy:15 Харуна-сан, можно к вам?"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Харуна-сан, не буду мешать~." timeout 60.0
-        assert "Харуна-сан, не буду мешать~."
+        advance until "Харуна-сан, можно к вам?" timeout 60.0
+        assert "Харуна-сан, можно к вам?"
     testcase d_0347:
-        description "chapters/3/script-ch3_4.rpy:22 Сиеста-сан… Что это за вещи вообще…?"
+        description "chapters/3/script-ch3_4.rpy:22 Сиеста-сан… Что это вы принесли…?"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Сиеста-сан… Что это за вещи вообще…?" timeout 60.0
-        assert "Сиеста-сан… Что это за вещи вообще…?"
+        advance until "Сиеста-сан… Что это вы принесли…?" timeout 60.0
+        assert "Сиеста-сан… Что это вы принесли…?"
     testcase d_0348:
         description "chapters/3/script-ch3_4.rpy:25 Как ваше самочувствие?"
         $ qa_reset_state()
@@ -2101,23 +2101,23 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Как ваше самочувствие?" timeout 60.0
         assert "Как ваше самочувствие?"
     testcase d_0349:
-        description "chapters/3/script-ch3_4.rpy:28 Ну, как-нибудь…"
+        description "chapters/3/script-ch3_4.rpy:28 Да вот, держусь пока…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Ну, как-нибудь…" timeout 60.0
-        assert "Ну, как-нибудь…"
+        advance until "Да вот, держусь пока…" timeout 60.0
+        assert "Да вот, держусь пока…"
     testcase d_0350:
         description "chapters/3/script-ch3_4.rpy:31 …Но цвет лица у вас всё ещё не очень. Может,"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "…Но цвет лица у вас всё ещё не очень. Может, это простуда?" timeout 60.0
-        assert "…Но цвет лица у вас всё ещё не очень. Может, это простуда?"
+        advance until "…Но вы всё ещё бледная. Может, простудились?" timeout 60.0
+        assert "…Но вы всё ещё бледная. Может, простудились?"
     testcase d_0351:
-        description "chapters/3/script-ch3_4.rpy:34 Наверное… примерно так?"
+        description "chapters/3/script-ch3_4.rpy:34 Наверное… что-то вроде того?"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Наверное… примерно так?" timeout 60.0
-        assert "Наверное… примерно так?"
+        advance until "Наверное… что-то вроде того?" timeout 60.0
+        assert "Наверное… что-то вроде того?"
     testcase d_0352:
         description "chapters/3/script-ch3_4.rpy:37 …"
         $ qa_reset_state()
@@ -2131,11 +2131,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "…" timeout 60.0
         assert "…"
     testcase d_0354:
-        description "chapters/3/script-ch3_4.rpy:43 Я кое-что заготовила для Харуна-сан."
+        description "chapters/3/script-ch3_4.rpy:43 Я тут для вас много чего приготовила, Харуна-сан."
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Я кое-что заготовила для Харуна-сан." timeout 60.0
-        assert "Я кое-что заготовила для Харуна-сан."
+        advance until "Я тут для вас много чего приготовила, Харуна-сан." timeout 60.0
+        assert "Я тут для вас много чего приготовила, Харуна-сан."
     testcase d_0355:
         description "chapters/3/script-ch3_4.rpy:46 Э…?"
         $ qa_reset_state()
@@ -2146,26 +2146,26 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:52 Сначала укрою Харуна-сан этим плотным одеяло"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Сначала укрою Харуна-сан этим плотным одеялом." timeout 60.0
-        assert "Сначала укрою Харуна-сан этим плотным одеялом."
+        advance until "Для начала я укрою вас вот этим толстым одеялом, Харуна-сан." timeout 60.0
+        assert "Для начала я укрою вас вот этим толстым одеялом, Харуна-сан."
     testcase d_0357:
-        description "chapters/3/script-ch3_4.rpy:58 Ах, если так сделаешь…"
+        description "chapters/3/script-ch3_4.rpy:58 Ой, но если вы меня укроете…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Ах, если так сделаешь…" timeout 60.0
-        assert "Ах, если так сделаешь…"
+        advance until "Ой, но если вы меня укроете…" timeout 60.0
+        assert "Ой, но если вы меня укроете…"
     testcase d_0358:
         description "chapters/3/script-ch3_4.rpy:64 Говорят, при простуде лучше пропотеть. Это и"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Говорят, при простуде лучше пропотеть. Это из заботы." timeout 60.0
-        assert "Говорят, при простуде лучше пропотеть. Это из заботы."
+        advance until "Говорят, при простуде полезно пропотеть. Я же для вашего блага." timeout 60.0
+        assert "Говорят, при простуде полезно пропотеть. Я же для вашего блага."
     testcase d_0359:
         description "chapters/3/script-ch3_4.rpy:67 А-ага. Ка-как раз нормально, ну, так мне каж"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "А-ага. Ка-как раз нормально, ну, так мне кажется." timeout 60.0
-        assert "А-ага. Ка-как раз нормально, ну, так мне кажется."
+        advance until "А, ну да. Те-теперь мне в самый раз… кажется." timeout 60.0
+        assert "А, ну да. Те-теперь мне в самый раз… кажется."
     testcase d_0360:
         description "chapters/3/script-ch3_4.rpy:70 Как хорошо! Я хотела вас согреть и приготови"
         $ qa_reset_state()
@@ -2182,32 +2182,32 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:78 Так нельзя, Харуна-сан. Как раз при простуде"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Так нельзя, Харуна-сан. Как раз при простуде и надо есть." timeout 60.0
-        assert "Так нельзя, Харуна-сан. Как раз при простуде и надо есть."
+        advance until "Так нельзя, Харуна-сан. При простуде особенно важно хорошо питаться." timeout 60.0
+        assert "Так нельзя, Харуна-сан. При простуде особенно важно хорошо питаться."
     testcase d_0363:
         description "chapters/3/script-ch3_4.rpy:83 Простуда не пройдёт, пока как следует не под"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Простуда не пройдёт, пока как следует не подкрепишься, понимаете-ка?" timeout 60.0
-        assert "Простуда не пройдёт, пока как следует не подкрепишься, понимаете-ка?"
+        advance until "Пока вы как следует не подкрепитесь, простуда так и не пройдёт." timeout 60.0
+        assert "Пока вы как следует не подкрепитесь, простуда так и не пройдёт."
     testcase d_0364:
         description "chapters/3/script-ch3_4.rpy:86 Уж не хочешь ли ты во что бы то ни стало зас"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Уж не хочешь ли ты во что бы то ни стало заставить меня поесть?" timeout 60.0
-        assert "Уж не хочешь ли ты во что бы то ни стало заставить меня поесть?"
+        advance until "Вы что… во что бы то ни стало хотите заставить меня это съесть?" timeout 60.0
+        assert "Вы что… во что бы то ни стало хотите заставить меня это съесть?"
     testcase d_0365:
         description "chapters/3/script-ch3_4.rpy:89 Во что бы то ни стало — да как жестоко. Я пр"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Во что бы то ни стало — да как жестоко. Я приготовила это блюдо с душой, потому что хотела, чтобы Харуна-сан поела." timeout 60.0
-        assert "Во что бы то ни стало — да как жестоко. Я приготовила это блюдо с душой, потому что хотела, чтобы Харуна-сан поела."
+        advance until "Заставить? Ну что вы… Я так старалась, когда готовила для вас, Харуна-сан. Мне очень хотелось, чтобы вы попробовали." timeout 60.0
+        assert "Заставить? Ну что вы… Я так старалась, когда готовила для вас, Харуна-сан. Мне очень хотелось, чтобы вы попробовали."
     testcase d_0366:
         description "chapters/3/script-ch3_4.rpy:94 Если бы болезнь уже прошла, может, есть и не"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Если бы болезнь уже прошла, может, есть и не нужно… ну, так я подумала…" timeout 60.0
-        assert "Если бы болезнь уже прошла, может, есть и не нужно… ну, так я подумала…"
+        advance until "Хотя, если вы уже поправились, можно, пожалуй, и не есть…" timeout 60.0
+        assert "Хотя, если вы уже поправились, можно, пожалуй, и не есть…"
     testcase d_0367:
         description "chapters/3/script-ch3_4.rpy:97 …"
         $ qa_reset_state()
@@ -2218,14 +2218,14 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:102 Она пытается вырвать у меня признание, что я"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Она пытается вырвать у меня признание, что я не больна…" timeout 60.0
-        assert "Она пытается вырвать у меня признание, что я не больна…"
+        advance until "Так вот она чего добивается… Хочет, чтобы я призналась, что вовсе не больна…" timeout 60.0
+        assert "Так вот она чего добивается… Хочет, чтобы я призналась, что вовсе не больна…"
     testcase d_0369:
         description "chapters/3/script-ch3_4.rpy:105 Ей не нравится, что за мной ухаживает Хирага"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Ей не нравится, что за мной ухаживает Хирага-кун, я уверена… но и мне сдаваться не входит в планы…" timeout 60.0
-        assert "Ей не нравится, что за мной ухаживает Хирага-кун, я уверена… но и мне сдаваться не входит в планы…"
+        advance until "Ей наверняка не нравится, что за мной ухаживает Хирага-кун… Но я тоже не собираюсь уступать…" timeout 60.0
+        assert "Ей наверняка не нравится, что за мной ухаживает Хирага-кун… Но я тоже не собираюсь уступать…"
     testcase d_0370:
         description "chapters/3/script-ch3_4.rpy:108 …Я не сдамся."
         $ qa_reset_state()
@@ -2239,11 +2239,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "А? Вы что-то сказали?" timeout 60.0
         assert "А? Вы что-то сказали?"
     testcase d_0372:
-        description "chapters/3/script-ch3_4.rpy:114 Н-нет, ничего~."
+        description "chapters/3/script-ch3_4.rpy:114 Не-ет, ничего…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Н-нет, ничего~." timeout 60.0
-        assert "Н-нет, ничего~."
+        advance until "Не-ет, ничего…" timeout 60.0
+        assert "Не-ет, ничего…"
     testcase d_0373:
         description "chapters/3/script-ch3_4.rpy:117 Ну-с, всё готово."
         $ qa_reset_state()
@@ -2251,29 +2251,29 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Ну-с, всё готово." timeout 60.0
         assert "Ну-с, всё готово."
     testcase d_0374:
-        description "chapters/3/script-ch3_4.rpy:120 Ой, выглядит очень горячим… Прямо кипит."
+        description "chapters/3/script-ch3_4.rpy:120 Ой, какое горячее… Да оно же чуть ли не кипит."
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Ой, выглядит очень горячим… Прямо кипит." timeout 60.0
-        assert "Ой, выглядит очень горячим… Прямо кипит."
+        advance until "Ой, какое горячее… Да оно же чуть ли не кипит." timeout 60.0
+        assert "Ой, какое горячее… Да оно же чуть ли не кипит."
     testcase d_0375:
         description "chapters/3/script-ch3_4.rpy:123 Но всё же это, пожалуй, слишком горячо, чтоб"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Но всё же это, пожалуй, слишком горячо, чтобы есть…" timeout 60.0
-        assert "Но всё же это, пожалуй, слишком горячо, чтобы есть…"
+        advance until "Боюсь, такое горячее я не смогу съесть…" timeout 60.0
+        assert "Боюсь, такое горячее я не смогу съесть…"
     testcase d_0376:
         description "chapters/3/script-ch3_4.rpy:126 Нет-нет, больному нужно съесть хотя бы столь"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Нет-нет, больному нужно съесть хотя бы столько…" timeout 60.0
-        assert "Нет-нет, больному нужно съесть хотя бы столько…"
+        advance until "Нет-нет, когда болеешь, надо есть именно такое горячее…" timeout 60.0
+        assert "Нет-нет, когда болеешь, надо есть именно такое горячее…"
     testcase d_0377:
         description "chapters/3/script-ch3_4.rpy:131 Ах да, я ещё заготовила дрова — позже разожг"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Ах да, я ещё заготовила дрова — позже разожгу камин." timeout 60.0
-        assert "Ах да, я ещё заготовила дрова — позже разожгу камин."
+        advance until "Ах да, я ещё и дров принесла. Потом разожгу камин." timeout 60.0
+        assert "Ах да, я ещё и дров принесла. Потом разожгу камин."
     testcase d_0378:
         description "chapters/3/script-ch3_4.rpy:134 Э…!!"
         $ qa_reset_state()
@@ -2281,53 +2281,53 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Э…!!" timeout 60.0
         assert "Э…!!"
     testcase d_0379:
-        description "chapters/3/script-ch3_4.rpy:139 Уфу, уфуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:139 Хи-хи… Хи-хи-хи…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Уфу, уфуфуфу…" timeout 60.0
-        assert "Уфу, уфуфуфу…"
+        advance until "Хи-хи… Хи-хи-хи…" timeout 60.0
+        assert "Хи-хи… Хи-хи-хи…"
     testcase d_0380:
-        description "chapters/3/script-ch3_4.rpy:142 Фуфу, фуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:142 Хе-хе… Хе-хе-хе…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Фуфу, фуфуфу…" timeout 60.0
-        assert "Фуфу, фуфуфу…"
+        advance until "Хе-хе… Хе-хе-хе…" timeout 60.0
+        assert "Хе-хе… Хе-хе-хе…"
     testcase d_0381:
-        description "chapters/3/script-ch3_4.rpy:153 Луиза-то куда ушла…"
+        description "chapters/3/script-ch3_4.rpy:153 Ну и куда запропастилась Луиза…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Луиза-то куда ушла…" timeout 60.0
-        assert "Луиза-то куда ушла…"
+        advance until "Ну и куда запропастилась Луиза…" timeout 60.0
+        assert "Ну и куда запропастилась Луиза…"
     testcase d_0382:
-        description "chapters/3/script-ch3_4.rpy:160 У-ува-ах!? Ч-что это вообще!?"
+        description "chapters/3/script-ch3_4.rpy:160 Ух ты! Ч-что за…?!"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "У-ува-ах!? Ч-что это вообще!?" timeout 60.0
-        assert "У-ува-ах!? Ч-что это вообще!?"
+        advance until "Ух ты! Ч-что за…?!" timeout 60.0
+        assert "Ух ты! Ч-что за…?!"
     testcase d_0383:
-        description "chapters/3/script-ch3_4.rpy:163 Эта жара ненормальна—!?"
+        description "chapters/3/script-ch3_4.rpy:163 Да что тут за пекло такое?!"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Эта жара ненормальна—!?" timeout 60.0
-        assert "Эта жара ненормальна—!?"
+        advance until "Да что тут за пекло такое?!" timeout 60.0
+        assert "Да что тут за пекло такое?!"
     testcase d_0384:
-        description "chapters/3/script-ch3_4.rpy:169 Уфуфу, уфуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:169 Хи-хи-хи… Хи-хи-хи-хи…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Уфуфу, уфуфуфу…" timeout 60.0
-        assert "Уфуфу, уфуфуфу…"
+        advance until "Хи-хи-хи… Хи-хи-хи-хи…" timeout 60.0
+        assert "Хи-хи-хи… Хи-хи-хи-хи…"
     testcase d_0385:
-        description "chapters/3/script-ch3_4.rpy:172 Фуфуфу, фуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:172 Хе-хе-хе… Хе-хе-хе-хе…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Фуфуфу, фуфуфу…" timeout 60.0
-        assert "Фуфуфу, фуфуфу…"
+        advance until "Хе-хе-хе… Хе-хе-хе-хе…" timeout 60.0
+        assert "Хе-хе-хе… Хе-хе-хе-хе…"
     testcase d_0386:
         description "chapters/3/script-ch3_4.rpy:177 Ч-что вы делаете? Ещё и улыбаетесь друг друг"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Ч-что вы делаете? Ещё и улыбаетесь друг другу в такой жаре!" timeout 60.0
-        assert "Ч-что вы делаете? Ещё и улыбаетесь друг другу в такой жаре!"
+        advance until "В-вы чего это в такую жару сидите и улыбаетесь друг другу?" timeout 60.0
+        assert "В-вы чего это в такую жару сидите и улыбаетесь друг другу?"
     testcase d_0387:
         description "chapters/3/script-ch3_4.rpy:182 Н-ну…"
         $ qa_reset_state()
@@ -2350,8 +2350,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:203 Да нет, нет — что ты говоришь? Это совсем не"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Да нет, нет — что ты говоришь? Это совсем не «всё в порядке»!" timeout 60.0
-        assert "Да нет, нет — что ты говоришь? Это совсем не «всё в порядке»!"
+        advance until "Да ты что! По тебе совсем не скажешь, что всё в порядке!" timeout 60.0
+        assert "Да ты что! По тебе совсем не скажешь, что всё в порядке!"
     testcase d_0391:
         description "chapters/3/script-ch3_4.rpy:208 Ты вся в поту — сколько на тебе одеял?"
         $ qa_reset_state()
@@ -2365,11 +2365,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Э-это…" timeout 60.0
         assert "Э-это…"
     testcase d_0393:
-        description "chapters/3/script-ch3_4.rpy:218 Это?"
+        description "chapters/3/script-ch3_4.rpy:218 Что «это»?"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Это?" timeout 60.0
-        assert "Это?"
+        advance until "Что «это»?" timeout 60.0
+        assert "Что «это»?"
     testcase d_0394:
         description "chapters/3/script-ch3_4.rpy:223 Ничего…"
         $ qa_reset_state()
@@ -2380,8 +2380,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:228 Вот о чём я — в такой ситуации «ничего» не б"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Вот о чём я — в такой ситуации «ничего» не бывает, правильно?" timeout 60.0
-        assert "Вот о чём я — в такой ситуации «ничего» не бывает, правильно?"
+        advance until "Ну как это «ничего»? Ты на себя посмотри!" timeout 60.0
+        assert "Ну как это «ничего»? Ты на себя посмотри!"
     testcase d_0396:
         description "chapters/3/script-ch3_4.rpy:237 Сиеста, ты в порядке?"
         $ qa_reset_state()
@@ -2389,47 +2389,47 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Сиеста, ты в порядке?" timeout 60.0
         assert "Сиеста, ты в порядке?"
     testcase d_0397:
-        description "chapters/3/script-ch3_4.rpy:242 А, Сайто-сан… Уфуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:242 Ой, Сайто-сан… Хи-хи-хи…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "А, Сайто-сан… Уфуфуфу…" timeout 60.0
-        assert "А, Сайто-сан… Уфуфуфу…"
+        advance until "Ой, Сайто-сан… Хи-хи-хи…" timeout 60.0
+        assert "Ой, Сайто-сан… Хи-хи-хи…"
     testcase d_0398:
-        description "chapters/3/script-ch3_4.rpy:249 Нет, я не про «Сайто-сан»—"
+        description "chapters/3/script-ch3_4.rpy:249 Да при чём тут Сайто-сан? Я про тебя спрашиваю."
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Нет, я не про «Сайто-сан»—" timeout 60.0
-        assert "Нет, я не про «Сайто-сан»—"
+        advance until "Да при чём тут Сайто-сан? Я про тебя спрашиваю." timeout 60.0
+        assert "Да при чём тут Сайто-сан? Я про тебя спрашиваю."
     testcase d_0399:
-        description "chapters/3/script-ch3_4.rpy:254 Да-а. Всё хоро-ошо."
+        description "chapters/3/script-ch3_4.rpy:254 Да-а. Всё хорошо-о."
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Да-а. Всё хоро-ошо." timeout 60.0
-        assert "Да-а. Всё хоро-ошо."
+        advance until "Да-а. Всё хорошо-о." timeout 60.0
+        assert "Да-а. Всё хорошо-о."
     testcase d_0400:
         description "chapters/3/script-ch3_4.rpy:259 Совсем не выглядишь хорошо… Скажи лучше, что"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Совсем не выглядишь хорошо… Скажи лучше, что вы тут делаете вдвоём?" timeout 60.0
-        assert "Совсем не выглядишь хорошо… Скажи лучше, что вы тут делаете вдвоём?"
+        advance until "Что-то по тебе не скажешь… Вы тут вообще чем вдвоём занимаетесь?" timeout 60.0
+        assert "Что-то по тебе не скажешь… Вы тут вообще чем вдвоём занимаетесь?"
     testcase d_0401:
         description "chapters/3/script-ch3_4.rpy:264 А, ну, это… Я просто немного прогревала комн"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "А, ну, это… Я просто немного прогревала комнату…" timeout 60.0
-        assert "А, ну, это… Я просто немного прогревала комнату…"
+        advance until "Н-ну, понимаете… Я хотела немного согреть комнату, и вот…" timeout 60.0
+        assert "Н-ну, понимаете… Я хотела немного согреть комнату, и вот…"
     testcase d_0402:
-        description "chapters/3/script-ch3_4.rpy:269 Прогревала? Зачем?"
+        description "chapters/3/script-ch3_4.rpy:269 Согреть комнату? Зачем?"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Прогревала? Зачем?" timeout 60.0
-        assert "Прогревала? Зачем?"
+        advance until "Согреть комнату? Зачем?" timeout 60.0
+        assert "Согреть комнату? Зачем?"
     testcase d_0403:
-        description "chapters/3/script-ch3_4.rpy:272 Это, как бы сказать…"
+        description "chapters/3/script-ch3_4.rpy:272 Ну, это… как бы вам сказать…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Это, как бы сказать…" timeout 60.0
-        assert "Это, как бы сказать…"
+        advance until "Ну, это… как бы вам сказать…" timeout 60.0
+        assert "Ну, это… как бы вам сказать…"
     testcase d_0404:
         description "chapters/3/script-ch3_4.rpy:277 Как бы сказать?"
         $ qa_reset_state()
@@ -2437,17 +2437,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Как бы сказать?" timeout 60.0
         assert "Как бы сказать?"
     testcase d_0405:
-        description "chapters/3/script-ch3_4.rpy:280 Уфуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:280 Хи-хи-хи-хи…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Уфуфуфу…" timeout 60.0
-        assert "Уфуфуфу…"
+        advance until "Хи-хи-хи-хи…" timeout 60.0
+        assert "Хи-хи-хи-хи…"
     testcase d_0406:
-        description "chapters/3/script-ch3_4.rpy:285 Нет, я не про «уфуфу»—"
+        description "chapters/3/script-ch3_4.rpy:285 Ну вот, опять хихикаешь…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Нет, я не про «уфуфу»—" timeout 60.0
-        assert "Нет, я не про «уфуфу»—"
+        advance until "Ну вот, опять хихикаешь…" timeout 60.0
+        assert "Ну вот, опять хихикаешь…"
     testcase d_0407:
         description "chapters/3/script-ch3_4.rpy:294 …А Луиза?!"
         $ qa_reset_state()
@@ -2455,11 +2455,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "…А Луиза?!" timeout 60.0
         assert "…А Луиза?!"
     testcase d_0408:
-        description "chapters/3/script-ch3_4.rpy:300 Если вы о мадемуазель Вальер — её здесь нет."
+        description "chapters/3/script-ch3_4.rpy:300 Если вы о мадемуазель Вальер, то её здесь нет."
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Если вы о мадемуазель Вальер — её здесь нет." timeout 60.0
-        assert "Если вы о мадемуазель Вальер — её здесь нет."
+        advance until "Если вы о мадемуазель Вальер, то её здесь нет." timeout 60.0
+        assert "Если вы о мадемуазель Вальер, то её здесь нет."
     testcase d_0409:
         description "chapters/3/script-ch3_4.rpy:303 Да, нас только двое…"
         $ qa_reset_state()
@@ -2470,8 +2470,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:308 Понятно… И что вы делаете вдвоём? Комната ра"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Понятно… И что вы делаете вдвоём? Комната раскалена." timeout 60.0
-        assert "Понятно… И что вы делаете вдвоём? Комната раскалена."
+        advance until "Ясно… И чем это вы тут вдвоём занимаетесь? Зачем такую жару устроили?" timeout 60.0
+        assert "Ясно… И чем это вы тут вдвоём занимаетесь? Зачем такую жару устроили?"
     testcase d_0411:
         description "chapters/3/script-ch3_4.rpy:313 …"
         $ qa_reset_state()
@@ -2485,17 +2485,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "…" timeout 60.0
         assert "…"
     testcase d_0413:
-        description "chapters/3/script-ch3_4.rpy:321 Уфуфу, уфуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:321 Хи-хи-хи… Хи-хи-хи-хи…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Уфуфу, уфуфуфу…" timeout 60.0
-        assert "Уфуфу, уфуфуфу…"
+        advance until "Хи-хи-хи… Хи-хи-хи-хи…" timeout 60.0
+        assert "Хи-хи-хи… Хи-хи-хи-хи…"
     testcase d_0414:
-        description "chapters/3/script-ch3_4.rpy:326 Фуфуфу, фуфуфу…"
+        description "chapters/3/script-ch3_4.rpy:326 Хе-хе-хе… Хе-хе-хе-хе…"
         $ qa_reset_state()
         run Jump("ch3_4")
-        advance until "Фуфуфу, фуфуфу…" timeout 60.0
-        assert "Фуфуфу, фуфуфу…"
+        advance until "Хе-хе-хе… Хе-хе-хе-хе…" timeout 60.0
+        assert "Хе-хе-хе… Хе-хе-хе-хе…"
     testcase d_0415:
         description "chapters/3/script-ch3_4.rpy:331 Я уже ничего не понимаю…"
         $ qa_reset_state()
@@ -2509,17 +2509,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Что вообще здесь происходит?" timeout 60.0
         assert "Что вообще здесь происходит?"
     testcase d_0417:
-        description "chapters/3/script-ch3_4.rpy:345 Ух ты, в самом деле жарко~. А, Сайто…"
+        description "chapters/3/script-ch3_4.rpy:345 Ух, а тут и правда жарко… Ой, Сайто…"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Ух ты, в самом деле жарко~. А, Сайто…" timeout 60.0
-        assert "Ух ты, в самом деле жарко~. А, Сайто…"
+        advance until "Ух, а тут и правда жарко… Ой, Сайто…" timeout 60.0
+        assert "Ух, а тут и правда жарко… Ой, Сайто…"
     testcase d_0418:
         description "chapters/3/script-ch3_4.rpy:350 Эй, Луиза. Ты же видела моё лицо — я посмотр"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Эй, Луиза. Ты же видела моё лицо — я посмотрел так, будто всё плохо, да?" timeout 60.0
-        assert "Эй, Луиза. Ты же видела моё лицо — я посмотрел так, будто всё плохо, да?"
+        advance until "Эй, Луиза. Ты ведь как меня увидела, у тебя прямо на лице было написано «Ой, попалась!», да?" timeout 60.0
+        assert "Эй, Луиза. Ты ведь как меня увидела, у тебя прямо на лице было написано «Ой, попалась!», да?"
     testcase d_0419:
         description "chapters/3/script-ch3_4.rpy:355 А? О чём ты?"
         $ qa_reset_state()
@@ -2530,32 +2530,32 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:360 Ты как-то не слишком удивлена, как тут жарко"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Ты как-то не слишком удивлена, как тут жарко." timeout 60.0
-        assert "Ты как-то не слишком удивлена, как тут жарко."
+        advance until "И жара в комнате тебя, я смотрю, не особо удивляет." timeout 60.0
+        assert "И жара в комнате тебя, я смотрю, не особо удивляет."
     testcase d_0421:
-        description "chapters/3/script-ch3_4.rpy:365 Э-это тебе показалось!"
+        description "chapters/3/script-ch3_4.rpy:365 М-может, тебе показалось?"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Э-это тебе показалось!" timeout 60.0
-        assert "Э-это тебе показалось!"
+        advance until "М-может, тебе показалось?" timeout 60.0
+        assert "М-может, тебе показалось?"
     testcase d_0422:
         description "chapters/3/script-ch3_4.rpy:370 И вообще, у тебя самой комната в таком состо"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "И вообще, у тебя самой комната в таком состоянии — стоило бы хоть немного удивиться…" timeout 60.0
-        assert "И вообще, у тебя самой комната в таком состоянии — стоило бы хоть немного удивиться…"
+        advance until "Это же твоя комната! Могла бы хоть немного удивиться, что тут такое творится…" timeout 60.0
+        assert "Это же твоя комната! Могла бы хоть немного удивиться, что тут такое творится…"
     testcase d_0423:
         description "chapters/3/script-ch3_4.rpy:375 …Ва-а, Сиеста, ты в порядке-? Как так вышло-"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "…Ва-а, Сиеста, ты в порядке-? Как так вышло-!" timeout 60.0
-        assert "…Ва-а, Сиеста, ты в порядке-? Как так вышло-!"
+        advance until "…Ой-ой-ой! Сиеста, ты в поря-а-адке? Да ка-а-ак же так вышло?!" timeout 60.0
+        assert "…Ой-ой-ой! Сиеста, ты в поря-а-адке? Да ка-а-ак же так вышло?!"
     testcase d_0424:
-        description "chapters/3/script-ch3_4.rpy:379 Прям таки нарочно…"
+        description "chapters/3/script-ch3_4.rpy:379 Ну и притворщица…"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Прям таки нарочно…" timeout 60.0
-        assert "Прям таки нарочно…"
+        advance until "Ну и притворщица…" timeout 60.0
+        assert "Ну и притворщица…"
     testcase d_0425:
         description "chapters/3/script-ch3_4.rpy:384 М-мадемуазель Вальер… Я больше не могу."
         $ qa_reset_state()
@@ -2569,23 +2569,23 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "П-подожди, Сиеста!?" timeout 60.0
         assert "П-подожди, Сиеста!?"
     testcase d_0427:
-        description "chapters/3/script-ch3_4.rpy:392 Доверяю остальное вашим ру……к…… Хау!?"
+        description "chapters/3/script-ch3_4.rpy:392 А дальше уж вы… сами… Ах!"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Доверяю остальное вашим ру……к…… Хау!?" timeout 60.0
-        assert "Доверяю остальное вашим ру……к…… Хау!?"
+        advance until "А дальше уж вы… сами… Ах!" timeout 60.0
+        assert "А дальше уж вы… сами… Ах!"
     testcase d_0428:
-        description "chapters/3/script-ch3_4.rpy:400 Ва-а—Сиеста!?"
+        description "chapters/3/script-ch3_4.rpy:400 Ой! Сиеста?!"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Ва-а—Сиеста!?" timeout 60.0
-        assert "Ва-а—Сиеста!?"
+        advance until "Ой! Сиеста?!" timeout 60.0
+        assert "Ой! Сиеста?!"
     testcase d_0429:
-        description "chapters/3/script-ch3_4.rpy:405 Ну-ка приди в себя, Сиеста! Сиеста-а!?"
+        description "chapters/3/script-ch3_4.rpy:405 Приди в себя, Сиеста! Сиеста, ты слышишь?!"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Ну-ка приди в себя, Сиеста! Сиеста-а!?" timeout 60.0
-        assert "Ну-ка приди в себя, Сиеста! Сиеста-а!?"
+        advance until "Приди в себя, Сиеста! Сиеста, ты слышишь?!" timeout 60.0
+        assert "Приди в себя, Сиеста! Сиеста, ты слышишь?!"
     testcase d_0430:
         description "chapters/3/script-ch3_4.rpy:412 ………………"
         $ qa_reset_state()
@@ -2629,11 +2629,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Д-да!" timeout 60.0
         assert "Д-да!"
     testcase d_0437:
-        description "chapters/3/script-ch3_4.rpy:445 Вы двое — что вы натворили?"
+        description "chapters/3/script-ch3_4.rpy:445 Что вы тут вдвоём натворили?"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Вы двое — что вы натворили?" timeout 60.0
-        assert "Вы двое — что вы натворили?"
+        advance until "Что вы тут вдвоём натворили?" timeout 60.0
+        assert "Что вы тут вдвоём натворили?"
     testcase d_0438:
         description "chapters/3/script-ch3_4.rpy:450 Я ничего не…"
         $ qa_reset_state()
@@ -2644,14 +2644,14 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_4.rpy:453 Как это «ничего»! Сиеста с тобой нагрели ком"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Как это «ничего»! Сиеста с тобой нагрели комнату до безумия — о чём вы думали?!" timeout 60.0
-        assert "Как это «ничего»! Сиеста с тобой нагрели комнату до безумия — о чём вы думали?!"
+        advance until "Как это «ничего»?! Вы с Сиестой тут настоящую баню устроили! Вы вообще о чём думали?!" timeout 60.0
+        assert "Как это «ничего»?! Вы с Сиестой тут настоящую баню устроили! Вы вообще о чём думали?!"
     testcase d_0440:
         description "chapters/3/script-ch3_4.rpy:458 Харуна ведь больна! Даже если бы не она — от"
         $ qa_reset_state()
         run Jump("ch3_4_168")
-        advance until "Харуна ведь больна! Даже если бы не она — от такого сломалось бы любое тело, понятно?!" timeout 60.0
-        assert "Харуна ведь больна! Даже если бы не она — от такого сломалось бы любое тело, понятно?!"
+        advance until "Харуна же больна! Да от такого и здоровый свалится!" timeout 60.0
+        assert "Харуна же больна! Да от такого и здоровый свалится!"
     testcase d_0441:
         description "chapters/3/script-ch3_4.rpy:460 Но кто тут устроил весь этот сыр-бор?"
         $ qa_reset_state()
@@ -2686,8 +2686,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:41 Н-нет, это не так, Сайто-сан! Это я всё зате"
         $ qa_reset_state()
         run Jump("ch3_5_169")
-        advance until "Н-нет, это не так, Сайто-сан! Это я всё затеяла, и—" timeout 60.0
-        assert "Н-нет, это не так, Сайто-сан! Это я всё затеяла, и—"
+        advance until "Н-нет, Сайто-сан! Это я всё затеяла…" timeout 60.0
+        assert "Н-нет, Сайто-сан! Это я всё затеяла…"
     testcase d_0447:
         description "chapters/3/script-ch3_5.rpy:44 Прости, Сиеста, но можешь помолчать?"
         $ qa_reset_state()
@@ -2695,11 +2695,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Прости, Сиеста, но можешь помолчать?" timeout 60.0
         assert "Прости, Сиеста, но можешь помолчать?"
     testcase d_0448:
-        description "chapters/3/script-ch3_5.rpy:57 Это не похоже на обычную Сиесту."
+        description "chapters/3/script-ch3_5.rpy:57 Сиеста, это на тебя совсем не похоже."
         $ qa_reset_state()
         run Jump("ch3_5_170")
-        advance until "Это не похоже на обычную Сиесту." timeout 60.0
-        assert "Это не похоже на обычную Сиесту."
+        advance until "Сиеста, это на тебя совсем не похоже." timeout 60.0
+        assert "Сиеста, это на тебя совсем не похоже."
     testcase d_0449:
         description "chapters/3/script-ch3_5.rpy:62 Простите…"
         $ qa_reset_state()
@@ -2710,20 +2710,20 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:67 Никогда бы не подумал, что Сиеста на такое с"
         $ qa_reset_state()
         run Jump("ch3_5_170")
-        advance until "Никогда бы не подумал, что Сиеста на такое способна… Разочарован." timeout 60.0
-        assert "Никогда бы не подумал, что Сиеста на такое способна… Разочарован."
+        advance until "Сиеста, я и не думал, что ты на такое способна… Ты меня разочаровала." timeout 60.0
+        assert "Сиеста, я и не думал, что ты на такое способна… Ты меня разочаровала."
     testcase d_0451:
-        description "chapters/3/script-ch3_5.rpy:72 Га-н!?"
+        description "chapters/3/script-ch3_5.rpy:72 Я… разочаровала?!"
         $ qa_reset_state()
         run Jump("ch3_5_170")
-        advance until "Га-н!?" timeout 60.0
-        assert "Га-н!?"
+        advance until "Я… разочаровала?!" timeout 60.0
+        assert "Я… разочаровала?!"
     testcase d_0452:
-        description "chapters/3/script-ch3_5.rpy:79 Сайто! Это было уже через чур!"
+        description "chapters/3/script-ch3_5.rpy:79 Сайто! Ну это уж чересчур!"
         $ qa_reset_state()
         run Jump("ch3_5_170")
-        advance until "Сайто! Это было уже через чур!" timeout 60.0
-        assert "Сайто! Это было уже через чур!"
+        advance until "Сайто! Ну это уж чересчур!" timeout 60.0
+        assert "Сайто! Ну это уж чересчур!"
     testcase d_0453:
         description "chapters/3/script-ch3_5.rpy:84 Не думаю."
         $ qa_reset_state()
@@ -2737,11 +2737,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Вы двое что, недолюбливаете Харуну?" timeout 60.0
         assert "Вы двое что, недолюбливаете Харуну?"
     testcase d_0455:
-        description "chapters/3/script-ch3_5.rpy:101 Совсем нет, мы её не недолюбливаем… Просто…"
+        description "chapters/3/script-ch3_5.rpy:101 Что вы, вовсе нет… Просто…"
         $ qa_reset_state()
         run Jump("ch3_5_171")
-        advance until "Совсем нет, мы её не недолюбливаем… Просто…" timeout 60.0
-        assert "Совсем нет, мы её не недолюбливаем… Просто…"
+        advance until "Что вы, вовсе нет… Просто…" timeout 60.0
+        assert "Что вы, вовсе нет… Просто…"
     testcase d_0456:
         description "chapters/3/script-ch3_5.rpy:104 Потому что Сайто всё время хлопочет только о"
         $ qa_reset_state()
@@ -2752,14 +2752,14 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:109 И ради этого вы устроили такую проделку? Это"
         $ qa_reset_state()
         run Jump("ch3_5_171")
-        advance until "И ради этого вы устроили такую проделку? Это перебор, знаете ли." timeout 60.0
-        assert "И ради этого вы устроили такую проделку? Это перебор, знаете ли."
+        advance until "И поэтому вы решили ей насолить? Не слишком ли вы далеко зашли?" timeout 60.0
+        assert "И поэтому вы решили ей насолить? Не слишком ли вы далеко зашли?"
     testcase d_0458:
-        description "chapters/3/script-ch3_5.rpy:119 Я серьёзно, понимаешь! Я правда зол!"
+        description "chapters/3/script-ch3_5.rpy:119 Я на вас всерьёз разозлился!"
         $ qa_reset_state()
         run Jump("ch3_5_172")
-        advance until "Я серьёзно, понимаешь! Я правда зол!" timeout 60.0
-        assert "Я серьёзно, понимаешь! Я правда зол!"
+        advance until "Я на вас всерьёз разозлился!" timeout 60.0
+        assert "Я на вас всерьёз разозлился!"
     testcase d_0459:
         description "chapters/3/script-ch3_5.rpy:124 …Простите."
         $ qa_reset_state()
@@ -2776,8 +2776,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:140 Я попросил Сиесту убрать постель, открыл окн"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Я попросил Сиесту убрать постель, открыл окна, чтобы проветрить комнату. Наконец температура улеглась." timeout 60.0
-        assert "Я попросил Сиесту убрать постель, открыл окна, чтобы проветрить комнату. Наконец температура улеглась."
+        advance until "Я велел Сиесте убрать одеяла и открыл окна, чтобы проветрить комнату. Наконец в комнате стало прохладнее." timeout 60.0
+        assert "Я велел Сиесте убрать одеяла и открыл окна, чтобы проветрить комнату. Наконец в комнате стало прохладнее."
     testcase d_0462:
         description "chapters/3/script-ch3_5.rpy:145 Харуна, ты в порядке? Тебе не дурно?"
         $ qa_reset_state()
@@ -2797,17 +2797,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Это хорошо…" timeout 60.0
         assert "Это хорошо…"
     testcase d_0465:
-        description "chapters/3/script-ch3_5.rpy:160 Да мы ж не виноваты…"
+        description "chapters/3/script-ch3_5.rpy:160 Ну да, конечно, это мы во всём виноваты…"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Да мы ж не виноваты…" timeout 60.0
-        assert "Да мы ж не виноваты…"
+        advance until "Ну да, конечно, это мы во всём виноваты…" timeout 60.0
+        assert "Ну да, конечно, это мы во всём виноваты…"
     testcase d_0466:
-        description "chapters/3/script-ch3_5.rpy:163 Верно. Кажется, Сайто-сан нас не жалует…"
+        description "chapters/3/script-ch3_5.rpy:163 Да… Похоже, Сайто-сан нас больше не любит…"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Верно. Кажется, Сайто-сан нас не жалует…" timeout 60.0
-        assert "Верно. Кажется, Сайто-сан нас не жалует…"
+        advance until "Да… Похоже, Сайто-сан нас больше не любит…" timeout 60.0
+        assert "Да… Похоже, Сайто-сан нас больше не любит…"
     testcase d_0467:
         description "chapters/3/script-ch3_5.rpy:168 Нет, я не говорю, что вы плохие или что вы м"
         $ qa_reset_state()
@@ -2815,11 +2815,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Нет, я не говорю, что вы плохие или что вы мне неприятны. Я говорю, что вы зашли слишком далеко." timeout 60.0
         assert "Нет, я не говорю, что вы плохие или что вы мне неприятны. Я говорю, что вы зашли слишком далеко."
     testcase d_0468:
-        description "chapters/3/script-ch3_5.rpy:173 Но… Эй, Сиеста?"
+        description "chapters/3/script-ch3_5.rpy:173 Но ведь… Правда, Сиеста?"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Но… Эй, Сиеста?" timeout 60.0
-        assert "Но… Эй, Сиеста?"
+        advance until "Но ведь… Правда, Сиеста?" timeout 60.0
+        assert "Но ведь… Правда, Сиеста?"
     testcase d_0469:
         description "chapters/3/script-ch3_5.rpy:176 Да… Сайто-сан не поймёт."
         $ qa_reset_state()
@@ -2836,26 +2836,26 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:188 Тогда, Сайто-сан… У меня есть работа, так чт"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Тогда, Сайто-сан… У меня есть работа, так что…" timeout 60.0
-        assert "Тогда, Сайто-сан… У меня есть работа, так что…"
+        advance until "Что ж, Сайто-сан… Мне пора за работу…" timeout 60.0
+        assert "Что ж, Сайто-сан… Мне пора за работу…"
     testcase d_0472:
-        description "chapters/3/script-ch3_5.rpy:193 Понятно. Держись, Сиеста…"
+        description "chapters/3/script-ch3_5.rpy:193 Понятно. Ну, удачи тебе, Сиеста…"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Понятно. Держись, Сиеста…" timeout 60.0
-        assert "Понятно. Держись, Сиеста…"
+        advance until "Понятно. Ну, удачи тебе, Сиеста…" timeout 60.0
+        assert "Понятно. Ну, удачи тебе, Сиеста…"
     testcase d_0473:
-        description "chapters/3/script-ch3_5.rpy:196 Да…"
+        description "chapters/3/script-ch3_5.rpy:196 Ладно…"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Да…" timeout 60.0
-        assert "Да…"
+        advance until "Ладно…" timeout 60.0
+        assert "Ладно…"
     testcase d_0474:
-        description "chapters/3/script-ch3_5.rpy:201 Я не загрузил Сиесту…?"
+        description "chapters/3/script-ch3_5.rpy:201 Я, наверное, расстроил Сиесту…"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Я не загрузил Сиесту…?" timeout 60.0
-        assert "Я не загрузил Сиесту…?"
+        advance until "Я, наверное, расстроил Сиесту…" timeout 60.0
+        assert "Я, наверное, расстроил Сиесту…"
     testcase d_0475:
         description "chapters/3/script-ch3_5.rpy:206 …Неудивительно, что она расстроена. Даже я…"
         $ qa_reset_state()
@@ -2863,17 +2863,17 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "…Неудивительно, что она расстроена. Даже я…" timeout 60.0
         assert "…Неудивительно, что она расстроена. Даже я…"
     testcase d_0476:
-        description "chapters/3/script-ch3_5.rpy:211 Но это всё равно не оправдание, верно?"
+        description "chapters/3/script-ch3_5.rpy:211 Но ведь всему есть предел, разве нет?"
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Но это всё равно не оправдание, верно?" timeout 60.0
-        assert "Но это всё равно не оправдание, верно?"
+        advance until "Но ведь всему есть предел, разве нет?" timeout 60.0
+        assert "Но ведь всему есть предел, разве нет?"
     testcase d_0477:
-        description "chapters/3/script-ch3_5.rpy:216 Фу… Ладно. Я ненадолго выйду."
+        description "chapters/3/script-ch3_5.rpy:216 Эх… Ладно, проехали. Я ненадолго выйду."
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Фу… Ладно. Я ненадолго выйду." timeout 60.0
-        assert "Фу… Ладно. Я ненадолго выйду."
+        advance until "Эх… Ладно, проехали. Я ненадолго выйду." timeout 60.0
+        assert "Эх… Ладно, проехали. Я ненадолго выйду."
     testcase d_0478:
         description "chapters/3/script-ch3_5.rpy:221 Пойти с тобой?"
         $ qa_reset_state()
@@ -2884,8 +2884,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:226 Тебе не обязательно идти, Сайто. Только иди "
         $ qa_reset_state()
         run Jump("ch3_5_173")
-        advance until "Тебе не обязательно идти, Сайто. Только иди ухаживай за милой Харуной сколько душе угодно." timeout 60.0
-        assert "Тебе не обязательно идти, Сайто. Только иди ухаживай за милой Харуной сколько душе угодно."
+        advance until "Не надо, Сайто. Ухаживай за своей ненаглядной Харуной сколько душе угодно." timeout 60.0
+        assert "Не надо, Сайто. Ухаживай за своей ненаглядной Харуной сколько душе угодно."
     testcase d_0480:
         description "chapters/3/script-ch3_5.rpy:231 Что за тон…"
         $ qa_reset_state()
@@ -2896,8 +2896,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:249 Разве ухаживать за Харуной такое плохое дело"
         $ qa_reset_state()
         run Jump("ch3_5_174")
-        advance until "Разве ухаживать за Харуной такое плохое дело?" timeout 60.0
-        assert "Разве ухаживать за Харуной такое плохое дело?"
+        advance until "А что такого в том, что я ухаживаю за Харуной?" timeout 60.0
+        assert "А что такого в том, что я ухаживаю за Харуной?"
     testcase d_0482:
         description "chapters/3/script-ch3_5.rpy:254 Никто такого не говорил!"
         $ qa_reset_state()
@@ -2905,11 +2905,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Никто такого не говорил!" timeout 60.0
         assert "Никто такого не говорил!"
     testcase d_0483:
-        description "chapters/3/script-ch3_5.rpy:262 Тогда зачем вы это сделали?"
+        description "chapters/3/script-ch3_5.rpy:262 Тогда зачем ты так поступила?"
         $ qa_reset_state()
         run Jump("ch3_5_174")
-        advance until "Тогда зачем вы это сделали?" timeout 60.0
-        assert "Тогда зачем вы это сделали?"
+        advance until "Тогда зачем ты так поступила?" timeout 60.0
+        assert "Тогда зачем ты так поступила?"
     testcase d_0484:
         description "chapters/3/script-ch3_5.rpy:265 …"
         $ qa_reset_state()
@@ -2935,29 +2935,29 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Ну… это…" timeout 60.0
         assert "Ну… это…"
     testcase d_0488:
-        description "chapters/3/script-ch3_5.rpy:292 Хватит!! Такие слова слышать не хочу!"
+        description "chapters/3/script-ch3_5.rpy:292 Хватит! Если это просто пустые слова, лучше бы ты вообще промолчал!"
         $ qa_reset_state()
         run Jump("ch3_5_175")
-        advance until "Хватит!! Такие слова слышать не хочу!" timeout 60.0
-        assert "Хватит!! Такие слова слышать не хочу!"
+        advance until "Хватит! Если это просто пустые слова, лучше бы ты вообще промолчал!" timeout 60.0
+        assert "Хватит! Если это просто пустые слова, лучше бы ты вообще промолчал!"
     testcase d_0489:
-        description "chapters/3/script-ch3_5.rpy:295 Нет, послушай, я правда—"
+        description "chapters/3/script-ch3_5.rpy:295 Да я же правда…"
         $ qa_reset_state()
         run Jump("ch3_5_175")
-        advance until "Нет, послушай, я правда—" timeout 60.0
-        assert "Нет, послушай, я правда—"
+        advance until "Да я же правда…" timeout 60.0
+        assert "Да я же правда…"
     testcase d_0490:
-        description "chapters/3/script-ch3_5.rpy:304 Я просто констатирую объективные факты."
+        description "chapters/3/script-ch3_5.rpy:304 Я просто стараюсь быть объективным."
         $ qa_reset_state()
         run Jump("ch3_5_176")
-        advance until "Я просто констатирую объективные факты." timeout 60.0
-        assert "Я просто констатирую объективные факты."
+        advance until "Я просто стараюсь быть объективным." timeout 60.0
+        assert "Я просто стараюсь быть объективным."
     testcase d_0491:
         description "chapters/3/script-ch3_5.rpy:309 Так ли…? И тебе правда кажется, что ты объек"
         $ qa_reset_state()
         run Jump("ch3_5_176")
-        advance until "Так ли…? И тебе правда кажется, что ты объективен, Сайто?" timeout 60.0
-        assert "Так ли…? И тебе правда кажется, что ты объективен, Сайто?"
+        advance until "Да ну… И ты считаешь, что смотришь на всё объективно, Сайто?" timeout 60.0
+        assert "Да ну… И ты считаешь, что смотришь на всё объективно, Сайто?"
     testcase d_0492:
         description "chapters/3/script-ch3_5.rpy:314 Да, я так и считаю."
         $ qa_reset_state()
@@ -2974,8 +2974,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:327 В-во-об-ще-то! Я одна выхожу, а ты оставайся"
         $ qa_reset_state()
         run Jump("ch3_5_177")
-        advance until "В-во-об-ще-то! Я одна выхожу, а ты оставайся здесь, Сайто." timeout 60.0
-        assert "В-во-об-ще-то! Я одна выхожу, а ты оставайся здесь, Сайто."
+        advance until "Всё, ре-ше-но! Я пойду одна, а ты, Сайто, оставайся здесь." timeout 60.0
+        assert "Всё, ре-ше-но! Я пойду одна, а ты, Сайто, оставайся здесь."
     testcase d_0495:
         description "chapters/3/script-ch3_5.rpy:332 Ладно. Делай, что хочешь."
         $ qa_reset_state()
@@ -2983,11 +2983,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Ладно. Делай, что хочешь." timeout 60.0
         assert "Ладно. Делай, что хочешь."
     testcase d_0496:
-        description "chapters/3/script-ch3_5.rpy:337 О, я и собиралась."
+        description "chapters/3/script-ch3_5.rpy:337 А я так и сделаю."
         $ qa_reset_state()
         run Jump("ch3_5_177")
-        advance until "О, я и собиралась." timeout 60.0
-        assert "О, я и собиралась."
+        advance until "А я так и сделаю." timeout 60.0
+        assert "А я так и сделаю."
     testcase d_0497:
         description "chapters/3/script-ch3_5.rpy:345 Чёрт, эта Луиза… Что её так бесит… Я уже нич"
         $ qa_reset_state()
@@ -2995,11 +2995,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Чёрт, эта Луиза… Что её так бесит… Я уже ничего не понимаю." timeout 60.0
         assert "Чёрт, эта Луиза… Что её так бесит… Я уже ничего не понимаю."
     testcase d_0498:
-        description "chapters/3/script-ch3_5.rpy:359 Да уж… Этот Сайто просто с ума сводит!"
+        description "chapters/3/script-ch3_5.rpy:359 Ну и Сайто… Как же он меня бесит!"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Да уж… Этот Сайто просто с ума сводит!" timeout 60.0
-        assert "Да уж… Этот Сайто просто с ума сводит!"
+        advance until "Ну и Сайто… Как же он меня бесит!" timeout 60.0
+        assert "Ну и Сайто… Как же он меня бесит!"
     testcase d_0499:
         description "chapters/3/script-ch3_5.rpy:362 …Кирхе, это я, Луиза!!"
         $ qa_reset_state()
@@ -3007,11 +3007,11 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "…Кирхе, это я, Луиза!!" timeout 60.0
         assert "…Кирхе, это я, Луиза!!"
     testcase d_0500:
-        description "chapters/3/script-ch3_5.rpy:366 Погоди, Луиза. Разве нельзя стучать получше?"
+        description "chapters/3/script-ch3_5.rpy:366 Луиза, ну кто же так стучит?"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Погоди, Луиза. Разве нельзя стучать получше?" timeout 60.0
-        assert "Погоди, Луиза. Разве нельзя стучать получше?"
+        advance until "Луиза, ну кто же так стучит?" timeout 60.0
+        assert "Луиза, ну кто же так стучит?"
     testcase d_0501:
         description "chapters/3/script-ch3_5.rpy:369 Понимаю, что ты злишься, но срывать злость н"
         $ qa_reset_state()
@@ -3019,23 +3019,23 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Понимаю, что ты злишься, но срывать злость на вещах — не выход." timeout 60.0
         assert "Понимаю, что ты злишься, но срывать злость на вещах — не выход."
     testcase d_0502:
-        description "chapters/3/script-ch3_5.rpy:372 Заткнись! Я войду!!"
+        description "chapters/3/script-ch3_5.rpy:372 Заткнись! Я вхожу!"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Заткнись! Я войду!!" timeout 60.0
-        assert "Заткнись! Я войду!!"
+        advance until "Заткнись! Я вхожу!" timeout 60.0
+        assert "Заткнись! Я вхожу!"
     testcase d_0503:
         description "chapters/3/script-ch3_5.rpy:379 Мадемуазель Вальер, как поживают Сайто-сан и"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Мадемуазель Вальер, как поживают Сайто-сан и остальные?" timeout 60.0
-        assert "Мадемуазель Вальер, как поживают Сайто-сан и остальные?"
+        advance until "Мадемуазель Вальер, ну как там Сайто-сан и остальные?" timeout 60.0
+        assert "Мадемуазель Вальер, ну как там Сайто-сан и остальные?"
     testcase d_0504:
         description "chapters/3/script-ch3_5.rpy:382 Ах, безнадёжно, безнадёжно. Этот идиот хоть "
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Ах, безнадёжно, безнадёжно. Этот идиот хоть капельки не подозревает, что Харуна притворяется." timeout 60.0
-        assert "Ах, безнадёжно, безнадёжно. Этот идиот хоть капельки не подозревает, что Харуна притворяется."
+        advance until "Да всё без толку. Этот идиот даже не подозревает, что Харуна притворяется больной." timeout 60.0
+        assert "Да всё без толку. Этот идиот даже не подозревает, что Харуна притворяется больной."
     testcase d_0505:
         description "chapters/3/script-ch3_5.rpy:387 Понятно… Выходит, всё, что мы сделали, было "
         $ qa_reset_state()
@@ -3046,14 +3046,14 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:392 Не просто зря — оно дало самый настоящий обр"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Не просто зря — оно дало самый настоящий обратный эффект." timeout 60.0
-        assert "Не просто зря — оно дало самый настоящий обратный эффект."
+        advance until "Если бы просто зря! Вышло только хуже." timeout 60.0
+        assert "Если бы просто зря! Вышло только хуже."
     testcase d_0507:
-        description "chapters/3/script-ch3_5.rpy:397 Видишь, Табита? Я же говорила — провалилось."
+        description "chapters/3/script-ch3_5.rpy:397 Ну что, Табита? Я же говорила, что ничего не выйдет."
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Видишь, Табита? Я же говорила — провалилось." timeout 60.0
-        assert "Видишь, Табита? Я же говорила — провалилось."
+        advance until "Ну что, Табита? Я же говорила, что ничего не выйдет." timeout 60.0
+        assert "Ну что, Табита? Я же говорила, что ничего не выйдет."
     testcase d_0508:
         description "chapters/3/script-ch3_5.rpy:399 …"
         $ qa_reset_state()
@@ -3064,8 +3064,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:404 Вообще-то вы слишком мягкие. Эта Харуна тоже"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Вообще-то вы слишком мягкие. Эта Харуна тоже на Дорогого глаз положила, верно?" timeout 60.0
-        assert "Вообще-то вы слишком мягкие. Эта Харуна тоже на Дорогого глаз положила, верно?"
+        advance until "Какие же вы наивные! Эта Харуна ведь тоже на Дорогого глаз положила, правда?" timeout 60.0
+        assert "Какие же вы наивные! Эта Харуна ведь тоже на Дорогого глаз положила, правда?"
     testcase d_0510:
         description "chapters/3/script-ch3_5.rpy:409 Наверное."
         $ qa_reset_state()
@@ -3073,23 +3073,23 @@ testsuite qa_i18n_dialog_russian_ch3:
         advance until "Наверное." timeout 60.0
         assert "Наверное."
     testcase d_0511:
-        description "chapters/3/script-ch3_5.rpy:412 Даже на её месте я бы не сдалась."
+        description "chapters/3/script-ch3_5.rpy:412 Я бы на её месте, пожалуй, тоже не сдалась."
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Даже на её месте я бы не сдалась." timeout 60.0
-        assert "Даже на её месте я бы не сдалась."
+        advance until "Я бы на её месте, пожалуй, тоже не сдалась." timeout 60.0
+        assert "Я бы на её месте, пожалуй, тоже не сдалась."
     testcase d_0512:
         description "chapters/3/script-ch3_5.rpy:417 Потому что даже если жара перетомила бы её, "
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Потому что даже если жара перетомила бы её, перспектива, что Дорогой будет за ней ухаживать, — достаточная причина продержаться…" timeout 60.0
-        assert "Потому что даже если жара перетомила бы её, перспектива, что Дорогой будет за ней ухаживать, — достаточная причина продержаться…"
+        advance until "Да хоть бы я и слегла от такой жары! Стоит представить, как Дорогой будет за мной ухаживать, и я всё вытерплю…" timeout 60.0
+        assert "Да хоть бы я и слегла от такой жары! Стоит представить, как Дорогой будет за мной ухаживать, и я всё вытерплю…"
     testcase d_0513:
         description "chapters/3/script-ch3_5.rpy:422 В сказке, которую рассказывал мой прадедушка"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "В сказке, которую рассказывал мой прадедушка, это, правда, сработало…" timeout 60.0
-        assert "В сказке, которую рассказывал мой прадедушка, это, правда, сработало…"
+        advance until "А вот в сказке, которую мне рассказывал прадедушка, всё получилось…" timeout 60.0
+        assert "А вот в сказке, которую мне рассказывал прадедушка, всё получилось…"
     testcase d_0514:
         description "chapters/3/script-ch3_5.rpy:427 Что за история?"
         $ qa_reset_state()
@@ -3100,44 +3100,44 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:430 Да, мадемуазель Цербст. Это сказка о Северно"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Да, мадемуазель Цербст. Это сказка о Северном ветре и Солнце, которые спорили, кто снимет с путника плащ." timeout 60.0
-        assert "Да, мадемуазель Цербст. Это сказка о Северном ветре и Солнце, которые спорили, кто снимет с путника плащ."
+        advance until "В этой сказке, мадемуазель Цербст, Северный ветер и Солнце поспорили, кто заставит путника снять плащ." timeout 60.0
+        assert "В этой сказке, мадемуазель Цербст, Северный ветер и Солнце поспорили, кто заставит путника снять плащ."
     testcase d_0516:
         description "chapters/3/script-ch3_5.rpy:433 В истории Северный ветер пытается сдуть плащ"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "В истории Северный ветер пытается сдуть плащ, но не может…" timeout 60.0
-        assert "В истории Северный ветер пытается сдуть плащ, но не может…"
+        advance until "Северный ветер попытался сорвать с путника плащ, но у него ничего не вышло…" timeout 60.0
+        assert "Северный ветер попытался сорвать с путника плащ, но у него ничего не вышло…"
     testcase d_0517:
         description "chapters/3/script-ch3_5.rpy:438 а Солнце, заливая путника тёплым светом, поб"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "а Солнце, заливая путника тёплым светом, побуждает его снять плащ самому." timeout 60.0
-        assert "а Солнце, заливая путника тёплым светом, побуждает его снять плащ самому."
+        advance until "А Солнце пригрело путника, и он сам снял плащ." timeout 60.0
+        assert "А Солнце пригрело путника, и он сам снял плащ."
     testcase d_0518:
         description "chapters/3/script-ch3_5.rpy:443 Понятно. Значит, лучше уговорить человека ра"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Понятно. Значит, лучше уговорить человека раздеться, чем рвать одежду силой." timeout 60.0
-        assert "Понятно. Значит, лучше уговорить человека раздеться, чем рвать одежду силой."
+        advance until "Ясно. Чем силой срывать с человека одежду, лучше сделать так, чтобы он сам захотел раздеться." timeout 60.0
+        assert "Ясно. Чем силой срывать с человека одежду, лучше сделать так, чтобы он сам захотел раздеться."
     testcase d_0519:
         description "chapters/3/script-ch3_5.rpy:448 Но я не думала, что Харуна-сан такая терпели"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Но я не думала, что Харуна-сан такая терпеливая…" timeout 60.0
-        assert "Но я не думала, что Харуна-сан такая терпеливая…"
+        advance until "Я и не думала, что Харуна-сан столько вытерпит…" timeout 60.0
+        assert "Я и не думала, что Харуна-сан столько вытерпит…"
     testcase d_0520:
-        description "chapters/3/script-ch3_5.rpy:453 Хитрый и на хитрости спотыкается."
+        description "chapters/3/script-ch3_5.rpy:453 Сами себя перехитрили."
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Хитрый и на хитрости спотыкается." timeout 60.0
-        assert "Хитрый и на хитрости спотыкается."
+        advance until "Сами себя перехитрили." timeout 60.0
+        assert "Сами себя перехитрили."
     testcase d_0521:
         description "chapters/3/script-ch3_5.rpy:458 Я же говорю, Сиеста. Я думала, тот же план р"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Я же говорю, Сиеста. Я думала, тот же план раскроет притворство Харуны." timeout 60.0
-        assert "Я же говорю, Сиеста. Я думала, тот же план раскроет притворство Харуны."
+        advance until "Да ладно тебе, Сиеста. Я ведь тоже думала, что так мы выведем Харуну на чистую воду." timeout 60.0
+        assert "Да ладно тебе, Сиеста. Я ведь тоже думала, что так мы выведем Харуну на чистую воду."
     testcase d_0522:
         description "chapters/3/script-ch3_5.rpy:463 Тогда уж ничего не поделаешь. На этот раз я "
         $ qa_reset_state()
@@ -3154,8 +3154,8 @@ testsuite qa_i18n_dialog_russian_ch3:
         description "chapters/3/script-ch3_5.rpy:473 Доверься мне. Я заставлю саму Харуну признат"
         $ qa_reset_state()
         run Jump("ch3_5_178")
-        advance until "Доверься мне. Я заставлю саму Харуну признать, что она притворялась!" timeout 60.0
-        assert "Доверься мне. Я заставлю саму Харуну признать, что она притворялась!"
+        advance until "Доверьтесь мне. Я уж устрою так, что Харуна сама признается, что притворялась больной!" timeout 60.0
+        assert "Доверьтесь мне. Я уж устрою так, что Харуна сама признается, что притворялась больной!"
     testcase d_0525:
         description "chapters/3/script-ch3_5.rpy:478 Эм, мадемуазель Вальер… Вы уверены, что всё "
         $ qa_reset_state()

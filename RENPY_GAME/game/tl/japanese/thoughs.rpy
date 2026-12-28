@@ -659,13 +659,13 @@ translate japanese strings:
     old "Hmm… Did I say something weird?"
     new "（うーん。　俺、なんか変なこと言っちゃったかな）"
 
-    old "So she's not sick after all. Then why did her mood go sour all of a sudden?"
+    old "So she's feeling fine. Then why's she in such a bad mood all of a sudden?"
     new "（体調が悪いわけじゃないのか。　だとすると、なんで急に機嫌が　悪くなってるんだ？）"
 
-    old "I sure hope Haruna's mood perks up before Louise gets back…"
+    old "I sure hope Haruna cheers up before Louise gets back…"
     new "（ルイズが戻ってくるまでに、　春奈の機嫌が直ってくれると　いいんだけどなぁ……）"
 
-    old "Ugh, with that same expressionless face, I can't tell if she's lying or telling the truth…"
+    old "Ugh, her face is as blank as ever. I can't tell if she's telling the truth or not…"
     new "（ううっ、相変わらずの無表情だから、　本当か嘘かさっぱり分からない……）"
 
     old "The night sky here looks nothing like the one in Japan. Well, obviously."
@@ -755,31 +755,31 @@ translate japanese strings:
     old "Oh, she laughed. Maybe Haruna's happiest when we're reminiscing about Japan."
     new "（あ、笑った。　やっぱり、日本の思い出を話してる時が、　春奈には一番楽しいのかな）"
 
-    old "What is Louise even saying… She's the one who dragged me into bed by force yesterday…"
+    old "What's Louise talking about? She's the one who dragged me into bed last night…"
     new "（ルイズのやつ、なに言ってんだよ。　昨日、無理やり俺のことベッドに　引きずりこんだくせに……）"
 
-    old "What's more, both Louise and Siesta insisted on using my arm as a pillow…"
+    old "And Louise and Siesta both insisted on sleeping with their heads on my arms…"
     new "（しかも、ルイズも、シエスタも、　腕枕を要求してくるし……）"
 
-    old "As a result, my arm aches like crazy, but…"
+    old "Now my arms are killing me…"
     new "（おかげで腕が痛くてしょうが　ないんだけど……）"
 
-    old "Huh? Everyone's looking at me with pity, aren't they…"
+    old "Huh? Why's everyone looking at me with such pity…?"
     new "（あれ？　みんな哀れみの目で俺を見てるんだけど……）"
 
-    old "…Why is it that, even though they're both smiling, I feel something scary?"
+    old "…How come they're both smiling and I still get the chills?"
     new "（……なんでだろ？　２人とも笑顔なのに、　怖いものを感じるんだけど）"
 
-    old "Ever since Siesta and Haruna started coming to Louise's room, waiting outside while they change has become part of my routine."
+    old "Ever since Siesta and Haruna started staying in Louise's room, I've had to wait outside every day while they change."
     new "（シエスタと春奈がルイズの部屋に来る　ようになってから、着替えの時間は　俺が外で待つことが日課になってしまった）"
 
-    old "What exactly was my position, when I used to help Louise dress…"
+    old "And to think I used to help Louise get dressed… What does that make me?"
     new "（今までルイズの着替えを手伝っていた　俺の立場は一体なんだったんだろう……）"
 
-    old "Whatever— he was probably summoned because Monmon found out he was fooling around, or something."
+    old "I bet Monmon caught him fooling around again and called him over to give him an earful…"
     new "（どうせ、モンモンに浮気がばれたとか　なんとかで呼び出されたんだろ……）"
 
-    old "You've always got a few girls hanging around, haven't you?"
+    old "Says the guy who's always got a bunch of girls hanging off him."
     new "（お前は、いつも何人か女の子を　はべらしてるじゃねーか）"
 
     old "Monmon said the very same thing, and then blabbed everything…"
@@ -788,7 +788,7 @@ translate japanese strings:
     old "She's trying to get me to admit I'm not really sick…"
     new "（この人、私が病気じゃないこと白状させようとしてるのね……）"
 
-    old "She doesn't like that Hiraga-kun is nursing me, I'm sure… but I'm not about to back down either…"
+    old "I bet she doesn't like Hiraga-kun looking after me… But I'm not about to back down either…"
     new "（私が平賀くんに看病されてるのが気に入らないんでしょーけど、こっちだってそうはいかないんだから……）"
 
     old "She's laying it on thick…"
@@ -797,7 +797,7 @@ translate japanese strings:
     old "But who started this mess?"
     new "（しかし、誰が騒ぎの原因なんだ？）"
 
-    old "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down."
+    old "I had Siesta put the quilts away and opened the windows to let in some air. At last the room cooled down."
     new "（シエスタに布団を片付けさせ、　窓を開けて風通しを良くし、　やっと部屋の温度が落ち着いた）"
 
     old "I don't think Louise would give up this easily. I should probably go tail her for a bit."
@@ -824,7 +824,7 @@ translate japanese strings:
     old "As always, I have no idea what the lesson's about."
     new "（相変わらず、授業の内容は　なんだか分からない）"
 
-    old "Nobles who sit through lessons like this every day really have it tough. Well, I mostly sleep through it myself, but…"
+    old "Must be tough being a noble, sitting through this every day. Me, I sleep through most of it…"
     new "（こんな授業を毎日受けてる貴族って　ほんと大変なんだな。　まぁ、ほとんど俺は寝てるわけだけど……）"
 
     old "But Louise seems to be enjoying today's lesson an awful lot. Did something fun happen or what?"

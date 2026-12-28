@@ -1,6 +1,6 @@
 # Проверка озвучки по transcriptions_ja_ru.csv
 
-Дата: 2026-12-28 22:16
+Дата: 2026-12-28 22:35
 
 ## WARNING (1)
 
@@ -11,7 +11,7 @@
 - manifest_ids_row_consumed: 15726
 - manifest_ids_row_in_queue: 0
 - manifest_pairs: 15809
-- voices_used_in_scripts: 1281
-- voices_used_row_consumed: 1281
+- voices_used_in_scripts: 1014
+- voices_used_row_consumed: 1014
 - voices_used_row_still_in_queue: 0
 

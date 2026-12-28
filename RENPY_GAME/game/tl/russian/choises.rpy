@@ -1769,11 +1769,11 @@ translate russian strings:
     old "Does something hurt?{#ch2.5_m1281c}"
     new "Где-нибудь болит?"
 
-    old "I think I made her mad about Haruna.{#ch2.5_m1286a}"
-    new "Похоже, я её из-за Харуны рассердил."
+    old "I think I upset her over Haruna.{#ch2.5_m1286a}"
+    new "Похоже, я разозлил её из-за Харуны."
 
-    old "It's Louise's usual tantrum.{#ch2.5_m1286b}"
-    new "Обычный каприз Луизы."
+    old "Louise is throwing another tantrum.{#ch2.5_m1286b}"
+    new "Луиза опять вспылила."
 
     old "I don't really know either.{#ch2.5_m1286c}"
     new "Я и сам не очень понимаю."
@@ -1844,14 +1844,14 @@ translate russian strings:
     old "A letter from someone.{#ch2.8_m1054c}"
     new "Письмо от кого-то.{#ch2.8_m1054c}"
 
-    old "I didn't think it was a bother.{#ch3_m137a}"
-    new "Я и не думал, что это проблема.{#ch3_m137a}"
+    old "It didn't bother me.{#ch3_m137a}"
+    new "А мне было нормально.{#ch3_m137a}"
 
-    old "Now that you mention it, it might be cramped.{#ch3_m137b}"
-    new "Теперь, когда так сказали, может, и тесно.{#ch3_m137b}"
+    old "Come to think of it, it might be a bit cramped.{#ch3_m137b}"
+    new "А ведь и правда тесновато.{#ch3_m137b}"
 
     old "How about the four of us sleep together?{#ch3_m137c}"
-    new "А если вчетвером поспать?{#ch3_m137c}"
+    new "А давайте спать вчетвером?{#ch3_m137c}"
 
     old "Probably Louise.{#ch3_m142a}"
     new "Наверное, Луиза.{#ch3_m142a}"
@@ -1868,26 +1868,26 @@ translate russian strings:
     old "Siesta, you okay?{#ch3_m164b}"
     new "Сиеста, ты в порядке?"
 
-    old "...Louise!?{#ch3_m164c}"
+    old "…Where's Louise?!{#ch3_m164c}"
     new "…А Луиза?!"
 
-    old "It was Louise who started it, right?{#ch3_m168a}"
+    old "This was Louise's idea, wasn't it?{#ch3_m168a}"
     new "Это же Луиза затеяла?"
 
-    old "This isn't like the usual Siesta.{#ch3_m168b}"
-    new "Это не похоже на обычную Сиесту."
+    old "This isn't like you, Siesta.{#ch3_m168b}"
+    new "Сиеста, это на тебя совсем не похоже."
 
-    old "Do you dislike Haruna?{#ch3_m168c}"
-    new "Тебе что, Харуна не нравится?"
+    old "Do you two dislike Haruna?{#ch3_m168c}"
+    new "Вам что, Харуна не нравится?"
 
     old "Is it wrong of me to look after Haruna?{#ch3_m173a}"
     new "Разве плохо ухаживать за Харуной?"
 
-    old "I'm worried about you…{#ch3_m173b}"
+    old "I was worried about you…{#ch3_m173b}"
     new "Я просто волновался за тебя…"
 
-    old "I'm just saying something objective.{#ch3_m173c}"
-    new "Я просто говорю объективно."
+    old "I'm just trying to be objective.{#ch3_m173c}"
+    new "Я просто стараюсь быть объективным."
 
 
     old "Kirche's room{#ch3_m178b}"
@@ -1939,7 +1939,7 @@ translate russian strings:
     new "Может, тебе нездоровится?"
 
     old "Are you sleepy?{#ch3_m147b}"
-    new "Может, клонит в сон?"
+    new "Спать хочешь?"
 
     old "Are you hungry?{#ch3_m147c}"
     new "Может, проголодалась?"
@@ -1948,10 +1948,10 @@ translate russian strings:
     new "Ну, она вроде бы в порядке, да?"
 
     old "I'm a little worried, I guess.{#ch3_m153b}"
-    new "Немного волнуюсь, наверное."
+    new "Пожалуй, немного волнуюсь."
 
-    old "Yeah, it does bug me.{#ch3_m153c}"
-    new "Да, правда беспокоит."
+    old "Yeah, I am worried about her.{#ch3_m153c}"
+    new "Да, я и правда за неё волнуюсь."
 
 
 

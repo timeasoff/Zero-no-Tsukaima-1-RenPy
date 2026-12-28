@@ -640,25 +640,25 @@ translate russian strings:
     new "И куда же она запропастилась?"
 
     old "What's wrong? She's in a really foul mood."
-    new "Что ж такое? Прямо не в духе."
+    new "Что это с ней? Совсем не в духе."
 
     old "Then why on earth is she in a bad mood?"
     new "Тогда почему она вообще такая кислая?"
 
     old "Did I really say something wrong?"
-    new "Я правда сказал что-нибудь не так?"
+    new "Неужели я и правда что-то не то сказал?"
 
     old "Hmm… Did I say something weird?"
     new "Мм… Я что-то странное сказал?"
 
-    old "So she's not sick after all. Then why did her mood go sour all of a sudden?"
-    new "То есть дело не в болезни. Тогда почему она вдруг стала кислой?"
+    old "So she's feeling fine. Then why's she in such a bad mood all of a sudden?"
+    new "Значит, с самочувствием у неё всё в порядке. Тогда с чего она вдруг так надулась?"
 
-    old "I sure hope Haruna's mood perks up before Louise gets back…"
-    new "Хорошо бы, чтобы Харуна поправила настроение раньше, чем вернётся Луиза…"
+    old "I sure hope Haruna cheers up before Louise gets back…"
+    new "Хоть бы Харуна повеселела к тому времени, как Луиза вернётся…"
 
-    old "Ugh, with that same expressionless face, I can't tell if she's lying or telling the truth…"
-    new "Уф, с этим её бесстрастным лицом не разобрать, правда это или ложь…"
+    old "Ugh, her face is as blank as ever. I can't tell if she's telling the truth or not…"
+    new "Эх, у неё на лице, как всегда, ничего не прочтёшь. Поди пойми, врёт она или нет…"
 
     old "The night sky here looks nothing like the one in Japan. Well, obviously."
     new "Звёздное небо тут совсем не как в Японии. Ну, это и так понятно."
@@ -747,50 +747,50 @@ translate russian strings:
     old "Oh, she laughed. Maybe Haruna's happiest when we're reminiscing about Japan."
     new "А вот и рассмеялась. Может, Харуна больше всего любит, когда мы вместе вспоминаем Японию?"
 
-    old "What is Louise even saying… She's the one who dragged me into bed by force yesterday…"
-    new "О чём это Луиза говорит… Вчера-то она сама силой втянула меня в кровать…"
+    old "What's Louise talking about? She's the one who dragged me into bed last night…"
+    new "Чего это Луиза несёт? Сама же вчера силком затащила меня в постель…"
 
-    old "What's more, both Louise and Siesta insisted on using my arm as a pillow…"
-    new "Хуже того — и Луиза, и Сиеста требуют, чтобы я подкладывал им руку под голову…"
+    old "And Louise and Siesta both insisted on sleeping with their heads on my arms…"
+    new "Да ещё и Луиза с Сиестой обе потребовали, чтобы я подставил им руки вместо подушек…"
 
-    old "As a result, my arm aches like crazy, but…"
-    new "Спасибо им, рука болит невыносимо, но…"
+    old "Now my arms are killing me…"
+    new "Теперь у меня руки просто отваливаются…"
 
-    old "Huh? Everyone's looking at me with pity, aren't they…"
-    new "А? Все смотрят на меня с жалостью…"
+    old "Huh? Why's everyone looking at me with such pity…?"
+    new "А? Чего это все смотрят на меня с такой жалостью…"
 
-    old "…Why is it that, even though they're both smiling, I feel something scary?"
-    new "…Почему это? Обе улыбаются, а мне становится страшно."
+    old "…How come they're both smiling and I still get the chills?"
+    new "…И чего мне так не по себе? Обе ведь улыбаются…"
 
-    old "Ever since Siesta and Haruna started coming to Louise's room, waiting outside while they change has become part of my routine."
-    new "С тех пор как Сиеста и Харуна стали приходить в комнату Луизы, стало привычкой ждать снаружи, пока они переодеваются."
+    old "Ever since Siesta and Haruna started staying in Louise's room, I've had to wait outside every day while they change."
+    new "С тех пор как Сиеста и Харуна поселились у Луизы, я каждый день жду в коридоре, пока они переоденутся."
 
-    old "What exactly was my position, when I used to help Louise dress…"
-    new "А в чём же была моя роль всё это время, пока я помогал Луизе переодеваться…"
+    old "And to think I used to help Louise get dressed… What does that make me?"
+    new "А ведь раньше я сам помогал Луизе одеваться… За кого она меня тогда принимала?"
 
-    old "Whatever— he was probably summoned because Monmon found out he was fooling around, or something."
-    new "Ну, наверное, Монмон уличила его в измене или в чём-то подобном — вот его и вызвали…"
+    old "I bet Monmon caught him fooling around again and called him over to give him an earful…"
+    new "Небось Монмон опять поймала его на измене, вот и вызвала к себе…"
 
-    old "You've always got a few girls hanging around, haven't you?"
-    new "Ты же всегда держишь рядом несколько девушек, разве нет?"
+    old "Says the guy who's always got a bunch of girls hanging off him."
+    new "И это говорит тот, вокруг кого вечно вьются девчонки."
 
     old "Monmon said the very same thing, and then blabbed everything…"
-    new "Монмон тоже говорила то же самое, а потом болтала без умолку…"
+    new "Монмон тоже так говорила, а потом всё разболтала…"
 
     old "She's trying to get me to admit I'm not really sick…"
-    new "Она пытается вырвать у меня признание, что я не больна…"
+    new "Так вот она чего добивается… Хочет, чтобы я призналась, что вовсе не больна…"
 
-    old "She doesn't like that Hiraga-kun is nursing me, I'm sure… but I'm not about to back down either…"
-    new "Ей не нравится, что за мной ухаживает Хирага-кун, я уверена… но и мне сдаваться не входит в планы…"
+    old "I bet she doesn't like Hiraga-kun looking after me… But I'm not about to back down either…"
+    new "Ей наверняка не нравится, что за мной ухаживает Хирага-кун… Но я тоже не собираюсь уступать…"
 
     old "She's laying it on thick…"
-    new "Прям таки нарочно…"
+    new "Ну и притворщица…"
 
     old "But who started this mess?"
     new "Но кто тут устроил весь этот сыр-бор?"
 
-    old "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down."
-    new "Я попросил Сиесту убрать постель, открыл окна, чтобы проветрить комнату. Наконец температура улеглась."
+    old "I had Siesta put the quilts away and opened the windows to let in some air. At last the room cooled down."
+    new "Я велел Сиесте убрать одеяла и открыл окна, чтобы проветрить комнату. Наконец в комнате стало прохладнее."
 
     old "I don't think Louise would give up this easily. I should probably go tail her for a bit."
     new "Не верю, что Луиза так легко сдастся. Наверное, надо немного последить за ней."
@@ -816,11 +816,11 @@ translate russian strings:
     old "As always, I have no idea what the lesson's about."
     new "Как обычно, я понятия не имею, о чём этот урок."
 
-    old "Nobles who sit through lessons like this every day really have it tough. Well, I mostly sleep through it myself, but…"
-    new "Аристократам, что каждый день ходят на такие уроки, правда непросто. Ну, я в основном сплю, но…"
+    old "Must be tough being a noble, sitting through this every day. Me, I sleep through most of it…"
+    new "Тяжело же аристократам каждый день сидеть на таких уроках. Я-то почти всё время сплю…"
 
     old "But Louise seems to be enjoying today's lesson an awful lot. Did something fun happen or what?"
-    new "Но Луиза сегодня на уроке какая-то слишком весёлая. Не случилось ли чего забавного?"
+    new "А Луиза сегодня прямо сияет на уроке. Случилось у неё что-нибудь хорошее, что ли?"
 
     old "Now then, what should I do…"
     new "И что теперь делать…"

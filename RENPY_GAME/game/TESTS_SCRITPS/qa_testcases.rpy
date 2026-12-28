@@ -595,8 +595,8 @@ testsuite qa_routes:
         $ qa_reset_state()
         run Jump("ch3")
         advance until screen "choice" timeout 30.0
-        click "I didn't think it was a bother."
-        advance until "Even if it's the three of us, just being able to sleep on the bed makes me happy." timeout 30.0
+        click "It didn't bother me."
+        advance until "Even with three of us, I'm just happy I get to sleep in a bed." timeout 30.0
 
     testcase ch4_choice_help:
         description "ch4_2: sprite_choice 'Louise's Room' -> дата -> 'Give her a hand.' -> ch4_2_l_1343"

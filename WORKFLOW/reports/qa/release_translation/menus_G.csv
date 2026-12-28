@@ -1,0 +1,31 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,47,03,4672,1282,なんかまずいこと言ったかな？,Did I say something wrong?{#ch2.5_m1281a},Я что-то не так сказал?,なんかまずいこと言ったかな？,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,68,03,4673,1283,１人になるのが怖いのか？,Are you scared of being alone?{#ch2.5_m1281b},Тебе страшно оставаться одной?,１人になるのが怖いのか？,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,96,03,4674,1284,体がどこか痛むのか？,Does something hurt?{#ch2.5_m1281c},Где-нибудь болит?,体がどこか痛むのか？,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,197,03,4783,1287,春奈のことで怒らせたみたいで,I think I upset her over Haruna.{#ch2.5_m1286a},"Похоже, я разозлил её из-за Харуны.",春奈のことで怒らせたみたいで,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,230,03,4784,1288,ルイズのいつものかんしゃくだ,Louise is throwing another tantrum.{#ch2.5_m1286b},Луиза опять вспылила.,ルイズのいつものかんしゃくだ,FIXED,FIXED
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,256,03,4785,1289,俺にもよく分からない,I don't really know either.{#ch2.5_m1286c},Я и сам не очень понимаю.,俺にもよく分からない,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,389,03,4929,1292,何をしてたんだ？,What were you doing?{#ch2.5_m1291a},Что ты делала?,何をしてたんだ？,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,438,03,4930,1293,どうして鍵を開けてくれたんだ？,Why did you unlock the door?{#ch2.5_m1291b},Почему ты открыла мне дверь?,どうして鍵を開けてくれたんだ？,PASS,PASS
+RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,476,03,4931,1294,本当にルイズを知らないか？,Do you really not know where Louise is?{#ch2.5_m1291c},"Ты правда не знаешь, где Луиза?",本当にルイズを知らないか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,98,04,127,138,迷惑だなんて思わなかったよ,It didn't bother me.{#ch3_m137a},А мне было нормально.{#ch3_m137a},迷惑だなんて思わなかったよ,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,125,04,128,139,言われてみれば狭いかも,"Come to think of it, it might be a bit cramped.{#ch3_m137b}",А ведь и правда тесновато.{#ch3_m137b},言われてみれば狭いかも,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,148,04,129,140,４人で寝るってどうだろ？,How about the four of us sleep together?{#ch3_m137c},А давайте спать вчетвером?{#ch3_m137c},４人で寝るってどうだろ？,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,374,04,342,143,ルイズかなぁ,Probably Louise.{#ch3_m142a},"Наверное, Луиза.{#ch3_m142a}",ルイズかなぁ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,395,04,343,144,シエスタかな？,Maybe Siesta?{#ch3_m142b},"Может, Сиеста?{#ch3_m142b}",シエスタかな？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_1.rpy,418,04,344,145,春奈かな？,Maybe Haruna?{#ch3_m142c},"Может, Харуна?{#ch3_m142c}",春奈かな？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,101,04,481,148,もしかして、体調が悪いのか？,Are you feeling under the weather?{#ch3_m147a},"Может, тебе нездоровится?",もしかして、体調が悪いのか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,136,04,482,149,もしかして、眠いのか？,Are you sleepy?{#ch3_m147b},Спать хочешь?,もしかして、眠いのか？,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,168,04,483,150,もしかして、お腹が減ったのか？,Are you hungry?{#ch3_m147c},"Может, проголодалась?",もしかして、お腹が減ったのか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,386,04,659,154,まあ、大丈夫だろ？,"Well, she's probably fine, right?{#ch3_m153a}","Ну, она вроде бы в порядке, да?",まあ、大丈夫だろ？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,416,04,660,155,ちょっとは心配かな,"I'm a little worried, I guess.{#ch3_m153b}","Пожалуй, немного волнуюсь.",ちょっとは心配かな,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_2.rpy,466,04,661,156,確かに気になるな,"Yeah, I am worried about her.{#ch3_m153c}","Да, я и правда за неё волнуюсь.",確か気になるな,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,188,04,1002,165,大丈夫か、春奈？,"Are you okay, Haruna?{#ch3_m164a}","Ты в порядке, Харуна?",大丈夫か、春奈？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,234,04,1003,166,シエスタ、大丈夫？,"Siesta, you okay?{#ch3_m164b}","Сиеста, ты в порядке?",シエスタ、大丈夫？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,291,04,1004,167,……ルイズは！？,…Where's Louise?!{#ch3_m164c},…А Луиза?!,……ルイズは！？,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,466,04,1192,169,ルイズが言い出したことだろ？,"This was Louise's idea, wasn't it?{#ch3_m168a}",Это же Луиза затеяла?,ルイズが言い出したことだろ？,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,469,04,1193,170,いつものシエスタらしくないぞ,"This isn't like you, Siesta.{#ch3_m168b}","Сиеста, это на тебя совсем не похоже.",いつものシエスタらしくないぞ,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_4.rpy,472,04,1194,171,春奈のこと、気に入らないのか？,Do you two dislike Haruna?{#ch3_m168c},"Вам что, Харуна не нравится?",春奈のこと、気に入らないのか？,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,238,04,1356,174,春奈の面倒見てちゃ悪いのか？,Is it wrong of me to look after Haruna?{#ch3_m173a},Разве плохо ухаживать за Харуной?,春奈の面倒見てちゃ悪いのか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,241,04,1357,175,おまえのことが心配で……,I was worried about you…{#ch3_m173b},Я просто волновался за тебя…,おまえのことが心配で……,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,244,04,1358,176,客観的に物を言ってるだけだぞ,I'm just trying to be objective.{#ch3_m173c},Я просто стараюсь быть объективным.,客観的に物を言ってるだけだぞ,FIXED,FIXED

@@ -38,7 +38,7 @@ label ch3_5_169:
     $ show_sprites(("si 1 sad", "s 1 angry"))
 
     voice "ch3.5_si_001"
-    si "N-no, that's wrong, Saito-san! This was my idea, and—"
+    si "N-no, Saito-san! It was my idea…"
 
     voice "ch3.5_s_003"
     s "Sorry, Siesta, but could you keep quiet?"
@@ -54,7 +54,7 @@ label ch3_5_170:
     $ show_sprites(("l 1 sad", "s 1 angry"))
 
     voice "ch3.5_s_004"
-    s "This isn't like the usual Siesta."
+    s "This isn't like you, Siesta."
 
     $ show_sprites(("si 1 sad", "s 1 angry"))
 
@@ -64,19 +64,19 @@ label ch3_5_170:
     $ show_sprites(("si 1 sad", "s 1 sad"))
 
     voice "ch3.5_s_005"
-    s "To think Siesta would do something like this… I'm disappointed."
+    s "I never thought you'd do something like this, Siesta… You really let me down."
 
     $ show_sprites(("si 4 angry", "s 1 sad"))
 
     voice "ch3.5_si_003"
-    si "Gahn!?"
+    si "I… let you down?!"
 
     $ update_sympathy(-10, char_key="siesta")
 
     $ show_sprites(("l 3 angry", "s 1 sad"))
 
     voice "ch3.5_l_003"
-    l "Saito! That was way too much!"
+    l "Saito! That was way out of line!"
 
     $ show_sprites(("l 3 angry", "s 1 angry"))
 
@@ -98,7 +98,7 @@ label ch3_5_171:
     $ show_sprites(("l 1 sad", "si 1 sad"))
 
     voice "ch3.5_si_004"
-    si "Not at all, we don't dislike her… It's just that…"
+    si "Oh, no, of course we don't… It's just…"
 
     voice "ch3.5_l_004"
     l "Because Saito keeps fussing over Haruna…"
@@ -106,7 +106,7 @@ label ch3_5_171:
     $ show_sprites("s 1 angry")
 
     voice "ch3.5_s_008"
-    s "So you resort to pranks like this? That's going too far, you know."
+    s "So you decided to make her miserable? Don't you think that's going too far?"
 
     jump ch3_5_172
 
@@ -116,7 +116,7 @@ label ch3_5_172:
     $ show_sprites(("s 1 angry",))
     # [BGM play=+19] → t18 (уже играет), [BG stage=+10] — фон не меняется
     voice "ch3.5_s_009"
-    s "I'm being serious here, you know! I'm really angry!"
+    s "I'm seriously mad at you two!"
 
     $ show_sprites(("l 1 sad", "si 1 sad"))
 
@@ -140,12 +140,12 @@ label ch3_5_173:
     $ ps2_wait_se0()
     play sound sfx_0055
     # SE 59 completes before SE 55.
-    th "I had Siesta put the bedding away and opened the windows to air the room out. Finally, the temperature settled down."
+    th "I had Siesta put the quilts away and opened the windows to let in some air. At last the room cooled down."
 
     $ show_sprites("s 3 sad")
 
     voice "ch3.5_s_010"
-    s "Haruna, are you okay? You're not feeling sick?"
+    s "Haruna, are you okay? You're not feeling any worse, are you?"
 
     $ show_sprites(("ha 3", "s 3 sad"))
 
@@ -160,10 +160,10 @@ label ch3_5_173:
     $ show_sprites(("l 1 sad", "si 1 sad"))
 
     voice "ch3.5_l_006"
-    l "As if we're the ones in the wrong…"
+    l "I know, I know, it's all our fault…"
 
     voice "ch3.5_si_006"
-    si "That's right. It seems Saito-san dislikes us…"
+    si "Yes… And it seems Saito-san doesn't like us anymore…"
 
     $ show_sprites("s 1 sad")
 
@@ -173,7 +173,7 @@ label ch3_5_173:
     $ show_sprites(("l 3 sad", "si 1 sad"))
 
     voice "ch3.5_l_007"
-    l "But… Hey, Siesta?"
+    l "But… Right, Siesta?"
 
     voice "ch3.5_si_007"
     si "Yes… Saito-san wouldn't understand."
@@ -193,7 +193,7 @@ label ch3_5_173:
     $ show_sprites(("si 1 sad", "s 1"))
 
     voice "ch3.5_s_014"
-    s "I see. Hang in there, Siesta…"
+    s "Okay. Good luck with work, Siesta…"
 
     voice "ch3.5_si_009"
     si "Yes…"
@@ -201,7 +201,7 @@ label ch3_5_173:
     $ show_sprites("s 1 sad")
 
     voice "ch3.5_s_015"
-    s "Did I make Siesta feel down…?"
+    s "I wonder if I upset Siesta…"
 
     $ show_sprites(("l 1 sad", "s 1 sad"))
 
@@ -211,12 +211,12 @@ label ch3_5_173:
     $ show_sprites(("l 1 sad", "s 1 angry"))
 
     voice "ch3.5_s_016"
-    s "That doesn't make it okay, does it?"
+    s "Still, there are lines you just don't cross, right?"
 
     $ show_sprites(("l 3 sad", "s 1 angry"))
 
     voice "ch3.5_l_009"
-    l "Hah… Never mind. I'm going out for a bit."
+    l "Oh… Forget it. I'm going out for a bit."
 
     $ show_sprites(("l 3 sad", "s 1"))
 
@@ -226,7 +226,7 @@ label ch3_5_173:
     $ show_sprites(("l 1 angry", "s 1"))
 
     voice "ch3.5_l_010"
-    l "You don't have to come, Saito. Just go look after cute little Haruna all you like."
+    l "Don't bother, Saito. Stay here and fuss over your precious Haruna all you want."
 
     $ show_sprites(("l 1 angry", "s 1 sad"))
 
@@ -238,10 +238,10 @@ label ch3_5_173:
         "Is it wrong of me to look after Haruna?{#ch3_m173a}":
             jump ch3_5_174
 
-        "I'm worried about you…{#ch3_m173b}":
+        "I was worried about you…{#ch3_m173b}":
             jump ch3_5_175
 
-        "I'm just saying something objective.{#ch3_m173c}":
+        "I'm just trying to be objective.{#ch3_m173c}":
             jump ch3_5_176
 
 label ch3_5_174:
@@ -292,7 +292,7 @@ label ch3_5_175:
     $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch3.5_l_014"
-    l "Enough!! I'd rather not hear empty words like that!"
+    l "Enough! If you don't mean it, I'd rather you said nothing at all!"
 
     voice "ch3.5_s_023"
     s "No, listen, I mean it—"
@@ -304,7 +304,7 @@ label ch3_5_176:
     $ show_sprites(("l 1 angry", "s 1 angry"))
 
     voice "ch3.5_s_024"
-    s "I'm just stating objective facts."
+    s "I'm just trying to be objective."
 
     $ show_sprites(("l 1", "s 1 angry"))
 
@@ -327,7 +327,7 @@ label ch3_5_177:
     $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch3.5_l_016"
-    l "An-y-way! I'm going out by myself, so you stay here, Saito."
+    l "An-y-way! I'm going out alone. You stay here, Saito."
 
     $ show_sprites(("l 1 angry", "s 1 angry"))
 
@@ -361,7 +361,7 @@ label ch3_5_178:
     $ show_sprites("l 1 angry")
 
     voice "ch3.5_l_018"
-    l "Honestly… That Saito gets me so mad!"
+    l "Honestly… Saito makes me so mad!"
 
     voice "ch3.5_l_019"
     l "…Kirche! It's me, Louise!!"
@@ -373,7 +373,7 @@ label ch3_5_178:
     pause 0.5
     play sound sfx_0082
     voice "ch3.5_k_001"
-    k "Hold on, Louise. Is there really no better way to knock?"
+    k "Really, Louise, is that any way to knock?"
 
     voice "ch3.5_k_002"
     k "I get that you're upset, but taking it out on things isn't the answer."
@@ -387,10 +387,10 @@ label ch3_5_178:
 
     play sound sfx_0056
     voice "ch3.5_si_010"
-    si "Miss Vallière. How did things go with Saito-san and the others?"
+    si "Miss Vallière, how were things with Saito-san and the others?"
 
     voice "ch3.5_l_021"
-    l "Ah, hopeless, hopeless. That idiot doesn't suspect for a second that Haruna is faking."
+    l "Oh, it's hopeless. That idiot doesn't suspect for a second that Haruna's faking it."
 
     $ show_sprites(("l 1", "si 1 sad"))
 
@@ -412,7 +412,7 @@ label ch3_5_178:
     $ show_sprites(("t 1", "k 1"))
 
     voice "ch3.5_k_004"
-    k "Besides, you two are way too soft. That Haruna girl has her eyes on darling too, right?"
+    k "For starters, you two are way too naive. That Haruna girl's after darling too, isn't she?"
 
     $ show_sprites(("l 1", "k 1"))
 
@@ -420,17 +420,17 @@ label ch3_5_178:
     l "Probably."
 
     voice "ch3.5_k_005"
-    k "Even in her shoes, I wouldn't have thrown in the towel."
+    k "I don't think I'd have given in either if I were her."
 
     $ show_sprites(("l 1", "k 1 shy"))
 
     voice "ch3.5_k_006"
-    k "Because even if pushing through the heat made her sick, knowing darling would nurse her back to health is reason enough to keep going…"
+    k "Even if I made myself sick putting up with all that heat, I could bear it just thinking of darling nursing me back to health…"
 
     $ show_sprites(("si 1", "k 1 shy"))
 
     voice "ch3.5_si_012"
-    si "In the fairy tale my great-grandfather told me, it did work, though…"
+    si "It worked in the fairy tale my great-grandfather told me, though…"
 
     $ show_sprites(("si 1", "k 4"))
 
@@ -438,35 +438,35 @@ label ch3_5_178:
     k "What kind of story was it?"
 
     voice "ch3.5_si_013"
-    si "Yes, Miss Zerbst. It's the tale of the North Wind and the Sun, competing to strip a traveler of his coat."
+    si "Well, Miss Zerbst, the North Wind and the Sun have a contest to see who can get a traveler to take off his coat."
 
     voice "ch3.5_si_014"
-    si "In the story, the North Wind tries to blow the coat away, but fails…"
+    si "The North Wind tried to blow the traveler's coat off, but he couldn't…"
 
     $ show_sprites(("si 1 happy", "k 4"))
 
     voice "ch3.5_si_015"
-    si "while the Sun, by bathing him in warm sunlight, makes him take it off himself."
+    si "Then the Sun shone down on him, and he got so warm he took it off himself."
 
     $ show_sprites(("si 1 happy", "k 1"))
 
     voice "ch3.5_k_008"
-    k "I see. So it's better to talk someone into taking their clothes off than to tear them off by force."
+    k "I see. So instead of tearing someone's clothes off, it's better to make them want to undress."
 
     $ show_sprites(("si 1 sad", "k 1"))
 
     voice "ch3.5_si_016"
-    si "But I didn't think Haruna-san would be this patient…"
+    si "But I never thought Haruna-san could hold out so long…"
 
     $ show_sprites(("si 1 sad", "t 1"))
 
     voice "ch3.5_t_001"
-    t "The schemer drowns in their own scheme."
+    t "Too clever by half."
 
     $ show_sprites(("si 1 sad", "l 1"))
 
     voice "ch3.5_l_024"
-    l "I'm telling you, Siesta. I thought that same plan would expose Haruna's fake illness too."
+    l "Don't worry about it, Siesta. I thought that plan would prove Haruna was faking it, too."
 
     $ show_sprites("k 1 sad")
 
@@ -481,7 +481,7 @@ label ch3_5_178:
     $ show_sprites(("l 1", "k 4 happy"))
 
     voice "ch3.5_k_010"
-    k "Leave it to me. I'll make Haruna herself admit she was faking!"
+    k "Leave it to me. I'll get Haruna to admit of her own accord that she was faking it!"
 
     $ show_sprites(("l 1", "si 1 sad"))
 

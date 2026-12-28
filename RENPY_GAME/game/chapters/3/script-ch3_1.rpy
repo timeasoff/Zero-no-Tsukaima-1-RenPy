@@ -19,18 +19,18 @@ label ch3:
 
     $ show_sprites("ha 3")
     voice "ch3_ha_002"
-    ha "Hah… Morning's come around again…"
+    ha "Ah… Another morning already…"
 
     $ show_sprites("ha 3 sad")
     voice "ch3_ha_003"
-    ha "The morning light's no different from Japan's, is it…"
+    ha "The morning light's just the same as it was back in Japan…"
 
     voice "ch3_ha_004"
     ha "I wonder when I'll ever get used to living in this world…"
 
     $ show_sprites("ha 3 shy")
     voice "ch3_ha_005"
-    ha "But that's fine. Right now, Hiraga-kun is right beside me…!?"
+    ha "But that's okay. I've got Hiraga-kun by my side now…!?"
 
     $ show_sprites("ha 3 angry")
     voice "ch3_ha_006"
@@ -41,7 +41,7 @@ label ch3:
     $ dissolve_fx("l_si_sleep", stop_music=True, new_music="t29", type="cg")
 
     voice "ch3_ha_007"
-    ha "Why is Hiraga-kun sleeping between Louise-san and Siesta-san!? He was supposed to be on the floor, wasn't he!?"
+    ha "Why is Hiraga-kun sleeping between Louise-san and Siesta-san!? Wasn't he sleeping on the floor?"
 
     voice "ch3_ha_008"
     ha "Wake up, wake up! Hiraga-kun, wake up!"
@@ -57,7 +57,7 @@ label ch3:
 
     $ show_sprites(("l 4 sad", "s 5 angry"))
     voice "ch3_l_001"
-    l "Jeez, what is it? You're so noisy…"
+    l "Oh, what is it now? What's all that noise…?"
 
     $ show_sprites(("l 4 sad", "si 6 sad"))
     voice "ch3_si_001"
@@ -72,22 +72,22 @@ label ch3:
     voice "ch3_l_002"
     l "Why? It's obvious, isn't it? Saito is my familiar, so of course we'd sleep together."
 
-    th "What is Louise even saying… She's the one who dragged me into bed by force yesterday…"
+    th "What's Louise talking about? She's the one who dragged me into bed last night…"
 
-    th "What's more, both Louise and Siesta insisted on using my arm as a pillow…"
+    th "And Louise and Siesta both insisted on sleeping with their heads on my arms…"
 
-    th "As a result, my arm aches like crazy, but…"
+    th "Now my arms are killing me…"
 
     voice "ch3_ha_010"
     ha "Th-then why is Siesta-san here!?"
 
     $ show_sprites(("si 6 angry", "ha 3 angry"))
     voice "ch3_si_002"
-    si "I had already decided to share a bed with Miss Vallière from the start, so I don't think there's any problem."
+    si "I was going to share Miss Vallière's bed all along, so I don't see the problem."
 
     $ show_sprites("ha 3 angry", side="right")
     voice "ch3_ha_011"
-    ha "Even if the bed is big, with three people in it, Hiraga-kun's in the way too, right?"
+    ha "Even on a bed that big, three's a crowd. It bothered you too, didn't it, Hiraga-kun?"
 
     $ show_sprites(("ha 3 angry", "s 5"))
     voice "ch3_s_002"
@@ -95,14 +95,14 @@ label ch3:
 
     # ==== CHOISE (scene 137) ====
     menu:
-        "I didn't think it was a bother.{#ch3_m137a}":
+        "It didn't bother me.{#ch3_m137a}":
             # ==== SCENE 138 ====
             voice "ch3_s_003"
-            s "I didn't think it was a bother."
+            s "It didn't bother me at all."
 
             $ show_sprites(("ha 3 angry", "s 6 happy"))
             voice "ch3_s_004"
-            s "Even if it's the three of us, just being able to sleep on the bed makes me happy."
+            s "Even with three of us, I'm just happy I get to sleep in a bed."
 
             $ show_sprites(None)
             $ show_sprites("si 6 sad")
@@ -111,29 +111,29 @@ label ch3:
 
             $ show_sprites(("l 4 sad", "si 6 sad"))
             voice "ch3_l_003"
-            l "Saito…"
+            l "Saito…{#dupmerge_0010}"
 
             $ show_sprites(None)
             $ show_sprites("ha 3 sad", side="left")
             voice "ch3_ha_012"
             ha "Hiraga-kun…{#ch3_ha_012}"
 
-            th "Huh? Everyone's looking at me with pity, aren't they…"
+            th "Huh? Why's everyone looking at me with such pity…?"
 
             jump ch3_141
 
-        "Now that you mention it, it might be cramped.{#ch3_m137b}":
+        "Come to think of it, it might be a bit cramped.{#ch3_m137b}":
             # ==== SCENE 139 ====
             # фон/музыка/спрайты уже в этом состоянии (ветка = no-op)
             voice "ch3_s_005"
-            s "Now that you mention it, it might have been cramped."
+            s "Come to think of it, it was a little cramped, I guess."
 
             voice "ch3_ha_013"
-            ha "It was a bother after all, wasn't it!"
+            ha "I knew it bothered you!"
 
             $ show_sprites(("ha 3 angry", "s 6 sad"))
             voice "ch3_s_006"
-            s "But it's not my bed, so it's not for me to say whether it was cramped."
+            s "But it's not my bed, so I'm in no position to complain about how much room I've got."
 
             $ show_sprites(("ha 3 angry", "s 6 happy"))
             voice "ch3_s_007"
@@ -141,7 +141,7 @@ label ch3:
 
             $ show_sprites(("ha 3 sad", "s 6 happy"))
             voice "ch3_ha_014"
-            ha "I-Is that so…"
+            ha "O-oh, I see…"
 
             jump ch3_141
 
@@ -150,7 +150,7 @@ label ch3:
             # фон/музыка/спрайты уже в этом состоянии (ветка = no-op)
             $ show_sprites(("ha 3 angry", "s 6"))
             voice "ch3_s_008"
-            s "How about we try sleeping with four of us?"
+            s "How about all four of us try sleeping together?"
 
             $ show_sprites(("l 4", "s 6"))
             voice "ch3_l_004"
@@ -166,11 +166,11 @@ label ch3:
             $ show_sprites(None)
             $ show_sprites("s 5 sad", side="right")
             voice "ch3_s_009"
-            s "Hey, wait a second. There was still room on the bed with three of us, right?"
+            s "No, wait a second! Even with the three of us, there was plenty of room left, right?"
 
             $ show_sprites("s 6 sad", side="right")
             voice "ch3_s_010"
-            s "I was thinking maybe we could take a crack at four…"
+            s "So I figured maybe we could squeeze in a fourth…"
 
             $ show_sprites(("ha 3 angry", "s 6 sad"))
             voice "ch3_ha_015"
@@ -194,24 +194,24 @@ label ch3_141:
 
     $ show_sprites(("l 4", "si 6"))
     voice "ch3_si_005"
-    si "That's right, Haruna-san. We're freeloading in Miss Vallière's room."
+    si "Exactly, Haruna-san. We're staying in Miss Vallière's room as her guests."
 
     voice "ch3_si_006"
-    si "We shouldn't make too many demands, you know?"
+    si "We can't afford to be too picky, can we?"
 
     $ show_sprites(None)
     $ show_sprites("s 6 sad", side="right")
     voice "ch3_s_012"
-    s "Is that really being so extravagant?"
+    s "You call that being picky?"
 
     $ show_sprites(("si 6 angry", "s 6 sad"))
     voice "ch3_si_007"
-    si "It certainly is a luxury!"
+    si "I most certainly do!"
 
     $ show_sprites(None)
     $ show_sprites("l 4", side="left")
     voice "ch3_l_006"
-    l "Never mind that— Haruna!"
+    l "Anyway, Haruna!"
 
     $ show_sprites(("l 4", "ha 3"))
     voice "ch3_ha_016"
@@ -224,11 +224,11 @@ label ch3_141:
     ha "Yes, I am, but…"
 
     voice "ch3_l_008"
-    l "Then you have to get proper rest, don't you?"
+    l "Then shouldn't you be in bed?"
 
     $ show_sprites(("si 6", "ha 3"))
     voice "ch3_si_008"
-    si "That's right, Haruna-san. If you don't rest properly, even an illness that would heal on its own won't get better."
+    si "That's right, Haruna-san. Even a minor illness can linger if you don't get enough rest."
 
     $ show_sprites(("si 6", "ha 3 sad"))
     voice "ch3_ha_018"
@@ -237,17 +237,17 @@ label ch3_141:
     $ show_sprites("si 6", side="right")
     $ show_sprites(("si 6", "l 4 happy"))
     voice "ch3_l_009"
-    l "Now then, don't hold back— sleep, sleeeep."
+    l "Go on, don't be shy. Back to bed with you!"
 
     $ show_sprites(("si 6 happy", "l 4 happy"))
     voice "ch3_si_009"
-    si "That's right. If you don't lie down, it'll be bad for your health—"
+    si "That's right. You really should lie down, or you'll only make yourself worse."
 
-    th "…Why is it that, even though they're both smiling, I feel something scary?"
+    th "…How come they're both smiling and I still get the chills?"
 
     $ show_sprites(("si 6 happy", "d 1 sad", "l 4 happy"))
     voice "ch3_d_001"
-    d "Good grief, women are terrifying, aren't they…"
+    d "Man, women sure are scary…"
 
     $ show_sprites(("si 6 happy", "d 1 sad", "l 4"))
     voice "ch3_l_010"
@@ -263,13 +263,13 @@ label ch3_141:
     $ fade_fx("hallway", new_music="t18")
 
     $ show_sprites("s 1", side="right")
-    th "Ever since Siesta and Haruna started coming to Louise's room, waiting outside while they change has become part of my routine."
+    th "Ever since Siesta and Haruna started staying in Louise's room, I've had to wait outside every day while they change."
 
     $ show_sprites("s 3 sad", side="right")
-    th "What exactly was my position, when I used to help Louise dress…"
+    th "And to think I used to help Louise get dressed… What does that make me?"
 
     voice "ch3_g_001"
-    g "Hi. What are you doing in a place like this?"
+    g "Well, hello. What are you doing out here?"
 
     $ show_sprites("s 1 sad", side="right")
     voice "ch3_s_013"
@@ -277,7 +277,7 @@ label ch3_141:
 
     $ show_sprites(("g 1", "s 1 sad"))
     voice "ch3_g_002"
-    g "'What do you mean, what' — that's rather rude of you."
+    g "‘Oh, it's you’? Well, that's a fine way to greet a friend."
 
     $ show_sprites(("g 1 happy", "s 1 sad"))
     voice "ch3_g_003"
@@ -289,9 +289,9 @@ label ch3_141:
 
     $ show_sprites(("g 2", "s 1"))
     voice "ch3_g_004"
-    g "Montmorency asked me to come. Ah, it's tough being a popular guy."
+    g "Montmorency sent for me. Ah, the trials of being so popular with the ladies!"
 
-    th "Whatever— he was probably summoned because Monmon found out he was fooling around, or something."
+    th "I bet Monmon caught him fooling around again and called him over to give him an earful…"
 
     $ show_sprites(("g 1", "s 1"))
     voice "ch3_g_005"
@@ -331,7 +331,7 @@ label ch3_141:
 
     $ show_sprites(("g 1", "s 1"))
     voice "ch3_s_019"
-    s "That and this are two different stories."
+    s "That's a completely different story!"
 
     $ show_sprites(("g 1", "d 1", "s 1"))
     voice "ch3_d_004"
@@ -351,7 +351,7 @@ label ch3_141:
     g "Just personal curiosity. I wanted to know how it feels, living with three girls."
 
     $ show_sprites(("g 2", "s 1 sad"))
-    th "You've always got a few girls hanging around, haven't you?"
+    th "Says the guy who's always got a bunch of girls hanging off him."
 
     $ show_sprites(("g 1", "s 1 sad"))
     voice "ch3_g_011"
@@ -359,11 +359,11 @@ label ch3_141:
 
     $ show_sprites(("g 1", "s 1"))
     voice "ch3_s_021"
-    s "N-Nah. Besides, there's no way I'd say something that embarrassing."
+    s "Nooo. Anyway, you can't expect me to admit something that embarrassing!"
 
     $ show_sprites(("g 1 happy", "s 1"))
     voice "ch3_g_012"
-    g "We're such good friends, aren't we? Won't you tell me in secret?"
+    g "Come on, we're friends, aren't we? You can tell me in confidence, can't you?"
 
     $ show_sprites(("g 1 happy", "s 3 sad"))
     voice "ch3_s_022"
@@ -375,7 +375,7 @@ label ch3_141:
             # ==== SCENE 143 ====
             $ show_sprites(("g 1 happy", "s 1"))
             voice "ch3_s_023"
-            s "It's Louise after all. Then again, that's only because Louise is my master. I don't have any weird feelings for her."
+            s "Louise, I guess. But only because she's my master! It's not like I've got a thing for her or anything."
 
             $ show_sprites(("g 1", "s 1"))
             voice "ch3_g_013"
@@ -384,7 +384,7 @@ label ch3_141:
 
             $ show_sprites(("g 1 happy", "s 1"))
             voice "ch3_g_014"
-            g "Well, quite. I can't imagine a commoner like you could ever do anything with a noble like Louise."
+            g "Besides, I hardly think a commoner like you stands a chance with a noblewoman like Louise."
 
             $ show_sprites(("g 1 happy", "s 1 sad"))
             voice "ch3_s_024"
@@ -396,18 +396,18 @@ label ch3_141:
             # ==== SCENE 144 ====
             $ show_sprites(("g 1 happy", "s 1"))
             voice "ch3_s_025"
-            s "I guess Siesta's on my mind… Then again, that's all it is— we're nothing like that."
+            s "I guess I'm interested in Siesta. Just interested, mind you! There's nothing going on between us."
 
             voice "ch3_g_015"
-            g "I see, the maid girl. She seems honest and dependable— she'd suit you well, don't you think?"
+            g "Ah, the young maid. She seems honest and dependable. A good match for you, wouldn't you say?"
 
             $ show_sprites(("g 1 happy", "s 3 sad"))
             voice "ch3_s_026"
-            s "Come to think of it, don't you have any maids or something in your room? You're a noble, aren't you?"
+            s "Speaking of which, don't you have a maid of your own? You're a noble too, aren't you?"
 
             $ show_sprites(("g 1", "s 3 sad"))
             voice "ch3_g_016"
-            g "I'm not exactly rich enough to bring a retainer along, you see. I didn't bring one to the academy."
+            g "I'm hardly wealthy enough to travel with a servant, you see. I came to the academy alone."
 
             $ show_sprites(("g 1", "s 1"))
             voice "ch3_s_027"
@@ -423,7 +423,7 @@ label ch3_141:
             $ tndl(-30)
 
             voice "ch3_s_029"
-            s "Then again, that's all it is— we're nothing like that."
+            s "But that's all it is! There's nothing going on between us."
 
             $ show_sprites(("g 1", "s 1"))
             voice "ch3_g_017"
@@ -447,7 +447,7 @@ label ch3_146:
     $ show_sprites(("g 1 happy", "s 1 sad"))
 
     voice "ch3_l_011"
-    l "Saito~ I'm done changing, so come on in."
+    l "Saitooo! We're done changing. Come on in!"
 
     $ show_sprites(("g 1", "s 1 sad"))
     voice "ch3_g_019"
@@ -459,11 +459,11 @@ label ch3_146:
 
     $ show_sprites(("g 1", "s 1 angry"))
     voice "ch3_s_033"
-    s "By the way— don't go telling anyone about what just happened."
+    s "Oh, and keep what I told you to yourself, okay?"
 
     $ show_sprites(("g 2", "s 1 angry"))
     voice "ch3_g_020"
-    g "I know, I know. I'm a tight-lipped fellow, after all."
+    g "I know, I know. Believe it or not, I can keep a secret."
 
     $ show_sprites(("g 2", "s 1 sad"))
     th "Monmon said the very same thing, and then blabbed everything…"

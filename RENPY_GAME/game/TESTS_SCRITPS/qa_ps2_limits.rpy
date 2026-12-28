@@ -19,7 +19,7 @@ testsuite qa_ps2_limits:
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)
         $ store.ch3_2_visited = set(['classroom'])
         run Jump("ch3_2_map")
-        advance until "Haruna-san, pardon me~!" timeout 20.0
+        advance until "Haruna-san, may I come in?" timeout 20.0
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)
         $ store.ch3_map178_seen = set(['ch3_5_1322', 'ch3_5_1327', 'ch3_5_1337'])
         run Jump("ch3_map178")

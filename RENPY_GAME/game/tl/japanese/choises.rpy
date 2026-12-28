@@ -1769,10 +1769,10 @@ translate japanese strings:
     old "Does something hurt?{#ch2.5_m1281c}"
     new "体がどこか痛むのか？"
 
-    old "I think I made her mad about Haruna.{#ch2.5_m1286a}"
+    old "I think I upset her over Haruna.{#ch2.5_m1286a}"
     new "春奈のことで怒らせたみたいで"
 
-    old "It's Louise's usual tantrum.{#ch2.5_m1286b}"
+    old "Louise is throwing another tantrum.{#ch2.5_m1286b}"
     new "ルイズのいつものかんしゃくだ"
 
     old "I don't really know either.{#ch2.5_m1286c}"
@@ -1844,10 +1844,10 @@ translate japanese strings:
     old "A letter from someone.{#ch2.8_m1054c}"
     new "ずばり、誰かからの手紙"
 
-    old "I didn't think it was a bother.{#ch3_m137a}"
+    old "It didn't bother me.{#ch3_m137a}"
     new "迷惑だなんて思わなかったよ"
 
-    old "Now that you mention it, it might be cramped.{#ch3_m137b}"
+    old "Come to think of it, it might be a bit cramped.{#ch3_m137b}"
     new "言われてみれば狭いかも"
 
     old "How about the four of us sleep together?{#ch3_m137c}"
@@ -1868,25 +1868,25 @@ translate japanese strings:
     old "Siesta, you okay?{#ch3_m164b}"
     new "シエスタ、大丈夫？"
 
-    old "...Louise!?{#ch3_m164c}"
+    old "…Where's Louise?!{#ch3_m164c}"
     new "……ルイズは！？"
 
-    old "It was Louise who started it, right?{#ch3_m168a}"
+    old "This was Louise's idea, wasn't it?{#ch3_m168a}"
     new "ルイズが言い出したことだろ？"
 
-    old "This isn't like the usual Siesta.{#ch3_m168b}"
+    old "This isn't like you, Siesta.{#ch3_m168b}"
     new "いつものシエスタらしくないぞ"
 
-    old "Do you dislike Haruna?{#ch3_m168c}"
+    old "Do you two dislike Haruna?{#ch3_m168c}"
     new "春奈のこと、気に入らないのか？"
 
     old "Is it wrong of me to look after Haruna?{#ch3_m173a}"
     new "春奈の面倒見てちゃ悪いのか？"
 
-    old "I'm worried about you…{#ch3_m173b}"
+    old "I was worried about you…{#ch3_m173b}"
     new "おまえのことが心配で……"
 
-    old "I'm just saying something objective.{#ch3_m173c}"
+    old "I'm just trying to be objective.{#ch3_m173c}"
     new "客観的に物を言ってるだけだぞ"
 
 
@@ -1950,7 +1950,7 @@ translate japanese strings:
     old "I'm a little worried, I guess.{#ch3_m153b}"
     new "ちょっとは心配かな"
 
-    old "Yeah, it does bug me.{#ch3_m153c}"
+    old "Yeah, I am worried about her.{#ch3_m153c}"
     new "確か気になるな"
 
 

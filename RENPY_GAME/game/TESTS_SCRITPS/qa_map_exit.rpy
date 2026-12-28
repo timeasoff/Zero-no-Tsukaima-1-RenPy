@@ -26,7 +26,7 @@ testsuite qa_map_exit:
         run Jump("ch3_2_map")
         advance until screen "sprite_choice_screen" timeout 15.0
         click "Leave"
-        advance until "Haruna-san, pardon me~!" timeout 20.0
+        advance until "Haruna-san, may I come in?" timeout 20.0
         assert eval (renpy.call_stack_depth() == store.qa_before_leave)
         run Jump("ch4_2_map")
         advance until screen "sprite_choice_screen" timeout 15.0

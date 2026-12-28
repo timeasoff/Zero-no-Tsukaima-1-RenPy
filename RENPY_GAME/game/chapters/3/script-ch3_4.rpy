@@ -12,7 +12,7 @@ label ch3_4:
 
     play sound sfx_0082
     voice "ch3.4_si_001"
-    si "Haruna-san, pardon me~!"
+    si "Haruna-san, may I come in?"
 
     # спрайты скрываются, включается CG «Сиеста с грудой вещей»
     play sound sfx_0057
@@ -20,16 +20,16 @@ label ch3_4:
     $ fade_fx("s_bedding", type="cg")
 
     voice "ch3.4_ha_001"
-    ha "Siesta-san… What's with all this luggage…?"
+    ha "Siesta-san… What's all that you've brought…?"
 
     voice "ch3.4_si_002"
     si "How are you feeling?"
 
     voice "ch3.4_ha_002"
-    ha "Somehow, I'm managing…"
+    ha "I'm getting by…"
 
     voice "ch3.4_si_003"
-    si "…But your complexion still doesn't look good. Could it be a cold?"
+    si "…But you still look a little pale. Could it be a cold?"
 
     voice "ch3.4_ha_003"
     ha "Maybe… something like that?"
@@ -41,7 +41,7 @@ label ch3_4:
     ha "…{#ch3.4_ha_004}"
 
     voice "ch3.4_si_005"
-    si "I've prepared all sorts of things for you, Haruna."
+    si "I brought all sorts of things for you, Haruna-san."
 
     voice "ch3.4_ha_005"
     ha "Eh…?{#ellip_003_b}"
@@ -50,22 +50,22 @@ label ch3_4:
     $ dissolve_fx("s_bedding_2", type="cg")
 
     voice "ch3.4_si_006"
-    si "First, let me tuck you into this thick quilt."
+    si "First, let me tuck you in under this nice thick quilt, Haruna-san."
 
     # [VIBRATE vibrate(2)] + waitTime(800)
     $ shake_fx(duration=0.8)
 
     voice "ch3.4_ha_006"
-    ha "Ah, if you do that…"
+    ha "Oh, but if you do that…"
 
     # [EVENT_CG image=+115]
     $ dissolve_fx("s_bedding", type="cg")
 
     voice "ch3.4_si_007"
-    si "They say it's good to sweat out a cold. This is kindness."
+    si "They say it helps to sweat out a cold. I'm only trying to help."
 
     voice "ch3.4_ha_007"
-    ha "R-right. Ju-just the right temperature, or so I thought."
+    ha "Oh, right. I-it's nice and warm now… I guess."
 
     voice "ch3.4_si_008"
     si "I'm glad! I wanted to warm you up, so I made something really hot!"
@@ -76,23 +76,23 @@ label ch3_4:
     $ dissolve_fx("s_bedding_2", type="cg")
 
     voice "ch3.4_si_009"
-    si "No good, Haruna. You have to eat precisely because you have a cold."
+    si "Now, now, Haruna-san. When you have a cold, it's all the more important to eat."
 
     $ dissolve_fx("s_bedding", type="cg")
 
     voice "ch3.4_si_010"
-    si "If you don't get proper nutrition, your cold will never get better, you know."
+    si "You'll never shake that cold if you don't eat properly, you know."
 
     voice "ch3.4_ha_009"
-    ha "Could it be… you're dead set on making me eat?"
+    ha "Wait… You're going to make me eat this no matter what, aren't you?"
 
     voice "ch3.4_si_011"
-    si "Dead set, you say… How harsh. I put my heart into preparing this dish because I wanted you to eat it."
+    si "Make you? Oh, I wouldn't dream of it… I put my heart into this dish, Haruna-san. I was so hoping you'd try it."
 
     $ dissolve_fx("s_bedding_2", type="cg")
 
     voice "ch3.4_si_012"
-    si "If you were already well, you might not need to eat it… or so I was thinking…"
+    si "Though I suppose if you're feeling better already, there's no need to eat it…"
 
     voice "ch3.4_ha_010"
     ha "…{#ch3.4_ha_010}"
@@ -103,7 +103,7 @@ label ch3_4:
     th "She's trying to get me to admit I'm not really sick…"
 
     voice "ch3.4_ha_012"
-    th "She doesn't like that Hiraga-kun is nursing me, I'm sure… but I'm not about to back down either…"
+    th "I bet she doesn't like Hiraga-kun looking after me… But I'm not about to back down either…"
 
     voice "ch3.4_ha_013"
     ha "…I won't lose."
@@ -112,24 +112,24 @@ label ch3_4:
     si "Pardon? Did you say something?"
 
     voice "ch3.4_ha_014"
-    ha "N-nope, nothing~."
+    ha "Nooo, nothing at all…"
 
     voice "ch3.4_si_014"
     si "Now, it's all ready."
 
     voice "ch3.4_ha_015"
-    ha "My, it looks really hot… Like it's bubbling away."
+    ha "My, that looks awfully hot… It's practically boiling."
 
     voice "ch3.4_ha_016"
-    ha "Even so, this might be too hot to eat…"
+    ha "I'm not sure I can eat it when it's this hot…"
 
     voice "ch3.4_si_015"
-    si "No, no. A sick person has to eat at least this much…"
+    si "Oh, no, when you're sick, you need something at least this hot…"
 
     $ dissolve_fx("s_bedding_2", type="cg")
 
     voice "ch3.4_si_016"
-    si "Oh, right—I also prepared firewood, so I'll light the fireplace later."
+    si "Oh, and I brought some firewood, too. I'll light a fire in the fireplace later."
 
     voice "ch3.4_ha_017"
     ha "Eh…!!"
@@ -137,10 +137,10 @@ label ch3_4:
     $ dissolve_fx("s_bedding", type="cg")
 
     voice "ch3.4_si_017"
-    si "Ufu, ufufufu…"
+    si "Hee hee… Hee hee hee…"
 
     voice "ch3.4_ha_018"
-    ha "Fufu, fufufufu…"
+    ha "Heh heh… Heh heh heh…"
 
     # [BGM stop=1000], спрайты/CG скрываются → next scene 164
     stop music fadeout 1.0
@@ -151,7 +151,7 @@ label ch3_4:
     $ show_sprites("s 3 sad")
 
     voice "ch3.4_s_001"
-    s "Louise, where the heck did she go off to…"
+    s "Where the heck did Louise get to…?"
 
     play sound sfx_0057
     $ fade_fx("louise_room_heat", new_music="t29", restart_music=True)
@@ -159,24 +159,24 @@ label ch3_4:
 
     play sound sfx_0056
     voice "ch3.4_s_002"
-    s "Wh-wha—!? W-what the—!?"
+    s "Wh-whoa! W-what the heck?!"
 
     voice "ch3.4_s_003"
-    s "This room's heat is unnatural—!?"
+    s "Why's it so ridiculously hot in here?!"
 
     # Сиеста и Харуна улыбаются друг другу в раскалённой комнате
     $ show_sprites(("si 1 happy", "ha 3 happy"))
 
     voice "ch3.4_si_018"
-    si "Ufufu, ufufufu…"
+    si "Hee hee hee… Hee hee hee hee…"
 
     voice "ch3.4_ha_019"
-    ha "Fufufu, fufufufu…"
+    ha "Heh heh heh… Heh heh heh heh…"
 
     $ show_sprites("s 1 angry")
 
     voice "ch3.4_s_004"
-    s "W-what are you doing? Grinning at each other in this heat!"
+    s "Wh-what are you two doing, smiling at each other in this heat?"
 
     $ show_sprites("s 1 sad")
 
@@ -217,7 +217,7 @@ label ch3_4:
             $ show_sprites(("ha 3", "s 1"))
 
             voice "ch3.4_s_009"
-            s "That's?"
+            s "That's what?"
 
             $ show_sprites(("ha 3 sad", "s 1"))
 
@@ -227,7 +227,7 @@ label ch3_4:
             $ show_sprites(("ha 3 sad", "s 1 sad"))
 
             voice "ch3.4_s_010"
-            s "That's the thing—'it's nothing' can't cover a situation like this, right?"
+            s "Come on, how can you say it's nothing when you're like this?"
 
             jump ch3_4_168
 
@@ -241,24 +241,24 @@ label ch3_4:
             $ show_sprites(("si 4 shy", "s 1 sad"))
 
             voice "ch3.4_si_019"
-            si "Ah, Saito-san… Ufufufu…"
+            si "Oh, it's Saito-san… Hee hee hee…"
             $ update_sympathy(10, char_key="siesta")
             $ tndl(-30)
 
             $ show_sprites(("si 4 shy", "s 3 sad"))
 
             voice "ch3.4_s_012"
-            s "No, I don't mean 'Saito-san'—"
+            s "Never mind me. I asked about you."
 
             $ show_sprites(("si 1 happy", "s 3 sad"))
 
             voice "ch3.4_si_020"
-            si "Yees. I'm fiiine."
+            si "Yeees, I'm fiiine."
 
             $ show_sprites(("si 1 happy", "s 1 sad"))
 
             voice "ch3.4_s_013"
-            s "You don't look fine at all… More importantly, what are you two doing?"
+            s "You don't look fine at all… Anyway, what are you two doing in here?"
 
             $ show_sprites(("si 1", "s 1 sad"))
 
@@ -268,7 +268,7 @@ label ch3_4:
             $ show_sprites(("si 1", "s 1 sad"))
 
             voice "ch3.4_s_014"
-            s "Warming it? Why?"
+            s "Warming up the room? Why?"
 
             voice "ch3.4_si_022"
             si "Well, how should I put it…"
@@ -279,21 +279,21 @@ label ch3_4:
             s "How should you put it?"
             $ show_sprites(("si 4 happy", "s 1",))
             voice "ch3.4_si_023"
-            si "Ufufufu…"
+            si "Hee hee hee hee…"
 
             $ show_sprites(("si 4 happy", "s 1 sad"))
 
             voice "ch3.4_s_016"
-            s "No, I don't mean 'ufufu'—"
+            s "Come on, don't just giggle…"
 
             jump ch3_4_168
 
-        "...Louise!?{#ch3_m164c}":
+        "…Where's Louise?!{#ch3_m164c}":
             # ==== SCENE 167 ====
             $ show_sprites("s 1 sad")
 
             voice "ch3.4_s_017"
-            s "…Louise!?"
+            s "…Where's Louise?!"
             $ tndl(30)
 
             $ show_sprites(("si 1", "ha 3"))
@@ -307,7 +307,7 @@ label ch3_4:
             $ show_sprites("s 3 sad")
 
             voice "ch3.4_s_018"
-            s "I see… So what are you two up to? Making the room this hot and all."
+            s "I see… So what are you two up to? Why'd you make it so hot in here?"
 
             $ show_sprites(("si 1 sad", "ha 3 sad"))
 
@@ -320,12 +320,12 @@ label ch3_4:
             $ show_sprites(("si 4 happy", "ha 3 sad"))
 
             voice "ch3.4_si_026"
-            si "Ufufu, ufufufu…{#ch3.4_si_026}"
+            si "Hee hee hee… Hee hee hee hee…{#ch3.4_si_026}"
 
             $ show_sprites(("si 4 happy", "ha 3 happy"))
 
             voice "ch3.4_ha_025"
-            ha "Fufufu, fufufufu…{#ch3.4_ha_025}"
+            ha "Heh heh heh… Heh heh heh heh…{#ch3.4_ha_025}"
 
             $ show_sprites("s 1 sad")
 
@@ -344,12 +344,12 @@ label ch3_4_168:
     $ show_sprites("l 1 happy")
 
     voice "ch3.4_l_001"
-    l "Wow, it really did get hot~. Ah, Saito…"
+    l "Wow, it really did get hot in here… Oh, Saito…"
 
     $ show_sprites(("l 1 angry", "s 1 angry"))
 
     voice "ch3.4_s_021"
-    s "Hey, Louise. I just made a 'this is bad' face at you, didn't I?"
+    s "Hey, Louise. You just took one look at me and went all 'Oh, no,' didn't you?"
 
     $ show_sprites(("l 3 happy", "s 1 angry"))
 
@@ -364,17 +364,17 @@ label ch3_4_168:
     $ show_sprites(("l 1 angry", "s 1"))
 
     voice "ch3.4_l_003"
-    l "Th-that's just your imagination!"
+    l "A-aren't you imagining things?"
 
     $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch3.4_s_023"
-    s "Besides, it's your own room in this state—you should be at least a little surprised…"
+    s "I mean, it's your room! You could at least act a little surprised to see it like this…"
 
     $ show_sprites(("l 1", "s 1 sad"))
 
     voice "ch3.4_l_004"
-    l "…Waaah, Siesta, are you okay-? How did this happen-!"
+    l "…Oh myyy! Siesta, are you okaaaay? How on earth did this happen?!"
 
     $ show_sprites(("l 1", "s 3 sad"))
 
@@ -391,7 +391,7 @@ label ch3_4_168:
     l "W-wait, Siesta!?"
 
     voice "ch3.4_si_028"
-    si "I'll entrust the rest to your ha…n… ……hau!?"
+    si "I'll leave the rest… to you… Ah!"
 
     $ show_sprites("l 1 sad")
     $ shake_fx(duration=0.8)
@@ -399,19 +399,19 @@ label ch3_4_168:
     $ show_sprites(("l 1 sad", "s 1 angry"))
 
     voice "ch3.4_s_024"
-    s "Waaah—Siesta!?"
+    s "Whoa! Siesta?!"
 
     $ show_sprites(("l 1 angry", "s 1 angry"))
 
     voice "ch3.4_l_006"
-    l "Hey, pull yourself together, Siesta! Siestaa!?"
+    l "Hang in there, Siesta! Siesta, can you hear me?!"
 
     # [BGM stop=1000], затемнение
     stop music fadeout 1.0
     $ show_sprites(None)
     $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
 
-    th "………………"
+    th "……… …… …{#dupmerge_0023}"
 
     # [BG image=+10] louise_room, [BGM play=+19] → t18 — Сиеста приходит в себя
     $ dissolve_fx("louise_room", duration=1.0, hide=True, window_hide=True, new_music="t18")
@@ -452,22 +452,22 @@ label ch3_4_168:
     l "I didn't do anything…"
 
     voice "ch3.4_s_028"
-    s "You did plenty! Heating up the room like idiots with Siesta—what were you thinking!"
+    s "Nothing?! You and Siesta turned this room into an oven! What were you thinking?!"
 
     $ show_sprites(("l 1 sad", "s 1 angry"))
 
     voice "ch3.4_s_029"
-    s "Haruna's sick! Even if she weren't, doing this to someone would break their body, you know?!"
+    s "Haruna's sick! Even a healthy person would get sick if you put them through this!"
 
     th "But who started this mess?"
 
     # ==== CHOICE (scene 168) → сцены 169–171 (часть 5) ====
     menu:
-        "It was Louise who started it, right?{#ch3_m168a}":
+        "This was Louise's idea, wasn't it?{#ch3_m168a}":
             jump ch3_5_169
 
-        "This isn't like the usual Siesta.{#ch3_m168b}":
+        "This isn't like you, Siesta.{#ch3_m168b}":
             jump ch3_5_170
 
-        "Do you dislike Haruna?{#ch3_m168c}":
+        "Do you two dislike Haruna?{#ch3_m168c}":
             jump ch3_5_171

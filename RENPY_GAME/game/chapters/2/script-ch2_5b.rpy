@@ -39,7 +39,7 @@ label l_room_ch2_5:
     s "Hey, Haruna…{#ellip_004_a}"
 
     voice "ch2.5_ha_023"
-    ha "……。"
+    ha "…{#dots}"
 
     th "What's wrong? She's in a really foul mood."
 
@@ -50,18 +50,18 @@ label l_room_ch2_5:
             s "Did I say something wrong?"
 
             voice "ch2.5_ha_024"
-            ha "…No, you didn't say anything."
+            ha "…No, nothing like that."
 
             $ update_sympathy(-10, char_key="haruna")
             $ tndl(30)
 
             voice "ch2.5_s_118"
-            s "R-right? Good, then."
+            s "Y-you sure? Well, that's a relief."
 
             th "Then why on earth is she in a bad mood?"
 
             voice "ch2.5_ha_025"
-            ha "……。"
+            ha "…{#dots}"
 
             th "Did I really say something wrong?"
 
@@ -71,25 +71,25 @@ label l_room_ch2_5:
             s "Are you scared of being alone?"
 
             voice "ch2.5_ha_026"
-            ha "S-scared, you say… a little, I guess."
+            ha "S-scared? Well… maybe a little."
 
             voice "ch2.5_s_120"
-            s "I see… That's only natural."
+            s "Yeah… I guess that's only natural."
 
             voice "ch2.5_s_121"
-            s "Those guys who are after Haruna could still be lurking nearby."
+            s "Those guys who are after you could still be lurking around here."
 
             voice "ch2.5_s_122"
-            s "I got caught up with Louise and forgot. Sorry."
+            s "I was so worried about Louise, I forgot all about that. Sorry."
 
             voice "ch2.5_ha_027"
-            ha "…I-it's fine. If it's Hiraga-kun worrying about Louise-san, I suppose it can't be helped."
+            ha "…I-it's okay. I guess it's only natural for you to worry about Louise-san, Hiraga-kun."
 
             voice "ch2.5_s_123"
             s "I hope you understand…"
 
             voice "ch2.5_ha_028"
-            ha "……。"
+            ha "…{#dots}"
 
             th "Hmm… Did I say something weird?"
 
@@ -99,13 +99,13 @@ label l_room_ch2_5:
             s "Does something hurt?"
 
             voice "ch2.5_ha_029"
-            ha "That's not really it… no."
+            ha "It's not… that."
 
             voice "ch2.5_s_125"
-            s "Is that so? But don't push yourself — tell me when it hurts, okay?"
+            s "You sure? Don't push yourself, okay? If you're feeling bad, tell me."
 
             voice "ch2.5_s_126"
-            s "I'm not the type to notice that kind of thing."
+            s "I'm not very good at picking up on things like that."
 
             voice "ch2.5_ha_030"
             ha "…That's true."
@@ -116,7 +116,7 @@ label l_room_ch2_5:
             voice "ch2.5_ha_031"
             ha "N-nothing. But thanks for worrying about me. I'm fine for now."
 
-            th "So she's not sick after all. Then why did her mood go sour all of a sudden?"
+            th "So she's feeling fine. Then why's she in such a bad mood all of a sudden?"
 
     # ==== SCENE 1285 ====
     voice "ch2.5_d_008"
@@ -129,9 +129,9 @@ label l_room_ch2_5:
     d "Got it."
 
     voice "ch2.5_ha_032"
-    ha "……。"
+    ha "…{#dots}"
 
-    th "I sure hope Haruna's mood perks up before Louise gets back…"
+    th "I sure hope Haruna cheers up before Louise gets back…"
 
     $ ch2_5_visited.add("l_room")
     return
@@ -151,7 +151,7 @@ label kirche_room_ch2_5:
     k "Come on in. I've unlocked the door."
 
     voice "ch2.5_s_130"
-    s "Pardon the intrusion~!"
+    s "Don't mind me!"
 
     play sound sfx_0057
 
@@ -172,7 +172,7 @@ label kirche_room_ch2_5:
     $ show_sprites(("k 3 sad", "s 1"))
 
     voice "ch2.5_k_021"
-    k "Louise? No, she hasn't come to this room."
+    k "Louise? No, she hasn't been in here."
 
     $ show_sprites(("k 3 sad", "s 3 sad"))
 
@@ -194,18 +194,18 @@ label kirche_room_ch2_5:
     s "Huh? Umm…"
 
     menu:
-        "I think I made her mad about Haruna.{#ch2.5_m1286a}":
+        "I think I upset her over Haruna.{#ch2.5_m1286a}":
             # ==== SCENE 1287 ====
             voice "ch2.5_s_135"
-            s "I think I made her mad about Haruna."
+            s "I think I upset her over Haruna."
 
             voice "ch2.5_s_136"
-            s "But why does it bug her that I'm looking after Haruna…? Maybe it's because I'm a familiar."
+            s "But why does it bother her so much that I'm taking care of Haruna…? Is it because I'm her familiar after all?"
 
             $ show_sprites(("k 3 sad", "s 3 sad"))
 
             voice "ch2.5_k_024"
-            k "Sigh… You really don't get it, do you."
+            k "Oh… You really don't get it, do you?"
 
             $ show_sprites(("k 3 sad", "s 1 sad"))
 
@@ -215,24 +215,24 @@ label kirche_room_ch2_5:
             $ show_sprites(("k 3", "s 1 sad"))
 
             voice "ch2.5_k_025"
-            k "It'd be tactless for me to say it myself. Why don't you ask the person herself what the reason is?"
+            k "It wouldn't be my place to tell you. Why don't you ask Louise herself what's bothering her?"
 
             $ show_sprites(("k 3", "s 3 angry"))
 
             voice "ch2.5_s_138"
-            s "Th-there's no way I can do that. If I did, I'd get punished."
+            s "N-no way! She'd punish me for that!"
 
             $ show_sprites(("k 3 sad", "s 3 angry"))
 
             voice "ch2.5_k_026"
-            k "Sigh, oh dear. Well, this is Louise's own fault too, I suppose."
+            k "Oh dear… Well, I suppose Louise brought this on herself, too."
 
-        "It's Louise's usual tantrum.{#ch2.5_m1286b}":
+        "Louise is throwing another tantrum.{#ch2.5_m1286b}":
             # ==== SCENE 1288 ====
             $ show_sprites(("k 3 happy", "s 3 angry"))
 
             voice "ch2.5_s_139"
-            s "It's Louise's usual tantrum."
+            s "Louise is throwing another tantrum."
 
             $ show_sprites(("k 3", "s 3 angry"))
 
@@ -246,12 +246,12 @@ label kirche_room_ch2_5:
             $ show_sprites(("k 3 sad", "s 3 angry"))
 
             voice "ch2.5_k_028"
-            k "That may be how it looks from your side… Sigh, I guess you're both alike."
+            k "I suppose it looks that way to you, Darling… Honestly, you're as bad as each other."
 
             $ show_sprites(("k 3", "s 3 angry"))
 
             voice "ch2.5_k_029"
-            k "I'm keeping quiet because anything I say here won't help. But try to think about Louise a little too."
+            k "There's no point in me saying anything, so I'll keep quiet. But do spare a thought for Louise."
 
         "I don't really know either.{#ch2.5_m1286c}":
             # ==== SCENE 1289 ====
@@ -267,24 +267,24 @@ label kirche_room_ch2_5:
             $ update_sympathy(-10, char_key="kirche")
 
             voice "ch2.5_s_142"
-            s "No, I really don't! Louise suddenly blew up and stormed off… I didn't even have time to hear her side."
+            s "I really don't! Louise just blew up and stormed off… I didn't even get a chance to ask her why."
 
             voice "ch2.5_s_143"
-            s "She's also seemed oddly sullen since this morning. Maybe she wasn't feeling well?"
+            s "Come to think of it, she did seem a bit out of sorts this morning. Maybe she wasn't feeling well?"
             $ tndl(30)
 
             $ show_sprites(("k 3", "s 3 sad"))
 
             voice "ch2.5_k_031"
-            k "Hmm… Well, in your own way you're thinking about Louise. Even if you're a little off."
+            k "Hmm… So you do care about Louise in your own way, Darling. Though I think you're a little off the mark."
 
             $ show_sprites(("k 3", "s 3"))
 
             voice "ch2.5_s_144"
-            s "Huh? I'm off?"
+            s "Huh? I'm off the mark?"
 
             voice "ch2.5_k_032"
-            k "Hmm… Personally, I'd rather you stayed off the mark. It's a little complicated…"
+            k "Hmm… Part of me would rather you never figured it out. I don't quite know how to feel about it…"
 
     # ==== SCENE 1290 ====
     $ show_sprites(("k 3 sad", "s 3"))
@@ -301,13 +301,13 @@ label kirche_room_ch2_5:
     s "C-could you tell me?"
 
     voice "ch2.5_k_034"
-    k "No way. Think about it yourself."
+    k "Nope. Figure it out yourself."
 
     voice "ch2.5_s_147"
     s "Yeah…{#ch2.5_s9602}"
 
     voice "ch2.5_k_035"
-    k "Well, that girl will come back to her room eventually, won't she? Go back first and wait?"
+    k "Well, Louise is bound to come back to her room sooner or later. Why don't you go back and wait for her there?"
 
     voice "ch2.5_k_036"
     k "Also, don't you think you two should talk a bit more?"
@@ -341,7 +341,7 @@ label tabitha_room_ch2_5:
     s "Hey, Tabitha, you there?"
 
     voice "ch2.5_s_151"
-    s "……。"
+    s "…{#dots}"
 
     voice "ch2.5_s_152"
     s "Maybe she's out."
@@ -350,7 +350,7 @@ label tabitha_room_ch2_5:
     t "…Unlocked."
 
     voice "ch2.5_s_153"
-    s "Sorry, coming in."
+    s "Sorry, I'm coming in."
 
     play sound sfx_0057
 
@@ -358,7 +358,7 @@ label tabitha_room_ch2_5:
 
     play sound sfx_0056
 
-    t "……。"
+    t "…{#dots}"
 
     $ update_sympathy(30, char_key="tabitha")
 
@@ -375,7 +375,7 @@ label tabitha_room_ch2_5:
     voice "ch2.5_s_155"
     s "I… see.{#ch2.5_s9610}"
 
-    th "Ugh, with that same expressionless face, I can't tell if she's lying or telling the truth…"
+    th "Ugh, her face is as blank as ever. I can't tell if she's telling the truth or not…"
 
     voice "ch2.5_t_015"
     t "…What?{#ch2.5_t15431}"
@@ -400,7 +400,7 @@ label tabitha_room_ch2_5:
             s "Stars?"
 
             voice "ch2.5_t_017"
-            t "…Yep.{#ch2.5_t15433}"
+            t "…Yes.{#ch2.5_t15433}"
 
             voice "ch2.5_t_018"
             t "…That star is the Hunter of the North. Remember it, and you won't lose your way."
@@ -408,17 +408,17 @@ label tabitha_room_ch2_5:
             $ show_sprites(("t 3", "s 3 sad"))
 
             voice "ch2.5_s_159"
-            s "Umm, where is it roughly?"
+            s "Um, where should I be looking?"
 
             voice "ch2.5_t_019"
             t "…That one.{#ch2.5_t15435}"
 
             th "The night sky here looks nothing like the one in Japan. Well, obviously."
 
-            t "……。"
+            t "…{#dots}"
 
             voice "ch2.5_s_160"
-            s "…Whoa."
+            s "…Oh, right!"
 
             $ show_sprites(("t 3", "s 1"))
 
@@ -426,11 +426,11 @@ label tabitha_room_ch2_5:
             s "The stars are pretty, but I've got to go look for Louise."
 
             voice "ch2.5_s_162"
-            s "Thanks for showing me the stars."
+            s "Thanks for pointing out that star."
 
             $ show_sprites(("s 1", "t 3 happy"))
 
-            t "……。"
+            t "…{#dots}"
 
             $ update_sympathy(15, char_key="tabitha")
             $ tndl(-30)
@@ -448,7 +448,7 @@ label tabitha_room_ch2_5:
             $ show_sprites(("t 3", "s 3"))
 
             voice "ch2.5_s_164"
-            s "Huh? Ah, no, I was looking for her, sure. But that's it?"
+            s "Huh? Well, yeah, I was looking for her. But is that the only reason?"
 
             voice "ch2.5_t_021"
             t "…Right. But that's what matters."
@@ -466,7 +466,7 @@ label tabitha_room_ch2_5:
             $ show_sprites(("t 3 sad", "s 3 happy"))
 
             voice "ch2.5_s_166"
-            s "Umm, yeah, got it. I don't really get it, but got it."
+            s "Uh, yeah, I get it. I mean, I don't really get it, but I get it."
 
             $ show_sprites(("t 3 sad", "s 1"))
 
@@ -491,7 +491,7 @@ label tabitha_room_ch2_5:
             voice "ch2.5_s_169"
             s "I see. Sorry for barging in on you."
 
-            t "……。"
+            t "…{#dots}"
 
             $ show_sprites(("t 3", "s 1"))
 
@@ -502,15 +502,15 @@ label tabitha_room_ch2_5:
     $ show_sprites(("t 3", "s 1"))
 
     voice "ch2.5_t_024"
-    t "…Remain alert."
+    t "…Be more considerate."
 
     $ show_sprites(("t 3", "s 3 sad"))
 
     voice "ch2.5_s_171"
-    s "Huh? Not 'be careful'?"
+    s "Huh? Don't you mean 'be careful'?"
 
     voice "ch2.5_t_025"
-    t "…Well then.{#ch2.5_t15441}"
+    t "…See you.{#ch2.5_t15441}"
 
     play sound sfx_0057
 
@@ -532,18 +532,18 @@ label corridor_ch2_5:
     $ fade_fx("hallway_down_night", new_music="t31", sprites=("d 1", "s 3 sad"))
 
     voice "ch2.5_s_174"
-    s "Still, there's nobody around, huh."
+    s "Man, there's not a soul around."
 
     voice "ch2.5_d_010"
-    d "After what happened today, nobody's gonna be wandering around outside their room."
+    d "After what happened earlier today, not many folks are gonna leave their rooms just to wander around."
 
     voice "ch2.5_d_011"
-    d "Partner, maybe we should head back to the room first. We might have crossed paths — those two could already be back."
+    d "How about we head back to the room, partner? We might've missed each other. Those two could be back already."
 
     $ show_sprites(("d 1", "s 1"))
 
     voice "ch2.5_s_175"
-    s "Alright, let's head back. Louise and Siesta can't be wandering around forever… I think."
+    s "Yeah, let's head back. Louise and Siesta can't keep wandering around forever… I hope."
 
     $ ch2_5_visited.add("corridor")
     return
