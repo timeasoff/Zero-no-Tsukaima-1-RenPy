@@ -134,7 +134,7 @@ testsuite qa_map_edges:
         click "To the auditorium"
         advance until screen "choice" timeout 45.0
         click "Confront Guiche"
-        advance until "And at last, the day of the casting announcement had arrived." timeout 60.0
+        advance until "At last, it was time to find out who'd be playing whom." timeout 60.0
         assert eval (store.ch5_6_seen == {1408, 1413})
         $ store.ch6_map_seen = set()
         run Jump("ch6_map355")

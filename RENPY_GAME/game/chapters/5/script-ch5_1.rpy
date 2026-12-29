@@ -64,16 +64,16 @@ label ch5:
     $ fade_fx("sky", new_music="t4", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     play sound sfx_0069
-    th "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}"
+    th "We moved our base to an inn in town and spent the next few days preparing to track down the bomber…{#ch5_th_001}"
     # JA: （あれから、街の宿に拠点を移した俺たちは、 / 　爆弾使いの調査の準備に数日追われることに / 　なった……）
     # [lay5 hide]
-    th "Louise seems fired up, but… is she really okay?{#ch5_th_002}"
+    th "Louise seems raring to go, but… I wonder if she'll be all right…{#ch5_th_002}"
     # JA: （ルイズは張り切っているみたいだけど、 / 　大丈夫かなぁ……）
     voice "ch5_ha_001"
-    ha "Mm, mm～! Nice weather!"
+    ha "Mmm… What a beautiful day!"
     # JA[2315]: ん、ん～～っ！ / いいお天気！
     voice "ch5_ha_002"
-    ha "I hope today turns out well, too… I thought so, but… …Ugh, in the end, the three of us are sleeping together…"
+    ha "I was just wishing for another lovely day, and now look… Ugh, the three of them ended up sleeping together after all…"
     # JA[2316]: 今日も一日良い日でありますように。 / って思ったのに……。 / ……ううっ、結局３人で寝てる……。
 
     # [LAYER white +2] → flash_fx("white")
@@ -83,37 +83,37 @@ label ch5:
     # [TRANS   trans("crossfade", 0)] — переход выполняется fade_fx
     # [LAYER white hide] — вспышка гаснет (fade)
     voice "ch5_ha_003"
-    ha "Louise and Siesta are both all over Hiraga-kun first thing in the morning too!"
+    ha "Louise-san and Siesta-san are already snuggled up to Hiraga-kun, and it's barely morning!"
     # JA[2317]: ルイズさんや、シエスタさんも、 / 朝から平賀くんにベタベタしちゃって！
     voice "ch5_ha_004"
     ha "…….{#ch5_v2318}"
     # JA[2318]: ……。
     voice "ch5_ha_005"
-    ha "How envious… Maybe I should try to get in on it too."
+    ha "I'm so jealous… Maybe I could squeeze in too."
     # JA[2319]: うらやましいなぁ…。 / 私も入ってみようかな。
     voice "ch5_ha_006"
-    ha "First, let me just shift Siesta over a bit."
+    ha "First, I'll just move Siesta-san over a little…"
     # JA[2320]: まずはシエスタさんを横にずらしてっと。
     voice "ch5_si_001"
-    si "…snore."
+    si "…*glares*"
     # JA[14766]: ……ぎろ。
     voice "ch5_ha_007"
     ha "O-oh, Siesta-san. Were you awake?"
     # JA[2321]: あ、あら、シエスタさん。 / 起きていたんですか？
     voice "ch5_si_002"
-    si "Snoooore…"
+    si "*breathes softly*"
     # JA[14767]: すーすーすー。
     voice "ch5_ha_008"
-    ha "Ugh. Then Louise…"
+    ha "Tch. Then I'll try Louise-san…"
     # JA[2322]: くっ。 / なら、ルイズさんを……。
     voice "ch5_l_001"
-    l "…snore."
+    l "…*glares*"
     # JA[6164]: ……ぎろ。
     voice "ch5_ha_009"
-    ha "Huh, Louise was awake too?"
+    ha "Huh? You're awake too, Louise-san?"
     # JA[2323]: え、ルイズさんも起きてたんですか？
     voice "ch5_l_002"
-    l "Snoooore…"
+    l "*breathes softly*"
     # JA[6165]: すーすーすー。
     # [lay7 hide]
     # [lay2 hide]
@@ -128,7 +128,7 @@ label ch5:
     # [lay7 +979 → ha 3 sad]
     $ show_sprites(("ha 3 sad"))
     voice "ch5_ha_010"
-    ha "I-I'm not going to lose! Tomorrow I will definitely sleep next to Hiraga-kun! …if I can muster the courage."
+    ha "I-I won't give up! Tomorrow I'm definitely sleeping next to Hiraga-kun! …If I can work up the courage."
     # JA[2324]: ま、負けないもん。 / 明日こそは平賀くんの隣に寝てみるんだから！ / ……勇気が出たらね。
     stop se1
     stop music fadeout 1.0
@@ -146,23 +146,23 @@ label ch5:
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1"))
     voice "ch5_l_003"
-    l "The investigation starts today! I'll catch that detestable bomb user and show you all!"
+    l "We start investigating today! I'll catch that blasted bomber, just you wait!"
     # JA[6166]: 今日からさっそく調査開始ね！ / あのにっくき爆弾使いを捕まえて / みせるんだから！
     # [lay1 +304 → l 1 happy]
     $ show_sprites(("l 1 happy"))
     voice "ch5_l_004"
-    l "And I'll pay back the humiliation I suffered, twofold! Hee-hee, hee-hee-hee-hee…"
+    l "And I'll pay him back double for humiliating me! Hee hee hee…"
     # JA[6167]: そして、わたしが受けた屈辱を倍にして / 返してあげるわ！ / くくっ、くくくくくく……。
     # [lay1 x=-96]
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("l 1 happy", "s 3 sad"))
     voice "ch5_s_001"
-    s "…Honestly, you do take on all the scut work."
+    s "…Sheesh. You just had to say yes without thinking it through."
     # JA[11585]: ……まったく、安請け合いなんかしやがって。
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch5_l_005"
-    l "W-what's that supposed to mean? That sour look on your face!"
+    l "W-what's with that sour look?!"
     # JA[6168]: な、なによ。 / その不満そうな顔は！
 
     # ---- 【選択肢】 ----
@@ -187,7 +187,7 @@ label ch5:
             # JA[11586]: いえ、なんでもないです。
             # [lay1 +306 → l 1 angry]
             voice "ch5_l_006"
-            l "You're so evasive. If you're a man, say it plainly!"
+            l "Quit beating around the bush. Be a man and spit it out!"
             # JA[6169]: 煮え切らないわね。 / 男の子だったら、はっきり言いなさいよ！
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
@@ -197,9 +197,9 @@ label ch5:
             s "Fine, I'll say it!"
             # JA[11587]: なら、言ってやる。
             voice "ch5_s_004"
-            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!"
+            s "It's easy enough to promise, but how exactly are you going to find that bomber?!"
             # JA[11588]: 安請け合いするのはいいけど、 / どうやってあの爆弾使いを見つけだすつもり / なんだよ！
-        "Let me tell you something, though.{#ch5_c272}":
+        "Well, if you want my opinion…{#ch5_c272}":
             # JA: 言わせてもらいますけどね
             # ==== SCENE 272 ====
             # [if         if(isJump())] — не портируется
@@ -215,12 +215,12 @@ label ch5:
             # [lay5 +394 → s 1 angry]
             $ show_sprites(("l 1 angry", "s 1 angry"))
             voice "ch5_s_005"
-            s "Let me tell you something, though.{#ch5_v11589}"
+            s "Well, if you want my opinion…{#ch5_v11589}"
             # JA[11589]: 言わせてもらいますけどね。
             voice "ch5_s_006"
-            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!"
+            s "It's easy enough to promise, but how exactly are you going to find that bomber?!"
             # JA[11590]: 安請け合いするのはいいけど、 / どうやってあの爆弾使いを見つけだすつもり / なんだよ！
-        "I'm not making a sour face at all.{#ch5_c273}":
+        "I'm not making a face!{#ch5_c273}":
             # JA: 不満そうな顔なんてしてない
             # ==== SCENE 273 ====
             # [if         if(isJump())] — не портируется
@@ -234,11 +234,11 @@ label ch5:
             # [BG +44 → cafe]
             $ fade_fx("cafe", new_music="t30", sprites=("l 1 angry", "s 3 sad",))
             voice "ch5_s_007"
-            s "I'm not making a sour face at all.{#ch5_v11591}"
+            s "I'm not making a face!{#ch5_v11591}"
             # JA[11591]: 別に不満そうな顔なんてしてねーよ。
             # [lay1 +306 → l 1 angry]
             voice "ch5_l_007"
-            l "That can't be. Say it plainly. You're a man, aren't you?"
+            l "Oh, please! Out with it! You're a man, aren't you?"
             # JA[6170]: そんなはずないでしょ？ / はっきり言いなさい。 / 男の子でしょ？
             $ update_sympathy(-10, char_key="louise")
             $ tndl(-30)
@@ -248,7 +248,7 @@ label ch5:
             s "Fine, I'll say it!"
             # JA[11592]: なら、言ってやる。
             voice "ch5_s_009"
-            s "Taking on the scut work is fine, but how exactly do you plan to track down that bomb user?!"
+            s "It's easy enough to promise, but how exactly are you going to find that bomber?!"
             # JA[11593]: 安請け合いするのはいいけど、 / どうやってあの爆弾使いを見つけだすつもり / なんだよ！
 
     # ==== SCENE 274 (переход после вариантов) ====
@@ -265,7 +265,7 @@ label ch5:
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch5_l_008"
-    l "W-well… um… Obviously we'd go and catch them when the explosion happens!"
+    l "W-well… um… We go after the bomber as soon as there's an explosion, obviously!"
     # JA[6171]: そ、それは……えっと……。 / 爆発が起きたときに捕まえに行くに / 決まってるでしょ？
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("l 1 sad", "s 1 sad"))
@@ -280,13 +280,13 @@ label ch5:
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch5_s_011"
-    s "Nobody can catch them if they don't know when the explosion will happen, right? Think it through a little more."
+    s "The whole reason no one can catch the bomber is that nobody knows when the next explosion will be! Think about it!"
     # JA[11595]: 爆発がいつ起こるのか分からないから、 / 誰も捕まえられないんだろ？ / もう少し考えろよ。
     voice "ch5_l_010"
-    l "W-what do you mean?! Why don't you think it through yourself before you criticize!"
+    l "W-what?! Why don't you come up with a plan yourself before you start complaining?!"
     # JA[6173]: な、なんですってぇっ！ / 文句を言う前に自分で考えたらどうなの！
     voice "ch5_s_012"
-    s "W-what?! You're the one who took on the scut work, Louise!"
+    s "H-hey! You're the one who agreed to this without thinking, Louise!"
     # JA[11596]: な、なんだよ！ / 安請け合いしたのはルイズだろ？
     voice "ch5_l_011"
     l "Shut up, shut up!"
@@ -310,14 +310,14 @@ label ch5:
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("l 1 sad", "ha 2 angry"))
     voice "ch5_l_012"
-    l "I know, but… it's because of Saito…"
+    l "I know, but… Saito was…"
     # JA[6175]: そりゃそうだけど……。 / だって、サイトが……。
     # [lay7 hide]
     $ show_sprites(("l 1 sad"))
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch5_s_013"
-    s "Look around you. The ladies around here are perfectly calm, you know? Compare that with our master here…"
+    s "See? The other ladies are perfectly calm. And then there's my master…"
     # JA[11597]: ほら見ろ。 / 周りのご婦人方はいたって冷静ですよ？ / それに比べてウチのご主人様ときたら……。
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry", "s 1 angry"))
@@ -329,12 +329,12 @@ label ch5:
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("l 1 angry", "ha 2 sad"))
     voice "ch5_ha_012"
-    ha "…Phew. What's going to become of me… And Hiraga-kun is in this state too…"
+    ha "…Oh, what's going to happen to me…? Even Hiraga-kun's acting like this…"
     # JA[2326]: ……ふぅ。 / 私、どうなっちゃうんだろう……。 / 平賀くんもこの調子だし……。
     # [lay7 +966 → ha 2 angry]
     $ show_sprites(("l 1 angry", "ha 2 angry"))
     voice "ch5_ha_013"
-    ha "U-um, that bag!"
+    ha "Th-that bag!"
     # JA[2327]: あ、あの鞄！
     # [lay7 hide]
     $ show_sprites(("l 1 angry"))
@@ -364,7 +364,7 @@ label ch5:
     # [lay2 +506 → si 2 sad]
     $ show_sprites(("si 2 sad", "s 1 angry"))
     voice "ch5_si_005"
-    si "Yes. Miss Haruna suddenly ran off…"
+    si "Haruna-san just took off running…"
     # JA[14770]: はい、ハルナさんが、いきなり走って行って / しまいまして……。
     # [lay2 hide]
     $ show_sprites(("s 1 angry"))
@@ -376,7 +376,7 @@ label ch5:
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch5_s_015"
-    s "Why does it have to be that…? Anyway, I'm going after her. Siesta, go back to the inn."
+    s "How did you get that idea…? Anyway, let's go after her. Siesta, head back to the inn."
     # JA[11599]: なんで、そうなるんだよ……。 / とにかく、追いかけるぞ。 / シエスタは宿に戻ってて。
     # [lay1 hide]
     $ show_sprites(("s 3 sad"))
@@ -406,7 +406,7 @@ label ch5:
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("ha 2 sad", "s 1 sad"))
     voice "ch5_s_016"
-    s "Finally caught up… …Haaah, haaah, what's wrong, Haruna?"
+    s "Finally caught up… Phew… What's wrong, Haruna?"
     # JA[11600]: やっと追いついた……。 / ……はぁはぁ、どうしたんだよ春奈？
     voice "ch5_ha_015"
     ha "Someone was carrying my bag!"
@@ -428,7 +428,7 @@ label ch5:
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("ha 2 angry", "s 1 angry"))
     voice "ch5_s_017"
-    s "Could you get that out faster? Which way did they go?! The one who had your bag!"
+    s "W-why didn't you say so sooner?! Which way did the person with your bag go?!"
     # JA[11601]: そ、それを早く言えよ。 / どっち行ったんだよ！ / そのバッグを持った奴って！
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("ha 2 sad", "s 1 angry"))
@@ -466,12 +466,12 @@ label ch5:
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch5_l_017"
-    l "…Wait a moment. Saito. Something's off here."
+    l "…Wait, Saito. Something's not right."
     # JA[6180]: ……ちょっと待って。 / サイト。 / 何か様子が変よ。
     # [lay19 +944 → d 1 angry]
     $ show_sprites(("l 1", "d 1 angry", "s 1 angry"))
     voice "ch5_d_001"
-    d "…Hey, partner. Looks like we've got them surrounded."
+    d "…Hey, partner. Looks like we're surrounded."
     # JA[1303]: ……おい、相棒。 / こいつはどうも囲まれたみたいだぞ。
     # [lay5 hide]
     $ show_sprites(("l 1", "d 1 angry"))
@@ -486,7 +486,7 @@ label ch5:
     l "Who are you people…? I don't suppose you'd answer if I asked, would you?"
     # JA[6181]: あなた達、何者っ……。 / って聞いて答えるとは思えないわね。
     voice "ch5_s_020"
-    s "Damn! At a time like this…"
+    s "Damn it! Why now, of all times…?"
     # JA[11604]: ちくしょう！ / こんなときに……。
 
     # ---- 【選択肢】 ----
@@ -503,9 +503,9 @@ label ch5:
 
             # [BG +47 → cafe_entrance]
             $ fade_fx("cafe_entrance", new_music="t17")
-            th "They're probably the ones who were chasing Haruna. If they'd watched Haruna closely, this wouldn't have…{#ch5_th_004}"
+            th "These must be the guys who were after Haruna. If only I'd kept a closer eye on her…{#ch5_th_004}"
             # JA: （たぶん、春奈を追いかけていた連中だよな。 / 　ちゃんと春奈のことを見ていれば、 / 　こんなことには……）
-            th "Damn! She might be being attacked right now…"
+            th "Damn it! Haruna could be under attack right now…"
             # JA: （くそっ！ / 　もしかしたら、春奈が襲われてる / 　かもしれないのに……）
         "Is Louise all right?":
             # JA: ルイズは大丈夫か？
@@ -521,7 +521,7 @@ label ch5:
             $ fade_fx("cafe_entrance", new_music="t17")
             th "There are too many of them. Can Louise and I really manage on our own?{#ch5_th_006}"
             # JA: （相手が多すぎる。 / 　俺とルイズだけでなんとかなるのか？）
-            th "Damn! She might be being attacked right now…"
+            th "Damn it! Haruna could be under attack right now…"
             # JA: （くそっ！ / 　もしかしたら、春奈が襲われてる / 　かもしれないのに……）
         "Is Siesta all right?":
             # JA: シエスタは大丈夫か？
@@ -537,7 +537,7 @@ label ch5:
             $ fade_fx("cafe_entrance", new_music="t17")
             th "Siesta is… I sent her back to the inn, so she should be fine, right?{#ch5_th_008}"
             # JA: （シエスタは……。 / 　宿に戻ってもらってるから、大丈夫だよな）
-            th "Damn! She might be being attacked right now…"
+            th "Damn it! Haruna could be under attack right now…"
             # JA: （くそっ！ / 　もしかしたら、春奈が襲われてる / 　かもしれないのに……）
 
     # ==== SCENE 279 (переход после вариантов) ====
@@ -560,13 +560,13 @@ label ch5:
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("l 1 angry", "d 1", "s 1 angry"))
     voice "ch5_d_002"
-    d "Partner, there are too many of them. Wouldn't it be better to pull back for now?"
+    d "Partner, there are too many of 'em. How about we fall back for now?"
     # JA[1304]: 相棒、相手が多すぎる。 / 一度引き上げたほうが良くねーか？
     voice "ch5_d_003"
-    d "And this is the city. We can't use flashy magic here."
+    d "And we're in the middle of town. We can't go letting loose with magic here."
     # JA[1305]: それに市街地だ。 / 派手に魔法は使えないぞ。
     voice "ch5_s_021"
-    s "Like we could? Haruna might be being attacked right now!"
+    s "How can we retreat when Haruna could be under attack?!"
     # JA[11605]: そんなことできるはずねーだろ？ / 春奈が襲われてるかもしれないのに。
     th "What do I do…{#ch5_th_010}"
     # JA: （どうする……）
@@ -583,7 +583,7 @@ label ch5:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
     play sound sfx_0067
     $ ps2_wait_se0()
-    th "The shadow just now…?{#ch5_th_011}"
+    th "W-what was that shadow just now?{#ch5_th_011}"
     # JA: （い、いまの影は？）
     # [lay5 hide]
     # [EVENT_CG hide]
@@ -595,19 +595,19 @@ label ch5:
     play sound sfx_0067
     $ ps2_wait_se0()
     voice "ch5_k_001"
-    unk_k "Oh-ho. It does look like something interesting is happening, doesn't it?"
+    unk_k "Well, well! I knew something exciting was going on!"
     # JA[3239]: あーら。 / やっぱり、面白そうなことになってるじゃない！
     voice "ch5_l_019"
     l "Kirche! Tabitha! Montmorency!"
     # JA[6182]: キュルケ！ / タバサ！ / モンモランシー！
     voice "ch5_g_001"
-    g "M-me too, I'm here!"
+    g "I-I'm here too, you know!"
     # JA[1506]: ぼ、ぼくもいるぞ！
     voice "ch5_l_020"
-    l "…Ah, Guiche is here too?"
+    l "…Oh, you're here too, Guiche?"
     # JA[6183]: ……ああ、ギーシュもいたの？
     voice "ch5_g_002"
-    g "Th-that treatment…"
+    g "I-is that all I get…?"
     # JA[1507]: そ、その扱いは……。
     # [lay4 hide]
     # [lay1 hide]
@@ -621,7 +621,7 @@ label ch5:
     # [lay6 +676 → k 1]
     $ show_sprites(("l 1 sad", "k 1"))
     voice "ch5_k_002"
-    k "Since you two weren't coming back to the academy, I figured you must have gotten involved in something interesting."
+    k "You two were taking so long to get back to the Academy, I was sure you'd gotten mixed up in something exciting."
     # JA[3240]: あなた達がなかなか学院に戻ってこないから、 / 何か面白そうなことに、巻き込まれてるのに / 違いないって思ったんだけど。
     voice "ch5_k_003"
     k "Seems I hit the mark, then."
@@ -631,19 +631,19 @@ label ch5:
     # [lay0 +588 → t 1]
     $ show_sprites(("l 1 sad", "t 1"))
     voice "ch5_t_001"
-    t "Jackpot."
+    t "Right on target."
     # JA[15573]: 大当たり。
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry", "t 1"))
     voice "ch5_l_021"
-    l "W-what do you mean, something interesting?! Don't act like it's none of your business!"
+    l "W-what's so exciting about it?! Easy for you to say when you're not the one in trouble!"
     # JA[6184]: お、面白そうなことってなによ！ / 他人事だと思って！
     # [lay0 hide]
     $ show_sprites(("l 1 angry"))
     # [lay6 +678 → k 1 happy]
     $ show_sprites(("l 1 angry", "k 1 happy"))
     voice "ch5_k_004"
-    k "Yes, yes, I won't nag, I won't nag. It's not that Kirche the Ardent is offering to help, you know."
+    k "Now, now, quit complaining. Kirche the Ardent is here to lend you a hand, isn't she?"
     # JA[3242]: はいはい、ぼやかないぼやかない。 / この微熱のキュルケがお手伝いして / あげようっていうんじゃない。
     # [lay6 +742 → k 7]
     $ show_sprites(("l 1 angry", "k 7"))
@@ -655,7 +655,7 @@ label ch5:
     # [lay0 +654 → t 7]
     $ show_sprites(("t 7", "k 7"))
     voice "ch5_t_002"
-    t "Watch this. Sylphid."
+    t "Let's go, Sylphid."
     # JA[15574]: いくよ。 / シルフィード。
     stop se1
     stop music fadeout 1.0
@@ -683,14 +683,14 @@ label ch5:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     voice "ch5_l_022"
-    l "Honestly, what is wrong with them! All of them!"
+    l "Just what is the matter with those people?!"
     # JA[6185]: まったく、なんだっていうのよ！ / 連中は！
     # [lay1 hide]
     $ show_sprites(None)
     # [lay6 +682 → k 1 sad]
     $ show_sprites(("k 1 sad"))
     voice "ch5_k_006"
-    k "What happened, Darling? You've made quite a fuss, haven't you?"
+    k "What happened, Darling? It looks like you're in quite a mess."
     # JA[3244]: どうしたの、ダーリン。 / ずいぶん大事になってるみたいじゃない？
     # [lay6 x=-96]
     # [lay5 +394 → s 1 angry]
@@ -699,7 +699,7 @@ label ch5:
     s "I'd love to explain it all, but… we don't have the time."
     # JA[11606]: 詳しく説明してあげたいのは山々なんだが……、 / 今は時間がないんだ。
     voice "ch5_s_023"
-    s "We need to hurry ahead."
+    s "We'd better hurry."
     # JA[11607]: 先を急ごう。
     # [lay6 +676 → k 1]
     $ show_sprites(("k 1", "s 1 angry"))
@@ -721,7 +721,7 @@ label ch5:
     # [lay3 +852 → m 1]
     $ show_sprites(("m 1"))
     voice "ch5_m_001"
-    m "Oh my, in front of the theater. This is the city opera house. Traveling troupes often perform here."
+    m "Oh, we're right outside the theater. This is the city opera house. Traveling troupes often put on plays here."
     # JA[4072]: あら、劇場の前ね。 / ここは市街歌劇場よ。 / よく旅回りの劇団が演劇をしてるわ。
     # [lay3 hide]
     $ show_sprites(None)
@@ -734,7 +734,7 @@ label ch5:
     # [lay5 +390 → s 1]
     $ show_sprites(("ha 2 sad", "s 1"))
     voice "ch5_s_024"
-    s "There you are. Haruna! You were safe."
+    s "There you are, Haruna! You're safe!"
     # JA[11608]: いた。 / 春奈！ / 無事だったんだな。
     # [lay7 +968 → ha 2 sad]
     voice "ch5_ha_019"
@@ -745,7 +745,7 @@ label ch5:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("ha 2 sad", "l 1 angry"))
     voice "ch5_l_023"
-    l "That was quite a scare, wasn't it. I know what matters now, so don't just run off without warning."
+    l "You gave us quite a scare! I know how much that bag means to you, but don't go running off like that!"
     # JA[6186]: もう、大変だったんだからね。 / 大切なのは分かったから、 / いきなり走り出さないでよ。
     voice "ch5_ha_020"
     ha "I-I'm sorry…"
@@ -755,10 +755,10 @@ label ch5:
     # [lay5 +394 → s 1 angry]
     $ show_sprites(("ha 2 sad", "s 1 angry"))
     voice "ch5_s_025"
-    s "So, where did they go? The one with your bag."
+    s "So where did the person with your bag go?"
     # JA[11609]: で、どこに行ったんだ？ / そのバッグを持った人。
     voice "ch5_ha_021"
-    ha "The person with my bag went inside here and won't come back out…"
+    ha "They went in there with my bag and still haven't come out…"
     # JA[2335]: 私のバッグをもった人はこの中に入って / いってしまって、出てこないの……。
     # [lay5 hide]
     $ show_sprites(("ha 2 sad"))
@@ -768,7 +768,7 @@ label ch5:
     l "…So they really did go inside?"
     # JA[6187]: ……確かにここに入っていったっていうのね？
     voice "ch5_ha_022"
-    ha "…gulp."
+    ha "*nods*"
     # JA[2336]: （……こくん）
     # [lay7 hide]
     $ show_sprites(("l 1"))
@@ -777,7 +777,7 @@ label ch5:
     # [lay20 +1061 → w 1]
     $ show_sprites(("w 1"))
     voice "ch5_w_001"
-    unk_w "…Oh my, is something the matter? The theater is closed for today, though…"
+    unk_w "…Oh, is something the matter? There's no performance today…"
     # JA[15887]: ……おや、どうかされましたか？ / 今日は劇場は休演なのですが……。
     # [lay20 x=224]
     # [lay1 +302 → l 1]
@@ -786,10 +786,10 @@ label ch5:
     l "Who are you?"
     # JA[6188]: あなたは？
     voice "ch5_w_002"
-    unk_w "Forgive the intrusion."
+    unk_w "Oh, forgive my manners."
     # JA[15888]: これは失礼しました。
     voice "ch5_w_003"
-    w "I am given leave to perform at this theater. I am the leader of a traveling troupe. My name is Weatherby."
+    w "My name is Weatherby. I lead a traveling troupe that's been given the pleasure of performing here."
     # JA[15889]: わたしはこの劇場で芝居をやらせて / もらっている、旅の一座の座長、 / ウェザリーと申します。
     # [lay1 hide]
     $ show_sprites(("w 1"))
@@ -798,12 +798,12 @@ label ch5:
     voice "ch5_ha_023"
     ha "That bag! That's my bag!"
     # JA[2337]: そのバッグ！ / 私のバッグです。
-    th "…No doubt about it. The design is utterly out of place in this world. It's Haruna's bag.{#ch5_th_013}"
+    th "…Th-that's definitely Haruna's bag. That design sticks out like a sore thumb in this world.{#ch5_th_013}"
     # JA: （……ま、間違いない。 / 　この世界では違和感ありまくりのデザイン。 / 　春奈のバックだ）
     # [lay20 +1067 → w 1 sad]
     $ show_sprites(("ha 2 angry", "w 1 sad"))
     voice "ch5_w_004"
-    w "Is this person unwell?"
+    w "Is something wrong with this young lady?"
     # JA[15890]: この方はどうかされたのですか？
     # [lay7 hide]
     $ show_sprites(("w 1 sad"))
@@ -820,12 +820,12 @@ label ch5:
     # [lay7 +966 → ha 2 angry]
     $ show_sprites(("ha 2 angry", "w 1 sad"))
     voice "ch5_ha_024"
-    ha "My precious bag! Please give it back to me!"
+    ha "Th-that bag means so much to me! Please give it back!"
     # JA[2338]: わ、私の大切なバッグなんです！ / 返してください！
     # [lay20 +1065 → w 1 angry]
     $ show_sprites(("ha 2 angry", "w 1 angry"))
     voice "ch5_w_005"
-    w "…What a remarkably ungentle way to speak. As if I were the one who took your bag."
+    w "…That's quite an accusation. You make it sound as if I stole it from you."
     # JA[15891]: ……なんだかおだやかじゃない物言いね。 / まるで、わたしがこのバッグを奪った / みたいじゃない？
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("ha 2 sad", "w 1 angry"))
@@ -833,15 +833,15 @@ label ch5:
     ha "W-well, that's not what I…"
     # JA[2339]: そ、そうじゃないけど……。
     voice "ch5_w_006"
-    w "This is something I picked up on the road. You say it belongs to you — but what proof do you have?"
+    w "I found it on my travels. You say it's yours, but can you prove it?"
     # JA[15892]: これは、旅の途中で拾ったものなの。 / きみはこれが自分のものだというけど、 / その証拠は？
     voice "ch5_ha_026"
-    ha "S-such a thing…"
+    ha "B-but how…?"
     # JA[2340]: そ、そんな……。
 
     # ---- 【選択肢】 ----
     menu:
-        "Watch over her.":
+        "Wait and see.":
             # JA: 見守る
             # ==== SCENE 281 ====
             # [if         if(isJump())] — не портируется
@@ -863,7 +863,7 @@ label ch5:
             # [lay1 +307 → l 1 angry]
             $ show_sprites(("l 1 angry"))
             voice "ch5_l_028"
-            l "…Hey, Saito. What are you staring into space for? Why don't you go and help her?"
+            l "…Saito, don't just stand there watching! Why don't you help her?"
             $ tndl(-30)
             # JA[6191]: ……ちょっと、サイト。 / なにボーっと見てるのよ！ / 助けてあげたらどうなの？
             # [lay1 hide]
@@ -879,7 +879,7 @@ label ch5:
             $ show_sprites(("s 3 sad"))
             # [lay20 +1061 → w 1]
             $ show_sprites(("w 1", "s 3 sad"))
-        "Offer to help.":
+        "Give her a hand.":
             # JA: 助け舟をだす
             # ==== SCENE 282 ====
             # [if         if(isJump())] — не портируется
@@ -892,7 +892,7 @@ label ch5:
 
             # [BG +50 → theatre_entrance]
             $ fade_fx("theatre_entrance", new_music="t18")
-            th "I-I have to offer to help…{#ch5_th_015}"
+            th "I-I'd better bail her out…{#ch5_th_015}"
             # JA: （た、助け舟をださないと……）
             # [lay7 hide]
             $ show_sprites(("w 1 angry"))
@@ -932,7 +932,7 @@ label ch5:
             # [lay5 +429 → s 3 sad]
             $ show_sprites(("ha 2 sad", "s 3 sad"))
             voice "ch5_s_029"
-            s "…Haruna… let's give up."
+            s "…Haruna… I think we should let it go."
             # JA[11613]: ……春奈……あきらめよう。
             # [lay7 +966 → ha 2 angry]
             $ show_sprites(("ha 2 angry", "s 3 sad"))
@@ -960,18 +960,18 @@ label ch5:
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("w 1", "s 3 sad"))
     voice "ch5_s_030"
-    s "U-um… excuse me, troupe leader… That bag is very precious to her. Could you somehow return it to her?"
+    s "U-um, ma'am… That bag means a lot to her. Couldn't you please give it back?"
     # JA[11614]: あ、あの……座長さん……。 / そのバッグはとても大切なものなんです。 / なんとか返してもらえませんか？
     voice "ch5_w_008"
     w "I've taken a liking to it myself. Even if it really is yours, I can't hand it back so easily."
     # JA[15894]: こちらも気に入ってるんだ。 / 仮にあなた達のものであっても、 / 簡単には返せないな。
     voice "ch5_s_031"
-    s "B-but that's!"
+    s "B-but you can't…!"
     # JA[11615]: そ、そんな！
     # [lay20 +1065 → w 1 angry]
     $ show_sprites(("w 1 angry", "s 3 sad"))
     voice "ch5_w_009"
-    w "For now, what's not to be shall not be!"
+    w "I said no, and I mean it!"
     # JA[15895]: とりあえず、駄目なものは駄目だ！
     th "…This is hopeless. Let's come back later.{#ch5_th_016}"
     # JA: （……ダメだこりゃ。 / 　一度出直そう）
@@ -980,7 +980,7 @@ label ch5:
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("ha 2 sad", "s 3 sad"))
     voice "ch5_s_032"
-    s "Let's pull back for now."
+    s "Let's head back for now."
     # JA[11616]: とりあえずいったん引き上げよう。
     voice "ch5_ha_028"
     ha "Y-yeah…"

@@ -376,7 +376,7 @@ label date_haruna_ch4_4:
     # [BG +38 (town)][TRANS 1000][BGM +11 → t10][lay7 +962 (ha 2) 1B]
     $ fade_fx("town", new_music="t10", sprites=("ha 2",))
 
-    th "Whoops, there's Haruna. She's staring at the shop's goods, completely engrossed."
+    th "There's Haruna! She's so absorbed in looking at everything on sale."
 
     voice "ch4.4_ha_013"
     ha "There's so much of everything…"
@@ -391,25 +391,25 @@ label date_haruna_ch4_4:
     $ show_sprites(("ha 2 sad",))
 
     voice "ch4.4_ha_014"
-    ha "Ah, u-um… Well… I was wondering what that red fruit there might be."
+    ha "Oh, um… I was just wondering what that red fruit is."
 
     voice "ch4.4_mer_002"
-    merchant "Missie, that there is no fruit. It's a spice!"
+    merchant "Why, that's no fruit, young lady! That's a spice!"
 
     # [lay7 +966 (ha 2 angry) 1B]
     $ show_sprites(("ha 2 angry",))
 
     voice "ch4.4_ha_015"
-    ha "Wha—this isn't a fruit?"
+    ha "Wait, it's not a fruit?"
 
     voice "ch4.4_mer_003"
-    merchant "Don't be saying foolish things now. Eat even a bite of it, and you'll be blowing smoke from both ears so hot it is!"
+    merchant "Of course not! That spice is so hot, one bite and you'll have smoke coming out of your ears!"
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("ha 2",))
 
     voice "ch4.4_ha_016"
-    ha "Oh… so it's not, then…"
+    ha "O-oh, so that's what it is…"
 
     # [lay7 x=-96][lay5 +401 (s 2) 1B] — Харуна слева, Сайто справа
     $ show_sprites(("ha 2", "s 2"))
@@ -427,7 +427,7 @@ label date_haruna_ch4_4:
     s "Hm."
 
     voice "ch4.4_mer_004"
-    merchant "Not knowing this spice, eh—then maybe the two of you have come from somewhere far off?"
+    merchant "Never seen this spice before? You two must be from a long way off, eh?"
 
     # [lay7 +968 (ha 2 sad) 1B]
     $ show_sprites(("ha 2 sad", "s 2"))
@@ -442,19 +442,19 @@ label date_haruna_ch4_4:
     s "Well, we're from a little way east, that's all."
 
     voice "ch4.4_mer_005"
-    merchant "Oh, is that so. Quite a long road you've come, then. Here, ask me anything you like."
+    merchant "Is that so? You've come quite a way, then. Go on, ask me anything you like!"
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("ha 2", "s 4"))
 
     voice "ch4.4_ha_019"
-    ha "Hiraga-kun, there's all sorts of interesting things here."
+    ha "There are so many interesting things here, Hiraga-kun!"
 
     # [lay5 +401 (s 2) 1B]
     $ show_sprites(("ha 2", "s 2"))
 
     voice "ch4.4_s_014"
-    s "You mean the vegetables?"
+    s "You mean looking at vegetables?"
 
     voice "ch4.4_ha_020"
     ha "Yes. Just imagining what all of these foods could taste like is fun enough."
@@ -463,27 +463,27 @@ label date_haruna_ch4_4:
     $ show_sprites(("ha 2", "s 4 happy"))
 
     voice "ch4.4_s_015"
-    s "Well then—want to try eating something?"
+    s "Want to try something, then?"
 
     # [lay7 +968 (ha 2 sad) 1B]
     $ show_sprites(("ha 2 sad", "s 4 happy"))
 
     voice "ch4.4_ha_021"
-    ha "Eh, we can? But… I don't have any money."
+    ha "Really? But I don't have any money."
 
     # [lay5 +401 (s 2) 1B]
     $ show_sprites(("ha 2 sad", "s 2"))
 
     voice "ch4.4_s_016"
-    s "I actually have a little on me. Sir, which of these would you recommend as a fruit?"
+    s "I've got a little money on me, actually. Which fruit would you recommend, sir?"
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("ha 2", "s 2"))
 
     voice "ch4.4_mer_006"
-    merchant "Well now… among these three, is it…"
+    merchant "Let's see… I'd say these three."
 
-    th "With that, the old man pulled out three of the fruits. Which one to pick?"
+    th "The shopkeeper holds out three fruits. Which one should I pick?"
 
     menu ch4_4_1367_choice:
         # 【選択肢】×3 (сцена 1367)
@@ -513,7 +513,7 @@ label ch4_4_haruna_1368:
     voice "ch4.4_ha_022"
     ha "Thank you, Hiraga-kun. Well then, let's try it."
 
-    th "What would it taste like, I wonder…"
+    th "I wonder what it tastes like…"
 
     # [lay7 +964 (ha 2 happy) 1B]
     $ show_sprites(("ha 2 happy", "s 2"))
@@ -551,7 +551,7 @@ label ch4_4_haruna_1369:
     voice "ch4.4_ha_025"
     ha "Thank you, Hiraga-kun. Well then, let's try it."
 
-    th "What would it taste like, I wonder…"
+    th "I wonder what it tastes like…"
 
     # [lay7 +964 (ha 2 happy) 1B]
     $ show_sprites(("ha 2 happy", "s 2"))
@@ -589,13 +589,13 @@ label ch4_4_haruna_1370:
     voice "ch4.4_ha_028"
     ha "Thank you, Hiraga-kun. Well then, let's try it."
 
-    th "What would it taste like, I wonder…"
+    th "I wonder what it tastes like…"
 
     # [lay7 +964 (ha 2 happy) 1B]
     $ show_sprites(("ha 2 happy", "s 2"))
 
     voice "ch4.4_ha_029"
-    ha "Huh, the inside is all jelly-like."
+    ha "Oh, it's like jelly inside!"
 
     # [lay5 +434 (s 4) 2B]
     $ show_sprites(("ha 2 happy", "s 4"))
@@ -618,7 +618,7 @@ label ch4_4_haruna_1371:
     $ show_sprites(("ha 2 happy", "s 4"))
 
     voice "ch4.4_ha_031"
-    ha "But, but all the same, this may be tasty in its own way."
+    ha "Still, I think it's pretty good in its own way."
 
     # [lay5 +401 (s 2) 1B]
     $ show_sprites(("ha 2 happy", "s 2"))
@@ -651,16 +651,16 @@ label ch4_4_haruna_1371:
     $ show_sprites(("ha 2 happy", "s 4 shy"))
 
     voice "ch4.4_s_025"
-    s "Wh-what!? N-no, nothing of the sort, not at all!"
+    s "What?! N-no, it's nothing like that!"
 
     # [lay7 +970 (ha 2 shy) 1B]
     $ show_sprites(("ha 2 shy", "s 4 shy"))
 
     voice "ch4.4_ha_034"
-    ha "Honestly, you old man, seriously!"
+    ha "Oh, really, sir!"
 
     voice "ch4.4_mer_011"
-    merchant "Hah hah hah… the young ones have it good, truly they do!"
+    merchant "Ha ha ha… Ah, to be young again!"
 
     # [lay5 +436 (s 4 happy) 2B]
     $ show_sprites(("ha 2 shy", "s 4 happy"))
@@ -681,55 +681,55 @@ label date_louise_ch4_4:
     # [BG +38 (town)][TRANS 1000][BGM +6 → t5] — спрайтов при входе нет
     $ fade_fx("town", new_music="t5")
 
-    th "Louise was there—no wait, it looked like she was seriously peering into some shop's window."
+    th "There's Louise… What's caught her eye in that shop window?"
 
     # [lay1 +302 (l 1) 1A]
     $ show_sprites(("l 1",))
 
     voice "ch4.4_l_010"
-    l "Staaare."
+    l "*stares*"
 
     # 【好感度】ルイズ 20
     $ update_sympathy(20, char_key="louise")
 
-    th "What was she so seriously looking at? I'd sneak a peek and find out, that's what."
+    th "What's she staring at? I'll sneak a look…"
 
     voice "ch4.4_l_011"
-    l "Staaare.{#ch4.4_l4972}"
+    l "*stares*{#ch4.4_l4972}"
 
-    th "The shop itself… was an ordinary one. In the window, bottles filled with liquid were on display."
+    th "The shop looks ordinary enough… There are bottles of some kind of liquid in the window."
 
-    th "Hm. What would that liquid be, I wonder…"
+    th "Hmm… I wonder what's in them…"
 
-    th "Judging from the size of those bottles, it wasn't a spice or a seasoning, but without a doubt… a medicine. It had to be."
+    th "Judging by the size of those bottles, it's definitely medicine, not spices or seasoning… right?"
 
     menu ch4_4_1372_choice:
         # 【選択肢】×3 (сцена 1372)
         "A love potion?{#ch4.4_c1372a}":
             # → scene 1373
             jump ch4_4_louise_1373
-        "A cold medicine?{#ch4.4_c1372b}":
+        "Cold medicine?{#ch4.4_c1372b}":
             # → scene 1374
             jump ch4_4_louise_1374
-        "A cough medicine?{#ch4.4_c1372c}":
+        "Something for a sore throat?{#ch4.4_c1372c}":
             # → scene 1375
             jump ch4_4_louise_1375
 
 label ch4_4_louise_1373:
     # ==== SCENE 1373 ==== (ветка «любовное зелье»; [lay1 +302][BGM +6
     # re-assert][BG +38]) — мысли, без спрайт-событий
-    th "A love potion? No, no—hold on. Who on earth would I even use it on?"
+    th "A love potion? No, wait. Who would she use it on?"
 
-    th "Eh—could it be, me? That couldn't possibly be. Get a grip of yourself, me."
+    th "Wait, me?! No way. Get a grip, Saito."
 
     # → next scene 1376
     jump ch4_4_louise_1376
 
 label ch4_4_louise_1374:
     # ==== SCENE 1374 ==== (ветка «лекарство от простуды»)
-    th "A cold medicine? Had Louise been ill right now?"
+    th "Cold medicine? Is Louise sick?"
 
-    th "Could it be she's sick, but with an important duty weighing on her, she's been keeping silent?"
+    th "Could she be keeping quiet about being sick because she's got an important mission to carry out?"
 
     th "Whoa, that's bad news. Hang in there, Louise!"
 
@@ -738,11 +738,11 @@ label ch4_4_louise_1374:
 
 label ch4_4_louise_1375:
     # ==== SCENE 1375 ==== (ветка «лекарство для горла»)
-    th "A cough medicine? Had her throat been hurting that badly?"
+    th "Something for a sore throat? Has her throat been bothering her that much?"
 
-    th "Every day she does nothing but scold me, after all. Maybe her throat does hurt, then."
+    th "She does yell at me every day. Maybe she really does have a sore throat."
 
-    th "When I think of it like that, some guilt starts gnawing at me…"
+    th "Now that I think about it, I'm starting to feel guilty…"
 
     # → next scene 1376
     jump ch4_4_louise_1376
@@ -767,49 +767,49 @@ label ch4_4_louise_1376:
     $ show_sprites(("l 1 angry", "s 1 angry"))
 
     voice "ch4.4_s_027"
-    s "Y-yeeesss!! Wh-what is it, yelling out of nowhere. You startled me, you know!"
+    s "Y-yes?! Wh-why are you yelling all of a sudden? You scared me!"
 
     # [lay1 +302 (l 1) 1A]
     $ show_sprites(("l 1", "s 1 angry"))
 
     voice "ch4.4_l_014"
-    l "The one surprised here is me. Why were you muttering to yourself behind my back?"
+    l "You scared me! Why were you standing right behind me muttering to yourself?"
 
     # [lay1 +335 (l 3) 2A]
     $ show_sprites(("l 3", "s 1 angry"))
 
     voice "ch4.4_l_015"
-    l "Saito, do you have some kind of habit like that, too?"
+    l "Saito, is that your idea of fun?"
 
     # [lay5 +390 (s 1) 1A]
     $ show_sprites(("l 3", "s 1"))
 
     voice "ch4.4_s_028"
-    s "N-no, it's just… you were staring so intently at that medicine there, so I was wondering what kind of medicine it was."
+    s "N-no, it's just… You were staring at that medicine, so I was wondering what it was."
 
     # [lay1 +310 (l 1 shy) 1A]
     $ show_sprites(("l 1 shy", "s 1"))
 
     voice "ch4.4_l_016"
-    l "A-a medicine? Wh-what does it matter what it is!"
+    l "M-medicine? Wh-what does it matter?!"
 
     # [lay5 +423 (s 3) 2A]
     $ show_sprites(("l 1 shy", "s 3"))
 
     voice "ch4.4_s_029"
-    s "Oh, but I can't help being curious about what you might be wanting."
+    s "Well, I'm curious! I want to know what you've got your eye on."
 
     # [lay1 +302 (l 1) 1A]
     $ show_sprites(("l 1", "s 3"))
 
     voice "ch4.4_l_017"
-    l "I'm not wanting. Not in the least, I don't need it."
+    l "I don't want it! I don't need it at all!"
 
     # [lay5 level=156][lay19 +946 (d 1 sad) level154 1A][lay1 level=155]
     $ show_sprites(("l 1", "d 1 sad", "s 3"))
 
     voice "ch4.4_d_001"
-    d "…Somehow, that just feels like the end of the world, doesn't it."
+    d "…The world must be coming to an end."
 
     # [lay5 level=156][lay19 level=155][lay1 +308 (l 1 sad) level154 1A]
     $ show_sprites(("l 1 sad", "d 1 sad", "s 3"))
@@ -821,7 +821,7 @@ label ch4_4_louise_1376:
     $ show_sprites(("l 1 sad", "d 1 sad", "s 3"))
 
     voice "ch4.4_d_002"
-    d "Well, I could just read the writing on that bottle… Hah… Doing all that would be a complete waste."
+    d "Well, I just saw what it says on that bottle… Hah… Not like that'll do you any good."
 
     # [lay19 hide][lay1 +310 (l 1 shy) level155 1A]
     $ show_sprites(("l 1 shy", "s 3"))
@@ -833,7 +833,7 @@ label ch4_4_louise_1376:
     $ show_sprites(("l 1 shy", "s 1"))
 
     voice "ch4.4_s_030"
-    s "Hey, Derflinger. Do you know what kind of medicine it is?"
+    s "Hey, Derf, do you know what that stuff is?"
 
     # [lay1 +302 (l 1) level155 1A]
     $ show_sprites(("l 1", "s 1"))
@@ -852,37 +852,37 @@ label ch4_4_louise_1376:
     $ show_sprites(("l 3 angry", "d 1", "s 1"))
 
     voice "ch4.4_l_021"
-    l "What sort of punishment would you prefer? To rust into a lump of iron? Or perhaps the bottom of the sea would suit you?"
+    l "How would you like to be punished? Shall I turn you into a lump of iron? Or would you prefer the bottom of the sea?"
 
     # [lay5 level=156][lay19 +946 (d 1 sad) level154 1A][lay1 level=155]
     $ show_sprites(("l 3 angry", "d 1 sad", "s 1"))
 
     voice "ch4.4_d_004"
-    d "A-ah, me, I didn't see anything at all, and I don't know a thing, I swear. My mistake there, partner."
+    d "I-I didn't see a thing! I don't know anything! Sorry, partner."
 
     # [lay19 hide][lay1 +302 (l 1) level155 1A]
     $ show_sprites(("l 1", "s 1"))
 
     voice "ch4.4_l_022"
-    l "Yes—now that's right."
+    l "Good. That's more like it."
 
     # [lay5 +429 (s 3 sad) level156 2A]
     $ show_sprites(("l 1", "s 3 sad"))
 
     voice "ch4.4_s_031"
-    s "Truly, what a strange lot you all are. Knowing about it, not knowing about it… In the end, what medicine is it even?"
+    s "You two are weird. First you know, then you don't… So what is that stuff, anyway?"
 
     # [lay1 +310 (l 1 shy) level155 1A]
     $ show_sprites(("l 1 shy", "s 3 sad"))
 
     voice "ch4.4_l_023"
-    l "It's fine for you not to know, Saito!"
+    l "You don't need to know, Saito!"
 
     # [lay5 level=156][lay19 +940 (d 1) level154 1A][lay1 level=155]
     $ show_sprites(("l 1 shy", "d 1", "s 3 sad"))
 
     voice "ch4.4_d_005"
-    d "No chance I could tell my partner it's a potion for making your chest bigger, you see."
+    d "I can't very well tell my partner it's a potion to make her breasts bigger…"
 
     # [lay5 level=156][lay19 level=155][lay1 +306 (l 1 angry) level154 1A]
     $ show_sprites(("l 1 angry", "d 1", "s 3 sad"))
@@ -920,25 +920,25 @@ label date_siesta_ch4_4:
     $ show_sprites(("si 1 happy", "s 2"))
 
     voice "ch4.4_s_032"
-    s "Oh—Siesta. You found me that easily, huh."
+    s "Oh, Siesta! How'd you spot me so easily?"
 
     # [lay2 +489 (si 1) 1A]
     $ show_sprites(("si 1", "s 2"))
 
     voice "ch4.4_si_008"
-    si "It's simple, really. Your clothes, Saito-san, stand out terribly."
+    si "Easy! Your clothes really stand out, Saito-san."
 
     # [lay5 +434 (s 4) 2B]
     $ show_sprites(("si 1", "s 4"))
 
     voice "ch4.4_s_033"
-    s "Ah… true enough. There really isn't anyone else who would dress quite like this."
+    s "Oh… Right. I guess I'm the only one dressed like this."
 
     # [lay2 +497 (si 1 shy) 1A]
     $ show_sprites(("si 1 shy", "s 4"))
 
     voice "ch4.4_si_009"
-    si "That's right! No matter where I am, I'm confident I could find you straight away."
+    si "Exactly! I'm sure I could pick you out anywhere, Saito-san."
 
     # [lay5 +409 (s 2 shy) 1B]
     $ show_sprites(("si 1 shy", "s 2 shy"))
@@ -950,7 +950,7 @@ label date_siesta_ch4_4:
     $ show_sprites(("si 1", "s 2 shy"))
 
     voice "ch4.4_si_010"
-    si "Saito-san. Actually, this isn't my first time in Tristania, you know."
+    si "You know, Saito-san, I've been to Tristania before."
 
     # [lay5 +401 (s 2) 1B]
     $ show_sprites(("si 1", "s 2"))
@@ -960,7 +960,7 @@ label date_siesta_ch4_4:
 
     # (lay9491 — re-assert)
     voice "ch4.4_si_011"
-    si "Yes—my uncle actually runs a tavern here in Tristania, so I've visited here several times before."
+    si "Yes, my uncle runs a tavern here in Tristania. I've been to see him a few times."
 
     voice "ch4.4_s_036"
     s "Hm.{#ch4.4_s9862}"
@@ -969,25 +969,25 @@ label date_siesta_ch4_4:
     $ show_sprites(("si 1 sad", "s 2"))
 
     voice "ch4.4_si_012"
-    si "If the chance had come, I would have liked to go there, but it seems we won't have the time this visit."
+    si "I'd love to visit him if I get the chance, but I doubt we'll have time on this trip."
 
     # [lay5 +440 (s 4 sad) 2B]
     $ show_sprites(("si 1 sad", "s 4 sad"))
 
     voice "ch4.4_s_037"
-    s "Sorry about that. Dragging you here while things are quite hectic."
+    s "Sorry I had you come along with everything that's going on."
 
     # [lay2 +489 (si 1) 1A]
     $ show_sprites(("si 1", "s 4 sad"))
 
     voice "ch4.4_si_013"
-    si "Not at all. I tagged along of my own accord, after all. That doesn't trouble me one bit."
+    si "Oh, no! I chose to come along. I don't mind at all."
 
     # [lay2 +491 (si 1 happy) 1A]
     $ show_sprites(("si 1 happy", "s 4 sad"))
 
     voice "ch4.4_si_014"
-    si "More to the point, Saito-san—what do you make of this city, Tristania?"
+    si "Anyway, Saito-san, how do you like Tristania?"
 
     menu ch4_4_1377_choice:
         # 【選択肢】×3 (сцена 1377)
@@ -1007,7 +1007,7 @@ label ch4_4_siesta_1378:
     $ show_sprites(("si 1 happy", "s 2"))
 
     voice "ch4.4_s_038"
-    s "Honestly, I just think: what a big city."
+    s "Honestly, I can't get over how big it is."
 
     # [lay2 +489 (si 1) 1A]
     $ show_sprites(("si 1", "s 2"))
@@ -1016,19 +1016,19 @@ label ch4_4_siesta_1378:
     si "Isn't it just? The first time I came to Tristania, I got completely lost."
 
     voice "ch4.4_si_016"
-    si "These days I can walk around without losing my way to some extent, but until then it was quite an ordeal."
+    si "I know my way around reasonably well now, but it was hard at first."
 
     # [lay5 +440 (s 4 sad) 2B]
     $ show_sprites(("si 1", "s 4 sad"))
 
     voice "ch4.4_s_039"
-    s "Whoa—if even you could get lost in it, Siesta, I'd better not stray too far, huh."
+    s "Whoa, if even you got lost, Siesta, I'd better not wander too far."
 
     # [lay2 +524 (si 4 happy) 2A]
     $ show_sprites(("si 4 happy", "s 4 sad"))
 
     voice "ch4.4_si_017"
-    si "No need to worry. If it's you, Saito-san, I will find you at any time."
+    si "Don't worry, Saito-san. I'll always be able to find you."
 
     # 【好感度】シエスタ 10
     $ update_sympathy(10, char_key="siesta")
@@ -1053,7 +1053,7 @@ label ch4_4_siesta_1379:
     $ show_sprites(("si 1 sad", "s 4 sad"))
 
     voice "ch4.4_s_041"
-    s "Ah, no—I meant that in my world's cities, the scale is far more overwhelming."
+    s "Oh, I just meant that we have much bigger cities in my world."
 
     # [lay2 +489 (si 1) 1A]
     $ show_sprites(("si 1", "s 4 sad"))
@@ -1072,19 +1072,19 @@ label ch4_4_siesta_1380:
     $ show_sprites(("si 1 happy", "s 2"))
 
     voice "ch4.4_s_042"
-    s "Rather—what do you think of it, Siesta?"
+    s "What about you, Siesta? How do you like it?"
 
     # [lay2 +489 (si 1) 1A]
     $ show_sprites(("si 1", "s 2"))
 
     voice "ch4.4_si_020"
-    si "Me… you mean? Well, let me see…"
+    si "Me? Well…"
 
     # [lay2 +524 (si 4 happy) 2A]
     $ show_sprites(("si 4 happy", "s 2"))
 
     voice "ch4.4_si_021"
-    si "It's lively, it's bustling, and—I love it. Somehow it makes me feel like having fun myself, in a way."
+    si "I like it. It's so lively and bustling here, it puts me in a good mood just being here."
 
     # [lay5 +403 (s 2 happy) 2B]
     $ show_sprites(("si 4 happy", "s 2 happy"))
@@ -1144,9 +1144,9 @@ label date_street_ch4_4:
     th "Looks like there's no one around here."
 
     voice "ch4.4_s_046"
-    s "……"
+    s "…{#dots}"
 
-    th "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
+    th "Well, there's nothing to do here. Might as well move on."
 
     stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay5 hide][BG hide]

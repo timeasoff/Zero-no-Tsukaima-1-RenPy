@@ -6,7 +6,7 @@ label ch5_11_date_tabitha:
     $ fade_fx("room_bed_night", new_music="t21")
     $ show_sprites(("s 1",))
     voice "ch5.11_s_001"
-    s "Oh, there you are.{#ch5_11_v8667}"
+    s "Ah, I thought I'd find you here.{#ch5_11_v8667}"
     $ show_sprites(("t 1", "s 1"))
     voice "ch5.11_t_001"
     t "Would you like some tea?{#ch5_11_v15306}"
@@ -21,33 +21,33 @@ label ch5_11_date_tabitha:
     voice "ch5.11_s_004"
     s "How so?{#ch5_11_v8670}"
     voice "ch5.11_t_003"
-    t "Using my body and raising my voice so much… It was my first time.{#ch5_11_v15308}"
+    t "I've never had to move so much or speak so loudly before.{#ch5_11_v15308}"
     $ show_sprites(("t 1", "s 3 sad"))
     voice "ch5.11_s_005"
     s "…That does sound hard.{#ch5_11_v8671}"
     voice "ch5.11_t_004"
-    t "But it was not bad.{#ch5_11_v15309}"
+    t "But it wasn't bad.{#ch5_11_v15309}"
     voice "ch5.11_t_005"
     t "A good experience.{#ch5_11_v15310}"
     $ show_sprites(("t 1", "s 3 happy"))
     voice "ch5.11_s_006"
-    s "I see. I am glad you say that, Tabitha.{#ch5_11_v8672}"
+    s "I see. I'm glad to hear that, Tabitha.{#ch5_11_v8672}"
     $ show_sprites(("t 1", "s 1"))
     voice "ch5.11_s_007"
-    s "But now it is finally… really over, huh.{#ch5_11_v8673}"
+    s "And now it's all… really over, huh?{#ch5_11_v8673}"
     voice "ch5.11_t_006"
-    t "Everything passes, no matter when.{#ch5_11_v15311}"
+    t "Everything passes.{#ch5_11_v15311}"
     voice "ch5.11_s_008"
     s "Passes, huh…{#ch5_11_v8674}"
     voice "ch5.11_t_007"
-    t "In happy times and painful times, what matters is knowing that moment.{#ch5_11_v15312}"
+    t "Good times and bad. What matters is recognizing them while they're here.{#ch5_11_v15312}"
     $ show_sprites(("t 1", "s 3 sad"))
     voice "ch5.11_s_009"
-    s "Yeah. So today is the end of our special days.{#ch5_11_v8675}"
+    s "Yeah. So today's the last of those special days we had together.{#ch5_11_v8675}"
     voice "ch5.11_t_008"
     t "Yes.{#ch5_11_v15313}"
     voice "ch5.11_t_009"
-    t "But, looking at it the other way, up to today we were in a special time.{#ch5_11_v15314}"
+    t "But that also means today is still one of those special days.{#ch5_11_v15314}"
     $ show_sprites(("t 4", "s 3 sad"))
     voice "ch5.11_t_010"
     t "…Can I ask you something?{#ch5_11_v15315}"
@@ -58,25 +58,25 @@ label ch5_11_date_tabitha:
     t "About your confession in the play.{#ch5_11_v15316}"
     $ show_sprites(("t 4", "s 3 sad"))
     voice "ch5.11_s_011"
-    s "Well, that is…{#ch5_11_v8677}"
+    s "Well, that's…{#ch5_11_v8677}"
     voice "ch5.11_t_012"
     t "You dodged the question earlier.{#ch5_11_v15317}"
     $ show_sprites(("t 4", "s 1 sad"))
     voice "ch5.11_s_012"
     s "Sorry.{#ch5_11_v8678}"
     voice "ch5.11_t_013"
-    t "Everyone lives wearing some kind of mask.{#ch5_11_v15318}"
+    t "Everyone wears a mask of some kind.{#ch5_11_v15318}"
     voice "ch5.11_t_014"
-    t "I thought that in a play, you put on a visible mask and create a fictional world onstage.{#ch5_11_v15319}"
+    t "Onstage, we wear masks people can see and create a world of make-believe.{#ch5_11_v15319}"
     voice "ch5.11_t_015"
-    t "That is what I thought.{#ch5_11_v15320}"
+    t "At least, that's what I thought.{#ch5_11_v15320}"
     $ show_sprites(("t 4", "s 3 sad"))
     voice "ch5.11_s_013"
     s "Um… Tabitha?{#ch5_11_v8679}"
     voice "ch5.11_t_016"
-    t "But I felt something during this play.{#ch5_11_v15321}"
+    t "But this play made me wonder…{#ch5_11_v15321}"
     voice "ch5.11_t_017"
-    t "Maybe something can flow back from those masks and that fiction.{#ch5_11_v15322}"
+    t "Maybe some of what we invent behind those masks finds its way back into our real lives.{#ch5_11_v15322}"
     voice "ch5.11_s_014"
     s "Hmm… Is that so?{#ch5_11_v8680}"
     voice "ch5.11_t_018"
@@ -441,7 +441,7 @@ label ch5_11_date_louise_1105:
 label ch5_11_date_louise_1106:
     $ fade_fx("l_dress_sit", type="cg", new_music="t21")
     voice "ch5.11_s_031"
-    s "You look the same as always.{#ch5_11_v8640}"
+    s "Y-you look the same as always.{#ch5_11_v8640}"
     voice "ch5.11_l_002"
     l "Really?{#ch5_11_v4741}"
     voice "ch5.11_s_032"
@@ -457,7 +457,7 @@ label ch5_11_date_louise_1107:
     voice "ch5.11_s_034"
     s "N-no, I was just wondering about the dress.{#ch5_11_v8643}"
     voice "ch5.11_l_004"
-    l "Only the dress?{#ch5_11_v4743}"
+    l "Just the dress? Really?{#ch5_11_v4743}"
     voice "ch5.11_s_035"
     s "Only the dress.{#ch5_11_v8644}"
     jump ch5_11_date_louise_1108
@@ -465,13 +465,13 @@ label ch5_11_date_louise_1107:
 label ch5_11_date_louise_1108:
     $ dissolve_fx("l_dress_sit", type="cg")
     voice "ch5.11_l_005"
-    l "Hmm. Then why will you not look at me?{#ch5_11_v4744}"
+    l "Hmm. Then why won't you look at me?{#ch5_11_v4744}"
     voice "ch5.11_s_036"
-    s "Because I am embarrassed, obviously.{#ch5_11_v8645}"
+    s "Because I'm embarrassed, obviously!{#ch5_11_v8645}"
     voice "ch5.11_l_006"
-    l "Oh, you are embarrassed? How strange… The great Saito, embarrassed.{#ch5_11_v4745}"
+    l "Oh, you're embarrassed? How strange… Imagine that, Saito getting embarrassed!{#ch5_11_v4745}"
     voice "ch5.11_s_037"
-    s "I-idiot. Let us eat before the food gets cold.{#ch5_11_v8646}"
+    s "Y-you idiot. Come on, let's eat before it gets cold.{#ch5_11_v8646}"
     voice "ch5.11_l_007"
     l "Hehe. All right.{#ch5_11_v4746}"
     jump ch5_11_scene_343
@@ -483,41 +483,41 @@ label ch5_11_date_siesta_1110:
     voice "ch5.11_si_006"
     si "Home?{#ch5_11_v14275}"
     voice "ch5.11_s_040"
-    s "Yeah. Eating this food made me think of it.{#ch5_11_v8659}"
+    s "Yeah. This meal brought back memories of home.{#ch5_11_v8659}"
     voice "ch5.11_si_007"
-    si "I am sorry.{#ch5_11_v14276}"
+    si "I'm sorry.{#ch5_11_v14276}"
     voice "ch5.11_s_041"
-    s "You do not have to apologize, Siesta.{#ch5_11_v8660}"
+    s "You've got nothing to apologize for, Siesta.{#ch5_11_v8660}"
     jump ch5_11_date_siesta_1113
 
 label ch5_11_date_siesta_1111:
     $ dissolve_fx("si_watch", type="cg")
     voice "ch5.11_s_042"
-    s "I could really go for a hamburger.{#ch5_11_v8661}"
+    s "I could really go for a Hamburg steak.{#ch5_11_v8661}"
     voice "ch5.11_si_008"
-    si "A hamburger…?{#ch5_11_v14277}"
+    si "A Hamburg steak…?{#ch5_11_v14277}"
     voice "ch5.11_s_043"
-    s "Yeah. Breadcrumbs, salt, ground meat, onions… You knead it all together and grill it.{#ch5_11_v8662}"
+    s "Yeah. Breadcrumbs, salt, ground meat, onions… You mix it all together, shape it into a patty and fry it.{#ch5_11_v8662}"
     voice "ch5.11_si_009"
     si "That sounds doable. Shall I make one next time?{#ch5_11_v14278}"
     voice "ch5.11_s_044"
     s "Really?{#ch5_11_v8663}"
     voice "ch5.11_si_010"
-    si "Yes. Look forward to it.{#ch5_11_v14279}"
+    si "Of course. You can count on it!{#ch5_11_v14279}"
     jump ch5_11_date_siesta_1113
 
 label ch5_11_date_siesta_1112:
     $ dissolve_fx("si_watch", type="cg")
     voice "ch5.11_s_045"
-    s "Anything else about food?{#ch5_11_v8664}"
+    s "Got any more stories about our food?{#ch5_11_v8664}"
     voice "ch5.11_si_011"
-    si "Let me see… I have heard that you eat black paper and raw fish.{#ch5_11_v14280}"
+    si "Well… I heard you eat black paper and raw fish.{#ch5_11_v14280}"
     voice "ch5.11_si_012"
-    si "I was told your eating habits are strange, in any case.{#ch5_11_v14281}"
+    si "Anyway, I've heard you eat some very unusual things.{#ch5_11_v14281}"
     voice "ch5.11_s_046"
-    s "If you came to my country, you would be shocked.{#ch5_11_v8665}"
+    s "I bet you'd be amazed if you ever visited my country, Siesta.{#ch5_11_v8665}"
     voice "ch5.11_si_013"
-    si "I would like to visit your country, Saito-san.{#ch5_11_v14282}"
+    si "I'd love to visit your country, Saito-san.{#ch5_11_v14282}"
     jump ch5_11_date_siesta_1113
 
 label ch5_11_date_siesta_1113:
@@ -526,7 +526,7 @@ label ch5_11_date_siesta_1113:
     s "Thank you for the meal. It was delicious.{#ch5_11_v8666}"
     $ dissolve_fx("si_watch_2", type="cg")
     voice "ch5.11_si_014"
-    si "Hehe… You are welcome.{#ch5_11_v14283}"
+    si "Hehe… It was nothing.{#ch5_11_v14283}"
     jump ch5_11_scene_343
 
 label ch5_11_date_kirche_1115:
@@ -535,15 +535,15 @@ label ch5_11_date_kirche_1115:
     voice "ch5.11_s_049"
     s "Stop! Stop, Kirche!{#ch5_11_v8704}"
     voice "ch5.11_k_007"
-    k "…What is it, darling?{#ch5_11_v2808}"
+    k "…What's wrong, darling?{#ch5_11_v2808}"
     $ show_sprites(("k 2 sad", "s 3 sad"))
     voice "ch5.11_s_050"
     s "Um… That sort of thing…{#ch5_11_v8705}"
     voice "ch5.11_k_008"
-    k "Honestly… That is just like you, darling.{#ch5_11_v2809}"
+    k "…Honestly! That's so like you, darling.{#ch5_11_v2809}"
     $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_015"
-    k "Hm, fine. I will forgive you today.{#ch5_11_v2810}"
+    k "Fine. I'll let you off this once.{#ch5_11_v2810}"
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1116:
@@ -557,7 +557,7 @@ label ch5_11_date_kirche_1116:
     s "Really…{#ch5_11_v8707}"
     $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_010"
-    k "All right. I will forgive you today."
+    k "Okay, I get it. Fine, I'll let you off today."
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1117:
@@ -567,17 +567,17 @@ label ch5_11_date_kirche_1117:
     s "No.{#ch5_11_v8708}"
     voice "ch5.11_k_011"
     k "…Darling.{#ch5_11_v2813}"
-    th "I should not have refused here, should I?{#ch5_11_th_010}"
+    th "Was I supposed to say yes after all?{#ch5_11_th_010}"
     $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_012"
-    k "All right. I will forgive you today."
+    k "Okay, I get it. Fine, I'll let you off today."
     jump ch5_11_date_kirche_1118
 
 label ch5_11_date_kirche_1118:
     $ show_sprites(("k 2", "s 3 sad"))
     voice "ch5.11_k_013"
-    k "Still, I envy a love that burns both body and soul.{#ch5_11_v2815}"
+    k "Still, I do dream of a love that consumes you, body and soul.{#ch5_11_v2815}"
     $ show_sprites(("k 2 shy", "s 3 sad"))
     voice "ch5.11_k_014"
-    k "Do you not feel the same, darling?{#ch5_11_v2816}"
+    k "Don't you feel the same, darling?{#ch5_11_v2816}"
     jump ch5_11_scene_343

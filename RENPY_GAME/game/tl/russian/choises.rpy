@@ -1261,11 +1261,11 @@ translate russian strings:
     old "I want to go home…{#ch5_10_c004}"
     new "Хочу домой…"
 
-    old "I want to eat hamburgers…{#ch5_10_c005}"
-    new "Хочу гамбургер…"
+    old "I could go for a Hamburg steak…{#ch5_10_c005}"
+    new "Сейчас бы рубленый бифштекс…"
 
-    old "Do you have any other food stories?{#ch5_10_c006}"
-    new "А ещё есть истории о еде?"
+    old "Any more stories about our food?{#ch5_10_c006}"
+    new "А что ещё тебе рассказывали про нашу еду?"
 
     old "Resist.{#ch5_10_c007}"
     new "Сопротивляться."
@@ -2141,37 +2141,37 @@ translate russian strings:
     new "Сказать, что задание опасное."
 
     old "Tell her I'll bring back a souvenir.{#ch4.2b_m1347b}"
-    new "Сказать, что привезу сувенир."
+    new "Пообещать привезти гостинец."
 
     old "Tell her it's absolutely out of the question.{#ch4.2b_m1347c}"
     new "Сказать, что это исключено."
 
-    old "There are reasons I can't tell you.{#ch4.2b_m1352a}"
-    new "Есть обстоятельства, о которых не скажешь."
+    old "I can't really say why.{#ch4.2b_m1352a}"
+    new "Об этом я рассказать не могу."
 
     old "I'm taking Haruna sightseeing.{#ch4.2b_m1352b}"
-    new "Везу Харуну на прогулку."
+    new "Везу Харуну посмотреть город."
 
-    old "The headmaster asked me to run an errand.{#ch4.2b_m1352c}"
+    old "The headmaster asked me to buy something.{#ch4.2b_m1352c}"
     new "Ректор попросил кое-что купить."
 
-    old "A book about noble life?{#ch4.2b_m1357a}"
+    old "A book about how nobles live?{#ch4.2b_m1357a}"
     new "Книга о жизни знати?"
 
     old "A book about Tabitha's family?{#ch4.2b_m1357b}"
     new "Книга о семье Табиты?"
 
-    old "A book with some kind of story?{#ch4.2b_m1357c}"
-    new "Книга с какой-то историей?"
+    old "A storybook?{#ch4.2b_m1357c}"
+    new "Какая-нибудь повесть?"
 
     old "It really suits you.{#ch4.2b_m1362a}"
     new "Тебе очень идёт."
 
     old "I'd like some new clothes too.{#ch4.2b_m1362b}"
-    new "Я бы тоже хотел новую одежду."
+    new "Мне бы тоже обновку."
 
-    old "Clothes make the man, as they say.{#ch4.2b_m1362c}"
-    new "Одежда красит человека, как говорится."
+    old "I guess the right outfit can make anyone look good.{#ch4.2b_m1362c}"
+    new "Наряди кого угодно — и сразу красавица."
 
     old "Say she's my little sister.{#ch4.3_m236a}"
     new "Сказать, что она моя младшая сестра."
@@ -2221,11 +2221,11 @@ translate russian strings:
     old "A love potion?{#ch4.4_c1372a}"
     new "Приворотное зелье?"
 
-    old "A cold medicine?{#ch4.4_c1372b}"
+    old "Cold medicine?{#ch4.4_c1372b}"
     new "Лекарство от простуды?"
 
-    old "A cough medicine?{#ch4.4_c1372c}"
-    new "Лекарство для горла?"
+    old "Something for a sore throat?{#ch4.4_c1372c}"
+    new "Что-то от боли в горле?"
 
     old "It's a big city.{#ch4.4_c1377a}"
     new "Большой город."
@@ -2234,7 +2234,7 @@ translate russian strings:
     new "Меньше, чем я ожидал."
 
     old "What do you think, Siesta?{#ch4.4_c1377c}"
-    new "А что думаешь ты, Сиеста?"
+    new "А тебе как, Сиеста?"
 
     old "The Bomb User isn't Louise.{#ch4.5_c256a}"
     new "Бомбист — не Луиза"
@@ -2287,11 +2287,11 @@ translate russian strings:
     old "It's nothing, nothing at all.{#ch5_c271}"
     new "Ничего, ничего такого."
 
-    old "Let me tell you something, though.{#ch5_c272}"
-    new "Но я попрошу тебя выслушать."
+    old "Well, if you want my opinion…{#ch5_c272}"
+    new "Ну, раз уж ты спрашиваешь…"
 
-    old "I'm not making a sour face at all.{#ch5_c273}"
-    new "Да я вовсе и не делаю недовольное лицо."
+    old "I'm not making a face!{#ch5_c273}"
+    new "Да с чего ты взяла, что я недоволен?"
 
     old "Is Haruna all right?"
     new "С Харуной всё в порядке?"
@@ -2302,41 +2302,41 @@ translate russian strings:
     old "Is Siesta all right?"
     new "С Сиестой всё в порядке?"
 
-    old "Watch over her."
-    new "Присмотреть за ней."
+    old "Wait and see."
+    new "Пока не вмешиваться."
 
-    old "Offer to help."
-    new "Протянуть руку помощи."
+    old "Give her a hand."
+    new "Выручить её."
 
     old "Tell Haruna to give up."
-    new "Заставить Харуну сдаться."
+    new "Убедить Харуну отступиться."
 
     old "I'm coming along too."
     new "Я тоже пойду."
 
     old "Take care of yourself."
-    new "Будь осторожен."
+    new "Будь осторожна."
 
-    old "What if Siesta came along?"
-    new "А если с нами пойдёт Сиеста?"
+    old "Why don't you go with her, Siesta?"
+    new "Может, ты с ней сходишь, Сиеста?"
 
-    old "Ask Kirche."
-    new "Спросить Кирхе."
+    old "Ask Kirche for advice."
+    new "Посоветоваться с Кирхе."
 
     old "Give it up."
-    new "Сдаться."
+    new "Махнуть на всё рукой."
 
     old "Break the door down."
-    new "Проломить дверь."
+    new "Вышибить дверь."
 
     old "We came to talk about it again."
     new "Мы снова пришли поговорить."
 
-    old "W-we came looking for something we lost.{#ch5_2_c297}"
-    new "Мы, мы искали потерянную вещь."
+    old "W-we left something here.{#ch5_2_c297}"
+    new "М-мы кое-что здесь забыли."
 
-    old "S-stay silent."
-    new "М, молчать!"
+    old "I-I refuse to answer!"
+    new "Я-я отказываюсь отвечать!"
 
     old "Persuade Siesta"
     new "Уговорить Сиесту"
@@ -2347,11 +2347,11 @@ translate russian strings:
     old "Persuade Kirche"
     new "Уговорить Кирхе"
 
-    old "S-so, exactly"
-    new "С-совершенно верно"
+    old "Y-yes, that's true."
+    new "Д-да, это верно."
 
-    old "That's just how it is…"
-    new "В этом-то и дело…"
+    old "Well, of course…"
+    new "Ну так ещё бы…"
 
     old "Are you sure it's all right?"
     new "Всё в порядке?"
@@ -2359,11 +2359,11 @@ translate russian strings:
     old "Stop Kirche"
     new "Остановить Кирхе"
 
-    old "Stop Montmorency"
-    new "Остановить Монморанси"
+    old "Stop Monmon"
+    new "Остановить Монмон"
 
-    old "Don't chase after those who leave"
-    new "Не догонять уходящих"
+    old "Let them go"
+    new "Не удерживать тех, кто хочет уйти"
 
     old "That's not true!"
     new "Это неправда!"
@@ -2423,19 +2423,19 @@ translate russian strings:
     new "Рад за вас!"
 
     old "Don't underestimate us!"
-    new "Не недооценивай нас!"
+    new "Не думайте, что нас так легко обойти!"
 
-    old "Could my role be swapped too?"
-    new "Моя роль тоже может смениться?"
+    old "Could someone else get my part too?"
+    new "Мою роль тоже могут отдать другому?"
 
-    old "Looking for the bomb user?"
-    new "Поиск «бомбиста»?"
+    old "The hunt for the Bomb User?"
+    new "Поиски бомбиста?"
 
     old "Kirche's birthday?"
     new "День рождения Кирхе?"
 
-    old "My dance footwork?"
-    new "Работа ног в танце?"
+    old "My footwork?"
+    new "Как я двигался в танце?"
 
     old "The princess!?"
     new "Принцесса!?"

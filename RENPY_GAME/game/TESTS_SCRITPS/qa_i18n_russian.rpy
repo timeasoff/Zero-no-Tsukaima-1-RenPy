@@ -1497,7 +1497,7 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0162:
-        description "chapters/5/script-ch5_1.rpy:842 [russian] Присмотреть за ней."
+        description "chapters/5/script-ch5_1.rpy:842 [russian] Пока не вмешиваться."
         $ qa_reset_state()
         run Jump("ch5")
         advance until screen "choice" timeout 30.0
@@ -1505,12 +1505,12 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Присмотреть за ней."
-        click "Присмотреть за ней."
+        assert "Пока не вмешиваться."
+        click "Пока не вмешиваться."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0163:
-        description "chapters/5/script-ch5_1.rpy:842 [russian] Протянуть руку помощи."
+        description "chapters/5/script-ch5_1.rpy:842 [russian] Выручить её."
         $ qa_reset_state()
         run Jump("ch5")
         advance until screen "choice" timeout 30.0
@@ -1518,12 +1518,12 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Протянуть руку помощи."
-        click "Протянуть руку помощи."
+        assert "Выручить её."
+        click "Выручить её."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0164:
-        description "chapters/5/script-ch5_1.rpy:842 [russian] Заставить Харуну сдаться."
+        description "chapters/5/script-ch5_1.rpy:842 [russian] Убедить Харуну отступиться."
         $ qa_reset_state()
         run Jump("ch5")
         advance until screen "choice" timeout 30.0
@@ -1531,8 +1531,8 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Заставить Харуну сдаться."
-        click "Заставить Харуну сдаться."
+        assert "Убедить Харуну отступиться."
+        click "Убедить Харуну отступиться."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0165:
@@ -1563,54 +1563,54 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0168:
-        description "chapters/5/script-ch5_2.rpy:182 [russian] Будь осторожен."
+        description "chapters/5/script-ch5_2.rpy:182 [russian] Будь осторожна."
         $ qa_reset_state()
         run Jump("ch5_2")
         advance until screen "choice" timeout 30.0
-        assert "Будь осторожен."
-        click "Будь осторожен."
+        assert "Будь осторожна."
+        click "Будь осторожна."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0169:
-        description "chapters/5/script-ch5_2.rpy:182 [russian] А если с нами пойдёт Сиеста?"
+        description "chapters/5/script-ch5_2.rpy:182 [russian] Может, ты с ней сходишь, Сиеста?"
         $ qa_reset_state()
         run Jump("ch5_2")
         advance until screen "choice" timeout 30.0
-        assert "А если с нами пойдёт Сиеста?"
-        click "А если с нами пойдёт Сиеста?"
+        assert "Может, ты с ней сходишь, Сиеста?"
+        click "Может, ты с ней сходишь, Сиеста?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0170:
-        description "chapters/5/script-ch5_2.rpy:399 [russian] Спросить Кирхе."
+        description "chapters/5/script-ch5_2.rpy:399 [russian] Посоветоваться с Кирхе."
         $ qa_reset_state()
         run Jump("ch5_2")
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Спросить Кирхе."
-        click "Спросить Кирхе."
+        assert "Посоветоваться с Кирхе."
+        click "Посоветоваться с Кирхе."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0171:
-        description "chapters/5/script-ch5_2.rpy:399 [russian] Сдаться."
+        description "chapters/5/script-ch5_2.rpy:399 [russian] Махнуть на всё рукой."
         $ qa_reset_state()
         run Jump("ch5_2")
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Сдаться."
-        click "Сдаться."
+        assert "Махнуть на всё рукой."
+        click "Махнуть на всё рукой."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0172:
-        description "chapters/5/script-ch5_2.rpy:399 [russian] Проломить дверь."
+        description "chapters/5/script-ch5_2.rpy:399 [russian] Вышибить дверь."
         $ qa_reset_state()
         run Jump("ch5_2")
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Проломить дверь."
-        click "Проломить дверь."
+        assert "Вышибить дверь."
+        click "Вышибить дверь."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0173:
@@ -1627,7 +1627,7 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0174:
-        description "chapters/5/script-ch5_2.rpy:693 [russian] М, молчать!"
+        description "chapters/5/script-ch5_2.rpy:693 [russian] Я-я отказываюсь отвечать!"
         $ qa_reset_state()
         run Jump("ch5_2")
         advance until screen "choice" timeout 30.0
@@ -1635,8 +1635,8 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "М, молчать!"
-        click "М, молчать!"
+        assert "Я-я отказываюсь отвечать!"
+        click "Я-я отказываюсь отвечать!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0175:
@@ -1667,25 +1667,25 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0178:
-        description "chapters/5/script-ch5_3.rpy:612 [russian] С-совершенно верно"
+        description "chapters/5/script-ch5_3.rpy:612 [russian] Д-да, это верно."
         $ qa_reset_state()
         run Jump("ch5_3")
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "С-совершенно верно"
-        click "С-совершенно верно"
+        assert "Д-да, это верно."
+        click "Д-да, это верно."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0179:
-        description "chapters/5/script-ch5_3.rpy:612 [russian] В этом-то и дело…"
+        description "chapters/5/script-ch5_3.rpy:612 [russian] Ну так ещё бы…"
         $ qa_reset_state()
         run Jump("ch5_3")
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "В этом-то и дело…"
-        click "В этом-то и дело…"
+        assert "Ну так ещё бы…"
+        click "Ну так ещё бы…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0180:
@@ -1713,7 +1713,7 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0182:
-        description "chapters/5/script-ch5_3.rpy:819 [russian] Остановить Монморанси"
+        description "chapters/5/script-ch5_3.rpy:819 [russian] Остановить Монмон"
         $ qa_reset_state()
         run Jump("ch5_3")
         advance until screen "choice" timeout 30.0
@@ -1721,12 +1721,12 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Остановить Монморанси"
-        click "Остановить Монморанси"
+        assert "Остановить Монмон"
+        click "Остановить Монмон"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0183:
-        description "chapters/5/script-ch5_3.rpy:819 [russian] Не догонять уходящих"
+        description "chapters/5/script-ch5_3.rpy:819 [russian] Не удерживать тех, кто хочет уйти"
         $ qa_reset_state()
         run Jump("ch5_3")
         advance until screen "choice" timeout 30.0
@@ -1734,8 +1734,8 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Не догонять уходящих"
-        click "Не догонять уходящих"
+        assert "Не удерживать тех, кто хочет уйти"
+        click "Не удерживать тех, кто хочет уйти"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0184:
@@ -1894,29 +1894,29 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0201:
-        description "chapters/5/script-ch5_5.rpy:512 [russian] Не недооценивай нас!"
+        description "chapters/5/script-ch5_5.rpy:512 [russian] Не думайте, что нас так легко обойти!"
         $ qa_reset_state()
         run Jump("ch5_5")
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Не недооценивай нас!"
-        click "Не недооценивай нас!"
+        assert "Не думайте, что нас так легко обойти!"
+        click "Не думайте, что нас так легко обойти!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0202:
-        description "chapters/5/script-ch5_5.rpy:512 [russian] Моя роль тоже может смениться?"
+        description "chapters/5/script-ch5_5.rpy:512 [russian] Мою роль тоже могут отдать другому?"
         $ qa_reset_state()
         run Jump("ch5_5")
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Моя роль тоже может смениться?"
-        click "Моя роль тоже может смениться?"
+        assert "Мою роль тоже могут отдать другому?"
+        click "Мою роль тоже могут отдать другому?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0203:
-        description "chapters/5/script-ch5_5.rpy:728 [russian] Поиск «бомбиста»?"
+        description "chapters/5/script-ch5_5.rpy:728 [russian] Поиски бомбиста?"
         $ qa_reset_state()
         run Jump("ch5_5")
         advance until screen "choice" timeout 30.0
@@ -1924,8 +1924,8 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Поиск «бомбиста»?"
-        click "Поиск «бомбиста»?"
+        assert "Поиски бомбиста?"
+        click "Поиски бомбиста?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0204:
@@ -1942,7 +1942,7 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0205:
-        description "chapters/5/script-ch5_5.rpy:728 [russian] Работа ног в танце?"
+        description "chapters/5/script-ch5_5.rpy:728 [russian] Как я двигался в танце?"
         $ qa_reset_state()
         run Jump("ch5_5")
         advance until screen "choice" timeout 30.0
@@ -1950,8 +1950,8 @@ testsuite qa_i18n_russian:
         advance until screen "choice" timeout 30.0
         click pos (0.5, 0.97)
         advance until screen "choice" timeout 30.0
-        assert "Работа ног в танце?"
-        click "Работа ног в танце?"
+        assert "Как я двигался в танце?"
+        click "Как я двигался в танце?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0206:

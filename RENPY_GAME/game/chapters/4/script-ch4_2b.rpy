@@ -30,13 +30,13 @@ label date_siesta_ch4_2:
 
     th "Siesta seemed awfully down. I wonder if she's all right…"
     th "I mean, after everything she did for Haruna, being told to stay behind…"
-    th "And — she really is crouched down there in the kitchen."
+    th "Oh, she really is curled up in the kitchen."
 
     # [lay2 +495 (si 1 sad)]
     $ show_sprites(("si 1 sad",))
 
     voice "ch4.2_si_011"
-    si "Just me left behind… Just me left behind… Just me left behind…"
+    si "I'm the only one staying behind… I'm the only one staying behind… I'm the only one staying behind…"
 
     # 【好感度】シエスタ 20
     $ update_sympathy(20, char_key="siesta")
@@ -45,7 +45,7 @@ label date_siesta_ch4_2:
     $ show_sprites(("si 1 sad", "d 1 sad"))
 
     voice "ch4.2_d_002"
-    d "Partner, she looks like a pretty serious case."
+    d "Looks like she's taking it pretty hard, partner."
 
     th "Hmm. What am I supposed to say to cheer her up?"
 
@@ -69,7 +69,7 @@ label ch4_2b_siesta_1348:
     $ show_sprites(("si 1 sad", "s 1 sad"))
 
     voice "ch4.2_s_044"
-    s "Siesta. This is a dangerous mission. There's no way I could take you along, right?"
+    s "Siesta, it's a dangerous mission. How could we take you along?"
 
     voice "ch4.2_si_012"
     si "…A… dangerous… mission."
@@ -78,7 +78,7 @@ label ch4_2b_siesta_1348:
     $ show_sprites(("si 1 sad", "s 1"))
 
     voice "ch4.2_s_045"
-    s "That's why Louise isn't taking you, Siesta. Can't you understand?"
+    s "That's why Louise isn't taking you, Siesta. Try to see it from her side, okay?"
 
     # [lay2 +493 (si 1 angry)]
     $ show_sprites(("si 1 angry", "s 1"))
@@ -96,7 +96,7 @@ label ch4_2b_siesta_1348:
     $ show_sprites(("si 4 sad", "s 3 sad"))
 
     voice "ch4.2_si_014"
-    si "If it's a dangerous mission, that's all the more reason. Leaving you to face the danger all alone — I couldn't bear it!"
+    si "If it's dangerous, that's all the more reason to go! I couldn't bear to let you face that danger alone, Saito-san…"
 
     # 【好感度】シエスタ -10
     $ update_sympathy(-10, char_key="siesta")
@@ -118,7 +118,7 @@ label ch4_2b_siesta_1349:
     $ show_sprites(("si 1 sad", "s 1"))
 
     voice "ch4.2_s_048"
-    s "Siesta. I'll bring you back a proper souvenir, so give it up this time."
+    s "Siesta, I promise I'll bring you back a souvenir. Can't you sit this one out?"
 
     voice "ch4.2_si_015"
     si "A souvenir… I don't want one."
@@ -194,7 +194,7 @@ label ch4_2b_siesta_1351:
     $ show_sprites(("si 4 happy", "s 3 sad"))
 
     voice "ch4.2_si_019"
-    si "Honestly, what am I doing. I'm sorry, Saito-san. Thank you for worrying about me."
+    si "Oh, what am I doing? I'm sorry, Saito-san. Thank you for caring about me."
 
     # [lay2 +489 (si 1)]
     $ show_sprites(("si 1", "s 3 sad"))
@@ -222,7 +222,7 @@ label date_kirche_ch4_2:
     $ fade_fx("yard", new_music="t7", sprites=("k 4",))
 
     voice "ch4.2_k_003"
-    k "Darling, found you."
+    k "There you are, Darling!"
 
     # 【好感度】キュルケ 20
     $ update_sympathy(20, char_key="kirche")
@@ -243,10 +243,10 @@ label date_kirche_ch4_2:
     $ show_sprites(("k 1", "s 1 sad"))
 
     voice "ch4.2_s_056"
-    s "Ugh. That was supposed to be a secret, wasn't it? Where did you hear that?"
+    s "What?! I thought that was a secret! Who told you?"
 
     voice "ch4.2_k_005"
-    k "Mm, a secret."
+    k "Mmm, that's a secret."
 
     # [lay5 +429 (s 3 sad)]
     $ show_sprites(("k 1", "s 3 sad"))
@@ -269,13 +269,13 @@ label date_kirche_ch4_2:
     # ==== 【選択肢】 (1352) → 1353/1354/1355, сходятся в 1356 ====
     menu:
 
-        "There are reasons I can't tell you.{#ch4.2b_m1352a}":
+        "I can't really say why.{#ch4.2b_m1352a}":
             jump ch4_2b_kirche_1353
 
         "I'm taking Haruna sightseeing.{#ch4.2b_m1352b}":
             jump ch4_2b_kirche_1354
 
-        "The headmaster asked me to run an errand.{#ch4.2b_m1352c}":
+        "The headmaster asked me to buy something.{#ch4.2b_m1352c}":
             jump ch4_2b_kirche_1355
 
 
@@ -285,19 +285,19 @@ label ch4_2b_kirche_1353:
     $ show_sprites(("k 4", "s 1 sad"))
 
     voice "ch4.2_s_059"
-    s "It's, uh, reasons I can't really tell you…"
+    s "Well… I can't really tell you why…"
 
     # [lay6 +715 (k 4 sad)]
     $ show_sprites(("k 4 sad", "s 1 sad"))
 
     voice "ch4.2_k_007"
-    k "Whaat. How boring."
+    k "Aww, you're no fun!"
 
     # [lay5 +429 (s 3 sad)]
     $ show_sprites(("k 4 sad", "s 3 sad"))
 
     voice "ch4.2_s_060"
-    s "Even if you call it boring… Well, it's a secret."
+    s "Fun or not… It's a secret, okay?"
 
     jump ch4_2b_kirche_1356
 
@@ -308,7 +308,7 @@ label ch4_2b_kirche_1354:
     $ show_sprites(("k 4", "s 1"))
 
     voice "ch4.2_s_061"
-    s "Since Haruna went to all the trouble of coming to this world, I thought I'd show her around…"
+    s "Since Haruna's here in another world, I thought I'd show her around a little…"
 
     # [lay6 +715 (k 4 sad)]
     $ show_sprites(("k 4 sad", "s 1"))
@@ -324,7 +324,7 @@ label ch4_2b_kirche_1354:
     $ show_sprites(("k 4 sad", "s 3"))
 
     voice "ch4.2_s_062"
-    s "N-no, really. For real, seriously."
+    s "I-I mean, yeah! I swear!"
 
     jump ch4_2b_kirche_1356
 
@@ -366,25 +366,25 @@ label ch4_2b_kirche_1356:
     k "Hmm…{#ch4.2b_k_010}"
 
     voice "ch4.2_k_011"
-    k "Well, you do look like you're in a pinch, so I'll let it go at that."
+    k "Well, Darling, you look rather flustered. I'll take your word for it."
 
     # [lay6 +715 (k 4 sad)]
     $ show_sprites(("k 4 sad", "s 3 sad"))
 
     voice "ch4.2_k_012"
-    k "But, but. When I think I won't see you for a while, darling, I get so lonely."
+    k "Still, Darling… Just thinking about how long it'll be before I see you again makes me miss you already."
 
     # [lay5 hide][lay6 hide][BG hide][EVENT_CG +119 (k_hug_3)][TRANS]
     $ fade_fx("k_hug_3", type="cg")
 
     voice "ch4.2_k_013"
-    k "Oh, I just have to give you a big squeeze."
+    k "Come here and let me give you a big hug!"
 
     voice "ch4.2_s_065"
     s "Hey, Kirche! Cut it out, everyone's watching!"
 
     voice "ch4.2_k_014"
-    k "Why? It's fine, isn't it? Savings for the time we won't see each other!"
+    k "Why? What's wrong with that? I'm stocking up on hugs for while you're away!"
 
     voice "ch4.2_k_015"
     k "Come on, come on."
@@ -416,7 +416,7 @@ label date_tabitha_ch4_2:
     $ show_sprites(("t 1", "s 1"))
 
     voice "ch4.2_s_067"
-    s "Looking for me? That's rare, coming from you… Did something happen?"
+    s "Me? That's unusual for you… Did something happen?"
 
     # [LAYER lay0 +621 (t 4)]
     $ show_sprites(("t 4", "s 1"))
@@ -434,19 +434,19 @@ label date_tabitha_ch4_2:
     t "I'll lend it to you."
 
     play sound sfx_0072
-    th "Flipping through the pages, I found pictures of a noble-looking man's life from morning to night."
+    th "I leaf through it. The pictures show someone who looks like a noble going about his day, from morning till night."
     th "There's writing as well, but… what kind of book is this?"
 
     # ==== 【選択肢】 (1357) → 1358/1359/1360, сходятся в 1361 ====
     menu:
 
-        "A book about noble life?{#ch4.2b_m1357a}":
+        "A book about how nobles live?{#ch4.2b_m1357a}":
             jump ch4_2b_tabitha_1358
 
         "A book about Tabitha's family?{#ch4.2b_m1357b}":
             jump ch4_2b_tabitha_1359
 
-        "A book with some kind of story?{#ch4.2b_m1357c}":
+        "A storybook?{#ch4.2b_m1357c}":
             jump ch4_2b_tabitha_1360
 
 
@@ -456,7 +456,7 @@ label ch4_2b_tabitha_1358:
     $ show_sprites(("t 1", "s 3"))
 
     voice "ch4.2_s_069"
-    s "Could this be a book about noble life?"
+    s "Is this a book about how nobles live?"
 
     # [LAYER lay0 +590 (t 1 happy)]
     $ show_sprites(("t 1 happy", "s 3"))
@@ -472,7 +472,7 @@ label ch4_2b_tabitha_1358:
     $ show_sprites(("t 1 happy", "s 3 sad"))
 
     voice "ch4.2_s_070"
-    s "Hmm, if only I could read the writing…"
+    s "Hmm… If only I could read it…"
 
     # [lay19 +946 (d 1 sad)][lay5 level=157][lay0 level=156] — level не копируется
     $ show_sprites(("d 1 sad", "t 1 happy", "s 3 sad"))
@@ -486,7 +486,7 @@ label ch4_2b_tabitha_1359:
     $ show_sprites(("t 1", "s 3"))
 
     voice "ch4.2_s_071"
-    s "Could this be a book about the customs of Tabitha's family?"
+    s "Is this a book about your family's customs, Tabitha?"
 
     # [LAYER lay0 +594 (t 1 sad)]
     $ show_sprites(("t 1 sad", "s 3"))
@@ -502,13 +502,13 @@ label ch4_2b_tabitha_1359:
     $ show_sprites(("t 1 sad", "d 1", "s 3"))
 
     voice "ch4.2_d_003"
-    d "Hey, partner. This is a book showing the manners of noble life."
+    d "Hey, partner, that's a guide to noble etiquette."
 
     # [lay5 +429 (s 3 sad)][level 160/156/155 — не копируется]
     $ show_sprites(("t 1 sad", "d 1", "s 3 sad"))
 
     voice "ch4.2_s_072"
-    s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what."
+    s "Noble etiquette? I can't read a word of it, so I'm completely lost."
 
     # [lay19 +946 (d 1 sad)][lay5 level=157][lay0 level=156] — level не копируется
     $ show_sprites(("t 1 sad", "d 1 sad", "s 3 sad"))
@@ -534,13 +534,13 @@ label ch4_2b_tabitha_1360:
     $ show_sprites(("t 1", "d 1", "s 3"))
 
     voice "ch4.2_d_004"
-    d "Hey, partner. This is a book showing the manners of noble life.{#ch4.2b_d_004}"
+    d "Hey, partner, that's a guide to noble etiquette.{#ch4.2b_d_004}"
 
     # [lay5 +429 (s 3 sad)][level 160/156/155 — не копируется]
     $ show_sprites(("t 1", "d 1", "s 3 sad"))
 
     voice "ch4.2_s_074"
-    s "Huh, noble manners? But I can't read the writing, so I've got no idea what's what."
+    s "Noble etiquette? I can't read a word of it, so I'm completely lost."
 
     # [lay19 +946 (d 1 sad)][lay5 level=157][lay0 level=156] — level не копируется
     $ show_sprites(("t 1", "d 1 sad", "s 3 sad"))
@@ -554,7 +554,7 @@ label ch4_2b_tabitha_1361:
     $ show_sprites(("t 1 happy", "d 1 sad", "s 3 sad"))
 
     voice "ch4.2_d_005"
-    d "How pathetic. Partner, you'd better learn to read one of these days."
+    d "That's pitiful, partner. It's high time you learned to read."
 
     # [lay19 +940 (d 1)][lay5 +396 (s 1 sad)]
     $ show_sprites(("t 1 happy", "d 1", "s 1 sad"))
@@ -569,7 +569,7 @@ label ch4_2b_tabitha_1361:
 
     # [lay19 level=155][lay5 level=157][lay0 level=156] — level не копируется
     voice "ch4.2_d_006"
-    d "If it's writing, I can read it. I'll read it to you later."
+    d "Well, I can read it. I'll read it out to you later."
 
     # [lay5 +423 (s 3)]
     $ show_sprites(("t 1", "d 1", "s 3"))
@@ -581,17 +581,17 @@ label ch4_2b_tabitha_1361:
     $ show_sprites(("t 1", "d 1", "s 1"))
 
     voice "ch4.2_s_077"
-    s "Well, hearing 'manners' makes me nervous, but I suppose it's better to know."
+    s "Just hearing the word 'etiquette' makes me nervous, but I guess I'd better learn it."
 
     # [lay19 level=155][lay5 level=157][lay0 level=156] — level не копируется
     voice "ch4.2_d_007"
-    d "That's right. She picked out a book with plenty of pictures for you. Be grateful to the girl there."
+    d "That's the spirit. You should thank the girl. She picked out a book with lots of pictures just for you."
 
     # [lay19 hide][lay5 +423 (s 3)]
     $ show_sprites(("t 1", "s 3"))
 
     voice "ch4.2_s_078"
-    s "Huh, for me…? She went out of her way?"
+    s "Wait… She picked it out just for me?"
 
     # [LAYER lay0 +596 (t 1 shy)]
     $ show_sprites(("t 1 shy", "s 3"))
@@ -642,13 +642,13 @@ label date_haruna_ch4_2:
     s "Um, who are you?"
 
     voice "ch4.2_ha_011"
-    ha "Hiraga-kun, you're such a flatterer. It's me, me. Haruna."
+    ha "You're such a flatterer, Hiraga-kun. It's me! Haruna!"
 
     # [lay5 +390 (s 1)]
     $ show_sprites(("ha 2 happy", "s 1"))
 
     voice "ch4.2_s_081"
-    s "Oh, it's Haruna? I didn't recognize you for a second. What's with the outfit?"
+    s "Oh, Haruna! I didn't recognize you for a second. Where'd you get that outfit?"
 
     # [lay7 +962 (ha 2)]
     $ show_sprites(("ha 2", "s 1"))
@@ -660,7 +660,7 @@ label date_haruna_ch4_2:
     $ show_sprites(("ha 2", "s 3"))
 
     voice "ch4.2_s_082"
-    s "Huh, that Louise, of all people…"
+    s "Wow… Louise, of all people…"
 
     # [lay7 +970 (ha 2 shy)]
     $ show_sprites(("ha 2 shy", "s 3"))
@@ -682,7 +682,7 @@ label date_haruna_ch4_2:
         "I'd like some new clothes too.{#ch4.2b_m1362b}":
             jump ch4_2b_haruna_1364
 
-        "Clothes make the man, as they say.{#ch4.2b_m1362c}":
+        "I guess the right outfit can make anyone look good.{#ch4.2b_m1362c}":
             jump ch4_2b_haruna_1365
 
 
@@ -692,7 +692,7 @@ label ch4_2b_haruna_1363:
     $ show_sprites(("ha 2", "s 3 shy"))
 
     voice "ch4.2_s_083"
-    s "It suits you pretty well, doesn't it?"
+    s "I think it really suits you."
 
     # [lay7 +970 (ha 2 shy)]
     $ show_sprites(("ha 2 shy", "s 3 shy"))
@@ -714,7 +714,7 @@ label ch4_2b_haruna_1363:
     $ show_sprites(("ha 2 happy", "s 3 shy"))
 
     voice "ch4.2_ha_016"
-    ha "Wearing something different puts me in a happy mood. Clothes really do matter."
+    ha "Just wearing something different cheers me up. Clothes really do make a difference."
 
     jump ch4_2b_haruna_1366
 
@@ -725,7 +725,7 @@ label ch4_2b_haruna_1364:
     $ show_sprites(("ha 2", "s 3 sad"))
 
     voice "ch4.2_s_084"
-    s "I'd like some new clothes too. I've been wearing pretty much this since I came to this world."
+    s "I could use some new clothes too. I've barely worn anything else since I got here."
 
     # [lay7 +968 (ha 2 sad)]
     $ show_sprites(("ha 2 sad", "s 3 sad"))
@@ -737,7 +737,7 @@ label ch4_2b_haruna_1364:
     $ show_sprites(("ha 2 sad", "s 1"))
 
     voice "ch4.2_s_085"
-    s "No, the thought alone makes me happy. Really, I wish Louise had even a bit of that in her…"
+    s "It's the thought that counts. I wish Louise were even half as thoughtful as you, Haruna…"
 
     # [lay7 +962 (ha 2)]
     $ show_sprites(("ha 2", "s 1"))
@@ -760,7 +760,7 @@ label ch4_2b_haruna_1365:
     $ show_sprites(("ha 2", "s 3"))
 
     voice "ch4.2_s_087"
-    s "Clothes make the man — they said it well…"
+    s "I guess the right outfit really can make anyone look good…"
 
     # [lay7 +966 (ha 2 angry)]
     $ show_sprites(("ha 2 angry", "s 3"))
@@ -798,13 +798,13 @@ label ch4_2b_haruna_1366:
     $ show_sprites(("ha 2 happy", "s 1"))
 
     voice "ch4.2_s_090"
-    s "By the way, no offense, but wasn't Louise's outfit a bit small?"
+    s "By the way, I hope you don't mind me asking, but aren't Louise's clothes a bit small for you?"
 
     # [lay7 +968 (ha 2 sad)]
     $ show_sprites(("ha 2 sad", "s 1"))
 
     voice "ch4.2_ha_021"
-    ha "Eek."
+    ha "Uh-oh…"
 
     # [lay5 +423 (s 3)]
     $ show_sprites(("ha 2 sad", "s 3"))
@@ -846,7 +846,7 @@ label ch4_2b_haruna_1366:
     $ show_sprites(("ha 2", "s 3 happy"))
 
     voice "ch4.2_ha_025"
-    ha "If you keep asking girls things like that, I'll have to punish you — Louise-san would, anyway."
+    ha "Keep asking girls things like that and I'll punish you myself, just like Louise-san!"
 
     # [lay5 +423 (s 3)]
     $ show_sprites(("ha 2", "s 3"))

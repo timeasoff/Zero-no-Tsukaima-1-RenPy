@@ -4,7 +4,7 @@
 label ch5_7:
     $ fade_fx("theatre_inside_2", new_music="t27")  # BG +53
 
-    th "And at last, the day of the casting announcement had arrived.{#ch5.7_th_001}"
+    th "At last, it was time to find out who'd be playing whom.{#ch5.7_th_001}"
     $ show_sprites(())
     $ fade_fx("black")
     $ fade_fx("theatre_inside")  # BG +54
@@ -13,11 +13,11 @@ label ch5_7:
     w "Everyone, good work. Now I'll announce the final casting. First, Prince Kane will be played by… Saito!{#ch5_7_v15991}"
     $ show_sprites(("w 1 happy", "g 2 sad"))  # lay4 +572
     voice "ch5.7_g_001"
-    g "I-I wouldn't get a part anyway…{#ch5_7_v1517}"
+    g "I-I knew I'd never get it…{#ch5_7_v1517}"
     $ show_sprites(("g 2 sad"))
     $ show_sprites(("m 2 sad", "g 2 sad"))  # lay3 +869
     voice "ch5.7_m_001"
-    m "W-well, well.{#ch5_7_v4086}"
+    m "Th-there, there.{#ch5_7_v4086}"
     $ show_sprites(("m 2 sad"))
     $ show_sprites(())
     $ show_sprites(("w 1"))  # lay20 +1061
@@ -27,36 +27,36 @@ label ch5_7:
     voice "ch5.7_w_002"
     w "…You showed real talent. Have confidence in yourself.{#ch5_7_v15992}"
     voice "ch5.7_w_003"
-    w "…I'll take the role of the enemy noble. A play needs a villain to hold together.{#ch5_7_v15993}"
+    w "…I'll play a noble from the enemy kingdom. What's a play without a good villain?{#ch5_7_v15993}"
     $ show_sprites(("w 1"))
     voice "ch5.7_w_004"
     w "Now, about the heroine, Princess Noelle…{#ch5_7_v15994}"
     $ show_sprites(())
     $ show_sprites(("l 6",), mode="big")  # lay1 +314
     voice "ch5.7_l_001"
-    l "……."
+    l "…{#dots}"
     $ show_sprites(())
     $ show_sprites(("ha 2",), mode="big")  # lay7 +963
     voice "ch5.7_ha_001"
-    ha "……."
+    ha "…{#dots}"
     $ show_sprites(())
     $ show_sprites(("si 2",), mode="big")  # lay2 +501
     voice "ch5.7_si_001"
-    si "……."
+    si "…{#dots}"
     $ show_sprites(())
     $ show_sprites(("k 2",), mode="big")  # lay6 +688
-    k "……."
+    k "…{#dots}"
     $ show_sprites(())
     $ show_sprites(("t 5",), mode="big")  # lay0 +633
-    t "……."
+    t "…{#dots}"
     $ show_sprites(())
     $ show_sprites(("m 2",), mode="big")  # lay3 +864
     voice "ch5.7_m_002"
-    m "……."
+    m "…{#dots}"
     $ show_sprites(())
     $ show_sprites(("h 2",), mode="big")  # lay8 +776
     voice "ch5.7_h_001"
-    h "……."
+    h "…{#dots}"
     stop music fadeout 1.0
     $ show_sprites(())
     $ fade_fx("black")

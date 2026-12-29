@@ -1261,10 +1261,10 @@ translate japanese strings:
     old "I want to go home…{#ch5_10_c004}"
     new "故郷に帰りたいなぁ"
 
-    old "I want to eat hamburgers…{#ch5_10_c005}"
+    old "I could go for a Hamburg steak…{#ch5_10_c005}"
     new "ハンバーグ食べたいなぁ"
 
-    old "Do you have any other food stories?{#ch5_10_c006}"
+    old "Any more stories about our food?{#ch5_10_c006}"
     new "他に何か食べ物の話は？"
 
     old "Resist.{#ch5_10_c007}"
@@ -2146,22 +2146,22 @@ translate japanese strings:
     old "Tell her it's absolutely out of the question.{#ch4.2b_m1347c}"
     new "絶対駄目だと言う"
 
-    old "There are reasons I can't tell you.{#ch4.2b_m1352a}"
+    old "I can't really say why.{#ch4.2b_m1352a}"
     new "ちょっと言えない事情で"
 
     old "I'm taking Haruna sightseeing.{#ch4.2b_m1352b}"
     new "春奈を観光に連れて行く"
 
-    old "The headmaster asked me to run an errand.{#ch4.2b_m1352c}"
+    old "The headmaster asked me to buy something.{#ch4.2b_m1352c}"
     new "学院長に頼まれ買い物に"
 
-    old "A book about noble life?{#ch4.2b_m1357a}"
+    old "A book about how nobles live?{#ch4.2b_m1357a}"
     new "貴族の生活の本？"
 
     old "A book about Tabitha's family?{#ch4.2b_m1357b}"
     new "タバサの家の本？"
 
-    old "A book with some kind of story?{#ch4.2b_m1357c}"
+    old "A storybook?{#ch4.2b_m1357c}"
     new "何かの物語の本？"
 
     old "It really suits you.{#ch4.2b_m1362a}"
@@ -2170,7 +2170,7 @@ translate japanese strings:
     old "I'd like some new clothes too.{#ch4.2b_m1362b}"
     new "俺も新しい服が欲しいよ"
 
-    old "Clothes make the man, as they say.{#ch4.2b_m1362c}"
+    old "I guess the right outfit can make anyone look good.{#ch4.2b_m1362c}"
     new "馬子にも衣装と言ったもので"
 
     old "Say she's my little sister.{#ch4.3_m236a}"
@@ -2221,10 +2221,10 @@ translate japanese strings:
     old "A love potion?{#ch4.4_c1372a}"
     new "惚れ薬？"
 
-    old "A cold medicine?{#ch4.4_c1372b}"
+    old "Cold medicine?{#ch4.4_c1372b}"
     new "風邪薬？"
 
-    old "A cough medicine?{#ch4.4_c1372c}"
+    old "Something for a sore throat?{#ch4.4_c1372c}"
     new "ノドの薬？"
 
     old "It's a big city.{#ch4.4_c1377a}"
@@ -2287,10 +2287,10 @@ translate japanese strings:
     old "It's nothing, nothing at all.{#ch5_c271}"
     new "いえ、なんでもないです"
 
-    old "Let me tell you something, though.{#ch5_c272}"
+    old "Well, if you want my opinion…{#ch5_c272}"
     new "言わせてもらいますけどね"
 
-    old "I'm not making a sour face at all.{#ch5_c273}"
+    old "I'm not making a face!{#ch5_c273}"
     new "不満そうな顔なんてしてない"
 
     old "Is Haruna all right?"
@@ -2302,10 +2302,10 @@ translate japanese strings:
     old "Is Siesta all right?"
     new "シエスタは大丈夫か？"
 
-    old "Watch over her."
+    old "Wait and see."
     new "見守る"
 
-    old "Offer to help."
+    old "Give her a hand."
     new "助け舟をだす"
 
     old "Tell Haruna to give up."
@@ -2317,10 +2317,10 @@ translate japanese strings:
     old "Take care of yourself."
     new "気をつけてな"
 
-    old "What if Siesta came along?"
+    old "Why don't you go with her, Siesta?"
     new "シエスタが付いていったら？"
 
-    old "Ask Kirche."
+    old "Ask Kirche for advice."
     new "キュルケに相談する"
 
     old "Give it up."
@@ -2332,10 +2332,10 @@ translate japanese strings:
     old "We came to talk about it again."
     new "もう一度相談に来た"
 
-    old "W-we came looking for something we lost.{#ch5_2_c297}"
+    old "W-we left something here.{#ch5_2_c297}"
     new "わ、忘れ物を捜しに来た"
 
-    old "S-stay silent."
+    old "I-I refuse to answer!"
     new "も、黙秘する"
 
     old "Persuade Siesta"
@@ -2347,10 +2347,10 @@ translate japanese strings:
     old "Persuade Kirche"
     new "キュルケを説得する"
 
-    old "S-so, exactly"
+    old "Y-yes, that's true."
     new "そ、そうですね"
 
-    old "That's just how it is…"
+    old "Well, of course…"
     new "そりゃだって……"
 
     old "Are you sure it's all right?"
@@ -2359,10 +2359,10 @@ translate japanese strings:
     old "Stop Kirche"
     new "キュルケを止める"
 
-    old "Stop Montmorency"
+    old "Stop Monmon"
     new "モンモンを止める"
 
-    old "Don't chase after those who leave"
+    old "Let them go"
     new "去るものは追わない"
 
     old "That's not true!"
@@ -2425,16 +2425,16 @@ translate japanese strings:
     old "Don't underestimate us!"
     new "俺達を甘く見るなよ！"
 
-    old "Could my role be swapped too?"
+    old "Could someone else get my part too?"
     new "俺の役も交替の可能性が？"
 
-    old "Looking for the bomb user?"
+    old "The hunt for the Bomb User?"
     new "爆弾使い探し？"
 
     old "Kirche's birthday?"
     new "キュルケの誕生日？"
 
-    old "My dance footwork?"
+    old "My footwork?"
     new "ダンスの足さばき？"
 
     old "The princess!?"

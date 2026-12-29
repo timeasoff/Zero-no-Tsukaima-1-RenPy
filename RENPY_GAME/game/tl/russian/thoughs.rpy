@@ -30,20 +30,20 @@ translate russian strings:
     old "……… …… …{#ch5_11_th_009}"
     new "……… …… …"
 
-    old "I should not have refused here, should I?{#ch5_11_th_010}"
-    new "Не стоило мне здесь отказывать, да?"
+    old "Was I supposed to say yes after all?{#ch5_11_th_010}"
+    new "Может, зря я всё-таки отказался?"
 
-    old "Hah… practice is off today, isn't it?{#ch5.6_th_001}"
-    new "Хм… занятий сегодня не будет."
+    old "Oh, right. No rehearsal today.{#ch5.6_th_001}"
+    new "Ах да, сегодня же нет репетиции."
 
-    old "Weatherby-san said that tomorrow the final casting will finally be announced…{#ch5.6_th_002}"
-    new "Госпожа Уэзерби сказала, что завтра наконец объявят финальный отбор актёров…"
+    old "Weatherby-san said we'd finally find out who's playing whom tomorrow…{#ch5.6_th_002}"
+    new "По словам Уэзерби-сан, завтра мы наконец узнаем, кому какие роли достались…"
 
-    old "I wonder how it's going to turn out? Really…{#ch5.6_th_003}"
-    new "Как же это обернётся? Правда…"
+    old "I really wonder how it'll turn out…{#ch5.6_th_003}"
+    new "Ну как же всё сложится…"
 
-    old "It's a rare day off… what should I do?{#ch5.6_th_004}"
-    new "Такой редкий выходной… что делать?"
+    old "I've finally got a day off. What should I do with it?{#ch5.6_th_004}"
+    new "Наконец-то выходной. Чем бы заняться?"
 
     old "Kirche and Haruna are rehearsing the play.{#ch5.6_th_005}"
     new "Кирхе и Харуна репетируют пьесу."
@@ -90,8 +90,8 @@ translate russian strings:
     old "………. ……. ….{#ch5.6_th_021}"
     new "………. ……. …."
 
-    old "And at last, the day of the casting announcement had arrived.{#ch5.7_th_001}"
-    new "И наконец настал день объявления ролей."
+    old "At last, it was time to find out who'd be playing whom.{#ch5.7_th_001}"
+    new "И вот наконец настал день, когда нам должны были объявить, кто кого сыграет."
 
 
 
@@ -925,10 +925,10 @@ translate russian strings:
     new "Сиеста выглядела совсем подавленной. Всё ли с ней в порядке…"
 
     old "I mean, after everything she did for Haruna, being told to stay behind…"
-    new "И правда — она столько с ней возилась, а тут вдруг велели остаться дома…"
+    new "Она столько хлопотала о Харуне, а ей вдруг говорят, что она остаётся…"
 
-    old "And — she really is crouched down there in the kitchen."
-    new "И ведь действительно сидит сгорбившись в кухне."
+    old "Oh, she really is curled up in the kitchen."
+    new "А ведь и правда сидит на кухне, вся сжалась."
 
     old "Hmm. What am I supposed to say to cheer her up?"
     new "Хм. И как её только утешить…"
@@ -936,14 +936,14 @@ translate russian strings:
     old "Huh, it's Tabitha."
     new "Ой, Табита."
 
-    old "Flipping through the pages, I found pictures of a noble-looking man's life from morning to night."
-    new "Пролистав страницы, я увидел картинки из жизни знатного человека — с утра до ночи."
+    old "I leaf through it. The pictures show someone who looks like a noble going about his day, from morning till night."
+    new "Листаю книгу. На картинках какой-то человек, с виду дворянин. Показано всё, что он делает с утра до ночи."
 
     old "There's writing as well, but… what kind of book is this?"
     new "Там ещё что-то написано, но… что это за книга?"
 
     old "Hmm, but when did I ever tell Tabitha that I'd be meeting a noble?"
-    new "Хм, а когда это я успел рассказать Табите, что познакомлюсь со знатью?"
+    new "Погоди, а когда это я говорил Табите, что мне предстоит встреча со знатью?"
 
     old "Let's see…{#ellip_009_b}"
     new "Ну-у…"
@@ -996,55 +996,55 @@ translate russian strings:
     old "Now then—what should I do?"
     new "Ну и что теперь делать, а?"
 
-    old "Whoops, there's Haruna. She's staring at the shop's goods, completely engrossed."
-    new "О-о, вот и Харуна. Она с головой ушла в витрину лавки."
+    old "There's Haruna! She's so absorbed in looking at everything on sale."
+    new "А вот и Харуна! Увлечённо разглядывает товар в лавке."
 
-    old "With that, the old man pulled out three of the fruits. Which one to pick?"
-    new "Сказав это, дед вытащил три плода. И который же выбрать?"
+    old "The shopkeeper holds out three fruits. Which one should I pick?"
+    new "Торговец достал три фрукта. Какой же выбрать?"
 
-    old "What would it taste like, I wonder…"
+    old "I wonder what it tastes like…"
     new "Интересно, какой он на вкус…"
 
 
 
-    old "Louise was there—no wait, it looked like she was seriously peering into some shop's window."
-    new "Вон и Луиза… И, кажется, она изо всех сил заглядывает в витрину лавки."
+    old "There's Louise… What's caught her eye in that shop window?"
+    new "А вот и Луиза… Засмотрелась на что-то в витрине."
 
-    old "What was she so seriously looking at? I'd sneak a peek and find out, that's what."
+    old "What's she staring at? I'll sneak a look…"
     new "Что она там так сосредоточенно рассматривает? Надо бы незаметно подглядеть."
 
-    old "The shop itself… was an ordinary one. In the window, bottles filled with liquid were on display."
-    new "Сама лавка… обычная лавка. В витрине расставлены бутыли с жидкостью."
+    old "The shop looks ordinary enough… There are bottles of some kind of liquid in the window."
+    new "Лавка как лавка… В витрине выставлены флаконы с какой-то жидкостью."
 
-    old "Hm. What would that liquid be, I wonder…"
-    new "М-м. Что там за жидкость…"
+    old "Hmm… I wonder what's in them…"
+    new "Хм… Что же в них налито…"
 
-    old "Judging from the size of those bottles, it wasn't a spice or a seasoning, but without a doubt… a medicine. It had to be."
-    new "По размеру тех бутылей — это не пряность и не приправа, а без сомнения… лекарство. Точно."
+    old "Judging by the size of those bottles, it's definitely medicine, not spices or seasoning… right?"
+    new "Судя по размеру флаконов, там точно не специи и не приправы, а… лекарство, да?"
 
-    old "A love potion? No, no—hold on. Who on earth would I even use it on?"
-    new "Приворотное зелье? Да нет, постой. На кого его использовать, спрашивается?"
+    old "A love potion? No, wait. Who would she use it on?"
+    new "Приворотное зелье? Нет, постой. Кого это она собралась приворожить?"
 
-    old "Eh—could it be, me? That couldn't possibly be. Get a grip of yourself, me."
-    new "Э? Может быть, — на меня? Не может быть такого. Возьми себя в руки, я."
+    old "Wait, me?! No way. Get a grip, Saito."
+    new "Погоди, уж не меня ли?! Да нет, быть такого не может. Соберись, Сайто!"
 
-    old "A cold medicine? Had Louise been ill right now?"
+    old "Cold medicine? Is Louise sick?"
     new "Лекарство от простуды? А Луиза что, сейчас болеет?"
 
-    old "Could it be she's sick, but with an important duty weighing on her, she's been keeping silent?"
-    new "Неужели, она больна, но молчит, так как на ней лежит важная миссия?"
+    old "Could she be keeping quiet about being sick because she's got an important mission to carry out?"
+    new "Может, она заболела, а сама молчит, потому что ей поручили важное задание?"
 
     old "Whoa, that's bad news. Hang in there, Louise!"
-    new "Уа, это плохо. Держись, Луиза!"
+    new "Вот беда! Держись, Луиза!"
 
-    old "A cough medicine? Had her throat been hurting that badly?"
-    new "Лекарство для горла? Неужели у неё так болело горло?"
+    old "Something for a sore throat? Has her throat been bothering her that much?"
+    new "Что-то от боли в горле? Неужели у неё так сильно горло болит?"
 
-    old "Every day she does nothing but scold me, after all. Maybe her throat does hurt, then."
-    new "Ведь она каждый день только и делает, что ругается на меня. Может, горло и вправду болит…"
+    old "She does yell at me every day. Maybe she really does have a sore throat."
+    new "Она же на меня каждый день кричит. Может, и правда горло болит…"
 
-    old "When I think of it like that, some guilt starts gnawing at me…"
-    new "Если так подумать, совесть начинает грызть…"
+    old "Now that I think about it, I'm starting to feel guilty…"
+    new "Как подумаю об этом, даже совесть мучить начинает…"
 
     old "Louise…{#ch4.4_m1376a}"
     new "Луиза…"
@@ -1052,8 +1052,8 @@ translate russian strings:
     old "Looks like there's no one around here."
     new "Похоже, здесь никого нет."
 
-    old "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
-    new "Ну, делать тут всё равно нечего, так что пока — двинемся дальше."
+    old "Well, there's nothing to do here. Might as well move on."
+    new "Ну, делать мне тут всё равно нечего. Пойду дальше."
 
     old "When it was time to meet up, we entered the palace, where the princess was waiting for us."
     new "Когда подошло время сбора, мы вошли во дворец, где нас ждала принцесса."
@@ -1131,20 +1131,20 @@ translate russian strings:
     old "Your Highness…{#ch4.6_th_019}"
     new "Принцесса…"
 
-    old "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}"
-    new "После этого мы перебрались в гостиницу города и несколько дней готовились к розыску бомбиста…"
+    old "We moved our base to an inn in town and spent the next few days preparing to track down the bomber…{#ch5_th_001}"
+    new "Мы перебрались в городскую гостиницу, и следующие несколько дней у нас ушли на подготовку к поискам бомбиста…"
 
-    old "Louise seems fired up, but… is she really okay?{#ch5_th_002}"
-    new "Луиза, похоже, вся горит желанием, но… всё ли у неё в порядке?"
+    old "Louise seems raring to go, but… I wonder if she'll be all right…{#ch5_th_002}"
+    new "Луиза, похоже, рвётся в бой… Справится ли она?.."
 
     old "……. ……. …."
     new "… … …"
 
-    old "They're probably the ones who were chasing Haruna. If they'd watched Haruna closely, this wouldn't have…{#ch5_th_004}"
-    new "Похоже, это те, кто гнался за Харуной. Если бы они присматривали за ней как следует, до этого бы не дошло…"
+    old "These must be the guys who were after Haruna. If only I'd kept a closer eye on her…{#ch5_th_004}"
+    new "Наверное, это те, кто гнался за Харуной. Если бы я за ней получше присматривал…"
 
-    old "Damn! She might be being attacked right now…"
-    new "Чёрт! Вдруг её прямо сейчас атакуют…"
+    old "Damn it! Haruna could be under attack right now…"
+    new "Чёрт! А вдруг на Харуну прямо сейчас напали…"
 
     old "There are too many of them. Can Louise and I really manage on our own?{#ch5_th_006}"
     new "Их слишком много. Справимся ли мы с Луизой вдвоём?"
@@ -1157,101 +1157,101 @@ translate russian strings:
     old "What do I do…{#ch5_th_010}"
     new "Что же делать…"
 
-    old "The shadow just now…?{#ch5_th_011}"
-    new "Тень, которую я видел только что…?"
+    old "W-what was that shadow just now?{#ch5_th_011}"
+    new "Ч-что это за тень сейчас промелькнула?"
 
 
-    old "…No doubt about it. The design is utterly out of place in this world. It's Haruna's bag.{#ch5_th_013}"
-    new "…Точно. Дизайн совершенно не вписывается в этот мир. Это сумка Харуны."
+    old "…Th-that's definitely Haruna's bag. That design sticks out like a sore thumb in this world.{#ch5_th_013}"
+    new "…Т-точно, это сумка Харуны. Здесь такая сразу бросается в глаза."
 
     old "Go for it, Haruna!{#ch5_th_014}"
     new "Держись, Харуна!"
 
-    old "I-I have to offer to help…{#ch5_th_015}"
-    new "Надо-таки… протянуть руку помощи, а то…"
+    old "I-I'd better bail her out…{#ch5_th_015}"
+    new "Н-надо её выручить…"
 
     old "…This is hopeless. Let's come back later.{#ch5_th_016}"
-    new "…Так дело не пойдёт. Надо отступить и вернуться позже."
+    new "…Нет, так дело не пойдёт. Зайдём в другой раз."
 
-    old "We'd gone back to the inn, and Kirche had us cornered there…{#ch5_2_th_001}"
-    new "Мы вернулись в гостиницу, и Кирхе нас прижала…"
+    old "When we got back to the inn, Kirche and the others started grilling us…{#ch5_2_th_001}"
+    new "Стоило нам вернуться в гостиницу, как Кирхе и остальные засыпали нас вопросами…"
 
-    old "Unable to cover it up, I ended up telling her the Queen's orders{#ch5_2_th_002}"
-    new "Скрыть не вышло, и я выдал приказ королевы"
+    old "I couldn't keep dodging their questions, so I ended up telling them what the Queen had ordered us to do.{#ch5_2_th_002}"
+    new "Отпираться было бесполезно, и я разболтал, что нам поручила королева."
 
-    old "But this world really has changed, hasn't it. …No, wait. Maybe I'm the one who's out of place here…{#ch5_2_th_003}"
-    new "Хотя… этот мир и правда совсем другой. Нет, может, это я в этом мире выгляжу нелепо…"
+    old "What a strange world… Or maybe I'm the one with no common sense around here…{#ch5_2_th_003}"
+    new "Ну и странный же мир… Хотя, может, это я по здешним меркам ничего не смыслю в жизни…"
 
 
-    old "That's true, but I don't think the door will open…{#ch5_2_th_005}"
-    new "Так-то оно, но, кажется, дверь не откроется…"
+    old "True, but I bet the door's locked…{#ch5_2_th_005}"
+    new "Так-то оно так, только дверь наверняка заперта…"
 
     old "Are they rehearsing a play?{#ch5_2_th_006}"
     new "Они репетируют пьесу?"
 
-    old "Whoa, whoa… This is getting out of hand. Can we even manage a stage, for crying out loud?{#ch5_2_th_007}"
-    new "Ой-ой… Кажется, дело зашло совсем не туда. Мы-то вообще можем на сцене…?"
+    old "Wait a minute… What have we gotten ourselves into? Can we really pull off a play?{#ch5_2_th_007}"
+    new "Ну и влипли мы… Да мы вообще сможем сыграть на сцене?"
 
 
 
-    old "This is a problem… Who should I try to persuade…?{#ch5_3_th_002}"
-    new "Ну вот, засада… Кого же мне уговаривать…?"
+    old "Now I'm in a bind… Who should I try to convince first?{#ch5_3_th_002}"
+    new "Вот влип… Кого бы первым уговорить?"
 
-    old "Persuade Siesta{#ch5_3_th_003}"
-    new "Уговорить Сиесту"
+    old "Maybe I'll try talking Siesta into it.{#ch5_3_th_003}"
+    new "Попробую уговорить Сиесту."
 
-    old "Persuade Louise{#ch5_3_th_004}"
-    new "Уговорить Луизу"
+    old "Maybe I'll try talking Louise into it.{#ch5_3_th_004}"
+    new "Попробую уговорить Луизу."
 
-    old "Persuade Kirche{#ch5_3_th_005}"
-    new "Уговорить Кирхе"
+    old "Maybe I'll try talking Kirche into it.{#ch5_3_th_005}"
+    new "Попробую уговорить Кирхе."
 
-    old "Good — now's my chance to make a play for it!{#ch5_3_th_006}"
-    new "Отлично, если и пуститься в дело — то сейчас!"
+    old "Great, now's my chance to win him over!{#ch5_3_th_006}"
+    new "Отлично, пора дожать Гиша!"
 
-    old "The moment we step onto the stage, rehearsal starts out of nowhere{#ch5_3_th_007}"
-    new "Мы вышли на сцену — и тут же начались репетиции"
+    old "Rehearsal began the moment we set foot on stage.{#ch5_3_th_007}"
+    new "Едва мы вышли на сцену, как тут же началась репетиция."
 
-    old "And then the hellish special training began{#ch5_3_th_008}"
-    new "А потом началась адская выучка"
+    old "And that's when the grueling drills began.{#ch5_3_th_008}"
+    new "И тут начались адские тренировки."
 
-    old "Walking practice, then pronunciation practice{#ch5_3_th_009}"
-    new "Ходьба, потом произношение"
+    old "We practiced walking, then worked on our diction.{#ch5_3_th_009}"
+    new "Отрабатывали походку, упражнялись в дикции."
 
-    old "It's a sight I saw often in the drama club, but I never thought I'd be the one made to do it{#ch5_3_th_010}"
-    new "В театральном кружке я такое видел часто, но никогда не думал, что мне самому придётся этим заниматься"
+    old "I'd seen the drama club do this plenty of times. Never thought I'd have to do it myself.{#ch5_3_th_010}"
+    new "В театральном кружке я такое видел часто, но никогда не думал, что меня самого заставят этим заниматься."
 
-    old "Hold on. Why is a princess here?!{#ch5_3_th_011}"
-    new "Подожди-ка. Почему тут принцесса?!"
+    old "Wait a minute. What's the princess doing here?!{#ch5_3_th_011}"
+    new "Стоп. Что здесь делает принцесса?!"
 
-    old "'A friend'… I suppose she means she's incognito{#ch5_3_th_012}"
-    new "«Подруга»… То есть, хочет сказать, что она инкогнито?"
+    old "'A friend'… Does she mean she's here incognito?{#ch5_3_th_012}"
+    new "«Подруга»… Она хочет сказать, что здесь инкогнито?"
 
-    old "Even so… W-what are you thinking?! Th-that princess, she…!{#ch5_3_th_013}"
-    new "И всё же… Ч-чего ты думаешь?! Т-та принцесса, она…!"
+    old "Even so… W-what on earth is the princess thinking?!{#ch5_3_th_013}"
+    new "Но всё-таки… Ну о чём только думает эта принцесса?!"
 
-    old "That's hardly a cover! You could at least put a little spin on it{#ch5_3_th_014}"
-    new "Это же совсем не скрывает! Надо хоть как-то извернуться"
+    old "That gives it away! Couldn't she have been a little more creative?{#ch5_3_th_014}"
+    new "Да её же сразу раскусят! Могла бы придумать что-нибудь пооригинальнее!"
 
-    old "Truly, is everything all right?{#ch5_3_th_015}"
-    new "Хм, и правда — всё в порядке?"
+    old "I-is this really okay?{#ch5_3_th_015}"
+    new "А в-всё ли и правда в порядке?"
 
-    old "As I thought, she really is a friend of Louise, at least…{#ch5_3_th_016}"
-    new "Всё-таки она друг Луизы — это точно…"
+    old "No wonder she and Louise are friends…{#ch5_3_th_016}"
+    new "Не зря они с Луизой подруги…"
 
-    old "Truly, is everything all right?{#ch5_3_th_017}"
-    new "Хм, и правда — всё в порядке?"
+    old "I-is this really going to be okay?{#ch5_3_th_017}"
+    new "Т-точно всё обойдётся?"
 
 
 
-    old "Well, they say don't chase after those who leave, but…{#ch5_3_th_020}"
-    new "Ну, «не догонять уходящих», говорят… но…"
+    old "Well, they say you should let people go if they want to leave, but…{#ch5_3_th_020}"
+    new "Говорят, кто хочет уйти, того не держат, но…"
 
     old "This is bad…{#ch5_3_th_021}"
     new "Очень уж скверно…"
 
-    old "Sigh… what a bind. Today's practice somehow got through, but Kirche hitting her limit, of all things…{#ch5_3_th_022}"
-    new "Вздох… ну и засада. Сегодняшняя репетиция кое-как обошлась, но Кирхе — на пределе, вот это да…"
+    old "Oh, man… We made it through rehearsal somehow, but I never thought Kirche would be the one to crack…{#ch5_3_th_022}"
+    new "Вот ведь беда… Сегодня кое-как дорепетировали, но кто бы мог подумать, что у Кирхе сдадут нервы…"
 
     old "Now, what should I do?{#ch5_3_th_023}"
     new "И что же теперь делать?"
@@ -1326,27 +1326,27 @@ translate russian strings:
     old "…W-what on earth is going on?{#ch5_4_th_022}"
     new "…Ч-что тут вообще происходит?"
 
-    old "Even after that, the days of practice continued.{#ch5_5_th_001}"
-    new "И после этого дни репетиций продолжались."
+    old "We kept rehearsing day after day.{#ch5_5_th_001}"
+    new "Репетиции продолжались день за днём."
 
-    old "The little princess's behavior on her daily visits is a mystery in itself, but it's just as mysterious that Kirche, Montmorency, and Guiche haven't come back.{#ch5_5_th_002}"
-    new "Поведение малой принцессы, которая приходит к нам ежедневно, — само по себе загадка, но и то, что Кирхе, Монморанси и Гиш всё не возвращаются, тоже загадка."
+    old "I can't figure out why the princess comes by every day. And why haven't Kirche, Montmorency and Guiche come back yet? That's just as puzzling.{#ch5_5_th_002}"
+    new "Загадка, зачем принцесса каждый день к нам приходит. И ещё одна — почему Кирхе, Монморанси и Гиш так и не вернулись."
 
     old "Who knows how this will turn out…{#ch5_5_th_003}"
     new "Совсем непонятно, чем всё кончится…"
 
-    old "They're comics, though.{#ch5_5_th_004}"
-    new "Хотя это манга."
+    old "Manga, mostly.{#ch5_5_th_004}"
+    new "Мангу, правда."
 
 
-    old "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}"
-    new "И дни подготовки и репетиций представления пролетели как один."
+    old "The days flew by as we rehearsed and got ready for the show.{#ch5_5_th_006}"
+    new "За репетициями и подготовкой к спектаклю дни пролетели незаметно."
 
-    old "Kui kui."
-    new "Куй-куй."
+    old "*tug, tug*"
+    new "*слегка тянет за рукав*"
 
-    old "According to Tabitha, Kirche, Montmorency, and Guiche had looked into the bomb user for me.{#ch5_5_th_007}"
-    new "По словам Табиты, Кирхе, Монморанси и Гиш для меня разузнали про бомбиста."
+    old "According to Tabitha, Kirche, Montmorency and Guiche have been investigating the Bomb User for us.{#ch5_5_th_007}"
+    new "Как сказала Табита, Кирхе, Монморанси и Гиш всё это время вели расследование вместо нас."
 
     old "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
     new "С спектакля прошло уже несколько дней. Но мы так и не нашли никаких следов бомбиста."

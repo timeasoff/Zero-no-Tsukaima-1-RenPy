@@ -418,7 +418,7 @@ label ch4_2_l_1344:
     $ show_sprites(("l 1 sad", "s 3 sad"))
 
     voice "ch4.2_s_016"
-    s "Wha—. So I'm the one helping, huh."
+    s "What? I've got to help you pack?"
 
     # [lay1 +335 (l 3)]
     $ show_sprites(("l 3", "s 3 sad"))
@@ -441,19 +441,19 @@ label ch4_2_l_1345:
     $ show_sprites(("l 1", "s 1"))
 
     voice "ch4.2_l_026"
-    l "A condition? Go on, try saying it, just in case."
+    l "A condition? Well, let's hear it."
 
     # [lay5 +425 (s 3 happy)]
     $ show_sprites(("l 1", "s 3 happy"))
 
     voice "ch4.2_s_018"
-    s "I'd like tonight's dinner to have one extra dish… something like that. Is that a no?"
+    s "How about an extra dish at dinner tonight…? Any chance of that?"
 
     # [lay1 +335 (l 3)]
     $ show_sprites(("l 3", "s 3 happy"))
 
     voice "ch4.2_l_027"
-    l "Rejected. Keep talking nonsense and I'll cut you off from dinner entirely!"
+    l "Denied. Keep that up and you'll get no dinner at all!"
 
     # 【好感度】ルイズ -10
     $ update_sympathy(-10, char_key="louise")
@@ -468,7 +468,7 @@ label ch4_2_l_1346:
     $ show_sprites(("l 3", "s 1"))
 
     voice "ch4.2_s_019"
-    s "Yeah, yeah, understood. So, what's left?"
+    s "Yeah, yeah, I get it. So what's left?"
 
     # [lay1 +310 (l 1 shy)]
     $ show_sprites(("l 1 shy", "s 1"))
@@ -477,7 +477,7 @@ label ch4_2_l_1346:
     l "A change of clothes…"
 
     voice "ch4.2_s_020"
-    s "I see. Since you never tidy up normally, you can't find where anything is."
+    s "Oh, I get it. You never put anything away yourself, so you don't know where anything is."
 
     # [lay1 +308 (l 1 sad)]
     $ show_sprites(("l 1 sad", "s 1"))
@@ -495,13 +495,13 @@ label ch4_2_l_1346:
     $ show_sprites(("l 3 shy", "s 3"))
 
     voice "ch4.2_l_030"
-    l "…Th-that is. Two or three days' worth at most should be… enough… I think…"
+    l "…W-well… Two or three days' worth at most… should be enough, I think…"
 
     # [lay5 +390 (s 1)]
     $ show_sprites(("l 3 shy", "s 1"))
 
     voice "ch4.2_s_022"
-    s "Yeah, yeah, about three days. Do you need clothes other than the school uniform too?"
+    s "All right, three days, then. Anything besides your uniform?"
 
     # [lay1 +310 (l 1 shy)]
     $ show_sprites(("l 1 shy", "s 1"))
@@ -513,7 +513,7 @@ label ch4_2_l_1346:
     $ show_sprites(("l 1 shy", "s 3 sad"))
 
     voice "ch4.2_s_023"
-    s "Do you have a fever? Your face is bright red, you know?"
+    s "Are you running a fever? Your face is bright red!"
 
     # [lay1 +306 (l 1 angry)]
     $ show_sprites(("l 1 angry", "s 3 sad"))
@@ -525,34 +525,34 @@ label ch4_2_l_1346:
     $ show_sprites(("l 1 shy", "s 1 sad"))
 
     voice "ch4.2_s_024"
-    s "I'll pack it properly even without being told."
+    s "You don't have to tell me. I'll pack it all nice and neat."
 
     # [lay5 +390 (s 1)]
     $ show_sprites(("l 1 shy", "s 1"))
 
     voice "ch4.2_s_025"
-    s "Still, though it's odd for a guy to say it, I've gotten rather good at folding clothes lately."
+    s "This might sound funny coming from a guy, but I've gotten pretty good at folding clothes lately."
 
     voice "ch4.2_s_026"
-    s "Look, Louise. This folding, and this neatening."
+    s "Look, Louise! See how neatly I folded everything? Look how it all lines up!"
 
     # [lay5 +423 (s 3)]
     $ show_sprites(("l 1 shy", "s 3"))
 
     voice "ch4.2_s_027"
-    s "Even if I said a girl did this, it'd pass."
+    s "You'd believe me if I told you a girl did it, right?"
 
     # [lay5 +392 (s 1 happy)]
     $ show_sprites(("l 1 shy", "s 1 happy"))
 
     voice "ch4.2_s_028"
-    s "And this whiteness of the fabric. You could call it a masterstroke of hand-washing."
+    s "And look how white it is! Now that's what I call the art of washing by hand."
 
     # [lay1 +343 (l 3 shy)]
     $ show_sprites(("l 3 shy", "s 1 happy"))
 
     voice "ch4.2_l_033"
-    l "Enough already! A-ah, ahh, I'll do the rest myself! Get out of this room right now, at once!"
+    l "That's enough! I-I'll do the rest myself! Get out of my room! Right now!"
 
     # [lay5 +396 (s 1 sad)]
     $ show_sprites(("l 3 shy", "s 1 sad"))
@@ -564,7 +564,7 @@ label ch4_2_l_1346:
     $ show_sprites(("l 1 shy", "s 1 sad"))
 
     voice "ch4.2_l_034"
-    l "N-nothing. I'm telling you, I'll do it myself after all."
+    l "N-nothing. I just decided I'd rather do it myself."
 
     th "What on earth's gotten into her?"
 

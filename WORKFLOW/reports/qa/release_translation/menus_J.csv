@@ -1,0 +1,77 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,55,05,3359,1348,危険な任務なんだと言う,Tell her it's a dangerous mission.{#ch4.2b_m1347a},"Сказать, что задание опасное.",危険な任務なんだと言う,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,58,05,3360,1349,おみやげを買ってくると言う,Tell her I'll bring back a souvenir.{#ch4.2b_m1347b},Пообещать привезти гостинец.,おみやげを買ってくると言う,PASS,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,61,05,3361,1350,絶対駄目だと言う,Tell her it's absolutely out of the question.{#ch4.2b_m1347c},"Сказать, что это исключено.",絶対駄目だと言う,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,272,05,3486,1353,ちょっと言えない事情で,I can't really say why.{#ch4.2b_m1352a},Об этом я рассказать не могу.,ちょっと言えない事情で,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,275,05,3487,1354,春奈を観光に連れて行く,I'm taking Haruna sightseeing.{#ch4.2b_m1352b},Везу Харуну посмотреть город.,春奈を観光に連れて行く,PASS,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,278,05,3488,1355,学院長に頼まれ買い物に,The headmaster asked me to buy something.{#ch4.2b_m1352c},Ректор попросил кое-что купить.,学院長に頼まれ買い物に,FIXED,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,443,05,3599,1358,貴族の生活の本？,A book about how nobles live?{#ch4.2b_m1357a},Книга о жизни знати?,貴族の生活の本？,FIXED,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,446,05,3600,1359,タバサの家の本？,A book about Tabitha's family?{#ch4.2b_m1357b},Книга о семье Табиты?,タバサの家の本？,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,449,05,3601,1360,何かの物語の本？,A storybook?{#ch4.2b_m1357c},Какая-нибудь повесть?,何かの物語の本？,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,679,05,3756,1363,よく似合ってるじゃないか,It really suits you.{#ch4.2b_m1362a},Тебе очень идёт.,よく似合ってるじゃないか,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,682,05,3757,1364,俺も新しい服が欲しいよ,I'd like some new clothes too.{#ch4.2b_m1362b},Мне бы тоже обновку.,俺も新しい服が欲しいよ,PASS,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2b.rpy,685,05,3758,1365,馬子にも衣装と言ったもので,I guess the right outfit can make anyone look good.{#ch4.2b_m1362c},Наряди кого угодно — и сразу красавица.,馬子にも衣装と言ったもので,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,490,05,3901,1368,赤いトマトみたいな果物,The red fruit that looks like a tomato.{#ch4.4_c1367a},"Красный плод, похожий на помидор.",赤いトマトみたいな果物,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,493,05,3902,1369,緑のキュウリみたいな果物,The green fruit that looks like a cucumber.{#ch4.4_c1367b},"Зелёный плод, похожий на огурец.",緑のキュウリみたいな果物,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,496,05,3903,1370,黄色いレモンみたいな果物,The yellow fruit that looks like a lemon.{#ch4.4_c1367c},"Жёлтый плод, похожий на лимон.",黄色いレモンみたいな果物,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,708,05,4022,1373,惚れ薬？,A love potion?{#ch4.4_c1372a},Приворотное зелье?,惚れ薬？,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,711,05,4023,1374,風邪薬？,Cold medicine?{#ch4.4_c1372b},Лекарство от простуды?,風邪薬？,FIXED,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,714,05,4024,1375,ノドの薬？,Something for a sore throat?{#ch4.4_c1372c},Что-то от боли в горле?,ノドの薬？,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,994,05,4183,1378,大きい街だね,It's a big city.{#ch4.4_c1377a},Большой город.,大きい街だね,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,997,05,4184,1379,思ったより小さい街だね,It's smaller than I expected.{#ch4.4_c1377b},"Меньше, чем я ожидал.",思ったより小さい街だね,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,1000,05,4185,1380,シエスタはどう思う？,"What do you think, Siesta?{#ch4.4_c1377c}","А тебе как, Сиеста?",シエスタはどう思う？,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,170,06,102,271,いえ、なんでもないです,"It's nothing, nothing at all.{#ch5_c271}","Ничего, ничего такого.",いえ、なんでもないです,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,202,06,103,272,言わせてもらいますけどね,"Well, if you want my opinion…{#ch5_c272}","Ну, раз уж ты спрашиваешь…",言わせてもらいますけどね,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,223,06,104,273,不満そうな顔なんてしてない,I'm not making a face!{#ch5_c273},"Да с чего ты взяла, что я недоволен?",不満そうな顔なんてしてない,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,494,06,282,276,春奈は大丈夫か？,Is Haruna all right?,С Харуной всё в порядке?,春奈は大丈夫か？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,510,06,283,277,ルイズは大丈夫か？,Is Louise all right?,С Луизой всё в порядке?,ルイズは大丈夫か？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,526,06,284,278,シエスタは大丈夫か？,Is Siesta all right?,С Сиестой всё в порядке?,シエスタは大丈夫か？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,844,06,501,281,見守る,Wait and see.,Пока не вмешиваться.,見守る,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,882,06,502,282,助け舟をだす,Give her a hand.,Выручить её.,助け舟をだす,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_1.rpy,917,06,503,283,春奈にあきらめさせる,Tell Haruna to give up.,Убедить Харуну отступиться.,春奈にあきらめさせる,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,183,06,663,286,俺も行くよ,I'm coming along too.,Я тоже пойду.,俺も行くよ,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,208,06,664,287,気をつけてな,Take care of yourself.,Будь осторожна.,気をつけてな,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,246,06,665,288,シエスタが付いていったら？,"Why don't you go with her, Siesta?","Может, ты с ней сходишь, Сиеста?",シエスタが付いていったら？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,400,06,785,291,キュルケに相談する,Ask Kirche for advice.,Посоветоваться с Кирхе.,キュルケに相談する,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,453,06,786,292,あきらめる,Give it up.,Махнуть на всё рукой.,あきらめる,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,501,06,787,293,扉を破壊する,Break the door down.,Вышибить дверь.,扉を破壊する,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,695,06,957,296,もう一度相談に来た,We came to talk about it again.,Мы снова пришли поговорить.,もう一度相談に来た,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,720,06,958,297,わ、忘れ物を捜しに来た,W-we left something here.{#ch5_2_c297},М-мы кое-что здесь забыли.,わ、忘れ物を捜しに来た,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_2.rpy,750,06,959,298,も、黙秘する,I-I refuse to answer!,Я-я отказываюсь отвечать!,も、黙秘する,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,145,06,1173,301,シエスタを説得する,Persuade Siesta,Уговорить Сиесту,シエスタを説得する,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,185,06,1174,302,ルイズを説得する,Persuade Louise,Уговорить Луизу,ルイズを説得する,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,224,06,1175,303,キュルケを説得する,Persuade Kirche,Уговорить Кирхе,キュルケを説得する,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,613,06,1420,306,そ、そうですね,"Y-yes, that's true.","Д-да, это верно.",そ、そうですね,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,641,06,1421,307,そりゃだって……,"Well, of course…",Ну так ещё бы…,そりゃだって……,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,671,06,1422,308,大丈夫なんですか？,Are you sure it's all right?,Всё в порядке?,大丈夫なんですか？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,821,06,1559,311,キュルケを止める,Stop Kirche,Остановить Кирхе,キュルケを止める,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,866,06,1560,312,モンモンを止める,Stop Monmon,Остановить Монмон,モンモンを止める,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_3.rpy,910,06,1561,313,去るものは追わない,Let them go,"Не удерживать тех, кто хочет уйти",去るものは追わない,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,272,06,1887,322,ひどい話だ,What a horrible story,Ужасная история.,ひどい話だ,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,329,06,1888,323,いい話だ,It's a good story,Хорошая история.,いい話だ,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,369,06,1889,324,よく分かんない,I don't get it,Не понимаю.,よく分かんない,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,515,06,2010,326,良かったな！,I'm glad!,Рад за вас!,良かったな！,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,570,06,2011,327,俺達を甘く見るなよ！,Don't underestimate us!,"Не думайте, что нас так легко обойти!",俺達を甘く見るなよ！,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,602,06,2012,328,俺の役も交替の可能性が？,Could someone else get my part too?,Мою роль тоже могут отдать другому?,俺の役も交替の可能性が？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,731,06,2138,331,爆弾使い探し？,The hunt for the Bomb User?,Поиски бомбиста?,爆弾使い探し？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,756,06,2139,332,キュルケの誕生日？,Kirche's birthday?,День рождения Кирхе?,キュルケの誕生日？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_5.rpy,785,06,2140,333,ダンスの足さばき？,My footwork?,Как я двигался в танце?,ダンスの足さばき？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,136,06,2542,1105,いつもより綺麗だよ,You look prettier than usual.{#ch5_10_c001},"Ты выглядишь красивее, чем обычно.",いつもより綺麗だよ,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,138,06,2543,1106,いつもと変わらない,You look the same as always.{#ch5_10_c002},Ты выглядишь как всегда.,いつもと変わらない,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,140,06,2544,1107,服のサイズ合ってる？,Does the dress fit you?{#ch5_10_c003},Платье тебе впору?,服のサイズ合ってる？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,202,06,2665,1110,故郷に帰りたいなぁ,I want to go home…{#ch5_10_c004},Хочу домой…,故郷に帰りたいなぁ,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,204,06,2666,1111,ハンバーグ食べたいなぁ,I could go for a Hamburg steak…{#ch5_10_c005},Сейчас бы рубленый бифштекс…,ハンバーグ食べたいなぁ,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,206,06,2667,1112,他に何か食べ物の話は？,Any more stories about our food?{#ch5_10_c006},А что ещё тебе рассказывали про нашу еду?,他に何か食べ物の話は？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,273,06,2783,1115,抵抗する,Resist.{#ch5_10_c007},Сопротивляться.,抵抗する,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,275,06,2784,1116,はい,Yes.{#ch5_10_c008},Да.,はい,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_10.rpy,277,06,2785,1117,いいえ,No.{#ch5_10_c009},Нет.,いいえ,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,14,06,1656,1383,舞台,Stage{#map314},Сцена,舞台,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,16,06,1657,1388,劇場,Theatre{#map314},Театр,劇場,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,18,06,1658,1393,城前,Castle entrance{#map314},Перед замком,城前,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,20,06,1659,1398,宿,Inn{#map314},Гостиница,宿,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,22,06,1660,1403,表通り,Main street{#map314},Главная улица,表通り,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,97,06,2256,1408,舞台,To the theater (stage){#ch5_6_c1408},В театр (сцена),舞台,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,99,06,2257,1413,劇場,To the auditorium{#ch5_6_c1413},В зрительный зал,劇場,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,101,06,2258,1418,表通り,To the main street,На главную улицу,表通り,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,103,06,2259,1423,宿,To the inn{#ch5_6_c1423},В гостиницу,宿,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,105,06,2260,1428,表通り,To the main street,На главную улицу,表通り,PASS,PASS

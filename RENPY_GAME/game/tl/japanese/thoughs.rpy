@@ -30,19 +30,19 @@ translate japanese strings:
     old "……… …… …{#ch5_11_th_009}"
     new "……… …… …"
 
-    old "I should not have refused here, should I?{#ch5_11_th_010}"
+    old "Was I supposed to say yes after all?{#ch5_11_th_010}"
     new "ここは断っちゃいけなかったんだよな？"
 
-    old "Hah… practice is off today, isn't it?{#ch5.6_th_001}"
+    old "Oh, right. No rehearsal today.{#ch5.6_th_001}"
     new "（はあ、今日は練習が休みか）"
 
-    old "Weatherby-san said that tomorrow the final casting will finally be announced…{#ch5.6_th_002}"
+    old "Weatherby-san said we'd finally find out who's playing whom tomorrow…{#ch5.6_th_002}"
     new "（明日にはいよいよ役柄の最終発表をするって\\n　ウェザリーさんはいってたけど……）"
 
-    old "I wonder how it's going to turn out? Really…{#ch5.6_th_003}"
+    old "I really wonder how it'll turn out…{#ch5.6_th_003}"
     new "（どうなるんだろうな？\\n　本当に……）"
 
-    old "It's a rare day off… what should I do?{#ch5.6_th_004}"
+    old "I've finally got a day off. What should I do with it?{#ch5.6_th_004}"
     new "（せっかくの休みだけど、どうしよ？）"
 
     old "Kirche and Haruna are rehearsing the play.{#ch5.6_th_005}"
@@ -90,7 +90,7 @@ translate japanese strings:
     old "………. ……. ….{#ch5.6_th_021}"
     new "………。\\n……。\\n…。"
 
-    old "And at last, the day of the casting announcement had arrived.{#ch5.7_th_001}"
+    old "At last, it was time to find out who'd be playing whom.{#ch5.7_th_001}"
     new "（そして、ついに役柄の発表の日が来た）"
 
 
@@ -935,7 +935,7 @@ translate japanese strings:
     old "I mean, after everything she did for Haruna, being told to stay behind…"
     new "（確かに、春奈のことについて　ここまで面倒を見てもらったのに、　留守番って言われたらなぁ……）"
 
-    old "And — she really is crouched down there in the kitchen."
+    old "Oh, she really is curled up in the kitchen."
     new "（って、本当に厨房でうずくまってるよ）"
 
     old "Hmm. What am I supposed to say to cheer her up?"
@@ -944,7 +944,7 @@ translate japanese strings:
     old "Huh, it's Tabitha."
     new "（あれ、タバサだ）"
 
-    old "Flipping through the pages, I found pictures of a noble-looking man's life from morning to night."
+    old "I leaf through it. The pictures show someone who looks like a noble going about his day, from morning till night."
     new "（パラパラとページをめくると、　貴族っぽい人の朝から晩までの生活を　収めた絵が載っていた）"
 
     old "There's writing as well, but… what kind of book is this?"
@@ -1004,54 +1004,54 @@ translate japanese strings:
     old "Now then—what should I do?"
     new "（さて、どうするかなぁ？）"
 
-    old "Whoops, there's Haruna. She's staring at the shop's goods, completely engrossed."
+    old "There's Haruna! She's so absorbed in looking at everything on sale."
     new "（おっと、春奈がいた。　お店の品を夢中になって眺めてる）"
 
-    old "With that, the old man pulled out three of the fruits. Which one to pick?"
+    old "The shopkeeper holds out three fruits. Which one should I pick?"
     new "（そういうと、オジサンは３つの果物を　取り出した。　どれにしよう）"
 
-    old "What would it taste like, I wonder…"
+    old "I wonder what it tastes like…"
     new "（どんな味なんだろう……）"
 
 
 
-    old "Louise was there—no wait, it looked like she was seriously peering into some shop's window."
+    old "There's Louise… What's caught her eye in that shop window?"
     new "（ルイズがいた……と思ったら、　なにやら熱心に店のウインドウを　覗いてるみたいだな）"
 
-    old "What was she so seriously looking at? I'd sneak a peek and find out, that's what."
+    old "What's she staring at? I'll sneak a look…"
     new "（何を真剣に見てるんだ？　こっそりと確かめてやろうっと）"
 
-    old "The shop itself… was an ordinary one. In the window, bottles filled with liquid were on display."
+    old "The shop looks ordinary enough… There are bottles of some kind of liquid in the window."
     new "（店……、自体は普通の店だな。　ウインドウには液体の入ったビンが　飾られてる）"
 
-    old "Hm. What would that liquid be, I wonder…"
+    old "Hmm… I wonder what's in them…"
     new "（うーん。　何の液体なんだろう……）"
 
-    old "Judging from the size of those bottles, it wasn't a spice or a seasoning, but without a doubt… a medicine. It had to be."
+    old "Judging by the size of those bottles, it's definitely medicine, not spices or seasoning… right?"
     new "（あのサイズから考えると、　香辛料とか調味料ではなく、　間違いなく薬……だよな）"
 
-    old "A love potion? No, no—hold on. Who on earth would I even use it on?"
+    old "A love potion? No, wait. Who would she use it on?"
     new "（惚れ薬？　いやいや、待て。　誰に使うんだっつーの）"
 
-    old "Eh—could it be, me? That couldn't possibly be. Get a grip of yourself, me."
+    old "Wait, me?! No way. Get a grip, Saito."
     new "（え、もしかして、俺？　そんなはずないじゃないですか？　しっかりしろよ、俺）"
 
-    old "A cold medicine? Had Louise been ill right now?"
+    old "Cold medicine? Is Louise sick?"
     new "（風邪薬？　ルイズって今、病気だったっけ？）"
 
-    old "Could it be she's sick, but with an important duty weighing on her, she's been keeping silent?"
+    old "Could she be keeping quiet about being sick because she's got an important mission to carry out?"
     new "（もしかして、病気なんだけど　重要な任務を背負ってるんで、　黙ってますって状態？）"
 
     old "Whoa, that's bad news. Hang in there, Louise!"
     new "（うわぁ、それってやばいって。　ルイズしっかりしろ！）"
 
-    old "A cough medicine? Had her throat been hurting that badly?"
+    old "Something for a sore throat? Has her throat been bothering her that much?"
     new "（ノドの薬？　そんなにノド痛んでたっけ？）"
 
-    old "Every day she does nothing but scold me, after all. Maybe her throat does hurt, then."
+    old "She does yell at me every day. Maybe she really does have a sore throat."
     new "（毎日、俺に怒ってばっかりだもんなぁ。　もしかしたら、ノドが痛んでるかも）"
 
-    old "When I think of it like that, some guilt starts gnawing at me…"
+    old "Now that I think about it, I'm starting to feel guilty…"
     new "（そう考えたら、なんか罪の意識に　苛まれて来た……）"
 
     old "Louise…{#ch4.4_m1376a}"
@@ -1060,7 +1060,7 @@ translate japanese strings:
     old "Looks like there's no one around here."
     new "（ここには誰もいないみたいだな）"
 
-    old "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
+    old "Well, there's nothing to do here. Might as well move on."
     new "（まぁ、何をするわけでもないし、　とりあえず、移動しますか）"
 
     old "When it was time to meet up, we entered the palace, where the princess was waiting for us."
@@ -1139,19 +1139,19 @@ translate japanese strings:
     old "Your Highness…{#ch4.6_th_019}"
     new "（お姫さま……）"
 
-    old "After that, the three of us moved our base of operations to an inn in town, and spent the next several days getting ready to investigate the bomb user…{#ch5_th_001}"
+    old "We moved our base to an inn in town and spent the next few days preparing to track down the bomber…{#ch5_th_001}"
     new "（あれから、街の宿に拠点を移した俺たちは、　爆弾使いの調査の準備に数日追われることに　なった……）"
 
-    old "Louise seems fired up, but… is she really okay?{#ch5_th_002}"
+    old "Louise seems raring to go, but… I wonder if she'll be all right…{#ch5_th_002}"
     new "（ルイズは張り切っているみたいだけど、　大丈夫かなぁ……）"
 
     old "……. ……. …."
     new "………。　……。　…。"
 
-    old "They're probably the ones who were chasing Haruna. If they'd watched Haruna closely, this wouldn't have…{#ch5_th_004}"
+    old "These must be the guys who were after Haruna. If only I'd kept a closer eye on her…{#ch5_th_004}"
     new "（たぶん、春奈を追いかけていた連中だよな。　ちゃんと春奈のことを見ていれば、　こんなことには……）"
 
-    old "Damn! She might be being attacked right now…"
+    old "Damn it! Haruna could be under attack right now…"
     new "（くそっ！　もしかしたら、春奈が襲われてる　かもしれないのに……）"
 
     old "There are too many of them. Can Louise and I really manage on our own?{#ch5_th_006}"
@@ -1165,100 +1165,100 @@ translate japanese strings:
     old "What do I do…{#ch5_th_010}"
     new "（どうする……）"
 
-    old "The shadow just now…?{#ch5_th_011}"
+    old "W-what was that shadow just now?{#ch5_th_011}"
     new "（い、いまの影は？）"
 
 
-    old "…No doubt about it. The design is utterly out of place in this world. It's Haruna's bag.{#ch5_th_013}"
+    old "…Th-that's definitely Haruna's bag. That design sticks out like a sore thumb in this world.{#ch5_th_013}"
     new "（……ま、間違いない。　この世界では違和感ありまくりのデザイン。　春奈のバックだ）"
 
     old "Go for it, Haruna!{#ch5_th_014}"
     new "（頑張れ、春奈！）"
 
-    old "I-I have to offer to help…{#ch5_th_015}"
+    old "I-I'd better bail her out…{#ch5_th_015}"
     new "（た、助け舟をださないと……）"
 
     old "…This is hopeless. Let's come back later.{#ch5_th_016}"
     new "（……ダメだこりゃ。　一度出直そう）"
 
-    old "We'd gone back to the inn, and Kirche had us cornered there…{#ch5_2_th_001}"
+    old "When we got back to the inn, Kirche and the others started grilling us…{#ch5_2_th_001}"
     new "（宿に戻った俺達は、キュルケ達に　問い詰められて……）"
 
-    old "Unable to cover it up, I ended up telling her the Queen's orders{#ch5_2_th_002}"
+    old "I couldn't keep dodging their questions, so I ended up telling them what the Queen had ordered us to do.{#ch5_2_th_002}"
     new "（ごまかすことができなくった俺は、　女王様からの指令を教えてしまった）"
 
-    old "But this world really has changed, hasn't it. …No, wait. Maybe I'm the one who's out of place here…{#ch5_2_th_003}"
+    old "What a strange world… Or maybe I'm the one with no common sense around here…{#ch5_2_th_003}"
     new "（しかし、この世界は本当に変わってるよな。　いや、俺のほうがこの世界では非常識　なのか……）"
 
 
-    old "That's true, but I don't think the door will open…{#ch5_2_th_005}"
+    old "True, but I bet the door's locked…{#ch5_2_th_005}"
     new "（そりゃそうなんだけど、　鍵が開かないと思うんだけど……）"
 
     old "Are they rehearsing a play?{#ch5_2_th_006}"
     new "（芝居の練習をしてるのか？）"
 
-    old "Whoa, whoa… This is getting out of hand. Can we even manage a stage, for crying out loud?{#ch5_2_th_007}"
+    old "Wait a minute… What have we gotten ourselves into? Can we really pull off a play?{#ch5_2_th_007}"
     new "（おいおい……。　なんだかとんでもないことになったぞ。　できるのか、舞台なんて）"
 
 
 
-    old "This is a problem… Who should I try to persuade…?{#ch5_3_th_002}"
+    old "Now I'm in a bind… Who should I try to convince first?{#ch5_3_th_002}"
     new "（こりゃ、困ったな。　誰から説得すればいいんだろう……）"
 
-    old "Persuade Siesta{#ch5_3_th_003}"
+    old "Maybe I'll try talking Siesta into it.{#ch5_3_th_003}"
     new "（シエスタを説得するか）"
 
-    old "Persuade Louise{#ch5_3_th_004}"
+    old "Maybe I'll try talking Louise into it.{#ch5_3_th_004}"
     new "（ルイズを説得するか）"
 
-    old "Persuade Kirche{#ch5_3_th_005}"
+    old "Maybe I'll try talking Kirche into it.{#ch5_3_th_005}"
     new "（キュルケを説得するか）"
 
-    old "Good — now's my chance to make a play for it!{#ch5_3_th_006}"
+    old "Great, now's my chance to win him over!{#ch5_3_th_006}"
     new "（よし、たたみかけるなら今だ！）"
 
-    old "The moment we step onto the stage, rehearsal starts out of nowhere{#ch5_3_th_007}"
+    old "Rehearsal began the moment we set foot on stage.{#ch5_3_th_007}"
     new "（俺達が舞台に上がると、　いきなり練習が始まった）"
 
-    old "And then the hellish special training began{#ch5_3_th_008}"
+    old "And that's when the grueling drills began.{#ch5_3_th_008}"
     new "（それから、血のでるような特訓が始まった）"
 
-    old "Walking practice, then pronunciation practice{#ch5_3_th_009}"
+    old "We practiced walking, then worked on our diction.{#ch5_3_th_009}"
     new "（歩き方の練習に発音練習）"
 
-    old "It's a sight I saw often in the drama club, but I never thought I'd be the one made to do it{#ch5_3_th_010}"
+    old "I'd seen the drama club do this plenty of times. Never thought I'd have to do it myself.{#ch5_3_th_010}"
     new "（演劇部でよく見た光景だけど。　まさか、自分がやらされるとは思っても　みなかったな）"
 
-    old "Hold on. Why is a princess here?!{#ch5_3_th_011}"
+    old "Wait a minute. What's the princess doing here?!{#ch5_3_th_011}"
     new "（ちょっと待て。　なんで、お姫さまがここに来てるんだよ！）"
 
-    old "'A friend'… I suppose she means she's incognito{#ch5_3_th_012}"
+    old "'A friend'… Does she mean she's here incognito?{#ch5_3_th_012}"
     new "（『お友達』って……。　つまり、お忍びだって言いたいのか）"
 
-    old "Even so… W-what are you thinking?! Th-that princess, she…!{#ch5_3_th_013}"
+    old "Even so… W-what on earth is the princess thinking?!{#ch5_3_th_013}"
     new "（それにしたって……。　な、なに考えてるんだよ！　あの、お姫さまは！）"
 
-    old "That's hardly a cover! You could at least put a little spin on it{#ch5_3_th_014}"
+    old "That gives it away! Couldn't she have been a little more creative?{#ch5_3_th_014}"
     new "（それってバレバレだろ！　もう少しひねれっつーの）"
 
-    old "Truly, is everything all right?{#ch5_3_th_015}"
+    old "I-is this really okay?{#ch5_3_th_015}"
     new "（ほ、本当に大丈夫なのか？）"
 
-    old "As I thought, she really is a friend of Louise, at least…{#ch5_3_th_016}"
+    old "No wonder she and Louise are friends…{#ch5_3_th_016}"
     new "（やっぱり、この人はルイズの友達なだけは　あるよ……）"
 
-    old "Truly, is everything all right?{#ch5_3_th_017}"
+    old "I-is this really going to be okay?{#ch5_3_th_017}"
     new "（ほ、本当に大丈夫なのかよ？）"
 
 
 
-    old "Well, they say don't chase after those who leave, but…{#ch5_3_th_020}"
+    old "Well, they say you should let people go if they want to leave, but…{#ch5_3_th_020}"
     new "（さ、去るものは追わずというけど……）"
 
     old "This is bad…{#ch5_3_th_021}"
     new "（ヤバイよなあ……）"
 
-    old "Sigh… what a bind. Today's practice somehow got through, but Kirche hitting her limit, of all things…{#ch5_3_th_022}"
+    old "Oh, man… We made it through rehearsal somehow, but I never thought Kirche would be the one to crack…{#ch5_3_th_022}"
     new "（はぁ……困ったなぁ。　今日の練習はなんとか終わったけど、　キュルケが限界とは……）"
 
     old "Now, what should I do?{#ch5_3_th_023}"
@@ -1334,26 +1334,26 @@ translate japanese strings:
     old "…W-what on earth is going on?{#ch5_4_th_022}"
     new "（……な、何がどうなってるんだか？）"
 
-    old "Even after that, the days of practice continued.{#ch5_5_th_001}"
+    old "We kept rehearsing day after day.{#ch5_5_th_001}"
     new "（それからも練習の日々は続いた）"
 
-    old "The little princess's behavior on her daily visits is a mystery in itself, but it's just as mysterious that Kirche, Montmorency, and Guiche haven't come back.{#ch5_5_th_002}"
+    old "I can't figure out why the princess comes by every day. And why haven't Kirche, Montmorency and Guiche come back yet? That's just as puzzling.{#ch5_5_th_002}"
     new "（毎日通ってくるお姫さまの行動も謎だが、　相変わらず、キュルケ、モンモランシー、　ギーシュが戻ってこないのも謎だな）"
 
     old "Who knows how this will turn out…{#ch5_5_th_003}"
     new "（まったく、どうなることやら……）"
 
-    old "They're comics, though.{#ch5_5_th_004}"
+    old "Manga, mostly.{#ch5_5_th_004}"
     new "（マンガだけどな）"
 
 
-    old "And then the days of preparing and rehearsing for the show flew by in a blink.{#ch5_5_th_006}"
+    old "The days flew by as we rehearsed and got ready for the show.{#ch5_5_th_006}"
     new "（そして、公演の準備と稽古にあけくれる　日々は瞬く間に過ぎていった）"
 
-    old "Kui kui."
+    old "*tug, tug*"
     new "（くいくい）"
 
-    old "According to Tabitha, Kirche, Montmorency, and Guiche had looked into the bomb user for me.{#ch5_5_th_007}"
+    old "According to Tabitha, Kirche, Montmorency and Guiche have been investigating the Bomb User for us.{#ch5_5_th_007}"
     new "（タバサが言うには、キュルケ、　モンモランシー、ギーシュで、　爆弾使いの調べをしてくれたらしい）"
 
     old "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"

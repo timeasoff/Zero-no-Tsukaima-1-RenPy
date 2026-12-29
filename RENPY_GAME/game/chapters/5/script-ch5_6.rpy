@@ -65,17 +65,17 @@ label ch5_6:
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1"))
-    th "Hah… practice is off today, isn't it?{#ch5.6_th_001}"
+    th "Oh, right. No rehearsal today.{#ch5.6_th_001}"
     # JA: （はあ、今日は練習が休みか）
-    th "Weatherby-san said that tomorrow the final casting will finally be announced…{#ch5.6_th_002}"
+    th "Weatherby-san said we'd finally find out who's playing whom tomorrow…{#ch5.6_th_002}"
     # JA: （明日にはいよいよ役柄の最終発表をするって / 　ウェザリーさんはいってたけど……）
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
-    th "I wonder how it's going to turn out? Really…{#ch5.6_th_003}"
+    th "I really wonder how it'll turn out…{#ch5.6_th_003}"
     # JA: （どうなるんだろうな？ / 　本当に……）
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1"))
-    th "It's a rare day off… what should I do?{#ch5.6_th_004}"
+    th "I've finally got a day off. What should I do with it?{#ch5.6_th_004}"
     # JA: （せっかくの休みだけど、どうしよ？）
     stop se1
     stop music fadeout 1.0
