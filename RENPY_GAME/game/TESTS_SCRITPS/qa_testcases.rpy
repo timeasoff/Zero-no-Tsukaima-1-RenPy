@@ -243,7 +243,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch6_3")
-        advance until "Oh, good… You were still up." timeout 60.0
+        advance until "Oh, good! You're still up." timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -264,8 +264,8 @@ testsuite qa_routes:
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch7_3")
         advance until screen "choice" timeout 30.0
-        click "We all came back, so it's all right already."
-        advance until "Princess? I'm coming in." timeout 90.0
+        click "We're back. Everything's going to be all right."
+        advance until "Your Majesty? May I come in?" timeout 90.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -276,7 +276,7 @@ testsuite qa_routes:
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch7_3")
         advance until screen "choice" timeout 30.0
-        click "We all came back, so it's all right already."
+        click "We're back. Everything's going to be all right."
         advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 90.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
@@ -530,7 +530,7 @@ testsuite qa_routes:
         run Jump("ch6_3")
         advance until screen "choice" timeout 30.0
         click "You must have better ones"
-        advance until "You must have better ones at home?" timeout 30.0
+        advance until "You must have nicer rings than these, right?" timeout 30.0
 
     # --- 7. Smoke-вход в каждую портированную главу (реальный проход до первой реплики) ---
     testcase ch2_entry:
@@ -561,7 +561,7 @@ testsuite qa_routes:
         description "Вход в главу 7 -> проход через show_sprites(('l 1 angry', 's 3 sad'))"
         $ qa_reset_state()
         run Jump("ch7")
-        advance until "Ah, no, I really am sorry about that." timeout 30.0
+        advance until "Uh… I'm really sorry about that." timeout 30.0
 
     testcase ch8_entry:
         description "Вход в главу 8 (ch8) -> первая реплика"
@@ -701,7 +701,7 @@ testsuite qa_routes:
         $ qa_reset_state()
         run Jump("ch8")
         advance until screen "choice" timeout 30.0
-        click "It's impossible."
+        click "I can't do that."
         advance until "I can't do that." timeout 30.0
 
     testcase ch10_choice_phone:

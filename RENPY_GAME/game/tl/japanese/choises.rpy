@@ -2465,13 +2465,13 @@ translate japanese strings:
     old "On the main street"
     new "表通り"
 
-    old "What about my cousin?"
+    old "Is there a problem with my cousin?"
     new "俺のいとこがどうかしましたか"
 
-    old "What about my sister-in-law?"
+    old "Is there a problem with my sister-in-law?"
     new "俺の義姉がどうかしましたか"
 
-    old "What about my fiancée?"
+    old "Is there a problem with my fiancée?"
     new "俺の許嫁がどうかしましたか"
 
     old "A girl like Kirche"
@@ -2483,19 +2483,19 @@ translate japanese strings:
     old "No girl should come here"
     new "どんな子でもだめです"
 
-    old "Someday, you will be able to go wherever you wish"
+    old "Someday you'll be free to go wherever you want"
     new "いつか、自由に行けますよ"
 
     old "You must not run away"
     new "逃げちゃ駄目です"
 
-    old "It is dangerous to lose your way"
+    old "What if you get lost?"
     new "道に迷うと大変ですよ"
 
-    old "Even if it was coincidence, isn't it enough that the outcome was good?"
+    old "So what if it was luck? It all worked out, didn't it?"
     new "偶然だって結果が良ければＯＫ"
 
-    old "Our efforts were not a coincidence"
+    old "We didn't work that hard by accident"
     new "俺達の努力は偶然じゃない"
 
     old "It will be all right next time"
@@ -2540,28 +2540,28 @@ translate japanese strings:
     old "Because Kirche was the one for the job.{#ch7_c376}"
     new "キュルケが適役だったから"
 
-    old "Because I felt uneasy leaving it to Louise.{#ch7_c377}"
+    old "She was worried about leaving it to Louise.{#ch7_c377}"
     new "ルイズに任せるのは不安だったから"
 
-    old "Just… because.{#ch7_c378}"
+    old "No particular reason.{#ch7_c378}"
     new "なんとなく"
 
-    old "Promise me you won't overdo it.{#ch7_c381}"
+    old "Promise me you won't take any chances.{#ch7_c381}"
     new "無理はしないと約束してください"
 
-    old "I will protect Your Highness.{#ch7_c382}"
+    old "I'll protect you, Your Majesty.{#ch7_c382}"
     new "お姫さまは俺が守ります"
 
-    old "Please stay here quietly.{#ch7_c383}"
+    old "Please wait here.{#ch7_c383}"
     new "おとなしく待っててください"
 
-    old "I think I understand her.{#ch7_c386}"
+    old "I think I see what you mean.{#ch7_c386}"
     new "分かる気がする"
 
-    old "Even so, I won't allow crime.{#ch7_c387}"
+    old "I still can't condone a crime.{#ch7_c387}"
     new "だからって犯罪は許さない"
 
-    old "How should I know.{#ch7_c388}"
+    old "Why should I care?{#ch7_c388}"
     new "そんなこと知るか"
 
     old "Weatherby went that way?{#ch7.2_c391}"
@@ -2582,49 +2582,49 @@ translate japanese strings:
     old "Someone's transformed into her!{#ch7.2_c398}"
     new "誰かが変身してるんだ！"
 
-    old "We all came back, so it's all right already.{#ch7.3_c401}"
+    old "We're back. Everything's going to be all right.{#ch7.3_c401}"
     new "俺達が帰ってきたからもう大丈夫だ"
 
-    old "Don't fret over Haruna now.{#ch7.3_c402}"
+    old "Don't worry about Haruna.{#ch7.3_c402}"
     new "春奈のことは、気にするな"
 
-    old "Come cry in my arms right now.{#ch7.3_c403}"
+    old "Come here. You can cry on my shoulder.{#ch7.3_c403}"
     new "今は俺の胸でお泣き"
 
     old "You must take better care of yourself.{#ch7.3_c1170}"
     new "自分を大切にしてください"
 
-    old "Thinking about needless things is a waste.{#ch7.3_c1171}"
+    old "There's no point dwelling on it.{#ch7.3_c1171}"
     new "余計なことを考えるだけ無駄"
 
-    old "Leaving food uneaten is a shame, you know.{#ch7.3_c1172}"
+    old "It'd be a shame to let the food go to waste.{#ch7.3_c1172}"
     new "食べないとご飯がもったいない"
 
-    old "It's impossible.{#ch8_c001}"
+    old "I can't do that.{#ch8_c001}"
     new "それはできません。"
 
     old "Alright, let's go.{#ch8_c002}"
     new "分かりました、行きましょう"
 
-    old "Or, let's go to my hometown.{#ch8_c003}"
+    old "If only we could go to my hometown…{#ch8_c003}"
     new "いっそ、俺の故郷に行けたら"
 
     old "Because she's cute.{#ch8_c004}"
     new "だってかわいいし"
 
-    old "Because princess is also human.{#ch8_c005}"
+    old "Because the princess is human too.{#ch8_c005}"
     new "お姫さまも同じ人間だから"
 
     old "Because I'm just acting normal.{#ch8_c006}"
     new "なんとなく普通にしてるだけ"
 
-    old "Stop with all force.{#ch8_c007}"
+    old "Do everything I can to stop her{#ch8_c007}"
     new "全力で止める"
 
-    old "Affirm with all force.{#ch8_c008}"
+    old "Back her all the way{#ch8_c008}"
     new "全力で肯定する"
 
-    old "Go all-out youthful.{#ch8_c009}"
+    old "Live it up while I'm young!{#ch8_c009}"
     new "全力で青春する"
 
     old "If you'd just talk, I'd understand!{#sp90_c_1535_1553}"

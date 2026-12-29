@@ -161,52 +161,52 @@ translate japanese strings:
 
 
 
-    old "W-what should I do? / What am I supposed to do if she cries?{#ch8_th_409a}"
+    old "W-what do I do? What am I supposed to do when a girl starts crying?{#ch8_th_409a}"
     new "（ど、どうしよう。 / 女の子が泣いちゃったら、 / 一体どうすればいいんだ？）"
 
-    old "Princess, what's wrong? / Why are you so red in the face…{#ch8_th_412a}"
+    old "What's gotten into the princess? She's blushing like crazy…{#ch8_th_412a}"
     new "（お姫さま、どうしたんだ？ / あんなに顔を真っ赤にして……）"
 
-    old "Now, just when I thought she was pressing in on me, a warm soft sensation… Her lips…!?"
+    old "One moment she was leaning in, and then I felt something warm and soft… Was that… the princess's lips?!"
     new "（今、詰め寄られたかと思ったら、暖かくて柔らかい感触が……。お姫さまの唇が……っ！）"
 
-    old "I can't tell anyone about Void Magic…"
+    old "We can't tell anyone about the Void, after all…"
     new "（虚無のことは誰にも言えないからな……）"
 
-    old "Weatherby doesn't seem to understand the power of the Void very well yet. / There's still an opening…{#ch8_3_thought_5}"
+    old "Looks like Weatherby still doesn't know much about the power of the Void. We've still got a chance…{#ch8_3_thought_5}"
     new "（ウェザリーは、まだ虚無の力について / あまりよく分かっていないみたいだ。 / まだ、隙はある……）"
 
-    old "A village? / So the village Weatherby was born in passed down this technique?{#ch8_3_thought_6}"
+    old "A village? So this art was passed down in Weatherby's home village?{#ch8_3_thought_6}"
     new "（村？ / ウェザリーの生まれた村が、 / この技を伝えていたのか？）"
 
-    old "Right, Void magic really drains mental energy like crazy, doesn't it…{#ch8_3_thought_7}"
+    old "Oh, right. Void magic takes a huge toll on your willpower…{#ch8_3_thought_7}"
     new "（そっか、虚無の魔法は、 / 精神力をめちゃくちゃ消費するんだっけ……）"
 
-    old "Wait! / Is this Louise's trap?{#ch9_s_008}"
+    old "Wait! Is Louise setting me up?!{#ch9_s_008}"
     new "（はっ！ /　これはルイズの罠か！）"
 
-    old "That magic… showing me an illusion of the Princess, / and here I jump at her, / and she punishes me?!{#ch9_s_009}"
+    old "Did she use that spell to conjure up a fake princess so she can punish me the second I throw myself at her?!{#ch9_s_009}"
     new "（例の魔法で、お姫さまの幻を俺に見せて、 /　ここで俺が飛びついたところで / お仕置きって罠！！？）"
 
-    old "Wah!? / Why out of all people, Guiche / is in such a place!{#ch9_s_022}"
+    old "Oh no! What's Guiche of all people doing here?!{#ch9_s_022}"
     new "（うわー！？ /　なんでよりによってギーシュが /　こんなところにー！）"
 
-    old "In the end, the next morning we were found, / and I received / Louise's hellish punishment.{#ch9_s_038}"
+    old "They finally found us the next morning, and Louise gave me hell.{#ch9_s_038}"
     new "（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）"
 
-    old "Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.{#ch9_s_039}"
+    old "Still, the princess seemed to have had fun. Before she left, she said she'd come see me again.{#ch9_s_039}"
     new "（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）"
 
-    old "Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.{#ch9_s_049}"
+    old "After all that, Weatherby lifted the spell on Haruna… the one that had put her under Akina's control.{#ch9_s_049}"
     new "（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）"
 
     old "And Akina never appeared again…{#ch9_s_050}"
     new "（それから、アキナが再び現れることも /　なくなり……）"
 
-    old "The incident ended without Haruna / knowing anything at all.{#ch9_s_051}"
+    old "It was all over, and Haruna was none the wiser.{#ch9_s_051}"
     new "（春奈は何もしらないまま事件は終わること /　になった）"
 
-    old "What in the world is this soft thing…{#ch9_s_056}"
+    old "What's this…? It's so soft…{#ch9_s_056}"
     new "（このやわらかいものは一体……）"
 
     old "Screw it, if it's come to this…{#ch9_s_057}"
@@ -1365,7 +1365,7 @@ translate japanese strings:
     old "How long is this going to go on…?{#ch6_344_th_003}"
     new "（しかし、いつまでこの状態が続くんだろう……）"
 
-    old "Oh no, we're too late!{#ch6_1429_th_001}"
+    old "Oh no! Too late!{#ch6_1429_th_001}"
     new "（ああっ、遅かった！）"
 
     old "That's a queen for you. Even at the market she's thinking about her people."
@@ -1380,28 +1380,28 @@ translate japanese strings:
     old "But if I go back now and Louise lets her true feelings show, she'll probably beat me to death…"
     new "でも、このまま帰っても、 素直な感情に従ったルイズに、 撲殺されるんだろうなぁ"
 
-    old "Ugh! Being stared at by the princess with such a look… the guilt really gets to me!"
+    old "Ugh! When the princess looks at me like that, I feel so guilty!"
     new "（ううっ！ お姫さまにそんな目で見つめられると、 罪悪感がひしひしと！）"
 
-    old "No, but… I don't want to be scolded by Louise again either…"
+    old "But then again… I really don't want another run-in with Louise…"
     new "（いや、しかし……。 ルイズに怒られるのはもうごめんだし……）"
 
-    old "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday."
+    old "Man… I just can't say no to a girl when she insists. That's going to be the death of me someday."
     new "（ああ……。 俺、女の子の押しに弱いよなあ。 いつか絶対、これで身を滅ぼすよな）"
 
-    old "Even while saying that, her eyes won't leave the rings on display. It's in places like these that the princess is still just a girl."
+    old "She says that, but she can't take her eyes off those rings. I guess even a princess is just a girl sometimes."
     new "（とか言いながら、目が並べられた指輪から 離れないな。こういうところ、 お姫さまも女の子なんだなあ）"
 
-    old "The Princess is the one who brought up going to see the town, so there's no way I could have stopped her.{#ch7_th_375a}"
+    old "It was the princess's idea to go sightseeing. How was I supposed to stop her?{#ch7_th_375a}"
     new "（お姫さまが街を見に行こうって　言い出したのに、俺が止められるわけ　ないだろう）"
 
-    old "Not that saying it would make her accept it — I know that too… Sigh.{#ch7_th_375b}"
+    old "But I know Louise won't buy that… Just my luck.{#ch7_th_375b}"
     new "（って言っても納得してくれないのは　分かってるしなあ。　とほほ）"
 
     old "…! That voice… could it be?{#ch7.2_th_395a}"
     new "（……！　この声……まさか？）"
 
-    old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
+    old "The princess… She takes her duties so seriously. Times like this must be especially hard on her…{#ch7.3_th_404a}"
     new "（お姫さま……真面目なだけに、　こういうときは辛いんだろうな……）"
 
     old "My master'll only complain if I ignore her. Maybe I'll go see what she's up to."

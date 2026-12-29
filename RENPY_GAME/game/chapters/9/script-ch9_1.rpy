@@ -49,13 +49,13 @@ label ch9:
     # ルイズ：いい？ / わたしがお風呂から帰って来るまでに、 / ベッドメイクを済ませておくのよ。  [voice 4601]
     $ show_sprites(("l 1",))
     voice "ch9_l_001"
-    l "Okay? / By the time I get back from my bath, / you'd better have the bed made. {#ch9_l_v4601}"
+    l "Listen up. I want that bed made by the time I get back from my bath.{#ch9_l_v4601}"
     # JA[4601]: ルイズ：いい？ / わたしがお風呂から帰って来るまでに、 / ベッドメイクを済ませておくのよ。
     # [SPRITE lay1 image=+306 → l 1 angry]
     # ルイズ：わたしが目を離した隙に、 / 女の子なんか引っ張り込んだら……、 / お仕置きフルコースだからねっ！  [voice 4602]
     $ show_sprites(("l 1 angry",))
     voice "ch9_l_002"
-    l "If you drag some girl in here / while I'm not looking… / you'll get the full course of punishment! {#ch9_l_v4602}"
+    l "And if you sneak a girl in here while I'm gone… you'll get every punishment in the book!{#ch9_l_v4602}"
     # JA[4602]: ルイズ：わたしが目を離した隙に、 / 女の子なんか引っ張り込んだら……、 / お仕置きフルコースだからねっ！
     # [SPRITE lay1 hide]
     $ show_sprites(None)
@@ -66,28 +66,28 @@ label ch9:
     # サイト：ふう……。 / あれからしばらく経つのに、 / まだ根に持ってるな、ルイズのやつ。  [voice 8128]
     $ show_sprites(("s 1 sad",))
     voice "ch9_s_001"
-    s "Hah… / It's been a while since then, / but Louise is still holding a grudge. {#ch9_s_001}"
+    s "Hah… It's been a while since then, but Louise is still holding a grudge.{#ch9_s_001}"
     # JA[8128]: サイト：ふう……。 / あれからしばらく経つのに、 / まだ根に持ってるな、ルイズのやつ。
     # サイト：お姫さまのキスは不可抗力だって言ってんのに。  [voice 8129]
     voice "ch9_s_002"
-    s "I said it was involuntary, the Princess's kiss… {#ch9_s_002}"
+    s "I keep telling her I couldn't help it if the princess kissed me.{#ch9_s_002}"
     # JA[8129]: お姫さまのキスは不可抗力だって言ってんのに。
     # [SPRITE lay5 image=+390 → s 1]
     # サイト：そういえば、お姫さまは今頃どうしてるかな。 / 頑張って仕事をしてるのかな？  [voice 8130]
     $ show_sprites(("s 1",))
     voice "ch9_s_003"
-    s "Come to think of it, what's the Princess up to now? / Is she working hard? {#ch9_s_003}"
+    s "Come to think of it, what's the Princess up to now? Is she working hard?{#ch9_s_003}"
     # JA[8130]: サイト：そういえば、お姫さまは今頃どうしてるかな。 / 頑張って仕事をしてるのかな？
     # [SPRITE lay5 image=+429 → s 3 sad]
     # サイト：今回の事件解決で、周りの支持を / 増やしたらしいけど……。 / 苦労が絶えないよなあ、本当。  [voice 8131]
     $ show_sprites(("s 3 sad",))
     voice "ch9_s_004"
-    s "I hear she gained more support after solving the incident… / But I bet it's still hard. {#ch9_s_004}"
+    s "I hear she's won more support since she settled things… Still, she really can't catch a break.{#ch9_s_004}"
     # JA[8131]: サイト：今回の事件解決で、周りの支持を / 増やしたらしいけど……。 / 苦労が絶えないよなあ、本当。
     # サイト：俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。  [voice 8132]
     $ show_sprites(("s 1 sad",))
     voice "ch9_s_005"
-    s "I said I'd keep an eye on her casually… / But she's not someone easy to meet. {#ch9_s_005}"
+    s "I was so quick to promise I'd watch over her, but it's not like I can just drop in and see her…{#ch9_s_005}"
     # JA[8132]: サイト：俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。
     play sound sfx_0057
     $ ps2_wait_se0()
@@ -95,7 +95,7 @@ label ch9:
     # サイト：あれ、ルイズ。 / なんか忘れ物か？  [voice 8133]
     $ show_sprites(("s 3",))
     voice "ch9_s_006"
-    s "Hmm? Louise. / Did you forget something? {#ch9_s_006}"
+    s "Huh? Louise, did you forget something?{#ch9_s_006}"
     # JA[8133]: サイト：あれ、ルイズ。 / なんか忘れ物か？
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
@@ -108,7 +108,7 @@ label ch9:
     # アンリエッタ：今晩は、使い魔さん。 / ルイズなら、お風呂に行ったようですけど。  [voice 261]
     $ show_sprites(("h 4", "s 3"))
     voice "ch9_h_001"
-    h "Good evening, familiar. / Louise went to take a bath. {#ch9_h_001}"
+    h "Good evening, Mr. Familiar. I believe Louise has gone for a bath.{#ch9_h_001}"
     # JA[261]: アンリエッタ：今晩は、使い魔さん。 / ルイズなら、お風呂に行ったようですけど。
     # [SPRITE lay5 image=+429 → s 3 sad]
     # サイト：……。  [voice 8134]
@@ -119,58 +119,58 @@ label ch9:
     # [SPRITE lay5 image=+427 → s 3 angry]
     # サイト：（はっ！ /　これはルイズの罠か！）  [null]
     $ show_sprites(("h 4", "s 3 angry"))
-    th "Wait! / Is this Louise's trap?{#ch9_s_008}"
+    th "Wait! Is Louise setting me up?!{#ch9_s_008}"
     # JA[null]: サイト：（はっ！ /　これはルイズの罠か！）
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：（例の魔法で、お姫さまの幻を俺に見せて、 /　ここで俺が飛びついたところで / お仕置きって罠！？）  [null]
     $ show_sprites(("h 4", "s 1 sad"))
-    th "That magic… showing me an illusion of the Princess, / and here I jump at her, / and she punishes me?!{#ch9_s_009}"
+    th "Did she use that spell to conjure up a fake princess so she can punish me the second I throw myself at her?!{#ch9_s_009}"
     # JA[null]: サイト：（例の魔法で、お姫さまの幻を俺に見せて、 /　ここで俺が飛びついたところで / お仕置きって罠！！？）
     # [SPRITE lay8 image=+803 → h 2 sad]
     # アンリエッタ：どうしたのですか使い魔さん。 / 熱でもあるのですか……。  [voice 262]
     $ show_sprites(("h 4 sad", "s 1 sad"))
     voice "ch9_h_002"
-    h "What's wrong, my familiar? / Do you have a fever…? {#ch9_h_002}"
+    h "What's the matter, Mr. Familiar? Are you running a fever…?{#ch9_h_002}"
     # JA[262]: アンリエッタ：どうしたのですか使い魔さん。 / 熱でもあるのですか……。
     # [SPRITE lay5 image=+394 → s 1 angry]
     # サイト：おわあっ！？ / ひんやりとして柔らかい肌の感触が！？  [voice 8135]
     $ show_sprites(("h 4 sad", "s 1 angry"))
     voice "ch9_s_008"
-    s "Ow!? / Cold and soft skin?! {#ch9_s_010}"
+    s "Whoa! I can feel her skin! It's so cool and soft!{#ch9_s_010}"
     # JA[8135]: サイト：おわあっ！？ / ひんやりとして柔らかい肌の感触が！？
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：ええと、お姫さま、本物ですか？  [voice 8136]
     $ show_sprites(("h 4 sad", "s 1 sad"))
     voice "ch9_s_009"
-    s "Um, Princess, are you real? {#ch9_s_011}"
+    s "Um, Your Majesty, is it really you?{#ch9_s_011}"
     # JA[8136]: サイト：ええと、お姫さま、本物ですか？
     # [SPRITE lay8 image=+799 → h 2 happy]
     # アンリエッタ：いやですわ。 / 本物ですよ？ / ちょっとだけ……抜け出してきましたの。  [voice 263]
     $ show_sprites(("h 4 happy", "s 1 sad"))
     voice "ch9_h_003"
-    h "No. I'm the real one, you know? I just… snuck out a little. {#ch9_h_003}"
+    h "Oh, you! Of course it's me. I just… slipped out for a little while.{#ch9_h_003}"
     # JA[263]: アンリエッタ：いやですわ。 / 本物ですよ？ / ちょっとだけ……抜け出してきましたの。
     # [SPRITE lay5 image=+429 → s 3 sad]
     # サイト：ちょっとだけって……。 / そんなことしたら、王宮が大騒ぎに / なってるんじゃないんですか！？  [voice 8137]
     $ show_sprites(("h 4 happy", "s 3 sad"))
     voice "ch9_s_010"
-    s "Just a little?! / Wouldn't the royal palace be in an uproar?! {#ch9_s_012}"
+    s "Just a little?! Wouldn't the royal palace be in an uproar?!{#ch9_s_012}"
     # JA[8137]: サイト：ちょっとだけって……。 / そんなことしたら、王宮が大騒ぎに / なってるんじゃないんですか！？
     # [SPRITE lay8 image=+797 → h 2]
     # アンリエッタ：少しの間なら大丈夫です。 / 代わりの者も用意しましたから。  [voice 264]
     $ show_sprites(("h 4", "s 3 sad"))
     voice "ch9_h_004"
-    h "It's fine for a little while. / I've arranged a substitute. {#ch9_h_004}"
+    h "It'll be fine for a little while. I've arranged for someone to take my place.{#ch9_h_004}"
     # JA[264]: アンリエッタ：少しの間なら大丈夫です。 / 代わりの者も用意しましたから。
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：いや、大丈夫じゃないですよ。 / それにしても、またどうしてこんなところへ？ / ひょっとして、ルイズになにか用事ですか？  [voice 8138]
     $ show_sprites(("h 4", "s 1 sad"))
     voice "ch9_s_011"
-    s "No, it's not fine at all. / And why are you here again? / Could it be you have business with Louise? {#ch9_s_013}"
+    s "No, it won't! Anyway, what brings you here? Did you need to see Louise?{#ch9_s_013}"
     # JA[8138]: サイト：いや、大丈夫じゃないですよ。 / それでも、またどうしてこんなところへ？ / ひょっとして、ルイズになにか用事ですか？
     # アンリエッタ：実は、しばらくの間頑張って公務に励んで / おりましたが、ちょっと寂しくなったので、 / 使い魔さんのいる学院まで来たというわけです。  [voice 265]
     voice "ch9_h_005"
-    h "Actually, I've been working hard on official duties / for a while now, but I got a little lonely, / so I came to the academy where my familiar is. {#ch9_h_005}"
+    h "Well, I've been busy with my royal duties for some time now, and I got a little lonely. So I came to the academy to see you, Mr. Familiar.{#ch9_h_005}"
     # JA[265]: アンリエッタ：実は、しばらくの間頑張って公務に励んで / おりましたが、ちょっと寂しくなったので、 / 使い魔さんのいる学院まで来たというわけです。
     # サイト：つながりがよく見えないんですが。  [voice 8139]
     voice "ch9_s_012"
@@ -184,49 +184,49 @@ label ch9:
     # サイト：ちなみにですね、こうして俺がお姫さまと / 会ってるところを見られたら、 / どうなるんでしょう。  [voice 8140]
     $ show_sprites(("h 4", "s 3 sad"))
     voice "ch9_s_013"
-    s "By the way, if someone saw me / talking with you like this, / what would happen? {#ch9_s_015}"
+    s "By the way, if someone saw me talking with you like this, what would happen?{#ch9_s_015}"
     # JA[8140]: サイト：ちなみにですね、こうして俺がお姫さまと / 会ってるところを見られたら、 / どうなるんでしょう。
     # [SPRITE lay8 image=+799 → h 2 happy]
     # アンリエッタ：そうですねえ、 / 銃士隊あたりに知られたら大変怒ると思います。  [voice 267]
     $ show_sprites(("h 4 happy", "s 3 sad"))
     voice "ch9_h_007"
-    h "I suppose so. / I think the Musketeers would be very angry. {#ch9_h_007}"
+    h "Well… I think the Musketeers would be furious if they found out.{#ch9_h_007}"
     # JA[267]: アンリエッタ：そうですねえ、 / 銃士隊あたりに知られたら大変怒ると思います。
     # [SPRITE lay5 image=+394 → s 1 angry]
     # サイト：俺、極悪人決定！？  [voice 8141]
     $ show_sprites(("h 4 happy", "s 1 angry"))
     voice "ch9_s_014"
-    s "I'm an evildoer?! {#ch9_s_016}"
+    s "They'd take me for some kind of master criminal?!{#ch9_s_016}"
     # JA[8141]: サイト：俺、極悪人決定！？
     # [SPRITE lay8 image=+803 → h 2 sad]
     # アンリエッタ：やはり、見られるといけないんでしょうか。  [voice 268]
     $ show_sprites(("h 4 sad", "s 1 angry"))
     voice "ch9_h_008"
-    h "I shouldn't be seen, after all? {#ch9_h_008}"
+    h "So we really shouldn't be seen together?{#ch9_h_008}"
     # JA[268]: アンリエッタ：やはり、見られるといけないんでしょうか。
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：すみません、俺を助けると思って、 / もう少し人目を忍んでください。  [voice 8142]
     $ show_sprites(("h 4 sad", "s 1 sad"))
     voice "ch9_s_015"
-    s "Sorry, I thought you were helping me, / but please be more discreet. {#ch9_s_017}"
+    s "Please, for my sake, try a little harder to keep out of sight.{#ch9_s_017}"
     # JA[8142]: サイト：すみません、俺を助けると思って、 / もう少し人目を忍んでください。
     # [SPRITE lay8 image=+797 → h 2]
     # アンリエッタ：分かりました。 / では、こっそり来ればよろしいのですね。  [voice 269]
     $ show_sprites(("h 4", "s 1 sad"))
     voice "ch9_h_009"
-    h "Understood. / So I should come secretly? {#ch9_h_009}"
+    h "Understood. So I should come secretly?{#ch9_h_009}"
     # JA[269]: アンリエッタ：分かりました。 / では、こっそり来ればよろしいのですね。
     # [SPRITE lay5 image=+429 → s 3 sad]
     # サイト：いや、まあ、そうですけど。 / って、次もあるような言い方！？  [voice 8143]
     $ show_sprites(("h 4", "s 3 sad"))
     voice "ch9_s_016"
-    s "Well, yes, that's… / But you make it sound like there'll be a next time!? {#ch9_s_018}"
+    s "Well, yes, that's… But you make it sound like there'll be a next time!?{#ch9_s_018}"
     # JA[8143]: サイト：いや、まあ、そうですけど。 / って、次もあるような言い方！？
     # [SPRITE lay5 image=+394 → s 1 angry]
     # サイト：と、とにかく、ここにいたらいつルイズが / 帰ってくるか分かりません。  [voice 8144]
     $ show_sprites(("h 4", "s 1 angry"))
     voice "ch9_s_017"
-    s "Anyway, if we stay here we don't know when Louise / will come back. {#ch9_s_019}"
+    s "A-anyway, Louise could walk in on us here any minute.{#ch9_s_019}"
     # JA[8144]: サイト：と、とにかく、ここにいたらいつルイズが / 帰ってくるか分かりません。
     # サイト：違うところに行きましょう！  [voice 8145]
     voice "ch9_s_018"
@@ -257,10 +257,10 @@ label ch9:
     # ギーシュ：おお！ / モンモランシー、そこにいるのかい? / きみに渡すプレゼントが、やっと完成したんだ。  [voice 1410]
     $ show_sprites(("g 1 happy",))
     voice "ch9_g_001"
-    g "Oh! / Montmorency, are you there? / I finally finished the present I wanted to give you. {#ch9_g_001}"
+    g "Oh! Montmorency, are you there? I've finally finished making your present!{#ch9_g_001}"
     # JA[1410]: ギーシュ：おお！ / モンモランシー、そこにいるのかい? / きみに渡すプレゼントが、やっと完成したんだ。
     # サイト：（うわー！？ /　なんでよりによってギーシュが /　こんなところにー！）  [null]
-    th "Wah!? / Why out of all people, Guiche / is in such a place!{#ch9_s_022}"
+    th "Oh no! What's Guiche of all people doing here?!{#ch9_s_022}"
     # JA[null]: サイト：（うわー！？ /　なんでよりによってギーシュが /　こんなところにー！）
     # [SPRITE lay4 hide]
     $ show_sprites(("s 1 sad"))
@@ -282,7 +282,7 @@ label ch9:
     # ギーシュ：あれ？ / 誰かいたと思ったのに、気のせいかな。  [voice 1411]
     $ show_sprites(("g 1 sad",))
     voice "ch9_g_002"
-    g "Huh? / I thought I saw someone, / but I guess it was nothing. {#ch9_g_002}"
+    g "Huh? I thought I saw someone, but I guess it was nothing.{#ch9_g_002}"
     # JA[1411]: ギーシュ：あれ？ / 誰かいたと思ったのに、気のせいかな。
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
@@ -297,17 +297,17 @@ label ch9:
     # サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。  [voice 8148]
 
     voice "ch9_s_021"
-    s "Ouch… / Are you okay, Princess? {#ch9_s_024}"
+    s "Ouch… A-are you all right, Your Majesty?{#ch9_s_024}"
     # JA[8148]: サイト：あいたたた……。 / だ、大丈夫ですか、お姫さま。
     # [EVENT_CG event image=+295 → h_seat_2]
     $ dissolve_fx("h_seat_2", type="cg")
     # アンリエッタ：あ、わたくしは大丈夫ですけど……。 / 使い魔さんは大丈夫でしょうか。 / わたくし、下敷きにしてしまいました。  [voice 272]
     voice "ch9_h_012"
-    h "I'm fine, but… / Is my familiar all right? / I… fell on top of you. {#ch9_h_012}"
+    h "Oh, I'm fine, but… are you all right, Mr. Familiar? I landed right on top of you.{#ch9_h_012}"
     # JA[272]: アンリエッタ：あ、わたくしは大丈夫ですけど……。 / 使い魔さんは大丈夫でしょうか。 / わたくし、下敷きにしてしまいました。
     # サイト：あ、平気ですよ、これくらい。 / むしろ考えようによっては役得で。  [voice 8149]
     voice "ch9_s_022"
-    s "I'm fine, it's nothing. / Well, you could say it's a perk. {#ch9_s_025}"
+    s "I'm fine, it's nothing. Well, you could say it's a perk.{#ch9_s_025}"
     $ dissolve_fx("h_seat_3", type="cg")
     # JA[8149]: サイト：あ、平気ですよ、これくらい。 / むしろ考えようによっては役得で。
     # Аンリエッタ：はい？  [voice 273]
@@ -324,7 +324,7 @@ label ch9:
     # JA[274]: アンリエッタ：それにしても、ここはいったいどこです？
     # サイト：たぶん、今は使っていない古井戸ですね。 / 上を塞いでなかったのかな。  [voice 8151]
     voice "ch9_s_024"
-    s "I think this is an old well not in use now. / Maybe they didn't cover the top. {#ch9_s_027}"
+    s "Looks like an abandoned well. I guess they left it uncovered.{#ch9_s_027}"
     # JA[8151]: サイト：たぶん、今は使っていない古井戸ですね。 / 上を塞いでなかったのかな。
     # サイト：よっと……うわわっ。  [voice 8152]
     voice "ch9_s_025"
@@ -332,33 +332,33 @@ label ch9:
     # JA[8152]: サイト：よっと……うわわっ。
     # サイト：この壁じゃ、脆すぎて登れませんね。 / 俺だけなら無理すれば登れるかと / 思ったんですが……。  [voice 8153]
     voice "ch9_s_026"
-    s "These walls are too crumbly to climb. / I might manage alone / if I pushed myself… {#ch9_s_029}"
+    s "These walls crumble too easily to climb. I thought I might be able to make it up on my own if I really tried…{#ch9_s_029}"
     # JA[8153]: サイト：この壁じゃ、脆すぎて登れませんね。 / 俺だけなら無理すれば登れるかと / 思ったんですが……。
     # アンリエッタ：困りましたわ。 / どうしましょう。  [voice 275]
     voice "ch9_h_015"
-    h "What a trouble. / What shall we do? {#ch9_h_015}"
+    h "Oh dear. What shall we do?{#ch9_h_015}"
     # JA[275]: アンリエッタ：困りましたわ。 / どうしましょう。
     # サイト：気のせいか、あんまり困ってるようには / 聞こえませんけど……。  [voice 8154]
     voice "ch9_s_027"
-    s "Am I imagining it, or / you don't sound too worried? {#ch9_s_030}"
+    s "Is it just me, or do you not sound terribly worried?{#ch9_s_030}"
     # JA[8154]: サイト：気のせいか、あんまり困ってるようには / 聞こえませんけど……。
     # サイト：お姫さま、魔法で宙に浮いたりとか、 / 空を飛んで上まであがったりできます？  [voice 8155]
     voice "ch9_s_028"
-    s "Princess, can you float in the air with magic, / or fly up? {#ch9_s_031}"
+    s "Your Majesty, can you use magic to float or fly up to the top?{#ch9_s_031}"
     # JA[8155]: サイト：お姫さま、魔法で宙に浮いたりとか、 / 空を飛んで上まであがったりできます？
     # アンリエッта：ええ、そういう魔法はありますし、 / わたくし覚えておりますけど。  [voice 276]
     voice "ch9_h_016"
-    h "Yes, there is such magic, / and I know it. {#ch9_h_016}"
+    h "Yes, there is such magic, and I know it.{#ch9_h_016}"
     # JA[276]: アンリエッタ：ええ、そういう魔法はありますし、 / わたくし覚えておりますけど。
     # サイト：うわー、助かった。 / 一時はどうなることかと思った。  [voice 8156]
     voice "ch9_s_029"
-    s "Phew, thank goodness. / I was worried for a moment. {#ch9_s_032}"
+    s "Phew, thank goodness. I was worried for a moment.{#ch9_s_032}"
     # JA[8156]: サイト：うわー、助かった。 / 一時はどうなることかと思った。
     # [EVENT_CG event image=+294 → h_seat]
     $ dissolve_fx("h_seat", type="cg")
     # アンリエッта：でもわたくし、杖を持って来ておりませんので、 / 魔法は使えませんわ。  [voice 277]
     voice "ch9_h_017"
-    h "But I didn't bring my wand, / so I can't use magic. {#ch9_h_017}"
+    h "But I didn't bring my wand, so I can't use magic.{#ch9_h_017}"
     # JA[277]: アンリエッタ：でもわたくし、杖を持って来ておりませんので、 / 魔法は使えませんわ。
     # サイト：はい？  [voice 8157]
     voice "ch9_s_030"
@@ -366,7 +366,7 @@ label ch9:
     # JA[8157]: サイト：はい？
     # サイト：ええと、それじゃあれですか。 / ここから登って脱出する手段はない / ということですか？  [voice 8158]
     voice "ch9_s_031"
-    s "Um, so / there's no way to escape by climbing out? {#ch9_s_034}"
+    s "Um, so you're saying there's no way for us to climb out?{#ch9_s_034}"
     # JA[8158]: サイト：ええと、それじゃあれですか。 / ここから登って脱出する手段はない / ということですか？
     # [EVENT_CG event image=+296 → h_seat_3]
     $ dissolve_fx("h_seat_3", type="cg")
@@ -376,15 +376,15 @@ label ch9:
     # JA[278]: アンリエッタ：ええと、そうなりますわね。
     # アンриетта：でも、誰か人を呼べば、ロープを下ろして / もらって出られるのではありませんか？  [voice 279]
     voice "ch9_h_019"
-    h "But if we call someone, / they could lower a rope, couldn't they? {#ch9_h_019}"
+    h "But if we call someone, they could lower a rope, couldn't they?{#ch9_h_019}"
     # JA[279]: アンリエッタ：でも、誰か人を呼べば、ロープを下ろして / もらって出られるのではありませんか？
     # サイト：それはそのとおりですが、 / その場合、俺の命がピンチになります。  [voice 8159]
     voice "ch9_s_032"
-    s "That's true, but / my life would be in danger then. {#ch9_s_035}"
+    s "True, but then I'd be risking my life.{#ch9_s_035}"
     # JA[8159]: サイト：それはそのとおりですが、 / その場合、俺の命がピンチになります。
     # アンリエッта：あら。 / それでは、なにか自力で助かる方法を / 考えなければいけませんね。  [voice 280]
     voice "ch9_h_020"
-    h "Oh my. / Then we must think of a way / to save ourselves. {#ch9_h_020}"
+    h "Oh my. Then we must think of a way to save ourselves.{#ch9_h_020}"
     # JA[280]: アンリエッタ：あら。 / それでは、なにか自力で助かる方法を / 考えなければいけませんね。
     # サイト：なにかありますか！？  [voice 8160]
     voice "ch9_s_033"
@@ -400,11 +400,11 @@ label ch9:
     $ dissolve_fx("h_seat", type="cg")
     # アンриетта：それに……これはこれでけっこう / 楽しいですから、いいのかなって。 / 使い魔さんと一緒ですし。  [voice 282]
     voice "ch9_h_022"
-    h "Besides… this is actually / kind of fun, isn't it? / We're together, after all. {#ch9_h_022}"
+    h "Besides… I'm rather enjoying myself, so I don't really mind. I'm here with you, after all.{#ch9_h_022}"
     # JA[282]: アンリエッタ：それに……これはこれでけっこう / 楽しいですから、いいのかなって。 / 使い魔さんと一緒ですし。
     # サイト：なんだか嬉しい台詞のような気もするけど、 / それどころじゃないですよ。 / どうしたらいいんだーっ！？  [voice 8161]
     voice "ch9_s_034"
-    s "Those sound like glad words, but / this isn't the time for that. / What should I do—?! {#ch9_s_037}"
+    s "That's kind of nice to hear, but this really isn't the time! What am I gonna do?!{#ch9_s_037}"
     # JA[8161]: サイト：なんだか嬉しい台詞のような気もするけど、 / それどころじゃないですよ。 / どうしたらいいんだーっ！？
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
@@ -417,10 +417,10 @@ label ch9:
     $ fade_fx("sky", type="cg")
     # サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）  [null]
 
-    th "In the end, the next morning we were found, / and I received / Louise's hellish punishment.{#ch9_s_038}"
+    th "They finally found us the next morning, and Louise gave me hell.{#ch9_s_038}"
     # JA[null]: サイト：（結局、その後、朝に俺達は見つかり、 /　地獄のようなお仕置きをルイズに /　うけるのであった）
     # サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）  [null]
-    th "Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.{#ch9_s_039}"
+    th "Still, the princess seemed to have had fun. Before she left, she said she'd come see me again.{#ch9_s_039}"
     # JA[null]: サイト：（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）
     stop se1
     # [BGM bgm stop=1000] → fadeout
@@ -451,77 +451,77 @@ label ch9_scene_430:
     # ハルナ：うん、いつまでもこの学院で……。 / ルイズさん達の世話になってるのも / どうかなって思って。  [voice 1826]
     $ show_sprites(("ha 1", "s 1 angry"))
     voice "ch9_ha_001"
-    ha "Yeah, staying in this academy forever… / I wonder if being taken care of by Louise and the others / is okay. {#ch9_ha_001}"
+    ha "Well, I can't stay here at the academy forever… It doesn't seem right to keep relying on Louise and the others.{#ch9_ha_001}"
     # JA[1826]: ハルナ：うん、いつまでもこの学院で……。 / ルイズさん達の世話になってるのも / どうかなって思って。
     # [SPRITE lay5 image=+429 → s 3 sad]
     # サイト：そんなこといったら、俺なんかルイズに / 召喚されて以来、なんだかんだでずっと / この学院のお世話になってるんだけど。  [voice 9305]
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch9_s_036"
-    s "Well, since I was summoned by Louise, / I've always been taken care of by this academy. {#ch9_s_041}"
+    s "If you put it that way, I've been living off the academy ever since Louise summoned me.{#ch9_s_041}"
     # JA[9305]: サイト：そんなこといったら、俺なんかルイズに / 召喚されて以来、なんだかんだでずっと / この学院のお世話になってるんだけど。
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。 / お世話になって当然よ。 / でも、私はそうじゃないから……。  [voice 1827]
     voice "ch9_ha_002"
-    ha "But you're Louise's familiar, Saito — of course you're taken care of. But I'm not… {#ch9_ha_002}"
+    ha "But you're Louise's familiar, Hiraga-kun. Of course they'd look after you. I'm not, though…{#ch9_ha_002}"
     # JA[1827]: ハルナ：平賀くんはルイズさんの使い魔じゃない。 / お世話になって当然よ。 / でも、私はそうじゃないから……。
     # [SPRITE lay5 image=+390 → s 1]
     # サイト：そりゃそうなんだけどさ……。 / 俺達、この世界でたぶん２人だけの / 日本人じゃないか。  [voice 9306]
     $ show_sprites(("ha 1", "s 1"))
     voice "ch9_s_037"
-    s "Well, that's true… / But we're probably the only two Japanese / in this world. {#ch9_s_042}"
+    s "Well, sure… But we're probably the only two people from Japan in this world.{#ch9_s_042}"
     # JA[9306]: サイト：そりゃそうなんだけどさ……。 / 俺達、この世界でたぶん２人だけの / 日本人じゃないか。
     # サイト：それに、お互いのことを知らない / 間柄でもないんだしさ……。 / だから、学院で働くとかすれば……。  [voice 9307]
     voice "ch9_s_038"
-    s "Besides, we're not strangers to each other. / So maybe I should work here… {#ch9_s_043}"
+    s "Besides, it's not like we're strangers… Maybe you could find work here at the academy…{#ch9_s_043}"
     # JA[9307]: サイト：それに、お互いのことを知らない / 間柄でもないんだしさ……。 / だから、学院で働くとかすれば……。
     # [SPRITE lay7 image=+959 → ha 1 shy]
     # ハルナ：あのね、平賀くん……。 / 私、スカウトされちゃったんだ。  [voice 1828]
     $ show_sprites(("ha 1 shy", "s 1"))
     voice "ch9_ha_003"
-    ha "Hey, Saito… / I got scouted, you know. {#ch9_ha_003}"
+    ha "You see, Hiraga-kun… I've been scouted.{#ch9_ha_003}"
     # JA[1828]: ハルナ：あのね、平賀くん……。 / 私、スカウトされちゃったんだ。
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：ス、スカウトって、なんの？  [voice 9308]
     $ show_sprites(("ha 1 shy", "s 1 sad"))
     voice "ch9_s_039"
-    s "S-scouted? What's that? {#ch9_s_044}"
+    s "S-scouted? For what?{#ch9_s_044}"
     # JA[9308]: サイト：ス、スカウトって、なんの？
     # [SPRITE lay7 image=+953 → ha 1 happy]
     # ハルナ：劇団よ、劇団。  [voice 1829]
     $ show_sprites(("ha 1 happy", "s 1 sad"))
     voice "ch9_ha_004"
-    ha "Theater, the theater. {#ch9_ha_004}"
+    ha "A theater troupe!{#ch9_ha_004}"
     # JA[1829]: ハルナ：劇団よ、劇団。
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：劇団って、あのウェザリーの劇団は / もうなくなったんだろ？  [voice 9309]
     $ show_sprites(("ha 1 happy", "s 3 sad"))
     voice "ch9_s_040"
-    s "Theater? I mean, isn't Weatherby's theater / out of business? {#ch9_s_045}"
+    s "A troupe? Didn't Weatherby's troupe break up?{#ch9_s_045}"
     # JA[9309]: サイト：劇団って、あのウェザリーの劇団は / もうなくなったんだろ？
     # ハルナ：違うの。 / あの劇を見てくれた別の劇団の人が、 / 私のことを気に入ってスカウトしてくれたのよ。  [voice 1830]
     voice "ch9_ha_005"
-    ha "No. Another theater troupe saw that play / and scouted me because they liked me. {#ch9_ha_005}"
+    ha "No, someone from another troupe saw the play and liked my performance enough to offer me a spot.{#ch9_ha_005}"
     # JA[1830]: ハルナ：違うの。 / あの劇を見てくれた別の劇団の人が、 / 私のことを気に入ってスカウトしてくれたのよ。
     # ハルナ：この際、いい機会だから、その劇団のお世話に / なろうと思ってね。  [voice 1831]
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch9_ha_006"
-    ha "This is a good opportunity, / so I'm going to join that troupe. {#ch9_ha_006}"
+    ha "This is a good opportunity, so I'm going to join that troupe.{#ch9_ha_006}"
     # JA[1831]: ハルナ：この際、いい機会だから、その劇団のお世話に / なろうと思ってね。
     # [SPRITE lay5 image=+396 → s 1 sad]
     # サイト：でもさ、劇団の世話になるってことは、 / 他の街への公演に出ることだってあるんだよな？  [voice 9310]
     $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch9_s_041"
-    s "But being in a troupe means / there might be performances in other towns, right? {#ch9_s_046}"
+    s "But being in a troupe means there might be performances in other towns, right?{#ch9_s_046}"
     # JA[9310]: サイト：でもさ、劇団の世話になるってことは、 / 他の街への公演に出ることだってあるんだよな？
     # [SPRITE lay7 image=+957 → ha 1 sad]
     # ハルナ：うん、そうだね。 / 平賀くんとは会うことが少なく / なっちゃいそうだけどね。  [voice 1832]
     $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch9_ha_007"
-    ha "Yeah. We probably won't see each other / as much anymore. {#ch9_ha_007}"
+    ha "Yeah. I guess I won't get to see you as often, Hiraga-kun.{#ch9_ha_007}"
     # JA[1832]: ハルナ：うん、そうだね。 / 平賀くんとは会うことが少なく / なっちゃいそうだけどね。
     # ハルナ：でもね、私は楽しみにしてるんだ。 / この世界のいろんな街を見て回ることが / できるから。  [voice 1833]
     $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch9_ha_008"
-    ha "But I'm looking forward to it. / I can see all sorts of towns in this world. {#ch9_ha_008}"
+    ha "But I'm looking forward to it. I can see all sorts of towns in this world.{#ch9_ha_008}"
     # JA[1833]: ハルナ：でもね、私は楽しみにしてるんだ。 / この世界のいろんな街を見て回ることが / できるから。
     # ハルナ：ひょっとすると、日本へ戻るためのきっかけ / だって見つかるかもしれない。  [voice 1834]
     voice "ch9_ha_009"
@@ -537,13 +537,13 @@ label ch9_scene_430:
     # ハルナ：だから平賀くん……。 / 良かったら、私のこと応援していてね。  [voice 1835]
     $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch9_ha_010"
-    ha "So, Saito… / If you're willing, please support me. {#ch9_ha_010}"
+    ha "So, Hiraga-kun… Will you cheer me on?{#ch9_ha_010}"
     # JA[1835]: ハルナ：だから平賀くん……。 / 良かったら、私のこと応援していてね。
     # [SPRITE lay5 image=+392 → s 1 happy]
     # サイト：ああ、もちろんだとも！ / それから、日本へ帰る方法、 / お互いに頑張って見つけだそうぜ。  [voice 9312]
     $ show_sprites(("ha 1 happy", "s 1 happy"))
     voice "ch9_s_043"
-    s "Ah, of course! / Let's both do our best / to find a way back to Japan. {#ch9_s_048}"
+    s "Ah, of course! Let's both do our best to find a way back to Japan.{#ch9_s_048}"
     # JA[9312]: サイト：ああ、もちろんだとも！ / それから、日本へ帰る方法、 / お互いに頑張って見つけだそうぜ。
     # ハルナ：うん！  [voice 1836]
     voice "ch9_ha_011"
@@ -557,13 +557,13 @@ label ch9_scene_430:
     $ fade_fx("sky", type="cg")
     # サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）  [null]
 
-    th "Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.{#ch9_s_049}"
+    th "After all that, Weatherby lifted the spell on Haruna… the one that had put her under Akina's control.{#ch9_s_049}"
     # JA[null]: サイト：（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）
     # サイト：（それから、アキナが再び現れることも /　なくなり……）  [null]
     th "And Akina never appeared again…{#ch9_s_050}"
     # JA[null]: サイト：（それから、アキナが再び現れることも /　なくなり……）
     # サイト：（春奈は何もしらないまま事件は終わること /　になった）  [null]
-    th "The incident ended without Haruna / knowing anything at all.{#ch9_s_051}"
+    th "It was all over, and Haruna was none the wiser.{#ch9_s_051}"
     # JA[null]: サイト：（春奈は何もしらないまま事件は終わること /　になった）
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
@@ -591,36 +591,36 @@ label ch9_scene_430:
     # アンриетта：せめて最後に会いたかったのに、 / 残念ですわ。  [voice 450]
     $ show_sprites(("h 4 sad", "s 1"))
     voice "ch9_h_024"
-    h "I wished I could meet her one last time. {#ch9_h_024}"
+    h "What a shame. I'd hoped to see her one last time.{#ch9_h_024}"
     # JA[450]: アンリエッタ：せめて最後に会いたかったのに、 / 残念ですわ。
     # [SPRITE lay8 image=+797 → h 2]
     # アンриетта：彼女にもお礼と謝罪を述べたかったのですが、 / 旅立ってしまったのでは仕方ありませんね。  [voice 451]
     $ show_sprites(("h 4", "s 1"))
     voice "ch9_h_025"
-    h "I wanted to thank and apologize to her, / but she's already left. {#ch9_h_025}"
+    h "I wanted to thank her and apologize, but now that she's left, there's nothing to be done.{#ch9_h_025}"
     # JA[451]: アンリエッタ：彼女にもお礼と謝罪を述べたかったのですが、 / 旅立ってしまったのでは仕方ありませんね。
     # [SPRITE lay8 image=+803 → h 2 sad]
     # アンриетта：それに、今回の件では、 / 皆の功に報いることができないのが、 / なにより心苦しいですわ。  [voice 452]
     $ show_sprites(("h 4 sad", "s 1"))
     voice "ch9_h_026"
-    h "Besides, I can't reward everyone for what they've done, / which pains me most of all. {#ch9_h_026}"
+    h "What pains me most is that I can't reward you all for what you've done.{#ch9_h_026}"
     # JA[452]: アンриетта：それに、今回の件では、 / 皆の功に報いることができないのが、 / なにより心苦しいですわ。
     # [SPRITE lay5 hide]
     # [SPRITE lay1 image=+304 → l 1 happy]
     # ルイズ：それこそ仕方ありませんわ。 / 表だってしまっては問題があることを / 全員承知してますから。  [voice 4885]
     $ show_sprites(("h 4 sad", "l 1 happy"))
     voice "ch9_l_003"
-    l "Of course it can't be helped. / Everyone knows it's a problem / if it becomes public. {#ch9_l_001}"
+    l "That can't be helped. We all know what trouble it would cause if word got out.{#ch9_l_001}"
     # JA[4885]: ルイズ：それこそ仕方ありませんわ。 / 表だってしまっては問題があることを / 全員承知してますから。
     # [SPRITE lay1 image=+302 → l 1]
     # ルイズ：それでなくても、ウェザリーや、ハルナの件。 / それに虚無の件と極秘事項が目白押しです。  [voice 4886]
     $ show_sprites(("h 4 sad", "l 1"))
     voice "ch9_l_004"
-    l "And then there's Weatherby, Haruna, / the Void matter and classified business — / it's all piled up. {#ch9_l_002}"
+    l "Between Weatherby, Haruna and the Void, we already have more than enough secrets to keep.{#ch9_l_002}"
     # JA[4886]: ルイズ：それでなくても、ウェザリーや、ハルナの件。 / それに虚無の件と極秘事項が目白押しです。
     # ルイズ：貴族は民を守るために存在するもの。 / それはみんなが理解していることです。  [voice 4887]
     voice "ch9_l_005"
-    l "Nobles exist to protect the common folk. / Everyone understands that. {#ch9_l_003}"
+    l "Nobles exist to protect the common folk. Everyone understands that.{#ch9_l_003}"
     # JA[4887]: ルイズ：貴族は民を守るために存在するもの。 / それはみんなが理解していることです。
     # [SPRITE lay1 hide]
     $ show_sprites(("h 2 sad", "s 1"))
@@ -628,17 +628,17 @@ label ch9_scene_430:
     # サイト：俺も構いませんよ。 / 事情は分かってますから。  [voice 9314]
     $ show_sprites(("h 4 sad", "s 1"))
     voice "ch9_s_045"
-    s "I don't mind either. / I understand the situation. {#ch9_s_053}"
+    s "I don't mind either. I understand the situation.{#ch9_s_053}"
     # JA[9314]: サイト：俺も構いませんよ。 / 事情は分かってますから。
     # アンриетта：それではわたくしが心苦しいというもの。  [voice 453]
     voice "ch9_h_027"
-    h "Then I feel sorry myself. {#ch9_h_027}"
+    h "Even so, it weighs on my conscience.{#ch9_h_027}"
     # JA[453]: アンриетта：それではわたくしが心苦しいというもの。
     # [SPRITE lay8 image=+797 → h 2]
     # アンриетта：せめて、使い魔さんには、 / 個人としてのわたくしにできることを / 褒美としたいと思います。  [voice 454]
     $ show_sprites(("h 4", "s 1"))
     voice "ch9_h_028"
-    h "At least for you, my familiar, / I'd like to offer / what I can do for you personally. {#ch9_h_028}"
+    h "At least let me offer you a personal reward, Mr. Familiar.{#ch9_h_028}"
     # JA[454]: アンриетта：せめて、使い魔さんには、 / 個人としてのわたくしにできることを / 褒美としたいと思います。
     # [SPRITE lay8 image=+799 → h 2 happy]
     # アンриетта：受け取っていただけますか？  [voice 455]
@@ -650,7 +650,7 @@ label ch9_scene_430:
     # サイト：え？ / いや、そんなに気使わないで……。  [voice 9315]
     $ show_sprites(("h 4 happy", "s 3 sad"))
     voice "ch9_s_046"
-    s "Huh? / No, don't go to so much trouble… {#ch9_s_054}"
+    s "Huh? No, don't go to so much trouble…{#ch9_s_054}"
     # JA[9315]: サイト：え？ / いや、そんなに気使わないで……。
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
@@ -669,7 +669,7 @@ label ch9_scene_430:
     s "Huh? {#ch9_s_055}"
     # JA[9316]: サイト：え？
     # サイト：（このやわらかいものは一体……）  [null]
-    th "What in the world is this soft thing…{#ch9_s_056}"
+    th "What's this…? It's so soft…{#ch9_s_056}"
     # JA[null]: サイト：（このやわらかいものは一体……）
     # [SPRITE lay5 hide]
     $ show_sprites(None)
@@ -680,11 +680,11 @@ label ch9_scene_430:
     $ dissolve_fx("h_kiss_3", type="cg")
     # ルイズ：え……ええーっ！？ / ひ、姫さま、ききききききキスなんてそんなっ！  [voice 4888]
     voice "ch9_l_006"
-    l "Eh… ee-?! P-Princess! A k-k-k-k-k-kiss! Such a thing, no! {#ch9_l_004}"
+    l "Wha… WHAAAT?! Y-Your Majesty! A k-k-k-kiss?! How could you?!{#ch9_l_004}"
     # JA[4888]: ルイズ：え……ええーっ！？ / ひ、姫さま、ききききききキスなんてそんなっ！
     # ルイズ：しかも……。 / 唇に……。  [voice 4889]
     voice "ch9_l_007"
-    l "And… / on the lips… {#ch9_l_005}"
+    l "And… on the lips…{#ch9_l_005}"
     # JA[4889]: ルイズ：しかも……。 / 唇に……。
     # [SPRITE lay5 hide]
     # [SPRITE lay1 hide]
@@ -704,7 +704,7 @@ label ch9_scene_430:
     # サイト：たっ、たっ、足りるもなにも、ええー！  [voice 9317]
     $ show_sprites(("h 4 shy", "s 3 angry"))
     voice "ch9_s_048"
-    s "E-enough?! I-It's enough already—! {#ch9_s_058}"
+    s "E-e-enough?! What do you mean, enough?! Whaaa?!{#ch9_s_058}"
     # JA[9317]: サイト：たっ、たっ、足りるもなにも、ええー！
     # [BGM bgm stop=1000] → fadeout
     stop music fadeout 1.0
@@ -717,19 +717,19 @@ label ch9_scene_430:
     # ルイズ：サイトっ！！ / このバカ犬。 / 一体、姫さまに何をしたのよ！  [voice 4890]
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch9_l_008"
-    l "Saito!! / You stupid dog. / What on earth did you do to the Princess?! {#ch9_l_006}"
+    l "Saito!! You stupid dog! What on earth did you do to Her Majesty?!{#ch9_l_006}"
     # JA[4890]: ルイズ：サイトっ！！ / このバカ犬。 / 一体、姫さまに何をしたのよ！
     # [SPRITE lay5 image=+394 → s 1 angry]
     # サイト：なにもしてねーって！？ / いやその前に、その手に持った杖はなに！？  [voice 9318]
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch9_s_049"
-    s "I didn't do anything!? / But before that, what's that wand in your hand?! {#ch9_s_059}"
+    s "I didn't do anything! Wait, what's with the wand?!{#ch9_s_059}"
     # JA[9318]: サイト：なにもしてねーって！？ / いやその前に、その手に持った杖はなに！？
     # [SPRITE lay1 image=+372 → l 2 angry]
     # ルイズ：ふふふ……。 / これは正義の罰を与える正義の杖！ / その罪深い魂を、これで浄化してあげるわ！  [voice 4891]
     $ show_sprites(("l 2 angry", "s 1 angry"))
     voice "ch9_l_009"
-    l "Fufu… / This is a righteous rod / that administers righteous punishment! / I'll purify your sinful soul with it! {#ch9_l_007}"
+    l "Heh heh heh… This is the wand of justice, here to deliver just punishment! With it I'll cleanse your sinful soul!{#ch9_l_007}"
     # JA[4891]: ルイズ：ふふふ……。 / これは正義の罰を与える正義の杖！ / その罪深い魂を、これで浄化してあげるわ！
     # [SPRITE lay5 image=+427 → s 3 angry]
     # サイト：うわ待てちょっとルイズやめれ！  [voice 9319]
@@ -744,7 +744,7 @@ label ch9_scene_430:
     # ルイズ：問答無用！  [voice 4892]
     $ show_sprites(("l 2 angry",))
     voice "ch9_l_010"
-    l "No questions asked! {#ch9_l_008}"
+    l "No arguments!{#ch9_l_008}"
     # JA[4892]: ルイズ：問答無用！
     # [SPRITE lay1 hide]
 
@@ -777,7 +777,7 @@ label ch9_scene_430:
     # WAIT waitTime(0, true)
     # サイト：おあーっ！  [voice 9320]
     voice "ch9_s_051"
-    s "Ooh! {#ch9_s_061}"
+    s "Aaaagh!{#ch9_s_061}"
     # JA[9320]: サイト：おあーっ！
     # [MSGOFF msgoff()] — msgoff()
     # [LAYER white image=+2, level=0]
@@ -805,13 +805,13 @@ label ch9_scene_430:
     # デルフリンガー：おい、姫さん。 / うちの相棒をからかうのも、 / 大概にしてほしいんだがね。  [voice 1221]
     $ show_sprites(("d 1 angry", "h 1 happy"))
     voice "ch9_d_001"
-    d "Hey, Princess. / I'd appreciate it if you / didn't tease my familiar. {#ch9_d_001}"
+    d "Hey, Princess. Go easy on my partner with all that teasing, will ya?{#ch9_d_001}"
     # JA[1221]: デルフリンガー：おい、姫さん。 / うちの相棒をからかうのも、 / 大概にしてほしいんだがね。
     # [SPRITE lay8 image=+764 → h 2]
     # アンриетта：あら。 / からかってなどいませんよ？  [voice 458]
     $ show_sprites(("d 1 angry", "h 1"))
     voice "ch9_h_032"
-    h "Oh. / I wasn't teasing. {#ch9_h_032}"
+    h "Oh? I wasn't teasing him.{#ch9_h_032}"
     # JA[458]: アンриетта：あら。 / からкаってなどいませんよ？
     # [SPRITE lay19 image=+946 → d 1 sad]
     # デルфリнгер：やれやれ。 / 相棒も難儀だねえ。  [voice 1222]

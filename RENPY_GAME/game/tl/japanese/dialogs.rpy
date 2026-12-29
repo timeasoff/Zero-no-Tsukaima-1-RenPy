@@ -24137,40 +24137,40 @@ translate japanese strings:
     old "…Huh? A-aaah!{#ch5_9_v8881}"
     new "……えっ？ひっ、ひぇぇぇっ！"
 
-    old "Morning came, huh? / I wonder if the Princess is all right…{#ch8_s_001}"
+    old "Morning already. I wonder if the princess is all right…{#ch8_s_001}"
     new "朝になっちまったな。 / お姫さま、大丈夫かな……。"
 
-    old "You were quite troubled yesterday… / …Maybe I'll go take a look.{#ch8_s_002}"
+    old "She was so upset yesterday. Maybe I should go check on her…{#ch8_s_002}"
     new "昨日、かなり悩んでたし。 / ……見にいってみるか。"
 
-    old "Princess, excuse me!{#ch8_s_003}"
+    old "Your Majesty, may I come in?{#ch8_s_003}"
     new "お姫さまー、失礼しますよー。"
 
-    old "Ah… my familiar.{#ch8_h_001}"
+    old "Oh… Sir Familiar.{#ch8_h_001}"
     new "あ……使い魔さん。"
 
-    old "Princess!? / You look so tired… / Did you not sleep after all?{#ch8_s_004}"
+    old "Your Majesty!? You look exhausted… Did you get any sleep at all?{#ch8_s_004}"
     new "お姫さま！？ / そんな疲れた顔して……。 / やっぱり寝てなかったんですか？"
 
-    old "No, I slept fine. / But I kept thinking about so many things…{#ch8_h_002}"
+    old "No, I slept well. But I've had so much on my mind…{#ch8_h_002}"
     new "いえ、ちゃんと寝ました。 / でも、いろいろなことを考えてしまって……。"
 
-    old "Can I really make both the country and its people happy?{#ch8_h_003}"
+    old "Is there really nothing I can do to bring prosperity to my country and happiness to my people?{#ch8_h_003}"
     new "わたくしは、国も民も幸せにできない / のでしょうか？"
 
-    old "It's just days spent clinging to my position and nothing more…{#ch8_h_004}"
+    old "Day after day, all I do is cling to my throne…{#ch8_h_004}"
     new "ただ、地位にしがみつくだけの日々……。"
 
-    old "Please pull yourself together, Princess.{#ch8_s_005}"
+    old "Please, pull yourself together, Your Majesty.{#ch8_s_005}"
     new "しっかりしてください、お姫さま。"
 
-    old "My familiar…{#ch8_h_005}"
+    old "Sir Familiar…{#ch8_h_005}"
     new "使い魔さん……。"
 
-    old "Please… / Take me away from here, somewhere, anywhere.{#ch8_h_006}"
+    old "Please… Take me away from here.{#ch8_h_006}"
     new "お願いです……。 / わたくしを、どこかに連れて行ってください。"
 
-    old "Huh!? / Princess!?{#ch8_s_006}"
+    old "Huh!? Your Majesty!?{#ch8_s_006}"
     new "へっ！？ / お姫さま！？"
 
     old "Please… anywhere but here…!{#ch8_h_007}"
@@ -24185,13 +24185,13 @@ translate japanese strings:
     old "Oh…!{#ch8_h_008}"
     new "ああ……！"
 
-    old "I can't put it well, but / shouldn't you not run away now? / I know it's tough.{#ch8_s_009}"
+    old "I don't know how to put this, but… do you really think this is the time to run away? I know it's hard.{#ch8_s_009}"
     new "うまく言えないけど、 / 今、逃げちゃだめなんじゃないですか？ / つらいだろうけど。"
 
     old "…{#ch8_h_009}"
     new "……。"
 
-    old "If you want, me or Louise / will listen to your complaints. / If there's anything I can do, just tell me.{#ch8_s_010}"
+    old "If you need to get something off your chest, Louise and I are here to listen. And if I can help, just give the order.{#ch8_s_010}"
     new "俺やルイズで良かったら / 泣き言くらい聞きますよ。 / 手伝えることがあったら、命令してください。"
 
     old "Understood. Where shall we go?{#ch8_s_011}"
@@ -24200,40 +24200,40 @@ translate japanese strings:
     old "Eh…?"
     new "え……？"
 
-    old "If the Princess is truly ready to throw everything away, I'll take you anywhere.{#ch8_s_012}"
+    old "If you're truly prepared to leave everything behind, I'll take you anywhere you want.{#ch8_s_012}"
     new "お姫さまが、本当に何もかも捨てる覚悟が / できてるなら、どこにでも連れて行きますよ。"
 
-    old "Resolution…?{#ch8_h_011}"
+    old "Prepared…{#ch8_h_011}"
     new "覚悟……。"
 
-    old "My familiar… thank you…{#ch8_h_012}"
+    old "Sir Familiar… Thank you…{#ch8_h_012}"
     new "使い魔さん……ありがとう……。"
 
-    old "But if you have that resolve, / can't you try again?{#ch8_s_013}"
+    old "But if you've got the courage to do that, couldn't you give it one more try?{#ch8_s_013}"
     new "でも、その覚悟があるなら、 / もう一度頑張れるんじゃないですか？"
 
     old "If only we could go to my hometown…{#ch8_s_014}"
     new "いっそ、俺の故郷に行けたら……。"
 
-    old "Your hometown…? / What's it like?{#ch8_h_013}"
+    old "Your hometown…? What's it like?{#ch8_h_013}"
     new "使い魔さんの、故郷……？ / どんなところでしょう？"
 
-    old "It's neither particularly good nor bad. / There are good people and bad people, / and not everyone is happy.{#ch8_s_015}"
+    old "It's nothing special, good or bad. Or maybe it's both. There are good people and bad people, and not everyone's happy.{#ch8_s_015}"
     new "特に良くも悪くもない、いや逆かな。 / 良い人もいれば悪い人もいて、 / みんながみんな幸せってわけでもない。"
 
-    old "I still want to go back, you see. / Haruna felt the same way.{#ch8_s_016}"
+    old "I still want to go back, you see. Haruna felt the same way.{#ch8_s_016}"
     new "それでも帰りたいんですけどね、俺。 / 春奈もそうだったし。"
 
     old "Haruna-san…{#ch8_h_014}"
     new "ハルナ、さん……。"
 
-    old "That's right… / That girl came from the same world as you, didn't she?{#ch8_h_015}"
+    old "That's right… That girl came from the same world as you, didn't she?{#ch8_h_015}"
     new "そう、そうでしたね……。 / あの娘も、あなたと同じ世界から / 来たのでしたね。"
 
-    old "Yes… / We'll be able to go back someday. / That's what we promised.{#ch8_s_017}"
+    old "Yes… We'll make it home someday. We just have to keep hoping.{#ch8_s_017}"
     new "はい……。 / いつか帰れるはずだ。 / あきらめないでいようって。"
 
-    old "That's what the two of us promised.{#ch8_s_018}"
+    old "That's what we promised each other.{#ch8_s_018}"
     new "そう、２人で約束したんです。"
 
     old "…{#ch8_h_016}"
@@ -24251,31 +24251,31 @@ translate japanese strings:
     old "Ugh… nnh… ugh, ugh…!{#ch8_h_019}"
     new "う……ふ、ううっ……うっ、うっ……！"
 
-    old "Ah, um… / P-Princess…!{#ch8_s_020}"
+    old "Uh, um… Y-Your Majesty…!{#ch8_s_020}"
     new "あ、ええと？ / お、お姫さま……っ！"
 
-    old "Good morning, Princess. / Are you feeling better? / Wait, Princess!?{#ch8_l_001}"
+    old "Good morning, Your Majesty. How are you feeling…? Your Majesty!?{#ch8_l_001}"
     new "おはようございます、姫さま。 / お加減は……。 / って、姫さまっ！？"
 
     old "Ah, n-no, this isn't what it looks like, Louise!{#ch8_s_021}"
     new "あ、こ、これは違うんだ、ルイズっ！"
 
-    old "Saito-o-o-o! / What did you do to the Princess!? / Tell me the truth!{#ch8_l_002}"
+    old "Saito-o-o-o! What did you do to the Princess!? Tell me the truth!{#ch8_l_002}"
     new "サイトぉぉぉっ！ / 姫さまに何したのー！？ / 正直に言ってごらんなさい。"
 
-    old "I'm telling you it's not like that! / I didn't do anything!{#ch8_s_022}"
+    old "I'm telling you it's not like that! I didn't do anything!{#ch8_s_022}"
     new "だから違うんだってー！ / 何もやってないって。"
 
     old "Uwaaah!{#ch8_s_023}"
     new "うぎゃー。"
 
-    old "Snore… snore…{#ch8_h_020}"
+    old "*breathes softly*{#ch8_h_020}"
     new "すう……すう……。"
 
-    old "She cried herself to sleep. / No matter how royal or queenly she is, / she's still just one person.{#ch8_s_024}"
+    old "She cried herself to sleep. Royal blood or not, even a queen is only human.{#ch8_s_024}"
     new "泣き疲れて、寝ちゃったか。 / いくら王家だ女王だなんていっても、 / やっぱり、１人の人間なんだな。"
 
-    old "There've been so many big incidents these past few months. / And being a queen is already such a heavy responsibility…{#ch8_l_003}"
+    old "It's been one crisis after another these past few months. As if being queen weren't enough of a burden…{#ch8_l_003}"
     new "この数ヶ月、大事件が立て続きに起きてたしね。 / 女王ってだけでも、大変な責務だって / いうのに……。"
 
     old "Kyaa!{#ch8_l_004}"
@@ -24284,7 +24284,7 @@ translate japanese strings:
     old "Damn it, it's starting!{#ch8_s_025}"
     new "くそ、始まったか！"
 
-    old "I heard the army's heading for the fortresses, / but it looks like they're struggling.{#ch8_l_005}"
+    old "I heard the army was on its way to the gun batteries. Sounds like they're having a hard time, just as I feared.{#ch8_l_005}"
     new "軍が、各砲台に向かっているって / 聞いてはいたけど、やっぱり苦戦してるようね。"
 
     old "Kirche said she got intel from the Musketeers earlier.{#ch8_l_006}"
@@ -24293,13 +24293,13 @@ translate japanese strings:
     old "Then let's hear it and decide what to do next.{#ch8_s_026}"
     new "それじゃ、その話を聞いたうえで / 今後の行動を決めようか。"
 
-    old "Right. / Let's have Siesta stay with the Princess.{#ch8_l_007}"
+    old "Right. Let's have Siesta stay with the Princess.{#ch8_l_007}"
     new "そうね。 / 姫さまには、シエスタについてて / もらいましょう。"
 
     old "Got it. I'll tell Siesta.{#ch8_s_027}"
     new "分かった。 / シエスタにそう伝えてくるよ。"
 
-    old "I heard the Musketeers moved quickly to secure the cannons, / but the difference in numbers is too great, / so they're just barely holding the line.{#ch8_k_001}"
+    old "Apparently the Musketeers moved in right away to capture the cannons across the city, but they're so badly outmatched they can barely hold their ground.{#ch8_k_001}"
     new "各所の大砲に対して、いちはやく銃士隊が / 制圧に動いたそうだけど、戦力差がありすぎて、 / こうちゃく状態に持ち込むのが精一杯だそうよ。"
 
     old "And on top of that…{#ch8_k_002}"
@@ -24311,31 +24311,31 @@ translate japanese strings:
     old "Terrible news.{#ch8_k_003}"
     new "とびきりのね。"
 
-    old "The Reconquista air fleet has started moving toward Tristain. / That's from the Far-Seer mages.{#ch8_k_004}"
+    old "The Reconquista air fleet has started moving toward Tristain. That's from the Far-Seer mages.{#ch8_k_004}"
     new "レコン・キスタ軍の空中艦隊が、 / トリステインをめざして動き始めたって。 / 遠見の魔術師隊からの報告よ。"
 
-    old "What do you mean!?{#ch8_l_009}"
+    old "What!?{#ch8_l_009}"
     new "なんですって！？"
 
-    old "As things stand, it's dangerous to move the Tristain fleet. / The capital's surrounded by fortresses…{#ch8_m_001}"
+    old "As things stand, even moving Tristain's fleet would be dangerous. The capital's surrounded by gun batteries…{#ch8_m_001}"
     new "今のままでは、トリステインの艦隊を / 動かすのも危険な状態ね。 / 王都がここまで砲台に囲まれては……。"
 
-    old "At the very least, / we need to do something about the fortresses before the Reconquista fleet arrives!{#ch8_m_002}"
+    old "We've got to deal with those batteries before the Reconquista fleet gets here, at the very least!{#ch8_m_002}"
     new "せめて、レコン・キスタの艦隊が来るまでに、 / 砲台を何とかしないと！"
 
-    old "Damn. / They're that well-prepared…{#ch8_s_028}"
+    old "Damn it. They really thought of everything…{#ch8_s_028}"
     new "くそっ。 / ここまで用意周到とは……。"
 
     old "What should we do…{#ch8_l_010}"
     new "どうすればいいの……。"
 
-    old "Um, everyone.{#ch8_si_001}"
+    old "Um, everyone…?{#ch8_si_001}"
     new "あの、みなさん。"
 
     old "Siesta, what's wrong?{#ch8_s_029}"
     new "シエスタ、どうしたんだ？"
 
-    old "Her Majesty seemed to have settled down and gone to rest, / so I came to let you know…{#ch8_si_002}"
+    old "Her Majesty seems to have calmed down and fallen asleep. I thought I should let you know…{#ch8_si_002}"
     new "女王陛下が落ち着いて、 / お休みになられたようなので、 / お知らせに……。"
 
     old "Ah, thanks, Siesta.{#ch8_s_030}"
@@ -24353,31 +24353,31 @@ translate japanese strings:
     old "Siesta?{#ch8_l_011}"
     new "シエスタ？"
 
-    old "Because war is starting, right? / Houses will burn and lots of people will die!?{#ch8_si_005}"
+    old "But there's going to be a war, isn't there? Homes will burn! Think of all the people who'll die!{#ch8_si_005}"
     new "だって、戦争が始まるんですよ？ / 家が焼けて、人がいっぱい死ぬんですよ！？"
 
-    old "Let's go back to the academy quickly! / It should be safer there, right? / So…!{#ch8_si_006}"
+    old "Let's go back to the academy quickly! It should be safer there, right? So…!{#ch8_si_006}"
     new "早く、学院に戻りましょう！ / あそこなら、ここと違って安全なんでしょう？ / だったら……！"
 
-    old "I can't do that. / I can't just leave these people behind. / If there's something I can do, I want to try.{#ch8_s_032}"
+    old "I can't do that. I can't just leave these people behind. If there's something I can do, I want to try.{#ch8_s_032}"
     new "それはできないよ。 / この街の人達を放っておいていけないよ。 / 何かできることがあったらしたいと思うんだ。"
 
-    old "You're right… / Sorry, I said something stupid.{#ch8_si_007}"
+    old "You're right… Sorry, I said something stupid.{#ch8_si_007}"
     new "そうですよね……。 / すみません、変なこと言って。"
 
-    old "Then for now, / let's escort the Princess back to the castle when she wakes up.{#ch8_l_012}"
+    old "Then our first job is to escort the princess back to the castle as soon as she wakes up.{#ch8_l_012}"
     new "それじゃとりあえず、 / 姫さまが目を覚ましたら、城まで護衛しましょう。"
 
-    old "I know it's dangerous, / but nothing will move without the queen.{#ch8_l_013}"
+    old "I know it's dangerous, but without the queen, everything's at a standstill.{#ch8_l_013}"
     new "危険なのは分かるけど、女王がいないことには、 / 何も動かないわ。"
 
     old "Agreed.{#ch8_k_005}"
     new "賛成。"
 
-    old "Then, dismissed.{#ch8_l_014}"
+    old "All right, let's split up.{#ch8_l_014}"
     new "じゃあ、解散ね。"
 
-    old "Phew… / Take the Princess to the castle, and then… / What will happen, I wonder.{#ch8_s_033}"
+    old "Phew… We'll get the princess back to the castle, and then… What happens next?{#ch8_s_033}"
     new "ふう……。 / お姫さまを城まで送って、その後か……。 / 一体どうなるんだろう。"
 
     old "Princess…?{#ch8_s_034}"
@@ -24386,10 +24386,10 @@ translate japanese strings:
     old "Mm… hmm…"
     new "う、ん……。"
 
-    old "Careful, let's be quiet so we don't wake her.{#ch8_s_035}"
+    old "Oops. Better keep quiet so I don't wake her.{#ch8_s_035}"
     new "おっと、起こさないように静かにしないとな。"
 
-    old "Looking at her like this, she's really just an ordinary girl. / But she carries a nation on her back. / That's tough, huh.{#ch8_s_036}"
+    old "She looks like any other girl asleep like this. And yet she's got the weight of an entire country on her shoulders. That can't be easy.{#ch8_s_036}"
     new "こうしてると、本当にただの女の子だよな。 / でも、彼女が国を背負ってる。 / そりゃ大変だよな。"
 
     old "Mm…{#ch8_h_022}"
@@ -24402,112 +24402,112 @@ translate japanese strings:
     new "せめて、少しでもお姫さまのお役に立つことが / あればいいのにな……。"
 
 
-    old "Ah… where is this…? / Right, it's an inn…{#ch8_h_024}"
+    old "Oh… Where am I…? That's right, we're at the inn…{#ch8_h_024}"
     new "あ……ここ、は……。 / そう、宿屋でしたわね……。"
 
-    old "Oh, you're awake. / Good morning, Princess. / Although it's already evening.{#ch8_s_039}"
+    old "Oh, you're awake. Good morning, Your Majesty. Though it's evening already.{#ch8_s_039}"
     new "あ、起きたんすね。 / お姫さま、おはようございます。 / ってもう夕方ですけど。"
 
-    old "Ah, w-wait…!?{#ch8_h_025}"
+    old "Um, I… I…!?{#ch8_h_025}"
     new "あ、あの、あのっ……！？"
 
-    old "Wait, you've been here the whole time!?{#ch8_h_026}"
+    old "Sir Familiar, have you been here the whole time!?{#ch8_h_026}"
     new "あのっ、使い魔さんずっといたんですか！？"
 
-    old "Yes, I'm your guard. / I've been here the whole time.{#ch8_s_040}"
+    old "Yes, I'm here to guard you. I've been here the whole time.{#ch8_s_040}"
     new "ええ、護衛ですから。 / ずっといましたよ。"
 
-    old "The whole time, you… w-wait…!{#ch8_h_027}"
+    old "The whole time…? But, um…!{#ch8_h_027}"
     new "ずっと、って、その、あの……っ！"
 
-    old "Ah, no, I absolutely didn't do anything while you were sleeping. / That's not what a guard does.{#ch8_s_041}"
+    old "Oh, no, I swear I didn't do anything to you while you were asleep! What kind of guard would do that?{#ch8_s_041}"
     new "あ、いや、寝てる間に何かしたとか / 絶対ないですよ。 / そんなことは護衛じゃないし。"
 
-    old "Of course, I did think your sleeping face was cute. / But, you know, just a thought.{#ch8_s_042}"
+    old "I mean, sure, I thought you looked cute asleep, but, well… that's all.{#ch8_s_042}"
     new "もちろん、寝顔が可愛いなぁ。 / とか思ったりはしましたけど、 / まあ、そういう感じで。"
 
     old "Hehe.{#ch8_h_028}"
     new "ふふっ。"
 
-    old "W-what's wrong? / Was something wrong?{#ch8_s_043}"
+    old "W-what is it? Did I say something funny?{#ch8_s_043}"
     new "ど、どうしました？ / 何かおかしかったですか？"
 
-    old "No. / May I ask you one thing?{#ch8_h_029}"
+    old "No. May I ask you one thing?{#ch8_h_029}"
     new "いいえ。 / ひとつ、お聞きしてよろしいですか？"
 
     old "What is it?{#ch8_s_044}"
     new "なんでしょう。"
 
-    old "Saito-san, you don't hold back much around me, the Queen. / Why is that?{#ch8_h_030}"
+    old "Saito-san, you seem quite at ease with me, even though I'm the queen. Why is that?{#ch8_h_030}"
     new "サイトさんは、女王であるわたくしに / あまり遠慮はしないのですね。 / なぜですか？"
 
-    old "Because you're cute, Princess…{#ch8_s_045}"
+    old "Because you looked so cute, Your Majesty…{#ch8_s_045}"
     new "だって、お姫さまがかわいかったし……。"
 
-    old "Eh.{#ch8_h_031}"
+    old "Oh!{#ch8_h_031}"
     new "えっ。"
 
-    old "N-no, that's not it. / You just seem like an ordinary girl to me… / And so…{#ch8_s_046}"
+    old "N-no, that's not it. You just seem like an ordinary girl to me… And so…{#ch8_s_046}"
     new "い、いや、そういうわけじゃないんですけど、 / なんか、普通の女の子に思えて……。 / それで……。"
 
     old "Because you're human, just like me.{#ch8_s_047}"
     new "お姫さまも同じ人間だし。"
 
-    old "Same… human…?{#ch8_h_032}"
+    old "Human… just like you…?{#ch8_h_032}"
     new "同じ、人間……？"
 
-    old "That's right. / You're a queen and a mage, but / you're still human, aren't you?{#ch8_s_048}"
+    old "That's right. You're a queen and a mage, sure, but we're both human, aren't we?{#ch8_s_048}"
     new "そうですよ。 / お姫さまは、そりゃ女王様で魔法使いですけど、 / 人間なのは同じじゃないですか。"
 
-    old "You're not a god, after all. / Is there really a need / to emphasize your status so much?{#ch8_s_049}"
+    old "You're not a goddess, after all. Do we really need to make such a big deal of rank?{#ch8_s_049}"
     new "別に神様じゃないんだから、 / そこまで身分を強調する必要はないんじゃない / ですか？"
 
     old "I'm just acting normal, that's all.{#ch8_s_050}"
     new "なんとなく普通にしてるだけですよ。"
 
-    old "Just… like that? / You don't have any deeper reason?{#ch8_h_033}"
+    old "Just… like that? You don't have any deeper reason?{#ch8_h_033}"
     new "なんとなく……なのですか？ / もっとこう、考えがあるのではなくて？"
 
-    old "I'm not thinking about anything at all. / So I guess I just naturally treat you like an ordinary girl.{#ch8_s_051}"
+    old "I haven't given it any thought at all. Maybe that's why I just treat you like any other girl.{#ch8_s_051}"
     new "なーんにも考えてないです。 / だから、自然と普通の女の子扱い / しちゃうのかな。"
 
-    old "That's right. / You're from another world, after all.{#ch8_h_034}"
+    old "Of course. You're from another world, Sir Familiar.{#ch8_h_034}"
     new "そうでしたね。 / 使い魔さんは他の世界の方でしたね。"
 
-    old "Ah, that's not to say I don't respect you. / In fact, I admire you.{#ch8_s_052}"
+    old "Ah, that's not to say I don't respect you. In fact, I admire you.{#ch8_s_052}"
     new "あ、だからと言って、別にお姫さまを / 軽んじてるってわけじゃないです。 / むしろ尊敬してます。"
 
     old "Thank you.{#ch8_h_035}"
     new "ありがとうございます。"
 
-    old "Ah, no…{#ch8_s_053}"
+    old "Oh, it's nothing…{#ch8_s_053}"
     new "あ、いえ……。"
 
-    old "But did you know?{#ch8_h_036}"
+    old "But do you know something?{#ch8_h_036}"
     new "でも、知っていますか？"
 
-    old "In Tristain, / watching the Queen sleep like that / is considered extremely rude.{#ch8_h_037}"
+    old "Here in Tristain, watching the queen sleep for so long is considered extremely rude.{#ch8_h_037}"
     new "ここトリステインでは、 / 女王の寝顔をずっと見ていたなど、 / 大変に無礼な行為なのですよ。"
 
     old "Er, ah, yes.{#ch8_s_054}"
     new "え、あ、はい。"
 
-    old "No matter how unfamiliar you are with our customs, / it's not excusable. / Reflect on your behavior.{#ch8_h_038}"
+    old "Even if you're unfamiliar with our customs, that's no excuse. I hope you'll give some thought to your conduct.{#ch8_h_038}"
     new "いくらこの世界の生活習慣を知らないとはいえ、 / 許されることではありません。 / 反省してください。"
 
-    old "Y-yes. / I'm sorry.{#ch8_s_055}"
+    old "Y-yes. I'm sorry.{#ch8_s_055}"
     new "は、はい。 / すみませんでした。"
 
     old "Are you really listening?{#ch8_h_039}"
     new "ちゃんと聞いているのですか？"
 
-    old "Y-yes. / I'm listening.{#ch8_s_056}"
+    old "Y-yes. I'm listening.{#ch8_s_056}"
     new "は、はい。 / 聞いてます。"
 
     old "Really?{#ch8_h_040}"
     new "本当に？"
 
-    old "I'm telling you the truth. / You don't need to press me so hard…{#ch8_s_057}"
+    old "I really am! You don't have to get quite so close…{#ch8_s_057}"
     new "本当ですってば。 / そんなに詰め寄らなくても……。"
 
     old "Mwah. {#ch8_h_041}"
@@ -24516,49 +24516,49 @@ translate japanese strings:
     old "Eh? {#ch8_s_058}"
     new "えっ？"
 
-    old "Hehe, you have an opening, Saito-san. That's not knight-like. {#ch8_h_042}"
+    old "Hehe, caught you off guard, Saito-san. What kind of knight lets that happen?{#ch8_h_042}"
     new "うふふ、隙あり、ですよサイトさん。そんな風では騎士失格です。"
 
-    old "Eh… Eh, eeh!? {#ch8_s_059}"
+    old "W-wait… WHAAAT?!{#ch8_s_059}"
     new "え……ええっ、えええー！？"
 
     old "… "
     new "……。"
 
-    old "Saaai～to～!! {#ch8_l_015}"
+    old "Saaaiiitooo!!{#ch8_l_015}"
     new "サ～イ～ト～！！"
 
-    old "What? Now's not the time for that. {#ch8_s_060}"
+    old "What is it? I'm kind of busy right now.{#ch8_s_060}"
     new "なんだよ、今それどころじゃないよ。"
 
-    old "…Eh? That voice just now…? {#ch8_s_061}"
+    old "…Huh? Wait, that voice…{#ch8_s_061}"
     new "……え？今の声は、あれ？"
 
-    old "Hah!? There's a killing intent behind me! {#ch8_s_062}"
+    old "Yikes! I can practically feel the murderous glare burning into my back!{#ch8_s_062}"
     new "はッ！？背後にものすごい殺気が！"
 
-    old "I did, I reflected… {#ch8_s_064}"
+    old "Yes, yes, I've learned my lesson…{#ch8_s_064}"
     new "しました、反省しました……。"
 
-    old "You idiot, no matter how much I tell you, you keep wandering without limit…! {#ch8_l_016}"
+    old "You idiot! How many times have I told you?! You just have to chase after every girl you see…!{#ch8_l_016}"
     new "あんたってバカは、いくら言ってきかせても見境なしにふらふらと……！"
 
-    old "L-Louise!? W-Wait! That's not it, this is! {#ch8_s_063}"
+    old "L-Louise?! W-wait! It's n-not what it looks like!{#ch8_s_063}"
     new "る、ルイズっ！？ま、待て！ちちがうんだ、これは！"
 
-    old "You… stupid familiar～!! {#ch8_l_017}"
+    old "You… idiot of a familiar!!{#ch8_l_017}"
     new "この……バカ使い魔ぁーっ！！"
 
-    old "Well, have you reflected a little? {#ch8_l_018}"
+    old "Well? Have you learned your lesson yet?{#ch8_l_018}"
     new "どう、少しは反省した？"
 
-    old "Honestly, you're so careless and thoughtless… {#ch8_l_019}"
+    old "Honestly, I can't take my eyes off you for a second…{#ch8_l_019}"
     new "まったく、油断も隙もないんだから……。"
 
     old "So, what is it, Louise? {#ch8_h_044}"
     new "それで、どうしたのですかルイズ？"
 
-    old "Yes. Actually, I came to ask for the Princess's permission. {#ch8_l_020}"
+    old "Oh, yes. Your Majesty, I came to ask your permission.{#ch8_l_020}"
     new "ああ、そうです。実は、姫さまにご許可をいただきたいと思いまして、参りました。"
 
     old "Permission? What for? {#ch8_h_045}"
@@ -24567,10 +24567,10 @@ translate japanese strings:
     old "Reconquista… {#ch8_h_046}"
     new "レコン・キスタですか……。"
 
-    old "Currently, the Reconquista fleet is heading this way. {#ch8_l_021}"
+    old "The Reconquista fleet is heading this way as we speak.{#ch8_l_021}"
     new "現在、レコン・キスタの艦隊が、こちらに向かっています。"
 
-    old "…Princess. There is still hope. {#ch8_l_022}"
+    old "…Your Majesty, there's still hope.{#ch8_l_022}"
     new "……姫さま。まだ、希望はあります。"
 
     old "Hope…? {#ch8_h_047}"
@@ -24579,37 +24579,37 @@ translate japanese strings:
     old "Wait, Louise. What are you planning to do? {#ch8_s_065}"
     new "待て、ルイズ。お前、何をやる気だ？"
 
-    old "It's decided. We'll drive out the Reconquista forces. {#ch8_l_023}"
+    old "Isn't it obvious? I'm going to drive the Reconquista off.{#ch8_l_023}"
     new "決まってるじゃない。レコン・キスタの連中を追っ払うのよ。"
 
-    old "Yes. At this point, I can't afford to hesitate. {#ch8_l_024}"
+    old "That's right. We've come too far to hesitate now.{#ch8_l_024}"
     new "そうよ。ここまで来たら迷ってなんていられないもの。"
 
-    old "For that, I want the Princess's permission. {#ch8_l_025}"
+    old "That's why I need your permission, Your Majesty.{#ch8_l_025}"
     new "そのために、ぜひ、姫さまのご許可をいただきたいのです。"
 
-    old "Permission to use Void Magic. {#ch8_h_048}"
+    old "You want my permission to use Void magic.{#ch8_h_048}"
     new "虚無の魔法の使用許可ですね。"
 
-    old "Yes. Permission to use Void Magic in Tristania. {#ch8_l_026}"
+    old "Yes. To use Void magic here in Tristania.{#ch8_l_026}"
     new "はい。虚無の魔法をトリスタニアで使用する許可です。"
 
     old "Wait! What are you thinking?! {#ch8_s_067}"
     new "ちょっと待て！お前、なに考えてるんだ！"
 
-    old "What? You're shouting. I thought about this hard, you know. {#ch8_l_027}"
+    old "What are you yelling for? I gave this a lot of thought, you know!{#ch8_l_027}"
     new "なによ、大声出して。これでも一生懸命考えたんだから。"
 
-    old "The fleet first, before the fortresses. With Void Magic, we should be able to surprise the enemy. {#ch8_l_028}"
+    old "We go after the fleet first, then the gun batteries. Void magic should catch them off guard.{#ch8_l_028}"
     new "砲台よりもまずは艦隊。虚無の魔法だったら、敵の意表を突けるはずよ。"
 
-    old "If they learn the fleet lost, the soldiers' morale at the fortresses will drop. I'll have the army move there. {#ch8_l_029}"
+    old "Once the troops manning the guns hear their fleet's been defeated, their morale will plummet. That's when our army moves in.{#ch8_l_029}"
     new "艦隊が負けたことを知れば、砲台にいる兵の士気も下がるわ。そこを軍に動いてもらうのよ。"
 
-    old "But still. I'm against this plan. {#ch8_s_068}"
+    old "I don't know… I still don't like this plan.{#ch8_s_068}"
     new "でもなぁ。この案はやっぱり反対だ。"
 
-    old "Why! {#ch8_l_030}"
+    old "Why not?!{#ch8_l_030}"
     new "なんでよ！"
 
     old "I feel like we've been talking past each other. {#ch8_l_031}"
@@ -24618,55 +24618,55 @@ translate japanese strings:
     old "You don't think I'm going to blow up the fleet with Explosion, do you? {#ch8_l_032}"
     new "まさかわたしがエクスプロージョンで艦隊を吹っ飛ばすとか思ってんじゃないでしょうね？"
 
-    old "Eh… no? {#ch8_s_070}"
+    old "Huh… You're not?{#ch8_s_070}"
     new "え……違うの？"
 
     old "No! {#ch8_l_033}"
     new "違うわよっ！"
 
-    old "Even I can imagine what would happen if I used that in a place full of people. {#ch8_l_034}"
+    old "Even I know what would happen if I cast that spell with all these people around!{#ch8_l_034}"
     new "いくらわたしでも、こんな人がいっぱいの場所であんなの使ったらどうなるかくらい、想像できるわよ。"
 
     old "…Eh? Then that means… {#ch8_s_071}"
     new "……え？ということは……。"
 
-    old "Yes. I found a new magic. One perfect for situations like this. {#ch8_l_035}"
+    old "That's right. I've found a new spell. It's perfect for a situation like this.{#ch8_l_035}"
     new "そうよ。新しい魔法を見つけたの。今回みたいな状況にぴったりなのをね。"
 
-    old "I want to try it. {#ch8_l_036}"
+    old "I'm thinking of trying it out.{#ch8_l_036}"
     new "そいつを試してみようと思うの。"
 
-    old "So that means it's a live test. {#ch8_s_072}"
+    old "So you'll be trying it for the first time in the middle of a battle?{#ch8_s_072}"
     new "それはそれで、ぶっつけ本番ってことだよな。"
 
-    old "No objections! There's no other way. {#ch8_l_037}"
+    old "Enough already! It's our only chance!{#ch8_l_037}"
     new "つべこべ言わない！それしかないんだから。"
 
-    old "Louise. Using that, we can suppress the attackers without harming citizens. {#ch8_h_049}"
+    old "Louise, you're sure you can subdue the attackers without hurting any civilians?{#ch8_h_049}"
     new "ルイズ。それを使うことで、市民に被害を出すことなく襲撃者を制圧できるのですね。"
 
-    old "Yes, with me, Saito, and everyone's power, we should be able to suppress the enemy. I'll show you. {#ch8_l_038}"
+    old "Yes. With Saito and everyone else helping me, I should be able to stop them. No… I will stop them.{#ch8_l_038}"
     new "はい、わたしとサイトと、みんなの力があれば、敵を制圧することができるはずです。いえ、やってみせます。"
 
-    old "Princess, please return to the castle and give orders to the army. {#ch8_l_039}"
+    old "Your Majesty, please return to the castle and give the army its orders.{#ch8_l_039}"
     new "姫さまには、お城に戻って軍への指示をお願いします。"
 
-    old "Understood. Louise, I grant permission to use Void Magic in Tristania. {#ch8_h_050}"
+    old "Very well. Louise, I authorize you to use Void magic in Tristania.{#ch8_h_050}"
     new "分かりました。ルイズ、トリスタニアでの虚無の魔法の使用を許可します。"
 
     old "Yes! {#ch8_l_040}"
     new "はいっ！"
 
-    old "For that reason, I ask everyone for help. Please lend me your power. {#ch8_l_041}"
+    old "So I'm asking you all again. Please, will you help me?{#ch8_l_041}"
     new "そんなわけで、改めて皆に手伝ってほしいの。力を貸して、お願い。"
 
-    old "If Her Majesty commands it, through fire and water! Of course I'll join. {#ch8_g_001}"
+    old "At Her Majesty's command, I'd walk through fire! Of course I'm in.{#ch8_g_001}"
     new "女王陛下の命令とあらば、たとえ火の中水の中！もちろん参加させてもらうよ。"
 
-    old "Honestly, there's no helping you. Of course I'll help too. {#ch8_m_003}"
+    old "Oh, what am I going to do with you? Of course I'll help.{#ch8_m_003}"
     new "もう、しょうがないんだから。わたしももちろん手伝うわよ。"
 
-    old "If there's a way to fight, there's no reason not to. Being on the receiving end goes against my principles. {#ch8_k_006}"
+    old "If there's something we can do, why wouldn't we? I don't believe in letting anyone get away with hitting me.{#ch8_k_006}"
     new "打つ手があるのなら、それをしない理由なんてないわね。やられっぱなしは、あたしの主義に反するのよ。"
 
     old "Same here. {#ch8_t_001}"
@@ -24675,135 +24675,135 @@ translate japanese strings:
     old "Thank you. {#ch8_l_042}"
     new "ありがとう。"
 
-    old "Going to the hill is fine, but what will you do there? {#ch8_g_002}"
+    old "All right, but what are you going to do once you get up there?{#ch8_g_002}"
     new "高台に昇るのはいいけど、そこで何をしようってんだい？"
 
-    old "Everyone, you're really going to fight. {#ch8_si_008}"
+    old "So you're all really going off to fight…{#ch8_si_008}"
     new "皆さん、やっぱり戦いに行っちゃうんですね。"
 
     old "Siesta… {#ch8_s_073}"
     new "シエスタ……。"
 
-    old "It'll be fine. I'll come back safely. You stay at the inn and wait. {#ch8_s_074}"
+    old "Don't worry. I'll come back safe and sound. Wait for me here at the inn, okay?{#ch8_s_074}"
     new "大丈夫だって。無事に帰ってくる。きみは宿屋に残って、待っててくれ。"
 
-    old "Understood. Please… be sure to come back to me… {#ch8_si_009}"
+    old "All right. Please… promise me you'll come back…{#ch8_si_009}"
     new "分かりました。必ず……戻ってきてくださいね……。"
 
     old "Yeah, I'll be fine. {#ch8_s_075}"
     new "ああ、大丈夫さ。"
 
-    old "Then I'll explain the operation. Saito and I will move to the castle hill. Everyone… {#ch8_l_043}"
+    old "Here's the plan. Saito and I will head for the high ground at the castle. The rest of you…{#ch8_l_043}"
     new "それじゃあ、作戦を説明するわ。わたしとサイトが城の高台に移動するの。皆には……。"
 
-    old "So you want us to lure the enemy so you can reach the castle? {#ch8_k_007}"
+    old "You want us to draw the enemy away so you two can get to the castle, right?{#ch8_k_007}"
     new "あんた達が城にたどりつけるよう、敵をひきつけろってわけね？"
 
-    old "Yes. I want you to keep the enemy away from the castle as much as possible. {#ch8_l_044}"
+    old "Yes. Lead them as far from the castle as you can.{#ch8_l_044}"
     new "ええ。できるだけ城から敵を離してほしいの。"
 
-    old "Drive them out? How!? You don't mean…! {#ch8_s_066}"
+    old "Drive them off? How?! Don't tell me you're going to…!{#ch8_s_066}"
     new "追っ払うって、どうやって！まさか、お前……！"
 
-    old "Well, I don't mind. {#ch8_k_008}"
+    old "Oh, all right.{#ch8_k_008}"
     new "まあいいわ。"
 
     old "I don't know what you'll do, but if that's the only option, we'll do what we can. {#ch8_k_009}"
     new "何をするのか分からないけど、それしか手がないっていうのなら、あたし達にできることをするだけよ。"
 
-    old "Although, it's not fun that Vallière will take the good parts. {#ch8_k_010}"
+    old "Still, it does irk me that Vallière gets all the glory.{#ch8_k_010}"
     new "もっとも、ヴァリエールにいいところを持ってかれるとこが面白くないけどね。"
 
     old "The critical moment. {#ch8_t_002}"
     new "正念場。"
 
-    old "Good. If that's decided, tomorrow is the battle… {#ch8_s_076}"
+    old "All right. Then tomorrow morning's the moment of truth…{#ch8_s_076}"
     new "よし。そうと決まったら、明朝が勝負だな……。"
 
-    old "Everyone, are you gathered? {#ch8_h_051}"
+    old "Is everyone here?{#ch8_h_051}"
     new "皆様、集まっていますか。"
 
-    old "Princess!? {#ch8_s_077}"
+    old "Your Majesty?!{#ch8_s_077}"
     new "お姫さま！？"
 
-    old "Princess! Are you well? {#ch8_l_046}"
+    old "Your Majesty! Are you feeling better already?{#ch8_l_046}"
     new "姫さま！お体はもうよろしいのですか？"
 
     old "Yes, I'm fine now. {#ch8_h_052}"
     new "ええ、もう大丈夫。"
 
-    old "Louise, you're heading to the castle. {#ch8_h_053}"
+    old "Louise, you're going to the castle, aren't you?{#ch8_h_053}"
     new "ルイズ、城に向かうのですね。"
 
-    old "Yes. Princess, please wait here a while. I will restore peace to this Tristania. {#ch8_l_047}"
+    old "Yes, Your Majesty. Please wait here a little longer. We'll bring peace back to Tristania.{#ch8_l_047}"
     new "はい。姫さまは今しばらくここでお待ちください。このトリスタニアに平和を取り戻してきます。"
 
-    old "W-W-W-Well, Princess!? That's too reckless! {#ch8_l_048}"
+    old "B-but, Your Majesty! That's far too reckless!{#ch8_l_048}"
     new "あ、あの、姫さま！？いくらなんでもそれは無茶です！"
 
-    old "T-That's… there are various reasons! I can't say details, but… {#ch8_l_045}"
+    old "W-well, that's… We have our reasons! I can't go into detail, but…{#ch8_l_045}"
     new "そ、それはその……。いろいろあるのよっ！詳しいことは言えないけど……。"
 
-    old "That's reassuring, Louise. But I can't have only you fight. {#ch8_h_054}"
+    old "That's good to hear, Louise. But I can't let you fight this battle alone.{#ch8_h_054}"
     new "心強いですね、ルイズ。でも、あなた達だけに戦わせるわけにはまいりません。"
 
     old "I will fight too. {#ch8_h_055}"
     new "わたくしも戦います。"
 
-    old "That's right! Even we hesitate to say it, but it'll definitely be a dangerous battle!? {#ch8_s_078}"
+    old "She's right! I know we're hardly ones to talk, but this battle's bound to be dangerous!{#ch8_s_078}"
     new "そうですよ！俺達が言うのもなんですけど、危険な戦いになるのは確実なんですよ！？"
 
-    old "I understand what you're saying. But I can't just tremble with anxiety alone. {#ch8_h_056}"
+    old "I understand your concerns. But I can't be the only one who stays behind, trembling with fear.{#ch8_h_056}"
     new "皆さんの言うことは、よく分かります。でも、わたくし１人がただ、不安に震えているわけにはまいりません。"
 
-    old "No way, Princess. I can't grant permission. {#ch8_s_079}"
+    old "No, Your Majesty. I can't let you do that.{#ch8_s_079}"
     new "駄目ですよ、お姫さま。俺は許可できません。"
 
-    old "I am the Queen. If I don't lead the front lines, who will follow? {#ch8_h_057}"
+    old "I am the queen. If I don't lead the charge, who will follow me?{#ch8_h_057}"
     new "わたくしは女王なのです。先頭に立って戦わなければ、誰がついてくるのですか？"
 
 
-    old "Understood. I'll help too. {#ch8_s_081}"
+    old "All right. I'll help you.{#ch8_s_081}"
     new "分かりました。俺も手伝います。"
 
     old "Saito! Do you understand what you're saying? {#ch8_l_049}"
     new "サイト！あんた何言ってるのか、分かってるの？"
 
-    old "Louise, I am the Queen. If I don't lead the front lines, who will follow? {#ch8_h_058}"
+    old "Louise, I am the queen. If I don't lead the charge, who will follow me?{#ch8_h_058}"
     new "ルイズ、わたしくは女王なのです。先頭に立って戦わなければ、誰がついてくるのですか？"
 
 
-    old "If you use Void Magic, maybe we can handle the enemy, but what about this city!? {#ch8_s_069}"
+    old "Sure, your Void magic might take care of the enemy, but what's going to happen to the capital?!{#ch8_s_069}"
     new "そりゃ、お前が虚無の魔法を使えば、敵はなんとかできるかもしれないけど、だけど、この都はどうなる！？"
 
     old "Honestly, I'm worried… but all right! {#ch8_s_v13655}"
     new "正直不安だが、分かった！"
 
-    old "Alright, this is youth! {#ch8_s_082}"
+    old "All right, this is what being young is all about! Follow me!{#ch8_s_082}"
     new "よーし、これが青春なんだな！"
 
-    old "It's Saito-san, it's Saito-san…! {#ch8_si_010}"
+    old "Saito-san… What's happened to Saito-san…?{#ch8_si_010}"
     new "サイトさんが、サイトさんが……。"
 
-    old "It's fine. I'll fix it. {#ch8_l_051}"
+    old "Don't worry. I'll straighten him out. Saito, come here a minute.{#ch8_l_051}"
     new "大丈夫、わたしが直してあげるわ。"
 
-    old "Eh, ah, oh, o-oh… It's just a joke… {#ch8_s_083}"
+    old "H-hey, wait… I was only kidding…{#ch8_s_083}"
     new "え、あ、お、おい……。 / 冗談だってば……。"
 
-    old "I managed to fix it somehow. {#ch8_l_052}"
+    old "There. I think I've knocked some sense into him.{#ch8_l_052}"
     new "なんとか直してきたわ。"
 
-    old "Ugh, ugh, grumble…? {#ch8_s_084}"
+    old "B-b-brrr…{#ch8_s_084}"
     new "がたがたぶるぶる……。"
 
-    old "Your Highness! {#ch8_l_053}"
+    old "Your Majesty!{#ch8_l_053}"
     new "姫さま！"
 
     old "Yes! {#ch8_h_059}"
     new "はい！"
 
-    old "I disagree. But if you've decided, then I'll follow. {#ch8_l_054}"
+    old "I'm against it. But if that's your decision, I'll abide by it.{#ch8_l_054}"
     new "わたしは反対です。 / でも、姫さまが自ら決めたのなら、 / 従いましょう。"
 
     old "Thank you, Louise. {#ch8_h_060}"
@@ -24815,19 +24815,19 @@ translate japanese strings:
     old "No. I'm returning to the palace. {#ch8_h_061}"
     new "いいえ。 / わたくしは、王宮へ戻るつもりです。"
 
-    old "So I'd like to accompany you on the way there, if you don't mind. {#ch8_h_062}"
+    old "So I'd like to travel with you as far as the palace.{#ch8_h_062}"
     new "ですから、そこまでの道中を皆さんと / ご一緒したいのです。"
 
-    old "But the palace is under attack right now. You don't have to force your way back… {#ch8_s_086}"
+    old "But the palace is under attack! You don't have to risk going back there now…{#ch8_s_086}"
     new "でも、今攻められてる最中の王宮に、 / 無理して戻らなくても……。"
 
-    old "It's enough that I'm safe inside the palace, to show that Tristain is still standing. {#ch8_h_063}"
+    old "If my people see me safe and sound in the palace, they'll know Tristain still stands. That's enough for me.{#ch8_h_063}"
     new "わたくしが王宮内に無事でいることで、 / トリステインが健在であることを / 示せるだけでよいのです。"
 
-    old "Besides, I have something on my mind. {#ch8_h_064}"
+    old "Besides, I have an idea.{#ch8_h_064}"
     new "それに、わたくしにもひとつ、 / 考えていることがあるのですよ。"
 
-    old "Apart from me as queen, there's just one thing I can do as a mage. {#ch8_h_065}"
+    old "I believe there's something I can do as a mage, quite apart from my duties as queen.{#ch8_h_065}"
     new "女王としてのわたくしとは別に、 / 魔術師としてのわたくしにできることが、 / ひとつある……と考えているのです。"
 
     old "And what is that? {#ch8_s_087}"
@@ -24836,16 +24836,16 @@ translate japanese strings:
     old "That's something I'll tell you about when the time comes. For now, just think of it as a backup plan. {#ch8_h_066}"
     new "それは、その時がきたらお話しします。 / そうですね、奥の手と思ってください。"
 
-    old "Understood. I'll do my best to protect the Princess. {#ch8_l_055}"
+    old "Understood. I'll do everything in my power to protect you, Your Majesty.{#ch8_l_055}"
     new "分かりました。 / 精一杯、姫さまをお守りさせていただきます。"
 
-    old "Saito, the Princess, Kirche and I will head to the palace. {#ch8_l_060}"
+    old "Saito, Her Majesty, Kirche and I will head straight for the palace.{#ch8_l_060}"
     new "わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。"
 
     old "Thank you, Louise. {#ch8_h_067}"
     new "ありがとう、ルイズ。"
 
-    old "Hey? Something seems to be happening outside. What's going on? {#ch8_g_003}"
+    old "Hm? What's all that noise outside all of a sudden? Has something happened?{#ch8_g_003}"
     new "おや？ / なんだか外が、急に騒がしくなったぞ。 / 何かあったのか。"
 
     old "No way!? {#ch8_k_011}"
@@ -24857,88 +24857,88 @@ translate japanese strings:
     old "Kyaaa! {#ch8_si_011}"
     new "きゃああっ！"
 
-    old "They're the Reconquista assassins, aren't they. {#ch8_k_012}"
+    old "So the Reconquista sent assassins.{#ch8_k_012}"
     new "レコン・キスタの刺客なのね。"
 
-    old "Damn it! So this is where it comes down to? {#ch8_s_088}"
+    old "Damn it! I never thought we'd have to fight here!{#ch8_s_088}"
     new "くそっ！ / まさかここで戦うハメになるとは！"
 
     old "Siesta! Get back! It's dangerous! {#ch8_l_056}"
     new "シエスタ！ / 危険だわ、下がって！"
 
-    old "Yes! {#ch8_si_012}"
+    old "Y-yes!{#ch8_si_012}"
     new "は、はいっ！"
 
-    old "First, let's turn and fight back! {#ch8_k_013}"
+    old "Let's take care of these guys first!{#ch8_k_013}"
     new "まずは、こいつらを返り討ちにしないとねっ！"
 
-    old "All detained. Can't let you retreat. {#ch8_t_003}"
+    old "Capture them all. Don't let anyone get away.{#ch8_t_003}"
     new "全員拘束。 / 帰しちゃ駄目。"
 
     old "Alright, let's do this! {#ch8_s_089}"
     new "さあっ、いくぜえっ！"
 
-    old "Yeah, I see. {#ch8_s_094}"
+    old "Yeah, sounds like it.{#ch8_s_094}"
     new "ああ、そうだな。"
 
-    old "Everyone, are you all right!? {#ch8_s_090}"
+    old "Is everyone all right?!{#ch8_s_090}"
     new "みんな、無事か！"
 
-    old "The Princess and Siesta, everyone is safe. {#ch8_l_057}"
+    old "Her Majesty, Siesta… Everyone's fine.{#ch8_l_057}"
     new "姫さまも、シエスタも、みんな無事。"
 
-    old "We drove them all off. {#ch8_k_014}"
+    old "That's the last of them dealt with.{#ch8_k_014}"
     new "敵は全員、撃退したわね。"
 
-    old "This is getting out of hand. We have to hurry! {#ch8_l_058}"
+    old "We can't afford to waste any more time. Let's hurry!{#ch8_l_058}"
     new "こうなった以上、のんびりしてられないわ。 / 急がなくちゃ！"
 
-    old "Siesta, wait here. The academy is safer, but there's no time. {#ch8_s_091}"
+    old "Siesta, wait here. You'd be safer at the academy, but there's no time to take you there.{#ch8_s_091}"
     new "シエスタは、ここで待っててくれ。 / 本当は学院のほうが安全だけど、 / そんな時間もない。"
 
-    old "Yes! Good luck in battle, Saito-san…! {#ch8_si_013}"
+    old "Y-yes. Good luck in battle, Saito-san…{#ch8_si_013}"
     new "は、はいっ。 / サイトさん、ご武運を……。"
 
     old "Yeah… {#ch8_s_092}"
     new "ああ……。"
 
-    old "Then let's split up. I'll go with the Princess, Saito, and Kirche to the palace. {#ch8_l_059}"
+    old "Let's split into two groups.{#ch8_l_059}"
     new "では、二手に分かれましょう。 / わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。"
 
-    old "Tabitha, Montmorency, and Guiche — attack the cannons. Be careful. {#ch8_k_015}"
+    old "Tabitha, Montmorency, Guiche, we're counting on you to attack the gun batteries. Be careful.{#ch8_k_015}"
     new "タバサ、モンモランシー、ギーシュは、 / 砲台への攻撃をお願い。 / 気をつけてね。"
 
     old "Understood. {#ch8_t_004}"
     new "了解。"
 
-    old "Understood. I'll make sure I'm not an obstacle. I'll do my best. {#ch8_h_068}"
+    old "Understood. I'll do my best to stay out of your way.{#ch8_h_068}"
     new "分かりました。 / 足手まといにならないよう、 / 頑張ります。"
 
-    old "Then, the plan begins. {#ch8_l_061}"
+    old "All right, let's put our plan into action.{#ch8_l_061}"
     new "では、作戦開始ね。"
 
-    old "Your Majesty! Are you safe!? {#ch8_a_001}"
+    old "Your Majesty! You're safe!{#ch8_a_001}"
     new "陛下！ご無事で！"
 
-    old "Your Majesty has returned! Now, we have won! {#ch8_a_002}"
+    old "Her Majesty is back! Victory is ours!{#ch8_a_002}"
     new "陛下が戻られた！ / これで、我々の勝利だ！"
 
-    old "Wow. Just seeing the Princess is changing the mood of the castle crowd. {#ch8_s_093}"
+    old "Wow. Just seeing the queen has lifted everyone's spirits here at the castle.{#ch8_s_093}"
     new "すごいな。 / お姫さまの姿を見ただけで、 / 城の連中の雰囲気が変わっていくよ。"
 
-    old "That's what being a king is like. Making people think that with her around everything will be all right — that's part of the job. {#ch8_d_001}"
+    old "That's royalty for ya. Part of her job is to make folks feel like everything'll be fine as long as she's around.{#ch8_d_001}"
     new "王様ってなあそんなもんだよ。 / この人がいれば大丈夫って思させられるのも / 仕事ってもんだ。"
 
-    old "Yes, sir. Small-scale combat has been occurring at the eastern cannon since morning. {#ch8_o_001}"
+    old "Your Majesty, there have been skirmishes at the eastern battery since this morning.{#ch8_o_001}"
     new "はっ / 朝から、東側の砲台で小規模な戦闘が発生しております。"
 
-    old "That would explain why the castle bombardment has stopped, for now. {#ch8_o_002}"
+    old "That may be why the shelling of the castle has stopped for now.{#ch8_o_002}"
     new "そのためか、城への砲撃は / 今のところ停止しております。"
 
-    old "Tabitha and the others are doing their best, aren't they. {#ch8_k_016}"
+    old "Sounds like Tabitha and the others are giving it their all.{#ch8_k_016}"
     new "タバサ達が、頑張ってくれてるのね。"
 
-    old "However, the Reconquista fleet is… approaching. {#ch8_o_003}"
+    old "But the massive Reconquista fleet…{#ch8_o_003}"
     new "ですが、レコン・キスタからの大艦隊が……。"
 
     old "I understand. That's why I've prepared the backup plan. {#ch8_h_070}"
@@ -24950,7 +24950,7 @@ translate japanese strings:
     old "I'll explain the details after this battle is over. {#ch8_h_071}"
     new "詳しいことはこの戦いが終わったら / 説明します。"
 
-    old "I'll relay this to all units deployed in the city. Keep surrounding them and wait. If chaos occurs in the enemy camp, then launch an all-out assault. {#ch8_h_072}"
+    old "Relay my orders to all units in the city. Hold the cordon and wait. As soon as confusion breaks out in the enemy ranks, storm their positions in force.{#ch8_h_072}"
     new "市街に展開している各部隊に伝達。 / 現状このまま包囲して待機、敵陣に混乱が / 生じたら一気に突入してください。"
 
     old "Understood! {#ch8_o_005}"
@@ -24959,22 +24959,22 @@ translate japanese strings:
     old "Alright, let's head to the roof! From there, with your magic you can finish them all off in one go, right? {#ch8_s_095}"
     new "よしっ、このまま屋上に出るぞ！ / そこからなら、お前の魔法で一気に / ケリをつけられるんだな？"
 
-    old "Yes, please rely on me. I'll show you my true power! {#ch8_l_062}"
+    old "Yes, leave it to me! I'll show you what I can really do!{#ch8_l_062}"
     new "ええ、まかせて！ / わたしの真の実力を見せてあげるわ！"
 
-    old "Hey! Believe in your master more! {#ch8_l_063}"
+    old "Hey! Have a little more faith in your master!{#ch8_l_063}"
     new "こら！ / もっと、ご主人様を信じなさい。"
 
-    old "Here we come! {#ch8_s_096}"
+    old "W-we made it!{#ch8_s_096}"
     new "とっ、到着～！"
 
-    old "Whew, whew, whew… It's a high place. Climbing all those stairs was tiring. {#ch8_l_064}"
+    old "Hah, hah, hah… I knew it was a long way up, but all those stairs wore me out.{#ch8_l_064}"
     new "はあ、はあ、はあ……っ。 / 分かってたことだけど、高いところね。 / 階段を昇るのに疲れたわ。"
 
-    old "But look at this! From here, we can see all the cannons! {#ch8_s_097}"
+    old "But look! We can see every gun battery from here!{#ch8_s_097}"
     new "だけど、見ろよ。 / ここからなら、砲台全部が視界に入る！"
 
-    old "All right, watch this! I'll smack the Reconquista forces with the righteous hammer of justice! {#ch8_l_065}"
+    old "Now watch me bring the hammer of justice down on the Reconquista!{#ch8_l_065}"
     new "よーし、見てなさい！ / レコン・キスタの連中に、正義の鉄槌を / 下してあげるわ！"
 
     old "You won't get away with this. {#ch8_w_001}"
@@ -24983,10 +24983,10 @@ translate japanese strings:
     old "What!? {#ch8_s_098}"
     new "っ！？"
 
-    old "Well, I'm surprised. You really came this far, didn't you. I underestimated you. {#ch8_w_002}"
+    old "Well, well. I never expected you to get this far… I clearly underestimated you.{#ch8_w_002}"
     new "驚いたな。 / まさかここまで来るとは……。 / きみ達を正直見くびっていたよ。"
 
-    old "I'm not in the mood for fighting anymore. Just stay here. {#ch8_ak_001}"
+    old "Oh, give me a break… Fighting's such a pain. Why'd you have to come here?{#ch8_ak_001}"
     new "もう……。 / 戦うのも面倒なんだから、 / ここに来ないでよね。"
 
     old "Weatherby, and Akina too! {#ch8_s_099}"
@@ -24995,13 +24995,13 @@ translate japanese strings:
     old "Maybe they figured we'd come here and got here ahead of us. {#ch8_d_002}"
     new "たぶん、俺達がここに来ると思って、 / 先回りしたんだろうよ。"
 
-    old "It's thanks to the information gathered by Haruna. Though she collected it unconsciously. {#ch8_w_003}"
+    old "You can thank Haruna for the information. Of course, she didn't even realize she was gathering it for me.{#ch8_w_003}"
     new "ハルナが集めてくれた情報のおかげだよ。 / 最も、ハルナは無意識に情報を / 集めていただけだけどね。"
 
     old "What!? "
     new "なにっ！？"
 
-    old "Do you even understand why Haruna was being targeted regularly? {#ch8_w_004}"
+    old "You still haven't figured out why Haruna kept getting attacked, have you?{#ch8_w_004}"
     new "なぜ定期的にハルナが襲われたのか、 / 本当の意味を分かってないだろ？"
 
     old "That's when Akina was passing information about you and Louise to me. {#ch8_w_005}"
@@ -25010,28 +25010,28 @@ translate japanese strings:
     old "Though Haruna doesn't remember any of what Akina did. {#ch8_w_006}"
     new "もっとも、アキナがやったことは / ハルナは一切覚えていないんだけどね。"
 
-    old "Damn you, Weatherby! Restore Haruna! {#ch8_s_101}"
+    old "Damn you, Weatherby! Turn Haruna back to normal!{#ch8_s_101}"
     new "くそっ、ウェザリー！ / 春奈を元に戻せ！"
 
-    old "Unfortunately, that's not something I can agree to. I have my own goals. Until I achieve them, I will use you. {#ch8_w_007}"
+    old "I'm afraid I can't do that. I have a goal, and until I achieve it, I'll keep using her.{#ch8_w_007}"
     new "残念だが、それはできない相談だ。 / わたしには目的があるんだ。 / それを達成するまでは利用させてもらうよ。"
 
     old "Haruna… {#ch8_s_102}"
     new "春奈……。"
 
-    old "You intended to attack the cannons from the palace rooftop with a long-range spell. But since we're already occupying it, it's meaningless. {#ch8_w_008}"
+    old "You were going to hit the batteries with a long-range spell from the palace roof, weren't you? Too bad we got here first.{#ch8_w_008}"
     new "王宮の屋上から、長距離攻撃呪文で / 砲台を攻撃するつもりだったんだろうが、 / こちらが先に占拠してしまえば無意味だよ。"
 
-    old "I'll just finish this here on the rooftop. It's fortunate that the Princess is here. {#ch8_w_009}"
+    old "I'll finish you off right here on the roof. How convenient that the princess is here too.{#ch8_w_009}"
     new "このまま屋上で始末してあげるよ。 / ちょうどお姫様もいるようだしね。"
 
-    old "Sorry to disappoint you. If you won't stop, then we'll defeat you. {#ch8_l_066}"
+    old "Sorry to disappoint you, but we'll be the ones taking you down.{#ch8_l_066}"
     new "おあいにくさま。 / だったらわたし達が、 / あなた達を倒してみせるわ。"
 
-    old "My bomb, and Weatherby-sama's magic — try to beat that if you can. {#ch8_ak_002}"
+    old "Oh, really? Against my bombs and Weatherby-sama's magic? Go ahead and try!{#ch8_ak_002}"
     new "へえ、できるのかい？ / あたしの爆弾に、ウェザリー様の魔法。 / 勝てるもんならやってみな。"
 
-    old "That's enough. {#ch8_h_073}"
+    old "That's enough!{#ch8_h_073}"
     new "そこまでです！"
 
     old "Ah…! {#ch8_ak_003}"
@@ -25041,7 +25041,7 @@ translate japanese strings:
     old "Haruna!? {#ch8_s_103}"
     new "春奈！？"
 
-    old "Secure that child! Quickly! {#ch8_h_074}"
+    old "Get hold of that girl! Quickly!{#ch8_h_074}"
     new "その子を確保してください、早く！"
 
     old "Huh? Ah, yes! {#ch8_s_104}"
@@ -25050,34 +25050,34 @@ translate japanese strings:
     old "…! {#ch8_w_011}"
     new "……っ！"
 
-    old "Haruna! Or is it Akina? Anyway, are you all right? {#ch8_s_105}"
+    old "Haruna! Wait, are you still Akina? Anyway, are you all right?{#ch8_s_105}"
     new "春奈！ / あ、いや、まだアキナか？ / とにかく、無事か？"
 
     old "Un… unnn… {#ch8_ha_001}"
     new "う……ううん……。"
 
-    old "Looks like we're all safe, then. {#ch8_k_017}"
+    old "She seems to be all right.{#ch8_k_017}"
     new "どうやら無事のようね。"
 
     old "Your magic, 'Brainwash Howling,' doesn't work here. {#ch8_h_075}"
     new "あなたの魔法「ブレインウォッシュ・ハウリング」は、ここでは通用しません。"
 
-    old "As long as I am here, it's absolutely impossible. {#ch8_h_076}"
+    old "Not while I'm here.{#ch8_h_076}"
     new "わたくしがいる限り、絶対に。"
 
     old "Why… how are you able to dispel it? {#ch8_w_012}"
     new "なぜ……。 / どうしてお前が、この技を解除できる？"
 
-    old "This is a secret art passed down in my family! It shouldn't be breakable by someone like you! {#ch8_w_013}"
+    old "This is a secret art passed down in my family! There's no way someone like you could break it!{#ch8_w_013}"
     new "これは、わたしが一族から学んだ秘術のはず！ / お前ごときに破れるはずがない！"
 
-    old "It can be broken, you see. I know you are giving orders through a sound humans cannot hear. {#ch8_h_077}"
+    old "And yet I have. I know you give orders using a sound no human ear can hear.{#ch8_h_077}"
     new "それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。"
 
-    old "I simply used magic to make that sound inaudible. {#ch8_h_078}"
+    old "I simply use magic to block that sound.{#ch8_h_078}"
     new "わたくしが魔法を使って、 / その音を聞こえなくさせているだけです。"
 
-    old "No, that's a lie…! This magic is a special art that only my family can use! {#ch8_w_014}"
+    old "Y-you're lying… You're lying! Only my family can use this magic!{#ch8_w_014}"
     new "う、嘘だ……嘘だ！ / この魔法はわたしの一族にしか使えない / 特別なもの！"
 
     old "How could you possibly know how to counter it?! {#ch8_w_015}"
@@ -25086,46 +25086,46 @@ translate japanese strings:
     old "Why… how did you know?! Did you attack my village… my clan, and force them to tell you? {#ch8_w_016}"
     new "お前、なぜ……どうやって知った！？ / まさか、村を……一族を襲って / むりやり聞き出したのか！？"
 
-    old "Miss Weatherby, your loss of nobility was not because of your origins. {#ch8_h_079}"
+    old "Miss Weatherby, you weren't stripped of your title because of your birth.{#ch8_h_079}"
     new "ミス・ウェザリー、 / あなたが貴族の身分を剥奪されたのは、 / あなたの出自とは関係ありません。"
 
     old "What…? {#ch8_w_017}"
     new "なに……？"
 
-    old "You used a forbidden magic that manipulates the heart, which was deemed inhuman. {#ch8_h_080}"
+    old "It was because you used magic to control people's minds… An art forbidden precisely because it is so inhumane.{#ch8_h_080}"
     new "魔法によって人の心を操る……。 / 非人道的であるがゆえに禁忌とされた / 技を使用したためです。"
 
-    old "You were persecuted in your noble years because of your origins. I understand and sympathize. {#ch8_h_081}"
+    old "I don't doubt you suffered persecution over your origins when you were a noble. You have my sympathy.{#ch8_h_081}"
     new "あなたが貴族であった時分、出自によって / 迫害を受けたことは事実でしょうし、 / それについては同情をします。"
 
-    old "But you broke the taboo and attempted to toy with the hearts of others. {#ch8_h_082}"
+    old "But you defied the ban and tried to toy with people's minds.{#ch8_h_082}"
     new "しかし、あなたは禁忌を破り、 / 人の心をもてあそぼうとしたのです。"
 
     old "That is a crime for which there is no excuse, and so you have lost your noble status. {#ch8_h_083}"
     new "それは、いかなる理由があろうと / 許されない罪です。 / だから、あなたは貴族の資格を失ったのです。"
 
-    old "How… I can't believe the secret art of my family would be turned against me… {#ch8_w_018}"
+    old "No… Are you saying that mastering my family's secret art was my undoing…?{#ch8_w_018}"
     new "そんな……わたしが会得した一族の技が、 / 仇になったっていうの……。"
 
-    old "The existence of the forbidden heart-manipulating magic is a threat. That's why research was conducted by some of the royal family and military. {#ch8_h_084}"
+    old "The very existence of forbidden mind control magic is a threat. That's why members of the royal family and some in the military have studied ways to counter it.{#ch8_h_084}"
     new "人心を操る禁忌の技の存在は、 / 脅威です。 / それゆえ、王家の者や軍の一部では、 / この技を破るための研究もおこなわれていました。"
 
-    old "What I learned to protect my people was that. Your magic no longer works. {#ch8_h_085}"
+    old "I learned one of those methods to protect my people. Your magic is powerless now.{#ch8_h_085}"
     new "わたくしが民を守るため学んだのは、そのひとつ。 / あなたの技は、もはや効きません。"
 
-    old "Heh heh heh… Now that my family's secret is sealed, the only option is to overpower with force. {#ch8_w_019}"
+    old "Heh heh heh… Now that you've blocked my family's secret art, I suppose I'll have to resort to brute force.{#ch8_w_019}"
     new "く、くくくっ。 / 一族の秘術を封じられた今は、 / 力攻めあるのみか。"
 
-    old "Then at least let me take the queen down with me, even if we both die! {#ch8_w_020}"
+    old "Then I'll at least take the queen down, even if it costs me my life!{#ch8_w_020}"
     new "ならばせめて、相討ちになってでも、 / 女王を討ち取ってくれる！"
 
-    old "Come then! The fangs and claws of my resentment and anger — take them into your body!! {#ch8_w_021}"
+    old "Here I come! Feel the bite of my anguish and the claws of my rage!!{#ch8_w_021}"
     new "ゆくぞ！ / 我が無念と怒りの牙と爪、 / その身に受けてみるがいい！!"
 
     old "I guess we really have to fight then. {#ch8_s_106}"
     new "やっぱり戦うしかないのか。"
 
-    old "No more games, Derflinger! This is it! {#ch8_s_107}"
+    old "Gah! Let's end this, Derf!{#ch8_s_107}"
     new "くっ、これで最後にするぞ、デルフ！"
 
     old "All right, partner! {#ch8_d_003}"
@@ -25140,7 +25140,7 @@ translate japanese strings:
     old "Heh heh heh… {#ch8_w_023}"
     new "……ふ、ふふふっ。"
 
-    old "I never imagined I'd lose to a queen I'd looked down on as immature. {#ch8_w_024}"
+    old "I never thought I'd lose to the very queen I dismissed as too inexperienced.{#ch8_w_024}"
     new "まさか、未熟と侮っていた女王に負けるとは、 / 思ってもみなかった。"
 
     old "Weatherby… {#ch8_s_116}"
@@ -25149,25 +25149,25 @@ translate japanese strings:
     old "Come, no mercy for the defeated. I will not live in disgrace. Finish me with one stroke. {#ch8_w_025}"
     new "さあ、敗者に情けは無用。 / 生き恥をさらそうとは思わないわ。 / ひと思いにとどめを刺しなさい。"
 
-    old "Princess, what will you do? {#ch8_s_117}"
+    old "Your Majesty, what should we do?{#ch8_s_117}"
     new "お姫さま、どうします？"
 
     old "Miss Weatherby. You will pay for your sins. {#ch8_h_086}"
     new "ミス・ウェザリー。 / あなたには、自分の罪を償ってもらいます。"
 
-    old "I know. Do what you will. {#ch8_w_026}"
+    old "I'm prepared for that. Do what you will.{#ch8_w_026}"
     new "それはもう覚悟してるわ。 / 好きにしなさい。"
 
     old "Understood. I'll inform you of the punishment later. {#ch8_h_087}"
     new "分かりました。 / 処分は後ほどお伝えします。"
 
-    old "Next is your turn, Louise. Show me your power. {#ch8_h_088}"
+    old "Now it's your turn, Louise. Show us what you can do.{#ch8_h_088}"
     new "次はルイズ、あなたの番ですね。 / 力を見せてください。"
 
     old "Yes. Leave it to me. {#ch8_l_067}"
     new "はい。 / お任せください。"
 
-    old "Come forth, you who are not here… as though you were here. {#ch8_l_068}"
+    old "Let that which is absent… appear as if it were here.{#ch8_l_068}"
     new "出でよ、ここになきもの……ここにあるように。"
 
     old "Illusion!! {#ch8_l_069}"
@@ -25179,40 +25179,40 @@ translate japanese strings:
     old "Eh…!? {#ch8_s_109}"
     new "え……！？"
 
-    old "Was that… the Tristain aerial fleet!? {#ch8_s_110}"
+    old "Is that… Tristain's air fleet?!{#ch8_s_110}"
     new "あれは……トリステインの空中艦隊！？"
 
     old "No, it's not… Idiot. {#ch8_l_070}"
     new "違うわよ……ばか……。"
 
-    old "Oh, Louise… This is Illusion. It's magic that manifests incorporeal phantoms… {#ch8_h_090}"
+    old "Oh, Louise… It's Illusion, isn't it? A spell that conjures images with no substance…{#ch8_h_090}"
     new "ああ、ルイズ……。 / これは、イリュージョンなのね。 / 実体なき幻を出現させる魔法……。"
 
-    old "So that fleet was an illusion? {#ch8_s_111}"
+    old "So that fleet's an illusion?{#ch8_s_111}"
     new "ってことは、あの艦隊は幻？"
 
-    old "So it was… Then? / So, what about my magic? {#ch8_l_071}"
+    old "That's right… Well? How do you like my magic?{#ch8_l_071}"
     new "そういうこと……。 / どう？ / わたしの魔法は？"
 
-    old "Yeah, that's more than enough! The Reconquista fleet has started retreating, and the ground cannons are getting noisy. {#ch8_s_112}"
+    old "Better than I could've hoped! The Reconquista fleet's already retreating, and the gun batteries down below are in an uproar!{#ch8_s_112}"
     new "ああ、十分すぎるほどさ！ / レコン・キスタの艦隊は退却し始めてるし、 / 地上の砲台も、騒がしいことになってるぜ。"
 
-    old "The troops who saw the enemy's confusion have launched their assault. With this, the battle is decided. {#ch8_h_091}"
+    old "It seems our troops saw the enemy falter and began their assault. The battle is decided.{#ch8_h_091}"
     new "敵の動揺を見た各部隊が、 / 突入を開始したようですね。 / これで、勝敗は決しました。"
 
     old "Yes… That's good… {#ch8_l_072}"
     new "そう……良かった……。"
 
-    old "Whoa. What's wrong with Louise? She just collapsed? {#ch8_s_113}"
+    old "Whoa! Louise, what's wrong?! You just collapsed!{#ch8_s_113}"
     new "うわっ。 / ルイズ、突然倒れてどうしたんだよ。"
 
-    old "Louise, you're exhausted. Rest now; the rest is on us. {#ch8_s_114}"
+    old "You did great, Louise. Leave the rest to us and get some sleep.{#ch8_s_114}"
     new "ルイズ、お疲れ様。 / 後のことは任せて、少し休めよ。"
 
     old "…Yeah. I'm a bit tired… {#ch8_l_073}"
     new "……うん。 / ちょっぴり疲れちゃった……。"
 
-    old "Louise… and my familiars, thank you. Thanks to you, this country was saved. {#ch8_h_092}"
+    old "Louise… and you too, dear familiar, thank you. You've saved our country.{#ch8_h_092}"
     new "ルイズ……そして使い魔さん、ありがとう。 / あなたがたのおかげで、この国は救われました。"
 
     old "And I… also… {#ch8_h_093}"
@@ -25224,67 +25224,67 @@ translate japanese strings:
     old "Oh, no. Well, it seems we'll have a lot of work ahead of us now. {#ch8_h_094}"
     new "い、いえ。 / さあ、これから激務になりそうですね。"
 
-    old "Casualty care, rebuilding damaged buildings… There are so many things to do, more than I can think of now. {#ch8_h_095}"
+    old "Taking in the wounded, rebuilding damaged homes… There's more to do than I can name off the top of my head.{#ch8_h_095}"
     new "怪我人の収容、壊れた建物の再建……。 / 今すぐ思いつかないほど、やるべき事はたくさん / あります。"
 
     old "But… I will not run away. I am… the queen of this country. {#ch8_h_096}"
     new "でも……。 / わたくしはもう逃げようなんて思いません。 / わたくしは……この国の女王なのですから。"
 
-    old "How is the situation? {#ch8_h_069}"
+    old "What's the situation?{#ch8_h_069}"
     new "状況はどうなっていますか。"
 
-    old "Okay? / By the time I get back from my bath, / you'd better have the bed made. {#ch9_l_v4601}"
+    old "Listen up. I want that bed made by the time I get back from my bath.{#ch9_l_v4601}"
     new "いい？ / わたしがお風呂から帰って来るまでに、 / ベッドメイクを済ませておくのよ。"
 
-    old "If you drag some girl in here / while I'm not looking… / you'll get the full course of punishment! {#ch9_l_v4602}"
+    old "And if you sneak a girl in here while I'm gone… you'll get every punishment in the book!{#ch9_l_v4602}"
     new "わたしが目を離した隙に、 / 女の子なんか引っ張り込んだら……、 / お仕置きフルコースだからねっ！"
 
-    old "Hah… / It's been a while since then, / but Louise is still holding a grudge. {#ch9_s_001}"
+    old "Hah… It's been a while since then, but Louise is still holding a grudge.{#ch9_s_001}"
     new "ふう……。 / あれからしばらく経つのに、 / まだ根に持ってるな、ルイズのやつ。"
 
-    old "I said it was involuntary, the Princess's kiss… {#ch9_s_002}"
+    old "I keep telling her I couldn't help it if the princess kissed me.{#ch9_s_002}"
     new "お姫さまのキスは不可抗力だって言ってんのに。"
 
-    old "Come to think of it, what's the Princess up to now? / Is she working hard? {#ch9_s_003}"
+    old "Come to think of it, what's the Princess up to now? Is she working hard?{#ch9_s_003}"
     new "そういえば、お姫さまは今頃どうしてるかな。 / 頑張って仕事をしてるのかな？"
 
-    old "I hear she gained more support after solving the incident… / But I bet it's still hard. {#ch9_s_004}"
+    old "I hear she's won more support since she settled things… Still, she really can't catch a break.{#ch9_s_004}"
     new "今回の事件解決で、周りの支持を / 増やしたらしいけど……。 / 苦労が絶えないよなあ、本当。"
 
-    old "I said I'd keep an eye on her casually… / But she's not someone easy to meet. {#ch9_s_005}"
+    old "I was so quick to promise I'd watch over her, but it's not like I can just drop in and see her…{#ch9_s_005}"
     new "俺、気軽に見守りますなんて言っちゃったけど、 / 簡単に会えるような相手じゃないし……。"
 
-    old "Hmm? Louise. / Did you forget something? {#ch9_s_006}"
+    old "Huh? Louise, did you forget something?{#ch9_s_006}"
     new "あれ、ルイズ。 / なんか忘れ物か？"
 
-    old "Good evening, familiar. / Louise went to take a bath. {#ch9_h_001}"
+    old "Good evening, Mr. Familiar. I believe Louise has gone for a bath.{#ch9_h_001}"
     new "今晩は、使い魔さん。 / ルイズなら、お風呂に行ったようですけど。"
 
     old "…{#ch9_s_007}"
     new "……。"
 
-    old "What's wrong, my familiar? / Do you have a fever…? {#ch9_h_002}"
+    old "What's the matter, Mr. Familiar? Are you running a fever…?{#ch9_h_002}"
     new "どうしたのですか使い魔さん。 / 熱でもあるのですか……。"
 
-    old "Ow!? / Cold and soft skin?! {#ch9_s_010}"
+    old "Whoa! I can feel her skin! It's so cool and soft!{#ch9_s_010}"
     new "おわあっ！？ / ひんやりとして柔らかい肌の感触が！？"
 
-    old "Um, Princess, are you real? {#ch9_s_011}"
+    old "Um, Your Majesty, is it really you?{#ch9_s_011}"
     new "ええと、お姫さま、本物ですか？"
 
-    old "No. I'm the real one, you know? I just… snuck out a little. {#ch9_h_003}"
+    old "Oh, you! Of course it's me. I just… slipped out for a little while.{#ch9_h_003}"
     new "いやですわ。 / 本物ですよ？ / ちょっとだけ……抜け出してきましたの。"
 
-    old "Just a little?! / Wouldn't the royal palace be in an uproar?! {#ch9_s_012}"
+    old "Just a little?! Wouldn't the royal palace be in an uproar?!{#ch9_s_012}"
     new "ちょっとだけって……。 / そんなことしたら、王宮が大騒ぎに / なってるんじゃないんですか！？"
 
-    old "It's fine for a little while. / I've arranged a substitute. {#ch9_h_004}"
+    old "It'll be fine for a little while. I've arranged for someone to take my place.{#ch9_h_004}"
     new "少しの間なら大丈夫です。 / 代わりの者も用意しましたから。"
 
-    old "No, it's not fine at all. / And why are you here again? / Could it be you have business with Louise? {#ch9_s_013}"
+    old "No, it won't! Anyway, what brings you here? Did you need to see Louise?{#ch9_s_013}"
     new "いや、大丈夫じゃないですよ。 / それでも、またどうしてこんなところへ？ / ひょっとして、ルイズになにか用事ですか？"
 
-    old "Actually, I've been working hard on official duties / for a while now, but I got a little lonely, / so I came to the academy where my familiar is. {#ch9_h_005}"
+    old "Well, I've been busy with my royal duties for some time now, and I got a little lonely. So I came to the academy to see you, Mr. Familiar.{#ch9_h_005}"
     new "実は、しばらくの間頑張って公務に励んで / おりましたが、ちょっと寂しくなったので、 / 使い魔さんのいる学院まで来たというわけです。"
 
     old "I don't see the connection. {#ch9_s_014}"
@@ -25293,28 +25293,28 @@ translate japanese strings:
     old "Is that so? {#ch9_h_006}"
     new "そうですか？"
 
-    old "By the way, if someone saw me / talking with you like this, / what would happen? {#ch9_s_015}"
+    old "By the way, if someone saw me talking with you like this, what would happen?{#ch9_s_015}"
     new "ちなみにですね、こうして俺がお姫さまと / 会ってるところを見られたら、 / どうなるんでしょう。"
 
-    old "I suppose so. / I think the Musketeers would be very angry. {#ch9_h_007}"
+    old "Well… I think the Musketeers would be furious if they found out.{#ch9_h_007}"
     new "そうですねえ、 / 銃士隊あたりに知られたら大変怒ると思います。"
 
-    old "I'm an evildoer?! {#ch9_s_016}"
+    old "They'd take me for some kind of master criminal?!{#ch9_s_016}"
     new "俺、極悪人決定！？"
 
-    old "I shouldn't be seen, after all? {#ch9_h_008}"
+    old "So we really shouldn't be seen together?{#ch9_h_008}"
     new "やはり、見られるといけないんでしょうか。"
 
-    old "Sorry, I thought you were helping me, / but please be more discreet. {#ch9_s_017}"
+    old "Please, for my sake, try a little harder to keep out of sight.{#ch9_s_017}"
     new "すみません、俺を助けると思って、 / もう少し人目を忍んでください。"
 
-    old "Understood. / So I should come secretly? {#ch9_h_009}"
+    old "Understood. So I should come secretly?{#ch9_h_009}"
     new "分かりました。 / では、こっそり来ればよろしいのですね。"
 
-    old "Well, yes, that's… / But you make it sound like there'll be a next time!? {#ch9_s_018}"
+    old "Well, yes, that's… But you make it sound like there'll be a next time!?{#ch9_s_018}"
     new "いや、まあ、そうですけど。 / って、次もあるような言い方！？"
 
-    old "Anyway, if we stay here we don't know when Louise / will come back. {#ch9_s_019}"
+    old "A-anyway, Louise could walk in on us here any minute.{#ch9_s_019}"
     new "と、とにかく、ここにいたらいつルイズが / 帰ってくるか分かりません。"
 
     old "Let's go somewhere else! {#ch9_s_020}"
@@ -25326,7 +25326,7 @@ translate japanese strings:
     old "Is it safe here…? {#ch9_s_021}"
     new "こ、ここなら大丈夫かな……。"
 
-    old "Oh! / Montmorency, are you there? / I finally finished the present I wanted to give you. {#ch9_g_001}"
+    old "Oh! Montmorency, are you there? I've finally finished making your present!{#ch9_g_001}"
     new "おお！ / モンモランシー、そこにいるのかい? / きみに渡すプレゼントが、やっと完成したんだ。"
 
     old "I have to run… waaah! {#ch9_s_023}"
@@ -25335,16 +25335,16 @@ translate japanese strings:
     old "Kyaa!? {#ch9_h_011}"
     new "きゃっ！？"
 
-    old "Huh? / I thought I saw someone, / but I guess it was nothing. {#ch9_g_002}"
+    old "Huh? I thought I saw someone, but I guess it was nothing.{#ch9_g_002}"
     new "あれ？ / 誰かいたと思ったのに、気のせいかな。"
 
-    old "Ouch… / Are you okay, Princess? {#ch9_s_024}"
+    old "Ouch… A-are you all right, Your Majesty?{#ch9_s_024}"
     new "あいたたた……。 / だ、大丈夫ですか、お姫さま。"
 
-    old "I'm fine, but… / Is my familiar all right? / I… fell on top of you. {#ch9_h_012}"
+    old "Oh, I'm fine, but… are you all right, Mr. Familiar? I landed right on top of you.{#ch9_h_012}"
     new "あ、わたくしは大丈夫ですけど……。 / 使い魔さんは大丈夫でしょうか。 / わたくし、下敷きにしてしまいました。"
 
-    old "I'm fine, it's nothing. / Well, you could say it's a perk. {#ch9_s_025}"
+    old "I'm fine, it's nothing. Well, you could say it's a perk.{#ch9_s_025}"
     new "あ、平気ですよ、これくらい。 / むしろ考えようによっては役得で。"
 
     old "Huh? "
@@ -25356,47 +25356,47 @@ translate japanese strings:
     old "By the way, where on earth is this? {#ch9_h_014}"
     new "それにしても、ここはいったいどこです？"
 
-    old "I think this is an old well not in use now. / Maybe they didn't cover the top. {#ch9_s_027}"
+    old "Looks like an abandoned well. I guess they left it uncovered.{#ch9_s_027}"
     new "たぶん、今は使っていない古井戸ですね。 / 上を塞いでなかったのかな。"
 
     old "All right… whoa! {#ch9_s_028}"
     new "よっと……うわわっ。"
 
-    old "These walls are too crumbly to climb. / I might manage alone / if I pushed myself… {#ch9_s_029}"
+    old "These walls crumble too easily to climb. I thought I might be able to make it up on my own if I really tried…{#ch9_s_029}"
     new "この壁じゃ、脆すぎて登れませんね。 / 俺だけなら無理すれば登れるかと / 思ったんですが……。"
 
-    old "What a trouble. / What shall we do? {#ch9_h_015}"
+    old "Oh dear. What shall we do?{#ch9_h_015}"
     new "困りましたわ。 / どうしましょう。"
 
-    old "Am I imagining it, or / you don't sound too worried? {#ch9_s_030}"
+    old "Is it just me, or do you not sound terribly worried?{#ch9_s_030}"
     new "気のせいか、あんまり困ってるようには / 聞こえませんけど……。"
 
-    old "Princess, can you float in the air with magic, / or fly up? {#ch9_s_031}"
+    old "Your Majesty, can you use magic to float or fly up to the top?{#ch9_s_031}"
     new "お姫さま、魔法で宙に浮いたりとか、 / 空を飛んで上まであがったりできます？"
 
-    old "Yes, there is such magic, / and I know it. {#ch9_h_016}"
+    old "Yes, there is such magic, and I know it.{#ch9_h_016}"
     new "ええ、そういう魔法はありますし、 / わたくし覚えておりますけど。"
 
-    old "Phew, thank goodness. / I was worried for a moment. {#ch9_s_032}"
+    old "Phew, thank goodness. I was worried for a moment.{#ch9_s_032}"
     new "うわー、助かった。 / 一時はどうなることかと思った。"
 
-    old "But I didn't bring my wand, / so I can't use magic. {#ch9_h_017}"
+    old "But I didn't bring my wand, so I can't use magic.{#ch9_h_017}"
     new "でもわたくし、杖を持って来ておりませんので、 / 魔法は使えませんわ。"
 
 
-    old "Um, so / there's no way to escape by climbing out? {#ch9_s_034}"
+    old "Um, so you're saying there's no way for us to climb out?{#ch9_s_034}"
     new "ええと、それじゃあれですか。 / ここから登って脱出する手段はない / ということですか？"
 
     old "I suppose so. {#ch9_h_018}"
     new "ええと、そうなりますわね。"
 
-    old "But if we call someone, / they could lower a rope, couldn't they? {#ch9_h_019}"
+    old "But if we call someone, they could lower a rope, couldn't they?{#ch9_h_019}"
     new "でも、誰か人を呼べば、ロープを下ろして / もらって出られるのではありませんか？"
 
-    old "That's true, but / my life would be in danger then. {#ch9_s_035}"
+    old "True, but then I'd be risking my life.{#ch9_s_035}"
     new "それはそのとおりですが、 / その場合、俺の命がピンチになります。"
 
-    old "Oh my. / Then we must think of a way / to save ourselves. {#ch9_h_020}"
+    old "Oh my. Then we must think of a way to save ourselves.{#ch9_h_020}"
     new "あら。 / それでは、なにか自力で助かる方法を / 考えなければいけませんね。"
 
     old "Do you have any ideas?! {#ch9_s_036}"
@@ -25405,55 +25405,55 @@ translate japanese strings:
     old "Well… I can't think of anything. {#ch9_h_021}"
     new "さあ……ちょっと思いつきません。"
 
-    old "Besides… this is actually / kind of fun, isn't it? / We're together, after all. {#ch9_h_022}"
+    old "Besides… I'm rather enjoying myself, so I don't really mind. I'm here with you, after all.{#ch9_h_022}"
     new "それに……これはこれでけっこう / 楽しいですから、いいのかなって。 / 使い魔さんと一緒ですし。"
 
-    old "Those sound like glad words, but / this isn't the time for that. / What should I do—?! {#ch9_s_037}"
+    old "That's kind of nice to hear, but this really isn't the time! What am I gonna do?!{#ch9_s_037}"
     new "なんだか嬉しい台詞のような気もするけど、 / それどころじゃないですよ。 / どうしたらいいんだーっ！？"
 
     old "Huh? What do you mean by 'become independent'? {#ch9_s_040}"
     new "えっ、自立するってどういうことだよ？"
 
-    old "Yeah, staying in this academy forever… / I wonder if being taken care of by Louise and the others / is okay. {#ch9_ha_001}"
+    old "Well, I can't stay here at the academy forever… It doesn't seem right to keep relying on Louise and the others.{#ch9_ha_001}"
     new "うん、いつまでもこの学院で……。 / ルイズさん達の世話になってるのも / どうかなって思って。"
 
-    old "Well, since I was summoned by Louise, / I've always been taken care of by this academy. {#ch9_s_041}"
+    old "If you put it that way, I've been living off the academy ever since Louise summoned me.{#ch9_s_041}"
     new "そんなこといったら、俺なんかルイズに / 召喚されて以来、なんだかんだでずっと / この学院のお世話になってるんだけど。"
 
-    old "But you're Louise's familiar, Saito — of course you're taken care of. But I'm not… {#ch9_ha_002}"
+    old "But you're Louise's familiar, Hiraga-kun. Of course they'd look after you. I'm not, though…{#ch9_ha_002}"
     new "平賀くんはルイズさんの使い魔じゃない。 / お世話になって当然よ。 / でも、私はそうじゃないから……。"
 
-    old "Well, that's true… / But we're probably the only two Japanese / in this world. {#ch9_s_042}"
+    old "Well, sure… But we're probably the only two people from Japan in this world.{#ch9_s_042}"
     new "そりゃそうなんだけどさ……。 / 俺達、この世界でたぶん２人だけの / 日本人じゃないか。"
 
-    old "Besides, we're not strangers to each other. / So maybe I should work here… {#ch9_s_043}"
+    old "Besides, it's not like we're strangers… Maybe you could find work here at the academy…{#ch9_s_043}"
     new "それに、お互いのことを知らない / 間柄でもないんだしさ……。 / だから、学院で働くとかすれば……。"
 
-    old "Hey, Saito… / I got scouted, you know. {#ch9_ha_003}"
+    old "You see, Hiraga-kun… I've been scouted.{#ch9_ha_003}"
     new "あのね、平賀くん……。 / 私、スカウトされちゃったんだ。"
 
-    old "S-scouted? What's that? {#ch9_s_044}"
+    old "S-scouted? For what?{#ch9_s_044}"
     new "ス、スカウトって、なんの？"
 
-    old "Theater, the theater. {#ch9_ha_004}"
+    old "A theater troupe!{#ch9_ha_004}"
     new "劇団よ、劇団。"
 
-    old "Theater? I mean, isn't Weatherby's theater / out of business? {#ch9_s_045}"
+    old "A troupe? Didn't Weatherby's troupe break up?{#ch9_s_045}"
     new "劇団って、あのウェザリーの劇団は / もうなくなったんだろ？"
 
-    old "No. Another theater troupe saw that play / and scouted me because they liked me. {#ch9_ha_005}"
+    old "No, someone from another troupe saw the play and liked my performance enough to offer me a spot.{#ch9_ha_005}"
     new "違うの。 / あの劇を見てくれた別の劇団の人が、 / 私のことを気に入ってスカウトしてくれたのよ。"
 
-    old "This is a good opportunity, / so I'm going to join that troupe. {#ch9_ha_006}"
+    old "This is a good opportunity, so I'm going to join that troupe.{#ch9_ha_006}"
     new "この際、いい機会だから、その劇団のお世話に / なろうと思ってね。"
 
-    old "But being in a troupe means / there might be performances in other towns, right? {#ch9_s_046}"
+    old "But being in a troupe means there might be performances in other towns, right?{#ch9_s_046}"
     new "でもさ、劇団の世話になるってことは、 / 他の街への公演に出ることだってあるんだよな？"
 
-    old "Yeah. We probably won't see each other / as much anymore. {#ch9_ha_007}"
+    old "Yeah. I guess I won't get to see you as often, Hiraga-kun.{#ch9_ha_007}"
     new "うん、そうだね。 / 平賀くんとは会うことが少なく / なっちゃいそうだけどね。"
 
-    old "But I'm looking forward to it. / I can see all sorts of towns in this world. {#ch9_ha_008}"
+    old "But I'm looking forward to it. I can see all sorts of towns in this world.{#ch9_ha_008}"
     new "でもね、私は楽しみにしてるんだ。 / この世界のいろんな街を見て回ることが / できるから。"
 
     old "Maybe I'll find a way back to Japan. {#ch9_ha_009}"
@@ -25462,10 +25462,10 @@ translate japanese strings:
     old "I see, that's right. {#ch9_s_047}"
     new "そっか、そうだよな。"
 
-    old "So, Saito… / If you're willing, please support me. {#ch9_ha_010}"
+    old "So, Hiraga-kun… Will you cheer me on?{#ch9_ha_010}"
     new "だから平賀くん……。 / 良かったら、私のこと応援していてね。"
 
-    old "Ah, of course! / Let's both do our best / to find a way back to Japan. {#ch9_s_048}"
+    old "Ah, of course! Let's both do our best to find a way back to Japan.{#ch9_s_048}"
     new "ああ、もちろんだとも！ / それから、日本へ帰る方法、 / お互いに頑張って見つけだそうぜ。"
 
     old "Yeah! {#ch9_ha_011}"
@@ -25477,79 +25477,79 @@ translate japanese strings:
     old "Yes. Thanks to you. {#ch9_s_052}"
     new "はい。 / おかげさまで。"
 
-    old "I wished I could meet her one last time. {#ch9_h_024}"
+    old "What a shame. I'd hoped to see her one last time.{#ch9_h_024}"
     new "せめて最後に会いたかったのに、 / 残念ですわ。"
 
-    old "I wanted to thank and apologize to her, / but she's already left. {#ch9_h_025}"
+    old "I wanted to thank her and apologize, but now that she's left, there's nothing to be done.{#ch9_h_025}"
     new "彼女にもお礼と謝罪を述べたかったのですが、 / 旅立ってしまったのでは仕方ありませんね。"
 
-    old "Besides, I can't reward everyone for what they've done, / which pains me most of all. {#ch9_h_026}"
+    old "What pains me most is that I can't reward you all for what you've done.{#ch9_h_026}"
     new "それに、今回の件では、 / 皆の功に報いることができないのが、 / なにより心苦しいですわ。"
 
-    old "Of course it can't be helped. / Everyone knows it's a problem / if it becomes public. {#ch9_l_001}"
+    old "That can't be helped. We all know what trouble it would cause if word got out.{#ch9_l_001}"
     new "それこそ仕方ありませんわ。 / 表だってしまっては問題があることを / 全員承知してますから。"
 
-    old "And then there's Weatherby, Haruna, / the Void matter and classified business — / it's all piled up. {#ch9_l_002}"
+    old "Between Weatherby, Haruna and the Void, we already have more than enough secrets to keep.{#ch9_l_002}"
     new "それでなくても、ウェザリーや、ハルナの件。 / それに虚無の件と極秘事項が目白押しです。"
 
-    old "Nobles exist to protect the common folk. / Everyone understands that. {#ch9_l_003}"
+    old "Nobles exist to protect the common folk. Everyone understands that.{#ch9_l_003}"
     new "貴族は民を守るために存在するもの。 / それはみんなが理解していることです。"
 
-    old "I don't mind either. / I understand the situation. {#ch9_s_053}"
+    old "I don't mind either. I understand the situation.{#ch9_s_053}"
     new "俺も構いませんよ。 / 事情は分かってますから。"
 
-    old "Then I feel sorry myself. {#ch9_h_027}"
+    old "Even so, it weighs on my conscience.{#ch9_h_027}"
     new "それではわたくしが心苦しいというもの。"
 
-    old "At least for you, my familiar, / I'd like to offer / what I can do for you personally. {#ch9_h_028}"
+    old "At least let me offer you a personal reward, Mr. Familiar.{#ch9_h_028}"
     new "せめて、使い魔さんには、 / 個人としてのわたくしにできることを / 褒美としたいと思います。"
 
     old "Will you accept it? {#ch9_h_029}"
     new "受け取っていただけますか？"
 
-    old "Huh? / No, don't go to so much trouble… {#ch9_s_054}"
+    old "Huh? No, don't go to so much trouble…{#ch9_s_054}"
     new "え？ / いや、そんなに気使わないで……。"
 
     old "Huh? {#ch9_s_055}"
     new "え？"
 
-    old "Eh… ee-?! P-Princess! A k-k-k-k-k-kiss! Such a thing, no! {#ch9_l_004}"
+    old "Wha… WHAAAT?! Y-Your Majesty! A k-k-k-kiss?! How could you?!{#ch9_l_004}"
     new "え……ええーっ！？ / ひ、姫さま、ききききききキスなんてそんなっ！"
 
-    old "And… / on the lips… {#ch9_l_005}"
+    old "And… on the lips…{#ch9_l_005}"
     new "しかも……。 / 唇に……。"
 
     old "Is this not enough? {#ch9_h_030}"
     new "これでは足りませんか？"
 
-    old "E-enough?! I-It's enough already—! {#ch9_s_058}"
+    old "E-e-enough?! What do you mean, enough?! Whaaa?!{#ch9_s_058}"
     new "たっ、たっ、足りるもなにも、ええー！"
 
-    old "Saito!! / You stupid dog. / What on earth did you do to the Princess?! {#ch9_l_006}"
+    old "Saito!! You stupid dog! What on earth did you do to Her Majesty?!{#ch9_l_006}"
     new "サイトっ！！ / このバカ犬。 / 一体、姫さまに何をしたのよ！"
 
-    old "I didn't do anything!? / But before that, what's that wand in your hand?! {#ch9_s_059}"
+    old "I didn't do anything! Wait, what's with the wand?!{#ch9_s_059}"
     new "なにもしてねーって！？ / いやその前に、その手に持った杖はなに！？"
 
-    old "Fufu… / This is a righteous rod / that administers righteous punishment! / I'll purify your sinful soul with it! {#ch9_l_007}"
+    old "Heh heh heh… This is the wand of justice, here to deliver just punishment! With it I'll cleanse your sinful soul!{#ch9_l_007}"
     new "ふふふ……。 / これは正義の罰を与える正義の杖！ / その罪深い魂を、これで浄化してあげるわ！"
 
     old "Wait a minute, Louise, stop! {#ch9_s_060}"
     new "うわ待てちょっとルイズやめれ！"
 
-    old "No questions asked! {#ch9_l_008}"
+    old "No arguments!{#ch9_l_008}"
     new "問答無用！"
 
-    old "Ooh! {#ch9_s_061}"
+    old "Aaaagh!{#ch9_s_061}"
     new "おあーっ！"
 
     old "Oh my, Louise. {#ch9_h_031}"
     new "あらまあ、ルイズったら。"
 
-    old "Hey, Princess. / I'd appreciate it if you / didn't tease my familiar. {#ch9_d_001}"
+    old "Hey, Princess. Go easy on my partner with all that teasing, will ya?{#ch9_d_001}"
     new "おい、姫さん。 / うちの相棒をからかうのも、 / 大概にしてほしいんだがね。"
 
-    old "Oh. / I wasn't teasing. {#ch9_h_032}"
+    old "Oh? I wasn't teasing him.{#ch9_h_032}"
     new "あら。 / からかってなどいませんよ？"
 
     old "Goodness. / My partner's in trouble too. {#ch9_d_002}"
@@ -40849,16 +40849,16 @@ translate japanese strings:
     old "W-wait… All right, all right, just don't pull so hard!{#ch6_s_039}"
     new "あ、ちょっと……分かりました。分かりましたから、そんなに引っぱらないでください！"
 
-    old "This is a spacious place.{#ch6_h_030}"
+    old "There's so much space here.{#ch6_h_030}"
     new "ここは広いところですね。"
 
-    old "Princess, there seem to be a lot of soldiers here. If we stay too long, they will find you.{#ch6_s_040}"
+    old "Your Majesty, there are soldiers everywhere. If we stay here too long, they'll spot you.{#ch6_s_040}"
     new "お姫さま。ここは兵士が多いみたいですし、あんまり長くいては見つかりますよ。"
 
-    old "How diligent they are. That is a good thing.{#ch6_h_031}"
+    old "My, how very dedicated they are. I'm glad to see it.{#ch6_h_031}"
     new "まあ。仕事熱心なのはよいことですわ。"
 
-    old "This is no time to be so relaxed. They are looking for you… We need to move, quickly.{#ch6_s_041}"
+    old "How can you be so calm? It's you they're looking for… Come on, let's get out of here.{#ch6_s_041}"
     new "そんなのんびりしてる状況じゃないですって。お姫さまを探してるんだから……。とにかく、早く移動しましょう。"
 
     old "Hey, you there.{#ch6_unk_001}"
@@ -40873,16 +40873,16 @@ translate japanese strings:
     old "W-wait a moment!{#ch6_s_042}"
     new "ちょ、ちょっと待ってください！"
 
-    old "What about my cousin?{#ch6_s_043}"
+    old "Is there a problem with my cousin?{#ch6_s_043}"
     new "俺のいとこがどうかしましたか？"
 
     old "Your cousin?{#ch6_unk_003}"
     new "いとこ？"
 
-    old "Yes. She is my cousin from the frontier. She only arrived in the city this morning.{#ch6_s_044}"
+    old "Yes, she's my cousin. She lives way out in the provinces. She only got here this morning.{#ch6_s_044}"
     new "そうです。辺境に住んでるいとこで。今朝この街に着いたばかりなんです。"
 
-    old "I am showing her around right now.{#ch6_s_045}"
+    old "I'm just showing her around.{#ch6_s_045}"
     new "今、俺が道案内してるんですよ。"
 
     old "Sorry. She is not familiar with the city yet.{#ch6_s_046}"
@@ -40891,23 +40891,23 @@ translate japanese strings:
     old "Hm? Oh, all right. You may pass.{#ch6_unk_004}"
     new "ん？ああ、いや、分かった。通ってよし。"
 
-    old "Then, if you will excuse us!"
+    old "Well, we'd better be going!"
     new "それじゃ、失礼しますっ！"
 
-    old "What about my sister-in-law?{#ch6_s_048}"
+    old "Is there a problem with my sister-in-law?{#ch6_s_048}"
     new "俺の義姉がどうかしましたか？"
 
     old "Is that so? Still, we should question her, just in case…{#ch6_unk_005}"
     new "そうなのか？だが、一応取り調べを……。"
 
-    old "Oh, but I have to go to the Duke of Vallière's estate on my husband's business.{#ch6_h_033}"
+    old "Oh, but I have an errand to run for my husband at the Duke of Vallière's residence.{#ch6_h_033}"
     new "あら、わたくしこれから夫の用事で、ヴァリエール公爵様のお屋敷に行かねばいけないのですけれど。"
 
-    old "The Duke of Vallière's estate? Hmm… In that case, perhaps I will ask at the duke's residence later.{#ch6_unk_006}"
+    old "The Duke of Vallière's residence? Hmm… In that case, perhaps I'll make inquiries there later.{#ch6_unk_006}"
     new "ヴァリエール公爵邸に？ううむ……。そういうことなら、後ほど公爵邸に尋ねるか。"
 
 
-    old "What about my fiancée?{#ch6_s_050}"
+    old "Is there a problem with my fiancée?{#ch6_s_050}"
     new "俺の許嫁がどうかしましたか？"
 
     old "Your fiancée?{#ch6_unk_007}"
@@ -40916,13 +40916,13 @@ translate japanese strings:
     old "That's right.{#ch6_s_051}"
     new "そうです。"
 
-    old "She lived on the frontier until now and only arrived in the city this morning so I could introduce her to my family before the wedding.{#ch6_s_052}"
+    old "She's been living out in the provinces. She only got here this morning so I could introduce her to my family before the wedding.{#ch6_s_052}"
     new "今まで辺境に住んでた娘で、結婚式の前に家族に紹介するために、今朝この街に着いたばかりなんですよ。"
 
     old "Is that so? Ah, congratulations.{#ch6_unk_008}"
     new "そうなのか？あー、おめでとう。"
 
-    old "Then, if you will excuse us, we are in a hurry!{#ch6_s_053}"
+    old "Well, we're in a hurry, so if you'll excuse us!{#ch6_s_053}"
     new "それじゃ、急いでるんで失礼しますっ！"
 
     old "Now, let's move before any more nuisances stop us.{#ch6_s_054}"
@@ -40934,7 +40934,7 @@ translate japanese strings:
     old "Oh, this is… a back street, isn't it? What a desolate road…{#ch6_h_035}"
     new "あら、ここは確か……裏路地、ですね？ずいぶんと寂しい通り……。"
 
-    old "Whoa, whoa, whoa, Princess, this won't do! This is dangerous territory where rough characters hang around.{#ch6_s_055}"
+    old "W-wait, Your Majesty, not this way! It's dangerous here. All sorts of thugs hang around this place.{#ch6_s_055}"
     new "うわわわわわ、駄目ですよお姫さま。ここは柄の悪い連中がたむろってる、危険地帯ですよ。"
 
     old "Dangerous?{#ch6_h_036}"
@@ -40955,58 +40955,58 @@ translate japanese strings:
     old "Miss Kirche?{#ch6_h_038}"
     new "キュルケさん、ですの？"
 
-    old "Yes. Kirche is good at handling people, you know…{#ch6_s_059}"
+    old "Well, Kirche has a way with people…{#ch6_s_059}"
     new "ええ。キュルケって、人あしらいが上手っていうか……。"
 
     old "So even if she met some dangerous-looking people here, I think she could talk her way out of it.{#ch6_s_060}"
     new "だから、こういうところで危なそうな連中に会っても、うまいこと切り抜けると思いますよ。"
 
-    old "I see. She is good at handling people.{#ch6_h_039}"
+    old "I see. A way with people…{#ch6_h_039}"
     new "なるほど。人あしらいですか。"
 
     old "Someone like me!{#ch6_s_061}"
     new "俺みたいな子です！"
 
-    old "Hm? Familiar… are you a girl?{#ch6_h_040}"
+    old "Oh? Sir Familiar… are you a girl?{#ch6_h_040}"
     new "え？使い魔さん……女の子でした？"
 
-    old "No, no, no, no, that's not it. I'm a man.{#ch6_s_062}"
+    old "No, no, no! I'm a guy!{#ch6_s_062}"
     new "いえいえいえいえ、違います。俺は男です。"
 
-    old "I mean, a manly girl like me probably wouldn't get attacked.{#ch6_s_063}"
+    old "I mean, someone like me… a girl who looks more like a guy. I doubt anyone would attack her.{#ch6_s_063}"
     new "ですから、俺みたいな……男っぽい女の子なら、襲われたりはしないだろうなあと。"
 
-    old "Oh… is that so? If you were a girl, familiar, I imagine you would be rather cute.{#ch6_h_041}"
+    old "Oh… Really? I think you'd make quite a pretty girl, Sir Familiar.{#ch6_h_041}"
     new "はあ……そうなんですの？使い魔さんが女の子だったら、それなりにかわいい気がしますけれど。"
 
     old "Please don't say creepy things like that.{#ch6_s_064}"
     new "気色悪いこと言わないでください。"
 
-    old "There is no girl who should come to a place like this. That is how dangerous it is.{#ch6_s_065}"
+    old "No girl should come here. That's how dangerous it is.{#ch6_s_065}"
     new "こんなとこに来てもいい女の子なんていません。それだけ危ないところなんですから。"
 
-    old "Hee hee. You treat women with respect, don't you, familiar?{#ch6_h_042}"
+    old "Hee hee. You really do look out for women, don't you, Sir Familiar?{#ch6_h_042}"
     new "くすっ。使い魔さんは女性を大事に扱ってくださるんですね。"
 
     old "Actually, I do. Just kidding.{#ch6_s_066}"
     new "実はそうなんです。なんちて。"
 
-    old "Protecting women… That is the spirit of chivalry. How admirable. Though, familiar, you have quite a silly grin on your face.{#ch6_h_043}"
+    old "Protecting ladies… Now that's true chivalry. How admirable! Though I must say, Sir Familiar, you're grinning from ear to ear.{#ch6_h_043}"
     new "女性を守る……騎士道精神ですね。すばらしいことですわ。でも、使い魔さん、顔が緩んでますけど。"
 
     old "I do not! Heh heh heh.{#ch6_s_067}"
     new "そんなことないですよ、でへへへ。"
 
-    old "A-anyway. It is dangerous to stay here, so let's move on quickly.{#ch6_s_068}"
+    old "A-anyway, it's dangerous here. Let's get going!{#ch6_s_068}"
     new "と、とにかく。こんなところにいたら危険ですから、さっさと移動しましょう。"
 
     old "All right.{#ch6_h_044}"
     new "分かりました。"
 
-    old "This place is so lush and green. It is wide open… What a pleasant view.{#ch6_h_045}"
+    old "How lush and green it is here! Such wide open spaces… What a lovely view.{#ch6_h_045}"
     new "ここは、緑が豊かな場所ですね。広々として……気持ちの良い光景です。"
 
-    old "If we leave the city and follow this highway straight ahead, we will reach the Academy of Magic.{#ch6_s_069}"
+    old "If we leave town and follow this road straight ahead, we'll come to the Academy of Magic.{#ch6_s_069}"
     new "このまま街を出て、この街道をまっすぐ進むと、魔法学院ですね。"
 
     old "So this is the city's boundary.{#ch6_h_046}"
@@ -41032,37 +41032,37 @@ translate japanese strings:
     old "In the world I came from, anyone can travel freely. Someday, perhaps this world will be the same…{#ch6_s_074}"
     new "俺のいた世界は誰だって自由に旅ができます。この世界だっていつかは……。"
 
-    old "Yes, perhaps. Familiar… thank you.{#ch6_h_050}"
+    old "Yes, perhaps. Thank you, Sir Familiar…{#ch6_h_050}"
     new "そうですね。使い魔さん……ありがとう。"
 
-    old "You must not run away.{#ch6_s_075}"
+    old "You can't just run away.{#ch6_s_075}"
     new "逃げちゃ駄目ですよ。"
 
     old "Yes, I understand that. As long as I am queen, I must not forget the responsibilities I bear.{#ch6_h_051}"
     new "ええ、それは分かっています。わたくしが女王である以上、忘れてはならない責務があることは。"
 
-    old "That is why I told you, was it not? It was only idle chatter, nothing more.{#ch6_h_052}"
+    old "That's why I said it was just idle talk. Nothing more.{#ch6_h_052}"
     new "ですから、申し上げたでしょう？戯言なのですよ、ただの。"
 
     old "I'm sorry.{#ch6_s_076}"
     new "すみません。"
 
-    old "It is dangerous when you lose your way.{#ch6_s_077}"
+    old "You'd be in trouble if you lost your way.{#ch6_s_077}"
     new "道に迷うと大変ですよ。"
 
     old "…Yes. My path… Where in the world is it…?{#ch6_h_053}"
     new "……そうですね。わたくしの道……。一体どこにあるのかしら……。"
 
-    old "Well, if you let your guard down because it looks like a straight road, it turns out the paths are actually pretty tangled.{#ch6_s_078}"
+    old "I mean, it looks like there's only one road, but don't let that fool you. I hear it's a real maze out there.{#ch6_s_078}"
     new "いや、一本道だと思って油断してると、けっこう道が複雑に絡み合ってるらしくて。"
 
-    old "Oh my, that sounds difficult.{#ch6_h_054}"
+    old "My, that does sound challenging.{#ch6_h_054}"
     new "まあ、それは大変ですね。"
 
-    old "Even when you think you are doing fine, from the outside it can look like nothing but reckless behavior.{#ch6_s_079}"
+    old "You might think you can handle it, but to everyone else it often looks downright reckless.{#ch6_s_079}"
     new "自分は大丈夫なつもりでも、はたから見ればただの無茶ってこともよくある話ですよ。"
 
-    old "That is a very literal way to get lost.{#ch6_h_055}"
+    old "Oh, you really were talking about getting lost.{#ch6_h_055}"
     new "それは、本当に道に迷う話ですね。"
 
     old "Huh? Did you mean something else?{#ch6_s_080}"
@@ -41090,11 +41090,11 @@ translate japanese strings:
     old "I can be here like this now, but… if you and Louise had not been there in the last battle…{#ch6_h_060}"
     new "今は、こうしていられますけど……。先の戦いで、もしもルイズと使い魔さんがいなければ……。"
 
-    old "The scene would surely have been very different. This peaceful sight exists only because a series of coincidences came together.{#ch6_h_061}"
+    old "All this would surely look very different. We owe the peace we see here today to a string of coincidences, nothing more.{#ch6_h_061}"
     new "きっともっと違った風景になっていたはずです。今この平和な光景があるのも、偶然が重なった結果にすぎないのですわ。"
 
 
-    old "Even if it was coincidence, isn't it enough that the outcome was good?{#ch6_s_085}"
+    old "So what if it was luck? It all worked out, didn't it?{#ch6_s_085}"
     new "偶然だって、結果が良ければいいじゃないですか。"
 
     old "Yes, I suppose so. The people were saved, so we certainly ought to rejoice in that first.{#ch6_h_062}"
@@ -41106,31 +41106,31 @@ translate japanese strings:
     old "Hee hee. Yes, let us.{#ch6_h_063}"
     new "くすっ。そうですね。うふふ。"
 
-    old "Our efforts were not a coincidence.{#ch6_s_087}"
+    old "We didn't work that hard by accident.{#ch6_s_087}"
     new "俺達の努力は偶然じゃありませんよ。"
 
     old "Oh, I am sorry. That is not what I meant.{#ch6_h_064}"
     new "あ、すみません。そういう意味で言ったのではないのです。"
 
-    old "It is just that, when we fell into that crisis, you and Louise happened to be in this country… That itself seemed like a coincidence to me…{#ch6_h_065}"
+    old "It's just… The fact that you and Louise were both in the country at the very moment we needed you seemed like such a coincidence…{#ch6_h_065}"
     new "ただ、あの危機に陥った時に、ルイズと使い魔さんがこの国にいてくれた……。そのこと自体が偶然のように思えて……。"
 
-    old "True… That may have been coincidence. I was summoned by Louise by coincidence, too.{#ch6_s_088}"
+    old "True… Maybe that was luck. After all, it was pure chance that Louise summoned me.{#ch6_s_088}"
     new "確かに……。それは偶然かもしれないですね俺もルイズに偶然召喚されたんだし。"
 
-    old "But because Louise, the soldiers… and above all, you, Princess, worked so hard, we were able to make use of that coincidence.{#ch6_s_089}"
+    old "But we only made the most of that chance because Louise, the soldiers… and most of all you, Your Majesty, gave it everything you had.{#ch6_s_089}"
     new "でも、ルイズや軍人さんや……。何よりお姫さまが頑張ったから、その偶然も活かせたんですよ。"
 
-    old "Do you think so…? Unlike the others, I…{#ch6_h_066}"
+    old "Do you think so…? The others, certainly, but I…{#ch6_h_066}"
     new "そうでしょうか……。他の者はともかく、わたくしは……。"
 
-    old "Please don't say that. You worked hard, Princess. Everyone knows it.{#ch6_s_090}"
+    old "Please don't say that, Your Majesty. You gave it your all. Everyone knows that.{#ch6_s_090}"
     new "そんな風に言わないでくださいよ。お姫さまは頑張った。それはみんなが分かってますよ。"
 
     old "I… hope that is true.{#ch6_h_067}"
     new "だと……いいのですが。"
 
-    old "I do not know what the princess regrets, but it will be all right next time.{#ch6_s_091}"
+    old "I don't know what you regret, Your Majesty, but next time it'll be all right.{#ch6_s_091}"
     new "お姫さまが、なにを後悔してるか分かりませんけど、次は大丈夫ですよ。"
 
     old "Next time…?{#ch6_h_068}"
@@ -41145,10 +41145,10 @@ translate japanese strings:
     old "That's the spirit.{#ch6_s_093}"
     new "そうそう、その意気です。"
 
-    old "We should move on. If we keep standing here, we will only block the way.{#ch6_s_094}"
+    old "Well, if we keep standing here, we'll probably get in people's way.{#ch6_s_094}"
     new "さて、あんまりここに突っ立ってると、通行の邪魔かな。"
 
-    old "Then let us go somewhere else as well.{#ch6_h_070}"
+    old "Then why don't we look around a little more?{#ch6_h_070}"
     new "それでは、他の所にも行ってみましょう。"
 
     old "This place is even livelier than anywhere we've been so far."
@@ -41517,31 +41517,31 @@ translate japanese strings:
     old "As if I would! If you're going to lie, at least tell a better one!"
     new "分かるわけないでしょ！ つくならもっとマシな嘘をつきなさい！"
 
-    old "No regrets about my date with the princess! She asked me to show her the sights, so we went all over town! That was definitely a date!"
+    old "I went on a date with the princess and I don't regret a thing! She asked me to show her the sights, so we went all over town! That definitely counts as a date!"
     new "お姫さまとのデートに悔いなし！ お姫さまに頼まれて、街の名所をあちこちと！ これはデートに間違いない！"
 
     old "…{#ch6_2_d011}"
     new "……。"
 
-    old "Hey, the princess had fun too, so I have no regrets. Ha ha ha."
+    old "Well, the princess had fun too. Now I can die happy. Ha ha ha!"
     new "やー、お姫さまも楽しんでくれたし、 思い残すこともないな。 はっはっは。"
 
     old "…I see. Then I won't have to hold back either."
     new "……そう。 だったらわたしも手加減しなくてすむわ。"
 
-    old "I went to see how things were in town. We visited crowded places and listened to what people were saying."
+    old "I went to see how things were in town. We went wherever there were crowds to hear what people were saying."
     new "街の様子を見てきたんだ。 人の集まるところを回りながら、 街の人がしてる噂やら聞いたり。"
 
-    old "I wonder… is her confidence as queen still wavering, after all?"
+    old "I see… I wonder if the princess still doubts herself as queen…"
     new "そう……。 姫さま……やっぱり、女王としての自信が、 まだ揺らいでるのかしら。"
 
-    old "Yeah. So I took her to a dining hall to help take her mind off it."
+    old "Yeah. That's why I took her somewhere to eat, to get her mind off things."
     new "ああ。 だから、俺もなんとか気がまぎれるように、 食堂に連れてったりしたわけだよ。"
 
-    old "So you were late because of your detour after all!?"
+    old "Wait, so you're late because you stopped for a bite?!"
     new "って、結局あんたの寄り道のせいで 遅くなったのね！？"
 
-    old "I-I guess that's true… Yes, I suppose so."
+    old "W-well, I guess… Yes, ma'am, I suppose you're right."
     new "そ、それはそうかも……。 しれませんですね、はい。"
 
     old "What would you have done if something had happened to the princess? You stupid mutt!"
@@ -41550,37 +41550,37 @@ translate japanese strings:
     old "Aaaaaaagh!"
     new "ぎゃああああああすっ！"
 
-    old "Oh, good… You were still up."
+    old "Oh, good! You're still up."
     new "ああ、良かった。 まだ起きてらしたんですね。"
 
-    old "Princess? What's going on?"
+    old "Your Majesty? What's the matter?"
     new "お姫さま？ どうしたんですか、いったい。"
 
-    old "In fact, I came because I wanted to ask my familiar for something."
+    old "I came to ask a small favor of you, Sir Familiar."
     new "実は、使い魔さんにちょっとお願いがあって 来てしまいました。"
 
-    old "Something? If there's anything I can do, name it."
+    old "A favor? Anything I can do, just say the word."
     new "お願い？ 俺にできることなら、なんでも。"
 
-    old "Oh, that's wonderful. You see, I would like to see the town at night. So I came to ask if you would show me around."
+    old "Oh, wonderful! I've always wanted to see the town at night. Would you show me around?"
     new "ああ良かった。 実は、夜の街というのを見てみたいのです。 それで、使い魔さんに案内をお願いしたくて。"
 
-    old "Wh-what!? I just got scolded by Louise about the daytime thing! I nearly died!"
+    old "Wh-what?! Louise just gave me hell for taking you out this afternoon! I barely made it out alive!"
     new "ええっ！？　昼のことでルイズに 怒られたばかりなんですよ！ 俺、死ぬとこだったし！"
 
     old "I have been out a few times during the day, but I have never once seen the town after sunset."
     new "わたくし、昼間は何度か行ったことが あるのですが、日が暮れてからの街は 出たことが一度もないのです。"
 
-    old "Could it be… slipping out of the inn into the town… or something?"
+    old "You mean… you want us to sneak out of the inn and go into town?"
     new "ひょっとして……。 宿屋を抜け出して街に出る……とか？"
 
     old "Yes. Let's go."
     new "ええ。 まいりましょう。"
 
-    old "Look, I changed into proper clothes, after all. I am completely ready."
+    old "See? I've even changed. I'm all ready to go."
     new "ほら、ちゃんと着替えてまいりましたし、 準備は万端ですわ。"
 
-    old "I am not ready! Mostly in spirit!"
+    old "Well, I'm not! Mentally, for one thing!"
     new "俺の準備ができてませんよ。 主に心の！"
 
     old "Is that a no?{#ch6_3_d001}"
@@ -41589,7 +41589,7 @@ translate japanese strings:
     old "…{#ch6_3_d002}"
     new "……。"
 
-    old "All right. But we'll keep it quiet, so Louise doesn't find out."
+    old "All right. But we'll have to sneak out so Louise doesn't catch us, okay?"
     new "分かりました。 ルイズに見つからないように、こっそりですよ？"
 
     old "Of course! Naturally!"
@@ -41601,28 +41601,28 @@ translate japanese strings:
     old "Is something the matter?"
     new "どうかしましたか？"
 
-    old "The night town looks so different. It appears completely unlike the daytime. It's as if it were an entirely different town…"
+    old "How the town changes at night! Why, you'd hardly recognize it in the dark. It's like a different town altogether…!"
     new "夜の街は、こうも景色が変わるのですね。 昼とは全く様子が異なって見えます。 まるで、別の街のようですわ……！"
 
-    old "Well, it certainly is around here."
+    old "Well, this part of town sure does."
     new "まあ、ここらへんはそうですね。"
 
-    old "Come in, come in. Oh, you there with the beautiful young lady - what about a little something for your companion?"
+    old "Step right up, step right up! Hey, lad, that's a pretty girl you've got there! How about a little something for the lady?"
     new "さあさあ、いらっしゃい。 お、そこのべっぴんさん連れた兄ちゃん、 どうだい、お連れのご婦人にひとつ。"
 
     old "My, how pretty! So many colorful rings!"
     new "まあ、きれい！ こんなに色とりどりの指輪が！"
 
-    old "Um… Princess, is it that unusual to you?"
+    old "Um… Your Majesty, have you never seen rings like these before?"
     new "ええと……。 お姫さま、そんなに珍しいですか？"
 
-    old "It's not that it's unusual, but isn't it beautiful? Oh, this is…"
+    old "Oh, I have. But aren't they lovely? Oh, this one…"
     new "珍しいわけではありませんけれど、 きれいではありませんか？ あら、これは……。"
 
     old "Miss, which one caught your eye?"
     new "お嬢さん、どれが気に入ったかね。"
 
-    old "Let me see… this top one, with the delicate craftsmanship, is…"
+    old "Let's see… That one at the top, perhaps. Such delicate work…"
     new "そうですわね、この一番上の、 繊細な細工のものなどは……。"
 
 
@@ -41632,23 +41632,23 @@ translate japanese strings:
     old "Are you sure?{#ch6_3_d005}"
     new "よろしいんですの？"
 
-    old "Well, for something like this, I can manage with my pocket money."
+    old "Well, I've got enough on me for a ring like that."
     new "ま、これくらいだったら俺の手持ちのお金でも 買えますから。"
 
     old "No, that's not what I mean…"
     new "いえ、そうではなくて……。"
 
-    old "You must have better ones at home?"
+    old "You must have nicer rings than these, right?"
     new "もっといいのを持ってるでしょう？"
 
     old "Well, that is true, but…"
     new "それは、そうですけど……。"
 
-    old "But those are things that have been in our house for a long time, or gifts given to it. They are not things that belong to me personally."
+    old "But they're either family heirlooms or gifts to my family. None of them belong to me personally."
     new "でもそれらは、我が家に以前からある物で あったり、我が家に贈られた物です。 わたくし個人の物ではありません。"
 
 
-    old "The ring itself may be cheap, but choosing it for myself is what makes it enjoyable. That is a value that cannot be put a price on."
+    old "The ring itself may not be worth much, but the joy of looking through them and choosing one myself… You can't put a price on that."
     new "指輪自体は安いものかもしれませんが、 こうして自分で見て選ぶのが楽しいのです。 それは、値のつけようのない価値なのです。"
 
     old "Wouldn't you like to see other shops too?{#ch6_3_d007}"
@@ -41660,70 +41660,70 @@ translate japanese strings:
     old "All right then."
     new "よしっ。"
 
-    old "Dad, give me this ring. Is this enough?"
+    old "Hey, mister, I'll take this ring. Is that enough?"
     new "親父、この指輪ちょうだい。 これで足りる？"
 
-    old "Familiar!?"
+    old "Sir Familiar?!"
     new "使い魔さん！？"
 
-    old "Right away, thank you for your patronage!"
+    old "Here you go! Much obliged!"
     new "へい、毎度！"
 
-    old "Here you are, Princess."
+    old "Here you are, Your Majesty."
     new "はい、お姫さま。"
 
     old "Ah… thank you…"
     new "あ……ありがとうございます……。"
 
-    old "Heh, how does it look?"
+    old "Hee hee. How does it look?"
     new "ふふっ、どうですか。"
 
     old "Yeah, it's really pretty for something from a street stall."
     new "うん、露店のものにしては、キレイですね。"
 
-    old "Heh heh. Looking at it like this, it almost looks like an engagement ring."
+    old "Hee hee. Now that I'm wearing it, it almost looks like an engagement ring, doesn't it?"
     new "うふふっ。 こうやって見ると、なんだか婚約指輪 みたいですね。"
 
     old "Hm?{#ch6_3_d008}"
     new "はい？"
 
-    old "Nothing at all. Heh heh."
+    old "Oh, nothing. Hee hee."
     new "なんでもありませんよ。 うふふっ。"
 
-    old "Good grief! As it turns out, we went and wasted a whole day yesterday, all for nothing!{#ch7_l_001}"
+    old "Honestly! We wasted the whole day yesterday!{#ch7_l_001}"
     new "まったくもう！　結局、昨日はまるまる１日、　無駄に過ごしちゃったじゃないの！"
 
-    old "Ah, no, I really am sorry about that.{#ch7_s_001}"
+    old "Uh… I'm really sorry about that.{#ch7_s_001}"
     new "あー、いや、それは本当にすまない。"
 
-    old "Are you really reflecting on it?{#ch7_l_002}"
+    old "Are you really sorry?{#ch7_l_002}"
     new "本当に反省してるの？"
 
-    old "Why are you just sitting there in silence, making all those faces? It's frankly unsettling.{#ch7_l_003}"
+    old "Why are you making faces instead of answering me? You're creeping me out.{#ch7_l_003}"
     new "なにを黙ったまま百面相してるのよ。　なんだか気味悪いわね。"
 
     old "You two are lively for this early in the morning.{#ch7_k_001}"
     new "朝からにぎやかね、あんた達。"
 
-    old "There's something important I want to talk about, if I may? It's about the bomb user.{#ch7_k_002}"
+    old "Can we talk? It's important. It's about the bomber.{#ch7_k_002}"
     new "大事な話があるんだけど、いいかしら？　爆弾使いのことなんだけど。"
 
     old "……! Did you find something!?{#ch7_l_004}"
     new "……！　なにか分かったの！？"
 
-    old "This is only at the stage of being suspicious, mind you.{#ch7_k_003}"
+    old "Mind you, it's just a hunch for now.{#ch7_k_003}"
     new "これはあくまでも、疑わしいって　段階の話だけど。"
 
-    old "But I've thought of the perfect place for the bomb user to hole up in.{#ch7_k_004}"
+    old "I thought of the perfect place for the bomber to hide.{#ch7_k_004}"
     new "爆弾使いが潜伏するのに、　最適な場所を思いついたの。"
 
     old "And where is that?{#ch7_si_001}"
     new "それってどこですか？"
 
-    old "The theater. Just to be thorough — I had already been looking into it since before, you know.{#ch7_k_005}"
+    old "The theater. I've been looking into it for a while now, just in case.{#ch7_k_005}"
     new "劇場よ。　念のため、前から調べは進めていたんだけどね。"
 
-    old "Hold on. 'Since before'? How long have you suspected the theater?{#ch7_l_005}"
+    old "Wait. 'For a while'? Since when have you suspected the theater?{#ch7_l_005}"
     new "ちょっと待って。　前からって、あんたいつから劇場を　疑っていたの？"
 
     old "Don't tell me you already suspected it back when we were helping out with the play?{#ch7_s_002}"
@@ -41732,7 +41732,7 @@ translate japanese strings:
     old "Yes, that's right.{#ch7_k_006}"
     new "ええ、そうよ。"
 
-    old "I see. So that was the reason you stormed out mid-play faking a fit, too — to check the inside and the surroundings. {#ch7_s_003}"
+    old "I see. So you pretended to lose your temper and stormed out so you could search the theater and the surrounding area.{#ch7_s_003}"
     new "なるほどな。　途中でキレたふりして出て行ったのも、　内部や周辺を調べるためだったのか。"
 
     old "Exactly. Her Majesty asked me to the moment she arrived, so I did my digging on the side.{#ch7_k_007}"
@@ -41741,16 +41741,16 @@ translate japanese strings:
     old "Kirche!? Is that true!?{#ch7_l_006}"
     new "キュルケ！？　それ本当！？"
 
-    old "What would lying to you accomplish? Feel free to have Her Majesty confirm it.{#ch7_k_008}"
+    old "Why would I lie? Ask Her Majesty yourself if you like.{#ch7_k_008}"
     new "嘘ついてどうするのよ。　女王陛下に確認してもらってもいいわよ。"
 
-    old "How could you keep something that important to yourself!? Is it that you think I can't be relied on?{#ch7_l_007}"
+    old "How could you keep something that important from me!? Don't you think you can count on me?{#ch7_l_007}"
     new "なんで、そんな重要なことを言わないのよ！　わたしじゃ頼りにならないってこと？"
 
     old "Calm down, Louise.{#ch7_s_004}"
     new "落ち着けよ、ルイズ。"
 
-    old "How could I possibly calm down!? Why would you entrust such an important duty to Kirche! And behind our backs, no less!{#ch7_l_008}"
+    old "How can I calm down!? Why would Her Majesty give Kirche such an important job!? And behind our backs, too!{#ch7_l_008}"
     new "落ち着いてなんかいられないわよ！　なんでキュルケにそんな大事な役目を任せるの！　しかも、わたし達に内緒で！"
 
     old "That's… well…{#ch7_s_005}"
@@ -41762,7 +41762,7 @@ translate japanese strings:
     old "What exactly makes Kirche 'the one'?{#ch7_l_009}"
     new "キュルケのどこが？"
 
-    old "Well, more than anything, how good she is at handling people. Her feminine wiles especially.{#ch7_s_007}"
+    old "Well, she's good with people, for one thing. Especially when she turns on the charm.{#ch7_s_007}"
     new "ま、なんと言っても人あしらいのうまさだな。　特に色仕掛けとか。"
 
     old "That's beyond you, Louise.{#ch7_k_009}"
@@ -41771,7 +41771,7 @@ translate japanese strings:
     old "What did you just say!?"
     new "なんですってえ！？"
 
-    old "It's because leaving it to you made me uneasy.{#ch7_s_008}"
+    old "She was probably worried about leaving it to you.{#ch7_s_008}"
     new "ルイズに任せるのは不安だったからだろ。"
 
 
@@ -41796,14 +41796,14 @@ translate japanese strings:
     old "As if that could resolve anything!{#ch7_l_014}"
     new "そんなわけないでしょ！"
 
-    old "Louise had Louise's role, and I had mine. So please don't take it out on Her Majesty.{#ch7_k_010}"
+    old "You had your part to play, Louise, and I had mine. Please don't blame Her Majesty for that.{#ch7_k_010}"
     new "ルイズにはルイズの、あたしにはあたしの　役割があったってことよ。　そのことについて女王陛下を責めないであげて。"
 
 
     old "Louise… I'm sorry.{#ch7_h_001}"
     new "ルイズ……。　ごめんなさい。"
 
-    old "No, not at all. If that is what Your Highness has decided, I have nothing to say.{#ch7_l_016}"
+    old "It's all right, Your Majesty. If that's your decision, I won't object.{#ch7_l_016}"
     new "いえ、いいんです。　それが姫さまが決めたことなら、　わたしは何も言いません。"
 
     old "Now, as for what the investigation turned up…{#ch7_k_011}"
@@ -41815,41 +41815,41 @@ translate japanese strings:
     old "Yes. For one thing, that theater sees more people coming and going than an actual production would need.{#ch7_k_012}"
     new "ええ。　まず、あの劇場は、実際の公演に必要な　人手以上に、人間の出入りがあるわ。"
 
-    old "And another thing — for a little playhouse serving commoners, quite a few people of rather high station have been coming and going there.{#ch7_k_013}"
+    old "And for a little playhouse catering to commoners, it attracts some surprisingly well-born visitors.{#ch7_k_013}"
     new "それにね、庶民相手の芝居小屋にしては、　どうも身分が高そうな人達も出入りしてるの。"
 
     old "Huh? You mean…{#ch7_l_017}"
     new "え？　それって……。"
 
-    old "Incognito, presumably, but most likely nobles of Tristain itself.{#ch7_k_014}"
+    old "I'd say they're Tristain nobles traveling incognito.{#ch7_k_014}"
     new "お忍びだろうけど、おそらくトリステイン国内の　貴族達でしょうね。"
 
     old "So… it is as I thought.{#ch7_h_002}"
     new "やはり……そうですか。"
 
-    old "Your Highness? Do you know something about this?{#ch7_s_014}"
+    old "Your Majesty? Do you know something about this?{#ch7_s_014}"
     new "お姫さま？　なんか知ってるんですか？"
 
 
-    old "They will most likely… sell me off in exchange for their own standing.{#ch7_h_004}"
+    old "I suspect… they mean to betray me to secure their own positions.{#ch7_h_004}"
     new "おそらく……自分の地位と引き換えに、　わたくしを売るつもりなのでしょう。"
 
     old "Wh-what!? How could they even…!{#ch7_l_018}"
     new "ええっ！？　な、なんてことなの……。"
 
-    old "There's no one who could be that reckless, never thinking of the consequences!{#ch7_l_019}"
+    old "I can't believe anyone could be so shortsighted!{#ch7_l_019}"
     new "いくらなんだって、そこまで後先考えない　人がいるなんて！"
 
     old "Destroying the royal house, descended from Founder Brimir, would only cause this land to lose Brimir's blessing!{#ch7_l_020}"
     new "始祖ブリミルの後裔たる王家を滅ぼすことは、　この国からブリミルの加護を失わせるだけです！"
 
-    old "But listen, Louise. Quite a few voices wonder what a single queen can actually accomplish.{#ch7_h_005}"
+    old "But Louise, many people doubt that a queen can do much on her own.{#ch7_h_005}"
     new "でもね、ルイズ。　女王１人で何ができるのか、と　疑問視する声は少なくないのです。"
 
-    old "The ones among them who were impatient have evidently moved to act. That is what this must be.{#ch7_h_006}"
+    old "It seems the more impatient among them have decided to act.{#ch7_h_006}"
     new "その中の、事を急ぐ人達が実際の行動に出た、　そういうことなのでしょう。"
 
-    old "How… how utterly shallow of them! The nobles who are supposed to protect Your Highness… what a disgrace!{#ch7_l_021}"
+    old "How… how shortsighted! The very nobles who should be protecting you, Your Majesty… How could they!?{#ch7_l_021}"
     new "なんて……なんて浅はかなっ！　姫さまを守るべき貴族が……っ！　なんてことを！"
 
 
@@ -41859,10 +41859,10 @@ translate japanese strings:
     old "No rushing.{#ch7_t_001}"
     new "急いではだめ。"
 
-    old "She's right. Going while it's still daylight would accomplish nothing but danger.{#ch7_k_015}"
+    old "She's right. It's too dangerous to go in broad daylight.{#ch7_k_015}"
     new "そうね。　まだ日が明るいうちに行くのは危険なだけよ。"
 
-    old "And splitting into teams.{#ch7_t_002}"
+    old "We should split up, too.{#ch7_t_002}"
     new "あと、チーム分け。"
 
     old "So, we split into several groups and each enter the theater through one of its main entrances? That's more efficient, right?{#ch7_s_015}"
@@ -41877,7 +41877,7 @@ translate japanese strings:
     old "And how do we split up?{#ch7_k_016}"
     new "それじゃ、どうやって分ける？"
 
-    old "Given the situation, pairs of two would do fine, no?{#ch7_s_016}"
+    old "Why don't we go in pairs?{#ch7_s_016}"
     new "この際、２人１組でいいんじゃないか？"
 
     old "True enough. Then I'm going with Tabitha.{#ch7_k_017}"
@@ -41916,40 +41916,40 @@ translate japanese strings:
     old "Understood. Do be careful out there, Hiraga-kun.{#ch7_ha_001}"
     new "分かった。　平賀くん、気をつけてね。"
 
-    old "Wait, please. I will go with them as well.{#ch7_h_008}"
+    old "Please wait. I'm coming with you.{#ch7_h_008}"
     new "待ってください。　わたくしも共にまいります。"
 
-    old "You must not, Your Highness! We are about to storm what may well be the enemy's hideout.{#ch7_l_024}"
+    old "You mustn't, Your Majesty! We could be walking straight into the enemy's hideout!{#ch7_l_024}"
     new "それはいけませんわ！　わたし達、これから敵のアジトかもしれない　場所に乗り込もうとしているのですよ。"
 
     old "Yes, I am fully aware of it.{#ch7_h_009}"
     new "ええ、承知しています。"
 
-    old "In that case, Your Highness, please stay here and look to your own safety. Storming in yourself is exactly what the enemy wants!{#ch7_l_025}"
+    old "Then please stay here where it's safe, Your Majesty. If you go there in person, you'll be playing right into their hands!{#ch7_l_025}"
     new "でしたら、姫さまはここでご自分の身を　お守りください。　御自らが乗り込むのは敵の思うつぼです！"
 
-    old "It makes me happy that you worry, Louise. But this whole affair is my doing. It was I who asked you all to investigate.{#ch7_h_010}"
+    old "I appreciate your concern, Louise. But this all started because of me. And I'm the one who asked you to investigate.{#ch7_h_010}"
     new "心配してくれる気持ちは嬉しいわ、ルイズ。　でも今回の一件、わたくしが原因。　あなた達に調査を依頼したのもわたくしです。"
 
-    old "I cannot send you all off into danger and remain idle in safety by myself.{#ch7_h_011}"
+    old "I can't send you into danger while I stay here safe and sound.{#ch7_h_011}"
     new "あなた達を危険な場所に向かわせて、　わたくしだけが安全な場所で安穏としている　わけにはまいりません。"
 
-    old "Promise me you won't overdo it. If it gets dangerous, you run. Understood?{#ch7_s_019}"
+    old "Promise me you won't take any chances. If things get dangerous, run. All right?{#ch7_s_019}"
     new "無理はしないと約束してください。　危なくなったら、逃げる。　いいですね？"
 
-    old "Then… that is acceptable, yes?{#ch7_h_012}"
+    old "Then… I may come with you?{#ch7_h_012}"
     new "では……よろしいのですね？"
 
     old "Saito! Don't go deciding things all on your own!"
     new "ちょっとサイト！　なに勝手に決めてるのよ！"
 
-    old "When Her Highness has put it that strongly, it's not something one can stop anymore."
+    old "After what the princess just said, how can we stop her?"
     new "お姫さまにここまで言われちゃ、　止められないじゃないか。"
 
-    old "Then it can't be helped. I will protect Your Highness.{#ch7_s_021}"
+    old "All right, then. I'll protect you, Your Majesty.{#ch7_s_021}"
     new "仕方ないです。　お姫さまは俺が守ります。"
 
-    old "Oh… so it is acceptable, then?{#ch7_h_013}"
+    old "Oh… Then I may come with you?{#ch7_h_013}"
     new "え……。　それでは、よろしいのですね？"
 
 
@@ -41960,25 +41960,25 @@ translate japanese strings:
     old "Just sit tight and wait here, please!{#ch7_s_023}"
     new "いいからおとなしく待っててください！"
 
-    old "That is not happening.{#ch7_h_014}"
+    old "I'm afraid I can't do that.{#ch7_h_014}"
     new "そうはいきません。"
 
-    old "B-but if anything happens to Your Highness, the entire country is in jeopardy! I'm begging you, please wait here.{#ch7_s_024}"
+    old "B-but if anything happens to you, Your Majesty, the whole country's in trouble! Please, I'm begging you, wait here.{#ch7_s_024}"
     new "だ、だけど、お姫さまになにかあったら、　この国がピンチなんですよ？　お願いですから、ここで待っててくださいよ。"
 
     old "I refuse.{#ch7_h_015}"
     new "嫌です。"
 
-    old "Haah… hopeless, Saito. Once Her Highness gets this stubborn, there is no changing her mind.{#ch7_l_029}"
+    old "It's no use, Saito. Once the princess digs her heels in like this, there's no changing her mind.{#ch7_l_029}"
     new "はあ……無理よ、サイト。　ここまで意固地になっちゃったら、　姫さまが意見を変えるなんてありえないわ。"
 
     old "Unbelievable…{#ch7_s_025}"
     new "なんてこった……。"
 
-    old "Understood. My familiar and I shall serve as Your Highness's escort.{#ch7_l_030}"
+    old "Very well, Your Majesty. My familiar and I shall escort you.{#ch7_l_030}"
     new "分かりました。　姫さまの供はわたしと使い魔が、　勤めさせていただきます。"
 
-    old "Whatever may come, we shall protect Your Highness.{#ch7_l_031}"
+    old "Whatever happens, we'll protect you, Your Majesty.{#ch7_l_031}"
     new "何があろうと、姫さまはわたし達が　お守りいたしますわ。"
 
     old "Thank you, Louise. I am grateful. I will take care not to get in your way.{#ch7_h_016}"
@@ -41993,10 +41993,10 @@ translate japanese strings:
     old "Doesn't something seem off to you?{#ch7_h_017}"
     new "おかしくありませんか？"
 
-    old "Your Highness? What is the matter?{#ch7_l_033}"
+    old "Your Majesty? What's the matter?{#ch7_l_033}"
     new "姫さま？　どうなさったんです？"
 
-    old "Even at night, there being so little as a trace of people around is…{#ch7_h_018}"
+    old "I know it's late, but there's not a soul in sight…{#ch7_h_018}"
     new "夜とはいえ、ここまで人の気配がない　というのは……。"
 
     old "My, my, look who it is… What brings you here at this late hour?{#ch7_w_001}"
@@ -42011,49 +42011,49 @@ translate japanese strings:
     old "I see. Even so, sneaking in without so much as a greeting — isn't that rather rude?{#ch7_w_002}"
     new "なるほど。　だからって挨拶もなしに　こっそり入って来るのは失礼じゃない？"
 
-    old "Creeping about without a word of greeting started with you, if I may say. Now where have you hidden the bomb user?{#ch7_l_035}"
+    old "Weren't you the first to sneak around without so much as a hello? Where have you hidden the bomber?{#ch7_l_035}"
     new "挨拶もなしにコソコソ動いてるのは、　そちらが先じゃないのかしら。　爆弾使いはどこに隠したの？"
 
     old "Oh dear. So you saw through it after all.{#ch7_w_003}"
     new "あら、やっぱり見破られたのね。"
 
-    old "Who put you up to it? The one standing behind you — of what country, and who?{#ch7_s_028}"
+    old "Who put you up to this? Who's backing you, and what country are they from?{#ch7_s_028}"
     new "誰の差し金だ？　お前の背後にいるのは、　いったいどこの国の、誰だ？"
 
     old "First, shall I tell you an interesting story?{#ch7_w_004}"
     new "その前に面白い話をしましょうか。"
 
-    old "You see, the village I was born in has been officially ruled to have never existed. All because I existed.{#ch7_w_005}"
+    old "Officially, the village where I was born never existed. And all because I did.{#ch7_w_005}"
     new "わたしが生まれた村はね、　公式には存在しないことにされてしまったの。　わたしが存在していたためにね。"
 
     old "Huh…?{#ch7_h_019}"
     new "え……？"
 
-    old "I was raised by a noble father, and brought up as nobility.{#ch7_w_006}"
+    old "My father was a nobleman. He raised me as a noblewoman.{#ch7_w_006}"
     new "わたしは、貴族の父に育てられて、　貴族として育ったわ。"
 
     old "My magic was considerable, too. I never slacked in my studies or my daily training.{#ch7_w_007}"
     new "魔力も相当なものだったわ。　勉強も、日々の努力も怠らなかったからね。"
 
-    old "But the moment my existence became known to the capital, everything changed. It was all denied.{#ch7_w_008}"
+    old "But the moment they learned about me in the capital, everything changed. Suddenly none of it counted.{#ch7_w_008}"
     new "でも、わたしの存在が都に知られた瞬間、　状況が一変したわ。　全てが否定されたのよ。"
 
     old "My father was persecuted, then killed. What's more, our whole family was stripped of its rank, and our property was confiscated.{#ch7_w_009}"
     new "父は迫害され、殺され。　しかも、一族すべての身分は剥奪され、　財産も没収されたわ。"
 
-    old "You are a daughter of the beast-people, then. A child born between a noble and one of the beast-folk…{#ch7_h_020}"
+    old "So your mother was one of the beast-people. A child born to a nobleman and one of the beast-people…{#ch7_h_020}"
     new "あなたは、獣人の娘なのですね。　貴族と獣人の間に生まれた子……。"
 
     old "Beast-people?{#ch7_s_029}"
     new "獣人？"
 
-    old "The native people of Halkeginia. Because of all sorts of prejudice, they are often the ones persecuted.{#ch7_h_021}"
+    old "The native people of Halkeginia. They often face persecution because of widespread prejudice.{#ch7_h_021}"
     new "ハルケギニアの先住民族です。　さまざまな偏見から、迫害を受けることが　多いのです。"
 
-    old "Hm? Persecution? Wrong — it was elimination.{#ch7_w_010}"
+    old "Persecution? Is that what you call it? They wanted us gone!{#ch7_w_010}"
     new "あん？　迫害？　違うだろ、排除だろ？"
 
-    old "To protect the nobles' standing, they loathe and eliminate every unlike element.{#ch7_w_011}"
+    old "To protect their status, the nobles get rid of anyone who's different. They can't stand the sight of us.{#ch7_w_011}"
     new "貴族の地位を守るためには　あらゆる異分子を忌み嫌い、排除する。"
 
     old "If it were only me, so be it. That much could be put down to a personal grudge.{#ch7_w_012}"
@@ -42063,68 +42063,68 @@ translate japanese strings:
     new "ところがどうだい。　父が持っていた村すべてを焼き払い、　住人を追い払ったのさ。"
 
 
-    old "And the princess over there — her station was built on just such sacrifice, and yet she simply lives at ease. Is that something to be permitted?{#ch7_w_014}"
+    old "And that princess over there lives without a care in the world, after all that others sacrificed for her title. How is that fair?{#ch7_w_014}"
     new "そこのお姫様は、そんな犠牲の上に作られた　身分のはずなのに、ただ安穏と暮らしてる。　そんなことが許されていいの？"
 
-    old "I intend to turn this absurd world upside down. And I will not balk at any means to do it.{#ch7_w_015}"
+    old "I want to turn this rotten world upside down. And I'll stop at nothing to do it.{#ch7_w_015}"
     new "わたしとしてはこのふざけた世界を　ひっくり返したいの。　そのためにはどんな手段でも選ばないわ。"
 
-    old "You would know, wouldn't you, Saito? This world as seen from another world — how does it look?{#ch7_w_016}"
+    old "You understand, don't you, Saito? What do you make of this world, coming from another one?{#ch7_w_016}"
     new "サイトなら分かるでしょ？　異世界から見た、この世界はどう？"
 
 
-    old "I think I understand her.{#ch7_s_031}"
+    old "I think I see what you mean.{#ch7_s_031}"
     new "分かる気がする。"
 
-    old "You utter dog fool. Just what is it you 'understand'?{#ch7_l_036}"
+    old "You stupid dog! What do you mean, you 'understand'?{#ch7_l_036}"
     new "このバカ犬。　何が分かる気がするよ。"
 
-    old "That still doesn't mean anything she does will ever be accepted.{#ch7_l_037}"
+    old "That doesn't give her the right to do whatever she wants!{#ch7_l_037}"
     new "だからといって、何をやっても　認められるはずがないわ。"
 
-    old "Even so, crime is not something I can allow!{#ch7_s_032}"
+    old "That still doesn't mean I can condone a crime!{#ch7_s_032}"
     new "だからと言って、　犯罪を許すわけにはいかない！"
 
     old "What's that? That we should patiently go around persuading everyone? Don't be absurd.{#ch7_w_017}"
     new "なにそれ？　辛抱強く説得でもしてまわれって言うの？　馬鹿言ってるんじゃないわよ。"
 
-    old "How should I know.{#ch7_s_033}"
+    old "Why should I care?{#ch7_s_033}"
     new "そんなこと知るか。"
 
     old "Well, that figures. In the end, it's someone else's problem to you.{#ch7_w_018}"
     new "まあ、そんなところでしょうね。　結局は他人事だものね。"
 
-    old "And that's when it happened. Someone appeared, promising to restore me to the rank I originally held.{#ch7.2_w_001}"
+    old "That's when someone came along and offered to restore my rightful title.{#ch7.2_w_001}"
     new "そんな時よ。　わたしに本来の身分を取り戻してやるって　言ってくれる人が現れたの。"
 
-    old "Which means… your mastermind intends to grant you the standing of a noble?{#ch7.2_h_001}"
+    old "Do you mean… the person behind all this has promised to make you a noblewoman?{#ch7.2_h_001}"
     new "それは……あなたの黒幕が、　あなたに貴族の身分を与えるという意味ですか？"
 
-    old "The standing that was originally mine in the first place. I would simply be taking it back. Besides, there is a promise to restore the village as well.{#ch7.2_w_002}"
+    old "I'd only be taking back what was mine by right. Besides, I was promised they'd rebuild the village too.{#ch7.2_w_002}"
     new "本来、わたしが受けとっていた身分。　それを取り戻すだけよ。　それに、村も復興させるって約束だしね。"
 
-    old "……! Since when did she have this many companions!?{#ch7.2_l_001}"
+    old "…! When did she get so many people on her side?!{#ch7.2_l_001}"
     new "……！　いつのまに、こんなに仲間が！？"
 
-    old "Ugh — we've been surrounded.{#ch7.2_s_001}"
+    old "Damn, they've got us surrounded.{#ch7.2_s_001}"
     new "くっ、囲まれたか。"
 
-    old "It was a short acquaintance, but I enjoyed it. Now then, ladies and gentlemen — I bid you a good day.{#ch7.2_w_003}"
+    old "We haven't known each other long, but it's been fun. And now, ladies and gentlemen, I bid you farewell.{#ch7.2_w_003}"
     new "短い付き合いだったけど、楽しかったわ。　それでは皆様、ごきげんよう。"
 
-    old "Ah — stop right there!{#ch7.2_l_002}"
+    old "Hey, wait!{#ch7.2_l_002}"
     new "あ、待ちなさいっ！"
 
-    old "We have to hurry after her… is what I'd like to say, but first we have to deal with this lot.{#ch7.2_s_002}"
+    old "We'd better hurry after her… but first we'll have to deal with these guys.{#ch7.2_s_002}"
     new "早く追いかけなきゃ……と言いたいが、　その前にこいつらを片づけないとな。"
 
-    old "They're coming! Both of you, watch out!{#ch7.2_s_003}"
+    old "Here they come! Watch out, you two!{#ch7.2_s_003}"
     new "来るぞ！　２人とも気をつけろ！"
 
-    old "Come on! We must hurry after Weatherby!{#ch7.2_l_003}"
+    old "Come on! Quick, after Weatherby!{#ch7.2_l_003}"
     new "さあっ！　早くウェザリーを追うわよ。"
 
-    old "So it was you after all, darling! We heard the sounds of the fighting, so we came running in a panic!{#ch7.2_k_001}"
+    old "So it was you, darling! We heard fighting and came running!{#ch7.2_k_001}"
     new "やっぱり、ダーリンだったのね！　戦闘の音が聞こえたから、　慌てて来てみたのよ！"
 
     old "Kirche! And Tabitha, too!{#ch7.2_l_004}"
@@ -42136,13 +42136,13 @@ translate japanese strings:
     old "I'm fine.{#ch7.2_t_001}"
     new "大丈夫。"
 
-    old "I had a look around the back entrance, but there was nothing in particular there.{#ch7.2_k_002}"
+    old "We went in through the back and had a look around, but we didn't find anything unusual.{#ch7.2_k_002}"
     new "裏口からひととおり見てきたけど、　特に何もなかったわ。"
 
-    old "There you all are! Something terrible has happened, you know.{#ch7.2_g_001}"
+    old "There you are! Something terrible's happened!{#ch7.2_g_001}"
     new "みんな、ここにいたのか！　大変なことになったぞ。"
 
-    old "Guiche with Montmorency!? Just what happened?{#ch7.2_s_004}"
+    old "Guiche and Monmon?! What's going on?{#ch7.2_s_004}"
     new "ギーシュにモンモン！？　いったいどうしたんだ。"
 
     old "Did something happen?{#ch7.2_l_005}"
@@ -42151,70 +42151,70 @@ translate japanese strings:
     old "Don't tell me…{#ch7.2_s_005}"
     new "まさか……。"
 
-    old "Don't tell me Weatherby went off that way!?{#ch7.2_s_006}"
+    old "Did Weatherby come your way?!{#ch7.2_s_006}"
     new "まさか、ウェザリーがそっちに行ったのか！？"
 
     old "No, that's not it…!{#ch7.2_g_002}"
     new "いや、そうじゃなくて……！"
 
-    old "Then what is it? Quit dangling it in front of us and just say it!{#ch7.2_s_007}"
+    old "Then what is it? Quit keeping us in suspense and spit it out!{#ch7.2_s_007}"
     new "じゃあ、なんだってんだよ。　もったいつけないで、さっさと言えよ！"
 
     old "Was there some kind of trap?{#ch7.2_s_008}"
     new "何か罠でもあったのか？"
 
-    old "Close! Oh-so very close! But you're just a little off, you see.{#ch7.2_g_003}"
+    old "Close! Very close indeed! But you're just a little off.{#ch7.2_g_003}"
     new "惜しい！　非常に惜しいね！　でも、ちょっと違うんだなぁ。"
 
-    old "You really do know how to make a person mad.{#ch7.2_s_009}"
+    old "You really get on my nerves.{#ch7.2_s_009}"
     new "お前、ほんとむかつくな。"
 
-    old "Just what happened here?{#ch7.2_h_003}"
+    old "What on earth happened?{#ch7.2_h_003}"
     new "いったい、何があったのです？"
 
-    old "Did you have another fight with Montmorency?{#ch7.2_s_010}"
+    old "Did you get into another fight with Monmon?{#ch7.2_s_010}"
     new "またモンモンとケンカでもしたのか？"
 
-    old "How could there be!{#ch7.2_g_004}"
+    old "Of course not!{#ch7.2_g_004}"
     new "そんなわけあるか！"
 
-    old "Just what happened, then?{#ch7.2_h_004}"
+    old "Then what happened?{#ch7.2_h_004}"
     new "いったい何があったというのですか。"
 
-    old "We went around to the underground through the prop loading entrance — and that cellar was packed full of hidden explosives!{#ch7.2_m_001}"
+    old "We went down to the cellar through the loading bay for the stage sets. Someone's stashed a whole cellarful of explosives down there!{#ch7.2_m_001}"
     new "私達は大道具の搬入口から、　地下に回ったんだけど、その地下室いっぱいに　爆薬が隠されていたのよ！"
 
-    old "What did you just say!?{#ch7.2_s_011}"
+    old "What?!{#ch7.2_s_011}"
     new "何だって！？"
 
-    old "Well, it stands to reason a bomb user in hiding would have explosives, after all. I'd simply let it entirely slip my mind.{#ch7.2_k_003}"
+    old "Of course! If the bomber's been hiding here, it only makes sense there'd be explosives around. That completely slipped my mind.{#ch7.2_k_003}"
     new "たしかに、爆弾使いが潜伏してるんだから、　爆薬だってあって当然なのよね。　すっかり失念していたわ。"
 
-    old "We couldn't just leave it be, and not telling you would have been bad too — so that's why we've come to fetch you.{#ch7.2_g_005}"
+    old "We couldn't just leave it there, and we had to warn you. So we came to get you.{#ch7.2_g_005}"
     new "このまま放置するわけにもいかないし、　知らせないのもまずいだろうしというわけで、　呼びに来たんだよ。"
 
-    old "With my 'Water' magic I dampened the gunpowder to make it temporarily unusable, but there's far too much of it for the two of us to manage…{#ch7.2_m_002}"
+    old "I used Water magic to soak the gunpowder. It won't go off for now, but there's far too much for the two of us to handle…{#ch7.2_m_002}"
     new "『水』の魔法で、火薬を湿らせて、　一時的に使えなくしておいたけど、　量が多すぎて、私達だけじゃどうにも…。"
 
-    old "That is the right call. For now, let us give priority to dealing with the explosives they left behind.{#ch7.2_h_005}"
+    old "You did the right thing. Let's deal with the explosives they left behind first.{#ch7.2_h_005}"
     new "それで正解です。　今は、まず彼女達が残していった　爆薬の処理を優先しましょう。"
 
-    old "Is it all right to leave off chasing Weatherby?{#ch7.2_l_006}"
+    old "But what about going after Weatherby?{#ch7.2_l_006}"
     new "ウェザリーの追跡はいいんですか？"
 
-    old "Of course the pursuit is important, but if the explosives are left as they are and something is done with them, it would be a catastrophe.{#ch7.2_h_006}"
+    old "Of course we must pursue her. But if we leave the explosives there and someone uses them, the consequences will be disastrous.{#ch7.2_h_006}"
     new "もちろん追跡は重要ですが、　このまま爆薬を放置しておいて、　使われてしまっては一大事です。"
 
     old "Understood.{#ch7.2_s_012}"
     new "分かりました。"
 
-    old "Still — why would Weatherby tell us everything, I wonder?{#ch7.2_l_007}"
+    old "Still, why did Weatherby tell us everything?{#ch7.2_l_007}"
     new "それにしても、なんでウェザリーは、　私達にすべてを話したのかしら？"
 
-    old "She confessed so readily that I nearly took it for a surrender.{#ch7.2_l_008}"
+    old "She confessed so readily I thought she was going to turn herself in.{#ch7.2_l_008}"
     new "あんまりあっさり自白するものだから、　投降するのかと思ったくらい。"
 
-    old "I expect that at least as far as the likes of us were concerned, there was no longer any point in concealing her identity and her motives.{#ch7.2_h_007}"
+    old "I imagine she no longer saw any point in hiding who she was or why she'd done it. Not from us, at least.{#ch7.2_h_007}"
     new "おそらく、正体とその動機を、少なくとも　わたくし達には隠しておく意味が　なくなったのでしょうね。"
 
     old "Hm? What do you mean by…{#ch7.2_l_009}"
@@ -42223,7 +42223,7 @@ translate japanese strings:
     old "Eek!{#ch7.2_l_010}"
     new "きゃあっ！"
 
-    old "What was that!? Where did it explode!?{#ch7.2_s_013}"
+    old "What was that?! Where did that explosion come from?!{#ch7.2_s_013}"
     new "なんだ！？　どこで爆発した！？"
 
     old "Outside!{#ch7.2_g_006}"
@@ -42232,17 +42232,17 @@ translate japanese strings:
     old "Let's go and see!{#ch7.2_l_011}"
     new "行ってみましょう！"
 
-    old "Damn it, don't tell me the explosions weren't just in one place!{#ch7.2_s_014}"
+    old "Damn it! Did they set off bombs in more than one place?!{#ch7.2_s_014}"
     new "くそっ、爆発は１ヶ所じゃないのか！"
 
-    old "And the bomb user? Has she already fled?{#ch7.2_l_012}"
+    old "What about the bomber? Did she get away already?{#ch7.2_l_012}"
     new "爆弾使いは？　もう、逃げちゃったの？"
 
     old "No… there's someone over there!{#ch7.2_s_015}"
     new "いや……。　そこに誰かいる！"
 
 
-    old "You're the bomb user… aren't you.{#ch7.2_s_016}"
+    old "You're the bomber… aren't you?{#ch7.2_s_016}"
     new "お前、爆弾使いだな……。"
 
     old "Quite right…{#ch7.2_unk_ak_001}"
@@ -42254,16 +42254,16 @@ translate japanese strings:
     old "Wha…?{#ch7.2_l_013}"
     new "え……？"
 
-    old "Haruna…? What are you doing in a place like this?{#ch7.2_k_004}"
+    old "Haruna…? What are you doing here?{#ch7.2_k_004}"
     new "ハルナ……？　なんでこんなところにいるの？"
 
-    old "And those last words from you… what on earth are you saying!?{#ch7.2_s_017}"
+    old "And what you just said… What the hell are you talking about?!{#ch7.2_s_017}"
     new "それに、今の台詞……。　いったい、なにを言ってるんだ！？"
 
-    old "What for? Just what you heard me say. The bomb user you've all been looking for — that was me all along.{#ch7.2_ha_001}"
+    old "You heard me. That bomber you've been looking for all this time? That's me.{#ch7.2_ha_001}"
     new "何って、いまお前が聞いたとおりさ。　おまえ達がずっと探してた爆弾使いってのは、　あたしのことだったんだよ。"
 
-    old "Haruna is?{#ch7.2_s_018}"
+    old "Haruna… you?{#ch7.2_s_018}"
     new "春奈が？"
 
     old "You — are you really Haruna?{#ch7.2_s_019}"
@@ -42278,10 +42278,10 @@ translate japanese strings:
     old "I'll ask once more. Who are you?{#ch7.2_s_021}"
     new "もう一度聞く。　お前は誰だ？"
 
-    old "Why would you ever take those people's side?{#ch7.2_s_022}"
+    old "Why are you on their side?{#ch7.2_s_022}"
     new "なんであいつらの味方をするんだ？"
 
-    old "Well, my mistress is Lady Weatherby, you see. There isn't any 'side' to take in the first place.{#ch7.2_ha_003}"
+    old "Lady Weatherby's my mistress, you know. It's not like I get to pick sides, is it?{#ch7.2_ha_003}"
     new "そりゃ、あたしの飼い主は　ウェザリー様だからねぇ。　味方も、何もないんじゃない？"
 
     old "You're not Haruna. Just who are you?{#ch7.2_s_023}"
@@ -42290,13 +42290,13 @@ translate japanese strings:
     old "Is someone disguised as Haruna, hoping to confuse us?{#ch7.2_s_024}"
     new "俺達を混乱させようとして、　誰かが春奈の変装をしてるのか？"
 
-    old "Too bad, isn't it. This body of mine is genuine Haruna, through and through.{#ch7.2_ha_004}"
+    old "Sorry to disappoint you. This body really does belong to Haruna.{#ch7.2_ha_004}"
     new "残念だねぇ。　あたしのこの体は正真正銘、ハルナのものさ。"
 
     old "That's… a lie! Who are you!?{#ch7.2_s_025}"
     new "そんなの……うそだ！　お前、誰だ！"
 
-    old "Then let me introduce myself all over again. I am Haruna, and yet I am not Haruna. My name is 'Akina'.{#ch7.2_ha_005}"
+    old "Let me introduce myself properly. I'm Haruna, and yet I'm not. The name's Akina.{#ch7.2_ha_005}"
     new "改めて名乗ってやるよ。　あたしは、ハルナであってハルナじゃない。　あたしの名前は『アキナ』って言うのさ。"
 
     old "Akina…?{#ch7.2_s_026}"
@@ -42308,52 +42308,52 @@ translate japanese strings:
     old "Her other personality?{#ch7.2_s_027}"
     new "もうひとつの人格？"
 
-    old "Well then, why don't I show you the trick behind it?{#ch7.2_ak_002}"
+    old "Let me tell you how it works.{#ch7.2_ak_002}"
     new "種明かししてあげようじゃないか。"
 
-    old "Haruna came to this Halkeginia long, long before you ever rescued her. And there, Lady Weatherby gave her shelter.{#ch7.2_ak_003}"
+    old "Haruna came to Halkeginia long before you rescued her. Lady Weatherby took her in here.{#ch7.2_ak_003}"
     new "ハルナは、あんたに助けられるずっと前に、　このハルケギニアにやってきてたんだ。　そして、そこでウェザリー様に保護された。"
 
-    old "Lady Weatherby judged me of use — and brought me into being.{#ch7.2_ak_004}"
+    old "Lady Weatherby saw a way to put her to use. That's why she created me.{#ch7.2_ak_004}"
     new "これは使えるって思ったウェザリー様が　あたしを生み出したのさ。"
 
     old "To gather information on you, Saito — the legendary familiar said to have appeared in Tristain — and on your master Louise.{#ch7.2_ak_005}"
     new "トリステインに現れたっていう　伝説の使い魔サイトと、　その主人であるルイズの情報を集めるためにね。"
 
-    old "Wha—!? Their sights set on me and Louise…!?{#ch7.2_s_028}"
+    old "What?! You were after me and Louise…?!{#ch7.2_s_028}"
     new "なっ！？　俺とルイズを狙って……！？"
 
-    old "Ahaha! Looks like you had quite the fright!{#ch7.2_unk_w_001}"
+    old "Ahaha! Looks like that came as a surprise!{#ch7.2_unk_w_001}"
     new "あははっ！　驚いてもらえたようだね！"
 
     old "Weatherby!?{#ch7.2_s_029}"
     new "ウェザリー！？"
 
-    old "The ones standing behind you are Reconquista, are they not.{#ch7.2_h_008}"
+    old "It's the Reconquista behind all this, isn't it?{#ch7.2_h_008}"
     new "あなたがたの背後にいるのは　レコン・キスタですね。"
 
     old "Reconquista!?{#ch7.2_l_014}"
     new "レコン・キスタ！？"
 
-    old "Well, well, Your Highness. So it finally got through to you? But it is already too late.{#ch7.2_w_004}"
+    old "Well, well, Princess. Finally figured it out? Too late, I'm afraid.{#ch7.2_w_004}"
     new "おやおや、お姫様。　やっと分かったのかい？　でも、もう遅いわ。"
 
-    old "Seen in the morning light it would be perfectly plain, but I'll tell you while it's still dark: I have installed cannon batteries at the sites in every district.{#ch7.2_w_005}"
+    old "You'll see for yourselves at daybreak, but I'll tell you now. I've set up artillery batteries in every district.{#ch7.2_w_005}"
     new "朝になって眺めれば一目瞭然だけど、　今のうちに教えてあげる。　各地区の現場に、砲台を設置したのよ。"
 
     old "What did you say!?{#ch7.2_h_009}"
     new "なんですって！？"
 
-    old "I will destroy every last seat of tainted power there is.{#ch7.2_w_006}"
+    old "I'll tear down every last vestige of this corrupt regime!{#ch7.2_w_006}"
     new "わたしが穢れた権力すべてを破壊してみせる。"
 
     old "Like hell I'll let you do that!{#ch7.2_s_030}"
     new "そんなこと、させるかよ！"
 
-    old "You will not stop me. I survived to this very day for that very purpose.{#ch7.2_w_007}"
+    old "You won't stop me. This is what I've fought to stay alive for all these years.{#ch7.2_w_007}"
     new "止めさせないわ。　わたしは、そのために今日まで　生き抜いたんだから。"
 
-    old "Come along, Akina — we're off.{#ch7.2_w_008}"
+    old "Come on, Akina. Let's go.{#ch7.2_w_008}"
     new "さあ、行くわよアキナ。"
 
     old "Yes, Lady Weatherby.{#ch7.2_ak_006}"
@@ -42365,46 +42365,46 @@ translate japanese strings:
     old "Damn it! We have to run them down and stop them!{#ch7.2_s_031}"
     new "くそっ！　追いかけて止めなきゃ！"
 
-    old "Oh my, I had almost forgotten. I've had a great many extras on standby. Do enjoy yourselves thoroughly.{#ch7.2_w_009}"
+    old "Oh, I almost forgot. I've got a whole crowd of extras waiting for you. Have fun!{#ch7.2_w_009}"
     new "あら、忘れてた。　エキストラは多数用意しておいたわよ。　しっかり、楽しんでね。"
 
     old "Eek!? Who are these people!?{#ch7.2_m_003}"
     new "きゃっ！？　なに、この連中は！？"
 
-    old "You shall not pass from here. You will die right where you stand.{#ch7.2_es_001}"
+    old "You're not getting past us. This is where you die.{#ch7.2_es_001}"
     new "貴様らを進ませるわけにはいかん。　ここで死んでもらおう。"
 
-    old "Ugh! So first we have to beat down this lot before anything else can be done, is that it!{#ch7.2_s_032}"
+    old "Damn! So we've got to take these guys down first!{#ch7.2_s_032}"
     new "くっ！　まずはこいつらを倒さなきゃ、　どうしようもないってことか！"
 
-    old "We must make haste… we have to stop them before the capital is turned into a sea of flames!{#ch7.2_h_010}"
+    old "We must hurry… We have to stop them before the whole capital goes up in flames!{#ch7.2_h_010}"
     new "急がないと……。　都が火の海になる前に、止めなくては！"
 
-    old "We'll sweep them aside in short order. All right?{#ch7.2_l_016}"
+    old "Let's make short work of them, all right?!{#ch7.2_l_016}"
     new "さっさと蹴散らすわよ、いいわね！"
 
-    old "Is everyone all right!{#ch7.3_s_001}"
+    old "Is everyone all right?!{#ch7.3_s_001}"
     new "みんな、無事か！"
 
     old "Hardly!{#ch7.3_l_001}"
     new "無事じゃないわよ！"
 
-    old "Ha-ha-ha… A bunch like that — with me on the job, they might as well have been babies… yeah.{#ch7.3_g_001}"
+    old "Ha… ha… ha… For a man of my talents, that lot was mere… child's play.{#ch7.3_g_001}"
     new "は、は、は……。　あんな連中、ぼくにかかれば赤子も同然……さ。"
 
-    old "Honestly — saying it while your knees are shaking doesn't exactly make it convincing.{#ch7.3_m_001}"
+    old "You'd sound a lot more convincing if your knees weren't knocking.{#ch7.3_m_001}"
     new "もう、膝がくがくさせながら言っても　説得力ないわよ。"
 
-    old "I know you tried your hardest, so don't strain yourself keeping up appearances.{#ch7.3_m_002}"
+    old "I know you did your best. You don't have to put on a brave face.{#ch7.3_m_002}"
     new "頑張ったのは知ってるから、　無理に見栄はらないで。"
 
-    old "This being the case, I worry about Siesta back at the inn. Let's hurry home.{#ch7.3_h_001}"
+    old "Now I'm worried about Siesta back at the inn. Let's hurry back.{#ch7.3_h_001}"
     new "こうなると、宿のシエスタさんが心配です。　早く戻りましょう。"
 
-    old "Right — Siesta! She should still be back at the inn with Haruna!{#ch7.3_s_002}"
+    old "That's right, Siesta! She stayed behind at the inn with Haruna!{#ch7.3_s_002}"
     new "そうだ、シエスタ！　春奈と一緒に宿屋に残っていたはずだ！"
 
-    old "Then, don't tell me those people…!?{#ch7.3_l_002}"
+    old "You don't think they did something to her…?!{#ch7.3_l_002}"
     new "じゃ、もしかしてあいつらに……！？"
 
     old "Let's hurry back!{#ch7.3_s_003}"
@@ -42413,25 +42413,25 @@ translate japanese strings:
     old "Yes!{#ch7.3_l_003}"
     new "ええ！"
 
-    old "Siesta! You're okay, Siesta!?{#ch7.3_s_004}"
+    old "Siesta! Are you all right, Siesta?!{#ch7.3_s_004}"
     new "シエスタ！　無事か、シエスタ！"
 
-    old "Ah….{#ch7.3_si_001}"
+    old "Ah…{#ch7.3_si_001}"
     new "あ……。"
 
-    old "Saito-san, everyone! Weeh… weeeeh-hah!{#ch7.3_si_002}"
+    old "Saito-san! Everyone! Wah… Waaaaah!{#ch7.3_si_002}"
     new "サイトさん、皆さん！　ふえ……ふえええええん！"
 
     old "Whoa — Siesta?{#ch7.3_s_005}"
     new "おっと、シエスタ？"
 
-    old "Haruna-san suddenly got such a scary face and left somewhere, and then… hic. And then I heard explosions from outside…{#ch7.3_si_003}"
+    old "Haruna-san suddenly got this terrifying look on her face and went off somewhere… *sniff* And then I heard explosions outside…{#ch7.3_si_003}"
     new "いきなりハルナさんが怖い顔になって、　どこかに行ってしまって……ひっく。　そしたら、外から爆発が聞こえるし……。"
 
     old "And nobody came back, and I… I…!{#ch7.3_si_004}"
     new "誰も帰って来ないし、わたし、わたしぃ……！"
 
-    old "Siesta…….{#ch7.3_s_006}"
+    old "Siesta…{#ch7.3_s_006}"
     new "シエスタ……。"
 
     old "We've all come back, so everything's fine now.{#ch7.3_s_007}"
@@ -42443,38 +42443,38 @@ translate japanese strings:
     old "Mmgh — ugh…!{#ch7.3_l_004}"
     new "うー、うー！"
 
-    old "Settle down, Louise. You can surely imagine how lonely Siesta must have felt, can't you?{#ch7.3_k_001}"
+    old "Calm down, Louise. You know how scared Siesta must've been all alone.{#ch7.3_k_001}"
     new "落ち着きなさい、ルイズ。　シエスタがどれだけ心細かったか、　分かるでしょ。"
 
-    old "I do understand. Even I wouldn't be so boorish as to say otherwise. It's that fool's pathetic, lovesick face that sets me off, that's all!{#ch7.3_l_005}"
+    old "I know! Even I'm not that insensitive! It's just that stupid grin on that idiot's face that drives me crazy!{#ch7.3_l_005}"
     new "分かってるわよ。　いくらわたしでも、そこまで野暮じゃないわ。　あの馬鹿の情けないでれでれ顔が腹立つだけよ！"
 
-    old "Jealousy.{#ch7.3_t_001}"
+    old "Jealous.{#ch7.3_t_001}"
     new "嫉妬。"
 
-    old "It is not!{#ch7.3_l_006}"
+    old "I am not!{#ch7.3_l_006}"
     new "そんなんじゃないわ！"
 
     old "Don't worry about Haruna.{#ch7.3_s_008}"
     new "春奈のことは、気にするな。"
 
-    old "But still, but still…!{#ch7.3_si_006}"
+    old "But… but…!{#ch7.3_si_006}"
     new "だって、だって……！"
 
-    old "The truth is, Haruna was being controlled by those bad men through magic. So we're the ones who have to go save her.{#ch7.3_s_009}"
+    old "The truth is, those people were using magic to control Haruna. We've got to save her.{#ch7.3_s_009}"
     new "実は、春奈は、悪いやつらに魔法で　操られてたんだ。　だから、俺達で助けないと。"
 
     old "I'm sorry we put you through something that frightening, Siesta.{#ch7.3_s_010}"
     new "シエスタには、怖い思いをさせてしまって　ごめんな。"
 
-    old "No, it's not as if you did anything wrong, Saito-san. It's just that I was so startled…{#ch7.3_si_007}"
+    old "No, it's not your fault, Saito-san. I was just so scared…{#ch7.3_si_007}"
     new "いいえ、サイトさんが悪いわけじゃないんです。　ただ、わたしびっくりしてしまって……。"
 
-    old "Setting aside holding back those men — just how, concretely, are we supposed to rescue Haruna, I wonder?{#ch7.3_l_007}"
+    old "Stopping them is one thing, but how exactly are we going to save Haruna?{#ch7.3_l_007}"
     new "でも、やつらを止めるのはともかく、　具体的にどうやったらハルナを　助けられるのかしら。"
 
 
-    old "Come cry in my arms right now.{#ch7.3_s_011}"
+    old "Go on, cry on my shoulder.{#ch7.3_s_011}"
     new "今は俺の胸でお泣き。"
 
     old "Saito-saaan…!{#ch7.3_si_008}"
@@ -42483,82 +42483,82 @@ translate japanese strings:
     old "Don't get carried away!{#ch7.3_l_008}"
     new "調子に乗るなっ！"
 
-    old "Guooh! You just sock me with a fist out of nowhere!?{#ch7.3_s_012}"
+    old "Ow! What'd you punch me for?!{#ch7.3_s_012}"
     new "ぐおおっ！　いきなりぐーで殴るかお前っ！？"
 
-    old "I understand about comforting Siesta, but a lovesick display like that is not authorized!{#ch7.3_l_009}"
+    old "I get that you're trying to comfort Siesta, but I won't have you grinning like an idiot while you're at it!{#ch7.3_l_009}"
     new "シエスタをなぐさめるのは分かるけど、　そこでデレデレするあんたは不許可よっ！"
 
-    old "In any case, the Reconquista may well swing into full motion. Her Majesty had best head back to the castle.{#ch7.3_k_002}"
+    old "Anyway, the Reconquista may be about to make its move. Your Majesty, you'd best return to the castle.{#ch7.3_k_002}"
     new "とにかく、レコン・キスタが本格的に　動き出すかもしれない。　女王陛下はお城に戻った方がいいわね。"
 
-    old "In the meantime, we will stop Weatherby and Akina ourselves. We simply have to see this through to a proper reckoning.{#ch7.3_l_010}"
+    old "We'll stop Weatherby and Akina in the meantime. They'll answer for what they've done.{#ch7.3_l_010}"
     new "その間に、私達でウェザリーとアキナを　止めるわ。　落とし前はきっちりつけさせてもらわないとね。"
 
-    old "That's right. They looked down on us, and that has to be paid for.{#ch7.3_k_003}"
+    old "Right. We'll make them pay for underestimating us.{#ch7.3_k_003}"
     new "そうね。　あたし達を舐めたこと、　お返ししないといけないわね。"
 
-    old "So in the end, there was nothing at all that I could manage, was there.{#ch7.3_h_003}"
+    old "So in the end, I couldn't do a thing, could I?{#ch7.3_h_003}"
     new "結局、わたくしには何もできなかった　わけですね。"
 
-    old "I'm sorry, Princess. Our investigation couldn't quite keep up.{#ch7.3_s_013}"
+    old "I'm sorry, Your Majesty. We didn't get to the bottom of it in time.{#ch7.3_s_013}"
     new "すみません、お姫さま。　俺達の調査がおいつかなくて。"
 
-    old "No — if you consider how this whole affair began, it was because I was still green as a queen.{#ch7.3_h_004}"
+    old "No. It all started because I lacked experience as a queen.{#ch7.3_h_004}"
     new "いいえ、そもそもの発端を考えれば、　わたくしが女王として未熟だったからです。"
 
-    old "And because of that, I gave them the opening they needed to win over the nobles within our realm. {#ch7.3_h_005}"
+    old "That gave them the chance to win over our nobles.{#ch7.3_h_005}"
     new "そのために、国内の貴族達を籠絡する　隙を与えてしまった。"
 
-    old "None of that is something you need to brood over, Princess.{#ch7.3_s_014}"
+    old "You shouldn't blame yourself for that, Your Majesty.{#ch7.3_s_014}"
     new "そんなの、お姫さまが気に病むこと　じゃないですよ。"
 
-    old "It makes me happy to hear you say so, but… nevertheless, as long as I am Queen, I must bear the responsibility…{#ch7.3_h_006}"
+    old "I'm glad to hear you say that, but… as queen, I must take responsibility…{#ch7.3_h_006}"
     new "そう言ってくれるのは嬉しいけど……。　でも、女王である以上、わたくしはやはり　責を負わねばなりません……。"
 
-    old "Your Highness… please don't blame yourself so much.{#ch7.3_l_011}"
+    old "Your Majesty… Please don't be so hard on yourself.{#ch7.3_l_011}"
     new "姫さま……そんなにご自分を責めないで　ください。"
 
-    old "Whatever reasons there may be, the fact remains that they are in the wrong.{#ch7.3_l_012}"
+    old "Whatever their reasons, they're still the ones at fault.{#ch7.3_l_012}"
     new "どんな理由があろうが、あいつらが悪いことは　変わりません。"
 
-    old "Forgive me… Might I lie down for a little while?{#ch7.3_h_007}"
+    old "If you'll excuse me… I'd like to lie down for a while.{#ch7.3_h_007}"
     new "すみません……。　わたくし、少し横にならせてください。"
 
-    old "Your Highness… She's taking it quite hard, I'd say.{#ch7.3_l_013}"
+    old "Her Majesty… She's taking this really hard.{#ch7.3_l_013}"
     new "姫さま……。　かなり、気にしてるわね。"
 
     old "For tonight, let's leave her be.{#ch7.3_k_004}"
     new "今晩のところは、１人にしてあげましょう。"
 
-    old "Ahh — what a thing to happen! If only it could be me to comfort her–!{#ch7.3_g_002}"
+    old "Ah, what a tragedy! If only I could be the one to comfort her!{#ch7.3_g_002}"
     new "ああっ、なんということだ。　ぼくがなぐさめてあげられるのならばー！"
 
     old "You'd better calm down yourself.{#ch7.3_m_003}"
     new "あなたも落ち着きなさい。"
 
-    old "Princess? I'm coming in.{#ch7.3_s_015}"
+    old "Your Majesty? May I come in?{#ch7.3_s_015}"
     new "お姫さま？　入りますよ？"
 
-    old "Ah… the familiar… {#ch7.3_h_008}"
+    old "Oh… Sir Familiar…{#ch7.3_h_008}"
     new "あ……使い魔さん……。"
 
     old "You're awake after all, I see.{#ch7.3_s_016}"
     new "やっぱり、起きてたんですね。"
 
-    old "Yes. I couldn't sleep…{#ch7.3_h_009}"
+    old "Yes. I can't sleep…{#ch7.3_h_009}"
     new "ええ、眠れなくて……。"
 
-    old "Over your thoughts?{#ch7.3_s_017}"
+    old "Something on your mind?{#ch7.3_s_017}"
     new "考えごとで？"
 
-    old "Yes. Every time I catch myself, I begin to think it over. This entire incident was, in the end, all my…{#ch7.3_h_010}"
+    old "Yes. I keep coming back to the same thought. What if all this was…{#ch7.3_h_010}"
     new "はい。　ふと気がつくと、考えてしまうのです。　今回の事件は全てわたくしの……。"
 
-    old "…that it was a blunder of my own making, I can't help but think. And when I think of that…{#ch7.3_h_011}"
+    old "…all my fault? And when I think of that…{#ch7.3_h_011}"
     new "わたくしの失態ではないかと……。　それを思うと……。"
 
-    old "…You haven't touched your supper, have you? Worrying is worrying, but you still have to eat.{#ch7.3_s_018}"
+    old "…You haven't even touched your dinner. I know you're worried, but you still have to eat.{#ch7.3_s_018}"
     new "……夕食、手をつけてないじゃないですか。　悩んでても、ご飯は食べなきゃ。"
 
     old "Yes…{#ch7.3_h_012}"
@@ -42568,29 +42568,29 @@ translate japanese strings:
     old "Please take better care of yourself.{#ch7.3_s_020}"
     new "自分を大切にしてください。"
 
-    old "Take care… I make every effort to. No — everyone treats me so kindly. Perhaps even more than I realize…{#ch7.3_h_013}"
+    old "I thought I was taking care of myself… No, it's everyone else who takes such good care of me. More than I realize, perhaps…{#ch7.3_h_013}"
     new "大切に……しているつもりです。　いえ、皆がわたくしを大切に扱ってくれます。　おそらく、わたくしが思っている以上に……。"
 
-    old "That's exactly right. So it is you too, Princess, who…{#ch7.3_s_021}"
+    old "Exactly. So you should take care of yourself too, Your Majesty…{#ch7.3_s_021}"
     new "そうです。　だから、お姫さまも……。"
 
-    old "If even a tiny, tiny fragment of the care that is poured out on me…{#ch7.3_h_014}"
+    old "If even a fraction of all the care I've been shown…{#ch7.3_h_014}"
     new "その、わたくしに注がれた分の　ほんのわずかでも……。"
 
-    old "…had been given to Miss Weatherby as well — would she not then have refrained from doing what she has done?{#ch7.3_h_015}"
+    old "…had gone to Miss Weatherby, would she still have done what she did?{#ch7.3_h_015}"
     new "ミス・ウェザリーにも与えられていたなら、　彼女はこのようなことをしなかったの　でしょうか。"
 
 
-    old "Thinking about needless things is a waste, you know.{#ch7.3_s_023}"
+    old "There's no point dwelling on things you don't need to worry about.{#ch7.3_s_023}"
     new "余計なことを考えるだけ無駄ですよ。"
 
-    old "Needless things? Can what Miss Weatherby suffered — the unprovoked outrage done to her — really be called needless?{#ch7.3_h_016}"
+    old "Things I needn't worry about? You think I shouldn't concern myself with the injustice Miss Weatherby suffered?{#ch7.3_h_016}"
     new "余計なこと？　ミス・ウェザリーが受けた、いわれなき所業を、　余計なことと言うのですか？"
 
-    old "At the very least, for you as you are now, Princess — isn't it needless?{#ch7.3_s_024}"
+    old "Isn't that the last thing you need to worry about right now, Your Majesty?{#ch7.3_s_024}"
     new "少なくとも、今のお姫さまにとっては、　余計なことじゃないですか？"
 
-    old "Even if everything Weatherby says were true — what she is actually doing is wrong.{#ch7.3_s_025}"
+    old "Even if Weatherby's right about all that, what she's doing is still wrong.{#ch7.3_s_025}"
     new "ウェザリーの言ってることが正しいとしても、　彼女がやってることは間違ってます。"
 
     old "That may well be so, but still.{#ch7.3_h_017}"
@@ -42599,42 +42599,42 @@ translate japanese strings:
     old "What we have to do right now is protect the realm and the town from this scheme — not sympathize with Weatherby.{#ch7.3_s_026}"
     new "今、俺達がしなくちゃいけないのは、　この企みから国や街を守ることです。　ウェザリーに同情することじゃありません。"
 
-    old "That is true, isn't it.{#ch7.3_h_018}"
+    old "You're right.{#ch7.3_h_018}"
     new "そうですね。"
 
-    old "Leaving food uneaten is a shame, you know.{#ch7.3_s_027}"
+    old "It's a shame to let your dinner go to waste.{#ch7.3_s_027}"
     new "食べないとご飯がもったいないですよ。"
 
     old "A shame…?{#ch7.3_h_019}"
     new "もったいない……？"
 
-    old "Indeed. Seven gods dwell within your bowl of rice, they say. Leaving a meal unfinished is not to be done.{#ch7.3_s_028}"
+    old "That's right. Back home, they say seven gods live in every grain of rice. You're not supposed to leave anything on your plate.{#ch7.3_s_028}"
     new "そうです。　ご飯には７人の神様が宿るんですよ。　食事は残しちゃ駄目です。"
 
-    old "You are… rather sturdy in spirit, aren't you. I suppose that kind of strength of heart… is something I lack.{#ch7.3_h_020}"
+    old "You're… very strong, aren't you? Perhaps I lack that kind of inner strength…{#ch7.3_h_020}"
     new "あなたは……たくましいのですね。　わたくしには、そんな心の強さが……、　足りないのでしょう。"
 
-    old "I know full well that thinking about it serves no purpose. And yet the regret… yes, the regret — even once I push it away, it comes floating back afterward.{#ch7.3_h_021}"
+    old "I know there's no point dwelling on it. But the regret… yes, the regret keeps coming back, no matter how hard I try to put it out of my mind.{#ch7.3_h_021}"
     new "考えても仕方がないことだとは分かっています。　でも、後悔……そう、後悔が打ち消しても　後から浮かんでくるのです。"
 
-    old "What in childhood one never had to think of — that there are people to whom was never given what I accepted as naturally as the air I breathed…{#ch7.3_h_022}"
+    old "As a child, I never had to think about it. Some people were denied the very things I took for granted, like the air I breathed…{#ch7.3_h_022}"
     new "幼い頃は考えずとも良かったこと、　わたくしが空気のように受けとっていたものを　与えられなかった者達がいること……。"
 
 
-    old "What is it… that I can do? Merely passing sentence changes nothing at all.{#ch7.3_h_023}"
+    old "What can I do…? Simply passing judgment won't change anything.{#ch7.3_h_023}"
     new "わたくしは……何ができるのでしょう？　ただ断罪するだけでは、何も変わらないのに。"
 
-    old "And even when I ask myself what it is I could do, no answer comes back to me.{#ch7.3_h_024}"
+    old "Yet no matter how many times I ask myself that question, I have no answer.{#ch7.3_h_024}"
     new "では何ができるのかと自らに問うても、　答えは返ってこないのに。"
 
 
-    old "The familiar…! {#ch7.3_h_025}"
+    old "Sir Familiar…!{#ch7.3_h_025}"
     new "使い魔さん……っ！"
 
-    old "P-Princess. If anyone saw me like this, I dread to think what Louise would say…{#ch7.3_s_031}"
+    old "Y-Your Majesty! If anyone sees us like this, what will Louise say…?{#ch7.3_s_031}"
     new "お、お姫さま。　こんなとこ見られたら、　ルイズになんて言われるか……。"
 
-    old "Please. Just now… just for this moment, let me stay like this. Just for now…{#ch7.3_h_026}"
+    old "Please. Just for a moment… Let me stay like this. Just a little longer…{#ch7.3_h_026}"
     new "お願いします。　今だけ……今だけ、こうさせていてください。　今だけ……。"
 
     old "…Yes.{#ch7.3_s_032}"
@@ -42643,13 +42643,13 @@ translate japanese strings:
 
 
 
-    old "Zzz… zzz…{#ch7.3_h_028}"
+    old "*breathes softly*{#ch7.3_h_028}"
     new "すう……すう……。"
 
-    old "So she finally fell asleep, did she. …If Louise spotted me here, I'd get knocked about black and blue again.{#ch7.3_s_035}"
+    old "She's finally asleep… If Louise catches me like this, she'll beat me black and blue again.{#ch7.3_s_035}"
     new "やっと眠れたのか。　……こんなとこ、ルイズに見られたら　またボコボコにされるな。"
 
-    old "Good night, Princess…{#ch7.3_s_036}"
+    old "Good night, Your Majesty…{#ch7.3_s_036}"
     new "おやすみなさい、お姫さま……。"
 
     old "You stupid dog!"

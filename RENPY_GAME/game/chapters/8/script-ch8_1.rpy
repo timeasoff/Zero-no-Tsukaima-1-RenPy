@@ -42,13 +42,13 @@ label ch8:
     $ show_sprites(("s 5",))
     play sound sfx_0069
     voice "ch8_s_001"
-    s "Morning came, huh? / I wonder if the Princess is all right…{#ch8_s_001}"
+    s "Morning already. I wonder if the princess is all right…{#ch8_s_001}"
     # JA[13560]: 朝になっちまったな。 / お姫さま、大丈夫かな……。
     # [SPRITE lay5 image=+418 → s 5 sad]
     # サイト：昨日、かなり悩んでたし。 / ……見にいってみるか。  [voice 13561]
     $ show_sprites(("s 5 sad",))
     voice "ch8_s_002"
-    s "You were quite troubled yesterday… / …Maybe I'll go take a look.{#ch8_s_002}"
+    s "She was so upset yesterday. Maybe I should go check on her…{#ch8_s_002}"
     # JA[13561]: 昨日、かなり悩んでたし。 / ……見にいってみるか。
     # [BGM stop=1000]
     stop music fadeout 1.0
@@ -65,54 +65,54 @@ label ch8:
     # サイト：お姫さまー、失礼しますよー。  [voice 13562]
     $ show_sprites(("s 1",))
     voice "ch8_s_003"
-    s "Princess, excuse me!{#ch8_s_003}"
+    s "Your Majesty, may I come in?{#ch8_s_003}"
     # JA[13562]: お姫さまー、失礼しますよー。
     # [SPRITE lay5 x=224, y=0]
     # [SPRITE lay8 image=+792 → h 2 sad]
     # アンリエッタ：あ……使い魔さん。  [voice 852]
     $ show_sprites(("h 3 sad", "s 1"))
     voice "ch8_h_001"
-    h "Ah… my familiar.{#ch8_h_001}"
+    h "Oh… Sir Familiar.{#ch8_h_001}"
     # JA[852]: あ……使い魔さん。
     # [SPRITE lay5 image=+394 dir=1A → s 1 angry]
     # サイト：お姫さま！？ / そんな疲れた顔して……。 / やっぱり寝てなかったんですか？  [voice 13563]
     $ show_sprites(("h 3 sad", "s 1 angry"))
     voice "ch8_s_004"
-    s "Princess!? / You look so tired… / Did you not sleep after all?{#ch8_s_004}"
+    s "Your Majesty!? You look exhausted… Did you get any sleep at all?{#ch8_s_004}"
     # JA[13563]: お姫さま！？ / そんな疲れた顔して……。 / やっぱり寝てなかったんですか？
     # アンリエッタ：いえ、ちゃんと寝ました。 / でも、いろいろなことを考えてしまって……。  [voice 853]
     voice "ch8_h_002"
-    h "No, I slept fine. / But I kept thinking about so many things…{#ch8_h_002}"
+    h "No, I slept well. But I've had so much on my mind…{#ch8_h_002}"
     # JA[853]: いえ、ちゃんと寝ました。 / でも、いろいろなことを考えてしまって……。
     # アンリエッタ：わたくしは、国も民も幸せにできない / のでしょうか？  [voice 854]
     voice "ch8_h_003"
-    h "Can I really make both the country and its people happy?{#ch8_h_003}"
+    h "Is there really nothing I can do to bring prosperity to my country and happiness to my people?{#ch8_h_003}"
     # JA[854]: わたくしは、国も民も幸せにできない / のでしょうか？
     # アンリエッタ：ただ、地位にしがみつくだけの日々……。  [voice 855]
     voice "ch8_h_004"
-    h "It's just days spent clinging to my position and nothing more…{#ch8_h_004}"
+    h "Day after day, all I do is cling to my throne…{#ch8_h_004}"
     # JA[855]: ただ、地位にしがみつくだけの日々……。
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     # サイト：しっかりしてください、お姫さま。  [voice 13564]
     $ show_sprites(("h 3 sad", "s 1"))
     voice "ch8_s_005"
-    s "Please pull yourself together, Princess.{#ch8_s_005}"
+    s "Please, pull yourself together, Your Majesty.{#ch8_s_005}"
     # JA[13564]: しっかりしてください、お姫さま。
     # アンリエッタ：使い魔さん……。  [voice 856]
     voice "ch8_h_005"
-    h "My familiar…{#ch8_h_005}"
+    h "Sir Familiar…{#ch8_h_005}"
     # JA[856]: 使い魔さん……。
     # [SPRITE lay8 image=+786, level=160, dir=1C]
     # アンリエッタ：お願いです……。 / わたくしを、どこかに連れて行ってください。  [voice 857]
     $ show_sprites(("h 3", "s 1"))
     voice "ch8_h_006"
-    h "Please… / Take me away from here, somewhere, anywhere.{#ch8_h_006}"
+    h "Please… Take me away from here.{#ch8_h_006}"
     # JA[857]: お願いです……。 / わたくしを、どこかに連れて行ってください。
     # [SPRITE lay5 image=+429, level=160, dir=2A]
     # サイト：へっ！？ / お姫さま！？  [voice 13565]
     $ show_sprites(("h 3", "s 3 sad"))
     voice "ch8_s_006"
-    s "Huh!? / Princess!?{#ch8_s_006}"
+    s "Huh!? Your Majesty!?{#ch8_s_006}"
     # JA[13565]: へっ！？ / お姫さま！？
     # [SPRITE lay8 image=+792, level=160, dir=1C]
     # アンリエッタ：お願い……ここではないどこかへ……！  [voice 858]
@@ -130,7 +130,7 @@ label ch8:
 
     # ---- 【選択肢】 ----
     menu:
-        "It's impossible.{#ch8_c001}":
+        "I can't do that.{#ch8_c001}":
             # JA: それはできません。
             # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
             # [SPRITE lay5 image=+390 dir=1A → s 1]
@@ -153,7 +153,7 @@ label ch8:
             # サイト：うまく言えないけど、 / 今、逃げちゃだめなんじゃないですか？ / つらいだろうけど。  [voice 13568]
             $ show_sprites(("h 3 sad", "s 3 sad"))
             voice "ch8_s_009"
-            s "I can't put it well, but / shouldn't you not run away now? / I know it's tough.{#ch8_s_009}"
+            s "I don't know how to put this, but… do you really think this is the time to run away? I know it's hard.{#ch8_s_009}"
             # JA[13568]: うまく言えないけど、 / 今、逃げちゃだめなんじゃないですか？ / つらいだろうけど。
             # アンリエッタ：……。  [voice 860]
             voice "ch8_h_009"
@@ -163,7 +163,7 @@ label ch8:
             # サイト：俺やルイズで良かったら / 泣き言くらい聞きますよ。 / 手伝えることがあったら、命令してください。  [voice 13569]
             $ show_sprites(("h 3 sad", "s 1"))
             voice "ch8_s_010"
-            s "If you want, me or Louise / will listen to your complaints. / If there's anything I can do, just tell me.{#ch8_s_010}"
+            s "If you need to get something off your chest, Louise and I are here to listen. And if I can help, just give the order.{#ch8_s_010}"
             # JA[13569]: 俺やルイズで良かったら / 泣き言くらい聞きますよ。 / 手伝えることがあったら、命令してください。
             # → next scene 409
 
@@ -190,29 +190,29 @@ label ch8:
             # JA[861]: え……？.
             # サイト：お姫さまが、本当に何もかも捨てる覚悟が / できてるなら、どこにでも連れて行きますよ。  [voice 13571]
             voice "ch8_s_012"
-            s "If the Princess is truly ready to throw everything away, I'll take you anywhere.{#ch8_s_012}"
+            s "If you're truly prepared to leave everything behind, I'll take you anywhere you want.{#ch8_s_012}"
             # JA[13571]: お姫さまが、本当に何もかも捨てる覚悟が / できてるなら、どこにでも連れて行きますよ。
             # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
             # アンリエッタ：覚悟……。  [voice 862]
             $ show_sprites(("h 3 sad", "s 1"))
             voice "ch8_h_011"
-            h "Resolution…?{#ch8_h_011}"
+            h "Prepared…{#ch8_h_011}"
             # JA[862]: 覚悟……。
 
             # サイト：でも、その覚悟があるなら、 / もう一度頑張れるんじゃないですか？  [voice 13572]
             $ show_sprites(("h 3 sad", "s 1 happy"))
             voice "ch8_s_013"
-            s "But if you have that resolve, / can't you try again?{#ch8_s_013}"
+            s "But if you've got the courage to do that, couldn't you give it one more try?{#ch8_s_013}"
             # JA[13572]: でも、その覚悟があるなら、 / もう一度頑張れるんじゃないですか？
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             # アンリエッタ：使い魔さん……ありがとう……。  [voice 863]
             $ show_sprites(("h 3", "s 1 happy"))
             voice "ch8_h_012"
-            h "My familiar… thank you…{#ch8_h_012}"
+            h "Sir Familiar… Thank you…{#ch8_h_012}"
             # JA[863]: 使い魔さん……ありがとう……。
             # → next scene 409
 
-        "Or, let's go to my hometown.{#ch8_c003}":
+        "If only we could go to my hometown…{#ch8_c003}":
             # JA: いっそ、俺の故郷に行けたら
             # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
             # [SPRITE lay5 image=+390 dir=1A → s 1]
@@ -231,19 +231,19 @@ label ch8:
             # アンリエッタ：使い魔さんの、故郷……？ / どんなところでしょう？  [voice 864]
             $ show_sprites(("h 3", "s 1 sad"))
             voice "ch8_h_013"
-            h "Your hometown…? / What's it like?{#ch8_h_013}"
+            h "Your hometown…? What's it like?{#ch8_h_013}"
             # JA[864]: 使い魔さんの、故郷……？ / どんなところでしょう？
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             # サイト：特に良くも悪くもない、いや逆かな。 / 良い人もいれば悪い人もいて、 / みんながみんな幸せってわけでもない。  [voice 13574]
             $ show_sprites(("h 3", "s 1"))
             voice "ch8_s_015"
-            s "It's neither particularly good nor bad. / There are good people and bad people, / and not everyone is happy.{#ch8_s_015}"
+            s "It's nothing special, good or bad. Or maybe it's both. There are good people and bad people, and not everyone's happy.{#ch8_s_015}"
             # JA[13574]: 特に良くも悪くもない、いや逆かな。 / 良い人もいれば悪い人もいて、 / みんながみんな幸せってわけでもない。
             # [SPRITE lay5 image=+423 dir=2A → s 3]
             # サイト：それでも帰りたいんですけどね、俺。 / 春奈もそうだったし。  [voice 13575]
             $ show_sprites(("h 3", "s 3"))
             voice "ch8_s_016"
-            s "I still want to go back, you see. / Haruna felt the same way.{#ch8_s_016}"
+            s "I still want to go back, you see. Haruna felt the same way.{#ch8_s_016}"
             # JA[13575]: それでも帰りたいんですけどね、俺。 / 春奈もそうだったし。
             # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
             # アンリエッタ：ハルナ、さん……。  [voice 865]
@@ -255,19 +255,19 @@ label ch8:
             # アンリエッタ：そう、そうでしたね……。 / あの娘も、あなたと同じ世界から / 来たのでしたね。  [voice 866]
             $ show_sprites(("h 3", "s 3"))
             voice "ch8_h_015"
-            h "That's right… / That girl came from the same world as you, didn't she?{#ch8_h_015}"
+            h "That's right… That girl came from the same world as you, didn't she?{#ch8_h_015}"
             # JA[866]: そう、そうでしたね……。 / あの娘も、あなたと同じ世界から / 来たのでしたね。
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             # サイト：はい……。 / いつか帰れるはずだ。 / あきらめないでいようって。  [voice 13576]
             $ show_sprites(("h 3", "s 1"))
             voice "ch8_s_017"
-            s "Yes… / We'll be able to go back someday. / That's what we promised.{#ch8_s_017}"
+            s "Yes… We'll make it home someday. We just have to keep hoping.{#ch8_s_017}"
             # JA[13576]: はい……。 / いつか帰れるはずだ。 / あきらめないでいようって。
             # [SPRITE lay5 image=+392 dir=1A → s 1 happy]
             # サイト：そう、２人で約束したんです。  [voice 13577]
             $ show_sprites(("h 3", "s 1 happy"))
             voice "ch8_s_018"
-            s "That's what the two of us promised.{#ch8_s_018}"
+            s "That's what we promised each other.{#ch8_s_018}"
             # JA[13577]: そう、２人で約束したんです。
             # [SPRITE lay8 image=+792 dir=1C → h 2 sad]
             # アンリエッタ：……。  [voice 867]
@@ -290,7 +290,7 @@ label ch8:
             # サイト：お姫さま……。  [voice 13578]
             $ show_sprites(("h 3 sad", "s 1 sad"))
             voice "ch8_s_019"
-            s "Princess…"
+            s "Princess…{#dupmerge_0009}"
             # JA[13578]: お姫さま……。
             # → next scene 409
 
@@ -311,12 +311,12 @@ label ch8:
     # サイト：あ、ええと？ / お、お姫さま……っ！  [voice 13579]
     $ show_sprites(("h 3 sad", "s 3 sad"))
     voice "ch8_s_020"
-    s "Ah, um… / P-Princess…!{#ch8_s_020}"
+    s "Uh, um… Y-Your Majesty…!{#ch8_s_020}"
     # JA[13579]: あ、ええと？ / お、お姫さま……っ！
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
     # サイト：（ど、どうしよう。 / 女の子が泣いちゃったら、 / 一体どうすればいいんだ？）
     $ show_sprites(("h 3 sad", "s 1 sad"))
-    th "W-what should I do? / What am I supposed to do if she cries?{#ch8_th_409a}"
+    th "W-what do I do? What am I supposed to do when a girl starts crying?{#ch8_th_409a}"
     # JA: （ど、どうしよう。 / 女の子が泣いちゃったら、 / 一体どうすればいいんだ？）
     # [SPRITE lay5 hide]
     # [SPRITE lay8 hide]
@@ -325,7 +325,7 @@ label ch8:
     # ルイズ：おはようございます、姫さま。 / お加減は……。 / って、姫さまっ！？  [voice 7407]
     $ show_sprites(("l 1 happy",))
     voice "ch8_l_001"
-    l "Good morning, Princess. / Are you feeling better? / Wait, Princess!?{#ch8_l_001}"
+    l "Good morning, Your Majesty. How are you feeling…? Your Majesty!?{#ch8_l_001}"
     # JA[7407]: おはようございます、姫さま。 / お加減は……。 / って、姫さまっ！？
     # [BGM stop=1000]
     stop music fadeout 1.0
@@ -344,13 +344,13 @@ label ch8:
     # ルイズ：サイトぉぉぉっ！ / 姫さまに何したのー！？ / 正直に言ってごらんなさい。  [voice 7408]
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch8_l_002"
-    l "Saito-o-o-o! / What did you do to the Princess!? / Tell me the truth!{#ch8_l_002}"
+    l "Saito-o-o-o! What did you do to the Princess!? Tell me the truth!{#ch8_l_002}"
     # JA[7408]: サイトぉぉぉっ！ / 姫さまに何したのー！？ / 正直に言ってごらんなさい。
     # [SPRITE lay5 image=+394 dir=1A → s 1 angry]
     # サイト：だから違うんだってー！ / 何もやってないって。  [voice 13581]
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch8_s_022"
-    s "I'm telling you it's not like that! / I didn't do anything!{#ch8_s_022}"
+    s "I'm telling you it's not like that! I didn't do anything!{#ch8_s_022}"
     # JA[13581]: だから違うんだってー！ / 何もやってないって。
     # [SPRITE lay1 hide]
     $ show_sprites(("s 1 angry"))
@@ -391,20 +391,20 @@ label ch8:
 
     # アンリエッタ：すう……すう……。  [voice 871]
     voice "ch8_h_020"
-    h "Snore… snore…{#ch8_h_020}"
+    h "*breathes softly*{#ch8_h_020}"
     # JA[871]: すう……すう……。
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     # サイト：泣き疲れて、寝ちゃったか。 / いくら王家だ女王だなんていっても、 / やっぱり、１人の人間なんだな。  [voice 13583]
     $ show_sprites(("s 1",))
     voice "ch8_s_024"
-    s "She cried herself to sleep. / No matter how royal or queenly she is, / she's still just one person.{#ch8_s_024}"
+    s "She cried herself to sleep. Royal blood or not, even a queen is only human.{#ch8_s_024}"
     # JA[13583]: 泣き疲れて、寝ちゃったか。 / いくら王家だ女王だなんていっても、 / やっぱり、１人の人間なんだな。
     # [SPRITE lay5 x=224, y=0]
     # [SPRITE lay1 image=+302 dir=1A → l 1]
     # ルイズ：この数ヶ月、大事件が立て続きに起きてたしね。 / 女王ってだけでも、大変な責務だって / いうのに……。  [voice 7409]
     $ show_sprites(("l 1", "s 1"))
     voice "ch8_l_003"
-    l "There've been so many big incidents these past few months. / And being a queen is already such a heavy responsibility…{#ch8_l_003}"
+    l "It's been one crisis after another these past few months. As if being queen weren't enough of a burden…{#ch8_l_003}"
     # JA[7409]: この数ヶ月、大事件が立て続きに起きてたしね。 / 女王ってだけでも、大変な責務だって / いうのに……。
     play sound sfx_0064
     # [BG stage vibrate=14] → shake_fx()
@@ -441,7 +441,7 @@ label ch8:
     # ルイズ：軍が、各砲台に向かっているって / 聞いてはいたけど、やっぱり苦戦してるようね。  [voice 7411]
     $ show_sprites(("l 1", "s 3 angry"))
     voice "ch8_l_005"
-    l "I heard the army's heading for the fortresses, / but it looks like they're struggling.{#ch8_l_005}"
+    l "I heard the army was on its way to the gun batteries. Sounds like they're having a hard time, just as I feared.{#ch8_l_005}"
     # JA[7411]: 軍が、各砲台に向かっているって / 聞いてはいたけど、やっぱり苦戦してるようね。
     # ルイズ：さっき、キュルケが銃士隊の人から情報を / 貰ったって言ってた。  [voice 7412]
     voice "ch8_l_006"
@@ -457,7 +457,7 @@ label ch8:
     # ルイズ：そうね。 / 姫さまには、シエスタについてて / もらいましょう。  [voice 7413]
     $ show_sprites(("l 3", "s 1 angry"))
     voice "ch8_l_007"
-    l "Right. / Let's have Siesta stay with the Princess.{#ch8_l_007}"
+    l "Right. Let's have Siesta stay with the Princess.{#ch8_l_007}"
     # JA[7413]: そうね。 / 姫さまには、シエスタについてて / もらいましょう。
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     # サイト：分かった。 / シエスタにそう伝えてくるよ。  [voice 13586]
@@ -477,7 +477,7 @@ label ch8:
     # キュルケ：各所の大砲に対して、いちはやく銃士隊が / 制圧に動いたそうだけど、戦力差がありすぎて、 / こうちゃく状態に持ち込むのが精一杯だそうよ。  [voice 3858]
     $ show_sprites(("k 1",))
     voice "ch8_k_001"
-    k "I heard the Musketeers moved quickly to secure the cannons, / but the difference in numbers is too great, / so they're just barely holding the line.{#ch8_k_001}"
+    k "Apparently the Musketeers moved in right away to capture the cannons across the city, but they're so badly outmatched they can barely hold their ground.{#ch8_k_001}"
     # JA[3858]: 各所の大砲に対して、いちはやく銃士隊が / 制圧に動いたそうだけど、戦力差がありすぎて、 / こうちゃく状態に持ち込むのが精一杯だそうよ。
     # [SPRITE lay6 image=+682 dir=1A → k 1 sad]
     # キュルケ：その上……。  [voice 3859]
@@ -500,26 +500,26 @@ label ch8:
     # キュルケ：レコン・キスタ軍の空中艦隊が、 / トリステインをめざして動き始めたって。 / 遠見の魔術師隊からの報告よ。  [voice 3861]
     $ show_sprites(("l 1", "k 1"))
     voice "ch8_k_004"
-    k "The Reconquista air fleet has started moving toward Tristain. / That's from the Far-Seer mages.{#ch8_k_004}"
+    k "The Reconquista air fleet has started moving toward Tristain. That's from the Far-Seer mages.{#ch8_k_004}"
     # JA[3861]: レコン・キスタ軍の空中艦隊が、 / トリステインをめざして動き始めたって。 / 遠見の魔術師隊からの報告よ。
     # [SPRITE lay1 image=+306 dir=1A → l 1 angry]
     # ルイズ：なんですって！？  [voice 7415]
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch8_l_009"
-    l "What do you mean!?{#ch8_l_009}"
+    l "What!?{#ch8_l_009}"
     # JA[7415]: なんですって！？
     # [SPRITE lay1 hide]
     # [SPRITE lay3 image=+858 dir=1A → m 1 sad]
     # モンモランシー：今のままでは、トリステインの艦隊を / 動かすのも危険な状態ね。 / 王都がここまで砲台に囲まれては……。  [voice 4172]
     $ show_sprites(("m 1 sad", "k 1"))
     voice "ch8_m_001"
-    m "As things stand, it's dangerous to move the Tristain fleet. / The capital's surrounded by fortresses…{#ch8_m_001}"
+    m "As things stand, even moving Tristain's fleet would be dangerous. The capital's surrounded by gun batteries…{#ch8_m_001}"
     # JA[4172]: 今のままでは、トリステインの艦隊を / 動かすのも危険な状態ね。 / 王都がここまで砲台に囲まれては……。
     # [SPRITE lay3 image=+891 dir=2A → m 4 sad]
     # モンモランシー：せめて、レコン・キスタの艦隊が来るまでに、 / 砲台を何とかしないと！  [voice 4173]
     $ show_sprites(("m 4 sad", "k 1"))
     voice "ch8_m_002"
-    m "At the very least, / we need to do something about the fortresses before the Reconquista fleet arrives!{#ch8_m_002}"
+    m "We've got to deal with those batteries before the Reconquista fleet gets here, at the very least!{#ch8_m_002}"
     # JA[4173]: せめて、レコン・キスタの艦隊が来るまでに、 / 砲台を何とかしないと！
     # [SPRITE lay6 hide]
     $ show_sprites(("m 4 sad"))
@@ -527,7 +527,7 @@ label ch8:
     # サイト：くそっ。 / ここまで用意周到とは……。  [voice 13587]
     $ show_sprites(("m 4 sad", "s 1 angry"))
     voice "ch8_s_028"
-    s "Damn. / They're that well-prepared…{#ch8_s_028}"
+    s "Damn it. They really thought of everything…{#ch8_s_028}"
     # JA[13587]: くそっ。 / ここまで用意周到とは……。
     # [SPRITE lay3 hide]
     # [SPRITE lay1 image=+308 dir=1A → l 1 sad]
@@ -543,7 +543,7 @@ label ch8:
     # シエスタ：あの、みなさん。  [voice 15167]
     $ show_sprites(("si 1",))
     voice "ch8_si_001"
-    si "Um, everyone.{#ch8_si_001}"
+    si "Um, everyone…?{#ch8_si_001}"
     # JA[15167]: あの、みなさん。
     # [SPRITE lay2 x=-96, y=0]
     # [SPRITE lay5 image=+390 dir=1A → s 1]
@@ -554,7 +554,7 @@ label ch8:
     # JA[13588]: シエスタ、どうしたんだ？
     # シエスタ：女王陛下が落ち着いて、 / お休みになられたようなので、 / お知らせに……。  [voice 15168]
     voice "ch8_si_002"
-    si "Her Majesty seemed to have settled down and gone to rest, / so I came to let you know…{#ch8_si_002}"
+    si "Her Majesty seems to have calmed down and fallen asleep. I thought I should let you know…{#ch8_si_002}"
     # JA[15168]: 女王陛下が落ち着いて、 / お休みになられたようなので、 / お知らせに……。
     # [SPRITE lay5 image=+423 dir=2A → s 3]
     # サイト：ああ、ありがとうシエスタ。  [voice 13589]
@@ -590,11 +590,11 @@ label ch8:
     # シエスタ：だって、戦争が始まるんですよ？ / 家が焼けて、人がいっぱい死ぬんですよ！？  [voice 15171]
     $ show_sprites(("si 1 angry", "l 1"))
     voice "ch8_si_005"
-    si "Because war is starting, right? / Houses will burn and lots of people will die!?{#ch8_si_005}"
+    si "But there's going to be a war, isn't there? Homes will burn! Think of all the people who'll die!{#ch8_si_005}"
     # JA[15171]: だって、戦争が始まるんですよ？ / 家が焼けて、人がいっぱい死ぬんですよ！？
     # シエスタ：早く、学院に戻りましょう！ / あそこなら、ここと違って安全なんでしょう？ / だったら……！  [voice 15172]
     voice "ch8_si_006"
-    si "Let's go back to the academy quickly! / It should be safer there, right? / So…!{#ch8_si_006}"
+    si "Let's go back to the academy quickly! It should be safer there, right? So…!{#ch8_si_006}"
     # JA[15172]: 早く、学院に戻りましょう！ / あそこなら、ここと違って安全なんでしょう？ / だったら……！
     # [SPRITE lay1 hide]
     $ show_sprites(("si 1 angry"))
@@ -602,13 +602,13 @@ label ch8:
     # サイト：それはできないよ。 / この街の人達を放っておいていけないよ。 / 何かできることがあったらしたいと思うんだ。  [voice 13591]
     $ show_sprites(("si 1 angry", "s 1"))
     voice "ch8_s_032"
-    s "I can't do that. / I can't just leave these people behind. / If there's something I can do, I want to try.{#ch8_s_032}"
+    s "I can't do that. I can't just leave these people behind. If there's something I can do, I want to try.{#ch8_s_032}"
     # JA[13591]: それはできないよ。 / この街の人達を放っておいていけないよ。 / 何かできることがあったらしたいと思うんだ。
     # [SPRITE lay2 image=+495 dir=1A → si 1 sad]
     # シエスタ：そうですよね……。 / すみません、変なこと言って。  [voice 15173]
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch8_si_007"
-    si "You're right… / Sorry, I said something stupid.{#ch8_si_007}"
+    si "You're right… Sorry, I said something stupid.{#ch8_si_007}"
     # JA[15173]: そうですよね……。 / すみません、変なこと言って。
     # [SPRITE lay2 hide]
     $ show_sprites(("si 1 sad"))
@@ -617,11 +617,11 @@ label ch8:
     # ルイズ：それじゃとりあえず、 / 姫さまが目を覚ましたら、城まで護衛しましょう。  [voice 7418]
     $ show_sprites(("l 1",))
     voice "ch8_l_012"
-    l "Then for now, / let's escort the Princess back to the castle when she wakes up.{#ch8_l_012}"
+    l "Then our first job is to escort the princess back to the castle as soon as she wakes up.{#ch8_l_012}"
     # JA[7418]: それじゃとりあえず、 / 姫さまが目を覚ましたら、城まで護衛しましょう。
     # ルイズ：危険なのは分かるけど、 / 女王がいないことには、何も動かないわ。  [voice 7419]
     voice "ch8_l_013"
-    l "I know it's dangerous, / but nothing will move without the queen.{#ch8_l_013}"
+    l "I know it's dangerous, but without the queen, everything's at a standstill.{#ch8_l_013}"
     # JA[7419]: 危険なのは分かるけど、女王がいないことには、何も動かないわ。
     # [SPRITE lay1 x=-96, y=0]
     # [SPRITE lay6 image=+676 dir=1A → k 1]
@@ -634,7 +634,7 @@ label ch8:
     # ルイズ：じゃあ、解散ね。  [voice 7420]
     $ show_sprites(("l 3", "k 1"))
     voice "ch8_l_014"
-    l "Then, dismissed.{#ch8_l_014}"
+    l "All right, let's split up.{#ch8_l_014}"
     # JA[7420]: じゃあ、解散ね。
     # [SPRITE lay1 hide]
     # [SPRITE lay6 hide]
@@ -643,7 +643,7 @@ label ch8:
     # サイト：ふう……。 / お姫さまを城まで送って、その後か……。 / 一体どうなるんだろう。  [voice 13592]
     $ show_sprites(("s 1 sad",))
     voice "ch8_s_033"
-    s "Phew… / Take the Princess to the castle, and then… / What will happen, I wonder.{#ch8_s_033}"
+    s "Phew… We'll get the princess back to the castle, and then… What happens next?{#ch8_s_033}"
     # JA[13592]: ふう……。 / お姫さまを城まで送って、その後か……。 / 一体どうなるんだろう。
     stop se1
     # [BGM stop=1000]
@@ -683,11 +683,11 @@ label ch8:
     # JA[872]: う、ん……。
     # サイト：おっと、起こさないように静かにしないとな。  [voice 13594]
     voice "ch8_s_035"
-    s "Careful, let's be quiet so we don't wake her.{#ch8_s_035}"
+    s "Oops. Better keep quiet so I don't wake her.{#ch8_s_035}"
     # JA[13594]: おっと、起こさないように静かにしないとな。
     # サイト：こうしてると、本当にただの女の子だよな。 / でも、彼女が国を背負ってる。 / そりゃ大変だよな。  [voice 13595]
     voice "ch8_s_036"
-    s "Looking at her like this, she's really just an ordinary girl. / But she carries a nation on her back. / That's tough, huh.{#ch8_s_036}"
+    s "She looks like any other girl asleep like this. And yet she's got the weight of an entire country on her shoulders. That can't be easy.{#ch8_s_036}"
     # JA[13595]: こうしてると、本当にただの女の子だよな。 / でも、彼女が国を背負ってる。 / そりゃ大変だよな。
     # [SPRITE lay8 hide]
     # アンリエッタ：ん……。  [voice 873]
@@ -728,11 +728,11 @@ label ch8:
     $ fade_fx("h_bed_2", type="cg")
     # アンリエッタ：あ……ここ、は……。 / そう、宿屋でしたわね……。  [voice 875]
     voice "ch8_h_024"
-    h "Ah… where is this…? / Right, it's an inn…{#ch8_h_024}"
+    h "Oh… Where am I…? That's right, we're at the inn…{#ch8_h_024}"
     # JA[875]: あ……ここ、は……。 / そう、宿屋でしたわね……。
     # サイト：あ、起きたんすね。 / お姫さま、おはようございます。 / ってもう夕方ですけど。  [voice 13598]
     voice "ch8_s_039"
-    s "Oh, you're awake. / Good morning, Princess. / Although it's already evening.{#ch8_s_039}"
+    s "Oh, you're awake. Good morning, Your Majesty. Though it's evening already.{#ch8_s_039}"
     # JA[13598]: あ、起きたんすね。 / お姫さま、おはようございます。 / ってもう夕方ですけど。
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
@@ -747,34 +747,34 @@ label ch8:
     # アンリエッタ：あ、あの、あのっ……！？  [voice 876]
     $ show_sprites(("h 3 shy", "s 1"))
     voice "ch8_h_025"
-    h "Ah, w-wait…!?{#ch8_h_025}"
+    h "Um, I… I…!?{#ch8_h_025}"
     # JA[876]: あ、あの、あのっ……！？
     # サイト：（お姫さま、どうしたんだ？ / あんなに顔を真っ赤にして……）
-    th "Princess, what's wrong? / Why are you so red in the face…{#ch8_th_412a}"
+    th "What's gotten into the princess? She's blushing like crazy…{#ch8_th_412a}"
     # JA: （お姫さま、どうしたんだ？ / あんなに顔を真っ赤にして……）
     # アンリエッタ：あのっ、使い魔さんずっといたんですか！？  [voice 877]
     voice "ch8_h_026"
-    h "Wait, you've been here the whole time!?{#ch8_h_026}"
+    h "Sir Familiar, have you been here the whole time!?{#ch8_h_026}"
     # JA[877]: あのっ、使い魔さんずっといたんですか！？
     # サイト：ええ、護衛だから。 / ずっといましたよ。  [voice 13599]
     voice "ch8_s_040"
-    s "Yes, I'm your guard. / I've been here the whole time.{#ch8_s_040}"
+    s "Yes, I'm here to guard you. I've been here the whole time.{#ch8_s_040}"
     # JA[13599]: ええ、護衛だから。 / ずっといましたよ。
     # アンリエッタ：ずっと、って、その、あの……っ！  [voice 878]
     voice "ch8_h_027"
-    h "The whole time, you… w-wait…!{#ch8_h_027}"
+    h "The whole time…? But, um…!{#ch8_h_027}"
     # JA[878]: ずっと、って、その、あの……っ！
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
     # サイト：あ、いや、寝てる間に何かしたとか / 絶対ないですよ。 / そんなことは護衛じゃないし。  [voice 13600]
     $ show_sprites(("h 3 shy", "s 3 sad"))
     voice "ch8_s_041"
-    s "Ah, no, I absolutely didn't do anything while you were sleeping. / That's not what a guard does.{#ch8_s_041}"
+    s "Oh, no, I swear I didn't do anything to you while you were asleep! What kind of guard would do that?{#ch8_s_041}"
     # JA[13600]: あ、いや、寝てる間に何かしたとか / 絶対ないですよ。 / そんなことは護衛じゃないし。
     # [SPRITE lay5 image=+431 dir=2A → s 3 shy]
     # サイト：もちろん、寝顔が可愛いなぁ。 / とか思ったりはしましたけど、 / まあ、そういう感じで。  [voice 13601]
     $ show_sprites(("h 3 shy", "s 3 shy"))
     voice "ch8_s_042"
-    s "Of course, I did think your sleeping face was cute. / But, you know, just a thought.{#ch8_s_042}"
+    s "I mean, sure, I thought you looked cute asleep, but, well… that's all.{#ch8_s_042}"
     # JA[13601]: もちろん、寝顔が可愛いなぁ。 / とか思ったりはしましたけど、 / まあ、そういう感じで。
     # [SPRITE lay8 image=+788 dir=1C → h 2 happy]
     # アンリエッタ：ふふっ。  [voice 879]
@@ -786,13 +786,13 @@ label ch8:
     # サイト：ど、どうしました？ / 何かおかしかったですか？  [voice 13602]
     $ show_sprites(("h 3 happy", "s 1 sad"))
     voice "ch8_s_043"
-    s "W-what's wrong? / Was something wrong?{#ch8_s_043}"
+    s "W-what is it? Did I say something funny?{#ch8_s_043}"
     # JA[13602]: ど、どうしました？ / 何かおかしかったですか？
     # [SPRITE lay8 image=+786 dir=1C → h 2]
     # アンリエッタ：いいえ。 / ひとつ、お聞きしてよろしいですか？  [voice 880]
     $ show_sprites(("h 3", "s 1 sad"))
     voice "ch8_h_029"
-    h "No. / May I ask you one thing?{#ch8_h_029}"
+    h "No. May I ask you one thing?{#ch8_h_029}"
     # JA[880]: いいえ。 / ひとつ、お聞きしてよろしいですか？
     # [SPRITE lay5 image=+390 dir=1A → s 1]
     # サイト：なんでしょう。  [voice 13603]
@@ -802,7 +802,7 @@ label ch8:
     # JA[13603]: なんでしょう。
     # アンリエッタ：サイトさんは、女王であるわたくしに / あまり遠慮はしないのですね。 / なぜですか？  [voice 881]
     voice "ch8_h_030"
-    h "Saito-san, you don't hold back much around me, the Queen. / Why is that?{#ch8_h_030}"
+    h "Saito-san, you seem quite at ease with me, even though I'm the queen. Why is that?{#ch8_h_030}"
     # JA[881]: サイトさんは、女王であるわたくしに / あまり遠慮はしないのですね。 / なぜですか？
 
 
@@ -821,23 +821,23 @@ label ch8:
             # サイト：だって、お姫さまがかわいかったし……。  [voice 13604]
             $ show_sprites(("h 3", "s 1 shy"))
             voice "ch8_s_045"
-            s "Because you're cute, Princess…{#ch8_s_045}"
+            s "Because you looked so cute, Your Majesty…{#ch8_s_045}"
             # JA[13604]: だって、お姫さまがかわいかったし……。
             # [SPRITE lay8 image=+794 dir=1C → h 2 shy]
             # アンリエッタ：えっ。  [voice 882]
             $ show_sprites(("h 3 shy", "s 1 shy"))
             voice "ch8_h_031"
-            h "Eh.{#ch8_h_031}"
+            h "Oh!{#ch8_h_031}"
             # JA[882]: えっ。
             # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
             # サイト：い、いや、そういうわけじゃないんですけど、 / なんか、普通の女の子に思えて……。 / それで……。  [voice 13605]
             $ show_sprites(("h 3 shy", "s 3 sad"))
             voice "ch8_s_046"
-            s "N-no, that's not it. / You just seem like an ordinary girl to me… / And so…{#ch8_s_046}"
+            s "N-no, that's not it. You just seem like an ordinary girl to me… And so…{#ch8_s_046}"
             # JA[13605]: い、いや、そういうわけじゃないんですけど、 / なんか、普通の女の子に思えて……。 / それで……。
             # → next scene 416
 
-        "Because princess is also human.{#ch8_c005}":
+        "Because the princess is human too.{#ch8_c005}":
             # JA: お姫さまも同じ人間だから
             # [SPRITE lay8 image=+786 dir=1C → h 2]
             # [SPRITE lay5 image=+390 dir=1A → s 1]
@@ -856,17 +856,17 @@ label ch8:
             # アンリエッタ：同じ、人間……？  [voice 883]
             $ show_sprites(("h 3 sad", "s 3"))
             voice "ch8_h_032"
-            h "Same… human…?{#ch8_h_032}"
+            h "Human… just like you…?{#ch8_h_032}"
             # JA[883]: 同じ、人間……？.
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             # サイト：そうですよ。 / お姫さまは、そりゃ女王様で魔法使いですけど、 / 人間なのは同じじゃないですか。  [voice 13607]
             $ show_sprites(("h 3 sad", "s 1"))
             voice "ch8_s_048"
-            s "That's right. / You're a queen and a mage, but / you're still human, aren't you?{#ch8_s_048}"
+            s "That's right. You're a queen and a mage, sure, but we're both human, aren't we?{#ch8_s_048}"
             # JA[13607]: そうですよ。 / お姫さまは、そりゃ女王様で魔法使いですけど、 / 人間なのは同じじゃないですか。
             # サイト：別に神様じゃないんだから、 / そこまで身分を強調する必要はないんじゃない / ですか？  [voice 13608]
             voice "ch8_s_049"
-            s "You're not a god, after all. / Is there really a need / to emphasize your status so much?{#ch8_s_049}"
+            s "You're not a goddess, after all. Do we really need to make such a big deal of rank?{#ch8_s_049}"
             # JA[13608]: 別に神様じゃないんだから、 / そこまで身分を強調する必要はないんじゃない / ですか？
             # → next scene 416
 
@@ -889,13 +889,13 @@ label ch8:
             # アンリエッタ：なんとなく……なのですか？ / もっとこう、考えがあるのではなくて？  [voice 884]
             $ show_sprites(("h 3 sad", "s 3"))
             voice "ch8_h_033"
-            h "Just… like that? / You don't have any deeper reason?{#ch8_h_033}"
+            h "Just… like that? You don't have any deeper reason?{#ch8_h_033}"
             # JA[884]: なんとなく……なのですか？ / もっとこう、考えがあるのではなくて？
             # [SPRITE lay5 image=+390 dir=1A → s 1]
             # サイト：なーんにも考えてないんです。 / だから、自然と普通の女の子扱い / しちゃうのかな。  [voice 13610]
             $ show_sprites(("h 3 sad", "s 1"))
             voice "ch8_s_051"
-            s "I'm not thinking about anything at all. / So I guess I just naturally treat you like an ordinary girl.{#ch8_s_051}"
+            s "I haven't given it any thought at all. Maybe that's why I just treat you like any other girl.{#ch8_s_051}"
             # JA[13610]: なーんにも考えてないです。 / だから、自然と普通の女の子扱い / しちゃうのかな。
             # → next scene 416
 
@@ -912,12 +912,12 @@ label ch8:
     # アンリエッタ：そうでしたね。 / 使い魔さんは他の世界の方でしたね。  [voice 885]
     $ show_sprites(("h 3", "s 3 sad"))
     voice "ch8_h_034"
-    h "That's right. / You're from another world, after all.{#ch8_h_034}"
+    h "Of course. You're from another world, Sir Familiar.{#ch8_h_034}"
     # JA[885]: そうでしたね。 / 使い魔さんは他の世界の方でしたね。
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
     # サイト：あ、だからと言って、別にお姫さまを / 軽んじてるってわけじゃないです。 / むしろ尊敬してます。  [voice 13611]
     voice "ch8_s_052"
-    s "Ah, that's not to say I don't respect you. / In fact, I admire you.{#ch8_s_052}"
+    s "Ah, that's not to say I don't respect you. In fact, I admire you.{#ch8_s_052}"
     # JA[13611]: あ、だからと言って、別にお姫さまを / 軽んじるってわけじゃないです。 / むしろ尊敬してます。
     # [SPRITE lay8 image=+788 dir=1C → h 2 happy]
     # アンリエッタ：ありがとうございます。  [voice 886]
@@ -929,18 +929,18 @@ label ch8:
     # サイト：あ、いえ……。  [voice 13612]
     $ show_sprites(("h 3 happy", "s 3 shy"))
     voice "ch8_s_053"
-    s "Ah, no…{#ch8_s_053}"
+    s "Oh, it's nothing…{#ch8_s_053}"
     # JA[13612]: あ、いえ……。
 
     # [SPRITE lay8 image=+786 dir=1C → h 2]
     # アンリエッタ：でも、知っていますか？  [voice 887]
     $ show_sprites(("h 3", "s 3 shy"))
     voice "ch8_h_036"
-    h "But did you know?{#ch8_h_036}"
+    h "But do you know something?{#ch8_h_036}"
     # JA[887]: でも、知っていますか？
     # アンリエッタ：ここトリステインでは、 / 女王の寝顔をずっと見ていたなど、 / 大変に無礼な行為なのですよ。  [voice 888]
     voice "ch8_h_037"
-    h "In Tristain, / watching the Queen sleep like that / is considered extremely rude.{#ch8_h_037}"
+    h "Here in Tristain, watching the queen sleep for so long is considered extremely rude.{#ch8_h_037}"
     # JA[888]: ここトリステインでは、 / 女王の寝顔をずっと見ていたなど、 / 大変に無礼な行為なのですよ。
     # [SPRITE lay5 image=+429 dir=2A → s 3 sad]
     # サイト：え、あ、はい。  [voice 13613]
@@ -952,13 +952,13 @@ label ch8:
     # アンリエッタ：いくらこの世界の生活習慣を知らないとはいえ、 / 許されることではありません。 / 反省してください。  [voice 889]
     $ show_sprites(("h 3 sad", "s 3 sad"))
     voice "ch8_h_038"
-    h "No matter how unfamiliar you are with our customs, / it's not excusable. / Reflect on your behavior.{#ch8_h_038}"
+    h "Even if you're unfamiliar with our customs, that's no excuse. I hope you'll give some thought to your conduct.{#ch8_h_038}"
     # JA[889]: いくらこの世界の生活習慣を知らないとはいえ、 / 許されることではありません。 / 反省してください。
     # [SPRITE lay5 image=+396 dir=1A → s 1 sad]
     # サイト：は、はい。 / すみませんでした。  [voice 13614]
     $ show_sprites(("h 3 sad", "s 1 sad"))
     voice "ch8_s_055"
-    s "Y-yes. / I'm sorry.{#ch8_s_055}"
+    s "Y-yes. I'm sorry.{#ch8_s_055}"
     # JA[13614]: は、はい。 / すみませんでした。
     # [SPRITE lay8 image=+788 dir=1C → h 2 happy]
     # アンリエッタ：ちゃんと聞いているのですか？  [voice 890]
@@ -970,7 +970,7 @@ label ch8:
     # サイト：は、はい。 / 聞いてます。  [voice 13615]
     $ show_sprites(("h 3 happy", "s 3 sad"))
     voice "ch8_s_056"
-    s "Y-yes. / I'm listening.{#ch8_s_056}"
+    s "Y-yes. I'm listening.{#ch8_s_056}"
     # JA[13615]: は、はい。 / 聞いてます。
     # [SPRITE lay8 hide]
     # [SPRITE lay5 hide]
@@ -982,7 +982,7 @@ label ch8:
     # JA[891]: 本当に？。
     # サイト：本当ですってば。 / そんなに詰め寄らなくても……。  [voice 13616]
     voice "ch8_s_057"
-    s "I'm telling you the truth. / You don't need to press me so hard…{#ch8_s_057}"
+    s "I really am! You don't have to get quite so close…{#ch8_s_057}"
     # JA[13616]: 本当ですってば。 / そんなに詰め寄らなくても……。
     # → next scene 417 / → next scene 418
     # Часть 1 заканчивается: сцена 417 — в script-ch8_2.rpy.

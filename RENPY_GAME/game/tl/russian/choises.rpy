@@ -2465,14 +2465,14 @@ translate russian strings:
     old "On the main street"
     new "По главной улице"
 
-    old "What about my cousin?"
-    new "А что насчёт моей двоюродной сестры?"
+    old "Is there a problem with my cousin?"
+    new "Что-то не так с моей двоюродной сестрой?"
 
-    old "What about my sister-in-law?"
-    new "А что насчёт моей невестки?"
+    old "Is there a problem with my sister-in-law?"
+    new "Что-то не так с женой моего брата?"
 
-    old "What about my fiancée?"
-    new "А что насчёт моей невесты?"
+    old "Is there a problem with my fiancée?"
+    new "Что-то не так с моей невестой?"
 
     old "A girl like Kirche"
     new "Девушка вроде Кирхе"
@@ -2483,20 +2483,20 @@ translate russian strings:
     old "No girl should come here"
     new "Сюда не стоит приходить ни одной девушке"
 
-    old "Someday, you will be able to go wherever you wish"
+    old "Someday you'll be free to go wherever you want"
     new "Когда-нибудь вы сможете отправиться куда угодно"
 
     old "You must not run away"
     new "Не убегайте"
 
-    old "It is dangerous to lose your way"
-    new "Заблудиться опасно"
+    old "What if you get lost?"
+    new "А если вы заблудитесь?"
 
-    old "Even if it was coincidence, isn't it enough that the outcome was good?"
-    new "Даже если это случайность, разве не достаточно, что всё хорошо закончилось?"
+    old "So what if it was luck? It all worked out, didn't it?"
+    new "Ну и пусть случайность. Главное, что всё хорошо закончилось, правда?"
 
-    old "Our efforts were not a coincidence"
-    new "Наши усилия не были случайностью"
+    old "We didn't work that hard by accident"
+    new "Но уж старались-то мы не случайно"
 
     old "It will be all right next time"
     new "В следующий раз всё будет хорошо"
@@ -2540,29 +2540,29 @@ translate russian strings:
     old "Because Kirche was the one for the job.{#ch7_c376}"
     new "Просто Кирхе подходила на эту роль."
 
-    old "Because I felt uneasy leaving it to Louise.{#ch7_c377}"
-    new "Оставлять это Луизе было тревожно."
+    old "She was worried about leaving it to Louise.{#ch7_c377}"
+    new "Она побоялась поручить это Луизе."
 
-    old "Just… because.{#ch7_c378}"
+    old "No particular reason.{#ch7_c378}"
     new "Просто так…"
 
-    old "Promise me you won't overdo it.{#ch7_c381}"
-    new "Пообещайте, что не будете заходить слишком далеко."
+    old "Promise me you won't take any chances.{#ch7_c381}"
+    new "Пообещайте, что не станете рисковать зря."
 
-    old "I will protect Your Highness.{#ch7_c382}"
-    new "Ваше Высочество — я вас защищу."
+    old "I'll protect you, Your Majesty.{#ch7_c382}"
+    new "Я вас защищу, Ваше Величество."
 
-    old "Please stay here quietly.{#ch7_c383}"
-    new "Пожалуйста, смирно ждите здесь."
+    old "Please wait here.{#ch7_c383}"
+    new "Прошу вас, подождите здесь."
 
-    old "I think I understand her.{#ch7_c386}"
-    new "Кажется, я её понимаю."
+    old "I think I see what you mean.{#ch7_c386}"
+    new "Кажется, я тебя понимаю."
 
-    old "Even so, I won't allow crime.{#ch7_c387}"
-    new "Но даже так — нельзя позволить преступлению сойти с рук."
+    old "I still can't condone a crime.{#ch7_c387}"
+    new "Но я не могу закрыть глаза на преступление."
 
-    old "How should I know.{#ch7_c388}"
-    new "Откуда мне знать."
+    old "Why should I care?{#ch7_c388}"
+    new "А мне-то что до этого?"
 
     old "Weatherby went that way?{#ch7.2_c391}"
     new "Уэзерби пошла туда?"
@@ -2582,50 +2582,50 @@ translate russian strings:
     old "Someone's transformed into her!{#ch7.2_c398}"
     new "Кто-то превратился в неё!"
 
-    old "We all came back, so it's all right already.{#ch7.3_c401}"
+    old "We're back. Everything's going to be all right.{#ch7.3_c401}"
     new "Мы все вернулись, так что теперь всё в порядке."
 
-    old "Don't fret over Haruna now.{#ch7.3_c402}"
-    new "Пока не думай об Харуне."
+    old "Don't worry about Haruna.{#ch7.3_c402}"
+    new "Не переживай за Харуну."
 
-    old "Come cry in my arms right now.{#ch7.3_c403}"
-    new "Сейчас поплачь у меня на груди."
+    old "Come here. You can cry on my shoulder.{#ch7.3_c403}"
+    new "Иди ко мне, поплачь у меня на плече."
 
     old "You must take better care of yourself.{#ch7.3_c1170}"
-    new "Пожалуйста, цените себя."
+    new "Прошу вас, берегите себя."
 
-    old "Thinking about needless things is a waste.{#ch7.3_c1171}"
+    old "There's no point dwelling on it.{#ch7.3_c1171}"
     new "Думать о лишнем — пустая трата времени."
 
-    old "Leaving food uneaten is a shame, you know.{#ch7.3_c1172}"
-    new "Не есть и оставлять еду — так жалко!"
+    old "It'd be a shame to let the food go to waste.{#ch7.3_c1172}"
+    new "Жалко же, если еда пропадёт."
 
-    old "It's impossible.{#ch8_c001}"
-    new "Это невозможно."
+    old "I can't do that.{#ch8_c001}"
+    new "Я не могу этого сделать."
 
     old "Alright, let's go.{#ch8_c002}"
-    new "Хорошо, пойдем."
+    new "Хорошо, пойдём."
 
-    old "Or, let's go to my hometown.{#ch8_c003}"
-    new "Или, пойдем в мой родной город."
+    old "If only we could go to my hometown…{#ch8_c003}"
+    new "Вот бы нам попасть в мой родной город…"
 
     old "Because she's cute.{#ch8_c004}"
     new "Потому что она милая."
 
-    old "Because princess is also human.{#ch8_c005}"
+    old "Because the princess is human too.{#ch8_c005}"
     new "Потому что принцесса тоже человек."
 
     old "Because I'm just acting normal.{#ch8_c006}"
     new "Потому что я просто веду себя как обычно."
 
-    old "Stop with all force.{#ch8_c007}"
-    new "Остановить её изо всех сил."
+    old "Do everything I can to stop her{#ch8_c007}"
+    new "Любой ценой её остановить"
 
-    old "Affirm with all force.{#ch8_c008}"
-    new "Полностью утверждать."
+    old "Back her all the way{#ch8_c008}"
+    new "Поддержать её всей душой"
 
-    old "Go all-out youthful.{#ch8_c009}"
-    new "Прожить юность изо всех сил."
+    old "Live it up while I'm young!{#ch8_c009}"
+    new "Гуляй, пока молодой!"
 
     old "If you'd just talk, I'd understand!{#sp90_c_1535_1553}"
     new "Поговорим — и всё станет ясно!"

@@ -650,21 +650,19 @@ label ch6_s1429:
     $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 happy",))
     voice "ch6_h_030"
-    h "This is a spacious place.{#ch6_h_030}"
+    h "There's so much space here.{#ch6_h_030}"
     # JA[476]: ここは広いところですね。
     $ show_sprites(("h 5 happy", "s 3 sad"))
     voice "ch6_s_040"
-    s "Princess, there seem to be a lot of soldiers here. If we stay too long, they will find you.{#ch6_s_040}"
+    s "Your Majesty, there are soldiers everywhere. If we stay here too long, they'll spot you.{#ch6_s_040}"
     # JA[10265]: お姫さま。 ここは兵士が多いみたいですし、 あんまり長くいては見つかりますよ。
     voice "ch6_h_031"
-    h "How diligent they are. That is a good thing.{#ch6_h_031}"
+    h "My, how very dedicated they are. I'm glad to see it.{#ch6_h_031}"
     # JA[477]: まあ。 仕事熱心なのはよいことですわ。
     $ show_sprites(("h 5 happy", "s 1 sad"))
     voice "ch6_s_041"
-    s "This is no time to be so relaxed. They are looking for you… We need to move, quickly.{#ch6_s_041}"
+    s "How can you be so calm? It's you they're looking for… Come on, let's get out of here.{#ch6_s_041}"
     $ show_sprites(("h 5", "soldier 1"))
-    th "Oh no, we're too late!{#ch6_1429_th_001}"
-    # JA: （ああっ、遅かった！）
     # JA[10266]: そんなのんびりしてる状況じゃないですって。 お姫さまを探してるんだから……。 とにかく、早く移動しましょう。
     $ show_sprites(("soldier 1",))
     stop se1
@@ -679,6 +677,8 @@ label ch6_s1429:
     stop music fadeout 1.0
     pause(1.0)
     $ play_bgm("t29", fadein=1.0, restart=True)
+    th "Oh no! Too late!{#ch6_1429_th_001}"
+    # JA: （ああっ、遅かった！）
     voice "ch6_unk_002"
     soldier "Hmm. Height… hair color… You match the description of the person we have orders to find. Come with me to the guard post.{#ch6_unk_002}"
     # JA[4219]: ふむ、身長……髪の色……。 捜索命令のある人物の特徴と合うな。 お前、ちょっと詰め所まで来てもらおう。
@@ -687,13 +687,13 @@ label ch6_s1429:
     s "W-wait a moment!{#ch6_s_042}"
     # JA[10267]: ちょ、ちょっと待ってください！
     menu:
-        "What about my cousin?":
+        "Is there a problem with my cousin?":
             jump ch6_s1430
             # JA: 俺のいとこがどうかしましたか
-        "What about my sister-in-law?":
+        "Is there a problem with my sister-in-law?":
             jump ch6_s1431
             # JA: 俺の義姉がどうかしましたか
-        "What about my fiancée?":
+        "Is there a problem with my fiancée?":
             jump ch6_s1432
             # JA: 俺の許嫁がどうかしましたか
 
@@ -701,18 +701,18 @@ label ch6_s1430:
     # Source scene 1430
     $ show_sprites(("s 1", "soldier 1"))
     voice "ch6_s_043"
-    s "What about my cousin?{#ch6_s_043}"
+    s "Is there a problem with my cousin?{#ch6_s_043}"
     # JA[10268]: 俺のいとこがどうかしましたか？
     $ show_sprites(("s 1", "soldier 1 sad"))
     voice "ch6_unk_003"
     soldier "Your cousin?{#ch6_unk_003}"
     # JA[4220]: いとこ？
     voice "ch6_s_044"
-    s "Yes. She is my cousin from the frontier. She only arrived in the city this morning.{#ch6_s_044}"
+    s "Yes, she's my cousin. She lives way out in the provinces. She only got here this morning.{#ch6_s_044}"
     # JA[10269]: そうです。 辺境に住んでるいとこで。 今朝この街に着いたばかりなんです。
     $ show_sprites(("s 3", "soldier 1 sad"))
     voice "ch6_s_045"
-    s "I am showing her around right now.{#ch6_s_045}"
+    s "I'm just showing her around.{#ch6_s_045}"
     # JA[10270]: 今、俺が道案内してるんですよ。
     $ show_sprites(("s 1", "soldier 1 sad"))
     voice "ch6_s_046"
@@ -724,7 +724,7 @@ label ch6_s1430:
     # JA[4221]: ん？ ああ、いや、分かった。 通ってよし。
     $ show_sprites(("s 1 happy", "soldier 1"))
     voice "ch6_s_047"
-    s "Then, if you will excuse us!"
+    s "Well, we'd better be going!"
     # JA[10272]: それじゃ、失礼しますっ！
     jump ch6_s1433
 
@@ -732,7 +732,7 @@ label ch6_s1431:
     # Source scene 1431
     $ show_sprites(("s 1", "soldier 1"))
     voice "ch6_s_048"
-    s "What about my sister-in-law?{#ch6_s_048}"
+    s "Is there a problem with my sister-in-law?{#ch6_s_048}"
     # JA[10273]: 俺の義姉がどうかしましたか？
     $ show_sprites(("s 1", "soldier 1 sad"))
     voice "ch6_unk_005"
@@ -740,15 +740,15 @@ label ch6_s1431:
     # JA[4222]: そうなのか？ だが、一応取り調べを……。
     $ show_sprites(("h 5", "soldier 1 sad"))
     voice "ch6_h_033"
-    h "Oh, but I have to go to the Duke of Vallière's estate on my husband's business.{#ch6_h_033}"
+    h "Oh, but I have an errand to run for my husband at the Duke of Vallière's residence.{#ch6_h_033}"
     # JA[479]: あら、わたくしこれから夫の用事で、 ヴァリエール公爵様のお屋敷に行かねば いけないのですけれど。
     $ show_sprites(("h 5", "soldier 1"))
     voice "ch6_unk_006"
-    soldier "The Duke of Vallière's estate? Hmm… In that case, perhaps I will ask at the duke's residence later.{#ch6_unk_006}"
+    soldier "The Duke of Vallière's residence? Hmm… In that case, perhaps I'll make inquiries there later.{#ch6_unk_006}"
     # JA[4223]: ヴァリエール公爵邸に？ ううむ……。 そういうことなら、後ほど公爵邸に尋ねるか。
     $ show_sprites(("s 1 happy", "soldier 1"))
     voice "ch6_s_049"
-    s "Then, if you will excuse us!"
+    s "Well, we'd better be going!"
     # JA[10274]: それじゃ、失礼しますっ！
     jump ch6_s1433
 
@@ -756,7 +756,7 @@ label ch6_s1432:
     # Source scene 1432
     $ show_sprites(("s 1", "soldier 1"))
     voice "ch6_s_050"
-    s "What about my fiancée?{#ch6_s_050}"
+    s "Is there a problem with my fiancée?{#ch6_s_050}"
     # JA[10275]: 俺の許嫁がどうかしましたか？
     $ show_sprites(("s 1", "soldier 1 sad"))
     voice "ch6_unk_007"
@@ -768,7 +768,7 @@ label ch6_s1432:
     # JA[10276]: そうです。
     $ show_sprites(("s 3", "soldier 1 sad"))
     voice "ch6_s_052"
-    s "She lived on the frontier until now and only arrived in the city this morning so I could introduce her to my family before the wedding.{#ch6_s_052}"
+    s "She's been living out in the provinces. She only got here this morning so I could introduce her to my family before the wedding.{#ch6_s_052}"
     # JA[10277]: 今まで辺境に住んでた娘で、 結婚式の前に家族に紹介するために、 今朝この街に着いたばかりなんですよ。
     $ show_sprites(("s 3", "soldier 1"))
     voice "ch6_unk_008"
@@ -776,7 +776,7 @@ label ch6_s1432:
     # JA[4225]: そうなのか？ あー、おめでとう。
     $ show_sprites(("s 1 happy", "soldier 1"))
     voice "ch6_s_053"
-    s "Then, if you will excuse us, we are in a hurry!{#ch6_s_053}"
+    s "Well, we're in a hurry, so if you'll excuse us!{#ch6_s_053}"
     # JA[10278]: それじゃ、急いでるんで失礼しますっ！
     jump ch6_s1433
 
@@ -803,7 +803,7 @@ label ch6_s1434:
     # JA[480]: あら、ここは確か……裏路地、ですね？ ずいぶんと寂しい通り……。
     $ show_sprites(("h 5", "s 1 sad"))
     voice "ch6_s_055"
-    s "Whoa, whoa, whoa, Princess, this won't do! This is dangerous territory where rough characters hang around.{#ch6_s_055}"
+    s "W-wait, Your Majesty, not this way! It's dangerous here. All sorts of thugs hang around this place.{#ch6_s_055}"
     # JA[10280]: うわわわわわ、駄目ですよお姫さま。 ここは柄の悪い連中がたむろってる、 危険地帯ですよ。
     $ show_sprites(("h 5 sad", "s 1 sad"))
     voice "ch6_h_036"
@@ -843,14 +843,14 @@ label ch6_s1435:
     # JA[483]: キュルケさん、ですの？
     $ show_sprites(("h 5", "s 3"))
     voice "ch6_s_059"
-    s "Yes. Kirche is good at handling people, you know…{#ch6_s_059}"
+    s "Well, Kirche has a way with people…{#ch6_s_059}"
     # JA[10284]: ええ。 キュルケって、人あしらいが 上手っていうか……。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_s_060"
     s "So even if she met some dangerous-looking people here, I think she could talk her way out of it.{#ch6_s_060}"
     # JA[10285]: だから、こういうところで危なそうな 連中に会っても、うまいこと切り抜けると 思いますよ。
     voice "ch6_h_039"
-    h "I see. She is good at handling people.{#ch6_h_039}"
+    h "I see. A way with people…{#ch6_h_039}"
     # JA[484]: なるほど。 人あしらいですか。
     jump ch6_s1438
 
@@ -862,19 +862,19 @@ label ch6_s1436:
     # JA[10286]: 俺みたいな子です！
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_h_040"
-    h "Hm? Familiar… are you a girl?{#ch6_h_040}"
+    h "Oh? Sir Familiar… are you a girl?{#ch6_h_040}"
     # JA[485]: え？ 使い魔さん……女の子でした？
     $ show_sprites(("h 5 sad", "s 1 angry"))
     voice "ch6_s_062"
-    s "No, no, no, no, that's not it. I'm a man.{#ch6_s_062}"
+    s "No, no, no! I'm a guy!{#ch6_s_062}"
     # JA[10287]: いえいえいえいえ、違います。 俺は男です。
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_063"
-    s "I mean, a manly girl like me probably wouldn't get attacked.{#ch6_s_063}"
+    s "I mean, someone like me… a girl who looks more like a guy. I doubt anyone would attack her.{#ch6_s_063}"
     # JA[10288]: ですから、俺みたいな…… 男っぽい女の子なら、 襲われたりはしないだろうなあと。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_041"
-    h "Oh… is that so? If you were a girl, familiar, I imagine you would be rather cute.{#ch6_h_041}"
+    h "Oh… Really? I think you'd make quite a pretty girl, Sir Familiar.{#ch6_h_041}"
     # JA[486]: はあ……そうなんですの？ 使い魔さんが女の子だったら、 それなりにかわいい気がしますけれど。
     $ show_sprites(("h 5", "s 1 sad"))
     voice "ch6_s_064"
@@ -886,11 +886,11 @@ label ch6_s1437:
     # Source scene 1437
     $ show_sprites(("h 5", "s 1 angry"))
     voice "ch6_s_065"
-    s "There is no girl who should come to a place like this. That is how dangerous it is.{#ch6_s_065}"
+    s "No girl should come here. That's how dangerous it is.{#ch6_s_065}"
     # JA[10290]: こんなとこに来てもいい女の子なんていません。 それだけ危ないところなんですから。
     $ show_sprites(("h 5 happy", "s 1 angry"))
     voice "ch6_h_042"
-    h "Hee hee. You treat women with respect, don't you, familiar?{#ch6_h_042}"
+    h "Hee hee. You really do look out for women, don't you, Sir Familiar?{#ch6_h_042}"
     # JA[487]: くすっ。 使い魔さんは女性を大事に 扱ってくださるんですね。
     $ tndl(40)  # TNDL events_full L1486 (sc 1437, ch6_h_042)
     $ show_sprites(("h 5 happy", "s 1 shy"))
@@ -898,7 +898,7 @@ label ch6_s1437:
     s "Actually, I do. Just kidding.{#ch6_s_066}"
     # JA[10291]: 実はそうなんです。 なんちて。
     voice "ch6_h_043"
-    h "Protecting women… That is the spirit of chivalry. How admirable. Though, familiar, you have quite a silly grin on your face.{#ch6_h_043}"
+    h "Protecting ladies… Now that's true chivalry. How admirable! Though I must say, Sir Familiar, you're grinning from ear to ear.{#ch6_h_043}"
     # JA[488]: 女性を守る……騎士道精神ですね。 すばらしいことですわ。 でも、使い魔さん、顔が緩んでますけど。
     $ show_sprites(("h 5 happy", "s 3 shy"))
     voice "ch6_s_067"
@@ -910,7 +910,7 @@ label ch6_s1438:
     # Source scene 1438
     $ show_sprites(("h 5", "s 1 angry"))
     voice "ch6_s_068"
-    s "A-anyway. It is dangerous to stay here, so let's move on quickly.{#ch6_s_068}"
+    s "A-anyway, it's dangerous here. Let's get going!{#ch6_s_068}"
     # JA[10293]: と、とにかく。 こんなところにいたら危険ですから、 さっさと移動しましょう。
     voice "ch6_h_044"
     h "All right.{#ch6_h_044}"
@@ -925,11 +925,11 @@ label ch6_s1439:
     $ show_sprites(("h 5 happy",))
     play sound sfx_0069
     voice "ch6_h_045"
-    h "This place is so lush and green. It is wide open… What a pleasant view.{#ch6_h_045}"
+    h "How lush and green it is here! Such wide open spaces… What a lovely view.{#ch6_h_045}"
     # JA[490]: ここは、緑が豊かな場所ですね。 広々として……気持ちの良い光景です。
     $ show_sprites(("h 5 happy", "s 1"))
     voice "ch6_s_069"
-    s "If we leave the city and follow this highway straight ahead, we will reach the Academy of Magic.{#ch6_s_069}"
+    s "If we leave town and follow this road straight ahead, we'll come to the Academy of Magic.{#ch6_s_069}"
     # JA[10294]: このまま街を出て、 この街道をまっすぐ進むと、魔法学院ですね。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_046"
@@ -944,7 +944,7 @@ label ch6_s1439:
     # JA[492]: このまま、この道を進んで遠くに行けたら……。
     $ show_sprites(("h 5 sad", "s 3 sad"))
     voice "ch6_s_071"
-    s "Princess?"
+    s "Princess?{#dupmerge_0008}"
     # JA[10296]: お姫さま？
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6_h_048"
@@ -952,16 +952,16 @@ label ch6_s1439:
     # JA[493]: いえ、なんでもありません。 ただの戯言です。
     $ show_sprites(("h 5", "s 1 sad"))
     voice "ch6_s_072"
-    s "Princess…"
+    s "Princess…{#dupmerge_0009}"
     # JA[10297]: お姫さま……。
     menu:
-        "Someday, you will be able to go wherever you wish":
+        "Someday you'll be free to go wherever you want":
             jump ch6_s1440
             # JA: いつか、自由に行けますよ
         "You must not run away":
             jump ch6_s1441
             # JA: 逃げちゃ駄目です
-        "It is dangerous to lose your way":
+        "What if you get lost?":
             jump ch6_s1442
             # JA: 道に迷うと大変ですよ
 
@@ -982,7 +982,7 @@ label ch6_s1440:
     # JA[10299]: 俺のいた世界は誰だって自由に旅ができます。 この世界だっていつかは……。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_050"
-    h "Yes, perhaps. Familiar… thank you.{#ch6_h_050}"
+    h "Yes, perhaps. Thank you, Sir Familiar…{#ch6_h_050}"
     # JA[495]: そうですね。 使い魔さん……ありがとう。
     jump ch6_s1443
 
@@ -990,7 +990,7 @@ label ch6_s1441:
     # Source scene 1441
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_s_075"
-    s "You must not run away.{#ch6_s_075}"
+    s "You can't just run away.{#ch6_s_075}"
     # JA[10300]: 逃げちゃ駄目ですよ。
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_h_051"
@@ -998,7 +998,7 @@ label ch6_s1441:
     # JA[496]: ええ、それは分かっています。 わたくしが女王である以上、 忘れてはならない責務があることは。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_052"
-    h "That is why I told you, was it not? It was only idle chatter, nothing more.{#ch6_h_052}"
+    h "That's why I said it was just idle talk. Nothing more.{#ch6_h_052}"
     # JA[497]: ですから、申し上げたでしょう？ 戯言なのですよ、ただの。
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6_s_076"
@@ -1010,7 +1010,7 @@ label ch6_s1442:
     # Source scene 1442
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_s_077"
-    s "It is dangerous when you lose your way.{#ch6_s_077}"
+    s "You'd be in trouble if you lost your way.{#ch6_s_077}"
     # JA[10302]: 道に迷うと大変ですよ。
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_h_053"
@@ -1018,19 +1018,19 @@ label ch6_s1442:
     # JA[498]: ……そうですね。 わたくしの道……。 一体どこにあるのかしら……。
     $ show_sprites(("h 5 sad", "s 3 sad"))
     voice "ch6_s_078"
-    s "Well, if you let your guard down because it looks like a straight road, it turns out the paths are actually pretty tangled.{#ch6_s_078}"
+    s "I mean, it looks like there's only one road, but don't let that fool you. I hear it's a real maze out there.{#ch6_s_078}"
     # JA[10303]: いや、一本道だと思って油断してると、 けっこう道が複雑に絡み合ってるらしくて。
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6_h_054"
-    h "Oh my, that sounds difficult.{#ch6_h_054}"
+    h "My, that does sound challenging.{#ch6_h_054}"
     # JA[499]: まあ、それは大変ですね。
     $ show_sprites(("h 5", "s 3"))
     voice "ch6_s_079"
-    s "Even when you think you are doing fine, from the outside it can look like nothing but reckless behavior.{#ch6_s_079}"
+    s "You might think you can handle it, but to everyone else it often looks downright reckless.{#ch6_s_079}"
     # JA[10304]: 自分は大丈夫なつもりでも、はたから見れば ただの無茶ってこともよくある話ですよ。
     $ show_sprites(("h 5 sad", "s 3"))
     voice "ch6_h_055"
-    h "That is a very literal way to get lost.{#ch6_h_055}"
+    h "Oh, you really were talking about getting lost.{#ch6_h_055}"
     # JA[500]: それは、本当に道に迷う話ですね。
     $ show_sprites(("h 5 sad", "s 3 sad"))
     voice "ch6_s_080"
@@ -1073,7 +1073,7 @@ label ch6_s1444:
     # JA[504]: 平和……。 そうなのでしょうか。
     $ show_sprites(("h 5 sad", "s 1 sad"))
     voice "ch6_s_083"
-    s "Princess?"
+    s "Princess?{#dupmerge_0008}"
     # JA[10309]: お姫さま？
     $ show_sprites(("h 5", "s 1 sad"))
     voice "ch6_h_060"
@@ -1081,16 +1081,16 @@ label ch6_s1444:
     # JA[505]: 今は、こうしていられますけど……。 先の戦いで、もしもルイズと使い魔さんが いなければ……。
     $ show_sprites(("h 5 sad", "s 1 sad"))
     voice "ch6_h_061"
-    h "The scene would surely have been very different. This peaceful sight exists only because a series of coincidences came together.{#ch6_h_061}"
+    h "All this would surely look very different. We owe the peace we see here today to a string of coincidences, nothing more.{#ch6_h_061}"
     # JA[506]: きっともっと違った風景になっていたはずです。 今この平和な光景があるのも、 偶然が重なった結果にすぎないのですわ。
     voice "ch6_s_084"
-    s "Princess…"
+    s "Princess…{#dupmerge_0009}"
     # JA[10310]: お姫さま……。
     menu:
-        "Even if it was coincidence, isn't it enough that the outcome was good?":
+        "So what if it was luck? It all worked out, didn't it?":
             jump ch6_s1445
             # JA: 偶然だって結果が良ければＯＫ
-        "Our efforts were not a coincidence":
+        "We didn't work that hard by accident":
             jump ch6_s1446
             # JA: 俺達の努力は偶然じゃない
         "It will be all right next time":
@@ -1102,7 +1102,7 @@ label ch6_s1445:
     $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_085"
-    s "Even if it was coincidence, isn't it enough that the outcome was good?{#ch6_s_085}"
+    s "So what if it was luck? It all worked out, didn't it?{#ch6_s_085}"
     # JA[10311]: 偶然だって、結果が良ければ いいじゃないですか。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_062"
@@ -1124,7 +1124,7 @@ label ch6_s1446:
     $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_087"
-    s "Our efforts were not a coincidence.{#ch6_s_087}"
+    s "We didn't work that hard by accident.{#ch6_s_087}"
     # JA[10313]: 俺達の努力は偶然じゃありませんよ。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_064"
@@ -1132,22 +1132,22 @@ label ch6_s1446:
     # JA[509]: あ、すみません。 そういう意味で言ったのではないのです。
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_h_065"
-    h "It is just that, when we fell into that crisis, you and Louise happened to be in this country… That itself seemed like a coincidence to me…{#ch6_h_065}"
+    h "It's just… The fact that you and Louise were both in the country at the very moment we needed you seemed like such a coincidence…{#ch6_h_065}"
     # JA[510]: ただ、あの危機に陥った時に、 ルイズと使い魔さんがこの国にいてくれた……。 そのこと自体が偶然のように思えて……。
     $ show_sprites(("h 5 sad", "s 3 sad"))
     voice "ch6_s_088"
-    s "True… That may have been coincidence. I was summoned by Louise by coincidence, too.{#ch6_s_088}"
+    s "True… Maybe that was luck. After all, it was pure chance that Louise summoned me.{#ch6_s_088}"
     # JA[10314]: 確かに……。 それは偶然かもしれないですね 俺もルイズに偶然召喚されたんだし。
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_089"
-    s "But because Louise, the soldiers… and above all, you, Princess, worked so hard, we were able to make use of that coincidence.{#ch6_s_089}"
+    s "But we only made the most of that chance because Louise, the soldiers… and most of all you, Your Majesty, gave it everything you had.{#ch6_s_089}"
     # JA[10315]: でも、ルイズや軍人さんや……。 何よりお姫さまが頑張ったから、 その偶然も活かせたんですよ。
     $ tndl(40)  # TNDL events_full L1688 (sc 1446, ch6_s_089)
     voice "ch6_h_066"
-    h "Do you think so…? Unlike the others, I…{#ch6_h_066}"
+    h "Do you think so…? The others, certainly, but I…{#ch6_h_066}"
     # JA[511]: そうでしょうか……。 他の者はともかく、わたくしは……。
     voice "ch6_s_090"
-    s "Please don't say that. You worked hard, Princess. Everyone knows it.{#ch6_s_090}"
+    s "Please don't say that, Your Majesty. You gave it your all. Everyone knows that.{#ch6_s_090}"
     # JA[10316]: そんな風に言わないでくださいよ。 お姫さまは頑張った。 それはみんなが分かってますよ。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_067"
@@ -1160,7 +1160,7 @@ label ch6_s1447:
     $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6_s_091"
-    s "I do not know what the princess regrets, but it will be all right next time.{#ch6_s_091}"
+    s "I don't know what you regret, Your Majesty, but next time it'll be all right.{#ch6_s_091}"
     # JA[10317]: お姫さまが、なにを後悔してるか 分かりませんけど、次は大丈夫ですよ。
     voice "ch6_h_068"
     h "Next time…?{#ch6_h_068}"
@@ -1184,11 +1184,11 @@ label ch6_s1448:
     $ ps2_ambience(audio.sfx_0037)
     $ show_sprites(("h 5 happy", "s 1"))
     voice "ch6_s_094"
-    s "We should move on. If we keep standing here, we will only block the way.{#ch6_s_094}"
+    s "Well, if we keep standing here, we'll probably get in people's way.{#ch6_s_094}"
     # JA[10320]: さて、あんまりここに突っ立ってると、 通行の邪魔かな。
     $ show_sprites(("h 5", "s 1"))
     voice "ch6_h_070"
-    h "Then let us go somewhere else as well.{#ch6_h_070}"
+    h "Then why don't we look around a little more?{#ch6_h_070}"
     # JA[515]: それでは、他の所にも行ってみましょう。
     # [BGM stop=1000][SPRITE hide][BG hide]
 

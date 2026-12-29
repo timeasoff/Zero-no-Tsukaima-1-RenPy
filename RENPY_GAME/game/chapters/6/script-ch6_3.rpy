@@ -45,61 +45,61 @@ label ch6_3_s1164:
     $ fade_fx("room_bed_night", new_music="t9")
     $ show_sprites(("h 5 happy",))
     voice "ch6.3_h_001"
-    h "Oh, good… You were still up."
+    h "Oh, good! You're still up."
     # [SPRITE lay5 +412]
     $ show_sprites(("h 5 happy", "s 5"))
     voice "ch6.3_s_001"
-    s "Princess? What's going on?"
+    s "Your Majesty? What's the matter?"
     $ show_sprites(("h 5", "s 5"))
     voice "ch6.3_h_002"
-    h "In fact, I came because I wanted to ask my familiar for something."
+    h "I came to ask a small favor of you, Sir Familiar."
     voice "ch6.3_s_002"
-    s "Something? If there's anything I can do, name it."
+    s "A favor? Anything I can do, just say the word."
     $ show_sprites(("h 5 happy", "s 5"))
     voice "ch6.3_h_003"
-    h "Oh, that's wonderful. You see, I would like to see the town at night. So I came to ask if you would show me around."
+    h "Oh, wonderful! I've always wanted to see the town at night. Would you show me around?"
     # [SPRITE lay5 +418]
     $ show_sprites(("h 5 happy", "s 5 sad"))
     voice "ch6.3_s_003"
-    s "Wh-what!? I just got scolded by Louise about the daytime thing! I nearly died!"
+    s "Wh-what?! Louise just gave me hell for taking you out this afternoon! I barely made it out alive!"
     $ show_sprites(("h 5", "s 5 sad"))
     voice "ch6.3_h_004"
     h "I have been out a few times during the day, but I have never once seen the town after sunset."
     # [SPRITE lay5 +451]
     $ show_sprites(("h 5", "s 6 sad"))
     voice "ch6.3_s_004"
-    s "Could it be… slipping out of the inn into the town… or something?"
+    s "You mean… you want us to sneak out of the inn and go into town?"
     voice "ch6.3_h_005"
     h "Yes. Let's go."
     # [SPRITE lay8 +810]
     $ show_sprites(("h 5 happy", "s 6 sad"))
     voice "ch6.3_h_006"
-    h "Look, I changed into proper clothes, after all. I am completely ready."
+    h "See? I've even changed. I'm all ready to go."
     # [SPRITE lay5 +416]
     $ show_sprites(("h 5 happy", "s 5 angry"))
     voice "ch6.3_s_005"
-    s "I am not ready! Mostly in spirit!"
+    s "Well, I'm not! Mentally, for one thing!"
     $ show_sprites(("h 5 sad", "s 5 angry"))
     voice "ch6.3_h_007"
     h "Is that a no?{#ch6_3_d001}"
     # [SPRITE lay5 +418]
     $ show_sprites(("h 5 sad", "s 5 sad"))
-    th "Ugh! Being stared at by the princess with such a look… the guilt really gets to me!"
-    th "No, but… I don't want to be scolded by Louise again either…"
+    th "Ugh! When the princess looks at me like that, I feel so guilty!"
+    th "But then again… I really don't want another run-in with Louise…"
     # [voice 394]
     voice "ch6.3_h_008"
     h "…{#ch6_3_d002}"
     # [SPRITE lay5 +412]
     $ show_sprites(("h 5 sad", "s 5"))
     voice "ch6.3_s_006"
-    s "All right. But we'll keep it quiet, so Louise doesn't find out."
+    s "All right. But we'll have to sneak out so Louise doesn't catch us, okay?"
     # [SPRITE lay8 +810]
     $ show_sprites(("h 5 happy", "s 5"))
     voice "ch6.3_h_009"
     h "Of course! Naturally!"
     # [SPRITE lay5 +418]
     $ show_sprites(("h 5 happy", "s 5 sad"))
-    th "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday."
+    th "Man… I just can't say no to a girl when she insists. That's going to be the death of me someday."
     # [SPRITE hide][BG stage hide][WAIT waitAction skipped]
     # [BG stage image=+40][TRANS][SE se1 play=+37][SPRITE lay8 +810]
     $ fade_fx("town_night")
@@ -113,13 +113,13 @@ label ch6_3_s1164:
     s "Is something the matter?"
     $ show_sprites(("h 5", "s 1"))
     voice "ch6.3_h_011"
-    h "The night town looks so different. It appears completely unlike the daytime. It's as if it were an entirely different town…"
+    h "How the town changes at night! Why, you'd hardly recognize it in the dark. It's like a different town altogether…!"
     # [SPRITE lay5 +423]
     $ show_sprites(("h 5", "s 3"))
     voice "ch6.3_s_008"
-    s "Well, it certainly is around here."
+    s "Well, this part of town sure does."
     voice "ch6.3_merchant_001"
-    merchant "Come in, come in. Oh, you there with the beautiful young lady - what about a little something for your companion?"
+    merchant "Step right up, step right up! Hey, lad, that's a pretty girl you've got there! How about a little something for the lady?"
     # [SPRITE lay8 +810]
     $ show_sprites(("h 5 happy", "s 3"))
     voice "ch6.3_h_012"
@@ -127,19 +127,19 @@ label ch6_3_s1164:
     # [SPRITE lay5 +396]
     $ show_sprites(("h 5 happy", "s 1 sad"))
     voice "ch6.3_s_009"
-    s "Um… Princess, is it that unusual to you?"
+    s "Um… Your Majesty, have you never seen rings like these before?"
     voice "ch6.3_h_013"
-    h "It's not that it's unusual, but isn't it beautiful? Oh, this is…"
+    h "Oh, I have. But aren't they lovely? Oh, this one…"
     voice "ch6.3_merchant_002"
     merchant "Miss, which one caught your eye?"
     # [SPRITE lay8 +808]
     $ show_sprites(("h 5", "s 1 sad"))
     voice "ch6.3_h_014"
-    h "Let me see… this top one, with the delicate craftsmanship, is…"
+    h "Let's see… That one at the top, perhaps. Such delicate work…"
     # [SPRITE lay5 +390]
     $ show_sprites(("h 5", "s 1"))
     voice "ch6.3_s_010"
-    s "Princess…"
+    s "Princess…{#dupmerge_0009}"
     # 【選択肢】src L1259-1261 → scenes 1165-1167
     menu:
         "I'll buy it for you":
@@ -162,7 +162,7 @@ label ch6_3_s1165:
     h "Are you sure?{#ch6_3_d005}"
     $ show_sprites(("h 5 happy", "s 1"))
     voice "ch6.3_s_012"
-    s "Well, for something like this, I can manage with my pocket money."
+    s "Well, I've got enough on me for a ring like that."
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6.3_h_016"
     h "No, that's not what I mean…"
@@ -176,18 +176,18 @@ label ch6_3_s1166:
     $ fade_fx("town_night", new_music="t9")
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6.3_s_013"
-    s "You must have better ones at home?"
+    s "You must have nicer rings than these, right?"
     $ show_sprites(("h 5 sad", "s 3 sad"))
     voice "ch6.3_h_017"
     h "Well, that is true, but…"
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6.3_h_018"
-    h "But those are things that have been in our house for a long time, or gifts given to it. They are not things that belong to me personally."
+    h "But they're either family heirlooms or gifts to my family. None of them belong to me personally."
     $ show_sprites(("h 5", "s 1 sad"))
     voice "ch6.3_s_014"
-    s "Princess…"
+    s "Princess…{#dupmerge_0009}"
     voice "ch6.3_h_019"
-    h "The ring itself may be cheap, but choosing it for myself is what makes it enjoyable. That is a value that cannot be put a price on."
+    h "The ring itself may not be worth much, but the joy of looking through them and choosing one myself… You can't put a price on that."
     # → next scene 1168
     jump ch6_3_s1168
 
@@ -203,7 +203,7 @@ label ch6_3_s1167:
     voice "ch6.3_h_020"
     h "Hm? Oh, yes, of course."
     $ show_sprites(("h 5 happy", "s 1 sad"))
-    th "Even while saying that, her eyes won't leave the rings on display. It's in places like these that the princess is still just a girl."
+    th "She says that, but she can't take her eyes off those rings. I guess even a princess is just a girl sometimes."
     $ show_sprites(("h 5 happy", "s 1"))
     voice "ch6.3_s_016"
     s "All right then."
@@ -217,14 +217,14 @@ label ch6_3_s1168:
     $ fade_fx("town_night", new_music="t9")
     $ show_sprites(("h 5 sad", "s 3"))
     voice "ch6.3_s_017"
-    s "Dad, give me this ring. Is this enough?"
+    s "Hey, mister, I'll take this ring. Is that enough?"
     voice "ch6.3_h_021"
-    h "Familiar!?"
+    h "Sir Familiar?!"
     voice "ch6.3_merchant_003"
-    merchant "Right away, thank you for your patronage!"
+    merchant "Here you go! Much obliged!"
     $ show_sprites(("h 5 sad", "s 1 happy"))
     voice "ch6.3_s_018"
-    s "Here you are, Princess."
+    s "Here you are, Your Majesty."
     # [BGM stop=1000][SPRITE hide][BG hide][WAIT waitAction skipped]
     stop music fadeout 1.0
     # [BGM play=+16 → t15][EVENT_CG event image=+263][TRANS crossfade]
@@ -235,17 +235,17 @@ label ch6_3_s1168:
     # [EVENT_CG event image=+262][WAIT waitLoad skipped]
     $ dissolve_fx("h_ring", type="cg")
     voice "ch6.3_h_023"
-    h "Heh, how does it look?"
+    h "Hee hee. How does it look?"
     voice "ch6.3_s_019"
     s "Yeah, it's really pretty for something from a street stall."
     # [EVENT_CG event image=+263]
     $ dissolve_fx("h_ring_2", type="cg")
     voice "ch6.3_h_024"
-    h "Heh heh. Looking at it like this, it almost looks like an engagement ring."
+    h "Hee hee. Now that I'm wearing it, it almost looks like an engagement ring, doesn't it?"
     voice "ch6.3_s_020"
     s "Hm?{#ch6_3_d008}"
     voice "ch6.3_h_025"
-    h "Nothing at all. Heh heh."
+    h "Oh, nothing. Hee hee."
     stop se1
     stop music fadeout 1.0
     # [COFFEE → $ pause(1.0), AGENTS.md §6; not ported literally]

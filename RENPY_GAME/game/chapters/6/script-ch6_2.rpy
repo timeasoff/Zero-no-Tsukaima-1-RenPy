@@ -425,13 +425,13 @@ label ch6_2_s372:
     $ fade_fx("room_bed_night", new_music="t29")
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch6.2_s_059"
-    s "No regrets about my date with the princess! She asked me to show her the sights, so we went all over town! That was definitely a date!"
+    s "I went on a date with the princess and I don't regret a thing! She asked me to show her the sights, so we went all over town! That definitely counts as a date!"
     voice "ch6.2_l_008"
     l "…{#ch6_2_d011}"
     $ tndl(-30)  # TNDL events_full L1043 (sc 372, ch6.2_l_008)
     $ show_sprites(("l 1", "s 3 happy"))
     voice "ch6.2_s_060"
-    s "Hey, the princess had fun too, so I have no regrets. Ha ha ha."
+    s "Well, the princess had fun too. Now I can die happy. Ha ha ha!"
     $ show_sprites(("l 1 angry", "s 3 happy"))
     voice "ch6.2_l_009"
     l "…I see. Then I won't have to hold back either."
@@ -442,20 +442,20 @@ label ch6_2_s373:
     $ fade_fx("room_bed_night", new_music="t29")
     $ show_sprites(("l 1", "s 1"))
     voice "ch6.2_s_061"
-    s "I went to see how things were in town. We visited crowded places and listened to what people were saying."
+    s "I went to see how things were in town. We went wherever there were crowds to hear what people were saying."
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch6.2_l_010"
-    l "I wonder… is her confidence as queen still wavering, after all?"
+    l "I see… I wonder if the princess still doubts herself as queen…"
     $ tndl(40)  # TNDL events_full L1061 (sc 373, ch6.2_l_010)
     $ show_sprites(("l 1 sad", "s 3"))
     voice "ch6.2_s_062"
-    s "Yeah. So I took her to a dining hall to help take her mind off it."
+    s "Yeah. That's why I took her somewhere to eat, to get her mind off things."
     $ show_sprites(("l 1 angry", "s 3"))
     voice "ch6.2_l_011"
-    l "So you were late because of your detour after all!?"
+    l "Wait, so you're late because you stopped for a bite?!"
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch6.2_s_063"
-    s "I-I guess that's true… Yes, I suppose so."
+    s "W-well, I guess… Yes, ma'am, I suppose you're right."
     jump ch6_2_s374
 
 label ch6_2_s374:

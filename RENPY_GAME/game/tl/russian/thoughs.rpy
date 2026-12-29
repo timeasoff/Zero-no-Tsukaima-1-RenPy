@@ -159,53 +159,53 @@ translate russian strings:
 
 
 
-    old "W-what should I do? / What am I supposed to do if she cries?{#ch8_th_409a}"
-    new "Что делать? / Что делать, если она плачет?"
+    old "W-what do I do? What am I supposed to do when a girl starts crying?{#ch8_th_409a}"
+    new "Ч-что делать? И как вообще себя вести, когда девушка плачет?"
 
-    old "Princess, what's wrong? / Why are you so red in the face…{#ch8_th_412a}"
-    new "Принцесса, что случилось? / Почему у тебя такое красное лицо…"
+    old "What's gotten into the princess? She's blushing like crazy…{#ch8_th_412a}"
+    new "Что это с принцессой? Вся покраснела…"
 
-    old "Now, just when I thought she was pressing in on me, a warm soft sensation… Her lips…!?"
-    new "Сейчас, когда я только что был атакован ею, тёплое мягкое чувство… Её губы…!?"
+    old "One moment she was leaning in, and then I felt something warm and soft… Was that… the princess's lips?!"
+    new "Она вдруг наклонилась ко мне, и я почувствовал что-то тёплое, мягкое… Неужели это были… губы принцессы?!"
 
-    old "I can't tell anyone about Void Magic…"
-    new "Я не могу никому рассказывать о Магии Пустоты…"
+    old "We can't tell anyone about the Void, after all…"
+    new "О Пустоте ведь никому нельзя рассказывать…"
 
-    old "Weatherby doesn't seem to understand the power of the Void very well yet. / There's still an opening…{#ch8_3_thought_5}"
-    new "Уэзерби, кажется, до сих пор не до конца понимает силу Пустоты. / Ещё есть шанс…"
+    old "Looks like Weatherby still doesn't know much about the power of the Void. We've still got a chance…{#ch8_3_thought_5}"
+    new "Похоже, Уэзерби ещё толком не знает, на что способна магия Пустоты. У нас есть шанс…"
 
-    old "A village? / So the village Weatherby was born in passed down this technique?{#ch8_3_thought_6}"
-    new "Деревня? / Так деревня, где родилась Уэзерби, передавала эту технику?"
+    old "A village? So this art was passed down in Weatherby's home village?{#ch8_3_thought_6}"
+    new "Деревня? Так это искусство передавалось из поколения в поколение в родной деревне Уэзерби?"
 
-    old "Right, Void magic really drains mental energy like crazy, doesn't it…{#ch8_3_thought_7}"
-    new "Точно, магия Пустоты же безумно расходует душевные силы…"
+    old "Oh, right. Void magic takes a huge toll on your willpower…{#ch8_3_thought_7}"
+    new "Ах да, магия Пустоты отнимает уйму душевных сил…"
 
-    old "Wait! / Is this Louise's trap?{#ch9_s_008}"
-    new "Погодите! / Это ловушка Луизы?"
+    old "Wait! Is Louise setting me up?!{#ch9_s_008}"
+    new "Стоп! А вдруг это Луиза устроила мне ловушку?!"
 
-    old "That magic… showing me an illusion of the Princess, / and here I jump at her, / and she punishes me?!{#ch9_s_009}"
-    new "Та самая магия… показать мне иллюзию принцессы, / а когда я на неё наброшусь — / наказать меня?! Ловушка?!"
+    old "Did she use that spell to conjure up a fake princess so she can punish me the second I throw myself at her?!{#ch9_s_009}"
+    new "Наколдовала мне иллюзию принцессы, а как я брошусь в её объятия, тут-то мне и влетит?!"
 
-    old "Wah!? / Why out of all people, Guiche / is in such a place!{#ch9_s_022}"
-    new "Ва-а?! / Почему из всех именно Гиш / оказался в таком месте!"
+    old "Oh no! What's Guiche of all people doing here?!{#ch9_s_022}"
+    new "Только не это! И откуда здесь взялся именно Гиш?!"
 
-    old "In the end, the next morning we were found, / and I received / Louise's hellish punishment.{#ch9_s_038}"
-    new "В итоге на следующее утро нас обнаружили, / и я получил / от Луизы адское наказание."
+    old "They finally found us the next morning, and Louise gave me hell.{#ch9_s_038}"
+    new "Нашли нас только утром. Вот уж тогда Луиза устроила мне сущий ад."
 
-    old "Still, the Princess seemed to enjoy herself, / and said she'd come see me again before leaving.{#ch9_s_039}"
-    new "И всё же принцессе, похоже, было весело: / она сказала, что придёт повидаться со мной ещё раз, / и ушла."
+    old "Still, the princess seemed to have had fun. Before she left, she said she'd come see me again.{#ch9_s_039}"
+    new "А принцессе, похоже, всё-таки понравилось. На прощание она сказала, что ещё придёт ко мне."
 
-    old "Haruna… to be precise, Haruna / under Akina's control, had her magic / dispelled by Weatherby afterwards.{#ch9_s_049}"
-    new "Харуна… а точнее, Харуна, / оказавшаяся под властью Акины, — / позже Уэзерби сняла с неё чары."
+    old "After all that, Weatherby lifted the spell on Haruna… the one that had put her under Akina's control.{#ch9_s_049}"
+    new "Потом Уэзерби сняла с Харуны чары… те самые, из-за которых Харуна оказалась во власти Акины."
 
     old "And Akina never appeared again…{#ch9_s_050}"
     new "И Акина больше не появлялась…"
 
-    old "The incident ended without Haruna / knowing anything at all.{#ch9_s_051}"
-    new "Инцидент завершился, а Харуна так ничего и не узнала."
+    old "It was all over, and Haruna was none the wiser.{#ch9_s_051}"
+    new "Так всё и закончилось, а Харуна ничего и не узнала."
 
-    old "What in the world is this soft thing…{#ch9_s_056}"
-    new "Что это вообще за мягкое такое…"
+    old "What's this…? It's so soft…{#ch9_s_056}"
+    new "Что это такое… Такое мягкое…"
 
     old "Screw it, if it's come to this…{#ch9_s_057}"
     new "Да ладно, раз уж так вышло…"
@@ -1357,8 +1357,8 @@ translate russian strings:
     old "How long is this going to go on…?{#ch6_344_th_003}"
     new "Интересно, долго это ещё будет продолжаться…?"
 
-    old "Oh no, we're too late!{#ch6_1429_th_001}"
-    new "Ах, мы опоздали!"
+    old "Oh no! Too late!{#ch6_1429_th_001}"
+    new "Ой, поздно!"
 
     old "That's a queen for you. Even at the market she's thinking about her people."
     new "Вот что значит королева. Даже на рынке о народе думает."
@@ -1372,29 +1372,29 @@ translate russian strings:
     old "But if I go back now and Louise lets her true feelings show, she'll probably beat me to death…"
     new "Вот только если я сейчас вернусь и Луиза даст волю своим чувствам, она меня, пожалуй, до смерти забьёт…"
 
-    old "Ugh! Being stared at by the princess with such a look… the guilt really gets to me!"
-    new "Ай! Когда принцесса так на меня смотрит — меня так и мучает совесть!"
+    old "Ugh! When the princess looks at me like that, I feel so guilty!"
+    new "Ух, ну и взгляд у принцессы! Меня уже совесть замучила!"
 
-    old "No, but… I don't want to be scolded by Louise again either…"
-    new "Нет, правда… Снова не хочу, чтобы Луиза злилась…"
+    old "But then again… I really don't want another run-in with Louise…"
+    new "Хотя… Нет уж, с меня хватит. Не хочу снова получить от Луизы…"
 
-    old "Ahhh… I'm really weak against girls pressing me. I know I'm going to destroy myself because of this someday."
-    new "Ах… Я совсем не могу противиться нажиму девушек. Когда-нибудь это точно меня погубит."
+    old "Man… I just can't say no to a girl when she insists. That's going to be the death of me someday."
+    new "Эх… Стоит девушке настоять на своём, и я уже не могу ей отказать. Когда-нибудь это меня точно погубит."
 
-    old "Even while saying that, her eyes won't leave the rings on display. It's in places like these that the princess is still just a girl."
-    new "Хотя при этом её взгляд не отводит от расставленных колец. Видно, и принцесса — просто девушка."
+    old "She says that, but she can't take her eyes off those rings. I guess even a princess is just a girl sometimes."
+    new "Согласилась, а сама глаз от колец не отводит. Вот ведь, даже принцесса в такие минуты — самая обыкновенная девушка."
 
-    old "The Princess is the one who brought up going to see the town, so there's no way I could have stopped her.{#ch7_th_375a}"
+    old "It was the princess's idea to go sightseeing. How was I supposed to stop her?{#ch7_th_375a}"
     new "Ведь это принцесса сама заговорила о прогулке по городу. Как я мог её остановить?"
 
-    old "Not that saying it would make her accept it — I know that too… Sigh.{#ch7_th_375b}"
-    new "Хотя я и так знаю: на это она всё равно не согласится… Эх-х."
+    old "But I know Louise won't buy that… Just my luck.{#ch7_th_375b}"
+    new "Да только Луизу этим всё равно не убедишь… Эх…"
 
     old "…! That voice… could it be?{#ch7.2_th_395a}"
     new "…! Этот голос… неужели?"
 
-    old "Princess… she's so serious about everything that moments like this must weigh on her all the heavier…{#ch7.3_th_404a}"
-    new "Принцесса… для той, что всё воспринимает всерьёз, такие минуты, наверное, проходят тем тяжелее…"
+    old "The princess… She takes her duties so seriously. Times like this must be especially hard on her…{#ch7.3_th_404a}"
+    new "Принцесса… Она ведь ко всему так серьёзно относится. Наверное, в такие минуты ей особенно тяжело…"
 
     old "My master'll only complain if I ignore her. Maybe I'll go see what she's up to."
     new "Оставишь хозяйку без внимания — потом ворчания не оберёшься. Загляну-ка к ней."

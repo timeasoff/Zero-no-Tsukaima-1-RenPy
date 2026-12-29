@@ -1,0 +1,46 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\6\script-ch6_3.rpy,145,07,1179,1165,俺が買ってあげますよ,I'll buy it for you,Я куплю вам его,俺が買ってあげますよ,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_3.rpy,147,07,1180,1166,もっといいのを持ってるでしょう,You must have better ones,"У вас есть и получше, да?",もっといいのを持ってるでしょう,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_3.rpy,149,07,1181,1167,ほかの店も見ませんか,Wouldn't you like to see other shops too?,"Может, стоит заглянуть и в другие лавки?",ほかの店も見ませんか,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,690,07,1320,1430,俺のいとこがどうかしましたか,Is there a problem with my cousin?,Что-то не так с моей двоюродной сестрой?,俺のいとこがどうかしましたか,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,693,07,1321,1431,俺の義姉がどうかしましたか,Is there a problem with my sister-in-law?,Что-то не так с женой моего брата?,俺の義姉がどうかしましたか,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,696,07,1322,1432,俺の許嫁がどうかしましたか,Is there a problem with my fiancée?,Что-то не так с моей невестой?,俺の許嫁がどうかしましたか,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,825,07,1431,1435,キュルケみたいな子,A girl like Kirche,Девушка вроде Кирхе,キュルケみたいな子,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,828,07,1432,1436,俺みたいなやつ,Someone like me,Кто-нибудь вроде меня,俺みたいなやつ,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,831,07,1433,1437,どんな子でもだめです,No girl should come here,Сюда не стоит приходить ни одной девушке,どんな子でもだめです,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,958,07,1539,1440,いつか、自由に行けますよ,Someday you'll be free to go wherever you want,Когда-нибудь вы сможете отправиться куда угодно,いつか、自由に行けますよ,FIXED,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,961,07,1540,1441,逃げちゃ駄目です,You must not run away,Не убегайте,逃げちゃ駄目です,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,964,07,1541,1442,道に迷うと大変ですよ,What if you get lost?,А если вы заблудитесь?,道に迷うと大変ですよ,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,1090,07,1646,1445,偶然だって結果が良ければＯＫ,"So what if it was luck? It all worked out, didn't it?","Ну и пусть случайность. Главное, что всё хорошо закончилось, правда?",偶然だって結果が良ければＯＫ,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,1093,07,1647,1446,俺達の努力は偶然じゃない,We didn't work that hard by accident,Но уж старались-то мы не случайно,俺達の努力は偶然じゃない,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,1096,07,1648,1447,今度は大丈夫,It will be all right next time,В следующий раз всё будет хорошо,今度は大丈夫,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,210,08,91,376,キュルケが適役だったから,Because Kirche was the one for the job.{#ch7_c376},Просто Кирхе подходила на эту роль.,キュルケが適役だったから,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,254,08,92,377,ルイズに任せるのは不安だったから,She was worried about leaving it to Louise.{#ch7_c377},Она побоялась поручить это Луизе.,ルイズに任せるのは不安だったから,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,298,08,93,378,なんとなく,No particular reason.{#ch7_c378},Просто так…,なんとなく,FIXED,PASS
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,655,08,302,381,無理はしないと約束してください,Promise me you won't take any chances.{#ch7_c381},"Пообещайте, что не станете рисковать зря.",無理はしないと約束してください,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,697,08,303,382,お姫さまは俺が守ります,"I'll protect you, Your Majesty.{#ch7_c382}","Я вас защищу, Ваше Величество.",お姫さまは俺が守ります,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,745,08,304,383,おとなしく待っててください,Please wait here.{#ch7_c383},"Прошу вас, подождите здесь.",おとなしく待っててください,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,1023,08,492,386,分かる気がする,I think I see what you mean.{#ch7_c386},"Кажется, я тебя понимаю.",分かる気がする,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,1058,08,493,387,だからって犯罪は許さない,I still can't condone a crime.{#ch7_c387},Но я не могу закрыть глаза на преступление.,だからって犯罪は許さない,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_1.rpy,1086,08,494,388,そんなこと知るか,Why should I care?{#ch7_c388},А мне-то что до этого?,そんなこと知るか,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,203,08,635,391,ウェザリーがそっちに？,Weatherby went that way?{#ch7.2_c391},Уэзерби пошла туда?,ウェザリーがそっちに？,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,232,08,636,392,何かトラップでも？,Some kind of trap?{#ch7.2_c392},Какая-то ловушка?,何かトラップでも？,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,269,08,637,393,またケンカでもしたのか,Did you have another fight?{#ch7.2_c393},Опять поссорились?,またケンカでもしたのか,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,521,08,853,396,お前、本当に春奈なのか？,Are you really Haruna?{#ch7.2_c396},Ты правда Харуна?,お前、本当に春奈なのか？,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,553,08,854,397,なんであいつらの味方をするんだ？,Why are you on their side?{#ch7.2_c397},Почему ты на их стороне?,なんであいつらの味方をするんだ？,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_2.rpy,579,08,855,398,誰かが変身してるんだ！,Someone's transformed into her!{#ch7.2_c398},Кто-то превратился в неё!,誰かが変身してるんだ！,PASS,PASS
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,169,08,1078,401,俺達が帰ってきたからもう大丈夫だ,We're back. Everything's going to be all right.{#ch7.3_c401},"Мы все вернулись, так что теперь всё в порядке.",俺達が帰ってきたからもう大丈夫だ,FIXED,PASS
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,219,08,1079,402,春奈のことは、気にするな,Don't worry about Haruna.{#ch7.3_c402},Не переживай за Харуну.,春奈のことは、気にするな,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,270,08,1080,403,今は俺の胸でお泣き,Come here. You can cry on my shoulder.{#ch7.3_c403},"Иди ко мне, поплачь у меня на плече.",今は俺の胸でお泣き,FIXED,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,531,08,1277,1170,自分を大切にしてください,You must take better care of yourself.{#ch7.3_c1170},"Прошу вас, берегите себя.",自分を大切にしてください,PASS,FIXED
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,571,08,1278,1171,余計なことを考えるだけ無駄,There's no point dwelling on it.{#ch7.3_c1171},Думать о лишнем — пустая трата времени.,余計なことを考えるだけ無駄,FIXED,PASS
+RENPY_GAME\game\chapters\7\script-ch7_3.rpy,619,08,1279,1172,食べないとご飯がもったいない,It'd be a shame to let the food go to waste.{#ch7.3_c1172},"Жалко же, если еда пропадёт.",食べないとご飯がもったいない,FIXED,FIXED
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,133,09,72,406,それはできません,I can't do that.{#ch8_c001},Я не могу этого сделать.,それはできません。,FIXED,FIXED
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,170,09,73,407,分かりました、行きましょう,"Alright, let's go.{#ch8_c002}","Хорошо, пойдём.",分かりました、行きましょう,PASS,FIXED
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,215,09,74,408,いっそ、俺の故郷に行けたら,If only we could go to my hometown…{#ch8_c003},Вот бы нам попасть в мой родной город…,いっそ、俺の故郷に行けたら,FIXED,FIXED
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,811,09,406,413,だってかわいいし,Because she's cute.{#ch8_c004},Потому что она милая.,だってかわいいし,PASS,PASS
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,840,09,407,414,お姫さまも同じ人間だし,Because the princess is human too.{#ch8_c005},Потому что принцесса тоже человек.,お姫さまも同じ人間だから,FIXED,PASS
+RENPY_GAME\game\chapters\8\script-ch8_1.rpy,873,09,408,415,なんとなく普通にしてるだけ,Because I'm just acting normal.{#ch8_c006},Потому что я просто веду себя как обычно.,なんとなく普通にしてるだけ,PASS,PASS
+RENPY_GAME\game\chapters\8\script-ch8_2.rpy,637,09,784,422,全力で止める,Do everything I can to stop her{#ch8_c007},Любой ценой её остановить,全力で止める,FIXED,FIXED
+RENPY_GAME\game\chapters\8\script-ch8_2.rpy,669,09,785,423,全力で肯定する,Back her all the way{#ch8_c008},Поддержать её всей душой,全力で肯定する,FIXED,FIXED
+RENPY_GAME\game\chapters\8\script-ch8_2.rpy,711,09,786,424,全力で青春する,Live it up while I'm young!{#ch8_c009},"Гуляй, пока молодой!",全力で青春する,FIXED,FIXED
