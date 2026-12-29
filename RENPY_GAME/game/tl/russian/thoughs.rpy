@@ -838,22 +838,22 @@ translate russian strings:
     new "Кажется, ей есть что сказать… Что теперь делать…"
 
     old "W-what's with those pitying looks…{#ch3.6_th_190a}"
-    new "Ч-что за жалостливые взгляды…"
+    new "Ч-чего это они так жалостливо на меня смотрят…"
 
     old "It's not like I'm hitting on her…{#ch3.6_th_190b}"
-    new "Я же не пристаю к ней…"
+    new "Я же за ней не ухаживаю…"
 
-    old "Somehow, before I knew it, this got way out of hand…{#ch3.6_th_192}"
-    new "Незаметно для меня всё вышло из-под контроля…"
+    old "How'd things get so out of hand so fast…?{#ch3.6_th_192}"
+    new "И когда это всё успело так закрутиться…"
 
-    old "Siesta too…{#ch3.7_th_196}"
-    new "И Сиеста тоже…"
+    old "Even Siesta?!{#ch3.7_th_196}"
+    new "И Сиеста туда же!"
 
     old "Ahhh… Mm, what a nice morning.{#ch3.8_th01}"
     new "А-а-а… Мм, какое хорошее утро."
 
-    old "…Looks like everyone's already finished their morning routine and gone off somewhere.{#ch3.8_th02}"
-    new "…Кажется, все уже закончили с утренними хлопотами и разошлись."
+    old "…Looks like everyone's already gotten ready and gone out.{#ch3.8_th02}"
+    new "…Похоже, все уже собрались и куда-то ушли."
 
     old "Well then… what should I do now?{#ch3.8_th03}"
     new "Ну что ж… Чем бы заняться?"
@@ -864,17 +864,17 @@ translate russian strings:
     old "Right, today I'll keep my master company for a change!{#ch3.8_th214}"
     new "Ладно, сегодня я составлю госпоже компанию!"
 
-    old "Right, maybe I'll go see Siesta's face.{#ch3.8_th215}"
-    new "Ладно, пойду посмотрю на Сиесту."
+    old "Maybe I'll go see Siesta.{#ch3.8_th215}"
+    new "Зайду-ка я к Сиесте."
 
     old "Right, maybe I'll drop by Tabitha's place.{#ch3.8_th216}"
     new "Ладно, зайду-ка я к Табите."
 
-    old "Right, maybe I'll go see Kirche's face.{#ch3.8_th217}"
-    new "Ладно, пойду посмотрю на Кирхе."
+    old "Maybe I'll go see Kirche.{#ch3.8_th217}"
+    new "Загляну-ка я к Кирхе."
 
     old "Right, maybe I'll ask Haruna out.{#ch3.8_th218}"
-    new "Ладно, приглашу я Харуну."
+    new "А что, если пригласить Харуну на свидание?"
 
     old "Hmm… let's see…{#ch3.9_th_1064}"
     new "Хм-м… дай подумать…"

@@ -58,7 +58,7 @@ label date_siesta_ch3_9:
     si "Please — take this scarf!"
 
     voice "ch3.9_s_004"
-    s "For me? A hand-knitted scarf — are you sure? Heh… that really makes me happy."
+    s "For me? You knit this by hand? Are you sure I can have it? Wow, that really makes me happy."
 
     # [EVENT_CG +220] — кроссфейд CG
     $ dissolve_fx("si_knit_2", type="cg")
@@ -73,10 +73,10 @@ label date_siesta_ch3_9:
     $ dissolve_fx("si_knit", type="cg")
 
     voice "ch3.9_si_005"
-    si "The one on my needles now is my second one."
+    si "This is the second scarf I'm knitting."
 
     voice "ch3.9_s_006"
-    s "A second one!? Don't tell me — both of them are the same pattern?"
+    s "A second one?! Wait, do they both have the same pattern?"
 
     voice "ch3.9_si_006"
     si "Yes…"
@@ -86,10 +86,10 @@ label date_siesta_ch3_9:
 
     menu:
 
-        "Is that a pair look?":
+        "Are we going for the couples look?":
             jump ch3_9_si_1065
 
-        "Some skill, huh.{#ch3_m1064b}":
+        "That's impressive!{#ch3_m1064b}":
             jump ch3_9_si_1066
 
         "Wouldn't a different pattern be better?{#ch3_m1064c}":
@@ -98,22 +98,22 @@ label date_siesta_ch3_9:
 label ch3_9_si_1065:
     # ==== SCENE 1065 ==== (RESET: [BGM +7]/[EVENT_CG +219] = текущее состояние)
     voice "ch3.9_s_007"
-    s "Is that a pair look?"
+    s "Are we going for the couples look?"
 
     voice "ch3.9_si_007"
-    si "What's a 'pair look'?"
+    si "What's a 'couples look'?"
 
     voice "ch3.9_s_008"
-    s "When two people wear matching clothes — same design and all — and go around together."
+    s "It's when two people go out together wearing matching clothes."
 
     voice "ch3.9_si_008"
     si "Like how all the students wear the same uniform?"
 
     voice "ch3.9_s_009"
-    s "No, no. Everyone wearing the same thing doesn't count as a pair look."
+    s "No, no. If everyone's wearing the same uniform, it doesn't count."
 
     voice "ch3.9_s_010"
-    s "The point is that it's just the two of you."
+    s "I guess the point is that it's just the two of you."
 
     # [EVENT_CG +220] — кроссфейд CG
     $ dissolve_fx("si_knit_2", type="cg")
@@ -135,7 +135,7 @@ label ch3_9_si_1066:
     s "She gave me a really tiny sweater once."
 
     voice "ch3.9_si_010"
-    si "I won't lose…"
+    si "I can't let her outdo me…"
 
     # [好感度] シエスタ -10
     $ update_sympathy(-10, char_key="siesta")
@@ -166,10 +166,10 @@ label ch3_9_si_1067:
     si "The same pattern would be — um, well — I know it's embarrassing, but… I like it."
 
     voice "ch3.9_s_015"
-    s "If you like it, that's fine by me. I just wonder if I'm the right person for it…"
+    s "If that's what you like, I'm fine with it. I just wonder if you're sure you want to match with me…"
 
     voice "ch3.9_si_014"
-    si "That's not true. …It's what I want."
+    si "Of course I do. …That's what I want."
 
     jump ch3_9_si_1068
 
@@ -177,13 +177,13 @@ label ch3_9_si_1068:
     # ==== SCENE 1068 ==== (RESET: [BGM +7]/[EVENT_CG +220] = текущее состояние
     # во всех трёх ветках)
     voice "ch3.9_s_016"
-    s "Anyway — thanks for the scarf. Now I've got something to look forward to this winter."
+    s "Anyway, thanks for the scarf. Now I can't wait for winter."
 
     # [EVENT_CG +219] — кроссфейд CG
     $ dissolve_fx("si_knit", type="cg")
 
     voice "ch3.9_si_015"
-    si "Really? Then I'll knit all sorts of things! Please accept them too!"
+    si "Really? Then I'll knit you all sorts of things! You'll take them, won't you?"
 
     voice "ch3.9_s_017"
     s "Okay — deal. I'll be looking forward to it."
@@ -235,10 +235,10 @@ label date_tabitha_ch3_9:
     s "Ah, Tabitha!? Sorry, sorry — I was just watching for a while."
 
     voice "ch3.9_t_002"
-    t "Bad taste."
+    t "How rude."
 
     voice "ch3.9_s_023"
-    s "You and Sylphid looked like you were having such a good time, I hesitated to call out."
+    s "You two looked like you were having so much fun, I didn't want to interrupt."
 
     # [EVENT_CG +236] — кроссфейд CG
     $ dissolve_fx("t_sylphid", type="cg")
@@ -247,7 +247,7 @@ label date_tabitha_ch3_9:
     t "You could tell?"
 
     voice "ch3.9_s_024"
-    s "Tell what — that you two were having fun?"
+    s "Tell what? That you two were having fun?"
 
     voice "ch3.9_t_004"
     t "Yeah.{#ch3.9_t_004}"
@@ -263,7 +263,7 @@ label date_tabitha_ch3_9:
         "I can't explain it — I just know.{#ch3_m1069b}":
             jump ch3_9_t_1071
 
-        "It's written on Tabitha's face.{#ch3_m1069c}":
+        "I could tell by the look on your face.{#ch3_m1069c}":
             jump ch3_9_t_1072
 
 label ch3_9_t_1070:
@@ -275,7 +275,7 @@ label ch3_9_t_1070:
     $ dissolve_fx("t_sylphid_2", type="cg")
 
     voice "ch3.9_t_005"
-    t "Random guess."
+    t "You guessed."
 
     voice "ch3.9_s_027"
     s "Ah — you saw through me…"
@@ -297,13 +297,13 @@ label ch3_9_t_1071:
     $ dissolve_fx("t_sylphid_2", type="cg")
 
     voice "ch3.9_t_006"
-    t "Weak grounds."
+    t "Not very convincing."
 
     # [好感度] タバサ -15
     $ update_sympathy(-15, char_key="tabitha")
 
     voice "ch3.9_s_030"
-    s "Being told that just leaves me stumped."
+    s "Well, I don't know what to say to that."
 
     # [EVENT_CG +236] — кроссфейд CG
     $ dissolve_fx("t_sylphid", type="cg")
@@ -316,7 +316,7 @@ label ch3_9_t_1071:
 label ch3_9_t_1072:
     # ==== SCENE 1072 ==== (RESET: [BGM +9]/[EVENT_CG +236] = текущее состояние)
     voice "ch3.9_s_032"
-    s "It's written on Tabitha's face.{#ch3.9_s_032}"
+    s "I could tell by the look on your face.{#ch3.9_s_032}"
 
     # [EVENT_CG +237] — кроссфейд CG
     $ dissolve_fx("t_sylphid_2", type="cg")
@@ -328,13 +328,13 @@ label ch3_9_t_1072:
     $ update_sympathy(15, char_key="tabitha")
 
     voice "ch3.9_s_033"
-    s "As if I were lying!"
+    s "I'm not lying!"
 
     # [EVENT_CG +236] — кроссфейд CG
     $ dissolve_fx("t_sylphid", type="cg")
 
     voice "ch3.9_s_034"
-    s "I was thinking — Sylphid is someone you can really let your guard down around."
+    s "I thought you looked really at ease with Sylphid."
 
     jump ch3_9_t_1073
 
@@ -357,7 +357,7 @@ label ch3_9_t_1073:
     t "…{#ch3.9_t_v01}"
 
     voice "ch3.9_s_036"
-    s "So — no good? Seeing Tabitha have fun puts me in a good mood too, y'know."
+    s "So I can't? Seeing you have fun puts me in a good mood too, you know."
 
     # [EVENT_CG +237] — кроссфейд CG
     $ dissolve_fx("t_sylphid_2", type="cg")
@@ -401,13 +401,13 @@ label date_kirche_ch3_9:
     $ show_sprites(("k 5", "s 1"))
 
     voice "ch3.9_s_039"
-    s "Oh — you're not in uniform. Kirche out of uniform — it's a whole new look."
+    s "Oh, you're not in uniform. It's nice seeing you in something different."
 
     # [lay6 +722 (k 5 happy)]
     $ show_sprites(("k 5 happy", "s 1"))
 
     voice "ch3.9_k_002"
-    k "My, aren't you sweet. Complimenting a girl's clothes is step one of getting along with girls."
+    k "My, how sweet! The first rule of courting a girl is to compliment her outfit."
 
     # [lay6 +720 (k 5)]
     $ show_sprites(("k 5", "s 1"))
@@ -422,13 +422,13 @@ label date_kirche_ch3_9:
 
     menu:
 
-        "Because you're an exhibitionist?":
+        "Because you like showing a little skin?":
             jump ch3_9_k_1075
 
         "To let off steam?":
             jump ch3_9_k_1076
 
-        "Some wish to become someone else?":
+        "Feel like being someone else for a change?":
             jump ch3_9_k_1077
 
 label ch3_9_k_1075:
@@ -438,11 +438,11 @@ label ch3_9_k_1075:
     $ show_sprites(("k 5", "s 3 sad"))
 
     voice "ch3.9_s_041"
-    s "Because you're an exhibitionist?"
+    s "Because you like showing a little skin?"
 
     # [lay6 +720 — повтор (k 5 уже показан)]
     voice "ch3.9_k_004"
-    k "Exhibitionist — how rude. But, but — if my Darling wants it, I'll bare it all anytime."
+    k "Showing a little skin? How rude! But if that's what you want, Darling, just say the word."
 
     # [好感度] キュルケ -10
     $ update_sympathy(-10, char_key="kirche")
@@ -457,13 +457,13 @@ label ch3_9_k_1075:
     $ show_sprites(("k 5 sad", "s 1 sad"))
 
     voice "ch3.9_k_005"
-    k "Mm-oh, you're no fun~"
+    k "Oh, you're no fun!"
 
     # [lay6 +720 (k 5)]
     $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_k_006"
-    k "The real answer: stress relief. Uniforms are stuffy, aren't they? The stress just piles up, you knoow…"
+    k "I just need to let off steam. Uniforms are so stiff and formal, aren't they? It really gets to me…"
 
     jump ch3_9_k_1078
 
@@ -480,7 +480,7 @@ label ch3_9_k_1076:
     $ show_sprites(("k 5 happy", "s 1 happy"))
 
     voice "ch3.9_k_007"
-    k "That's exactly it, Darling! The academy uniform is so tight — this body of mine just doesn't fit…"
+    k "Exactly, Darling! Our school uniform's so tight I can barely squeeze into it…"
 
     # [好感度] キュルケ 10
     $ update_sympathy(10, char_key="kirche")
@@ -495,7 +495,7 @@ label ch3_9_k_1076:
     $ show_sprites(("k 5", "s 1"))
 
     voice "ch3.9_k_008"
-    k "And I have to wear it all the time — so the stress just builds and builds, you knoow…"
+    k "And I have to wear it all the time. It really gets to me…"
 
     jump ch3_9_k_1078
 
@@ -506,7 +506,7 @@ label ch3_9_k_1077:
     $ show_sprites(("k 5", "s 3"))
 
     voice "ch3.9_s_045"
-    s "Some wish to become someone else?"
+    s "Feel like being someone else for a change?"
 
     # [lay6 +726 (k 5 sad)]
     $ show_sprites(("k 5 sad", "s 3"))
@@ -524,7 +524,7 @@ label ch3_9_k_1077:
     $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_k_010"
-    k "The real answer: stress relief. Uniforms are stuffy, aren't they? The stress just piles up, you knoow…{#ch3.9_k_010}"
+    k "I just need to let off steam. Uniforms are so stiff and formal, aren't they? It really gets to me…{#ch3.9_k_010}"
 
     jump ch3_9_k_1078
 
@@ -548,13 +548,13 @@ label ch3_9_k_1078:
     $ show_sprites(("k 5", "s 1 sad"))
 
     voice "ch3.9_s_048"
-    s "At the academy, though, I mostly only see her in uniform or her nightgown."
+    s "Here at the academy I pretty much only see her in uniform or in her nightgown."
 
     # [lay6 +726 (k 5 sad)]
     $ show_sprites(("k 5 sad", "s 1 sad"))
 
     voice "ch3.9_k_012"
-    k "Sigh… I see. You have it tough too, Saito."
+    k "Oh… I see. You have it rough too, Saito."
 
     # [lay5 +429 (s 3 sad)]
     $ show_sprites(("k 5 sad", "s 3 sad"))
@@ -566,7 +566,7 @@ label ch3_9_k_1078:
     $ show_sprites(("k 5 happy", "s 3 sad"))
 
     voice "ch3.9_k_013"
-    k "When you get tired of Louise, come to me right away — I'm waiting anytime!"
+    k "When you get tired of Louise, come straight to me. I'll be waiting!"
 
     # [lay5 +425 (s 3 happy)]
     $ show_sprites(("k 5 happy", "s 3 happy"))
@@ -617,22 +617,22 @@ label date_haruna_ch3_9:
     s "This is what I wanted to show you, Haruna."
 
     voice "ch3.9_ha_003"
-    ha "Is this… an airplane? It looks like a zero fighter… It's not the real thing, is it?"
+    ha "Is that… a plane? It looks like a Zero fighter… It can't be a real one, can it?"
 
     voice "ch3.9_s_054"
-    s "It's real. This zero fighter came to this world from Japan."
+    s "It's real. This Zero came here from Japan."
 
     voice "ch3.9_ha_004"
     ha "It's real!? From Japan — all the way here?"
 
     voice "ch3.9_s_055"
-    s "Yeah. It belongs to Siesta's great-grandfather — apparently he flew this zero fighter into this world."
+    s "Yeah. It belonged to Siesta's great-grandfather. Apparently, he flew it here from Japan."
 
     voice "ch3.9_ha_005"
     ha "So we're not the only ones who've come to this world…"
 
     voice "ch3.9_ha_006"
-    ha "But I've never heard a story about anyone getting back…?"
+    ha "But you've never heard of anyone making it back, have you…?"
 
     voice "ch3.9_s_056"
     s "That's…"
@@ -642,7 +642,7 @@ label date_haruna_ch3_9:
         "That can't be helped.{#ch3_m1079a}":
             jump ch3_9_ha_1080
 
-        "Maybe we just don't know.{#ch3_m1079b}":
+        "Maybe we just haven't heard about it.{#ch3_m1079b}":
             jump ch3_9_ha_1081
 
         "We'll be the first to return.{#ch3_m1079c}":
@@ -657,7 +657,7 @@ label ch3_9_ha_1080:
     ha "Huh? Why not?"
 
     voice "ch3.9_s_058"
-    s "If you return to your original world, you might lose any way to report success to this one — right? Put that way, it can't be helped."
+    s "Once you're back home, how are you supposed to let anyone here know you made it? Maybe there's just no way to do that."
 
     voice "ch3.9_ha_008"
     ha "Isn't that a bit too optimistic?"
@@ -679,14 +679,14 @@ label ch3_9_ha_1081:
     ha "But we might not be able to get back."
 
     voice "ch3.9_s_061"
-    s "That's why — if the chance comes, I want to see everything I can."
+    s "That's why I want to see as much as I can whenever I get the chance."
 
     jump ch3_9_ha_1083
 
 label ch3_9_ha_1082:
     # ==== SCENE 1082 ==== (RESET: [BGM +17]/[EVENT_CG +270] = текущее состояние)
     voice "ch3.9_s_062"
-    s "We just have to become the first ones to go back."
+    s "Then we'll just have to be the first to make it home."
 
     voice "ch3.9_ha_010"
     ha "Yeah. That would be wonderful if we could… but could we?"

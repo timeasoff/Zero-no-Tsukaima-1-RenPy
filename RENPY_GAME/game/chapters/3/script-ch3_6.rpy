@@ -34,25 +34,25 @@ label ch3_6:
     l "I'm back — is that a problem?"
 
     voice "ch3.6_s_002"
-    s "N-no, that's not what I meant…! Huh? Siesta's here too… What about work?"
+    s "N-no, that's not what I meant… Huh?! Siesta, you're here too? What about work?"
 
     # [lay1 hide][lay2 +489]
     $ show_sprites(("si 1", "s 1"))
 
     voice "ch3.6_si_001"
-    si "I'm on a break from work right now."
+    si "I'm on my break."
 
     # [lay5 +429]
     $ show_sprites(("si 1", "s 3 sad"))
 
     voice "ch3.6_s_003"
-    s "Kirche — and Tabitha, no less?"
+    s "Kirche? And even Tabitha?"
 
     # [lay5 hide][lay2 hide][lay6 +678][lay0 +588] (Табита — LAYER lay0)
     $ show_sprites(("k 1 happy", "t 1"))
 
     voice "ch3.6_k_001"
-    k "My, hello there, Darling. Sorry to impose."
+    k "Oh, hello, Darling. Hope you don't mind us dropping by."
 
     t "…{#ch3.6_t_v01}"
 
@@ -69,7 +69,7 @@ label ch3_6:
     ha "N-no, nothing in particular."
 
     voice "ch3.6_s_005"
-    s "Really? You don't have to worry about anyone else here, okay?"
+    s "You sure? Don't hold back on anyone else's account, okay?"
 
     # [lay7 hide][lay1 +306]
     $ show_sprites(("l 1 angry", "s 1 sad"))
@@ -81,13 +81,13 @@ label ch3_6:
     $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.6_s_006"
-    s "Good, then… By the way — what have you all got planned?"
+    s "Well, as long as you're okay… So, what are you all doing here?"
 
     # [lay1 hide][lay6 +711]
     $ show_sprites(("k 4 happy", "s 3 sad"))
 
     voice "ch3.6_k_002"
-    k "My, Darling — so it's ME you're curious about?"
+    k "Oh, Darling, so it's me you're curious about?"
 
     voice "ch3.6_s_007"
     s "Well, 'curious' isn't quite it…"
@@ -105,7 +105,7 @@ label ch3_6:
             $ show_sprites(("k 1", "s 1"))
 
             voice "ch3.6_k_003"
-            k "Not really. I don't have any business with Louise."
+            k "Oh, please. I'm not here to see Louise."
 
             # [lay5 +396]
             $ show_sprites(("k 1", "s 1 sad"))
@@ -133,7 +133,7 @@ label ch3_6:
             $ show_sprites(("k 1", "s 1"))
 
             voice "ch3.6_k_005"
-            k "Half-right, maybe. But no — my real purpose is…"
+            k "You're half right, I suppose. But that's not it. The real reason I came is…"
 
             jump ch3_6_187
 
@@ -143,7 +143,7 @@ label ch3_6:
             $ show_sprites(("k 4 happy", "s 3"))
 
             voice "ch3.6_s_011"
-            s "You came to see me? Pfft, couldn't be."
+            s "Don't tell me you came to see me? Nah, no way."
 
             # [lay6 +684]
             $ show_sprites(("k 1 shy", "s 3"))
@@ -158,7 +158,7 @@ label ch3_6:
             $ show_sprites(("k 1 shy", "s 3 sad"))
 
             voice "ch3.6_s_012"
-            s "Wh-what would I do, even…"
+            s "Uh, well… What would I do…?"
 
             # [lay6 hide][lay1 +308]
             $ show_sprites(("l 1 sad", "s 3 sad"))
@@ -170,7 +170,7 @@ label ch3_6:
             $ show_sprites(("k 4", "s 3 sad"))
 
             voice "ch3.6_k_007"
-            k "I see. My real purpose is…"
+            k "All right, I'll tell you. I came here because…"
 
             jump ch3_6_187
 
@@ -183,28 +183,28 @@ label ch3_6_187:
     $ shake_fx(duration=1.0)
 
     voice "ch3.6_k_008"
-    k "I came 'cause I wanted to see you, Darling!!"
+    k "I just had to see you, Darling!"
 
     voice "ch3.6_ha_002"
     ha "Eh!?{#ch3.6_ha_002}"
 
     voice "ch3.6_s_013"
-    s "W-wah!? Don't just tackle me out of nowhere!"
+    s "Whoa! Don't just throw your arms around me like that!"
 
     # [EVENT_CG +117] imageType=1 — кроссфейд CG
     $ dissolve_fx("k_hug_2", type="cg")
 
     voice "ch3.6_l_004"
-    l "H-hey! Let go — Saito—!!"
+    l "H-hey! Get away from her, Saito!"
 
     voice "ch3.6_s_014"
-    s "M-me!? You saw it happen right in front of you!!"
+    s "W-wait, this is my fault?! You saw what happened!"
 
     voice "ch3.6_l_005"
     l "…R-right. Kirche! Just what do you think you're doing!?"
 
     voice "ch3.6_k_009"
-    k "No 'what do I think' about it — I planned to do this from the very start."
+    k "What do you mean? This is what I had in mind all along."
 
     voice "ch3.6_l_006"
     l "…Wha—!?"
@@ -216,19 +216,19 @@ label ch3_6_187:
     ha "M-me?"
 
     voice "ch3.6_k_011"
-    k "Don't you want to try doing something like this to Darling?"
+    k "Wouldn't you like to give Darling a hug like this, too?"
 
     voice "ch3.6_ha_004"
-    ha "I-I don't particularly…"
+    ha "I-I don't really…"
 
     voice "ch3.6_k_012"
-    k "Of course not. You couldn't — you might pass your illness on."
+    k "Of course you can't. You might get him sick, after all."
 
     voice "ch3.6_ha_005"
     ha "…{#ch3.6_ha_v01}"
 
     voice "ch3.6_k_013"
-    k "Feeling the one you love skin to skin — it's wonderful… So, Saito — how about you?"
+    k "It's wonderful to feel the one you love so close against you… Tell me, Saito… How does it feel to you?"
 
     # [VIBRATE vibrate(1)] → shake_fx
     $ shake_fx(duration=1.0)
@@ -246,40 +246,40 @@ label ch3_6_187:
     ha "…{#ch3.6_ha_v02}"
 
     voice "ch3.6_k_015"
-    k "It's bad for Haruna. With this many people around, a curable illness stops getting better."
+    k "It's not good for Haruna. How's she supposed to get better with so many people around?"
 
     voice "ch3.6_k_016"
-    k "So while Haruna's sick, the least you could do is spend time with me in my room…"
+    k "So while Haruna's sick, at least you could come and keep me company in my room, Darling…"
 
     voice "ch3.6_s_017"
     s "But I'm still Louise's familiar, y'know…"
 
     voice "ch3.6_k_017"
-    k "Serve Louise properly during the day — that's all she needs, isn't it?"
+    k "You can serve Louise during the day. Surely that's enough?"
 
     voice "ch3.6_l_007"
     l "…{#ch3.6_l_v02}"
 
     voice "ch3.6_s_018"
-    s "She's not answering, so…"
+    s "She won't even answer me…"
 
     voice "ch3.6_k_018"
-    k "Louise saying nothing means she's fine with it — I'm sure of it."
+    k "I'm sure Louise's silence means she doesn't mind."
 
     voice "ch3.6_s_019"
     s "Ha, ahaha… What am I supposed to do…?"
 
     voice "ch3.6_k_019"
-    k "Darling — could it be you're the type who hates being treated like this? Answer me clearly. Here. Now."
+    k "Darling, don't tell me you dislike this sort of thing? Give me a straight answer, right here and now."
 
     voice "ch3.6_s_020"
     s "Umm…"
 
     menu:
-        "I'd never think that!{#ch3_m187a}":
+        "Nothing of the sort!{#ch3_m187a}":
             # ==== SCENE 188 ==== (RESET: [BGM +30]/[EVENT_CG +117] = текущее состояние)
             voice "ch3.6_s_021"
-            s "Hate it… I'd never think that!"
+            s "Dislike it? N-nothing of the sort!"
 
             voice "ch3.6_l_008"
             l "Saaaaito…"
@@ -291,20 +291,20 @@ label ch3_6_187:
             s "N-no, Louise — I answered objectively on behalf of men everywhere. It's not my personal opinion."
 
             voice "ch3.6_l_009"
-            l "I see. So Saito can stop being a boy, then. Got it."
+            l "Hmm. So you wouldn't mind not being a man anymore, Saito. Got it."
 
             voice "ch3.6_s_023"
-            s "N-no, wait. Hol' on."
+            s "N-no, wait! Time out!"
 
             jump ch3_6_191
 
-        "It's not about breasts or not…{#ch3_m187b}":
+        "It's not about breasts…{#ch3_m187b}":
             # ==== SCENE 189 ==== (RESET: текущее состояние сохранено)
             voice "ch3.6_s_024"
-            s "It's not about breasts — rather, it's other things, y'know, umm, that is…"
+            s "It's not about breasts… It's more about… other things, you know, like… um…"
 
             voice "ch3.6_k_020"
-            k "Honestly, Darling. You can be more honest — I'd teach you plenty."
+            k "Oh, Darling, you can be honest with me. There's so much I could teach you…"
 
             # [好感度] キュルケ +10
             $ update_sympathy(10, char_key="kirche")
@@ -331,20 +331,20 @@ label ch3_6_187:
             $ update_sympathy(-10, char_key="haruna")
 
             voice "ch3.6_s_026"
-            s "…Hah!? Everyone's glaring at me…"
+            s "…Whoa! Everyone's glaring at me…"
 
             voice "ch3.6_t_001"
-            t "…Unclean."
+            t "…You pervert."
 
             jump ch3_6_191
 
         "I don't judge people by their breasts.{#ch3_m187c}":
             # ==== SCENE 190 ==== (RESET: текущее состояние сохранено)
             voice "ch3.6_s_027"
-            s "I don't judge people by their breasts, y'know."
+            s "It's not like I judge people by the size of their breasts."
 
             voice "ch3.6_l_011"
-            l "Saito…"
+            l "Saito…{#dupmerge_0010}"
 
             voice "ch3.6_ha_008"
             ha "Hiraga-kun…"
@@ -352,13 +352,13 @@ label ch3_6_187:
             th "W-what's with those pitying looks…{#ch3.6_th_190a}"
 
             voice "ch3.6_k_021"
-            k "…I'm happy. You're the first to ever say that to me, Darling."
+            k "…That makes me happy. No one's ever said that to me before, Darling…"
 
             # [好感度] キュルケ +10
             $ update_sympathy(10, char_key="kirche")
 
             voice "ch3.6_k_022"
-            k "Every guy who hits on me goes for the breasts first, anyway."
+            k "Every guy who's ever made a pass at me seemed interested in my breasts first and foremost."
 
             voice "ch3.6_s_028"
             s "Well, about that…"
@@ -376,19 +376,19 @@ label ch3_6_191:
     $ shake_fx(duration=1.0)
 
     voice "ch3.6_s_029"
-    s "Fghh, fghh… I-it… hurts… can't breathe…"
+    s "Mmph, mmph… Y-you're smothering me… I can't breathe…"
 
     voice "ch3.6_ha_009"
     ha "U-um…{#ch3.6_ha_009}"
 
     voice "ch3.6_l_012"
-    l "Kirche, that's enough! I keep quiet and you two just flirt away!"
+    l "Kirche, that's enough! Just because I haven't said anything doesn't mean you can keep flirting with him forever!"
 
     voice "ch3.6_k_024"
     k "My~? Could someone be jealous?"
 
     voice "ch3.6_l_013"
-    l "Wh-who's jealous of WHAT…!"
+    l "Wh-who's jealous of what, exactly…?!"
 
     voice "ch3.6_k_025"
     k "Darling likes big breasts. Yours obviously don't qualify. That's what you're jealous about, isn't it?"
@@ -406,16 +406,16 @@ label ch3_6_192:
     # [BG image=+10] louise_room, [BGM play=+27] → t26
     $ fade_fx("louise_room", new_music="t26")
 
-    th "Somehow, before I knew it, this got way out of hand…{#ch3.6_th_192}"
+    th "How'd things get so out of hand so fast…?{#ch3.6_th_192}"
 
     # [lay1 +307 lv=1] (close-up lv=1 — уровень не копируется)
     $ show_sprites("l 1 angry")
 
     voice "ch3.6_l_015"
-    l "Saaaito… Just how long do you plan to keep this up~?"
+    l "Saaaito… How long are you planning to stay like that?"
 
     voice "ch3.6_s_030"
-    s "Eeek!? Her anger's pointed at MEE!!"
+    s "Eek! Now she's mad at me!"
 
     voice "ch3.6_s_031"
     s "S-sorry, Kirche. Let go already!"
@@ -424,7 +424,7 @@ label ch3_6_192:
     $ show_sprites("k 4 shy")
 
     voice "ch3.6_k_026"
-    k "Mms… I wanted to feel Darling a little longer…"
+    k "Aww… I wanted to hold you close a little longer, Darling…"
 
     # [lay6 x=224 — сдвиг не копируется][lay1 +306]
     $ show_sprites(("l 1 angry", "k 4 shy"))
@@ -436,13 +436,13 @@ label ch3_6_192:
     $ show_sprites(("l 3 angry", "k 4 shy"))
 
     voice "ch3.6_l_017"
-    l "That duel from before — we let it slide, but looks like it's time to settle it!"
+    l "We never did finish that duel. Looks like it's time to settle things once and for all!"
 
     # [lay6 +676]
     $ show_sprites(("l 3 angry", "k 1"))
 
     voice "ch3.6_k_027"
-    k "My? A duel — anytime you like. Shall we settle it right now?"
+    k "Oh? I'm always up for a duel. Shall we have it right now?"
 
     # [lay1 +306]
     $ show_sprites(("l 1 angry", "k 1"))
@@ -460,16 +460,16 @@ label ch3_6_192:
     $ show_sprites(("l 1 angry", "si 1 angry"))
 
     voice "ch3.6_l_019"
-    l "This isn't a fight as nobles — it's a fight as girls, for our pride!"
+    l "That doesn't count! We're fighting as girls defending our pride, not as nobles!"
 
     voice "ch3.6_si_004"
-    si "That's absurd! Miss Vallière!!"
+    si "That's absurd, Miss Vallière!"
 
     # [lay2 +495]
     $ show_sprites(("l 1 angry", "si 1 sad"))
 
     voice "ch3.6_si_005"
-    si "Saito-san — you too, please tell them both to call off the duel."
+    si "Saito-san, please help me talk them out of this duel."
 
     # [lay1 hide][lay2 hide][lay5 +429]
     $ show_sprites("s 3 sad")
@@ -484,5 +484,5 @@ label ch3_6_192:
         "Girls shouldn't be dueling.{#ch3_m192b}":
             jump ch3_7_194
 
-        "Why not let them go until both are satisfied?{#ch3_m192c}":
+        "Why not let them fight until they've both had enough?{#ch3_m192c}":
             jump ch3_7_195

@@ -16,7 +16,7 @@ label hallway_ch3_3:
     $ show_sprites("s 1")
 
     voice "ch3.3_s_001"
-    s "Even so, that Louise— she could've at least said something before leaving… Hm?"
+    s "Louise could've at least said something before she left… Hm?"
 
     # [lay5 hide][lay1 +302] → l 1
     $ show_sprites("l 1")
@@ -47,13 +47,13 @@ label hallway_ch3_3:
     $ show_sprites("l 1 angry")
 
     voice "ch3.3_l_002"
-    l "Aaugh, honestly! Don't follow me on purpose!"
+    l "Oh, for crying out loud! Why'd you have to chase after me?!"
 
     # [lay1 x=-96][lay5 +394]
     $ show_sprites(("l 1 angry", "s 1 angry"))
 
     voice "ch3.3_s_005"
-    s "If you run off the second you see me, naturally I'm going to get curious and chase you!"
+    s "You took one look at me and ran! Of course I'd follow you to find out why!"
 
     voice "ch3.3_l_003"
     l "I ran because I didn't want you to follow! You're my familiar, Saito — take a hint!!"
@@ -62,7 +62,7 @@ label hallway_ch3_3:
     $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.3_s_006"
-    s "So that's why I— …Oh. Could it be…"
+    s "But why…? Oh, wait, did I…?"
 
     # ==== CHOICE (scene 1297) ====
     # select: 1298 / 1299 / 1300 → все ветки сходятся в ch3_1301
@@ -71,7 +71,7 @@ label hallway_ch3_3:
             # ==== SCENE 1298 ====
             # RESET: фон/музыка/спрайты не меняются
             voice "ch3.3_s_007"
-            s "Did I do something? I don't think I've done anything to make Louise mad…"
+            s "Did I do something wrong? I don't remember doing anything to upset you… I don't think."
 
             voice "ch3.3_l_004"
             l "I don't care about that — I'm telling you not to follow me right now! Got it?"
@@ -89,7 +89,7 @@ label hallway_ch3_3:
             $ show_sprites(("l 3 angry", "s 1 sad"))
 
             voice "ch3.3_l_005"
-            l "If you follow me… I'll really get mad at you, okay!!"
+            l "If you follow me… I'll be really mad at you, Saito!"
 
             jump ch3_1301
 
@@ -144,7 +144,7 @@ label hallway_ch3_3:
             $ show_sprites(("l 3 angry", "s 1 sad"))
 
             voice "ch3.3_l_009"
-            l "That doesn't matter! Just don't follow me for now! See you!"
+            l "What does it matter?! Just don't follow me right now! Bye!"
 
             jump ch3_1301
 
@@ -155,7 +155,7 @@ label ch3_1301:
     $ show_sprites("s 1 sad")
 
     voice "ch3.3_s_013"
-    s "Well, shoot… Did I do something to Louise…"
+    s "Man… Did I do something to upset Louise…?"
 
     # [BGM stop=1000], спрайты/фон скрываются → карта
     stop music fadeout 1.0
@@ -191,7 +191,7 @@ label siesta_hallway_ch3_3:
     $ update_sympathy(20, char_key="siesta")
 
     voice "ch3.3_s_017"
-    s "That load looks brutal to carry. Want a hand?"
+    s "That looks heavy. Want a hand?"
 
     # [EVENT_CG +218]
     $ dissolve_fx("si_bag_2", type="cg")
@@ -200,7 +200,7 @@ label siesta_hallway_ch3_3:
     si "Um, well, you see…"
 
     voice "ch3.3_s_018"
-    s "What's wrong? You don't have to hold back."
+    s "What's wrong? Don't be shy about asking for help."
 
     # [EVENT_CG +217]
     $ dissolve_fx("si_bag", type="cg")
@@ -214,11 +214,11 @@ label siesta_hallway_ch3_3:
     # ==== CHOICE (scene 1302) ====
     # select: 1303 / 1304 / 1305 → все ветки сходятся в ch3_1306
     menu:
-        "Luggage I'm not allowed to touch?{#ch3_m1302a}":
+        "Is there something in there I'm not supposed to touch?{#ch3_m1302a}":
             # ==== SCENE 1303 ====
             # RESET: музыка/CG не меняются
             voice "ch3.3_s_020"
-            s "Luggage I'm not allowed to touch?"
+            s "Is there something in there I'm not supposed to touch?"
 
             voice "ch3.3_si_004"
             si "N-no, that's not it at all~"
@@ -241,7 +241,7 @@ label siesta_hallway_ch3_3:
             s "W-wait, Siesta… W-what's wrong?"
 
             voice "ch3.3_si_006"
-            si "Please be quiet and trust me for now — I'd never do anything to hurt you, Saito-san."
+            si "Please, just trust me for now and don't ask questions. I promise you won't regret it, Saito-san."
 
             jump ch3_1306
 
@@ -255,22 +255,22 @@ label siesta_hallway_ch3_3:
             $ dissolve_fx("si_bag_2", type="cg")
 
             voice "ch3.3_si_007"
-            si "N-no, I haven't! Not at all!"
+            si "N-no, you didn't! Not at all!"
 
             # [好感度] シエスタ +10
             $ update_sympathy(10, char_key="siesta")
 
             voice "ch3.3_s_024"
-            s "Then I'll carry the luggage…"
+            s "Then let me carry that for you…"
 
             voice "ch3.3_si_008"
-            si "T-that's exactly why you can't! It's work I was asked to do…"
+            si "I-I told you, you can't! I was asked to do this myself…"
 
             voice "ch3.3_si_009"
-            si "If they found out I let Saito-san help, I'd get scolded."
+            si "If they find out I let you help me, Saito-san, I'll get in trouble."
 
             voice "ch3.3_s_025"
-            s "I-see…"
+            s "O-oh, so that's why…"
 
             jump ch3_1306
 
@@ -307,10 +307,10 @@ label ch3_1306:
     $ play_bgm("t29", fadein=1.0)
 
     voice "ch3.3_si_013"
-    si "A-anyway! A load this size is nothing for me alone!"
+    si "A-anyway, I can manage this much on my own!"
 
     voice "ch3.3_s_029"
-    s "If Siesta insists that much, I won't do anything…"
+    s "Well, if you insist, Siesta, I'll stay out of it…"
 
     voice "ch3.3_si_014"
     si "Well then, I'll be going, Saito-san."
@@ -323,7 +323,7 @@ label ch3_1306:
     $ show_sprites("s 1 sad")
 
     voice "ch3.3_s_031"
-    s "Whatever she says, she's still wobbling… I hope she's really okay…"
+    s "She says that, but she's unsteady on her feet… Is she really going to be okay?"
 
     # [BGM stop=1000], спрайты/фон скрываются → карта
     stop music fadeout 1.0
@@ -337,7 +337,7 @@ label classroom_ch3_3:
     $ show_sprites("s 1")
 
     voice "ch3.3_s_032"
-    s "Now then, what should I do…{#ch3.3_s_032}"
+    s "Now what should I do…?{#ch3.3_s_032}"
 
     # [lay5 x=224][lay6 +676] → k 1
     $ show_sprites(("k 1", "s 1"))

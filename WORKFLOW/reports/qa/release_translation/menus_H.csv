@@ -1,0 +1,49 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,96,04,1693,184,ルイズに何か用があるとか？,Do you need Louise for something?{#ch3_m183a},Тебе что-то нужно от Луизы?,ルイズに何か用があるとか？,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,124,04,1694,185,春奈を見に来たとか？,Or did you come to see Haruna?{#ch3_m183b},Или ты пришла навестить Харуну?,春奈を見に来たとか？,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,140,04,1695,186,まさか、俺に会いに来たとか？,Don't tell me you came to see me?{#ch3_m183c},Неужели ты ко мне пришла?,まさか、俺に会いに来たとか？,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,279,04,1842,188,そんなことありません！,Nothing of the sort!{#ch3_m187a},Ничего подобного!,そんなことありません！,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,301,04,1843,189,胸でどうこうじゃなくて……,It's not about breasts…{#ch3_m187b},Дело не в груди…,胸でどうこうじゃなくて……,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,341,04,1844,190,胸で人を見てるわけじゃないし,I don't judge people by their breasts.{#ch3_m187c},Я же не сужу о людях по размеру груди.,胸で人を見てるわけじゃないし,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,481,04,1977,193,俺の言うことなんて聞かないよ,They won't listen to me anyway.{#ch3_m192a},Они всё равно меня не послушают.,俺の言うことなんて聞かないよ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,484,04,1978,194,女の子が決闘しちゃまずいもんな,Girls shouldn't be dueling.{#ch3_m192b},Девушкам не стоит драться на дуэли.,女の子が決闘しちゃまずいもんな,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_6.rpy,487,04,1979,195,お互いが納得ゆくまでやらせれば？,Why not let them fight until they've both had enough?{#ch3_m192c},"Может, пусть дерутся, пока обеим не надоест?",お互いが納得ゆくまでやらせれば？,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,376,04,2166,198,ごめん、ちょっとショック……,"Sorry, I'm a little stunned…{#ch3_m197a}","Прости, я немного в шоке…",ごめん、ちょっとショック……,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,402,04,2167,199,本当に病気じゃなくて良かった,I'm just glad you weren't really sick{#ch3_m197b},"Хорошо, что ты не больна",本当に病気じゃなくて良かった,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,432,04,2168,200,俺のことなら、気にしなくていいよ,You don't have to worry about me{#ch3_m197c},Не переживай из-за меня,俺のことなら、気にしなくていいよ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,565,04,2285,203,素直に謝ってみたら？,Why not just say you're sorry?{#ch3_m202a},"Может, просто попросишь прощения?",素直に謝ってみたら？,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,584,04,2286,204,謝らなくてもいいよ,You don't have to apologize{#ch3_m202b},Не нужно извиняться,謝らなくてもいいよ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_7.rpy,615,04,2287,205,今度お菓子でもおごってみたら？,How about treating them to sweets sometime?{#ch3_m202c},"Может, угостить их чем-нибудь сладким?",今度お菓子でもおごってみたら？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,109,04,2482,208,かばいたくなるんだよね,…I just want to protect her.{#ch3_m207a},…мне сразу хочется её защитить.,かばいたくなるんだよね,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,112,04,2483,209,無条件に信じてあげたくなっちゃう,"…I want to believe her, no questions asked.{#ch3_m207b}",…мне хочется верить ей без оговорок.,無条件に信じてあげたくなっちゃう,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,115,04,2484,210,なんかこう、ゾクゾクくるんだよね,…it gives me a little thrill.{#ch3_m207c},…меня аж дрожь пробирает.,なんかこう、ゾクゾクくるんだよね,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,595,04,2861,1060,リンゴをむいてあげる,Peel an apple for her.{#ch3_m1059a},Почистить ей яблоко.,リンゴをむいてあげる,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,598,04,2862,1061,体を拭いてあげる,Wipe her down.{#ch3_m1059b},Обтереть её.,体を拭いてあげる,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,601,04,2863,1062,お話を聞かせてあげる,Tell her a story.{#ch3_m1059c},Рассказать ей историю.,お話を聞かせてあげる,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,89,04,3012,1065,それってペアルック？,Are we going for the couples look?,"У нас что, будут парные шарфы?",それってペアルック？,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,92,04,3013,1066,すごい技術だね,That's impressive!{#ch3_m1064b},Вот это мастерство.,すごい技術だね,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,95,04,3014,1067,別の柄にした方がよくない？,Wouldn't a different pattern be better?{#ch3_m1064c},Не лучше ли другой узор?,別の柄にした方がよくない？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,260,04,3126,1070,同じ使い魔なんだぜ！,"I'm a familiar too, y'know!{#ch3_m1069a}",Я ведь тоже фамильяр!,同じ使い魔なんだぜ！,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,263,04,3127,1071,なんとなくだけど、分かるぜ,I can't explain it — I just know.{#ch3_m1069b},Просто чувствую.,なんとなくだけど、分かるぜ,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,266,04,3128,1072,タバサの顔を見れば分かるよ,I could tell by the look on your face.{#ch3_m1069c},У тебя же на лице всё написано.,タバサの顔を見れば分かるよ,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,425,04,3244,1075,露出好きだから？,Because you like showing a little skin?,Любишь наряды пооткровеннее?,露出好きだから？,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,428,04,3245,1076,ストレス発散のため？,To let off steam?,Чтобы снять стресс?,ストレス発散のため？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,431,04,3246,1077,変身願望ってやつ？,Feel like being someone else for a change?,Хочется побыть кем-то другим?,変身願望ってやつ？,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,642,04,3372,1080,仕方のないことだよ,That can't be helped.{#ch3_m1079a},Тут ничего не сделаешь.,仕方のないことだよ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,645,04,3373,1081,俺達が知らないだけかも,Maybe we just haven't heard about it.{#ch3_m1079b},"Может, мы просто об этом не слышали.",俺達が知らないだけかも,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_9.rpy,648,04,3374,1082,俺達が最初の帰還者になる,We'll be the first to return.{#ch3_m1079c},Мы вернёмся первыми.,俺達が最初の帰還者になる,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,70,04,3463,1298,俺、なんかやらかした？,Did I do something?{#ch3_m1297a},Я что-то натворил?,俺、なんかやらかした？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,96,04,3464,1299,俺がいると邪魔？,Am I in the way?{#ch3_m1297b},Я мешаюсь?,俺がいると邪魔？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,122,04,3465,1300,風呂に行くつもりとか？,Are you going to take a bath?{#ch3_m1297c},Ты собралась в ванну?,風呂に行くつもりとか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,217,04,3573,1303,俺が触ったら困る荷物だとか？,Is there something in there I'm not supposed to touch?{#ch3_m1302a},"Там что-то такое, что мне трогать нельзя?",俺が触ったら困る荷物だとか？,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,248,04,3574,1304,何か嫌われるようなことした？,Did I do something to offend you?{#ch3_m1302b},Я тебя чем-то обидел?,何か嫌われるようなことした？,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,277,04,3575,1305,体を鍛えてるとか？,Are you working out or something?{#ch3_m1302c},"Ты что, тренируешься?",体を鍛えてるとか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,517,04,1567,1322,ルイズの部屋,Louise's room,Комната Луизы,ルイズの部屋,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,518,04,1568,1327,キュルケの部屋,Kirche's room{#ch3_m178b},Комната Кирхе,キュルケの部屋,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,519,04,1569,1332,タバサの部屋,Tabitha's room{#ch3_m178c},Комната Табиты,タバサの部屋,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,520,04,1570,1337,厨房,The kitchen{#ch3_m178d},Кухня,厨房,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,438,04,2673,1059,ルイズ,Go on a date with Louise,Пойти на свидание с Луизой,ルイズとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,439,04,2674,1064,シエスタ,Go on a date with Siesta,Пойти на свидание с Сиестой,シエスタとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,440,04,2675,1069,タバサ,Go on a date with Tabitha,Пойти на свидание с Табитой,タバサとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,441,04,2676,1074,キュルケ,Go on a date with Kirche,Пойти на свидание с Кирхе,キュルケとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_8.rpy,442,04,2677,1079,ハルナ,Go on a date with Haruna,Пойти на свидание с Харуной,ハルナとデートをします,PASS,PASS

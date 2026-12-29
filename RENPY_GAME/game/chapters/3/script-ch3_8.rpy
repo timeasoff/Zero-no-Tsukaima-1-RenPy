@@ -28,7 +28,7 @@ label ch3_8:
     k "Hah, hah, hah… My, my — you've gotten pretty good, haven't you?"
 
     voice "ch3.8_l_001"
-    l "Hah, hah, hah… You too, Kirche…"
+    l "You too, Kirche… Hah, hah, hah…"
 
     # [lay1 hide][lay6 hide][lay5 +390]
     $ show_sprites(("s 1",))
@@ -40,7 +40,7 @@ label ch3_8:
     $ show_sprites(("ha 1 angry",))
 
     voice "ch3.8_ha_001"
-    ha "Louise!"
+    ha "Louise-san!"
 
     # [lay7 x=224 — сдвиг не копируется][lay1 +306]
     $ show_sprites(("l 1 angry", "ha 1 angry"))
@@ -52,7 +52,7 @@ label ch3_8:
     $ show_sprites(("l 1 angry", "s 3 sad"))
 
     voice "ch3.8_s_002"
-    s "She's been here the whole time, apparently."
+    s "She's been here for a while now."
 
     # [BGM stop=1000][lay1 hide][lay5 hide][BG hide][EVENT_CG +272][TRANS]
     # [BGM play=+17] → t16 (fade покрывает удаление спрайтов и фона; во время
@@ -62,7 +62,7 @@ label ch3_8:
     $ fade_fx("ha_crying", type="cg", new_music="t16")
 
     voice "ch3.8_ha_002"
-    ha "Because I played sick, it all blew up into this huge mess! I'm so sorry, everyone!"
+    ha "I pretended to be sick and caused all this trouble! I'm so sorry, everyone!"
 
     voice "ch3.8_ha_003"
     ha "I faked being sick… just because I wanted Hiraga-kun's attention…"
@@ -71,29 +71,29 @@ label ch3_8:
     ha "I really am… I really am the worst — I just keep doing awful, selfish things…"
 
     voice "ch3.8_ha_005"
-    ha "Guh… sniff… guh…"
+    ha "Sniff… Sniff, sniff…"
 
     voice "ch3.8_l_003"
-    l "W-well! Even if you fake-cry, I'm not falling for it!"
+    l "W-what?! You can't fool me with those crocodile tears!"
 
     voice "ch3.8_s_003"
-    s "Hey now, 'fake crying' is a bit much… That's going too far, Louise."
+    s "Come on, Louise… You can't just say she's faking it."
 
     voice "ch3.8_l_004"
     l "Besides, Saito — you fall for anything way too easily!"
 
     voice "ch3.8_k_002"
-    k "Maybe so. Looks like you were the only one, Darling, who didn't notice she was faking."
+    k "Maybe so. Looks like you were the only one who didn't realize she was faking it, darling."
 
     # [lay6 hide] — не показан (защитный сброс PS2)
     voice "ch3.8_k_003"
-    k "I adore that about you, Darling… but being too sweet to girls is, in its own way, a crime, you know?"
+    k "That's what I love about you, darling… But being too nice to girls is a crime in its own way, you know?"
 
     voice "ch3.8_si_001"
     si "That's true. Saito-san is too kind…"
 
     voice "ch3.8_ha_006"
-    ha "Guh, sniff… guh…"
+    ha "Sniff, sniff… Sniff…"
 
     # [lay1/lay7/lay2/lay5/lay6 hide][BG hide][EVENT_CG hide][BG +26 (yard)][TRANS]
     $ fade_fx("yard")
@@ -102,17 +102,17 @@ label ch3_8:
     $ show_sprites(("ha 4 sad", "s 1 sad"))
 
     voice "ch3.8_s_004"
-    s "Y'know, that's me all right. When I see a girl crying…"
+    s "I guess I just can't help it. When I see a girl crying…"
 
     menu:
 
         "…I just want to protect her.{#ch3_m207a}":
             jump ch3_8_208
 
-        "…I want to believe her unconditionally.{#ch3_m207b}":
+        "…I want to believe her, no questions asked.{#ch3_m207b}":
             jump ch3_8_209
 
-        "…it kind of sends a chill down my spine.{#ch3_m207c}":
+        "…it gives me a little thrill.{#ch3_m207c}":
             jump ch3_8_210
 
 label ch3_8_208:
@@ -128,13 +128,13 @@ label ch3_8_208:
     $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_l_005"
-    l "That's exactly what being fooled looks like! If you rush to defend every girl's tears, you'll wear yourself out!"
+    l "That's exactly how you get fooled! If you rush to defend every girl who cries, you'll wear yourself out!"
 
     # [lay5 +429]
     $ show_sprites(("l 1 sad", "s 3 sad"))
 
     voice "ch3.8_s_006"
-    s "Well, yeah, I guess. …Just instinct, y'know."
+    s "Well, yeah… I just can't help it."
 
     jump ch3_8_211
 
@@ -145,13 +145,13 @@ label ch3_8_209:
     $ show_sprites(("ha 4 sad", "s 1"))
 
     voice "ch3.8_s_007"
-    s "…I want to believe her unconditionally."
+    s "…I want to believe her, no questions asked."
 
     # [lay7 hide][lay1 +308]
     $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_l_006"
-    l "With that, you'll just get fooled again. Absolutely."
+    l "Then you'll fall for it again. No doubt about it."
 
     $ update_sympathy(-10, char_key="louise")
     $ tndl(-30)
@@ -160,7 +160,7 @@ label ch3_8_209:
     $ show_sprites(("l 1 sad", "s 3 sad"))
 
     voice "ch3.8_s_008"
-    s "Nah, I think I can at least tell the obvious fake tears."
+    s "Come on, I think I'd notice if she was obviously faking it."
 
     voice "ch3.8_l_007"
     l "In your dreams."
@@ -174,7 +174,7 @@ label ch3_8_210:
     $ show_sprites(("ha 4 sad", "s 3"))
 
     voice "ch3.8_s_009"
-    s "…It kind of sends a chill down my spine."
+    s "…it gives me a little thrill."
 
     # [lay7 hide][lay1 +308]
     $ show_sprites(("l 1 sad", "s 3"))
@@ -189,7 +189,7 @@ label ch3_8_210:
     $ show_sprites(("l 1 sad", "s 3 angry"))
 
     voice "ch3.8_s_010"
-    s "Kidding! A total joke!! Don't go taking it seriously!"
+    s "Kidding! I'm kidding! Don't take it seriously!"
 
     # [lay1 hide][lay0 +627]
     $ show_sprites(("t 4 sad", "s 3 angry"))
@@ -210,7 +210,7 @@ label ch3_8_211:
     $ show_sprites(("l 1", "s 3 sad"))
 
     voice "ch3.8_l_009"
-    l "It's because you're like that, Saito — I didn't catch on that Haruna was faking the whole time!"
+    l "That's exactly why it took you so long to realize Haruna was faking it, Saito!"
 
     # [lay1 +306]
     $ show_sprites(("l 1 angry", "s 3 sad"))
@@ -231,16 +231,16 @@ label ch3_8_211:
     $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_l_012"
-    l "W-what… Making that serious face all of a sudden!"
+    l "W-what is it…? Why so serious all of a sudden?!"
 
     voice "ch3.8_s_012"
-    s "I came to this strange world from my own, too — so I know exactly how Haruna feels."
+    s "I know just how Haruna feels. I ended up in a strange world far from home too."
 
     voice "ch3.8_s_013"
     s "When I was summoned to this world, I was plenty scared myself."
 
     voice "ch3.8_s_014"
-    s "Surrounded by scenery I'd never seen, with nobody anywhere who knew me."
+    s "Everything around me was unfamiliar. Not a soul knew me."
 
     # [lay5 +429]
     $ show_sprites(("l 1 sad", "s 3 sad"))
@@ -249,19 +249,19 @@ label ch3_8_211:
     s "You can all imagine just how scary that is, right?"
 
     voice "ch3.8_s_016"
-    s "In that situation, if there's someone you know — it's only natural you'd want to lean on them, don't you think?"
+    s "And if you saw a familiar face, wouldn't it be natural to want to lean on them?"
 
     # [lay5 +396]
     $ show_sprites(("l 1 sad", "s 1 sad"))
 
     voice "ch3.8_s_017"
-    s "Sure, I know what Haruna did wasn't something to praise."
+    s "Look, I know what Haruna did was wrong."
 
     # [lay5 +390]
     $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_s_018"
-    s "That's why she's apologizing. She's asking if you can find it in you to forgive her."
+    s "That's why she's apologizing. And I'm asking you to forgive her."
 
     voice "ch3.8_s_019"
     s "But I'm really grateful to you, Louise."
@@ -276,13 +276,13 @@ label ch3_8_211:
     $ show_sprites(("l 1 shy", "s 1 sad"))
 
     voice "ch3.8_s_020"
-    s "I mean, at first you maybe didn't treat me like a human… but still…"
+    s "Sure, maybe you didn't treat me like a human being at first…"
 
     # [lay5 +390]
     $ show_sprites(("l 1 shy", "s 1"))
 
     voice "ch3.8_s_021"
-    s "Because you acknowledged that I'm allowed to be here — that's why I have this life now. So… that's why…"
+    s "But you let me know I belonged here, Louise. I wouldn't be where I am today without you. So…"
 
     # [lay1 +343]
     $ show_sprites(("l 3 shy", "s 1"))
@@ -300,13 +300,13 @@ label ch3_8_211:
     $ show_sprites(("si 1 happy", "s 1"))
 
     voice "ch3.8_si_002"
-    si "I forgive Haruna-san too, you know."
+    si "I forgive Haruna-san too."
 
     # [lay2 hide][lay6 +676]
     $ show_sprites(("k 1", "s 1"))
 
     voice "ch3.8_k_004"
-    k "If Darling puts it that way, I've got no reason to be upset."
+    k "Well, if you put it that way, darling, I have no reason to be upset."
 
     # [lay6 hide][lay0 +588]
     $ show_sprites(("t 1", "s 1"))
@@ -345,7 +345,7 @@ label ch3_8_212:
     $ show_sprites(("ha 1", "s 1"))
 
     voice "ch3.8_ha_009"
-    ha "Louise asked me to organize this shelf, but I'm stumped — I can't figure it out."
+    ha "Louise-san asked me to tidy up this shelf, but I can't figure out what goes where."
 
     # [lay5 +392]
     $ show_sprites(("ha 1", "s 1 happy"))
@@ -363,10 +363,10 @@ label ch3_8_212:
     $ show_sprites(("l 1 angry",))
 
     voice "ch3.8_l_016"
-    l "Honestly, that Saito! In the end it's all about Haruna! If he wanted to know how the shelf works, he could've asked me!"
+    l "That Saito! All he ever does is fuss over Haruna! If she didn't know how to use the shelf, she could've asked me!"
 
     voice "ch3.8_l_017"
-    l "A dog! He's a dog! Wags his tail at anyone and everyone — he's definitely a dog!"
+    l "He's a dog, that's what he is! Wagging his tail at anyone who comes along!"
 
     # [lay1 x=-96 — сдвиг не копируется][lay2 +530]
     $ show_sprites(("l 1 angry", "si 4 shy"))
@@ -403,7 +403,7 @@ label ch3_8_213:
     # [lay5 hide — не показан][BG +14 (hallway)][TRANS][lay5 +390]
     $ fade_fx("hallway", sprites=("s 1",))
 
-    th "…Looks like everyone's already finished their morning routine and gone off somewhere.{#ch3.8_th02}"
+    th "…Looks like everyone's already gotten ready and gone out.{#ch3.8_th02}"
 
     th "Well then… what should I do now?{#ch3.8_th03}"
 
@@ -462,7 +462,7 @@ label ch3_8_215:
     # ==== SCENE 215 ==== (переход к дате Сиесты → scene 1064)
     $ fade_fx("hallway", new_music="t18", sprites=("s 1",))
 
-    th "Right, maybe I'll go see Siesta's face.{#ch3.8_th215}"
+    th "Maybe I'll go see Siesta.{#ch3.8_th215}"
 
     stop music fadeout 1.0
     call date_siesta_ch3_9
@@ -482,7 +482,7 @@ label ch3_8_217:
     # ==== SCENE 217 ==== (переход к дате Кирхе → scene 1074)
     $ fade_fx("hallway", new_music="t18", sprites=("s 1",))
 
-    th "Right, maybe I'll go see Kirche's face.{#ch3.8_th217}"
+    th "Maybe I'll go see Kirche.{#ch3.8_th217}"
 
     stop music fadeout 1.0
     call date_kirche_ch3_9
@@ -504,7 +504,7 @@ label date_louise_ch3_8:
     $ fade_fx("louise_room", new_music="t5", sprites=("l 1", "s 1"))
 
     voice "ch3.8_s_024"
-    s "Oh, Louise — you're here. …Weren't you going out somewhere?"
+    s "Oh, there you are, Louise… Aren't you going out today?"
 
     # [lay1 +308]
     $ show_sprites(("l 1 sad", "s 1"))
@@ -543,13 +543,13 @@ label date_louise_ch3_8:
     $ show_sprites(("l 1 sad", "s 1 angry"))
 
     voice "ch3.8_l_022"
-    l "You're such an idiot, Saito… You can't go ordering your master around…"
+    l "Don't you go ordering your master around, you idiot…"
 
     # [lay5 +390]
     $ show_sprites(("l 1 sad", "s 1"))
 
     voice "ch3.8_s_028"
-    s "This isn't an order — it's a favor. Get into bed, already!"
+    s "I'm not ordering you. I'm asking you. Now get into bed!"
 
     voice "ch3.8_l_023"
     l "…Okay."
@@ -570,7 +570,7 @@ label date_louise_ch3_8:
     l "Mm. The towel's nice and cold — feels good."
 
     voice "ch3.8_s_030"
-    s "Is that so? …Good."
+    s "Yeah? I'm glad."
 
     voice "ch3.8_s_031"
     s "Anything else you need?"
@@ -604,7 +604,7 @@ label date_louise_ch3_8:
 label ch3_8_l_1060:
     # ==== SCENE 1060 ==== (RESET: [BGM +12]/[EVENT_CG +198] = текущее состояние)
     voice "ch3.8_s_034"
-    s "I'll peel the apple for you."
+    s "I'll peel an apple for you."
 
     voice "ch3.8_l_027"
     l "An apple?"
@@ -625,7 +625,7 @@ label ch3_8_l_1060:
     l "How clumsy."
 
     voice "ch3.8_s_037"
-    s "Don't say that. That kitchen knife was huge, okay?"
+    s "Hey, give me a break. That kitchen knife was huge!"
 
     # [EVENT_CG +199 (l_sick_3)] imageType=1 — кроссфейд CG
     $ dissolve_fx("l_sick_3", type="cg")
@@ -649,7 +649,7 @@ label ch3_8_l_1060:
 label ch3_8_l_1061:
     # ==== SCENE 1061 ==== (RESET: [BGM +12]/[EVENT_CG +198] = текущее состояние)
     voice "ch3.8_s_039"
-    s "Want me to wipe you down? You're all sweaty."
+    s "Want me to sponge you down? You've been sweating, right?"
 
     # [EVENT_CG +200 (l_sick_4)] — кроссфейд CG
     $ dissolve_fx("l_sick_4", type="cg")
@@ -667,19 +667,19 @@ label ch3_8_l_1061:
     $ dissolve_fx("l_sick_2", type="cg")
 
     voice "ch3.8_l_032"
-    l "But… if I'm still asleep tomorrow, I could let you wipe me down."
+    l "But… if I'm still in bed tomorrow, I might let you."
 
     voice "ch3.8_s_041"
-    s "R-really? You mean it?"
+    s "W-well, um… Really?"
 
     # [EVENT_CG +200 (l_sick_4)] — кроссфейд CG
     $ dissolve_fx("l_sick_4", type="cg")
 
     voice "ch3.8_l_033"
-    l "Idiot! Don't get the wrong idea! It's just my face — you're only wiping my face!"
+    l "Idiot! Don't get the wrong idea! I only meant my face!"
 
     voice "ch3.8_s_042"
-    s "I-see…{#ch3.8_s_042}"
+    s "Oh, I see…{#ch3.8_s_042}"
 
     stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay1/lay5 hide — не показаны]
@@ -691,7 +691,7 @@ label ch3_8_l_1061:
 label ch3_8_l_1062:
     # ==== SCENE 1062 ==== (RESET: [BGM +12]/[EVENT_CG +198] = текущее состояние)
     voice "ch3.8_s_043"
-    s "Now then — how about I tell you a story? …Except I can't read a single one of these…"
+    s "How about I read you a story? Oh, right… I can't read any of these books…"
 
     voice "ch3.8_l_034"
     l "Then tell me one you know, Saito."
@@ -712,10 +712,10 @@ label ch3_8_l_1062:
     l "Zzz… zzz…"
 
     voice "ch3.8_s_046"
-    s "Looks like she finally fell asleep. I just hope she gets better by tomorrow…"
+    s "Looks like she's finally asleep. I hope the rest does her some good…"
 
     voice "ch3.8_s_047"
-    s "Well then — today, I'll just have to keep watch over my princess."
+    s "Well, I guess I'll stay here and watch over my princess for a while."
 
     stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay1/lay5 hide — не показаны]

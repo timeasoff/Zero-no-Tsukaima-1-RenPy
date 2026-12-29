@@ -1965,7 +1965,7 @@ translate japanese strings:
     old "Are you going to take a bath?{#ch3_m1297c}"
     new "風呂に行くつもりとか？"
 
-    old "Luggage I'm not allowed to touch?{#ch3_m1302a}"
+    old "Is there something in there I'm not supposed to touch?{#ch3_m1302a}"
     new "俺が触ったら困る荷物だとか？"
 
     old "Did I do something to offend you?{#ch3_m1302b}"
@@ -2010,10 +2010,10 @@ translate japanese strings:
     old "Don't tell me you came to see me?{#ch3_m183c}"
     new "まさか、俺に会いに来たとか？"
 
-    old "I'd never think that!{#ch3_m187a}"
+    old "Nothing of the sort!{#ch3_m187a}"
     new "そんなことありません！"
 
-    old "It's not about breasts or not…{#ch3_m187b}"
+    old "It's not about breasts…{#ch3_m187b}"
     new "胸でどうこうじゃなくて……"
 
     old "I don't judge people by their breasts.{#ch3_m187c}"
@@ -2025,10 +2025,10 @@ translate japanese strings:
     old "Girls shouldn't be dueling.{#ch3_m192b}"
     new "女の子が決闘しちゃまずいもんな"
 
-    old "Why not let them go until both are satisfied?{#ch3_m192c}"
+    old "Why not let them fight until they've both had enough?{#ch3_m192c}"
     new "お互いが納得ゆくまでやらせれば？"
 
-    old "Sorry — that's a bit of a shock…{#ch3_m197a}"
+    old "Sorry, I'm a little stunned…{#ch3_m197a}"
     new "ごめん、ちょっとショック……"
 
     old "I'm just glad you weren't really sick{#ch3_m197b}"
@@ -2037,7 +2037,7 @@ translate japanese strings:
     old "You don't have to worry about me{#ch3_m197c}"
     new "俺のことなら、気にしなくていいよ"
 
-    old "Why not just apologize honestly?{#ch3_m202a}"
+    old "Why not just say you're sorry?{#ch3_m202a}"
     new "素直に謝ってみたら？"
 
     old "You don't have to apologize{#ch3_m202b}"
@@ -2049,10 +2049,10 @@ translate japanese strings:
     old "…I just want to protect her.{#ch3_m207a}"
     new "かばいたくなるんだよね"
 
-    old "…I want to believe her unconditionally.{#ch3_m207b}"
+    old "…I want to believe her, no questions asked.{#ch3_m207b}"
     new "無条件に信じてあげたくなっちゃう"
 
-    old "…it kind of sends a chill down my spine.{#ch3_m207c}"
+    old "…it gives me a little thrill.{#ch3_m207c}"
     new "なんかこう、ゾクゾクくるんだよね"
 
     old "Peel an apple for her.{#ch3_m1059a}"
@@ -2064,10 +2064,10 @@ translate japanese strings:
     old "Tell her a story.{#ch3_m1059c}"
     new "お話を聞かせてあげる"
 
-    old "Is that a pair look?"
+    old "Are we going for the couples look?"
     new "それってペアルック？"
 
-    old "Some skill, huh.{#ch3_m1064b}"
+    old "That's impressive!{#ch3_m1064b}"
     new "すごい技術だね"
 
     old "Wouldn't a different pattern be better?{#ch3_m1064c}"
@@ -2079,22 +2079,22 @@ translate japanese strings:
     old "I can't explain it — I just know.{#ch3_m1069b}"
     new "なんとなくだけど、分かるぜ"
 
-    old "It's written on Tabitha's face.{#ch3_m1069c}"
+    old "I could tell by the look on your face.{#ch3_m1069c}"
     new "タバサの顔を見れば分かるよ"
 
-    old "Because you're an exhibitionist?"
+    old "Because you like showing a little skin?"
     new "露出好きだから？"
 
     old "To let off steam?"
     new "ストレス発散のため？"
 
-    old "Some wish to become someone else?"
+    old "Feel like being someone else for a change?"
     new "変身願望ってやつ？"
 
     old "That can't be helped.{#ch3_m1079a}"
     new "仕方のないことだよ"
 
-    old "Maybe we just don't know.{#ch3_m1079b}"
+    old "Maybe we just haven't heard about it.{#ch3_m1079b}"
     new "俺達が知らないだけかも"
 
     old "We'll be the first to return.{#ch3_m1079c}"

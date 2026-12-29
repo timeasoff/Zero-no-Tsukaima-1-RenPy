@@ -851,16 +851,16 @@ translate japanese strings:
     old "It's not like I'm hitting on her…{#ch3.6_th_190b}"
     new "（別に俺は言い寄ってるわけじゃないんだけどなぁ……）"
 
-    old "Somehow, before I knew it, this got way out of hand…{#ch3.6_th_192}"
+    old "How'd things get so out of hand so fast…?{#ch3.6_th_192}"
     new "（なんだか知らないうちに、　えらいことになっちゃったぞ……）"
 
-    old "Siesta too…{#ch3.7_th_196}"
+    old "Even Siesta?!{#ch3.7_th_196}"
     new "（シエスタまで！）"
 
     old "Ahhh… Mm, what a nice morning.{#ch3.8_th01}"
     new "（ふわああ……。　んー、いい朝だなあ）"
 
-    old "…Looks like everyone's already finished their morning routine and gone off somewhere.{#ch3.8_th02}"
+    old "…Looks like everyone's already gotten ready and gone out.{#ch3.8_th02}"
     new "（……みんなもう、　朝の支度を終えてどっかへ出て行ってる　みたいだな）"
 
     old "Well then… what should I do now?{#ch3.8_th03}"
@@ -872,13 +872,13 @@ translate japanese strings:
     old "Right, today I'll keep my master company for a change!{#ch3.8_th214}"
     new "（そうだな、今日はご主人様に　付き合ってみるとしますか！）"
 
-    old "Right, maybe I'll go see Siesta's face.{#ch3.8_th215}"
+    old "Maybe I'll go see Siesta.{#ch3.8_th215}"
     new "（そうだな、シエスタの顔でも　見に行ってみるか）"
 
     old "Right, maybe I'll drop by Tabitha's place.{#ch3.8_th216}"
     new "（そうだな、タバサのところにでも　行ってみよう）"
 
-    old "Right, maybe I'll go see Kirche's face.{#ch3.8_th217}"
+    old "Maybe I'll go see Kirche.{#ch3.8_th217}"
     new "（そうだな、キュルケの顔を　見に行ってみるか）"
 
     old "Right, maybe I'll ask Haruna out.{#ch3.8_th218}"

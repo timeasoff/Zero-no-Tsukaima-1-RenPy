@@ -1965,11 +1965,11 @@ translate russian strings:
     old "Are you going to take a bath?{#ch3_m1297c}"
     new "Ты собралась в ванну?"
 
-    old "Luggage I'm not allowed to touch?{#ch3_m1302a}"
-    new "Багаж, которого мне трогать нельзя?"
+    old "Is there something in there I'm not supposed to touch?{#ch3_m1302a}"
+    new "Там что-то такое, что мне трогать нельзя?"
 
     old "Did I do something to offend you?{#ch3_m1302b}"
-    new "Я что-то сделал, чем тебя обидел?"
+    new "Я тебя чем-то обидел?"
 
     old "Are you working out or something?{#ch3_m1302c}"
     new "Ты что, тренируешься?"
@@ -2002,43 +2002,43 @@ translate russian strings:
     new "Если есть что сказать — говори."
 
     old "Do you need Louise for something?{#ch3_m183a}"
-    new "Вам нужно что-то от Луизы?"
+    new "Тебе что-то нужно от Луизы?"
 
     old "Or did you come to see Haruna?{#ch3_m183b}"
-    new "Или вы пришли навестить Харуну?"
+    new "Или ты пришла навестить Харуну?"
 
     old "Don't tell me you came to see me?{#ch3_m183c}"
-    new "Скажите, вы не за мной пришли?"
+    new "Неужели ты ко мне пришла?"
 
-    old "I'd never think that!{#ch3_m187a}"
+    old "Nothing of the sort!{#ch3_m187a}"
     new "Ничего подобного!"
 
-    old "It's not about breasts or not…{#ch3_m187b}"
+    old "It's not about breasts…{#ch3_m187b}"
     new "Дело не в груди…"
 
     old "I don't judge people by their breasts.{#ch3_m187c}"
-    new "Я же не смотрю на людей по груди."
+    new "Я же не сужу о людях по размеру груди."
 
     old "They won't listen to me anyway.{#ch3_m192a}"
     new "Они всё равно меня не послушают."
 
     old "Girls shouldn't be dueling.{#ch3_m192b}"
-    new "Девушкам не стоило бы драться."
+    new "Девушкам не стоит драться на дуэли."
 
-    old "Why not let them go until both are satisfied?{#ch3_m192c}"
-    new "Может, дать им сразиться, пока обе не будут довольны?"
+    old "Why not let them fight until they've both had enough?{#ch3_m192c}"
+    new "Может, пусть дерутся, пока обеим не надоест?"
 
-    old "Sorry — that's a bit of a shock…{#ch3_m197a}"
-    new "Прости, это немного шокирует…"
+    old "Sorry, I'm a little stunned…{#ch3_m197a}"
+    new "Прости, я немного в шоке…"
 
     old "I'm just glad you weren't really sick{#ch3_m197b}"
-    new "Главное — ты была здорова"
+    new "Хорошо, что ты не больна"
 
     old "You don't have to worry about me{#ch3_m197c}"
     new "Не переживай из-за меня"
 
-    old "Why not just apologize honestly?{#ch3_m202a}"
-    new "Может, просто честно извиниться?"
+    old "Why not just say you're sorry?{#ch3_m202a}"
+    new "Может, просто попросишь прощения?"
 
     old "You don't have to apologize{#ch3_m202b}"
     new "Не нужно извиняться"
@@ -2047,27 +2047,27 @@ translate russian strings:
     new "Может, угостить их чем-нибудь сладким?"
 
     old "…I just want to protect her.{#ch3_m207a}"
-    new "…Хочется её защитить."
+    new "…мне сразу хочется её защитить."
 
-    old "…I want to believe her unconditionally.{#ch3_m207b}"
-    new "…Хочется верить ей безусловно."
+    old "…I want to believe her, no questions asked.{#ch3_m207b}"
+    new "…мне хочется верить ей без оговорок."
 
-    old "…it kind of sends a chill down my spine.{#ch3_m207c}"
-    new "…Что-то такое… пробирает мурашками."
+    old "…it gives me a little thrill.{#ch3_m207c}"
+    new "…меня аж дрожь пробирает."
 
     old "Peel an apple for her.{#ch3_m1059a}"
-    new "Облупить для неё яблоко."
+    new "Почистить ей яблоко."
 
     old "Wipe her down.{#ch3_m1059b}"
-    new "Обтереть её тело."
+    new "Обтереть её."
 
     old "Tell her a story.{#ch3_m1059c}"
     new "Рассказать ей историю."
 
-    old "Is that a pair look?"
-    new "Это парный наряд, да?"
+    old "Are we going for the couples look?"
+    new "У нас что, будут парные шарфы?"
 
-    old "Some skill, huh.{#ch3_m1064b}"
+    old "That's impressive!{#ch3_m1064b}"
     new "Вот это мастерство."
 
     old "Wouldn't a different pattern be better?{#ch3_m1064c}"
@@ -2077,28 +2077,28 @@ translate russian strings:
     new "Я ведь тоже фамильяр!"
 
     old "I can't explain it — I just know.{#ch3_m1069b}"
-    new "Не смогу объяснить — просто понимаю."
+    new "Просто чувствую."
 
-    old "It's written on Tabitha's face.{#ch3_m1069c}"
-    new "Это видно по лицу Табиты."
+    old "I could tell by the look on your face.{#ch3_m1069c}"
+    new "У тебя же на лице всё написано."
 
-    old "Because you're an exhibitionist?"
-    new "Эксгибиционистка, что ли?"
+    old "Because you like showing a little skin?"
+    new "Любишь наряды пооткровеннее?"
 
     old "To let off steam?"
     new "Чтобы снять стресс?"
 
-    old "Some wish to become someone else?"
-    new "Желание быть кем-то другим?"
+    old "Feel like being someone else for a change?"
+    new "Хочется побыть кем-то другим?"
 
     old "That can't be helped.{#ch3_m1079a}"
     new "Тут ничего не сделаешь."
 
-    old "Maybe we just don't know.{#ch3_m1079b}"
-    new "Может, мы просто не знаем."
+    old "Maybe we just haven't heard about it.{#ch3_m1079b}"
+    new "Может, мы просто об этом не слышали."
 
     old "We'll be the first to return.{#ch3_m1079c}"
-    new "Мы будем первыми, кто вернётся."
+    new "Мы вернёмся первыми."
 
     old "It was an accident.{#ch4_m219a}"
     new "Это был несчастный случай."
