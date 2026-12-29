@@ -385,7 +385,7 @@ label classroom_ch3_3:
     $ show_sprites(("k 1", "s 3 sad"))
 
     voice "ch3.3_s_036"
-    s "Ah, sure… I don't mind…"
+    s "Y-yeah… I don't mind…"
 
     k "…{#ch3.3_k_v01}"
 
@@ -393,7 +393,7 @@ label classroom_ch3_3:
     $ show_sprites(("k 1 sad", "s 3 sad"))
 
     voice "ch3.3_k_005"
-    k "…I see it. …Saito, I can see trouble with women written all over your face."
+    k "…I see it now. Saito, trouble with women is written all over your face."
 
     # [lay5 +396]
     $ show_sprites(("k 1 sad", "s 1 sad"))
@@ -405,7 +405,7 @@ label classroom_ch3_3:
     $ show_sprites(("k 4 sad", "s 1 sad"))
 
     voice "ch3.3_k_006"
-    k "Hmm… Maybe your case is even worse than usual?"
+    k "Hmm… Could it be even worse than usual?"
 
     # [lay5 +394]
     $ show_sprites(("k 4 sad", "s 1 angry"))
@@ -529,7 +529,7 @@ label classroom_ch3_3:
             $ show_sprites(("k 1 angry", "s 1"))
 
             voice "ch3.3_k_013"
-            k "How is this my fault? Even you can make me angry, Darling!"
+            k "How could it be my fault? I might just lose my temper, Darling, even with you!"
 
             $ update_sympathy(-10, char_key="kirche")
             $ tndl(30)
@@ -563,7 +563,7 @@ label ch3_1311:
     $ show_sprites(("k 4", "s 1 sad"))
 
     voice "ch3.3_k_015"
-    k "A-ny-way! Whoever's behind it, you'd better watch out for trouble with women, okay?"
+    k "An-y-way! Whoever it is, you'd better be careful around women, okay?"
 
     voice "ch3.3_s_051"
     s "You really think I should?"
@@ -668,7 +668,7 @@ label courtyard_ch3_3:
             $ show_sprites(("t 1 angry", "s 1 sad"))
 
             voice "ch3.3_t_001"
-            t "…Nope."
+            t "…I haven't."
 
             $ update_sympathy(-15, char_key="tabitha")
             $ tndl(30)
@@ -777,7 +777,7 @@ label l_room_ch3_3:
     $ show_sprites(("ha 3 sad", "s 1"))
 
     voice "ch3.3_s_068"
-    s "In this world, you can't just go to the hospital, take some medicine, and call it done."
+    s "Here, you can't just go to the hospital, take some medicine and be done with it."
 
     voice "ch3.3_ha_004"
     ha "R-right…{#ch3.3_ha_004}"
@@ -829,7 +829,7 @@ label l_room_ch3_3:
     voice "ch3.3_ha_007"
     ha "…No.{#ch3.3_ha_007}"
 
-    th "She looks like she wants to say something — what should I do…"
+    th "She looks like she wants to say something… What should I do?"
 
     # [lay5 +396]
     $ show_sprites(("ha 3 sad", "s 1 sad"))
@@ -840,13 +840,13 @@ label l_room_ch3_3:
     # ==== CHOICE (scene 1317) ====
     # select: 1318 / 1319 / 1320 → все ветки сходятся в ch3_1321
     menu:
-        "Don't hold back with me.{#ch3_m1317a}":
+        "You don't have to be shy around me.{#ch3_m1317a}":
             # ==== SCENE 1318 ====
             # RESET: фон/музыка/спрайты не меняются; [lay5 +390]
             $ show_sprites(("ha 3 sad", "s 1"))
 
             voice "ch3.3_s_076"
-            s "Don't hold back with me."
+            s "You don't have to be shy around me."
 
             # [lay7 +981] → ha 3 shy
             $ show_sprites(("ha 3 shy", "s 1"))

@@ -571,7 +571,7 @@ label ch3_5_1322:
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_ha_006"
-    ha "Why Louise and the others teamed up to do that…"
+    ha "Why Louise-san and the others ganged up on me…"
 
     voice "ch3.5_s_032"
     s "The reason…?"
@@ -597,7 +597,7 @@ label ch3_5_1323:
     $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.5_s_034"
-    s "But if that's the case, I don't get why Siesta would tag along."
+    s "But then why would Siesta get involved too?"
 
     voice "ch3.5_s_035"
     s "If anything, Louise would want to kick Siesta out along with you."
@@ -626,7 +626,7 @@ label ch3_5_1324:
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_s_038"
-    s "Maybe there's a treatment like that, fighting a fever with heat?"
+    s "Maybe that's how they fight a fever here… with more heat?"
 
     $ show_sprites(("ha 3", "s 1 sad"))
 
@@ -751,7 +751,7 @@ label ch3_5_1327:
         "Yes, I'd love to.{#ch3_m1327a}":
             jump ch3_5_1328
 
-        "Once things calm down, sure.{#ch3_m1327b}":
+        "As soon as things settle down, I'd love to.{#ch3_m1327b}":
             jump ch3_5_1329
 
         "I'll make time to visit.{#ch3_m1327c}":
@@ -776,7 +776,7 @@ label ch3_5_1329:
     $ show_sprites(("c 1 happy", "s 1"))
 
     voice "ch3.5_s_050"
-    s "Once things calm down, sure."
+    s "As soon as things settle down, I'd love to."
 
     $ show_sprites(("c 1", "s 1"))
 
@@ -870,19 +870,19 @@ label ch3_5_1332:
     $ show_sprites(("m 4", "s 1"))
 
     voice "ch3.5_m_003"
-    m "By the way, you… What do you want with Louise?"
+    m "By the way… What do you need Louise for?"
 
     $ show_sprites(("m 4", "s 3 sad"))
 
     voice "ch3.5_s_058"
-    s "What do I want…"
+    s "What do I need her for…?"
 
     # ==== CHOICE (scene 1332) → сцены 1333/1334/1335 ====
     menu:
         "It's not like I need her for anything.{#ch3_m1332a}":
             jump ch3_5_1333
 
-        "I wanted to ask her about Haruna.{#ch3_m1332b}":
+        "I wanted to ask her advice about Haruna.{#ch3_m1332b}":
             jump ch3_5_1334
 
         "Sorry. I can't tell you, Monmon.{#ch3_m1332c}":
@@ -916,7 +916,7 @@ label ch3_5_1334:
     $ show_sprites(("m 1", "s 1"))
 
     voice "ch3.5_m_005"
-    m "Oh, is that so. Not to pry, but…"
+    m "Oh, I see. I probably shouldn't say this, but…"
 
     $ show_sprites(("m 1 sad", "s 1"))
 
@@ -965,7 +965,7 @@ label ch3_5_1335:
     m "I told you not to call me Monmon! If everyone at the academy starts calling me that, how are you going to make it up to me?"
 
     voice "ch3.5_s_066"
-    s "Responsibility… Ah, never mind."
+    s "Make it up to you…? Oh, never mind."
 
     $ show_sprites(("m 4 angry", "s 1"))
 
@@ -1039,7 +1039,7 @@ label ch3_5_1337:
 
     # ==== CHOICE (scene 1337) → сцены 1338/1339/1340 ====
     menu:
-        "I wanted to consult you about Haruna.{#ch3_m1337a}":
+        "I wanted some advice about Haruna.{#ch3_m1337a}":
             jump ch3_5_1338
 
         "No, never mind.{#ch3_m1337b}":
@@ -1054,7 +1054,7 @@ label ch3_5_1338:
     $ show_sprites(("g 1", "s 1"))
 
     voice "ch3.5_s_072"
-    s "It's about Haruna—I wanted some advice…"
+    s "I wanted some advice about Haruna…"
     $ tndl(-30)
 
     $ show_sprites(("g 1 sad", "s 1"))
@@ -1128,7 +1128,7 @@ label ch3_5_1340:
 
     $ show_sprites(("g 1", "s 1 sad"))
 
-    th "It'd be a hassle, so I won't bother explaining the situation to Guiche."
+    th "Explaining it all to Guiche sounds like more trouble than it's worth. I'll keep it to myself."
 
     jump ch3_5_1341
 
@@ -1144,7 +1144,7 @@ label ch3_5_1341:
     $ show_sprites(("g 2", "s 1"))
 
     voice "ch3.5_g_010"
-    g "Me? I was studying society by visiting a place I rarely get to see, the kitchen."
+    g "Me? I was broadening my understanding of society by paying a visit to a place I seldom frequent — the kitchen."
 
     voice "ch3.5_s_079"
     s "I… see. Oh, you've got sauce around your mouth."
@@ -1157,7 +1157,7 @@ label ch3_5_1341:
     $ show_sprites(("g 1 angry", "s 3 happy"))
 
     voice "ch3.5_s_080"
-    s "Just kidding! Nothing wrong with a field trip to the kitchen, but go easy on the sneaky snacks."
+    s "Kidding, just kidding! A field trip to the kitchen is all well and good, but go easy on the taste tests, okay?"
 
     voice "ch3.5_g_012"
     g "What are you talking about?! I-I didn't sneak a single bite!"

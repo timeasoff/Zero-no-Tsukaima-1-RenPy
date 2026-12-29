@@ -50,13 +50,13 @@ label ch4_4:
     $ fade_fx("l_seat_4", type="cg", new_music="t18", sprites=("si 1 happy",))
 
     voice "ch4.4_si_001"
-    si "M-Miss Haruna! Look… look outside!"
+    si "H-Haruna-san! Look… look outside!"
 
     # [lay2 x=-96][lay7 +962 (ha 2) 1B]
     $ show_sprites(("si 1 happy", "ha 2"))
 
     voice "ch4.4_ha_001"
-    ha "What is it, Miss Siesta?"
+    ha "What is it, Siesta-san?"
 
     # [lay7 +964 (ha 2 happy) 1B]
     $ show_sprites(("si 1 happy", "ha 2 happy"))
@@ -73,7 +73,7 @@ label ch4_4:
     voice "ch4.4_l_002"
     l "…We're almost at the palace now."
 
-    th "We had made it to Tristania, safe and sound."
+    th "We'd made it to Tristania safe and sound."
 
     stop se1
     # [SE se1 stop=1 ×2 — SE не портируются][BGM stop=1000]
@@ -104,7 +104,7 @@ label ch4_4_247:
     $ show_sprites(("si 1 happy", "ha 2 happy"))
 
     voice "ch4.4_ha_003"
-    ha "It's like we've stepped into a movie. I can't believe a place straight out of a fairy tale really exists… I must be dreaming."
+    ha "It's like stepping into a movie. To think streets this magical really exist… It's like a dream."
 
     # [lay7 hide][lay5 +403 (s 2 happy) 1B]
     $ show_sprites(("si 1 happy", "s 2 happy"))
@@ -125,13 +125,13 @@ label ch4_4_247:
     s "Hmm. Like… a park that recreates the look of another world, I guess."
 
     voice "ch4.4_si_004"
-    si "Ohh. Your world sounds like a rather strange place."
+    si "Oh… What a strange world you come from, Saito-san."
 
     # [lay5 hide][lay2 hide][lay7 +962 (ha 2) 1B]
     $ show_sprites(("ha 2",))
 
     voice "ch4.4_ha_004"
-    ha "…But."
+    ha "…But…"
 
     # [lay7 x=224][lay1 +302 (l 1) 1A]
     $ show_sprites(("l 1", "ha 2"))
@@ -176,7 +176,7 @@ label ch4_4_248:
     $ show_sprites(("si 1 happy", "ha 2 sad"))
 
     voice "ch4.4_si_005"
-    si "Cheer up, Miss Haruna!"
+    si "Cheer up, Haruna-san!"
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("si 1 happy", "ha 2"))
@@ -196,7 +196,7 @@ label ch4_4_249:
     $ show_sprites(("s 2", "ha 2 sad",))
 
     voice "ch4.4_s_004"
-    s "Don't worry. Louise will find us a way back to our world."
+    s "Don't worry. Louise will look for a way to get us back to our world."
 
     # [lay5 hide][lay1 +302 (l 1) 1A]
     $ show_sprites(("l 1", "ha 2 sad"))
@@ -208,7 +208,7 @@ label ch4_4_249:
     $ show_sprites(("l 1", "ha 2 sad"))
 
     voice "ch4.4_ha_007"
-    ha "You won't look for it?"
+    ha "Won't you help us look for a way home?"
 
     # [lay1 +308 (l 1 sad) 1A]
     $ show_sprites(("l 1 sad", "ha 2 sad"))
@@ -220,7 +220,7 @@ label ch4_4_249:
     $ show_sprites(("l 3 angry", "ha 2 sad"))
 
     voice "ch4.4_l_007"
-    l "I-I'll look for a way! With the resources of House Vallière at my disposal, I'm sure I'll find one."
+    l "I-I'll look for one, of course! With the resources of House Vallière, I'm sure I can find a way."
 
     # [lay1 hide][lay5 +403 (s 2 happy) 1B]
     $ show_sprites(("s 2 happy", "ha 2 sad"))
@@ -263,7 +263,7 @@ label ch4_4_250:
     $ show_sprites(("s 2 happy", "ha 2 sad"))
 
     voice "ch4.4_s_007"
-    s "It will work out. You were lucky enough to meet me, right? You're bound to find a way home too."
+    s "It will. You were lucky enough to meet me, right? I'm sure we'll find a way home too."
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("s 2 happy", "ha 2"))
@@ -285,7 +285,7 @@ label ch4_4_251:
     $ show_sprites(("s 2", "ha 2"))
 
     voice "ch4.4_s_008"
-    s "Well, either way. Until we can get back to our own world, we'll have to live in this one."
+    s "Anyway, until we can get back to our own world, we'll have to live in this one."
 
     voice "ch4.4_s_009"
     s "Try not to get too discouraged. I think you should focus on getting used to life here first."
@@ -304,7 +304,7 @@ label ch4_4_251:
     $ show_sprites(("si 1 happy", "ha 2 sad"))
 
     voice "ch4.4_si_006"
-    si "We won't leave you all alone, Miss Haruna. You can count on us!"
+    si "We won't leave you all alone, Haruna-san. You can count on us!"
 
     # [lay2 hide][lay1 +335 (l 3) 2A]
     $ show_sprites(("l 3", "ha 2 sad"))
@@ -329,7 +329,7 @@ label ch4_4_251:
     # [lay5 +401 (s 2) 1B]
     $ show_sprites(("s 2",))
 
-    th "Now then—what should I do?"
+    th "Now, what should I do first?"
 
     stop se1
     # [SE se1 stop; BGM stop=1000][lay5 hide][BG hide]

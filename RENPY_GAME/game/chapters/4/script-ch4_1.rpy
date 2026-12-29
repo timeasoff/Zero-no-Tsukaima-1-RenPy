@@ -23,9 +23,9 @@ label ch4:
     # [BGM play=+5] → t4; [BG +88 (sky)]
     $ fade_fx("sky", new_music="t4", type="cg")
 
-    th "…After all the fuss Louise and Kirche kicked up, the academy found out about Haruna…{#ch4_th_219a}"
-    th "…And now we have to explain the situation to the Headmaster…{#ch4_th_219b}"
-    th "…All I can do is pray they don't throw Haruna out of the academy.{#ch4_th_219c}"
+    th "After all the trouble Louise and Kirche stirred up, the academy found out about Haruna…{#ch4_th_219a}"
+    th "Now we have to explain ourselves to the Headmaster.{#ch4_th_219b}"
+    th "All I can do is hope they at least let Haruna stay.{#ch4_th_219c}"
 
     # [BGM stop=1000][lay5 hide][BG hide][BG +29 (osman_cabinet)][BGM play=+32] → t31
     stop music fadeout 1.0
@@ -56,10 +56,10 @@ label ch4:
     $ show_sprites(("ha 1 sad", "s 1 sad"))
 
     voice "ch4_s_001"
-    s "Louise…"
+    s "Louise…{#dupmerge_0006}"
 
     voice "ch4_ha_001"
-    ha "Louise…{#ch4_ha_001}"
+    ha "Louise-san…{#ch4_ha_001}"
 
     # [lay5 hide][lay7 hide][lay9 +929 (c 1)]
     $ show_sprites(("c 1",))
@@ -137,7 +137,7 @@ label ch4:
     o "A classmate, you say?"
 
     voice "ch4_s_003"
-    s "Yes. So I knew her, or rather, we were acquaintances…"
+    s "Yes. That's how I knew her… Well, we knew each other, I mean."
 
     voice "ch4_s_004"
     s "So I asked Louise to let Haruna stay here, and she agreed."
@@ -185,7 +185,7 @@ label ch4:
     $ show_sprites(("o 1", "ha 1"))
 
     voice "ch4_ha_006"
-    ha "No — I was walking home from school when everything went bright, and then I was here. So I don't know the details."
+    ha "I'm not sure… I was on my way home from school when a bright light blinded me. The next thing I knew, I was here. That's all I remember."
 
     # [lay7 +957 (ha 1 sad)]
     $ show_sprites(("o 1", "ha 1 sad"))
@@ -197,7 +197,7 @@ label ch4:
     $ show_sprites(("o 1", "ha 1"))
 
     voice "ch4_ha_008"
-    ha "Just when I had no idea what would happen, Hiraga-kun, Louise, and Siesta saved me."
+    ha "Just when I thought I was out of options, Hiraga-kun, Louise-san and Siesta-san came to my rescue."
 
     voice "ch4_o_011"
     o "My… How very mysterious. Just what could have guided you both to this world?"
@@ -206,7 +206,7 @@ label ch4:
     $ show_sprites(("o 1", "c 1"))
 
     voice "ch4_c_011"
-    c "What about the crest? How should we check for a Contract Servant, Old Osmond?"
+    c "And the crest… How should we check whether the Contract Servant ritual has been performed, Old Osmond?"
 
     # [lay10 hide][lay9 hide][lay7 +957 (ha 1 sad)]
     $ show_sprites(("ha 1 sad",))
@@ -224,7 +224,7 @@ label ch4:
     $ show_sprites(("ha 1 sad", "t 1"))
 
     voice "ch4_t_001"
-    t "Contract means covenant. Servant means familiar."
+    t "'Contract' means a pact. 'Servant' means a familiar."
 
     # [lay0 hide][lay9 +929 (c 1)]
     $ show_sprites(("ha 1 sad", "c 1"))
@@ -242,7 +242,7 @@ label ch4:
     $ show_sprites(("ha 1 sad", "c 1"))
 
     voice "ch4_c_014"
-    c "But if Haruna has formed a contract, a crest should have appeared somewhere on her."
+    c "But if a mage has made a pact with Haruna, there should be a crest somewhere on her body."
 
     voice "ch4_c_015"
     c "I would like to verify that. Will you cooperate?"
@@ -310,7 +310,7 @@ label ch4:
     $ show_sprites(("ha 1 angry", "s 1 angry"))
 
     voice "ch4_ha_013"
-    ha "I-I didn't kiss anyone!! And… does that mean you and Hiraga-kun… Wh-what!?"
+    ha "I-I haven't kissed anyone! And… wait, does that mean you and Hiraga-kun… Wh-what?!"
 
     # [lay5 +429 (s 3 sad)]
     $ show_sprites(("ha 1 angry", "s 3 sad"))
@@ -326,7 +326,7 @@ label ch4:
         "Louise made the first move…{#ch4_m219b}":
             jump ch4_1_221
 
-        "Actually, I kissed her…{#ch4_m219c}":
+        "Actually, I was the one who…{#ch4_m219c}":
             jump ch4_1_222
 
 label ch4_1_220:
@@ -544,7 +544,7 @@ label ch4_1_224:
     $ show_sprites(("c 1",))
 
     voice "ch4_c_026"
-    c "As for you, Haruna, the academy will decide who should look after you. Until then, please don't go off on your own."
+    c "The academy will consider what arrangements to make for you, Haruna. In the meantime, please don't take matters into your own hands."
 
     # [lay9 x=224 — сдвиг][lay7 +957 (ha 1 sad)]
     $ show_sprites(("ha 1 sad", "c 1"))

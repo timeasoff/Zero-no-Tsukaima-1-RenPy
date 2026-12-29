@@ -1,0 +1,70 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,434,04,3700,1308,なんだかんだでルイズ？,I guess it all comes back to Louise?{#ch3_m1307a},"Выходит, всё-таки Луиза?",なんだかんだでルイズ？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,472,04,3701,1309,直接的にはシエスタ？,Maybe Siesta's the one who sets it all off?{#ch3_m1307b},"Может, всё начинается с Сиесты?",直接的にはシエスタ？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,519,04,3702,1310,もしかしてキュルケ？,"Kirche, by any chance?{#ch3_m1307c}","Может, Кирхе?",もしかしてキュルケ？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,642,04,3819,1313,ボクのこと嫌いですか？,Do you hate me?{#ch3_m1312a},Я вам так неприятен?,ボクのこと嫌いですか？,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,658,04,3820,1314,本当にルイズ見かけてないの？,Have you really not seen Louise?{#ch3_m1312b},Ты правда не видела Луизу?,本当にルイズ見かけてないの？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,684,04,3821,1315,本読むのに忙しいですか？,Are you busy reading?{#ch3_m1312c},Вы очень заняты чтением?,本読むのに忙しいですか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,843,04,3938,1318,俺に遠慮とかすんなよな,You don't have to be shy around me.{#ch3_m1317a},Не стесняйся меня.,俺に遠慮とかすんなよな,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,869,04,3939,1319,今はゆっくり休まなきゃダメだぞ,"You need to rest up now, okay?{#ch3_m1317b}",Тебе сейчас надо как следует отдохнуть.,今はゆっくり休まなきゃダメだぞ,PASS,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_3.rpy,886,04,3940,1320,言いたいことがあるなら言えって,"If you've got something to say, say it.{#ch3_m1317c}",Если есть что сказать — говори.,言いたいことがあるなら言えって,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,581,04,4044,1323,春奈に部屋を占領されてるからとか？,Maybe it's because you've taken over Louise's room?{#ch3_m1322a},"Может, потому что ты заняла комнату Луизы?",春奈に部屋を占領されてるからとか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,584,04,4045,1324,実は、ルイズ達なりの治療法とか？,Maybe that's how Louise and the others were trying to cure you?{#ch3_m1322b},"Может, Луиза и остальные так пытались тебя вылечить?",実は、ルイズ達なりの治療法とか？,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,587,04,4046,1325,んー、俺には分からないよ,"Hmm, I have no idea.{#ch3_m1322c}","Хм, не знаю.",んー、俺には分からないよ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,751,04,4158,1328,はい、ぜひ寄らせていただきます,"Yes, I'd love to.{#ch3_m1327a}","Да, с удовольствием.",はい、ぜひ寄らせていただきます,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,754,04,4159,1329,落ち着いたら、ぜひ,"As soon as things settle down, I'd love to.{#ch3_m1327b}",Как всё утихнет — обязательно.,落ち着いたら、ぜひ,FIXED,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,757,04,4160,1330,時間を作っておうかがいします,I'll make time to visit.{#ch3_m1327c},Я найду время и зайду.,時間を作っておうかがいします,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,882,04,4252,1333,用があるってわけでもないんだ,It's not like I need her for anything.{#ch3_m1332a},"Да нет, мне от неё ничего не нужно.",用があるってわけでもないんだ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,885,04,4253,1334,春奈のことで相談したくて,I wanted to ask her advice about Haruna.{#ch3_m1332b},Я хотел посоветоваться с ней насчёт Харуны.,春奈のことで相談したくて,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,888,04,4254,1335,ごめん。モンモンには言えないんだ,"Sorry. I can't tell you, Monmon.{#ch3_m1332c}","Прости. Не могу тебе сказать, Монмон.",ごめん。モンモンには言えないんだ,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,1042,04,4359,1338,春奈のことでちょっと相談,I wanted some advice about Haruna.{#ch3_m1337a},Я хотел спросить совета насчёт Харуны.,春奈のことでちょっと相談,FIXED,FIXED
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,1045,04,4360,1339,いや、やっぱり気にしなくていい,"No, never mind.{#ch3_m1337b}","Да нет, неважно.",いや、やっぱり気にしなくていい,PASS,PASS
+RENPY_GAME\game\chapters\3\script-ch3_5.rpy,1048,04,4361,1340,うん、ちょっと用があるだけ,"Yeah, I just need her for something.{#ch3_m1337c}","Да, мне просто кое-что от неё нужно.",うん、ちょっと用があるだけ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_1.rpy,323,05,170,220,事故だったんだよ,It was an accident.{#ch4_m219a},Это вышло случайно.,事故だったんだよ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_1.rpy,326,05,171,221,ルイズから積極的に……,Louise made the first move…{#ch4_m219b},Луиза сама проявила инициативу…,ルイズから積極的に……,PASS,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_1.rpy,329,05,172,222,実は俺から……,"Actually, I was the one who…{#ch4_m219c}",Вообще-то я сам…,実は俺から……,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,368,05,3232,1343,手伝ってあげる,Give her a hand.{#ch4.2_m1342a},Помочь ей.,手伝ってあげる,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,371,05,3233,1344,手伝いたくない,I don't want to help.{#ch4.2_m1342b},Не хочу помогать.,手伝いたくない,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,374,05,3234,1345,手伝う代わりに条件を出す,Offer to help on one condition.{#ch4.2_m1342c},Помочь ей при одном условии.,手伝う代わりに条件を出す,PASS,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,672,05,717,232,ルイズの隣に座る,Sit next to Louise.{#ch4.2_m231a},Сесть рядом с Луизой.,ルイズの隣に座る,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,675,05,718,233,春奈の隣に座る,Sit next to Haruna.{#ch4.2_m231b},Сесть рядом с Харуной.,春奈の隣に座る,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,678,05,719,234,どっちの席も捨てがたいと悩む,I can't decide. Both seats look tempting.{#ch4.2_m231c},Оба места хороши. Какое же выбрать?,どっちの席も捨てがたいと悩む,FIXED,PASS
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,258,05,1018,237,俺の妹だという,Say she's my little sister.{#ch4.3_m236a},"Сказать, что она моя младшая сестра.",俺の妹だという,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,261,05,1019,238,ルイズのメイドだという,Say she's Louise's maid.{#ch4.3_m236b},"Сказать, что она служанка Луизы.",ルイズのメイドだという,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,264,05,1020,239,正直に話せばいいと思う,I think we should just tell the truth.{#ch4.3_m236c},"Думаю, стоит сказать как есть.",正直に話せばいいと思う,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,510,05,1185,242,学級日誌も書いてくれ,Ask her to fill in the class journal too.{#ch4.3_m241a},Попросить её заодно заполнить классный журнал.,学級日誌も書いてくれ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,513,05,1186,243,体調が悪いので保健室に行く,Say I feel sick and go to the nurse's office.{#ch4.3_m241b},"Сказать, что мне нехорошо, и пойти в медпункт.",体調が悪いので保健室に行く,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_3.rpy,516,05,1187,244,今日って何曜日だっけ？,What day is it again?{#ch4.3_m241c},А какой сегодня день недели?,今日って何曜日だっけ？,FIXED,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,150,05,1414,248,俺達がついてるよ,We're right here with you.{#ch4.4_c247a},Мы же с тобой.,俺達がついてるよ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,153,05,1415,249,ルイズが帰り方を探してくれるよ,Louise will look for a way home for us.{#ch4.4_c247b},Луиза поищет способ вернуть нас домой.,ルイズが帰り方を探してくれるよ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,156,05,1416,250,いつかはなんとかなるよ,It'll all work out somehow.{#ch4.4_c247c},Рано или поздно всё наладится.,いつかはなんとかなるよ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_5.rpy,441,05,1866,257,爆弾使いはルイズじゃない,Louise isn't the Bomb User.{#ch4.5_c256a},Бомбист — не Луиза.,爆弾使いはルイズじゃない,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_5.rpy,443,05,1867,258,爆弾使いはルイズだ,The Bomb User is Louise.{#ch4.5_c256b},Бомбист — это Луиза.,爆弾使いはルイズだ,PASS,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_5.rpy,445,05,1868,259,他に情報は？,What else do we know?{#ch4.5_c256c},А что ещё известно?,他に情報は？,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,769,05,2595,1085,ルイズは努力家なんだな,"You really work hard, Louise.","Луиза, ты такая старательная.",ルイズは努力家なんだな,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,795,05,2596,1086,本に頼らないってどうだ？,Why not try it without the books?,А если попробовать без книг?,本に頼らないってどうだ？,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,824,05,2597,1087,タバサに聞いてみるのは？,Why not ask Tabitha about it?,"Может, посоветоваться с Табитой?",タバサに聞いてみるのは？,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1045,05,2762,1090,そんなことないよ,That's not true at all.,Ничего подобного.,そんなことないよ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1076,05,2763,1091,俺の世界だったら普通かな？,I guess that's normal where I'm from.,"В моём мире это, пожалуй, обычное дело.",俺の世界だったら普通かな？,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1107,05,2764,1092,ルイズの力があったからだよ,It's thanks to Louise's power.,Всё благодаря силе Луизы.,ルイズの力があったからだよ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1324,05,2911,1095,邦楽かなぁ,"Japanese songs, I guess.","Наверное, японские.",邦楽かなぁ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1357,05,2912,1096,洋楽かな,"Western songs, maybe.","Наверное, западные.",洋楽かな,PASS,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1393,05,2913,1097,実は聞いてるだけ,"Actually, I mostly just listen.",На самом деле я в основном слушаю.,実は聞いてるだけ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1684,05,3108,1100,俺はお姫さまの味方だ,"I'm on your side, Your Highness.","Я на вашей стороне, принцесса.",俺はお姫さまの味方だ,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1718,05,3109,1101,ルイズを側近に迎えたら？,Why not bring Louise into your inner circle?,Почему бы не сделать Луизу своей приближённой?,ルイズを側近に迎えたら？,FIXED,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,1752,05,3110,1102,自分の身は自分で守らないと,You've got to look out for yourself.,Надо уметь за себя постоять.,自分の身は自分で守らないと,FIXED,FIXED
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,306,05,547,1342,ルイズの部屋,Louise's Room,Комната Луизы,ルイズの部屋,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,308,05,548,1347,厨房,Kitchen{#ch4.2_kitchen},Кухня,厨房,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,310,05,549,1352,中庭,Courtyard,Двор,中庭,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,312,05,550,1357,廊下,Hallway,Коридор,廊下,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,314,05,551,1362,ルイズの部屋,Louise's Room,Комната Луизы,ルイズの部屋,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,356,05,1531,1367,表通り,Main Street,Главная улица,表通り,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,358,05,1532,1372,表通り,Main Street,Главная улица,表通り,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,360,05,1533,1377,表通り,Main Street,Главная улица,表通り,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,362,05,1534,1382,表通り,Main Street,Главная улица,表通り,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,681,05,2429,1084,ルイズ,Go on a date with Louise,Пойти на свидание с Луизой,ルイズとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,682,05,2430,1089,シエスタ,Go on a date with Siesta,Пойти на свидание с Сиестой,シエスタとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,683,05,2431,1094,ハルナ,Go on a date with Haruna,Пойти на свидание с Харуной,ハルナとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_6.rpy,684,05,2432,1099,アンリエッタ,Go on a date with Henrietta,Пойти на свидание с Генриеттой,アンリエッタとデートをします,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_2.rpy,315,05,,Leave,,Leave{#ch4.2_leave},Отправиться,出発する,PASS,PASS
+RENPY_GAME\game\chapters\4\script-ch4_4.rpy,363,05,,Leave,,Leave{#ch4.4_leave},Отправиться,出発する,PASS,PASS

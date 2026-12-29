@@ -1911,7 +1911,7 @@ translate japanese strings:
     old "Yes, I'd love to.{#ch3_m1327a}"
     new "はい、ぜひ寄らせていただきます"
 
-    old "Once things calm down, sure.{#ch3_m1327b}"
+    old "As soon as things settle down, I'd love to.{#ch3_m1327b}"
     new "落ち着いたら、ぜひ"
 
     old "I'll make time to visit.{#ch3_m1327c}"
@@ -1920,13 +1920,13 @@ translate japanese strings:
     old "It's not like I need her for anything.{#ch3_m1332a}"
     new "用があるってわけでもないんだ"
 
-    old "I wanted to ask her about Haruna.{#ch3_m1332b}"
+    old "I wanted to ask her advice about Haruna.{#ch3_m1332b}"
     new "春奈のことで相談したくて"
 
     old "Sorry. I can't tell you, Monmon.{#ch3_m1332c}"
     new "ごめん。モンモンには言えないんだ"
 
-    old "I wanted to consult you about Haruna.{#ch3_m1337a}"
+    old "I wanted some advice about Haruna.{#ch3_m1337a}"
     new "春奈のことでちょっと相談"
 
     old "No, never mind.{#ch3_m1337b}"
@@ -1992,7 +1992,7 @@ translate japanese strings:
     old "Are you busy reading?{#ch3_m1312c}"
     new "本読むのに忙しいですか？"
 
-    old "Don't hold back with me.{#ch3_m1317a}"
+    old "You don't have to be shy around me.{#ch3_m1317a}"
     new "俺に遠慮とかすんなよな"
 
     old "You need to rest up now, okay?{#ch3_m1317b}"
@@ -2106,7 +2106,7 @@ translate japanese strings:
     old "Louise made the first move…{#ch4_m219b}"
     new "ルイズから積極的に……"
 
-    old "Actually, I kissed her…{#ch4_m219c}"
+    old "Actually, I was the one who…{#ch4_m219c}"
     new "実は俺から……"
 
 
@@ -2134,7 +2134,7 @@ translate japanese strings:
     old "Sit next to Haruna.{#ch4.2_m231b}"
     new "春奈の隣に座る"
 
-    old "Try to choose between two equally tempting seats.{#ch4.2_m231c}"
+    old "I can't decide. Both seats look tempting.{#ch4.2_m231c}"
     new "どっちの席も捨てがたいと悩む"
 
     old "Tell her it's a dangerous mission.{#ch4.2b_m1347a}"
@@ -2188,7 +2188,7 @@ translate japanese strings:
     old "Say I feel sick and go to the nurse's office.{#ch4.3_m241b}"
     new "体調が悪いので保健室に行く"
 
-    old "What day of the week was it again?{#ch4.3_m241c}"
+    old "What day is it again?{#ch4.3_m241c}"
     new "今日って何曜日だっけ？"
 
     old "We're right here with you.{#ch4.4_c247a}"
@@ -2236,7 +2236,7 @@ translate japanese strings:
     old "What do you think, Siesta?{#ch4.4_c1377c}"
     new "シエスタはどう思う？"
 
-    old "The Bomb User isn't Louise.{#ch4.5_c256a}"
+    old "Louise isn't the Bomb User.{#ch4.5_c256a}"
     new "爆弾使いはルイズじゃない"
 
     old "The Bomb User is Louise.{#ch4.5_c256b}"
@@ -2257,7 +2257,7 @@ translate japanese strings:
     old "That's not true at all."
     new "そんなことないよ"
 
-    old "That's pretty normal where I'm from."
+    old "I guess that's normal where I'm from."
     new "俺の世界だったら普通かな？"
 
     old "It's thanks to Louise's power."
@@ -2275,10 +2275,10 @@ translate japanese strings:
     old "I'm on your side, Your Highness."
     new "俺はお姫さまの味方だ"
 
-    old "Why not make Louise one of your advisers?"
+    old "Why not bring Louise into your inner circle?"
     new "ルイズを側近に迎えたら？"
 
-    old "You have to protect yourself."
+    old "You've got to look out for yourself."
     new "自分の身は自分で守らないと"
 
     old "Go on a date with Henrietta"

@@ -818,7 +818,7 @@ translate japanese strings:
     new "（ギーシュに相談することで、　ややこしいことになりそうな予感が　したのは気のせいじゃないはずだ）"
 
 
-    old "It'd be a hassle, so I won't bother explaining the situation to Guiche."
+    old "Explaining it all to Guiche sounds like more trouble than it's worth. I'll keep it to myself."
     new "（面倒だから、　ギーシュには事情を説明しないでおこう）"
 
     old "As always, I have no idea what the lesson's about."
@@ -842,7 +842,7 @@ translate japanese strings:
     old "Tabitha seems kind of upset… Did I do something to annoy her?"
     new "（なんか、タバサの機嫌が悪いけど、　俺、なにかタバサの気に障ることを　したっけ？）"
 
-    old "She looks like she wants to say something — what should I do…"
+    old "She looks like she wants to say something… What should I do?"
     new "（何か言いたげな様子なんだけど、　どうしたもんかなぁ？）"
 
     old "W-what's with those pitying looks…{#ch3.6_th_190a}"
@@ -890,13 +890,13 @@ translate japanese strings:
     old "As for my own master, Louise…{#ch3.9_th_1069}"
     new "（それに引きかえ、俺のご主人様のルイズと　きたら……）"
 
-    old "…After all the fuss Louise and Kirche kicked up, the academy found out about Haruna…{#ch4_th_219a}"
+    old "After all the trouble Louise and Kirche stirred up, the academy found out about Haruna…{#ch4_th_219a}"
     new "（ルイズとキュルケの騒ぎのために、　春奈のことが学院にばれてしまった　俺達は……）"
 
-    old "…And now we have to explain the situation to the Headmaster…{#ch4_th_219b}"
+    old "Now we have to explain ourselves to the Headmaster.{#ch4_th_219b}"
     new "（学院長に事態の説明をしなければ　ならなくなってしまった）"
 
-    old "…All I can do is pray they don't throw Haruna out of the academy.{#ch4_th_219c}"
+    old "All I can do is hope they at least let Haruna stay.{#ch4_th_219c}"
     new "（せめて、春奈が学院から追い出されないことを　祈るばかりだ）"
 
     old "Wh-what did you say!! You mean to examine Haruna's body from head to toe!?{#ch4_th_223}"
@@ -920,7 +920,7 @@ translate japanese strings:
     old "Louise and Haruna are sitting across from each other. Now, who should I sit next to…"
     new "（ルイズと春奈が向かい合って座ってるよ。　さて、どっちの隣に座ればいいのか……）"
 
-    old "Oh, Haruna… Why are you looking away with such a sad look in your eyes?"
+    old "Oh, Haruna… Why do you have to look so sad when you turn away?"
     new "（ああっ……春奈、　何でそんな切なげに瞳をそらすのっ？）"
 
     old "Who should I sit next to… Looks like I'll upset one of them either way."
@@ -956,7 +956,7 @@ translate japanese strings:
     old "Let's see…{#ellip_009_b}"
     new "（そうだなぁ……）"
 
-    old "How long have we been rattling around in this carriage since we left the academy?"
+    old "How long have we been rattling along in this carriage since we left the Academy?"
     new "（魔法学院を出てから　どれぐらい馬車に揺られたのだろう？）"
 
     old "It's still light out. I wonder if we'll get there by evening?"
@@ -968,7 +968,7 @@ translate japanese strings:
     old "Well, we've been stuck in this carriage since morning, after all. No wonder… Maybe I'll get some shut-eye too?"
     new "（朝からずっと馬車の中だもんなぁ。　まぁ、無理もないか……。　俺も、ひと眠りするかなぁ？）"
 
-    old "…Wait, Louise!! You're actually tying the sack shut!!"
+    old "…Wait, Louise! She's actually tying the sack shut!"
     new "（……ってか、ルイズっ！！　ホントに袋の口を締め上げてるし！！）"
 
     old "And that's how I ended up heading to the royal palace with Louise, Haruna and Siesta."
@@ -992,7 +992,7 @@ translate japanese strings:
     old "………………{#ch4.3_null_b}"
     new "………。……。…。"
 
-    old "We had made it to Tristania, safe and sound."
+    old "We'd made it to Tristania safe and sound."
     new "（俺達は無事、トリスタニアに　到着した）"
 
     old "We still had some time before our audience with the princess…"
@@ -1001,7 +1001,7 @@ translate japanese strings:
     old "So we decided to take a stroll through Tristania."
     new "（俺達はトリスタニアの街を　散策する事になった）"
 
-    old "Now then—what should I do?"
+    old "Now, what should I do first?"
     new "（さて、どうするかなぁ？）"
 
     old "There's Haruna! She's so absorbed in looking at everything on sale."
@@ -1072,7 +1072,7 @@ translate japanese strings:
     old "I never did get to find out if I could really get home that way."
     new "（結局、元の世界に戻る方法ってやつが　本当だったのかどうか、試すことが　できなかったわけだけど）"
 
-    old "Well, we'll find another way someday."
+    old "Well, we're bound to find another way someday, right?"
     new "（まぁ、他の方法もいつかは見つかるよな）"
 
     old "………………{#ch4.5_null_a}"
@@ -1105,7 +1105,7 @@ translate japanese strings:
     old "…{#ch4.6_th_007}"
     new "………。"
 
-    old "A lot happened today, huh.{#ch4.6_th_008}"
+    old "What a day it's been.{#ch4.6_th_008}"
     new "（今日は色々あったなぁ）"
 
     old "Meeting the princess. Fighting the Bomb User…{#ch4.6_th_009}"

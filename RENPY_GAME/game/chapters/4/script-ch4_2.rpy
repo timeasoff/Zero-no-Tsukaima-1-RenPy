@@ -25,7 +25,7 @@ label ch4_2:
     $ fade_fx("louise_room", new_music="t18", sprites=("l 1 sad",))
 
     voice "ch4.2_l_001"
-    l "I've got a bad feeling about this. Why would she summon me so suddenly? What's happened?"
+    l "I feel uneasy about this. Why would she send for me out of the blue? What could have happened?"
 
     # [lay1 x=-96 — сдвиг][lay5 +390 (s 1)]
     $ show_sprites(("l 1 sad", "s 1"))
@@ -64,7 +64,7 @@ label ch4_2:
     $ show_sprites(("l 1", "si 1 angry"))
 
     voice "ch4.2_si_002"
-    si "Wh-what, to Her Majesty the Queen!?"
+    si "What, Her Majesty the Queen sent for you?!"
 
     # [lay1 +335 (l 3)]
     $ show_sprites(("l 3", "si 1 angry"))
@@ -112,7 +112,7 @@ label ch4_2:
     $ show_sprites(("l 1 happy", "ha 1"))
 
     voice "ch4.2_l_006"
-    l "Yes. When I was little, I served as Her Highness's playmate."
+    l "Yes. When I was little, I had the honor of being Her Highness's playmate."
 
     # [lay7 hide][lay5 +390 (s 1)]
     $ show_sprites(("l 1 happy", "s 1"))
@@ -154,10 +154,10 @@ label ch4_2:
     ha "Wh-what, about me…?"
 
     voice "ch4.2_l_011"
-    l "Hmm, I don't know yet. Thanks to the Headmaster, it looks like things will work out quietly enough…"
+    l "Hmm, I don't know yet. Thanks to the Headmaster, it looks as though we might be able to settle this quietly…"
 
     voice "ch4.2_ha_004"
-    ha "…"
+    ha "…{#dots}"
 
     # [lay1 hide][lay5 +392 (s 1 happy)]
     $ show_sprites(("s 1 happy", "ha 1 sad"))
@@ -181,13 +181,13 @@ label ch4_2:
     $ show_sprites(("l 3 angry", "s 1"))
 
     voice "ch4.2_s_008"
-    s "Relax. I was just saying, 'what if'!"
+    s "Relax. I said 'if it comes to it'!"
 
     # [lay1 +302 (l 1)]
     $ show_sprites(("l 1", "s 1"))
 
     voice "ch4.2_l_013"
-    l "Good grief…"
+    l "Honestly…"
 
     # [lay5 hide][lay2 +489 (si 1)]
     $ show_sprites(("l 1", "si 1"))
@@ -202,7 +202,7 @@ label ch4_2:
     $ show_sprites(("l 1", "si 1 sad"))
 
     voice "ch4.2_si_006"
-    si "What's to become of me?"
+    si "What about me, then?"
 
     # [lay1 +335 (l 3)]
     $ show_sprites(("l 3", "si 1 sad"))
@@ -214,7 +214,7 @@ label ch4_2:
     $ show_sprites(("l 3", "si 1 angry"))
 
     voice "ch4.2_si_007"
-    si "What!? Am I not allowed to come along too?"
+    si "What?! Can't I come with you?"
 
     # [lay1 +302 (l 1)]
     $ show_sprites(("l 1", "si 1 angry"))
@@ -235,7 +235,7 @@ label ch4_2:
     $ show_sprites(("l 1", "s 3 sad"))
 
     voice "ch4.2_s_009"
-    s "Can't we bring at least Siesta? You know, to look after us…"
+    s "Can't we at least bring Siesta along? You know, to look after us…"
 
     voice "ch4.2_l_018"
     l "Nope.{#ch4.2_l_018}"
@@ -244,7 +244,7 @@ label ch4_2:
     $ show_sprites(("si 1 sad", "s 3 sad"))
 
     voice "ch4.2_si_009"
-    si "Saito-san, thank you. But it's just as Miss Vallière says. I'll stay behind, then."
+    si "Thank you, Saito-san. But Miss Vallière is right. I'll stay here."
 
     # [lay5 +396 (s 1 sad)]
     $ show_sprites(("si 1 sad", "s 1 sad"))
@@ -256,7 +256,7 @@ label ch4_2:
     $ show_sprites(("si 1", "s 1 sad"))
 
     voice "ch4.2_si_010"
-    si "Well then, I have my work to attend to as well. If you'll excuse me."
+    si "Well, I'd better get back to work. If you'll excuse me."
 
     play sound sfx_0056
     $ show_sprites(("l 3",))
@@ -337,7 +337,7 @@ label date_louise_ch4_2:
     $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch4.2_l_020"
-    l "Hey, Saito! If you've got time to stand there spacing out, then help me!"
+    l "Saito! Don't just stand there gawking! Give me a hand!"
 
     # 【好感度】ルイズ 20
     $ update_sympathy(20, char_key="louise")
@@ -601,7 +601,7 @@ label ch4_2_231:
     $ show_sprites(("l 1", "o 1"))
 
     voice "ch4.2_l_036"
-    l "Understood. I'm grateful you've prepared such a fine carriage for us."
+    l "Of course. Thank you for arranging such a fine carriage for us."
 
     voice "ch4.2_o_002"
     o "Hmm, no thanks needed."
@@ -610,7 +610,7 @@ label ch4_2_231:
     $ show_sprites(("l 1", "o 1 happy"))
 
     voice "ch4.2_o_003"
-    o "Come, Her Majesty must be waiting for you with bated breath. Off you go, and do be careful."
+    o "Come along now. Her Majesty must be eager to see you. Off you go, and take care."
 
     voice "ch4.2_l_037"
     l "Yes, then we'll be on our way."
@@ -675,7 +675,7 @@ label ch4_2_231:
         "Sit next to Haruna.{#ch4.2_m231b}":
             jump ch4_2_233
 
-        "Try to choose between two equally tempting seats.{#ch4.2_m231c}":
+        "I can't decide. Both seats look tempting.{#ch4.2_m231c}":
             jump ch4_2_234
 
 
@@ -691,7 +691,7 @@ label ch4_2_232:
     $ show_sprites(("l 3 shy", "s 4"))
 
     voice "ch4.2_l_040"
-    l "R-really!? W-well… that works out just fine."
+    l "R-right?! Th-that's… just fine, then."
 
     # 【好感度】ルイズ 10
     $ update_sympathy(10, char_key="louise")
@@ -709,7 +709,7 @@ label ch4_2_232:
     # [lay5 +407 (s 2 sad) dir=1B]
     $ show_sprites(("s 2 sad", "ha 2 sad"))
 
-    th "Oh, Haruna… Why are you looking away with such a sad look in your eyes?"
+    th "Oh, Haruna… Why do you have to look so sad when you turn away?"
 
     # [lay7 hide][lay5 hide]
     $ show_sprites(None)
@@ -803,13 +803,13 @@ label ch4_2_235:
     g "Hey there, don't go forgetting about us, either."
 
     voice "ch4.2_s_037"
-    s "Guiche, Montmon."
+    s "Guiche, Monmon."
 
     # [lay4 hide][lay3 +856 (m 1 angry) dir=1A]
     $ show_sprites(("m 1 angry", "s 2"))
 
     voice "ch4.2_m_001"
-    m "For the last time, it's not Montmon. You're doing that on purpose, aren't you?"
+    m "For the last time, it's not Monmon! You're doing that on purpose, aren't you?"
 
     # [lay5 +434 (s 4) dir=2B]
     $ show_sprites(("m 1 angry", "s 4"))
@@ -884,10 +884,10 @@ label ch4_2_235:
     $ show_sprites(("l 1 sad", "ha 2 sad"))
 
     voice "ch4.2_l_044"
-    l "……"
+    l "…{#dots}"
 
     voice "ch4.2_ha_009"
-    ha "……"
+    ha "…{#dots}"
 
     # [lay7 hide][lay1 +302 (l 1)]
     $ show_sprites(("l 1",))
