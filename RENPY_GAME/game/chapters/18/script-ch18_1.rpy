@@ -18,7 +18,7 @@ label ch18_1_scene_696:
     # 味方Ａ：どうやら包囲網を抜けることができたようです。
     $ show_sprites(("soldier 1",))
     voice "ch18_soldier_008"
-    soldier "We seem to have slipped through the encirclement. That's where our escort ends, Valliere-sama, Saito-sama.{#ch18_soldier_008}"
+    soldier "We seem to have broken through their lines. Miss Vallière, Master Saito, this is as far as we can take you.{#ch18_soldier_008}"
 
     # 味方Ａ：できれば学院までお送りしたいところですが、
     voice "ch18_soldier_009"
@@ -70,7 +70,7 @@ label ch18_1_scene_696:
     $ dissolve_fx("l_s_forest_s_speak", type="cg")
     # サイト：きっとってなぁ……。
     voice "ch18_s_085"
-    s "Surely, huh… The cannons will get more active as time passes, won't they?{#ch18_s_085}"
+    s "'Sure,' huh… The longer we wait, the heavier the bombardment will get, right?{#ch18_s_085}"
 
     # ルイズ：わたし達はわたし達の仕事をこなすことが
     voice "ch18_l_063"
@@ -82,7 +82,7 @@ label ch18_1_scene_696:
 
     # ルイズ：それより今は一刻も早く学院に戻って、
     voice "ch18_l_064"
-    l "More importantly, let's get back to the academy as fast as we can and return to Tristain in the Zero Fighter.{#ch18_l_064}"
+    l "Let's hurry back to the academy and fly the Zero back to Tristania.{#ch18_l_064}"
 
     # [EVENT_CG event    image=+148, level=80]
     $ dissolve_fx("l_s_forest", type="cg")
@@ -100,7 +100,7 @@ label ch18_1_scene_696:
 
     # ルイズ：な、なにがよ？  [voice 6327]
     voice "ch18_l_066"
-    l "W-What's 'okay'?!{#ch18_l_066}"
+    l "W-What do you mean?{#ch18_l_066}"
 
     # サイト：俺はできれば、戦場に行きたくない。
     voice "ch18_s_089"
@@ -138,11 +138,11 @@ label ch18_1_scene_696:
     $ dissolve_fx("l_s_forest_l_s_speak", type="cg")
     # サイト：いや、俺が戦いに行きたくねーって
     voice "ch18_s_094"
-    s "That's not what I'm saying—that I don't want to fight. Don't you get it?{#ch18_s_094}"
+    s "It's not about whether I want to fight. Don't you get it?{#ch18_s_094}"
 
     # ルイズ：道中うだうだ言っててもはじまらないわ。
     voice "ch18_l_070"
-    l "Dawdling on the road won't help. Right now, too, Tristain and the Queen are in danger.{#ch18_l_070}"
+    l "There's no point arguing about it on the way. Tristania and Her Majesty are in danger even as we speak.{#ch18_l_070}"
 
     # ルイズ：あんたもわたしの使い魔なら、少しは……、
     voice "ch18_l_071"
@@ -187,7 +187,7 @@ label ch18_1_scene_696:
     # サイト：やっぱりタバサか。
     $ show_sprites(("t 1", "s 1"))
     voice "ch18_s_096"
-    s "So it is Tabitha. Came to pick us up?{#ch18_s_096}"
+    s "Tabitha, it is you! Did you come to pick us up?{#ch18_s_096}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
@@ -291,7 +291,7 @@ label ch18_1_scene_699:
 
     # サイト：でも、春奈がちょっと暴れたからって
     voice "ch18_s_101"
-    s "Even if Haruna went wild, would the academy explode into chaos?{#ch18_s_101}"
+    s "But could Haruna really cause that much trouble at the academy all by herself?{#ch18_s_101}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
@@ -322,7 +322,7 @@ label ch18_1_scene_700:
     # タバサ：わたしも分からない。
     $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch18_t_007"
-    t "I don't know either. Maybe Kirche doesn't.{#ch18_t_007}"
+    t "I don't know. I doubt Kirche does, either.{#ch18_t_007}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
@@ -344,7 +344,7 @@ label ch18_1_scene_700:
     # [TRANS trans("crossfade", 0)]
     # [LAYER    white    hide]
     # サイト：（俺達はタバサのシルフィードに乗って、
-    th "We rode Tabitha's Sylphid to the academy. What on earth happened…?{#ch18_s_104}"
+    th "We climbed onto Sylphid, Tabitha's familiar, and rushed back to the academy. What on earth was going on…?{#ch18_s_104}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -398,7 +398,7 @@ label ch18_1_scene_701:
     # [SPRITE   lay1     level=156]
     # サイト：まるで戦争があったみたいだな。
     voice "ch18_s_105"
-    s "It's like a war zone. Are you sure Haruna is the cause…?{#ch18_s_105}"
+    s "It's like a war zone. Did Haruna really do all this…?{#ch18_s_105}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay19    hide]
@@ -421,13 +421,13 @@ label ch18_1_scene_701:
     # サイト：モンモン！
     $ show_sprites(("m 1 angry", "s 1 angry"))
     voice "ch18_s_106"
-    s "Montmon! What's happening? Tell me the situation.{#ch18_s_106}"
+    s "Montmon! Tell me what's going on!{#ch18_s_106}"
 
     # [SPRITE   lay3     image=+858, level=152, dir=1A]
     # モンモランシー：状況もなにも……朝食を食べてたらいきなり
     $ show_sprites(("m 1 sad", "s 1 angry"))
     voice "ch18_m_006"
-    m "The situation, I… We were eating breakfast when screams and explosions came from the plaza. Guiche and I went to see…{#ch18_m_006}"
+    m "Where do I start? We were having breakfast when we heard screams and explosions out in the square. Guiche and I went to see what was going on…{#ch18_m_006}"
 
     # モンモランシー：ハルナが、爆弾をつかってあちこちを
     voice "ch18_m_007"
@@ -448,7 +448,7 @@ label ch18_1_scene_701:
     # ルイズ：でも、学院には先生達だっているでしょう？
     $ show_sprites(("m 1 sad", "l 1"))
     voice "ch18_l_080"
-    l "But there are teachers at the academy, aren't there? One girl couldn't…{#ch18_l_080}"
+    l "But what about the teachers? Surely they can handle one girl…{#ch18_l_080}"
 
     # [SPRITE   lay3     image=+856, level=152, dir=1A]
     # モンモランシー：それができないから困ってるんだってば！
@@ -467,7 +467,7 @@ label ch18_1_scene_701:
     # ハルナ：あはははっ！
     $ show_sprites(("k 1 sad", "ak 1 happy"))
     voice "ch18_ha_001"
-    ha "Ahahaha! What's wrong, Kirche? Is that your great fire magic?{#ch18_ha_001}"
+    ha "Ahahaha! What's wrong, Kirche? Is that all there is to that fire magic you're so proud of?{#ch18_ha_001}"
 
     # キュルケ：くっ、速度がおいつかない！  [voice 3299]
     voice "ch18_k_008"
@@ -491,7 +491,7 @@ label ch18_1_scene_701:
     # ハルナ：はん、やっとお出ましか……。
     $ show_sprites(("ak 1", "s 1 angry"))
     voice "ch18_ha_002"
-    ha "Hn, so you've come at last… The legendary Gandálfr.{#ch18_ha_002}"
+    ha "Ha! So you've finally decided to show up… The legendary Gandálfr.{#ch18_ha_002}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    hide]
@@ -506,7 +506,7 @@ label ch18_1_scene_701:
     # キュルケ：呪文よりも爆破のほうが早いのよ。
     $ show_sprites(("l 3 angry", "k 4 angry"))
     voice "ch18_k_010"
-    k "Explosions are faster than spells. I've never seen anything like it!{#ch18_k_010}"
+    k "She can set off bombs faster than I can cast spells. I've never seen anything like it!{#ch18_k_010}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -560,7 +560,7 @@ label ch18_1_scene_701:
     # アキナ：へぇ、さすがは伝説の剣だね。
     $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_ak_002"
-    ak "Heh, as expected of the legendary sword. This body is indeed Haruna's. But the one inside, moving it, is different.{#ch18_ak_002}"
+    ak "Heh, nothing gets past a legendary sword, does it? This is Haruna's body, all right. But someone else is in control.{#ch18_ak_002}"
 
     # [SPRITE   lay5     image=+427, level=150, dir=2A]
     # サイト：まさか……二重人格？  [voice 11796]
@@ -585,7 +585,7 @@ label ch18_1_scene_701:
     # ルイズ：なんてことを！
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_084"
-    l "How could you! You used forbidden magic to control someone's heart!{#ch18_l_084}"
+    l "How could you!? Are you saying someone used forbidden mind-control magic?{#ch18_l_084}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
@@ -610,7 +610,7 @@ label ch18_1_scene_701:
 
     # アキナ：逆にハルナが眠っている間は、
     voice "ch18_ak_006"
-    ak "And while Haruna sleeps, I move this body. That's the arrangement.{#ch18_ak_006}"
+    ak "And when Haruna sleeps, I take control of this body. That's how it works.{#ch18_ak_006}"
 
     # [SPRITE   lay21    image=+1019, level=151, dir=1A]
     # アキナ：まったくこっけいな話だよね。  [voice 67]
@@ -636,11 +636,11 @@ label ch18_1_scene_701:
 
     # アキナ：そして、ハルナを保護したあのお方は、
     voice "ch18_ak_010"
-    ak "And the one who took her in asked about her circumstances, where she came from— and decided she could be useful.{#ch18_ak_010}"
+    ak "My mistress took her in, heard her story and found out where she was from. That's when she realized Haruna could be useful.{#ch18_ak_010}"
 
     # アキナ：トリステインにいるっていう伝説の使い魔、
     voice "ch18_ak_011"
-    ak "To investigate Saito, the legendary familiar of Tristain, and his mistress Louise. {#ch18_ak_011}"
+    ak "To look into Saito, the legendary familiar said to be in Tristain, and his mistress, Louise.{#ch18_ak_011}"
 
     # [SPRITE   lay5     image=+394, level=150, dir=1A]
     # サイト：お、俺とルイズのことを？  [voice 11800]
@@ -656,7 +656,7 @@ label ch18_1_scene_701:
 
     # アキナ：情報は逐一あたしのご主人様に送らせて
     voice "ch18_ak_013"
-    ak "I had every piece of information sent to my mistress.{#ch18_ak_013}"
+    ak "I reported every little detail to my mistress.{#ch18_ak_013}"
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：あたしのもうひとつの役目である、
@@ -686,7 +686,7 @@ label ch18_1_scene_701:
     # サイト：お前の親玉は誰なんだ！  [voice 11801]
     $ show_sprites(("ak 1 happy", "s 1 angry"))
     voice "ch18_s_117"
-    s "Who's your mastermind!?{#ch18_s_117}"
+    s "Who's behind all this!?{#ch18_s_117}"
 
     # [SPRITE   lay21    image=+1017, level=151, dir=1A]
     # アキナ：さぁてねぇ……。
@@ -746,7 +746,7 @@ label ch18_1_scene_702:
     # デルフリンガー：２人とも待て！
     $ show_sprites(("l 1 angry", "d 1", "s 1 angry"))
     voice "ch18_d_009"
-    d "Both of you, wait! I can't agree to charging in without knowing how she'll act.{#ch18_d_009}"
+    d "Hold it, you two! Charging straight in when we don't know her next move is a bad idea.{#ch18_d_009}"
 
     # [SPRITE   lay5     image=+429, level=149, dir=2A]
     # [SPRITE   lay5     level=149]
@@ -786,7 +786,7 @@ label ch18_1_scene_703:
     # デルフリンガー：２人とも待て！
     $ show_sprites(("l 1 angry", "d 1", "s 1 sad"))
     voice "ch18_d_010"
-    d "Both of you, wait! I can't agree to charging in without knowing how she'll act.{#ch18_d_010}"
+    d "Hold it, you two! Charging straight in when we don't know her next move is a bad idea.{#ch18_d_010}"
 
     # [SPRITE   lay5     level=151]
     # [SPRITE   lay1     level=149]
@@ -909,7 +909,7 @@ label ch18_1_scene_705:
     # アキナ：学院中に爆弾を仕掛けさせてもらったの。
     $ show_sprites(("ak 1 happy",))
     voice "ch18_ak_021"
-    ak "I've had bombs planted all over the academy. They can be detonated anytime on my signal.{#ch18_ak_021}"
+    ak "I've planted bombs all over the academy. I can set them off any time I like.{#ch18_ak_021}"
 
     # アキナ：あんたがどこへも行かないように、
     voice "ch18_ak_022"
@@ -962,11 +962,11 @@ label ch18_1_scene_705:
     # ルイズ：なによなによなんなのよ！
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch18_l_092"
-    l "What, what, what! We have no time to waste here, Louise and I—{#ch18_l_092}"
+    l "What is this!? What's going on!? I… Saito and I…{#ch18_l_092}"
 
     # ルイズ：こんなとこで、無駄な時間をすごす
     voice "ch18_l_093"
-    l "—no time to waste in a place like this!!{#ch18_l_093}"
+    l "…we can't afford to waste time here!{#ch18_l_093}"
 
     stop se1
     # [BGM      bgm      stop=1000]

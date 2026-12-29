@@ -22,7 +22,7 @@ label ch15_1_scene_619:
 
     # キュルケ：おにぃ～～ちゃん！  [voice 3763]
     voice "ch15_k_001"
-    k "Onii~chan!{#ch15_k_001}"
+    k "Big broooother!{#ch15_k_001}"
 
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -74,7 +74,7 @@ label ch15_1_scene_619:
             jump ch15_1_scene_620
         "I feel like I had a weird dream{#ch15_1_c_619_2}":
             jump ch15_1_scene_621
-        "Um, Kirche… could you move a little away?{#ch15_1_c_619_3}":
+        "Um, Kirche… could you move back a little?{#ch15_1_c_619_3}":
             jump ch15_1_scene_622
 
 label ch15_1_scene_620:
@@ -99,7 +99,7 @@ label ch15_1_scene_620:
 
     # キュルケ：おにいちゃんといっしょだったからだねっ！
     voice "ch15_k_005"
-    k "It's because I was with big brother! Let's sleep together again tonight!{#ch15_k_005}"
+    k "That's because I slept next to you! Let's do it again tonight!{#ch15_k_005}"
 
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
     # サイト：って、俺と一緒だったって？  [voice 13022]
@@ -158,7 +158,7 @@ label ch15_1_scene_621:
     # キュルケ：ぶぅ～～っ！
     $ show_sprites(("k 3 sad", "s 6 sad"))
     voice "ch15_k_009"
-    k "Buuu! Boring. Tonight, dream of Kirche!{#ch15_k_009}"
+    k "Aww, how boring! Dream about Kirche tonight, okay?{#ch15_k_009}"
 
     # [SPRITE   lay5     image=+445, level=160, dir=2C]
     # サイト：ははは。
@@ -185,7 +185,7 @@ label ch15_1_scene_622:
 
     # サイト：少しだけ体を離してもらえはしませんか？  [voice 13028]
     voice "ch15_s_011"
-    s "Could you move just a little away from me?{#ch15_s_011}"
+    s "Would you mind moving back just a little?{#ch15_s_011}"
 
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # キュルケ：え～～！
@@ -230,7 +230,7 @@ label ch15_1_scene_623:
     # サイト：そ、そうだ！
     $ show_sprites(("k 3", "s 5 angry"))
     voice "ch15_s_014"
-    s "R-Right! More importantly!{#ch15_s_014}"
+    s "Oh, right! Listen!{#ch15_s_014}"
 
     # [SPRITE   lay5     image=+449, level=160, dir=2C]
     # サイト：こんなところルイズに見つかったら
@@ -270,7 +270,7 @@ label ch15_1_scene_623:
 
     # サイト：きゃ、きゃいーん！  [voice 13036]
     voice "ch15_s_019"
-    s "E-Eek!{#ch15_s_019}"
+    s "Y-Yelp!{#ch15_s_019}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -293,6 +293,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay6     hide, reset]
+    th "……… …… …{#dupmerge_0023}"
     play sound sfx_0061
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
@@ -308,6 +309,7 @@ label ch15_1_scene_623:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay6     hide, reset]
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    image=+41, level=200]
     $ fade_fx("room_bed")
     # [TRANS trans("crossfade", 1000)]
@@ -332,7 +334,7 @@ label ch15_1_scene_623:
     # ルイズ：相変わらず、わたしにはなつかないのね……。
     $ show_sprites(("l 1 sad", "k 3 sad"))
     voice "ch15_l_004"
-    l "You still don't warm up to me, do you… Are you all right? That stupid dog didn't do anything weird to you?{#ch15_l_004}"
+    l "You still haven't warmed up to me, have you… Are you all right? Did that stupid dog try anything funny?{#ch15_l_004}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+451, level=160, dir=2C]
@@ -346,7 +348,7 @@ label ch15_1_scene_623:
     # キュルケ：……おにいちゃんをいじめちゃヤダ。  [voice 3777]
     $ show_sprites(("l 1 sad", "k 3 sad"))
     voice "ch15_k_015"
-    k "…I don't want to hurt big brother…{#ch15_k_015}"
+    k "…Don't pick on my big brother.{#ch15_k_015}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：もう！
@@ -377,19 +379,19 @@ label ch15_1_scene_623:
     # サイト：なあ、モンモン。
     $ show_sprites(("m 1 sad", "s 3 sad"))
     voice "ch15_s_022"
-    s "Say, Montmon. How's the medicine for Kirche's suggestion coming along?{#ch15_s_022}"
+    s "Hey, Montmon, how's that potion to break the spell on Kirche coming along?{#ch15_s_022}"
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # モンモランシー：まだよ。  [voice 4142]
     $ show_sprites(("m 1", "s 3 sad"))
     voice "ch15_m_002"
-    m "Not yet.{#ch15_m_002}"
+    m "It's not ready yet.{#ch15_m_002}"
 
     # [SPRITE   lay3     image=+891, level=160, dir=2A]
     # モンモランシー：言ったでしょう？
     $ show_sprites(("m 4 sad", "s 3 sad"))
     voice "ch15_m_003"
-    m "I told you? It'll take some time.{#ch15_m_003}"
+    m "I told you it'd take a little time, didn't I?{#ch15_m_003}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：俺の命が持つ間に完成してほしい、です。  [voice 13040]
@@ -405,7 +407,7 @@ label ch15_1_scene_623:
 
     # モンモランシー：いま、タバサに足りないお薬の材料を
     voice "ch15_m_005"
-    m "Right now Tabitha is gathering the ingredients we're missing… but it depends on the result.{#ch15_m_005}"
+    m "I sent Tabitha to gather the missing ingredients. I suppose it depends on what she finds…{#ch15_m_005}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -446,14 +448,14 @@ label ch15_1_scene_623:
     # ルイズ：サイトっ！
     $ show_sprites(("l 1 angry",))
     voice "ch15_l_006"
-    l "Saito! That explosion just now!{#ch15_l_006}"
+    l "Saito! Did you hear that explosion!?{#ch15_l_006}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：くそ。
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch15_s_025"
-    s "Damn. Is it the bomb-thrower again?{#ch15_s_025}"
+    s "Damn. Is it the bomber again?{#ch15_s_025}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
@@ -464,7 +466,7 @@ label ch15_1_scene_623:
 
     # キュルケ：おおきなおとが……。
     voice "ch15_k_017"
-    k "A loud sound… and shaking…{#ch15_k_017}"
+    k "It was so loud… Everything shook…{#ch15_k_017}"
 
     # キュルケ：こわい、こわいよ……。  [voice 3780]
     voice "ch15_k_018"
@@ -480,7 +482,7 @@ label ch15_1_scene_623:
     # ルイズ：なに、ボ～ッとしてるのよ！
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch15_l_007"
-    l "Why are you spacing out! Hurry to the scene!{#ch15_l_007}"
+    l "What are you standing around for!? Come on, let's see what happened!{#ch15_l_007}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：お、おうっ！  [voice 13043]
@@ -526,7 +528,7 @@ label ch15_1_scene_624:
 
     # サイト：な、何てことしやがる！  [voice 13044]
     voice "ch15_s_028"
-    s "What the hell are they doing!{#ch15_s_028}"
+    s "Wh-What the hell have they done!?{#ch15_s_028}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：サイト、あそこ！  [voice 7057]
@@ -596,7 +598,7 @@ label ch15_1_scene_624:
     # アキナ：ウェザリー様につくっていただいた、
     $ show_sprites(("ak 1 happy",))
     voice "ch15_ak_007"
-    ak "The real me, made by Weatherly-sama!{#ch15_ak_007}"
+    ak "This is the real me! Weatherby-sama created me!{#ch15_ak_007}"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -608,7 +610,7 @@ label ch15_1_scene_624:
     menu:
         "You've been lying to us all along?{#ch15_1_c_624_1}":
             jump ch15_1_scene_625
-        "It's a lie, you're a fake! I don't believe it!{#ch15_1_c_624_2}":
+        "You're lying! You're not her! I don't believe it!{#ch15_1_c_624_2}":
             jump ch15_1_scene_626
         "A sick joke, right?{#ch15_1_c_624_3}":
             jump ch15_1_scene_627
@@ -654,19 +656,19 @@ label ch15_1_scene_626:
     # サイト：嘘だ、ニセモノだ！
     $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch15_s_033"
-    s "It's a lie, you're a fake! I won't believe it!{#ch15_s_033}"
+    s "You're lying! You're not her! I won't believe it!{#ch15_s_033}"
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：あら、嬉しい。
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch15_ak_010"
-    ak "Oh, how sweet. She'll be happy when she hears that.{#ch15_ak_010}"
+    ak "Oh, how sweet. If only she could hear you, she'd be so happy.{#ch15_ak_010}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：そして絶望するわ。
     $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch15_ak_011"
-    ak "And then she'll despair. When she learns what she did without knowing. Ahah, wonderful!{#ch15_ak_011}"
+    ak "And then she'll be devastated when she finds out what she's been doing without even realizing it. Ahaha, I love it!{#ch15_ak_011}"
 
     # → next scene 628
     jump ch15_1_scene_628
@@ -683,7 +685,7 @@ label ch15_1_scene_627:
     # サイト：な、なんだよそれ？
     $ show_sprites(("ak 1 happy", "s 2 sad"))
     voice "ch15_s_034"
-    s "What's that? I can't laugh at that. Come on, it's a sick joke, right?{#ch15_s_034}"
+    s "Wh-What are you saying? That's not funny. Come on, this is some sick joke, right?{#ch15_s_034}"
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：あら、どうして？
@@ -734,7 +736,7 @@ label ch15_1_scene_628:
     # サイト：キュルケにかけられた催眠術には、
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch15_s_036"
-    s "So that's what the hypnosis on Kirche could do too, huh.{#ch15_s_036}"
+    s "So that's another way to use the same hypnosis they used on Kirche.{#ch15_s_036}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：あら、ご名答。
@@ -750,11 +752,11 @@ label ch15_1_scene_628:
     # アキナ：ウェザリー様があたしとつながっていたと
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch15_ak_016"
-    ak "Kirche's deduction that I was connected to Weatherly wasn't bad, but she was just short.{#ch15_ak_016}"
+    ak "Kirche did well to figure out I had ties to Weatherby-sama. She almost had it all worked out.{#ch15_ak_016}"
 
     # アキナ：ホントはあたしがおまえ達の情報を
     voice "ch15_ak_017"
-    ak "The truth is, I was passing your information to Weatherly-sama…{#ch15_ak_017}"
+    ak "You see, I was telling Weatherby-sama all about you…{#ch15_ak_017}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：ドカン、ってやってたの。
@@ -776,7 +778,7 @@ label ch15_1_scene_628:
 
     # アキナ：最後の幕が開いちゃうのよね。
     voice "ch15_ak_020"
-    ak "The final act is about to begin. So, my regards.{#ch15_ak_020}"
+    ak "The curtain's about to rise on the final act. I just came to pay my respects.{#ch15_ak_020}"
 
     # アキナ：ほら、礼儀は大切でしょ？  [voice 185]
     voice "ch15_ak_021"
@@ -786,7 +788,7 @@ label ch15_1_scene_628:
     # アキナ：あははは、じゃあね～～！  [voice 186]
     $ show_sprites(("ak 1 happy", "s 2 sad"))
     voice "ch15_ak_022"
-    ak "Ahahaha, bye bye~~!{#ch15_ak_022}"
+    ak "Ahahaha! Bye-bye!{#ch15_ak_022}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -808,7 +810,7 @@ label ch15_1_scene_629:
     # ルイズ：まさか、ハルナが爆弾使いだったなんて。  [voice 7060]
     $ show_sprites(("l 1 sad",))
     voice "ch15_l_012"
-    l "No… Haruna was the bomb-thrower…{#ch15_l_012}"
+    l "No… Haruna was the bomber…{#ch15_l_012}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -824,9 +826,9 @@ label ch15_1_scene_629:
     menu:
         "I'll stop Haruna myself{#ch15_1_c_629_1}":
             jump ch15_1_scene_630
-        "Weatherly…{#ch15_1_c_629_2}":
+        "Weatherby…{#ch15_1_c_629_2}":
             jump ch15_1_scene_631
-        "So that's why the performance…{#ch15_1_c_629_3}":
+        "So that's why, during the play…{#ch15_1_c_629_3}":
             jump ch15_1_scene_632
 
 label ch15_1_scene_630:
@@ -865,13 +867,13 @@ label ch15_1_scene_630:
     # ルイズ：『アキナ』の話だと、
     $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch15_l_016"
-    l "According to 'Akina', Haruna herself doesn't know what she's done, right?{#ch15_l_016}"
+    l "From what Akina said, Haruna doesn't seem to know what she's done…{#ch15_l_016}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：真実を知って、ハルナが落ち込んでも、
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch15_l_017"
-    l "So when she learns the truth and falls apart, you'll be there to catch her. That's an order from your mistress.{#ch15_l_017}"
+    l "So if she takes it hard when she learns the truth, make sure you're there for her. That's an order from your mistress.{#ch15_l_017}"
 
     # → next scene 633
     jump ch15_2
@@ -888,7 +890,7 @@ label ch15_1_scene_631:
     # サイト：悪いのはウェザリーなんだ。  [voice 13058]
     $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch15_s_042"
-    s "The one at fault is Weatherly.{#ch15_s_042}"
+    s "The one at fault is Weatherby.{#ch15_s_042}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：旅の一座の座長……なんて言って、
@@ -899,11 +901,11 @@ label ch15_1_scene_631:
     # サイト：キュルケが襲われる前に言ってた。  [voice 13059]
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch15_s_043"
-    s "Kirche said before she was attacked.{#ch15_s_043}"
+    s "Before Kirche was attacked, she told me something.{#ch15_s_043}"
 
     # サイト：ウェザリーの背後にいるのは
     voice "ch15_s_044"
-    s "That behind Weatherly there might be someone much bigger.{#ch15_s_044}"
+    s "She thought someone much more powerful might be behind Weatherby.{#ch15_s_044}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：結果的には、キュルケが一番真実に
@@ -929,7 +931,7 @@ label ch15_1_scene_631:
     # ルイズ：そうね。
     $ show_sprites(("l 1 sad", "s 3"))
     voice "ch15_l_020"
-    l "Yes. Though it's bitter.{#ch15_l_020}"
+    l "Yes, much as I hate to admit it.{#ch15_l_020}"
 
     # → next scene 633
     jump ch15_2
@@ -946,19 +948,19 @@ label ch15_1_scene_632:
     # サイト：だから公演のとき、あんなに俺達を
     $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch15_s_046"
-    s "So that's why she wanted to use us so much during the performance.{#ch15_s_046}"
+    s "So that's why she was so keen to get us up on stage.{#ch15_s_046}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そう、だから、あんなに偉そうに
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch15_l_021"
-    l "Yes, that's why she bossed us around so much.{#ch15_l_021}"
+    l "And why she ordered us around and worked us to the bone!{#ch15_l_021}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：あ、あの筋肉痛のウラミ、
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch15_l_022"
-    l "Hm… Should I let that muscle ache grudge go?{#ch15_l_022}"
+    l "Y-You think I'll let her get away with making every muscle in my body ache!?{#ch15_l_022}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ちょっとまて、ルイズ！

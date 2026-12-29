@@ -6,11 +6,11 @@ label ch15_3:
 
     # 【選択肢】 сцена 642 (events_full: selectItem → 643/644/645)
     menu:
-        "Even so, we have no choice but to do it, huh.{#ch15_3_c_642_1}":
+        "I guess we have no choice.{#ch15_3_c_642_1}":
             jump ch15_3_scene_643
         "Maybe we shouldn't use Void after all.{#ch15_3_c_642_2}":
             jump ch15_3_scene_644
-        "Can't Guiche take Kirche's place… no, right?{#ch15_3_c_642_3}":
+        "What about Guiche?{#ch15_3_c_642_3}":
             jump ch15_3_scene_645
 
 label ch15_3_scene_643:
@@ -44,7 +44,7 @@ label ch15_3_scene_643:
     # サイト：へっ、任せておけよ。
     $ show_sprites(("l 3", "s 2 angry"))
     voice "ch15_s_074"
-    s "Heh, leave it to me. I'm Louise's familiar. I'll guard you until the chanting is done.{#ch15_s_074}"
+    s "Heh, leave it to me. I'm your familiar, Louise. I'll protect you until you finish the spell!{#ch15_s_074}"
 
     # [SPRITE   lay5     level=154]
     # [SPRITE   lay1     level=153]
@@ -82,13 +82,13 @@ label ch15_3_scene_644:
     # ルイズ：虚無の魔法はひとつではないって、
     $ show_sprites(("l 1", "s 2 sad"))
     voice "ch15_l_067"
-    l "How many times do I have to tell you Void magic isn't just one thing?{#ch15_l_067}"
+    l "How many times do I have to tell you there's more than one Void spell?{#ch15_l_067}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：お願い今はわたしを信じて……。
     $ show_sprites(("l 3", "s 2 sad"))
     voice "ch15_l_068"
-    l "Please, trust me for now… If you believe, it becomes strength.{#ch15_l_068}"
+    l "Please, just trust me… Your faith in me will give me strength.{#ch15_l_068}"
 
     # → next scene 646
     jump ch15_3_scene_646
@@ -106,7 +106,7 @@ label ch15_3_scene_645:
     # サイト：キュルケの代わりに、ギーシュ……ってだめ？  [voice 13091]
     $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch15_s_077"
-    s "Can't Guiche take Kirche's place… no, right?{#ch15_s_077}"
+    s "What if Guiche took Kirche's place… No?{#ch15_s_077}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：あんた、本気で言ってる？  [voice 7117]
@@ -162,7 +162,7 @@ label ch15_3_scene_646:
     # サイト：ルイズが抜けるってことは、
     $ show_sprites(("d 1", "s 2"))
     voice "ch15_s_081"
-    s "If Louise is out of it, the main force will be just me and Tabitha.{#ch15_s_081}"
+    s "With Louise busy casting, it'll be up to Tabitha and me to do most of the fighting.{#ch15_s_081}"
 
     # [SPRITE   lay5     image=+407, level=154, dir=1B]
     # サイト：せめて、キュルケが間に合ってくれてれば……。  [voice 13096]
@@ -226,7 +226,7 @@ label ch15_3_scene_646:
     # モンモランシー：それとウェザリーの暗示に対抗するための
     $ show_sprites(("m 1", "s 2 happy"))
     voice "ch15_m_011"
-    m "I also prepared medicine and a spell against Weatherly's suggestion. We'll use it later.{#ch15_m_011}"
+    m "I've also prepared a potion and a spell to counter Weatherby's hypnosis. We'll use them later.{#ch15_m_011}"
 
     # [SPRITE   lay5     image=+434, level=154, dir=2B]
     # サイト：よしっ、キュルケ……。
@@ -263,11 +263,11 @@ label ch15_3_scene_647:
     $ fade_fx("room_bed", new_music="t18")
 
     menu:
-        "Don't be a brat…{#ch15_3_c_646_1}":
+        "Don't be difficult…{#ch15_3_c_646_1}":
             jump ch15_3_scene_648
-        "…What should I do{#ch15_3_c_646_2}":
+        "…Wh-What should I do?{#ch15_3_c_646_2}":
             jump ch15_3_scene_649
-        "If it comes to this!{#ch15_3_c_646_3}":
+        "Then there's only one thing for it!{#ch15_3_c_646_3}":
             jump ch15_3_scene_650
 
 label ch15_3_scene_648:
@@ -313,7 +313,7 @@ label ch15_3_scene_648:
     # キュルケ：じゃ、ぜーったいいや！  [voice 3787]
     $ show_sprites(("k 1 sad", "m 1 sad"))
     voice "ch15_k_025"
-    k "Then abso-lutely no!{#ch15_k_025}"
+    k "Then no way! Not ever!{#ch15_k_025}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     image=+405, level=154, dir=1B]
@@ -349,7 +349,7 @@ label ch15_3_scene_649:
     # サイト：そうだ。
     $ show_sprites(("k 1 sad", "s 2 happy"))
     voice "ch15_s_092"
-    s "Right. Here, Kirche—{#ch15_s_092}"
+    s "I've got it. Hey, Kirche…{#ch15_s_092}"
 
     # サイト：このお薬飲んだら、後で抱っこしてあげるぞー。  [voice 13107]
     voice "ch15_s_093"
@@ -378,7 +378,7 @@ label ch15_3_scene_649:
     # ルイズ：あ……つい……。  [voice 7119]
     $ show_sprites(("l 3 shy", "s 2 sad"))
     voice "ch15_l_071"
-    l "Ah… I spoke too soon.{#ch15_l_071}"
+    l "Oh… That just slipped out.{#ch15_l_071}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
@@ -402,7 +402,7 @@ label ch15_3_scene_650:
     # サイト：こうなったら！  [voice 13109]
     $ show_sprites(("k 1 sad", "s 2 angry"))
     voice "ch15_s_095"
-    s "If it comes to this!{#ch15_s_095}"
+    s "Then there's only one thing for it!{#ch15_s_095}"
 
     # サイト：責任は俺が取る。  [voice 13110]
     voice "ch15_s_096"
@@ -524,7 +524,7 @@ label ch15_3_scene_652:
 
     # ルイズ：飲むのよーーッ！  [voice 7126]
     voice "ch15_l_078"
-    l "Drink it already—!{#ch15_l_078}"
+    l "I said drink it!{#ch15_l_078}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay6     image=+682, level=151, dir=1A]
@@ -552,7 +552,7 @@ label ch15_3_scene_652:
     # キュルケ：ル、ルイズおねぇちゃん……ひどい。  [voice 3796]
     $ show_sprites(("k 1 sad",))
     voice "ch15_k_034"
-    k "L-Louise onee-chan… that was mean.{#ch15_k_034}"
+    k "L-Louise… You're mean, sis.{#ch15_k_034}"
 
     # キュルケ：お、おくちが、にがいよぉーーっ！  [voice 3797]
     voice "ch15_k_035"
@@ -630,6 +630,7 @@ label ch15_3_scene_653:
     play sound sfx_0094
     # [LAYER    white    image=+2, level=0]
     $ flash_fx(sprites=("k 1 sad", "s 2 sad"), flash_timing=(1.0, 0.0, 1.0))
+    th "……… …… …{#dupmerge_0023}"
     # [SPRITE   lay16    x=304, y=416]
     # [SPRITE   lay3     hide]
     # [SPRITE   lay5     image=+407, level=154, dir=1B]
@@ -644,7 +645,7 @@ label ch15_3_scene_653:
     # キュルケ：ううっ、まだ頭がボーッとするわ。  [voice 3802]
 
     voice "ch15_k_040"
-    k "Ugh, my head is still spinning.{#ch15_k_040}"
+    k "Ugh, my head's still fuzzy.{#ch15_k_040}"
 
     # サイト：大丈夫か、キュルケ……。  [voice 13117]
     voice "ch15_s_103"
@@ -682,7 +683,7 @@ label ch15_3_scene_653:
     # 味方Ａ：ルイズ・フランソワーズ殿に緊急連絡！
     $ show_sprites(("soldier 1 angry",))
     voice "ch15_soldier_009"
-    soldier "Urgent message for Louise Francoise! Reconquista warships have entered Tristain's defense zone!{#ch15_soldier_009}"
+    soldier "Urgent message for Lady Louise Françoise! Reconquista warships appear to have breached Tristania's defensive perimeter!{#ch15_soldier_009}"
 
     # 味方Ａ：一部、敵部隊は王宮制圧を狙い降下作戦を
     voice "ch15_soldier_010"
@@ -705,7 +706,7 @@ label ch15_3_scene_653:
     # ギーシュ：くそぅ、役者風情と馬鹿にしてたら……。
     $ show_sprites(("l 1 angry", "g 1 angry"))
     voice "ch15_g_001"
-    g "Damn, we wrote them off as mere actors… It was all a play… Weatherly.{#ch15_g_001}"
+    g "Damn it, we dismissed them as a bunch of actors… And it was all an act… Curse that Weatherby!{#ch15_g_001}"
 
     # [SPRITE   lay1     image=+302, level=153, dir=1A]
     # ルイズ：催眠術……役者……芝居……。
@@ -717,7 +718,7 @@ label ch15_3_scene_653:
     # ルイズ：いいわ、あのウェザリーには
     $ show_sprites(("l 3", "g 1 angry"))
     voice "ch15_l_083"
-    l "Fine. I'll make that Weatherly regret this.{#ch15_l_083}"
+    l "Fine. I'll make that Weatherby regret this.{#ch15_l_083}"
 
     stop se1
     # [BGM      bgm      stop=1000]

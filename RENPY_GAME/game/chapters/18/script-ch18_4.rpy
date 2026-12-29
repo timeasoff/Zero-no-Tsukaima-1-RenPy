@@ -105,7 +105,7 @@ label ch18_4_scene_727:
     # サイト：そもそもゼロ戦を動かすには、
     $ show_sprites(("l 1", "s 2"))
     voice "ch18_s_190"
-    s "To fly the Zero Fighter, we need an open space in the first place.{#ch18_s_190}"
+    s "For one thing, the Zero needs plenty of room to take off.{#ch18_s_190}"
 
     # サイト：こんなに兵士が多いようだと、
     voice "ch18_s_191"
@@ -134,7 +134,7 @@ label ch18_4_scene_727:
 
     # ルイズ：だって、わたしは虚無の使い手なのよ。
     voice "ch18_l_138"
-    l "Because I'm the wielder of Void. The legendary mage. That's why I won the last war.{#ch18_l_138}"
+    l "I'm a wielder of the Void. A legendary mage. That's how we won the last war.{#ch18_l_138}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：今回だって……。
@@ -153,7 +153,7 @@ label ch18_4_scene_727:
     # ルイズ：なんで殴るの……？
     $ show_sprites(("l 1 angry", "s 4 angry"))
     voice "ch18_l_140"
-    l "Why did you hit me…? You familiar, you cur—hitting your mistress!{#ch18_l_140}"
+    l "Why did you hit me…? You're just a familiar, a dog! How dare you hit your mistress!?{#ch18_l_140}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：あぁ、殴ったよ。
@@ -169,7 +169,7 @@ label ch18_4_scene_727:
     # ルイズ：貴族だからじゃないわ。
     $ show_sprites(("l 1", "s 2 angry"))
     voice "ch18_l_141"
-    l "It's not because I'm a noble. Unless I use Void, the crisis facing Tristain can't be stopped.{#ch18_l_141}"
+    l "It's not because I'm a noble. Only Void magic can save Tristain from the danger it's facing.{#ch18_l_141}"
 
     # ルイズ：なら、自分ができることをするのは
     voice "ch18_l_142"
@@ -207,7 +207,7 @@ label ch18_4_scene_727:
 
     # サイト：もっと自分のこと、大事に思ってみろよ。
     voice "ch18_s_200"
-    s "Try to value yourself more. Like you always do with me—it's fine to be a selfish Louise.{#ch18_s_200}"
+    s "Take better care of yourself, will you? It's okay to be selfish sometimes. You're always like that with me.{#ch18_s_200}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：サイト……。  [voice 6405]
@@ -267,15 +267,15 @@ label ch18_4_scene_727:
 
     # ルイズ：わたしだって、もっと楽しく生きていたいわよ。
     voice "ch18_l_152"
-    l "I want to live a happier life too. But this is the magic I finally got.{#ch18_l_152}"
+    l "I want to enjoy my life too. But I've finally got magic of my own.{#ch18_l_152}"
 
     # ルイズ：ゼロのルイズ、ゼロのルイズって
     voice "ch18_l_153"
-    l "The Zero Louise, the Zero Louise they mocked me as…{#ch18_l_153}"
+    l "All those years they made fun of me… 'Louise the Zero, Louise the Zero'…{#ch18_l_153}"
 
     # ルイズ：やっと手に入れた、ゼロじゃない初めての
     voice "ch18_l_154"
-    l "This is the first thing I've ever had that isn't zero… sniff, ugh…{#ch18_l_154}"
+    l "And now, at last, there's one thing I'm not a zero at… *sniff*…{#ch18_l_154}"
 
     # サイト：ルイ……  [voice 11880]
     voice "ch18_s_204"
@@ -346,14 +346,14 @@ label ch18_4_scene_728:
 
     # コルベール：いやいや、その剣を向けるのは勘弁して
     voice "ch18_c_014"
-    c "Now, now, surely you can put that sword away, Saito-kun.{#ch18_c_014}"
+    c "Now, now, Saito, would you mind not pointing that sword at me?{#ch18_c_014}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # [SPRITE   lay5     image=+473, level=160, dir=3B]
     # ルイズ：その声……。
     $ show_sprites(("l 1 sad", "s 8 sad"))
     voice "ch18_l_160"
-    l "That voice… Mr. Colbert?{#ch18_l_160}"
+    l "That voice… Professor Colbert?{#ch18_l_160}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -384,11 +384,11 @@ label ch18_4_scene_728:
     # サイト：ところでコルベール先生、よく無事でしたね。  [voice 11885]
     $ show_sprites(("c 1", "s 2"))
     voice "ch18_s_209"
-    s "By the way, professor, you're safe—that's good.{#ch18_s_209}"
+    s "Professor Colbert, I'm glad you made it through all right.{#ch18_s_209}"
 
     # コルベール：オールド・オスマンの要請があり、
     voice "ch18_c_017"
-    c "Old Osmond asked me to find you. I'm glad we met up safely.{#ch18_c_017}"
+    c "Old Osmond asked me to find you. Thank God we've all made it here safely.{#ch18_c_017}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：学院長の？  [voice 11886]
@@ -406,7 +406,7 @@ label ch18_4_scene_728:
     # サイト：えぇ、ガソリンが足りなくて……。
     $ show_sprites(("c 1 sad", "s 4 sad"))
     voice "ch18_s_211"
-    s "Eh, we're short on gasoline… Don't you have a spare, professor?{#ch18_s_211}"
+    s "Yes, we're short on gasoline… Do you have any in reserve, Professor?{#ch18_s_211}"
 
     # コルベール：すみません。
     voice "ch18_c_019"
@@ -446,7 +446,7 @@ label ch18_4_scene_728:
             jump ch18_4_scene_729
         "Louise's room?{#ch18_4_c_728_2}":
             jump ch18_4_scene_730
-        "The professor's lab?{#ch18_4_c_728_3}":
+        "Your lab, Professor?{#ch18_4_c_728_3}":
             jump ch18_4_scene_731
 
 label ch18_4_scene_729:
@@ -469,13 +469,13 @@ label ch18_4_scene_729:
     # ルイズ：そ、そうですミスタ・コルベール。
     $ show_sprites(("c 1 happy", "l 3"))
     voice "ch18_l_163"
-    l "R-Right, Mr. Colbert. Isn't staying inside the academy more dangerous?{#ch18_l_163}"
+    l "R-Right, Professor Colbert. Isn't staying inside the academy more dangerous?{#ch18_l_163}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：おいおい、サイトくんも何度か来てる
     $ show_sprites(("c 1", "l 3"))
     voice "ch18_c_024"
-    c "Come now, Saito-kun has been there several times, haven't you? It's my lab."
+    c "Come now, Saito, you've been there several times yourself. It's my laboratory."
 
     # [SPRITE   lay1     hide]
     # → next scene 732
@@ -515,7 +515,7 @@ label ch18_4_scene_730:
     # コルベール：おいおい、サイトくんも何度か来てる
     $ show_sprites(("c 1", "s 4 sad"))
     voice "ch18_c_025"
-    c "Come now, Saito-kun has been there several times, haven't you? It's my lab."
+    c "Come now, Saito, you've been there several times yourself. It's my laboratory."
 
     # → next scene 732
     jump ch18_4_scene_732
@@ -533,7 +533,7 @@ label ch18_4_scene_731:
     # サイト：まさか、先生の研究室ですか？  [voice 11891]
     $ show_sprites(("c 1 happy", "s 2"))
     voice "ch18_s_215"
-    s "Surely not the professor's lab?{#ch18_s_215}"
+    s "You don't mean your laboratory, Professor?{#ch18_s_215}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
@@ -546,7 +546,7 @@ label ch18_4_scene_731:
     # コルベール：そのとおり。
     $ show_sprites(("c 1", "l 3 sad"))
     voice "ch18_c_026"
-    c "Exactly. Correct, Saito-kun.{#ch18_c_026}"
+    c "Exactly. Well done, Saito.{#ch18_c_026}"
     $ tndl(30)
 
     # [SPRITE   lay1     hide]
@@ -564,26 +564,26 @@ label ch18_4_scene_732:
     # サイト：え、でもコルベール先生の研究室って校舎の中
     $ show_sprites(("c 1", "s 4 angry"))
     voice "ch18_s_216"
-    s "Eh, but the professor's lab is pretty deep inside the school building… We'll be spotted, won't we?{#ch18_s_216}"
+    s "But Professor, we'd have to go halfway through the building to get to your lab… Won't the enemy spot us?{#ch18_s_216}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：そうだな、確かに正規のルートを通っていったら
     voice "ch18_c_027"
-    c "True, the official route would be dangerous. Yes, the official route is dangerous.{#ch18_c_027}"
+    c "Yes, taking the usual route would be dangerous. The usual route, that is.{#ch18_c_027}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ミスタ・コルベール……まさか。  [voice 6427]
     $ show_sprites(("c 1", "l 1"))
     voice "ch18_l_166"
-    l "Mr. Colbert… surely not.{#ch18_l_166}"
+    l "Professor Colbert… surely not.{#ch18_l_166}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：ご案内するよ、ミス・ヴァリエールに
     $ show_sprites(("c 1 happy",))
     voice "ch18_c_028"
-    c "Allow me to guide you, Miss Valliere and Saito-kun. This is… the shortcut to my lab.{#ch18_c_028}"
+    c "Miss Vallière, Saito, allow me to show you… a shortcut to my laboratory.{#ch18_c_028}"
 
     # [BGM      bgm      stop=1000]
 
@@ -615,7 +615,7 @@ label ch18_4_scene_732:
     # コルベール：これこそがこのコルベールに、
     $ show_sprites(("c 1",))
     voice "ch18_c_029"
-    c "This is exactly why I'm called the ever-appearing Colbert, you two.{#ch18_c_029}"
+    c "And that, you two, is how I earned the nickname 'Colbert the Elusive'!{#ch18_c_029}"
 
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：さぁ、いざゆかん。
@@ -679,7 +679,7 @@ label ch18_4_scene_733:
 
     # コルベール：ほぼ唯一の例外と言えるのがこの場所だがね。  [voice 1092]
     voice "ch18_c_033"
-    c "The only exception is this place, more or less.{#ch18_c_033}"
+    c "This room is practically the only exception.{#ch18_c_033}"
 
     # コルベール：この研究室は、学院からはかなり離れた
     voice "ch18_c_034"
@@ -732,7 +732,7 @@ label ch18_4_scene_733:
 
     # コルベール：物事を見かけだけで判断してはいけないよ、
     voice "ch18_c_038"
-    c "Don't judge by appearances, Miss Valliere. That goes for your familiar too.{#ch18_c_038}"
+    c "You shouldn't judge by appearances, Miss Vallière. That goes for your familiar too.{#ch18_c_038}"
 
     # ルイズ：え、えぇ……まぁ。  [voice 6433]
     voice "ch18_l_172"
@@ -746,7 +746,7 @@ label ch18_4_scene_733:
     $ dissolve_fx("mouse_2", type="cg")
     # コルベール：この使い魔……モートソグニルを
     voice "ch18_c_040"
-    c "I was entrusted with this familiar—Mortosgnir.{#ch18_c_040}"
+    c "He entrusted me with his familiar, Mótsognir.{#ch18_c_040}"
 
     # コルベール：それから、彼を通じて学院長室に軟禁されてる
     voice "ch18_c_041"
@@ -777,27 +777,27 @@ label ch18_4_scene_733:
     # コルベール：さて、重要なのはここからだ。
     $ show_sprites(("c 1 angry",))
     voice "ch18_c_042"
-    c "Now, here's the important part. Weatherly's target is the Void mage and her familiar…{#ch18_c_042}"
+    c "Now, here's the important part. Weatherby's target is the Void mage and her familiar…{#ch18_c_042}"
 
     # コルベール：つまりミス・ヴァリエールとサイトくんについて
     voice "ch18_c_043"
-    c "In other words, information on Miss Valliere and Saito-kun, and probably capturing you both.{#ch18_c_043}"
+    c "That is, she wants information on you, Miss Vallière, and you, Saito. She probably wants to capture you both as well.{#ch18_c_043}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：さらに、学院が収集した
     $ show_sprites(("c 1",))
     voice "ch18_c_044"
-    c "Plus, seizing the magic items the academy has collected and learning how to use them.{#ch18_c_044}"
+    c "She also wants to seize the academy's collection of magical items and learn what they do and how to use them.{#ch18_c_044}"
 
     # コルベール：オールド・オスマンはウェザリーの
     voice "ch18_c_045"
-    c "Old Osmond has steadfastly refused all of Weatherly's demands.{#ch18_c_045}"
+    c "Old Osmond has steadfastly refused all of Weatherby's demands.{#ch18_c_045}"
 
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：それに対してウェザリーは、
     $ show_sprites(("c 1 angry",))
     voice "ch18_c_046"
-    c "In response, Weatherly threatens to wipe out everyone inside the academy, teachers and students alike, whether they resist or not. {#ch18_c_046}"
+    c "In response, Weatherby threatens to wipe out everyone inside the academy, teachers and students alike, whether they resist or not. {#ch18_c_046}"
 
     # コルベール：無論その手段はアキナくんの爆弾と、
     voice "ch18_c_047"
@@ -807,7 +807,7 @@ label ch18_4_scene_733:
     # コルベール：聞くところによると、王都トリスタニアの方
     $ show_sprites(("c 1 sad",))
     voice "ch18_c_048"
-    c "I hear the capital, Tristain, is in terrible shape too—street fighting, the approaching Reconquista fleet.{#ch18_c_048}"
+    c "I hear there's trouble in the capital, Tristania, too. Fighting in the streets, the Reconquista fleet closing in…{#ch18_c_048}"
 
     # コルベール：これでは、支援は期待できないだろう。
     voice "ch18_c_049"
@@ -817,7 +817,7 @@ label ch18_4_scene_733:
     # コルベール：そこで、今回、わたしは今回の事件を
     $ show_sprites(("c 1",))
     voice "ch18_c_050"
-    c "So I'd like to take charge of this incident myself.{#ch18_c_050}"
+    c "So let me sum up where things stand.{#ch18_c_050}"
 
     # [SPRITE   lay9     x=-96, y=0]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -832,11 +832,11 @@ label ch18_4_scene_733:
 
     # コルベール：さらに作戦指揮官であるウェザリーと、
     voice "ch18_c_052"
-    c "Then, neutralizing and restraining Weatherly—the operation's commander—and Akina.{#ch18_c_052}"
+    c "Then, neutralizing and restraining Weatherby—the operation's commander—and Akina.{#ch18_c_052}"
 
     # コルベール：学院内に仕掛けられた爆弾の無効化も
     voice "ch18_c_053"
-    c "Disarming the bombs planted around the academy is also pending, but probably only Akina can handle them.{#ch18_c_053}"
+    c "We also need to disarm the bombs around the academy. But I suspect only Akina can set them off.{#ch18_c_053}"
 
     # コルベール：彼女を拘束すれば爆弾の脅威は消える。  [voice 1113]
     voice "ch18_c_054"
@@ -883,7 +883,7 @@ label ch18_4_scene_733:
     # コルベール：ん？
     $ show_sprites(("l 3", "c 1 angry"))
     voice "ch18_c_058"
-    c "Hm? Miss Valliere, you just said…{#ch18_c_058}"
+    c "Hm? What was that, Miss Vallière?{#ch18_c_058}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：あの戦艦は、わたしが引き受けます。  [voice 6436]
@@ -910,7 +910,7 @@ label ch18_4_scene_733:
 
     # ルイズ：いかがでしょうか？
     voice "ch18_l_178"
-    l "What do you think, Mr. Colbert?{#ch18_l_178}"
+    l "What do you think, Professor Colbert?{#ch18_l_178}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
@@ -922,9 +922,9 @@ label ch18_4_scene_733:
     menu:
         "No, that's a bit much…{#ch18_4_c_733_1}":
             jump ch18_4_scene_734
-        "What is Louise going to use?{#ch18_4_c_733_2}":
+        "What are you going to use, Louise?{#ch18_4_c_733_2}":
             jump ch18_4_scene_735
-        "Oh, even I don't get it{#ch18_4_c_733_3}":
+        "I-I'm not sure myself{#ch18_4_c_733_3}":
             jump ch18_4_scene_736
 
 label ch18_4_scene_734:
@@ -1080,11 +1080,11 @@ label ch18_4_scene_737:
 
     # コルベール：ウェザリーのことだ。  [voice 1120]
     voice "ch18_c_061"
-    c "About Weatherly.{#ch18_c_061}"
+    c "About Weatherby.{#ch18_c_061}"
 
     # サイト：ウェザリーの？  [voice 11911]
     voice "ch18_s_236"
-    s "Weatherly?{#ch18_s_236}"
+    s "Weatherby?{#ch18_s_236}"
 
     # コルベール：学院長室の中で、おかしな音が聞こえた
     voice "ch18_c_062"
@@ -1094,7 +1094,7 @@ label ch18_4_scene_737:
     # コルベール：実はだね、ウェザリーは心を操る
     $ show_sprites(("c 1 angry", "s 2 sad"))
     voice "ch18_c_063"
-    c "The truth is, Weatherly seems to be a user of mind-controlling magic. She controls hearts through sound.{#ch18_c_063}"
+    c "Weatherby seems to have mastered a form of mind control. Apparently, she uses sound to bend people to her will.{#ch18_c_063}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：催眠術、みたいなものですか？  [voice 11912]
@@ -1106,11 +1106,11 @@ label ch18_4_scene_737:
     # コルベール：わたしも見たことがない魔法だがね。
     $ show_sprites(("c 1", "s 4 sad"))
     voice "ch18_c_064"
-    c "It's magic I've never seen before. Probably unique to Weatherly.{#ch18_c_064}"
+    c "It's magic I've never seen before. Probably unique to Weatherby.{#ch18_c_064}"
 
     # コルベール：アキナくんだったかな？
     voice "ch18_c_065"
-    c "And Akina-kun? She must be controlling Haruna-kun in a similar way.{#ch18_c_065}"
+    c "Akina, was it? She must be using a similar method to control Haruna.{#ch18_c_065}"
 
     # サイト：何か対抗する方法はないんですか？  [voice 11913]
     voice "ch18_s_238"
@@ -1140,7 +1140,7 @@ label ch18_4_scene_737:
     # コルベール：この耳栓をつけていれば、ウェザリーが
     $ show_sprites(("c 1", "l 1 sad"))
     voice "ch18_c_068"
-    c "With these in, Weatherly's magic will be nullified when she tries it.{#ch18_c_068}"
+    c "As long as you're wearing these, they'll neutralize that spell if Weatherby tries it on you.{#ch18_c_068}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -1167,7 +1167,7 @@ label ch18_4_scene_737:
 
     # コルベール：操ることはできなくても、
     voice "ch18_c_071"
-    c "Even if we stop the control, removing the personality created in her mind won't be easy.{#ch18_c_071}"
+    c "Even if we break the spell, it won't be easy to get rid of the other personality created in her mind.{#ch18_c_071}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：そうですか……。  [voice 11916]
@@ -1183,14 +1183,14 @@ label ch18_4_scene_737:
 
     # コルベール：モートソグニルによれば、あの２人は未だ
     voice "ch18_c_073"
-    c "According to Mortosgnir, those two haven't been captured yet.{#ch18_c_073}"
+    c "According to Mótsognir, neither of them has been captured yet.{#ch18_c_073}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ミスタ・コルベール。
     $ show_sprites(("c 1", "l 1"))
     voice "ch18_l_187"
-    l "Mr. Colbert, thank you for your efforts.{#ch18_l_187}"
+    l "Professor Colbert, thank you for your efforts.{#ch18_l_187}"
 
     # コルベール：うむ。
     voice "ch18_c_074"
@@ -1217,7 +1217,7 @@ label ch18_4_scene_738:
     th "In the end, our plan to retake the academy was set for just after dawn.{#ch18_s_242}"
 
     # サイト：（敵兵士達の動きも鈍いと思われることと、
-    th "The enemy soldiers would be slower then, and Louise wanted to reach the capital as soon as possible.{#ch18_s_243}"
+    th "We figured the enemy soldiers would be slower to react then, and Louise wanted to rush to the capital as soon as possible.{#ch18_s_243}"
 
     # サイト：（というわけで、俺達は明日に備えて
     th "So we decided to turn in early to prepare for tomorrow—but…{#ch18_s_244}"
@@ -1320,7 +1320,7 @@ label date_louise_ch18_4:
     s "Don't shout. If the enemy's patrolling nearby, what are we supposed to do?{#ch18_s_253}"
     # ルイズ：ふぁ、ふぁいと……？ぷ、ぷふぁっ……！  [voice 4790]
     voice "ch18_l_190"
-    l "Mm… fight…? Pf, pfft…!{#ch18_l_190}"
+    l "S-Saito…? Mmph…!{#ch18_l_190}"
     # [SPRITE lay1 image=+339]
     # ルイズ：い、いきなり何すんのよ！口をふさがれた時は本気で心臓が止まるかって思ったんだからね！！  [voice 4791]
     $ show_sprites(("l 3 angry", "s 2 angry"))
@@ -1330,7 +1330,7 @@ label date_louise_ch18_4:
     # サイト：それは悪かったよ。でも、声かけたら思いきり叫ぶから……。  [voice 8913]
     $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch18_s_254"
-    s "Sorry about that. But if I called out to you, you'd scream at the top of your lungs…{#ch18_s_254}"
+    s "Sorry. But I called your name and you started screaming your head off…{#ch18_s_254}"
     # ルイズ：誰もいない夜の森の中を歩いてて背後から名前呼ばれて、びっくりしない人間がいたら顔を拝んでみたいわよ。  [voice 4792]
     voice "ch18_l_192"
     l "If there's anyone who wouldn't jump out of their skin when someone calls their name from behind in an empty forest at night, I'd like to see their face.{#ch18_l_192}"
@@ -1377,7 +1377,7 @@ label date_louise_ch18_4:
             # ルイズ：な、なんかさりげなくひどいこと言うわね。わたしはいたって冷静よ。ただ……。  [voice 4795]
             $ show_sprites(("l 3", "s 4 sad"))
             voice "ch18_l_195"
-            l "W-What a casually cruel thing to say. I'm perfectly calm. It's just…{#ch18_l_195}"
+            l "H-Hey, you make it sound like I lost my temper! I'm perfectly calm. It's just…{#ch18_l_195}"
             # [SPRITE lay5 image=+407]
             # サイト：ただ？  [voice 8918]
             $ show_sprites(("l 3", "s 2 sad"))
@@ -1445,12 +1445,12 @@ label date_louise_ch18_4:
     s "…{#ch18_s_263}"
     # ルイズ：初めての虚無の魔法。それも失敗は絶対に許されない……。  [voice 4801]
     voice "ch18_l_201"
-    l "My first use of Void magic. And failure is absolutely not an option…{#ch18_l_201}"
+    l "I've never cast this Void spell before. And I can't afford to fail…{#ch18_l_201}"
     # [SPRITE lay1 image=+308]
     # ルイズ：わたし、ちょっと前までは『ゼロのルイズ』だったのよ！  [voice 4802]
     $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch18_l_202"
-    l "Until just recently, I was 'Zero Louise'!{#ch18_l_202}"
+    l "Until just recently, I was 'Louise the Zero'!{#ch18_l_202}"
     # ルイズ：何にもできない、何の取り柄もないからっぽのルイズ。  [voice 4803]
     voice "ch18_l_203"
     l "Louise the zero—good for nothing, with no talent at all.{#ch18_l_203}"
@@ -1463,7 +1463,7 @@ label date_louise_ch18_4:
     # ルイズ：学院のみんなやトリスタニアを救えるのか、レコン・キスタと渡り合えるのかってね。  [voice 4805]
     $ show_sprites(("l 3 sad", "s 2 sad"))
     voice "ch18_l_205"
-    l "Asking whether I can save everyone at the academy and Tristain—whether I can stand up to Reconquista.{#ch18_l_205}"
+    l "She asks if I can really save everyone at the academy and all of Tristania. If I can stand up to the Reconquista.{#ch18_l_205}"
     # ルイズ：女王陛下のことも気になるし……。はぁ。  [voice 4806]
     voice "ch18_l_206"
     l "And I'm worried about Her Majesty too… Haaah.{#ch18_l_206}"
@@ -1484,7 +1484,7 @@ label date_louise_ch18_4:
     l "What's that supposed to mean! Can't you say something nicer—some real comfort or encouragement?{#ch18_l_208}"
     # サイト：今ここにいるのが俺じゃなくて、こないだの劇の王子さまみたいな奴だったら、そーゆーことも言えたかもな。  [voice 8924]
     voice "ch18_s_265"
-    s "If it weren't me here, but some guy like the prince from that play the other day, maybe I could say stuff like that.{#ch18_s_265}"
+    s "If you had someone like the prince from that play here instead of me, maybe he'd know what to say.{#ch18_s_265}"
     # [SPRITE lay5 image=+402]
     # サイト：朝焼け色の髪をした、ボクの小さなご主人様。いつでも勝利の女神はきみのそばにひかえているよ。  [voice 8925]
     $ show_sprites(("s 2",))
@@ -1497,7 +1497,7 @@ label date_louise_ch18_4:
     s "After all, your beauty commands everything around you.{#ch18_s_267}"
     # サイト：たとえきみの美しさに嫉妬しているものでさえも……って。  [voice 8927]
     voice "ch18_s_268"
-    s "Even the things that envy your beauty… or something.{#ch18_s_268}"
+    s "Even those who envy your beauty… or something like that.{#ch18_s_268}"
     # [SPRITE lay5 image=+403] / [SPRITE lay1 image=+304]
     # ルイズ：ぶ、ぶはははははははははっ！なよそれなよそれなよそれ～っ！！あははははははっ、ひーっ、ひーっ……。  [voice 4809]
     $ show_sprites(("l 1 happy", "s 2 happy"))
@@ -1561,7 +1561,7 @@ label date_louise_ch18_4:
     # ルイズ：いこ、サイト。ミスタ・コルベールの部屋まで送らせてあげる。光栄に思いなさいよね。  [voice 4816]
     $ show_sprites(("l 3 shy", "s 2 shy"))
     voice "ch18_l_216"
-    l "Come on, Saito. I'll have you escorted to Mr. Colbert's room. You should be honored.{#ch18_l_216}"
+    l "Come on, Saito. I'll let you walk me back to Professor Colbert's room. Consider it an honor.{#ch18_l_216}"
     # [SPRITE lay5 image=+401]
     # サイト：お、おぅ……。  [voice 8934]
     voice "ch18_s_275"

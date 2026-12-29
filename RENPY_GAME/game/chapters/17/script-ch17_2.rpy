@@ -42,7 +42,7 @@ label ch17_2_scene_685:
 
     # アンリエッタ：ルイズ……これはお友達としてではなく、
     voice "ch17_h_024"
-    h "Louise… This isn't as a friend, but as the Queen of Tristain that I ask. Is that all right?{#ch17_h_024}"
+    h "Louise… I'm asking you this as Queen of Tristain, not as your friend. Do you understand?{#ch17_h_024}"
 
     # ルイズ：も、もちろんです！
     voice "ch17_l_030"
@@ -50,7 +50,7 @@ label ch17_2_scene_685:
 
     # アンリエッタ：ルイズ、今の軍議を見てもらえれば分かるとは
     voice "ch17_h_025"
-    h "Louise, as you saw in the council, Tristain is in a critical situation.{#ch17_h_025}"
+    h "Louise, as you saw at the war council, Tristain is in grave danger.{#ch17_h_025}"
 
     # ルイズ：はい。  [voice 6292]
     voice "ch17_l_031"
@@ -62,7 +62,7 @@ label ch17_2_scene_685:
 
     # ルイズ：わたしの……。
     voice "ch17_l_032"
-    l "My… Void power, you mean.{#ch17_l_032}"
+    l "My power… You mean the power of the Void.{#ch17_l_032}"
 
     # アンリエッタ：そして、使い魔さん……。
     voice "ch17_h_027"
@@ -80,24 +80,24 @@ label ch17_2_scene_685:
 
     # アンリエッタ：あなたが持つガンダールヴの力は、
     voice "ch17_h_029"
-    h "I hear the power of Gandalf you wield is meant to protect your contract's mistress during spellcasting.{#ch17_h_029}"
+    h "I'm told that as Gandálfr, you have the power to protect the mage you're bound to while she casts her spells.{#ch17_h_029}"
 
     # アンリエッタ：ルイズと使い魔さんの力、
     voice "ch17_h_030"
-    h "Could you lend Louise's and your power to me?{#ch17_h_030}"
+    h "Louise, will you and your familiar lend me your strength?{#ch17_h_030}"
 
     # [SPRITE   lay1     hide]
     # ルイズ：姫、さま……。  [voice 6294]
     voice "ch17_l_033"
-    l "Pri-ness…{#ch17_l_033}"
+    l "Princess…{#ch17_l_033}"
 
     # アンリエッタ：ルイズ……わたくしはあなたを、この世で
     voice "ch17_h_031"
-    h "Louise… I think of you as my only precious friend in this world. But…{#ch17_h_031}"
+    h "Louise… You're the only true friend I have in this world. And yet…{#ch17_h_031}"
 
     # アンリエッタ：許してください。
     voice "ch17_h_032"
-    h "Forgive me. For sending you, my dear friend, to the battlefield as a tool of war.{#ch17_h_032}"
+    h "Forgive me for sending you into battle, for using you as a weapon of war.{#ch17_h_032}"
 
     # ルイズ：……。  [voice 6295]
     voice "ch17_l_034"
@@ -142,7 +142,7 @@ label ch17_2_scene_686:
 
     # ルイズ：姫さまがここまでおっしゃってるのに、
     voice "ch17_l_036"
-    l "Even after she said all that, you won't respond?"
+    l "After everything the princess just said, are you really going to turn her down?"
 
     # → next scene 689
     jump ch17_2_scene_689
@@ -177,13 +177,13 @@ label ch17_2_scene_687:
 
     # サイト：こんなご主人様だけど……。
     voice "ch17_s_047"
-    s "Even with such a mistress… It seems my role is to protect you, no matter what.{#ch17_s_047}"
+    s "My mistress may be a handful… but it looks like it's my job to protect her.{#ch17_s_047}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：だ、誰が『こんな』なのよっ！  [voice 6299]
     $ show_sprites(("l 1 angry", "s 1"))
     voice "ch17_l_038"
-    l "Who are you calling 'such'!{#ch17_l_038}"
+    l "Wh-Who are you calling a handful?!{#ch17_l_038}"
     $ tndl(-40)
 
     # → next scene 689
@@ -221,7 +221,7 @@ label ch17_2_scene_688:
     # ルイズ：姫さまがここまでおっしゃってるのに、
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch17_l_040"
-    l "Even after she said all that, you won't respond?"
+    l "After everything the princess just said, are you really going to turn her down?"
 
     # → next scene 689
     jump ch17_2_scene_689
@@ -248,7 +248,7 @@ label ch17_2_scene_689:
     # サイト：虚無の魔法使いとかいっても、
     $ show_sprites(("l 3", "s 3"))
     voice "ch17_s_051"
-    s "And even if you call her a Void mage, she runs out of mental energy instantly.{#ch17_s_051}"
+    s "She may be a Void mage, but she burns through her willpower in no time.{#ch17_s_051}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：……。  [voice 6302]
@@ -260,17 +260,17 @@ label ch17_2_scene_689:
     # サイト：炊事洗濯がまるで駄目なうえに、
     $ show_sprites(("l 1 angry", "s 3 happy"))
     voice "ch17_s_052"
-    s "She can't cook or clean at all, and she's hopeless at everyday magic.{#ch17_s_052}"
+    s "She can't cook or do laundry, and she's hopeless at everyday magic.{#ch17_s_052}"
 
     # サイト：そのくせ食べることだけが一人前と
     voice "ch17_s_053"
-    s "And yet she's only a prodigy when it comes to eating…{#ch17_s_053}"
+    s "The one thing she can do as well as anyone is eat…{#ch17_s_053}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：サ～～～イ～～～～～トぉ～～～～～！  [voice 6303]
     $ show_sprites(("l 3 angry", "s 3 happy"))
     voice "ch17_l_042"
-    l "SAAAI TOOOO!{#ch17_l_042}"
+    l "Saaaaitoooo!{#ch17_l_042}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -307,7 +307,7 @@ label ch17_2_scene_689:
 
     # アンリエッタ：ふふっ……くすくす……。  [voice 612]
     voice "ch17_h_033"
-    h "Fufu… hehe…{#ch17_h_033}"
+    h "Hehe… Hee hee…{#ch17_h_033}"
 
     # ルイズ：……？  [voice 6305]
     voice "ch17_l_044"
@@ -315,7 +315,7 @@ label ch17_2_scene_689:
 
     # アンリエッタ：ふふふっ……安心しました。
     voice "ch17_h_034"
-    h "Fufufu… I'm relieved. If you two are this close… Surely, it'll be all right.{#ch17_h_034}"
+    h "Hehe… What a relief. If you two get along this well… I'm sure you'll be fine.{#ch17_h_034}"
 
     # [EVENT_CG event    image=+214, level=80]
     $ dissolve_fx("ready_to_blow_2", type="cg")
@@ -350,16 +350,16 @@ label ch17_2_scene_690:
     th "Having accepted the Princess's request, Louise and I hurried back to the academy.{#ch17_s_055}"
 
     # サイト：（空中艦隊を相手にするには、
-    th "To fight the aerial fleet, we need the Zero Fighter—but it's at the academy now.{#ch17_s_056}"
+    th "We'll need the Zero to take on the enemy fleet, and it's back at the academy.{#ch17_s_056}"
 
     # サイト：（ただし、学院に戻るためには、
-    th "But to get back to the academy, we have to slip through the enemy's net of cannons.{#ch17_s_057}"
+    th "But to get there, we'll have to slip through the ring of enemy batteries.{#ch17_s_057}"
 
     # サイト：（さすがにずっと砲撃していられるほど、
     th "Surely they don't have enough ammo to keep shelling forever.{#ch17_s_058}"
 
     # サイト：（その隙ができるであろう
-    th "We decided to escape at dawn, when there'd be a gap.{#ch17_s_059}"
+    th "We decided to make a break for it at dawn, when there should be a lull in the shelling.{#ch17_s_059}"
 
     # サイト：（まずは明日の脱出行にそなえて、
     th "First, let's rest up for tomorrow's escape…{#ch17_s_060}"
@@ -403,7 +403,7 @@ label ch17_2_scene_690:
     # サイト：ああ、さっき兵士に聞いたよ。
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch17_s_063"
-    s "Yeah, I heard from a soldier. We break through the encirclement, head to the academy, then fly the Zero Fighter. That's the plan, right?{#ch17_s_063}"
+    s "Yeah, a soldier told me. We'll break through their lines, get back to the academy and take off in the Zero, right?{#ch17_s_063}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なぁ……ルイズ。  [voice 11754]
@@ -443,7 +443,7 @@ label ch17_2_scene_691:
     # ルイズ：そんなこと、わたしに聞かないでよ。
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch17_l_050"
-    l "Don't ask me. You were with Saito the whole time. How would I know? {#ch17_l_050}"
+    l "How should I know? I've been with you the whole time, Saito.{#ch17_l_050}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：い、いやそれは分かってるんだけどさ。
@@ -483,7 +483,7 @@ label ch17_2_scene_692:
     # ルイズ：な……！
     $ show_sprites(("l 3 angry", "s 3 happy"))
     voice "ch17_l_052"
-    l "Wha—! What is this familiar saying to his mistress!?{#ch17_l_052}"
+    l "Wh-What?! Is that any way for a familiar to speak to his mistress?!{#ch17_l_052}"
     $ tndl(-40)
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -494,7 +494,7 @@ label ch17_2_scene_692:
 
     # サイト：虚無の魔法もいいけど、使う場面が来る前に
     voice "ch17_s_070"
-    s "Void magic is fine, but if it's all over before you even get to use it, there's no help for it.{#ch17_s_070}"
+    s "Void magic won't do you much good if they get you before you can use it.{#ch17_s_070}"
 
     # → next scene 694
     jump ch17_2_scene_694
@@ -527,7 +527,7 @@ label ch17_2_scene_693:
     # サイト：だよ、な。
     $ show_sprites(("l 3", "s 3 sad"))
     voice "ch17_s_072"
-    s "Right. Against the enemy fleet, my Zero Fighter alone won't be enough.{#ch17_s_072}"
+    s "Right… My Zero alone won't stand a chance against their fleet.{#ch17_s_072}"
 
     # → next scene 694
     jump ch17_2_scene_694
@@ -570,7 +570,7 @@ label ch17_2_scene_694:
     # ルイズ：今わたしとあんたがしなくちゃならないのは、
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch17_l_058"
-    l "What we have to do now is one: get back to the academy at any cost. Two: fight to defend this city.{#ch17_l_058}"
+    l "We've got two things to do. First, get back to the academy at any cost. Second, fight to protect the capital.{#ch17_l_058}"
 
     # ルイズ：今はそれだけ考えればいいの。
     voice "ch17_l_059"
@@ -582,7 +582,7 @@ label ch17_2_scene_694:
 
     # ルイズ：おやすみ。
     voice "ch17_l_060"
-    l "Good night. Sleep well today.{#ch17_l_060}"
+    l "Good night. Make sure you get plenty of sleep.{#ch17_l_060}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     x=64, y=0]
@@ -646,7 +646,7 @@ label ch17_2_scene_695:
     # Текст пунктов — адаптация интерфейса: в PS2 dateItem задаёт только girl
     # и сцену, подписей пунктов в источнике нет (см. reports/log.md).
     menu:
-        "Stay up a little longer with Louise{#ch17_3_c_695_1}":
+        "Talk to Louise for a while{#ch17_3_c_695_1}":
             jump date_louise_ch17_3
         "Go to sleep{#ch17_3_c_695_2}":
             jump ch18
@@ -742,7 +742,7 @@ label date_louise_ch17_3:
     # だったら、頼んで俺は他の部屋に寝るって。  [voice 8886]
     $ show_sprites(("l 4 angry", "s 5 angry"))
     voice "ch17.3_s_005"
-    s "What are you saying!? Then just tell me to sleep in another room.{#ch17.3_s_005}"
+    s "What are you talking about?! In that case, I'll ask for another room!{#ch17.3_s_005}"
 
     # ルイズ：駄目！  [voice 4773]
     voice "ch17.3_l_005"
@@ -752,7 +752,7 @@ label date_louise_ch17_3:
     # サイト：駄目って……。  [voice 8887]
     $ show_sprites(("l 4 angry", "s 5 sad"))
     voice "ch17.3_s_006"
-    s "No, I mean…{#ch17.3_s_006}"
+    s "What do you mean, no…?{#ch17.3_s_006}"
 
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # ルイズ：ご主人様の命令は絶対なの。
@@ -760,7 +760,7 @@ label date_louise_ch17_3:
     # なんなら一緒のベッドでも許してあげる。  [voice 4774]
     $ show_sprites(("l 4", "s 5 sad"))
     voice "ch17.3_l_006"
-    l "A mistress's orders are absolute. Stay in this room. If you want, I'll even allow you into my bed.{#ch17.3_l_006}"
+    l "Your mistress's orders are absolute. You're sleeping here. I'll even let you share the bed if you like.{#ch17.3_l_006}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -839,7 +839,7 @@ label ch17_3_scene_1195:
     # サイト：むかーし、むかし。
     # うさぎと亀がいました。  [voice 8893]
     voice "ch17.3_s_012"
-    s "Once upon a time. There lived a hare and a tortoise.{#ch17.3_s_012}"
+    s "Once upon a time, there lived a hare and a tortoise.{#ch17.3_s_012}"
 
     # サイト：２人はいつも仲が悪く喧嘩ばかりを
     # していました。  [voice 8894]
@@ -894,12 +894,12 @@ label ch17_3_scene_1196:
     # こういう時は、女の子を楽しませるのが、
     # 基本でしょ？  [voice 4781]
     voice "ch17.3_l_013"
-    l "No atmosphere. This is when you're supposed to entertain a girl, isn't it?{#ch17.3_l_013}"
+    l "You've ruined the mood. Surely you know you're supposed to cheer a girl up at a time like this?{#ch17.3_l_013}"
 
     # サイト：基本でしょって言われても……。
     # なんでもいいって言ったのはルイズだろ？  [voice 8899]
     voice "ch17.3_s_018"
-    s "You can't just say 'it's the basics'… You're the one who said anything was fine, Louise.{#ch17.3_s_018}"
+    s "How was I supposed to know? You said anything would do, Louise.{#ch17.3_s_018}"
 
     # ルイズ：うるさいうるさい！
     # サイト、他の話をしなさい！  [voice 4782]
@@ -930,12 +930,12 @@ label ch17_3_scene_1197:
 
     # ルイズ：うーん、あまりないような……。  [voice 4783]
     voice "ch17.3_l_015"
-    l "Hmm, I don't think you have…{#ch17.3_l_015}"
+    l "Hmm… Not much, I don't think…{#ch17.3_l_015}"
 
     # サイト：じゃ、ちょうどいいや。
     # 俺の国のことについて話してやるよ。  [voice 8902]
     voice "ch17.3_s_021"
-    s "Then this is a good chance. I'll tell you all about my home.{#ch17.3_s_021}"
+    s "Perfect. Let me tell you about my country, then.{#ch17.3_s_021}"
 
     # ルイズ：分かった。
     # お願い。  [voice 4784]
@@ -991,7 +991,7 @@ label ch17_3_scene_1198:
     # サイト：ふぅ、やっと寝てくれたか。
     # やっぱり明日が不安なのかな？  [voice 8906]
     voice "ch17.3_s_025"
-    s "Phew, she's finally asleep. She must be worried about tomorrow.{#ch17.3_s_025}"
+    s "Whew, she's finally asleep. I wonder if tomorrow's been weighing on her mind after all.{#ch17.3_s_025}"
 
     # サイト：さぁって、俺は床に寝るとしますか。
     # さすがに同じベッドってわけにも

@@ -121,7 +121,7 @@ label ch18_3_scene_717:
     # キュルケ：縁起でもない……。
     $ show_sprites(("k 4 happy", "t 1"))
     voice "ch18_k_v3327"
-    k "Don't say such things… The slight-fever and snow-gale combo is invincible. Right, Tabitha?{#ch18_k_033}"
+    k "Don't jinx it… Kirche the Ardent and Tabitha the Snowstorm are unbeatable together. Right, Tabitha?{#ch18_k_033}"
 
     # [LAYER    lay0     image=+590, level=154, dir=1A]
     # タバサ：……。
@@ -156,11 +156,11 @@ label ch18_3_scene_717:
     # ルイズ：行くわよ、サイト。
     $ show_sprites(("l 1", "s 4 sad"))
     voice "ch18_l_120"
-    l "Let's go, Saito. If you feel sorry toward Kirche and the others…{#ch18_l_120}"
+    l "Come on, Saito. If you feel you owe Kirche and the others something…{#ch18_l_120}"
 
     # ルイズ：一刻も早く、あんたのゼロ戦で
     voice "ch18_l_121"
-    l "Then reach Tristain in your Zero Fighter as fast as you can.{#ch18_l_121}"
+    l "…then get us to Tristania in your Zero as fast as you can.{#ch18_l_121}"
 
     # サイト：あ、あぁ……。  [voice 11848]
     voice "ch18_s_170"
@@ -191,10 +191,10 @@ label ch18_3_scene_718:
     l "Even though we expected it… so many soldiers…{#ch18_l_122}"
 
     # サイト：（ゼロ戦のある広場にたどりついた俺とルイズが
-    th "What Louise and I saw when we reached the plaza with the Zero Fighter…{#ch18_s_172}"
+    th "When Louise and I reached the square where we'd left the Zero, we saw…{#ch18_s_172}"
 
     # サイト：（１０人近いレコン・キスタ兵に囲まれた
-    th "The Zero Fighter surrounded by nearly ten Reconquista soldiers.{#ch18_s_173}"
+    th "…nearly ten Reconquista soldiers surrounding the plane.{#ch18_s_173}"
 
     # デルフリンガー：どうする相棒？  [voice 1324]
     voice "ch18_d_023"
@@ -338,7 +338,7 @@ label ch18_3_scene_723:
 
     # サイト：ゼロ戦を守りながら戦うってのは、
     voice "ch18_s_179"
-    s "Fighting while protecting the Zero Fighter… takes some care.{#ch18_s_179}"
+    s "It's tricky fighting when you have to protect the Zero at the same time…{#ch18_s_179}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：で、肝心のこれは飛ばせそうなの？  [voice 6390]
@@ -368,7 +368,7 @@ label ch18_3_scene_723:
     # サイト：あー、ガソリンっていうのは魔法で言うところの
     $ show_sprites(("l 3 sad", "s 2"))
     voice "ch18_s_182"
-    s "Gasoline is like magic power for magic. Without it, the Zero Fighter won't fly.{#ch18_s_182}"
+    s "Gasoline is to the Zero what willpower is to a mage. Without it, the plane won't fly.{#ch18_s_182}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：つまり、これは役に立たないってことなのね？  [voice 6392]
@@ -380,13 +380,13 @@ label ch18_3_scene_723:
     # サイト：コルベール先生のところに行けば、予備の
     $ show_sprites(("l 1", "s 4 sad"))
     voice "ch18_s_183"
-    s "Colbert-sen might have a spare, but to get there we'd have to cut through the school building…{#ch18_s_183}"
+    s "I think Professor Colbert has some spare fuel, but we'd have to cut through the school building to get there…{#ch18_s_183}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：それ以前に、ミスタ・コルベールが研究室に
     $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch18_l_132"
-    l "And if Mr. Colbert isn't in the lab, we can't get in… Too risky.{#ch18_l_132}"
+    l "And if Professor Colbert isn't in the lab, we can't get in… Too risky.{#ch18_l_132}"
 
     menu:
         "Let's go to the lab{#ch18_3_c_723_1}":

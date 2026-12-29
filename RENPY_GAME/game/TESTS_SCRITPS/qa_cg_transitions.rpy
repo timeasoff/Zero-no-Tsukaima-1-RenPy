@@ -7,7 +7,7 @@ testsuite qa_cg_transitions:
 
         # Chapter 17: shake and flash into CG.
         run Jump("ch17_2_scene_689")
-        advance until "SAAAI TOOOO!" timeout 30.0
+        advance until "Saaaaitoooo!" timeout 30.0
         assert eval (len(store._sprite_slots) == 2)
         advance until "Gyah!" timeout 15.0
         assert eval (store._fx_bg_name == "ready_to_blow" and store._window)
@@ -40,7 +40,7 @@ testsuite qa_cg_transitions:
 
         # Enter an extra directly from a scene with two active character layers.
         run Jump("ch17_2_scene_689")
-        advance until "SAAAI TOOOO!" timeout 30.0
+        advance until "Saaaaitoooo!" timeout 30.0
         assert eval (len(store._sprite_slots) == 2)
         run Jump("sp90_scene_1538")
         advance until "Honestly, my stupid dog has no shame at all" timeout 15.0

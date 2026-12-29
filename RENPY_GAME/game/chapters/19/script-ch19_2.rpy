@@ -30,7 +30,7 @@ label ch19_2_scene_750:
 
     # サイト：ウェザリー達の注意をこっちに向けるため
     voice "ch19_s_287"
-    s "To draw Weatherly's attention our way, yeah?{#ch19_s_287}"
+    s "To draw Weatherby's attention our way, yeah?{#ch19_s_287}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：そして、わたしは例の魔法を使うわ。
@@ -40,7 +40,7 @@ label ch19_2_scene_750:
 
     # ルイズ：サイトは混乱に乗じて、ウェザリーと
     voice "ch19_l_217"
-    l "You'll use the confusion to restrain Weatherly and Akina.{#ch19_l_217}"
+    l "You'll use the confusion to restrain Weatherby and Akina.{#ch19_l_217}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
@@ -69,7 +69,7 @@ label ch19_2_scene_750:
 
     # ルイズ：わたし達も失敗はしないようにするけど、
     voice "ch19_l_220"
-    l "We won't fail either—but you two can't afford to fail.{#ch19_l_220}"
+    l "We'll do our best not to slip up, but you two can't afford any mistakes either.{#ch19_l_220}"
 
     # ルイズ：学院も、ハルナも、両方助けなくちゃ
     voice "ch19_l_221"
@@ -143,7 +143,7 @@ label ch19_2_scene_751:
     # ルイズ：あんたとタバサは、レコン・キスタの兵士や
     $ show_sprites(("l 1 shy", "s 2 sad"))
     voice "ch19_l_226"
-    l "But you and Tabitha have to fight Reconquista's soldiers and Weatherly, don't you?{#ch19_l_226}"
+    l "But you and Tabitha have to fight Reconquista's soldiers and Weatherby, don't you?{#ch19_l_226}"
 
     # ルイズ：別に、タバサがいるし、デルフリンガーも
     voice "ch19_l_227"
@@ -175,7 +175,7 @@ label ch19_2_scene_752:
     # ルイズ：カッコつけてて、やられるんじゃないわよ。
     $ show_sprites(("l 1", "s 4 happy"))
     voice "ch19_l_228"
-    l "Don't act cool and get yourself hurt. You're always missing the important point…{#ch19_l_228}"
+    l "Don't get yourself hurt trying to look cool. You always slip up when it matters most…{#ch19_l_228}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：ホント心配。  [voice 6490]
@@ -241,7 +241,7 @@ label ch19_2_scene_754:
     # ルイズ：ご、ご、ご主人様に向かって、
     $ show_sprites(("l 3 shy", "s 2 angry"))
     voice "ch19_l_232"
-    l "Wh-What are you saying to your mistress, you familiar!{#ch19_l_232}"
+    l "H-How dare you talk to your mistress like that?!{#ch19_l_232}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
@@ -255,13 +255,13 @@ label ch19_2_scene_754:
     # タバサ：動揺。  [voice 15613]
     $ show_sprites(("l 3 shy", "t 4"))
     voice "ch19_t_036"
-    t "Agitation.{#ch19_t_036}"
+    t "Flustered.{#ch19_t_036}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：ち、違うわよ！
     $ show_sprites(("l 1 shy", "t 4"))
     voice "ch19_l_233"
-    l "N-No I'm not! Just because mistress showed a little concern for her familiar doesn't mean I'm pleased!{#ch19_l_233}"
+    l "N-No! Your mistress shows a little concern for you and it goes straight to your head!{#ch19_l_233}"
 
     # [LAYER    lay0     hide]
     # → next scene 755
@@ -291,11 +291,11 @@ label ch19_2_scene_755:
     # サイト：そもそも俺って伝説の使い魔ガンダールヴ
     $ show_sprites(("l 3 sad", "s 2"))
     voice "ch19_s_295"
-    s "After all, I'm the legendary familiar Gandalfr, right?{#ch19_s_295}"
+    s "I'm Gandálfr, the legendary familiar, remember?{#ch19_s_295}"
 
     # サイト：一番しっくりくる武器で、
     voice "ch19_s_296"
-    s "The weapon that suits me best, and it absorbs enemy magic too. I won't go down that easily.{#ch19_s_296}"
+    s "I've got a weapon that feels just right in my hand, and it even absorbs enemy magic. I won't go down that easily.{#ch19_s_296}"
 
     # [SPRITE   lay19    image=+942, level=153, dir=1A]
     # [SPRITE   lay1     level=156]
@@ -310,7 +310,7 @@ label ch19_2_scene_755:
     # サイト：今日はって、いつも張り切ってくれよ……。  [voice 11965]
     $ show_sprites(("l 3 sad", "s 4 sad"))
     voice "ch19_s_297"
-    s "Today—come on, be fired up every day…{#ch19_s_297}"
+    s "What do you mean, today? How about every day…?{#ch19_s_297}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：なによ、なによ。
@@ -380,7 +380,7 @@ label ch19_2_scene_756:
     l "Mm…{#ch19_l_239}"
 
     # サイト：（ひょっとしてこれはアレか？
-    th "Could this be it? Am I being kissed by Louise?{#ch19_s_301}"
+    th "Wait, is this… Is Louise kissing me?{#ch19_s_301}"
 
     # サイト：え、えぇっ？
     voice "ch19_s_302"
@@ -388,7 +388,7 @@ label ch19_2_scene_756:
 
     # ルイズ：あ、あのっ……こ、これっ、これはっ……！
     voice "ch19_l_240"
-    l "T-That was… This was…! Ka-ka-ka-ka… D-Don't get the wrong idea!{#ch19_l_240}"
+    l "W-Wait, that was… I mean… D-D-Don't get the wrong idea!{#ch19_l_240}"
 
     # ルイズ：あんたは、ほんとにまったくご主人様の
     voice "ch19_l_241"

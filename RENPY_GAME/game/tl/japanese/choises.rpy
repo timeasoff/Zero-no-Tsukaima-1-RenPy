@@ -431,41 +431,41 @@ translate japanese strings:
     old "Isn't it wrong to suspect her?{#ch14_1_c_578_3}"
     new "疑うのはよくないのでは？"
 
-    old "Weatherly is an agent, then?{#ch14_1_c_583_1}"
+    old "So Weatherby-san is an agent?{#ch14_1_c_583_1}"
     new "ウェザリーさんは工作員ってこと？"
 
-    old "Too much of a coincidence, isn't it?{#ch14_1_c_583_2}"
+    old "Doesn't it all fit a little too neatly?{#ch14_1_c_583_2}"
     new "話ができすぎじゃないのか？"
 
-    old "The Princess was just playing, right?{#ch14_1_c_583_3}"
+    old "The princess was just having fun, right?{#ch14_1_c_583_3}"
     new "姫さまは遊びだろ？"
 
 
 
 
-    old "The street{#ch14_1_c_588_4}"
+    old "The main road{#ch14_1_c_588_4}"
     new "街道"
 
     old "Got it{#ch14_1_c_594_1}"
     new "分かった"
 
-    old "Let's run together{#ch14_1_c_594_2}"
+    old "Let's get away together{#ch14_1_c_594_2}"
     new "一緒に逃げよう"
 
-    old "You can't evaporate with a slight fever{#ch14_1_c_594_3}"
+    old "Being ardent won't make water boil{#ch14_1_c_594_3}"
     new "微熱じゃ蒸発できないぞ"
 
 
 
 
 
-    old "Kirche apparently is my sister{#ch14_3_c_604_1}"
+    old "Apparently Kirche's my little sister{#ch14_3_c_604_1}"
     new "キュルケは俺の妹だったらしい"
 
     old "It must be a mistake{#ch14_3_c_604_2}"
     new "なにかの間違いだ"
 
-    old "Did everyone mishear?{#ch14_3_c_604_3}"
+    old "Maybe you all misheard?{#ch14_3_c_604_3}"
     new "みんなの聞き間違いでは？"
 
     old "Give in{#ch14_4_c_609_1}"
@@ -477,19 +477,19 @@ translate japanese strings:
     old "Kirche is cute…{#ch14_4_c_609_3}"
     new "キュルケ、かわいい……"
 
-    old "Watch over them warmly{#ch14_4_c_614_1}"
+    old "Watch them fondly{#ch14_4_c_614_1}"
     new "暖かく見守る"
 
     old "Feel a little relieved{#ch14_4_c_614_2}"
     new "少しほっとする"
 
-    old "Jealous of Tabitha{#ch14_4_c_614_3}"
+    old "Feel jealous of Tabitha{#ch14_4_c_614_3}"
     new "タバサにヤキモチ"
 
     old "Gladly{#ch14_4_c_1189_1}"
     new "大歓迎"
 
-    old "…Well, all right{#ch14_4_c_1189_2}"
+    old "…Oh well, I guess I have no choice{#ch14_4_c_1189_2}"
     new "……はぁ、仕方ないか"
 
     old "N-No, absolutely not!{#ch14_4_c_1189_3}"
@@ -501,13 +501,13 @@ translate japanese strings:
     old "I feel like I had a weird dream{#ch15_1_c_619_2}"
     new "変な夢を見た気がする"
 
-    old "Um, Kirche… could you move a little away?{#ch15_1_c_619_3}"
+    old "Um, Kirche… could you move back a little?{#ch15_1_c_619_3}"
     new "あ、あのキュルケ……少し離れて"
 
     old "You've been lying to us all along?{#ch15_1_c_624_1}"
     new "俺達を騙していたのか？"
 
-    old "It's a lie, you're a fake! I don't believe it!{#ch15_1_c_624_2}"
+    old "You're lying! You're not her! I don't believe it!{#ch15_1_c_624_2}"
     new "嘘だ、ニセモノだ。信じない！"
 
     old "A sick joke, right?{#ch15_1_c_624_3}"
@@ -516,37 +516,37 @@ translate japanese strings:
     old "I'll stop Haruna myself{#ch15_1_c_629_1}"
     new "春奈は俺が止めてみせる"
 
-    old "Weatherly…{#ch15_1_c_629_2}"
+    old "Weatherby…{#ch15_1_c_629_2}"
     new "ウェザリー……"
 
-    old "So that's why the performance…{#ch15_1_c_629_3}"
+    old "So that's why, during the play…{#ch15_1_c_629_3}"
     new "だから、公演のとき……"
 
-    old "We'll go destroy the cannons!{#ch15_2_c_636_1}"
+    old "We'll take out the batteries!{#ch15_2_c_636_1}"
     new "砲台をつぶしにいきます！"
 
-    old "We'll join the street fighting!{#ch15_2_c_636_2}"
+    old "We'll join the fighting in the streets!{#ch15_2_c_636_2}"
     new "市街戦に参加します！"
 
     old "We'll help the citizens evacuate!{#ch15_2_c_636_3}"
     new "市民の避難を手伝います！"
 
-    old "Even so, we have no choice but to do it, huh.{#ch15_3_c_642_1}"
+    old "I guess we have no choice.{#ch15_3_c_642_1}"
     new "それでもやるしかないか"
 
     old "Maybe we shouldn't use Void after all.{#ch15_3_c_642_2}"
     new "やっぱり虚無を使わない方法で"
 
-    old "Can't Guiche take Kirche's place… no, right?{#ch15_3_c_642_3}"
+    old "What about Guiche?{#ch15_3_c_642_3}"
     new "ギーシュでなんとか"
 
-    old "Don't be a brat…{#ch15_3_c_646_1}"
+    old "Don't be difficult…{#ch15_3_c_646_1}"
     new "ワガママをいわないで……"
 
-    old "…What should I do{#ch15_3_c_646_2}"
+    old "…Wh-What should I do?{#ch15_3_c_646_2}"
     new "……ど、どうしよう"
 
-    old "If it comes to this!{#ch15_3_c_646_3}"
+    old "Then there's only one thing for it!{#ch15_3_c_646_3}"
     new "こうなったら！"
 
     old "Cut her down?{#ch15_4_c_655_1}"
@@ -555,19 +555,19 @@ translate japanese strings:
     old "That's irresponsible, isn't it?{#ch15_4_c_655_2}"
     new "それは無責任じゃないか？"
 
-    old "I still need Weatherly{#ch15_4_c_655_3}"
+    old "We still need Weatherby{#ch15_4_c_655_3}"
     new "まだウェザリーには用がある"
 
     old "Pray to heaven{#ch16_1_c_660_1}"
     new "天に祈る"
 
-    old "I'm tired today. Think tomorrow{#ch16_1_c_660_2}"
+    old "I'm tired. I'll think about it tomorrow.{#ch16_1_c_660_2}"
     new "今日は疲れた。明日考えよう"
 
     old "I'll cry{#ch16_1_c_660_3}"
     new "泣いちゃうからネ"
 
-    old "Of course it was good, though!{#ch16_1_c_665_1}"
+    old "O-Of course I'm glad she's back!{#ch16_1_c_665_1}"
     new "も、もちろん良かったんだけどね！"
 
     old "Happy and sad at the same time…{#ch16_1_c_665_2}"
@@ -591,13 +591,13 @@ translate japanese strings:
     old "An agent disguised as a craftsman!?{#ch17_1_c_675_2}"
     new "職人を装った工作員だった！？"
 
-    old "A sightseeing craftsman!?{#ch17_1_c_675_3}"
+    old "A craftsman who wanted to see the sights?!{#ch17_1_c_675_3}"
     new "観光好きな職人だった！？"
 
-    old "Princess, what we can do is…{#ch17_1_c_680_1}"
+    old "Princess, is there anything we can do…?{#ch17_1_c_680_1}"
     new "お姫さま、俺達にできることは……"
 
-    old "I just follow Louise{#ch17_1_c_680_2}"
+    old "I'll follow Louise's lead{#ch17_1_c_680_2}"
     new "俺はルイズに従うまでだ"
 
     old "The academy's in danger! We have to go back!{#ch17_1_c_680_3}"
@@ -621,7 +621,7 @@ translate japanese strings:
     old "Are you really going to use Void?{#ch17_2_c_690_3}"
     new "ほんとに虚無の魔法を使うのか？"
 
-    old "Stay up a little longer with Louise{#ch17_3_c_695_1}"
+    old "Talk to Louise for a while{#ch17_3_c_695_1}"
     new "ルイズと少し話す"
 
     old "Go to sleep{#ch17_3_c_695_2}"
@@ -696,16 +696,16 @@ translate japanese strings:
     old "Louise's room?{#ch18_4_c_728_2}"
     new "ルイズの部屋ですか？"
 
-    old "The professor's lab?{#ch18_4_c_728_3}"
+    old "Your lab, Professor?{#ch18_4_c_728_3}"
     new "先生の研究室ですか？"
 
     old "No, that's a bit much…{#ch18_4_c_733_1}"
     new "いや、アレはさすがにちょっと……"
 
-    old "What is Louise going to use?{#ch18_4_c_733_2}"
+    old "What are you going to use, Louise?{#ch18_4_c_733_2}"
     new "ルイズは何を使う気なんだ？"
 
-    old "Oh, even I don't get it{#ch18_4_c_733_3}"
+    old "I-I'm not sure myself{#ch18_4_c_733_3}"
     new "お、俺にも分からないんだけど"
 
     old "Did you come to cool your head?{#ch18_4_c_1199_1}"
@@ -726,13 +726,13 @@ translate japanese strings:
     old "Which should we do first?{#ch19_1_c_739_3}"
     new "どちらを先にすればいいんだ？"
 
-    old "Weatherly may be, but…{#ch19_1_c_744_1}"
+    old "Weatherby may be, but…{#ch19_1_c_744_1}"
     new "ウェザリーはそうかもしれないけど"
 
-    old "Maybe they have circumstances{#ch19_1_c_744_2}"
+    old "Maybe they had no choice?{#ch19_1_c_744_2}"
     new "彼女達にだって事情があるかも？"
 
-    old "Will Haruna ever come back?{#ch19_1_c_744_3}"
+    old "Will Haruna ever be herself again?{#ch19_1_c_744_3}"
     new "春奈は元に戻らないのかな？"
 
     old "Leave it to me.{#ch19_2_c_751_1}"

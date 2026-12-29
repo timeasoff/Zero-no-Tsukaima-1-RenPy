@@ -15,7 +15,7 @@ label ch15_4_scene_654:
     # ルイズ：さあ、行きましょう！
     $ show_sprites(("l 3 angry",))
     voice "ch15_l_084"
-    l "Come on, let's go! The castle's high ground is our goal!{#ch15_l_084}"
+    l "Come on! We're heading for the highest point in the castle!{#ch15_l_084}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -40,7 +40,7 @@ label ch15_4_scene_654:
     # キュルケ：そっちは任せたわよ、ダーリン！  [voice 3805]
     $ show_sprites(("k 1 angry", "t 1"))
     voice "ch15_k_043"
-    k "Leave that side to me, darling!{#ch15_k_043}"
+    k "I'll leave that side to you, darling!{#ch15_k_043}"
 
     # タバサ：頑張る。  [voice 15797]
     voice "ch15_t_006"
@@ -50,7 +50,7 @@ label ch15_4_scene_654:
     # タバサ：あ、そこ敵が。  [voice 15798]
     $ show_sprites(("k 1 angry", "t 4"))
     voice "ch15_t_007"
-    t "Ah, enemies there.{#ch15_t_007}"
+    t "Look, enemies over there.{#ch15_t_007}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
@@ -58,7 +58,7 @@ label ch15_4_scene_654:
     # ルイズ：（まさか王宮が戦場になるなんて……）  [voice 7133]
     $ show_sprites(("l 1",))
     voice "ch15_l_085"
-    th "That the palace would become a battlefield…{#ch15_l_085}"
+    th "I never thought the palace would become a battlefield…{#ch15_l_085}"
 
     # [SPRITE   lay1     image=+335, level=153, dir=2A]
     # ルイズ：（……頼んだわよ、みんな）  [voice 7134]
@@ -162,7 +162,7 @@ label ch15_4_scene_654:
 
     # キュルケ：ウェザリー！
     voice "ch15_k_045"
-    k "Weatherly! How dare you do this to me…{#ch15_k_045}"
+    k "Weatherby! How dare you do this to me…{#ch15_k_045}"
 
     # ウェザリー：あら、キュルケ。
     voice "ch15_w_002"
@@ -178,7 +178,7 @@ label ch15_4_scene_654:
 
     # ウェザリー：どうだった？
     voice "ch15_w_004"
-    w "Well? Did you get to return to a pure child's heart?{#ch15_w_004}"
+    w "So, how did it feel to be an innocent child again?{#ch15_w_004}"
 
     # キュルケ：大きなお世話よ。  [voice 3808]
     voice "ch15_k_046"
@@ -186,19 +186,19 @@ label ch15_4_scene_654:
 
     # キュルケ：どこかの年増達がつまらない炎ばかり
     voice "ch15_k_047"
-    k "Thanks to some middle-aged woman showing us nothing but boring flames, I couldn't even sleep properly.{#ch15_k_047}"
+    k "Thanks to a certain bunch of old hags and their pathetic little fires, I couldn't even dream in peace.{#ch15_k_047}"
 
     # ウェザリー：あら、年増って誰のことかしら？  [voice 16061]
     voice "ch15_w_005"
-    w "Oh, and who might this 'middle-aged woman' be?{#ch15_w_005}"
+    w "Oh? Who are you calling an old hag?{#ch15_w_005}"
 
     # アキナ：ウェザリー様のことでしょう？  [voice 189]
     voice "ch15_ak_026"
-    ak "Weatherly-sama, of course.{#ch15_ak_026}"
+    ak "She means you, Weatherby-sama, doesn't she?{#ch15_ak_026}"
 
     # ウェザリー：うるさいわね。
     voice "ch15_w_006"
-    w "How rude. Age doesn't matter to an actor.{#ch15_w_006}"
+    w "Oh, be quiet. Age means nothing to an actress.{#ch15_w_006}"
 
     # ウェザリー：最後の一幕。
     voice "ch15_w_007"
@@ -206,7 +206,7 @@ label ch15_4_scene_654:
 
     # ウェザリー：いいわ、せいぜい、盛大に血を流させてあげる！  [voice 16064]
     voice "ch15_w_008"
-    w "Fine. Then let them spill as much blood as they like!{#ch15_w_008}"
+    w "Very well. I'll make sure you bleed for all you're worth!{#ch15_w_008}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay20    hide]
@@ -223,7 +223,7 @@ label ch15_4_scene_654:
     # サイト：いくぜ！
     $ show_sprites(("s 8 angry",))
     voice "ch15_s_109"
-    s "Here I go! I won't let them interfere with Louise!{#ch15_s_109}"
+    s "Here I come! I won't let you get in Louise's way!{#ch15_s_109}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -244,7 +244,7 @@ label ch15_4_scene_655:
     # サイト：これまでだ、ウェザリー！
     $ show_sprites(("s 2 angry",))
     voice "ch15_s_110"
-    s "This is the end, Weatherly! Akina!{#ch15_s_110}"
+    s "This is the end, Weatherby! Akina!{#ch15_s_110}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
@@ -300,7 +300,7 @@ label ch15_4_scene_655:
 
     # アキナ：ウェザリーさま、
     voice "ch15_ak_028"
-    ak "Weatherly-sama, our fleet is retreating!{#ch15_ak_028}"
+    ak "Weatherby-sama, our fleet is retreating!{#ch15_ak_028}"
 
     # アキナ：……城の周りの兵達も！  [voice 192]
     voice "ch15_ak_029"
@@ -344,7 +344,7 @@ label ch15_4_scene_655:
             jump ch15_4_scene_656
         "That's irresponsible, isn't it?{#ch15_4_c_655_2}":
             jump ch15_4_scene_657
-        "I still need Weatherly{#ch15_4_c_655_3}":
+        "We still need Weatherby{#ch15_4_c_655_3}":
             jump ch15_4_scene_658
 
 label ch15_4_scene_656:
@@ -405,7 +405,7 @@ label ch15_4_scene_657:
 
     # サイト：春奈をこのまま放っておくつもりか？
     voice "ch15_s_118"
-    s "You were going to leave Haruna like this? You're the one who made her into 'Akina', aren't you?{#ch15_s_118}"
+    s "You'd leave Haruna like this? You're the one who created that other personality, Akina, aren't you?{#ch15_s_118}"
 
     # → next scene 659
     jump ch15_4_scene_659
@@ -429,7 +429,7 @@ label ch15_4_scene_658:
     # キュルケ：そうね。
     $ show_sprites(("k 1", "s 2 angry"))
     voice "ch15_k_049"
-    k "Right. We still have use for Weatherly.{#ch15_k_049}"
+    k "Right. We still need Weatherby.{#ch15_k_049}"
 
     # → next scene 659
     jump ch15_4_scene_659
@@ -449,7 +449,7 @@ label ch15_4_scene_659:
     # ルイズ：ハルナの暗示を解いてもらわないといけないし。
     $ show_sprites(("l 1",))
     voice "ch15_l_090"
-    l "We need her to lift Haruna's suggestion. And to answer for what she's done.{#ch15_l_090}"
+    l "She has to undo the hypnosis on Haruna. She can clean up her own mess.{#ch15_l_090}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
@@ -469,7 +469,7 @@ label ch15_4_scene_659:
     # アキナ：あたしは、ウェザリー様に従います……。  [voice 193]
     $ show_sprites(("ak 1 sad", "w 1"))
     voice "ch15_ak_030"
-    ak "I will obey Weatherly-sama…{#ch15_ak_030}"
+    ak "I will obey Weatherby-sama…{#ch15_ak_030}"
 
     # [SPRITE   lay20    hide]
     # [SPRITE   lay21    hide]
@@ -498,7 +498,7 @@ label ch15_4_scene_659:
     # ルイズ：良かった。
     $ show_sprites(("l 1 sad", "s 2"))
     voice "ch15_l_091"
-    l "Good. Phew… I'm exhausted. At my limit…{#ch15_l_091}"
+    l "Thank goodness… Hah… Hah… I'm so tired I can't go on…{#ch15_l_091}"
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
     # サイト：しかし、幻を作り出すなんてな。

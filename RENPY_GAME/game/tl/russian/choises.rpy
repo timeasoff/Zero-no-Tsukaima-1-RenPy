@@ -431,41 +431,41 @@ translate russian strings:
     old "Isn't it wrong to suspect her?{#ch14_1_c_578_3}"
     new "Нехорошо её подозревать?"
 
-    old "Weatherly is an agent, then?{#ch14_1_c_583_1}"
-    new "Значит, Уэзерби — агент?"
+    old "So Weatherby-san is an agent?{#ch14_1_c_583_1}"
+    new "Значит, Уэзерби-сан — агент?"
 
-    old "Too much of a coincidence, isn't it?{#ch14_1_c_583_2}"
-    new "Слишком всё сходится, не правда ли?"
+    old "Doesn't it all fit a little too neatly?{#ch14_1_c_583_2}"
+    new "Не слишком ли всё складно?"
 
-    old "The Princess was just playing, right?{#ch14_1_c_583_3}"
-    new "Принцесса просто играла, да?"
-
-
+    old "The princess was just having fun, right?{#ch14_1_c_583_3}"
+    new "Принцесса просто развлекалась, правда?"
 
 
-    old "The street{#ch14_1_c_588_4}"
+
+
+    old "The main road{#ch14_1_c_588_4}"
     new "Большая дорога"
 
     old "Got it{#ch14_1_c_594_1}"
     new "Понял"
 
-    old "Let's run together{#ch14_1_c_594_2}"
+    old "Let's get away together{#ch14_1_c_594_2}"
     new "Убежим вместе"
 
-    old "You can't evaporate with a slight fever{#ch14_1_c_594_3}"
-    new "С лёгким жаром ты не испаришь"
+    old "Being ardent won't make water boil{#ch14_1_c_594_3}"
+    new "Обжечь — не значит вскипятить"
 
 
 
 
 
-    old "Kirche apparently is my sister{#ch14_3_c_604_1}"
-    new "Кирке, оказывается, моя сестра"
+    old "Apparently Kirche's my little sister{#ch14_3_c_604_1}"
+    new "Кирхе, оказывается, моя младшая сестра"
 
     old "It must be a mistake{#ch14_3_c_604_2}"
-    new "Это должно быть недоразумение"
+    new "Это какая-то ошибка"
 
-    old "Did everyone mishear?{#ch14_3_c_604_3}"
+    old "Maybe you all misheard?{#ch14_3_c_604_3}"
     new "Все ослышались?"
 
     old "Give in{#ch14_4_c_609_1}"
@@ -475,79 +475,79 @@ translate russian strings:
     new "Не сдаваться"
 
     old "Kirche is cute…{#ch14_4_c_609_3}"
-    new "Кирке милая…"
+    new "Кирхе такая милая…"
 
-    old "Watch over them warmly{#ch14_4_c_614_1}"
-    new "Тепло наблюдать за ними"
+    old "Watch them fondly{#ch14_4_c_614_1}"
+    new "С умилением понаблюдать за ними"
 
     old "Feel a little relieved{#ch14_4_c_614_2}"
     new "Немного успокоиться"
 
-    old "Jealous of Tabitha{#ch14_4_c_614_3}"
-    new "Ревновать к Табасе"
+    old "Feel jealous of Tabitha{#ch14_4_c_614_3}"
+    new "Приревновать к Табите"
 
     old "Gladly{#ch14_4_c_1189_1}"
     new "С радостью"
 
-    old "…Well, all right{#ch14_4_c_1189_2}"
-    new "…Ну, ладно"
+    old "…Oh well, I guess I have no choice{#ch14_4_c_1189_2}"
+    new "…Эх, ничего не поделаешь"
 
     old "N-No, absolutely not!{#ch14_4_c_1189_3}"
     new "Н-Нет, ни в коем случае!"
 
     old "I slept well{#ch15_1_c_619_1}"
-    new "Выспался хорошо"
+    new "Хорошо выспался"
 
     old "I feel like I had a weird dream{#ch15_1_c_619_2}"
     new "Кажется, я видел странный сон"
 
-    old "Um, Kirche… could you move a little away?{#ch15_1_c_619_3}"
-    new "Э-Э, Кирке… отодвинься немного?{#ch15_1_c_619_3}"
+    old "Um, Kirche… could you move back a little?{#ch15_1_c_619_3}"
+    new "Э-э, Кирхе… отодвинься немного, ладно?{#ch15_1_c_619_3}"
 
     old "You've been lying to us all along?{#ch15_1_c_624_1}"
     new "Ты всё это время нам лгала?"
 
-    old "It's a lie, you're a fake! I don't believe it!{#ch15_1_c_624_2}"
-    new "Это ложь, ты подделка! Я не верю!"
+    old "You're lying! You're not her! I don't believe it!{#ch15_1_c_624_2}"
+    new "Врёшь! Ты не Харуна! Не верю!"
 
     old "A sick joke, right?{#ch15_1_c_624_3}"
-    new "Это больная шутка, да?"
+    new "Это ведь просто злая шутка, да?"
 
     old "I'll stop Haruna myself{#ch15_1_c_629_1}"
     new "Я сам остановлю Харуну"
 
-    old "Weatherly…{#ch15_1_c_629_2}"
+    old "Weatherby…{#ch15_1_c_629_2}"
     new "Уэзерби…"
 
-    old "So that's why the performance…{#ch15_1_c_629_3}"
+    old "So that's why, during the play…{#ch15_1_c_629_3}"
     new "Так поэтому на представлении…"
 
-    old "We'll go destroy the cannons!{#ch15_2_c_636_1}"
-    new "Мы идём громить орудия!"
+    old "We'll take out the batteries!{#ch15_2_c_636_1}"
+    new "Мы уничтожим батареи!"
 
-    old "We'll join the street fighting!{#ch15_2_c_636_2}"
-    new "Мы пойдём на уличные бои!"
+    old "We'll join the fighting in the streets!{#ch15_2_c_636_2}"
+    new "Мы вступим в бой на улицах города!"
 
     old "We'll help the citizens evacuate!{#ch15_2_c_636_3}"
     new "Мы поможем эвакуировать горожан!"
 
-    old "Even so, we have no choice but to do it, huh.{#ch15_3_c_642_1}"
+    old "I guess we have no choice.{#ch15_3_c_642_1}"
     new "Всё равно, похоже, придётся."
 
     old "Maybe we shouldn't use Void after all.{#ch15_3_c_642_2}"
     new "Может, нам всё-таки не стоит применять Пустоту?"
 
-    old "Can't Guiche take Kirche's place… no, right?{#ch15_3_c_642_3}"
-    new "Может, Гиш заменит Кирке… нет, да?"
+    old "What about Guiche?{#ch15_3_c_642_3}"
+    new "А если попросить Гиша?"
 
-    old "Don't be a brat…{#ch15_3_c_646_1}"
+    old "Don't be difficult…{#ch15_3_c_646_1}"
     new "Не капризничай…"
 
-    old "…What should I do{#ch15_3_c_646_2}"
-    new "…Что мне делать"
+    old "…Wh-What should I do?{#ch15_3_c_646_2}"
+    new "…Ч-Что же делать?"
 
-    old "If it comes to this!{#ch15_3_c_646_3}"
-    new "Раз так —!"
+    old "Then there's only one thing for it!{#ch15_3_c_646_3}"
+    new "Ну раз так…"
 
     old "Cut her down?{#ch15_4_c_655_1}"
     new "Зарубить её?"
@@ -555,20 +555,20 @@ translate russian strings:
     old "That's irresponsible, isn't it?{#ch15_4_c_655_2}"
     new "Это безответственно, не правда ли?"
 
-    old "I still need Weatherly{#ch15_4_c_655_3}"
-    new "У меня ещё есть дела до Уэзерби"
+    old "We still need Weatherby{#ch15_4_c_655_3}"
+    new "Уэзерби нам ещё нужна"
 
     old "Pray to heaven{#ch16_1_c_660_1}"
     new "Помолиться небу"
 
-    old "I'm tired today. Think tomorrow{#ch16_1_c_660_2}"
+    old "I'm tired. I'll think about it tomorrow.{#ch16_1_c_660_2}"
     new "Сегодня я устал. Подумаю завтра"
 
     old "I'll cry{#ch16_1_c_660_3}"
     new "Я расплачусь"
 
-    old "Of course it was good, though!{#ch16_1_c_665_1}"
-    new "Конечно, всё было хорошо!"
+    old "O-Of course I'm glad she's back!{#ch16_1_c_665_1}"
+    new "К-Конечно, я рад, что она снова стала собой!"
 
     old "Happy and sad at the same time…{#ch16_1_c_665_2}"
     new "И радостно, и грустно…"
@@ -580,25 +580,25 @@ translate russian strings:
     new "Луиза, хватит"
 
     old "Kirche, that's a bit much…{#ch17_1_c_670_2}"
-    new "Кирке, ты слишком…"
+    new "Кирхе, ты, по-моему, перегнула палку…"
 
     old "Tabitha, stop them{#ch17_1_c_670_3}"
-    new "Табаса, останови их"
+    new "Табита, останови их"
 
     old "A bomb-loving craftsman!?{#ch17_1_c_675_1}"
-    new "Ремесленник-любитель бомб!?"
+    new "Мастер, который обожает бомбы?!"
 
     old "An agent disguised as a craftsman!?{#ch17_1_c_675_2}"
     new "Агент под видом ремесленника!?"
 
-    old "A sightseeing craftsman!?{#ch17_1_c_675_3}"
-    new "Ремесленник-турист!?"
+    old "A craftsman who wanted to see the sights?!{#ch17_1_c_675_3}"
+    new "Мастер, который хотел осмотреть столицу?!"
 
-    old "Princess, what we can do is…{#ch17_1_c_680_1}"
-    new "Принцесса, что мы можем сделать…"
+    old "Princess, is there anything we can do…?{#ch17_1_c_680_1}"
+    new "Принцесса, чем мы можем помочь?.."
 
-    old "I just follow Louise{#ch17_1_c_680_2}"
-    new "Я просто следую за Луизой"
+    old "I'll follow Louise's lead{#ch17_1_c_680_2}"
+    new "Как Луиза решит, так и поступлю"
 
     old "The academy's in danger! We have to go back!{#ch17_1_c_680_3}"
     new "Академии угрожает опасность! Надо вернуться!"
@@ -621,14 +621,14 @@ translate russian strings:
     old "Are you really going to use Void?{#ch17_2_c_690_3}"
     new "Ты правда применишь Пустоту?"
 
-    old "Stay up a little longer with Louise{#ch17_3_c_695_1}"
-    new "Поболтать с Луизой немного дольше"
+    old "Talk to Louise for a while{#ch17_3_c_695_1}"
+    new "Немного поболтать с Луизой"
 
     old "Go to sleep{#ch17_3_c_695_2}"
     new "Лечь спать"
 
     old "Tell the tale of the hare and the tortoise{#ch17_3_c_1194_1}"
-    new "Сказку про зайца и черепаху"
+    new "Рассказать сказку про зайца и черепаху"
 
     old "Talk about tomorrow{#ch17_3_c_1194_2}"
     new "Поговорить о завтрашнем дне"
@@ -658,7 +658,7 @@ translate russian strings:
     new "Но нападать на Сиесту…"
 
     old "Derf, can't you do anything!?{#ch18_2_c_708_2}"
-    new "Дерф, неужели ты ничего не можешь!?"
+    new "Дельф, ты что, ничего не можешь сделать?!"
 
     old "Somebody help!{#ch18_2_c_708_3}"
     new "Кто-нибудь, помогите!"
@@ -670,7 +670,7 @@ translate russian strings:
     new "Но я…"
 
     old "I'll stay here and fight too!{#ch18_2_c_713_3}"
-    new "А я останусь здесь и буду сражаться!"
+    new "Я тоже останусь здесь и буду сражаться!"
 
     old "Fine, let's clear them out fast!{#ch18_3_c_718_1}"
     new "Ладно, быстро покончим с ними!"
@@ -696,44 +696,44 @@ translate russian strings:
     old "Louise's room?{#ch18_4_c_728_2}"
     new "Комната Луизы?"
 
-    old "The professor's lab?{#ch18_4_c_728_3}"
-    new "Лаборатория сэнсэя?"
+    old "Your lab, Professor?{#ch18_4_c_728_3}"
+    new "Ваша лаборатория, профессор?"
 
     old "No, that's a bit much…{#ch18_4_c_733_1}"
     new "Нет, это слишком…"
 
-    old "What is Louise going to use?{#ch18_4_c_733_2}"
-    new "Что Луиза собирается применить?"
+    old "What are you going to use, Louise?{#ch18_4_c_733_2}"
+    new "Луиза, что ты собираешься применить?"
 
-    old "Oh, even I don't get it{#ch18_4_c_733_3}"
-    new "О, я и сам не понимаю"
+    old "I-I'm not sure myself{#ch18_4_c_733_3}"
+    new "Я-я и сам не знаю"
 
     old "Did you come to cool your head?{#ch18_4_c_1199_1}"
-    new "Ты вышел остыть?"
+    new "Вышла проветрить голову?"
 
     old "Did you come to scout the warship?{#ch18_4_c_1199_2}"
-    new "Ты пришёл разузнать про боевой корабль?"
+    new "Пришла разведать, что там за военный корабль?"
 
     old "Were you thinking of running away?{#ch18_4_c_1199_3}"
-    new "Ты думал сбежать?"
+    new "А может, ты собиралась сбежать?"
 
     old "Louise and I split up?{#ch19_1_c_739_1}"
     new "Мы с Луизой действуем раздельно?"
 
     old "If we can link up with Kirche and Tabitha{#ch19_1_c_739_2}"
-    new "Если получится соединиться с Кирке и Табасой"
+    new "Если удастся найти Кирхе и Табиту…"
 
     old "Which should we do first?{#ch19_1_c_739_3}"
     new "Что делать сперва?"
 
-    old "Weatherly may be, but…{#ch19_1_c_744_1}"
+    old "Weatherby may be, but…{#ch19_1_c_744_1}"
     new "Уэзерби — может, но…"
 
-    old "Maybe they have circumstances{#ch19_1_c_744_2}"
-    new "Может, у них есть обстоятельства"
+    old "Maybe they had no choice?{#ch19_1_c_744_2}"
+    new "Может, у них не было выбора?"
 
-    old "Will Haruna ever come back?{#ch19_1_c_744_3}"
-    new "Вернётся ли Харуна?"
+    old "Will Haruna ever be herself again?{#ch19_1_c_744_3}"
+    new "Станет ли Харуна прежней?"
 
     old "Leave it to me.{#ch19_2_c_751_1}"
     new "Положись на меня."

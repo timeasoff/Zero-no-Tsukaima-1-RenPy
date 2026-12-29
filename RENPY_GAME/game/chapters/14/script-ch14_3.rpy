@@ -45,7 +45,7 @@ label ch14_3_scene_599:
     # ルイズ：サ、サイト！？
     $ show_sprites(("l 4 sad", "s 4 sad"))
     voice "ch14_l_007"
-    l "Sa-Saito!? W-What happened to you! You're all battered!{#ch14_l_007}"
+    l "S-Saito!? Wh-What happened? You're a mess!{#ch14_l_007}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+548, level=160, dir=2C]
@@ -65,7 +65,7 @@ label ch14_3_scene_599:
     # サイト：俺は大丈夫……。
     $ show_sprites(("m 3 sad", "s 2 sad"))
     voice "ch14_s_079"
-    s "I'm fine… Hurry, we have to get to Kirche…!{#ch14_s_079}"
+    s "I'm fine… Hurry, we have to get to K-Kirche!{#ch14_s_079}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
@@ -76,19 +76,19 @@ label ch14_3_scene_599:
 
     # サイト：巡回の途中で、ウェザリーの罠に
     voice "ch14_s_080"
-    s "We walked into Weatherly's trap during the patrol.{#ch14_s_080}"
+    s "We walked into Weatherby's trap during the patrol.{#ch14_s_080}"
 
     # [SPRITE   lay1     image=+328, level=160, dir=1C]
     # ルイズ：ちょっと、ウェザリーの罠……って
     $ show_sprites(("l 4 angry", "s 2 sad"))
     voice "ch14_l_009"
-    l "Wait, Weatherly's trap—what do you mean!?{#ch14_l_009}"
+    l "Wait, Weatherby's trap—what do you mean!?{#ch14_l_009}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：俺達が追っていた爆弾使いの裏には
     $ show_sprites(("l 4 angry", "s 2 angry"))
     voice "ch14_s_081"
-    s "Weatherly was behind the bomb-thrower we were chasing.{#ch14_s_081}"
+    s "Weatherby was involved with the bomber we've been after.{#ch14_s_081}"
 
     # ルイズ：な、なんですって！？  [voice 7013]
     voice "ch14_l_010"
@@ -98,7 +98,7 @@ label ch14_3_scene_599:
     # サイト：キュルケはそれに気づいたらしく、
     $ show_sprites(("l 4 angry", "s 2 sad"))
     voice "ch14_s_082"
-    s "Kirche must have noticed too. We were following her, but… we were spotted and led into a trap…{#ch14_s_082}"
+    s "Kirche must have figured it out. We were tailing Weatherby, but… they spotted us and led us into a trap…{#ch14_s_082}"
 
     # [SPRITE   lay1     image=+324, level=160, dir=1C]
     # ルイズ：……。  [voice 7014]
@@ -123,7 +123,7 @@ label ch14_3_scene_599:
     # モンモランシー：暴れないで！
     $ show_sprites(("m 3 angry", "s 2 angry"))
     voice "ch14_m_002"
-    m "Don't struggle! It'll make the Healing harder.{#ch14_m_002}"
+    m "Hold still! The healing spell won't work as well if you keep moving.{#ch14_m_002}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：頼む、ルイズ。
@@ -136,7 +136,7 @@ label ch14_3_scene_599:
     # ルイズ：もう……。
     $ show_sprites(("l 4", "s 2 sad"))
     voice "ch14_l_013"
-    l "Honestly… I'd do it without being asked! Everyone, let's go!{#ch14_l_013}"
+    l "Oh, honestly… You don't have to ask! Come on, everyone!{#ch14_l_013}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+610, level=160, dir=1C]
@@ -149,7 +149,7 @@ label ch14_3_scene_599:
     # ルイズ：まったくキュルケったら、
     $ show_sprites(("l 4 sad", "t 3"))
     voice "ch14_l_014"
-    l "Really, Kirche, what were you thinking…!{#ch14_l_014}"
+    l "Honestly, Kirche, what were you thinking…?{#ch14_l_014}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     hide]
@@ -279,7 +279,7 @@ label ch14_3_scene_604:
     # サイト：キュルケ！
 
     voice "ch14_s_089"
-    s "Kirche! Are you all right!{#ch14_s_089}"
+    s "Kirche! Kirche, are you all right!?{#ch14_s_089}"
 
     # ルイズ：安心して。
     voice "ch14_l_015"
@@ -295,11 +295,11 @@ label ch14_3_scene_604:
 
     # モンモランシー：ふう。
     voice "ch14_m_004"
-    m "Whew. I've restored her somewhat with magic, so she can move now.{#ch14_m_004}"
+    m "Whew. I've healed her enough for us to move her now.{#ch14_m_004}"
 
     # モンモランシー：あとは宿につれていって、安静にしないと……。  [voice 4128]
     voice "ch14_m_005"
-    m "After that, we need to take her to the inn and keep her still…{#ch14_m_005}"
+    m "Now we need to take her back to the inn and let her rest…{#ch14_m_005}"
 
     # キュルケ：んっ……。  [voice 3742]
     voice "ch14_k_071"
@@ -366,7 +366,7 @@ label ch14_3_scene_604:
     # サイト：ギーシュと春奈が倒れてるキュルケを
     $ show_sprites(("k 1 sad", "s 2"))
     voice "ch14_s_094"
-    s "Guiche and Haruna found Kirche lying down, and Montmorency treated her.{#ch14_s_094}"
+    s "Guiche and Haruna found you lying in the road, Kirche. Montmorency healed you.{#ch14_s_094}"
 
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # サイト：さぁ、後は宿に戻って安静にしてようぜ。  [voice 12980]
@@ -428,21 +428,21 @@ label ch14_3_scene_604:
     # ルイズ：お？  [voice 7019]
     $ show_sprites(("l 1 sad",))
     voice "ch14_l_016"
-    l "Oh?{#ch14_l_016}"
+    l "B…?{#ch14_l_016}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：にい？  [voice 15070]
     $ show_sprites(("si 1 sad",))
     voice "ch14_si_002"
-    si "Bro-?{#ch14_si_002}"
+    si "Big…?{#ch14_si_002}"
 
     # [SPRITE   lay2     hide]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：ちゃん。  [voice 15781]
     $ show_sprites(("t 1 sad",))
     voice "ch14_t_003"
-    t "-ther.{#ch14_t_003}"
+    t "Brother.{#ch14_t_003}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+307, level=140, dir=1A]
@@ -459,13 +459,13 @@ label ch14_3_scene_604:
     # ルイズ：ほら、キュルケ。
 
     voice "ch14_l_018"
-    l "Come on, Kirche. Stop with the bad joke!{#ch14_l_018}"
+    l "Come on, Kirche, that's enough. It's not funny!{#ch14_l_018}"
 
     # [EVENT_CG event    image=+253, level=80]
     $ dissolve_fx("k_cute_2", type="cg")
     # キュルケ：うる……。  [voice 3747]
     voice "ch14_k_079"
-    k "Shut u…{#ch14_k_079}"
+    k "Sniff…{#ch14_k_079}"
 
     # ルイズ：な、何よ。
     voice "ch14_l_019"
@@ -473,11 +473,11 @@ label ch14_3_scene_604:
 
     # ルイズ：第一、わたしに黙ってウェザリーを
     voice "ch14_l_020"
-    l "Besides, chasing Weatherly without telling me is how you ended up like this…{#ch14_l_020}"
+    l "Besides, chasing Weatherby without telling me is how you ended up like this…{#ch14_l_020}"
 
     # キュルケ：おにいちゃん。
     voice "ch14_k_080"
-    k "Big brother. This one is scary…{#ch14_k_080}"
+    k "Big brother, she scares me…{#ch14_k_080}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -507,7 +507,7 @@ label ch14_3_scene_604:
 
     # ルイズ：じゃあそのバカ犬に抱きついてる
     voice "ch14_l_022"
-    l "Then what's this Kirche clinging to you!?{#ch14_l_022}"
+    l "Then why's Kirche clinging to you, you stupid dog!?{#ch14_l_022}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -523,11 +523,11 @@ label ch14_3_scene_604:
     s "E-Explain what…{#ch14_s_101}"
 
     menu:
-        "Kirche apparently is my sister{#ch14_3_c_604_1}":
+        "Apparently Kirche's my little sister{#ch14_3_c_604_1}":
             jump ch14_3_scene_605
         "It must be a mistake{#ch14_3_c_604_2}":
             jump ch14_3_scene_606
-        "Did everyone mishear?{#ch14_3_c_604_3}":
+        "Maybe you all misheard?{#ch14_3_c_604_3}":
             jump ch14_3_scene_607
 
 label ch14_3_scene_605:
@@ -542,7 +542,7 @@ label ch14_3_scene_605:
     # サイト：キ、キュルケは俺の妹だったらしい……。  [voice 12987]
     $ show_sprites(("si 1 sad", "s 2 sad"))
     voice "ch14_s_102"
-    s "K-Kirche is apparently my sister…{#ch14_s_102}"
+    s "A-Apparently Kirche's my little sister…{#ch14_s_102}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
@@ -574,7 +574,7 @@ label ch14_3_scene_606:
     # サイト：な、なにかの間違いだ！
     $ show_sprites(("si 1 sad", "s 2 angry"))
     voice "ch14_s_103"
-    s "I-It's a mistake! Kirche my sister, really—it can't be!{#ch14_s_103}"
+    s "Th-There's been some mistake! Kirche can't be my little sister!{#ch14_s_103}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -601,13 +601,13 @@ label ch14_3_scene_606:
     # サイト：ま、待て！
     $ show_sprites(("si 1 shy", "s 4 sad"))
     voice "ch14_s_104"
-    s "W-Wait! I have no 'little sister' attribute!{#ch14_s_104}"
+    s "W-Wait! I'm not into the whole little sister thing!{#ch14_s_104}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：今キュルケに、グッと来てるのは
     $ show_sprites(("si 1 shy", "s 2 angry"))
     voice "ch14_s_105"
-    s "This feeling Kirche is giving me must be my imagination!{#ch14_s_105}"
+    s "I'm just imagining that Kirche's making my heart skip a beat!{#ch14_s_105}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -655,11 +655,11 @@ label ch14_3_scene_607:
     # ルイズ：うふふ……。
     $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch14_l_025"
-    l "Ufufu… Saito, you seem to hear it just fine.{#ch14_l_025}"
+    l "Hehe… Sounds like you heard her loud and clear, Saito.{#ch14_l_025}"
 
     # サイト：はうう。
     voice "ch14_s_108"
-    s "Ugh. So it wasn't a hallucination!{#ch14_s_108}"
+    s "Ugh… So I wasn't hearing things after all!{#ch14_s_108}"
 
     # → next scene 608
     jump ch14_3_scene_608
@@ -741,7 +741,7 @@ label ch14_3_scene_608:
     # キュルケ：お、おにいちゃんをいじめないで……。  [voice 3752]
 
     voice "ch14_k_084"
-    k "O-Onii-chan. Don't be mean to him…{#ch14_k_084}"
+    k "D-Don't pick on my big brother…{#ch14_k_084}"
 
     # ルイズ：……うっ。  [voice 7031]
     voice "ch14_l_028"

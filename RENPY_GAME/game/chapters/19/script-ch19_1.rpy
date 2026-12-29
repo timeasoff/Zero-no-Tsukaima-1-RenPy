@@ -32,7 +32,7 @@ label ch19_1_scene_739:
 
     # コルベール：今回の最終目標は、ミス・ヴァリエールが、
     voice "ch19_c_076"
-    c "Our final objective: Miss Valliere uses Void magic to eliminate the enemy…{#ch19_c_076}"
+    c "Our ultimate goal is for Miss Vallière to eliminate the enemy with Void magic…{#ch19_c_076}"
 
     # コルベール：ここまではよろしいですか？  [voice 1136]
     voice "ch19_c_077"
@@ -48,7 +48,7 @@ label ch19_1_scene_739:
 
     # ルイズ：間違いはないです。  [voice 6449]
     voice "ch19_l_188"
-    l "No mistakes.{#ch19_l_188}"
+    l "That's correct.{#ch19_l_188}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -56,7 +56,7 @@ label ch19_1_scene_739:
     # コルベール：学内には敵兵が多数配置されてるはずです。
     $ show_sprites(("c 1",))
     voice "ch19_c_078"
-    c "There should be many enemy soldiers inside the academy. And their commander Weatherly uses a special hypnosis magic.{#ch19_c_078}"
+    c "We should expect a large enemy force inside the academy. What's more, their commander, Weatherby, has mastered a special form of magic called hypnosis.{#ch19_c_078}"
 
     # コルベール：この学院の生徒や教師までもが
     voice "ch19_c_079"
@@ -75,7 +75,7 @@ label ch19_1_scene_739:
 
     # コルベール：ところで、ミス・ヴァリエール。  [voice 1140]
     voice "ch19_c_081"
-    c "Now, Miss Valliere.{#ch19_c_081}"
+    c "Now then, Miss Vallière…{#ch19_c_081}"
 
     # ルイズ：はい。  [voice 6451]
     voice "ch19_l_190"
@@ -85,7 +85,7 @@ label ch19_1_scene_739:
     # コルベール：今回使うという虚無の魔法。
     $ show_sprites(("c 1 sad", "l 1"))
     voice "ch19_c_082"
-    c "This Void magic you'll use—what kind of magic is it, exactly?{#ch19_c_082}"
+    c "Which Void spell are you planning to cast, exactly?{#ch19_c_082}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……。  [voice 6452]
@@ -103,7 +103,7 @@ label ch19_1_scene_739:
     # ルイズ：今、学院を占領してる艦がいる空に向かって
     $ show_sprites(("c 1", "l 1"))
     voice "ch19_l_192"
-    l "It's something aimed at the sky where the ship occupying the academy is.{#ch19_l_192}"
+    l "I'll cast it up into the sky, where the occupying force has its ship.{#ch19_l_192}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：範囲は……そうですね、
@@ -121,7 +121,7 @@ label ch19_1_scene_739:
     # ルイズ：すみません、ミスタ・コルベール。
     $ show_sprites(("c 1 sad", "l 1"))
     voice "ch19_l_194"
-    l "Sorry, Mr. Colbert. I can't explain it in detail myself.{#ch19_l_194}"
+    l "Sorry, Professor Colbert. I can't explain it in detail myself.{#ch19_l_194}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：いやいや、分かった。
@@ -133,7 +133,7 @@ label ch19_1_scene_739:
     # コルベール：だとすると、わたしはきみ達にかなり
     $ show_sprites(("c 1 sad", "l 1"))
     voice "ch19_c_086"
-    c "In that case, I'll have to give you advice that's rather unfavorable to you.{#ch19_c_086}"
+    c "In that case, I'm afraid my advice may put you at quite a disadvantage.{#ch19_c_086}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -146,15 +146,15 @@ label ch19_1_scene_739:
     # コルベール：もしもミス・ヴァリエールが空に向けて魔法を
     $ show_sprites(("c 1", "s 1 sad"))
     voice "ch19_c_087"
-    c "If Miss Valliere casts a spell at the sky, the best place is the academy rooftop.{#ch19_c_087}"
+    c "If Miss Vallière is aiming her spell skyward, the best place to cast it is the academy roof.{#ch19_c_087}"
 
     # コルベール：しかしながら、ウェザリーとアキナくんの爆破を
     voice "ch19_c_088"
-    c "But if we're to stop Weatherly and Akina's bombing… we should settle the fight in the headmaster's office where they're barricaded.{#ch19_c_088}"
+    c "But if we're to stop Weatherby and Akina's bombing… we should settle the fight in the headmaster's office where they're barricaded.{#ch19_c_088}"
 
     # コルベール：虚無の魔法を使うより先、学院を爆破させられる
     voice "ch19_c_089"
-    c "Before using Void, there's a risk the academy will be blown up. We need to draw their attention too.{#ch19_c_089}"
+    c "They could blow up the academy before you get a chance to cast the spell. I think we'll need a diversion, too.{#ch19_c_089}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うっ……確かに。  [voice 11919]
@@ -182,7 +182,7 @@ label ch19_1_scene_740:
     # サイト：俺とルイズは、どうあっても別行動を
     $ show_sprites(("c 1", "s 1 sad"))
     voice "ch19_s_252"
-    s "Louise and I have to act separately no matter what, don't we.{#ch19_s_252}"
+    s "So Louise and I are going to have to split up no matter what, right?{#ch19_s_252}"
 
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：酷な話ではあるが、それしか作戦を成功させる
@@ -209,7 +209,7 @@ label ch19_1_scene_741:
     # サイト：キュルケやタバサと合流できれば、
     $ show_sprites(("c 1", "s 1"))
     voice "ch19_s_254"
-    s "If we can link up with Kirche and Tabitha, somehow…{#ch19_s_254}"
+    s "If we can meet up with Kirche and Tabitha, we might just manage…{#ch19_s_254}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：確かに。
@@ -241,7 +241,7 @@ label ch19_1_scene_742:
     # コルベール：サイトくん、残念ながら……、
     $ show_sprites(("c 1 sad", "s 3 sad"))
     voice "ch19_c_093"
-    c "Saito-kun, I'm afraid doing one first is rather difficult here.{#ch19_c_093}"
+    c "I'm afraid we don't have the luxury of doing one thing at a time, Saito-kun.{#ch19_c_093}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：つまり、俺とルイズは、別行動をとる必要が
@@ -264,20 +264,20 @@ label ch19_1_scene_743:
     # コルベール：ああ……。
     $ show_sprites(("c 1 sad", "s 1 sad"))
     voice "ch19_c_094"
-    c "Ah… It's a plan full of holes, but even so, we have no choice but to do it.{#ch19_c_094}"
+    c "Yes… The plan is full of holes, but we have no choice.{#ch19_c_094}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：大丈夫です。
     $ show_sprites(("c 1 sad", "l 1"))
     voice "ch19_l_195"
-    l "It's fine. We have the blessing of the First Founder Brimir.{#ch19_l_195}"
+    l "We'll be all right. We have Founder Brimir's blessing.{#ch19_l_195}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：そうだね。
     $ show_sprites(("c 1", "l 1"))
     voice "ch19_c_095"
-    c "Yes. I can't help but feel uneasy sending you two on such a plan.{#ch19_c_095}"
+    c "Yes. Even so, I can't help worrying about sending you two on a mission like this.{#ch19_c_095}"
 
     # コルベール：もはや君達を信じて託すしかない。  [voice 1155]
     voice "ch19_c_096"
@@ -306,7 +306,7 @@ label ch19_1_scene_743:
     # サイト：そこで俺とルイズは、二手に分かれるって
     $ show_sprites(("c 1", "s 1"))
     voice "ch19_s_257"
-    s "So Louise and I split up here? Ah, but at this distance it's practically just around the corner. {#ch19_s_257}"
+    s "So this is where Louise and I split up. Oh, that's barely any distance at all.{#ch19_s_257}"
 
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：風は我々に吹いてる証だよ。
@@ -326,7 +326,7 @@ label ch19_1_scene_743:
 
     # コルベール：敵の中で最も厄介なのは、ウェザリーの
     voice "ch19_c_102"
-    c "The most troublesome enemy is Weatherly's hypnosis magic.{#ch19_c_102}"
+    c "The biggest threat we face is Weatherby's hypnotic magic.{#ch19_c_102}"
 
     # コルベール：でも、これを付けていれば大丈夫だ。  [voice 1162]
     voice "ch19_c_103"
@@ -334,7 +334,7 @@ label ch19_1_scene_743:
 
     # コルベール：催眠魔法を受けた者と戦うことになっても、
     voice "ch19_c_104"
-    c "Even if you fight someone under hypnosis, putting these on should temporarily restore their senses.{#ch19_c_104}"
+    c "If you have to fight someone under hypnosis, put these in their ears. That should bring them to their senses for a while.{#ch19_c_104}"
 
     # サイト：分かりました。  [voice 11927]
     voice "ch19_s_259"
@@ -342,7 +342,7 @@ label ch19_1_scene_743:
 
     # コルベール：それでは行きたまえ。
     voice "ch19_c_105"
-    c "Now go. Once I've confirmed you're outside, I'll make a little commotion outside myself.{#ch19_c_105}"
+    c "Off you go, then. As soon as I see you've made it out, I'll stir up a little trouble outside.{#ch19_c_105}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -375,7 +375,7 @@ label ch19_1_scene_744:
     # ルイズ：もう、この恨みは、何倍にもして
     $ show_sprites(("l 1", "s 2"))
     voice "ch19_l_198"
-    l "I'll take this grudge out on Weatherly and Akina a hundredfold!{#ch19_l_198}"
+    l "Weatherby and Akina are going to pay for this ten times over!{#ch19_l_198}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：それなんだけどさ。
@@ -390,11 +390,11 @@ label ch19_1_scene_744:
     l "Hah? What nonsense are you talking. They're invaders!{#ch19_l_199}"
 
     menu:
-        "Weatherly may be, but…{#ch19_1_c_744_1}":
+        "Weatherby may be, but…{#ch19_1_c_744_1}":
             jump ch19_1_scene_745
-        "Maybe they have circumstances{#ch19_1_c_744_2}":
+        "Maybe they had no choice?{#ch19_1_c_744_2}":
             jump ch19_1_scene_746
-        "Will Haruna ever come back?{#ch19_1_c_744_3}":
+        "Will Haruna ever be herself again?{#ch19_1_c_744_3}":
             jump ch19_1_scene_747
 
 label ch19_1_scene_745:
@@ -408,7 +408,7 @@ label ch19_1_scene_745:
     # サイト：ウェザリーは、確かにそうかも
     $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch19_s_262"
-    s "Weatherly may be, but…{#ch19_s_262}"
+    s "Weatherby may be, but…{#ch19_s_262}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：な、なによ。
@@ -449,7 +449,7 @@ label ch19_1_scene_746:
     # サイト：彼女達にだって、やむにやまれぬ事情が
     $ show_sprites(("l 3 angry", "s 4 angry"))
     voice "ch19_s_265"
-    s "Maybe they have circumstances that forced them into this…{#ch19_s_265}"
+    s "Maybe they had no choice but to do this.{#ch19_s_265}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そんなこと言ったって、あいつらは
@@ -477,13 +477,13 @@ label ch19_1_scene_747:
     # サイト：春奈は元に戻らないのかな……。  [voice 11935]
     $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch19_s_267"
-    s "I wonder if Haruna will ever come back…{#ch19_s_267}"
+    s "Will Haruna ever be herself again…?{#ch19_s_267}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それは、先生に任せるべきだわ。
     $ show_sprites(("l 1", "s 4 sad"))
     voice "ch19_l_203"
-    l "That's something to leave to the professor. In the end, maybe he can do something.{#ch19_l_203}"
+    l "Let's leave that to the professor. He might still find a way.{#ch19_l_203}"
 
     # サイト：できないかもしれない。  [voice 11936]
     voice "ch19_s_268"
@@ -510,11 +510,11 @@ label ch19_1_scene_748:
     # サイト：俺は、春奈を絶対に元に戻してあげたいんだ。
     $ show_sprites(("l 1 sad", "s 2 angry"))
     voice "ch19_s_269"
-    s "I want to restore Haruna no matter what. Even if, once she's back, she's tormented by what she did as Akina…{#ch19_s_269}"
+    s "I want to bring Haruna back, no matter what. Even if the things she did as Akina come back to haunt her…{#ch19_s_269}"
 
     # サイト：それでも春奈は春奈に戻んなくちゃ
     voice "ch19_s_270"
-    s "Even so, Haruna has to become Haruna again.{#ch19_s_270}"
+    s "Even so, I think Haruna needs to be herself again.{#ch19_s_270}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……。  [voice 6466]
@@ -525,7 +525,7 @@ label ch19_1_scene_748:
     # サイト：でも、ウェザリーにしか春奈を直すことが
     $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch19_s_271"
-    s "But if only Weatherly can fix Haruna…{#ch19_s_271}"
+    s "But what if Weatherby's the only one who can bring her back…?{#ch19_s_271}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それはすべてが終わってから考えましょ。
@@ -588,7 +588,7 @@ label ch19_1_scene_748:
     # デルフリンガー：どうする相棒、こっちから打って出るか？  [voice 1329]
     $ show_sprites(("l 3 angry", "d 1", "s 2 angry"))
     voice "ch19_d_028"
-    d "What'll you do, partner? Go out and meet them?{#ch19_d_028}"
+    d "What's the plan, partner? Do we strike first?{#ch19_d_028}"
 
     # [SPRITE   lay5     image=+401, level=153, dir=1B]
     # [SPRITE   lay1     level=155]
@@ -604,7 +604,7 @@ label ch19_1_scene_748:
     # デルフリンガー：くるぜ、相棒……あれだっ！  [voice 1330]
     $ show_sprites(("l 3 angry", "d 1 angry", "s 2"))
     voice "ch19_d_029"
-    d "They're coming, partner… That's it!{#ch19_d_029}"
+    d "Here they come, partner… There!{#ch19_d_029}"
 
     # [SPRITE   lay5     image=+405, level=153, dir=1B]
     # [SPRITE   lay1     level=155]
@@ -628,7 +628,7 @@ label ch19_1_scene_748:
     # デルフリンガー：近づくな相棒！
     $ show_sprites(("t 7 angry", "k 7 angry"))
     voice "ch19_d_030"
-    d "Don't come closer, partner! Something's off about them.{#ch19_d_030}"
+    d "Stay back, partner! Something's wrong with them.{#ch19_d_030}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     hide]
@@ -710,18 +710,18 @@ label ch19_1_scene_749:
     # キュルケ：えーと、実はあらかた中庭の敵を排除
     $ show_sprites(("s 2 sad", "k 1"))
     voice "ch19_k_037"
-    k "Um. Well, after clearing most of the courtyard enemies, we stormed the headmaster's office where Weatherly and Akina were.{#ch19_k_037}"
+    k "Let's see… We'd cleared most of the enemy out of the courtyard, so we launched a surprise attack on Weatherby and Akina in the headmaster's office.{#ch19_k_037}"
 
     # キュルケ：そこで、ウェザリーと対面して……、  [voice 3331]
     voice "ch19_k_038"
-    k "There, I came face to face with Weatherly…{#ch19_k_038}"
+    k "There, I came face to face with Weatherby…{#ch19_k_038}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # タバサ：返り討ち。  [voice 15604]
     $ show_sprites(("s 2 sad", "t 1 sad"))
     voice "ch19_t_026"
-    t "Routed.{#ch19_t_026}"
+    t "They beat us.{#ch19_t_026}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+682, level=154, dir=1A]
@@ -792,7 +792,7 @@ label ch19_1_scene_749:
 
     # キュルケ：ダーリン。
     voice "ch19_k_045"
-    k "Darling, how will you divide the groups?{#ch19_k_045}"
+    k "How should we split up, darling?{#ch19_k_045}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+335, level=156, dir=2A]
@@ -805,13 +805,13 @@ label ch19_1_scene_749:
     # キュルケ：あら？
     $ show_sprites(("l 3", "k 1 happy"))
     voice "ch19_k_046"
-    k "Oh? Can Louise decide?{#ch19_k_046}"
+    k "Oh? Think you could decide, Louise?{#ch19_k_046}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：なんですってー！  [voice 6473]
     $ show_sprites(("l 1 angry", "k 1 happy"))
     voice "ch19_l_212"
-    l "What was that—!{#ch19_l_212}"
+    l "What did you just say?!{#ch19_l_212}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
@@ -846,7 +846,7 @@ label ch19_1_scene_749:
     # キュルケ：ルイズと？
     $ show_sprites(("t 1", "k 4 sad"))
     voice "ch19_k_047"
-    k "With Louise? Well, if Tabitha says so, I guess it can't be helped. She probably has a reason, right? {#ch19_k_047}"
+    k "With Louise? Well, if you say so, Tabitha. You must have a reason, right?{#ch19_k_047}"
 
     # タバサ：うん。  [voice 15608]
     voice "ch19_t_031"
@@ -876,13 +876,13 @@ label ch19_1_scene_749:
 
     # タバサ：お願い。  [voice 15609]
     voice "ch19_t_032"
-    t "Please.{#ch19_t_032}"
+    t "Likewise.{#ch19_t_032}"
 
     # [SPRITE   lay5     image=+436, level=157, dir=2B]
     # サイト：うん、タバサが一緒なら俺も心強いよ。  [voice 11953]
     $ show_sprites(("t 1", "s 4 happy"))
     voice "ch19_s_285"
-    s "Yeah. With Tabitha, I feel better.{#ch19_s_285}"
+    s "I feel a lot better knowing you're with me, Tabitha.{#ch19_s_285}"
 
     # タバサ：ありがとう。  [voice 15610]
     voice "ch19_t_033"

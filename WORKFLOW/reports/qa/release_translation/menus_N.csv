@@ -1,0 +1,110 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,347,15,201,584,ウェザリーさんは工作員ってこと？,So Weatherby-san is an agent?{#ch14_1_c_583_1},"Значит, Уэзерби-сан — агент?",ウェザリーさんは工作員ってこと？,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,349,15,202,585,話ができすぎじゃないのか？,Doesn't it all fit a little too neatly?{#ch14_1_c_583_2},Не слишком ли всё складно?,話ができすぎじゃないのか？,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,351,15,203,586,姫さまは遊びだろ？,"The princess was just having fun, right?{#ch14_1_c_583_3}","Принцесса просто развлекалась, правда?",姫さまは遊びだろ？,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,950,15,569,595,分かった,Got it{#ch14_1_c_594_1},Понял,分かった,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,952,15,570,596,一緒に逃げよう,Let's get away together{#ch14_1_c_594_2},Убежим вместе,一緒に逃げよう,FIXED,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,954,15,571,597,微熱じゃ蒸発できないぞ,Being ardent won't make water boil{#ch14_1_c_594_3},Обжечь — не значит вскипятить,微熱じゃ蒸発できないぞ,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,526,15,969,605,キュルケは俺の妹だったらしい,Apparently Kirche's my little sister{#ch14_3_c_604_1},"Кирхе, оказывается, моя младшая сестра",キュルケは俺の妹だったらしい,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,528,15,970,606,なにかの間違いだ,It must be a mistake{#ch14_3_c_604_2},Это какая-то ошибка,なにかの間違いだ,PASS,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,530,15,971,607,みんなの聞き間違いでは？,Maybe you all misheard?{#ch14_3_c_604_3},Все ослышались?,みんなの聞き間違いでは？,FIXED,PASS
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,101,15,1157,610,屈するべき,Give in{#ch14_4_c_609_1},Сдаться,屈するべき,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,103,15,1158,611,屈するべきではない,Don't give in{#ch14_4_c_609_2},Не сдаваться,屈するべきではない,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,105,15,1159,612,キュルケ、かわいい……,Kirche is cute…{#ch14_4_c_609_3},Кирхе такая милая…,キュルケ、かわいい……,PASS,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,450,15,1322,615,暖かく見守る,Watch them fondly{#ch14_4_c_614_1},С умилением понаблюдать за ними,暖かく見守る,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,452,15,1323,616,少しほっとする,Feel a little relieved{#ch14_4_c_614_2},Немного успокоиться,少しほっとする,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,454,15,1324,617,タバサにヤキモチ,Feel jealous of Tabitha{#ch14_4_c_614_3},Приревновать к Табите,タバサにヤキモチ,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,1100,15,1538,1190,大歓迎,Gladly{#ch14_4_c_1189_1},С радостью,大歓迎,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,1102,15,1539,1191,……はぁ、仕方ないか,"…Oh well, I guess I have no choice{#ch14_4_c_1189_2}","…Эх, ничего не поделаешь",……はぁ、仕方ないか,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_4.rpy,1104,15,1540,1192,ぜ、絶対ダメ！,"N-No, absolutely not!{#ch14_4_c_1189_3}","Н-Нет, ни в коем случае!",ぜ、絶対ダメ！,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,73,16,69,620,よく眠れたよ,I slept well{#ch15_1_c_619_1},Хорошо выспался,よく眠れたよ,PASS,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,75,16,70,621,変な夢を見た気がする,I feel like I had a weird dream{#ch15_1_c_619_2},"Кажется, я видел странный сон",変な夢を見た気がする,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,77,16,71,622,あ、あのキュルケ……少し離れて,"Um, Kirche… could you move back a little?{#ch15_1_c_619_3}","Э-э, Кирхе… отодвинься немного, ладно?{#ch15_1_c_619_3}",あ、あのキュルケ……少し離れて,FIXED,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,611,16,370,625,俺達を騙していたのか？,You've been lying to us all along?{#ch15_1_c_624_1},Ты всё это время нам лгала?,俺達を騙していたのか？,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,613,16,371,626,嘘だ、ニセモノだ。信じない！,You're lying! You're not her! I don't believe it!{#ch15_1_c_624_2},Врёшь! Ты не Харуна! Не верю!,嘘だ、ニセモノだ。信じない！,FIXED,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,615,16,372,627,タチの悪い冗談だよな,"A sick joke, right?{#ch15_1_c_624_3}","Это ведь просто злая шутка, да?",タチの悪い冗談だよな,PASS,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,827,16,477,630,春奈は俺が止めてみせる,I'll stop Haruna myself{#ch15_1_c_629_1},Я сам остановлю Харуну,春奈は俺が止めてみせる,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,829,16,478,631,ウェザリー……,Weatherby…{#ch15_1_c_629_2},Уэзерби…,ウェザリー……,FIXED,PASS
+RENPY_GAME\game\chapters\15\script-ch15_1.rpy,831,16,479,632,だから、公演のとき……,"So that's why, during the play…{#ch15_1_c_629_3}",Так поэтому на представлении…,だから、公演のとき……,FIXED,PASS
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,486,16,802,637,砲台をつぶしにいきます！,We'll take out the batteries!{#ch15_2_c_636_1},Мы уничтожим батареи!,砲台をつぶしにいきます！,FIXED,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,488,16,803,638,市街戦に参加します！,We'll join the fighting in the streets!{#ch15_2_c_636_2},Мы вступим в бой на улицах города!,市街戦に参加します！,FIXED,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_2.rpy,490,16,804,639,市民の避難を手伝います！,We'll help the citizens evacuate!{#ch15_2_c_636_3},Мы поможем эвакуировать горожан!,市民の避難を手伝います！,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_3.rpy,9,16,1020,643,それでもやるしかないか,I guess we have no choice.{#ch15_3_c_642_1},"Всё равно, похоже, придётся.",それでもやるしかないか,FIXED,PASS
+RENPY_GAME\game\chapters\15\script-ch15_3.rpy,11,16,1021,644,やっぱり虚無を使わない方法で,Maybe we shouldn't use Void after all.{#ch15_3_c_642_2},"Может, нам всё-таки не стоит применять Пустоту?",やっぱり虚無を使わない方法で,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_3.rpy,13,16,1022,645,ギーシュでなんとか,What about Guiche?{#ch15_3_c_642_3},А если попросить Гиша?,ギーシュでなんとか,FIXED,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_3.rpy,266,16,1152,648,ワガママをいわないで……,Don't be difficult…{#ch15_3_c_646_1},Не капризничай…,ワガママをいわないで……,FIXED,PASS
+RENPY_GAME\game\chapters\15\script-ch15_3.rpy,268,16,1153,649,……ど、どうしよう,…Wh-What should I do?{#ch15_3_c_646_2},…Ч-Что же делать?,……ど、どうしよう,FIXED,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_3.rpy,270,16,1154,650,こうなったら！,Then there's only one thing for it!{#ch15_3_c_646_3},Ну раз так…,こうなったら！,FIXED,FIXED
+RENPY_GAME\game\chapters\15\script-ch15_4.rpy,343,16,1605,656,き、斬れって？,Cut her down?{#ch15_4_c_655_1},Зарубить её?,き、斬れって？,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_4.rpy,345,16,1606,657,それは無責任じゃないか？,"That's irresponsible, isn't it?{#ch15_4_c_655_2}","Это безответственно, не правда ли?",それは無責任じゃないか？,PASS,PASS
+RENPY_GAME\game\chapters\15\script-ch15_4.rpy,347,16,1607,658,まだウェザリーには用がある,We still need Weatherby{#ch15_4_c_655_3},Уэзерби нам ещё нужна,まだウェザリーには用がある,FIXED,FIXED
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,320,17,175,661,天に祈る,Pray to heaven{#ch16_1_c_660_1},Помолиться небу,天に祈る,PASS,PASS
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,322,17,176,662,今日は疲れた。明日考えよう,I'm tired. I'll think about it tomorrow.{#ch16_1_c_660_2},Сегодня я устал. Подумаю завтра,今日は疲れた。明日考えよう,FIXED,PASS
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,324,17,177,663,泣いちゃうからネ,I'll cry{#ch16_1_c_660_3},Я расплачусь,泣いちゃうからネ,PASS,PASS
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,821,17,433,666,も、もちろん良かったんだけどね！,O-Of course I'm glad she's back!{#ch16_1_c_665_1},"К-Конечно, я рад, что она снова стала собой!",も、もちろん良かったんだけどね！,FIXED,FIXED
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,823,17,434,667,うれしいような寂しいような……,Happy and sad at the same time…{#ch16_1_c_665_2},"И радостно, и грустно…",うれしいような寂しいような……,PASS,PASS
+RENPY_GAME\game\chapters\16\script-ch16_1.rpy,825,17,435,668,……あっちのほうが良かったかも？,Maybe I liked it that way better…?{#ch16_1_c_665_3},"Может, мне нравилось, когда она была такой…?",……あっちのほうが良かったかも？,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,216,19,126,697,春奈が？　まさか！,Haruna? No way!{#ch18_1_c_696_1},Харуна? Не может быть!,春奈が？　まさか！,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,218,19,127,698,それは本当に春奈なのか？,Is it really Haruna?{#ch18_1_c_696_2},Это правда Харуна?,それは本当に春奈なのか？,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,220,19,128,699,急にどうしちゃったんだ、春奈……,"What happened to you, Haruna…?{#ch18_1_c_696_3}","Что с тобой, Харуна…?",急にどうしちゃったんだ、春奈……,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,715,19,379,702,こうなりゃやってやる！,"If it comes to this, I'll do it!{#ch18_1_c_701_1}","Раз так, я сделаю это!",こうなりゃやってやる！,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,717,19,380,703,考える,Think{#ch18_1_c_701_2},Подумать,考える,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_1.rpy,719,19,381,704,断る！,Refuse!{#ch18_1_c_701_3},Отказаться!,断る！,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,875,19,995,709,でも、シエスタを攻撃するなんて……,But attacking Siesta…{#ch18_2_c_708_1},Но нападать на Сиесту…,でも、シエスタを攻撃するなんて……,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,877,19,996,710,デルフ、なんとかならないのか！,"Derf, can't you do anything!?{#ch18_2_c_708_2}","Дельф, ты что, ничего не можешь сделать?!",デルフ、なんとかならないのか！,PASS,FIXED
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,879,19,997,711,だ、誰か助けて！,Somebody help!{#ch18_2_c_708_3},"Кто-нибудь, помогите!",だ、誰か助けて！,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,1268,19,1237,714,すぐに助けに戻るからな！,I'll come back to help right away!{#ch18_2_c_713_1},Я мигом вернусь на помощь!,すぐに助けに戻るからな！,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,1270,19,1238,715,でも、俺……,But I…{#ch18_2_c_713_2},Но я…,でも、俺……,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_2.rpy,1272,19,1239,716,お、俺もここに残って戦う！,I'll stay here and fight too!{#ch18_2_c_713_3},Я тоже останусь здесь и буду сражаться!,お、俺もここに残って戦う！,PASS,FIXED
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,208,19,1351,719,よし、さっさと片付けるぞ！,"Fine, let's clear them out fast!{#ch18_3_c_718_1}","Ладно, быстро покончим с ними!",よし、さっさと片付けるぞ！,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,210,19,1352,720,いやまて、焦るな,"No, wait, don't rush{#ch18_3_c_718_2}","Нет, подожди, не спеши",いやまて、焦るな,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,212,19,1353,721,ルイズはどう思う？,"What do you think, Louise?{#ch18_3_c_718_3}","Как думаешь, Луиза?",ルイズはどう思う？,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,392,19,1457,724,研究室まで行ってみよう,Let's go to the lab{#ch18_3_c_723_1},Пойдём в лабораторию,研究室まで行ってみよう,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,394,19,1458,725,一旦退却するしかないか,Maybe we should retreat for now{#ch18_3_c_723_2},Придётся пока отступить,一旦退却するしかないか,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_3.rpy,396,19,1459,726,考えてみよう,Let's think{#ch18_3_c_723_3},Подумаем,考えてみよう,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,445,19,1652,729,学院にそんな場所があるんですか？,Is there such a place in the academy?{#ch18_4_c_728_1},Неужели в академии есть такое место?,学院にそんな場所があるんですか？,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,447,19,1653,730,ルイズの部屋ですか？,Louise's room?{#ch18_4_c_728_2},Комната Луизы?,ルイズの部屋ですか？,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,449,19,1654,731,先生の研究室ですか？,"Your lab, Professor?{#ch18_4_c_728_3}","Ваша лаборатория, профессор?",先生の研究室ですか？,FIXED,FIXED
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,923,19,1897,734,いや、アレはさすがにちょっと……,"No, that's a bit much…{#ch18_4_c_733_1}","Нет, это слишком…",いや、アレはさすがにちょっと……,PASS,PASS
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,925,19,1898,735,ルイズは何を使う気なんだ？,"What are you going to use, Louise?{#ch18_4_c_733_2}","Луиза, что ты собираешься применить?",ルイズは何を使う気なんだ？,FIXED,FIXED
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,927,19,1899,736,お、俺にも分からないんだけど,I-I'm not sure myself{#ch18_4_c_733_3},Я-я и сам не знаю,お、俺にも分からないんだけど,FIXED,FIXED
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,1365,19,2094,1200,頭を冷やしに来たのか？,Did you come to cool your head?{#ch18_4_c_1199_1},Вышла проветрить голову?,頭を冷やしに来たのか？,PASS,FIXED
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,1392,19,2095,1201,軍艦を偵察に来たのか？,Did you come to scout the warship?{#ch18_4_c_1199_2},"Пришла разведать, что там за военный корабль?",軍艦を偵察に来たのか？,PASS,FIXED
+RENPY_GAME\game\chapters\18\script-ch18_4.rpy,1413,19,2096,1202,逃げ出すつもりだったとか？,Were you thinking of running away?{#ch18_4_c_1199_3},"А может, ты собиралась сбежать?",逃げ出すつもりだったとか？,PASS,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,69,18,59,671,ルイズ、いい加減にしろよ,"Louise, cut it out{#ch17_1_c_670_1}","Луиза, хватит",ルイズ、いい加減にしろよ,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,71,18,60,672,キュルケ、ちょっと言いすぎじゃ……,"Kirche, that's a bit much…{#ch17_1_c_670_2}","Кирхе, ты, по-моему, перегнула палку…",キュルケ、ちょっと言いすぎじゃ……,PASS,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,73,18,61,673,タバサ、止めてくれ,"Tabitha, stop them{#ch17_1_c_670_3}","Табита, останови их",タバサ、止めてくれ,PASS,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,715,18,374,676,爆弾好きな職人だった！？ ,A bomb-loving craftsman!?{#ch17_1_c_675_1},"Мастер, который обожает бомбы?!",爆弾好きな職人だった！？,PASS,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,717,18,375,677,職人を装った工作員だった！？,An agent disguised as a craftsman!?{#ch17_1_c_675_2},Агент под видом ремесленника!?,職人を装った工作員だった！？,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,719,18,376,678,観光好きな職人だった！？,A craftsman who wanted to see the sights?!{#ch17_1_c_675_3},"Мастер, который хотел осмотреть столицу?!",観光好きな職人だった！？,FIXED,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,1010,18,543,681,お姫さま、俺達にできることは……,"Princess, is there anything we can do…?{#ch17_1_c_680_1}","Принцесса, чем мы можем помочь?..",お姫さま、俺達にできることは……,FIXED,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,1012,18,544,682,俺はルイズに従うまでだ,I'll follow Louise's lead{#ch17_1_c_680_2},"Как Луиза решит, так и поступлю",俺はルイズに従うまでだ,FIXED,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_1.rpy,1014,18,545,683,学院が危ない！　戻らなきゃ！,The academy's in danger! We have to go back!{#ch17_1_c_680_3},Академии угрожает опасность! Надо вернуться!,学院が危ない！　戻らなきゃ！,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,107,18,669,686,ルイズ、それでいいのか？,"Louise, is that okay?{#ch17_2_c_685_1}","Луиза, ты согласна?",ルイズ、それでいいのか？,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,109,18,670,687,大丈夫っすよ、お姫さま,"It's fine, Princess{#ch17_2_c_685_2}","Всё хорошо, принцесса",大丈夫っすよ、お姫さま,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,111,18,671,688,お、俺達で大丈夫なのか？,Are we really going to be okay?{#ch17_2_c_685_3},Мы и правда справимся?,お、俺達で大丈夫なのか？,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,421,18,860,691,学院はどうなってるんだろう？,What's happening to the academy?{#ch17_2_c_690_1},Что с академией?,学院はどうなってるんだろう？,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,423,18,861,692,敵に捕まったりするんじゃないぞ,Don't get captured by the enemy{#ch17_2_c_690_2},Не попадись врагу,敵に捕まったりするんじゃないぞ,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,425,18,862,693,ほんとに虚無の魔法を使うのか？,Are you really going to use Void?{#ch17_2_c_690_3},Ты правда применишь Пустоту?,ほんとに虚無の魔法を使うのか？,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,649,18,974,1194,ルイズ,Talk to Louise for a while{#ch17_3_c_695_1},Немного поболтать с Луизой,ルイズと少し話す,FIXED,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,651,18,974,Leave,ルイズ,Go to sleep{#ch17_3_c_695_2},Лечь спать,寝る,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,822,18,1034,1195,うさぎと亀の話をする,Tell the tale of the hare and the tortoise{#ch17_3_c_1194_1},Рассказать сказку про зайца и черепаху,うさぎと亀の話をする,PASS,FIXED
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,824,18,1035,1196,明日のことについて話をする,Talk about tomorrow{#ch17_3_c_1194_2},Поговорить о завтрашнем дне,明日のことについて話をする,PASS,PASS
+RENPY_GAME\game\chapters\17\script-ch17_2.rpy,826,18,1036,1197,自分の国の話をする,Talk about my home country{#ch17_3_c_1194_3},Рассказать о своей стране,自分の国の話をする,PASS,PASS
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,166,20,89,740,俺とルイズは、別行動ですか？,Louise and I split up?{#ch19_1_c_739_1},Мы с Луизой действуем раздельно?,俺とルイズは、別行動ですか？,PASS,PASS
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,168,20,90,741,キュルケやタバサと合流できれば,If we can link up with Kirche and Tabitha{#ch19_1_c_739_2},Если удастся найти Кирхе и Табиту…,キュルケやタバサと合流できれば,PASS,FIXED
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,170,20,91,742,どちらを先にすればいいんだ？,Which should we do first?{#ch19_1_c_739_3},Что делать сперва?,どちらを先にすればいいんだ？,PASS,PASS
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,393,20,197,745,ウェザリーはそうかもしれないけど,"Weatherby may be, but…{#ch19_1_c_744_1}","Уэзерби — может, но…",ウェザリーはそうかもしれないけど,FIXED,PASS
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,395,20,198,746,彼女達にだって事情があるかも？,Maybe they had no choice?{#ch19_1_c_744_2},"Может, у них не было выбора?",彼女達にだって事情があるかも？,FIXED,FIXED
+RENPY_GAME\game\chapters\19\script-ch19_1.rpy,397,20,199,747,春奈は元に戻らないのかな？,Will Haruna ever be herself again?{#ch19_1_c_744_3},Станет ли Харуна прежней?,春奈は元に戻らないのかな？,FIXED,FIXED
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,153,20,512,752,俺に任せておけよ,Leave it to me.{#ch19_2_c_751_1},Положись на меня.,俺に任せておけよ,PASS,PASS
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,155,20,513,753,俺ってそんなに信用されてない？,Don't you trust me?{#ch19_2_c_751_2},Ты мне не доверяешь?,俺ってそんなに信用されてない？,PASS,PASS
+RENPY_GAME\game\chapters\19\script-ch19_2.rpy,157,20,514,754,ルイズ、お前の方が心配だ,"I'm more worried about you, Louise.{#ch19_2_c_751_3}","Я больше волнуюсь за тебя, Луиза.",ルイズ、お前の方が心配だ,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,630,15,342,1485,城前,In front of the castle,Перед замком,城前,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,631,15,343,1486,表通り,The main street,Главная улица,表通り,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,632,15,344,1487,裏通り,The back alley,Задний переулок,裏通り,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,633,15,345,1488,街道,The main road{#ch14_1_c_588_4},Большая дорога,街道,FIXED,PASS
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,170,15,746,1489,廊下,Corridor,Коридор,廊下,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,171,15,747,1490,表通り,The main street,Главная улица,表通り,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,172,15,748,1491,裏通り,The back alley,Задний переулок,裏通り,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_3.rpy,173,15,749,1492,城前,In front of the castle,Перед замком,城前,PASS,PASS

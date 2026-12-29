@@ -22,7 +22,7 @@ label ch14_2_scene_1485:
     # キュルケ：う～ん、
     $ show_sprites(("k 1", "s 2"))
     voice "ch14_k_051"
-    k "Mm, Weatherly isn't here either.{#ch14_k_051}"
+    k "Mm, Weatherby isn't here either.{#ch14_k_051}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：まあ、俺達の推理がホントなら、
@@ -34,7 +34,7 @@ label ch14_2_scene_1485:
     # キュルケ：そうかしら？
     $ show_sprites(("k 4", "s 4 sad"))
     voice "ch14_k_052"
-    k "You think so? The castle must be part of the final objective. She might be keeping watch.{#ch14_k_052}"
+    k "You think so? The castle must be one of their ultimate targets. She might be here to keep an eye on it.{#ch14_k_052}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：どんなことを企んでるのか、分からないしね。  [voice 3075]
@@ -69,7 +69,7 @@ label ch14_2_scene_1486:
     # キュルケ：ここには、ウェザリーはいないみたい……。  [voice 3076]
     $ show_sprites(("k 1",))
     voice "ch14_k_054"
-    k "Weatherly isn't here either…{#ch14_k_054}"
+    k "Weatherby isn't here either…{#ch14_k_054}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
@@ -88,7 +88,7 @@ label ch14_2_scene_1486:
     # サイト：げっ。
     $ show_sprites(("k 1 happy", "s 4 sad"))
     voice "ch14_s_065"
-    s "Ugh. It is a good atmosphere, though.{#ch14_s_065}"
+    s "Ugh. Well, it is a pretty romantic spot.{#ch14_s_065}"
 
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # キュルケ：ダーリン。
@@ -142,13 +142,13 @@ label ch14_2_scene_1487:
     # サイト：しかし、トリスタニアはホントにそこら中が
     $ show_sprites(("k 1", "s 2 sad"))
     voice "ch14_s_068"
-    s "Tristain really is under construction everywhere.{#ch14_s_068}"
+    s "Everywhere you look in Tristania, there's construction going on.{#ch14_s_068}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：爆弾使いが破壊しまくってるからね。
     $ show_sprites(("k 1 sad", "s 2 sad"))
     voice "ch14_k_059"
-    k "Because the bomb-thrower keeps destroying things. The locals have it rough.{#ch14_k_059}"
+    k "Because the bomber keeps destroying things. The locals have it rough.{#ch14_k_059}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：それに、職人やら何やらで外国から人も
@@ -158,13 +158,13 @@ label ch14_2_scene_1487:
 
     # キュルケ：当然、人の出入りが盛んになってるから
     voice "ch14_k_061"
-    k "Naturally, with people coming and going, public order gets worse, they say.{#ch14_k_061}"
+    k "They say it's getting less safe with so many people coming and going.{#ch14_k_061}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：なるほど。
     $ show_sprites(("k 1", "s 2"))
     voice "ch14_s_069"
-    s "I see. Even thinking about it, we need to settle this soon.{#ch14_s_069}"
+    s "I see. All the more reason to get to the bottom of this quickly, then.{#ch14_s_069}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：そうね……。  [voice 3084]
@@ -192,7 +192,7 @@ label ch14_2_scene_1488:
     # サイト：ここに、ウェザリーさんはいないか……。  [voice 10159]
     $ show_sprites(("s 2",))
     voice "ch14_s_070"
-    s "Weatherly isn't here, is she…{#ch14_s_070}"
+    s "Weatherby isn't here, is she…{#ch14_s_070}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -205,7 +205,7 @@ label ch14_2_scene_1488:
     # サイト：そういえば今日はキュルケの使い魔……。
     $ show_sprites(("k 1", "s 4 sad"))
     voice "ch14_s_071"
-    s "By the way, today it's Kirche's familiar… er…{#ch14_s_071}"
+    s "Come to think of it, Kirche, where's your familiar today… um…{#ch14_s_071}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：フレイムのこと？  [voice 3086]
@@ -217,17 +217,17 @@ label ch14_2_scene_1488:
     # サイト：そう、それ。
     $ show_sprites(("k 4", "s 2"))
     voice "ch14_s_072"
-    s "Right, that. Where did Flame go?{#ch14_s_072}"
+    s "Yeah, that's right. Where's Flame?{#ch14_s_072}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：あの子は学院にお留守番よ。
     $ show_sprites(("k 1", "s 2"))
     voice "ch14_k_065"
-    k "She's minding the academy. She'd stand out too much in the capital.{#ch14_k_065}"
+    k "I left Flame back at the academy. A familiar like that would stand out in the capital.{#ch14_k_065}"
 
     # キュルケ：まあ、何かあったらすぐに連れてくるけどね。  [voice 3088]
     voice "ch14_k_066"
-    k "Well, if anything happens, I'll bring her right away.{#ch14_k_066}"
+    k "If anything happens, though, I'll bring Flame over right away.{#ch14_k_066}"
 
     # サイト：そっか……。  [voice 10162]
     voice "ch14_s_073"
@@ -237,7 +237,7 @@ label ch14_2_scene_1488:
     # キュルケ：そうね。
     $ show_sprites(("k 4", "s 2"))
     voice "ch14_k_067"
-    k "Yeah. She might be a little angry, actually.{#ch14_k_067}"
+    k "Come to think of it, Flame might be a little upset.{#ch14_k_067}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：……えっ？  [voice 10163]
@@ -249,25 +249,25 @@ label ch14_2_scene_1488:
     # キュルケ：あたしを独り占めしてるって、
     $ show_sprites(("k 1", "s 2 sad"))
     voice "ch14_k_068"
-    k "She might be mad that you're keeping me all to yourself.{#ch14_k_068}"
+    k "Flame might be mad at you for keeping me all to yourself.{#ch14_k_068}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：ぱくっ……ってされないように
     $ show_sprites(("k 1 happy", "s 2 sad"))
     voice "ch14_k_069"
-    k "Watch out she doesn't take a bite out of you.{#ch14_k_069}"
+    k "Careful, or you might get gobbled up!{#ch14_k_069}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ぱくっ？
     $ show_sprites(("k 1 happy", "s 2 angry"))
     voice "ch14_s_075"
-    s "Bite? W-What is that supposed to mean!?{#ch14_s_075}"
+    s "G-Gobbled up!? What's that supposed to mean!?{#ch14_s_075}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ダーリン、次の場所にいってみましょう。
     $ show_sprites(("k 1", "s 2 angry"))
     voice "ch14_k_070"
-    k "Come on, darling. Let's try the next place. Next!{#ch14_k_070}"
+    k "Let's keep looking, darling. On to the next stop!{#ch14_k_070}"
 
     stop se1
     # [BGM      bgm      stop=1000]

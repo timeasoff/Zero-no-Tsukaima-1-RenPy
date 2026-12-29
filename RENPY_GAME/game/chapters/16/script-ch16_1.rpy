@@ -21,7 +21,7 @@ label ch16_1_scene_660:
     # キュルケ：やっほ～～、ダーリン。  [voice 2665]
     $ show_sprites(("k 1 happy",))
     voice "ch16_k_001"
-    k "Yoohoo~, darling.{#ch16_k_001}"
+    k "Yoo-hoo, darling!{#ch16_k_001}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
@@ -68,7 +68,7 @@ label ch16_1_scene_660:
     # キュルケ：ちょっとルイズ？
     $ show_sprites(("l 1 angry", "k 1 angry"))
     voice "ch16_k_003"
-    k "Wait, Louise? What are you doing to darling?{#ch16_k_003}"
+    k "Hey, Louise! What are you doing to my darling?{#ch16_k_003}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：せっかく、久しぶりにダーリンと
@@ -107,13 +107,13 @@ label ch16_1_scene_660:
     # キュルケ：うふふ。
     $ show_sprites(("k 1",))
     voice "ch16_k_006"
-    k "Ufufu. Isn't this fun.{#ch16_k_006}"
+    k "Hehe. Now this is getting interesting.{#ch16_k_006}"
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：いいこと、ヴァリエール。
     $ show_sprites(("k 4 happy",))
     voice "ch16_k_007"
-    k "Listen, Valliere. The bigger the obstacle, the more my flame of love burns…?{#ch16_k_007}"
+    k "Remember, Vallière, the bigger the obstacle, the brighter the flame of my love burns…{#ch16_k_007}"
 
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
@@ -129,6 +129,7 @@ label ch16_1_scene_660:
     # [BGM      bgm      play=+13]
 
     # null：………。 (no voice)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
     $ fade_fx("hallway_night", new_music="t12")
@@ -137,11 +138,11 @@ label ch16_1_scene_660:
     # キュルケ：（うふふ。
     $ show_sprites(("k 3",))
     voice "ch16_k_008"
-    th "Ufufu. If it's come to this, I'll just have to use force.{#ch16_k_008}"
+    th "Hehe. Time to take matters into my own hands.{#ch16_k_008}"
 
     # キュルケ：（恋は戦争なのよ……ルイズ？）  [voice 2673]
     voice "ch16_k_009"
-    th "Love is war… Louise?{#ch16_k_009}"
+    th "All's fair in love and war, right, Louise?{#ch16_k_009}"
 
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
@@ -154,7 +155,7 @@ label ch16_1_scene_660:
     # キュルケ：ダーリンは……？
     $ show_sprites(("k 3 happy",))
     voice "ch16_k_010"
-    k "Darling is…? Ah, that outfit is bed, right?{#ch16_k_010}"
+    k "Where's my darling…? Oh, those are his clothes. He must be in bed.{#ch16_k_010}"
 
     # ルイズ：むにゃむにゃ……。  [voice 4579]
     voice "ch16_l_005"
@@ -169,7 +170,7 @@ label ch16_1_scene_660:
     # キュルケ：うふ、ダーリン、あたしよ、あたし。
 
     voice "ch16_k_011"
-    k "Ufu, darling, it's me, me. I've come.{#ch16_k_011}"
+    k "Hehe, darling, it's me. I came to see you.{#ch16_k_011}"
 
     # キュルケ：今日こそ、ダーリンをあたしのものに
     voice "ch16_k_012"
@@ -182,7 +183,7 @@ label ch16_1_scene_660:
 
     # キュルケ：……うふふ、かわいい声しちゃって。
     voice "ch16_k_013"
-    k "…Ufufu, what a cute voice. Ticklish, ticklish…{#ch16_k_013}"
+    k "…Hehe, what a cute little voice. Tickle, tickle…{#ch16_k_013}"
 
     # ルイズ：んっ……あっ……。  [voice 4581]
     voice "ch16_l_007"
@@ -204,7 +205,7 @@ label ch16_1_scene_660:
     $ dissolve_fx("s_k_lie_2", type="cg")
     # キュルケ：うふふ、いただきま～～す。  [voice 2680]
     voice "ch16_k_016"
-    k "Ufufu, I'm helping myself~~.{#ch16_k_016}"
+    k "Hehe, don't mind if I do…{#ch16_k_016}"
 
     # サイト：……。  [voice 8086]
     voice "ch16_s_005"
@@ -212,7 +213,7 @@ label ch16_1_scene_660:
 
     # キュルケ：うふふ。  [voice 2681]
     voice "ch16_k_017"
-    k "Ufufu.{#ch16_k_017}"
+    k "Hehe.{#ch16_k_017}"
 
     # ルイズ：サイト！
     voice "ch16_l_009"
@@ -288,7 +289,7 @@ label ch16_1_scene_660:
     # キュルケ：え、え～と、夜のごあいさつ？  [voice 2684]
     $ show_sprites(("l 4", "k 3 happy"))
     voice "ch16_k_020"
-    k "E-Er… A good night greeting?{#ch16_k_020}"
+    k "U-Um… Saying good night?{#ch16_k_020}"
 
     # [SPRITE   lay1     image=+328, level=160, dir=1C]
     # ルイズ：な、なによそれは！  [voice 4589]
@@ -298,7 +299,7 @@ label ch16_1_scene_660:
 
     # ルイズ：夜のごあいさつだかなんだか
     voice "ch16_l_016"
-    l "I don't care what you call it! What were you doing to Saito while I was sleeping!?{#ch16_l_016}"
+    l "I don't care what you call it! What were you going to do to Saito right next to me while I slept!?{#ch16_l_016}"
 
     # [SPRITE   lay6     image=+704, level=160, dir=1C]
     # キュルケ：あ、そういえば……。  [voice 2685]
@@ -318,7 +319,7 @@ label ch16_1_scene_660:
     menu:
         "Pray to heaven{#ch16_1_c_660_1}":
             jump ch16_1_scene_661
-        "I'm tired today. Think tomorrow{#ch16_1_c_660_2}":
+        "I'm tired. I'll think about it tomorrow.{#ch16_1_c_660_2}":
             jump ch16_1_scene_662
         "I'll cry{#ch16_1_c_660_3}":
             jump ch16_1_scene_663
@@ -339,7 +340,7 @@ label ch16_1_scene_661:
     # ルイズ：サイト、なに現実逃避してるの！  [voice 4592]
     $ show_sprites(("l 4 angry", "k 3 sad"))
     voice "ch16_l_018"
-    l "Saito, why are you escaping reality!{#ch16_l_018}"
+    l "Saito, quit pretending this isn't happening!{#ch16_l_018}"
 
     # ルイズ：何か言ってやりなさい！
     voice "ch16_l_019"
@@ -349,7 +350,7 @@ label ch16_1_scene_661:
     # キュルケ：なによ！
     $ show_sprites(("l 4 angry", "k 3 angry"))
     voice "ch16_k_022"
-    k "What! Darling is mine, right?{#ch16_k_022}"
+    k "What!? You're mine, aren't you, darling?{#ch16_k_022}"
 
     # サイト：（……た、助けて。
     th "…H-Help me, God!{#ch16_s_011}"
@@ -386,7 +387,7 @@ label ch16_1_scene_662:
     # ルイズ：ちょっと、なによ！
     $ show_sprites(("l 4 angry", "k 3 sad"))
     voice "ch16_l_020"
-    l "Wait, what's this! Sleeping so irresponsibly!{#ch16_l_020}"
+    l "Hey! You can't just go to sleep and leave us to sort this out!{#ch16_l_020}"
 
     # キュルケ：だ、ダーリン！  [voice 2687]
     voice "ch16_k_023"
@@ -427,7 +428,7 @@ label ch16_1_scene_663:
     th "Why do I always get the short straw…?{#ch16_s_013}"
 
     # サイト：（かわいい女の子ばかりなのに、
-    th "Surrounded by such cute girls, and there's me, who can't do anything…{#ch16_s_014}"
+    th "I'm surrounded by cute girls and there's nothing I can do about it…{#ch16_s_014}"
 
     # サイト：（チクショーーっ！）
     th "Damn it!!{#ch16_s_015}"
@@ -438,7 +439,7 @@ label ch16_1_scene_663:
     # キュルケ：……どうしたのよ、ダーリン。
     $ show_sprites(("l 4", "k 3 sad"))
     voice "ch16_k_025"
-    k "…What's wrong, darling? Crying all of a sudden.{#ch16_k_025}"
+    k "…What's wrong, darling? Why the sudden tears?{#ch16_k_025}"
 
     # [SPRITE   lay1     image=+330, level=160, dir=1C]
     # ルイズ：サ、サイト？  [voice 4596]
@@ -472,7 +473,7 @@ label ch16_1_scene_663:
     # キュルケ：……ホントにもう、  [voice 2691]
     $ show_sprites(("l 4 sad", "k 3 sad"))
     voice "ch16_k_027"
-    k "…Really, you're…{#ch16_k_027}"
+    k "…Honestly, you're…{#ch16_k_027}"
 
     # ルイズ：バカなんだから。  [voice 4598]
     voice "ch16_l_024"
@@ -517,11 +518,11 @@ label ch16_1_scene_665:
     # サイト：そんなこといったら、俺なんかルイズに
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch16_s_018"
-    s "If you say that, ever since Louise summoned me I've been under this academy's care, one way or another. {#ch16_s_018}"
+    s "Well, look at me. I've been living off the academy one way or another ever since Louise summoned me.{#ch16_s_018}"
 
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
     voice "ch16_ha_002"
-    ha "Hiraga-kun is Louise-san's familiar, so of course. But I'm not…{#ch16_ha_002}"
+    ha "But you're Louise-san's familiar, Hiraga-kun. Of course she looks after you. I'm not…{#ch16_ha_002}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そりゃそうなんだけどさ……。
@@ -531,7 +532,7 @@ label ch16_1_scene_665:
 
     # サイト：それに、お互いのことを知らない
     voice "ch16_s_020"
-    s "And we're not exactly strangers to each other… So if I worked at the academy, maybe…{#ch16_s_020}"
+    s "And we're not exactly strangers… So maybe you could find work at the academy or something…{#ch16_s_020}"
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
@@ -543,23 +544,23 @@ label ch16_1_scene_665:
     # サイト：ス、スカウトって、なんの？  [voice 9276]
     $ show_sprites(("ha 1 shy", "s 1 sad"))
     voice "ch16_s_021"
-    s "S-Scouted for what?"
+    s "S-Scouted for what?{#p1n_10408}"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：劇団よ、劇団。  [voice 1805]
     $ show_sprites(("ha 1 happy", "s 1 sad"))
     voice "ch16_ha_004"
-    ha "A troupe, a troupe.{#ch16_ha_004}"
+    ha "A theater troupe wants me to join them.{#ch16_ha_004}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：劇団って、あのウェザリーの劇団のこと？  [voice 9277]
     $ show_sprites(("ha 1 happy", "s 3 sad"))
     voice "ch16_s_022"
-    s "A troupe? You mean that Weatherly's troupe?{#ch16_s_022}"
+    s "A troupe? You mean that Weatherby's troupe?{#ch16_s_022}"
 
     # ハルナ：違うの。
     voice "ch16_ha_005"
-    ha "No. Someone from another troupe who saw that play liked me and scouted me.{#ch16_ha_005}"
+    ha "No. Someone from a different troupe saw the play, liked my performance and offered me a part.{#ch16_ha_005}"
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：この際、いい機会だから、その劇団のお世話に
@@ -617,7 +618,7 @@ label ch16_1_scene_665:
     # キュルケ：ハァイ！
     $ show_sprites(("k 4 happy",))
     voice "ch16_k_028"
-    k "Hiiii! You two!{#ch16_k_028}"
+    k "Hi there, you two!{#ch16_k_028}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
@@ -643,7 +644,7 @@ label ch16_1_scene_665:
     # キュルケ：終わったことをいつまでも言ってたんじゃ、
     $ show_sprites(("k 1 happy", "ha 1 sad"))
     voice "ch16_k_030"
-    k "If I kept harping on what's past, the name of Kirche with a slight fever would cry.{#ch16_k_030}"
+    k "I wouldn't deserve to be called Kirche the Ardent if I kept dwelling on the past.{#ch16_k_030}"
 
     # ハルナ：は、はい。
     voice "ch16_ha_013"
@@ -662,19 +663,19 @@ label ch16_1_scene_665:
     # キュルケ：ハルナのために、餞別を送ろうと思ってね。
     $ show_sprites(("k 4", "ha 1 sad"))
     voice "ch16_k_033"
-    k "I wanted to give Haruna a parting gift. I've prepared a special spell for her.{#ch16_k_033}"
+    k "I wanted to give you a parting gift, Haruna. I've prepared a very special spell for you.{#ch16_k_033}"
 
     # [SPRITE   lay7     image=+984, level=160, dir=2A]
     # ハルナ：え、そんな……。  [voice 1815]
     $ show_sprites(("k 4", "ha 4"))
     voice "ch16_ha_014"
-    ha "Eh, such a thing…{#ch16_ha_014}"
+    ha "Oh, you shouldn't have…{#ch16_ha_014}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：……これが本当の、『火の魔法』の使い方よ。  [voice 2886]
     $ show_sprites(("k 1 happy", "ha 4"))
     voice "ch16_k_034"
-    k "…This is the true way to use 'fire' magic.{#ch16_k_034}"
+    k "…This is what fire magic is really for.{#ch16_k_034}"
 
     # [BGM      bgm      stop=1000]
 
@@ -736,7 +737,7 @@ label ch16_1_scene_665:
     # ハルナ：まあ、預けるだけですけどね。
     $ show_sprites(("ha 4 happy",))
     voice "ch16_ha_020"
-    ha "Well, I'm just entrusting him to you… I just hope that Louise-san doesn't break him. {#ch16_ha_020}"
+    ha "I'm only leaving him in your care, mind you. Make sure Louise-san doesn't break him.{#ch16_ha_020}"
 
     # [SPRITE   lay7     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -750,7 +751,7 @@ label ch16_1_scene_665:
     # キュルケ：うふふ、さあ？  [voice 2890]
     $ show_sprites(("k 4 happy", "s 3 sad"))
     voice "ch16_k_038"
-    k "Ufufu, why don't you guess?{#ch16_k_038}"
+    k "Hehe, wouldn't you like to know?{#ch16_k_038}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
@@ -773,6 +774,7 @@ label ch16_1_scene_665:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BG       stage    image=+60, level=200]
     $ fade_fx("town_square_night")
@@ -792,7 +794,7 @@ label ch16_1_scene_665:
     # サイト：そりゃ、まあ……。
     $ show_sprites(("k 1", "s 3 sad"))
     voice "ch16_s_031"
-    s "Well… She was like the only friend I had. And now my little sister's gone too…{#ch16_s_031}"
+    s "Well, sure… She's the only one here from my world. And now I've lost my little sister, too…{#ch16_s_031}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：いもうと？  [voice 2892]
@@ -809,14 +811,14 @@ label ch16_1_scene_665:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（……キュルケは子供になってたときの記憶は
     $ show_sprites(("k 4", "s 1 sad"))
-    th "Kirche doesn't seem to remember being a child…{#ch16_s_033}"
+    th "Kirche doesn't seem to remember anything from when she was acting like a kid…{#ch16_s_033}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：……。
     k "…{#ch16_k_041}"
 
     menu:
-        "Of course it was good, though!{#ch16_1_c_665_1}":
+        "O-Of course I'm glad she's back!{#ch16_1_c_665_1}":
             jump ch16_1_scene_666
         "Happy and sad at the same time…{#ch16_1_c_665_2}":
             jump ch16_1_scene_667
@@ -834,7 +836,7 @@ label ch16_1_scene_666:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（も、もちろん良かったんだけどね！
     $ show_sprites(("k 1", "s 1 sad"))
-    th "O-Of course it was good! Though that imbalance was something else…{#ch16_s_034}"
+    th "O-Of course I'm glad she's back! Though there was something irresistible about seeing her act so out of character…{#ch16_s_034}"
 
     # サイト：……ハァ。  [voice 9288]
     voice "ch16_s_035"
@@ -859,7 +861,7 @@ label ch16_1_scene_667:
     $ fade_fx("town_square_night", new_music="t21")
     # サイト：（うれしいような寂しいような……。
     $ show_sprites(("k 1", "s 1 sad"))
-    th "Happy and sad… Mixed feelings. And that imbalance was exquisite…{#ch16_s_036}"
+    th "I'm glad, but I miss her a little, too… It's complicated. That other side of her was quite a sight…{#ch16_s_036}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：……ダーリン？  [voice 2894]
@@ -944,7 +946,7 @@ label ch16_1_scene_669:
 
     # キュルケ：うふふ、もしかして、
     voice "ch16_k_047"
-    k "Ufufu. Were you thinking something naughty?{#ch16_k_047}"
+    k "Hehe, were you thinking naughty thoughts?{#ch16_k_047}"
 
     # サイト：え？  [voice 9292]
     voice "ch16_s_040"
@@ -952,7 +954,7 @@ label ch16_1_scene_669:
 
     # キュルケ：もう、だめよ？
     voice "ch16_k_048"
-    k "No, you can't! Big brother?{#ch16_k_048}"
+    k "Now, now, you shouldn't do that, big brother…{#ch16_k_048}"
 
     # サイト：……え？  [voice 9293]
     voice "ch16_s_041"
@@ -976,7 +978,7 @@ label ch16_1_scene_669:
 
     # キュルケ：うふふ！  [voice 2900]
     voice "ch16_k_049"
-    k "Ufufu!{#ch16_k_049}"
+    k "Hehe!{#ch16_k_049}"
 
     stop se1
     # [BGM      bgm      stop=1000]

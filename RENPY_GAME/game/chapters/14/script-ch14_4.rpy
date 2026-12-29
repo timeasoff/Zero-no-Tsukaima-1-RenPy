@@ -26,7 +26,7 @@ label ch14_4_scene_609:
     # サイト：催眠暗示による幼児退行だって？  [voice 12997]
     $ show_sprites(("s 1 angry",))
     voice "ch14_s_114"
-    s "Infantile regression from hypnotic suggestion, you say?{#ch14_s_114}"
+    s "You mean a hypnotic suggestion made her revert to childhood?{#ch14_s_114}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
@@ -39,13 +39,13 @@ label ch14_4_scene_609:
     # モンモランシー：魔法と、催眠術的な暗示の複合技ね。
     $ show_sprites(("m 4 sad", "s 1 angry"))
     voice "ch14_m_011"
-    m "It's a combined technique of magic and hypnotic suggestion. Honestly, it's impressive.{#ch14_m_011}"
+    m "They combined magic with hypnotic suggestion. Honestly, it's impressive.{#ch14_m_011}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：じゃあ、ウェザリーの一味がキュルケに……。  [voice 12998]
     $ show_sprites(("m 4 sad", "s 1 sad"))
     voice "ch14_s_115"
-    s "So Weatherly's group did something to Kirche…{#ch14_s_115}"
+    s "So Weatherby's group did something to Kirche…{#ch14_s_115}"
 
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # モンモランシー：ええ、おそらく。  [voice 4135]
@@ -95,7 +95,7 @@ label ch14_4_scene_609:
     k "Ehehe… Big brother, I love youuu…{#ch14_k_085}"
 
     # サイト：（あのキュルケをここまでにしてしまう。
-    th "Seeing Kirche like this… This is definitely a warning… What should I do…?{#ch14_s_118}"
+    th "If they could do this to someone like Kirche… Yeah, it's definitely a warning. What do I do…?{#ch14_s_118}"
 
     menu:
         "Give in{#ch14_4_c_609_1}":
@@ -124,7 +124,7 @@ label ch14_4_scene_610:
     # ルイズ：引こうなんていうんじゃないでしょうね？
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch14_l_031"
-    l "You're not saying you'd give in to a threat, are you?{#ch14_l_031}"
+    l "You're not going to say we should back down, are you? Just because they threatened us…{#ch14_l_031}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：うっ。
@@ -202,7 +202,7 @@ label ch14_4_scene_611:
     # サイト：こんなひどいことをする奴らを……。
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch14_s_123"
-    s "People who do such terrible things… can't be allowed to run rampant.{#ch14_s_123}"
+    s "We can't let people who'd do something this horrible… get away with it.{#ch14_s_123}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そうね。
@@ -268,7 +268,7 @@ label ch14_4_scene_612:
     # ルイズ：まったく、もう！  [voice 7043]
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch14_l_041"
-    l "Honestly, really!{#ch14_l_041}"
+    l "Oh, honestly!{#ch14_l_041}"
 
     # → next scene 613
     jump ch14_4_scene_613
@@ -294,7 +294,7 @@ label ch14_4_scene_613:
     # シエスタ：普段のミス・ツェルプストーからは、
     $ show_sprites(("l 1 sad", "si 1"))
     voice "ch14_si_006"
-    si "It's hard to imagine this from the usual Miss Zerbst—so shy and quiet.{#ch14_si_006}"
+    si "Who'd have thought Miss Zerbst could be so shy and quiet around people?{#ch14_si_006}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     hide]
@@ -302,7 +302,7 @@ label ch14_4_scene_613:
     # キュルケ：うふふ、おにいちゃん。  [voice 3754]
     $ show_sprites(("k 1 happy",))
     voice "ch14_k_086"
-    k "Ufufu, big brother.{#ch14_k_086}"
+    k "Hehe, big brother.{#ch14_k_086}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -330,14 +330,14 @@ label ch14_4_scene_613:
     # モンモランシー：時間がかかるかもしれないけど、
     $ show_sprites(("m 1",))
     voice "ch14_m_013"
-    m "It may take time, but I'll try to make a medicine.{#ch14_m_013}"
+    m "It might take a while, but I'll try to make a remedy.{#ch14_m_013}"
 
     # [SPRITE   lay3     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：なんとかなるのか！
     $ show_sprites(("m 1", "s 1 angry"))
     voice "ch14_s_128"
-    s "Can you manage it! Montmon!{#ch14_s_128}"
+    s "You can help her, Montmon!?{#ch14_s_128}"
 
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # モンモランシー：保証はできないけどね。  [voice 4137]
@@ -362,7 +362,7 @@ label ch14_4_scene_613:
     # モンモランシー：それより、あなた達はこれからどうするの？
     $ show_sprites(("m 4 sad",))
     voice "ch14_m_016"
-    m "More importantly, what will you all do now? Not forgiving them is fine, but our enemy is a huge organization.{#ch14_m_016}"
+    m "Anyway, what are you going to do now? It's all very well to say you won't forgive them, but you're probably up against a pretty big organization.{#ch14_m_016}"
 
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
     # モンモランシー：悔しいけど、これ以上は女王様に助けて
@@ -403,7 +403,7 @@ label ch14_4_scene_614:
 
     # サイト：（キュルケのやつ、静かになったと思ったら、
     $ show_sprites(("k 1", "t 1 happy"))
-    th "Kirche went quiet—so she was with Tabitha, huh…{#ch14_s_130}"
+    th "So that's why Kirche went quiet. She's over there with Tabitha…{#ch14_s_130}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -416,7 +416,7 @@ label ch14_4_scene_614:
     # キュルケ：うん、タバサおねえちゃんに、
     $ show_sprites(("k 1 happy", "s 1"))
     voice "ch14_k_088"
-    k "Mm. Tabitha onee-chan is reading me a story.{#ch14_k_088}"
+    k "Uh-huh! My big sister Tabitha's reading me a story.{#ch14_k_088}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -444,14 +444,14 @@ label ch14_4_scene_614:
     k "Yay! Yay!{#ch14_k_090}"
 
     # サイト：（普段はお姉さんの役割だったキュルケを
-    th "Tabitha is soothing Kirche—the one who's usually the big sister…{#ch14_s_132}"
+    th "Look at Tabitha taking care of Kirche… Usually it's Kirche who plays the big sister.{#ch14_s_132}"
 
     menu:
-        "Watch over them warmly{#ch14_4_c_614_1}":
+        "Watch them fondly{#ch14_4_c_614_1}":
             jump ch14_4_scene_615
         "Feel a little relieved{#ch14_4_c_614_2}":
             jump ch14_4_scene_616
-        "Jealous of Tabitha{#ch14_4_c_614_3}":
+        "Feel jealous of Tabitha{#ch14_4_c_614_3}":
             jump ch14_4_scene_617
 
 label ch14_4_scene_615:
@@ -468,14 +468,14 @@ label ch14_4_scene_615:
     # サイト：タバサって実は面倒見がいいんだな。  [voice 13011]
     $ show_sprites(("s 1",))
     voice "ch14_s_133"
-    s "Tabitha's actually quite good with kids.{#ch14_s_133}"
+    s "You're really good at looking after people, Tabitha.{#ch14_s_133}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：そう？  [voice 15790]
     $ show_sprites(("t 1", "s 1"))
     voice "ch14_t_014"
-    t "Is she?{#ch14_t_014}"
+    t "Am I?{#ch14_t_014}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     hide]
@@ -599,6 +599,7 @@ label ch14_4_scene_618:
     $ fade_fx("sky_night", type="cg", new_music="t28")
     pause(2.0)
     # null：………。 (no voice)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BGM      bgm      stop=1000]
 
@@ -611,20 +612,20 @@ label ch14_4_scene_618:
     # ハルナ：平賀くん、キュルケさんにつきっきりですね。  [voice 2451]
     $ show_sprites(("ha 2",))
     voice "ch14_ha_004"
-    ha "Hiraga-kun, you're glued to Kirche-san, aren't you?{#ch14_ha_004}"
+    ha "Hiraga-kun hasn't left Kirche-san's side, has he?{#ch14_ha_004}"
 
     # [SPRITE   lay7     x=224, y=0]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：サイトさん、本当は小さい娘が
     $ show_sprites(("si 1 sad", "ha 2"))
     voice "ch14_si_007"
-    si "Saito-san, do you actually like little girls?{#ch14_si_007}"
+    si "Do you think Saito-san actually likes little girls?{#ch14_si_007}"
 
     # [SPRITE   lay7     image=+968, level=160, dir=1B]
     # ハルナ：平賀くん、日本ではそんなこと
     $ show_sprites(("si 1 sad", "ha 2 sad"))
     voice "ch14_ha_005"
-    ha "Hiraga-kun, in Japan you were never like this… But maybe you were just hiding it…{#ch14_ha_005}"
+    ha "Hiraga-kun wasn't like this back in Japan… Unless he was just hiding it…{#ch14_ha_005}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：ま、まあまあ……。  [voice 15076]
@@ -678,11 +679,11 @@ label ch14_4_scene_618:
 
     # ハルナ：ああっ、ひざまくらですか！
     voice "ch14_ha_008"
-    ha "Ah! A lap pillow! What an attack!{#ch14_ha_008}"
+    ha "Oh! She's using his lap as a pillow! What a move!{#ch14_ha_008}"
 
     # シエスタ：い、いいんですか！
     voice "ch14_si_009"
-    si "I-Is this all right! Miss Valliere!?{#ch14_si_009}"
+    si "A-Are you going to allow this, Miss Vallière!?{#ch14_si_009}"
 
     # ルイズ：し、知らないもん！  [voice 7048]
     voice "ch14_l_046"
@@ -892,7 +893,7 @@ label ch14_4_scene_1491:
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（この裏路地から分かれたはずだけど、
     $ show_sprites(("s 2 sad",))
-    th "We should have split off from this back alley, but there's no trace of her…{#ch14_s_151}"
+    th "I'm pretty sure this is the alley where we split up, but I can't find a single clue…{#ch14_s_151}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ギーシュ！
@@ -928,7 +929,7 @@ label ch14_4_scene_1491:
     # サイト：ウェザリーがあの爆弾使いの
     $ show_sprites(("ha 2 angry", "s 2 angry"))
     voice "ch14_s_154"
-    s "Weatherly was in with that bomb-thrower, it seems.{#ch14_s_154}"
+    s "Weatherby was in with that bomber, it seems.{#ch14_s_154}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：キュルケは俺をかばって……。  [voice 10175]
@@ -1059,7 +1060,7 @@ label ch14_4_scene_1189:
 
     # サイト：ど、どうしたんだ？
     voice "ch14_s_165"
-    s "W-What's wrong? Out here so late at night.{#ch14_s_165}"
+    s "W-What's the matter? What are you doing up so late?{#ch14_s_165}"
 
     # キュルケ：あ、あのね。
     voice "ch14_k_100"
@@ -1098,7 +1099,7 @@ label ch14_4_scene_1189:
     menu:
         "Gladly{#ch14_4_c_1189_1}":
             jump ch14_4_scene_1190
-        "…Well, all right{#ch14_4_c_1189_2}":
+        "…Oh well, I guess I have no choice{#ch14_4_c_1189_2}":
             jump ch14_4_scene_1191
         "N-No, absolutely not!{#ch14_4_c_1189_3}":
             jump ch14_4_scene_1192
@@ -1111,7 +1112,7 @@ label ch14_4_scene_1190:
     $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # サイト：だ、大歓迎……かな？  [voice 9083]
     voice "ch14_s_169"
-    s "M-More than welcome… I think?{#ch14_s_169}"
+    s "I-I'd be happy to have you… I think?{#ch14_s_169}"
 
     # [EVENT_CG event    image=+252, level=80]
     $ dissolve_fx("k_cute", type="cg")
@@ -1125,7 +1126,7 @@ label ch14_4_scene_1190:
 
     # サイト：ううっ……。
     voice "ch14_s_170"
-    s "Ugh… Are you sure that was all right?{#ch14_s_170}"
+    s "Ugh… Did I really do the right thing?{#ch14_s_170}"
 
     # → next scene 1193
     jump ch14_4_scene_1193
@@ -1138,7 +1139,7 @@ label ch14_4_scene_1191:
     $ dissolve_fx("k_cute_2", type="cg", new_music="t13")
     # サイト：はぁ、仕方ないか。  [voice 9085]
     voice "ch14_s_171"
-    s "Sigh. All right, then.{#ch14_s_171}"
+    s "Oh, all right. I suppose I have no choice.{#ch14_s_171}"
 
     # サイト：いいよ、
     voice "ch14_s_172"
@@ -1181,7 +1182,7 @@ label ch14_4_scene_1192:
 
     # サイト：そ、そんなこと言われたって！  [voice 9090]
     voice "ch14_s_176"
-    s "D-Don't look at me like that!{#ch14_s_176}"
+    s "B-But even if you ask me like that…!{#ch14_s_176}"
 
     # キュルケ：うう～～。  [voice 2870]
     voice "ch14_k_110"
@@ -1206,7 +1207,7 @@ label ch14_4_scene_1192:
     # キュルケ：えへへ、おにいちゃん！
     $ show_sprites(None)
     voice "ch14_k_111"
-    k "Ehehe, big brother! I love you~.{#ch14_k_111}"
+    k "Hehe, big brother! I love you!{#ch14_k_111}"
 
     # サイト：だ、抱きつくんじゃないって！  [voice 9092]
     voice "ch14_s_178"
@@ -1259,6 +1260,7 @@ label ch14_4_scene_1193:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night")
@@ -1267,7 +1269,7 @@ label ch14_4_scene_1193:
     # キュルケ：……スゥ……スゥ。  [voice 2874]
     $ show_sprites(("s 5 sad",))
     voice "ch14_k_114"
-    k "…Suu… Suu."
+    k "…Zzz… Zzz…"
 
     # サイト：はあ、ようやく眠ってくれたか……。  [voice 9097]
     voice "ch14_s_185"
@@ -1295,16 +1297,16 @@ label ch14_4_scene_1193:
     # サイト：この状態をルイズに見られたら……。  [voice 9101]
     $ show_sprites(("s 5 sad",))
     voice "ch14_s_189"
-    s "If Louise sees me like this…{#ch14_s_189}"
+    s "If Louise catches us like this…{#ch14_s_189}"
 
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # サイト：（がたがたぶるぶる……）
-    th "Chattering and trembling…"
+    th "Brrr… I can't stop shaking…"
 
     # キュルケ：……スゥ……スゥ。  [voice 2875]
     voice "ch14_k_115"
-    k "…Suu… Suu."
+    k "…Zzz… Zzz…"
 
     # [SPRITE   lay5     image=+412, level=160, dir=1C]
     # サイト：……。  [voice 9102]
@@ -1322,14 +1324,14 @@ label ch14_4_scene_1193:
     # サイト：ルイズなんて、怖くない。
     $ show_sprites(("s 5 angry",))
     voice "ch14_s_193"
-    s "Louise isn't scary. Louise isn't scary.{#ch14_s_193}"
+    s "I'm not afraid of Louise. I'm not afraid of Louise.{#ch14_s_193}"
 
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # サイト：（がたがたぶるぶる……）
     $ show_sprites(("s 5 sad",))
-    th "Chattering and trembling…"
+    th "Brrr… I can't stop shaking…"
 
     # キュルケ：……んっ、おにいちゃん。  [voice 2876]
     voice "ch14_k_116"

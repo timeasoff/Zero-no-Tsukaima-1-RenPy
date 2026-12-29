@@ -341,14 +341,14 @@ label ch14_1_scene_583:
     # キュルケ：別に、女王陛下は遊びで一座の公演に
     $ show_sprites(("k 4", "s 4 sad"))
     voice "ch14_k_013"
-    k "The Queen didn't join a troupe for fun, you know.{#ch14_k_013}"
+    k "Her Majesty didn't take part in the troupe's performance just for fun, you know.{#ch14_k_013}"
 
     menu:
-        "Weatherly is an agent, then?{#ch14_1_c_583_1}":
+        "So Weatherby-san is an agent?{#ch14_1_c_583_1}":
             jump ch14_1_scene_584
-        "Too much of a coincidence, isn't it?{#ch14_1_c_583_2}":
+        "Doesn't it all fit a little too neatly?{#ch14_1_c_583_2}":
             jump ch14_1_scene_585
-        "The Princess was just playing, right?{#ch14_1_c_583_3}":
+        "The princess was just having fun, right?{#ch14_1_c_583_3}":
             jump ch14_1_scene_586
 
 label ch14_1_scene_584:
@@ -363,7 +363,7 @@ label ch14_1_scene_584:
     # サイト：つまり、ウェザリーさんはレコン・キスタが
     $ show_sprites(("k 4", "s 2"))
     voice "ch14_s_024"
-    s "So Weatherly is an agent sent by Reconquista?{#ch14_s_024}"
+    s "So Weatherby-san is an agent sent by the Reconquista?{#ch14_s_024}"
 
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # キュルケ：状況だけをみていれば、そうなるわね。  [voice 3705]
@@ -393,7 +393,7 @@ label ch14_1_scene_585:
     # キュルケ：確かに話ができすぎてるわね。
     $ show_sprites(("k 1", "s 4"))
     voice "ch14_k_015"
-    k "True, it's too convenient. Especially that we were written into it. There's one more thing we're missing.{#ch14_k_015}"
+    k "It does fit together a little too neatly. Especially the part where we got drawn into it. There must be one more piece we're missing.{#ch14_k_015}"
 
     # [SPRITE   lay5     image=+401, level=157, dir=1B]
     # サイト：見過ごしてること？  [voice 12930]
@@ -416,7 +416,7 @@ label ch14_1_scene_586:
     # サイト：お姫さまは遊びだろ？
     $ show_sprites(("k 4", "s 4"))
     voice "ch14_s_027"
-    s "The Princess was just playing around, right? I wanted to spend time with Louise for once.{#ch14_s_027}"
+    s "The princess was just having fun, wasn't she? She wanted to spend some time with Louise for a change.{#ch14_s_027}"
 
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # キュルケ：その冗談は笑えないわね。  [voice 3707]
@@ -451,7 +451,7 @@ label ch14_1_scene_587:
     # [SPRITE   lay6     image=+676, level=156, dir=1A]
     # キュルケ：ルイズに話すには、まだ証拠が足りないわ。  [voice 3708]
     voice "ch14_k_017"
-    k "There isn't enough evidence yet.{#ch14_k_017}"
+    k "I don't have enough evidence to tell Louise yet.{#ch14_k_017}"
 
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
     # サイト：で、でも！  [voice 12934]
@@ -463,7 +463,7 @@ label ch14_1_scene_587:
     # キュルケ：だって、あのルイズよ？
     $ show_sprites(("k 1 sad", "s 2 angry"))
     voice "ch14_k_018"
-    k "It's Louise, isn't it? Tell her carelessly and she'll charge in and make a scene.{#ch14_k_018}"
+    k "You know Louise. One word out of place and she'll charge straight in and cause an uproar.{#ch14_k_018}"
 
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：うっ……確かに……。  [voice 12935]
@@ -475,7 +475,7 @@ label ch14_1_scene_587:
     # キュルケ：うふふ……。
     $ show_sprites(("k 4 happy", "s 2 sad"))
     voice "ch14_k_019"
-    k "Ufufu… Besides, the contest is still going, you know!{#ch14_k_019}"
+    k "Hehe… Besides, our bet's still on!{#ch14_k_019}"
 
     # [SPRITE   lay5     image=+440, level=157, dir=2B]
     # サイト：……へ？
@@ -487,7 +487,7 @@ label ch14_1_scene_587:
     # キュルケ：さあ、ダーリン！
     $ show_sprites(("k 1", "s 4 sad"))
     voice "ch14_k_020"
-    k "Come on, darling! To the night streets again!{#ch14_k_020}"
+    k "Come on, darling! Time for another night out on the town!{#ch14_k_020}"
 
     # [SPRITE   lay5     image=+405, level=157, dir=1B]
     # サイト：ちょ、ちょっと待てーーっ！  [voice 12937]
@@ -524,7 +524,7 @@ label ch14_1_scene_588:
     # サイト：ど、どうしたんだよ。
     $ show_sprites(("k 1 happy", "s 2 sad"))
     voice "ch14_s_034"
-    s "W-What are you doing? Pressing against me… It's embarrassing!{#ch14_s_034}"
+    s "W-Why are you suddenly pressing up against me like that? You're making me blush!{#ch14_s_034}"
 
     # キュルケ：あーら、ダーリン。
     voice "ch14_k_022"
@@ -534,7 +534,7 @@ label ch14_1_scene_588:
     # キュルケ：カモフラージュよ、カモフラージュ。
     $ show_sprites(("k 4 happy", "s 2 sad"))
     voice "ch14_k_023"
-    k "It's a disguise, a disguise. If we don't act like lovers, they'll get suspicious, right?{#ch14_k_023}"
+    k "It's our cover, darling. If we don't pretend we're a couple, people will get suspicious, won't they?{#ch14_k_023}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：そ、そっか？  [voice 12939]
@@ -546,21 +546,21 @@ label ch14_1_scene_588:
     # キュルケ：うふふ、でも、２人でこうしてると、
     $ show_sprites(("k 4 shy", "s 4 sad"))
     voice "ch14_k_024"
-    k "Ufufu, but being like this with just the two of us feels like a date.{#ch14_k_024}"
+    k "Hehe… Still, here we are, just the two of us. It's almost like a date.{#ch14_k_024}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：うふふ、ダーリンとデート。
     $ show_sprites(("k 1 happy", "s 4 sad"))
     voice "ch14_k_025"
-    k "Ufufu, a date with darling. A date with darling.{#ch14_k_025}"
+    k "Hehe, a date with my darling! A date with my darling!{#ch14_k_025}"
 
     # サイト：（うわ、キュルケの体が俺の腕に……。
-    th "Whoa, Kirche's body is against my arm… Why am I surrounded by girls ever since I came to this world…?{#ch14_s_036}"
+    th "Whoa, Kirche's pressed right up against my arm… Why do girls keep coming on to me ever since I arrived in this world…?{#ch14_s_036}"
 
     # [SPRITE   lay5     image=+442, level=160, dir=2B]
     # サイト：（これってモテ期が来たってことですか？）
     $ show_sprites(("k 1 happy", "s 4 shy"))
-    th "Is this my popular phase…?{#ch14_s_037}"
+    th "Am I finally a hit with the girls?{#ch14_s_037}"
 
     # ルイズ：そんなはずないでしょ！
     voice "ch14_l_005"
@@ -604,7 +604,7 @@ label ch14_1_scene_588:
 
     # キュルケ：うふふ……。
     voice "ch14_k_028"
-    k "Ufufu… A red-faced darling is cute too! I don't want to let go!{#ch14_k_028}"
+    k "Hehe… You're cute when you blush too, darling! I never want to let you go!{#ch14_k_028}"
 
     # サイト：お願いです。
     voice "ch14_s_041"
@@ -612,11 +612,11 @@ label ch14_1_scene_588:
 
     # キュルケ：さぁ、ダーリン。
     voice "ch14_k_029"
-    k "Come on, darling. Let's find Weatherly!{#ch14_k_029}"
+    k "Come on, darling. Let's find Weatherby!{#ch14_k_029}"
 
     # サイト：お願いです。
     voice "ch14_s_042"
-    s "Please. Listen to people.{#ch14_s_042}"
+    s "Please. Would you listen to me for once?{#ch14_s_042}"
 
     # 【移動】城前/表通り/裏通り/街道 → 589/590/591/592 → extra 1485/1486/1487/1488
     # (пустые стабы 589–592 из источника сохранены как узлы перехода)
@@ -630,7 +630,7 @@ label ch14_1_map588:
         {"sprite": "k 1", "text": "In front of the castle", "target": "ch14_2_scene_1485", "jump": True},
         {"sprite": "k 1", "text": "The main street", "target": "ch14_2_scene_1486", "jump": True},
         {"sprite": "k 1", "text": "The back alley", "target": "ch14_2_scene_1487", "jump": True},
-        {"sprite": "k 1", "text": "The street{#ch14_1_c_588_4}", "target": "ch14_2_scene_1488", "jump": True},
+        {"sprite": "k 1", "text": "The main road{#ch14_1_c_588_4}", "target": "ch14_2_scene_1488", "jump": True},
     ], music="t3", background="images/bg/town_square_night.webp", visited=ch14_1_map588_seen)
 
     stop se1
@@ -716,7 +716,7 @@ label ch14_1_scene_593:
     # サイト：いたっ！
     $ show_sprites(("s 2 angry",))
     voice "ch14_s_043"
-    s "There! It's Weatherly-san!{#ch14_s_043}"
+    s "There! It's Weatherby-san!{#ch14_s_043}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
@@ -759,7 +759,7 @@ label ch14_1_scene_593:
     # サイト：キュルケ。
     $ show_sprites(("k 1", "s 4 angry"))
     voice "ch14_s_045"
-    s "Kirche. Are you walking rather slowly today?{#ch14_s_045}"
+    s "Kirche, isn't she walking awfully slowly tonight?{#ch14_s_045}"
 
     # [SPRITE   lay5     level=157]
     # [SPRITE   lay19    image=+940, level=153, dir=1A]
@@ -767,7 +767,7 @@ label ch14_1_scene_593:
     # デルフリンガー：ああ、相棒。
     $ show_sprites(("k 1", "d 1", "s 4 angry"))
     voice "ch14_d_002"
-    d "Ah, partner. It's almost like she's deliberately leading us on…{#ch14_d_002}"
+    d "Yeah, partner. Almost like she wants us to follow her…{#ch14_d_002}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay6     image=+680, level=156, dir=1A]
@@ -810,7 +810,7 @@ label ch14_1_scene_593:
     # キュルケ：出てきなさい、ウェザリー！
     $ show_sprites(("k 4 angry", "s 2 angry"))
     voice "ch14_k_034"
-    k "Come out, Weatherly! You're here, aren't you?!{#ch14_k_034}"
+    k "Come out, Weatherby! You're here, aren't you?!{#ch14_k_034}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -826,7 +826,7 @@ label ch14_1_scene_593:
     # ウェザリー：おやおや。
     $ show_sprites(("mage", "w 1", "mage"))
     voice "ch14_w_004"
-    w "My my. What does the leading pair want with this troupe leader?{#ch14_w_004}"
+    w "Well, well. What could my two stars possibly want with their humble troupe director?{#ch14_w_004}"
 
     # [SPRITE   lay11    hide]
     # [SPRITE   lay12    hide]
@@ -836,11 +836,11 @@ label ch14_1_scene_593:
     # サイト：ウェザリーさん！  [voice 12950]
     $ show_sprites(("k 1 angry", "s 2 angry"))
     voice "ch14_s_048"
-    s "Weatherly-san!{#ch14_s_048}"
+    s "Weatherby-san!{#ch14_s_048}"
 
     # キュルケ：ウェザリーこそ、こんな怪しい魔導士を
     voice "ch14_k_035"
-    k "And what are you plotting, Weatherly, with such suspicious mages in tow?{#ch14_k_035}"
+    k "And what are you plotting, Weatherby, with such suspicious mages in tow?{#ch14_k_035}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -889,7 +889,7 @@ label ch14_1_scene_594:
     # サイト：よっし！
     $ show_sprites(("s 2 angry",))
     voice "ch14_s_049"
-    s "All right! Next is you, Weatherly!{#ch14_s_049}"
+    s "All right, Weatherby! You're next!{#ch14_s_049}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
@@ -912,14 +912,14 @@ label ch14_1_scene_594:
 
     # キュルケ：ダーリン！
     voice "ch14_k_036"
-    k "Darling! New ones!{#ch14_k_036}"
+    k "Darling, reinforcements!{#ch14_k_036}"
 
     # 魔導士：……。
     mage "…{#ch14_mage_003}"
 
     # サイト：くそ、この人数。
     voice "ch14_s_050"
-    s "Damn, so many of them. It's endless!{#ch14_s_050}"
+    s "Damn it, there's no end to them!{#ch14_s_050}"
 
     # キュルケ：ホントね。
     voice "ch14_k_037"
@@ -931,11 +931,11 @@ label ch14_1_scene_594:
 
     # キュルケ：川の水を蒸発させて霧を作るわ。
     voice "ch14_k_038"
-    k "I'll evaporate the river water to make fog. In the confusion, let's split in two.{#ch14_k_038}"
+    k "I'll turn some of the river water into steam to make a fog. We'll split up while they can't see us.{#ch14_k_038}"
 
     # キュルケ：あたしは敵をひきつけて逃げるわ。
     voice "ch14_k_039"
-    k "I'll draw the enemy and run. Meanwhile, get Louise and the others.{#ch14_k_039}"
+    k "I'll lead them away. You go get Louise and the others, darling.{#ch14_k_039}"
 
     # サイト：そんなことができるのか！  [voice 12954]
     voice "ch14_s_052"
@@ -944,14 +944,14 @@ label ch14_1_scene_594:
     # [SPRITE   lay6     hide]
     # キュルケ：できないことは言わないわ。
     voice "ch14_k_040"
-    k "I don't say what I can't do. I'm Kirche with a slight fever, after all.{#ch14_k_040}"
+    k "I wouldn't suggest it if I couldn't. I'm Kirche the Ardent, after all.{#ch14_k_040}"
 
     menu:
         "Got it{#ch14_1_c_594_1}":
             jump ch14_1_scene_595
-        "Let's run together{#ch14_1_c_594_2}":
+        "Let's get away together{#ch14_1_c_594_2}":
             jump ch14_1_scene_596
-        "You can't evaporate with a slight fever{#ch14_1_c_594_3}":
+        "Being ardent won't make water boil{#ch14_1_c_594_3}":
             jump ch14_1_scene_597
 
 label ch14_1_scene_595:
@@ -966,7 +966,7 @@ label ch14_1_scene_595:
 
     # キュルケ：気をつけてね、ダーリン。
     voice "ch14_k_041"
-    k "Be careful, darling. Once you link up with Louise and the others, counterattack at once.{#ch14_k_041}"
+    k "Be careful, darling. As soon as you find Louise and the others, strike back!{#ch14_k_041}"
     $ tndl(30)
 
     # サイト：もちろん。
@@ -984,11 +984,11 @@ label ch14_1_scene_596:
     $ dissolve_fx("s_k_fight", type="cg", new_music="t26")
     # サイト：キュルケ、１人で敵を引きつけるのか？
     voice "ch14_s_055"
-    s "Kirche, drawing them all on alone? That's too dangerous.{#ch14_s_055}"
+    s "Kirche, you're going to lure them all away by yourself? That's too dangerous!{#ch14_s_055}"
 
     # キュルケ：うふふ、あたしを誰だと思ってるの？  [voice 3733]
     voice "ch14_k_042"
-    k "Ufufu, who do you think I am?{#ch14_k_042}"
+    k "Hehe, who do you think I am?{#ch14_k_042}"
     $ tndl(-30)
 
     # サイト：……。  [voice 12958]
@@ -1001,7 +1001,7 @@ label ch14_1_scene_596:
 
     # キュルケ：大丈夫。
     voice "ch14_k_044"
-    k "It's fine. Once you join Louise and the others, counterattack right away."
+    k "Don't worry. Once you're back with Louise and the others, strike back right away."
 
     # サイト：分かった。
     voice "ch14_s_057"
@@ -1018,11 +1018,11 @@ label ch14_1_scene_597:
     $ dissolve_fx("s_k_fight", type="cg", new_music="t26")
     # サイト：微熱だと水が蒸発しないだろ。  [voice 12960]
     voice "ch14_s_058"
-    s "With a slight fever, you can't evaporate water.{#ch14_s_058}"
+    s "Being ardent won't make the water boil, you know.{#ch14_s_058}"
 
     # キュルケ：もう、ダーリン。
     voice "ch14_k_045"
-    k "Really, darling. Don't fuss over details. I don't say what I can't do.{#ch14_k_045}"
+    k "Oh, darling, don't split hairs. I wouldn't promise something I couldn't do.{#ch14_k_045}"
 
     # キュルケ：ダーリン、お願い。
     voice "ch14_k_046"
@@ -1030,7 +1030,7 @@ label ch14_1_scene_597:
 
     # キュルケ：大丈夫。
     voice "ch14_k_047"
-    k "It's fine. Once you join Louise and the others, counterattack right away."
+    k "Don't worry. Once you're back with Louise and the others, strike back right away."
 
     # サイト：分かった。
     voice "ch14_s_059"
@@ -1063,7 +1063,7 @@ label ch14_1_scene_598:
     # キュルケ：本当の『火』の魔法がどんなものか、
     $ show_sprites(("k 7 angry",))
     voice "ch14_k_049"
-    k "I'll show you what the true magic of 'fire' is—Kirche with a slight fever!{#ch14_k_049}"
+    k "Now let Kirche the Ardent show you what real fire magic looks like!{#ch14_k_049}"
 
     play sound sfx_0095
     # [BG       stage    vibrate=21]
@@ -1087,7 +1087,7 @@ label ch14_1_scene_598:
     # 魔導士：くっ！
 
     voice "ch14_mage_004"
-    mage "Tch! What is this! This steam!{#ch14_mage_004}"
+    mage "Gah! Where'd all this steam come from!?{#ch14_mage_004}"
 
     # ウェザリー：馬鹿者！
     voice "ch14_w_010"

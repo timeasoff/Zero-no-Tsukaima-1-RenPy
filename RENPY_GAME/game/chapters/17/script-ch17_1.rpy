@@ -14,13 +14,13 @@ label ch17_1_scene_670:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     # サイト：（演劇が終わってから、かれこれ数日。
-    th "A few days since the play ended. No leads on the bomb-thrower, only time passing…{#ch17_s_001}"
+    th "It's been several days since the play ended, and we're still no closer to solving the bombings…{#ch17_s_001}"
 
     # サイト：（一度、みんなそろって魔法学院に
     th "We all went back to the academy once, but…{#ch17_s_002}"
 
     # サイト：（結果らしい結果をだせなかったことと、
-    th "No real results, and we still don't know who the bomb-thrower is—everyone's on edge…{#ch17_s_003}"
+    th "No real results, and we still don't know who the bomber is—everyone's on edge…{#ch17_s_003}"
 
     # [BGM      bgm      stop=1000]
 
@@ -45,7 +45,7 @@ label ch17_1_scene_670:
     # キュルケ：あら、ヴァリエールの御令嬢はおつむばかりか
     $ show_sprites(("k 1 happy",))
     voice "ch17_k_001"
-    k "Oh, is the young lady of Valliere hard of hearing as well as empty-headed? Well, darling, what do you think?{#ch17_k_001}"
+    k "Oh dear, is Mademoiselle Vallière a little hard of hearing as well as a little slow? What do you think, darling?{#ch17_k_001}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
@@ -60,7 +60,7 @@ label ch17_1_scene_670:
     # ルイズ：ど、どさくさにまぎれてサイトに
     $ show_sprites(("l 1 angry",))
     voice "ch17_l_002"
-    l "Stop clinging to Saito in the confusion!{#ch17_l_002}"
+    l "D-Don't use that as an excuse to throw your arms around Saito!{#ch17_l_002}"
 
     # サイト：（と、まあこうなってるわけだ。
     th "So that's how things stand. Oh well.{#ch17_s_005}"
@@ -98,7 +98,7 @@ label ch17_1_scene_671:
     # ルイズ：もう一度使い魔の立場について、
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch17_l_004"
-    l "I think we need to re-educate you on your place as a familiar!?{#ch17_l_004}"
+    l "Do I need to teach you your place as a familiar all over again?!{#ch17_l_004}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：お、俺に八つ当たりすんなって！  [voice 11707]
@@ -135,7 +135,7 @@ label ch17_1_scene_672:
     # サイト：そ、それは失礼しました……。  [voice 11709]
     $ show_sprites(("k 4 angry", "s 3 sad"))
     voice "ch17_s_009"
-    s "O-My apologies…{#ch17_s_009}"
+    s "S-Sorry for interrupting…{#ch17_s_009}"
 
     # → next scene 674
     jump ch17_1_scene_674
@@ -159,7 +159,7 @@ label ch17_1_scene_673:
     # タバサ：ストレス発散。  [voice 15583]
     $ show_sprites(("t 1", "s 1 sad"))
     voice "ch17_t_001"
-    t "Stress relief.{#ch17_t_001}"
+    t "Letting off steam.{#ch17_t_001}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そういわれると、そうかもしれないけどさ。
@@ -201,14 +201,14 @@ label ch17_1_scene_674:
 
     # ルイズ：何、ぼーっとしてるのよ。
     voice "ch17_l_006"
-    l "What are you spacing out for? Cleaning and laundry! And you haven't made the bed yet, have you?{#ch17_l_006}"
+    l "What are you standing around for? Get on with the cleaning and laundry! And you still haven't made my bed!{#ch17_l_006}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：あら、ダーリンはあたしと一緒に
     $ show_sprites(("l 3 angry", "k 4 happy"))
     voice "ch17_k_003"
-    k "Oh, darling is going out with me. Overworking is bad for the body.{#ch17_k_003}"
+    k "Oh, but my darling and I have plans to go out. You shouldn't work him so hard. It's bad for his health.{#ch17_k_003}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：誰がそんなこと許したのよ！  [voice 6265]
@@ -242,7 +242,7 @@ label ch17_1_scene_674:
     # キュルケ：うふふ、まあ、あなたには分からないこと
     $ show_sprites(("l 3 angry", "k 4 shy"))
     voice "ch17_k_006"
-    k "Ufufu. Well, there are things you just don't understand, my dear. The complicated relationship between a man and a woman.{#ch17_k_006}"
+    k "Hehe. I suppose you wouldn't understand the finer points of a relationship between a man and a woman.{#ch17_k_006}"
 
     # ルイズ：なんですってぇ！？  [voice 6268]
     voice "ch17_l_010"
@@ -259,7 +259,7 @@ label ch17_1_scene_674:
     # サイト：あ、俺、ゼロ戦のことで、コルベール先生に
     $ show_sprites(("s 3 happy",))
     voice "ch17_s_014"
-    s "Ah, I remember—Colbert-sen called me about the Zero Fighter. See you!{#ch17_s_014}"
+    s "Oh, right! Professor Colbert wanted to see me about the Zero. See you!{#ch17_s_014}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
@@ -294,7 +294,7 @@ label ch17_1_scene_674:
 
     # サイト：（ふぅ……。
     $ show_sprites(("s 1",))
-    th "Phew… I wasn't actually called by Colbert-sen…{#ch17_s_015}"
+    th "Phew… Professor Colbert didn't actually ask to see me…{#ch17_s_015}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ほとぼりが冷めるまで、
@@ -329,6 +329,7 @@ label ch17_1_scene_674:
     # [BG       stage    hide]
     # [BG       stage    image=+26, level=200]
     $ fade_fx("yard")
+    th "……… …… …{#dupmerge_0023}"
     # [TRANS trans("crossfade", 1000)]
     # [BG       stage    hide]
     # [BG       stage    image=+82, level=200]
@@ -345,13 +346,13 @@ label ch17_1_scene_674:
     # サイト：笑い事じゃないですよ。
     $ show_sprites(("c 1 happy", "s 3 sad"))
     voice "ch17_s_018"
-    s "This is no laughing matter. I'm trembling, wondering when I'll be punished.{#ch17_s_018}"
+    s "It's no laughing matter. I'm always on edge, wondering when I'll get punished.{#ch17_s_018}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：いや、失礼。
     $ show_sprites(("c 1", "s 3 sad"))
     voice "ch17_c_004"
-    c "No, excuse me. I was just thinking Saito-kun is human too.{#ch17_c_004}"
+    c "Forgive me. I was just thinking that you're only human after all, Saito-kun.{#ch17_c_004}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：……。  [voice 11716]
@@ -361,18 +362,18 @@ label ch17_1_scene_674:
 
     # コルベール：いやいや、怒らないでくれたまえ。
     voice "ch17_c_005"
-    c "No, don't be angry. The fact you brought me this truth has changed my view of life.{#ch17_c_005}"
+    c "Now, don't be angry. What you showed me changed my whole outlook on life.{#ch17_c_005}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：人生観？  [voice 11717]
     $ show_sprites(("c 1", "s 1 sad"))
     voice "ch17_s_020"
-    s "View of life?{#ch17_s_020}"
+    s "Your outlook on life?{#ch17_s_020}"
 
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：そう、人生観。
     voice "ch17_c_006"
-    c "Yes. Magic isn't something to attack others with, nor to create hierarchy.{#ch17_c_006}"
+    c "Yes. Magic isn't meant to hurt others or to set one person above another.{#ch17_c_006}"
 
     # コルベール：魔法は、魔法を使わない人のために
     voice "ch17_c_007"
@@ -380,7 +381,7 @@ label ch17_1_scene_674:
 
     # サイト：はぁ……。  [voice 11718]
     voice "ch17_s_021"
-    s "Haa…{#ch17_s_021}"
+    s "Oh…{#ch17_s_021}"
 
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
     # コルベール：いや、すまない……。
@@ -395,13 +396,13 @@ label ch17_1_scene_674:
     s "Not at all…{#ch17_s_022}"
 
     # サイト：（考えてみれば、コルベール先生と、
-    th "Come to think of it, I've known Colbert-sen since I found the Zero Fighter…{#ch17_s_023}"
+    th "Come to think of it, Professor Colbert and I first got to know each other when the Zero turned up…{#ch17_s_023}"
 
     # サイト：（もともとはルイズの先生って立場から
-    th "At first he seemed interested in me as Louise's teacher…{#ch17_s_024}"
+    th "At first, he seemed to take an interest in me because he was Louise's teacher…{#ch17_s_024}"
 
     # サイト：（ゼロ戦を飛ばすっていう一緒の目的を
-    th "Ever since we shared the goal of flying the Zero Fighter, he's become my teacher too…{#ch17_s_025}"
+    th "But once we started working together to get the Zero off the ground, I began to think of him as my teacher, too…{#ch17_s_025}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
@@ -420,13 +421,13 @@ label ch17_1_scene_674:
     # モンモランシー：あなたがさっき、ミスタ・コルベールの
     $ show_sprites(("m 4 happy", "s 3 angry"))
     voice "ch17_m_002"
-    m "I saw you enter Mr. Colbert's room just now.{#ch17_m_002}"
+    m "I saw you enter Professor Colbert's room just now.{#ch17_m_002}"
 
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # モンモランシー：わたしはただオールド・オスマンに
     $ show_sprites(("m 1", "s 3 angry"))
     voice "ch17_m_003"
-    m "I was just told by old Osmond to call you and Louise.{#ch17_m_003}"
+    m "Old Osmond just sent me to fetch you and Louise.{#ch17_m_003}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：学院長が？
@@ -444,7 +445,7 @@ label ch17_1_scene_674:
     # サイト：分かった、向かうよ。
     $ show_sprites(("m 1 sad", "s 1"))
     voice "ch17_s_028"
-    s "All right, let's go. Thanks, Colbert-sen.{#ch17_s_028}"
+    s "All right, I'll go. Thank you, Professor Colbert.{#ch17_s_028}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
@@ -505,14 +506,14 @@ label ch17_1_scene_675:
     # 味方Ａ：女王陛下、ラ・ヴァリエール公爵家三女、
     $ show_sprites(("soldier 1",))
     voice "ch17_soldier_001"
-    soldier "Her Majesty—Louise Francoise, third daughter of the La Valliere family, and her familiar have arrived.{#ch17_soldier_001}"
+    soldier "Your Majesty, Lady Louise Françoise, third daughter of the Duke de La Vallière, has arrived with her familiar.{#ch17_soldier_001}"
 
     # [SPRITE   lay15    hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：女王陛下……。
     $ show_sprites(("l 1",))
     voice "ch17_l_014"
-    l "Your Majesty… Fair morning to you.{#ch17_l_014}"
+    l "Your Majesty… I hope you are well.{#ch17_l_014}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay8     image=+797, level=160, dir=2A]
@@ -610,11 +611,11 @@ label ch17_1_scene_675:
 
     # アンリエッタ：それについて、わたくしなりに調査し、
     voice "ch17_h_005"
-    h "I investigated them myself and arrived at a certain hypothesis.{#ch17_h_005}"
+    h "I've made some inquiries of my own, and I have a theory.{#ch17_h_005}"
 
     # アンリエッタ：それを皆さんに説明し、
     voice "ch17_h_006"
-    h "I wanted to explain it to everyone and have you judge it.{#ch17_h_006}"
+    h "I'd like to lay it before you and hear what you think.{#ch17_h_006}"
 
     # 将校：そのようなことのために、
     voice "ch17_commander_004"
@@ -622,19 +623,19 @@ label ch17_1_scene_675:
 
     # 将校：それよりも、今、目の前にいる敵を、
     voice "ch17_commander_005"
-    commander "Rather than that, what do you intend to do about the enemy right before your eyes!?{#ch17_commander_005}"
+    commander "What do you intend to do about the enemy at our very gates?!{#ch17_commander_005}"
 
     # サイト：あのさあ、おっさん。
     voice "ch17_s_033"
-    s "Hey, mister. Shut up for a bit and listen to the Princess. She thought hard about this, you know.{#ch17_s_033}"
+    s "Hey, old man. Why don't you pipe down and listen to the princess? She put a lot of thought into this.{#ch17_s_033}"
 
     # 将校：お、おっさん！？
     voice "ch17_commander_006"
-    commander "M-Mister!? You—insolence!{#ch17_commander_006}"
+    commander "O-Old man?! How dare you!{#ch17_commander_006}"
 
     # ルイズ：サ、サイト！
     voice "ch17_l_017"
-    l "S-Saito! Apologize at once!{#ch17_l_017}"
+    l "S-Saito! What are you saying? Apologize at once!{#ch17_l_017}"
 
     # サイト：いやだね。  [voice 11728]
     voice "ch17_s_034"
@@ -654,11 +655,11 @@ label ch17_1_scene_675:
 
     # ルイズ：申し訳ございません、女王陛下。
     voice "ch17_l_018"
-    l "I'm sorry, Your Majesty. My familiar's insult is my insult. Punish me.{#ch17_l_018}"
+    l "Forgive me, Your Majesty. I answer for my familiar's words. Please punish me.{#ch17_l_018}"
 
     # アンリエッタ：いえ、いいのです。
     voice "ch17_h_008"
-    h "No, it's fine. My chairing of the meeting was at fault. Just a little more time, please.{#ch17_h_008}"
+    h "No, there's no need. I should have handled this meeting better. Just give me a little more time.{#ch17_h_008}"
 
     # 将校：……。  [voice 4306]
     voice "ch17_commander_009"
@@ -704,7 +705,7 @@ label ch17_1_scene_675:
 
     # アンリエッタ：わたくし達が国外から呼び入れた職人達が、
     voice "ch17_h_013"
-    h "If those craftsmen were honest, fine… But considering the bombings…{#ch17_h_013}"
+    h "I only hope the people we brought in really are craftsmen. But in light of the bombings…{#ch17_h_013}"
 
     # サイト：ってことは……？  [voice 11730]
     voice "ch17_s_036"
@@ -715,7 +716,7 @@ label ch17_1_scene_675:
             jump ch17_1_scene_676
         "An agent disguised as a craftsman!?{#ch17_1_c_675_2}":
             jump ch17_1_scene_677
-        "A sightseeing craftsman!?{#ch17_1_c_675_3}":
+        "A craftsman who wanted to see the sights?!{#ch17_1_c_675_3}":
             jump ch17_1_scene_678
 
 label ch17_1_scene_676:
@@ -736,7 +737,7 @@ label ch17_1_scene_676:
     # サイト：犯人は爆弾好きな職人ってことですか！
     $ show_sprites(("s 1 happy",))
     voice "ch17_s_037"
-    s "The culprit is a bomb-loving craftsman!? Or did they hire a fireworks maker by mistake!?{#ch17_s_037}"
+    s "So the culprit's a craftsman with a thing for bombs?! Or did someone hire a fireworks maker instead of a builder?!{#ch17_s_037}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+308, level=155, dir=1A]
@@ -749,13 +750,13 @@ label ch17_1_scene_676:
     # サイト：どうした、ルイズ。
     $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch17_s_038"
-    s "What, Louise. You look really depressed… Maybe I'm wrong?{#ch17_s_038}"
+    s "What's wrong, Louise? You look so down… Did I get it wrong?{#ch17_s_038}"
 
     # [SPRITE   lay1     image=+339, level=155, dir=2A]
     # ルイズ：職人達が呼ばれたのは、事件の後でしょう？
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch17_l_022"
-    l "The craftsmen were called after the incidents, right? Then why bomb first! That bomb-loving craftsman!{#ch17_l_022}"
+    l "They brought the craftsmen in after the explosions! How could your bomb-loving craftsman have set them off before he even got here?!{#ch17_l_022}"
 
     # [SPRITE   lay5     image=+429, level=156, dir=2A]
     # サイト：そ、そうだな。  [voice 11733]
@@ -833,7 +834,7 @@ label ch17_1_scene_678:
     # ルイズ：ばかっ！
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch17_l_024"
-    l "Idiot! Why would he!{#ch17_l_024}"
+    l "Idiot! How did you get that idea?!{#ch17_l_024}"
     $ tndl(-40)
 
     # [SPRITE   lay5     image=+429, level=156, dir=2A]
@@ -862,7 +863,7 @@ label ch17_1_scene_679:
     # アンリエッタ：おそらくですが、これを機会に、
     $ show_sprites(("h 4 sad",))
     voice "ch17_h_015"
-    h "Most likely, taking this chance, an agent has infiltrated disguised as a craftsman…{#ch17_h_015}"
+    h "I suspect enemy agents may have taken this opportunity to slip into the capital disguised as craftsmen…{#ch17_h_015}"
 
     # [SPRITE   lay8     x=-96, y=0]
     # [SPRITE   lay18    image=+1123, level=160, dir=1A]
@@ -948,7 +949,7 @@ label ch17_1_scene_680:
 
     # 味方Ａ：はっ。
     voice "ch17_soldier_003"
-    soldier "Yes! Shelling toward the palace confirmed from points all over the city!{#ch17_soldier_003}"
+    soldier "Yes, Your Majesty! The palace is under artillery fire from all over the city!{#ch17_soldier_003}"
 
     # 将校：市内に砲台とはどういうことだ？
     voice "ch17_commander_013"
@@ -956,11 +957,11 @@ label ch17_1_scene_680:
 
     # 味方Ａ：砲台が設置されているのは、先般の爆破事件の
     voice "ch17_soldier_004"
-    soldier "Reports say the cannons are installed at the sites of the recent bombings' repairs!{#ch17_soldier_004}"
+    soldier "We're told the batteries are on the very sites where the bomb damage is being repaired!{#ch17_soldier_004}"
 
     # アンリエッタ：砲台まであるというのですか！
     voice "ch17_h_019"
-    h "There are cannons too! To let the enemy into this city… What has happened…!{#ch17_h_019}"
+    h "They even have artillery?! How could we have let the enemy into our capital…?!{#ch17_h_019}"
 
     # 味方Ａ：女王陛下、もうひとつ……。
     voice "ch17_soldier_005"
@@ -976,7 +977,7 @@ label ch17_1_scene_680:
 
     # 将校：何だと！
     voice "ch17_commander_014"
-    commander "What!? Have they already forgotten their defeat the other day!{#ch17_commander_014}"
+    commander "What?! Damn the Reconquista! Have they forgotten their recent defeat already?!{#ch17_commander_014}"
 
     # 味方Ａ：現在の位置から推測するに、
     voice "ch17_soldier_007"
@@ -984,7 +985,7 @@ label ch17_1_scene_680:
 
     # アンリエッタ：出動可能な部隊は、速やかに砲台の奪還を！
     voice "ch17_h_021"
-    h "All available units—recover the cannons immediately! Mages, don't lose sight of the fleet!{#ch17_h_021}"
+    h "All available units, retake the batteries at once! Mage corps, keep the fleet in sight!{#ch17_h_021}"
 
     # 将校：はっ！  [voice 4312]
     voice "ch17_commander_015"
@@ -1006,9 +1007,9 @@ label ch17_1_scene_680:
     l "…{#ch17_l_028}"
 
     menu:
-        "Princess, what we can do is…{#ch17_1_c_680_1}":
+        "Princess, is there anything we can do…?{#ch17_1_c_680_1}":
             jump ch17_1_scene_681
-        "I just follow Louise{#ch17_1_c_680_2}":
+        "I'll follow Louise's lead{#ch17_1_c_680_2}":
             jump ch17_1_scene_682
         "The academy's in danger! We have to go back!{#ch17_1_c_680_3}":
             jump ch17_1_scene_683

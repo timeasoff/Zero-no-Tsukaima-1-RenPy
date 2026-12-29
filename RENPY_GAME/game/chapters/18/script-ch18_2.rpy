@@ -25,14 +25,14 @@ label ch18_2_scene_706:
     # オスマン：やはり賊は、学院長室に立てこもったか。
     $ show_sprites(("o 1",))
     voice "ch18_o_001"
-    o "So the thief has barricaded herself in the headmaster's office, eh? We can't storm it carelessly. Let me try talking her down first.{#ch18_o_001}"
+    o "So the intruder's holed up in my office, eh? We can't just barge in. Let me try talking her down first.{#ch18_o_001}"
 
     # [SPRITE   lay10    x=-96, y=0]
     # [SPRITE   lay9     image=+933, level=160, dir=1A]
     # コルベール：そんな、危険です！
     $ show_sprites(("o 1", "c 1 angry"))
     voice "ch18_c_010"
-    c "That's dangerous! If anything happened to Old Osmond…{#ch18_c_010}"
+    c "It's too dangerous! Old Osmond, what if something happens to you…?{#ch18_c_010}"
 
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
     # オスマン：その言葉は嬉しいんじゃがの。
@@ -42,7 +42,7 @@ label ch18_2_scene_706:
 
     # コルベール：でも、オールド・オスマンが人質に
     voice "ch18_c_011"
-    c "But what if Old Osmond is taken hostage!{#ch18_c_011}"
+    c "But what if she takes you hostage, Old Osmond!?{#ch18_c_011}"
 
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：その場合は、教師全員で攻撃でも、
@@ -52,7 +52,7 @@ label ch18_2_scene_706:
 
     # オスマン：多勢に無勢じゃ。
     voice "ch18_o_004"
-    o "Many against few. However many bombs she has, she can't win.{#ch18_o_004}"
+    o "She'd be up against all of you. No matter how many bombs she has, she can't win.{#ch18_o_004}"
 
     # [SPRITE   lay9     image=+935, level=160, dir=1A]
     # コルベール：……。  [voice 1071]
@@ -135,7 +135,7 @@ label ch18_2_scene_706:
     # オスマン：今の状況は分かっているはずじゃ、アキナくん。  [voice 4445]
     $ show_sprites(None)
     voice "ch18_o_009"
-    o "You know the situation, Akina-kun.{#ch18_o_009}"
+    o "You must realize what a position you're in, Akina.{#ch18_o_009}"
 
     # [SPRITE   lay10    hide]
     # [BG       stage    hide]
@@ -202,7 +202,7 @@ label ch18_2_scene_706:
     # デルフリンガー：相棒。
     $ show_sprites(("l 1 angry", "d 1 angry", "s 1 angry"))
     voice "ch18_d_013"
-    d "Partner. Everything may have come too late.{#ch18_d_013}"
+    d "Partner, we might already be too late.{#ch18_d_013}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -269,7 +269,7 @@ label ch18_2_scene_706:
     # サイト：この声は……。
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch18_s_132"
-    s "That voice… Weatherly-san?{#ch18_s_132}"
+    s "That voice… Weatherby-san?{#ch18_s_132}"
 
     # ルイズ：まさか……。  [voice 6356]
     voice "ch18_l_095"
@@ -337,28 +337,28 @@ label ch18_2_scene_707:
     # ウェザリー：話が早くて助かります。  [voice 16004]
     $ show_sprites(("w 1", "o 1 sad"))
     voice "ch18_w_006"
-    w "You make it easy to talk. Good.{#ch18_w_006}"
+    w "I'm glad we can get straight to the point.{#ch18_w_006}"
 
     # ウェザリー：そうですね、まずはこの学院にいる
     voice "ch18_w_007"
-    w "First, information about the legendary familiar of this academy and its wielder. Naturally, we'll take the two themselves as test subjects.{#ch18_w_007}"
+    w "First, I'd like information on the legendary familiar at this academy and his mistress. Naturally, we'll be taking both of them with us as test subjects.{#ch18_w_007}"
 
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：情報は、そちらのアキナくんから
     $ show_sprites(("w 1", "o 1"))
     voice "ch18_o_019"
-    o "Isn't that Akina-kun already getting you information?{#ch18_o_019}"
+    o "Hasn't Akina here already supplied you with that information?{#ch18_o_019}"
 
     # ウェザリー：ごく一般的なものは。
     voice "ch18_w_008"
-    w "Only the common ones. Classified information was difficult even for Akina to obtain.{#ch18_w_008}"
+    w "Only the basics. Even Akina had trouble getting hold of classified information.{#ch18_w_008}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：も、申し訳ございませんウェザリー様。
     $ show_sprites(("w 1", "ak 1 sad"))
     voice "ch18_ak_029"
-    ak "I-I'm sorry, Weatherly-sama. I couldn't be of more use…{#ch18_ak_029}"
+    ak "I-I'm sorry, Weatherby-sama. I couldn't be of more use…{#ch18_ak_029}"
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：あなたが気に病むことはないわ。
@@ -370,7 +370,7 @@ label ch18_2_scene_707:
     # ウェザリー：ああ、それと、オールド・オスマン。  [voice 16008]
     $ show_sprites(("w 1", "ak 1 sad"))
     voice "ch18_w_010"
-    w "Ah, and Old Osmond.{#ch18_w_010}"
+    w "Oh, and one more thing, Old Osmond.{#ch18_w_010}"
 
     # ウェザリー：この学院に収蔵されている
     voice "ch18_w_011"
@@ -391,7 +391,7 @@ label ch18_2_scene_707:
     # ウェザリー：我々が握ってる人質……。
     $ show_sprites(("w 1 happy", "o 1"))
     voice "ch18_w_013"
-    w "We hold hostages… The lives of every student—surely that's a small price?{#ch18_w_013}"
+    w "Consider our hostages… Surely that's a small price to pay to save the lives of all your students?{#ch18_w_013}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay20    hide]
@@ -408,7 +408,7 @@ label ch18_2_scene_707:
 
     # デルフリンガー：おいおい相棒。
     voice "ch18_d_014"
-    d "Hey now, partner. You're as straight ahead as ever.{#ch18_d_014}"
+    d "Easy there, partner. Always charging straight in, aren't you?{#ch18_d_014}"
 
     # デルフリンガー：学院のそこかしこにゃバクダンやら
     voice "ch18_d_015"
@@ -458,7 +458,7 @@ label ch18_2_scene_707:
     # タバサ：魔法止める。  [voice 15592]
     $ show_sprites(("t 1 angry", "s 1 sad"))
     voice "ch18_t_012"
-    t "Stopping the magic.{#ch18_t_012}"
+    t "I'm breaking the spell.{#ch18_t_012}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
@@ -481,14 +481,14 @@ label ch18_2_scene_707:
     # オスマン：なるほど、面白い魔法じゃな。
     $ show_sprites(("o 1",))
     voice "ch18_o_021"
-    o "I see. Interesting magic. The forbidden art that controls the heart… But it doesn't seem to work on me.{#ch18_o_021}"
+    o "Fascinating. Forbidden magic that controls the mind… But it seems to have no effect on me.{#ch18_o_021}"
 
     # [SPRITE   lay10    x=224, y=0]
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：くっ、老いぼれたとはいえ、
     $ show_sprites(("w 1 angry", "o 1"))
     voice "ch18_w_016"
-    w "Tch, even old and worn, that power is the real thing, is it? Then we use the original method.{#ch18_w_016}"
+    w "Tch. So even at your age, you're still that powerful. Back to the original plan, then.{#ch18_w_016}"
 
     # ウェザリー：オールド・オスマン。
     voice "ch18_w_017"
@@ -496,7 +496,7 @@ label ch18_2_scene_707:
 
     # ウェザリー：このまま沈黙を守り続けるのもまたよし。
     voice "ch18_w_018"
-    w "Keeping silent is also fine. But if you persist in your stubbornness…{#ch18_w_018}"
+    w "By all means, keep silent. But if you insist on being stubborn…{#ch18_w_018}"
 
     # ウェザリー：この学院とそこにいる者達はほどなくして、
     voice "ch18_w_019"
@@ -569,7 +569,7 @@ label ch18_2_scene_707:
     # ウェザリー：残された時間はそう多くはないということを、
     $ show_sprites(("w 1", "o 1"))
     voice "ch18_w_021"
-    w "I do hope that old head considers how little time you have left.{#ch18_w_021}"
+    w "I do hope you can get it through that old skull of yours just how little time you have left.{#ch18_w_021}"
 
     # オスマン：そうじゃな。
     voice "ch18_o_023"
@@ -581,7 +581,7 @@ label ch18_2_scene_707:
 
     # ウェザリー：聞いてはいるでしょうけど、
     voice "ch18_w_023"
-    w "You've heard, I'm sure—Tristain is a battlefield too. No one can come to your aid.{#ch18_w_023}"
+    w "I'm sure you've heard there's fighting in Tristania too. No one can come to your aid.{#ch18_w_023}"
 
     # [SPRITE   lay10    image=+922, level=160, dir=1A]
     # オスマン：……。
@@ -590,7 +590,7 @@ label ch18_2_scene_707:
     # ウェザリー：では、十分お考えください。  [voice 16022]
     $ show_sprites(("w 1", "o 1 angry"))
     voice "ch18_w_024"
-    w "Then take all the time you need.{#ch18_w_024}"
+    w "Do give it some thought, then.{#ch18_w_024}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -613,7 +613,7 @@ label ch18_2_scene_708:
     # キュルケ：ハルナばかりか、ウェザリーまで
     $ show_sprites(("t 1", "k 1 sad"))
     voice "ch18_k_017"
-    k "Haruna, and now Weatherly too—both servants of Reconquista…{#ch18_k_017}"
+    k "Haruna, and now Weatherby too—both servants of Reconquista…{#ch18_k_017}"
 
     # キュルケ：まぁ、怪しいとは思って調べては
     voice "ch18_k_018"
@@ -630,13 +630,13 @@ label ch18_2_scene_708:
     # ルイズ：ちょ、ちょっと、ウェザリーが怪しいなんて
     $ show_sprites(("l 1", "k 1 sad"))
     voice "ch18_l_098"
-    l "W-Wait, since when was Weatherly suspicious…?{#ch18_l_098}"
+    l "W-Wait, since when was Weatherby suspicious…?{#ch18_l_098}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：女王陛下が来てからよ。
     $ show_sprites(("l 1", "k 1"))
     voice "ch18_k_019"
-    k "Since the Queen came. Remember when I sulked and skipped practice?{#ch18_k_019}"
+    k "Ever since Her Majesty arrived. Remember when I got angry and stopped coming to rehearsals?{#ch18_k_019}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：あっ！  [voice 6360]
@@ -648,7 +648,7 @@ label ch18_2_scene_708:
     # キュルケ：ウェザリーの周辺が怪しかったから
     $ show_sprites(("l 1 sad", "k 4"))
     voice "ch18_k_020"
-    k "I was investigating everything around Weatherly. The Queen's visit wasn't idle either.{#ch18_k_020}"
+    k "Something about Weatherby's circle seemed off, so I looked into it. Her Majesty didn't come here on a whim, either.{#ch18_k_020}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：どうして、そんな重要なことを……。  [voice 6361]
@@ -658,7 +658,7 @@ label ch18_2_scene_708:
 
     # キュルケ：そりゃ、ルイズは思い込んだら一途でしょ？
     voice "ch18_k_021"
-    k "Because you get single-minded, don't you? You're no good for strategy. And you even played the lead on stage, didn't you?{#ch18_k_021}"
+    k "Well, Louise, once you set your mind on something, you forget everything else. That's no good for an operation like this. Just look at how you ended up playing the lead!{#ch18_k_021}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：うぅ……、それはそうかもしれないけど……。
@@ -670,13 +670,13 @@ label ch18_2_scene_708:
     th "Right now, we're having a strategy meeting in Louise's room with Kirche and the others.{#ch18_s_137}"
 
     # サイト：（学院の教師達はというと、
-    th "The academy teachers are hiding everywhere to stop the Reconquista troops.{#ch18_s_138}"
+    th "Apparently, the teachers have taken cover at various points to keep the Reconquista troops from getting any farther.{#ch18_s_138}"
 
     # サイト：（トライアングルはもちろん、ラインの
-    th "They've mobilized even the triangle and the line mages—a real all-academy defense.{#ch18_s_139}"
+    th "The whole academy's defending itself. They've called in not just Triangle mages but even Line mages.{#ch18_s_139}"
 
     # サイト：（だがそれにしたって、相手側にも魔術師……
-    th "But even so, the enemy has mages too—professionals of combat. It doesn't feel reassuring.{#ch18_s_140}"
+    th "But the enemy has mages too, and they're seasoned fighters. I'm not sure our defenses will hold.{#ch18_s_140}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：それであなたはどうするつもり、ルイズ？
@@ -692,7 +692,7 @@ label ch18_2_scene_708:
     # ルイズ：そんなの決まってるじゃないの。
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch18_l_102"
-    l "That's obvious. Use the Zero Fighter to save Tristain. Then the academy will be saved too.{#ch18_l_102}"
+    l "Isn't it obvious? We'll fly the Zero to save Tristania. That way we can save the academy too.{#ch18_l_102}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
@@ -705,7 +705,7 @@ label ch18_2_scene_708:
     # ルイズ：全然間違っていないわ。
     $ show_sprites(("l 3 angry", "s 3 angry"))
     voice "ch18_l_103"
-    l "I'm not wrong. If we save the academy but Tristain falls, it's all for nothing.{#ch18_l_103}"
+    l "No, I've got it right. If we save the academy but Tristania falls, it'll all be for nothing.{#ch18_l_103}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：……そうかい。
@@ -736,11 +736,11 @@ label ch18_2_scene_708:
     # サイト：そりゃあ貴族様はお偉い人優先だろうが、
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch18_s_143"
-    s "Sure, nobles have their priorities—but I can't abandon this academy. Isn't that right!{#ch18_s_143}"
+    s "You nobles may put the bigwigs first, but I can't just abandon the academy! Can you!?{#ch18_s_143}"
 
     # ルイズ：見捨てるなんて言ってないわ。  [voice 6366]
     voice "ch18_l_105"
-    l "I never said abandon it.{#ch18_l_105}"
+    l "I never said we'd abandon it!{#ch18_l_105}"
 
     # サイト：俺は確かにお前の使い魔だけどさ、
     voice "ch18_s_144"
@@ -754,7 +754,7 @@ label ch18_2_scene_708:
 
     # ルイズ：わたしだって、気がとがめないわけが
     voice "ch18_l_107"
-    l "I'm not exactly easy about it either!{#ch18_l_107}"
+    l "Do you think my conscience isn't bothering me too!?{#ch18_l_107}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -827,7 +827,7 @@ label ch18_2_scene_708:
     # シエスタ：サイトさん死んでください！  [voice 14791]
     $ show_sprites(("si 1 angry", "s 1 angry"))
     voice "ch18_si_003"
-    si "Die, Saito-san!{#ch18_si_003}"
+    si "Please die, Saito-san!{#ch18_si_003}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ちょ、ちょっとシエスタ。
@@ -839,13 +839,13 @@ label ch18_2_scene_708:
     # シエスタ：死んでください、サイトさん……。
     $ show_sprites(("si 1 sad", "s 3 angry"))
     voice "ch18_si_004"
-    si "Die, Saito-san… It's your fault…{#ch18_si_004}"
+    si "Please die, Saito-san… You brought this on yourself…{#ch18_si_004}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：みんながピンチなのにミス・ヴァリエールと
     $ show_sprites(("si 1 angry", "s 3 angry"))
     voice "ch18_si_005"
-    si "Everyone's in danger and you're fooling around with Miss Valliere…{#ch18_si_005}"
+    si "Everyone's in danger and all you do is flirt with Miss Vallière…{#ch18_si_005}"
 
     # シエスタ：死んじゃえ……わたしを大事にしてくれない
     voice "ch18_si_006"
@@ -869,7 +869,7 @@ label ch18_2_scene_708:
     # デルフリンガー：おい相棒、少しは反撃しろっての！
     $ show_sprites(("si 4 angry", "d 1 angry", "s 1 angry"))
     voice "ch18_d_017"
-    d "Hey partner, put up a fight! We'll be killed at this rate!{#ch18_d_017}"
+    d "Hey, partner, fight back! At this rate she'll kill you!{#ch18_d_017}"
 
     menu:
         "But attacking Siesta…{#ch18_2_c_708_1}":
@@ -962,7 +962,7 @@ label ch18_2_scene_710:
     # デルフリンガー：なんとかって……。
     $ show_sprites(("si 4 angry", "d 1 sad", "s 1 angry"))
     voice "ch18_d_020"
-    d "Do something!? It's your fault for opening the door defenseless!{#ch18_d_020}"
+    d "Do something!? You're the one who opened the door with your guard down!{#ch18_d_020}"
 
     # [BG       stage    vibrate=7]
     # [EVENT_CG event    vibrate=7]
@@ -1095,7 +1095,7 @@ label ch18_2_scene_712:
     # キュルケ：でも、どうしてダーリンを殺そうとした
     $ show_sprites(("s 1 sad", "k 4 sad"))
     voice "ch18_k_027"
-    k "Still, why would she try to kill darling? I can't say she has no reason, though…{#ch18_k_027}"
+    k "Still, why would she try to kill you, darling? You look like you might have some idea…{#ch18_k_027}"
 
     # [SPRITE   lay5     image=+429, level=151, dir=2A]
     # サイト：いや、待てよ。
@@ -1118,7 +1118,7 @@ label ch18_2_scene_712:
 
     # タバサ：人の心を操る禁忌の魔法。  [voice 15600]
     voice "ch18_t_021"
-    t "The forbidden art that controls the heart.{#ch18_t_021}"
+    t "Forbidden magic that controls the mind.{#ch18_t_021}"
 
     # キュルケ：そんなの使える人なんているの？
     voice "ch18_k_029"
@@ -1223,7 +1223,7 @@ label ch18_2_scene_713:
     # タバサ：今はゼロ戦の力が必要。  [voice 15601]
     $ show_sprites(("t 1", "s 2 angry"))
     voice "ch18_t_022"
-    t "We need the Zero Fighter's power now.{#ch18_t_022}"
+    t "We need the Zero now.{#ch18_t_022}"
 
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：分かった。  [voice 11839]
@@ -1242,13 +1242,13 @@ label ch18_2_scene_713:
     # サイト：でも、キュルケ達だけじゃ……。  [voice 11840]
     $ show_sprites(("k 1 sad", "s 4 sad"))
     voice "ch18_s_163"
-    s "But Kirche and the others alone…{#ch18_s_163}"
+    s "But you can't just take them on yourselves…{#ch18_s_163}"
 
     # [SPRITE   lay6     image=+711, level=153, dir=2A]
     # キュルケ：あたしとタバサのコンビなら、
     $ show_sprites(("k 4 happy", "s 4 sad"))
     voice "ch18_k_034"
-    k "Tabitha and I can hold out quite a while. Playing for time is boring, though…{#ch18_k_034}"
+    k "Tabitha and I can hold out for quite a while. I hate having to settle for buying time, though…{#ch18_k_034}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=154, dir=1A]
