@@ -14,10 +14,10 @@ label ch13_1_scene_549:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     # サイト：（演劇が終わってから、かれこれ数日。
-    th "Several days have passed since the play ended. Still no trace of the bomb-thrower…{#ch13_s_001}"
+    th "Several days have passed since the play ended. Still no trace of the bomber…{#ch13_s_001}"
 
     # サイト：（調査は続けてるんだけど、
-    th "I keep investigating, but I can't get any solid leads. Louise is in a bad mood too…{#ch13_s_002}"
+    th "I'm still investigating, but I haven't found a single solid lead. Louise is getting cranky, too…{#ch13_s_002}"
 
     # サイト：（しかし、いつまでこの状態が
     th "How long is this going to last…?{#ch13_s_003}"
@@ -39,7 +39,7 @@ label ch13_1_scene_549:
     # シエスタ：お帰りなさいませ。
     $ show_sprites(("si 1",))
     voice "ch13_si_001"
-    si "Welcome home, Miss Valliere. Saito-san.{#ch13_si_001}"
+    si "Welcome back, Miss Vallière. Welcome back, Saito-san.{#ch13_si_001}"
 
     play sound sfx_0056
     # [SPRITE   lay2     x=224, y=0]
@@ -47,7 +47,7 @@ label ch13_1_scene_549:
     # ルイズ：はぁ……、ダメね。
     $ show_sprites(("l 1", "si 1"))
     voice "ch13_l_001"
-    l "Sigh… No luck again today.{#ch13_l_001}"
+    l "Oh, it's no use. Nothing to show for today, either.{#ch13_l_001}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：お気を落とさないでください。
@@ -84,25 +84,25 @@ label ch13_1_scene_549:
     # キュルケ：全然ダメね。
     $ show_sprites(("l 1", "k 1 sad"))
     voice "ch13_k_002"
-    k "No luck at all. Judging by that face, same for you?{#ch13_k_002}"
+    k "Not a thing. Judging by your faces, you didn't have much luck either, did you?{#ch13_k_002}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ハァ。  [voice 6969]
     $ show_sprites(("l 1 sad", "k 1 sad"))
     voice "ch13_l_003"
-    l "Haa.{#ch13_l_003}"
+    l "Ugh…{#ch13_l_003}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：もうっ、シケた顔しないでよ！
     $ show_sprites(("l 1 sad", "k 4"))
     voice "ch13_k_003"
-    k "Ugh, don't make that gloomy face! With that look you'll never get fired up when it counts!{#ch13_k_003}"
+    k "Oh, cheer up! How are you going to get all fired up when it counts if you keep sulking like that?{#ch13_k_003}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：キュルケが能天気すぎるのよ。  [voice 6970]
     $ show_sprites(("l 3", "k 4"))
     voice "ch13_l_004"
-    l "Kirche is too carefree.{#ch13_l_004}"
+    l "You're just too carefree, Kirche.{#ch13_l_004}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -117,11 +117,11 @@ label ch13_1_scene_549:
 
     # ルイズ：こうしてる間にも、爆弾使いの被害が
     voice "ch13_l_005"
-    l "Even while we sit here, the bomb-thrower's damage may be spreading.{#ch13_l_005}"
+    l "For all we know, the bomber could be hurting more people while we sit here.{#ch13_l_005}"
 
     # キュルケ：だからってイライラしてても
     voice "ch13_k_005"
-    k "Getting worked up won't help! At this rate you'll never catch them.{#ch13_k_005}"
+    k "And what good will getting worked up do? At this rate you'll never catch the bomber!{#ch13_k_005}"
 
     # [EVENT_CG event    image=+113, level=80]
     $ dissolve_fx("l_k_fight_4", type="cg")
@@ -189,7 +189,7 @@ label ch13_1_scene_549:
     # キュルケ：２組に分かれて、どちらが先に爆弾使いを
     $ show_sprites(("l 1", "k 4"))
     voice "ch13_k_008"
-    k "Split into two teams and see who catches the bomb-thrower first. How about a contest?{#ch13_k_008}"
+    k "Why don't we split into two teams and see who can catch the bomber first?{#ch13_k_008}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -202,20 +202,20 @@ label ch13_1_scene_549:
     # キュルケ：負けた方は勝った方の命令を聞くこと！
     $ show_sprites(("s 3 sad", "k 4 happy"))
     voice "ch13_k_009"
-    k "The loser obeys the winner's orders! How does that sound?{#ch13_k_009}"
+    k "The losers have to do whatever the winners say! What do you think?{#ch13_k_009}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：姫さまからの依頼なのよ。
     $ show_sprites(("l 3", "k 4 happy"))
     voice "ch13_l_009"
-    l "It's a request from the Princess. A contest is improper.{#ch13_l_009}"
+    l "The princess entrusted us with this. We can't turn it into a game!{#ch13_l_009}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：いいじゃない。
     $ show_sprites(("l 3", "k 1"))
     voice "ch13_k_010"
-    k "Oh, come on. Don't they say team competitions improve overall efficiency?{#ch13_k_010}"
+    k "Oh, come on. They say a little competition between teams gets everyone working harder, don't they?{#ch13_k_010}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：そういうこともあるかもしれないけど……。  [voice 6976]
@@ -227,7 +227,7 @@ label ch13_1_scene_549:
     # キュルケ：は～～い！
     $ show_sprites(("l 1 sad", "k 1 happy"))
     voice "ch13_k_011"
-    k "Haaaaay! Then it's decided! And darling, you're on my team.{#ch13_k_011}"
+    k "All right, it's settled! Darling, you're with me.{#ch13_k_011}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ちょ、ちょっと待ちなさいよ！
@@ -239,7 +239,7 @@ label ch13_1_scene_549:
     # キュルケ：あら、ダーリンがいないと、
     $ show_sprites(("l 1 angry", "k 4"))
     voice "ch13_k_012"
-    k "My, without darling, are you worried, Louise?{#ch13_k_012}"
+    k "Oh, Louise, are you afraid to go without my darling?{#ch13_k_012}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そ、そんなことないもん！  [voice 6978]
@@ -263,7 +263,7 @@ label ch13_1_scene_549:
     # ルイズ：じ、じゃあそのかわり！
     $ show_sprites(("l 1 angry", "k 4 happy"))
     voice "ch13_l_014"
-    l "T-Then instead! I get to use everyone else!{#ch13_l_014}"
+    l "Th-Then I get everyone else on my team!{#ch13_l_014}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ええ、いいわよ。  [voice 3628]
@@ -275,7 +275,7 @@ label ch13_1_scene_549:
     # ルイズ：わ、分かったわ！
     $ show_sprites(("l 3", "k 1"))
     voice "ch13_l_015"
-    l "F-Fine! If I win, you'll attend class doing handstands!{#ch13_l_015}"
+    l "F-Fine! If I win, you'll have to stand on your hands all through class!{#ch13_l_015}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：そ、それでもいいの？
@@ -291,7 +291,7 @@ label ch13_1_scene_549:
     # キュルケ：そうねぇ。
     $ show_sprites(("l 3 angry", "k 4"))
     voice "ch13_k_016"
-    k "Let me see… How about you be my maid for a day?{#ch13_k_016}"
+    k "Let's see… How about being my maid for a day?{#ch13_k_016}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：わ、分かったわよ。
@@ -323,7 +323,7 @@ label ch13_1_scene_550:
     # サイト：おいおい、俺の意見は聞かないのかよ。  [voice 12847]
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch13_s_010"
-    s "Hey, aren't you going to hear my opinion?{#ch13_s_010}"
+    s "Hey, don't I get a say in this?{#ch13_s_010}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：サイト……。
@@ -392,7 +392,7 @@ label ch13_1_scene_552:
     # サイト：ふん……。
     $ show_sprites(("s 1 sad",))
     voice "ch13_s_014"
-    s "Hmph… Even as a familiar, nobody cares about me…{#ch13_s_014}"
+    s "Hmph… I'm her familiar, and no one even pays attention to me…{#ch13_s_014}"
 
     # サイト：（いじいじいじいじ）
     th "Sulk, sulk…{#ch13_s_015}"
@@ -448,7 +448,7 @@ label ch13_1_scene_553:
 
     # ルイズ：つべこべ言わずについてきなさい。
     voice "ch13_l_021"
-    l "No complaining. All we have to do is win. Win!{#ch13_l_021}"
+    l "Quit arguing and follow me! We just have to win, that's all!{#ch13_l_021}"
 
     # [SPRITE   lay4     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -459,7 +459,7 @@ label ch13_1_scene_553:
     # ルイズ：ほら、タバサも来る！  [voice 6988]
     $ show_sprites(("l 3 angry", "t 1"))
     voice "ch13_l_022"
-    l "Come on, Tabitha too!{#ch13_l_022}"
+    l "Come on, Tabitha, you too!{#ch13_l_022}"
 
     # [LAYER    lay0     image=+621, level=160, dir=2A]
     # タバサ：さよなら。  [voice 15775]
@@ -480,7 +480,7 @@ label ch13_1_scene_553:
 
     # サイト：はぁ。
     voice "ch13_s_018"
-    s "Sigh. Say, Kirche.{#ch13_s_018}"
+    s "Ah… Say, Kirche…{#ch13_s_018}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なんで俺と一緒に行動するんだ？  [voice 12854]
@@ -528,9 +528,9 @@ label ch13_1_scene_554:
     menu:
         "Let's go out right away!{#ch13_1_c_554_1}":
             jump ch13_1_scene_555
-        "Rest like this?{#ch13_1_c_554_2}":
+        "How about a break?{#ch13_1_c_554_2}":
             jump ch13_1_scene_556
-        "Hold a strategy meeting!{#ch13_1_c_554_3}":
+        "Let's talk strategy!{#ch13_1_c_554_3}":
             jump ch13_1_scene_557
 
 label ch13_1_scene_555:
@@ -581,7 +581,7 @@ label ch13_1_scene_556:
     # サイト：あせっても仕方がないし、
     $ show_sprites(("s 1",))
     voice "ch13_s_026"
-    s "Panicking won't help. Let's rest like this.{#ch13_s_026}"
+    s "No point rushing. Let's take a break.{#ch13_s_026}"
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
@@ -598,7 +598,7 @@ label ch13_1_scene_556:
 
     # サイト：おいおい。
     voice "ch13_s_027"
-    s "Hey… I didn't mean to relax that much…{#ch13_s_027}"
+    s "Hey, I-I didn't mean we should take it quite that easy…{#ch13_s_027}"
 
     # → next scene 558
     jump ch13_1_scene_558
@@ -614,7 +614,7 @@ label ch13_1_scene_557:
     # サイト：作戦会議でもしようぜ。
     $ show_sprites(("s 1 happy",))
     voice "ch13_s_028"
-    s "Let's hold a strategy meeting. Wandering around blindly is inefficient.{#ch13_s_028}"
+    s "Let's talk strategy. There's no point running around blind.{#ch13_s_028}"
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    image=+249, level=80]
@@ -650,7 +650,7 @@ label ch13_1_scene_558:
     $ dissolve_fx("k_lie", type="cg")
     # キュルケ：大丈夫、ダーリン。
     voice "ch13_k_024"
-    k "It's fine, darling. I have a proper plan. Right?{#ch13_k_024}"
+    k "Relax, darling. I've got it all worked out, okay?{#ch13_k_024}"
 
     # サイト：か、考えって？  [voice 12864]
     voice "ch13_s_031"
@@ -666,11 +666,11 @@ label ch13_1_scene_558:
 
     # キュルケ：もう、あせらないの。
     voice "ch13_k_026"
-    k "Goodness, don't panic. I've heard the bomb-thrower often appears at night.{#ch13_k_026}"
+    k "Oh, don't be so impatient. I've heard from plenty of people that the bomber usually shows up at night.{#ch13_k_026}"
 
     # サイト：でも、俺達が会ったのは昼間だけだぜ。  [voice 12866]
     voice "ch13_s_033"
-    s "But the ones we saw were in broad daylight.{#ch13_s_033}"
+    s "But we've only ever run into the bomber in broad daylight.{#ch13_s_033}"
 
     # [SPRITE   lay6     hide]
     # キュルケ：まぁ、そこが疑問といえば、疑問なんだけど、
@@ -679,11 +679,11 @@ label ch13_1_scene_558:
 
     # キュルケ：だったら、同じ歩き回るにしても、
     voice "ch13_k_028"
-    k "So even if we're walking around, wouldn't narrowing the search to night increase our chances?{#ch13_k_028}"
+    k "So if we're going to patrol the streets anyway, wouldn't we stand a better chance of spotting the bomber at night?{#ch13_k_028}"
 
     # サイト：なるほど。
     voice "ch13_s_034"
-    s "I see. Now that you mention it…{#ch13_s_034}"
+    s "Come to think of it, you're right.{#ch13_s_034}"
 
     # キュルケ：作戦、分かってくれた？  [voice 3643]
     voice "ch13_k_029"
@@ -691,11 +691,11 @@ label ch13_1_scene_558:
 
     # サイト：分かったよ。
     voice "ch13_s_035"
-    s "Got it. I'll nap too, to prepare for the night.{#ch13_s_035}"
+    s "Got it. I'd better get some sleep before tonight, too.{#ch13_s_035}"
 
     # キュルケ：と・こ・ろで？
     voice "ch13_k_030"
-    k "By the way? Darling, why don't we sleep together?{#ch13_k_030}"
+    k "By the way, darling… Care to join me for that nap?{#ch13_k_030}"
 
     # サイト：え、遠慮しておきます。  [voice 12869]
     voice "ch13_s_036"
@@ -725,7 +725,7 @@ label ch13_1_scene_559:
     $ play_bgm("t19", fadein=1.0)
     # ルイズ：……ト！
     voice "ch13_l_023"
-    l "…Si! …Saito!{#ch13_l_023}"
+    l "…to! …aito!{#ch13_l_023}"
 
     # サイト：……ん？  [voice 12870]
     voice "ch13_s_037"
@@ -810,7 +810,7 @@ label ch13_1_scene_560:
     # サイト：お、おつかれさま……。
     $ show_sprites(("s 3 sad",))
     voice "ch13_s_042"
-    s "Y-You've all worked hard…{#ch13_s_042}"
+    s "G-Good work, everyone… You must be exhausted.{#ch13_s_042}"
     $ tndl(30)
 
     # [SPRITE   lay5     x=224, y=0]
@@ -856,7 +856,7 @@ label ch13_1_scene_561:
     # ルイズ：なによ、サイト。
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch13_l_028"
-    l "What, Saito. Don't act superior.{#ch13_l_028}"
+    l "What's with the high and mighty act, Saito?{#ch13_l_028}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：見てなさい。
@@ -887,7 +887,7 @@ label ch13_1_scene_562:
     # サイト：昼からずっと出かけて収穫なしなんて、
     $ show_sprites(("s 1 angry",))
     voice "ch13_s_046"
-    s "Out all day with nothing to show for it—that's no good!{#ch13_s_046}"
+    s "You've been out since noon and you've got nothing to show for it? Come on!{#ch13_s_046}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -929,13 +929,13 @@ label ch13_1_scene_563:
     # ルイズ：こ、こんな時間から、
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch13_l_031"
-    l "G-Going out at this hour, where could you possibly go!?{#ch13_l_031}"
+    l "Wh-Where on earth are you going at this hour!?{#ch13_l_031}"
 
     # [SPRITE   lay6     image=+717, level=160, dir=2A]
     # キュルケ：この美しい星空の下で、男と女が出かける。
     $ show_sprites(("l 1 angry", "k 4 shy"))
     voice "ch13_k_034"
-    k "Under this beautiful starry sky, a man and a woman go out. Doesn't that pretty much tell you what they'll do?{#ch13_k_034}"
+    k "A man and a woman, out together under a beautiful starry sky… What do you think we're going to do?{#ch13_k_034}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：ふ、不潔！  [voice 6998]
@@ -961,13 +961,13 @@ label ch13_1_scene_563:
     # キュルケ：もう、馬鹿ね。
     $ show_sprites(("l 3 angry", "k 1"))
     voice "ch13_k_035"
-    k "Goodness, you're such a fool. It's an investigation, an investigation!{#ch13_k_035}"
+    k "Oh, you silly girl! We're going out to investigate!{#ch13_k_035}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：あたし達は夜の捜査に絞ってみたの。
     $ show_sprites(("l 3 angry", "k 4"))
     voice "ch13_k_036"
-    k "We're focusing on the night patrol. They say the bomb-thrower appears more often at night, right?{#ch13_k_036}"
+    k "We've decided to search only at night. Apparently that's when the bomber's most likely to show up, you see?{#ch13_k_036}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ふ、ふん。
@@ -1018,7 +1018,7 @@ label ch13_1_scene_563:
     # キュルケ：さーて、大人の時間はこれから。
     $ show_sprites(("k 4 happy",))
     voice "ch13_k_040"
-    k "Well then, the adult hour begins. Hee, let's go, darling.{#ch13_k_040}"
+    k "Well, the night's just getting started for us grown-ups. Hehe, shall we, darling?{#ch13_k_040}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]

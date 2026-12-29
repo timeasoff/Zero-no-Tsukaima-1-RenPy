@@ -817,7 +817,7 @@ label ch9_scene_430:
     # デルфリнгер：やれやれ。 / 相棒も難儀だねえ。  [voice 1222]
     $ show_sprites(("d 1 sad", "h 1"))
     voice "ch9_d_002"
-    d "Goodness. / My partner's in trouble too. {#ch9_d_002}"
+    d "Sheesh. You've got it rough, partner.{#ch9_d_002}"
     # JA[1222]: デルフリンガー：やれやれ。 / 相棒も難儀だねえ。
     # [SPRITE lay8 hide]
     # [SPRITE lay19 hide]
@@ -828,7 +828,7 @@ label ch9_scene_430:
     # ルイズ：このバカっ！ / このバカっ！ / この大バカっ！！  [voice 4893]
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch9_l_011"
-    l "This idiot! / This idiot! / This big idiot!! {#ch9_l_009}"
+    l "You idiot! You idiot! You complete idiot!!{#ch9_l_009}"
     # JA[4893]: ルイズ：このバカっ！ / このバカっ！ / この大バカっ！！
     play sound sfx_0062
     $ ps2_wait_se0()
@@ -863,7 +863,7 @@ label ch9_scene_430:
     # サイト：のおおぉーっ！！！  [voice 9321]
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch9_s_052"
-    s "Oooh! {#ch9_s_062}"
+    s "Noooo!!!{#ch9_s_062}"
     # JA[9321]: サイト：のおおぉーっ！！！
     stop se1
     # [BGM bgm stop=1000] → fadeout

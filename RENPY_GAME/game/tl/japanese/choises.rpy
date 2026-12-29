@@ -15,43 +15,43 @@ translate japanese strings:
     old "I'm not disappointed {#ch10_choice_005}"
     new "がっかりなんてしてないぞ"
 
-    old "…Mr. Osmond, you're a man {#ch10_choice_006}"
+    old "…Now there's a man after my own heart, Professor Osmond!{#ch10_choice_006}"
     new "……オスマン先生、男だぜ"
 
     old "I'll help {#ch10_choice_007}"
     new "手伝おう"
 
-    old "Let's watch a bit longer {#ch10_choice_008}"
+    old "I'll watch a little longer{#ch10_choice_008}"
     new "もう少し様子を見てみよう"
 
     old "Hey, are you okay? {#ch10_choice_009}"
     new "おいおい、大丈夫か？"
 
-    old "……I forgot it. {#ch10_choice_010}"
+    old "…I forgot.{#ch10_choice_010}"
     new "……忘れた"
 
     old "I'll help with the move. {#ch10_choice_011}"
     new "引越の手伝いをするよ"
 
-    old "The new room is nice, isn't it? {#ch10_choice_012}"
+    old "Maybe it's nice to have your room fixed up?{#ch10_choice_012}"
     new "部屋が新しくなって良かったかも？"
 
-    old "At first everyone feels like that. {#ch10_choice_013}"
+    old "Everyone's like that at first.{#ch10_choice_013}"
     new "最初は誰だってそんなもの"
 
-    old "It was indeed terribly bad. {#ch10_choice_014}"
+    old "Yeah, that was pretty bad.{#ch10_choice_014}"
     new "確かにひどかった"
 
     old "You tried your best, didn't you? {#ch10_choice_015}"
     new "頑張ってはいたよね"
 
-    old "I also think it's a good offer. {#ch10_choice_016}"
+    old "I think it's a good offer.{#ch10_choice_016}"
     new "いい話だと思う"
 
-    old "I wonder? {#ch10_choice_017}"
+    old "I'm not so sure…{#ch10_choice_017}"
     new "どうなんだろう？"
 
-    old "Do I oppose it? {#ch10_choice_018}"
+    old "Am I… against it?{#ch10_choice_018}"
     new "俺は反対……のか？"
 
     old "Stick up for Haruna {#ch10_choice_019}"
@@ -63,7 +63,7 @@ translate japanese strings:
     old "Apologize to Tabitha {#ch10_choice_021}"
     new "タバサに謝る"
 
-    old "Go look for the documents... {#ch10_choice_022}"
+    old "Maybe we should go look for the documents…{#ch10_choice_022}"
     new "書類を探しに行った方が……"
 
     old "Apologize to the Headmaster {#ch10_choice_023}"
@@ -75,7 +75,7 @@ translate japanese strings:
     old "Is something wrong? {#ch10_choice_025}"
     new "なにか問題があるの？"
 
-    old "You don't have to be so strict... {#ch10_choice_026}"
+    old "You don't have to be so strict…{#ch10_choice_026}"
     new "そんなにダメといわなくても……"
 
     old "I don't think it's a problem, do you? {#ch10_choice_027}"
@@ -90,13 +90,13 @@ translate japanese strings:
     old "Girls are so bold {#ch10_choice_030}"
     new "女の子って大胆だ"
 
-    old "......I don't understand complicated things. {#ch10_choice_031}"
+    old "…I don't have all the answers.{#ch10_choice_031}"
     new "……難しいことは分かんないよ"
 
     old "Don't overthink it! {#ch10_choice_032}"
     new "考えすぎるなって！"
 
-    old "Now that you mention it, maybe I'm worried. {#ch10_choice_033}"
+    old "Now that you mention it, maybe I am a little worried.{#ch10_choice_033}"
     new "言われてみれば不安かも"
 
     old "Headmaster's Office"
@@ -105,10 +105,10 @@ translate japanese strings:
     old "Corridor"
     new "廊下"
 
-    old "You don't need to panic that much.{#ch11_1_c_467_1}"
+    old "No need to panic.{#ch11_1_c_467_1}"
     new "そんなに慌てなくても"
 
-    old "Let's look right away.{#ch11_1_c_467_2}"
+    old "Let's look for her right away.{#ch11_1_c_467_2}"
     new "すぐに探そう"
 
     old "Let's wait a little.{#ch11_1_c_467_3}"
@@ -136,10 +136,10 @@ translate japanese strings:
     old "Theater"
     new "劇場"
 
-    old "Then, do your best."
+    old "Give it your best shot!"
     new "じゃあ、頑張ってな。"
 
-    old "I'll write letters."
+    old "I'll write to you."
     new "手紙、書くよ。"
 
     old "It's okay, we'll meet again."
@@ -148,7 +148,7 @@ translate japanese strings:
     old "Something's off.{#ch11_3_c_478_1}"
     new "なにか変だ"
 
-    old "…It's getting lonely.{#ch11_3_c_478_2}"
+    old "…It's going to be lonely.{#ch11_3_c_478_2}"
     new "……寂しくなるなあ"
 
     old "That's so irresponsible!{#ch11_3_c_478_3}"
@@ -160,7 +160,7 @@ translate japanese strings:
     old "Should we return it?{#ch11_3_c_485_2}"
     new "届けたほうがいいのかな？"
 
-    old "We don't need it, do we?{#ch11_3_c_485_3}"
+    old "Maybe she doesn't need it?{#ch11_3_c_485_3}"
     new "いらないんじゃない？"
 
     old "I have to return the notebook to Haruna.{#ch11_3_c_490_1}"
@@ -169,7 +169,7 @@ translate japanese strings:
     old "I want to see Haruna.{#ch11_3_c_490_2}"
     new "春奈に逢いたい"
 
-    old "I want to ask Haruna.{#ch11_3_c_490_3}"
+    old "I want to hear it from Haruna herself.{#ch11_3_c_490_3}"
     new "春奈に確かめたい"
 
     old "Refuse firmly.{#ch11_3_c_495_1}"
@@ -187,7 +187,7 @@ translate japanese strings:
     old "Um, well…{#ch11_4_c_500_2}"
     new "ええと、その……"
 
-    old "My adult charm…{#ch11_4_c_500_3}"
+    old "Her grown-up charm…{#ch11_4_c_500_3}"
     new "大人の魅力が……"
 
     old "What do you mean?{#ch11_4_c_505_1}"
@@ -199,34 +199,34 @@ translate japanese strings:
     old "What do you want me to do?{#ch11_4_c_505_3}"
     new "どうしろっていうんだよ"
 
-    old "Leave it to Haruna's decision.{#ch11x_c_1876_1}"
+    old "Let Haruna decide.{#ch11x_c_1876_1}"
     new "春奈の決断にまかせる"
 
-    old "Should I stop her?{#ch11x_c_1876_2}"
+    old "Should I ask Haruna to stay?{#ch11x_c_1876_2}"
     new "春奈を引き止めるべき？"
 
-    old "...I don't know.{#ch11x_c_1876_3}"
+    old "…I don't know.{#ch11x_c_1876_3}"
     new "……分からない"
 
     old "Thank you.{#ch11x_c_1881_1}"
     new "ありがとう"
 
-    old "Isn't that cold?{#ch11x_c_1881_2}"
+    old "Isn't that a bit cold?{#ch11x_c_1881_2}"
     new "冷たくないか？"
 
-    old "...Don't say that to me.{#ch11x_c_1881_3}"
+    old "…It's not that easy.{#ch11x_c_1881_3}"
     new "……そんなこといわれても"
 
     old "Help me look for Haruna.{#ch11x_c_1886_1}"
     new "春奈を探してくれ"
 
-    old "Sorry for interrupting~~{#ch11x_c_1886_2}"
+    old "Sorry to interrupt…{#ch11x_c_1886_2}"
     new "おじゃましました～～"
 
     old "She's fine.{#ch11x_c_1890_1}"
     new "大丈夫だよ"
 
-    old "I hope she hasn't done anything rash.{#ch11x_c_1890_2}"
+    old "I hope she hasn't given in to despair.{#ch11x_c_1890_2}"
     new "ヤケになってなければいいけど"
 
     old "She'll come back when she's hungry.{#ch11x_c_1890_3}"
@@ -238,7 +238,7 @@ translate japanese strings:
     old "I'm being chased by terrorists.{#ch11x_c_1895_2}"
     new "テロリストに追われているんです"
 
-    old "We must tell the academy or the palace!{#ch11x_c_1895_3}"
+    old "We have to alert the Academy of Magic or the palace!{#ch11x_c_1895_3}"
     new "とにかく魔法学院か王宮の方に！"
 
     old "Leave this place.{#ch11x_c_1900_1}"
@@ -247,28 +247,28 @@ translate japanese strings:
     old "Push forward.{#ch11x_c_1900_2}"
     new "無理に進む"
 
-    old "Somewhere to hide...{#ch11x_c_1900_3}"
+    old "Somewhere to hide…{#ch11x_c_1900_3}"
     new "隠れる場所は……"
 
     old "I have to keep going.{#ch11x_c_1905_1}"
     new "進むしかない"
 
-    old "It's no use. I should turn back.{#ch11x_c_1905_2}"
+    old "It's no use. I have to turn back.{#ch11x_c_1905_2}"
     new "無理だ。引き返さないと"
 
-    old "Won't someone come?{#ch11x_c_1905_3}"
+    old "Maybe someone will come by?{#ch11x_c_1905_3}"
     new "誰か来ないかな？"
 
     old "I have to leave quickly!{#ch11x_c_1910_1}"
     new "とにかく早く離れないと！"
 
-    old "What if I hide in the theater...{#ch11x_c_1910_2}"
+    old "What if I hid in the theater…?{#ch11x_c_1910_2}"
     new "いっそ劇場に隠れたら……"
 
     old "What should I do?{#ch11x_c_1910_3}"
     new "どうしたらいいの？"
 
-    old "Why don't you come back to the academy?{#ch11d_c_1179_1}"
+    old "Why don't you come back to the Academy?{#ch11d_c_1179_1}"
     new "学院に戻らないか？"
 
     old "Did something happen with the troupe?{#ch11d_c_1179_2}"
@@ -283,10 +283,10 @@ translate japanese strings:
     old "But what about Louise!?{#ch12_1_c_510_2}"
     new "でも、ルイズは！"
 
-    old "T-Don't say that to me!{#ch12_1_c_510_3}"
+    old "B-But how can I just leave you?!{#ch12_1_c_510_3}"
     new "そ、そんなこといわれても！"
 
-    old "Cut the joke!{#ch12_1_c_521_1}"
+    old "Stop kidding around!{#ch12_1_c_521_1}"
     new "冗談はよせ！"
 
     old "Tell me you're lying, Haruna!{#ch12_1_c_521_2}"
@@ -295,10 +295,10 @@ translate japanese strings:
     old "I don't believe it!{#ch12_1_c_521_3}"
     new "俺は信じない"
 
-    old "Believe Louise.{#ch12_2_c_527_1}"
+    old "Trust Louise.{#ch12_2_c_527_1}"
     new "ルイズを信じる"
 
-    old "It's Louise, isn't it?{#ch12_2_c_527_2}"
+    old "But this is Louise we're talking about…{#ch12_2_c_527_2}"
     new "ルイズだぞ？"
 
     old "Come what may!{#ch12_2_c_527_3}"
@@ -310,7 +310,7 @@ translate japanese strings:
     old "Akina!{#ch12_2_c_533_2}"
     new "アキナ！"
 
-    old "Weatherly!{#ch12_2_c_533_3}"
+    old "Weatherby!{#ch12_2_c_533_3}"
     new "ウェザリー！"
 
     old "Is it really Akina's wish?{#ch12_3_c_539_1}"
@@ -328,7 +328,7 @@ translate japanese strings:
     old "Ah, never mind…{#ch12_4_c_544_2}"
     new "ま、いいか……"
 
-    old "I don't know anything…{#ch12_4_c_544_3}"
+    old "Don't blame me later…{#ch12_4_c_544_3}"
     new "知らないぞ……"
 
     old "Object.{#ch13_1_c_549_1}"
@@ -343,10 +343,10 @@ translate japanese strings:
     old "Let's go out right away!{#ch13_1_c_554_1}"
     new "さっそく出かけようぜ！"
 
-    old "Rest like this?{#ch13_1_c_554_2}"
+    old "How about a break?{#ch13_1_c_554_2}"
     new "このまま休んでますか"
 
-    old "Hold a strategy meeting!{#ch13_1_c_554_3}"
+    old "Let's talk strategy!{#ch13_1_c_554_3}"
     new "作戦会議を開こう！"
 
     old "Comfort everyone.{#ch13_1_c_559_1}"
@@ -376,7 +376,7 @@ translate japanese strings:
     old "I'll try talking too.{#ch13_2_c_1470_2}"
     new "俺も話しかけてみよう"
 
-    old "Kirche broke.{#ch13_2_c_1470_3}"
+    old "Kirche's lost it.{#ch13_2_c_1470_3}"
     new "キュルケが壊れた"
 
     old "They're targeting you? Are you all right?{#ch13_2_c_1475_1}"
@@ -389,7 +389,7 @@ translate japanese strings:
     new "ど、どこで知り合ったんだ？"
 
 
-    old "Look suspicious.{#ch13_2_c_1480_2}"
+    old "Give her a skeptical look.{#ch13_2_c_1480_2}"
     new "疑いのまなざし"
 
     old "I'll have one too.{#ch13_2_c_1480_3}"
@@ -410,19 +410,19 @@ translate japanese strings:
     old "Now that you mention it…{#ch13_3_c_573_2}"
     new "そう言われてみれば"
 
-    old "A spy of what?{#ch13_3_c_573_3}"
+    old "Who's she spying for?{#ch13_3_c_573_3}"
     new "スパイって何の？"
 
     old "Look away from Kirche{#ch13_4_c_1184_1}"
     new "キュルケから視線を離す"
 
-    old "Not look away from Kirche{#ch13_4_c_1184_2}"
+    old "Keep watching Kirche{#ch13_4_c_1184_2}"
     new "キュルケから視線を離さない"
 
-    old "…Is that killing intent?{#ch13_4_c_1184_3}"
+    old "…Is someone out to kill me?{#ch13_4_c_1184_3}"
     new "……さ、殺気？"
 
-    old "Not just a rat, you say?{#ch14_1_c_578_1}"
+    old "More than a small-time spy?{#ch14_1_c_578_1}"
     new "ただのネズミじゃないかも、って？"
 
     old "It's not like she's doing anything wrong…{#ch14_1_c_578_2}"

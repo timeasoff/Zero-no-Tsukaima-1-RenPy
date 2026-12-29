@@ -165,7 +165,7 @@ testsuite qa_map_edges:
         $ qa_art_capture("ch11_map471")
         click "Corridor"
         advance until screen "choice" timeout 60.0
-        click "Leave it to Haruna's decision."
+        click "Let Haruna decide."
         advance until screen "sprite_choice_screen" timeout 60.0
         assert eval (store.ch11_map_seen == {"ch11_x_1876"})
         assert eval (len(renpy.get_screen("sprite_choice_screen").scope["choices"]) == 3)

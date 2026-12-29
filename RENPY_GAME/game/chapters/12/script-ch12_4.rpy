@@ -12,23 +12,24 @@ label ch12_4_scene_544:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+4]
     # サイト：（ひとたび士気と統制を失った敵の部隊は
-    th "Once the enemy loses morale and discipline, their units crumble surprisingly easily…{#ch12_s_135}"
+    th "Once the enemy lost heart and their ranks fell into disarray, their resistance crumbled with surprising ease…{#ch12_s_135}"
 
     # サイト：（脱出した部隊ともども次々と鎮圧され、
-    th "The units that tried to escape were suppressed one after another and surrendered.{#ch12_s_136}"
+    th "One unit after another was subdued and surrendered, even those that had managed to escape.{#ch12_s_136}"
 
     # サイト：（こうして、トリスタニアを舞台にした
-    th "Thus the conspiracy played out in Tristain lowered its curtain at last, leaving deep scars…{#ch12_s_137}"
+    th "And so the curtain fell, for now, on the plot that had unfolded in Tristania. It left deep scars…{#ch12_s_137}"
 
     # サイト：（俺達はかりそめながらも
     th "And we regained a temporary peace…{#ch12_s_138}"
 
     # サイト：（春奈の催眠魔法を直すには長い時間がかかる
-    th "The hypnosis on Haruna would take long to undo, so for now the two personalities go on living side by side…{#ch12_s_139}"
+    th "We were told it would take a long time to break the hypnotic spell, so Haruna and Akina would have to share a body for a while.{#ch12_s_139}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # null：………。 (no voice — пропущено по образцу ch11_2)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    image=+35, level=200]
     $ fade_fx("royal_reception_room")
     # [TRANS trans("crossfade", 1000)]
@@ -77,7 +78,7 @@ label ch12_4_scene_544:
 
     # アンリエッタ：そこで、あなたの力を貸して
     voice "ch12_h_019"
-    h "So I'd like to ask for your help. Even if that power wasn't something you sought.{#ch12_h_019}"
+    h "That's why I'd like to ask you to put your powers at our service, even if you never asked for them.{#ch12_h_019}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -90,42 +91,42 @@ label ch12_4_scene_544:
     # ルイズ：このアキナは……その……、
     $ show_sprites(("l 1 sad", "h 1"))
     voice "ch12_l_080"
-    l "This Akina is… well, she was Weatherly's tool. Is that really all right with you?{#ch12_l_080}"
+    l "But Akina… well, as you said, she was working for Weatherby. Doesn't that concern you?{#ch12_l_080}"
 
     # アンリエッタ：ミス・ウェザリーですか。
     voice "ch12_h_020"
-    h "Miss Weatherly, you say. She was never found after that, I hear. Whether she's alive or dead is unknown.{#ch12_h_020}"
+    h "Miss Weatherby? I understand they never found her. We still don't know whether she's alive.{#ch12_h_020}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様……。  [voice 44]
     $ show_sprites(("ak 1 sad", "h 1"))
     voice "ch12_ak_078"
-    ak "Weatherly-sama…"
+    ak "Weatherby-sama…{#m_shared_8924}"
 
     # アキナ：もともと貴族であったウェザリー様は
     voice "ch12_ak_079"
-    ak "She told me that she, a noblewoman, had suddenly been stripped of her rank by the Kingdom of Tristain.{#ch12_ak_079}"
+    ak "Weatherby-sama told me the Kingdom of Tristain had suddenly stripped her of her noble rank.{#ch12_ak_079}"
 
     # アキナ：なみなみならぬ魔法の力をレコン・キスタに
     voice "ch12_ak_080"
-    ak "Weatherly-sama, whose extraordinary magical talent was recognized by Reconquista…{#ch12_ak_080}"
+    ak "The Reconquista recognized Weatherby-sama's extraordinary magical gifts…{#ch12_ak_080}"
 
     # アキナ：今回の作戦の成功と引き換えに、
     voice "ch12_ak_081"
-    ak "…promised that in return for this operation's success, her noble rank would be restored.{#ch12_ak_081}"
+    ak "…and promised to restore her noble rank if the operation succeeded.{#ch12_ak_081}"
 
     # [SPRITE   lay8     image=+770, level=160, dir=1A]
     # アンリエッタ：ミス・ウェザリーは分かっていなかったのです。
     $ show_sprites(("ak 1 sad", "h 1 sad"))
     voice "ch12_h_021"
-    h "Miss Weatherly didn't understand. That spell of hers, the one that beguiles the hearts of others, is forbidden in this country…{#ch12_h_021}"
+    h "Miss Weatherby failed to understand that the mind-altering spell she used on you is forbidden in this country…{#ch12_h_021}"
 
     # [SPRITE   lay8     image=+768, level=160, dir=1A]
     # アンリエッタ：その禁忌にふれたのが貴族剥奪の
     $ show_sprites(("ak 1 sad", "h 1 angry"))
     voice "ch12_h_022"
-    h "…and that very taboo was why her rank was taken from her.{#ch12_h_022}"
+    h "…and that she lost her title for breaking that very law.{#ch12_h_022}"
 
     # アキナ：……。
     ak "…{#ch12_ak_082}"
@@ -138,7 +139,7 @@ label ch12_4_scene_544:
 
     # アキナ：もしかしたら、ウェザリー様の名誉を
     voice "ch12_ak_084"
-    ak "I thought that maybe I could restore at least a little of Weatherly-sama's honor.{#ch12_ak_084}"
+    ak "I thought I might be able to restore some of Weatherby-sama's honor.{#ch12_ak_084}"
 
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：……そうですか。  [voice 440]
@@ -150,7 +151,7 @@ label ch12_4_scene_544:
     # アンリエッタ：あら、でも城勤めとなると、
     $ show_sprites(("ak 1", "h 1 sad"))
     voice "ch12_h_024"
-    h "Oh, but if you're to work at the castle, you'll have to fix that way of speaking of yours.{#ch12_h_024}"
+    h "Oh, but if you're to serve at court, you'll have to mind your language.{#ch12_h_024}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：あははは……。
@@ -175,7 +176,7 @@ label ch12_4_scene_544:
             jump ch12_4_scene_545
         "Ah, never mind…{#ch12_4_c_544_2}":
             jump ch12_4_scene_546
-        "I don't know anything…{#ch12_4_c_544_3}":
+        "Don't blame me later…{#ch12_4_c_544_3}":
             jump ch12_4_scene_547
 
 label ch12_4_scene_545:
@@ -207,14 +208,14 @@ label ch12_4_scene_545:
     # アンリエッタ：別に気にせずともかまいません。
     $ show_sprites(("h 1",))
     voice "ch12_h_026"
-    h "There's no need to worry. She can always study at the palace.{#ch12_h_026}"
+    h "There's no need to worry. She can learn here at the palace.{#ch12_h_026}"
 
     # アンリエッタ：わたくしから侍女に、少々の不都合には
     voice "ch12_h_027"
-    h "I'll tell the maids to overlook a few small inconveniences…{#ch12_h_027}"
+    h "I'll ask the maids to turn a blind eye to a few little mishaps…{#ch12_h_027}"
 
     # サイト：（……大丈夫かな？
-    th "I hope it's all right… I just hope the Princess won't regret this…{#ch12_s_144}"
+    th "Is that really a good idea? I hope the princess doesn't regret it…{#ch12_s_144}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
@@ -231,19 +232,19 @@ label ch12_4_scene_546:
     $ fade_fx("royal_reception_room", new_music="t3")
     # サイト：（ま、いいか……。
     $ show_sprites(("ak 1 happy", "h 1"))
-    th "Ah, let it be… Overthinking it means I lose, right?{#ch12_s_145}"
+    th "Oh, well… Better not think too hard about it.{#ch12_s_145}"
 
     # サイト：（そういえば、いくら催眠術だからって、
     th "Still, even with hypnosis, how did Haruna suddenly become a first-class terrorist?{#ch12_s_146}"
 
     # サイト：（もしかしてああ見えて、
-    th "Maybe, for all I know, she was into guns and weapons or something?{#ch12_s_147}"
+    th "Maybe she's secretly a weapons nut?{#ch12_s_147}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：サイト、その顔は失礼なことを考えてる顔だね。  [voice 51]
     $ show_sprites(("ak 1 angry", "h 1"))
     voice "ch12_ak_086"
-    ak "Saito, that face means you're thinking something rude.{#ch12_ak_086}"
+    ak "Saito, I can tell by that look on your face you're thinking something rude.{#ch12_ak_086}"
 
     # サイト：（……うっ、なんで分かったんだろう。
     th "Ugh, how did she know? Akina's too sharp.{#ch12_s_148}"
@@ -264,7 +265,7 @@ label ch12_4_scene_547:
     $ fade_fx("royal_reception_room", new_music="t3")
     # サイト：（し、知らないぞ……。
     $ show_sprites(("ak 1 happy", "h 1"))
-    th "I don't know anything… even though Haruna really can't do housework…{#ch12_s_149}"
+    th "D-Don't blame me later… Haruna really is hopeless at housework.{#ch12_s_149}"
 
     # [SPRITE   lay8     hide]
     # [SPRITE   lay21    hide]
@@ -289,7 +290,7 @@ label ch12_4_scene_548:
     # アンリエッタ：宮廷治療士が言うには、症例が少ないので
     $ show_sprites(("h 4 sad", "s 4 sad"))
     voice "ch12_h_028"
-    h "The court healer says there are few cases like this, so she can't say for certain…{#ch12_h_028}"
+    h "The court healer says cases like this are too rare to make a definite prognosis…{#ch12_h_028}"
 
     # [SPRITE   lay8     image=+797, level=160, dir=2A]
     # アンリエッタ：時間をかけて少しづつ回復していく
@@ -313,6 +314,7 @@ label ch12_4_scene_548:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice — пропущено по образцу ch11_2)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    image=+62, level=200]
     $ fade_fx("royal_hallway", new_music="t16")
     # [TRANS trans("crossfade", 1000)]
@@ -345,20 +347,20 @@ label ch12_4_scene_548:
     # サイト：でも、寂しくなるな。
     $ show_sprites(("ha 4 sad", "s 4 sad"))
     voice "ch12_s_153"
-    s "But it'll get lonely. Even though it's one person, it feels like losing two.{#ch12_s_153}"
+    s "It's going to be lonely, though. Just one person leaving, and it feels like I'm saying goodbye to two.{#ch12_s_153}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：逢おうと思えばいつでも逢えるわよ。
     $ show_sprites(("l 1 happy", "s 4 sad"))
     voice "ch12_l_082"
-    l "You can meet her whenever you want. It's not far from the academy to Tristain.{#ch12_l_082}"
+    l "You can visit whenever you like. It's not far from the academy to Tristania.{#ch12_l_082}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：そ、そうだよな。  [voice 9301]
     $ show_sprites(("l 1 happy", "s 2"))
     voice "ch12_s_154"
-    s "T-That's right, isn't it.{#ch12_s_154}"
+    s "Y-Yeah, you're right.{#ch12_s_154}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
@@ -391,20 +393,20 @@ label ch12_4_scene_548:
     # サイト：い、いきなり何言ってんだ。  [voice 9302]
     $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch12_s_155"
-    s "W-What are you saying all of a sudden.{#ch12_s_155}"
+    s "Wh-Where did that come from?{#ch12_s_155}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：これだけは、はっきりさせておかないとね。  [voice 4883]
     $ show_sprites(("l 1", "s 4 sad"))
     voice "ch12_l_085"
-    l "This much I have to make clear.{#ch12_l_085}"
+    l "I just wanted to make that clear.{#ch12_l_085}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：でも、恋愛は関係ないですよ！  [voice 1825]
     $ show_sprites(("l 1", "ha 1 happy"))
     voice "ch12_ha_034"
-    ha "But this has nothing to do with romance!{#ch12_ha_034}"
+    ha "But that has nothing to do with who he falls in love with!{#ch12_ha_034}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：え？  [voice 4884]

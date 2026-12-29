@@ -15,44 +15,44 @@ translate russian strings:
     old "I'm not disappointed {#ch10_choice_005}"
     new "Я не расстроен"
 
-    old "…Mr. Osmond, you're a man {#ch10_choice_006}"
-    new "…Старый Осман, ты же мужчина"
+    old "…Now there's a man after my own heart, Professor Osmond!{#ch10_choice_006}"
+    new "…Вот это я понимаю, профессор Осман! Настоящий мужик!"
 
     old "I'll help {#ch10_choice_007}"
     new "Я помогу"
 
-    old "Let's watch a bit longer {#ch10_choice_008}"
-    new "Давай ещё понаблюдаем"
+    old "I'll watch a little longer{#ch10_choice_008}"
+    new "Ещё немного понаблюдаю"
 
     old "Hey, are you okay? {#ch10_choice_009}"
     new "Эй, ты в порядке?"
 
-    old "……I forgot it. {#ch10_choice_010}"
-    new "……забыл"
+    old "…I forgot.{#ch10_choice_010}"
+    new "…Я забыл"
 
     old "I'll help with the move. {#ch10_choice_011}"
     new "Я помогу с переездом"
 
-    old "The new room is nice, isn't it? {#ch10_choice_012}"
-    new "Новая комната неплоха, да?"
+    old "Maybe it's nice to have your room fixed up?{#ch10_choice_012}"
+    new "Может, хорошо, что комнату обновили?"
 
-    old "At first everyone feels like that. {#ch10_choice_013}"
-    new "Сначала все так чувствуют"
+    old "Everyone's like that at first.{#ch10_choice_013}"
+    new "Поначалу у всех так"
 
-    old "It was indeed terribly bad. {#ch10_choice_014}"
-    new "Действительно, это было ужасно"
+    old "Yeah, that was pretty bad.{#ch10_choice_014}"
+    new "Да уж, вышло ужасно"
 
     old "You tried your best, didn't you? {#ch10_choice_015}"
     new "Ты старалась, правда?"
 
-    old "I also think it's a good offer. {#ch10_choice_016}"
-    new "Я тоже думаю, это хорошая история"
+    old "I think it's a good offer.{#ch10_choice_016}"
+    new "По-моему, это хорошее предложение"
 
-    old "I wonder? {#ch10_choice_017}"
-    new "Интересно?"
+    old "I'm not so sure…{#ch10_choice_017}"
+    new "Даже не знаю…"
 
-    old "Do I oppose it? {#ch10_choice_018}"
-    new "Я против?"
+    old "Am I… against it?{#ch10_choice_018}"
+    new "Я что… против?"
 
     old "Stick up for Haruna {#ch10_choice_019}"
     new "Заступиться за Харуну"
@@ -63,8 +63,8 @@ translate russian strings:
     old "Apologize to Tabitha {#ch10_choice_021}"
     new "Извиниться перед Табитой"
 
-    old "Go look for the documents... {#ch10_choice_022}"
-    new "Пойти искать документы…"
+    old "Maybe we should go look for the documents…{#ch10_choice_022}"
+    new "Может, стоит поискать документы…"
 
     old "Apologize to the Headmaster {#ch10_choice_023}"
     new "Извиниться перед директором"
@@ -75,29 +75,29 @@ translate russian strings:
     old "Is something wrong? {#ch10_choice_025}"
     new "Что-то не так?"
 
-    old "You don't have to be so strict... {#ch10_choice_026}"
+    old "You don't have to be so strict…{#ch10_choice_026}"
     new "Не надо так строго…"
 
     old "I don't think it's a problem, do you? {#ch10_choice_027}"
-    new "Да ничего страшного, нет?"
+    new "А почему бы и нет?"
 
     old "I'm curious {#ch10_choice_028}"
     new "Мне интересно"
 
     old "I'm not curious {#ch10_choice_029}"
-    new "Мне не интересно"
+    new "Мне неинтересно"
 
     old "Girls are so bold {#ch10_choice_030}"
-    new "Девочки такие смелые"
+    new "Ну и смелые же девчонки"
 
-    old "......I don't understand complicated things. {#ch10_choice_031}"
-    new "…Я не понимаю сложных вещей."
+    old "…I don't have all the answers.{#ch10_choice_031}"
+    new "…Я в таких вещах не особо разбираюсь."
 
     old "Don't overthink it! {#ch10_choice_032}"
-    new "Не думай о плохом!"
+    new "Не накручивай себя!"
 
-    old "Now that you mention it, maybe I'm worried. {#ch10_choice_033}"
-    new "Если честно, может, мне и правда тревожно."
+    old "Now that you mention it, maybe I am a little worried.{#ch10_choice_033}"
+    new "А ведь ты права, мне и самому, пожалуй, тревожно."
 
     old "Headmaster's Office"
     new "Кабинет директора"
@@ -105,11 +105,11 @@ translate russian strings:
     old "Corridor"
     new "Коридор"
 
-    old "You don't need to panic that much.{#ch11_1_c_467_1}"
+    old "No need to panic.{#ch11_1_c_467_1}"
     new "Не надо так паниковать."
 
-    old "Let's look right away.{#ch11_1_c_467_2}"
-    new "Давайте поищем сразу."
+    old "Let's look for her right away.{#ch11_1_c_467_2}"
+    new "Сейчас же пойдём её искать."
 
     old "Let's wait a little.{#ch11_1_c_467_3}"
     new "Подождём немного."
@@ -136,11 +136,11 @@ translate russian strings:
     old "Theater"
     new "Театр"
 
-    old "Then, do your best."
-    new "Ну что ж, постарайся."
+    old "Give it your best shot!"
+    new "Ну, ты там постарайся!"
 
-    old "I'll write letters."
-    new "Я буду писать письма."
+    old "I'll write to you."
+    new "Я буду тебе писать."
 
     old "It's okay, we'll meet again."
     new "Всё хорошо, мы ещё встретимся."
@@ -148,8 +148,8 @@ translate russian strings:
     old "Something's off.{#ch11_3_c_478_1}"
     new "Что-то не так."
 
-    old "…It's getting lonely.{#ch11_3_c_478_2}"
-    new "…Как же одиноко."
+    old "…It's going to be lonely.{#ch11_3_c_478_2}"
+    new "…Как же будет одиноко."
 
     old "That's so irresponsible!{#ch11_3_c_478_3}"
     new "Вот безответственность!"
@@ -160,8 +160,8 @@ translate russian strings:
     old "Should we return it?{#ch11_3_c_485_2}"
     new "Может, лучше отнести?"
 
-    old "We don't need it, do we?{#ch11_3_c_485_3}"
-    new "Может, она не нужна?"
+    old "Maybe she doesn't need it?{#ch11_3_c_485_3}"
+    new "Может, он ей не нужен?"
 
     old "I have to return the notebook to Haruna.{#ch11_3_c_490_1}"
     new "Нужно отнести блокнот Харуне."
@@ -169,8 +169,8 @@ translate russian strings:
     old "I want to see Haruna.{#ch11_3_c_490_2}"
     new "Я хочу увидеть Харуну."
 
-    old "I want to ask Haruna.{#ch11_3_c_490_3}"
-    new "Я хочу спросить у Харуны."
+    old "I want to hear it from Haruna herself.{#ch11_3_c_490_3}"
+    new "Хочу узнать у самой Харуны."
 
     old "Refuse firmly.{#ch11_3_c_495_1}"
     new "Решительно отказать."
@@ -179,55 +179,55 @@ translate russian strings:
     new "Выкрутиться."
 
     old "Accept it.{#ch11_3_c_495_3}"
-    new "Принять."
+    new "Согласиться."
 
     old "That was when I…{#ch11_4_c_500_1}"
     new "Это было, когда я…"
 
     old "Um, well…{#ch11_4_c_500_2}"
-    new "Э-Э, точнее…"
+    new "Э-э, ну…"
 
-    old "My adult charm…{#ch11_4_c_500_3}"
-    new "Моё взрослое обаяние…"
+    old "Her grown-up charm…{#ch11_4_c_500_3}"
+    new "Чары взрослой женщины…"
 
     old "What do you mean?{#ch11_4_c_505_1}"
     new "Что ты имеешь в виду?"
 
     old "Aren't you overthinking it?{#ch11_4_c_505_2}"
-    new "Может, ты слишком много думаешь?"
+    new "Может, ты себя накручиваешь?"
 
     old "What do you want me to do?{#ch11_4_c_505_3}"
-    new "Что мне делать?"
+    new "И что мне прикажешь делать?"
 
-    old "Leave it to Haruna's decision.{#ch11x_c_1876_1}"
-    new "Положиться на решение Харуны."
+    old "Let Haruna decide.{#ch11x_c_1876_1}"
+    new "Пусть Харуна сама решит."
 
-    old "Should I stop her?{#ch11x_c_1876_2}"
-    new "Нужно ли её удержать?"
+    old "Should I ask Haruna to stay?{#ch11x_c_1876_2}"
+    new "Стоит ли удерживать Харуну?"
 
-    old "...I don't know.{#ch11x_c_1876_3}"
+    old "…I don't know.{#ch11x_c_1876_3}"
     new "…Не знаю."
 
     old "Thank you.{#ch11x_c_1881_1}"
     new "Спасибо."
 
-    old "Isn't that cold?{#ch11x_c_1881_2}"
-    new "Это не жестоко?"
+    old "Isn't that a bit cold?{#ch11x_c_1881_2}"
+    new "Что ж ты так холодно?"
 
-    old "...Don't say that to me.{#ch11x_c_1881_3}"
-    new "…Даже если ты так говоришь."
+    old "…It's not that easy.{#ch11x_c_1881_3}"
+    new "…Легко сказать."
 
     old "Help me look for Haruna.{#ch11x_c_1886_1}"
     new "Помогите найти Харуну."
 
-    old "Sorry for interrupting~~{#ch11x_c_1886_2}"
-    new "Извините за помеху~~"
+    old "Sorry to interrupt…{#ch11x_c_1886_2}"
+    new "Ну, не буду вам мешать…"
 
     old "She's fine.{#ch11x_c_1890_1}"
     new "Она в порядке."
 
-    old "I hope she hasn't done anything rash.{#ch11x_c_1890_2}"
-    new "Лишь бы она не натворила чего."
+    old "I hope she hasn't given in to despair.{#ch11x_c_1890_2}"
+    new "Только бы она не впала в отчаяние."
 
     old "She'll come back when she's hungry.{#ch11x_c_1890_3}"
     new "Вернётся, когда проголодается."
@@ -238,55 +238,55 @@ translate russian strings:
     old "I'm being chased by terrorists.{#ch11x_c_1895_2}"
     new "За мной гонятся террористы."
 
-    old "We must tell the academy or the palace!{#ch11x_c_1895_3}"
-    new "Надо сообщить в академию или дворец!"
+    old "We have to alert the Academy of Magic or the palace!{#ch11x_c_1895_3}"
+    new "Надо сообщить в Магическую академию или во дворец!"
 
     old "Leave this place.{#ch11x_c_1900_1}"
     new "Уйти отсюда."
 
     old "Push forward.{#ch11x_c_1900_2}"
-    new "Идти дальше."
+    new "Идти вперёд, несмотря на опасность."
 
-    old "Somewhere to hide...{#ch11x_c_1900_3}"
+    old "Somewhere to hide…{#ch11x_c_1900_3}"
     new "Где спрятаться…"
 
     old "I have to keep going.{#ch11x_c_1905_1}"
-    new "Придётся идти."
+    new "Придётся идти дальше."
 
-    old "It's no use. I should turn back.{#ch11x_c_1905_2}"
-    new "Бесполезно. Надо вернуться."
+    old "It's no use. I have to turn back.{#ch11x_c_1905_2}"
+    new "Бесполезно. Надо повернуть назад."
 
-    old "Won't someone come?{#ch11x_c_1905_3}"
-    new "Может, кто-то придёт?"
+    old "Maybe someone will come by?{#ch11x_c_1905_3}"
+    new "Может, кто-нибудь проедет?"
 
     old "I have to leave quickly!{#ch11x_c_1910_1}"
     new "Надо скорее уйти!"
 
-    old "What if I hide in the theater...{#ch11x_c_1910_2}"
+    old "What if I hid in the theater…?{#ch11x_c_1910_2}"
     new "Может, спрятаться в театре…"
 
     old "What should I do?{#ch11x_c_1910_3}"
     new "Что мне делать?"
 
-    old "Why don't you come back to the academy?{#ch11d_c_1179_1}"
-    new "Почему бы не вернуться в академию?"
+    old "Why don't you come back to the Academy?{#ch11d_c_1179_1}"
+    new "Может, вернёшься в Академию?"
 
     old "Did something happen with the troupe?{#ch11d_c_1179_2}"
     new "С труппой что-то случилось?"
 
     old "I'm truly sorry.{#ch11d_c_1179_3}"
-    new "Правда прошу прощения."
+    new "Правда, прости меня."
 
     old "…All right. I owe you one.{#ch12_1_c_510_1}"
-    new "…Ладно. Я в долгу."
+    new "…Ладно. Буду тебе должен."
 
     old "But what about Louise!?{#ch12_1_c_510_2}"
     new "А Луиза?!"
 
-    old "T-Don't say that to me!{#ch12_1_c_510_3}"
-    new "Т-Не говори мне такого!"
+    old "B-But how can I just leave you?!{#ch12_1_c_510_3}"
+    new "Н-но как же я тебя оставлю?!"
 
-    old "Cut the joke!{#ch12_1_c_521_1}"
+    old "Stop kidding around!{#ch12_1_c_521_1}"
     new "Хватит шутить!"
 
     old "Tell me you're lying, Haruna!{#ch12_1_c_521_2}"
@@ -295,11 +295,11 @@ translate russian strings:
     old "I don't believe it!{#ch12_1_c_521_3}"
     new "Я не верю!"
 
-    old "Believe Louise.{#ch12_2_c_527_1}"
-    new "Поверить Луизе."
+    old "Trust Louise.{#ch12_2_c_527_1}"
+    new "Довериться Луизе."
 
-    old "It's Louise, isn't it?{#ch12_2_c_527_2}"
-    new "Это же Луиза, так?"
+    old "But this is Louise we're talking about…{#ch12_2_c_527_2}"
+    new "Но это же Луиза…"
 
     old "Come what may!{#ch12_2_c_527_3}"
     new "Будь что будет!"
@@ -310,7 +310,7 @@ translate russian strings:
     old "Akina!{#ch12_2_c_533_2}"
     new "Акина!"
 
-    old "Weatherly!{#ch12_2_c_533_3}"
+    old "Weatherby!{#ch12_2_c_533_3}"
     new "Уэзерби!"
 
     old "Is it really Akina's wish?{#ch12_3_c_539_1}"
@@ -323,13 +323,13 @@ translate russian strings:
     new "Кто это на самом деле?"
 
     old "Mention it, just in case?{#ch12_4_c_544_1}"
-    new "Стоит упомянуть, на всякий случай?"
+    new "На всякий случай предупредить?"
 
     old "Ah, never mind…{#ch12_4_c_544_2}"
     new "Да ладно…"
 
-    old "I don't know anything…{#ch12_4_c_544_3}"
-    new "Я ничего не знаю…"
+    old "Don't blame me later…{#ch12_4_c_544_3}"
+    new "Я тогда не виноват…"
 
     old "Object.{#ch13_1_c_549_1}"
     new "Возразить."
@@ -343,11 +343,11 @@ translate russian strings:
     old "Let's go out right away!{#ch13_1_c_554_1}"
     new "Пойдём сейчас же!"
 
-    old "Rest like this?{#ch13_1_c_554_2}"
-    new "Отдохнём так?"
+    old "How about a break?{#ch13_1_c_554_2}"
+    new "Может, отдохнём?"
 
-    old "Hold a strategy meeting!{#ch13_1_c_554_3}"
-    new "Проведём совещание!"
+    old "Let's talk strategy!{#ch13_1_c_554_3}"
+    new "Обсудим план действий!"
 
     old "Comfort everyone.{#ch13_1_c_559_1}"
     new "Утешить всех."
@@ -371,13 +371,13 @@ translate russian strings:
     new "Главная улица"
 
     old "Cute…{#ch13_2_c_1470_1}"
-    new "Милый…"
+    new "Как мило…"
 
     old "I'll try talking too.{#ch13_2_c_1470_2}"
     new "Я тоже попробую поговорить."
 
-    old "Kirche broke.{#ch13_2_c_1470_3}"
-    new "Кирке сломалась."
+    old "Kirche's lost it.{#ch13_2_c_1470_3}"
+    new "Кирхе с ума сошла."
 
     old "They're targeting you? Are you all right?{#ch13_2_c_1475_1}"
     new "За вами охотятся? Вы в безопасности?"
@@ -389,41 +389,41 @@ translate russian strings:
     new "Г-Где вы с ним познакомились?"
 
 
-    old "Look suspicious.{#ch13_2_c_1480_2}"
+    old "Give her a skeptical look.{#ch13_2_c_1480_2}"
     new "Посмотреть с подозрением."
 
     old "I'll have one too.{#ch13_2_c_1480_3}"
     new "Я тоже возьму."
 
     old "Easy for you to say…{#ch13_3_c_568_1}"
-    new "Т-Даже если ты так говоришь…"
+    new "Легко тебе говорить…"
 
     old "All right, I'll give it a shot!{#ch13_3_c_568_2}"
-    new "Давай, попробую!"
+    new "Ладно, попробую!"
 
     old "What about you, Kirche?{#ch13_3_c_568_3}"
-    new "А ты сама как, Кирке?"
+    new "А ты сама как, Кирхе?"
 
     old "That can't be!{#ch13_3_c_573_1}"
     new "Не может быть!"
 
     old "Now that you mention it…{#ch13_3_c_573_2}"
-    new "Теперь, когда ты сказала…"
+    new "А ведь и правда…"
 
-    old "A spy of what?{#ch13_3_c_573_3}"
-    new "Шпион — чего?"
+    old "Who's she spying for?{#ch13_3_c_573_3}"
+    new "А на кого она шпионит?"
 
     old "Look away from Kirche{#ch13_4_c_1184_1}"
-    new "Отвести взгляд от Кирке"
+    new "Отвести взгляд от Кирхе"
 
-    old "Not look away from Kirche{#ch13_4_c_1184_2}"
-    new "Не отводить взгляд от Кирке"
+    old "Keep watching Kirche{#ch13_4_c_1184_2}"
+    new "Не отводить взгляд от Кирхе"
 
-    old "…Is that killing intent?{#ch13_4_c_1184_3}"
-    new "…Это убийственное намерение?"
+    old "…Is someone out to kill me?{#ch13_4_c_1184_3}"
+    new "…Меня что, убить хотят?"
 
-    old "Not just a rat, you say?{#ch14_1_c_578_1}"
-    new "Не просто крыса?"
+    old "More than a small-time spy?{#ch14_1_c_578_1}"
+    new "Не такая уж мелкая сошка?"
 
     old "It's not like she's doing anything wrong…{#ch14_1_c_578_2}"
     new "Она же ничего плохого не делает…"

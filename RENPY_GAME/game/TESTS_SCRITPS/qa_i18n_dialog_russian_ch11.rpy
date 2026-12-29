@@ -79,17 +79,17 @@ testsuite qa_i18n_dialog_russian_ch11:
         advance until "Д-да." timeout 60.0
         assert "Д-да."
     testcase d_0012:
-        description "chapters/11/script-ch11_2.rpy:417 Ну что ж, постарайся."
+        description "chapters/11/script-ch11_2.rpy:417 Ну, ты там постарайся!"
         $ qa_reset_state()
         run Jump("ch11_2_scene_474")
-        advance until "Ну что ж, постарайся." timeout 60.0
-        assert "Ну что ж, постарайся."
+        advance until "Ну, ты там постарайся!" timeout 60.0
+        assert "Ну, ты там постарайся!"
     testcase d_0013:
-        description "chapters/11/script-ch11_2.rpy:440 Я буду писать письма."
+        description "chapters/11/script-ch11_2.rpy:440 Я буду тебе писать."
         $ qa_reset_state()
         run Jump("ch11_2_scene_475")
-        advance until "Я буду писать письма." timeout 60.0
-        assert "Я буду писать письма."
+        advance until "Я буду тебе писать." timeout 60.0
+        assert "Я буду тебе писать."
     testcase d_0014:
         description "chapters/11/script-ch11_2.rpy:528 Харуна…"
         $ qa_reset_state()

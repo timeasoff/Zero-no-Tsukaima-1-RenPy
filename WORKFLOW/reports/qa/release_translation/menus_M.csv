@@ -1,0 +1,132 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,145,11,74,432,あ、ケータイ？,"Ah, your phone? {#ch10_choice_001}","А, твой мобильник?",あ、ケータイ？,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,147,11,75,433,手帳？,Your notebook? {#ch10_choice_002},Твоя записная книжка?,手帳？,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,149,11,76,434,教科書か……,Your textbook… {#ch10_choice_003},Твой учебник…,教科書か……,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,489,11,253,437,俺はがっかりだ,I'm disappointed {#ch10_choice_004},Я расстроен,俺はがっかりだ,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,491,11,254,438,がっかりなんてしてないぞ,I'm not disappointed {#ch10_choice_005},Я не расстроен,がっかりなんてしてないぞ,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,493,11,255,439,……オスマン先生、男だぜ,"…Now there's a man after my own heart, Professor Osmond!{#ch10_choice_006}","…Вот это я понимаю, профессор Осман! Настоящий мужик!",……オスマン先生、男だぜ,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,961,11,505,442,手伝おう,I'll help {#ch10_choice_007},Я помогу,手伝おう,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,963,11,506,443,もう少し様子を見てみよう,I'll watch a little longer{#ch10_choice_008},Ещё немного понаблюдаю,もう少し様子を見てみよう,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_1.rpy,965,11,507,444,おいおい、大丈夫か？,"Hey, are you okay? {#ch10_choice_009}","Эй, ты в порядке?",おいおい、大丈夫か？,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,55,11,735,452,……忘れてた,…I forgot.{#ch10_choice_010},…Я забыл,……忘れた,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,57,11,736,453,引越しの手伝いをするよ,I'll help with the move. {#ch10_choice_011},Я помогу с переездом,引越の手伝いをするよ,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,59,11,737,454,部屋が新しくなって良かったかも？,Maybe it's nice to have your room fixed up?{#ch10_choice_012},"Может, хорошо, что комнату обновили?",部屋が新しくなって良かったかも？,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,376,11,915,457,最初は誰だってそんなもの,Everyone's like that at first.{#ch10_choice_013},Поначалу у всех так,最初は誰だってそんなもの,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,378,11,916,458,確かにひどかった,"Yeah, that was pretty bad.{#ch10_choice_014}","Да уж, вышло ужасно",確かにひどかった,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,380,11,917,459,頑張ってはいたよね,"You tried your best, didn't you? {#ch10_choice_015}","Ты старалась, правда?",頑張ってはいたよね,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,745,11,1130,463,いい話だと思う,I think it's a good offer.{#ch10_choice_016},"По-моему, это хорошее предложение",いい話だと思う,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,747,11,1131,464,どうなんだろう？,I'm not so sure…{#ch10_choice_017},Даже не знаю…,どうなんだろう？,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_2.rpy,749,11,1132,465,俺は反対……なのか？,Am I… against it?{#ch10_choice_018},Я что… против?,俺は反対……のか？,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,113,11,1371,1450,春奈をかばう,Stick up for Haruna {#ch10_choice_019},Заступиться за Харуну,春奈をかばう,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,115,11,1372,1451,春奈に注意する,Warn Haruna {#ch10_choice_020},Сделать Харуне замечание,春奈に注意する,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,117,11,1373,1452,タバサに謝る,Apologize to Tabitha {#ch10_choice_021},Извиниться перед Табитой,タバサに謝る,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,283,11,1491,1455,書類を探しに行った方が……,Maybe we should go look for the documents…{#ch10_choice_022},"Может, стоит поискать документы…",書類を探しに行った方が……,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,285,11,1492,1456,学院長に詫びる,Apologize to the Headmaster {#ch10_choice_023},Извиниться перед директором,学院長に詫びる,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,287,11,1493,1457,ハルナをかばう,Stick up for Haruna {#ch10_choice_024},Заступиться за Харуну,ハルナをかばう,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,468,11,1636,1460,なにか問題があるの？,Is something wrong? {#ch10_choice_025},Что-то не так?,なにか問題があるの？,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,470,11,1637,1461,そんなにダメといわなくても……,You don't have to be so strict…{#ch10_choice_026},Не надо так строго…,そんなにダメといわなくても……,FIXED,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,472,11,1638,1462,別にいいんじゃないの？,"I don't think it's a problem, do you? {#ch10_choice_027}",А почему бы и нет?,別にいいんじゃないの？,PASS,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,679,11,1775,1465,興味がある,I'm curious {#ch10_choice_028},Мне интересно,興味がある,PASS,PASS
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,681,11,1776,1466,興味なんてない,I'm not curious {#ch10_choice_029},Мне неинтересно,興味なんてない,PASS,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,683,11,1777,1467,女の子って大胆だ,Girls are so bold {#ch10_choice_030},Ну и смелые же девчонки,女の子って大胆だ,PASS,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,915,11,1266,1175,……難しいことは分かんないよ,…I don't have all the answers.{#ch10_choice_031},…Я в таких вещах не особо разбираюсь.,……難しいことは分かんないよ,FIXED,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,917,11,1267,1176,考えすぎるなって！,Don't overthink it! {#ch10_choice_032},Не накручивай себя!,考えすぎるなって！,PASS,FIXED
+RENPY_GAME\game\chapters\10\script-ch10_3.rpy,919,11,1268,1177,言われてみれば不安かも,"Now that you mention it, maybe I am a little worried.{#ch10_choice_033}","А ведь ты права, мне и самому, пожалуй, тревожно.",言われてみれば不安かも,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_1.rpy,137,12,74,468,そんなに慌てなくても,No need to panic.{#ch11_1_c_467_1},Не надо так паниковать.,そんなに慌てなくても,FIXED,PASS
+RENPY_GAME\game\chapters\11\script-ch11_1.rpy,139,12,75,469,すぐに探そう,Let's look for her right away.{#ch11_1_c_467_2},Сейчас же пойдём её искать.,すぐに探そう,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_1.rpy,141,12,76,470,少し待ってみよう,Let's wait a little.{#ch11_1_c_467_3},Подождём немного.,少し待ってみよう,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_2.rpy,436,12,402,474,じゃあ、頑張ってな,Give it your best shot!,"Ну, ты там постарайся!",じゃあ、頑張ってな。,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_2.rpy,438,12,403,475,手紙書くよ,I'll write to you.,Я буду тебе писать.,手紙、書くよ。,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_2.rpy,440,12,404,476,大丈夫、また会えるさ,"It's okay, we'll meet again.","Всё хорошо, мы ещё встретимся.",大丈夫、また会えるさ。,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,110,12,535,479,なにか変だ,Something's off.{#ch11_3_c_478_1},Что-то не так.,なにか変だ,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,112,12,536,480,……寂しくなるなあ,…It's going to be lonely.{#ch11_3_c_478_2},…Как же будет одиноко.,……寂しくなるなあ,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,114,12,537,481,そんな無責任な！,That's so irresponsible!{#ch11_3_c_478_3},Вот безответственность!,そんな無責任な！,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,642,12,818,486,中を確認してみよう,Let's check inside.{#ch11_3_c_485_1},"Давай посмотрим, что внутри.",中を確認してみよう,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,644,12,819,487,届けたほうがいいのかな？,Should we return it?{#ch11_3_c_485_2},"Может, лучше отнести?",届けたほうがいいのかな？,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,646,12,820,488,いらないんじゃない？,Maybe she doesn't need it?{#ch11_3_c_485_3},"Может, он ей не нужен?",いらないんじゃない？,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,918,12,960,491,春奈に手帳を届けないと,I have to return the notebook to Haruna.{#ch11_3_c_490_1},Нужно отнести блокнот Харуне.,春奈に手帳を届けないと,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,920,12,961,492,春奈に逢いたい,I want to see Haruna.{#ch11_3_c_490_2},Я хочу увидеть Харуну.,春奈に逢いたい,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,922,12,962,493,春奈に確かめたい,I want to hear it from Haruna herself.{#ch11_3_c_490_3},Хочу узнать у самой Харуны.,春奈に確かめたい,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,1062,12,1051,496,断固、断る,Refuse firmly.{#ch11_3_c_495_1},Решительно отказать.,断固、断る,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,1064,12,1052,497,誤魔化す,Play it off.{#ch11_3_c_495_2},Выкрутиться.,誤魔化す,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_3.rpy,1066,12,1053,498,受け入れる,Accept it.{#ch11_3_c_495_3},Согласиться.,受け入れる,PASS,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,174,12,1209,501,あれは、俺が……,That was when I…{#ch11_4_c_500_1},"Это было, когда я…",あれは、俺が……,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,176,12,1210,502,ええと、その……,"Um, well…{#ch11_4_c_500_2}","Э-э, ну…",ええと、その……,PASS,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,178,12,1211,503,大人の魅力が……,Her grown-up charm…{#ch11_4_c_500_3},Чары взрослой женщины…,大人の魅力が……,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,470,12,1364,506,どういうこと？,What do you mean?{#ch11_4_c_505_1},Что ты имеешь в виду?,どういうこと？,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,472,12,1365,507,考えすぎじゃない？,Aren't you overthinking it?{#ch11_4_c_505_2},"Может, ты себя накручиваешь?",考えすぎじゃない？,PASS,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_4.rpy,474,12,1366,508,どうしろっていうんだよ,What do you want me to do?{#ch11_4_c_505_3},И что мне прикажешь делать?,どうしろっていうんだよ,PASS,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_5.rpy,164,12,1596,1180,学院に戻らないか？,Why don't you come back to the Academy?{#ch11d_c_1179_1},"Может, вернёшься в Академию?",学院に戻らないか？,FIXED,FIXED
+RENPY_GAME\game\chapters\11\script-ch11_5.rpy,166,12,1597,1181,劇団の方で何かあった？,Did something happen with the troupe?{#ch11d_c_1179_2},С труппой что-то случилось?,劇団の方で何かあった？,PASS,PASS
+RENPY_GAME\game\chapters\11\script-ch11_5.rpy,168,12,1598,1182,本当にゴメン,I'm truly sorry.{#ch11d_c_1179_3},"Правда, прости меня.",本当にゴメン,PASS,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,58,12,1707,1877,春奈の決断にまかせる,Let Haruna decide.{#ch11x_c_1876_1},Пусть Харуна сама решит.,春奈の決断にまかせる,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,60,12,1708,1878,春奈を引き止めるべき？,Should I ask Haruna to stay?{#ch11x_c_1876_2},Стоит ли удерживать Харуну?,春奈を引き止めるべき？,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,62,12,1709,1879,……分からない,…I don't know.{#ch11x_c_1876_3},…Не знаю.,……分からない,FIXED,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,167,12,1811,1882,ありがとう,Thank you.{#ch11x_c_1881_1},Спасибо.,ありがとう,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,169,12,1812,1883,冷たくないか？,Isn't that a bit cold?{#ch11x_c_1881_2},Что ж ты так холодно?,冷たくないか？,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,171,12,1813,1884,……そんなこといわれても,…It's not that easy.{#ch11x_c_1881_3},…Легко сказать.,……そんなこといわれても,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,294,12,1936,1887,春奈を探してくれ,Help me look for Haruna.{#ch11x_c_1886_1},Помогите найти Харуну.,春奈を探してくれ,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,296,12,1937,1888,おじゃましました～～,Sorry to interrupt…{#ch11x_c_1886_2},"Ну, не буду вам мешать…",おじゃましました～～,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,383,12,2038,1891,大丈夫だよ,She's fine.{#ch11x_c_1890_1},Она в порядке.,大丈夫だよ,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,385,12,2039,1892,ヤケになってなければいいけど,I hope she hasn't given in to despair.{#ch11x_c_1890_2},Только бы она не впала в отчаяние.,ヤケになってなければいいけど,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,387,12,2040,1893,お腹がすいたら帰ってくるさ,She'll come back when she's hungry.{#ch11x_c_1890_3},"Вернётся, когда проголодается.",お腹がすいたら帰ってくるさ,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,479,12,2136,1896,爆弾使いに追われてるんです,I'm being chased by the bomber.{#ch11x_c_1895_1},За мной гонится бомбист.,爆弾使いに追われてるんです,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,481,12,2137,1897,テロリストに追われているんです,I'm being chased by terrorists.{#ch11x_c_1895_2},За мной гонятся террористы.,テロリストに追われているんです,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,483,12,2138,1898,とにかく魔法学院か王宮の方に！,We have to alert the Academy of Magic or the palace!{#ch11x_c_1895_3},Надо сообщить в Магическую академию или во дворец!,とにかく魔法学院か王宮の方に！,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,587,12,2247,1901,ここを離れる,Leave this place.{#ch11x_c_1900_1},Уйти отсюда.,ここを離れる,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,589,12,2248,1902,無理に進む,Push forward.{#ch11x_c_1900_2},"Идти вперёд, несмотря на опасность.",無理に進む,PASS,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,591,12,2249,1903,隠れる場所は……,Somewhere to hide…{#ch11x_c_1900_3},Где спрятаться…,隠れる場所は……,FIXED,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,665,12,2365,1906,進むしかない,I have to keep going.{#ch11x_c_1905_1},Придётся идти дальше.,進むしかない,PASS,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,667,12,2366,1907,無理だ。引き返さないと,It's no use. I have to turn back.{#ch11x_c_1905_2},Бесполезно. Надо повернуть назад.,無理だ。引き返さないと,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,669,12,2367,1908,誰か来ないかな？,Maybe someone will come by?{#ch11x_c_1905_3},"Может, кто-нибудь проедет?",誰か来ないかな？,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,742,12,2469,1911,とにかく早く離れないと！,I have to leave quickly!{#ch11x_c_1910_1},Надо скорее уйти!,とにかく早く離れないと！,PASS,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,744,12,2470,1912,いっそ劇場に隠れたら……,What if I hid in the theater…?{#ch11x_c_1910_2},"Может, спрятаться в театре…",いっそ劇場に隠れたら……,FIXED,PASS
+RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,746,12,2471,1913,どうしたらいいの？,What should I do?{#ch11x_c_1910_3},Что мне делать?,どうしたらいいの？,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,113,13,79,511,……分かった。恩に着る,…All right. I owe you one.{#ch12_1_c_510_1},…Ладно. Буду тебе должен.,……分かった。恩に着る,PASS,FIXED
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,115,13,80,512,でも、ルイズは！,But what about Louise!?{#ch12_1_c_510_2},А Луиза?!,でも、ルイズは！,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,117,13,81,513,そ、そんなこといわれても！,B-But how can I just leave you?!{#ch12_1_c_510_3},Н-но как же я тебя оставлю?!,そ、そんなこといわれても！,FIXED,FIXED
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,917,13,537,522,冗談はよせ！,Stop kidding around!{#ch12_1_c_521_1},Хватит шутить!,冗談はよせ！,FIXED,PASS
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,919,13,538,523,嘘だといってくれよ、春奈！,"Tell me you're lying, Haruna!{#ch12_1_c_521_2}","Скажи, что это ложь, Харуна!",嘘だといってくれよ、春奈！,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_1.rpy,921,13,539,524,俺は信じない,I don't believe it!{#ch12_1_c_521_3},Я не верю!,俺は信じない,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,554,13,866,528,ルイズを信じる,Trust Louise.{#ch12_2_c_527_1},Довериться Луизе.,ルイズを信じる,FIXED,FIXED
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,556,13,867,529,ルイズだぞ？,But this is Louise we're talking about…{#ch12_2_c_527_2},Но это же Луиза…,ルイズだぞ？,FIXED,FIXED
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,558,13,868,530,なるようになれ！,Come what may!{#ch12_2_c_527_3},Будь что будет!,なるようになれ！,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,937,13,1074,534,春奈！,Haruna!{#ch12_2_c_533_1},Харуна!,春奈！,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,939,13,1075,535,アキナ！,Akina!{#ch12_2_c_533_2},Акина!,アキナ！,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_2.rpy,941,13,1076,536,ウェザリー！,Weatherby!{#ch12_2_c_533_3},Уэзерби!,ウェザリー！,FIXED,PASS
+RENPY_GAME\game\chapters\12\script-ch12_3.rpy,635,13,1412,540,ホントはアキナの望み？,Is it really Akina's wish?{#ch12_3_c_539_1},Это и правда желание Акины?,ホントはアキナの望み？,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_3.rpy,637,13,1413,541,ホントは春奈？,Is it really Haruna?{#ch12_3_c_539_2},Это и правда Харуна?,ホントは春奈？,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_3.rpy,639,13,1414,542,ホントは誰？,Who is it really?{#ch12_3_c_539_3},Кто это на самом деле?,ホントは誰？,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_4.rpy,175,13,1633,545,一応、指摘しておく？,"Mention it, just in case?{#ch12_4_c_544_1}",На всякий случай предупредить?,一応、指摘しておく？,PASS,FIXED
+RENPY_GAME\game\chapters\12\script-ch12_4.rpy,177,13,1634,546,ま、いいか……,"Ah, never mind…{#ch12_4_c_544_2}",Да ладно…,ま、いいか……,PASS,PASS
+RENPY_GAME\game\chapters\12\script-ch12_4.rpy,179,13,1635,547,知らないぞ……,Don't blame me later…{#ch12_4_c_544_3},Я тогда не виноват…,知らないぞ……,FIXED,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,306,14,164,550,反論する,Object.{#ch13_1_c_549_1},Возразить.,反論する,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,308,14,165,551,納得する,Accept it.,Согласиться.,納得する,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,310,14,166,552,すねてみる,Pout a little.{#ch13_1_c_549_3},Подуться.,すねてみる,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,529,14,288,555,さっそく出かけようぜ！,Let's go out right away!{#ch13_1_c_554_1},Пойдём сейчас же!,さっそく出かけようぜ！,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,531,14,289,556,このまま休んでますか,How about a break?{#ch13_1_c_554_2},"Может, отдохнём?",このまま休んでますか,FIXED,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,533,14,290,557,作戦会議を開こう！,Let's talk strategy!{#ch13_1_c_554_3},Обсудим план действий!,作戦会議を開こう！,FIXED,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,792,14,421,560,みんなをいたわる,Comfort everyone.{#ch13_1_c_559_1},Утешить всех.,みんなをいたわる,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,794,14,422,561,みんなを励ます,Encourage everyone.{#ch13_1_c_559_2},Подбодрить всех.,みんなを励ます,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_1.rpy,796,14,423,562,みんなを怒る,Scold everyone.{#ch13_1_c_559_3},Отругать всех.,みんなを怒る,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,90,14,649,569,そんなこといわれても……,Easy for you to say…{#ch13_3_c_568_1},Легко тебе говорить…,そんなこといわれても……,PASS,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,92,14,650,570,よしっ、頑張ってみるか！,"All right, I'll give it a shot!{#ch13_3_c_568_2}","Ладно, попробую!",よしっ、頑張ってみるか！,PASS,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,94,14,651,571,キュルケはどうなんだよ,"What about you, Kirche?{#ch13_3_c_568_3}","А ты сама как, Кирхе?",キュルケはどうなんだよ,PASS,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,450,14,820,574,そんなはずはない！,That can't be!{#ch13_3_c_573_1},Не может быть!,そんなはずはない！,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,452,14,821,575,そう言われてみれば,Now that you mention it…{#ch13_3_c_573_2},А ведь и правда…,そう言われてみれば,PASS,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_3.rpy,454,14,822,576,スパイって何の？,Who's she spying for?{#ch13_3_c_573_3},А на кого она шпионит?,スパイって何の？,FIXED,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_4.rpy,291,14,1031,1185,キュルケから視線を離す,Look away from Kirche{#ch13_4_c_1184_1},Отвести взгляд от Кирхе,キュルケから視線を離す,PASS,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_4.rpy,293,14,1032,1186,キュルケから視線を離さない,Keep watching Kirche{#ch13_4_c_1184_2},Не отводить взгляд от Кирхе,キュルケから視線を離さない,FIXED,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_4.rpy,295,14,1033,1187,……さ、殺気？,…Is someone out to kill me?{#ch13_4_c_1184_3},"…Меня что, убить хотят?",……さ、殺気？,FIXED,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,175,14,1287,1471,かわいい……,Cute…{#ch13_2_c_1470_1},Как мило…,かわいい……,PASS,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,177,14,1288,1472,俺も話しかけてみよう,I'll try talking too.{#ch13_2_c_1470_2},Я тоже попробую поговорить.,俺も話しかけてみよう,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,179,14,1289,1473,キュルケが壊れた,Kirche's lost it.{#ch13_2_c_1470_3},Кирхе с ума сошла.,キュルケが壊れた,FIXED,FIXED
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,489,14,1425,1476,狙われてるって、大丈夫なのか？,They're targeting you? Are you all right?{#ch13_2_c_1475_1},За вами охотятся? Вы в безопасности?,狙われてるって、大丈夫なのか？,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,491,14,1426,1477,信用できるのか？,Can you trust them?{#ch13_2_c_1475_2},Можно ли ему верить?,信用できるのか？,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,493,14,1427,1478,ど、どこで知り合ったんだ？,W-Where did you meet them?{#ch13_2_c_1475_3},Г-Где вы с ним познакомились?,ど、どこで知り合ったんだ？,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,671,14,1522,1481,納得する,Accept it.,Согласиться.,納得する,PASS,PASS
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,673,14,1523,1482,疑いのまなざし,Give her a skeptical look.{#ch13_2_c_1480_2},Посмотреть с подозрением.,疑いのまなざし,FIXED,PASS
+RENPY_GAME\game\chapters\13\script-ch13_2.rpy,675,14,1524,1483,俺もひとつ,I'll have one too.{#ch13_2_c_1480_3},Я тоже возьму.,俺もひとつ,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,147,15,98,579,ただのネズミじゃないかも、って？,More than a small-time spy?{#ch14_1_c_578_1},Не такая уж мелкая сошка?,ただのネズミじゃないかも、って？,FIXED,FIXED
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,149,15,99,580,別に悪いことをしてるわけでは……,It's not like she's doing anything wrong…{#ch14_1_c_578_2},Она же ничего плохого не делает…,別に悪いことをしてるわけでは……,PASS,PASS
+RENPY_GAME\game\chapters\14\script-ch14_1.rpy,151,15,100,581,疑うのはよくないのでは？,Isn't it wrong to suspect her?{#ch14_1_c_578_3},Нехорошо её подозревать?,疑うのはよくないのでは？,PASS,PASS

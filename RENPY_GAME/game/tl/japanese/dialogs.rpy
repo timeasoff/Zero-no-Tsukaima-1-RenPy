@@ -1,27 +1,27 @@
 translate japanese strings:
 
-    old "A few days since the play ended. / The bomb user suddenly vanished…{#ch10_s_001}"
+    old "It's been a few days since the play ended. The bomber suddenly stopped showing up.{#ch10_s_001}"
     new "（演劇が終わってから、かれこれ数日。 / 　いきなり、爆弾使いが現れなく / 　なってしまった）"
 
-    old "So everyone returned to the magic academy…{#ch10_s_002}"
+    old "So we all went back to the Academy of Magic…{#ch10_s_002}"
     new "（そのため、みんなそろって魔法学院に / 　戻ることになったわけなんだけど……）"
 
-    old "No results, no clue who the bomb user is — / everyone is on edge.{#ch10_s_003}"
+    old "We got nowhere, and we still don't know who the bomber is. Everyone's on edge.{#ch10_s_003}"
     new "（結果らしい結果をだせなかったことと、 / 　爆弾使いの正体が分からないことから、 / 　みんなやたらと気が立ってしまっている）"
 
-    old "Textbooks… notebooks… colored pens… / …sketchbook… towel… deodorant spray… / makeup pouch… paperback… {#ch10_h_001}"
+    old "Textbooks… notebooks… assorted colored pens… a photo sticker album… a towel… deodorant spray… a makeup bag… a paperback…{#ch10_h_001}"
     new "教科書……ノート……カラーペン色々…… / ……プリ帳……タオル……制汗スプレー…… / お化粧ポーチ……文庫本……。"
 
     old "Ah, found some candy! {#ch10_h_002}"
     new "あ、アメ玉発見っ！"
 
-    old "Mmm, sweet~! / Long time no see~. {#ch10_h_003}"
+    old "Mmm, so sweet! I haven't had these in ages!{#ch10_h_003}"
     new "うん、甘～い！ / 久しぶり～～。"
 
     old "Good. {#ch10_h_004}"
     new "良かった。"
 
-    old "Wesley-san kept my bag contents / safe for me. {#ch10_h_005}"
+    old "Weatherby-san kept everything in my bag safe for me.{#ch10_h_005}"
     new "ウェザリーさん、ちゃんと鞄の中身は / 保管してくれてたんだ。"
 
     old "Ah, my phone! {#ch10_h_006}"
@@ -30,64 +30,64 @@ translate japanese strings:
     old "…{#ch10_h_007}"
     new "……。"
 
-    old "The battery is dead, as expected. {#ch10_h_008}"
+    old "I knew it. The battery's dead.{#ch10_h_008}"
     new "やっぱり電池が切れてる。"
 
     old "…{#ch10_h_009}"
     new "……。"
 
-    old "What was I expecting? / I'm such an idiot. {#ch10_h_010}"
+    old "What was I expecting? I'm such an idiot. {#ch10_h_010}"
     new "なに期待してたんだろ。 / バカみたい。"
 
-    old "Hm? / What are you doing, Haruna? {#ch10_s_004}"
+    old "Hm? What are you doing, Haruna? {#ch10_s_004}"
     new "あれ？ / なにしてるの、春奈？"
 
     old "Ah, Hiraga-kun! {#ch10_h_011}"
     new "あっ、平賀くん！"
 
-    old "Wesley-san returned it, so I was / checking what's inside the bag. {#ch10_h_012}"
+    old "I was going through my bag. Weatherby-san gave it back to me.{#ch10_h_012}"
     new "ウェザリーさんから返してもらった、 / バッグの中身をチェックしてたの。"
 
     old "Anything missing? {#ch10_s_005}"
     new "無くなってるものとかは？"
 
-    old "No, nothing special. {#ch10_h_013}"
+    old "No, I don't think so.{#ch10_h_013}"
     new "ううん、特には。"
 
-    old "Whoa, that's a phone! / Nostalgic… {#ch10_s_006}"
+    old "Whoa, a cell phone! That takes me back…{#ch10_s_006}"
     new "うわ、それ、ケータイじゃん！ / なっつかし……。"
 
-    old "But the battery's dead. / I don't carry a charger around… / Besides, even with battery, there's no signal. {#ch10_h_014}"
+    old "But the battery's dead. I don't carry a charger around… And even if I had some charge left, there's no signal here.{#ch10_h_014}"
     new "でも、電池切れ。 / 充電器なんか持ち歩かないもの……。 / それにどうせ電池があっても圏外だし。"
 
-    old "Well, even with a charger it wouldn't work. / There's no electricity here either. {#ch10_s_007}"
+    old "Well, even a charger wouldn't help. There's no electricity here.{#ch10_s_007}"
     new "まあ、充電器があってもだめだけどね。 / こっちは電気そのものが無いし。"
 
-    old "I know. / But if I could charge it, / at least I could use the camera. {#ch10_h_015}"
+    old "I know. But if I could charge it, at least I could use the camera. {#ch10_h_015}"
     new "そうね。 / でも充電できれば、 / せめてカメラくらいは使えたのに。"
 
-    old "Photos, huh. / Haven't taken any lately. / Well, there are no cameras in this world. {#ch10_s_008}"
+    old "Photos, huh. Haven't taken any lately. Well, there are no cameras in this world. {#ch10_s_008}"
     new "写真かぁ。 / 最近撮ってないなぁ。 / まぁ、この世界にはカメラはないからね。"
 
     old "Ah, what about that notebook? {#ch10_s_009}"
     new "あ、その手帳は？"
 
-    old "Y-yeah. / This is my precious notebook. {#ch10_h_016}"
+    old "Y-yeah. This notebook means a lot to me.{#ch10_h_016}"
     new "う、うん。 / これは、私の大切な手帳。"
 
     old "Hmm, I see. {#ch10_s_010}"
     new "ふーん、そうなんだ。"
 
-    old "Ah, the textbook… {#ch10_s_011}"
+    old "Ugh, a textbook…{#ch10_s_011}"
     new "うっ、教科書か……。"
 
-    old "Yes, that's right. / With this, I can study in this world too. {#ch10_h_017}"
+    old "Yes, that's right. With this, I can study in this world too. {#ch10_h_017}"
     new "ええ、そうよ。 / これでこっちの世界でも、勉強ができるわね。"
 
     old "You really are a model student. {#ch10_s_012}"
     new "ほんっと、優等生だよなあ。"
 
-    old "I'm glad you found the bag. / Really. {#ch10_h_018}"
+    old "I'm so glad I got my bag back. I really am.{#ch10_h_018}"
     new "鞄、見つかって良かった。 / ホントに。"
 
     old "…{#ch10_h_019}"
@@ -105,64 +105,64 @@ translate japanese strings:
     old "Huh, is something wrong? {#ch10_s_014}"
     new "え、どうかしたの？"
 
-    old "Me? / I don't have any special power like you, / and I can't use magic. {#ch10_h_022}"
+    old "It's just… I don't have amazing powers like you do, and I can't use magic.{#ch10_h_022}"
     new "私ね。 / 平賀くんみたいに凄い力もないし、 / 魔法も使えない。"
 
     old "And I'm not good at anything special. {#ch10_h_023}"
     new "何か得意なことがあるわけでもない。"
 
-    old "So far things worked out somehow, / but I suddenly got anxious thinking / that won't be the case from now on… {#ch10_h_024}"
+    old "I've managed to get by so far, just going with the flow. But then I thought, what if I can't keep doing that? And all of a sudden I got scared…{#ch10_h_024}"
     new "これまでは流れで何とかなったけど、 / これからはそうもいかないだろうなって / 思ったら急に不安になってきて……。"
 
-    old "Haruna is smart, so / maybe she's overthinking it…{#ch10_s_015}"
+    old "Haruna is smart, so maybe she's overthinking it…{#ch10_s_015}"
     new "（春奈は頭がいいから、 / 　考えすぎてるのかなぁ……）"
 
-    old "Well, if you're anxious about not being able to do anything, / why not learn to do something? {#ch10_s_016}"
+    old "Well, if you're anxious about not being able to do anything, why not learn to do something? {#ch10_s_016}"
     new "まあ、何もできないって不安になるなら、 / 何かできるようになればいいんじゃない？"
 
     old "Hm? {#ch10_h_025}"
     new "え？"
 
-    old "How about learning to be a maid / at Siesta's place, for starters? {#ch10_s_017}"
+    old "For starters, how about asking Siesta to teach you how to be a maid?{#ch10_s_017}"
     new "とりあえず、シエスタのところで / メイドの仕事を覚えてみるとか、どうかな？"
 
-    old "So, I was thinking of having Haruna / train as a maid at Siesta's place. What do you think? {#ch10_s_018}"
+    old "So I was thinking Siesta could train Haruna as a maid. What do you think?{#ch10_s_018}"
     new "というわけでさ。 / シエスタのとこで、春奈にメイドの修行 / してもらおうかと思うんだけど、どうかな？"
 
-    old "I see. / In that case, before talking to Siesta… {#ch10_l_001}"
+    old "I see. In that case, before talking to Siesta… {#ch10_l_001}"
     new "なるほどね。 / そういうことなら、シエスタに話す前に……、"
 
-    old "Why not consult Old Osmond / or Mr. Colbert? {#ch10_l_002}"
+    old "Why don't you ask Old Osmond and Professor Colbert for advice?{#ch10_l_002}"
     new "オールド・オスマンや、ミスタ・コルベールに、 / 相談してみたらどうかしら？"
 
-    old "Siesta is a maid at the academy, / so we should get permission first. {#ch10_l_003}"
+    old "Siesta is a maid at the academy, so we should get permission first. {#ch10_l_003}"
     new "シエスタは学院のメイドなんだし、 / 許可はもらっておいたほうがいいわ。"
 
-    old "Then let's go now! / Strike while the iron's hot! {#ch10_s_019}"
+    old "Then let's go now! Strike while the iron's hot! {#ch10_s_019}"
     new "んじゃ、すぐ行こう！ / 善は急げってね！"
 
     old "Y-yeah. {#ch10_h_026}"
     new "う、うん。"
 
-    old "Mmm-hmm. / You want to learn a job to support yourself… {#ch10_o_001}"
+    old "Hmm, I see. You'd like to learn a trade so you can support yourself…{#ch10_o_001}"
     new "ふむふむ。 / 自活のために仕事を覚えたいと……。"
 
     old "Y-yes! {#ch10_h_027}"
     new "は、はいっ！"
 
-    old "Old Osmond. / From me as well, please. / Could you give it some thought? {#ch10_l_004}"
+    old "Old Osmond, I'd like to add my voice to hers. Would you please consider her request?{#ch10_l_004}"
     new "オールド・オスマン。 / わたしからもお願いします。 / どうかご一考いただけませんか？"
 
-    old "Wonderful! / Isn't that a truly admirable attitude! {#ch10_c_001}"
+    old "Wonderful! What an admirable attitude!{#ch10_c_001}"
     new "素晴らしい！ / 実に立派な心がけではありませんか！"
 
-    old "First, as Miss Vallière and Saito-kun say, / it might be best to start as a maid apprentice. {#ch10_c_002}"
+    old "As Miss Vallière and Saito suggested, perhaps she could start as a trainee maid.{#ch10_c_002}"
     new "まずは、ミス・ヴァリエールやサイトくんの / 言う通り、メイドの見習いから始めるのが / よいかもしれませんね。"
 
-    old "Indeed. / Colbert. / I'll leave the procedures to you. {#ch10_o_002}"
+    old "Indeed. Colbert, I'll leave the paperwork to you.{#ch10_o_002}"
     new "そうじゃな。 / コルベール君。 / 手続きは、君に任せる。"
 
-    old "Thank you very much! / Mr. Colbert! / Headmaster! {#ch10_h_028}"
+    old "Thank you so much, Professor Colbert! And you too, Headmaster!{#ch10_h_028}"
     new "ありがとうございますっ！ / コルベール先生！ / 学院長！"
 
     old "Hohoho… {#ch10_o_003}"
@@ -171,13 +171,13 @@ translate japanese strings:
     old "However, what a shame. {#ch10_o_004}"
     new "しかし、惜しいのう。"
 
-    old "Is something wrong, / Headmaster? {#ch10_s_020}"
+    old "Is something wrong, Headmaster? {#ch10_s_020}"
     new "どうかしたんですか？ / 学院長？"
 
-    old "I thought I could prepare a maid outfit. {#ch10_o_005}"
+    old "I was hoping we could get her a maid's uniform.{#ch10_o_005}"
     new "メイド服を用意できたらと思ったんじゃが。"
 
-    old "Maid outfits have been in short supply lately. / You won't see Haruna-kun in a maid outfit / for a while. {#ch10_o_006}"
+    old "But we've been short of uniforms lately. It'll be a while before we get to see Haruna in one.{#ch10_o_006}"
     new "最近メイド服が不足気味でのう。 / ハルナくんのメイド姿は当分見られないの / じゃよ。"
 
     old "…{#ch10_l_005}"
@@ -189,79 +189,79 @@ translate japanese strings:
     old "Ah, ahaha. {#ch10_h_029}"
     new "あは、あははは。"
 
-    old "…The Headmaster is still skipping ahead as always{#ch10_s_021}"
+    old "…The headmaster really doesn't hold back, does he?{#ch10_s_021}"
     new "（……学院長、相変わらず飛ばしてるなあ）"
 
-    old "A maid outfit for Haruna…{#ch10_s_022}"
+    old "Haruna in a maid's uniform…{#ch10_s_022}"
     new "（春奈にメイド服か……）"
 
-    old "…Damn it, Headmaster! / Why is it lacking at the crucial moment! / Normally you'd prepare extra!{#ch10_s_023}"
+    old "…Damn it, Headmaster! How can you run out of uniforms now of all times?! Don't you keep any spares?!{#ch10_s_023}"
     new "（……ちくしょう、学院長！ / 　なんで肝心な時に不足してるんだよ！ / 　普通は余分に用意しておくだろう！）"
 
-    old "Why is the fantasy element / so thin at the crucial moment{#ch10_s_024}"
+    old "Why does this fantasy world have to be so realistic just when it matters most?{#ch10_s_024}"
     new "（なんで、肝心なときにファンタジー要素が / 　薄いんだよ）"
 
     old "…{#ch10_s_025}"
     new "……。"
 
-    old "Hiraga-kun? / What's wrong? / You look disappointed. {#ch10_h_030}"
+    old "Hiraga-kun? What's wrong? You look disappointed. {#ch10_h_030}"
     new "平賀くん？ / どうしたの？ / 残念そうな顔をして。"
 
-    old "I-I'm not disappointed. / I-I really mean it! {#ch10_s_026}"
+    old "I-I'm not disappointed. I-I really mean it! {#ch10_s_026}"
     new "べ、別に俺はがっかりなんかしてないぞ。 / ホ、ホントだぞ！"
 
     old "Hmph. {#ch10_l_006}"
     new "ふーん。"
 
-    old "This old man… he's a man, alright… / Love for maid outfits. / He's the real deal!{#ch10_s_027}"
+    old "Now there's a man after my own heart… That old guy's love of maid uniforms is the real deal!{#ch10_s_027}"
     new "（このじいさん……男だぜ……。 / 　メイド服への愛。 / 　こいつは本物だ！）"
 
-    old "Why do you say that? / I sense the same aura from you / as from Old Osmond. {#ch10_l_007}"
+    old "I wonder why… Something about Old Osmond reminds me of Saito.{#ch10_l_007}"
     new "なぜかしら？ / オールド・オスマンから、サイトと同じ / 雰囲気を感じるわ。"
 
     old "Are all men like this? {#ch10_h_031}"
     new "男の人ってみんなこうなのかしら。"
 
-    old "Just those two. / Without a doubt. {#ch10_l_008}"
+    old "Just those two. Without a doubt. {#ch10_l_008}"
     new "この２人だけよ。 / 間違いなく。"
 
-    old "Alright then! / Ready! {#ch10_h_032}"
+    old "Alright then! Ready! {#ch10_h_032}"
     new "さて、と！ / 準備完了！"
 
-    old "In the end, it's the usual uniform. / Headmaster… I'll hold a grudge… {#ch10_s_028}"
+    old "So it's your usual school uniform after all. Headmaster… I'll never forgive you for this…{#ch10_s_028}"
     new "結局、いつもの制服なんだ。 / 学院長……恨むぜ……。"
 
-    old "Oh, Hiraga-kun… / Were you disappointed, maybe? {#ch10_h_033}"
+    old "Oh, Hiraga-kun… Don't tell me you're disappointed?{#ch10_h_033}"
     new "あら、平賀くん……。 / もしかして、残念だった？"
 
-    old "Hahaha. / What could you mean? {#ch10_s_029}"
+    old "Hahaha. What could you mean? {#ch10_s_029}"
     new "ハハハ。 / 一体、なんのことやら。"
 
     old "Haruna-san, are you ready? {#ch10_si_001}"
     new "ハルナさん、準備はできました？"
 
-    old "Yes, I'm fine. {#ch10_h_034}"
+    old "Yes, I'm ready.{#ch10_h_034}"
     new "ええ、大丈夫です。"
 
-    old "Sorry, Siesta. / Even though you have your own work. {#ch10_s_030}"
+    old "Sorry to put you to so much trouble, Siesta. You've got your own work to do.{#ch10_s_030}"
     new "悪いな、シエスタ。 / 自分の仕事もあるのに。"
 
-    old "No, it's not a problem at all. / Besides… {#ch10_si_002}"
+    old "No, it's not a problem at all. Besides… {#ch10_si_002}"
     new "いえ、全然構わないですよ。 / それに……、"
 
-    old "I was happy to hear that you want to / learn to be a maid from me. / So let's do our best together, Haruna-san! {#ch10_si_003}"
+    old "I was delighted when you told me you wanted to be a maid. Let's give it our all, Haruna-san!{#ch10_si_003}"
     new "ハルナさんからメイドの勉強をしたいって / 聞いて、わたしも嬉しかったんです。 / だから一緒に頑張りましょ、ハルナさん！"
 
-    old "Yes! / I'm counting on you, Siesta-san. {#ch10_h_035}"
+    old "Yes! I'm counting on you, Siesta-san. {#ch10_h_035}"
     new "ええ！ / よろしくお願いしますね、シエスタさん。"
 
-    old "I'll do my best! / Ufufu. {#ch10_si_004}"
+    old "I won't go easy on you! Hee hee.{#ch10_si_004}"
     new "びしびし行きますからね！ / うふふ。"
 
     old "That's what I'm hoping for. {#ch10_h_036}"
     new "望むとこです。"
 
-    old "…Beautiful. / Is this the moment a friendship between women is formed?{#ch10_s_031}"
+    old "…Beautiful. Am I witnessing the birth of a friendship between two women?{#ch10_s_031}"
     new "（……美しい。 / 　女同士の友情成立の瞬間ってやつか……）"
 
     old "Then let's start with helping in the kitchen. {#ch10_si_005}"
@@ -270,29 +270,29 @@ translate japanese strings:
     old "Yes! "
     new "はーい。"
 
-    old "Let's start with something easy… / How about peeling potatoes first? {#ch10_si_006}"
+    old "Let's start with something easy… How about peeling potatoes first? {#ch10_si_006}"
     new "まずは簡単なところから……。 / そうですね、イモの皮剥きから / やってみてください。"
 
-    old "If the skin is left on, / the nobles might complain, / so please be careful. {#ch10_si_007}"
+    old "If the skin is left on, the nobles might complain, so please be careful. {#ch10_si_007}"
     new "皮が残ったままだったりすると、 / 貴族の方から苦情が来ることがありますから、 / 気をつけてくださいね。"
 
-    old "Understood. / Leave it to me! {#ch10_h_038}"
+    old "Understood. Leave it to me! {#ch10_h_038}"
     new "分かりました。 / 任せてください！"
 
-    old "I have my own work over there, / so please handle this for a while. / If anything happens, call me. {#ch10_si_008}"
+    old "I'll be over there getting on with my work. I'll leave you to it for a bit. Call me if you need anything.{#ch10_si_008}"
     new "わたし、向こうで自分の仕事をしてますから、 / 少しの間、お願いしますね。 / 何かあったら、呼んでください。"
 
 
-    old "I'll go wash Louise's clothes too. / I'll come back when I'm done. / Do your best, Haruna. {#ch10_s_032}"
+    old "I'll go wash Louise's clothes too. I'll come back when I'm done. Do your best, Haruna. {#ch10_s_032}"
     new "俺もちょっとルイズの服の洗濯をしてくるよ。 / また、終わる頃に来るから。 / 頑張れよ、春奈。"
 
     old "Thanks for everything, Hiraga-kun. {#ch10_h_040}"
     new "平賀くん、いろいろありがとね。"
 
-    old "What? No problem. / See you later. {#ch10_s_033}"
+    old "Don't mention it. See you later.{#ch10_s_033}"
     new "なーに、いいって。 / じゃ、後で。"
 
-    old "Phew, finally done hanging the laundry… / I wonder if Haruna's done too? / Let me go check.{#ch10_s_034}"
+    old "Phew, finally done hanging the laundry… I wonder if Haruna's done too? Let me go check.{#ch10_s_034}"
     new "（ふぅ、やっと干し終わった……。 / 　春奈の方もそろそろ終わってるかな？ / 　ちょっと、行ってみるか）"
 
     old "Hm, looks like Siesta is back too.{#ch10_s_035}"
@@ -301,70 +301,70 @@ translate japanese strings:
     old "How's it going, Haruna-san? {#ch10_si_009}"
     new "ハルナさん、どうですか？"
 
-    old "Fufufu. / I might be a genius at peeling. {#ch10_h_041}"
+    old "Hee hee. I might just be a potato-peeling genius.{#ch10_h_041}"
     new "ふふふ。 / 私、皮剥きの天才かもしれません。"
 
-    old "A genius that can't be applied, that one. / But it seems to have gone well. / Nothing to worry about?{#ch10_s_036}"
+    old "Not much else you can do with a talent like that. Still, it looks like she did a good job. Maybe I worried for nothing?{#ch10_s_036}"
     new "（応用利かない天才だよな、それ。 / 　でも、うまいことできたみたいだ。 / 　心配することもなかったかな？）"
 
-    old "Well. / Did you do it that well? / You might have talent as a maid? {#ch10_si_010}"
+    old "Oh my, did you do that well? Maybe you've got a knack for this job!{#ch10_si_010}"
     new "まあ。 / そんなに上手にできたんですか？ / メイドさんの才能あり、かもですよ？"
 
-    old "Ehehe, look! / Look, look! / I peeled it this beautifully! {#ch10_h_042}"
+    old "Hee hee. Ta-da! Look, look! See how neatly I peeled it!{#ch10_h_042}"
     new "えへへ、じゃーん。 / ほら、見て見て！ / こんなにキレイに剥けたんですよ！"
 
-    old "Let me see… / Yup, you pass! {#ch10_si_011}"
+    old "Let me see… Yup, you pass! {#ch10_si_011}"
     new "どれどれ……。 / うん、合格ですっ！"
 
     old "Yay! {#ch10_h_043}"
     new "やったぁ！"
 
-    old "I see, I see. / Haruna can do it properly after all.{#ch10_s_037}"
+    old "I see, I see. Haruna can do it properly after all.{#ch10_s_037}"
     new "（そうかそうか。 / 　春奈もちゃんとできるんだなぁ）"
 
-    old "No need to worry about that… wait, oh? {#ch10_si_012}"
+    old "Well, that's one less thing to worry about… Wait a minute…{#ch10_si_012}"
     new "これなら心配ありませんね……って、あら？"
 
-    old "Um… / The basket is empty, but / could it be… just one? {#ch10_si_013}"
+    old "Um… The basket's empty. Did you only peel… this one?{#ch10_si_013}"
     new "ええと……。 / カゴが空っぽですけど、 / もしかして、これ……ひとつだけ？"
 
     old "Huh?{#ch10_s_038}"
     new "（え？）"
 
-    old "E-eh. / Surprisingly, the skin doesn't come off cleanly… {#ch10_h_044}"
+    old "Y-yes. It was harder than I thought to get all the skin off…{#ch10_h_044}"
     new "え、ええ。 / 意外と、皮がキレイにとれなくて……。"
 
-    old "…It's been about 30 minutes since we started, right? / And only one potato…{#ch10_s_039}"
+    old "…Hasn't it been half an hour since she started? And she's only peeled one…{#ch10_s_039}"
     new "（……始めてから、３０分くらい経ったよな？ / 　それで１個だけって……）"
 
-    old "It's, it's peeled very beautifully, / I think that's amazing. {#ch10_si_014}"
+    old "Y-you did peel it very neatly. That's impressive.{#ch10_si_014}"
     new "と、とってもキレイに剥けてて、 / それはすごいと思います。"
 
-    old "But we cook a lot, / so speed and quantity matter too. {#ch10_si_015}"
+    old "But we cook a lot, so speed and quantity matter too. {#ch10_si_015}"
     new "でも、お料理はたくさん作りますから、 / 速さと量も大事なんですよ。"
 
-    old "Y-yes… / Beautiful peeling, plus speed and quantity! / Got it, I'll do better next time. {#ch10_h_045}"
+    old "Y-yes, of course… So I need to peel lots of potatoes, quickly and neatly! Got it. I'll try harder this time.{#ch10_h_045}"
     new "そ、そうですよね……。 / キレイに剥きつつ、速さと量ですね！ / 分かりました、今度は頑張ります。"
 
-    old "Kyaa! / Haruna-san, that knife handling is dangerous! / Please stop. {#ch10_si_016}"
+    old "Eek! Haruna-san, stop! You'll cut yourself if you use the knife like that!{#ch10_si_016}"
     new "きゃあっ！ / ハルナさん、そのナイフの使い方、危ないです！ / やめてください。"
 
     old "Eh, is that so? {#ch10_h_046}"
     new "え、そうなんですか？"
 
-    old "C-could it be, Haruna-san, / you've never used a knife before? {#ch10_si_017}"
+    old "H-Haruna-san, have you never used a knife before?{#ch10_si_017}"
     new "も、もしかして、ハルナさん、 / ナイフを使ったことないんですか？"
 
-    old "E-eh… / A little… I'm not used to it. {#ch10_h_047}"
+    old "W-well… I'm not exactly… used to it.{#ch10_h_047}"
     new "え、ええ……。 / ちょっと……慣れてない、です。"
 
     old "I-I see… {#ch10_si_018}"
     new "そ、そうですか……。"
 
-    old "Siesta… sorry{#ch10_s_040}"
+    old "Siesta… I'm sorry.{#ch10_s_040}"
     new "（シエスタ……すまん）"
 
-    old "M-maybe the kitchen work was too soon. / I-is there any other work? {#ch10_si_019}"
+    old "M-maybe it's a bit early for kitchen duty. L-let's see, what else could we try?{#ch10_si_019}"
     new "ち、ちょっと厨房は早かったかもしれませんね。 / べ、別のお仕事はなかったかしら。"
 
     old "Then, please clean the great hall. {#ch10_si_020}"
@@ -373,43 +373,43 @@ translate japanese strings:
     old "I'll do my best! {#ch10_h_048}"
     new "頑張りますっ！"
 
-    old "As you can see, / there are fragile statues and such… {#ch10_si_021}"
+    old "As you can see, there are fragile statues and such… {#ch10_si_021}"
     new "ここは、見てのとおり、 / 壊れやすい彫像とかを飾って……。"
 
-    old "Then, here I go! / Heeeere I go! {#ch10_h_049}"
+    old "Then, here I go! Heeeere I go! {#ch10_h_049}"
     new "では、いきます！ / それーーーっ！"
 
-    old "W-wait! / I haven't finished explaining! {#ch10_si_022}"
+    old "W-wait! I haven't finished explaining! {#ch10_si_022}"
     new "ち、ちょっと待ってください！ / まだ説明が！"
 
-    old "Siesta… / Sorry, really sorry{#ch10_s_041}"
+    old "Siesta… I'm sorry. I'm so, so sorry.{#ch10_s_041}"
     new "（シエスタ……。 / 　すまん、ほんとにすまん）"
 
     old "H-Haruna-san… next is laundry… {#ch10_si_023}"
     new "は、ハルナさん……次はお洗濯を……。"
 
-    old "…Hm? / Siesta-san? / There's no washing machine? {#ch10_h_050}"
+    old "…Hm? Siesta-san? There's no washing machine? {#ch10_h_050}"
     new "……あれ？ / シエスタさん？ / 洗濯機がないんですけど？"
 
-    old "Washing machine? / What's that? {#ch10_si_024}"
+    old "Washing machine? What's that? {#ch10_si_024}"
     new "センタクキ？ / 何ですか、それ？"
 
-    old "Ah, right… / In this world… {#ch10_h_051}"
+    old "Ah, right… In this world… {#ch10_h_051}"
     new "あ、そっか……。 / こっちの世界には……。"
 
-    old "Um, there are no washing machines here, / so please use this washboard and laundry stick. {#ch10_si_025}"
+    old "Um, we don't have one of those, so please use this washboard and laundry bat.{#ch10_si_025}"
     new "えーと、センタクキっていうのは無いので、 / この洗濯板や洗濯棒を使ってください。"
 
-    old "Washboard? / Laundry stick? / How do you use these…? {#ch10_h_052}"
+    old "A washboard? A laundry bat? How do you use these…?{#ch10_h_052}"
     new "洗濯板？ / 洗濯棒？ / これどうやって使うのかしら……？"
 
     old "Laundry, huh…{#ch10_s_042}"
     new "（洗濯か……）"
 
-    old "Leave it to me, / laundry is my specialty. {#ch10_s_043}"
+    old "Leave it to me. Laundry's my specialty!{#ch10_s_043}"
     new "どれ、洗濯だったら得意中の得意だから、 / 俺にまかせなよ。"
 
-    old "Hiraga-kun… / Please… {#ch10_h_053}"
+    old "Hiraga-kun… Please… {#ch10_h_053}"
     new "平賀くん……。 / お願い……。"
 
     old "For now, let's finish this laundry! {#ch10_s_044}"
@@ -418,19 +418,19 @@ translate japanese strings:
     old "Mm. {#ch10_h_054}"
     new "うん。"
 
-    old "E-um, do I do it like this? / Scrub scrub. {#ch10_h_055}"
+    old "E-um, do I do it like this? Scrub scrub. {#ch10_h_055}"
     new "え、えっと、こうすればいいんですか？ / ごりごりっと。"
 
-    old "Even if you roll the laundry stick on the washboard. {#ch10_si_026}"
+    old "Rolling the laundry bat over the washboard won't get you very far…{#ch10_si_026}"
     new "洗濯板の上で洗濯棒を転がされても。"
 
-    old "Ah, as expected, that's wrong… / What do I do… {#ch10_h_056}"
+    old "Oh, so that's not it… What do I do now…?{#ch10_h_056}"
     new "あ、やっぱり、違うのね……。 / どうしよ……。"
 
     old "I guess it's my turn.{#ch10_s_045}"
     new "（仕方ないな、俺の出番か）"
 
-    old "Young lady over there. / For laundry, ask me. {#ch10_s_046}"
+    old "You there, young lady! If it's laundry advice you're after, I'm your man.{#ch10_s_046}"
     new "そこのお嬢さん。 / 洗濯のことなら、俺に聞きな。"
 
     old "H-Hiraga-kun. {#ch10_h_057}"
@@ -439,22 +439,22 @@ translate japanese strings:
     old "Hey hey, are you okay? {#ch10_s_047}"
     new "おいおい、大丈夫か？"
 
-    old "H-Hiraga-kun! / Were you watching? {#ch10_h_058}"
+    old "H-Hiraga-kun! Were you watching? {#ch10_h_058}"
     new "ひ、平賀くん！ / 見てたの？"
 
-    old "E-um. / I-I'll help with the laundry. {#ch10_s_048}"
+    old "E-um. I-I'll help with the laundry. {#ch10_s_048}"
     new "え、ええと。 / と、とりあえず洗濯を手伝うよ。"
 
-    old "Here, like this, / scrub it on the washboard. {#ch10_s_049}"
+    old "See? Scrub the clothes against the washboard like this.{#ch10_s_049}"
     new "ほら、こうやってさ、 / 洗濯板の上でごしごしと洗って。"
 
     old "U-um. {#ch10_h_059}"
     new "う、うん。"
 
-    old "For stubborn stains, / tap them with this laundry stick. {#ch10_s_050}"
+    old "If a stain won't come out, give it a few good whacks with the laundry bat.{#ch10_s_050}"
     new "しつこい汚れの時とかは、 / この洗濯棒でぽかぽかと叩くのさ。"
 
-    old "S-so that's how it's done. / Sorry, I didn't understand at all… {#ch10_h_060}"
+    old "S-so that's how it's done. Sorry, I didn't understand at all… {#ch10_h_060}"
     new "そ、そうだったんだ。 / ごめんね、私、全然分かんなくて……。"
 
     old "N-no, you don't need to apologize. {#ch10_s_051}"
@@ -463,43 +463,43 @@ translate japanese strings:
     old "But…{#ch10_s_052}"
     new "（しかし……）"
 
-    old "Well, laundry is one thing, / but I never thought Haruna had so little survival skill.{#ch10_s_053}"
+    old "I can understand the laundry thing, but I never thought Haruna would be so helpless around the house.{#ch10_s_053}"
     new "（まあ、洗濯は仕方ないとしても、 / 　春奈がまさか、こんなに生活力がないとは）"
 
-    old "I thought she was a capable model student, / but she's this clumsy. Typical!{#ch10_s_054}"
+    old "I thought she was one of those model students who could do anything. How can anyone be this clumsy?!{#ch10_s_054}"
     new "（なんでもできる優等生タイプだと思ってたのに / 　ここまで手際が悪いか、ふつー！）"
 
-    old "Auuugh, Hiraga-kun. / Don't look at me like that~~. {#ch10_h_061}"
+    old "Ohhh, Hiraga-kun, don't look at me like that!{#ch10_h_061}"
     new "あうう、平賀くん。 / そんな目で見ないで～～。"
 
-    old "It, it might be a rocky road ahead. {#ch10_si_027}"
+    old "W-we might have a bit of a rocky road ahead of us.{#ch10_si_027}"
     new "ちょ、ちょっぴり、前途多難かもしれませんね。"
 
     old "I'm sorry. {#ch10_h_062}"
     new "ごめんなさい。"
 
-    old "But many girls run away right away, / so Haruna-san is doing great. {#ch10_si_028}"
+    old "But a lot of girls give up right away. I'm impressed you've stuck with it, Haruna-san.{#ch10_si_028}"
     new "でも、すぐ逃げ出しちゃう子も多いのに、 / ハルナさんは立派です。"
 
     old "Is that so? {#ch10_s_055}"
     new "そなの？"
 
-    old "Yes. / Believe it or not, being a maid is quite hard. {#ch10_si_029}"
+    old "Yes. Believe it or not, being a maid is quite hard. {#ch10_si_029}"
     new "ええ。 / こう見えて、結構メイドって大変なんですよ？"
 
-    old "Mmm. / I know that well. / Taking care of Louise alone wears me out. {#ch10_s_056}"
+    old "Mmm. I know that well. Taking care of Louise alone wears me out. {#ch10_s_056}"
     new "うむ。 / それはよく分かる。 / ルイズの世話だけでぼろぼろだしな、俺。"
 
-    old "Miss Vallière might be a different kind of hard… {#ch10_si_030}"
+    old "Miss Vallière might be a different sort of challenge…{#ch10_si_030}"
     new "ミス・ヴァリエールは、また違う大変かも……。"
 
-    old "Huh? / R-really? {#ch10_s_057}"
+    old "Huh? R-really? {#ch10_s_057}"
     new "え？ / そ、そう？"
 
-    old "Failing is frustrating, / but working like this is somehow fun. / It's my first time doing this… {#ch10_h_063}"
+    old "Failing is frustrating, but working like this is somehow fun. It's my first time doing this… {#ch10_h_063}"
     new "失敗は悔しいですけど、 / こうやって働くのはなんだか楽しくて。 / こういうの初めてだから……。"
 
-    old "Enjoying it is most important. / Now then, let's continue working. / There's still a lot to do. {#ch10_si_031}"
+    old "Enjoying it is most important. Now then, let's continue working. There's still a lot to do. {#ch10_si_031}"
     new "楽しいのが一番大事ですよ。 / じゃあ、お仕事続けましょうか。 / まだまだ、たくさんありますから。"
 
     old "Yes! {#ch10_h_064}"
@@ -508,31 +508,31 @@ translate japanese strings:
     old "Do your best, Haruna. {#ch10_s_058}"
     new "頑張れよ、春奈。"
 
-    old "…Hmmm. / It's good that she's motivated, but…{#ch10_s_059}"
+    old "…Hmmm. It's good that she's motivated, but…{#ch10_s_059}"
     new "（……う～ん。 / 　やる気があるのはいいんだけど）"
 
-    old "Haruna, is she really going to be okay?{#ch10_s_060}"
+    old "Is Haruna really going to be okay?{#ch10_s_060}"
     new "（春奈、ホントに大丈夫なのか？）"
 
     old "…{#ch10_s_061}"
     new "……。"
 
-    old "I'm getting worried. / Let me go check on her!{#ch10_s_062}"
+    old "I'm getting worried. Let me go check on her!{#ch10_s_062}"
     new "（心配になってきた。 / 　ちょっと様子を見てこよう！）"
 
-    old "Miss Varière. / I was in your care for a short time. {#ch10_si_032}"
+    old "Miss Vallière, I wasn't here long, but thank you for taking me in.{#ch10_si_032}"
     new "シエスタ：ミス・ヴァリエール。 / 短い間でしたがお世話になりました。"
 
-    old "My room repairs seem finished. / From today I'll be staying there. {#ch10_si_033}"
+    old "It looks like they've finished fixing up my room, so I'll be moving back today.{#ch10_si_033}"
     new "シエスタ：わたしの部屋の修理が終わったようですので、 / 今日からはそちらで。"
 
-    old "Say, Siesta's room… {#ch10_s_063}"
+    old "Come to think of it, your room, Siesta…{#ch10_s_063}"
     new "サイト：そういえば、シエスタの部屋って。"
 
-    old "Yes. / Before, Miss Varière used magic / and completely wrecked it… {#ch10_si_034}"
+    old "Yes, Miss Vallière wrecked it with one of her spells the other day…{#ch10_si_034}"
     new "シエスタ：はい。 / この前、ミス・ヴァリエールが魔法を使って / メチャクチャにしてしまって……。"
 
-    old "Um, did Saito-san forget? {#ch10_si_035}"
+    old "Wait, did you forget, Saito-san?{#ch10_si_035}"
     new "シエスタ：って、サイトさん忘れてたんですか？"
 
     old "I-I'm sorry. "
@@ -541,56 +541,56 @@ translate japanese strings:
     old "Hiraga-kun… that's awful. {#ch10_h_065}"
     new "ハルナ：平賀くん……ひどい。"
 
-    old "Let me know if you need anything, Siesta. / I'm partly responsible too, / so I'll buy replacements if anything's missing. {#ch10_l_009}"
+    old "Let me know if you need anything, Siesta. I'm partly responsible too, so I'll buy replacements if anything's missing. {#ch10_l_009}"
     new "ルイズ：必要なものがあれば言ってね、シエスタ。 / わたしにも少し責任があるから、 / 何かあれば買い足してあげるわ。"
 
-    old "I see. / Then I'll help with the move. {#ch10_s_065}"
+    old "I see. Then I'll help with the move. {#ch10_s_065}"
     new "サイト：そっか……。 / じゃあ、引越しの手伝いをするよ。"
 
-    old "Eh? / Is that OK? {#ch10_si_036}"
+    old "Oh, really? You don't mind?{#ch10_si_036}"
     new "シエスタ：えっ、いいんですか？"
 
-    old "Yeah, anything you want. {#ch10_s_066}"
+    old "Sure. Just tell me what you need.{#ch10_s_066}"
     new "サイト：うん、何でも言ってよ。"
 
     old "W-Well, I'll help too. {#ch10_h_066}"
     new "ハルナ：わ、私も手伝います。"
 
-    old "I see. / The new room is nice, isn't it? {#ch10_s_067}"
+    old "I see… Well, it must be nice having your room all fixed up.{#ch10_s_067}"
     new "サイト：そっか……。 / 部屋が新しくなって良かったよな。"
 
-    old "Ugh. / Not necessarily the case. / I have attachments and memories of the old room. {#ch10_si_037}"
+    old "…Oh. Not really. I was fond of my old room. I had a lot of memories there.{#ch10_si_037}"
     new "シエスタ：……うっ。 / そういうものでもないですよ。 / 前の部屋には愛着も思い出もありましたし。"
 
 
-    old "W-What? / If you apologize there, I look like the villain! {#ch10_l_010}"
+    old "W-what? When you apologize like that, you make me sound like the villain!{#ch10_l_010}"
     new "ルイズ：な、なによ。 / そこで謝ると、わたしが悪役みたいじゃない！"
 
-    old "Well, in this case… who's at fault… {#ch10_s_069}"
+    old "Well, in this case, the one to blame is…{#ch10_s_069}"
     new "サイト：まあ、この場合……悪いのは……。"
 
-    old "What is it? / Saito? {#ch10_l_011}"
+    old "What was that, Saito?{#ch10_l_011}"
     new "ルイズ：なにかしら？ / サイト？"
 
-    old "N-Nothing. / Nothing at all. {#ch10_s_070}"
+    old "N-Nothing. Nothing at all. {#ch10_s_070}"
     new "サイト：な、なんでもないです。"
 
-    old "Oh! / Um! / If it's OK… {#ch10_si_038}"
+    old "Oh! Um! If it's OK… {#ch10_si_038}"
     new "シエスタ：……あっ！ / そ、それでですね！ / もしよろしかったら、"
 
-    old "I thought it might be nice if Miss Haruna came to my room too. {#ch10_si_039}"
+    old "I thought Haruna-san might like to move in with me.{#ch10_si_039}"
     new "シエスタ：ハルナさんも一緒にわたしの部屋に来たら / どうかなって思ったんです。"
 
-    old "Eh? / M-Me too? {#ch10_h_067}"
+    old "What?! M-me too?{#ch10_h_067}"
     new "ハルナ：えっ！ / わ、私もですか？"
 
-    old "Siesta! / Are you OK? {#ch10_s_071}"
+    old "S-Siesta! Are you sure about that?{#ch10_s_071}"
     new "サイト：シ、シエスタ！ / 大丈夫なのか？"
 
-    old "As expected, doing maid work / changes your lifestyle cycle. {#ch10_si_040}"
+    old "Well, working as a maid means getting used to a different daily routine.{#ch10_si_040}"
     new "シエスタ：やはりメイドの仕事をするとなると、 / 生活サイクルが変わりますし。"
 
-    old "I think living together would allow me to teach you many things. {#ch10_si_041}"
+    old "I think I could teach you a lot more if we lived together.{#ch10_si_041}"
     new "シエスタ：一緒に暮らした方が、たくさんのことを / 教えてあげられると思うんです。"
 
     old "It's true, but… {#ch10_s_072}"
@@ -599,7 +599,7 @@ translate japanese strings:
     old "That's also true. {#ch10_l_012}"
     new "ルイズ：それもそうね。"
 
-    old "Honestly, it's troubling if my room is occupied by two boarders / any longer… / What do you think, Haruna? {#ch10_l_013}"
+    old "And frankly, I'm getting tired of having two freeloaders take over my room… What do you say, Haruna?{#ch10_l_013}"
     new "ルイズ：これ以上、わたしの部屋が２人の居候に / 占拠されるのも正直困るし……。 / どう、ハルナ？"
 
     old "Yes, understood. {#ch10_h_068}"
@@ -608,77 +608,77 @@ translate japanese strings:
     old "…… "
     new "サイト：……。"
 
-    old "Oh, what's wrong? / You look unconvinced. {#ch10_l_014}"
+    old "Oh, what's wrong? You look unconvinced. {#ch10_l_014}"
     new "ルイズ：あら、どうしたの？ / 納得できてない顔ね。"
 
 
-    old "It might be worrisome, / but leave Haruna to Siesta. / That's probably the best option. {#ch10_l_015}"
+    old "I know you might be worried, but let Siesta look after Haruna. It's probably for the best.{#ch10_l_015}"
     new "ルイズ：心配かもしれないけど、 / ハルナのことはシエスタに任せなさい。 / それが１番いいのよ、たぶん。"
 
     old "…… Yes. {#ch10_s_075}"
     new "サイト：……うん。"
 
 
-    old "The two of them moved into Siesta's room…{#ch10_s_077}"
+    old "Now that the girls have moved into Siesta's room…{#ch10_s_077}"
     new "サイト：（シエスタの部屋に２人が移って……）"
 
-    old "With just Louise and me, the room feels spacious…{#ch10_s_078}"
+    old "With just Louise and me left, the room feels so much bigger somehow…{#ch10_s_078}"
     new "サイト：（なんかルイズと２人きりだと、 / 　部屋が広く感じるっつーか……）"
 
-    old "…I kind of slipped out but{#ch10_s_079}"
+    old "…Somehow I found myself slipping out.{#ch10_s_079}"
     new "サイト：（……なんとなく、抜け出してきちゃったけど）"
 
 
-    old "Well, fine. / It's a beautiful moonlit night. {#ch10_s_081}"
+    old "Well, fine. It's a beautiful moonlit night. {#ch10_s_081}"
     new "サイト：まあ、いいか。 / きれいな月夜だし。"
 
     old "Ah, Hiraga-kun! {#ch10_h_069}"
     new "ハルナ：あれ、平賀くん！"
 
-    old "Huh? / Haruna? {#ch10_s_082}"
+    old "Huh? Haruna? {#ch10_s_082}"
     new "サイト：あれ？ / 春奈？"
 
-    old "What's wrong? / In a place like this… {#ch10_h_070}"
+    old "What are you doing out here…?{#ch10_h_070}"
     new "ハルナ：どうしたの？ / こんなところで……。"
 
     old "I couldn't sleep, so I was looking at the moon. {#ch10_s_083}"
     new "サイト：眠れなかったんで、ちょっと月を見てた。"
 
-    old "Ah! / Then you're the same as me. {#ch10_h_071}"
+    old "Oh! Me too!{#ch10_h_071}"
     new "ハルナ：あ！ / じゃあ私と同じね。"
 
-    old "A beautiful moon. / Two moons in the night sky. / Mysterious scene, isn't it… really. {#ch10_h_072}"
+    old "Aren't they beautiful? Two moons in the night sky… What a strange sight, huh?{#ch10_h_072}"
     new "ハルナ：きれいな月だね。 / 夜空に月が２つ。 / 不思議な光景よね……ホント。"
 
-    old "Exactly right. {#ch10_s_084}"
+    old "They sure are.{#ch10_s_084}"
     new "サイト：まったくだよな。"
 
-    old "Haa. {#ch10_h_073}"
+    old "Sigh…{#ch10_h_073}"
     new "ハルナ：はあ。"
 
-    old "What's wrong, sighing like that. {#ch10_s_085}"
+    old "What's with the big sigh? Something wrong?{#ch10_s_085}"
     new "サイト：どうしたのだよ、ため息なんてついて。"
 
-    old "Because I never thought / I'd be unable to do anything like this. {#ch10_h_074}"
+    old "It's just… I had no idea I was so helpless.{#ch10_h_074}"
     new "ハルナ：だって、こんなに自分が何もできないなんて、 / 思ってもみなかったから。"
 
 
-    old "At first everyone feels like that. {#ch10_s_087}"
+    old "Everyone's like that at first.{#ch10_s_087}"
     new "サイト：最初は誰だってそんなものだよ。"
 
-    old "I wonder? {#ch10_h_075}"
+    old "You think so?{#ch10_h_075}"
     new "ハルナ：そうなのかな？"
 
-    old "These days girls are like that, aren't they? {#ch10_s_088}"
+    old "Aren't most girls like that these days?{#ch10_s_088}"
     new "サイト：最近の女の子ってあんな感じじゃないの。"
 
-    old "It depends on which girl. / Boys too, right? {#ch10_h_076}"
+    old "It depends on the girl. It's the same with boys, isn't it?{#ch10_h_076}"
     new "ハルナ：どの女の子かによるわよ。 / 男の子もそうでしょう？"
 
-    old "It was indeed terribly bad. {#ch10_s_089}"
+    old "Yeah, that was pretty bad.{#ch10_s_089}"
     new "サイト：確かにひどかったよな。"
 
-    old "Ugh… / Hiraga-kun thinks so too? {#ch10_h_077}"
+    old "Ouch… You think so too, Hiraga-kun?{#ch10_h_077}"
     new "ハルナ：うっ……。 / やっぱり平賀くんもそう思う？"
 
     old "Ah, no… {#ch10_s_090}"
@@ -687,56 +687,56 @@ translate japanese strings:
     old "I think you tried your best, though. {#ch10_s_091}"
     new "サイト：頑張っていたとは思うよ。"
 
-    old "But just trying isn't enough / right. {#ch10_h_078}"
+    old "But trying hard isn't enough, is it?{#ch10_h_078}"
     new "ハルナ：でも、頑張っているだけじゃダメ / なんだよね。"
 
     old "Well, yes, but… {#ch10_s_092}"
     new "サイト：ま、まあ、そうなんだけど。"
 
-    old "Haa, really, was she raised as an ojou-sama from the beginning? / Me. {#ch10_h_079}"
+    old "Oh, was I really that sheltered growing up?{#ch10_h_079}"
     new "ハルナ：はあ、やっぱりお嬢様育ちだったのかな？ / 私。"
 
 
-    old "My house was just a little rich. {#ch10_h_080}"
+    old "You see, my family was fairly well-off.{#ch10_h_080}"
     new "ハルナ：私の家ってね、ちょっとだけお金持ちだったの。"
 
-    old "Just a little like a celebrity… feel. {#ch10_h_081}"
+    old "We lived in the lap of luxury… well, a little bit.{#ch10_h_081}"
     new "ハルナ：ちょこっとだけセレブ……みたいな感じ。"
 
     old "Oh, I see. {#ch10_s_094}"
     new "サイト：へえ、そうなんだ。"
 
-    old "But Mom and Dad are busy, / and housework is entrusted to a visiting housekeeper… {#ch10_h_082}"
+    old "But Mom and Dad were always busy, so we had a housekeeper come in and do all the chores…{#ch10_h_082}"
     new "ハルナ：でも、パパもママも忙しくて、 / 家事は通いのハウスキーパーまかせでね……。"
 
-    old "Thanks to that, I had no opportunity to learn housework, / and I really can't do anything now. {#ch10_h_083}"
+    old "So I never got the chance to learn, and now I can't do a thing around the house.{#ch10_h_083}"
     new "ハルナ：おかげで家事をおぼえる機会もなくて、 / ホントに何もできなくなっちゃって。"
 
-    old "Ah, therefore… {#ch10_s_095}"
+    old "Oh, so that's why…{#ch10_s_095}"
     new "サイト：ああ、それで……。"
 
-    old "I was going to study cooking a bit, though? / Never thought I'd learn it like this, / not at all. {#ch10_h_084}"
+    old "I did mean to at least learn how to cook, you know. I just never dreamed I'd be learning like this.{#ch10_h_084}"
     new "ハルナ：一応、料理くらい勉強しようと思ってたんだよ？ / まさかこんな形で勉強することになるなんて、 / 全然思ってなかったけど。"
 
     old "Well, that's true. {#ch10_s_096}"
     new "サイト：ま、それは確かに。"
 
-    old "Therefore… / I was always alone at home. {#ch10_h_085}"
+    old "So I was always home alone.{#ch10_h_085}"
     new "ハルナ：そんなわけでね。 / 私、家ではずっとひとりぼっちだったの。"
 
-    old "So, everyone talking happily is very fresh. {#ch10_h_086}"
+    old "Having so many people around to laugh and talk with was a whole new experience for me.{#ch10_h_086}"
     new "ハルナ：だから、今みたいにみんなでわいわいするのって / すごく新鮮だったんだよ。"
 
-    old "Sometimes tiring, but… {#ch10_h_087}"
+    old "It can get tiring sometimes, though.{#ch10_h_087}"
     new "ハルナ：疲れるときもあるけどね。"
 
-    old "I sometimes too… / No, quite often? {#ch10_s_097}"
+    old "Yeah, I get tired sometimes too… Or maybe more like all the time?{#ch10_s_097}"
     new "サイト：俺も時々……。 / いや、しょっちゅうかな？"
 
-    old "Fufu. / Come to think of it, the play was fun. {#ch10_h_088}"
+    old "Hee hee. Speaking of fun, wasn't it great being in that play?{#ch10_h_088}"
     new "ハルナ：ふふっ。 / そういえば、お芝居楽しかったね。"
 
-    old "Hiraga-kun was there… Everyone was there. / Ms. Wesley was there too. {#ch10_h_089}"
+    old "You were there, Hiraga-kun… Everyone was there… Weatherby-san, too.{#ch10_h_089}"
     new "ハルナ：平賀くんがいて……みんながいて……。 / ウェザリーさんもいて。"
 
     old "I see… {#ch10_s_098}"
@@ -745,35 +745,35 @@ translate japanese strings:
     old "Yes. "
     new "ハルナ：うん。"
 
-    old "Ah, sorry, I talked alone. / Tomorrow's early so I'm going now! {#ch10_h_091}"
+    old "Oh, sorry, I've been doing all the talking. I'd better go. I've got another early start tomorrow!{#ch10_h_091}"
     new "ハルナ：あ、ごめんね、私ひとりでしゃべっちゃって。 / 明日も早いから、私もう行くね！"
 
     old "Ah, OK. {#ch10_s_099}"
     new "サイト：あ、ああ。"
 
-    old "Next time tell me about Hiraga-kun too! {#ch10_h_092}"
+    old "Next time, tell me about yourself, Hiraga-kun!{#ch10_h_092}"
     new "ハルナ：今度は平賀くんの話も聞かせてね！"
 
-    old "Eh? / Ah… yes. {#ch10_s_100}"
+    old "Eh? Ah… yes. {#ch10_s_100}"
     new "サイト：え？ / あ……うん。"
 
-    old "Because it's a promise, ne~. {#ch10_h_093}"
+    old "It's a promise, then!{#ch10_h_093}"
     new "ハルナ：約束だからね～～。"
 
 
-    old "Why are girls' talks / so rambling like that? / I don't understand girls at all.{#ch10_s_102}"
+    old "Why do girls always jump from one thing to another when they talk? I just don't get them.{#ch10_s_102}"
     new "サイト：（どうして女の子の話って / 　あんなにとりとめがないのかな？ / 　女の子っていうのはよく分からん）"
 
-    old "The next day. / During lunch break as usual attending classes. / Louise brought one notice.{#ch10_s_103}"
+    old "The next day, in the middle of an ordinary school day, Louise brought me some news during a break between classes.{#ch10_s_103}"
     new "サイト：（そして翌日。 / 　いつものように授業を受けていた休み時間。 / 　ルイズがひとつの知らせを持ってきた）"
 
-    old "Did Ms. Wesley come to the academy? / What for? {#ch10_s_104}"
+    old "Weatherby-san's here at the academy? What on earth for?{#ch10_s_104}"
     new "サイト：ウェザリーさんが学院に来たって？ / いったい何をしに？"
 
-    old "I don't know. / Right now Old Osmond seems to be talking… {#ch10_l_016}"
+    old "Beats me. Apparently she's talking to Old Osmond right now…{#ch10_l_016}"
     new "ルイズ：さあ、分からないわ。 / 今、オールド・オスマンと、 / 話をしてるみたいだけど……。"
 
-    old "Was there something at the play? / Let's check. {#ch10_s_105}"
+    old "I wonder if something happened during the play. Let's go find out.{#ch10_s_105}"
     new "サイト：あの演劇の時、なにかあったのかな。 / 行ってみるか。"
 
     old "Yes. {#ch10_l_017}"
@@ -782,16 +782,16 @@ translate japanese strings:
     old "Ho, academy students in your theater troupe… {#ch10_o_007}"
     new "オスマン：ほう、学院の生徒達があなたの劇団で……。"
 
-    old "Yes. / Wonderful performance even unprepared. {#ch10_w_001}"
+    old "Yes. Even with so little time to prepare, they put on a wonderful show.{#ch10_w_001}"
     new "ウェザリー：はい。 / 準備不足のなかでも素晴らしい / 舞台を見せてくれました。"
 
-    old "Hmm, if I had known sooner, / we could have gone to see it. {#ch10_o_008}"
+    old "Hmm, if I had known sooner, we could have gone to see it. {#ch10_o_008}"
     new "オスマン：ふむ、もっと早く教えていただいていれば、 / 我々も見学に行けましたのに。"
 
-    old "Oh, nobles performing on stage / I was prepared for scolding. {#ch10_w_002}"
+    old "Oh my, and here I was expecting a scolding for letting the children of noble families take to the stage.{#ch10_w_002}"
     new "ウェザリー：あら、貴族の子弟を芝居の舞台などに / 立たせたことで、お叱りがあるかと / 覚悟を決めておりましたのに。"
 
-    old "Well, how is it? / And what kind of story is it? {#ch10_o_009}"
+    old "Well, who's to say… So, what brings you here?{#ch10_o_009}"
     new "オスマン：さあ、どうですかの……。 / それで、どのようなお話ですかな？"
 
     old "Well, I heard that Miss Haruna, who played the heroine in that performance, is here. {#ch10_w_003}"
@@ -800,56 +800,56 @@ translate japanese strings:
     old "I heard she's not a student… {#ch10_w_004}"
     new "ウェザリー：聞けば、生徒ではないとか……。"
 
-    old "Therefore, if you would be so kind — I came to ask whether you might allow us to scout her for our troupe. {#ch10_w_005}"
+    old "So I've come to ask if we might have your permission to invite her to join our troupe.{#ch10_w_005}"
     new "ウェザリー：そこで、もしよろしければ / 当劇団にスカウトさせていただけないかと / 思いまして、伺った次第です。"
 
-    old "Scout…? {#ch10_o_010}"
+    old "Invite her… you say?{#ch10_o_010}"
     new "オスマン：スカウト……じゃと？"
 
-    old "Yes. / Miss Hannah has no relatives / I don't think it's bad. {#ch10_w_006}"
+    old "Yes. I understand Miss Haruna has no family here. Surely it's not a bad offer?{#ch10_w_006}"
     new "ウェザリー：はい。 / ミス・ハルナは身寄りもないとのこと。 / 悪い話ではないと思いますが？"
 
-    old "Hmm. / In any case let's confirm main person's intention. {#ch10_c_004}"
+    old "…Hmm. In any case, let's ask her what she wants.{#ch10_c_004}"
     new "コルベール：……ふうむ。 / ともかく、本人の意思を確かめてみましょう。"
 
-    old "……… / …… / …{#ch10_s_119}"
+    old "……… …… …{#ch10_s_119}"
     new "null：………。 / ……。 / …。"
 
-    old "It's that way… / Well then, Haruna-kun. {#ch10_o_011}"
+    old "…And that's the offer. Well, Haruna, what do you think?{#ch10_o_011}"
     new "オスマン：……というわけなのじゃが？ / えー、どうかの、ハルナくん。"
 
-    old "How about it, Hannah? / Not a bad story I think… {#ch10_w_007}"
+    old "What do you say, Haruna? I think it's a pretty good offer…{#ch10_w_007}"
     new "ウェザリー：どうかしら、ハルナ？ / 悪くない話だと思うけど……。"
 
     old "…… {#dupmerge_0020}"
     new "ハルナ：……。"
 
-    old "Very grateful story I think. {#ch10_h_095}"
+    old "I'm very grateful for the offer.{#ch10_h_095}"
     new "ハルナ：とてもありがたいお話だと思います。"
 
-    old "But… that… / … {#ch10_h_096}"
+    old "B-but… um…{#ch10_h_096}"
     new "ハルナ：で、でも……その……。"
 
-    old "A few days… / Please give me a few days. {#ch10_h_097}"
+    old "A few days… Could you give me just a few days to think it over?{#ch10_h_097}"
     new "ハルナ：数日だけ……。 / 数日だけ考えさせてくださいませんか？"
 
     old "…… {#ch10_w_008}"
     new "ウェザリー：……。"
 
-    old "Troupe scout!? {#ch10_s_106}"
+    old "They want you to join the troupe?!{#ch10_s_106}"
     new "サイト：劇団へのスカウト！！"
 
 
-    old "So why didn't you reply immediately to Wesley's invitation? {#ch10_l_018}"
+    old "So why didn't you give Weatherby an answer right away?{#ch10_l_018}"
     new "ルイズ：それで、どうしてウェザリーの誘いに / すぐ返事をしなかったの？"
 
-    old "Right, it's a good offer, isn't it. {#ch10_m_005}"
+    old "Exactly! It's a great offer, isn't it?{#ch10_m_005}"
     new "モンモランシー：そうよ、いいお話じゃない。"
 
-    old "It's… that… {#ch10_h_099}"
+    old "W-well, it's just…{#ch10_h_099}"
     new "ハルナ：そ、それは、その……。"
 
-    old "Rather than unfamiliar maid work, / desired work is better… {#ch10_si_042}"
+    old "Surely it's better to take a job where you're wanted than to struggle with unfamiliar work as a maid…{#ch10_si_042}"
     new "シエスタ：慣れないメイドのお仕事より、 / 望まれるお仕事の方が……。"
 
 
@@ -857,102 +857,102 @@ translate japanese strings:
     new "サイト：俺もいい話だと思うけど。"
 
 
-    old "What is this, Haruna. / Looking at me with desperate eyes…{#ch10_s_109}"
+    old "W-what's wrong, Haruna? Why are you looking at me so desperately…?{#ch10_s_109}"
     new "サイト：（な、なんだっていうんだ、春奈。 / 　必死そうな目で俺を見て……）"
 
-    old "I wonder? / Even though unfamiliar world, / traveling around…{#ch10_s_110}"
+    old "I wonder… Traveling all over the place when she's not even used to this world yet…{#ch10_s_110}"
     new "サイト：（どうなんだろう？ / 　それでなくても慣れない世界なのに、 / 　旅をしてまわるなんて……）"
 
 
-    old "What is it, Haruna. / Looking at me expecting something…{#ch10_s_111}"
+    old "W-what is it, Haruna? You look like you're expecting something from me…{#ch10_s_111}"
     new "サイト：（な、なんだよ、春奈。 / 　何かを期待するような目で俺を見て……）"
 
-    old "If Haruna joins troupe. / Can I say it's OK?{#ch10_s_112}"
+    old "Suppose Haruna does join the troupe. Can I honestly say I'm okay with that?{#ch10_s_112}"
     new "サイト：（もし、春奈が劇団に入るとして。 / 　俺はそれでいいって言い切れるのか？）"
 
-    old "If joins troupe, Haruna disappears from academy. / Is that OK?{#ch10_s_113}"
+    old "If she joins, she'll be leaving the academy. Am I really okay with that?{#ch10_s_113}"
     new "サイト：（もし劇団に入れば、春奈は学院から / 　居なくなるんだぞ。 / 　それでいいのか？）"
 
-    old "Well then, Haruna… {#ch10_s_114}"
+    old "H-hey, Haruna…{#ch10_s_114}"
     new "サイト：な、なあ、春奈……。"
 
     old "W-What, Hiraga-kun! {#ch10_h_102}"
     new "ハルナ：な、なに、平賀くん！"
 
 
-    old "Ah… yes… / Sorry, nothing. {#ch10_s_116}"
+    old "Ah… yes… Sorry, nothing. {#ch10_s_116}"
     new "サイト：あ……うん……。 / ごめん、なんでもない。"
 
-    old "Yes… that… {#ch10_h_103}"
+    old "O-oh, I see…{#ch10_h_103}"
     new "ハルナ：そ、そう……。"
 
-    old "Damn it! / What can I say… / …damn it!{#ch10_s_117}"
+    old "Damn it! What am I supposed to say to her? …Damn it!{#ch10_s_117}"
     new "サイト：（ちくしょう！ / 　俺が何を言えるっていうんだよ。 / 　……くそっ！）"
 
-    old "Wesley scouted Hannah… hmm? / What is it, Tabitha? {#ch10_k_001}"
+    old "So Weatherby came to recruit Haruna, did she? What do you make of that, Tabitha?{#ch10_k_001}"
     new "キュルケ：ウェザリーがハルナをスカウトに……ねぇ？ / どういうことかしら、タバサ。"
 
     old "…… {#ch10_t_001}"
     new "タバサ：……。"
 
-    old "I'll think a bit more. / Everyone, thank you. {#ch10_h_104}"
+    old "I'll give it a little more thought. Thank you, everyone.{#ch10_h_104}"
     new "ハルナ：もう少しだけ考えます。 / 皆さん、ありがとうございました。"
 
-    old "Yeah… / Sudden talk so a bit more / think it'd be good. {#ch10_s_118}"
+    old "Yeah… This came out of nowhere. Take some more time to think it over.{#ch10_s_118}"
     new "サイト：そうだな……。 / 急な話だし、もうちょっと / 考えてみたほうがいいよ。"
 
-    old "Yes. / I will do so. {#ch10_h_105}"
+    old "Yes. I will do so. {#ch10_h_105}"
     new "ハルナ：うん。 / そうするね。"
 
     old "…… {#dupmerge_0021}"
     new "タバサ：……。"
 
 
-    old "What is this? / This heavy, tense atmosphere.{#ch10_s_119b}"
+    old "W-what's going on? Why's everyone so tense?{#ch10_s_119b}"
     new "（……な、なんだよ。 / この重く張り詰めた空気は？）"
 
 
-    old "Whoa, is Tabitha really / furious?{#ch10_s_120}"
+    old "Whoa, is Tabitha really furious?{#ch10_s_120}"
     new "（うわっ、あのタバサがめちゃくちゃ / 怒ってる？）"
 
-    old "The shelves are cleaned sloppily. / Don't get the books wet. {#ch10_t_004}"
+    old "You did a sloppy job on the shelves. Don't get the books wet.{#ch10_t_004}"
     new "タバサ：棚の掃除が雑。 / 本を濡らしてはダメ。"
 
-    old "Haruna's way of cleaning is no good at all.{#ch10_s_121}"
+    old "Looks like Haruna's made a real mess of the cleaning.{#ch10_s_121}"
     new "（春奈の掃除の仕方がぜんぜん駄目なようだな）"
 
-    old "Sorry. / Haruna isn't used to this kind of work yet. {#ch10_s_122}"
+    old "Sorry. Haruna isn't used to this kind of work yet. {#ch10_s_122}"
     new "サイト：ごめんな。 / 春奈は、まだこういう仕事慣れてないからさ。"
 
     old "I-I'm sorry. {#ch10_h_107}"
     new "ハルナ：ご、ごめんなさい。"
 
-    old "Some of the books are rare. / Be careful. "
+    old "Some of the books are rare. Be careful. "
     new "タバサ：貴重な本もあるの。 / 気をつけて。"
 
-    old "Yes! / I'll be careful! {#ch10_h_108}"
+    old "Yes! I'll be careful! {#ch10_h_108}"
     new "ハルナ：はい！ / 気をつけます！"
 
-    old "N-No good, Haruna! / Getting the books wet! {#ch10_s_123}"
+    old "H-Haruna! You can't just get the books wet like that!{#ch10_s_123}"
     new "サイト：だ、だめじゃないか、春奈！ / 本を水に濡らすなんて！"
 
-    old "I-I'm sorry! / But I heard you wash dirt off with water… {#ch10_h_109}"
+    old "I-I'm sorry! But I heard you wash dirt off with water… {#ch10_h_109}"
     new "ハルナ：ご、ごめんなさい！ / だって、汚れは水洗いって聞いた / ものだから……。"
 
     old "I'll be careful from now on! {#ch10_h_110}"
     new "ハルナ：これから気をつけます！"
 
 
-    old "I-I'm sorry. / Tabitha! {#ch10_s_124}"
+    old "I-I'm sorry, Tabitha!{#ch10_s_124}"
     new "サイト：ご、ごめん。 / タバサ！"
 
     old "Why are you apologizing too? {#ch10_t_007}"
     new "タバサ：なんであなたまで謝るの？"
 
-    old "W-Well, you see, I'm kind of / Haruna's guardian… / Something like that? {#ch10_s_125}"
+    old "W-Well, you see, I'm kind of Haruna's guardian… Something like that? {#ch10_s_125}"
     new "サイト：え、ええと、 / ほら、俺、春奈の保護者みたいな……。 / そんな感じ？"
 
-    old "Yes. {#ch10_t_008}"
+    old "I see.{#ch10_t_008}"
     new "タバサ：そう。"
 
 
@@ -963,22 +963,22 @@ translate japanese strings:
     new "サイト：本当にすまんな。"
 
 
-    old "Thank you, Hiraga-kun. / Tabitha was really angry. / You saved me. {#ch10_h_111}"
+    old "Thank you, Hiraga-kun. Tabitha was really angry. You saved me. {#ch10_h_111}"
     new "ハルナ：ありがとう、平賀くん。 / タバサさん本気で怒ってたの。 / 助かったわ。"
 
-    old "It's fine, it's fine. / Well, hang in there. {#ch10_s_127}"
+    old "It's fine, it's fine. Well, hang in there. {#ch10_s_127}"
     new "サイト：いいっていいって。 / んじゃ、頑張れよ。"
 
     old "Pardon me! {#ch10_s_128}"
     new "サイト：失礼しまーす。"
 
-    old "What was that!? {#ch10_o_012}"
+    old "What?!{#ch10_o_012}"
     new "オスマン：何じゃと！？"
 
     old "Whoa!{#ch10_s_129}"
     new "（……うわっ！）"
 
-    old "What did Haruna do? / Making the Headmaster shout like that.{#ch10_s_130}"
+    old "What on earth did Haruna do to make even the headmaster raise his voice?{#ch10_s_130}"
     new "（……春奈、何をやらかしたんだ？ / あの学院長が大声出すなんて）"
 
     old "You threw away that envelope!? {#ch10_o_013}"
@@ -990,40 +990,40 @@ translate japanese strings:
     old "I'm sure I wrote 'Important documents' on it. {#ch10_o_014}"
     new "オスマン：『重要書類』と書いておいたはずなんじゃが。"
 
-    old "I-I'm sorry. / I still can't read the letters of this world. {#ch10_h_113}"
+    old "I-I'm sorry. I still can't read the writing here.{#ch10_h_113}"
     new "ハルナ：す、すみません。 / こちらの世界の文字がまだ読めなくて。"
 
-    old "I see. / Along with her maid training, / she'll need to study reading and writing too. {#ch10_o_015}"
+    old "Ah, that's right. It seems you'll have to learn to read and write as well as train to be a maid.{#ch10_o_015}"
     new "オスマン：そうじゃったのう。 / メイドの修行と併せて、 / 読み書きの勉強も必要なようじゃな。"
 
     old "Um, Headmaster? {#ch10_s_131}"
     new "サイト：あの、学院長？"
 
-    old "Oh, Saito-kun? {#ch10_o_016}"
+    old "Oh, it's you, Saito.{#ch10_o_016}"
     new "オスマン：おお、サイトくんか。"
 
-    old "If it's important documents, we might still make it / if we go look now. / I'll help too. {#ch10_s_132}"
+    old "If those documents are important, it might not be too late to go look for them. I'll help.{#ch10_s_132}"
     new "サイト：重要書類なら、まだ探しに行っても / まだ間に合うかもしれません。 / 俺も手伝いますよ。"
 
-    old "O-Oh. / Indeed. {#ch10_o_017}"
+    old "O-Oh. Indeed. {#ch10_o_017}"
     new "オスマン：お、おお。 / そうじゃのう。"
 
-    old "Well then, I'll go look for them, Haruna. / From now on, be more careful. {#ch10_o_018}"
+    old "Well then, I'll go look for them, Haruna. From now on, be more careful. {#ch10_o_018}"
     new "オスマン：では、わしが探しに行ってくるぞハルナ。 / これからは気を付けてくだされよ。"
 
-    old "Y-Yes. / Headmaster! "
+    old "Y-yes, Headmaster!"
     new "ハルナ：は、はい。 / 学院長！"
 
-    old "W-Well then, Hiraga-kun. / I'm off! {#ch10_h_115}"
+    old "W-well, Hiraga-kun, off I go!{#ch10_h_115}"
     new "ハルナ：じ、じゃあ平賀くん。 / 行ってきます！"
 
-    old "I-I'm sorry. / Headmaster! {#ch10_s_133}"
+    old "I-I'm sorry, Headmaster!{#ch10_s_133}"
     new "サイト：す、すいませんでした。 / 学院長！"
 
-    old "It's not something you need to apologize for, Saito-kun. / Well, what's done is done. / They say spilt wine won't go back into the glass. {#ch10_o_019}"
+    old "You've nothing to apologize for, Saito. What's done is done. As they say, spilled wine won't go back in the glass.{#ch10_o_019}"
     new "オスマン：サイトくんが謝ることでもあるまい。 / まあ、もう起こってしまったことじゃ。 / こぼしたワインはグラスに戻らないと言うしの。"
 
-    old "M-More than that, we must find that envelope quickly! {#ch10_o_020}"
+    old "A-anyway, we must hurry and find that envelope!{#ch10_o_020}"
     new "オスマン：そ、それよりも、早く封筒を探しに行かねば！"
 
 
@@ -1039,19 +1039,19 @@ translate japanese strings:
     old "Hiraga-kun… {#ch10_h_118}"
     new "ハルナ：平賀くん……。"
 
-    old "I-It can't be helped. / We know the circumstances, too. {#ch10_o_021}"
+    old "W-well, it can't be helped. I knew the circumstances, after all.{#ch10_o_021}"
     new "オスマン：し、仕方がないのう。 / こちらも事情は承知のうえじゃ。"
 
-    old "Ah, thank you. / Headmaster. {#ch10_s_136}"
+    old "Th-thank you, Headmaster.{#ch10_s_136}"
     new "サイト：あ、ありがとうございます。 / 学院長。"
 
-    old "More than that, we should go look for the envelope. {#ch10_o_022}"
+    old "We'd best go look for that envelope now.{#ch10_o_022}"
     new "オスマン：それよりも、封筒を探しに行く方が / よさそうじゃの。"
 
     old "Will the two of you help me? {#ch10_o_023}"
     new "オスマン：２人とも手伝ってもらえるかの？"
 
-    old "Yes. / Headmaster! {#ch10_h_119}"
+    old "Yes, Headmaster!{#ch10_h_119}"
     new "ハルナ：はい。 / 学院長！"
 
     old "Y-Yes!! {#ch10_s_137}"
@@ -1060,32 +1060,32 @@ translate japanese strings:
     old "……… / …… / …"
     new "null：………。 / ……。 / …。"
 
-    old "We managed to find it, but… / I'm exhausted.{#ch10_s_139}"
+    old "We managed to find it, but… I'm exhausted.{#ch10_s_139}"
     new "（何とか見つけ出したものの……。 / つ、疲れた）"
 
-    old "Oh, Siesta and Haruna are here. / What are you doing, / facing each other like that? {#ch10_s_140}"
+    old "Oh, there's Siesta and Haruna. What's going on? Why are they facing off like that?{#ch10_s_140}"
     new "サイト：お、シエスタと春奈がいた。 / でも、何やってるんだ？ / ２人で向き合って。"
 
-    old "I'm just asking her to let me help / with the part you're making for Hiraga-kun. {#ch10_h_120}"
+    old "All I'm asking is that you let me help a little with Hiraga-kun's portion.{#ch10_h_120}"
     new "ハルナ：だから、平賀くんに作る分を、 / 少し手伝わせてほしいって、言ってるだけです。"
 
-    old "Even if you ask, no means no. {#ch10_si_043}"
+    old "I'm sorry, but no means no.{#ch10_si_043}"
     new "シエスタ：そう言われても、ダメなものはダメです。"
 
-    old "It's still too early for you to stand in the kitchen. {#ch10_si_044}"
+    old "You're not ready to work in the kitchen yet.{#ch10_si_044}"
     new "シエスタ：厨房に立つのはまだ早いですよ。"
 
 
-    old "Ah, Saito-san! / U-Um… that… {#ch10_si_045}"
+    old "Oh, Saito-san! Um… well…{#ch10_si_045}"
     new "シエスタ：あ、サイトさん！ / ……あの……その……。"
 
     old "……T-This is… {#ch10_h_121}"
     new "ハルナ：……こ、これは……。"
 
-    old "So, seeing Siesta cooking for me, {#ch10_s_142}"
+    old "So Haruna saw you making me a home-cooked meal, Siesta,{#ch10_s_142}"
     new "サイト：つまり、シエスタが俺のために / 手料理を作ってくれてるのを見て、"
 
-    old "Haruna asked if she could help. {#ch10_s_143}"
+    old "and asked if she could help?{#ch10_s_143}"
     new "サイト：手伝わせて欲しい、と / 春奈が言ってきたと。"
 
     old "Y-Yes. {#ch10_si_046}"
@@ -1097,13 +1097,13 @@ translate japanese strings:
     old "Siesta, is something wrong? {#ch10_s_144}"
     new "サイト：シエスタ、なにか問題があるの？"
 
-    old "Haruna-san is… well… / She seems to know a lot about cooking… {#ch10_si_047}"
+    old "Haruna-san is… well… She seems to know a lot about cooking… {#ch10_si_047}"
     new "シエスタ：ハルナさんは……その……。 / お料理にはお詳しいみたいなんですが……。"
 
-    old "But when it comes to actually making things, / she's a little… hopeless… {#ch10_si_048}"
+    old "But when it comes to actually cooking, she seems to have a little… trouble…{#ch10_si_048}"
     new "シエスタ：実際に作る方は、 / ちょっと……苦手みたいで……。"
 
-    old "W-Well, / everybody makes mistakes. {#ch10_s_145}"
+    old "W-Well, everybody makes mistakes. {#ch10_s_145}"
     new "サイト：ま、まあ。 / 誰にでも間違いはあるって。"
 
     old "I know, but… {#ch10_si_049}"
@@ -1115,7 +1115,7 @@ translate japanese strings:
     old "You don't have to say 'no' so firmly… {#ch10_s_146}"
     new "サイト：そんなにダメといわなくても……。"
 
-    old "I know, but she's just too risky / to watch… {#ch10_si_051}"
+    old "I know, but I get nervous just watching her.{#ch10_si_051}"
     new "シエスタ：そうなんですけど、 / とにかく見ていて危なっかしくて。"
 
     old "The way she uses a knife, the way she uses the stove… {#ch10_si_052}"
@@ -1130,40 +1130,40 @@ translate japanese strings:
     old "R-Right, right! {#ch10_h_123}"
     new "ハルナ：そ、そうよそうよ！"
 
-    old "But… the ingredients she ruins come straight out of / her wages… {#ch10_si_053}"
+    old "But… the ingredients she ruins come straight out of her wages… {#ch10_si_053}"
     new "シエスタ：ですけど……。 / ダメになった食材はしっかりお給金に / 響くわけで……。"
 
-    old "Haruna-san… / She seems completely careless about money. {#ch10_si_054}"
+    old "Haruna-san… doesn't seem to give those expenses much thought.{#ch10_si_054}"
     new "シエスタ：ハルナさん……。 / どうもそういうお金に無頓着みたいなんです。"
 
     old "R-Really? {#ch10_s_149}"
     new "サイト：そ、そうなの？"
 
-    old "She keeps piling wood onto the stove… / The firewood bill is no joke, you know? {#ch10_si_055}"
+    old "She keeps piling wood onto the stove… The firewood bill is no joke, you know? {#ch10_si_055}"
     new "シエスタ：カマドにもどんどん薪をくべちゃって……。 / 薪代も結構バカにならないんですよ？"
 
-    old "I-It can't be helped, can it? / I've never seen a stove like this before. / Even lighting the wood… {#ch10_h_124}"
+    old "I-I can't help it! I've never seen a stove like this before. I've never even lit a wood fire…{#ch10_h_124}"
     new "ハルナ：し、仕方ないじゃないですか。 / こんなカマドなんか、初めて見るんだもの。 / 木を燃やしたりするのも……。"
 
-    old "Then I'm even less able to let you / handle the cooking. {#ch10_si_056}"
+    old "All the more reason I can't leave the cooking to you.{#ch10_si_056}"
     new "シエスタ：それじゃあ、ますます料理なんて / お任せできません。"
 
-    old "B-Besides, I want Saito-san / to eat something delicious… {#ch10_si_057}"
+    old "B-Besides, I want Saito-san to eat something delicious… {#ch10_si_057}"
     new "シエスタ：そ、それにサイトさんには、 / 美味しい料理を食べてもらいたいですし……。"
 
-    old "I mean, I want you to eat what I've cooked… / or rather… I don't know… oh, never mind… {#ch10_si_058}"
+    old "What I mean is, I want you to eat something I made myself… or, well… how do I put it… Oh, goodness…{#ch10_si_058}"
     new "シエスタ：というかですね。わたしの作った料理を / 食べてもらいたい、というか…… / なんていうか……いやだもう……。"
 
     old "Ugh… {#ch10_h_125}"
     new "ハルナ：う……。"
 
-    old "W-Wait, wait. / Let's just do what Siesta says. / She is the senior maid, after all. {#ch10_s_150}"
+    old "N-now, let's listen to Siesta on this one. She's been a maid a lot longer than you have.{#ch10_s_150}"
     new "サイト：ま、まあまあ。 / ここはシエスタの言うことに従おうよ。 / なんていっても、メイドの先輩なんだし。"
 
-    old "If Hiraga-kun says so… {#ch10_h_126}"
+    old "If you say so, Hiraga-kun…{#ch10_h_126}"
     new "ハルナ：平賀くんがそう言うなら。"
 
-    old "Watch Siesta cook, memorize it, / and try making it yourself one of these days. {#ch10_s_151}"
+    old "Why don't you watch Siesta cook? Once you've got the hang of it, you can give it a try yourself.{#ch10_s_151}"
     new "サイト：シエスタが料理作るとこ見ててさ、 / 覚えたら、そのうち作ってみたらいいじゃない。"
 
     old "Okay. "
@@ -1172,207 +1172,207 @@ translate japanese strings:
     old "I'm looking forward to your cooking, Haruna. {#ch10_s_152}"
     new "サイト：春奈の料理、楽しみにしてっからさ。"
 
-    old "Well then, let's learn from Siesta's cooking here, / then head back to our rooms. {#ch10_s_153}"
+    old "How about we stay and watch Siesta cook today, then head back to our rooms?{#ch10_s_153}"
     new "サイト：じゃあ、今日はここで、 / シエスタの料理を勉強してから、 / 部屋に戻るとしようか。"
 
 
-    old "Huh? / It's Kirche and Haruna.{#ch10_s_154}"
+    old "Huh? It's Kirche and Haruna.{#ch10_s_154}"
     new "（……あれ？ / キュルケと春奈だ）"
 
-    old "What are they doing… both of them…{#ch10_s_155}"
+    old "What are those two up to…?{#ch10_s_155}"
     new "（何やってんだ……２人とも……）"
 
-    old "Ah, I'm so jealous. / All squishy and bouncy. {#ch10_h_129}"
+    old "Ah, I'm so jealous. All squishy and bouncy. {#ch10_h_129}"
     new "ハルナ：はぁ、うらやましいです。 / ふにふにのぽよぽよです。"
 
-    old "Ugh… are they having a secret girl talk?{#ch10_s_156}"
+    old "Whoa… Is this some kind of secret girl talk?{#ch10_s_156}"
     new "（……ぐはっ、女の子の秘密の会話か？）"
 
-    old "It's not that great, you know. / But still, having it is better than not. {#ch10_k_002}"
+    old "It's not that great, you know. But still, having it is better than not. {#ch10_k_002}"
     new "キュルケ：別にそんなにいいものでもないわよ。 / でもまあ、無いよりあったほうがいいわよね。"
 
-    old "Really. / How do you get them so big? {#ch10_h_130}"
+    old "Really. How do you get them so big? {#ch10_h_130}"
     new "ハルナ：本当。 / どうやったらそんなに大きくなれるんですか？"
 
     old "Well, let me see… {#ch10_k_003}"
     new "キュルケ：そうねえ……。"
 
-    old "…Kirche's secret of the chest?{#ch10_s_157}"
+    old "…I-is Kirche about to reveal the secret behind her bust?{#ch10_s_157}"
     new "（……き、キュルケのあの胸の秘密？）"
 
-    old "……Sorry, I'm intensely curious.{#ch10_s_158}"
+    old "…Sorry, but I'm dying to know.{#ch10_s_158}"
     new "（……すいません、めちゃめちゃ興味あります）"
 
     old "Hmm? "
     new "キュルケ：う～ん？"
 
-    old "Don't keep us in suspense, tell me! {#ch10_h_131}"
+    old "Don't keep me in suspense! Please tell me!{#ch10_h_131}"
     new "ハルナ：もったいぶらないで教えてください！"
 
     old "Heh heh, just one thing, then. {#ch10_k_005}"
     new "キュルケ：うふふ、じゃあ、ひとつだけね。"
 
-    old "N-No, I'm not curious at all. / H-Honestly, really. / So this isn't me listening in.{#ch10_s_159}"
+    old "I-I'm not interested at all. I-I swear! So it's not like I'm eavesdropping…{#ch10_s_159}"
     new "（べ、別に興味なんてないさ。 / ほ、ほんとのほんとに。 / だからこれは聞いてるわけじゃなくて）"
 
-    old "It's just reaching my ears. / I swear on the gods, that's true.{#ch10_s_160}"
+    old "I just happen to be within earshot. I swear to God, that's all!{#ch10_s_160}"
     new "（耳に入ってきてるだけなのです。 / 神に誓って、そうなのです）"
 
 
-    old "You know why a lion is strong? / It's because it was strong to begin with. {#ch10_k_007}"
+    old "You know why a lion is strong? It's because it was strong to begin with. {#ch10_k_007}"
     new "キュルケ：ライオンがどうして強いのか分かる？ / それは、もともと強いからよ。"
 
     old "Huh? {#ch10_h_132}"
     new "ハルナ：へっ？"
 
-    old "It's the same. / I don't know the reason myself, / and I can't explain it. {#ch10_k_008}"
+    old "It's the same. I don't know the reason myself, and I can't explain it. {#ch10_k_008}"
     new "キュルケ：それと同じ。 / わたしには理由は分からないし、 / 説明もできないの。"
 
-    old "Ehhh!! / No way! {#ch10_h_133}"
+    old "Ehhh!! No way! {#ch10_h_133}"
     new "ハルナ：ええ～～っ！ / そんなぁ！"
 
-    old "Well, well. / If I were to give you one piece of advice… {#ch10_k_009}"
+    old "Well, if I had to give you one piece of advice…{#ch10_k_009}"
     new "キュルケ：まあ、そうねぇ。 / ひとつアドバイスをするなら……。"
 
-    old "Oh, girls are awfully bold, aren't they.{#ch10_s_161}"
+    old "G-girls sure are bold…{#ch10_s_161}"
     new "（……お、女の子って大胆だなあ）"
 
-    old "Ah, so firm and squishy and bouncy. / What on earth is inside there!? {#ch10_h_134}"
+    old "Ah, so firm and squishy and bouncy. What on earth is inside there!? {#ch10_h_134}"
     new "ハルナ：はあ、張りのあるふにふにのぽよぽよ。 / いったい何が詰まってるんですか！？"
 
     old "I-I don't know! {#ch10_k_010}"
     new "キュルケ：し、知らないわよ！"
 
-    old "All right. / Listen, Haruna. / I'll tell you one way to make them bigger. {#ch10_k_011}"
+    old "All right. Listen, Haruna. I'll tell you one way to make them bigger. {#ch10_k_011}"
     new "キュルケ：分かったわ。 / ねぇ、ハルナ。 / 大きくなる方法をひとつ教えてあげる。"
 
-    old "Heh heh, it's this. / It's love. {#ch10_k_012}"
+    old "Hee hee. The secret is… love.{#ch10_k_012}"
     new "キュルケ：うふふ、それはね。 / 恋よ。"
 
     old "L-Love? {#ch10_h_135}"
     new "ハルナ：こ、恋ですか。"
 
-    old "And a really passionate one, at that. / The thrill of love is what makes a girl beautiful. {#ch10_k_013}"
+    old "And a really passionate one, at that. The thrill of love is what makes a girl beautiful. {#ch10_k_013}"
     new "キュルケ：それもうーんと情熱的なのをね。 / 恋のドキドキが女の子をキレイに / するってこと。"
 
     old "B-But I think I'm already in love… {#ch10_h_136}"
     new "ハルナ：こ、恋ならしてると思うんだけどな……。"
 
-    old "Maybe your passion isn't enough. / You have to long for someone more. {#ch10_k_014}"
+    old "Maybe there's not enough passion. You've got to burn with longing!{#ch10_k_014}"
     new "キュルケ：たぶん、情熱が足りないのよ。 / もっと恋焦がれなくっちゃ。"
 
-    old "Yes, Sensei! {#ch10_h_137}"
+    old "Yes, ma'am!{#ch10_h_137}"
     new "ハルナ：はい、先生！"
 
-    old "Ahh… girls have it rough too. / Wait, but what happened to the work?{#ch10_s_162}"
+    old "Whew… Girls have it rough, too. Wait, wasn't she supposed to be working?{#ch10_s_162}"
     new "（はぁ～～。 / でも、女の子も大変なんだな……。 / あれ、でも仕事はどうしたんだろ？）"
 
-    old "So, about the troupe's offer… / What does Haruna plan to do?{#ch10_s_163}"
+    old "I wonder what Haruna's going to do about the troupe's offer.{#ch10_s_163}"
     new "（……劇団からの誘いの件、 / 春奈はどうするつもりなんだろう？）"
 
-    old "Huh? / The library is lit… / Someone's here at this hour?{#ch10_s_164}"
+    old "Huh? The library is lit… Someone's here at this hour?{#ch10_s_164}"
     new "（あれ？ / 書庫に明かりが……。 / こんな時間に誰かいるのか？）"
 
-    old "Here I substitute the value of y… and so on. {#ch10_h_138}"
+    old "Now, substitute the value of y here…{#ch10_h_138}"
     new "ハルナ：ここにｙの値を代入して……と。"
 
-    old "W-What are you doing!? / Haruna… {#ch10_s_165}"
+    old "H-Haruna… What are you doing?!{#ch10_s_165}"
     new "サイト：な、何してるんだよ！？ / 春奈……。"
 
     old "Ah, Hiraga-kun! {#ch10_h_139}"
     new "ハルナ：あ、平賀くんっ。"
 
-    old "Now that the textbooks are back, / I thought I should keep up with my school studies… {#ch10_h_140}"
+    old "Now that the textbooks are back, I thought I should keep up with my school studies… {#ch10_h_140}"
     new "ハルナ：せっかく教科書も戻ってきたし、 / 学校の勉強もしておかないと……って思って。"
 
-    old "W-Why push yourself to study even here, / in another world… {#ch10_s_166}"
+    old "Y-you don't have to study even in another world, you know…{#ch10_s_166}"
     new "サイト：な、なにもこんな異世界に来てまで / 勉強しなくてもいいのに……。"
 
-    old "But if we return to Japan safely, / I'll be behind in my studies… {#ch10_h_141}"
+    old "But when we make it back to Japan, I don't want to be behind in school…{#ch10_h_141}"
     new "ハルナ：でも、無事に日本に帰れた時に / 勉強が遅れていると困るし……。"
 
-    old "Hey now, if that's the case, I'm in trouble too.{#ch10_s_167}"
+    old "Wait, if she's worried, what does that make me?!{#ch10_s_167}"
     new "（おいおい、それだったら俺なんて大変だよ）"
 
-    old "What's wrong, Hiraga-kun. / You've gone pale. {#ch10_h_142}"
+    old "What's wrong, Hiraga-kun? You've gone pale.{#ch10_h_142}"
     new "ハルナ：どうしたの、平賀くん。 / 青くなって。"
 
-    old "Could it be you hadn't thought / about that at all? {#ch10_h_143}"
+    old "Could it be you hadn't thought about that at all? {#ch10_h_143}"
     new "ハルナ：もしかして、そーゆーの全然 / 考えてなかった？"
 
     old "Yes. {#ch10_s_168}"
     new "サイト：はい。"
 
-    old "I was thinking that no school, no exams, / nothing at all, is the good part of life here. {#ch10_s_169}"
+    old "I kind of thought that was the best thing about living here. No school, no exams, none of that.{#ch10_s_169}"
     new "サイト：学校も試験もなんにもないのが / ここの暮らしのいいところだと / ちょっぴり考えてました。"
 
 
-    old "Say, why? / Why are you so strong, Hiraga-kun? {#ch10_h_145}"
+    old "Say, why? Why are you so strong, Hiraga-kun? {#ch10_h_145}"
     new "ハルナ：ねえ、どうして？ / どうしてそんなに平賀くんは強いの？"
 
-    old "…? / Me, strong? {#ch10_s_170}"
+    old "…? Me, strong? {#ch10_s_170}"
     new "サイト：……？ / 俺が強い？"
 
-    old "Hiraga-kun. / Aren't you scared in a world like this? {#ch10_h_146}"
+    old "Hiraga-kun, aren't you scared in a world like this?{#ch10_h_146}"
     new "ハルナ：平賀くん。 / こんな世界で不安じゃないの？"
 
-    old "No acquaintances. / No family. / Can't even read the letters… {#ch10_h_147}"
+    old "You don't know anyone. Your family's not here. You can't even read…{#ch10_h_147}"
     new "ハルナ：知り合いもいない。 / 家族もいない。 / 文字も読めない……。"
 
-    old "There are nobles, magic really exists, / and there's even a war going on. {#ch10_h_148}"
+    old "There are nobles, magic really exists, and there's even a war going on. {#ch10_h_148}"
     new "ハルナ：貴族がいるだけじゃなくて、 / 魔法なんてものが実在してて、 / 戦争まで起こってる。"
 
-    old "It's a frightening situation, enough to break you… and yet. {#ch10_h_149}"
+    old "It's so terrifying you feel like you might fall apart, and yet…{#ch10_h_149}"
     new "ハルナ：壊れそうなくらい怖い状況なのに……。"
 
 
-    old "The reason I was studying just now: unless I do / what I used to do back home, I get so scared / I feel like I'll lose my mind. {#ch10_h_150}"
+    old "That's why I was studying just now. If I don't do the things I used to do back home, I get so scared I feel like I'm losing my mind.{#ch10_h_150}"
     new "ハルナ：今、勉強してたのもね、元いた世界で / やってたことしてないと、怖くて怖くて / おかしくなっちゃいそうだったから。"
 
-    old "Hiraga-kun… / I'm… scared… {#ch10_h_151}"
+    old "Hiraga-kun… I'm… scared… {#ch10_h_151}"
     new "ハルナ：平賀くん……。 / 私……怖いよ……。"
 
-    old "I don't understand complicated things. / Besides, I'm not as strong as Haruna thinks. {#ch10_s_172}"
+    old "I don't have all the answers. And I'm not as strong as you think.{#ch10_s_172}"
     new "サイト：難しいことは分かんないよ。 / それに、俺は春奈が思ってるほど強くないし。"
 
     old "Eh? {#ch10_h_152}"
     new "ハルナ：えっ？"
 
-    old "Probably I'm just being dragged around by a tyrannical master / and have no time to think. {#ch10_s_173}"
+    old "My bossy mistress probably just drags me around so much I don't have time to think.{#ch10_s_173}"
     new "サイト：多分、横暴なご主人様に引きずりまわされて、 / 考えるヒマもないだけだよ。"
 
-    old "If you run with all your might, you don't have time / to be scared, do you? {#ch10_s_174}"
+    old "If you run with all your might, you don't have time to be scared, do you? {#ch10_s_174}"
     new "サイト：全力で走ってたら、怖いと考えるヒマも / ないだろ？"
 
-    old "Brooding won't change anything… / So I'm just running with everything I've got. {#ch10_s_175}"
+    old "Brooding won't change anything… So I'm just running with everything I've got. {#ch10_s_175}"
     new "サイト：悩んでいても始まらないから……。 / だから、全力で走ってるだけだし。"
 
 
-    old "Don't overthink it. / Even if you worry about the world this way or that, / there's nothing we can do about it. {#ch10_s_176}"
+    old "Don't overthink it. We can't do anything about the way this world works anyway.{#ch10_s_176}"
     new "サイト：考えすぎちゃダメだって。 / 世界がどーこーとか考えても、 / 俺達にはどうしようもないし。"
 
-    old "For now, all I can do is protect myself / and my friends from the trouble right in front of us… {#ch10_s_177}"
+    old "As it is, I've got my hands full just getting myself and my friends out of one scrape after another…{#ch10_s_177}"
     new "サイト：とりあえず、目の前にある自分と / 仲間のピンチをしのぐのが精一杯 / なんだから……。"
 
-    old "I see. So what matters is / 'the courage to jump in and the strength to keep fighting' — is that it? {#ch10_h_154}"
+    old "I see. So what matters is 'the courage to jump in and the strength to keep fighting' — is that it? {#ch10_h_154}"
     new "ハルナ：そっか、大切なのは、 / 『飛び込む勇気と闘い続ける力』 / なのかな。"
 
-    old "It's not anything noble. / It's the doing of a 'tyrannical master who never thinks of his familiar'. {#ch10_s_178}"
+    old "It's nothing that noble. It's all down to my 'bossy mistress who never spares a thought for her familiar.'{#ch10_s_178}"
     new "サイト：そんな立派なものじゃないよ。 / 『使い魔のことを考えない横暴なご主人様』の / せいなんだし。"
 
-    old "Now that you mention it, I am worried… / Why did I end up in a mess like this? {#ch10_s_179}"
+    old "Now that you mention it, I am worried… Why did I end up in a mess like this? {#ch10_s_179}"
     new "サイト：言われてみれば不安だよな……。 / 俺、なんでこんなことになってるんだ？"
 
-    old "W-Wait! / Hiraga-kun! / Don't get depressed! {#ch10_h_155}"
+    old "W-wait, Hiraga-kun! Don't let it get you down!{#ch10_h_155}"
     new "ハルナ：ちょ、ちょっと！ / 平賀くん！ / 落ち込まないで！"
 
-    old "R-Right! / Brooding won't help, will it! {#ch10_s_180}"
+    old "R-right! No point dwelling on it!{#ch10_s_180}"
     new "サイト：そ、そうだよな！ / 考えたって始まらないよな。"
 
-    old "Heh. / You bounce back quickly. / I envy that… {#ch10_h_156}"
+    old "Heh. You bounce back quickly. I envy that… {#ch10_h_156}"
     new "ハルナ：くすっ。 / 立ち直りが早いね。 / うらやましい……。"
 
-    old "After all, Hiraga-kun is strong. {#ch10_h_157}"
+    old "You really are strong, Hiraga-kun.{#ch10_h_157}"
     new "ハルナ：やっぱり、平賀くんは強いよ。"
 
     old "I-Is that so… {#ch10_s_181}"
@@ -1384,32 +1384,32 @@ translate japanese strings:
     old "Ugh… {#ch10_s_182}"
     new "サイト：うっ……。"
 
-    old "That's it! / Let's keep studying together like this! {#ch10_h_159}"
+    old "I know! Why don't we study together right now?{#ch10_h_159}"
     new "ハルナ：そうだ！ / このまま一緒に勉強会をしましょうよ！"
 
     old "E-Eh?! {#ch10_s_183}"
     new "サイト：え、ええっ！"
 
-    old "Come on, start with the English text! / Translate this sentence for me? {#ch10_h_160}"
+    old "Come on, let's start with your English! Can you translate this sentence?{#ch10_h_160}"
     new "ハルナ：ほらほら、じゃあ英語のテキストからよ！ / ここの英文を訳して？"
 
-    old "Well, / 'Always look on the bright side of things'? {#ch10_s_184}"
+    old "Um, 'Always consider the positive aspects of things'?{#ch10_s_184}"
     new "サイト：ええと、 / 『いつも物事の明るい側面を見ていよう』？"
 
-    old "'Always look on the brighter side' sounds better / as a translation, don't you think? {#ch10_h_161}"
+    old "Wouldn't 'Always look on the bright side' sound more natural?{#ch10_h_161}"
     new "ハルナ：『いつも良い方に考えよう』の方が訳としては / いいんじゃないかな？"
 
-    old "Then, next one? {#ch10_s_185}"
+    old "How about the next one?{#ch10_s_185}"
     new "サイト：じゃあ、次は？"
 
-    old "'But after that, something happened / I never expected'… right? {#ch10_h_162}"
+    old "'But then something completely unexpected happened.' That's it.{#ch10_h_162}"
     new "ハルナ：『でも、その後、思いもよらないことが / 起きたのだ』……ね。"
 
 
-    old "The study session went on like that for a while. / Sitting here like this, I can hardly believe / we're in another world.{#ch10_s_187}"
+    old "We kept studying like that for a while. Sitting there together, it was hard to believe we were in another world.{#ch10_s_187}"
     new "（そのまま、しばらく勉強会は続いた。 / こうしてると、異世界にいるなんて、 / とても信じられなくて）"
 
-    old "But once the sun rises, / we'll be back in our usual world.{#ch10_s_188}"
+    old "But come sunrise, it'll be back to our usual routine.{#ch10_s_188}"
     new "（でも、朝日が昇れば、 / またいつもの世界に戻る）"
 
     old "What can I do for Haruna's sake?{#ch10_s_189}"
@@ -1418,169 +1418,169 @@ translate japanese strings:
     old "Yikes…{#ch10_s_190}"
     new "（げっ……）"
 
-    old "Good morning, Saito-san, Miss Varière!{#ch11_si_001}"
+    old "Good morning, Saito-san, Miss Vallière!{#ch11_si_001}"
     new "シエスタ：サイトさん、ミス・ヴァリエール。おはようございます！"
 
     old "Ugh, what? It's not time to get up yet.{#ch11_s_001}"
     new "サイト：ううっ、なんだ？まだ起きる時間じゃないのに。"
 
-    old "What is it, really? Saito…… get out already……{#ch11_l_001}"
+    old "What's all that noise? Saito… Go answer the door already…{#ch11_l_001}"
     new "ルイズ：なによぉ？いったい。サイト……早く出てよ……。"
 
-    old "Yeah, yeah…….{#ch11_s_002}"
+    old "Yeah, yeah…{#ch11_s_002}"
     new "サイト：へいへい……。"
 
-    old "Fwaa…… who's here this early?{#ch11_s_003}"
+    old "Yeaaah… Who's there this early?{#ch11_s_003}"
     new "サイト：ふぁい……。こんな朝っぱらから誰？"
 
-    old "Sorry for the early morning!{#ch11_si_002}"
+    old "I'm so sorry to disturb you this early!{#ch11_si_002}"
     new "シエスタ：朝早くから申し訳ありませんっ！"
 
     old "Huh? Siesta, what's wrong?{#ch11_s_004}"
     new "サイト：あれぇ？シエスタ、どうしたの？"
 
-    old "Has Haruna-san come here?{#ch11_si_003}"
+    old "Has Haruna-san been here?!{#ch11_si_003}"
     new "シエスタ：ハルナさんはこちらに来ておられませんか！"
 
     old "What? No, she hasn't.{#ch11_s_005}"
     new "サイト：えっ、いや来てないけど？"
 
-    old "What's wrong, Siesta? Shouting that loud.{#ch11_l_002}"
+    old "What's the matter, Siesta? Why are you shouting?{#ch11_l_002}"
     new "ルイズ：どうしたのよ、シエスタ。そんな大声出して。"
 
-    old "Sorry. / Miss Varière.{#ch11_si_004}"
+    old "I'm sorry, Miss Vallière.{#ch11_si_004}"
     new "シエスタ：すみません。ミス・ヴァリエール。"
 
-    old "Haruna-san…… / Haruna-san is gone missing!{#ch11_si_005}"
+    old "Haruna-san… Haruna-san's gone missing!{#ch11_si_005}"
     new "シエスタ：ハルナさんが……、ハルナさんがいなくなったんです！"
 
     old "Huh?{#ch11_s_006}"
     new "サイト：へ？"
 
-    old "Haruna? / What do you mean?{#ch11_l_003}"
+    old "Haruna? Wh-what do you mean?{#ch11_l_003}"
     new "ルイズ：ハルナが？ど、どういうこと？"
 
-    old "When I woke up, / Haruna-san wasn't in her room…… / I looked in the kitchen and the hall too…… / but she's nowhere……{#ch11_si_006}"
+    old "When I woke up, Haruna-san wasn't in the room… I checked the kitchen and the hall, too… I can't find her anywhere…{#ch11_si_006}"
     new "シエスタ：朝起きたら、部屋にハルナさんがいなくて……。 / 厨房や広間も探してみたんですけど……。 / どこにもいなくって……。"
 
-    old "But if she hasn't been / gone long, / there's no need to panic……{#ch11_s_007}"
+    old "She's only been gone a little while. No need to panic…{#ch11_s_007}"
     new "サイト：別に少しいないぐらいで / そんなに慌てなくても……。"
 
-    old "What are you saying! / Haruna-san / has been worried / since yesterday!{#ch11_si_007}"
+    old "How can you say that?! Haruna-san was so upset yesterday, and she still is!{#ch11_si_007}"
     new "シエスタ：なに言ってるんですか！ / ハルナさん、昨日からずいぶん / 悩んでたんですよ！"
 
-    old "What if…… / What if she did something rash……! / Oh, what should we do!{#ch11_si_008}"
+    old "What if… What if she's done something rash…?! Oh, what am I going to do?!{#ch11_si_008}"
     new "シエスタ：もし……。 / 早まったことなんてしてたら……！ / ああ、どうしよう！"
 
-    old "O-okay! / Anyway, let's go look!{#ch11_s_008}"
+    old "O-okay! Let's go look for her!{#ch11_s_008}"
     new "サイト：わ、分かった！ / とにかく探しにいこう！"
 
-    old "Wh-what! / O-okay! / Let's go look right away!{#ch11_s_009}"
+    old "Wh-what?! O-okay! Let's go look for her right now!{#ch11_s_009}"
     new "サイト：な、なんだって！ / わ、分かった！ / すぐ探しにいこう！"
 
-    old "Wh-what? / No need to panic so much.{#ch11_l_004}"
+    old "Wh-what? No need to panic so much.{#ch11_l_004}"
     new "ルイズ：な、なによ。 / そんなに慌てなくても。"
 
-    old "Miss Varière……{#ch11_si_009}"
+    old "Miss Vallière…{#ch11_si_009}"
     new "シエスタ：ミス・ヴァリエール……。"
 
     old "O-okay, okay!{#ch11_l_005}"
     new "ルイズ：わ、分かったわよ！"
 
-    old "I'm going to look too, / so wait a little!{#ch11_l_006}"
+    old "I'll help look for her too! Just give me a minute!{#ch11_l_006}"
     new "ルイズ：わたしも探しに行くから、 / 少し待って！"
 
-    old "F-for now, let's wait and see……{#ch11_s_010}"
+    old "M-maybe we should wait a bit…?{#ch11_s_010}"
     new "サイト：と、とりあえず、少し待ってみたら……。"
 
-    old "But!{#ch11_si_010}"
+    old "B-but…!{#ch11_si_010}"
     new "シエスタ：で、ですけど！"
 
-    old "If something happens / while we wait……{#ch11_si_011}"
+    old "What if something happens to her while we wait…?{#ch11_si_011}"
     new "シエスタ：その待ってる間になにかあったら……。"
 
     old "…{#ch11_l_007}"
     new "ルイズ：……。"
 
-    old "I'll go look again!{#ch11_si_012}"
+    old "I-I'll go look again!{#ch11_si_012}"
     new "シエスタ：わ、わたし、もう一度探しに行きます！"
 
     old "I'm going to look too!{#ch11_l_008}"
     new "ルイズ：わたしも探しに行くわ！"
 
-    old "O-okay, okay! / I'll go look too.{#ch11_s_011}"
+    old "O-okay, okay! I'll go look too.{#ch11_s_011}"
     new "サイト：わ、分かったって！ / 俺も探しにいくから。"
 
     old "As I thought, Haruna was worrying. / When I find Haruna, / what should I say? / ……{#ch11_s_012}"
     new "サイト：（やっぱり春奈は悩んでたんだ） / （春奈を見つけて、俺は何て言えばいいんだろう？） / ……。"
 
-    old "No good. / She's nowhere.{#ch11_s_013}"
+    old "…No luck. She's nowhere to be found.{#ch11_s_013}"
     new "（……駄目だ。どこにもいない）"
 
-    old "Where did she go? / Don't tell me she really…{#ch11_s_014}"
+    old "Where did she go? Don't tell me she really…{#ch11_s_014}"
     new "（どこに行ったんだよ。まさかホントに……）"
 
-    old "…That's right, the forest! / I haven't checked there yet!{#ch11_s_015}"
+    old "…That's right, the forest! I haven't checked there yet!{#ch11_s_015}"
     new "（……そうだ、森！まだ、あそこには行っていなかった！）"
 
-    old "…There she is, Haruna!{#ch11_s_016}"
+    old "…There she is! Haruna!{#ch11_s_016}"
     new "（……いた、春奈だ！）"
 
-    old "Hiragan-kun! / Why are you in a place like this!?{#ch11_ha_001}"
+    old "Hiraga-kun! What are you doing here?!{#ch11_ha_001}"
     new "ハルナ：平賀くん！ / どうしてこんなところに！？"
 
-    old "That's not 'why are you here'!{#ch11_s_017}"
+    old "I should be asking you that!{#ch11_s_017}"
     new "サイト：どうしてこんなところにじゃないよ！"
 
-    old "You suddenly disappear / and everyone's in an uproar!{#ch11_s_018}"
+    old "You disappeared without a word! Everyone's in a panic!{#ch11_s_018}"
     new "サイト：春奈が急にいなくなったりするから、こっちは大騒ぎだぞ！"
 
-    old "Eh… / Um, well…{#ch11_ha_002}"
+    old "Eh… Um, well…{#ch11_ha_002}"
     new "ハルナ：えっ……。 / あの、その……。"
 
-    old "Even Siesta, seeing you worried, / started thinking the worst…{#ch11_s_019}"
+    old "Siesta saw how worried you were. She was starting to fear the worst…{#ch11_s_019}"
     new "サイト：シエスタなんか、悩んでる春奈を見てたから、縁起でもないこと考えだすし……。"
 
     old "Louise and the others are worried sick looking for you!{#ch11_s_020}"
     new "サイト：ルイズ達も心配して探しまわってるんだぞ！"
 
-    old "I-I'm sorry. / I just wanted to think in peace.{#ch11_ha_003}"
+    old "I-I'm sorry. I just wanted to think in peace.{#ch11_ha_003}"
     new "ハルナ：ご、ごめんなさい。 / 静かに考えたくて。"
 
-    old "As I thought, it's about Weatherly-san's offer?{#ch11_s_021}"
+    old "Is it about Weatherby-san's offer, then?{#ch11_s_021}"
     new "サイト：やっぱり、ウェザリーさんからの誘いのこと？"
 
     old "Yeah.{#ch11_ha_004}"
     new "ハルナ：うん。"
 
-    old "Actually, my answer was decided from the start. / If I think about living in this world…{#ch11_ha_005}"
+    old "To tell the truth, I knew my answer from the start. At least, if I wanted to make a life for myself in this world.{#ch11_ha_005}"
     new "ハルナ：ホントはね、最初から返事は決まってたの。 / 私がこの世界で生きてくためって考えればね。"
 
     old "Th-that means…{#ch11_s_022}"
     new "サイト：そ、それって……。"
 
-    old "But to give that answer… / I didn't have enough… courage.{#ch11_ha_006}"
+    old "But I just… couldn't work up the courage to say it.{#ch11_ha_006}"
     new "ハルナ：でも、そう答えるには、勇気が……足りなかった。"
 
     old "Courage?{#ch11_s_023}"
     new "サイト：勇気？"
 
-    old "The courage to leave this academy.{#ch11_ha_007}"
+    old "The courage to leave the Academy.{#ch11_ha_007}"
     new "ハルナ：この学院を離れる勇気。"
 
-    old "Louise-san is here, Siesta-san is here, / everyone is here…{#ch11_ha_008}"
+    old "Louise-san, Siesta-san… Everyone's here…{#ch11_ha_008}"
     new "ハルナ：ルイズさんがいて、シエスタさんがいて、みんながいて……。"
 
-    old "Suddenly coming to this world, / I was anxious, scared even, / but…{#ch11_ha_009}"
+    old "When I suddenly found myself in this world, I was anxious, even scared, but…{#ch11_ha_009}"
     new "ハルナ：急にこっちの世界に来て、不安だったり、怖かったりもしたけど、"
 
-    old "The time at this academy was / so fun I forgot all that.{#ch11_ha_010}"
+    old "I had such a good time here at the Academy that I could forget all about it.{#ch11_ha_010}"
     new "ハルナ：この学院にいる時間は、そんなことは忘れられるくらい、楽しかったわ。"
 
-    old "Besides, Hiragan-kun was always there for me.{#ch11_ha_011}"
+    old "And you were always there for me, Hiraga-kun.{#ch11_ha_011}"
     new "ハルナ：それに、平賀くんがいつもいてくれたし。"
 
-    old "I see, because I was here. / Wait, me?{#ch11_s_024}"
+    old "Right, because I was there. Wait, me?!{#ch11_s_024}"
     new "サイト：なるほど、俺がいたからね。って俺？"
 
     old "…Yeah.{#ch11_ha_012}"
@@ -1589,31 +1589,31 @@ translate japanese strings:
     old "Uh, um, that means…{#ch11_s_025}"
     new "サイト：え、えっと、それって……。"
 
-    old "But it's okay now. / I've already decided.{#ch11_ha_013}"
+    old "But it's okay now. I've already decided.{#ch11_ha_013}"
     new "ハルナ：でも、もういいの。もう、決めたから。"
 
-    old "I'm joining Weatherly-san's troupe.{#ch11_ha_014}"
+    old "I'm joining Weatherby-san's troupe.{#ch11_ha_014}"
     new "ハルナ：わたし、ウェザリーさんの劇団に入る。"
 
-    old "H-hey. / Haruna!{#ch11_s_026}"
+    old "H-hey, Haruna!{#ch11_s_026}"
     new "サイト：お、おい。春奈！"
 
-    old "D-don't make that face, Hiragan-kun. / I decided this myself, so I'm fine. / …Probably.{#ch11_ha_015}"
+    old "D-don't make that face, Hiraga-kun. I decided this myself, so I'm fine. …Probably.{#ch11_ha_015}"
     new "ハルナ：そ、そんな顔しないでよ、平賀くん。自分で決めたことなんだから、平気よ。……たぶん。"
 
     old "…{#ch11_s_039}"
     new "サイト：……。"
 
-    old "What's wrong? / Haruna seems a little pale, though.{#ch11_s_040}"
+    old "What's wrong? Haruna looks a little pale…{#ch11_s_040}"
     new "（どうしたんだろう？　春奈の顔色が悪いみたいだけど）"
 
-    old "Weatherly-san's troupe travels around, but they say they come to Tristain often, so… {#ch11_ha_016}"
+    old "Besides, Weatherby-san's troupe is always on the road, but I hear they come to Tristania often…{#ch11_ha_016}"
     new "ハルナ：それにね、ウェザリーさんの劇団は旅回りだけど、トリスタニアにはよく来るらしいし……。"
 
-    old "I can see Hiragan-kun and everyone / anytime… it's okay.{#ch11_ha_017}"
+    old "I can see you and everyone at the Academy whenever I want… I'll be fine.{#ch11_ha_017}"
     new "ハルナ：平賀くんや学院のみんなには、いつでも会えるから……大丈夫。"
 
-    old "Yeah, that's right. / You can visit anytime. / You're always welcome.{#ch11_s_027}"
+    old "Yeah, that's right. You can visit anytime. You're always welcome.{#ch11_s_027}"
     new "サイト：ああ、そうだよな。いつでも会えるよ。何があっても大歓迎さ。"
 
     old "Yeah.{#ch11_ha_018}"
@@ -1625,55 +1625,55 @@ translate japanese strings:
     old "… / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_019}"
     new "ハルナ：……。いけない！みんな心配してくれてるんだよね。戻らないと！"
 
-    old "Y-yeah. / Siesta's gonna be furious!{#ch11_s_029}"
+    old "Y-yeah. Siesta's gonna be furious!{#ch11_s_029}"
     new "サイト：そ、そうだな。シエスタがカンカンだぞ！"
 
-    old "Well then, everyone, it was short, but / thank you for everything.{#ch11_ha_020}"
+    old "I haven't been here long, but you've all been so kind to me. Thank you for everything.{#ch11_ha_020}"
     new "ハルナ：それでは皆さん、短い間でしたがお世話になりました。"
 
-    old "Do your best at the troupe too, Haruna.{#ch11_l_009}"
+    old "Give it your all with the troupe, Haruna!{#ch11_l_009}"
     new "ルイズ：劇団でも頑張ってね、ハルナ。"
 
-    old "Louise-san, thank you for everything. / Please take care of Hiragan-kun.{#ch11_ha_021}"
+    old "Louise-san, thank you for everything. Please take care of Hiraga-kun.{#ch11_ha_021}"
     new "ハルナ：ルイズさん、いろいろありがとうございました。平賀くんのことよろしくお願いします。"
 
     old "It's fine.{#ch11_l_010}"
     new "ルイズ：大丈夫よ。"
 
-    old "It's gonna be… lonely. / Haruna-san…{#ch11_si_013}"
+    old "I-I'm going to miss you, Haruna-san…{#ch11_si_013}"
     new "シエスタ：さ、さびしくなります。ハルナさん……。"
 
-    old "D-don't drink untreated water on your travels. / Don't follow suspicious people. / And then… and then…{#ch11_si_014}"
+    old "D-don't drink unboiled water on the road. Don't go off with strangers. And… and…{#ch11_si_014}"
     new "シエスタ：た、旅先では生水とか飲んじゃダメですよ。変な人についていかないでね。それから……それから……。"
 
-    old "Geez, Siesta-san. / I'm not that much of a child.{#ch11_ha_022}"
+    old "Oh, Siesta-san, I'm not a little kid anymore.{#ch11_ha_022}"
     new "ハルナ：もう、シエスタさんったら。私、そんなに子供じゃないですよ。"
 
     old "R-right, of course…{#ch11_si_015}"
     new "シエスタ：そ、そうですよね……。"
 
-    old "What's wrong? / You both have such difficult faces.{#ch11_m_001}"
+    old "What's wrong? Why do you two look so serious?{#ch11_m_001}"
     new "モンモランシー：どうしたの？２人とも難しい顔して。"
 
-    old "It's a shame such a cute girl is leaving / Ow… / Don't pinch me, Montmorency!{#ch11_g_001}"
+    old "What a shame to see such a pretty girl go… Ow, ow! Don't pinch me, Montmorency!{#ch11_g_001}"
     new "ギーシュ：あんなかわいい子がいなくなるのは残念だなって、イタタ…つねらないで、モンモランシー！"
 
-    old "My my, you're popular. / Haruna.{#ch11_w_001}"
+    old "My, my, aren't you popular, Haruna!{#ch11_w_001}"
     new "ウェザリー：あらあら、人気者なのね。ハルナ。"
 
-    old "Weatherly-san.{#ch11_ha_023}"
+    old "Weatherby-san.{#ch11_ha_023}"
     new "ハルナ：ウェザリーさん。"
 
-    old "Haruna, take care of your health. / In a traveling life, small things can lead to serious illness.{#ch11_c_001}"
+    old "Take care of yourself, Haruna. On the road, even a minor ailment can turn into a serious illness.{#ch11_c_001}"
     new "コルベール：ハルナ、体には気をつけるように。旅暮らしでは、ふとしたことが大きな病気につながるものです。"
 
-    old "Feel free to drop by the academy. / Bring the troupe's beauties with you.{#ch11_o_001}"
+    old "Drop by the Academy anytime. And bring the beauties from your troupe along, won't you?{#ch11_o_001}"
     new "オスマン：学院には気軽に立ち寄られよ。一座のきれいどころもつれての。"
 
     old "W-we'll consider it.{#ch11_w_002}"
     new "ウェザリー：け、検討しておきましょう。"
 
-    old "Make sure it's the beauties.{#ch11_o_002}"
+    old "The pretty ones, mind you!{#ch11_o_002}"
     new "オスマン：くれぐれもきれいどころでの。"
 
     old "…{#ch11_w_003}"
@@ -1682,31 +1682,31 @@ translate japanese strings:
     old "Haruna…{#ch11_s_030}"
     new "サイト：春奈…。"
 
-    old "If I find a way back to Japan / I'll contact you right away…{#ch11_s_031}"
+    old "If I find a way back to Japan, I'll let you know right away…{#ch11_s_031}"
     new "サイト：日本に戻る方法が見つかったらすぐ連絡をとるから…。"
 
-    old "Yeah, me too. / With a traveling life, I'll visit many places / so…{#ch11_ha_024}"
+    old "Yeah, me too. I'll get to visit all sorts of places on tour, after all…{#ch11_ha_024}"
     new "ハルナ：うん、私も。旅の暮らしになると、いろんな土地に行くと思うし…ね。"
 
     old "…{#ch11_k_001}"
     new "キュルケ：…。"
 
-    old "Hey, Haruna… / Just a moment?{#ch11_k_002}"
+    old "Hey, Haruna… Just a moment?{#ch11_k_002}"
     new "キュルケ：ねえ、ハルナ…。ちょっとだけいい？"
 
     old "Kirche-san, please don't pull me so hard.{#ch11_ha_025}"
     new "ハルナ：キュルケさん、そんなにひっぱらないでください。"
 
-    old "Don't let your guard down with Weatherly.{#ch11_k_003}"
+    old "Don't let your guard down with Weatherby.{#ch11_k_003}"
     new "キュルケ：ウェザリーに気を許してはだめよ。"
 
-    old "Eh, what do you mean?{#ch11_ha_026}"
+    old "Huh? What do you mean?{#ch11_ha_026}"
     new "ハルナ：えっ、それはどういう？"
 
-    old "Shh! / There's no proof.{#ch11_k_004}"
+    old "Shh! I don't have any proof.{#ch11_k_004}"
     new "キュルケ：しっ！証拠はないの。"
 
-    old "Well, consider it advice for a girl's traveling life. / Anyway, got it?{#ch11_k_005}"
+    old "Just a word of advice from one girl to another before you set off. You'll be careful, won't you?{#ch11_k_005}"
     new "キュルケ：まあ、女の子の旅暮らしへの注意ってとこかしら。とにかくいいわね？"
 
     old "Y-yes.{#ch11_ha_027}"
@@ -1715,100 +1715,100 @@ translate japanese strings:
     old "Well then, it's about time…{#ch11_w_004}"
     new "ウェザリー：じゃあ、そろそろ…。"
 
-    old "Then, do your best.{#ch11_s_032}"
+    old "Well, give it your best shot!{#ch11_s_032}"
     new "サイト：じゃあ、頑張ってな。"
 
-    old "Yeah… / I promise. / Well then, bye-bye.{#ch11_ha_028}"
+    old "Yeah… I promise. See you, then! Bye!{#ch11_ha_028}"
     new "ハルナ：うん…。約束する。じゃあね、バイバイ。"
 
-    old "I'll write letters.{#ch11_s_033}"
+    old "I'll write to you.{#ch11_s_033}"
     new "サイト：手紙、書くよ。"
 
     old "Yeah, me too.{#ch11_ha_029}"
     new "ハルナ：うん、私も。"
 
-    old "Ah, but I don't know the writing here. / Will the postman understand the address?{#ch11_s_034}"
+    old "Oh, wait. I can't write in the local script. Will the postman be able to read the address?{#ch11_s_034}"
     new "サイト：あ、でも、こっちの文字分かんないんだった。郵便の人にあて先とか分かるかな？"
 
-    old "That much, I'll write for you.{#ch11_l_011}"
+    old "I can write the address for you.{#ch11_l_011}"
     new "ルイズ：それくらいは、わたしが書いてあげるわよ。"
 
-    old "Louise… / Thanks.{#ch11_s_035}"
+    old "Louise… Thanks.{#ch11_s_035}"
     new "サイト：ルイズ…。ありがとう。"
 
-    old "It's okay! / We'll meet again.{#ch11_s_036}"
+    old "It's okay! We'll meet again.{#ch11_s_036}"
     new "サイト：大丈夫！また会えるさ。"
 
-    old "Right, that's true!{#ch11_ha_030}"
+    old "Yeah… You're right!{#ch11_ha_030}"
     new "ハルナ：そうね、そうだよね！"
 
-    old "Help me if I'm in a pinch. / Hiragan-kun.{#ch11_ha_031}"
+    old "If I ever get into trouble, come to my rescue, okay, Hiraga-kun?{#ch11_ha_031}"
     new "ハルナ：ピンチの時は助けてね。平賀くん。"
 
     old "Of course!{#ch11_s_037}"
     new "サイト：もちろんだって！"
 
-    old "Honestly, what's with the atmosphere?{#ch11_l_012}"
+    old "Honestly, do you two have to get all sentimental?{#ch11_l_012}"
     new "ルイズ：まったく、なにを雰囲気だしてるのかしら。"
 
-    old "Well then, please look forward to Haruna's performance on the next stage.{#ch11_w_005}"
+    old "I hope you're all looking forward to seeing Haruna in our next show!{#ch11_w_005}"
     new "ウェザリー：では、次の舞台でのハルナの活躍を楽しみにしておいてください。"
 
-    old "Then, farewell! / Everyone of the Magic Academy.{#ch11_w_006}"
+    old "And now, farewell to all of you at the Academy of Magic!{#ch11_w_006}"
     new "ウェザリー：それでは、さらばです！魔法学院の皆様。"
 
     old "Haruna…{#ch11_s_038}"
     new "サイト：春奈…。"
 
-    old "She's gone, isn't she.{#ch11_l_014}"
+    old "…She's gone.{#ch11_l_014}"
     new "ルイズ：……行っちゃったわね。"
 
     old "Yeah, she's gone.{#ch11_s_041}"
     new "サイト：ああ、行っちゃったな。"
 
-    old "It was such a short time… / but it's lonely once she's gone.{#ch11_l_015}"
+    old "We didn't know her for long… but I miss her already.{#ch11_l_015}"
     new "ルイズ：短い付き合いだったはずなのに……。いなくなると寂しいものね。"
 
-    old "I wonder where she is by now? / She said she'd be based in Tristain for a while, didn't she?{#ch11_si_017}"
+    old "I wonder how far she's gotten by now. They'll be based in Tristania for a while, won't they?{#ch11_si_017}"
     new "シエスタ：いまごろ、どのあたりでしょうね？しばらくは、トリスタニアを拠点にされるんでしたっけ？"
 
     old "…{#ch11_k_007}"
     new "キュルケ：……。"
 
-    old "Ugh, my shoulders are all stiff. Maybe it's all this sullen talk that doesn't suit me… {#ch11_k_008}"
+    old "Ah, my shoulders are so stiff! Must be all this gloomy talk. It's just not my style.{#ch11_k_008}"
     new "キュルケ：あ～～なんか肩こっちゃった。似合わないしけた話ばかり続くせいかしら。"
 
-    old "Hmph. What's with that attitude!{#ch11_l_016}"
+    old "Hmph! What's with that attitude?!{#ch11_l_016}"
     new "ルイズ：むっ、なによ。その態度！"
 
-    old "In that case, I'll be taking a break for a while.{#ch11_k_009}"
+    old "So, I'll be taking some time off.{#ch11_k_009}"
     new "キュルケ：というわけで、しばらくお休みをとるわね。"
 
     old "Huh?{#ch11_l_017}"
     new "ルイズ：へ？"
 
-    old "W-Wait, are you out of your mind!? Don't just say whatever you want!{#ch11_l_018}"
+    old "W-wait, have you lost your mind?! You can't just decide that on your own!{#ch11_l_018}"
     new "ルイズ：ち、ちょっと正気！？勝手なことばかり言わないでよ！"
 
-    old "I've been helping Her Majesty and doing shows, / and the fatigue has piled up…{#ch11_k_010}"
+    old "Between helping Her Majesty and putting on a play, I'm worn out…{#ch11_k_010}"
     new "キュルケ：女王陛下のお手伝いや舞台やらで疲れがたまってるしぃ……。"
 
-    old "I'm resting too.{#ch11_t_002}"
+    old "I'm taking time off too.{#ch11_t_002}"
     new "タバサ：わたしも休む。"
 
-    old "W-What!?{#ch11_s_042}"
+    old "W-what?!{#ch11_s_042}"
     new "サイト：え、ええっ！？"
 
-    old "W-Wait a moment! The bomb-thrower business isn't settled yet. I won't allow you to do as you please!{#ch11_l_019}"
+    old "H-hold on! We still haven't caught the bomber! I won't let you two do as you please!{#ch11_l_019}"
     new "ルイズ：ち、ちょっと待ちなさい！まだ爆弾使いの話は解決してないのよ。勝手なことは許さないんだからね！"
 
     old "…{#ch11_s_043}"
     new "サイト：……。"
 
-    old "Something's wrong, isn't it?{#ch11_s_044}"
+    old "Something's off here…{#ch11_s_044}"
     new "（なにか変だな？）"
 
-    old "Neither of them is the type to act carelessly…{#ch11_s_045}"
+    old "Neither of them would just shirk her duties…{#ch11_s_045}"
     new "（２人とも、いい加減なことをする奴じゃないし……）"
 
     old "Say, Kirche…{#ch11_s_046}"
@@ -1823,25 +1823,25 @@ translate japanese strings:
     old "…Huh? What do you mean?{#ch11_s_047}"
     new "サイト：……へ？どういうこと？"
 
-    old "D-Don't you ignore your master and talk among yourselves! You stupid dog!{#ch11_l_020}"
+    old "D-don't you dare ignore your mistress while you chat away, you stupid dog!{#ch11_l_020}"
     new "ルイズ：ご、ご主人様を無視して話をしてるんじゃないわよ！このバカ犬っ！"
 
-    old "After Haruna, now Kirche and Tabitha are gone too?{#ch11_s_048}"
+    old "First Haruna, and now Kirche and Tabitha are leaving too?{#ch11_s_048}"
     new "サイト：春奈に続いて、キュルケとタバサまでいなくなるのか？"
 
     old "It's gonna be lonely.{#ch11_s_049}"
     new "サイト：寂しくなるなあ。"
 
-    old "It is, isn't it.{#ch11_si_018}"
+    old "It sure will.{#ch11_si_018}"
     new "シエスタ：そうですねぇ。"
 
-    old "T-That's not the point, is it!{#ch11_l_021}"
+    old "Th-that's not the point!{#ch11_l_021}"
     new "ルイズ：そ、そういう問題じゃないでしょ！"
 
     old "W-What are you thinking, you two?!{#ch11_l_022}"
     new "ルイズ：な、なにを考えてるのよ！あなた達！"
 
-    old "T-That's so irresponsible!{#ch11_s_050}"
+    old "Th-that's so irresponsible!{#ch11_s_050}"
     new "サイト：そ、そんな無責任な！"
 
     old "Exactly, exactly!{#ch11_l_023}"
@@ -1850,22 +1850,22 @@ translate japanese strings:
     old "You'll understand later.{#ch11_t_004}"
     new "タバサ：後で分かる。"
 
-    old "Understand? W-What do you mean by that!{#ch11_l_024}"
+    old "Understand? Wh-what's that supposed to mean?!{#ch11_l_024}"
     new "ルイズ：分かるって、ど、どういう意味よ！"
 
     old "Now, now, that's Louise for you—simple and straightforward…{#ch11_k_012}"
     new "キュルケ：まあまあ、単純まっすぐなのがルイズなんだし……。"
 
-    old "That's why. See you, darling.{#ch11_k_013}"
+    old "Well, that settles it. See you, darling.{#ch11_k_013}"
     new "キュルケ：そういうわけだから。じゃあね、ダーリン。"
 
     old "What the heck is going on? I don't get it at all!{#ch11_s_051}"
     new "サイト：なにがどうなってるんだよ。ワケ分かんねーって！"
 
-    old "F-Fine! I don't care anymore!{#ch11_l_025}"
+    old "F-fine! See if I care!{#ch11_l_025}"
     new "ルイズ：い、いいわよ！もう知らないんだから～～！"
 
-    old "It's barely been any time since we left the theater. / And yet it feels so nostalgic—am I imagining it?{#ch11_ha_033}"
+    old "It's barely been any time since we left the theater. And yet it feels so nostalgic—am I imagining it?{#ch11_ha_033}"
     new "ハルナ：劇場を出てからまだほとんどたってないのに。なんだか懐かしいのは気のせいかしら。"
 
     old "…{#ch11_w_008}"
@@ -1877,37 +1877,37 @@ translate japanese strings:
     old "Eh? Mission? What do you mean?{#ch11_ha_034}"
     new "ハルナ：え？任務？なんのことですか？"
 
-    old "I see. It seems Akina hasn't awakened yet, has she? {#ch11_w_010}"
+    old "I see. It seems Akina hasn't awakened yet.{#ch11_w_010}"
     new "ウェザリー：なるほど。まだアキナは覚醒していないようね。"
 
-    old "Akina? I'm Haruna, though.{#ch11_ha_035}"
+    old "Akina? But I'm Haruna.{#ch11_ha_035}"
     new "ハルナ：アキナ？私は春奈ですけど。"
 
-    old "Weatherly-san?{#ch11_ha_036}"
+    old "Weatherby-san?{#ch11_ha_036}"
     new "ハルナ：ウェザリー、さん？"
 
-    old "I'm glad the secret art succeeded, but when things go too well, it becomes inconvenient.{#ch11_w_011}"
+    old "I'm pleased my secret art worked. Still, it can be a nuisance when it works a little too well.{#ch11_w_011}"
     new "ウェザリー：秘術が成功したのは嬉しいけれど、あまりうまくいっても逆に不便なものね。"
 
     old "Secret art? What do you mean by…?{#ch11_ha_037}"
     new "ハルナ：秘術？それってどういう……。"
 
-    old "Fine, I'll tell you. That recent bomb-thrower incident… it was all your doing.{#ch11_w_012}"
+    old "Very well, I'll tell you. All that trouble with the bomber lately… That was all your doing.{#ch11_w_012}"
     new "ウェザリー：いいわ、教えてあげる。最近の爆弾使いの騒ぎ……ね。あれは全てあなたの仕業だったのよ。"
 
-    old "W-What are you saying! That's too sudden, even for a joke!{#ch11_ha_038}"
+    old "Wh-what?! Where did that come from? Even if you're joking…{#ch11_ha_038}"
     new "ハルナ：な、なんですか！それは！冗談でも唐突すぎますよ。"
 
-    old "Fufufu. Well, whether you believe it or not is of no consequence.{#ch11_w_013}"
+    old "Heh heh. Whether you believe me or not is of no consequence.{#ch11_w_013}"
     new "ウェザリー：ふふふ。まあ、信じようと信じまいとどうでもいいこと。"
 
     old "What matters is that our plan has advanced to the third stage thanks to your work.{#ch11_w_014}"
     new "ウェザリー：大事なのは、我らの計画が、お前の働きで第三段階まで進んだことよ。"
 
-    old "Finally, Haruna—if I put your consciousness to sleep forever, the second stage will be complete.{#ch11_w_015}"
+    old "One last thing, Haruna. Once I put your mind to sleep forever, the second stage will be complete.{#ch11_w_015}"
     new "ウェザリー：最後にハルナ、あなたの意識を永遠に眠らせれば、第二段階は完全に収束するわ。"
 
-    old "An uncertain factor is best cut loose sooner rather than later.{#ch11_w_016}"
+    old "The sooner we get rid of any loose ends, the better.{#ch11_w_016}"
     new "ウェザリー：不確定要因は、早く見切りをつけるに越したことはないからね。"
 
     old "Thank you for everything. Rest well.{#ch11_w_017}"
@@ -1916,10 +1916,10 @@ translate japanese strings:
     old "…{#ch11_w_018}"
     new "ウェザリー：……。"
 
-    old "What… what's happening…? My consciousness… drifting away…{#ch11_ha_039}"
+    old "…Wh-what's happening…? I'm… losing consciousness…{#ch11_ha_039}"
     new "（……な、なに……？意識が……遠く……）"
 
-    old "N-No, stop!{#ch11_ha_040}"
+    old "N-no, stop!{#ch11_ha_040}"
     new "ハルナ：いや、や、やめて！"
 
     old "What!? A mere commoner resisting my spell!?{#ch11_w_019}"
@@ -1931,7 +1931,7 @@ translate japanese strings:
     old "Wait! Haruna!{#ch11_w_020}"
     new "ウェザリー：待て！ハルナ！"
 
-    old "Damn, that speed! Between that and the earlier resistance—could Akina's power be awakening?! {#ch11_w_021}"
+    old "Damn, she's fast! First she resists my spell, now this… Could Akina's powers be awakening?!{#ch11_w_021}"
     new "ウェザリー：しまった、あのスピード！さっきのレジストといい、アキナの力が目覚めかけているのか！"
 
     old "Tch, I won't let you get away!{#ch11_w_022}"
@@ -1943,23 +1943,23 @@ translate japanese strings:
     old "Is this what Kirche-san was talking about?{#ch11_ha_043}"
     new "（キュルケさんが言ってたのってこのことだったの？）"
 
-    old "Help me! Hiragan-kun!{#ch11_ha_044}"
+    old "Help me, Hiraga-kun!{#ch11_ha_044}"
     new "（助けて！平賀くん！）"
 
     old "Haa haa haa…"
     new "ハルナ：はぁはぁはぁ……。"
 
 
-    old "Move! …My body!{#ch11_ha_047}"
+    old "Come on, body… Move!{#ch11_ha_047}"
     new "（動いて！……私の体！）"
 
-    old "Move! …My legs!{#ch11_ha_048}"
+    old "Move, legs… Move!{#ch11_ha_048}"
     new "（動いて！……私の足！）"
 
     old "Come on, move! …Please, move!{#ch11_ha_049}"
     new "（動きなさい！……お願い、動いてよ！）"
 
-    old "Haa haa… If I've come this far…{#ch11_ha_050}"
+    old "Hah, hah… I should be far enough away now…{#ch11_ha_050}"
     new "ハルナ：はぁはぁ……。ここまでくれば……。"
 
     old "Did you think you could get away?{#ch11_w_023}"
@@ -1971,7 +1971,7 @@ translate japanese strings:
     old "…{#ch11_mage_003}"
     new "魔導士：……。…………。"
 
-    old "Weatherly-san!{#ch11_ha_051}"
+    old "Weatherby-san!{#ch11_ha_051}"
     new "ハルナ：ウェザリーさん！"
 
     old "I shouldn't have to go to this much trouble.{#ch11_w_024}"
@@ -1980,7 +1980,7 @@ translate japanese strings:
     old "N-No! Please stop!{#ch11_ha_052}"
     new "ハルナ：い、いやですっ！やめてください！"
 
-    old "Now, sleep. Rest your exhausted body.{#ch11_w_025}"
+    old "Now, go to sleep. You must be exhausted. Rest.{#ch11_w_025}"
     new "ウェザリー：さあ、眠りなさい。疲れきった体を休めて。"
 
     old "It's fine. When you wake, you'll be someone else. You'll even forget you were Haruna.{#ch11_w_026}"
@@ -1989,19 +1989,19 @@ translate japanese strings:
     old "N-Nooooooo!{#ch11_ha_053}"
     new "ハルナ：いっ、いやぁあぁぁーーーっ！"
 
-    old "Still, you did well—to run this far through the pursuit.{#ch11_w_027}"
+    old "Still, I'm impressed. You made it all this way with my people on your heels.{#ch11_w_027}"
     new "ウェザリー：しかし、よく頑張ったものね。追っ手の中をここまで逃げてくるとは。"
 
     old "Could she have the legendary power too?{#ch11_w_028}"
     new "（もしかして、彼女にも伝説の力があるの？）"
 
-    old "A few days since Haruna, then Kirche and Tabitha, disappeared from the academy…{#ch11_s_052}"
+    old "It's been a few days since Haruna left the Academy, followed by Kirche and Tabitha…{#ch11_s_052}"
     new "（春奈に続いて、キュルケとタバサが学院からいなくなって数日……）"
 
-    old "I don't know how to say it, but… it's lonely.{#ch11_s_053}"
+    old "I guess… I really do miss them.{#ch11_s_053}"
     new "（なんというか、やっぱり……寂しいよな）"
 
-    old "Louise seems less energetic than usual, too.{#ch11_s_054}"
+    old "Louise seems a bit down, too.{#ch11_s_054}"
     new "（ルイズもいつもに比べて元気がないみたいだ）"
 
     old "Ah, Saito-san! Just the person I wanted!{#ch11_si_019}"
@@ -2010,7 +2010,7 @@ translate japanese strings:
     old "Huh? Siesta, what's wrong?{#ch11_s_055}"
     new "サイト：あれ？シエスタ、どうしたの？"
 
-    old "It's something Haruna-san forgot.{#ch11_si_020}"
+    old "Haruna-san left this behind.{#ch11_si_020}"
     new "シエスタ：ハルナさんの忘れ物なんです。"
 
     old "A notebook?{#ch11_s_056}"
@@ -2022,22 +2022,22 @@ translate japanese strings:
     old "Ah, yes.{#ch11_si_021}"
     new "シエスタ：あ、はい。"
 
-    old "…But is it all right? It's a girl's personal things.{#ch11_si_022}"
+    old "…But should we? It's her private notebook.{#ch11_si_022}"
     new "シエスタ：……でも、いいんですか？女の子の私物ですよ。"
 
-    old "W-We're just checking if it's something valuable!{#ch11_s_058}"
+    old "W-we're just checking to see if it's important!{#ch11_s_058}"
     new "サイト：き、貴重品かどうか確かめるんだよ！"
 
-    old "I wonder what's written in this notebook? I can't read a bit of it.{#ch11_si_023}"
+    old "I wonder what it says. I can't make out a single word.{#ch11_si_023}"
     new "シエスタ：このノート、何が書いてあるんでしょう？さっぱり読めないです。"
 
-    old "It's the writing of our country. Well, it's also the country of Siesta's great-grandfather. See, it looks like the letters on that grave, doesn't it?{#ch11_s_059}"
+    old "That's how we write back home. Your great-grandfather was from there too, Siesta. See how it looks like the writing on that gravestone?{#ch11_s_059}"
     new "サイト：俺達の国の文字だからな。シエスタのひいおじいちゃんの国でもあるけど。ほら、あのお墓の文字に似てるだろ？"
 
     old "Ah, now that you mention it…{#ch11_si_024}"
     new "シエスタ：あ、そういわれてみれば……。"
 
-    old "It's just like Haruna—neat and careful handwriting.{#ch11_s_060}"
+    old "Such neat handwriting. That's Haruna for you.{#ch11_s_060}"
     new "（春奈らしい几帳面な字だなあ）"
 
     old "Huh? What's this?{#ch11_s_061}"
@@ -2061,7 +2061,7 @@ translate japanese strings:
     old "…Eh? Wh-What?{#ch11_s_066}"
     new "サイト：……え？ええっ？"
 
-    old "It's not like she needs it, does she?{#ch11_s_067}"
+    old "Maybe she doesn't even need it?{#ch11_s_067}"
     new "サイト：別にいらないんじゃないかな？"
 
     old "R-Really?{#ch11_si_026}"
@@ -2070,50 +2070,50 @@ translate japanese strings:
     old "Who knows?{#ch11_s_068}"
     new "サイト：どうなんだろう？"
 
-    old "Huh? What's this? Is it sticking out?{#ch11_s_069}"
+    old "Huh? What's that sticking out?{#ch11_s_069}"
     new "サイト：あれ？なんだこれ？はみ出してるの？"
 
 
-    old "…Wait, eh? Wh-What?{#ch11_s_071}"
+    old "…Wait, what? Wh-what?!{#ch11_s_071}"
     new "サイト：……って、え？ええっ？"
 
-    old "…My photo!? In a place like this…{#ch11_s_072}"
+    old "…A photo of me?! What's it doing in here…?{#ch11_s_072}"
     new "（……俺の写真！？こんなところに入っていたなんて……）"
 
     old "What's wrong? Your face is bright red.{#ch11_si_027}"
     new "シエスタ：どうしたんです？顔が真っ赤ですよ。"
 
-    old "Wow, what's this!? It's a very detailed drawing.{#ch11_si_028}"
+    old "Oh, what's this?! Look at all the detail in this drawing!{#ch11_si_028}"
     new "シエスタ：わっ、なんです！？これ、緻密な絵ですね。"
 
-    old "And what's more, it's Saito-san who's drawn here.{#ch11_si_029}"
+    old "And it's a picture of you, Saito-san!{#ch11_si_029}"
     new "シエスタ：しかも、サイトさんが描いてあるなんて。"
 
     old "Haha. So it is.{#ch11_s_073}"
     new "サイト：あはは。ホントだな。"
 
-    old "I wonder how she drew such a detailed picture?{#ch11_si_030}"
+    old "How could anyone draw in such detail?{#ch11_si_030}"
     new "シエスタ：こんな緻密な絵をどうやって描いたんでしょうね？"
 
     old "W-Well… I'm no expert on art.{#ch11_s_074}"
     new "サイト：さ、さあ……。俺は絵は詳しくないから。"
 
-    old "What must a girl feel, carrying around a picture of a boy like this…{#ch11_si_031}"
+    old "When a girl carries a young man's portrait around with her like this…{#ch11_si_031}"
     new "シエスタ：殿方のこんな絵を持ち歩いている女の子の気持ちって……。"
 
-    old "I wonder what it's like? Saito-san would know, wouldn't you?{#ch11_si_032}"
+    old "I wonder how she feels about him. You know, don't you, Saito-san?{#ch11_si_032}"
     new "シエスタ：どんなものなのでしょうね？サイトさんには分かりますよね。"
 
-    old "W-Well, how should I put it. That is…{#ch11_s_075}"
+    old "W-well, how do I put this… Um…{#ch11_s_075}"
     new "サイト：な、なんというか。その……。"
 
     old "…If I could get one, I'd carry it around too…{#ch11_si_033}"
     new "シエスタ：……はぁ、わたしも手に入るなら持ち歩きたいなぁ……。"
 
-    old "Wow, I'm surprised.{#ch11_s_076}"
+    old "Man, that was a shock!{#ch11_s_076}"
     new "（あ～～驚いた）"
 
-    old "…Haruna had my photo in her notebook.{#ch11_s_077}"
+    old "…I can't believe Haruna kept a photo of me in her notebook.{#ch11_s_077}"
     new "（……春奈、手帳に俺の写真を入れてたなんて）"
 
     old "…{#ch11_s_078}"
@@ -2146,7 +2146,7 @@ translate japanese strings:
     old "What do you mean, you want to return something she forgot?{#ch11_l_026}"
     new "ルイズ：忘れ物を届けたいって、どういうことよ？"
 
-    old "Well, you see… I want to go to Tristain to return this notebook Haruna forgot.{#ch11_s_087}"
+    old "Like I said… Haruna left her notebook behind, and I want to take it to her in Tristania.{#ch11_s_087}"
     new "サイト：いや、だから……。この春奈の忘れ物の手帳を届けに、トリスタニアに行きたいんだよ。"
 
     old "That's not what I asked. I'm asking why it has to be you.{#ch11_l_027}"
@@ -2164,34 +2164,34 @@ translate japanese strings:
     old "A-Anyway! I want to give it to Haruna myself, in person!{#ch11_s_090}"
     new "サイト：と、とにかく！俺は自分で、直接、春奈に届けに行きたいんだ！"
 
-    old "Hm~ You're awfully insistent. Something's suspicious.{#ch11_l_029}"
+    old "Hmm… You're awfully insistent. That's suspicious.{#ch11_l_029}"
     new "ルイズ：ふ～～ん、ずいぶんとこだわるのね。なにか、あやしいわね。"
 
-    old "Fine. I'll come with you to Tristain.{#ch11_l_030}"
+    old "Fine. I'll go to Tristania with you.{#ch11_l_030}"
     new "ルイズ：いいわ、わたしもトリスタニアに行ってあげる。"
 
-    old "H-How did it come to this?!{#ch11_s_091}"
+    old "W-wait, how did you get that idea?!{#ch11_s_091}"
     new "サイト：な、なんでそうなるんだよ！"
 
-    old "I firmly refuse! I'm going alone!{#ch11_s_092}"
+    old "Absolutely not! I'm going alone!{#ch11_s_092}"
     new "サイト：断固、断る！俺は１人で行くんだ！"
 
-    old "You don't have the right to refuse!{#ch11_l_031}"
+    old "As if you had any say in the matter!{#ch11_l_031}"
     new "ルイズ：あなたに拒否権なんてあるわけないでしょ！"
 
     old "Be quiet and do as I say. Stupid dog!"
     new "ルイズ：黙って言うことを聞きなさい。バカ犬！"
 
-    old "K-Kyah!{#ch11_s_093}"
+    old "Y-yelp!{#ch11_s_093}"
     new "サイト：き、きゃいん！"
 
-    old "T-That's…{#ch11_s_094}"
+    old "B-but…{#ch11_s_094}"
     new "サイト：そ、そんな……。"
 
-    old "You don't need to go out of your way, master!{#ch11_s_095}"
+    old "You needn't go to all that trouble, Mistress!{#ch11_s_095}"
     new "サイト：ご主人様にわざわざ出向いていただかなくとも！"
 
-    old "Oh, there's no need to hold back. It's not like Haruna and I are close.{#ch11_l_033}"
+    old "Oh, don't stand on ceremony. Haruna and I are friends, after all.{#ch11_l_033}"
     new "ルイズ：あら、遠慮なんて不要よ。わたしとハルナの仲じゃない。"
 
 
@@ -2201,13 +2201,13 @@ translate japanese strings:
     old "Good, now you understand!{#ch11_l_035}"
     new "ルイズ：分かればよろしいっ！"
 
-    old "Whew, we finally made it to Tristain.{#ch11_s_097}"
+    old "Whew, we finally made it to Tristania.{#ch11_s_097}"
     new "サイト：ふぅ、やっとトリスタニアについたな。"
 
-    old "Honestly, snap out of it. Snap!{#ch11_l_036}"
+    old "Oh, pull yourself together, will you? Chin up!{#ch11_l_036}"
     new "ルイズ：もう、シャキッとしなさいよね。シャキッと。"
 
-    old "Why are you so angry all of a sudden? You've been pouting this whole time.{#ch11_s_098}"
+    old "What are you so mad about? You've been sulking all this time.{#ch11_s_098}"
     new "サイト：さっきから何怒ってるんだよ。ずっとむすーっとしてさ。"
 
     old "I'm not angry or anything!{#ch11_l_037}"
@@ -2222,7 +2222,7 @@ translate japanese strings:
     old "Sigh… What am I going to do?{#ch11_s_100}"
     new "（はぁ……困ったなぁ）"
 
-    old "Ah! Isn't that Haruna and Weatherly-san? What luck, running into them here!{#ch11_s_101}"
+    old "Ah! Isn't that Haruna and Weatherby-san? What luck, running into them here!{#ch11_s_101}"
     new "サイト：あ！あれ、春奈とウェザリーさんじゃないか！ここで会えるなんてラッキー！"
 
     old "Hey! Haruna!{#ch11_s_102}"
@@ -2234,10 +2234,10 @@ translate japanese strings:
     old "Haruna?{#ch11_s_103}"
     new "サイト：春奈？"
 
-    old "Well, well. If it isn't Miss Valliere and Saito! What a coincidence, meeting you here.{#ch11_w_029}"
+    old "Well, well, if it isn't Miss Vallière and Saito! What a coincidence, running into you here.{#ch11_w_029}"
     new "ウェザリー：これはこれは、ミス・ヴァリエールにサイト！こんなところで会うなんて偶然ね。"
 
-    old "Oh, Weatherly. Just the one we wanted.{#ch11_l_039}"
+    old "Oh, Weatherby. Just the one we wanted.{#ch11_l_039}"
     new "ルイズ：あら、ウェザリー。ちょうど良かった。"
 
     old "We've come to return something Haruna forgot.{#ch11_l_040}"
@@ -2249,7 +2249,7 @@ translate japanese strings:
     old "…{#ch11_ha_055}"
     new "ハルナ：……。"
 
-    old "About this notebook…{#ch11_s_104}"
+    old "It's this notebook.{#ch11_s_104}"
     new "サイト：この手帳なんだけど。"
 
     old "Oh, right. Thank you.{#ch11_ha_056}"
@@ -2261,31 +2261,31 @@ translate japanese strings:
     old "What's this strange feeling?{#ch11_s_106}"
     new "（なんだ、この違和感？）"
 
-    old "Say, Weatherly-san… Is something wrong with Haruna?{#ch11_s_107}"
+    old "Say, Weatherby-san… Is something wrong with Haruna?{#ch11_s_107}"
     new "サイト：なあ、ウェザリーさん……。春奈はどうかしたのか？"
 
-    old "Well?{#ch11_w_031}"
+    old "Who knows?{#ch11_w_031}"
     new "ウェザリー：さあ？"
 
     old "We met again right after such a moving farewell, so she must be embarrassed.{#ch11_w_032}"
     new "ウェザリー：あんなに感動的なお別れのあとにすぐにまた逢ったからきっと、気恥ずかしいのよ。"
 
-    old "More than that, since we have a good opportunity, won't you tell me a little about yourself? I'm actually stuck for ideas for my next play.{#ch11_w_033}"
+    old "Anyway, now that you're here, would you mind telling me a bit about yourself? I'm short of ideas for my next play.{#ch11_w_033}"
     new "ウェザリー：それよりも、いい機会だから少し話を聞かせてくれないかしら？実は、次の芝居のネタに困っててね。"
 
-    old "Last time, with the preparations for the performance, we hardly had a chance to talk personally.{#ch11_w_034}"
+    old "We were so busy getting ready for the show last time that we barely had a chance to talk about ourselves.{#ch11_w_034}"
     new "ウェザリー：この前は公演の準備で、ゆっくり、個人的なことを話す機会もなかなかなかったし。"
 
     old "I heard from Haruna that you're a great swordsman, and that you have some mysterious power, don't you?{#ch11_w_035}"
     new "ウェザリー：ハルナから聞いたけど、サイトは凄い剣士で、不思議な力もあるんでしょ？"
 
-    old "You told her such things! That's no good, Haruna!{#ch11_l_041}"
+    old "You told her that?! Haruna, you shouldn't have!{#ch11_l_041}"
     new "ルイズ：そんなことを話したの！ダメじゃない！ハルナ！"
 
     old "…{#ch11_ha_057}"
     new "ハルナ：……。"
 
-    old "So what's the childhood of such a hero like?{#ch11_w_036}"
+    old "So, what was it like growing up as such a hero?{#ch11_w_036}"
     new "ウェザリー：そんなヒーローの生い立ちってどんななの？"
 
     old "Um. That was when I…{#ch11_s_108}"
@@ -2300,13 +2300,13 @@ translate japanese strings:
     old "Saito!{#ch11_l_043}"
     new "ルイズ：サイト！"
 
-    old "I'm sorry. Weatherly, we're not allowed to talk about this.{#ch11_l_044}"
+    old "I'm sorry. Weatherby, we're not allowed to talk about this.{#ch11_l_044}"
     new "ルイズ：ごめんなさい。ウェザリー、このことは話してはいけない決まりなの。"
 
-    old "Please don't say aloud what you've just learned.{#ch11_l_045}"
+    old "And please keep what you already know to yourself.{#ch11_l_045}"
     new "ルイズ：あなたがいま知ってることも公言しないでほしいわ。"
 
-    old "When she presses me like that, my adult charm…{#ch11_s_110}"
+    old "W-when she gets that close, with all that grown-up charm of hers…{#ch11_s_110}"
     new "（そ、そんなに迫られると、お、大人の魅力で……）"
 
     old "I feel like I'm about to tell her everything I know…{#ch11_s_111}"
@@ -2315,19 +2315,19 @@ translate japanese strings:
     old "Long live cat ears! Bravo!{#ch11_s_112}"
     new "（ビバ猫耳！ブラボー！）"
 
-    old "W-What are you thinking! Stupid dog!{#ch11_l_046}"
+    old "Wh-what are you thinking, you stupid dog?!{#ch11_l_046}"
     new "ルイズ：な、何を考えているのよ！バカ犬！"
 
-    old "You don't have to be so formal, you know?{#ch11_w_037}"
+    old "Oh, do we have to be so strict about the rules?{#ch11_w_037}"
     new "ウェザリー：固いこと言わなくても、いいじゃない？"
 
     old "W-Wait a moment!{#ch11_l_047}"
     new "ルイズ：ち、ちょっとまって！"
 
-    old "Of course, I'm also interested in the young genius mage, Miss Valliere.{#ch11_w_038}"
+    old "Of course, I'm just as interested in you, Miss Vallière. Such a gifted young mage!{#ch11_w_038}"
     new "ウェザリー：もちろん、若き天才魔法使いのミス・ヴァリエールにも興味があるのよ。"
 
-    old "Oh, I'm not that… I mean, no!{#ch11_l_048}"
+    old "Oh, you flatter me… Wait, that's not the point!{#ch11_l_048}"
     new "ルイズ：あら、それほどでも。……じゃなくて！"
 
     old "A-Anyway! We're tired from traveling, so let's talk another day!{#ch11_l_049}"
@@ -2336,7 +2336,7 @@ translate japanese strings:
     old "Come on, we're going to the inn! Stupid dog!{#ch11_l_050}"
     new "ルイズ：ほら、宿にいくわよ！バカ犬！"
 
-    old "What's gotten into you all of a sudden! Louise!{#ch11_s_113}"
+    old "What's gotten into you all of a sudden, Louise?!{#ch11_s_113}"
     new "サイト：急にどうしたんだよ！ルイズ！"
 
     old "W-Well then… Haruna! See you later!{#ch11_s_114}"
@@ -2345,19 +2345,19 @@ translate japanese strings:
     old "…{#ch11_ha_058}"
     new "ハルナ：……。"
 
-    old "The same stupid fools as ever.{#ch11_ak_002}"
+    old "As stupid as ever.{#ch11_ak_002}"
     new "アキナ：あいかわらず馬鹿な奴ら。"
 
-    old "Fufu, did she notice?{#ch11_w_039}"
+    old "Heh. I wonder if she caught on.{#ch11_w_039}"
     new "ウェザリー：ふふ、勘付かれたかな？"
 
-    old "Well, it's too late for all of that now. For those young ladies, at least.{#ch11_w_040}"
+    old "Well, it's too late now. For those young ladies, at least.{#ch11_w_040}"
     new "ウェザリー：まあ、全て手遅れだけどね。あのお嬢さん達は。"
 
-    old "Don't get greedy at the very end. The final act is about to begin…{#ch11_ak_003}"
+    old "You're getting greedy at the last minute. The curtain's about to rise on the final act…{#ch11_ak_003}"
     new "アキナ：最後に欲張りすぎね。もう最終幕が開くのに……。"
 
-    old "What about you, Akina? That boy, Saito.{#ch11_w_041}"
+    old "And you, Akina? What do you think of that boy Saito?{#ch11_w_041}"
     new "ウェザリー：アキナはどうなの？あのサイトって男の子。"
 
     old "…! I don't care about someone so indecisive. Haruna has terrible taste.{#ch11_ak_004}"
@@ -2369,7 +2369,7 @@ translate japanese strings:
     old "…{#ch11_ak_005}"
     new "アキナ：……。"
 
-    old "What was that about? Acting so strange all of a sudden… It's weird.{#ch11_s_115}"
+    old "What was that all about earlier? You started acting really weird all of a sudden.{#ch11_s_115}"
     new "サイト：さっきはどうしたんだよ？急にあんな態度するなんて……。おかしいぞ？"
 
     old "You didn't notice anything?{#ch11_l_051}"
@@ -2378,13 +2378,13 @@ translate japanese strings:
     old "Notice what?{#ch11_s_116}"
     new "サイト：何がさ？"
 
-    old "That Weatherly's attitude… I never noticed before, but now that I think about it, a lot of it is suspicious.{#ch11_l_052}"
+    old "The way Weatherby acted… I never noticed it before, but now that I think about it, a lot of things don't add up.{#ch11_l_052}"
     new "ルイズ：あのウェザリーの態度……。いままで気がつかなかったけど、考えてみるといろいろ怪しいわ。"
 
     old "Like what? I thought it was an ordinary conversation.{#ch11_s_117}"
     new "サイト：どこが？普通の話だったと思うけど。"
 
-    old "First, running into her in the street like that was unnatural. It was as if she knew we were coming.{#ch11_l_053}"
+    old "For starters, isn't it odd that we just happened to run into her in town? Almost as if she knew we were coming.{#ch11_l_053}"
     new "ルイズ：いきなり街中で会ったのがまず不自然よ。まるで、わたし達が来ることを知ってたみたい。"
 
     old "And then, prying into our business out of nowhere… It's strange.{#ch11_l_054}"
@@ -2399,7 +2399,7 @@ translate japanese strings:
     old "T-That's mean!{#ch11_s_119}"
     new "サイト：ひ、ひどいっ！"
 
-    old "Even setting that aside as a joke… something might happen.{#ch11_l_056}"
+    old "But seriously… something might be about to happen.{#ch11_l_056}"
     new "ルイズ：それは冗談としても。なにか起きるのかもしれないわね。"
 
     old "Something might happen… What do you mean?{#ch11_s_120}"
@@ -2408,7 +2408,7 @@ translate japanese strings:
     old "How would I know!"
     new "ルイズ：そんなの分かんないわよ！"
 
-    old "For now, let's investigate again starting tomorrow.{#ch11_l_058}"
+    old "Anyway, let's look into it again tomorrow.{#ch11_l_058}"
     new "ルイズ：とりあえず、もう一度明日から調べましょう。"
 
     old "Aren't you overthinking it?{#ch11_s_121}"
@@ -2417,17 +2417,17 @@ translate japanese strings:
     old "When you put it that way, maybe.{#ch11_l_059}"
     new "ルイズ：言われてみればそうなんだけど。"
 
-    old "Maybe I'm just tired. I…{#ch11_l_060}"
+    old "Maybe I'm just tired after all…{#ch11_l_060}"
     new "ルイズ：やっぱり、疲れてるのかしら。わたし……。"
 
     old "So what do you want me to do?!{#ch11_s_122}"
     new "サイト：それで、どうしろっていうんだよ！"
 
 
-    old "For now, let's carefully investigate again starting tomorrow.{#ch11_l_062}"
+    old "Let's start again tomorrow and go through everything step by step.{#ch11_l_062}"
     new "ルイズ：とりあえず、明日からもう一度地道に調べてみましょう。"
 
-    old "Where did Haruna go? Maybe she left the academy?{#ch11x_s_001}"
+    old "Where's Haruna gone? Could she have left the Academy grounds?{#ch11x_s_001}"
     new "サイト：春奈の奴、どこ行っちゃったんだろう。もしかして、学院の外に出ちゃったのかな？"
 
     old "Hmm. Not this, not that… Whatever am I to do?{#ch11x_c_001}"
@@ -2448,7 +2448,7 @@ translate japanese strings:
     old "Haruna? No, I haven't seen her. Did something happen to her?{#ch11x_c_003}"
     new "コルベール：ハルナくんですか？いや、わたしは見ていないが、彼女がどうかしたのかね？"
 
-    old "Well, she's been missing since this morning…{#ch11x_s_005}"
+    old "Apparently, no one's seen her since this morning…{#ch11x_s_005}"
     new "サイト：それが、朝から姿が見えないらしくて……。"
 
     old "And… she seemed to be worrying about that troupe offer…{#ch11x_s_006}"
@@ -2463,10 +2463,10 @@ translate japanese strings:
     old "Let me ask you instead. What do you think she should do, Saito?{#ch11x_c_005}"
     new "コルベール：逆に聞かせてもらおう。サイトくんは、彼女がどうしたらいいと思うのかね？"
 
-    old "Th-That's…{#ch11x_s_008}"
+    old "W-well…{#ch11x_s_008}"
     new "サイト：そ、それは……。"
 
-    old "I… I think we should leave it to Haruna's decision.{#ch11x_s_009}"
+    old "I… I think we should let Haruna decide.{#ch11x_s_009}"
     new "サイト：俺は……。春奈の決断に任せるべきだと思います。"
 
     old "I want to stop her. But…{#ch11x_s_010}"
@@ -2481,7 +2481,7 @@ translate japanese strings:
     old "Then tell her what's in your heart, Saito.{#ch11x_c_006}"
     new "コルベール：だったら、サイトくんの、その心のままを告げることだね。"
 
-    old "It may be imposing your feelings, but true words have power of their own.{#ch11x_c_007}"
+    old "You may feel you're imposing on her, but sincere words have a power all their own.{#ch11x_c_007}"
     new "コルベール：気持ちの押し付けかもしれないが、本当の言葉はそれ自体が力を持つものだ。"
 
     old "Though speaking from the heart is itself very difficult.{#ch11x_c_008}"
@@ -2493,7 +2493,7 @@ translate japanese strings:
     old "In other words, conveying your feelings without being misunderstood is immensely difficult—in a sense, its effect could be called magical.{#ch11x_c_009}"
     new "コルベール：つまり、他人に誤解されないよう、気持ちを伝えるということは至難の業であり、ある種、その効果は魔法的といってもいい。"
 
-    old "Magic itself requires the spoken word of incantation, and in that sense…{#ch11x_c_010}"
+    old "After all, magic itself requires words in the form of an incantation, and in that sense…{#ch11x_c_010}"
     new "コルベール：そもそも魔法というものも、詠唱という言葉を必要とするわけで、そういった意味において……。"
 
     old "We must study 'the power of words' not as a metaphor, but in its literal sense…{#ch11x_c_011}"
@@ -2502,7 +2502,7 @@ translate japanese strings:
     old "Ugh, the lecture's started! I have to wrap this up…{#ch11x_s_014}"
     new "サイト：（う、うわ、講義が始まっちゃったよ、おい。ここはさっさと切り上げないと）"
 
-    old "And, not fearing misunderstanding…{#ch11x_c_012}"
+    old "And, at the risk of being misunderstood, I would go further…{#ch11x_c_012}"
     new "コルベール：さらに誤解を恐れずに言うとだね……。"
 
     old "P-Professor, sorry. I have to find Haruna quickly!{#ch11x_s_015}"
@@ -2511,7 +2511,7 @@ translate japanese strings:
     old "Oh, right. I beg your pardon.{#ch11x_c_013}"
     new "コルベール：お、そ、そうだった。これは失礼。"
 
-    old "It's my bad habit. I'll look for Haruna too.{#ch11x_c_014}"
+    old "A bad habit of mine. I'll look for Haruna too.{#ch11x_c_014}"
     new "コルベール：わたしの悪い癖だな。ハルナくんのことは、わたしも探してみるよ。"
 
     old "Thank you, Professor! I'll check elsewhere!{#ch11x_s_016}"
@@ -2535,7 +2535,7 @@ translate japanese strings:
     old "Siesta says she's been missing since morning.{#ch11x_s_019}"
     new "サイト：シエスタが言うには、朝から姿が見えないんだ。"
 
-    old "She seemed worried about the troupe offer too… I'm worried.{#ch11x_s_020}"
+    old "She seemed so troubled by the offer to join the troupe, too… I'm worried about her.{#ch11x_s_020}"
     new "サイト：劇団からの誘いの件でも悩んでたみたいだし……。心配でさ。"
 
     old "I see.{#ch11x_t_004}"
@@ -2550,7 +2550,7 @@ translate japanese strings:
     old "Decide for yourself.{#ch11x_t_005}"
     new "タバサ：自分で決めること。"
 
-    old "Th-That's…{#ch11x_s_023}"
+    old "B-but…{#ch11x_s_023}"
     new "サイト：そ、そんな……。"
 
     old "…{#ch11x_s_024}"
@@ -2562,7 +2562,7 @@ translate japanese strings:
     old "If I don't decide for myself, I'll only regret it, whatever happens. And it wouldn't be fair to Haruna.{#ch11x_s_026}"
     new "サイト：自分で決めなきゃ、何があったって、後悔が残るだけだし。何より、春奈に悪いよな。"
 
-    old "My doubts are gone… Thank you.{#ch11x_s_027}"
+    old "That settles it for me… Thanks.{#ch11x_s_027}"
     new "サイト：迷いが吹っ切れたよ。……ありがとう。"
 
     old "It's nothing.{#ch11x_t_006}"
@@ -2574,7 +2574,7 @@ translate japanese strings:
     old "It's easy for me to give an answer. It's not my problem, after all.{#ch11x_t_007}"
     new "タバサ：わたしが答えを出すのは簡単。所詮、他人事だから。"
 
-    old "But would you be satisfied with that? Just following my answer?{#ch11x_t_008}"
+    old "But would you be happy with that? Just doing what I tell you?{#ch11x_t_008}"
     new "タバサ：でも、それで納得？わたしの答えに従うだけで。"
 
     old "…{#ch11x_s_029}"
@@ -2586,10 +2586,10 @@ translate japanese strings:
     old "You're right. Sorry, Tabitha.{#ch11x_s_030}"
     new "サイト：そうだな。ごめん、タバサ。"
 
-    old "B-But even if you say that, thinking about Haruna just makes me hesitate.{#ch11x_s_031}"
+    old "B-but whenever I think about Haruna, I start having second thoughts.{#ch11x_s_031}"
     new "サイト：そ、そんなこといわれても、春奈のこと考えたら迷っちまうよ。"
 
-    old "Hesitation and kindness are different.{#ch11x_t_010}"
+    old "Don't confuse indecision with kindness.{#ch11x_t_010}"
     new "タバサ：迷いと優しさは違う。"
 
     old "I know, but…{#ch11x_s_032}"
@@ -2610,13 +2610,13 @@ translate japanese strings:
     old "Haruna…? Doesn't look like she's here.{#ch11x_s_035}"
     new "サイト：春奈は……？ここにはいないみたいだな。"
 
-    old "Guiche and Montmorency!{#ch11x_s_036}"
+    old "Guiche and Monmon!{#ch11x_s_036}"
     new "サイト：（ギーシュにモンモン！）"
 
     old "Ah, Montmorency. My beloved. My goddess…{#ch11x_g_001}"
     new "ギーシュ：ああ、モンモランシー。愛しい人。ぼくの女神……。"
 
-    old "You're everything. You're number one, after all.{#ch11x_g_002}"
+    old "You're my everything. No one comes before you.{#ch11x_g_002}"
     new "ギーシュ：きみこそがすべて。やっぱりきみが１番だよ。"
 
     old "I love you. I love you, Montmorency.{#ch11x_g_003}"
@@ -2625,10 +2625,10 @@ translate japanese strings:
     old "Yes, yes. That's all you ever say, Guiche.{#ch11x_m_001}"
     new "モンモランシー：はいはい。あなた、そればっかりね、ギーシュ。"
 
-    old "And yet, annoyingly, whispers of love sound sweet and beautiful…{#ch11x_m_002}"
+    old "And the trouble is, those sweet nothings still sound so lovely…{#ch11x_m_002}"
     new "モンモランシー：それでも、困ったことに、愛のささやきって、甘く美しく聞こえてしまうのよね……。"
 
-    old "Ugh, sorry to interrupt a good moment…{#ch11x_s_037}"
+    old "Uh, sorry to spoil the moment…{#ch11x_s_037}"
     new "サイト：あー、いいところをお邪魔するけど……。"
 
     old "Did either of you see Haruna?{#ch11x_s_038}"
@@ -2637,7 +2637,7 @@ translate japanese strings:
     old "Whoa!{#ch11x_g_004}"
     new "ギーシュ：うわぁっ！"
 
-    old "Hey, you. Don't interrupt our lovers' chat.{#ch11x_g_005}"
+    old "I say, would you kindly refrain from interrupting our tête-à-tête?{#ch11x_g_005}"
     new "ギーシュ：おい、きみ。ぼく達の愛の語らいを邪魔しないでくれたまえ。"
 
     old "You're looking for Haruna? Did something happen to her?{#ch11x_m_003}"
@@ -2655,13 +2655,13 @@ translate japanese strings:
     old "I see. Not here either…{#ch11x_s_040}"
     new "サイト：そうか、ここにもいないのか……。"
 
-    old "More than that, do you understand what position you're in right now?{#ch11x_g_007}"
+    old "…More to the point, do you realize what position you're in right now?{#ch11x_g_007}"
     new "ギーシュ：……それよりもだね、今、君がどんな立場にあるのか分かってるのかい？"
 
     old "Position? Well, thinking about Haruna, I don't know what to do…{#ch11x_s_041}"
     new "サイト：立場？確かに春奈のことを考えると、どうすればいいのか……。"
 
-    old "That's not it! Clearly, you're interrupting my love chat with Montmorency.{#ch11x_g_008}"
+    old "That's not what I mean! You're the third wheel here. Montmorency and I were having a tender moment!{#ch11x_g_008}"
     new "ギーシュ：そんなことじゃない！明らかに君は、ぼくとモンモランシーの愛の語らいのお邪魔虫ってこと。"
 
     old "I see.{#ch11x_s_042}"
@@ -2670,7 +2670,7 @@ translate japanese strings:
     old "Since I'm interrupting anyway, won't you help me look for Haruna?{#ch11x_s_043}"
     new "サイト：お邪魔虫ついでに、いっしょに春奈を探してくれないか？"
 
-    old "Yes, let's search too. More hands are better.{#ch11x_m_005}"
+    old "Yes, let's join the search. The more of us there are, the better.{#ch11x_m_005}"
     new "モンモランシー：そうね、わたし達も探しに出ましょう。人手は多いほうがいいでしょう。"
 
     old "R-Really?{#ch11x_s_044}"
@@ -2682,7 +2682,7 @@ translate japanese strings:
     old "U-Um…{#ch11x_g_009}"
     new "ギーシュ：え、ええっと。"
 
-    old "My? How heartless, Guiche.{#ch11x_m_007}"
+    old "Oh? How heartless of you, Guiche.{#ch11x_m_007}"
     new "モンモランシー：あら？薄情なのね、ギーシュ。"
 
     old "O-Okay. I'll go too.{#ch11x_g_010}"
@@ -2691,25 +2691,25 @@ translate japanese strings:
     old "…{#ch11x_s_045}"
     new "サイト：……。"
 
-    old "W-Well then, sorry for interrupting~~{#ch11x_s_046}"
+    old "W-well, sorry to interrupt…{#ch11x_s_046}"
     new "サイト：そ、それじゃ、お邪魔しました～～。"
 
-    old "Hey, don't be weird! It's not like I was meeting Guiche in secret!{#ch11x_m_008}"
+    old "Hey, don't go out of your way on our account! You're making it sound like Guiche and I were on a secret date!{#ch11x_m_008}"
     new "モンモランシー：ちょっと、変な気を使わないでよ！まるで、わたしがギーシュと逢引してたみたいじゃない！"
 
     old "Huh? It wasn't?{#ch11x_s_047}"
     new "サイト：え、違うのか？"
 
-    old "Not at all! Is this what they call commoner shallowness?!{#ch11x_m_009}"
+    old "Absolutely not! Are all commoners this dim?!{#ch11x_m_009}"
     new "モンモランシー：全っ然違うわ！これが、平民の浅はかさってやつかしら！"
 
-    old "Well then, Montmorency. Shall we continue what we were doing…?{#ch11x_g_011}"
+    old "Well then, Montmorency, shall we pick up where we left off…?{#ch11x_g_011}"
     new "ギーシュ：じゃあ、モンモランシー。さっきの続きを始めようじゃないか……。"
 
     old "Guiche! Are you even listening?! Honestly, why did I…?{#ch11x_m_010}"
     new "モンモランシー：ギーシュ！人の話聞いてる！？もう、なんでこんな人に……。"
 
-    old "I'm going to look for Haruna. You too, Guiche. We can have our love chat anytime, can't we?{#ch11x_m_011}"
+    old "I'm going to look for Haruna. Come along, Guiche. We can whisper sweet nothings anytime, can't we?{#ch11x_m_011}"
     new "モンモランシー：わたし、ハルナを探しに行くわ。ギーシュもお願い。恋の語らいなら、いつでもできるでしょ？"
 
     old "Huh! W-Wait for me, Montmorency! I'll come too!{#ch11x_g_012}"
@@ -2742,13 +2742,13 @@ translate japanese strings:
     old "Saito-san…{#ch11x_si_004}"
     new "シエスタ：サイトさん……。"
 
-    old "Someone else might find her…{#ch11x_s_053}"
+    old "Someone else might have found her already…{#ch11x_s_053}"
     new "サイト：他の誰かが見つけてくれてるかもしれないし……。"
 
     old "Really, there's no need to worry!{#ch11x_s_054}"
     new "サイト：とにかく心配いらないって！"
 
-    old "…I just hope Haruna hasn't done anything rash.{#ch11x_s_055}"
+    old "…I just hope Haruna hasn't given in to despair.{#ch11x_s_055}"
     new "サイト：……春奈のヤツ、ヤケになってなければいいけど。"
 
     old "Saito-san, it's all right!{#ch11x_si_005}"
@@ -2766,13 +2766,13 @@ translate japanese strings:
     old "That's so irresponsible!{#ch11x_si_007}"
     new "シエスタ：そんな無責任な！"
 
-    old "It's because you're like that that Haruna-san worries!{#ch11x_si_008}"
+    old "It's that attitude of yours that has Haruna-san so upset!{#ch11x_si_008}"
     new "シエスタ：サイトさんがそうだから、ハルナさんも悩むんですよ！"
 
     old "B-But even so…{#ch11x_s_058}"
     new "サイト：そ、そう言われても……。"
 
-    old "Please try to understand a girl's feelings!{#ch11x_si_009}"
+    old "Please try to understand how she feels!{#ch11x_si_009}"
     new "シエスタ：女の子の気持ち……、分かってあげてください！"
 
     old "Y-Yes. I'll do my best.{#ch11x_s_059}"
@@ -2793,7 +2793,7 @@ translate japanese strings:
     old "Yeah. Haruna would be glad to hear that. Thanks.{#ch11x_s_062}"
     new "サイト：うん。春奈もそれ聞いたら、喜ぶと思う。ありがとな。"
 
-    old "D-Don't say that…{#ch11x_si_012}"
+    old "O-oh, it's nothing…{#ch11x_si_012}"
     new "シエスタ：そ、そんな……。"
 
     old "See you later, then.{#ch11x_s_063}"
@@ -2805,13 +2805,13 @@ translate japanese strings:
     old "Please… someone, help me…{#ch11x_ha_001}"
     new "ハルナ：（お願い。誰か助けて……）"
 
-    old "Someone… there. That person!{#ch11x_ha_002}"
+    old "Someone… There! Maybe they can help!{#ch11x_ha_002}"
     new "ハルナ：（誰か……いた。あの人に！）"
 
     old "E-Excuse me. Please, hide me!{#ch11x_ha_003}"
     new "ハルナ：す、すいません。かくまってください！"
 
-    old "W-What are you, miss?!{#ch11x_merchant_001}"
+    old "Wh-who are you?!{#ch11x_merchant_001}"
     new "商人ＭＲ：な、なんですかあなたは！"
 
     old "I'm being chased by that bomber!{#ch11x_ha_004}"
@@ -2823,10 +2823,10 @@ translate japanese strings:
     old "Well, you see…{#ch11x_ha_005}"
     new "ハルナ：なんというかその……。"
 
-    old "I was scouted by a troupe, and it turned out to be a conspiracy's hideout…{#ch11x_ha_006}"
+    old "I went to join a theater troupe, but it turned out their theater was the conspirators' headquarters…{#ch11x_ha_006}"
     new "ハルナ：劇団にスカウトされて行ってみたら、実はそこが陰謀団の本拠地で……。"
 
-    old "And they said I was one of them~~ and cast some suspicious spell… but—{#ch11x_ha_007}"
+    old "And they told me I was one of them too! Then they tried some creepy magic on me… Wait…{#ch11x_ha_007}"
     new "ハルナ：実は私もその一員だったんだ～～！とかいわれて怪しげな術を……って、"
 
     old "I'm being chased by terrorists!{#ch11x_ha_008}"
@@ -2835,7 +2835,7 @@ translate japanese strings:
     old "T-Terrorists?{#ch11x_merchant_003}"
     new "商人ＭＲ：テ、テロリストって……？"
 
-    old "The troupe that scouted me was some sort of front for an evil secret society, and they tried to brainwash me… but—{#ch11x_ha_009}"
+    old "The troupe that recruited me is some sort of front for an evil secret society, and they tried to brainwash me… Wait…{#ch11x_ha_009}"
     new "ハルナ：私がスカウトされた劇団というのが、なんだか悪の秘密結社の出先機関かなにかで、私を洗脳しようと……って、"
 
     old "D-Don't look at me with such pity!{#ch11x_ha_010}"
@@ -2844,22 +2844,22 @@ translate japanese strings:
     old "It's the truth!{#ch11x_ha_011}"
     new "ハルナ：ホントのことなんです！"
 
-    old "L-Look, we have to tell the Magic Academy or the palace quickly!{#ch11x_ha_012}"
+    old "A-anyway, we need to alert someone at the Academy of Magic or the royal palace right away!{#ch11x_ha_012}"
     new "ハルナ：と、とにかく！いそいで魔法学院か王宮の人に知らせないと！"
 
-    old "Uh, what's the palace got to do with you?{#ch11x_merchant_004}"
+    old "The p-palace?! Who in the world are you?{#ch11x_merchant_004}"
     new "商人ＭＲ：お、王宮ってアンタなにものなんだい？"
 
     old "Um, well…{#ch11x_ha_013}"
     new "ハルナ：ええと、それは……。"
 
-    old "If I take someone of unclear standing to the nobility, my head'll be on the line.{#ch11x_merchant_005}"
+    old "If I take some girl I know nothing about to see the nobles, it'll be my head!{#ch11x_merchant_005}"
     new "商人ＭＲ：身分がはっきりしねえものを貴族のところなんかに連れて行ったら、こっちの首が飛んじまうだよ。"
 
     old "No!{#ch11x_ha_014}"
     new "ハルナ：そんな！"
 
-    old "Come on, get out!{#ch11x_merchant_006}"
+    old "Go on, get out of here!{#ch11x_merchant_006}"
     new "商人ＭＲ：さあ、いったいった！"
 
     old "There she is! This way!"
@@ -2868,7 +2868,7 @@ translate japanese strings:
     old "…They found me!{#ch11x_ha_015}"
     new "ハルナ：（……見つかった！）"
 
-    old "W-Well, bye. Mister!{#ch11x_ha_016}"
+    old "W-well, bye, mister!{#ch11x_ha_016}"
     new "ハルナ：じ、じゃあね。おじさん！"
 
     old "H-Hey! Who were those guys?!{#ch11x_merchant_007}"
@@ -2877,7 +2877,7 @@ translate japanese strings:
     old "…Haa, haa, haa.{#ch11x_ha_017}"
     new "ハルナ：……ハァハァハァ。"
 
-    old "Help me, Hiragan-kun…{#ch11x_ha_018}"
+    old "Help me, Hiraga-kun…{#ch11x_ha_018}"
     new "ハルナ：（助けて、平賀くん……）"
 
     old "Where… where am I? The slums?{#ch11x_ha_019}"
@@ -2886,10 +2886,10 @@ translate japanese strings:
     old "No one's here…{#ch11x_ha_020}"
     new "ハルナ：（誰もいない……）"
 
-    old "But what's with this dirt and smell…?{#ch11x_ha_021}"
+    old "Ugh, what's with all this filth? And that smell…{#ch11x_ha_021}"
     new "ハルナ：（でも、なんなのよ。この汚さと臭い……）"
 
-    old "…No. It's too dangerous here!{#ch11x_ak_001}"
+    old "…No. It's too dangerous to go any farther!{#ch11x_ak_001}"
     new "アキナ：（……ダメよ。ここはこれ以上は危険！）"
 
     old "…? Did I hear a voice?{#ch11x_ha_022}"
@@ -2904,11 +2904,11 @@ translate japanese strings:
     old "N-No way!{#ch11x_ha_024}"
     new "ハルナ：そ、そんな！"
 
-    old "L-Let's get out of here!{#ch11x_ha_025}"
+    old "I-I've got to get out of here!{#ch11x_ha_025}"
     new "ハルナ：と、とにかくここを離れよう！"
 
 
-    old "They're so persistent!{#ch11x_ha_026}"
+    old "Why won't they give up?!{#ch11x_ha_026}"
     new "ハルナ：ホントにしつこいんだから！"
 
     old "…I have to keep going!{#ch11x_ha_027}"
@@ -2932,22 +2932,22 @@ translate japanese strings:
     old "Eeeek!{#ch11x_ha_031}"
     new "ハルナ：きっ、きゃぁぁぁぁーーーーっっ！"
 
-    old "What was that noise?!{#ch11x_mage_005}"
+    old "What was that scream?!{#ch11x_mage_005}"
     new "魔導士：なんだ、いまの声は！"
 
     old "Ah, there she is! That way! After her!{#ch11x_mage_006}"
     new "魔導士：あ、いたぞ、あっちだ！追え！"
 
-    old "D-Did you see the size of that?! It was a rat! About thirty centimeters!{#ch11x_ha_032}"
+    old "H-how can a rat be that big?! It must've been thirty centimeters long!{#ch11x_ha_032}"
     new "ハルナ：（な、なによ、あの大きさ！ネズミでしょ！３０センチぐらいあったわよ！）"
 
     old "I hate this place!{#ch11x_ha_033}"
     new "ハルナ：（もう、イヤーーっ！こんなところ！）"
 
-    old "It's so far… How far is the Magic Academy?{#ch11x_ha_034}"
+    old "What a long way… How far is it to the Academy of Magic?{#ch11x_ha_034}"
     new "ハルナ：遠い道……。魔法学院までどれくらいあるんだろう？"
 
-    old "No buses or taxis. No bikes either…{#ch11x_ha_035}"
+    old "No buses or taxis. No motorcycles or bicycles either…{#ch11x_ha_035}"
     new "ハルナ：（バスもタクシーもない。バイクや自転車も……）"
 
     old "All I have are my feet… What am I going to do?{#ch11x_ha_036}"
@@ -2959,16 +2959,16 @@ translate japanese strings:
     old "Ah, is that—!{#ch11x_ha_038}"
     new "ハルナ：あ、あれは！"
 
-    old "No! It's Weatherly!{#ch11x_ha_039}"
+    old "Oh no! It's Weatherby-san!{#ch11x_ha_039}"
     new "ハルナ：（いけない！ウェザリーさんだ！）"
 
-    old "She's lying in wait so I can't reach the academy…{#ch11x_ha_040}"
+    old "She's lying in wait to make sure I can't escape toward the Academy of Magic…{#ch11x_ha_040}"
     new "ハルナ：（絶対に魔法学院方面に逃がさないように、待ち伏せしてるのね……）"
 
     old "No. I have to go back…{#ch11x_ha_041}"
     new "ハルナ：ダメ。戻らないと……。"
 
-    old "The main road is too easy for them to find me…{#ch11x_ha_042}"
+    old "They'd spot me too easily on the main road…{#ch11x_ha_042}"
     new "ハルナ：（街道沿いは追っ手に見つかりやすいし……）"
 
     old "No. I have to turn back…{#ch11x_ha_043}"
@@ -2980,10 +2980,10 @@ translate japanese strings:
     old "Ah, someone on horseback…{#ch11x_ha_045}"
     new "ハルナ：（あ、馬に乗ってる人が……）"
 
-    old "Wait, that's Weatherly!{#ch11x_ha_046}"
+    old "Wait, that's Weatherby-san!{#ch11x_ha_046}"
     new "ハルナ：（って、あれはウェザリーさんじゃない！）"
 
-    old "She's cordoned off the area so I can't reach the academy…{#ch11x_ha_047}"
+    old "She's set up a cordon to keep me from escaping toward the Academy of Magic…{#ch11x_ha_047}"
     new "ハルナ：（絶対に魔法学院方面に逃がさないように、非常線を張ってるのね……）"
 
     old "It's no use. I have to go back…{#ch11x_ha_048}"
@@ -3004,13 +3004,13 @@ translate japanese strings:
     old "…No. No food, no hope of rescue. I can't just hide.{#ch11x_ha_053}"
     new "ハルナ：（……ダメだわ。食料もないし、助けがくるアテがないのに隠れているなんて無理）"
 
-    old "…And I have to tell Hiragan-kun who Weatherly really is!{#ch11x_ha_054}"
+    old "…Besides, I have to tell Hiraga-kun who Weatherby-san really is, and fast!{#ch11x_ha_054}"
     new "ハルナ：（……それに、ウェザリーさんの正体を早く平賀くんに伝えないと！）"
 
     old "What should I do?{#ch11x_ha_055}"
     new "ハルナ：（どうしたらいいの？）"
 
-    old "Help me, Hiragan-kun!{#ch11x_ha_056}"
+    old "Help me, Hiraga-kun!{#ch11x_ha_056}"
     new "ハルナ：（助けて、平賀くん！）"
 
     old "…{#ch11x_ha_057}"
@@ -3019,7 +3019,7 @@ translate japanese strings:
     old "…I have to get out of here!{#ch11x_ha_058}"
     new "ハルナ：……とにかく、ここから離れないと！"
 
-    old "I gave her the notebook, but… she seemed distant. Haruna…{#ch11d_s_001}"
+    old "I gave Haruna her notebook back, but… she seemed so distant…{#ch11d_s_001}"
     new "サイト：（目的の手帳は渡せたけどさ……。なんだか、そっけなかったよな。春奈……）"
 
     old "She didn't seem embarrassed, either.{#ch11d_s_002}"
@@ -3028,7 +3028,7 @@ translate japanese strings:
     old "…{#ch11d_ha_silent}"
     new "ハルナ：……。"
 
-    old "Huh? Was that outside the window…?{#ch11d_s_003}"
+    old "Huh? Who was that I just saw outside the window…?{#ch11d_s_003}"
     new "サイト：あれっ？いま窓の外に見えたのは……。"
 
     old "…Haruna?{#ch11d_s_004}"
@@ -3037,46 +3037,46 @@ translate japanese strings:
     old "Ehehe, you found me.{#ch11d_ha_001}"
     new "ハルナ：えへへ、見つかっちゃった。"
 
-    old "You idiot! A girl out in the city at night is dangerous!{#ch11d_s_005}"
+    old "Y-you idiot! It's dangerous for a girl to be out in town at night!{#ch11d_s_005}"
     new "サイト：ば、ばかっ！女の子が夜に街に出てたら危ないだろ！"
 
-    old "I'm coming over there right now!{#ch11d_s_006}"
+    old "I'm coming down!{#ch11d_s_006}"
     new "サイト：いま、そっちにいくから！"
 
-    old "Hey, now. That's careless in the extreme.{#ch11d_s_007}"
+    old "…Jeez, how reckless can she be?{#ch11d_s_007}"
     new "サイト：（……おいおい。無用心にもほどがあるぞ）"
 
     old "Haruna! What are you doing out at this hour!{#ch11d_s_008}"
     new "サイト：春奈！なんでこんな時間に！"
 
-    old "It's Hiragan-kun.{#ch11d_ha_002}"
+    old "Hiraga-kun… It's you.{#ch11d_ha_002}"
     new "ハルナ：平賀くんだ。"
 
-    old "It really is Hiragan-kun! Waaah!{#ch11d_ha_003}"
+    old "It really is you, Hiraga-kun! Waaah!{#ch11d_ha_003}"
     new "ハルナ：ホントに平賀くんだよぉっ！ふぇぇぇぇん。"
 
     old "You really, really came for me!{#ch11d_ha_004}"
     new "ハルナ：ホントに、ホントに来てくれたんだぁ！"
 
-    old "What's wrong with you! Suddenly hugging me!{#ch11d_s_009}"
+    old "Wh-what's wrong?! What's with the sudden hug?!{#ch11d_s_009}"
     new "サイト：ど、どうしたんだよ！いきなり抱きついてきて！"
 
-    old "Did Weatherly do something to you?!{#ch11d_s_010}"
+    old "Did Weatherby do something to you?!{#ch11d_s_010}"
     new "サイト：ウェザリーに何かされたのか！？"
 
     old "…!{#ch11d_ha_005}"
     new "ハルナ：……っ！"
 
-    old "N-No, she didn't. Weatherly-san is… a good person.{#ch11d_ha_006}"
+    old "N-No, she didn't. Weatherby-san is… a good person.{#ch11d_ha_006}"
     new "ハルナ：そ、そんなことないよ。ウェザリーさんは……いい人だよ。"
 
     old "She let me come see you tonight, since it's our last night.{#ch11d_ha_007}"
     new "ハルナ：ちゃんと今日も、最後の夜だからって会わせてくれたんだよ。"
 
-    old "Eh? Our last night?{#ch11d_s_011}"
+    old "Huh? What do you mean, our last night?{#ch11d_s_011}"
     new "サイト：えっ、最後の夜って？"
 
-    old "E-No… I didn't say that, did I? It's nothing…{#ch11d_ha_008}"
+    old "Oh, no… I didn't say that, did I? It's nothing…{#ch11d_ha_008}"
     new "ハルナ：え、ヤダ……。私そんなこと言ってないよ？なんでもないよ……。"
 
     old "I-Is that so…{#ch11d_s_012}"
@@ -3106,10 +3106,10 @@ translate japanese strings:
     old "I see… You did look.{#ch11d_ha_013}"
     new "ハルナ：そっか……。見てくれたんだ。"
 
-    old "Say, I wanted to ask… that photos—why?{#ch11d_s_016}"
+    old "Listen, I wanted to ask you… Why did you keep that photo?{#ch11d_s_016}"
     new "サイト：なあ、聞きたかったんだけどさ。その写真……なんでなんだ？"
 
-    old "What connection could you and I possibly have…{#ch11d_s_017}"
+    old "You and I barely knew each other…{#ch11d_s_017}"
     new "サイト：春奈と俺の接点なんて……。"
 
     old "…Oh, don't you remember?{#ch11d_ha_014}"
@@ -3118,19 +3118,19 @@ translate japanese strings:
     old "…I see. So you don't remember.{#ch11d_ha_015}"
     new "ハルナ：……そっか。それは覚えてくれてはいないんだ。"
 
-    old "Let me tell you an old story. You see, before…{#ch11d_ha_016}"
+    old "Let me tell you a story. A while back…{#ch11d_ha_016}"
     new "ハルナ：昔話をするね。実は前にね……。"
 
-    old "The story Haruna told me was something I'd forgotten too.{#ch11d_s_018}"
+    old "I'd forgotten all about the incident Haruna told me about.{#ch11d_s_018}"
     new "サイト：（春奈から聞いた話は、俺も忘れていたものだった）"
 
-    old "When some high schoolers were bothering her in town, I happened to pass by…{#ch11d_s_019}"
+    old "I was passing by one day when some kids from another high school were harassing Haruna in town…{#ch11d_s_019}"
     new "サイト：（街で春奈が他校の高校生に絡まれて困っていた時、通りがかった俺が……）"
 
-    old "Apparently, helping her—nervous as I was—was how it started.{#ch11d_s_020}"
+    old "I was scared stiff, but I helped her out. Apparently, that's how it all started.{#ch11d_s_020}"
     new "サイト：（おどおどしながらも助けたのが、きっかけだったらしい）"
 
-    old "From then on, she watched over me with affection, she said…{#ch11d_s_021}"
+    old "She says she's had a crush on me ever since…{#ch11d_s_021}"
     new "サイト：（春奈としては、それから好意をもって見ていてくれたというのだが……）"
 
     old "Sorry. All I remember is how scary those high schoolers were.{#ch11d_s_022}"
@@ -3139,34 +3139,34 @@ translate japanese strings:
     old "I thought so. After you chased them off, you were shaking like a leaf.{#ch11d_ha_017}"
     new "ハルナ：たぶん、そうだと思った。追い払ったあと、平賀くんガチガチだったから。"
 
-    old "But that's why I thought you were strong, Hiragan-kun.{#ch11d_ha_018}"
+    old "But that's why I thought you were strong, Hiraga-kun.{#ch11d_ha_018}"
     new "ハルナ：でもね、だから平賀くんは強いなあと思ったの。"
 
-    old "Even after such a fright, you protected me—a complete stranger.{#ch11d_ha_019}"
+    old "You were so scared, but you still stood up for me, even though you barely knew me.{#ch11d_ha_019}"
     new "ハルナ：そんなに怖い思いをしても、ほとんど見ず知らずの私を守ってくれたんだもの。"
 
     old "I'm sorry.{#ch11d_s_023}"
     new "サイト：ごめん。"
 
-    old "That I can't protect you now.{#ch11d_s_024}"
+    old "I can't protect you anymore.{#ch11d_s_024}"
     new "サイト：今、春奈を守ってあげることができなくなって。"
 
-    old "No, you have it hard too, Hiragan-kun. I know.{#ch11d_ha_020}"
+    old "No, you have it hard too, Hiraga-kun. I know.{#ch11d_ha_020}"
     new "ハルナ：ううん、平賀くんも大変だもん。分かってるよ。"
 
-    old "That's right. It can't be helped, can it.{#ch11d_ha_021}"
+    old "Yeah. I guess there's nothing we can do, is there?{#ch11d_ha_021}"
     new "ハルナ：そうだよね。しかたないよね。"
 
     old "Haruna…{#ch11d_s_025}"
     new "サイト：は、春奈……。"
 
-    old "Why don't you come back to the academy? If the troupe's a problem, you can be a maid again.{#ch11d_s_026}"
+    old "Why don't you come back to the Academy? If things aren't working out with the troupe, you could go back to being a maid.{#ch11d_s_026}"
     new "サイト：学院に戻らないか？劇団に問題があるなら、やっぱりメイドでも。"
 
     old "No, it's too late… It's too late. The wheels are already turning.{#ch11d_ha_022}"
     new "ハルナ：ううん、もう遅い……。もう遅いよ。もう歯車は回り始めたの。"
 
-    old "The time Weatherly-san granted us… it's already…{#ch11d_ha_023}"
+    old "The time Weatherby-sama gave me to say goodbye… It's almost…{#ch11d_ha_023}"
     new "ハルナ：ウェザリー様から許してもらったお別れの時間は……もう……。"
 
     old "No, Akina. Don't come out yet…"
@@ -3192,13 +3192,13 @@ translate japanese strings:
     old "When you apologize, I…{#ch11d_ha_030}"
     new "ハルナ：謝られると、私……。"
 
-    old "Truly, about Hiragan-kun… Ugh…{#ch11d_ha_031}"
+    old "I really do… I… Hiraga-kun… Oh…{#ch11d_ha_031}"
     new "ハルナ：本当に、平賀くんのことを……。ううっ……。"
 
     old "No, Akina. Don't come out…{#ch11d_ha_032}"
     new "ハルナ：だめよ、アキナ。出てこないで……。"
 
-    old "Let me have this farewell we were given… at least…{#ch11d_ha_033}"
+    old "We were given this one chance to say goodbye… At least let me…{#ch11d_ha_033}"
     new "ハルナ：せっかくいただいたお別れの時間を……、せめて……。"
 
     old "H-Haruna? What's happened to you?!{#ch11d_s_029}"
@@ -3207,10 +3207,10 @@ translate japanese strings:
     old "I-It's fine. Well then… I'm going…{#ch11d_ha_034}"
     new "ハルナ：だ、大丈夫。それじゃあ私……、行くね……。"
 
-    old "Take care, Hiragan-kun… Bye-bye.{#ch11d_ha_035}"
+    old "Take care, Hiraga-kun… Bye-bye.{#ch11d_ha_035}"
     new "ハルナ：元気でね、平賀くん……。バイバイ。"
 
-    old "W-What? Louise, did you cast a spell!?{#ch12_s_001}"
+    old "W-What was that? Louise, did you cast a spell?!{#ch12_s_001}"
     new "サイト：な、なんだ？ルイズ、魔法使ったのか！？"
 
     old "No! How rude! The explosion was outside!{#ch12_l_001}"
@@ -3219,7 +3219,7 @@ translate japanese strings:
     old "Bang, bang, bang!!!{#ch12_th_001}"
     new "ドンドンドン！！！"
 
-    old "C-Customers! It's war! The war has started!{#ch12_innkeeper_001}"
+    old "E-Everyone! It's war! War's broken out!{#ch12_innkeeper_001}"
     new "宿の主人：お、お客さん！戦争です！戦争が始まりやした！"
 
     old "It's not just explosions—Reconquista soldiers are swarming through the streets!{#ch12_innkeeper_002}"
@@ -3234,10 +3234,10 @@ translate japanese strings:
     old "O-Okay! Let's head for the castle!{#ch12_s_002}"
     new "サイト：お、おうっ！城に向かおうぜ！"
 
-    old "You answered a bit too slowly. You're worried about Haruna, aren't you?{#ch12_l_004}"
+    old "You sound distracted. Are you worried about Haruna?{#ch12_l_004}"
     new "ルイズ：なんか、生返事よ。ハルナが心配なの？"
 
-    old "W-What are you talking about! That's… that's… {#ch12_s_003}"
+    old "W-What are you talking about?! I'm not…{#ch12_s_003}"
     new "サイト：な、何を言うんだよ！そんなこと……。"
 
     old "Hmph, don't lie to me! You hesitated before answering.{#ch12_l_005}"
@@ -3246,10 +3246,10 @@ translate japanese strings:
     old "Lie to your mistress and you'll be punished!{#ch12_l_006}"
     new "ルイズ：ご主人様にウソをつくと、おしおきよ！"
 
-    old "S-Sorry about that…{#ch12_s_004}"
+    old "S-Sowwy…{#ch12_s_004}"
     new "サイト：ご、ごめんなしゃい。"
 
-    old "Fine. You may go save Haruna. I'll allow it, specially.{#ch12_l_007}"
+    old "Fine. Go save Haruna, you stupid dog! Just this once, I'll let you.{#ch12_l_007}"
     new "ルイズ：いいわ。バカ犬はハルナを助けてきなさい！特別に許可してあげる。"
 
     old "…{#ch12_s_005}"
@@ -3258,7 +3258,7 @@ translate japanese strings:
     old "I understand. I owe you one.{#ch12_s_006}"
     new "サイト：分かった。恩に着るよ。"
 
-    old "Don't act cool just because you're a stupid dog!{#ch12_l_008}"
+    old "Don't try to act cool, you stupid dog!{#ch12_l_008}"
     new "ルイズ：バカ犬のクセに格好をつけるんじゃないわよ！"
 
     old "That's so selfish…{#ch12_s_007}"
@@ -3267,13 +3267,13 @@ translate japanese strings:
     old "Come on, what are you dawdling for! Go already.{#ch12_l_009}"
     new "ルイズ：ほら、なにグズグズしてるの！早く行ってきなさい。"
 
-    old "But Louise…{#ch12_s_008}"
+    old "But what about you, Louise…?{#ch12_s_008}"
     new "サイト：でも、ルイズは……。"
 
     old "Hmph, don't underestimate me! I, the third daughter of the La Vallière family…{#ch12_l_010}"
     new "ルイズ：むっ、バカにしないでよね！ラ・ヴァリエール家の三女たるこのわたしが……、"
 
-    old "There's no way I'd fall behind on the battlefield!{#ch12_l_011}"
+    old "Do you really think I'd let anyone get the better of me that easily in battle?!{#ch12_l_011}"
     new "ルイズ：そうやすやすと戦場で遅れをとるハズないでしょう！"
 
     old "All right. Be careful!{#ch12_s_009}"
@@ -3282,7 +3282,7 @@ translate japanese strings:
     old "Don't tell me what to do! You be careful!{#ch12_l_012}"
     new "ルイズ：大きなお世話よ！そっちこそ気をつけなさい！"
 
-    old "T-That's not something you can just tell me!{#ch12_s_010}"
+    old "B-But how can I just leave you like that?!{#ch12_s_010}"
     new "サイト：そ、そんなこといわれても！"
 
     old "Then I command you. A mistress's order is absolute!{#ch12_l_013}"
@@ -3303,7 +3303,7 @@ translate japanese strings:
     old "Haa, haa haa…{#ch12_s_014}"
     new "サイト：はぁ、はぁはぁ……。"
 
-    old "Damn, I was so close to the theater…{#ch12_s_015}"
+    old "Damn it, I'm so close to the theater…{#ch12_s_015}"
     new "（ちくしょう、あと少しで劇場なのに……）"
 
     old "…{#ch12_es_001}"
@@ -3315,10 +3315,10 @@ translate japanese strings:
     old "Get out of my wayyy!{#ch12_s_017}"
     new "サイト：てめえらそこをどけぇぇぇっ！"
 
-    old "Cough, cough—shells falling near the palace!?{#ch12_l_015}"
+    old "Cough, cough! They're shelling the area right by the palace?!{#ch12_l_015}"
     new "ルイズ：ゲホゲホ、王宮近くまで砲撃ですって！"
 
-    old "This is ridiculous! Why is the shelling reaching all the way here!? They couldn't possibly reach from outside the capital!{#ch12_l_016}"
+    old "You've got to be kidding! How can they hit us all the way over here?! There's no way they could reach us from outside the capital!{#ch12_l_016}"
     new "ルイズ：冗談じゃないわよ。なんでこんなところまで砲撃が来てるの！？都の外からじゃ、とても届かないはずなのに！"
 
     old "Halt. This is the palace!{#ch12_soldier_001}"
@@ -3327,7 +3327,7 @@ translate japanese strings:
     old "It's an emergency. I need to see the Queen immediately…{#ch12_l_017}"
     new "ルイズ：緊急事態よ。女王陛下に至急の取り次ぎを……。"
 
-    old "A mere academy student demanding an audience! Follow the proper procedure.{#ch12_soldier_002}"
+    old "A mere student at the Academy of Magic demanding an audience! Apply through the proper channels.{#ch12_soldier_002}"
     new "味方Ａ：魔法学院の生徒風情が直接謁見を求めるなどと！然るべき手続きをとられて参られよ。"
 
     old "W-What!? Can't you see what's happening!?{#ch12_l_018}"
@@ -3336,7 +3336,7 @@ translate japanese strings:
     old "Precisely because of the situation, we are on high alert!{#ch12_soldier_003}"
     new "味方Ａ：この状況であるからこそ、警戒を密にしているのだ！"
 
-    old "Our duty is not to be flexible, but to enforce the rules.{#ch12_soldier_004}"
+    old "We're here to enforce the rules, not to make exceptions.{#ch12_soldier_004}"
     new "味方Ａ：我々の任務は融通を利かせることではなく、手続きを守らせることにある。"
 
     old "Wah!{#ch12_soldier_005}"
@@ -3348,16 +3348,16 @@ translate japanese strings:
     old "If being an academy student bothers you, I'll give you my name!{#ch12_l_020}"
     new "ルイズ：魔法学院の生徒というのが不満なんだったら、ちゃんと名乗りをあげてあげる！"
 
-    old "Third daughter of Duke La Vallière, Louise Francoise.{#ch12_l_021}"
+    old "Louise Françoise, third daughter of Duke de La Vallière.{#ch12_l_021}"
     new "ルイズ：ラ・ヴァリエール公爵が三女、ルイズ・フランソワーズ。"
 
-    old "I've come on urgent business concerning the Queen's order. …Well? Happy now?{#ch12_l_022}"
+    old "I bring an urgent report on the matter Her Majesty entrusted to me. …Well? Satisfied now?{#ch12_l_022}"
     new "ルイズ：女王陛下ご下命の件につき、火急の報告があり、ここに参上しました。……これでどうよ！"
 
     old "Of the La Vallière family… I-I apologize.{#ch12_soldier_006}"
     new "味方Ａ：ラ・ヴァリエール家の……。し、失礼しました。"
 
-    old "About the Queen's order, well, however…{#ch12_soldier_007}"
+    old "Her Majesty's orders? B-But…{#ch12_soldier_007}"
     new "味方Ａ：女王陛下ご下命の件とは、し、しかし……。"
 
     old "Announce me at once! You do realize this is an emergency! Can't you see the shelling and the fires in the city!?{#ch12_l_023}"
@@ -3369,25 +3369,25 @@ translate japanese strings:
     old "Reporting."
     new "味方Ａ：報告します。"
 
-    old "Third daughter of Duke La Vallière, Louise Francoise.{#ch12_soldier_010}"
+    old "Lady Louise Françoise, third daughter of Duke de La Vallière.{#ch12_soldier_010}"
     new "味方Ａ：ラ・ヴェリエール公爵家三女、ルイズ・フランソワーズ様。"
 
     old "She requests an audience with Her Majesty.{#ch12_soldier_011}"
     new "味方Ａ：女王陛下へのお取り次ぎを求められております。"
 
-    old "Louise? So you came to Tristain. Show her in at once.{#ch12_h_001}"
+    old "Louise? So she's here in Tristania. Show her in at once.{#ch12_h_001}"
     new "アンリエッタ：ルイズが？トリスタニアに来ていたのですね。すぐに通しなさい。"
 
-    old "Your Majesty, an outsider cannot…{#ch12_commander_001}"
+    old "Your Majesty, we can't let outsiders in…{#ch12_commander_001}"
     new "将校：陛下、部外者を入れては……。"
 
     old "It's all right.{#ch12_h_002}"
     new "アンリエッタ：かまいません。"
 
-    old "These are the people I had investigating the bomb-thrower. They may have an important report.{#ch12_h_003}"
+    old "I asked them to investigate the bomber. They may have something important to report.{#ch12_h_003}"
     new "アンリエッタ：わたくしが、爆弾使いについて調べさせていた者達です。何か重要な報告を持ってきたのかもしれません。"
 
-    old "Besides, in this situation they're worth a million allies.{#ch12_h_004}"
+    old "Besides, in a crisis like this, they're worth an army.{#ch12_h_004}"
     new "アンリエッタ：それに、この状況下では百万の味方にも等しいでしょう。"
 
     old "Your Majesty?{#ch12_commander_002}"
@@ -3396,10 +3396,10 @@ translate japanese strings:
     old "Your Highness… Ah!{#ch12_l_024}"
     new "ルイズ：姫さま……あっ！"
 
-    old "Third daughter of the La Vallière family, Louise Francoise, at your service.{#ch12_l_025}"
+    old "Louise Françoise, third daughter of House La Vallière, reporting for duty.{#ch12_l_025}"
     new "ルイズ：ラ・ヴァリエール家三女ルイズ・フランソワーズ、登城いたしました。"
 
-    old "You came, Louise… Oh, where is your familiar?{#ch12_h_005}"
+    old "I'm glad you're here, Louise… Oh, where's your familiar?{#ch12_h_005}"
     new "アンリエッタ：よく来てくれました、ルイズ……。あら、使い魔さんは？"
 
     old "Ah, yes. Saito went into the city to save Haruna.{#ch12_l_026}"
@@ -3414,7 +3414,7 @@ translate japanese strings:
     old "This is a formal war council. Please refrain from idle chatter.{#ch12_commander_003}"
     new "将校：この場は正式の軍議の場です。無駄話は慎しまれたい。"
 
-    old "Oops. I'm sorry.{#ch12_l_028}"
+    old "Ah… My apologies.{#ch12_l_028}"
     new "ルイズ：うっ。申し訳ございません。"
 
     old "Understood. Then continue the report…{#ch12_h_007}"
@@ -3423,22 +3423,22 @@ translate japanese strings:
     old "Yes, ma'am.{#ch12_commander_004}"
     new "将校：はっ。"
 
-    old "At present, starting with the fire at the central market, buildings and bridges have been bombed all over the city…{#ch12_commander_005}"
+    old "It began with the fire at the central market. Since then, buildings and bridges all over the city have been blown up…{#ch12_commander_005}"
     new "将校：現在、中央市場の炎上を皮切りに、市街各所で建築物や橋が爆破……。"
 
-    old "Since then, continuous shelling of the palace has been confirmed from cannon sites hidden around the city.{#ch12_commander_006}"
+    old "The palace has been under constant fire ever since. The enemy appears to have concealed batteries throughout the city.{#ch12_commander_006}"
     new "将校：その後も、市内各地に隠匿されていたと思われる各砲台から、王宮へ継続的な砲撃が確認されています。"
 
-    old "Cannons inside the city? How could they…!{#ch12_h_008}"
+    old "Artillery batteries inside the city? How did they manage that?!{#ch12_h_008}"
     new "アンリエッタ：市内に砲台とはどういうことです？そんなものをどうやって！"
 
-    old "We questioned a captured soldier. They used the recent bombings to…{#ch12_commander_007}"
+    old "According to an enemy soldier who surrendered, the recent bombings gave them the opportunity…{#ch12_commander_007}"
     new "将校：降伏した敵兵を尋問したところ、先日来の爆破事件を利用して……、"
 
-    old "Reconquista sent soldiers into the country disguised as repair workers.{#ch12_commander_008}"
+    old "…to smuggle Reconquista troops into the country disguised as craftsmen hired for the repairs.{#ch12_commander_008}"
     new "将校：レコン・キスタが修復作業の職人に変装させた兵士を国内に送り込んできていたとのこと。"
 
-    old "At the same time, they slipped in among the repair crews and installed many small cannons.{#ch12_commander_009}"
+    old "We believe they set up numerous small batteries under cover of the repairs…{#ch12_commander_009}"
     new "将校：それに併せ、現場の修復に紛れ込み小型の砲台多数を設置していたものと……。"
 
     old "What!?{#ch12_l_029}"
@@ -3459,13 +3459,13 @@ translate japanese strings:
     old "…{#ch12_l_031}"
     new "ルイズ：……。"
 
-    old "T-This is…!{#ch12_h_010}"
+    old "Th-This is…{#ch12_h_010}"
     new "アンリエッタ：こ、これは……。"
 
-    old "Yes. The bombings were set at the positions best suited to shelling the palace.{#ch12_commander_012}"
+    old "Yes. Each bombing site was chosen for the excellent position it offered to shell the palace.{#ch12_commander_012}"
     new "将校：はい。王宮を砲撃するのに最適な位置を選んで、爆破事件が発生しています。"
 
-    old "Remarkable. The bomb-thrower wasn't striking blindly—every incident was calculated.{#ch12_commander_013}"
+    old "Brilliant. The bomber wasn't striking at random. Every attack was planned down to the last detail.{#ch12_commander_013}"
     new "将校：見事なものです。爆弾使いはただ闇雲に爆破をしていたのではなく、計算尽くで事件を起こしていたとは。"
 
     old "Refrain from such remarks.{#ch12_h_011}"
@@ -3474,16 +3474,16 @@ translate japanese strings:
     old "Praising an enemy who uses such cowardly means is unbecoming.{#ch12_h_012}"
     new "アンリエッタ：このような卑怯な手段をとる敵への賞賛はあってはなりません。"
 
-    old "My apologies. Your Majesty.{#ch12_commander_014}"
+    old "My apologies, Your Majesty.{#ch12_commander_014}"
     new "将校：失礼しました。陛下。"
 
     old "We were careless. I had no idea things had gone this far.{#ch12_h_013}"
     new "アンリエッタ：不覚でした。ここまで事態が進んでいたとは。"
 
-    old "So the bomb-thrower's attacks were merely the enemy's first move, weren't they?{#ch12_h_014}"
+    old "So the bombings were just the enemy's opening move, were they?{#ch12_h_014}"
     new "アンリエッタ：爆弾使いの事件は、敵の単なる第一手にすぎなかったということですね。"
 
-    old "In the city, the infiltrated enemy soldiers have begun to move and large-scale street fighting is breaking out.{#ch12_commander_015}"
+    old "We're told the enemy troops who infiltrated Tristania have gone into action. Street fighting is escalating across the city.{#ch12_commander_015}"
     new "将校：トリスタニア市街では潜入していた敵兵が動き出し、大規模な市街戦になりつつあるとのことです。"
 
     old "…{#ch12_l_032}"
@@ -3498,16 +3498,16 @@ translate japanese strings:
     old "I wanted to see you…{#ch12_ha_001}"
     new "ハルナ：会いたかった……。"
 
-    old "…Eh!?{#ch12_s_020}"
+    old "…What?!{#ch12_s_020}"
     new "サイト：……えっ！"
 
-    old "Ufufu…{#ch12_ha_002}"
+    old "Hee hee…{#ch12_ha_002}"
     new "ハルナ：うふふっ……。"
 
     old "W-Wh-wh-wh-wh…{#ch12_s_021}"
     new "サイト：な、ななななな……。"
 
-    old "The one touching my lips right now—could it be…{#ch12_s_022}"
+    old "W-Wait, is that… what I think it is against my lips?{#ch12_s_022}"
     new "（い、いま俺の唇に触れているのは、もしかして……）"
 
     old "Hey, Saito…{#ch12_ha_003}"
@@ -3519,7 +3519,7 @@ translate japanese strings:
     old "…No! This isn't Haruna!{#ch12_s_024}"
     new "（……違う！こいつは春奈じゃないっ！）"
 
-    old "Ufufu. Oh, Saito, what's wrong?{#ch12_ha_004}"
+    old "Hee hee. Why, Saito, what's wrong?{#ch12_ha_004}"
     new "ハルナ：うふふ。あら、サイトどうしたの？"
 
     old "You don't have to be shy, you know?{#ch12_ha_005}"
@@ -3531,7 +3531,7 @@ translate japanese strings:
     old "My, you figured it out?{#ch12_ha_006}"
     new "ハルナ：あら、よく分かったわね？"
 
-    old "Ufufu. You figured it out, didn't you?{#ch12_ha_007}"
+    old "Hee hee. You caught on, didn't you?{#ch12_ha_007}"
     new "ハルナ：うふふ。よく分かったわね？"
 
     old "I wonder… am I really so different from Haruna?{#ch12_ha_008}"
@@ -3543,37 +3543,37 @@ translate japanese strings:
     old "I am Akina…{#ch12_ak_001}"
     new "アキナ：あたしはアキナ……。"
 
-    old "A new personality made for me by Weatherly-sama. Fufu, fufufufu…{#ch12_ak_002}"
+    old "A new personality Weatherby-sama created. Hee hee hee…{#ch12_ak_002}"
     new "アキナ：ウェザリー様に作っていただいた、新しい人格なの。ふふ、ふふふふっ……。"
 
-    old "And I'm the one you all called the 'bomb-thrower' and hunted everywhere!{#ch12_ak_003}"
+    old "And I'm the bomber you've been looking for all this time!{#ch12_ak_003}"
     new "アキナ：そして、おまえ達が『爆弾使い』って呼んでさんざん探し回ってた相手だよ！"
 
     old "Ahahahahahahaha!{#ch12_ak_004}"
     new "アキナ：あはははははははははは！"
 
-    old "J-Joke… I can't laugh at this, Haruna.{#ch12_s_027}"
+    old "S-Stop kidding around, Haruna. This isn't funny.{#ch12_s_027}"
     new "サイト：じょ、冗談はよせよ。春奈、笑えないぜ？"
 
     old "A joke? Ahahaha… Are you an idiot?{#ch12_ak_005}"
     new "アキナ：冗談？あははは……。馬鹿じゃないの？"
 
-    old "How about looking reality in the eye? Saito…{#ch12_ak_006}"
+    old "Why don't you face the facts, Saito?{#ch12_ak_006}"
     new "アキナ：現実をしっかり見たら？サイト……。"
 
     old "T-Tell me you're lying, Haruna!{#ch12_s_028}"
     new "サイト：う、嘘だといってくれよ、春奈！"
 
-    old "If I said it was a lie, would this reality change? Then I'd say it again and again. I am Akina.{#ch12_ak_007}"
+    old "Would it change anything if I said it was a lie? Go on, ask me as many times as you like. I'm Akina.{#ch12_ak_007}"
     new "アキナ：嘘だといったらこの現実は変わるの？だったら何度でも言ってたら？あたしはアキナなの。"
 
-    old "I don't believe it. That the bomb-thrower was Haruna!{#ch12_s_029}"
+    old "I don't believe it! Haruna, the bomber?!{#ch12_s_029}"
     new "サイト：俺は信じない。あの爆弾使いが春奈だったなんて！"
 
     old "Then simply don't believe it.{#ch12_ak_008}"
     new "アキナ：じゃあ、信じなければいいじゃない。"
 
-    old "The bomb-thrower is Akina; Haruna is a pure girl who knows nothing. Ugh, it makes me sick.{#ch12_ak_009}"
+    old "Akina's the bomber, and Haruna's a sweet, innocent girl who doesn't know a thing. Ha! Makes me sick.{#ch12_ak_009}"
     new "アキナ：爆弾使いはアキナで、ハルナは何も知らない清らかな女の子。はっ、反吐が出る。"
 
     old "Stop! Don't say it like that!{#ch12_s_030}"
@@ -3582,7 +3582,7 @@ translate japanese strings:
     old "Shut up. I was made that way!{#ch12_ak_010}"
     new "アキナ：うるさい。あたしはそういう風に作られたんだ！"
 
-    old "Like some happy fairy tale, clicking your heels three times won't take you back to your world.{#ch12_ak_011}"
+    old "This isn't some fairy tale. Clicking your heels three times won't take you home.{#ch12_ak_011}"
     new "アキナ：どこかの幸せな童話のように、かかとを三度鳴らしても元の世界には戻れない。"
 
     old "No one will ever really save us. That's our reality!{#ch12_ak_012}"
@@ -3609,10 +3609,10 @@ translate japanese strings:
     old "T-That's dirty!{#ch12_s_034}"
     new "サイト：ひ、卑怯な！"
 
-    old "Hey, partner. That girl's movements are no joke—watch out.{#ch12_d_001}"
+    old "Hey, partner, watch out. That girl's got some moves!{#ch12_d_001}"
     new "デルフリンガー：おい、相棒。あの娘っ子の体の動き、半端じゃねーぞ、気をつけろ。"
 
-    old "Don't tell me that!{#ch12_s_035}"
+    old "Easy for you to say!{#ch12_s_035}"
     new "サイト：そんなこといわれても！"
 
     old "Don't look at me like that…{#ch12_ha_010}"
@@ -3621,7 +3621,7 @@ translate japanese strings:
     old "Just kidding, ahaha…{#ch12_ak_015}"
     new "アキナ：なんてね、あはは……。"
 
-    old "…! What's this presence!?{#ch12_ak_016}"
+    old "…! What's that I'm sensing?!{#ch12_ak_016}"
     new "アキナ：……っ！なに、この気配！？"
 
     old "Eeeeeek!{#ch12_ak_017}"
@@ -3630,10 +3630,10 @@ translate japanese strings:
     old "W-What the hell!?{#ch12_s_036}"
     new "サイト：な、なんだぁぁぁっ！"
 
-    old "Rushing out to meet Saito without a thought for my own danger… and what are you two playing at!? {#ch12_l_033}"
+    old "I risk my life to come and get Saito, and what do I find…?{#ch12_l_033}"
     new "ルイズ：自分の危険もかえりみず、サイトを迎えに来てみれば……。"
 
-    old "W-What are you two playing at!?{#ch12_l_034}"
+    old "W-Why are you two fooling around together?!{#ch12_l_034}"
     new "ルイズ：な、なな、なにをじゃれあってるのかしら？２人とも？"
 
     old "L-Louise!"
@@ -3645,7 +3645,7 @@ translate japanese strings:
     old "Ow ow ow… What's your problem, Louise! Trying to kill me!?{#ch12_ak_018}"
     new "アキナ：いたたたた……。なにしやがるルイズ！殺すつもりか！"
 
-    old "…? Haruna? What's with that way of speaking?{#ch12_l_035}"
+    old "…? Haruna? What's with that language?{#ch12_l_035}"
     new "ルイズ：……？なによ、ハルナ？その言葉遣いは？"
 
     old "So your goody-two-shoes act was a lie, and this is the real you?{#ch12_l_036}"
@@ -3660,16 +3660,16 @@ translate japanese strings:
     old "What's going on here?{#ch12_l_037}"
     new "ルイズ：どういうことよ？"
 
-    old "Looks like Weatherly's controlling her. She says she's the bomb-thrower.{#ch12_s_039}"
+    old "Looks like Weatherby's controlling her. She says she's the bomber.{#ch12_s_039}"
     new "サイト：ウェザリーに操られてるらしいんだ。爆弾使いは自分だと言ってる。"
 
-    old "What!? So Weatherly's the mastermind!?{#ch12_l_038}"
+    old "What?! So Weatherby's behind all this?!{#ch12_l_038}"
     new "ルイズ：なんですって！じゃあ黒幕はウェザリー！？"
 
-    old "T-Then what was that play all about? Hmph, making fools of us.{#ch12_l_039}"
+    old "Th-Then what was that play all about?! How dare she make fools of us!{#ch12_l_039}"
     new "ルイズ：だ、だったら、あの舞台は何だったのよ。ば、馬鹿にして。"
 
-    old "Don't say Weatherly-sama's name without honorifics. And don't ignore me!{#ch12_ak_021}"
+    old "That's Weatherby-sama to you! And don't you dare ignore me!{#ch12_ak_021}"
     new "アキナ：ウェザリー様を呼び捨てにするな。それに、あたしを無視するな！"
 
     old "Whoa!{#ch12_s_040}"
@@ -3678,7 +3678,7 @@ translate japanese strings:
     old "You said Akina, right? What do you want?{#ch12_l_040}"
     new "ルイズ：アキナって言ったわね？あなたの目的は何！"
 
-    old "I told you, didn't I? Sabotage in Tristain. As the bomb-thrower.{#ch12_ak_022}"
+    old "I told you. I'm the bomber. My job is to wreak havoc in Tristania.{#ch12_ak_022}"
     new "アキナ：言っただろ、トリスタニアでの破壊活動よ。爆弾使いとしてのね。"
 
     old "I was supposed to infiltrate the academy to gather information about its secrets, though…{#ch12_ak_023}"
@@ -3693,16 +3693,16 @@ translate japanese strings:
     old "W-What!?{#ch12_l_042}"
     new "ルイズ：な、なんですって！"
 
-    old "Meeting Saito made Haruna's consciousness stronger and threw off my plans, but…{#ch12_ak_025}"
+    old "But once she met Saito, Haruna started getting stronger, and that threw a wrench in my plans.{#ch12_ak_025}"
     new "アキナ：サイトに出会っちまったせいでハルナの意識が強くなって、いろいろ予定が狂っちまったがね。"
 
     old "This power belongs to the Princess… to the Queen.{#ch12_l_043}"
     new "ルイズ：この力は姫さまの……。女王陛下のものよ。"
 
-    old "For lowly wretches like you to touch it so casually—outrageous!{#ch12_l_044}"
+    old "How dare lowlifes like you even think of laying your hands on it?!{#ch12_l_044}"
     new "ルイズ：あなた達のような下郎がそんな軽々しく触れようなどと、言語道断ね。"
 
-    old "Hmph, how interesting. However polite you act, in the end it's power that decides.{#ch12_ak_026}"
+    old "Hmph, that's rich. Put on all the airs you like. In the end, might makes right.{#ch12_ak_026}"
     new "アキナ：ふん、面白い。お上品ぶっても結局は力で決まるんだよ。"
 
     old "Now, come out!{#ch12_ak_027}"
@@ -3717,16 +3717,16 @@ translate japanese strings:
     old "H-How dare you…!{#ch12_ak_028}"
     new "アキナ：よ、よくも……。"
 
-    old "Fufufu, now do you understand?{#ch12_l_045}"
+    old "Heh heh. Learned your lesson yet?{#ch12_l_045}"
     new "ルイズ：ふふふ、思い知ったかしら？"
 
     old "H-Help me, Hiraga-kun.{#ch12_ha_011}"
     new "ハルナ：た、助けて。平賀くん。"
 
-    old "Another trick to make me think she's Haruna, is it?{#ch12_s_042}"
+    old "Pretending to be Haruna again, are you?{#ch12_s_042}"
     new "サイト：また、春奈のふりをしようという作戦か。"
 
-    old "Stop it, don't come out! I am me!{#ch12_ak_029}"
+    old "Stop it, stay out of this! I'm me!{#ch12_ak_029}"
     new "アキナ：やめろ、出てくるんじゃねぇ！あたしはあたしなんだ！"
 
     old "H-Hiraga-kun…{#ch12_ha_012}"
@@ -3747,16 +3747,16 @@ translate japanese strings:
     old "No! Haruna!{#ch12_s_044}"
     new "サイト：しまった！春奈！"
 
-    old "Damn, I let Akina get away. What a blunder.{#ch12_s_045}"
+    old "Damn it, I let Akina get away. I really blew it.{#ch12_s_045}"
     new "サイト：くそっ、アキナを取り逃がしちまうなんて。なんて大ポカだ。"
 
     old "What was that? Haruna and Akina…?{#ch12_l_047}"
     new "ルイズ：何なのよ。あれは……。ハルナとアキナって？"
 
-    old "Hypnosis. They've implanted a false second personality into her to control and manipulate her.{#ch12_d_002}"
+    old "Hypnotic magic. You plant a second, artificial personality in someone's mind so you can control them.{#ch12_d_002}"
     new "デルフリンガー：催眠魔法だな。人間に仮想の別人格を刷り込んで、その人間を支配し操るんだ。"
 
-    old "And one more thing. The girl's physical abilities are boosted by another suggestion or spell.{#ch12_d_003}"
+    old "And there's more. They've used some other suggestion or spell to make that girl stronger, too.{#ch12_d_003}"
     new "デルフリンガー：それともうひとつ。あの娘は、別の暗示か魔法で肉体能力も強化されてるな。"
 
     old "Unbelievable… Haruna…{#ch12_s_046}"
@@ -3768,10 +3768,10 @@ translate japanese strings:
     old "Still going. It's actually getting more intense, if anything.{#ch12_l_048}"
     new "ルイズ：まだ、続いているわ。むしろ激しさを増していると言ったほうがいいでしょうね。"
 
-    old "Apparently Reconquista used the repair work after the bombings to slip in soldiers and plant cannons…{#ch12_l_049}"
+    old "It seems the Reconquista used the repairs after the bombings as cover to bring in troops and set up batteries…{#ch12_l_049}"
     new "ルイズ：どうやらレコン・キスタは、爆破事件の修復工事を利用して兵士を送りこみ、砲台を仕込むという方法で……。"
 
-    old "—and prepare this attack on Tristain.{#ch12_l_050}"
+    old "That's how they prepared for this attack on Tristania.{#ch12_l_050}"
     new "ルイズ：今回のトリスタニアへの攻撃を準備していたの。"
 
     old "They mean to use the confusion to strike Tristain with the remaining aerial fleet, I'd wager.{#ch12_l_051}"
@@ -3780,13 +3780,13 @@ translate japanese strings:
     old "I hear the fleet has already been spotted heading this way.{#ch12_l_052}"
     new "ルイズ：すでにこちらに向かってくる空中艦隊が確認されているそうよ。"
 
-    old "Then we have to get to the reinforcements fast!{#ch12_s_048}"
+    old "Then we'd better go help them, fast!{#ch12_s_048}"
     new "サイト：じゃあ、早く援軍に向かわないと！"
 
     old "…Yes. About that.{#ch12_l_053}"
     new "ルイズ：……ええ。そのことだけど。"
 
-    old "I got permission from the Princess to use Void magic here in Tristain.{#ch12_l_054}"
+    old "The princess gave me permission to use Void magic here in Tristania.{#ch12_l_054}"
     new "ルイズ：姫さまからこのトリスタニアで虚無の魔法を使用する許可をいただいてきたわ。"
 
     old "I'll drive the fleet back with Void.{#ch12_l_055}"
@@ -3801,10 +3801,10 @@ translate japanese strings:
     old "What do you mean!?{#ch12_s_050}"
     new "サイト：どういうことだよ！"
 
-    old "The Void lineage isn't only Explosion.{#ch12_l_057}"
+    old "I mean Explosion isn't the only Void spell.{#ch12_l_057}"
     new "ルイズ：虚無の系列は、エクスプロージョンだけじゃないってことよ。"
 
-    old "…Indeed. Now that the existence of Void is barely known, we could probably catch the enemy off guard… {#ch12_s_051}"
+    old "She's right. While so few people know about Void magic, we should be able to catch the enemy off guard.{#ch12_s_051}"
     new "（……確かに。虚無の存在がそれほど知られてない今なら、敵の意表を突けるだろうな）"
 
     old "All right, Louise… I mean, mistress, it's in your hands!{#ch12_s_052}"
@@ -3813,10 +3813,10 @@ translate japanese strings:
     old "Good. That's my familiar.{#ch12_l_058}"
     new "ルイズ：よろしい。それでこそわたしの使い魔よ。"
 
-    old "But… it is Louise, isn't it…?{#ch12_s_053}"
+    old "Still… this is Louise we're talking about…{#ch12_s_053}"
     new "（……でも、ルイズだしなあ？）"
 
-    old "What's that worried look for! You're still my familiar, aren't you!? Perhaps you need a punishment right now…{#ch12_l_059}"
+    old "What's with that worried look?! And you call yourself my familiar?! Maybe I should punish you right here and now…{#ch12_l_059}"
     new "ルイズ：なによ、その不安そうな顔は！それでもこのわたしの使い魔なの！今すぐ、お仕置きが必要かしら……。"
 
     old "U-Understood, mistress!{#ch12_s_054}"
@@ -3828,10 +3828,10 @@ translate japanese strings:
     old "All right! Come what may!{#ch12_s_055}"
     new "サイト：分かったよ！なるようになれ！"
 
-    old "Somehow, you don't look convinced, but I think you understood.{#ch12_l_061}"
+    old "I'm not too happy with that answer, but at least you seem to understand.{#ch12_l_061}"
     new "ルイズ：なんか、納得できないけど、分かってもらえたみたいね。"
 
-    old "So where are you casting the spell? I didn't bring the Zero Fighter.{#ch12_s_056}"
+    old "So where are you going to cast it? We don't have the Zero with us.{#ch12_s_056}"
     new "サイト：それで、魔法はどこで仕掛けるんだ？ゼロ戦は持ってきてないぞ。"
 
     old "I've decided.{#ch12_l_062}"
@@ -3846,7 +3846,7 @@ translate japanese strings:
     old "Damn, damn… that Haruna is getting in my way!{#ch12_ak_033}"
     new "アキナ：チクショウチクショウ……。ハルナの奴、邪魔しやがって！"
 
-    old "What good will this do? Stop this foolishness…{#ch12_ha_013}"
+    old "What good will this do? Let's stop this nonsense…{#ch12_ha_013}"
     new "（こんなことをしてどうなるというの。馬鹿なことはやめよう……）"
 
     old "Shut up, shut up!{#ch12_ak_034}"
@@ -3855,13 +3855,13 @@ translate japanese strings:
     old "I'll beat them and take Saito for myself!{#ch12_ak_035}"
     new "アキナ：あたしはあいつらを倒して、サイトを手に入れるんだ！"
 
-    old "It's no use. Even if you do, Hiraga-kun won't change…{#ch12_ha_014}"
+    old "It won't work. Nothing you do will change how Hiraga-kun feels.{#ch12_ha_014}"
     new "（無理よ、そんなことしても平賀くんの気持ちは変わらない）"
 
-    old "Then I'll just have Weatherly-sama tinker with your head.{#ch12_ak_036}"
+    old "Then I'll just have Weatherby-sama mess with his mind.{#ch12_ak_036}"
     new "アキナ：じゃあ。ウェザリー様に頭の中をいじってもらえばいい。"
 
-    old "And I'll have a Saito who only looks at us.{#ch12_ak_037}"
+    old "And there you have it! A Saito who only has eyes for us.{#ch12_ak_037}"
     new "アキナ：あたし達だけを見てくれるサイトの出来上がりだ。"
 
     old "All right. I suppose I can let you show your face once in a while.{#ch12_ak_038}"
@@ -3873,7 +3873,7 @@ translate japanese strings:
     old "Or would you rather watch another woman beside Saito forever?{#ch12_ak_039}"
     new "アキナ：じゃあ、サイトの隣に別の女がいる姿を、ずっと見続ける方がいいのか？"
 
-    old "Someone who isn't me… is there, you know.{#ch12_ak_040}"
+    old "Someone else… someone who isn't me, right there beside him.{#ch12_ak_040}"
     new "アキナ：あたしじゃない誰か、が……、いるんだぞ。"
 
     old "I-It can't be helped. If that's fate…{#ch12_ha_016}"
@@ -3882,13 +3882,13 @@ translate japanese strings:
     old "Hypocrite! Liar! Shut up, shut up!{#ch12_ak_041}"
     new "アキナ：偽善者！うそつき！だまれだまれ！"
 
-    old "I won't have it—no other woman. If it were me… I could have Saito.{#ch12_ak_042}"
+    old "Well, I won't stand for it! I won't let anyone else have him. I could make Saito mine, you know…{#ch12_ak_042}"
     new "アキナ：あたしはいやだ、他の女なんて許さない。あたしだったら……サイトを手に入れられるんだぞ。"
 
     old "He'd hold me in his arms. Only me. Only me.{#ch12_ak_043}"
     new "アキナ：サイトの腕の中で抱きしめてもらえるんだぞ。あたしだけが。あたしだけが。"
 
-    old "Lend me your power, Haruna.{#ch12_ak_044}"
+    old "Help me, Haruna.{#ch12_ak_044}"
     new "アキナ：力を貸すんだ。ハルナ。"
 
     old "Let's beat that Louise and make Saito ours alone.{#ch12_ak_045}"
@@ -3900,7 +3900,7 @@ translate japanese strings:
     old "No! I don't want this! I don't want it at all!{#ch12_ha_018}"
     new "（そんなことは駄目！私はそんなことを望んでいない！）"
 
-    old "Well said. I'm another you. I couldn't lie to myself.{#ch12_ak_046}"
+    old "Oh, please. I'm your other self. Do you really think you can lie to me?{#ch12_ak_046}"
     new "アキナ：よく言うよ。あたしはもう１人のおまえなんだ。あたしに嘘なんかつけるもんか。"
 
     old "No, no… it isn't like that!{#ch12_ha_019}"
@@ -3909,16 +3909,16 @@ translate japanese strings:
     old "For this spell, we need the spot with the best view in the whole castle!{#ch12_l_064}"
     new "ルイズ：今回の魔法のためには、とにかく城で一番見晴らしの良い場所が必要なの！"
 
-    old "And, as last time, Void magic takes time to chant.{#ch12_l_065}"
+    old "And as you saw last time, Void spells take a long time to cast.{#ch12_l_065}"
     new "ルイズ：それに、こないだもそうだったけど、虚無の魔法は詠唱に時間がかかるわ。"
 
-    old "Secure both. Understood?{#ch12_l_066}"
+    old "Make sure I have both a clear view and enough time, got it?{#ch12_l_066}"
     new "ルイズ：両方とも、しっかり確保するのよ！いいわね。"
 
     old "I got it! Leave it to me!{#ch12_s_057}"
     new "サイト：分かってる！任せとけ！"
 
-    old "Still, the castle grounds have turned into a battlefield too. This is rough…{#ch12_s_058}"
+    old "I never thought they'd be fighting inside the castle, too. This won't be easy…{#ch12_s_058}"
     new "（……しかし、城内まで戦場になってるとはな。こいつはきついな）"
 
     old "So this is the rooftop, huh.{#ch12_s_059}"
@@ -3930,7 +3930,7 @@ translate japanese strings:
     old "…You all right!? Saito!{#ch12_l_067}"
     new "ルイズ：……大丈夫！？サイト！"
 
-    old "I-I'm fine, somehow!{#ch12_s_060}"
+    old "I-I'm still in one piece!{#ch12_s_060}"
     new "サイト：な、なんとか大丈夫！"
 
     old "No mercy at all, huh!{#ch12_s_061}"
@@ -3939,10 +3939,10 @@ translate japanese strings:
     old "…{#ch12_ak_047}"
     new "アキナ：……。"
 
-    old "My, what a coincidence… Or should I say, the cast has assembled?{#ch12_w_001}"
+    old "My, what a coincidence… Or should I say the whole cast is here?{#ch12_w_001}"
     new "ウェザリー：あら。奇遇……ね。それとも役者が揃ったというべきかしら？"
 
-    old "I don't know what you plan to do here… but meeting me was your misfortune.{#ch12_w_002}"
+    old "I don't know what you're planning… but it's your bad luck you ran into me.{#ch12_w_002}"
     new "ウェザリー：ここで何をする気かしらないけど……。わたしに会ったのが不幸だったわね。"
 
     old "Haruna!{#ch12_s_062}"
@@ -3954,7 +3954,7 @@ translate japanese strings:
     old "Shut up. Haruna is Haruna!{#ch12_s_063}"
     new "サイト：うるさい、春奈は春奈だ！"
 
-    old "I absolutely will think of something, so wait for me! Haruna! {#ch12_s_064}"
+    old "Hang on, Haruna! I promise I'll find a way!{#ch12_s_064}"
     new "サイト：絶対になんとかするから待ってるんだぞ！春奈！"
 
     old "Akina!{#ch12_s_065}"
@@ -3963,16 +3963,16 @@ translate japanese strings:
     old "W-What, Saito!?{#ch12_ak_049}"
     new "アキナ：な、なんだよ、サイト！"
 
-    old "What's Weatherly to you!? She's only using you!{#ch12_s_066}"
+    old "What's so special about Weatherby?! She's just using you!{#ch12_s_066}"
     new "サイト：ウェザリーがなんだっていうんだ！利用されてるだけじゃないか！"
 
-    old "Stop letting her use you like that. Is there anything good in staying there?{#ch12_s_067}"
+    old "Stop letting her use you like that! What do you get out of siding with her?!{#ch12_s_067}"
     new "サイト：そんなことに利用されるのはやめろよ。そこにいて、なにかいいことなんてあるのかよ！"
 
-    old "Good? What do you know about Weatherly-sama?{#ch12_ak_050}"
+    old "What do I get? What do you know about Weatherby-sama?!{#ch12_ak_050}"
     new "アキナ：いいこと？お前にウェザリー様の何が分かるっていうんだ。"
 
-    old "Weatherly! How could you do this to Haruna…!{#ch12_s_068}"
+    old "Weatherby! How could you do this to Haruna…!{#ch12_s_068}"
     new "サイト：ウェザリー！よくも春奈を……。"
 
     old "It was necessary for this girl to survive.{#ch12_w_003}"
@@ -3981,16 +3981,16 @@ translate japanese strings:
     old "What!?{#ch12_s_069}"
     new "サイト：なんだと！"
 
-    old "Weatherly… Why! For the likes of Reconquista…!{#ch12_s_070}"
+    old "Weatherby… Why would you do all this for the likes of the Reconquista?!{#ch12_s_070}"
     new "サイト：ウェザリー……。なんで、あんなレコン・キスタみたいな奴らのために！"
 
-    old "I have my own circumstances. I won't make excuses.{#ch12_w_004}"
+    old "I have my reasons. I won't make excuses.{#ch12_w_004}"
     new "ウェザリー：こちらにも事情があるの。言い訳なんてしないわ。"
 
-    old "I used Haruna and you by my own will and for my own reasons.{#ch12_w_005}"
+    old "I chose to use Haruna and the rest of you for my own ends.{#ch12_w_005}"
     new "ウェザリー：わたしはわたしの意思と事情でハルナやサイト達を利用したのだからな。"
 
-    old "If you want to stop us, then stop us with your own power!{#ch12_w_006}"
+    old "If you want to stop us, show us you've got the strength to do it!{#ch12_w_006}"
     new "ウェザリー：わたし達を止めたければ、おまえ達の力で止めるがいい！"
 
     old "E-Eii…!{#ch12_ha_020}"
@@ -3999,13 +3999,13 @@ translate japanese strings:
     old "Kyaaaa!{#ch12_w_007}"
     new "ウェザリー：きゃぁぁぁぁっ！"
 
-    old "Heh…?{#ch12_s_071}"
+    old "Huh…?!{#ch12_s_071}"
     new "サイト：へっ……？"
 
     old "A-Aaaa… what did I…? Was that Haruna's doing!?{#ch12_ak_051}"
     new "アキナ：あ、ああああ……あたしは何を……。……ハルナ、ハルナの仕業なの！？"
 
-    old "W-Weatherly!? Did she fall!?{#ch12_l_068}"
+    old "W-Weatherby?! Did she fall?!{#ch12_l_068}"
     new "ルイズ：ウェ、ウェザリーは！？落ちたの？"
 
     old "N-No way. Did she just fall?{#ch12_s_072}"
@@ -4023,16 +4023,16 @@ translate japanese strings:
     old "She caught hold of a bay window just in time!{#ch12_l_069}"
     new "ルイズ：とっさに出窓に捕まったのよ！"
 
-    old "W-Weatherly-sama! Hold on tight!{#ch12_ak_052}"
+    old "W-Weatherby-sama! Hold on tight!{#ch12_ak_052}"
     new "アキナ：ウ、ウェザリー様！しっかり捕まってください。"
 
-    old "So that's how it is… That she can bring her consciousness to the surface… I can't believe it.{#ch12_w_009}"
+    old "So that's it… I can't believe Haruna can still take control…{#ch12_w_009}"
     new "ウェザリー：そうか、そういうことか……。まだ意識を表に出せるなんて……。信じられない。"
 
-    old "Damn, the shock has ruined my spell… Just when I needed it…{#ch12_w_010}"
+    old "Damn it, I'm too shaken up to cast spells properly… Of all times…{#ch12_w_010}"
     new "ウェザリー：くそ、今のショックで、魔法がうまく出せなくなったわ……。こんなときに……。"
 
-    old "I'll put a stronger spell on Haruna later. One that keeps her consciousness under forever…{#ch12_w_011}"
+    old "I'll cast a stronger spell on Haruna later. One that'll keep her from ever resurfacing…{#ch12_w_011}"
     new "ウェザリー：ハルナには、後でもっと強力な術をかけてあげるわ。二度と意識が表に出ないくらいの……。"
 
     old "Like hell you will!{#ch12_s_075}"
@@ -4041,31 +4041,31 @@ translate japanese strings:
     old "You two… brace yourselves!{#ch12_w_012}"
     new "ウェザリー：あなた達……覚悟しなさい！"
 
-    old "Ugh! It's over, is it. Damn, I was so close…{#ch12_w_013}"
+    old "Ugh! Looks like this is it. Damn it, I was so close…{#ch12_w_013}"
     new "ウェザリー：ぐぅっ！これまでみたいね。ちくしょう、あと少しだったのに……。"
 
-    old "Be quiet and let yourself be bound!{#ch12_l_070}"
+    old "Surrender quietly!{#ch12_l_070}"
     new "ルイズ：おとなしく縛につきなさい！"
 
     old "…{#ch12_w_014}"
     new "ウェザリー：……。"
 
-    old "Hah. It seems the roles have reversed, haven't they?{#ch12_w_015}"
+    old "Heh. Looks like we've switched roles since the play.{#ch12_w_015}"
     new "ウェザリー：ふっ。どうも、芝居とは逆の形になったわね。"
 
-    old "Now Saito and the others are chasing, and I'm the one cornered…{#ch12_w_016}"
+    old "This time Saito and his friends are the hunters, and I'm the one they've cornered…{#ch12_w_016}"
     new "ウェザリー：今度はサイト達が追う側で、わたしが追いつめられる側……。"
 
     old "Then I'll play my part as the script demands.{#ch12_w_017}"
     new "ウェザリー：なれば、わたしは台本どおりにことを進めるとしよう。"
 
-    old "Wait, Weatherly!{#ch12_s_076}"
+    old "Wait, Weatherby!{#ch12_s_076}"
     new "サイト：まて、ウェザリー！"
 
     old "Farewell.{#ch12_w_018}"
     new "ウェザリー：さらばだ。"
 
-    old "Weatherly!{#ch12_l_071}"
+    old "Weatherby!{#ch12_l_071}"
     new "ルイズ：ウェザリー！"
 
     old "W-Wait. From this height, she won't survive…{#ch12_s_077}"
@@ -4077,10 +4077,10 @@ translate japanese strings:
     old "…{#ch12_s_078}"
     new "サイト：……。"
 
-    old "Saito, this is a battle too. I'll use the power of Void. Watch Akina, all right?{#ch12_l_072}"
+    old "Saito, that's war. I'm going to use Void magic now. Keep a close eye on Akina.{#ch12_l_072}"
     new "ルイズ：サイト、これも戦いなの。わたし、虚無の力を使うからね。アキナのことちゃんと見てなさい。"
 
-    old "Ah…{#ch12_s_079}"
+    old "Yeah…{#ch12_s_079}"
     new "サイト：ああ……。"
 
     old "Illusion!!"
@@ -4092,16 +4092,16 @@ translate japanese strings:
     old "You don't mean that's an illusion!?{#ch12_s_081}"
     new "サイト：まさか、あれが幻だっていうのか？"
 
-    old "That's right… An entirely false fleet…{#ch12_l_074}"
+    old "That's right… Not one of those ships is real…{#ch12_l_074}"
     new "ルイズ：そうよ……。全て偽りの艦隊……。"
 
-    old "The enemy soldiers are fleeing the cannons one after another.{#ch12_s_082}"
+    old "The enemy soldiers are abandoning their batteries one after another!{#ch12_s_082}"
     new "サイト：敵の兵士が砲台から次々と逃げ出しているぞ。"
 
     old "Thank goodness… This battle is over… at last.{#ch12_l_075}"
     new "ルイズ：良かった……。この戦いも終わり……ね。"
 
-    old "Ah… Louise, get some rest. Void takes a lot of mental energy, doesn't it?{#ch12_s_083}"
+    old "Yeah… Louise, get some rest. Void magic takes a lot of willpower, doesn't it?{#ch12_s_083}"
     new "サイト：ああ……。ルイズ、少し……休め。虚無はたくさん精神力を使うんだろう？"
 
     old "Mm, I will. Phew… I'm a little… tired.{#ch12_l_076}"
@@ -4110,7 +4110,7 @@ translate japanese strings:
     old "Good work… Louise.{#ch12_s_084}"
     new "サイト：お疲れ……ルイズ。"
 
-    old "Phew, being inside a castle really makes my shoulders stiff.{#ch12_s_085}"
+    old "Phew. I can never relax in a castle.{#ch12_s_085}"
     new "サイト：はあ、どうもお城の中っていうのは肩がこっちまうよな。"
 
     old "Well now, I wonder how Haruna's doing? Maybe it's Akina right now.{#ch12_s_086}"
@@ -4119,13 +4119,13 @@ translate japanese strings:
     old "This is confusing.{#ch12_s_087}"
     new "サイト：ややこしいな。"
 
-    old "Officially, Haruna became a palace maid. While acting as Akina's garden keeper, she resumed her maid training…{#ch12_s_088}"
+    old "Haruna's officially a palace attendant now. Between covert assignments as Akina, she's gone back to training as a maid…{#ch12_s_088}"
     new "（正式には王宮の侍女となった春奈は、アキナとしてのお庭番仕事のかたわら、メイド修行を再開して……）"
 
     old "Rumor has it she spends most of her time destroying palace plates and vases…{#ch12_s_089}"
     new "（もっぱら王宮の皿や壺の破壊活動に従事しているという風の噂だ）"
 
-    old "Even the Princess, who laughed at first, is said to be clutching her head lately…{#ch12_s_090}"
+    old "Even the princess is at her wits' end these days, or so I hear. She used to laugh about it…{#ch12_s_090}"
     new "（最初は笑っていたお姫さまも、最近では頭を抱えているらしい……）"
 
     old "Ah, a ponytail… Which means…{#ch12_s_091}"
@@ -4143,25 +4143,25 @@ translate japanese strings:
     old "H-Hey, Saito.{#ch12_ak_055}"
     new "アキナ：よ、よお、サイト。"
 
-    old "You're still wearing that stupid face, aren't you.{#ch12_ak_056}"
+    old "Same old stupid look on your face, I see.{#ch12_ak_056}"
     new "アキナ：あいかわらずバカ面を下げているわね。"
 
     old "W-What's wrong? You're awfully worked up.{#ch12_s_094}"
     new "サイト：ど、どうかしたのか？妙にテンションが高いけど。"
 
-    old "I mean… your way of talking is strange.{#ch12_s_095}"
+    old "Actually… there's something odd about the way she's talking.{#ch12_s_095}"
     new "（と、いうか……、なんかしゃべり方が変だ）"
 
-    old "R-Really? I'm always like this.{#ch12_ak_057}"
+    old "R-Really? I assure you, I always speak this way.{#ch12_ak_057}"
     new "アキナ：そ、そうだっけ？わたしはいつもこんなだけど。"
 
-    old "Huh? You stopped saying 'atashi'?{#ch12_s_096}"
+    old "Huh? Since when do you talk so politely?{#ch12_s_096}"
     new "サイト：あれ？「あたし」っていうのはやめたんだ。"
 
-    old "W-What are you talking about! I'm still me!{#ch12_ak_058}"
+    old "Wh-What the hell are you on about?! I'm still me!{#ch12_ak_058}"
     new "アキナ：な、なに言ってるんだよ！あたしはあたしだよ。"
 
-    old "D-Don't say boring things. I have something important to tell you today!{#ch12_ak_059}"
+    old "Q-Quit nitpicking! I've got something important to tell you!{#ch12_ak_059}"
     new "アキナ：つ、つまんないこと言ってないでさ。今日は大切な話があるんだよ！"
 
     old "Important?{#ch12_s_097}"
@@ -4170,16 +4170,16 @@ translate japanese strings:
     old "T-That's right! Important!{#ch12_ak_060}"
     new "アキナ：そ、そうだよ！大切な話！"
 
-    old "Ouch! If it's important, don't shove me down all of a sudden…{#ch12_s_098}"
+    old "Ow! If you want to talk, why'd you knock me over like that…?{#ch12_s_098}"
     new "サイト：いてっ！大切な話なら、いきなり、押し倒すなよ……。"
 
     old "Akina's body is right against me… Damn. Why is my heart racing…{#ch12_s_099}"
     new "（アキナの体が間近に……。くそっ。なんでドキドキするんだよ）"
 
-    old "Hurry up and propose to Haruna!{#ch12_ak_061}"
+    old "Hurry up and ask for Haruna's hand!{#ch12_ak_061}"
     new "アキナ：はやくハルナに求婚してやれ！"
 
-    old "Ah, propose to…{#ch12_s_100}"
+    old "Oh, ask for her hand…{#ch12_s_100}"
     new "サイト：ああ、求婚を……。"
 
     old "…{#ch12_s_101}"
@@ -4188,19 +4188,19 @@ translate japanese strings:
     old "…{#ch12_s_102}"
     new "サイト：……。………。"
 
-    old "…Kyukon?{#ch12_s_103}"
+    old "…Her hand?{#ch12_s_103}"
     new "サイト：……キュウコン？"
 
-    old "Um, Akina-san? What's a 'Kyukon'?{#ch12_s_104}"
+    old "Um, Akina-san? What do you mean, ask for her hand?{#ch12_s_104}"
     new "サイト：……あの、アキナさん？キュウコンってなんですか？"
 
-    old "W-What's that! It's obvious, isn't it!{#ch12_ak_062}"
+    old "Wh-What do you think I mean?!{#ch12_ak_062}"
     new "アキナ：な、なによ！決まってるでしょう。"
 
-    old "A proposal! A proposal!{#ch12_ak_063}"
+    old "Propose to her! Propose!{#ch12_ak_063}"
     new "アキナ：プロポーズよ、プロポーズ！"
 
-    old "In other words, you're saying 'I love you' to me!{#ch12_ak_064}"
+    old "In other words, you tell me you love me!{#ch12_ak_064}"
     new "アキナ：つまり、あなたがわたしにアイラブユーよ。"
 
     old "…{#ch12_s_105}"
@@ -4212,22 +4212,22 @@ translate japanese strings:
     old "Um, I'm not following the conversation at all…{#ch12_s_107}"
     new "サイト：ええと、話が良く見えないのですけど？"
 
-    old "No, it's not that I don't understand. Akina's still too out there…{#ch12_s_108}"
+    old "Well, I do get it, but… Akina's as wild as ever.{#ch12_s_108}"
     new "（いや、見えないわけじゃないけど。アキナ、相変わらずぶっ飛びすぎだって）"
 
-    old "…Idiot! That's why Louise calls you a stupid dog.{#ch12_ak_065}"
+    old "…You're so dense! No wonder Louise calls you a stupid dog.{#ch12_ak_065}"
     new "アキナ：……鈍感！そんなだからルイズさんにバカ犬って呼ばれるのよ。"
 
     old "All right, listen…{#ch12_ak_066}"
     new "アキナ：いい、あのね……。"
 
-    old "H-Haruna likes Hiraga-kun… I mean, Saito. That's why she's waiting so faithfully.{#ch12_ak_067}"
+    old "H-Haruna likes Hiraga-kun… I mean, Saito. That's why she's been waiting so patiently…{#ch12_ak_067}"
     new "アキナ：ハ、ハルナは平賀くん……じゃなかったサイトのことが好きなの。だから、けなげに待ってるのよ。"
 
-    old "For you… for Saito to propose 'marriage'.{#ch12_ak_068}"
+    old "…for you… for Saito to ask her to marry him.{#ch12_ak_068}"
     new "アキナ：あなたが……サイトが……、『結婚』を申し込んでくれることを。"
 
-    old "T-That's quite a joke.{#ch12_s_109}"
+    old "I-Is this some kind of joke?{#ch12_s_109}"
     new "サイト：そ、それはどういうご冗談で。"
 
     old "…And why marriage all of a sudden?{#ch12_s_110}"
@@ -4245,31 +4245,31 @@ translate japanese strings:
     old "I-It's not like people do that these days…{#ch12_s_112}"
     new "サイト：い、いまどきそんなのって……。"
 
-    old "Haruna said she was a lady before, you know. Maybe she's for real?{#ch12_s_113}"
+    old "Haruna once told me she was from a good family. Was she serious?{#ch12_s_113}"
     new "サイト：春奈って前に、自分のことお嬢さんだって言ってたけど、もしかして本物？"
 
-    old "Something's been off since a while ago…{#ch12_s_114}"
+    old "Hang on, something's been off this whole time…{#ch12_s_114}"
     new "（なんか、さっきから変だぞ？）"
 
-    old "Ah, now that I think of it… Akina or Haruna…{#ch12_s_115}"
+    old "Now that I think about it… Was it Akina or Haruna who…{#ch12_s_115}"
     new "（あれ、そういえば……。アキナだったか春奈だったかが……）"
 
-    old "Like when she broke a precious plate and pretended to switch personalities to cover it up…{#ch12_s_116}"
+    old "…broke an expensive plate and pretended they'd switched places to get out of trouble?{#ch12_s_116}"
     new "（大切なお皿を割ったときにとっさに人格交代のふりをして誤魔化したとか）"
 
-    old "Or when we split sweets and she switched so she'd get two shares…{#ch12_s_117}"
+    old "And at teatime they'd switch places to get two helpings of sweets…{#ch12_s_117}"
     new "（お茶菓子を分けたりするとき、交代して２人分もらってたとか）"
 
-    old "I heard such funny stories from the maids…{#ch12_s_118}"
+    old "The maids told me all sorts of stories like that…{#ch12_s_118}"
     new "（そんな笑い話を侍女の人から聞いたけど）"
 
     old "N-No way…"
     new "サイト：ま、まさか……。"
 
-    old "S-So that really was Haruna's wish?{#ch12_s_120}"
+    old "I-Is that really what Haruna wants?{#ch12_s_120}"
     new "サイト：そ、それって、ホントに春奈の望みなの？"
 
-    old "Maybe it was Akina's…{#ch12_s_121}"
+    old "Or is it what Akina wants…?{#ch12_s_121}"
     new "サイト：もしかしたら、アキナの……。"
 
     old "T-That's not true! Akina may want it too, but so do I!{#ch12_ak_071}"
@@ -4282,17 +4282,17 @@ translate japanese strings:
     old "…{#ch12_ha_022}"
     new "ハルナ：……。"
 
-    old "…T-That's mean! Disguising yourself as me and saying whatever you like!{#ch12_ak_072}"
+    old "…H-How could you?! Pretending to be me and saying whatever you like!{#ch12_ak_072}"
     new "アキナ：……ひ、ひどぉぉぉい！あたしに化けてなにを勝手に！"
 
 
-    old "T-No, just now it was Haruna pretending to be me.{#ch12_ak_073}"
+    old "N-No, you've got it wrong. That was Haruna pretending to be me!{#ch12_ak_073}"
     new "アキナ：ち、違うんだ。今のはハルナがあたしのふりをして。"
 
     old "Hold on, what's going on here!{#ch12_s_124}"
     new "サイト：ちょっと待て、何がどうなってるんだよ！"
 
-    old "This Akina is the real one, right!?{#ch12_s_125}"
+    old "You're really Akina this time, right?!{#ch12_s_125}"
     new "サイト：今度のアキナは本物なんだろうな！"
 
     old "Which one is which!?{#ch12_s_126}"
@@ -4307,7 +4307,7 @@ translate japanese strings:
     old "…{#ch12_ha_023}"
     new "ハルナ：……。"
 
-    old "…Ah, Akina! What are you doing saying such things!{#ch12_ha_024}"
+    old "…Oh, Akina! How could you go behind my back like that?!{#ch12_ha_024}"
     new "ハルナ：……はっ、アキナったら！なに勝手なことやってるのよっ！"
 
     old "…E-Er…?{#ch12_s_129}"
@@ -4316,7 +4316,7 @@ translate japanese strings:
     old "S-Sorry, Hiraga-kun. Akina said something stupid!{#ch12_ha_025}"
     new "ハルナ：ご、ごめんなさい、平賀くん。アキナが勝手なこと言っちゃって！"
 
-    old "A-Akina likes Hiraga-kun too. That's why she said that…{#ch12_ha_026}"
+    old "A-Akina likes you too, Hiraga-kun. That's why she said all that…{#ch12_ha_026}"
     new "ハルナ：ア、アキナも平賀くんのことが好きなの。だからあんなことを……。"
 
     old "I-Is that so…{#ch12_s_130}"
@@ -4328,13 +4328,13 @@ translate japanese strings:
     old "…Who are you really?{#ch12_s_131}"
     new "サイト：……ホントは誰なの？"
 
-    old "Ugh, er… au au… It's Touch.{#ch12_ha_028}"
+    old "Uh, well… um… Your turn!{#ch12_ha_028}"
     new "ハルナ：うっ、ええと……あうあう。……タッチ。"
 
     old "E-Er…{#ch12_ak_074}"
     new "アキナ：え、ええと……。"
 
-    old "…Could it be a third personality, 'Fuyuna'?{#ch12_ak_075}"
+    old "…M-Maybe it was a third personality called Fuyuna?{#ch12_ak_075}"
     new "アキナ：……じ、実は３人目の「冬奈」だったりして？"
 
     old "That's it, that's it!{#ch12_ha_029}"
@@ -4343,10 +4343,10 @@ translate japanese strings:
     old "C-Come on, enough alreadyyy!{#ch12_s_132}"
     new "サイト：い、いいかげんにしろーーっ！"
 
-    old "Honestly, really!{#ch12_s_133}"
+    old "Oh, for crying out loud!{#ch12_s_133}"
     new "サイト：まったく、もう！"
 
-    old "Hey, you two! Sitting next to us, talking about proposals and whatnot…{#ch12_l_077}"
+    old "Hey, you lot! I'm right here, and all I hear is talk of marriage proposals and whatnot…{#ch12_l_077}"
     new "ルイズ：ちょっとあなた達！隣で聞いてれば求婚だのなんだのと……。"
 
     old "Let me tell you, I won't allow that—I'm the stupid dog's mistress!{#ch12_l_078}"
@@ -4358,25 +4358,25 @@ translate japanese strings:
     old "W-What!?{#ch12_ak_076}"
     new "アキナ：な、なによ～～！"
 
-    old "My my, it seems the fight between the women has only just begun.{#ch12_h_015}"
+    old "My, my. It seems the battle for his heart has only just begun.{#ch12_h_015}"
     new "アンリエッタ：あらあら、女の戦いははじまったばかりみたいですね。"
 
     old "Spare me…{#ch12_s_134}"
     new "サイト：勘弁してくださいよ～～。"
 
-    old "Once the enemy loses morale and discipline, their units crumble surprisingly easily…{#ch12_s_135}"
+    old "Once the enemy lost heart and their ranks fell into disarray, their resistance crumbled with surprising ease…{#ch12_s_135}"
     new "（ひとたび士気と統制を失った敵の部隊は呆気ないほどにもろく……）"
 
-    old "The units that tried to escape were suppressed one after another and surrendered.{#ch12_s_136}"
+    old "One unit after another was subdued and surrendered, even those that had managed to escape.{#ch12_s_136}"
     new "（脱出した部隊ともども次々と鎮圧され、降伏していった）"
 
-    old "Thus the conspiracy played out in Tristain lowered its curtain at last, leaving deep scars…{#ch12_s_137}"
+    old "And so the curtain fell, for now, on the plot that had unfolded in Tristania. It left deep scars…{#ch12_s_137}"
     new "（こうして、トリスタニアを舞台にした陰謀劇は、大きな傷跡を残しつつもひとたび幕を下ろし……）"
 
     old "And we regained a temporary peace…{#ch12_s_138}"
     new "（俺達はかりそめながらも平穏な日々を取り戻すことになった）"
 
-    old "The hypnosis on Haruna would take long to undo, so for now the two personalities go on living side by side…{#ch12_s_139}"
+    old "We were told it would take a long time to break the hypnotic spell, so Haruna and Akina would have to share a body for a while.{#ch12_s_139}"
     new "（春奈の催眠魔法を直すには長い時間がかかるとされ、当分、春奈とアキナの二つの人格のまますごすことになった）"
 
     old "Me? At the palace?{#ch12_ha_031}"
@@ -4397,32 +4397,32 @@ translate japanese strings:
     old "You know the situation in this country, don't you?{#ch12_h_018}"
     new "アンリエッタ：この国の現状をご存知ですわね。"
 
-    old "So I'd like to ask for your help. Even if that power wasn't something you sought.{#ch12_h_019}"
+    old "That's why I'd like to ask you to put your powers at our service, even if you never asked for them.{#ch12_h_019}"
     new "アンリエッタ：そこで、あなたの力を貸していただきたいのです。例え、望んで得た力で無いとしても。"
 
     old "B-But, Your Highness…{#ch12_l_079}"
     new "ルイズ：で、でも、姫さま。"
 
-    old "This Akina is… well, she was Weatherly's tool. Is that really all right with you?{#ch12_l_080}"
+    old "But Akina… well, as you said, she was working for Weatherby. Doesn't that concern you?{#ch12_l_080}"
     new "ルイズ：このアキナは……その……、お言葉のとおりウェザリーの手先だった者です。その点はよろしいんですか？"
 
-    old "Miss Weatherly, you say. She was never found after that, I hear. Whether she's alive or dead is unknown.{#ch12_h_020}"
+    old "Miss Weatherby? I understand they never found her. We still don't know whether she's alive.{#ch12_h_020}"
     new "アンリエッタ：ミス・ウェザリーですか。あれから結局見つからず、生死は不明のようですね。"
 
 
-    old "She told me that she, a noblewoman, had suddenly been stripped of her rank by the Kingdom of Tristain.{#ch12_ak_079}"
+    old "Weatherby-sama told me the Kingdom of Tristain had suddenly stripped her of her noble rank.{#ch12_ak_079}"
     new "アキナ：もともと貴族であったウェザリー様はトリステイン王国によって、突然身分を剥奪されたとお話していました。"
 
-    old "Weatherly-sama, whose extraordinary magical talent was recognized by Reconquista…{#ch12_ak_080}"
+    old "The Reconquista recognized Weatherby-sama's extraordinary magical gifts…{#ch12_ak_080}"
     new "アキナ：なみなみならぬ魔法の力をレコン・キスタに認められたウェザリー様は……、"
 
-    old "…promised that in return for this operation's success, her noble rank would be restored.{#ch12_ak_081}"
+    old "…and promised to restore her noble rank if the operation succeeded.{#ch12_ak_081}"
     new "アキナ：今回の作戦の成功と引き換えに、貴族の身分を取り戻してやると……。"
 
-    old "Miss Weatherly didn't understand. That spell of hers, the one that beguiles the hearts of others, is forbidden in this country…{#ch12_h_021}"
+    old "Miss Weatherby failed to understand that the mind-altering spell she used on you is forbidden in this country…{#ch12_h_021}"
     new "アンリエッタ：ミス・ウェザリーは分かっていなかったのです。あなたにも使っていた人の心を惑わす術がこの国では禁忌であり……、"
 
-    old "…and that very taboo was why her rank was taken from her.{#ch12_h_022}"
+    old "…and that she lost her title for breaking that very law.{#ch12_h_022}"
     new "アンリエッタ：その禁忌にふれたのが貴族剥奪の原因であったことを。"
 
     old "…{#ch12_ak_082}"
@@ -4431,13 +4431,13 @@ translate japanese strings:
     old "Understood, Your Majesty. If I'll do, I'll take the job.{#ch12_ak_083}"
     new "アキナ：分かりました、女王陛下。あたしで良ければ引き受けます。"
 
-    old "I thought that maybe I could restore at least a little of Weatherly-sama's honor.{#ch12_ak_084}"
+    old "I thought I might be able to restore some of Weatherby-sama's honor.{#ch12_ak_084}"
     new "アキナ：もしかしたら、ウェザリー様の名誉をあたしが少しでも取り戻せるかもしれない。そう思ったんです。"
 
     old "…Is that so.{#ch12_h_023}"
     new "アンリエッタ：……そうですか。"
 
-    old "Oh, but if you're to work at the castle, you'll have to fix that way of speaking of yours.{#ch12_h_024}"
+    old "Oh, but if you're to serve at court, you'll have to mind your language.{#ch12_h_024}"
     new "アンリエッタ：あら、でも城勤めとなると、その言葉遣いだけは直さないとなりませんね。"
 
     old "Ahahaha… As for manners, I suppose I can leave that to Haruna.{#ch12_ak_085}"
@@ -4458,37 +4458,37 @@ translate japanese strings:
     old "Ah, now that you mention it.{#ch12_l_081}"
     new "ルイズ：あ、そういえば。"
 
-    old "There's no need to worry. She can always study at the palace.{#ch12_h_026}"
+    old "There's no need to worry. She can learn here at the palace.{#ch12_h_026}"
     new "アンリエッタ：別に気にせずともかまいません。王宮で勉強をするつもりでもよいでしょう。"
 
-    old "I'll tell the maids to overlook a few small inconveniences…{#ch12_h_027}"
+    old "I'll ask the maids to turn a blind eye to a few little mishaps…{#ch12_h_027}"
     new "アンリエッタ：わたくしから侍女に、少々の不都合には目をつぶるように言っておきましょう……。"
 
-    old "I hope it's all right… I just hope the Princess won't regret this…{#ch12_s_144}"
+    old "Is that really a good idea? I hope the princess doesn't regret it…{#ch12_s_144}"
     new "（……大丈夫かな？お姫さま、後悔することにならなけりゃいいけど）"
 
-    old "Ah, let it be… Overthinking it means I lose, right?{#ch12_s_145}"
+    old "Oh, well… Better not think too hard about it.{#ch12_s_145}"
     new "（ま、いいか……。深く考えたら負けだよな）"
 
     old "Still, even with hypnosis, how did Haruna suddenly become a first-class terrorist?{#ch12_s_146}"
     new "（そういえば、いくら催眠術だからって、なんで春奈はいきなり一流のテロリストになれたんだろう？）"
 
-    old "Maybe, for all I know, she was into guns and weapons or something?{#ch12_s_147}"
+    old "Maybe she's secretly a weapons nut?{#ch12_s_147}"
     new "（もしかしてああ見えて、春奈は銃とか兵器のマニアだったとか？）"
 
-    old "Saito, that face means you're thinking something rude.{#ch12_ak_086}"
+    old "Saito, I can tell by that look on your face you're thinking something rude.{#ch12_ak_086}"
     new "アキナ：サイト、その顔は失礼なことを考えてる顔だね。"
 
     old "Ugh, how did she know? Akina's too sharp.{#ch12_s_148}"
     new "（……うっ、なんで分かったんだろう。鋭すぎるぞ、アキナ）"
 
-    old "I don't know anything… even though Haruna really can't do housework…{#ch12_s_149}"
+    old "D-Don't blame me later… Haruna really is hopeless at housework.{#ch12_s_149}"
     new "（し、知らないぞ……。実は春奈はぜんぜん家事が苦手だって）"
 
     old "B-By the way, what's going to happen to Haruna and Akina from now on?{#ch12_s_150}"
     new "サイト：そ、そういえば、これからの春奈とアキナの２人はどうなるんでしょう？"
 
-    old "The court healer says there are few cases like this, so she can't say for certain…{#ch12_h_028}"
+    old "The court healer says cases like this are too rare to make a definite prognosis…{#ch12_h_028}"
     new "アンリエッタ：宮廷治療士が言うには、症例が少ないのでなんともいえないそうですが、"
 
     old "But she should recover little by little, given time.{#ch12_h_029}"
@@ -4506,13 +4506,13 @@ translate japanese strings:
     old "D-Don't worry about it!{#ch12_s_152}"
     new "サイト：き、気にすんなって！"
 
-    old "But it'll get lonely. Even though it's one person, it feels like losing two.{#ch12_s_153}"
+    old "It's going to be lonely, though. Just one person leaving, and it feels like I'm saying goodbye to two.{#ch12_s_153}"
     new "サイト：でも、寂しくなるな。１人のはずなのに２人分いなくなる感じがして。"
 
-    old "You can meet her whenever you want. It's not far from the academy to Tristain.{#ch12_l_082}"
+    old "You can visit whenever you like. It's not far from the academy to Tristania.{#ch12_l_082}"
     new "ルイズ：逢おうと思えばいつでも逢えるわよ。魔法学院とトリスタニアとの距離だもの。"
 
-    old "T-That's right, isn't it.{#ch12_s_154}"
+    old "Y-Yeah, you're right.{#ch12_s_154}"
     new "サイト：そ、そうだよな。"
 
     old "Then, it's about time…{#ch12_h_030}"
@@ -4527,13 +4527,13 @@ translate japanese strings:
     old "This stupid dog is my familiar for life, you know!{#ch12_l_084}"
     new "ルイズ：このバカ犬は、一生わたしの使い魔だからね！"
 
-    old "W-What are you saying all of a sudden.{#ch12_s_155}"
+    old "Wh-Where did that come from?{#ch12_s_155}"
     new "サイト：い、いきなり何言ってんだ。"
 
-    old "This much I have to make clear.{#ch12_l_085}"
+    old "I just wanted to make that clear.{#ch12_l_085}"
     new "ルイズ：これだけは、はっきりさせておかないとね。"
 
-    old "But this has nothing to do with romance!{#ch12_ha_034}"
+    old "But that has nothing to do with who he falls in love with!{#ch12_ha_034}"
     new "ハルナ：でも、恋愛は関係ないですよ！"
 
     old "Eh?{#ch12_l_086}"
@@ -4545,19 +4545,19 @@ translate japanese strings:
     old "Sigh… Give me a break already…{#ch12_s_156}"
     new "サイト：はぁ……。もう勘弁してくれよ……。"
 
-    old "Several days have passed since the play ended. Still no trace of the bomb-thrower…{#ch13_s_001}"
+    old "Several days have passed since the play ended. Still no trace of the bomber…{#ch13_s_001}"
     new "（演劇が終わってから、かれこれ数日。爆弾使いの手がかりは依然として、得られなかった）"
 
-    old "I keep investigating, but I can't get any solid leads. Louise is in a bad mood too…{#ch13_s_002}"
+    old "I'm still investigating, but I haven't found a single solid lead. Louise is getting cranky, too…{#ch13_s_002}"
     new "（調査は続けてるんだけど、どうにも有力な情報を得られない。ルイズも機嫌が悪くなってる……）"
 
     old "How long is this going to last…?{#ch13_s_003}"
     new "（しかし、いつまでこの状態が続くんだろう……）"
 
-    old "Welcome home, Miss Valliere. Saito-san.{#ch13_si_001}"
+    old "Welcome back, Miss Vallière. Welcome back, Saito-san.{#ch13_si_001}"
     new "シエスタ：お帰りなさいませ。ミス・ヴァリエール。サイトさん。"
 
-    old "Sigh… No luck again today.{#ch13_l_001}"
+    old "Oh, it's no use. Nothing to show for today, either.{#ch13_l_001}"
     new "ルイズ：はぁ……、ダメね。今日もロクな収穫は無しよ。"
 
     old "Don't be discouraged. I'll make some tea.{#ch13_si_002}"
@@ -4572,25 +4572,25 @@ translate japanese strings:
     old "How did it go on your end?{#ch13_l_002}"
     new "ルイズ：そっちはどう？"
 
-    old "No luck at all. Judging by that face, same for you?{#ch13_k_002}"
+    old "Not a thing. Judging by your faces, you didn't have much luck either, did you?{#ch13_k_002}"
     new "キュルケ：全然ダメね。その顔をみるとそっちも？"
 
-    old "Haa.{#ch13_l_003}"
+    old "Ugh…{#ch13_l_003}"
     new "ルイズ：ハァ。"
 
-    old "Ugh, don't make that gloomy face! With that look you'll never get fired up when it counts!{#ch13_k_003}"
+    old "Oh, cheer up! How are you going to get all fired up when it counts if you keep sulking like that?{#ch13_k_003}"
     new "キュルケ：もうっ、シケた顔しないでよ！そんなんじゃ、イザって時に燃え上がれないわよ？"
 
-    old "Kirche is too carefree.{#ch13_l_004}"
+    old "You're just too carefree, Kirche.{#ch13_l_004}"
     new "ルイズ：キュルケが能天気すぎるのよ。"
 
     old "Hmph, what's that!?{#ch13_k_004}"
     new "キュルケ：むっ、なによ！"
 
-    old "Even while we sit here, the bomb-thrower's damage may be spreading.{#ch13_l_005}"
+    old "For all we know, the bomber could be hurting more people while we sit here.{#ch13_l_005}"
     new "ルイズ：こうしてる間にも、爆弾使いの被害が広がってるかもしれないのよ。"
 
-    old "Getting worked up won't help! At this rate you'll never catch them.{#ch13_k_005}"
+    old "And what good will getting worked up do? At this rate you'll never catch the bomber!{#ch13_k_005}"
     new "キュルケ：だからってイライラしててもはじまらないでしょう！そんなんじゃ一生捕まらないわよ。"
 
     old "W-What did you say!?"
@@ -4620,31 +4620,31 @@ translate japanese strings:
     old "Huh?{#ch13_l_008}"
     new "ルイズ：へっ？"
 
-    old "Split into two teams and see who catches the bomb-thrower first. How about a contest?{#ch13_k_008}"
+    old "Why don't we split into two teams and see who can catch the bomber first?{#ch13_k_008}"
     new "キュルケ：２組に分かれて、どちらが先に爆弾使いを捕まえるか……。勝負しない？"
 
     old "Hey now, Kirche.{#ch13_s_008}"
     new "サイト：おいおいキュルケ。"
 
-    old "The loser obeys the winner's orders! How does that sound?{#ch13_k_009}"
+    old "The losers have to do whatever the winners say! What do you think?{#ch13_k_009}"
     new "キュルケ：負けた方は勝った方の命令を聞くこと！それでどうかしら？"
 
-    old "It's a request from the Princess. A contest is improper.{#ch13_l_009}"
+    old "The princess entrusted us with this. We can't turn it into a game!{#ch13_l_009}"
     new "ルイズ：姫さまからの依頼なのよ。勝負ごとなんて不謹慎だわ。"
 
-    old "Oh, come on. Don't they say team competitions improve overall efficiency?{#ch13_k_010}"
+    old "Oh, come on. They say a little competition between teams gets everyone working harder, don't they?{#ch13_k_010}"
     new "キュルケ：いいじゃない。チームごとに勝負したほうが、全体的な効率が良くなるって言うじゃない？"
 
     old "That may be true, but…{#ch13_l_010}"
     new "ルイズ：そういうこともあるかもしれないけど……。"
 
-    old "Haaaaay! Then it's decided! And darling, you're on my team.{#ch13_k_011}"
+    old "All right, it's settled! Darling, you're with me.{#ch13_k_011}"
     new "キュルケ：は～～い！じゃあ、決定ね！で、ダーリンはあたしの組。"
 
     old "W-Wait a moment! Why would he be on your team!?{#ch13_l_011}"
     new "ルイズ：ちょ、ちょっと待ちなさいよ！なんでそうなるのよ！"
 
-    old "My, without darling, are you worried, Louise?{#ch13_k_012}"
+    old "Oh, Louise, are you afraid to go without my darling?{#ch13_k_012}"
     new "キュルケ：あら、ダーリンがいないと、ルイズは不安なの？"
 
     old "T-That's not it at all!{#ch13_l_012}"
@@ -4656,13 +4656,13 @@ translate japanese strings:
     old "Uuu…{#ch13_l_013}"
     new "ルイズ：あううう……。"
 
-    old "T-Then instead! I get to use everyone else!{#ch13_l_014}"
+    old "Th-Then I get everyone else on my team!{#ch13_l_014}"
     new "ルイズ：じ、じゃあそのかわり！他のみんなはわたしが使うわよ！"
 
     old "Sure, fine.{#ch13_k_014}"
     new "キュルケ：ええ、いいわよ。"
 
-    old "F-Fine! If I win, you'll attend class doing handstands!{#ch13_l_015}"
+    old "F-Fine! If I win, you'll have to stand on your hands all through class!{#ch13_l_015}"
     new "ルイズ：わ、分かったわ！わたしが勝ったら、逆立ちをして授業に出てもらうわよ。"
 
     old "Y-You're fine with that? You can still back out now, you know.{#ch13_l_016}"
@@ -4671,7 +4671,7 @@ translate japanese strings:
     old "Sure. In return, if I win…{#ch13_k_015}"
     new "キュルケ：いーわよ。その代わり、あたしが勝った場合は……。"
 
-    old "Let me see… How about you be my maid for a day?{#ch13_k_016}"
+    old "Let's see… How about being my maid for a day?{#ch13_k_016}"
     new "キュルケ：そうねぇ。一日あたしのメイドってどう？"
 
     old "F-Fine! Don't blame me if you regret it!{#ch13_l_017}"
@@ -4680,7 +4680,7 @@ translate japanese strings:
     old "Somehow, things are being decided without me…{#ch13_s_009}"
     new "（なんだか、俺の知らないところで、勝手に物事が決まっていくんだけど……）"
 
-    old "Hey, aren't you going to hear my opinion?{#ch13_s_010}"
+    old "Hey, don't I get a say in this?{#ch13_s_010}"
     new "サイト：おいおい、俺の意見は聞かないのかよ。"
 
     old "Saito… You be quiet for now.{#ch13_l_018}"
@@ -4698,7 +4698,7 @@ translate japanese strings:
     old "Well, kind of… Ahahahaha!{#ch13_s_013}"
     new "サイト：いや、まぁ……。はははははっ。"
 
-    old "Hmph… Even as a familiar, nobody cares about me…{#ch13_s_014}"
+    old "Hmph… I'm her familiar, and no one even pays attention to me…{#ch13_s_014}"
     new "サイト：ふん……。結局使い魔とは言っても、誰も構ってくれないんだ……。"
 
     old "Sulk, sulk…{#ch13_s_015}"
@@ -4722,13 +4722,13 @@ translate japanese strings:
     old "Hey, Louise. Don't drag us into this.{#ch13_g_001}"
     new "ギーシュ：おいおい、ルイズ。ぼく達を巻き込まないでくれよ。"
 
-    old "No complaining. All we have to do is win. Win!{#ch13_l_021}"
+    old "Quit arguing and follow me! We just have to win, that's all!{#ch13_l_021}"
     new "ルイズ：つべこべ言わずについてきなさい。勝てばいいのよ、勝てば。"
 
     old "…{#ch13_t_003}"
     new "タバサ：……。"
 
-    old "Come on, Tabitha too!{#ch13_l_022}"
+    old "Come on, Tabitha, you too!{#ch13_l_022}"
     new "ルイズ：ほら、タバサも来る！"
 
     old "Goodbye.{#ch13_t_004}"
@@ -4737,7 +4737,7 @@ translate japanese strings:
     old "…{#ch13_s_017}"
     new "サイト：……。"
 
-    old "Sigh. Say, Kirche.{#ch13_s_018}"
+    old "Ah… Say, Kirche…{#ch13_s_018}"
     new "サイト：はぁ。なあ、キュルケ。"
 
     old "Why are you teaming up with me?{#ch13_s_019}"
@@ -4770,7 +4770,7 @@ translate japanese strings:
     old "Wait! What about the contest!?{#ch13_s_025}"
     new "サイト：ちょっとまて！勝負はどうするんだよ！"
 
-    old "Panicking won't help. Let's rest like this.{#ch13_s_026}"
+    old "No point rushing. Let's take a break.{#ch13_s_026}"
     new "サイト：あせっても仕方がないし、このまま休んでようぜ。"
 
     old "My, we think alike, darling.{#ch13_k_020}"
@@ -4779,10 +4779,10 @@ translate japanese strings:
     old "I'll take a little nap…{#ch13_k_021}"
     new "キュルケ：あたしは少し昼寝をするけど……、"
 
-    old "Hey… I didn't mean to relax that much…{#ch13_s_027}"
+    old "Hey, I-I didn't mean we should take it quite that easy…{#ch13_s_027}"
     new "サイト：おいおい。そ、そこまでのんびりしようってつもりはなかったんだけど……。"
 
-    old "Let's hold a strategy meeting. Wandering around blindly is inefficient.{#ch13_s_028}"
+    old "Let's talk strategy. There's no point running around blind.{#ch13_s_028}"
     new "サイト：作戦会議でもしようぜ。むやみに動きまわるのも効率が悪いしな。"
 
     old "My, darling. I do have a plan.{#ch13_k_022}"
@@ -4797,7 +4797,7 @@ translate japanese strings:
     old "H-Hey! What do you mean, nap!?{#ch13_s_030}"
     new "サイト：お、おい。お昼寝ってなんだよ！"
 
-    old "It's fine, darling. I have a proper plan. Right?{#ch13_k_024}"
+    old "Relax, darling. I've got it all worked out, okay?{#ch13_k_024}"
     new "キュルケ：大丈夫、ダーリン。ちゃんと考えがあるんだから。ねっ。"
 
     old "W-What plan?{#ch13_s_031}"
@@ -4809,28 +4809,28 @@ translate japanese strings:
     old "You can't do that! If we lose, it's handstands for both of us!{#ch13_s_032}"
     new "サイト：そりゃないだろ？負けたら２人で逆立ちだぜ。"
 
-    old "Goodness, don't panic. I've heard the bomb-thrower often appears at night.{#ch13_k_026}"
+    old "Oh, don't be so impatient. I've heard from plenty of people that the bomber usually shows up at night.{#ch13_k_026}"
     new "キュルケ：もう、あせらないの。爆弾使いは夜に登場することが多いって話を沢山聞いたのよ。"
 
-    old "But the ones we saw were in broad daylight.{#ch13_s_033}"
+    old "But we've only ever run into the bomber in broad daylight.{#ch13_s_033}"
     new "サイト：でも、俺達が会ったのは昼間だけだぜ。"
 
     old "Well, that's the puzzling part, but all the sightings in town were at night.{#ch13_k_027}"
     new "キュルケ：まぁ、そこが疑問といえば、疑問なんだけど、街で目撃されたのは、全部夜なのよ。"
 
-    old "So even if we're walking around, wouldn't narrowing the search to night increase our chances?{#ch13_k_028}"
+    old "So if we're going to patrol the streets anyway, wouldn't we stand a better chance of spotting the bomber at night?{#ch13_k_028}"
     new "キュルケ：だったら、同じ歩き回るにしても、夜に絞って捜査する方が目撃する可能性が高くない？"
 
-    old "I see. Now that you mention it…{#ch13_s_034}"
+    old "Come to think of it, you're right.{#ch13_s_034}"
     new "サイト：なるほど。言われてみれば、確かにそうだな。"
 
     old "You got the plan?{#ch13_k_029}"
     new "キュルケ：作戦、分かってくれた？"
 
-    old "Got it. I'll nap too, to prepare for the night.{#ch13_s_035}"
+    old "Got it. I'd better get some sleep before tonight, too.{#ch13_s_035}"
     new "サイト：分かったよ。俺も夜に備えて昼寝しておくよ。"
 
-    old "By the way? Darling, why don't we sleep together?{#ch13_k_030}"
+    old "By the way, darling… Care to join me for that nap?{#ch13_k_030}"
     new "キュルケ：と・こ・ろで？ダーリン、一緒に寝ない？"
 
     old "Eh, I'll pass.{#ch13_s_036}"
@@ -4839,7 +4839,7 @@ translate japanese strings:
     old "Oh, what a pity.{#ch13_k_031}"
     new "キュルケ：あら、残念。"
 
-    old "…Si! …Saito!{#ch13_l_023}"
+    old "…to! …aito!{#ch13_l_023}"
     new "ルイズ：……ト！…イト！"
 
     old "…Hmm?{#ch13_s_037}"
@@ -4872,7 +4872,7 @@ translate japanese strings:
     old "I see. Louise and the others didn't find anything today either…{#ch13_s_041}"
     new "（そっかー。今日はルイズ達は見つからなかったみたいだな）"
 
-    old "Y-You've all worked hard…{#ch13_s_042}"
+    old "G-Good work, everyone… You must be exhausted.{#ch13_s_042}"
     new "サイト：お、おつかれさま……。みんな大変だったね。"
 
     old "Thanks. But…{#ch13_l_026}"
@@ -4887,7 +4887,7 @@ translate japanese strings:
     old "D-Don't lose heart… There's still time!{#ch13_s_044}"
     new "サイト：き、気を落とさずに……。まだまだ機会はあるさ！"
 
-    old "What, Saito. Don't act superior.{#ch13_l_028}"
+    old "What's with the high and mighty act, Saito?{#ch13_l_028}"
     new "ルイズ：なによ、サイト。偉そうに。"
 
     old "Just watch. I'll win this contest and make you do handstands for a day!{#ch13_l_029}"
@@ -4896,7 +4896,7 @@ translate japanese strings:
     old "W-What!?{#ch13_s_045}"
     new "サイト：な、なんですと！"
 
-    old "Out all day with nothing to show for it—that's no good!{#ch13_s_046}"
+    old "You've been out since noon and you've got nothing to show for it? Come on!{#ch13_s_046}"
     new "サイト：昼からずっと出かけて収穫なしなんて、だめじゃないか！"
 
     old "What! You slept the whole time, Saito! Do you even intend to compete!?{#ch13_l_030}"
@@ -4908,10 +4908,10 @@ translate japanese strings:
     old "Now, now, no shouting. Darling, it's about time we went out.{#ch13_k_033}"
     new "キュルケ：ほーら、騒がないの。ダーリン、そろそろ出かけるわよ。"
 
-    old "G-Going out at this hour, where could you possibly go!?{#ch13_l_031}"
+    old "Wh-Where on earth are you going at this hour!?{#ch13_l_031}"
     new "ルイズ：こ、こんな時間から、いったいどこに出ようっていうのよ！"
 
-    old "Under this beautiful starry sky, a man and a woman go out. Doesn't that pretty much tell you what they'll do?{#ch13_k_034}"
+    old "A man and a woman, out together under a beautiful starry sky… What do you think we're going to do?{#ch13_k_034}"
     new "キュルケ：この美しい星空の下で、男と女が出かける。って言ったら、やることは決まってるでしょ？"
 
     old "H-How filthy!{#ch13_l_032}"
@@ -4923,10 +4923,10 @@ translate japanese strings:
     old "I don't believe you!{#ch13_l_033}"
     new "ルイズ：信用できないわ！"
 
-    old "Goodness, you're such a fool. It's an investigation, an investigation!{#ch13_k_035}"
+    old "Oh, you silly girl! We're going out to investigate!{#ch13_k_035}"
     new "キュルケ：もう、馬鹿ね。捜査よ、捜査！"
 
-    old "We're focusing on the night patrol. They say the bomb-thrower appears more often at night, right?{#ch13_k_036}"
+    old "We've decided to search only at night. Apparently that's when the bomber's most likely to show up, you see?{#ch13_k_036}"
     new "キュルケ：あたし達は夜の捜査に絞ってみたの。なんでも、爆弾使いって、夜のほうが出現率が高いって話よ？"
 
     old "Hmf. I don't believe it.{#ch13_l_034}"
@@ -4950,7 +4950,7 @@ translate japanese strings:
     old "Ugh. Fine.{#ch13_l_036}"
     new "ルイズ：う～。分かったわよ。"
 
-    old "Well then, the adult hour begins. Hee, let's go, darling.{#ch13_k_040}"
+    old "Well, the night's just getting started for us grown-ups. Hehe, shall we, darling?{#ch13_k_040}"
     new "キュルケ：さーて、大人の時間はこれから。うふ、行きましょ、ダーリン。"
 
     old "Y-Yes, ma'am.{#ch13_s_049}"
@@ -4965,7 +4965,7 @@ translate japanese strings:
     old "Now, darling. Where shall we go?{#ch13_k_041}"
     new "キュルケ：さあ、ダーリン。どこに行きましょうか？"
 
-    old "Anybody know anything?{#ch13_s_051}"
+    old "I wonder if anyone here knows anything.{#ch13_s_051}"
     new "サイト：何か、情報を知ってる人いないかな。"
 
     old "Well… Let's ask that soldier over there.{#ch13_k_042}"
@@ -4974,7 +4974,7 @@ translate japanese strings:
     old "Would they tell us that easily? Hey, Kirche!{#ch13_s_052}"
     new "サイト：そんな簡単に教えてくれるかなぁ。って、おい、キュルケ！"
 
-    old "Good evening, soldier. We're with the academy, staying here.{#ch13_k_043}"
+    old "Good evening, soldier. We're from the Academy of Magic. We're staying here.{#ch13_k_043}"
     new "キュルケ：こんばんわ、兵隊さん。ここに滞在してる魔法学院の者ですが。"
 
     old "Yes! What can I do for you?{#ch13_soldier_001}"
@@ -4983,22 +4983,22 @@ translate japanese strings:
     old "I have an errand and must go out, but I'm so scared…{#ch13_k_044}"
     new "キュルケ：あたし、所用があって、外出しなければならないのですけど、怖くて怖くて……。"
 
-    old "My heart's been pounding for a while now. Look, like this…{#ch13_k_045}"
+    old "My heart just won't stop pounding. See how fast it's beating?{#ch13_k_045}"
     new "キュルケ：さっきから、胸がどきどき高鳴っておりますの。ほら、もう、こんなに……。"
 
-    old "Hm, your heart!? That must be frightening indeed!{#ch13_soldier_002}"
+    old "Y-Your heart, ma'am!? You must be terribly frightened!{#ch13_soldier_002}"
     new "味方Ａ：むっ、胸が、でありますかっ！それはさぞご不安なことでしょうっ！"
 
-    old "But don't worry! Under Her Majesty's authority, we'll catch the evildoers!{#ch13_soldier_003}"
+    old "B-But rest assured! In the name of Her Majesty the Queen, we'll bring those scoundrels to justice!{#ch13_soldier_003}"
     new "味方Ａ：ですが、ご、ご安心ください。女王陛下のご威光の下、不逞のやからは我々が捕らえてみせますっ！"
 
-    old "My, how dependable. Have you learned anything about the bomb-thrower?{#ch13_k_046}"
+    old "My, how dependable. Have you learned anything about the bomber?{#ch13_k_046}"
     new "キュルケ：うふ、頼もしい方。爆弾使いについて、何か分かったことはありますの？"
 
     old "W-Well, you see! Actually…!{#ch13_soldier_004}"
     new "味方Ａ：そ、それがですねっ！実は……！"
 
-    old "Oh boy. That soldier is drooling over Kirche…{#ch13_s_053}"
+    old "Oh, boy. Kirche turns on the charm and the guy's practically drooling…{#ch13_s_053}"
     new "（あ～あ。あの兵隊さん、キュルケに迫られて、鼻の下のばしちゃって……）"
 
     old "…Hmm, is that the face I make when Kirche comes on to me…?{#ch13_s_054}"
@@ -5007,19 +5007,19 @@ translate japanese strings:
     old "Thanks, that was helpful.{#ch13_k_047}"
     new "キュルケ：ありがとう、参考になったわ。"
 
-    old "O beautiful lady! After this…{#ch13_soldier_005}"
+    old "Fair lady, might you be free later…?{#ch13_soldier_005}"
     new "味方Ａ：麗しき女性よ。この後……。"
 
-    old "Oh, no. I'm with darling today.{#ch13_k_048}"
+    old "Oh, I'm afraid I can't. I'm with my darling tonight.{#ch13_k_048}"
     new "キュルケ：あら、だめよ。今日はダーリンと一緒なの。"
 
     old "…{#ch13_soldier_006}"
     new "味方Ａ：……。"
 
-    old "Darling, I got the information.{#ch13_k_049}"
+    old "Darling, I got what we needed.{#ch13_k_049}"
     new "キュルケ：ダーリン、情報は取れたわよ。"
 
-    old "Mom, men are sad creatures.{#ch13_s_055}"
+    old "Mom, we men are a pathetic lot.{#ch13_s_055}"
     new "（お母さん、男性は悲しい生き物です）"
 
     old "There's hardly anyone here.{#ch13_s_056}"
@@ -5037,7 +5037,7 @@ translate japanese strings:
     old "…Eh? A cat?{#ch13_s_058}"
     new "（……へ？猫？）"
 
-    old "Oh, is that so, how terrible. By the way, kitty, do you know the bad bomb-thrower?{#ch13_k_051}"
+    old "Oh, is that so, how terrible. By the way, kitty, do you know the bad bomber?{#ch13_k_051}"
     new "キュルケ：あら、そうなの、大変ね。ところで、猫さんは悪い爆弾使いって知ってる？"
 
     old "Fumya…{#ch13_cat_002}"
@@ -5058,13 +5058,13 @@ translate japanese strings:
     old "No, I just… Seeing you talk to a cat is kind of cute.{#ch13_s_062}"
     new "サイト：いや、なんというか……ほら……。猫に話しかけるなんてかわいいなって思って。"
 
-    old "Eh? Really, darling. That's proper information gathering too, you know?{#ch13_k_053}"
+    old "Oh, darling! This is a perfectly good way to gather information, you know!{#ch13_k_053}"
     new "キュルケ：え？もうダーリンったら。これも立派な情報収集よ？"
 
     old "Huh? You understand cat language?{#ch13_s_063}"
     new "サイト：え。キュルケは猫の言葉が分かるの？"
 
-    old "Ufufu. Sort of.{#ch13_k_054}"
+    old "Hehe. More or less.{#ch13_k_054}"
     new "キュルケ：うふふ。なんとなくね。"
 
     old "So this is a fantasy world! I wonder if I can talk to cats too?{#ch13_s_064}"
@@ -5079,7 +5079,7 @@ translate japanese strings:
     old "Eh?{#ch13_k_056}"
     new "キュルケ：えっ？"
 
-    old "Did you see anything suspicious?{#ch13_s_066}"
+    old "Have you seen anyone suspicious?{#ch13_s_066}"
     new "サイト：おまえは何かアヤしい奴を見なかったか？"
 
     old "Funyaa?{#ch13_cat_003}"
@@ -5097,7 +5097,7 @@ translate japanese strings:
     old "O-Oh, I see.{#ch13_k_058}"
     new "キュルケ：あ、あら、そう。"
 
-    old "K-Kirche broke.{#ch13_s_069}"
+    old "K-Kirche's lost it.{#ch13_s_069}"
     new "サイト：キュ、キュルケが壊れた。"
 
     old "W-What!? How rude!{#ch13_k_059}"
@@ -5118,10 +5118,10 @@ translate japanese strings:
     old "Huh?{#ch13_s_071}"
     new "サイト：へ？"
 
-    old "M-Maybe Kirche really does understand cats…?{#ch13_s_072}"
+    old "W-Wait, Kirche, can you really understand cats?{#ch13_s_072}"
     new "サイト：も、もしかして、ホントにキュルケは猫の言葉が分かるのか？"
 
-    old "Maybe, just maybe I do.{#ch13_k_062}"
+    old "I think I get the gist.{#ch13_k_062}"
     new "キュルケ：なんとなくは分かるかも。"
 
     old "Huh?{#ch13_s_073}"
@@ -5139,16 +5139,16 @@ translate japanese strings:
     old "Kirche?{#ch13_s_075}"
     new "サイト：キュルケ？"
 
-    old "…A noble young lady. 'Lend me one light, please.'{#ch13_informant_001}"
+    old "…My lady. 'Could you spare a light?'{#ch13_informant_001}"
     new "情報屋：……貴族のお嬢さま。『１つ火を貸していただきてえ』。"
 
     old "Whoa!{#ch13_s_076}"
     new "サイト：うわっ！"
 
-    old "Oh, 'just one'?{#ch13_k_065}"
+    old "Oh? 'Just one?'{#ch13_k_065}"
     new "キュルケ：あら、『１つでいいの？』"
 
-    old "'…Put two flames together and it becomes a blaze, you see.'{#ch13_informant_002}"
+    old "'…Put two sparks together and you'll have a blaze on your hands.'{#ch13_informant_002}"
     new "情報屋：『……火を２つもあわせれば、炎と燃えあがっちまいまさあ』。"
 
     old "Darling, relax. It's the informant.{#ch13_k_066}"
@@ -5157,7 +5157,7 @@ translate japanese strings:
     old "I can't see where they are…{#ch13_s_077}"
     new "サイト：どこにいるか、分からないんですが……。"
 
-    old "Of course not. They're not amateurs who'd reveal themselves here.{#ch13_k_067}"
+    old "Of course not. He's no amateur. He knows better than to show his face here.{#ch13_k_067}"
     new "キュルケ：そりゃ、そうよ。こんなところで身を明かすほど、素人じゃないわ。"
 
     old "Is that how it works?{#ch13_s_078}"
@@ -5166,10 +5166,10 @@ translate japanese strings:
     old "Here's the report.{#ch13_informant_003}"
     new "情報屋：これ、報告書でさぁ。"
 
-    old "Yes, yes. Certainly. Good work.{#ch13_k_068}"
+    old "All right, I've got it. Good work.{#ch13_k_068}"
     new "キュルケ：はいはい。確かに。ご苦労だったわね。"
 
-    old "Be careful. Those young ladies are being targeted.{#ch13_informant_004}"
+    old "Watch yourselves, ladies. Looks like someone's after you.{#ch13_informant_004}"
     new "情報屋：気をつけてくだせえ。どうもお嬢さん方、狙われてますぜ。"
 
     old "I know. Here's your payment…{#ch13_k_069}"
@@ -5187,10 +5187,10 @@ translate japanese strings:
     old "My, are you worried about me?{#ch13_k_070}"
     new "キュルケ：あら、心配してくれてるの？"
 
-    old "Ufufu, it's fine.{#ch13_k_071}"
+    old "Hehe, we'll be fine.{#ch13_k_071}"
     new "キュルケ：うふふ、大丈夫。"
 
-    old "Nobody can beat the combo of Kirche with a slight fever and darling!{#ch13_k_072}"
+    old "With my darling by my side, no one can beat Kirche the Ardent!{#ch13_k_072}"
     new "キュルケ：この微熱のキュルケとダーリンのコンビに勝てる相手なんていないわよ。"
 
     old "Can you trust them?{#ch13_s_081}"
@@ -5205,7 +5205,7 @@ translate japanese strings:
     old "W-Where did you meet someone like that…?{#ch13_s_083}"
     new "サイト：ど、どこで知り合ったんだ？あんなの……。"
 
-    old "Ufufu… A girl needs her secrets.{#ch13_k_074}"
+    old "Hehe… A girl needs her secrets.{#ch13_k_074}"
     new "キュルケ：うふふ……。女の子には秘密が必要なのよ。"
 
     old "That's not an ordinary girl's secret, is it…?{#ch13_s_084}"
@@ -5223,13 +5223,13 @@ translate japanese strings:
     old "Oh, this fruit is delicious!{#ch13_k_077}"
     new "キュルケ：あら、この果物おいしい！"
 
-    old "Eating fruit all of a sudden…{#ch13_s_086}"
+    old "You just couldn't wait to dig in, huh?{#ch13_s_086}"
     new "サイト：いきなり果物食べてるし。"
 
     old "Weren't we supposed to be investigating!?{#ch13_s_087}"
     new "サイト：調査をするんじゃなかったのかよ！"
 
-    old "Oh, it's fine. It looked delicious. And I got information too.{#ch13_k_078}"
+    old "Oh, why not? It looked delicious. Besides, I picked up a little information, too.{#ch13_k_078}"
     new "キュルケ：あら、いいじゃない、美味しそうだったんだもの。それに情報ももらえたしね。"
 
     old "R-Really?{#ch13_s_088}"
@@ -5247,7 +5247,7 @@ translate japanese strings:
     old "E-Eh, of course.{#ch13_k_080}"
     new "キュルケ：え、ええ、もちろん。"
 
-    old "Like how to tell delicious fruit… or how to catch a boy's eye…{#ch13_k_081}"
+    old "How to pick out the tastiest fruit… How to catch a boy's eye…{#ch13_k_081}"
     new "キュルケ：美味しい果物の見分け方とか……、男の子の気の引き方とか……。"
 
     old "You know? Wrap vegetables in wet paper and they last longer.{#ch13_k_082}"
@@ -5256,13 +5256,13 @@ translate japanese strings:
     old "I don't need that kind of information.{#ch13_s_091}"
     new "サイト：そんな情報は要らないって。"
 
-    old "Really? Well, I suppose market people are well-informed.{#ch13_s_092}"
+    old "Really? All right, let's say the vendors do know what's going on.{#ch13_s_092}"
     new "サイト：本当かぁ？いやまあ、市場の人が情報通だからとして。"
 
-    old "Would they really give you important info for one fruit?{#ch13_s_093}"
+    old "Would they really tell you anything important just because you bought one piece of fruit?{#ch13_s_093}"
     new "サイト：果物ひとつでそんな重要な情報を教えてくれるのか？"
 
-    old "Mm. Well, information at that price.{#ch13_k_083}"
+    old "Well… You get what you pay for.{#ch13_k_083}"
     new "キュルケ：うーん。まぁ、値段相応の情報ね。"
 
     old "But it's fine. This fruit is delicious. Want to try some, darling?{#ch13_k_084}"
@@ -5274,19 +5274,19 @@ translate japanese strings:
     old "Sigh, I'm getting hungry too. I'll take one.{#ch13_s_095}"
     new "サイト：はあ、なんだか俺もお腹がすいてきたな。俺もひとつ貰うか。"
 
-    old "Ufufu. Eating like this, just the two of us, feels like a date.{#ch13_k_085}"
+    old "Hehe. Just the two of us sharing a meal like this… It's almost like a date.{#ch13_k_085}"
     new "キュルケ：うふふ。こうやって２人で食べるとデートみたいね。"
 
     old "N-Now that you mention it… yeah.{#ch13_s_096}"
     new "サイト：そ、そういえば……そうだな。"
 
-    old "Eating in the night city like this…{#ch13_k_086}"
+    old "Out on the town at night, sharing a meal…{#ch13_k_086}"
     new "キュルケ：夜の街で、こうして食事して……。"
 
     old "If it were a lavish meal, maybe.{#ch13_s_097}"
     new "サイト：これが豪華な食事だったら、そうなんだけどね。"
 
-    old "Oh, with darling, anything tastes like the best meal.{#ch13_k_087}"
+    old "Oh, darling, anything tastes like a feast when I'm with you.{#ch13_k_087}"
     new "キュルケ：あら、ダーリンと一緒だったら、どんなものでも、最高の食事に感じるわ。"
 
     old "I'm getting embarrassed…{#ch13_s_098}"
@@ -5319,7 +5319,7 @@ translate japanese strings:
     old "In times like this, you puff out your chest and say you can do it—even if you have to lie.{#ch13_k_092}"
     new "キュルケ：こんなときはウソでもできるって胸を張るの。"
 
-    old "That's the magic that moves you forward. Even fake cheer is still cheer.{#ch13_k_093}"
+    old "That's the magic that keeps you going. Even if you have to put on a brave face, it's a start.{#ch13_k_093}"
     new "キュルケ：それが前に進むための魔法よ。空元気も元気のうちよ。"
 
     old "I guess so.{#ch13_s_103}"
@@ -5349,7 +5349,7 @@ translate japanese strings:
     old "???{#ch13_s_108}"
     new "サイト：？？？"
 
-    old "It's the same for love and for a task. That's why I'm with my darling.{#ch13_k_097}"
+    old "That goes for love as much as for any assignment. That's why I teamed up with you, darling.{#ch13_k_097}"
     new "キュルケ：それは恋も課題も一緒よ。だから、ダーリンと一緒になったのよ。"
 
     old "I don't quite get it, but… as long as I don't give up, things will work out?{#ch13_s_109}"
@@ -5361,7 +5361,7 @@ translate japanese strings:
     old "…{#ch13_s_110}"
     new "サイト：……。"
 
-    old "But, Kirche. Why are you so serious about this case?{#ch13_s_111}"
+    old "Say, Kirche, why are you taking this case so seriously?{#ch13_s_111}"
     new "サイト：でも、キュルケ。どうしてそんなに今回の事件に真剣なんだ？"
 
     old "Serious?{#ch13_k_099}"
@@ -5370,7 +5370,7 @@ translate japanese strings:
     old "I mean… you're not acting like your usual self.{#ch13_s_112}"
     new "サイト：なんつーか、その……。いつものキュルケらしくないというか。"
 
-    old "You see, I hate that bomb-thrower.{#ch13_k_100}"
+    old "You see, I hate that bomber.{#ch13_k_100}"
     new "キュルケ：あたしね、あの爆弾使いが嫌いなの……。"
 
     old "Huh?{#ch13_s_113}"
@@ -5379,16 +5379,16 @@ translate japanese strings:
     old "They see fire only as a tool for destruction. I hate the way they do things.{#ch13_k_101}"
     new "キュルケ：火というものを、単純な破壊の道具としか認識していない。そんな爆弾使い達のやり方が嫌いなの。"
 
-    old "As a mage of the 'fire' attribute… I stake my name — Kirche of the Slight Fever — on it…{#ch13_k_102}"
+    old "As a fire mage… On my honor as Kirche the Ardent…{#ch13_k_102}"
     new "キュルケ：『火』の属性の魔法使いとして……。微熱のキュルケの名に賭けて……。"
 
-    old "…I have to teach them the 'true way to use fire'.{#ch13_k_103}"
+    old "…I'll have to show them what fire is really for.{#ch13_k_103}"
     new "キュルケ：『本当の火の使い方』というものを教えてあげないとね。"
 
-    old "…'The true way to use fire'?{#ch13_s_114}"
+    old "…What fire is really for?{#ch13_s_114}"
     new "（……『本当の火の使い方』？）"
 
-    old "Say, Kirche. What's this 'true way to use fire'?{#ch13_s_115}"
+    old "Say, Kirche, what exactly is fire really for?{#ch13_s_115}"
     new "サイト：なあ、キュルケ。『本当の火の使い方』ってどんなものなんだ？"
 
     old "Mm. Hard to put into words. Once this is over, I'll tell you all about it.{#ch13_k_104}"
@@ -5418,43 +5418,43 @@ translate japanese strings:
     old "…{#ch13_w_001}"
     new "ウェザリー：……。"
 
-    old "Is that… Weatherly-san? Preparing for the next play, maybe?{#ch13_s_119}"
+    old "Is that… Weatherby-san? Preparing for the next play, maybe?{#ch13_s_119}"
     new "サイト：あれは……ウェザリーさん？次の公演の準備でもしてるのかな？"
 
     old "Just as I thought.{#ch13_k_109}"
     new "キュルケ：やっぱりね。"
 
-    old "Just as you thought? Did something happen to Weatherly-san?{#ch13_s_120}"
+    old "Just as you thought? Did something happen to Weatherby-san?{#ch13_s_120}"
     new "サイト：やっぱりって。ウェザリーさんがどうかしたのか？"
 
-    old "Darling… What we were looking for tonight wasn't the bomb-thrower.{#ch13_k_110}"
+    old "Darling… What we were looking for tonight wasn't the bomber.{#ch13_k_110}"
     new "キュルケ：ダーリン……。実は、今夜探していたのは爆弾使いじゃなかったの。"
 
     old "Huh? Then who were we looking for?{#ch13_s_121}"
     new "サイト：え、なんだって？じゃあ、誰を探していたんだよ。"
 
-    old "I was looking for Weatherly.{#ch13_k_111}"
+    old "I was looking for Weatherby.{#ch13_k_111}"
     new "キュルケ：あたしが探していたのは、ウェザリーの行方。"
 
-    old "Weatherly-san's whereabouts…?{#ch13_s_122}"
+    old "You were trying to find Weatherby-san…?{#ch13_s_122}"
     new "サイト：ウェザリーさんの行方……？"
 
     old "Ah, she's heading into the back alley! Darling, let's follow!{#ch13_k_112}"
     new "キュルケ：あ、裏路地に行くわ！ダーリン、追いかけましょ！"
 
-    old "I have no idea what's going on, but for now, follow Kirche…{#ch13_s_123}"
+    old "I've got no idea what's going on, but I'll follow Kirche's lead for now…{#ch13_s_123}"
     new "（何が、なんだかさっぱりだが、今はキュルケに従おう……）"
 
-    old "She's gone… But why Weatherly-san?{#ch13_s_124}"
+    old "She's gone… But why Weatherby-san?{#ch13_s_124}"
     new "サイト：いない……。でも、どうしてウェザリーさんを？"
 
-    old "I'm not sure yet, but Weatherly's been acting very suspicious. Maybe… a spy.{#ch13_k_113}"
+    old "I'm not sure yet, but Weatherby's been acting very suspiciously. She might even be… a spy.{#ch13_k_113}"
     new "キュルケ：まだ確信は無いんだけど、ウェザリーって、かなり怪しい動きをしてるの。もしかすると……スパイかもしれないわ。"
 
     old "Huh!? What was that?{#ch13_s_125}"
     new "サイト：ええっ、なんだって？"
 
-    old "That can't be! Weatherly-san a spy…!{#ch13_s_126}"
+    old "That can't be! Weatherby-san a spy…!{#ch13_s_126}"
     new "サイト：そんなはずはないって！ウェザリーさんがスパイだなんて……。"
 
     old "Can't believe it? Or don't want to?{#ch13_k_114}"
@@ -5463,19 +5463,19 @@ translate japanese strings:
     old "Now that you mention it…{#ch13_s_127}"
     new "サイト：言われてみれば。"
 
-    old "Yes, why didn't I notice sooner.{#ch13_k_115}"
+    old "Yes… How did I miss it for so long?{#ch13_k_115}"
     new "キュルケ：ええ、どうして最初から気づかなかったのかしらね。"
 
-    old "They were so close, I never thought to suspect them.{#ch13_k_116}"
+    old "She was right under our noses. It never occurred to me to suspect her.{#ch13_k_116}"
     new "キュルケ：あまりにも近くにいたから、疑うなんて思いもしなかったのね。"
 
-    old "A spy of what?{#ch13_s_128}"
+    old "Who's she spying for?{#ch13_s_128}"
     new "サイト：スパイって何の？"
 
-    old "I'm not sure, but they may be deeply involved in the bomb-thrower case.{#ch13_k_117}"
+    old "I'm not certain, but she might be up to her neck in this whole bombing affair.{#ch13_k_117}"
     new "キュルケ：確信はないけど、爆弾使いの件に深くからんでるかもしれないの。"
 
-    old "A bomb-thrower's spy?{#ch13_s_129}"
+    old "You mean she's spying for the bomber?{#ch13_s_129}"
     new "サイト：爆弾使いのスパイ？"
 
     old "Well, who knows?{#ch13_k_118}"
@@ -5484,7 +5484,7 @@ translate japanese strings:
     old "A traveling troupe with unclear origins… And they can't even find a lead for an important play.{#ch13_k_119}"
     new "キュルケ：身元の不確かな旅回りの一座……。しかも、重要な劇で主役すら事欠いている。"
 
-    old "Didn't Weatherly-san say there was no one suitable for the lead?{#ch13_s_130}"
+    old "Didn't Weatherby-san say there was no one suitable for the lead?{#ch13_s_130}"
     new "サイト：主役がいないのは、それに合う人がいなかったってウェザリーさんが言ってたろ？"
 
     old "Right. So we went on stage. But what if that was a cover?{#ch13_k_120}"
@@ -5499,10 +5499,10 @@ translate japanese strings:
     old "But I dug around and found one suspicious thing after another.{#ch13_k_122}"
     new "キュルケ：でも、他にも調べてみたら胡散臭い話がぼろぼろと出てきたの。"
 
-    old "I don't know how deep this rat goes, but Weatherly is definitely up to something…{#ch13_k_123}"
+    old "I don't know how big a fish we're dealing with, but Weatherby's definitely up to something…{#ch13_k_123}"
     new "キュルケ：どれほどのネズミかは分からないけど、少なくとも、ウェザリーが怪しい動きをしているのは確かよ……。"
 
-    old "Still, you noticed. We didn't at all.{#ch13_s_132}"
+    old "How did you even notice? The rest of us had no idea.{#ch13_s_132}"
     new "サイト：しかし、良く気がついたな。俺達はぜんぜん分からなかったぞ。"
 
     old "In this town… I can sense fire.{#ch13_k_124}"
@@ -5511,7 +5511,7 @@ translate japanese strings:
     old "Ah, what lovely weather…{#ch13_k_125}"
     new "キュルケ：あ～～、いいお天気……。"
 
-    old "Sigh, you're so carefree.{#ch13_s_133}"
+    old "Honestly, you haven't got a care in the world.{#ch13_s_133}"
     new "サイト：はぁ、呑気なんだから。"
 
     old "W-What's that!?{#ch13_k_126}"
@@ -5520,10 +5520,10 @@ translate japanese strings:
     old "You don't know what Louise will do to us if we lose.{#ch13_s_134}"
     new "サイト：ルイズに負けたら何をされるか分からないんだぜ。"
 
-    old "It's fine. Darling is with me.{#ch13_k_127}"
+    old "It'll be fine. I've got you, darling.{#ch13_k_127}"
     new "キュルケ：大丈夫よ。ダーリンがついてるんだし。"
 
-    old "Yeah, that's what I mean…{#ch13_s_135}"
+    old "No, what I'm saying is…{#ch13_s_135}"
     new "サイト：いや、だから……。"
 
     old "Hey, won't you teach me a game from your country to pass the time?{#ch13_k_128}"
@@ -5535,10 +5535,10 @@ translate japanese strings:
     old "Come on, now's the time for that. We need to relax a little.{#ch13_k_129}"
     new "キュルケ：もう！こんなときだからよ。心にゆとりを持たないとね。"
 
-    old "You can't just spring that on me, you moody girl…{#ch13_s_137}"
+    old "How am I supposed to think of something on the spot? She changes her mind like the wind!{#ch13_s_137}"
     new "（……そんなこと急に言われても、この気分屋！）"
 
-    old "I suppose so. What should we do?{#ch13_s_138}"
+    old "Oh, all right. Let me think of something.{#ch13_s_138}"
     new "サイト：しょうがないなぁ。何か考えますか。"
 
     old "That's the spirit.{#ch13_k_130}"
@@ -5562,7 +5562,7 @@ translate japanese strings:
     old "Huh.{#ch13_k_133}"
     new "キュルケ：へー。"
 
-    old "That said, we're too few for volleyball. Let's practice setting.{#ch13_s_142}"
+    old "Actually, there aren't enough of us for a game. How about we practice setting instead?{#ch13_s_142}"
     new "サイト：とはいったものの……。バレーボールをするには人数が足りないので、トスの練習をしようか。"
 
     old "Setting?{#ch13_k_134}"
@@ -5577,10 +5577,10 @@ translate japanese strings:
     old "Huh. I think I get it.{#ch13_k_135}"
     new "キュルケ：へー。なんとなく分かったわ。"
 
-    old "Here we go! Up!{#ch13_s_145}"
+    old "Ready? Here goes!{#ch13_s_145}"
     new "サイト：いくぞ！よっ！"
 
-    old "Pon!"
+    old "Boing!"
     new "ぽ～～ん！"
 
     old "Eek!{#ch13_k_136}"
@@ -5593,7 +5593,7 @@ translate japanese strings:
     old "Ah, Haruna. Kirche asked me to teach her something to pass the time.{#ch13_s_146}"
     new "サイト：あ、春奈。キュルケに何か暇つぶしはないかって、言われてさ。"
 
-    old "Playing here of all places… I don't know you.{#ch13_ha_004}"
+    old "You sure you should be playing around here? Don't say I didn't warn you.{#ch13_ha_004}"
     new "ハルナ：こんなところで遊んでて、知らないよ。"
 
     old "Louise-san was fuming, saying she'd make you eat pasta doing handstands if she wins.{#ch13_ha_005}"
@@ -5608,7 +5608,7 @@ translate japanese strings:
     old "Really?{#ch13_s_148}"
     new "サイト：本当かよ。"
 
-    old "More importantly, Haruna. Will you practice setting with me?{#ch13_k_138}"
+    old "Say, Haruna, want to practice setting with me?{#ch13_k_138}"
     new "キュルケ：それより、ハルナ。トスの相手をしてくれない？"
 
     old "With darling, I just can't seem to do it.{#ch13_k_139}"
@@ -5617,13 +5617,13 @@ translate japanese strings:
     old "Well, excuse me.{#ch13_s_149}"
     new "サイト：そりゃ、悪かったですね。"
 
-    old "Sure. I wanted to move my body a bit anyway.{#ch13_ha_006}"
+    old "Sure! I was just thinking I could use a little exercise.{#ch13_ha_006}"
     new "ハルナ：うん、いいよ。ちょうど体を動かしたかったところだし。"
 
-    old "Kirche's coordination is great… wait!{#ch13_s_150}"
+    old "Trust Kirche to pick it up so fast… Wait a minute!{#ch13_s_150}"
     new "（さすがキュルケ。運動神経いいよなあ……って！）"
 
-    old "W-What are those two things swaying at Kirche's chest…?{#ch13_s_151}"
+    old "W-What are those two things bouncing around on Kirche's chest…?{#ch13_s_151}"
     new "（な、なんですか、あの……、キュルケの胸でゆれてる二つのモノは？）"
 
     old "Ahahaha. Quite interesting, isn't it?{#ch13_k_140}"
@@ -5633,7 +5633,7 @@ translate japanese strings:
     old "There!{#ch13_ha_007}"
     new "ハルナ：そーれ！"
 
-    old "…A swaying… demonic ball? The charm and the thrill of it…{#ch13_s_152}"
+    old "…Th-That bounce… What a spellbinding pair of…{#ch13_s_152}"
     new "（……ゆ、揺れる……魔球？魅惑と感動の……）"
 
     old "This world is full of danger!{#ch13_s_153}"
@@ -5648,13 +5648,13 @@ translate japanese strings:
     old "Guh!"
     new "サイト：ぐはっ！"
 
-    old "Really, Hiraga-kun. What are you looking at with that red face?{#ch13_ha_008}"
+    old "Honestly, Hiraga-kun, what are you staring at? You're bright red!{#ch13_ha_008}"
     new "ハルナ：もう、平賀くん。顔を真っ赤にして何を見てるの？"
 
-    old "D-Don't guess, Haruna-chan.{#ch13_s_156}"
+    old "P-Please don't hit me with the ball, Haruna…{#ch13_s_156}"
     new "サイト：あ、あてないでください。春奈しゃん。"
 
-    old "I don't know Hiraga-kun anymore.{#ch13_ha_009}"
+    old "That's it, Hiraga-kun. I'm not talking to you.{#ch13_ha_009}"
     new "ハルナ：もう、平賀くんなんて、知らない。"
 
     old "Eeeh. S-Sorry…"
@@ -5671,30 +5671,30 @@ translate japanese strings:
     old "W-Well, er…{#ch13_s_160}"
     new "サイト：え、ええと、そにょ……。"
 
-    old "…Ufufu. Where were you looking?{#ch13_k_144}"
+    old "…Hehe. Where were you looking?{#ch13_k_144}"
     new "キュルケ：……うふふ。どこを見てたの？"
 
-    old "S-Somewhere I can't say…{#ch13_s_161}"
+    old "I-I'd rather not say…{#ch13_s_161}"
     new "サイト：い、いえないばしょです……。"
 
-    old "Hiraga-kun's pervert!{#ch13_ha_010}"
+    old "Hiraga-kun, you pervert!{#ch13_ha_010}"
     new "ハルナ：平賀くんのエッチ！"
 
 
-    old "…Hm? What's with this pressure!?{#ch13_s_163}"
+    old "…Huh? Why do I suddenly feel threatened!?{#ch13_s_163}"
     new "サイト：……ん？なんだこのプレッシャーは！？"
 
     old "…{#ch13_ha_011}"
     new "ハルナ：……。"
 
 
-    old "I don't know.{#ch13_ha_012}"
+    old "I'm done with you.{#ch13_ha_012}"
     new "ハルナ：もう、知らない。"
 
     old "Ouch, I mean…{#ch13_s_165}"
     new "サイト：痛たた、いやその……。"
 
-    old "Kirche-san, shall we play somewhere else? Hiraga-kun keeps looking at strange places.{#ch13_ha_013}"
+    old "Kirche-san, can we play somewhere else? Hiraga-kun keeps staring where he shouldn't.{#ch13_ha_013}"
     new "ハルナ：キュルケさん、別な場所で遊びません？平賀くん、ずっと変なところ見てるし。"
 
     old "Eep…{#ch13_s_166}"
@@ -5724,13 +5724,13 @@ translate japanese strings:
     old "H-How about you?{#ch14_s_002}"
     new "サイト：そ、そっちは？"
 
-    old "I won't tell you. You're my enemy, Saito, aren't you?{#ch14_l_003}"
+    old "I'm not telling. We're rivals, remember, Saito?{#ch14_l_003}"
     new "ルイズ：教えてあげない。サイト、敵なんでしょ？"
 
     old "I-Is that so.{#ch14_s_003}"
     new "サイト：そ、そうですか。"
 
-    old "(Why are you so angry…!)?{#ch14_s_004}"
+    old "Wh-Why is she so mad at me!?{#ch14_s_004}"
     new "（な、なんでそんなに怒ってるんだよ！）"
 
     old "A-Anyway, we need to prepare for the night search…{#ch14_s_005}"
@@ -5751,25 +5751,25 @@ translate japanese strings:
     old "What's wrong, Kirche? You look sleepy.{#ch14_s_008}"
     new "サイト：どうしたんだ、キュルケ。眠そうじゃないか？"
 
-    old "I was reading documents about Weatherly.{#ch14_k_002}"
+    old "I was reading documents about Weatherby.{#ch14_k_002}"
     new "キュルケ：ウェザリーのことを書いた資料を読んでいたのよ。"
 
-    old "About Weatherly?{#ch14_s_009}"
+    old "About Weatherby?{#ch14_s_009}"
     new "サイト：ウェザリーの？"
 
-    old "I got them from a certain source… But…{#ch14_k_003}"
+    old "I had a contact of mine get them for me…{#ch14_k_003}"
     new "キュルケ：ちょっと、ある筋から仕入れてもらったんだけど……。"
 
-    old "Maybe she's not just a rat.{#ch14_k_004}"
+    old "She might be more than just a small-time spy.{#ch14_k_004}"
     new "キュルケ：もしかすると彼女、ただのネズミじゃないかもしれないわね。"
 
-    old "Too much money for a mere traveling actress. And she meets with nobles often—and only ones with shady reputations.{#ch14_k_005}"
+    old "She's got a lot of money for a traveling actress. And she seems to meet with nobles quite often. Only the ones with shady reputations, too.{#ch14_k_005}"
     new "キュルケ：ただの旅役者にしては、資金は豊富。貴族なんかとたびたび接触してるみたい。それも黒い噂のある奴らとばかり。"
 
-    old "Not just a rat, you say?{#ch14_s_010}"
+    old "More than a small-time spy?{#ch14_s_010}"
     new "サイト：ただのネズミじゃないかも、って？"
 
-    old "Maybe she's a bigger rat than the bomb-thrower.{#ch14_k_006}"
+    old "She might be an even bigger fish than the bomber.{#ch14_k_006}"
     new "キュルケ：もしかしたら、爆弾使いよりも、もっと大物のネズミかもね。"
 
     old "J-Just because she visits nobles with bad reputations…{#ch14_s_011}"
@@ -5778,7 +5778,7 @@ translate japanese strings:
     old "That doesn't mean she's doing something bad, does it?{#ch14_s_012}"
     new "サイト：悪いことをしてるわけじゃないだろう？"
 
-    old "I know you want to believe, but we should be wary of Weatherly. She's black as pitch.{#ch14_k_007}"
+    old "I know you want to trust her, darling, but we need to watch out for Weatherby. There's too much evidence against her.{#ch14_k_007}"
     new "キュルケ：ダーリンが信じたいのは分かるけど、ウェザリーについては警戒すべきよ。ここまで真っ黒なんだから。"
 
     old "I know, but…{#ch14_s_013}"
@@ -5793,13 +5793,13 @@ translate japanese strings:
     old "T-That's not it, but…{#ch14_s_015}"
     new "サイト：そ、そんなつもりじゃないけどさ……。"
 
-    old "The bomb-thrower incident. A traveling actress who might be a spy…{#ch14_s_016}"
+    old "All these bombings… A traveling actress who might be a spy…{#ch14_s_016}"
     new "（爆弾使いの騒動。スパイかもしれない旅芸人……）"
 
-    old "What's about to happen in Tristain…?{#ch14_s_017}"
+    old "What's about to happen in Tristania…?{#ch14_s_017}"
     new "（いったい、トリスタニアで何が起きようとしてるんだ？）"
 
-    old "Reconquista lost many of its prized aerial fleet in the last battle, right?{#ch14_k_009}"
+    old "The Reconquista lost a good part of its prized air fleet in the last battle, didn't it?{#ch14_k_009}"
     new "キュルケ：レコン・キスタは、この前の戦いで自慢の空中艦隊の多くが沈められたわよね？"
 
     old "Yeah, but?{#ch14_s_018}"
@@ -5808,13 +5808,13 @@ translate japanese strings:
     old "Of course, the ones who sank them were me and Louise… but it's a secret.{#ch14_s_019}"
     new "（もちろん、沈めたのは俺とルイズだったりするんだけど、これは秘密だしなぁ）"
 
-    old "So Reconquista, now at a disadvantage, changed the form of the war, I think.{#ch14_k_010}"
+    old "I think that put the Reconquista at a disadvantage on the battlefield, so they changed the way they fight.{#ch14_k_010}"
     new "キュルケ：それで、戦場で不利になったレコン・キスタは、戦争の形を変えたと思うの。"
 
-    old "Changed the form of the war?{#ch14_s_020}"
+    old "Changed the way they fight?{#ch14_s_020}"
     new "サイト：戦争の形を変えた？"
 
-    old "They're shaking Tristain from within—sowing confusion with bombings, bribing nobles…{#ch14_k_011}"
+    old "They've started undermining us from within, setting off bombs to throw Tristania into chaos, bribing nobles…{#ch14_k_011}"
     new "キュルケ：トリスタニアを爆破事件で混乱させたり、貴族を買収したり……、内部から揺さぶり始めたってこと。"
 
     old "…{#ch14_s_021}"
@@ -25552,13 +25552,13 @@ translate japanese strings:
     old "Oh? I wasn't teasing him.{#ch9_h_032}"
     new "あら。 / からかってなどいませんよ？"
 
-    old "Goodness. / My partner's in trouble too. {#ch9_d_002}"
+    old "Sheesh. You've got it rough, partner.{#ch9_d_002}"
     new "やれやれ。 / 相棒も難儀だねえ。"
 
-    old "This idiot! / This idiot! / This big idiot!! {#ch9_l_009}"
+    old "You idiot! You idiot! You complete idiot!!{#ch9_l_009}"
     new "このバカっ！ / このバカっ！ / この大バカっ！！"
 
-    old "Oooh! {#ch9_s_062}"
+    old "Noooo!!!{#ch9_s_062}"
     new "のおおぉーっ！！！"
 
     old "Where did the explosion happen?"
@@ -49090,3 +49090,18 @@ translate japanese strings:
 
     old "……{#dupmerge_0019}"
     new "……{#dupmerge_0019}"
+
+    old "So Haruna really was worried…{#ps2_m8049}"
+    new "（やっぱり春奈は悩んでたんだ）"
+
+    old "What am I going to say to her when I find her?{#ps2_m8050}"
+    new "（春奈を見つけて、\n　俺は何て言えばいいんだろう？）"
+
+    old "Careful, partner!{#m_shared_8875}"
+    new "気をつけろ、相棒！"
+
+    old "Weatherby-sama…{#m_shared_8924}"
+    new "ウェザリー様……。"
+
+    old "Oh no! Everyone must be worried about me. I've got to get back!{#split_ch11_ha_019}"
+    new "いけない！\nみんな心配してくれてるんだよね。\n戻らないと！"

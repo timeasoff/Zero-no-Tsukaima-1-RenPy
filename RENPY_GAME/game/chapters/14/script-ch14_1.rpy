@@ -44,7 +44,7 @@ label ch14_1_scene_578:
     # ルイズ：教えてあげない。
     $ show_sprites(("l 1 angry", "s 1"))
     voice "ch14_l_003"
-    l "I won't tell you. You're my enemy, Saito, aren't you?{#ch14_l_003}"
+    l "I'm not telling. We're rivals, remember, Saito?{#ch14_l_003}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、そうですか。  [voice 12912]
@@ -53,7 +53,7 @@ label ch14_1_scene_578:
     s "I-Is that so.{#ch14_s_003}"
 
     # サイト：（な、なんでそんなに怒ってるんだよ！）
-    s "(Why are you so angry…!)?{#ch14_s_004}"
+    th "Wh-Why is she so mad at me!?{#ch14_s_004}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：と、とりあえず、これから夜の調査の準備が
@@ -87,6 +87,7 @@ label ch14_1_scene_578:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。 (no voice)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BG       stage    image=+43, level=200]
     $ fade_fx("room_bed_night", new_music="t19")
@@ -118,32 +119,32 @@ label ch14_1_scene_578:
     # キュルケ：ウェザリーのことを書いた資料を
     $ show_sprites(("k 1", "s 1"))
     voice "ch14_k_002"
-    k "I was reading documents about Weatherly.{#ch14_k_002}"
+    k "I was reading documents about Weatherby.{#ch14_k_002}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ウェザリーの？  [voice 12916]
     $ show_sprites(("k 1", "s 1 sad"))
     voice "ch14_s_009"
-    s "About Weatherly?{#ch14_s_009}"
+    s "About Weatherby?{#ch14_s_009}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：ちょっと、ある筋から仕入れて
     $ show_sprites(("k 4", "s 1 sad"))
     voice "ch14_k_003"
-    k "I got them from a certain source… But…{#ch14_k_003}"
+    k "I had a contact of mine get them for me…{#ch14_k_003}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：もしかすると彼女、ただのネズミじゃないかも
     $ show_sprites(("k 1", "s 1 sad"))
     voice "ch14_k_004"
-    k "Maybe she's not just a rat.{#ch14_k_004}"
+    k "She might be more than just a small-time spy.{#ch14_k_004}"
 
     # キュルケ：ただの旅役者にしては、資金は豊富。
     voice "ch14_k_005"
-    k "Too much money for a mere traveling actress. And she meets with nobles often—and only ones with shady reputations.{#ch14_k_005}"
+    k "She's got a lot of money for a traveling actress. And she seems to meet with nobles quite often. Only the ones with shady reputations, too.{#ch14_k_005}"
 
     menu:
-        "Not just a rat, you say?{#ch14_1_c_578_1}":
+        "More than a small-time spy?{#ch14_1_c_578_1}":
             jump ch14_1_scene_579
         "It's not like she's doing anything wrong…{#ch14_1_c_578_2}":
             jump ch14_1_scene_580
@@ -162,13 +163,13 @@ label ch14_1_scene_579:
     # サイト：ただのネズミじゃないかも、って？  [voice 12917]
     $ show_sprites(("k 1", "s 3 sad"))
     voice "ch14_s_010"
-    s "Not just a rat, you say?{#ch14_s_010}"
+    s "More than a small-time spy?{#ch14_s_010}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：もしかしたら、爆弾使いよりも、
     $ show_sprites(("k 4", "s 3 sad"))
     voice "ch14_k_006"
-    k "Maybe she's a bigger rat than the bomb-thrower.{#ch14_k_006}"
+    k "She might be an even bigger fish than the bomber.{#ch14_k_006}"
 
     # → next scene 582
     jump ch14_1_scene_582
@@ -198,7 +199,7 @@ label ch14_1_scene_580:
     # キュルケ：ダーリンが信じたいのは分かるけど、
     $ show_sprites(("k 4", "s 1"))
     voice "ch14_k_007"
-    k "I know you want to believe, but we should be wary of Weatherly. She's black as pitch.{#ch14_k_007}"
+    k "I know you want to trust her, darling, but we need to watch out for Weatherby. There's too much evidence against her.{#ch14_k_007}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：それはそうなんだけど。  [voice 12920]
@@ -248,10 +249,10 @@ label ch14_1_scene_582:
     $ fade_fx("room_bed_night", new_music="t19")
     # サイト：（爆弾使いの騒動。
     $ show_sprites(("k 4", "s 3 sad"))
-    th "The bomb-thrower incident. A traveling actress who might be a spy…{#ch14_s_016}"
+    th "All these bombings… A traveling actress who might be a spy…{#ch14_s_016}"
 
     # サイト：（いったい、トリスタニアで何が
-    th "What's about to happen in Tristain…?{#ch14_s_017}"
+    th "What's about to happen in Tristania…?{#ch14_s_017}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -274,7 +275,7 @@ label ch14_1_scene_583:
     # キュルケ：レコン・キスタは、この前の戦いで
     $ show_sprites(("k 1", "s 2"))
     voice "ch14_k_009"
-    k "Reconquista lost many of its prized aerial fleet in the last battle, right?{#ch14_k_009}"
+    k "The Reconquista lost a good part of its prized air fleet in the last battle, didn't it?{#ch14_k_009}"
 
     # サイト：そうだけど？  [voice 12923]
     voice "ch14_s_018"
@@ -289,19 +290,19 @@ label ch14_1_scene_583:
     # キュルケ：それで、戦場で不利になったレコン・キスタは、
     $ show_sprites(("k 4", "s 2 sad"))
     voice "ch14_k_010"
-    k "So Reconquista, now at a disadvantage, changed the form of the war, I think.{#ch14_k_010}"
+    k "I think that put the Reconquista at a disadvantage on the battlefield, so they changed the way they fight.{#ch14_k_010}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：戦争の形を変えた？  [voice 12924]
     $ show_sprites(("k 4", "s 2"))
     voice "ch14_s_020"
-    s "Changed the form of the war?{#ch14_s_020}"
+    s "Changed the way they fight?{#ch14_s_020}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：トリスタニアを爆破事件で混乱させたり、
     $ show_sprites(("k 1", "s 2"))
     voice "ch14_k_011"
-    k "They're shaking Tristain from within—sowing confusion with bombings, bribing nobles…{#ch14_k_011}"
+    k "They've started undermining us from within, setting off bombs to throw Tristania into chaos, bribing nobles…{#ch14_k_011}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：……。  [voice 12925]

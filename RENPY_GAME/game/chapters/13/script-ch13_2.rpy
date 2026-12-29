@@ -15,7 +15,7 @@ label ch13_2_scene_1469:
     # サイト：何か、情報を知ってる人いないかな。  [voice 10110]
     $ show_sprites(("s 2",))
     voice "ch13_s_051"
-    s "Anybody know anything?{#ch13_s_051}"
+    s "I wonder if anyone here knows anything.{#ch13_s_051}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -35,7 +35,7 @@ label ch13_2_scene_1469:
     # キュルケ：こんばんわ、兵隊さん。
     $ show_sprites(("k 1",))
     voice "ch13_k_043"
-    k "Good evening, soldier. We're with the academy, staying here.{#ch13_k_043}"
+    k "Good evening, soldier. We're from the Academy of Magic. We're staying here.{#ch13_k_043}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
@@ -55,23 +55,23 @@ label ch13_2_scene_1469:
     # キュルケ：さっきから、胸がどきどき高鳴っておりますの。
     $ show_sprites(("k 4 shy", "soldier 1"))
     voice "ch13_k_045"
-    k "My heart's been pounding for a while now. Look, like this…{#ch13_k_045}"
+    k "My heart just won't stop pounding. See how fast it's beating?{#ch13_k_045}"
 
     # [SPRITE   lay15    image=+1116, level=160, dir=1A]
     # 味方Ａ：むっ、胸が、でありますかっ！
     $ show_sprites(("k 4 shy", "soldier 1 angry"))
     voice "ch13_soldier_002"
-    soldier "Hm, your heart!? That must be frightening indeed!{#ch13_soldier_002}"
+    soldier "Y-Your heart, ma'am!? You must be terribly frightened!{#ch13_soldier_002}"
 
     # 味方Ａ：ですが、ご、ご安心ください。
     voice "ch13_soldier_003"
-    soldier "But don't worry! Under Her Majesty's authority, we'll catch the evildoers!{#ch13_soldier_003}"
+    soldier "B-But rest assured! In the name of Her Majesty the Queen, we'll bring those scoundrels to justice!{#ch13_soldier_003}"
 
     # [SPRITE   lay6     image=+676, level=155, dir=1A]
     # キュルケ：うふ、頼もしい方。
     $ show_sprites(("k 1", "soldier 1 angry"))
     voice "ch13_k_046"
-    k "My, how dependable. Have you learned anything about the bomb-thrower?{#ch13_k_046}"
+    k "My, how dependable. Have you learned anything about the bomber?{#ch13_k_046}"
 
     # [SPRITE   lay15    image=+1114, level=160, dir=1A]
     # 味方Ａ：そ、それがですねっ！
@@ -80,7 +80,7 @@ label ch13_2_scene_1469:
     soldier "W-Well, you see! Actually…!{#ch13_soldier_004}"
 
     # サイト：（あ～あ。
-    th "Oh boy. That soldier is drooling over Kirche…{#ch13_s_053}"
+    th "Oh, boy. Kirche turns on the charm and the guy's practically drooling…{#ch13_s_053}"
 
     # サイト：（……お、俺もキュルケに迫られてる時って
     th "…Hmm, is that the face I make when Kirche comes on to me…?{#ch13_s_054}"
@@ -93,13 +93,13 @@ label ch13_2_scene_1469:
 
     # 味方Ａ：麗しき女性よ。
     voice "ch13_soldier_005"
-    soldier "O beautiful lady! After this…{#ch13_soldier_005}"
+    soldier "Fair lady, might you be free later…?{#ch13_soldier_005}"
 
     # [SPRITE   lay6     image=+709, level=155, dir=2A]
     # キュルケ：あら、だめよ。
     $ show_sprites(("k 4", "soldier 1"))
     voice "ch13_k_048"
-    k "Oh, no. I'm with darling today.{#ch13_k_048}"
+    k "Oh, I'm afraid I can't. I'm with my darling tonight.{#ch13_k_048}"
 
     # [SPRITE   lay15    image=+1118, level=160, dir=1A]
     # 味方Ａ：……。  [voice 4217]
@@ -112,13 +112,13 @@ label ch13_2_scene_1469:
     # キュルケ：ダーリン、情報は取れたわよ。  [voice 3033]
     $ show_sprites(("k 1",))
     voice "ch13_k_049"
-    k "Darling, I got the information.{#ch13_k_049}"
+    k "Darling, I got what we needed.{#ch13_k_049}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
     # サイト：（お母さん、男性は悲しい生き物です）
     $ show_sprites(("k 1", "s 2 sad"))
-    th "Mom, men are sad creatures.{#ch13_s_055}"
+    th "Mom, we men are a pathetic lot.{#ch13_s_055}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -162,7 +162,7 @@ label ch13_2_scene_1470:
     # キュルケ：あら、そうなの、大変ね。
     $ show_sprites(("k 4",))
     voice "ch13_k_051"
-    k "Oh, is that so, how terrible. By the way, kitty, do you know the bad bomb-thrower?{#ch13_k_051}"
+    k "Oh, is that so, how terrible. By the way, kitty, do you know the bad bomber?{#ch13_k_051}"
 
     # 猫：ふみゃう……。  [voice 956]
     voice "ch13_cat_002"
@@ -176,7 +176,7 @@ label ch13_2_scene_1470:
             jump ch13_2_scene_1471
         "I'll try talking too.{#ch13_2_c_1470_2}":
             jump ch13_2_scene_1472
-        "Kirche broke.{#ch13_2_c_1470_3}":
+        "Kirche's lost it.{#ch13_2_c_1470_3}":
             jump ch13_2_scene_1473
 
 label ch13_2_scene_1471:
@@ -212,7 +212,7 @@ label ch13_2_scene_1471:
 
     # キュルケ：え？
     voice "ch13_k_053"
-    k "Eh? Really, darling. That's proper information gathering too, you know?{#ch13_k_053}"
+    k "Oh, darling! This is a perfectly good way to gather information, you know!{#ch13_k_053}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：え。
@@ -224,7 +224,7 @@ label ch13_2_scene_1471:
     # キュルケ：うふふ。
     $ show_sprites(("k 4", "s 4 sad"))
     voice "ch13_k_054"
-    k "Ufufu. Sort of.{#ch13_k_054}"
+    k "Hehe. More or less.{#ch13_k_054}"
 
     # → next scene 1474
     jump ch13_2_scene_1474
@@ -265,7 +265,7 @@ label ch13_2_scene_1472:
     # サイト：おまえは何かアヤしい奴を見なかったか？  [voice 10117]
     $ show_sprites(("s 2",))
     voice "ch13_s_066"
-    s "Did you see anything suspicious?{#ch13_s_066}"
+    s "Have you seen anyone suspicious?{#ch13_s_066}"
 
     # 猫：ふにゃあ？  [voice 957]
     voice "ch13_cat_003"
@@ -309,7 +309,7 @@ label ch13_2_scene_1473:
     # サイト：キュ、キュルケが壊れた。  [voice 10120]
     $ show_sprites(("k 4", "s 2 sad"))
     voice "ch13_s_069"
-    s "K-Kirche broke.{#ch13_s_069}"
+    s "K-Kirche's lost it.{#ch13_s_069}"
 
     # [SPRITE   lay6     image=+680, level=160, dir=1A]
     # キュルケ：な、なによそれ！
@@ -350,13 +350,13 @@ label ch13_2_scene_1473:
     # サイト：も、もしかして、ホントにキュルケは
     $ show_sprites(("k 4", "s 4"))
     voice "ch13_s_072"
-    s "M-Maybe Kirche really does understand cats…?{#ch13_s_072}"
+    s "W-Wait, Kirche, can you really understand cats?{#ch13_s_072}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：なんとなくは分かるかも。  [voice 3046]
     $ show_sprites(("k 1", "s 4"))
     voice "ch13_k_062"
-    k "Maybe, just maybe I do.{#ch13_k_062}"
+    k "I think I get the gist.{#ch13_k_062}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：いっ？  [voice 10124]
@@ -417,7 +417,7 @@ label ch13_2_scene_1475:
 
     # 情報屋：……貴族のお嬢さま。
     voice "ch13_informant_001"
-    informant "…A noble young lady. 'Lend me one light, please.'{#ch13_informant_001}"
+    informant "…My lady. 'Could you spare a light?'{#ch13_informant_001}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：うわっ！  [voice 10127]
@@ -427,11 +427,11 @@ label ch13_2_scene_1475:
 
     # キュルケ：あら、『１つでいいの？』  [voice 3049]
     voice "ch13_k_065"
-    k "Oh, 'just one'?{#ch13_k_065}"
+    k "Oh? 'Just one?'{#ch13_k_065}"
 
     # 情報屋：『……火を２つもあわせれば、
     voice "ch13_informant_002"
-    informant "'…Put two flames together and it becomes a blaze, you see.'{#ch13_informant_002}"
+    informant "'…Put two sparks together and you'll have a blaze on your hands.'{#ch13_informant_002}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：ダーリン、安心して。
@@ -449,7 +449,7 @@ label ch13_2_scene_1475:
     # キュルケ：そりゃ、そうよ。
     $ show_sprites(("k 1", "s 4 sad"))
     voice "ch13_k_067"
-    k "Of course not. They're not amateurs who'd reveal themselves here.{#ch13_k_067}"
+    k "Of course not. He's no amateur. He knows better than to show his face here.{#ch13_k_067}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：そういうものなんですか？  [voice 10129]
@@ -465,11 +465,11 @@ label ch13_2_scene_1475:
     # キュルケ：はいはい。
     $ show_sprites(("k 1 happy", "s 2 sad"))
     voice "ch13_k_068"
-    k "Yes, yes. Certainly. Good work.{#ch13_k_068}"
+    k "All right, I've got it. Good work.{#ch13_k_068}"
 
     # 情報屋：気をつけてくだせえ。
     voice "ch13_informant_004"
-    informant "Be careful. Those young ladies are being targeted.{#ch13_informant_004}"
+    informant "Watch yourselves, ladies. Looks like someone's after you.{#ch13_informant_004}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：分かってるわ。
@@ -518,13 +518,13 @@ label ch13_2_scene_1476:
     # キュルケ：うふふ、大丈夫。  [voice 3055]
     $ show_sprites(("k 4", "s 4 sad"))
     voice "ch13_k_071"
-    k "Ufufu, it's fine.{#ch13_k_071}"
+    k "Hehe, we'll be fine.{#ch13_k_071}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：この微熱のキュルケとダーリンのコンビに
     $ show_sprites(("k 1", "s 4 sad"))
     voice "ch13_k_072"
-    k "Nobody can beat the combo of Kirche with a slight fever and darling!{#ch13_k_072}"
+    k "With my darling by my side, no one can beat Kirche the Ardent!{#ch13_k_072}"
 
     # → next scene 1479
     jump ch13_2_scene_1479
@@ -577,7 +577,7 @@ label ch13_2_scene_1478:
     # キュルケ：うふふ……。
     $ show_sprites(("k 4 happy", "s 4 sad"))
     voice "ch13_k_074"
-    k "Ufufu… A girl needs her secrets.{#ch13_k_074}"
+    k "Hehe… A girl needs her secrets.{#ch13_k_074}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：普通の女の子の秘密じゃねーだろ。  [voice 10135]
@@ -641,7 +641,7 @@ label ch13_2_scene_1480:
     # サイト：いきなり果物食べてるし。  [voice 10137]
     $ show_sprites(("k 1 happy", "s 2 sad"))
     voice "ch13_s_086"
-    s "Eating fruit all of a sudden…{#ch13_s_086}"
+    s "You just couldn't wait to dig in, huh?{#ch13_s_086}"
 
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：調査をするんじゃなかったのかよ！  [voice 10138]
@@ -653,7 +653,7 @@ label ch13_2_scene_1480:
     # キュルケ：あら、いいじゃない、
     $ show_sprites(("k 4 happy", "s 2 angry"))
     voice "ch13_k_078"
-    k "Oh, it's fine. It looked delicious. And I got information too.{#ch13_k_078}"
+    k "Oh, why not? It looked delicious. Besides, I picked up a little information, too.{#ch13_k_078}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：そ、そなの？  [voice 10139]
@@ -670,7 +670,7 @@ label ch13_2_scene_1480:
     menu:
         "Accept it.":
             jump ch13_2_scene_1481
-        "Look suspicious.{#ch13_2_c_1480_2}":
+        "Give her a skeptical look.{#ch13_2_c_1480_2}":
             jump ch13_2_scene_1482
         "I'll have one too.{#ch13_2_c_1480_3}":
             jump ch13_2_scene_1483
@@ -706,7 +706,7 @@ label ch13_2_scene_1481:
     # キュルケ：美味しい果物の見分け方とか……、
     $ show_sprites(("k 1", "s 4"))
     voice "ch13_k_081"
-    k "Like how to tell delicious fruit… or how to catch a boy's eye…{#ch13_k_081}"
+    k "How to pick out the tastiest fruit… How to catch a boy's eye…{#ch13_k_081}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：知ってる？
@@ -736,17 +736,17 @@ label ch13_2_scene_1482:
     # サイト：本当かぁ？
     $ show_sprites(("k 1", "s 4 sad"))
     voice "ch13_s_092"
-    s "Really? Well, I suppose market people are well-informed.{#ch13_s_092}"
+    s "Really? All right, let's say the vendors do know what's going on.{#ch13_s_092}"
 
     # サイト：果物ひとつでそんな重要な情報を
     voice "ch13_s_093"
-    s "Would they really give you important info for one fruit?{#ch13_s_093}"
+    s "Would they really tell you anything important just because you bought one piece of fruit?{#ch13_s_093}"
     $ tndl(30)
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：うーん。
     voice "ch13_k_083"
-    k "Mm. Well, information at that price.{#ch13_k_083}"
+    k "Well… You get what you pay for.{#ch13_k_083}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：でも、いいじゃない。
@@ -782,7 +782,7 @@ label ch13_2_scene_1483:
     # キュルケ：うふふ。
     $ show_sprites(("k 4", "s 2"))
     voice "ch13_k_085"
-    k "Ufufu. Eating like this, just the two of us, feels like a date.{#ch13_k_085}"
+    k "Hehe. Just the two of us sharing a meal like this… It's almost like a date.{#ch13_k_085}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+434, level=160, dir=2B]
@@ -795,7 +795,7 @@ label ch13_2_scene_1483:
     # キュルケ：夜の街で、こうして食事して……。  [voice 3070]
     $ show_sprites(("k 4 happy", "s 4"))
     voice "ch13_k_086"
-    k "Eating in the night city like this…{#ch13_k_086}"
+    k "Out on the town at night, sharing a meal…{#ch13_k_086}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：これが豪華な食事だったら、
@@ -807,7 +807,7 @@ label ch13_2_scene_1483:
     # キュルケ：あら、ダーリンと一緒だったら、
     $ show_sprites(("k 4 shy", "s 2"))
     voice "ch13_k_087"
-    k "Oh, with darling, anything tastes like the best meal.{#ch13_k_087}"
+    k "Oh, darling, anything tastes like a feast when I'm with you.{#ch13_k_087}"
 
     # [SPRITE   lay5     image=+442, level=160, dir=2B]
     # サイト：なんか、照れちまうな。  [voice 10149]

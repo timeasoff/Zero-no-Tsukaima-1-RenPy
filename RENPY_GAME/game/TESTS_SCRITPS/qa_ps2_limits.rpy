@@ -39,7 +39,7 @@ testsuite qa_ps2_limits:
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)
         $ store.ch11_map_seen = set(['ch11_x_1876', 'ch11_x_1881', 'ch11_x_1886', 'ch11_x_1890'])
         run Jump("ch11_map471")
-        advance until "No good. / She's nowhere." timeout 20.0
+        advance until "…No luck. She's nowhere to be found." timeout 20.0
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)
         $ store.ch11_map483_seen = set(['ch11_x_1895', 'ch11_x_1900', 'ch11_x_1905', 'ch11_x_1910'])
         run Jump("ch11_map483")

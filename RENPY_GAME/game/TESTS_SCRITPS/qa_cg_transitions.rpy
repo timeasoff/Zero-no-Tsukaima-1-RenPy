@@ -21,7 +21,7 @@ testsuite qa_cg_transitions:
         run Jump("ch11_3_scene_484")
         advance until "N-Nooooooo!" timeout 30.0
         assert eval (store._fx_bg_name == "cafe_entrance")
-        advance until "Still, you did well—to run this far through the pursuit." timeout 15.0
+        advance until "Still, I'm impressed. You made it all this way with my people on your heels." timeout 15.0
         assert eval (store._fx_bg_name == "cafe_entrance")
         assert eval (len(store._sprite_slots) == 1)
 

@@ -569,21 +569,21 @@ testsuite qa_i18n_russian:
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0060:
-        description "chapters/11/script-ch11_2.rpy:397 [russian] Ну что ж, постарайся."
+        description "chapters/11/script-ch11_2.rpy:397 [russian] Ну, ты там постарайся!"
         $ qa_reset_state()
         run Jump("ch11_2")
         advance until screen "choice" timeout 30.0
-        assert "Ну что ж, постарайся."
-        click "Ну что ж, постарайся."
+        assert "Ну, ты там постарайся!"
+        click "Ну, ты там постарайся!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0061:
-        description "chapters/11/script-ch11_2.rpy:397 [russian] Я буду писать письма."
+        description "chapters/11/script-ch11_2.rpy:397 [russian] Я буду тебе писать."
         $ qa_reset_state()
         run Jump("ch11_2")
         advance until screen "choice" timeout 30.0
-        assert "Я буду писать письма."
-        click "Я буду писать письма."
+        assert "Я буду тебе писать."
+        click "Я буду тебе писать."
         assert eval (not renpy.get_screen("choice"))
 
     testcase i18n_0062:

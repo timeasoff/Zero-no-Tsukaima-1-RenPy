@@ -22,7 +22,7 @@ label ch13_4_scene_1184:
     # サイト：はぁ、呑気なんだから。  [voice 9048]
     $ show_sprites(("k 1 happy", "s 3 sad"))
     voice "ch13_s_133"
-    s "Sigh, you're so carefree.{#ch13_s_133}"
+    s "Honestly, you haven't got a care in the world.{#ch13_s_133}"
 
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：な、なによ。  [voice 2839]
@@ -40,13 +40,13 @@ label ch13_4_scene_1184:
     # キュルケ：大丈夫よ。
     $ show_sprites(("k 1", "s 1 sad"))
     voice "ch13_k_127"
-    k "It's fine. Darling is with me.{#ch13_k_127}"
+    k "It'll be fine. I've got you, darling.{#ch13_k_127}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：いや、だから……。  [voice 9050]
     $ show_sprites(("k 1", "s 3 sad"))
     voice "ch13_s_135"
-    s "Yeah, that's what I mean…{#ch13_s_135}"
+    s "No, what I'm saying is…{#ch13_s_135}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：ねえ、何か暇つぶしにダーリンの国の遊びを
@@ -67,13 +67,13 @@ label ch13_4_scene_1184:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（……そんなこと急に言われても、
     $ show_sprites(("k 4 happy", "s 1 sad"))
-    th "You can't just spring that on me, you moody girl…{#ch13_s_137}"
+    th "How am I supposed to think of something on the spot? She changes her mind like the wind!{#ch13_s_137}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：しょうがないなぁ。
     $ show_sprites(("k 4 happy", "s 3 sad"))
     voice "ch13_s_138"
-    s "I suppose so. What should we do?{#ch13_s_138}"
+    s "Oh, all right. Let me think of something.{#ch13_s_138}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：そうこなくっちゃ。  [voice 2843]
@@ -121,6 +121,7 @@ label ch13_4_scene_1184:
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # null：………。 (no voice)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    image=+58, level=200]
     $ fade_fx("town_square")
     # [TRANS trans("crossfade", 1000)]
@@ -128,7 +129,7 @@ label ch13_4_scene_1184:
     # サイト：とはいったものの……。
     $ show_sprites(("s 1",))
     voice "ch13_s_142"
-    s "That said, we're too few for volleyball. Let's practice setting.{#ch13_s_142}"
+    s "Actually, there aren't enough of us for a game. How about we practice setting instead?{#ch13_s_142}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -158,11 +159,11 @@ label ch13_4_scene_1184:
     # サイト：いくぞ！
     $ show_sprites(("k 4", "s 1 angry"))
     voice "ch13_s_145"
-    s "Here we go! Up!{#ch13_s_145}"
+    s "Ready? Here goes!{#ch13_s_145}"
 
     play sound sfx_0080
     # null：ぽ～～ん！
-    th "Pon!"
+    th "Boing!"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：きゃっ！  [voice 2849]
@@ -172,7 +173,7 @@ label ch13_4_scene_1184:
 
     play sound sfx_0080
     # null：ぽ～～ん！
-    th "Pon!"
+    th "Boing!"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -193,7 +194,7 @@ label ch13_4_scene_1184:
     # ハルナ：こんなところで遊んでて、知らないよ。  [voice 1700]
     $ show_sprites(("ha 1 sad", "s 1"))
     voice "ch13_ha_004"
-    ha "Playing here of all places… I don't know you.{#ch13_ha_004}"
+    ha "You sure you should be playing around here? Don't say I didn't warn you.{#ch13_ha_004}"
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：ルイズさん、勝ったら逆立ちのままパスタを
@@ -224,7 +225,7 @@ label ch13_4_scene_1184:
     # キュルケ：それより、ハルナ。
     $ show_sprites(("k 1", "s 1 sad"))
     voice "ch13_k_138"
-    k "More importantly, Haruna. Will you practice setting with me?{#ch13_k_138}"
+    k "Say, Haruna, want to practice setting with me?{#ch13_k_138}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ダーリンだと、どうも下手みたい。  [voice 2852]
@@ -243,18 +244,19 @@ label ch13_4_scene_1184:
     # ハルナ：うん、いいよ。
     $ show_sprites(("k 1 sad", "ha 4 happy"))
     voice "ch13_ha_006"
-    ha "Sure. I wanted to move my body a bit anyway.{#ch13_ha_006}"
+    ha "Sure! I was just thinking I could use a little exercise.{#ch13_ha_006}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    hide]
     # null：………。 (no voice)
+    th "……… …… …{#dupmerge_0023}"
     # [EVENT_CG event    image=+250, level=80]
     $ dissolve_fx("k_magic", type="cg")
     # [TRANS trans("crossfade", 1000)]
     play sound sfx_0080
     # サイト：（さすがキュルケ。
-    th "Kirche's coordination is great… wait!{#ch13_s_150}"
+    th "Trust Kirche to pick it up so fast… Wait a minute!{#ch13_s_150}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -263,7 +265,7 @@ label ch13_4_scene_1184:
     # [BGM      bgm      play=+30]
     $ play_bgm("t29", fadein=1.0)
     # サイト：（な、なんですか、あの……、
-    th "W-What are those two things swaying at Kirche's chest…?{#ch13_s_151}"
+    th "W-What are those two things bouncing around on Kirche's chest…?{#ch13_s_151}"
 
     # キュルケ：あはは。
     voice "ch13_k_140"
@@ -271,7 +273,7 @@ label ch13_4_scene_1184:
 
     play sound sfx_0080
     # null：ぽ～～ん！
-    th "Pon!"
+    th "Boing!"
 
     # ハルナ：そーれ！  [voice 1703]
     voice "ch13_ha_007"
@@ -279,18 +281,18 @@ label ch13_4_scene_1184:
 
     play sound sfx_0080
     # サイト：（……ゆ、揺れる……魔球？
-    th "…A swaying… demonic ball? The charm and the thrill of it…{#ch13_s_152}"
+    th "…Th-That bounce… What a spellbinding pair of…{#ch13_s_152}"
 
     play sound sfx_0080
     # サイト：（しまった、この世界は危険だらけで
-    s "This world is full of danger!{#ch13_s_153}"
+    th "This world is full of danger!{#ch13_s_153}"
 
     menu:
         "Look away from Kirche{#ch13_4_c_1184_1}":
             jump ch13_4_scene_1185
-        "Not look away from Kirche{#ch13_4_c_1184_2}":
+        "Keep watching Kirche{#ch13_4_c_1184_2}":
             jump ch13_4_scene_1186
-        "…Is that killing intent?{#ch13_4_c_1184_3}":
+        "…Is someone out to kill me?{#ch13_4_c_1184_3}":
             jump ch13_4_scene_1187
 
 label ch13_4_scene_1185:
@@ -347,18 +349,18 @@ label ch13_4_scene_1185:
     # ハルナ：もう、平賀くん。
     $ show_sprites(("ha 4 angry",))
     voice "ch13_ha_008"
-    ha "Really, Hiraga-kun. What are you looking at with that red face?{#ch13_ha_008}"
+    ha "Honestly, Hiraga-kun, what are you staring at? You're bright red!{#ch13_ha_008}"
 
     # [SPRITE   lay7     x=-96, y=0]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あ、あてないでください。
     $ show_sprites(("ha 4 angry", "s 1 sad"))
     voice "ch13_s_156"
-    s "D-Don't guess, Haruna-chan.{#ch13_s_156}"
+    s "P-Please don't hit me with the ball, Haruna…{#ch13_s_156}"
 
     # ハルナ：もう、平賀くんなんて、知らない。  [voice 1705]
     voice "ch13_ha_009"
-    ha "I don't know Hiraga-kun anymore.{#ch13_ha_009}"
+    ha "That's it, Hiraga-kun. I'm not talking to you.{#ch13_ha_009}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はうう。
@@ -424,20 +426,20 @@ label ch13_4_scene_1186:
     # キュルケ：……うふふ。
     $ show_sprites(("k 4 happy", "s 3 sad"))
     voice "ch13_k_144"
-    k "…Ufufu. Where were you looking?{#ch13_k_144}"
+    k "…Hehe. Where were you looking?{#ch13_k_144}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：い、いえないばしょです……。  [voice 9070]
     $ show_sprites(("k 4 happy", "s 1 sad"))
     voice "ch13_s_161"
-    s "S-Somewhere I can't say…{#ch13_s_161}"
+    s "I-I'd rather not say…{#ch13_s_161}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay7     image=+988, level=160, dir=2A]
     # ハルナ：平賀くんのエッチ！  [voice 1706]
     $ show_sprites(("ha 4 angry", "s 1 sad"))
     voice "ch13_ha_010"
-    ha "Hiraga-kun's pervert!{#ch13_ha_010}"
+    ha "Hiraga-kun, you pervert!{#ch13_ha_010}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：はうう。
@@ -456,7 +458,7 @@ label ch13_4_scene_1187:
     $ dissolve_fx("k_magic", type="cg", new_music="t29")
     # サイト：……ん？
     voice "ch13_s_163"
-    s "…Hm? What's with this pressure!?{#ch13_s_163}"
+    s "…Huh? Why do I suddenly feel threatened!?{#ch13_s_163}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     hide]
@@ -497,7 +499,7 @@ label ch13_4_scene_1187:
     # ハルナ：もう、知らない。  [voice 1708]
     $ show_sprites(("ha 4 angry", "s 1 sad"))
     voice "ch13_ha_012"
-    ha "I don't know.{#ch13_ha_012}"
+    ha "I'm done with you.{#ch13_ha_012}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：痛たた、いやその……。  [voice 9074]
@@ -520,7 +522,7 @@ label ch13_4_scene_1188:
     # ハルナ：キュルケさん、別な場所で遊びません？
     $ show_sprites(("ha 1 angry", "s 3 sad"))
     voice "ch13_ha_013"
-    ha "Kirche-san, shall we play somewhere else? Hiraga-kun keeps looking at strange places.{#ch13_ha_013}"
+    ha "Kirche-san, can we play somewhere else? Hiraga-kun keeps staring where he shouldn't.{#ch13_ha_013}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あわわ……。  [voice 9075]

@@ -19,7 +19,7 @@ label ch11_3_scene_478:
     # ルイズ：……行っちゃったわね。  [voice 7172]
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch11_l_014"
-    l "She's gone, isn't she.{#ch11_l_014}"
+    l "…She's gone.{#ch11_l_014}"
 
     # サイト：ああ、行っちゃったな。  [voice 13251]
     voice "ch11_s_041"
@@ -29,14 +29,14 @@ label ch11_3_scene_478:
     # ルイズ：短い付き合いだったはずなのに……。
     $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch11_l_015"
-    l "It was such a short time… / but it's lonely once she's gone.{#ch11_l_015}"
+    l "We didn't know her for long… but I miss her already.{#ch11_l_015}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：いまごろ、どのあたりでしょうね？
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch11_si_017"
-    si "I wonder where she is by now? / She said she'd be based in Tristain for a while, didn't she?{#ch11_si_017}"
+    si "I wonder how far she's gotten by now. They'll be based in Tristania for a while, won't they?{#ch11_si_017}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
@@ -47,19 +47,19 @@ label ch11_3_scene_478:
     # キュルケ：あ～～なんか肩こっちゃった。
     $ show_sprites(("l 1 sad", "k 4 happy"))
     voice "ch11_k_008"
-    k "Ugh, my shoulders are all stiff. Maybe it's all this sullen talk that doesn't suit me… {#ch11_k_008}"
+    k "Ah, my shoulders are so stiff! Must be all this gloomy talk. It's just not my style.{#ch11_k_008}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：むっ、なによ。
     $ show_sprites(("l 1 angry", "k 4 happy"))
     voice "ch11_l_016"
-    l "Hmph. What's with that attitude!{#ch11_l_016}"
+    l "Hmph! What's with that attitude?!{#ch11_l_016}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：というわけで、しばらくお休みをとるわね。  [voice 3820]
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch11_k_009"
-    k "In that case, I'll be taking a break for a while.{#ch11_k_009}"
+    k "So, I'll be taking some time off.{#ch11_k_009}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：へ？  [voice 7175]
@@ -71,34 +71,34 @@ label ch11_3_scene_478:
     # ルイズ：ち、ちょっと正気！？
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch11_l_018"
-    l "W-Wait, are you out of your mind!? Don't just say whatever you want!{#ch11_l_018}"
+    l "W-wait, have you lost your mind?! You can't just decide that on your own!{#ch11_l_018}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：女王陛下のお手伝いや舞台やらで
     $ show_sprites(("l 1 angry", "k 1 sad"))
     voice "ch11_k_010"
-    k "I've been helping Her Majesty and doing shows, / and the fatigue has piled up…{#ch11_k_010}"
+    k "Between helping Her Majesty and putting on a play, I'm worn out…{#ch11_k_010}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     # タバサ：わたしも休む。  [voice 15799]
     $ show_sprites(("t 1", "k 1 sad"))
     voice "ch11_t_002"
-    t "I'm resting too.{#ch11_t_002}"
+    t "I'm taking time off too.{#ch11_t_002}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：え、ええっ！？  [voice 13252]
     $ show_sprites(("t 1", "s 1 angry"))
     voice "ch11_s_042"
-    s "W-What!?{#ch11_s_042}"
+    s "W-what?!{#ch11_s_042}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：ち、ちょっと待ちなさい！
     $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch11_l_019"
-    l "W-Wait a moment! The bomb-thrower business isn't settled yet. I won't allow you to do as you please!{#ch11_l_019}"
+    l "H-hold on! We still haven't caught the bomber! I won't let you two do as you please!{#ch11_l_019}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……。  [voice 13253]
@@ -109,7 +109,7 @@ label ch11_3_scene_478:
     menu:
         "Something's off.{#ch11_3_c_478_1}":
             jump ch11_3_scene_479
-        "…It's getting lonely.{#ch11_3_c_478_2}":
+        "…It's going to be lonely.{#ch11_3_c_478_2}":
             jump ch11_3_scene_480
         "That's so irresponsible!{#ch11_3_c_478_3}":
             jump ch11_3_scene_481
@@ -124,10 +124,10 @@ label ch11_3_scene_479:
     $ fade_fx("louise_room", new_music="t28")
     # サイト：（なにか変だな？）
     $ show_sprites(("l 3 angry", "s 1 sad"))
-    s "Something's wrong, isn't it?{#ch11_s_044}"
+    th "Something's off here…{#ch11_s_044}"
 
     # サイト：（２人とも、いい加減なことをする奴じゃ
-    s "Neither of them is the type to act carelessly…{#ch11_s_045}"
+    th "Neither of them would just shirk her duties…{#ch11_s_045}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なあ、キュルケ……。  [voice 13254]
@@ -160,7 +160,7 @@ label ch11_3_scene_479:
     # ルイズ：ご、ご主人様を無視して話を
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch11_l_020"
-    l "D-Don't you ignore your master and talk among yourselves! You stupid dog!{#ch11_l_020}"
+    l "D-don't you dare ignore your mistress while you chat away, you stupid dog!{#ch11_l_020}"
     $ tndl(-30)
 
     # [SPRITE   lay1     hide]
@@ -180,7 +180,7 @@ label ch11_3_scene_480:
     # サイト：春奈に続いて、キュルケとタバサまで
     $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch11_s_048"
-    s "After Haruna, now Kirche and Tabitha are gone too?{#ch11_s_048}"
+    s "First Haruna, and now Kirche and Tabitha are leaving too?{#ch11_s_048}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：寂しくなるなあ。  [voice 13257]
@@ -193,13 +193,13 @@ label ch11_3_scene_480:
     # シエスタ：そうですねぇ。  [voice 15136]
     $ show_sprites(("l 3 angry", "si 4 sad"))
     voice "ch11_si_018"
-    si "It is, isn't it.{#ch11_si_018}"
+    si "It sure will.{#ch11_si_018}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そ、そういう問題じゃないでしょ！  [voice 7179]
     $ show_sprites(("l 1", "si 4 sad"))
     voice "ch11_l_021"
-    l "T-That's not the point, is it!{#ch11_l_021}"
+    l "Th-that's not the point!{#ch11_l_021}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：な、なにを考えてるのよ！
@@ -224,7 +224,7 @@ label ch11_3_scene_481:
     # サイト：そ、そんな無責任な！  [voice 13258]
     $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch11_s_050"
-    s "T-That's so irresponsible!{#ch11_s_050}"
+    s "Th-that's so irresponsible!{#ch11_s_050}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：そうよそうよ！  [voice 7181]
@@ -244,7 +244,7 @@ label ch11_3_scene_481:
     # ルイズ：分かるって、ど、どういう意味よ！  [voice 7182]
     $ show_sprites(("l 3 angry", "t 1"))
     voice "ch11_l_024"
-    l "Understand? W-What do you mean by that!{#ch11_l_024}"
+    l "Understand? Wh-what's that supposed to mean?!{#ch11_l_024}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
@@ -268,7 +268,7 @@ label ch11_3_scene_482:
     # キュルケ：そういうわけだから。
     $ show_sprites(("t 1", "k 4 happy"))
     voice "ch11_k_013"
-    k "That's why. See you, darling.{#ch11_k_013}"
+    k "Well, that settles it. See you, darling.{#ch11_k_013}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     hide]
@@ -281,7 +281,7 @@ label ch11_3_scene_482:
 
     # ルイズ：い、いいわよ！
     voice "ch11_l_025"
-    l "F-Fine! I don't care anymore!{#ch11_l_025}"
+    l "F-fine! See if I care!{#ch11_l_025}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -304,7 +304,7 @@ label ch11_3_scene_483:
     # ハルナ：劇場を出てからまだほとんどたってないのに。
     $ show_sprites(("w 1", "ha 1"))
     voice "ch11_ha_033"
-    ha "It's barely been any time since we left the theater. / And yet it feels so nostalgic—am I imagining it?{#ch11_ha_033}"
+    ha "It's barely been any time since we left the theater. And yet it feels so nostalgic—am I imagining it?{#ch11_ha_033}"
 
     # ウェザリー：……。
     w "…{#ch11_w_008}"
@@ -323,21 +323,21 @@ label ch11_3_scene_483:
     # ウェザリー：なるほど。
     $ show_sprites(("w 1 happy", "ha 1 sad"))
     voice "ch11_w_010"
-    w "I see. It seems Akina hasn't awakened yet, has she? {#ch11_w_010}"
+    w "I see. It seems Akina hasn't awakened yet.{#ch11_w_010}"
 
     # ハルナ：アキナ？
     voice "ch11_ha_035"
-    ha "Akina? I'm Haruna, though.{#ch11_ha_035}"
+    ha "Akina? But I'm Haruna.{#ch11_ha_035}"
 
     # ハルナ：ウェザリー、さん？  [voice 2593]
     voice "ch11_ha_036"
-    ha "Weatherly-san?{#ch11_ha_036}"
+    ha "Weatherby-san?{#ch11_ha_036}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：秘術が成功したのは嬉しいけれど、
     $ show_sprites(("w 1", "ha 1 sad"))
     voice "ch11_w_011"
-    w "I'm glad the secret art succeeded, but when things go too well, it becomes inconvenient.{#ch11_w_011}"
+    w "I'm pleased my secret art worked. Still, it can be a nuisance when it works a little too well.{#ch11_w_011}"
 
     # ハルナ：秘術？
     voice "ch11_ha_037"
@@ -347,17 +347,17 @@ label ch11_3_scene_483:
     # ウェザリー：いいわ、教えてあげる。
     $ show_sprites(("w 1 happy", "ha 1 sad"))
     voice "ch11_w_012"
-    w "Fine, I'll tell you. That recent bomb-thrower incident… it was all your doing.{#ch11_w_012}"
+    w "Very well, I'll tell you. All that trouble with the bomber lately… That was all your doing.{#ch11_w_012}"
 
     # [SPRITE   lay7     image=+988, level=160, dir=2A]
     # ハルナ：な、なんですか！
     $ show_sprites(("w 1 happy", "ha 4 angry"))
     voice "ch11_ha_038"
-    ha "W-What are you saying! That's too sudden, even for a joke!{#ch11_ha_038}"
+    ha "Wh-what?! Where did that come from? Even if you're joking…{#ch11_ha_038}"
 
     # ウェザリー：ふふふ。
     voice "ch11_w_013"
-    w "Fufufu. Well, whether you believe it or not is of no consequence.{#ch11_w_013}"
+    w "Heh heh. Whether you believe me or not is of no consequence.{#ch11_w_013}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：大事なのは、我らの計画が、
@@ -367,11 +367,11 @@ label ch11_3_scene_483:
 
     # ウェザリー：最後にハルナ、あなたの意識を永遠に
     voice "ch11_w_015"
-    w "Finally, Haruna—if I put your consciousness to sleep forever, the second stage will be complete.{#ch11_w_015}"
+    w "One last thing, Haruna. Once I put your mind to sleep forever, the second stage will be complete.{#ch11_w_015}"
 
     # ウェザリー：不確定要因は、早く見切りをつけるに
     voice "ch11_w_016"
-    w "An uncertain factor is best cut loose sooner rather than later.{#ch11_w_016}"
+    w "The sooner we get rid of any loose ends, the better.{#ch11_w_016}"
 
     # ウェザリー：いままで、ご苦労様。
     voice "ch11_w_017"
@@ -385,13 +385,13 @@ label ch11_3_scene_483:
     # ハルナ：（……な、なに……？
     $ show_sprites(("w 1", "ha 4 sad"))
     voice "ch11_ha_039"
-    ha "What… what's happening…? My consciousness… drifting away…{#ch11_ha_039}"
+    ha "…Wh-what's happening…? I'm… losing consciousness…{#ch11_ha_039}"
 
     # [SPRITE   lay7     image=+988, level=160, dir=2A]
     # ハルナ：いや、や、やめて！  [voice 2597]
     $ show_sprites(("w 1", "ha 4 angry"))
     voice "ch11_ha_040"
-    ha "N-No, stop!{#ch11_ha_040}"
+    ha "N-no, stop!{#ch11_ha_040}"
 
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：な、何っ！？
@@ -414,7 +414,7 @@ label ch11_3_scene_483:
 
     # ウェザリー：しまった、あのスピード！
     voice "ch11_w_021"
-    w "Damn, that speed! Between that and the earlier resistance—could Akina's power be awakening?! {#ch11_w_021}"
+    w "Damn, she's fast! First she resists my spell, now this… Could Akina's powers be awakening?!{#ch11_w_021}"
 
     # ウェザリー：くっ、逃がさないわよ！  [voice 16099]
     voice "ch11_w_022"
@@ -427,6 +427,7 @@ label ch11_3_scene_483:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。  (no voice — пропущено по образцу ch11_2)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
@@ -443,7 +444,7 @@ label ch11_3_scene_483:
 
     # ハルナ：（助けて！
     voice "ch11_ha_044"
-    ha "Help me! Hiragan-kun!{#ch11_ha_044}"
+    ha "Help me, Hiraga-kun!{#ch11_ha_044}"
 
     window auto hide None
     stop se1
@@ -484,11 +485,11 @@ label ch11_3_scene_484:
 
     # ハルナ：（動いて！
     voice "ch11_ha_047"
-    ha "Move! …My body!{#ch11_ha_047}"
+    ha "Come on, body… Move!{#ch11_ha_047}"
 
     # ハルナ：（動いて！
     voice "ch11_ha_048"
-    ha "Move! …My legs!{#ch11_ha_048}"
+    ha "Move, legs… Move!{#ch11_ha_048}"
 
     # ハルナ：（動きなさい！
     voice "ch11_ha_049"
@@ -497,6 +498,7 @@ label ch11_3_scene_484:
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # null：………。  (no voice — пропущено по образцу ch11_2)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
     # [TRANS trans("crossfade", 1000)]
@@ -504,7 +506,7 @@ label ch11_3_scene_484:
     # ハルナ：はぁはぁ……。
     $ show_sprites(("ha 1 sad",))
     voice "ch11_ha_050"
-    ha "Haa haa… If I've come this far…{#ch11_ha_050}"
+    ha "Hah, hah… I should be far enough away now…{#ch11_ha_050}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -535,7 +537,7 @@ label ch11_3_scene_484:
     # ハルナ：ウェザリーさん！  [voice 2608]
     $ show_sprites(("ha 1 angry",))
     voice "ch11_ha_051"
-    ha "Weatherly-san!{#ch11_ha_051}"
+    ha "Weatherby-san!{#ch11_ha_051}"
 
     # [SPRITE   lay7     x=-96, y=0]
     # [SPRITE   lay20    image=+1061, level=154, dir=1A]
@@ -552,7 +554,7 @@ label ch11_3_scene_484:
 
     # ウェザリー：さあ、眠りなさい。
     voice "ch11_w_025"
-    w "Now, sleep. Rest your exhausted body.{#ch11_w_025}"
+    w "Now, go to sleep. You must be exhausted. Rest.{#ch11_w_025}"
 
     # ウェザリー：大丈夫、目覚めた時には、
     voice "ch11_w_026"
@@ -567,6 +569,7 @@ label ch11_3_scene_484:
     # [LAYER    white    image=+2, level=0]
     $ flash_fx(sprites=("w 1",), flash_timing=(1.0, 0.0, 1.0))
     # null：………。  (no voice — пропущено по образцу ch11_2)
+    th "……… …… …{#dupmerge_0023}"
     # [SPRITE   lay12    hide]
     # [SPRITE   lay20    image=+1061, level=154, dir=1A]
     # [SPRITE   lay7     hide]
@@ -576,7 +579,7 @@ label ch11_3_scene_484:
     # ウェザリー：しかし、よく頑張ったものね。
 
     voice "ch11_w_027"
-    w "Still, you did well—to run this far through the pursuit.{#ch11_w_027}"
+    w "Still, I'm impressed. You made it all this way with my people on your heels.{#ch11_w_027}"
 
     # [SPRITE   lay20    image=+1067, level=154, dir=1A]
     # ウェザリー：（もしかして、彼女にも伝説の力があるの？）  [voice 16105]
@@ -599,13 +602,13 @@ label ch11_3_scene_485:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     # サイト：（春奈に続いて、キュルケとタバサが
-    s "A few days since Haruna, then Kirche and Tabitha, disappeared from the academy…{#ch11_s_052}"
+    th "It's been a few days since Haruna left the Academy, followed by Kirche and Tabitha…{#ch11_s_052}"
 
     # サイト：（なんというか、やっぱり……寂しいよな）
-    s "I don't know how to say it, but… it's lonely.{#ch11_s_053}"
+    th "I guess… I really do miss them.{#ch11_s_053}"
 
     # サイト：（ルイズもいつもに比べて元気がないみたいだ）
-    s "Louise seems less energetic than usual, too.{#ch11_s_054}"
+    th "Louise seems a bit down, too.{#ch11_s_054}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -627,7 +630,7 @@ label ch11_3_scene_485:
 
     # シエスタ：ハルナさんの忘れ物なんです。  [voice 15138]
     voice "ch11_si_020"
-    si "It's something Haruna-san forgot.{#ch11_si_020}"
+    si "Haruna-san left this behind.{#ch11_si_020}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：手帳？  [voice 13261]
@@ -640,7 +643,7 @@ label ch11_3_scene_485:
             jump ch11_3_scene_486
         "Should we return it?{#ch11_3_c_485_2}":
             jump ch11_3_scene_487
-        "We don't need it, do we?{#ch11_3_c_485_3}":
+        "Maybe she doesn't need it?{#ch11_3_c_485_3}":
             jump ch11_3_scene_488
 
 label ch11_3_scene_486:
@@ -666,24 +669,24 @@ label ch11_3_scene_486:
     # シエスタ：……でも、いいんですか？
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch11_si_022"
-    si "…But is it all right? It's a girl's personal things.{#ch11_si_022}"
+    si "…But should we? It's her private notebook.{#ch11_si_022}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：き、貴重品かどうか確かめるんだよ！  [voice 13263]
     $ show_sprites(("si 1 sad", "s 1 angry"))
     voice "ch11_s_058"
-    s "W-We're just checking if it's something valuable!{#ch11_s_058}"
+    s "W-we're just checking to see if it's important!{#ch11_s_058}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：このノート、何が書いてあるんでしょう？
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch11_si_023"
-    si "I wonder what's written in this notebook? I can't read a bit of it.{#ch11_si_023}"
+    si "I wonder what it says. I can't make out a single word.{#ch11_si_023}"
 
     # サイト：俺達の国の文字だからな。
     voice "ch11_s_059"
-    s "It's the writing of our country. Well, it's also the country of Siesta's great-grandfather. See, it looks like the letters on that grave, doesn't it?{#ch11_s_059}"
+    s "That's how we write back home. Your great-grandfather was from there too, Siesta. See how it looks like the writing on that gravestone?{#ch11_s_059}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：あ、そういわれてみれば……。  [voice 15142]
@@ -694,7 +697,7 @@ label ch11_3_scene_486:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（春奈らしい几帳面な字だなあ）
     $ show_sprites(("si 1", "s 1 sad"))
-    s "It's just like Haruna—neat and careful handwriting.{#ch11_s_060}"
+    th "Such neat handwriting. That's Haruna for you.{#ch11_s_060}"
 
     # サイト：あれ？
     voice "ch11_s_061"
@@ -736,7 +739,7 @@ label ch11_3_scene_487:
     s "Huh? What's this?{#ch11_s_064}"
 
     # サイト：（……写真？）
-    s "…A photo?"
+    th "…A photo?"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：……え？
@@ -759,7 +762,7 @@ label ch11_3_scene_488:
     # サイト：別にいらないんじゃないかな？  [voice 13270]
     $ show_sprites(("si 1", "s 1"))
     voice "ch11_s_067"
-    s "It's not like she needs it, does she?{#ch11_s_067}"
+    s "Maybe she doesn't even need it?{#ch11_s_067}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：そ、そうなんでしょうか？  [voice 15144]
@@ -775,16 +778,16 @@ label ch11_3_scene_488:
     # サイト：あれ？
     $ show_sprites(("si 1 sad", "s 1 sad"))
     voice "ch11_s_069"
-    s "Huh? What's this? Is it sticking out?{#ch11_s_069}"
+    s "Huh? What's that sticking out?{#ch11_s_069}"
 
     # サイト：（……写真？）
-    s "…A photo?"
+    th "…A photo?"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：……って、え？
     $ show_sprites(("si 1 sad", "s 1 angry"))
     voice "ch11_s_071"
-    s "…Wait, eh? Wh-What?{#ch11_s_071}"
+    s "…Wait, what? Wh-what?!{#ch11_s_071}"
 
     # → next scene 489
     jump ch11_3_scene_489
@@ -809,7 +812,7 @@ label ch11_3_scene_489:
 
     # サイト：（……俺の写真！？
 
-    s "…My photo!? In a place like this…{#ch11_s_072}"
+    th "…A photo of me?! What's it doing in here…?{#ch11_s_072}"
 
     # シエスタ：どうしたんです？
     voice "ch11_si_027"
@@ -817,11 +820,11 @@ label ch11_3_scene_489:
 
     # シエスタ：わっ、なんです！？
     voice "ch11_si_028"
-    si "Wow, what's this!? It's a very detailed drawing.{#ch11_si_028}"
+    si "Oh, what's this?! Look at all the detail in this drawing!{#ch11_si_028}"
 
     # シエスタ：しかも、サイトさんが描いてあるなんて。  [voice 15147]
     voice "ch11_si_029"
-    si "And what's more, it's Saito-san who's drawn here.{#ch11_si_029}"
+    si "And it's a picture of you, Saito-san!{#ch11_si_029}"
 
     # サイト：あはは。
     voice "ch11_s_073"
@@ -829,7 +832,7 @@ label ch11_3_scene_489:
 
     # シエスタ：こんな緻密な絵をどうやって
     voice "ch11_si_030"
-    si "I wonder how she drew such a detailed picture?{#ch11_si_030}"
+    si "How could anyone draw in such detail?{#ch11_si_030}"
 
     # サイト：さ、さあ……。
     voice "ch11_s_074"
@@ -847,17 +850,17 @@ label ch11_3_scene_489:
     # シエスタ：殿方のこんな絵を持ち歩いている
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch11_si_031"
-    si "What must a girl feel, carrying around a picture of a boy like this…{#ch11_si_031}"
+    si "When a girl carries a young man's portrait around with her like this…{#ch11_si_031}"
 
     # シエスタ：どんなものなのでしょうね？
     voice "ch11_si_032"
-    si "I wonder what it's like? Saito-san would know, wouldn't you?{#ch11_si_032}"
+    si "I wonder how she feels about him. You know, don't you, Saito-san?{#ch11_si_032}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：な、なんというか。
     $ show_sprites(("si 1 sad", "s 1 sad"))
     voice "ch11_s_075"
-    s "W-Well, how should I put it. That is…{#ch11_s_075}"
+    s "W-well, how do I put this… Um…{#ch11_s_075}"
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # シエスタ：……はぁ、わたしも手に入るなら
@@ -884,10 +887,10 @@ label ch11_3_scene_490:
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：（あ～～驚いた）
     $ show_sprites(("s 3 angry",))
-    s "Wow, I'm surprised.{#ch11_s_076}"
+    th "Man, that was a shock!{#ch11_s_076}"
 
     # サイト：（……春奈、手帳に俺の写真を入れてたなんて）
-    s "…Haruna had my photo in her notebook.{#ch11_s_077}"
+    th "…I can't believe Haruna kept a photo of me in her notebook.{#ch11_s_077}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……。  [voice 13277]
@@ -902,10 +905,10 @@ label ch11_3_scene_490:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（そうだよ……。
     $ show_sprites(("s 1 sad",))
-    s "That's right… If Haruna has the photo, it must have been taken in Japan.{#ch11_s_080}"
+    th "That's right… If Haruna has the photo, it must have been taken in Japan.{#ch11_s_080}"
 
     # サイト：（俺、春奈に何かしたのか？
-    s "Did I do something for Haruna? Something that would make her keep my photo like this?{#ch11_s_081}"
+    th "Did I do something for Haruna? Something that would make her keep my photo like this?{#ch11_s_081}"
 
     # サイト：なんでなんだよ。
     voice "ch11_s_082"
@@ -916,7 +919,7 @@ label ch11_3_scene_490:
             jump ch11_3_scene_491
         "I want to see Haruna.{#ch11_3_c_490_2}":
             jump ch11_3_scene_492
-        "I want to ask Haruna.{#ch11_3_c_490_3}":
+        "I want to hear it from Haruna herself.{#ch11_3_c_490_3}":
             jump ch11_3_scene_493
 
 label ch11_3_scene_491:
@@ -928,7 +931,7 @@ label ch11_3_scene_491:
     $ fade_fx("yard", new_music="t21")
     # サイト：（……この手帳を届けないと）
     $ show_sprites(("s 1 sad",))
-    s "…I have to return this notebook.{#ch11_s_083}"
+    th "…I have to return this notebook.{#ch11_s_083}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -947,7 +950,7 @@ label ch11_3_scene_492:
     $ fade_fx("yard", new_music="t21")
     # サイト：（春奈に逢いたい。
     $ show_sprites(("s 1 sad",))
-    s "I want to see Haruna. No matter what.{#ch11_s_084}"
+    th "I want to see Haruna. No matter what.{#ch11_s_084}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -966,10 +969,10 @@ label ch11_3_scene_493:
     $ fade_fx("yard", new_music="t21")
     # サイト：（……なぜ、俺なんだ？）
     $ show_sprites(("s 1 sad",))
-    s "…Why me?{#ch11_s_085}"
+    th "…Why me?{#ch11_s_085}"
 
     # サイト：（誤解とかだと情けないけど……、
-    s "I'd be embarrassed if it were a misunderstanding, but… I want to be sure.{#ch11_s_086}"
+    th "I'd be embarrassed if it were a misunderstanding, but… I want to be sure.{#ch11_s_086}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -1010,7 +1013,7 @@ label ch11_3_scene_495:
 
     # サイト：いや、だから……。
     voice "ch11_s_087"
-    s "Well, you see… I want to go to Tristain to return this notebook Haruna forgot.{#ch11_s_087}"
+    s "Like I said… Haruna left her notebook behind, and I want to take it to her in Tristania.{#ch11_s_087}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：だから、なんでそうなるのかを聞いてるのよ。  [voice 7185]
@@ -1029,7 +1032,7 @@ label ch11_3_scene_495:
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：（あんな写真が挿んであるのを
     $ show_sprites(("l 1 angry", "s 3 angry"))
-    s "I can't let anyone see a photo like that in there!{#ch11_s_089}"
+    th "I can't let anyone see a photo like that in there!{#ch11_s_089}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：と、とにかく！
@@ -1041,19 +1044,19 @@ label ch11_3_scene_495:
     # ルイズ：ふ～～ん、ずいぶんとこだわるのね。
     $ show_sprites(("l 3", "s 1 angry"))
     voice "ch11_l_029"
-    l "Hm~ You're awfully insistent. Something's suspicious.{#ch11_l_029}"
+    l "Hmm… You're awfully insistent. That's suspicious.{#ch11_l_029}"
 
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # ルイズ：いいわ、わたしもトリスタニアに行ってあげる。  [voice 7188]
     $ show_sprites(("l 3 happy", "s 1 angry"))
     voice "ch11_l_030"
-    l "Fine. I'll come with you to Tristain.{#ch11_l_030}"
+    l "Fine. I'll go to Tristania with you.{#ch11_l_030}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：な、なんでそうなるんだよ！  [voice 13283]
     $ show_sprites(("l 3 happy", "s 3 angry"))
     voice "ch11_s_091"
-    s "H-How did it come to this?!{#ch11_s_091}"
+    s "W-wait, how did you get that idea?!{#ch11_s_091}"
 
     menu:
         "Refuse firmly.{#ch11_3_c_495_1}":
@@ -1075,13 +1078,13 @@ label ch11_3_scene_496:
     # サイト：断固、断る！
     $ show_sprites(("l 3 happy", "s 1 angry"))
     voice "ch11_s_092"
-    s "I firmly refuse! I'm going alone!{#ch11_s_092}"
+    s "Absolutely not! I'm going alone!{#ch11_s_092}"
 
     # [SPRITE   lay1     image=+372, level=160, dir=3A]
     # ルイズ：あなたに拒否権なんて
     $ show_sprites(("l 2 angry", "s 1 angry"))
     voice "ch11_l_031"
-    l "You don't have the right to refuse!{#ch11_l_031}"
+    l "As if you had any say in the matter!{#ch11_l_031}"
 
     # ルイズ：黙って言うことを聞きなさい。
     voice "ch11_l_032"
@@ -1092,7 +1095,7 @@ label ch11_3_scene_496:
     # サイト：き、きゃいん！  [voice 13285]
     $ show_sprites(("l 2 angry", "s 1 sad"))
     voice "ch11_s_093"
-    s "K-Kyah!{#ch11_s_093}"
+    s "Y-yelp!{#ch11_s_093}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -1115,19 +1118,19 @@ label ch11_3_scene_497:
     # サイト：そ、そんな……。  [voice 13286]
     $ show_sprites(("l 3 happy", "s 1 sad"))
     voice "ch11_s_094"
-    s "T-That's…{#ch11_s_094}"
+    s "B-but…{#ch11_s_094}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ご主人様にわざわざ出向いていただかなくとも！  [voice 13287]
     $ show_sprites(("l 3 happy", "s 1"))
     voice "ch11_s_095"
-    s "You don't need to go out of your way, master!{#ch11_s_095}"
+    s "You needn't go to all that trouble, Mistress!{#ch11_s_095}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：あら、遠慮なんて不要よ。
     $ show_sprites(("l 3", "s 1"))
     voice "ch11_l_033"
-    l "Oh, there's no need to hold back. It's not like Haruna and I are close.{#ch11_l_033}"
+    l "Oh, don't stand on ceremony. Haruna and I are friends, after all.{#ch11_l_033}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：黙って言うことを聞きなさい。

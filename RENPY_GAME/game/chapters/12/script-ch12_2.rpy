@@ -16,7 +16,7 @@ label ch12_2_scene_525:
     # アキナ：どこかの幸せな童話のように、
     $ show_sprites(("ak 1", "s 2 sad"))
     voice "ch12_ak_011"
-    ak "Like some happy fairy tale, clicking your heels three times won't take you back to your world.{#ch12_ak_011}"
+    ak "This isn't some fairy tale. Clicking your heels three times won't take you home.{#ch12_ak_011}"
 
     # アキナ：誰も本当に助けてなんてくれない。
     voice "ch12_ak_012"
@@ -65,11 +65,11 @@ label ch12_2_scene_525:
 
     # デルフリンガー：おい、相棒。
     voice "ch12_d_001"
-    d "Hey, partner. That girl's movements are no joke—watch out.{#ch12_d_001}"
+    d "Hey, partner, watch out. That girl's got some moves!{#ch12_d_001}"
 
     # サイト：そんなこといわれても！  [voice 13335]
     voice "ch12_s_035"
-    s "Don't tell me that!{#ch12_s_035}"
+    s "Easy for you to say!{#ch12_s_035}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # ハルナ：そんな目で私を見ないで……。  [voice 2621]
@@ -87,7 +87,7 @@ label ch12_2_scene_525:
     # アキナ：……っ！
     $ show_sprites(("ak 1 angry", "s 8 angry"))
     voice "ch12_ak_016"
-    ak "…! What's this presence!?{#ch12_ak_016}"
+    ak "…! What's that I'm sensing?!{#ch12_ak_016}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -142,13 +142,13 @@ label ch12_2_scene_526:
     # ルイズ：自分の危険もかえりみず、
 
     voice "ch12_l_033"
-    l "Rushing out to meet Saito without a thought for my own danger… and what are you two playing at!? {#ch12_l_033}"
+    l "I risk my life to come and get Saito, and what do I find…?{#ch12_l_033}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：な、なな、なにをじゃれあってるのかしら？
     $ show_sprites(("l 1 shy",))
     voice "ch12_l_034"
-    l "W-What are you two playing at!?{#ch12_l_034}"
+    l "W-Why are you two fooling around together?!{#ch12_l_034}"
 
     # サイト：ル、ルイズ！  [voice 13337]
     voice "ch12_s_037"
@@ -172,7 +172,7 @@ label ch12_2_scene_526:
     # ルイズ：……？
     $ show_sprites(("l 1", "ak 1 angry"))
     voice "ch12_l_035"
-    l "…? Haruna? What's with that way of speaking?{#ch12_l_035}"
+    l "…? Haruna? What's with that language?{#ch12_l_035}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：いままでの優等生ぶりは嘘で、
@@ -199,19 +199,19 @@ label ch12_2_scene_526:
     # サイト：ウェザリーに操られてるらしいんだ。
     $ show_sprites(("l 1", "s 2 angry"))
     voice "ch12_s_039"
-    s "Looks like Weatherly's controlling her. She says she's the bomb-thrower.{#ch12_s_039}"
+    s "Looks like Weatherby's controlling her. She says she's the bomber.{#ch12_s_039}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんですって！
     $ show_sprites(("l 1 angry", "s 2 angry"))
     voice "ch12_l_038"
-    l "What!? So Weatherly's the mastermind!?{#ch12_l_038}"
+    l "What?! So Weatherby's behind all this?!{#ch12_l_038}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：だ、だったら、あの舞台は何だったのよ。
     $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch12_l_039"
-    l "T-Then what was that play all about? Hmph, making fools of us.{#ch12_l_039}"
+    l "Th-Then what was that play all about?! How dare she make fools of us!{#ch12_l_039}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -219,7 +219,7 @@ label ch12_2_scene_526:
     # アキナ：ウェザリー様を呼び捨てにするな。
     $ show_sprites(("ak 1 angry",))
     voice "ch12_ak_021"
-    ak "Don't say Weatherly-sama's name without honorifics. And don't ignore me!{#ch12_ak_021}"
+    ak "That's Weatherby-sama to you! And don't you dare ignore me!{#ch12_ak_021}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -255,7 +255,7 @@ label ch12_2_scene_526:
     # アキナ：言っただろ、トリスタニアでの破壊活動よ。
     $ show_sprites(("l 1", "ak 1"))
     voice "ch12_ak_022"
-    ak "I told you, didn't I? Sabotage in Tristain. As the bomb-thrower.{#ch12_ak_022}"
+    ak "I told you. I'm the bomber. My job is to wreak havoc in Tristania.{#ch12_ak_022}"
 
     # アキナ：魔法学院に入り込んだのは、
     voice "ch12_ak_023"
@@ -281,7 +281,7 @@ label ch12_2_scene_526:
     # アキナ：サイトに出会っちまったせいで
     $ show_sprites(("l 1 angry", "ak 1"))
     voice "ch12_ak_025"
-    ak "Meeting Saito made Haruna's consciousness stronger and threw off my plans, but…{#ch12_ak_025}"
+    ak "But once she met Saito, Haruna started getting stronger, and that threw a wrench in my plans.{#ch12_ak_025}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：この力は姫さまの……。
@@ -293,13 +293,13 @@ label ch12_2_scene_526:
     # ルイズ：あなた達のような下郎が
     $ show_sprites(("l 3", "ak 1"))
     voice "ch12_l_044"
-    l "For lowly wretches like you to touch it so casually—outrageous!{#ch12_l_044}"
+    l "How dare lowlifes like you even think of laying your hands on it?!{#ch12_l_044}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：ふん、面白い。
     $ show_sprites(("l 3", "ak 1 happy"))
     voice "ch12_ak_026"
-    ak "Hmph, how interesting. However polite you act, in the end it's power that decides.{#ch12_ak_026}"
+    ak "Hmph, that's rich. Put on all the airs you like. In the end, might makes right.{#ch12_ak_026}"
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：さあ、出ておいで！  [voice 224]
@@ -348,7 +348,7 @@ label ch12_2_scene_527:
     # ルイズ：ふふふ、思い知ったかしら？  [voice 7265]
     $ show_sprites(("ak 1 angry", "l 1 happy"))
     voice "ch12_l_045"
-    l "Fufufu, now do you understand?{#ch12_l_045}"
+    l "Heh heh. Learned your lesson yet?{#ch12_l_045}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # ハルナ：た、助けて。
@@ -361,13 +361,13 @@ label ch12_2_scene_527:
     # サイト：また、春奈のふりをしようという作戦か。  [voice 13342]
     $ show_sprites(("ak 1 sad", "s 1 angry"))
     voice "ch12_s_042"
-    s "Another trick to make me think she's Haruna, is it?{#ch12_s_042}"
+    s "Pretending to be Haruna again, are you?{#ch12_s_042}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：やめろ、出てくるんじゃねぇ！
     $ show_sprites(("ak 1 angry", "s 1 angry"))
     voice "ch12_ak_029"
-    ak "Stop it, don't come out! I am me!{#ch12_ak_029}"
+    ak "Stop it, stay out of this! I'm me!{#ch12_ak_029}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # ハルナ：ひ、平賀く……。  [voice 2623]
@@ -415,6 +415,7 @@ label ch12_2_scene_527:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # null：………。  (no voice — пропущено по образцу ch11_2)
+    th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BG       stage    image=+47, level=200]
     $ fade_fx("cafe_entrance")
@@ -423,7 +424,7 @@ label ch12_2_scene_527:
     # サイト：くそっ、アキナを取り逃がしちまうなんて。
     $ show_sprites(("s 1 sad",))
     voice "ch12_s_045"
-    s "Damn, I let Akina get away. What a blunder.{#ch12_s_045}"
+    s "Damn it, I let Akina get away. I really blew it.{#ch12_s_045}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -438,11 +439,11 @@ label ch12_2_scene_527:
     # デルフリンガー：催眠魔法だな。
     $ show_sprites(("l 1", "d 1", "s 1 sad"))
     voice "ch12_d_002"
-    d "Hypnosis. They've implanted a false second personality into her to control and manipulate her.{#ch12_d_002}"
+    d "Hypnotic magic. You plant a second, artificial personality in someone's mind so you can control them.{#ch12_d_002}"
 
     # デルフリンガー：それともうひとつ。
     voice "ch12_d_003"
-    d "And one more thing. The girl's physical abilities are boosted by another suggestion or spell.{#ch12_d_003}"
+    d "And there's more. They've used some other suggestion or spell to make that girl stronger, too.{#ch12_d_003}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
@@ -482,11 +483,11 @@ label ch12_2_scene_527:
     # ルイズ：どうやらレコン・キスタは、
     $ show_sprites(("l 1 sad", "s 1 angry"))
     voice "ch12_l_049"
-    l "Apparently Reconquista used the repair work after the bombings to slip in soldiers and plant cannons…{#ch12_l_049}"
+    l "It seems the Reconquista used the repairs after the bombings as cover to bring in troops and set up batteries…{#ch12_l_049}"
 
     # ルイズ：今回のトリスタニアへの攻撃を準備していたの。  [voice 7270]
     voice "ch12_l_050"
-    l "—and prepare this attack on Tristain.{#ch12_l_050}"
+    l "That's how they prepared for this attack on Tristania.{#ch12_l_050}"
 
     # [SPRITE   lay1     image=+335, level=154, dir=2A]
     # ルイズ：この攻撃の混乱に乗じて、残った空中艦隊で、
@@ -504,7 +505,7 @@ label ch12_2_scene_527:
     # サイト：じゃあ、早く援軍に向かわないと！  [voice 13348]
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch12_s_048"
-    s "Then we have to get to the reinforcements fast!{#ch12_s_048}"
+    s "Then we'd better go help them, fast!{#ch12_s_048}"
 
     # [SPRITE   lay1     image=+335, level=154, dir=2A]
     # ルイズ：……ええ。
@@ -516,7 +517,7 @@ label ch12_2_scene_527:
     # ルイズ：姫さまからこのトリスタニアで
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch12_l_054"
-    l "I got permission from the Princess to use Void magic here in Tristain.{#ch12_l_054}"
+    l "The princess gave me permission to use Void magic here in Tristania.{#ch12_l_054}"
 
     # ルイズ：虚無の魔法で艦隊を追い返してみせるわ。  [voice 7275]
     voice "ch12_l_055"
@@ -542,17 +543,17 @@ label ch12_2_scene_527:
     # ルイズ：虚無の系列は、エクスプロージョンだけ
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch12_l_057"
-    l "The Void lineage isn't only Explosion.{#ch12_l_057}"
+    l "I mean Explosion isn't the only Void spell.{#ch12_l_057}"
 
     # [SPRITE   lay5     image=+429, level=155, dir=2A]
     # サイト：（……確かに。
     $ show_sprites(("l 1", "s 3 sad"))
-    s "…Indeed. Now that the existence of Void is barely known, we could probably catch the enemy off guard… {#ch12_s_051}"
+    th "She's right. While so few people know about Void magic, we should be able to catch the enemy off guard.{#ch12_s_051}"
 
     menu:
-        "Believe Louise.{#ch12_2_c_527_1}":
+        "Trust Louise.{#ch12_2_c_527_1}":
             jump ch12_2_scene_528
-        "It's Louise, isn't it?{#ch12_2_c_527_2}":
+        "But this is Louise we're talking about…{#ch12_2_c_527_2}":
             jump ch12_2_scene_529
         "Come what may!{#ch12_2_c_527_3}":
             jump ch12_2_scene_530
@@ -591,13 +592,13 @@ label ch12_2_scene_529:
     # [SPRITE   lay5     image=+396, level=155, dir=1A]
     # サイト：（……でも、ルイズだしなあ？）
     $ show_sprites(("l 1", "s 1 sad"))
-    th "But… it is Louise, isn't it…?{#ch12_s_053}"
+    th "Still… this is Louise we're talking about…{#ch12_s_053}"
 
     # [SPRITE   lay1     image=+306, level=154, dir=1A]
     # ルイズ：なによ、その不安そうな顔は！
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch12_l_059"
-    l "What's that worried look for! You're still my familiar, aren't you!? Perhaps you need a punishment right now…{#ch12_l_059}"
+    l "What's with that worried look?! And you call yourself my familiar?! Maybe I should punish you right here and now…{#ch12_l_059}"
 
     # [SPRITE   lay5     image=+394, level=155, dir=1A]
     # サイト：り、了解であります。
@@ -632,7 +633,7 @@ label ch12_2_scene_530:
     # ルイズ：なんか、納得できないけど、
     $ show_sprites(("l 3", "s 1 angry"))
     voice "ch12_l_061"
-    l "Somehow, you don't look convinced, but I think you understood.{#ch12_l_061}"
+    l "I'm not too happy with that answer, but at least you seem to understand.{#ch12_l_061}"
 
     # → next scene 531
     jump ch12_2_scene_531
@@ -649,7 +650,7 @@ label ch12_2_scene_531:
     # サイト：それで、魔法はどこで仕掛けるんだ？
     $ show_sprites(("l 1 happy", "s 3 sad"))
     voice "ch12_s_056"
-    s "So where are you casting the spell? I didn't bring the Zero Fighter.{#ch12_s_056}"
+    s "So where are you going to cast it? We don't have the Zero with us.{#ch12_s_056}"
 
     # [SPRITE   lay1     image=+302, level=154, dir=1A]
     # ルイズ：それは決めてるわ。  [voice 7282]
@@ -696,7 +697,7 @@ label ch12_2_scene_532:
     # ハルナ：（こんなことをしてどうなるというの。
     $ show_sprites(("ha 1 sad",))
     voice "ch12_ha_013"
-    th "What good will this do? Stop this foolishness…{#ch12_ha_013}"
+    th "What good will this do? Let's stop this nonsense…{#ch12_ha_013}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
@@ -714,20 +715,20 @@ label ch12_2_scene_532:
     # ハルナ：（無理よ、そんなことしても
     $ show_sprites(("ha 1 sad",))
     voice "ch12_ha_014"
-    th "It's no use. Even if you do, Hiraga-kun won't change…{#ch12_ha_014}"
+    th "It won't work. Nothing you do will change how Hiraga-kun feels.{#ch12_ha_014}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：じゃあ。
     $ show_sprites(("ak 1",))
     voice "ch12_ak_036"
-    ak "Then I'll just have Weatherly-sama tinker with your head.{#ch12_ak_036}"
+    ak "Then I'll just have Weatherby-sama mess with his mind.{#ch12_ak_036}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：あたし達だけを見てくれるサイトの
     $ show_sprites(("ak 1 happy",))
     voice "ch12_ak_037"
-    ak "And I'll have a Saito who only looks at us.{#ch12_ak_037}"
+    ak "And there you have it! A Saito who only has eyes for us.{#ch12_ak_037}"
 
     # [SPRITE   lay21    image=+1017, level=160, dir=1A]
     # アキナ：そうだな。
@@ -753,7 +754,7 @@ label ch12_2_scene_532:
     # アキナ：あたしじゃない誰か、が……、いるんだぞ。  [voice 237]
     $ show_sprites(("ak 1 sad",))
     voice "ch12_ak_040"
-    ak "Someone who isn't me… is there, you know.{#ch12_ak_040}"
+    ak "Someone else… someone who isn't me, right there beside him.{#ch12_ak_040}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
@@ -771,7 +772,7 @@ label ch12_2_scene_532:
 
     # アキナ：あたしはいやだ、他の女なんて許さない。
     voice "ch12_ak_042"
-    ak "I won't have it—no other woman. If it were me… I could have Saito.{#ch12_ak_042}"
+    ak "Well, I won't stand for it! I won't let anyone else have him. I could make Saito mine, you know…{#ch12_ak_042}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：サイトの腕の中で抱きしめてもらえるんだぞ。
@@ -783,7 +784,7 @@ label ch12_2_scene_532:
     # アキナ：力を貸すんだ。
     $ show_sprites(("ak 1",))
     voice "ch12_ak_044"
-    ak "Lend me your power, Haruna.{#ch12_ak_044}"
+    ak "Help me, Haruna.{#ch12_ak_044}"
 
     # アキナ：あんなルイズなんかやっつけて、
     voice "ch12_ak_045"
@@ -807,7 +808,7 @@ label ch12_2_scene_532:
     # アキナ：よく言うよ。
     $ show_sprites(("ak 1 happy",))
     voice "ch12_ak_046"
-    ak "Well said. I'm another you. I couldn't lie to myself.{#ch12_ak_046}"
+    ak "Oh, please. I'm your other self. Do you really think you can lie to me?{#ch12_ak_046}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
@@ -840,20 +841,20 @@ label ch12_2_scene_533:
 
     # ルイズ：それに、こないだもそうだったけど、
     voice "ch12_l_065"
-    l "And, as last time, Void magic takes time to chant.{#ch12_l_065}"
+    l "And as you saw last time, Void spells take a long time to cast.{#ch12_l_065}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：両方とも、しっかり確保するのよ！
     $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch12_l_066"
-    l "Secure both. Understood?{#ch12_l_066}"
+    l "Make sure I have both a clear view and enough time, got it?{#ch12_l_066}"
 
     # サイト：分かってる！
     voice "ch12_s_057"
     s "I got it! Leave it to me!{#ch12_s_057}"
 
     # サイト：（……しかし、城内まで戦場になってるとはな。
-    th "Still, the castle grounds have turned into a battlefield too. This is rough…{#ch12_s_058}"
+    th "I never thought they'd be fighting inside the castle, too. This won't be easy…{#ch12_s_058}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -872,7 +873,7 @@ label ch12_2_scene_533:
     # デルフリンガー：気をつけろ、相棒！  [voice 1371]
     $ show_sprites(("d 1 angry", "s 2 angry"))
     voice "ch12_d_004"
-    d "Careful, partner!"
+    d "Careful, partner!{#m_shared_8875}"
 
     play sound sfx_0063
     # [BG       stage    vibrate=21]
@@ -904,7 +905,7 @@ label ch12_2_scene_533:
     # サイト：な、なんとか大丈夫！  [voice 13357]
     $ show_sprites(("l 1 sad", "s 4 angry"))
     voice "ch12_s_060"
-    s "I-I'm fine, somehow!{#ch12_s_060}"
+    s "I-I'm still in one piece!{#ch12_s_060}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：（……容赦なしかよ！）
@@ -926,18 +927,18 @@ label ch12_2_scene_533:
 
     # ウェザリー：あら。
     voice "ch12_w_001"
-    w "My, what a coincidence… Or should I say, the cast has assembled?{#ch12_w_001}"
+    w "My, what a coincidence… Or should I say the whole cast is here?{#ch12_w_001}"
 
     # ウェザリー：ここで何をする気かしらないけど……。
     voice "ch12_w_002"
-    w "I don't know what you plan to do here… but meeting me was your misfortune.{#ch12_w_002}"
+    w "I don't know what you're planning… but it's your bad luck you ran into me.{#ch12_w_002}"
 
     menu:
         "Haruna!{#ch12_2_c_533_1}":
             jump ch12_2_scene_534
         "Akina!{#ch12_2_c_533_2}":
             jump ch12_3
-        "Weatherly!{#ch12_2_c_533_3}":
+        "Weatherby!{#ch12_2_c_533_3}":
             jump ch12_3_scene_536
 
 label ch12_2_scene_534:
@@ -961,7 +962,7 @@ label ch12_2_scene_534:
 
     # サイト：絶対になんとかするから待ってるんだぞ！
     voice "ch12_s_064"
-    s "I absolutely will think of something, so wait for me! Haruna! {#ch12_s_064}"
+    s "Hang on, Haruna! I promise I'll find a way!{#ch12_s_064}"
 
     # → next scene 537
     jump ch12_3_scene_537

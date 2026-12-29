@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (294)
+## WARNING (304)
 
 - W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
@@ -19,6 +19,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:341: Agility
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:440: Air Force
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:434: Air Needle
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:1514: As I thought, Haruna was worrying. / When I find Haruna, / what should
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:352: Attack
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:335: Attack Power
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:565: Attack type
@@ -148,11 +149,15 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:1625: … / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_0
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36445: …{#dupmerge_0017}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42919: …{#dupmerge_0018}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44208: …{#dupmerge_0019}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:824: …… {#dupmerge_0020}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:907: …… {#dupmerge_0021}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:130: …….{#ch5_8_th_008}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:40747: ……{#ch6_t_004}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:1060: ……… / …… / …
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:30: ……… …… …{#ch5_11_th_009}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:98: ……… …… …{#dupmerge_0022}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:33184: ………………
@@ -165,6 +170,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:343: Agility
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:444: Air Force
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:438: Air Needle
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:1512: As I thought, Haruna was worrying. / When I find Haruna, / what should
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:354: Attack
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:337: Attack Power
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:569: Attack type
@@ -294,16 +300,20 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:1623: … / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_0
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36440: …{#dupmerge_0017}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0018}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49087: …{#dupmerge_0019}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:905: …… {#dupmerge_0020}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49083: …… {#dupmerge_0021}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:130: …….{#ch5_8_th_008}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:40744: ……{#ch6_t_004}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:1058: ……… / …… / …
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:30: ……… …… …{#ch5_11_th_009}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:98: ……… …… …{#dupmerge_0022}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:33179: ………………
 - W2 29 ogg not referenced by any script
-- I1 ch9: 121 script strings > 120 source talk
+- I1 ch10: 531 script strings > 492 source talk
 
 ## INFO (5)
 
@@ -311,5 +321,5 @@
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15812 ogg=15835 missing=0
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1603 rpy=269 strings(strict=17763) tl_old=japanese:18283,russian:18310
+- labels=1603 rpy=269 strings(strict=17763) tl_old=japanese:18288,russian:18315
 

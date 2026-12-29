@@ -20,17 +20,17 @@ label ch11_4_scene_500:
     # サイト：ふぅ、やっとトリスタニアについたな。  [voice 13289]
     $ show_sprites(("l 1 angry", "s 1"))
     voice "ch11_s_097"
-    s "Whew, we finally made it to Tristain.{#ch11_s_097}"
+    s "Whew, we finally made it to Tristania.{#ch11_s_097}"
 
     # ルイズ：もう、シャキッとしなさいよね。
     voice "ch11_l_036"
-    l "Honestly, snap out of it. Snap!{#ch11_l_036}"
+    l "Oh, pull yourself together, will you? Chin up!{#ch11_l_036}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：さっきから何怒ってるんだよ。
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch11_s_098"
-    s "Why are you so angry all of a sudden? You've been pouting this whole time.{#ch11_s_098}"
+    s "What are you so mad about? You've been sulking all this time.{#ch11_s_098}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：怒ってなんかないわよ！  [voice 7195]
@@ -49,13 +49,13 @@ label ch11_4_scene_500:
     l "Hmph!{#ch11_l_038}"
 
     # サイト：（はぁ……困ったなぁ）
-    s "Sigh… What am I going to do?{#ch11_s_100}"
+    th "Sigh… What am I going to do?{#ch11_s_100}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：あ！
     $ show_sprites(("l 1 angry", "s 1 happy"))
     voice "ch11_s_101"
-    s "Ah! Isn't that Haruna and Weatherly-san? What luck, running into them here!{#ch11_s_101}"
+    s "Ah! Isn't that Haruna and Weatherby-san? What luck, running into them here!{#ch11_s_101}"
 
     # サイト：おーい、春奈ー！  [voice 13293]
     voice "ch11_s_102"
@@ -77,14 +77,14 @@ label ch11_4_scene_500:
     # ウェザリー：これはこれは、ミス・ヴァリエールにサイト！
     $ show_sprites(("ha 1", "w 1 happy"))
     voice "ch11_w_029"
-    w "Well, well. If it isn't Miss Valliere and Saito! What a coincidence, meeting you here.{#ch11_w_029}"
+    w "Well, well, if it isn't Miss Vallière and Saito! What a coincidence, running into you here.{#ch11_w_029}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：あら、ウェザリー。
     $ show_sprites(("l 1", "w 1 happy"))
     voice "ch11_l_039"
-    l "Oh, Weatherly. Just the one we wanted.{#ch11_l_039}"
+    l "Oh, Weatherby. Just the one we wanted.{#ch11_l_039}"
 
     # ルイズ：ハルナの忘れ物を届けに来たのよ。  [voice 7198]
     voice "ch11_l_040"
@@ -106,7 +106,7 @@ label ch11_4_scene_500:
     # サイト：この手帳なんだけど。  [voice 13295]
     $ show_sprites(("ha 1", "s 1"))
     voice "ch11_s_104"
-    s "About this notebook…{#ch11_s_104}"
+    s "It's this notebook.{#ch11_s_104}"
 
     # ハルナ：そう、ありがと。  [voice 2611]
     voice "ch11_ha_056"
@@ -114,23 +114,23 @@ label ch11_4_scene_500:
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：（……？）
-    s "…?{#ch11_s_105}"
+    th "…?{#ch11_s_105}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（なんだ、この違和感？）
     $ show_sprites(("ha 1", "s 1 sad"))
-    s "What's this strange feeling?{#ch11_s_106}"
+    th "What's this strange feeling?{#ch11_s_106}"
 
     # サイト：なあ、ウェザリーさん……。
     voice "ch11_s_107"
-    s "Say, Weatherly-san… Is something wrong with Haruna?{#ch11_s_107}"
+    s "Say, Weatherby-san… Is something wrong with Haruna?{#ch11_s_107}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：さあ？  [voice 16108]
     $ show_sprites(("w 1", "s 1 sad"))
     voice "ch11_w_031"
-    w "Well?{#ch11_w_031}"
+    w "Who knows?{#ch11_w_031}"
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：あんなに感動的なお別れのあとに
@@ -142,11 +142,11 @@ label ch11_4_scene_500:
     # ウェザリー：それよりも、いい機会だから少し話を聞かせて
     $ show_sprites(("w 1", "s 1 sad"))
     voice "ch11_w_033"
-    w "More than that, since we have a good opportunity, won't you tell me a little about yourself? I'm actually stuck for ideas for my next play.{#ch11_w_033}"
+    w "Anyway, now that you're here, would you mind telling me a bit about yourself? I'm short of ideas for my next play.{#ch11_w_033}"
 
     # ウェザリー：この前は公演の準備で、
     voice "ch11_w_034"
-    w "Last time, with the preparations for the performance, we hardly had a chance to talk personally.{#ch11_w_034}"
+    w "We were so busy getting ready for the show last time that we barely had a chance to talk about ourselves.{#ch11_w_034}"
 
     # ウェザリー：ハルナから聞いたけど、サイトは凄い剣士で、
     voice "ch11_w_035"
@@ -157,7 +157,7 @@ label ch11_4_scene_500:
     # ルイズ：そんなことを話したの！
     $ show_sprites(("w 1", "l 1 angry"))
     voice "ch11_l_041"
-    l "You told her such things! That's no good, Haruna!{#ch11_l_041}"
+    l "You told her that?! Haruna, you shouldn't have!{#ch11_l_041}"
 
     # [SPRITE   lay20    hide]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -168,14 +168,14 @@ label ch11_4_scene_500:
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：そんなヒーローの生い立ちってどんななの？  [voice 16113]
     voice "ch11_w_036"
-    w "So what's the childhood of such a hero like?{#ch11_w_036}"
+    w "So, what was it like growing up as such a hero?{#ch11_w_036}"
 
     menu:
         "That was when I…{#ch11_4_c_500_1}":
             jump ch11_4_scene_501
         "Um, well…{#ch11_4_c_500_2}":
             jump ch11_4_scene_502
-        "My adult charm…{#ch11_4_c_500_3}":
+        "Her grown-up charm…{#ch11_4_c_500_3}":
             jump ch11_4_scene_503
 
 label ch11_4_scene_501:
@@ -229,12 +229,12 @@ label ch11_4_scene_502:
 
     # ルイズ：ごめんなさい。
     voice "ch11_l_044"
-    l "I'm sorry. Weatherly, we're not allowed to talk about this.{#ch11_l_044}"
+    l "I'm sorry. Weatherby, we're not allowed to talk about this.{#ch11_l_044}"
     $ tndl(30)
 
     # ルイズ：あなたがいま知ってることも
     voice "ch11_l_045"
-    l "Please don't say aloud what you've just learned.{#ch11_l_045}"
+    l "And please keep what you already know to yourself.{#ch11_l_045}"
 
     # → next scene 504
     jump ch11_4_scene_504
@@ -252,24 +252,24 @@ label ch11_4_scene_503:
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（そ、そんなに迫られると、
     $ show_sprites(("w 1", "s 3 sad"))
-    s "When she presses me like that, my adult charm…{#ch11_s_110}"
+    th "W-when she gets that close, with all that grown-up charm of hers…{#ch11_s_110}"
 
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
     # サイト：（なんだか知っていることを
     $ show_sprites(("w 1", "s 3 shy"))
-    s "I feel like I'm about to tell her everything I know…{#ch11_s_111}"
+    th "I feel like I'm about to tell her everything I know…{#ch11_s_111}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ビバ猫耳！
     $ show_sprites(("w 1", "s 1 shy"))
-    s "Long live cat ears! Bravo!{#ch11_s_112}"
+    th "Long live cat ears! Bravo!{#ch11_s_112}"
 
     # [SPRITE   lay20    hide]
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：な、何を考えているのよ！
     $ show_sprites(("l 3 angry", "s 1 shy"))
     voice "ch11_l_046"
-    l "W-What are you thinking! Stupid dog!{#ch11_l_046}"
+    l "Wh-what are you thinking, you stupid dog?!{#ch11_l_046}"
     $ tndl(-30)
 
     # → next scene 504
@@ -289,7 +289,7 @@ label ch11_4_scene_504:
     # ウェザリー：固いこと言わなくても、いいじゃない？  [voice 16114]
     $ show_sprites(("l 3 angry", "w 1 happy"))
     voice "ch11_w_037"
-    w "You don't have to be so formal, you know?{#ch11_w_037}"
+    w "Oh, do we have to be so strict about the rules?{#ch11_w_037}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：ち、ちょっとまって！  [voice 7205]
@@ -299,13 +299,13 @@ label ch11_4_scene_504:
 
     # ウェザリー：もちろん、若き天才魔法使いの
     voice "ch11_w_038"
-    w "Of course, I'm also interested in the young genius mage, Miss Valliere.{#ch11_w_038}"
+    w "Of course, I'm just as interested in you, Miss Vallière. Such a gifted young mage!{#ch11_w_038}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：あら、それほどでも。
     $ show_sprites(("l 1", "w 1 happy"))
     voice "ch11_l_048"
-    l "Oh, I'm not that… I mean, no!{#ch11_l_048}"
+    l "Oh, you flatter me… Wait, that's not the point!{#ch11_l_048}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：と、とにかく！
@@ -322,7 +322,7 @@ label ch11_4_scene_504:
     # サイト：急にどうしたんだよ！
     $ show_sprites(("l 3 angry", "s 3 angry"))
     voice "ch11_s_113"
-    s "What's gotten into you all of a sudden! Louise!{#ch11_s_113}"
+    s "What's gotten into you all of a sudden, Louise?!{#ch11_s_113}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：じ、じゃあな……春奈！
@@ -352,27 +352,27 @@ label ch11_4_scene_504:
     # アキナ：あいかわらず馬鹿な奴ら。  [voice 194]
 
     voice "ch11_ak_002"
-    ak "The same stupid fools as ever.{#ch11_ak_002}"
+    ak "As stupid as ever.{#ch11_ak_002}"
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：ふふ、勘付かれたかな？  [voice 16116]
     $ show_sprites(("w 1 happy", "ak 1"))
     voice "ch11_w_039"
-    w "Fufu, did she notice?{#ch11_w_039}"
+    w "Heh. I wonder if she caught on.{#ch11_w_039}"
 
     # ウェザリー：まあ、全て手遅れだけどね。
     voice "ch11_w_040"
-    w "Well, it's too late for all of that now. For those young ladies, at least.{#ch11_w_040}"
+    w "Well, it's too late now. For those young ladies, at least.{#ch11_w_040}"
 
     # アキナ：最後に欲張りすぎね。
     voice "ch11_ak_003"
-    ak "Don't get greedy at the very end. The final act is about to begin…{#ch11_ak_003}"
+    ak "You're getting greedy at the last minute. The curtain's about to rise on the final act…{#ch11_ak_003}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：アキナはどうなの？
     $ show_sprites(("w 1", "ak 1"))
     voice "ch11_w_041"
-    w "What about you, Akina? That boy, Saito.{#ch11_w_041}"
+    w "And you, Akina? What do you think of that boy Saito?{#ch11_w_041}"
 
     # [SPRITE   lay21    image=+1025, level=160, dir=1A]
     # アキナ：……っ！
@@ -408,7 +408,7 @@ label ch11_4_scene_505:
     # サイト：さっきはどうしたんだよ？
     $ show_sprites(("l 1", "s 3 angry"))
     voice "ch11_s_115"
-    s "What was that about? Acting so strange all of a sudden… It's weird.{#ch11_s_115}"
+    s "What was that all about earlier? You started acting really weird all of a sudden.{#ch11_s_115}"
 
     # ルイズ：あんた、何も気がつかなかったの？  [voice 7209]
     voice "ch11_l_051"
@@ -424,7 +424,7 @@ label ch11_4_scene_505:
     # ルイズ：あのウェザリーの態度……。
     $ show_sprites(("l 3", "s 3 sad"))
     voice "ch11_l_052"
-    l "That Weatherly's attitude… I never noticed before, but now that I think about it, a lot of it is suspicious.{#ch11_l_052}"
+    l "The way Weatherby acted… I never noticed it before, but now that I think about it, a lot of things don't add up.{#ch11_l_052}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：どこが？
@@ -434,7 +434,7 @@ label ch11_4_scene_505:
 
     # ルイズ：いきなり街中で会ったのがまず不自然よ。
     voice "ch11_l_053"
-    l "First, running into her in the street like that was unnatural. It was as if she knew we were coming.{#ch11_l_053}"
+    l "For starters, isn't it odd that we just happened to run into her in town? Almost as if she knew we were coming.{#ch11_l_053}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：それに、いきなりわたし達を
@@ -464,7 +464,7 @@ label ch11_4_scene_505:
     # ルイズ：それは冗談としても。
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch11_l_056"
-    l "Even setting that aside as a joke… something might happen.{#ch11_l_056}"
+    l "But seriously… something might be about to happen.{#ch11_l_056}"
 
     menu:
         "What do you mean?{#ch11_4_c_505_1}":
@@ -498,7 +498,7 @@ label ch11_4_scene_506:
     # ルイズ：とりあえず、もう一度明日から調べましょう。  [voice 7216]
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch11_l_058"
-    l "For now, let's investigate again starting tomorrow.{#ch11_l_058}"
+    l "Anyway, let's look into it again tomorrow.{#ch11_l_058}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -532,7 +532,7 @@ label ch11_4_scene_507:
 
     # ルイズ：やっぱり、疲れてるのかしら。
     voice "ch11_l_060"
-    l "Maybe I'm just tired. I…{#ch11_l_060}"
+    l "Maybe I'm just tired after all…{#ch11_l_060}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -568,7 +568,7 @@ label ch11_4_scene_508:
     # ルイズ：とりあえず、明日からもう一度地道に
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch11_l_062"
-    l "For now, let's carefully investigate again starting tomorrow.{#ch11_l_062}"
+    l "Let's start again tomorrow and go through everything step by step.{#ch11_l_062}"
 
     stop se1
     # [BGM      bgm      stop=1000]

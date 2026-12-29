@@ -9,13 +9,13 @@ testsuite qa_all_chapters:
         description "Вход в главу 11: реальный run Jump + первая реплика"
         run Language(None)
         run Jump("ch11")
-        advance until "Good morning, Saito-san, Miss Varière!" timeout 30.0
+        advance until "Good morning, Saito-san, Miss Vallière!" timeout 30.0
 
     testcase ch12_entry:
         description "Вход в главу 12: реальный run Jump + первая реплика"
         run Language(None)
         run Jump("ch12")
-        advance until "W-What? Louise, did you cast a spell!?" timeout 30.0
+        advance until "W-What was that? Louise, did you cast a spell?!" timeout 30.0
 
     testcase ch13_entry:
         description "Вход в главу 13: реальный run Jump + первая реплика"

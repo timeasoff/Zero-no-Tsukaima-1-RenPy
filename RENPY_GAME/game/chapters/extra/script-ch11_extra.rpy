@@ -16,7 +16,7 @@ label ch11_x_1876:
     # [SPRITE lay5 +429]
     $ show_sprites(("s 3 sad",))
     voice "ch11x_s_001"
-    s "Where did Haruna go? Maybe she left the academy?{#ch11x_s_001}"
+    s "Where's Haruna gone? Could she have left the Academy grounds?{#ch11x_s_001}"
     # [SPRITE lay9 +935]
     $ show_sprites(("c 1 sad",))
     voice "ch11x_c_001"
@@ -38,7 +38,7 @@ label ch11_x_1876:
     voice "ch11x_c_003"
     c "Haruna? No, I haven't seen her. Did something happen to her?{#ch11x_c_003}"
     voice "ch11x_s_005"
-    s "Well, she's been missing since this morning…{#ch11x_s_005}"
+    s "Apparently, no one's seen her since this morning…{#ch11x_s_005}"
     voice "ch11x_s_006"
     s "And… she seemed to be worrying about that troupe offer…{#ch11x_s_006}"
     # [SPRITE lay9 +935]
@@ -52,14 +52,14 @@ label ch11_x_1876:
     voice "ch11x_c_005"
     c "Let me ask you instead. What do you think she should do, Saito?{#ch11x_c_005}"
     voice "ch11x_s_008"
-    s "Th-That's…{#ch11x_s_008}"
+    s "W-well…{#ch11x_s_008}"
     # 【選択肢】 → 1877 / 1878 / 1879
     menu:
-        "Leave it to Haruna's decision.{#ch11x_c_1876_1}":
+        "Let Haruna decide.{#ch11x_c_1876_1}":
             jump ch11_x_1877
-        "Should I stop her?{#ch11x_c_1876_2}":
+        "Should I ask Haruna to stay?{#ch11x_c_1876_2}":
             jump ch11_x_1878
-        "...I don't know.{#ch11x_c_1876_3}":
+        "…I don't know.{#ch11x_c_1876_3}":
             jump ch11_x_1879
     return
 
@@ -67,7 +67,7 @@ label ch11_x_1877:
     # ==== SCENE 1877 ====
     $ show_sprites(("c 1", "s 1 sad"))
     voice "ch11x_s_009"
-    s "I… I think we should leave it to Haruna's decision.{#ch11x_s_009}"
+    s "I… I think we should let Haruna decide.{#ch11x_s_009}"
     $ tndl(30)
     jump ch11_x_1880
 
@@ -94,7 +94,7 @@ label ch11_x_1880:
     voice "ch11x_c_006"
     c "Then tell her what's in your heart, Saito.{#ch11x_c_006}"
     voice "ch11x_c_007"
-    c "It may be imposing your feelings, but true words have power of their own.{#ch11x_c_007}"
+    c "You may feel you're imposing on her, but sincere words have a power all their own.{#ch11x_c_007}"
     voice "ch11x_c_008"
     c "Though speaking from the heart is itself very difficult.{#ch11x_c_008}"
     voice "ch11x_s_013"
@@ -102,14 +102,14 @@ label ch11_x_1880:
     voice "ch11x_c_009"
     c "In other words, conveying your feelings without being misunderstood is immensely difficult—in a sense, its effect could be called magical.{#ch11x_c_009}"
     voice "ch11x_c_010"
-    c "Magic itself requires the spoken word of incantation, and in that sense…{#ch11x_c_010}"
+    c "After all, magic itself requires words in the form of an incantation, and in that sense…{#ch11x_c_010}"
     $ show_sprites(("c 1 angry", "s 1 sad"))
     voice "ch11x_c_011"
     c "We must study 'the power of words' not as a metaphor, but in its literal sense…{#ch11x_c_011}"
-    s "Ugh, the lecture's started! I have to wrap this up…{#ch11x_s_014}"
+    th "Ugh, the lecture's started! I have to wrap this up…{#ch11x_s_014}"
     $ show_sprites(("c 1 angry", "s 3 sad"))
     voice "ch11x_c_012"
-    c "And, not fearing misunderstanding…{#ch11x_c_012}"
+    c "And, at the risk of being misunderstood, I would go further…{#ch11x_c_012}"
     $ show_sprites(("c 1 angry", "s 3 happy"))
     voice "ch11x_s_015"
     s "P-Professor, sorry. I have to find Haruna quickly!{#ch11x_s_015}"
@@ -117,7 +117,7 @@ label ch11_x_1880:
     voice "ch11x_c_013"
     c "Oh, right. I beg your pardon.{#ch11x_c_013}"
     voice "ch11x_c_014"
-    c "It's my bad habit. I'll look for Haruna too.{#ch11x_c_014}"
+    c "A bad habit of mine. I'll look for Haruna too.{#ch11x_c_014}"
     $ show_sprites(("c 1", "s 1"))
     voice "ch11x_s_016"
     s "Thank you, Professor! I'll check elsewhere!{#ch11x_s_016}"
@@ -148,7 +148,7 @@ label ch11_x_1881:
     voice "ch11x_s_019"
     s "Siesta says she's been missing since morning.{#ch11x_s_019}"
     voice "ch11x_s_020"
-    s "She seemed worried about the troupe offer too… I'm worried.{#ch11x_s_020}"
+    s "She seemed so troubled by the offer to join the troupe, too… I'm worried about her.{#ch11x_s_020}"
     voice "ch11x_t_004"
     t "I see.{#ch11x_t_004}"
     voice "ch11x_s_021"
@@ -159,16 +159,16 @@ label ch11_x_1881:
     t "Decide for yourself.{#ch11x_t_005}"
     $ show_sprites(("t 1", "s 3 sad"))
     voice "ch11x_s_023"
-    s "Th-That's…{#ch11x_s_023}"
+    s "B-but…{#ch11x_s_023}"
     voice "ch11x_s_024"
     s "…{#ch11x_s_024}"
     # 【選択肢】 → 1882 / 1883 / 1884
     menu:
         "Thank you.{#ch11x_c_1881_1}":
             jump ch11_x_1882
-        "Isn't that cold?{#ch11x_c_1881_2}":
+        "Isn't that a bit cold?{#ch11x_c_1881_2}":
             jump ch11_x_1883
-        "...Don't say that to me.{#ch11x_c_1881_3}":
+        "…It's not that easy.{#ch11x_c_1881_3}":
             jump ch11_x_1884
     return
 
@@ -180,7 +180,7 @@ label ch11_x_1882:
     s "If I don't decide for myself, I'll only regret it, whatever happens. And it wouldn't be fair to Haruna.{#ch11x_s_026}"
     $ tndl(30)
     voice "ch11x_s_027"
-    s "My doubts are gone… Thank you.{#ch11x_s_027}"
+    s "That settles it for me… Thanks.{#ch11x_s_027}"
     voice "ch11x_t_006"
     t "It's nothing.{#ch11x_t_006}"
     jump ch11_x_1885
@@ -193,7 +193,7 @@ label ch11_x_1883:
     voice "ch11x_t_007"
     t "It's easy for me to give an answer. It's not my problem, after all.{#ch11x_t_007}"
     voice "ch11x_t_008"
-    t "But would you be satisfied with that? Just following my answer?{#ch11x_t_008}"
+    t "But would you be happy with that? Just doing what I tell you?{#ch11x_t_008}"
     $ show_sprites(("t 1", "s 3 sad"))
     voice "ch11x_s_029"
     s "…{#ch11x_s_029}"
@@ -207,9 +207,9 @@ label ch11_x_1883:
 label ch11_x_1884:
     $ show_sprites(("t 1", "s 1 sad"))
     voice "ch11x_s_031"
-    s "B-But even if you say that, thinking about Haruna just makes me hesitate.{#ch11x_s_031}"
+    s "B-but whenever I think about Haruna, I start having second thoughts.{#ch11x_s_031}"
     voice "ch11x_t_010"
-    t "Hesitation and kindness are different.{#ch11x_t_010}"
+    t "Don't confuse indecision with kindness.{#ch11x_t_010}"
     voice "ch11x_s_032"
     s "I know, but…{#ch11x_s_032}"
     jump ch11_x_1885
@@ -236,12 +236,12 @@ label ch11_x_1886:
     voice "ch11x_s_035"
     s "Haruna…? Doesn't look like she's here.{#ch11x_s_035}"
     # [SPRITE lay3 +852] [SPRITE lay4 +568]
-    s "Guiche and Montmorency!{#ch11x_s_036}"
+    th "Guiche and Monmon!{#ch11x_s_036}"
     $ show_sprites(("m 1", "g 2 happy"))
     voice "ch11x_g_001"
     g "Ah, Montmorency. My beloved. My goddess…{#ch11x_g_001}"
     voice "ch11x_g_002"
-    g "You're everything. You're number one, after all.{#ch11x_g_002}"
+    g "You're my everything. No one comes before you.{#ch11x_g_002}"
     voice "ch11x_g_003"
     g "I love you. I love you, Montmorency.{#ch11x_g_003}"
     $ show_sprites(("m 1 sad", "g 2 happy"))
@@ -249,10 +249,10 @@ label ch11_x_1886:
     m "Yes, yes. That's all you ever say, Guiche.{#ch11x_m_001}"
     $ show_sprites(("m 1 shy", "g 2 happy"))
     voice "ch11x_m_002"
-    m "And yet, annoyingly, whispers of love sound sweet and beautiful…{#ch11x_m_002}"
+    m "And the trouble is, those sweet nothings still sound so lovely…{#ch11x_m_002}"
     $ show_sprites(("s 3 angry",))
     voice "ch11x_s_037"
-    s "Ugh, sorry to interrupt a good moment…{#ch11x_s_037}"
+    s "Uh, sorry to spoil the moment…{#ch11x_s_037}"
     # [BGM stop] [BGM play=+30 → t29]
     stop music fadeout 1.0
     pause(1.0)
@@ -263,7 +263,7 @@ label ch11_x_1886:
     voice "ch11x_g_004"
     g "Whoa!{#ch11x_g_004}"
     voice "ch11x_g_005"
-    g "Hey, you. Don't interrupt our lovers' chat.{#ch11x_g_005}"
+    g "I say, would you kindly refrain from interrupting our tête-à-tête?{#ch11x_g_005}"
     $ show_sprites(("m 1 angry", "g 1 angry"))
     voice "ch11x_m_003"
     m "You're looking for Haruna? Did something happen to her?{#ch11x_m_003}"
@@ -280,20 +280,20 @@ label ch11_x_1886:
     s "I see. Not here either…{#ch11x_s_040}"
     $ show_sprites(("g 2 angry", "s 3 sad"))
     voice "ch11x_g_007"
-    g "More than that, do you understand what position you're in right now?{#ch11x_g_007}"
+    g "…More to the point, do you realize what position you're in right now?{#ch11x_g_007}"
     $ show_sprites(("g 2 angry", "s 1 sad"))
     voice "ch11x_s_041"
     s "Position? Well, thinking about Haruna, I don't know what to do…{#ch11x_s_041}"
     $ show_sprites(("g 1 angry", "s 1 sad"))
     voice "ch11x_g_008"
-    g "That's not it! Clearly, you're interrupting my love chat with Montmorency.{#ch11x_g_008}"
+    g "That's not what I mean! You're the third wheel here. Montmorency and I were having a tender moment!{#ch11x_g_008}"
     voice "ch11x_s_042"
     s "I see.{#ch11x_s_042}"
     # 【選択肢】 → 1887 / 1888
     menu:
         "Help me look for Haruna.{#ch11x_c_1886_1}":
             jump ch11_x_1887
-        "Sorry for interrupting~~{#ch11x_c_1886_2}":
+        "Sorry to interrupt…{#ch11x_c_1886_2}":
             jump ch11_x_1888
     return
 
@@ -303,7 +303,7 @@ label ch11_x_1887:
     s "Since I'm interrupting anyway, won't you help me look for Haruna?{#ch11x_s_043}"
     $ show_sprites(("m 1", "s 3 happy"))
     voice "ch11x_m_005"
-    m "Yes, let's search too. More hands are better.{#ch11x_m_005}"
+    m "Yes, let's join the search. The more of us there are, the better.{#ch11x_m_005}"
     $ show_sprites(("m 1", "s 3 sad"))
     voice "ch11x_s_044"
     s "R-Really?{#ch11x_s_044}"
@@ -314,7 +314,7 @@ label ch11_x_1887:
     g "U-Um…{#ch11x_g_009}"
     $ show_sprites(("m 4 sad", "g 2 sad"))
     voice "ch11x_m_007"
-    m "My? How heartless, Guiche.{#ch11x_m_007}"
+    m "Oh? How heartless of you, Guiche.{#ch11x_m_007}"
     $ show_sprites(("m 4 sad", "g 1 sad"))
     voice "ch11x_g_010"
     g "O-Okay. I'll go too.{#ch11x_g_010}"
@@ -326,24 +326,24 @@ label ch11_x_1888:
     s "…{#ch11x_s_045}"
     $ show_sprites(("g 1 angry", "s 3 angry"))
     voice "ch11x_s_046"
-    s "W-Well then, sorry for interrupting~~{#ch11x_s_046}"
+    s "W-well, sorry to interrupt…{#ch11x_s_046}"
     $ show_sprites(("m 4 angry", "s 3 angry"))
     voice "ch11x_m_008"
-    m "Hey, don't be weird! It's not like I was meeting Guiche in secret!{#ch11x_m_008}"
+    m "Hey, don't go out of your way on our account! You're making it sound like Guiche and I were on a secret date!{#ch11x_m_008}"
     $ show_sprites(("m 4 angry", "s 3 sad"))
     voice "ch11x_s_047"
     s "Huh? It wasn't?{#ch11x_s_047}"
     voice "ch11x_m_009"
-    m "Not at all! Is this what they call commoner shallowness?!{#ch11x_m_009}"
+    m "Absolutely not! Are all commoners this dim?!{#ch11x_m_009}"
     $ show_sprites(("m 4 angry", "g 2 happy"))
     voice "ch11x_g_011"
-    g "Well then, Montmorency. Shall we continue what we were doing…?{#ch11x_g_011}"
+    g "Well then, Montmorency, shall we pick up where we left off…?{#ch11x_g_011}"
     $ show_sprites(("m 1 angry", "g 2 happy"))
     voice "ch11x_m_010"
     m "Guiche! Are you even listening?! Honestly, why did I…?{#ch11x_m_010}"
     $ show_sprites(("m 1", "g 2 happy"))
     voice "ch11x_m_011"
-    m "I'm going to look for Haruna. You too, Guiche. We can have our love chat anytime, can't we?{#ch11x_m_011}"
+    m "I'm going to look for Haruna. Come along, Guiche. We can whisper sweet nothings anytime, can't we?{#ch11x_m_011}"
     $ show_sprites(("m 1", "g 1 sad"))
     voice "ch11x_g_012"
     g "Huh! W-Wait for me, Montmorency! I'll come too!{#ch11x_g_012}"
@@ -351,7 +351,7 @@ label ch11_x_1888:
 
 label ch11_x_1889:
     # ==== SCENE 1889 ====
-    s "I'll keep looking a bit longer…{#ch11x_s_048}"
+    th "I'll keep looking a bit longer…{#ch11x_s_048}"
     stop se1
     stop music fadeout 1.0
     return
@@ -382,7 +382,7 @@ label ch11_x_1890:
     menu:
         "She's fine.{#ch11x_c_1890_1}":
             jump ch11_x_1891
-        "I hope she hasn't done anything rash.{#ch11x_c_1890_2}":
+        "I hope she hasn't given in to despair.{#ch11x_c_1890_2}":
             jump ch11_x_1892
         "She'll come back when she's hungry.{#ch11x_c_1890_3}":
             jump ch11_x_1893
@@ -396,7 +396,7 @@ label ch11_x_1891:
     si "Saito-san…{#ch11x_si_004}"
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch11x_s_053"
-    s "Someone else might find her…{#ch11x_s_053}"
+    s "Someone else might have found her already…{#ch11x_s_053}"
     voice "ch11x_s_054"
     s "Really, there's no need to worry!{#ch11x_s_054}"
     jump ch11_x_1894
@@ -404,7 +404,7 @@ label ch11_x_1891:
 label ch11_x_1892:
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch11x_s_055"
-    s "…I just hope Haruna hasn't done anything rash.{#ch11x_s_055}"
+    s "…I just hope Haruna hasn't given in to despair.{#ch11x_s_055}"
     $ show_sprites(("si 1 angry", "s 3 sad"))
     voice "ch11x_si_005"
     si "Saito-san, it's all right!{#ch11x_si_005}"
@@ -423,13 +423,13 @@ label ch11_x_1893:
     voice "ch11x_si_007"
     si "That's so irresponsible!{#ch11x_si_007}"
     voice "ch11x_si_008"
-    si "It's because you're like that that Haruna-san worries!{#ch11x_si_008}"
+    si "It's that attitude of yours that has Haruna-san so upset!{#ch11x_si_008}"
     $ show_sprites(("si 1 angry", "s 3 sad"))
     voice "ch11x_s_058"
     s "B-But even so…{#ch11x_s_058}"
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch11x_si_009"
-    si "Please try to understand a girl's feelings!{#ch11x_si_009}"
+    si "Please try to understand how she feels!{#ch11x_si_009}"
     $ show_sprites(("si 1 sad", "s 1 sad"))
     voice "ch11x_s_059"
     s "Y-Yes. I'll do my best.{#ch11x_s_059}"
@@ -450,7 +450,7 @@ label ch11_x_1894:
     s "Yeah. Haruna would be glad to hear that. Thanks.{#ch11x_s_062}"
     $ show_sprites(("si 4 happy", "s 1"))
     voice "ch11x_si_012"
-    si "D-Don't say that…{#ch11x_si_012}"
+    si "O-oh, it's nothing…{#ch11x_si_012}"
     voice "ch11x_s_063"
     s "See you later, then.{#ch11x_s_063}"
     $ show_sprites(("si 1", "s 1"))
@@ -468,19 +468,19 @@ label ch11_x_1895:
     voice "ch11x_ha_001"
     ha "Please… someone, help me…{#ch11x_ha_001}"
     voice "ch11x_ha_002"
-    ha "Someone… there. That person!{#ch11x_ha_002}"
+    ha "Someone… There! Maybe they can help!{#ch11x_ha_002}"
     $ show_sprites(("ha 4 angry",))
     voice "ch11x_ha_003"
     ha "E-Excuse me. Please, hide me!{#ch11x_ha_003}"
     voice "ch11x_merchant_001"
-    merchant "W-What are you, miss?!{#ch11x_merchant_001}"
+    merchant "Wh-who are you?!{#ch11x_merchant_001}"
     # 【選択肢】 → 1896 / 1897 / 1898
     menu:
         "I'm being chased by the bomber.{#ch11x_c_1895_1}":
             jump ch11_x_1896
         "I'm being chased by terrorists.{#ch11x_c_1895_2}":
             jump ch11_x_1897
-        "We must tell the academy or the palace!{#ch11x_c_1895_3}":
+        "We have to alert the Academy of Magic or the palace!{#ch11x_c_1895_3}":
             jump ch11_x_1898
     return
 
@@ -494,9 +494,9 @@ label ch11_x_1896:
     voice "ch11x_ha_005"
     ha "Well, you see…{#ch11x_ha_005}"
     voice "ch11x_ha_006"
-    ha "I was scouted by a troupe, and it turned out to be a conspiracy's hideout…{#ch11x_ha_006}"
+    ha "I went to join a theater troupe, but it turned out their theater was the conspirators' headquarters…{#ch11x_ha_006}"
     voice "ch11x_ha_007"
-    ha "And they said I was one of them~~ and cast some suspicious spell… but—{#ch11x_ha_007}"
+    ha "And they told me I was one of them too! Then they tried some creepy magic on me… Wait…{#ch11x_ha_007}"
     jump ch11_x_1899
 
 label ch11_x_1897:
@@ -506,7 +506,7 @@ label ch11_x_1897:
     voice "ch11x_merchant_003"
     merchant "T-Terrorists?{#ch11x_merchant_003}"
     voice "ch11x_ha_009"
-    ha "The troupe that scouted me was some sort of front for an evil secret society, and they tried to brainwash me… but—{#ch11x_ha_009}"
+    ha "The troupe that recruited me is some sort of front for an evil secret society, and they tried to brainwash me… Wait…{#ch11x_ha_009}"
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_010"
     ha "D-Don't look at me with such pity!{#ch11x_ha_010}"
@@ -518,19 +518,19 @@ label ch11_x_1897:
 label ch11_x_1898:
     $ show_sprites(("ha 4 angry",))
     voice "ch11x_ha_012"
-    ha "L-Look, we have to tell the Magic Academy or the palace quickly!{#ch11x_ha_012}"
+    ha "A-anyway, we need to alert someone at the Academy of Magic or the royal palace right away!{#ch11x_ha_012}"
     voice "ch11x_merchant_004"
-    merchant "Uh, what's the palace got to do with you?{#ch11x_merchant_004}"
+    merchant "The p-palace?! Who in the world are you?{#ch11x_merchant_004}"
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_013"
     ha "Um, well…{#ch11x_ha_013}"
     voice "ch11x_merchant_005"
-    merchant "If I take someone of unclear standing to the nobility, my head'll be on the line.{#ch11x_merchant_005}"
+    merchant "If I take some girl I know nothing about to see the nobles, it'll be my head!{#ch11x_merchant_005}"
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_014"
     ha "No!{#ch11x_ha_014}"
     voice "ch11x_merchant_006"
-    merchant "Come on, get out!{#ch11x_merchant_006}"
+    merchant "Go on, get out of here!{#ch11x_merchant_006}"
     jump ch11_x_1899
 
 label ch11_x_1899:
@@ -543,7 +543,7 @@ label ch11_x_1899:
     ha "…They found me!{#ch11x_ha_015}"
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_016"
-    ha "W-Well, bye. Mister!{#ch11x_ha_016}"
+    ha "W-well, bye, mister!{#ch11x_ha_016}"
     voice "ch11x_merchant_007"
     merchant "H-Hey! Who were those guys?!{#ch11x_merchant_007}"
     # [BG +38]
@@ -552,7 +552,7 @@ label ch11_x_1899:
     voice "ch11x_ha_017"
     ha "…Haa, haa, haa.{#ch11x_ha_017}"
     voice "ch11x_ha_018"
-    ha "Help me, Hiragan-kun…{#ch11x_ha_018}"
+    ha "Help me, Hiraga-kun…{#ch11x_ha_018}"
     stop se1
     stop music fadeout 1.0
     return
@@ -567,9 +567,9 @@ label ch11_x_1900:
     voice "ch11x_ha_020"
     ha "No one's here…{#ch11x_ha_020}"
     voice "ch11x_ha_021"
-    ha "But what's with this dirt and smell…?{#ch11x_ha_021}"
+    ha "Ugh, what's with all this filth? And that smell…{#ch11x_ha_021}"
     voice "ch11x_ak_001"
-    ak "…No. It's too dangerous here!{#ch11x_ak_001}"
+    ak "…No. It's too dangerous to go any farther!{#ch11x_ak_001}"
     $ show_sprites(("ha 4 angry",))
     voice "ch11x_ha_022"
     ha "…? Did I hear a voice?{#ch11x_ha_022}"
@@ -588,22 +588,23 @@ label ch11_x_1900:
             jump ch11_x_1901
         "Push forward.{#ch11x_c_1900_2}":
             jump ch11_x_1902
-        "Somewhere to hide...{#ch11x_c_1900_3}":
+        "Somewhere to hide…{#ch11x_c_1900_3}":
             jump ch11_x_1903
     return
 
 label ch11_x_1901:
     $ show_sprites(("ha 1 angry",))
     voice "ch11x_ha_025"
-    ha "L-Let's get out of here!{#ch11x_ha_025}"
+    ha "I-I've got to get out of here!{#ch11x_ha_025}"
     $ fade_fx("cafe_entrance", duration=2.0)
     $ show_sprites(("mage",))
     voice "ch11x_mage_003"
     mage "There she is! This way!"
     $ show_sprites(("ha 4 angry",))
     voice "ch11x_ha_026"
-    ha "They're so persistent!{#ch11x_ha_026}"
+    ha "Why won't they give up?!{#ch11x_ha_026}"
     # null：………。 — пропущено по образцу ch11_2
+    th "……… …… …{#dupmerge_0023}"
     jump ch11_x_1904
 
 label ch11_x_1902:
@@ -630,14 +631,14 @@ label ch11_x_1903:
     ha "Eeeek!{#ch11x_ha_031}"
     $ show_sprites(("mage",))
     voice "ch11x_mage_005"
-    mage "What was that noise?!{#ch11x_mage_005}"
+    mage "What was that scream?!{#ch11x_mage_005}"
     $ show_sprites(("mage", "mage"))
     voice "ch11x_mage_006"
     mage "Ah, there she is! That way! After her!{#ch11x_mage_006}"
     $ fade_fx("cafe_entrance", duration=2.0)
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_032"
-    ha "D-Did you see the size of that?! It was a rat! About thirty centimeters!{#ch11x_ha_032}"
+    ha "H-how can a rat be that big?! It must've been thirty centimeters long!{#ch11x_ha_032}"
     voice "ch11x_ha_033"
     ha "I hate this place!{#ch11x_ha_033}"
     jump ch11_x_1904
@@ -654,18 +655,18 @@ label ch11_x_1905:
     $ fade_fx("forest", new_music="t27")
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_034"
-    ha "It's so far… How far is the Magic Academy?{#ch11x_ha_034}"
+    ha "What a long way… How far is it to the Academy of Magic?{#ch11x_ha_034}"
     voice "ch11x_ha_035"
-    ha "No buses or taxis. No bikes either…{#ch11x_ha_035}"
+    ha "No buses or taxis. No motorcycles or bicycles either…{#ch11x_ha_035}"
     voice "ch11x_ha_036"
     ha "All I have are my feet… What am I going to do?{#ch11x_ha_036}"
     # 【選択肢】 → 1906 / 1907 / 1908
     menu:
         "I have to keep going.{#ch11x_c_1905_1}":
             jump ch11_x_1906
-        "It's no use. I should turn back.{#ch11x_c_1905_2}":
+        "It's no use. I have to turn back.{#ch11x_c_1905_2}":
             jump ch11_x_1907
-        "Won't someone come?{#ch11x_c_1905_3}":
+        "Maybe someone will come by?{#ch11x_c_1905_3}":
             jump ch11_x_1908
     return
 
@@ -676,13 +677,13 @@ label ch11_x_1906:
     $ show_sprites(("ha 1 angry",))
     voice "ch11x_ha_038"
     ha "Ah, is that—!{#ch11x_ha_038}"
-    w "…"
-    mage "…"
+    w "…{#dots}"
+    mage "…{#dots}"
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_039"
-    ha "No! It's Weatherly!{#ch11x_ha_039}"
+    ha "Oh no! It's Weatherby-san!{#ch11x_ha_039}"
     voice "ch11x_ha_040"
-    ha "She's lying in wait so I can't reach the academy…{#ch11x_ha_040}"
+    ha "She's lying in wait to make sure I can't escape toward the Academy of Magic…{#ch11x_ha_040}"
     voice "ch11x_ha_041"
     ha "No. I have to go back…{#ch11x_ha_041}"
     stop se1
@@ -692,7 +693,7 @@ label ch11_x_1906:
 label ch11_x_1907:
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_042"
-    ha "The main road is too easy for them to find me…{#ch11x_ha_042}"
+    ha "They'd spot me too easily on the main road…{#ch11x_ha_042}"
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_043"
     ha "No. I have to turn back…{#ch11x_ha_043}"
@@ -709,12 +710,12 @@ label ch11_x_1908:
     ha "Ah, someone on horseback…{#ch11x_ha_045}"
     $ show_sprites(("w 1", "mage"))
     voice "ch11x_ha_046"
-    ha "Wait, that's Weatherly!{#ch11x_ha_046}"
-    w "…"
-    mage "…"
+    ha "Wait, that's Weatherby-san!{#ch11x_ha_046}"
+    w "…{#dots}"
+    mage "…{#dots}"
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_047"
-    ha "She's cordoned off the area so I can't reach the academy…{#ch11x_ha_047}"
+    ha "She's set up a cordon to keep me from escaping toward the Academy of Magic…{#ch11x_ha_047}"
     voice "ch11x_ha_048"
     ha "It's no use. I have to go back…{#ch11x_ha_048}"
     stop se1
@@ -740,7 +741,7 @@ label ch11_x_1910:
     menu:
         "I have to leave quickly!{#ch11x_c_1910_1}":
             jump ch11_x_1911
-        "What if I hide in the theater...{#ch11x_c_1910_2}":
+        "What if I hid in the theater…?{#ch11x_c_1910_2}":
             jump ch11_x_1912
         "What should I do?{#ch11x_c_1910_3}":
             jump ch11_x_1913
@@ -763,7 +764,7 @@ label ch11_x_1912:
     ha "…No. No food, no hope of rescue. I can't just hide.{#ch11x_ha_053}"
     $ show_sprites(("ha 4 sad",))
     voice "ch11x_ha_054"
-    ha "…And I have to tell Hiragan-kun who Weatherly really is!{#ch11x_ha_054}"
+    ha "…Besides, I have to tell Hiraga-kun who Weatherby-san really is, and fast!{#ch11x_ha_054}"
     stop se1
     stop music fadeout 1.0
     jump ch11_x_1914
@@ -773,7 +774,7 @@ label ch11_x_1913:
     voice "ch11x_ha_055"
     ha "What should I do?{#ch11x_ha_055}"
     voice "ch11x_ha_056"
-    ha "Help me, Hiragan-kun!{#ch11x_ha_056}"
+    ha "Help me, Hiraga-kun!{#ch11x_ha_056}"
     ha "…{#ch11x_ha_057}"
     $ show_sprites(("ha 1 sad",))
     voice "ch11x_ha_058"
