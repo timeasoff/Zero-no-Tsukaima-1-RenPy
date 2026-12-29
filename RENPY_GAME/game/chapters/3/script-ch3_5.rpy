@@ -543,15 +543,15 @@ label ch3_5_1322:
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_ha_003"
-    ha "Yeah. They haven't been here since before."
+    ha "Right. They haven't been back since."
 
     $ show_sprites(("ha 3", "s 3 sad"))
 
     voice "ch3.5_s_029"
-    s "I see… Sorry about earlier. Pulling something so awful on a sick person…"
+    s "I see… Sorry about what happened earlier. I can't believe they'd do that to someone who's sick…"
 
     voice "ch3.5_ha_004"
-    ha "Yeah, that's already forgotten. It wasn't your fault, Hiraga-kun."
+    ha "It's okay, let's forget about it. It wasn't your fault, Hiraga-kun."
 
     $ show_sprites(("ha 3", "s 1 sad"))
 
@@ -571,17 +571,17 @@ label ch3_5_1322:
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_ha_006"
-    ha "The reason Louise and the others did something like that together…"
+    ha "Why Louise and the others teamed up to do that…"
 
     voice "ch3.5_s_032"
     s "The reason…?"
 
     # ==== CHOICE (scene 1322) → сцены 1323/1324/1325 ====
     menu:
-        "Was it because Haruna took over your room?{#ch3_m1322a}":
+        "Maybe it's because you've taken over Louise's room?{#ch3_m1322a}":
             jump ch3_5_1323
 
-        "Actually, maybe it was Louise and Siesta's way of nursing her?{#ch3_m1322b}":
+        "Maybe that's how Louise and the others were trying to cure you?{#ch3_m1322b}":
             jump ch3_5_1324
 
         "Hmm, I have no idea.{#ch3_m1322c}":
@@ -592,7 +592,7 @@ label ch3_5_1323:
     $ show_sprites(("ha 3", "s 3"))
 
     voice "ch3.5_s_033"
-    s "Was it because Haruna took over your room?"
+    s "Maybe it's because you've taken over Louise's room?"
 
     $ show_sprites(("ha 3", "s 1 sad"))
 
@@ -600,7 +600,7 @@ label ch3_5_1323:
     s "But if that's the case, I don't get why Siesta would tag along."
 
     voice "ch3.5_s_035"
-    s "If anything, Louise would want to kick Siesta out along with Haruna."
+    s "If anything, Louise would want to kick Siesta out along with you."
 
     $ show_sprites(("ha 3 sad", "s 1 sad"))
 
@@ -621,17 +621,17 @@ label ch3_5_1324:
     $ show_sprites(("ha 3", "s 3 sad"))
 
     voice "ch3.5_s_037"
-    s "Actually, maybe it was Louise and Siesta's way of nursing her?"
+    s "Maybe that's how Louise and the others were trying to cure you?"
 
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.5_s_038"
-    s "Like some kind of treatment—fighting fire with fire, heat with heat?"
+    s "Maybe there's a treatment like that, fighting a fever with heat?"
 
     $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.5_s_039"
-    s "If that's the case, I did something awful to Louise and the others…"
+    s "If so, I owe Louise and the others an apology…"
 
     $ show_sprites(("ha 3 sad", "s 1 sad"))
 
@@ -655,12 +655,12 @@ label ch3_5_1325:
     $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.5_s_042"
-    s "No matter how hard I try, I just can't imagine why Louise and the others would do that to Haruna."
+    s "I just can't figure out why Louise and the others would do that to you."
 
     $ show_sprites(("ha 3 sad", "s 1 sad"))
 
     voice "ch3.5_ha_009"
-    ha "Dense…"
+    ha "You're so dense…"
 
     $ show_sprites(("ha 3 sad", "s 1"))
 
@@ -684,10 +684,10 @@ label ch3_5_1326:
     $ show_sprites(("ha 3 sad", "s 1"))
 
     voice "ch3.5_s_045"
-    s "Haruna, can you guess why?"
+    s "Do you know why, Haruna?"
 
     voice "ch3.5_ha_011"
-    ha "Ah, um… I'm sorry. I still don't know…"
+    ha "Oh, yes… Sorry. I guess I don't know after all…"
 
     $ show_sprites(("ha 3 sad", "s 1 sad"))
 
@@ -719,7 +719,7 @@ label ch3_5_1327:
     # [BG stage=+14] hallway, crossfade, [BGM play=+19] → t18
     $ dissolve_fx("hallway", duration=1.0, new_music="t18")
 
-    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
+    th "Louise isn't here… I hope she's back in her room. Where on earth could she be?"
 
     # [BGM stop=1000] + [BGM play=+32] → t31
     stop music fadeout 1.0
@@ -729,7 +729,7 @@ label ch3_5_1327:
     $ show_sprites("c 1")
 
     voice "ch3.5_c_001"
-    c "My, Saito. Standing about in the hallway—is something the matter?"
+    c "Why, Saito, what are you standing out here in the hall for? Is something wrong?"
 
     $ show_sprites(("c 1", "s 3 sad"))
 
@@ -744,7 +744,7 @@ label ch3_5_1327:
     $ show_sprites(("c 1 happy", "s 3 sad"))
 
     voice "ch3.5_c_003"
-    c "Ah, that's right, Saito. Do drop by my research lab next time, won't you?"
+    c "Oh, that reminds me, Saito. Do drop by my lab sometime, won't you?"
 
     # ==== CHOICE (scene 1327) → сцены 1328/1329/1330 ====
     menu:
@@ -781,7 +781,7 @@ label ch3_5_1329:
     $ show_sprites(("c 1", "s 1"))
 
     voice "ch3.5_c_005"
-    c "Once things calm down, you say… Are you busy with something lately?"
+    c "Once things calm down, you say… Has something been keeping you busy lately?"
 
     $ show_sprites(("c 1", "s 1 sad"))
 
@@ -798,7 +798,7 @@ label ch3_5_1330:
     $ show_sprites(("c 1 happy", "s 1"))
 
     voice "ch3.5_s_052"
-    s "I'll make time to visit."
+    s "I'll do my best to make time for a visit."
 
     $ show_sprites(("c 1", "s 1"))
 
@@ -811,12 +811,12 @@ label ch3_5_1330:
     s "Ah, well, a little…"
 
     voice "ch3.5_c_008"
-    c "Hesitating isn't like you, Saito. What exactly is going on?"
+    c "It's not like you to stumble over your words, Saito. What's going on?"
 
     $ show_sprites(("c 1", "s 1 sad"))
 
     voice "ch3.5_s_054"
-    s "Actually, Professor…I'm having a falling-out with some people."
+    s "Well, Professor… I'm having trouble getting along with a few people…"
     $ tndl(-30)
 
     voice "ch3.5_c_009"
@@ -847,7 +847,7 @@ label ch3_5_1332:
     # [BG stage=+14] hallway, crossfade, [BGM play=+19] → t18
     $ dissolve_fx("hallway", duration=1.0, new_music="t18")
 
-    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
+    th "Louise isn't here… I hope she's back in her room. Where on earth could she be?"
 
     $ show_sprites("m 1 sad")
 
@@ -862,7 +862,7 @@ label ch3_5_1332:
     $ show_sprites(("m 1", "s 1"))
 
     voice "ch3.5_m_002"
-    m "Oh, is that so? I haven't seen Louise. I wonder if she's really in?"
+    m "Oh, is that so? I haven't seen Louise. Come to think of it, where could she be?"
 
     voice "ch3.5_s_057"
     s "I see. Thanks."
@@ -896,7 +896,7 @@ label ch3_5_1333:
     s "It's not like I need Louise for anything."
 
     voice "ch3.5_s_060"
-    s "I was just wondering where she might be, so I'm looking around."
+    s "I was just wondering where she was, so I went looking for her."
 
     $ show_sprites(("m 1", "s 1"))
 
@@ -910,7 +910,7 @@ label ch3_5_1334:
     $ show_sprites(("m 4", "s 1"))
 
     voice "ch3.5_s_061"
-    s "I wanted to consult her about something regarding Haruna."
+    s "I wanted to ask her advice about Haruna."
     $ tndl(-30)
 
     $ show_sprites(("m 1", "s 1"))
@@ -952,7 +952,7 @@ label ch3_5_1335:
     s "Come on, what does a little thing like that matter?"
 
     voice "ch3.5_m_008"
-    m "It matters plenty! And state your purpose properly."
+    m "It's not a little thing! Now tell me what you need Louise for."
 
     $ show_sprites(("m 1 angry", "s 1 sad"))
 
@@ -962,7 +962,7 @@ label ch3_5_1335:
     $ show_sprites(("m 4 angry", "s 1 sad"))
 
     voice "ch3.5_m_009"
-    m "I said stop calling me Monmon! What if the whole academy hears—how will you take responsibility?"
+    m "I told you not to call me Monmon! If everyone at the academy starts calling me that, how are you going to make it up to me?"
 
     voice "ch3.5_s_066"
     s "Responsibility… Ah, never mind."
@@ -970,13 +970,13 @@ label ch3_5_1335:
     $ show_sprites(("m 4 angry", "s 1"))
 
     voice "ch3.5_s_067"
-    s "I was just wondering where Louise might be, so I'm looking around."
+    s "I was just wondering where Louise was, so I went looking for her."
     $ tndl(30)
 
     $ show_sprites(("m 1", "s 1"))
 
     voice "ch3.5_m_010"
-    m "Oh, is that so? Then say so in the first place."
+    m "Oh, is that all? You should've said so in the first place."
 
     jump ch3_5_1336
 
@@ -1004,7 +1004,7 @@ label ch3_5_1337:
     $ dissolve_fx("kitchen", duration=1.0, new_music="t18")
     $ ps2_ambience(audio.sfx_0044)
 
-    th "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
+    th "Louise isn't here… I hope she's back in her room. Where on earth could she be?"
 
     $ show_sprites("g 1")
 
@@ -1074,7 +1074,7 @@ label ch3_5_1338:
 
     $ show_sprites(("g 1", "s 1 sad"))
 
-    th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right."
+    th "I've got a feeling asking Guiche for advice would only make things worse. I doubt I'm wrong."
 
     jump ch3_5_1341
 
@@ -1089,7 +1089,7 @@ label ch3_5_1339:
     $ show_sprites(("g 1 sad", "s 3"))
 
     voice "ch3.5_g_007"
-    g "You're a cold one, you know that? Don't be like that—tell me too, won't you?"
+    g "How cold of you! Come now, won't you let me in on it too?"
 
     $ show_sprites(("g 1 sad", "s 3 sad"))
 
@@ -1103,7 +1103,7 @@ label ch3_5_1339:
 
     $ show_sprites(("g 1", "s 1 sad"))
 
-    th "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right."
+    th "I've got a feeling asking Guiche for advice would only make things worse. I doubt I'm wrong."
 
     jump ch3_5_1341
 
@@ -1144,7 +1144,7 @@ label ch3_5_1341:
     $ show_sprites(("g 2", "s 1"))
 
     voice "ch3.5_g_010"
-    g "Me? By visiting the kitchen—a place one rarely gets to see—I've been studying society."
+    g "Me? I was studying society by visiting a place I rarely get to see, the kitchen."
 
     voice "ch3.5_s_079"
     s "I… see. Oh, you've got sauce around your mouth."
@@ -1152,15 +1152,15 @@ label ch3_5_1341:
     $ show_sprites(("g 1 angry", "s 1"))
 
     voice "ch3.5_g_011"
-    g "W-wha—nonsense!? …Wait, there's nothing there!?"
+    g "Wh-what nonsense! …Wait, there's nothing there!"
 
     $ show_sprites(("g 1 angry", "s 3 happy"))
 
     voice "ch3.5_s_080"
-    s "Just kidding. Field trips to the kitchen are fine, but go easy on the nibbling."
+    s "Just kidding! Nothing wrong with a field trip to the kitchen, but go easy on the sneaky snacks."
 
     voice "ch3.5_g_012"
-    g "What are you talking about! I-I never nibble on anything!"
+    g "What are you talking about?! I-I didn't sneak a single bite!"
 
     $ show_sprites(("g 1 angry", "s 3"))
 

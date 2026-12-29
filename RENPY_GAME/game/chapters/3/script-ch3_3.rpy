@@ -367,13 +367,13 @@ label classroom_ch3_3:
     $ show_sprites(("k 4", "s 3"))
 
     voice "ch3.3_k_003"
-    k "Then here's a perfect chance — come with me… Mm?"
+    k "Well, now's my chance! Why don't you and I… Hm?"
 
     # [lay5 +390]
     $ show_sprites(("k 4", "s 1"))
 
     voice "ch3.3_s_035"
-    s "What's wrong, Kirche? Staring at my face out of nowhere…"
+    s "What's wrong, Kirche? Why are you staring at me all of a sudden…?"
 
     # [lay6 +676]
     $ show_sprites(("k 1", "s 1"))
@@ -393,13 +393,13 @@ label classroom_ch3_3:
     $ show_sprites(("k 1 sad", "s 3 sad"))
 
     voice "ch3.3_k_005"
-    k "…I see it. …Listen, Saito. You've got the look of someone who's going to have trouble with women."
+    k "…I see it. …Saito, I can see trouble with women written all over your face."
 
     # [lay5 +396]
     $ show_sprites(("k 1 sad", "s 1 sad"))
 
     voice "ch3.3_s_037"
-    s "Trouble with women? That can't happen to me… …Actually, it can."
+    s "Trouble with women? That never happens to me… Wait, yes it does…"
 
     # [lay6 +715]
     $ show_sprites(("k 4 sad", "s 1 sad"))
@@ -411,40 +411,40 @@ label classroom_ch3_3:
     $ show_sprites(("k 4 sad", "s 1 angry"))
 
     voice "ch3.3_s_038"
-    s "Huh, seriously? Worse than usual — what's that mean?"
+    s "Wait, seriously? What do you mean, worse than usual?"
 
     # [lay6 +676]
     $ show_sprites(("k 1", "s 1 angry"))
 
     voice "ch3.3_k_007"
-    k "I don't know the details either. But shouldn't you be careful around the girls here?"
+    k "Even I can't tell you the details. But I'd watch my step around the girls in your life if I were you."
 
     voice "ch3.3_k_008"
-    k "There must be one girl who's the cause. Any idea who, Darling?"
+    k "One of them must be behind it. Anyone come to mind, Darling?"
 
     # [lay5 +429]
     $ show_sprites(("k 1", "s 3 sad"))
 
     voice "ch3.3_s_039"
-    s "Someone I suspect, huh… Let me think…"
+    s "Anyone come to mind…? Let's see…"
 
     # ==== CHOICE (scene 1307) ====
     # select: 1308 / 1309 / 1310 → все ветки сходятся в ch3_1311
     menu:
-        "Louise, one way or another?{#ch3_m1307a}":
+        "I guess it all comes back to Louise?{#ch3_m1307a}":
             # ==== SCENE 1308 ====
             # RESET: фон/музыка/спрайты не меняются
             # [lay5 +390]
             $ show_sprites(("k 1", "s 1"))
 
             voice "ch3.3_s_040"
-            s "Louise, one way or another?"
+            s "I guess it all comes back to Louise?"
 
             # [lay6 +711]
             $ show_sprites(("k 4 happy", "s 1"))
 
             voice "ch3.3_k_009"
-            k "My, so Darling thought so too."
+            k "Oh, so you think so too, Darling."
 
             $ update_sympathy(10, char_key="kirche")
             $ tndl(-30)
@@ -453,7 +453,7 @@ label classroom_ch3_3:
             $ show_sprites(("k 4 happy", "s 1 sad"))
 
             voice "ch3.3_s_041"
-            s "Well, I'm always getting punished as the 'stupid dog' and all…"
+            s "Well, she's always calling me a stupid dog and punishing me…"
 
             # [lay5 +429]
             $ show_sprites(("k 4 happy", "s 3 sad"))
@@ -469,14 +469,14 @@ label classroom_ch3_3:
 
             jump ch3_1311
 
-        "Siesta directly?{#ch3_m1307b}":
+        "Maybe Siesta's the one who sets it all off?{#ch3_m1307b}":
             # ==== SCENE 1309 ====
             # RESET: фон/музыка/спрайты не меняются
             # [lay5 +390]
             $ show_sprites(("k 1", "s 1"))
 
             voice "ch3.3_s_044"
-            s "Siesta directly?"
+            s "Maybe Siesta's the one who sets it all off?"
 
             # [lay6 +715]
             $ show_sprites(("k 4 sad", "s 1"))
@@ -488,7 +488,7 @@ label classroom_ch3_3:
             $ show_sprites(("k 4 sad", "s 3"))
 
             voice "ch3.3_s_045"
-            s "No, it's not like I think Siesta's done anything wrong or anything."
+            s "Well, it's not like Siesta's done anything wrong…"
 
             # [lay5 +396]
             $ show_sprites(("k 4 sad", "s 1 sad"))
@@ -500,7 +500,7 @@ label classroom_ch3_3:
             $ show_sprites(("k 1", "s 1 sad"))
 
             voice "ch3.3_k_011"
-            k "Of course you'd be uneasy. In all sorts of ways…"
+            k "Oh, I can see why you'd be uneasy. For all sorts of reasons…"
 
             # [lay5 +390]
             $ show_sprites(("k 1", "s 1"))
@@ -523,13 +523,13 @@ label classroom_ch3_3:
             $ show_sprites(("k 1", "s 1"))
 
             voice "ch3.3_s_048"
-            s "Kirche, by any chance?"
+            s "Could it be you, Kirche?"
 
             # [lay6 +680]
             $ show_sprites(("k 1 angry", "s 1"))
 
             voice "ch3.3_k_013"
-            k "Why would I be the cause? Darling or not, I'll get mad, you know?"
+            k "How is this my fault? Even you can make me angry, Darling!"
 
             $ update_sympathy(-10, char_key="kirche")
             $ tndl(30)
@@ -544,13 +544,13 @@ label classroom_ch3_3:
             $ show_sprites(("k 4 shy", "s 3"))
 
             voice "ch3.3_k_014"
-            k "Say things like that and you'll bring on trouble with women that's no joke."
+            k "Keep that up and I'll give you some real trouble with women. Then you won't be laughing."
 
             # [lay5 +396]
             $ show_sprites(("k 4 shy", "s 1 sad"))
 
             voice "ch3.3_s_050"
-            s "No, that would be bad… Maybe."
+            s "Uh, I'd be in trouble then… I think."
 
             jump ch3_1311
 
@@ -563,10 +563,10 @@ label ch3_1311:
     $ show_sprites(("k 4", "s 1 sad"))
 
     voice "ch3.3_k_015"
-    k "An-y-way! Whoever the cause is, you'd better watch out for trouble with women, okay?"
+    k "A-ny-way! Whoever's behind it, you'd better watch out for trouble with women, okay?"
 
     voice "ch3.3_s_051"
-    s "Is that really so?"
+    s "You really think I should?"
 
     # [lay6 +676]
     $ show_sprites(("k 1", "s 1 sad"))
@@ -580,7 +580,7 @@ label ch3_1311:
     voice "ch3.3_s_052"
     s "Yeah, I'll be careful…"
 
-    th "But how am I supposed to be careful…"
+    th "But how am I supposed to do that?"
 
     # [BGM stop=1000], спрайты/фон скрываются → карта
     stop music fadeout 1.0
@@ -617,13 +617,13 @@ label courtyard_ch3_3:
     # [lay5 +396]
     $ show_sprites(("t 1", "s 1 sad"))
 
-    th "No reaction, huh… — right, no time to chicken out."
+    th "No reaction… Come on, now's no time to chicken out."
 
     # [lay5 +390]
     $ show_sprites(("t 1", "s 1"))
 
     voice "ch3.3_s_056"
-    s "If you know, I'd like to hear it… Have you seen Louise around here?"
+    s "Maybe you can help me… Have you seen Louise around here?"
 
     # [lay0 +621]
     $ show_sprites(("t 4", "s 1"))
@@ -713,18 +713,18 @@ label ch3_1316:
     s "Well then, I'd better not interrupt your reading — I'll be going."
 
     voice "ch3.3_t_003"
-    t "…Louise isn't here."
+    t "…Louise hasn't been here."
 
     # [lay0 hide][lay5 +423]
     $ show_sprites("s 3")
 
     voice "ch3.3_s_064"
-    s "R-right? Thanks for telling me."
+    s "Sh-she hasn't? Thanks for letting me know."
 
     # [lay5 +396]
     $ show_sprites("s 1 sad")
 
-    th "Tabitha seems kind of upset — did I say something to tick her off?"
+    th "Tabitha seems kind of upset… Did I do something to annoy her?"
 
     # [BGM stop=1000], спрайты/фон скрываются → карта
     stop music fadeout 1.0
@@ -738,7 +738,7 @@ label l_room_ch3_3:
     $ show_sprites("s 1 sad")
 
     voice "ch3.3_s_065"
-    s "Back here again… She's not back, after all."
+    s "Maybe she's come back here… Nope, I didn't think so."
 
     # [lay5 x=224][lay7 +975] → ha 3 happy
     $ show_sprites(("ha 3 happy", "s 1 sad"))
@@ -753,19 +753,19 @@ label l_room_ch3_3:
     $ show_sprites(("ha 3 happy", "s 1"))
 
     voice "ch3.3_s_066"
-    s "Sorry, Haruna. Seems I woke you while you were sleeping."
+    s "Sorry, Haruna. Looks like I woke you up."
 
     # [lay7 +973]
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.3_ha_002"
-    ha "No, it's fine. I was thinking I might be okay without sleeping soon anyway."
+    ha "No, you didn't. I was just thinking I might be well enough to get up now."
 
     # [lay5 +396]
     $ show_sprites(("ha 3", "s 1 sad"))
 
     voice "ch3.3_s_067"
-    s "No way. You have to sleep properly until you're better."
+    s "No way. You need to stay in bed until you're better."
 
     # [lay7 +979]
     $ show_sprites(("ha 3 sad", "s 1 sad"))
@@ -792,22 +792,22 @@ label l_room_ch3_3:
     $ show_sprites(("ha 3", "s 3 sad"))
 
     voice "ch3.3_ha_005"
-    ha "Eh — Hiraga-kun is the type to fight duels… I'm a little… surprised…"
+    ha "What, you fight duels, Hiraga-kun? I never would've guessed…"
 
     # [lay5 +390]
     $ show_sprites(("ha 3", "s 1"))
 
     voice "ch3.3_s_070"
-    s "Well, I'll keep my opponent's name a secret for their honor — but I won the duel, though I took a real beating."
+    s "I'll spare my opponent the embarrassment of naming him. I did win, but I took a real beating."
 
     voice "ch3.3_s_071"
-    s "Back then I had Louise buy me a secret potion for a healing spell — I caused her a ton of trouble."
+    s "Louise had to buy a special potion for the healing spell. I put her through a lot."
 
     # [lay7 +979][lay5 +429]
     $ show_sprites(("ha 3 sad", "s 3 sad"))
 
     voice "ch3.3_s_072"
-    s "And that secret potion turned out to be incredibly expensive…"
+    s "And apparently that potion cost a fortune…"
 
     ha "…{#ch3.3_ha_v01}"
 
@@ -877,7 +877,7 @@ label l_room_ch3_3:
             ha "…{#ch3.3_ha_v04}"
 
             voice "ch3.3_s_079"
-            s "This is a world where even curing one illness is a struggle. Your body's your greatest asset here."
+            s "Even an illness like this is hard to cure here. Your health's the most precious thing you've got in this world."
 
             ha "…{#ch3.3_ha_v05}"
 
@@ -900,7 +900,7 @@ label l_room_ch3_3:
             $ show_sprites(("ha 3 sad", "s 1 sad"))
 
             voice "ch3.3_s_081"
-            s "Keeping things you want to say all to yourself is stressful — bad for your health, you know?"
+            s "Bottling things up like that is stressful, you know? It's bad for your health."
 
             ha "…{#ch3.3_ha_v07}"
 
@@ -918,7 +918,7 @@ label ch3_1321:
     ha "I'm going to sleep…"
 
     voice "ch3.3_s_082"
-    s "…Ah, right? See you later, then."
+    s "…Oh, okay. See you later, then."
 
     # [BGM stop=1000], спрайты/фон скрываются → карта
     stop music fadeout 1.0

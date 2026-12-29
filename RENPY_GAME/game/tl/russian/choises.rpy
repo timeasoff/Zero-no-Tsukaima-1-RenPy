@@ -1899,11 +1899,11 @@ translate russian strings:
     old "The kitchen{#ch3_m178d}"
     new "Кухня"
 
-    old "Was it because Haruna took over your room?{#ch3_m1322a}"
-    new "Может, потому что Харуна заняла твою комнату?"
+    old "Maybe it's because you've taken over Louise's room?{#ch3_m1322a}"
+    new "Может, потому что ты заняла комнату Луизы?"
 
-    old "Actually, maybe it was Louise and Siesta's way of nursing her?{#ch3_m1322b}"
-    new "А если это способ лечения по-ихнему?"
+    old "Maybe that's how Louise and the others were trying to cure you?{#ch3_m1322b}"
+    new "Может, Луиза и остальные так пытались тебя вылечить?"
 
     old "Hmm, I have no idea.{#ch3_m1322c}"
     new "Хм, не знаю."
@@ -1918,7 +1918,7 @@ translate russian strings:
     new "Я найду время и зайду."
 
     old "It's not like I need her for anything.{#ch3_m1332a}"
-    new "Да в общем-то и не нужно."
+    new "Да нет, мне от неё ничего не нужно."
 
     old "I wanted to ask her about Haruna.{#ch3_m1332b}"
     new "Я хотел спросить её о Харуне."
@@ -1974,11 +1974,11 @@ translate russian strings:
     old "Are you working out or something?{#ch3_m1302c}"
     new "Ты что, тренируешься?"
 
-    old "Louise, one way or another?{#ch3_m1307a}"
-    new "Так или иначе — Луиза?"
+    old "I guess it all comes back to Louise?{#ch3_m1307a}"
+    new "Выходит, всё-таки Луиза?"
 
-    old "Siesta directly?{#ch3_m1307b}"
-    new "А непосредственно Сиеста?"
+    old "Maybe Siesta's the one who sets it all off?{#ch3_m1307b}"
+    new "Может, всё начинается с Сиесты?"
 
     old "Kirche, by any chance?{#ch3_m1307c}"
     new "Может, Кирхе?"
@@ -1990,7 +1990,7 @@ translate russian strings:
     new "Ты правда не видела Луизу?"
 
     old "Are you busy reading?{#ch3_m1312c}"
-    new "Тебе некогда читать?"
+    new "Вы очень заняты чтением?"
 
     old "Don't hold back with me.{#ch3_m1317a}"
     new "Не стесняйся меня."
@@ -2101,13 +2101,13 @@ translate russian strings:
     new "Мы вернёмся первыми."
 
     old "It was an accident.{#ch4_m219a}"
-    new "Это был несчастный случай."
+    new "Это вышло случайно."
 
-    old "Louise was the one who…{#ch4_m219b}"
-    new "Луиза сама проявила инициативу…"
+    old "Louise made the first move…{#ch4_m219b}"
+    new "Луиза сама…"
 
-    old "Actually, it was me…{#ch4_m219c}"
-    new "Собственно, это был я…"
+    old "Actually, I kissed her…{#ch4_m219c}"
+    new "Вообще-то это я её…"
 
 
     old "Kitchen{#ch4.2_kitchen}"
@@ -2125,8 +2125,8 @@ translate russian strings:
     old "I don't want to help.{#ch4.2_m1342b}"
     new "Не хочу помогать."
 
-    old "Offer to help, on one condition.{#ch4.2_m1342c}"
-    new "Помогу, но с одним условием."
+    old "Offer to help on one condition.{#ch4.2_m1342c}"
+    new "Помочь, но с одним условием."
 
     old "Sit next to Louise.{#ch4.2_m231a}"
     new "Сесть рядом с Луизой."
@@ -2134,8 +2134,8 @@ translate russian strings:
     old "Sit next to Haruna.{#ch4.2_m231b}"
     new "Сесть рядом с Харуной."
 
-    old "Waver over which seat.{#ch4.2_m231c}"
-    new "Мяться, не решаясь выбрать место."
+    old "Try to choose between two equally tempting seats.{#ch4.2_m231c}"
+    new "Оба места хороши. Какое же выбрать?"
 
     old "Tell her it's a dangerous mission.{#ch4.2b_m1347a}"
     new "Сказать, что задание опасное."
@@ -2174,7 +2174,7 @@ translate russian strings:
     new "Одежда красит человека, как говорится."
 
     old "Say she's my little sister.{#ch4.3_m236a}"
-    new "Сказать, что она моя сестра."
+    new "Сказать, что она моя младшая сестра."
 
     old "Say she's Louise's maid.{#ch4.3_m236b}"
     new "Сказать, что она служанка Луизы."
@@ -2182,23 +2182,23 @@ translate russian strings:
     old "I think we should just tell the truth.{#ch4.3_m236c}"
     new "Думаю, стоит сказать как есть."
 
-    old "Ask her to handle the class journal too.{#ch4.3_m241a}"
-    new "Попросить её написать и классный журнал."
+    old "Ask her to fill in the class journal too.{#ch4.3_m241a}"
+    new "Попросить её заодно заполнить классный журнал."
 
-    old "Say you feel unwell and go to the infirmary.{#ch4.3_m241b}"
-    new "Сослаться на недомогание и идти в медпункт."
+    old "Say I feel sick and go to the nurse's office.{#ch4.3_m241b}"
+    new "Сказать, что мне нехорошо, и пойти в медпункт."
 
     old "What day of the week was it again?{#ch4.3_m241c}"
     new "А какой сегодня день недели?"
 
     old "We're right here with you.{#ch4.4_c247a}"
-    new "Мы ведь рядом, с тобой."
+    new "Мы же с тобой."
 
-    old "Louise will track down the way back.{#ch4.4_c247b}"
-    new "Луиза отыщет нам дорогу назад."
+    old "Louise will look for a way home for us.{#ch4.4_c247b}"
+    new "Луиза поищет способ вернуть нас домой."
 
-    old "Someday, somehow, it'll all work out.{#ch4.4_c247c}"
-    new "Когда-нибудь всё как-нибудь наладится."
+    old "It'll all work out somehow.{#ch4.4_c247c}"
+    new "Рано или поздно всё наладится."
 
     old "Main Street"
     new "Главная улица"
@@ -2242,14 +2242,14 @@ translate russian strings:
     old "The Bomb User is Louise.{#ch4.5_c256b}"
     new "Бомбист — это Луиза"
 
-    old "Is there other information?{#ch4.5_c256c}"
-    new "Есть ли ещё сведения?"
+    old "What else do we know?{#ch4.5_c256c}"
+    new "А что ещё известно?"
 
-    old "She really is hardworking, isn't she?"
-    new "Луиза-то трудолюбивая, да?"
+    old "You really work hard, Louise."
+    new "Луиза, ты такая старательная."
 
-    old "Why not try doing it without relying on books?"
-    new "А не попробовать ли без книг?"
+    old "Why not try it without the books?"
+    new "А если попробовать без книг?"
 
     old "Why not ask Tabitha about it?"
     new "Может, посоветоваться с Табитой?"
@@ -2257,11 +2257,11 @@ translate russian strings:
     old "That's not true at all."
     new "Ничего подобного."
 
-    old "Would it be normal in my world?"
-    new "В моём мире — обычное дело?"
+    old "That's pretty normal where I'm from."
+    new "В моём мире это в порядке вещей."
 
-    old "It was because of Louise's power."
-    new "Всё из-за силы Луизы."
+    old "It's thanks to Louise's power."
+    new "Всё благодаря силе Луизы."
 
     old "Japanese songs, I guess."
     new "Наверное, японские."
@@ -2272,11 +2272,11 @@ translate russian strings:
     old "Actually, I mostly just listen."
     new "На самом деле я в основном слушаю."
 
-    old "I'm on the princess's side."
-    new "Я на стороне принцессы."
+    old "I'm on your side, Your Highness."
+    new "Я на вашей стороне, принцесса."
 
-    old "Why not take Louise into your service?"
-    new "Почему бы не взять Луизу в приближённые?"
+    old "Why not make Louise one of your advisers?"
+    new "Почему бы не сделать Луизу своей приближённой?"
 
     old "You have to protect yourself."
     new "Нужно защищать себя самой."

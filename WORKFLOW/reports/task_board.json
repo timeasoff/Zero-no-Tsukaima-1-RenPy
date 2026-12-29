@@ -408,6 +408,70 @@
           "manual": "JA_EN_RU_0_28_extra"
         }
       ]
+    },
+    {
+      "id": "T20261229-032612-2b26",
+      "created": "2026-12-29 03:26:12",
+      "request": "P1 I 1000 реплик 04:3676 и далее",
+      "target": "4",
+      "status": "closed",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "4",
+          "scope": "part",
+          "title": "P1 I first 250 JA EN RU",
+          "status": "done",
+          "created": "2026-12-29 03:27:05",
+          "started": "2026-12-29 03:29:03",
+          "finished": "2026-12-29 03:38:37",
+          "session": "/root/first",
+          "note": "250 реплик вычитаны, правки сведены в порции I",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_translation/ledger.csv"
+          ],
+          "manual": "P1 I first 250 JA EN RU"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "4",
+          "scope": "part",
+          "title": "P1 I second 250 JA EN RU",
+          "status": "done",
+          "created": "2026-12-29 03:27:05",
+          "started": "2026-12-29 03:29:03",
+          "finished": "2026-12-29 03:38:37",
+          "session": "/root/second",
+          "note": "250 реплик вычитаны, правки сведены в порции I",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_translation/ledger.csv"
+          ],
+          "manual": "P1 I second 250 JA EN RU"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "4",
+          "scope": "part",
+          "title": "P1 I third 250 JA EN RU",
+          "status": "done",
+          "created": "2026-12-29 03:27:06",
+          "started": "2026-12-29 03:29:03",
+          "finished": "2026-12-29 03:38:38",
+          "session": "/root/third",
+          "note": "250 реплик вычитаны, правки сведены в порции I",
+          "evidence": [
+            "WORKFLOW/reports/qa/release_translation/ledger.csv"
+          ],
+          "manual": "P1 I third 250 JA EN RU"
+        }
+      ],
+      "closed": "2026-12-29 03:38:38"
     }
   ]
 }

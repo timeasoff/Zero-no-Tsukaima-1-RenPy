@@ -798,16 +798,16 @@ translate russian strings:
     old "I wonder where Louise went…?"
     new "Куда же подевалась Луиза…?"
 
-    old "Louise isn't here… I was hoping she'd be back in her room. I wonder where she went…?"
-    new "Луизы здесь нет… Надеялся, она вернулась в свою комнату. Куда же она подевалась…?"
+    old "Louise isn't here… I hope she's back in her room. Where on earth could she be?"
+    new "Луизы здесь нет… Надеюсь, она вернулась к себе. Да где же она может быть?"
 
 
     old "If she knew about what just happened, she'd be shocked."
     new "Если бы она знала, что только что случилось, она бы удивилась."
 
 
-    old "Something tells me asking Guiche for advice would only make things more complicated—and that feeling's probably right."
-    new "Что-то подсказывает: совета просить у Гиша — только всё запутать ещё больше. И это, наверное, верно."
+    old "I've got a feeling asking Guiche for advice would only make things worse. I doubt I'm wrong."
+    new "Чую, если спрошу совета у Гиша, только сильнее всё запутаю. И ведь наверняка так и будет."
 
 
     old "It'd be a hassle, so I won't bother explaining the situation to Guiche."
@@ -825,14 +825,14 @@ translate russian strings:
     old "Now then, what should I do…"
     new "И что теперь делать…"
 
-    old "But how am I supposed to be careful…"
-    new "Только вот беречь-то как…"
+    old "But how am I supposed to do that?"
+    new "Только вот как мне уберечься?"
 
-    old "No reaction, huh… — right, no time to chicken out."
-    new "Реакции ноль… Верно, не время отступать."
+    old "No reaction… Come on, now's no time to chicken out."
+    new "Ноль реакции… Ладно, сейчас не время трусить."
 
-    old "Tabitha seems kind of upset — did I say something to tick her off?"
-    new "Табита вроде недовольна… А я что-то такое сказал, чем её задел?"
+    old "Tabitha seems kind of upset… Did I do something to annoy her?"
+    new "Табита, похоже, не в духе… Я её чем-то задел?"
 
     old "She looks like she wants to say something — what should I do…"
     new "Кажется, ей есть что сказать… Что теперь делать…"
@@ -882,14 +882,14 @@ translate russian strings:
     old "As for my own master, Louise…{#ch3.9_th_1069}"
     new "А уж моя госпожа Луиза…"
 
-    old "…Because of the Louise-and-Kirche commotion, Haruna's secret got out to the academy…{#ch4_th_219a}"
+    old "…After all the fuss Louise and Kirche kicked up, the academy found out about Haruna…{#ch4_th_219a}"
     new "…Из-за перепалки Луизы с Кирхе академия узнала про Харуну…"
 
     old "…And now we have to explain the situation to the Headmaster…{#ch4_th_219b}"
     new "…И теперь придётся объясняться перед ректором…"
 
-    old "…All I can do is pray Haruna doesn't get expelled…{#ch4_th_219c}"
-    new "…Остаётся лишь молиться, чтобы Харуну не исключили из академии."
+    old "…All I can do is pray they don't throw Haruna out of the academy.{#ch4_th_219c}"
+    new "…Остаётся лишь молиться, чтобы Харуну не выгнали из академии."
 
     old "Wh-what did you say!! You mean to examine Haruna's body from head to toe!?{#ch4_th_223}"
     new "Ч-что вы сказали!! Вы хотите осмотреть Харуну с головы до ног!?"
@@ -900,26 +900,26 @@ translate russian strings:
     old "Now then, what should I do…{#ch4.2_th_225}"
     new "Ну что ж, чем бы мне заняться…"
 
-    old "Honestly, this is what I get for letting her dump everything on me."
-    new "Вот что получается, когда всё на меня сваливают."
+    old "Honestly, that's what she gets for dumping everything on me."
+    new "Вот что бывает, когда всё сваливаешь на меня."
 
     old "What on earth's gotten into her?"
     new "Что же с ней такое творится?"
 
-    old "So, about that carriage — it's got two-person seats facing each other…"
-    new "Так, об этой карете — сиденья там двухместные, друг напротив друга…"
+    old "So, this carriage has two benches facing each other, with room for two on each…"
+    new "Так, в карете две скамьи друг напротив друга, на каждой по два места…"
 
-    old "Louise and Haruna are sitting across from each other. Now then, whose side should I sit on…"
-    new "Луиза и Харуна сидят друг напротив друга. Так, с чьей стороны мне сесть…"
+    old "Louise and Haruna are sitting across from each other. Now, who should I sit next to…"
+    new "Луиза и Харуна сели друг напротив друга. И к кому мне теперь подсесть…"
 
-    old "Ahh… Haruna, why do you look away so wistfully…"
-    new "А-а… Харуна, почему ты так печально отводишь взгляд…"
+    old "Oh, Haruna… Why are you looking away with such a sad look in your eyes?"
+    new "Ах, Харуна… Ну почему ты так грустно отводишь глаза?"
 
-    old "Whose side should I sit on… Somehow it looks like I'll ruffle feathers whichever I pick."
-    new "С чьей стороны сесть… Похоже, с кем бы я ни сел, кого-то задену."
+    old "Who should I sit next to… Looks like I'll upset one of them either way."
+    new "К кому бы подсесть… Похоже, куда ни сяду, одну из них обижу."
 
     old "And so, at last, we set out from the Academy of Magic."
-    new "И вот так мы наконец отправились из Академии магии."
+    new "Так мы наконец выехали из Академии магии."
 
     old "Siesta seemed awfully down. I wonder if she's all right…"
     new "Сиеста выглядела совсем подавленной. Всё ли с ней в порядке…"
@@ -948,38 +948,38 @@ translate russian strings:
     old "Let's see…{#ellip_009_b}"
     new "Ну-у…"
 
-    old "How long have I been jolted around in this carriage since leaving the academy?"
+    old "How long have we been rattling around in this carriage since we left the academy?"
     new "Сколько же мы уже трясёмся в карете с тех пор, как выехали из академии?"
 
-    old "The sky's still bright. We should arrive around evening."
-    new "Небо ещё светлое. Пожалуй, прибудем к вечеру?"
+    old "It's still light out. I wonder if we'll get there by evening?"
+    new "Ещё светло. Интересно, к вечеру доберёмся?"
 
     old "And there they are, cuddled up together, sound asleep."
     new "А они вдвоём прижались друг к другу и сладко спят."
 
     old "Well, we've been stuck in this carriage since morning, after all. No wonder… Maybe I'll get some shut-eye too?"
-    new "Ну да, с самого утра всё сидим в карете. Ладно, неудивительно… Может, и мне вздремнуть?"
+    new "Неудивительно, мы же с утра трясёмся в карете… Может, и мне вздремнуть?"
 
-    old "…Hold on, Louise!! You're really pulling the bag's mouth tight!!"
-    new "…Да постой, Луиза!! Ты же всерьёз затягиваешь мешок!!"
+    old "…Wait, Louise!! You're actually tying the sack shut!!"
+    new "…Эй, Луиза!! Ты и правда завязываешь мешок!!"
 
-    old "Well, and that's how it went… In the end, the three of us — Louise, Haruna, and Siesta — set off for the royal palace."
-    new "Ну, таково дело… В итоге во дворец поехали мы втроём: с Луизой, Харуной и Сиестой."
+    old "And that's how I ended up heading to the royal palace with Louise, Haruna and Siesta."
+    new "Вот так я и поехал в королевский дворец вместе с Луизой, Харуной и Сиестой."
 
-    old "Looking around, I can pick out quite a few familiar classmates."
-    new "Окидываю взглядом окрестности — и нахожу кое-кого из знакомых одноклассников."
+    old "I look around and spot a few of my classmates."
+    new "Оглядываюсь по сторонам и вижу нескольких своих одноклассников."
 
     old "………………{#ch4.3_null_a}"
     new "………………"
 
     old "Why did I even dream something like that? And Haruna doing magic? Impossible…"
-    new "И чего ж мне снилось такое? А Харуна — маг? Да такого быть не может…"
+    new "И с чего мне такое приснилось? Да ещё и Харуна колдует? Быть такого не может…"
 
-    old "Probably that simply got mixed up in my head with Louise's usual punishments."
-    new "Наверное, это всё просто спуталось в башке с привычными наказаниями Луизы."
+    old "I guess I got it all mixed up with the way Louise always punishes me."
+    new "Наверное, у меня в голове всё перепуталось из-за вечных Луизиных наказаний."
 
-    old "I'll just sleep it off again…"
-    new "Ладно, посплю ещё разок…"
+    old "I'll go back to sleep…"
+    new "Посплю-ка я ещё…"
 
     old "………………{#ch4.3_null_b}"
     new "………………"
@@ -987,10 +987,10 @@ translate russian strings:
     old "We had made it to Tristania, safe and sound."
     new "Итак, мы благополучно прибыли в Тристанию."
 
-    old "With the audience with the princess still a while away…"
-    new "До аудиенции с принцессой ещё есть время…"
+    old "We still had some time before our audience with the princess…"
+    new "До аудиенции у принцессы ещё оставалось время…"
 
-    old "We had decided to wander the streets of Tristania a bit."
+    old "So we decided to take a stroll through Tristania."
     new "И мы решили немного погулять по Тристании."
 
     old "Now then—what should I do?"
@@ -1055,14 +1055,14 @@ translate russian strings:
     old "Well, we're not going to be doing anything in particular here either, so for now—let's move along."
     new "Ну, делать тут всё равно нечего, так что пока — двинемся дальше."
 
-    old "The appointed time had come, and we set foot in the palace where the princess awaited us."
-    new "Настало назначенное время — и мы ступили во дворец, где нас ждала принцесса."
+    old "When it was time to meet up, we entered the palace, where the princess was waiting for us."
+    new "Когда подошло время сбора, мы вошли во дворец, где нас ждала принцесса."
 
     old "Come to think of it, the last time was when the war ended…"
     new "Если подумать, в последний раз мы виделись, когда закончилась война…"
 
-    old "In the end, we never got to test whether the way back to our world was real or not."
-    new "В итоге так и не удалось проверить, настоящий ли это способ вернуться в наш мир."
+    old "I never did get to find out if I could really get home that way."
+    new "Я так и не смог проверить, получится ли у меня вернуться домой тем способом."
 
     old "Well, we'll find another way someday."
     new "Ну, другой способ со временем тоже найдётся."
@@ -1071,31 +1071,31 @@ translate russian strings:
     new "………………"
 
     old "Haruna seemed a bit anxious, but the two of them bowed deeply and left the audience chamber, escorted by the attendants."
-    new "Харуна выглядела немного встревоженной, но обе поклонились в пояс и под конвоем придворных покинули зал аудиенции."
+    new "Харуна выглядела немного встревоженной, но обе девушки низко поклонились и в сопровождении придворных покинули зал аудиенций."
 
-    old "Suddenly, a loud explosion was heard."
+    old "Suddenly, a deafening explosion rang out."
     new "Вдруг раздался оглушительный взрыв."
 
-    old "….\n….\n…."
-    new "….\n….\n…."
+    old "…\n…\n…"
+    new "…\n…\n…"
 
-    old "In the end, we missed catching the Bomb User by just one step.{#ch4.6_th_002}"
-    new "В итоге мы не догнали бомбиста — всего на шаг."
+    old "We came so close, but in the end the Bomb User got away.{#ch4.6_th_002}"
+    new "Мы были в шаге от поимки бомбиста, но он всё-таки ускользнул."
 
-    old "What's with Louise? She's acting all hesitant for some reason.{#ch4.6_th_003}"
-    new "Что за дела у Луизы? Почему-то мямлит и тянет."
+    old "What's with Louise? Why's she fidgeting like that?{#ch4.6_th_003}"
+    new "Что это с Луизой? Чего она так мнётся?"
 
     old "Louise and I reported to the princess that we had let the Bomb User escape.{#ch4.6_th_004}"
     new "Мы с Луизой доложили принцессе, что упустили бомбиста."
 
-    old "Does this mean I'll be ogling Haruna in her maid outfit every day!?{#ch4.6_th_005}"
-    new "Это что, мне теперь каждый день пялиться на Харуну в форме горничной!?"
+    old "Wait, does that mean I'll get to see Haruna in a maid's uniform every day!?{#ch4.6_th_005}"
+    new "Неужели я теперь каждый день смогу любоваться Харуной в форме горничной!?"
 
-    old "Let me imagine it… Haruna in a maid outfit!!{#ch4.6_th_006}"
-    new "Прикину… Харуна в форме горничной!!"
+    old "Just picture it… Haruna in a maid's uniform!!{#ch4.6_th_006}"
+    new "Только представь… Харуна в форме горничной!!"
 
-    old "….{#ch4.6_th_007}"
-    new "…."
+    old "…{#ch4.6_th_007}"
+    new "…"
 
     old "A lot happened today, huh.{#ch4.6_th_008}"
     new "Ну и день сегодня выдался."
@@ -1103,11 +1103,11 @@ translate russian strings:
     old "Meeting the princess. Fighting the Bomb User…{#ch4.6_th_009}"
     new "Встреча с принцессой. Бой с бомбистом…"
 
-    old "Well, at least Haruna's matter is settled, so that's something.{#ch4.6_th_010}"
+    old "Well, at least we got things sorted out for Haruna. That's something.{#ch4.6_th_010}"
     new "Ну, хоть с Харуной всё уладилось — и то хорошо."
 
     old "Huh? Where did everyone go? Maybe I should go out for a bit.{#ch4.6_th_011}"
-    new "Э? Куда все делись? Может, пройтись немного."
+    new "А? Куда все делись? Пойду пройдусь."
 
     old "Where did Louise go…? Maybe I should go look for her.{#ch4.6_th_012}"
     new "Куда делась Луиза…? Может, стоит её поискать."
@@ -1115,14 +1115,14 @@ translate russian strings:
     old "I wonder how Siesta is doing…? Maybe I should go check on her.{#ch4.6_th_013}"
     new "Как там Сиеста…? Надо бы заглянуть к ней."
 
-    old "I think she's exaggerating… but those earnest eyes really do cut deep.{#ch4.6_th_014}"
-    new "По-моему, она преувеличивает… но этот чистый взгляд и правда бьёт по сердцу."
+    old "She's giving me way too much credit… It's hard to look her in the eye when she's so sincere.{#ch4.6_th_014}"
+    new "Она меня явно переоценивает… А смотрит так искренне, что мне даже не по себе."
 
     old "Is Haruna all right? Maybe I should go check on her…{#ch4.6_th_015}"
     new "С Харуной всё в порядке? Надо бы заглянуть к ней…"
 
     old "Is that singing? It must be coming from Haruna's room.{#ch4.6_th_016}"
-    new "Это поёт? Наверное, из комнаты Харуны."
+    new "Кто-то поёт? Кажется, в комнате Харуны."
 
     old "Since I'm here anyway, maybe I'll take a walk around the castle…{#ch4.6_th_017}"
     new "Раз уж я здесь, пожалуй, прогуляюсь по замку…"

@@ -34,9 +34,9 @@ label ch4_3:
     $ ps2_ambience(audio.sfx_0036)
     $ fade_fx("sky", new_music="t4", type="cg")
 
-    th "How long have I been jolted around in this carriage since leaving the academy?"
+    th "How long have we been rattling around in this carriage since we left the academy?"
 
-    th "The sky's still bright. We should arrive around evening."
+    th "It's still light out. I wonder if we'll get there by evening?"
 
     voice "ch4.3_l_001"
     l "…Hoo… hoo…"
@@ -58,13 +58,13 @@ label ch4_3:
     $ fade_fx("l_seat_4", type="cg", new_music="t29", sprites=("s 2 angry",))
 
     voice "ch4.3_s_001"
-    s "Ugh… What a wretched road this is!!"
+    s "Whoa… What a lousy road!!"
 
     # [lay5 +438 (s 4 angry) dir=2B]
     $ show_sprites(("s 4 angry",))
 
     voice "ch4.3_s_002"
-    s "And now the luggage that was piled up is toppling over… Wha…?"
+    s "Wait, the luggage is tipping over… Whoa…"
 
     # [lay5 +440 (s 4 sad) dir=2B]
     $ show_sprites(("s 4 sad",))
@@ -82,7 +82,7 @@ label ch4_3:
     $ show_sprites(("d 1", "s 2 sad"))
 
     voice "ch4.3_s_004"
-    s "The carriage lurched, and the luggage standing upright came crashing down on me."
+    s "The carriage lurched, and the luggage fell right on top of me."
 
     voice "ch4.3_si_001"
     unk_si "…Mmh…"
@@ -97,23 +97,23 @@ label ch4_3:
     $ show_sprites(("d 1 happy", "s 2 angry"))
 
     voice "ch4.3_d_002"
-    d "The luggage talks? You starting to doze off for real, partner?"
+    d "Talking luggage? You still half asleep, partner?"
 
     # [lay5 +438 (s 4 angry) dir=2B]
     $ show_sprites(("d 1 happy", "s 4 angry"))
 
     voice "ch4.3_s_006"
-    s "Hey, of all things, I don't need to hear that from you… Or is this a world where absolutely everything talks?"
+    s "Look who's talking… Or does everything in this world talk?"
 
     # [lay2/lay5/lay19 hide][BG hide][EVENT_CG +122 (Луиза злится, id-заглушка)][TRANS]
     # — CG вместо тройки спрайтов (пасьянс "что за багаж" в мешке)
     $ fade_fx("l_seat_3", type="cg")
 
     voice "ch4.3_l_002"
-    l "…Would you keep it down. I can't sleep a wink."
+    l "…Keep it down, will you? I can't sleep with all that racket."
 
     voice "ch4.3_s_007"
-    s "The luggage piled over there fell on top of me. Then the luggage talked. And somehow it was soft…"
+    s "The luggage fell on me. Then it started talking. And it feels kind of soft…"
 
     voice "ch4.3_l_003"
     l "Saito, what on earth are you talking about?"
@@ -125,18 +125,18 @@ label ch4_3:
     $ fade_fx("si_confused", type="cg")
 
     voice "ch4.3_si_002"
-    si "Ahaha, I came strolling along with you!"
+    si "Aha! I tagged along after all!"
 
     voice "ch4.3_l_004"
-    l "……。"
+    l "…{#p1i_444}"
 
-    ha "……。"
+    ha "…{#p1i_444}"
 
     voice "ch4.3_s_009"
-    s "……。"
+    s "…{#p1i_444}"
 
     voice "ch4.3_d_003"
-    d "……。"
+    d "…{#p1i_444}"
 
     # [EVENT_CG imageType=1 +125][waitLoad] — прямая смена CG на том же слое
     $ dissolve_fx("si_confused_2", type="cg")
@@ -145,27 +145,27 @@ label ch4_3:
     si "…Tee-hee."
 
     voice "ch4.3_ha_002"
-    ha "W-why is Siesta, the one on house-guard duty, here of all places?"
+    ha "S-Siesta, what are you doing here? Weren't you supposed to stay behind?"
 
     # [lay2/5/19/1/7 hide][EVENT_CG hide][wait][EVENT_CG +122][TRANS]
     $ fade_fx("l_seat_3", type="cg")
 
     voice "ch4.3_l_005"
-    l "Tie the mouth of that luggage bag shut right now!"
+    l "Tie that sack shut this instant!"
 
     voice "ch4.3_si_004"
-    si "Eh!?{#ch4.3_eh14738}"
+    si "What!?{#ch4.3_eh14738}"
 
     voice "ch4.3_s_010"
-    s "Why would you!?"
+    s "What for!?"
 
     voice "ch4.3_l_006"
-    l "We throw it out. If we're lucky, a troupe of entertainers will pick her up."
+    l "We're throwing it out. If she's lucky, a troupe of traveling performers will pick her up."
 
     # [lay2/lay5/lay1 hide][EVENT_CG hide][wait][msgon] — мысль на чёрном
     $ fade_fx()
 
-    th "…Hold on, Louise!! You're really pulling the bag's mouth tight!!"
+    th "…Wait, Louise!! You're actually tying the sack shut!!"
 
     # [lay5 hide][BG +123 (интерьер кареты)][TRANS][lay2 +526 (si 4 angry)][msgon]
     $ fade_fx("l_seat_4", type="cg")
@@ -173,7 +173,7 @@ label ch4_3:
     $ show_sprites(("si 4 angry",))
 
     voice "ch4.3_si_005"
-    si "I-I'm sorry, Miss Vallière!! Forgive me, please… Ugyaaaaah!?"
+    si "I-I'm sorry, Miss Vallière!! Please forgive me… Aaaaaah!?"
 
     # [lay2 x=-96 — сдвиг][lay5 +405 (s 2 angry) dir=1B]
     $ show_sprites(("si 4 angry", "s 2 angry"))
@@ -185,7 +185,7 @@ label ch4_3:
     $ show_sprites(("si 1 sad", "s 2 angry"))
 
     voice "ch4.3_si_006"
-    si "P-please, I'll be useful to everyone! I'll work as hard as I can, so p-please l-let me come along!!"
+    si "I-I can help you all! I promise I'll do my very best, so… p-please let me come along!!"
 
     # [lay2 hide][lay1 +306 (l 1 angry) dir=1A] — Сиеста скрыта; Сайто (s 2 angry) остаётся
     $ show_sprites(("l 1 angry", "s 2 angry"))
@@ -213,44 +213,44 @@ label ch4_3:
     l "Siesta…"
 
     voice "ch4.3_si_008"
-    si "I was worried about Haruna-san and Saito-san, and… somehow I ended up sneaking aboard like a stowaway."
+    si "I was so worried about Haruna-san and Saito-san that I couldn't help myself. I sneaked aboard like a stowaway."
 
     # [lay1 +302 (l 1) dir=1A]
     $ show_sprites(("l 1", "si 1 sad"))
 
     voice "ch4.3_l_009"
-    l "It does bother me a little that I wasn't the one brought along… But Saito, what exactly do you intend to do?"
+    l "I notice you weren't worried about me… Anyway, Saito, what are you going to do now?"
 
     # [lay2 hide][lay5 +440 (s 4 sad) dir=2B] — Луиза (l 1) слева, Сайто справа
     $ show_sprites(("l 1", "s 4 sad"))
 
     voice "ch4.3_s_013"
-    s "What can I say to that… But we can't very well head back to the academy like this, can we?"
+    s "What am I supposed to do…? We can't turn around and go all the way back to the academy, can we?"
 
     # [lay1 +339 (l 3 angry) dir=2A]
     $ show_sprites(("l 3 angry", "s 4 sad"))
 
     voice "ch4.3_l_010"
-    l "We go straight on to the royal palace! There's no reason THEY should take her along, is there?"
+    l "We're heading straight for the palace! We can't just bring her along without a reason, can we?"
 
     # [lay5 hide][lay2 +495 (si 1 sad) dir=1A x=224] — Луиза (l 3 angry) слева,
     # Сиеста справа
     $ show_sprites(("l 3 angry", "si 1 sad"))
 
     voice "ch4.3_si_009"
-    si "……。"
+    si "…{#p1i_444}"
 
     # [lay1 +302 (l 1) dir=1A]
     $ show_sprites(("l 1", "si 1 sad"))
 
     voice "ch4.3_l_011"
-    l "Saito. How exactly do you plan to explain Siesta?"
+    l "Saito, how are you going to explain what Siesta's doing here?"
 
     # [lay2 hide][lay5 +407 (s 2 sad) dir=1B] — Луиза (l 1) слева, Сайто справа
     $ show_sprites(("l 1", "s 2 sad"))
 
     voice "ch4.3_s_014"
-    s "As for Siesta, well…"
+    s "Well, let's see…"
 
     # ==== 【選択肢】 (236) → 237/238/239, сходятся в 240 ====
     menu:
@@ -273,7 +273,7 @@ label ch4_3_237:
     $ show_sprites(("l 1", "s 4 shy"))
 
     voice "ch4.3_s_015"
-    s "So, I'm to explain her as my sister?"
+    s "What if we say she's my little sister?"
 
     # [lay1 +306 (l 1 angry) dir=1A]
     $ show_sprites(("l 1 angry", "s 4 shy"))
@@ -288,16 +288,16 @@ label ch4_3_237:
     $ show_sprites(("si 1 shy", "s 4 shy"))
 
     voice "ch4.3_si_010"
-    si "Eh!?{#ch4.3_eh14744}"
+    si "What!?{#ch4.3_eh14744}"
 
     # [lay5 +403 (s 2 happy) dir=1B]
     $ show_sprites(("si 1 shy", "s 2 happy"))
 
     voice "ch4.3_s_016"
-    s "Look, Siesta has black hair and black eyes, right? I figure calling her my little sister would pass just fine."
+    s "Look, Siesta's got black hair and black eyes, right? Couldn't she pass for my little sister?"
 
     voice "ch4.3_si_011"
-    si "U-um… Should I call you 'big bro'? Or maybe 'esteemed elder brother'?"
+    si "U-um… Should I call you 'big bro'? Or maybe 'dear brother'?"
 
     # [lay2 +530 (si 4 shy) dir=2A]
     $ show_sprites(("si 4 shy", "s 2 happy"))
@@ -318,7 +318,7 @@ label ch4_3_237:
     $ show_sprites(("l 1 angry", "s 2"))
 
     voice "ch4.3_s_017"
-    s "Well then — how about telling her she's Louise's maid?"
+    s "Then how about we say she's Louise's maid?"
 
     # [lay1 +302 (l 1) dir=1A]
     $ show_sprites(("l 1", "s 2"))
@@ -340,7 +340,7 @@ label ch4_3_238:
     $ show_sprites(("l 1", "s 2"))
 
     voice "ch4.3_s_018"
-    s "How about the idea that she's Louise's maid?"
+    s "How about we say she's Louise's maid?"
 
     # [lay1 +302 (l 1) dir=1A — переутверждение]
     $ show_sprites(("l 1", "s 2"))
@@ -353,7 +353,7 @@ label ch4_3_238:
     $ show_sprites(("l 1", "si 1 happy"))
 
     voice "ch4.3_si_013"
-    si "Yes! In Saito-san's place, I'll take care of everything around you."
+    si "Yes! I'll take over from Saito-san and see to your every need!"
 
     # [lay1 +335 (l 3) dir=2A]
     $ show_sprites(("l 3", "si 1 happy"))
@@ -375,13 +375,13 @@ label ch4_3_239:
     $ show_sprites(("l 1", "s 4 sad"))
 
     voice "ch4.3_s_019"
-    s "Just say it straight. She's the princess — she'll surely understand."
+    s "Why don't we just tell the truth? I'm sure the princess will understand."
 
     # [lay1 +308 (l 1 sad) dir=1A]
     $ show_sprites(("l 1 sad", "s 4 sad"))
 
     voice "ch4.3_l_017"
-    l "…I know full well that's our only option… And lying gets us nowhere, after all."
+    l "…I know that's our only choice… There's no point in lying, anyway."
 
     # 【好感度】ルイズ -10
     $ update_sympathy(-10, char_key="louise")
@@ -390,7 +390,7 @@ label ch4_3_239:
     $ show_sprites(("l 1 sad", "s 2"))
 
     voice "ch4.3_s_020"
-    s "Right then… Good for you, Siesta."
+    s "Oh, good… Hear that, Siesta?"
 
     # [lay1 +302 (l 1) dir=1A]
     $ show_sprites(("l 1", "s 2"))
@@ -402,19 +402,19 @@ label ch4_3_239:
     $ show_sprites(("l 1", "si 1 angry"))
 
     voice "ch4.3_si_014"
-    si "Eh!?{#ch4.3_eh14748}"
+    si "What!?{#ch4.3_eh14748}"
 
     # [lay1 +335 (l 3) dir=2A]
     $ show_sprites(("l 3", "si 1 angry"))
 
     voice "ch4.3_l_019"
-    l "We'll simply have her go down as my maid. Otherwise all sorts of problems will come up…"
+    l "For now, let's say she's my maid. Otherwise we could run into all sorts of trouble…"
 
     # [lay2 +489 (si 1) dir=1A]
     $ show_sprites(("l 3", "si 1"))
 
     voice "ch4.3_si_015"
-    si "Yes, understood!"
+    si "Yes, of course!"
 
     # [lay1/lay2 hide][BG hide → BG +88 (sky)][TRANS] → 240
     $ fade_fx("sky", type="cg")
@@ -426,7 +426,7 @@ label ch4_3_240:
     # ==== SCENE 240 ==== (RESET: [BGM +30 — уже t29][SE se1 +36][BG +88 (sky)] —
     # возможность переутверждена веткой) — мысль Сайто, затем остановки.
     $ ps2_ambience(audio.sfx_0036)
-    th "Well, and that's how it went… In the end, the three of us — Louise, Haruna, and Siesta — set off for the royal palace."
+    th "And that's how I ended up heading to the royal palace with Louise, Haruna and Siesta."
 
     stop se1
     # [SE se1 stop ×2 — SE не портируются][BGM stop=1000][lay5 hide][BG hide]
@@ -440,7 +440,7 @@ label ch4_3_241:
     $ fade_fx("sky_evening", new_music="t3", type="cg")
 
     voice "ch4.3_s_021"
-    s "……。"
+    s "…{#p1i_444}"
 
     voice "ch4.3_ha_003"
     ha "…Hiraga-kun."
@@ -449,7 +449,7 @@ label ch4_3_241:
     s "Mmmh…?"
 
     voice "ch4.3_ha_004"
-    ha "Hiraga-kun, I said…"
+    ha "Hey, Hiraga-kun!"
 
     voice "ch4.3_s_023"
     s "Oh, sorry… We've arrived in Tristania, haven't we?"
@@ -458,59 +458,59 @@ label ch4_3_241:
     $ fade_fx("ha_school", type="cg")
 
     voice "ch4.3_ha_005"
-    ha "Honestly… What are you dozing off for? School let out ages ago."
+    ha "Honestly… Are you still half asleep? It's time to go home."
 
     voice "ch4.3_s_024"
     s "…!?{#ellip_018_b}"
 
     voice "ch4.3_s_025"
-    s "Huh…? Wait, isn't this a school?"
+    s "Huh… I'm at school."
 
-    th "Looking around, I can pick out quite a few familiar classmates."
+    th "I look around and spot a few of my classmates."
 
     voice "ch4.3_ha_006"
-    ha "School let out, and you're STILL sleeping, Hiraga-kun. You slept through every class today, didn't you?"
+    ha "Classes ended and you just kept right on sleeping, Hiraga-kun. Did you sleep through every lesson today?"
 
     voice "ch4.3_s_026"
-    s "Huh, I slept that much? Now I'm in trouble."
+    s "Huh? I slept that long? Oh, man."
 
     voice "ch4.3_ha_007"
-    ha "And besides — today it's YOUR day on hall duty, Hiraga-kun. You'd better get that class journal written."
+    ha "Besides, you're on class duty today, Hiraga-kun. You'd better fill in the class journal before it's too late."
 
     voice "ch4.3_s_027"
-    s "Oh? Is that a fact?"
+    s "Oh, am I?"
 
     # [EVENT_CG imageType=1 +138 — классный журнал (id-заглушка)][waitLoad]
     $ dissolve_fx("ha_school_2", type="cg")
 
     voice "ch4.3_ha_008"
-    ha "'Is that a fact,' really…? Today WE were the duty reps, both of us! I did practically all the work, mind you."
+    ha "What do you mean, 'am I'? We were on duty together today! I had to do almost everything myself, you know!"
 
     voice "ch4.3_s_028"
-    s "Oh… that's right, sorry. It's just that something feels a bit off with me."
+    s "Oh, right… Sorry. I guess I'm feeling a little off today."
 
     # [EVENT_CG +137 — обратно (id-заглушка)][waitLoad]
     $ dissolve_fx("ha_school", type="cg")
 
     voice "ch4.3_ha_009"
-    ha "Good grief… I'll keep an eye on you right here."
+    ha "Honestly… I'll stay here and watch."
 
     voice "ch4.3_ha_010"
-    ha "But the class journal you WILL write properly, understand?"
+    ha "You can at least fill in the class journal properly."
 
     voice "ch4.3_s_029"
     s "Ugh.{#ch4.3_t11510}"
 
     voice "ch4.3_ha_011"
-    ha "Come on now, no gawking. Hurry up and write, Hiraga-kun! We do want to head home together, don't we?"
+    ha "Come on, snap out of it. Hurry up and write, Hiraga-kun! Or we won't get to walk home together."
 
     # ==== 【選択肢】 (241) → 242/243/244, сходятся в 245 ====
     menu:
 
-        "Ask her to handle the class journal too.{#ch4.3_m241a}":
+        "Ask her to fill in the class journal too.{#ch4.3_m241a}":
             jump ch4_3_242
 
-        "Say you feel unwell and go to the infirmary.{#ch4.3_m241b}":
+        "Say I feel sick and go to the nurse's office.{#ch4.3_m241b}":
             jump ch4_3_243
 
         "What day of the week was it again?{#ch4.3_m241c}":
@@ -521,13 +521,13 @@ label ch4_3_242:
     # ==== SCENE 242 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school,
     # переутверждение после Dissolve 137 на/menu])
     voice "ch4.3_s_030"
-    s "Come on, with all that energy — handle the class journal for me too!"
+    s "Hey, while you're at it, could you fill in the journal for me too? Please!"
 
     # [EVENT_CG imageType=1 +138 (id-заглушка)][waitLoad]
     $ dissolve_fx("ha_school_2", type="cg")
 
     voice "ch4.3_ha_012"
-    ha "Oh no you don't! That's just plain unfair — I'M the one doing everything!?"
+    ha "No way! It's not fair that I have to do everything myself!"
 
     # 【好感度】ハルナ -10
     $ update_sympathy(-10, char_key="haruna")
@@ -542,13 +542,13 @@ label ch4_3_242:
 label ch4_3_243:
     # ==== SCENE 243 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school])
     voice "ch4.3_s_031"
-    s "The thing is, I'm not feeling so well… Mind if I go to the infirmary?"
+    s "I really don't feel so good… Can I go to the nurse's office?"
 
     voice "ch4.3_ha_013"
-    ha "Hmm — but your sleep-talk sounded pretty jolly. You were even dreaming of being surrounded by girls."
+    ha "Hmm… You sounded pretty happy when you were talking in your sleep. Sounded like you had girls all around you."
 
     voice "ch4.3_s_032"
-    s "Wh—, seriously!?"
+    s "S-seriously?!"
 
     voice "ch4.3_ha_014"
     ha "Yeah, so… That request is rejected."
@@ -559,7 +559,7 @@ label ch4_3_243:
 label ch4_3_244:
     # ==== SCENE 244 ==== (RESET: [BGM +4 — уже t3][EVENT_CG +137 — ha_school])
     voice "ch4.3_s_033"
-    s "What day was today again? Could it be Friday?"
+    s "What day is it again? Friday, by any chance?"
 
     voice "ch4.3_ha_015"
     ha "Monday, obviously. Really, are you all right, Hiraga-kun?"
@@ -581,7 +581,7 @@ label ch4_3_245:
     s "There, that'll do, right?"
 
     voice "ch4.3_ha_016"
-    ha "Let's see… Hmm, I suppose that'll pass? Though your journal is one big block of lies."
+    ha "Let's see… Hmm, I guess that'll do. Though it all sounds made up."
 
     voice "ch4.3_s_035"
     s "Well, I slept through the whole day, after all."
@@ -593,7 +593,7 @@ label ch4_3_245:
     s "Yes, ma'am."
 
     voice "ch4.3_ha_018"
-    ha "And a Hiraga-kun like that gets PUNISHED!"
+    ha "I'll have to punish you for that, Hiraga-kun!"
 
     # [BGM stop=1000][wait 1000][BGM +27 → t26]
     stop music fadeout 1.0
@@ -601,19 +601,19 @@ label ch4_3_245:
     $ play_bgm("t26", fadein=1.0)
 
     voice "ch4.3_s_037"
-    s "P-punished!? …Wait, with what?"
+    s "P-punish me?! …Wait, what do you mean?"
 
     voice "ch4.3_ha_019"
-    ha "Well, you LOVE punishments, right? Punishments."
+    ha "You like it when you're punished, don't you?"
 
     voice "ch4.3_ha_020"
-    ha "Louise-san told me: Hiraga-kun just loves getting punished."
+    ha "Louise-san told me you're always delighted when she punishes you."
 
     voice "ch4.3_s_038"
     s "Louise-san? Who's that?"
 
     voice "ch4.3_ha_021"
-    ha "Eh, who was that again?"
+    ha "Huh? Who was she again?"
 
     voice "ch4.3_s_039"
     s "W-wait, what's that ball of light!?"
@@ -628,10 +628,10 @@ label ch4_3_245:
     $ dissolve_fx("ha_school_2", type="cg")
 
     voice "ch4.3_ha_023"
-    ha "No protests accepted!"
+    ha "No arguments!{#p1i_532}"
 
     voice "ch4.3_s_041"
-    s "Uwaaaaaah."
+    s "Aaaaaaah!"
 
     # [lay5 hide][vibrate на слоях][VIBRATE vibrate(2)][wait 800][слои сбрасываются,
     # BG скрыт; BGM stop] — тряска до остановки музыки (порядок источника)
@@ -647,7 +647,7 @@ label ch4_3_245:
 
 
     voice "ch4.3_l_020"
-    l "Saito? What's wrong? You were asleep one moment, and now you suddenly cry out."
+    l "Saito? What's wrong? You were fast asleep, and then all of a sudden you screamed."
 
     # [lay1 x=-96 — сдвиг][lay5 +407 (s 2 sad) dir=1B]
     $ show_sprites(("l 1", "s 2 sad"))
@@ -656,7 +656,7 @@ label ch4_3_245:
     s "Where am I?"
 
     voice "ch4.3_l_021"
-    l "We're still on the highway. What's the matter?"
+    l "We're still on the road. Why?"
 
     # [lay1 hide][lay2 +495 (si 1 sad) dir=1A]
     $ show_sprites(("si 1 sad", "s 2 sad"))
@@ -675,7 +675,7 @@ label ch4_3_245:
 
     th "Why did I even dream something like that? And Haruna doing magic? Impossible…"
 
-    th "Probably that simply got mixed up in my head with Louise's usual punishments."
+    th "I guess I got it all mixed up with the way Louise always punishes me."
 
     # [lay2 hide][lay7 +962 (ha 2) x=-96] — Харуна слева, Сайто справа
     $ show_sprites(("ha 2", "s 2 sad"))
@@ -683,7 +683,7 @@ label ch4_3_245:
     voice "ch4.3_ha_024"
     ha "…?"
 
-    th "I'll just sleep it off again…"
+    th "I'll go back to sleep…"
 
     # [lay7/lay5 hide][BG hide][msgon]
     $ fade_fx()

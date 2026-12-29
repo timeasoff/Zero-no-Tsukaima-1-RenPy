@@ -50,7 +50,7 @@ label ch4_4:
     $ fade_fx("l_seat_4", type="cg", new_music="t18", sprites=("si 1 happy",))
 
     voice "ch4.4_si_001"
-    si "H-Haruna? Look—look outside!"
+    si "M-Miss Haruna! Look… look outside!"
 
     # [lay2 x=-96][lay7 +962 (ha 2) 1B]
     $ show_sprites(("si 1 happy", "ha 2"))
@@ -71,7 +71,7 @@ label ch4_4:
     l "Right. The royal capital, Tristania."
 
     voice "ch4.4_l_002"
-    l "…We're almost at the palace, aren't we."
+    l "…We're almost at the palace now."
 
     th "We had made it to Tristania, safe and sound."
 
@@ -104,7 +104,7 @@ label ch4_4_247:
     $ show_sprites(("si 1 happy", "ha 2 happy"))
 
     voice "ch4.4_ha_003"
-    ha "It's like we've strayed into a movie's world. For a city so fantastically built to actually exist… it's all just like a dream."
+    ha "It's like we've stepped into a movie. I can't believe a place straight out of a fairy tale really exists… I must be dreaming."
 
     # [lay7 hide][lay5 +403 (s 2 happy) 1B]
     $ show_sprites(("si 1 happy", "s 2 happy"))
@@ -143,17 +143,17 @@ label ch4_4_247:
     $ show_sprites(("l 1", "ha 2 sad"))
 
     voice "ch4.4_ha_005"
-    ha "I really did end up in another world, didn't I… Me."
+    ha "I really am in another world, aren't I…?"
 
     menu ch4_4_247_choice:
         # 【選択肢】×3 (сцена 247)
         "We're right here with you.{#ch4.4_c247a}":
             # → scene 248
             jump ch4_4_248
-        "Louise will track down the way back.{#ch4.4_c247b}":
+        "Louise will look for a way home for us.{#ch4.4_c247b}":
             # → scene 249
             jump ch4_4_249
-        "Someday, somehow, it'll all work out.{#ch4.4_c247c}":
+        "It'll all work out somehow.{#ch4.4_c247c}":
             # → scene 250
             jump ch4_4_250
 
@@ -170,7 +170,7 @@ label ch4_4_248:
     $ show_sprites(("l 1", "ha 2 sad"))
 
     voice "ch4.4_l_004"
-    l "Honestly, pull yourself together. It's embarrassing, isn't it?"
+    l "Oh, come on, chin up. You don't want people seeing you like this, do you?"
 
     # [lay1 hide][lay2 +491 (si 1 happy) 1A]
     $ show_sprites(("si 1 happy", "ha 2 sad"))
@@ -196,7 +196,7 @@ label ch4_4_249:
     $ show_sprites(("s 2", "ha 2 sad",))
 
     voice "ch4.4_s_004"
-    s "Don't worry. As for how we get back to my world—Louise will track down a way for us."
+    s "Don't worry. Louise will find us a way back to our world."
 
     # [lay5 hide][lay1 +302 (l 1) 1A]
     $ show_sprites(("l 1", "ha 2 sad"))
@@ -220,13 +220,13 @@ label ch4_4_249:
     $ show_sprites(("l 3 angry", "ha 2 sad"))
 
     voice "ch4.4_l_007"
-    l "I-I'll look for it for you. With the power of the House of Vallière, we're bound to find it somehow."
+    l "I-I'll look for a way! With the resources of House Vallière at my disposal, I'm sure I'll find one."
 
     # [lay1 hide][lay5 +403 (s 2 happy) 1B]
     $ show_sprites(("s 2 happy", "ha 2 sad"))
 
     voice "ch4.4_s_005"
-    s "Good for you, Haruna."
+    s "See, Haruna? That's a relief."
 
     # [lay7 +962 (ha 2) 1B]
     $ show_sprites(("s 2 happy", "ha 2"))
@@ -288,7 +288,7 @@ label ch4_4_251:
     s "Well, either way. Until we can get back to our own world, we'll have to live in this one."
 
     voice "ch4.4_s_009"
-    s "Don't be so pessimistic. First things first—you should get used to this world."
+    s "Try not to get too discouraged. I think you should focus on getting used to life here first."
 
     # [lay7 +968 (ha 2 sad) 1B]
     $ show_sprites(("s 2", "ha 2 sad"))
@@ -304,13 +304,13 @@ label ch4_4_251:
     $ show_sprites(("si 1 happy", "ha 2 sad"))
 
     voice "ch4.4_si_006"
-    si "We won't leave Miss Haruna all alone! So please, have no worries!"
+    si "We won't leave you all alone, Miss Haruna. You can count on us!"
 
     # [lay2 hide][lay1 +335 (l 3) 2A]
     $ show_sprites(("l 3", "ha 2 sad"))
 
     voice "ch4.4_l_009"
-    l "Really now—since you went to all the trouble of coming into town, at least go take a look at all sorts of places… It would be a waste, you know?"
+    l "Oh, come on. Now that you're in town, you might as well look around… It'd be a shame to miss out, wouldn't it?"
 
     # [lay7 +964 (ha 2 happy) 1B]
     $ show_sprites(("l 3", "ha 2 happy"))
@@ -322,9 +322,9 @@ label ch4_4_251:
     # [SE se1 stop=1 — SE не портируется][lay1 hide][lay7 hide]
     $ show_sprites(None)
 
-    th "With the audience with the princess still a while away…"
+    th "We still had some time before our audience with the princess…"
 
-    th "We had decided to wander the streets of Tristania a bit."
+    th "So we decided to take a stroll through Tristania."
 
     # [lay5 +401 (s 2) 1B]
     $ show_sprites(("s 2",))

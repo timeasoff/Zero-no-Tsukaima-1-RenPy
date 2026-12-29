@@ -1899,10 +1899,10 @@ translate japanese strings:
     old "The kitchen{#ch3_m178d}"
     new "厨房"
 
-    old "Was it because Haruna took over your room?{#ch3_m1322a}"
+    old "Maybe it's because you've taken over Louise's room?{#ch3_m1322a}"
     new "春奈に部屋を占領されてるからとか？"
 
-    old "Actually, maybe it was Louise and Siesta's way of nursing her?{#ch3_m1322b}"
+    old "Maybe that's how Louise and the others were trying to cure you?{#ch3_m1322b}"
     new "実は、ルイズ達なりの治療法とか？"
 
     old "Hmm, I have no idea.{#ch3_m1322c}"
@@ -1974,10 +1974,10 @@ translate japanese strings:
     old "Are you working out or something?{#ch3_m1302c}"
     new "体を鍛えてるとか？"
 
-    old "Louise, one way or another?{#ch3_m1307a}"
+    old "I guess it all comes back to Louise?{#ch3_m1307a}"
     new "なんだかんだでルイズ？"
 
-    old "Siesta directly?{#ch3_m1307b}"
+    old "Maybe Siesta's the one who sets it all off?{#ch3_m1307b}"
     new "直接的にはシエスタ？"
 
     old "Kirche, by any chance?{#ch3_m1307c}"
@@ -2103,10 +2103,10 @@ translate japanese strings:
     old "It was an accident.{#ch4_m219a}"
     new "事故だったんだよ"
 
-    old "Louise was the one who…{#ch4_m219b}"
+    old "Louise made the first move…{#ch4_m219b}"
     new "ルイズから積極的に……"
 
-    old "Actually, it was me…{#ch4_m219c}"
+    old "Actually, I kissed her…{#ch4_m219c}"
     new "実は俺から……"
 
 
@@ -2125,7 +2125,7 @@ translate japanese strings:
     old "I don't want to help.{#ch4.2_m1342b}"
     new "手伝いたくない"
 
-    old "Offer to help, on one condition.{#ch4.2_m1342c}"
+    old "Offer to help on one condition.{#ch4.2_m1342c}"
     new "手伝う代わりに条件を出す"
 
     old "Sit next to Louise.{#ch4.2_m231a}"
@@ -2134,7 +2134,7 @@ translate japanese strings:
     old "Sit next to Haruna.{#ch4.2_m231b}"
     new "春奈の隣に座る"
 
-    old "Waver over which seat.{#ch4.2_m231c}"
+    old "Try to choose between two equally tempting seats.{#ch4.2_m231c}"
     new "どっちの席も捨てがたいと悩む"
 
     old "Tell her it's a dangerous mission.{#ch4.2b_m1347a}"
@@ -2182,10 +2182,10 @@ translate japanese strings:
     old "I think we should just tell the truth.{#ch4.3_m236c}"
     new "正直に話せばいいと思う"
 
-    old "Ask her to handle the class journal too.{#ch4.3_m241a}"
+    old "Ask her to fill in the class journal too.{#ch4.3_m241a}"
     new "学級日誌も書いてくれ"
 
-    old "Say you feel unwell and go to the infirmary.{#ch4.3_m241b}"
+    old "Say I feel sick and go to the nurse's office.{#ch4.3_m241b}"
     new "体調が悪いので保健室に行く"
 
     old "What day of the week was it again?{#ch4.3_m241c}"
@@ -2194,10 +2194,10 @@ translate japanese strings:
     old "We're right here with you.{#ch4.4_c247a}"
     new "俺達がついてるよ"
 
-    old "Louise will track down the way back.{#ch4.4_c247b}"
+    old "Louise will look for a way home for us.{#ch4.4_c247b}"
     new "ルイズが帰り方を探してくれるよ"
 
-    old "Someday, somehow, it'll all work out.{#ch4.4_c247c}"
+    old "It'll all work out somehow.{#ch4.4_c247c}"
     new "いつかはなんとかなるよ"
 
     old "Main Street"
@@ -2242,13 +2242,13 @@ translate japanese strings:
     old "The Bomb User is Louise.{#ch4.5_c256b}"
     new "爆弾使いはルイズだ"
 
-    old "Is there other information?{#ch4.5_c256c}"
+    old "What else do we know?{#ch4.5_c256c}"
     new "他に情報は？"
 
-    old "She really is hardworking, isn't she?"
+    old "You really work hard, Louise."
     new "ルイズは努力家なんだな"
 
-    old "Why not try doing it without relying on books?"
+    old "Why not try it without the books?"
     new "本に頼らないってどうだ？"
 
     old "Why not ask Tabitha about it?"
@@ -2257,10 +2257,10 @@ translate japanese strings:
     old "That's not true at all."
     new "そんなことないよ"
 
-    old "Would it be normal in my world?"
+    old "That's pretty normal where I'm from."
     new "俺の世界だったら普通かな？"
 
-    old "It was because of Louise's power."
+    old "It's thanks to Louise's power."
     new "ルイズの力があったからだよ"
 
     old "Japanese songs, I guess."
@@ -2272,10 +2272,10 @@ translate japanese strings:
     old "Actually, I mostly just listen."
     new "実は聞いてるだけ"
 
-    old "I'm on the princess's side."
+    old "I'm on your side, Your Highness."
     new "俺はお姫さまの味方だ"
 
-    old "Why not take Louise into your service?"
+    old "Why not make Louise one of your advisers?"
     new "ルイズを側近に迎えたら？"
 
     old "You have to protect yourself."

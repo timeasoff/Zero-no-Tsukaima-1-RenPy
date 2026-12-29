@@ -51,20 +51,20 @@ label ch4_6:
     # [lay5 +405 → s 2 angry]
     $ show_sprites(("s 2 angry"))
     voice "ch4.6_s_001"
-    s "Damn… Where are you? You're nowhere to be found."
+    s "Damn it… Where'd they go? I can't see them anywhere."
     # JA[11557]: くそっ……。 / どこにいるんだ？ / どこにもいねぇぞ。
     # [lay5 x=224]
     # [lay19 +940 → d 1]
     $ show_sprites(("d 1", "s 2 angry"))
     voice "ch4.6_d_001"
-    d "First off, we should head to where the explosion happened, shouldn't we?"
+    d "Guess we'd better head for the blast site first, huh?"
     # JA[1295]: とりあえず、爆発があったところへ / 行ってみるしかねぇなぁ？
     # [lay19 hide]
     $ show_sprites(("s 2 angry"))
     # [lay1 +339 → l 3 angry]
     $ show_sprites(("l 3 angry", "s 2 angry"))
     voice "ch4.6_l_001"
-    l "…Saito, it's not that way! Don't just run off in some random direction! Hah… haah…."
+    l "…Saito, I said you're going the wrong way! Don't just run off in some random direction! Hah… haah…"
     # JA[6136]: ……サイト、そっちじゃないってばっ！ / 勝手に変な方向に突っ走らないでよっ！ / はあっ、はあっ……。
     # [lay5 +440 → s 4 sad]
     $ show_sprites(("l 3 angry", "s 4 sad"))
@@ -97,16 +97,16 @@ label ch4_6:
     s "What!"
     # JA[11559]: 何！
     voice "ch4.6_l_002"
-    l "There she is!! It's all that guy's fault, and I'm the one who…!!"
+    l "There she is!! It's all her fault I had to…!!"
     # JA[6137]: いたわっ！！ / アイツのお陰で、わたしはぁ！！
     voice "ch4.6_d_003"
-    d "Watch yourselves, you two. She's far more skilled than she looks. Underestimate her and it costs you your life."
+    d "Watch it, you two. She's a lot better than she looks. Dismiss her as just some little girl and it'll cost you your lives."
     # JA[1297]: 気をつけな、お二人さん。 / ヤツは見かけに反してかなりの手練れだ。 / オンナ子供となめてかかっちゃ、命がない。
     voice "ch4.6_s_004"
     s "Yeah, I can believe that."
     # JA[11560]: ああ、それはなんとなく分かる。
     voice "ch4.6_l_003"
-    l "O-of course, obviously."
+    l "O-of course!"
     # JA[6138]: も……もちろんよっ。
     # [lay19 hide]
     # [lay1 hide]
@@ -125,16 +125,16 @@ label ch4_6:
     s "…Are you scared, Louise?"
     # JA[11561]: ……怖いか、ルイズ？
     voice "ch4.6_l_004"
-    l "…Mm.…I'm fine."
+    l "…Mm. …I'm fine."
     # JA[6139]: ……ん。 / ……平気。
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 2 angry"))
     voice "ch4.6_l_005"
-    l "As long as Saito is… As long as he'll protect me, I'm fine."
+    l "As long as you… As long as you protect me, Saito, I'll be fine."
     # JA[6140]: サイトが……。 / ちゃんと守ってくれるなら平気。
     # [lay5 +405 → s 2 angry]
     voice "ch4.6_s_006"
-    s "Got it. Then let's start the fight."
+    s "All right. Let's take her on."
     # JA[11562]: 分かった、それなら戦闘開始だ。
     # [lay1 +335 → l 3]
     $ show_sprites(("l 3", "s 2 angry"))
@@ -144,15 +144,15 @@ label ch4_6:
     # [lay19 +940 → d 1]
     $ show_sprites(("l 3", "d 1", "s 2 angry"))
     voice "ch4.6_d_004"
-    d "Here she comes, partner."
+    d "Here she comes, partner!"
     # JA[1298]: さぁ相棒、相手も来るぞ？
     # [lay5 +440 → s 4 sad]
     $ show_sprites(("l 3", "d 1", "s 4 sad"))
     voice "ch4.6_s_007"
-    s "Her bombs aren't magic, right? There's nothing I can do about them? It's not like I can just absorb them like usual."
+    s "Her bombs aren't magic, right? Can you do anything about them? You can't just absorb them like you do with spells, can you?"
     # JA[11563]: あいつの爆弾は、魔法じゃないんだろう。 / なんとかなるのか？ / いつもの魔法吸収ってわけにはいかないんだろ？
     voice "ch4.6_d_005"
-    d "For now, you mix things up with your speed. The noble's girl casts magic while she's at it. That's all we've got."
+    d "You're fast, partner. Use that to keep her off balance while the young lady hits her with a spell. That's our only shot."
     # JA[1299]: とりあえず、相棒は速さでかく乱しな。 / 貴族の娘っ子はその間に魔法で攻撃。 / これしかないな。
     # [lay19 hide]
     $ show_sprites(("l 3", "s 4 sad"))
@@ -203,7 +203,7 @@ label ch4_6:
     s "How about… giving up? If you keep this up, you don't stand a chance."
     # JA[11566]: そろそろ……降参したらどうだぁ？ / このまま続けても、おまえに勝ち目はない。
     voice "ch4.6_ak_004"
-    unk_ak "…Come and get me!!"
+    unk_ak "…Take this!!"
     # JA[60]: ……くらえ！！
     voice "ch4.6_s_011"
     s "Louise! Bombs! Get down!!"
@@ -229,10 +229,10 @@ label ch4_6:
     s "Guaah…!!"
     # JA[11568]: ぐあっ……！！
     voice "ch4.6_d_006"
-    d "…! A flashbang?! She's getting away, partner!"
+    d "Damn… A flash to blind us?! She's getting away!"
     # JA[1300]: くっ……目くらましかっ！？ / やっこさん、逃げていくぞっ！？
     voice "ch4.6_s_013"
-    s "No good… I can't see a thing, it's all blurred!!"
+    s "It's too bright… I can't see a thing!!"
     # JA[11569]: ダメだっ……まぶしくて何も見えない！！
     voice "ch4.6_l_009"
     l "Uuaah… kuuhhh!!!"
@@ -245,9 +245,9 @@ label ch4_6:
     # [BG +89 → sky_evening]
     $ dissolve_fx("sky_evening", duration=1.0, hide=True, window_hide=True, type="cg", stop_music=True)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
-    th "….\n….\n…."
+    th "…\n…\n…"
     # JA: ………。 / ……。 / …。
-    th "In the end, we missed catching the Bomb User by just one step.{#ch4.6_th_002}"
+    th "We came so close, but in the end the Bomb User got away.{#ch4.6_th_002}"
     # JA: （結局、あと一歩の所で俺達は、 / 　爆弾使いを捕まえることができなかった）
     # [lay5 hide]
     # [lay19 hide]
@@ -259,17 +259,17 @@ label ch4_6:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     voice "ch4.6_l_010"
-    l "Youu! She got away when I almost had her!! Next time I see her, I won't let her escape!"
+    l "Argh! I almost had her!! Next time, I won't let her get away!"
     # JA[6145]: もおっ！ / あと少しで捕まえられたのにぃ！！ / 今度会ったときは、絶対に逃がさないんだから！
     # [lay1 hide]
     $ show_sprites(None)
     # [lay1 +307 → l 1 angry]
     $ show_sprites(("l 1 angry"))
     voice "ch4.6_l_011"
-    l "Just watch!"
+    l "Just you wait!"
     # JA[6146]: 見てなさい！
     voice "ch4.6_l_012"
-    l "When I do catch her, I'll repay the humiliation I suffered a hundredfold over!!!"
+    l "When I catch her, I'll pay her back a hundred times over for humiliating me!"
     # JA[6147]: 捕まえた暁には、 / わたしが受けた屈辱を何百倍にもして / 返してあげるんだから！！！
     # [lay1 hide]
     $ show_sprites(None)
@@ -298,12 +298,12 @@ label ch4_6:
     # [lay19 +940 → d 1]
     $ show_sprites(("l 1", "d 1", "s 2"))
     voice "ch4.6_d_007"
-    d "Looks like we'll get home safe. Good work, both of you — the partner and the lady."
+    d "Looks like we'll make it back in one piece. Nice work, partner. You too, young lady."
     # JA[1301]: どうやら無事に帰れそうだなぁ。 / 相棒も娘っ子もご苦労さん。
     # [lay5 +434 → s 4]
     $ show_sprites(("l 1", "d 1", "s 4"))
     voice "ch4.6_s_016"
-    s "Yeah… you helped again this time, Delphy."
+    s "Yeah… You saved us again, Derf."
     # JA[11572]: ああ……今回も助かったよ、デルフ。
     voice "ch4.6_d_008"
     d "Just leave it to me."
@@ -322,12 +322,12 @@ label ch4_6:
     # JA[11573]: なんだい、ルイズ？
     # [lay5 +407 → s 2 sad]
     $ show_sprites(("l 1 shy", "s 2 sad"))
-    th "What's with Louise? She's acting all hesitant for some reason.{#ch4.6_th_003}"
+    th "What's with Louise? Why's she fidgeting like that?{#ch4.6_th_003}"
     # JA: （なんだぁ、ルイズのやつ？ / 　やけにモジモジしやがって）
     # [lay1 +343 → l 3 shy]
     $ show_sprites(("l 3 shy", "s 2 sad"))
     voice "ch4.6_l_016"
-    l "…Um… no, it's… …I'm going back to the castle."
+    l "…Um… No, I mean… I'm going back to the castle."
     # JA[6151]: ……あのっ……ううん、その。 / ……城に帰るわ。
     # [lay5 +401 → s 2]
     $ show_sprites(("l 3 shy", "s 2"))
@@ -357,21 +357,21 @@ label ch4_6:
     # [lay8 +764 → h 1]
     $ show_sprites(("h 1"))
     voice "ch4.6_h_001"
-    h "I see. Even so, thanks to your efforts this time, we were able to repel them safely."
+    h "I see. Still, thanks to you, we managed to drive off the attacker without any casualties."
     # JA[562]: そうでしたか。 / ですが、今回は、あなた達の活躍で / 無事撃退をすることができました。
     voice "ch4.6_h_002"
-    h "Allow me to give thanks on behalf of the citizens."
+    h "Allow me to thank you on behalf of the people of the city."
     # JA[563]: 市民に成り代わりお礼を言わせてください。
     # [lay8 x=224]
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("l 1 sad", "h 1"))
     voice "ch4.6_l_017"
-    l "Such unnecessary words."
+    l "Oh, you honor us too much."
     # JA[6152]: そんな、もったいないお言葉です。
     # [lay8 +766 → h 1 happy]
     $ show_sprites(("l 1 sad", "h 1 happy"))
     voice "ch4.6_h_003"
-    h "Stay at the palace tonight, and take the fatigue of your journey off slowly."
+    h "Please stay here at the palace tonight and rest after your journey."
     # JA[564]: 今宵はこの王宮に留まって、 / 旅の疲れをゆっくりといやしてください。
     # [lay1 hide]
     $ show_sprites(("h 1 happy"))
@@ -395,12 +395,12 @@ label ch4_6:
     # [lay8 +770 → h 1 sad]
     $ show_sprites(("l 1 happy", "h 1 sad"))
     voice "ch4.6_h_005"
-    h "I would like to make at least some amends for my own foolishness, which would have put even my precious friends in danger."
+    h "I was foolish enough to put even my dearest friends in danger. Please let me do this much to make amends."
     # JA[566]: 大切な友人までも、危険に晒そうとする / ような愚かなわたくしに、せめてもの償いを / させてちょうだい。
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "h 1 sad"))
     voice "ch4.6_l_019"
-    l "We acted of our own will. I never once thought the princess was to blame."
+    l "We chose to do this ourselves, Your Highness. I've never blamed you for a moment."
     # JA[6154]: わたし達は、自分の意思で行動しています。 / 姫さまが悪いなんて、思ったことはありません。
     # [lay8 +764 → h 1]
     $ show_sprites(("l 1", "h 1"))
@@ -408,7 +408,7 @@ label ch4_6:
     h "Mm… Thank you, Louise."
     # JA[567]: うん……。 / ありがとう、ルイズ。
     voice "ch4.6_h_007"
-    h "Well then, I have a great many things to clean up. I will take my leave."
+    h "Now, if you'll excuse me, there's still a great deal to see to after all this."
     # JA[568]: では、わたくしはいろいろと / 後始末をせねばなりませんので。 / これで失礼します。
     # [lay8 hide]
     $ show_sprites(("l 1"))
@@ -437,13 +437,13 @@ label ch4_6:
     # [lay5 +401 → s 2]
     $ show_sprites(("s 2"))
     voice "ch4.6_s_020"
-    s "Hey, you two — are you both unharmed?"
+    s "Hey, are you two all right?"
     # JA[11576]: やあ、２人とも無事だったかい？
     # [lay5 x=224]
     # [lay2 +489 → si 1]
     $ show_sprites(("si 1", "s 2"))
     voice "ch4.6_si_002"
-    si "Yes. The castle soldiers saw us to safety properly."
+    si "Yes. The palace guards got us to safety."
     # JA[14761]: はい、お城の兵士さんがちゃんと / 避難させてくれましたから。
     # [lay2 hide]
     $ show_sprites(("s 2"))
@@ -455,7 +455,7 @@ label ch4_6:
     # [lay5 +434 → s 4]
     $ show_sprites(("ha 2", "s 4"))
     voice "ch4.6_s_021"
-    s "I'm fine. Even if I am hurt, it's nothing but a scratch."
+    s "I'm fine. A few scratches at most."
     # JA[11577]: 大丈夫。 / あってもかすり傷ぐらいだから。
     # [lay5 hide]
     $ show_sprites(("ha 2"))
@@ -464,30 +464,30 @@ label ch4_6:
     # [lay1 +304 → l 1 happy]
     $ show_sprites(("l 1 happy"))
     voice "ch4.6_l_020"
-    l "But I'm glad it wasn't you, Haruna."
+    l "I'm just glad it had nothing to do with you, Haruna."
     # JA[6155]: でも、ハルナのことじゃなくて、良かったわね。
     # [lay1 x=-96]
     # [lay7 +964 → ha 2 happy]
     $ show_sprites(("l 1 happy", "ha 2 happy"))
     voice "ch4.6_ha_003"
-    ha "Thank you, Miss Louise. Please at least let me say thanks."
+    ha "Thank you, Miss Louise. Please let me at least say that much."
     # JA[2311]: ありがとうございます、ルイズさん。 / お礼だけでも言わせてください。
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "ha 2 happy"))
     voice "ch4.6_l_021"
-    l "It's nothing, don't worry about it. That settles the matter of Haruna between the Academy and the palace."
+    l "Oh, forget it. I don't mind. Anyway, as far as the Academy and the palace are concerned, that settles things for Haruna."
     # JA[6156]: 別にいいわよ、気にしてないから。 / これで、ハルナのことに関して / 魔法学院と王宮は解決したわけだけど。
     # [lay1 +335 → l 3]
     $ show_sprites(("l 3", "ha 2 happy"))
     voice "ch4.6_l_022"
-    l "But the problem isn't solved yet."
+    l "But there's still one problem."
     # JA[6157]: でも、問題は、まだ残ってるわ。
     # [lay7 hide]
     $ show_sprites(("l 3"))
     # [lay5 +440 → s 4 sad]
     $ show_sprites(("l 3", "s 4 sad"))
     voice "ch4.6_s_022"
-    s "Huh? Is there still something?"
+    s "Huh? What else is there?"
     # JA[11578]: はぁ？ / まだ、何かあるのかよ？
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 4 sad"))
@@ -504,29 +504,29 @@ label ch4_6:
     # [lay1 +308 → l 1 sad]
     $ show_sprites(("l 1 sad", "si 1"))
     voice "ch4.6_l_024"
-    l "To put it plainly: money. She's a commoner, but a girl has been added to the household, hasn't she? Her current allowance won't come close to covering it."
+    l "Money, to put it bluntly. Commoner or not, she's another girl to provide for. There's no way my allowance will stretch that far."
     # JA[6159]: ハッキリ言ってしまえば、それはお金よ。 / 平民とはいえ、女の子が１人増えたのよ？ / 今の生活費だけじゃとても足りないわ。
     # [lay2 hide]
     $ show_sprites(("l 1 sad"))
     # [lay5 +407 → s 2 sad]
     $ show_sprites(("l 1 sad", "s 2 sad"))
     voice "ch4.6_s_023"
-    s "Heh~. What a difference in treatment compared to me, if I may say so, my master."
+    s "Oh, really? I don't recall getting that kind of consideration, Mistress."
     # JA[11579]: へぇ～。 / ボクとはえらい待遇の違いですねぇ、ご主人様。
     # [lay1 +335 → l 3]
     $ show_sprites(("l 3", "s 2 sad"))
     voice "ch4.6_l_025"
-    l "My, is something rather mistaken going on in your head? You're a familiar, aren't you? That's only natural."
+    l "Oh, you've got it all wrong. You're my familiar, aren't you? Of course it's different."
     # JA[6160]: あら、何かひどい思い違いをしてるようね？ / あなたは使い魔でしょ。 / そんなの、当たり前じゃないの。
     # [lay5 +440 → s 4 sad]
     $ show_sprites(("l 3", "s 4 sad"))
     voice "ch4.6_s_024"
-    s "…."
+    s "…{#p1i_778}"
     # JA[11580]: ……。
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 4 sad"))
     voice "ch4.6_l_026"
-    l "It is a master's duty to provide for their familiar. That's all well and good, though. But Haruna…"
+    l "It's my duty as your master to feed you. That's fine. But Haruna…"
     # JA[6161]: 使い魔を養っていくのは飼い主の務めだから。 / それはいいんだけど。 / でも、ハルナは……。
     # [lay5 hide]
     $ show_sprites(("l 1"))
@@ -549,27 +549,27 @@ label ch4_6:
     # [lay2 +491 → si 1 happy]
     $ show_sprites(("si 1 happy"))
     voice "ch4.6_si_004"
-    si "Oh! That's a good idea! Miss Haruna, would you like to help us with the kitchen work at the Academy?"
+    si "Oh, I know! Miss Haruna, would you like to help us wait on tables at the Academy?"
     # JA[14763]: あっ、そうですよっ！ / ハルナさん、わたし達と一緒に魔法学院で / 給仕の仕事を手伝いませんか？
     # [lay2 x=-96]
     # [lay5 +403 → s 2 happy]
     $ show_sprites(("si 1 happy", "s 2 happy"))
     voice "ch4.6_s_026"
-    s "Oh…! Right! That's a good idea, isn't it!"
+    s "Oh…! Right! Why didn't I think of that!"
     # JA[11582]: おおっ……。 / そうかっ、その手があったじゃないか！
     # [lay2 hide]
     $ show_sprites(("s 2 happy"))
     # [lay5 +401 → s 2]
     $ show_sprites(("s 2"))
-    th "Does this mean I'll be ogling Haruna in her maid outfit every day!?{#ch4.6_th_005}"
+    th "Wait, does that mean I'll get to see Haruna in a maid's uniform every day!?{#ch4.6_th_005}"
     # JA: （これはもしや、春奈のメイド服姿が毎日 / 　おがめる事になるのではっ！？）
-    th "Let me imagine it… Haruna in a maid outfit!!{#ch4.6_th_006}"
+    th "Just picture it… Haruna in a maid's uniform!!{#ch4.6_th_006}"
     # JA: （想像してみよう……。 / 　春奈のメイド服姿をっ！！）
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
     $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
-    th "….{#ch4.6_th_007}"
+    th "…{#ch4.6_th_007}"
     # JA: ………。
     # [lay5 hide]
     # [BG +70 → royal_room_night]
@@ -586,12 +586,12 @@ label ch4_6:
     # [lay1 +306 → l 1 angry]
     $ show_sprites(("l 1 angry", "s 2 happy"))
     voice "ch4.6_l_027"
-    l "Why is Saito so happy about that?"
+    l "What are you so happy about, Saito?"
     # JA[6162]: なんでサイトが、そこで喜ぶのよっ？
     # [lay5 +434 → s 4]
     $ show_sprites(("l 1 angry", "s 4"))
     voice "ch4.6_s_028"
-    s "Hmph, n-no. It's not like I'm happy or anything."
+    s "I. Am. Not. Happy. At. All."
     # JA[11584]: ベツニ、ヨロコンデナンテイマセンヨ。
     # [lay1 +339 → l 3 angry]
     $ show_sprites(("l 3 angry", "s 4"))
@@ -605,18 +605,18 @@ label ch4_6:
     # [lay7 +968 → ha 2 sad]
     $ show_sprites(("ha 2 sad"))
     voice "ch4.6_ha_005"
-    ha "Hmm, but I've always left everything around the house to my parents… I don't know if I can really do anything…"
+    ha "Hmm… But my parents have always done everything for me. I don't know if I'd be any help…"
     # JA[2313]: う～ん、でも私、身の回りのことは、 / すべて親に任せっきりだったから。 / 本当に、何かできるかどうか……。
     # [lay7 x=224]
     # [lay2 +491 → si 1 happy]
     $ show_sprites(("si 1 happy", "ha 2 sad"))
     voice "ch4.6_si_005"
-    si "You needn't worry about that. Everyone here is kind and helpful. They'll teach you one thing at a time, carefully."
+    si "Don't worry. Everyone's very kind. They'll take the time to show you everything, step by step."
     # JA[14764]: そんなこと、心配いりませんよ。 / みんな優しくて親切な方ばかりですから。 / ひとつずつ、丁寧に教えてくれます。
     # [lay2 +489 → si 1]
     $ show_sprites(("si 1", "ha 2 sad"))
     voice "ch4.6_si_006"
-    si "If Miss Haruna feels like it, please don't hesitate to come to any of us."
+    si "Just let me know whenever you're ready, Miss Haruna."
     # JA[14765]: ハルナさんがもしその気になったら、 / いつでも声をかけてくださいね。
     # [lay7 +964 → ha 2 happy]
     $ show_sprites(("si 1", "ha 2 happy"))
@@ -641,7 +641,7 @@ label ch4_6:
     # JA: （今日は色々あったなぁ）
     th "Meeting the princess. Fighting the Bomb User…{#ch4.6_th_009}"
     # JA: （お姫さまとの対面。 / 　爆弾使いとの戦闘……）
-    th "Well, at least Haruna's matter is settled, so that's something.{#ch4.6_th_010}"
+    th "Well, at least we got things sorted out for Haruna. That's something.{#ch4.6_th_010}"
     # JA: （まぁ、春奈のことが / 　解決しただけでも良しとするか）
     th "Huh? Where did everyone go? Maybe I should go out for a bit.{#ch4.6_th_011}"
     # JA: （あれ？ / 　みんなどこに行ったんだろう。 / 　ちょっと出歩いてみるとしますか）
@@ -705,7 +705,7 @@ label date_louise_ch4_6:
     # [lay5 +429 → s 3 sad]
     $ show_sprites(("s 3 sad"))
     voice "ch4.6_s_029"
-    s "Siesta told me Louise was in here. There's quite a mountain of books, isn't there?"
+    s "Siesta said Louise was in here. Wow, look at all these books."
     # JA[8547]: ここにルイズがいるってシエスタに / 聞いてきたけど、ずいぶん本が / たくさんあるなぁ。
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1"))
@@ -719,21 +719,21 @@ label date_louise_ch4_6:
     $ fade_fx("l_read", type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     voice "ch4.6_l_029"
-    l "Saito, you're supposed to keep quiet in the library. Manners, you know?"
+    l "Honestly, Saito! Keep your voice down in the library. It's common courtesy."
     # JA[4711]: もうっ。 / サイト、図書室は静かにしなさいよね。 / マナーでしょ？
     $ update_sympathy(20, char_key="louise")
     # [EVENT_CG +202 → l_read_2]
     $ fade_fx("l_read_2", type="cg")
     voice "ch4.6_s_031"
-    s "Ah, sorry. Whoa, that's a mountain of books. Have you read all of these?"
+    s "Oh, sorry. Wow, that's quite a stack. Are you reading all of these?"
     # JA[8549]: あ、ごめん。 / って、すごい山だな。 / これ全部読んでるのか？
     play sound sfx_0072
     $ ps2_wait_se0()
     voice "ch4.6_l_030"
-    l "They're books on magic. Some of them are valuable works written down from the legends of Founder Brimir Valtori, from long ago."
+    l "They're books on magic. Some are rare manuscripts that go all the way back to the legends of Brimir Valtori, the Founder."
     # JA[4712]: 魔法に関する本よ。 / 古くは、始祖ブリミル・ヴァルトリの伝承から / 書きつづられた貴重な書物もあるわ。
     voice "ch4.6_l_031"
-    l "Normally, these books can't be read without the palace's permission — but I got it from the princess."
+    l "You normally need royal permission to read them. The princess gave me hers."
     # JA[4713]: これらの本は、本来王宮からの許可が / 出ないと読めない本なんだけど、 / 姫さまに許可をいただいたの。
     voice "ch4.6_s_032"
     s "Hmm, I have no idea what any of that means. What are you researching?"
@@ -742,38 +742,38 @@ label date_louise_ch4_6:
     l "…The magic of the Void."
     # JA[4714]: ……虚無の魔法。
     voice "ch4.6_s_033"
-    s "…."
+    s "…{#p1i_778}"
     # JA[8551]: ……。
     voice "ch4.6_l_033"
-    l "A power too great for human hands."
+    l "A power beyond human control."
     # JA[4715]: 人の手には余る、その力。
     # [EVENT_CG +203 → l_read_3]
     $ fade_fx("l_read_3", type="cg")
     voice "ch4.6_l_034"
-    l "It's… a bit unsettling, you could say. When I'm alone… I always end up feeling anxious."
+    l "It bothers me a little, I guess. When I'm alone… I can't help worrying about it."
     # JA[4716]: ちょっと、気になるっていうか。 / １人で居たりすると…… / どうしても、不安になるのよね。
     voice "ch4.6_l_035"
-    l "After all… it is unsettling. In my case, the magic is still incomplete, and its nature is unknown."
+    l "I mean… it's scary. My magic is still incomplete, and I don't even know what it really is."
     # JA[4717]: だって……気味悪いじゃない。 / わたしの場合はまだ、得体の知れない / 不完全な魔法だから。
     # [EVENT_CG +202 → l_read_2]
     $ fade_fx("l_read_2", type="cg")
     voice "ch4.6_l_036"
-    l "I thought that if I could learn even a little something new, it would be worth reading… but I understand absolutely nothing."
+    l "I was hoping these books might tell me something new, however small… But I can't make heads or tails of any of it."
     # JA[4718]: なにか、新しいことが少しでも分かるなら、 / と思って読んでたんだけど……。 / でも、ぜ～んぜん、分かんない。
     voice "ch4.6_s_034"
-    s "…."
+    s "…{#p1i_778}"
     # JA[8552]: ……。
 
     # ---- 【選択肢】 ----
     menu:
-        "She really is hardworking, isn't she?":
+        "You really work hard, Louise.":
             # JA: ルイズは努力家なんだな
             # ==== SCENE 1085 ====
 
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg", new_music="t5")
             voice "ch4.6_s_035"
-            s "Louise really is incredibly serious, isn't she?"
+            s "You really take things seriously, Louise."
             # JA[8553]: ルイズって、凄く真面目だよな。
             # [EVENT_CG +203 → l_read_3]
             $ fade_fx("l_read_3", type="cg")
@@ -781,10 +781,10 @@ label date_louise_ch4_6:
             l "Oh? Is that a bad thing?"
             # JA[4719]: あら、いけないのかしら？
             voice "ch4.6_s_036"
-            s "No, it's not that I could ever match her. Um, wait, that's not what I—"
+            s "No, I mean, I could never do what you do. Uh, wait, that's not quite it…"
             # JA[8554]: いや、俺なんかじゃ到底マネ / できないっていうか。 / ええっと、そうじゃなくって……。
             voice "ch4.6_s_037"
-            s "When she's focused on something, the way she comes across is… quite different from when she's with me, I guess."
+            s "It's just… when you're really focused on something, you seem so different from when it's just you and me."
             # JA[8555]: 何かに取り組んでる時のルイズって、 / 俺と居る時なんかとイメージが / 違ってるなぁって。
             voice "ch4.6_l_038"
             l "Really?{#ch4.6_v4720}"
@@ -792,7 +792,7 @@ label date_louise_ch4_6:
             $ update_sympathy(10, char_key="louise")
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg")
-        "Why not try doing it without relying on books?":
+        "Why not try it without the books?":
             # JA: 本に頼らないってどうだ？
             # ==== SCENE 1086 ====
 
@@ -800,26 +800,26 @@ label date_louise_ch4_6:
             $ fade_fx("l_read_2", type="cg", new_music="t5")
             # [lay5 hide]
             voice "ch4.6_s_038"
-            s "Why not try doing it without relying on books?"
+            s "Why not try it without the books?"
             # JA[8556]: 本に頼らないってどうだ？
             # [EVENT_CG +203 → l_read_3]
             $ fade_fx("l_read_3", type="cg")
             voice "ch4.6_l_039"
-            l "I'd be relieved if it did, but… no, that won't work either."
+            l "If only that were enough to put my mind at ease… No, I can't."
             # JA[4721]: それで安心できるならいいんだけど……。 / やっぱり駄目。
             voice "ch4.6_l_040"
-            l "In the end, where this power comes from and where it's heading… I have no way of understanding any of it on my own."
+            l "I still don't know where this power comes from or where it's taking me… I can't figure it out on my own."
             # JA[4722]: 結局この力がどこから来て、 / どこに向かうのか……。 / わたしだけでは全然分からないもの。
             voice "ch4.6_l_041"
-            l "Thinking about it that way… I'm not even a wielder of the Void, I'm just—"
+            l "Sometimes I wonder… What if I'm not wielding the Void at all…"
             # JA[4723]: そう考えると、わたし……。 / 虚無の使い手でもなんでもなく、
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg")
             voice "ch4.6_l_042"
-            l "—maybe only someone who is being lured to the Void."
+            l "What if I'm just at its mercy?"
             # JA[4724]: ただ、虚無にほんろうされてる / だけかもしれないわ。
             voice "ch4.6_s_039"
-            s "…."
+            s "…{#p1i_778}"
             # JA[8557]: ……。
         "Why not ask Tabitha about it?":
             # JA: タバサに聞いてみるのは？
@@ -833,11 +833,11 @@ label date_louise_ch4_6:
             # [EVENT_CG +203 → l_read_3]
             $ fade_fx("l_read_3", type="cg")
             voice "ch4.6_l_043"
-            l "I see, Tabitha. If I say I'm looking for books on Founder Brimir, she might know something."
+            l "Tabitha… Good idea. If I tell her I'm looking for books on the Founder Brimir, she might have some suggestions."
             # JA[4725]: なるほど、タバサね。 / 始祖ブリミルについての本を探してるって / 言えば何か知ってるかもしれないわね。
             $ update_sympathy(-10, char_key="louise")
             voice "ch4.6_s_041"
-            s "Well, I can't exactly tell Tabitha I'm researching the power of the Void, can I?"
+            s "Yeah, you can't exactly tell Tabitha you're looking into the power of the Void."
             # JA[8559]: まぁ、でもタバサに虚無の力について / 調べています、って話すわけにもいかないよな。
             # [EVENT_CG +202 → l_read_2]
             $ fade_fx("l_read_2", type="cg")
@@ -861,7 +861,7 @@ label date_louise_ch4_6:
     l "I know, I know."
     # JA[4727]: 分かってるわよ。
     voice "ch4.6_s_044"
-    s "But maybe I should learn from Louise's serious, devoted side too. I just can't go around swinging a sword, though."
+    s "Maybe I could learn a thing or two from you, though. You really put your heart into it. I can't just swing a sword around and call it a day."
     # JA[8562]: でも俺もさ、ルイズの真面目でひたむきな所を / 見習わなくちゃいけないのかもな。 / ただ、剣を振り回してちゃいけないもんな。
     voice "ch4.6_l_046"
     l "You don't have to copy me. That wouldn't be like you at all."
@@ -880,7 +880,7 @@ label date_louise_ch4_6:
     # [lay5 +390 → s 1]
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch4.6_l_047"
-    l "…."
+    l "…{#p1i_778}"
     # JA[4729]: ……。
     # [lay1 +302 → l 1]
     $ show_sprites(("l 1", "s 1"))
@@ -890,7 +890,7 @@ label date_louise_ch4_6:
     # [lay5 +396 → s 1 sad]
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch4.6_s_046"
-    s "Wh-what is it?"
+    s "What is it now?"
     # JA[8564]: なんだよぉ、一体？
     # [lay1 +304 → l 1 happy]
     $ show_sprites(("l 1 happy", "s 1 sad"))
@@ -934,7 +934,7 @@ label date_siesta_ch4_6:
     # [lay2 +546 → si 6 happy]
     $ show_sprites(("si 6 happy", "s 5"))
     voice "ch4.6_si_008"
-    si "…Wah! Saito-san! Please, come right in!"
+    si "…Oh! Saito-san! Please, come on in!"
     # JA[14241]: ……わあっ、サイトさんっ！ / どうぞ、遠慮なくお入りくださいっ！
     $ update_sympathy(20, char_key="siesta")
     # [lay2 hide]
@@ -949,53 +949,53 @@ label date_siesta_ch4_6:
     # [lay2 +550 → si 6 sad]
     $ show_sprites(("si 6 sad"))
     voice "ch4.6_si_009"
-    si "Um, um, Saito-san, I'm sorry! I came along on my own without warning today…"
+    si "U-um, Saito-san, I'm sorry I tagged along today without asking."
     # JA[14242]: あ、あのっ、サイトさんゴメンなさい。 / 今日は、勝手について来てしまったりして。
     # [lay2 x=-96]
     # [lay5 +445 → s 6]
     $ show_sprites(("si 6 sad", "s 6"))
     voice "ch4.6_s_048"
-    s "N-no, it's already all settled. Don't worry about it. I was just… startled, that's all."
+    s "N-no, it's all in the past. Don't worry about it. You did surprise me, though."
     # JA[8566]: い、いや、もう済んだことだし。 / それは大丈夫だよ。 / ただ、ビックリしたけどね。
     # [lay2 +544 → si 6]
     $ show_sprites(("si 6", "s 6"))
     voice "ch4.6_si_010"
-    si "For a while there, the Bomb User showed up and I thought… I didn't know what would happen."
+    si "When the Bomb User showed up, I really didn't know what was going to happen."
     # JA[14243]: 一時は、爆弾使いが現われたりして、 / どうなるかと思いましたけど。
     # [lay2 +546 → si 6 happy]
     $ show_sprites(("si 6 happy", "s 6"))
     voice "ch4.6_si_011"
-    si "I'm so glad Saito-san won his fight with the Bomb User and came through it safely."
+    si "I'm so glad you beat the Bomb User and came back safe and sound, Saito-san."
     # JA[14244]: サイトさんが爆弾使いとの戦いに勝って、 / 無事で、ホントに良かったです。
     # [lay2 +552 → si 6 shy]
     $ show_sprites(("si 6 shy", "s 6"))
     voice "ch4.6_si_012"
-    si "Even after we evacuated, I kept praying that Saito-san would be safe. You know?"
+    si "You know, even after we got to safety, I kept praying you'd be all right."
     # JA[14245]: わたし、避難してからもずっとサイトさんが / 無事でいますようにって、 / お祈りしてたんですよ？
     # [lay5 +420 → s 5 shy]
     $ show_sprites(("si 6 shy", "s 5 shy"))
     voice "ch4.6_s_049"
-    s "Ahh, that's… kind of embarrassing…"
+    s "Aw, you're making me blush…"
     # JA[8567]: いやあ、なんだか照れるなぁ……。
     # [lay2 +544 → si 6]
     $ show_sprites(("si 6", "s 5 shy"))
     voice "ch4.6_si_013"
-    si "But Miss Valliere really does know Her Majesty personally, don't you?"
+    si "So Miss Valliere really does know Her Majesty personally."
     # JA[14246]: でも、ミス・ヴァリエールは本当に / 女王陛下とお知り合いだったんですね。
     # [lay5 +412 → s 5]
     $ show_sprites(("si 6", "s 5"))
     voice "ch4.6_s_050"
-    s "Yeah, I was surprised at first, too. Apparently, back when we were little, we used to play together."
+    s "Yeah, I was surprised at first, too. Apparently, they used to play together as kids."
     # JA[8568]: うん、俺もはじめはびっくりしたけど。 / 何でも幼いときは遊び友達だったんだって。
     # [lay2 +550 → si 6 sad]
     $ show_sprites(("si 6 sad", "s 5"))
     voice "ch4.6_si_014"
-    si "I keep wondering. Why was I born a commoner, I wonder?"
+    si "Sometimes I wonder why I had to be born a commoner."
     # JA[14247]: わたし、思うんです。 / なんで、平民に生まれたんだろうって。
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("si 6 sad", "s 5 sad"))
     voice "ch4.6_s_051"
-    s "…."
+    s "…{#p1i_778}"
     # JA[8569]: ……。
     # [lay2 +548 → si 6 angry]
     $ show_sprites(("si 6 angry", "s 5 sad"))
@@ -1010,7 +1010,7 @@ label date_siesta_ch4_6:
     # [lay2 +552 → si 6 shy]
     $ show_sprites(("si 6 shy", "s 5 sad"))
     voice "ch4.6_si_017"
-    si "But perhaps because I'm that sort of person, I was drawn to you, Saito-san."
+    si "But maybe that's why I'm so drawn to you, Saito-san."
     # JA[14250]: でも、そんなわたしだから、 / サイトさんに惹かれたのかもしれませんね。
     # [lay5 +451 → s 6 sad]
     $ show_sprites(("si 6 shy", "s 6 sad"))
@@ -1023,7 +1023,7 @@ label date_siesta_ch4_6:
     si "You're a free man, Saito-san. You're not bound by anything."
     # JA[14251]: サイトさんは自由なんです。 / 何にもとらわれない。
     voice "ch4.6_si_019"
-    si "You overcome everything that we, who consider it perfectly normal, brush off as nothing. You're an amazing person."
+    si "We stop short because we think that's just the way things are. You go right ahead anyway. I think that's amazing."
     # JA[14252]: わたし達がこれは普通と思ってちゅうちょ / してることをなんでも乗り越えてしまう。 / すごい人です。
     # [lay5 +445 → s 6]
     $ show_sprites(("si 6", "s 6"))
@@ -1033,11 +1033,11 @@ label date_siesta_ch4_6:
     # [lay2 +546 → si 6 happy]
     $ show_sprites(("si 6 happy", "s 6"))
     voice "ch4.6_si_020"
-    si "Yes. It must be so."
+    si "Of course I do. I'm sure of it."
     # JA[14253]: そうです。 / そうに決まってます。
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("si 6 happy", "s 5 sad"))
-    th "I think she's exaggerating… but those earnest eyes really do cut deep.{#ch4.6_th_014}"
+    th "She's giving me way too much credit… It's hard to look her in the eye when she's so sincere.{#ch4.6_th_014}"
     # JA: （それは買いかぶりだと思うんだけどな……。 / 　でも、この純粋な視線が痛い）
 
     # ---- 【選択肢】 ----
@@ -1053,7 +1053,7 @@ label date_siesta_ch4_6:
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_054"
-            s "That's not true at all. You're exaggerating, Siesta."
+            s "Come on, Siesta. You're giving me too much credit."
             # JA[8572]: そんなことないよ。 / それはシエスタの買いかぶりさ。
             # [lay2 +544 → si 6]
             $ show_sprites(("si 6", "s 5"))
@@ -1066,14 +1066,14 @@ label date_siesta_ch4_6:
             # [lay5 +414 → s 5 happy]
             $ show_sprites(("si 6", "s 5 happy"))
             voice "ch4.6_s_056"
-            s "I suppose. Just a guy without any common sense?"
+            s "Maybe I just don't know how things are supposed to work around here."
             # JA[8574]: そうだなぁ。 / ただの常識知らずってところかな？
             # [lay2 +550 → si 6 sad]
             $ show_sprites(("si 6 sad", "s 5 happy"))
             voice "ch4.6_si_022"
-            si "Without common sense… is it?"
+            si "You don't know how things work…?"
             # JA[14255]: 常識知らず……ですか。
-        "Would it be normal in my world?":
+        "That's pretty normal where I'm from.":
             # JA: 俺の世界だったら普通かな？
             # ==== SCENE 1091 ====
             # [lay2 +546 → si 6 happy]
@@ -1091,20 +1091,20 @@ label date_siesta_ch4_6:
             # [lay2 +544 → si 6]
             $ show_sprites(("si 6", "s 5"))
             voice "ch4.6_si_023"
-            si "Is that so…? I wish I could be born into your world. It must be a wonderful place, right?"
+            si "Really…? I wish I'd been born in your world, Saito-san. It must be wonderful there, don't you think?"
             # JA[14256]: そうなんですか……。 / サイトさんの世界に生まれてみたかったです。 / きっとすばらしい世界なんでしょうね？
             $ update_sympathy(10, char_key="siesta")
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("si 6", "s 6 sad"))
             voice "ch4.6_s_058"
-            s "I wonder? My world is my own, and it has problems of its own. I think problems are the same everywhere."
+            s "I don't know. My world's got its own problems. I think that's true wherever you go."
             # JA[8576]: そうかな？ / 俺の世界は俺の世界で、別の問題はあるよ。 / 問題があるのは、どこでも同じだと思うんだ。
             # [lay2 +550 → si 6 sad]
             $ show_sprites(("si 6 sad", "s 6 sad"))
             voice "ch4.6_si_024"
-            si "The same everywhere…?"
+            si "Wherever you go…?"
             # JA[14257]: どこでも同じ……ですか。
-        "It was because of Louise's power.":
+        "It's thanks to Louise's power.":
             # JA: ルイズの力があったからだよ
             # ==== SCENE 1092 ====
             # [lay2 +546 → si 6 happy]
@@ -1117,7 +1117,7 @@ label date_siesta_ch4_6:
             # [lay5 +412 → s 5]
             $ show_sprites(("si 6 happy", "s 5"))
             voice "ch4.6_s_059"
-            s "I think it was because of Louise's power. Honestly, the only reason I've survived this long is because of Louise's power."
+            s "I think it's thanks to Louise's power. Honestly, I wouldn't have made it this far without her."
             # JA[8577]: ルイズの力があったからだと思う。 / 正直、ここまで生きてこれたのも、 / ルイズの力があるからだし。
             # [lay2 +550 → si 6 sad]
             $ show_sprites(("si 6 sad", "s 5"))
@@ -1146,7 +1146,7 @@ label date_siesta_ch4_6:
     # [lay5 +447 → s 6 happy]
     $ show_sprites(("si 6", "s 6 happy"))
     voice "ch4.6_s_061"
-    s "Your smile. That's already full of charm."
+    s "Your smile. It's absolutely charming."
     # JA[8579]: 笑顔。 / それはもう、魅力たっぷりだよ。
     voice "ch4.6_si_027"
     si "Is that so?{#ch4.6_v14260}"
@@ -1154,7 +1154,7 @@ label date_siesta_ch4_6:
     # [lay5 +412 → s 5]
     $ show_sprites(("si 6", "s 5"))
     voice "ch4.6_s_062"
-    s "You can be confident. I guarantee it. Siesta's smile is the best in the world."
+    s "You can take my word for it, Siesta. You've got the best smile in the world."
     # JA[8580]: 自信もっていいよ。 / 俺が保証する。 / シエスタの笑顔は世界一だって。
     # [lay2 +552 → si 6 shy]
     $ show_sprites(("si 6 shy", "s 5"))
@@ -1164,12 +1164,12 @@ label date_siesta_ch4_6:
     # [lay5 +414 → s 5 happy]
     $ show_sprites(("si 6 shy", "s 5 happy"))
     voice "ch4.6_s_063"
-    s "You don't have to care about status. Siesta has something wonderful, so you can rest easy."
+    s "So don't worry about your station in life, Siesta. You've got something really special."
     # JA[8581]: 身分なんて気にしなくたって、 / シエスタはすごいものを持ってるんだから、 / 安心していいよ。
     # [lay5 +412 → s 5]
     $ show_sprites(("si 6 shy", "s 5"))
     voice "ch4.6_s_064"
-    s "You'll absolutely be able to be happy."
+    s "I know you'll be happy."
     # JA[8582]: 絶対に幸せになれる。
     # [lay2 +546 → si 6 happy]
     $ show_sprites(("si 6 happy", "s 5"))
@@ -1225,7 +1225,7 @@ label date_haruna_ch4_6:
     # [lay5 +412 → s 5]
     $ show_sprites(("ha 3", "s 5"))
     voice "ch4.6_s_066"
-    s "I was just… checking on you. …Was I in the way?"
+    s "I just came to see how you were doing… Am I interrupting?"
     # JA[8584]: ちょっと、様子を見に来たんだけど。 / ……邪魔だったかな？
     voice "ch4.6_ha_009"
     ha "No, no. It's fine."
@@ -1234,7 +1234,7 @@ label date_haruna_ch4_6:
     s "So, what song were you singing?"
     # JA[8585]: それで、なんの曲を歌ってたの？
     voice "ch4.6_ha_010"
-    ha "The song we're supposed to sing at the next club meeting."
+    ha "It's what we were going to sing at our next choir practice."
     # JA[1642]: 今度の部活で歌うはずだった曲。
     # [lay7 +981 → ha 3 shy]
     $ show_sprites(("ha 3 shy", "s 5"))
@@ -1244,7 +1244,7 @@ label date_haruna_ch4_6:
     # [lay5 +445 → s 6]
     $ show_sprites(("ha 3 shy", "s 6"))
     voice "ch4.6_s_068"
-    s "No, you were good. Come on, I can't sing at all."
+    s "Hey, you sounded great. Me, I can't sing a note."
     # JA[8586]: いや、うまかったよ。 / ほら、俺、全然歌が駄目だし。
     voice "ch4.6_ha_012"
     ha "That's not true at all… Ugh, so embarrassing."
@@ -1252,17 +1252,17 @@ label date_haruna_ch4_6:
     # [lay5 +412 → s 5]
     $ show_sprites(("ha 3 shy", "s 5"))
     voice "ch4.6_s_069"
-    s "Haruna, you were in the choir club?"
+    s "So you were in the school choir, Haruna?"
     # JA[8587]: 春奈って合唱部だったんだ？
     # [lay7 +973 → ha 3]
     $ show_sprites(("ha 3", "s 5"))
     voice "ch4.6_ha_013"
-    ha "Yes, that's right. But I'm not sure I'm good enough to be a main member."
+    ha "Yeah. Though I don't think I'm good enough for the main group."
     # JA[1645]: うん、そう。 / でも、メインメンバーになれるほど / 上手ではないかな？
     # [lay5 +445 → s 6]
     $ show_sprites(("ha 3", "s 6"))
     voice "ch4.6_s_070"
-    s "I don't know. If it were me, I think I'd definitely make it as a main member."
+    s "Really? If it were up to me, you'd be in the main group for sure."
     # JA[8588]: そうかなぁ。 / 俺だったら、絶対メインメンバーに / 入れると思うけどなぁ。
     # [lay7 +975 → ha 3 happy]
     $ show_sprites(("ha 3 happy", "s 6"))
@@ -1272,15 +1272,15 @@ label date_haruna_ch4_6:
     # [lay5 +412 → s 5]
     $ show_sprites(("ha 3 happy", "s 5"))
     voice "ch4.6_s_071"
-    s "Does the choir hold competitions?"
+    s "Are there choir competitions?"
     # JA[8589]: 合唱って大会があるの？
     # [lay7 +973 → ha 3]
     $ show_sprites(("ha 3", "s 5"))
     voice "ch4.6_ha_015"
-    ha "Yes, there are several. The big ones have a regional round, a prefectural round, and then the national one."
+    ha "Yeah, several. For the big ones, you compete in your district first, then your prefecture, and then you go on to nationals."
     # JA[1647]: うん、大会はいくつかあるよ。 / 大きな大会だと、地区大会があって、 / 県大会があって、全国大会があるの。
     voice "ch4.6_s_072"
-    s "Heh, like a sports club."
+    s "Wow, just like school sports."
     # JA[8590]: へー、運動部みたいだな。
     voice "ch4.6_ha_016"
     ha "Of course there are smaller ones too, but mostly everyone pushes for the big competitions, you know?"
@@ -1288,17 +1288,17 @@ label date_haruna_ch4_6:
     # [lay7 +979 → ha 3 sad]
     $ show_sprites(("ha 3 sad", "s 5"))
     voice "ch4.6_ha_017"
-    ha "But entering this year's competitions… is out of the question, right…"
+    ha "But I guess I won't get to compete this year…"
     # JA[1649]: でも、今年の大会の参加は、無理だよね……。
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("ha 3 sad", "s 5 sad"))
     voice "ch4.6_s_073"
-    s "…."
+    s "…{#p1i_778}"
     # JA[8591]: ……。
     # [lay5 +445 → s 6]
     $ show_sprites(("ha 3 sad", "s 6"))
     voice "ch4.6_s_074"
-    s "R-right. Haruna, do you go to karaoke?"
+    s "H-hey, Haruna, do you ever go out for karaoke?"
     # JA[8592]: そ、そうだ。 / 春奈ってカラオケに行くの？
     # [lay7 +973 → ha 3]
     $ show_sprites(("ha 3", "s 6"))
@@ -1332,7 +1332,7 @@ label date_haruna_ch4_6:
             # [lay5 +414 → s 5 happy]
             $ show_sprites(("ha 3", "s 5 happy"))
             voice "ch4.6_s_077"
-            s "Japanese songs, I guess. There are more songs everyone can get excited about together."
+            s "Mostly Japanese songs, I guess. Lots of those get everyone singing along."
             # JA[8595]: やっぱり邦楽かなぁ。 / みんなで盛り上がれる歌が多いしね。
             # [lay7 +979 → ha 3 sad]
             $ show_sprites(("ha 3 sad", "s 5 happy"))
@@ -1342,12 +1342,12 @@ label date_haruna_ch4_6:
             # [lay5 +412 → s 5]
             $ show_sprites(("ha 3 sad", "s 5"))
             voice "ch4.6_s_078"
-            s "At a convenience store, songs play on the pipe radio, and if you listen, you pick them up naturally."
+            s "They play them all the time in convenience stores. Just listen and you'll pick them up without even trying."
             # JA[8596]: コンビニだったら有線で曲が流れるし、 / それを聞いてれば自然と覚えるって。
             # [lay7 +975 → ha 3 happy]
             $ show_sprites(("ha 3 happy", "s 5"))
             voice "ch4.6_ha_021"
-            ha "Heh. That's a bit of life wisdom, isn't it?"
+            ha "Oh, that's a handy trick!"
             # JA[1653]: へー。 / それは生活の知恵だね。
             # [lay5 +447 → s 6 happy]
             $ show_sprites(("ha 3 happy", "s 6 happy"))
@@ -1367,7 +1367,7 @@ label date_haruna_ch4_6:
             # [lay5 +412 → s 5]
             $ show_sprites(("ha 3", "s 5"))
             voice "ch4.6_s_080"
-            s "Actually, I sing Western music."
+            s "Actually, I sing Western songs."
             # JA[8598]: 実は洋楽を歌ってるんだ。
             # [lay7 +975 → ha 3 happy]
             $ show_sprites(("ha 3 happy", "s 5"))
@@ -1378,12 +1378,12 @@ label date_haruna_ch4_6:
             # [lay5 +445 → s 6]
             $ show_sprites(("ha 3 happy", "s 6"))
             voice "ch4.6_s_081"
-            s "N-not really. I mean, I sort of understand what it means…"
+            s "Well… I think I get the gist of the lyrics…"
             # JA[8599]: いやー。 / 意味はそれっぽく理解してるつもりだけど……、
             # [lay5 +447 → s 6 happy]
             $ show_sprites(("ha 3 happy", "s 6 happy"))
             voice "ch4.6_s_082"
-            s "In the end, I'm probably just copying the intonation and singing it as if I know what I'm doing, right?"
+            s "But mostly I just copy the way they sing and hope it sounds right."
             # JA[8600]: 結局はイントネーションをまねしながら、 / それっぽく歌ってるだけかな？
             # [lay7 +973 → ha 3]
             $ show_sprites(("ha 3", "s 6 happy"))
@@ -1447,12 +1447,12 @@ label date_haruna_ch4_6:
     # [lay7 +975 → ha 3 happy]
     $ show_sprites(("ha 3 happy", "s 5"))
     voice "ch4.6_ha_027"
-    ha "When we go back to Japan, let's go to karaoke together, okay?"
+    ha "If we make it back to Japan, let's go out for karaoke together, okay?"
     # JA[1659]: 日本に帰れたら、一緒にカラオケ行こうね。
     # [lay5 +414 → s 5 happy]
     $ show_sprites(("ha 3 happy", "s 5 happy"))
     voice "ch4.6_s_087"
-    s "Yeah. Absolutely, we'll go."
+    s "Yeah. Definitely."
     # JA[8605]: ああ。 / 絶対行こうな。
     voice "ch4.6_ha_028"
     ha "Yes. It's a promise."
@@ -1489,7 +1489,7 @@ label date_henrietta_ch4_6:
     # [lay19 +940 → d 1]
     $ show_sprites(("d 1", "s 5 sad"))
     voice "ch4.6_d_009"
-    d "What's wrong, partner? Going round and round the same spot."
+    d "What's up, partner? You keep going around in circles."
     # JA[1209]: どうした、相棒？ / 同じところをぐるぐる回って。
     # [lay5 +451 → s 6 sad]
     $ show_sprites(("d 1", "s 6 sad"))
@@ -1499,7 +1499,7 @@ label date_henrietta_ch4_6:
     # [lay19 +946 → d 1 sad]
     $ show_sprites(("d 1 sad", "s 6 sad"))
     voice "ch4.6_d_010"
-    d "Hey, hey, hey, hey! Partner, that's too pitiful by any measure."
+    d "Whoa, hold on there, partner! That's pathetic even for you."
     # JA[1210]: おいおいおいおいっ。 / 相棒、そりゃいくらなんでも情けなさすぎだろ。
     # [lay19 +942 → d 1 happy]
     $ show_sprites(("d 1 happy", "s 6 sad"))
@@ -1530,7 +1530,7 @@ label date_henrietta_ch4_6:
     # [lay8 +788 → h 3 happy]
     $ show_sprites(("h 3 happy", "s 5 sad"))
     voice "ch4.6_h_009"
-    h "Well, as I thought! Good evening, familiar."
+    h "Oh, I knew it was you! Good evening, familiar."
     # JA[322]: まぁ、やっぱり！ / こんばんは、使い魔さん。
     $ update_sympathy(50, char_key="henrietta")
     # [lay5 +412 → s 5]
@@ -1541,7 +1541,7 @@ label date_henrietta_ch4_6:
     # [lay8 +786 → h 3]
     $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_h_010"
-    h "What is the matter? Walking about the castle in the middle of the night like this…"
+    h "Is something wrong? What brings you out into the castle halls so late at night?"
     # JA[323]: どうしたんですか？ / こんな夜更けに城内を歩いてるなんて。
     # [lay5 +451 → s 6 sad]
     $ show_sprites(("h 3", "s 6 sad"))
@@ -1551,7 +1551,7 @@ label date_henrietta_ch4_6:
     # [lay19 +946 → d 1 sad]
     $ show_sprites(("h 3", "d 1 sad", "s 6 sad"))
     voice "ch4.6_d_012"
-    d "Listen, Your Majesty. It seems my poor partner has gotten himself lost in the castle."
+    d "Well, Your Majesty, it seems my poor partner's gone and got himself lost in the castle."
     # JA[1212]: 聞いてくださいよ、女王陛下。 / あわれな相棒が、城の中で迷子に / なっちまったみたいなんです。
     # [lay8 +788 → h 3 happy]
     $ show_sprites(("h 3 happy", "d 1 sad", "s 6 sad"))
@@ -1561,24 +1561,24 @@ label date_henrietta_ch4_6:
     # [lay19 +948 → d 1 shy]
     $ show_sprites(("h 3 happy", "d 1 shy", "s 6 sad"))
     voice "ch4.6_d_013"
-    d "What an honor for a nobody like me to have your attention. My name is Derflinger."
+    d "Why, I'm honored that you'd take an interest in me! Derflinger, at your service."
     # JA[1213]: 俺っちに気をかけてくれるとは / なんとすばらしい。 / デルフリンガーと申します。
     # [lay19 hide]
     $ show_sprites(("h 2 happy", "s 6 sad"))
     # [lay5 +416 → s 5 angry]
     $ show_sprites(("h 3 happy", "s 5 angry"))
     voice "ch4.6_s_094"
-    s "Hey! Delphy, don't say things you shouldn't!"
+    s "Hey, Derf! Keep that to yourself!"
     # JA[8612]: こら！ / デルフ、余計なことを言うなって。
     # [lay8 +786 → h 3]
     $ show_sprites(("h 3", "s 5 angry"))
     voice "ch4.6_h_012"
-    h "Well, Louise seems to gather interesting people around her. I envy that."
+    h "I envy Louise. She has so many interesting people around her."
     # JA[325]: まあ、ルイズの周りは面白い人が多くて、 / うらやましいです。
     # [lay8 +788 → h 3 happy]
     $ show_sprites(("h 3 happy", "s 5 angry"))
     voice "ch4.6_h_013"
-    h "Very well. Then I shall show you the way. Do make sure you follow me, won't you?"
+    h "Very well, I'll show you the way. Stay close, won't you?"
     # JA[326]: 分かりました。 / それでは案内しますわ。 / ちゃんと、わたくしに付いてきてくださいね？
     # [lay5 +412 → s 5]
     $ show_sprites(("h 3 happy", "s 5"))
@@ -1594,7 +1594,7 @@ label date_henrietta_ch4_6:
     # [BG +90 → sky_night]
     $ dissolve_fx("sky_night", duration=1.0, hide=True, window_hide=True, type="cg")
     # [TRANS   trans("crossfade", 1000)] — переход выполняется dissolve_fx
-    th "….\n….\n…."
+    th "…\n…\n…"
     # JA: ………。 / ……。 / …。
     # [BG hide]
     $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
@@ -1606,22 +1606,22 @@ label date_henrietta_ch4_6:
     # [lay8 +792 → h 3 sad]
     $ show_sprites(("h 3 sad", "s 5"))
     voice "ch4.6_h_014"
-    h "Familiar. Louise looks tough, but she is a fragile girl who needs someone to support her."
+    h "You know, familiar, Louise isn't as strong as she looks. She needs someone to lean on."
     # JA[327]: 使い魔さん。 / ルイズは、ああ見えて誰かが / 支えてあげないといけない弱い子だから。
     # [lay8 +786 → h 3]
     $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_h_015"
-    h "Please keep being good to Louise from now on, yes?"
+    h "You'll keep looking out for her, won't you?"
     # JA[328]: ルイズとは、これからも仲良くしてやって / くださいね？
     # [lay5 +451 → s 6 sad]
     $ show_sprites(("h 3", "s 6 sad"))
     voice "ch4.6_s_096"
-    s "…That Louise? Huh. No matter how you look at her, she doesn't seem fragile at all."
+    s "…Louise? Really? She doesn't seem fragile to me."
     # JA[8614]: ……あのルイズが、ですか？ / ふーん、どう見ても弱い子には見えないけど。
     # [lay8 +792 → h 3 sad]
     $ show_sprites(("h 3 sad", "s 6 sad"))
     voice "ch4.6_h_016"
-    h "It is true. You can plainly see how she is taken aback by the power of the Void she holds."
+    h "It's true. I can see how lost she's been since she gained the power of the Void."
     # JA[329]: 本当です。 / 正直、虚無の力を手にして戸惑っている姿が / 見て分かります。
     # [lay8 +786 → h 3]
     $ show_sprites(("h 3", "s 6 sad"))
@@ -1631,12 +1631,12 @@ label date_henrietta_ch4_6:
     # [lay5 +412 → s 5]
     $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_s_097"
-    s "I understand. If Your Highness says so, I want to believe it… I want to…"
+    s "All right. If you say so, Your Highness, I'll believe you… Or at least I'll try…"
     # JA[8615]: 分かりました。 / お姫さまがそこまでいうのなら、信じる…… / ようにしたいなぁ……。
     # [lay8 +788 → h 3 happy]
     $ show_sprites(("h 3 happy", "s 5"))
     voice "ch4.6_h_018"
-    h "Well, you are honest, aren't you, familiar."
+    h "My, you are honest, aren't you, familiar?"
     # JA[331]: まぁ、使い魔さんって正直なんですね。
     # [lay5 +445 → s 6]
     $ show_sprites(("h 3 happy", "s 6"))
@@ -1646,7 +1646,7 @@ label date_henrietta_ch4_6:
     # [lay8 +792 → h 3 sad]
     $ show_sprites(("h 3 sad", "s 6"))
     voice "ch4.6_h_019"
-    h "I envy Louise. To have such a kind familiar as you. I am always alone…"
+    h "I envy Louise for having such a kind familiar by her side. I'm always alone…"
     # JA[332]: ルイズはうらやましいです。 / こんな優しい使い魔さんが居てくれて。 / わたくしはいつも１人ぼっち……。
     # [lay5 +412 → s 5]
     $ show_sprites(("h 3 sad", "s 5"))
@@ -1656,32 +1656,32 @@ label date_henrietta_ch4_6:
     # [lay8 +786 → h 3]
     $ show_sprites(("h 3", "s 5"))
     voice "ch4.6_h_020"
-    h "No. When one is a queen, even her subjects — everything around her is like an enemy."
+    h "No. When you're queen, everyone around you seems like an enemy, even your own subjects."
     # JA[333]: ええ。 / 女王ともなると、臣下も含めて、周りのすべてが / 敵のようなものですから。
     voice "ch4.6_h_021"
-    h "If only I had someone I could open up to, there is so much that would ease my mind…"
+    h "So often I wish I had someone I could confide in. Just talking would take my mind off my troubles."
     # JA[334]: せめて、気を許せる話し相手でもいれば / 気も紛れる事だって、多々あるのですけどね。
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("h 3", "s 5 sad"))
     voice "ch4.6_s_100"
-    s "Everything an enemy… huh. Somehow it makes me feel that being a princess isn't easy either."
+    s "Everyone's an enemy… Huh. I guess you don't have it easy either, Your Highness."
     # JA[8618]: すべてが敵……かぁ。 / なんだかお姫さまも楽じゃないなぁって、 / 気がしてきますよ。
     # [lay8 +792 → h 3 sad]
     $ show_sprites(("h 3 sad", "s 5 sad"))
     voice "ch4.6_h_022"
-    h "The days change so dizzyingly that even my memories of playing as a child have all faded away."
+    h "Everything changes so fast from one day to the next that even my memories of playing as a child are starting to fade."
     # JA[335]: 幼き頃、遊戯にいそしんでいた記憶も / どこかにかすんでしまう程に、 / 日々がめまぐるしく変わっているのです。
     # [lay8 +786 → h 3]
     $ show_sprites(("h 3", "s 5 sad"))
     voice "ch4.6_h_023"
-    h "Saying all this to you doesn't change anything, I suppose. I'm sorry — I seem to be complaining."
+    h "Of course, telling you all this won't change anything. Forgive me for complaining."
     # JA[336]: こんな事をあなたに対して言ったところで、 / 何にもならないんですけどね。 / ごめんなさい、なんだか愚痴っぽくて。
     th "Your Highness…{#ch4.6_th_019}"
     # JA: （お姫さま……）
 
     # ---- 【選択肢】 ----
     menu:
-        "I'm on the princess's side.":
+        "I'm on your side, Your Highness.":
             # JA: 俺はお姫さまの味方だ
             # ==== SCENE 1100 ====
             # [lay8 +786 → h 2]
@@ -1692,7 +1692,7 @@ label date_henrietta_ch4_6:
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_s_101"
-            s "At the very least, I'm on the princess's side. If anything troublesome comes up, I can lend a hand?"
+            s "Well, you've got me on your side, Your Highness. If you're ever in trouble, I'd be glad to help."
             # JA[8619]: 俺はその、少なくともお姫さまの味方ですから。 / 何か困ったことがあったら、お力になれますよ？
             # [lay5 +412 → s 5]
             $ show_sprites(("h 3", "s 5"))
@@ -1708,14 +1708,14 @@ label date_henrietta_ch4_6:
             # [lay8 +786 → h 3]
             $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_h_025"
-            h "But just having you, familiar, listen to my rambling has lightened my heart a good deal."
+            h "But just having you listen to me ramble on like this has already made me feel so much better."
             # JA[338]: でも、使い魔さんに、このとりとめのない話を / 聞いていただいただけでも、 / 随分と気持ちが楽になりました。
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_s_103"
-            s "I see… But if it made the princess happy, that's enough for me."
+            s "I see… Well, as long as you're feeling better, Your Highness, that's enough for me."
             # JA[8621]: そうですか……。 / でも、お姫さまが喜んでくれたのならそれで / 充分です。
-        "Why not take Louise into your service?":
+        "Why not make Louise one of your advisers?":
             # JA: ルイズを側近に迎えたら？
             # ==== SCENE 1101 ====
             # [lay8 +786 → h 2]
@@ -1727,7 +1727,7 @@ label date_henrietta_ch4_6:
             # [lay5 +412 → s 5]
             $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_s_104"
-            s "Wouldn't it be better to have Louise stay at the princess's side?"
+            s "Couldn't you make Louise one of your closest advisers?"
             # JA[8622]: ルイズの事を、お姫さまの側近に置いてあげる / というのではダメなんですか？
             # [lay8 +792 → h 3 sad]
             $ show_sprites(("h 3 sad", "s 5"))
@@ -1742,7 +1742,7 @@ label date_henrietta_ch4_6:
             # [lay8 +792 → h 3 sad]
             $ show_sprites(("h 3 sad", "s 5"))
             voice "ch4.6_h_028"
-            h "I could never make Louise live day after day imprisoned by stone walls and a magical cage, like I do."
+            h "I couldn't bear to have Louise spend her days as I do, trapped in a cage of stone and magic."
             # JA[341]: こうして日々、石壁と魔法の檻に囚われた生活を / ルイズにもさせるなんて、 / わたくしにはとてもできませんから。
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 3 sad", "s 6 sad"))
@@ -1762,7 +1762,7 @@ label date_henrietta_ch4_6:
             # [lay5 +451 → s 6 sad]
             $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_s_106"
-            s "I shouldn't say this, but doesn't that depend on how Your Highness sees it yourself?"
+            s "Maybe it's not my place to say this, but doesn't it depend on how you look at it, Your Highness?"
             # JA[8624]: 俺が言うのも何ですけど、 / それはお姫さま自身の考え方次第 / じゃないですか？
             # [lay8 +786 → h 2]
             voice "ch4.6_h_029"
@@ -1771,18 +1771,18 @@ label date_henrietta_ch4_6:
             # [lay5 +412 → s 5]
             $ show_sprites(("h 3", "s 5"))
             voice "ch4.6_s_107"
-            s "Unless you reach out to them first, I thought they'd stay enemies forever."
+            s "I think they'll always seem like enemies unless you make the first move."
             # JA[8625]: お姫さまから近寄っていかないと、 / いつまでも周りは敵のままじゃないかと / 思うんです。
             # [lay8 +792 → h 3 sad]
             $ show_sprites(("h 3 sad", "s 5"))
             voice "ch4.6_h_030"
-            h "…."
+            h "…{#p1i_778}"
             # JA[343]: ……。
             $ update_sympathy(-30, char_key="henrietta")
             # [lay5 +418 → s 5 sad]
             $ show_sprites(("h 3 sad", "s 5 sad"))
             voice "ch4.6_s_108"
-            s "Well, I'm not a princess, so I don't know what the cause of it is."
+            s "Of course, I'm not in your shoes, so I don't know how things got this way."
             # JA[8626]: そりゃ、俺はお姫さまじゃないから、 / 何が原因なのかは分かりませんけど。
             # [lay5 +412 → s 5]
             $ show_sprites(("h 3 sad", "s 5"))
@@ -1797,7 +1797,7 @@ label date_henrietta_ch4_6:
             # [lay8 +786 → h 3]
             $ show_sprites(("h 3", "s 6 sad"))
             voice "ch4.6_h_031"
-            h "No. I've taken that feeling to heart. I must do my best as well."
+            h "No, I understand what you're trying to tell me. I'll have to make an effort, too."
             # JA[344]: いいえ。 / その気持ち、確かにいただきました。 / わたくしも頑張らなければなりませんね。
 
     # ==== SCENE 1103 (переход после вариантов) ====
@@ -1813,19 +1813,19 @@ label date_henrietta_ch4_6:
     # [lay5 +418 → s 5 sad]
     $ show_sprites(("h 3", "s 5 sad"))
     voice "ch4.6_s_111"
-    s "Huh, we're already here? …Why was I so lost earlier?"
+    s "Huh? We're here already? …How did I manage to get so lost?"
     # JA[8629]: あれ、もう着いたんですか。 / ……俺、なんであんなに迷ってたんだろ？
     # [lay19 +946 → d 1 sad]
     $ show_sprites(("h 3", "d 1 sad", "s 5 sad"))
     voice "ch4.6_d_014"
-    d "Haaah… pitiful, that was."
+    d "Sheesh… What a disgrace."
     # JA[1214]: はぁ～あ、情けねぇこった。
     # [lay19 hide]
     $ show_sprites(("h 2", "s 5 sad"))
     # [lay8 +788 → h 3 happy]
     $ show_sprites(("h 3 happy", "s 5 sad"))
     voice "ch4.6_h_033"
-    h "Hehe, there are so many similar places inside the castle. It can't be helped."
+    h "Hehe, so much of the castle looks alike. It's easy to get lost."
     # JA[346]: ふふ、お城の中は似たような場所が / 多いですから、仕方ありませんよ。
     # [lay8 +786 → h 3]
     $ show_sprites(("h 3", "s 5 sad"))

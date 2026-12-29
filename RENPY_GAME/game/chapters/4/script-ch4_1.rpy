@@ -23,9 +23,9 @@ label ch4:
     # [BGM play=+5] → t4; [BG +88 (sky)]
     $ fade_fx("sky", new_music="t4", type="cg")
 
-    th "…Because of the Louise-and-Kirche commotion, Haruna's secret got out to the academy…{#ch4_th_219a}"
+    th "…After all the fuss Louise and Kirche kicked up, the academy found out about Haruna…{#ch4_th_219a}"
     th "…And now we have to explain the situation to the Headmaster…{#ch4_th_219b}"
-    th "…All I can do is pray Haruna doesn't get expelled…{#ch4_th_219c}"
+    th "…All I can do is pray they don't throw Haruna out of the academy.{#ch4_th_219c}"
 
     # [BGM stop=1000][lay5 hide][BG hide][BG +29 (osman_cabinet)][BGM play=+32] → t31
     stop music fadeout 1.0
@@ -35,22 +35,22 @@ label ch4:
     $ show_sprites(("c 1",))
 
     voice "ch4_c_001"
-    c "I didn't gather you all here this early for nothing."
+    c "There's a particular reason I asked you all to come here so early."
 
     voice "ch4_c_002"
-    c "I'd like Miss Vallière to explain about the woman she was letting stay at the academy without permission."
+    c "I'd like an explanation about the young woman Miss Vallière allowed to stay at the academy without permission."
 
     # [lay9 x=224 — сдвиг][lay1 +302 (l 1)]
     $ show_sprites(("l 1", "c 1"))
 
     voice "ch4_l_001"
-    l "Before I explain, allow me to speak. This woman — Haruna — has done the academy no harm."
+    l "Before I explain, please let me say one thing. This young woman, Haruna, has done the academy no harm."
 
     voice "ch4_l_002"
-    l "The one who caused the harm is me. If punishment is to be given, give it to me alone."
+    l "I'm the one who did. If anyone is to be punished, let it be me alone."
 
     voice "ch4_l_003"
-    l "Not that I'm offering a trade, but I hope Haruna will be treated leniently."
+    l "I'm in no position to ask for anything in return, but I hope you'll be lenient with Haruna."
 
     # [lay9 hide][lay1 hide][lay5 +396 (s 1 sad)][lay7 +957 (ha 1 sad)]
     $ show_sprites(("ha 1 sad", "s 1 sad"))
@@ -68,7 +68,7 @@ label ch4:
     c "Miss Vallière. I understand how you feel.{#ch4_c_003}"
 
     voice "ch4_c_004"
-    c "But the academy has rules. Academy life is about observing those rules…"
+    c "But the academy has rules. Life here depends on everyone following them…"
 
     # [lay9 x=224 — сдвиг][lay10 +918 (o 1)]
     $ show_sprites(("o 1", "c 1"))
@@ -80,19 +80,19 @@ label ch4:
     o "Neither Miss Vallière nor the rest of you broke the rules on purpose."
 
     voice "ch4_o_003"
-    o "There were reasons. Surely that's so."
+    o "You had your reasons, didn't you?"
 
     # [lay9 +935 (c 1 sad)]
     $ show_sprites(("o 1", "c 1 sad"))
 
     voice "ch4_c_005"
-    c "No, but Headmaster…"
+    c "But, Headmaster…"
 
     # [lay10 +920 (o 1 happy)]
     $ show_sprites(("o 1 happy", "c 1 sad"))
 
     voice "ch4_o_004"
-    o "Er, the young lady over there. Might I ask your name once more?"
+    o "Now then, young lady, may I ask your name again?"
 
     # [lay9 hide][lay7 +951 (ha 1)]
     $ show_sprites(("o 1 happy", "ha 1"))
@@ -110,19 +110,19 @@ label ch4:
     $ show_sprites(("o 1", "ha 1 sad"))
 
     voice "ch4_ha_003"
-    ha "No, um… Haruna is fine for me. 'Miss Haruna' — well… I'm not of that station…"
+    ha "Oh, um… Just Haruna, please. 'Miss Haruna' is… well, I'm not of high enough rank for that…"
 
     voice "ch4_o_006"
-    o "…I see. Then I shall call you as such… Ahem."
+    o "…I see. Haruna it is, then… Ahem."
 
     voice "ch4_o_007"
-    o "As Miss Vallière said, Haruna came from another world… is that the story?"
+    o "So, Haruna, you came from another world, just as Miss Vallière told me… Is that right?"
 
     # [lay7 +951 (ha 1)]
     $ show_sprites(("o 1", "ha 1"))
 
     voice "ch4_ha_004"
-    ha "Yes… The world I lived in is a different world from this one."
+    ha "Yes… The world I lived in is different from this one."
 
     voice "ch4_o_008"
     o "My… How very interesting."
@@ -131,7 +131,7 @@ label ch4:
     $ show_sprites(("o 1", "s 1"))
 
     voice "ch4_s_002"
-    s "Haruna was my classmate. She served as class president at the school I attended."
+    s "Haruna's a classmate of mine. She was our class president back at my old school."
 
     voice "ch4_o_009"
     o "A classmate, you say?"
@@ -140,7 +140,7 @@ label ch4:
     s "Yes. So I knew her, or rather, we were acquaintances…"
 
     voice "ch4_s_004"
-    s "And so I asked Louise, and she let me stay here."
+    s "So I asked Louise to let Haruna stay here, and she agreed."
 
     # [lay10 hide][lay9 +933 (c 1 angry)]
     $ show_sprites(("c 1 angry", "s 1"))
@@ -164,22 +164,22 @@ label ch4:
     $ show_sprites(("c 1 sad", "ha 1 sad"))
 
     voice "ch4_c_008"
-    c "Well, there was no precedent for you either, Saito, so I can't say for certain…"
+    c "Well, even Saito's case was unprecedented, so I can't say for certain…"
 
     # [lay9 +929 (c 1)]
     $ show_sprites(("c 1", "ha 1 sad"))
 
     voice "ch4_c_009"
-    c "We don't know whether the trigger for people and things from other worlds arriving is a natural phenomenon or something artificial."
+    c "We still don't know what brings people and objects here from other worlds. Does it happen naturally, or is someone behind it?"
 
     voice "ch4_c_010"
-    c "For the record, your arrival was certainly due to Miss Vallière's summoning magic."
+    c "In Saito's case, though, there's no doubt that Miss Vallière's summoning spell brought him here."
 
     # [lay9 hide][lay10 +918 (o 1)]
     $ show_sprites(("o 1", "ha 1 sad"))
 
     voice "ch4_o_010"
-    o "Then, Haruna. Can you explain how you came to this world?"
+    o "Now, Haruna, could you tell us how you came to this world?"
 
     # [lay7 +951 (ha 1)]
     $ show_sprites(("o 1", "ha 1"))
@@ -191,7 +191,7 @@ label ch4:
     $ show_sprites(("o 1", "ha 1 sad"))
 
     voice "ch4_ha_007"
-    ha "After that, strangers grabbed me, I ran away…"
+    ha "After that, some strangers caught me, but I managed to get away…"
 
     # [lay7 +951 (ha 1)]
     $ show_sprites(("o 1", "ha 1"))
@@ -206,7 +206,7 @@ label ch4:
     $ show_sprites(("o 1", "c 1"))
 
     voice "ch4_c_011"
-    c "The crest — how shall we confirm the Contract Servant? …Old Osmond."
+    c "What about the crest? How should we check for a Contract Servant, Old Osmond?"
 
     # [lay10 hide][lay9 hide][lay7 +957 (ha 1 sad)]
     $ show_sprites(("ha 1 sad",))
@@ -256,7 +256,7 @@ label ch4:
     $ show_sprites(("ha 1 sad", "s 1"))
 
     voice "ch4_s_006"
-    s "Haruna. I think she means the crest on my left hand here."
+    s "Haruna, I think he means a crest like this one on my left hand."
 
     # [lay7 +951 (ha 1)]
     $ show_sprites(("ha 1", "s 1"))
@@ -268,22 +268,22 @@ label ch4:
     $ show_sprites(("ha 1", "c 1"))
 
     voice "ch4_c_016"
-    c "The crest is the proof of the familiar's contract."
+    c "The crest proves that a familiar's contract has been sealed."
 
     voice "ch4_c_017"
-    c "The one engraved on the back of your left hand, Saito, is proof of the contract exchanged with Miss Vallière."
+    c "The one on the back of Saito's left hand is proof of his contract with Miss Vallière."
 
     # [lay7 hide][lay9 hide][lay4 +555 (g 1)]
     $ show_sprites(("g 1",))
 
     voice "ch4_g_001"
-    g "You swear yourself to the Pentagon that governs the five powers. Bestow blessing upon this one, and make them my familiar. …Or so it goes."
+    g "You pledge yourself to the Pentagon that governs the five powers. Bless this one and make them my familiar… Or so it goes."
 
     # [lay4 +566 (g 2)]
     $ show_sprites(("g 2",))
 
     voice "ch4_g_002"
-    g "And then you bestow the oath's kiss upon the familiar…"
+    g "And then you seal the vow by kissing the familiar…"
 
     # [lay4 x=224 — сдвиг][lay7 +955 (ha 1 angry)]
     $ show_sprites(("ha 1 angry", "g 2"))
@@ -295,22 +295,22 @@ label ch4:
     $ show_sprites(("l 1 angry", "g 2"))
 
     voice "ch4_l_004"
-    l "Gh… Quiet, Guiche!! You had to go and remember that tedious bit!!"
+    l "Sh-shut up, Guiche!! Now you've gone and reminded me of that stupid kiss!!"
 
     # [lay4 hide][lay5 +394 (s 1 angry)]
     $ show_sprites(("l 1 angry", "s 1 angry"))
 
     voice "ch4_s_007"
-    s "What do you mean, 'that tedious bit'!!"
+    s "What do you mean, 'stupid'!?"
 
     voice "ch4_l_005"
-    l "It's nothing at all!!"
+    l "You heard me!!"
 
     # [lay1 hide][lay7 +955 (ha 1 angry)]
     $ show_sprites(("ha 1 angry", "s 1 angry"))
 
     voice "ch4_ha_013"
-    ha "Wh-what, I've never kissed anyone!! And besides… then Hiraga-kun is… wh-what!?"
+    ha "I-I didn't kiss anyone!! And… does that mean you and Hiraga-kun… Wh-what!?"
 
     # [lay5 +429 (s 3 sad)]
     $ show_sprites(("ha 1 angry", "s 3 sad"))
@@ -323,10 +323,10 @@ label ch4:
         "It was an accident.{#ch4_m219a}":
             jump ch4_1_220
 
-        "Louise was the one who…{#ch4_m219b}":
+        "Louise made the first move…{#ch4_m219b}":
             jump ch4_1_221
 
-        "Actually, it was me…{#ch4_m219c}":
+        "Actually, I kissed her…{#ch4_m219c}":
             jump ch4_1_222
 
 label ch4_1_220:
@@ -336,7 +336,7 @@ label ch4_1_220:
     $ show_sprites(("ha 1 angry", "s 1 sad"))
 
     voice "ch4_s_009"
-    s "Th-that was an accident. It was necessary for the familiar ritual."
+    s "Th-that was an accident. They said it was part of the familiar ritual."
 
     # [lay7 hide][lay1 +343 (l 3 shy)]
     $ show_sprites(("l 3 shy", "s 1 sad"))
@@ -363,13 +363,13 @@ label ch4_1_221:
     $ show_sprites(("l 1 angry", "s 1 sad"))
 
     voice "ch4_l_007"
-    l "Y-you idiot. It was obviously for the ritual, wasn't it? There was nothing else to it."
+    l "Y-you idiot. Of course it was for the ritual! It didn't mean anything."
 
     # [lay1 +343 (l 3 shy)]
     $ show_sprites(("l 3 shy", "s 1 sad"))
 
     voice "ch4_l_008"
-    l "Where else would you find someone demanding a kiss from a commoner who appeared out of nowhere?"
+    l "Who'd ask some commoner who just popped up out of nowhere for a kiss?"
 
     jump ch4_1_223
 
@@ -380,11 +380,11 @@ label ch4_1_222:
     $ show_sprites(("ha 1 angry", "s 1 shy"))
 
     voice "ch4_s_011"
-    s "A-actually, it was me…"
+    s "A-actually, I made the first move…"
 
     # [lay7 +955 (ha 1 angry) — повтор]
     voice "ch4_ha_014"
-    ha "Eh!"
+    ha "What!{#p1i_262}"
 
     # [好感度] ハルナ -10
     $ update_sympathy(-10, char_key="haruna")
@@ -393,7 +393,7 @@ label ch4_1_222:
     $ show_sprites(("l 3 shy", "s 1 shy"))
 
     voice "ch4_l_009"
-    l "Y-you idiot, what are you saying. It was obviously for the ritual, wasn't it? There was nothing else to it."
+    l "Y-you idiot, what are you saying!? Of course it was for the ritual! It didn't mean anything."
 
     # [好感度] ルイズ -10
     $ update_sympathy(-10, char_key="louise")
@@ -414,7 +414,7 @@ label ch4_1_223:
     $ show_sprites(("c 1", "ha 1 sad"))
 
     voice "ch4_c_018"
-    c "It is. It was an act performed in a sacred ritual. Please calm yourself, Haruna."
+    c "That's right. The kiss was part of a sacred ritual. Please calm down, Haruna."
 
     voice "ch4_ha_016"
     ha "I'm sorry."
@@ -426,13 +426,13 @@ label ch4_1_223:
     o "Now then, Professor Colbert."
 
     voice "ch4_o_013"
-    o "I think we must check whether or not a crest is engraved upon Haruna?"
+    o "Shouldn't we check whether Haruna bears a crest?"
 
     # [lay9 +935 (c 1 sad)]
     $ show_sprites(("c 1 sad", "o 1"))
 
     voice "ch4_c_019"
-    c "…Indeed, that's true."
+    c "…Quite right."
 
     # без голоса: мысль сайта
     th "Wh-what did you say!! You mean to examine Haruna's body from head to toe!?{#ch4_th_223}"
@@ -441,22 +441,22 @@ label ch4_1_223:
     $ show_sprites(("c 1", "o 1"))
 
     voice "ch4_c_020"
-    c "Whether she came from another world as a familiar, or simply wandered into this one by chance."
+    c "Did she come from another world as a familiar, or did she simply wander into our world by chance?"
 
     voice "ch4_c_021"
-    c "The difference is significant — and it's the most important matter."
+    c "There's a world of difference between the two. That's what we need to establish first."
 
     # [lay9 hide][lay7 +951 (ha 1)]
     $ show_sprites(("ha 1", "o 1"))
 
     voice "ch4_ha_017"
-    ha "Confirming the crest…?"
+    ha "You want to look for a crest…?"
 
     # [lay10 +926 (o 1 shy)]
     $ show_sprites(("ha 1", "o 1 shy"))
 
     voice "ch4_o_014"
-    o "If the crest hasn't been confirmed yet, I could examine her myself…"
+    o "If no one's checked her for a crest yet, I could examine her myself…"
 
     # [lay7 hide][lay9 +933 (c 1 angry)]
     $ show_sprites(("c 1 angry", "o 1 shy"))
@@ -480,28 +480,28 @@ label ch4_1_223:
     $ show_sprites(("m 4 sad", "o 1 happy"))
 
     voice "ch4_m_002"
-    m "I examined her body, but I didn't find any such crest."
+    m "I examined her, but I saw no such crest."
 
     # [lay10 hide][lay9 +929 (c 1)]
     $ show_sprites(("m 4 sad", "c 1"))
 
     voice "ch4_c_023"
-    c "I see, Miss Montmorency. There's no mistake in what you say?"
+    c "I see, Miss Montmorency. Are you quite certain?"
 
     # [lay3 +852 (m 1)]
     $ show_sprites(("m 1", "c 1"))
 
     voice "ch4_m_003"
-    m "…No. There is no mistake, Professor Colbert."
+    m "…Yes, quite certain, Professor Colbert."
 
     # [lay9 hide][lay3 hide][lay10 +918 (o 1)]
     $ show_sprites(("o 1",))
 
     voice "ch4_o_016"
-    o "Hmm, is that so."
+    o "Hmm, I see."
 
     voice "ch4_o_017"
-    o "…Hmm. Very well. I shall take Miss Montmorency's word."
+    o "…Hmm. Very well. I'll take Miss Montmorency's word for it."
 
     stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay10 hide][lay5 hide
@@ -523,10 +523,10 @@ label ch4_1_224:
     $ show_sprites(("c 1",))
 
     voice "ch4_c_024"
-    c "Then this meeting is adjourned. From now on, each of you will be mindful and act in a way that brings no shame upon the name of nobility."
+    c "That will be all. From now on, remember your station and conduct yourselves as befits the nobility."
 
     voice "ch4_c_025"
-    c "Especially you, Miss Vallière. And you, Miss Zerbst. Both of you be especially careful."
+    c "That goes especially for you, Miss Vallière, and you, Miss Zerbst. Both of you, mind your conduct."
 
     # [lay9 x=224 — сдвиг][lay1 +302 (l 1)]
     $ show_sprites(("l 1", "c 1"))
@@ -544,7 +544,7 @@ label ch4_1_224:
     $ show_sprites(("c 1",))
 
     voice "ch4_c_026"
-    c "Furthermore, we will deliberate on Haruna's custody within the academy. Refrain from any rash actions."
+    c "As for you, Haruna, the academy will decide who should look after you. Until then, please don't go off on your own."
 
     # [lay9 x=224 — сдвиг][lay7 +957 (ha 1 sad)]
     $ show_sprites(("ha 1 sad", "c 1"))
@@ -556,7 +556,7 @@ label ch4_1_224:
     $ show_sprites(("ha 1 sad", "o 1 happy"))
 
     voice "ch4_o_018"
-    o "Ho ho ho, there's no need to be so afraid. I won't treat you badly. You may rest easy."
+    o "Ho ho ho, no need to be so frightened. We'll do right by you. Rest easy."
 
     # [lay7 +951 (ha 1)]
     $ show_sprites(("ha 1", "o 1 happy"))
@@ -586,31 +586,31 @@ label ch4_1_224:
     $ show_sprites(("ha 1 happy", "s 1"))
 
     voice "ch4_ha_020"
-    ha "Mm, thank you. Hiraga-kun."
+    ha "Yeah, thanks, Hiraga-kun!"
 
     # [lay5 hide][lay7 hide][lay1 +306 (l 1 angry)]
     $ show_sprites(("l 1 angry",))
 
     voice "ch4_l_012"
-    l "Wh-what about my thanks!?"
+    l "A-aren't you going to thank me too!?"
 
     # [lay1 x=-96 — сдвиг][lay7 +951 (ha 1)]
     $ show_sprites(("l 1 angry", "ha 1"))
 
     voice "ch4_ha_021"
-    ha "Um, Louise — nice to meet you too, formally."
+    ha "Um, thank you too, Louise-san. I hope I can keep counting on you."
 
     # [lay1 +310 (l 1 shy)]
     $ show_sprites(("l 1 shy", "ha 1"))
 
     voice "ch4_l_013"
-    l "N-nice to meet you, Haruna."
+    l "O-of course, Haruna."
 
     # [lay7 hide][lay1 hide][lay6 +676 (k 1)][lay0 +588 (t 1)]
     $ show_sprites(("k 1", "t 1"))
 
     voice "ch4_k_002"
-    k "Well, I suppose that's a relief, isn't it?"
+    k "Well, I suppose we can relax a little now?"
 
     # без голоса: null Табиты
     t "…{#ch4_t_v01}"
@@ -619,7 +619,7 @@ label ch4_1_224:
     $ show_sprites(("o 1",))
 
     voice "ch4_o_019"
-    o "This meeting is adjourned… or I'd like to say as much, but…"
+    o "You're all dismissed… or so I'd like to say, but…"
 
     voice "ch4_o_020"
     o "Miss Vallière, Saito, Haruna. Could the three of you stay behind?"
@@ -643,7 +643,7 @@ label ch4_1_224:
     $ show_sprites(("si 1",))
 
     voice "ch4_si_001"
-    si "Excuse me.{#ch4_si_001}"
+    si "If you'll excuse me.{#ch4_si_001}"
 
     # [lay2 hide][lay0 +588 (t 1)]
     $ show_sprites(("t 1",))
@@ -669,7 +669,7 @@ label ch4_1_224:
     $ show_sprites(("o 1",))
 
     voice "ch4_o_023"
-    o "The truth is, you see."
+    o "Here's the thing."
 
     voice "ch4_o_024"
     o "Her Majesty the Queen has commanded that Miss Vallière and her familiar be sent to the royal palace."
@@ -678,7 +678,7 @@ label ch4_1_224:
     $ show_sprites(("l 1", "o 1"))
 
     voice "ch4_l_015"
-    l "Her Majesty — me and Saito?"
+    l "Her Majesty wants to see Saito and me?"
 
     # [lay1 hide][lay5 +390 (s 1)]
     $ show_sprites(("s 1", "o 1"))
@@ -699,13 +699,13 @@ label ch4_1_224:
     l "Could it be… has word of Haruna reached the palace?"
 
     voice "ch4_o_025"
-    o "Who can say — I don't know the details either."
+    o "Who knows? I haven't been told the details either."
 
     voice "ch4_o_026"
-    o "But I thought it a good opportunity to report that people from another world have arrived, so I reported it to Her Majesty earlier."
+    o "Still, it seemed a good opportunity to tell Her Majesty about our visitor from another world, so I sent word a little while ago."
 
     voice "ch4_o_027"
-    o "While I'm at it — forgive the imposition — might I ask you to present Haruna to Her Majesty as well?"
+    o "Forgive me for adding to your duties, but while you're there, could you ask Her Majesty to grant Haruna an audience as well?"
 
     # [lay1 +302 (l 1)]
     $ show_sprites(("l 1", "o 1"))
@@ -723,22 +723,22 @@ label ch4_1_224:
     $ show_sprites(("l 1", "o 1"))
 
     voice "ch4_o_029"
-    o "The sooner you depart, the better. I've already had a carriage waiting before the academy. Set out as soon as your preparations are ready."
+    o "The sooner you leave, the better. A carriage is already waiting outside the academy. Set out as soon as you're packed."
 
     voice "ch4_l_018"
-    l "Yes, understood."
+    l "Yes, of course."
 
     # [lay10 hide][lay9 +929 (c 1)]
     $ show_sprites(("l 1", "c 1"))
 
     voice "ch4_c_029"
-    c "Then, Miss Vallière. See that you don't disgrace yourself before Her Majesty."
+    c "Now, Miss Vallière, mind your manners in Her Majesty's presence."
 
     voice "ch4_l_019"
     l "Yes, Professor Colbert. I understand."
 
     voice "ch4_l_020"
-    l "Then I'll return to my room to pack for the journey. Excuse me."
+    l "If you'll excuse me, I'll return to my room to pack for the journey."
 
     stop se1
     # [SE se1 stop=1 — SE не портируется][BGM stop=1000][lay9 hide][lay1 hide]

@@ -565,7 +565,7 @@ label ch4_2b_tabitha_1361:
     # [LAYER lay0 +588 (t 1)]
     $ show_sprites(("t 1", "d 1", "s 1 sad"))
 
-    t "……。"
+    t "…{#p1i_444}"
 
     # [lay19 level=155][lay5 level=157][lay0 level=156] — level не копируется
     voice "ch4.2_d_006"
@@ -596,7 +596,7 @@ label ch4_2b_tabitha_1361:
     # [LAYER lay0 +596 (t 1 shy)]
     $ show_sprites(("t 1 shy", "s 3"))
 
-    t "……。"
+    t "…{#p1i_444}"
 
     # [lay5 +392 (s 1 happy)]
     $ show_sprites(("t 1 shy", "s 1 happy"))
