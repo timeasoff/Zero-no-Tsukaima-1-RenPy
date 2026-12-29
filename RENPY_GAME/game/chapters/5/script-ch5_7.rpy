@@ -84,7 +84,7 @@ label ch5_7_r1_louise:
     $ show_sprites(())
     $ show_sprites(("ha 2"))  # lay7 +962
     voice "ch5.7_ha_002"
-    ha "Congratulations, Miss Louise.{#ch5_7_v1682}"
+    ha "Congratulations, Louise-san.{#ch5_7_v1682}"
     $ show_sprites(())
     $ show_sprites(("l 6"))  # lay1 +313
     voice "ch5.7_l_002"
@@ -92,11 +92,11 @@ label ch5_7_r1_louise:
     $ show_sprites(())
     $ show_sprites(("k 2 sad"))  # lay6 +693
     voice "ch5.7_k_001"
-    k "Aww, I was hoping to win the heroine's part and make Louise stamp her feet.{#ch5_7_v2817}"
+    k "Aw, I wanted to land the lead and watch Louise stomp her feet in frustration.{#ch5_7_v2817}"
     $ show_sprites(())
     $ show_sprites(("h 2"))  # lay8 +775
     voice "ch5.7_h_002"
-    h "Well, what is decided cannot be helped. Let us do our best in the roles we were given."
+    h "Well, the decision's been made. Let us do our best with the roles we've been given."
     $ show_sprites(())
     $ show_sprites(("t 5"))  # lay0 +632
     voice "ch5.7_t_001"
@@ -104,15 +104,15 @@ label ch5_7_r1_louise:
     $ show_sprites(())
     $ show_sprites(("w 1"))  # lay20 +1061
     voice "ch5.7_w_006"
-    w "Then I will announce the rest of the casting. The old nobleman who raised him will be…"
+    w "Now for the rest of the cast. The old nobleman who raised Noelle will be played by…"
     stop music fadeout 1.0
     $ show_sprites(())
     $ dissolve_fx("black", duration=2.0, hide=True, window_hide=True)
     pause(0.5)
 
     $ dissolve_fx("sky_night", duration=1.0, hide=True, window_hide=True, type="cg")
-    th "……… …… …"
-    th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
+    th "……… …… …{#dupmerge_0023}"
+    th "And then the curtain rose. The play went off without a hitch and raced toward its climax."
     $ show_sprites(())
     $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     $ dissolve_fx("l_dress", duration=1.0, hide=True, window_hide=True, type="cg", new_music="t22")
@@ -124,9 +124,9 @@ label ch5_7_r1_louise:
     voice "ch5.7_s_003"
     s "But then I will lose you."
     voice "ch5.7_l_004"
-    l "But if we do nothing, the prince will lose both his kingdom and his life!"
+    l "But if this goes on, my prince, you will lose both your kingdom and your life!"
     voice "ch5.7_s_004"
-    s "What is a kingdom to me? What is death compared with that?"
+    s "What care I for a kingdom? What care I for death itself?"
     voice "ch5.7_s_005"
     s "Laugh at me. I fear living on after losing you more than I fear death or a ruined kingdom.{#ch5_7_v8746}"
     voice "ch5.7_l_005"
@@ -140,7 +140,7 @@ label ch5_7_r1_louise:
     voice "ch5.7_s_009"
     s "The castle is falling. Leave."
     voice "ch5.7_s_010"
-    s "The attacking soldiers will welcome you as their new queen with cries of joy!"
+    s "Those who now besiege us will hail you as their new queen!"
     voice "ch5.7_s_011"
     s "You will live and become queen."
     voice "ch5.7_l_006"
@@ -148,20 +148,20 @@ label ch5_7_r1_louise:
     voice "ch5.7_s_012"
     s "My beloved. But I have no regrets."
     voice "ch5.7_s_013"
-    s "My love for you was worth the price. If only… just once…"
+    s "Loving you was worth the price. I had but one wish… Just once…"
     voice "ch5.7_s_014"
-    s "I wanted to know what you truly felt.{#dupmerge_0004}"
+    s "I wanted to know how you truly felt.{#dupmerge_0004}"
     play sound sfx_0064
     voice "ch5.7_s_015"
     s "The enemy soldiers have reached the tower… There is no time left."
     voice "ch5.7_l_007"
     l "Prince, do you remember the night you proposed to me?{#ch5_7_v4752}"
     voice "ch5.7_l_008"
-    l "It was a beautiful night, like tonight. I will give you my answer now.{#ch5_7_v4753}"
+    l "The Twin Moons shone as beautifully that night as they do tonight. Now I shall give you my answer.{#ch5_7_v4753}"
     voice "ch5.7_s_016"
     s "Princess?"
     voice "ch5.7_l_009"
-    l "Noelle will die here… as the prince's wife."
+    l "Noelle shall die here… as your wife, my prince."
     voice "ch5.7_g_002"
     g "There she is! The princess!"
     voice "ch5.7_l_010"
@@ -173,27 +173,27 @@ label ch5_7_r1_louise:
     voice "ch5.7_t_002"
     t "And so the two of them threw themselves from the tower…{#ch5_7_v15337}"
     voice "ch5.7_t_003"
-    t "They say white flowers eventually bloomed where the two of them fell, side by side…{#ch5_7_v15338}"
+    t "They say that where the two fell, white flowers soon bloomed, leaning toward each other…{#ch5_7_v15338}"
     stop music fadeout 1.0
     $ show_sprites(())
 
     $ dissolve_fx("black", duration=2.0, hide=True, window_hide=True)
-    th "……… …… …{#dupmerge_0022}"
+    th "……… …… …{#dupmerge_0023}"
     $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True, new_music="t18")  # BG +54
 
     $ show_sprites(("l 7 happy",))  # lay1 +359
     voice "ch5.7_l_011"
-    l "That was quite a passionate performance.{#ch5_7_v4756}"
+    l "You were pretty passionate out there, weren't you?{#ch5_7_v4756}"
     voice "ch5.7_s_018"
     s "…Well, just a little.{#ch5_7_v8759}"
     voice "ch5.7_w_007"
-    w "Ladies and gentlemen, please give them one more grand round of applause!"
+    w "Ladies and gentlemen, one last big round of applause, please!"
     $ show_sprites(("l 7 shy",))  # lay1 +365
     voice "ch5.7_l_012"
-    l "Saito, tell me… Was that confession real?{#ch5_7_v4757}"
+    l "Hey, Saito… For a moment I thought you really meant it when you told me you loved me.{#ch5_7_v4757}"
     th "What am I supposed to say to that…"
     menu:
-        "I meant it...{#ch5_7_c1135}":
+        "I meant it…{#ch5_7_c1135}":
             $ show_sprites(("l 7 shy",))  # lay1 +365
 
             voice "ch5.7_s_019"
@@ -214,7 +214,7 @@ label ch5_7_r1_louise:
             voice "ch5.7_l_014"
             l "R-right. …Of course I knew that.{#ch5_7_v4759}"
             jump ch5_7_r1_rejoin
-        "Change the subject{#ch5_7_c1137}":
+        "Dodge the question{#ch5_7_c1137}":
             $ show_sprites(("l 7 shy",))  # lay1 +365
 
             voice "ch5.7_s_022"
@@ -243,7 +243,7 @@ label ch5_7_r4_siesta:
     $ show_sprites(("si 2"))
     $ show_sprites(("si 2", "w 1"))  # lay20 +1061
     voice "ch5.7_w_009"
-    w "Your strong performance made a good impression. You practiced harder than anyone else.{#ch5_7_v15846}"
+    w "I liked the inner strength you brought to the role. And no one worked harder in rehearsal.{#ch5_7_v15846}"
     $ show_sprites(("si 2 sad", "w 1"))  # lay2 +506
     voice "ch5.7_si_003"
     si "Is it really all right for someone like me to play the heroine?{#ch5_7_v14285}"
@@ -255,9 +255,9 @@ label ch5_7_r4_siesta:
     $ show_sprites(("w 1"))
     $ show_sprites(("h 2", "w 1"))  # lay8 +775
     voice "ch5.7_h_003"
-    h "Well, what is decided cannot be helped. Let us do our best in the roles we were given."
+    h "Well, the decision's been made. Let us do our best with the roles we've been given."
     voice "ch5.7_w_011"
-    w "Then I will announce the rest of the casting. The old nobleman who raised him will be…"
+    w "Now for the rest of the cast. The old nobleman who raised Noelle will be played by…"
     stop music fadeout 1.0
     $ show_sprites(("h 3"))
     $ show_sprites(())
@@ -266,7 +266,7 @@ label ch5_7_r4_siesta:
 
     $ dissolve_fx("sky_night", duration=1.0, hide=True, window_hide=True, type="cg")
     th "……… …… …{#dupmerge_0023}"
-    th "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#dupmerge_0001}"
+    th "And then the curtain rose. The play went off without a hitch and raced toward its climax.{#dupmerge_0001}"
     $ show_sprites(())
     $ dissolve_fx("black", duration=1.0, hide=True, window_hide=True)
     $ dissolve_fx("si_dress", duration=1.0, hide=True, window_hide=True, type="cg", new_music="t22")
@@ -278,9 +278,9 @@ label ch5_7_r4_siesta:
     voice "ch5.7_s_025"
     s "But then I will lose you."
     voice "ch5.7_si_006"
-    si "But if we do nothing, the prince will lose both his kingdom and his life!"
+    si "But if this goes on, my prince, you will lose both your kingdom and your life!"
     voice "ch5.7_s_026"
-    s "What is a kingdom to me? What is death compared with that?{#dupmerge_0013}"
+    s "What care I for a kingdom? What care I for death itself?{#dupmerge_0013}"
     voice "ch5.7_s_027"
     s "Laugh at me. I fear living on after losing you more than I fear death or a ruined kingdom.{#ch5_7_v8768}"
     voice "ch5.7_si_007"
@@ -294,7 +294,7 @@ label ch5_7_r4_siesta:
     voice "ch5.7_s_031"
     s "The castle is falling. Leave."
     voice "ch5.7_s_032"
-    s "The attacking soldiers will welcome you as their new queen with cries of joy!{#dupmerge_0011}"
+    s "Those who now besiege us will hail you as their new queen!{#dupmerge_0011}"
     voice "ch5.7_s_033"
     s "You will live and become queen.{#dupmerge_0014}"
     voice "ch5.7_si_008"
@@ -302,7 +302,7 @@ label ch5_7_r4_siesta:
     voice "ch5.7_s_034"
     s "My beloved. But I have no regrets."
     voice "ch5.7_s_035"
-    s "My love for you was worth the price. If only… just once…{#dupmerge_0007}"
+    s "Loving you was worth the price. I had but one wish… Just once…{#dupmerge_0007}"
     voice "ch5.7_s_036"
     s "I wanted to know what you truly felt."
     play sound sfx_0064
@@ -313,9 +313,9 @@ label ch5_7_r4_siesta:
     voice "ch5.7_si_010"
     si "I will give you my answer now.{#ch5_7_v14292}"
     voice "ch5.7_s_038"
-    s "Princess?{#dupmerge_0008}"
+    s "Princess?"
     voice "ch5.7_si_011"
-    si "Noelle will die here… as the prince's wife."
+    si "Noelle shall die here… as your wife, my prince."
     voice "ch5.7_g_003"
     g "There she is! The princess!"
     voice "ch5.7_si_012"
@@ -327,25 +327,25 @@ label ch5_7_r4_siesta:
     voice "ch5.7_t_004"
     t "And so the two of them threw themselves from the tower.{#ch5_7_v15339}"
     voice "ch5.7_t_005"
-    t "They say white flowers eventually bloomed where the two of them fell, side by side.{#ch5_7_v15340}"
+    t "They say that where the two fell, white flowers soon bloomed, leaning toward each other.{#ch5_7_v15340}"
     stop music fadeout 1.0
     $ show_sprites(())
 
     $ dissolve_fx("black", duration=2.0, hide=True, window_hide=True)
-    th "……… …… …"
+    th "……… …… …{#dupmerge_0023}"
     $ dissolve_fx("theatre_inside", duration=1.0, hide=True, window_hide=True, new_music="t18")  # BG +54
 
     $ show_sprites(("si 3",))  # lay2 +511
     voice "ch5.7_s_040"
-    s "You looked like a real princess. It was as if you were a different Siesta.{#ch5_7_v8781}"
+    s "You looked like a real princess. I could hardly recognize you, Siesta.{#ch5_7_v8781}"
     $ show_sprites(("si 3 happy",))  # lay2 +513
     voice "ch5.7_si_013"
-    si "R-really? Hearing that from you makes me happy.{#ch5_7_v14295}"
+    si "R-really? It means a lot to hear you say that, Saito-san.{#ch5_7_v14295}"
     voice "ch5.7_w_012"
-    w "Ladies and gentlemen, please give them one more grand round of applause!{#dupmerge_0005}"
+    w "Ladies and gentlemen, one last big round of applause, please!{#dupmerge_0005}"
     $ show_sprites(("si 3 shy",))  # lay2 +519
     voice "ch5.7_si_014"
-    si "Saito-san, tell me… Was that proposal real?{#ch5_7_v14296}"
+    si "You know, Saito-san, for a moment I thought you really were proposing to me.{#ch5_7_v14296}"
     th "What am I supposed to say to that…"
     menu:
         "Maybe I was serious?":
@@ -356,7 +356,7 @@ label ch5_7_r4_siesta:
             $ show_sprites(())
             $ show_sprites(("si 3 shy",), mode="big")  # lay2 +520
             voice "ch5.7_si_015"
-            si "Really? If that is what you want, Saito-san, then anytime…{#ch5_7_v14297}"
+            si "Really? If that's what you want, S-Saito-san, I'm ready whenever you are…{#ch5_7_v14297}"
             voice "ch5.7_s_042"
             s "S-stop! Stop!{#ch5_7_v8783}"
             jump ch5_7_r4_rejoin
@@ -369,9 +369,9 @@ label ch5_7_r4_siesta:
             voice "ch5.7_si_016"
             si "I-I thought so. Someone like me…{#ch5_7_v14298}"
             voice "ch5.7_si_017"
-            si "Ahaha, taking the play seriously… I really am just a country girl, aren't I?{#ch5_7_v14299}"
+            si "Ahaha… I can't believe I took a play so seriously. I really am just a country girl, aren't I?{#ch5_7_v14299}"
             voice "ch5.7_s_044"
-            s "N-no, that is not what I meant!{#ch5_7_v8785}"
+            s "N-no, that's not what I meant!{#ch5_7_v8785}"
             jump ch5_7_r4_rejoin
         "Laugh it off{#ch5_7_c1142}":
             $ show_sprites(("si 3 shy",))  # lay2 +519
@@ -380,7 +380,7 @@ label ch5_7_r4_siesta:
             s "A-ahaha…"
             $ show_sprites(("si 3 angry",), mode="big")  # lay2 +516
             voice "ch5.7_si_018"
-            si "Please do not laugh it off. I am serious, you know?{#ch5_7_v14300}"
+            si "Please don't laugh it off. I'm serious, you know.{#ch5_7_v14300}"
             voice "ch5.7_s_046"
             s "Please, spare me."
             jump ch5_7_r4_rejoin

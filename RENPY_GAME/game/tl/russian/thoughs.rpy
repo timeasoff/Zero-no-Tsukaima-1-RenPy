@@ -12,17 +12,17 @@ translate russian strings:
     old "…As if that could be it!{#ch5_11_th_003}"
     new "…Да с чего бы это!"
 
-    old "I-it is true… She kept a picture of me in her bag.{#ch5_11_th_004}"
-    new "П-правда… Она хранила в сумке мою фотографию."
+    old "S-she really does carry a picture of me in her bag…{#ch5_11_th_004}"
+    new "О-она и правда носит в сумке мою фотографию…"
 
-    old "Whoa… It did not bother me before, but now that I have noticed it… I am getting embarrassed.{#ch5_11_th_005}"
-    new "Ого… Раньше меня это не беспокоило, но теперь, когда я заметил… Мне становится неловко."
+    old "Man, I was fine a minute ago, but now that it's sunk in… I'm starting to feel embarrassed.{#ch5_11_th_005}"
+    new "Вот ведь… Только что всё было нормально, а теперь до меня дошло… Как-то неловко стало."
 
-    old "…Come on. Why is the princess wearing the queen's formal dress in a room like this?!{#ch5_11_th_006}"
-    new "…Да ладно. Почему принцесса в такой комнате носит парадное платье королевы?!"
+    old "…Wait a minute. Why's the princess in full royal regalia in here?!{#ch5_11_th_006}"
+    new "…Погодите-ка, почему принцесса у себя в комнате в полном парадном облачении королевы?!"
 
-    old "…That is right. Once the play is over, the princess has to return to the castle.{#ch5_11_th_007}"
-    new "…Точно. Когда пьеса закончилась, принцессе нужно вернуться в замок."
+    old "…Right. Now that the play's over, the princess has to go back to the castle.{#ch5_11_th_007}"
+    new "…Ну да. Спектакль окончен, и принцессе пора возвращаться в замок."
 
     old "Maybe the time she spent onstage was what she treasured most.{#ch5_11_th_008}"
     new "Возможно, дороже всего для неё было время на сцене."
@@ -48,44 +48,44 @@ translate russian strings:
     old "Kirche and Haruna are rehearsing the play.{#ch5.6_th_005}"
     new "Кирхе и Харуна репетируют пьесу."
 
-    old "They're practicing with such enthusiasm, it's something I wouldn't have imagined.{#ch5.6_th_006}"
-    new "Они практикуются с таким усердием, что я никогда бы не подумал."
+    old "They're really throwing themselves into it. I never would've imagined it a while back.{#ch5.6_th_006}"
+    new "С каким усердием они репетируют! Раньше я бы и представить такого не мог."
 
     old "Huh? Louise and Guiche together? That's rare.{#ch5.6_th_007}"
     new "Хм? Луиза и Гиш вместе? Это редкость."
 
     old "Could it be that Guiche… is hitting on Louise?!{#ch5.6_th_008}"
-    new "Неужели этот Гиш… заигрывает с Луизой!?"
+    new "Неужели этот Гиш… заигрывает с Луизой?!"
 
     old "Eat this, Guiche!{#ch5.6_th_009}"
     new "Получи, Гиш!"
 
-    old "Hehehe. Heaven's punishment succeeded! Now for the second shot…{#ch5.6_th_010}"
-    new "Хи-хи-хи. Небесное возмездие удалось! Сейчас второй выстрел…"
+    old "Heh heh. Justice served! Now for round two…{#ch5.6_th_010}"
+    new "Хе-хе. Справедливость восторжествовала! А теперь второй камешек…"
 
-    old "Huh? Siesta and Montmon… what a rare combination.{#ch5.6_th_011}"
-    new "Хм? Сиеста и Монмон… какая редкая комбинация."
+    old "Huh? Siesta and Monmon? There's a pair you don't see every day.{#ch5.6_th_011}"
+    new "Ого, Сиеста и Монмон? Вот уж кого не ожидал увидеть вместе."
 
-    old "Even rare things happen.{#ch5.6_th_012}"
-    new "Бывают и редкие вещи."
+    old "Well, there's a first time for everything.{#ch5.6_th_012}"
+    new "Чего только в жизни не бывает."
 
     old "Huh? Tabitha and the princess are here. The princess looks quite troubled…{#ch5.6_th_013}"
-    new "Хм? Табита и принцесса здесь. Принцесса явно чувствует себя неловко…"
+    new "А это ещё что? Табита с принцессой… Похоже, принцессе совсем неловко…"
 
 
-    old "W-what's going on. This awkward atmosphere!{#ch5.6_th_015}"
-    new "Ч-что происходит. Эта неловкая атмосфера!"
+    old "W-why is it so awkward in here?!{#ch5.6_th_015}"
+    new "Ч-что это они так неловко молчат?!"
 
 
-    old "W-was that too sudden?{#ch5.6_th_017}"
-    new "Э-э, это слишком внезапно?"
+    old "T-that's all I get, right off the bat?!{#ch5.6_th_017}"
+    new "И-и всё? Вот так, с ходу?!"
 
 
-    old "What a problem. What should I talk about?{#ch5.6_th_019}"
-    new "Какая проблема. О чём мне говорить?"
+    old "Now what? What can I talk to her about?{#ch5.6_th_019}"
+    new "Вот ведь незадача… О чём бы с ней поговорить?"
 
-    old "She seems happy. Can't put it into words, can she?{#ch5.6_th_020}"
-    new "Она кажется счастливой. Не может выразить словами, правда?"
+    old "She looks happy. Maybe she's too happy for words?{#ch5.6_th_020}"
+    new "Вроде бы обрадовалась. Неужели от радости слов не находит?"
 
     old "………. ……. ….{#ch5.6_th_021}"
     new "………. ……. …."
@@ -98,8 +98,8 @@ translate russian strings:
     old "……… …… …{#dupmerge_0022}"
     new "……… …… …"
 
-    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax."
-    new "И вот поднялся занавес. Спектакль шёл без заминок и постепенно приближался к кульминации."
+    old "And then the curtain rose. The play went off without a hitch and raced toward its climax."
+    new "И вот поднялся занавес. Спектакль шёл без заминки и стремительно приближался к кульминации."
 
 
     old "What am I supposed to say to that…"
@@ -112,8 +112,8 @@ translate russian strings:
     old "……… …… …{#ch5.8_th_001}"
     new "……… …… …{#ch5.8_th_001}"
 
-    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_002}"
-    new "И вот занавес поднялся. Спектакль шёл без заминок и стремительно приближался к кульминации.{#ch5.8_th_002}"
+    old "And then the curtain rose. The play went off without a hitch and raced toward its climax.{#ch5.8_th_002}"
+    new "И вот поднялся занавес. Спектакль шёл без заминки и стремительно приближался к кульминации.{#ch5.8_th_002}"
 
     old "What am I supposed to say to that…{#ch5.8_th_003}"
     new "И что мне на это ответить…{#ch5.8_th_003}"
@@ -124,8 +124,8 @@ translate russian strings:
     old "……… …… …{#ch5.8_th_006}"
     new "……{#ch5.8_th_006}"
 
-    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#ch5.8_th_007}"
-    new "И вот занавес поднялся. Спектакль шёл без заминок и стремительно приближался к кульминации.{#ch5.8_th_007}"
+    old "And then the curtain rose. The play went off without a hitch and raced toward its climax.{#ch5.8_th_007}"
+    new "И вот поднялся занавес. Спектакль шёл без заминки и стремительно приближался к кульминации.{#ch5.8_th_007}"
 
     old "…….{#ch5_8_th_008}"
     new "……{#ch5_8_th_008}"
@@ -139,18 +139,18 @@ translate russian strings:
     old "…….{#ch5_8_th_011}"
     new "……{#ch5_8_th_011}"
 
-    old "And then the curtain rose. The play proceeded without a hitch, and swept toward its climax.{#dupmerge_0001}"
-    new "И поднялся занавес. Спектакль шёл без заминки и стремительно приближался к кульминации."
+    old "And then the curtain rose. The play went off without a hitch and raced toward its climax.{#dupmerge_0001}"
+    new "И вот поднялся занавес. Спектакль шёл без заминки и стремительно приближался к кульминации."
 
     old "What am I supposed to say to that…{#ch5_9_s1154_42}"
     new "И что мне на это сказать…"
 
-    old "A reigning queen playing a princess? No matter how you look at it, that cannot be right.{#ch5_9_s1159_55}"
-    new "Действующая королева играет принцессу? Как ни посмотри, это же неправильно."
+    old "The reigning queen playing a princess? There's no way that's a good idea.{#ch5_9_s1159_55}"
+    new "Сама королева в роли принцессы? Нет, как ни крути, так нельзя."
 
 
-    old "…Perhaps this play is too cruel for a princess.{#ch5_9_s1159_73}"
-    new "…Может, этот спектакль слишком жесток для принцессы."
+    old "…Could this play be too painful for the princess?{#ch5_9_s1159_73}"
+    new "…А не слишком ли тяжело принцессе играть в этой пьесе?"
 
     old "What am I supposed to say to that…{#ch5_9_s1159_103}"
     new "И что мне на это сказать…"
@@ -1262,17 +1262,17 @@ translate russian strings:
     old "…R-really?{#ch5_4_th_002}"
     new "…П-правда?"
 
-    old "By the way…{#ch5_4_th_003}"
-    new "Кстати…"
+    old "Come to think of it…{#ch5_4_th_003}"
+    new "А ведь и правда…"
 
     old "Is that really true?{#ch5_4_th_004}"
     new "Правда ли это?"
 
-    old "Weatherby-san doesn't seem like someone who would consider it all right to hand the leading role to an amateur, someone who'd be fine with such a bold thing…{#ch5_4_th_005}"
-    new "Уэзерби, кажется, не из тех, кто считает допустимым такую смелую вещь, как доверить главную роль любителю…"
+    old "Weatherby-san doesn't strike me as someone who'd hand the lead to an amateur without a second thought…{#ch5_4_th_005}"
+    new "Не похожа Уэзерби-сан на человека, который вот так запросто доверит главную роль любителю…"
 
-    old "Well, fine, I guess.{#ch5_4_th_006}"
-    new "Ну, ладно"
+    old "Oh well, never mind.{#ch5_4_th_006}"
+    new "Ну да ладно."
 
     old "Oh — Tabitha's here.{#ch5_4_th_007}"
     new "О, Табита здесь."
@@ -1287,41 +1287,41 @@ translate russian strings:
     old "It'd be rude to interrupt her reading… Maybe I should back off?{#ch5_4_th_011}"
     new "Мешать ей читать нехорошо… Пожалуй, лучше отступить?"
 
-    old "She's reading it with such dedication…{#ch5_4_th_012}"
-    new "Как же усердно она читает…"
+    old "She's really absorbed in that book…{#ch5_4_th_012}"
+    new "Как же она зачиталась…"
 
-    old "Tabitha, quietly reading a book like this… she's like a princess from some country, like a doll…{#ch5_4_th_013}"
-    new "Табита, тихо читающая книгу вот так… то ли принцесса из какой-нибудь страны, то ли куколка…"
+    old "When Tabitha sits there reading so quietly, she looks like a princess out of a story… or maybe a doll…{#ch5_4_th_013}"
+    new "Сидит Табита, тихонько читает… Ну прямо сказочная принцесса. Или куколка…"
 
     old "…I-I want to poke her cheek… It looks soft…{#ch5_4_th_014}"
     new "…Х-хочется ткнуть её в щёчку… Кажется, мягкая…"
 
-    old "Swallowed. S-slowly…{#ch5_4_th_015}"
-    new "Сглотнул. М-медленно…"
+    old "Gulp. N-nice and easy…{#ch5_4_th_015}"
+    new "Сглотнул… Т-тихонько…"
 
-    old "I see — she's thinking about it in her own way, Tabitha-style.{#ch5_4_th_016}"
-    new "Понятно, Табита по-своему об этом думает"
+    old "Oh, so Tabitha's trying to help in her own way.{#ch5_4_th_016}"
+    new "А ведь Табита тоже по-своему старается помочь."
 
-    old "A-am I being encouraged?{#ch5_4_th_017}"
-    new "М-меня ободряют?"
+    old "I-is she trying to cheer me up?{#ch5_4_th_017}"
+    new "О-она что, пытается меня подбодрить?"
 
-    old "…Hey, partner. Aren't you being a bit too simple?"
-    new "…Эй, напарник. Не слишком ли ты простодушен?"
+    old "…Uh, partner, aren't you a little too easy to win over?"
+    new "…Эй, напарник, уж больно легко тебя убедить, а?"
 
     old "Oh — Louise, the princess, and Haruna are here too.{#ch5_4_th_018}"
     new "О, Луиза и принцесса. И Харуна тоже."
 
-    old "It's gotten hard to walk away, somehow. Maybe I should retreat…{#ch5_4_th_019}"
-    new "Что-то так, уйти не выходит. Свалить?"
+    old "It'd be awkward to show myself now… Maybe I should slip away.{#ch5_4_th_019}"
+    new "Неловко теперь к ним выходить… Может, тихонько уйти?"
 
-    old "Partner, say something… She's really getting down on herself?"
-    new "Напарник, скажи ей что-нибудь… Она ведь и правда расстроилась?"
+    old "Partner, say something… Can't you see how upset she is?"
+    new "Напарник, скажи ей что-нибудь… Видишь, как она расстроилась?"
 
     old "Oh — Kirche is here.{#ch5_4_th_020}"
     new "О, Кирхе здесь."
 
-    old "Guiche and Montmorency are here.{#ch5_4_th_021}"
-    new "Гиш и Монмон здесь."
+    old "There's Guiche and Monmon.{#ch5_4_th_021}"
+    new "А вот и Гиш с Монмон."
 
     old "…W-what on earth is going on?{#ch5_4_th_022}"
     new "…Ч-что тут вообще происходит?"
@@ -1349,10 +1349,10 @@ translate russian strings:
     new "Как сказала Табита, Кирхе, Монморанси и Гиш всё это время вели расследование вместо нас."
 
     old "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
-    new "С спектакля прошло уже несколько дней. Но мы так и не нашли никаких следов бомбиста."
+    new "Со дня спектакля прошло уже несколько дней, а мы так и не напали на след бомбиста."
 
-    old "We've kept investigating, but we haven't found any promising information. Louise is getting grumpier, too…{#ch6_344_th_002}"
-    new "Мы продолжаем расследование, но ничего стоящего узнать не удаётся. Луиза тоже становится всё раздражительнее…"
+    old "We're still asking around, but so far we've got nothing to go on. Louise is getting grumpier by the day…{#ch6_344_th_002}"
+    new "Мы продолжаем поиски, но ничего толком выяснить не удаётся. А Луиза с каждым днём всё злее…"
 
     old "How long is this going to go on…?{#ch6_344_th_003}"
     new "Интересно, долго это ещё будет продолжаться…?"
@@ -1360,17 +1360,17 @@ translate russian strings:
     old "Oh no, we're too late!{#ch6_1429_th_001}"
     new "Ах, мы опоздали!"
 
-    old "She's truly a queen. She sees all that just by looking at the market."
-    new "Настоящая королева. Она и по одному рынку умудряется так много понять."
+    old "That's a queen for you. Even at the market she's thinking about her people."
+    new "Вот что значит королева. Даже на рынке о народе думает."
 
-    old "It seems to have cheered her up. Whether the food had anything to do with it, I have no idea."
-    new "Похоже, ей и правда стало веселее. Только не знаю, благодаря ли еде это."
+    old "She seems to have cheered up. No idea if it was the food, though."
+    new "Вроде повеселела. Хотя уж не знаю, в еде ли дело."
 
     old "What am I going to do…? If I confess that I took the princess out without permission and wandered around town with her all day, Louise will punish me for sure."
     new "Что же делать… Если признаться, что я самовольно увёл принцессу и весь день бродил с ней по городу, Луиза точно меня накажет."
 
-    old "But if I go back now, Louise will beat me to death for making her act on her honest feelings."
-    new "Но если я сейчас вернусь, Луиза всё равно забьёт меня до смерти за то, что поддалась своим искренним чувствам."
+    old "But if I go back now and Louise lets her true feelings show, she'll probably beat me to death…"
+    new "Вот только если я сейчас вернусь и Луиза даст волю своим чувствам, она меня, пожалуй, до смерти забьёт…"
 
     old "Ugh! Being stared at by the princess with such a look… the guilt really gets to me!"
     new "Ай! Когда принцесса так на меня смотрит — меня так и мучает совесть!"

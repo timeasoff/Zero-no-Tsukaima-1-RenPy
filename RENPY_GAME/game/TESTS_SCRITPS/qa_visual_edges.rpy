@@ -110,12 +110,12 @@ testsuite qa_map_edges:
         assert eval (len(renpy.get_screen("sprite_choice_screen").scope["choices"]) == 4)
         click "Theatre"
         skip until screen "choice" timeout 45.0
-        click "It'd be rude to disturb her"
+        click "I'd hate to interrupt her."
         advance until screen "sprite_choice_screen" timeout 45.0
         assert eval (len(renpy.get_screen("sprite_choice_screen").scope["choices"]) == 3)
         click "Castle entrance"
         skip until screen "choice" timeout 45.0
-        click "Why don't you ask Louise?"
+        click "Why not ask Louise to teach you?"
         advance until "Hah… practice again today." timeout 60.0
         assert eval (store.ch5_4_seen == {"a", "b", "c"})
 
@@ -127,7 +127,7 @@ testsuite qa_map_edges:
         $ qa_art_capture("map335")
         click "To the theater (stage)"
         skip until screen "choice" timeout 45.0
-        click "I was worried about Kirche."
+        click "I was worried about you."
         advance until screen "sprite_choice_screen" timeout 60.0
         assert eval (store.ch5_6_seen == {1408})
         assert eval (len(renpy.get_screen("sprite_choice_screen").scope["choices"]) == 4)

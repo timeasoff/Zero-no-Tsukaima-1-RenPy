@@ -9,7 +9,7 @@ label ch6:
     # Source scene 344
     th "It has been several days since the play ended. We still haven't found any clues about the bomber.{#ch6_344_th_001}"
     # JA: （演劇が終わってから、かれこれ数日。爆弾使いの手がかりは依然として、得られなかった）
-    th "We've kept investigating, but we haven't found any promising information. Louise is getting grumpier, too…{#ch6_344_th_002}"
+    th "We're still asking around, but so far we've got nothing to go on. Louise is getting grumpier by the day…{#ch6_344_th_002}"
     # JA: （調査は続けてるんだけど、どうにも有力な情報を得られない。ルイズも機嫌が悪くなってる……）
     th "How long is this going to go on…?{#ch6_344_th_003}"
     # JA: （しかし、いつまでこの状態が続くんだろう……）
@@ -28,15 +28,15 @@ label ch6:
     # JA[7297]: はー、足が棒になっちゃったわ……。
     $ show_sprites(("si 1",))
     voice "ch6_si_001"
-    si "Welcome back, Miss Vallière, Saito-san. How did the inquiries go?{#ch6_si_001}"
+    si "Welcome back, Miss Vallière, Saito-san. Did you learn anything from asking around?{#ch6_si_001}"
     # JA[15152]: おかえりなさいませ、 ミス・ヴァリエール、サイトさん。 聞き込みの方はいかがでした？
     $ show_sprites(("si 1", "s 2 sad"))
     voice "ch6_s_002"
-    s "Absolutely terrible. We didn't find a single clue.{#ch6_s_002}"
+    s "No luck at all. Not a single lead.{#ch6_s_002}"
     # JA[13379]: ぜーんぜんだめ。 なーんも手がかりなし。
     $ show_sprites(("l 1", "s 2 sad"))
     voice "ch6_l_002"
-    l "What are we supposed to do? We can't just end this by saying, ‘The investigation went nowhere.’{#ch6_l_002}"
+    l "What are we going to do? We can't just tell her we got nowhere and leave it at that.{#ch6_l_002}"
     # JA[7298]: どうしたものなのかしらね。 このまま、『捜査が進みませんでした』で、 終わるわけにはいかないわ。
     $ show_sprites(("l 1", "s 2"))
     voice "ch6_s_003"
@@ -62,7 +62,7 @@ label ch6:
     l "Soldiers?{#ch6_l_005}"
     # JA[7301]: 兵士が？
     voice "ch6_m_002"
-    m "Yes. Quite a few of them are going around, separate from the usual city guard patrols.{#ch6_m_002}"
+    m "Yes, quite a few of them. And that's on top of the usual city guard patrols.{#ch6_m_002}"
     # JA[4160]: ええ。 街の警備とは別に、けっこうな人数が見て 回ってるの。
     $ show_sprites(("l 3", "m 1"))
     voice "ch6_l_006"
@@ -78,7 +78,7 @@ label ch6:
     # JA[1541]: おそらく何かあったんだとは思うけど、 それが爆弾使いの件とは限らないんじゃ ないかな。
     $ show_sprites(("g 1", "s 2 angry"))
     voice "ch6_s_004"
-    s "So something happened serious enough to rival the bomber incident?{#ch6_s_004}"
+    s "You mean something as serious as the bombings has happened?{#ch6_s_004}"
     # JA[13381]: 爆弾使いの件にならぶほどの、 事態が起きたってことか。
     voice "ch6_g_004"
     g "Most likely.{#ch6_g_004}"
@@ -101,7 +101,7 @@ label ch6:
     # JA[3825]: ええ。 ついでに、兵士が街をうろついてる理由も 聞いてきたわ。
     $ show_sprites(("l 3", "k 1 happy"))
     voice "ch6_l_008"
-    l "So what exactly is the reason they're patrolling?{#ch6_l_008}"
+    l "So what's behind all these patrols?{#ch6_l_008}"
     # JA[7304]: それで、兵士が見回ってる事情って いったいなに？
     $ show_sprites(("l 3", "k 1"))
     voice "ch6_k_002"
@@ -139,7 +139,7 @@ label ch6:
         "The innkeeper's voice changed!?":
             jump ch6_s346
             # JA: 宿屋の親父が声変わり！？
-        "Who is Miss ‘It-is-I’!?":
+        "Who's Miss 'It Is I'?!":
             jump ch6_s347
             # JA: ワタクシさんって誰！？
 
@@ -159,7 +159,7 @@ label ch6_s345:
     # JA[3827]: どうしてこんなところに、 女王陛下がいらっしゃるの！？
     $ show_sprites(("l 3 angry", "k 1 angry"))
     voice "ch6_l_010"
-    l "We have to welcome her, no matter what!{#ch6_l_010}"
+    l "W-well, we'd better let her in!{#ch6_l_010}"
     # JA[7306]: と、とにかくお迎えしないと！
     play sound sfx_0057
     $ ps2_wait_se0()
@@ -173,7 +173,7 @@ label ch6_s346:
     # JA[13386]: 宿屋の親父、いつそんな可愛い声に！？
     $ show_sprites(("l 1 angry", "s 4 sad"))
     voice "ch6_l_011"
-    l "Idiot! Of course not! No matter how you listen, that's NOT the princess!{#ch6_l_011}"
+    l "Idiot! Of course it's not him! That's obviously the princess!{#ch6_l_011}"
     # JA[7307]: ばかっ！ そんなわけないでしょ！ どう聞いても姫さまじゃないの！
     $ tndl(-30)  # TNDL events_full L161 (sc 346, ch6_l_011)
     $ show_sprites(("l 1 angry", "s 2 sad"))
@@ -182,7 +182,7 @@ label ch6_s346:
     # JA[13387]: じょ、冗談だよ。
     $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch6_l_012"
-    l "W-we have to welcome her, no matter what!{#ch6_l_012}"
+    l "W-we'd better let her in!{#ch6_l_012}"
     # JA[7308]: と、とにかく、お迎えしないと！
     play sound sfx_0057
     $ ps2_wait_se0()
@@ -192,11 +192,11 @@ label ch6_s347:
     # Source scene 347
     $ show_sprites(("si 1", "s 4 happy"))
     voice "ch6_s_011"
-    s "Who is this ‘It-is-I’ person behind the door!?{#ch6_s_011}"
+    s "Who's this Miss 'It Is I' at the door?!{#ch6_s_011}"
     # JA[13388]: ドアの向こうにいる、ワタクシさんって誰！？
     $ show_sprites(("l 1 angry", "s 4 happy"))
     voice "ch6_l_013"
-    l "Who are you talking about!? No matter how you listen, that is NOT the princess's voice! You really are a hopeless familiar!{#ch6_l_013}"
+    l "Who on earth is that?! That's clearly the princess's voice! Honestly, what a stupid familiar!{#ch6_l_013}"
     # JA[7309]: どこの誰よ、それ！ どう聞いても姫さまのお声じゃないの！ ほんっとにバカ使い魔ね！
     $ tndl(-30)  # TNDL events_full L184 (sc 347, ch6_l_013)
     $ show_sprites(("l 1 angry", "s 2 sad"))
@@ -215,14 +215,14 @@ label ch6_s348:
     # JA[735]: ごきげんよう、皆さん。
     $ show_sprites(("l 1 sad", "h 2"))
     voice "ch6_l_014"
-    l "Good day… Your Highness, why are you here!? Is everything all right at the palace!?{#ch6_l_014}"
+    l "Good day… Wait, Your Majesty, what are you doing here?! Is everything all right at the palace?!{#ch6_l_014}"
     # JA[7310]: ごきげんよう……って、 姫さま、なぜこのような所に！？ 王宮の方はよろしいのですか！？
     voice "ch6_h_003"
     h "I slipped away because I had something I absolutely had to tell you all.{#ch6_h_003}"
     # JA[736]: 皆さんにどうしても伝えなければならない 用事があって、抜け出してきたのです。
     $ show_sprites(("t 1 sad", "h 2"))
     voice "ch6_t_003"
-    t "The soldiers are looking for Her Majesty.{#ch6_t_003}"
+    t "The soldiers are looking for you, Your Majesty.{#ch6_t_003}"
     # JA[15804]: 兵士達が、陛下を捜してる。
     $ show_sprites(("g 1 shy", "h 2"))
     voice "ch6_g_005"
@@ -233,15 +233,15 @@ label ch6_s348:
     $ ps2_wait_se0()
     $ show_sprites(("g 1 sad", "m 1 angry"))
     voice "ch6_m_003"
-    m "Save your daydreams for when you're asleep.{#ch6_m_003}"
+    m "Save the nonsense for when you're talking in your sleep.{#ch6_m_003}"
     # JA[4161]: 寝言は寝てから。
     $ show_sprites(("s 2",))
     voice "ch6_s_013"
-    s "B-but Your Highness, what could possibly be so important that you left the palace?{#ch6_s_013}"
+    s "B-but Your Majesty, what was so important you had to sneak out of the palace?{#ch6_s_013}"
     # JA[13390]: で、でもお姫さま、 王宮を抜け出して来るなんて、 いったいどんな用件なんですか？
     $ show_sprites(("s 2", "h 2"))
     voice "ch6_h_004"
-    h "It is nothing less than this: I would like you to hide me for a while.{#ch6_h_004}"
+    h "I have a favor to ask. I'd like you to hide me for a while.{#ch6_h_004}"
     # JA[737]: 用件というのは、ほかでもありません。 しばらくの間、 わたくしをかくまってほしいのです。
     $ show_sprites(("s 2 angry", "h 2"))
     voice "ch6_s_014"
@@ -253,7 +253,7 @@ label ch6_s348:
     # JA[7311]: ちょ、ちょっと待ってください。 かくまうって、それこそいったいどうして！？
     $ show_sprites(("l 1", "h 2"))
     voice "ch6_l_016"
-    l "Please forgive me, Your Highness. Could you tell us what happened?{#ch6_l_016}"
+    l "Forgive me, Your Majesty. Could you tell us exactly what happened?{#ch6_l_016}"
     # JA[7312]: すみません、姫さま。 詳しい話をお聞かせいただけますでしょうか。
     voice "ch6_h_005"
     h "Of course. I shall explain everything now.{#ch6_h_005}"
@@ -266,7 +266,7 @@ label ch6_s349:
     $ fade_fx("room_bed_evening", new_music="t27")
     $ show_sprites(("h 2 sad",))
     voice "ch6_h_006"
-    h "As for the investigation into the bombing incidents I asked you to conduct…{#ch6_h_006}"
+    h "It's about the bombings I asked you to investigate…{#ch6_h_006}"
     # JA[739]: あなたがたにお願いした、 爆破事件の調査なのですけれど……。
     $ show_sprites(("l 1 sad", "h 2 sad"))
     voice "ch6_l_017"
@@ -277,7 +277,7 @@ label ch6_s349:
     h "I am aware of that. I did not come here to reprimand you.{#ch6_h_007}"
     # JA[740]: それは承知しています。 あなたがたをとがめるために 来たのではありません。
     voice "ch6_h_008"
-    h "After examining the reports on each incident, we discovered what appears to be a new fact.{#ch6_h_008}"
+    h "We've been going over the reports on each bombing ourselves, and I believe we've discovered something new.{#ch6_h_008}"
     # JA[741]: 各事件の報告を元に、こちらでも検討した結果、 新たな事実と思われるものを発見したのです。
     $ show_sprites(("s 1", "h 2"))
     voice "ch6_s_015"
@@ -311,7 +311,7 @@ label ch6_s349:
     # JA[7315]: 爆破現場は、城の周辺に集中してる……？
     $ show_sprites(("l 1", "k 1 sad"))
     voice "ch6_k_006"
-    k "‘Concentrated’ doesn't begin to describe it. The order is random, but they seem to form a ring around the palace.{#ch6_k_006}"
+    k "More than that. They didn't happen in any particular order, but they seem to form a ring around the palace.{#ch6_k_006}"
     # JA[3830]: 集中してるどころじゃないわよ。 順番はバラバラだけど、 城を取り囲むような場所で起きてる感じね。
     $ show_sprites(("m 1", "k 1 sad"))
     voice "ch6_m_004"
@@ -326,7 +326,7 @@ label ch6_s349:
     g "But even if that is true, what would it mean?{#ch6_g_007}"
     # JA[1545]: でも、そうだとして、いったい何の意味が？
     voice "ch6_h_012"
-    h "We cannot leave the places damaged by the bombings as they are. We will clear away the rubble and carry out repairs, but…{#ch6_h_012}"
+    h "We can't simply leave the damage as it is. We have to clear the rubble and rebuild, but…{#ch6_h_012}"
     # JA[745]: 爆破で壊された箇所を、そのままにして おくわけにはまいりません。 瓦礫を片づけ、修復工事を行うのですが……。
     $ show_sprites(("g 1 angry", "h 2 sad"))
     voice "ch6_h_013"
@@ -334,20 +334,20 @@ label ch6_s349:
     # JA[746]: これだけ修復箇所が多いと、 作業に携わる職人が不足しています。
     $ show_sprites(("g 1 angry", "h 2"))
     voice "ch6_h_014"
-    h "So, to begin the repairs as quickly as possible, we are gathering craftsmen from both inside and outside the country.{#ch6_h_014}"
+    h "So to speed up the repairs, we're recruiting craftsmen from all over the country and from abroad.{#ch6_h_014}"
     # JA[747]: そこで、早急に修復作業をおこなうため、 職人を国の内外から集めているのです。
     $ show_sprites(("s 1",))
     voice "ch6_s_016"
     s "So…{#ch6_s_016}"
     # JA[13393]: つまり……、
     menu:
-        "The culprit was a craftsman who went on a bombing spree to get work?":
+        "Did the bomber need work?":
             jump ch6_s350
             # JA: 仕事を作るために事件を起こした？
-        "The bombings were meant to lure enemy agents here?":
+        "To sneak spies into the country?":
             jump ch6_s351
             # JA: 工作員を誘導するために事件を？
-        "Just a bombing fanatic":
+        "Maybe the culprit just likes blowing things up.":
             jump ch6_s352
             # JA: ただの爆破マニア
 
@@ -355,15 +355,15 @@ label ch6_s350:
     # Source scene 350
     $ show_sprites(("s 3 sad",))
     voice "ch6_s_017"
-    s "So the culprit was a craftsman who went on a bombing spree to get work?{#ch6_s_017}"
+    s "The culprit's a craftsman who set off all those bombs to drum up business?{#ch6_s_017}"
     # JA[13394]: 犯人は職人で、仕事にありつくために、 爆破してまわったってことか？
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch6_l_020"
-    l "That can't be it, can it?{#ch6_l_020}"
+    l "That's not what she means!{#ch6_l_020}"
     # JA[7316]: そうじゃないでしょ？
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch6_l_021"
-    l "They disguised agents as craftsmen and used this plan to infiltrate them into our country. That's what you mean, Your Highness?{#ch6_l_021}"
+    l "It's a plan to smuggle agents into our country disguised as craftsmen. Is that what you mean, Your Majesty?{#ch6_l_021}"
     # JA[7317]: 職人を装って、工作員を我が国に 潜入させる作戦ね。 そういうことでしょうか、姫さま。
     jump ch6_s353
 
@@ -371,7 +371,7 @@ label ch6_s351:
     # Source scene 351
     $ show_sprites(("s 1 angry",))
     voice "ch6_s_018"
-    s "Did they cause the bombings to lure agents posing as craftsmen into the country?{#ch6_s_018}"
+    s "Were the bombings a way to get agents into the country disguised as craftsmen?{#ch6_s_018}"
     # JA[13395]: 職人を装う工作員を誘導させるために、 爆破事件を起こした？
     $ show_sprites(("h 2", "s 1 angry"))
     voice "ch6_h_015"
@@ -380,7 +380,7 @@ label ch6_s351:
     $ tndl(40)  # TNDL events_full L353 (sc 351, ch6_h_015)
     $ show_sprites(("h 2", "k 1"))
     voice "ch6_k_007"
-    k "They set off bombings around the palace in advance, then planned to infiltrate during the repair work… That is the plan, isn't it?{#ch6_k_007}"
+    k "So the idea was to set off bombs around the palace and slip in under cover of the repairs. Is that it?{#ch6_k_007}"
     # JA[3831]: あらかじめ王宮周辺で爆破事件を起こし、 その修復作業に乗じて潜入する……、 そういう手はずなのではないか、ということね。
     jump ch6_s353
 
@@ -388,11 +388,11 @@ label ch6_s352:
     # Source scene 352
     $ show_sprites(("s 3 sad",))
     voice "ch6_s_019"
-    s "The culprit was just a bombing fanatic, wasn't he?{#ch6_s_019}"
+    s "Maybe the culprit just likes blowing things up?{#ch6_s_019}"
     # JA[13396]: 犯人は、ただの爆破マニアだろ？
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch6_l_022"
-    l "How did you come to that conclusion!? You mean there are agents hiding among all the craftsmen hired for the repairs!{#ch6_l_022}"
+    l "How did you get that idea?! She's saying there are spies hiding among all the craftsmen hired for the repairs!{#ch6_l_022}"
     # JA[7318]: なんでそうなるのよっ！ 修復工事のために大量に雇われる職人の中に、 工作員が潜んでるってことでしょ！
     $ tndl(-30)  # TNDL events_full L372 (sc 352, ch6_l_022)
     jump ch6_s353
@@ -427,15 +427,15 @@ label ch6_s353:
     # JA[7321]: ええと……？
     $ show_sprites(("l 1 sad", "h 2"))
     voice "ch6_h_020"
-    h "The influential nobles of our country are the ones who vouch for the craftsmen's identities.{#ch6_h_020}"
+    h "It's our most influential nobles who vouch for these craftsmen.{#ch6_h_020}"
     # JA[753]: 職人の身元を保証しているのは、 我が国の有力貴族達なのです。
     $ show_sprites(("l 1 sad", "h 2 sad"))
     voice "ch6_h_021"
-    h "I do not want to think about it, but… if one of those nobles were to sell out the country, it would be easy to falsify an agent's identity.{#ch6_h_021}"
+    h "I hate to think it, but… if any of those nobles were willing to betray our country, they could easily pass a spy off as a craftsman.{#ch6_h_021}"
     # JA[754]: 考えたくはありませんが……、 もしその貴族の中に国を売る者がいるとしたら。 工作員の身元を偽るのも簡単なことです。
     $ show_sprites(("l 1 angry", "h 2 sad"))
     voice "ch6_l_026"
-    l "No! That would be the grave crime of betraying the country!{#ch6_l_026}"
+    l "No! That's high treason!{#ch6_l_026}"
     # JA[7322]: そんな！ 国を裏切る大罪です！
     voice "ch6_h_022"
     h "But I can think of no other explanation.{#ch6_h_022}"
@@ -471,7 +471,7 @@ label ch6_s353:
     voice "ch6_ha_001"
     ha "I do not really understand, but if everyone says so…{#ch6_ha_001}"
     # JA[2632]: よく分かりませんけど、皆がそう言うなら。
-    t "……{#ch6_t_004}"
+    t "…{#dots}"
     # JA: ……
     $ show_sprites(("k 1", "t 1"))
     voice "ch6_k_008"
@@ -498,7 +498,7 @@ label ch6_s354:
     $ fade_fx("room_bed_night")
     $ show_sprites(("l 1 happy", "s 1 angry"))
     voice "ch6_s_022"
-    s "Wait a minute! What do you mean, ‘so’? Why am I the only one being kicked out of the room!?{#ch6_s_022}"
+    s "Wait! What do you mean, 'so'?! Why am I the only one getting kicked out?!{#ch6_s_022}"
     # JA[13399]: ちょっと待て！ なにが『というわけで』なんだ！？ なんで俺だけ部屋の外に追い出されるんだ！？
     $ show_sprites(("l 3 happy", "s 1 angry"))
     voice "ch6_l_029"
@@ -522,7 +522,7 @@ label ch6_s354:
     # JA[13401]: ああ、そういうことか。 そりゃまあ、しょうがねえな。
     $ show_sprites(("g 1 sad", "s 3 sad"))
     voice "ch6_g_010"
-    g "N-no! This can't be happening! My dream of serving beside Her Majesty and letting her experience my charms…!{#ch6_g_010}"
+    g "N-no! And here I was dreaming of serving at Her Majesty's side and winning her over with my charms…!{#ch6_g_010}"
     # JA[1548]: そ、そんな！ せっかく女王陛下のお側近くにお仕えして、 ぼくの魅力に触れてもらおうという夢がっ！
     $ show_sprites(("g 1 sad", "s 1"))
     voice "ch6_s_025"
@@ -542,7 +542,7 @@ label ch6_s354:
     # JA[7327]: じゃ、おやすみ。
     $ show_sprites(("l 1 happy", "s 3"))
     voice "ch6_s_027"
-    s "Yeah. Don't kick off the futon and catch a chill while you sleep.{#ch6_s_027}"
+    s "Yeah. Don't kick off the covers in your sleep and catch a chill!{#ch6_s_027}"
     # JA[13404]: おう。 フトン蹴飛ばして、寝冷えするなよー。
     $ show_sprites(("l 1 angry", "s 3"))
     voice "ch6_l_032"
@@ -556,20 +556,20 @@ label ch6_s355:
     $ fade_fx("sky", type="cg", new_music="t4")
     play sound sfx_0069
     voice "ch6_s_028"
-    s "Mmm… yawn. Good grief, it's morning already.{#ch6_s_028}"
+    s "Mmm… Aaah… Man, is it morning already?{#ch6_s_028}"
     # JA[13405]: んー……ふああ。 やれやれ、もう朝か。
     # [BG hide][BG +41 (room_bed)][TRANS 1000]
     $ fade_fx("room_bed")
     $ show_sprites(("s 5 sad",))
     voice "ch6_s_029"
-    s "I always wake up early out of habit.{#ch6_s_029}"
+    s "I just can't help waking up early. Force of habit.{#ch6_s_029}"
     # JA[13406]: いつものクセで、どうにも早く目が 覚めちまうな。
     voice "ch6_s_030"
-    s "Where did Guiche get to…?{#ch6_s_030}"
+    s "And Guiche…?{#ch6_s_030}"
     # JA[13407]: ギーシュのやつは……。
     $ show_sprites(("g 3",))
     voice "ch6_g_012"
-    g "Mmm… mumble, mumble.{#ch6_g_012}"
+    g "Mmm… Mmph…{#ch6_g_012}"
     # JA[1550]: うーん……むにゃむにゃ。
     $ show_sprites(("s 5 sad",))
     voice "ch6_s_031"
@@ -586,7 +586,7 @@ label ch6_s355:
     # JA[759]: あの、起きてますか？
     $ show_sprites(("s 5 angry",))
     voice "ch6_s_033"
-    s "Princess?"
+    s "Princess?{#dupmerge_0008}"
     # JA[13410]: お姫さま？
     play sound sfx_0057
     $ ps2_wait_se0()
@@ -601,7 +601,7 @@ label ch6_s355:
     # JA[13411]: は、はい。 早起きなもんで。
     $ show_sprites(("h 5 happy", "s 5 sad"))
     voice "ch6_s_035"
-    s "What brings you out so early, Princess?{#ch6_s_035}"
+    s "What brings you here so early, Your Majesty?{#ch6_s_035}"
     # JA[13412]: お姫さまこそ、どうしたんですかこんな早く。
     $ show_sprites(("h 5", "s 5 sad"))
     voice "ch6_h_028"
@@ -612,10 +612,10 @@ label ch6_s355:
     # JA[13413]: はい？
     $ show_sprites(("h 5", "s 6 sad"))
     voice "ch6_s_037"
-    s "U-um, it is dangerous to go outside in our current situation, so you should probably give up on the walk…{#ch6_s_037}"
+    s "U-um, it's dangerous to go out right now. Maybe you'd better put off that walk…{#ch6_s_037}"
     # JA[13414]: あ、あのー、今の状況で外に出るのは 危険ですし、散歩は控えた方が……。
     voice "ch6_s_038"
-    s "A-and if something happens, I'll have to explain to Louise…{#ch6_s_038}"
+    s "A-and if anything happens, Louise will…{#ch6_s_038}"
     # JA[13415]: そ、それに何かあったら、俺がルイズに……。
     $ show_sprites(("h 5 happy", "s 6 sad"))
     voice "ch6_h_029"

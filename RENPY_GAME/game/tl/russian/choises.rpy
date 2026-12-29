@@ -1280,13 +1280,13 @@ translate russian strings:
     new "Не знаю."
 
     old "I meant all of it!{#ch5_11_c002}"
-    new "Я всё это имел в виду!"
+    new "Я говорил совершенно серьёзно!"
 
     old "What about you, Tabitha?{#ch5_11_c003}"
     new "А ты, Табита?"
 
     old "A picture of a pet?{#ch5_11_c004}"
-    new "Фотография домашнего питомца?"
+    new "Может, снимок твоего питомца?"
 
     old "A picture of her boyfriend?{#ch5_11_c005}"
     new "Фотография её парня?"
@@ -1297,7 +1297,7 @@ translate russian strings:
     old "I meant it.{#ch5_11_c007}"
     new "Я говорил серьёзно."
 
-    old "It was not just acting.{#ch5_11_c008}"
+    old "I wasn't just acting.{#ch5_11_c008}"
     new "Это были не просто слова из пьесы."
 
 
@@ -1314,50 +1314,50 @@ translate russian strings:
     new "В гостиницу"
 
 
-    old "I was worried about Kirche.{#ch5_6_c1409}"
-    new "Я переживал за Кирхе."
+    old "I was worried about you.{#ch5_6_c1409}"
+    new "Я за тебя переживал."
 
     old "I wasn't worried at all.{#ch5_6_c1410}"
     new "Я вовсе не переживал."
 
-    old "Was that so?{#ch5_6_c1411}"
-    new "Это правда?"
+    old "Did you really?{#ch5_6_c1411}"
+    new "Разве?"
 
     old "Confront Guiche{#ch5_6_c1414}"
-    new "Уличить Гиша"
+    new "Потребовать объяснений от Гиша"
 
     old "Confront Louise{#ch5_6_c1415}"
-    new "Уличить Луизу"
+    new "Потребовать объяснений от Луизы"
 
     old "Throw a rock{#ch5_6_c1416}"
     new "Бросить камень"
 
-    old "I'd love to try Montmon's cooking{#ch5_6_c1419}"
-    new "Хочу попробовать кушанье Монмона"
+    old "I'd love to try your cooking, Monmon{#ch5_6_c1419}"
+    new "Хочу попробовать, как ты готовишь, Монмон"
 
     old "What's your specialty?"
-    new "Что твоё фирменное блюдо?"
+    new "А какое у тебя фирменное блюдо?"
 
     old "Can you actually make something edible?{#ch5_6_c1421}"
     new "Ты вообще можешь приготовить что-то съедобное?"
 
-    old "Topic: the weather{#ch5_6_c1424}"
-    new "Тема: погода"
+    old "Talk about the weather{#ch5_6_c1424}"
+    new "Поговорить о погоде"
 
-    old "Topic: the familiar{#ch5_6_c1425}"
-    new "Тема: фамильяр"
+    old "Ask about her familiar{#ch5_6_c1425}"
+    new "Спросить о её фамильяре"
 
-    old "Topic: books{#ch5_6_c1426}"
-    new "Тема: книги"
+    old "Talk about books{#ch5_6_c1426}"
+    new "Поговорить о книгах"
 
-    old "I meant it...{#ch5_7_c1135}"
+    old "I meant it…{#ch5_7_c1135}"
     new "Я ведь не притворялся…"
 
     old "It was only a play!{#ch5_7_c1136}"
     new "Это была всего лишь роль!"
 
-    old "Change the subject{#ch5_7_c1137}"
-    new "Перевести разговор"
+    old "Dodge the question{#ch5_7_c1137}"
+    new "Уклониться от ответа"
 
     old "Maybe I was serious?"
     new "Может, я говорил серьёзно?"
@@ -1368,8 +1368,8 @@ translate russian strings:
     old "Laugh it off{#ch5_7_c1142}"
     new "Отшутиться"
 
-    old "Maybe I really meant it…{#ch5_8_c1145}"
-    new "Может, я и правда это имел в виду…{#ch5_8_c1145}"
+    old "I really meant it…{#ch5_8_c1145}"
+    new "Я и правда говорил серьёзно…{#ch5_8_c1145}"
 
     old "It was only a play!{#ch5_8_c1146}"
     new "Это была просто роль!{#ch5_8_c1146}"
@@ -1377,20 +1377,20 @@ translate russian strings:
     old "Laugh it off{#ch5_8_c1147}"
     new "Отшутиться{#ch5_8_c1147}"
 
-    old "Maybe I really meant it{#ch5_8_c1150}"
-    new "Может, я и правда это имел в виду{#ch5_8_c1150}"
+    old "Maybe I really meant it?{#ch5_8_c1150}"
+    new "А может, я и правда говорил серьёзно?{#ch5_8_c1150}"
 
     old "It was only a play!{#ch5_8_c1151}"
     new "Это была просто роль!{#ch5_8_c1151}"
 
-    old "Laugh it off{#ch5_8_c1152}"
-    new "Отшутиться{#ch5_8_c1152}"
+    old "Dodge the question{#ch5_8_c1152}"
+    new "Уклониться от ответа{#ch5_8_c1152}"
 
     old "I really meant it.{#ch5_9_c1155}"
     new "Я и правда говорил это всерьёз."
 
-    old "It was only a play!{#ch5_9_c1156}"
-    new "Это была просто игра!"
+    old "Of course I was acting!{#ch5_9_c1156}"
+    new "Конечно, я просто играл роль!"
 
     old "Laugh it off{#ch5_9_c1157}"
     new "Отшутиться"
@@ -1398,11 +1398,11 @@ translate russian strings:
     old "I really meant it.{#ch5_9_c1160}"
     new "Я и правда говорил это всерьёз."
 
-    old "I am sorry.{#ch5_9_c1161}"
-    new "Прости."
+    old "I'm sorry.{#ch5_9_c1161}"
+    new "Простите."
 
-    old "Laugh it off{#ch5_9_c1162}"
-    new "Отшутиться"
+    old "Dodge the question{#ch5_9_c1162}"
+    new "Уйти от ответа"
 
     old "I think it's great!"
     new "По-моему, здорово!"
@@ -2371,44 +2371,44 @@ translate russian strings:
     old "Well, you're right."
     new "Что ж, пожалуй, да."
 
-    old "It's no use telling me that."
-    new "Да не говори мне этого!"
+    old "What am I supposed to do about it?!"
+    new "А я-то тут при чём?!"
 
     old "I wonder what book she's reading?"
     new "Какую же книгу она читает?"
 
-    old "It'd be rude to disturb her"
-    new "Мешать ей читать нехорошо"
+    old "I'd hate to interrupt her."
+    new "Не буду мешать ей читать."
 
-    old "Let me play a prank"
-    new "Давайте пошутим"
+    old "Play a trick on her"
+    new "Подшутить над ней"
 
-    old "A girl's value isn't in her dancing!"
-    new "Ценность девушки не в танцах!"
+    old "There's more to a girl than dancing!"
+    new "Разве в девушке главное то, как она танцует?!"
 
-    old "Why don't you ask Louise?"
-    new "Спроси у Луизы?"
+    old "Why not ask Louise to teach you?"
+    new "Может, попросишь Луизу научить тебя?"
 
-    old "Haruna has her own good points!"
-    new "У Харуны есть свои достоинства!"
+    old "You have your own strengths, Haruna!"
+    new "У тебя свои достоинства, Харуна!"
 
-    old "A-a bother, you say…"
-    new "М-морока, говоришь…"
+    old "A-a hassle?!"
+    new "М-морока?!"
 
-    old "Hey, come back to rehearsal"
-    new "Ну, возвращайся"
+    old "Come back to rehearsal, will you?"
+    new "Ну, возвращайся на репетицию."
 
-    old "I want to slack off too, but…"
-    new "Я бы тоже бездельничал, но…"
+    old "I'd love to skip rehearsal too, but…"
+    new "Я бы тоже прогулял репетицию, но…"
 
-    old "It's just your imagination"
-    new "Это всё выдумки"
+    old "You're imagining things."
+    new "Тебе показалось."
 
     old "Don't worry about it!"
     new "Не беспокойся!"
 
-    old "It's always like that, isn't it?"
-    new "Всегда так, правда?"
+    old "Isn't that how I always treat you?"
+    new "А разве я когда-нибудь вёл себя иначе?"
 
     old "What a horrible story"
     new "Ужасная история."
@@ -2443,24 +2443,24 @@ translate russian strings:
     old "The innkeeper's voice changed!?"
     new "У трактирщика голос изменился!?"
 
-    old "Who is Miss ‘It-is-I’!?"
-    new "Кто такая «Это я»!?"
+    old "Who's Miss 'It Is I'?!"
+    new "Кто такая мадемуазель «Это я»?!"
 
-    old "The culprit was a craftsman who went on a bombing spree to get work?"
-    new "Преступник был ремесленником и устроил взрывы, чтобы получить работу?"
+    old "Did the bomber need work?"
+    new "Бомбисту нужна была работа?"
 
-    old "The bombings were meant to lure enemy agents here?"
-    new "Взрывы устроили, чтобы заманить сюда вражеских агентов?"
+    old "To sneak spies into the country?"
+    new "Чтобы переправить в страну шпионов?"
 
-    old "Just a bombing fanatic"
-    new "Просто фанат взрывов"
+    old "Maybe the culprit just likes blowing things up."
+    new "Может, ему просто нравится всё взрывать."
 
 
     old "Down a back street"
     new "По переулку"
 
     old "Along the highway"
-    new "По шоссе"
+    new "По тракту"
 
     old "On the main street"
     new "По главной улице"
@@ -2523,9 +2523,9 @@ translate russian strings:
     new "Я не виноват!"
 
     old "I have no regrets about my date with the princess!"
-    new "Я ни о чём не жалею после свидания с принцессой!"
+    new "Я не жалею, что сходил на свидание с принцессой!"
 
-    old "I went to see how things were in town..."
+    old "I went to see how things were in town…"
     new "Я ходил посмотреть, как там в городе…"
 
     old "I'll buy it for you"

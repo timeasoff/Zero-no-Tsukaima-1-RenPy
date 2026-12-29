@@ -113,7 +113,7 @@ testsuite qa_edge_images:
         assert eval (store._fx_bg_name == "room_empty_night")
         run Jump("ch5_7_r1_louise")
         advance until screen "choice" timeout 40.0
-        click "I meant it"
+        click "I meant it…"
         pause 0.4
         assert eval (store._fx_bg_name == "theatre_inside" and len(store._sprite_slots) == 1)
         advance until "N-no, it was nothing!" timeout 20.0
@@ -127,28 +127,28 @@ testsuite qa_edge_images:
         assert eval (store._fx_bg_name == "room_table_night")
         run Jump("ch5_7_r1_louise")
         advance until screen "choice" timeout 40.0
-        click "It was only a play"
+        click "It was only a play!"
         pause 0.4
         assert eval (store._fx_bg_name == "theatre_inside" and len(store._sprite_slots) == 1)
         advance until "It is a relief that it worked out" timeout 20.0
         assert eval (store._fx_bg_name == "room_table_night")
         run Jump("ch5_7_r1_louise")
         advance until screen "choice" timeout 40.0
-        click "Change the subject"
+        click "Dodge the question"
         pause 0.4
         assert eval (store._fx_bg_name == "theatre_inside" and len(store._sprite_slots) == 1)
         advance until "It is a relief that it worked out" timeout 20.0
         assert eval (store._fx_bg_name == "room_table_night")
         run Jump("ch5_7_r4_siesta")
         advance until screen "choice" timeout 40.0
-        click "Maybe I was serious"
+        click "Maybe I was serious?"
         pause 0.4
         assert eval (store._fx_bg_name == "theatre_inside" and len(store._sprite_slots) == 1)
         advance until "It is a relief that it worked out" timeout 20.0
         assert eval (store._fx_bg_name == "room_table_night")
         run Jump("ch5_7_r4_siesta")
         advance until screen "choice" timeout 40.0
-        click "It was only acting"
+        click "It was only acting!"
         pause 0.4
         assert eval (store._fx_bg_name == "theatre_inside" and len(store._sprite_slots) == 1)
         advance until "It is a relief that it worked out" timeout 20.0
@@ -177,12 +177,12 @@ testsuite qa_edge_images:
         assert eval (store._fx_bg_name == "ha_zero" and not store._sprite_slots)
         run Jump("ch5_8_r2_kirche")
         advance until screen "choice" timeout 40.0
-        click "Maybe I really meant it"
+        click "I really meant it…"
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_8_r2_kirche")
         advance until screen "choice" timeout 40.0
-        click "It was only a play"
+        click "It was only a play!"
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_8_r2_kirche")
@@ -192,27 +192,27 @@ testsuite qa_edge_images:
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_8_r3_tabitha")
         advance until screen "choice" timeout 40.0
-        click "Maybe I really meant it"
+        click "Maybe I really meant it?"
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_8_r3_tabitha")
         advance until screen "choice" timeout 40.0
-        click "It was only a play"
+        click "It was only a play!"
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_8_r3_tabitha")
         advance until screen "choice" timeout 40.0
-        click "Laugh it off"
+        click "Dodge the question"
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_9_r6_haruna")
         advance until screen "choice" timeout 40.0
-        click "I really meant it"
+        click "I really meant it."
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_9_r6_haruna")
         advance until screen "choice" timeout 40.0
-        click "It was only a play"
+        click "Of course I was acting!"
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_9_r6_haruna")
@@ -222,17 +222,17 @@ testsuite qa_edge_images:
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_9_r5_henrietta")
         advance until screen "choice" timeout 40.0
-        click "I really meant it"
+        click "I really meant it."
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_9_r5_henrietta")
         advance until screen "choice" timeout 40.0
-        click "I am sorry"
+        click "I'm sorry."
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
         run Jump("ch5_9_r5_henrietta")
         advance until screen "choice" timeout 40.0
-        click "Laugh it off"
+        click "Dodge the question"
         advance until "It is a relief that it worked out" timeout 30.0
         assert eval (store._fx_bg_name == "room_table_night" and len(store._sprite_slots) == 1)
 

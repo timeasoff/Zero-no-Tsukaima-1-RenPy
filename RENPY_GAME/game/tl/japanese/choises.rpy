@@ -1297,7 +1297,7 @@ translate japanese strings:
     old "I meant it.{#ch5_11_c007}"
     new "本気です"
 
-    old "It was not just acting.{#ch5_11_c008}"
+    old "I wasn't just acting.{#ch5_11_c008}"
     new "ただの芝居ではありません"
 
 
@@ -1314,13 +1314,13 @@ translate japanese strings:
     new "宿"
 
 
-    old "I was worried about Kirche.{#ch5_6_c1409}"
+    old "I was worried about you.{#ch5_6_c1409}"
     new "心配したんだぞ"
 
     old "I wasn't worried at all.{#ch5_6_c1410}"
     new "心配なんかしてなかったよ"
 
-    old "Was that so?{#ch5_6_c1411}"
+    old "Did you really?{#ch5_6_c1411}"
     new "そうだっけ？"
 
     old "Confront Guiche{#ch5_6_c1414}"
@@ -1332,7 +1332,7 @@ translate japanese strings:
     old "Throw a rock{#ch5_6_c1416}"
     new "石を投げる"
 
-    old "I'd love to try Montmon's cooking{#ch5_6_c1419}"
+    old "I'd love to try your cooking, Monmon{#ch5_6_c1419}"
     new "手料理を食べさせて欲しいな"
 
     old "What's your specialty?"
@@ -1341,22 +1341,22 @@ translate japanese strings:
     old "Can you actually make something edible?{#ch5_6_c1421}"
     new "食べられるモノを作れるの？"
 
-    old "Topic: the weather{#ch5_6_c1424}"
+    old "Talk about the weather{#ch5_6_c1424}"
     new "天気の話題"
 
-    old "Topic: the familiar{#ch5_6_c1425}"
+    old "Ask about her familiar{#ch5_6_c1425}"
     new "使い魔の話題"
 
-    old "Topic: books{#ch5_6_c1426}"
+    old "Talk about books{#ch5_6_c1426}"
     new "本の話題"
 
-    old "I meant it...{#ch5_7_c1135}"
+    old "I meant it…{#ch5_7_c1135}"
     new "本気だったのに……"
 
     old "It was only a play!{#ch5_7_c1136}"
     new "お芝居だって！"
 
-    old "Change the subject{#ch5_7_c1137}"
+    old "Dodge the question{#ch5_7_c1137}"
     new "誤魔化す"
 
     old "Maybe I was serious?"
@@ -1368,7 +1368,7 @@ translate japanese strings:
     old "Laugh it off{#ch5_7_c1142}"
     new "笑って逃げる"
 
-    old "Maybe I really meant it…{#ch5_8_c1145}"
+    old "I really meant it…{#ch5_8_c1145}"
     new "実は本気だった……"
 
     old "It was only a play!{#ch5_8_c1146}"
@@ -1377,19 +1377,19 @@ translate japanese strings:
     old "Laugh it off{#ch5_8_c1147}"
     new "笑って誤魔化す"
 
-    old "Maybe I really meant it{#ch5_8_c1150}"
+    old "Maybe I really meant it?{#ch5_8_c1150}"
     new "実は本気かも？"
 
     old "It was only a play!{#ch5_8_c1151}"
     new "お芝居だから"
 
-    old "Laugh it off{#ch5_8_c1152}"
+    old "Dodge the question{#ch5_8_c1152}"
     new "誤魔化す"
 
     old "I really meant it.{#ch5_9_c1155}"
     new "十分、本気です"
 
-    old "It was only a play!{#ch5_9_c1156}"
+    old "Of course I was acting!{#ch5_9_c1156}"
     new "もちろんお芝居だよ"
 
     old "Laugh it off{#ch5_9_c1157}"
@@ -1398,10 +1398,10 @@ translate japanese strings:
     old "I really meant it.{#ch5_9_c1160}"
     new "本気でしたから"
 
-    old "I am sorry.{#ch5_9_c1161}"
+    old "I'm sorry.{#ch5_9_c1161}"
     new "すいませんでした"
 
-    old "Laugh it off{#ch5_9_c1162}"
+    old "Dodge the question{#ch5_9_c1162}"
     new "誤魔化す"
 
     old "I think it's great!"
@@ -2371,43 +2371,43 @@ translate japanese strings:
     old "Well, you're right."
     new "まあ、そうですね"
 
-    old "It's no use telling me that."
+    old "What am I supposed to do about it?!"
     new "俺に言われても困る！"
 
     old "I wonder what book she's reading?"
     new "どんな本を読んでるんだろう？"
 
-    old "It'd be rude to disturb her"
+    old "I'd hate to interrupt her."
     new "邪魔をしたら悪いな"
 
-    old "Let me play a prank"
+    old "Play a trick on her"
     new "いたずらしてみよう"
 
-    old "A girl's value isn't in her dancing!"
+    old "There's more to a girl than dancing!"
     new "女の子の価値はダンスじゃない！"
 
-    old "Why don't you ask Louise?"
+    old "Why not ask Louise to teach you?"
     new "ルイズに教えてもらえば？"
 
-    old "Haruna has her own good points!"
+    old "You have your own strengths, Haruna!"
     new "春奈には春奈の良さがある！"
 
-    old "A-a bother, you say…"
+    old "A-a hassle?!"
     new "め、面倒くさいって"
 
-    old "Hey, come back to rehearsal"
+    old "Come back to rehearsal, will you?"
     new "なあ、戻ってこいよ"
 
-    old "I want to slack off too, but…"
+    old "I'd love to skip rehearsal too, but…"
     new "俺もサボりたいけどさ"
 
-    old "It's just your imagination"
+    old "You're imagining things."
     new "気のせいだって"
 
     old "Don't worry about it!"
     new "気にするな"
 
-    old "It's always like that, isn't it?"
+    old "Isn't that how I always treat you?"
     new "いつものことだろ？"
 
     old "What a horrible story"
@@ -2443,16 +2443,16 @@ translate japanese strings:
     old "The innkeeper's voice changed!?"
     new "宿屋の親父が声変わり！？"
 
-    old "Who is Miss ‘It-is-I’!?"
+    old "Who's Miss 'It Is I'?!"
     new "ワタクシさんって誰！？"
 
-    old "The culprit was a craftsman who went on a bombing spree to get work?"
+    old "Did the bomber need work?"
     new "仕事を作るために事件を起こした？"
 
-    old "The bombings were meant to lure enemy agents here?"
+    old "To sneak spies into the country?"
     new "工作員を誘導するために事件を？"
 
-    old "Just a bombing fanatic"
+    old "Maybe the culprit just likes blowing things up."
     new "ただの爆破マニア"
 
 
@@ -2525,7 +2525,7 @@ translate japanese strings:
     old "I have no regrets about my date with the princess!"
     new "お姫さまとのデートに悔いなし！"
 
-    old "I went to see how things were in town..."
+    old "I went to see how things were in town…"
     new "街の様子を見てきたんだが……"
 
     old "I'll buy it for you"

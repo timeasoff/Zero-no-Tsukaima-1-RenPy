@@ -20,12 +20,12 @@ label ch6_2:
     s "Hm?{#ch6_2_d002}"
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6.2_h_003"
-    h "If the market is bustling, then the people's lives cannot be all that miserable."
+    h "A bustling market must mean my people aren't doing too badly."
     $ show_sprites(("h 5", "s 1"))
-    th "She's truly a queen. She sees all that just by looking at the market."
+    th "That's a queen for you. Even at the market she's thinking about her people."
     $ show_sprites(("h 5", "s 3"))
     voice "ch6.2_s_003"
-    s "I never looked at it that way. You're something else, Princess. You really think like a politician."
+    s "I never thought of it that way. I'm impressed, Your Majesty. You really do think like a stateswoman."
     voice "ch6.2_h_004"
     h "It is hardly something to praise me for. I rarely have the chance to see a market like this for myself."
     $ show_sprites(("h 5 happy", "s 3"))
@@ -50,7 +50,7 @@ label ch6_2:
     h "Oh? It sounds like there is a quarrel over there…"
     $ show_sprites(None)
     voice "ch6.2_customer_001"
-    customer "Hey, aren't these dried goods even more expensive than last time?"
+    customer "Hey, has the price of this dried fish gone up again?"
     voice "ch6.2_merchant_001"
     merchant "What can I do? The army keeps seizing our ships, so our catch just keeps shrinking."
     voice "ch6.2_customer_002"
@@ -66,7 +66,7 @@ label ch6_2:
     h "…{#ch6_2_d004}"
     $ show_sprites(("h 5 sad", "s 1 angry"))
     voice "ch6.2_s_007"
-    s "Uh, hey! Princess, let's go look over there!"
+    s "Uh, hey! Your Majesty, let's go see what's over there!"
     stop se1
     $ fade_fx("town_square")
     $ ps2_ambience(audio.sfx_0037)
@@ -78,7 +78,7 @@ label ch6_2:
     h "The people are honest. They openly say what is making their lives difficult and who is to blame."
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6.2_s_009"
-    s "Um, Princess."
+    s "Um, Your Majesty…"
     menu:
         "Don't let it get to you":
             jump ch6_2_s361
@@ -98,13 +98,13 @@ label ch6_2_s361:
     h "Hm?{#ch6_2_d005}"
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6.2_s_011"
-    s "No, listening to them matters, but one person's voice doesn't necessarily represent everyone's opinion, right?"
+    s "I mean, it's important to hear them out, but a few people don't necessarily speak for everyone, right?"
     $ show_sprites(("h 5 sad", "s 3 sad"))
     voice "ch6.2_s_012"
     s "That merchant might just be using the war as an excuse to raise his prices…"
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6.2_s_013"
-    s "You should do what you think is right, Princess. I'm sure of it."
+    s "I think you should do what you believe is right, Your Majesty. I really do."
     $ show_sprites(("h 5", "s 1"))
     voice "ch6.2_h_012"
     h "Thank you, familiar."
@@ -127,7 +127,7 @@ label ch6_2_s362:
     h "Oh… So it is all right to look at it that way."
     $ show_sprites(("h 5", "s 3"))
     voice "ch6.2_s_016"
-    s "Exactly. People say some pretty irresponsible things. The Internet is the same way."
+    s "Exactly. People say all kinds of things without thinking. It's the same on the Internet."
     $ show_sprites(("h 5 sad", "s 3"))
     voice "ch6.2_h_015"
     h "The Internet?"
@@ -154,7 +154,7 @@ label ch6_2_s363:
     voice "ch6.2_s_019"
     s "When something happens, some people will think it's good, while others will think it's bad."
     voice "ch6.2_s_020"
-    s "So you just have to work to make more people see it as something good."
+    s "So maybe all you can do is try to win over as many people as you can."
     $ show_sprites(("h 5 sad", "s 1"))
     voice "ch6.2_h_018"
     h "Is it really that simple?"
@@ -163,10 +163,10 @@ label ch6_2_s363:
     s "Well, it's easy to say. But you have plenty of time ahead of you."
     $ show_sprites(("h 5", "s 3"))
     voice "ch6.2_h_019"
-    h "Indeed. I have only just become queen. Expecting everyone to accept me already would be greedy."
+    h "True. I've only just become queen. It's too much to expect everyone to accept me already."
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6.2_s_022"
-    s "Oh, I didn't mean quite that much."
+    s "Oh, I wouldn't go that far."
     jump ch6_2_s364
 
 label ch6_2_s364:
@@ -190,7 +190,7 @@ label ch6_2_s365:
     $ ps2_ambience("audio/sfx/sfx_0043.ogg")
     $ show_sprites(("h 5",))
     voice "ch6.2_h_022"
-    h "Is this the place that is supposed to cheer me up…? This is a dining hall, isn't it?"
+    h "This is where you brought me to cheer me up…? Isn't this an eatery?"
     $ show_sprites(("h 5", "s 1 happy"))
     voice "ch6.2_s_024"
     s "That's right. When you're feeling down, the best thing is to eat!"
@@ -206,11 +206,11 @@ label ch6_2_s365:
     voice "ch6.2_s_026"
     s "Looks good, doesn't it? Come on, eat up!"
     voice "ch6.2_h_024"
-    h "Oh, all right. Great Founder Brimir, thank you for this humble meal this morning…"
+    h "Oh, yes. Great Founder Brimir, we thank you for the humble fare you have granted us this morning…"
     voice "ch6.2_s_027"
     s "A-are you going to do that here too?"
     voice "ch6.2_h_025"
-    h "Then I shall partake… Munch."
+    h "Well then… *takes a bite*"
     $ show_sprites(None)
     voice "ch6.2_s_028"
     s "How is it? How is it?"
@@ -223,10 +223,10 @@ label ch6_2_s365:
     s "See?"
     $ dissolve_fx("h_table", type="cg")
     voice "ch6.2_h_027"
-    h "Do you all always eat such delicious food?"
+    h "Do you always eat this well?"
     voice "ch6.2_s_030"
     s "The food at the castle is probably fancier, but this place is pretty good too, right?"
-    th "It seems to have cheered her up. Whether the food had anything to do with it, I have no idea."
+    th "She seems to have cheered up. No idea if it was the food, though."
     $ dissolve_fx("h_table_2", type="cg")
     voice "ch6.2_h_028"
     h "You know so much, familiar."
@@ -234,7 +234,7 @@ label ch6_2_s365:
     s "Not really. I know absolutely nothing about this world… I mean, this country."
     $ dissolve_fx("h_table", type="cg")
     voice "ch6.2_h_029"
-    h "Ah, now that you mention it, that is true."
+    h "Oh, that's right. I remember now."
     voice "ch6.2_s_032"
     s "Yes?{#ch6_2_d006}"
     voice "ch6.2_h_030"
@@ -274,7 +274,7 @@ label ch6_2_s367:
     voice "ch6.2_s_037"
     s "It is a world without magic."
     voice "ch6.2_h_034"
-    h "Without magic…? That sounds like a very inconvenient world."
+    h "No magic…? That must make life rather difficult."
     voice "ch6.2_s_038"
     s "Well, not really. We have science instead of magic."
     voice "ch6.2_h_035"
@@ -292,13 +292,13 @@ label ch6_2_s368:
     voice "ch6.2_s_040"
     s "Well, to be precise, lights stay on even at night, so the darkness is gradually disappearing."
     voice "ch6.2_h_037"
-    h "I see. But then you must spend an enormous amount on firewood."
+    h "I see. But wouldn't that cost you a fortune in firewood?"
     voice "ch6.2_s_041"
     s "Huh? Oh, we don't use firewood. We light everything with electricity."
     voice "ch6.2_h_038"
     h "Electricity?"
     voice "ch6.2_s_042"
-    s "Lightning… Something like that."
+    s "It's like… lightning, I guess."
     voice "ch6.2_h_039"
     h "Lightning…? I see."
     jump ch6_2_s369
@@ -310,17 +310,17 @@ label ch6_2_s369:
     voice "ch6.2_h_040"
     h "Who rules your world?"
     voice "ch6.2_s_043"
-    s "In the country I came from, everyone votes to choose members of the national assembly…"
+    s "Um… In my country, people elect members of parliament…"
     voice "ch6.2_h_041"
-    h "The national assembly? Members?"
+    h "Parliament? Members?"
     voice "ch6.2_s_044"
-    s "The national assembly is divided into two houses, the House of Representatives and the House of Councillors, and, uh… I should have studied this a little more…"
+    s "Well, our parliament has two houses, the House of Representatives and the House of Councillors, and, uh… Man, I should've paid more attention in class…"
     voice "ch6.2_s_045"
     s "Anyway, there is no king. Everyone chooses the people who will govern the country."
     voice "ch6.2_h_042"
     h "The people choose their own leader…? Is such a thing really possible?"
     voice "ch6.2_s_046"
-    s "Yes, that's how it was in my country."
+    s "Well, that's how it worked back home."
     voice "ch6.2_h_043"
     h "I cannot imagine a world without kings. So there are countries like that in other worlds."
     voice "ch6.2_s_047"
@@ -335,7 +335,7 @@ label ch6_2_s370:
     $ fade_fx("town_square_night", new_music="t19")
     $ show_sprites(("h 5",))
     voice "ch6.2_h_044"
-    h "This was supposed to be a morning walk, but it has become quite dark."
+    h "We set out for a morning walk, and now it's dark already."
     $ show_sprites(("h 5", "s 3 happy"))
     voice "ch6.2_s_048"
     s "Yeah, I guess it has… Ha ha ha."
@@ -348,30 +348,30 @@ label ch6_2_s370:
     s "I was just thinking that Louise is going to be furious if I go back like this."
     $ show_sprites(("h 5 happy", "s 1 sad"))
     voice "ch6.2_h_046"
-    h "Ah, I see… Hee hee. I found myself a little envious of Louise."
+    h "Ah, I see… Hee hee. I'm a little jealous of Louise."
     $ show_sprites(("h 5 happy", "s 3 sad"))
     voice "ch6.2_s_050"
     s "Huh?{#ch6_2_d008}"
     $ show_sprites(("h 5", "s 3 sad"))
     voice "ch6.2_h_047"
-    h "It is enviable to have someone you can be comfortable with."
+    h "I envy her for having someone she can be herself with."
     $ show_sprites(("h 5", "s 1 sad"))
     voice "ch6.2_s_051"
-    s "Huh? Sorry, but who is comfortable with whom?"
+    s "Huh? Sorry, who can be themselves around whom?"
     $ show_sprites(("h 5 happy", "s 1 sad"))
     voice "ch6.2_h_048"
-    h "Louise, of course, with you. The fact that she shows you her honest emotions proves that she trusts you, does it not?"
+    h "Louise can be herself around you, of course. Surely the fact that she lets you see how she really feels shows how much she trusts you?"
     voice "ch6.2_s_052"
     s "You think so?{#ch6_2_d009}"
     voice "ch6.2_h_049"
-    h "I envy you greatly for having time to spend together while showing your true selves."
+    h "How I envy her those moments when she can simply be herself."
     $ show_sprites(("h 5 sad", "s 1 sad"))
     voice "ch6.2_h_050"
-    h "I am always putting on the face of a queen…"
+    h "I always have to play the part of the queen…"
     $ show_sprites(("h 5 sad", "s 3 sad"))
     voice "ch6.2_s_053"
     s "Is that how it is…?"
-    th "But if I go back now, Louise will beat me to death for making her act on her honest feelings."
+    th "But if I go back now and Louise lets her true feelings show, she'll probably beat me to death…"
     $ fade_fx("room_bed_night", new_music="t29", restart_music=True)
     $ show_sprites(("l 1 angry",))
     voice "ch6.2_l_001"
@@ -386,13 +386,13 @@ label ch6_2_s370:
     l "And you didn't contact anyone until sunset!"
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch6.2_l_004"
-    l "I am amazed at my own trust and patience for waiting for you instead of reporting this to the palace!"
+    l "I'm amazed I had the patience to wait for you and the faith in you not to alert the palace!"
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch6.2_s_055"
     s "That surprised me too."
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch6.2_l_005"
-    l "So. Is there anything you want to say before I have the last word?"
+    l "Well? Any last words?"
     voice "ch6.2_s_056"
     s "Well…"
     menu:
@@ -400,7 +400,7 @@ label ch6_2_s370:
             jump ch6_2_s371
         "I have no regrets about my date with the princess!":
             jump ch6_2_s372
-        "I went to see how things were in town...":
+        "I went to see how things were in town…":
             jump ch6_2_s373
 
 label ch6_2_s371:
@@ -408,7 +408,7 @@ label ch6_2_s371:
     $ fade_fx("room_bed_night", new_music="t29")
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch6.2_s_057"
-    s "It wasn't my fault! I was only accompanying the princess on her morning walk after she got up early!"
+    s "It wasn't my fault! The princess woke up early and I just went along on her morning walk!"
     $ show_sprites(("l 1 happy", "s 1 angry"))
     voice "ch6.2_l_006"
     l "Oh, is that so?{#ch6_2_d010}"

@@ -1,0 +1,74 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,87,06,2914,1120,分からない,I do not know.,Не знаю.,分からない,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,89,06,2915,1121,全部、本気！,I meant all of it!{#ch5_11_c002},Я говорил совершенно серьёзно!,全部、本気！,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,91,06,2916,1122,タバサはどうなんだ？,"What about you, Tabitha?{#ch5_11_c003}","А ты, Табита?",タバサはどうなんだ？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,220,06,3043,1125,ペットの写真？,A picture of a pet?{#ch5_11_c004},"Может, снимок твоего питомца?",ペットの写真？,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,222,06,3044,1126,恋人の写真？,A picture of her boyfriend?{#ch5_11_c005},Фотография её парня?,恋人の写真？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,224,06,3045,1127,俺の写真？,A picture of me?{#ch5_11_c006},Моя фотография?,俺の写真？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,339,06,3202,1130,本気です,I meant it.{#ch5_11_c007},Я говорил серьёзно.,本気です,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,341,06,3203,1131,ただの芝居ではありません,I wasn't just acting.{#ch5_11_c008},Это были не просто слова из пьесы.,ただの芝居ではありません,FIXED,PASS
+RENPY_GAME\game\chapters\5\script-ch5_11.rpy,343,06,3204,1132,分かりません,I do not know.,Не знаю.,分からない,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,196,06,3416,1135,本気だったのに……,I meant it…{#ch5_7_c1135},Я ведь не притворялся…,本気だったのに……,FIXED,PASS
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,208,06,3417,1136,お芝居だって！,It was only a play!{#ch5_7_c1136},Это была всего лишь роль!,お芝居だって！,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,217,06,3418,1137,誤魔化す,Dodge the question{#ch5_7_c1137},Уклониться от ответа,誤魔化す,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,351,06,3601,1140,実は本気かも？,Maybe I was serious?,"Может, я говорил серьёзно?",実は本気かも？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,363,06,3602,1141,お、お芝居だよ！,It was only acting!,Это была просто роль!,お、お芝居だよ！,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_7.rpy,376,06,3603,1142,笑って逃げる,Laugh it off{#ch5_7_c1142},Отшутиться,笑って逃げる,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,113,06,3789,1145,実は本気だった……,I really meant it…{#ch5_8_c1145},Я и правда говорил серьёзно…{#ch5_8_c1145},実は本気だった……,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,121,06,3790,1146,お芝居だって,It was only a play!{#ch5_8_c1146},Это была просто роль!{#ch5_8_c1146},お芝居だって,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,130,06,3791,1147,笑って誤魔化す,Laugh it off{#ch5_8_c1147},Отшутиться{#ch5_8_c1147},笑って誤魔化す,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,255,06,3981,1150,実は本気かも？,Maybe I really meant it?{#ch5_8_c1150},"А может, я и правда говорил серьёзно?{#ch5_8_c1150}",実は本気かも？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,267,06,3982,1151,お芝居だから,It was only a play!{#ch5_8_c1151},Это была просто роль!{#ch5_8_c1151},お芝居だから,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_8.rpy,275,06,3983,1152,誤魔化す,Dodge the question{#ch5_8_c1152},Уклониться от ответа{#ch5_8_c1152},誤魔化す,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,118,06,4174,1155,十分、本気です,I really meant it.{#ch5_9_c1155},Я и правда говорил это всерьёз.,十分、本気です,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,120,06,4175,1156,もちろんお芝居だよ,Of course I was acting!{#ch5_9_c1156},"Конечно, я просто играл роль!",もちろんお芝居だよ,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,122,06,4176,1157,笑って誤魔化す,Laugh it off{#ch5_9_c1157},Отшутиться,笑って誤魔化す,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,288,06,4382,1160,本気でしたから,I really meant it.{#ch5_9_c1160},Я и правда говорил это всерьёз.,本気でしたから,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,290,06,4383,1161,すいませんでした,I'm sorry.{#ch5_9_c1161},Простите.,すいませんでした,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_9.rpy,292,06,4384,1162,誤魔化す,Dodge the question{#ch5_9_c1162},Уйти от ответа,誤魔化す,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,99,06,4471,1384,そんなことはないです！,That's not true!,Это неправда!,そんなことはないです！,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,151,06,4472,1385,まあ、そうですね,"Well, you're right.","Что ж, пожалуй, да.",まあ、そうですね,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,188,06,4473,1386,俺に言われても困る！,What am I supposed to do about it?!,А я-то тут при чём?!,俺に言われても困る！,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,294,06,4583,1389,どんな本を読んでるんだろう？,I wonder what book she's reading?,Какую же книгу она читает?,どんな本を読んでるんだろう？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,316,06,4584,1390,邪魔をしたら悪いな,I'd hate to interrupt her.,Не буду мешать ей читать.,邪魔をしたら悪いな,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,340,06,4585,1391,いたずらしてみよう,Play a trick on her,Подшутить над ней,いたずらしてみよう,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,561,06,4733,1394,女の子の価値はダンスじゃない！,There's more to a girl than dancing!,"Разве в девушке главное то, как она танцует?!",女の子の価値はダンスじゃない！,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,608,06,4734,1395,ルイズに教えてもらえば？,Why not ask Louise to teach you?,"Может, попросишь Луизу научить тебя?",ルイズに教えてもらえば？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,638,06,4735,1396,春奈には春奈の良さがある！,"You have your own strengths, Haruna!","У тебя свои достоинства, Харуна!",春奈には春奈の良さがある！,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,773,06,4854,1399,め、面倒くさいって,A-a hassle?!,М-морока?!,め、面倒くさいって,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,802,06,4855,1400,なあ、戻ってこいよ,"Come back to rehearsal, will you?","Ну, возвращайся на репетицию.",なあ、戻ってこいよ,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,841,06,4856,1401,俺もサボりたいけどさ,"I'd love to skip rehearsal too, but…","Я бы тоже прогулял репетицию, но…",俺もサボりたいけどさ,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,973,06,4965,1404,気のせいだって,You're imagining things.,Тебе показалось.,気のせいだって,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,1026,06,4966,1405,気にするな,Don't worry about it!,Не беспокойся!,気にするな,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_4.rpy,1068,06,4967,1406,いつものことだろ？,Isn't that how I always treat you?,А разве я когда-нибудь вёл себя иначе?,いつものことだろ？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,168,06,5136,1409,心配したんだぞ,I was worried about you.{#ch5_6_c1409},Я за тебя переживал.,心配したんだぞ,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,196,06,5137,1410,心配なんかしてなかったよ,I wasn't worried at all.{#ch5_6_c1410},Я вовсе не переживал.,心配なんかしてなかったよ,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,235,06,5138,1411,そうだっけ？,Did you really?{#ch5_6_c1411},Разве?,そうだっけ？,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,360,06,5245,1414,ギーシュを問い詰める,Confront Guiche{#ch5_6_c1414},Потребовать объяснений от Гиша,ギーシュを問い詰める,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,411,06,5246,1415,ルイズを問い詰める,Confront Louise{#ch5_6_c1415},Потребовать объяснений от Луизы,ルイズを問い詰める,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,462,06,5247,1416,石を投げる,Throw a rock{#ch5_6_c1416},Бросить камень,石を投げる,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,645,06,5407,1419,手料理を食べさせて欲しいな,"I'd love to try your cooking, Monmon{#ch5_6_c1419}","Хочу попробовать, как ты готовишь, Монмон",手料理を食べさせて欲しいな,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,676,06,5408,1420,得意な料理って何？,What's your specialty?,А какое у тебя фирменное блюдо?,得意な料理って何？,PASS,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,708,06,5409,1421,食べられるモノを作れるの？,Can you actually make something edible?{#ch5_6_c1421},Ты вообще можешь приготовить что-то съедобное?,食べられるモノを作れるの？,PASS,PASS
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,928,06,5553,1424,天気の話題,Talk about the weather{#ch5_6_c1424},Поговорить о погоде,天気の話題,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,970,06,5554,1425,使い魔の話題,Ask about her familiar{#ch5_6_c1425},Спросить о её фамильяре,使い魔の話題,FIXED,FIXED
+RENPY_GAME\game\chapters\5\script-ch5_6.rpy,1025,06,5555,1426,本の話題,Talk about books{#ch5_6_c1426},Поговорить о книгах,本の話題,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,136,07,120,345,お姫さま！？,The princess!?,Принцесса!?,お姫さま！？,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,139,07,121,346,宿屋の親父が声変わり！？,The innkeeper's voice changed!?,У трактирщика голос изменился!?,宿屋の親父が声変わり！？,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,142,07,122,347,ワタクシさんって誰！？,Who's Miss 'It Is I'?!,Кто такая мадемуазель «Это я»?!,ワタクシさんって誰！？,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,344,07,319,350,仕事を作るために事件を起こした？,Did the bomber need work?,Бомбисту нужна была работа?,仕事を作るために事件を起こした？,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,347,07,320,351,工作員を誘導するために事件を？,To sneak spies into the country?,Чтобы переправить в страну шпионов?,工作員を誘導するために事件を？,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,350,07,321,352,ただの爆破マニア,Maybe the culprit just likes blowing things up.,"Может, ему просто нравится всё взрывать.",ただの爆破マニア,FIXED,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,83,07,710,361,気にしないでください,Don't let it get to you,Не принимайте это близко к сердцу,気にしないでください,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,85,07,711,362,これからどうするかですよ,What matters is what you do from here on,"Важно то, что вы будете делать дальше",これからどうするかですよ,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,87,07,712,363,いろんな人がいますから,There are all kinds of people,Люди бывают самые разные,いろんな人がいますから,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,249,07,875,366,王様のいない世界,A world without kings,Мир без королей,王様のいない世界,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,251,07,876,367,魔法のない世界,A world without magic,Мир без магии,魔法のない世界,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,253,07,877,368,夜のない世界,A world without night,Мир без ночи,夜のない世界,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,399,07,1010,371,俺は悪くないんだ！,It wasn't my fault!,Я не виноват!,俺は悪くないんだ！,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,401,07,1011,372,お姫さまとのデートに悔いなし！,I have no regrets about my date with the princess!,"Я не жалею, что сходил на свидание с принцессой!",お姫さまとのデートに悔いなし！,PASS,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_2.rpy,403,07,1012,373,街の様子を見てきたんだが……,I went to see how things were in town…,"Я ходил посмотреть, как там в городе…",街の様子を見てきたんだが……,FIXED,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,640,07,559,1429,城前,In front of the castle,Перед замком,城前,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,641,07,560,1434,裏通り,Down a back street,По переулку,裏通り,PASS,PASS
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,642,07,561,1439,街道,Along the highway,По тракту,街道,PASS,FIXED
+RENPY_GAME\game\chapters\6\script-ch6_1.rpy,643,07,562,1444,表通り,On the main street,По главной улице,表通り,PASS,PASS

@@ -223,7 +223,7 @@ testsuite qa_routes:
         $ renpy.store.zero_route = 6
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch5_10_date_menu")
-        advance until "Sigh… It is over now…" timeout 60.0
+        advance until "Ah… So it's really over…" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 
@@ -679,7 +679,7 @@ testsuite qa_routes:
         $ qa_reset_state()
         $ renpy.store.zero_route = 6
         run Jump("ch5_10_date_menu")
-        advance until "Sigh… It is over now…" timeout 30.0
+        advance until "Ah… So it's really over…" timeout 30.0
 
     testcase ch5_date_route_3_tabitha:
         description "Дата route 3: ch5_10_date_menu -> ch5_11_date_tabitha"
@@ -693,7 +693,7 @@ testsuite qa_routes:
         $ qa_reset_state()
         $ renpy.store.zero_route = 5
         run Jump("ch5_10_date_menu")
-        advance until "Is that you, my familiar? Please come in." timeout 30.0
+        advance until "Is that you, Sir Familiar? Please come in." timeout 30.0
 
     # --- 8b. ветвления глав 8 и 10 ---
     testcase ch8_choice_impossible:
