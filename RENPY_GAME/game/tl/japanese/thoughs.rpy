@@ -440,10 +440,10 @@ translate japanese strings:
     old "No way am I giving in right now!"
     new "(ここで負けてなるものかっ!)"
 
-    old "I will firmly stand by my own will…"
+    old "I'm sticking to my guns…"
     new "(俺は断固として自分の意志を......)"
 
-    old "Though, she actually seems to be angry!!"
+    old "Wait, she's mad at me!"
     new "(って、なんか怒ってるし!!)"
 
     old "It is stew, right…? Why me?"
@@ -452,7 +452,7 @@ translate japanese strings:
     old "I have no idea what she's scheming, but… it's best not to cross her."
     new "(何たくらんでるのか知らないけど......、 逆らわない方が身のためだよな)"
 
-    old "Why is she getting so mad anyway, she's such a weirdo…"
+    old "What's she so mad about? She's so weird…"
     new "(何怒ってるんだよ、変な奴......)"
 
     old "Guiche is in Louise's class. He specializes in earth magic, and they call him Guiche the Bronze."

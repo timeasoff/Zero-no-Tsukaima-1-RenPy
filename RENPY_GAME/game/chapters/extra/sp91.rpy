@@ -14,15 +14,15 @@ label sp91_scene_1699:
 
     # ね、ねえ、サイト。おなか、空いてない？
     voice "sp91_s1699_003"
-    l "Hey, hey, Saito… aren't you hungry?{#sp91_s1699_003}"
+    l "H-Hey, Saito… Are you hungry?{#sp91_s1699_003}"
 
     # えっ？な、なんだよ、いきなり。
     voice "sp91_s1699_004"
-    s "Huh? W-what's that for, all of a sudden?{#sp91_s1699_004}"
+    s "Huh? W-Why do you ask all of a sudden?{#sp91_s1699_004}"
 
     # す・い・て・る・わ・よ・ね？
     voice "sp91_s1699_005"
-    l "You're hu-u-n-g-r-y, aren't you?{#sp91_s1699_005}"
+    l "You're hun-gry, aren't you?{#sp91_s1699_005}"
 
     # あ……ええっと……。
     voice "sp91_s1699_006"
@@ -30,11 +30,11 @@ label sp91_scene_1699:
 
 
     menu:
-        "Yeah! I'm hungry, I'm hungry!!{#sp91_c_1699_1717}":
+        "Yeah! I'm starving!{#sp91_c_1699_1717}":
             jump sp91_scene_1717
-        "Somehow, I'm starting to feel hungry.{#sp91_c_1699_1718}":
+        "Come to think of it, I am a little hungry.{#sp91_c_1699_1718}":
             jump sp91_scene_1718
-        "Definitely not hungry.{#sp91_c_1699_1719}":
+        "Absolutely not!{#sp91_c_1699_1719}":
             jump sp91_scene_1719
     return
 
@@ -48,7 +48,7 @@ label sp91_scene_1701:
 
     # ね、ねえ、サイト。アンタ、おなか空いてない？
     voice "sp91_s1701_003"
-    l "Hey, hey, Saito. You're not hungry, are you?{#sp91_s1701_003}"
+    l "H-Hey, Saito. Are you hungry?{#sp91_s1701_003}"
 
     # え？うーん、そうだなあ。
     voice "sp91_s1701_004"
@@ -58,7 +58,7 @@ label sp91_scene_1701:
     menu:
         "Well, maybe I am hungry.{#sp91_c_1701_1733}":
             jump sp91_scene_1733
-        "Actually, I'm starving!!{#sp91_c_1701_1734}":
+        "Actually, I'm starving!{#sp91_c_1701_1734}":
             jump sp91_scene_1734
         "Well then, that's settled.{#sp91_c_1701_1735}":
             jump sp91_scene_1735
@@ -78,13 +78,13 @@ label sp91_scene_1702:
 
     # ひゃ、ひゃぁっ！？
     voice "sp91_s1702_004"
-    s "Hya, hyaaa!?{#sp91_s1702_004}"
+    s "W-Whoa?!{#sp91_s1702_004}"
 
     # （み、耳元にルイズの息がぁっ！）
-    th "M-my ear — Luise's breath is right there!{#sp91_s1702_005}"
+    th "I-I can feel Louise's breath on my ear!{#sp91_s1702_005}"
 
     # （耳に息を吹きかけるなんて……、ど、どこでそんなテクニックを？）
-    th "Blowing into my ear like that… W-where did she learn such a technique?{#sp91_s1702_006}"
+    th "Blowing in my ear like that… W-Where'd she learn that trick?{#sp91_s1702_006}"
 
     # それとも、分からないふりをしてるの？
     voice "sp91_s1702_007"
@@ -92,7 +92,7 @@ label sp91_scene_1702:
 
     # え、あ、あのルイズ……さん？
     voice "sp91_s1702_008"
-    s "Eh? A-ah, Luise… -san?{#sp91_s1702_008}"
+    s "Uh, um, Louise… Louise-san?{#sp91_s1702_008}"
 
     # 女の子の気持ちを……よ？
     voice "sp91_s1702_009"
@@ -104,7 +104,7 @@ label sp91_scene_1702:
             jump sp91_scene_1741
         "…I-I don't understand.{#sp91_c_1702_1742}":
             jump sp91_scene_1742
-        "O-oh, the wolf-san inside me is…!{#sp91_c_1702_1743}":
+        "Th-The wolf in me…!{#sp91_c_1702_1743}":
             jump sp91_scene_1743
     return
 
@@ -130,7 +130,7 @@ label sp91_scene_1703:
     $ shake_fx(duration=0.8)
     # ひ、ひぅっ！
     voice "sp91_s1703_007"
-    s "H-hyuu!{#sp91_s1703_007}"
+    s "E-Eek!{#sp91_s1703_007}"
 
     # い、いきなり耳元に息をふきかけるんじゃねえっ！
     voice "sp91_s1703_008"
@@ -146,7 +146,7 @@ label sp91_scene_1703:
             jump sp91_scene_1749
         "Where did you learn to do that!?{#sp91_c_1703_1750}":
             jump sp91_scene_1750
-        "H-heh, stay calm! Stay calm!{#sp91_c_1703_1751}":
+        "S-Stay calm! Stay calm!{#sp91_c_1703_1751}":
             jump sp91_scene_1751
     return
 
@@ -166,15 +166,15 @@ label sp91_scene_1704:
 
     # い、いや、あのルイズ……？
     voice "sp91_s1704_005"
-    s "N-no, I… Luise…?{#sp91_s1704_005}"
+    s "N-No, I… Louise…?{#sp91_s1704_005}"
 
     # わ、わたしのこと……嫌い？
     voice "sp91_s1704_006"
-    l "D-do you… hate me?{#sp91_s1704_006}"
+    l "D-Don't you… like me?{#sp91_s1704_006}"
 
     # い、いやそんな。嫌いってわけじゃ。
     voice "sp91_s1704_007"
-    s "N-no, not at all. I don't hate you.{#sp91_s1704_007}"
+    s "N-No, it's not that I don't like you…{#sp91_s1704_007}"
 
     # だったら何故いつも意地悪するの？
     voice "sp91_s1704_008"
@@ -185,13 +185,13 @@ label sp91_scene_1704:
     s "N-no, I'm not trying to be mean or anything…{#sp91_s1704_009}"
 
     # （ルイズの体温と重みが背中に……）
-    s "(Luise's warmth and weight against my back…) H-help me!{#sp91_s1704_010}"
+    th "I can feel the warmth and weight of Louise's body against my back…{#sp91_s1704_010}"
 
 
     menu:
         "H-Help!{#sp91_c_1704_1757}":
             jump sp91_scene_1757
-        "The wolf in my heart is…{#sp91_c_1704_1758}":
+        "The wolf in me is waking up…{#sp91_c_1704_1758}":
             jump sp91_scene_1758
         "S-So soft…{#sp91_c_1704_1759}":
             jump sp91_scene_1759
@@ -207,7 +207,7 @@ label sp91_scene_1705:
 
     # ほんとに、もうっ！
     voice "sp91_s1705_003"
-    l "Honestly, really now!{#sp91_s1705_003}"
+    l "Oh, honestly!{#sp91_s1705_003}"
 
     # 今日はどこにも行かないで、わたしと一緒にいなさいっ！
     voice "sp91_s1705_004"
@@ -231,7 +231,7 @@ label sp91_scene_1705:
 
     # もうっ！だったら最初からそう言いなさい！
     voice "sp91_s1705_009"
-    l "Honestly! Then say so from the start!{#sp91_s1705_009}"
+    l "Well, you should've said so in the first place!{#sp91_s1705_009}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -249,14 +249,14 @@ label sp91_scene_1705:
 
     # ……スゥスゥ。
     voice "sp91_s1705_017"
-    l "…Suu suu.{#sp91_s1705_017}"
+    l "…Zzz…{#sp91_s1705_017}"
 
     # （本人はとっとと寝ちゃうし……。俺は緊張しちゃってるっていうのに……）
-    s "(She just goes right to sleep… and here I am all tense…) Her sleeping face really is cute, isn't it{#sp91_s1705_018}"
+    th "She's already fast asleep… And here I am, a bundle of nerves…{#sp91_s1705_018}"
 
 
     menu:
-        "Her sleeping face is really cute…{#sp91_c_1705_1765}":
+        "She's so cute when she's asleep…{#sp91_c_1705_1765}":
             jump sp91_scene_1765
         "Wicked thoughts…{#sp91_c_1705_1766}":
             jump sp91_scene_1766
@@ -284,7 +284,7 @@ label sp91_scene_1706:
 
     # そ、そんな横暴な……。
     voice "sp91_s1706_006"
-    s "T-that's awfully high-handed…{#sp91_s1706_006}"
+    s "T-That's tyranny…{#sp91_s1706_006}"
 
     # なにか不満でも？
     voice "sp91_s1706_007"
@@ -302,7 +302,7 @@ label sp91_scene_1706:
     th "…{#sp91_s1706_012}"
 
     # （……はぁ。結局、ルイズは一日べったりだったし）
-    th "Hah. In the end, Luise stuck to me all day.{#sp91_s1706_013}"
+    th "…Whew. Louise really did stick to me all day.{#sp91_s1706_013}"
 
     # ……ねぇ、サイト……起きてる？
     voice "sp91_s1706_014"
@@ -310,7 +310,7 @@ label sp91_scene_1706:
 
     # お、起きてるけど？
     voice "sp91_s1706_015"
-    s "H-huh? I'm awake, though.{#sp91_s1706_015}"
+    s "Y-Yeah, I'm awake. Why?{#sp91_s1706_015}"
 
     # ……あの、腕枕……してくれる？
     voice "sp91_s1706_016"
@@ -344,11 +344,11 @@ label sp91_scene_1707:
 
     # だったら、これは命令よ！今日は一日わたしと一緒にいなさい！……め、命令なんだからね！
     voice "sp91_s1707_004"
-    l "Then this is an order! Stay with me all day today! …B-because it's an order, okay?!{#sp91_s1707_004}"
+    l "Then I order you to spend the whole day with me! …Th-That's an order, you hear?!{#sp91_s1707_004}"
 
     # そ、そりゃいいけど。
     voice "sp91_s1707_005"
-    s "T-that's fine and all, but…{#sp91_s1707_005}"
+    s "S-Sure, I don't mind…{#sp91_s1707_005}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -359,7 +359,7 @@ label sp91_scene_1707:
 
     # な、なあ。ルイズ。
     voice "sp91_s1707_010"
-    s "H-hey. Luise.{#sp91_s1707_010}"
+    s "H-Hey, Louise.{#sp91_s1707_010}"
 
     # ……な、なによ。
     voice "sp91_s1707_011"
@@ -396,9 +396,9 @@ label sp91_scene_1707:
 
 
     menu:
-        "Honestly…{#sp91_c_1707_1781}":
+        "Tell her the truth…{#sp91_c_1707_1781}":
             jump sp91_scene_1781
-        "Try teasing her?{#sp91_c_1707_1782}":
+        "Tease her a little?{#sp91_c_1707_1782}":
             jump sp91_scene_1782
         "Laugh it off.{#sp91_c_1707_1783}":
             jump sp91_scene_1783
@@ -414,7 +414,7 @@ label sp91_scene_1708:
 
     # ……ねえ、サイト。あなた、お風呂が好きだったわよね。
     voice "sp91_s1708_003"
-    l "…Hey, Saito. You used to like baths, didn't you?{#sp91_s1708_003}"
+    l "…Say, Saito, you like taking baths, don't you?{#sp91_s1708_003}"
 
     # へっ？ええ、まあ……。
     voice "sp91_s1708_004"
@@ -422,7 +422,7 @@ label sp91_scene_1708:
 
     # といっても、俺の故郷じゃ普通っていうか、人並み程度ですけど……。
     voice "sp91_s1708_005"
-    s "I mean, back home it's pretty common — average, really…{#sp91_s1708_005}"
+    s "Though by the standards back home, I guess I like them about as much as anyone else…{#sp91_s1708_005}"
 
     # ……そう。いいわ。
     voice "sp91_s1708_006"
@@ -438,7 +438,7 @@ label sp91_scene_1708:
 
     # な、なによ！わたしが洗ってあげるっていうんじゃ不満なの！？
     voice "sp91_s1708_009"
-    l "W-what!? You're not happy that I'm the one washing you!?{#sp91_s1708_009}"
+    l "W-What?! What's wrong with me washing your back?!{#sp91_s1708_009}"
 
 
     menu:
@@ -460,7 +460,7 @@ label sp91_scene_1709:
 
     # 今日も、サイトのことお風呂で洗ってあげる。早く付いて来なさい。
     voice "sp91_s1709_003"
-    l "Today too, I'm going to wash you in the bath. Hurry up and follow me.{#sp91_s1709_003}"
+    l "I'll give you another bath today, Saito. Come on, hurry up!{#sp91_s1709_003}"
 
     # ……へっ？……え、ええっ！？
     voice "sp91_s1709_004"
@@ -478,13 +478,13 @@ label sp91_scene_1709:
     l "Come on, I'll wash you. Turn your back to me, quickly!{#sp91_s1709_009}"
 
     # （ルイズと一緒にお風呂なんて……）
-    s "(Bathing with Luise, huh…) Can't calm down{#sp91_s1709_010}"
+    th "Taking a bath with Louise…{#sp91_s1709_010}"
 
 
     menu:
-        "Can't settle down.{#sp91_c_1709_1797}":
+        "I can't relax.{#sp91_c_1709_1797}":
             jump sp91_scene_1797
-        "Eerie and scary!{#sp91_c_1709_1798}":
+        "This is creeping me out!{#sp91_c_1709_1798}":
             jump sp91_scene_1798
         "I'm so excited I could dance!{#sp91_c_1709_1799}":
             jump sp91_scene_1799
@@ -500,7 +500,7 @@ label sp91_scene_1710:
 
     # ……サ、サイトの馬鹿っ！イジワル！他の女の子がそんなにいいの！！
     voice "sp91_s1710_003"
-    l "…S-Saito, you idiot! So mean! Are other girls really that good!?{#sp91_s1710_003}"
+    l "…S-Saito, you idiot! You're so mean! Do you really like other girls that much?!{#sp91_s1710_003}"
 
     play sound sfx_0095
     # [BG       stage    vibrate=14]
@@ -527,7 +527,7 @@ label sp91_scene_1710:
     # [TRANS trans("crossfade", 1000)]
     # い、いや、勘違いだと思うし、俺、そんなにフラフラしてないし。ご主人様一直線ですよ？
     voice "sp91_s1710_020"
-    s "N-no, I think that's a misunderstanding. I'm not flirting around that much. I only have eyes for my master, okay?{#sp91_s1710_020}"
+    s "N-No, I think you've got the wrong idea. I don't chase girls that much. I only have eyes for my mistress, you know?{#sp91_s1710_020}"
 
     # なら、他の女の子を見たりしない？
     voice "sp91_s1710_021"
@@ -541,9 +541,9 @@ label sp91_scene_1710:
     menu:
         "O-of course!{#sp91_c_1710_1805}":
             jump sp91_scene_1805
-        "I'll handle it constructively.{#sp91_c_1710_1806}":
+        "I'll give it some serious thought.{#sp91_c_1710_1806}":
             jump sp91_scene_1806
-        "M-maybe it's impossible, though?{#sp91_c_1710_1807}":
+        "I-I'm not sure I can…{#sp91_c_1710_1807}":
             jump sp91_scene_1807
     return
 
@@ -563,7 +563,7 @@ label sp91_scene_1711:
     $ shake_fx(duration=0.8)
     # な、どうしたんだよ。いきなり俺のこと押し倒して！
     voice "sp91_s1711_005"
-    s "W-what's wrong? Pushing me down out of nowhere!{#sp91_s1711_005}"
+    s "W-What's gotten into you? Why'd you suddenly push me down like that?!{#sp91_s1711_005}"
 
     # ねえ、サイト。わたしのことをどう思ってる？
     voice "sp91_s1711_006"
@@ -581,19 +581,19 @@ label sp91_scene_1711:
     $ dissolve_fx("s_l_lie_2", type="cg")
     # さ、サイトが悪いんじゃない！あっちの女の子にふらふら、こっちの女の子にふらふら……。
     voice "sp91_s1711_010"
-    l "It's Saito's fault! Drifting to that girl, drifting to this girl…{#sp91_s1711_010}"
+    l "I-It's your fault, Saito! You're always chasing after one girl or another…{#sp91_s1711_010}"
 
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # ねぇ？サイトから見て、わたしってかわいい？
     voice "sp91_s1711_012"
-    l "Hey? From your point of view, am I cute?{#sp91_s1711_012}"
+    l "Tell me, Saito… Do you think I'm cute?{#sp91_s1711_012}"
 
 
     menu:
-        "Luise is cute.{#sp91_c_1711_1813}":
+        "Louise is cute.{#sp91_c_1711_1813}":
             jump sp91_scene_1813
-        "Luise is cute too.{#sp91_c_1711_1814}":
+        "Louise is cute too.{#sp91_c_1711_1814}":
             jump sp91_scene_1814
         "But, she's flat-chested…{#sp91_c_1711_1815}":
             jump sp91_scene_1815
@@ -609,7 +609,7 @@ label sp91_scene_1712:
 
     # ……ねえ、サイト。
     voice "sp91_s1712_003"
-    l "……Hey, Saito.{#sp91_s1712_003}"
+    l "…Hey, Saito.{#sp91_s1712_003}"
 
     # なんというか……その……、あ、あなたには愛情がたりないわ！
     voice "sp91_s1712_004"
@@ -617,7 +617,7 @@ label sp91_scene_1712:
 
     # ……あ、愛情？
     voice "sp91_s1712_005"
-    s "……Huh? Affection?{#sp91_s1712_005}"
+    s "…A-Affection?{#sp91_s1712_005}"
 
     # え、ええと？それは……。つまり、俺にいったいどうしろと？
     voice "sp91_s1712_006"
@@ -629,14 +629,14 @@ label sp91_scene_1712:
 
     # 乙女には花束と愛と情熱に満ちた言葉が必要なのよ！
     voice "sp91_s1712_008"
-    l "A maiden needs flowers, love, and words brimming with passion!{#sp91_s1712_008}"
+    l "A girl needs a bouquet of flowers and words full of love and passion!{#sp91_s1712_008}"
 
     # （……ホントかよ）
-    th "……Really?{#sp91_s1712_009}"
+    th "…Really?{#sp91_s1712_009}"
 
     # あんたも『ルイズ様の愛のしもべ』ぐらいは言ったらどうなの？
     voice "sp91_s1712_010"
-    l "Why don't you say something like 'Louise-sama's servant of love'?{#sp91_s1712_010}"
+    l "Couldn't you at least say something like 'I'm a slave to my love for Louise-sama'?{#sp91_s1712_010}"
 
     # あ、いや、恥ずかしいし……。
     voice "sp91_s1712_011"
@@ -644,7 +644,7 @@ label sp91_scene_1712:
 
     # ……特訓、ね。
     voice "sp91_s1712_012"
-    l "…Special training, is it?{#sp91_s1712_012}"
+    l "…Time for some special training.{#sp91_s1712_012}"
 
     # へっ？
     voice "sp91_s1712_013"
@@ -658,15 +658,15 @@ label sp91_scene_1712:
     $ dissolve_fx("s_l_lie_2", type="cg")
     # このわたしが徹底的に愛と情熱というものを叩き込んであげる！
     voice "sp91_s1712_016"
-    l "I'll drill love and passion into you, thoroughly!{#sp91_s1712_016}"
+    l "I'll drill the meaning of love and passion into you once and for all!{#sp91_s1712_016}"
 
 
     menu:
-        "……Eh, I'll pass.{#sp91_c_1712_1821}":
+        "…Eh, I'll pass.{#sp91_c_1712_1821}":
             jump sp91_scene_1821
         "Ah, love and passion, you say…?{#sp91_c_1712_1822}":
             jump sp91_scene_1822
-        "Should I do it like Gishe?{#sp91_c_1712_1823}":
+        "Should I do it like Guiche?{#sp91_c_1712_1823}":
             jump sp91_scene_1823
     return
 
@@ -680,11 +680,11 @@ label sp91_scene_1713:
 
     # ……ねぇ、サイト。あなた、わたしのことをどう思ってるの？
     voice "sp91_s1713_003"
-    l "……Say, Saito. What do you think of me?{#sp91_s1713_003}"
+    l "…Say, Saito. What do you think of me?{#sp91_s1713_003}"
 
     # ……へっ？
     voice "sp91_s1713_004"
-    s "……Huh?"
+    s "…Huh?{#p1q_16240}"
 
     # ちゃんとわたしのこと気にかけてる？
     voice "sp91_s1713_005"
@@ -692,13 +692,13 @@ label sp91_scene_1713:
 
     # ……え、ええと？
     voice "sp91_s1713_006"
-    s "……E-Erm?{#sp91_s1713_006}"
+    s "…E-Erm?{#sp91_s1713_006}"
 
 
     menu:
         "I care about you.{#sp91_c_1713_1829}":
             jump sp91_scene_1829
-        "Maybe I do…?{#sp91_c_1713_1830}":
+        "Maybe I do care…{#sp91_c_1713_1830}":
             jump sp91_scene_1830
         "What's that even supposed to mean?{#sp91_c_1713_1831}":
             jump sp91_scene_1831
@@ -716,7 +716,7 @@ label sp91_scene_1714:
 
     # ……いいわよ！罰ゲームよ！
     voice "sp91_s1714_004"
-    l "……Fine! It's a punishment game!{#sp91_s1714_004}"
+    l "…Fine! We'll play a game as punishment!{#sp91_s1714_004}"
 
     # ええっ！ま、また何かむごいことを？
     voice "sp91_s1714_005"
@@ -728,21 +728,21 @@ label sp91_scene_1714:
 
     # さ、サイトは見たことないでしょうけど、この世界にはティモシュっていうこういうお菓子があるの。
     voice "sp91_s1714_007"
-    l "Now, you've probably never seen these, Saito, but in this world there's a candy called Timoshu.{#sp91_s1714_007}"
+    l "Y-You probably haven't seen these before, Saito. In this world we have a treat called Timoshu.{#sp91_s1714_007}"
 
     # は、はあ……。
     voice "sp91_s1714_008"
-    s "Ha… ah…{#sp91_s1714_008}"
+    s "R-Right…{#sp91_s1714_008}"
 
     # （これ、ポッチーだろ。いや、チョコがないからプリッチか？）
-    th "This is Pocchi, right? No, there's no chocolate, so it's Puritchi?{#sp91_s1714_009}"
+    th "Isn't this Pocchi? Wait, there's no chocolate. Puritchi, then?{#sp91_s1714_009}"
 
     # （この世界でもあるんだ。こういうお菓子）
     th "They have these snacks in this world too.{#sp91_s1714_010}"
 
     # これは、その。ちょっと変わった食べ方をするお菓子なの。
     voice "sp91_s1714_011"
-    l "It's, um, a candy you eat in a rather unusual way.{#sp91_s1714_011}"
+    l "It's, um… You're supposed to eat it in a rather unusual way.{#sp91_s1714_011}"
 
     # て、手を使わずに食べるのよ！
     voice "sp91_s1714_012"
@@ -750,7 +750,7 @@ label sp91_scene_1714:
 
     # ……って、えっ？
     voice "sp91_s1714_013"
-    s "…Wait, eh?{#sp91_s1714_013}"
+    s "…Wait, what?{#sp91_s1714_013}"
 
     # あの、ルイズ。手を使わずに食べるって、まさか……。
     voice "sp91_s1714_014"
@@ -776,7 +776,7 @@ label sp91_scene_1715:
 
     # ……ねぇ、サイト？ちょっとゲームをしない？
     voice "sp91_s1715_003"
-    l "……Say, Saito? Wanna play a little game?{#sp91_s1715_003}"
+    l "…Say, Saito? Wanna play a little game?{#sp91_s1715_003}"
 
     # へっ、またですか？
     voice "sp91_s1715_004"
@@ -788,7 +788,7 @@ label sp91_scene_1715:
 
     # わたしがこっちの端を咥えて、サイトがそっちから……食べるんだからね。
     voice "sp91_s1715_006"
-    l "I'll bite this end, and you bite from that end… and we eat it, okay?{#sp91_s1715_006}"
+    l "I'll hold this end in my mouth, and you… eat it from the other end.{#sp91_s1715_006}"
 
     # さ、さあ、サイト。どうするの？
     voice "sp91_s1715_007"
@@ -796,7 +796,7 @@ label sp91_scene_1715:
 
 
     menu:
-        "What happens if we eat it all the way?{#sp91_c_1715_1845}":
+        "What happens when we get to the end?{#sp91_c_1715_1845}":
             jump sp91_scene_1845
         "G-Gladly!{#sp91_c_1715_1846}":
             jump sp91_scene_1846
@@ -814,7 +814,7 @@ label sp91_scene_1716:
 
     # ……もういいわ！今日はわたしに付き合いなさい！
     voice "sp91_s1716_003"
-    l "……Enough! Today you're keeping me company!{#sp91_s1716_003}"
+    l "…Enough! Today you're keeping me company!{#sp91_s1716_003}"
 
     # な、なんだよっ！急に！
     voice "sp91_s1716_004"
@@ -822,7 +822,7 @@ label sp91_scene_1716:
 
     # ティータイムにしましょう！
     voice "sp91_s1716_005"
-    l "Let's have teatime!{#sp91_s1716_005}"
+    l "Let's have tea!{#sp91_s1716_005}"
 
     # なあ、ルイズ。また、アレやるのか？
     voice "sp91_s1716_006"
@@ -846,11 +846,11 @@ label sp91_scene_1716:
 
 
     menu:
-        "It's a bit embarrassing, don't you think?{#sp91_c_1716_1853}":
+        "That might be a little embarrassing…{#sp91_c_1716_1853}":
             jump sp91_scene_1853
         "And if it works out?{#sp91_c_1716_1854}":
             jump sp91_scene_1854
-        "……M-Marvelous.{#sp91_c_1716_1855}":
+        "…M-Marvelous.{#sp91_c_1716_1855}":
             jump sp91_scene_1855
     return
 
@@ -865,7 +865,7 @@ label sp91_scene_1717:
     # うん！空いてる空いてる！！
 
     voice "sp91_s1717_003"
-    s "Yeah! Hungry, starving!!{#sp91_s1717_003}"
+    s "Yeah! I sure am!{#sp91_s1717_003}"
 
     # （なんかよく分かんないけど……ここはご機嫌とっとくべきだよな）
     th "I don't really get what's going on… but I should keep her in a good mood.{#sp91_s1717_004}"
@@ -926,18 +926,18 @@ label sp91_scene_1719:
     s "Absolutely not hungry.{#sp91_s1719_002}"
 
     # （ここで負けてなるものかっ！）
-    th "I won't lose here!{#sp91_s1719_003}"
+    th "I'm not giving in now!{#sp91_s1719_003}"
 
     # 全然！全く！完璧に！！
     voice "sp91_s1719_004"
-    s "Not at all! Not a bit! Perfectly!!{#sp91_s1719_004}"
+    s "Not at all! Not one bit! Not even a little!{#sp91_s1719_004}"
 
     # （俺は断固として自分の意志を……）
-    th "I will firmly stick to my own will…{#sp91_s1719_005}"
+    th "I'm standing my ground this time…{#sp91_s1719_005}"
 
     # ……。
     voice "sp91_s1719_006"
-    l "……"
+    l "…{#ch10_h_007}"
 
     # （って、なんか怒ってるし！！）
     th "Wait, she's getting angry!!{#sp91_s1719_007}"
@@ -975,7 +975,7 @@ label sp91_scene_1720:
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
     # じゃあ、今から食堂に行きましょう！
     voice "sp91_s1720_002"
-    l "Then let's go to the cafeteria now!{#sp91_s1720_002}"
+    l "Then let's go to the dining hall right now!{#sp91_s1720_002}"
 
     # へっ？
     voice "sp91_s1720_003"
@@ -1046,7 +1046,7 @@ label sp91_scene_1720:
     # そ、そう！余っちゃったからっ！
     $ show_sprites(("l 3 shy", "s 3 sad"))
     voice "sp91_s1720_026"
-    l "T-That's it! I made too much!{#sp91_s1720_026}"
+    l "T-That's it! There was some left over!{#sp91_s1720_026}"
 
     # あ……うん。分かった分かった。別にそんな、怒んなくても。
     voice "sp91_s1720_027"
@@ -1062,7 +1062,7 @@ label sp91_scene_1720:
     # あ、うん。もらう。美味そうだし。
     $ show_sprites(("l 3 sad", "s 3"))
     voice "sp91_s1720_031"
-    s "Ah, yeah. I'll take it. It looks delicious.{#sp91_s1720_031}"
+    s "Yeah, I'll have some. It looks delicious!{#sp91_s1720_031}"
 
     # [SPRITE   lay1     image=+337, level=160, dir=2A]
     # そ、それじゃあ。
@@ -1072,7 +1072,7 @@ label sp91_scene_1720:
 
     # うん。スプーンを。
     voice "sp91_s1720_034"
-    s "Yeah. The spoon.{#sp91_s1720_034}"
+    s "Yeah. Pass me the spoon.{#sp91_s1720_034}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -1087,7 +1087,7 @@ label sp91_scene_1720:
 
     # ……は？
     voice "sp91_s1720_041"
-    s "……Huh?{#sp91_s1720_041}"
+    s "…Huh?{#sp91_s1720_041}"
 
     # だから、あーん。
     voice "sp91_s1720_042"
@@ -1095,15 +1095,15 @@ label sp91_scene_1720:
 
     # ……。
     voice "sp91_s1720_043"
-    s "……"
+    s "…{#ch10_h_007}"
 
 
     menu:
-        "What punishment game is this?{#sp91_c_1720_1721}":
+        "What's this punishment for?{#sp91_c_1720_1721}":
             jump sp91_scene_1721
         "Is there poison in this?{#sp91_c_1720_1722}":
             jump sp91_scene_1722
-        "'Ahh'.{#sp91_c_1720_1723}":
+        "Ahh…{#sp91_c_1720_1723}":
             jump sp91_scene_1723
     return
 
@@ -1116,7 +1116,7 @@ label sp91_scene_1721:
     $ dissolve_fx("l_feed", type="cg", new_music="t3")
     # 何の罰ゲーム？
     voice "sp91_s1721_002"
-    s "What punishment game is this?{#sp91_s1721_002}"
+    s "Is this some kind of forfeit?{#sp91_s1721_002}"
 
     # [EVENT_CG event    image=+181, level=80]
     $ dissolve_fx("l_feed_3", type="cg")
@@ -1200,7 +1200,7 @@ label sp91_scene_1723:
     $ dissolve_fx("l_feed", type="cg", new_music="t3")
     # あーん。
     voice "sp91_s1723_002"
-    s "'Ahh'.{#sp91_s1723_002}"
+    s "Ahh…{#sp91_s1723_002}"
 
     # （何たくらんでるのか知らないけど……、逆らわない方が身のためだよな）
     th "I don't know what she's plotting… but it's in my best interest not to argue.{#sp91_s1723_003}"
@@ -1238,13 +1238,13 @@ label sp91_scene_1724:
 
     # いやー、やっぱ美味いよなあ、この食堂の料理！
     voice "sp91_s1724_006"
-    s "Man, the food in this cafeteria is always so good!{#sp91_s1724_006}"
+    s "Man, the food in this dining hall is always so good!{#sp91_s1724_006}"
 
     # [EVENT_CG event    image=+180, level=80]
     $ dissolve_fx("l_feed_2", type="cg")
     # ……。
     voice "sp91_s1724_008"
-    l "……"
+    l "…{#ch10_h_007}"
 
     # いやー、もう、俺のたったひとつの楽しみなんだよなあ、メシ喰うのはっ！！
     voice "sp91_s1724_009"
@@ -1252,7 +1252,7 @@ label sp91_scene_1724:
 
     # ……。
     voice "sp91_s1724_010"
-    l "……"
+    l "…{#ch10_h_007}"
 
     # って……あれ？どうした？ルイズ？
     voice "sp91_s1724_011"
@@ -1260,7 +1260,7 @@ label sp91_scene_1724:
 
     # ……。
     voice "sp91_s1724_012"
-    l "……"
+    l "…{#ch10_h_007}"
 
     # もしもーし。ルイズさーん。
     voice "sp91_s1724_013"
@@ -1270,7 +1270,7 @@ label sp91_scene_1724:
     $ dissolve_fx("l_feed_3", type="cg")
     # ……なによ。
     voice "sp91_s1724_015"
-    l "……What?{#sp91_s1724_015}"
+    l "…What?{#sp91_s1724_015}"
 
     # へ？
     voice "sp91_s1724_016"
@@ -1294,7 +1294,7 @@ label sp91_scene_1724:
 
     # サイトのばかぁぁぁっ！！
     voice "sp91_s1724_021"
-    l "You stupid Saitooo!!{#sp91_s1724_021}"
+    l "Saito, you idiot!{#sp91_s1724_021}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -1322,7 +1322,7 @@ label sp91_scene_1733:
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
     # まあ、空いてるかな。
     voice "sp91_s1733_002"
-    s "Well, maybe it's not crowded.{#sp91_s1733_002}"
+    s "Well, I guess I'm a little hungry.{#sp91_s1733_002}"
 
     # な、なによ、別に無理しなくたって、い、いいんだから。
     voice "sp91_s1733_003"
@@ -1334,7 +1334,7 @@ label sp91_scene_1733:
 
     # ……そう？
     voice "sp91_s1733_005"
-    l "……Is that so?{#sp91_s1733_005}"
+    l "…Is that so?{#sp91_s1733_005}"
 
     # → next scene 1736
     jump sp91_scene_1736
@@ -1349,7 +1349,7 @@ label sp91_scene_1734:
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
     # さすがご主人様！実はぺこぺこ！！
     voice "sp91_s1734_002"
-    s "As expected of my Master! I'm starving!!{#sp91_s1734_002}"
+    s "You know me well, Mistress! I'm starving!{#sp91_s1734_002}"
 
     # あ、あら、そうだったの。それならそう言えば良かったのに……。
     voice "sp91_s1734_003"
@@ -1357,7 +1357,7 @@ label sp91_scene_1734:
 
     # いやあ、さすが思慮深いご主人様です。この使い魔めのことを、よく分かっておられる！
     voice "sp91_s1734_004"
-    s "Nah, you're such a thoughtful Master. You understand your familiar so well!{#sp91_s1734_004}"
+    s "My, what a thoughtful mistress you are! You know your humble familiar so well!{#sp91_s1734_004}"
 
     # な、なによ。お、おだてたって、何も出ないんだから。
     voice "sp91_s1734_005"
@@ -1369,7 +1369,7 @@ label sp91_scene_1734:
 
     # ま、まあ、いいわ。そ、そういうことにしておいてあげる。
     voice "sp91_s1734_007"
-    l "F-Fine. I'll let you think that, then.{#sp91_s1734_007}"
+    l "F-Fine. I'll take your word for it.{#sp91_s1734_007}"
 
     # → next scene 1736
     jump sp91_scene_1736
@@ -1498,7 +1498,7 @@ label sp91_scene_1736:
     l "How is it? Good?"
 
     # （い、いや、これはおいしいとかまずいとか、それ以前の問題で……）
-    th "N-No, this isn't a matter of good or bad… it's something else entirely…{#sp91_s1736_036}"
+    th "N-No, forget whether it tastes good or bad… There's a more basic problem here…{#sp91_s1736_036}"
 
     # 一口じゃ分からなかったかしら？じゃあ、もう一口。あーん。
     voice "sp91_s1736_037"
@@ -1535,13 +1535,13 @@ label sp91_scene_1736:
 
     # あ、やっぱり分かった？これはね、わたしが作ってみたの。見よう見まねで。
     voice "sp91_s1736_052"
-    l "Oh, you figured it out? I made this myself, you know. Just by watching.{#sp91_s1736_052}"
+    l "Oh, you could tell? I tried making it myself. I just copied what I'd seen.{#sp91_s1736_052}"
 
     # [EVENT_CG event    image=+180, level=80]
     $ dissolve_fx("l_feed_2", type="cg")
     # あ、で、でもっ！勘違いしないでよね！
     voice "sp91_s1736_054"
-    l "A-And, but! Don't get the wrong idea!{#sp91_s1736_054}"
+    l "B-But don't get the wrong idea!{#sp91_s1736_054}"
 
     # 別にアンタのために作ったって訳じゃなくて、作ってみたかったから作っただけで……。
     voice "sp91_s1736_055"
@@ -1549,7 +1549,7 @@ label sp91_scene_1736:
 
     # あ……そ、そでしゅか……。
     voice "sp91_s1736_056"
-    s "Ah… I-I see…{#sp91_s1736_056}"
+    s "Oh… I-I thee…{#sp91_s1736_056}"
 
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
@@ -1559,7 +1559,7 @@ label sp91_scene_1736:
 
     # い、いえ……なんでもないでしゅ……。
     voice "sp91_s1736_059"
-    s "N-No… it's nothing…{#sp91_s1736_059}"
+    s "N-No… It's nothing…{#sp91_s1736_059}"
 
     # それで！どう、味の方は？割と、自信作なんだけど。
     voice "sp91_s1736_060"
@@ -1570,13 +1570,13 @@ label sp91_scene_1736:
     s "Y-You're proud of it!?{#sp91_s1736_061}"
 
     # （こ、これが……？）
-    th "Th-This is…?{#sp91_s1736_062}"
+    th "O-Of this…?{#sp91_s1736_062}"
 
 
     menu:
-        "It's a very unique flavor{#sp91_c_1736_1737}":
+        "That's quite a distinctive flavor.{#sp91_c_1736_1737}":
             jump sp91_scene_1737
-        "Somehow, tears came to my eyes{#sp91_c_1736_1738}":
+        "I'm tearing up for some reason…{#sp91_c_1736_1738}":
             jump sp91_scene_1738
         "It's awful!!{#sp91_c_1736_1739}":
             jump sp91_scene_1739
@@ -1591,7 +1591,7 @@ label sp91_scene_1737:
     $ dissolve_fx("l_feed", type="cg", new_music="t3")
     # 大変個性的なお味です……。
     voice "sp91_s1737_002"
-    s "It's a very unique flavor…{#sp91_s1737_002}"
+    s "It has a most… distinctive flavor…{#sp91_s1737_002}"
 
     # そう？料理はあんまり得意じゃないんだけど……。もう少し自信もってもいいかな？
     voice "sp91_s1737_003"
@@ -1616,17 +1616,17 @@ label sp91_scene_1738:
     $ dissolve_fx("l_feed", type="cg", new_music="t3")
     # なんか、涙が出てきた……。
     voice "sp91_s1738_002"
-    s "Somehow, I got teary-eyed…{#sp91_s1738_002}"
+    s "For some reason my eyes are watering…{#sp91_s1738_002}"
 
     # [EVENT_CG event    image=+180, level=80]
     $ dissolve_fx("l_feed_2", type="cg")
     # な、なによ、大げさね。そんなに褒めたって、何も出ないんだから。
     voice "sp91_s1738_004"
-    l "W-What are you, so dramatic? Flattery won't get you anything.{#sp91_s1738_004}"
+    l "Y-You're exaggerating! Flattery won't get you anything, you know.{#sp91_s1738_004}"
 
     # あ、あはははは。ご、ご主人様は天才でしゅ……。
     voice "sp91_s1738_005"
-    s "A-Ahahahaha. M-Master is a genius…{#sp91_s1738_005}"
+    s "A-Ahahaha… M-My mistress is a geniuth…{#sp91_s1738_005}"
 
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
@@ -1662,15 +1662,15 @@ label sp91_scene_1739:
 
     # は、はあ……大変、美味でしゅ……。
     voice "sp91_s1739_005"
-    s "H-Haah… It's very good…{#sp91_s1739_005}"
+    s "Y-Yes… It's deliciouth…{#sp91_s1739_005}"
 
     # ふぅ……。もう少し気の利いたことを言えるようになって欲しいわ。
     voice "sp91_s1739_006"
-    l "Hmph… I wish you could say something a little cleverer.{#sp91_s1739_006}"
+    l "Sigh… I wish you'd learn to come up with a better compliment.{#sp91_s1739_006}"
 
     # これ以上気の利いた事なんて言えるか……。
     voice "sp91_s1739_007"
-    s "As if I could say anything cleverer than that…{#sp91_s1739_007}"
+    s "Like I could possibly top that…{#sp91_s1739_007}"
 
     # え？何か言った？
     voice "sp91_s1739_008"
@@ -1694,7 +1694,7 @@ label sp91_scene_1740:
     $ dissolve_fx("l_feed", type="cg", new_music="t3")
     # でも、アンタは幸せ者よ？
     voice "sp91_s1740_002"
-    l "But you're a lucky one, aren't you?{#sp91_s1740_002}"
+    l "You know, you're a lucky guy.{#sp91_s1740_002}"
 
     # そ、そうでしょうか……？
     voice "sp91_s1740_003"
@@ -1702,11 +1702,11 @@ label sp91_scene_1740:
 
     # そうよ！こんなに可愛くて、優しくて、料理の上手なご主人様なんて、そうそういないんだから。
     voice "sp91_s1740_004"
-    l "That's right! There aren't many masters as cute, kind, and good at cooking as me.{#sp91_s1740_004}"
+    l "Of course! How often do you find a mistress as cute and kind as me who can cook this well, too?{#sp91_s1740_004}"
 
     # は、はぁ……。
     voice "sp91_s1740_005"
-    s "H-Haah…{#sp91_s1740_005}"
+    s "R-Right…{#sp91_s1740_005}"
 
     # 感謝の言葉は？
     voice "sp91_s1740_006"
@@ -1724,7 +1724,7 @@ label sp91_scene_1740:
 
     # ええっと……。ボ、ボクハステキナゴシュジンサマヲモテテシアワセダナァ、ワァイ。
     voice "sp91_s1740_010"
-    s "U-Um… I-I'm happy to have such a wonderful Master. Yay.{#sp91_s1740_010}"
+    s "U-Um… I-I'm so happy to have such a wonderful mistress. Hooray.{#sp91_s1740_010}"
 
     # 何か引っかかる言い方ね。まあ、いいけど。
     voice "sp91_s1740_011"
@@ -1734,7 +1734,7 @@ label sp91_scene_1740:
     $ dissolve_fx("l_feed", type="cg")
     # こんなステキなご主人様を放って他の女の子にしっぽ振ったりなんかしちゃ駄目よ？
     voice "sp91_s1740_013"
-    l "You mustn't leave a wonderful Master like me and go wagging your tail at other girls, okay?{#sp91_s1740_013}"
+    l "You wouldn't leave a wonderful mistress like me to go wagging your tail at other girls, would you?{#sp91_s1740_013}"
 
     # は、はい……分かりましたぁ……。
     voice "sp91_s1740_014"
@@ -1777,11 +1777,11 @@ label sp91_scene_1742:
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
     # ……わ、分からないです。女の子が何を考えてるかなんて。
     voice "sp91_s1742_002"
-    s "…Well, I don't know. What girls are thinking, and all that.{#sp91_s1742_002}"
+    s "…I-I have no idea what goes on in a girl's head.{#sp91_s1742_002}"
 
     # サイトは知ろうとしていないだけ。どうして分からないの？
     voice "sp91_s1742_003"
-    l "You're just not trying to find out. Why don't you know?{#sp91_s1742_003}"
+    l "You don't even try, Saito. Why can't you understand?{#sp91_s1742_003}"
 
     # → next scene 1744
     jump sp91_scene_1744
@@ -1798,11 +1798,11 @@ label sp91_scene_1743:
     th "…Louise's whisper… right by my ear… She smells so good…{#sp91_s1743_002}"
 
     # （お、俺の中の狼さんが……）
-    th "Oh, the Wolf-san inside me is…{#sp91_s1743_003}"
+    th "Th-The wolf in me is starting to…{#sp91_s1743_003}"
 
     # うふふ、どうしたのサイト？顔が真っ赤よ。
     voice "sp91_s1743_004"
-    l "Ufufu. What's wrong, Saito? Your face is all red.{#sp91_s1743_004}"
+    l "Hehe. What's wrong, Saito? You're bright red.{#sp91_s1743_004}"
 
     # → next scene 1744
     jump sp91_scene_1744
@@ -1824,7 +1824,7 @@ label sp91_scene_1744:
 
     # は、はひ……聞いておりますぅ……。
     voice "sp91_s1744_004"
-    s "H-Hah… I'm listening, I really am…{#sp91_s1744_004}"
+    s "Y-Yes… I'm listening, ma'am…{#sp91_s1744_004}"
 
     # じゃあ、ちゃんと返事をしなさい。
     voice "sp91_s1744_005"
@@ -1832,7 +1832,7 @@ label sp91_scene_1744:
 
     # あ、あの……ちょっと……。近づきすぎてませんか、ご主人様？
     voice "sp91_s1744_006"
-    s "U-Um… a little… Aren't you getting too close, mistress?{#sp91_s1744_006}"
+    s "U-Um… Aren't you a little too close, Mistress?{#sp91_s1744_006}"
 
     # ……もしかして、イヤ？
     voice "sp91_s1744_007"
@@ -1840,7 +1840,7 @@ label sp91_scene_1744:
 
     # ちょ、ちょっと落ち着かないかな～～、なんて。
     voice "sp91_s1744_008"
-    s "I-It's just a little hard to sit still, or something…{#sp91_s1744_008}"
+    s "I-It's just… It's making me a little nervous, that's all.{#sp91_s1744_008}"
 
     # [EVENT_CG event    image=+183, level=80]
     $ dissolve_fx("l_ear_2", type="cg")
@@ -1852,11 +1852,11 @@ label sp91_scene_1744:
     $ dissolve_fx("l_ear", type="cg")
     # ……サ、サイトは嬉しくないの？
     voice "sp91_s1744_012"
-    l "…S-Saito, aren't you happy?{#sp91_s1744_012}"
+    l "…S-Saito, don't you like it?{#sp91_s1744_012}"
 
     # ああっ、耳にルイズの桜色の唇がぁ……。
     voice "sp91_s1744_013"
-    s "Aah! Louise's cherry-blossom-pink lips on my ear…!{#sp91_s1744_013}"
+    s "Ah! Louise's soft pink lips are touching my ear…!{#sp91_s1744_013}"
 
 
     menu:
@@ -1864,7 +1864,7 @@ label sp91_scene_1744:
             jump sp91_scene_1745
         "I-I'm not happy about this at all!{#sp91_c_1744_1746}":
             jump sp91_scene_1746
-        "But I can't hold back!{#sp91_c_1744_1747}":
+        "I-I can't hold back!{#sp91_c_1744_1747}":
             jump sp91_scene_1747
     return
 
@@ -1877,11 +1877,11 @@ label sp91_scene_1745:
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
     # ……う、嬉しいけどぉ！り、理性の限界がぁっ！
     voice "sp91_s1745_002"
-    s "…I-I'm happy, but! My reason is at its limit!{#sp91_s1745_002}"
+    s "…I-I do, but… I'm barely holding it together!{#sp91_s1745_002}"
 
     # これはおしおきなの。ちゃんと耐えなさい。
     voice "sp91_s1745_003"
-    l "This is your punishment. Endure it properly."
+    l "This is your punishment. You'll just have to bear it."
 
     # は、はい……。
     voice "sp91_s1745_004"
@@ -1900,7 +1900,7 @@ label sp91_scene_1746:
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
     # う、嬉しくなんてないぞっ！
     voice "sp91_s1746_002"
-    s "I-I'm not happy about this!{#sp91_s1746_002}"
+    s "I-I don't like it at all!{#sp91_s1746_002}"
 
     # [EVENT_CG event    image=+183, level=80]
     $ dissolve_fx("l_ear_2", type="cg")
@@ -1910,17 +1910,17 @@ label sp91_scene_1746:
 
     # る、ルイズの色香になんて惑わされないんだからな！
     voice "sp91_s1746_005"
-    s "I-I won't be seduced by Louise's charms, I tell you!{#sp91_s1746_005}"
+    s "I-I won't fall for your charms, Louise!{#sp91_s1746_005}"
 
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # なによ……。思いっきり動揺してるじゃない。もう、素直じゃないんだから……。
     voice "sp91_s1746_007"
-    l "What was that… You're completely flustered. Honestly, you're so stubborn…{#sp91_s1746_007}"
+    l "Oh, really…? You're all flustered. Why can't you just admit it…?{#sp91_s1746_007}"
 
     # これはおしおきなの。ちゃんと耐えなさい。
     voice "sp91_s1746_008"
-    l "This is your punishment. Endure it properly."
+    l "This is your punishment. You'll just have to bear it."
 
     # は、はい……。
     voice "sp91_s1746_009"
@@ -1938,29 +1938,29 @@ label sp91_scene_1747:
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
     # （が、我慢できないっ！理性の限界っ！）
-    th "But I can't hold back! My reason is at its limit!{#sp91_s1747_002}"
+    th "I-I can't take it! I'm about to lose control!{#sp91_s1747_002}"
 
     # （ルっ、ルイズぅぅっ！）[EVENT_CG event    image=+183, level=80]
     $ dissolve_fx("l_ear_2", type="cg")
-    th "L-Louiseeee…!{#sp91_s1747_003}"
+    th "L-Louiiise!{#sp91_s1747_003}"
 
     # 何、振り向こうとしてるのよ、このバカ犬っ！
     voice "sp91_s1747_004"
-    l "What are you trying to turn around for, you stupid dog!{#sp91_s1747_004}"
+    l "Why are you trying to turn around, you stupid dog?!{#sp91_s1747_004}"
 
     # き、きゃいーん！
     voice "sp91_s1747_005"
-    s "K-Kyaaain!{#sp91_s1747_005}"
+    s "Y-Yelp!{#sp91_s1747_005}"
 
     # ホントにもうっ！……バカ犬なんだから。
     voice "sp91_s1747_006"
-    l "Honestly, really! …You're such a stupid dog.{#sp91_s1747_006}"
+    l "Oh, honestly! …You really are a stupid dog.{#sp91_s1747_006}"
 
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # これはおしおきなの。ちゃんと耐えなさい。
     voice "sp91_s1747_008"
-    l "This is your punishment. Endure it properly."
+    l "This is your punishment. You'll just have to bear it."
 
     # は、はい……。
     voice "sp91_s1747_009"
@@ -2019,7 +2019,7 @@ label sp91_scene_1749:
     $ dissolve_fx("l_ear", type="cg")
     # ……うふふ、動揺してるんだ？
     voice "sp91_s1749_009"
-    l "…Ufufu. You're flustered, aren't you?{#sp91_s1749_009}"
+    l "…Hehe. You're flustered, aren't you?{#sp91_s1749_009}"
 
     # → next scene 1752
     jump sp91_scene_1752
@@ -2040,7 +2040,7 @@ label sp91_scene_1750:
     $ dissolve_fx("l_ear_2", type="cg")
     # な、なによ。気持ちよくなかった！？
     voice "sp91_s1750_004"
-    l "W-What? Did it not feel good!?{#sp91_s1750_004}"
+    l "W-What? Didn't you like it?!{#sp91_s1750_004}"
 
     # い、いや！その、なんというか……。
     voice "sp91_s1750_005"
@@ -2059,7 +2059,7 @@ label sp91_scene_1751:
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
     # （へ、平常心！平常心！）
-    th "Hah, calm down! Stay calm!{#sp91_s1751_002}"
+    th "K-Keep calm! Stay calm!{#sp91_s1751_002}"
 
     # ……ねぇ、どうしたの、サイト？黙ってばかりで。そんなに嫌だった？
     voice "sp91_s1751_003"
@@ -2096,7 +2096,7 @@ label sp91_scene_1752:
 
     # ねえ？サイトは……うれしくないの？
     voice "sp91_s1752_005"
-    l "Hey? Saito, aren't you… happy?{#sp91_s1752_005}"
+    l "Saito… Don't you like it?{#sp91_s1752_005}"
 
     # え、ええと……。
     voice "sp91_s1752_006"
@@ -2106,9 +2106,9 @@ label sp91_scene_1752:
     menu:
         "I'm happy. Please continue.{#sp91_c_1752_1753}":
             jump sp91_scene_1753
-        "D-Don't be all over me!{#sp91_c_1752_1754}":
+        "D-Don't cling to me like that!{#sp91_c_1752_1754}":
             jump sp91_scene_1754
-        "My reason is at its limit!{#sp91_c_1752_1755}":
+        "I-I'm about to lose control!{#sp91_c_1752_1755}":
             jump sp91_scene_1755
     return
 
@@ -2121,7 +2121,7 @@ label sp91_scene_1753:
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
     # う、うれしいです。……続けてください。
     voice "sp91_s1753_002"
-    s "I-I'm happy. …Please continue.{#sp91_s1753_002}"
+    s "I-I do. …Please keep going.{#sp91_s1753_002}"
 
     # あっ……うん。
     voice "sp91_s1753_003"
@@ -2129,11 +2129,11 @@ label sp91_scene_1753:
 
     # もうっ、仕方ないんだからっ。
     voice "sp91_s1753_004"
-    l "Honestly… I suppose I have no choice.{#sp91_s1753_004}"
+    l "Oh, what am I going to do with you?{#sp91_s1753_004}"
 
     # ねえ……こう？
     voice "sp91_s1753_005"
-    l "Hey… like this?{#sp91_s1753_005}"
+    l "…Like this?{#sp91_s1753_005}"
 
     # あ、ふぅっ。
     voice "sp91_s1753_006"
@@ -2141,7 +2141,7 @@ label sp91_scene_1753:
 
     # 首筋に……こういうのはどうかしら？
     voice "sp91_s1753_007"
-    l "On the nape of your neck… how's this?{#sp91_s1753_007}"
+    l "How about this… on the back of your neck?{#sp91_s1753_007}"
 
     # い、いいです。ご主人様っ。それ、もっとっ！
     voice "sp91_s1753_008"
@@ -2149,7 +2149,7 @@ label sp91_scene_1753:
 
     # うふふふっ。癖になりそう……。
     voice "sp91_s1753_009"
-    l "Ufufufu. I could get used to this…{#sp91_s1753_009}"
+    l "Hehehe. I could get used to this…{#sp91_s1753_009}"
 
     # → next scene 1756
     jump sp91_scene_1756
@@ -2170,17 +2170,17 @@ label sp91_scene_1754:
     $ dissolve_fx("l_ear_2", type="cg")
     # ……な、なによ。いきなり怒り出して。
     voice "sp91_s1754_004"
-    l "…W-What was that? Getting angry all of a sudden.{#sp91_s1754_004}"
+    l "…W-What? Why are you suddenly so angry?{#sp91_s1754_004}"
 
     # そ、そんなふうにされると……、いろいろ困るんだよ。男の子はっ！
     voice "sp91_s1754_005"
-    s "W-When you do that… it causes all sorts of problems. Guys do!{#sp91_s1754_005}"
+    s "W-When you do that… it makes things difficult for a guy, you know!{#sp91_s1754_005}"
 
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # もうっ、いいじゃない。少しぐらい。うふふっ。
     voice "sp91_s1754_007"
-    l "Oh, come on. A little bit won't hurt. Ufufu.{#sp91_s1754_007}"
+    l "Oh, come on. A little won't hurt. Hehe.{#sp91_s1754_007}"
 
     # → next scene 1756
     jump sp91_scene_1756
@@ -2195,7 +2195,7 @@ label sp91_scene_1755:
     $ dissolve_fx("l_ear", type="cg", new_music="t3")
     # り、理性の限界がぁっ！
     voice "sp91_s1755_002"
-    s "My reason is at its limit!{#sp91_s1755_002}"
+    s "I-I'm about to lose control!{#sp91_s1755_002}"
 
     # [EVENT_CG event    image=+183, level=80]
     $ dissolve_fx("l_ear_2", type="cg")
@@ -2217,7 +2217,7 @@ label sp91_scene_1755:
 
     # ……そ、その気って……もうっ！何を考えてるの？
     voice "sp91_s1755_008"
-    l "…T-That 'worked up'… Honestly! What are you thinking?{#sp91_s1755_008}"
+    l "…G-Got you worked up…? Honestly! What are you thinking?!{#sp91_s1755_008}"
 
     # ううっ、すいません。
     voice "sp91_s1755_009"
@@ -2227,7 +2227,7 @@ label sp91_scene_1755:
     $ dissolve_fx("l_ear", type="cg")
     # うふふ……。ホントに仕方ないんだから……。
     voice "sp91_s1755_011"
-    l "Ufufu… Honestly, there's just no helping it…{#sp91_s1755_011}"
+    l "Hehe… What am I going to do with you…?{#sp91_s1755_011}"
 
     # → next scene 1756
     jump sp91_scene_1756
@@ -2291,7 +2291,7 @@ label sp91_scene_1758:
 
     # ねぇ、なんでわたしのこと拒絶するの？サイト。
     voice "sp91_s1758_004"
-    l "Hey, why do you keep rejecting me? Saito.{#sp91_s1758_004}"
+    l "Saito, why do you keep pushing me away?{#sp91_s1758_004}"
 
     # → next scene 1760
     jump sp91_scene_1760
@@ -2313,11 +2313,11 @@ label sp91_scene_1759:
 
     # ねぇ、サイト……。わたしのこと……嫌いじゃないわよね？
     voice "sp91_s1759_004"
-    l "Say, Saito… You don't hate me… do you?{#sp91_s1759_004}"
+    l "Say, Saito… You do like me… don't you?{#sp91_s1759_004}"
 
     # ……う、うん。そ、そうなんだけど……。
     voice "sp91_s1759_005"
-    s "…Y-Yeah. T-That's right, but…{#sp91_s1759_005}"
+    s "…Y-Yeah, I-I do, but…{#sp91_s1759_005}"
 
     # → next scene 1760
     jump sp91_scene_1760
@@ -2423,19 +2423,19 @@ label sp91_scene_1762:
     $ shake_fx(duration=0.8)
     # ……ルイズっ……そ、そんな！
     voice "sp91_s1762_006"
-    s "…Louise… D-Don't!"
+    s "…Louise… Y-You can't…!"
 
     # [EVENT_CG event    image=+182, level=80]
     $ dissolve_fx("l_ear", type="cg")
     # ご主人様のことを見てくれない悪い子にはおしおきなんだから……。
     voice "sp91_s1762_008"
-    l "Naughty children who don't look at their master get punished…{#sp91_s1762_008}"
+    l "This is what happens to naughty boys who ignore their mistress…{#sp91_s1762_008}"
 
     # [EVENT_CG event    image=+184, level=80]
     $ dissolve_fx("l_ear_3", type="cg")
     # はうう……。ご、ご主人様～～っ！
     voice "sp91_s1762_010"
-    s "Aah… M-Masterrrr!{#sp91_s1762_010}"
+    s "Aah… M-Mistress!{#sp91_s1762_010}"
 
     # [EVENT_CG event    image=+182, level=80]
     # → next scene 1764
@@ -2463,7 +2463,7 @@ label sp91_scene_1763:
     $ shake_fx(duration=0.8)
     # ……ルイズっ……そ、そんな！
     voice "sp91_s1763_006"
-    s "…Louise… D-Don't!"
+    s "…Louise… Y-You can't…!"
 
     # [EVENT_CG event    image=+182, level=80]
     # → next scene 1764
@@ -2507,17 +2507,17 @@ label sp91_scene_1765:
     $ fade_fx("sky_night", type="cg", new_music="t3")
     pause(2.0)
     # （でも、寝顔はホントかわいいよな。さすがは貴族のお嬢さま）
-    th "But her sleeping face really is cute. She's a noble lady, after all.{#sp91_s1765_002}"
+    th "She really is cute when she's asleep. A proper young noblewoman…{#sp91_s1765_002}"
 
     # （おとぎ話の眠り姫みたいで……）
-    th "Like a sleeping beauty from a fairy tale…{#sp91_s1765_003}"
+    th "Just like Sleeping Beauty in the fairy tale…{#sp91_s1765_003}"
 
     # ……。
     s "…{#sp91_s1765_004}"
 
     # ……んっ……スゥスゥ……。
     voice "sp91_s1765_005"
-    l "…Mm… su-su…"
+    l "…Mm… Zzz…"
 
     # （やばい……ドキドキしてきたぞ……）→ next scene 1768
     th "This is bad… my heart's starting to race…"
@@ -2534,14 +2534,14 @@ label sp91_scene_1766:
     $ fade_fx("sky_night", type="cg", new_music="t3")
     pause(2.0)
     # （ま、まずい、よこしまな考えが……）
-    th "T-This is bad, these wicked thoughts…{#sp91_s1766_002}"
+    th "Th-This is bad… I'm getting ideas I shouldn't…{#sp91_s1766_002}"
 
     # ……んっ……スゥスゥ……。
     voice "sp91_s1766_003"
-    l "…Mm… su-su…"
+    l "…Mm… Zzz…"
 
     # （や、やめるんだ！俺！）
-    th "Stop it! Me!{#sp91_s1766_004}"
+    th "G-Get a grip, Saito!{#sp91_s1766_004}"
 
     # ……ふにっ、ふにふにっ。
     th "…Squish… squish-squish…{#sp91_s1766_005}"
@@ -2578,7 +2578,7 @@ label sp91_scene_1767:
 
     # ……んっ……スゥスゥ……。
     voice "sp91_s1767_004"
-    l "…Mm… su-su…"
+    l "…Mm… Zzz…"
 
     # （……ルイズの寝息……体温……）
     th "…Louise's breathing… her warmth…{#sp91_s1767_005}"
@@ -2632,21 +2632,21 @@ label sp91_scene_1769:
     th "…I mustn't give in to temptation.{#sp91_s1769_002}"
 
     # （や、やせ我慢は男の美学なんだっ！）
-    th "Staying stoic is a man's pride!{#sp91_s1769_003}"
+    th "A-A real man never lets on how hard it is!{#sp91_s1769_003}"
 
     # ……んっ……サイトぉ……。
     voice "sp91_s1769_004"
     l "…Mm… Saitooo…{#sp91_s1769_004}"
 
     # （……くっ、そ、そんな寝言で、お、俺を誘惑するんじゃない！）
-    th "…Damn, don't you try to seduce me with that sleep-talk!{#sp91_s1769_005}"
+    th "…Damn it! D-Don't tempt me by saying my name in your sleep!{#sp91_s1769_005}"
 
     # （お、俺は誘惑には屈しないのであります！）
     th "I shall not yield to temptation!{#sp91_s1769_006}"
 
     # ……バカ犬……スゥスゥ……。
     voice "sp91_s1769_007"
-    l "…Stupid dog… su-su…{#sp91_s1769_007}"
+    l "…Stupid dog… Zzz…{#sp91_s1769_007}"
 
     # （と、いうことでおやすみなさい！）
     th "So, with that said — good night!{#sp91_s1769_008}"
@@ -2683,13 +2683,13 @@ label sp91_scene_1770:
     $ fade_fx("sky_night", type="cg", new_music="t3")
     pause(2.0)
     # （……だ、駄目だって！俺！）
-    th "…N-No, I said! Stop it, me!{#sp91_s1770_002}"
+    th "…N-No, Saito! Don't even think about it!{#sp91_s1770_002}"
 
     # （も、もし、そんなことをしたのがルイズにバレたら……）
     th "I-If Louise found out I did something like that…{#sp91_s1770_003}"
 
     # （や、やめろぉぉぉっ！）
-    th "S-Stop itttt!{#sp91_s1770_004}"
+    th "S-Stooop!{#sp91_s1770_004}"
 
     # （ルイズの鼻をつまむなんて！）
     th "Pinching Louise's nose!{#sp91_s1770_005}"
@@ -2699,14 +2699,14 @@ label sp91_scene_1770:
     l "…Eep…{#sp91_s1770_006}"
 
     # （か、かわいい反応を……。い、いつもの仕返しだからな）
-    th "C-Cute reaction… I-It's just her usual payback, that's all.{#sp91_s1770_007}"
+    th "Wh-What a cute sound… Th-That's payback for everything she puts me through!{#sp91_s1770_007}"
 
     # ……んっ、んんんっ？
     voice "sp91_s1770_008"
     l "…Mm, mmm?{#sp91_s1770_008}"
 
     # （ま、まずい！）[SPRITE   lay1     hide][SPRITE   lay5     hide
-    th "T-Trouble!{#sp91_s1770_009}"
+    th "U-Uh-oh!{#sp91_s1770_009}"
 
     # んっ……サイト……？
     $ dissolve_fx("l_s_sleep", duration=1.0, type="cg", hide=True, window_hide=True)
@@ -2761,17 +2761,17 @@ label sp91_scene_1771:
     l "…Saito, quiet! Mumble mumble…{#sp91_s1771_005}"
 
     # （……ぐ、ぐぉぉぉっ！！俺の偉大なところにクリティカルヒット！というか痛恨の一撃！）
-    th "…G-Gah!! A critical hit to my awesomeness! Or rather, a crushing blow!{#sp91_s1771_006}"
+    th "…G-Gah! A critical hit to my manhood! Make that a crushing blow!{#sp91_s1771_006}"
 
     # （な、何しやがる！ルイズ！）
-    th "W-What are you doing! Louise!{#sp91_s1771_007}"
+    th "W-What the hell are you doing, Louise?!{#sp91_s1771_007}"
 
     # ……バカ犬！むにゃむにゃ……。
     voice "sp91_s1771_008"
     l "…Stupid dog! Mumble mumble…{#sp91_s1771_008}"
 
     # （はあ、もう……。……い、いや、助かったというべきかな？）
-    th "Phew… …N-No, maybe I should be glad?{#sp91_s1771_009}"
+    th "Oh, man… W-Wait, maybe she actually saved me…?{#sp91_s1771_009}"
 
     # おやすみ。ルイズ。
     voice "sp91_s1771_010"
@@ -2814,11 +2814,11 @@ label sp91_scene_1773:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # ……べ、別にいいけど？
     voice "sp91_s1773_002"
-    s "……B-But, it's fine, really……?{#sp91_s1773_002}"
+    s "…S-Sure, I don't mind…{#sp91_s1773_002}"
 
     # ……そう？じゃあ……。
     voice "sp91_s1773_003"
-    l "……Is that so? Then……{#sp91_s1773_003}"
+    l "…Is that so? Then…{#sp91_s1773_003}"
 
     # → next scene 1776
     jump sp91_scene_1776
@@ -2833,19 +2833,19 @@ label sp91_scene_1774:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # ちょ、ちょっと！腕枕って……。
     voice "sp91_s1774_002"
-    s "W-Wait! You want me to be your arm pillow……?{#sp91_s1774_002}"
+    s "W-Wait! You want to rest your head on my arm…?{#sp91_s1774_002}"
 
     # ……いいの？
     voice "sp91_s1774_003"
-    s "……Are you sure?{#sp91_s1774_003}"
+    s "…Are you sure?{#sp91_s1774_003}"
 
     # もう、わたしがしてって言ってるのよ。
     voice "sp91_s1774_004"
-    l "Come on, I'm telling you to do it.{#sp91_s1774_004}"
+    l "Well, I'm the one asking, aren't I?{#sp91_s1774_004}"
 
     # え、ええと……了解です。
     voice "sp91_s1774_005"
-    s "E-Er…… Understood.{#sp91_s1774_005}"
+    s "E-Er… Understood.{#sp91_s1774_005}"
 
     # → next scene 1776
     jump sp91_scene_1776
@@ -2864,11 +2864,11 @@ label sp91_scene_1775:
 
     # ……もうっ、なんで？
     voice "sp91_s1775_003"
-    l "……Honestly, why?{#sp91_s1775_003}"
+    l "…Honestly, why?{#sp91_s1775_003}"
 
     # ……我慢できなくなるかもしれないし。
     voice "sp91_s1775_004"
-    s "……I might not be able to hold back anymore.{#sp91_s1775_004}"
+    s "…I might not be able to hold back anymore.{#sp91_s1775_004}"
 
     # 我慢って？何を？
     voice "sp91_s1775_005"
@@ -2876,7 +2876,7 @@ label sp91_scene_1775:
 
     # え、ええと……。なんでもない。
     voice "sp91_s1775_006"
-    s "E-Er…… It's nothing.{#sp91_s1775_006}"
+    s "E-Er… It's nothing.{#sp91_s1775_006}"
 
     # い、いいわよ。別に気にしないから。
     voice "sp91_s1775_007"
@@ -2884,11 +2884,11 @@ label sp91_scene_1775:
 
     # ……え？い、いいの？
     voice "sp91_s1775_008"
-    s "……Eh? Are you sure it's okay?{#sp91_s1775_008}"
+    s "…Eh? Are you sure it's okay?{#sp91_s1775_008}"
 
     # へ、変な意味じゃないわよ？信じてるからって意味よ！
     voice "sp91_s1775_009"
-    l "H-It's not some weird meaning! I mean that I trust you!{#sp91_s1775_009}"
+    l "D-Don't get the wrong idea! I just mean I trust you!{#sp91_s1775_009}"
 
     # → next scene 1776
     jump sp91_scene_1776
@@ -2911,7 +2911,7 @@ label sp91_scene_1776:
 
     # ……サイトの体、暖かいね。
     voice "sp91_s1776_005"
-    l "……Saito, you're so warm.{#sp91_s1776_005}"
+    l "…Saito, you're so warm.{#sp91_s1776_005}"
 
     # そ、そう？
     voice "sp91_s1776_006"
@@ -2919,31 +2919,31 @@ label sp91_scene_1776:
 
     # うん……。
     voice "sp91_s1776_007"
-    l "Mm……{#sp91_s1776_007}"
+    l "Mm…{#sp91_s1776_007}"
 
     # こうやってサイトの腕に耳を当ててると、なんだかすごく落ち着くの……フワ……。
     voice "sp91_s1776_008"
-    l "When I put my ear against your arm like this, I feel so at ease…… so soft……{#sp91_s1776_008}"
+    l "When I rest my head on your arm like this, I feel so peaceful… *yawn*{#sp91_s1776_008}"
 
     # ええと、その……光栄です。
     voice "sp91_s1776_009"
-    s "Um, that's…… an honor.{#sp91_s1776_009}"
+    s "Um, that's… an honor.{#sp91_s1776_009}"
 
     # なんだか眠くなっちゃった……。
     voice "sp91_s1776_010"
-    l "I'm getting sleepy……{#sp91_s1776_010}"
+    l "I'm getting sleepy…{#sp91_s1776_010}"
 
     # 俺はルイズの体の方が暖かく感じるけど……。
     voice "sp91_s1776_011"
-    s "I feel like Louise is the warmer one, though……{#sp91_s1776_011}"
+    s "I think you're the warmer one, Louise…{#sp91_s1776_011}"
 
     # もう……ルイズじゃなくて……。……ご主人様……でしょ……。スゥスゥ……。
     voice "sp91_s1776_012"
-    l "Come on…… not Louise…… It's…… Master…… right……? Su-su……{#sp91_s1776_012}"
+    l "Honestly… It's not Louise… It's… Mistress… remember…? Zzz…{#sp91_s1776_012}"
 
     # ……あ、あの？ルイズ？
     voice "sp91_s1776_013"
-    s "……U-Um? Louise?{#sp91_s1776_013}"
+    s "…U-Um? Louise?{#sp91_s1776_013}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -2953,10 +2953,10 @@ label sp91_scene_1776:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # （……はぁ、まったく勝手だよな）
-    th "……Haa, she really does as she pleases.{#sp91_s1776_019}"
+    th "…Man, she just does whatever she wants.{#sp91_s1776_019}"
 
     # （でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）[SPRITE   lay5     hide
-    th "But having a girl's weight in my arms…… isn't bad at all.{#sp91_s1776_020}"
+    th "Still, holding a girl in my arms like this… feels pretty good.{#sp91_s1776_020}"
 
     # ………。……。…。[BG       stage    image=+90, level=200][TRANS
     $ fade_fx("sky_night", type="cg")
@@ -2965,16 +2965,16 @@ label sp91_scene_1776:
 
     # ……スゥスゥ。
     voice "sp91_s1776_022"
-    l "……Su-su.{#sp91_s1776_022}"
+    l "…Zzz…{#sp91_s1776_022}"
 
     # （……ぐぉぉぉ、し、痺れた！……う、腕の感覚がない）
-    s "(……Guhhh, i-it's gone numb! ……Ugh, I can't feel my arm.) / Gently, take it out…… / Endure it, endure it! / Wake Louise up……{#sp91_s1776_023}"
+    th "…Gah, i-it's gone numb! I can't feel my arm!{#sp91_s1776_023}"
 
 
     menu:
-        "Gently… take it off…{#sp91_c_1776_1777}":
+        "Gently slip my arm out…{#sp91_c_1776_1777}":
             jump sp91_scene_1777
-        "Endure it, endure it!{#sp91_c_1776_1778}":
+        "Hang in there! Hang in there!{#sp91_c_1776_1778}":
             jump sp91_scene_1778
         "Wake Louise up…{#sp91_c_1776_1779}":
             jump sp91_scene_1779
@@ -2989,39 +2989,39 @@ label sp91_scene_1777:
     $ fade_fx("sky_night", type="cg", new_music="t3")
     pause(2.0)
     # （……そ、そおっとルイズの頭の下から腕を抜いて）
-    th "……G-Gently, I slide my arm out from under Louise's head{#sp91_s1777_002}"
+    th "…E-Easy now… Just slip my arm out from under Louise's head…{#sp91_s1777_002}"
 
     # ……んっ……ダメっ、サイト……。
     voice "sp91_s1777_003"
-    l "……Mm…… No, Saito……{#sp91_s1777_003}"
+    l "…Mm… No, Saito…{#sp91_s1777_003}"
 
     # （うっ、しがみついてこられた！）
     th "Ugh, she clung onto me!{#sp91_s1777_004}"
 
     # ……い、行っちゃヤダ……。
     voice "sp91_s1777_005"
-    l "……I don't want you to go……{#sp91_s1777_005}"
+    l "…I don't want you to go…{#sp91_s1777_005}"
 
     # （寝言？）
     th "Sleep talking?"
 
     # はいはい、大丈夫……。どこにも行かないよ。
     voice "sp91_s1777_007"
-    s "Yes, yes, it's fine…… I'm not going anywhere.{#sp91_s1777_007}"
+    s "Yes, yes, it's fine… I'm not going anywhere.{#sp91_s1777_007}"
 
     # ……んっ、約束よ……スゥスゥ。
     voice "sp91_s1777_008"
-    l "……Mm, promise me…… Su-su.{#sp91_s1777_008}"
+    l "…Mm… Promise me… Zzz…{#sp91_s1777_008}"
 
     # （はぁ、痺れても仕方ないか）
-    th "Haa, I guess there's no help for it even if it's numb.{#sp91_s1777_009}"
+    th "Well, I guess I'll have to live with a numb arm.{#sp91_s1777_009}"
 
     # ……かわいい寝顔だな。
     voice "sp91_s1777_010"
-    s "……What a cute sleeping face."
+    s "…You're so cute when you're asleep."
 
     # （いつもこんな感じだったら、かわいくていいのになぁ）→ next scene 1780
-    th "If it was always like this, it'd be so cute……{#sp91_s1777_011}"
+    th "If only she were this sweet all the time…{#sp91_s1777_011}"
     # → next scene 1780
     jump sp91_scene_1780
     return
@@ -3036,24 +3036,24 @@ label sp91_scene_1778:
     pause(2.0)
     # ……かわいい寝顔だな。
     voice "sp91_s1778_002"
-    s "……What a cute sleeping face."
+    s "…You're so cute when you're asleep."
 
     # （こ、このしびれは男の名誉の負傷なのだ！）
-    th "T-This numbness is a wound of a man's honor!{#sp91_s1778_003}"
+    th "A-A numb arm is a badge of honor for a man!{#sp91_s1778_003}"
 
     # ……んっ、サイト……スゥスゥ。
     voice "sp91_s1778_004"
-    l "……Mm, Saito…… Su-su."
+    l "…Mm, Saito… Zzz…"
 
     # （寝言？）
     th "Sleep talking?"
 
     # ……ううっ、我慢するよ！すればいいんだろ！
     voice "sp91_s1778_006"
-    s "……Ugh, I'll endure it! That's what I should do, right!{#sp91_s1778_006}"
+    s "…Ugh, fine, I'll put up with it! Happy now?!{#sp91_s1778_006}"
 
     # （はぁ、痺れても仕方ないか……）→ next scene 1780
-    th "Haa, I guess there's no help for it even if it's numb……{#sp91_s1778_007}"
+    th "Well, I guess I'll have to live with a numb arm…{#sp91_s1778_007}"
     # → next scene 1780
     jump sp91_scene_1780
     return
@@ -3072,27 +3072,27 @@ label sp91_scene_1779:
 
     # ……うるさい、バカ犬……スゥスゥ。
     voice "sp91_s1779_003"
-    l "……Noisy, stupid dog…… Su-su.{#sp91_s1779_003}"
+    l "…Quiet, stupid dog… Zzz…{#sp91_s1779_003}"
 
     # （……起きてくれないよ）
-    th "……She won't wake up.{#sp91_s1779_004}"
+    th "…She won't wake up.{#sp91_s1779_004}"
 
     # ……んっ、サイト……スゥスゥ。
     voice "sp91_s1779_005"
-    l "……Mm, Saito…… Su-su."
+    l "…Mm, Saito… Zzz…"
 
     # （寝言？夢に俺が出てるのか……）
-    th "Sleep talking? Am I in her dream……?{#sp91_s1779_006}"
+    th "Sleep talking? Am I in her dream…?{#sp91_s1779_006}"
 
     # ……んっ、ふふ……。
     voice "sp91_s1779_007"
-    l "……Mm, hehe……{#sp91_s1779_007}"
+    l "…Mm, hehe…{#sp91_s1779_007}"
 
     # （こんな寝顔をしてる女の子を起こそうなんて奴は、男じゃないよな……）
-    th "Any guy who'd wake a girl with a face like this…… isn't a man.{#sp91_s1779_008}"
+    th "What kind of man would wake a girl when she's sleeping so sweetly…?{#sp91_s1779_008}"
 
     # （はぁ、我慢するか。おやすみ、ルイズ……）→ next scene 1780
-    th "Haa, I'll just put up with it. Good night, Louise……{#sp91_s1779_009}"
+    th "Haa, I'll just put up with it. Good night, Louise…{#sp91_s1779_009}"
     # → next scene 1780
     jump sp91_scene_1780
     return
@@ -3123,11 +3123,11 @@ label sp91_scene_1781:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # な、なんというか……。
     voice "sp91_s1781_002"
-    s "W-What can I say……{#sp91_s1781_002}"
+    s "W-Well, how do I put this…{#sp91_s1781_002}"
 
     # 女の子って暖かくてやわらかいなあ……。って思って。
     voice "sp91_s1781_003"
-    s "Girls are so warm and soft…… That's what I was thinking.{#sp91_s1781_003}"
+    s "Girls are so warm and soft… That's what I was thinking.{#sp91_s1781_003}"
 
     # ば、馬鹿っ！なに考えてるのよ！
     voice "sp91_s1781_004"
@@ -3135,15 +3135,15 @@ label sp91_scene_1781:
 
     # し、仕方ないだろ！ホントにそう思っちゃったんだから！
     voice "sp91_s1781_005"
-    s "I-It can't be helped! I really did think that!{#sp91_s1781_005}"
+    s "I-I can't help it! That's what came to mind!{#sp91_s1781_005}"
 
     # ……女の子って不思議だよな。
     voice "sp91_s1781_006"
-    s "……Girls are mysterious, aren't they?{#sp91_s1781_006}"
+    s "…Girls are mysterious, aren't they?{#sp91_s1781_006}"
 
     # ……そう？女の子にしてみたら、男の子のほうがよっぽど不思議な生きものよ。
     voice "sp91_s1781_007"
-    l "……Really? From a girl's point of view, boys are far more mysterious creatures.{#sp91_s1781_007}"
+    l "…Really? From a girl's point of view, boys are far more mysterious creatures.{#sp91_s1781_007}"
 
     # → next scene 1784
     jump sp91_scene_1784
@@ -3158,11 +3158,11 @@ label sp91_scene_1782:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # ……やっぱり、ちいさいよなぁ。
     voice "sp91_s1782_002"
-    s "……After all, you're so small.{#sp91_s1782_002}"
+    s "…You really are small, though.{#sp91_s1782_002}"
 
     # ……な、なんの話かしら？
     voice "sp91_s1782_003"
-    l "……W-What are you talking about?{#sp91_s1782_003}"
+    l "…W-What are you talking about?{#sp91_s1782_003}"
 
     # い、いや、なんでもないです。
     voice "sp91_s1782_004"
@@ -3170,25 +3170,25 @@ label sp91_scene_1782:
 
     # バ、バカ犬……。わたしのどこについて、誰と比べたの？言ってみなさい。
     voice "sp91_s1782_005"
-    l "S-Stupid dog…… What about me, and who did you compare me to? Say it.{#sp91_s1782_005}"
+    l "S-Stupid dog… What part of me are you comparing to someone else? And to whom? Out with it!{#sp91_s1782_005}"
 
     # ……す、すいましぇん。
     voice "sp91_s1782_006"
-    s "……I-I'm sorry.{#sp91_s1782_006}"
+    s "…I-I'm sorry.{#sp91_s1782_006}"
 
     # ……背とか体つきの話です。
     voice "sp91_s1782_007"
-    s "……I was talking about your height and build.{#sp91_s1782_007}"
+    s "…I was talking about your height and build.{#sp91_s1782_007}"
 
     # ……へ？あ、ああ、そうだったの。て、てっきり……。
     voice "sp91_s1782_008"
-    l "……Eh? O-Oh, that's what you meant. I-I thought……{#sp91_s1782_008}"
+    l "…Eh? O-Oh, that's what you meant. I-I thought…{#sp91_s1782_008}"
 
     # （……やっぱりムネのこと、気にしてるんだ）
-    th "……She really is self-conscious about her chest.{#sp91_s1782_009}"
+    th "…She really is self-conscious about her chest.{#sp91_s1782_009}"
 
     # （が、頑張るんだぞ。ルイズ）→ next scene 1784
-    th "But hang in there, Louise.{#sp91_s1782_010}"
+    th "H-Hang in there, Louise.{#sp91_s1782_010}"
     # → next scene 1784
     jump sp91_scene_1784
     return
@@ -3202,22 +3202,22 @@ label sp91_scene_1783:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # あはは、は……なんでもないです。
     voice "sp91_s1783_002"
-    s "Ahaha, ha…… It's nothing.{#sp91_s1783_002}"
+    s "Ahaha, ha… It's nothing.{#sp91_s1783_002}"
 
     # ……き、きっと、わたしのことをなにか馬鹿にしてたんでしょ？
     voice "sp91_s1783_003"
-    l "……Y-You were making fun of me somehow, weren't you?{#sp91_s1783_003}"
+    l "…Y-You were making fun of me somehow, weren't you?{#sp91_s1783_003}"
 
     # （ひ、被害妄想だって！……ルイズの奴、コンプレックスが強すぎだ）
-    th "H-Her persecution complex! ……Louise has way too much of an inferiority complex.{#sp91_s1783_004}"
+    th "S-She's imagining things! …Man, Louise is way too self-conscious.{#sp91_s1783_004}"
 
     # ほ、ホントホント！ルイズかわいいなあ、とかそんなことだよ。
     voice "sp91_s1783_005"
-    s "R-Really, really! I was just thinking how cute Louise is, that's all.{#sp91_s1783_005}"
+    s "H-Honest! I was just thinking how cute you are, Louise. That's all.{#sp91_s1783_005}"
 
     # ……ホント？
     voice "sp91_s1783_006"
-    l "……Really?{#sp91_s1783_006}"
+    l "…Really?{#sp91_s1783_006}"
 
     # ホントに、サイトはわたしのことをかわいいって思ってくれてるの？
     voice "sp91_s1783_007"
@@ -3225,11 +3225,11 @@ label sp91_scene_1783:
 
     # も、もちろんだって！俺のご主人様は、メチャかわいい女の子だって！
     voice "sp91_s1783_008"
-    s "O-Of course! My master is an incredibly cute girl!{#sp91_s1783_008}"
+    s "O-Of course! My mistress is absolutely adorable!{#sp91_s1783_008}"
 
     # うふふ、ありがと。
     voice "sp91_s1783_009"
-    l "Ufufu, thank you.{#sp91_s1783_009}"
+    l "Hehe, thanks.{#sp91_s1783_009}"
 
     # → next scene 1784
     jump sp91_scene_1784
@@ -3244,21 +3244,21 @@ label sp91_scene_1784:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # ……それで、その。
     voice "sp91_s1784_002"
-    s "……So, um.{#sp91_s1784_002}"
+    s "…So, um.{#sp91_s1784_002}"
 
     # もう少し離れてほしいなあ……って。
     voice "sp91_s1784_003"
-    s "I want you to move a little farther away…… or something.{#sp91_s1784_003}"
+    s "I was hoping you'd move over a little…{#sp91_s1784_003}"
 
     # ……イヤ！
     voice "sp91_s1784_004"
-    l "……No!{#sp91_s1784_004}"
+    l "…No!{#sp91_s1784_004}"
 
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # は、はうっっ！そんなぁ……。
     voice "sp91_s1784_006"
-    s "G-Gah! That's too much……{#sp91_s1784_006}"
+    s "W-What?! Come on…{#sp91_s1784_006}"
 
     # こ、これは罰なんだもん！
     voice "sp91_s1784_007"
@@ -3266,7 +3266,7 @@ label sp91_scene_1784:
 
 
     menu:
-        "This slow torture is too cruel~~!{#sp91_c_1784_1785}":
+        "It's cruel to leave me hanging like this!{#sp91_c_1784_1785}":
             jump sp91_scene_1785
         "I-If you come at me, what am I supposed to do?{#sp91_c_1784_1786}":
             jump sp91_scene_1786
@@ -3283,37 +3283,37 @@ label sp91_scene_1785:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # ……生殺しなんて酷すぎるって～～！
     voice "sp91_s1785_002"
-    s "……This slow torture is too cruel~~!{#sp91_s1785_002}"
+    s "…Making me suffer like this is just plain cruel!{#sp91_s1785_002}"
 
     # 酷いから罰になるんだもん！
     voice "sp91_s1785_003"
-    l "It's cruel, that's why it's a punishment!{#sp91_s1785_003}"
+    l "That's what makes it a punishment!{#sp91_s1785_003}"
 
     # ……サイトがちゃんと反省するまでこうするんだから！
     voice "sp91_s1785_004"
-    l "……I'll keep this up until Saito properly reflects!{#sp91_s1785_004}"
+    l "…I'll keep this up until you're really sorry!{#sp91_s1785_004}"
 
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
     # は、はうっ～～っ！
     voice "sp91_s1785_006"
-    s "H-Hugh~~!{#sp91_s1785_006}"
+    s "G-Gah!{#sp91_s1785_006}"
 
     # か、勘弁してください～～。
     voice "sp91_s1785_007"
-    s "P-Please forgive me~~.{#sp91_s1785_007}"
+    s "P-Please, have mercy…{#sp91_s1785_007}"
 
     # ……俺、どうにかなっちゃいますって！
     voice "sp91_s1785_008"
-    s "……I'm going to lose it here!{#sp91_s1785_008}"
+    s "…I'm going to lose it here!{#sp91_s1785_008}"
 
     # うふふ……おやすみ、サイト。
     voice "sp91_s1785_009"
-    l "Ufufu…… Good night, Saito.{#sp91_s1785_009}"
+    l "Hehe… Good night, Saito.{#sp91_s1785_009}"
 
     # ……もし、変なことなんてしたら、許さ……ないんだから……ね……。
     voice "sp91_s1785_010"
-    l "……If you do anything strange, I won't…… forgive you…… okay……{#sp91_s1785_010}"
+    l "…If you try anything funny, I won't… forgive you… got it…?{#sp91_s1785_010}"
 
     # → next scene 1788
     jump sp91_scene_1788
@@ -3328,31 +3328,31 @@ label sp91_scene_1786:
     $ dissolve_fx("l_s_sleep", type="cg", new_music="t3")
     # お、襲われたらどうするんだよ。
     voice "sp91_s1786_002"
-    s "I-If you come at me, what am I supposed to do?{#sp91_s1786_002}"
+    s "W-What if I make a move on you?{#sp91_s1786_002}"
 
     # ……わたしを、襲っちゃうの？
     voice "sp91_s1786_003"
-    l "……You'd attack me?{#sp91_s1786_003}"
+    l "…Would you really do that to me?{#sp91_s1786_003}"
 
     # 襲わない！誓って絶対に襲わないけど……。
     voice "sp91_s1786_004"
-    s "I wouldn't! I swear I'd never attack you……{#sp91_s1786_004}"
+    s "No! I swear I'd never do that! But…{#sp91_s1786_004}"
 
     # その、ボク……バカ犬だし……。やっぱり、自信が。
     voice "sp91_s1786_005"
-    s "I mean, I'm…… a stupid dog…… After all, I'm not confident.{#sp91_s1786_005}"
+    s "Well, I'm… a stupid dog, you know… I'm not so sure I can trust myself.{#sp91_s1786_005}"
 
     # ……サイトはわたしのこと大事に思ってくれてるのね。
     voice "sp91_s1786_006"
-    l "……You do care about me, Saito.{#sp91_s1786_006}"
+    l "…You do care about me, Saito.{#sp91_s1786_006}"
 
     # ……なら、わたしはサイトを信じるわ。
     voice "sp91_s1786_007"
-    l "……Then I'll trust you, Saito.{#sp91_s1786_007}"
+    l "…Then I'll trust you, Saito.{#sp91_s1786_007}"
 
     # ま、まって！だから簡単に信じないでって！
     voice "sp91_s1786_008"
-    s "W-Wait! That's why I said don't trust me so easily!{#sp91_s1786_008}"
+    s "W-Wait! I just told you not to trust me so easily!{#sp91_s1786_008}"
 
     # 耐えるハメになるのは俺なんだって！
     voice "sp91_s1786_009"
@@ -3360,15 +3360,15 @@ label sp91_scene_1786:
 
     # ……すぅ。
     voice "sp91_s1786_010"
-    l "……Su.{#sp91_s1786_010}"
+    l "…Zzz…{#sp91_s1786_010}"
 
     # ……ね、寝るな！寝ないで！ちょっと！
     voice "sp91_s1786_011"
-    s "……Hey, don't sleep! Don't fall asleep! Hey!{#sp91_s1786_011}"
+    s "…Hey, don't sleep! Don't fall asleep! Hey!{#sp91_s1786_011}"
 
     # ……うるさい。バカ犬。
     voice "sp91_s1786_012"
-    l "……Noisy. Stupid dog.{#sp91_s1786_012}"
+    l "…Quiet, stupid dog.{#sp91_s1786_012}"
 
     # → next scene 1788
     jump sp91_scene_1788
@@ -3403,7 +3403,7 @@ label sp91_scene_1787:
 
     # じゃ、じゃあね……。……おやすみ。サイト。
     voice "sp91_s1787_007"
-    l "W-Well, see you then… …Good night, Saito.{#sp91_s1787_007}"
+    l "W-Well, then… Good night, Saito.{#sp91_s1787_007}"
 
     # は、はい……ですぅ。
     voice "sp91_s1787_008"
@@ -3462,7 +3462,7 @@ label sp91_scene_1789:
 
     # 男の子なんでしょ！堂々としてなさいっ！
     voice "sp91_s1789_008"
-    l "You're a boy, aren't you?! Then carry yourself with confidence!{#sp91_s1789_008}"
+    l "You're a man, aren't you? Stand tall!{#sp91_s1789_008}"
 
     # → next scene 1792
     jump sp91_scene_1792
@@ -3489,7 +3489,7 @@ label sp91_scene_1790:
 
     # み、見せるのは恥ずかしいというか……、心の準備というものが……ほら？
     voice "sp91_s1790_005"
-    s "I-It's not just that showing it is embarrassing… I need to prepare myself mentally… you know?{#sp91_s1790_005}"
+    s "I-I'm embarrassed to let you see me like this… I need time to work up the nerve, you know?{#sp91_s1790_005}"
 
     # な、何を考えてるのよ！
     voice "sp91_s1790_006"
@@ -3497,7 +3497,7 @@ label sp91_scene_1790:
 
     # 男の子でしょ！堂々としなさいっ！
     voice "sp91_s1790_007"
-    l "You're a boy, right?! Act boldly!{#sp91_s1790_007}"
+    l "You're a man, aren't you? Stand tall!{#sp91_s1790_007}"
 
     # はい……。
     voice "sp91_s1790_008"
@@ -3520,7 +3520,7 @@ label sp91_scene_1791:
 
     # ……え、ええ、いいわよ！
     voice "sp91_s1791_003"
-    l "…Y-Yes, it's fine!{#sp91_s1791_003}"
+    l "…O-Of course!{#sp91_s1791_003}"
 
     # ……。
     voice "sp91_s1791_004"
@@ -3559,7 +3559,7 @@ label sp91_scene_1792:
 
     # 飼い主がバカ犬を洗ってあげるのに、なんの不思議があるっていうのよっ！変なこと考えちゃダメなんだからね！
     voice "sp91_s1792_004"
-    l "A master washing her silly dog — what's strange about that?! Don't you go thinking weird things, you hear?!{#sp91_s1792_004}"
+    l "What's so strange about a mistress giving her stupid dog a bath?! Don't get any funny ideas!{#sp91_s1792_004}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -3570,7 +3570,7 @@ label sp91_scene_1792:
 
     # ……ま、まったく、無駄に広い背中ね。
     voice "sp91_s1792_009"
-    l "…Honestly, what a needlessly broad back.{#sp91_s1792_009}"
+    l "…Honestly, does your back have to be so broad?{#sp91_s1792_009}"
 
     # ……ちょ、ちょっと意外だわ。
     voice "sp91_s1792_010"
@@ -3581,7 +3581,7 @@ label sp91_scene_1792:
     s "…{#sp91_s1792_011}"
 
     # （……な、なんで俺はこんなことになってるんだよ？）
-    s "…Why the heck am I in this situation?{#sp91_s1792_012}"
+    th "…H-How the heck did I get myself into this?{#sp91_s1792_012}"
 
     # ……。
     voice "sp91_s1792_013"
@@ -3589,10 +3589,10 @@ label sp91_scene_1792:
 
     # ……き、聞いてるの？洗いにくいわよ。反省しなさい！
     voice "sp91_s1792_014"
-    l "…A-Are you listening? You're hard to wash like this! You should be ashamed!{#sp91_s1792_014}"
+    l "…A-Are you listening? It's hard to scrub a back this big! You should be ashamed of yourself!{#sp91_s1792_014}"
 
     # （お、俺にどうしろっていうんだよっ！）
-    s "W-What does she want me to do?!{#sp91_s1792_015}"
+    th "W-What does she want me to do?!{#sp91_s1792_015}"
 
     # ……ど、どう？こんな感じ？
     voice "sp91_s1792_016"
@@ -3600,7 +3600,7 @@ label sp91_scene_1792:
 
     # あ～～、もう少し強くてもいいかな？
     voice "sp91_s1792_017"
-    s "Ahh~… a little harder might be good, actually?{#sp91_s1792_017}"
+    s "Ahh… Could you scrub a little harder?{#sp91_s1792_017}"
 
     # ……え、ええと、こうかしら？
     voice "sp91_s1792_018"
@@ -3617,11 +3617,11 @@ label sp91_scene_1792:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay5     hide, reset]
     # （ぐわっ！そ、それは……）
-    s "Gwah! T-That's…{#sp91_s1792_028}"
+    th "Gwah! T-That's…{#sp91_s1792_028}"
 
     # こうね！うふふ……。
     voice "sp91_s1792_029"
-    l "Like this! Ufufu…{#sp91_s1792_029}"
+    l "Like this! Hehe…{#sp91_s1792_029}"
 
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -3634,15 +3634,15 @@ label sp91_scene_1792:
     # [SPRITE   lay1     hide, reset]
     # [SPRITE   lay5     hide, reset]
     # （……ぐはっ、そいつは力を入れすぎ！）
-    s "…Guh! That was way too much force!{#sp91_s1792_039}"
+    th "…Ouch! That's way too hard!{#sp91_s1792_039}"
 
 
     menu:
-        "It might hurt a little?{#sp91_c_1792_1793}":
+        "Th-That hurts a little…{#sp91_c_1792_1793}":
             jump sp91_scene_1793
-        "Endure! Endure!{#sp91_c_1792_1794}":
+        "Hang in there! Hang in there!{#sp91_c_1792_1794}":
             jump sp91_scene_1794
-        "Let's switch!{#sp91_c_1792_1795}":
+        "Let's switch roles!{#sp91_c_1792_1795}":
             jump sp91_scene_1795
     return
 
@@ -3655,11 +3655,11 @@ label sp91_scene_1793:
     $ dissolve_fx("l_swimsuit", type="cg", new_music="t3")
     # ……あの。ちょ、ちょっと痛いかも？
     voice "sp91_s1793_002"
-    s "…U-Um. It might hurt a little?{#sp91_s1793_002}"
+    s "…Um… Th-That kind of hurts, you know?{#sp91_s1793_002}"
 
     # き、きゃあっ！
     voice "sp91_s1793_003"
-    l "K-Kyaa!{#sp91_s1793_003}"
+    l "E-Eek!{#sp91_s1793_003}"
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
@@ -3702,7 +3702,7 @@ label sp91_scene_1794:
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg", new_music="t3")
     # （こんな一生懸命に洗ってくれてるんだし、が、我慢！我慢！）
-    s "She's washing me so earnestly like this… I've got to endure! Endure!{#sp91_s1794_002}"
+    th "She's trying so hard… J-Just grin and bear it! Hang in there!{#sp91_s1794_002}"
 
     # ……あら、まだ弱かった？
     voice "sp91_s1794_003"
@@ -3736,7 +3736,7 @@ label sp91_scene_1794:
     # [SPRITE   lay5     hide, reset]
     # ギ、ギニャャーーーっ！
     voice "sp91_s1794_017"
-    s "G-Ginyaaaah!"
+    s "Y-Yaaagh!"
 
     # → next scene 1796
     jump sp91_scene_1796
@@ -3759,13 +3759,13 @@ label sp91_scene_1795:
 
     # ……いや、ほら、俺ばかりでも悪いし。ルイズの背中も……。
     voice "sp91_s1795_004"
-    s "…No, I mean, it's not right that only I get this. Louise's back too…{#sp91_s1795_004}"
+    s "…Well, it's only fair I return the favor. Let me wash your back too, Louise…{#sp91_s1795_004}"
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # な、なんでそうなるのよ！
     voice "sp91_s1795_006"
-    l "W-Why would it turn out like that?!{#sp91_s1795_006}"
+    l "W-Where did you get that idea?!{#sp91_s1795_006}"
 
     # だ、だまって洗われなさい！
     voice "sp91_s1795_007"
@@ -3783,7 +3783,7 @@ label sp91_scene_1795:
     # [SPRITE   lay5     hide, reset]
     # ギ、ギニャャーーーっ！
     voice "sp91_s1795_017"
-    s "G-Ginyaaaah!"
+    s "Y-Yaaagh!"
 
     # [EVENT_CG event    image=+187, level=80]
     # → next scene 1796
@@ -3807,13 +3807,13 @@ label sp91_scene_1796:
 
     # ……きゅう。
     voice "sp91_s1796_004"
-    s "…Kyuu.{#sp91_s1796_004}"
+    s "…Ugh…{#sp91_s1796_004}"
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……もうっ、だらしないわね！
     voice "sp91_s1796_006"
-    l "…Honestly, you're such a mess!{#sp91_s1796_006}"
+    l "…Honestly, you're such a lightweight!{#sp91_s1796_006}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -3832,16 +3832,16 @@ label sp91_scene_1797:
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg", new_music="t3")
     # （落ち着けるはずないだろ！）
-    s "There's no way I could calm down!{#sp91_s1797_002}"
+    th "There's no way I could calm down!{#sp91_s1797_002}"
 
     # （……やっぱり、お風呂ってのはさ、のんびり入るもんなんだと思うんですよ）
-    s "…After all, a bath is something you're supposed to relax in, I really think so.{#sp91_s1797_003}"
+    th "…I've always thought the whole point of a bath was to relax.{#sp91_s1797_003}"
 
     # （……一日の垢をザァーっと落としてね。くてくてになるまでお湯に浸かって、体と心をほぐす）
-    s "…Wash away the day's grime in one go, soak in the hot water until you're all wrinkled, and loosen up body and soul.{#sp91_s1797_004}"
+    th "…Rinse off the day's grime, then soak in the hot water till you go limp and all your cares melt away.{#sp91_s1797_004}"
 
     # （そして、風呂上りに飲む一杯の冷たい牛乳。ああ、日本に生まれて良かった。明日も頑張ろう！　と）
-    s "And then, a cold glass of milk after the bath. Ah, I'm glad I was born in Japan. I'll do my best again tomorrow! — that's what I was thinking.{#sp91_s1797_005}"
+    th "And afterward, a glass of cold milk. That's when you think, 'Man, am I glad I was born in Japan! Tomorrow I'll give it my all again!'{#sp91_s1797_005}"
 
     # ……それが！
     voice "sp91_s1797_006"
@@ -3849,7 +3849,7 @@ label sp91_scene_1797:
 
     # なんでこんな男の価値が試されるイベントになってるんだよ！
     voice "sp91_s1797_007"
-    s "Why did this turn into some event that tests a man's worth?!{#sp91_s1797_007}"
+    s "How did taking a bath turn into a test of my manhood?!{#sp91_s1797_007}"
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
@@ -3869,17 +3869,17 @@ label sp91_scene_1798:
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg", new_music="t3")
     # （正直、怖いよ……）
-    s "Honestly, I'm scared…{#sp91_s1798_002}"
+    th "Honestly, I'm scared…{#sp91_s1798_002}"
 
     # （あのルイズがこんなサービスをしてくれるなんて……ありえない！）
-    s "That Louise doing something like this for me… impossible!{#sp91_s1798_003}"
+    th "Louise, of all people, doing me a favor like this… No way!{#sp91_s1798_003}"
 
     # （……ワケ分かんないですよ。ホント）
-    s "…I don't understand it at all. Really.{#sp91_s1798_004}"
+    th "…I don't understand it at all. Really.{#sp91_s1798_004}"
 
     # （……もし他の女の子とかにバレたりしたら大変だよな）[EVENT_CG event    image=+188
     $ dissolve_fx("l_swimsuit_2", type="cg")
-    s "…That'd be terrible if another girl found out.{#sp91_s1798_005}"
+    th "…If any of the other girls found out, I'd be in trouble.{#sp91_s1798_005}"
 
     # ……なにか失礼なコト考えてるわね。
     voice "sp91_s1798_006"
@@ -3897,20 +3897,20 @@ label sp91_scene_1799:
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg", new_music="t3")
     # （……踊るアホウに、なんとやら）
-    s "…Like the dancing fool and the watching fool — or something.{#sp91_s1799_002}"
+    th "…What was that saying? Might as well dance and be a fool…{#sp91_s1799_002}"
 
     # （楽しみで楽しみで……。こう、踊っちゃうよ。俺は！）
-    s "I'm so happy, so happy… I just have to dance! Me, I mean!{#sp91_s1799_003}"
+    th "I'm so excited I could dance… In fact, I think I will!{#sp91_s1799_003}"
 
     # ふふ、ふふふふふ……。
     voice "sp91_s1799_004"
-    s "Fufu, fufufufufu…{#sp91_s1799_004}"
+    s "Heh, heh heh heh…{#sp91_s1799_004}"
 
     # [EVENT_CG event    image=+189, level=80]
     $ dissolve_fx("l_swimsuit_3", type="cg")
     # ……突然、ニヤけた顔をして踊り出すなんて大丈夫？
     voice "sp91_s1799_006"
-    l "…Are you okay, suddenly breaking into a grin and starting to dance?{#sp91_s1799_006}"
+    l "…Are you all right? You just started grinning and dancing out of nowhere.{#sp91_s1799_006}"
 
     # → next scene 1800
     jump sp91_scene_1800
@@ -3932,39 +3932,39 @@ label sp91_scene_1800:
 
     # な、なんでもないでしゅ……って。
     voice "sp91_s1800_004"
-    s "N-Nothing at all, I tell you…{#sp91_s1800_004}"
+    s "N-Nothing! Wait…{#sp91_s1800_004}"
 
     # そういえば、そ、その水着は？
     voice "sp91_s1800_005"
-    s "Now that I think of it… that swimsuit?{#sp91_s1800_005}"
+    s "Come to think of it, wh-what's with that swimsuit?{#sp91_s1800_005}"
 
     # [EVENT_CG event    image=+189, level=80]
     $ dissolve_fx("l_swimsuit_3", type="cg")
     # え、これ？ハルナからサイトの世界の水着だって聞いたんだけど……違ってた？
     voice "sp91_s1800_007"
-    l "Eh, this? Haruna told me it's the kind of swimsuit they wear in Saito's world… Was I wrong?{#sp91_s1800_007}"
+    l "This? Haruna told me it's the kind of swimsuit girls wear in your world, Saito… Isn't it?{#sp91_s1800_007}"
 
     # い、いやそれは間違ってないけど……。
     voice "sp91_s1800_008"
-    s "N-No, it's not wrong, but…{#sp91_s1800_008}"
+    s "N-No, she's right, but…{#sp91_s1800_008}"
 
     # （す、スクール水着？）[EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
-    s "A-A school swimsuit?{#sp91_s1800_009}"
+    th "A-A school swimsuit?{#sp91_s1800_009}"
 
     # 力加減とかの希望があれば聞いてあげるから、ちゃんと言うのよ？
     voice "sp91_s1800_010"
-    l "If you have any preferences about how hard I scrub, I'll listen — so tell me properly, okay?{#sp91_s1800_010}"
+    l "If you want me to scrub harder or go easier on you, just say so, all right?{#sp91_s1800_010}"
 
     # ……り、了解です。
     voice "sp91_s1800_011"
     s "…U-Understood.{#sp91_s1800_011}"
 
     # （……ガキの頃とかは、よく親に洗ってもらったりしたけどさ）
-    s "…When I was a kid, my parents used to wash me like this pretty often.{#sp91_s1800_012}"
+    th "…When I was a kid, my parents used to wash me like this pretty often.{#sp91_s1800_012}"
 
     # （なんか懐かしい感じだよな）
-    s "It feels kind of nostalgic, doesn't it?{#sp91_s1800_013}"
+    th "Kind of takes me back.{#sp91_s1800_013}"
 
     # どう、サイト？こんな感じ？
     voice "sp91_s1800_014"
@@ -3997,15 +3997,15 @@ label sp91_scene_1801:
     $ dissolve_fx("l_swimsuit", type="cg", new_music="t3")
     # ご、ごめん。気持ちよくてつい。
     voice "sp91_s1801_002"
-    s "S-Sorry. It just felt good, I couldn't help it.{#sp91_s1801_002}"
+    s "S-Sorry. It felt so good I just zoned out.{#sp91_s1801_002}"
 
     # うふふ、仕方ないわね。
     voice "sp91_s1801_003"
-    l "Ufufu. Can't be helped, I suppose.{#sp91_s1801_003}"
+    l "Hehe, I suppose I can't blame you.{#sp91_s1801_003}"
 
     # ……ほらほら、謝らなくていいから。続きよ続き！
     voice "sp91_s1801_004"
-    l "…Come on, come on, you don't need to apologize. Continue, continue!{#sp91_s1801_004}"
+    l "…Come on, there's no need to apologize. Let's get back to it!{#sp91_s1801_004}"
 
     # う、うん。
     voice "sp91_s1801_005"
@@ -4013,7 +4013,7 @@ label sp91_scene_1801:
 
     # ……でも、ちょっと意外だったな。ルイズにこんな風に背中流してもらって、リラックスできるなんて……。
     voice "sp91_s1801_006"
-    s "…But I have to say, I'm a bit surprised. That I could relax with Louise washing my back like this…{#sp91_s1801_006}"
+    s "…I'm a little surprised, though. I never thought I'd feel so relaxed with you washing my back, Louise…{#sp91_s1801_006}"
 
     # もっと緊張するって思ってた。
     voice "sp91_s1801_007"
@@ -4054,7 +4054,7 @@ label sp91_scene_1802:
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……よく言うわね。今のサイトの顔を鏡で見せてあげたいわ。
     voice "sp91_s1802_004"
-    l "…Oh, really? I'd love to show you the face you're making right now, in a mirror.{#sp91_s1802_004}"
+    l "…Oh, really? If only you could see your face in the mirror right now.{#sp91_s1802_004}"
 
     # ううっ、それは勘弁……。
     voice "sp91_s1802_005"
@@ -4062,7 +4062,7 @@ label sp91_scene_1802:
 
     # ほんとにもう。
     voice "sp91_s1802_006"
-    l "Honestly, really.{#sp91_s1802_006}"
+    l "Honestly, Saito…{#sp91_s1802_006}"
 
     # → next scene 1804
     jump sp91_scene_1804
@@ -4081,11 +4081,11 @@ label sp91_scene_1803:
 
     # よくこうして親に洗ってもらったなあ、って。
     voice "sp91_s1803_003"
-    s "How my parents used to wash me just like this, I thought.{#sp91_s1803_003}"
+    s "My parents used to wash me just like this.{#sp91_s1803_003}"
 
     # ……そう、サイトの家ではそうだったんだ。
     voice "sp91_s1803_004"
-    l "…I see. So that's how it was at Saito's home.{#sp91_s1803_004}"
+    l "…Oh, so that's how it was in your family, Saito.{#sp91_s1803_004}"
 
     # どこの家だってそんなもんだろう？
     voice "sp91_s1803_005"
@@ -4103,11 +4103,11 @@ label sp91_scene_1803:
 
     # ……ホントにもう！ご主人様がこんなことをしてあげるというありがたみを感じなさい！
     voice "sp91_s1803_009"
-    l "…Honestly! You should be grateful that your master is doing this for you!{#sp91_s1803_009}"
+    l "…Honestly! You should be grateful your mistress is doing this for you!{#sp91_s1803_009}"
 
     # ……は、は～～い！
     voice "sp91_s1803_010"
-    s "…Y-Yes~~!{#sp91_s1803_010}"
+    s "…Y-Yes!{#sp91_s1803_010}"
 
     # → next scene 1804
     jump sp91_scene_1804
@@ -4124,10 +4124,10 @@ label sp91_scene_1804:
     # [EVENT_CG event    image=+187, level=80]
     $ dissolve_fx("l_swimsuit", type="cg")
     # （……ああ、でも本当に気持ちいいな）
-    th "…Ah, but it really does feel good. ………Hah……{#sp91_s1804_003}"
+    th "…Ah, this really does feel good, though.{#sp91_s1804_003}"
 
     # （……はぁ……）
-    th "…Ah, but it really does feel good. ………Hah……{#sp91_s1804_004}"
+    th "…Ahh…{#sp91_s1804_004}"
 
     # ……ｚｚｚ。
     voice "sp91_s1804_005"
@@ -4149,7 +4149,7 @@ label sp91_scene_1804:
     $ dissolve_fx("l_swimsuit_2", type="cg")
     # ……な、なによ！ご主人様が一生懸命洗ってあげてるのに本人は気持ちよさそうにうたたね！？
     voice "sp91_s1804_010"
-    l "…W-What!? Your master is working so hard washing you, and you're dozing off looking all pleased!?{#sp91_s1804_010}"
+    l "…W-What?! Your mistress is working so hard to get you clean, and you're enjoying a nice little nap?!{#sp91_s1804_010}"
 
     # うわっうわわわっ！ご、ゴメン！気持ちよくて、つい！
     voice "sp91_s1804_011"
@@ -4157,13 +4157,13 @@ label sp91_scene_1804:
 
     # ホントにもう！まあ、でも……思わず寝てしまうほど気持ち良かったんでしょ？
     voice "sp91_s1804_012"
-    l "Honestly! Well, but… it felt so good you couldn't help falling asleep, didn't it?{#sp91_s1804_012}"
+    l "Honestly! Still… it felt so good you just drifted off, didn't you?{#sp91_s1804_012}"
 
     # [EVENT_CG event    image=+189, level=80]
     $ dissolve_fx("l_swimsuit_3", type="cg")
     # うふふ、仕方ないわね。
     voice "sp91_s1804_014"
-    l "Ufufu. It can't be helped, I suppose.{#sp91_s1804_014}"
+    l "Hehe, I suppose I can't blame you.{#sp91_s1804_014}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -4189,14 +4189,14 @@ label sp91_scene_1805:
 
     # はぁ、返事はいいけど……。……絶対に無理よね。だって、バカ犬だもの。
     voice "sp91_s1805_004"
-    l "Hah, your answer's fine, but… …There's no way, is there. You're a dumb dog, after all.{#sp91_s1805_004}"
+    l "Well, you say that… but you'll never manage it. You're a stupid dog, after all.{#sp91_s1805_004}"
 
     # （し、信用されてない？俺？）
-    th "H-Huh? You don't believe me? Me?{#sp91_s1805_005}"
+    th "S-She doesn't trust me? Me?!{#sp91_s1805_005}"
 
     # ……でも、いいわ。嘘でもそう言ってくれて。
     voice "sp91_s1805_006"
-    l "…But it's fine. Even if it's a lie, you said it for me.{#sp91_s1805_006}"
+    l "…Still, I'm glad you said it. Even if it was a lie.{#sp91_s1805_006}"
 
     # い、いや。結構本気だったんですけど……。
     voice "sp91_s1805_007"
@@ -4204,15 +4204,15 @@ label sp91_scene_1805:
 
     # いいの、無理しなくても。サイトが我慢できるわけないものね。動けないくらいお仕置きしておこうかしら？
     voice "sp91_s1805_008"
-    l "It's fine, you don't have to force yourself. There's no way Saito can hold back, right? Shall I punish you until you can't move?{#sp91_s1805_008}"
+    l "Don't strain yourself. We both know you can't resist, Saito. Maybe I should punish you until you can't move, just in case?{#sp91_s1805_008}"
 
     # が、頑張りますので……。それはやめてください～～っ！
     voice "sp91_s1805_009"
-    s "B-But I'll do my best…! Please, don't do that~~!{#sp91_s1805_009}"
+    s "B-But I'll do my best…! Please, don't do that!{#sp91_s1805_009}"
 
     # うふふ。はい、よろしい。
     voice "sp91_s1805_010"
-    l "Ufufu. Yes, that's good."
+    l "Hehe. Very good."
 
     # → next scene 1808
     jump sp91_scene_1808
@@ -4229,11 +4229,11 @@ label sp91_scene_1806:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # ……ま、前向きに善処します。
     voice "sp91_s1806_003"
-    s "…Well, I'll take a positive approach.{#sp91_s1806_003}"
+    s "…I-I'll give it my earnest consideration.{#sp91_s1806_003}"
 
     # 前向きに善処って何？もっともらしい言葉でごまかさないでよ。
     voice "sp91_s1806_004"
-    l "What's that, 'a positive approach'? Don't fudge it with fancy words.{#sp91_s1806_004}"
+    l "What do you mean, 'earnest consideration'? Don't try to fool me with fancy words.{#sp91_s1806_004}"
 
     # ううっ、ごめんなさい。
     voice "sp91_s1806_005"
@@ -4241,15 +4241,15 @@ label sp91_scene_1806:
 
     # ちゃんと反省するんだからね！
     voice "sp91_s1806_006"
-    l "You'd better really reflect on this, you know!{#sp91_s1806_006}"
+    l "You'd better learn your lesson!{#sp91_s1806_006}"
 
     # ……わ、分かりました。反省して努力しますぅ！
     voice "sp91_s1806_007"
-    s "…I-I understand. I'll reflect and try harder!{#sp91_s1806_007}"
+    s "…Y-Yes, ma'am! I'll learn my lesson and try harder!{#sp91_s1806_007}"
 
     # うふふ。はい、よろしい。
     voice "sp91_s1806_008"
-    l "Ufufu. Yes, that's good."
+    l "Hehe. Very good."
 
     # → next scene 1808
     jump sp91_scene_1808
@@ -4266,7 +4266,7 @@ label sp91_scene_1807:
     $ dissolve_fx("ready_to_blow_2", type="cg")
     # は、反省はしますけど……。他の女の子を見ないなんて……、無理じゃないかと？
     voice "sp91_s1807_003"
-    s "I-I do feel remorse, but… Not looking at other girls… Isn't that impossible?{#sp91_s1807_003}"
+    s "I-I know I was wrong, but… how am I supposed to never look at another girl?{#sp91_s1807_003}"
 
     # ……ホント、バカ犬なんだから。こんなときは、嘘でもいいから女の子を安心させるものでしょ！
     voice "sp91_s1807_004"
@@ -4278,7 +4278,7 @@ label sp91_scene_1807:
 
     # ……で、でも。わたしにウソは許さないからね！
     voice "sp91_s1807_006"
-    l "…B-But. I won't forgive lies to me, you know!{#sp91_s1807_006}"
+    l "…B-But don't you dare lie to me!{#sp91_s1807_006}"
 
     # ちょっ、それは横暴！
     voice "sp91_s1807_007"
@@ -4294,7 +4294,7 @@ label sp91_scene_1807:
 
     # うふふ。はい、よろしい。
     voice "sp91_s1807_010"
-    l "Ufufu. Yes, that's good."
+    l "Hehe. Very good."
 
     # → next scene 1808
     jump sp91_scene_1808
@@ -4314,7 +4314,7 @@ label sp91_scene_1808:
     l "Jeez, you got awfully dirty, didn't you.{#sp91_s1808_003}"
 
     # （汚した原因はルイズだろ？）
-    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_004}"
+    th "You're the one who got me dirty, Louise!{#sp91_s1808_004}"
 
     # ……これは、お風呂が必要ね。
     voice "sp91_s1808_005"
@@ -4326,11 +4326,11 @@ label sp91_scene_1808:
 
     # ……飼い主の責任として、バカ犬をキレイにしてあげないとね。
     voice "sp91_s1808_007"
-    l "…As your owner, I have to clean up my dumb dog, don't I.{#sp91_s1808_007}"
+    l "…Well, it's my duty as an owner to give my stupid dog a bath.{#sp91_s1808_007}"
 
     # ちょ、ちょっと待って～～っ！
     voice "sp91_s1808_008"
-    s "W-Wait a second~~!{#sp91_s1808_008}"
+    s "W-Wait a second!{#sp91_s1808_008}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -4338,10 +4338,10 @@ label sp91_scene_1808:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_013}"
+    th "……… …… …{#sp91_s1808_013}"
 
     # （はあ、なんでこんなことに？）
-    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_014}"
+    th "Man, how did I end up like this?{#sp91_s1808_014}"
 
     # ……ねえ、サイト？どこかかゆいところはある？
     voice "sp91_s1808_015"
@@ -4349,10 +4349,10 @@ label sp91_scene_1808:
 
     # ええと……しょの……。
     voice "sp91_s1808_016"
-    s "Um… the, uh… down there…{#sp91_s1808_016}"
+    s "Um… W-Well…{#sp91_s1808_016}"
 
     # （だから、そのスクール水着はなんだよ！）
-    th "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_017}"
+    th "And what's with that school swimsuit, anyway?!{#sp91_s1808_017}"
 
     # どう？背中流すのもなかなか上手でしょ？
     voice "sp91_s1808_018"
@@ -4360,11 +4360,11 @@ label sp91_scene_1808:
 
     # は、はぁい。お上手であります！
     voice "sp91_s1808_019"
-    s "Y-Yes! Most excellent, it is!{#sp91_s1808_019}"
+    s "Y-Yes, ma'am! You're very good at it!{#sp91_s1808_019}"
 
     # うふふ、ありがと！
     voice "sp91_s1808_020"
-    l "Ufufu, thank you!{#sp91_s1808_020}"
+    l "Hehe, thanks!{#sp91_s1808_020}"
 
     # ……さてと。
     voice "sp91_s1808_021"
@@ -4388,11 +4388,11 @@ label sp91_scene_1808:
     $ dissolve_fx("l_swimsuit", type="cg")
     # あらどうしたの？狐につままれたような顔をして……ふふっ。
     voice "sp91_s1808_027"
-    l "My, what's wrong? You look like a fox has bewitched you… Fufu.{#sp91_s1808_027}"
+    l "Oh, what's the matter? You look like you've seen a ghost… Hehe.{#sp91_s1808_027}"
 
     # いや、怖い聞き違いをしたな～～と。
     voice "sp91_s1808_028"
-    s "No, I just thought I heard something terrifying~~.{#sp91_s1808_028}"
+    s "I could've sworn I just heard something terrifying…{#sp91_s1808_028}"
 
     # あら、そうだったの？
     voice "sp91_s1808_029"
@@ -4400,7 +4400,7 @@ label sp91_scene_1808:
 
     # ……ご主人様の言葉を聞き違えたりなんかしちゃダメよ。
     voice "sp91_s1808_030"
-    l "…You mustn't mishear your master's words, you know.{#sp91_s1808_030}"
+    l "…You really should listen more carefully to your mistress.{#sp91_s1808_030}"
 
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg")
@@ -4435,7 +4435,7 @@ label sp91_scene_1809:
 
     # ……ま、前ってなんだよ！
     voice "sp91_s1809_004"
-    s "…What do you mean, 'the front'!{#sp91_s1809_004}"
+    s "…W-What do you mean, 'the front'?!{#sp91_s1809_004}"
 
     # 背中だけじゃつまらないの！
     voice "sp91_s1809_005"
@@ -4473,14 +4473,14 @@ label sp91_scene_1810:
     # [EVENT_CG event    image=+188, level=80]
     $ dissolve_fx("l_swimsuit_2", type="cg", new_music="t3")
     # （ま、前ってなんだよ！……ダメだ。に、逃げ出すしかない！）
-    th "What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?{#sp91_s1810_002}"
+    th "W-What does she mean, 'the front'?! …That's it. I-I've got to get out of here!{#sp91_s1810_002}"
 
     # （で、でも、俺って今、全裸じゃん！……こ、このまま、逃げ出したら一生裸？）
-    th "What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?{#sp91_s1810_003}"
+    th "B-But I'm stark naked! …I-If I run out like this, will I be naked for the rest of my life?!{#sp91_s1810_003}"
 
     # ……もう、何逃げようとしてるのよ！
     voice "sp91_s1810_004"
-    l "…Jeez, what are you trying to run away from!{#sp91_s1810_004}"
+    l "…Hey, why are you trying to run away?!{#sp91_s1810_004}"
 
     # バ、バカ！恥じらいってものはないのか！
     voice "sp91_s1810_005"
@@ -4500,7 +4500,7 @@ label sp91_scene_1810:
 
     # や、やめろ～～っ！ルイズ～～っ！
     voice "sp91_s1810_009"
-    s "S-Stop it~~! Louise~~!{#sp91_s1810_009}"
+    s "S-Stop it! Louise!{#sp91_s1810_009}"
 
     # → next scene 1812
     jump sp91_scene_1812
@@ -4542,7 +4542,7 @@ label sp91_scene_1811:
 
     # そ、それはそっちだろう！
     voice "sp91_s1811_010"
-    s "T-That's you!{#sp91_s1811_010}"
+    s "I-I should be asking you that!{#sp91_s1811_010}"
 
     # → next scene 1812
     jump sp91_scene_1812
@@ -4562,7 +4562,7 @@ label sp91_scene_1812:
     # [TRANS trans("crossfade", 1000)]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "………。……。…。"
+    th "……… …… …{#p1q_17028}"
 
     # ……はいっ、おしまいっ！
     voice "sp91_s1812_006"
@@ -4574,7 +4574,7 @@ label sp91_scene_1812:
 
     # も、もうオムコにいけない……。
     voice "sp91_s1812_008"
-    s "I-I can't go to Omuko ever again…{#sp91_s1812_008}"
+    s "N-No one will ever marry me now…{#sp91_s1812_008}"
 
     # [EVENT_CG event    image=+189, level=80]
     $ dissolve_fx("l_swimsuit_3", type="cg")
@@ -4615,7 +4615,7 @@ label sp91_scene_1813:
 
     # ……じゃあ、一番かわいい？
     voice "sp91_s1813_006"
-    l "…Then, the cutest?{#sp91_s1813_006}"
+    l "…Then am I the cutest of all?{#sp91_s1813_006}"
 
     # そ、その問いにはまだノーコメントということで。
     voice "sp91_s1813_007"
@@ -4625,14 +4625,14 @@ label sp91_scene_1813:
     $ dissolve_fx("s_l_lie", type="cg")
     # むーー。
     voice "sp91_s1813_009"
-    l "Muuu~.{#sp91_s1813_009}"
+    l "Hmph…{#sp91_s1813_009}"
 
     # （ワガママだったり乱暴だったりするけど……ルイズがかわいいのは本当だな。うん）
     th "She's selfish and rough sometimes… but Louise really is cute. Yeah.{#sp91_s1813_010}"
 
     # むー。今、なんかぶつぶつ考えてる！
     voice "sp91_s1813_011"
-    l "Muu. You're muttering about something just now!{#sp91_s1813_011}"
+    l "Hmph. You're thinking something, I can tell!{#sp91_s1813_011}"
 
     # → next scene 1816
     jump sp91_scene_1816
@@ -4657,17 +4657,17 @@ label sp91_scene_1814:
 
     # 俺はルイズも間違いなくかわいいと思ってるよ……くやしいけど。
     voice "sp91_s1814_005"
-    s "I'm sure Louise is cute too… even if it galls me to admit it.{#sp91_s1814_005}"
+    s "I definitely think you're cute too, Louise… much as I hate to admit it.{#sp91_s1814_005}"
 
     # うふふ。ありがとう、サイト。
     voice "sp91_s1814_006"
-    l "Ufufu. Thank you, Saito.{#sp91_s1814_006}"
+    l "Hehe. Thank you, Saito.{#sp91_s1814_006}"
 
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ……でも。ルイズ『も』ってなに？
     voice "sp91_s1814_008"
-    l "…But. What's this 'too' about, Louise?{#sp91_s1814_008}"
+    l "…Wait. What do you mean, 'too'?{#sp91_s1814_008}"
 
     # わ、わたしの使い魔だったら、わたしだけを見つめてなさいっ！
     voice "sp91_s1814_009"
@@ -4720,7 +4720,7 @@ label sp91_scene_1816:
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # もうっ、サイトったら。ちゃんとわたしをほめなさい！
     voice "sp91_s1816_002"
-    l "Jeez, Saito. Praise me properly!{#sp91_s1816_002}"
+    l "Oh, Saito! Give me a proper compliment!{#sp91_s1816_002}"
 
     # （そんな、無茶な……）[EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
@@ -4728,7 +4728,7 @@ label sp91_scene_1816:
 
     # な、なによ。不満？
     voice "sp91_s1816_004"
-    l "W-What? Are you dissatisfied?{#sp91_s1816_004}"
+    l "W-What? Got a problem?{#sp91_s1816_004}"
 
     # い、いや。そんなことはないぞ。
     voice "sp91_s1816_005"
@@ -4742,21 +4742,21 @@ label sp91_scene_1816:
 
     # ルイズさま、最高～～っ！ブラボ～～！
     voice "sp91_s1816_008"
-    s "Louise-sama, the best~~! Bravo~~!{#sp91_s1816_008}"
+    s "Louise-sama's the best! Bravo!{#sp91_s1816_008}"
 
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ……本当にやる気あるの？サイト？
     voice "sp91_s1816_010"
-    l "…Are you really serious, Saito?{#sp91_s1816_010}"
+    l "…Are you even trying, Saito?{#sp91_s1816_010}"
 
 
     menu:
-        "My noble Master!{#sp91_c_1816_1817}":
+        "My noble mistress!{#sp91_c_1816_1817}":
             jump sp91_scene_1817
-        "That cuteness is a crime!{#sp91_c_1816_1818}":
+        "It's a crime to be that cute!{#sp91_c_1816_1818}":
             jump sp91_scene_1818
-        "Master, it's moe-moe!{#sp91_c_1816_1819}":
+        "Mistress, you're absolutely adorable!{#sp91_c_1816_1819}":
             jump sp91_scene_1819
     return
 
@@ -4769,7 +4769,7 @@ label sp91_scene_1817:
     $ dissolve_fx("s_l_lie_2", type="cg", new_music="t3")
     # ああ、気高き俺のご主人様！
     voice "sp91_s1817_002"
-    s "Ah, my noble Master!{#sp91_s1817_002}"
+    s "Ah, my noble mistress!{#sp91_s1817_002}"
 
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
@@ -4779,11 +4779,11 @@ label sp91_scene_1817:
 
     # そのかわいさはほとんど犯罪です！
     voice "sp91_s1817_005"
-    s "That cuteness is practically a crime!{#sp91_s1817_005}"
+    s "You're so adorable it's practically a crime!{#sp91_s1817_005}"
 
     # 最高です！俺の女神さまです！
     voice "sp91_s1817_006"
-    s "It's wonderful! She's my goddess!{#sp91_s1817_006}"
+    s "You're the best! You're my goddess!{#sp91_s1817_006}"
 
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
@@ -4814,23 +4814,23 @@ label sp91_scene_1818:
     $ dissolve_fx("s_l_lie", type="cg")
     # ご主人様のたまに見せるツンツンは……。俺にとっては薔薇を守る棘。
     voice "sp91_s1818_004"
-    s "The tsuntsun you show now and then… To me, they're the thorns that guard the rose.{#sp91_s1818_004}"
+    s "Those sharp words of yours, Mistress… To me, they're the thorns that guard a rose.{#sp91_s1818_004}"
 
     # 俺の体とハートをどんなに傷つけるとしても……。
     voice "sp91_s1818_005"
-    s "No matter how much it wounds my body and heart…{#sp91_s1818_005}"
+    s "However deeply they may wound my body and my heart…{#sp91_s1818_005}"
 
     # その美しい薔薇の棘であれば、俺は甘んじて受けましょう！
     voice "sp91_s1818_006"
-    s "If it's the thorns of that beautiful rose, I'll gladly accept them!{#sp91_s1818_006}"
+    s "For a rose so fair, I'll gladly bear the prick of every thorn!{#sp91_s1818_006}"
 
     # （……なんだかギーシュになった気分だなあ）[EVENT_CG event    image=+192, lev
     $ dissolve_fx("s_l_lie_3", type="cg")
-    th "……Feels like I've become Guiche, somehow.{#sp91_s1818_007}"
+    th "…I'm starting to feel like Guiche.{#sp91_s1818_007}"
 
     # ちょっと引っかかるところがなくもないけど。でも、ええと……あ、ありがと。
     voice "sp91_s1818_008"
-    l "There's something a little bothersome, but… Still, um… Ah, thanks.{#sp91_s1818_008}"
+    l "I could take issue with a thing or two there… But, um… th-thank you.{#sp91_s1818_008}"
 
     # → next scene 1820
     jump sp91_scene_1820
@@ -4845,13 +4845,13 @@ label sp91_scene_1819:
     $ dissolve_fx("s_l_lie_2", type="cg", new_music="t3")
     # ご主人様、萌え萌えですっ！
     voice "sp91_s1819_002"
-    s "Master, it's moe-moe!{#sp91_s1819_002}"
+    s "Mistress, you're pure moe!{#sp91_s1819_002}"
 
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
     # ご主人様のツンデレぶりに、このバカ犬はもうメロメロにメルトダウン！
     voice "sp91_s1819_004"
-    s "Your tsundere ways have this dumb dog head over heels — meltdown!{#sp91_s1819_004}"
+    s "Your tsundere charm has this stupid dog in total meltdown!{#sp91_s1819_004}"
 
     # モエ？ツンデレ……メルトダウン？
     voice "sp91_s1819_005"
@@ -4864,7 +4864,7 @@ label sp91_scene_1819:
     l "…Wh-What do you mean?{#sp91_s1819_007}"
 
     # （本当のことを言ったら、殺されそうだな……）
-    th "If I told the truth, I'd probably be killed…{#sp91_s1819_008}"
+    th "…She'd probably kill me if I told her the truth.{#sp91_s1819_008}"
 
     # あ、いえ、自分の国の言葉で、可愛いってことです。
     voice "sp91_s1819_009"
@@ -4874,7 +4874,7 @@ label sp91_scene_1819:
     $ dissolve_fx("s_l_lie_3", type="cg")
     # うふふ。そ、そんなぁ……。
     voice "sp91_s1819_011"
-    l "Ufufu. N-No way…{#sp91_s1819_011}"
+    l "Hehe. O-Oh, you…{#sp91_s1819_011}"
 
     # → next scene 1820
     jump sp91_scene_1820
@@ -4889,7 +4889,7 @@ label sp91_scene_1820:
     $ dissolve_fx("s_l_lie_3", type="cg", new_music="t3")
     # うふふ。サイトにしてはまんざらでもないわね。いいわ、今日のところは許してあげる。
     voice "sp91_s1820_002"
-    l "Ufufu. For Saito, that's not bad at all. Fine — I'll forgive you, just for today.{#sp91_s1820_002}"
+    l "Hehe. Not bad for you, Saito. All right, I'll let you off this once.{#sp91_s1820_002}"
 
     # あ、ありがとうございます。
     voice "sp91_s1820_003"
@@ -4903,7 +4903,7 @@ label sp91_scene_1820:
 
     # 素敵な男の子っていうのは、女の子をほめてあげるものなのよ。覚えておきなさい！
     voice "sp91_s1820_006"
-    l "A wonderful boy praises a girl, you know. Remember that!{#sp91_s1820_006}"
+    l "A real gentleman knows how to compliment a girl. Remember that!{#sp91_s1820_006}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -4927,11 +4927,11 @@ label sp91_scene_1821:
 
     # 男が愛とか恋とか口に出していうのは、格好悪いっつーか、恥ずかしいっていうか……。
     voice "sp91_s1821_003"
-    s "A man saying stuff like love or romance out loud is just… uncool, or rather embarrassing…{#sp91_s1821_003}"
+    s "For a guy to say all that stuff about love and romance out loud… It's kind of lame. Or maybe just embarrassing…{#sp91_s1821_003}"
 
     # あら、サイトは一生恋人がいなくてもいいのかしら？
     voice "sp91_s1821_004"
-    l "My, my — is Saito fine with never having a lover his whole life?{#sp91_s1821_004}"
+    l "Oh? So you'd be happy to go your whole life without a girlfriend, Saito?{#sp91_s1821_004}"
 
     # そ、そんな……。
     voice "sp91_s1821_005"
@@ -4964,7 +4964,7 @@ label sp91_scene_1822:
 
     # 女の子はいつだって、気持ちを言葉という形にしてほしいものなの！
     voice "sp91_s1822_003"
-    l "A girl always wants her feelings put into words!{#sp91_s1822_003}"
+    l "A girl always wants to hear you say how you feel!{#sp91_s1822_003}"
 
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg")
@@ -5001,7 +5001,7 @@ label sp91_scene_1823:
     $ dissolve_fx("s_l_lie_2", type="cg")
     # ……だ、ダメよ！ギーシュよりもっと真剣な感じで！
     voice "sp91_s1823_006"
-    l "…N-No! With even more feeling than Guiche!{#sp91_s1823_006}"
+    l "…N-No! You've got to sound more sincere than Guiche!{#sp91_s1823_006}"
 
     # な、なんだか難しいぞ。
     voice "sp91_s1823_007"
@@ -5021,7 +5021,7 @@ label sp91_scene_1824:
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # と・に・か・く！まず、自分の気持ちを言葉にするの！
     voice "sp91_s1824_002"
-    l "A-n-y-w-a-y! First, put your feelings into words!{#sp91_s1824_002}"
+    l "Lis-ten-to-me! First, put your feelings into words!{#sp91_s1824_002}"
 
     # でも、女の子を傷つけるようなことは絶対に言っちゃダメ！たとえ嘘でもほめたたえるのっ！
     voice "sp91_s1824_003"
@@ -5049,7 +5049,7 @@ label sp91_scene_1824:
 
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1824_010"
-    l "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1824_010}"
+    l "Let storms rage and waves rise high. With you beside me, I fear neither. To live for this love is all I ask.{#sp91_s1824_010}"
 
     # あなたが望むなら、国も捨てよう。杖も捨てよう。
     voice "sp91_s1824_011"
@@ -5057,7 +5057,7 @@ label sp91_scene_1824:
 
     # あなたと愛し合い、夢を見られるのなら、それでいい。
     voice "sp91_s1824_012"
-    l "If I can love you and dream, that's enough.{#sp91_s1824_012}"
+    l "All I need is for us to love each other and dream together.{#sp91_s1824_012}"
 
     # 荒海へとこぎだせる。大渦でも飛び込める。
     voice "sp91_s1824_013"
@@ -5065,7 +5065,7 @@ label sp91_scene_1824:
 
     # あなたの瞳とぬくもりを信じられれば……、何だってできるのです。
     voice "sp91_s1824_014"
-    l "If I can trust your eyes and your warmth… I can do anything.{#sp91_s1824_014}"
+    l "As long as I can trust the warmth I see in your eyes… I can do anything.{#sp91_s1824_014}"
 
     # ……。
     voice "sp91_s1824_015"
@@ -5083,9 +5083,9 @@ label sp91_scene_1824:
     menu:
         "Haltingly, but sincerely…{#sp91_c_1824_1825}":
             jump sp91_scene_1825
-        "Manfully, with conviction{#sp91_c_1824_1826}":
+        "Be bold and manly{#sp91_c_1824_1826}":
             jump sp91_scene_1826
-        "Acting cool{#sp91_c_1824_1827}":
+        "Play it cool{#sp91_c_1824_1827}":
             jump sp91_scene_1827
     return
 
@@ -5098,7 +5098,7 @@ label sp91_scene_1825:
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1825_002"
-    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else."
+    s "Let storms rage and waves rise high. With you beside me, I fear neither. To live for this love is all I ask."
 
     # あなたが望むなら、国も捨てよう。杖も捨てよう。
     voice "sp91_s1825_003"
@@ -5106,7 +5106,7 @@ label sp91_scene_1825:
 
     # あなたと愛し合い、夢を見られるのなら、それでいい。
     voice "sp91_s1825_004"
-    s "If I can love you and dream, that's enough."
+    s "All I need is for us to love each other and dream together."
 
     # 荒海へとこぎだせる。大渦でも飛び込める。
     voice "sp91_s1825_005"
@@ -5114,13 +5114,13 @@ label sp91_scene_1825:
 
     # あなたの瞳とぬくもりを信じられれば、何だってできるのです。
     voice "sp91_s1825_006"
-    s "If I can trust your eyes and your warmth, I can do anything."
+    s "As long as I can trust the warmth I see in your eyes, I can do anything."
 
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
     # ……うふふ。
     voice "sp91_s1825_008"
-    l "…Ufufu.{#sp91_s1825_008}"
+    l "…Hehe.{#sp91_s1825_008}"
 
     # ううっ、こっぱずかしいって。これ！
     voice "sp91_s1825_009"
@@ -5138,7 +5138,7 @@ label sp91_scene_1825:
 
     # が、頑張ります。
     voice "sp91_s1825_013"
-    s "B-But I'll try!{#sp91_s1825_013}"
+    s "I-I'll try!{#sp91_s1825_013}"
 
     # → next scene 1828
     jump sp91_scene_1828
@@ -5153,7 +5153,7 @@ label sp91_scene_1826:
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1826_002"
-    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else."
+    s "Let storms rage and waves rise high. With you beside me, I fear neither. To live for this love is all I ask."
 
     # あなたが望むなら、国も捨てよう。杖も捨てよう。
     voice "sp91_s1826_003"
@@ -5161,7 +5161,7 @@ label sp91_scene_1826:
 
     # あなたと愛し合い、夢を見られるのなら、それでいい。
     voice "sp91_s1826_004"
-    s "If I can love you and dream, that's enough."
+    s "All I need is for us to love each other and dream together."
 
     # 荒海へとこぎだせる。大渦でも飛び込める。
     voice "sp91_s1826_005"
@@ -5169,17 +5169,17 @@ label sp91_scene_1826:
 
     # あなたの瞳とぬくもりを信じられれば、何だってできるのです。
     voice "sp91_s1826_006"
-    s "If I can trust your eyes and your warmth, I can do anything."
+    s "As long as I can trust the warmth I see in your eyes, I can do anything."
 
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
     # ……ふ～ん。
     voice "sp91_s1826_008"
-    l "…Hm~.{#sp91_s1826_008}"
+    l "…Hmm.{#sp91_s1826_008}"
 
     # こっぱずかしいって。これ！
     voice "sp91_s1826_009"
-    s "So embarrassing, I tell you. This!{#sp91_s1826_009}"
+    s "This is so embarrassing!{#sp91_s1826_009}"
 
     # 少し意外だったけど……悪くなかったわ。
     voice "sp91_s1826_010"
@@ -5189,11 +5189,11 @@ label sp91_scene_1826:
     $ dissolve_fx("s_l_lie", type="cg")
     # でも……。最後に投げやりになってたでしょ？あれで台無しよ。
     voice "sp91_s1826_012"
-    l "But… you got half-hearted at the end, didn't you? That spoiled it.{#sp91_s1826_012}"
+    l "But… you were just going through the motions at the end, weren't you? That ruined it.{#sp91_s1826_012}"
 
     # ……次は、最後まで照れないようにしてよね。
     voice "sp91_s1826_013"
-    l "…Next time, don't blush until the very end, okay?{#sp91_s1826_013}"
+    l "…Next time, try to get through the whole thing without blushing, okay?{#sp91_s1826_013}"
 
     # ううっ、頑張ります。
     voice "sp91_s1826_014"
@@ -5212,7 +5212,7 @@ label sp91_scene_1827:
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。
     voice "sp91_s1827_002"
-    s "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else."
+    s "Let storms rage and waves rise high. With you beside me, I fear neither. To live for this love is all I ask."
 
     # あなたが望むなら、国も捨てよう。杖も捨てよう。
     voice "sp91_s1827_003"
@@ -5220,7 +5220,7 @@ label sp91_scene_1827:
 
     # あなたと愛し合い、夢を見られるのなら、それでいい。
     voice "sp91_s1827_004"
-    s "If I can love you and dream, that's enough."
+    s "All I need is for us to love each other and dream together."
 
     # 荒海へとこぎだせる。大渦でも飛び込める。
     voice "sp91_s1827_005"
@@ -5228,15 +5228,15 @@ label sp91_scene_1827:
 
     # あなたの瞳とぬくもりを信じられれば、俺は……何だってできる。
     voice "sp91_s1827_006"
-    s "If I can trust your eyes and your warmth, then I… I can do anything.{#sp91_s1827_006}"
+    s "As long as I can trust the warmth I see in your eyes, I… I can do anything.{#sp91_s1827_006}"
 
     # ……う～ん。なにかしら、このムカムカ感は？
     voice "sp91_s1827_007"
-    l "…Ugh. What's with this prickly feeling?{#sp91_s1827_007}"
+    l "…Hmm. Why is this getting on my nerves?{#sp91_s1827_007}"
 
     # どうしたんだい？俺のかわいいルイズ？
     voice "sp91_s1827_008"
-    s "What's wrong? My cute Louise?{#sp91_s1827_008}"
+    s "What's wrong, my sweet Louise?{#sp91_s1827_008}"
 
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
@@ -5248,7 +5248,7 @@ label sp91_scene_1827:
     $ dissolve_fx("s_l_lie", type="cg")
     # ほんとにもうっ！
     voice "sp91_s1827_012"
-    l "Really, honestly!{#sp91_s1827_012}"
+    l "Oh, honestly!{#sp91_s1827_012}"
 
     # → next scene 1828
     jump sp91_scene_1828
@@ -5287,13 +5287,13 @@ label sp91_scene_1829:
 
     # だ、だって！そっちはどうなんだよ！
     voice "sp91_s1829_004"
-    s "B-Because! What about you!?{#sp91_s1829_004}"
+    s "W-Well, what about you?!{#sp91_s1829_004}"
 
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
     # な、なによ！女の子にそういうこと言わせる気っ！？
     voice "sp91_s1829_006"
-    l "W-What!? You're making a girl say that!?{#sp91_s1829_006}"
+    l "W-What?! You expect a girl to say that out loud?!{#sp91_s1829_006}"
 
     # [EVENT_CG event    image=+190, level=80]
     # → next scene 1832
@@ -5315,7 +5315,7 @@ label sp91_scene_1830:
     $ dissolve_fx("s_l_lie_2", type="cg")
     # な、なによそれ！無責任よ！サイトの気持ちでしょ！
     voice "sp91_s1830_004"
-    l "W-What's that supposed to mean! That's irresponsible! They're your own feelings, aren't they!?{#sp91_s1830_004}"
+    l "W-What do you mean, 'maybe'?! You can't just shrug it off! They're your feelings!{#sp91_s1830_004}"
 
     # じ、自分の気持ちだからこそ分からないことだってあるんだよ！そっちこそどうなんだよ！
     voice "sp91_s1830_005"
@@ -5354,7 +5354,7 @@ label sp91_scene_1831:
 
     # ……逆に、その人が他の女の子と仲良くしてると、腹が立ったり悲しくなったりするの。
     voice "sp91_s1831_006"
-    l "…And conversely, if that person gets close to another girl, you get angry or sad.{#sp91_s1831_006}"
+    l "…But then, when you see them getting close to another girl, you get angry or sad.{#sp91_s1831_006}"
 
     # じ、じゃあ……その……、ルイズは誰かに気があるのか？
     voice "sp91_s1831_007"
@@ -5383,7 +5383,7 @@ label sp91_scene_1832:
 
     # （……そ、そうなのかな？）[EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
-    s "…I-Is that really so, I wonder?{#sp91_s1832_003}"
+    th "…I-Is that really so, I wonder?{#sp91_s1832_003}"
 
     # ……ねえ、サイト。こういうお話を知ってる？
     voice "sp91_s1832_004"
@@ -5391,15 +5391,15 @@ label sp91_scene_1832:
 
     # ある騎士が美しい貴族のお姫さまに身分違いの恋をしたの。
     voice "sp91_s1832_005"
-    l "A knight once fell in love with a beautiful noble princess—a love beyond their station.{#sp91_s1832_005}"
+    l "Once a knight fell in love with a beautiful princess far above him in rank.{#sp91_s1832_005}"
 
     # 貴族のお姫さまはその騎士に戯れに言ったわ。『千日間、部屋の窓の下で愛を語り続ければその思いに応えてあげる』って
     voice "sp91_s1832_006"
-    l "The noble princess said to the knight, half in jest: 'If you speak of love beneath my room's window for a thousand days, I shall return your feelings.'{#sp91_s1832_006}"
+    l "The princess told him in jest, 'If you stand beneath my window and declare your love for a thousand days, I'll return it.'{#sp91_s1832_006}"
 
     # その言葉を信じた騎士は毎晩愛を語りながら立ち続けたわ。
     voice "sp91_s1832_007"
-    l "The knight believed those words and kept standing there every night, speaking of love.{#sp91_s1832_007}"
+    l "The knight took her at her word. Night after night he stood beneath her window, declaring his love.{#sp91_s1832_007}"
 
     # 雨の日も風の日も……そしてとうとう死んでしまった。
     voice "sp91_s1832_008"
@@ -5407,7 +5407,7 @@ label sp91_scene_1832:
 
     # でも、騎士はそのあとも毎晩お姫さまのところに現れて愛を語り続けたの。幽霊になって。
     voice "sp91_s1832_009"
-    l "But even after that, the knight appeared by the princess every night and went on speaking of love. As a ghost.{#sp91_s1832_009}"
+    l "But even then he came to the princess every night to declare his love. As a ghost.{#sp91_s1832_009}"
 
     # ……このお話をどう思う？
     voice "sp91_s1832_010"
@@ -5421,7 +5421,7 @@ label sp91_scene_1832:
     $ dissolve_fx("s_l_lie_2", type="cg")
     # そ、そうじゃないでしょ！
     voice "sp91_s1832_013"
-    l "T-That's not it, is it?!{#sp91_s1832_013}"
+    l "T-That's not the point!{#sp91_s1832_013}"
 
     # こういうお話に心動かされたりしない？そんな情熱はあなたにはないの？
     voice "sp91_s1832_014"
@@ -5431,7 +5431,7 @@ label sp91_scene_1832:
     $ dissolve_fx("s_l_lie", type="cg")
     # とにかく、熱く、情熱的に！愛の言葉をささげるのよっ！
     voice "sp91_s1832_016"
-    l "In any case—ardently, passionately! Devote yourself to words of love!{#sp91_s1832_016}"
+    l "Anyway, I want a declaration of love! Full of fire and passion!{#sp91_s1832_016}"
 
     # そんな、どうやって！
     voice "sp91_s1832_017"
@@ -5442,19 +5442,19 @@ label sp91_scene_1832:
     l "T-Think of it yourself!{#sp91_s1832_018}"
 
     # （そんな、むちゃくちゃな！）
-    s "That's utterly unreasonable!{#sp91_s1832_019}"
+    th "That's utterly unreasonable!{#sp91_s1832_019}"
 
     # ……いい？わたしの心を甘くとろけさせるのよ！
     voice "sp91_s1832_020"
-    l "…Alright? You're going to melt my heart, sweet and slow!{#sp91_s1832_020}"
+    l "…Got it? Say something so sweet it'll melt my heart!{#sp91_s1832_020}"
 
 
     menu:
-        "Give it your all, passionately?{#sp91_c_1832_1833}":
+        "Try to sound passionate?{#sp91_c_1832_1833}":
             jump sp91_scene_1833
         "Just wing it?{#sp91_c_1832_1834}":
             jump sp91_scene_1834
-        "Recklessly…{#sp91_c_1832_1835}":
+        "Throw caution to the wind…{#sp91_c_1832_1835}":
             jump sp91_scene_1835
     return
 
@@ -5466,18 +5466,18 @@ label sp91_scene_1833:
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # （頑張って情熱的に……って！そもそもどうすればいいんだよ！）
-    s "Give it your all, passionately…! How am I even supposed to do that?!{#sp91_s1833_002}"
+    th "Say it with passion… How am I even supposed to do that?!{#sp91_s1833_002}"
 
     # （思い出話を、適当にありがちなフレーズでつなげてけばいいんだよ、相棒）
     voice "sp91_s1833_003"
-    th "Just string the old memories together with some run-of-the-mill phrases, partner.{#sp91_s1833_003}"
+    d "Just string the old memories together with some run-of-the-mill phrases, partner.{#sp91_s1833_003}"
 
     # （そんなことをいわれても……）
-    s "Even if you say that…{#sp91_s1833_004}"
+    th "Easy for you to say…{#sp91_s1833_004}"
 
     # （ちぇっ、耳を貸しな……ごにょごにょ）
     voice "sp91_s1833_005"
-    th "Tch, do lend me an ear… mumble, mumble.{#sp91_s1833_005}"
+    d "Tch, come closer, I'll whisper it to you… Psst, psst…{#sp91_s1833_005}"
 
     # え、ええと……。
     voice "sp91_s1833_006"
@@ -5485,7 +5485,7 @@ label sp91_scene_1833:
 
     # ボクはあの日の契約を覚えている。目を閉じれば浮かぶその瞳の色……。
     voice "sp91_s1833_007"
-    s "I remember the contract of that day. Close my eyes, and the color of those eyes comes to mind…{#sp91_s1833_007}"
+    s "I remember the pact we made that day. When I close my eyes, I can still see the color of yours…{#sp91_s1833_007}"
 
     # 夏の日のような少女。まぶしい太陽。とどろく雷鳴。
     voice "sp91_s1833_008"
@@ -5493,11 +5493,11 @@ label sp91_scene_1833:
 
     # 夕立と虹。激しいきみは迷うボクの心を震わせた。
     voice "sp91_s1833_009"
-    s "A passing shower and a rainbow. Fierce as you were, you shook my wandering heart.{#sp91_s1833_009}"
+    s "A sudden shower and a rainbow. Your passion set my wavering heart trembling.{#sp91_s1833_009}"
 
     # 大丈夫、ボク達は進んでいける。ボクはあの日の契約を覚えているから。
     voice "sp91_s1833_010"
-    s "It's all right—we can keep moving forward. Because I remember the contract of that day.{#sp91_s1833_010}"
+    s "It's all right. We can go on together. For I remember the pact we made that day.{#sp91_s1833_010}"
 
     # [EVENT_CG event    image=+192, level=80]
     $ dissolve_fx("s_l_lie_3", type="cg")
@@ -5511,21 +5511,21 @@ label sp91_scene_1833:
 
     # ……そうね。サイトにしては上出来かしら？
     voice "sp91_s1833_014"
-    l "…Yes. Quite a good effort for Saito, wouldn't you say?{#sp91_s1833_014}"
+    l "…Well, that's quite an achievement for you, Saito.{#sp91_s1833_014}"
 
     # なかなか悪くないわよ。
     voice "sp91_s1833_015"
     l "It's not bad at all.{#sp91_s1833_015}"
 
     # （……そ、そうなんでしゅか？）
-    s "…R-Really? Are you sure?{#sp91_s1833_016}"
+    th "…R-Really? Are you sure?{#sp91_s1833_016}"
 
     # これからも精進しなさい。
     voice "sp91_s1833_017"
-    l "Keep striving like that from now on, too.{#sp91_s1833_017}"
+    l "Keep working at it.{#sp91_s1833_017}"
 
     # （なんか、複雑……）→ next scene 1836
-    s "Somehow, it's all rather complicated…{#sp91_s1833_018}"
+    th "I'm not sure how I feel about that…{#sp91_s1833_018}"
     # → next scene 1836
     jump sp91_scene_1836
     return
@@ -5538,14 +5538,14 @@ label sp91_scene_1834:
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # （とりあえず適当に……って、どんな感じにすればいいんだよ！）
-    s "For now, just wing it… but what does that even look like?!{#sp91_s1834_002}"
+    th "For now, just wing it… but what does that even look like?!{#sp91_s1834_002}"
 
     # （……相棒の国には吟遊詩人とかいなかったのかよ？）
     voice "sp91_s1834_003"
-    th "…No wandering bards in your country, partner?{#sp91_s1834_003}"
+    d "…No wandering bards in your country, partner?{#sp91_s1834_003}"
 
     # （そりゃ、いたけど……ゲームの中だけど……）
-    s "Well, there were… but only in games…{#sp91_s1834_004}"
+    th "Well, there were… but only in games…{#sp91_s1834_004}"
 
     # ……サイト、まだなの？
     voice "sp91_s1834_005"
@@ -5556,15 +5556,15 @@ label sp91_scene_1834:
     s "W-Wait a second!{#sp91_s1834_006}"
 
     # （とりあえず、それっぽい歌詞とかで作ってみようか？）
-    s "For now, maybe I should make up some lyrics that sound the part?{#sp91_s1834_007}"
+    th "For now, maybe I should make up some lyrics that sound the part?{#sp91_s1834_007}"
 
     # 突然のあの日の出会い。あの日からすべては動き始めた。
     voice "sp91_s1834_008"
-    s "That sudden meeting on that day. From that day on, everything began to move.{#sp91_s1834_008}"
+    s "That day we met by chance. That was the day it all began.{#sp91_s1834_008}"
 
     # 新しい世界に、傷つき壊れかけたボク。古い世界に、疲れ破れかけてたきみ。あの日の出会いだったね。
     voice "sp91_s1834_009"
-    s "In a new world, I was wounded and nearly broken. In an old world, you were weary and nearly in tatters. That was our meeting, that day.{#sp91_s1834_009}"
+    s "In a new world, I was wounded, nearly broken. In the old, you were weary, nearly beaten. That was how we met that day.{#sp91_s1834_009}"
 
     # ボクにはきみが、きみにはボクがいる。だからボク達は生きていられるんだ。
     voice "sp91_s1834_010"
@@ -5596,7 +5596,7 @@ label sp91_scene_1835:
     # [EVENT_CG event    image=+190, level=80]
     $ dissolve_fx("s_l_lie", type="cg", new_music="t3")
     # （こ、こうなりゃヤケクソだ！）
-    s "If it's come to this, I may as well go all out!{#sp91_s1835_002}"
+    th "If it's come to this, I may as well go all out!{#sp91_s1835_002}"
 
     # ……ルイズ、愛してる。好きだ。
     voice "sp91_s1835_003"
@@ -5620,7 +5620,7 @@ label sp91_scene_1835:
     $ dissolve_fx("s_l_lie", type="cg")
     # ……き、貴婦人に愛を語るには修辞ってものが大切だって言ってるの！
     voice "sp91_s1835_009"
-    l "…I'm telling you that when you speak of love to a noble lady, rhetoric matters!{#sp91_s1835_009}"
+    l "…I-I'm saying that when you declare your love to a lady, you have to choose your words with care!{#sp91_s1835_009}"
 
     # でも、俺は貴族じゃなくて平民だし。
     voice "sp91_s1835_010"
@@ -5642,7 +5642,7 @@ label sp91_scene_1835:
 
     # あっはっは、見事に一本とられたようだな。貴族の娘っ子！
     voice "sp91_s1835_015"
-    th "Aha ha! Nicely done—you've been neatly outwitted there, little noble lass!{#sp91_s1835_015}"
+    d "Ha ha ha! He got you there, little lady!{#sp91_s1835_015}"
 
     # [EVENT_CG event    image=+191, level=80]
     $ dissolve_fx("s_l_lie_2", type="cg")
@@ -5694,11 +5694,11 @@ label sp91_scene_1837:
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
     # ……カ、カップルがやるというあれ？端と端を咥えて。
     voice "sp91_s1837_002"
-    s "…T-That thing couples do? Biting each end.{#sp91_s1837_002}"
+    s "…Th-That thing couples do? Each taking one end between their teeth?{#sp91_s1837_002}"
 
     # し、知ってるの、サイト！？……い、いやらしい！
     voice "sp91_s1837_003"
-    l "Y-You know about it, Saito!?…H-Lewd!{#sp91_s1837_003}"
+    l "Y-You know about that, Saito?! …Y-You pervert!{#sp91_s1837_003}"
 
     # そ、そっちはどうなんだよっ！
     voice "sp91_s1837_004"
@@ -5710,7 +5710,7 @@ label sp91_scene_1837:
 
     # さあっ、わたしがこっちの端を咥えるから……、サイトがそっちから……食べるのよ？
     voice "sp91_s1837_006"
-    l "Here, I'll bite this end… and you eat from that end, Saito?{#sp91_s1837_006}"
+    l "Here, I'll take this end between my teeth… You start eating from the other end, Saito, okay?{#sp91_s1837_006}"
 
     # → next scene 1840
     jump sp91_scene_1840
@@ -5733,10 +5733,10 @@ label sp91_scene_1838:
 
     # だから、わたしがこっちの端を咥えて、サイトが……そっちからその……。
     voice "sp91_s1838_004"
-    l "I mean, I bite this end, and you… from that end, that…{#sp91_s1838_004}"
+    l "I mean, I take this end between my teeth, and you… from the other end… um…{#sp91_s1838_004}"
 
     # （や、やっぱりーーっ！）→ next scene 1840
-    s "N-No way——!{#sp91_s1838_005}"
+    th "I-I knew it!{#sp91_s1838_005}"
     # → next scene 1840
     jump sp91_scene_1840
     return
@@ -5753,7 +5753,7 @@ label sp91_scene_1839:
     s "Surely not… with your foot?{#sp91_s1839_002}"
 
     # （……ヨガの奥義とか？）
-    s "…Some kind of yoga secret art?{#sp91_s1839_003}"
+    th "…Some secret yoga technique?{#sp91_s1839_003}"
 
     # ……ホントに試してみる？
     voice "sp91_s1839_004"
@@ -5765,7 +5765,7 @@ label sp91_scene_1839:
 
     # あのね、これは２人で端と端を咥えるものなの。
     voice "sp91_s1839_006"
-    l "You see, it's something two people bite at either end.{#sp91_s1839_006}"
+    l "Look, we're each supposed to take one end between our teeth.{#sp91_s1839_006}"
 
     # → next scene 1840
     jump sp91_scene_1840
@@ -5786,41 +5786,41 @@ label sp91_scene_1840:
     $ dissolve_fx("l_s_stick", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # （ええと。な、なんというか……）
-    s "Um. H-How should I put this…{#sp91_s1840_007}"
+    th "Um. H-How should I put this…{#sp91_s1840_007}"
 
     # （ポッチー１本分の長さの先に、ルイズの顔があるわけで……）
-    s "One stick's length away, and Louise's face is right there…{#sp91_s1840_008}"
+    th "One stick's length away, and Louise's face is right there…{#sp91_s1840_008}"
 
     # （お、お互いの呼吸を感じちゃう距離というか……）
-    s "It's close enough that I can feel each other's breathing…{#sp91_s1840_009}"
+    th "W-We're so close we can feel each other breathe…{#sp91_s1840_009}"
 
     # （ルイズの髪が鼻に当たってこそばゆい）
-    s "Louise's hair brushes my nose and tickles.{#sp91_s1840_010}"
+    th "Louise's hair brushes my nose and tickles.{#sp91_s1840_010}"
 
     # ひ、緊張するな。
     voice "sp91_s1840_011"
-    s "H-Hey, I'm getting nervous here.{#sp91_s1840_011}"
+    s "M-Man, I'm nervous.{#sp91_s1840_011}"
 
     # ふぁ、何よ！
     voice "sp91_s1840_012"
-    l "Fwa, what?!{#sp91_s1840_012}"
+    l "Mmph, what?!{#sp91_s1840_012}"
 
     # （ルイズ、頬が少し上気してる……やっぱりかわいいよなあ）
-    s "Louise's cheeks are a little flushed… she's adorable as ever.{#sp91_s1840_013}"
+    th "Louise's cheeks are a little flushed… she's adorable as ever.{#sp91_s1840_013}"
 
     # ふぁ、じゃあ。いっ、いくわよ！
     voice "sp91_s1840_014"
-    l "Fwa, well then. H-Here we go!{#sp91_s1840_014}"
+    l "Mmph, all right. H-Here goes!{#sp91_s1840_014}"
 
     # （そういえば、なんでこんなことに？）
-    s "Come to think of it, how did we end up like this?{#sp91_s1840_015}"
+    th "Come to think of it, how did we end up like this?{#sp91_s1840_015}"
 
     # う、んんっっ！
     voice "sp91_s1840_016"
     l "M-Mmnh!{#sp91_s1840_016}"
 
     # （うわっ、ルイズと目が合っちゃった！）
-    s "Eep—! My eyes met Louise's!{#sp91_s1840_017}"
+    th "Eep—! My eyes met Louise's!{#sp91_s1840_017}"
 
 
     menu:
@@ -5840,11 +5840,11 @@ label sp91_scene_1841:
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg", new_music="t3")
     # （……先手必勝！一気にルイズの側に攻め込んでやる！）
-    s "…First strike wins! I'll charge straight at Louise all at once!{#sp91_s1841_002}"
+    th "…First move wins! I'll eat my way to Louise's end in one go!{#sp91_s1841_002}"
 
     # ひゃっ、ひゃほふっ！
     voice "sp91_s1841_003"
-    l "Hya——! Hya-ho-fu!{#sp91_s1841_003}"
+    l "Eek! Mmph!{#sp91_s1841_003}"
 
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
@@ -5872,7 +5872,7 @@ label sp91_scene_1842:
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg", new_music="t3")
     # （焦るな。焦るなよ……俺っ……！待っていればチャンスは……）
-    s "Don't panic. Don't panic, me…! If I wait, my chance will…{#sp91_s1842_002}"
+    th "Easy now. Keep it together… If I wait, I'll get my chance…{#sp91_s1842_002}"
 
     # あっ！
     voice "sp91_s1842_003"
@@ -5880,7 +5880,7 @@ label sp91_scene_1842:
 
     # へっ？
     voice "sp91_s1842_004"
-    s "Heh?{#sp91_s1842_004}"
+    s "Huh?{#sp91_s1842_004}"
 
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
@@ -5889,7 +5889,7 @@ label sp91_scene_1842:
 
     # （そんなっ！もうおしまいっ！？お、俺のドキドキを返せぇっ！）
     $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
-    s "No way! It's over already!? G-Give me back my pounding heart!{#sp91_s1842_007}"
+    th "No way! It's over already?! I got all worked up for nothing?!{#sp91_s1842_007}"
 
     # ご、ごめん。
     voice "sp91_s1842_008"
@@ -5897,7 +5897,7 @@ label sp91_scene_1842:
 
     # ううっ、緊張のしすぎだよな。お互い……。
     voice "sp91_s1842_009"
-    s "Ugh, I overdid the nervousness. Both of us…{#sp91_s1842_009}"
+    s "Ugh, we were both way too nervous…{#sp91_s1842_009}"
 
     # → next scene 1844
     jump sp91_scene_1844
@@ -5911,14 +5911,14 @@ label sp91_scene_1843:
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg", new_music="t3")
     # （ポッチーなぞはただの小道具！本丸はルイズの……）
-    s "The stick is just a prop! The real thing is Louise's…{#sp91_s1843_002}"
+    th "The stick's just a prop! What I'm really after is Louise's…{#sp91_s1843_002}"
 
     # （俺はやる。やってやるぜっ！）
-    s "I'll do it. I'll show her!{#sp91_s1843_003}"
+    th "I'll do it. I'm going for it!{#sp91_s1843_003}"
 
     # ひゃっ！
     voice "sp91_s1843_004"
-    l "Hya!{#sp91_s1843_004}"
+    l "Eek!{#sp91_s1843_004}"
 
     # [VIBRATE vibrate(1)]
     $ shake_fx(duration=0.8)
@@ -5936,10 +5936,10 @@ label sp91_scene_1843:
 
     # もう、いきなり突っ込んでくるから……。口の中に当たっちゃったのよ。
     voice "sp91_s1843_009"
-    l "Honestly, charging in so suddenly… It hit the inside of my mouth.{#sp91_s1843_009}"
+    l "Well, you lunged forward so fast… The stick poked you in the mouth.{#sp91_s1843_009}"
 
     # （ポッチー恐るべし……）
-    s "…That stick is terrifying…{#sp91_s1843_010}"
+    th "…Never underestimate a biscuit stick…{#sp91_s1843_010}"
 
     # 何がしたかったの？
     voice "sp91_s1843_011"
@@ -5947,7 +5947,7 @@ label sp91_scene_1843:
 
     # い、いやなにも……。というか、ルイズが緊張するから……。
     voice "sp91_s1843_012"
-    s "N-No, nothing… I mean, you're nervous too, so…{#sp91_s1843_012}"
+    s "N-No, nothing… It's just that you were so nervous, Louise…{#sp91_s1843_012}"
 
     # → next scene 1844
     jump sp91_scene_1844
@@ -6021,7 +6021,7 @@ label sp91_scene_1846:
 
     # でも、ゲームなんだから……。事故があっても怒らないようにするわ。
     voice "sp91_s1846_004"
-    l "But since it's just a game… I won't get angry even if something happens.{#sp91_s1846_004}"
+    l "But since it's a game… I'll try not to get mad if there's an accident.{#sp91_s1846_004}"
 
     # え、それって？
     voice "sp91_s1846_005"
@@ -6029,7 +6029,7 @@ label sp91_scene_1846:
 
     # さ、さあ……いくんだからね……。
     voice "sp91_s1846_006"
-    l "C-Come on… let's go…{#sp91_s1846_006}"
+    l "W-Well, here goes…{#sp91_s1846_006}"
 
     # → next scene 1848
     jump sp91_scene_1848
@@ -6052,7 +6052,7 @@ label sp91_scene_1847:
 
     # い、いや、なんというか……。理性に自信がないかな～～！なんて。
     voice "sp91_s1847_004"
-    s "N-No, I mean… I was just wondering if I can trust my own self-control, or something.{#sp91_s1847_004}"
+    s "N-No, it's just… I'm not sure I can trust myself, that's all.{#sp91_s1847_004}"
 
     # ……。
     voice "sp91_s1847_005"
@@ -6064,7 +6064,7 @@ label sp91_scene_1847:
 
     # 普段は本能ばっかりで生きてるくせに……もうっ！
     voice "sp91_s1847_007"
-    l "You live on nothing but instinct every other day… Geez!{#sp91_s1847_007}"
+    l "You usually run on pure instinct… Honestly!{#sp91_s1847_007}"
 
     # → next scene 1848
     jump sp91_scene_1848
@@ -6094,10 +6094,10 @@ label sp91_scene_1848:
     l "…{#sp91_s1848_008}"
 
     # （ポッチー１本分の先にルイズがいる……）
-    th "Louise is just one pocky stick away…{#sp91_s1848_009}"
+    th "There's just one biscuit stick between me and Louise…{#sp91_s1848_009}"
 
     # （息苦しいっていうか……）
-    th "It's more like I can't breathe…{#sp91_s1848_010}"
+    th "I can barely breathe…{#sp91_s1848_010}"
 
     # （ルイズが上気して……）
     th "Louise is flushing…{#sp91_s1848_011}"
@@ -6161,7 +6161,7 @@ label sp91_scene_1850:
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg", new_music="t3")
     # （こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）[VIBRATE vibrat
-    th "If I finish this pocky stick… then right after that comes Louise's… W-What do I do!{#sp91_s1850_002}"
+    th "If I finish this stick, I'll be right up against Louise's… Wh-What do I do?!{#sp91_s1850_002}"
 
     # ────ポッキン。[SPRITE   lay1     hide][SPRITE   lay5     hid
     window auto hide None
@@ -6171,7 +6171,7 @@ label sp91_scene_1850:
     # きっ、きゃあああぁぁっっ！！
     $ fade_fx("ready_to_blow_2", duration=2.0, type="cg")
     voice "sp91_s1850_004"
-    l "K-Kyaaaaah!!"
+    l "E-Eeeek!"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -6218,10 +6218,10 @@ label sp91_scene_1851:
     # [EVENT_CG event    image=+193, level=80]
     $ dissolve_fx("l_s_stick", type="cg", new_music="t3")
     # （ポッチーはあと半分……その先には……る、ルイズの……が……）
-    th "Half the pocky left… and beyond that is… L-Louise's…{#sp91_s1851_002}"
+    th "Only half a stick left… And at the other end… L-Louise's…{#sp91_s1851_002}"
 
     # （こ、ここは思い切って一気に勝負に……）
-    th "Here I should just take the plunge and settle it in one go…{#sp91_s1851_003}"
+    th "I-I should just go for it and finish this in one bite…{#sp91_s1851_003}"
 
     # ……サ、サイトっ！
     voice "sp91_s1851_004"
@@ -6235,7 +6235,7 @@ label sp91_scene_1851:
     # きっ、きゃあああぁぁっっ！！
     $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1851_007"
-    l "K-Kyaaaaah!!"
+    l "E-Eeeek!"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -6303,14 +6303,14 @@ label sp91_scene_1853:
     s "I-It's nothing.{#sp91_s1853_004}"
 
     # （お、男がそういう甘ったるいことをするのにはちょっぴり勇気がいるんだよ！）
-    th "Hey, it takes a little courage for a guy to do something so sweet!{#sp91_s1853_005}"
+    th "I-It takes guts for a guy to do something this sappy!{#sp91_s1853_005}"
 
     # （ま、まあ、いいよな。ここなら誰も見てないし……）
     th "W-Well, it's fine. Nobody can see us here…{#sp91_s1853_006}"
 
     # ……。
     voice "sp91_s1853_007"
-    th "…{#sp91_s1853_007}"
+    d "…{#sp91_s1853_007}"
 
     # デルフ、ちょっと廊下に出すぞ。
     voice "sp91_s1853_008"
@@ -6318,7 +6318,7 @@ label sp91_scene_1853:
 
     # ……気付いたか。いいじゃねえかよぉ。相棒。
     voice "sp91_s1853_009"
-    th "…You noticed, did you? No harm in it, partner.{#sp91_s1853_009}"
+    d "…So you noticed me, huh? Aw, let me stay, partner.{#sp91_s1853_009}"
 
     # → next scene 1856
     jump sp91_scene_1856
@@ -6349,7 +6349,7 @@ label sp91_scene_1854:
 
     # ……そ、そのかわり。……じ、事故が起きても、怒らないでいてあげるわ。
     voice "sp91_s1854_006"
-    l "…B-But instead… I won't get mad even if something happens.{#sp91_s1854_006}"
+    l "…B-But I'll let it slide if there's an… accident.{#sp91_s1854_006}"
 
     # へ？じ、事故って？
     voice "sp91_s1854_007"
@@ -6361,7 +6361,7 @@ label sp91_scene_1854:
 
     # なに１人でヒートアップしてるんですか！
     voice "sp91_s1854_009"
-    s "Why are you getting all worked up by yourself?!{#sp91_s1854_009}"
+    s "Why are you getting so worked up all of a sudden?!{#sp91_s1854_009}"
 
     # → next scene 1856
     jump sp91_scene_1856
@@ -6384,7 +6384,7 @@ label sp91_scene_1855:
 
     # す、すいませんでした。犬の分際で大それた夢を見てしまったようです。
     voice "sp91_s1855_004"
-    s "I-I'm sorry. I'm only a dog, and I let myself have too audacious a dream.{#sp91_s1855_004}"
+    s "I-I'm sorry. It seems a mere dog like me has been dreaming a little too big.{#sp91_s1855_004}"
 
     # ……え、ちょ、ちょっと！待ちなさい！どういうことを想像したのよ！
     voice "sp91_s1855_005"
@@ -6423,7 +6423,7 @@ label sp91_scene_1856:
     l "…{#sp91_s1856_010}"
 
     # （……うわわっ、間近でルイズと目が合っちゃった）
-    th "…Eep, I locked eyes with Louise up close!{#sp91_s1856_011}"
+    th "…Whoa, we're face-to-face, looking right into each other's eyes!{#sp91_s1856_011}"
 
     # ……め、目は閉じて！
     voice "sp91_s1856_012"
@@ -6458,7 +6458,7 @@ label sp91_scene_1856:
     l "…Crunch… crunch… crunch.{#sp91_s1856_020}"
 
     # （ぽ、ポッチーを食べる音がこんなに大きく感じるなんて……）
-    th "The sound of eating the pocky feels so loud…{#sp91_s1856_021}"
+    th "I-I never knew a biscuit stick could crunch so loudly…{#sp91_s1856_021}"
 
     # （……ルイズの綺麗な髪がすぐそこで揺れてる気配まで）
     th "…I can even sense Louise's beautiful hair swaying right there.{#sp91_s1856_022}"
@@ -6516,7 +6516,7 @@ label sp91_scene_1857:
 
     # ……ええと、あの？
     voice "sp91_s1857_013"
-    s "…Um, so?{#sp91_s1857_013}"
+    s "…Um, well…?{#sp91_s1857_013}"
 
     # [SPRITE   lay1     hide]
     # ……も、もうっ！なんで目を開けるのよ！恥ずかしいじゃない！
@@ -6577,7 +6577,7 @@ label sp91_scene_1858:
     th "…Gah, I froze!{#sp91_s1858_004}"
 
     # （ここは残りを一息にっ！）[SPRITE   lay1     hide][SPRITE   lay5    
-    th "Here, finish the rest in one go!{#sp91_s1858_005}"
+    th "I'll finish the rest in one bite!{#sp91_s1858_005}"
 
     # ……ダ、ダメっ！もう限界っ！耐えられないっ！
     $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
@@ -6604,7 +6604,7 @@ label sp91_scene_1858:
     # って……いきなり、魔法を撃つかよ！普通っ！
 
     voice "sp91_s1858_022"
-    s "Huh?! Casting a spell out of nowhere!? That's not normal!{#sp91_s1858_022}"
+    s "Who casts a spell out of the blue like that?!{#sp91_s1858_022}"
 
     # → next scene 1860
     jump sp91_scene_1860
@@ -6634,7 +6634,7 @@ label sp91_scene_1859:
     # きっ、きゃあああぁぁっっ！！近すぎー！
     $ dissolve_fx("ready_to_blow_2", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp91_s1859_006"
-    l "K-Kyaaaaah!! Too close—!{#sp91_s1859_006}"
+    l "E-Eeeek! Too close!{#sp91_s1859_006}"
 
     play sound sfx_0095
     # [BG       stage    vibrate=14]
@@ -6658,7 +6658,7 @@ label sp91_scene_1859:
     # ……サ、サイトが急に動くからよ！は、恥ずかしかったんだからぁ！
 
     voice "sp91_s1859_023"
-    l "…It's because Saito moved all of a sudden! I-It was embarrassing!{#sp91_s1859_023}"
+    l "…Y-You moved so suddenly, Saito! I-I was embarrassed!{#sp91_s1859_023}"
 
     # [SPRITE   lay1     hide]
     # [EVENT_CG event    hide]

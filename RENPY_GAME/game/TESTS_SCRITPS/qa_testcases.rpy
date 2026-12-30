@@ -170,7 +170,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch2_6_morning")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -191,7 +191,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch3_8_213")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -212,7 +212,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch4_6")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 90.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 90.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -233,7 +233,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch5_10_date_menu")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -253,7 +253,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch6_3")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -277,7 +277,7 @@ testsuite qa_routes:
         run Jump("ch7_3")
         advance until screen "choice" timeout 30.0
         click "We're back. Everything's going to be all right."
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 90.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 90.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -298,7 +298,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch10_466")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -318,7 +318,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("date_haruna_ch11")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -338,7 +338,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch13_3_scene_577")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -358,7 +358,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch14_4_scene_618")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -378,7 +378,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("date_louise_ch17_3")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -399,7 +399,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch18_4_scene_738")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 90.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 90.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 
@@ -419,7 +419,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 211
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch21_3_scene_1204")
-        advance until "Hey, hey, Saito. You're not hungry, are you?" timeout 60.0
+        advance until "H-Hey, Saito. Are you hungry?" timeout 60.0
         assert eval (renpy.store.zero_dele_event[0] == 3)
         assert eval (renpy.store.zero_tundele_count == 1)
 

@@ -27322,7 +27322,7 @@ translate japanese strings:
     old "Hey, um, Saito. Are you hungry?"
     new "ね、ねえ、サイト。おなか、空いてない？"
 
-    old "Huh? Wh-what do you want, out of the blue?"
+    old "Huh? W-Why do you ask all of a sudden?"
     new "えっ?な、なんだよ、いきなり。"
 
     old "You're hun-gry, aren't you?"
@@ -27364,7 +27364,7 @@ translate japanese strings:
     old "Not in the slightest! Absolutely not! Not even a little bit!!"
     new "全然!全く!完璧に!!"
 
-    old "Oh, no… On second thought… my stomach might be empty…"
+    old "Uh, no… On second thought… maybe I am a little hungry…"
     new "あ、いや......。やっぱり......空いてるかも......。"
 
     old "Really?"
@@ -27394,13 +27394,13 @@ translate japanese strings:
     old "Ah… W-well, d-don't misunderstand me!"
     new "あ......え、えっと、か、勘違いしないでよね!"
 
-    old "It's not like I prepared this just to make you eat it!!"
+    old "It's not like I made this just to feed you!"
     new "別にあんたに食べさせようってだけで用意したわけじゃないんだから!!"
 
     old "J-just, um…"
     new "た、ただ、その......。"
 
-    old "Y-yes, exactly! Because I just had extra!"
+    old "Y-Yes! There was some left over, that's all!"
     new "そ、そう!余っちゃったからっ!"
 
     old "Ah… alright. I get it, I get it. No need to get so mad."
@@ -27415,7 +27415,7 @@ translate japanese strings:
     old "W-well then…"
     new "そ、それじゃあ。"
 
-    old "Yeah. Here's the spoon."
+    old "Yeah. Can I have the spoon?"
     new "うん。スプーンを。"
 
     old "Here, say 'ahh'."
@@ -27436,7 +27436,7 @@ translate japanese strings:
     old "Good grief, you're a total idiot. You have no idea how a woman's heart works…"
     new "まったく、あんたってホント馬鹿。女心を分かってないんだから......。"
 
-    old "Huh? Woman's heart?"
+    old "Huh? A woman's heart?"
     new "え?女心って?"
 
     old "Never mind! Just eat, I said!!"
@@ -27457,7 +27457,7 @@ translate japanese strings:
     old "Really!?"
     new "ホント!?"
 
-    old "Oh yeah, the cafeteria food here is really good, you know!"
+    old "Man, they sure know how to cook in this dining hall!"
     new "いやー、やっぱ美味いよなあ、この食堂の料理!"
 
     old "Seriously, having a proper meal is the only thing that brings me joy!!"
@@ -27472,7 +27472,7 @@ translate japanese strings:
     old "…What?"
     new "......なによ。"
 
-    old "Oh, my, you're not being very honest with yourself today. I wish it were always like this."
+    old "Oh my, aren't you obedient today! If only you were always like this."
     new "あ、あら、今日は素直じゃない。いつもこうだったらいいのに。"
 
     old "W-what kind of nonsense is that!"
@@ -27499,10 +27499,10 @@ translate japanese strings:
     old "No… what's wrong?"
     new "いや......何が?"
 
-    old "Anyway… anyway, I'm just…!!"
+    old "As if… As if I mattered to you at all!"
     new "どうせ......、どうせ、わたしなんてっっ!!"
 
-    old "N-no, I mean, what?"
+    old "N-No, I mean… what's wrong?"
     new "い、いや、だから、何が?"
 
     old "Saito, you fool!!!"
@@ -44183,7 +44183,7 @@ translate japanese strings:
     old "Have a little faith in me, will you?!{#sp90_s1605_003}"
     new "ルイズ：少しは信用したらどうなのっ！"
 
-    old "Dogo-o-o-oon!"
+    old "KABOOM!"
     new "null：ドゴォォーーーン！"
 
     old "G-Gwaaaaah!!"
@@ -44208,19 +44208,19 @@ translate japanese strings:
     old "…{#dupmerge_0019}"
     new "サイト：……。"
 
-    old "……H-Huh… am I alive?{#sp90_s1608_006}"
+    old "…H-Huh… am I alive?{#sp90_s1608_006}"
     new "サイト：……いっ、生きてるっ？"
 
-    old "I'm alive! I'm alive! H-Hyahhooooo!!{#sp90_s1608_007}"
+    old "I'm alive! I'm alive! Woo-hoo!{#sp90_s1608_007}"
     new "サイト：生きてるっ！生きてるぞっ！ひ、ひゃっほぉーーーーっ！！"
 
-    old "……Eh!? N-No way! It really succeeded?{#sp90_s1608_008}"
+    old "…Huh?! N-No way! Did it really work?!{#sp90_s1608_008}"
     new "ルイズ：……えっ！？う、うそっ！ホントに成功したの？"
 
-    old "H-Hey! What's that supposed to mean!{#sp90_s1608_010}"
+    old "H-Hey! What's that supposed to mean?!{#sp90_s1608_010}"
     new "サイト：お、おいっ！そりゃどういう意味だよっ！"
 
-    old "I-It succeeded, so it's fine, isn't it!{#sp90_s1608_011}"
+    old "I-It worked, didn't it? So what's the problem?!{#sp90_s1608_011}"
     new "ルイズ：せ、成功したからいいじゃないっ！"
 
     old "See? The apple's the only thing that got smashed to bits!{#sp90_s1608_012}"
@@ -44229,10 +44229,10 @@ translate japanese strings:
     old "I-If it had failed, my head would've ended up like that?{#sp90_s1608_013}"
     new "サイト：（し、失敗してたら、俺の頭がああなってたのかよ？）"
 
-    old "Now you get it too, Saito — my magic does succeed properly sometimes, doesn't it!{#sp90_s1608_014}"
+    old "See, Saito? Now you know my spells do work sometimes!{#sp90_s1608_014}"
     new "ルイズ：これで、サイトもわたしの魔法がちゃんと成功することもあるってことが、よく分かったでしょ！"
 
-    old "S-So I was made a practice dummy for magic she wasn't even sure of… Me…{#sp90_s1608_015}"
+    old "S-So she wasn't even sure that spell would work… and she used me for target practice…?{#sp90_s1608_015}"
     new "サイト：（そ、そこまで自信のない魔法の練習台にされたのか……俺は……）"
 
     old "L-Let me help you, I insist!{#sp90_s1609_002}"
@@ -44241,16 +44241,16 @@ translate japanese strings:
     old "My, you're awfully obedient today.{#sp90_s1609_003}"
     new "ルイズ：あら、ずいぶん素直ね。"
 
-    old "Well… because you're my mistress now.{#sp90_s1609_004}"
+    old "Well, of course… You're my mistress, after all.{#sp90_s1609_004}"
     new "サイト：そりゃぁ…、もう、ご主人様ですから。"
 
-    old "A-And I'm busy with a date, so…{#sp90_s1610_002}"
+    old "I-I've got a date, so…{#sp90_s1610_002}"
     new "サイト：で、デートで忙しいので……。"
 
-    old "A date? …You've got some nerve. Want to try dying once?{#sp90_s1610_003}"
+    old "A date? …You've got some nerve. Got a death wish?{#sp90_s1610_003}"
     new "ルイズ：デート？……いい度胸ね？いっぺん死んでみる？"
 
-    old "L-Let me help you, I must! Mistress!{#sp90_s1610_004}"
+    old "A-At your service, Mistress!{#sp90_s1610_004}"
     new "サイト：お、お手伝いをさせていただくであります！ご主人様！"
 
     old "That'll do nicely!{#sp90_s1610_005}"
@@ -44259,13 +44259,13 @@ translate japanese strings:
     old "Training's just a waste of effort…{#sp90_s1611_002}"
     new "サイト：訓練なんて無駄な努力を……。"
 
-    old "W-What do you mean! Any talent won't shine unless you polish it!{#sp90_s1611_003}"
+    old "W-What's that supposed to mean?! Even the greatest talent needs polishing before it can shine!{#sp90_s1611_003}"
     new "ルイズ：ど、どういう意味よ！どんな才能だって磨かなければ輝きはしないんだからねっ！"
 
-    old "T-Then why don't you just lock yourself up in the mountains alone…?{#sp90_s1611_004}"
+    old "Th-Then why don't you go train in the mountains by yourself…?{#sp90_s1611_004}"
     new "サイト：そ、それなら一人で山にでもこもったら……。"
 
-    old "It's not just my training. It doubles as familiar training, so shut up and do as you're told.{#sp90_s1611_005}"
+    old "I'm not the only one training here. It's practice for my familiar too, so be quiet and do as you're told.{#sp90_s1611_005}"
     new "ルイズ：わたしだけの修行じゃないの。使い魔の修行もかねてるんだから、黙って言うことを聞きなさい。"
 
     old "Ehh.{#sp90_s1611_006}"
@@ -44280,7 +44280,7 @@ translate japanese strings:
     old "…You can run if you like, but if my aim slips I can't be responsible for what happens!{#sp90_s1612_009}"
     new "ルイズ：……逃げてもいいけど、狙いが外れたらどうなるか責任もてないわよっ！"
 
-    old "Or maybe a running target makes for better training, I wonder?{#sp90_s1612_010}"
+    old "Or maybe a moving target would be better practice?{#sp90_s1612_010}"
     new "ルイズ：それとも、逃げる的の方が訓練にはよいのかしら？"
 
     old "Tch, damn it!{#sp90_s1612_012}"
@@ -44298,10 +44298,10 @@ translate japanese strings:
     old "No, wait! This rope!{#sp90_s1613_005}"
     new "サイト：いや、ちょっと！この縄っ！"
 
-    old "Ufufu. I won't forget Saito's sacrifice.{#sp90_s1613_006}"
+    old "Hehe. I'll never forget your sacrifice, Saito.{#sp90_s1613_006}"
     new "ルイズ：うふふ。サイトの犠牲は忘れないわ。"
 
-    old "W-Waittttt!{#sp90_s1613_008}"
+    old "W-Waiiit!{#sp90_s1613_008}"
     new "サイト：ま、まてぇぇぇっ！"
 
     old "A-At least let me say one last thing…{#sp90_s1614_003}"
@@ -44310,7 +44310,7 @@ translate japanese strings:
     old "One thing? Even if you apologize, I won't forgive you.{#sp90_s1614_004}"
     new "ルイズ：一言？謝っても、もう許してあげないわよ。"
 
-    old "L-Louise, you're so tyrannical~!{#sp90_s1614_005}"
+    old "L-Louise, you tyrant!{#sp90_s1614_005}"
     new "サイト：ル、ルイズ横暴～～っ！"
 
     old "…That's your last word? Honestly, I thought you'd show at least a little remorse…{#sp90_s1614_006}"
@@ -44322,7 +44322,7 @@ translate japanese strings:
     old "Don't worry. I'll make you a nice grave.{#sp90_s1614_008}"
     new "ルイズ：大丈夫。お墓はちゃんと作ってあげるわ。"
 
-    old "S-Stop ittt!{#sp90_s1614_010}"
+    old "S-Stooop!{#sp90_s1614_010}"
     new "サイト：やっ、やめろぉぉぉっ！"
 
     old "D-Damn it! Go ahead and shoot!{#sp90_s1615_002}"
@@ -44331,80 +44331,80 @@ translate japanese strings:
     old "F-Fine! I-I'll do it! I really will, you know!{#sp90_s1615_003}"
     new "ルイズ：わ、分かったわよ！い、いくわよっ！本当にいくんだからねっ！"
 
-    old "N-No, stop, I changed my mind~!{#sp90_s1615_004}"
+    old "W-Wait, I changed my mind! Stop!{#sp90_s1615_004}"
     new "サイト：や、やっぱりやめろ～～っ！"
 
-    old "Dodoooon!{#sp90_s1616_013}"
+    old "BOOM!{#sp90_s1616_013}"
     new "null：ドドォォーン！"
 
     old "G-Gwaaaaah!!{#sp90_s1616_014}"
     new "サイト：ぐ、ぐわぁぁぁーーっっ！"
 
-    old "It's not a failure! Both of them cracked perfectly! Amazing, I'm amazing!{#sp90_s1616_015}"
+    old "I didn't miss! I smashed both of them! Wow, I'm amazing!{#sp90_s1616_015}"
     new "ルイズ：失敗じゃない！ちゃんと２つとも割れてる！すごい、わたしすごいわー！"
 
     old "…I-Is that all you have to say?{#sp90_s1616_016}"
     new "サイト：……い、言うことはそれだけか？"
 
-    old "R-Really… it might actually succeed?{#sp90_s1617_002}"
+    old "M-Maybe it'll actually work…?{#sp90_s1617_002}"
     new "サイト：（ホ、ホントに成功……するかも？）"
 
     old "N-No. I've got to believe in Louise…{#sp90_s1617_003}"
     new "サイト：（い、いや。ルイズを信じないと……）"
 
-    old "Ufufu… ufufufufu…"
+    old "Hee… Hee hee hee…"
     new "ルイズ：うふっ……うふふふふ……。"
 
-    old "W-What is it!? That creepy laugh!{#sp90_s1617_006}"
+    old "W-What's with that creepy laugh?!{#sp90_s1617_006}"
     new "サイト：って、なんですか！そのアブナイ笑い方っ！"
 
-    old "…Y-You've got to be kidding! Louise is in a terrible mood today!{#sp90_s1617_007}"
+    old "…Uh-oh! I really don't like the mood Louise is in today!{#sp90_s1617_007}"
     new "サイト：（……ヤ、ヤバイっ！なんか、今日のルイズのノリはぜったいまずい気がするぞぉぉっ！）"
 
     old "…I-If it fails, what'll happen?{#sp90_s1618_002}"
     new "サイト：（……し、失敗したらどうなるの？）"
 
-    old "…A pleasant splatter? Or before that I'll be wiped out without a trace…{#sp90_s1618_003}"
+    old "…A nice little bloodbath? Then again, there might not be a trace of me left…{#sp90_s1618_003}"
     new "サイト：（……愉快にスプラッタ？それ以前に跡形もなくなったりして……）"
 
-    old "Ufuh… Ufufufufu…{#sp90_s1618_004}"
+    old "Hee… Hee hee hee…{#sp90_s1618_004}"
     new "ルイズ：うふっ……うふふふふ……。"
 
-    old "…A-Ah? Maybe I… die?{#sp90_s1618_005}"
+    old "…W-Wait a minute. Am I… going to die?{#sp90_s1618_005}"
     new "サイト：（……あ、あれ？も、もしかしてボク……死んじゃう？）"
 
     old "Today I have some sad news for all of you.{#sp90_s1618_006}"
     new "コルベール：今日は皆さんに悲しいお知らせがあります。"
 
-    old "Saito-kun died in an accident during special training with Miss Vallière…{#sp90_s1618_007}"
+    old "Saito-kun died in an accident while training with Miss Vallière…{#sp90_s1618_007}"
     new "コルベール：サイトくんがミス・ヴェリエールとの特訓中に事故で亡くなりました……。"
 
-    old "Everyone, please be very careful with reckless magic practice…{#sp90_s1618_008}"
+    old "Please, everyone, be careful not to overreach when practicing magic…{#sp90_s1618_008}"
     new "コルベール：皆さんもくれぐれも無理な魔法の練習には、注意をしてください……。"
 
-    old "Now, today's lesson is about this new 'Taro Snake-kun'…{#sp90_s1618_009}"
+    old "Now, today we'll be looking at this new little Taro Snake…{#sp90_s1618_009}"
     new "コルベール：さて、今日の授業はこの新しい『タロイモヘビくん』について……。"
 
     old "T-That's too much!!{#sp90_s1618_013}"
     new "サイト：あ、あんまりだぁぁぁっっ！"
 
-    old "Kya!{#sp90_s1618_014}"
+    old "Eek!{#sp90_s1618_014}"
     new "ルイズ：きゃっ！"
 
-    old "You can't be so dismissive! Mr. Colbert!{#sp90_s1618_015}"
+    old "Is that all you have to say about me, Professor Colbert?!{#sp90_s1618_015}"
     new "サイト：そんなおざなりな扱いはないっすよ！コルベール先生っ！"
 
     old "W-Why are you shouting all of a sudden!?{#sp90_s1618_016}"
     new "ルイズ：な、何を突然叫び出すのよっ！"
 
-    old "P-Please, I've had enough. Mistress…{#sp90_s1618_017}"
+    old "P-Please, Mistress, have mercy…{#sp90_s1618_017}"
     new "サイト：ホ、ホントにもう勘弁してください。ご主人様……。"
 
     old "I-I've got a bad feeling…{#sp90_s1619_002}"
     new "サイト：い、嫌な予感がする……。"
 
 
-    old "N-Noooo! Help meeee!{#sp90_s1619_005}"
+    old "N-Nooo! Help me!{#sp90_s1619_005}"
     new "サイト：いっ、いやだぁぁぁぁっ！助けてくれぇぇぇっっ！"
 
     old "W-What's with that attitude!{#sp90_s1619_006}"
@@ -44413,16 +44413,16 @@ translate japanese strings:
     old "S-Spare my life, at least!{#sp90_s1619_007}"
     new "サイト：い、命だけはご勘弁を！"
 
-    old "…F-First of all.{#sp90_s1620_003}"
+    old "…F-For starters…{#sp90_s1620_003}"
     new "サイト：……そ、そもそも。"
 
-    old "H-How was your success rate with the other targets?{#sp90_s1620_004}"
+    old "H-How often did you hit the other targets?{#sp90_s1620_004}"
     new "サイト：ほ、他の的での成功率とかはどうだったんですか？"
 
-    old "I hit the target properly!{#sp90_s1620_005}"
+    old "I hit them just fine!{#sp90_s1620_005}"
     new "ルイズ：ちゃんと命中してるわよ！"
 
-    old "…It's just that I also wreck a little of the area around the target…{#sp90_s1620_006}"
+    old "…I do sometimes blow up a few things around the target too, though…{#sp90_s1620_006}"
     new "ルイズ：……ただ、ちょっとだけ的の周辺とかも壊しちゃってるけど……。"
 
     old "T-That's no good at all!{#sp90_s1620_007}"
@@ -44443,55 +44443,55 @@ translate japanese strings:
     old "I-It's not that I don't trust it, but…{#sp90_s1621_004}"
     new "サイト：し、信用してないってわけじゃないけど……。"
 
-    old "J-Just this once, please let me off~~. I've got a really bad feeling about this!{#sp90_s1621_005}"
+    old "P-Please, let me off just this once! I've got a really bad feeling about this!{#sp90_s1621_005}"
     new "サイト：こ、今回だけは勘弁してください～～。とてもいやな予感がしますぅぅっ！"
 
-    old "What!? Begging for your life now? …Y-You don't have to cry, you know!{#sp90_s1621_006}"
+    old "What?! Begging for your life now? …Y-You don't have to cry!{#sp90_s1621_006}"
     new "ルイズ：なによっ！いまさら、命乞い？……な、泣かなくてもいいじゃない！"
 
-    old "Begging or whatever, I don't care! This is no joke, I tell you—!{#sp90_s1621_007}"
+    old "Call it begging if you want! This is no joke!{#sp90_s1621_007}"
     new "サイト：命乞いでもなんでもいいっスっ！洒落にならないって、それはーーっ！"
 
-    old "First of all, did you already forget how you were calling me just a moment ago——!?{#sp90_s1621_008}"
+    old "Has she forgotten what everyone was calling her until just recently?!{#sp90_s1621_008}"
     new "サイト：（そもそも、つい最近まで自分がどう呼ばれてたのか忘れたのかよーーっ！）"
 
     old "…{#sp90_s1622_002}"
     new "サイト：……。"
 
-    old "…U-Ugh. All right. I've steeled myself.{#sp90_s1622_003}"
+    old "…U-Ugh. All right. I'm ready.{#sp90_s1622_003}"
     new "サイト：……う、うううっ。分かりました。覚悟決めました。"
 
-    old "T-That's the way! That's good!{#sp90_s1622_004}"
+    old "Th-That's more like it!{#sp90_s1622_004}"
     new "ルイズ：そ、それでいいのよっ！"
 
     old "…{#sp90_s1622_005}"
     new "サイト：……。"
 
-    old "…D-Damn it! I-I'll steel myself and do it!{#sp90_s1623_003}"
+    old "…D-Damn it! F-Fine, I'm ready!{#sp90_s1623_003}"
     new "サイト：……ち、ちくしょう！か、覚悟決めてやるよぉっ！"
 
-    old "That's fine with me!{#sp90_s1623_004}"
+    old "That's more like it!{#sp90_s1623_004}"
     new "ルイズ：それでいいのよっ！"
 
     old "…Wait—I still can't do this! I-I don't want to dieee!{#sp90_s1623_006}"
     new "サイト：……って、やっぱ無理だって！し、死ぬのはいやぁぁぁっ！"
 
-    old "I-I don't know this world's gods that well, but! …G-Goddd!{#sp90_s1623_007}"
+    old "I-I don't know much about the god of this world, but… Oh, G-God!{#sp90_s1623_007}"
     new "サイト：こ、この世界の神様はよく知らないけど！……か、神さまぁぁっ！"
 
     old "…{#sp90_s1624_002}"
     new "ルイズ：……。"
 
-    old "…Honestly! You're so spineless, really!{#sp90_s1624_003}"
+    old "…Oh, honestly! You're such a coward!{#sp90_s1624_003}"
     new "ルイズ：……もうっ！ホント、意気地がないんだから！"
 
-    old "All right, I understand! I just have to call it off, right?!{#sp90_s1624_004}"
+    old "All right, all right! I'll call it off, happy now?!{#sp90_s1624_004}"
     new "ルイズ：分かったわよっ！中止すればいいんでしょ！"
 
     old "…T-Thank goodness.{#sp90_s1624_005}"
     new "サイト：……た、助かった。"
 
-    old "…Wait—huh? It won't cancel?{#sp90_s1624_006}"
+    old "…Wait, what? I can't dispel it?{#sp90_s1624_006}"
     new "ルイズ：……って、あらっ？無効化できない？"
 
     old "E-Eeeek!!{#sp90_s1624_008}"
@@ -44509,7 +44509,7 @@ translate japanese strings:
     old "N-Noooo!!{#sp90_s1624_012}"
     new "サイト：ノ、ノォォォォッッ！！"
 
-    old "K-Kyaaah! Saitooo!!{#sp90_s1624_013}"
+    old "A-Aah! Saitooo!{#sp90_s1624_013}"
     new "ルイズ：き、きゃーーっ！サイトぉぉっ！"
 
 
@@ -44519,40 +44519,40 @@ translate japanese strings:
     old "…Yeah. Maybe.{#sp90_s1624_037}"
     new "サイト：……ああ。多分、な。"
 
-    old "N-No, that's not it! It's a misunderstanding! It's a false accusation!{#sp90_s1625_002}"
+    old "N-No, you've got it all wrong! I plead not guilty!{#sp90_s1625_002}"
     new "サイト：ち、違うっ！誤解だっ！冤罪でありますぅっ！"
 
-    old "Utterly rejected!{#sp90_s1625_003}"
+    old "Overruled!{#sp90_s1625_003}"
     new "ルイズ：大却下よっ！"
 
-    old "Heh, running away is the winning move, right?!{#sp90_s1626_002}"
+    old "S-Sometimes it's best to run for it!{#sp90_s1626_002}"
     new "サイト：（に、逃げるが勝ちだよなっ！）"
 
-    old "…Wait—ugh! It's locked, I can't get out.{#sp90_s1626_003}"
+    old "…Oh, crap! It's locked! I can't get out!{#sp90_s1626_003}"
     new "サイト：……って、げえっ！鍵がかけられてて逃げられない。"
 
-    old "You're way too naive! You stupid dog!{#sp90_s1626_004}"
+    old "Nice try, you stupid dog!{#sp90_s1626_004}"
     new "ルイズ：甘いわよっ！このバカ犬っ！"
 
-    old "Ah, my mistress is—c-cuter than anything!{#sp90_s1627_002}"
+    old "M-My mistress is as c-cute as can be!{#sp90_s1627_002}"
     new "サイト：お、俺のご主人様は、こ、これ以上ないってぐらい可愛いです。"
 
     old "…W-What are you saying?! Are you making fun of me?! I won't be fooled by words like that…{#sp90_s1627_003}"
     new "ルイズ：……な、なによっ！バカにしてっ！そんな言葉じゃ、だまされないんだから……。"
 
-    old "Honestly, this stupid dog. I suppose I need to make him feel a little gratitude toward his mistress.{#sp90_s1628_002}"
+    old "Honestly, you stupid dog. Looks like it's time you learned to appreciate your mistress.{#sp90_s1628_002}"
     new "ルイズ：まったくもう、このバカ犬は。少しはご主人様のありがたみってものを感じてもらう必要があるみたいね。"
 
-    old "Tonight, I think I'll try kicking you out of the room. How about sleeping in the hallway?{#sp90_s1628_003}"
+    old "Maybe I'll kick you out for the night. How does sleeping in the hallway sound?{#sp90_s1628_003}"
     new "ルイズ：今日の夜は、部屋から追い出してみようかな。廊下で寝てみる？"
 
-    old "L-Louise!! Anything but that!! I-I'll reflect on it, I—!{#sp90_s1628_004}"
+    old "L-Louise! Anything but that! I-I'll be good, I promise! Please!{#sp90_s1628_004}"
     new "サイト：ル、ルイズっ！！！それだけは！！は、反省するから、な、な！"
 
     old "It's too late to be sorry now!!{#sp90_s1628_005}"
     new "ルイズ：いまさら反省しても遅い！！"
 
-    old "The hallway's cold, too… I've got to refuse somehow!{#sp90_s1628_006}"
+    old "It's freezing in the hallway… I've got to get out of this somehow.{#sp90_s1628_006}"
     new "サイト：（廊下は寒いしなぁ……。なんとしても拒絶したい）"
 
     old "Yip yip!{#sp90_s1629_002}"
@@ -44561,16 +44561,16 @@ translate japanese strings:
     old "W-What? What's that?!{#sp90_s1629_003}"
     new "ルイズ：なっ、なによ！それっ！"
 
-    old "No, it's a dog's way of surrendering. You show your belly and lie down.{#sp90_s1629_004}"
+    old "It's how dogs surrender. You know, rolling over and showing their belly.{#sp90_s1629_004}"
     new "サイト：いや、犬とかの降伏のしるし。お腹みせて横になるヤツ。"
 
-    old "Pff! You have no pride at all! You're a boy, aren't you?!{#sp90_s1629_005}"
+    old "H-Have you no pride?! You're a guy, aren't you?!{#sp90_s1629_005}"
     new "ルイズ：プッ、プライドってものがないのっ！お、男の子でしょ！"
 
     old "…Get out of my room.{#sp90_s1629_006}"
     new "ルイズ：……部屋から出て行きなさい。"
 
-    old "Just sleep in the hallway for a while and reflect!{#sp90_s1629_007}"
+    old "A few nights in the hallway should give you time to think about what you've done!{#sp90_s1629_007}"
     new "ルイズ：しばらく廊下で寝て反省してればいいのよ！"
 
     old "…Just call me a dog from now on. Woof.{#sp90_s1630_002}"
@@ -44579,7 +44579,7 @@ translate japanese strings:
     old "W-What's with that attitude?! Are you making fun of me?!{#sp90_s1630_003}"
     new "ルイズ：な、なによその態度は！バカにしてっ！"
 
-    old "Sleep in the hallway for a while and reflect!{#sp90_s1630_004}"
+    old "Sleep in the hallway for a while and think about what you've done!{#sp90_s1630_004}"
     new "ルイズ：しばらく廊下で寝て反省してなさい！"
 
     old "H-Hey, I'm not a dog!{#sp90_s1631_002}"
@@ -44594,7 +44594,7 @@ translate japanese strings:
     old "Then you'll obey your mistress, won't you? Now get out of my room!{#sp90_s1631_005}"
     new "ルイズ：だったら、ご主人様の言うことを聞くわよね？わたしの部屋から出て行きなさいっ！"
 
-    old "Make sure you really savor the favor of having a mistress at least once!{#sp90_s1631_006}"
+    old "Maybe then you'll finally appreciate all your mistress does for you!{#sp90_s1631_006}"
     new "ルイズ：ご主人様のありがたみというものを一度しっかり噛みしめてみることねっ！"
 
 
@@ -44604,7 +44604,7 @@ translate japanese strings:
     old "H-She really went and kicked me out. That Louise…{#sp90_s1632_007}"
     new "サイト：ほ、本当に部屋を追い出しやがって。ルイズめ……。"
 
-    old "…Honestly. What are you up to, partner?{#sp90_s1632_008}"
+    old "…What have you gotten yourself into this time, partner?{#sp90_s1632_008}"
     new "デルフリンガー：……ったく。なにやってるんだか。相棒。"
 
     old "S-Shut up!{#sp90_s1632_009}"
@@ -44619,7 +44619,7 @@ translate japanese strings:
     old "…Saito, are you awake?{#sp90_s1632_014}"
     new "ルイズ：……サイト、起きてる？"
 
-    old "Thanks to you, I can't sleep a wink… The hallway's hard and cold, too.{#sp90_s1632_015}"
+    old "Thanks to you, I haven't slept a wink… The floor out here is hard and cold.{#sp90_s1632_015}"
     new "サイト：おかげさまで眠れてないですよ……。廊下は硬くて冷たいし。"
 
     old "Honestly, I suppose it can't be helped. You can come back inside.{#sp90_s1632_018}"
@@ -44628,17 +44628,17 @@ translate japanese strings:
     old "A-Are you sure? Well then, I'll take you up on it…{#sp90_s1632_019}"
     new "サイト：い、いいんですか？そ、それじゃあお言葉に甘えて……。"
 
-    old "Really… Honestly!{#sp90_s1632_020}"
+    old "Honestly… What am I going to do with you?!{#sp90_s1632_020}"
     new "ルイズ：ホントに……もうっ！"
 
     old "Kircheeee!"
     new "サイト：キュルケ～～っ！"
 
-    old "My, my. La Vallière really is hopeless, isn't she? At this rate, I'll be stealing darling from you.{#sp90_s1633_010}"
+    old "Honestly, that Vallière is impossible. If she keeps this up, I might just keep you for myself, darling.{#sp90_s1633_010}"
     new "キュルケ：やれやれ、ホントにヴァリエールにも困ったものよね。このままだと、ダーリンをもらっちゃうわよ？"
 
 
-    old "K-Kyaa! Oh, darling…{#sp90_s1634_010}"
+    old "E-Eek! Oh, darling, really…{#sp90_s1634_010}"
     new "キュルケ：き、きゃあっっ！あんっ、ダーリンったら……。"
 
     old "Honestly, it can't be helped…{#sp90_s1634_011}"
@@ -44659,13 +44659,13 @@ translate japanese strings:
     old "N-No, not at all!{#sp90_s1635_013}"
     new "サイト：そ、そんなことはまったくないです。"
 
-    old "Hey, this is no place for it… Why don't you come to my room? I'll warm darling up for you.{#sp90_s1636_002}"
+    old "Listen, darling, we can't stay out here… Why don't you come to my room? I'll warm you up.{#sp90_s1636_002}"
     new "キュルケ：ねえ、ここじゃなんだし……。あたしの部屋においでなさいよ？ダーリンのこと暖めてあげるわよ？"
 
-    old "…I-I suppose I'll intrude, then?{#sp90_s1637_002}"
+    old "…M-Maybe I'll take you up on that…{#sp90_s1637_002}"
     new "サイト：……お、お邪魔しちゃおうかな？"
 
-    old "Ufufu, come on in.{#sp90_s1637_003}"
+    old "Hehe, come right in.{#sp90_s1637_003}"
     new "キュルケ：うふふ、さあいらっしゃいな。"
 
     old "W-What are you thinking?! You stupid dog!{#sp90_s1637_010}"
@@ -44674,40 +44674,40 @@ translate japanese strings:
     old "…Eek! N-No, I—uh, that is…{#sp90_s1637_011}"
     new "サイト：……ひいっ！い、いえ、あのその。"
 
-    old "I only wanted to warm up poor darling, who'd been kicked out of his room. You like me more, don't you, darling?{#sp90_s1637_012}"
+    old "I just wanted to warm my poor darling up after you kicked him out. You'd rather be with me, wouldn't you, darling?{#sp90_s1637_012}"
     new "キュルケ：部屋を追い出されたかわいそうなダーリンを、暖めてあげようとしただけよ？ダーリンだってあたしがいいわよね？"
 
-    old "O-Ooh… that's… when your chest is pressed against mine…{#sp90_s1637_013}"
+    old "O-Oh… If you keep pressing your chest against me like that…{#sp90_s1637_013}"
     new "サイト：お、おおうっ……そんな……胸を押し付けられると……。"
 
-    old "…B-B-Baka dog! I'll let you off today! Now get back to your room!{#sp90_s1637_015}"
+    old "…Y-You stupid dog! I'll let you off this once! Get back in here!{#sp90_s1637_015}"
     new "ルイズ：……バババ、バカ犬っ！今日のところは許してあげるわ！早く部屋に戻りなさいっ！"
 
-    old "Ufufu, there's no need to get so worked up…{#sp90_s1637_016}"
+    old "Hehe, no need to get so worked up…{#sp90_s1637_016}"
     new "キュルケ：うふふ、ムキにならなくてもいいのに……。"
 
     old "T-That's none of your business!{#sp90_s1637_017}"
     new "ルイズ：お、大きなお世話よ！"
 
-    old "……E-Eh, I'll pass.{#sp90_s1638_002}"
+    old "…E-Eh, I'll pass.{#sp90_s1638_002}"
     new "サイト：……え、遠慮します。"
 
-    old "Ehhh~! How boriiing!{#sp90_s1638_003}"
+    old "Aww! How boring!{#sp90_s1638_003}"
     new "キュルケ：え～～っ！つまんな～～いっ！"
 
     old "Come on, now. It's fine, isn't it? I'll keep you warm, darling.{#sp90_s1638_004}"
     new "キュルケ：ほらほら、ね。いいじゃない？ダーリンのこと、暖めてあげるわよ。"
 
-    old "U-Uwah! Don't press your chest against me like that……{#sp90_s1638_005}"
+    old "H-Hey! Don't press your chest against me like that…{#sp90_s1638_005}"
     new "サイト：う、うわっ、そんな胸を押し付けないで……。"
 
     old "W-What are you thinking, Kirche?!{#sp90_s1638_012}"
     new "ルイズ：な、なに考えてるのよ！キュルケ！"
 
-    old "……Eep! Louise!{#sp90_s1638_013}"
+    old "…Eep! Louise!{#sp90_s1638_013}"
     new "サイト：……ひいっ、ルイズっ！"
 
-    old "Oh, not at all…… I was just trying to take in a poor darling who'd been kicked out of his room, that's all?{#sp90_s1638_014}"
+    old "Oh, nothing… My poor darling got kicked out, so I thought I'd take him in. That's all.{#sp90_s1638_014}"
     new "キュルケ：あら、別に……。部屋を追い出されたかわいそうなダーリンを、拾ってさしあげようとしただけよ？"
 
     old "W-What do you mean, 'just'!? You were trying to drag him into your room by force!{#sp90_s1638_015}"
@@ -44719,145 +44719,145 @@ translate japanese strings:
     old "T-That's not it!{#sp90_s1638_019}"
     new "ルイズ：ち、違うわよ！"
 
-    old "I'll forgive you for today, since you turned down Zerbst's invitation. So hurry back to your room!{#sp90_s1638_020}"
+    old "Since you turned Zerbst down, I'll let you off this once. Now get back in here!{#sp90_s1638_020}"
     new "ルイズ：ツェルプストーの誘いを断ったことに免じて今日のところは許してあげる。だから、早く部屋に戻りなさいっ！"
 
-    old "Ufufu. You don't have to get so worked up, you know……{#sp90_s1638_021}"
+    old "Hehe, no need to get so worked up…{#sp90_s1638_021}"
     new "キュルケ：うふふ、ムキにならなくてもいいのに……。"
 
     old "O-Oh, mind your own business!{#sp90_s1638_022}"
     new "ルイズ：お、大きなお世話よ！"
 
-    old "……W-What should I do?{#sp90_s1639_002}"
+    old "…W-What should I do?{#sp90_s1639_002}"
     new "サイト：……ど、どうしようかな？"
 
-    old "Really, darling. What are you hesitating about……?{#sp90_s1639_003}"
+    old "Come on, darling. What's there to think about…?{#sp90_s1639_003}"
     new "キュルケ：もう、ダーリン。何を迷ってるのよ……。"
 
     old "Guh!{#sp90_s1639_004}"
     new "サイト：はうっ！"
 
-    old "N-No, not with her chest pressed against me like this……{#sp90_s1639_005}"
+    old "With her chest pressed against me like that…{#sp90_s1639_005}"
     new "サイト：（そんな、胸を押し付けられると……）"
 
     old "Come on, now. It's fine, isn't it? Let's get warm together.{#sp90_s1639_006}"
     new "キュルケ：ほらほら、ね。いいじゃない？いっしょに暖かいことしよう。"
 
-    old "U-Ugh…… I want to just let myself be swept away……{#sp90_s1639_007}"
+    old "O-Oh… I just want to give in…{#sp90_s1639_007}"
     new "サイト：（う、ううっ、このまま流されたい……）"
 
-    old "Refuse her properly!! You stupid dog!{#sp90_s1639_008}"
+    old "Tell her no, you stupid dog!{#sp90_s1639_008}"
     new "ルイズ：ちゃんと断りなさい！！バカ犬っ！"
 
-    old "Hah! Y-Yes, master!{#sp90_s1639_009}"
+    old "Y-Yes, Mistress!{#sp90_s1639_009}"
     new "サイト：はっ、はいっ！ご主人様っ！"
 
-    old "D-Don't you go messing with someone else's familiar! Kirche!{#sp90_s1639_010}"
+    old "K-Kirche, quit flirting with my familiar!{#sp90_s1639_010}"
     new "ルイズ：ひ、人の使い魔にあまりちょっかいを出さないでよね！キュルケ！"
 
     old "If that's what you think, then maybe you should treat him a little better?{#sp90_s1639_011}"
     new "キュルケ：そう思ってるんだったら、もう少し大事にしたら？"
 
 
-    old "Saito, get back to your room at once! I'll let you off today.{#sp90_s1639_014}"
+    old "Saito, get back in here! I'll let you off this once.{#sp90_s1639_014}"
     new "ルイズ：サイト、早く部屋に戻りなさいっ！今日のところは許してあげる。"
 
-    old "……Y-Yes, ma'am!{#sp90_s1639_015}"
+    old "…Y-Yes, ma'am!{#sp90_s1639_015}"
     new "サイト：……は、は～い！"
 
-    old "To be continued next time…… Bye-bye, darling.{#sp90_s1639_020}"
+    old "We'll pick this up another time… Bye-bye, darling.{#sp90_s1639_020}"
     new "キュルケ：続きは今度ね。……バイバイ、ダーリン。"
 
-    old "If I move in with the others…… Louise will just sulk again, I bet.{#sp90_s1641_002}"
+    old "If I crash at someone else's place… Louise will just sulk again.{#sp90_s1641_002}"
     new "サイト：みんなのところに転がり込んだら……、ルイズはまたへそを曲げるよなあ。"
 
 
-    old "……I used to make secret hideouts and stuff as a kid, didn't I?{#sp90_s1641_004}"
+    old "…I used to build secret hideouts all the time as a kid.{#sp90_s1641_004}"
     new "サイト：（……子供の頃、よく秘密基地とか作ったもんだよな）"
 
-    old "No cardboard or plastic sheeting in this world, though…… Honestly, it really is a different world from Japan.{#sp90_s1641_005}"
+    old "They don't have cardboard or plastic sheets here, though… This really is a world away from Japan.{#sp90_s1641_005}"
     new "サイト：（こっちの世界にはダンボールとかビニールシートはないけどさ……ホント、日本とは違う世界なんだよな）"
 
-    old "……Haaah. I want to go home to Japan.{#sp90_s1641_006}"
+    old "…Haaah. I want to go home to Japan.{#sp90_s1641_006}"
     new "サイト：……はぁ。日本に帰りたい。"
 
-    old "Living in the hallway, huh…… Well, at least I don't have to worry about food.{#sp90_s1642_002}"
+    old "Living in the hallway, huh… Well, at least I don't have to worry about food.{#sp90_s1642_002}"
     new "サイト：廊下生活か……。まあ、食事の心配がないだけましだよな。"
 
-    old "……If she stopped feeding me, what would happen to me?{#sp90_s1642_003}"
+    old "…If she stopped feeding me, what would happen to me?{#sp90_s1642_003}"
     new "サイト：（……もし、ご飯を食べさせてもらえなくなったら、俺はどうなるんだろう？）"
 
-    old "……Guess I'd just die by the roadside, huh?{#sp90_s1642_004}"
+    old "…Guess I'd just die by the roadside, huh?{#sp90_s1642_004}"
     new "サイト：（……やっぱ、野垂れ死に？）"
 
-    old "……Haaah, I'll stop thinking about it.{#sp90_s1642_005}"
+    old "…Haaah, I'll stop thinking about it.{#sp90_s1642_005}"
     new "サイト：……はぁ、考えるのやめよう。"
 
-    old "I wonder what's happening back in my old world…… I wanna go hooome~!{#sp90_s1642_006}"
+    old "I wonder how things are back home… I wanna go hooome!{#sp90_s1642_006}"
     new "サイト：元の世界はどうなってるんだろうなぁ。帰りてえよぉ～～っ！"
 
-    old "……Maybe I should go crash at one of the girls' places?{#sp90_s1643_002}"
+    old "…Maybe I should go crash at one of the girls' places?{#sp90_s1643_002}"
     new "サイト：……女の子のところに転がり込もうかな？"
 
-    old "Hey, buddy…… That's a pretty pathetic way to think, you know.{#sp90_s1643_003}"
+    old "Hey, partner… You're starting to sound like a real deadbeat.{#sp90_s1643_003}"
     new "デルフリンガー：おい相棒……。その発想はなんだかダメ人間っぽいぞ。"
 
-    old "……Ugh. Y-Yeah, you're right.{#sp90_s1643_004}"
+    old "…Ugh. Y-Yeah, you're right.{#sp90_s1643_004}"
     new "サイト：……うっ。そ、そうだよな。"
 
     old "And besides, doing that would just make Louise angry.{#sp90_s1643_005}"
     new "サイト：しかも、そんなことしたらルイズを怒らせるだけだし。"
 
-    old "……True enough. Getting to eat is real work, isn't it?{#sp90_s1643_006}"
+    old "…Man, just getting a meal is hard work.{#sp90_s1643_006}"
     new "サイト：（……ホント。ご飯を食べるのって大変だよなあ）"
 
-    old "……Haaah. I want to go back to Japan.{#sp90_s1643_007}"
+    old "…Haaah. I want to go back to Japan.{#sp90_s1643_007}"
     new "サイト：（……はぁ、日本に帰りたい）"
 
 
     old "Damn, I could go for some cup noodles.{#sp90_s1644_005}"
     new "サイト：ちくしょう、カップ麺食いたいなぁ。"
 
-    old "Some white rice and miso soup would be nice too, huh.{#sp90_s1644_006}"
+    old "Some white rice and miso soup would be good, too.{#sp90_s1644_006}"
     new "サイト：白いご飯とみそ汁なんかもいいよなぁ。"
 
-    old "……Haaah.{#sp90_s1644_007}"
+    old "…Haaah.{#sp90_s1644_007}"
     new "サイト：……はぁ。"
 
-    old "……If you keep sighing like that, happiness'll run away from you, buddy.{#sp90_s1644_008}"
+    old "…Keep sighing like that and you'll scare off all your happiness, partner.{#sp90_s1644_008}"
     new "デルフリンガー：……ため息ばかりついてると幸せが逃げるぜ。相棒。"
 
     old "Shut up. Even I get homesick sometimes, you know.{#sp90_s1644_009}"
     new "サイト：うるせー。俺だってホームシックになるときぐらいあるんだよ。"
 
-    old "I was just living an ordinary life in Japan……{#sp90_s1645_002}"
+    old "I was just living an ordinary life in Japan…{#sp90_s1645_002}"
     new "サイト：俺は平凡に日本で暮らしてたのにさ……。"
 
-    old "……Why did this happen to me?{#sp90_s1645_003}"
+    old "…Why did this happen to me?{#sp90_s1645_003}"
     new "サイト：……なんでこんな目に？"
 
-    old "Well, for starters, don't go blaming that noble girl……{#sp90_s1645_004}"
+    old "Well, for starters, don't go blaming that noble girl…{#sp90_s1645_004}"
     new "デルフリンガー：まあ、とりあえず、あの貴族の娘っ子を恨むんじゃねえぜ……。"
 
-    old "I know, but…… When you're treated like this……{#sp90_s1645_005}"
+    old "I know, but… When you're treated like this…{#sp90_s1645_005}"
     new "サイト：分かってるけど……。こういう仕打ちを受けてると……。"
 
-    old "Japan was nice, wasn't it……{#sp90_s1646_002}"
+    old "Life was good back in Japan…{#sp90_s1646_002}"
     new "サイト：日本は良かったな……。"
 
-    old "Prosperous…… peaceful…… There were all kinds of complaints and problems, but……{#sp90_s1646_003}"
+    old "We had plenty… It was peaceful… Sure, I had my share of problems and complaints, but…{#sp90_s1646_003}"
     new "サイト：豊かで……平和で……。いろいろ不満や問題もあったけど……、"
 
-    old "Thinking back on it, I really think it was a hometown I could be proud of.{#sp90_s1646_004}"
+    old "Looking back, I guess I really can be proud of where I come from.{#sp90_s1646_004}"
     new "サイト：思い出してみると、やっぱり自慢できるいい故郷だった気がするなぁ。"
 
-    old "……Buddy, people who talk like that end up dying on the battlefield, you know.{#sp90_s1646_005}"
+    old "…You know, partner, men who talk like that have a way of dying in battle.{#sp90_s1646_005}"
     new "デルフリンガー：……相棒、そういうことを言っている奴は、戦場で死んだりするぞ。"
 
-    old "Ugh, that's what people call a 'death flag' for my hometown, isn't it?{#sp90_s1646_006}"
+    old "Ugh… Back home, we call that a 'death flag'.{#sp90_s1646_006}"
     new "サイト：うっ、それって俺の故郷じゃ死亡フラグっていうんだよ。"
 
-    old "……Well, you don't look like you're about to die, buddy.{#sp90_s1646_007}"
+    old "…Well, you don't look like you're about to die, buddy.{#sp90_s1646_007}"
     new "デルフリンガー：……まあ、相棒は死にそうにないな。"
 
     old "This place is nice too.{#sp90_s1647_002}"
@@ -44866,31 +44866,31 @@ translate japanese strings:
     old "There are lots of things you can't experience in boring Japan, and plenty of cute girls.{#sp90_s1647_003}"
     new "サイト：退屈な日本じゃ体験できないことがいろいろあるし、かわいい女の子達がたくさんいる。"
 
-    old "……But still, I want to go back. To Japan.{#sp90_s1647_004}"
+    old "…But still, I want to go back. To Japan.{#sp90_s1647_004}"
     new "サイト：……でも、やっぱり帰りたいよな。日本には。"
 
-    old "……Huuuuh. I see.{#sp90_s1647_005}"
+    old "…Huuuuh. I see.{#sp90_s1647_005}"
     new "デルフリンガー：……ふ～～ん。そうかい。"
 
-    old "……Saito, you were where you were supposed to be, I see.{#sp90_s1648_004}"
+    old "…So you stayed put, Saito.{#sp90_s1648_004}"
     new "ルイズ：……サイト、ちゃんといたのね。"
 
-    old "Y-Yes! What is it, master!?{#sp90_s1648_005}"
+    old "Y-Yes! What is it, Mistress?{#sp90_s1648_005}"
     new "サイト：は、はいっ！なんでしょうかご主人様！"
 
-    old "……If you leave your familiar outside, people will start weird rumors, won't they! Never mind, just come in!{#sp90_s1648_006}"
+    old "…People will start talking if I leave my familiar out here! All right, come in!{#sp90_s1648_006}"
     new "ルイズ：……外に使い魔を放っておいては、変な噂が立つでしょ！もういいから、入りなさい！"
 
-    old "Eh? Are you sure? Really?{#sp90_s1648_007}"
+    old "Huh? I can come in? Really?{#sp90_s1648_007}"
     new "サイト：え、いいの？ホントに？"
 
-    old "Does the stupid dog prefer being outside, I wonder?{#sp90_s1648_008}"
+    old "Would you rather stay out here, you stupid dog?{#sp90_s1648_008}"
     new "ルイズ：バカ犬はお外がいいのかしら？"
 
-    old "Kyain! Kyain! Woof, woof!{#sp90_s1648_009}"
+    old "Yip! Yip! Woof, woof!{#sp90_s1648_009}"
     new "サイト：キャインキャイン！ワンワン！"
 
-    old "……My, my. How mercenary.{#sp90_s1648_010}"
+    old "…Well, well. That changed your tune.{#sp90_s1648_010}"
     new "デルフリンガー：……おやおや、全く現金なもんだ。"
 
     old "By the way, Saito?{#sp90_s1648_011}"
@@ -44902,28 +44902,28 @@ translate japanese strings:
     old "N-Nothing at all?{#sp90_s1648_013}"
     new "サイト：べ、別になにも？"
 
-    old "H-Hmph! Then it's fine! Just remember I'm the only master you have!{#sp90_s1648_016}"
+    old "H-Hmph! Fine, then! Just remember, I'm your one and only mistress!{#sp90_s1648_016}"
     new "ルイズ：フ、フンだ！ならいいんだけど！あんたのご主人様はわたしだけなんだからね！"
 
-    old "T-There's no way I can take this!{#sp90_s1649_002}"
+    old "I-I'm done playing along!{#sp90_s1649_002}"
     new "サイト：つ、付き合ってられるかっ！"
 
     old "Oh? And where do you think you're going dressed like that?{#sp90_s1649_003}"
     new "ルイズ：あら？そんな格好でどこに行くつもり？"
 
-    old "Heh?…… Hah!{#sp90_s1649_004}"
+    old "Huh? …Oh!{#sp90_s1649_004}"
     new "サイト：へっ？……はっ！"
 
     old "Shit! I'm wearing girls' clothes!? Since when!?{#sp90_s1649_005}"
     new "サイト：しまった！女の子の衣装ぉぉっ！？いつの間に！"
 
-    old "Can't wait to show off your new look to someone…… Do you like it, I wonder?{#sp90_s1649_006}"
+    old "You can't wait to show off your new look… Do you like it that much?{#sp90_s1649_006}"
     new "ルイズ：さっそく変身した姿を誰かに見てもらいたいなんて……。気に入ってもらえたのかしら？"
 
-    old "Tch, that's not it at all!{#sp90_s1649_007}"
+    old "N-No, that's not it!{#sp90_s1649_007}"
     new "サイト：ちっ、違うぅぅぅっ！"
 
-    old "……But I've got to put up with it!{#sp90_s1650_002}"
+    old "…H-Hang in there!{#sp90_s1650_002}"
     new "サイト：（……が、我慢だ！）"
 
     old "Oh? Why so quiet all of a sudden?{#sp90_s1650_003}"
@@ -44932,28 +44932,28 @@ translate japanese strings:
     old "Come on, take a proper look in the mirror!{#sp90_s1650_004}"
     new "ルイズ：ほらほら、ちゃんと鏡を見るのよっ！"
 
-    old "Ugh. My…… my dignity as a man…… my pride……{#sp90_s1650_005}"
+    old "Ugh. My… my dignity as a man… my pride…{#sp90_s1650_005}"
     new "サイト：ううっ。お、男の尊厳が……プライドが……。"
 
-    old "I-I feel like I've lost something important……{#sp90_s1650_006}"
+    old "I-I feel like I've lost something important…{#sp90_s1650_006}"
     new "サイト：（な、何か大切なものを失った気がする……）"
 
-    old "……Th-This is me…?{#sp90_s1651_002}"
+    old "…Th-This is me…?{#sp90_s1651_002}"
     new "サイト：……こ、これが、ボク？"
 
-    old "W-Why are you gazing at the mirror in a daze like that!?{#sp90_s1651_003}"
+    old "W-Why are you admiring yourself in the mirror?!{#sp90_s1651_003}"
     new "ルイズ：な、なにうっとり鏡なんて見てるのよっ！"
 
-    old "Like something new inside me……{#sp90_s1651_004}"
+    old "I think a whole new side of me is waking up…{#sp90_s1651_004}"
     new "サイト：なにか新しい自分に……。"
 
-    old "You're not 'awakening' to anything, got it!?{#sp90_s1651_005}"
+    old "Well, put it right back to sleep!{#sp90_s1651_005}"
     new "ルイズ：目覚めるんじゃないわよっ！"
 
-    old "Kyaing!{#sp90_s1651_006}"
+    old "Yelp!{#sp90_s1651_006}"
     new "サイト：きゃいん！"
 
-    old "Ugh. But still……{#sp90_s1652_002}"
+    old "Ugh. But still…{#sp90_s1652_002}"
     new "サイト：ううっ、しかし……。"
 
     old "Why does wearing a skirt feel so drafty?{#sp90_s1652_003}"
@@ -44962,34 +44962,34 @@ translate japanese strings:
     old "How would I know!?{#sp90_s1652_004}"
     new "ルイズ：知らないわよっ！"
 
-    old "That said, it suits you quite well, doesn't it……{#sp90_s1652_005}"
+    old "That said, it suits you quite well, doesn't it…{#sp90_s1652_005}"
     new "ルイズ：それにしても、なかなか似合うわね……。"
 
     old "O-Oh, mind your own business!{#sp90_s1652_006}"
     new "サイト：お、大きなお世話だ！"
 
-    old "Hardly any awkwardness either…… Maybe it's a bit dull?{#sp90_s1652_007}"
+    old "It almost looks natural on you… That's a little disappointing.{#sp90_s1652_007}"
     new "ルイズ：違和感もあんまり……少しつまらないかも？"
 
-    old "Well, at least I don't have breasts, so I can still keep my sanity…… Uh-huh.{#sp90_s1652_008}"
+    old "Well, at least I don't have breasts, so I can still keep my sanity… Uh-huh.{#sp90_s1652_008}"
     new "サイト：（まあ、さすがに胸はないから、まだ正気を保っていられるんだな……。うんうん）"
 
-    old "D-Do you have something you want to say or something?{#sp90_s1652_009}"
+    old "G-Got something to say?{#sp90_s1652_009}"
     new "ルイズ：な、何か言いたいことでもあるわけ？"
 
-    old "Ah, no……{#sp90_s1652_010}"
+    old "Ah, no…{#sp90_s1652_010}"
     new "サイト：あ、いや……。"
 
-    old "I was thinking… since I don't have a chest, maybe borrowing Louise's clothes wouldn't look strange at all…{#sp90_s1653_002}"
+    old "I was just thinking… Maybe your clothes look so natural on me because I'm flat, too.{#sp90_s1653_002}"
     new "サイト：胸がないからルイズの服を借りても違和感がないのかなぁ……と思って。"
 
     old "Wh-What's that supposed to mean?!{#sp90_s1653_003}"
     new "ルイズ：ど、どういう意味よっ？"
 
-    old "N-No, see. I just had a feeling our builds weren't all that different… that's all…{#sp90_s1653_004}"
+    old "N-No, I just thought our figures weren't that different, that's all…{#sp90_s1653_004}"
     new "サイト：い、いやほら。俺とスタイルがあんまり変わらないような気がしただけで……。"
 
-    old "N-No, no, no! That can't possibly be true, can it!?{#sp90_s1653_005}"
+    old "D-Don't be ridiculous! Of course they're different!{#sp90_s1653_005}"
     new "ルイズ：そそそ、そんなわけないでしょっ！？"
 
     old "S-Say another word like that and…!{#sp90_s1653_006}"
@@ -45001,16 +45001,16 @@ translate japanese strings:
     old "Serves you right!{#sp90_s1653_008}"
     new "ルイズ：自業自得よっ！"
 
-    old "G-Guh… hiiiiii—!!{#sp90_s1653_019}"
+    old "E-Eeeek!{#sp90_s1653_019}"
     new "サイト：ひっ、ひいいぃーーーーっ！"
 
-    old "Even without a chest, cute is still cute, I figured…{#sp90_s1654_002}"
+    old "I was just thinking you can be flat and still be cute…{#sp90_s1654_002}"
     new "サイト：胸がなくても、かわいいものはかわいいな、と……。"
 
     old "O-Oh? Is that so, then?{#sp90_s1654_003}"
     new "ルイズ：あ、あら？そうかしら？"
 
-    old "Looking at myself, I really thought so.{#sp90_s1654_004}"
+    old "One look at myself was enough to convince me.{#sp90_s1654_004}"
     new "サイト：自分を見てつくづくそう思ったね。"
 
     old "G-Go die! You stupid dog!{#sp90_s1654_005}"
@@ -45022,52 +45022,52 @@ translate japanese strings:
     old "Wait… do I actually have bigger breasts than you?{#sp90_s1655_002}"
     new "サイト：もしかして、俺の方が胸が大きくない？"
 
-    old "That's impossible, isn't it!?{#sp90_s1655_003}"
+    old "Of course not!{#sp90_s1655_003}"
     new "ルイズ：そんなわけあるはずないでしょ！"
 
-    old "Of all things to say, you stupid dog…! Wh-Wh-What are you saying!?{#sp90_s1655_004}"
+    old "Of all the things you could've said, you stupid dog… H-How dare you?!{#sp90_s1655_004}"
     new "ルイズ：言うに事欠いてこのバカ犬は……。ななな、なんてことを言うのよっ！"
 
     old "G-Guh!{#sp90_s1655_015}"
     new "サイト：ぐ、ぐほっ！"
 
-    old "O-Oh, think about a girl's feelings for once!{#sp90_s1655_016}"
+    old "Th-Think about a girl's feelings for once!{#sp90_s1655_016}"
     new "ルイズ：お、女の子の気持ちを考えなさいっ！"
 
-    old "T-This is… 'ore'?{#sp90_s1657_002}"
+    old "Th-That guy… is me?{#sp90_s1657_002}"
     new "サイト：こ、これが……俺？"
 
-    old "Mm! A girl doesn't say 'ore'!{#sp90_s1657_003}"
+    old "Hey! A girl doesn't call herself a guy!{#sp90_s1657_003}"
     new "ルイズ：むっ、女の子が俺なんて言わないの！"
 
     old "…Hold on. I'm a boy.{#sp90_s1657_004}"
     new "サイト：……ちょっと待て。俺は男の子だ。"
 
-    old "If master says black, it's black! If master says girl, you're a girl!{#sp90_s1657_006}"
+    old "If your mistress says it's black, it's black! And if she says you're a girl, you're a girl!{#sp90_s1657_006}"
     new "ルイズ：ご主人様が黒と言ったら黒！女の子と言ったら女の子なんだからっ！"
 
-    old "T-This is… 'boku'?{#sp90_s1658_002}"
+    old "Th-That's… little old me?{#sp90_s1658_002}"
     new "サイト：こ、これが……ボク？"
 
-    old "Mm! A girl wouldn't call herself 'boku'!{#sp90_s1658_003}"
+    old "Hey! Quit talking like a little boy! You're a girl!{#sp90_s1658_003}"
     new "ルイズ：むっ、女の子は自分のことを『ボク』なんていわないのっ！"
 
-    old "Mm! A girl who calls herself 'boku' is a guy's romance!{#sp90_s1658_004}"
+    old "Hey, a girl who talks like one of the boys is every guy's dream!{#sp90_s1658_004}"
     new "サイト：むっ、自分のことをボクっていう女の子は男のロマンなんだよっ！"
 
-    old "W-What are you going on about, laying it on so thick!?{#sp90_s1658_006}"
+    old "W-Why are you getting so worked up over something so ridiculous?!{#sp90_s1658_006}"
     new "ルイズ：な、なにワケの分からないことを力説してるのよ！"
 
-    old "…I got dirty. I've been defiled.{#sp90_s1659_002}"
+    old "…I'm ruined. She's ruined me.{#sp90_s1659_002}"
     new "サイト：……俺、汚れちゃった。汚されちゃったよ。"
 
-    old "W-What's that?! Don't go sniveling over just one or two outfits!{#sp90_s1659_004}"
+    old "W-What?! Quit sniveling just because you had to dress up as a girl!{#sp90_s1659_004}"
     new "ルイズ：な、なによ！女装のひとつやふたつで、めそめそするんじゃないのっ！"
 
-    old "Haa… honestly, really!{#sp90_s1660_002}"
+    old "Oh, for goodness' sake!{#sp90_s1660_002}"
     new "ルイズ：はあ……まったく、もう！"
 
-    old "B-But… it really does suit you, doesn't it? Maybe I'm a little annoyed?{#sp90_s1660_004}"
+    old "B-But it really does suit you. I might be a little jealous…{#sp90_s1660_004}"
     new "ルイズ：け、けど。なんだか本当に似合うわね。少し悔しいかも？"
 
     old "…W-Well… yeah.{#sp90_s1660_005}"
@@ -45076,19 +45076,19 @@ translate japanese strings:
     old "Honestly, a girl shouldn't talk like that!{#sp90_s1660_006}"
     new "ルイズ：もう、女の子がそんな口をきいちゃダメでしょっ！"
 
-    old "…P-Please spare me, master!{#sp90_s1660_007}"
+    old "…P-Please, Mistress, have mercy!{#sp90_s1660_007}"
     new "サイト：……か、勘弁してくださいご主人様！"
 
-    old "Come on, come on! Spread your legs!{#sp90_s1660_009}"
+    old "Come on, keep your legs together!{#sp90_s1660_009}"
     new "ルイズ：ほらほら！足を開かない！"
 
     old "Straighten your back! Don't slouch!{#sp90_s1660_010}"
     new "ルイズ：背筋を伸ばして！だらしなくしないっ！"
 
-    old "Girls check each other strictly, you know!{#sp90_s1660_011}"
+    old "Girls can be very critical of each other, you know!{#sp90_s1660_011}"
     new "ルイズ：女の子は同性のチェックが厳しいんだからねっ！"
 
-    old "I-I'm a boy, I tell you~~!!{#sp90_s1660_012}"
+    old "B-But I'm a boy!{#sp90_s1660_012}"
     new "サイト：お、俺は男の子だ～～っ！！"
 
     old "That's why you're going to learn how hard being a girl is!{#sp90_s1660_013}"
@@ -45103,16 +45103,16 @@ translate japanese strings:
     old "T-There's no way I can do that.{#sp90_s1660_017}"
     new "サイト：そ、そんなのできないって。"
 
-    old "Oh? Then maybe we try a collar on you, too?{#sp90_s1660_018}"
+    old "Oh? Maybe we should try a collar on you, too?{#sp90_s1660_018}"
     new "ルイズ：あら？なんなら、首輪もしてみようかしら？"
 
-    old "G-Guh, this came out of nowhere…!{#sp90_s1660_019}"
+    old "O-Oh, crap. I'm in trouble now!{#sp90_s1660_019}"
     new "サイト：（ぐ、ぐはっ、いきなりピンチなんですが）"
 
     old "…I'll do it! I'll do it, I tell you!{#sp90_s1661_002}"
     new "サイト：（……やってやる！やってやるよっ！）"
 
-    old "Spin around…{#sp90_s1661_003}"
+    old "A quick twirl…{#sp90_s1661_003}"
     new "サイト：（くるって回って……）"
 
     old "S-Sorry for the wait!"
@@ -45121,38 +45121,38 @@ translate japanese strings:
     old "…Saito. You really are an idiot, aren't you?{#sp90_s1661_005}"
     new "ルイズ：……サイト。あなたやっぱりバカでしょ？"
 
-    old "T-That's not true! Master~!!{#sp90_s1661_006}"
+    old "Th-That's not fair, Mistress!{#sp90_s1661_006}"
     new "サイト：そ、そりゃないっすよ！ご主人様～っ！"
 
     old "P-Please, spare me…{#sp90_s1662_002}"
     new "サイト：か、勘弁してください。"
 
-    old "Mm! Not very manly of you. Saito!{#sp90_s1662_004}"
+    old "That's not very manly of you, Saito!{#sp90_s1662_004}"
     new "ルイズ：むっ、男らしくないわよ。サイト！"
 
-    old "Don't expect me to be manly after making me dress like this—!!{#sp90_s1662_005}"
+    old "You dressed me up like this and now you want me to be manly?!{#sp90_s1662_005}"
     new "サイト：こんな格好をさせといて男らしさなんて求めるなーーっ！"
 
     old "Come on, hurry up and do it!{#sp90_s1662_006}"
     new "ルイズ：ほら、さっさとやりなさい！"
 
-    old "D-Damn it. Spin around…{#sp90_s1662_007}"
+    old "D-Damn it. A quick twirl…{#sp90_s1662_007}"
     new "サイト：（ち、ちくしょう。くるって回って……）"
 
 
-    old "Haa~~, no, no… Okay, once more!{#sp90_s1662_010}"
+    old "Oh, no, that won't do… Again!{#sp90_s1662_010}"
     new "ルイズ：はあ～～っ、ダメダメ……。はい、もう一度！"
 
-    old "D-Damn iiit~~!!{#sp90_s1662_011}"
+    old "D-Damn it!{#sp90_s1662_011}"
     new "サイト：（ち、ちくしょうぉぉ～～っ！）"
 
-    old "…U-Um, do you want to see, master?{#sp90_s1663_002}"
+    old "…U-Um, Mistress, do you really want to see…?{#sp90_s1663_002}"
     new "サイト：……え、え～と、ご、ご主人様は見たいんですか？"
 
     old "Heh?{#sp90_s1663_003}"
     new "ルイズ：へっ？"
 
-    old "U-Under my skirt, or… something…?{#sp90_s1663_004}"
+    old "W-What's under my skirt…?{#sp90_s1663_004}"
     new "サイト：お、俺のスカートの中なんか……。"
 
     old "…W-Wh-Wha-What?!{#sp90_s1663_006}"
@@ -45161,10 +45161,10 @@ translate japanese strings:
     old "What a thing to say! You stupid dog! Pervert!{#sp90_s1663_007}"
     new "ルイズ：なんてこと言うのよっ！このバカ犬っ！変態っ！"
 
-    old "Anyway, let go of my hand, Guiche.{#sp90_s1665_004}"
+    old "First, let go of my hand, Guiche.{#sp90_s1665_004}"
     new "サイト：とりあえず、その手を離せギーシュ。"
 
-    old "Y-You…! N-No, I can't let go of this hand! That you, so lovely, were a boy!{#sp90_s1665_006}"
+    old "Y-You…! N-No, I can't let go! How could someone so lovely be a boy?!{#sp90_s1665_006}"
     new "ギーシュ：き、きみはっ……！だ、駄目だ、この手を離すことができない！可憐なきみが男の子だったなんて！"
 
     old "…Face reality.{#sp90_s1665_008}"
@@ -45173,13 +45173,13 @@ translate japanese strings:
     old "N-No. It can't be. This has to be a bad dream… I'm sure of it!{#sp90_s1665_010}"
     new "ギーシュ：い、いや。そんなはずがない。これはきっと悪い夢だ……間違いない！"
 
-    old "Honestly! Pathetic!{#sp90_s1665_012}"
+    old "Oh, how pathetic!{#sp90_s1665_012}"
     new "モンモランシー：もうっ、情けないっ！"
 
     old "By the way, what were you two doing?{#sp90_s1665_014}"
     new "モンモランシー：ところで、何やってたのよ。あなた達？"
 
-    old "How's it going, Guiche-sama?{#sp90_s1666_004}"
+    old "How do you like it, Guiche-sama?{#sp90_s1666_004}"
     new "サイト：いかがです。ギーシュさま？"
 
     old "D-Don't talk to me in that creepy voice!{#sp90_s1666_006}"
@@ -45188,19 +45188,19 @@ translate japanese strings:
     old "S-Shut up! I'm not doing this because I want to, you know!{#sp90_s1666_007}"
     new "サイト：う、うるせえっ！俺だって好きでこんな格好してんじゃねぇんだっ！"
 
-    old "…E-Even so, the voice is beyond saving.{#sp90_s1666_010}"
+    old "…I-I guess there's no helping the voice.{#sp90_s1666_010}"
     new "ルイズ：……さ、さすがに声はどうしようもないか。"
 
     old "By the way, why are you making him dress like that?{#sp90_s1666_012}"
     new "モンモランシー：ところで、なんであんな格好させてるの？"
 
-    old "…W-What's with this awkward atmosphere!?{#sp90_s1667_004}"
+    old "…W-Why's everyone acting so weird?!{#sp90_s1667_004}"
     new "サイト：……な、なんだよ。この微妙な空気は！"
 
-    old "W-Well… how should I put it… yeah.{#sp90_s1667_006}"
+    old "W-Well… How do I put this…?{#sp90_s1667_006}"
     new "ギーシュ：な、なんというか……だな。"
 
-    old "D-Don't look at me with those lukewarm eyes! And let go of my hand!{#sp90_s1667_007}"
+    old "D-Don't give me that pitying look! And let go of my hand!{#sp90_s1667_007}"
     new "サイト：そ、そんな生暖かい目で俺をみるなぁ！それに、その手を離せ！"
 
     old "W-What were you two doing, anyway?{#sp90_s1667_009}"
@@ -45212,16 +45212,16 @@ translate japanese strings:
     old "…………{#sp90_s1668_007}"
     new "null：………………"
 
-    old "A girl's feelings… you know.{#sp90_s1668_008}"
+    old "So he'd know how a girl feels, huh…?{#sp90_s1668_008}"
     new "モンモランシー：女の子の気持ちを……ねえ。"
 
     old "Y-yes… just a little…{#sp90_s1668_009}"
     new "ルイズ：え、ええ……ちょっと……。"
 
-    old "Indeed, it might be a good medicine.{#sp90_s1668_012}"
+    old "That might actually teach him a lesson.{#sp90_s1668_012}"
     new "ギーシュ：たしかに、いい薬かもしれないな。"
 
-    old "…You need it too, Guiche.{#sp90_s1668_014}"
+    old "…You could use a lesson like that too, Guiche.{#sp90_s1668_014}"
     new "モンモランシー：……あなたにも必要よ。ギーシュ。"
 
     old "And yet… you're like a completely different person…{#sp90_s1668_016}"
@@ -45230,16 +45230,16 @@ translate japanese strings:
     old "…I can't believe it…{#sp90_s1668_018}"
     new "ギーシュ：……信じられん……。"
 
-    old "Looking gorgeous, aren't you~? Aren't you even cuter than Louise?{#sp90_s1668_019}"
+    old "You're gorgeous! You might even be prettier than Louise.{#sp90_s1668_019}"
     new "モンモランシー：綺麗よね～。ルイズよりいけてるんじゃない？"
 
-    old "…Eh? More than Louise?{#sp90_s1668_020}"
+    old "…Huh? Prettier than Louise?{#sp90_s1668_020}"
     new "サイト：……え、ルイズより？"
 
-    old "A-am I really that pretty…{#sp90_s1669_004}"
+    old "A-Am I really that pretty…?{#sp90_s1669_004}"
     new "サイト：そ、そんなにきれいかしら……。"
 
-    old "W-what's with the girly talk?! Stupid dog!{#sp90_s1669_008}"
+    old "W-Why are you talking like a girl, you stupid dog?!{#sp90_s1669_008}"
     new "ルイズ：な、なに女言葉になってるのよっ！バカ犬っ！"
 
     old "…Huh? Ah, no!{#sp90_s1669_009}"
@@ -45248,13 +45248,13 @@ translate japanese strings:
     old "…Mm.{#sp90_s1669_011}"
     new "ルイズ：……む。"
 
-    old "If word got out that my familiar had taken up cross-dressing, it'd be a disaster! Ooh, it's punishment time!{#sp90_s1669_013}"
+    old "If word got out that my familiar had developed a taste for cross-dressing, I'd be in trouble! Y-You're in for a punishment!{#sp90_s1669_013}"
     new "ルイズ：使い魔が女装に目覚めたなんて噂になったら大変なんだからっ。おおお、お仕置きよ！"
 
     old "Y-you're the one who made me dress up like that!!{#sp90_s1669_014}"
     new "サイト：じょ、女装させたのはそっちじゃないかーーっ！"
 
-    old "Uugh, shut uuup!{#sp90_s1669_015}"
+    old "S-Shut up!{#sp90_s1669_015}"
     new "ルイズ：ううう、うるさ～～いっ！"
 
     old "…W-well, of course… wouldn't you say?{#sp90_s1670_004}"
@@ -45266,46 +45266,46 @@ translate japanese strings:
     old "R-really. My stupid dog always lets it go to his head…{#sp90_s1670_009}"
     new "ルイズ：ま、まったく。うちのバカ犬ったらすぐに調子にのって……。"
 
-    old "Hm, hmmph. Jealousy doesn't become you, Master.{#sp90_s1670_010}"
+    old "Heh. I don't think jealousy suits you, Mistress.{#sp90_s1670_010}"
     new "サイト：ふ、ふふん。ヤキモチはいけないと思います。ご主人様。"
 
     old "…Oh, you've certainly got some nerve.{#sp90_s1670_011}"
     new "ルイズ：……い、いい度胸ね？"
 
-    old "Oooh… i-it's pu-ni-sh-me-eent tiiime!{#sp90_s1670_012}"
+    old "Ooh… You're… in… for… it… now!{#sp90_s1670_012}"
     new "ルイズ：おおお……。お・仕・置・き・よぉ～～っ！"
 
-    old "I-I'm not happy…{#sp90_s1671_004}"
+    old "Th-That doesn't make me happy…{#sp90_s1671_004}"
     new "サイト：う、うれしくない……。"
 
-    old "Eh~? Are you sure? I mean, Louise…{#sp90_s1671_006}"
+    old "Oh, really? Say, Louise…{#sp90_s1671_006}"
     new "モンモランシー：え～っ、そうかしら？ねえ、ルイズ……。"
 
-    old "W-who, who's better than me, did you say?!{#sp90_s1671_009}"
+    old "Wh-Who did you say was prettier than me?!{#sp90_s1671_009}"
     new "ルイズ：だ、だだ、誰がわたしよりですって？"
 
     old "Oh my, well… you know…{#sp90_s1671_011}"
     new "モンモランシー：あら、ええと……ほら……。"
 
-    old "…Mm, Louise has more up top, so it's fine, isn't it?{#sp90_s1671_013}"
+    old "…W-Well, you've got more up top, Louise. That's something, right?{#sp90_s1671_013}"
     new "モンモランシー：……む、胸はルイズの方があるんだからいいじゃない？"
 
     old "O-obviously!!{#sp90_s1671_014}"
     new "ルイズ：あ、あああ、あたりまえでしょぉぉっ！"
 
-    old "H-hey, that's domineering!{#sp90_s1673_002}"
+    old "H-Hey, that's tyranny!{#sp90_s1673_002}"
     new "サイト：お、横暴だっ！"
 
     old "Don't talk back to me!{#sp90_s1673_004}"
     new "ルイズ：口答えするんじゃないっ！"
 
-    old "Kyaah!"
+    old "Yelp!"
     new "サイト：きゃいんっ！"
 
-    old "W-woof! I understand~~! Master~~!{#sp90_s1673_016}"
+    old "W-Woof! Understood, Mistress!{#sp90_s1673_016}"
     new "サイト：わ、わん！分かりました～～っ！ご主人様～～っ！"
 
-    old "W-woof! Master!{#sp90_s1674_002}"
+    old "W-Woof! Mistress!{#sp90_s1674_002}"
     new "サイト：わ、わん！ご主人様っ！"
 
     old "You'd better remember this: you're my familiar, you stupid dog!{#sp90_s1674_003}"
@@ -45317,35 +45317,35 @@ translate japanese strings:
     old "Got it?! Stupid dog!{#sp90_s1674_006}"
     new "ルイズ：分かったわねっ！バカ犬っ！"
 
-    old "Woof! I understand!! Master!!{#sp90_s1674_007}"
+    old "Woof! Understood, Mistress!{#sp90_s1674_007}"
     new "サイト：わんっ！分かりましたぁっ！ご主人様っ！"
 
     old "I-I didn't do anything!{#sp90_s1675_002}"
     new "サイト：お、俺は何もしてないっ！"
 
-    old "…I see. Looks like you need a bit more punishment. Enough that you can't laugh or cry anymore.{#sp90_s1675_003}"
+    old "…I see. You need a little more punishment. Enough to leave you too sore to laugh or cry.{#sp90_s1675_003}"
     new "ルイズ：……なるほど。もう少しお仕置きの必要があるみたいね。泣いたり笑ったり出来なくなるぐらい。"
 
     old "T-that's completely unreasonable!{#sp90_s1675_004}"
     new "サイト：な、無茶苦茶だっ！"
 
 
-    old "I told you, didn't I?! Answer me!{#sp90_s1675_017}"
+    old "What did I tell you? How are you supposed to answer?!{#sp90_s1675_017}"
     new "ルイズ：言ったわよねっ。返事はっ！"
 
-    old "W-woof! I understand! Master!{#sp90_s1675_018}"
+    old "W-Woof! Understood, Mistress!{#sp90_s1675_018}"
     new "サイト：わ、わん！分かりましたっ！ご主人様っ！"
 
     old "Too quiet! Louder!{#sp90_s1676_013}"
     new "ルイズ：声が小さい！もっと大声で！"
 
-    old "Woof! Understood! Master!{#sp90_s1676_014}"
+    old "Woof! Understood, Mistress!{#sp90_s1676_014}"
     new "サイト：わん！分かりました！ご主人様っ！"
 
-    old "There's no feeling in that!{#sp90_s1676_025}"
+    old "Say it like you mean it!{#sp90_s1676_025}"
     new "ルイズ：気持ちがこもってないわっ！"
 
-    old "Woof! I-I understand!! Master!!{#sp90_s1676_026}"
+    old "Woof! U-Understood, Mistress!{#sp90_s1676_026}"
     new "サイト：わんっ！わ、分かりましたぁっ！ご主人様っ！"
 
     old "D-damn it…{#sp90_s1676_027}"
@@ -45357,22 +45357,22 @@ translate japanese strings:
     old "G-guh…{#sp90_s1676_030}"
     new "サイト：（う、うっ……）"
 
-    old "Look more like a familiar!{#sp90_s1676_031}"
+    old "Try to look more like a proper familiar!{#sp90_s1676_031}"
     new "ルイズ：もっと、使い魔っぽい顔をしなさいっ！"
 
     old "W-what kind of face do you want me to make?!{#sp90_s1677_002}"
     new "サイト：ど、どんな顔しろっていうんだよっ！"
 
-    old "Asking the questions is my job! You stupid dog!{#sp90_s1677_003}"
+    old "I'm the one asking the questions, you stupid dog!{#sp90_s1677_003}"
     new "ルイズ：質問するのはわたしの役よっ！このバカ犬っ！"
 
     old "K-kyaaaiin!!"
     new "サイト：きゃ、きゃいーーーんっ！"
 
-    old "Honestly, what IS on top of that neck of yours? Do some thinking on your own for once!{#sp90_s1677_015}"
+    old "What do you think that head on your shoulders is for? Think for yourself for once!{#sp90_s1677_015}"
     new "ルイズ：まったく、その首の上についてるのは何かしら？少しは自分で考えなさいっ！"
 
-    old "…W-what do you mean, a familiar-like face?{#sp90_s1678_002}"
+    old "…W-What does a familiar look like?{#sp90_s1678_002}"
     new "サイト：……つ、使い魔らしい顔って？"
 
     old "Like Kirche's Flame, or Tabitha's Sylphid… or Guiche's Verdande?{#sp90_s1678_004}"
@@ -45385,25 +45385,25 @@ translate japanese strings:
     new "ルイズ：うるさいっ！少しは自分で考えなさいっ！このバカ犬っ！"
 
 
-    old "Woof! L-like this? Master!{#sp90_s1679_002}"
+    old "Woof! L-Like this, Mistress?{#sp90_s1679_002}"
     new "サイト：わんっ！こ、こうですかっ？ご主人様っ！"
 
     old "No good, no good! You'd better practice!{#sp90_s1679_004}"
     new "ルイズ：ダメダメねっ！練習しときなさいっ！"
 
-    old "Woof! Understood! Master!{#sp90_s1679_005}"
+    old "Woof! Understood, Mistress!{#sp90_s1679_005}"
     new "サイト：わん！分かりました！ご主人様！"
 
-    old "Hah! Does she want me to practice a hundred different faces?!{#sp90_s1679_006}"
+    old "D-Does she want me to practice making faces?!{#sp90_s1679_006}"
     new "サイト：（ひゃ、百面相の練習でもしろってか！）"
 
     old "H-he actually means to practice…?{#sp90_s1679_007}"
     new "ルイズ：（ほ、本気で練習するつもりかしら？）"
 
-    old "…I'm truly sorry for all the disrespectful behavior I showed you, Master!{#sp90_s1681_002}"
+    old "…I'm terribly sorry for all the times I've been rude to my mistress!{#sp90_s1681_002}"
     new "サイト：……ご主人様への数々の失礼な態度、まことに申し訳ありませんでしたぁっ！"
 
-    old "Heh heh, that's more like it. Can't be helped. Shall I forgive you, as a special favor?{#sp90_s1681_003}"
+    old "Hehe, that's more like it. Oh, all right… Maybe I'll let you off just this once.{#sp90_s1681_003}"
     new "ルイズ：うふふ、それでいいのよ。仕方ないわね。特別に許してあげようかしら？"
 
     old "…Damn it. Why do I have to be the one apologizing?{#sp90_s1681_004}"
@@ -45412,7 +45412,7 @@ translate japanese strings:
     old "Did you say something?{#sp90_s1681_005}"
     new "ルイズ：なにか、言ったかしら？"
 
-    old "…I'm truly sorry for Master's countless rude behaviors!{#sp90_s1682_002}"
+    old "…I'm terribly sorry for all the times my mistress has been rude to me!{#sp90_s1682_002}"
     new "サイト：……ご主人様の数々の失礼な態度、まことに申し訳ありませんでしたぁっ！"
 
     old "Hmm? Wasn't that just now a little… off?{#sp90_s1682_003}"
@@ -45421,13 +45421,13 @@ translate japanese strings:
     old "…N-not at all.{#sp90_s1682_004}"
     new "サイト：……と、とんでもない。"
 
-    old "Oh, whatever. …In any case, I'm going to hit you first.{#sp90_s1682_006}"
+    old "Fine, whatever. …I'll give you a smack just in case.{#sp90_s1682_006}"
     new "ルイズ：まあ、いいわ。……とりあえず、殴っておくから。"
 
-    old "Kyaah!{#sp90_s1682_017}"
+    old "Yelp!{#sp90_s1682_017}"
     new "サイト：きゃいん！"
 
-    old "My master's rude behavior, one thing after another…{#sp90_s1683_002}"
+    old "All the things my rude mistress has done…{#sp90_s1683_002}"
     new "サイト：失礼なご主人様の数々の態度……。"
 
     old "What was that?!{#sp90_s1683_004}"
@@ -45439,13 +45439,13 @@ translate japanese strings:
     old "Heh heh, you've got some nerve…{#sp90_s1683_006}"
     new "ルイズ：うふふ、いい度胸ね……。"
 
-    old "I'll just make that forgetful head of yours a little better!{#sp90_s1683_007}"
+    old "Let's see if I can knock a little sense into that forgetful head of yours!{#sp90_s1683_007}"
     new "ルイズ：その、もの覚えの悪いアタマを、少し良くしてあげるわ！"
 
     old "Yip!{#sp90_s1683_018}"
     new "サイト：きゃいん！"
 
-    old "And also… I'll teach you the words of repentance, so repeat after me!{#sp90_s1684_002}"
+    old "And another thing… I'll show you how to apologize. Repeat after me!{#sp90_s1684_002}"
     new "ルイズ：それと……。反省の言葉を教えてあげるから、わたしの後について復唱しなさい！"
 
     old "I am an ugly, pitiful little cur.{#sp90_s1684_003}"
@@ -45457,22 +45457,22 @@ translate japanese strings:
     old "I am an ugly, pitiful little cur.{#sp90_s1684_005}"
     new "サイト：わたしは、みにくいあわれな犬っころです。"
 
-    old "My master's words are absolute to me.{#sp90_s1684_006}"
+    old "My mistress's word is law to me.{#sp90_s1684_006}"
     new "ルイズ：ご主人様のお言葉は、わたしにとって絶対です。"
 
-    old "M-My master's words are absolute to me.{#sp90_s1684_007}"
+    old "M-My mistress's word is law to me.{#sp90_s1684_007}"
     new "サイト：ご、ご主人様のお言葉は、わたしにとって絶対です。"
 
-    old "Without my master, I can't go on living.{#sp90_s1684_008}"
+    old "I can't live without my mistress.{#sp90_s1684_008}"
     new "ルイズ：ご主人様なしで、わたしは生きていくことはできません。"
 
-    old "Without my master, I can't go on living!{#sp90_s1684_009}"
+    old "I can't live without my mistress!{#sp90_s1684_009}"
     new "サイト：ご主人様なしで、わたしは生きていくことはできません！"
 
-    old "From now on I'll keep serving my master with loyalty, so please don't abandon me.{#sp90_s1684_010}"
+    old "I'll always serve my mistress faithfully, so please don't abandon me.{#sp90_s1684_010}"
     new "ルイズ：これからもご主人様に忠誠を尽くしますので、どうか見捨てないでくださいませ。"
 
-    old "From now on I'll keep serving my master with loyalty, so please don't abandon me.{#sp90_s1684_011}"
+    old "I'll always serve my mistress faithfully, so please don't abandon me.{#sp90_s1684_011}"
     new "サイト：これからもご主人様に忠誠を尽くしますので、どうか見捨てないでくださいませ。"
 
     old "I will never look at another girl again.{#sp90_s1684_012}"
@@ -45487,13 +45487,13 @@ translate japanese strings:
     old "W-Woof!{#sp90_s1685_002}"
     new "サイト：わ、わんっ！"
 
-    old "Heh heh, because a promise is absolute, you know. Saito…{#sp90_s1685_003}"
+    old "Hehe. A vow is sacred, Saito…{#sp90_s1685_003}"
     new "ルイズ：うふふ、誓いは絶対なんだからね。サイト……。"
 
-    old "M-Master. Your eyes are scary…{#sp90_s1685_004}"
+    old "M-Mistress, that look in your eyes scares me…{#sp90_s1685_004}"
     new "サイト：ご、ご主人様。目が怖いです……。"
 
-    old "…Do you have some complaint, I wonder?{#sp90_s1685_006}"
+    old "…Any objections?{#sp90_s1685_006}"
     new "ルイズ：……なにか文句があるのかしら？"
 
     old "N-No. It's nothing at all.{#sp90_s1685_007}"
@@ -45502,16 +45502,16 @@ translate japanese strings:
     old "Well, could I take back the last one…?{#sp90_s1686_002}"
     new "サイト：さ、最後のは取り消しては……？"
 
-    old "What are you talking about! In·any·case, what's no is no!{#sp90_s1686_003}"
+    old "What are you talking about?! No means no. End of discussion!{#sp90_s1686_003}"
     new "ルイズ：何言ってるのよ！と・に・か・く、ダメなものはダメなんだから！"
 
     old "Ugh…{#sp90_s1686_004}"
     new "サイト：うっ……。"
 
-    old "W-Why won't you just say outright that you'll keep your promise? Really now!{#sp90_s1686_006}"
+    old "W-Why can't you just say you'll keep your promise?! Honestly!{#sp90_s1686_006}"
     new "ルイズ：ど、どうして、そこで約束を守るって断言してくれないのよっ！もうっ！"
 
-    old "P-Punishment time!{#sp90_s1686_007}"
+    old "Y-You're going to pay for that!{#sp90_s1686_007}"
     new "ルイズ：お、お仕置きよっ！"
 
     old "Don't you feel any remorse, Louise?{#sp90_s1687_002}"
@@ -45520,10 +45520,10 @@ translate japanese strings:
     old "Remorse? Why?{#sp90_s1687_003}"
     new "ルイズ：反省？なんで？"
 
-    old "I'm asking if you have anything to feel remorse for as my master!{#sp90_s1687_004}"
+    old "I'm asking if there's anything you're sorry for as my mistress.{#sp90_s1687_004}"
     new "サイト：ご主人様として反省することはないのかって言ってるんだよ？"
 
-    old "Oh? What should a master who gives you a place to sleep, food to eat, and even buys you a sword have to feel remorse for, I wonder?{#sp90_s1687_005}"
+    old "Oh? I give you a bed, I feed you, I even bought you a sword. What does your mistress have to be sorry for?{#sp90_s1687_005}"
     new "ルイズ：あら？　寝るところと、食べるものを提供し、剣まで買い与えたご主人様が何を反省すればいいのかしら？"
 
     old "No. It's nothing.{#sp90_s1687_006}"
@@ -45541,25 +45541,25 @@ translate japanese strings:
     old "As if I'd ever let you get away!{#sp90_s1689_006}"
     new "ルイズ：逃がすわけないでしょう！"
 
-    old "S-Sorry 'bout that.{#sp90_s1690_002}"
+    old "I-I'm sowwy…{#sp90_s1690_002}"
     new "サイト：ご、ごめんなちゃい。"
 
     old "…Why did you do that?{#sp90_s1690_003}"
     new "ルイズ：……なんであんなことしたの？"
 
-    old "N-No. That was… a moment of weakness, or rather, an interest in another world's clothing.{#sp90_s1690_004}"
+    old "W-Well… It was a moment of weakness. Or rather, I was curious about the clothes people wear in this world.{#sp90_s1690_004}"
     new "サイト：い、いや。あれは出来心というか、異世界の衣服への興味でして。"
 
     old "Faced with a foreign culture all of a sudden, my intellectual curiosity got the better of me, and I thought I'd do a little investigating, so to speak…{#sp90_s1690_005}"
     new "サイト：突然現れた異国の文化に知的好奇心にかられまして、ちょっくら調査研究をしてみたといいますか……。"
 
-    old "The natural behavior of a pure young man, one might say…{#sp90_s1690_006}"
+    old "Perfectly natural for an innocent young man, wouldn't you say…?{#sp90_s1690_006}"
     new "サイト：純粋な青少年として当然の行為といいますか……。"
 
     old "…Is that all you want to say?{#sp90_s1690_008}"
     new "ルイズ：……いいたいのはそれだけ？"
 
-    old "W-What could you mean? Louise-sama?{#sp90_s1691_002}"
+    old "W-Whatever could you mean, Louise-sama?{#sp90_s1691_002}"
     new "サイト：ナ、ナンのコトでしょう。るいずサマ？"
 
     old "W-What? You're going to play dumb?{#sp90_s1691_003}"
@@ -45571,31 +45571,31 @@ translate japanese strings:
     old "W-What kind of world has a custom like that?!{#sp90_s1691_006}"
     new "ルイズ：ど、どこの世界にあんな作法があるのよっ！"
 
-    old "Honestly, really!{#sp90_s1692_003}"
+    old "Oh, for goodness' sake!{#sp90_s1692_003}"
     new "ルイズ：まったく、もうっ！"
 
     old "…Sorry.{#sp90_s1692_004}"
     new "サイト：……すいません。"
 
-    old "When I saw you at the laundry, I wondered what was wrong with you. You were acting completely suspicious, Saito.{#sp90_s1692_005}"
+    old "I wondered what was going on when I saw you doing the laundry. You were acting so suspiciously, Saito.{#sp90_s1692_005}"
     new "ルイズ：洗濯場で見たときはなにかと思ったわよ。サイトったら挙動不審そのもので。"
 
     old "…S-Sorry.{#sp90_s1692_006}"
     new "サイト：……す、すいません。"
 
-    old "One moment you suddenly stop washing and start looking around furtively… and then… to think you'd go and do such a thing.{#sp90_s1692_007}"
+    old "You suddenly stopped washing and started glancing around… And then… I never thought you'd do a thing like that.{#sp90_s1692_007}"
     new "ルイズ：突然、洗濯の手を止めてきょろきょろしはじめたかと思うと……そのあと……、まさか、あんなことをするなんて。"
 
-    old "A-Any more explanation would… st-stop! Master!{#sp90_s1692_008}"
+    old "P-Please, Mistress! D-Don't go into any more detail!{#sp90_s1692_008}"
     new "サイト：そ、それ以上の説明は……や、やめて！ご主人様！"
 
-    old "S-Since when have you been watching?!{#sp90_s1693_002}"
+    old "H-How long were you watching me?!{#sp90_s1693_002}"
     new "サイト：い、いつから覗いてたんですか！"
 
     old "I-I wasn't peeping at you or anything!{#sp90_s1693_003}"
     new "ルイズ：の、覗いてたわけじゃないわ！"
 
-    old "I was watching admiringly, thinking 'look at the stupid dog, doing his job properly~'…{#sp90_s1693_004}"
+    old "I was actually impressed. I thought, 'Just look at that stupid dog doing his job for once'…{#sp90_s1693_004}"
     new "ルイズ：バカ犬がちゃんとお仕事してるな～～って、感心して見ていたら……、"
 
     old "But halfway through, you started acting like a cat that got hold of catnip!{#sp90_s1693_005}"
@@ -45610,10 +45610,10 @@ translate japanese strings:
     old "…Guh!{#sp90_s1693_009}"
     new "サイト：……うっ！"
 
-    old "Should I tell the other girls too? That they'd better watch out…{#sp90_s1693_011}"
+    old "Maybe I should warn the other girls to watch out for you…{#sp90_s1693_011}"
     new "ルイズ：ほかの女の子にも教えてあげようかしら？気をつけないとダメよって……。"
 
-    old "N-Not that, at least…{#sp90_s1693_012}"
+    old "A-Anything but that…{#sp90_s1693_012}"
     new "サイト：そ、それだけは……。"
 
     old "You want me to keep it a secret, do you?{#sp90_s1693_013}"
@@ -45623,13 +45623,13 @@ translate japanese strings:
     old "My, you're quick to understand.{#sp90_s1693_015}"
     new "ルイズ：あら、物分りがいいようね。"
 
-    old "Then cherish your master even more. All right?{#sp90_s1693_016}"
+    old "Then you'd better start treating your mistress a little better, understood?{#sp90_s1693_016}"
     new "ルイズ：なら、ご主人様をもっと大切にしなさい。いいわね？"
 
     old "W-Woof! Woof!{#sp90_s1693_017}"
     new "サイト：わ、わん！わん！"
 
-    old "If you don't cherish her… you understand, don't you?{#sp90_s1693_019}"
+    old "And if you don't… Well, you know what'll happen, don't you?{#sp90_s1693_019}"
     new "ルイズ：大切にしないと……分かってるわね？"
 
     old "I-It's a conspiracy!{#sp90_s1693_020}"
@@ -45656,7 +45656,7 @@ translate japanese strings:
     old "W-What kind of courtesy is that?!{#sp90_s1694_008}"
     new "ルイズ：ど、どこの礼儀よっ！"
 
-    old "…In that case, should I let you make the same claim in front of the other girls?{#sp90_s1694_010}"
+    old "…In that case, how about explaining that to the other girls?{#sp90_s1694_010}"
     new "ルイズ：……そういうんだったら、他の女の子の前で同じ主張をさせてあげましょうか？"
 
     old "…Ugh.{#sp90_s1694_011}"
@@ -45665,16 +45665,16 @@ translate japanese strings:
     old "Yes. Kirche or Siesta might forgive you, don't you think?{#sp90_s1694_012}"
     new "ルイズ：そうね。キュルケやシエスタなら許してくれるかもしれないわね。"
 
-    old "…With lukewarm, forgiving eyes.{#sp90_s1694_013}"
+    old "…With that look of pity in their eyes.{#sp90_s1694_013}"
     new "ルイズ：……生暖かい目で。"
 
     old "Gah!{#sp90_s1694_014}"
     new "サイト：ぐはっ。"
 
-    old "…Heh heh heh. No more cheeky talk to your master, okay? Stupid dog?{#sp90_s1694_015}"
+    old "…Hehe. No more talking back to your mistress, understood, you stupid dog?{#sp90_s1694_015}"
     new "ルイズ：……ふふふ。もうご主人様に生意気な口をきいちゃダメよ。バカ犬？"
 
-    old "…Damn it, I'm not the one at fault! That devilish scrap of cloth… it's getting the better of me…{#sp90_s1694_016}"
+    old "…Damn it, it's not my fault! That cursed scrap of cloth… It made me…{#sp90_s1694_016}"
     new "サイト：（……ちくしょう、俺か悪いんじゃない！あの悪魔の布キレが……俺をぉぉ……）"
 
     old "You really are such an idiot…{#sp90_s1694_017}"
@@ -45689,7 +45689,7 @@ translate japanese strings:
     old "F-Forget it. Please.{#sp90_s1695_004}"
     new "サイト：わ、忘れてください。お願いします。"
 
-    old "It was such an interesting dream, though… Huh? What a shame.{#sp90_s1695_006}"
+    old "And it was such an interesting dream, too… What a shame.{#sp90_s1695_006}"
     new "ルイズ：とっても、面白い夢だったのに……ねぇ？残念だわ。"
 
     old "W-Woof.{#sp90_s1695_007}"
@@ -45701,22 +45701,22 @@ translate japanese strings:
     old "Woof woof!{#sp90_s1695_009}"
     new "サイト：わんわん！"
 
-    old "…Really, you're feeling awfully full of yourself.{#sp90_s1695_011}"
+    old "…You really do know how to play along when it suits you.{#sp90_s1695_011}"
     new "ルイズ：……ホントに、調子がいいんだから。"
 
-    old "Hey, hey, Saito… aren't you hungry?{#sp91_s1699_003}"
+    old "H-Hey, Saito… Are you hungry?{#sp91_s1699_003}"
     new "ルイズ：ね、ねえ、サイト。おなか、空いてない？"
 
-    old "Huh? W-what's that for, all of a sudden?{#sp91_s1699_004}"
+    old "Huh? W-Why do you ask all of a sudden?{#sp91_s1699_004}"
     new "サイト：えっ？な、なんだよ、いきなり。"
 
-    old "You're hu-u-n-g-r-y, aren't you?{#sp91_s1699_005}"
+    old "You're hun-gry, aren't you?{#sp91_s1699_005}"
     new "ルイズ：す・い・て・る・わ・よ・ね？"
 
     old "Ah… um…{#sp91_s1699_006}"
     new "サイト：あ……ええっと……。"
 
-    old "Hey, hey, Saito. You're not hungry, are you?{#sp91_s1701_003}"
+    old "H-Hey, Saito. Are you hungry?{#sp91_s1701_003}"
     new "ルイズ：ね、ねえ、サイト。アンタ、おなか空いてない？"
 
     old "Huh? Yeah, now that you mention it.{#sp91_s1701_004}"
@@ -45725,19 +45725,19 @@ translate japanese strings:
     old "Hey, Saito… You really don't get it?{#sp91_s1702_003}"
     new "ルイズ：ねえ、サイト。……本当に分からないの？"
 
-    old "Hya, hyaaa!?{#sp91_s1702_004}"
+    old "W-Whoa?!{#sp91_s1702_004}"
     new "サイト：ひゃ、ひゃぁっ！？"
 
-    old "M-my ear — Luise's breath is right there!{#sp91_s1702_005}"
+    old "I-I can feel Louise's breath on my ear!{#sp91_s1702_005}"
     new "サイト：（み、耳元にルイズの息がぁっ！）"
 
-    old "Blowing into my ear like that… W-where did she learn such a technique?{#sp91_s1702_006}"
+    old "Blowing in my ear like that… W-Where'd she learn that trick?{#sp91_s1702_006}"
     new "サイト：（耳に息を吹きかけるなんて……、ど、どこでそんなテクニックを？）"
 
     old "Or are you just pretending not to understand?{#sp91_s1702_007}"
     new "ルイズ：それとも、分からないふりをしてるの？"
 
-    old "Eh? A-ah, Luise… -san?{#sp91_s1702_008}"
+    old "Uh, um, Louise… Louise-san?{#sp91_s1702_008}"
     new "サイト：え、あ、あのルイズ……さん？"
 
     old "A girl's feelings… you know?{#sp91_s1702_009}"
@@ -45749,7 +45749,7 @@ translate japanese strings:
     old "…!{#sp91_s1703_005}"
     new "ルイズ：……っ。"
 
-    old "H-hyuu!{#sp91_s1703_007}"
+    old "E-Eek!{#sp91_s1703_007}"
     new "サイト：ひ、ひぅっ！"
 
     old "D-don't go blowing into my ear out of nowhere like that!{#sp91_s1703_008}"
@@ -45761,13 +45761,13 @@ translate japanese strings:
     old "…S-Saito, you idiot! Why are you always like that?{#sp91_s1704_004}"
     new "ルイズ：……サ、サイトの馬鹿っ！どうしていつもそうなの？"
 
-    old "N-no, I… Luise…?{#sp91_s1704_005}"
+    old "N-No, I… Louise…?{#sp91_s1704_005}"
     new "サイト：い、いや、あのルイズ……？"
 
-    old "D-do you… hate me?{#sp91_s1704_006}"
+    old "D-Don't you… like me?{#sp91_s1704_006}"
     new "ルイズ：わ、わたしのこと……嫌い？"
 
-    old "N-no, not at all. I don't hate you.{#sp91_s1704_007}"
+    old "N-No, it's not that I don't like you…{#sp91_s1704_007}"
     new "サイト：い、いやそんな。嫌いってわけじゃ。"
 
     old "Then why are you always so mean?{#sp91_s1704_008}"
@@ -45776,10 +45776,10 @@ translate japanese strings:
     old "N-no, I'm not trying to be mean or anything…{#sp91_s1704_009}"
     new "サイト：い、いや別に意地悪なんて……。"
 
-    old "(Luise's warmth and weight against my back…) H-help me!{#sp91_s1704_010}"
+    old "I can feel the warmth and weight of Louise's body against my back…{#sp91_s1704_010}"
     new "サイト：（ルイズの体温と重みが背中に……）"
 
-    old "Honestly, really now!{#sp91_s1705_003}"
+    old "Oh, honestly!{#sp91_s1705_003}"
     new "ルイズ：ほんとに、もうっ！"
 
     old "Don't go anywhere today — stay with me!{#sp91_s1705_004}"
@@ -45797,7 +45797,7 @@ translate japanese strings:
     old "…N-no, certainly not! It's an honor to be with you!{#sp91_s1705_008}"
     new "サイト：……い、いえとんでもない！ご一緒できて光栄でありますっ！"
 
-    old "Honestly! Then say so from the start!{#sp91_s1705_009}"
+    old "Well, you should've said so in the first place!{#sp91_s1705_009}"
     new "ルイズ：もうっ！だったら最初からそう言いなさい！"
 
     old "………{#sp91_s1705_015}"
@@ -45806,10 +45806,10 @@ translate japanese strings:
     old "Haaaaah!{#sp91_s1705_016}"
     new "サイト：はぁ～～～～っ！"
 
-    old "…Suu suu.{#sp91_s1705_017}"
+    old "…Zzz…{#sp91_s1705_017}"
     new "ルイズ：……スゥスゥ。"
 
-    old "(She just goes right to sleep… and here I am all tense…) Her sleeping face really is cute, isn't it{#sp91_s1705_018}"
+    old "She's already fast asleep… And here I am, a bundle of nerves…{#sp91_s1705_018}"
     new "サイト：（本人はとっとと寝ちゃうし……。俺は緊張しちゃってるっていうのに……）"
 
     old "…You're not allowed out!{#sp91_s1706_004}"
@@ -45818,7 +45818,7 @@ translate japanese strings:
     old "Don't go anywhere today — stay with me!{#sp91_s1706_005}"
     new "ルイズ：今日はどこにも行かず、わたしと一緒にいなさいっ！"
 
-    old "T-that's awfully high-handed…{#sp91_s1706_006}"
+    old "T-That's tyranny…{#sp91_s1706_006}"
     new "サイト：そ、そんな横暴な……。"
 
     old "Something bothering you?{#sp91_s1706_007}"
@@ -45830,13 +45830,13 @@ translate japanese strings:
     old "…{#sp91_s1706_012}"
     new "null：………。……。…。"
 
-    old "Hah. In the end, Luise stuck to me all day.{#sp91_s1706_013}"
+    old "…Whew. Louise really did stick to me all day.{#sp91_s1706_013}"
     new "サイト：（……はぁ。結局、ルイズは一日べったりだったし）"
 
     old "…Hey, Saito… are you awake?{#sp91_s1706_014}"
     new "ルイズ：……ねぇ、サイト……起きてる？"
 
-    old "H-huh? I'm awake, though.{#sp91_s1706_015}"
+    old "Y-Yeah, I'm awake. Why?{#sp91_s1706_015}"
     new "サイト：お、起きてるけど？"
 
     old "…Um, would you let me rest my head on your arm?{#sp91_s1706_016}"
@@ -45848,16 +45848,16 @@ translate japanese strings:
     old "…You're my familiar, Saito, right?{#sp91_s1707_003}"
     new "ルイズ：……サイトはわたしの使い魔よね？"
 
-    old "Then this is an order! Stay with me all day today! …B-because it's an order, okay?!{#sp91_s1707_004}"
+    old "Then I order you to spend the whole day with me! …Th-That's an order, you hear?!{#sp91_s1707_004}"
     new "ルイズ：だったら、これは命令よ！今日は一日わたしと一緒にいなさい！……め、命令なんだからね！"
 
-    old "T-that's fine and all, but…{#sp91_s1707_005}"
+    old "S-Sure, I don't mind…{#sp91_s1707_005}"
     new "サイト：そ、そりゃいいけど。"
 
     old "…{#sp91_s1707_009}"
     new "null：………。……。…。"
 
-    old "H-hey. Luise.{#sp91_s1707_010}"
+    old "H-Hey, Louise.{#sp91_s1707_010}"
     new "サイト：な、なあ。ルイズ。"
 
     old "…W-what is it?{#sp91_s1707_011}"
@@ -45887,13 +45887,13 @@ translate japanese strings:
     old "Um, no, I mean…{#sp91_s1707_019}"
     new "サイト：ええと、いやその……。"
 
-    old "…Hey, Saito. You used to like baths, didn't you?{#sp91_s1708_003}"
+    old "…Say, Saito, you like taking baths, don't you?{#sp91_s1708_003}"
     new "ルイズ：……ねえ、サイト。あなた、お風呂が好きだったわよね。"
 
     old "Huh? Yeah, well…{#sp91_s1708_004}"
     new "サイト：へっ？ええ、まあ……。"
 
-    old "I mean, back home it's pretty common — average, really…{#sp91_s1708_005}"
+    old "Though by the standards back home, I guess I like them about as much as anyone else…{#sp91_s1708_005}"
     new "サイト：といっても、俺の故郷じゃ普通っていうか、人並み程度ですけど……。"
 
     old "…I see. Fine.{#sp91_s1708_006}"
@@ -45903,10 +45903,10 @@ translate japanese strings:
     new "ルイズ：じゃあ、わたしが背中を洗ってあげる。"
 
 
-    old "W-what!? You're not happy that I'm the one washing you!?{#sp91_s1708_009}"
+    old "W-What?! What's wrong with me washing your back?!{#sp91_s1708_009}"
     new "ルイズ：な、なによ！わたしが洗ってあげるっていうんじゃ不満なの！？"
 
-    old "Today too, I'm going to wash you in the bath. Hurry up and follow me.{#sp91_s1709_003}"
+    old "I'll give you another bath today, Saito. Come on, hurry up!{#sp91_s1709_003}"
     new "ルイズ：今日も、サイトのことお風呂で洗ってあげる。早く付いて来なさい。"
 
     old "…Huh? …E-eh!?{#sp91_s1709_004}"
@@ -45918,16 +45918,16 @@ translate japanese strings:
     old "Come on, I'll wash you. Turn your back to me, quickly!{#sp91_s1709_009}"
     new "ルイズ：さぁ、洗ってあげるわよ。早く背中向けなさい！"
 
-    old "(Bathing with Luise, huh…) Can't calm down{#sp91_s1709_010}"
+    old "Taking a bath with Louise…{#sp91_s1709_010}"
     new "サイト：（ルイズと一緒にお風呂なんて……）"
 
-    old "…S-Saito, you idiot! So mean! Are other girls really that good!?{#sp91_s1710_003}"
+    old "…S-Saito, you idiot! You're so mean! Do you really like other girls that much?!{#sp91_s1710_003}"
     new "ルイズ：……サ、サイトの馬鹿っ！イジワル！他の女の子がそんなにいいの！！"
 
     old "Guhaaaah!{#sp91_s1710_017}"
     new "サイト：ぐはぁぁぁっ！"
 
-    old "N-no, I think that's a misunderstanding. I'm not flirting around that much. I only have eyes for my master, okay?{#sp91_s1710_020}"
+    old "N-No, I think you've got the wrong idea. I don't chase girls that much. I only have eyes for my mistress, you know?{#sp91_s1710_020}"
     new "サイト：い、いや、勘違いだと思うし、俺、そんなにフラフラしてないし。ご主人様一直線ですよ？"
 
     old "Then you won't look at other girls?{#sp91_s1710_021}"
@@ -45939,7 +45939,7 @@ translate japanese strings:
     old "Saito!{#sp91_s1711_003}"
     new "ルイズ：サイト！"
 
-    old "W-what's wrong? Pushing me down out of nowhere!{#sp91_s1711_005}"
+    old "W-What's gotten into you? Why'd you suddenly push me down like that?!{#sp91_s1711_005}"
     new "サイト：な、どうしたんだよ。いきなり俺のこと押し倒して！"
 
     old "Hey, Saito. What do you think of me?{#sp91_s1711_006}"
@@ -45951,19 +45951,19 @@ translate japanese strings:
     old "W-what's with you, all of a sudden? You're usually so confident.{#sp91_s1711_008}"
     new "サイト：ど、どうしたんだよ、急に。普段はあんなに自信家のくせに。"
 
-    old "It's Saito's fault! Drifting to that girl, drifting to this girl…{#sp91_s1711_010}"
+    old "I-It's your fault, Saito! You're always chasing after one girl or another…{#sp91_s1711_010}"
     new "ルイズ：さ、サイトが悪いんじゃない！あっちの女の子にふらふら、こっちの女の子にふらふら……。"
 
-    old "Hey? From your point of view, am I cute?{#sp91_s1711_012}"
+    old "Tell me, Saito… Do you think I'm cute?{#sp91_s1711_012}"
     new "ルイズ：ねぇ？サイトから見て、わたしってかわいい？"
 
-    old "……Hey, Saito.{#sp91_s1712_003}"
+    old "…Hey, Saito.{#sp91_s1712_003}"
     new "ルイズ：……ねえ、サイト。"
 
     old "How should I put it… that… Ah, you're just not affectionate enough!{#sp91_s1712_004}"
     new "ルイズ：なんというか……その……、あ、あなたには愛情がたりないわ！"
 
-    old "……Huh? Affection?{#sp91_s1712_005}"
+    old "…A-Affection?{#sp91_s1712_005}"
     new "サイト：……あ、愛情？"
 
     old "E-Erm? That's… So what exactly do you want me to do?{#sp91_s1712_006}"
@@ -45972,19 +45972,19 @@ translate japanese strings:
     old "W-What?! You can't even figure that out?!{#sp91_s1712_007}"
     new "ルイズ：な、なによ！そんなことも分からないの！"
 
-    old "A maiden needs flowers, love, and words brimming with passion!{#sp91_s1712_008}"
+    old "A girl needs a bouquet of flowers and words full of love and passion!{#sp91_s1712_008}"
     new "ルイズ：乙女には花束と愛と情熱に満ちた言葉が必要なのよ！"
 
-    old "……Really?{#sp91_s1712_009}"
+    old "…Really?{#sp91_s1712_009}"
     new "サイト：（……ホントかよ）"
 
-    old "Why don't you say something like 'Louise-sama's servant of love'?{#sp91_s1712_010}"
+    old "Couldn't you at least say something like 'I'm a slave to my love for Louise-sama'?{#sp91_s1712_010}"
     new "ルイズ：あんたも『ルイズ様の愛のしもべ』ぐらいは言ったらどうなの？"
 
     old "Ah, no, it's embarrassing…{#sp91_s1712_011}"
     new "サイト：あ、いや、恥ずかしいし……。"
 
-    old "…Special training, is it?{#sp91_s1712_012}"
+    old "…Time for some special training.{#sp91_s1712_012}"
     new "ルイズ：……特訓、ね。"
 
     old "Huh?{#sp91_s1712_013}"
@@ -45993,20 +45993,20 @@ translate japanese strings:
     old "That's why you don't understand a maiden's heart! Stupid dog!{#sp91_s1712_014}"
     new "ルイズ：そんなことだから乙女心が分からないのよ！バカ犬！"
 
-    old "I'll drill love and passion into you, thoroughly!{#sp91_s1712_016}"
+    old "I'll drill the meaning of love and passion into you once and for all!{#sp91_s1712_016}"
     new "ルイズ：このわたしが徹底的に愛と情熱というものを叩き込んであげる！"
 
-    old "……Say, Saito. What do you think of me?{#sp91_s1713_003}"
+    old "…Say, Saito. What do you think of me?{#sp91_s1713_003}"
     new "ルイズ：……ねぇ、サイト。あなた、わたしのことをどう思ってるの？"
 
 
     old "Do you really care about me?{#sp91_s1713_005}"
     new "ルイズ：ちゃんとわたしのこと気にかけてる？"
 
-    old "……E-Erm?{#sp91_s1713_006}"
+    old "…E-Erm?{#sp91_s1713_006}"
     new "サイト：……え、ええと？"
 
-    old "……Fine! It's a punishment game!{#sp91_s1714_004}"
+    old "…Fine! We'll play a game as punishment!{#sp91_s1714_004}"
     new "ルイズ：……いいわよ！罰ゲームよ！"
 
     old "Eh!? Are you up to something cruel again?{#sp91_s1714_005}"
@@ -46015,31 +46015,31 @@ translate japanese strings:
     old "No, that's not it!{#sp91_s1714_006}"
     new "ルイズ：もうっ、違うわよ！"
 
-    old "Now, you've probably never seen these, Saito, but in this world there's a candy called Timoshu.{#sp91_s1714_007}"
+    old "Y-You probably haven't seen these before, Saito. In this world we have a treat called Timoshu.{#sp91_s1714_007}"
     new "ルイズ：さ、サイトは見たことないでしょうけど、この世界にはティモシュっていうこういうお菓子があるの。"
 
-    old "Ha… ah…{#sp91_s1714_008}"
+    old "R-Right…{#sp91_s1714_008}"
     new "サイト：は、はあ……。"
 
-    old "This is Pocchi, right? No, there's no chocolate, so it's Puritchi?{#sp91_s1714_009}"
+    old "Isn't this Pocchi? Wait, there's no chocolate. Puritchi, then?{#sp91_s1714_009}"
     new "サイト：（これ、ポッチーだろ。いや、チョコがないからプリッチか？）"
 
     old "They have these snacks in this world too.{#sp91_s1714_010}"
     new "サイト：（この世界でもあるんだ。こういうお菓子）"
 
-    old "It's, um, a candy you eat in a rather unusual way.{#sp91_s1714_011}"
+    old "It's, um… You're supposed to eat it in a rather unusual way.{#sp91_s1714_011}"
     new "ルイズ：これは、その。ちょっと変わった食べ方をするお菓子なの。"
 
     old "You eat it without using your hands!{#sp91_s1714_012}"
     new "ルイズ：て、手を使わずに食べるのよ！"
 
-    old "…Wait, eh?{#sp91_s1714_013}"
+    old "…Wait, what?{#sp91_s1714_013}"
     new "サイト：……って、えっ？"
 
     old "Um, Louise. Eat it without using our hands… surely you don't mean…{#sp91_s1714_014}"
     new "サイト：あの、ルイズ。手を使わずに食べるって、まさか……。"
 
-    old "……Say, Saito? Wanna play a little game?{#sp91_s1715_003}"
+    old "…Say, Saito? Wanna play a little game?{#sp91_s1715_003}"
     new "ルイズ：……ねぇ、サイト？ちょっとゲームをしない？"
 
     old "Huh? Again?{#sp91_s1715_004}"
@@ -46048,19 +46048,19 @@ translate japanese strings:
     old "Y-Yes. That's right.{#sp91_s1715_005}"
     new "ルイズ：え、ええ。そうよ。"
 
-    old "I'll bite this end, and you bite from that end… and we eat it, okay?{#sp91_s1715_006}"
+    old "I'll hold this end in my mouth, and you… eat it from the other end.{#sp91_s1715_006}"
     new "ルイズ：わたしがこっちの端を咥えて、サイトがそっちから……食べるんだからね。"
 
     old "W-Well, Saito? What'll it be?{#sp91_s1715_007}"
     new "ルイズ：さ、さあ、サイト。どうするの？"
 
-    old "……Enough! Today you're keeping me company!{#sp91_s1716_003}"
+    old "…Enough! Today you're keeping me company!{#sp91_s1716_003}"
     new "ルイズ：……もういいわ！今日はわたしに付き合いなさい！"
 
     old "W-What's with you all of a sudden?!{#sp91_s1716_004}"
     new "サイト：な、なんだよっ！急に！"
 
-    old "Let's have teatime!{#sp91_s1716_005}"
+    old "Let's have tea!{#sp91_s1716_005}"
     new "ルイズ：ティータイムにしましょう！"
 
     old "Say, Louise. Are we doing that again?{#sp91_s1716_006}"
@@ -46078,7 +46078,7 @@ translate japanese strings:
     old "E-Erm, um…{#sp91_s1716_010}"
     new "サイト：え、えーと、あの……。"
 
-    old "Yeah! Hungry, starving!!{#sp91_s1717_003}"
+    old "Yeah! I sure am!{#sp91_s1717_003}"
     new "サイト：うん！空いてる空いてる！！"
 
     old "I don't really get what's going on… but I should keep her in a good mood.{#sp91_s1717_004}"
@@ -46108,13 +46108,13 @@ translate japanese strings:
     old "Absolutely not hungry.{#sp91_s1719_002}"
     new "サイト：断固空いてない。"
 
-    old "I won't lose here!{#sp91_s1719_003}"
+    old "I'm not giving in now!{#sp91_s1719_003}"
     new "サイト：（ここで負けてなるものかっ！）"
 
-    old "Not at all! Not a bit! Perfectly!!{#sp91_s1719_004}"
+    old "Not at all! Not one bit! Not even a little!{#sp91_s1719_004}"
     new "サイト：全然！全く！完璧に！！"
 
-    old "I will firmly stick to my own will…{#sp91_s1719_005}"
+    old "I'm standing my ground this time…{#sp91_s1719_005}"
     new "サイト：（俺は断固として自分の意志を……）"
 
 
@@ -46136,7 +46136,7 @@ translate japanese strings:
     old "Huh? Good? What's good?{#sp91_s1719_012}"
     new "サイト：へっ？良かったって？何が？"
 
-    old "Then let's go to the cafeteria now!{#sp91_s1720_002}"
+    old "Then let's go to the dining hall right now!{#sp91_s1720_002}"
     new "ルイズ：じゃあ、今から食堂に行きましょう！"
 
     old "Huh?{#sp91_s1720_003}"
@@ -46178,7 +46178,7 @@ translate japanese strings:
     old "?{#sp91_s1720_024}"
     new "サイト：？"
 
-    old "T-That's it! I made too much!{#sp91_s1720_026}"
+    old "T-That's it! There was some left over!{#sp91_s1720_026}"
     new "ルイズ：そ、そう！余っちゃったからっ！"
 
     old "Ah… yeah. Got it, got it. You don't have to get mad about it.{#sp91_s1720_027}"
@@ -46187,26 +46187,26 @@ translate japanese strings:
     old "I-I'm not mad or anything. So…? Will you eat it?{#sp91_s1720_029}"
     new "ルイズ：べ、別に怒ってはないけど。それで……どう？食べる？"
 
-    old "Ah, yeah. I'll take it. It looks delicious.{#sp91_s1720_031}"
+    old "Yeah, I'll have some. It looks delicious!{#sp91_s1720_031}"
     new "サイト：あ、うん。もらう。美味そうだし。"
 
     old "T-Then…{#sp91_s1720_033}"
     new "ルイズ：そ、それじゃあ。"
 
-    old "Yeah. The spoon.{#sp91_s1720_034}"
+    old "Yeah. Pass me the spoon.{#sp91_s1720_034}"
     new "サイト：うん。スプーンを。"
 
     old "Here, say 'ahh'.{#sp91_s1720_040}"
     new "ルイズ：はい、あーん。"
 
-    old "……Huh?{#sp91_s1720_041}"
+    old "…Huh?{#sp91_s1720_041}"
     new "サイト：……は？"
 
     old "I said, say 'ahh'.{#sp91_s1720_042}"
     new "ルイズ：だから、あーん。"
 
 
-    old "What punishment game is this?{#sp91_s1721_002}"
+    old "Is this some kind of forfeit?{#sp91_s1721_002}"
     new "サイト：何の罰ゲーム？"
 
     old "W-What's that supposed to mean!{#sp91_s1721_004}"
@@ -46248,7 +46248,7 @@ translate japanese strings:
     old "I-I got it.{#sp91_s1722_009}"
     new "サイト：わ、分かったよ。"
 
-    old "'Ahh'.{#sp91_s1723_002}"
+    old "Ahh…{#sp91_s1723_002}"
     new "サイト：あーん。"
 
     old "I don't know what she's plotting… but it's in my best interest not to argue.{#sp91_s1723_003}"
@@ -46269,7 +46269,7 @@ translate japanese strings:
     old "Really!?{#sp91_s1724_005}"
     new "ルイズ：ホント！？"
 
-    old "Man, the food in this cafeteria is always so good!{#sp91_s1724_006}"
+    old "Man, the food in this dining hall is always so good!{#sp91_s1724_006}"
     new "サイト：いやー、やっぱ美味いよなあ、この食堂の料理！"
 
 
@@ -46284,7 +46284,7 @@ translate japanese strings:
     old "Hellooo. Louise-saaan.{#sp91_s1724_013}"
     new "サイト：もしもーし。ルイズさーん。"
 
-    old "……What?{#sp91_s1724_015}"
+    old "…What?{#sp91_s1724_015}"
     new "ルイズ：……なによ。"
 
     old "Huh?{#sp91_s1724_016}"
@@ -46302,7 +46302,7 @@ translate japanese strings:
     old "N-No, I'm asking what's wrong?{#sp91_s1724_020}"
     new "サイト：い、いや、だから、何が？"
 
-    old "You stupid Saitooo!!{#sp91_s1724_021}"
+    old "Saito, you idiot!{#sp91_s1724_021}"
     new "ルイズ：サイトのばかぁぁぁっ！！"
 
     old "Ah… She left.{#sp91_s1724_028}"
@@ -46311,7 +46311,7 @@ translate japanese strings:
     old "Why is she so angry? She's such a weirdo…{#sp91_s1724_029}"
     new "サイト：（何怒ってるんだよ、変な奴……）"
 
-    old "Well, maybe it's not crowded.{#sp91_s1733_002}"
+    old "Well, I guess I'm a little hungry.{#sp91_s1733_002}"
     new "サイト：まあ、空いてるかな。"
 
     old "N-No, it's fine. You don't have to force yourself, really.{#sp91_s1733_003}"
@@ -46320,16 +46320,16 @@ translate japanese strings:
     old "No, I'm not forcing myself.{#sp91_s1733_004}"
     new "サイト：いや、別に無理はしてないし。"
 
-    old "……Is that so?{#sp91_s1733_005}"
+    old "…Is that so?{#sp91_s1733_005}"
     new "ルイズ：……そう？"
 
-    old "As expected of my Master! I'm starving!!{#sp91_s1734_002}"
+    old "You know me well, Mistress! I'm starving!{#sp91_s1734_002}"
     new "サイト：さすがご主人様！実はぺこぺこ！！"
 
     old "O-Oh, was that it? You should have said so sooner…{#sp91_s1734_003}"
     new "ルイズ：あ、あら、そうだったの。それならそう言えば良かったのに……。"
 
-    old "Nah, you're such a thoughtful Master. You understand your familiar so well!{#sp91_s1734_004}"
+    old "My, what a thoughtful mistress you are! You know your humble familiar so well!{#sp91_s1734_004}"
     new "サイト：いやあ、さすが思慮深いご主人様です。この使い魔めのことを、よく分かっておられる！"
 
     old "W-What are you… F-Flattery won't get you anything.{#sp91_s1734_005}"
@@ -46338,7 +46338,7 @@ translate japanese strings:
     old "No, no, I mean it from the bottom of my heart!{#sp91_s1734_006}"
     new "サイト：いやいや、本心からでございます！"
 
-    old "F-Fine. I'll let you think that, then.{#sp91_s1734_007}"
+    old "F-Fine. I'll take your word for it.{#sp91_s1734_007}"
     new "ルイズ：ま、まあ、いいわ。そ、そういうことにしておいてあげる。"
 
     old "Well, that's settled, then.{#sp91_s1735_002}"
@@ -46401,7 +46401,7 @@ translate japanese strings:
     old "How is it? Good?"
     new "ルイズ：どう？おいしい？"
 
-    old "N-No, this isn't a matter of good or bad… it's something else entirely…{#sp91_s1736_036}"
+    old "N-No, forget whether it tastes good or bad… There's a more basic problem here…{#sp91_s1736_036}"
     new "サイト：（い、いや、これはおいしいとかまずいとか、それ以前の問題で……）"
 
     old "Maybe one bite wasn't enough? Then here, another. Open up.{#sp91_s1736_037}"
@@ -46420,22 +46420,22 @@ translate japanese strings:
     old "U-Um, Louise-sama. I don't mean to pry, but… who made this…?{#sp91_s1736_051}"
     new "サイト：あ、あの、ルイズ様。つかぬ事を伺いますが、コレを作ったのは……。"
 
-    old "Oh, you figured it out? I made this myself, you know. Just by watching.{#sp91_s1736_052}"
+    old "Oh, you could tell? I tried making it myself. I just copied what I'd seen.{#sp91_s1736_052}"
     new "ルイズ：あ、やっぱり分かった？これはね、わたしが作ってみたの。見よう見まねで。"
 
-    old "A-And, but! Don't get the wrong idea!{#sp91_s1736_054}"
+    old "B-But don't get the wrong idea!{#sp91_s1736_054}"
     new "ルイズ：あ、で、でもっ！勘違いしないでよね！"
 
     old "It's not like I made it for you or anything. I just wanted to try making it, that's all…{#sp91_s1736_055}"
     new "ルイズ：別にアンタのために作ったって訳じゃなくて、作ってみたかったから作っただけで……。"
 
-    old "Ah… I-I see…{#sp91_s1736_056}"
+    old "Oh… I-I thee…{#sp91_s1736_056}"
     new "サイト：あ……そ、そでしゅか……。"
 
     old "What's wrong? You're sweating buckets.{#sp91_s1736_058}"
     new "ルイズ：どうしたの？汗、いっぱいかいてるけど。"
 
-    old "N-No… it's nothing…{#sp91_s1736_059}"
+    old "N-No… It's nothing…{#sp91_s1736_059}"
     new "サイト：い、いえ……なんでもないでしゅ……。"
 
     old "So! How's the taste? I'm actually pretty proud of it.{#sp91_s1736_060}"
@@ -46444,10 +46444,10 @@ translate japanese strings:
     old "Y-You're proud of it!?{#sp91_s1736_061}"
     new "サイト：じ、自信作っ！！"
 
-    old "Th-This is…?{#sp91_s1736_062}"
+    old "O-Of this…?{#sp91_s1736_062}"
     new "サイト：（こ、これが……？）"
 
-    old "It's a very unique flavor…{#sp91_s1737_002}"
+    old "It has a most… distinctive flavor…{#sp91_s1737_002}"
     new "サイト：大変個性的なお味です……。"
 
     old "Really? I'm not very good at cooking… Maybe I should have a bit more confidence?{#sp91_s1737_003}"
@@ -46459,13 +46459,13 @@ translate japanese strings:
     old "Cooking, my eye… This is practically a weapon…{#sp91_s1737_005}"
     new "サイト：（料理ってか……、これはもはや兵器のような……）"
 
-    old "Somehow, I got teary-eyed…{#sp91_s1738_002}"
+    old "For some reason my eyes are watering…{#sp91_s1738_002}"
     new "サイト：なんか、涙が出てきた……。"
 
-    old "W-What are you, so dramatic? Flattery won't get you anything.{#sp91_s1738_004}"
+    old "Y-You're exaggerating! Flattery won't get you anything, you know.{#sp91_s1738_004}"
     new "ルイズ：な、なによ、大げさね。そんなに褒めたって、何も出ないんだから。"
 
-    old "A-Ahahahaha. M-Master is a genius…{#sp91_s1738_005}"
+    old "A-Ahahaha… M-My mistress is a geniuth…{#sp91_s1738_005}"
     new "サイト：あ、あはははは。ご、ご主人様は天才でしゅ……。"
 
     old "Honestly… Stop saying silly things and eat.{#sp91_s1738_007}"
@@ -46483,13 +46483,13 @@ translate japanese strings:
     old "Come on, say something. I'm curious…{#sp91_s1739_004}"
     new "ルイズ：ねえ、何か言いなさいよ。気になるわねぇ……。"
 
-    old "H-Haah… It's very good…{#sp91_s1739_005}"
+    old "Y-Yes… It's deliciouth…{#sp91_s1739_005}"
     new "サイト：は、はあ……大変、美味でしゅ……。"
 
-    old "Hmph… I wish you could say something a little cleverer.{#sp91_s1739_006}"
+    old "Sigh… I wish you'd learn to come up with a better compliment.{#sp91_s1739_006}"
     new "ルイズ：ふぅ……。もう少し気の利いたことを言えるようになって欲しいわ。"
 
-    old "As if I could say anything cleverer than that…{#sp91_s1739_007}"
+    old "Like I could possibly top that…{#sp91_s1739_007}"
     new "サイト：これ以上気の利いた事なんて言えるか……。"
 
     old "Eh? Did you say something?{#sp91_s1739_008}"
@@ -46498,16 +46498,16 @@ translate japanese strings:
     old "N-No!! Nothing at all!!{#sp91_s1739_009}"
     new "サイト：い、いえっ！！なんでもっっっ！！"
 
-    old "But you're a lucky one, aren't you?{#sp91_s1740_002}"
+    old "You know, you're a lucky guy.{#sp91_s1740_002}"
     new "ルイズ：でも、アンタは幸せ者よ？"
 
     old "D-Do you really think so…?{#sp91_s1740_003}"
     new "サイト：そ、そうでしょうか……？"
 
-    old "That's right! There aren't many masters as cute, kind, and good at cooking as me.{#sp91_s1740_004}"
+    old "Of course! How often do you find a mistress as cute and kind as me who can cook this well, too?{#sp91_s1740_004}"
     new "ルイズ：そうよ！こんなに可愛くて、優しくて、料理の上手なご主人様なんて、そうそういないんだから。"
 
-    old "H-Haah…{#sp91_s1740_005}"
+    old "R-Right…{#sp91_s1740_005}"
     new "サイト：は、はぁ……。"
 
     old "Where's my thank-you?{#sp91_s1740_006}"
@@ -46519,13 +46519,13 @@ translate japanese strings:
     old "Th-a-n-k-y-o-u!{#sp91_s1740_009}"
     new "ルイズ：か・ん・しゃ・の・こ・と・ば！"
 
-    old "U-Um… I-I'm happy to have such a wonderful Master. Yay.{#sp91_s1740_010}"
+    old "U-Um… I-I'm so happy to have such a wonderful mistress. Hooray.{#sp91_s1740_010}"
     new "サイト：ええっと……。ボ、ボクハステキナゴシュジンサマヲモテテシアワセダナァ、ワァイ。"
 
     old "Something about the way you said that bothers me. Well, whatever.{#sp91_s1740_011}"
     new "ルイズ：何か引っかかる言い方ね。まあ、いいけど。"
 
-    old "You mustn't leave a wonderful Master like me and go wagging your tail at other girls, okay?{#sp91_s1740_013}"
+    old "You wouldn't leave a wonderful mistress like me to go wagging your tail at other girls, would you?{#sp91_s1740_013}"
     new "ルイズ：こんなステキなご主人様を放って他の女の子にしっぽ振ったりなんかしちゃ駄目よ？"
 
     old "Y-Yes… I understand…{#sp91_s1740_014}"
@@ -46537,19 +46537,19 @@ translate japanese strings:
     old "…I'm not going to tell you.{#sp91_s1741_003}"
     new "ルイズ：……わたしは答えをあげないもん。"
 
-    old "…Well, I don't know. What girls are thinking, and all that.{#sp91_s1742_002}"
+    old "…I-I have no idea what goes on in a girl's head.{#sp91_s1742_002}"
     new "サイト：……わ、分からないです。女の子が何を考えてるかなんて。"
 
-    old "You're just not trying to find out. Why don't you know?{#sp91_s1742_003}"
+    old "You don't even try, Saito. Why can't you understand?{#sp91_s1742_003}"
     new "ルイズ：サイトは知ろうとしていないだけ。どうして分からないの？"
 
     old "…Louise's whisper… right by my ear… She smells so good…{#sp91_s1743_002}"
     new "サイト：（……ルイズの囁きが……耳元で……。いい匂い……）"
 
-    old "Oh, the Wolf-san inside me is…{#sp91_s1743_003}"
+    old "Th-The wolf in me is starting to…{#sp91_s1743_003}"
     new "サイト：（お、俺の中の狼さんが……）"
 
-    old "Ufufu. What's wrong, Saito? Your face is all red.{#sp91_s1743_004}"
+    old "Hehe. What's wrong, Saito? You're bright red.{#sp91_s1743_004}"
     new "ルイズ：うふふ、どうしたのサイト？顔が真っ赤よ。"
 
     old "N-No way… Louise's lips right by my ear…?{#sp91_s1744_002}"
@@ -46558,64 +46558,64 @@ translate japanese strings:
     old "Hey, Saito. Are you listening?{#sp91_s1744_003}"
     new "ルイズ：ねえ、サイト。聞いてるの？"
 
-    old "H-Hah… I'm listening, I really am…{#sp91_s1744_004}"
+    old "Y-Yes… I'm listening, ma'am…{#sp91_s1744_004}"
     new "サイト：は、はひ……聞いておりますぅ……。"
 
     old "Then answer me properly.{#sp91_s1744_005}"
     new "ルイズ：じゃあ、ちゃんと返事をしなさい。"
 
-    old "U-Um… a little… Aren't you getting too close, mistress?{#sp91_s1744_006}"
+    old "U-Um… Aren't you a little too close, Mistress?{#sp91_s1744_006}"
     new "サイト：あ、あの……ちょっと……。近づきすぎてませんか、ご主人様？"
 
     old "…Could it be you don't like it?{#sp91_s1744_007}"
     new "ルイズ：……もしかして、イヤ？"
 
-    old "I-It's just a little hard to sit still, or something…{#sp91_s1744_008}"
+    old "I-It's just… It's making me a little nervous, that's all.{#sp91_s1744_008}"
     new "サイト：ちょ、ちょっと落ち着かないかな～～、なんて。"
 
     old "K-Kirche said that boys like it when you do this.{#sp91_s1744_010}"
     new "ルイズ：こ、こうすると男の子が喜ぶってキュルケが言ってたもん。"
 
-    old "…S-Saito, aren't you happy?{#sp91_s1744_012}"
+    old "…S-Saito, don't you like it?{#sp91_s1744_012}"
     new "ルイズ：……サ、サイトは嬉しくないの？"
 
-    old "Aah! Louise's cherry-blossom-pink lips on my ear…!{#sp91_s1744_013}"
+    old "Ah! Louise's soft pink lips are touching my ear…!{#sp91_s1744_013}"
     new "サイト：ああっ、耳にルイズの桜色の唇がぁ……。"
 
-    old "…I-I'm happy, but! My reason is at its limit!{#sp91_s1745_002}"
+    old "…I-I do, but… I'm barely holding it together!{#sp91_s1745_002}"
     new "サイト：……う、嬉しいけどぉ！り、理性の限界がぁっ！"
 
-    old "This is your punishment. Endure it properly."
+    old "This is your punishment. You'll just have to bear it."
     new "ルイズ：これはおしおきなの。ちゃんと耐えなさい。"
 
 
-    old "I-I'm not happy about this!{#sp91_s1746_002}"
+    old "I-I don't like it at all!{#sp91_s1746_002}"
     new "サイト：う、嬉しくなんてないぞっ！"
 
     old "…Hmph. What are you angry about?{#sp91_s1746_004}"
     new "ルイズ：……むっ、何を怒ってるのよ？"
 
-    old "I-I won't be seduced by Louise's charms, I tell you!{#sp91_s1746_005}"
+    old "I-I won't fall for your charms, Louise!{#sp91_s1746_005}"
     new "サイト：る、ルイズの色香になんて惑わされないんだからな！"
 
-    old "What was that… You're completely flustered. Honestly, you're so stubborn…{#sp91_s1746_007}"
+    old "Oh, really…? You're all flustered. Why can't you just admit it…?{#sp91_s1746_007}"
     new "ルイズ：なによ……。思いっきり動揺してるじゃない。もう、素直じゃないんだから……。"
 
 
 
-    old "But I can't hold back! My reason is at its limit!{#sp91_s1747_002}"
+    old "I-I can't take it! I'm about to lose control!{#sp91_s1747_002}"
     new "サイト：（が、我慢できないっ！理性の限界っ！）"
 
-    old "L-Louiseeee…!{#sp91_s1747_003}"
+    old "L-Louiiise!{#sp91_s1747_003}"
     new "サイト：（ルっ、ルイズぅぅっ！）"
 
-    old "What are you trying to turn around for, you stupid dog!{#sp91_s1747_004}"
+    old "Why are you trying to turn around, you stupid dog?!{#sp91_s1747_004}"
     new "ルイズ：何、振り向こうとしてるのよ、このバカ犬っ！"
 
-    old "K-Kyaaain!{#sp91_s1747_005}"
+    old "Y-Yelp!{#sp91_s1747_005}"
     new "サイト：き、きゃいーん！"
 
-    old "Honestly, really! …You're such a stupid dog.{#sp91_s1747_006}"
+    old "Oh, honestly! …You really are a stupid dog.{#sp91_s1747_006}"
     new "ルイズ：ホントにもうっ！……バカ犬なんだから。"
 
 
@@ -46635,19 +46635,19 @@ translate japanese strings:
     old "No, that's not the point!{#sp91_s1749_007}"
     new "サイト：いや、そういう問題じゃなくて！"
 
-    old "…Ufufu. You're flustered, aren't you?{#sp91_s1749_009}"
+    old "…Hehe. You're flustered, aren't you?{#sp91_s1749_009}"
     new "ルイズ：……うふふ、動揺してるんだ？"
 
     old "W-Where did you learn to do things like this?!{#sp91_s1750_002}"
     new "サイト：ど、どこでこんなこと覚えてくるんだよっ！"
 
-    old "W-What? Did it not feel good!?{#sp91_s1750_004}"
+    old "W-What? Didn't you like it?!{#sp91_s1750_004}"
     new "ルイズ：な、なによ。気持ちよくなかった！？"
 
     old "N-No! I mean, how should I put it…{#sp91_s1750_005}"
     new "サイト：い、いや！その、なんというか……。"
 
-    old "Hah, calm down! Stay calm!{#sp91_s1751_002}"
+    old "K-Keep calm! Stay calm!{#sp91_s1751_002}"
     new "サイト：（へ、平常心！平常心！）"
 
     old "…Hey, what's wrong, Saito? You've been so quiet. Did you hate it that much?{#sp91_s1751_003}"
@@ -46668,49 +46668,49 @@ translate japanese strings:
     old "…Nghh, she's so cute!{#sp91_s1752_004}"
     new "サイト：（……うっ、かわいいっ）"
 
-    old "Hey? Saito, aren't you… happy?{#sp91_s1752_005}"
+    old "Saito… Don't you like it?{#sp91_s1752_005}"
     new "ルイズ：ねえ？サイトは……うれしくないの？"
 
     old "U-Um…{#sp91_s1752_006}"
     new "サイト：え、ええと……。"
 
-    old "I-I'm happy. …Please continue.{#sp91_s1753_002}"
+    old "I-I do. …Please keep going.{#sp91_s1753_002}"
     new "サイト：う、うれしいです。……続けてください。"
 
     old "Ah… Mm.{#sp91_s1753_003}"
     new "ルイズ：あっ……うん。"
 
-    old "Honestly… I suppose I have no choice.{#sp91_s1753_004}"
+    old "Oh, what am I going to do with you?{#sp91_s1753_004}"
     new "ルイズ：もうっ、仕方ないんだからっ。"
 
-    old "Hey… like this?{#sp91_s1753_005}"
+    old "…Like this?{#sp91_s1753_005}"
     new "ルイズ：ねえ……こう？"
 
     old "Ah… Fwuh.{#sp91_s1753_006}"
     new "サイト：あ、ふぅっ。"
 
-    old "On the nape of your neck… how's this?{#sp91_s1753_007}"
+    old "How about this… on the back of your neck?{#sp91_s1753_007}"
     new "ルイズ：首筋に……こういうのはどうかしら？"
 
     old "Y-Yes. Mistress! More, do more!{#sp91_s1753_008}"
     new "サイト：い、いいです。ご主人様っ。それ、もっとっ！"
 
-    old "Ufufufu. I could get used to this…{#sp91_s1753_009}"
+    old "Hehehe. I could get used to this…{#sp91_s1753_009}"
     new "ルイズ：うふふふっ。癖になりそう……。"
 
     old "D-Don't get all lovey-dovey on me!{#sp91_s1754_002}"
     new "サイト：べ、ベタベタするんじゃない！"
 
-    old "…W-What was that? Getting angry all of a sudden.{#sp91_s1754_004}"
+    old "…W-What? Why are you suddenly so angry?{#sp91_s1754_004}"
     new "ルイズ：……な、なによ。いきなり怒り出して。"
 
-    old "W-When you do that… it causes all sorts of problems. Guys do!{#sp91_s1754_005}"
+    old "W-When you do that… it makes things difficult for a guy, you know!{#sp91_s1754_005}"
     new "サイト：そ、そんなふうにされると……、いろいろ困るんだよ。男の子はっ！"
 
-    old "Oh, come on. A little bit won't hurt. Ufufu.{#sp91_s1754_007}"
+    old "Oh, come on. A little won't hurt. Hehe.{#sp91_s1754_007}"
     new "ルイズ：もうっ、いいじゃない。少しぐらい。うふふっ。"
 
-    old "My reason is at its limit!{#sp91_s1755_002}"
+    old "I-I'm about to lose control!{#sp91_s1755_002}"
     new "サイト：り、理性の限界がぁっ！"
 
     old "…W-What are you thinking about?!{#sp91_s1755_004}"
@@ -46723,13 +46723,13 @@ translate japanese strings:
     old "N-No way… You got me all worked up and then this…?{#sp91_s1755_007}"
     new "サイト：そ、そんなぁ……。そ、その気にさせといてそれは……。"
 
-    old "…T-That 'worked up'… Honestly! What are you thinking?{#sp91_s1755_008}"
+    old "…G-Got you worked up…? Honestly! What are you thinking?!{#sp91_s1755_008}"
     new "ルイズ：……そ、その気って……もうっ！何を考えてるの？"
 
     old "Ugh… I'm sorry.{#sp91_s1755_009}"
     new "サイト：ううっ、すいません。"
 
-    old "Ufufu… Honestly, there's just no helping it…{#sp91_s1755_011}"
+    old "Hehe… What am I going to do with you…?{#sp91_s1755_011}"
     new "ルイズ：うふふ……。ホントに仕方ないんだから……。"
 
     old "This is bad! Really bad!{#sp91_s1757_002}"
@@ -46750,7 +46750,7 @@ translate japanese strings:
     old "My inner wolf is… running wild…{#sp91_s1758_003}"
     new "サイト：（お、俺の心の狼さんが……暴走を……）"
 
-    old "Hey, why do you keep rejecting me? Saito.{#sp91_s1758_004}"
+    old "Saito, why do you keep pushing me away?{#sp91_s1758_004}"
     new "ルイズ：ねぇ、なんでわたしのこと拒絶するの？サイト。"
 
     old "Ooh… s-so soft…{#sp91_s1759_002}"
@@ -46759,10 +46759,10 @@ translate japanese strings:
     old "Now, hold still…{#sp91_s1759_003}"
     new "ルイズ：ほら、じっとしてなさい……。"
 
-    old "Say, Saito… You don't hate me… do you?{#sp91_s1759_004}"
+    old "Say, Saito… You do like me… don't you?{#sp91_s1759_004}"
     new "ルイズ：ねぇ、サイト……。わたしのこと……嫌いじゃないわよね？"
 
-    old "…Y-Yeah. T-That's right, but…{#sp91_s1759_005}"
+    old "…Y-Yeah, I-I do, but…{#sp91_s1759_005}"
     new "サイト：……う、うん。そ、そうなんだけど……。"
 
     old "…Chomp.{#sp91_s1760_004}"
@@ -46801,13 +46801,13 @@ translate japanese strings:
     old "Hmm? So you like this? Nibble nibble.{#sp91_s1762_003}"
     new "ルイズ：ふぅん？こーゆーのがいいのね？はむはむ。"
 
-    old "…Louise… D-Don't!"
+    old "…Louise… Y-You can't…!"
     new "サイト：……ルイズっ……そ、そんな！"
 
-    old "Naughty children who don't look at their master get punished…{#sp91_s1762_008}"
+    old "This is what happens to naughty boys who ignore their mistress…{#sp91_s1762_008}"
     new "ルイズ：ご主人様のことを見てくれない悪い子にはおしおきなんだから……。"
 
-    old "Aah… M-Masterrrr!{#sp91_s1762_010}"
+    old "Aah… M-Mistress!{#sp91_s1762_010}"
     new "サイト：はうう……。ご、ご主人様～～っ！"
 
     old "M-More!?{#sp91_s1763_002}"
@@ -46823,26 +46823,26 @@ translate japanese strings:
     old "O-Oof!{#sp91_s1764_005}"
     new "サイト：ひ、ひぅっ。"
 
-    old "But her sleeping face really is cute. She's a noble lady, after all.{#sp91_s1765_002}"
+    old "She really is cute when she's asleep. A proper young noblewoman…{#sp91_s1765_002}"
     new "サイト：（でも、寝顔はホントかわいいよな。さすがは貴族のお嬢さま）"
 
-    old "Like a sleeping beauty from a fairy tale…{#sp91_s1765_003}"
+    old "Just like Sleeping Beauty in the fairy tale…{#sp91_s1765_003}"
     new "サイト：（おとぎ話の眠り姫みたいで……）"
 
     old "…{#sp91_s1765_004}"
     new "サイト：……。"
 
-    old "…Mm… su-su…"
+    old "…Mm… Zzz…"
     new "ルイズ：……んっ……スゥスゥ……。"
 
     old "This is bad… my heart's starting to race…"
     new "サイト：（やばい……ドキドキしてきたぞ……）"
 
-    old "T-This is bad, these wicked thoughts…{#sp91_s1766_002}"
+    old "Th-This is bad… I'm getting ideas I shouldn't…{#sp91_s1766_002}"
     new "サイト：（ま、まずい、よこしまな考えが……）"
 
 
-    old "Stop it! Me!{#sp91_s1766_004}"
+    old "G-Get a grip, Saito!{#sp91_s1766_004}"
     new "サイト：（や、やめるんだ！俺！）"
 
     old "…Squish… squish-squish…{#sp91_s1766_005}"
@@ -46886,19 +46886,19 @@ translate japanese strings:
     old "…I mustn't give in to temptation.{#sp91_s1769_002}"
     new "サイト：（……ゆ、誘惑に負けてはいけないよな）"
 
-    old "Staying stoic is a man's pride!{#sp91_s1769_003}"
+    old "A-A real man never lets on how hard it is!{#sp91_s1769_003}"
     new "サイト：（や、やせ我慢は男の美学なんだっ！）"
 
     old "…Mm… Saitooo…{#sp91_s1769_004}"
     new "ルイズ：……んっ……サイトぉ……。"
 
-    old "…Damn, don't you try to seduce me with that sleep-talk!{#sp91_s1769_005}"
+    old "…Damn it! D-Don't tempt me by saying my name in your sleep!{#sp91_s1769_005}"
     new "サイト：（……くっ、そ、そんな寝言で、お、俺を誘惑するんじゃない！）"
 
     old "I shall not yield to temptation!{#sp91_s1769_006}"
     new "サイト：（お、俺は誘惑には屈しないのであります！）"
 
-    old "…Stupid dog… su-su…{#sp91_s1769_007}"
+    old "…Stupid dog… Zzz…{#sp91_s1769_007}"
     new "ルイズ：……バカ犬……スゥスゥ……。"
 
     old "So, with that said — good night!{#sp91_s1769_008}"
@@ -46919,13 +46919,13 @@ translate japanese strings:
     old "…Coward…{#sp91_s1769_013}"
     new "ルイズ：……意気地なし……。"
 
-    old "…N-No, I said! Stop it, me!{#sp91_s1770_002}"
+    old "…N-No, Saito! Don't even think about it!{#sp91_s1770_002}"
     new "サイト：（……だ、駄目だって！俺！）"
 
     old "I-If Louise found out I did something like that…{#sp91_s1770_003}"
     new "サイト：（も、もし、そんなことをしたのがルイズにバレたら……）"
 
-    old "S-Stop itttt!{#sp91_s1770_004}"
+    old "S-Stooop!{#sp91_s1770_004}"
     new "サイト：（や、やめろぉぉぉっ！）"
 
     old "Pinching Louise's nose!{#sp91_s1770_005}"
@@ -46934,13 +46934,13 @@ translate japanese strings:
     old "…Eep…{#sp91_s1770_006}"
     new "ルイズ：……ひゅくっ……。"
 
-    old "C-Cute reaction… I-It's just her usual payback, that's all.{#sp91_s1770_007}"
+    old "Wh-What a cute sound… Th-That's payback for everything she puts me through!{#sp91_s1770_007}"
     new "サイト：（か、かわいい反応を……。い、いつもの仕返しだからな）"
 
     old "…Mm, mmm?{#sp91_s1770_008}"
     new "ルイズ：……んっ、んんんっ？"
 
-    old "T-Trouble!{#sp91_s1770_009}"
+    old "U-Uh-oh!{#sp91_s1770_009}"
     new "サイト：（ま、まずい！）"
 
     old "Mm… Saito…?{#sp91_s1770_010}"
@@ -46973,16 +46973,16 @@ translate japanese strings:
     old "…Saito, quiet! Mumble mumble…{#sp91_s1771_005}"
     new "ルイズ：……サイト、うるさい！むにゃむにゃ……。"
 
-    old "…G-Gah!! A critical hit to my awesomeness! Or rather, a crushing blow!{#sp91_s1771_006}"
+    old "…G-Gah! A critical hit to my manhood! Make that a crushing blow!{#sp91_s1771_006}"
     new "サイト：（……ぐ、ぐぉぉぉっ！！俺の偉大なところにクリティカルヒット！というか痛恨の一撃！）"
 
-    old "W-What are you doing! Louise!{#sp91_s1771_007}"
+    old "W-What the hell are you doing, Louise?!{#sp91_s1771_007}"
     new "サイト：（な、何しやがる！ルイズ！）"
 
     old "…Stupid dog! Mumble mumble…{#sp91_s1771_008}"
     new "ルイズ：……バカ犬！むにゃむにゃ……。"
 
-    old "Phew… …N-No, maybe I should be glad?{#sp91_s1771_009}"
+    old "Oh, man… W-Wait, maybe she actually saved me…?{#sp91_s1771_009}"
     new "サイト：（はあ、もう……。……い、いや、助かったというべきかな？）"
 
     old "Good night, Louise.{#sp91_s1771_010}"
@@ -46994,298 +46994,298 @@ translate japanese strings:
     old "…Mm, good night, Saito.{#sp91_s1771_012}"
     new "ルイズ：……ん、おやすみ。サイト。"
 
-    old "……B-But, it's fine, really……?{#sp91_s1773_002}"
+    old "…S-Sure, I don't mind…{#sp91_s1773_002}"
     new "サイト：……べ、別にいいけど？"
 
-    old "……Is that so? Then……{#sp91_s1773_003}"
+    old "…Is that so? Then…{#sp91_s1773_003}"
     new "ルイズ：……そう？じゃあ……。"
 
-    old "W-Wait! You want me to be your arm pillow……?{#sp91_s1774_002}"
+    old "W-Wait! You want to rest your head on my arm…?{#sp91_s1774_002}"
     new "サイト：ちょ、ちょっと！腕枕って……。"
 
-    old "……Are you sure?{#sp91_s1774_003}"
+    old "…Are you sure?{#sp91_s1774_003}"
     new "サイト：……いいの？"
 
-    old "Come on, I'm telling you to do it.{#sp91_s1774_004}"
+    old "Well, I'm the one asking, aren't I?{#sp91_s1774_004}"
     new "ルイズ：もう、わたしがしてって言ってるのよ。"
 
-    old "E-Er…… Understood.{#sp91_s1774_005}"
+    old "E-Er… Understood.{#sp91_s1774_005}"
     new "サイト：え、ええと……了解です。"
 
     old "N-No, I can't!{#sp91_s1775_002}"
     new "サイト：ダ、ダメだって！"
 
-    old "……Honestly, why?{#sp91_s1775_003}"
+    old "…Honestly, why?{#sp91_s1775_003}"
     new "ルイズ：……もうっ、なんで？"
 
-    old "……I might not be able to hold back anymore.{#sp91_s1775_004}"
+    old "…I might not be able to hold back anymore.{#sp91_s1775_004}"
     new "サイト：……我慢できなくなるかもしれないし。"
 
     old "Hold back? From what?{#sp91_s1775_005}"
     new "ルイズ：我慢って？何を？"
 
-    old "E-Er…… It's nothing.{#sp91_s1775_006}"
+    old "E-Er… It's nothing.{#sp91_s1775_006}"
     new "サイト：え、ええと……。なんでもない。"
 
     old "I-It's fine. I don't mind at all.{#sp91_s1775_007}"
     new "ルイズ：い、いいわよ。別に気にしないから。"
 
-    old "……Eh? Are you sure it's okay?{#sp91_s1775_008}"
+    old "…Eh? Are you sure it's okay?{#sp91_s1775_008}"
     new "サイト：……え？い、いいの？"
 
-    old "H-It's not some weird meaning! I mean that I trust you!{#sp91_s1775_009}"
+    old "D-Don't get the wrong idea! I just mean I trust you!{#sp91_s1775_009}"
     new "ルイズ：へ、変な意味じゃないわよ？信じてるからって意味よ！"
 
     old "I-Is this okay?{#sp91_s1776_004}"
     new "サイト：こ、これでいい？"
 
-    old "……Saito, you're so warm.{#sp91_s1776_005}"
+    old "…Saito, you're so warm.{#sp91_s1776_005}"
     new "ルイズ：……サイトの体、暖かいね。"
 
     old "R-Really?{#sp91_s1776_006}"
     new "サイト：そ、そう？"
 
-    old "Mm……{#sp91_s1776_007}"
+    old "Mm…{#sp91_s1776_007}"
     new "ルイズ：うん……。"
 
-    old "When I put my ear against your arm like this, I feel so at ease…… so soft……{#sp91_s1776_008}"
+    old "When I rest my head on your arm like this, I feel so peaceful… *yawn*{#sp91_s1776_008}"
     new "ルイズ：こうやってサイトの腕に耳を当ててると、なんだかすごく落ち着くの……フワ……。"
 
-    old "Um, that's…… an honor.{#sp91_s1776_009}"
+    old "Um, that's… an honor.{#sp91_s1776_009}"
     new "サイト：ええと、その……光栄です。"
 
-    old "I'm getting sleepy……{#sp91_s1776_010}"
+    old "I'm getting sleepy…{#sp91_s1776_010}"
     new "ルイズ：なんだか眠くなっちゃった……。"
 
-    old "I feel like Louise is the warmer one, though……{#sp91_s1776_011}"
+    old "I think you're the warmer one, Louise…{#sp91_s1776_011}"
     new "サイト：俺はルイズの体の方が暖かく感じるけど……。"
 
-    old "Come on…… not Louise…… It's…… Master…… right……? Su-su……{#sp91_s1776_012}"
+    old "Honestly… It's not Louise… It's… Mistress… remember…? Zzz…{#sp91_s1776_012}"
     new "ルイズ：もう……ルイズじゃなくて……。……ご主人様……でしょ……。スゥスゥ……。"
 
-    old "……U-Um? Louise?{#sp91_s1776_013}"
+    old "…U-Um? Louise?{#sp91_s1776_013}"
     new "サイト：……あ、あの？ルイズ？"
 
-    old "……Haa, she really does as she pleases.{#sp91_s1776_019}"
+    old "…Man, she just does whatever she wants.{#sp91_s1776_019}"
     new "サイト：（……はぁ、まったく勝手だよな）"
 
-    old "But having a girl's weight in my arms…… isn't bad at all.{#sp91_s1776_020}"
+    old "Still, holding a girl in my arms like this… feels pretty good.{#sp91_s1776_020}"
     new "サイト：（でも、自分の腕の中に女の子の重さがあるのって……悪くないよな）"
 
     old "……… …… …"
     new "null：………。……。…。"
 
-    old "……Su-su.{#sp91_s1776_022}"
+    old "…Zzz…{#sp91_s1776_022}"
     new "ルイズ：……スゥスゥ。"
 
-    old "(……Guhhh, i-it's gone numb! ……Ugh, I can't feel my arm.) / Gently, take it out…… / Endure it, endure it! / Wake Louise up……{#sp91_s1776_023}"
+    old "…Gah, i-it's gone numb! I can't feel my arm!{#sp91_s1776_023}"
     new "サイト：（……ぐぉぉぉ、し、痺れた！……う、腕の感覚がない）"
 
-    old "……G-Gently, I slide my arm out from under Louise's head{#sp91_s1777_002}"
+    old "…E-Easy now… Just slip my arm out from under Louise's head…{#sp91_s1777_002}"
     new "サイト：（……そ、そおっとルイズの頭の下から腕を抜いて）"
 
-    old "……Mm…… No, Saito……{#sp91_s1777_003}"
+    old "…Mm… No, Saito…{#sp91_s1777_003}"
     new "ルイズ：……んっ……ダメっ、サイト……。"
 
     old "Ugh, she clung onto me!{#sp91_s1777_004}"
     new "サイト：（うっ、しがみついてこられた！）"
 
-    old "……I don't want you to go……{#sp91_s1777_005}"
+    old "…I don't want you to go…{#sp91_s1777_005}"
     new "ルイズ：……い、行っちゃヤダ……。"
 
     old "Sleep talking?"
     new "サイト：（寝言？）"
 
-    old "Yes, yes, it's fine…… I'm not going anywhere.{#sp91_s1777_007}"
+    old "Yes, yes, it's fine… I'm not going anywhere.{#sp91_s1777_007}"
     new "サイト：はいはい、大丈夫……。どこにも行かないよ。"
 
-    old "……Mm, promise me…… Su-su.{#sp91_s1777_008}"
+    old "…Mm… Promise me… Zzz…{#sp91_s1777_008}"
     new "ルイズ：……んっ、約束よ……スゥスゥ。"
 
-    old "Haa, I guess there's no help for it even if it's numb.{#sp91_s1777_009}"
+    old "Well, I guess I'll have to live with a numb arm.{#sp91_s1777_009}"
     new "サイト：（はぁ、痺れても仕方ないか）"
 
-    old "……What a cute sleeping face."
+    old "…You're so cute when you're asleep."
     new "サイト：……かわいい寝顔だな。"
 
-    old "If it was always like this, it'd be so cute……{#sp91_s1777_011}"
+    old "If only she were this sweet all the time…{#sp91_s1777_011}"
     new "サイト：（いつもこんな感じだったら、かわいくていいのになぁ）"
 
 
-    old "T-This numbness is a wound of a man's honor!{#sp91_s1778_003}"
+    old "A-A numb arm is a badge of honor for a man!{#sp91_s1778_003}"
     new "サイト：（こ、このしびれは男の名誉の負傷なのだ！）"
 
-    old "……Mm, Saito…… Su-su."
+    old "…Mm, Saito… Zzz…"
     new "ルイズ：……んっ、サイト……スゥスゥ。"
 
 
-    old "……Ugh, I'll endure it! That's what I should do, right!{#sp91_s1778_006}"
+    old "…Ugh, fine, I'll put up with it! Happy now?!{#sp91_s1778_006}"
     new "サイト：……ううっ、我慢するよ！すればいいんだろ！"
 
-    old "Haa, I guess there's no help for it even if it's numb……{#sp91_s1778_007}"
+    old "Well, I guess I'll have to live with a numb arm…{#sp91_s1778_007}"
     new "サイト：（はぁ、痺れても仕方ないか……）"
 
     old "H-Hey, wake up! Louise!{#sp91_s1779_002}"
     new "サイト：ちょ、ちょっと、起きろ！ルイズ！"
 
-    old "……Noisy, stupid dog…… Su-su.{#sp91_s1779_003}"
+    old "…Quiet, stupid dog… Zzz…{#sp91_s1779_003}"
     new "ルイズ：……うるさい、バカ犬……スゥスゥ。"
 
-    old "……She won't wake up.{#sp91_s1779_004}"
+    old "…She won't wake up.{#sp91_s1779_004}"
     new "サイト：（……起きてくれないよ）"
 
 
-    old "Sleep talking? Am I in her dream……?{#sp91_s1779_006}"
+    old "Sleep talking? Am I in her dream…?{#sp91_s1779_006}"
     new "サイト：（寝言？夢に俺が出てるのか……）"
 
-    old "……Mm, hehe……{#sp91_s1779_007}"
+    old "…Mm, hehe…{#sp91_s1779_007}"
     new "ルイズ：……んっ、ふふ……。"
 
-    old "Any guy who'd wake a girl with a face like this…… isn't a man.{#sp91_s1779_008}"
+    old "What kind of man would wake a girl when she's sleeping so sweetly…?{#sp91_s1779_008}"
     new "サイト：（こんな寝顔をしてる女の子を起こそうなんて奴は、男じゃないよな……）"
 
-    old "Haa, I'll just put up with it. Good night, Louise……{#sp91_s1779_009}"
+    old "Haa, I'll just put up with it. Good night, Louise…{#sp91_s1779_009}"
     new "サイト：（はぁ、我慢するか。おやすみ、ルイズ……）"
 
-    old "W-What can I say……{#sp91_s1781_002}"
+    old "W-Well, how do I put this…{#sp91_s1781_002}"
     new "サイト：な、なんというか……。"
 
-    old "Girls are so warm and soft…… That's what I was thinking.{#sp91_s1781_003}"
+    old "Girls are so warm and soft… That's what I was thinking.{#sp91_s1781_003}"
     new "サイト：女の子って暖かくてやわらかいなあ……。って思って。"
 
     old "I-Idiot! What are you thinking!{#sp91_s1781_004}"
     new "ルイズ：ば、馬鹿っ！なに考えてるのよ！"
 
-    old "I-It can't be helped! I really did think that!{#sp91_s1781_005}"
+    old "I-I can't help it! That's what came to mind!{#sp91_s1781_005}"
     new "サイト：し、仕方ないだろ！ホントにそう思っちゃったんだから！"
 
-    old "……Girls are mysterious, aren't they?{#sp91_s1781_006}"
+    old "…Girls are mysterious, aren't they?{#sp91_s1781_006}"
     new "サイト：……女の子って不思議だよな。"
 
-    old "……Really? From a girl's point of view, boys are far more mysterious creatures.{#sp91_s1781_007}"
+    old "…Really? From a girl's point of view, boys are far more mysterious creatures.{#sp91_s1781_007}"
     new "ルイズ：……そう？女の子にしてみたら、男の子のほうがよっぽど不思議な生きものよ。"
 
-    old "……After all, you're so small.{#sp91_s1782_002}"
+    old "…You really are small, though.{#sp91_s1782_002}"
     new "サイト：……やっぱり、ちいさいよなぁ。"
 
-    old "……W-What are you talking about?{#sp91_s1782_003}"
+    old "…W-What are you talking about?{#sp91_s1782_003}"
     new "ルイズ：……な、なんの話かしら？"
 
     old "N-No, it's nothing.{#sp91_s1782_004}"
     new "サイト：い、いや、なんでもないです。"
 
-    old "S-Stupid dog…… What about me, and who did you compare me to? Say it.{#sp91_s1782_005}"
+    old "S-Stupid dog… What part of me are you comparing to someone else? And to whom? Out with it!{#sp91_s1782_005}"
     new "ルイズ：バ、バカ犬……。わたしのどこについて、誰と比べたの？言ってみなさい。"
 
-    old "……I-I'm sorry.{#sp91_s1782_006}"
+    old "…I-I'm sorry.{#sp91_s1782_006}"
     new "サイト：……す、すいましぇん。"
 
-    old "……I was talking about your height and build.{#sp91_s1782_007}"
+    old "…I was talking about your height and build.{#sp91_s1782_007}"
     new "サイト：……背とか体つきの話です。"
 
-    old "……Eh? O-Oh, that's what you meant. I-I thought……{#sp91_s1782_008}"
+    old "…Eh? O-Oh, that's what you meant. I-I thought…{#sp91_s1782_008}"
     new "ルイズ：……へ？あ、ああ、そうだったの。て、てっきり……。"
 
-    old "……She really is self-conscious about her chest.{#sp91_s1782_009}"
+    old "…She really is self-conscious about her chest.{#sp91_s1782_009}"
     new "サイト：（……やっぱりムネのこと、気にしてるんだ）"
 
-    old "But hang in there, Louise.{#sp91_s1782_010}"
+    old "H-Hang in there, Louise.{#sp91_s1782_010}"
     new "サイト：（が、頑張るんだぞ。ルイズ）"
 
-    old "Ahaha, ha…… It's nothing.{#sp91_s1783_002}"
+    old "Ahaha, ha… It's nothing.{#sp91_s1783_002}"
     new "サイト：あはは、は……なんでもないです。"
 
-    old "……Y-You were making fun of me somehow, weren't you?{#sp91_s1783_003}"
+    old "…Y-You were making fun of me somehow, weren't you?{#sp91_s1783_003}"
     new "ルイズ：……き、きっと、わたしのことをなにか馬鹿にしてたんでしょ？"
 
-    old "H-Her persecution complex! ……Louise has way too much of an inferiority complex.{#sp91_s1783_004}"
+    old "S-She's imagining things! …Man, Louise is way too self-conscious.{#sp91_s1783_004}"
     new "サイト：（ひ、被害妄想だって！……ルイズの奴、コンプレックスが強すぎだ）"
 
-    old "R-Really, really! I was just thinking how cute Louise is, that's all.{#sp91_s1783_005}"
+    old "H-Honest! I was just thinking how cute you are, Louise. That's all.{#sp91_s1783_005}"
     new "サイト：ほ、ホントホント！ルイズかわいいなあ、とかそんなことだよ。"
 
-    old "……Really?{#sp91_s1783_006}"
+    old "…Really?{#sp91_s1783_006}"
     new "ルイズ：……ホント？"
 
     old "Do you really think I'm cute, Saito?{#sp91_s1783_007}"
     new "ルイズ：ホントに、サイトはわたしのことをかわいいって思ってくれてるの？"
 
-    old "O-Of course! My master is an incredibly cute girl!{#sp91_s1783_008}"
+    old "O-Of course! My mistress is absolutely adorable!{#sp91_s1783_008}"
     new "サイト：も、もちろんだって！俺のご主人様は、メチャかわいい女の子だって！"
 
-    old "Ufufu, thank you.{#sp91_s1783_009}"
+    old "Hehe, thanks.{#sp91_s1783_009}"
     new "ルイズ：うふふ、ありがと。"
 
-    old "……So, um.{#sp91_s1784_002}"
+    old "…So, um.{#sp91_s1784_002}"
     new "サイト：……それで、その。"
 
-    old "I want you to move a little farther away…… or something.{#sp91_s1784_003}"
+    old "I was hoping you'd move over a little…{#sp91_s1784_003}"
     new "サイト：もう少し離れてほしいなあ……って。"
 
-    old "……No!{#sp91_s1784_004}"
+    old "…No!{#sp91_s1784_004}"
     new "ルイズ：……イヤ！"
 
-    old "G-Gah! That's too much……{#sp91_s1784_006}"
+    old "W-What?! Come on…{#sp91_s1784_006}"
     new "サイト：は、はうっっ！そんなぁ……。"
 
     old "T-This is a punishment, okay!{#sp91_s1784_007}"
     new "ルイズ：こ、これは罰なんだもん！"
 
-    old "……This slow torture is too cruel~~!{#sp91_s1785_002}"
+    old "…Making me suffer like this is just plain cruel!{#sp91_s1785_002}"
     new "サイト：……生殺しなんて酷すぎるって～～！"
 
-    old "It's cruel, that's why it's a punishment!{#sp91_s1785_003}"
+    old "That's what makes it a punishment!{#sp91_s1785_003}"
     new "ルイズ：酷いから罰になるんだもん！"
 
-    old "……I'll keep this up until Saito properly reflects!{#sp91_s1785_004}"
+    old "…I'll keep this up until you're really sorry!{#sp91_s1785_004}"
     new "ルイズ：……サイトがちゃんと反省するまでこうするんだから！"
 
-    old "H-Hugh~~!{#sp91_s1785_006}"
+    old "G-Gah!{#sp91_s1785_006}"
     new "サイト：は、はうっ～～っ！"
 
-    old "P-Please forgive me~~.{#sp91_s1785_007}"
+    old "P-Please, have mercy…{#sp91_s1785_007}"
     new "サイト：か、勘弁してください～～。"
 
-    old "……I'm going to lose it here!{#sp91_s1785_008}"
+    old "…I'm going to lose it here!{#sp91_s1785_008}"
     new "サイト：……俺、どうにかなっちゃいますって！"
 
-    old "Ufufu…… Good night, Saito.{#sp91_s1785_009}"
+    old "Hehe… Good night, Saito.{#sp91_s1785_009}"
     new "ルイズ：うふふ……おやすみ、サイト。"
 
-    old "……If you do anything strange, I won't…… forgive you…… okay……{#sp91_s1785_010}"
+    old "…If you try anything funny, I won't… forgive you… got it…?{#sp91_s1785_010}"
     new "ルイズ：……もし、変なことなんてしたら、許さ……ないんだから……ね……。"
 
-    old "I-If you come at me, what am I supposed to do?{#sp91_s1786_002}"
+    old "W-What if I make a move on you?{#sp91_s1786_002}"
     new "サイト：お、襲われたらどうするんだよ。"
 
-    old "……You'd attack me?{#sp91_s1786_003}"
+    old "…Would you really do that to me?{#sp91_s1786_003}"
     new "ルイズ：……わたしを、襲っちゃうの？"
 
-    old "I wouldn't! I swear I'd never attack you……{#sp91_s1786_004}"
+    old "No! I swear I'd never do that! But…{#sp91_s1786_004}"
     new "サイト：襲わない！誓って絶対に襲わないけど……。"
 
-    old "I mean, I'm…… a stupid dog…… After all, I'm not confident.{#sp91_s1786_005}"
+    old "Well, I'm… a stupid dog, you know… I'm not so sure I can trust myself.{#sp91_s1786_005}"
     new "サイト：その、ボク……バカ犬だし……。やっぱり、自信が。"
 
-    old "……You do care about me, Saito.{#sp91_s1786_006}"
+    old "…You do care about me, Saito.{#sp91_s1786_006}"
     new "ルイズ：……サイトはわたしのこと大事に思ってくれてるのね。"
 
-    old "……Then I'll trust you, Saito.{#sp91_s1786_007}"
+    old "…Then I'll trust you, Saito.{#sp91_s1786_007}"
     new "ルイズ：……なら、わたしはサイトを信じるわ。"
 
-    old "W-Wait! That's why I said don't trust me so easily!{#sp91_s1786_008}"
+    old "W-Wait! I just told you not to trust me so easily!{#sp91_s1786_008}"
     new "サイト：ま、まって！だから簡単に信じないでって！"
 
     old "I'm the one who ends up having to endure it!{#sp91_s1786_009}"
     new "サイト：耐えるハメになるのは俺なんだって！"
 
-    old "……Su.{#sp91_s1786_010}"
+    old "…Zzz…{#sp91_s1786_010}"
     new "ルイズ：……すぅ。"
 
-    old "……Hey, don't sleep! Don't fall asleep! Hey!{#sp91_s1786_011}"
+    old "…Hey, don't sleep! Don't fall asleep! Hey!{#sp91_s1786_011}"
     new "サイト：……ね、寝るな！寝ないで！ちょっと！"
 
-    old "……Noisy. Stupid dog.{#sp91_s1786_012}"
+    old "…Quiet, stupid dog.{#sp91_s1786_012}"
     new "ルイズ：……うるさい。バカ犬。"
 
     old "…P-Punishment? Is this a punishment?{#sp91_s1787_002}"
@@ -47303,7 +47303,7 @@ translate japanese strings:
     old "…{#sp91_s1787_006}"
     new "サイト：……。"
 
-    old "W-Well, see you then… …Good night, Saito.{#sp91_s1787_007}"
+    old "W-Well, then… Good night, Saito.{#sp91_s1787_007}"
     new "ルイズ：じゃ、じゃあね……。……おやすみ。サイト。"
 
     old "Y-Yes… I-I understand.{#sp91_s1787_008}"
@@ -47327,7 +47327,7 @@ translate japanese strings:
     old "N-No wayyy!{#sp91_s1789_007}"
     new "サイト：そ、そんな～～っ！"
 
-    old "You're a boy, aren't you?! Then carry yourself with confidence!{#sp91_s1789_008}"
+    old "You're a man, aren't you? Stand tall!{#sp91_s1789_008}"
     new "ルイズ：男の子なんでしょ！堂々としてなさいっ！"
 
     old "I'm glad to hear that… but…{#sp91_s1790_002}"
@@ -47339,13 +47339,13 @@ translate japanese strings:
     old "N-No, wait a moment!{#sp91_s1790_004}"
     new "サイト：い、いや、ちょっと待って！"
 
-    old "I-It's not just that showing it is embarrassing… I need to prepare myself mentally… you know?{#sp91_s1790_005}"
+    old "I-I'm embarrassed to let you see me like this… I need time to work up the nerve, you know?{#sp91_s1790_005}"
     new "サイト：み、見せるのは恥ずかしいというか……、心の準備というものが……ほら？"
 
     old "W-What are you thinking about?!{#sp91_s1790_006}"
     new "ルイズ：な、何を考えてるのよ！"
 
-    old "You're a boy, right?! Act boldly!{#sp91_s1790_007}"
+    old "You're a man, aren't you? Stand tall!{#sp91_s1790_007}"
     new "ルイズ：男の子でしょ！堂々としなさいっ！"
 
     old "Yes…{#sp91_s1790_008}"
@@ -47354,7 +47354,7 @@ translate japanese strings:
     old "…T-Then, please. Go ahead.{#sp91_s1791_002}"
     new "サイト：……そ、それじゃお願いします。"
 
-    old "…Y-Yes, it's fine!{#sp91_s1791_003}"
+    old "…O-Of course!{#sp91_s1791_003}"
     new "ルイズ：……え、ええ、いいわよ！"
 
     old "…{#sp91_s1791_004}"
@@ -47375,11 +47375,11 @@ translate japanese strings:
     old "B-Because…{#sp91_s1792_003}"
     new "サイト：だ、だって……。"
 
-    old "A master washing her silly dog — what's strange about that?! Don't you go thinking weird things, you hear?!{#sp91_s1792_004}"
+    old "What's so strange about a mistress giving her stupid dog a bath?! Don't get any funny ideas!{#sp91_s1792_004}"
     new "ルイズ：飼い主がバカ犬を洗ってあげるのに、なんの不思議があるっていうのよっ！変なこと考えちゃダメなんだからね！"
 
 
-    old "…Honestly, what a needlessly broad back.{#sp91_s1792_009}"
+    old "…Honestly, does your back have to be so broad?{#sp91_s1792_009}"
     new "ルイズ：……ま、まったく、無駄に広い背中ね。"
 
     old "…A-A bit surprising, actually.{#sp91_s1792_010}"
@@ -47388,13 +47388,13 @@ translate japanese strings:
     old "…{#sp91_s1792_011}"
     new "サイト：……。"
 
-    old "…Why the heck am I in this situation?{#sp91_s1792_012}"
+    old "…H-How the heck did I get myself into this?{#sp91_s1792_012}"
     new "サイト：（……な、なんで俺はこんなことになってるんだよ？）"
 
     old "…{#sp91_s1792_013}"
     new "ルイズ：……。"
 
-    old "…A-Are you listening? You're hard to wash like this! You should be ashamed!{#sp91_s1792_014}"
+    old "…A-Are you listening? It's hard to scrub a back this big! You should be ashamed of yourself!{#sp91_s1792_014}"
     new "ルイズ：……き、聞いてるの？洗いにくいわよ。反省しなさい！"
 
     old "W-What does she want me to do?!{#sp91_s1792_015}"
@@ -47403,7 +47403,7 @@ translate japanese strings:
     old "…H-How's this? Like this?{#sp91_s1792_016}"
     new "ルイズ：……ど、どう？こんな感じ？"
 
-    old "Ahh~… a little harder might be good, actually?{#sp91_s1792_017}"
+    old "Ahh… Could you scrub a little harder?{#sp91_s1792_017}"
     new "サイト：あ～～、もう少し強くてもいいかな？"
 
     old "…U-Um, like this?{#sp91_s1792_018}"
@@ -47412,16 +47412,16 @@ translate japanese strings:
     old "Gwah! T-That's…{#sp91_s1792_028}"
     new "サイト：（ぐわっ！そ、それは……）"
 
-    old "Like this! Ufufu…{#sp91_s1792_029}"
+    old "Like this! Hehe…{#sp91_s1792_029}"
     new "ルイズ：こうね！うふふ……。"
 
-    old "…Guh! That was way too much force!{#sp91_s1792_039}"
+    old "…Ouch! That's way too hard!{#sp91_s1792_039}"
     new "サイト：（……ぐはっ、そいつは力を入れすぎ！）"
 
-    old "…U-Um. It might hurt a little?{#sp91_s1793_002}"
+    old "…Um… Th-That kind of hurts, you know?{#sp91_s1793_002}"
     new "サイト：……あの。ちょ、ちょっと痛いかも？"
 
-    old "K-Kyaa!{#sp91_s1793_003}"
+    old "E-Eek!{#sp91_s1793_003}"
     new "ルイズ：き、きゃあっ！"
 
     old "…D-Don't turn around! J-Just be quiet and let me wash you! I'm making you nice and clean!{#sp91_s1793_005}"
@@ -47436,7 +47436,7 @@ translate japanese strings:
     old "G-Guaaaaaah!{#sp91_s1793_017}"
     new "サイト：ぐ、ぐあぁぁぁーーーーーっ！"
 
-    old "She's washing me so earnestly like this… I've got to endure! Endure!{#sp91_s1794_002}"
+    old "She's trying so hard… J-Just grin and bear it! Hang in there!{#sp91_s1794_002}"
     new "サイト：（こんな一生懸命に洗ってくれてるんだし、が、我慢！我慢！）"
 
     old "…Oh? Still too weak?{#sp91_s1794_003}"
@@ -47454,7 +47454,7 @@ translate japanese strings:
     old "Here, here…{#sp91_s1794_007}"
     new "ルイズ：ほらほら……。"
 
-    old "G-Ginyaaaah!"
+    old "Y-Yaaagh!"
     new "サイト：ギ、ギニャャーーーっ！"
 
     old "U-Um, then let's switch places…{#sp91_s1795_002}"
@@ -47463,10 +47463,10 @@ translate japanese strings:
     old "Huh? Switch?{#sp91_s1795_003}"
     new "ルイズ：へ？交代って？"
 
-    old "…No, I mean, it's not right that only I get this. Louise's back too…{#sp91_s1795_004}"
+    old "…Well, it's only fair I return the favor. Let me wash your back too, Louise…{#sp91_s1795_004}"
     new "サイト：……いや、ほら、俺ばかりでも悪いし。ルイズの背中も……。"
 
-    old "W-Why would it turn out like that?!{#sp91_s1795_006}"
+    old "W-Where did you get that idea?!{#sp91_s1795_006}"
     new "ルイズ：な、なんでそうなるのよ！"
 
     old "J-Just shut up and let me wash you!{#sp91_s1795_007}"
@@ -47479,28 +47479,28 @@ translate japanese strings:
     old "You're all clean now, right?!{#sp91_s1796_003}"
     new "ルイズ：これできれいになったでしょ！"
 
-    old "…Kyuu.{#sp91_s1796_004}"
+    old "…Ugh…{#sp91_s1796_004}"
     new "サイト：……きゅう。"
 
-    old "…Honestly, you're such a mess!{#sp91_s1796_006}"
+    old "…Honestly, you're such a lightweight!{#sp91_s1796_006}"
     new "ルイズ：……もうっ、だらしないわね！"
 
     old "There's no way I could calm down!{#sp91_s1797_002}"
     new "サイト：（落ち着けるはずないだろ！）"
 
-    old "…After all, a bath is something you're supposed to relax in, I really think so.{#sp91_s1797_003}"
+    old "…I've always thought the whole point of a bath was to relax.{#sp91_s1797_003}"
     new "サイト：（……やっぱり、お風呂ってのはさ、のんびり入るもんなんだと思うんですよ）"
 
-    old "…Wash away the day's grime in one go, soak in the hot water until you're all wrinkled, and loosen up body and soul.{#sp91_s1797_004}"
+    old "…Rinse off the day's grime, then soak in the hot water till you go limp and all your cares melt away.{#sp91_s1797_004}"
     new "サイト：（……一日の垢をザァーっと落としてね。くてくてになるまでお湯に浸かって、体と心をほぐす）"
 
-    old "And then, a cold glass of milk after the bath. Ah, I'm glad I was born in Japan. I'll do my best again tomorrow! — that's what I was thinking.{#sp91_s1797_005}"
+    old "And afterward, a glass of cold milk. That's when you think, 'Man, am I glad I was born in Japan! Tomorrow I'll give it my all again!'{#sp91_s1797_005}"
     new "サイト：（そして、風呂上りに飲む一杯の冷たい牛乳。ああ、日本に生まれて良かった。明日も頑張ろう！　と）"
 
     old "…And yet!{#sp91_s1797_006}"
     new "サイト：……それが！"
 
-    old "Why did this turn into some event that tests a man's worth?!{#sp91_s1797_007}"
+    old "How did taking a bath turn into a test of my manhood?!{#sp91_s1797_007}"
     new "サイト：なんでこんな男の価値が試されるイベントになってるんだよ！"
 
     old "…Got a complaint?{#sp91_s1797_009}"
@@ -47509,49 +47509,49 @@ translate japanese strings:
     old "Honestly, I'm scared…{#sp91_s1798_002}"
     new "サイト：（正直、怖いよ……）"
 
-    old "That Louise doing something like this for me… impossible!{#sp91_s1798_003}"
+    old "Louise, of all people, doing me a favor like this… No way!{#sp91_s1798_003}"
     new "サイト：（あのルイズがこんなサービスをしてくれるなんて……ありえない！）"
 
     old "…I don't understand it at all. Really.{#sp91_s1798_004}"
     new "サイト：（……ワケ分かんないですよ。ホント）"
 
-    old "…That'd be terrible if another girl found out.{#sp91_s1798_005}"
+    old "…If any of the other girls found out, I'd be in trouble.{#sp91_s1798_005}"
     new "サイト：（……もし他の女の子とかにバレたりしたら大変だよな）"
 
     old "…You're thinking something rude, aren't you.{#sp91_s1798_006}"
     new "ルイズ：……なにか失礼なコト考えてるわね。"
 
-    old "…Like the dancing fool and the watching fool — or something.{#sp91_s1799_002}"
+    old "…What was that saying? Might as well dance and be a fool…{#sp91_s1799_002}"
     new "サイト：（……踊るアホウに、なんとやら）"
 
-    old "I'm so happy, so happy… I just have to dance! Me, I mean!{#sp91_s1799_003}"
+    old "I'm so excited I could dance… In fact, I think I will!{#sp91_s1799_003}"
     new "サイト：（楽しみで楽しみで……。こう、踊っちゃうよ。俺は！）"
 
-    old "Fufu, fufufufufu…{#sp91_s1799_004}"
+    old "Heh, heh heh heh…{#sp91_s1799_004}"
     new "サイト：ふふ、ふふふふふ……。"
 
-    old "…Are you okay, suddenly breaking into a grin and starting to dance?{#sp91_s1799_006}"
+    old "…Are you all right? You just started grinning and dancing out of nowhere.{#sp91_s1799_006}"
     new "ルイズ：……突然、ニヤけた顔をして踊り出すなんて大丈夫？"
 
     old "I've been watching you a while now… What are you muttering about?{#sp91_s1800_003}"
     new "ルイズ：さっきから見ていれば……。何をぶつぶつ言ってるの？"
 
-    old "N-Nothing at all, I tell you…{#sp91_s1800_004}"
+    old "N-Nothing! Wait…{#sp91_s1800_004}"
     new "サイト：な、なんでもないでしゅ……って。"
 
-    old "Now that I think of it… that swimsuit?{#sp91_s1800_005}"
+    old "Come to think of it, wh-what's with that swimsuit?{#sp91_s1800_005}"
     new "サイト：そういえば、そ、その水着は？"
 
-    old "Eh, this? Haruna told me it's the kind of swimsuit they wear in Saito's world… Was I wrong?{#sp91_s1800_007}"
+    old "This? Haruna told me it's the kind of swimsuit girls wear in your world, Saito… Isn't it?{#sp91_s1800_007}"
     new "ルイズ：え、これ？ハルナからサイトの世界の水着だって聞いたんだけど……違ってた？"
 
-    old "N-No, it's not wrong, but…{#sp91_s1800_008}"
+    old "N-No, she's right, but…{#sp91_s1800_008}"
     new "サイト：い、いやそれは間違ってないけど……。"
 
     old "A-A school swimsuit?{#sp91_s1800_009}"
     new "サイト：（す、スクール水着？）"
 
-    old "If you have any preferences about how hard I scrub, I'll listen — so tell me properly, okay?{#sp91_s1800_010}"
+    old "If you want me to scrub harder or go easier on you, just say so, all right?{#sp91_s1800_010}"
     new "ルイズ：力加減とかの希望があれば聞いてあげるから、ちゃんと言うのよ？"
 
     old "…U-Understood.{#sp91_s1800_011}"
@@ -47560,7 +47560,7 @@ translate japanese strings:
     old "…When I was a kid, my parents used to wash me like this pretty often.{#sp91_s1800_012}"
     new "サイト：（……ガキの頃とかは、よく親に洗ってもらったりしたけどさ）"
 
-    old "It feels kind of nostalgic, doesn't it?{#sp91_s1800_013}"
+    old "Kind of takes me back.{#sp91_s1800_013}"
     new "サイト：（なんか懐かしい感じだよな）"
 
     old "How is it, Saito? Like this?{#sp91_s1800_014}"
@@ -47572,19 +47572,19 @@ translate japanese strings:
     old "What's wrong with you, spacing out like that? …Did it feel too good?{#sp91_s1800_016}"
     new "ルイズ：どうしたのよ、ボ～～ッとして。……気持ちよすぎたのかしら？"
 
-    old "S-Sorry. It just felt good, I couldn't help it.{#sp91_s1801_002}"
+    old "S-Sorry. It felt so good I just zoned out.{#sp91_s1801_002}"
     new "サイト：ご、ごめん。気持ちよくてつい。"
 
-    old "Ufufu. Can't be helped, I suppose.{#sp91_s1801_003}"
+    old "Hehe, I suppose I can't blame you.{#sp91_s1801_003}"
     new "ルイズ：うふふ、仕方ないわね。"
 
-    old "…Come on, come on, you don't need to apologize. Continue, continue!{#sp91_s1801_004}"
+    old "…Come on, there's no need to apologize. Let's get back to it!{#sp91_s1801_004}"
     new "ルイズ：……ほらほら、謝らなくていいから。続きよ続き！"
 
     old "Y-Yeah.{#sp91_s1801_005}"
     new "サイト：う、うん。"
 
-    old "…But I have to say, I'm a bit surprised. That I could relax with Louise washing my back like this…{#sp91_s1801_006}"
+    old "…I'm a little surprised, though. I never thought I'd feel so relaxed with you washing my back, Louise…{#sp91_s1801_006}"
     new "サイト：……でも、ちょっと意外だったな。ルイズにこんな風に背中流してもらって、リラックスできるなんて……。"
 
     old "I thought I'd be much more nervous.{#sp91_s1801_007}"
@@ -47602,22 +47602,22 @@ translate japanese strings:
     old "I-It's not like it feels good or anything!{#sp91_s1802_002}"
     new "サイト：き、気持ちよくなんてないぞ！"
 
-    old "…Oh, really? I'd love to show you the face you're making right now, in a mirror.{#sp91_s1802_004}"
+    old "…Oh, really? If only you could see your face in the mirror right now.{#sp91_s1802_004}"
     new "ルイズ：……よく言うわね。今のサイトの顔を鏡で見せてあげたいわ。"
 
     old "Ugh, spare me that…!{#sp91_s1802_005}"
     new "サイト：ううっ、それは勘弁……。"
 
-    old "Honestly, really.{#sp91_s1802_006}"
+    old "Honestly, Saito…{#sp91_s1802_006}"
     new "ルイズ：ほんとにもう。"
 
     old "I was just reminded of something from when I was a kid.{#sp91_s1803_002}"
     new "サイト：子供の頃のこと、ちょっと思い出したよ。"
 
-    old "How my parents used to wash me just like this, I thought.{#sp91_s1803_003}"
+    old "My parents used to wash me just like this.{#sp91_s1803_003}"
     new "サイト：よくこうして親に洗ってもらったなあ、って。"
 
-    old "…I see. So that's how it was at Saito's home.{#sp91_s1803_004}"
+    old "…Oh, so that's how it was in your family, Saito.{#sp91_s1803_004}"
     new "ルイズ：……そう、サイトの家ではそうだったんだ。"
 
     old "Every family does that, doesn't it?{#sp91_s1803_005}"
@@ -47629,16 +47629,16 @@ translate japanese strings:
     old "R-Really?{#sp91_s1803_008}"
     new "サイト：そ、そうなの？"
 
-    old "…Honestly! You should be grateful that your master is doing this for you!{#sp91_s1803_009}"
+    old "…Honestly! You should be grateful your mistress is doing this for you!{#sp91_s1803_009}"
     new "ルイズ：……ホントにもう！ご主人様がこんなことをしてあげるというありがたみを感じなさい！"
 
-    old "…Y-Yes~~!{#sp91_s1803_010}"
+    old "…Y-Yes!{#sp91_s1803_010}"
     new "サイト：……は、は～～い！"
 
-    old "…Ah, but it really does feel good. ………Hah……{#sp91_s1804_003}"
+    old "…Ah, this really does feel good, though.{#sp91_s1804_003}"
     new "サイト：（……ああ、でも本当に気持ちいいな）"
 
-    old "…Ah, but it really does feel good. ………Hah……{#sp91_s1804_004}"
+    old "…Ahh…{#sp91_s1804_004}"
     new "サイト：（……はぁ……）"
 
     old "…zzz."
@@ -47651,59 +47651,59 @@ translate japanese strings:
     old "…Did you fall asleep?{#sp91_s1804_008}"
     new "ルイズ：……寝ちゃってる？"
 
-    old "…W-What!? Your master is working so hard washing you, and you're dozing off looking all pleased!?{#sp91_s1804_010}"
+    old "…W-What?! Your mistress is working so hard to get you clean, and you're enjoying a nice little nap?!{#sp91_s1804_010}"
     new "ルイズ：……な、なによ！ご主人様が一生懸命洗ってあげてるのに本人は気持ちよさそうにうたたね！？"
 
     old "Eep! S-Sorry! It felt so good, I just couldn't help it!{#sp91_s1804_011}"
     new "サイト：うわっうわわわっ！ご、ゴメン！気持ちよくて、つい！"
 
-    old "Honestly! Well, but… it felt so good you couldn't help falling asleep, didn't it?{#sp91_s1804_012}"
+    old "Honestly! Still… it felt so good you just drifted off, didn't you?{#sp91_s1804_012}"
     new "ルイズ：ホントにもう！まあ、でも……思わず寝てしまうほど気持ち良かったんでしょ？"
 
-    old "Ufufu. It can't be helped, I suppose.{#sp91_s1804_014}"
+    old "Hehe, I suppose I can't blame you.{#sp91_s1804_014}"
     new "ルイズ：うふふ、仕方ないわね。"
 
     old "O-Of course!{#sp91_s1805_003}"
     new "サイト：も、もちろん！"
 
-    old "Hah, your answer's fine, but… …There's no way, is there. You're a dumb dog, after all.{#sp91_s1805_004}"
+    old "Well, you say that… but you'll never manage it. You're a stupid dog, after all.{#sp91_s1805_004}"
     new "ルイズ：はぁ、返事はいいけど……。……絶対に無理よね。だって、バカ犬だもの。"
 
-    old "H-Huh? You don't believe me? Me?{#sp91_s1805_005}"
+    old "S-She doesn't trust me? Me?!{#sp91_s1805_005}"
     new "サイト：（し、信用されてない？俺？）"
 
-    old "…But it's fine. Even if it's a lie, you said it for me.{#sp91_s1805_006}"
+    old "…Still, I'm glad you said it. Even if it was a lie.{#sp91_s1805_006}"
     new "ルイズ：……でも、いいわ。嘘でもそう言ってくれて。"
 
     old "N-No, I was actually quite serious, though…{#sp91_s1805_007}"
     new "サイト：い、いや。結構本気だったんですけど……。"
 
-    old "It's fine, you don't have to force yourself. There's no way Saito can hold back, right? Shall I punish you until you can't move?{#sp91_s1805_008}"
+    old "Don't strain yourself. We both know you can't resist, Saito. Maybe I should punish you until you can't move, just in case?{#sp91_s1805_008}"
     new "ルイズ：いいの、無理しなくても。サイトが我慢できるわけないものね。動けないくらいお仕置きしておこうかしら？"
 
-    old "B-But I'll do my best…! Please, don't do that~~!{#sp91_s1805_009}"
+    old "B-But I'll do my best…! Please, don't do that!{#sp91_s1805_009}"
     new "サイト：が、頑張りますので……。それはやめてください～～っ！"
 
-    old "Ufufu. Yes, that's good."
+    old "Hehe. Very good."
     new "ルイズ：うふふ。はい、よろしい。"
 
-    old "…Well, I'll take a positive approach.{#sp91_s1806_003}"
+    old "…I-I'll give it my earnest consideration.{#sp91_s1806_003}"
     new "サイト：……ま、前向きに善処します。"
 
-    old "What's that, 'a positive approach'? Don't fudge it with fancy words.{#sp91_s1806_004}"
+    old "What do you mean, 'earnest consideration'? Don't try to fool me with fancy words.{#sp91_s1806_004}"
     new "ルイズ：前向きに善処って何？もっともらしい言葉でごまかさないでよ。"
 
     old "Ugh, I'm sorry.{#sp91_s1806_005}"
     new "サイト：ううっ、ごめんなさい。"
 
-    old "You'd better really reflect on this, you know!{#sp91_s1806_006}"
+    old "You'd better learn your lesson!{#sp91_s1806_006}"
     new "ルイズ：ちゃんと反省するんだからね！"
 
-    old "…I-I understand. I'll reflect and try harder!{#sp91_s1806_007}"
+    old "…Y-Yes, ma'am! I'll learn my lesson and try harder!{#sp91_s1806_007}"
     new "サイト：……わ、分かりました。反省して努力しますぅ！"
 
 
-    old "I-I do feel remorse, but… Not looking at other girls… Isn't that impossible?{#sp91_s1807_003}"
+    old "I-I know I was wrong, but… how am I supposed to never look at another girl?{#sp91_s1807_003}"
     new "サイト：は、反省はしますけど……。他の女の子を見ないなんて……、無理じゃないかと？"
 
     old "…You really are a dumb dog. At a time like this, you should put a girl at ease — even if it's a lie!{#sp91_s1807_004}"
@@ -47712,7 +47712,7 @@ translate japanese strings:
     old "…Um, is that so?{#sp91_s1807_005}"
     new "サイト：……ええと、そうなの？"
 
-    old "…B-But. I won't forgive lies to me, you know!{#sp91_s1807_006}"
+    old "…B-But don't you dare lie to me!{#sp91_s1807_006}"
     new "ルイズ：……で、でも。わたしにウソは許さないからね！"
 
     old "Hey, that's high-handed!{#sp91_s1807_007}"
@@ -47728,7 +47728,7 @@ translate japanese strings:
     old "Jeez, you got awfully dirty, didn't you.{#sp91_s1808_003}"
     new "ルイズ：もうっ、ずいぶん汚れちゃったわね。"
 
-    old "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_004}"
+    old "You're the one who got me dirty, Louise!{#sp91_s1808_004}"
     new "サイト：（汚した原因はルイズだろ？）"
 
     old "…This calls for a bath, doesn't it.{#sp91_s1808_005}"
@@ -47737,34 +47737,34 @@ translate japanese strings:
     old "Eh? N-No way…{#sp91_s1808_006}"
     new "サイト：え？ま、ましゃか……。"
 
-    old "…As your owner, I have to clean up my dumb dog, don't I.{#sp91_s1808_007}"
+    old "…Well, it's my duty as an owner to give my stupid dog a bath.{#sp91_s1808_007}"
     new "ルイズ：……飼い主の責任として、バカ犬をキレイにしてあげないとね。"
 
-    old "W-Wait a second~~!{#sp91_s1808_008}"
+    old "W-Wait a second!{#sp91_s1808_008}"
     new "サイト：ちょ、ちょっと待って～～っ！"
 
-    old "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_013}"
+    old "……… …… …{#sp91_s1808_013}"
     new "null：………。……。…。"
 
-    old "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_014}"
+    old "Man, how did I end up like this?{#sp91_s1808_014}"
     new "サイト：（はあ、なんでこんなことに？）"
 
     old "…Say, Saito? Is there anywhere that itches?{#sp91_s1808_015}"
     new "ルイズ：……ねえ、サイト？どこかかゆいところはある？"
 
-    old "Um… the, uh… down there…{#sp91_s1808_016}"
+    old "Um… W-Well…{#sp91_s1808_016}"
     new "サイト：ええと……しょの……。"
 
-    old "The one who got me dirty is Louise, right?) ………。……。…。 (Hah, how did it come to this?) (So what's with that school swimsuit, anyway!{#sp91_s1808_017}"
+    old "And what's with that school swimsuit, anyway?!{#sp91_s1808_017}"
     new "サイト：（だから、そのスクール水着はなんだよ！）"
 
     old "How's that? I'm pretty good at washing backs, aren't I?{#sp91_s1808_018}"
     new "ルイズ：どう？背中流すのもなかなか上手でしょ？"
 
-    old "Y-Yes! Most excellent, it is!{#sp91_s1808_019}"
+    old "Y-Yes, ma'am! You're very good at it!{#sp91_s1808_019}"
     new "サイト：は、はぁい。お上手であります！"
 
-    old "Ufufu, thank you!{#sp91_s1808_020}"
+    old "Hehe, thanks!{#sp91_s1808_020}"
     new "ルイズ：うふふ、ありがと！"
 
     old "…Well, then.{#sp91_s1808_021}"
@@ -47779,16 +47779,16 @@ translate japanese strings:
     old "…Huh?{#sp91_s1808_025}"
     new "サイト：……へっ？"
 
-    old "My, what's wrong? You look like a fox has bewitched you… Fufu.{#sp91_s1808_027}"
+    old "Oh, what's the matter? You look like you've seen a ghost… Hehe.{#sp91_s1808_027}"
     new "ルイズ：あらどうしたの？狐につままれたような顔をして……ふふっ。"
 
-    old "No, I just thought I heard something terrifying~~.{#sp91_s1808_028}"
+    old "I could've sworn I just heard something terrifying…{#sp91_s1808_028}"
     new "サイト：いや、怖い聞き違いをしたな～～と。"
 
     old "Oh, was that so?{#sp91_s1808_029}"
     new "ルイズ：あら、そうだったの？"
 
-    old "…You mustn't mishear your master's words, you know.{#sp91_s1808_030}"
+    old "…You really should listen more carefully to your mistress.{#sp91_s1808_030}"
     new "ルイズ：……ご主人様の言葉を聞き違えたりなんかしちゃダメよ。"
 
     old "I'll say it once more… 'Next is the front.'{#sp91_s1808_032}"
@@ -47800,7 +47800,7 @@ translate japanese strings:
     old "E-Eep!{#sp91_s1809_003}"
     new "ルイズ：き、きゃあっ！"
 
-    old "…What do you mean, 'the front'!{#sp91_s1809_004}"
+    old "…W-What do you mean, 'the front'?!{#sp91_s1809_004}"
     new "サイト：……ま、前ってなんだよ！"
 
     old "Just the back is boring!{#sp91_s1809_005}"
@@ -47821,13 +47821,13 @@ translate japanese strings:
     old "There's no way I can say it!!{#sp91_s1809_010}"
     new "サイト：言えるわけねーだろ！！"
 
-    old "What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?{#sp91_s1810_002}"
+    old "W-What does she mean, 'the front'?! …That's it. I-I've got to get out of here!{#sp91_s1810_002}"
     new "サイト：（ま、前ってなんだよ！……ダメだ。に、逃げ出すしかない！）"
 
-    old "What do you mean, 'the front'! …No good. I-I have to run! B-But… I'm completely naked right now! …I-If I run like this, will I stay naked forever?{#sp91_s1810_003}"
+    old "B-But I'm stark naked! …I-If I run out like this, will I be naked for the rest of my life?!{#sp91_s1810_003}"
     new "サイト：（で、でも、俺って今、全裸じゃん！……こ、このまま、逃げ出したら一生裸？）"
 
-    old "…Jeez, what are you trying to run away from!{#sp91_s1810_004}"
+    old "…Hey, why are you trying to run away?!{#sp91_s1810_004}"
     new "ルイズ：……もう、何逃げようとしてるのよ！"
 
     old "I-Idiot! Do you have no shame at all!{#sp91_s1810_005}"
@@ -47842,7 +47842,7 @@ translate japanese strings:
     old "Come on, come on, don't hold back…{#sp91_s1810_008}"
     new "ルイズ：ほらほら、遠慮せず……。"
 
-    old "S-Stop it~~! Louise~~!{#sp91_s1810_009}"
+    old "S-Stop it! Louise!{#sp91_s1810_009}"
     new "サイト：や、やめろ～～っ！ルイズ～～っ！"
 
     old "N-No. If I let myself get embarrassed, it's over.{#sp91_s1811_002}"
@@ -47863,7 +47863,7 @@ translate japanese strings:
     old "…Jeez! H-Have you no shame?{#sp91_s1811_009}"
     new "ルイズ：……もう！は、恥じらいってものはないの？"
 
-    old "T-That's you!{#sp91_s1811_010}"
+    old "I-I should be asking you that!{#sp91_s1811_010}"
     new "サイト：そ、それはそっちだろう！"
 
 
@@ -47873,7 +47873,7 @@ translate japanese strings:
     old "…Ugh. Uuuh.{#sp91_s1812_007}"
     new "サイト：……うっ、ううう。"
 
-    old "I-I can't go to Omuko ever again…{#sp91_s1812_008}"
+    old "N-No one will ever marry me now…{#sp91_s1812_008}"
     new "サイト：も、もうオムコにいけない……。"
 
     old "…W-What!? You ended up making a huge fuss! I-I was embarrassed too, you know!{#sp91_s1812_010}"
@@ -47888,32 +47888,32 @@ translate japanese strings:
     old "Louise is really cute!{#sp91_s1813_005}"
     new "サイト：ルイズは本当にかわいい！"
 
-    old "…Then, the cutest?{#sp91_s1813_006}"
+    old "…Then am I the cutest of all?{#sp91_s1813_006}"
     new "ルイズ：……じゃあ、一番かわいい？"
 
     old "T-That question… I'll have to say 'no comment' for now.{#sp91_s1813_007}"
     new "サイト：そ、その問いにはまだノーコメントということで。"
 
-    old "Muuu~.{#sp91_s1813_009}"
+    old "Hmph…{#sp91_s1813_009}"
     new "ルイズ：むーー。"
 
     old "She's selfish and rough sometimes… but Louise really is cute. Yeah.{#sp91_s1813_010}"
     new "サイト：（ワガママだったり乱暴だったりするけど……ルイズがかわいいのは本当だな。うん）"
 
-    old "Muu. You're muttering about something just now!{#sp91_s1813_011}"
+    old "Hmph. You're thinking something, I can tell!{#sp91_s1813_011}"
     new "ルイズ：むー。今、なんかぶつぶつ考えてる！"
 
     old "Louise is cute too.{#sp91_s1814_002}"
     new "サイト：ルイズもかわいい。"
 
 
-    old "I'm sure Louise is cute too… even if it galls me to admit it.{#sp91_s1814_005}"
+    old "I definitely think you're cute too, Louise… much as I hate to admit it.{#sp91_s1814_005}"
     new "サイト：俺はルイズも間違いなくかわいいと思ってるよ……くやしいけど。"
 
-    old "Ufufu. Thank you, Saito.{#sp91_s1814_006}"
+    old "Hehe. Thank you, Saito.{#sp91_s1814_006}"
     new "ルイズ：うふふ。ありがとう、サイト。"
 
-    old "…But. What's this 'too' about, Louise?{#sp91_s1814_008}"
+    old "…Wait. What do you mean, 'too'?{#sp91_s1814_008}"
     new "ルイズ：……でも。ルイズ『も』ってなに？"
 
     old "I-If you're my familiar, then look only at me!{#sp91_s1814_009}"
@@ -47934,13 +47934,13 @@ translate japanese strings:
     old "No, nothing.{#sp91_s1815_007}"
     new "サイト：いえ、なにも。"
 
-    old "Jeez, Saito. Praise me properly!{#sp91_s1816_002}"
+    old "Oh, Saito! Give me a proper compliment!{#sp91_s1816_002}"
     new "ルイズ：もうっ、サイトったら。ちゃんとわたしをほめなさい！"
 
     old "That's so unreasonable…{#sp91_s1816_003}"
     new "サイト：（そんな、無茶な……）"
 
-    old "W-What? Are you dissatisfied?{#sp91_s1816_004}"
+    old "W-What? Got a problem?{#sp91_s1816_004}"
     new "ルイズ：な、なによ。不満？"
 
     old "N-No, that's not it at all.{#sp91_s1816_005}"
@@ -47949,22 +47949,22 @@ translate japanese strings:
     old "…Well, fine. Then try it. Go on.{#sp91_s1816_007}"
     new "ルイズ：……ま、いいわ。じゃ、やってみなさい。さあ。"
 
-    old "Louise-sama, the best~~! Bravo~~!{#sp91_s1816_008}"
+    old "Louise-sama's the best! Bravo!{#sp91_s1816_008}"
     new "サイト：ルイズさま、最高～～っ！ブラボ～～！"
 
-    old "…Are you really serious, Saito?{#sp91_s1816_010}"
+    old "…Are you even trying, Saito?{#sp91_s1816_010}"
     new "ルイズ：……本当にやる気あるの？サイト？"
 
-    old "Ah, my noble Master!{#sp91_s1817_002}"
+    old "Ah, my noble mistress!{#sp91_s1817_002}"
     new "サイト：ああ、気高き俺のご主人様！"
 
     old "Whenever I see your lovely form, my heart races and feels like it's being torn in two.{#sp91_s1817_004}"
     new "サイト：俺はご主人様の可憐な姿を見ると、いつも胸が高鳴り、心が引き裂かれそうです。"
 
-    old "That cuteness is practically a crime!{#sp91_s1817_005}"
+    old "You're so adorable it's practically a crime!{#sp91_s1817_005}"
     new "サイト：そのかわいさはほとんど犯罪です！"
 
-    old "It's wonderful! She's my goddess!{#sp91_s1817_006}"
+    old "You're the best! You're my goddess!{#sp91_s1817_006}"
     new "サイト：最高です！俺の女神さまです！"
 
     old "E-Eh? C-Come on. You don't have to go that far…{#sp91_s1817_008}"
@@ -47976,25 +47976,25 @@ translate japanese strings:
     old "Your cuteness is a crime! Even your smile is a crime!{#sp91_s1818_002}"
     new "サイト：ご主人様のそのかわいさは罪です！ほほえみさえ、罪っ！"
 
-    old "The tsuntsun you show now and then… To me, they're the thorns that guard the rose.{#sp91_s1818_004}"
+    old "Those sharp words of yours, Mistress… To me, they're the thorns that guard a rose.{#sp91_s1818_004}"
     new "サイト：ご主人様のたまに見せるツンツンは……。俺にとっては薔薇を守る棘。"
 
-    old "No matter how much it wounds my body and heart…{#sp91_s1818_005}"
+    old "However deeply they may wound my body and my heart…{#sp91_s1818_005}"
     new "サイト：俺の体とハートをどんなに傷つけるとしても……。"
 
-    old "If it's the thorns of that beautiful rose, I'll gladly accept them!{#sp91_s1818_006}"
+    old "For a rose so fair, I'll gladly bear the prick of every thorn!{#sp91_s1818_006}"
     new "サイト：その美しい薔薇の棘であれば、俺は甘んじて受けましょう！"
 
-    old "……Feels like I've become Guiche, somehow.{#sp91_s1818_007}"
+    old "…I'm starting to feel like Guiche.{#sp91_s1818_007}"
     new "サイト：（……なんだかギーシュになった気分だなあ）"
 
-    old "There's something a little bothersome, but… Still, um… Ah, thanks.{#sp91_s1818_008}"
+    old "I could take issue with a thing or two there… But, um… th-thank you.{#sp91_s1818_008}"
     new "ルイズ：ちょっと引っかかるところがなくもないけど。でも、ええと……あ、ありがと。"
 
-    old "Master, it's moe-moe!{#sp91_s1819_002}"
+    old "Mistress, you're pure moe!{#sp91_s1819_002}"
     new "サイト：ご主人様、萌え萌えですっ！"
 
-    old "Your tsundere ways have this dumb dog head over heels — meltdown!{#sp91_s1819_004}"
+    old "Your tsundere charm has this stupid dog in total meltdown!{#sp91_s1819_004}"
     new "サイト：ご主人様のツンデレぶりに、このバカ犬はもうメロメロにメルトダウン！"
 
     old "Moe? Tsundere… Meltdown?{#sp91_s1819_005}"
@@ -48003,16 +48003,16 @@ translate japanese strings:
     old "…Wh-What do you mean?{#sp91_s1819_007}"
     new "ルイズ：……ど、どういう意味よ？"
 
-    old "If I told the truth, I'd probably be killed…{#sp91_s1819_008}"
+    old "…She'd probably kill me if I told her the truth.{#sp91_s1819_008}"
     new "サイト：（本当のことを言ったら、殺されそうだな……）"
 
     old "Ah, no — it means 'cute' in my country's language.{#sp91_s1819_009}"
     new "サイト：あ、いえ、自分の国の言葉で、可愛いってことです。"
 
-    old "Ufufu. N-No way…{#sp91_s1819_011}"
+    old "Hehe. O-Oh, you…{#sp91_s1819_011}"
     new "ルイズ：うふふ。そ、そんなぁ……。"
 
-    old "Ufufu. For Saito, that's not bad at all. Fine — I'll forgive you, just for today.{#sp91_s1820_002}"
+    old "Hehe. Not bad for you, Saito. All right, I'll let you off this once.{#sp91_s1820_002}"
     new "ルイズ：うふふ。サイトにしてはまんざらでもないわね。いいわ、今日のところは許してあげる。"
 
     old "Ah, thank you very much.{#sp91_s1820_003}"
@@ -48021,16 +48021,16 @@ translate japanese strings:
     old "…Say, Saito.{#sp91_s1820_005}"
     new "ルイズ：……あのね、サイト。"
 
-    old "A wonderful boy praises a girl, you know. Remember that!{#sp91_s1820_006}"
+    old "A real gentleman knows how to compliment a girl. Remember that!{#sp91_s1820_006}"
     new "ルイズ：素敵な男の子っていうのは、女の子をほめてあげるものなのよ。覚えておきなさい！"
 
     old "…Eh? I'll pass.{#sp91_s1821_002}"
     new "サイト：……え、遠慮します。"
 
-    old "A man saying stuff like love or romance out loud is just… uncool, or rather embarrassing…{#sp91_s1821_003}"
+    old "For a guy to say all that stuff about love and romance out loud… It's kind of lame. Or maybe just embarrassing…{#sp91_s1821_003}"
     new "サイト：男が愛とか恋とか口に出していうのは、格好悪いっつーか、恥ずかしいっていうか……。"
 
-    old "My, my — is Saito fine with never having a lover his whole life?{#sp91_s1821_004}"
+    old "Oh? So you'd be happy to go your whole life without a girlfriend, Saito?{#sp91_s1821_004}"
     new "ルイズ：あら、サイトは一生恋人がいなくてもいいのかしら？"
 
     old "Th-That's not…{#sp91_s1821_005}"
@@ -48045,7 +48045,7 @@ translate japanese strings:
     old "Ah, love and passion…{#sp91_s1822_002}"
     new "サイト：あ、愛と情熱って……。"
 
-    old "A girl always wants her feelings put into words!{#sp91_s1822_003}"
+    old "A girl always wants to hear you say how you feel!{#sp91_s1822_003}"
     new "ルイズ：女の子はいつだって、気持ちを言葉という形にしてほしいものなの！"
 
     old "…Do you really understand, Saito?{#sp91_s1822_005}"
@@ -48060,13 +48060,13 @@ translate japanese strings:
     old "…Eh? Guiche?{#sp91_s1823_004}"
     new "ルイズ：……え？ギーシュ？"
 
-    old "…N-No! With even more feeling than Guiche!{#sp91_s1823_006}"
+    old "…N-No! You've got to sound more sincere than Guiche!{#sp91_s1823_006}"
     new "ルイズ：……だ、ダメよ！ギーシュよりもっと真剣な感じで！"
 
     old "I-It seems kind of hard.{#sp91_s1823_007}"
     new "サイト：な、なんだか難しいぞ。"
 
-    old "A-n-y-w-a-y! First, put your feelings into words!{#sp91_s1824_002}"
+    old "Lis-ten-to-me! First, put your feelings into words!{#sp91_s1824_002}"
     new "ルイズ：と・に・か・く！まず、自分の気持ちを言葉にするの！"
 
     old "But never say anything that hurts a girl! Even if it's a lie, praise her!{#sp91_s1824_003}"
@@ -48084,19 +48084,19 @@ translate japanese strings:
     old "…Y-Yes, ma'am.{#sp91_s1824_009}"
     new "サイト：……は、はいです。"
 
-    old "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else.{#sp91_s1824_010}"
+    old "Let storms rage and waves rise high. With you beside me, I fear neither. To live for this love is all I ask.{#sp91_s1824_010}"
     new "ルイズ：たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。"
 
     old "If you wish it, I'll abandon my country. I'll cast away my wand, too.{#sp91_s1824_011}"
     new "ルイズ：あなたが望むなら、国も捨てよう。杖も捨てよう。"
 
-    old "If I can love you and dream, that's enough.{#sp91_s1824_012}"
+    old "All I need is for us to love each other and dream together.{#sp91_s1824_012}"
     new "ルイズ：あなたと愛し合い、夢を見られるのなら、それでいい。"
 
     old "I can row out into the raging sea. I can leap into a great whirlpool.{#sp91_s1824_013}"
     new "ルイズ：荒海へとこぎだせる。大渦でも飛び込める。"
 
-    old "If I can trust your eyes and your warmth… I can do anything.{#sp91_s1824_014}"
+    old "As long as I can trust the warmth I see in your eyes… I can do anything.{#sp91_s1824_014}"
     new "ルイズ：あなたの瞳とぬくもりを信じられれば……、何だってできるのです。"
 
     old "…{#sp91_s1824_015}"
@@ -48108,22 +48108,22 @@ translate japanese strings:
     old "Ugh… D-Do I really have to do it too?{#sp91_s1824_017}"
     new "サイト：うっ……や、やっぱり俺もやるの？"
 
-    old "Even if storms rage and great waves crash, as long as you're there it doesn't matter. If I can live in this love, I need nothing else."
+    old "Let storms rage and waves rise high. With you beside me, I fear neither. To live for this love is all I ask."
     new "サイト：たとえ嵐が吹いても、大波が荒れても、あなたがいれば関係ない。この恋の中で生きられるなら何もいらない。"
 
     old "If you wish it, I'll abandon my country. I'll cast away my wand, too."
     new "サイト：あなたが望むなら、国も捨てよう。杖も捨てよう。"
 
-    old "If I can love you and dream, that's enough."
+    old "All I need is for us to love each other and dream together."
     new "サイト：あなたと愛し合い、夢を見られるのなら、それでいい。"
 
     old "I can row out into the raging sea. I can leap into a great whirlpool."
     new "サイト：荒海へとこぎだせる。大渦でも飛び込める。"
 
-    old "If I can trust your eyes and your warmth, I can do anything."
+    old "As long as I can trust the warmth I see in your eyes, I can do anything."
     new "サイト：あなたの瞳とぬくもりを信じられれば、何だってできるのです。"
 
-    old "…Ufufu.{#sp91_s1825_008}"
+    old "…Hehe.{#sp91_s1825_008}"
     new "ルイズ：……うふふ。"
 
     old "Ugh — this is way too embarrassing! Jeez!{#sp91_s1825_009}"
@@ -48135,7 +48135,7 @@ translate japanese strings:
     old "But try not to blush so much. I was the one embarrassed, listening to you!{#sp91_s1825_012}"
     new "ルイズ：でも、もう少し照れないようにしてよ。聞いてるこっちが恥ずかしかったわよ！"
 
-    old "B-But I'll try!{#sp91_s1825_013}"
+    old "I-I'll try!{#sp91_s1825_013}"
     new "サイト：が、頑張ります。"
 
 
@@ -48143,19 +48143,19 @@ translate japanese strings:
 
 
 
-    old "…Hm~.{#sp91_s1826_008}"
+    old "…Hmm.{#sp91_s1826_008}"
     new "ルイズ：……ふ～ん。"
 
-    old "So embarrassing, I tell you. This!{#sp91_s1826_009}"
+    old "This is so embarrassing!{#sp91_s1826_009}"
     new "サイト：こっぱずかしいって。これ！"
 
     old "It was a bit unexpected, but… not bad.{#sp91_s1826_010}"
     new "ルイズ：少し意外だったけど……悪くなかったわ。"
 
-    old "But… you got half-hearted at the end, didn't you? That spoiled it.{#sp91_s1826_012}"
+    old "But… you were just going through the motions at the end, weren't you? That ruined it.{#sp91_s1826_012}"
     new "ルイズ：でも……。最後に投げやりになってたでしょ？あれで台無しよ。"
 
-    old "…Next time, don't blush until the very end, okay?{#sp91_s1826_013}"
+    old "…Next time, try to get through the whole thing without blushing, okay?{#sp91_s1826_013}"
     new "ルイズ：……次は、最後まで照れないようにしてよね。"
 
     old "Ugh, I'll try.{#sp91_s1826_014}"
@@ -48165,19 +48165,19 @@ translate japanese strings:
 
 
 
-    old "If I can trust your eyes and your warmth, then I… I can do anything.{#sp91_s1827_006}"
+    old "As long as I can trust the warmth I see in your eyes, I… I can do anything.{#sp91_s1827_006}"
     new "サイト：あなたの瞳とぬくもりを信じられれば、俺は……何だってできる。"
 
-    old "…Ugh. What's with this prickly feeling?{#sp91_s1827_007}"
+    old "…Hmm. Why is this getting on my nerves?{#sp91_s1827_007}"
     new "ルイズ：……う～ん。なにかしら、このムカムカ感は？"
 
-    old "What's wrong? My cute Louise?{#sp91_s1827_008}"
+    old "What's wrong, my sweet Louise?{#sp91_s1827_008}"
     new "サイト：どうしたんだい？俺のかわいいルイズ？"
 
     old "S-Stop it! Not that sort of thing!{#sp91_s1827_010}"
     new "ルイズ：や、やめなさい。そういうのは！"
 
-    old "Really, honestly!{#sp91_s1827_012}"
+    old "Oh, honestly!{#sp91_s1827_012}"
     new "ルイズ：ほんとにもうっ！"
 
     old "…I care. Maybe… surely…{#sp91_s1829_002}"
@@ -48186,16 +48186,16 @@ translate japanese strings:
     old "…What was all that mumbling at the end!?{#sp91_s1829_003}"
     new "ルイズ：……最後の方のごにょごにょはなによ！？"
 
-    old "B-Because! What about you!?{#sp91_s1829_004}"
+    old "W-Well, what about you?!{#sp91_s1829_004}"
     new "サイト：だ、だって！そっちはどうなんだよ！"
 
-    old "W-What!? You're making a girl say that!?{#sp91_s1829_006}"
+    old "W-What?! You expect a girl to say that out loud?!{#sp91_s1829_006}"
     new "ルイズ：な、なによ！女の子にそういうこと言わせる気っ！？"
 
     old "I care… maybe?{#sp91_s1830_002}"
     new "サイト：気にしてる…かも？"
 
-    old "W-What's that supposed to mean! That's irresponsible! They're your own feelings, aren't they!?{#sp91_s1830_004}"
+    old "W-What do you mean, 'maybe'?! You can't just shrug it off! They're your feelings!{#sp91_s1830_004}"
     new "ルイズ：な、なによそれ！無責任よ！サイトの気持ちでしょ！"
 
     old "J-Just because they're my feelings doesn't mean I always understand them! What about you!?{#sp91_s1830_005}"
@@ -48213,7 +48213,7 @@ translate japanese strings:
     old "You feel like you want to be with them forever, and feel like you could do anything for them.{#sp91_s1831_005}"
     new "ルイズ：ずっと一緒にいたいって感じたり、その人のためだったら何だってできちゃうと思えたりすることよ。"
 
-    old "…And conversely, if that person gets close to another girl, you get angry or sad.{#sp91_s1831_006}"
+    old "…But then, when you see them getting close to another girl, you get angry or sad.{#sp91_s1831_006}"
     new "ルイズ：……逆に、その人が他の女の子と仲良くしてると、腹が立ったり悲しくなったりするの。"
 
     old "S-So… um… Louise, is there someone you like?{#sp91_s1831_007}"
@@ -48231,19 +48231,19 @@ translate japanese strings:
     old "…Say, Saito. Do you know a story like that?{#sp91_s1832_004}"
     new "ルイズ：……ねえ、サイト。こういうお話を知ってる？"
 
-    old "A knight once fell in love with a beautiful noble princess—a love beyond their station.{#sp91_s1832_005}"
+    old "Once a knight fell in love with a beautiful princess far above him in rank.{#sp91_s1832_005}"
     new "ルイズ：ある騎士が美しい貴族のお姫さまに身分違いの恋をしたの。"
 
-    old "The noble princess said to the knight, half in jest: 'If you speak of love beneath my room's window for a thousand days, I shall return your feelings.'{#sp91_s1832_006}"
+    old "The princess told him in jest, 'If you stand beneath my window and declare your love for a thousand days, I'll return it.'{#sp91_s1832_006}"
     new "ルイズ：貴族のお姫さまはその騎士に戯れに言ったわ。『千日間、部屋の窓の下で愛を語り続ければその思いに応えてあげる』って。"
 
-    old "The knight believed those words and kept standing there every night, speaking of love.{#sp91_s1832_007}"
+    old "The knight took her at her word. Night after night he stood beneath her window, declaring his love.{#sp91_s1832_007}"
     new "ルイズ：その言葉を信じた騎士は毎晩愛を語りながら立ち続けたわ。"
 
     old "In rain and in wind… and at last he died.{#sp91_s1832_008}"
     new "ルイズ：雨の日も風の日も……そしてとうとう死んでしまった。"
 
-    old "But even after that, the knight appeared by the princess every night and went on speaking of love. As a ghost.{#sp91_s1832_009}"
+    old "But even then he came to the princess every night to declare his love. As a ghost.{#sp91_s1832_009}"
     new "ルイズ：でも、騎士はそのあとも毎晩お姫さまのところに現れて愛を語り続けたの。幽霊になって。"
 
     old "…What do you make of that story?{#sp91_s1832_010}"
@@ -48252,13 +48252,13 @@ translate japanese strings:
     old "That story sounds more like a ghost story to me…{#sp91_s1832_011}"
     new "サイト：そのお話って、むしろ怪談なのでは……。"
 
-    old "T-That's not it, is it?!{#sp91_s1832_013}"
+    old "T-That's not the point!{#sp91_s1832_013}"
     new "ルイズ：そ、そうじゃないでしょ！"
 
     old "Doesn't a story like that stir your heart? Don't you have that kind of passion?{#sp91_s1832_014}"
     new "ルイズ：こういうお話に心動かされたりしない？そんな情熱はあなたにはないの？"
 
-    old "In any case—ardently, passionately! Devote yourself to words of love!{#sp91_s1832_016}"
+    old "Anyway, I want a declaration of love! Full of fire and passion!{#sp91_s1832_016}"
     new "ルイズ：とにかく、熱く、情熱的に！愛の言葉をささげるのよっ！"
 
     old "H-How am I supposed to do that?!{#sp91_s1832_017}"
@@ -48270,34 +48270,34 @@ translate japanese strings:
     old "That's utterly unreasonable!{#sp91_s1832_019}"
     new "サイト：（そんな、むちゃくちゃな！）"
 
-    old "…Alright? You're going to melt my heart, sweet and slow!{#sp91_s1832_020}"
+    old "…Got it? Say something so sweet it'll melt my heart!{#sp91_s1832_020}"
     new "ルイズ：……いい？わたしの心を甘くとろけさせるのよ！"
 
-    old "Give it your all, passionately…! How am I even supposed to do that?!{#sp91_s1833_002}"
+    old "Say it with passion… How am I even supposed to do that?!{#sp91_s1833_002}"
     new "サイト：（頑張って情熱的に……って！そもそもどうすればいいんだよ！）"
 
     old "Just string the old memories together with some run-of-the-mill phrases, partner.{#sp91_s1833_003}"
     new "デルフリンガー：（思い出話を、適当にありがちなフレーズでつなげてけばいいんだよ、相棒）"
 
-    old "Even if you say that…{#sp91_s1833_004}"
+    old "Easy for you to say…{#sp91_s1833_004}"
     new "サイト：（そんなことをいわれても……）"
 
-    old "Tch, do lend me an ear… mumble, mumble.{#sp91_s1833_005}"
+    old "Tch, come closer, I'll whisper it to you… Psst, psst…{#sp91_s1833_005}"
     new "デルフリンガー：（ちぇっ、耳を貸しな……ごにょごにょ）"
 
     old "E-Erm…{#sp91_s1833_006}"
     new "サイト：え、ええと……。"
 
-    old "I remember the contract of that day. Close my eyes, and the color of those eyes comes to mind…{#sp91_s1833_007}"
+    old "I remember the pact we made that day. When I close my eyes, I can still see the color of yours…{#sp91_s1833_007}"
     new "サイト：ボクはあの日の契約を覚えている。目を閉じれば浮かぶその瞳の色……。"
 
     old "A girl like a summer day. The dazzling sun. Roaring thunder.{#sp91_s1833_008}"
     new "サイト：夏の日のような少女。まぶしい太陽。とどろく雷鳴。"
 
-    old "A passing shower and a rainbow. Fierce as you were, you shook my wandering heart.{#sp91_s1833_009}"
+    old "A sudden shower and a rainbow. Your passion set my wavering heart trembling.{#sp91_s1833_009}"
     new "サイト：夕立と虹。激しいきみは迷うボクの心を震わせた。"
 
-    old "It's all right—we can keep moving forward. Because I remember the contract of that day.{#sp91_s1833_010}"
+    old "It's all right. We can go on together. For I remember the pact we made that day.{#sp91_s1833_010}"
     new "サイト：大丈夫、ボク達は進んでいける。ボクはあの日の契約を覚えているから。"
 
     old "…{#sp91_s1833_012}"
@@ -48306,7 +48306,7 @@ translate japanese strings:
     old "…I-Is this to your liking?{#sp91_s1833_013}"
     new "サイト：……こ、こんな感じでよろしかったでしょうか？"
 
-    old "…Yes. Quite a good effort for Saito, wouldn't you say?{#sp91_s1833_014}"
+    old "…Well, that's quite an achievement for you, Saito.{#sp91_s1833_014}"
     new "ルイズ：……そうね。サイトにしては上出来かしら？"
 
     old "It's not bad at all.{#sp91_s1833_015}"
@@ -48315,10 +48315,10 @@ translate japanese strings:
     old "…R-Really? Are you sure?{#sp91_s1833_016}"
     new "サイト：（……そ、そうなんでしゅか？）"
 
-    old "Keep striving like that from now on, too.{#sp91_s1833_017}"
+    old "Keep working at it.{#sp91_s1833_017}"
     new "ルイズ：これからも精進しなさい。"
 
-    old "Somehow, it's all rather complicated…{#sp91_s1833_018}"
+    old "I'm not sure how I feel about that…{#sp91_s1833_018}"
     new "サイト：（なんか、複雑……）"
 
     old "For now, just wing it… but what does that even look like?!{#sp91_s1834_002}"
@@ -48339,10 +48339,10 @@ translate japanese strings:
     old "For now, maybe I should make up some lyrics that sound the part?{#sp91_s1834_007}"
     new "サイト：（とりあえず、それっぽい歌詞とかで作ってみようか？）"
 
-    old "That sudden meeting on that day. From that day on, everything began to move.{#sp91_s1834_008}"
+    old "That day we met by chance. That was the day it all began.{#sp91_s1834_008}"
     new "サイト：突然のあの日の出会い。あの日からすべては動き始めた。"
 
-    old "In a new world, I was wounded and nearly broken. In an old world, you were weary and nearly in tatters. That was our meeting, that day.{#sp91_s1834_009}"
+    old "In a new world, I was wounded, nearly broken. In the old, you were weary, nearly beaten. That was how we met that day.{#sp91_s1834_009}"
     new "サイト：新しい世界に、傷つき壊れかけたボク。古い世界に、疲れ破れかけてたきみ。あの日の出会いだったね。"
 
     old "I have you, and you have me. That's why we can keep going.{#sp91_s1834_010}"
@@ -48372,7 +48372,7 @@ translate japanese strings:
     old "T-That's true, but…{#sp91_s1835_007}"
     new "ルイズ：そ、そうだけど……。"
 
-    old "…I'm telling you that when you speak of love to a noble lady, rhetoric matters!{#sp91_s1835_009}"
+    old "…I-I'm saying that when you declare your love to a lady, you have to choose your words with care!{#sp91_s1835_009}"
     new "ルイズ：……き、貴婦人に愛を語るには修辞ってものが大切だって言ってるの！"
 
     old "But I'm not a noble—I'm a commoner.{#sp91_s1835_010}"
@@ -48387,7 +48387,7 @@ translate japanese strings:
     old "I never said any such thing!…S-Stop it!{#sp91_s1835_014}"
     new "ルイズ：そんなこと言ってないでしょ！……も、もう！"
 
-    old "Aha ha! Nicely done—you've been neatly outwitted there, little noble lass!{#sp91_s1835_015}"
+    old "Ha ha ha! He got you there, little lady!{#sp91_s1835_015}"
     new "デルフリンガー：あっはっは、見事に一本とられたようだな。貴族の娘っ子！"
 
     old "S-Shut up! What's with you two, making fun of me?!{#sp91_s1835_017}"
@@ -48402,10 +48402,10 @@ translate japanese strings:
     old "…You'll say it properly for me, won't you? Saito?{#sp91_s1835_021}"
     new "ルイズ：……ちゃんと言ってくれるわよね。サイト？"
 
-    old "…T-That thing couples do? Biting each end.{#sp91_s1837_002}"
+    old "…Th-That thing couples do? Each taking one end between their teeth?{#sp91_s1837_002}"
     new "サイト：……カ、カップルがやるというあれ？端と端を咥えて。"
 
-    old "Y-You know about it, Saito!?…H-Lewd!{#sp91_s1837_003}"
+    old "Y-You know about that, Saito?! …Y-You pervert!{#sp91_s1837_003}"
     new "ルイズ：し、知ってるの、サイト！？……い、いやらしい！"
 
     old "W-What about you, then?!{#sp91_s1837_004}"
@@ -48414,7 +48414,7 @@ translate japanese strings:
     old "I… I didn't know until Kirche told me.{#sp91_s1837_005}"
     new "ルイズ：わっ、わたしはキュルケに聞くまで知らなかったもの。"
 
-    old "Here, I'll bite this end… and you eat from that end, Saito?{#sp91_s1837_006}"
+    old "Here, I'll take this end between my teeth… You start eating from the other end, Saito, okay?{#sp91_s1837_006}"
     new "ルイズ：さあっ、わたしがこっちの端を咥えるから……、サイトがそっちから……食べるのよ？"
 
     old "H-How?{#sp91_s1838_002}"
@@ -48423,16 +48423,16 @@ translate japanese strings:
     old "W-What?!{#sp91_s1838_003}"
     new "ルイズ：な、なによ！"
 
-    old "I mean, I bite this end, and you… from that end, that…{#sp91_s1838_004}"
+    old "I mean, I take this end between my teeth, and you… from the other end… um…{#sp91_s1838_004}"
     new "ルイズ：だから、わたしがこっちの端を咥えて、サイトが……そっちからその……。"
 
-    old "N-No way——!{#sp91_s1838_005}"
+    old "I-I knew it!{#sp91_s1838_005}"
     new "サイト：（や、やっぱりーーっ！）"
 
     old "Surely not… with your foot?{#sp91_s1839_002}"
     new "サイト：まさか……足で？"
 
-    old "…Some kind of yoga secret art?{#sp91_s1839_003}"
+    old "…Some secret yoga technique?{#sp91_s1839_003}"
     new "サイト：（……ヨガの奥義とか？）"
 
     old "…You're really going to try it?{#sp91_s1839_004}"
@@ -48441,7 +48441,7 @@ translate japanese strings:
     old "I'm sorry.{#sp91_s1839_005}"
     new "サイト：ごめんなさい。"
 
-    old "You see, it's something two people bite at either end.{#sp91_s1839_006}"
+    old "Look, we're each supposed to take one end between our teeth.{#sp91_s1839_006}"
     new "ルイズ：あのね、これは２人で端と端を咥えるものなの。"
 
     old "Um. H-How should I put this…{#sp91_s1840_007}"
@@ -48450,22 +48450,22 @@ translate japanese strings:
     old "One stick's length away, and Louise's face is right there…{#sp91_s1840_008}"
     new "サイト：（ポッチー１本分の長さの先に、ルイズの顔があるわけで……）"
 
-    old "It's close enough that I can feel each other's breathing…{#sp91_s1840_009}"
+    old "W-We're so close we can feel each other breathe…{#sp91_s1840_009}"
     new "サイト：（お、お互いの呼吸を感じちゃう距離というか……）"
 
     old "Louise's hair brushes my nose and tickles.{#sp91_s1840_010}"
     new "サイト：（ルイズの髪が鼻に当たってこそばゆい）"
 
-    old "H-Hey, I'm getting nervous here.{#sp91_s1840_011}"
+    old "M-Man, I'm nervous.{#sp91_s1840_011}"
     new "サイト：ひ、緊張するな。"
 
-    old "Fwa, what?!{#sp91_s1840_012}"
+    old "Mmph, what?!{#sp91_s1840_012}"
     new "ルイズ：ふぁ、何よ！"
 
     old "Louise's cheeks are a little flushed… she's adorable as ever.{#sp91_s1840_013}"
     new "サイト：（ルイズ、頬が少し上気してる……やっぱりかわいいよなあ）"
 
-    old "Fwa, well then. H-Here we go!{#sp91_s1840_014}"
+    old "Mmph, all right. H-Here goes!{#sp91_s1840_014}"
     new "ルイズ：ふぁ、じゃあ。いっ、いくわよ！"
 
     old "Come to think of it, how did we end up like this?{#sp91_s1840_015}"
@@ -48477,10 +48477,10 @@ translate japanese strings:
     old "Eep—! My eyes met Louise's!{#sp91_s1840_017}"
     new "サイト：（うわっ、ルイズと目が合っちゃった！）"
 
-    old "…First strike wins! I'll charge straight at Louise all at once!{#sp91_s1841_002}"
+    old "…First move wins! I'll eat my way to Louise's end in one go!{#sp91_s1841_002}"
     new "サイト：（……先手必勝！一気にルイズの側に攻め込んでやる！）"
 
-    old "Hya——! Hya-ho-fu!{#sp91_s1841_003}"
+    old "Eek! Mmph!{#sp91_s1841_003}"
     new "ルイズ：ひゃっ、ひゃほふっ！"
 
     old "────Snap."
@@ -48492,32 +48492,32 @@ translate japanese strings:
     old "I-It's your own fault for being so nervous, isn't it?!{#sp91_s1841_007}"
     new "サイト：そ、そっちが緊張してたのが悪いんじゃねえか！"
 
-    old "Don't panic. Don't panic, me…! If I wait, my chance will…{#sp91_s1842_002}"
+    old "Easy now. Keep it together… If I wait, I'll get my chance…{#sp91_s1842_002}"
     new "サイト：（焦るな。焦るなよ……俺っ……！待っていればチャンスは……）"
 
     old "Ah!{#sp91_s1842_003}"
     new "ルイズ：あっ！"
 
-    old "Heh?{#sp91_s1842_004}"
+    old "Huh?{#sp91_s1842_004}"
     new "サイト：へっ？"
 
 
-    old "No way! It's over already!? G-Give me back my pounding heart!{#sp91_s1842_007}"
+    old "No way! It's over already?! I got all worked up for nothing?!{#sp91_s1842_007}"
     new "サイト：（そんなっ！もうおしまいっ！？お、俺のドキドキを返せぇっ！）"
 
     old "S-Sorry.{#sp91_s1842_008}"
     new "ルイズ：ご、ごめん。"
 
-    old "Ugh, I overdid the nervousness. Both of us…{#sp91_s1842_009}"
+    old "Ugh, we were both way too nervous…{#sp91_s1842_009}"
     new "サイト：ううっ、緊張のしすぎだよな。お互い……。"
 
-    old "The stick is just a prop! The real thing is Louise's…{#sp91_s1843_002}"
+    old "The stick's just a prop! What I'm really after is Louise's…{#sp91_s1843_002}"
     new "サイト：（ポッチーなぞはただの小道具！本丸はルイズの……）"
 
-    old "I'll do it. I'll show her!{#sp91_s1843_003}"
+    old "I'll do it. I'm going for it!{#sp91_s1843_003}"
     new "サイト：（俺はやる。やってやるぜっ！）"
 
-    old "Hya!{#sp91_s1843_004}"
+    old "Eek!{#sp91_s1843_004}"
     new "ルイズ：ひゃっ！"
 
 
@@ -48527,16 +48527,16 @@ translate japanese strings:
     old "S-Saito, are you all right?{#sp91_s1843_008}"
     new "ルイズ：さ、サイト大丈夫？"
 
-    old "Honestly, charging in so suddenly… It hit the inside of my mouth.{#sp91_s1843_009}"
+    old "Well, you lunged forward so fast… The stick poked you in the mouth.{#sp91_s1843_009}"
     new "ルイズ：もう、いきなり突っ込んでくるから……。口の中に当たっちゃったのよ。"
 
-    old "…That stick is terrifying…{#sp91_s1843_010}"
+    old "…Never underestimate a biscuit stick…{#sp91_s1843_010}"
     new "サイト：（ポッチー恐るべし……）"
 
     old "What were you trying to do?{#sp91_s1843_011}"
     new "ルイズ：何がしたかったの？"
 
-    old "N-No, nothing… I mean, you're nervous too, so…{#sp91_s1843_012}"
+    old "N-No, nothing… It's just that you were so nervous, Louise…{#sp91_s1843_012}"
     new "サイト：い、いやなにも……。というか、ルイズが緊張するから……。"
 
     old "I-I'm not nervous at all!{#sp91_s1844_002}"
@@ -48563,13 +48563,13 @@ translate japanese strings:
     old "I-It's just a game, okay?{#sp91_s1846_003}"
     new "ルイズ：げ、ゲームなんだからね。"
 
-    old "But since it's just a game… I won't get angry even if something happens.{#sp91_s1846_004}"
+    old "But since it's a game… I'll try not to get mad if there's an accident.{#sp91_s1846_004}"
     new "ルイズ：でも、ゲームなんだから……。事故があっても怒らないようにするわ。"
 
     old "Eh? What do you mean?{#sp91_s1846_005}"
     new "サイト：え、それって？"
 
-    old "C-Come on… let's go…{#sp91_s1846_006}"
+    old "W-Well, here goes…{#sp91_s1846_006}"
     new "ルイズ：さ、さあ……いくんだからね……。"
 
     old "C-Cut me some slack, please.{#sp91_s1847_002}"
@@ -48578,7 +48578,7 @@ translate japanese strings:
     old "W-What was that?!{#sp91_s1847_003}"
     new "ルイズ：な、なんですって！"
 
-    old "N-No, I mean… I was just wondering if I can trust my own self-control, or something.{#sp91_s1847_004}"
+    old "N-No, it's just… I'm not sure I can trust myself, that's all.{#sp91_s1847_004}"
     new "サイト：い、いや、なんというか……。理性に自信がないかな～～！なんて。"
 
     old "…{#sp91_s1847_005}"
@@ -48587,7 +48587,7 @@ translate japanese strings:
     old "…I never trusted your self-control one bit, you know. Stupid dog.{#sp91_s1847_006}"
     new "ルイズ：……最初からあなたの理性なんてこれっぽっちも信用してないわよ。バカ犬。"
 
-    old "You live on nothing but instinct every other day… Geez!{#sp91_s1847_007}"
+    old "You usually run on pure instinct… Honestly!{#sp91_s1847_007}"
     new "ルイズ：普段は本能ばっかりで生きてるくせに……もうっ！"
 
     old "…{#sp91_s1848_007}"
@@ -48596,10 +48596,10 @@ translate japanese strings:
     old "…{#sp91_s1848_008}"
     new "ルイズ：……。"
 
-    old "Louise is just one pocky stick away…{#sp91_s1848_009}"
+    old "There's just one biscuit stick between me and Louise…{#sp91_s1848_009}"
     new "サイト：（ポッチー１本分の先にルイズがいる……）"
 
-    old "It's more like I can't breathe…{#sp91_s1848_010}"
+    old "I can barely breathe…{#sp91_s1848_010}"
     new "サイト：（息苦しいっていうか……）"
 
     old "Louise is flushing…{#sp91_s1848_011}"
@@ -48618,11 +48618,11 @@ translate japanese strings:
     old "…Louise? Huh? What just happened…?{#sp91_s1849_012}"
     new "サイト：……ルイズ？あ、あれ？一体どうしたんだろう……。"
 
-    old "If I finish this pocky stick… then right after that comes Louise's… W-What do I do!{#sp91_s1850_002}"
+    old "If I finish this stick, I'll be right up against Louise's… Wh-What do I do?!{#sp91_s1850_002}"
     new "サイト：（こ、このポッチーを食べきったら……、その先にはルイズの……。ど、どうしよう！）"
 
 
-    old "K-Kyaaaaah!!"
+    old "E-Eeeek!"
     new "ルイズ：きっ、きゃあああぁぁっっ！！"
 
     old "G-Guh!{#sp91_s1850_015}"
@@ -48634,10 +48634,10 @@ translate japanese strings:
     old "Why are you mad at me?{#sp91_s1850_023}"
     new "サイト：なんで、怒られるの？"
 
-    old "Half the pocky left… and beyond that is… L-Louise's…{#sp91_s1851_002}"
+    old "Only half a stick left… And at the other end… L-Louise's…{#sp91_s1851_002}"
     new "サイト：（ポッチーはあと半分……その先には……る、ルイズの……が……）"
 
-    old "Here I should just take the plunge and settle it in one go…{#sp91_s1851_003}"
+    old "I-I should just go for it and finish this in one bite…{#sp91_s1851_003}"
     new "サイト：（こ、ここは思い切って一気に勝負に……）"
 
     old "…S-Saito!{#sp91_s1851_004}"
@@ -48660,7 +48660,7 @@ translate japanese strings:
     old "I-It's nothing.{#sp91_s1853_004}"
     new "サイト：な、なんでもないです。"
 
-    old "Hey, it takes a little courage for a guy to do something so sweet!{#sp91_s1853_005}"
+    old "I-It takes guts for a guy to do something this sappy!{#sp91_s1853_005}"
     new "サイト：（お、男がそういう甘ったるいことをするのにはちょっぴり勇気がいるんだよ！）"
 
     old "W-Well, it's fine. Nobody can see us here…{#sp91_s1853_006}"
@@ -48672,7 +48672,7 @@ translate japanese strings:
     old "Derf, I'm putting you out in the hallway for a bit.{#sp91_s1853_008}"
     new "サイト：デルフ、ちょっと廊下に出すぞ。"
 
-    old "…You noticed, did you? No harm in it, partner.{#sp91_s1853_009}"
+    old "…So you noticed me, huh? Aw, let me stay, partner.{#sp91_s1853_009}"
     new "デルフリンガー：……気付いたか。いいじゃねえかよぉ。相棒。"
 
     old "A-And if it goes well?{#sp91_s1854_002}"
@@ -48687,7 +48687,7 @@ translate japanese strings:
     old "It's a game, so no rewards.{#sp91_s1854_005}"
     new "ルイズ：ゲームだからご褒美はなしよ。"
 
-    old "…B-But instead… I won't get mad even if something happens.{#sp91_s1854_006}"
+    old "…B-But I'll let it slide if there's an… accident.{#sp91_s1854_006}"
     new "ルイズ：……そ、そのかわり。……じ、事故が起きても、怒らないでいてあげるわ。"
 
     old "Huh? An accident?{#sp91_s1854_007}"
@@ -48696,7 +48696,7 @@ translate japanese strings:
     old "T-That's the deal! And you'd better take it seriously, okay?!{#sp91_s1854_008}"
     new "ルイズ：そ、そのかわりっ！ちゃ、ちゃんと真剣にやるんだからねっ。"
 
-    old "Why are you getting all worked up by yourself?!{#sp91_s1854_009}"
+    old "Why are you getting so worked up all of a sudden?!{#sp91_s1854_009}"
     new "サイト：なに１人でヒートアップしてるんですか！"
 
     old "N-No, but… that's… no way…{#sp91_s1855_002}"
@@ -48705,7 +48705,7 @@ translate japanese strings:
     old "W-What are you squirming like that for?! It's creepy, you know?{#sp91_s1855_003}"
     new "ルイズ：な、なな、何を身悶えてるのよ！気持ち悪いでしょ？"
 
-    old "I-I'm sorry. I'm only a dog, and I let myself have too audacious a dream.{#sp91_s1855_004}"
+    old "I-I'm sorry. It seems a mere dog like me has been dreaming a little too big.{#sp91_s1855_004}"
     new "サイト：す、すいませんでした。犬の分際で大それた夢を見てしまったようです。"
 
     old "…Eh? W-Wait! Hold on! What exactly were you imagining?!{#sp91_s1855_005}"
@@ -48720,7 +48720,7 @@ translate japanese strings:
     old "…{#sp91_s1856_010}"
     new "ルイズ：……。"
 
-    old "…Eep, I locked eyes with Louise up close!{#sp91_s1856_011}"
+    old "…Whoa, we're face-to-face, looking right into each other's eyes!{#sp91_s1856_011}"
     new "サイト：（……うわわっ、間近でルイズと目が合っちゃった）"
 
     old "…C-Close your eyes!{#sp91_s1856_012}"
@@ -48744,7 +48744,7 @@ translate japanese strings:
     old "…Crunch… crunch… crunch.{#sp91_s1856_020}"
     new "ルイズ：……ポリ……ポリ……ポリ。"
 
-    old "The sound of eating the pocky feels so loud…{#sp91_s1856_021}"
+    old "I-I never knew a biscuit stick could crunch so loudly…{#sp91_s1856_021}"
     new "サイト：（ぽ、ポッチーを食べる音がこんなに大きく感じるなんて……）"
 
     old "…I can even sense Louise's beautiful hair swaying right there.{#sp91_s1856_022}"
@@ -48771,7 +48771,7 @@ translate japanese strings:
     old "…{#sp91_s1857_012}"
     new "ルイズ：……。"
 
-    old "…Um, so?{#sp91_s1857_013}"
+    old "…Um, well…?{#sp91_s1857_013}"
     new "サイト：……ええと、あの？"
 
     old "…G-Geez! Why did you open your eyes?! It's embarrassing!{#sp91_s1857_015}"
@@ -48795,13 +48795,13 @@ translate japanese strings:
     old "…Gah, I froze!{#sp91_s1858_004}"
     new "サイト：（……くっ、とまっちまった！）"
 
-    old "Here, finish the rest in one go!{#sp91_s1858_005}"
+    old "I'll finish the rest in one bite!{#sp91_s1858_005}"
     new "サイト：（ここは残りを一息にっ！）"
 
     old "…N-No! I can't take it anymore! I can't hold back!{#sp91_s1858_006}"
     new "ルイズ：……ダ、ダメっ！もう限界っ！耐えられないっ！"
 
-    old "Huh?! Casting a spell out of nowhere!? That's not normal!{#sp91_s1858_022}"
+    old "Who casts a spell out of the blue like that?!{#sp91_s1858_022}"
     new "サイト：って……いきなり、魔法を撃つかよ！普通っ！"
 
     old "…No good. Here I should pull back to protect Louise's purity…{#sp91_s1859_002}"
@@ -48816,16 +48816,16 @@ translate japanese strings:
     old "Pulling back would be rude, I guess… Let me lean in a little…{#sp91_s1859_005}"
     new "サイト：（さすがに、引いたらそりゃ失礼か……。少し前に出てみよう……）"
 
-    old "K-Kyaaaaah!! Too close—!{#sp91_s1859_006}"
+    old "E-Eeeek! Too close!{#sp91_s1859_006}"
     new "ルイズ：きっ、きゃあああぁぁっっ！！近すぎー！"
 
-    old "…It's because Saito moved all of a sudden! I-It was embarrassing!{#sp91_s1859_023}"
+    old "…Y-You moved so suddenly, Saito! I-I was embarrassed!{#sp91_s1859_023}"
     new "ルイズ：……サ、サイトが急に動くからよ！は、恥ずかしかったんだからぁ！"
 
     old "If it's that embarrassing… you shouldn't have done it in the first place.{#sp91_s1860_004}"
     new "サイト：（そんなに恥ずかしいのなら……、最初からやらなきゃいいだろ）"
 
-    old "Hey, hey, Saito. Come here a moment.{#sp_d1_d_000}"
+    old "H-Hey, Saito. Come here a moment.{#sp_d1_d_000}"
     new "ルイズ：ね、ねえ、サイト。ちょっとこっちに来て。"
 
     old "Huh? What is it?{#sp_d1_d_001}"
@@ -48843,10 +48843,10 @@ translate japanese strings:
     old "I'll accompany you, mistress.{#sp_d1_c_1700_1726}"
     new "お供します、ご主人様"
 
-    old "I refuse, absolutely.{#sp_d1_c_1700_1727}"
+    old "Absolutely not!{#sp_d1_c_1700_1727}"
     new "断固断る"
 
-    old "All right, fine.{#sp_d1_d_004}"
+    old "All right, if I must.{#sp_d1_d_004}"
     new "サイト：分かったよ、仕方ないな。"
 
     old "W-What? I mean—if you don't want to, you don't have to come.{#sp_d1_d_005}"
@@ -48855,7 +48855,7 @@ translate japanese strings:
     old "There's no need to force yourself to follow me.{#sp_d1_d_006}"
     new "ルイズ：無理について来る必要なんてないんだから。"
 
-    old "Hey now. Saying that with such a face…{#sp_d1_d_007}"
+    old "Oh, come on. How can she say that with that look on her face?{#sp_d1_d_007}"
     new "サイト：（おいおい。そんな顔してよく言うよ）"
 
     old "If I said I wasn't coming, who knows what she'd do…{#sp_d1_d_008}"
@@ -48879,16 +48879,16 @@ translate japanese strings:
     old "N-No. It's just…{#sp_d1_d_014}"
     new "ルイズ：べ、別に。あ、ただ……。"
 
-    old "And what is 'just'?{#sp_d1_d_015}"
+    old "Just what?{#sp_d1_d_015}"
     new "サイト：ただ、なに？"
 
     old "I was just thinking—if you were always this obedient, things would be easier!{#sp_d1_d_016}"
     new "ルイズ：い、いつもこれくらい素直なら楽なのにって思っただけよ！"
 
-    old "T-There! Let's go!{#sp_d1_d_017}"
+    old "C-Come on! Let's go!{#sp_d1_d_017}"
     new "ルイズ：ほ、ほらっ！行くわよっ！！"
 
-    old "I refuse, absolutely.{#sp_d1_d_018}"
+    old "Absolutely not.{#sp_d1_d_018}"
     new "サイト：断固断る。"
 
     old "I'm not losing today!{#sp_d1_d_019}"
@@ -48897,7 +48897,7 @@ translate japanese strings:
     old "No! No, no, no! Never, even if the world turns upside down!!{#sp_d1_d_020}"
     new "サイト：イヤだ！イヤったらイヤだっ！絶対に、世界が逆立ちしてもっっ！！"
 
-    old "I'll stick to my own will, no matter what…{#sp_d1_d_021}"
+    old "I'm standing my ground this time…{#sp_d1_d_021}"
     new "サイト：（俺は断固として自分の意志を……）"
 
     old "…{#sp_d1_d_022}"
@@ -48906,7 +48906,7 @@ translate japanese strings:
     old "Wait—she's angry!!{#sp_d1_d_023}"
     new "サイト：（って、なんか怒ってるし！！）"
 
-    old "U-Um… Actually… I'm starting to want to go… maybe.{#sp_d1_d_024}"
+    old "Uh, actually… I think I might want to come along after all…{#sp_d1_d_024}"
     new "サイト：あ、いや……。やっぱ……行きたくなってきた……かも。"
 
     old "Really?{#sp_d1_d_025}"
@@ -48924,7 +48924,7 @@ translate japanese strings:
     old "Huh?{#sp_d1_d_029}"
     new "サイト：へっ？"
 
-    old "I had it specially made for you, so eat it gratefully.{#sp_d1_d_030}"
+    old "I had this made especially for you, so eat up and be grateful.{#sp_d1_d_030}"
     new "ルイズ：わたしが特別に作らせたんだから、ありがたく食べなさい。"
 
     old "Eh? You had it made?{#sp_d1_d_031}"
@@ -48933,19 +48933,19 @@ translate japanese strings:
     old "…Eh? Ah!{#sp_d1_d_032}"
     new "ルイズ：……えっ？あっっ！？"
 
-    old "N-No, that's not it! Don't say weird things!{#sp_d1_d_033}"
+    old "N-No! What are you talking about?!{#sp_d1_d_033}"
     new "ルイズ：ち、違うわよっ！何言ってるのっ！！"
 
-    old "D-Don't get full of yourself! I-It's just left over, so I had them keep it for you!{#sp_d1_d_034}"
+    old "D-Don't flatter yourself! Th-There was some left over, so I asked them to save it!{#sp_d1_d_034}"
     new "ルイズ：お、思い上がらないでよねっ！の、残っちゃったから、取っておいてもらったのよっっ！！"
 
-    old "W-Why do I have to specially order food for you anyway!{#sp_d1_d_035}"
+    old "W-Why would I go out of my way to have them cook for you?!{#sp_d1_d_035}"
     new "ルイズ：わ、わた、わたしが、何でわざわざあんたのために作ってもらわないといけないのよっ！"
 
     old "Ah… Okay, okay. I get it. So… can I take this?{#sp_d1_d_036}"
     new "サイト：あ……うん。分かった分かった。それで……これ、もらっていいのか？"
 
-    old "T-That's what I'm saying! I'm not one to dangle food in front of you!{#sp_d1_d_037}"
+    old "I-I just said you could! You think I'd put food right in front of you and tell you to leave it?!{#sp_d1_d_037}"
     new "ルイズ：だ、だからそう言ってるでしょ！目の前に置いてお預け、なんて言わないわよ。"
 
     old "Mm. Then, let's dig in.{#sp_d1_d_038}"
@@ -48954,7 +48954,7 @@ translate japanese strings:
     old "Here—open up.{#sp_d1_d_039}"
     new "ルイズ：はい、あーん。"
 
-    old "W-Wait!!{#sp_d1_d_040}"
+    old "A-Again?!{#sp_d1_d_040}"
     new "サイト：ま、またっ！！"
 
 
@@ -48967,19 +48967,19 @@ translate japanese strings:
     old "No, I don't want to!{#sp_d1_c_1728_1730}"
     new "イヤだっ！"
 
-    old "A-Ahh, aaahn!{#sp_d1_c_1728_1731}"
+    old "A-Aah…{#sp_d1_c_1728_1731}"
     new "あ、あーん"
 
     old "Because it's embarrassing!{#sp_d1_d_043}"
     new "サイト：だって恥ずかしいじゃん。"
 
-    old "Wha—! N-No, no, no…{#sp_d1_d_044}"
+    old "Wha…! Wh-Wh-What…?!{#sp_d1_d_044}"
     new "ルイズ：なっ！ななななな……。"
 
     old "I-It's not! I'm not embarrassed at all!{#sp_d1_d_045}"
     new "ルイズ：べ、べ、べ、別にっ！は、恥ずかしくなんかないわよっ！"
 
-    old "W-What are you saying? Are you an idiot?{#sp_d1_d_046}"
+    old "W-What are you talking about?! Are you stupid or something?! I-It's not like I'm embarrassed…{#sp_d1_d_046}"
     new "ルイズ：な、何言ってるのよっ！ば、馬鹿じゃないかしらっ！べ、別にわたしは恥ずかしくなんか……。"
 
     old "I-I wasn't talking about you, Louise—about me…{#sp_d1_d_047}"
@@ -48997,30 +48997,30 @@ translate japanese strings:
     old "No!!{#sp_d1_d_051}"
     new "サイト：イヤだっ！！"
 
-    old "What? You're saying you can't accept someone's kindness?{#sp_d1_d_052}"
+    old "What?! You're turning down my kind offer?!{#sp_d1_d_052}"
     new "ルイズ：なんですって！人の厚意を受け取れないって言うのっ！"
 
     old "Look—kindness isn't something you force on someone…{#sp_d1_d_053}"
     new "サイト：あのなぁ、厚意っていうのは押しつけるもんじゃあ……。"
 
-    old "I won't forgive you for that! If you won't eat it, I'll make you—{#sp_d1_d_054}"
+    old "I won't put up with that kind of selfishness! If you won't eat it, I'll have to force you…{#sp_d1_d_054}"
     new "ルイズ：許さないわ、そんなワガママっ！食べないっていうんなら、力づくでも……。"
 
-    old "Whoa—killing intent!?{#sp_d1_d_055}"
+    old "I-Is she out for blood?!{#sp_d1_d_055}"
     new "サイト：（さ、殺気！？）"
 
-    old "O-Okay! I'll eat it! I'll eat it! Let's dig in!{#sp_d1_d_056}"
+    old "O-Okay! I'll eat! I'll eat it! Here goes!{#sp_d1_d_056}"
     new "サイト：わ、分かった！喰う、食べるっ！いただきます！！"
 
     old "Honestly… You should've just said so from the start.{#sp_d1_d_057}"
     new "ルイズ：まったく……。最初からそういえばいいのよ。"
 
 
-    old "…Aahn.{#sp_d1_d_059}"
+    old "…Ahh.{#sp_d1_d_059}"
     new "サイト：……あーん。"
 
 
-    old "Well… nothing weird in it, and it tastes good…{#sp_d1_d_061}"
+    old "W-Well, I doubt there's anything weird in it, and it does taste good…{#sp_d1_d_061}"
     new "サイト：（ま、まあ、変なもの入ってないだろうし、美味いことは美味いし……）"
 
     old "Oh, you're being obedient. Maybe you're finally starting to understand.{#sp_d1_d_062}"
@@ -49042,7 +49042,7 @@ translate japanese strings:
     old "Once more!{#sp_d1_d_068}"
     new "ルイズ：もう一回！"
 
-    old "O-Okay… Aahn.{#sp_d1_d_069}"
+    old "O-Okay… Ahh.{#sp_d1_d_069}"
     new "サイト：わ、分かったよ……。……あーん。"
 
     old "Very good. Here—open up.{#sp_d1_d_070}"
@@ -49067,10 +49067,10 @@ translate japanese strings:
     new "ルイズ：ほらっ、あーん。"
 
 
-    old "What's this weird feeling—embarrassing and itchy all at once…{#sp_d1_d_078}"
+    old "What's this weird feeling? I'm embarrassed, but I'm all tingly, too…{#sp_d1_d_078}"
     new "サイト：（なんだこの、気恥ずかしいやら痒いやら、複雑な気分は……）"
 
-    old "What kind of penalty game is this…?{#sp_d1_d_079}"
+    old "What did I do to deserve this…?{#sp_d1_d_079}"
     new "サイト：（なんの罰ゲームっすか……）"
 
     old "I wanted to know how you truly felt.{#dupmerge_0004}"
@@ -49201,3 +49201,36 @@ translate japanese strings:
 
     old "KABOOM!{#p1p_15620}"
     new "null：ドゴォォーーーン！"
+
+    old "……… …… …{#p1q_15729}"
+    new "null：………。……。…。"
+
+    old "……… …… …{#p1q_15758}"
+    new "null：………。……。…。"
+
+    old "……… …… …{#p1q_15833}"
+    new "null：………。……。…。"
+
+    old "……… …… …{#p1q_17028}"
+    new "null：………。……。…。"
+
+    old "Y-Yelp!{#p1q_16019}"
+    new "サイト：きゃ、きゃいーーーんっ！"
+
+    old "Y-Yelp!{#p1q_16025}"
+    new "サイト：きゃ、きゃいーーーんっ！"
+
+    old "…Huh?{#p1q_16240}"
+    new "サイト：……へっ？"
+
+    old "Yep! I sure am!{#p1q_16268}"
+    new "うん！ 空いてる空いてる！！"
+
+    old "Is this some kind of forfeit?{#p1q_16350}"
+    new "何の罰ゲーム？"
+
+    old "What's this punishment for?{#p1q_sp_l1_161}"
+    new "何の罰ゲーム？"
+
+    old "Is this poisoned or something?{#p1q_sp_l1_184}"
+    new "これ、毒でも入ってる？"

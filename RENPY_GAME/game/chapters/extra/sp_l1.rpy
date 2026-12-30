@@ -7,7 +7,7 @@ label sp_l1:
     l "Hey, um, Saito. Are you hungry?"
 
     voice "sp_l1_s_001"
-    s "Huh? Wh-what do you want, out of the blue?"
+    s "Huh? W-Why do you ask all of a sudden?"
 
     voice "sp_l1_l_002"
     l "You're hun-gry, aren't you?"
@@ -17,7 +17,7 @@ label sp_l1:
     menu:
         "Yep! Starving, totally starving!!":
             voice "sp_l1_s_003"
-            s "Yep! Starving, totally starving!!"
+            s "Yep! I sure am!{#p1q_16268}"
 
             th "I don't really understand it, but… I guess I should stay on her good side for now."
             
@@ -51,15 +51,15 @@ label sp_l1:
             voice "sp_l1_s_008"
             s "Not in the slightest! Absolutely not! Not even a little bit!!"
 
-            th "I will firmly stand by my own will…"
+            th "I'm sticking to my guns…"
 
             voice "sp_l1_l_009"
             l "…"
 
-            th "Though, she actually seems to be angry!!"
+            th "Wait, she's mad at me!"
 
             voice "sp_l1_s_009"
-            s "Oh, no… On second thought… my stomach might be empty…"
+            s "Uh, no… On second thought… maybe I am a little hungry…"
 
             voice "sp_l1_l_010"
             l "Really?"
@@ -113,7 +113,7 @@ label sp_l1:
     l "Ah… W-well, d-don't misunderstand me!"
 
     voice "sp_l1_l_014"
-    l "It's not like I prepared this just to make you eat it!!"
+    l "It's not like I made this just to feed you!"
 
     $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "sp_l1_l_015"
@@ -124,7 +124,7 @@ label sp_l1:
 
     $ show_sprites(("l 3 shy", "s 3 sad"))
     voice "sp_l1_l_016"
-    l "Y-yes, exactly! Because I just had extra!"
+    l "Y-Yes! There was some left over, that's all!"
 
     voice "sp_l1_s_016"
     s "Ah… alright. I get it, I get it. No need to get so mad."
@@ -142,7 +142,7 @@ label sp_l1:
     l "W-well then…"
 
     voice "sp_l1_s_018"
-    s "Yeah. Here's the spoon."
+    s "Yeah. Can I have the spoon?"
 
     $ fade_fx("l_feed", type="cg")
     voice "sp_l1_l_019"
@@ -158,9 +158,9 @@ label sp_l1:
     s "…"
 
     menu:
-        "Is this some kind of punishment game?":
+        "What's this punishment for?{#p1q_sp_l1_161}":
             voice "sp_l1_s_032"
-            s "Is this some kind of punishment game?"
+            s "Is this some kind of forfeit?{#p1q_16350}"
 
             $ dissolve_fx("l_feed_3", type="cg")
             voice "sp_l1_l_031"
@@ -176,12 +176,12 @@ label sp_l1:
             s "Hey, there's no need to get mad."
 
             voice "sp_l1_l_033"
-            l "Come on! Say 'ahhh'!"
+            l "Come on! Say 'ahh'!{#sp91_s1721_008}"
 
             voice "sp_l1_s_035"
-            "Ah, ahh…"
+            s "Ah, ahh…"
 
-        "Does this have poison in it or something?":
+        "Is this poisoned or something?{#p1q_sp_l1_184}":
             voice "sp_l1_s_021"
             s "Does this have poison in it or something?"
 
@@ -196,7 +196,7 @@ label sp_l1:
             l "Good grief, you're a total idiot. You have no idea how a woman's heart works…"
 
             voice "sp_l1_s_023"
-            s "Huh? Woman's heart?"
+            s "Huh? A woman's heart?"
 
             voice "sp_l1_l_023"
             l "Never mind! Just eat, I said!!"
@@ -211,7 +211,7 @@ label sp_l1:
             th "I have no idea what she's scheming, but… it's best not to cross her."
 
             voice "sp_l1_l_030"
-            l "Oh, my, you're not being very honest with yourself today. I wish it were always like this."
+            l "Oh my, aren't you obedient today! If only you were always like this."
 
     $ dissolve_fx("l_feed", type="cg")
     voice "sp_l1_s_025"
@@ -227,7 +227,7 @@ label sp_l1:
     l "Really!?"
 
     voice "sp_l1_s_027"
-    s "Oh yeah, the cafeteria food here is really good, you know!"
+    s "Man, they sure know how to cook in this dining hall!"
 
     $ dissolve_fx("l_feed_2", type="cg")
     voice "sp_l1_l_026"
@@ -263,10 +263,10 @@ label sp_l1:
     s "No… what's wrong?"
 
     voice "sp_l1_l_035"
-    l "Anyway… anyway, I'm just…!!"
+    l "As if… As if I mattered to you at all!"
 
     voice "sp_l1_s_038"
-    s "N-no, I mean, what?"
+    s "N-No, I mean… what's wrong?"
 
     voice "sp_l1_l_036"
     l "Saito, you fool!!!"
@@ -276,7 +276,7 @@ label sp_l1:
     voice "sp_l1_s_039"
     s "Oh… She ran off."
 
-    th "Why is she getting so mad anyway, she's such a weirdo…"
+    th "What's she so mad about? She's so weird…"
 
     $ show_sprites(None, anim_out="slide_right")
 

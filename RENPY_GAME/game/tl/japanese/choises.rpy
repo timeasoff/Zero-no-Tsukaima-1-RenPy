@@ -2744,16 +2744,16 @@ translate japanese strings:
     old "H-Huh, is this me?{#sp90_c_1547_1651}"
     new "こ、これが、ボク？"
 
-    old "Th-This is… me?{#sp90_c_1548_1657}"
+    old "Th-That guy… is me?{#sp90_c_1548_1657}"
     new "こ、これが……俺？"
 
-    old "Th-This is… little me?{#sp90_c_1548_1658}"
+    old "Th-That's… little old me?{#sp90_c_1548_1658}"
     new "こ、これが……ボク？"
 
-    old "I'm all dirty. She got me all dirty.{#sp90_c_1548_1659}"
+    old "I'm ruined. She's ruined me.{#sp90_c_1548_1659}"
     new "汚れちゃった。汚されちゃったよ"
 
-    old "First of all, let go of her hand, Guiche.{#sp90_c_1549_1665}"
+    old "First, let go of my hand, Guiche.{#sp90_c_1549_1665}"
     new "とりあえず、手を離せギーシュ"
 
     old "How do you like it, Guiche-sama?{#sp90_c_1549_1666}"
@@ -2864,7 +2864,7 @@ translate japanese strings:
     old "Bawl and beg her to stop{#sp90_c_1620_1621}"
     new "号泣してやめてもらう"
 
-    old "Actually let her use me as the target{#sp90_c_1620_1622}"
+    old "Let her use me for target practice{#sp90_c_1620_1622}"
     new "本当に的にしてもらう"
 
     old "Give up and pray to God?{#sp90_c_1620_1623}"
@@ -2873,7 +2873,7 @@ translate japanese strings:
     old "Yip yip!{#sp90_c_1628_1629}"
     new "キャインキャイン！"
 
-    old "…Please just call me a dog already!{#sp90_c_1628_1630}"
+    old "…Just call me a dog, woof!{#sp90_c_1628_1630}"
     new "……もう犬と呼んでくださいワン！"
 
     old "H-Hey! I'm not a dog!{#sp90_c_1628_1631}"
@@ -2888,25 +2888,25 @@ translate japanese strings:
     old "What should I do?{#sp90_c_1636_1639}"
     new "どうしよう？"
 
-    old "……Why did this have to happen to me?{#sp90_c_1644_1645}"
+    old "…Why me?{#sp90_c_1644_1645}"
     new "……なんでこんな目に"
 
-    old "Japan was nice, wasn't it……{#sp90_c_1644_1646}"
+    old "I miss Japan…{#sp90_c_1644_1646}"
     new "日本は良かったな……"
 
-    old "This place is nice too, but……{#sp90_c_1644_1647}"
+    old "This place is nice too, but…{#sp90_c_1644_1647}"
     new "ここもいいところだけど"
 
-    old "No breasts, so the clothes feel normal?{#sp90_c_1652_1653}"
+    old "Is that why her clothes fit me so well?{#sp90_c_1652_1653}"
     new "胸がないから服に違和感がない？"
 
-    old "Even without a chest, I'm still cute, right?{#sp90_c_1652_1654}"
+    old "You can be cute even with a flat chest.{#sp90_c_1652_1654}"
     new "胸がなくてもかわいいよな"
 
     old "Could it be that my chest is bigger?{#sp90_c_1652_1655}"
     new "もしかして、俺の方が胸が大きい？"
 
-    old "Q-Quick, spin around!{#sp90_c_1660_1661}"
+    old "G-Give us a twirl!{#sp90_c_1660_1661}"
     new "く、くるっと回って！"
 
     old "Have mercy!{#sp90_c_1660_1662}"
@@ -2915,7 +2915,7 @@ translate japanese strings:
     old "D-Do you want to see?{#sp90_c_1660_1663}"
     new "み、見たいんですか？"
 
-    old "A-am I really that pretty…{#sp90_c_1668_1669}"
+    old "A-Am I really that pretty…?{#sp90_c_1668_1669}"
     new "そ、そんなにきれいかしら……"
 
     old "…W-well, of course… wouldn't you say?{#sp90_c_1668_1670}"
@@ -2924,46 +2924,46 @@ translate japanese strings:
     old "I-I'm not happy…{#sp90_c_1668_1671}"
     new "う、うれしくない……"
 
-    old "W-what kind of face do you want me to make?!{#sp90_c_1676_1677}"
+    old "W-What kind of face am I supposed to make?!{#sp90_c_1676_1677}"
     new "ど、どんな顔しろっていうんだよっ！"
 
-    old "…W-what do you mean, a familiar-like face?{#sp90_c_1676_1678}"
+    old "…W-What does a familiar look like?{#sp90_c_1676_1678}"
     new "……つ、使い魔らしい顔って？"
 
-    old "Woof! Master!{#sp90_c_1676_1679}"
+    old "Woof! Mistress!{#sp90_c_1676_1679}"
     new "わん！　ご主人様！"
 
     old "W-Woof!{#sp90_c_1684_1685}"
     new "わ、わんっ！"
 
-    old "Could I take back the last one…?{#sp90_c_1684_1686}"
+    old "Can I take that last one back…?{#sp90_c_1684_1686}"
     new "最後のは取り消しては……？"
 
-    old "What about Louise's repentance?{#sp90_c_1684_1687}"
+    old "What about you, Louise? Aren't you sorry?{#sp90_c_1684_1687}"
     new "ルイズの反省は？"
 
-    old "W-Were you watching the whole time?!{#sp90_c_1692_1693}"
+    old "W-Were you spying on me the whole time?!{#sp90_c_1692_1693}"
     new "ず、ずっと覗いてたんですか！"
 
-    old "Then don't make me wash them in the first place!{#sp90_c_1692_1694}"
+    old "Then why make me do the laundry?!{#sp90_c_1692_1694}"
     new "だったら最初から洗わせるな！"
 
     old "It's a dream! It's a dream! It's a dream!{#sp90_c_1692_1695}"
     new "夢だ！　夢だ！　夢だ！"
 
-    old "Yeah! I'm hungry, I'm hungry!!{#sp91_c_1699_1717}"
+    old "Yeah! I'm starving!{#sp91_c_1699_1717}"
     new "うん！　空いてる空いてる！！"
 
-    old "Somehow, I'm starting to feel hungry.{#sp91_c_1699_1718}"
+    old "Come to think of it, I am a little hungry.{#sp91_c_1699_1718}"
     new "なんか、空いてる気がしてきた"
 
-    old "Definitely not hungry.{#sp91_c_1699_1719}"
+    old "Absolutely not!{#sp91_c_1699_1719}"
     new "断固空いてない"
 
     old "Well, maybe I am hungry.{#sp91_c_1701_1733}"
     new "まあ、空いてるかな"
 
-    old "Actually, I'm starving!!{#sp91_c_1701_1734}"
+    old "Actually, I'm starving!{#sp91_c_1701_1734}"
     new "実はぺこぺこ！！"
 
     old "Well then, that's settled.{#sp91_c_1701_1735}"
@@ -2975,7 +2975,7 @@ translate japanese strings:
     old "…I-I don't understand.{#sp91_c_1702_1742}"
     new "……わ、分からないです"
 
-    old "O-oh, the wolf-san inside me is…!{#sp91_c_1702_1743}"
+    old "Th-The wolf in me…!{#sp91_c_1702_1743}"
     new "お、俺の中の狼さんが……！"
 
     old "It… might have felt good.{#sp91_c_1703_1749}"
@@ -2984,19 +2984,19 @@ translate japanese strings:
     old "Where did you learn to do that!?{#sp91_c_1703_1750}"
     new "どこで覚えてきたんだよっ！"
 
-    old "H-heh, stay calm! Stay calm!{#sp91_c_1703_1751}"
+    old "S-Stay calm! Stay calm!{#sp91_c_1703_1751}"
     new "へ、平常心！　平常心！"
 
     old "H-Help!{#sp91_c_1704_1757}"
     new "た、助けて！"
 
-    old "The wolf in my heart is…{#sp91_c_1704_1758}"
+    old "The wolf in me is waking up…{#sp91_c_1704_1758}"
     new "俺の心の狼さんが……"
 
     old "S-So soft…{#sp91_c_1704_1759}"
     new "や、やわらかい……"
 
-    old "Her sleeping face is really cute…{#sp91_c_1705_1765}"
+    old "She's so cute when she's asleep…{#sp91_c_1705_1765}"
     new "寝顔はホントかわいいよな"
 
     old "Wicked thoughts…{#sp91_c_1705_1766}"
@@ -3014,10 +3014,10 @@ translate japanese strings:
     old "Refuse!{#sp91_c_1706_1775}"
     new "断る！"
 
-    old "Honestly…{#sp91_c_1707_1781}"
+    old "Tell her the truth…{#sp91_c_1707_1781}"
     new "正直に……"
 
-    old "Try teasing her?{#sp91_c_1707_1782}"
+    old "Tease her a little?{#sp91_c_1707_1782}"
     new "からかってみる？"
 
     old "Laugh it off.{#sp91_c_1707_1783}"
@@ -3032,10 +3032,10 @@ translate japanese strings:
     old "Then, please do.{#sp91_c_1708_1791}"
     new "それじゃお願いします"
 
-    old "Can't settle down.{#sp91_c_1709_1797}"
+    old "I can't relax.{#sp91_c_1709_1797}"
     new "落ち着かない"
 
-    old "Eerie and scary!{#sp91_c_1709_1798}"
+    old "This is creeping me out!{#sp91_c_1709_1798}"
     new "不気味で怖い！"
 
     old "I'm so excited I could dance!{#sp91_c_1709_1799}"
@@ -3044,34 +3044,34 @@ translate japanese strings:
     old "O-of course!{#sp91_c_1710_1805}"
     new "も、もちろん！"
 
-    old "I'll handle it constructively.{#sp91_c_1710_1806}"
+    old "I'll give it some serious thought.{#sp91_c_1710_1806}"
     new "前向きに善処します"
 
-    old "M-maybe it's impossible, though?{#sp91_c_1710_1807}"
+    old "I-I'm not sure I can…{#sp91_c_1710_1807}"
     new "む、無理じゃないかと？"
 
-    old "Luise is cute.{#sp91_c_1711_1813}"
+    old "Louise is cute.{#sp91_c_1711_1813}"
     new "ルイズはかわいい"
 
-    old "Luise is cute too.{#sp91_c_1711_1814}"
+    old "Louise is cute too.{#sp91_c_1711_1814}"
     new "ルイズもかわいい"
 
     old "But, she's flat-chested…{#sp91_c_1711_1815}"
     new "でも、貧乳が……"
 
-    old "……Eh, I'll pass.{#sp91_c_1712_1821}"
+    old "…Eh, I'll pass.{#sp91_c_1712_1821}"
     new "……え、遠慮します"
 
     old "Ah, love and passion, you say…?{#sp91_c_1712_1822}"
     new "あ、愛と情熱って……"
 
-    old "Should I do it like Gishe?{#sp91_c_1712_1823}"
+    old "Should I do it like Guiche?{#sp91_c_1712_1823}"
     new "ギーシュみたいにやればいいの？"
 
     old "I care about you.{#sp91_c_1713_1829}"
     new "気にかけています"
 
-    old "Maybe I do…?{#sp91_c_1713_1830}"
+    old "Maybe I do care…{#sp91_c_1713_1830}"
     new "気にしてる…かも？"
 
     old "What's that even supposed to mean?{#sp91_c_1713_1831}"
@@ -3086,7 +3086,7 @@ translate japanese strings:
     old "…With our feet?{#sp91_c_1714_1839}"
     new "……足で？"
 
-    old "What happens if we eat it all the way?{#sp91_c_1715_1845}"
+    old "What happens when we get to the end?{#sp91_c_1715_1845}"
     new "最後まで食べたらどうなるの？"
 
     old "G-Gladly!{#sp91_c_1715_1846}"
@@ -3095,28 +3095,28 @@ translate japanese strings:
     old "P-Please, spare me.{#sp91_c_1715_1847}"
     new "か、勘弁してください"
 
-    old "It's a bit embarrassing, don't you think?{#sp91_c_1716_1853}"
+    old "That might be a little embarrassing…{#sp91_c_1716_1853}"
     new "ちょっと恥ずかしいかも？"
 
     old "And if it works out?{#sp91_c_1716_1854}"
     new "うまくいったときは？"
 
-    old "……M-Marvelous.{#sp91_c_1716_1855}"
+    old "…M-Marvelous.{#sp91_c_1716_1855}"
     new "……す、素晴らしい"
 
-    old "What punishment game is this?{#sp91_c_1720_1721}"
+    old "What's this punishment for?{#sp91_c_1720_1721}"
     new "何の罰ゲーム？"
 
     old "Is there poison in this?{#sp91_c_1720_1722}"
     new "これ、毒でも入ってる？"
 
-    old "'Ahh'.{#sp91_c_1720_1723}"
+    old "Ahh…{#sp91_c_1720_1723}"
     new "あーん"
 
-    old "It's a very unique flavor{#sp91_c_1736_1737}"
+    old "That's quite a distinctive flavor.{#sp91_c_1736_1737}"
     new "大変個性的なお味です"
 
-    old "Somehow, tears came to my eyes{#sp91_c_1736_1738}"
+    old "I'm tearing up for some reason…{#sp91_c_1736_1738}"
     new "なんか、涙が出てきた"
 
     old "It's awful!!{#sp91_c_1736_1739}"
@@ -3128,16 +3128,16 @@ translate japanese strings:
     old "I-I'm not happy about this at all!{#sp91_c_1744_1746}"
     new "う、嬉しくなんてないぞっ！"
 
-    old "But I can't hold back!{#sp91_c_1744_1747}"
+    old "I-I can't hold back!{#sp91_c_1744_1747}"
     new "が、我慢できない！"
 
     old "I'm happy. Please continue.{#sp91_c_1752_1753}"
     new "うれしいです。続けてください"
 
-    old "D-Don't be all over me!{#sp91_c_1752_1754}"
+    old "D-Don't cling to me like that!{#sp91_c_1752_1754}"
     new "べ、ベタベタするな！"
 
-    old "My reason is at its limit!{#sp91_c_1752_1755}"
+    old "I-I'm about to lose control!{#sp91_c_1752_1755}"
     new "り、理性の限界がぁっ！"
 
     old "S-Stop it!{#sp91_c_1760_1761}"
@@ -3158,16 +3158,16 @@ translate japanese strings:
     old "What if I let myself go wild?{#sp91_c_1768_1771}"
     new "暴走してしまうのも？"
 
-    old "Gently… take it off…{#sp91_c_1776_1777}"
+    old "Gently slip my arm out…{#sp91_c_1776_1777}"
     new "そっと、外して……"
 
-    old "Endure it, endure it!{#sp91_c_1776_1778}"
+    old "Hang in there! Hang in there!{#sp91_c_1776_1778}"
     new "我慢我慢！"
 
     old "Wake Louise up…{#sp91_c_1776_1779}"
     new "ルイズを起こして……"
 
-    old "This slow torture is too cruel~~!{#sp91_c_1784_1785}"
+    old "It's cruel to leave me hanging like this!{#sp91_c_1784_1785}"
     new "生殺しなんて酷すぎるって～～！"
 
     old "I-If you come at me, what am I supposed to do?{#sp91_c_1784_1786}"
@@ -3176,13 +3176,13 @@ translate japanese strings:
     old "I'll accept the punishment willingly.{#sp91_c_1784_1787}"
     new "罰は甘んじて受けます"
 
-    old "It might hurt a little?{#sp91_c_1792_1793}"
+    old "Th-That hurts a little…{#sp91_c_1792_1793}"
     new "ち、ちょっと痛いかも？"
 
-    old "Endure! Endure!{#sp91_c_1792_1794}"
+    old "Hang in there! Hang in there!{#sp91_c_1792_1794}"
     new "我慢！　我慢！"
 
-    old "Let's switch!{#sp91_c_1792_1795}"
+    old "Let's switch roles!{#sp91_c_1792_1795}"
     new "攻守交代を！"
 
     old "Sorry. It just felt so good…{#sp91_c_1800_1801}"
@@ -3203,31 +3203,31 @@ translate japanese strings:
     old "Ask boldly{#sp91_c_1808_1811}"
     new "堂々とお願いする"
 
-    old "My noble Master!{#sp91_c_1816_1817}"
+    old "My noble mistress!{#sp91_c_1816_1817}"
     new "気高き俺のご主人様！"
 
-    old "That cuteness is a crime!{#sp91_c_1816_1818}"
+    old "It's a crime to be that cute!{#sp91_c_1816_1818}"
     new "そのかわいさは罪です！"
 
-    old "Master, it's moe-moe!{#sp91_c_1816_1819}"
+    old "Mistress, you're absolutely adorable!{#sp91_c_1816_1819}"
     new "ご主人様、萌え萌えですっ！"
 
     old "Haltingly, but sincerely…{#sp91_c_1824_1825}"
     new "たどたどしく真摯に……"
 
-    old "Manfully, with conviction{#sp91_c_1824_1826}"
+    old "Be bold and manly{#sp91_c_1824_1826}"
     new "男らしく思い切って"
 
-    old "Acting cool{#sp91_c_1824_1827}"
+    old "Play it cool{#sp91_c_1824_1827}"
     new "格好をつけて"
 
-    old "Give it your all, passionately?{#sp91_c_1832_1833}"
+    old "Try to sound passionate?{#sp91_c_1832_1833}"
     new "頑張って情熱的に？"
 
     old "Just wing it?{#sp91_c_1832_1834}"
     new "適当に？"
 
-    old "Recklessly…{#sp91_c_1832_1835}"
+    old "Throw caution to the wind…{#sp91_c_1832_1835}"
     new "やけくそで……"
 
     old "Surprise attack!{#sp91_c_1840_1841}"

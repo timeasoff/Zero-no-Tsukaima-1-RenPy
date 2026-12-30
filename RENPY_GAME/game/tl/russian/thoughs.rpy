@@ -432,11 +432,11 @@ translate russian strings:
     old "No way am I giving in right now!"
     new "Только не сейчас! Я не собираюсь уступать!"
 
-    old "I will firmly stand by my own will…"
-    new "Я твёрдо намерен отстоять свою волю…"
+    old "I'm sticking to my guns…"
+    new "Я от своего не отступлю…"
 
-    old "Though, she actually seems to be angry!!"
-    new "Хотя, кажется, она и правда злится!!"
+    old "Wait, she's mad at me!"
+    new "Да она же злится!"
 
     old "It is stew, right…? Why me?"
     new "Это рагу, да?.. И почему это досталось мне?"
@@ -444,8 +444,8 @@ translate russian strings:
     old "I have no idea what she's scheming, but… it's best not to cross her."
     new "Понятия не имею, что она задумала, но… разумнее будет ей не сопротивляться."
 
-    old "Why is she getting so mad anyway, she's such a weirdo…"
-    new "И чего это она злится, странная она всё-таки…"
+    old "What's she so mad about? She's so weird…"
+    new "И чего она так разозлилась? Странная она…"
 
     old "Guiche is in Louise's class. He specializes in earth magic, and they call him Guiche the Bronze."
     new "Гиш — одноклассник Луизы. Он силён в магии земли. Прозвище у него — «Гиш Бронзовый»."

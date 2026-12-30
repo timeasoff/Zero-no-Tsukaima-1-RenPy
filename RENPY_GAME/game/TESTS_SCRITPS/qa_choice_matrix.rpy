@@ -6952,7 +6952,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1548")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Th-This is… me?"
+        click "Th-That guy… is me?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0807:
@@ -6960,7 +6960,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1548")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Th-This is… little me?"
+        click "Th-That's… little old me?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0808:
@@ -6968,7 +6968,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1548")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "I'm all dirty. She got me all dirty."
+        click "I'm ruined. She's ruined me."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0809:
@@ -6976,7 +6976,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1549")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "First of all, let go of her hand, Guiche."
+        click "First, let go of my hand, Guiche."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0810:
@@ -7272,7 +7272,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1620")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Actually let her use me as the target"
+        click "Let her use me for target practice"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0847:
@@ -7296,7 +7296,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1628")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "…Please just call me a dog already!"
+        click "…Just call me a dog, woof!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0850:
@@ -7336,7 +7336,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1644")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "……Why did this have to happen to me?"
+        click "…Why me?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0855:
@@ -7344,7 +7344,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1644")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Japan was nice, wasn't it……"
+        click "I miss Japan…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0856:
@@ -7352,7 +7352,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1644")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "This place is nice too, but……"
+        click "This place is nice too, but…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0857:
@@ -7360,7 +7360,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1652")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "No breasts, so the clothes feel normal?"
+        click "Is that why her clothes fit me so well?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0858:
@@ -7368,7 +7368,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1652")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Even without a chest, I'm still cute, right?"
+        click "You can be cute even with a flat chest."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0859:
@@ -7384,7 +7384,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1660")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Q-Quick, spin around!"
+        click "G-Give us a twirl!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0861:
@@ -7408,7 +7408,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1668")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "A-am I really that pretty…"
+        click "A-Am I really that pretty…?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0864:
@@ -7424,7 +7424,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1668")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "I-I'm not happy…"
+        click "Th-That doesn't make me happy…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0866:
@@ -7432,7 +7432,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1676")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "W-what kind of face do you want me to make?!"
+        click "W-What kind of face am I supposed to make?!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0867:
@@ -7440,7 +7440,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1676")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "…W-what do you mean, a familiar-like face?"
+        click "…W-What does a familiar look like?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0868:
@@ -7464,7 +7464,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1684")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Could I take back the last one…?"
+        click "Can I take that last one back…?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0871:
@@ -7472,7 +7472,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1684")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "What about Louise's repentance?"
+        click "What about you, Louise? Aren't you sorry?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0872:
@@ -7480,7 +7480,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1692")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "W-Were you watching the whole time?!"
+        click "W-Were you spying on me the whole time?!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0873:
@@ -7488,7 +7488,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp90_scene_1692")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Then don't make me wash them in the first place!"
+        click "Then why make me do the laundry?!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0874:
@@ -7504,7 +7504,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1699")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Yeah! I'm hungry, I'm hungry!!"
+        click "Yeah! I'm starving!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0876:
@@ -7512,7 +7512,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1699")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Somehow, I'm starting to feel hungry."
+        click "Come to think of it, I am a little hungry."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0877:
@@ -7520,7 +7520,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1699")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Definitely not hungry."
+        click "Absolutely not!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0878:
@@ -7536,7 +7536,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1701")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Actually, I'm starving!!"
+        click "Actually, I'm starving!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0880:
@@ -7568,7 +7568,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1702")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "O-oh, the wolf-san inside me is…!"
+        click "Th-The wolf in me…!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0884:
@@ -7592,7 +7592,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1703")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "H-heh, stay calm! Stay calm!"
+        click "S-Stay calm! Stay calm!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0887:
@@ -7608,7 +7608,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1704")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "The wolf in my heart is…"
+        click "The wolf in me is waking up…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0889:
@@ -7624,7 +7624,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1705")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Her sleeping face is really cute…"
+        click "She's so cute when she's asleep…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0891:
@@ -7672,7 +7672,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1707")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Honestly…"
+        click "Tell her the truth…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0897:
@@ -7680,7 +7680,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1707")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Try teasing her?"
+        click "Tease her a little?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0898:
@@ -7720,7 +7720,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1709")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Can't settle down."
+        click "I can't relax."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0903:
@@ -7728,7 +7728,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1709")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Eerie and scary!"
+        click "This is creeping me out!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0904:
@@ -7752,7 +7752,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1710")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "I'll handle it constructively."
+        click "I'll give it some serious thought."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0907:
@@ -7760,7 +7760,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1710")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "M-maybe it's impossible, though?"
+        click "I-I'm not sure I can…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0908:
@@ -7768,7 +7768,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1711")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Luise is cute."
+        click "Louise is cute."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0909:
@@ -7776,7 +7776,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1711")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Luise is cute too."
+        click "Louise is cute too."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0910:
@@ -7792,7 +7792,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1712")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "……Eh, I'll pass."
+        click "…Eh, I'll pass."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0912:
@@ -7808,7 +7808,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1712")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Should I do it like Gishe?"
+        click "Should I do it like Guiche?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0914:
@@ -7824,7 +7824,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1713")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Maybe I do…?"
+        click "Maybe I do care…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0916:
@@ -7864,7 +7864,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1715")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "What happens if we eat it all the way?"
+        click "What happens when we get to the end?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0921:
@@ -7888,7 +7888,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1716")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "It's a bit embarrassing, don't you think?"
+        click "That might be a little embarrassing…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0924:
@@ -7904,7 +7904,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1716")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "……M-Marvelous."
+        click "…M-Marvelous."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0926:
@@ -7912,7 +7912,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1720")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "What punishment game is this?"
+        click "What's this punishment for?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0927:
@@ -7928,7 +7928,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1720")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "'Ahh'."
+        click "Ahh…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0929:
@@ -7936,7 +7936,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1736")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "It's a very unique flavor"
+        click "That's quite a distinctive flavor."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0930:
@@ -7944,7 +7944,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1736")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Somehow, tears came to my eyes"
+        click "I'm tearing up for some reason…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0931:
@@ -7976,7 +7976,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1744")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "But I can't hold back!"
+        click "I-I can't hold back!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0935:
@@ -7992,7 +7992,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1752")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "D-Don't be all over me!"
+        click "D-Don't cling to me like that!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0937:
@@ -8000,7 +8000,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1752")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "My reason is at its limit!"
+        click "I-I'm about to lose control!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0938:
@@ -8056,7 +8056,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1776")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Gently… take it off…"
+        click "Gently slip my arm out…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0945:
@@ -8064,7 +8064,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1776")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Endure it, endure it!"
+        click "Hang in there! Hang in there!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0946:
@@ -8080,7 +8080,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1784")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "This slow torture is too cruel~~!"
+        click "It's cruel to leave me hanging like this!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0948:
@@ -8088,7 +8088,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1784")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "I-If you come at me, what am I supposed to do?"
+        click "W-What if I make a move on you?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0949:
@@ -8104,7 +8104,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1792")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "It might hurt a little?"
+        click "Th-That hurts a little…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0951:
@@ -8112,7 +8112,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1792")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Endure! Endure!"
+        click "Hang in there! Hang in there!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0952:
@@ -8120,7 +8120,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1792")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Let's switch!"
+        click "Let's switch roles!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0953:
@@ -8176,7 +8176,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1816")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "My noble Master!"
+        click "My noble mistress!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0960:
@@ -8184,7 +8184,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1816")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "That cuteness is a crime!"
+        click "It's a crime to be that cute!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0961:
@@ -8192,7 +8192,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1816")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Master, it's moe-moe!"
+        click "Mistress, you're absolutely adorable!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0962:
@@ -8208,7 +8208,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1824")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Manfully, with conviction"
+        click "Be bold and manly"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0964:
@@ -8216,7 +8216,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1824")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Acting cool"
+        click "Play it cool"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0965:
@@ -8224,7 +8224,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1832")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Give it your all, passionately?"
+        click "Try to sound passionate?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0966:
@@ -8240,7 +8240,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp91_scene_1832")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "Recklessly…"
+        click "Throw caution to the wind…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0968:
@@ -8320,7 +8320,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp_d1_scene_1700")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "All right, fine."
+        click "All right, if I must."
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0978:
@@ -8336,7 +8336,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp_d1_scene_1700")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "I refuse, absolutely."
+        click "Absolutely not!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0980:
@@ -8360,7 +8360,7 @@ testsuite qa_choice_matrix:
         $ qa_reset_state()
         run Jump("sp_d1_scene_1728")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "A-Ahh, aaahn!"
+        click "A-Aah…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0983:

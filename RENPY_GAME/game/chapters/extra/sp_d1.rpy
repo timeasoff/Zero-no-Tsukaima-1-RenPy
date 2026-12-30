@@ -16,7 +16,7 @@ label sp_d1_scene_1700:
 
     # ね、ねえ、サイト。ちょっとこっちに来て。
     voice "sp_d1_d_000"
-    l "Hey, hey, Saito. Come here a moment.{#sp_d1_d_000}"
+    l "H-Hey, Saito. Come here a moment.{#sp_d1_d_000}"
 
     # は？なんだよ、一体。
     voice "sp_d1_d_001"
@@ -36,7 +36,7 @@ label sp_d1_scene_1700:
             jump sp_d1_scene_1725
         "I'll accompany you, mistress.{#sp_d1_c_1700_1726}":
             jump sp_d1_scene_1726
-        "I refuse, absolutely.{#sp_d1_c_1700_1727}":
+        "Absolutely not!{#sp_d1_c_1700_1727}":
             jump sp_d1_scene_1727
     return
 
@@ -49,7 +49,7 @@ label sp_d1_scene_1725:
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
     # 分かったよ、仕方ないな。
     voice "sp_d1_d_004"
-    s "All right, fine.{#sp_d1_d_004}"
+    s "All right, if I must.{#sp_d1_d_004}"
 
     # [SPRITE   lay1     hide]
     # な、なによ。べ、別にイヤだったらついて来なくたっていいわよ。
@@ -61,7 +61,7 @@ label sp_d1_scene_1725:
     l "There's no need to force yourself to follow me.{#sp_d1_d_006}"
 
     # （おいおい。そんな顔してよく言うよ）
-    th "Hey now. Saying that with such a face…{#sp_d1_d_007}"
+    th "Oh, come on. How can she say that with that look on her face?{#sp_d1_d_007}"
 
     # （ついて行かない、なんて言ったら何されるか……）
     th "If I said I wasn't coming, who knows what she'd do…{#sp_d1_d_008}"
@@ -103,7 +103,7 @@ label sp_d1_scene_1726:
 
     # ただ、なに？
     voice "sp_d1_d_015"
-    s "And what is 'just'?{#sp_d1_d_015}"
+    s "Just what?{#sp_d1_d_015}"
 
     # い、いつもこれくらい素直なら楽なのにって思っただけよ！
     voice "sp_d1_d_016"
@@ -111,7 +111,7 @@ label sp_d1_scene_1726:
 
     # ほ、ほらっ！行くわよっ！！
     voice "sp_d1_d_017"
-    l "T-There! Let's go!{#sp_d1_d_017}"
+    l "C-Come on! Let's go!{#sp_d1_d_017}"
 
     # → next scene 1728
     jump sp_d1_scene_1728
@@ -126,7 +126,7 @@ label sp_d1_scene_1727:
     $ dissolve_fx("ready_to_blow_2", type="cg", new_music="t3")
     # 断固断る。
     voice "sp_d1_d_018"
-    s "I refuse, absolutely.{#sp_d1_d_018}"
+    s "Absolutely not.{#sp_d1_d_018}"
 
     # （今日は負けてないぞっ！）
     th "I'm not losing today!{#sp_d1_d_019}"
@@ -136,7 +136,7 @@ label sp_d1_scene_1727:
     s "No! No, no, no! Never, even if the world turns upside down!!{#sp_d1_d_020}"
 
     # （俺は断固として自分の意志を……）
-    th "I'll stick to my own will, no matter what…{#sp_d1_d_021}"
+    th "I'm standing my ground this time…{#sp_d1_d_021}"
 
     # ……。
     voice "sp_d1_d_022"
@@ -147,7 +147,7 @@ label sp_d1_scene_1727:
 
     # あ、いや……。やっぱ……行きたくなってきた……かも。
     voice "sp_d1_d_024"
-    s "U-Um… Actually… I'm starting to want to go… maybe.{#sp_d1_d_024}"
+    s "Uh, actually… I think I might want to come along after all…{#sp_d1_d_024}"
 
     # ホント？
     voice "sp_d1_d_025"
@@ -192,7 +192,7 @@ label sp_d1_scene_1728:
 
     # わたしが特別に作らせたんだから、ありがたく食べなさい。
     voice "sp_d1_d_030"
-    l "I had it specially made for you, so eat it gratefully.{#sp_d1_d_030}"
+    l "I had this made especially for you, so eat up and be grateful.{#sp_d1_d_030}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # え？作らせた？
@@ -210,17 +210,17 @@ label sp_d1_scene_1728:
     # ち、違うわよっ！何言ってるのっ！！
     $ show_sprites(("l 3 angry", "s 3 sad",))
     voice "sp_d1_d_033"
-    l "N-No, that's not it! Don't say weird things!{#sp_d1_d_033}"
+    l "N-No! What are you talking about?!{#sp_d1_d_033}"
 
     # お、思い上がらないでよねっ！の、残っちゃったから、取っておいてもらったのよっっ！！
     voice "sp_d1_d_034"
-    l "D-Don't get full of yourself! I-It's just left over, so I had them keep it for you!{#sp_d1_d_034}"
+    l "D-Don't flatter yourself! Th-There was some left over, so I asked them to save it!{#sp_d1_d_034}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # わ、わた、わたしが、何でわざわざあんたのために作ってもらわないといけないのよっ！
     $ show_sprites(("l 1 angry", "s 3 sad",))
     voice "sp_d1_d_035"
-    l "W-Why do I have to specially order food for you anyway!{#sp_d1_d_035}"
+    l "W-Why would I go out of my way to have them cook for you?!{#sp_d1_d_035}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # あ……うん。分かった分かった。それで……これ、もらっていいのか？
@@ -232,7 +232,7 @@ label sp_d1_scene_1728:
     # だ、だからそう言ってるでしょ！目の前に置いてお預け、なんて言わないわよ。
     $ show_sprites(("l 3 angry", "s 1",))
     voice "sp_d1_d_037"
-    l "T-That's what I'm saying! I'm not one to dangle food in front of you!{#sp_d1_d_037}"
+    l "I-I just said you could! You think I'd put food right in front of you and tell you to leave it?!{#sp_d1_d_037}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # うん。それじゃ、いただきまーす。
@@ -252,7 +252,7 @@ label sp_d1_scene_1728:
 
     # ま、またっ！！
     voice "sp_d1_d_040"
-    s "W-Wait!!{#sp_d1_d_040}"
+    s "A-Again?!{#sp_d1_d_040}"
 
     # なによ。イヤなの？
     voice "sp_d1_d_041"
@@ -268,7 +268,7 @@ label sp_d1_scene_1728:
             jump sp_d1_scene_1729
         "No, I don't want to!{#sp_d1_c_1728_1730}":
             jump sp_d1_scene_1730
-        "A-Ahh, aaahn!{#sp_d1_c_1728_1731}":
+        "A-Aah…{#sp_d1_c_1728_1731}":
             jump sp_d1_scene_1731
     return
 
@@ -287,7 +287,7 @@ label sp_d1_scene_1729:
     $ dissolve_fx("l_feed_2", type="cg")
     # なっ！ななななな……。
     voice "sp_d1_d_044"
-    l "Wha—! N-No, no, no…{#sp_d1_d_044}"
+    l "Wha…! Wh-Wh-What…?!{#sp_d1_d_044}"
 
     # べ、べ、べ、別にっ！は、恥ずかしくなんかないわよっ！
     voice "sp_d1_d_045"
@@ -295,7 +295,7 @@ label sp_d1_scene_1729:
 
     # な、何言ってるのよっ！ば、馬鹿じゃないかしらっ！べ、別にわたしは恥ずかしくなんか……。
     voice "sp_d1_d_046"
-    l "W-What are you saying? Are you an idiot?{#sp_d1_d_046}"
+    l "W-What are you talking about?! Are you stupid or something?! I-It's not like I'm embarrassed…{#sp_d1_d_046}"
 
     # いや……ルイズじゃなくて、俺が……。
     voice "sp_d1_d_047"
@@ -333,7 +333,7 @@ label sp_d1_scene_1730:
     $ dissolve_fx("l_feed_3", type="cg")
     # なんですって！人の厚意を受け取れないって言うのっ！
     voice "sp_d1_d_052"
-    l "What? You're saying you can't accept someone's kindness?{#sp_d1_d_052}"
+    l "What?! You're turning down my kind offer?!{#sp_d1_d_052}"
 
     # あのなぁ、厚意っていうのは押しつけるもんじゃあ……。
     voice "sp_d1_d_053"
@@ -341,14 +341,14 @@ label sp_d1_scene_1730:
 
     # 許さないわ、そんなワガママっ！食べないっていうんなら、力づくでも……。
     voice "sp_d1_d_054"
-    l "I won't forgive you for that! If you won't eat it, I'll make you—{#sp_d1_d_054}"
+    l "I won't put up with that kind of selfishness! If you won't eat it, I'll have to force you…{#sp_d1_d_054}"
 
     # （さ、殺気！？）
-    th "Whoa—killing intent!?{#sp_d1_d_055}"
+    th "I-Is she out for blood?!{#sp_d1_d_055}"
 
     # わ、分かった！喰う、食べるっ！いただきます！！
     voice "sp_d1_d_056"
-    s "O-Okay! I'll eat it! I'll eat it! Let's dig in!{#sp_d1_d_056}"
+    s "O-Okay! I'll eat! I'll eat it! Here goes!{#sp_d1_d_056}"
 
     # [EVENT_CG event    image=+180, level=80]
     $ dissolve_fx("l_feed_2", type="cg")
@@ -362,7 +362,7 @@ label sp_d1_scene_1730:
 
     # ……あーん。
     voice "sp_d1_d_059"
-    s "…Aahn.{#sp_d1_d_059}"
+    s "…Ahh.{#sp_d1_d_059}"
 
     # [EVENT_CG event    image=+179, level=80]
     # → next scene 1732
@@ -381,7 +381,7 @@ label sp_d1_scene_1731:
     s "A-Ahh."
 
     # （ま、まあ、変なもの入ってないだろうし、美味いことは美味いし……）
-    th "Well… nothing weird in it, and it tastes good…{#sp_d1_d_061}"
+    th "W-Well, I doubt there's anything weird in it, and it does taste good…{#sp_d1_d_061}"
 
     # あ、あら、素直ね。少しは分かって来たのかしら。
     voice "sp_d1_d_062"
@@ -426,7 +426,7 @@ label sp_d1_scene_1732:
 
     # わ、分かったよ……。……あーん。
     voice "sp_d1_d_069"
-    s "O-Okay… Aahn.{#sp_d1_d_069}"
+    s "O-Okay… Ahh.{#sp_d1_d_069}"
 
     # [EVENT_CG event    image=+179, level=80]
     $ dissolve_fx("l_feed", type="cg")
@@ -467,10 +467,10 @@ label sp_d1_scene_1732:
     s "A-Ahh…"
 
     # （なんだこの、気恥ずかしいやら痒いやら、複雑な気分は……）
-    th "What's this weird feeling—embarrassing and itchy all at once…{#sp_d1_d_078}"
+    th "What's this weird feeling? I'm embarrassed, but I'm all tingly, too…{#sp_d1_d_078}"
 
     stop se1
     # （なんの罰ゲームっすか……）[SE       se1      stop=1][BGM      bgm      s
-    th "What kind of penalty game is this…?{#sp_d1_d_079}"
+    th "What did I do to deserve this…?{#sp_d1_d_079}"
 
     return

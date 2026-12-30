@@ -146,11 +146,11 @@ RENPY_GAME\game\chapters\extra\sp90.rpy,749,90,432,1643,女の子のところに
 RENPY_GAME\game\chapters\extra\sp90.rpy,822,90,467,1649,脱走っ！,Escape!{#sp90_c_1547_1649},Сбежать!,脱走っ！,PASS,PASS
 RENPY_GAME\game\chapters\extra\sp90.rpy,824,90,468,1650,我慢っ！,Endure it!{#sp90_c_1547_1650},Терпеть!,我慢っ！,PASS,PASS
 RENPY_GAME\game\chapters\extra\sp90.rpy,826,90,469,1651,こ、これが、ボク？,"H-Huh, is this me?{#sp90_c_1547_1651}",Э-Это я?,こ、これが、ボク？,PASS,FIXED
-RENPY_GAME\game\chapters\extra\sp90.rpy,867,90,496,1657,こ、これが……俺？,Th-This is… me?{#sp90_c_1548_1657},Э-Это… я?,こ、これが……俺？,PASS,PASS
-RENPY_GAME\game\chapters\extra\sp90.rpy,869,90,497,1658,こ、これが……ボク？,Th-This is… little me?{#sp90_c_1548_1658},"Э-Это… я, маленький?",こ、これが……ボク？,PASS,PASS
-RENPY_GAME\game\chapters\extra\sp90.rpy,871,90,498,1659,汚れちゃった。汚されちゃったよ,I'm all dirty. She got me all dirty.{#sp90_c_1548_1659},Я весь испачкался. Меня испачкали.,汚れちゃった。汚されちゃったよ,PASS,PASS
-RENPY_GAME\game\chapters\extra\sp90.rpy,1080,90,592,1665,とりあえず、手を離せギーシュ,"First of all, let go of her hand, Guiche.{#sp90_c_1549_1665}","Для начала отпусти её руку, Гиш.",とりあえず、手を離せギーシュ,PASS,PASS
-RENPY_GAME\game\chapters\extra\sp90.rpy,1082,90,593,1666,いかがです。ギーシュさま？,"How do you like it, Guiche-sama?{#sp90_c_1549_1666}","Как вам, Гиш-сама?",いかがです。ギーシュさま？,PASS,PASS
+RENPY_GAME\game\chapters\extra\sp90.rpy,867,90,496,1657,こ、これが……俺？,Th-That guy… is me?{#sp90_c_1548_1657},Э-Этот парень… я?,こ、これが……俺？,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\sp90.rpy,869,90,497,1658,こ、これが……ボク？,Th-That's… little old me?{#sp90_c_1548_1658},"Э-Это… я, пацан?",こ、これが……ボク？,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\sp90.rpy,871,90,498,1659,汚れちゃった。汚されちゃったよ,I'm ruined. She's ruined me.{#sp90_c_1548_1659},Я опозорен. Она меня опозорила.,汚れちゃった。汚されちゃったよ,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\sp90.rpy,1080,90,592,1665,とりあえず、手を離せギーシュ,"First, let go of my hand, Guiche.{#sp90_c_1549_1665}","Для начала отпусти мою руку, Гиш.",とりあえず、手を離せギーシュ,FIXED,FIXED
+RENPY_GAME\game\chapters\extra\sp90.rpy,1082,90,593,1666,いかがです。ギーシュさま？,"How do you like it, Guiche-sama?{#sp90_c_1549_1666}","Ну как вам, Гиш-сама?",いかがです。ギーシュさま？,PASS,FIXED
 RENPY_GAME\game\chapters\extra\sp90.rpy,1084,90,594,1667,……な、なんだよ。この空気は！,…W-Why's everyone acting so weird?!{#sp90_c_1549_1667},…Ч-Что это со всеми?!,……な、なんだよ。この空気は！,FIXED,FIXED
 RENPY_GAME\game\chapters\extra\sp90.rpy,1137,90,624,1673,お、横暴だ！,T-That's tyrannical!{#sp90_c_1550_1673},Э-Это тирания!,お、横暴だ！,PASS,PASS
 RENPY_GAME\game\chapters\extra\sp90.rpy,1139,90,625,1674,わん！　ご主人様っ！,Woof! Mistress!{#sp90_c_1550_1674},Гав! Госпожа!,わん！　ご主人様っ！,FIXED,PASS
