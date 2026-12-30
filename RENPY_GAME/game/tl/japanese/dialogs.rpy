@@ -4071,7 +4071,7 @@ translate japanese strings:
     old "W-Wait. From this height, she won't survive…{#ch12_s_077}"
     new "（ま、待てよ。この高さだぞ。助からないだろ）"
 
-    old "Weatherly-sama…"
+    old "Weatherby-sama…"
     new "アキナ：ウェザリー様……。"
 
     old "…{#ch12_s_078}"
@@ -11740,10 +11740,10 @@ translate japanese strings:
     old "You really never listen to your mistress…{#ch19_l_241}"
     new "ルイズ：あんたは、ほんとにまったくご主人様の言うことを聞かないから……。"
 
-    old "You always ignore my feelings!{#ch19_l_242}"
+    old "You never give a thought to how I feel!{#ch19_l_242}"
     new "ルイズ：わたしの気持ちを無視してばっかりだからっ！"
 
-    old "I just renewed the contract so that you'd listen to me properly! That's it—a contract, a contract!!{#ch19_l_243}"
+    old "I just renewed our contract so you'd finally do as I say! That's all it was! A contract!{#ch19_l_243}"
     new "ルイズ：ちゃんとわたしの言うこと聞くように、契約をし直しただけよ！そうよ、契約よ契約！！"
 
     old "Contract.{#ch19_t_038}"
@@ -11752,7 +11752,7 @@ translate japanese strings:
     old "Contract, is it… Hmm.{#ch19_k_054}"
     new "キュルケ：契約、ねぇ……。へぇ。"
 
-    old "Not a summoning contract. It's a contract that you'll come back properly!{#ch19_l_244}"
+    old "It's not a summoning contract! It's a contract that says you have to come back to me!{#ch19_l_244}"
     new "ルイズ：召喚の契約じゃないわよ。ちゃんと帰ってきなさいっていう契約なの！"
 
     old "Well, let's leave it at that. Right, darling?{#ch19_k_055}"
@@ -11761,16 +11761,16 @@ translate japanese strings:
     old "…{#ch19_s_303}"
     new "サイト：……。"
 
-    old "No good. My heart started pounding now of all times. A kiss, huh…{#ch19_s_304}"
+    old "Oh man, now my heart's racing. She actually kissed me…{#ch19_s_304}"
     new "（いかん、今頃になって胸がバクバクしてきた。キスだもんなぁ）"
 
     old "Saito, your face is bright red.{#ch19_t_039}"
     new "タバサ：サイト、顔が真っ赤。"
 
-    old "Ooh, you're young, partner. But the rest comes after the operation.{#ch19_d_033}"
+    old "Ah, to be young again, partner! Save the rest for after the mission, though.{#ch19_d_033}"
     new "デルフリンガー：おぅおぅ、若いねぇ相棒。だが、続きは作戦が終わってからな。"
 
-    old "A-Ah. I know.{#ch19_s_305}"
+    old "Y-Yeah, I know.{#ch19_s_305}"
     new "サイト：あ、あぁ。分かってる。"
 
     old "L-Let's go, Kirche.{#ch19_l_245}"
@@ -11779,25 +11779,25 @@ translate japanese strings:
     old "Yes, yes. See you later, darling, Tabitha.{#ch19_k_056}"
     new "キュルケ：はいはい。それじゃね、ダーリン、タバサ。後でまた会うわよ。"
 
-    old "You're a cocky familiar who doesn't listen to your mistress!{#ch19_l_246}"
+    old "You're an insolent, disobedient excuse for a familiar!{#ch19_l_246}"
     new "ルイズ：あんたは生意気でご主人様の言うことを聞かない悪い使い魔よ！"
 
-    old "So once the academy is back to normal and the capital is saved, I'm going to re-educate you, absolutely!{#ch19_l_247}"
+    old "So once we've set things right at the academy and saved the capital, I'm going to teach you some manners!{#ch19_l_247}"
     new "ルイズ：だから、学院が元に戻って王都も助かったら！絶対あんたを再教育してやるんだから！"
 
-    old "So until then, don't get yourself hurt!{#ch19_l_248}"
+    old "So you'd better stay alive until then!{#ch19_l_248}"
     new "ルイズ：だからそれまで、やられんじゃないわよ！"
 
-    old "Got it? If you break even one of my orders, it's punishment!{#ch19_l_249}"
+    old "Understand? Disobey me and you'll be punished!{#ch19_l_249}"
     new "ルイズ：いい？もしわたしの言いつけが守れなかったら、おしおきだからね！"
 
     old "O-Oh… Got it.{#ch19_s_306}"
     new "サイト：お、おぅ……。分かった。"
 
-    old "As long as you understand. Don't ever forget those words. Let's go, Kirche.{#ch19_l_250}"
+    old "Good. Don't you forget what I just told you. Come on, Kirche.{#ch19_l_250}"
     new "ルイズ：分かればいいのよ。今の言葉、絶対に忘れないでよね。行こ、キュルケ。"
 
-    old "Yes, yes. Well… thanks for the meal.{#ch19_k_057}"
+    old "Yes, yes. Well… aren't you two sweet enough to give me a toothache?{#ch19_k_057}"
     new "キュルケ：はいはい。なんていうか……ごちそうさま。"
 
     old "Saito, let's go too.{#ch19_t_040}"
@@ -11809,7 +11809,7 @@ translate japanese strings:
     old "See you, Tabitha.{#ch19_k_058}"
     new "キュルケ：それじゃね、タバサ。"
 
-    old "Gulp{#ch19_t_041}"
+    old "{i}(Nods.){/i}{#ch19_t_041}"
     new "（こくっ）"
 
     old "This way.{#ch19_t_042}"
@@ -11839,10 +11839,10 @@ translate japanese strings:
     old "Ugh.{#ch19_l_253}"
     new "ルイズ：うぐ。"
 
-    old "I can't believe a noble—and the daughter of a Valliere, no less—doing that to a commoner…{#ch19_k_062}"
+    old "To think a noblewoman, a daughter of House La Vallière no less, would kiss a commoner…{#ch19_k_062}"
     new "キュルケ：まさか貴族の、しかもヴァリエールのご令嬢様が平民にねぇ……。"
 
-    old "I hate to say it, but were you serious about it?{#ch19_k_063}"
+    old "Surely you didn't mean that kiss… or did you?{#ch19_k_063}"
     new "キュルケ：まさかとは思うけど、あれ、本気でしちゃったのかしら？"
 
     old "T-That's none of your business!{#ch19_l_254}"
@@ -11851,7 +11851,7 @@ translate japanese strings:
     old "It does concern me. Saito is my darling, after all.{#ch19_k_064}"
     new "キュルケ：関係あるのよねぇ。だってサイトはあたしのダーリンなんだし。"
 
-    old "D-Don't decide that on your own!{#ch19_l_255}"
+    old "Y-You don't get to decide that all by yourself!{#ch19_l_255}"
     new "ルイズ：か、勝手に決めないでよっ！"
 
     old "Mm, but if you're serious, I'll have to rethink my position too… So, are you serious?{#ch19_k_065}"
@@ -11860,13 +11860,13 @@ translate japanese strings:
     old "Oh, shut up, shut up!{#ch19_l_256}"
     new "ルイズ：あぁもう、うるさいうるさいっ！"
 
-    old "Oh, I heard you perfectly. You declared you'd re-educate darling.{#ch19_k_066}"
+    old "Oh, I heard every word. You just said you were going to teach my darling some manners.{#ch19_k_066}"
     new "キュルケ：あら、あたしはばっちり聞いてたわよ。あなたがダーリンを再教育するつもりだって宣言しちゃったこと。"
 
-    old "Poor darling, stuck with a brutal mistress like Louise.{#ch19_k_067}"
+    old "Poor darling, saddled with such a fierce mistress as you, Louise.{#ch19_k_067}"
     new "キュルケ：ダーリンも哀れよねぇ、ルイズみたいな凶暴なご主人様で。"
 
-    old "You know what Louise is like. She'll throw darling out of her room, skip his meals, and mistreat him.{#ch19_k_068}"
+    old "Knowing you, you'll make my darling's life miserable, kicking him out of your room and sending him to bed hungry.{#ch19_k_068}"
     new "キュルケ：どうせルイズのことだから、ダーリンを部屋から追い出したり、食事を抜いたりして虐待するんでしょうね。"
 
     old "Ah, poor darling…{#ch19_k_069}"
@@ -11878,50 +11878,50 @@ translate japanese strings:
     old "Well, fine.{#ch19_k_070}"
     new "キュルケ：ま、いいけどね。"
 
-    old "The more you mistreat darling, the more likely he'll become only mine.{#ch19_k_071}"
+    old "The worse you treat my darling, the better my chances of having him all to myself.{#ch19_k_071}"
     new "キュルケ：あなたがダーリンを虐待すればするほど、サイトがあたしだけのダーリンになる可能性は高くなるわけだし。"
 
     old "W-What!? You're a noble, flirting with a commoner—aren't you ashamed?{#ch19_l_258}"
     new "ルイズ：な、なっ……！あんた、貴族のくせに平民を口説いて恥ずかしくないの？"
 
-    old "Love knows no rank. If anything, I'd even take a noble title for darling.{#ch19_k_072}"
+    old "Rank has nothing to do with love. If it comes to that, I could even get my darling a title of his own.{#ch19_k_072}"
     new "キュルケ：別に愛に身分なんて、関係ないわ。なんなら貴族の位だってダーリンのために、取ってあげてもいいんだから。"
 
-    old "T-That's no good! Saito is only my familiar; you can't take him!{#ch19_l_259}"
+    old "N-No, you can't! Saito's my familiar, mine alone! You can't take him away from me!{#ch19_l_259}"
     new "ルイズ：そ、そんなのだめ！サイトはわたしだけの使い魔なんだから、取っちゃだめぇぇっ！！"
 
     old "…{#ch19_mage_001}"
     new "魔導士：……。"
 
-    old "Oh dear. You made such a fuss that the enemy gathered.{#ch19_k_073}"
+    old "Oh, look. All that shouting of yours has brought the enemy running.{#ch19_k_073}"
     new "キュルケ：あーあー。あなたが大騒ぎするから敵が集まってきちゃったじゃないの。"
 
-    old "What are you talking about! It's because Kirche said something strange!{#ch19_l_260}"
+    old "Wh-What?! You're the one who started spouting nonsense, Kirche!{#ch19_l_260}"
     new "ルイズ：な、なに言ってるのよ！キュルケがおかしなことを言い出したりするからでしょ！"
 
-    old "Enough! Everyone, finish them off!{#ch19_l_261}"
+    old "I've had enough! I'll take them all down!{#ch19_l_261}"
     new "ルイズ：もういい！みんな、やってしまうんだから！"
 
     old "Ooh, scary, scary.{#ch19_k_074}"
     new "キュルケ：おお、怖い怖い。"
 
-    old "We managed to beat them, didn't we.{#ch19_l_262}"
+    old "We got them in the end, didn't we?{#ch19_l_262}"
     new "ルイズ：なんとか、やっつけたわね。"
 
     old "We're short on time. Could you show us that spell of yours already?{#ch19_k_075}"
     new "キュルケ：時間が無いみたい。早くその例の魔法ってやつを披露してくれないかしら？"
 
-    old "I know.{#ch19_l_263}"
+    old "All right.{#ch19_l_263}"
     new "ルイズ：分かったわ。"
 
     old "Louise, still not ready?{#ch19_k_076}"
     new "キュルケ：ルイズ、まだ？"
 
-    old "I've just finished the incantation. Come forth, that which is not here… Be as though you were here.{#ch19_l_264}"
+    old "I've just finished the incantation. Let that which is absent… appear as though it were here.{#ch19_l_264}"
     new "ルイズ：今詠唱が完了したところよ。出でよ、ここになきもの……。ここにあるように。"
 
 
-    old "Wha… Such a thing!{#ch19_k_077}"
+    old "Wh… H-How is this possible?!{#ch19_k_077}"
     new "キュルケ：な……。こ、こんな！"
 
     old "Looks like it worked.{#ch19_t_043}"
@@ -11930,7 +11930,7 @@ translate japanese strings:
     old "Eh…!?{#ch19_s_310}"
     new "サイト：え……！？"
 
-    old "At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.{#ch19_s_311}"
+    old "I couldn't believe my eyes. In the blink of an eye, a fleet of dozens of airships bearing the crest of Tristain appeared overhead.{#ch19_s_311}"
     new "（その時俺は、我が目を疑った。空に、トリステインの紋章をつけた数十隻の空中艦隊が瞬時に出現したのだ）"
 
     old "Louise's Void magic had succeeded perfectly.{#ch19_s_312}"
@@ -11939,67 +11939,67 @@ translate japanese strings:
     old "So that's what she meant by the spell she'd use…{#ch19_s_313}"
     new "サイト：そうか、ルイズのやつが使うって言ってたのはこれだったのか……。"
 
-    old "As expected of Louise. She really is my mistress!{#ch19_s_314}"
+    old "Way to go, Louise! That's my mistress for you!{#ch19_s_314}"
     new "サイト：さすがはルイズだよ、うん。やっぱり俺のご主人様だ！"
 
     old "We need to hurry too.{#ch19_t_044}"
     new "タバサ：わたし達も急がないと。"
 
-    old "Right. The headmaster's office is right in front of us. Shall we go in one rush?{#ch19_s_315}"
+    old "Yeah. The headmaster's office is right there. Let's make a dash for it!{#ch19_s_315}"
     new "サイト：うん、学院長室はもう目の前だ。ここから一気に行くとしますか。"
 
     old "Wh-What is that huge fleet! Where did so many…{#ch19_w_001}"
     new "ウェザリー：な……なんだ、あの大艦隊は！いったいどこからあれほどの……。"
 
-    old "That's not in the data.{#ch19_ak_001}"
+    old "Impossible! Our intelligence said nothing about this!{#ch19_ak_001}"
     new "アキナ：そんな、情報にありません。"
 
-    old "Weatherly-sama, the soldiers are panicking! They're leaving their posts and running around!{#ch19_ak_002}"
+    old "Weatherby-sama, the soldiers are panicking! They're leaving their posts and running around!{#ch19_ak_002}"
     new "アキナ：ウェザリー様、兵士達が浮き足立ってます！持ち場を離れて、逃げ惑うばかり。"
 
-    old "Panicking here plays right into the enemy's hands. Tell them to restore formation at once.{#ch19_w_002}"
+    old "If we panic now, we'll play right into their hands. Tell the troops to regroup at once.{#ch19_w_002}"
     new "ウェザリー：ここで混乱しては敵の思うツボよ。すぐに体制を立てなおすように伝えて。"
 
     old "Yes!{#ch19_ak_003}"
     new "アキナ：はい！"
 
-    old "Who could have done this… Don't tell me Tristain has been retaken?{#ch19_w_003}"
+    old "Who's behind this? Don't tell me they've taken back Tristania?!{#ch19_w_003}"
     new "ウェザリー：一体誰が、こんなことを。まさか、トリスタニアが奪還されたというの？"
 
-    old "Y-You people…!{#ch19_w_004}"
+    old "Y-You…!{#ch19_w_004}"
     new "ウェザリー：お、おまえ達はっ……！"
 
     old "S-Saito…!?{#ch19_ak_004}"
     new "アキナ：サ、サイトっ……！？"
 
-    old "Weatherly. And Akina. We've come to demand you return our academy and Haruna.{#ch19_s_316}"
+    old "Weatherby! Akina! We've come to take back our academy and get Haruna back, too.{#ch19_s_316}"
     new "サイト：ウェザリー、それにアキナ。俺達の学院と、春奈を返してもらいに来たぜ。"
 
-    old "I'm surprised. That you made it this far…{#ch19_w_005}"
+    old "Well, well. I never thought you'd get this far…{#ch19_w_005}"
     new "ウェザリー：驚いたな。まさかここまで来るとは……。"
 
-    old "If you're surprised, I'm more surprised. That you were the enemy, Weatherly.{#ch19_s_317}"
+    old "You think you're surprised? Imagine how I felt when I found out you were the enemy, Weatherby.{#ch19_s_317}"
     new "サイト：驚いたってことなら、俺のほうが驚いたよ。まさか、ウェザリーが敵だったなんて。"
 
-    old "Well, things were going well up to here. Everything was going according to script…{#ch19_w_006}"
+    old "Well, it was going so well until now. Everything was unfolding just as I'd scripted it…{#ch19_w_006}"
     new "ウェザリー：まぁ、ここまでは上手く行ってたんだけどね。すべては脚本のとおりだったのに……。"
 
     old "…{#ch19_t_045}"
     new "タバサ：……。"
 
-    old "Tabitha… The spell seems to have worn off. Was it too shallow, I wonder?{#ch19_w_007}"
+    old "Tabitha… It seems you've broken free of my spell. Perhaps it didn't take hold properly?{#ch19_w_007}"
     new "ウェザリー：タバサ……。術が解けたようね。術が浅かったのかしら？"
 
-    old "Weatherly, won't you surrender here? I don't want to hurt you—or Haruna.{#ch19_s_318}"
+    old "Weatherby, please surrender. I don't want to hurt you or Haruna.{#ch19_s_318}"
     new "サイト：ウェザリー、ここで投降してくれないか。あんたを、春奈を傷つけたくない。"
 
-    old "This one dares to mock Weatherly-sama!{#ch19_ak_005}"
+    old "How dare you mock Weatherby-sama?!{#ch19_ak_005}"
     new "アキナ：こいつ、ウェザリー様を愚弄するか！"
 
-    old "I see. That fleet seems to be the work of Louise and Saito. We underestimated your strength.{#ch19_w_008}"
+    old "I see. So it looks like you and Louise are behind that fleet, Saito. We seem to have underestimated you.{#ch19_w_008}"
     new "ウェザリー：なるほどね。あの艦隊はルイズとサイトの仕業のようね。我々はあなた達の力を甘く見ていたようね。"
 
-    old "Weatherly-sama, we still have hostages and bombs. We could even detonate them…{#ch19_ak_006}"
+    old "Weatherby-sama, we still have the hostages and the bombs. If need be, we could set the bombs off…{#ch19_ak_006}"
     new "アキナ：ウェザリー様。まだこっちには人質も爆弾もあるんです。なんなら、爆破でもさせてしまえば……。"
 
     old "Stop it, Akina. We'd be caught in the explosion too, along with our allies.{#ch19_w_009}"
@@ -12012,61 +12012,61 @@ translate japanese strings:
     old "What! Why isn't it working?{#ch19_w_011}"
     new "ウェザリー：なっ！なぜ効かない。"
 
-    old "We've already countered that magic. Look—these.{#ch19_s_319}"
+    old "We came prepared for that spell. See these?{#ch19_s_319}"
     new "サイト：その魔法はすでに対応ずみだよ。ほら、これ。"
 
     old "W-What… Earplugs!? No, no way…!{#ch19_w_012}"
     new "ウェザリー：な、な、なっ……み、耳栓だとっ！？ま、まさか……っ！"
 
-    old "Weatherly. Your magic controls people through sound they can't hear, doesn't it?{#ch19_s_320}"
+    old "Weatherby. Your magic controls people through sound they can't hear, doesn't it?{#ch19_s_320}"
     new "サイト：ウェザリー。あんたの魔法は、人間には聞こえない音で魔法をかけ、人を操るんだろ？"
 
     old "But these earplugs have a wind spell that cancels it. In other words, we can resist it.{#ch19_s_321}"
     new "サイト：でも、この耳栓には魔法を打ち消す風の魔法がかかってる。つまり、魔法には耐えられるってことさ。"
 
-    old "Ugh, lies… Lies! This magic is special—only my family can use it.{#ch19_w_013}"
+    old "Y-You're lying… You're lying! This is a special spell only my family can cast!{#ch19_w_013}"
     new "ウェザリー：う、嘘だ……嘘だ！この魔法はわたしの一族にしか使えない特別なもの。"
 
-    old "There's no way its mechanism could be known so easily!!{#ch19_w_014}"
+    old "There's no way you could have figured out how it works so easily!{#ch19_w_014}"
     new "ウェザリー：仕組みなぞ、そうそう知られてるはずがない！！"
 
-    old "Ah, it was I who deciphered it.{#ch19_o_001}"
+    old "Ah, I'm the one who worked that out.{#ch19_o_001}"
     new "オスマン：ああ、それを解読したのはわしじゃよ。"
 
     old "N-No… But you were confined in the headmaster's office the whole time…{#ch19_w_015}"
     new "ウェザリー：い、いや……。だってあなたはずっと学院長室に拘束されて……。"
 
-    old "You shouldn't underestimate my Mortosgnir.{#ch19_o_002}"
+    old "You shouldn't underestimate my Mótsognir.{#ch19_o_002}"
     new "オスマン：わしのモートソグニルを甘く見てもらっては困るのぉ。"
 
-    old "At full strength, he could round-trip to the capital in a day—not just the academy.{#ch19_o_003}"
+    old "When he's in top form, he can do more than run around the academy. He can make it all the way to the capital and back in a day!{#ch19_o_003}"
     new "オスマン：こやつが本調子なら学院どころか、王都まで一日で往復できるわい。"
 
-    old "Conveniently, this academy has people studying all sorts of magic.{#ch19_o_004}"
+    old "As luck would have it, there's a fellow at this academy who studies all sorts of magic.{#ch19_o_004}"
     new "オスマン：ちょうどいいことに、この学院にはいろんな魔法を研究しておる者もいての。"
 
-    old "I put him in touch with one, and he worked out a countermeasure in one go.{#ch19_o_005}"
+    old "Once I got in touch with him, he came up with a way to counter your spell in no time.{#ch19_o_005}"
     new "オスマン：彼につなぎをつけたら、一発で対策を練ってくれよったよ。"
 
     old "Well, your mistake was letting me hear that incantation.{#ch19_o_006}"
     new "オスマン：まぁ、おまえさんの失敗は、このわしにその呪文を聞かせてしまったことじゃな。"
 
-    old "No, no, you're still young—still young. Ho ho ho ho.{#ch19_o_007}"
+    old "Ah, you've still got a lot to learn, young lady. Ho ho ho!{#ch19_o_007}"
     new "オスマン：いやいや、まだまだ若い、若いのぅ。ほっほっほっほ。"
 
     old "Is this the end? Is this the end? No—I can't just slink away like this. My… my…{#ch19_w_016}"
     new "ウェザリー：ここまでか、ここまでなのか？いや、このままおめおめと引き下がってはわたしの……わたしの……。"
 
-    old "Akina, don't leave my side! If it comes to it, I'll take down Old Osmond and Gandalfr!{#ch19_w_017}"
+    old "Akina, stay close to me! If it comes to this, I'll at least take Old Osmond and Gandálfr down with me!{#ch19_w_017}"
     new "ウェザリー：アキナ、わたしのそばから離れないで！かくなる上は、オールド・オスマンとガンダールヴだけでも討ち取る！"
 
-    old "Here I come, Gandalfr! Receive the fangs and claws of my resentment and rage!{#ch19_w_018}"
+    old "Here I come, Gandálfr! Feel the bite of my fury, the claws of my despair!{#ch19_w_018}"
     new "ウェザリー：ゆくぞ、ガンダールヴ！我が無念と怒りの牙と爪、その身に受けてみるがいい！！"
 
-    old "I'll follow you anywhere, Weatherly-sama!{#ch19_ak_008}"
+    old "I'll follow you anywhere, Weatherby-sama!{#ch19_ak_008}"
     new "アキナ：どこまでもあなたにお供します、ウェザリー様！"
 
-    old "So we have to fight after all, huh.{#ch19_s_322}"
+    old "So we have to fight after all, huh?{#ch19_s_322}"
     new "サイト：やっぱり戦うしかないのか。"
 
     old "They're coming.{#ch19_t_046}"
@@ -12075,7 +12075,7 @@ translate japanese strings:
     old "Come now, kill me. I'm a member of Reconquista now. I won't live in disgrace.{#ch19_w_019}"
     new "ウェザリー：さあ……殺しなさい。わたしも今はレコン・キスタの一員。生き恥をさらそうとは思わないわ。"
 
-    old "No, Weatherly-sama! What about the village's restoration? Your honor?{#ch19_ak_009}"
+    old "No, Weatherby-sama! What about the village's restoration? Your honor?{#ch19_ak_009}"
     new "アキナ：だめですウェザリー様！村の復興は、名誉はどうするのですか？"
 
     old "Homeland? Honor?{#ch19_t_047}"
@@ -12084,7 +12084,7 @@ translate japanese strings:
     old "Stop it, Akina.{#ch19_w_020}"
     new "ウェザリー：やめなさい、アキナ。"
 
-    old "No! I may be a fleeting life, but you created me, Weatherly-sama.{#ch19_ak_010}"
+    old "No! My life may be fleeting, but you're the one who gave it to me, Weatherby-sama!{#ch19_ak_010}"
     new "アキナ：いやだ！あたしはかりそめの命かもしれないけど、ウェザリー様に生み出してもらったんだ。"
 
     old "So if it saves your life, I'd do anything…{#ch19_ak_011}"
@@ -12093,19 +12093,19 @@ translate japanese strings:
     old "There seems to be more to this. Well, won't you tell us? I won't do you any harm.{#ch19_o_008}"
     new "オスマン：事情がありそうじゃな。ま、とりあえず、話してみてはくださらんか？まぁ、悪いようにはせん。"
 
-    old "Weatherly-sama never cared about Reconquista's ideals or reforming the world.{#ch19_ak_012}"
+    old "Weatherby-sama never cared about Reconquista's ideals or reforming the world.{#ch19_ak_012}"
     new "アキナ：ウェザリー様は、別にレコン・キスタの理想とか、世界の改革とか、そんなものは本来どうでもいい人なんだ。"
 
     old "She just wanted to live quietly in her home village with its people. That alone made her happy.{#ch19_ak_013}"
     new "アキナ：ただ、故郷の村で、村の人達と静かに暮らしていければ、それだけで幸せだったんだ。"
 
-    old "And that…{#ch19_ak_014}"
+    old "But then…{#ch19_ak_014}"
     new "アキナ：それを……。"
 
     old "One day, Tristain stripped her of her noble status and took the village away.{#ch19_ak_015}"
     new "アキナ：ある時、トリステインによって、貴族の身分を剥奪され、村は取り上げられてしまったんだ。"
 
-    old "Reconquista promised to restore her status and her village to the depressed Weatherly. So she had no choice but to…{#ch19_ak_016}"
+    old "When Weatherby-sama was at her lowest, the Reconquista promised to restore her title and give her village back. So she had no choice but to…{#ch19_ak_016}"
     new "アキナ：落ち込んでいたウェザリー様にレコン・キスタは身分の復権と、村の復帰を約束したんだ、それで仕方なく……。"
 
     old "…{#ch19_w_021}"
@@ -12114,7 +12114,7 @@ translate japanese strings:
     old "So you took revenge on Tristain because you had no choice, is that it?{#ch19_o_009}"
     new "オスマン：しかたなく、トリステインに復讐したと。そういうわけじゃな。"
 
-    old "My father was a noble, my mother a beast-person. Father lost his noble status for marrying her, and we were driven from our manor and lands.{#ch19_w_022}"
+    old "My father was a nobleman. My mother was one of the beastfolk. For marrying her, my father was stripped of his rank and driven from his home and lands.{#ch19_w_022}"
     new "ウェザリー：わたしの父は貴族、母は獣人。父は母をめとったことで貴族の資格を剥奪され、館も土地も追われたのだ。"
 
     old "I can never forget what Tristain did.{#ch19_w_023}"
@@ -12126,10 +12126,10 @@ translate japanese strings:
     old "What do you mean, 'really'?{#ch19_w_024}"
     new "ウェザリー：本当にとは何だ？"
 
-    old "I'm saying you're mistaken.{#ch19_o_010}"
+    old "She means you may have misunderstood what happened.{#ch19_o_010}"
     new "オスマン：おぬしの考え違いだろうと、言っているのじゃ。"
 
-    old "It's true that beast-people are reviled and suffer unjust discrimination. That much is fact.{#ch19_o_011}"
+    old "It's true that people shun the beastfolk and treat them unfairly through no fault of their own.{#ch19_o_011}"
     new "オスマン：確かに、獣人は忌むべきものとされており、いわれのない差別を受けているのもまた事実じゃ。"
 
     old "But… the reason you lost your noble status was almost certainly your magic.{#ch19_o_012}"
@@ -12138,20 +12138,20 @@ translate japanese strings:
     old "Forbidden magic.{#ch19_t_049}"
     new "タバサ：禁忌。"
 
-    old "Yes… Touching forbidden magic is a grave sin in itself.{#ch19_o_013}"
+    old "Indeed… To dabble in forbidden magic is a grave offense in itself.{#ch19_o_013}"
     new "オスマン：そう……。禁忌に触れたこと。それだけでも大罪じゃ。"
 
-    old "Probably, though. Your parents didn't tell you the truth because they wanted you to forget the forbidden magic.{#ch19_o_014}"
+    old "My guess is that your parents kept the truth from you because they wanted you to forget that spell.{#ch19_o_014}"
     new "オスマン：たぶん、じゃが。お前の両親が真実を伝えなかったのは、そなたに禁忌を忘れてほしかったからじゃの。"
 
-    old "I see. The magic I learned—it is indeed forbidden magic that controls the heart.{#ch19_w_025}"
+    old "I see. The spell I learned does let me control people's minds. And that is forbidden.{#ch19_w_025}"
     new "ウェザリー：なるほど、わたしが覚えたその魔法。確かに人の心を操る禁忌だな。"
 
 
     old "I don't intend to beg for my life now. But, Saito, there are times when a person must fight for honor.{#ch19_w_026}"
     new "ウェザリー：今更命乞いなどしようとは思わない。だが、サイト、人は名誉のためには戦わなければならない時があるのだ。"
 
-    old "I'm not from this world, so I don't know about honor. I just protected everyone.{#ch19_s_323}"
+    old "I'm not from this world, so what do I know about honor? I was just protecting everyone.{#ch19_s_323}"
     new "サイト：俺はこの世界の人間じゃないから、名誉なんて知らない。ただ、みんなを守っただけだ。"
 
     old "…{#ch19_ak_018}"
@@ -12163,22 +12163,22 @@ translate japanese strings:
     old "Ah, I understand. I'll do what I can.{#ch19_w_027}"
     new "ウェザリー：ああ、分かった。できる限り対応しよう。"
 
-    old "Looks like the soldiers and ships have withdrawn. Well, the academy's crisis is over.{#ch19_o_015}"
+    old "Looks like the troops and the warships have withdrawn. The academy's safe for now, then.{#ch19_o_015}"
     new "オスマン：どうやら、兵隊も軍艦も引き上げたようじゃ。ま、とりあえず、学院の危機は去ったということじゃな。"
 
-    old "A lot happened, but that's the end of this affair, isn't it, partner?{#ch19_d_034}"
+    old "It's been quite a ride… but I guess that wraps it up, eh, partner?{#ch19_d_034}"
     new "デルフリンガー：いろいろあったが……これにて一件落着ってとこかね、相棒。"
 
     old "S-Saito…{#ch19_l_266}"
     new "ルイズ：サ、サイト……。"
 
-    old "Y-Yeah… Louise.{#ch19_s_325}"
+    old "H-Hey… Louise.{#ch19_s_325}"
     new "サイト：よ、よぉ……、ルイズ。"
 
-    old "Darling, Tabitha, I'm glad you're unhurt. Well, I believed in you, though.{#ch19_k_078}"
+    old "Darling, Tabitha! I'm so glad you're both safe. Not that I ever doubted you.{#ch19_k_078}"
     new "キュルケ：ダーリン、タバサ。ケガがなくて何よりだわ。ま、あたしは信じてたけど。"
 
-    old "Everyone safe? Then everything worked out. Good.{#ch19_c_106}"
+    old "Is everyone all right? I'm so glad things worked out.{#ch19_c_106}"
     new "コルベール：みなさん、無事でしたか。なんとかなって、何よりです。"
 
     old "Saito-san! You're safe! Thank goodness!{#ch19_si_001}"
@@ -12187,10 +12187,10 @@ translate japanese strings:
     old "S-Siesta! I'm glad you're safe too.{#ch19_s_326}"
     new "サイト：シ、シエスタ！シエスタも無事で良かったよ。"
 
-    old "Listen, Saito-san. When I came to, I was tied up with rope inside Miss Valliere's chest of drawers.{#ch19_si_002}"
+    old "Listen to this, Saito-san! When I came to, I was tied up inside the wardrobe in Miss Vallière's room!{#ch19_si_002}"
     new "シエスタ：聞いてくださいよ、サイトさん。気がついたら、ミス・ヴァリエールの部屋のタンスの中で縄でしばられていたんですよ。"
 
-    old "I was so scared, so scared… But somehow the rope loosened, and I could run to you.{#ch19_si_003}"
+    old "I was so scared, Saito-san… But somehow the ropes came loose, and I managed to run to you.{#ch19_si_003}"
     new "シエスタ：わたし、怖くて、怖くて……。でも、なんとか縄が緩んだんで、サイトさんの下に駆けつけることができました。"
 
     old "I should have tied you more securely…{#ch19_l_267}"
@@ -12202,10 +12202,10 @@ translate japanese strings:
     old "We just got word from the capital about that.{#ch19_k_079}"
     new "キュルケ：それについては、さっき王都から知らせが来たわ。"
 
-    old "The Reconquista fleet heading for Tristania panicked at the sudden appearance of a mysterious huge fleet and withdrew.{#ch19_k_080}"
+    old "Apparently the Reconquista fleet was on its way to Tristania when a vast, mysterious armada appeared out of nowhere. They panicked and turned back.{#ch19_k_080}"
     new "キュルケ：トリスタニアに向かっていたレコン・キスタの艦隊は、突如出現した謎の大艦隊によって浮き足立ち、撤退したそうよ。"
 
-    old "Same for the street fighting. The sudden fleet threw the enemy units occupying the battery posts into disarray, and…{#ch19_k_081}"
+    old "It was much the same in the streets. When word of the fleet reached the enemy troops holding the batteries, they fell into disarray, and…{#ch19_k_081}"
     new "キュルケ：あと、市街戦の状況についても同じ。大艦隊出現の報でそれぞれの砲台を占拠していた敵部隊の足並みが乱れたのをきっかけに、"
 
     old "…there were some casualties, but we retook most of the batteries.{#ch19_k_082}"
@@ -12217,19 +12217,19 @@ translate japanese strings:
     old "Mm…{#ch19_l_268}"
     new "ルイズ：うん……。"
 
-    old "Something's odd about you two. I sense a strange atmosphere.{#ch19_si_004}"
+    old "You two are acting a little strange. I can feel it. Something's going on between you.{#ch19_si_004}"
     new "シエスタ：なんか変ですね２人とも。なんだか妙な空気を感じます。"
 
-    old "N-No, there's nothing! Right, everyone?{#ch19_s_329}"
+    old "N-No, we're not! Right, everyone?{#ch19_s_329}"
     new "サイト：そ、そんなことはないって！なぁ、みんな？"
 
-    old "Well now, who can say~.{#ch19_k_083}"
+    old "Oh, I wonder…{#ch19_k_083}"
     new "キュルケ：さぁねぇ、どうかしら～。"
 
     old "…{#ch19_t_050}"
     new "タバサ：……。"
 
-    old "Don't tell me—Miss Valliere, you kissed Saito-san!?{#ch19_si_005}"
+    old "Wait a minute… Miss Vallière, did you kiss Saito-san?!{#ch19_si_005}"
     new "シエスタ：まさか、ミス・ヴァリエール……。サイトさんと、キスしましたね！？"
 
     old "W-What are you talking about? That's impossible.{#ch19_l_269}"
@@ -12238,13 +12238,13 @@ translate japanese strings:
     old "R-Right. I'd never kiss Louise. Ha ha, ha ha ha…{#ch19_s_330}"
     new "サイト：そ、そうだよ。俺がルイズなんかとキスするわきゃないだろ。はは、はははっ……。"
 
-    old "No. My woman's intuition tells me Saito-san kissed Miss Valliere.{#ch19_si_006}"
+    old "Oh, yes, you did. Call it a woman's intuition, but I know you kissed Miss Vallière, Saito-san.{#ch19_si_006}"
     new "シエスタ：いいえ、わたしの女のカンが、サイトさんはミス・ヴァリエールとキスをしたと言っています。"
 
-    old "T-That's…{#ch19_s_331}"
+    old "Th-There's no way…{#ch19_s_331}"
     new "サイト：そ、そんなこと……。"
 
-    old "It's impossible, right?{#ch19_l_270}"
+    old "…we'd ever do that, right?{#ch19_l_270}"
     new "ルイズ：あるはずないでしょ？"
 
     old "Then both of you—look straight into my eyes!{#ch19_si_007}"
@@ -12259,7 +12259,7 @@ translate japanese strings:
     old "You looked away, didn't you?{#ch19_si_008}"
     new "シエスタ：目……そらしましたね？"
 
-    old "Miss Valliere! We formed an alliance, didn't we? No going off on your own!{#ch19_si_009}"
+    old "Miss Vallière! We made a pact, remember? Neither of us was to make a move behind the other's back!{#ch19_si_009}"
     new "シエスタ：ミス・ヴァリエール！わたし達同盟を結びましたよね。抜け駆け絶対禁止って！"
 
     old "You betrayed me! That's awful!{#ch19_si_010}"
@@ -12274,29 +12274,29 @@ translate japanese strings:
     old "J-Just a moment, Siesta.{#ch19_s_333}"
     new "サイト：ちょ、ちょっとシエスタ。"
 
-    old "Just a moment, Siesta! Why are you clinging to Saito?{#ch19_l_273}"
+    old "Hey, Siesta! Why are you snuggling up to Saito?!{#ch19_l_273}"
     new "ルイズ：ちょっと、シエスタ！なんで、サイトに寄り添ってるのよ。"
 
     old "I-I'm just expressing my gratitude to Saito-san for worrying about me.{#ch19_si_012}"
     new "シエスタ：わ、わたしは心配してくれたサイトさんに感謝の意を表してですね。"
 
-    old "Expressing gratitude means clinging to him?{#ch19_l_274}"
+    old "And you have to snuggle up to him to thank him?{#ch19_l_274}"
     new "ルイズ：感謝の意を表すると、なんで寄り添うのよ。"
 
-    old "Then let me say this: Miss Valliere is too hard on Saito-san.{#ch19_si_013}"
+    old "Well, if I may say so, Miss Vallière, you're far too hard on Saito-san.{#ch19_si_013}"
     new "シエスタ：なら、言わせていただきますけど、ミス・ヴァリエールはサイトさんに厳しすぎます。"
 
-    old "He did such a big job. You could praise him, couldn't you?{#ch19_si_014}"
+    old "After everything he's done, you could at least give him a little praise!{#ch19_si_014}"
     new "シエスタ：こんな大仕事をしたんです。ほめてあげてもいいじゃないですか！"
 
     old "…{#ch19_l_275}"
     new "ルイズ：……。"
 
-    old "Oh, Tabitha. Let's clear out.{#ch19_k_084}"
+    old "Come on, Tabitha. Let's make ourselves scarce.{#ch19_k_084}"
     new "キュルケ：あら、タバサ。退散しましょ。"
 
 
-    old "Mr. Colbert. Let's take the prisoners and go outside as well.{#ch19_o_016}"
+    old "Professor Colbert, let's take the prisoners and be on our way as well.{#ch19_o_016}"
     new "オスマン：ミスタ・コルベール。捕虜を連れて、我々も外に出るとしよう。"
 
     old "Yes.{#ch19_c_107}"
@@ -12308,10 +12308,10 @@ translate japanese strings:
     old "I won't forgive you. It's all this stupid dog's fault!{#ch19_l_276}"
     new "ルイズ：もう、許さない。全部全部、このバカ犬が悪いんだから！"
 
-    old "W-Wait! Siesta, run away quickly. If you stay here any longer, your life will be in danger!{#ch19_s_335}"
+    old "W-Wait a minute! Siesta, run! Stay here any longer and you might not make it out alive!{#ch19_s_335}"
     new "サイト：ちょ、ちょっと待てよ。シエスタ、早く逃げろ。これ以上、ここにいると命の危険が！"
 
-    old "It's fine. I don't know what will happen if I'm with Saito-san, but it's what I wish for!{#ch19_si_015}"
+    old "I don't mind! I don't know what's going to happen, but as long as I'm with you, Saito-san, I couldn't ask for more!{#ch19_si_015}"
     new "シエスタ：いいんです。サイトさんと一緒なら、何が起こるか分かりませんけど、本望です！"
 
     old "I see. You've got nerve.{#ch19_l_277}"
@@ -12320,19 +12320,19 @@ translate japanese strings:
     old "Saito, you idiot!{#ch19_l_278}"
     new "ルイズ：サイトのバカー！"
 
-    old "Gyaaah!!!{#ch19_s_336}"
+    old "Aaaagh!!!{#ch19_s_336}"
     new "サイト：ぎゃー！！！"
 
-    old "Ah, perfect! Good, great, perfect, Siesta!{#ch20_s_001}"
+    old "Oh, that's perfect! Good, great, absolutely perfect, Siesta!{#ch20_s_001}"
     new "サイト：いやぁ、完璧！グッドでグゥレイトでパーフェクツだよシエスタ！！"
 
     old "I-Is that so… But this is a strange outfit, isn't it?{#ch20_si_001}"
     new "シエスタ：そ、そうですか……。でもこれ、なんだか変わった衣装ですね……。"
 
-    old "Don't say that! This was the most popular uniform in the world I came from!{#ch20_s_002}"
+    old "What are you talking about?! That's the most popular school uniform back in my world!{#ch20_s_002}"
     new "サイト：何を言うかっ！これこそ俺がいた世界では最もポピュラーだった制服だぞ！"
 
-    old "And its name is 'Blazer'!!{#ch20_s_003}"
+    old "It's called a blazer!{#ch20_s_003}"
     new "サイト：その名も『ブレザー』！！"
 
     old "B-Blazer, is it… A-Ah ha ha…{#ch20_si_002}"
@@ -12347,16 +12347,16 @@ translate japanese strings:
     old "Haa…{#ch20_si_003}"
     new "シエスタ：はぁ……。"
 
-    old "But Siesta, it really suits you.{#ch20_s_006}"
+    old "It really suits you, Siesta.{#ch20_s_006}"
     new "サイト：でもシエスタ、その格好よく似合ってるよ。"
 
     old "It's similar to your usual maid uniform, but the shorter skirt really emphasizes how cute you are.{#ch20_s_007}"
     new "サイト：いつものメイド服と似ていながらも、スカートの短さがより可愛らしさを強調してるというか。"
 
-    old "R-Really? Saito-san… I'm happy. Ehehe.{#ch20_si_004}"
+    old "R-Really? Saito-san… I'm so happy. Oh, I'm blushing…{#ch20_si_004}"
     new "シエスタ：ほ、ほんとですかっ？サイトさん……嬉しいです。ぽっ。"
 
-    old "Whoa, blushing in a blazer… That's way too moe.{#ch20_s_008}"
+    old "Whoa, she's blushing in that blazer… That's just too cute!{#ch20_s_008}"
     new "（うわ、ブレザー姿で頬を赤らめてるって……。それって、萌えすぎます）"
 
     old "SAAIITOOO!{#ch20_l_001}"
@@ -12365,13 +12365,13 @@ translate japanese strings:
     old "Eep! Mistress!{#ch20_s_009}"
     new "サイト：はぅあー、ご主人様！"
 
-    old "While I looked away for just a moment, you dress the maid up in strange clothes and grin like an idiot. You've got some nerve, Saito.{#ch20_l_002}"
+    old "I take my eyes off you for one second and here you are, dressing the maid up in some bizarre outfit and grinning like a fool. You've got nerve, Saito…{#ch20_l_002}"
     new "ルイズ：わたしがちょおっと目を離したスキに、メイドに妙な格好させてニヤついてるとは、いい度胸ねぇサイト……。"
 
     old "S-Saito-san! I have some work to do, so excuse me!{#ch20_si_005}"
     new "シエスタ：サ、サイトさん！わたしちょっとお仕事があるんで失礼しますねっ！"
 
-    old "Ah, Siesta! Where are you going in that blazer!{#ch20_s_010}"
+    old "Wait, Siesta! Where are you going with that blazer still on?!{#ch20_s_010}"
     new "サイト：あぁっ、シエスタ！ブレザー姿のまま、どこに！！"
 
     old "I won't let you escape, Saito!{#ch20_l_003}"
@@ -12386,19 +12386,19 @@ translate japanese strings:
     old "N-No way…{#ch20_s_012}"
     new "サイト：そ、そんな……。"
 
-    old "You really are a familiar who ogles maids and Zerbst's daughter and so on…{#ch20_l_005}"
+    old "Honestly, what kind of familiar are you? Why are you always making eyes at the maid or that Zerbst girl?{#ch20_l_005}"
     new "ルイズ：まったくあんたって使い魔は、どうしてメイドやらツェルプストーの娘やらにやたらと色目を使うかしらねぇ……。"
 
-    old "Even a dog, if you keep it three days, learns loyalty to its master. You're not even a dog.{#ch20_l_006}"
+    old "Even a dog learns to be loyal to its master in three days. You're worse than a dog!{#ch20_l_006}"
     new "ルイズ：犬だって３日飼えばご主人様への忠誠を身につけるというのに、あんたって全くもって犬以下ね。"
 
     old "Looks like I'll have to train you thoroughly this time.{#ch20_l_007}"
     new "ルイズ：どうやら、今回は徹底的にしつけをしなくちゃいけないようね。"
 
-    old "E-Eep! Mistress is scary! Your beautiful face is ruined!{#ch20_s_013}"
+    old "E-Eek! Mistress, you're scaring me! That look doesn't do your lovely face justice!{#ch20_s_013}"
     new "サイト：ひ、ひぃっ！？ご主人様怖いですよ。せっかくの美貌が台無しですよ。"
 
-    old "Silence! It's all Saito's fault to begin with.{#ch20_l_008}"
+    old "Quiet! This is all your fault, Saito!{#ch20_l_008}"
     new "ルイズ：おだまり！もとはといえば、全部サイトが悪いのよ。"
 
     old "If that's how it is, I'll punish you thoroughly! I'll make you remember your place.{#ch20_l_009}"
@@ -12407,22 +12407,22 @@ translate japanese strings:
     old "H-Hiiiii!{#ch20_s_014}"
     new "サイト：ひ、ひぃえぇぇぇぇ。"
 
-    old "W-Well. How about you wash mistress's back in the bath?{#ch20_l_010}"
+    old "W-Well… How about washing your mistress's back in the bath?{#ch20_l_010}"
     new "ルイズ：そ、そうね。お、お風呂でご主人様の背中を流すってどうかしら？"
 
     old "Heh?{#ch20_s_015}"
     new "サイト：へっ？"
 
-    old "H-How about it? It's humiliating, isn't it? It's punishment, isn't it?{#ch20_l_011}"
+    old "W-Well? Humiliating, isn't it? Now that's a punishment, right?{#ch20_l_011}"
     new "ルイズ：ど、どう？屈辱でしょ？お仕置きでしょ？"
 
     old "U-Um, maybe I'd actually like it a little.{#ch20_s_016}"
     new "サイト：い、いや、少しうれしいかも。"
 
-    old "W-What was that! Treat it as punishment! Be afraid!{#ch20_l_012}"
+    old "Wh-What?! You're supposed to say it's a punishment! You're supposed to be scared!{#ch20_l_012}"
     new "ルイズ：な、な、なんですって！お、お仕置きっていいなさい。怖がりなさい！"
 
-    old "Y-Yes, it's punishment. I'm trembling, trembling, trembling.{#ch20_s_017}"
+    old "Y-Yes, it's a punishment. Look, I'm shaking in my boots.{#ch20_s_017}"
     new "サイト：は、はい、お仕置きです。ぶるぶるぶる。"
 
     old "W-Well, if you understand, let's go to the bath together. I'll get ready, so wait there.{#ch20_l_013}"
@@ -12443,7 +12443,7 @@ translate japanese strings:
     old "Punishment, punishment, punishment.{#ch20_s_022}"
     new "（お仕置き、お仕置き、お仕置き）"
 
-    old "Hey, what are you muttering about? Hurry up, I'll punish you. {#ch20_l_014}"
+    old "Well? What are you muttering about? Come on, it's time for your punishment!{#ch20_l_014}"
     new "ルイズ：ほら、何ブツブツ言っているの？早くお仕置きするわよ。"
 
     old "Yeees."
@@ -12452,7 +12452,7 @@ translate japanese strings:
     old "Um, mistress. What is that swimsuit?{#ch20_s_024}"
     new "サイト：えーと、ご主人様。その水着はなんでしょうか？"
 
-    old "And no matter how I look at it, it looks like a school swimsuit…{#ch20_s_025}"
+    old "I mean, it looks just like a school swimsuit…{#ch20_s_025}"
     new "サイト：しかも、どう見てもスクール水着にしか見えないんですけど……。"
 
     old "This swimsuit is a parting gift from Haruna.{#ch20_l_015}"
@@ -12467,7 +12467,7 @@ translate japanese strings:
     old "Haruna… What did you think of me? I mean, I'm really happy, but…{#ch20_s_027}"
     new "サイト：春奈……。俺のこと、どう思ってたんだよ。いや、すごくうれしいんだけど……。"
 
-    old "But I think going into the bath in a swimsuit is a mistake.{#ch20_s_028}"
+    old "Still, I don't think you're supposed to wear a swimsuit in the bath.{#ch20_s_028}"
     new "サイト：でも、お風呂に水着で入るのは間違いだと思います。"
 
     old "What are you talking about? I can't get in the bath with you without a swimsuit, can I?{#ch20_l_017}"
@@ -12479,19 +12479,19 @@ translate japanese strings:
     old "Here.{#ch20_l_018}"
     new "ルイズ：ほら。"
 
-    old "Eh? Here, with this towel, what are you going to…{#ch20_s_030}"
+    old "Huh? What am I supposed to do with this towel…?{#ch20_s_030}"
     new "サイト：え？ほらって、このタオルで、いったい何を……。"
 
-    old "Oh, how slow you are!{#ch20_l_019}"
+    old "Oh, for goodness' sake, do I have to spell it out?!{#ch20_l_019}"
     new "ルイズ：あぁもうじれったいわね！"
 
-    old "I'm telling you to wash my back. Ah, but before that…{#ch20_l_020}"
+    old "Wash my back with it, obviously! Oh, but first…{#ch20_l_020}"
     new "ルイズ：それでわたしの背中を流しなさいって言ってるの。あ、でもその前に……。"
 
     old "There's another towel, right? Don't forget to blindfold yourself tightly with it.{#ch20_l_021}"
     new "ルイズ：もう一枚タオルがあるでしょ？それでぎっちり目隠しをするのを忘れないでね。"
 
-    old "When I wash my back, I'll show a little of it. If you even loosen the blindfold a bit… I'll kill you.{#ch20_l_022}"
+    old "I'll have to uncover my back a little for you to wash it. If you tie that blindfold even a little too loosely… I'll kill you.{#ch20_l_022}"
     new "ルイズ：背中を洗うとき、少し背中を見せるけど、もし、ゆる～く目隠しなんかしたら……。コ・ロ・スからね。"
 
     old "O-Okay…{#ch20_s_031}"
@@ -12506,28 +12506,28 @@ translate japanese strings:
     old "All right. Ready. Hurry up and wash my back!{#ch20_l_024}"
     new "ルイズ：よっと。ほら、準備はできたわ。さっさとわたしの背中を洗いなさい！"
 
-    old "Yehehe…{#ch20_s_033}"
+    old "Okaaay…{#ch20_s_033}"
     new "サイト：ふぇーい……。"
 
     old "Ah, I've touched it before, but Louise's back is so smooth…{#ch20_s_034}"
     new "（あぁ、前にもさわったことがあるけど、ルイズの背中ってすべすべしてるなぁ）"
 
-    old "If only I weren't blindfolded… No, what am I thinking, me…{#ch20_s_035}"
+    old "If only I didn't have this blindfold on… Wait, what am I thinking?!{#ch20_s_035}"
     new "（これで目隠しさえされてなけりゃ……。いかん何を考えてるんだ、俺）"
 
-    old "How's it going, mistress? Does your back feel good?{#ch20_s_036}"
+    old "How's that, mistress? Does that feel good?{#ch20_s_036}"
     new "サイト：どうっすかご主人様、お背中の方は気持ちいいっすか？"
 
     old "Yeah, a little harder is fine.{#ch20_l_025}"
     new "ルイズ：そうねぇ、もうちょっと強くしてもいいわよ。"
 
-    old "Ouii…{#ch20_s_037}"
+    old "Sure…{#ch20_s_037}"
     new "サイト：ういー……。"
 
-    old "Ah, there, there… Mm, right there. More, focus on that spot.{#ch20_l_026}"
+    old "Ah, right there… Yes, that's the spot. A little more there.{#ch20_l_026}"
     new "ルイズ：あー、そこそこ……。うん、そこがいいわ。もっと、重点的にね。"
 
-    old "Oooi.{#ch20_s_038}"
+    old "Got it.{#ch20_s_038}"
     new "サイト：うーい。"
 
     old "Hmm hmm hmm. Hey, Saito. What's going through your mind right now?{#ch20_l_027}"
@@ -12536,13 +12536,13 @@ translate japanese strings:
     old "Eh? I'm thinking about nothing in particular… Just a little lightheaded.{#ch20_s_039}"
     new "サイト：へ？いや、特にはなーんにも……。ただ、ちょっと立ちくらみが……。"
 
-    old "Bad. The steam is building up, the temperature is rising. It's like a sauna.{#ch20_s_040}"
+    old "Uh-oh. All this steam's making it hotter and hotter in here. It's like a sauna.{#ch20_s_040}"
     new "（やばい、蒸気がこもりすぎて、温度があがってるぞ。まるで、サウナみたいだ）"
 
-    old "Hmph, no need for sore-loser talk. Alone with me in the bath, washing my back and all…{#ch20_l_028}"
+    old "Heh, you don't have to put on a brave face. Here you are, alone with me in the bath, washing my back…{#ch20_l_028}"
     new "ルイズ：ふふん、負け惜しみは言わなくていいわよ。お風呂場の中でわたしと２人っきり、しかも背中を流してるのに……、"
 
-    old "Not being able to see a thing is painful, isn't it? Frustrating, isn't it? Honestly, it's torture.{#ch20_l_029}"
+    old "…and you can't see a thing. It's driving you mad, isn't it? So frustrating… Sheer torture, really.{#ch20_l_029}"
     new "ルイズ：なんにも見えないってのはつらいでしょ？もどかしいでしょ？正直、拷問よねぇ。"
 
     old "Well, that's the real purpose of this punishment, though.{#ch20_l_030}"
@@ -12554,49 +12554,49 @@ translate japanese strings:
     old "My head is spinning. Why is Louise fine with this?{#ch20_s_041}"
     new "（目の前がくらくらしてくる。なんで、ルイズのやつは平気なんだよ）"
 
-    old "Hey, Saito, are you listening to me? Your hands have been stopped for a while now!{#ch20_l_032}"
+    old "Hey, Saito, are you listening? You stopped scrubbing ages ago!{#ch20_l_032}"
     new "ルイズ：ちょっとサイト、わたしの話聞いてるの？手もさっきから止まってるわよ！"
 
     old "A… S-Sorry.{#ch20_s_042}"
     new "サイト：あ……ご、ごめん。"
 
-    old "Honestly, praise you a little and you get cocky right away. That's Saito for you.{#ch20_l_033}"
+    old "Honestly, Saito… A little praise and it goes straight to your head. Just like you.{#ch20_l_033}"
     new "ルイズ：まったく、ちょっとほめたらすぐいい気になって……。これだからサイトは。"
 
     old "……… …… …{#ch20_th_001}"
     new "………。……。…。"
 
-    old "Aah, that feels good. Saito, you're good at washing bodies.{#ch20_l_034}"
+    old "Ah, that feels good. Saito, you're really good at scrubbing my back.{#ch20_l_034}"
     new "ルイズ：あー、気持ちいい。サイト、あなた体洗うの上手だわ。"
 
-    old "Mm, even so… Haa… It doesn't get big, does it.{#ch20_l_035}"
+    old "Hmm, still… Oh, why am I not growing…?{#ch20_l_035}"
     new "ルイズ：んー、それにしても……。はぁ……。おっきくならないのよねぇ。"
 
-    old "W-What is?{#ch20_s_043}"
+    old "Wh-What's not growing?!{#ch20_s_043}"
     new "サイト：な、何がですか！"
 
-    old "A-Any… No, anything's fine. Your hands stopped!{#ch20_l_036}"
+    old "N-Never mind! You've stopped scrubbing!{#ch20_l_036}"
     new "ルイズ：な、なんだっていいでしょ。手が止まってる！"
 
     old "Y-Yes!{#ch20_s_044}"
     new "サイト：は、はい！"
 
-    old "Hey, Saito, you've been acting strange for a while now. Did you get heatstroke or something?{#ch20_l_037}"
+    old "Saito, you've been acting strange for a while now. Is the heat getting to you?{#ch20_l_037}"
     new "ルイズ：ちょっとサイト、あんたさっきから様子がヘンよ？まさか湯あたりでもしたの？"
 
     old "N-No… Nothing like that…{#ch20_s_045}"
     new "サイト：い、いや……そんなことはないです……。"
 
-    old "If only more parts of you would get bigger… Saito, your hands stopped again?{#ch20_l_038}"
+    old "If only I could fill out a little more here and there… Saito, have you stopped scrubbing again?{#ch20_l_038}"
     new "ルイズ：もうちょっといろんなところが大きくなればいいのに……。サイト、さっきからまた手が止まってる？"
 
-    old "I'm at my limit. Mommy. I tried my best.{#ch20_s_046}"
+    old "I can't take any more… Mom, I did my best.{#ch20_s_046}"
     new "（もう限界です。おかあさん。ボクは頑張りました）"
 
-    old "Bata…{#ch20_s_047}"
+    old "Thud…{#ch20_s_047}"
     new "サイト：ばた……。"
 
-    old "Kyaa! Saito? What happened to you, you collapsed!{#ch20_l_039}"
+    old "Aah! Saito?! What's wrong?! You just collapsed!{#ch20_l_039}"
     new "ルイズ：きゃ、きゃあぁっ！サイト？どうしたのよあんた、倒れちゃって。"
 
     old "Hey… Saito! Are you okay?{#ch20_l_040}"
@@ -12608,13 +12608,13 @@ translate japanese strings:
     old "Eh? What do you mean, becoming independent?"
     new "サイト：えっ、自立するってどういうことだよ？"
 
-    old "Yeah. I can't stay at this academy forever… I've been wondering whether it's right to keep relying on Louise and the others.{#ch20_ha_001}"
+    old "Well, I can't stay here at the academy and rely on Louise-san and the others forever…{#ch20_ha_001}"
     new "ハルナ：うん、いつまでもこの学院で……。ルイズさん達の世話になってるのもどうかなって思って。"
 
     old "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
     new "サイト：そんなこといったら、俺なんかルイズに召喚されて以来、なんだかんだでずっとこの学院のお世話になってるんだけど。"
 
-    old "Hiraga-kun is Louise's familiar. Of course you're taken care of. But I'm not one, so…{#ch20_ha_002}"
+    old "But you're Louise-san's familiar, Hiraga-kun. Of course they'd look after you. I'm not, though…{#ch20_ha_002}"
     new "ハルナ：平賀くんはルイズさんの使い魔じゃない。お世話になって当然よ。でも、私はそうじゃないから……。"
 
     old "I know, but… We're probably the only two Japanese people in this world."
@@ -12630,13 +12630,13 @@ translate japanese strings:
     old "A theater troupe, a theater troupe."
     new "ハルナ：劇団よ、劇団。"
 
-    old "A theater troupe? You mean Weatherly's troupe?{#ch20_s_053}"
+    old "A theater troupe? You mean Weatherby's troupe?{#ch20_s_053}"
     new "サイト：劇団って、あのウェザリーの劇団のこと？"
 
-    old "No. Someone from another troupe who saw that play liked me and scouted me.{#ch20_ha_005}"
+    old "No, someone from another troupe saw the play, liked my performance and asked me to join them.{#ch20_ha_005}"
     new "ハルナ：違うの。あの劇を見てくれた別の劇団の人が、私のことを気に入ってスカウトしてくれたのよ。"
 
-    old "Now's a good chance, so I was thinking of going along with that troupe.{#ch20_ha_006}"
+    old "It seemed like a good opportunity, so I thought I'd take them up on it.{#ch20_ha_006}"
     new "ハルナ：この際、いい機会だから、その劇団のお世話になろうと思ってね。"
 
     old "But if you join a troupe, you'll have to go on tours to other towns, won't you?"
@@ -12648,7 +12648,7 @@ translate japanese strings:
     old "But I'm looking forward to it. I get to see all sorts of towns in this world.{#ch20_ha_008}"
     new "ハルナ：でもね、私は楽しみにしてるんだ。この世界のいろんな街を見て回ることができるから。"
 
-    old "Maybe I'll even find a clue to get back to Japan.{#ch20_ha_009}"
+    old "I might even find a clue that'll help us get back to Japan.{#ch20_ha_009}"
     new "ハルナ：ひょっとすると、日本へ戻るためのきっかけだって見つかるかもしれない。"
 
 
@@ -12659,19 +12659,19 @@ translate japanese strings:
     new "サイト：ああ、もちろんだとも！それから、日本へ帰る方法、お互いに頑張って見つけだそうぜ。"
 
 
-    old "With Weatherly's help, Haruna was completely back to her old self.{#ch20_s_057}"
+    old "With Weatherby's help, Haruna was completely back to her old self.{#ch20_s_057}"
     new "（ウェザリーの協力もあり、春奈はすっかり元の春奈に戻った）"
 
-    old "She hardly remembers being Akina at all. I wonder if that's Weatherly's magic too…{#ch20_s_058}"
+    old "She hardly remembers being Akina at all. I wonder if that's Weatherby's magic too…{#ch20_s_058}"
     new "（アキナのことはほとんど覚えていないようだ。それもまた、ウェザリーの魔法だろうか……）"
 
-    old "Weatherly was charged with siding with Reconquista, but…{#ch20_s_059}"
+    old "Weatherby was charged with siding with Reconquista, but…{#ch20_s_059}"
     new "（ウェザリーは、レコン・キスタに与したことを罪に問われたものの……）"
 
-    old "For providing information on Reconquista, and through the princess's consideration, she seems to have avoided punishment with just a few months of house arrest.{#ch20_s_060}"
+    old "Between the intelligence she's giving us on the Reconquista and the princess's intervention, it looks like she'll get off with just a few months of house arrest.{#ch20_s_060}"
     new "（レコン・キスタの情報提供を行うことと、お姫さまの配慮から数ヶ月の謹慎でなんとか、罰は免れるらしい）"
 
-    old "And so, after Haruna left the academy, life at the academy resumed pretty much as before… But…{#ch20_s_061}"
+    old "So after Haruna left, life at the academy went pretty much back to normal. Except…{#ch20_s_061}"
     new "（そんなわけで、学院から春奈が去ったあとは、ほぼ今までどおりの学院生活が再開されたのだけど……）"
 
     old "By the way, Louise.{#ch20_s_062}"
@@ -12689,7 +12689,7 @@ translate japanese strings:
     old "Haa…"
     new "サイト：はぁ……。"
 
-    old "As a familiar, the orders of the mistress who summoned you are absolute. So far, so good?{#ch20_l_044}"
+    old "As my familiar, you have to obey the mistress who summoned you. Understood so far?{#ch20_l_044}"
     new "ルイズ：使い魔であるからには、召喚したご主人様の命令は絶対なの。ここまではいいわね。"
 
     old "Well…{#ch20_s_065}"
@@ -12698,19 +12698,19 @@ translate japanese strings:
     old "And yet you wander away from me during class, and ogle every girl you see.{#ch20_l_045}"
     new "ルイズ：にもかかわらず、あんたときたら授業中にわたしのそばを離れてフラフラしてるわ、女の子とみたら鼻の下を伸ばすわ。"
 
-    old "And on top of that, you flirt with Siesta and Kirche behind my back! You have far too little awareness as a familiar!{#ch20_l_046}"
+    old "To top it all off, you flirt with Siesta and Kirche behind my back! Have you forgotten what it means to be a familiar?!{#ch20_l_046}"
     new "ルイズ：挙げ句の果てにはシエスタやキュルケと、わたしの目を盗んでいちゃついて……。使い魔としての自覚が足りなすぎるわ！"
 
-    old "So, I've decided to re-educate you thoroughly.{#ch20_l_047}"
+    old "So I've decided it's time I taught you some manners. Properly this time.{#ch20_l_047}"
     new "ルイズ：と、いうわけで。わたしはあんたを徹底的に再教育することにしたの。"
 
-    old "Gulp.{#ch20_s_066}"
+    old "Yikes.{#ch20_s_066}"
     new "サイト：げっ。"
 
     old "First, the chains. And restraints. What else do I need…{#ch20_l_048}"
     new "ルイズ：まずは、鎖ね。それに拘束具。他に何が必要かしら……。"
 
-    old "And let me tell you, I only accept 'yes', 'understood', or 'roger' as a reply.{#ch20_l_049}"
+    old "And from now on, the only answers I'll accept are 'yes', 'understood' and 'roger that'.{#ch20_l_049}"
     new "ルイズ：あと、言っておくけど、返事は『はい』か『分かりました』か『了解』しか認めないわよ。"
 
     old "A… No…{#ch20_s_067}"
@@ -12719,7 +12719,7 @@ translate japanese strings:
     old "Guh, it hurts!{#ch20_s_068}"
     new "サイト：ぐは、いたー！"
 
-    old "I told you I only accept 'yes', 'understood', or 'roger'. The re-education has already begun!{#ch20_l_050}"
+    old "What did I just say? 'Yes', 'understood' or 'roger that'! Your training's already begun!{#ch20_l_050}"
     new "ルイズ：返事は『はい』と『分かりました』と『了解』しか認めないって言ったでしょう？もう、再教育は始まってるのよ！"
 
     old "Sigh…{#ch20_s_069}"
@@ -12737,11 +12737,11 @@ translate japanese strings:
     old "Oh? So you understand.{#ch20_l_052}"
     new "ルイズ：あら、分かってるじゃない。"
 
-    old "But as a man, I've decided I'll absolutely protect Louise.{#ch20_s_072}"
+    old "But as a man, I want to protect you no matter what, Louise.{#ch20_s_072}"
     new "サイト：けれども、男として、ルイズを絶対守ってやるって思ってるんだぜ。"
 
 
-    old "I'll wash your clothes, clean your room. I don't mind moderate food either. But could you spare me the ropes and chains?{#ch20_s_073}"
+    old "I'll do your laundry and clean your room. I don't even mind plain meals. But can't we skip the ropes and chains?{#ch20_s_073}"
     new "サイト：服も洗ってやる、部屋の掃除もしてやる。食事だって、ほどほどでもいい。でも、縄と鎖は勘弁してくれないかな？"
 
     old "…{#ch20_l_054}"
@@ -12757,7 +12757,7 @@ translate japanese strings:
     old "Guh!{#ch20_s_075}"
     new "サイト：ぐふっ。"
 
-    old "Come on, stop dawdling! Change your clothes—help me quickly!{#ch20_l_057}"
+    old "What are you waiting for?! I need to change, so hurry up and help me!{#ch20_l_057}"
     new "ルイズ：ほら、何ぐずぐずしてるの！服、着替えるんだから、早く手伝いなさい！"
 
     old "What? You just said I didn't need to help you change…{#ch20_s_076}"
@@ -12769,7 +12769,7 @@ translate japanese strings:
     old "You're my familiar, so you do as I say. I've decided it, so that's how it is!!{#ch20_l_059}"
     new "ルイズ：あんたはわたしの使い魔なんだから、わたしの言うことには従うの。そう決めたんだから、そうするの！！"
 
-    old "That's right. You're always my familiar.{#ch20_l_060}"
+    old "That's right. You'll always be my familiar.{#ch20_l_060}"
     new "ルイズ：そうよ、あんたはずーっと、わたしの使い魔なんだから。"
 
     old "No matter what anyone else says, you're only mine…{#ch20_l_061}"
@@ -12778,45 +12778,45 @@ translate japanese strings:
     old "Hm? Did you say something, Louise?{#ch20_s_077}"
     new "サイト：ん、なんか言ったルイズ？"
 
-    old "I said nothing! Now that you've changed, let's go to class at once. Follow me!{#ch20_l_062}"
+    old "I didn't say anything! Now that I'm dressed, we're going straight to class. Come on!{#ch20_l_062}"
     new "ルイズ：なにも言ってない！ほら、着替えたのなら、すぐに教室に行くわよ。ついて来なさいっ！"
 
-    old "Yes, yes, milady.{#ch20_s_078}"
+    old "Yeah, yeah, milady.{#ch20_s_078}"
     new "サイト：へいへい、お嬢様。"
 
     old "It's 'yes' when addressing your mistress!{#ch20_l_063}"
     new "ルイズ：ご主人様には『はい』でしょうがっ！"
 
 
-    old "…And so, our daily life continued like this.{#ch20_s_080}"
+    old "…And that's how life goes on for Louise and me.{#ch20_s_080}"
     new "（……こんな感じで、俺とルイズの日常は続いている）"
 
-    old "Small incidents happen, but the hard fact that I'm Louise's familiar doesn't change at all.{#ch20_s_081}"
+    old "Little things happen here and there, but one fact remains beyond dispute. I'm Louise's familiar.{#ch20_s_081}"
     new "（小さな事件も起きるけど、俺がルイズの使い魔であるという厳然たる事実はまるで変わっていなかったりするわけで）"
 
-    old "After all, today too I am Louise's familiar.{#ch20_s_082}"
+    old "And here I am, still Louise's familiar, just like every other day.{#ch20_s_082}"
     new "（結局、今日も俺はルイズの使い魔なのです）"
 
-    old "A few days have passed since the play ended. Suddenly, the bomber stopped showing up.{#ch21_s_001}"
+    old "It's been a few days since the play ended, and just like that, the bomber's disappeared.{#ch21_s_001}"
     new "（演劇が終わってから、かれこれ数日。いきなり、爆弾使いが現れなくなってしまった）"
 
-    old "So we all ended up returning to the magic academy, but…{#ch21_s_002}"
+    old "So we all went back to the Academy of Magic, but…{#ch21_s_002}"
     new "（そのため、みんなそろって魔法学院に戻ることになったわけなんだけど……）"
 
     old "Since we got no real results and still don't know who the bomber is, everyone's on edge.{#ch21_s_003}"
     new "（結果らしい結果をだせなかったことと、爆弾使いの正体が分からないことから、みんなやたらと気が立ってしまっている）"
 
-    old "I still can't accept it! What was that bomber, suddenly vanishing like that!{#ch21_l_001}"
+    old "I still can't get over it! What's the big idea, disappearing on us like that?!{#ch21_l_001}"
     new "ルイズ：やっぱり、納得いかないわっ！なによ、爆弾使いのやつ！いきなり現れなくなるなんて～！"
 
-    old "How am I supposed to deal with the humiliation I suffered!{#ch21_l_002}"
+    old "And I'm supposed to just swallow that humiliation?!{#ch21_l_002}"
     new "ルイズ：わたしが受けた屈辱は、いったいどうしたらいいのよっ！"
 
-    old "You're a sore loser, really. What's the point of regretting something that's over?{#ch21_k_001}"
+    old "You really can't let it go, can you? What's the point of dwelling on the past?{#ch21_k_001}"
     new "キュルケ：あきらめが悪いわね、ホントに。もう終わった事を悔やんでどうするの？"
 
 
-    old "Look on the bright side. You'll go bald, you know? {#ch21_k_002}"
+    old "Try looking on the bright side. You'll lose your hair at this rate, you know.{#ch21_k_002}"
     new "キュルケ：もっと前向きに考えなさいよ。はげるわよ？"
 
     old "Wha—! Kirche!?{#ch21_l_004}"
@@ -12825,10 +12825,10 @@ translate japanese strings:
     old "Hey, calm down, Louise!! Are you trying to blow up the room!?{#ch21_s_004}"
     new "サイト：お、落ち着け、ルイズっ！！部屋を爆破する気か！"
 
-    old "Darling, why don't you quit being that short-tempered Louise's familiar and become mine instead?{#ch21_k_003}"
+    old "Darling, why put up with Louise's temper? You could be my familiar instead.{#ch21_k_003}"
     new "キュルケ：ダーリンも、こんな短気なルイズの使い魔なんてやめて、あたしの使い魔なんてどう？"
 
-    old "Don't you dare hug Saito in the confusion!{#ch21_l_005}"
+    old "Don't use that as an excuse to cuddle up to Saito!{#ch21_l_005}"
     new "ルイズ：どさくさにまぎれて、サイトを抱きしめないでー！！"
 
     old "Wah!{#ch21_s_005}"
@@ -12840,7 +12840,7 @@ translate japanese strings:
     old "…{#ch21_si_001}"
     new "シエスタ：……。"
 
-    old "Siesta? What's wrong with her… She's been standing there frozen…{#ch21_s_007}"
+    old "What's the matter with Siesta…? She's been standing there without moving a muscle…{#ch21_s_007}"
     new "（シエスタ、どうしたんだろ……。ずっと立ちつくして……）"
 
     old "Siesta, what's wrong?{#ch21_s_008}"
@@ -12852,28 +12852,28 @@ translate japanese strings:
     old "Ah, sorry! I didn't mean to startle you.{#ch21_s_009}"
     new "サイト：ああっ、ごめんっ！驚かせるつもりはなかったんだ。"
 
-    old "N-No, I'm the one who got startled, sorry.{#ch21_si_003}"
+    old "N-No, I'm sorry for jumping like that.{#ch21_si_003}"
     new "シエスタ：わ、わたしの方こそ、驚いたりしてごめんなさいっ。"
 
     old "What's wrong? You've been spacing out this whole time.{#ch21_s_010}"
     new "サイト：どうしたのさ、さっきからボーッとして。"
 
-    old "A-Ah, that's right. I was just about to bring the cake and tea.{#ch21_si_004}"
+    old "Oh, r-right! I was on my way to serve tea and cake.{#ch21_si_004}"
     new "シエスタ：あ、そ、そうでした。わたし、ケーキと紅茶を運んでるところだったんです。"
 
     old "Well then, excuse me, Saito-san.{#ch21_si_005}"
     new "シエスタ：では、失礼しますね、サイトさん。"
 
-    old "A, okay.{#ch21_s_011}"
+    old "Oh, okay.{#ch21_s_011}"
     new "サイト：あ、うん。"
 
-    old "What's wrong with Siesta?… Did she take the tea to Guiche and Montmorency's table?{#ch21_s_012}"
+    old "What's up with Siesta…? Oh, she's taking the tea to Guiche and Montmon's table.{#ch21_s_012}"
     new "（シエスタ、どうしたんだろう？……お茶を持ってったのは、ギーシュとモンモンのテーブルか）"
 
     old "Sorry to keep you waiting. I've brought your tea and cake.{#ch21_si_006}"
     new "シエスタ：お待たせして申し訳ありません。お茶とケーキをお持ちいたしました。"
 
-    old "Ah, thanks. Pour the tea from her cup, would you?{#ch21_g_001}"
+    old "Ah, thank you. Would you pour hers first, please?{#ch21_g_001}"
     new "ギーシュ：いやあ、ありがとう。彼女のカップからお茶を入れてくれたまえ。"
 
     old "Yes, certainly.{#ch21_si_007}"
@@ -12882,10 +12882,10 @@ translate japanese strings:
     old "…{#ch21_si_008}"
     new "シエスタ：……。"
 
-    old "Kyaaa! Oh no, the tea!{#ch21_m_001}"
+    old "Aaah! Watch the tea!{#ch21_m_001}"
     new "モンモランシー：きゃああっ……ちょっと、お茶がっ！！"
 
-    old "Ahh!! Montmorency! What are you doing, girl!?{#ch21_g_002}"
+    old "Oh no! Montmorency! What on earth do you think you're doing, young lady?!{#ch21_g_002}"
     new "ギーシュ：あ～～っ！！モンモランシーっ！！何をしてるんだね、君はっ！"
 
     old "Eh? Ah!{#ch21_si_009}"
@@ -12900,40 +12900,40 @@ translate japanese strings:
     old "Really, my uniform is ruined.{#ch21_m_002}"
     new "モンモランシー：もう、制服が台無しだわ。"
 
-    old "I'm so sorry! I'll wipe it right away and bring you a new one!{#ch21_si_011}"
+    old "I'm terribly sorry! I'll wipe it up and fetch you a fresh one right away!{#ch21_si_011}"
     new "シエスタ：申し訳ございませんっ！すぐにお拭きして、新しいものをお持ちいたします！"
 
-    old "Ah, I can't watch this! I'll go over!{#ch21_s_013}"
+    old "I can't just stand here and watch! I'd better go over there!{#ch21_s_013}"
     new "（ああ、見てられないっ！ちょっと、行ってくるか！）"
 
     old "Are you all right, Siesta? Did you burn yourself?{#ch21_s_014}"
     new "サイト：大丈夫か、シエスタ？火傷しなかったか？"
 
-    old "Hey! I'm the one who got the tea on me! You've got the wrong person to worry about!{#ch21_m_003}"
+    old "Hey, I'm the one she spilled tea on! Aren't you worrying about the wrong person?!{#ch21_m_003}"
     new "モンモランシー：ちょっと、お茶かけられたのはわたしよ！心配する相手を間違ってるのではなくて！？"
 
-    old "Ah, Montmorency, sorry. Siesta seems a bit tired.{#ch21_s_015}"
+    old "Oh, sorry, Montmon. Siesta seems a little tired.{#ch21_s_015}"
     new "サイト：ああ、モンモン、すまなかった。シエスタ、ちょっと疲れてるみたいなんだ。"
 
-    old "Ah… No, really, Saito-san, apologizing… It's my carelessness, so… I'm sorry!{#ch21_si_012}"
+    old "Oh… No, Saito-san, you don't have to apologize! I was the one who wasn't paying attention. I'm so sorry!{#ch21_si_012}"
     new "シエスタ：あっ……。いや、そんな、サイトさんが謝るなんて……。わたしの不注意で、そのっ、ごめんなさいっ！"
 
-    old "Hmph, our tea time is ruined. I've completely lost the mood for it. Let's go, Montmorency.{#ch21_g_004}"
+    old "Hmph. So much for a pleasant afternoon tea. I've lost my appetite. Come along, Montmorency.{#ch21_g_004}"
     new "ギーシュ：ふん、せっかくのティータイムが台無しだ。すっかり興ざめだよ。行こう、モンモランシー。"
 
     old "Right!{#ch21_m_004}"
     new "モンモランシー：ええ！"
 
-    old "I'm sorry. My mistake caused trouble for Saito-san too…{#ch21_si_013}"
+    old "I'm sorry, Saito-san. Now I've caused trouble for you too…{#ch21_si_013}"
     new "シエスタ：ごめんなさい。わたしの失敗で、サイトさんにもご迷惑をおかけして……。"
 
-    old "Cheer up, Siesta. What you failed at today, you can make up for tomorrow, right?{#ch21_s_016}"
+    old "Cheer up, Siesta. You can always make up for today by doing your best tomorrow.{#ch21_s_016}"
     new "サイト：元気だせよ、シエスタ。今日失敗した分は、明日、頑張って取り返せばいいじゃないか。"
 
     old "Yes…{#ch21_si_014}"
     new "シエスタ：はい……。"
 
-    old "But I… I've decided to take a few days off starting tomorrow.{#ch21_si_015}"
+    old "But I… Well… I've arranged to take some time off starting tomorrow.{#ch21_si_015}"
     new "シエスタ：でも、わたし……。その……明日からしばらくの間、お休みをいただくことにしました。"
 
     old "Eh!? Why?{#ch21_s_017}"
@@ -12942,13 +12942,13 @@ translate japanese strings:
     old "Actually, ever since I came back to the academy, I've been like this the whole time.{#ch21_si_016}"
     new "シエスタ：実は、魔法学院に帰ってきてから、ずっとこんな調子だったものですから……。"
 
-    old "They told me to refrain from my maid duties until I calm down.{#ch21_si_017}"
+    old "They told me to take a break from work until I pull myself together.{#ch21_si_017}"
     new "シエスタ：落ち着くまで、メイドの仕事は控えるようにって、言われてしまって。"
 
-    old "So I was thinking of going back to my family home to settle my mind a little.{#ch21_si_018}"
+    old "So I thought I might go home to my family for a bit to clear my head.{#ch21_si_018}"
     new "シエスタ：なので、実家に戻りまして、心を落ち着けようかとも思っていましたの。"
 
-    old "No way… Telling you to take time off is going too far.{#ch21_s_018}"
+    old "Come on… Surely they didn't have to make you stop working.{#ch21_s_018}"
     new "サイト：そんなぁ……。いくらなんでも仕事を休めだなんて。"
 
     old "It's because I'm so inept…{#ch21_si_019}"
@@ -12984,7 +12984,7 @@ translate japanese strings:
     old "Eh?{#ch21_s_023}"
     new "サイト：い？"
 
-    old "I want to start over with you as my master and polish my skills as a servant again!{#ch21_si_025}"
+    old "I want to go back to basics, Saito-san! With you as my master, I can hone my skills as a maid!{#ch21_si_025}"
     new "シエスタ：サイトさんをご主人様として初心に返り、給仕としての腕をみがきなおそうと思うんですっ！！"
 
     old "M-Me, a master!? T-That is…{#ch21_s_024}"
@@ -12993,10 +12993,10 @@ translate japanese strings:
     old "No way! I won't allow it. Absolutely not!{#ch21_l_006}"
     new "ルイズ：ダメよ、そんなのっ！認めないわ。絶対に！"
 
-    old "L-Louise. Where were you listening from?{#ch21_s_025}"
+    old "L-Louise, how much of that did you hear?{#ch21_s_025}"
     new "サイト：ル、ルイズ。一体どこから聞いてたんですか？"
 
-    old "From the very beginning. Siesta becoming Saito's maid is absolutely not allowed!{#ch21_l_007}"
+    old "Every word! There's no way I'm letting Siesta be your maid!{#ch21_l_007}"
     new "ルイズ：はじめから全部よ。シエスタがサイトのメイドになるなんて、絶対駄目ーーー！"
 
     old "R-Right. So then…{#ch21_s_026}"
@@ -13035,7 +13035,7 @@ translate japanese strings:
     old "Yeah. Tabitha can manage most things with magic.{#ch21_s_031}"
     new "サイト：そっか。タバサは大抵のことは、魔法でなんとかしちゃうからな。"
 
-    old "Sorry about that! I can't do everything with magic!{#ch21_l_012}"
+    old "Well, excuse me for not being able to solve everything with magic!{#ch21_l_012}"
     new "ルイズ：悪かったわね！魔法でなんとかできなくて！"
 
     old "I didn't say that.{#ch21_s_032}"
@@ -13056,10 +13056,10 @@ translate japanese strings:
     old "Are you an idiot!? Think about Siesta a little more!{#ch21_l_014}"
     new "ルイズ：あんたバカじゃないの！？シエスタのこと、もっと考えなさいよ！"
 
-    old "Well, Guiche would be…{#ch21_s_035}"
+    old "Yeah, knowing Guiche…{#ch21_s_035}"
     new "サイト：確かに、あのギーシュじゃな……。"
 
-    old "Sigh… I really do have to go back to my family home, don't I…{#ch21_si_029}"
+    old "Oh dear… I suppose I'll have to go home after all…{#ch21_si_029}"
     new "シエスタ：はぁ、やはりわたし、実家に帰らなければならないのでしょうか……。"
 
 
@@ -13072,7 +13072,7 @@ translate japanese strings:
     old "Instead, you'll be serving me, not taking care of Saito. That's fine with you, right?{#ch21_l_016}"
     new "ルイズ：その代わり、サイトの世話じゃなくて、わたしの給仕をしてもらうっていうことで。それでいいでしょ？"
 
-    old "Yes, Miss Valliere. Please take care of me from now on.{#ch21_si_031}"
+    old "Yes, Miss Vallière. I'll be happy to serve you.{#ch21_si_031}"
     new "シエスタ：はいっ、ミス・ヴァリエール。これから、よろしくお願いします。"
 
     old "Well, that settles it for now, I guess?{#ch21_s_037}"
@@ -13084,13 +13084,13 @@ translate japanese strings:
     old "And so, Siesta began serving Louise.{#ch21_s_038}"
     new "（こうしてシエスタは、ルイズの給仕をはじめることになった）"
 
-    old "A few more days passed quickly after Siesta became Louise's maid.{#ch21_s_039}"
+    old "The next few days flew by with Siesta as Louise's maid.{#ch21_s_039}"
     new "（シエスタがルイズのメイドになってから、またたくまに数日が経った）"
 
     old "Hum hum hum hum~{#ch21_si_033}"
     new "シエスタ：ふんふふんふーん♪"
 
-    old "Siesta seems to be in a great mood ever since she became Louise's maid…{#ch21_s_040}"
+    old "Siesta's been in remarkably good spirits ever since she started working for Louise…{#ch21_s_040}"
     new "（シエスタのやつ、ルイズのメイドになってからは、やけに調子がいいみたいだなぁ～）"
 
     old "Saito-san, Haruna-san. I'm going to wipe the floor now, so please get up on the bed.{#ch21_si_034}"
@@ -13105,7 +13105,7 @@ translate japanese strings:
     old "No, not at all! This is my job as a maid. Saito-san, please just relax.{#ch21_si_035}"
     new "シエスタ：いえ、とんでもない！これはメイドであるわたしのお仕事ですから。サイトさんはゆっくりしててください。"
 
-    old "Then, Siesta, we'll leave the rest to you. We're going out for a bit.{#ch21_l_017}"
+    old "Siesta, can I leave the rest to you, then? We're going out for a bit.{#ch21_l_017}"
     new "ルイズ：なら、シエスタ。後は任せてしまっていいかしら。わたし達はちょっと出かけてくるから。"
 
     old "Louise, are you going somewhere?{#ch21_s_042}"
@@ -13117,7 +13117,7 @@ translate japanese strings:
     old "Me too?{#ch21_ha_002}"
     new "ハルナ：私も？"
 
-    old "Ah… Yes, certainly. Have a good outing, everyone!{#ch21_si_036}"
+    old "Oh… Yes, of course. Have a lovely time!{#ch21_si_036}"
     new "シエスタ：あっ……はい、かしこまりました。みなさん、行ってらっしゃいませっ！"
 
     old "Good morning, Tabitha. Sorry to intrude.{#ch21_l_019}"
@@ -13126,13 +13126,13 @@ translate japanese strings:
     old "Good morning."
     new "タバサ：おはよう。"
 
-    old "Yo, so Saito's joining us too?{#ch21_g_005}"
+    old "Ah, Saito! You're joining us too?{#ch21_g_005}"
     new "ギーシュ：やあ、サイトも同席するのか。"
 
     old "Really, you gathered everyone after all?{#ch21_m_005}"
     new "モンモランシー：もう、結局全員集めたわけ？"
 
-    old "What is this, everyone's here! What's going on!?{#ch21_s_043}"
+    old "Wait a minute, Kirche's here too! That's everyone! What's going on?{#ch21_s_043}"
     new "サイト：なんだよおい、キュルケもいるし、みんな勢揃いじゃないか！？一体どうしたんだ？"
 
     old "Then let's start the emergency meeting. Topic: Siesta!{#ch21_l_020}"
@@ -13144,10 +13144,10 @@ translate japanese strings:
     old "I don't know if you noticed, but Siesta hasn't been herself since she came back from the trip.{#ch21_l_021}"
     new "ルイズ：サイトが気づいていたかどうかは、分からないけど、シエスタは旅から帰ってきてからずっと元気がなかったの。"
 
-    old "The academy giving her leave is good proof. She must have been quite unwell.{#ch21_l_022}"
+    old "Even the academy was worried enough to put her on leave. That's how bad it was.{#ch21_l_022}"
     new "ルイズ：問題視した学院がシエスタに休暇を出したのが良い証拠よ。それほど元気がなかったのね。"
 
-    old "I wasn't the only one she spilled tea on, it seems. No wonder she got scolded.{#ch21_g_006}"
+    old "Apparently we weren't the only ones she spilled tea on. I wouldn't be surprised if she were punished.{#ch21_g_006}"
     new "ギーシュ：紅茶をかけられたのも、ぼくらだけじゃないみたいだしな。罰を受けてもおかしくはない。"
 
     old "She seems fine now, though.{#ch21_s_045}"
@@ -13162,7 +13162,7 @@ translate japanese strings:
     old "Right. We still don't know why Siesta was acting strange.{#ch21_l_023}"
     new "ルイズ：そうね。どうしてシエスタはおかしくなったのか、それが分からないままだわ。"
 
-    old "Well, but thanks to Siesta, Louise doesn't have to do her own laundry anymore— isn't that good for a noble?{#ch21_m_006}"
+    old "Well, at least thanks to Siesta, Louise no longer has to do her own laundry. That's much more fitting for a noblewoman, isn't it?{#ch21_m_006}"
     new "モンモランシー：まあ、でも、シエスタのお陰で、ルイズが自分で洗濯しなくてよくなったのは、貴族としては好ましいことではなくて？"
 
     old "W-Well, yes, that's true.{#ch21_l_024}"
@@ -13174,10 +13174,10 @@ translate japanese strings:
     old "We can manage anything with magic… But you… You wash by hand, don't you?{#ch21_m_007}"
     new "モンモランシー：わたし達は魔法でなんとかしてしまうけど……。あなたは……ねぇ？手洗いですものねぇ。"
 
-    old "Sh-Shut up, flood Montmorency! You're good with water magic, so you're fine, but I'm not!{#ch21_l_025}"
+    old "Sh-Shut up, Montmorency the Flood! Water magic comes easily to you, but not to me!{#ch21_l_025}"
     new "ルイズ：う、うるさいわよ、洪水のモンモランシー！あなたは水系統の魔法が得意だから、いいでしょうけど、わたしは違うの！"
 
-    old "Oh, I'm good with fire, but I still do laundry with magic, you know?{#ch21_k_005}"
+    old "My specialty is fire, but I still do my laundry with magic.{#ch21_k_005}"
     new "キュルケ：あら、わたしは火が得意だけど、魔法で洗濯してるわよ？"
 
     old "…Me too.{#ch21_t_003}"
@@ -13240,10 +13240,10 @@ translate japanese strings:
     old "F-Forget about that! Never mind my laundry! It's about why Siesta was acting strange!{#ch21_l_034}"
     new "ルイズ：と、とにかく！わたしの洗濯はどうでもいいの！シエスタがどうしておかしくなったかでしょー！"
 
-    old "Somehow, you just kind of zone out, don't you?{#ch21_s_056}"
+    old "Every time I look at her, she's staring off into space.{#ch21_s_056}"
     new "サイト：なんかこう、気が付くとボーッとしてるんだよね。"
 
-    old "Could she be carrying some trouble she can't even confide in us about?{#ch21_s_057}"
+    old "Maybe something's troubling her that she can't even talk to us about?{#ch21_s_057}"
     new "サイト：ひょっとして、俺達にも相談できないような悩みでも抱えてるのかなぁ？"
 
     old "If so, there's only one thing left, I'm sure.{#ch21_k_007}"
@@ -13264,28 +13264,28 @@ translate japanese strings:
     old "So what about it, Saito? Spit it out.{#ch21_k_009}"
     new "キュルケ：そこの所どうなのよ、サイト？ハッキリしなさいってば。"
 
-    old "Hold on. Why is my name coming up here!?{#ch21_s_060}"
+    old "Wait a minute. How did I get dragged into this?!{#ch21_s_060}"
     new "サイト：ちょっと待てよ。なんでここで俺の名前が出てくるんだよ！"
 
-    old "If we're talking about Siesta's love, you're obviously the cause, right!{#ch21_l_035}"
+    old "If Siesta's in love, it's obviously with you!{#ch21_l_035}"
     new "ルイズ：シエスタの恋って言ったらあんたが原因に決まってるでしょ！"
 
-    old "It's your fault for acting suggestively toward every girl you see!{#ch21_l_036}"
+    old "It's your own fault for leading girls on all the time!{#ch21_l_036}"
     new "ルイズ：あんたが女の子に対して思わせぶりな態度ばかりとってるから悪いんじゃない！"
 
-    old "What's more, as my familiar, laying hands on other girls is unthinkable!!{#ch21_l_037}"
+    old "And you're my familiar! You've got no business chasing other girls!{#ch21_l_037}"
     new "ルイズ：そもそも、わたしの使い魔のくせに、他の女の子に手を出すなんてありえないわ！！"
 
     old "Calm down!! Whoa, what are you about to do, Louise!?{#ch21_s_061}"
     new "サイト：落ち着けぇ！！うわっ、何をする気だルイズっ！！"
 
-    old "I'll beat that stubbornness right out of you!!{#ch21_l_038}"
+    old "I'll knock some sense into you!{#ch21_l_038}"
     new "ルイズ：その根性、たたき直してやるんだから！！"
 
     old "Gyaaaaaaaaaaaaaa!!{#ch21_s_062}"
     new "サイト：ぎゃああああああああああっ！！！"
 
-    old "Temporary suspension.{#ch21_t_004}"
+    old "Meeting adjourned.{#ch21_t_004}"
     new "タバサ：一時中断。"
 
     old "Now that I think about it, Siesta seemed a bit distracted even while we were helping with the play.{#ch21_m_008}"
@@ -13294,28 +13294,28 @@ translate japanese strings:
     old "That explains it. Siesta was cast as Hiraga-kun's lover in the play, wasn't she?{#ch21_ha_003}"
     new "ハルナ：それで分かりました。シエスタさんって、平賀くんの恋人って設定だったんですよね？"
 
-    old "So you're saying that through the play, Siesta confessed to Hiraga-kun—even if it was a role— and developed feelings for him?{#ch21_ha_004}"
+    old "So even though Siesta was only playing a part, could telling Hiraga-kun she loved him have made her fall for him for real?{#ch21_ha_004}"
     new "ハルナ：つまり、シエスタさんは演劇を通じて、平賀くんに役柄とは言え、告白してしまい、恋心を抱くようになったってコトでしょうか？"
 
     old "W-Wait a second. Is there any proof Siesta actually has feelings for me?{#ch21_s_063}"
     new "サイト：ちょっ……ちょっと待ってくれよ。本当にシエスタが俺に恋心を抱いてるって証拠でもあるのか？"
 
-    old "And even if she did 'confess,' that was just inside the play, right? Haruna, you're going too far.{#ch21_s_064}"
+    old "Besides, that confession was part of the play! You're jumping to conclusions, Haruna.{#ch21_s_064}"
     new "サイト：それに、告白って言ってもあくまで劇の中のことだろ？春奈も飛躍させすぎだって。"
 
-    old "…{#ch21_l_039}"
+    old "{i}(Stares.){/i}{#ch21_l_039}"
     new "ルイズ：じー。"
 
     old "Eh?{#ch21_s_065}"
     new "サイト：え？"
 
-    old "…{#ch21_ha_005}"
+    old "{i}(Stares.){/i}{#ch21_ha_005}"
     new "ハルナ：じー。"
 
     old "Eh?{#ch21_s_066}"
     new "サイト：え？"
 
-    old "…{#ch21_t_005}"
+    old "{i}(Stares.){/i}{#ch21_t_005}"
     new "タバサ：じー。"
 
     old "Eh?{#ch21_s_067}"
@@ -13324,28 +13324,28 @@ translate japanese strings:
     old "Siesta has the right to love someone, too. But she's got some nerve setting her sights on my darling!{#ch21_k_010}"
     new "キュルケ：シエスタだって恋する権利はあるわ。だけど、あたしのダーリンに手を出すなんていい度胸ね！"
 
-    old "Who said he's your lover? My familiar can do what he likes, but I absolutely refuse to hand him over to you, even if it kills me!{#ch21_l_040}"
+    old "Who says he's your sweetheart? My familiar can do as he pleases, but I'll die before I hand him over to you!{#ch21_l_040}"
     new "ルイズ：誰があんたの恋人ですって？使い魔が何をしようと勝手ですけど、あんたの所へやるのだけは死んでもお断りよっ。"
 
     old "Oh? Could it be, Louise, that you're in love with your familiar?{#ch21_k_011}"
     new "キュルケ：あらぁ？ひょっとしてルイズあなた、使い魔に恋してるの？"
 
-    old "Wha—! What are you suddenly saying, Kirche! And with a commoner like Saito…!{#ch21_l_041}"
+    old "Wha—?! Wh-What's gotten into you, Kirche?! Why would I ever fall for a commoner like Saito?!{#ch21_l_041}"
     new "ルイズ：なっ！？い、いきなり何を言いだすのよキュルケったら！何でこんな平民のサイトなんかに！！"
 
-    old "Then I don't mind taking him myself.{#ch21_k_012}"
+    old "Then you won't mind if I take him, will you?{#ch21_k_012}"
     new "キュルケ：なら、別にあたしがもらってもいいじゃない。"
 
     old "Ugh.{#ch21_l_042}"
     new "ルイズ：うー。"
 
-    old "Perfect. Let's have a real contest over who's worthy of darling, shall we?{#ch21_k_013}"
+    old "Perfect timing. Why don't we settle once and for all which of us deserves my darling?{#ch21_k_013}"
     new "キュルケ：ちょうどいいわ。この際、誰がダーリンに相応しいか、徹底的に勝負しましょう？"
 
-    old "Gladly, Kirche. On the name of La Valliere, I will never give you Saito!{#ch21_l_043}"
+    old "You're on, Kirche! On the honor of House La Vallière, I'll never let you have Saito!{#ch21_l_043}"
     new "ルイズ：望むところよ、キュルケ。ラ・ヴァリエールの名にかけて、絶対にサイトは渡さないわっ！！"
 
-    old "You two, why are you getting so bloodshot over this? Hey—take a look at your faces in a mirror sometime.{#ch21_s_068}"
+    old "Why are you two getting so worked up? Just look at yourselves in the mirror right now!{#ch21_s_068}"
     new "サイト：おまえら、何を勝手に血走ってるんだよ？なぁ、いっぺん、そのままの顔で鏡を見てみろって。"
 
     old "It's all right, Hiraga-kun. Siesta can't use magic, either. I can try a little, too, can't I?{#ch21_ha_006}"
@@ -13378,10 +13378,10 @@ translate japanese strings:
     old "Well, now that that's settled, let's go declare war on Siesta, shall we? Desertion before the enemy is punishable by death!{#ch21_k_015}"
     new "キュルケ：それじゃあ、話がまとまったところで、シエスタに宣戦布告といくわよ？敵前逃亡は死刑よ。"
 
-    old "Gladly. I'll make you regret it, absolutely.{#ch21_l_044}"
+    old "Bring it on. I'll make you regret this!{#ch21_l_044}"
     new "ルイズ：望むところよ、絶対に後悔させてあげるから。"
 
-    old "I won't forget those words. Heh heh, things are getting fun.{#ch21_k_016}"
+    old "You'd better remember those words. Hehe, now it's getting fun.{#ch21_k_016}"
     new "キュルケ：その言葉、忘れないことね。ふふっ、楽しくなってきたわ。"
 
     old "Whoaaa! Someone, listen to me~!!{#ch21_s_071}"
@@ -13393,13 +13393,13 @@ translate japanese strings:
     old "Ever since she started working as Louise's maid, she's finally been doing better. Leave Siesta alone.{#ch21_s_073}"
     new "サイト：ルイズのメイドとして働くようになってから、ようやく調子が上向いてきたんだから。シエスタのことはそっとしておいてやってくれ。"
 
-    old "Hmm… I might consider it, if darling agrees to live with me from now on, forever?{#ch21_k_017}"
+    old "Hmm… I might consider it if you agree to move in with me for good, darling.{#ch21_k_017}"
     new "キュルケ：そうねぇ……ダーリンが、これからずっと、あたしと同棲してくれるなら、考えてもよくってよ？"
 
     old "T-That's…! If we did that…{#ch21_s_074}"
     new "サイト：そ、そんなぁ！！そんなコトしたら……。"
 
-    old "Oh, don't worry. I've reserved the empty lot behind the academy building as your eternal resting place.{#ch21_l_045}"
+    old "Oh, don't worry. I'll save you a spot in the vacant lot behind the academy for your eternal rest.{#ch21_l_045}"
     new "ルイズ：あら、安心なさい。学院校舎の裏にある空き地は、あんたが永遠に眠る場所として確保してあげるから。"
 
     old "Just calm down a little, Louise. Siesta is serving you and trying to start over, isn't she?{#ch21_s_075}"
@@ -13411,7 +13411,7 @@ translate japanese strings:
     old "Eh.{#ch21_s_076}"
     new "サイト：え。"
 
-    old "Zerbst picked a fight with us, didn't she? I have to answer with victory!{#ch21_l_047}"
+    old "House Zerbst challenged me! I have to win!{#ch21_l_047}"
     new "ルイズ：ツェルプストー家からふっかけてきたのよ？勝利をもって応えなければいけないの！"
 
     old "Come on, it's not like you have to take it that seriously…{#ch21_s_077}"
@@ -13444,7 +13444,7 @@ translate japanese strings:
     old "Yes? What business would that be?{#ch21_si_039}"
     new "シエスタ：はい、何のご用でしょうか？"
 
-    old "Heh heh, Siesta? Bet Saito against us and fight us fair and square!{#ch21_k_019}"
+    old "Hehe, Siesta, we challenge you to a fair fight! The prize is Saito!{#ch21_k_019}"
     new "キュルケ：ふふっ、シエスタ？サイトを賭けて、あたし達と正々堂々と勝負しなさい！"
 
     old "Y-Yes!? Um, what do you mean by that?{#ch21_si_040}"
@@ -13459,7 +13459,7 @@ translate japanese strings:
     old "A fight between girls…{#ch21_si_042}"
     new "シエスタ：女の子の戦い……。"
 
-    old "For some reason, everyone here wants to bet me and compete with Siesta…{#ch21_s_081}"
+    old "Somehow they all got it into their heads to challenge you to a contest, with me as the prize…{#ch21_s_081}"
     new "サイト：どういうわけか、ここにいるみんなが、俺を賭けて、シエスタと勝負したいって話になって……。"
 
     old "I tried to stop them, but…{#ch21_s_082}"
@@ -13468,19 +13468,19 @@ translate japanese strings:
     old "I-I see…{#ch21_si_043}"
     new "シエスタ：そ、そうなんですか……。"
 
-    old "All right. If it's over Saito-san, I'll accept that fight.{#ch21_si_044}"
+    old "Very well. If Saito-san is the prize, I accept your challenge.{#ch21_si_044}"
     new "シエスタ：分かりました。サイトさんを賭けてなら、その勝負、受けて立ちます。"
 
-    old "If I win this, I can openly flirt with Saito-san, right!{#ch21_si_045}"
+    old "So if I win, I can cuddle up to Saito-san in front of everyone, right?!{#ch21_si_045}"
     new "シエスタ：これに勝てば、堂々とサイトさんといちゃいちゃしていいんですね！"
 
-    old "Why would it mean that!?{#ch21_s_083}"
+    old "How did you get that idea?!{#ch21_s_083}"
     new "サイト：どうして、そうなるのさ！"
 
-    old "So, what's the contest going to be? The important part.{#ch21_l_049}"
+    old "So, the big question. What are we competing at?{#ch21_l_049}"
     new "ルイズ：それで、肝心の勝負の内容は、何にするの？"
 
-    old "No, would you all stop calmly steamrolling ahead with this!{#ch21_s_084}"
+    old "Hey, don't just carry on like this is perfectly normal!{#ch21_s_084}"
     new "サイト：いや、おまえら淡々と事を進めるなよ。"
 
     old "Hmm, let me think… Something Siesta could do even without magic…{#ch21_k_020}"
@@ -13495,7 +13495,7 @@ translate japanese strings:
     old "Eh?{#ch21_si_047}"
     new "シエスタ：え？"
 
-    old "It's decided! The contest is a cooking battle of our proudest dishes!{#ch21_k_022}"
+    old "I've got it! A cook-off! Everyone makes her signature dish!{#ch21_k_022}"
     new "キュルケ：決めたわ、勝負は自慢の料理対決よっ！"
 
     old "What was that!?{#ch21_l_050}"
@@ -13504,7 +13504,7 @@ translate japanese strings:
     old "Then I might be able to manage something, too.{#ch21_ha_008}"
     new "ハルナ：それなら私でも何とかできそうです。"
 
-    old "A cooking battle… Kirche, are you serious!?{#ch21_s_085}"
+    old "A cook-off… Kirche, are you serious?!{#ch21_s_085}"
     new "サイト：料理対決って……キュルケ、本気かよっ！"
 
     old "Of course… I never go back on my word.{#ch21_k_023}"
@@ -13513,16 +13513,16 @@ translate japanese strings:
     old "Not bad.{#ch21_t_008}"
     new "タバサ：悪くない。"
 
-    old "A cooking battle, huh…{#ch21_s_086}"
+    old "A cook-off, huh…{#ch21_s_086}"
     new "サイト：料理対決ねえ……。"
 
-    old "Say, Louise. Does a stomach medicine exist in this world?{#ch21_s_087}"
+    old "Say, Louise, do you have anything for an upset stomach in this world?{#ch21_s_087}"
     new "サイト：なあ、ルイズ。この世界に、胃腸薬ってのは存在するのか？"
 
-    old "Icho-yaku? What's that?{#ch21_l_051}"
+    old "An upset stomach? What's that? {#ch21_l_051}"
     new "ルイズ：イチョウヤク？……なによそれ？"
 
-    old "Ah, it's medicine you take when your stomach's off from eating something strange or too much.{#ch21_s_088}"
+    old "You know, medicine for when your stomach hurts because you ate something strange or ate too much.{#ch21_s_088}"
     new "サイト：ああ、変なモノ食ったり、食べ過ぎたりして胃がおかしくなった時に飲む薬のことさ。"
 
     old "Something strange? Are you saying the food I cook is strange!?{#ch21_l_052}"
@@ -13531,16 +13531,16 @@ translate japanese strings:
     old "N-No, I didn't mean it that way!{#ch21_s_089}"
     new "サイト：い、いや、そういう意味じゃなくてっ！"
 
-    old "If it's a cooking battle, Siesta's specialty, huh!{#ch21_s_090}"
+    old "A cook-off? That's right up Siesta's alley!{#ch21_s_090}"
     new "サイト：料理対決なら、シエスタの得意分野だな！"
 
-    old "Yes! I help cook everyone's meals every day, so I'm a little confident!{#ch21_si_048}"
+    old "Yes! I help prepare everyone's meals every day, so I'm fairly confident I can cook!{#ch21_si_048}"
     new "シエスタ：はいっ！料理なら毎日みなさんの食事を作るお手伝いをしていますから、ちょっと自信アリですっ！"
 
     old "Heh heh, that's what makes it worth it. I'll show you what I can do, so be ready!{#ch21_k_024}"
     new "キュルケ：ふふっ、それでこそ張り合いがあるってものよ。目にもの見せてあげるから、覚悟してなさいね？"
 
-    old "I-I won't let you win for free, either!{#ch21_l_053}"
+    old "I-I'm not going down without a fight either!{#ch21_l_053}"
     new "ルイズ：わ、わたしだってタダじゃ済ませないんだから！"
 
     old "And what does that mean?{#ch21_s_091}"
@@ -13549,7 +13549,7 @@ translate japanese strings:
     old "Hehe… Maybe I'll look for a dish that'll surprise Hiraga-kun, too?{#ch21_ha_009}"
     new "ハルナ：くすっ……。私も平賀くんがビックリするような料理を探してみようかな？"
 
-    old "I'm getting so motivated! Please look forward to it, Saito-san!!{#ch21_si_049}"
+    old "Now I can't wait to get started! You're in for a treat, Saito-san!{#ch21_si_049}"
     new "シエスタ：なんだか、とってもやる気が出てきましたっ！期待しててくださいね、サイトさんっ！！"
 
     old "Ah, do your best, Siesta!!{#ch21_s_092}"
@@ -13588,10 +13588,10 @@ translate japanese strings:
     old "No, thank you. I'll pass.{#ch21_s_096}"
     new "サイト：いえ、ごめんなさい。遠慮させていただきます。"
 
-    old "Well, I'll handle the arrangements for the contest. Look forward to it.{#ch21_k_027}"
+    old "All right, I'll take care of the arrangements. You've got something to look forward to!{#ch21_k_027}"
     new "キュルケ：それじゃあ、勝負の段取りはあたしが何とかするから。楽しみに待ってなさい。"
 
-    old "I know.{#ch21_l_056}"
+    old "All right.{#ch21_l_056}"
     new "ルイズ：分かったわ。"
 
     old "Then, Siesta—let's see what you're capable of, shall we?{#ch21_k_028}"
@@ -13609,16 +13609,16 @@ translate japanese strings:
     old "Heh heh! Things are getting interesting, aren't they, partner?{#ch21_d_001}"
     new "デルフリンガー：へへへっ、相棒っ！随分と面白い展開になってきたじゃねえか？"
 
-    old "What's that supposed to mean, Derf? Don't act like it's someone else's problem.{#ch21_s_098}"
+    old "Easy for you to say, Derf… You're not the one in trouble.{#ch21_s_098}"
     new "サイト：なんだよデルフ……。他人事だと思って。"
 
-    old "What's wrong? Let's just watch the show. Still, being popular is a pain, huh.{#ch21_d_002}"
+    old "Oh, come on. Let's see what they can do! It's tough being a ladies' man, eh?{#ch21_d_002}"
     new "デルフリンガー：どうしたよ、お手並み拝見と行こうじゃねーか？しかし、もてる男はつらいね。"
 
     old "It's not my fault, is it?{#ch21_s_099}"
     new "サイト：俺のせいじゃないだろ？"
 
-    old "Is that so? I'd say your wishy-washy attitude is the cause, though…{#ch21_d_003}"
+    old "You sure? Seems to me it's all because you won't make up your mind, partner…{#ch21_d_003}"
     new "デルフリンガー：そうかぁ？俺っちは、どうにも相棒のあいまいな態度が原因だと思うが……。"
 
     old "I can't help it. I'm not from this world. I do want to go back someday…{#ch21_s_100}"
@@ -13639,10 +13639,10 @@ translate japanese strings:
     old "Siesta's the favorite, isn't she? She's used to cooking, being a maid and all.{#ch21_s_103}"
     new "サイト：やっぱり、本命のシエスタじゃないか？仕事柄、料理に慣れてるだろうし。"
 
-    old "Yeah, that's the obvious pick. Not much fun in it, though.{#ch21_d_006}"
+    old "Yeah, that's the obvious choice. Not very interesting, though.{#ch21_d_006}"
     new "デルフリンガー：ま、順当ってとこだぁな。面白みは欠けっけどよ。"
 
-    old "Hey, quit talking about 'fun.' I'm the one who has to eat it, you know. I'd be in trouble if they made something 'interesting.'{#ch21_s_104}"
+    old "Hey, forget about 'interesting'! I'm the one who has to eat it. The last thing I need is an 'interesting' dish!{#ch21_s_104}"
     new "サイト：おいおい、面白みで話すのやめてくれよ。食うのは俺なんだからさ。面白みのある料理なんて作られちゃ困る。"
 
     old "Actually, Louise might be a dark horse.{#ch21_s_105}"
@@ -13660,7 +13660,7 @@ translate japanese strings:
     old "Why's that?{#ch21_s_107}"
     new "サイト：どして？"
 
-    old "If a noble girl cooks something good, fine—but if not… What do you think she'll come up with?{#ch21_d_009}"
+    old "If that noble girl cooks something worthy of first prize, great. But if she doesn't… Can you imagine what she might serve you?{#ch21_d_009}"
     new "デルフリンガー：貴族の娘っ子が優勝するような料理を作れればいいが、そうじゃなかったら……。どんな料理を作ってくると思ってんだい？"
 
     old "R-Right… Louise, please…{#ch21_s_108}"
@@ -13672,7 +13672,7 @@ translate japanese strings:
     old "Huh? You don't cook, partner.{#ch21_d_010}"
     new "デルフリンガー：は？相棒は料理作らないだろ？"
 
-    old "Think about it. I'm the one eating what they make, right? Siesta's reassuring, sure, but…{#ch21_s_110}"
+    old "Think about it. I'm the one who has to eat all that food! I can trust Siesta's cooking, sure, but…{#ch21_s_110}"
     new "サイト：考えてもみろよ。あいつらの作る料理を食べるの、俺だぞ？シエスタとか安心できるのはいいけど……。"
 
     old "Hang in there, partner.{#ch21_d_011}"
@@ -13693,13 +13693,13 @@ translate japanese strings:
     old "[Move] Courtyard{#ch21_th_004}"
     new "【移動】中庭 → scene 951  ((0x01000000 +1508))"
 
-    old "Ah, I'm exhausted. I think I'll sleep great on a straw bed tonight, too.{#ch21_s_112}"
+    old "Man, I'm beat. I could sleep like a log tonight, even on straw.{#ch21_s_112}"
     new "サイト：ああ、何だか疲れたなぁ。今日はワラの寝床でもぐっすり眠れそうだよ。"
 
     old "Saito-san, you've worked hard.{#ch21_si_052}"
     new "シエスタ：サイトさん、お疲れさまでした。"
 
-    old "Ah, Siesta, you too. Cleaning and laundry from morning, and on top of that preparing for the cooking contest…{#ch21_s_113}"
+    old "You're the one who's been working hard, Siesta. Cleaning and doing laundry since morning, and getting ready for the cook-off on top of that…{#ch21_s_113}"
     new "サイト：ああ、シエスタの方こそお疲れ。朝から掃除洗濯で大変なのに、オマケに料理対決の準備なんてさ……。"
 
     old "Really, are you all right?{#ch21_s_114}"
@@ -13708,16 +13708,16 @@ translate japanese strings:
     old "Yes. Thank you for worrying about me, Saito-san.{#ch21_si_053}"
     new "シエスタ：ええ。心配してくれてありがとうございます。サイトさん。"
 
-    old "Honestly… What are those two thinking?{#ch21_s_115}"
+    old "Honestly… What were they thinking?{#ch21_s_115}"
     new "サイト：まったく……。あいつら、何を考えてんだろうなぁ？"
 
-    old "But it's a little fun, isn't it? Perhaps they're worried because I was down?{#ch21_si_054}"
+    old "Still, it does sound like fun. Maybe they noticed how down I was and wanted to cheer me up?{#ch21_si_054}"
     new "シエスタ：でも、ちょっと楽しそう。わたしが落ち込んでたりしたから、みなさん気にかけてくれたのかしら？"
 
     old "You're strong, Siesta.{#ch21_s_116}"
     new "サイト：強いんだな、シエスタは。"
 
-    old "Heh heh, I'm not the only one. Girls are much stronger than Saito-san thinks, you know?{#ch21_si_055}"
+    old "Hehe, it's not just me, Saito-san. Girls are much stronger than you think, you know.{#ch21_si_055}"
     new "シエスタ：うふふ、わたしだけじゃありません。女の子って、サイトさんが思ってるより、ずっと強いんですよ？"
 
     old "Hmm, I don't really get it.{#ch21_s_117}"
@@ -13753,13 +13753,13 @@ translate japanese strings:
     old "Whoa, Louise!!{#ch21_s_122}"
     new "サイト：うわっ、ルイズっ！！"
 
-    old "…Ah! W-Welcome back, Miss Valliere. Haruna-san…{#ch21_si_060}"
+    old "…Ah! W-Welcome back, Miss Vallière. Haruna-san…{#ch21_si_060}"
     new "シエスタ：……あっ！！お、お帰りなさいませ、ミス・ヴァリエール。ハルナさん……。"
 
     old "Just what were you doing! Tell me!{#ch21_l_058}"
     new "ルイズ：一体、何してたの！言ってごらんなさいっ！"
 
-    old "Siesta, that was awful. Sneaking up on Hiraga-kun like that…{#ch21_ha_012}"
+    old "That's not fair, Siesta. Getting close to Hiraga-kun behind our backs…{#ch21_ha_012}"
     new "ハルナ：シエスタさんひどいです。こっそり平賀くんに近づくなんて……。"
 
     old "N-Nothing! We were just talking!{#ch21_s_123}"
@@ -13768,16 +13768,16 @@ translate japanese strings:
     old "Talking about what!{#ch21_l_059}"
     new "ルイズ：何をよ！"
 
-    old "L-Look, the cooking contest is coming up, right? So we were talking about all sorts—{#ch21_s_124}"
+    old "W-Well, there's that cook-off coming up, right?! That's what we were talking about!{#ch21_s_124}"
     new "サイト：ほ、ほら、料理対決があるだろ！？それについていろいろと、な！"
 
-    old "Heh heh… You really think that excuse will work?{#ch21_l_060}"
+    old "Oh, really…? You think I'm going to buy that excuse?{#ch21_l_060}"
     new "ルイズ：ほほー……。そんな言い訳が通じると思ってるのかしら？"
 
     old "I-It's true!{#ch21_s_125}"
     new "サイト：ほ、ほんとだって！"
 
-    old "L-Look, we were talking about how strong girls are! Like Louise and…{#ch21_s_126}"
+    old "W-We were talking about how strong girls are! You, for instance, Louise…{#ch21_s_126}"
     new "サイト：ほ、ほら、女の子は強いなって話をさ！ルイズとか……。"
 
     old "Me, strong? That's rude to a lady!{#ch21_l_061}"
@@ -13795,7 +13795,7 @@ translate japanese strings:
     old "Nobody said anything like that! I said the straw was soft…{#ch21_s_129}"
     new "サイト：誰もそんなこと言ってねーだろっ！ワラが柔らかいって……。"
 
-    old "No questions asked!{#ch21_l_063}"
+    old "No excuses!{#ch21_l_063}"
     new "ルイズ：問答無用よ！"
 
     old "Louise, punish him!{#ch21_ha_013}"
@@ -13831,7 +13831,7 @@ translate japanese strings:
     old "At this rate, Siesta, Haruna, and even Louise are all asleep by now…{#ch21_s_137}"
     new "サイト：この分じゃあ、シエスタも春奈も、ルイズだってもう寝てるんだろうなぁ……。"
 
-    old "Yeah. I got dragged into it as your partner and got kicked out, too.{#ch21_d_014}"
+    old "Yeah. And thanks to you, partner, I got thrown out too.{#ch21_d_014}"
     new "デルフリンガー：ああ、相棒の巻き添えを食って、俺っちまで追い出されたがな。"
 
     old "Sorry.{#ch21_s_138}"
@@ -13843,13 +13843,13 @@ translate japanese strings:
     old "Well, I guess I'll go for a walk to clear my head…{#ch21_s_139}"
     new "サイト：まぁ、少し気分転換に散歩でもしてくるか……。"
 
-    old "Even at night, it's deserted and a little eerie, isn't it?{#ch21_s_140}"
+    old "This place is deserted at night. Kind of eerie…{#ch21_s_140}"
     new "サイト：さすがに夜ともなると、人気がなくてちょっと不気味だなぁ？"
 
     old "What's wrong, scared of the dark? Don't be silly, you're no child.{#ch21_d_016}"
     new "デルフリンガー：なんでぇ、暗闇が怖いってのかい？冗談じゃねぇ、子供じゃあるまいし。"
 
-    old "…Allow me to dissuade the enemy. If I return to the Empire, everything will be settled.{#ch21_si_061}"
+    old "…I will reason with the enemy. If I return to the Empire, everything will be settled.{#ch21_si_061}"
     new "シエスタ：……わたしが敵の陣を説きましょう。わたしが帝国に戻れば、全ては収まることなのです。"
 
     old "…Huh? That voice just now… Siesta?{#ch21_s_141}"
@@ -13858,13 +13858,13 @@ translate japanese strings:
     old "Aye, that's the village girl's voice, all right. And I've heard those lines before, too.{#ch21_d_017}"
     new "デルフリンガー：ああ、村娘の声に違いねぇ。……しかも、聞き覚えのあるセリフだなぁ？"
 
-    old "…But if we go on like this, the prince will lose both his kingdom and his life!{#ch21_si_062}"
+    old "…But if this goes on, my prince, you will lose both your kingdom and your life!{#ch21_si_062}"
     new "シエスタ：……ですが、このままでは王子は王国とお命を失うことになります！"
 
-    old "Prince, do you remember the night I received your proposal?{#ch21_si_063}"
+    old "Prince, do you remember the night you proposed to me?{#ch21_si_063}"
     new "シエスタ：王子、いつぞやの求婚をいただいた夜を覚えておいででしょうか？"
 
-    old "It was a beautiful twin-moon night, just like tonight. Let me give you my answer now.{#ch21_si_064}"
+    old "The Twin Moons shone as beautifully that night as they do tonight. Now I shall give you my answer.{#ch21_si_064}"
     new "シエスタ：今宵のように双月の美しい夜でございました。……あのお返事を今いたしましょう。"
 
     old "…Siesta.{#ch21_s_142}"
@@ -13879,19 +13879,19 @@ translate japanese strings:
     old "That was the line from the play we did on stage, wasn't it?{#ch21_s_143}"
     new "サイト：今のは、舞台で俺達がやった劇のセリフだろう？"
 
-    old "Ah, Saito-san figured it out right away, didn't you. You saw something embarrassing, didn't you~?{#ch21_si_067}"
+    old "Of course you'd recognize those lines right away, Saito-san. How embarrassing, getting caught like that!{#ch21_si_067}"
     new "シエスタ：あは、サイトさんならすぐに分かりますよね。なんか……恥ずかしい所、見られちゃったっ。"
 
     old "It was my first time acting on a stage like that… I was worried I'd mess up.{#ch21_s_144}"
     new "サイト：俺はあんな舞台で芝居するなんて、初めてだったからさ……。ドジ踏まないかって気が気じゃなかったさ。"
 
-    old "Isn't it! Especially the fear before the curtain rises—{#ch21_si_068}"
+    old "I know! And waiting for the curtain to go up was just terrifying…{#ch21_si_068}"
     new "シエスタ：そうですよねっ！特に開演前の待ち時間の怖さといったら、もう……。"
 
     old "I felt the same. I kept thinking my voice would crack and ruin the mood.{#ch21_s_145}"
     new "サイト：それは俺だって同じさ。声が裏返ったら雰囲気ぶち壊しだとか、色々考えてたからね。"
 
-    old "And I'm not exactly prince material. But Siesta's princess suited you perfectly?{#ch21_s_146}"
+    old "Besides, I'm hardly prince material. You made a perfect princess, though, Siesta!{#ch21_s_146}"
     new "サイト：しかも俺、王子様なんて柄じゃないし。でも、シエスタのお姫様はピッタリだったぜ？"
 
     old "Really? …Thank you. Ehehe.{#ch21_si_069}"
@@ -13900,7 +13900,7 @@ translate japanese strings:
     old "Ah ha ha… Still, the reception was better than I expected. Thank goodness.{#ch21_s_147}"
     new "サイト：あっははは……。でも、思ってたよりも評判がよくて助かったよ。"
 
-    old "If I'd said it was terrible, Haruna's bag wouldn't have been returned, either.{#ch21_s_148}"
+    old "If the play had been a flop, we probably wouldn't have gotten Haruna's bag back, either.{#ch21_s_148}"
     new "サイト：あれで全然ダメでした……なんて言ったら、春奈のバッグも戻らなかっただろうしね。"
 
     old "Right. It was the fruit of everyone's efforts—something we built together.{#ch21_si_070}"
@@ -13978,7 +13978,7 @@ translate japanese strings:
     old "I'm kidding. I could never do something like that.{#ch21_s_160}"
     new "サイト：なーんて、俺にはそんなことできるわけないけど。"
 
-    old "You could, Saito-san. You can do anything, Saito-san.{#ch21_si_083}"
+    old "You could do it, Saito-san. You're amazing. You can do anything.{#ch21_si_083}"
     new "シエスタ：サイトさんならできます。サイトさんはなんでもできるすごい人だもの。"
 
     old "R-Really…?{#ch21_s_161}"
@@ -13993,7 +13993,7 @@ translate japanese strings:
     old "If you were the prince, Saito-san—{#ch21_si_085}"
     new "シエスタ：もし、サイトさんが王子様だったら。"
 
-    old "Stay as kind as you are now, and just grow even stronger, okay? I'll be cheering you on from the shadows, too.{#ch21_si_086}"
+    old "Grow stronger and stronger, Saito-san, but stay as kind as you are now. I'll be rooting for you, even if you don't see me.{#ch21_si_086}"
     new "シエスタ：今の優しいサイトさんのまま、もっともっと強くなってくださいね。わたしも、影ながら応援してますから。"
 
     old "Yeah. I'll try my best.{#ch21_s_163}"
@@ -14002,7 +14002,7 @@ translate japanese strings:
     old "If it comes to it, I'll protect everyone with this. Right, Derf—I'm counting on you, partner!{#ch21_s_164}"
     new "サイト：いざとなったら、コイツでみんなを守ってやるさ。なぁ、デルフっ……頼りにしてるぜ、相棒っ！"
 
-    old "Hah… Just one village girl — handle her with that one arm of yours, I'm telling you. Figure it out yourself.{#ch21_d_018}"
+    old "Hah… Surely you can protect one village girl on your own without my help!{#ch21_d_018}"
     new "デルフリンガー：へっ……。たかが村娘の１人ぐらい、おめぇの腕一本で何とかしやがれってんだ。"
 
     old "D-Don't say that! Please, Derflinger-saaan!{#ch21_s_165}"
@@ -14011,7 +14011,7 @@ translate japanese strings:
     old "Oh, Saito-san, really! Hehe hehe hehe…{#ch21_si_087}"
     new "シエスタ：サイトさんたら、もぉ！くすくすくすくすっ……。"
 
-    old "Ha ha, I can't keep a cool act, can't I…{#ch21_s_166}"
+    old "Haha… So much for looking cool…{#ch21_s_166}"
     new "サイト：ははっ、カッコつかないなぁ……。"
 
     old "Well then, Saito-san. Should we head back soon?{#ch21_si_088}"
@@ -14020,7 +14020,7 @@ translate japanese strings:
     old "Ah, we talked until quite late, didn't we. Let's go, then.{#ch21_s_167}"
     new "サイト：ああ、随分と遅くまで話し込んじゃったな。それじゃあ、帰ろう。"
 
-    old "Yes, prince.{#ch21_si_089}"
+    old "Yes, my prince.{#ch21_si_089}"
     new "シエスタ：はい、王子様。"
 
     old "I wonder what Tabitha's planning to cook…{#ch21_s_168}"
@@ -14038,10 +14038,10 @@ translate japanese strings:
     old "Sorry to intrude.{#ch21_s_170}"
     new "サイト：お邪魔しますっ。"
 
-    old "If you're here to scout, don't bother.{#ch21_t_054}"
+    old "If you're here to spy, you're wasting your time.{#ch21_t_054}"
     new "タバサ：偵察に来たのなら、無駄。"
 
-    old "Ah, I'm found out?{#ch21_s_171}"
+    old "Oh, you caught me?{#ch21_s_171}"
     new "サイト：あ、ばれた？"
 
     old "That book you're reading—is it by any chance about cooking?{#ch21_s_172}"
@@ -14062,7 +14062,7 @@ translate japanese strings:
     old "All right, time to change tactics. I'll tease her.{#ch21_s_175}"
     new "（よし、ここは作戦を変えよう。じらしてみるぞ）"
 
-    old "I don't want to see it at all~.{#ch21_s_176}"
+    old "I don't even want to see it…{#ch21_s_176}"
     new "サイト：俺はぜんぜん見たくないなぁ～。"
 
     old "…{#ch21_t_057}"
@@ -14083,13 +14083,13 @@ translate japanese strings:
     old "Sniff sniff…"
     new "サイト：しくしくしく……。"
 
-    old "If that's how it is, I'll go with force. I'll make her show me!{#ch21_s_180}"
+    old "Time for a frontal assault. I'll get a look at it one way or another!{#ch21_s_180}"
     new "（こうなりゃ強行突破だ。強引に見てやる！）"
 
     old "Hiyah!{#ch21_s_181}"
     new "サイト：おりゃ。"
 
-    old "Whoops."
+    old "Missed."
     new "タバサ：ひょい。"
 
     old "You little—!!{#ch21_s_182}"
@@ -14124,7 +14124,7 @@ translate japanese strings:
     old "Please.{#ch21_t_066}"
     new "タバサ：お願い。"
 
-    old "I'm being dragged into the hallway—!{#ch21_s_190}"
+    old "I'm floating out into the hall!{#ch21_s_190}"
     new "サイト：廊下に連れ出されるー。"
 
     old "What on earth could be so secret that she'd go this far?{#ch21_s_191}"
@@ -14133,22 +14133,22 @@ translate japanese strings:
     old "Oh, it's Kirche. What are you doing?{#ch21_s_192}"
     new "サイト：あれ、キュルケじゃないか。何してるの？"
 
-    old "A~h, it's Saito. Heh heh, curious?{#ch21_k_029}"
+    old "Well, hello, Saito. Hehe, curious?{#ch21_k_029}"
     new "キュルケ：あ～ら、サイトじゃない。うふっ、気になる？"
 
     old "Well, a little. What were you looking at so intently?{#ch21_s_193}"
     new "サイト：まあ、少しは。いったい何をそんな真剣に見てたのさ？"
 
-    old "No, Saito, seriously—stop peeking!{#ch21_k_030}"
+    old "Oh, Saito! Just where do you think you're looking?!{#ch21_k_030}"
     new "キュルケ：やだっ、ちょっとサイトったらぁ。どこのぞき込んでるのよぅ！"
 
     old "What's this, just grass. Why is the shelf full of grass?{#ch21_s_194}"
     new "サイト：なんだ、ただの草じゃん。なんで棚に草がいっぱい並んでるんだ？"
 
-    old "It's not just grass. These are medicinal herbs Mr. Colbert is growing.{#ch21_k_031}"
+    old "It's not just grass. These are medicinal herbs Professor Colbert is growing.{#ch21_k_031}"
     new "キュルケ：ただの草じゃないわ。これはミスタ・コルベールが栽培中の薬草よ。"
 
-    old "Huh~. So what are you going to do with them?{#ch21_s_195}"
+    old "Huh. So what are you going to do with them?{#ch21_s_195}"
     new "サイト：へぇ～。で、それをどうすんの？"
 
     old "It's a secret."
@@ -14181,7 +14181,7 @@ translate japanese strings:
     old "Heh heh, but now that it's decided, I'll do my best!{#ch21_k_037}"
     new "キュルケ：うふふ、でも、そうと決まったら頑張っちゃうから！"
 
-    old "T-That's a little…{#ch21_s_200}"
+    old "W-Well, I don't know…{#ch21_s_200}"
     new "サイト：そ、それはちょっと……。"
 
     old "Is it no good?{#ch21_k_038}"
@@ -14221,31 +14221,31 @@ translate japanese strings:
     old "I see.{#ch21_s_206}"
     new "サイト：さいですか。"
 
-    old "Well then, look forward to it on the day. I'll make something special for darling!{#ch21_k_045}"
+    old "Just wait till the big day, darling! I'm going to make you something really special!{#ch21_k_045}"
     new "キュルケ：じゃあ、当日楽しみにしててね。ダーリンのためにとっておきを作るから！"
 
     old "A-Ah. Well then.{#ch21_s_207}"
     new "サイト：あ、ああ。それじゃあ。"
 
-    old "Growing anticipation and anxiety… Will I be all right…{#ch21_s_208}"
+    old "I'm excited and nervous all at once… Am I going to be okay…?{#ch21_s_208}"
     new "（高まる期待と不安……。大丈夫かなぁ……）"
 
     old "Wait—I never found out about the herbs!{#ch21_s_209}"
     new "（って、薬草のこと聞けてねー！）"
 
-    old "Muu.{#ch21_l_064}"
+    old "Hmph.{#ch21_l_064}"
     new "ルイズ：むぅ。"
 
     old "Whoa… Louise is in a bad mood.{#ch21_s_210}"
     new "（うわあ……。ルイズのヤツ、不機嫌なんすけど）"
 
-    old "Saito!! I'll hear your request. Right now, name the dish you want!{#ch21_l_065}"
+    old "Saito! I'll take requests. Tell me your favorite dish, right now!{#ch21_l_065}"
     new "ルイズ：サイトっ！！あんたの希望を聞いてあげるわ。いますぐ、好きな料理を言いなさい！"
 
-    old "Even if you ask what my favorite food is…{#ch21_s_211}"
+    old "My favorite dish? That's a tough one…{#ch21_s_211}"
     new "サイト：好きな食べ物って言われてもなぁ……。"
 
-    old "Come on, don't dawdle. We'll run out of time for practice, won't we?{#ch21_l_066}"
+    old "Come on, hurry up! I won't have time to practice!{#ch21_l_066}"
     new "ルイズ：もう、ぐずぐずしないでよね。練習の時間が無くなっちゃうでしょ。"
 
     old "Easy for you to say… A Japanese dish wouldn't make sense to you…{#ch21_s_212}"
@@ -14257,13 +14257,13 @@ translate japanese strings:
     old "Stew, huh… Hmm…{#ch21_l_067}"
     new "ルイズ：シチューね……。ふーん……。"
 
-    old "T-That reaction…{#ch21_s_214}"
+    old "Th-That look on your face…{#ch21_s_214}"
     new "サイト：そ、その反応は……。"
 
-    old "Could it be you're really confident in it!? Like, 'I'm particular about the cream!' or something!?{#ch21_s_215}"
+    old "Is that your specialty?! Are you going to tell me you're picky even about the cream you use?!{#ch21_s_215}"
     new "サイト：もしや、とても自信がある料理だったり！？実はわたし、生クリームからこだわるのよ！みたいな！？"
 
-    old "N-Not that much! B-But, well, yes, it is one of my, um, specialties!{#ch21_l_068}"
+    old "N-Not quite! B-But, well, it is one of the dishes I know how to make!{#ch21_l_068}"
     new "ルイズ：そっ、そこまででもないけどっ！で、でも、まあ、そうね、れ、レパートリーのひ、ひとつではあるわっ！"
 
     old "That's a lie…{#ch21_s_216}"
@@ -14272,7 +14272,7 @@ translate japanese strings:
     old "You've never made stew before?{#ch21_s_217}"
     new "サイト：シチュー作ったことないとか？"
 
-    old "O-Of course I have! I'm practically a chef! You'd be surprised, and I don't care!{#ch21_l_069}"
+    old "O-Of course I have! I'm practically a chef! Just wait till you taste it!{#ch21_l_069}"
     new "ルイズ：な、な、ないはずないでしょ！もう、シェフ級なのよ。びっくりしても知らないんだから！"
 
     old "That's definitely a lie…{#ch21_s_218}"
@@ -14284,7 +14284,7 @@ translate japanese strings:
     old "I know! How rude!{#ch21_l_070}"
     new "ルイズ：知ってるわよ！失礼ね！"
 
-    old "If we're talking stew, I'm the one. If you mention me, you mention stew—that's how well I know it!{#ch21_l_071}"
+    old "When people think of stew, they think of me! And when they think of me, they think of stew! That's how well I know it!{#ch21_l_071}"
     new "ルイズ：シチューと言ったらこのわたし。わたしと言ったらシチューと言うくらい知ってるんだから。"
 
     old "That's impossible…{#ch21_s_220}"
@@ -14305,25 +14305,25 @@ translate japanese strings:
     old "…{#ch21_s_223}"
     new "サイト：……。"
 
-    old "I-It's easy. You just follow the book—put the cut ingredients and seasonings in a pot, right?{#ch21_l_074}"
+    old "I-It's easy! Just chop everything up, put it in a pot and season it like the recipe says, right?{#ch21_l_074}"
     new "ルイズ：か、簡単よ。本のとおりに、切った材料や、調味料を鍋に入れればいいんでしょう？"
 
-    old "Hang in there, me. I can do it if I try. I will definitely survive this.{#ch21_s_224}"
+    old "Come on, Saito. You can do this. You're going to survive!{#ch21_s_224}"
     new "（頑張れ、俺。俺はやればできる子だ。絶対生き残るんだ）"
 
-    old "What! Simply being able to eat the food your mistress makes should be thanks enough!{#ch21_l_075}"
+    old "What?! You should be grateful you even get to taste your mistress's cooking!{#ch21_l_075}"
     new "ルイズ：何よ！ご主人様の作る料理を食べられるだけでも、ありがたく思いなさいっ！！"
 
     old "Whoa, she left the room… What's going to become of me…{#ch21_s_225}"
     new "サイト：うわ、部屋を出て行っちゃったよ。俺、一体どうなっちゃうんだろう……。"
 
-    old "Huh, Haruna and Montmorency? An unusual pair.{#ch21_s_226}"
+    old "Huh, Haruna and Montmon? That's an unusual pair.{#ch21_s_226}"
     new "（あれ、春奈とモンモン？珍しい組み合わせだな）"
 
     old "Oh, it's Saito. Louise isn't here, you know.{#ch21_m_011}"
     new "モンモランシー：あら、サイトじゃない。ルイズはこっちには来ていないわよ。"
 
-    old "Just a walk, a walk. By the way, what were you two talking about?{#ch21_s_227}"
+    old "I'm just out for a walk. What were you two talking about, anyway?{#ch21_s_227}"
     new "サイト：散歩だよ、散歩。ところで、２人して何を話していたのさ？"
 
     old "I was asking her for advice about the cooking contest. I was thinking of trying a local dish from this world. {#ch21_ha_014}"
@@ -14338,7 +14338,7 @@ translate japanese strings:
     old "We don't eat such things!{#ch21_m_012}"
     new "モンモランシー：そんなもの食べないわよっ！"
 
-    old "R-Right I thought so.{#ch21_s_230}"
+    old "R-Right, that's what I thought.{#ch21_s_230}"
     new "サイト：だ、だよな。"
 
     old "Salamander tongue… perhaps?{#ch21_s_231}"
@@ -14356,10 +14356,10 @@ translate japanese strings:
     old "Eh?{#ch21_s_233}"
     new "サイト：え。"
 
-    old "It's prized among gourmets. Since only a small amount can be harvested, it's traded at a high price.{#ch21_m_014}"
+    old "It's a delicacy. Salamander tongues are hard to come by, so they fetch quite a price.{#ch21_m_014}"
     new "モンモランシー：美食家の間で珍重されてるわ。獲れる量が少ないから、高値で取引されてるようね。"
 
-    old "I see… I'll look at Kirche's Flame differently from now on. {#ch21_s_234}"
+    old "I see… I don't think I'll ever look at Flame the same way again.{#ch21_s_234}"
     new "サイト：そうか……。キュルケんとこのフレイムを見る目が、変わりそうだな。"
 
     old "Hiraga-kun, don't! It's cruel.{#ch21_ha_016}"
@@ -14383,37 +14383,37 @@ translate japanese strings:
     old "Oh, this sounds promising!{#ch21_s_237}"
     new "サイト：おお、なんか期待できそう！"
 
-    old "You melt cheese in a pot and eat it by dipping skewers of bread into it. Rare, isn't it?{#ch21_m_017}"
+    old "You melt cheese in a pot, put pieces of bread on skewers and dip them into the cheese. Unusual, isn't it?{#ch21_m_017}"
     new "モンモランシー：鍋でチーズを溶かして、串に刺したパンにつけながら食べるの。珍しいでしょう。"
 
-    old "Fondue?{#ch21_s_238}"
+    old "Cheese fondue?{#ch21_s_238}"
     new "サイト：チーズフォンデュですか。"
 
-    old "So it existed in this world, too…{#ch21_ha_018}"
+    old "So they have that here, too…{#ch21_ha_018}"
     new "ハルナ：こっちの世界にもあったのね……。"
 
-    old "But in my house, all the servants handle everything. Even if you call it commoners' local food, it means nothing to me.{#ch21_m_018}"
+    old "But at home the servants take care of everything. I wouldn't know much about the local dishes commoners eat.{#ch21_m_018}"
     new "モンモランシー：でも、わたしの家ではすべて給仕が仕切ってるし。庶民の郷土料理って言われてもピンと来ないわね。"
 
-    old "That's no good.{#ch21_s_239}"
+    old "Well, that's no help.{#ch21_s_239}"
     new "サイト：だめじゃん。"
 
-    old "What! How rude! If you say that, I'll teach Haruna an amazing dish instead!{#ch21_m_019}"
+    old "Well, excuse me! Just for that, I'm going to teach Haruna a recipe you'll never forget!{#ch21_m_019}"
     new "モンモランシー：なによ、悪かったわね。そんなこと言ってるんだったら、ハルナにすごい料理教えてあげるんだから！"
 
-    old "W-What was that?{#ch21_s_240}"
+    old "W-What's that supposed to mean?{#ch21_s_240}"
     new "サイト：な、なんだよそれ。"
 
     old "Heh heh, well then, Haruna, let's go.{#ch21_m_020}"
     new "モンモランシー：ふふっ、それじゃハルナ行くわよ。"
 
-    old "Well then, Hiraga-kun. Please look forward to my cooking, too!{#ch21_ha_019}"
+    old "See you, Hiraga-kun! I'll make you something to look forward to, too!{#ch21_ha_019}"
     new "ハルナ：それじゃあ平賀くんっ。私の料理にも、期待しててねっ！"
 
-    old "Ah, I'm looking forward to it.{#ch21_s_241}"
+    old "Yeah, I can't wait.{#ch21_s_241}"
     new "サイト：ああ、楽しみにしてるよ。"
 
-    old "Haruna… What are they going to teach you…{#ch21_s_242}"
+    old "Haruna… What on earth is she going to teach you…?{#ch21_s_242}"
     new "（春奈……。何を教え込まれるんだよ……）"
 
     old "Saito-san…{#ch22_si_001}"
@@ -14428,16 +14428,16 @@ translate japanese strings:
     old "Good morning, Saito-san.{#ch22_si_003}"
     new "シエスタ：おはようございます、サイトさん。"
 
-    old "Waaah… Morning, Siesta. And good night.{#ch22_s_002}"
+    old "Yaaawn… Morning, Siesta. And good night…{#ch22_s_002}"
     new "サイト：ふゎあああっ……おはよう、シエスタ。そして、おやすみぃ。"
 
     old "Hey, Saito-san!! Get up!{#ch22_si_004}"
     new "シエスタ：ちょっと、サイトさんっ！！起きてくださいっ。"
 
-    old "It's time to wake Miss Valliere.{#ch22_si_005}"
+    old "It's time to wake Miss Vallière.{#ch22_si_005}"
     new "シエスタ：ミス・ヴァリエールを起こす時間ですよ。"
 
-    old "Ah, so it's that time… Thanks, Siesta.{#ch22_s_003}"
+    old "Oh, is it that late already…? Thanks, Siesta.{#ch22_s_003}"
     new "サイト：ああ、そんな時間か……。ありがとう、シエスタ。"
 
     old "Not at all, Saito-san. I'm glad I could be of help.{#ch22_si_006}"
@@ -14446,7 +14446,7 @@ translate japanese strings:
     old "But it's been a while since someone woke me up like this… Kind of nice.{#ch22_s_004}"
     new "（でも、こうやって誰かに起こしてもらうのって久しぶりだよなぁ……なんかいいかも）"
 
-    old "Well then, Saito-san. Next is Miss Valliere, isn't it?{#ch22_si_007}"
+    old "Well then, Saito-san, shall we wake Miss Vallière now?{#ch22_si_007}"
     new "シエスタ：それじゃあサイトさん。次はミス・ヴァリエールですね。"
 
     old "All right.{#ch22_s_005}"
@@ -14461,34 +14461,34 @@ translate japanese strings:
     old "Nyah!?{#ch22_l_001}"
     new "ルイズ：ふにゃっ！？"
 
-    old "Good morning, mistress! It's another lovely morning! Please open your eyes!{#ch22_s_008}"
+    old "Good morning, Mistress! What a delightful morning it is! Would you be so kind as to wake up?{#ch22_s_008}"
     new "サイト：おはようございます、ご主人様ぁ～。今日も気持ちのいい朝でございますよぉ？目をおさましになってくださいませぇ。"
 
-    old "You… Could you at least think about how you wake someone up…{#ch22_l_002}"
+    old "You know… You could find a gentler way to wake me up…{#ch22_l_002}"
     new "ルイズ：あんたねぇ。もうちょっと起こし方ってものを考えなさい……。"
 
-    old "Wha— Wait a second!! It's not like I did anything different from usual…{#ch22_s_009}"
+    old "Wha… Hold on! I woke you up the same way I always do…{#ch22_s_009}"
     new "サイト：な……ちょっと待ったっ！！別にいつもの起こし方と変わったところは……。"
 
-    old "Siesta. I'll leave this to you.{#ch22_s_010}"
+    old "Siesta, she's all yours.{#ch22_s_010}"
     new "サイト：シエスタ。ここは君に任せた。"
 
     old "Eh? Are you sure?{#ch22_si_008}"
     new "シエスタ：ええ？いいんですか？"
 
-    old "Yeah. Your technique… let's see it! Waking Louise—that's the trial!{#ch22_s_011}"
+    old "Yeah! Show me what you've got! Your challenge… is to wake Louise!{#ch22_s_011}"
     new "サイト：ああ。君のテクニック……見せてもらおうっ！ルイズを起こすこと……それが試練だっ！"
 
     old "I-I'll do my best!{#ch22_si_009}"
     new "シエスタ：が、頑張りますっ！"
 
-    old "Good morning, Miss Valliere. It's about time you woke up?{#ch22_si_010}"
+    old "Good morning, Miss Vallière. Isn't it time to wake up?{#ch22_si_010}"
     new "シエスタ：おはようございます、ミス・ヴァリエール。そろそろ、お目覚めのお時間ですよ？"
 
-    old "…Mm, nyah… Si…esta… Mornin…{#ch22_l_003}"
+    old "…Mmm… Si…esta… Mornin'…{#ch22_l_003}"
     new "ルイズ：……ん、ふにゃあっ。……し、シエスタぁ。おふぁよぉ……。"
 
-    old "Magnificent, Siesta! You managed to wake Louise, who's always low-blood-pressure and slow to rise!{#ch22_s_012}"
+    old "Bravo, Siesta! You actually woke Louise up! With her low blood pressure, it's a miracle she ever gets out of bed!{#ch22_s_012}"
     new "サイト：見事だ、シエスタ！よくぞ、低血圧で寝起きが悪いルイズを、起こすことができた！"
 
     old "Ehehe, thank you.{#ch22_si_011}"
@@ -14497,34 +14497,34 @@ translate japanese strings:
     old "Hey, Saito? It's fine to praise her, but where's the water for washing my face?{#ch22_l_004}"
     new "ルイズ：ちょっと、サイト？誉めるのはいいけど、顔を洗う水の用意は？"
 
-    old "O-Oh no!{#ch22_s_013}"
+    old "I-I forgot!{#ch22_s_013}"
     new "サイト：し、しまったぁ！"
 
-    old "Today I'll try a new method.{#ch22_s_014}"
+    old "Let's try something new today.{#ch22_s_014}"
     new "サイト：今日は新しい方法を試してみよう。"
 
-    old "Saito-san, that is…?{#ch22_si_012}"
+    old "Saito-san, what are you…?{#ch22_si_012}"
     new "シエスタ：サイトさん、それは……？"
 
     old "Heh heh, just watch.{#ch22_s_015}"
     new "サイト：ふふふっ、まあ見ててくれ。"
 
-    old "Mistress… Phew. It's morning… Phew. Time to wake… Phew phew phew.{#ch22_s_016}"
+    old "Mistress… Fff… Morning's here… Fff… Time to wake up… Fffff…{#ch22_s_016}"
     new "サイト：ご主人様……ふぅっ。朝でございますよ‥…ふぅっ。お目覚めを……ふぅぅぅぅ。"
 
-    old "Kyaaa! What are you doing, blowing into my ear!?{#ch22_l_005}"
+    old "Aaaah! Wh-Why are you blowing in my ear?!{#ch22_l_005}"
     new "ルイズ：うひゃああああっ！な、何、耳に息吹き込んでるのよ！"
 
     old "Good morning, Louise.{#ch22_s_017}"
     new "サイト：おはよう、ルイズ。"
 
-    old "That's not 'good morning, Louise'! Why can't you wake me up normally!?{#ch22_l_006}"
+    old "Don't you 'good morning' me! Why can't you wake me up like a normal person?!{#ch22_l_006}"
     new "ルイズ：おはようルイズじゃないわよっ！どうして、あんたはまともな起こし方ができないのよ！"
 
     old "W-Wait, calm down.{#ch22_s_018}"
     new "サイト：ま、待て、落ち着け。"
 
-    old "Punishment first thing in the morning!?{#ch22_l_007}"
+    old "Looks like you're getting punished bright and early!{#ch22_l_007}"
     new "ルイズ：朝からお仕置きよー！"
 
     old "Gyaaaaaah!{#ch22_s_019}"
@@ -14536,7 +14536,7 @@ translate japanese strings:
     old "There, that's everything.{#ch22_si_013}"
     new "シエスタ：さぁ、これで全部です。"
 
-    old "Amazing~~.{#ch22_s_021}"
+    old "Whoaaa…{#ch22_s_021}"
     new "サイト：すっげぇ～～。"
 
     old "Well then, let's eat.{#ch22_l_008}"
@@ -14545,28 +14545,28 @@ translate japanese strings:
     old "Heh heh.{#ch22_ha_001}"
     new "ハルナ：うふふっ。"
 
-    old "Please enjoy it slowly.{#ch22_si_014}"
+    old "Take your time and enjoy your breakfast.{#ch22_si_014}"
     new "シエスタ：ゆっくり召し上がってくださいね。"
 
     old "O great Founder Brimir and Her Majesty the Queen.{#ch22_l_009}"
     new "ルイズ：偉大なる始祖ブリミルと女王陛下よ。"
 
-    old "We deeply thank You for granting us this modest meal this morning, too.{#ch22_l_010}"
+    old "We give you our heartfelt thanks for this humble meal you have granted us again today.{#ch22_l_010}"
     new "ルイズ：今朝もささやかな糧を我らに与えたもうたことを、ここに深く感謝いたします。"
 
-    old "All right!! The cooking contest!!{#ch22_k_001}"
+    old "All right! It's time for our cooking showdown!{#ch22_k_001}"
     new "キュルケ：さぁ！！料理対決よっ。"
 
     old "Gng gng… Hmm? This salad is actually pretty good, isn't it?{#ch22_l_011}"
     new "ルイズ：んぐんぐっ……あら？……このサラダ、結構イケるじゃない？"
 
-    old "A, thank you! There's plenty more, so please help yourself!{#ch22_si_015}"
+    old "Th-Thank you! There's plenty more, so please help yourself!{#ch22_si_015}"
     new "シエスタ：あ、ありがとうございますっ。お代わりもたくさんありますから。どうぞ遠慮なく召し上がってくださいねっ！"
 
     old "Wow, these rolls are so fluffy!{#ch22_ha_002}"
     new "ハルナ：わあっ、このロールパンもフカフカ！"
 
-    old "That's because head chef Marto got up early and carefully kneaded the dough before baking—it's a special recipe!{#ch22_si_016}"
+    old "They're Chef Marteau's specialty! He got up early to knead the dough just right and bake them himself!{#ch22_si_016}"
     new "シエスタ：それはですね。コック長のマルトーさんが早起きして、生地を丹念にこねあげて焼いた特製なんですよっ！"
 
     old "Hey, are you even listening to me?{#ch22_k_002}"
@@ -14575,7 +14575,7 @@ translate japanese strings:
     old "We're eating right now!{#ch22_l_012}"
     new "ルイズ：今、食事中なの！"
 
-    old "Oh, how relaxed. I hope you're this relaxed during the match, too.{#ch22_k_003}"
+    old "My, aren't you confident! Let's see if you're still so calm when the contest starts.{#ch22_k_003}"
     new "キュルケ：あら、余裕ね。勝負の時もそんな余裕があるといいんだけど。"
 
     old "That goes without saying.{#ch22_l_013}"
@@ -14584,22 +14584,22 @@ translate japanese strings:
     old "I've set the battlefield in the dining hall. Once you finish breakfast, come on in. Understood?{#ch22_k_004}"
     new "キュルケ：決戦の場は食堂に用意したから、朝ご飯を食べ終わったら、いらっしゃい。分かったわね。"
 
-    old "I understand. I'll make you eat your words, absolutely!{#ch22_l_014}"
+    old "Fine! Just you wait, I'll make you eat your words!{#ch22_l_014}"
     new "ルイズ：分かったわ。必ず、あなたをギャフンって言わせてやるんだからー。"
 
     old "I'll look forward to it. See you then.{#ch22_k_005}"
     new "キュルケ：楽しみにしておくわ。じゃあね。"
 
-    old "It's gotten kind of big, hasn't it.{#ch22_si_017}"
+    old "This has turned into quite an event, hasn't it?{#ch22_si_017}"
     new "シエスタ：なんだか、おおごとになってしまいましたね。"
 
-    old "For a cooking contest between a few people, so many have gathered… This academy has a lot of idle students.{#ch22_s_022}"
+    old "All these people just to watch a handful of us cook… The students here sure have a lot of time on their hands.{#ch22_s_022}"
     new "サイト：たかだか数人の料理対決に、ここまで人が集まるなんてなぁ……。この学院はずいぶん暇な生徒が多いんだな。"
 
-    old "Yo yo, everyone, good morning. I hear our cute students have prepared a feast today?{#ch22_o_001}"
+    old "Well, well! Good morning, everyone. I hear my dear pupils are going to treat us to a feast today!{#ch22_o_001}"
     new "オスマン：やあやあ、諸君、おはよう。今日は可愛い教え子がご馳走を用意してくれるそうじゃないか。"
 
-    old "Old Osmond!? And Mr. Colbert, too!?{#ch22_l_015}"
+    old "Old Osmond?! And Professor Colbert, too?!{#ch22_l_015}"
     new "ルイズ：オールド・オスマンっ！？それにミスタ・コルベールまでっ！？"
 
     old "The weather's lovely today, isn't it. Show off your skills and make something wonderful.{#ch22_c_001}"
@@ -14614,7 +14614,7 @@ translate japanese strings:
     old "Kirche!?{#ch22_l_017}"
     new "ルイズ：キュルケっ！？"
 
-    old "Heh heh, all tired of waiting? Today I'll give you the final push!{#ch22_k_007}"
+    old "Hehe, you've kept me waiting! Today's the day I finally put you in your place!{#ch22_k_007}"
     new "キュルケ：うふふっ、待ちくたびれたわ？今日こそあなたに、引導を渡してあげるわ！"
 
     old "Oh, that's too bad for you. I have a trump card, too!{#ch22_l_018}"
@@ -14623,7 +14623,7 @@ translate japanese strings:
     old "Oh, really? Well, I'm looking forward to it.{#ch22_k_008}"
     new "キュルケ：あら、そう。まぁ、楽しみだわ。"
 
-    old "Hey, Tabitha. What are you planning to make? Do you have confidence in winning?{#ch22_k_009}"
+    old "Say, Tabitha, what are you going to make? Think you can win?{#ch22_k_009}"
     new "キュルケ：ねぇ、タバサぁ。あなたは何を作る気でいるの？勝つ自信とか、ある？"
 
     old "First strike wins.{#ch22_t_001}"
@@ -14638,7 +14638,7 @@ translate japanese strings:
     old "Three judges will decide. Whoever gets the most points wins. Easy to understand, right?{#ch22_k_011}"
     new "キュルケ：３人の審査員で判定を取ります。一番点数が多い人が勝ち。分かりやすいでしょ？"
 
-    old "No cheating, a serious fight. Let's all do our best… Heh heh heh.{#ch22_k_012}"
+    old "No cheating. This is a fair fight. May the best cook win… Hehe.{#ch22_k_012}"
     new "キュルケ：ズルなしの真剣勝負。お互い頑張りましょうね……。うふふふっ。"
 
     old "Gladly!{#ch22_l_019}"
@@ -14647,28 +14647,28 @@ translate japanese strings:
     old "I'll do my best today, too!{#ch22_ha_003}"
     new "ハルナ：私も、今日は頑張るんだからっ！"
 
-    old "Please take care of us, everyone.{#ch22_si_018}"
+    old "Good luck, everyone!{#ch22_si_018}"
     new "シエスタ：よろしくお願いします、みなさん。"
 
-    old "Fight.{#ch22_t_002}"
+    old "Game on.{#ch22_t_002}"
     new "タバサ：勝負。"
 
     old "Ahem, then… Let the cooking begin.{#ch22_o_002}"
     new "オスマン：えー、それでは……コホン。料理を始めるのじゃ。"
 
-    old "Here we go. Will Siesta be all right?{#ch22_s_024}"
+    old "Here we go. You ready, Siesta?{#ch22_s_024}"
     new "サイト：いよいよスタートだな。シエスタは大丈夫なのか？"
 
     old "Yes, of course.{#ch22_si_019}"
     new "シエスタ：ええ、もちろんです。"
 
-    old "I'll serve a secret family recipe from my great-great-grandfather, so look forward to it!{#ch22_si_020}"
+    old "I'm going to make a dish using my great-grandfather's secret recipe. You're in for a treat!{#ch22_si_020}"
     new "シエスタ：ひいおじいちゃん秘伝の料理を振る舞いますから、期待しててくださいねっ。"
 
-    old "A secret recipe… I can't wait to eat it. It's Siesta's home cooking, after all!{#ch22_s_025}"
+    old "A secret recipe… I can't wait to taste it! Especially since you're the one making it, Siesta!{#ch22_s_025}"
     new "サイト：秘伝の料理かぁ……早く食べてみたいなぁ。なんといっても、シエスタの手料理だもんなぁ！"
 
-    old "I'll do my best! More than anything, I want Saito-san to say it's delicious!{#ch22_si_021}"
+    old "I'll do my best! More than anything, I want to hear you say it's delicious, Saito-san!{#ch22_si_021}"
     new "シエスタ：頑張りますっ！なにより、サイトさんに美味しいって、言ってもらえるように！"
 
     old "Ah, Siesta, you're so cute…{#ch22_s_026}"
@@ -14677,10 +14677,10 @@ translate japanese strings:
     old "Ouch! Who threw that ladle at me!?"
     new "サイト：痛っぇ～～～～～っ！！だ、誰だ、おたまなんて投げつけた奴は！"
 
-    old "You're my familiar, so pin your hopes on MY cooking! You're a useless familiar, truly!{#ch22_l_020}"
+    old "You're my familiar! It's MY cooking you're supposed to be excited about! You're hopeless!{#ch22_l_020}"
     new "ルイズ：あんたはわたしの使い魔なんだから、わたしの料理に期待しなさい！ほんっとにダメ使い魔なんだから！"
 
-    old "Siesta's fine, but… the others' cooking… Did I bring stomach medicine?{#ch22_s_028}"
+    old "I'm not worried about Siesta… It's the others' cooking that scares me. Do we have anything for an upset stomach?{#ch22_s_028}"
     new "サイト：シエスタはいいとして……。他のメンツの料理がなぁ……。胃薬ってあったっけ？"
 
     old "Ah, yes. I have some stomach medicine from my grandmother in my room, so don't worry.{#ch22_si_022}"
@@ -14692,16 +14692,16 @@ translate japanese strings:
     old "But it's a very bitter medicine, you know?{#ch22_si_023}"
     new "シエスタ：でも、とっても苦いお薬ですよ？"
 
-    old "Ugh. Is there nothing sweet?{#ch22_s_030}"
+    old "Ugh, I hate bitter medicine. Haven't you got anything sweet?{#ch22_s_030}"
     new "サイト：それはいやだなぁ。甘いのないの？"
 
-    old "Hmm, I don't think so. Please drink it bravely, okay?{#ch22_si_024}"
+    old "Hmm, I'm afraid not. You'll just have to be brave and swallow it.{#ch22_si_024}"
     new "シエスタ：うーん、そういうのはありません。頑張って飲んでくださいね。"
 
     old "Doing your best is fine, but don't overdo it, okay?{#ch22_s_031}"
     new "サイト：頑張るのはいいけど、あんまり無理はしないようにな。"
 
-    old "It's fine! For Saito-san's sake, I can… do anything.{#ch22_si_025}"
+    old "Don't worry! For you, Saito-san… I'll give it my all, no matter what!{#ch22_si_025}"
     new "シエスタ：大丈夫ですっ。サイトさんのためなら、どんなことだって……頑張れちゃいます。"
 
     old "Well, when you put it that way, I get embarrassed.{#ch22_s_032}"
@@ -14717,22 +14717,22 @@ translate japanese strings:
     old "Well, you'd better not expect too much—especially from some people's cooking.{#ch22_m_001}"
     new "モンモランシー：まあ、あまり期待しないほうがいいわね、特に一部の人達の料理には。"
 
-    old "Heh, heh, heh. A noble cooking for herself—is this Saito-kun's influence, too?{#ch22_o_003}"
+    old "Ho ho ho! Nobles doing their own cooking… Is that your influence too, Saito-kun?{#ch22_o_003}"
     new "オスマン：ほっ、ほっ、ほっ。貴族が自ら料理とは……。これもサイトくんの影響かの。"
 
     old "Yes, I think it's a good influence.{#ch22_c_002}"
     new "コルベール：ええ、良い影響だと思います。"
 
-    old "If the food turns out decent after all, this will be a nice story… I wonder how it'll turn out…{#ch22_s_034}"
+    old "If the food turns out decent, we'll have a happy ending… I wonder how this is going to go…{#ch22_s_034}"
     new "（これで料理がまともだったら、良い話で終わるんだけどなぁ……。一体どうなるんだろう……）"
 
-    old "A while has passed since cooking began, but everyone's serious. Let me go take a look.{#ch22_s_035}"
+    old "They've been at it for a while now, and they're all really focused. I think I'll go see how they're doing.{#ch22_s_035}"
     new "サイト：調理が始まってしばらく経ったけど、みんな真剣だな。ちょっと、どんなもんか見にいってみるか。"
 
     old "Kirche first. Gah! What's that!?{#ch22_s_036}"
     new "サイト：まずはキュルケか。げっ！なんだあれ！"
 
-    old "Kirche is squeezing the meat out of some glossy black creature, extracting a purple, thick liquid.{#ch22_s_037}"
+    old "Kirche took the flesh out of some shiny black creature and now she's squeezing a thick purple liquid out of it.{#ch22_s_037}"
     new "（キュルケは、黒光りした生き物から取り出した身をしぼって、紫色のどろっとした液体を取り出してる）"
 
     old "It looks awful… Can you even eat that? Wait—am I the one eating it?{#ch22_s_038}"
@@ -14753,7 +14753,7 @@ translate japanese strings:
     old "N-No, I'm looking forward to it, but… that purple liquid… what is it?{#ch22_s_040}"
     new "サイト：い、いや、それは楽しみにしてるんだけどさ、その……紫色の液体……何？"
 
-    old "It's a secret. More secrets make things more fun, don't they? Both cooking and… men and women, right?{#ch22_k_016}"
+    old "It's a secret. A little mystery makes everything more exciting, doesn't it? In cooking… and in love.{#ch22_k_016}"
     new "キュルケ：それは秘密よ。秘密は多いほうが楽しいでしょ？料理も……男と女も、ね？"
 
     old "Whoa, I'm getting worried now…{#ch22_s_041}"
@@ -14768,7 +14768,7 @@ translate japanese strings:
     old "Whoa!{#ch22_s_043}"
     new "サイト：おわあああっ！"
 
-    old "Huh? I seems I sent the knife flying somewhere.{#ch22_l_023}"
+    old "Oh? Looks like I sent my knife flying.{#ch22_l_023}"
     new "ルイズ：あら？包丁どっか飛ばしちゃった。"
 
     old "T-That knife grazed my neck and is stuck in the pillar over there…!{#ch22_s_044}"
@@ -14777,16 +14777,16 @@ translate japanese strings:
     old "Oh, Saito. What's wrong?{#ch22_l_024}"
     new "ルイズ：あら、サイト。どうしたの？"
 
-    old "What do you mean 'what's wrong'!? Swinging a knife around is dangerous! I nearly got stabbed!{#ch22_s_045}"
+    old "What do you mean, 'what's wrong'?! You can't just swing a knife around like that! You nearly skewered me!{#ch22_s_045}"
     new "サイト：どーしたのじゃねーよ！包丁振り回すなんてあぶねーじゃねーか！危うく刺されるとこだったぜ！"
 
     old "S-Shut up. As long as the ingredients are cut properly, it's fine. See?{#ch22_l_025}"
     new "ルイズ：う、うるさいわね。ちゃんと材料が切れてればいいでしょ？ほら！"
 
-    old "Ah, you're right. The julienne's nice.{#ch22_s_046}"
+    old "Hey, you're right. Those are some nice, even strips.{#ch22_s_046}"
     new "サイト：あ、ほんとだ。千切りとかうまいじゃん。"
 
-    old "Heh heh~. Right?{#ch22_l_026}"
+    old "Hehe. See?{#ch22_l_026}"
     new "ルイズ：うふふー。でしょう？"
 
     old "Now that you've seen, go away! You're in the way! I-I get nervous when people watch!{#ch22_l_027}"
@@ -14831,7 +14831,7 @@ translate japanese strings:
     old "Like what?{#ch22_s_054}"
     new "サイト：まるで？"
 
-    old "L-Like a newlywed couple! I'm the wife and Saito-san is… the husband… or something!{#ch22_si_031}"
+    old "L-Like we're newlyweds! I'm the wife, and you're… my h-husband, Saito-san!{#ch22_si_031}"
     new "シエスタ：し、新婚さんみたいだなって！わたしが奥さんで、サイトさんが……だ、旦那様……なんてっ！"
 
     old "W-What was that!?{#ch22_s_055}"
@@ -14840,7 +14840,7 @@ translate japanese strings:
     old "I-I said it… S-Sorry. I said something strange…{#ch22_si_032}"
     new "シエスタ：い、言っちゃった……。す、すみませんっ。変なこと言ってしまって……。"
 
-    old "I-It's fine! It's fine! I-It's really fine!{#ch22_s_056}"
+    old "N-No, no, it's f-fine! I d-don't mind at all!{#ch22_s_056}"
     new "サイト：いいいい、いいいや、いいいいんだよ、べべべべ別に。"
 
     old "…{#ch22_si_033}"
@@ -14855,10 +14855,10 @@ translate japanese strings:
     old "…{#ch22_s_059}"
     new "サイト：……。"
 
-    old "Kyaa! Why did the knife fly at me!? Saito-san, are you all right!?{#ch22_si_034}"
+    old "Eek! Where did that knife come from?! Saito-san, are you all right?!{#ch22_si_034}"
     new "シエスタ：きゃあっ！どうして、包丁が飛んでくるの！？サイトさん、大丈夫ですかっ！？"
 
-    old "Somehow… It only grazed my neck, it seems… This knife is…{#ch22_s_060}"
+    old "Just about… Looks like it only grazed my neck… Wait, this knife…{#ch22_s_060}"
     new "サイト：なんとか……。首筋かすめただけですんだみたいだ……。この包丁は……。"
 
     old "Oh my, I sent the knife flying again.{#ch22_l_028}"
@@ -14867,13 +14867,13 @@ translate japanese strings:
     old "So it was you! You did it on purpose, didn't you!{#ch22_s_061}"
     new "サイト：やっぱりお前か！わ、わざとだろ！"
 
-    old "Surely not? My hand just slipped.{#ch22_l_029}"
+    old "Of course not! My hand slipped.{#ch22_l_029}"
     new "ルイズ：そんなわけないでしょう？手が滑っただけよ。"
 
-    old "I-Is that so.{#ch22_s_062}"
+    old "O-Oh, I see.{#ch22_s_062}"
     new "サイト：そ、そうか。"
 
-    old "…What a shame.{#ch22_l_030}"
+    old "…So close.{#ch22_l_030}"
     new "ルイズ：……惜しかったわ。"
 
     old "D-Did you say something!?{#ch22_s_063}"
@@ -14882,10 +14882,10 @@ translate japanese strings:
     old "Nothing. Ah, I'm busy, busy.{#ch22_l_031}"
     new "ルイズ：別にー。ああ、忙しい忙しい。"
 
-    old "W-Well, I'll be going, then. I feel my life is in danger.{#ch22_s_064}"
+    old "W-Well, I'd better go while I'm still alive.{#ch22_s_064}"
     new "サイト：じゃ、じゃあ、俺行くね。命の危険を感じるし。"
 
-    old "Y-Yes, that's right. Saito-san, please look forward to it.{#ch22_si_035}"
+    old "Y-Yes, you'd better. I hope you're looking forward to my dish, Saito-san!{#ch22_si_035}"
     new "シエスタ：は、はい、そうですね。サイトさん、楽しみにしててくださいね。"
 
     old "Ah, of course!{#ch22_s_065}"
@@ -14903,7 +14903,7 @@ translate japanese strings:
     old "Eeeh!! Ugh… How am I supposed to cut an exploding tomato… mmph.{#ch22_ha_005}"
     new "ハルナ：ひゃあっ！！もお……破裂するトマトなんて、どうやって切ればいいのよぅ……うーん。"
 
-    old "Burdock like konjac… cabbage like plastic… How do they eat these in this world…?{#ch22_ha_006}"
+    old "Burdock root as rubbery as jelly… Cabbage like plastic… How do people here even eat this stuff…?{#ch22_ha_006}"
     new "ハルナ：こんにゃくみたいなゴボウ……、プラスチックみたいなキャベツ……。こっちの世界ではどう食べてるのかしら……？"
 
     old "She's struggling with unfamiliar ingredients, after all.{#ch22_s_068}"
@@ -14924,13 +14924,13 @@ translate japanese strings:
     old "She seems to be reading the whole time… Is she really all right?{#ch22_s_071}"
     new "（ずっと本を読んでるみたいだけど……、平気なんだろうか？）"
 
-    old "Everyone, your technique is quite impressive, isn't it?{#ch22_c_003}"
+    old "My, you're all quite deft in the kitchen, aren't you?{#ch22_c_003}"
     new "コルベール：みなさん、なかなか見事な手際ですねぇ？"
 
-    old "Hmm hmm. Bridal training is going well, too, I see.{#ch22_o_004}"
+    old "Ho ho! I see you're all well on your way to becoming fine brides!{#ch22_o_004}"
     new "オスマン：ふむふむ、花嫁修業も上々といったところじゃな？"
 
-    old "All that's left is to wait patiently for the food to be done… Gaku gaku buru buru…{#ch22_s_072}"
+    old "Now all I have to do is wait calmly for the food to be ready… So why am I shaking…?{#ch22_s_072}"
     new "（後は、料理の完成をゆっくりと待つとするか……。がくがくぶるぶる……）"
 
     old "Well then, it'll be time to finish soon.{#ch22_c_004}"
@@ -14951,10 +14951,10 @@ translate japanese strings:
     old "Haaah… It seems I managed to make something presentable.{#ch22_ha_007}"
     new "ハルナ：はあっ……。どうにか様になったみたい。"
 
-    old "Everyone, it looks like we managed to finish in time, didn't we?{#ch22_si_036}"
+    old "Looks like we all managed to finish on time!{#ch22_si_036}"
     new "シエスタ：みなさん、どうにか時間内に作り上げる事ができたみたいですね？"
 
-    old "Ah, as expected—I can feel Siesta's composure as a servant. Well, naturally.{#ch22_s_073}"
+    old "Siesta's taking it all in stride. I guess that's no surprise, given her job.{#ch22_s_073}"
     new "サイト：ああっ、やっぱりシエスタからは、給仕としての余裕を感じる……。まぁ、当然か。"
 
     old "Hmm. Then let's start eating right away, shall we?{#ch22_o_005}"
@@ -14981,7 +14981,7 @@ translate japanese strings:
     old "Five.{#ch22_t_006}"
     new "タバサ：５。"
 
-    old "Looking at the tidy counters…{#ch22_s_074}"
+    old "Let's see what's left on those spotless counters…{#ch22_s_074}"
     new "（綺麗に片付いた調理台の上を見ると……）"
 
     old "Huh? On Kirche's counter there's only an empty glass. Did she fail?{#ch22_s_075}"
@@ -14990,7 +14990,7 @@ translate japanese strings:
     old "On Haruna's counter there's a big bowl. The lid's closed, so I can't see inside.{#ch22_s_076}"
     new "（春奈の台には、大きなボウルが置いてある。ふたが閉まってるから中身まで分からない）"
 
-    old "Louise and Siesta… something stewed. Big pots with ladles stuck in them.{#ch22_s_077}"
+    old "Louise and Siesta seem to have made some kind of stew. They've each got a big pot with a ladle sticking out of it.{#ch22_s_077}"
     new "（ルイズとシエスタは……煮込みモノか。お玉の刺さった大きな寸胴鍋が置かれてる）"
 
     old "Tabitha… a cloth over a big plate. What's under it is a complete mystery.{#ch22_s_078}"
@@ -14999,25 +14999,25 @@ translate japanese strings:
     old "Well then, let's start with Miss Zerbst's dish.{#ch22_c_007}"
     new "コルベール：それでは、ミス・ツェルプストーの料理から試食といきましょう。"
 
-    old "Understood, Mr. Colbert.{#ch22_k_020}"
+    old "Of course, Professor Colbert.{#ch22_k_020}"
     new "キュルケ：分かりましたわ、ミスタ・コルベール。"
 
     old "Well, here we go…{#ch22_s_079}"
     new "（さて、いよいよか……）"
 
-    old "Everyone, please take a glass. I've prepared a special drink, ordered for this very day!{#ch22_k_021}"
+    old "Glasses at the ready, everyone! I've made you a very special drink with ingredients I sent away for just for today!{#ch22_k_021}"
     new "キュルケ：ではみなさん、グラスをご用意ください。この日のために取り寄せて作った、とっておきのドリンクをごちそういたしますわっ！"
 
     old "My, my. A drink, is it?{#ch22_o_006}"
     new "オスマン：ほほう、ドリンクとは。"
 
-    old "This is perfect as an aperitif, isn't it.{#ch22_c_008}"
+    old "Just the thing for an aperitif!{#ch22_c_008}"
     new "コルベール：これは、食前酒がわりにちょうど良いですねぇ。"
 
-    old "Whoa, it looks dangerously viscous…{#ch22_s_080}"
+    old "Whoa… That looks alarmingly slimy.{#ch22_s_080}"
     new "（うわぁ、見るからにヤバそうな粘り気）"
 
-    old "I made this drink for darling… So drink plenty, okay?{#ch22_k_022}"
+    old "I made this especially for you, darling… So drink up, won't you?{#ch22_k_022}"
     new "キュルケ：このドリンクは、ダーリンのために作ったんだからぁん……。いっぱい飲んで……？"
 
     old "Hey, Kirche. Just what is this? This horrible-colored liquid…{#ch22_l_034}"
@@ -15038,7 +15038,7 @@ translate japanese strings:
     old "Eh, seriously?"
     new "サイト：え、まじ？"
 
-    old "W-Well, how about tasting it myself first?{#ch22_s_083}"
+    old "W-Why don't you try it yourself first?{#ch22_s_083}"
     new "サイト：ま、まずは自分で味見ってどうかな？"
 
     old "Eh?{#ch22_k_024}"
@@ -15047,13 +15047,13 @@ translate japanese strings:
     old "Did you taste it?{#ch22_s_084}"
     new "サイト：味見した？"
 
-    old "I-Understood!! …Gulp.{#ch22_k_025}"
+    old "F-Fine! …Gulp.{#ch22_k_025}"
     new "キュルケ：わ、分かったわよっ！！……ごくり。"
 
     old "…Ugh.{#ch22_k_026}"
     new "キュルケ：……うっ。"
 
-    old "H-Hey, Kirche, you're crouching over—are you all right?{#ch22_s_085}"
+    old "H-Hey, Kirche! You're doubled over! Are you okay?{#ch22_s_085}"
     new "サイト：お、おいおい、うずくまってるけど、大丈夫なのか、キュルケ。"
 
     old "Self-destruction.{#ch22_t_007}"
@@ -15062,22 +15062,22 @@ translate japanese strings:
     old "Damn… I'm a man too!!{#ch22_s_086}"
     new "（くそっ……俺も男だっ！！）"
 
-    old "Itadakimasu!! Mom, Dad, I'm sorry! Gulping it down!{#ch22_s_087}"
+    old "Bottoms up! Mom, Dad, forgive me! Glug, glug, glug!{#ch22_s_087}"
     new "サイト：いただきまっす！！お父さんお母さんごめんなさいっ！ぐびぐびぐび！"
 
     old "…{#ch22_s_088}"
     new "サイト：……。"
 
-    old "…I can die now{#ch22_s_089}"
+    old "…This stuff could kill me.{#ch22_s_089}"
     new "（……死ねる）"
 
     old "How is it, darling? Feeling energized?{#ch22_k_027}"
     new "キュルケ：どおかしら、ダーリン。元気、出てきた？"
 
-    old "Impossible.{#ch22_s_090}"
+    old "Not a chance.{#ch22_s_090}"
     new "サイト：無理。"
 
-    old "Wait—there's no way anyone could drink this!{#ch22_s_091}"
+    old "How's anyone supposed to drink this stuff?!{#ch22_s_091}"
     new "サイト：って、こんなの飲めるはずねーだろ！"
 
     old "Hmm… This taste…{#ch22_c_009}"
@@ -15101,13 +15101,13 @@ translate japanese strings:
     old "R-Really?{#ch22_s_093}"
     new "サイト：ま、まじですか？"
 
-    old "Oh, Saito, you're so sloppy. If you drink this, you'll be full of energy… Especially for a man…{#ch22_k_031}"
+    old "Oh, Saito, what a lightweight! Just one drink and you'll be full of vigor… It works especially well on gentlemen…{#ch22_k_031}"
     new "キュルケ：もお、サイトったら、だらしがないのねぇ。これさえ飲めば、元気いっぱいになるのに……。特に殿方にね……。"
 
-    old "Th-That's not cooking at all.{#ch22_s_094}"
+    old "Th-That hardly counts as cooking!{#ch22_s_094}"
     new "サイト：りょ、料理じゃねーじゃないか。"
 
-    old "Well then, now that everyone's recovered. Let's move on to the next tasting.{#ch22_c_010}"
+    old "Now that everyone's recovered, let's move on to the next dish.{#ch22_c_010}"
     new "コルベール：では、みなさんが回復したところで。次の品評へと参りましょう。"
 
     old "Yes, it's me.{#ch22_ha_009}"
@@ -15137,7 +15137,7 @@ translate japanese strings:
     old "Seeing it cooked like this is a little… no, quite eerie.{#ch22_k_032}"
     new "キュルケ：こうして料理されてるのを見ると、ちょっと……、ううん、かなり不気味ね。"
 
-    old "O-Ornamental plant? What is it, what is that…{#ch22_ha_011}"
+    old "O-Ornamental? What does that mean…?{#ch22_ha_011}"
     new "ハルナ：か、かんさい……植物なんですか？なんなんですか、それ……。"
 
     old "This is truly a fantasy world.{#ch22_s_096}"
@@ -15155,25 +15155,25 @@ translate japanese strings:
     old "O-Okay. Let's try eating it, then.{#ch22_s_097}"
     new "サイト：よ、よし。それじゃあ、食ってみるか。"
 
-    old "Ah, make sure you put the special dressing on it?{#ch22_ha_013}"
+    old "Oh, don't forget the special dressing!{#ch22_ha_013}"
     new "ハルナ：あっ、ちゃんと特製のドレッシングをかけてね？"
 
     old "Ah, the dressing's ordinary, then.{#ch22_s_098}"
     new "サイト：あ、ドレッシングは普通なのね。"
 
-    old "But blue onions, white peppers, wriggling burdock, and cabbage shreds hard as needles…*gulp*.{#ch22_s_099}"
+    old "Still… blue onions, white peppers, wriggling burdock and strips of cabbage as hard as needles… Gulp.{#ch22_s_099}"
     new "サイト：しっかし、青いタマネギとか、白いピーマンとかうごめくゴボウに、針のように硬いキャベツの千切りだとかって…………ごくっ。"
 
     old "I'm going to eat it!?{#ch22_s_100}"
     new "サイト：食うぞっ！？"
 
-    old "Mmgh… Hanhahohewa!?{#ch22_s_101}"
+    old "Mmph… Wha' ish thish?!{#ch22_s_101}"
     new "サイト：んぐっ……はんはほへわぉ！？"
 
     old "Ugh, what is this?{#ch22_s_102}"
     new "サイト：うぐ、なんだこれわ？"
 
-    old "Whoa… That's an amazing sound, isn't it…{#ch22_si_041}"
+    old "Oh my… What a noise…{#ch22_si_041}"
     new "シエスタ：うわあぁ……。すごい音がしてますねえ……。"
 
     old "All right, why don't we eat it together, then, Haruna?{#ch22_s_103}"
@@ -15182,19 +15182,19 @@ translate japanese strings:
     old "Mm, of course.{#ch22_ha_014}"
     new "ハルナ：うん、もちろんいいよ。"
 
-    old "Phew. Ready, set! *gulp*!{#ch22_ha_015}"
+    old "Whew. Here goes! Chomp!{#ch22_ha_015}"
     new "ハルナ：ふぅ。せーの！はぐっ……！"
 
-    old "Th-That's an incredible sound!{#ch22_k_034}"
+    old "Wh-What a crunch!{#ch22_k_034}"
     new "キュルケ：す、凄い音がしてるわよ？"
 
-    old "That's mine cabbage.{#ch22_si_042}"
+    old "That's mineshaft cabbage.{#ch22_si_042}"
     new "シエスタ：それは、鉱山キャベツです。"
 
-    old "Mng mng… Mnguuu~~!!{#ch22_ha_016}"
+    old "Mmph, mmph… Mmmph!!{#ch22_ha_016}"
     new "ハルナ：んぐんぐ……んぐぅ～～！！"
 
-    old "Haruna, are you all right!?{#ch22_si_043}"
+    old "Haruna-san, are you all right?!{#ch22_si_043}"
     new "シエスタ：ハルナさん、大丈夫ですかっ！？"
 
     old "C-Can you even eat this?{#ch22_s_104}"
@@ -15224,13 +15224,13 @@ translate japanese strings:
     old "It's highly nutritious and very healthy, isn't it. And the appearance is unusual, too.{#ch22_c_013}"
     new "コルベール：栄養価も高く、とてもヘルシーな逸品ですね。それに見た目も珍しい。"
 
-    old "Colbert-sen and Headmaster Osmond are eating it properly. Fearsome, this fantasy world.{#ch22_s_109}"
+    old "Professor Colbert and Headmaster Osmond are eating it like it's nothing… This fantasy world is terrifying.{#ch22_s_109}"
     new "（コルベール先生と、オスマン学院長はちゃんと食べてる。おそるべし、ファンタジー世界）"
 
     old "Well then, shall we move on to the next tasting?{#ch22_o_010}"
     new "オスマン：では、そろそろ次の品評といきますかな？"
 
-    old "Next is Miss Valliere's dish.{#ch22_c_014}"
+    old "Next up is Miss Vallière's dish.{#ch22_c_014}"
     new "コルベール：次は、ミス・ヴァリエールの料理ですね。"
 
     old "Oh, stew, is it?{#ch22_o_011}"
@@ -15242,10 +15242,10 @@ translate japanese strings:
     old "It looks pretty decent, doesn't it?{#ch22_s_110}"
     new "サイト：見た目は結構まともじゃないか？"
 
-    old "It's not just the look! Hurry up and eat it, why don't you?{#ch22_l_037}"
+    old "It tastes good, too! Go on, try it!{#ch22_l_037}"
     new "ルイズ：見た目だけじゃないわよっ！！さぁ、早く食べてごらんなさい？"
 
-    old "Let's see… *gulp*… Mng mng…{#ch22_s_111}"
+    old "Let's see… Mmph… Mm, mm…{#ch22_s_111}"
     new "サイト：どれどれ……はぐっ……んぐんぐっ……。"
 
     old "Oh! Th-This is!?{#ch22_s_112}"
@@ -15272,10 +15272,10 @@ translate japanese strings:
     old "Eh… Sweet?"
     new "ルイズ：えっ……甘い？"
 
-    old "For Kirche this is her sworn enemy's cooking. Why don't you check it with your own tongue?{#ch22_s_116}"
+    old "Kirche, your archrival made this. Why not taste it for yourself?{#ch22_s_116}"
     new "サイト：キュルケにとっては、宿敵の料理じゃないか。自分の舌で確かめてみたらどうなのさ？"
 
-    old "True enough… Well then, I'll have some. *gulp*… Mm mm…{#ch22_k_035}"
+    old "Good point… Well, here goes. Mmph… Mmm…{#ch22_k_035}"
     new "キュルケ：それもそうね……。それじゃあ、いただくわ。はぐっ……んうんうっ……。"
 
     old "Kirche, are you all right? You're not going to scream suddenly, are you?{#ch22_s_117}"
@@ -15284,7 +15284,7 @@ translate japanese strings:
     old "What's that supposed to mean!?{#ch22_l_042}"
     new "ルイズ：どーいう意味よ、それ！？"
 
-    old "Mm hmm… A very Valliere-like taste. How old are you this year? Making a stew like this… heh heh!{#ch22_k_036}"
+    old "Hehe… This has Vallière written all over it. How old are you, making stew like this? Hehehe!{#ch22_k_036}"
     new "キュルケ：んふっ……実にヴァリエールらしい味だわ。あなた今年で年はいくつ？こんなシチューを作ってるなんて、くすくすっ！"
 
     old "What was that!?{#ch22_l_043}"
@@ -15300,7 +15300,7 @@ translate japanese strings:
     old "What is it?{#ch22_l_045}"
     new "ルイズ：何よ。"
 
-    old "Did you taste it properly?{#ch22_s_119}"
+    old "Did you even taste it?{#ch22_s_119}"
     new "サイト：お前、ちゃんと味見したか？"
 
     old "Hah!? Why should I have to taste my own cooking!?{#ch22_l_046}"
@@ -15309,7 +15309,7 @@ translate japanese strings:
     old "Tasting what I cook is your job as my familiar, isn't it?{#ch22_l_047}"
     new "ルイズ：わたしが作る料理の味見は、使い魔であるあんたの役目でしょ？"
 
-    old "Because you were playing judge, I couldn't tell how it tasted!{#ch22_l_048}"
+    old "You were too busy playing judge to tell me if I'd seasoned it right!{#ch22_l_048}"
     new "ルイズ：サイトが審査員なんてやってるから、味の加減が分からなかったのよっ！"
 
     old "Just as I thought.{#ch22_s_120}"
@@ -15321,7 +15321,7 @@ translate japanese strings:
     old "W-What's wrong, Siesta?{#ch22_l_049}"
     new "ルイズ：ど、どうしたの、シエスタ？"
 
-    old "Miss Valliere… Um, does this have honey in it? It's often used as a secret ingredient…{#ch22_si_045}"
+    old "Miss Vallière… Um, did you put honey in this? People often add a little to bring out the flavor…{#ch22_si_045}"
     new "シエスタ：ミス・ヴァリエール……、その、これ、ハチミツ入ってませんか？隠し味によく入れますけど……。"
 
     old "Yes… It was in the book. So that's why…{#ch22_l_050}"
@@ -15342,7 +15342,7 @@ translate japanese strings:
     old "Honestly… You should taste it first.{#ch22_s_122}"
     new "サイト：まったく……まずは味見しろ。"
 
-    old "Shut up, honestly. Don't you men nag me! Eat what your mistress gives you without complaint!?{#ch22_l_052}"
+    old "Oh, quit nagging! Be a man and eat what your mistress serves you without complaining!{#ch22_l_052}"
     new "ルイズ：うるっさいわねぇ、ホントに。男がゴチャゴチャ言わないのっ！ご主人様が出した物は、黙って食べなさいっ！？"
 
     old "Heh heh. With this seasoning, I'd say a small child would enjoy it more than us.{#ch22_o_012}"
@@ -15357,7 +15357,7 @@ translate japanese strings:
     old "Well then, Siesta's dish is next.{#ch22_c_016}"
     new "コルベール：それでは、シエスタの料理ですね。"
 
-    old "Judging by what's been served so far, none of you know anything at all!!{#ch22_si_047}"
+    old "Having tasted the dishes so far, I can tell you one thing. None of you understand the first thing about cooking!{#ch22_si_047}"
     new "シエスタ：これまで発表された料理を食べた限りでは、みなさんは、何も分かっていませんっ！！"
 
     old "Oh!?{#ch22_s_124}"
@@ -15366,10 +15366,10 @@ translate japanese strings:
     old "When you cook, you must think about the person who'll eat it!{#ch22_si_048}"
     new "シエスタ：お料理を作るときは、食べてくれる人の事を考えて作らなくてはダメなんです！"
 
-    old "From the moment a cook enters the kitchen, they must never forget their love for the one eating their food!{#ch22_si_049}"
+    old "The moment you step into the kitchen, you have to remember how much you care about the person you're cooking for!{#ch22_si_049}"
     new "シエスタ：料理人は調理場に立った時から、食べてくれる人への愛情を、忘れてはいけませんっ！"
 
-    old "As expected of Siesta. Well said.{#ch22_s_125}"
+    old "That's Siesta for you. Well said!{#ch22_s_125}"
     new "サイト：さすがシエスタ。いいこと言う。"
 
     old "Actually, Marto-san said that.{#ch22_si_050}"
@@ -15378,10 +15378,10 @@ translate japanese strings:
     old "Just repeating him, were you?{#ch22_s_126}"
     new "サイト：受け売りかいっ。"
 
-    old "Now, everyone, please eat. This is a special stew passed down from my great-great-grandfather!{#ch22_si_051}"
+    old "Please help yourselves, everyone! It's a special stew my great-grandfather taught me to make!{#ch22_si_051}"
     new "シエスタ：さあ、みなさん召し上がってください。わたしのひいおじいちゃん直伝の、特製シチューですっ！"
 
-    old "Even though Louise made stew, you two serve the same thing… She must be pretty confident, that girl, don't you think?{#ch22_m_002}"
+    old "Louise just served us stew, and now this girl brings out the same thing… She must be awfully confident, don't you think?{#ch22_m_002}"
     new "モンモランシー：ルイズがシチューを作ったっていうのに、そろって同じものを出すなんて……。よほど自信があるのかしらね、あの娘？"
 
     old "Well. Let's enjoy it thoroughly, Montmorency.{#ch22_g_002}"
@@ -15399,7 +15399,7 @@ translate japanese strings:
     old "This is! Could it be…{#ch22_ha_021}"
     new "ハルナ：これって！まさか……。"
 
-    old "Both you and Haruna-san know this dish, don't you?{#ch22_si_053}"
+    old "Saito-san, Haruna-san, you both know this dish, don't you?{#ch22_si_053}"
     new "シエスタ：サイトさんもハルナさんもこの料理をご存じですよね。"
 
     old "This is curry!! It's a dish from the world we lived in!!{#ch22_s_129}"
@@ -15408,7 +15408,7 @@ translate japanese strings:
     old "Hehe… Eat plenty, okay!{#ch22_si_054}"
     new "シエスタ：くすっ……。いっぱい食べてくださいねっ！"
 
-    old "Ah, I'm eating! *gulp*, *chew chew*…{#ch22_s_130}"
+    old "All right, here goes! Mmph… Mmm…{#ch22_s_130}"
     new "サイト：ああっ、いただきます！はぐっ、むぐむぐっ……。"
 
     old "To think curry would show up here of all places…{#ch22_s_131}"
@@ -15417,19 +15417,19 @@ translate japanese strings:
     old "A dish unique to our world showing up in a place like this—it's kind of amazing, isn't it?{#ch22_s_132}"
     new "サイト：こんな所で俺達の世界特有の料理が出てくるなんて、何だかすげえよなぁ。"
 
-    old "Truly, isn't it. I'm a little grateful to my great-great-grandfather.{#ch22_si_055}"
+    old "It really is. I suppose I owe my great-grandfather a little thank-you.{#ch22_si_055}"
     new "シエスタ：ホントに、そうですね。ひいおじいちゃんにちょっぴり感謝です。"
 
-    old "Thanks to him, Saito-san was so happy…{#ch22_si_056}"
+    old "He's the reason I got to see you so happy, Saito-san…{#ch22_si_056}"
     new "シエスタ：おかげで、サイトさんが、とっても喜んでくれましたから……。"
 
-    old "If I'd known such a wonderful dish was waiting, Louise's cooking wouldn't have stood a chance!!{#ch22_s_133}"
+    old "With a treat like this waiting for me, Louise never stood a chance, no matter how good her cooking was!{#ch22_s_133}"
     new "サイト：こんなにうれしい料理が待っていたのなら、ルイズがどんなうまいものを作ったところで、勝ち目はなかったさっ！！"
 
-    old "Oh, you certainly do talk. I suppose my stew was just sweet, childish stew, was it!?{#ch22_l_053}"
+    old "Oh, thanks a lot! I know, my stew's so sweet it's only fit for little kids!{#ch22_l_053}"
     new "ルイズ：あら、随分と言ってくれるじゃないの？どうせわたしの作ったシチューは、甘々のお子様シチューよっ！"
 
-    old "Honestly! I'm never cooking for Saito again!{#ch22_l_054}"
+    old "That's it! I'm never cooking for you again, Saito!{#ch22_l_054}"
     new "ルイズ：もう、サイトになんか絶対に料理を作ってあげないんだからっ！"
 
     old "Hey, Siesta. Teach Louise how to make curry later, would you?{#ch22_s_134}"
@@ -15444,7 +15444,7 @@ translate japanese strings:
     old "See, curry and stew are cooked the same way up to a point, right? So I thought maybe Louise could make it, too.{#ch22_s_135}"
     new "サイト：ほら、カレーとシチューって途中まで調理方法が一緒だろ？だったら、ルイズにも作れるかなぁって思って。"
 
-    old "Besides, I want everyone to know the food of my country.{#ch22_s_136}"
+    old "Besides, I'd love everyone to try the food we make back home.{#ch22_s_136}"
     new "サイト：それに、俺の国の料理、みんなに知ってもらいたいしさ。"
 
     old "Yes! That's right.{#ch22_si_058}"
@@ -15453,7 +15453,7 @@ translate japanese strings:
     old "Thanks, Siesta. If I feel like eating it again, you'll treat us, right?{#ch22_s_137}"
     new "サイト：ありがとう、シエスタ。また食べたくなったらさ、俺達にご馳走してくれるかい？"
 
-    old "Eh? Of course! Just say the word anytime.{#ch22_si_059}"
+    old "Of course! Just let me know whenever you like!{#ch22_si_059}"
     new "シエスタ：ええっ、もちろん！いつでも言ってくださいね。"
 
     old "Got it.{#ch22_s_138}"
@@ -15462,22 +15462,22 @@ translate japanese strings:
     old "Muuuu… Something just doesn't sit right with me.{#ch22_l_056}"
     new "ルイズ：むうううううっ……。なんかスッキリいかないわぁ。"
 
-    old "Hmm, a truly wonderful dish that puts itself in the eater's place, isn't it.{#ch22_c_017}"
+    old "Now that's a wonderful dish. You can tell she had the person she was cooking for in mind.{#ch22_c_017}"
     new "コルベール：うーむ、食べる人の立場に立った、実に、素晴らしい料理ですね。"
 
-    old "I'll never forget the impression this curry made, I think… Not until I die.{#ch22_s_139}"
+    old "I don't think I'll ever forget how I felt tasting that curry…{#ch22_s_139}"
     new "（このカレーの感動は、きっと死ぬまで忘れる事はないだろうなぁ……）"
 
-    old "Well then, last is Miss Tabitha's dish.{#ch22_c_018}"
+    old "And finally, Miss Tabitha's dish.{#ch22_c_018}"
     new "コルベール：それでは最後に、ミス・タバサの料理です。"
 
     old "Hey hey, Tabitha. Just what did you make?{#ch22_k_038}"
     new "キュルケ：ねぇねぇタバサ。結局、あなた何を作ったの？"
 
-    old "Second fermentation.{#ch22_t_008}"
+    old "Second proof.{#ch22_t_008}"
     new "タバサ：２次発酵。"
 
-    old "Second fermentation? What's that? What kind of dish?{#ch22_l_057}"
+    old "Second proof? What's that? What kind of dish is it?{#ch22_l_057}"
     new "ルイズ：ニジハッコウ？何それ？どんな料理？"
 
     old "Could it be…!{#ch22_ha_022}"
@@ -15489,86 +15489,86 @@ translate japanese strings:
     old "My, my, it's bread!{#ch22_o_013}"
     new "オスマン：ほほう、パンじゃの！"
 
-    old "Mm, the smell of fresh-baked bread! Let me have one right away!{#ch22_k_039}"
+    old "Mmm, I love the smell of freshly baked bread! Mind if I try one?{#ch22_k_039}"
     new "キュルケ：んー、焼きたてのいい香り！さっそくひとつ、いただこうかしら？"
 
     old "This is… This bread is…!{#ch22_s_140}"
     new "サイト：これはっ……。このパンはっ！"
 
-    old "I knew it! This is a copy bread, isn't it!!{#ch22_ha_023}"
+    old "I knew it! Aren't these koppepan rolls?!{#ch22_ha_023}"
     new "ハルナ：やっぱり！これ、コッペパンじゃないのっ！！"
 
-    old "Copy bread?{#ch22_g_003}"
+    old "Koppepan?{#ch22_g_003}"
     new "ギーシュ：コッペパン？"
 
-    old "If she knows this strange bread, then that must be it—this is bread from another world, right?{#ch22_g_004}"
+    old "If she recognizes this curious bread, does that mean it comes from another world?{#ch22_g_004}"
     new "ギーシュ：この奇妙なパンのことを彼女が知っているということは、あれかい？これは異世界に存在するパンだってことかい？"
 
-    old "Ah, that's right!! I never paid attention to the name, but I always ate it. Come to think of it, it's called a copy bread, this is!{#ch22_s_141}"
+    old "That's right! I ate them all the time without thinking about the name. Now I remember. Koppepan!{#ch22_s_141}"
     new "サイト：ああっ、そうだよっ！！名前も気にしないで、いつも食ってたけど。そういえばコッペパンって名前だ、こいつはっ。"
 
-    old "In our world, it's an everyday bread you can get anywhere.{#ch22_ha_024}"
+    old "You can get these rolls anywhere in our world.{#ch22_ha_024}"
     new "ハルナ：私達の世界では、ごく当たり前に手に入るパンなんです。"
 
-    old "Amazing, aren't you, Tabitha! How did you find out about this bread?{#ch22_k_040}"
+    old "That's amazing, Tabitha! How did you find out about these rolls?{#ch22_k_040}"
     new "キュルケ：すごいじゃない、タバサっ！このパンの事、どうやって調べたの？"
 
 
-    old "Let's leave the details for later and all eat already!{#ch22_s_142}"
+    old "We can talk about that later. Come on, everyone, dig in!{#ch22_s_142}"
     new "サイト：細かいことは取りあえず置いておいてさ、早くみんなで食べようぜっ！"
 
-    old "Look, Siesta, you eat some, too!!{#ch22_s_143}"
+    old "Here, Siesta, try one too!{#ch22_s_143}"
     new "サイト：ほら、シエスタも食べてごらんよっ！！"
 
     old "Ah… Yes! Then I'll have one.{#ch22_si_060}"
     new "シエスタ：あっ……はいっ！それじゃあひとつ、いただきますっ。"
 
-    old "My, my. It's baked all over yet isn't crispy at all, is it?{#ch22_c_019}"
+    old "How interesting. It's baked all the way through, yet there's no hard crust at all.{#ch22_c_019}"
     new "コルベール：ほうほう、全体的に焼けているにもかかわらず、まったくパリパリになっていませんねぇ。"
 
     old "And it smells of milk… And it's soft.{#ch22_l_058}"
     new "ルイズ：なんだかそれにミルクの香りがするわ……。柔らかいし。"
 
-    old "Contrary to its appearance, it's so juicy, with a faint sweetness spreading in the mouth… Ah, what a sinful bread!{#ch22_g_005}"
+    old "You'd never guess how moist it is just by looking at it. And that delicate sweetness that fills your mouth… Ah, what a sinful temptation!{#ch22_g_005}"
     new "ギーシュ：見た目とは裏腹になんともみずみずしくてほのかな甘みが口の中に広がる……。ああ、なんて罪なパンなんだろう！"
 
     old "This is the bread Saito-san eats in his world…{#ch22_si_061}"
     new "シエスタ：これが、サイトさんの世界で食べてるパン……。"
 
-    old "Munch munch… Ah, yeah. It's so nostalgic I could cry.{#ch22_s_144}"
+    old "Mmm… Yeah. Tastes just like home. I could cry…{#ch22_s_144}"
     new "サイト：はぐはぐっ。……ああ、そうさ。懐かしくて涙が出てくらぁ。"
 
     old "How is it, Siesta? Tasty, right?{#ch22_s_145}"
     new "サイト：どうだシエスタ、うまいだろ？"
 
-    old "Munch munch. It really is delicious!{#ch22_si_062}"
+    old "Mmm… It really is delicious!{#ch22_si_062}"
     new "シエスタ：あむあむっ。本当に、おいしいですねっ。"
 
-    old "Just chewing it like this is so sweet, I can't help smiling…{#ch22_si_063}"
+    old "The longer I chew, the sweeter it gets. I can't help smiling!{#ch22_si_063}"
     new "シエスタ：こうして噛んでるだけでとても甘くて、何だか自然とほほえんできちゃいますっ。"
 
     old "Ha ha, well, that's good.{#ch22_s_146}"
     new "サイト：ははっ、そりゃあいいや。"
 
-    old "I've eaten it since I was a kid.{#ch22_s_147}"
+    old "I used to eat these all the time as a kid.{#ch22_s_147}"
     new "サイト：ガキの頃からよく食べていたよ。"
 
-    old "It's good just like this, and if you make a slit and put jam in it, it's delicious again.{#ch22_s_148}"
+    old "They're good plain, but try splitting one open and putting some jam inside. That's delicious, too.{#ch22_s_148}"
     new "サイト：こうして、そのまま食べてもおいしいし。パンに切れ目を入れて、そこにジャムとかを挟むと、またうまいんだ。"
 
     old "That sounds delicious!{#ch22_si_064}"
     new "シエスタ：それはおいしそうですねっ！"
 
-    old "Back then it came with school lunches, and I often left it uneaten. Now I think about it, what a waste.{#ch22_s_149}"
+    old "We used to get them with our school lunches. Half the time I didn't even touch mine. What a waste…{#ch22_s_149}"
     new "サイト：昔は、給食にでてきてさ、よく残したりしたっけな。今思うと、もったいないことしてたな。"
 
     old "School lunch?{#ch22_si_065}"
     new "シエスタ：キュウショク？"
 
-    old "Um, it's like a meal they serve at school.{#ch22_s_150}"
+    old "It's the meal they serve you at school.{#ch22_s_150}"
     new "サイト：えーと、学校で出る食事みたいなものなんだよ。"
 
-    old "To think it tastes this good now… I suppose it's the taste of memories, after all…{#ch22_s_151}"
+    old "I never knew they could taste this good… Maybe it's all the memories they bring back…{#ch22_s_151}"
     new "サイト：こんなに美味しく感じるなんてなぁ……。やっぱり、思い出の味だからかな……。"
 
     old "Saito-san…{#ch22_si_066}"
@@ -15586,25 +15586,25 @@ translate japanese strings:
     old "Hmm, yes…{#ch22_o_015}"
     new "オスマン：そうじゃな……。"
 
-    old "Today was a good opportunity to learn the importance of 'sincerity' through home cooking.{#ch22_o_016}"
+    old "Today we've learned just how much it matters to put your heart into your cooking.{#ch22_o_016}"
     new "オスマン：今日は手料理を通じて、“まごころ”の大切さを学ぶよい機会であった。"
 
     old "Whatever the purpose, it was wonderful that you all cooked wholeheartedly for Saito-kun, our guest of honor.{#ch22_o_017}"
     new "オスマン：目的はどうあれ、今回の主賓であるサイトくんを思い、一生懸命料理を仕上げたことは、素晴らしいことじゃ。"
 
-    old "The five young people who competed today are all winners—no, I wouldn't be overstating it.{#ch22_o_018}"
+    old "I think it's fair to say that all five of today's contestants are winners.{#ch22_o_018}"
     new "オスマン：このたび腕を競い合った５人の若人は、等しく勝利者である……、と言っても過言ではないじゃろう。"
 
-    old "Begging your pardon, Old Osmond. Such an ambiguous result doesn't satisfy me. I think it's important to make things clear-cut.{#ch22_k_041}"
+    old "With all due respect, Old Osmond, that won't do. We need a clear winner.{#ch22_k_041}"
     new "キュルケ：失礼ながら、オールド・オスマン。そのような曖昧な結果では納得いきませんわ。はっきり白黒つけることが大切だと思いますの。"
 
     old "Hmm.{#ch22_o_019}"
     new "オスマン：ふうむ。"
 
-    old "Then how about this: let the judges vote for the dish they found delicious, and decide the winner by that?{#ch22_c_021}"
+    old "Then why don't we have each judge vote for their favorite dish and let the votes decide?{#ch22_c_021}"
     new "コルベール：では、審査員で、美味しかった料理に投票していただきましょう。その結果で優勝を決めるというのはいかがです？"
 
-    old "Yes. Deciding a winner is fine.{#ch22_o_020}"
+    old "Very well. We can at least award first place.{#ch22_o_020}"
     new "オスマン：そうじゃな。優勝くらいは決めてもよかろう。"
 
     old "The count is complete. I'll announce the results.{#ch22_c_022}"
@@ -49108,3 +49108,30 @@ translate japanese strings:
 
     old "S-Scouted for what?{#p1n_10408}"
     new "サイト：ス、スカウトって、なんの？"
+
+    old "Yes, ma'am…{#p1o_11761}"
+    new "サイト：はーい。"
+
+    old "Yeees…{#p1o_11878}"
+    new "サイト：はーい。"
+
+    old "Well, by that logic… I've been living off the academy one way or another ever since Louise summoned me.{#p1o_11816}"
+    new "サイト：そんなこといったら、俺なんかルイズに召喚されて以来、なんだかんだでずっとこの学院のお世話になってるんだけど。"
+
+    old "And we're not exactly strangers… So maybe you could find work at the academy or something…{#p1o_11819}"
+    new "サイト：それに、お互いのことを知らない間柄でもないんだしさ……。だから、学院で働くとかすれば……。"
+
+    old "The thing is, Hiraga-kun… I've been scouted.{#p1o_11820}"
+    new "ハルナ：あのね、平賀くん……。私、スカウトされちゃったんだ。"
+
+    old "S-Scouted for what?{#p1o_11821}"
+    new "サイト：ス、スカウトって、なんの？"
+
+    old "With a troupe. A theater troupe!{#p1o_11822}"
+    new "ハルナ：劇団よ、劇団。"
+
+    old "But if you join them, you might end up performing in other towns too, right?{#p1o_11826}"
+    new "サイト：でもさ、劇団の世話になるってことは、他の街への公演に出ることだってあるんだよな？"
+
+    old "Yeah. I probably won't get to see you as often, Hiraga-kun.{#p1o_11827}"
+    new "ハルナ：うん、そうだね。平賀くんとは会うことが少なくなっちゃいそうだけどね。"

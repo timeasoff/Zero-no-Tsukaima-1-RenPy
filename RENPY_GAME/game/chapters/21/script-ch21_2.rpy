@@ -25,13 +25,13 @@ label ch21_2_scene_780:
     # サイト：なんかこう、気が付くとボーッとしてるん
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch21_s_056"
-    s "Somehow, you just kind of zone out, don't you?{#ch21_s_056}"
+    s "Every time I look at her, she's staring off into space.{#ch21_s_056}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ひょっとして、俺達にも相談できないような
     $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch21_s_057"
-    s "Could she be carrying some trouble she can't even confide in us about?{#ch21_s_057}"
+    s "Maybe something's troubling her that she can't even talk to us about?{#ch21_s_057}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -81,26 +81,26 @@ label ch21_2_scene_780:
     # サイト：ちょっと待てよ。
     $ show_sprites(("k 4", "s 1 angry"))
     voice "ch21_s_060"
-    s "Hold on. Why is my name coming up here!?{#ch21_s_060}"
+    s "Wait a minute. How did I get dragged into this?!{#ch21_s_060}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：シエスタの恋って言ったらあんたが
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch21_l_035"
-    l "If we're talking about Siesta's love, you're obviously the cause, right!{#ch21_l_035}"
+    l "If Siesta's in love, it's obviously with you!{#ch21_l_035}"
 
     # [SPRITE   lay1     image=+339, level=156, dir=2A]
     # ルイズ：あんたが女の子に対して思わせぶりな
     $ show_sprites(("l 3 angry", "s 1 angry"))
     voice "ch21_l_036"
-    l "It's your fault for acting suggestively toward every girl you see!{#ch21_l_036}"
+    l "It's your own fault for leading girls on all the time!{#ch21_l_036}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：そもそも、わたしの使い魔のくせに、
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch21_l_037"
-    l "What's more, as my familiar, laying hands on other girls is unthinkable!!{#ch21_l_037}"
+    l "And you're my familiar! You've got no business chasing other girls!{#ch21_l_037}"
 
     # [SPRITE   lay5     image=+396, level=157, dir=1A]
     # サイト：落ち着けぇ！！
@@ -110,7 +110,7 @@ label ch21_2_scene_780:
 
     # ルイズ：その根性、たたき直してやるんだから！！  [voice 6577]
     voice "ch21_l_038"
-    l "I'll beat that stubbornness right out of you!!{#ch21_l_038}"
+    l "I'll knock some sense into you!{#ch21_l_038}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -169,7 +169,7 @@ label ch21_2_scene_780:
     # タバサ：一時中断。  [voice 15629]
     $ show_sprites(("t 1",))
     voice "ch21_t_004"
-    t "Temporary suspension.{#ch21_t_004}"
+    t "Meeting adjourned.{#ch21_t_004}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -202,7 +202,7 @@ label ch21_2_scene_781:
 
     # ハルナ：つまり、シエスタさんは演劇を通じて、
     voice "ch21_ha_004"
-    ha "So you're saying that through the play, Siesta confessed to Hiraga-kun—even if it was a role— and developed feelings for him?{#ch21_ha_004}"
+    ha "So even though Siesta was only playing a part, could telling Hiraga-kun she loved him have made her fall for him for real?{#ch21_ha_004}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay7     hide]
@@ -216,14 +216,14 @@ label ch21_2_scene_781:
     # サイト：それに、告白って言ってもあくまで
     $ show_sprites(("s 1",))
     voice "ch21_s_064"
-    s "And even if she did 'confess,' that was just inside the play, right? Haruna, you're going too far.{#ch21_s_064}"
+    s "Besides, that confession was part of the play! You're jumping to conclusions, Haruna.{#ch21_s_064}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：じー。  [voice 6578]
     $ show_sprites(("l 1", "s 1"))
     voice "ch21_l_039"
-    l "…{#ch21_l_039}"
+    l "{i}(Stares.){/i}{#ch21_l_039}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：え？  [voice 12052]
@@ -236,7 +236,7 @@ label ch21_2_scene_781:
     # ハルナ：じー。  [voice 2389]
     $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch21_ha_005"
-    ha "…{#ch21_ha_005}"
+    ha "{i}(Stares.){/i}{#ch21_ha_005}"
 
     # サイト：え？  [voice 12053]
     voice "ch21_s_066"
@@ -247,7 +247,7 @@ label ch21_2_scene_781:
     # タバサ：じー。  [voice 15630]
     $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch21_t_005"
-    t "…{#ch21_t_005}"
+    t "{i}(Stares.){/i}{#ch21_t_005}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：え？  [voice 12054]
@@ -268,7 +268,7 @@ label ch21_2_scene_781:
     # ルイズ：誰があんたの恋人ですって？
     $ show_sprites(("l 1 angry", "k 1 angry"))
     voice "ch21_l_040"
-    l "Who said he's your lover? My familiar can do what he likes, but I absolutely refuse to hand him over to you, even if it kills me!{#ch21_l_040}"
+    l "Who says he's your sweetheart? My familiar can do as he pleases, but I'll die before I hand him over to you!{#ch21_l_040}"
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：あらぁ？
@@ -280,13 +280,13 @@ label ch21_2_scene_781:
     # ルイズ：なっ！？
     $ show_sprites(("l 3 shy", "k 4 happy"))
     voice "ch21_l_041"
-    l "Wha—! What are you suddenly saying, Kirche! And with a commoner like Saito…!{#ch21_l_041}"
+    l "Wha—?! Wh-What's gotten into you, Kirche?! Why would I ever fall for a commoner like Saito?!{#ch21_l_041}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：なら、別にあたしがもらってもいいじゃない。  [voice 3389]
     $ show_sprites(("l 3 shy", "k 1"))
     voice "ch21_k_012"
-    k "Then I don't mind taking him myself.{#ch21_k_012}"
+    k "Then you won't mind if I take him, will you?{#ch21_k_012}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：うー。  [voice 6581]
@@ -298,13 +298,13 @@ label ch21_2_scene_781:
     # キュルケ：ちょうどいいわ。
     $ show_sprites(("l 1 sad", "k 1 happy"))
     voice "ch21_k_013"
-    k "Perfect. Let's have a real contest over who's worthy of darling, shall we?{#ch21_k_013}"
+    k "Perfect timing. Why don't we settle once and for all which of us deserves my darling?{#ch21_k_013}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：望むところよ、キュルケ。
     $ show_sprites(("l 3 angry", "k 1 happy"))
     voice "ch21_l_043"
-    l "Gladly, Kirche. On the name of La Valliere, I will never give you Saito!{#ch21_l_043}"
+    l "You're on, Kirche! On the honor of House La Vallière, I'll never let you have Saito!{#ch21_l_043}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     hide]
@@ -312,7 +312,7 @@ label ch21_2_scene_781:
     # サイト：おまえら、何を勝手に血走ってるんだよ？
     $ show_sprites(("s 1 sad",))
     voice "ch21_s_068"
-    s "You two, why are you getting so bloodshot over this? Hey—take a look at your faces in a mirror sometime.{#ch21_s_068}"
+    s "Why are you two getting so worked up? Just look at yourselves in the mirror right now!{#ch21_s_068}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
@@ -387,13 +387,13 @@ label ch21_2_scene_781:
     # ルイズ：望むところよ、絶対に後悔させてあげるから。  [voice 6583]
     $ show_sprites(("l 3", "k 1"))
     voice "ch21_l_044"
-    l "Gladly. I'll make you regret it, absolutely.{#ch21_l_044}"
+    l "Bring it on. I'll make you regret this!{#ch21_l_044}"
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：その言葉、忘れないことね。
     $ show_sprites(("l 3", "k 4 happy"))
     voice "ch21_k_016"
-    k "I won't forget those words. Heh heh, things are getting fun.{#ch21_k_016}"
+    k "You'd better remember those words. Hehe, now it's getting fun.{#ch21_k_016}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -437,7 +437,7 @@ label ch21_2_scene_782:
     # キュルケ：そうねぇ……ダーリンが、
     $ show_sprites(("k 4", "s 3 sad"))
     voice "ch21_k_017"
-    k "Hmm… I might consider it, if darling agrees to live with me from now on, forever?{#ch21_k_017}"
+    k "Hmm… I might consider it if you agree to move in with me for good, darling.{#ch21_k_017}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：そ、そんなぁ！！
@@ -450,7 +450,7 @@ label ch21_2_scene_782:
     # ルイズ：あら、安心なさい。
     $ show_sprites(("l 3", "s 1 sad"))
     voice "ch21_l_045"
-    l "Oh, don't worry. I've reserved the empty lot behind the academy building as your eternal resting place.{#ch21_l_045}"
+    l "Oh, don't worry. I'll save you a spot in the vacant lot behind the academy for your eternal rest.{#ch21_l_045}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -488,7 +488,7 @@ label ch21_2_scene_783:
     # ルイズ：ツェルプストー家からふっかけてきたのよ？
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch21_l_047"
-    l "Zerbst picked a fight with us, didn't she? I have to answer with victory!{#ch21_l_047}"
+    l "House Zerbst challenged me! I have to win!{#ch21_l_047}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなぁ、別に気にすることはないじゃないか。  [voice 12064]
@@ -598,7 +598,7 @@ label ch21_2_scene_786:
     # キュルケ：ふふっ、シエスタ？
     $ show_sprites(("si 1", "k 4"))
     voice "ch21_k_019"
-    k "Heh heh, Siesta? Bet Saito against us and fight us fair and square!{#ch21_k_019}"
+    k "Hehe, Siesta, we challenge you to a fair fight! The prize is Saito!{#ch21_k_019}"
 
     # [SPRITE   lay2     image=+526, level=160, dir=2A]
     # シエスタ：はいっ！？
@@ -630,7 +630,7 @@ label ch21_2_scene_786:
     # サイト：どういうわけか、ここにいるみんなが、
     $ show_sprites(("si 1", "s 3 sad"))
     voice "ch21_s_081"
-    s "For some reason, everyone here wants to bet me and compete with Siesta…{#ch21_s_081}"
+    s "Somehow they all got it into their heads to challenge you to a contest, with me as the prize…{#ch21_s_081}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：俺は止めたんだけど……。  [voice 12068]
@@ -653,32 +653,32 @@ label ch21_2_scene_786:
     # シエスタ：分かりました。
     $ show_sprites(("si 1 angry", "s 1 sad"))
     voice "ch21_si_044"
-    si "All right. If it's over Saito-san, I'll accept that fight.{#ch21_si_044}"
+    si "Very well. If Saito-san is the prize, I accept your challenge.{#ch21_si_044}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：これに勝てば、堂々とサイトさんと
     $ show_sprites(("si 4 happy", "s 1 sad"))
     voice "ch21_si_045"
-    si "If I win this, I can openly flirt with Saito-san, right!{#ch21_si_045}"
+    si "So if I win, I can cuddle up to Saito-san in front of everyone, right?!{#ch21_si_045}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：どうして、そうなるのさ！  [voice 12069]
     $ show_sprites(("si 4 happy", "s 1 angry"))
     voice "ch21_s_083"
-    s "Why would it mean that!?{#ch21_s_083}"
+    s "How did you get that idea?!{#ch21_s_083}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：それで、肝心の勝負の内容は、何にするの？  [voice 6588]
     $ show_sprites(("l 3", "s 1 angry"))
     voice "ch21_l_049"
-    l "So, what's the contest going to be? The important part.{#ch21_l_049}"
+    l "So, the big question. What are we competing at?{#ch21_l_049}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：いや、おまえら淡々と事を進めるなよ。  [voice 12070]
     $ show_sprites(("l 3", "s 3 sad"))
     voice "ch21_s_084"
-    s "No, would you all stop calmly steamrolling ahead with this!{#ch21_s_084}"
+    s "Hey, don't just carry on like this is perfectly normal!{#ch21_s_084}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -711,7 +711,7 @@ label ch21_2_scene_786:
     # キュルケ：決めたわ、勝負は自慢の料理対決よっ！  [voice 3399]
     $ show_sprites(("si 1", "k 4 happy"))
     voice "ch21_k_022"
-    k "It's decided! The contest is a cooking battle of our proudest dishes!{#ch21_k_022}"
+    k "I've got it! A cook-off! Everyone makes her signature dish!{#ch21_k_022}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay6     hide]
@@ -733,7 +733,7 @@ label ch21_2_scene_786:
     # サイト：料理対決って……キュルケ、本気かよっ！  [voice 12071]
     $ show_sprites(("k 1", "s 1 angry"))
     voice "ch21_s_085"
-    s "A cooking battle… Kirche, are you serious!?{#ch21_s_085}"
+    s "A cook-off… Kirche, are you serious?!{#ch21_s_085}"
 
     # キュルケ：もちろん……あたしに二言はないから。  [voice 3400]
     voice "ch21_k_023"
@@ -752,14 +752,14 @@ label ch21_2_scene_786:
     # サイト：料理対決ねえ……。  [voice 12072]
     $ show_sprites(("s 3 sad",))
     voice "ch21_s_086"
-    s "A cooking battle, huh…{#ch21_s_086}"
+    s "A cook-off, huh…{#ch21_s_086}"
 
     menu:
-        "Does stomach medicine exist here?{#ch21_2_c_786_1}":
+        "Do you have anything for an upset stomach here?{#ch21_2_c_786_1}":
             jump ch21_2_scene_787
         "It's Siesta's specialty{#ch21_2_c_786_2}":
             jump ch21_2_scene_788
-        "I'd rather judge swimsuits{#ch21_2_c_786_3}":
+        "I'd rather judge a swimsuit contest{#ch21_2_c_786_3}":
             jump ch21_2_scene_789
 
 label ch21_2_scene_787:
@@ -773,20 +773,20 @@ label ch21_2_scene_787:
     # サイト：なあ、ルイズ。
     $ show_sprites(("s 1",))
     voice "ch21_s_087"
-    s "Say, Louise. Does a stomach medicine exist in this world?{#ch21_s_087}"
+    s "Say, Louise, do you have anything for an upset stomach in this world?{#ch21_s_087}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：イチョウヤク？
     $ show_sprites(("l 1", "s 1"))
     voice "ch21_l_051"
-    l "Icho-yaku? What's that?{#ch21_l_051}"
+    l "An upset stomach? What's that? {#ch21_l_051}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：ああ、変なモノ食ったり、食べ過ぎたりして
     $ show_sprites(("l 1", "s 3"))
     voice "ch21_s_088"
-    s "Ah, it's medicine you take when your stomach's off from eating something strange or too much.{#ch21_s_088}"
+    s "You know, medicine for when your stomach hurts because you ate something strange or ate too much.{#ch21_s_088}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：変なモノ？
@@ -814,14 +814,14 @@ label ch21_2_scene_788:
     # サイト：料理対決なら、シエスタの得意分野だな！  [voice 12076]
     $ show_sprites(("s 1 happy",))
     voice "ch21_s_090"
-    s "If it's a cooking battle, Siesta's specialty, huh!{#ch21_s_090}"
+    s "A cook-off? That's right up Siesta's alley!{#ch21_s_090}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：はいっ！
     $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch21_si_048"
-    si "Yes! I help cook everyone's meals every day, so I'm a little confident!{#ch21_si_048}"
+    si "Yes! I help prepare everyone's meals every day, so I'm fairly confident I can cook!{#ch21_si_048}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
@@ -835,7 +835,7 @@ label ch21_2_scene_788:
     # ルイズ：わ、わたしだってタダじゃ済ませないんだから！  [voice 6592]
     $ show_sprites(("l 1 angry", "k 4 happy"))
     voice "ch21_l_053"
-    l "I-I won't let you win for free, either!{#ch21_l_053}"
+    l "I-I'm not going down without a fight either!{#ch21_l_053}"
     $ tndl(30)
 
     # [SPRITE   lay6     hide]
@@ -858,7 +858,7 @@ label ch21_2_scene_788:
     # シエスタ：なんだか、とってもやる気が出てきましたっ！
     $ show_sprites(("si 4 happy", "ha 1 happy"))
     voice "ch21_si_049"
-    si "I'm getting so motivated! Please look forward to it, Saito-san!!{#ch21_si_049}"
+    si "Now I can't wait to get started! You're in for a treat, Saito-san!{#ch21_si_049}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+392, level=160, dir=1A]

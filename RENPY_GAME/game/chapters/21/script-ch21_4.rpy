@@ -50,14 +50,14 @@ label ch21_4_scene_1493:
     # タバサ：偵察に来たのなら、無駄。  [voice 15473]
     $ show_sprites(("t 1",))
     voice "ch21_t_054"
-    t "If you're here to scout, don't bother.{#ch21_t_054}"
+    t "If you're here to spy, you're wasting your time.{#ch21_t_054}"
 
     # [LAYER    lay0     x=-96, y=0]
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：あ、ばれた？  [voice 9984]
     $ show_sprites(("t 1", "s 3"))
     voice "ch21_s_171"
-    s "Ah, I'm found out?{#ch21_s_171}"
+    s "Oh, you caught me?{#ch21_s_171}"
 
     play sound sfx_0072
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -108,7 +108,7 @@ label ch21_4_scene_1494:
     # サイト：俺はぜんぜん見たくないなぁ～。  [voice 9987]
     $ show_sprites(("t 1", "s 3"))
     voice "ch21_s_176"
-    s "I don't want to see it at all~.{#ch21_s_176}"
+    s "I don't even want to see it…{#ch21_s_176}"
 
     # [LAYER    lay0     image=+588, level=160, dir=1A]
     play sound sfx_0072
@@ -157,7 +157,7 @@ label ch21_4_scene_1495:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（こうなりゃ強行突破だ。
     $ show_sprites(("t 1", "s 1"))
-    th "If that's how it is, I'll go with force. I'll make her show me!{#ch21_s_180}"
+    th "Time for a frontal assault. I'll get a look at it one way or another!{#ch21_s_180}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -175,7 +175,7 @@ label ch21_4_scene_1495:
     # タバサ：ひょい。  [voice 15477]
     $ show_sprites(("s 1 happy", "t 4"))
     voice "ch21_t_060"
-    t "Whoops."
+    t "Missed."
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # [LAYER    lay0     level=156]
@@ -188,7 +188,7 @@ label ch21_4_scene_1495:
     # タバサ：ひょい。  [voice 15478]
     $ show_sprites(("t 1", "s 1 angry"))
     voice "ch21_t_061"
-    t "Whoops."
+    t "Missed."
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：しくしくしく……。  [voice 9993]
@@ -280,7 +280,7 @@ label ch21_4_scene_1497:
     # サイト：廊下に連れ出されるー。  [voice 10000]
     $ show_sprites(None)
     voice "ch21_s_190"
-    s "I'm being dragged into the hallway—!{#ch21_s_190}"
+    s "I'm floating out into the hall!{#ch21_s_190}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -317,7 +317,7 @@ label ch21_4_scene_1498:
     # キュルケ：あ～ら、サイトじゃない。
     $ show_sprites(("k 1", "s 1"))
     voice "ch21_k_029"
-    k "A~h, it's Saito. Heh heh, curious?{#ch21_k_029}"
+    k "Well, hello, Saito. Hehe, curious?{#ch21_k_029}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：まあ、少しは。
@@ -329,7 +329,7 @@ label ch21_4_scene_1498:
     # キュルケ：やだっ、ちょっとサイトったらぁ。
     $ show_sprites(("k 4 happy", "s 3"))
     voice "ch21_k_030"
-    k "No, Saito, seriously—stop peeking!{#ch21_k_030}"
+    k "Oh, Saito! Just where do you think you're looking?!{#ch21_k_030}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：なんだ、ただの草じゃん。
@@ -341,13 +341,13 @@ label ch21_4_scene_1498:
     # キュルケ：ただの草じゃないわ。
     $ show_sprites(("k 1", "s 3 sad"))
     voice "ch21_k_031"
-    k "It's not just grass. These are medicinal herbs Mr. Colbert is growing.{#ch21_k_031}"
+    k "It's not just grass. These are medicinal herbs Professor Colbert is growing.{#ch21_k_031}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：へぇ～。
     $ show_sprites(("k 1", "s 1"))
     voice "ch21_s_195"
-    s "Huh~. So what are you going to do with them?{#ch21_s_195}"
+    s "Huh. So what are you going to do with them?{#ch21_s_195}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：ナイショ。  [voice 3012]
@@ -382,7 +382,7 @@ label ch21_4_scene_1498:
     menu:
         "Gladly!{#ch21_4_c_1498_1}":
             jump ch21_4_scene_1499
-        "That's a little…{#ch21_4_c_1498_2}":
+        "Well, I don't know…{#ch21_4_c_1498_2}":
             jump ch21_4_scene_1500
         "That aside…{#ch21_4_c_1498_3}":
             jump ch21_4_scene_1501
@@ -465,7 +465,7 @@ label ch21_4_scene_1500:
     # サイト：そ、それはちょっと……。  [voice 10009]
     $ show_sprites(("k 4 happy", "s 3 sad"))
     voice "ch21_s_200"
-    s "T-That's a little…{#ch21_s_200}"
+    s "W-Well, I don't know…{#ch21_s_200}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：だめなの？  [voice 3018]
@@ -572,7 +572,7 @@ label ch21_4_scene_1502:
     # キュルケ：じゃあ、当日楽しみにしててね。
     $ show_sprites(("k 1 happy", "s 1"))
     voice "ch21_k_045"
-    k "Well then, look forward to it on the day. I'll make something special for darling!{#ch21_k_045}"
+    k "Just wait till the big day, darling! I'm going to make you something really special!{#ch21_k_045}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あ、ああ。
@@ -589,7 +589,7 @@ label ch21_4_scene_1502:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（高まる期待と不安……。
     $ show_sprites(("s 1 sad",))
-    th "Growing anticipation and anxiety… Will I be all right…{#ch21_s_208}"
+    th "I'm excited and nervous all at once… Am I going to be okay…?{#ch21_s_208}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：（って、薬草のこと聞けてねー！）
@@ -616,7 +616,7 @@ label ch21_4_scene_1503:
     # ルイズ：むぅ。  [voice 5001]
     $ show_sprites(("l 1",))
     voice "ch21_l_064"
-    l "Muu.{#ch21_l_064}"
+    l "Hmph.{#ch21_l_064}"
 
     # サイト：（うわあ……。
     th "Whoa… Louise is in a bad mood.{#ch21_s_210}"
@@ -625,20 +625,20 @@ label ch21_4_scene_1503:
     # ルイズ：サイトっ！！
     $ show_sprites(("l 3 angry",))
     voice "ch21_l_065"
-    l "Saito!! I'll hear your request. Right now, name the dish you want!{#ch21_l_065}"
+    l "Saito! I'll take requests. Tell me your favorite dish, right now!{#ch21_l_065}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：好きな食べ物って言われてもなぁ……。  [voice 10017]
     $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch21_s_211"
-    s "Even if you ask what my favorite food is…{#ch21_s_211}"
+    s "My favorite dish? That's a tough one…{#ch21_s_211}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：もう、ぐずぐずしないでよね。
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch21_l_066"
-    l "Come on, don't dawdle. We'll run out of time for practice, won't we?{#ch21_l_066}"
+    l "Come on, hurry up! I won't have time to practice!{#ch21_l_066}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（って言われても……。
@@ -661,14 +661,14 @@ label ch21_4_scene_1503:
     # サイト：そ、その反応は……。  [voice 10019]
     $ show_sprites(("l 1", "s 1"))
     voice "ch21_s_214"
-    s "T-That reaction…{#ch21_s_214}"
+    s "Th-That look on your face…{#ch21_s_214}"
 
     menu:
-        "Very confident?{#ch21_4_c_1503_1}":
+        "Is it your specialty?{#ch21_4_c_1503_1}":
             jump ch21_4_scene_1504
         "Never made it?{#ch21_4_c_1503_2}":
             jump ch21_4_scene_1505
-        "Don't know stew?{#ch21_4_c_1503_3}":
+        "You don't know what stew is?{#ch21_4_c_1503_3}":
             jump ch21_4_scene_1506
 
 label ch21_4_scene_1504:
@@ -683,13 +683,13 @@ label ch21_4_scene_1504:
     # サイト：もしや、とても自信がある料理だったり！？
     $ show_sprites(("l 1", "s 3"))
     voice "ch21_s_215"
-    s "Could it be you're really confident in it!? Like, 'I'm particular about the cream!' or something!?{#ch21_s_215}"
+    s "Is that your specialty?! Are you going to tell me you're picky even about the cream you use?!{#ch21_s_215}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そっ、そこまででもないけどっ！
     $ show_sprites(("l 3 shy", "s 3"))
     voice "ch21_l_068"
-    l "N-Not that much! B-But, well, yes, it is one of my, um, specialties!{#ch21_l_068}"
+    l "N-Not quite! B-But, well, it is one of the dishes I know how to make!{#ch21_l_068}"
     $ tndl(30)
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -718,7 +718,7 @@ label ch21_4_scene_1505:
     # ルイズ：な、な、ないはずないでしょ！
     $ show_sprites(("l 3 shy", "s 3 sad"))
     voice "ch21_l_069"
-    l "O-Of course I have! I'm practically a chef! You'd be surprised, and I don't care!{#ch21_l_069}"
+    l "O-Of course I have! I'm practically a chef! Just wait till you taste it!{#ch21_l_069}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（絶対ウソだな……）
@@ -753,7 +753,7 @@ label ch21_4_scene_1506:
     # ルイズ：シチューと言ったらこのわたし。
     $ show_sprites(("l 3 shy", "s 3 sad"))
     voice "ch21_l_071"
-    l "If we're talking stew, I'm the one. If you mention me, you mention stew—that's how well I know it!{#ch21_l_071}"
+    l "When people think of stew, they think of me! And when they think of me, they think of stew! That's how well I know it!{#ch21_l_071}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（絶対ありえねー）
@@ -801,16 +801,16 @@ label ch21_4_scene_1507:
     # ルイズ：か、簡単よ。
     $ show_sprites(("l 1 shy", "s 1 sad"))
     voice "ch21_l_074"
-    l "I-It's easy. You just follow the book—put the cut ingredients and seasonings in a pot, right?{#ch21_l_074}"
+    l "I-It's easy! Just chop everything up, put it in a pot and season it like the recipe says, right?{#ch21_l_074}"
 
     # サイト：（頑張れ、俺。
-    th "Hang in there, me. I can do it if I try. I will definitely survive this.{#ch21_s_224}"
+    th "Come on, Saito. You can do this. You're going to survive!{#ch21_s_224}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：何よ！
     $ show_sprites(("l 3 shy", "s 1 sad"))
     voice "ch21_l_075"
-    l "What! Simply being able to eat the food your mistress makes should be thanks enough!{#ch21_l_075}"
+    l "What?! You should be grateful you even get to taste your mistress's cooking!{#ch21_l_075}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -839,7 +839,7 @@ label ch21_4_scene_1508:
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
     # サイト：（あれ、春奈とモンモン？
     $ show_sprites(("m 1", "ha 1"))
-    th "Huh, Haruna and Montmorency? An unusual pair.{#ch21_s_226}"
+    th "Huh, Haruna and Montmon? That's an unusual pair.{#ch21_s_226}"
 
     # モンモランシー：あら、サイトじゃない。
     voice "ch21_m_011"
@@ -850,7 +850,7 @@ label ch21_4_scene_1508:
     # サイト：散歩だよ、散歩。
     $ show_sprites(("m 1", "s 1"))
     voice "ch21_s_227"
-    s "Just a walk, a walk. By the way, what were you two talking about?{#ch21_s_227}"
+    s "I'm just out for a walk. What were you two talking about, anyway?{#ch21_s_227}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -896,7 +896,7 @@ label ch21_4_scene_1509:
     # サイト：だ、だよな。  [voice 10029]
     $ show_sprites(("m 1 angry", "s 1 sad"))
     voice "ch21_s_230"
-    s "R-Right I thought so.{#ch21_s_230}"
+    s "R-Right, that's what I thought.{#ch21_s_230}"
 
     # → next scene 1512
     jump ch21_4_scene_1512
@@ -944,13 +944,13 @@ label ch21_4_scene_1510:
     # モンモランシー：美食家の間で珍重されてるわ。
     $ show_sprites(("m 4", "s 1 sad"))
     voice "ch21_m_014"
-    m "It's prized among gourmets. Since only a small amount can be harvested, it's traded at a high price.{#ch21_m_014}"
+    m "It's a delicacy. Salamander tongues are hard to come by, so they fetch quite a price.{#ch21_m_014}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そうか……。
     $ show_sprites(("m 4", "s 1"))
     voice "ch21_s_234"
-    s "I see… I'll look at Kirche's Flame differently from now on. {#ch21_s_234}"
+    s "I see… I don't think I'll ever look at Flame the same way again.{#ch21_s_234}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
@@ -1015,20 +1015,20 @@ label ch21_4_scene_1511:
     # モンモランシー：鍋でチーズを溶かして、
     $ show_sprites(("m 1 happy", "s 1 happy"))
     voice "ch21_m_017"
-    m "You melt cheese in a pot and eat it by dipping skewers of bread into it. Rare, isn't it?{#ch21_m_017}"
+    m "You melt cheese in a pot, put pieces of bread on skewers and dip them into the cheese. Unusual, isn't it?{#ch21_m_017}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：チーズフォンデュですか。  [voice 10037]
     $ show_sprites(("m 1 happy", "s 3 sad"))
     voice "ch21_s_238"
-    s "Fondue?{#ch21_s_238}"
+    s "Cheese fondue?{#ch21_s_238}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：こっちの世界にもあったのね……。  [voice 1960]
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch21_ha_018"
-    ha "So it existed in this world, too…{#ch21_ha_018}"
+    ha "So they have that here, too…{#ch21_ha_018}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
@@ -1047,24 +1047,24 @@ label ch21_4_scene_1512:
     # モンモランシー：でも、わたしの家ではすべて給仕が
     $ show_sprites(("m 1 sad", "s 1 sad"))
     voice "ch21_m_018"
-    m "But in my house, all the servants handle everything. Even if you call it commoners' local food, it means nothing to me.{#ch21_m_018}"
+    m "But at home the servants take care of everything. I wouldn't know much about the local dishes commoners eat.{#ch21_m_018}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：だめじゃん。  [voice 10038]
     voice "ch21_s_239"
-    s "That's no good.{#ch21_s_239}"
+    s "Well, that's no help.{#ch21_s_239}"
 
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # モンモランシー：なによ、悪かったわね。
     $ show_sprites(("m 1 angry", "s 1 sad"))
     voice "ch21_m_019"
-    m "What! How rude! If you say that, I'll teach Haruna an amazing dish instead!{#ch21_m_019}"
+    m "Well, excuse me! Just for that, I'm going to teach Haruna a recipe you'll never forget!{#ch21_m_019}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：な、なんだよそれ。  [voice 10039]
     $ show_sprites(("m 1 angry", "s 3 sad"))
     voice "ch21_s_240"
-    s "W-What was that?{#ch21_s_240}"
+    s "W-What's that supposed to mean?{#ch21_s_240}"
 
     # [SPRITE   lay3     image=+887, level=160, dir=2A]
     # モンモランシー：ふふっ、それじゃハルナ行くわよ。  [voice 4010]
@@ -1077,19 +1077,19 @@ label ch21_4_scene_1512:
     # ハルナ：それじゃあ平賀くんっ。
     $ show_sprites(("ha 1 happy", "s 3 sad"))
     voice "ch21_ha_019"
-    ha "Well then, Hiraga-kun. Please look forward to my cooking, too!{#ch21_ha_019}"
+    ha "See you, Hiraga-kun! I'll make you something to look forward to, too!{#ch21_ha_019}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：ああ、楽しみにしてるよ。  [voice 10040]
     $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch21_s_241"
-    s "Ah, I'm looking forward to it.{#ch21_s_241}"
+    s "Yeah, I can't wait.{#ch21_s_241}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（春奈……。
     $ show_sprites(("s 1 sad",))
-    th "Haruna… What are they going to teach you…{#ch21_s_242}"
+    th "Haruna… What on earth is she going to teach you…?{#ch21_s_242}"
 
     stop se1
     # [BGM      bgm      stop=1000]

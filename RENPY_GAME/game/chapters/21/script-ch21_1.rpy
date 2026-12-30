@@ -14,10 +14,10 @@ label ch21_1_scene_771:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+5]
     # サイト：（演劇が終わってから、かれこれ数日。
-    th "A few days have passed since the play ended. Suddenly, the bomber stopped showing up.{#ch21_s_001}"
+    th "It's been a few days since the play ended, and just like that, the bomber's disappeared.{#ch21_s_001}"
 
     # サイト：（そのため、みんなそろって魔法学院に
-    th "So we all ended up returning to the magic academy, but…{#ch21_s_002}"
+    th "So we all went back to the Academy of Magic, but…{#ch21_s_002}"
 
     # サイト：（結果らしい結果をだせなかったことと、
     th "Since we got no real results and still don't know who the bomber is, everyone's on edge.{#ch21_s_003}"
@@ -38,20 +38,20 @@ label ch21_1_scene_771:
     # ルイズ：やっぱり、納得いかないわっ！
     $ show_sprites(("l 1 angry",))
     voice "ch21_l_001"
-    l "I still can't accept it! What was that bomber, suddenly vanishing like that!{#ch21_l_001}"
+    l "I still can't get over it! What's the big idea, disappearing on us like that?!{#ch21_l_001}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：わたしが受けた屈辱は、
     $ show_sprites(("l 3 angry",))
     voice "ch21_l_002"
-    l "How am I supposed to deal with the humiliation I suffered!{#ch21_l_002}"
+    l "And I'm supposed to just swallow that humiliation?!{#ch21_l_002}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：あきらめが悪いわね、ホントに。
     $ show_sprites(("l 3 angry", "k 1 sad"))
     voice "ch21_k_001"
-    k "You're a sore loser, really. What's the point of regretting something that's over?{#ch21_k_001}"
+    k "You really can't let it go, can you? What's the point of dwelling on the past?{#ch21_k_001}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なんですってぇ！？  [voice 6542]
@@ -63,7 +63,7 @@ label ch21_1_scene_771:
     # キュルケ：もっと前向きに考えなさいよ。
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch21_k_002"
-    k "Look on the bright side. You'll go bald, you know? {#ch21_k_002}"
+    k "Try looking on the bright side. You'll lose your hair at this rate, you know.{#ch21_k_002}"
 
     # [SPRITE   lay1     image=+372, level=160, dir=3A]
     # ルイズ：んなっ……キュルケっ！？  [voice 6543]
@@ -82,7 +82,7 @@ label ch21_1_scene_771:
     # キュルケ：ダーリンも、こんな短気なルイズの使い魔
     $ show_sprites(("l 2 angry", "k 4 happy", "s 1 angry"))
     voice "ch21_k_003"
-    k "Darling, why don't you quit being that short-tempered Louise's familiar and become mine instead?{#ch21_k_003}"
+    k "Darling, why put up with Louise's temper? You could be my familiar instead.{#ch21_k_003}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
@@ -90,7 +90,7 @@ label ch21_1_scene_771:
     # ルイズ：どさくさにまぎれて、
     $ show_sprites(("l 2 angry",))
     voice "ch21_l_005"
-    l "Don't you dare hug Saito in the confusion!{#ch21_l_005}"
+    l "Don't use that as an excuse to cuddle up to Saito!{#ch21_l_005}"
 
     # [SPRITE   lay1     hide]
     play sound sfx_0095
@@ -141,7 +141,7 @@ label ch21_1_scene_771:
     si "…{#ch21_si_001}"
 
     # サイト：（シエスタ、どうしたんだろ……。
-    th "Siesta? What's wrong with her… She's been standing there frozen…{#ch21_s_007}"
+    th "What's the matter with Siesta…? She's been standing there without moving a muscle…{#ch21_s_007}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -167,7 +167,7 @@ label ch21_1_scene_771:
     # シエスタ：わ、わたしの方こそ、
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch21_si_003"
-    si "N-No, I'm the one who got startled, sorry.{#ch21_si_003}"
+    si "N-No, I'm sorry for jumping like that.{#ch21_si_003}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：どうしたのさ、さっきからボーッとして。  [voice 12003]
@@ -179,7 +179,7 @@ label ch21_1_scene_771:
     # シエスタ：あ、そ、そうでした。
     $ show_sprites(("si 1", "s 1"))
     voice "ch21_si_004"
-    si "A-Ah, that's right. I was just about to bring the cake and tea.{#ch21_si_004}"
+    si "Oh, r-right! I was on my way to serve tea and cake.{#ch21_si_004}"
 
     # シエスタ：では、失礼しますね、サイトさん。  [voice 14816]
     voice "ch21_si_005"
@@ -189,13 +189,13 @@ label ch21_1_scene_771:
     # サイト：あ、うん。  [voice 12004]
     $ show_sprites(("si 1", "s 1 sad"))
     voice "ch21_s_011"
-    s "A, okay.{#ch21_s_011}"
+    s "Oh, okay.{#ch21_s_011}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（シエスタ、どうしたんだろう？
     $ show_sprites(("s 1 sad",))
-    th "What's wrong with Siesta?… Did she take the tea to Guiche and Montmorency's table?{#ch21_s_012}"
+    th "What's up with Siesta…? Oh, she's taking the tea to Guiche and Montmon's table.{#ch21_s_012}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
@@ -209,7 +209,7 @@ label ch21_1_scene_771:
     # ギーシュ：いやあ、ありがとう。
     $ show_sprites(("g 1", "si 1 happy"))
     voice "ch21_g_001"
-    g "Ah, thanks. Pour the tea from her cup, would you?{#ch21_g_001}"
+    g "Ah, thank you. Would you pour hers first, please?{#ch21_g_001}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：はい、かしこまりました。  [voice 14818]
@@ -246,14 +246,14 @@ label ch21_1_scene_771:
     # モンモランシー：きゃああっ……ちょっと、お茶がっ！！  [voice 4098]
     $ show_sprites(("m 1 angry", "si 1 sad"))
     voice "ch21_m_001"
-    m "Kyaaa! Oh no, the tea!{#ch21_m_001}"
+    m "Aaah! Watch the tea!{#ch21_m_001}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay4     image=+559, level=160, dir=1A]
     # ギーシュ：あ～～っ！！
     $ show_sprites(("g 1 angry", "si 1 sad"))
     voice "ch21_g_002"
-    g "Ahh!! Montmorency! What are you doing, girl!?{#ch21_g_002}"
+    g "Oh no! Montmorency! What on earth do you think you're doing, young lady?!{#ch21_g_002}"
 
     # [SPRITE   lay2     image=+526, level=160, dir=2A]
     # シエスタ：え？
@@ -286,12 +286,12 @@ label ch21_1_scene_771:
     # シエスタ：申し訳ございませんっ！
     $ show_sprites(("si 1 angry",))
     voice "ch21_si_011"
-    si "I'm so sorry! I'll wipe it right away and bring you a new one!{#ch21_si_011}"
+    si "I'm terribly sorry! I'll wipe it up and fetch you a fresh one right away!{#ch21_si_011}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # サイト：（ああ、見てられないっ！
     $ show_sprites(("si 1 sad",))
-    th "Ah, I can't watch this! I'll go over!{#ch21_s_013}"
+    th "I can't just stand here and watch! I'd better go over there!{#ch21_s_013}"
 
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -305,20 +305,20 @@ label ch21_1_scene_771:
     # モンモランシー：ちょっと、お茶かけられたのはわたしよ！
     $ show_sprites(("m 1 angry", "s 1 sad"))
     voice "ch21_m_003"
-    m "Hey! I'm the one who got the tea on me! You've got the wrong person to worry about!{#ch21_m_003}"
+    m "Hey, I'm the one she spilled tea on! Aren't you worrying about the wrong person?!{#ch21_m_003}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ああ、モンモン、すまなかった。
     $ show_sprites(("m 1 angry", "s 3 sad"))
     voice "ch21_s_015"
-    s "Ah, Montmorency, sorry. Siesta seems a bit tired.{#ch21_s_015}"
+    s "Oh, sorry, Montmon. Siesta seems a little tired.{#ch21_s_015}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # シエスタ：あっ……。
     $ show_sprites(("si 4 sad", "s 3 sad"))
     voice "ch21_si_012"
-    si "Ah… No, really, Saito-san, apologizing… It's my carelessness, so… I'm sorry!{#ch21_si_012}"
+    si "Oh… No, Saito-san, you don't have to apologize! I was the one who wasn't paying attention. I'm so sorry!{#ch21_si_012}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     hide]
@@ -327,7 +327,7 @@ label ch21_1_scene_771:
     # ギーシュ：ふん、せっかくのティータイムが台無しだ。
     $ show_sprites(("m 4 angry", "g 2 angry"))
     voice "ch21_g_004"
-    g "Hmph, our tea time is ruined. I've completely lost the mood for it. Let's go, Montmorency.{#ch21_g_004}"
+    g "Hmph. So much for a pleasant afternoon tea. I've lost my appetite. Come along, Montmorency.{#ch21_g_004}"
 
     # モンモランシー：ええ！  [voice 4101]
     voice "ch21_m_004"
@@ -339,14 +339,14 @@ label ch21_1_scene_771:
     # シエスタ：ごめんなさい。
     $ show_sprites(("si 1 sad",))
     voice "ch21_si_013"
-    si "I'm sorry. My mistake caused trouble for Saito-san too…{#ch21_si_013}"
+    si "I'm sorry, Saito-san. Now I've caused trouble for you too…{#ch21_si_013}"
 
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：元気だせよ、シエスタ。
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch21_s_016"
-    s "Cheer up, Siesta. What you failed at today, you can make up for tomorrow, right?{#ch21_s_016}"
+    s "Cheer up, Siesta. You can always make up for today by doing your best tomorrow.{#ch21_s_016}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：はい……。  [voice 14825]
@@ -358,7 +358,7 @@ label ch21_1_scene_771:
     # シエスタ：でも、わたし……。
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch21_si_015"
-    si "But I… I've decided to take a few days off starting tomorrow.{#ch21_si_015}"
+    si "But I… Well… I've arranged to take some time off starting tomorrow.{#ch21_si_015}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：ええっ！？
@@ -373,19 +373,19 @@ label ch21_1_scene_771:
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：落ち着くまで、メイドの仕事は
     voice "ch21_si_017"
-    si "They told me to refrain from my maid duties until I calm down.{#ch21_si_017}"
+    si "They told me to take a break from work until I pull myself together.{#ch21_si_017}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：なので、実家に戻りまして、
     $ show_sprites(("si 1", "s 1 angry"))
     voice "ch21_si_018"
-    si "So I was thinking of going back to my family home to settle my mind a little.{#ch21_si_018}"
+    si "So I thought I might go home to my family for a bit to clear my head.{#ch21_si_018}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなぁ……。
     $ show_sprites(("si 1", "s 3 sad"))
     voice "ch21_s_018"
-    s "No way… Telling you to take time off is going too far.{#ch21_s_018}"
+    s "Come on… Surely they didn't have to make you stop working.{#ch21_s_018}"
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # シエスタ：わたしの未熟さが悪いんです……。  [voice 14830]
@@ -475,7 +475,7 @@ label ch21_1_scene_771:
     # シエスタ：サイトさんをご主人様として初心に返り、
     $ show_sprites(("si 1 shy", "s 1 sad"))
     voice "ch21_si_025"
-    si "I want to start over with you as my master and polish my skills as a servant again!{#ch21_si_025}"
+    si "I want to go back to basics, Saito-san! With you as my master, I can hone my skills as a maid!{#ch21_si_025}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ぼ、ボクがご主人様ですかぁ！？
@@ -496,13 +496,13 @@ label ch21_1_scene_771:
     # サイト：ル、ルイズ。
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch21_s_025"
-    s "L-Louise. Where were you listening from?{#ch21_s_025}"
+    s "L-Louise, how much of that did you hear?{#ch21_s_025}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：はじめから全部よ。
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch21_l_007"
-    l "From the very beginning. Siesta becoming Saito's maid is absolutely not allowed!{#ch21_l_007}"
+    l "Every word! There's no way I'm letting Siesta be your maid!{#ch21_l_007}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：で、ですよね。
@@ -613,7 +613,7 @@ label ch21_1_scene_773:
     # ルイズ：悪かったわね！
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch21_l_012"
-    l "Sorry about that! I can't do everything with magic!{#ch21_l_012}"
+    l "Well, excuse me for not being able to solve everything with magic!{#ch21_l_012}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：そ、そんなこと言ってないだろ。  [voice 12023]
@@ -668,7 +668,7 @@ label ch21_1_scene_774:
     # サイト：確かに、あのギーシュじゃな……。  [voice 12026]
     $ show_sprites(("l 3 angry", "s 1 sad"))
     voice "ch21_s_035"
-    s "Well, Guiche would be…{#ch21_s_035}"
+    s "Yeah, knowing Guiche…{#ch21_s_035}"
 
     # → next scene 775
     jump ch21_1_scene_775
@@ -687,7 +687,7 @@ label ch21_1_scene_775:
     # シエスタ：はぁ、やはりわたし、実家に帰らなければ
     $ show_sprites(("si 4 sad",))
     voice "ch21_si_029"
-    si "Sigh… I really do have to go back to my family home, don't I…{#ch21_si_029}"
+    si "Oh dear… I suppose I'll have to go home after all…{#ch21_si_029}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -720,7 +720,7 @@ label ch21_1_scene_775:
     # シエスタ：はいっ、ミス・ヴァリエール。
     $ show_sprites(("l 3", "si 1 happy"))
     voice "ch21_si_031"
-    si "Yes, Miss Valliere. Please take care of me from now on.{#ch21_si_031}"
+    si "Yes, Miss Vallière. I'll be happy to serve you.{#ch21_si_031}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     hide]
@@ -756,7 +756,7 @@ label ch21_1_scene_776:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
     # サイト：（シエスタがルイズのメイドになってから、
-    th "A few more days passed quickly after Siesta became Louise's maid.{#ch21_s_039}"
+    th "The next few days flew by with Siesta as Louise's maid.{#ch21_s_039}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -770,7 +770,7 @@ label ch21_1_scene_776:
     si "Hum hum hum hum~{#ch21_si_033}"
 
     # サイト：（シエスタのやつ、ルイズのメイドに
-    th "Siesta seems to be in a great mood ever since she became Louise's maid…{#ch21_s_040}"
+    th "Siesta's been in remarkably good spirits ever since she started working for Louise…{#ch21_s_040}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：サイトさん、ハルナさん。
@@ -803,7 +803,7 @@ label ch21_1_scene_776:
     # ルイズ：なら、シエスタ。
     $ show_sprites(("l 3",))
     voice "ch21_l_017"
-    l "Then, Siesta, we'll leave the rest to you. We're going out for a bit.{#ch21_l_017}"
+    l "Siesta, can I leave the rest to you, then? We're going out for a bit.{#ch21_l_017}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -831,7 +831,7 @@ label ch21_1_scene_776:
     # シエスタ：あっ……はい、かしこまりました。
     $ show_sprites(("si 1",))
     voice "ch21_si_036"
-    si "Ah… Yes, certainly. Have a good outing, everyone!{#ch21_si_036}"
+    si "Oh… Yes, of course. Have a lovely time!{#ch21_si_036}"
 
     # [SPRITE   lay2     hide]
     # [BG       stage    hide]
@@ -863,7 +863,7 @@ label ch21_1_scene_776:
     # ギーシュ：やあ、サイトも同席するのか。  [voice 1522]
     $ show_sprites(("g 1", "m 4 sad"))
     voice "ch21_g_005"
-    g "Yo, so Saito's joining us too?{#ch21_g_005}"
+    g "Ah, Saito! You're joining us too?{#ch21_g_005}"
 
     # モンモランシー：もう、結局全員集めたわけ？  [voice 4102]
     voice "ch21_m_005"
@@ -875,7 +875,7 @@ label ch21_1_scene_776:
     # サイト：なんだよおい、キュルケもいるし、
     $ show_sprites(("s 3 sad",))
     voice "ch21_s_043"
-    s "What is this, everyone's here! What's going on!?{#ch21_s_043}"
+    s "Wait a minute, Kirche's here too! That's everyone! What's going on?{#ch21_s_043}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -898,14 +898,14 @@ label ch21_1_scene_776:
     # ルイズ：問題視した学院がシエスタに
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch21_l_022"
-    l "The academy giving her leave is good proof. She must have been quite unwell.{#ch21_l_022}"
+    l "Even the academy was worried enough to put her on leave. That's how bad it was.{#ch21_l_022}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # ギーシュ：紅茶をかけられたのも、
     $ show_sprites(("g 1 sad", "s 1"))
     voice "ch21_g_006"
-    g "I wasn't the only one she spilled tea on, it seems. No wonder she got scolded.{#ch21_g_006}"
+    g "Apparently we weren't the only ones she spilled tea on. I wouldn't be surprised if she were punished.{#ch21_g_006}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：今はもう平気そうじゃないか。  [voice 12033]
@@ -938,7 +938,7 @@ label ch21_1_scene_776:
     # モンモランシー：まあ、でも、シエスタのお陰で、
     $ show_sprites(("l 3", "m 4 sad"))
     voice "ch21_m_006"
-    m "Well, but thanks to Siesta, Louise doesn't have to do her own laundry anymore— isn't that good for a noble?{#ch21_m_006}"
+    m "Well, at least thanks to Siesta, Louise no longer has to do her own laundry. That's much more fitting for a noblewoman, isn't it?{#ch21_m_006}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：ま、まあ、確かにそうね。  [voice 6563]
@@ -959,14 +959,14 @@ label ch21_1_scene_776:
     # ルイズ：う、うるさいわよ、洪水のモンモランシー！
     $ show_sprites(("l 3 angry", "m 4"))
     voice "ch21_l_025"
-    l "Sh-Shut up, flood Montmorency! You're good with water magic, so you're fine, but I'm not!{#ch21_l_025}"
+    l "Sh-Shut up, Montmorency the Flood! Water magic comes easily to you, but not to me!{#ch21_l_025}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：あら、わたしは火が得意だけど、
     $ show_sprites(("l 3 angry", "k 1"))
     voice "ch21_k_005"
-    k "Oh, I'm good with fire, but I still do laundry with magic, you know?{#ch21_k_005}"
+    k "My specialty is fire, but I still do my laundry with magic.{#ch21_k_005}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -991,7 +991,7 @@ label ch21_1_scene_776:
     menu:
         "Did you do it yourself before I came?{#ch21_1_c_776_1}":
             jump ch21_1_scene_777
-        "Does Louise actually like laundry?{#ch21_1_c_776_2}":
+        "Does Louise actually like doing laundry?{#ch21_1_c_776_2}":
             jump ch21_1_scene_778
         "I don't mind doing it again{#ch21_1_c_776_3}":
             jump ch21_1_scene_779

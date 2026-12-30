@@ -3034,7 +3034,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch21_1_scene_776")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Does Louise actually like laundry?"
+        click "Does Louise actually like doing laundry?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0316:
@@ -3079,7 +3079,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch21_2_scene_786")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Does stomach medicine exist here?"
+        click "Do you have anything for an upset stomach here?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0321:
@@ -3097,7 +3097,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch21_2_scene_786")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "I'd rather judge swimsuits"
+        click "I'd rather judge a swimsuit contest"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0323:
@@ -3223,7 +3223,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch21_4_scene_1498")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "That's a little…"
+        click "Well, I don't know…"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0337:
@@ -3241,7 +3241,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch21_4_scene_1503")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Very confident?"
+        click "Is it your specialty?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0339:
@@ -3259,7 +3259,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch21_4_scene_1503")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Don't know stew?"
+        click "You don't know what stew is?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0341:
@@ -3313,7 +3313,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_1_scene_806")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Try a new method"
+        click "Try something new"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0347:
@@ -3322,7 +3322,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_1_scene_812")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "I want to eat it already"
+        click "I can't wait to taste it"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0348:
@@ -3331,7 +3331,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_1_scene_812")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Did I bring stomach medicine?"
+        click "Do we have anything for an upset stomach?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0349:
@@ -3349,7 +3349,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_2_scene_819")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Have Siesta try it"
+        click "Why don't you try it too, Siesta?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0351:
@@ -3358,7 +3358,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_2_scene_819")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "How about tasting it myself?"
+        click "Why don't you taste it yourself?"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0352:
@@ -3394,7 +3394,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_3_scene_824")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Pinch it timidly"
+        click "Gingerly pick up a piece"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0356:
@@ -3430,7 +3430,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_3_scene_834")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Curry is here!"
+        click "I can't believe I get to eat curry!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0360:
@@ -3439,7 +3439,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_3_scene_834")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "Such a joyful dish!"
+        click "What a treat!"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0361:
@@ -3466,7 +3466,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_4_scene_839")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "I ate it as a kid"
+        click "I ate these as a kid"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0364:
@@ -3475,7 +3475,7 @@ testsuite qa_choice_matrix_fast:
         run Jump("ch22_4_scene_839")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "I used to leave it"
+        click "I used to leave mine untouched"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0365:

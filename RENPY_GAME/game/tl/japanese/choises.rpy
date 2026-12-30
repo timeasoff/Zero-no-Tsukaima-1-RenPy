@@ -756,7 +756,7 @@ translate japanese strings:
     old "Did you do it yourself before I came?{#ch21_1_c_776_1}"
     new "俺が来る前は自分で洗ってたのか？"
 
-    old "Does Louise actually like laundry?{#ch21_1_c_776_2}"
+    old "Does Louise actually like doing laundry?{#ch21_1_c_776_2}"
     new "ルイズって実は洗濯好き？"
 
     old "I don't mind doing it again{#ch21_1_c_776_3}"
@@ -771,13 +771,13 @@ translate japanese strings:
     old "Help me, Tabitha{#ch21_2_c_781_3}"
     new "助けて、タバサ"
 
-    old "Does stomach medicine exist here?{#ch21_2_c_786_1}"
+    old "Do you have anything for an upset stomach here?{#ch21_2_c_786_1}"
     new "胃腸薬ってのは存在するのか？"
 
     old "It's Siesta's specialty{#ch21_2_c_786_2}"
     new "シエスタの得意分野だな"
 
-    old "I'd rather judge swimsuits{#ch21_2_c_786_3}"
+    old "I'd rather judge a swimsuit contest{#ch21_2_c_786_3}"
     new "俺は水着審査がいい"
 
     old "Siesta, the favorite{#ch21_3_c_791_1}"
@@ -827,19 +827,19 @@ translate japanese strings:
     old "Gladly!{#ch21_4_c_1498_1}"
     new "よ、喜んで！"
 
-    old "That's a little…{#ch21_4_c_1498_2}"
+    old "Well, I don't know…{#ch21_4_c_1498_2}"
     new "それはちょっと……"
 
     old "That aside…{#ch21_4_c_1498_3}"
     new "それはそれとして……"
 
-    old "Very confident?{#ch21_4_c_1503_1}"
+    old "Is it your specialty?{#ch21_4_c_1503_1}"
     new "とても自信あり？"
 
     old "Never made it?{#ch21_4_c_1503_2}"
     new "作ったことないとか？"
 
-    old "Don't know stew?{#ch21_4_c_1503_3}"
+    old "You don't know what stew is?{#ch21_4_c_1503_3}"
     new "シチュー知らないとか？"
 
     old "Charcoal-grilled frog?{#ch21_4_c_1508_1}"
@@ -857,22 +857,22 @@ translate japanese strings:
     old "Leave it to Siesta{#ch22_1_c_806_2}"
     new "ここはシエスタに任せた"
 
-    old "Try a new method{#ch22_1_c_806_3}"
+    old "Try something new{#ch22_1_c_806_3}"
     new "新しい方法を試してみよう"
 
-    old "I want to eat it already{#ch22_1_c_812_1}"
+    old "I can't wait to taste it{#ch22_1_c_812_1}"
     new "早く食べてみたいなぁ"
 
-    old "Did I bring stomach medicine?{#ch22_1_c_812_2}"
+    old "Do we have anything for an upset stomach?{#ch22_1_c_812_2}"
     new "胃薬ってあったっけ"
 
     old "Don't overdo it{#ch22_1_c_812_3}"
     new "あんまり無理しないように"
 
-    old "Have Siesta try it{#ch22_2_c_819_1}"
+    old "Why don't you try it too, Siesta?{#ch22_2_c_819_1}"
     new "シエスタも飲んでみなよ"
 
-    old "How about tasting it myself?{#ch22_2_c_819_2}"
+    old "Why don't you taste it yourself?{#ch22_2_c_819_2}"
     new "自分で味見ってどうかな？"
 
     old "I'll drink it!{#ch22_2_c_819_3}"
@@ -884,7 +884,7 @@ translate japanese strings:
     old "Offer it to Haruna{#ch22_3_c_824_2}"
     new "ハルナに試食をすすめる"
 
-    old "Pinch it timidly{#ch22_3_c_824_3}"
+    old "Gingerly pick up a piece{#ch22_3_c_824_3}"
     new "こわごわつまんでみる"
 
     old "Eat Louise's stew{#ch22_3_c_829_1}"
@@ -896,10 +896,10 @@ translate japanese strings:
     old "Did you taste it?{#ch22_3_c_829_3}"
     new "味見したか？"
 
-    old "Curry is here!{#ch22_3_c_834_1}"
+    old "I can't believe I get to eat curry!{#ch22_3_c_834_1}"
     new "カレーが食べられるなんて！"
 
-    old "Such a joyful dish!{#ch22_3_c_834_2}"
+    old "What a treat!{#ch22_3_c_834_2}"
     new "こんなにうれしい料理が！"
 
     old "Teach Louise, too{#ch22_3_c_834_3}"
@@ -908,10 +908,10 @@ translate japanese strings:
     old "It's tasty, right?{#ch22_4_c_839_1}"
     new "うまいだろ？"
 
-    old "I ate it as a kid{#ch22_4_c_839_2}"
+    old "I ate these as a kid{#ch22_4_c_839_2}"
     new "ガキの頃食ってたよ"
 
-    old "I used to leave it{#ch22_4_c_839_3}"
+    old "I used to leave mine untouched{#ch22_4_c_839_3}"
     new "昔は残したりしてたのにな"
 
     old "Of course, curry{#ch22_4_c_844_1}"

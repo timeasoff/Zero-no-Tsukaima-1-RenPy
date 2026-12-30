@@ -41,7 +41,7 @@ label ch22_1_scene_806:
 
     # サイト：ふゎあああっ……おはよう、シエスタ。
     voice "ch22_s_002"
-    s "Waaah… Morning, Siesta. And good night.{#ch22_s_002}"
+    s "Yaaawn… Morning, Siesta. And good night…{#ch22_s_002}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -55,14 +55,14 @@ label ch22_1_scene_806:
     $ shake_fx(duration=0.8)
     # シエスタ：ミス・ヴァリエールを起こす時間ですよ。  [voice 14876]
     voice "ch22_si_005"
-    si "It's time to wake Miss Valliere.{#ch22_si_005}"
+    si "It's time to wake Miss Vallière.{#ch22_si_005}"
 
     # [EVENT_CG event    image=+216, level=80]
     $ dissolve_fx("si_wakeup_2", type="cg")
     # [TRANS trans("crossfade", 1000)]
     # サイト：ああ、そんな時間か……。
     voice "ch22_s_003"
-    s "Ah, so it's that time… Thanks, Siesta.{#ch22_s_003}"
+    s "Oh, is it that late already…? Thanks, Siesta.{#ch22_s_003}"
 
     # [EVENT_CG event    image=+215, level=80]
     $ dissolve_fx("si_wakeup", type="cg")
@@ -75,7 +75,7 @@ label ch22_1_scene_806:
 
     # シエスタ：それじゃあサイトさん。
     voice "ch22_si_007"
-    si "Well then, Saito-san. Next is Miss Valliere, isn't it?{#ch22_si_007}"
+    si "Well then, Saito-san, shall we wake Miss Vallière now?{#ch22_si_007}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -94,7 +94,7 @@ label ch22_1_scene_806:
             jump ch22_1_scene_807
         "Leave it to Siesta{#ch22_1_c_806_2}":
             jump ch22_1_scene_808
-        "Try a new method{#ch22_1_c_806_3}":
+        "Try something new{#ch22_1_c_806_3}":
             jump ch22_1_scene_809
 
 label ch22_1_scene_807:
@@ -127,17 +127,17 @@ label ch22_1_scene_807:
     # サイト：おはようございます、ご主人様ぁ～。
     $ show_sprites(("l 4 sad", "s 5 happy"))
     voice "ch22_s_008"
-    s "Good morning, mistress! It's another lovely morning! Please open your eyes!{#ch22_s_008}"
+    s "Good morning, Mistress! What a delightful morning it is! Would you be so kind as to wake up?{#ch22_s_008}"
 
     # ルイズ：あんたねぇ。
     voice "ch22_l_002"
-    l "You… Could you at least think about how you wake someone up…{#ch22_l_002}"
+    l "You know… You could find a gentler way to wake me up…{#ch22_l_002}"
 
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：な……ちょっと待ったっ！！
     $ show_sprites(("l 4 sad", "s 5 angry"))
     voice "ch22_s_009"
-    s "Wha— Wait a second!! It's not like I did anything different from usual…{#ch22_s_009}"
+    s "Wha… Hold on! I woke you up the same way I always do…{#ch22_s_009}"
 
     # → next scene 810
     jump ch22_1_scene_810
@@ -153,7 +153,7 @@ label ch22_1_scene_808:
     # サイト：シエスタ。
     $ show_sprites(("s 6",))
     voice "ch22_s_010"
-    s "Siesta. I'll leave this to you.{#ch22_s_010}"
+    s "Siesta, she's all yours.{#ch22_s_010}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -166,7 +166,7 @@ label ch22_1_scene_808:
     # サイト：ああ。
     $ show_sprites(("si 1 sad", "s 5"))
     voice "ch22_s_011"
-    s "Yeah. Your technique… let's see it! Waking Louise—that's the trial!{#ch22_s_011}"
+    s "Yeah! Show me what you've got! Your challenge… is to wake Louise!{#ch22_s_011}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：が、頑張りますっ！  [voice 14880]
@@ -179,14 +179,14 @@ label ch22_1_scene_808:
     # シエスタ：おはようございます、ミス・ヴァリエール。
     $ show_sprites(("si 1",))
     voice "ch22_si_010"
-    si "Good morning, Miss Valliere. It's about time you woke up?{#ch22_si_010}"
+    si "Good morning, Miss Vallière. Isn't it time to wake up?{#ch22_si_010}"
 
     # [SPRITE   lay2     x=224, y=0]
     # [SPRITE   lay1     image=+330, level=160, dir=1C]
     # ルイズ：……ん、ふにゃあっ。
     $ show_sprites(("l 4 sad", "si 1"))
     voice "ch22_l_003"
-    l "…Mm, nyah… Si…esta… Mornin…{#ch22_l_003}"
+    l "…Mmm… Si…esta… Mornin'…{#ch22_l_003}"
     $ tndl(30)
 
     # [SPRITE   lay2     hide]
@@ -195,7 +195,7 @@ label ch22_1_scene_808:
     # サイト：見事だ、シエスタ！
     $ show_sprites(("s 5 happy",))
     voice "ch22_s_012"
-    s "Magnificent, Siesta! You managed to wake Louise, who's always low-blood-pressure and slow to rise!{#ch22_s_012}"
+    s "Bravo, Siesta! You actually woke Louise up! With her low blood pressure, it's a miracle she ever gets out of bed!{#ch22_s_012}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
@@ -215,7 +215,7 @@ label ch22_1_scene_808:
     # サイト：し、しまったぁ！  [voice 12135]
     $ show_sprites(("l 4 angry", "s 5 sad"))
     voice "ch22_s_013"
-    s "O-Oh no!{#ch22_s_013}"
+    s "I-I forgot!{#ch22_s_013}"
 
     # → next scene 810
     jump ch22_1_scene_810
@@ -231,14 +231,14 @@ label ch22_1_scene_809:
     # サイト：今日は新しい方法を試してみよう。  [voice 12136]
     $ show_sprites(("s 5",))
     voice "ch22_s_014"
-    s "Today I'll try a new method.{#ch22_s_014}"
+    s "Let's try something new today.{#ch22_s_014}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：サイトさん、それは……？  [voice 14883]
     $ show_sprites(("si 1 sad", "s 5"))
     voice "ch22_si_012"
-    si "Saito-san, that is…?{#ch22_si_012}"
+    si "Saito-san, what are you…?{#ch22_si_012}"
 
     # [SPRITE   lay5     image=+445, level=160, dir=2C]
     # サイト：ふふふっ、まあ見ててくれ。  [voice 12137]
@@ -251,14 +251,14 @@ label ch22_1_scene_809:
     # サイト：ご主人様……ふぅっ。
     $ show_sprites(("s 5",))
     voice "ch22_s_016"
-    s "Mistress… Phew. It's morning… Phew. Time to wake… Phew phew phew.{#ch22_s_016}"
+    s "Mistress… Fff… Morning's here… Fff… Time to wake up… Fffff…{#ch22_s_016}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+328, level=160, dir=1C]
     # ルイズ：うひゃああああっ！
     $ show_sprites(("l 4 angry", "s 5"))
     voice "ch22_l_005"
-    l "Kyaaa! What are you doing, blowing into my ear!?{#ch22_l_005}"
+    l "Aaaah! Wh-Why are you blowing in my ear?!{#ch22_l_005}"
 
     # [SPRITE   lay5     image=+414, level=160, dir=1C]
     # サイト：おはよう、ルイズ。  [voice 12139]
@@ -268,7 +268,7 @@ label ch22_1_scene_809:
 
     # ルイズ：おはようルイズじゃないわよっ！
     voice "ch22_l_006"
-    l "That's not 'good morning, Louise'! Why can't you wake me up normally!?{#ch22_l_006}"
+    l "Don't you 'good morning' me! Why can't you wake me up like a normal person?!{#ch22_l_006}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+418, level=160, dir=1C]
@@ -294,7 +294,7 @@ label ch22_1_scene_810:
     # ルイズ：朝からお仕置きよー！  [voice 6609]
     $ show_sprites(("l 4 angry",))
     voice "ch22_l_007"
-    l "Punishment first thing in the morning!?{#ch22_l_007}"
+    l "Looks like you're getting punished bright and early!{#ch22_l_007}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
@@ -345,7 +345,7 @@ label ch22_1_scene_811:
     # サイト：すっげぇ～～。  [voice 12142]
     $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch22_s_021"
-    s "Amazing~~.{#ch22_s_021}"
+    s "Whoaaa…{#ch22_s_021}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
@@ -366,7 +366,7 @@ label ch22_1_scene_811:
     # シエスタ：ゆっくり召し上がってくださいね。  [voice 14885]
     $ show_sprites(("si 1 happy", "ha 1 happy"))
     voice "ch22_si_014"
-    si "Please enjoy it slowly.{#ch22_si_014}"
+    si "Take your time and enjoy your breakfast.{#ch22_si_014}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay2     hide]
@@ -378,7 +378,7 @@ label ch22_1_scene_811:
 
     # ルイズ：今朝もささやかな糧を我らに
     voice "ch22_l_010"
-    l "We deeply thank You for granting us this modest meal this morning, too.{#ch22_l_010}"
+    l "We give you our heartfelt thanks for this humble meal you have granted us again today.{#ch22_l_010}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -392,7 +392,7 @@ label ch22_1_scene_811:
     # キュルケ：さぁ！！
     $ show_sprites(("k 4 happy",))
     voice "ch22_k_001"
-    k "All right!! The cooking contest!!{#ch22_k_001}"
+    k "All right! It's time for our cooking showdown!{#ch22_k_001}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
@@ -404,7 +404,7 @@ label ch22_1_scene_811:
 
     # シエスタ：あ、ありがとうございますっ。
     voice "ch22_si_015"
-    si "A, thank you! There's plenty more, so please help yourself!{#ch22_si_015}"
+    si "Th-Thank you! There's plenty more, so please help yourself!{#ch22_si_015}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
@@ -415,7 +415,7 @@ label ch22_1_scene_811:
 
     # シエスタ：それはですね。コック長のマルトーさんが
     voice "ch22_si_016"
-    si "That's because head chef Marto got up early and carefully kneaded the dough before baking—it's a special recipe!{#ch22_si_016}"
+    si "They're Chef Marteau's specialty! He got up early to knead the dough just right and bake them himself!{#ch22_si_016}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay2     hide]
@@ -436,7 +436,7 @@ label ch22_1_scene_811:
     # キュルケ：あら、余裕ね。
     $ show_sprites(("l 3 angry", "k 4"))
     voice "ch22_k_003"
-    k "Oh, how relaxed. I hope you're this relaxed during the match, too.{#ch22_k_003}"
+    k "My, aren't you confident! Let's see if you're still so calm when the contest starts.{#ch22_k_003}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そんなの決まってるでしょ。  [voice 6615]
@@ -454,7 +454,7 @@ label ch22_1_scene_811:
     # ルイズ：分かったわ。
     $ show_sprites(("l 3", "k 1"))
     voice "ch22_l_014"
-    l "I understand. I'll make you eat your words, absolutely!{#ch22_l_014}"
+    l "Fine! Just you wait, I'll make you eat your words!{#ch22_l_014}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：楽しみにしておくわ。
@@ -483,14 +483,14 @@ label ch22_1_scene_812:
     # シエスタ：なんだか、おおごとになってしまいましたね。  [voice 14888]
     $ show_sprites(("si 1",))
     voice "ch22_si_017"
-    si "It's gotten kind of big, hasn't it.{#ch22_si_017}"
+    si "This has turned into quite an event, hasn't it?{#ch22_si_017}"
 
     # [SPRITE   lay2     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：たかだか数人の料理対決に、ここまで人が
     $ show_sprites(("si 1", "s 3 sad"))
     voice "ch22_s_022"
-    s "For a cooking contest between a few people, so many have gathered… This academy has a lot of idle students.{#ch22_s_022}"
+    s "All these people just to watch a handful of us cook… The students here sure have a lot of time on their hands.{#ch22_s_022}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -498,14 +498,14 @@ label ch22_1_scene_812:
     # オスマン：やあやあ、諸君、おはよう。
     $ show_sprites(("o 1 happy",))
     voice "ch22_o_001"
-    o "Yo yo, everyone, good morning. I hear our cute students have prepared a feast today?{#ch22_o_001}"
+    o "Well, well! Good morning, everyone. I hear my dear pupils are going to treat us to a feast today!{#ch22_o_001}"
 
     # [SPRITE   lay10    x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：オールド・オスマンっ！？
     $ show_sprites(("l 1 angry", "o 1 happy"))
     voice "ch22_l_015"
-    l "Old Osmond!? And Mr. Colbert, too!?{#ch22_l_015}"
+    l "Old Osmond?! And Professor Colbert, too?!{#ch22_l_015}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
@@ -537,7 +537,7 @@ label ch22_1_scene_812:
     # キュルケ：うふふっ、待ちくたびれたわ？
     $ show_sprites(("l 1 angry", "k 4 happy"))
     voice "ch22_k_007"
-    k "Heh heh, all tired of waiting? Today I'll give you the final push!{#ch22_k_007}"
+    k "Hehe, you've kept me waiting! Today's the day I finally put you in your place!{#ch22_k_007}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：あぁら、それはおあいにくさまっ。
@@ -556,7 +556,7 @@ label ch22_1_scene_812:
     # キュルケ：ねぇ、タバサぁ。
     $ show_sprites(("k 4",))
     voice "ch22_k_009"
-    k "Hey, Tabitha. What are you planning to make? Do you have confidence in winning?{#ch22_k_009}"
+    k "Say, Tabitha, what are you going to make? Think you can win?{#ch22_k_009}"
 
     # [SPRITE   lay6     x=224, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -595,7 +595,7 @@ label ch22_1_scene_812:
     # キュルケ：ズルなしの真剣勝負。
     $ show_sprites(("k 4",))
     voice "ch22_k_012"
-    k "No cheating, a serious fight. Let's all do our best… Heh heh heh.{#ch22_k_012}"
+    k "No cheating. This is a fair fight. May the best cook win… Hehe.{#ch22_k_012}"
 
     # [SPRITE   lay6     x=224, y=0]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
@@ -615,7 +615,7 @@ label ch22_1_scene_812:
 
     # シエスタ：よろしくお願いします、みなさん。  [voice 14889]
     voice "ch22_si_018"
-    si "Please take care of us, everyone.{#ch22_si_018}"
+    si "Good luck, everyone!{#ch22_si_018}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay2     hide]
@@ -623,7 +623,7 @@ label ch22_1_scene_812:
     # タバサ：勝負。  [voice 15636]
     $ show_sprites(("t 1",))
     voice "ch22_t_002"
-    t "Fight.{#ch22_t_002}"
+    t "Game on.{#ch22_t_002}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
@@ -637,7 +637,7 @@ label ch22_1_scene_812:
     # サイト：いよいよスタートだな。
     $ show_sprites(("s 1",))
     voice "ch22_s_024"
-    s "Here we go. Will Siesta be all right?{#ch22_s_024}"
+    s "Here we go. You ready, Siesta?{#ch22_s_024}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
@@ -650,12 +650,12 @@ label ch22_1_scene_812:
     # シエスタ：ひいおじいちゃん秘伝の料理を
     $ show_sprites(("si 1 happy", "s 1"))
     voice "ch22_si_020"
-    si "I'll serve a secret family recipe from my great-great-grandfather, so look forward to it!{#ch22_si_020}"
+    si "I'm going to make a dish using my great-grandfather's secret recipe. You're in for a treat!{#ch22_si_020}"
 
     menu:
-        "I want to eat it already{#ch22_1_c_812_1}":
+        "I can't wait to taste it{#ch22_1_c_812_1}":
             jump ch22_1_scene_813
-        "Did I bring stomach medicine?{#ch22_1_c_812_2}":
+        "Do we have anything for an upset stomach?{#ch22_1_c_812_2}":
             jump ch22_1_scene_814
         "Don't overdo it{#ch22_1_c_812_3}":
             jump ch22_1_scene_815
@@ -672,13 +672,13 @@ label ch22_1_scene_813:
     # サイト：秘伝の料理かぁ……早く食べてみたいなぁ。
     $ show_sprites(("si 1 happy", "s 3"))
     voice "ch22_s_025"
-    s "A secret recipe… I can't wait to eat it. It's Siesta's home cooking, after all!{#ch22_s_025}"
+    s "A secret recipe… I can't wait to taste it! Especially since you're the one making it, Siesta!{#ch22_s_025}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：頑張りますっ！
     $ show_sprites(("si 4 happy", "s 3"))
     voice "ch22_si_021"
-    si "I'll do my best! More than anything, I want Saito-san to say it's delicious!{#ch22_si_021}"
+    si "I'll do my best! More than anything, I want to hear you say it's delicious, Saito-san!{#ch22_si_021}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（ああっ、シエスタ、可愛い……）
@@ -725,7 +725,7 @@ label ch22_1_scene_813:
     # ルイズ：あんたはわたしの使い魔なんだから、
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch22_l_020"
-    l "You're my familiar, so pin your hopes on MY cooking! You're a useless familiar, truly!{#ch22_l_020}"
+    l "You're my familiar! It's MY cooking you're supposed to be excited about! You're hopeless!{#ch22_l_020}"
     $ tndl(-30)
 
     # → next scene 816
@@ -743,7 +743,7 @@ label ch22_1_scene_814:
     # サイト：シエスタはいいとして……。
     $ show_sprites(("si 1 happy", "s 3 sad"))
     voice "ch22_s_028"
-    s "Siesta's fine, but… the others' cooking… Did I bring stomach medicine?{#ch22_s_028}"
+    s "I'm not worried about Siesta… It's the others' cooking that scares me. Do we have anything for an upset stomach?{#ch22_s_028}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：あ、はい。
@@ -767,13 +767,13 @@ label ch22_1_scene_814:
     # サイト：それはいやだなぁ。
     $ show_sprites(("si 1 happy", "s 3 sad"))
     voice "ch22_s_030"
-    s "Ugh. Is there nothing sweet?{#ch22_s_030}"
+    s "Ugh, I hate bitter medicine. Haven't you got anything sweet?{#ch22_s_030}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：うーん、そういうのはありません。
     $ show_sprites(("si 1", "s 3 sad"))
     voice "ch22_si_024"
-    si "Hmm, I don't think so. Please drink it bravely, okay?{#ch22_si_024}"
+    si "Hmm, I'm afraid not. You'll just have to be brave and swallow it.{#ch22_si_024}"
 
     # → next scene 816
     jump ch22_1_scene_816
@@ -796,7 +796,7 @@ label ch22_1_scene_815:
     # シエスタ：大丈夫ですっ。
     $ show_sprites(("si 4 happy", "s 3"))
     voice "ch22_si_025"
-    si "It's fine! For Saito-san's sake, I can… do anything.{#ch22_si_025}"
+    si "Don't worry! For you, Saito-san… I'll give it my all, no matter what!{#ch22_si_025}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：いや、そう言われちゃうと
@@ -879,7 +879,7 @@ label ch22_1_scene_816:
     # オスマン：ほっ、ほっ、ほっ。
     $ show_sprites(("o 1 happy",))
     voice "ch22_o_003"
-    o "Heh, heh, heh. A noble cooking for herself—is this Saito-kun's influence, too?{#ch22_o_003}"
+    o "Ho ho ho! Nobles doing their own cooking… Is that your influence too, Saito-kun?{#ch22_o_003}"
 
     # [SPRITE   lay10    x=224, y=0]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
@@ -889,7 +889,7 @@ label ch22_1_scene_816:
     c "Yes, I think it's a good influence.{#ch22_c_002}"
 
     # サイト：（これで料理がまともだったら、
-    th "If the food turns out decent after all, this will be a nice story… I wonder how it'll turn out…{#ch22_s_034}"
+    th "If the food turns out decent, we'll have a happy ending… I wonder how this is going to go…{#ch22_s_034}"
 
     stop se1
     # [BGM      bgm      stop=1000]

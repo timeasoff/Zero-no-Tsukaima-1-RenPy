@@ -15,7 +15,7 @@ label ch22_3_scene_824:
     # コルベール：では、みなさんが回復したところで。
     $ show_sprites(("c 1",))
     voice "ch22_c_010"
-    c "Well then, now that everyone's recovered. Let's move on to the next tasting.{#ch22_c_010}"
+    c "Now that everyone's recovered, let's move on to the next dish.{#ch22_c_010}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
@@ -85,7 +85,7 @@ label ch22_3_scene_824:
     # ハルナ：か、かんさい……植物なんですか？
     $ show_sprites(("ha 1 sad", "si 1"))
     voice "ch22_ha_011"
-    ha "O-Ornamental plant? What is it, what is that…{#ch22_ha_011}"
+    ha "O-Ornamental? What does that mean…?{#ch22_ha_011}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -121,7 +121,7 @@ label ch22_3_scene_824:
             jump ch22_3_scene_825
         "Offer it to Haruna{#ch22_3_c_824_2}":
             jump ch22_3_scene_826
-        "Pinch it timidly{#ch22_3_c_824_3}":
+        "Gingerly pick up a piece{#ch22_3_c_824_3}":
             jump ch22_3_scene_827
 
 label ch22_3_scene_825:
@@ -143,7 +143,7 @@ label ch22_3_scene_825:
     # ハルナ：あっ、ちゃんと特製のドレッシングをかけてね？  [voice 2410]
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch22_ha_013"
-    ha "Ah, make sure you put the special dressing on it?{#ch22_ha_013}"
+    ha "Oh, don't forget the special dressing!{#ch22_ha_013}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：あ、ドレッシングは普通なのね。  [voice 12196]
@@ -155,7 +155,7 @@ label ch22_3_scene_825:
     # サイト：しっかし、青いタマネギとか、白いピーマンとか
     $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch22_s_099"
-    s "But blue onions, white peppers, wriggling burdock, and cabbage shreds hard as needles…*gulp*.{#ch22_s_099}"
+    s "Still… blue onions, white peppers, wriggling burdock and strips of cabbage as hard as needles… Gulp.{#ch22_s_099}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：食うぞっ！？  [voice 12198]
@@ -167,7 +167,7 @@ label ch22_3_scene_825:
     # サイト：んぐっ……はんはほへわぉ！？  [voice 12199]
     $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch22_s_101"
-    s "Mmgh… Hanhahohewa!?{#ch22_s_101}"
+    s "Mmph… Wha' ish thish?!{#ch22_s_101}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：うぐ、なんだこれわ？  [voice 12200]
@@ -180,7 +180,7 @@ label ch22_3_scene_825:
     # シエスタ：うわあぁ……。
     $ show_sprites(("si 1 sad", "s 1 angry"))
     voice "ch22_si_041"
-    si "Whoa… That's an amazing sound, isn't it…{#ch22_si_041}"
+    si "Oh my… What a noise…{#ch22_si_041}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     hide]
@@ -214,33 +214,33 @@ label ch22_3_scene_826:
     # ハルナ：ふぅ。
     $ show_sprites(("ha 1 angry", "s 1"))
     voice "ch22_ha_015"
-    ha "Phew. Ready, set! *gulp*!{#ch22_ha_015}"
+    ha "Whew. Here goes! Chomp!{#ch22_ha_015}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：す、凄い音がしてるわよ？  [voice 3439]
     $ show_sprites(("ha 1 angry", "k 1 sad"))
     voice "ch22_k_034"
-    k "Th-That's an incredible sound!{#ch22_k_034}"
+    k "Wh-What a crunch!{#ch22_k_034}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：それは、鉱山キャベツです。  [voice 14913]
     $ show_sprites(("ha 1 angry", "si 1"))
     voice "ch22_si_042"
-    si "That's mine cabbage.{#ch22_si_042}"
+    si "That's mineshaft cabbage.{#ch22_si_042}"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：んぐんぐ……んぐぅ～～！！  [voice 2413]
     $ show_sprites(("ha 1 sad", "si 1"))
     voice "ch22_ha_016"
-    ha "Mng mng… Mnguuu~~!!{#ch22_ha_016}"
+    ha "Mmph, mmph… Mmmph!!{#ch22_ha_016}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：ハルナさん、大丈夫ですかっ！？  [voice 14914]
     $ show_sprites(("ha 1 sad", "si 1 angry"))
     voice "ch22_si_043"
-    si "Haruna, are you all right!?{#ch22_si_043}"
+    si "Haruna-san, are you all right?!{#ch22_si_043}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay2     hide]
@@ -325,7 +325,7 @@ label ch22_3_scene_828:
     c "It's highly nutritious and very healthy, isn't it. And the appearance is unusual, too.{#ch22_c_013}"
 
     # サイト：（コルベール先生と、オスマン学院長は
-    th "Colbert-sen and Headmaster Osmond are eating it properly. Fearsome, this fantasy world.{#ch22_s_109}"
+    th "Professor Colbert and Headmaster Osmond are eating it like it's nothing… This fantasy world is terrifying.{#ch22_s_109}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -353,7 +353,7 @@ label ch22_3_scene_829:
 
     # コルベール：次は、ミス・ヴァリエールの料理ですね。  [voice 1180]
     voice "ch22_c_014"
-    c "Next is Miss Valliere's dish.{#ch22_c_014}"
+    c "Next up is Miss Vallière's dish.{#ch22_c_014}"
 
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
     # オスマン：ほう、シチューかね。  [voice 4483]
@@ -379,7 +379,7 @@ label ch22_3_scene_829:
     # ルイズ：見た目だけじゃないわよっ！！
     $ show_sprites(("l 1 angry", "s 1"))
     voice "ch22_l_037"
-    l "It's not just the look! Hurry up and eat it, why don't you?{#ch22_l_037}"
+    l "It tastes good, too! Go on, try it!{#ch22_l_037}"
 
     menu:
         "Eat Louise's stew{#ch22_3_c_829_1}":
@@ -401,7 +401,7 @@ label ch22_3_scene_830:
     # サイト：どれどれ……はぐっ……んぐんぐっ……。  [voice 12208]
     $ show_sprites(("l 1 angry", "s 1"))
     voice "ch22_s_111"
-    s "Let's see… *gulp*… Mng mng…{#ch22_s_111}"
+    s "Let's see… Mmph… Mm, mm…{#ch22_s_111}"
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：おおっ、こ、これは！？  [voice 12209]
@@ -468,14 +468,14 @@ label ch22_3_scene_831:
     # サイト：キュルケにとっては、宿敵の料理じゃないか。
     $ show_sprites(("s 3",))
     voice "ch22_s_116"
-    s "For Kirche this is her sworn enemy's cooking. Why don't you check it with your own tongue?{#ch22_s_116}"
+    s "Kirche, your archrival made this. Why not taste it for yourself?{#ch22_s_116}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：それもそうね……。
     $ show_sprites(("k 1", "s 3"))
     voice "ch22_k_035"
-    k "True enough… Well then, I'll have some. *gulp*… Mm mm…{#ch22_k_035}"
+    k "Good point… Well, here goes. Mmph… Mmm…{#ch22_k_035}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：キュルケ、大丈夫か？
@@ -495,7 +495,7 @@ label ch22_3_scene_831:
     # キュルケ：んふっ……実にヴァリエールらしい味だわ。
     $ show_sprites(("l 1 angry", "k 1 happy"))
     voice "ch22_k_036"
-    k "Mm hmm… A very Valliere-like taste. How old are you this year? Making a stew like this… heh heh!{#ch22_k_036}"
+    k "Hehe… This has Vallière written all over it. How old are you, making stew like this? Hehehe!{#ch22_k_036}"
 
     # ルイズ：なによそれっ？  [voice 6645]
     voice "ch22_l_043"
@@ -540,7 +540,7 @@ label ch22_3_scene_832:
     # サイト：お前、ちゃんと味見したか？  [voice 12216]
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch22_s_119"
-    s "Did you taste it properly?{#ch22_s_119}"
+    s "Did you even taste it?{#ch22_s_119}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：はあっ！？
@@ -559,7 +559,7 @@ label ch22_3_scene_832:
     # ルイズ：サイトが審査員なんてやってるから、
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch22_l_048"
-    l "Because you were playing judge, I couldn't tell how it tasted!{#ch22_l_048}"
+    l "You were too busy playing judge to tell me if I'd seasoned it right!{#ch22_l_048}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：やっぱり。  [voice 12217]
@@ -598,7 +598,7 @@ label ch22_3_scene_833:
     # シエスタ：ミス・ヴァリエール……、
     $ show_sprites(("l 1 sad", "si 1 sad"))
     voice "ch22_si_045"
-    si "Miss Valliere… Um, does this have honey in it? It's often used as a secret ingredient…{#ch22_si_045}"
+    si "Miss Vallière… Um, did you put honey in this? People often add a little to bring out the flavor…{#ch22_si_045}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：ええ……。
@@ -644,7 +644,7 @@ label ch22_3_scene_833:
     # ルイズ：うるっさいわねぇ、ホントに。
     $ show_sprites(("l 3 angry", "s 3 sad"))
     voice "ch22_l_052"
-    l "Shut up, honestly. Don't you men nag me! Eat what your mistress gives you without complaint!?{#ch22_l_052}"
+    l "Oh, quit nagging! Be a man and eat what your mistress serves you without complaining!{#ch22_l_052}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -691,7 +691,7 @@ label ch22_3_scene_834:
     # シエスタ：これまで発表された料理を食べた限りでは、
     $ show_sprites(("si 1 angry",))
     voice "ch22_si_047"
-    si "Judging by what's been served so far, none of you know anything at all!!{#ch22_si_047}"
+    si "Having tasted the dishes so far, I can tell you one thing. None of you understand the first thing about cooking!{#ch22_si_047}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -706,13 +706,13 @@ label ch22_3_scene_834:
 
     # シエスタ：料理人は調理場に立った時から、
     voice "ch22_si_049"
-    si "From the moment a cook enters the kitchen, they must never forget their love for the one eating their food!{#ch22_si_049}"
+    si "The moment you step into the kitchen, you have to remember how much you care about the person you're cooking for!{#ch22_si_049}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：さすがシエスタ。
     $ show_sprites(("si 1 angry", "s 1 happy"))
     voice "ch22_s_125"
-    s "As expected of Siesta. Well said.{#ch22_s_125}"
+    s "That's Siesta for you. Well said!{#ch22_s_125}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：って、マルトーさんがおっしゃってました。  [voice 14921]
@@ -730,7 +730,7 @@ label ch22_3_scene_834:
     # シエスタ：さあ、みなさん召し上がってください。
     $ show_sprites(("si 1 happy", "s 1 angry"))
     voice "ch22_si_051"
-    si "Now, everyone, please eat. This is a special stew passed down from my great-great-grandfather!{#ch22_si_051}"
+    si "Please help yourselves, everyone! It's a special stew my great-grandfather taught me to make!{#ch22_si_051}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -739,7 +739,7 @@ label ch22_3_scene_834:
     # モンモランシー：ルイズがシチューを作ったっていうのに、
     $ show_sprites(("g 1", "m 4 sad"))
     voice "ch22_m_002"
-    m "Even though Louise made stew, you two serve the same thing… She must be pretty confident, that girl, don't you think?{#ch22_m_002}"
+    m "Louise just served us stew, and now this girl brings out the same thing… She must be awfully confident, don't you think?{#ch22_m_002}"
 
     # ギーシュ：まぁ。
     voice "ch22_g_002"
@@ -778,7 +778,7 @@ label ch22_3_scene_834:
     # シエスタ：サイトさんもハルナさんもこの料理を
     $ show_sprites(("si 1", "s 1 angry"))
     voice "ch22_si_053"
-    si "Both you and Haruna-san know this dish, don't you?{#ch22_si_053}"
+    si "Saito-san, Haruna-san, you both know this dish, don't you?{#ch22_si_053}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：これは、カレーだよっ！！
@@ -796,7 +796,7 @@ label ch22_3_scene_834:
     # サイト：ああっ、いただきます！
     $ show_sprites(("si 1 happy", "s 3 happy"))
     voice "ch22_s_130"
-    s "Ah, I'm eating! *gulp*, *chew chew*…{#ch22_s_130}"
+    s "All right, here goes! Mmph… Mmm…{#ch22_s_130}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：まさか、カレーが出てくるなんてなぁ……。  [voice 12227]
@@ -805,9 +805,9 @@ label ch22_3_scene_834:
     s "To think curry would show up here of all places…{#ch22_s_131}"
 
     menu:
-        "Curry is here!{#ch22_3_c_834_1}":
+        "I can't believe I get to eat curry!{#ch22_3_c_834_1}":
             jump ch22_3_scene_835
-        "Such a joyful dish!{#ch22_3_c_834_2}":
+        "What a treat!{#ch22_3_c_834_2}":
             jump ch22_3_scene_836
         "Teach Louise, too{#ch22_3_c_834_3}":
             jump ch22_3_scene_837
@@ -830,13 +830,13 @@ label ch22_3_scene_835:
     # シエスタ：ホントに、そうですね。
     $ show_sprites(("si 1", "s 3 happy"))
     voice "ch22_si_055"
-    si "Truly, isn't it. I'm a little grateful to my great-great-grandfather.{#ch22_si_055}"
+    si "It really is. I suppose I owe my great-grandfather a little thank-you.{#ch22_si_055}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：おかげで、サイトさんが、
     $ show_sprites(("si 4 happy", "s 3 happy"))
     voice "ch22_si_056"
-    si "Thanks to him, Saito-san was so happy…{#ch22_si_056}"
+    si "He's the reason I got to see you so happy, Saito-san…{#ch22_si_056}"
 
     # → next scene 838
     jump ch22_4
@@ -853,21 +853,21 @@ label ch22_3_scene_836:
     # サイト：こんなにうれしい料理が待っていたのなら、
     $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch22_s_133"
-    s "If I'd known such a wonderful dish was waiting, Louise's cooking wouldn't have stood a chance!!{#ch22_s_133}"
+    s "With a treat like this waiting for me, Louise never stood a chance, no matter how good her cooking was!{#ch22_s_133}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：あら、随分と言ってくれるじゃないの？
     $ show_sprites(("l 1 angry", "s 1 happy"))
     voice "ch22_l_053"
-    l "Oh, you certainly do talk. I suppose my stew was just sweet, childish stew, was it!?{#ch22_l_053}"
+    l "Oh, thanks a lot! I know, my stew's so sweet it's only fit for little kids!{#ch22_l_053}"
     $ tndl(-30)
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：もう、サイトになんか絶対に
     $ show_sprites(("l 3 angry", "s 1 happy"))
     voice "ch22_l_054"
-    l "Honestly! I'm never cooking for Saito again!{#ch22_l_054}"
+    l "That's it! I'm never cooking for you again, Saito!{#ch22_l_054}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
@@ -912,7 +912,7 @@ label ch22_3_scene_837:
     # サイト：それに、俺の国の料理、みんなに
     $ show_sprites(("si 1 angry", "s 3"))
     voice "ch22_s_136"
-    s "Besides, I want everyone to know the food of my country.{#ch22_s_136}"
+    s "Besides, I'd love everyone to try the food we make back home.{#ch22_s_136}"
     $ tndl(30)
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]

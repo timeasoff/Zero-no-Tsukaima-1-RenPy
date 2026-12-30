@@ -745,43 +745,43 @@ translate russian strings:
     new "Я больше волнуюсь за тебя, Луиза."
 
     old "How about becoming Kirche's maid?{#ch21_1_c_771_1}"
-    new "Как насчёт стать горничной Кирке?"
+    new "Может, станешь горничной Кирхе?"
 
     old "How about becoming Tabitha's maid?{#ch21_1_c_771_2}"
-    new "Как насчёт стать горничной Табасы?"
+    new "Может, станешь горничной Табиты?"
 
     old "How about becoming Guiche's maid?{#ch21_1_c_771_3}"
-    new "Как насчёт стать горничной Гиша?"
+    new "Может, станешь горничной Гиша?"
 
     old "Did you do it yourself before I came?{#ch21_1_c_776_1}"
     new "До того, как я пришёл, ты стирала сама?"
 
-    old "Does Louise actually like laundry?{#ch21_1_c_776_2}"
+    old "Does Louise actually like doing laundry?{#ch21_1_c_776_2}"
     new "Луиза и правда любит стирать?"
 
     old "I don't mind doing it again{#ch21_1_c_776_3}"
     new "Я не против снова стирать"
 
     old "What are you planning, Kirche?{#ch21_2_c_781_1}"
-    new "Что ты задумала, Кирке?"
+    new "Что ты задумала, Кирхе?"
 
     old "Calm down, Louise{#ch21_2_c_781_2}"
     new "Успокойся, Луиза"
 
     old "Help me, Tabitha{#ch21_2_c_781_3}"
-    new "Помоги мне, Табаса"
+    new "Помоги мне, Табита"
 
-    old "Does stomach medicine exist here?{#ch21_2_c_786_1}"
-    new "Существует ли здесь лекарство для желудка?"
+    old "Do you have anything for an upset stomach here?{#ch21_2_c_786_1}"
+    new "Здесь есть средство от несварения?"
 
     old "It's Siesta's specialty{#ch21_2_c_786_2}"
-    new "Это стихия Сиэсты"
+    new "Это стихия Сиесты"
 
-    old "I'd rather judge swimsuits{#ch21_2_c_786_3}"
-    new "Я бы лучше судил купальники"
+    old "I'd rather judge a swimsuit contest{#ch21_2_c_786_3}"
+    new "Я бы лучше судил конкурс купальников"
 
     old "Siesta, the favorite{#ch21_3_c_791_1}"
-    new "Сиэста — фаворит"
+    new "Сиеста — фаворитка"
 
     old "Louise, the dark horse{#ch21_3_c_791_2}"
     new "Луиза — тёмная лошадка"
@@ -790,7 +790,7 @@ translate russian strings:
     new "Я"
 
     old "Tabitha's room{#ch21_3_c_795_1}"
-    new "Комната Табасы"
+    new "Комната Табиты"
 
 
     old "Louise's room"
@@ -798,7 +798,7 @@ translate russian strings:
 
 
     old "About the cooking contest{#ch21_3_c_800_1}"
-    new "О кулинарном бое"
+    new "О кулинарном поединке"
 
     old "About Louise's strength{#ch21_3_c_800_2}"
     new "О силе Луизы"
@@ -813,7 +813,7 @@ translate russian strings:
     new "Убежать вместе"
 
     old "Destroy both countries{#ch21_3_c_1204_3}"
-    new "Уничтожить оба королевства"
+    new "Уничтожить обе страны"
 
     old "Tease her{#ch21_4_c_1493_1}"
     new "Подразнить её"
@@ -827,20 +827,20 @@ translate russian strings:
     old "Gladly!{#ch21_4_c_1498_1}"
     new "С удовольствием!"
 
-    old "That's a little…{#ch21_4_c_1498_2}"
-    new "Это немного…"
+    old "Well, I don't know…{#ch21_4_c_1498_2}"
+    new "Ну, я не знаю…"
 
     old "That aside…{#ch21_4_c_1498_3}"
-    new "Это всё, конечно…"
+    new "А всё-таки…"
 
-    old "Very confident?{#ch21_4_c_1503_1}"
-    new "Очень уверена?"
+    old "Is it your specialty?{#ch21_4_c_1503_1}"
+    new "Твоё коронное блюдо?"
 
     old "Never made it?{#ch21_4_c_1503_2}"
     new "Никогда не готовила?"
 
-    old "Don't know stew?{#ch21_4_c_1503_3}"
-    new "Не знаешь суп?"
+    old "You don't know what stew is?{#ch21_4_c_1503_3}"
+    new "Не знаешь, что такое суп?"
 
     old "Charcoal-grilled frog?{#ch21_4_c_1508_1}"
     new "Лягушка на углях?"
@@ -855,25 +855,25 @@ translate russian strings:
     new "Разбудить как обычно"
 
     old "Leave it to Siesta{#ch22_1_c_806_2}"
-    new "Поручить Сиэсте"
+    new "Поручить Сиесте"
 
-    old "Try a new method{#ch22_1_c_806_3}"
-    new "Попробовать новый метод"
+    old "Try something new{#ch22_1_c_806_3}"
+    new "Попробовать по-новому"
 
-    old "I want to eat it already{#ch22_1_c_812_1}"
+    old "I can't wait to taste it{#ch22_1_c_812_1}"
     new "Хочу скорее попробовать"
 
-    old "Did I bring stomach medicine?{#ch22_1_c_812_2}"
-    new "Я взял лекарство для желудка?"
+    old "Do we have anything for an upset stomach?{#ch22_1_c_812_2}"
+    new "У нас есть лекарство для желудка?"
 
     old "Don't overdo it{#ch22_1_c_812_3}"
     new "Не перестарайся"
 
-    old "Have Siesta try it{#ch22_2_c_819_1}"
-    new "Пусть попробует Сиэста"
+    old "Why don't you try it too, Siesta?{#ch22_2_c_819_1}"
+    new "Сиеста, попробуй и ты"
 
-    old "How about tasting it myself?{#ch22_2_c_819_2}"
-    new "Что если попробовать самому?"
+    old "Why don't you taste it yourself?{#ch22_2_c_819_2}"
+    new "Может, сама попробуешь?"
 
     old "I'll drink it!{#ch22_2_c_819_3}"
     new "Я выпью!"
@@ -884,8 +884,8 @@ translate russian strings:
     old "Offer it to Haruna{#ch22_3_c_824_2}"
     new "Предложить Харуне"
 
-    old "Pinch it timidly{#ch22_3_c_824_3}"
-    new "Боязливо ущипнуть"
+    old "Gingerly pick up a piece{#ch22_3_c_824_3}"
+    new "Осторожно взять кусочек"
 
     old "Eat Louise's stew{#ch22_3_c_829_1}"
     new "Съесть суп Луизы"
@@ -896,11 +896,11 @@ translate russian strings:
     old "Did you taste it?{#ch22_3_c_829_3}"
     new "Ты пробовала?"
 
-    old "Curry is here!{#ch22_3_c_834_1}"
-    new "Карри здесь!"
+    old "I can't believe I get to eat curry!{#ch22_3_c_834_1}"
+    new "Неужели я снова поем карри?!"
 
-    old "Such a joyful dish!{#ch22_3_c_834_2}"
-    new "Такое радостное блюдо!"
+    old "What a treat!{#ch22_3_c_834_2}"
+    new "Вот так сюрприз!"
 
     old "Teach Louise, too{#ch22_3_c_834_3}"
     new "Научи и Луизу"
@@ -908,11 +908,11 @@ translate russian strings:
     old "It's tasty, right?{#ch22_4_c_839_1}"
     new "Вкусно, да?"
 
-    old "I ate it as a kid{#ch22_4_c_839_2}"
-    new "Я ел его в детстве"
+    old "I ate these as a kid{#ch22_4_c_839_2}"
+    new "Я ел их в детстве"
 
-    old "I used to leave it{#ch22_4_c_839_3}"
-    new "Я его оставлял"
+    old "I used to leave mine untouched{#ch22_4_c_839_3}"
+    new "А раньше я их даже не трогал"
 
     old "Of course, curry{#ch22_4_c_844_1}"
     new "Конечно, карри"

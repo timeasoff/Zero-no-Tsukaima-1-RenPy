@@ -22,7 +22,7 @@ label ch22_4_scene_838:
     # シエスタ：ええっ、もちろん！
     $ show_sprites(("si 1 happy", "s 1 happy"))
     voice "ch22_si_059"
-    si "Eh? Of course! Just say the word anytime.{#ch22_si_059}"
+    si "Of course! Just let me know whenever you like!{#ch22_si_059}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：分かった。  [voice 12234]
@@ -43,10 +43,10 @@ label ch22_4_scene_838:
     # コルベール：うーむ、食べる人の立場に立った、
     $ show_sprites(("c 1 happy",))
     voice "ch22_c_017"
-    c "Hmm, a truly wonderful dish that puts itself in the eater's place, isn't it.{#ch22_c_017}"
+    c "Now that's a wonderful dish. You can tell she had the person she was cooking for in mind.{#ch22_c_017}"
 
     # サイト：（このカレーの感動は、きっと死ぬまで
-    th "I'll never forget the impression this curry made, I think… Not until I die.{#ch22_s_139}"
+    th "I don't think I'll ever forget how I felt tasting that curry…{#ch22_s_139}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -68,7 +68,7 @@ label ch22_4_scene_839:
     # コルベール：それでは最後に、ミス・タバサの料理です。  [voice 1184]
     $ show_sprites(("c 1",))
     voice "ch22_c_018"
-    c "Well then, last is Miss Tabitha's dish.{#ch22_c_018}"
+    c "And finally, Miss Tabitha's dish.{#ch22_c_018}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
@@ -80,14 +80,14 @@ label ch22_4_scene_839:
 
     # タバサ：２次発酵。  [voice 15640]
     voice "ch22_t_008"
-    t "Second fermentation.{#ch22_t_008}"
+    t "Second proof.{#ch22_t_008}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ニジハッコウ？
     $ show_sprites(("l 1 sad", "t 1"))
     voice "ch22_l_057"
-    l "Second fermentation? What's that? What kind of dish?{#ch22_l_057}"
+    l "Second proof? What's that? What kind of dish is it?{#ch22_l_057}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     image=+955, level=160, dir=1A]
@@ -116,7 +116,7 @@ label ch22_4_scene_839:
     # キュルケ：んー、焼きたてのいい香り！
     $ show_sprites(("k 4 happy",))
     voice "ch22_k_039"
-    k "Mm, the smell of fresh-baked bread! Let me have one right away!{#ch22_k_039}"
+    k "Mmm, I love the smell of freshly baked bread! Mind if I try one?{#ch22_k_039}"
 
     # [SPRITE   lay6     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -130,7 +130,7 @@ label ch22_4_scene_839:
     # ハルナ：やっぱり！
     $ show_sprites(("ha 1 happy", "s 1 angry"))
     voice "ch22_ha_023"
-    ha "I knew it! This is a copy bread, isn't it!!{#ch22_ha_023}"
+    ha "I knew it! Aren't these koppepan rolls?!{#ch22_ha_023}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
@@ -138,27 +138,27 @@ label ch22_4_scene_839:
     # ギーシュ：コッペパン？  [voice 1529]
     $ show_sprites(("g 1 sad",))
     voice "ch22_g_003"
-    g "Copy bread?{#ch22_g_003}"
+    g "Koppepan?{#ch22_g_003}"
 
     # [SPRITE   lay4     image=+555, level=160, dir=1A]
     # ギーシュ：この奇妙なパンのことを彼女が
     $ show_sprites(("g 1",))
     voice "ch22_g_004"
-    g "If she knows this strange bread, then that must be it—this is bread from another world, right?{#ch22_g_004}"
+    g "If she recognizes this curious bread, does that mean it comes from another world?{#ch22_g_004}"
 
     # [SPRITE   lay4     x=-96, y=0]
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：ああっ、そうだよっ！！
     $ show_sprites(("g 1", "s 1 happy"))
     voice "ch22_s_141"
-    s "Ah, that's right!! I never paid attention to the name, but I always ate it. Come to think of it, it's called a copy bread, this is!{#ch22_s_141}"
+    s "That's right! I ate them all the time without thinking about the name. Now I remember. Koppepan!{#ch22_s_141}"
 
     # [SPRITE   lay4     hide]
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：私達の世界では、ごく当たり前に手に入る
     $ show_sprites(("ha 1 happy", "s 1 happy"))
     voice "ch22_ha_024"
-    ha "In our world, it's an everyday bread you can get anywhere.{#ch22_ha_024}"
+    ha "You can get these rolls anywhere in our world.{#ch22_ha_024}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay7     hide]
@@ -166,7 +166,7 @@ label ch22_4_scene_839:
     # キュルケ：すごいじゃない、タバサっ！
     $ show_sprites(("k 1 happy",))
     voice "ch22_k_040"
-    k "Amazing, aren't you, Tabitha! How did you find out about this bread?{#ch22_k_040}"
+    k "That's amazing, Tabitha! How did you find out about these rolls?{#ch22_k_040}"
 
     # [SPRITE   lay6     x=224, y=0]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -183,13 +183,13 @@ label ch22_4_scene_839:
     # サイト：細かいことは取りあえず置いておいてさ、
     $ show_sprites(("s 1",))
     voice "ch22_s_142"
-    s "Let's leave the details for later and all eat already!{#ch22_s_142}"
+    s "We can talk about that later. Come on, everyone, dig in!{#ch22_s_142}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：ほら、シエスタも食べてごらんよっ！！  [voice 12238]
     $ show_sprites(("s 3 happy",))
     voice "ch22_s_143"
-    s "Look, Siesta, you eat some, too!!{#ch22_s_143}"
+    s "Here, Siesta, try one too!{#ch22_s_143}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
@@ -204,7 +204,7 @@ label ch22_4_scene_839:
     # コルベール：ほうほう、全体的に焼けているにもかかわらず、
     $ show_sprites(("c 1",))
     voice "ch22_c_019"
-    c "My, my. It's baked all over yet isn't crispy at all, is it?{#ch22_c_019}"
+    c "How interesting. It's baked all the way through, yet there's no hard crust at all.{#ch22_c_019}"
 
     # [SPRITE   lay9     x=224, y=0]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
@@ -218,7 +218,7 @@ label ch22_4_scene_839:
     # ギーシュ：見た目とは裏腹になんともみずみずしくて
     $ show_sprites(("l 1 happy", "g 2 happy"))
     voice "ch22_g_005"
-    g "Contrary to its appearance, it's so juicy, with a faint sweetness spreading in the mouth… Ah, what a sinful bread!{#ch22_g_005}"
+    g "You'd never guess how moist it is just by looking at it. And that delicate sweetness that fills your mouth… Ah, what a sinful temptation!{#ch22_g_005}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
@@ -232,14 +232,14 @@ label ch22_4_scene_839:
     # サイト：はぐはぐっ。
     $ show_sprites(("si 1", "s 3 happy"))
     voice "ch22_s_144"
-    s "Munch munch… Ah, yeah. It's so nostalgic I could cry.{#ch22_s_144}"
+    s "Mmm… Yeah. Tastes just like home. I could cry…{#ch22_s_144}"
 
     menu:
         "It's tasty, right?{#ch22_4_c_839_1}":
             jump ch22_4_scene_840
-        "I ate it as a kid{#ch22_4_c_839_2}":
+        "I ate these as a kid{#ch22_4_c_839_2}":
             jump ch22_4_scene_841
-        "I used to leave it{#ch22_4_c_839_3}":
+        "I used to leave mine untouched{#ch22_4_c_839_3}":
             jump ch22_4_scene_842
 
 label ch22_4_scene_840:
@@ -260,13 +260,13 @@ label ch22_4_scene_840:
     # シエスタ：あむあむっ。
     $ show_sprites(("si 1 happy", "s 1"))
     voice "ch22_si_062"
-    si "Munch munch. It really is delicious!{#ch22_si_062}"
+    si "Mmm… It really is delicious!{#ch22_si_062}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：こうして噛んでるだけでとても甘くて、
     $ show_sprites(("si 4 happy", "s 1"))
     voice "ch22_si_063"
-    si "Just chewing it like this is so sweet, I can't help smiling…{#ch22_si_063}"
+    si "The longer I chew, the sweeter it gets. I can't help smiling!{#ch22_si_063}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：ははっ、そりゃあいいや。  [voice 12241]
@@ -289,13 +289,13 @@ label ch22_4_scene_841:
     # サイト：ガキの頃からよく食べていたよ。  [voice 12242]
     $ show_sprites(("si 1", "s 1"))
     voice "ch22_s_147"
-    s "I've eaten it since I was a kid.{#ch22_s_147}"
+    s "I used to eat these all the time as a kid.{#ch22_s_147}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：こうして、そのまま食べてもおいしいし。
     $ show_sprites(("si 1", "s 3"))
     voice "ch22_s_148"
-    s "It's good just like this, and if you make a slit and put jam in it, it's delicious again.{#ch22_s_148}"
+    s "They're good plain, but try splitting one open and putting some jam inside. That's delicious, too.{#ch22_s_148}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：それはおいしそうですねっ！  [voice 14935]
@@ -318,7 +318,7 @@ label ch22_4_scene_842:
     # サイト：昔は、給食にでてきてさ、
     $ show_sprites(("si 1", "s 1"))
     voice "ch22_s_149"
-    s "Back then it came with school lunches, and I often left it uneaten. Now I think about it, what a waste.{#ch22_s_149}"
+    s "We used to get them with our school lunches. Half the time I didn't even touch mine. What a waste…{#ch22_s_149}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：キュウショク？  [voice 14936]
@@ -330,13 +330,13 @@ label ch22_4_scene_842:
     # サイト：えーと、学校で出る食事みたいなものなんだよ。  [voice 12245]
     $ show_sprites(("si 1 sad", "s 3"))
     voice "ch22_s_150"
-    s "Um, it's like a meal they serve at school.{#ch22_s_150}"
+    s "It's the meal they serve you at school.{#ch22_s_150}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：こんなに美味しく感じるなんてなぁ……。
     $ show_sprites(("si 1 sad", "s 1"))
     voice "ch22_s_151"
-    s "To think it tastes this good now… I suppose it's the taste of memories, after all…{#ch22_s_151}"
+    s "I never knew they could taste this good… Maybe it's all the memories they bring back…{#ch22_s_151}"
 
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # シエスタ：サイトさん……。  [voice 14937]
@@ -402,7 +402,7 @@ label ch22_4_scene_844:
     # オスマン：今日は手料理を通じて、
     $ show_sprites(("o 1",))
     voice "ch22_o_016"
-    o "Today was a good opportunity to learn the importance of 'sincerity' through home cooking.{#ch22_o_016}"
+    o "Today we've learned just how much it matters to put your heart into your cooking.{#ch22_o_016}"
 
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
     # オスマン：目的はどうあれ、今回の主賓であるサイトくん
@@ -414,14 +414,14 @@ label ch22_4_scene_844:
     # オスマン：このたび腕を競い合った５人の若人は、
     $ show_sprites(("o 1",))
     voice "ch22_o_018"
-    o "The five young people who competed today are all winners—no, I wouldn't be overstating it.{#ch22_o_018}"
+    o "I think it's fair to say that all five of today's contestants are winners.{#ch22_o_018}"
 
     # [SPRITE   lay10    x=224, y=0]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：失礼ながら、オールド・オスマン。
     $ show_sprites(("k 1 sad", "o 1"))
     voice "ch22_k_041"
-    k "Begging your pardon, Old Osmond. Such an ambiguous result doesn't satisfy me. I think it's important to make things clear-cut.{#ch22_k_041}"
+    k "With all due respect, Old Osmond, that won't do. We need a clear winner.{#ch22_k_041}"
 
     # オスマン：ふうむ。  [voice 4491]
     voice "ch22_o_019"
@@ -432,13 +432,13 @@ label ch22_4_scene_844:
     # コルベール：では、審査員で、美味しかった料理に
     $ show_sprites(("c 1", "o 1"))
     voice "ch22_c_021"
-    c "Then how about this: let the judges vote for the dish they found delicious, and decide the winner by that?{#ch22_c_021}"
+    c "Then why don't we have each judge vote for their favorite dish and let the votes decide?{#ch22_c_021}"
 
     # [SPRITE   lay10    image=+920, level=160, dir=1A]
     # オスマン：そうじゃな。
     $ show_sprites(("c 1", "o 1 happy"))
     voice "ch22_o_020"
-    o "Yes. Deciding a winner is fine.{#ch22_o_020}"
+    o "Very well. We can at least award first place.{#ch22_o_020}"
 
     # [BGM      bgm      stop=1000]
 

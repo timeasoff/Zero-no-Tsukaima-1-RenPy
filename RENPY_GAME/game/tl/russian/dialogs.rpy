@@ -4069,7 +4069,7 @@ translate russian strings:
     old "W-Wait. From this height, she won't survive…{#ch12_s_077}"
     new "П-Подожди. С такой высоты она не выживет…"
 
-    old "Weatherly-sama…"
+    old "Weatherby-sama…"
     new "Уэзерби-сама…"
 
     old "…{#ch12_s_078}"
@@ -11736,11 +11736,11 @@ translate russian strings:
     old "You really never listen to your mistress…{#ch19_l_241}"
     new "Ты и правда никогда не слушаешь госпожу…"
 
-    old "You always ignore my feelings!{#ch19_l_242}"
-    new "Ты вечно игнорируешь мои чувства!"
+    old "You never give a thought to how I feel!{#ch19_l_242}"
+    new "Тебе же вечно наплевать на мои чувства!"
 
-    old "I just renewed the contract so that you'd listen to me properly! That's it—a contract, a contract!!{#ch19_l_243}"
-    new "Я просто обновила договор, чтобы ты слушался! Вот и всё — договор, договор!!"
+    old "I just renewed our contract so you'd finally do as I say! That's all it was! A contract!{#ch19_l_243}"
+    new "Я просто заново заключила с тобой договор, чтобы ты наконец меня слушался! Да, договор! Всего лишь договор!"
 
     old "Contract.{#ch19_t_038}"
     new "Договор."
@@ -11748,8 +11748,8 @@ translate russian strings:
     old "Contract, is it… Hmm.{#ch19_k_054}"
     new "Договор… Хм."
 
-    old "Not a summoning contract. It's a contract that you'll come back properly!{#ch19_l_244}"
-    new "Не договор призыва. Это договор, что ты вернёшься как положено!"
+    old "It's not a summoning contract! It's a contract that says you have to come back to me!{#ch19_l_244}"
+    new "Это не договор призыва! По этому договору ты обязан ко мне вернуться!"
 
     old "Well, let's leave it at that. Right, darling?{#ch19_k_055}"
     new "Ну, пусть будет так. Да, дорогой?"
@@ -11757,44 +11757,44 @@ translate russian strings:
     old "…{#ch19_s_303}"
     new "…"
 
-    old "No good. My heart started pounding now of all times. A kiss, huh…{#ch19_s_304}"
-    new "Плохо. Сердце заколотилось именно сейчас. Поцелуй, однако…"
+    old "Oh man, now my heart's racing. She actually kissed me…{#ch19_s_304}"
+    new "Вот чёрт, только сейчас сердце заколотилось. Она же меня поцеловала…"
 
     old "Saito, your face is bright red.{#ch19_t_039}"
-    new "Сайто, у тебя лицо прямо красное."
+    new "Сайто, ты весь красный."
 
-    old "Ooh, you're young, partner. But the rest comes after the operation.{#ch19_d_033}"
-    new "О-о, ты молод, приятель. Но продолжение — после операции."
+    old "Ah, to be young again, partner! Save the rest for after the mission, though.{#ch19_d_033}"
+    new "Эх, молодость, напарник! Только продолжите уж после операции."
 
-    old "A-Ah. I know.{#ch19_s_305}"
-    new "А-А. Знаю."
+    old "Y-Yeah, I know.{#ch19_s_305}"
+    new "Д-Да, я знаю."
 
     old "L-Let's go, Kirche.{#ch19_l_245}"
-    new "И-Идём, Кирке."
+    new "И-Идём, Кирхе."
 
     old "Yes, yes. See you later, darling, Tabitha.{#ch19_k_056}"
-    new "Да-да. До встречи, дорогой, Табаса."
+    new "Да-да. До встречи, дорогой, Табита."
 
-    old "You're a cocky familiar who doesn't listen to your mistress!{#ch19_l_246}"
-    new "Ты дерзкий фамильяр, который не слушает госпожу!"
+    old "You're an insolent, disobedient excuse for a familiar!{#ch19_l_246}"
+    new "Ну и фамильяр же ты! Дерзишь и совсем не слушаешься госпожу!"
 
-    old "So once the academy is back to normal and the capital is saved, I'm going to re-educate you, absolutely!{#ch19_l_247}"
-    new "Так что когда академия вернётся в норму и столица будет спасена, я тебя непременно перевоспитаю!"
+    old "So once we've set things right at the academy and saved the capital, I'm going to teach you some manners!{#ch19_l_247}"
+    new "Вот наведём порядок в академии, спасём столицу, и я уж как следует возьмусь за твоё воспитание!"
 
-    old "So until then, don't get yourself hurt!{#ch19_l_248}"
-    new "Так что до тех пор не пострадай!"
+    old "So you'd better stay alive until then!{#ch19_l_248}"
+    new "Так что до тех пор не вздумай погибнуть!"
 
-    old "Got it? If you break even one of my orders, it's punishment!{#ch19_l_249}"
-    new "Понял? Нарушишь хоть одно моё указание — будет наказание!"
+    old "Understand? Disobey me and you'll be punished!{#ch19_l_249}"
+    new "Понял? Ослушаешься — накажу!"
 
     old "O-Oh… Got it.{#ch19_s_306}"
     new "О-О… Понял."
 
-    old "As long as you understand. Don't ever forget those words. Let's go, Kirche.{#ch19_l_250}"
-    new "Лишь бы ты понял. Никогда не забывай эти слова. Идём, Кирке."
+    old "Good. Don't you forget what I just told you. Come on, Kirche.{#ch19_l_250}"
+    new "Вот и хорошо. И смотри, не забудь, что я тебе сказала. Идём, Кирхе."
 
-    old "Yes, yes. Well… thanks for the meal.{#ch19_k_057}"
-    new "Да-да. Ну… спасибо за угощение."
+    old "Yes, yes. Well… aren't you two sweet enough to give me a toothache?{#ch19_k_057}"
+    new "Да-да. Ну вы и сладкая парочка…"
 
     old "Saito, let's go too.{#ch19_t_040}"
     new "Сайто, и нам пора."
@@ -11803,16 +11803,16 @@ translate russian strings:
     new "У-Угу."
 
     old "See you, Tabitha.{#ch19_k_058}"
-    new "До встречи, Табаса."
+    new "До встречи, Табита."
 
-    old "Gulp{#ch19_t_041}"
-    new "Глоток"
+    old "{i}(Nods.){/i}{#ch19_t_041}"
+    new "{i}(Кивает.){/i}"
 
     old "This way.{#ch19_t_042}"
     new "Сюда."
 
     old "O-Okay.{#ch19_s_308}"
-    new "О-Ок."
+    new "А-Ага."
 
     old "I wonder if Louise is all right…{#ch19_s_309}"
     new "Интересно, Луиза в порядке…"
@@ -11824,7 +11824,7 @@ translate russian strings:
     new "Ч-Что ещё?"
 
     old "That thing earlier… were you serious?{#ch19_k_060}"
-    new "То, что было раньше… ты серьёзно?"
+    new "Слушай, а то, что ты только что сделала… Ты всерьёз?"
 
     old "Eh… What thing?{#ch19_l_252}"
     new "А… Что именно?"
@@ -11835,20 +11835,20 @@ translate russian strings:
     old "Ugh.{#ch19_l_253}"
     new "Ох."
 
-    old "I can't believe a noble—and the daughter of a Valliere, no less—doing that to a commoner…{#ch19_k_062}"
-    new "Не верю, что дворянка — к тому же дочь Вальера — поцеловала простолюдина…"
+    old "To think a noblewoman, a daughter of House La Vallière no less, would kiss a commoner…{#ch19_k_062}"
+    new "Подумать только, дворянка, да ещё из рода Ла Вальер, поцеловала простолюдина…"
 
-    old "I hate to say it, but were you serious about it?{#ch19_k_063}"
-    new "Не хочу этого говорить, но ты и правда серьёзно?"
+    old "Surely you didn't mean that kiss… or did you?{#ch19_k_063}"
+    new "Ты же не всерьёз его поцеловала? Или всё-таки всерьёз?"
 
     old "T-That's none of your business!{#ch19_l_254}"
-    new "Т-Это тебя не касается!"
+    new "Т-Тебя это не касается!"
 
     old "It does concern me. Saito is my darling, after all.{#ch19_k_064}"
     new "Касается. Сайто же мой дорогой."
 
-    old "D-Don't decide that on your own!{#ch19_l_255}"
-    new "Н-Не решай это за меня!"
+    old "Y-You don't get to decide that all by yourself!{#ch19_l_255}"
+    new "А-А кто тебе дал право решать за двоих?!"
 
     old "Mm, but if you're serious, I'll have to rethink my position too… So, are you serious?{#ch19_k_065}"
     new "Хм, но если ты серьёзно, придётся и мне кое-что пересмотреть… Так ты серьёзно?"
@@ -11856,14 +11856,14 @@ translate russian strings:
     old "Oh, shut up, shut up!{#ch19_l_256}"
     new "Ах, отстань, отстань!"
 
-    old "Oh, I heard you perfectly. You declared you'd re-educate darling.{#ch19_k_066}"
-    new "О, я всё отлично слышала. Ты заявила, что перевоспитаешь дорогого."
+    old "Oh, I heard every word. You just said you were going to teach my darling some manners.{#ch19_k_066}"
+    new "А я всё слышала. Ты только что объявила, что возьмёшься за воспитание моего дорогого."
 
-    old "Poor darling, stuck with a brutal mistress like Louise.{#ch19_k_067}"
-    new "Бедный дорогой — с такой свирепой госпожой, как Луиза."
+    old "Poor darling, saddled with such a fierce mistress as you, Louise.{#ch19_k_067}"
+    new "Бедный мой дорогой! Ну и свирепая же ему досталась госпожа, Луиза."
 
-    old "You know what Louise is like. She'll throw darling out of her room, skip his meals, and mistreat him.{#ch19_k_068}"
-    new "Ты знаешь Луизу. Выгонит дорогого из комнаты, лишит еды, будет жестоко обращаться с ним."
+    old "Knowing you, you'll make my darling's life miserable, kicking him out of your room and sending him to bed hungry.{#ch19_k_068}"
+    new "Зная тебя, ты ведь совсем замучаешь моего дорогого. То из комнаты выгонишь, то без ужина оставишь."
 
     old "Ah, poor darling…{#ch19_k_069}"
     new "Ах, бедный дорогой…"
@@ -11874,51 +11874,51 @@ translate russian strings:
     old "Well, fine.{#ch19_k_070}"
     new "Ну, ладно."
 
-    old "The more you mistreat darling, the more likely he'll become only mine.{#ch19_k_071}"
-    new "Чем больше ты будешь дурно обращаться с дорогим, тем выше шанс, что он станет только моим."
+    old "The worse you treat my darling, the better my chances of having him all to myself.{#ch19_k_071}"
+    new "Чем хуже ты обращаешься с моим дорогим, тем больше у меня шансов заполучить его себе."
 
     old "W-What!? You're a noble, flirting with a commoner—aren't you ashamed?{#ch19_l_258}"
     new "Т-Ты что!? Дворянка, увиваешься за простолюдином — тебе не стыдно?"
 
-    old "Love knows no rank. If anything, I'd even take a noble title for darling.{#ch19_k_072}"
-    new "Любовь не знает сословий. Более того, я даже готова получить дворянский титул ради дорогого."
+    old "Rank has nothing to do with love. If it comes to that, I could even get my darling a title of his own.{#ch19_k_072}"
+    new "В любви сословия не важны. Если понадобится, я и дворянский титул для моего дорогого раздобуду."
 
-    old "T-That's no good! Saito is only my familiar; you can't take him!{#ch19_l_259}"
-    new "Т-Это нельзя! Сайто только мой фамильяр, ты не можешь его забрать!"
+    old "N-No, you can't! Saito's my familiar, mine alone! You can't take him away from me!{#ch19_l_259}"
+    new "Н-Нет, нельзя! Сайто мой фамильяр, только мой! Не отдам его тебе-е-е!"
 
     old "…{#ch19_mage_001}"
     new "…"
 
-    old "Oh dear. You made such a fuss that the enemy gathered.{#ch19_k_073}"
-    new "Ой-ой. Ты шумела так, что враг собрался."
+    old "Oh, look. All that shouting of yours has brought the enemy running.{#ch19_k_073}"
+    new "Ну вот, на твои крики и враги сбежались."
 
-    old "What are you talking about! It's because Kirche said something strange!{#ch19_l_260}"
-    new "О чём ты! Это Кирке сказала что-то странное!"
+    old "Wh-What?! You're the one who started spouting nonsense, Kirche!{#ch19_l_260}"
+    new "Ч-Что?! Это ты, Кирхе, начала нести всякую чушь!"
 
-    old "Enough! Everyone, finish them off!{#ch19_l_261}"
-    new "Хватит! Всех уничтожить!"
+    old "I've had enough! I'll take them all down!{#ch19_l_261}"
+    new "Всё, с меня хватит! Я их всех разнесу!"
 
     old "Ooh, scary, scary.{#ch19_k_074}"
     new "Ой, страшно, страшно."
 
-    old "We managed to beat them, didn't we.{#ch19_l_262}"
-    new "Нам удалось их одолеть, да."
+    old "We got them in the end, didn't we?{#ch19_l_262}"
+    new "Ну вот, кое-как мы с ними справились."
 
     old "We're short on time. Could you show us that spell of yours already?{#ch19_k_075}"
-    new "Времени мало. Не можешь ли ты уже показать своё заклинание?"
+    new "Похоже, времени в обрез. Может, уже покажешь мне своё таинственное заклинание?"
 
-    old "I know.{#ch19_l_263}"
-    new "Знаю."
+    old "All right.{#ch19_l_263}"
+    new "Хорошо."
 
     old "Louise, still not ready?{#ch19_k_076}"
     new "Луиза, ещё не готова?"
 
-    old "I've just finished the incantation. Come forth, that which is not here… Be as though you were here.{#ch19_l_264}"
-    new "Я только что завершила заклинание. Появись, того, чего здесь нет… Будь так, будто ты здесь."
+    old "I've just finished the incantation. Let that which is absent… appear as though it were here.{#ch19_l_264}"
+    new "Я как раз закончила читать заклинание. Да предстанет перед нами то, чего здесь нет… словно оно здесь."
 
 
-    old "Wha… Such a thing!{#ch19_k_077}"
-    new "Что… Как это!"
+    old "Wh… H-How is this possible?!{#ch19_k_077}"
+    new "Ч-Что… Как такое возможно?!"
 
     old "Looks like it worked.{#ch19_t_043}"
     new "Похоже, получилось."
@@ -11926,8 +11926,8 @@ translate russian strings:
     old "Eh…!?{#ch19_s_310}"
     new "А…!?"
 
-    old "At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.{#ch19_s_311}"
-    new "В тот миг я не поверил своим глазам. В небе мгновенно появились десятки воздушных кораблей с гербом Тристании."
+    old "I couldn't believe my eyes. In the blink of an eye, a fleet of dozens of airships bearing the crest of Tristain appeared overhead.{#ch19_s_311}"
+    new "Я не поверил своим глазам. В одно мгновение в небе возник целый флот — десятки воздушных кораблей с гербом Тристейна."
 
     old "Louise's Void magic had succeeded perfectly.{#ch19_s_312}"
     new "Магия Пустоты Луизы сработала превосходно."
@@ -11935,68 +11935,68 @@ translate russian strings:
     old "So that's what she meant by the spell she'd use…{#ch19_s_313}"
     new "Так вот что она имела в виду, говоря о заклинании…"
 
-    old "As expected of Louise. She really is my mistress!{#ch19_s_314}"
-    new "Как и подобает Луизе. Она и правда моя госпожа!"
+    old "Way to go, Louise! That's my mistress for you!{#ch19_s_314}"
+    new "Ай да Луиза! Вот это я понимаю, моя госпожа!"
 
     old "We need to hurry too.{#ch19_t_044}"
     new "И нам нужно поспешить."
 
-    old "Right. The headmaster's office is right in front of us. Shall we go in one rush?{#ch19_s_315}"
-    new "Да. Кабинет директора уже прямо перед нами. Пойдём сразу, одним рывком?"
+    old "Yeah. The headmaster's office is right there. Let's make a dash for it!{#ch19_s_315}"
+    new "Да. До кабинета директора рукой подать. Может, рванём туда одним махом?"
 
     old "Wh-What is that huge fleet! Where did so many…{#ch19_w_001}"
     new "Ч-Что это за огромный флот! Откуда столько…"
 
-    old "That's not in the data.{#ch19_ak_001}"
-    new "Такого в данных нет."
+    old "Impossible! Our intelligence said nothing about this!{#ch19_ak_001}"
+    new "Не может быть! В донесениях об этом ни слова!"
 
-    old "Weatherly-sama, the soldiers are panicking! They're leaving their posts and running around!{#ch19_ak_002}"
+    old "Weatherby-sama, the soldiers are panicking! They're leaving their posts and running around!{#ch19_ak_002}"
     new "Уэзерби-сама, солдаты паникуют! Покидают посты и мечутся!"
 
-    old "Panicking here plays right into the enemy's hands. Tell them to restore formation at once.{#ch19_w_002}"
-    new "Паниковать здесь — на руку врагу. Прикажите немедленно восстановить строй."
+    old "If we panic now, we'll play right into their hands. Tell the troops to regroup at once.{#ch19_w_002}"
+    new "Только паники нам и не хватало. Врагу это и нужно. Немедленно прикажи солдатам восстановить строй."
 
     old "Yes!{#ch19_ak_003}"
     new "Да!"
 
-    old "Who could have done this… Don't tell me Tristain has been retaken?{#ch19_w_003}"
+    old "Who's behind this? Don't tell me they've taken back Tristania?!{#ch19_w_003}"
     new "Кто мог это сделать… Неужто Тристанию отвоевали?"
 
-    old "Y-You people…!{#ch19_w_004}"
-    new "В-Вы это…!"
+    old "Y-You…!{#ch19_w_004}"
+    new "В-Вы…!"
 
     old "S-Saito…!?{#ch19_ak_004}"
     new "С-Сайто…!?"
 
-    old "Weatherly. And Akina. We've come to demand you return our academy and Haruna.{#ch19_s_316}"
-    new "Уэзерби. И Акина. Мы пришли потребовать вернуть нам академию и Харуну."
+    old "Weatherby! Akina! We've come to take back our academy and get Haruna back, too.{#ch19_s_316}"
+    new "Уэзерби! Акина! Мы пришли за нашей академией и за Харуной."
 
-    old "I'm surprised. That you made it this far…{#ch19_w_005}"
-    new "Удивлена. Что вы дошли так далеко…"
+    old "Well, well. I never thought you'd get this far…{#ch19_w_005}"
+    new "Вот уж не ожидала, что вы сумеете сюда добраться…"
 
-    old "If you're surprised, I'm more surprised. That you were the enemy, Weatherly.{#ch19_s_317}"
-    new "Если ты удивлена, то я ещё больше. Что ты оказалась врагом, Уэзерби."
+    old "You think you're surprised? Imagine how I felt when I found out you were the enemy, Weatherby.{#ch19_s_317}"
+    new "Это ты-то удивлена? А каково было мне узнать, что ты наш враг, Уэзерби?"
 
-    old "Well, things were going well up to here. Everything was going according to script…{#ch19_w_006}"
-    new "Ну, до сих пор всё шло хорошо. Всё шло по сценарию…"
+    old "Well, it was going so well until now. Everything was unfolding just as I'd scripted it…{#ch19_w_006}"
+    new "А ведь до сих пор всё шло так хорошо… Точно по сценарию…"
 
     old "…{#ch19_t_045}"
     new "…"
 
-    old "Tabitha… The spell seems to have worn off. Was it too shallow, I wonder?{#ch19_w_007}"
-    new "Табаса… Похоже, заклинание спало. Интересно, оно было слишком слабым?"
+    old "Tabitha… It seems you've broken free of my spell. Perhaps it didn't take hold properly?{#ch19_w_007}"
+    new "Табита… Похоже, заклинание спало. Интересно, оно было слишком слабым?"
 
-    old "Weatherly, won't you surrender here? I don't want to hurt you—or Haruna.{#ch19_s_318}"
-    new "Уэзерби, не сдашься ли ты здесь? Я не хочу ранить тебя — и Харуну."
+    old "Weatherby, please surrender. I don't want to hurt you or Haruna.{#ch19_s_318}"
+    new "Уэзерби, прошу тебя, сдавайся. Я не хочу причинять боль ни тебе, ни Харуне."
 
-    old "This one dares to mock Weatherly-sama!{#ch19_ak_005}"
-    new "Как он смеёт насмехаться над Уэзерби-сама!"
+    old "How dare you mock Weatherby-sama?!{#ch19_ak_005}"
+    new "Как ты смеешь насмехаться над Уэзерби-сама?!"
 
-    old "I see. That fleet seems to be the work of Louise and Saito. We underestimated your strength.{#ch19_w_008}"
-    new "Понятно. Этот флот — дело рук Луизы и Сайто. Мы недооценили вашу силу."
+    old "I see. So it looks like you and Louise are behind that fleet, Saito. We seem to have underestimated you.{#ch19_w_008}"
+    new "Понятно. Похоже, этот флот — ваших с Луизой рук дело, Сайто. Видимо, мы вас недооценили."
 
-    old "Weatherly-sama, we still have hostages and bombs. We could even detonate them…{#ch19_ak_006}"
-    new "Уэзерби-сама, у нас ещё есть заложники и бомбы. Мы можем даже взорвать их…"
+    old "Weatherby-sama, we still have the hostages and the bombs. If need be, we could set the bombs off…{#ch19_ak_006}"
+    new "Уэзерби-сама, у нас ещё остались заложники и бомбы. Если надо, мы можем устроить взрыв…"
 
     old "Stop it, Akina. We'd be caught in the explosion too, along with our allies.{#ch19_w_009}"
     new "Прекрати, Акина. Мы сами пострадаем от взрыва — и союзники тоже."
@@ -12008,62 +12008,62 @@ translate russian strings:
     old "What! Why isn't it working?{#ch19_w_011}"
     new "Что! Почему не срабатывает?"
 
-    old "We've already countered that magic. Look—these.{#ch19_s_319}"
-    new "Ответ на неё уже найден. Смотри — эти."
+    old "We came prepared for that spell. See these?{#ch19_s_319}"
+    new "Мы уже знаем, как защититься от этого заклинания. Видишь?"
 
     old "W-What… Earplugs!? No, no way…!{#ch19_w_012}"
-    new "Ч-Что… Беруши!? Не, не может быть…!"
+    new "Ч-Что… Беруши?! Н-Не может быть…!"
 
-    old "Weatherly. Your magic controls people through sound they can't hear, doesn't it?{#ch19_s_320}"
-    new "Уэзерби. Твоя магия управляет людьми звуком, который они не слышат, верно?"
+    old "Weatherby. Your magic controls people through sound they can't hear, doesn't it?{#ch19_s_320}"
+    new "Уэзерби, ты ведь подчиняешь людей с помощью звука, который человеческое ухо не улавливает, верно?"
 
     old "But these earplugs have a wind spell that cancels it. In other words, we can resist it.{#ch19_s_321}"
-    new "Но на этих берушах есть заклинание ветра, которое её нейтрализует. Иными словами, мы можем противостоять ей."
+    new "А на эти беруши наложено заклинание Ветра, которое нейтрализует твою магию. Вот она на нас и не действует."
 
-    old "Ugh, lies… Lies! This magic is special—only my family can use it.{#ch19_w_013}"
-    new "Ох, ложь… Ложь! Эта магия особенная — её может применять только мой род."
+    old "Y-You're lying… You're lying! This is a special spell only my family can cast!{#ch19_w_013}"
+    new "В-Врёшь… Врёшь! Это особое заклинание, им владеют только в моём роду!"
 
-    old "There's no way its mechanism could be known so easily!!{#ch19_w_014}"
-    new "Не может быть, что её устройство так легко раскрыли!!"
+    old "There's no way you could have figured out how it works so easily!{#ch19_w_014}"
+    new "Вы не могли так легко разгадать, как оно действует!"
 
-    old "Ah, it was I who deciphered it.{#ch19_o_001}"
-    new "Ах, это я её расшифровал."
+    old "Ah, I'm the one who worked that out.{#ch19_o_001}"
+    new "А это уж я разгадал."
 
     old "N-No… But you were confined in the headmaster's office the whole time…{#ch19_w_015}"
     new "Н-Нет… Но ты всё это время был заперт в кабинете директора…"
 
-    old "You shouldn't underestimate my Mortosgnir.{#ch19_o_002}"
+    old "You shouldn't underestimate my Mótsognir.{#ch19_o_002}"
     new "Не стоит недооценивать моего Мотсогнира."
 
-    old "At full strength, he could round-trip to the capital in a day—not just the academy.{#ch19_o_003}"
-    new "В полной форме он за день сходит туда и обратно не только до академии, но и до столицы."
+    old "When he's in top form, he can do more than run around the academy. He can make it all the way to the capital and back in a day!{#ch19_o_003}"
+    new "Когда он в форме, ему что академия! Он и до столицы за день успеет сбегать и обратно вернуться."
 
-    old "Conveniently, this academy has people studying all sorts of magic.{#ch19_o_004}"
-    new "Как раз кстати, в этой академии есть люди, изучающие самые разные заклинания."
+    old "As luck would have it, there's a fellow at this academy who studies all sorts of magic.{#ch19_o_004}"
+    new "А в академии, по счастью, есть один человек, который изучает самые разные виды магии."
 
-    old "I put him in touch with one, and he worked out a countermeasure in one go.{#ch19_o_005}"
-    new "Я связал его с одним из них — и тот разработал средство с первого раза."
+    old "Once I got in touch with him, he came up with a way to counter your spell in no time.{#ch19_o_005}"
+    new "Стоило мне с ним связаться, как он тут же придумал, как защититься от твоего заклинания."
 
     old "Well, your mistake was letting me hear that incantation.{#ch19_o_006}"
     new "Ну, твоя ошибка в том, что ты дала мне услышать это заклинание."
 
-    old "No, no, you're still young—still young. Ho ho ho ho.{#ch19_o_007}"
-    new "Нет-нет, ты ещё молод — молод. Хо-хо-хо-хо."
+    old "Ah, you've still got a lot to learn, young lady. Ho ho ho!{#ch19_o_007}"
+    new "Эх, молода ты ещё, молода… Хо-хо-хо!"
 
     old "Is this the end? Is this the end? No—I can't just slink away like this. My… my…{#ch19_w_016}"
     new "Конец? Конец? Нет — я не могу уйти опозоренной. Моя… моя…"
 
-    old "Akina, don't leave my side! If it comes to it, I'll take down Old Osmond and Gandalfr!{#ch19_w_017}"
-    new "Акина, не отходи от меня! Если придётся, я убью старика Османа и Гандальфа!"
+    old "Akina, stay close to me! If it comes to this, I'll at least take Old Osmond and Gandálfr down with me!{#ch19_w_017}"
+    new "Акина, ни на шаг от меня! Раз уж дело дошло до этого, заберу с собой хотя бы Старого Османа и Гандальва!"
 
-    old "Here I come, Gandalfr! Receive the fangs and claws of my resentment and rage!{#ch19_w_018}"
-    new "Иду, Гандальф! Прими клыки и когти моей обиды и гнева!"
+    old "Here I come, Gandálfr! Feel the bite of my fury, the claws of my despair!{#ch19_w_018}"
+    new "Берегись, Гандальв! Пусть вонзятся в тебя клыки моего гнева и когти моего отчаяния!"
 
-    old "I'll follow you anywhere, Weatherly-sama!{#ch19_ak_008}"
-    new "Я последую за тобой куда угодно, Уэзерби-сама!"
+    old "I'll follow you anywhere, Weatherby-sama!{#ch19_ak_008}"
+    new "Я пойду за вами хоть на край света, Уэзерби-сама!"
 
-    old "So we have to fight after all, huh.{#ch19_s_322}"
-    new "Значит, всё-таки придётся драться, да."
+    old "So we have to fight after all, huh?{#ch19_s_322}"
+    new "Значит, без боя всё-таки не обойтись."
 
     old "They're coming.{#ch19_t_046}"
     new "Они идут."
@@ -12071,7 +12071,7 @@ translate russian strings:
     old "Come now, kill me. I'm a member of Reconquista now. I won't live in disgrace.{#ch19_w_019}"
     new "Ну же, убивай. Теперь я член Реконкисты. Я не хочу жить в позоре."
 
-    old "No, Weatherly-sama! What about the village's restoration? Your honor?{#ch19_ak_009}"
+    old "No, Weatherby-sama! What about the village's restoration? Your honor?{#ch19_ak_009}"
     new "Нет, Уэзерби-сама! А восстановление деревни? А ваша честь?"
 
     old "Homeland? Honor?{#ch19_t_047}"
@@ -12080,41 +12080,41 @@ translate russian strings:
     old "Stop it, Akina.{#ch19_w_020}"
     new "Прекрати, Акина."
 
-    old "No! I may be a fleeting life, but you created me, Weatherly-sama.{#ch19_ak_010}"
-    new "Нет! Я могу быть мимолётной жизнью, но ты меня создала, Уэзерби-сама."
+    old "No! My life may be fleeting, but you're the one who gave it to me, Weatherby-sama!{#ch19_ak_010}"
+    new "Нет! Пусть мне и не суждено жить долго, но эту жизнь подарили мне вы, Уэзерби-сама!"
 
     old "So if it saves your life, I'd do anything…{#ch19_ak_011}"
-    new "Так что если это спасёт твою жизнь, я сделаю что угодно…"
+    new "Я на всё готова, лишь бы спасти вас…"
 
     old "There seems to be more to this. Well, won't you tell us? I won't do you any harm.{#ch19_o_008}"
-    new "Похоже, тут есть свои обстоятельства. Ну, не расскажете ли? Я не причиню вам вреда."
+    new "Видать, у вас на то были свои причины. Может, расскажете? Обещаю, хуже вам от этого не будет."
 
-    old "Weatherly-sama never cared about Reconquista's ideals or reforming the world.{#ch19_ak_012}"
+    old "Weatherby-sama never cared about Reconquista's ideals or reforming the world.{#ch19_ak_012}"
     new "Уэзерби-сама никогда не заботилась об идеалах Реконкисты или переменах в мире."
 
     old "She just wanted to live quietly in her home village with its people. That alone made her happy.{#ch19_ak_013}"
-    new "Она просто хотела тихо жить в родной деревне с её людьми. Этого ей было достаточно для счастья."
+    new "Для счастья ей хватало тихой жизни в родной деревне среди односельчан."
 
-    old "And that…{#ch19_ak_014}"
-    new "И это…"
+    old "But then…{#ch19_ak_014}"
+    new "Но однажды…"
 
     old "One day, Tristain stripped her of her noble status and took the village away.{#ch19_ak_015}"
-    new "Однажды Тристания лишила её дворянского титула и отобрала деревню."
+    new "Тристейн лишил её дворянства и отобрал у неё деревню."
 
-    old "Reconquista promised to restore her status and her village to the depressed Weatherly. So she had no choice but to…{#ch19_ak_016}"
-    new "Реконкиста пообещала опечаленной Уэзерби вернуть титул и деревню. Поэтому ей пришлось…"
+    old "When Weatherby-sama was at her lowest, the Reconquista promised to restore her title and give her village back. So she had no choice but to…{#ch19_ak_016}"
+    new "Уэзерби-сама была в отчаянии, и тут Реконкиста пообещала вернуть ей титул и деревню. Вот ей и пришлось…"
 
     old "…{#ch19_w_021}"
     new "…"
 
     old "So you took revenge on Tristain because you had no choice, is that it?{#ch19_o_009}"
-    new "Так ты отомстила Тристании, потому что не было выбора, да?"
+    new "Значит, тебе поневоле пришлось мстить Тристейну. Так, что ли?"
 
-    old "My father was a noble, my mother a beast-person. Father lost his noble status for marrying her, and we were driven from our manor and lands.{#ch19_w_022}"
-    new "Отец был дворянином, мать — зверочеловеком. Отец лишился дворянства из-за брака с ней, и нас изгнали из поместья и земель."
+    old "My father was a nobleman. My mother was one of the beastfolk. For marrying her, my father was stripped of his rank and driven from his home and lands.{#ch19_w_022}"
+    new "Мой отец был дворянином, мать — из племени зверолюдей. За то, что отец женился на ней, его лишили дворянства и прогнали из собственного поместья, с собственных земель."
 
     old "I can never forget what Tristain did.{#ch19_w_023}"
-    new "Я никогда не смогу забыть, что сделала Тристания."
+    new "Я никогда не забуду, что с нами сделал Тристейн."
 
     old "Really?{#ch19_t_048}"
     new "Правда?"
@@ -12122,11 +12122,11 @@ translate russian strings:
     old "What do you mean, 'really'?{#ch19_w_024}"
     new "Что значит «правда»?"
 
-    old "I'm saying you're mistaken.{#ch19_o_010}"
-    new "Я говорю, что ты заблуждаешься."
+    old "She means you may have misunderstood what happened.{#ch19_o_010}"
+    new "Она хочет сказать, что ты, видимо, неверно поняла, в чём дело."
 
-    old "It's true that beast-people are reviled and suffer unjust discrimination. That much is fact.{#ch19_o_011}"
-    new "Верно, что зверолюдей порицают и они терпят несправедливую дискриминацию. Это правда."
+    old "It's true that people shun the beastfolk and treat them unfairly through no fault of their own.{#ch19_o_011}"
+    new "Верно, зверолюдей сторонятся и притесняют, хотя те ни в чём не виноваты."
 
     old "But… the reason you lost your noble status was almost certainly your magic.{#ch19_o_012}"
     new "Но… причиной утраты твоего дворянского титула почти наверняка стала твоя магия."
@@ -12134,21 +12134,21 @@ translate russian strings:
     old "Forbidden magic.{#ch19_t_049}"
     new "Запретная магия."
 
-    old "Yes… Touching forbidden magic is a grave sin in itself.{#ch19_o_013}"
-    new "Да… Само прикосновение к запретной магии — уже тяжкий грех."
+    old "Indeed… To dabble in forbidden magic is a grave offense in itself.{#ch19_o_013}"
+    new "Именно… Нарушить такой запрет — уже само по себе тяжкое преступление."
 
-    old "Probably, though. Your parents didn't tell you the truth because they wanted you to forget the forbidden magic.{#ch19_o_014}"
-    new "Наверное. Твои родители не сказали тебе правду, потому что хотели, чтобы ты забыла запретную магию."
+    old "My guess is that your parents kept the truth from you because they wanted you to forget that spell.{#ch19_o_014}"
+    new "Думается мне, родители скрыли от тебя правду в надежде, что ты забудешь это запретное заклинание."
 
-    old "I see. The magic I learned—it is indeed forbidden magic that controls the heart.{#ch19_w_025}"
-    new "Понятно. Магия, которую я выучила, — и правда запретная магия, управляющая сердцами."
+    old "I see. The spell I learned does let me control people's minds. And that is forbidden.{#ch19_w_025}"
+    new "Понимаю. Заклинание, которое я освоила, и впрямь позволяет подчинять себе чужую волю. А это запрещено."
 
 
     old "I don't intend to beg for my life now. But, Saito, there are times when a person must fight for honor.{#ch19_w_026}"
     new "Я не собираюсь сейчас просить пощады. Но, Сайто, бывают времена, когда человек должен сражаться за честь."
 
-    old "I'm not from this world, so I don't know about honor. I just protected everyone.{#ch19_s_323}"
-    new "Я не из этого мира, поэтому не понимаю чести. Я просто защищал всех."
+    old "I'm not from this world, so what do I know about honor? I was just protecting everyone.{#ch19_s_323}"
+    new "Я не из этого мира. Что я понимаю в вашей чести? Я просто защищал своих."
 
     old "…{#ch19_ak_018}"
     new "…"
@@ -12157,37 +12157,37 @@ translate russian strings:
     new "Верни Харуну."
 
     old "Ah, I understand. I'll do what I can.{#ch19_w_027}"
-    new "Ах, понятно. Я сделаю что смогу."
+    new "Хорошо. Сделаю всё, что в моих силах."
 
-    old "Looks like the soldiers and ships have withdrawn. Well, the academy's crisis is over.{#ch19_o_015}"
-    new "Похоже, солдаты и корабли отступили. Ну, кризис в академии миновал."
+    old "Looks like the troops and the warships have withdrawn. The academy's safe for now, then.{#ch19_o_015}"
+    new "Похоже, и солдаты, и военные корабли отступили. Что ж, пока академии ничто не грозит."
 
-    old "A lot happened, but that's the end of this affair, isn't it, partner?{#ch19_d_034}"
-    new "Многое случилось, но на этом дело закрыто, приятель?"
+    old "It's been quite a ride… but I guess that wraps it up, eh, partner?{#ch19_d_034}"
+    new "Ну и заварушка была… Что, напарник, на этом дело можно считать закрытым?"
 
     old "S-Saito…{#ch19_l_266}"
     new "С-Сайто…"
 
-    old "Y-Yeah… Louise.{#ch19_s_325}"
-    new "Д-Да… Луиза."
+    old "H-Hey… Louise.{#ch19_s_325}"
+    new "П-Привет… Луиза."
 
-    old "Darling, Tabitha, I'm glad you're unhurt. Well, I believed in you, though.{#ch19_k_078}"
-    new "Дорогой, Табаса, рада, что вы не пострадали. Ну, я в вас верила."
+    old "Darling, Tabitha! I'm so glad you're both safe. Not that I ever doubted you.{#ch19_k_078}"
+    new "Дорогой, Табита, как я рада, что вы оба целы! Хотя я в вас и не сомневалась."
 
-    old "Everyone safe? Then everything worked out. Good.{#ch19_c_106}"
-    new "Все целы? Тогда всё получилось. Хорошо."
+    old "Is everyone all right? I'm so glad things worked out.{#ch19_c_106}"
+    new "Все целы? Какое счастье, что всё обошлось."
 
     old "Saito-san! You're safe! Thank goodness!{#ch19_si_001}"
     new "Сайто-сан! Вы живы! Слава богу!"
 
     old "S-Siesta! I'm glad you're safe too.{#ch19_s_326}"
-    new "С-Сиэста! Я рад, что и ты в порядке."
+    new "С-Сиеста! Я рад, что и ты в порядке."
 
-    old "Listen, Saito-san. When I came to, I was tied up with rope inside Miss Valliere's chest of drawers.{#ch19_si_002}"
-    new "Слушайте, Сайто-сан. Когда я пришла в себя, я была связана верёвкой в комоде мисс Вальер."
+    old "Listen to this, Saito-san! When I came to, I was tied up inside the wardrobe in Miss Vallière's room!{#ch19_si_002}"
+    new "Представляете, Сайто-сан, очнулась я в шкафу в комнате мадемуазель Вальер, да ещё и связанная!"
 
-    old "I was so scared, so scared… But somehow the rope loosened, and I could run to you.{#ch19_si_003}"
-    new "Я так боялась, так боялась… Но верёвка как-то ослабла, и я смогла прибежать к вам."
+    old "I was so scared, Saito-san… But somehow the ropes came loose, and I managed to run to you.{#ch19_si_003}"
+    new "Мне было так страшно, Сайто-сан… Но верёвки как-то ослабли, и я смогла прибежать к вам."
 
     old "I should have tied you more securely…{#ch19_l_267}"
     new "Надо было связать тебя покрепче…"
@@ -12196,13 +12196,13 @@ translate russian strings:
     new "Л-Луиза… Кстати, что происходит в Тристании?"
 
     old "We just got word from the capital about that.{#ch19_k_079}"
-    new "Нам только что пришло известие из столицы об этом."
+    new "Как раз об этом нам только что сообщили из столицы."
 
-    old "The Reconquista fleet heading for Tristania panicked at the sudden appearance of a mysterious huge fleet and withdrew.{#ch19_k_080}"
-    new "Флот Реконкисты, шедший к Тристании, запаниковал при внезапном появлении таинственного огромного флота и отступил."
+    old "Apparently the Reconquista fleet was on its way to Tristania when a vast, mysterious armada appeared out of nowhere. They panicked and turned back.{#ch19_k_080}"
+    new "Говорят, флот Реконкисты уже шёл к Тристании, когда невесть откуда появилась целая армада. В рядах Реконкисты началась паника, и флот отступил."
 
-    old "Same for the street fighting. The sudden fleet threw the enemy units occupying the battery posts into disarray, and…{#ch19_k_081}"
-    new "То же и с уличными боями. Появление флота нарушило строй вражеских отрядов у батарей, и…"
+    old "It was much the same in the streets. When word of the fleet reached the enemy troops holding the batteries, they fell into disarray, and…{#ch19_k_081}"
+    new "То же и в самом городе. Как только вражеские отряды, захватившие батареи, узнали о появлении флота, среди них началась суматоха, и…"
 
     old "…there were some casualties, but we retook most of the batteries.{#ch19_k_082}"
     new "…были потери, но мы отвоевали большинство батарей."
@@ -12213,20 +12213,20 @@ translate russian strings:
     old "Mm…{#ch19_l_268}"
     new "Мм…"
 
-    old "Something's odd about you two. I sense a strange atmosphere.{#ch19_si_004}"
-    new "Что-то странное в вас двоих. Я чувствую странную атмосферу."
+    old "You two are acting a little strange. I can feel it. Something's going on between you.{#ch19_si_004}"
+    new "Что-то вы оба странно себя ведёте. Чувствую, между вами что-то произошло."
 
-    old "N-No, there's nothing! Right, everyone?{#ch19_s_329}"
-    new "Н-Нет, ничего нет! Верно, все?"
+    old "N-No, we're not! Right, everyone?{#ch19_s_329}"
+    new "Н-Ничего подобного! Правда ведь, ребята?"
 
-    old "Well now, who can say~.{#ch19_k_083}"
-    new "Ну, кто знает~."
+    old "Oh, I wonder…{#ch19_k_083}"
+    new "Ну, как знать…"
 
     old "…{#ch19_t_050}"
     new "…"
 
-    old "Don't tell me—Miss Valliere, you kissed Saito-san!?{#ch19_si_005}"
-    new "Неужто… мисс Вальер, вы поцеловали Сайто-сана!?"
+    old "Wait a minute… Miss Vallière, did you kiss Saito-san?!{#ch19_si_005}"
+    new "Погодите-ка… Мадемуазель Вальер, вы же поцеловали Сайто-сан?!"
 
     old "W-What are you talking about? That's impossible.{#ch19_l_269}"
     new "Ч-Что ты говоришь? Такого не может быть."
@@ -12234,14 +12234,14 @@ translate russian strings:
     old "R-Right. I'd never kiss Louise. Ha ha, ha ha ha…{#ch19_s_330}"
     new "В-Верно. Я бы никогда не поцеловал Луизу. Ха-ха, ха-ха-ха…"
 
-    old "No. My woman's intuition tells me Saito-san kissed Miss Valliere.{#ch19_si_006}"
-    new "Нет. Моя женская интуиция говорит, что Сайто-сан поцеловал мисс Вальер."
+    old "Oh, yes, you did. Call it a woman's intuition, but I know you kissed Miss Vallière, Saito-san.{#ch19_si_006}"
+    new "Нет уж. Женская интуиция подсказывает мне, что вы целовались с мадемуазель Вальер, Сайто-сан."
 
-    old "T-That's…{#ch19_s_331}"
-    new "Т-Это…"
+    old "Th-There's no way…{#ch19_s_331}"
+    new "Д-Да мы бы…"
 
-    old "It's impossible, right?{#ch19_l_270}"
-    new "Этого не может быть, да?"
+    old "…we'd ever do that, right?{#ch19_l_270}"
+    new "…ни за что так не поступили, правда?"
 
     old "Then both of you—look straight into my eyes!{#ch19_si_007}"
     new "Тогда вы двое — посмотрите мне прямо в глаза!"
@@ -12255,8 +12255,8 @@ translate russian strings:
     old "You looked away, didn't you?{#ch19_si_008}"
     new "Вы отвели взгляд, да?"
 
-    old "Miss Valliere! We formed an alliance, didn't we? No going off on your own!{#ch19_si_009}"
-    new "Мисс Вальер! Мы же заключили союз? Никаких самовольных поступков!"
+    old "Miss Vallière! We made a pact, remember? Neither of us was to make a move behind the other's back!{#ch19_si_009}"
+    new "Мадемуазель Вальер! Мы же заключили союз! Договорились, что ни одна из нас не станет действовать за спиной у другой!"
 
     old "You betrayed me! That's awful!{#ch19_si_010}"
     new "Вы предали меня! Это ужасно!"
@@ -12268,32 +12268,32 @@ translate russian strings:
     new "Сайто-сан! Спасибо, что волновались за меня."
 
     old "J-Just a moment, Siesta.{#ch19_s_333}"
-    new "П-Подожди, Сиэста."
+    new "П-Погоди, Сиеста."
 
-    old "Just a moment, Siesta! Why are you clinging to Saito?{#ch19_l_273}"
-    new "Подожди, Сиэста! Почему ты прижимаешься к Сайто?"
+    old "Hey, Siesta! Why are you snuggling up to Saito?!{#ch19_l_273}"
+    new "Эй, Сиеста! Ты чего это прижалась к Сайто?!"
 
     old "I-I'm just expressing my gratitude to Saito-san for worrying about me.{#ch19_si_012}"
-    new "Я-Я просто выражаю благодарность Сайто-сану за то, что он волновался."
+    new "Я-Я просто хотела поблагодарить Сайто-сан за то, что он за меня волновался."
 
-    old "Expressing gratitude means clinging to him?{#ch19_l_274}"
-    new "Выражать благодарность — значит прижиматься?"
+    old "And you have to snuggle up to him to thank him?{#ch19_l_274}"
+    new "А чтобы поблагодарить, обязательно к нему прижиматься?"
 
-    old "Then let me say this: Miss Valliere is too hard on Saito-san.{#ch19_si_013}"
-    new "Тогда позвольте сказать: мисс Вальер слишком строга к Сайто-сану."
+    old "Well, if I may say so, Miss Vallière, you're far too hard on Saito-san.{#ch19_si_013}"
+    new "Тогда позвольте и мне кое-что сказать, мадемуазель Вальер. Вы слишком строги к Сайто-сан."
 
-    old "He did such a big job. You could praise him, couldn't you?{#ch19_si_014}"
-    new "Он проделал такую большую работу. Могли бы и похвалить его!"
+    old "After everything he's done, you could at least give him a little praise!{#ch19_si_014}"
+    new "Он же столько всего сделал! Могли бы хоть раз его похвалить!"
 
     old "…{#ch19_l_275}"
     new "…"
 
-    old "Oh, Tabitha. Let's clear out.{#ch19_k_084}"
-    new "О, Табаса. Уйдём отсюда."
+    old "Come on, Tabitha. Let's make ourselves scarce.{#ch19_k_084}"
+    new "Знаешь, Табита, нам пора сматываться."
 
 
-    old "Mr. Colbert. Let's take the prisoners and go outside as well.{#ch19_o_016}"
-    new "Кольбер-сэн. Давайте возьмём пленников и тоже выйдем наружу."
+    old "Professor Colbert, let's take the prisoners and be on our way as well.{#ch19_o_016}"
+    new "Профессор Кольбер, заберём пленных и тоже выйдем."
 
     old "Yes.{#ch19_c_107}"
     new "Да."
@@ -12302,13 +12302,13 @@ translate russian strings:
     new "П-Подождите."
 
     old "I won't forgive you. It's all this stupid dog's fault!{#ch19_l_276}"
-    new "Я не прощу. Всё из-за этой тупой собаки!"
+    new "Всё, не прощу! Это всё, всё из-за этого глупого пса!"
 
-    old "W-Wait! Siesta, run away quickly. If you stay here any longer, your life will be in danger!{#ch19_s_335}"
-    new "П-Подожди! Сиэста, беги скорее. Если останешься здесь дольше, тебе грозит смертельная опасность!"
+    old "W-Wait a minute! Siesta, run! Stay here any longer and you might not make it out alive!{#ch19_s_335}"
+    new "П-Постой! Сиеста, беги скорее! Ещё немного — и ты отсюда живой не выйдешь!"
 
-    old "It's fine. I don't know what will happen if I'm with Saito-san, but it's what I wish for!{#ch19_si_015}"
-    new "Всё хорошо. Я не знаю, что случится, если я буду с Сайто-саном, но этого я и желаю!"
+    old "I don't mind! I don't know what's going to happen, but as long as I'm with you, Saito-san, I couldn't ask for more!{#ch19_si_015}"
+    new "Ничего! Не знаю, что сейчас случится, но если я с вами, Сайто-сан, то больше мне и желать нечего!"
 
     old "I see. You've got nerve.{#ch19_l_277}"
     new "Понятно. У тебя смелости не занимать."
@@ -12316,44 +12316,44 @@ translate russian strings:
     old "Saito, you idiot!{#ch19_l_278}"
     new "Сайто, дурья башка!"
 
-    old "Gyaaah!!!{#ch19_s_336}"
-    new "Гя-а-а-а!!!"
+    old "Aaaagh!!!{#ch19_s_336}"
+    new "А-а-а-а!!!"
 
-    old "Ah, perfect! Good, great, perfect, Siesta!{#ch20_s_001}"
-    new "Ах, идеально! Хорошо, отлично, великолепно, Сиэста!"
+    old "Oh, that's perfect! Good, great, absolutely perfect, Siesta!{#ch20_s_001}"
+    new "Вот это да! Хорошо, просто отлично, да что там — идеально, Сиеста!"
 
     old "I-Is that so… But this is a strange outfit, isn't it?{#ch20_si_001}"
     new "П-Правда… Но это странный наряд, да?"
 
-    old "Don't say that! This was the most popular uniform in the world I came from!{#ch20_s_002}"
-    new "Не говори так! Это была самая популярная форма в мире, откуда я пришел!"
+    old "What are you talking about?! That's the most popular school uniform back in my world!{#ch20_s_002}"
+    new "Что ты такое говоришь?! В моём мире это самая популярная школьная форма!"
 
-    old "And its name is 'Blazer'!!{#ch20_s_003}"
-    new "И называется она «блейзер»!!"
+    old "It's called a blazer!{#ch20_s_003}"
+    new "И называется она «блейзер»!"
 
     old "B-Blazer, is it… A-Ah ha ha…{#ch20_si_002}"
     new "Б-Блейзер… А-А-ха-ха…"
 
     old "Man, this short checkered skirt, the neat navy jacket, and on top of that, these navy socks!!{#ch20_s_004}"
-    new "Ох, эта короткая клетчатая юбка, аккуратный тёмно-синий жакет и, венец всего, эти тёмно-синие носки!!"
+    new "Ах, эта короткая юбка в клетку, строгий тёмно-синий жакет… А в довершение всего — тёмно-синие носки!"
 
     old "Haaah, looking at you like this makes me think of back home…{#ch20_s_005}"
-    new "Ах, глядя на тебя так, я вспоминаю свой прежний мир…"
+    new "Эх, смотрю на тебя и вспоминаю, как жил у себя дома…"
 
     old "Haa…{#ch20_si_003}"
     new "Хаа…"
 
-    old "But Siesta, it really suits you.{#ch20_s_006}"
-    new "Но Сиэста, тебе и правда идёт."
+    old "It really suits you, Siesta.{#ch20_s_006}"
+    new "А тебе и правда идёт, Сиеста."
 
     old "It's similar to your usual maid uniform, but the shorter skirt really emphasizes how cute you are.{#ch20_s_007}"
     new "Он похож на твою обычную форму горничной, но короткая юбка ещё больше подчёркивает, какая ты милая."
 
-    old "R-Really? Saito-san… I'm happy. Ehehe.{#ch20_si_004}"
-    new "П-Правда? Сайто-сан… Я рада. Хи-хи."
+    old "R-Really? Saito-san… I'm so happy. Oh, I'm blushing…{#ch20_si_004}"
+    new "П-Правда? Сайто-сан… Как я рада. Ой, я даже покраснела…"
 
-    old "Whoa, blushing in a blazer… That's way too moe.{#ch20_s_008}"
-    new "Ух, покраснела в блейзере… Это слишком моэ."
+    old "Whoa, she's blushing in that blazer… That's just too cute!{#ch20_s_008}"
+    new "Ох, она ещё и покраснела… В этом блейзере… Ну до чего же милая!"
 
     old "SAAIITOOO!{#ch20_l_001}"
     new "САААЙТООО!"
@@ -12361,14 +12361,14 @@ translate russian strings:
     old "Eep! Mistress!{#ch20_s_009}"
     new "Ой! Госпожа!"
 
-    old "While I looked away for just a moment, you dress the maid up in strange clothes and grin like an idiot. You've got some nerve, Saito.{#ch20_l_002}"
-    new "Пока я на мгновение отвернулась, ты нарядил горничную в странное платье и скалился — ну и наглость у тебя, Сайто…"
+    old "I take my eyes off you for one second and here you are, dressing the maid up in some bizarre outfit and grinning like a fool. You've got nerve, Saito…{#ch20_l_002}"
+    new "Стоило мне на секунду отвернуться, а ты уже вырядил горничную невесть во что и стоишь ухмыляешься. Ну и наглость, Сайто…"
 
     old "S-Saito-san! I have some work to do, so excuse me!{#ch20_si_005}"
     new "С-Сайто-сан! Мне пора работать, извините!"
 
-    old "Ah, Siesta! Where are you going in that blazer!{#ch20_s_010}"
-    new "Ах, Сиэста! Куда ты в блейзере!"
+    old "Wait, Siesta! Where are you going with that blazer still on?!{#ch20_s_010}"
+    new "Постой, Сиеста! Ты куда прямо в блейзере?!"
 
     old "I won't let you escape, Saito!{#ch20_l_003}"
     new "Я не дам тебе убежать, Сайто!"
@@ -12382,20 +12382,20 @@ translate russian strings:
     old "N-No way…{#ch20_s_012}"
     new "Н-Не может быть…"
 
-    old "You really are a familiar who ogles maids and Zerbst's daughter and so on…{#ch20_l_005}"
-    new "Ты и правда фамильяр, который пялится на горничных и дочь Церпст… не так ли?"
+    old "Honestly, what kind of familiar are you? Why are you always making eyes at the maid or that Zerbst girl?{#ch20_l_005}"
+    new "Ну что ты за фамильяр такой? Вечно строишь глазки то горничной, то этой девчонке Цербст…"
 
-    old "Even a dog, if you keep it three days, learns loyalty to its master. You're not even a dog.{#ch20_l_006}"
-    new "Даже пёс, если держать его три дня, учится верности господину. А ты даже не пёс."
+    old "Even a dog learns to be loyal to its master in three days. You're worse than a dog!{#ch20_l_006}"
+    new "Даже псу хватит трёх дней, чтобы привязаться к хозяину. А ты хуже собаки!"
 
     old "Looks like I'll have to train you thoroughly this time.{#ch20_l_007}"
     new "Похоже, на этот раз придётся воспитать тебя как следует."
 
-    old "E-Eep! Mistress is scary! Your beautiful face is ruined!{#ch20_s_013}"
-    new "Х-Хи-и!? Госпожа страшная! Ваше прекрасное лицо испорчено!"
+    old "E-Eek! Mistress, you're scaring me! That look doesn't do your lovely face justice!{#ch20_s_013}"
+    new "А-Ай! Госпожа, вы меня пугаете! Вам же совсем не к лицу так хмуриться с вашей-то красотой!"
 
-    old "Silence! It's all Saito's fault to begin with.{#ch20_l_008}"
-    new "Молчи! Во всём виноват Сайто."
+    old "Quiet! This is all your fault, Saito!{#ch20_l_008}"
+    new "Замолчи! Ты сам во всём виноват, Сайто!"
 
     old "If that's how it is, I'll punish you thoroughly! I'll make you remember your place.{#ch20_l_009}"
     new "Раз так, я накажу тебя как следует! Я напомню тебе твоё место."
@@ -12403,23 +12403,23 @@ translate russian strings:
     old "H-Hiiiii!{#ch20_s_014}"
     new "Х-Хи-и-и!"
 
-    old "W-Well. How about you wash mistress's back in the bath?{#ch20_l_010}"
+    old "W-Well… How about washing your mistress's back in the bath?{#ch20_l_010}"
     new "Т-Так. Как насчёт того, чтобы ты помыл госпоже спину в ванной?"
 
     old "Heh?{#ch20_s_015}"
     new "А?"
 
-    old "H-How about it? It's humiliating, isn't it? It's punishment, isn't it?{#ch20_l_011}"
-    new "Н-Ну как? Унизительно, да? Это наказание, да?"
+    old "W-Well? Humiliating, isn't it? Now that's a punishment, right?{#ch20_l_011}"
+    new "Н-Ну как? Унизительно, да? Чем не наказание?"
 
     old "U-Um, maybe I'd actually like it a little.{#ch20_s_016}"
     new "Э-Э, может, мне даже немного понравится."
 
-    old "W-What was that! Treat it as punishment! Be afraid!{#ch20_l_012}"
-    new "Ч-Что ты сказал! Скажи, что это наказание! Бойся!"
+    old "Wh-What?! You're supposed to say it's a punishment! You're supposed to be scared!{#ch20_l_012}"
+    new "Ч-Что?! Ты должен сказать, что это наказание! Ты должен бояться!"
 
-    old "Y-Yes, it's punishment. I'm trembling, trembling, trembling.{#ch20_s_017}"
-    new "Д-Да, наказание. Я дрожу, дрожу, дрожу."
+    old "Y-Yes, it's a punishment. Look, I'm shaking in my boots.{#ch20_s_017}"
+    new "Д-Да, наказание. Вот, весь дрожу от страха."
 
     old "W-Well, if you understand, let's go to the bath together. I'll get ready, so wait there.{#ch20_l_013}"
     new "Т-Так, раз понял, пойдём в ванную вместе. Я подготовлюсь, а ты подожди здесь."
@@ -12428,7 +12428,7 @@ translate russian strings:
     new "Д-Да."
 
     old "But… In the bath with Louise… And washing Louise's back…{#ch20_s_019}"
-    new "Но… В ванной с Луизой… И мыть Луизе спину…"
+    new "Но всё-таки… Мы с Луизой вдвоём в ванной… Да ещё и спину ей мыть…"
 
     old "…{#ch20_s_020}"
     new "……"
@@ -12439,8 +12439,8 @@ translate russian strings:
     old "Punishment, punishment, punishment.{#ch20_s_022}"
     new "Наказание, наказание, наказание."
 
-    old "Hey, what are you muttering about? Hurry up, I'll punish you. {#ch20_l_014}"
-    new "Эй, что ты бормочешь? Давай поскорее накажу тебя."
+    old "Well? What are you muttering about? Come on, it's time for your punishment!{#ch20_l_014}"
+    new "Ты чего там бормочешь? Идём скорее, пора тебя наказывать!"
 
     old "Yeees."
     new "Д-дааа."
@@ -12448,8 +12448,8 @@ translate russian strings:
     old "Um, mistress. What is that swimsuit?{#ch20_s_024}"
     new "Э-Э, госпожа. Что это за купальник?"
 
-    old "And no matter how I look at it, it looks like a school swimsuit…{#ch20_s_025}"
-    new "И как я ни смотрю, это похоже на школьный купальник…"
+    old "I mean, it looks just like a school swimsuit…{#ch20_s_025}"
+    new "Это же вылитый школьный купальник…"
 
     old "This swimsuit is a parting gift from Haruna.{#ch20_l_015}"
     new "Этот купальник — прощальный подарок от Харуны."
@@ -12463,8 +12463,8 @@ translate russian strings:
     old "Haruna… What did you think of me? I mean, I'm really happy, but…{#ch20_s_027}"
     new "Харуна… Что ты обо мне подумала? Я и правда рад, но…"
 
-    old "But I think going into the bath in a swimsuit is a mistake.{#ch20_s_028}"
-    new "Но я думаю, входить в ванну в купальнике — ошибка."
+    old "Still, I don't think you're supposed to wear a swimsuit in the bath.{#ch20_s_028}"
+    new "Но вообще-то, по-моему, в купальнике ванну не принимают."
 
     old "What are you talking about? I can't get in the bath with you without a swimsuit, can I?{#ch20_l_017}"
     new "О чём ты? Я же не могу войти в ванну с тобой без купальника, правда?"
@@ -12475,20 +12475,20 @@ translate russian strings:
     old "Here.{#ch20_l_018}"
     new "Вот."
 
-    old "Eh? Here, with this towel, what are you going to…{#ch20_s_030}"
-    new "А? Вот, этим полотенцем, что ты собираешься…"
+    old "Huh? What am I supposed to do with this towel…?{#ch20_s_030}"
+    new "А? И что мне делать с этим полотенцем?.."
 
-    old "Oh, how slow you are!{#ch20_l_019}"
-    new "Ох, какая же ты медленная!"
+    old "Oh, for goodness' sake, do I have to spell it out?!{#ch20_l_019}"
+    new "Ну что же ты такой непонятливый!"
 
-    old "I'm telling you to wash my back. Ah, but before that…{#ch20_l_020}"
-    new "Я говорю, помой мне спину. Ах, но перед этим…"
+    old "Wash my back with it, obviously! Oh, but first…{#ch20_l_020}"
+    new "Спину мне им помой, говорю! Ах да, сначала…"
 
     old "There's another towel, right? Don't forget to blindfold yourself tightly with it.{#ch20_l_021}"
     new "Там ещё одно полотенце, верно? Не забудь как следует завязать им глаза."
 
-    old "When I wash my back, I'll show a little of it. If you even loosen the blindfold a bit… I'll kill you.{#ch20_l_022}"
-    new "Когда я буду мыть спину, я её немного покажу. Если хоть чуть ослабишь повязку… я тебя убью."
+    old "I'll have to uncover my back a little for you to wash it. If you tie that blindfold even a little too loosely… I'll kill you.{#ch20_l_022}"
+    new "Чтобы ты мог помыть мне спину, придётся её немного оголить. И если завяжешь глаза хоть чуточку слабее, чем надо… У-бью."
 
     old "O-Okay…{#ch20_s_031}"
     new "Л-Ладно…"
@@ -12502,29 +12502,29 @@ translate russian strings:
     old "All right. Ready. Hurry up and wash my back!{#ch20_l_024}"
     new "Ладно. Готово. Быстрей мой мне спину!"
 
-    old "Yehehe…{#ch20_s_033}"
-    new "И-хи-хи…"
+    old "Okaaay…{#ch20_s_033}"
+    new "Ла-адно…"
 
     old "Ah, I've touched it before, but Louise's back is so smooth…{#ch20_s_034}"
     new "Ах, я уже трогал её раньше, но спина Луизы такая гладкая…"
 
-    old "If only I weren't blindfolded… No, what am I thinking, me…{#ch20_s_035}"
-    new "Хоть бы я не был с завязанными глазами… Нет, что я думаю?"
+    old "If only I didn't have this blindfold on… Wait, what am I thinking?!{#ch20_s_035}"
+    new "Если бы ещё не эта повязка… Стоп, о чём это я?!"
 
-    old "How's it going, mistress? Does your back feel good?{#ch20_s_036}"
-    new "Как дела, госпожа? Спине хорошо?"
+    old "How's that, mistress? Does that feel good?{#ch20_s_036}"
+    new "Ну как, госпожа? Приятно?"
 
     old "Yeah, a little harder is fine.{#ch20_l_025}"
     new "Да, можно немного сильнее."
 
-    old "Ouii…{#ch20_s_037}"
-    new "Оуи…"
+    old "Sure…{#ch20_s_037}"
+    new "Ага…"
 
-    old "Ah, there, there… Mm, right there. More, focus on that spot.{#ch20_l_026}"
-    new "Ах, тут, тут… Мм, именно тут. Ещё, сконцентрируйся на этом месте."
+    old "Ah, right there… Yes, that's the spot. A little more there.{#ch20_l_026}"
+    new "А-а, вот тут… Да, вот здесь хорошо. Потри тут подольше."
 
-    old "Oooi.{#ch20_s_038}"
-    new "Оу-уи."
+    old "Got it.{#ch20_s_038}"
+    new "Угу."
 
     old "Hmm hmm hmm. Hey, Saito. What's going through your mind right now?{#ch20_l_027}"
     new "Хм-хм-хм. Эй, Сайто. О чём ты сейчас думаешь?"
@@ -12532,14 +12532,14 @@ translate russian strings:
     old "Eh? I'm thinking about nothing in particular… Just a little lightheaded.{#ch20_s_039}"
     new "А? Я ни о чём особенно… Просто немного закружилась голова."
 
-    old "Bad. The steam is building up, the temperature is rising. It's like a sauna.{#ch20_s_040}"
-    new "Плохо. Пара слишком много, температура растёт. Как в сауне."
+    old "Uh-oh. All this steam's making it hotter and hotter in here. It's like a sauna.{#ch20_s_040}"
+    new "Дело плохо. Столько пара скопилось, всё жарче и жарче. Прямо как в сауне."
 
-    old "Hmph, no need for sore-loser talk. Alone with me in the bath, washing my back and all…{#ch20_l_028}"
-    new "Хмп, хватит рассуждать как проигравшая. Наедине со мной в ванной, да ещё и моешь мне спину…"
+    old "Heh, you don't have to put on a brave face. Here you are, alone with me in the bath, washing my back…{#ch20_l_028}"
+    new "Ха, можешь не хорохориться. Мы с тобой в ванной вдвоём, ты моешь мне спину…"
 
-    old "Not being able to see a thing is painful, isn't it? Frustrating, isn't it? Honestly, it's torture.{#ch20_l_029}"
-    new "Ничего не видеть — мука, да? Досадно, да? По чести, это пытка."
+    old "…and you can't see a thing. It's driving you mad, isn't it? So frustrating… Sheer torture, really.{#ch20_l_029}"
+    new "…и ничегошеньки не видишь. Тяжело, правда? Досадно? Да это же настоящая пытка!"
 
     old "Well, that's the real purpose of this punishment, though.{#ch20_l_030}"
     new "Ну, в этом и заключается истинная цель наказания."
@@ -12548,52 +12548,52 @@ translate russian strings:
     new "Если усвоишь урок — больше не смей пренебрегать мной, ладно."
 
     old "My head is spinning. Why is Louise fine with this?{#ch20_s_041}"
-    new "У меня голова идёт кругом. Почему Луизе нормально?"
+    new "Голова кругом… И как Луиза всё это выдерживает?"
 
-    old "Hey, Saito, are you listening to me? Your hands have been stopped for a while now!{#ch20_l_032}"
-    new "Эй, Сайто, ты меня слушаешь? Руки у тебя давно замерли!"
+    old "Hey, Saito, are you listening? You stopped scrubbing ages ago!{#ch20_l_032}"
+    new "Сайто, ты меня вообще слушаешь? А ну продолжай, ты же давно перестал мне спину тереть!"
 
     old "A… S-Sorry.{#ch20_s_042}"
     new "А… П-Прости."
 
-    old "Honestly, praise you a little and you get cocky right away. That's Saito for you.{#ch20_l_033}"
-    new "Правда, похвалишь тебя чуть — и ты сразу зазнаёшься. Такой уже Сайто."
+    old "Honestly, Saito… A little praise and it goes straight to your head. Just like you.{#ch20_l_033}"
+    new "Ну вот, стоило тебя похвалить, как ты тут же зазнался. Вечно ты так, Сайто…"
 
     old "……… …… …{#ch20_th_001}"
     new "……… …… …"
 
-    old "Aah, that feels good. Saito, you're good at washing bodies.{#ch20_l_034}"
-    new "Аах, это приятно. Сайто, ты хорошо моешь тела."
+    old "Ah, that feels good. Saito, you're really good at scrubbing my back.{#ch20_l_034}"
+    new "А-а, как приятно… Сайто, а ты здорово спину трёшь."
 
-    old "Mm, even so… Haa… It doesn't get big, does it.{#ch20_l_035}"
-    new "Мм, и всё же… Хаа… Оно не становится большим, правда."
+    old "Hmm, still… Oh, why am I not growing…?{#ch20_l_035}"
+    new "М-м, и всё-таки… Эх, ну почему я совсем не расту…"
 
-    old "W-What is?{#ch20_s_043}"
-    new "Ч-Что — что?"
+    old "Wh-What's not growing?!{#ch20_s_043}"
+    new "Ч-Что не растёт?!"
 
-    old "A-Any… No, anything's fine. Your hands stopped!{#ch20_l_036}"
-    new "А-Что угодно… Нет, всё равно. Руки замерли!"
+    old "N-Never mind! You've stopped scrubbing!{#ch20_l_036}"
+    new "Н-Не твоё дело! Ты опять перестал тереть!"
 
     old "Y-Yes!{#ch20_s_044}"
     new "Д-Да!"
 
-    old "Hey, Saito, you've been acting strange for a while now. Did you get heatstroke or something?{#ch20_l_037}"
-    new "Эй, Сайто, ты давно ведёшь себя странно. Тебе не плохо от жара?"
+    old "Saito, you've been acting strange for a while now. Is the heat getting to you?{#ch20_l_037}"
+    new "Сайто, ты уже давно какой-то странный. Тебе что, дурно от жары?"
 
     old "N-No… Nothing like that…{#ch20_s_045}"
     new "Н-Нет… Ничего такого…"
 
-    old "If only more parts of you would get bigger… Saito, your hands stopped again?{#ch20_l_038}"
-    new "Хоть бы другие части тела стали больше… Сайто, руки опять замерли?"
+    old "If only I could fill out a little more here and there… Saito, have you stopped scrubbing again?{#ch20_l_038}"
+    new "Хоть бы я ещё немного подросла кое-где… Сайто, ты опять перестал тереть?"
 
-    old "I'm at my limit. Mommy. I tried my best.{#ch20_s_046}"
-    new "Я на пределе. Мамочка. Я старался."
+    old "I can't take any more… Mom, I did my best.{#ch20_s_046}"
+    new "Больше не могу… Мамочка, я очень старался."
 
-    old "Bata…{#ch20_s_047}"
-    new "Бата…"
+    old "Thud…{#ch20_s_047}"
+    new "Бух…"
 
-    old "Kyaa! Saito? What happened to you, you collapsed!{#ch20_l_039}"
-    new "Кья! Сайто? Что с тобой, ты упал!"
+    old "Aah! Saito?! What's wrong?! You just collapsed!{#ch20_l_039}"
+    new "А-а! Сайто?! Что с тобой? Ты чего упал?!"
 
     old "Hey… Saito! Are you okay?{#ch20_l_040}"
     new "Эй… Сайто! Ты в порядке?"
@@ -12604,14 +12604,14 @@ translate russian strings:
     old "Eh? What do you mean, becoming independent?"
     new "А? Что значит — стать самостоятельной?"
 
-    old "Yeah. I can't stay at this academy forever… I've been wondering whether it's right to keep relying on Louise and the others.{#ch20_ha_001}"
-    new "Да. Вечно оставаться в этой академии… Я и сама не знаю, правильно ли всё время полагаться на Луизу и остальных."
+    old "Well, I can't stay here at the academy and rely on Louise-san and the others forever…{#ch20_ha_001}"
+    new "Просто я задумалась… Не могу же я вечно жить здесь, в академии, на попечении Луизы-сан и остальных."
 
     old "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
     new "Если так, то меня опекает эта академия с тех пор, как Луиза меня призвала."
 
-    old "Hiraga-kun is Louise's familiar. Of course you're taken care of. But I'm not one, so…{#ch20_ha_002}"
-    new "Хирага-кун — фамильяр Луизы. Тебе и положено. А я нет, поэтому…"
+    old "But you're Louise-san's familiar, Hiraga-kun. Of course they'd look after you. I'm not, though…{#ch20_ha_002}"
+    new "Но ты ведь фамильяр Луизы-сан, Хирага-кун. Конечно, о тебе заботятся. А я-то нет…"
 
     old "I know, but… We're probably the only two Japanese people in this world."
     new "Я знаю, но… Мы, наверное, единственные японцы в этом мире."
@@ -12626,14 +12626,14 @@ translate russian strings:
     old "A theater troupe, a theater troupe."
     new "В театральную труппу, в труппу."
 
-    old "A theater troupe? You mean Weatherly's troupe?{#ch20_s_053}"
+    old "A theater troupe? You mean Weatherby's troupe?{#ch20_s_053}"
     new "Труппу? Ты имеешь в виду труппу Уэзерби?"
 
-    old "No. Someone from another troupe who saw that play liked me and scouted me.{#ch20_ha_005}"
-    new "Нет. Кто-то из другой труппы, кто смотрел тот спектакль, ей я приглянулась — и завербовала меня."
+    old "No, someone from another troupe saw the play, liked my performance and asked me to join them.{#ch20_ha_005}"
+    new "Нет, на спектакле был человек из другой труппы. Ему понравилось, как я играю, и он позвал меня к ним."
 
-    old "Now's a good chance, so I was thinking of going along with that troupe.{#ch20_ha_006}"
-    new "Сейчас как раз удобный случай, и я думаю присоединиться к этой труппе."
+    old "It seemed like a good opportunity, so I thought I'd take them up on it.{#ch20_ha_006}"
+    new "Я подумала, что это хороший шанс, и решила принять предложение."
 
     old "But if you join a troupe, you'll have to go on tours to other towns, won't you?"
     new "Но если ты в труппе, тебе придётся ездить с гастролями в другие города, да?"
@@ -12644,8 +12644,8 @@ translate russian strings:
     old "But I'm looking forward to it. I get to see all sorts of towns in this world.{#ch20_ha_008}"
     new "Но я с нетерпением жду этого. Я смогу объездить разные города этого мира."
 
-    old "Maybe I'll even find a clue to get back to Japan.{#ch20_ha_009}"
-    new "Может, я даже найду ключ к тому, чтобы вернуться в Японию."
+    old "I might even find a clue that'll help us get back to Japan.{#ch20_ha_009}"
+    new "Может, даже узнаю что-нибудь, что поможет нам вернуться в Японию."
 
 
     old "So, Hiraga-kun… If you don't mind, cheer me on, okay?"
@@ -12655,20 +12655,20 @@ translate russian strings:
     new "Конечно! И давай вместе постараемся найти способ вернуться в Японию!"
 
 
-    old "With Weatherly's help, Haruna was completely back to her old self.{#ch20_s_057}"
-    new "При помощи Уэзерби Харуна полностью вернулась к прежней себе."
+    old "With Weatherby's help, Haruna was completely back to her old self.{#ch20_s_057}"
+    new "Благодаря помощи Уэзерби Харуна снова стала такой, как прежде."
 
-    old "She hardly remembers being Akina at all. I wonder if that's Weatherly's magic too…{#ch20_s_058}"
+    old "She hardly remembers being Akina at all. I wonder if that's Weatherby's magic too…{#ch20_s_058}"
     new "Она почти не помнит, что была Акиной. Интересно, это тоже магия Уэзерби…"
 
-    old "Weatherly was charged with siding with Reconquista, but…{#ch20_s_059}"
+    old "Weatherby was charged with siding with Reconquista, but…{#ch20_s_059}"
     new "Уэзерби предъявили обвинение в сотрудничестве с Реконкистой, но…"
 
-    old "For providing information on Reconquista, and through the princess's consideration, she seems to have avoided punishment with just a few months of house arrest.{#ch20_s_060}"
-    new "За информацию о Реконкисте и по милости принцессы она, кажется, отделалась лишь несколькими месяцами домашнего ареста."
+    old "Between the intelligence she's giving us on the Reconquista and the princess's intervention, it looks like she'll get off with just a few months of house arrest.{#ch20_s_060}"
+    new "Похоже, благодаря заступничеству принцессы и в обмен на сведения о Реконкисте она отделается несколькими месяцами домашнего ареста."
 
-    old "And so, after Haruna left the academy, life at the academy resumed pretty much as before… But…{#ch20_s_061}"
-    new "И после того как Харуна ушла из академии, жизнь в академии пошла почти как раньше… Но…"
+    old "So after Haruna left, life at the academy went pretty much back to normal. Except…{#ch20_s_061}"
+    new "С отъездом Харуны жизнь в академии почти вернулась в привычное русло. Вот только…"
 
     old "By the way, Louise.{#ch20_s_062}"
     new "Кстати, Луиза."
@@ -12685,29 +12685,29 @@ translate russian strings:
     old "Haa…"
     new "Хаа…"
 
-    old "As a familiar, the orders of the mistress who summoned you are absolute. So far, so good?{#ch20_l_044}"
+    old "As my familiar, you have to obey the mistress who summoned you. Understood so far?{#ch20_l_044}"
     new "Как фамильяр, ты обязан беспрекословно выполнять приказы призвавшей тебя госпожи. Пока понятно?"
 
     old "Well…{#ch20_s_065}"
     new "Ну…"
 
     old "And yet you wander away from me during class, and ogle every girl you see.{#ch20_l_045}"
-    new "И при этом ты отходишь от меня и бродишь на уроках, пялясь на каждую девушку."
+    new "А ты вместо этого во время уроков бросаешь меня и шатаешься невесть где, а увидишь девушку — сразу слюнки текут."
 
-    old "And on top of that, you flirt with Siesta and Kirche behind my back! You have far too little awareness as a familiar!{#ch20_l_046}"
-    new "А напоследок ещё и флиртуешь с Сиэстой и Кирке у меня за спиной! У тебя куда меньше сознания фамильяра, чем надо!"
+    old "To top it all off, you flirt with Siesta and Kirche behind my back! Have you forgotten what it means to be a familiar?!{#ch20_l_046}"
+    new "Вдобавок ещё и заигрываешь с Сиестой и Кирхе у меня за спиной! Ты вообще помнишь, что ты фамильяр?!"
 
-    old "So, I've decided to re-educate you thoroughly.{#ch20_l_047}"
+    old "So I've decided it's time I taught you some manners. Properly this time.{#ch20_l_047}"
     new "Так что я решила перевоспитать тебя как следует."
 
-    old "Gulp.{#ch20_s_066}"
-    new "Глоток."
+    old "Yikes.{#ch20_s_066}"
+    new "Ой."
 
     old "First, the chains. And restraints. What else do I need…{#ch20_l_048}"
-    new "Сначала цепи. И крепления. Что ещё понадобится…"
+    new "Сперва цепи. Потом оковы. Что бы ещё приготовить…"
 
-    old "And let me tell you, I only accept 'yes', 'understood', or 'roger' as a reply.{#ch20_l_049}"
-    new "И предупреждаю: в ответ я принимаю только «да», «понял» или «есть»."
+    old "And from now on, the only answers I'll accept are 'yes', 'understood' and 'roger that'.{#ch20_l_049}"
+    new "И предупреждаю, отвечать разрешается только «да», «понял» или «есть»."
 
     old "A… No…{#ch20_s_067}"
     new "А… Нет…"
@@ -12715,7 +12715,7 @@ translate russian strings:
     old "Guh, it hurts!{#ch20_s_068}"
     new "Гух, больно!"
 
-    old "I told you I only accept 'yes', 'understood', or 'roger'. The re-education has already begun!{#ch20_l_050}"
+    old "What did I just say? 'Yes', 'understood' or 'roger that'! Your training's already begun!{#ch20_l_050}"
     new "Я же сказала, что принимаю только «да», «понял» или «есть». Перевоспитание уже началось!"
 
     old "Sigh…{#ch20_s_069}"
@@ -12733,12 +12733,12 @@ translate russian strings:
     old "Oh? So you understand.{#ch20_l_052}"
     new "О? Так ты понимаешь."
 
-    old "But as a man, I've decided I'll absolutely protect Louise.{#ch20_s_072}"
-    new "Но как мужчина я решил, что обязательно защищу Луизу."
+    old "But as a man, I want to protect you no matter what, Louise.{#ch20_s_072}"
+    new "Но как мужчина я хочу защитить тебя любой ценой, Луиза."
 
 
-    old "I'll wash your clothes, clean your room. I don't mind moderate food either. But could you spare me the ropes and chains?{#ch20_s_073}"
-    new "Я буду стирать твою одежду, убирать комнату. С едой я тоже не против скромной. Но верёвки и цепи — мог бы ты их убрать?"
+    old "I'll do your laundry and clean your room. I don't even mind plain meals. But can't we skip the ropes and chains?{#ch20_s_073}"
+    new "Я и стирать тебе буду, и комнату убирать. Даже в еде привередничать не стану. Только давай без верёвок и цепей, а?"
 
     old "…{#ch20_l_054}"
     new "…"
@@ -12748,13 +12748,13 @@ translate russian strings:
     new "Хм?"
 
     old "You stupid dog!{#ch20_l_056}"
-    new "Тупая собака!"
+    new "Ах ты глупый пёс!"
 
     old "Guh!{#ch20_s_075}"
     new "Гух!"
 
-    old "Come on, stop dawdling! Change your clothes—help me quickly!{#ch20_l_057}"
-    new "Ну же, не тяни! Переодевайся — помоги мне скорее!"
+    old "What are you waiting for?! I need to change, so hurry up and help me!{#ch20_l_057}"
+    new "Ну что ты копаешься?! Мне переодеться надо. Живо помоги!"
 
     old "What? You just said I didn't need to help you change…{#ch20_s_076}"
     new "Что? Ты же говорила, что мне не нужно помогать тебе переодеваться…"
@@ -12765,8 +12765,8 @@ translate russian strings:
     old "You're my familiar, so you do as I say. I've decided it, so that's how it is!!{#ch20_l_059}"
     new "Ты мой фамильяр, поэтому делаешь, что я говорю. Я решила — значит, так и будет!!"
 
-    old "That's right. You're always my familiar.{#ch20_l_060}"
-    new "Верно. Ты всегда мой фамильяр."
+    old "That's right. You'll always be my familiar.{#ch20_l_060}"
+    new "Да… Ты всегда будешь моим фамильяром."
 
     old "No matter what anyone else says, you're only mine…{#ch20_l_061}"
     new "Что бы ни говорили другие, ты только мой…"
@@ -12774,73 +12774,73 @@ translate russian strings:
     old "Hm? Did you say something, Louise?{#ch20_s_077}"
     new "Хм? Ты что-то сказала, Луиза?"
 
-    old "I said nothing! Now that you've changed, let's go to class at once. Follow me!{#ch20_l_062}"
-    new "Я ничего не сказала! Раз переоделся, идём немедленно в класс. Следуй за мной!"
+    old "I didn't say anything! Now that I'm dressed, we're going straight to class. Come on!{#ch20_l_062}"
+    new "Ничего я не говорила! Всё, я переоделась, а теперь живо в класс! За мной!"
 
-    old "Yes, yes, milady.{#ch20_s_078}"
-    new "Да-да, миледи."
+    old "Yeah, yeah, milady.{#ch20_s_078}"
+    new "Ага, ага, барышня."
 
     old "It's 'yes' when addressing your mistress!{#ch20_l_063}"
     new "Госпоже говорят «да»!"
 
 
-    old "…And so, our daily life continued like this.{#ch20_s_080}"
-    new "И вот так наша с Луизой жизнь продолжалась."
+    old "…And that's how life goes on for Louise and me.{#ch20_s_080}"
+    new "…Вот так мы с Луизой и живём."
 
-    old "Small incidents happen, but the hard fact that I'm Louise's familiar doesn't change at all.{#ch20_s_081}"
-    new "Случаются мелкие происшествия, но незыблемый факт, что я фамильяр Луизы, совершенно не меняется."
+    old "Little things happen here and there, but one fact remains beyond dispute. I'm Louise's familiar.{#ch20_s_081}"
+    new "Время от времени что-нибудь да случается, но одно остаётся неизменным — я фамильяр Луизы."
 
-    old "After all, today too I am Louise's familiar.{#ch20_s_082}"
-    new "В конце концов, сегодня я снова фамильяр Луизы."
+    old "And here I am, still Louise's familiar, just like every other day.{#ch20_s_082}"
+    new "Вот и сегодня я всё так же фамильяр Луизы."
 
-    old "A few days have passed since the play ended. Suddenly, the bomber stopped showing up.{#ch21_s_001}"
-    new "Прошло несколько дней с тех пор, как закончился спектакль. И вдруг бомбист перестал появляться."
+    old "It's been a few days since the play ended, and just like that, the bomber's disappeared.{#ch21_s_001}"
+    new "Со спектакля прошло уже несколько дней, а бомбист вдруг как сквозь землю провалился."
 
-    old "So we all ended up returning to the magic academy, but…{#ch21_s_002}"
-    new "Так что мы все вернулись в академию магии, но…"
+    old "So we all went back to the Academy of Magic, but…{#ch21_s_002}"
+    new "Вот мы все и вернулись в Магическую академию, только…"
 
     old "Since we got no real results and still don't know who the bomber is, everyone's on edge.{#ch21_s_003}"
     new "Из-за того, что мы не добились результатов и так и не выяснили, кто такой бомбист, все сильно нервничают."
 
-    old "I still can't accept it! What was that bomber, suddenly vanishing like that!{#ch21_l_001}"
-    new "Я всё равно не могу смириться! Что это за бомбист — вдруг взял и исчез!"
+    old "I still can't get over it! What's the big idea, disappearing on us like that?!{#ch21_l_001}"
+    new "Ну не могу я с этим смириться! Да что он себе позволяет, этот бомбист?! Взял и исчез!"
 
-    old "How am I supposed to deal with the humiliation I suffered!{#ch21_l_002}"
-    new "Как мне быть с унижением, которое я пережила!"
+    old "And I'm supposed to just swallow that humiliation?!{#ch21_l_002}"
+    new "И что, мне теперь так и проглотить это унижение?!"
 
-    old "You're a sore loser, really. What's the point of regretting something that's over?{#ch21_k_001}"
-    new "Ты и правда не умеешь проигрывать. Зачем жалеть о том, что уже прошло?"
+    old "You really can't let it go, can you? What's the point of dwelling on the past?{#ch21_k_001}"
+    new "Ну и упрямая же ты. Что толку переживать из-за того, что уже прошло?"
 
 
-    old "Look on the bright side. You'll go bald, you know? {#ch21_k_002}"
-    new "Смотри на вещи позитивнее. Лысеешь, да?"
+    old "Try looking on the bright side. You'll lose your hair at this rate, you know.{#ch21_k_002}"
+    new "Думай лучше о хорошем. А то так и облысеть недолго."
 
     old "Wha—! Kirche!?{#ch21_l_004}"
-    new "Ах! Кирке!?"
+    new "Ах! Кирхе!?"
 
     old "Hey, calm down, Louise!! Are you trying to blow up the room!?{#ch21_s_004}"
     new "Эй, успокойся, Луиза!! Ты что, хочешь взорвать комнату!?"
 
-    old "Darling, why don't you quit being that short-tempered Louise's familiar and become mine instead?{#ch21_k_003}"
-    new "Дорогой, а почему бы тебе не бросить быть фамильяром такой вспыльчивой Луизы и не стать моим?"
+    old "Darling, why put up with Louise's temper? You could be my familiar instead.{#ch21_k_003}"
+    new "Дорогой, зачем тебе терпеть вспышки Луизы? Бросай ты её, станешь моим фамильяром!"
 
-    old "Don't you dare hug Saito in the confusion!{#ch21_l_005}"
-    new "Не смей обнимать Сайто в этой суматохе!"
+    old "Don't use that as an excuse to cuddle up to Saito!{#ch21_l_005}"
+    new "И нечего под шумок обниматься с Сайто!"
 
     old "Wah!{#ch21_s_005}"
     new "Ой!"
 
     old "Honestly, both Louise and Kirche… Fighting won't get us anywhere, will it?{#ch21_s_006}"
-    new "Честно, и Луиза, и Кирке… Ссора ни к чему не приведёт, правда?"
+    new "Ну и ну, Луиза с Кирхе опять за своё… Что толку ссориться?"
 
     old "…{#ch21_si_001}"
     new "…"
 
-    old "Siesta? What's wrong with her… She's been standing there frozen…{#ch21_s_007}"
-    new "Сиэста? Что с ней… Она всё время стоит как замерзшая…"
+    old "What's the matter with Siesta…? She's been standing there without moving a muscle…{#ch21_s_007}"
+    new "Что с Сиестой?.. Стоит как вкопанная…"
 
     old "Siesta, what's wrong?{#ch21_s_008}"
-    new "Сиэста, что случилось?"
+    new "Сиеста, что случилось?"
 
     old "Eep!{#ch21_si_002}"
     new "Ай!"
@@ -12848,29 +12848,29 @@ translate russian strings:
     old "Ah, sorry! I didn't mean to startle you.{#ch21_s_009}"
     new "Ах, прости! Я не хотел тебя напугать."
 
-    old "N-No, I'm the one who got startled, sorry.{#ch21_si_003}"
-    new "Н-Нет, это я испугалась, простите."
+    old "N-No, I'm sorry for jumping like that.{#ch21_si_003}"
+    new "Н-Нет, это вы меня простите. Что-то я совсем перепугалась."
 
     old "What's wrong? You've been spacing out this whole time.{#ch21_s_010}"
-    new "Что случилось? Ты всё время отключаешься."
+    new "Что с тобой? Ты уже давно сама не своя."
 
-    old "A-Ah, that's right. I was just about to bring the cake and tea.{#ch21_si_004}"
+    old "Oh, r-right! I was on my way to serve tea and cake.{#ch21_si_004}"
     new "А-А, точно. Я как раз несла торт и чай."
 
     old "Well then, excuse me, Saito-san.{#ch21_si_005}"
     new "Тогда извините, Сайто-сан."
 
-    old "A, okay.{#ch21_s_011}"
+    old "Oh, okay.{#ch21_s_011}"
     new "А, ладно."
 
-    old "What's wrong with Siesta?… Did she take the tea to Guiche and Montmorency's table?{#ch21_s_012}"
-    new "Что с Сиэстой… Она отнесла чай к столу Гиша и Монморанси?"
+    old "What's up with Siesta…? Oh, she's taking the tea to Guiche and Montmon's table.{#ch21_s_012}"
+    new "Что с Сиестой?.. А, она несла чай Гишу и Монмон."
 
     old "Sorry to keep you waiting. I've brought your tea and cake.{#ch21_si_006}"
     new "Простите за ожидание. Я принесла чай и торт."
 
-    old "Ah, thanks. Pour the tea from her cup, would you?{#ch21_g_001}"
-    new "Ах, спасибо. Налей чай из её чашки."
+    old "Ah, thank you. Would you pour hers first, please?{#ch21_g_001}"
+    new "Благодарю. Будь добра, наполни сначала её чашку."
 
     old "Yes, certainly.{#ch21_si_007}"
     new "Да, конечно."
@@ -12878,11 +12878,11 @@ translate russian strings:
     old "…{#ch21_si_008}"
     new "…"
 
-    old "Kyaaa! Oh no, the tea!{#ch21_m_001}"
-    new "Кья-а! Ой, чай!"
+    old "Aaah! Watch the tea!{#ch21_m_001}"
+    new "А-а-а! Осторожно, чай!"
 
-    old "Ahh!! Montmorency! What are you doing, girl!?{#ch21_g_002}"
-    new "Ах!! Монморанси! Что ты делаешь, девочка!?"
+    old "Oh no! Montmorency! What on earth do you think you're doing, young lady?!{#ch21_g_002}"
+    new "О нет! Монморанси! Да что же ты творишь, девица?!"
 
     old "Eh? Ah!{#ch21_si_009}"
     new "А? Ах!"
@@ -12896,62 +12896,62 @@ translate russian strings:
     old "Really, my uniform is ruined.{#ch21_m_002}"
     new "Ну всё, форма испорчена."
 
-    old "I'm so sorry! I'll wipe it right away and bring you a new one!{#ch21_si_011}"
-    new "Мне очень жаль! Я сейчас же вытру и принесу новую!"
+    old "I'm terribly sorry! I'll wipe it up and fetch you a fresh one right away!{#ch21_si_011}"
+    new "Простите ради всего святого! Я сейчас всё вытру и принесу вам новую форму!"
 
-    old "Ah, I can't watch this! I'll go over!{#ch21_s_013}"
-    new "Ах, я не могу смотреть! Пойду-ка я!"
+    old "I can't just stand here and watch! I'd better go over there!{#ch21_s_013}"
+    new "Нет, я не могу на это смотреть! Надо вмешаться!"
 
     old "Are you all right, Siesta? Did you burn yourself?{#ch21_s_014}"
-    new "Ты в порядке, Сиэста? Не обожглась?"
+    new "Ты в порядке, Сиеста? Не обожглась?"
 
-    old "Hey! I'm the one who got the tea on me! You've got the wrong person to worry about!{#ch21_m_003}"
-    new "Эй! Это меня облили чаем! Ты не туда смотришь!"
+    old "Hey, I'm the one she spilled tea on! Aren't you worrying about the wrong person?!{#ch21_m_003}"
+    new "Эй, вообще-то чаем облили меня! Ты не за ту переживаешь!"
 
-    old "Ah, Montmorency, sorry. Siesta seems a bit tired.{#ch21_s_015}"
-    new "Ах, Монморанси, прости. Сиэста, похоже, немного устала."
+    old "Oh, sorry, Montmon. Siesta seems a little tired.{#ch21_s_015}"
+    new "А, прости, Монмон. Похоже, Сиеста немного устала."
 
-    old "Ah… No, really, Saito-san, apologizing… It's my carelessness, so… I'm sorry!{#ch21_si_012}"
-    new "Ах… Нет, правда, Сайто-сан, извиняйте… Это моя невнимательность, так что… простите!"
+    old "Oh… No, Saito-san, you don't have to apologize! I was the one who wasn't paying attention. I'm so sorry!{#ch21_si_012}"
+    new "Ах… Сайто-сан, что вы, вам незачем извиняться! Это я по невнимательности… Простите меня!"
 
-    old "Hmph, our tea time is ruined. I've completely lost the mood for it. Let's go, Montmorency.{#ch21_g_004}"
-    new "Хмф, наш чай испорчен. Настроение испорчено. Идём, Монморанси."
+    old "Hmph. So much for a pleasant afternoon tea. I've lost my appetite. Come along, Montmorency.{#ch21_g_004}"
+    new "Хм. Вот и попили чаю. Всё удовольствие насмарку. Идём, Монморанси."
 
     old "Right!{#ch21_m_004}"
     new "Да!"
 
-    old "I'm sorry. My mistake caused trouble for Saito-san too…{#ch21_si_013}"
-    new "Простите. Из-за моей ошибки и Сайто-сан досталось…"
+    old "I'm sorry, Saito-san. Now I've caused trouble for you too…{#ch21_si_013}"
+    new "Простите, Сайто-сан. Из-за меня и вам досталось…"
 
-    old "Cheer up, Siesta. What you failed at today, you can make up for tomorrow, right?{#ch21_s_016}"
-    new "Не падай духом, Сиэста. Что сегодня не получилось, то наверстаешь завтра, да?"
+    old "Cheer up, Siesta. You can always make up for today by doing your best tomorrow.{#ch21_s_016}"
+    new "Не унывай, Сиеста. Постараешься завтра, и всё наладится."
 
     old "Yes…{#ch21_si_014}"
     new "Да…"
 
-    old "But I… I've decided to take a few days off starting tomorrow.{#ch21_si_015}"
-    new "Но я… я решила на несколько дней взять отпуск, начиная с завтрашнего дня."
+    old "But I… Well… I've arranged to take some time off starting tomorrow.{#ch21_si_015}"
+    new "Но я… Понимаете, с завтрашнего дня я на какое-то время ухожу в отпуск."
 
     old "Eh!? Why?{#ch21_s_017}"
     new "А!? Почему?"
 
     old "Actually, ever since I came back to the academy, I've been like this the whole time.{#ch21_si_016}"
-    new "Дело в том, что с тех пор, как я вернулась в академию, я всё это время была такой."
+    new "Просто с тех пор, как я вернулась в академию, у меня всё из рук валится…"
 
-    old "They told me to refrain from my maid duties until I calm down.{#ch21_si_017}"
-    new "Мне сказали не исполнять обязанности горничной, пока я не успокоюсь."
+    old "They told me to take a break from work until I pull myself together.{#ch21_si_017}"
+    new "Мне велели отдохнуть от работы, пока я не приду в себя."
 
-    old "So I was thinking of going back to my family home to settle my mind a little.{#ch21_si_018}"
-    new "И я подумывала вернуться домой, чтобы немного успокоиться."
+    old "So I thought I might go home to my family for a bit to clear my head.{#ch21_si_018}"
+    new "Вот я и подумала, не поехать ли мне домой, к родным. Может, там станет полегче."
 
-    old "No way… Telling you to take time off is going too far.{#ch21_s_018}"
-    new "Не может быть… Просить тебя взять отпуск — это уже слишком."
+    old "Come on… Surely they didn't have to make you stop working.{#ch21_s_018}"
+    new "Да ну… Зачем же сразу отстранять тебя от работы?"
 
     old "It's because I'm so inept…{#ch21_si_019}"
     new "Это из-за моей неопытности…"
 
     old "Listen, Siesta. If I can help, I'll do anything. So don't say you'll leave the academy.{#ch21_s_019}"
-    new "Слушай, Сиэста. Если я могу помочь, я сделаю что угодно. Так что не говори, что уйдёшь из академии."
+    new "Слушай, Сиеста. Если я могу помочь, я сделаю что угодно. Так что не говори, что уйдёшь из академии."
 
     old "Thank you very much…{#ch21_si_020}"
     new "Спасибо вам большое…"
@@ -12980,26 +12980,26 @@ translate russian strings:
     old "Eh?{#ch21_s_023}"
     new "А?"
 
-    old "I want to start over with you as my master and polish my skills as a servant again!{#ch21_si_025}"
-    new "Я хочу начать сначала, считая вас своим господином, и заново отточить мастерство прислуги!"
+    old "I want to go back to basics, Saito-san! With you as my master, I can hone my skills as a maid!{#ch21_si_025}"
+    new "Я хочу начать с азов, Сайто-сан! Если вы станете моим господином, я смогу отточить своё мастерство горничной!"
 
     old "M-Me, a master!? T-That is…{#ch21_s_024}"
-    new "Я-Я господин!? Т-Это…"
+    new "Я-я буду твоим господином?! Н-Ну…"
 
     old "No way! I won't allow it. Absolutely not!{#ch21_l_006}"
     new "Ни в коем случае! Я не позволю. Ни за что!"
 
-    old "L-Louise. Where were you listening from?{#ch21_s_025}"
-    new "Л-Луиза. Откуда ты всё это слышала?"
+    old "L-Louise, how much of that did you hear?{#ch21_s_025}"
+    new "Л-Луиза, ты давно подслушиваешь?"
 
-    old "From the very beginning. Siesta becoming Saito's maid is absolutely not allowed!{#ch21_l_007}"
-    new "С самого начала. Чтобы Сиэста стала горничной Сайто — ни в коем случае!"
+    old "Every word! There's no way I'm letting Siesta be your maid!{#ch21_l_007}"
+    new "С самого начала! Сиеста твоей горничной не станет, и точка!"
 
     old "R-Right. So then…{#ch21_s_026}"
     new "В-Верно. Тогда…"
 
     old "How about becoming Kirche's maid?{#ch21_s_027}"
-    new "Как насчёт того, чтобы стать горничной Кирке?"
+    new "Как насчёт того, чтобы стать горничной Кирхе?"
 
     old "Don't be ridiculous!! That's out of the question!{#ch21_l_008}"
     new "Да вы что!! Ни в коем случае!!"
@@ -13008,7 +13008,7 @@ translate russian strings:
     new "П-Почему? Если у нас не выходит, что же ещё делать?"
 
     old "That's no reason to go running to Zerbst!{#ch21_l_009}"
-    new "Это не повод бежать к Церпст!"
+    new "Это ещё не повод бежать за помощью к Цербст!"
 
     old "I don't think that's what this is about, but…{#ch21_s_029}"
     new "Я не думаю, что дело в этом, но…"
@@ -13017,22 +13017,22 @@ translate russian strings:
     new "В любом случае, нет!"
 
     old "How about becoming Tabitha's maid?{#ch21_s_030}"
-    new "Как насчёт того, чтобы стать горничной Табасы?"
+    new "Как насчёт того, чтобы стать горничной Табиты?"
 
     old "Tabitha might be fine, don't you think?{#ch21_l_011}"
-    new "Табаса — надёжная, правда?"
+    new "За Табиту-то можно не волноваться, верно?"
 
     old "E-Erm… But Miss Tabitha does everything for herself…{#ch21_si_026}"
-    new "Э-Э… Но мисс Табаса всё делает сама…"
+    new "Э-э… Но мадемуазель Табита всё делает сама…"
 
     old "I don't think there's any need for me…{#ch21_si_027}"
     new "Я думаю, во мне нет нужды…"
 
     old "Yeah. Tabitha can manage most things with magic.{#ch21_s_031}"
-    new "Да. Табаса большую часть делает магией."
+    new "Точно. Табита почти со всем справляется с помощью магии."
 
-    old "Sorry about that! I can't do everything with magic!{#ch21_l_012}"
-    new "Извини! Я не могу всё делать магией!"
+    old "Well, excuse me for not being able to solve everything with magic!{#ch21_l_012}"
+    new "Ну уж извини, что я так колдовать не умею!"
 
     old "I didn't say that.{#ch21_s_032}"
     new "Я такого не говорил."
@@ -13050,13 +13050,13 @@ translate russian strings:
     new "Я-Я серьёзно, но…"
 
     old "Are you an idiot!? Think about Siesta a little more!{#ch21_l_014}"
-    new "Ты дурак!? Подумай хоть немного о Сиэсте!"
+    new "Ты дурак!? Подумай хоть немного о Сиесте!"
 
-    old "Well, Guiche would be…{#ch21_s_035}"
-    new "Ну, Гиш это…"
+    old "Yeah, knowing Guiche…{#ch21_s_035}"
+    new "Да уж, зная Гиша…"
 
-    old "Sigh… I really do have to go back to my family home, don't I…{#ch21_si_029}"
-    new "Ох… Мне и правда придётся вернуться домой, да…"
+    old "Oh dear… I suppose I'll have to go home after all…{#ch21_si_029}"
+    new "Эх… Неужели мне всё-таки придётся вернуться домой?.."
 
 
     old "Ugh, fine! I get it! You can stay in my room!{#ch21_l_015}"
@@ -13066,10 +13066,10 @@ translate russian strings:
     new "Ох, спасибо вам огромное! Я буду стараться изо всех сил!"
 
     old "Instead, you'll be serving me, not taking care of Saito. That's fine with you, right?{#ch21_l_016}"
-    new "Вместо этого ты будешь прислуживать мне, а не заботиться о Сайто. Тебе подходит?"
+    new "Но с одним условием. Будешь прислуживать мне, а не ухаживать за Сайто. Договорились?"
 
-    old "Yes, Miss Valliere. Please take care of me from now on.{#ch21_si_031}"
-    new "Да, мисс Вальер. Прошу заботиться обо мне и дальше."
+    old "Yes, Miss Vallière. I'll be happy to serve you.{#ch21_si_031}"
+    new "Конечно, мадемуазель Вальер. Буду рада вам служить."
 
     old "Well, that settles it for now, I guess?{#ch21_s_037}"
     new "Ну, на этот раз вопрос решён, да?"
@@ -13078,19 +13078,19 @@ translate russian strings:
     new "Сайто-сан, спасибо вам большое. Сейчас я сделаю всё, чтобы стать настоящей горничной."
 
     old "And so, Siesta began serving Louise.{#ch21_s_038}"
-    new "Так Сиэста начала прислуживать Луизе."
+    new "Так Сиеста начала прислуживать Луизе."
 
-    old "A few more days passed quickly after Siesta became Louise's maid.{#ch21_s_039}"
-    new "После того как Сиэста стала горничной Луизы, прошло ещё несколько дней."
+    old "The next few days flew by with Siesta as Louise's maid.{#ch21_s_039}"
+    new "С тех пор как Сиеста стала горничной Луизы, незаметно пролетело несколько дней."
 
     old "Hum hum hum hum~{#ch21_si_033}"
     new "Хм-хм-хм-хм~"
 
-    old "Siesta seems to be in a great mood ever since she became Louise's maid…{#ch21_s_040}"
-    new "Сиэста, похоже, в отличном настроении с тех пор, как стала горничной Луизы…"
+    old "Siesta's been in remarkably good spirits ever since she started working for Louise…{#ch21_s_040}"
+    new "Сиеста, похоже, в отличном настроении с тех пор, как стала горничной Луизы…"
 
     old "Saito-san, Haruna-san. I'm going to wipe the floor now, so please get up on the bed.{#ch21_si_034}"
-    new "Сайто-сан, Харуна-сан. Сейчас я буду мыть пол, так что поднимитесь, пожалуйста, на кровать."
+    new "Сайто-сан, Харуна-сан, я сейчас буду мыть пол. Заберитесь пока на кровать, пожалуйста."
 
     old "Mm, okay.{#ch21_ha_001}"
     new "Мм, ладно."
@@ -13099,10 +13099,10 @@ translate russian strings:
     new "Ладно. Может, мне помочь?"
 
     old "No, not at all! This is my job as a maid. Saito-san, please just relax.{#ch21_si_035}"
-    new "Нет, что вы! Это моя работа как горничной. Сайто-сан, просто отдыхайте."
+    new "Нет-нет, что вы! Я же горничная, это моя работа. Вы отдыхайте, Сайто-сан."
 
-    old "Then, Siesta, we'll leave the rest to you. We're going out for a bit.{#ch21_l_017}"
-    new "Тогда, Сиэста, остальное поручаем тебе. Мы на время выйдем."
+    old "Siesta, can I leave the rest to you, then? We're going out for a bit.{#ch21_l_017}"
+    new "Сиеста, можно я тогда оставлю остальное на тебя? Мы ненадолго отлучимся."
 
     old "Louise, are you going somewhere?{#ch21_s_042}"
     new "Луиза, ты куда-то идёшь?"
@@ -13113,38 +13113,38 @@ translate russian strings:
     old "Me too?{#ch21_ha_002}"
     new "И я?"
 
-    old "Ah… Yes, certainly. Have a good outing, everyone!{#ch21_si_036}"
-    new "Ах… Да, конечно. Хорошо погуляйте, все!"
+    old "Oh… Yes, of course. Have a lovely time!{#ch21_si_036}"
+    new "А… Да, конечно. Приятной вам прогулки!"
 
     old "Good morning, Tabitha. Sorry to intrude.{#ch21_l_019}"
-    new "Доброе утро, Табаса. Прости за вторжение."
+    new "Доброе утро, Табита. Прости за вторжение."
 
     old "Good morning."
     new "Доброе утро."
 
-    old "Yo, so Saito's joining us too?{#ch21_g_005}"
-    new "Йо, Сайто тоже с нами?"
+    old "Ah, Saito! You're joining us too?{#ch21_g_005}"
+    new "О, Сайто! Ты тоже с нами?"
 
     old "Really, you gathered everyone after all?{#ch21_m_005}"
     new "Правда, ты собрала всех?"
 
-    old "What is this, everyone's here! What's going on!?{#ch21_s_043}"
-    new "Что это, мы все здесь! Что происходит!?"
+    old "Wait a minute, Kirche's here too! That's everyone! What's going on?{#ch21_s_043}"
+    new "Ого, и Кирхе здесь! Да тут все в сборе! Что случилось?"
 
     old "Then let's start the emergency meeting. Topic: Siesta!{#ch21_l_020}"
-    new "Тогда начнём срочное совещание. Тема: Сиэста!"
+    new "Тогда начнём срочное совещание. Тема: Сиеста!"
 
     old "Did something happen to Siesta?{#ch21_s_044}"
-    new "С Сиэстой что-то случилось?"
+    new "С Сиестой что-то случилось?"
 
     old "I don't know if you noticed, but Siesta hasn't been herself since she came back from the trip.{#ch21_l_021}"
-    new "Не знаю, заметил ли ты, но Сиэста была не в себе с тех пор, как вернулась из поездки."
+    new "Не знаю, заметил ли ты, но Сиеста была не в себе с тех пор, как вернулась из поездки."
 
-    old "The academy giving her leave is good proof. She must have been quite unwell.{#ch21_l_022}"
-    new "То, что академия дала ей отпуск, — хорошее тому доказательство. Она была совсем не в порядке."
+    old "Even the academy was worried enough to put her on leave. That's how bad it was.{#ch21_l_022}"
+    new "Дело дошло до того, что в академии забеспокоились и отправили её в отпуск. Вот как ей было плохо."
 
-    old "I wasn't the only one she spilled tea on, it seems. No wonder she got scolded.{#ch21_g_006}"
-    new "Похоже, чаем она облила не только нас. Неудивительно, что её отругали."
+    old "Apparently we weren't the only ones she spilled tea on. I wouldn't be surprised if she were punished.{#ch21_g_006}"
+    new "Похоже, она не только нас чаем облила. За такое могли бы и наказать."
 
     old "She seems fine now, though.{#ch21_s_045}"
     new "Но сейчас она вроде в порядке."
@@ -13156,10 +13156,10 @@ translate russian strings:
     new "Причина неизвестна."
 
     old "Right. We still don't know why Siesta was acting strange.{#ch21_l_023}"
-    new "Верно. Мы так и не выяснили, почему Сиэста вела себя странно."
+    new "Верно. Мы так и не выяснили, почему Сиеста вела себя странно."
 
-    old "Well, but thanks to Siesta, Louise doesn't have to do her own laundry anymore— isn't that good for a noble?{#ch21_m_006}"
-    new "Ну, но благодаря Сиэсте Луизе больше не надо стирать самой — разве это не хорошо для дворянки?"
+    old "Well, at least thanks to Siesta, Louise no longer has to do her own laundry. That's much more fitting for a noblewoman, isn't it?{#ch21_m_006}"
+    new "Зато благодаря Сиесте Луизе больше не надо самой стирать. А то где это видано, чтобы дворянка сама стирала?"
 
     old "W-Well, yes, that's true.{#ch21_l_024}"
     new "Н-Ну, да, это правда."
@@ -13170,11 +13170,11 @@ translate russian strings:
     old "We can manage anything with magic… But you… You wash by hand, don't you?{#ch21_m_007}"
     new "Мы можем всё сделать магией… Но ты… ты стираешь руками, да?"
 
-    old "Sh-Shut up, flood Montmorency! You're good with water magic, so you're fine, but I'm not!{#ch21_l_025}"
-    new "З-Замолчи, наводнение Монморанси! Ты хороша в магии воды, тебе можно, а я нет!"
+    old "Sh-Shut up, Montmorency the Flood! Water magic comes easily to you, but not to me!{#ch21_l_025}"
+    new "З-Замолчи, Монморанси Мокрая! Тебе-то хорошо, ты сильна в магии Воды, а я нет!"
 
-    old "Oh, I'm good with fire, but I still do laundry with magic, you know?{#ch21_k_005}"
-    new "О, я хороша с огнём, но всё равно стираю магией, знаешь?"
+    old "My specialty is fire, but I still do my laundry with magic.{#ch21_k_005}"
+    new "Моя стихия — Огонь, но я всё равно стираю с помощью магии."
 
     old "…Me too.{#ch21_t_003}"
     new "…Я тоже."
@@ -13186,7 +13186,7 @@ translate russian strings:
     new "Погоди… значит…"
 
     old "Before Siesta came, I did the laundry… So before I came to this world, you did it yourself?{#ch21_s_048}"
-    new "До прихода Сиэсты стирал я… Значит, до того, как я попал в этот мир, Луиза стирала сама?"
+    new "До прихода Сиесты стирал я… Значит, до того, как я попал в этот мир, Луиза стирала сама?"
 
     old "You carried water in a bucket and washed in your room, didn't you? I know you wandered the halls at night.{#ch21_k_006}"
     new "Ты носила воду в ведре и стирала в комнате, да? Я знаю, что ты бродила по коридорам по ночам."
@@ -13216,7 +13216,7 @@ translate russian strings:
     new "…Почему ты так злишься?"
 
     old "Once Siesta goes back to her old job, I'll do the laundry again. Don't worry.{#ch21_s_053}"
-    new "Когда Сиэста вернётся к своей работе, я снова буду стирать. Не волнуйся."
+    new "Когда Сиеста вернётся к своей работе, я снова буду стирать. Не волнуйся."
 
     old "N-No, that's fine!{#ch21_l_031}"
     new "Н-Нет, это не нужно!"
@@ -13231,15 +13231,15 @@ translate russian strings:
     new "А! Ты видела!?"
 
     old "It became the talk of the whole academy—that my familiar was grinning while doing the laundry. Ugh, the worst!{#ch21_l_033}"
-    new "Это стало темой разговоров всей академии — что мой фамильяр ухмылялся, стирая бельё. Фу, ужас!"
+    new "Да об этом вся академия судачила! Как мой фамильяр стирает бельё и лыбится! Какой же ты мерзкий!"
 
     old "F-Forget about that! Never mind my laundry! It's about why Siesta was acting strange!{#ch21_l_034}"
-    new "Т-Так, неважно! Забудьте про мою стирку! Дело в том, почему Сиэста вела себя странно!"
+    new "Т-Так, неважно! Забудьте про мою стирку! Дело в том, почему Сиеста вела себя странно!"
 
-    old "Somehow, you just kind of zone out, don't you?{#ch21_s_056}"
-    new "Как будто просто отключаешься, да?"
+    old "Every time I look at her, she's staring off into space.{#ch21_s_056}"
+    new "Я на неё как ни взгляну, она всё время будто не здесь."
 
-    old "Could she be carrying some trouble she can't even confide in us about?{#ch21_s_057}"
+    old "Maybe something's troubling her that she can't even talk to us about?{#ch21_s_057}"
     new "Может, у неё есть какая-то беда, о которой она не может нам даже рассказать?"
 
     old "If so, there's only one thing left, I'm sure.{#ch21_k_007}"
@@ -13260,98 +13260,98 @@ translate russian strings:
     old "So what about it, Saito? Spit it out.{#ch21_k_009}"
     new "Так что скажешь, Сайто? Говори прямо."
 
-    old "Hold on. Why is my name coming up here!?{#ch21_s_060}"
-    new "Погоди. Почему тут вообще моё имя!?"
+    old "Wait a minute. How did I get dragged into this?!{#ch21_s_060}"
+    new "Погодите, а я-то тут при чём?!"
 
-    old "If we're talking about Siesta's love, you're obviously the cause, right!{#ch21_l_035}"
-    new "Если речь о любви Сиэсты, то причина, понятно, ты!"
+    old "If Siesta's in love, it's obviously with you!{#ch21_l_035}"
+    new "Если Сиеста в кого и влюбилась, так это в тебя!"
 
-    old "It's your fault for acting suggestively toward every girl you see!{#ch21_l_036}"
-    new "Это твоя вина — ты со всеми девушками ведёшь себя двусмысленно!"
+    old "It's your own fault for leading girls on all the time!{#ch21_l_036}"
+    new "Сам виноват! Вечно даёшь девушкам ложные надежды!"
 
-    old "What's more, as my familiar, laying hands on other girls is unthinkable!!{#ch21_l_037}"
-    new "Более того, хотя ты мой фамильяр, приставать к другим девушкам — немыслимо!!"
+    old "And you're my familiar! You've got no business chasing other girls!{#ch21_l_037}"
+    new "Вообще-то ты мой фамильяр! Ещё не хватало, чтобы ты за другими девушками бегал!"
 
     old "Calm down!! Whoa, what are you about to do, Louise!?{#ch21_s_061}"
     new "Успокойся!! Ой, что ты хочешь сделать, Луиза!?"
 
-    old "I'll beat that stubbornness right out of you!!{#ch21_l_038}"
-    new "Я выбью из тебя эту строптивость!!"
+    old "I'll knock some sense into you!{#ch21_l_038}"
+    new "Я тебя живо уму-разуму научу!"
 
     old "Gyaaaaaaaaaaaaaa!!{#ch21_s_062}"
     new "Гя-а-а-а-а-а-а-а!!"
 
-    old "Temporary suspension.{#ch21_t_004}"
-    new "Временное прекращение."
+    old "Meeting adjourned.{#ch21_t_004}"
+    new "Перерыв."
 
     old "Now that I think about it, Siesta seemed a bit distracted even while we were helping with the play.{#ch21_m_008}"
-    new "Теперь, когда я вспоминаю, Сиэста и во время спектакля была немного рассеянной, мне кажется."
+    new "А ведь Сиеста, помнится, уже тогда была какой-то рассеянной, ещё когда мы помогали со спектаклем."
 
     old "That explains it. Siesta was cast as Hiraga-kun's lover in the play, wasn't she?{#ch21_ha_003}"
-    new "Вот оно. Сиэста же была в роли возлюбленной Хирага-куна в спектакле, верно?"
+    new "Вот оно. Сиеста же была в роли возлюбленной Хирага-куна в спектакле, верно?"
 
-    old "So you're saying that through the play, Siesta confessed to Hiraga-kun—even if it was a role— and developed feelings for him?{#ch21_ha_004}"
-    new "То есть вы хотите сказать, что через спектакль Сиэста призналась Хирага-куну — пусть и в роли — и влюбилась в него?"
+    old "So even though Siesta was only playing a part, could telling Hiraga-kun she loved him have made her fall for him for real?{#ch21_ha_004}"
+    new "Так, может, Сиеста по роли призналась Хирага-куну в любви, а потом и впрямь в него влюбилась?"
 
     old "W-Wait a second. Is there any proof Siesta actually has feelings for me?{#ch21_s_063}"
-    new "П-Подождите минуту. Есть ли хоть какое-то доказательство, что Сиэста меня любит?"
+    new "П-Подождите минуту. Есть ли хоть какое-то доказательство, что Сиеста меня любит?"
 
-    old "And even if she did 'confess,' that was just inside the play, right? Haruna, you're going too far.{#ch21_s_064}"
-    new "И даже если она «призналась», это было внутри спектакля, да? Харуна, ты слишком далеко заходишь."
+    old "Besides, that confession was part of the play! You're jumping to conclusions, Haruna.{#ch21_s_064}"
+    new "Да и признание было по сценарию! Харуна, ты слишком спешишь с выводами."
 
-    old "…{#ch21_l_039}"
-    new "…"
+    old "{i}(Stares.){/i}{#ch21_l_039}"
+    new "{i}(Смотрит в упор.){/i}"
 
     old "Eh?{#ch21_s_065}"
     new "А?"
 
-    old "…{#ch21_ha_005}"
-    new "…"
+    old "{i}(Stares.){/i}{#ch21_ha_005}"
+    new "{i}(Смотрит в упор.){/i}"
 
     old "Eh?{#ch21_s_066}"
     new "А?"
 
-    old "…{#ch21_t_005}"
-    new "…"
+    old "{i}(Stares.){/i}{#ch21_t_005}"
+    new "{i}(Смотрит в упор.){/i}"
 
     old "Eh?{#ch21_s_067}"
     new "А?"
 
     old "Siesta has the right to love someone, too. But she's got some nerve setting her sights on my darling!{#ch21_k_010}"
-    new "Сиэста тоже имеет право любить. Но хватать моего дорогого — храбрости ей не занимать!"
+    new "Сиеста тоже имеет право влюбиться. Но положить глаз на моего дорогого — вот это наглость!"
 
-    old "Who said he's your lover? My familiar can do what he likes, but I absolutely refuse to hand him over to you, even if it kills me!{#ch21_l_040}"
-    new "Кто сказал, что он — твой возлюбленный? Мой фамильяр вправе делать что хочет, но отдать его тебе — ни за что, даже если придётся умереть!"
+    old "Who says he's your sweetheart? My familiar can do as he pleases, but I'll die before I hand him over to you!{#ch21_l_040}"
+    new "Это кто тут твой возлюбленный? Мой фамильяр волен делать что хочет, но тебе я его ни за что не отдам!"
 
     old "Oh? Could it be, Louise, that you're in love with your familiar?{#ch21_k_011}"
     new "О? Неужто, Луиза, ты влюблена в своего фамильяра?"
 
-    old "Wha—! What are you suddenly saying, Kirche! And with a commoner like Saito…!{#ch21_l_041}"
-    new "Ах! Что ты вдруг несёшь, Кирке! И с каким-то простолюдином, как Сайто…!"
+    old "Wha—?! Wh-What's gotten into you, Kirche?! Why would I ever fall for a commoner like Saito?!{#ch21_l_041}"
+    new "Ч-Что за чушь ты несёшь, Кирхе?! Да с чего бы мне влюбляться в простолюдина вроде Сайто?!"
 
-    old "Then I don't mind taking him myself.{#ch21_k_012}"
-    new "Тогда я не против забрать его себе."
+    old "Then you won't mind if I take him, will you?{#ch21_k_012}"
+    new "Тогда ты ведь не против, если я заберу его себе?"
 
     old "Ugh.{#ch21_l_042}"
     new "Ох."
 
-    old "Perfect. Let's have a real contest over who's worthy of darling, shall we?{#ch21_k_013}"
-    new "Отлично. Давайте по-настоящему выясним, кто достоин дорогого, да?"
+    old "Perfect timing. Why don't we settle once and for all which of us deserves my darling?{#ch21_k_013}"
+    new "Вот и славно. Давайте раз и навсегда выясним, кто из нас достоин моего дорогого!"
 
-    old "Gladly, Kirche. On the name of La Valliere, I will never give you Saito!{#ch21_l_043}"
-    new "С удовольствием, Кирке. Именем Ла Вальер я никогда не отдам тебе Сайто!"
+    old "You're on, Kirche! On the honor of House La Vallière, I'll never let you have Saito!{#ch21_l_043}"
+    new "Принимаю вызов, Кирхе! Клянусь честью дома Ла Вальер, Сайто я тебе не отдам!"
 
-    old "You two, why are you getting so bloodshot over this? Hey—take a look at your faces in a mirror sometime.{#ch21_s_068}"
-    new "Вы двое, почему у вас глаза налились кровью? Эй — посмотрите как-нибудь на свои лица в зеркало."
+    old "Why are you two getting so worked up? Just look at yourselves in the mirror right now!{#ch21_s_068}"
+    new "Да что вы так завелись-то? Вы бы сейчас видели свои лица в зеркале!"
 
     old "It's all right, Hiraga-kun. Siesta can't use magic, either. I can try a little, too, can't I?{#ch21_ha_006}"
-    new "Всё хорошо, Хирага-кун. Сиэста же не умеет колдовать. И я могу немного постараться, правда?"
+    new "Всё хорошо, Хирага-кун. Сиеста же не умеет колдовать. И я могу немного постараться, правда?"
 
     old "No, Haruna. Not you too.{#ch21_s_069}"
-    new "Нет, Харуна. Ты тоже."
+    new "Харуна, только не говори, что и ты туда же…"
 
     old "Heh heh, of course Tabitha's joining, too, right?{#ch21_k_014}"
-    new "Хи-хи, Табаса, конечно, тоже участвует, да?"
+    new "Хи-хи, Табита, конечно, тоже участвует, да?"
 
     old "I'll join.{#ch21_t_006}"
     new "Присоединюсь."
@@ -13366,55 +13366,55 @@ translate russian strings:
     new "Правда, Монморанси. Давай и мы поговорим о любви, да?"
 
     old "Not interested!{#ch21_m_010}"
-    new "Не интересно!"
+    new "Неинтересно!"
 
     old "You're kidding…{#ch21_g_009}"
     new "Не может быть…"
 
     old "Well, now that that's settled, let's go declare war on Siesta, shall we? Desertion before the enemy is punishable by death!{#ch21_k_015}"
-    new "Ну, раз вопрос решён, идём объявить Сиэсте войну, да? Дезертирство перед врагом карается смертью!"
+    new "Ну, раз вопрос решён, идём объявить Сиесте войну, да? Дезертирство перед врагом карается смертью!"
 
-    old "Gladly. I'll make you regret it, absolutely.{#ch21_l_044}"
-    new "С удовольствием. Я заставлю тебя пожалеть, честно."
+    old "Bring it on. I'll make you regret this!{#ch21_l_044}"
+    new "Только этого и жду. Ты у меня ещё пожалеешь!"
 
-    old "I won't forget those words. Heh heh, things are getting fun.{#ch21_k_016}"
-    new "Я не забуду эти слова. Хи-хи, становится весело."
+    old "You'd better remember those words. Hehe, now it's getting fun.{#ch21_k_016}"
+    new "Смотри, не забудь, что сказала. Хи-хи, становится интересно."
 
     old "Whoaaa! Someone, listen to me~!!{#ch21_s_071}"
     new "О-о-о! Кто-нибудь, послушайте меня~!!"
 
     old "Just what do you intend to do, Kirche?{#ch21_s_072}"
-    new "Что ты собираешься делать, Кирке?"
+    new "Что ты собираешься делать, Кирхе?"
 
     old "Ever since she started working as Louise's maid, she's finally been doing better. Leave Siesta alone.{#ch21_s_073}"
-    new "С тех пор как она стала горничной Луизы, дела у неё наконец пошли хорошо. Оставь Сиэсту в покое."
+    new "С тех пор как она стала горничной Луизы, дела у неё наконец пошли хорошо. Оставь Сиесту в покое."
 
-    old "Hmm… I might consider it, if darling agrees to live with me from now on, forever?{#ch21_k_017}"
-    new "Хм… Я бы подумала, если бы дорогой согласился жить со мной всегда?"
+    old "Hmm… I might consider it if you agree to move in with me for good, darling.{#ch21_k_017}"
+    new "Ну… Если ты согласишься переехать ко мне насовсем, дорогой, я, пожалуй, подумаю."
 
     old "T-That's…! If we did that…{#ch21_s_074}"
     new "Т-Это…! Если так сделать…"
 
-    old "Oh, don't worry. I've reserved the empty lot behind the academy building as your eternal resting place.{#ch21_l_045}"
-    new "О, не волнуйся. Я зарезервировала пустырь за зданием академии для твоего вечного упокоения."
+    old "Oh, don't worry. I'll save you a spot in the vacant lot behind the academy for your eternal rest.{#ch21_l_045}"
+    new "Не волнуйся. На пустыре за академией я уж найду тебе местечко для вечного сна."
 
     old "Just calm down a little, Louise. Siesta is serving you and trying to start over, isn't she?{#ch21_s_075}"
-    new "Успокойся хоть немного, Луиза. Сиэста же прислуживает тебе и пытается начать сначала, да?"
+    new "Успокойся хоть немного, Луиза. Сиеста же прислуживает тебе и пытается начать сначала, да?"
 
     old "I don't care about Siesta!{#ch21_l_046}"
-    new "Мне нет дела до Сиэсты!"
+    new "Мне нет дела до Сиесты!"
 
     old "Eh.{#ch21_s_076}"
     new "А."
 
-    old "Zerbst picked a fight with us, didn't she? I have to answer with victory!{#ch21_l_047}"
-    new "Церпст бросила нам вызов, да? Я должна ответить победой!"
+    old "House Zerbst challenged me! I have to win!{#ch21_l_047}"
+    new "Сам дом Цербст бросил мне вызов! Я обязана победить!"
 
     old "Come on, it's not like you have to take it that seriously…{#ch21_s_077}"
-    new "Ну, не обязательно принимать это так близко…"
+    new "Да ладно тебе, можно ведь и не принимать это близко к сердцу…"
 
     old "Please, Tabitha! Help me talk some sense into them!{#ch21_s_078}"
-    new "Прошу тебя, Табаса! Помоги мне их уговорить!"
+    new "Прошу тебя, Табита! Помоги мне их уговорить!"
 
     old "Coward.{#ch21_t_007}"
     new "Трус."
@@ -13423,10 +13423,10 @@ translate russian strings:
     new "Ой… Это больно…"
 
     old "Looks like this is going to get really ugly over Siesta for a while.{#ch21_s_080}"
-    new "Похоже, из-за Сиэсты здесь надолго начнётся настоящий раздор."
+    new "Похоже, из-за Сиесты нам теперь долго не видать покоя…"
 
     old "Siesta. I'm back.{#ch21_l_048}"
-    new "Сиэста. Я вернулась."
+    new "Сиеста. Я вернулась."
 
     old "Ah, welcome back.{#ch21_si_037}"
     new "Ах, с возвращением."
@@ -13440,8 +13440,8 @@ translate russian strings:
     old "Yes? What business would that be?{#ch21_si_039}"
     new "Да? Какое дело?"
 
-    old "Heh heh, Siesta? Bet Saito against us and fight us fair and square!{#ch21_k_019}"
-    new "Хи-хи, Сиэста? Поставь Сайто на кон и сражайся с нами честно!"
+    old "Hehe, Siesta, we challenge you to a fair fight! The prize is Saito!{#ch21_k_019}"
+    new "Хи-хи, Сиеста, вызываем тебя на честный поединок! На кону Сайто!"
 
     old "Y-Yes!? Um, what do you mean by that?{#ch21_si_040}"
     new "Д-Да!? Э-Э, что это значит?"
@@ -13450,13 +13450,13 @@ translate russian strings:
     new "Я что-то не так сделала…? Я-Я всего лишь деревенская девушка… Я не могу сразиться со всеми вами…"
 
     old "It's fine, Siesta. It's a fight between girls, after all.{#ch21_ha_007}"
-    new "Всё хорошо, Сиэста. Это же девичье состязание."
+    new "Всё хорошо, Сиеста. Это же девичье состязание."
 
     old "A fight between girls…{#ch21_si_042}"
     new "Девичье состязание…"
 
-    old "For some reason, everyone here wants to bet me and compete with Siesta…{#ch21_s_081}"
-    new "Почему-то все здесь захотели поставить меня на кон и посоревноваться с Сиэстой…"
+    old "Somehow they all got it into their heads to challenge you to a contest, with me as the prize…{#ch21_s_081}"
+    new "Они тут почему-то все решили с тобой посоревноваться, а призом буду я…"
 
     old "I tried to stop them, but…{#ch21_s_082}"
     new "Я пытался их остановить, но…"
@@ -13464,26 +13464,26 @@ translate russian strings:
     old "I-I see…{#ch21_si_043}"
     new "Т-Так вот как…"
 
-    old "All right. If it's over Saito-san, I'll accept that fight.{#ch21_si_044}"
-    new "Ладно. Если ставка — Сайто-сан, я приму это состязание."
+    old "Very well. If Saito-san is the prize, I accept your challenge.{#ch21_si_044}"
+    new "Хорошо. Если на кону Сайто-сан, я принимаю вызов."
 
-    old "If I win this, I can openly flirt with Saito-san, right!{#ch21_si_045}"
-    new "Если я выиграю, я смогу открыто флиртовать с Сайто-саном, да!"
+    old "So if I win, I can cuddle up to Saito-san in front of everyone, right?!{#ch21_si_045}"
+    new "Значит, если я выиграю, мы с Сайто-сан сможем миловаться у всех на глазах, да?!"
 
-    old "Why would it mean that!?{#ch21_s_083}"
-    new "Почему это должно что-то значить!?"
+    old "How did you get that idea?!{#ch21_s_083}"
+    new "С чего ты это взяла?!"
 
-    old "So, what's the contest going to be? The important part.{#ch21_l_049}"
-    new "Так, а в чём будет состязание? Главное."
+    old "So, the big question. What are we competing at?{#ch21_l_049}"
+    new "А теперь самое главное. В чём будем состязаться?"
 
-    old "No, would you all stop calmly steamrolling ahead with this!{#ch21_s_084}"
-    new "Нет, перестаньте всё делать так невозмутимо!"
+    old "Hey, don't just carry on like this is perfectly normal!{#ch21_s_084}"
+    new "Эй, хватит обсуждать это так, будто всё в порядке!"
 
     old "Hmm, let me think… Something Siesta could do even without magic…{#ch21_k_020}"
-    new "Хм, подумаем… Что-то, что Сиэста может делать даже без магии…"
+    new "Хм, подумаем… Что-то, что Сиеста может делать даже без магии…"
 
     old "All I can do is maid work. Cooking and such…{#ch21_si_046}"
-    new "Всё, что я умею, — это работа горничной. Готовить и тому подобное…"
+    new "Я ведь только и умею, что по хозяйству хлопотать. Готовить, например…"
 
     old "Oh, that's perfect, isn't it?{#ch21_k_021}"
     new "О, это же идеально, правда?"
@@ -13491,8 +13491,8 @@ translate russian strings:
     old "Eh?{#ch21_si_047}"
     new "А?"
 
-    old "It's decided! The contest is a cooking battle of our proudest dishes!{#ch21_k_022}"
-    new "Решено! Состязание — кулинарный бой лучших блюд!"
+    old "I've got it! A cook-off! Everyone makes her signature dish!{#ch21_k_022}"
+    new "Решено! Устроим кулинарный поединок! Каждая приготовит своё коронное блюдо!"
 
     old "What was that!?{#ch21_l_050}"
     new "Что ты сказала!?"
@@ -13500,8 +13500,8 @@ translate russian strings:
     old "Then I might be able to manage something, too.{#ch21_ha_008}"
     new "Тогда и я, возможно, смогу что-то сделать."
 
-    old "A cooking battle… Kirche, are you serious!?{#ch21_s_085}"
-    new "Кулинарный бой… Кирке, ты серьёзно!?"
+    old "A cook-off… Kirche, are you serious?!{#ch21_s_085}"
+    new "Кулинарный поединок… Кирхе, ты серьёзно?!"
 
     old "Of course… I never go back on my word.{#ch21_k_023}"
     new "Конечно… Я не отступаю от своих слов."
@@ -13509,17 +13509,17 @@ translate russian strings:
     old "Not bad.{#ch21_t_008}"
     new "Неплохо."
 
-    old "A cooking battle, huh…{#ch21_s_086}"
-    new "Кулинарный бой, значит…"
+    old "A cook-off, huh…{#ch21_s_086}"
+    new "Кулинарный поединок, значит…"
 
-    old "Say, Louise. Does a stomach medicine exist in this world?{#ch21_s_087}"
-    new "Слушай, Луиза. Существует ли в этом мире лекарство для желудка?"
+    old "Say, Louise, do you have anything for an upset stomach in this world?{#ch21_s_087}"
+    new "Слушай, Луиза, а в этом мире есть какое-нибудь средство от несварения?"
 
-    old "Icho-yaku? What's that?{#ch21_l_051}"
-    new "Итё-яку? Что это?"
+    old "An upset stomach? What's that? {#ch21_l_051}"
+    new "Несварения?.. А что это?"
 
-    old "Ah, it's medicine you take when your stomach's off from eating something strange or too much.{#ch21_s_088}"
-    new "А, это лекарство, которое пьют, когда желудок расстроился от странной еды или переедания."
+    old "You know, medicine for when your stomach hurts because you ate something strange or ate too much.{#ch21_s_088}"
+    new "Ну, если съешь что-нибудь странное или просто переешь и заболит живот, тогда и пьют такое лекарство."
 
     old "Something strange? Are you saying the food I cook is strange!?{#ch21_l_052}"
     new "Странной? Ты хочешь сказать, что моя стряпня странная!?"
@@ -13527,16 +13527,16 @@ translate russian strings:
     old "N-No, I didn't mean it that way!{#ch21_s_089}"
     new "Н-Нет, я не это имел в виду!"
 
-    old "If it's a cooking battle, Siesta's specialty, huh!{#ch21_s_090}"
-    new "Если кулинарный бой, то это стихия Сиэсты, да!"
+    old "A cook-off? That's right up Siesta's alley!{#ch21_s_090}"
+    new "Уж в чём, а в готовке Сиеста знает толк!"
 
-    old "Yes! I help cook everyone's meals every day, so I'm a little confident!{#ch21_si_048}"
-    new "Да! Я каждый день помогаю готовить еду для всех, так что немного уверенности у меня есть!"
+    old "Yes! I help prepare everyone's meals every day, so I'm fairly confident I can cook!{#ch21_si_048}"
+    new "Да! Я каждый день помогаю готовить на всех, так что в своих силах я довольно уверена!"
 
     old "Heh heh, that's what makes it worth it. I'll show you what I can do, so be ready!{#ch21_k_024}"
     new "Хи-хи, вот это и интересно. Я покажу тебе, на что способна, так что будь готова!"
 
-    old "I-I won't let you win for free, either!{#ch21_l_053}"
+    old "I-I'm not going down without a fight either!{#ch21_l_053}"
     new "Я-Я тоже не дам тебе победить просто так!"
 
     old "And what does that mean?{#ch21_s_091}"
@@ -13545,11 +13545,11 @@ translate russian strings:
     old "Hehe… Maybe I'll look for a dish that'll surprise Hiraga-kun, too?{#ch21_ha_009}"
     new "Хи-хи… Может, и я найду блюдо, которое удивит Хирага-куна?"
 
-    old "I'm getting so motivated! Please look forward to it, Saito-san!!{#ch21_si_049}"
-    new "У меня появилось столько рвения! Ждите с нетерпением, Сайто-сан!!"
+    old "Now I can't wait to get started! You're in for a treat, Saito-san!{#ch21_si_049}"
+    new "Мне уже не терпится начать! Я вас порадую, Сайто-сан!"
 
     old "Ah, do your best, Siesta!!{#ch21_s_092}"
-    new "Ах, постарайся, Сиэста!!"
+    new "Ах, постарайся, Сиеста!!"
 
     old "Hehe… Yes!{#ch21_si_050}"
     new "Хи-хи… Да!"
@@ -13584,38 +13584,38 @@ translate russian strings:
     old "No, thank you. I'll pass.{#ch21_s_096}"
     new "Нет, спасибо. Я воздержусь."
 
-    old "Well, I'll handle the arrangements for the contest. Look forward to it.{#ch21_k_027}"
-    new "Что ж, я позабочусь о подготовке состязания. Ждите с нетерпением."
+    old "All right, I'll take care of the arrangements. You've got something to look forward to!{#ch21_k_027}"
+    new "Ладно, организацию состязания я беру на себя. Будет интересно!"
 
-    old "I know.{#ch21_l_056}"
-    new "Знаю."
+    old "All right.{#ch21_l_056}"
+    new "Хорошо."
 
     old "Then, Siesta—let's see what you're capable of, shall we?{#ch21_k_028}"
-    new "Тогда, Сиэста — покажи, какова твоя повседневная работа, да?"
+    new "Ну что, Сиеста, покажешь нам, чему научилась за работой?"
 
     old "Understood, Miss Zerbst. Please go easy on me.{#ch21_si_051}"
-    new "Поняла, мисс Церпст. Прошу быть снисходительной."
+    new "Хорошо, мадемуазель Цербст. Только не судите слишком строго."
 
     old "All right, I'll do my best!!{#ch21_ha_011}"
     new "Отлично, я постараюсь!!"
 
     old "Good grief. I got dragged into something terrible, didn't I…{#ch21_s_097}"
-    new "Ох, ну вот… Я втянулся в жуткую историю, да…"
+    new "Ну и ну… И в какую же историю меня втянули…"
 
     old "Heh heh! Things are getting interesting, aren't they, partner?{#ch21_d_001}"
-    new "Хи-хи! Дела становятся всё интереснее, приятель?"
+    new "Хе-хе, напарник! А дело-то принимает занятный оборот, а?"
 
-    old "What's that supposed to mean, Derf? Don't act like it's someone else's problem.{#ch21_s_098}"
-    new "Что это значит, Дерф? Не притворяйся, что это не твоё дело."
+    old "Easy for you to say, Derf… You're not the one in trouble.{#ch21_s_098}"
+    new "Тебе-то хорошо, Дельф… Не тебе отдуваться."
 
-    old "What's wrong? Let's just watch the show. Still, being popular is a pain, huh.{#ch21_d_002}"
-    new "Что? Давай просто посмотрим. И всё же быть популярным — тяжёлая ноша, да?"
+    old "Oh, come on. Let's see what they can do! It's tough being a ladies' man, eh?{#ch21_d_002}"
+    new "Да ладно тебе, поглядим, на что они способны! Тяжко быть любимцем женщин, а?"
 
     old "It's not my fault, is it?{#ch21_s_099}"
     new "Это не моя вина, правда?"
 
-    old "Is that so? I'd say your wishy-washy attitude is the cause, though…{#ch21_d_003}"
-    new "Так ли? Я бы сказал, причина — твоя неопределённость…"
+    old "You sure? Seems to me it's all because you won't make up your mind, partner…{#ch21_d_003}"
+    new "Да ну? А по-моему, всё оттого, напарник, что ты никак не определишься…"
 
     old "I can't help it. I'm not from this world. I do want to go back someday…{#ch21_s_100}"
     new "Ничего не поделать. Я не из этого мира. И когда-нибудь хочу вернуться…"
@@ -13627,37 +13627,37 @@ translate russian strings:
     new "…"
 
     old "By the way, partner. Who do you think will win?{#ch21_d_005}"
-    new "Кстати, приятель. Кто, по-твоему, победит?"
+    new "Кстати, напарник, кто, по-твоему, победит?"
 
     old "Hmm…"
     new "Хм…"
 
     old "Siesta's the favorite, isn't she? She's used to cooking, being a maid and all.{#ch21_s_103}"
-    new "Сиэста — фаворит, да? Она же привыкла готовить, будучи горничной."
+    new "Думаю, победит Сиеста. Ей по работе то и дело приходится готовить."
 
-    old "Yeah, that's the obvious pick. Not much fun in it, though.{#ch21_d_006}"
-    new "Да, логичный выбор. Только мало веселья."
+    old "Yeah, that's the obvious choice. Not very interesting, though.{#ch21_d_006}"
+    new "Ну, это самый очевидный выбор. Скучновато, правда."
 
-    old "Hey, quit talking about 'fun.' I'm the one who has to eat it, you know. I'd be in trouble if they made something 'interesting.'{#ch21_s_104}"
-    new "Эй, хватит про «веселье». Я же тот, кто будет это есть. Будет плохо, если они приготовят что-то «интересное»."
+    old "Hey, forget about 'interesting'! I'm the one who has to eat it. The last thing I need is an 'interesting' dish!{#ch21_s_104}"
+    new "Да пусть лучше скучно! Мне же это всё есть. Ещё не хватало, чтобы они приготовили что-нибудь «интересненькое»."
 
     old "Actually, Louise might be a dark horse.{#ch21_s_105}"
     new "Вообще-то, Луиза может стать тёмной лошадкой."
 
     old "Hey, partner, are you serious?{#ch21_d_007}"
-    new "Эй, приятель, ты серьёзно?"
+    new "Эй, напарник, ты серьёзно?"
 
     old "She does amazing things when push comes to shove. You never know.{#ch21_s_106}"
     new "Она способна на удивительное, когда прижмёт. Кто знает?"
 
     old "I see. Well, that'd be the best outcome for you, partner.{#ch21_d_008}"
-    new "Понятно. Ну, для тебя это был бы лучший исход, приятель."
+    new "Понятно. Ну, для тебя, напарник, это был бы лучший исход."
 
     old "Why's that?{#ch21_s_107}"
     new "Почему?"
 
-    old "If a noble girl cooks something good, fine—but if not… What do you think she'll come up with?{#ch21_d_009}"
-    new "Если дворянка приготовит что-то хорошее — ладно, а если нет… Что, по-твоему, она придумает?"
+    old "If that noble girl cooks something worthy of first prize, great. But if she doesn't… Can you imagine what she might serve you?{#ch21_d_009}"
+    new "Хорошо, если твоя дворяночка состряпает что-нибудь достойное первого места. А если нет… Представляешь, что она тебе подаст?"
 
     old "R-Right… Louise, please…{#ch21_s_108}"
     new "Т-Точно… Луиза, прошу тебя…"
@@ -13666,13 +13666,13 @@ translate russian strings:
     new "Я."
 
     old "Huh? You don't cook, partner.{#ch21_d_010}"
-    new "А? Ты же не готовишь, приятель."
+    new "А? Ты же не участвуешь, напарник."
 
-    old "Think about it. I'm the one eating what they make, right? Siesta's reassuring, sure, but…{#ch21_s_110}"
-    new "Подумай. Я же буду есть то, что они сделают, да? Сиэста надёжна, это хорошо, но…"
+    old "Think about it. I'm the one who has to eat all that food! I can trust Siesta's cooking, sure, but…{#ch21_s_110}"
+    new "Сам посуди. Мне же всё это есть! За стряпню Сиесты я, конечно, спокоен, но…"
 
     old "Hang in there, partner.{#ch21_d_011}"
-    new "Держись, приятель."
+    new "Держись, напарник."
 
     old "I'm getting a little worried. Maybe I should go check on them…{#ch21_s_111}"
     new "Я начинаю немного волноваться. Может, сходить посмотреть…"
@@ -13689,14 +13689,14 @@ translate russian strings:
     old "[Move] Courtyard{#ch21_th_004}"
     new "[Переход] Двор"
 
-    old "Ah, I'm exhausted. I think I'll sleep great on a straw bed tonight, too.{#ch21_s_112}"
+    old "Man, I'm beat. I could sleep like a log tonight, even on straw.{#ch21_s_112}"
     new "Ах, я устал. Кажется, сегодня я отлично высплюсь и на соломенной подстилке."
 
     old "Saito-san, you've worked hard.{#ch21_si_052}"
-    new "Сайто-сан, вы постарались."
+    new "Вы сегодня так потрудились, Сайто-сан."
 
-    old "Ah, Siesta, you too. Cleaning and laundry from morning, and on top of that preparing for the cooking contest…{#ch21_s_113}"
-    new "Ах, Сиэста, это ты постаралась. Уборка и стирка с утра, да ещё и подготовка к кулинарному бою…"
+    old "You're the one who's been working hard, Siesta. Cleaning and doing laundry since morning, and getting ready for the cook-off on top of that…{#ch21_s_113}"
+    new "Это ты сегодня потрудилась, Сиеста. С утра убирала, стирала, а тут ещё и к кулинарному поединку готовиться…"
 
     old "Really, are you all right?{#ch21_s_114}"
     new "Правда, ты в порядке?"
@@ -13704,17 +13704,17 @@ translate russian strings:
     old "Yes. Thank you for worrying about me, Saito-san.{#ch21_si_053}"
     new "Да. Спасибо, что волнуетесь за меня, Сайто-сан."
 
-    old "Honestly… What are those two thinking?{#ch21_s_115}"
-    new "Честно… Что они задумали?"
+    old "Honestly… What were they thinking?{#ch21_s_115}"
+    new "Вот ведь… И о чём они только думали?"
 
-    old "But it's a little fun, isn't it? Perhaps they're worried because I was down?{#ch21_si_054}"
-    new "Но это немного весело, правда? Может, они беспокоились, потому что я была подавлена?"
+    old "Still, it does sound like fun. Maybe they noticed how down I was and wanted to cheer me up?{#ch21_si_054}"
+    new "А по-моему, будет весело. Может, все заметили, что я приуныла, и решили меня подбодрить?"
 
     old "You're strong, Siesta.{#ch21_s_116}"
-    new "Ты сильная, Сиэста."
+    new "Ты сильная, Сиеста."
 
-    old "Heh heh, I'm not the only one. Girls are much stronger than Saito-san thinks, you know?{#ch21_si_055}"
-    new "Хи-хи, я не одна. Девочки куда сильнее, чем Сайто-сан думает, знаете?"
+    old "Hehe, it's not just me, Saito-san. Girls are much stronger than you think, you know.{#ch21_si_055}"
+    new "Хи-хи, не только я, Сайто-сан. Девушки гораздо сильнее, чем вы думаете."
 
     old "Hmm, I don't really get it.{#ch21_s_117}"
     new "Хм, я не совсем понимаю."
@@ -13744,19 +13744,19 @@ translate russian strings:
     new "Э-Э… Прижиматься — это нечестно!!"
 
     old "I'm back… Wait, hey! What are you two doing, all cuddled up together!?{#ch21_l_057}"
-    new "Я вернулась… Тут, погоди! Что вы двое делаете, прилипли друг к другу!?"
+    new "Я вернулась… Эй, минутку! Это что вы тут сидите в обнимку и милуетесь?!"
 
     old "Whoa, Louise!!{#ch21_s_122}"
     new "Ой, Луиза!!"
 
-    old "…Ah! W-Welcome back, Miss Valliere. Haruna-san…{#ch21_si_060}"
-    new "…Ах! Д-Добро пожаловать, мисс Вальер. Харуна-сан…"
+    old "…Ah! W-Welcome back, Miss Vallière. Haruna-san…{#ch21_si_060}"
+    new "…Ах! С-с возвращением, мадемуазель Вальер, Харуна-сан…"
 
     old "Just what were you doing! Tell me!{#ch21_l_058}"
     new "Что вы только что делали! Говорите!"
 
-    old "Siesta, that was awful. Sneaking up on Hiraga-kun like that…{#ch21_ha_012}"
-    new "Сиэста, это ужасно. Подкрадываться к Хирага-куну…"
+    old "That's not fair, Siesta. Getting close to Hiraga-kun behind our backs…{#ch21_ha_012}"
+    new "Сиеста, так нечестно. Тайком от нас заигрывать с Хирага-куном…"
 
     old "N-Nothing! We were just talking!{#ch21_s_123}"
     new "Н-Ничего! Мы просто разговаривали!"
@@ -13764,26 +13764,26 @@ translate russian strings:
     old "Talking about what!{#ch21_l_059}"
     new "О чём разговаривали!"
 
-    old "L-Look, the cooking contest is coming up, right? So we were talking about all sorts—{#ch21_s_124}"
-    new "С-Смотри, кулинарный бой же приближается, да? Мы просто говорили о разном—"
+    old "W-Well, there's that cook-off coming up, right?! That's what we were talking about!{#ch21_s_124}"
+    new "Н-Ну, скоро же кулинарный поединок! Вот мы и обсуждали его!"
 
-    old "Heh heh… You really think that excuse will work?{#ch21_l_060}"
-    new "Хи-хи… Ты правда думаешь, это сработает?"
+    old "Oh, really…? You think I'm going to buy that excuse?{#ch21_l_060}"
+    new "Ах вот как… Думаешь, я поверю такой отговорке?"
 
     old "I-It's true!{#ch21_s_125}"
     new "П-Правда!"
 
-    old "L-Look, we were talking about how strong girls are! Like Louise and…{#ch21_s_126}"
-    new "С-Смотри, мы говорили о том, какие девочки сильные! Например, Луиза и…"
+    old "W-We were talking about how strong girls are! You, for instance, Louise…{#ch21_s_126}"
+    new "Н-Ну, мы говорили о том, какие девушки сильные! Вот ты, Луиза, например…"
 
     old "Me, strong? That's rude to a lady!{#ch21_l_061}"
-    new "Я сильная? Это грубо по отношению к леди!"
+    new "Я сильная? Разве можно такое говорить леди?!"
 
     old "N-No, I didn't mean it that way!{#ch21_s_127}"
     new "Н-Нет, я не это имел в виду!"
 
     old "L-Look, I was saying how surprisingly soft it is!{#ch21_s_128}"
-    new "С-Смотри, я говорил, какой неожиданно мягкий!"
+    new "Н-Ну, я говорил, что на ощупь-то куда мягче, чем я думал!"
 
     old "Wh-Wh-What's soft! Did you touch it! You did, didn't you!{#ch21_l_062}"
     new "Ч-Ч-Что мягкое! Ты трогал! Ты трогал, да!"
@@ -13791,8 +13791,8 @@ translate russian strings:
     old "Nobody said anything like that! I said the straw was soft…{#ch21_s_129}"
     new "Никто такого не говорил! Я сказал, что солома мягкая…"
 
-    old "No questions asked!{#ch21_l_063}"
-    new "Никаких вопросов!"
+    old "No excuses!{#ch21_l_063}"
+    new "Никаких оправданий!"
 
     old "Louise, punish him!{#ch21_ha_013}"
     new "Луиза, накажи его!"
@@ -13810,61 +13810,61 @@ translate russian strings:
     new "…Ох, где я?"
 
     old "Yo, partner. Finally awake? I thought you'd never wake up.{#ch21_d_012}"
-    new "Йо, приятель. Наконец проснулся? Я уже думал, ты никогда не проснёшься."
+    new "Ну что, напарник, очнулся наконец? Я уж думал, не проснёшься."
 
     old "Hey, Derf. That was the worst way to wake up.{#ch21_s_134}"
-    new "Йо, Дерф. Худшее пробуждение."
+    new "А, Дельф… Хуже я ещё не просыпался."
 
     old "So this is a hallway… I guess they dragged me out of the room. My body hurts…{#ch21_s_135}"
-    new "Так, это коридор… Видно, меня вытащили из комнаты. Тело болит…"
+    new "Так я в коридоре… Значит, меня всё-таки выволокли из комнаты. Ох, как же всё болит…"
 
     old "Well, it couldn't be helped.{#ch21_d_013}"
     new "Ну, ничего не поделать."
 
     old "Haaah. What awful luck I have.{#ch21_s_136}"
-    new "Ааах. Какая же невезучесть."
+    new "Эх… До чего же мне не везёт."
 
     old "At this rate, Siesta, Haruna, and even Louise are all asleep by now…{#ch21_s_137}"
-    new "Судя по всему, Сиэста, Харуна и даже Луиза уже спят…"
+    new "Судя по всему, Сиеста, Харуна и даже Луиза уже спят…"
 
-    old "Yeah. I got dragged into it as your partner and got kicked out, too.{#ch21_d_014}"
-    new "Да. Я попался как твой напарник, и меня тоже выгнали."
+    old "Yeah. And thanks to you, partner, I got thrown out too.{#ch21_d_014}"
+    new "Ага. А меня, напарник, заодно с тобой выставили за дверь."
 
     old "Sorry.{#ch21_s_138}"
     new "Прости."
 
     old "It's fine, partner.{#ch21_d_015}"
-    new "Ничего, приятель."
+    new "Да ладно, напарник."
 
     old "Well, I guess I'll go for a walk to clear my head…{#ch21_s_139}"
     new "Ну, пойду прогуляюсь, проветрюсь…"
 
-    old "Even at night, it's deserted and a little eerie, isn't it?{#ch21_s_140}"
-    new "Даже ночью здесь безлюдно и немного жутко, да?"
+    old "This place is deserted at night. Kind of eerie…{#ch21_s_140}"
+    new "По ночам тут ни души. Даже жутковато…"
 
     old "What's wrong, scared of the dark? Don't be silly, you're no child.{#ch21_d_016}"
     new "Что, боишься темноты? Не смеши, ты не ребёнок."
 
-    old "…Allow me to dissuade the enemy. If I return to the Empire, everything will be settled.{#ch21_si_061}"
-    new "…Позвольте мне отговорить врага. Если я вернусь в Империю, всё уладится."
+    old "…I will reason with the enemy. If I return to the Empire, everything will be settled.{#ch21_si_061}"
+    new "…Я договорюсь с врагом. Если я вернусь в Империю, всё уладится."
 
     old "…Huh? That voice just now… Siesta?{#ch21_s_141}"
-    new "…А? Этот голос сейчас… Сиэста?"
+    new "…А? Этот голос сейчас… Сиеста?"
 
     old "Aye, that's the village girl's voice, all right. And I've heard those lines before, too.{#ch21_d_017}"
     new "Да, это голос деревенской девушки, сомнений нет. И эти слова я уже слышал."
 
-    old "…But if we go on like this, the prince will lose both his kingdom and his life!{#ch21_si_062}"
-    new "…Но если мы продолжим, принц потеряет и королевство, и жизнь!"
+    old "…But if this goes on, my prince, you will lose both your kingdom and your life!{#ch21_si_062}"
+    new "…Но если так пойдёт и дальше, принц, вы лишитесь и королевства, и жизни!"
 
-    old "Prince, do you remember the night I received your proposal?{#ch21_si_063}"
-    new "Принц, помните ли вы ту ночь, когда я получила ваше предложение?"
+    old "Prince, do you remember the night you proposed to me?{#ch21_si_063}"
+    new "Принц, помните ту ночь, когда вы просили моей руки?"
 
-    old "It was a beautiful twin-moon night, just like tonight. Let me give you my answer now.{#ch21_si_064}"
-    new "Это была прекрасная ночь с двумя лунами, как и сегодня. Позвольте мне сейчас дать ответ."
+    old "The Twin Moons shone as beautifully that night as they do tonight. Now I shall give you my answer.{#ch21_si_064}"
+    new "Луны-Близнецы сияли тогда так же прекрасно, как и нынче. Теперь я дам вам ответ."
 
     old "…Siesta.{#ch21_s_142}"
-    new "…Сиэста."
+    new "…Сиеста."
 
     old "Eep!?{#ch21_si_065}"
     new "Ай!?"
@@ -13875,20 +13875,20 @@ translate russian strings:
     old "That was the line from the play we did on stage, wasn't it?{#ch21_s_143}"
     new "Это была реплика из спектакля, который мы играли, да?"
 
-    old "Ah, Saito-san figured it out right away, didn't you. You saw something embarrassing, didn't you~?{#ch21_si_067}"
-    new "Ах, Сайто-сан сразу догадался, да? Вы увидели нечто неловкое~?"
+    old "Of course you'd recognize those lines right away, Saito-san. How embarrassing, getting caught like that!{#ch21_si_067}"
+    new "Ну конечно, вы сразу узнали эти слова, Сайто-сан. Как же неловко, что вы застали меня за этим!"
 
     old "It was my first time acting on a stage like that… I was worried I'd mess up.{#ch21_s_144}"
     new "Я впервые играл на такой сцене… Всё боялся ошибиться."
 
-    old "Isn't it! Especially the fear before the curtain rises—{#ch21_si_068}"
-    new "Да! Особенно страх перед поднятием занавеса —"
+    old "I know! And waiting for the curtain to go up was just terrifying…{#ch21_si_068}"
+    new "Да! А уж как страшно было ждать, когда поднимется занавес…"
 
     old "I felt the same. I kept thinking my voice would crack and ruin the mood.{#ch21_s_145}"
     new "Я чувствовал то же. Всё думал, что голос сорвётся и испортит атмосферу."
 
-    old "And I'm not exactly prince material. But Siesta's princess suited you perfectly?{#ch21_s_146}"
-    new "И я совсем не подходил на роль принца. Но Сиэста идеально подошла к роли принцессы, да?"
+    old "Besides, I'm hardly prince material. You made a perfect princess, though, Siesta!{#ch21_s_146}"
+    new "Да и какой из меня принц? А вот тебе, Сиеста, роль принцессы очень шла!"
 
     old "Really? …Thank you. Ehehe.{#ch21_si_069}"
     new "Правда?.. Спасибо. Хи-хи."
@@ -13896,8 +13896,8 @@ translate russian strings:
     old "Ah ha ha… Still, the reception was better than I expected. Thank goodness.{#ch21_s_147}"
     new "Ах-ха-ха… Всё же отзывы были лучше, чем я ожидал. Слава богу."
 
-    old "If I'd said it was terrible, Haruna's bag wouldn't have been returned, either.{#ch21_s_148}"
-    new "Если бы я сказал, что всё было ужасно, сумка Харуны тоже бы не вернулась."
+    old "If the play had been a flop, we probably wouldn't have gotten Haruna's bag back, either.{#ch21_s_148}"
+    new "Если бы спектакль провалился, нам бы, наверное, и сумку Харуны не вернули."
 
     old "Right. It was the fruit of everyone's efforts—something we built together.{#ch21_si_070}"
     new "Да. Это был плод общих усилий — то, что мы создали все вместе."
@@ -13921,7 +13921,7 @@ translate russian strings:
     new "А?"
 
     old "I keep thinking there might have been another way…{#ch21_si_074}"
-    new "Я всё думаю, должен был быть другой выход…"
+    new "Всё думаю, может, был и другой выход…"
 
     old "And when I think about it, I feel so very heavy-hearted.{#ch21_si_075}"
     new "И когда я об этом думаю, на сердце становится так тяжело."
@@ -13945,7 +13945,7 @@ translate russian strings:
     new "Сайто-сан…"
 
     old "I'd take the princess and run away somewhere… where neither country could find us.{#ch21_s_155}"
-    new "Я бы взял принцессу и убежал куда-нибудь… туда, где нас не найдёт ни одно из королевств."
+    new "Я бы сбежал с принцессой куда-нибудь… Туда, где нас не найдут ни те ни другие."
 
     old "How wonderful. Living together in some small village, just the two of us.{#ch21_si_079}"
     new "Как прекрасно. Жить вдвоём в какой-нибудь маленькой деревне."
@@ -13966,7 +13966,7 @@ translate russian strings:
     new "Ха-ха-ха!"
 
     old "I'd destroy both countries and become king myself.{#ch21_s_159}"
-    new "Я бы уничтожил оба королевства и сам стал королём."
+    new "Я бы разрушил обе страны и сам стал королём."
 
     old "Hehe. How heroic.{#ch21_si_082}"
     new "Хи-хи. Как героично."
@@ -13974,8 +13974,8 @@ translate russian strings:
     old "I'm kidding. I could never do something like that.{#ch21_s_160}"
     new "Я шучу. Я бы никогда не смог такого сделать."
 
-    old "You could, Saito-san. You can do anything, Saito-san.{#ch21_si_083}"
-    new "Сможете, Сайто-сан. Вы удивительный человек, который может всё, Сайто-сан."
+    old "You could do it, Saito-san. You're amazing. You can do anything.{#ch21_si_083}"
+    new "Вы бы смогли, Сайто-сан. Вы ведь удивительный человек, вам всё по плечу."
 
     old "R-Really…?{#ch21_s_161}"
     new "П-Правда…?"
@@ -13989,17 +13989,17 @@ translate russian strings:
     old "If you were the prince, Saito-san—{#ch21_si_085}"
     new "Если бы вы были принцем, Сайто-сан—"
 
-    old "Stay as kind as you are now, and just grow even stronger, okay? I'll be cheering you on from the shadows, too.{#ch21_si_086}"
-    new "Останьтесь таким же добрым, каким вы сейчас, и просто становитесь всё сильнее, ладно? Я тоже буду поддерживать вас из тени."
+    old "Grow stronger and stronger, Saito-san, but stay as kind as you are now. I'll be rooting for you, even if you don't see me.{#ch21_si_086}"
+    new "Становитесь сильнее, Сайто-сан, но оставайтесь таким же добрым. Даже если меня не будет рядом, я всегда буду за вас болеть."
 
     old "Yeah. I'll try my best.{#ch21_s_163}"
     new "Да. Я постараюсь."
 
     old "If it comes to it, I'll protect everyone with this. Right, Derf—I'm counting on you, partner!{#ch21_s_164}"
-    new "Если дойдёт до дела, я защищу всех вот этим. Верно, Дерф — я на тебя рассчитываю, приятель!"
+    new "Если понадобится, я всех защищу вот этим мечом. Верно, Дельф? Я на тебя рассчитываю, напарник!"
 
-    old "Hah… Just one village girl — handle her with that one arm of yours, I'm telling you. Figure it out yourself.{#ch21_d_018}"
-    new "Ха… Ну же, справишься как-нибудь и одной рукой, я тебе говорю! Сам разберись."
+    old "Hah… Surely you can protect one village girl on your own without my help!{#ch21_d_018}"
+    new "Ха… Уж одну-то деревенскую девчонку ты и сам сумеешь защитить, без моей помощи!"
 
     old "D-Don't say that! Please, Derflinger-saaan!{#ch21_s_165}"
     new "Н-Не говори так! Прошу тебя, Дерфлингер-сааан!"
@@ -14007,8 +14007,8 @@ translate russian strings:
     old "Oh, Saito-san, really! Hehe hehe hehe…{#ch21_si_087}"
     new "Ох, Сайто-сан, ну же! Хи-хи-хи-хи…"
 
-    old "Ha ha, I can't keep a cool act, can't I…{#ch21_s_166}"
-    new "Ха-ха, не получается держать важный вид…"
+    old "Haha… So much for looking cool…{#ch21_s_166}"
+    new "Ха-ха… Не вышло покрасоваться…"
 
     old "Well then, Saito-san. Should we head back soon?{#ch21_si_088}"
     new "Ну что ж, Сайто-сан. Не пора ли нам возвращаться?"
@@ -14016,17 +14016,17 @@ translate russian strings:
     old "Ah, we talked until quite late, didn't we. Let's go, then.{#ch21_s_167}"
     new "Ах, мы заговорились до позднего часа. Что ж, пойдём."
 
-    old "Yes, prince.{#ch21_si_089}"
-    new "Да, принц."
+    old "Yes, my prince.{#ch21_si_089}"
+    new "Да, мой принц."
 
     old "I wonder what Tabitha's planning to cook…{#ch21_s_168}"
-    new "Интересно, что Табаса собирается готовить…"
+    new "Интересно, что Табита собирается готовить…"
 
     old "Who is it?{#ch21_t_052}"
     new "Кто там?"
 
     old "It's me, Tabitha. Mind if I come in?{#ch21_s_169}"
-    new "Это я, Табаса. Можно войти?"
+    new "Это я, Табита. Можно войти?"
 
     old "Come in.{#ch21_t_053}"
     new "Входи."
@@ -14034,11 +14034,11 @@ translate russian strings:
     old "Sorry to intrude.{#ch21_s_170}"
     new "Прости за вторжение."
 
-    old "If you're here to scout, don't bother.{#ch21_t_054}"
-    new "Если ты за разведкой — не стоит."
+    old "If you're here to spy, you're wasting your time.{#ch21_t_054}"
+    new "Если пришёл на разведку, то зря."
 
-    old "Ah, I'm found out?{#ch21_s_171}"
-    new "Ах, я раскрыт?"
+    old "Oh, you caught me?{#ch21_s_171}"
+    new "А, раскусила?"
 
     old "That book you're reading—is it by any chance about cooking?{#ch21_s_172}"
     new "Та книга, которую ты читаешь, — не о готовке ли она?"
@@ -14053,13 +14053,13 @@ translate russian strings:
     new "Нет."
 
     old "As expected of Tabitha. Her defenses are impenetrable. Now, what to do?{#ch21_s_174}"
-    new "Как и подобает Табасе. Оборона непроницаема. Ну, что же делать?"
+    new "Ну и Табита… Оборону держит железно. Что бы придумать?"
 
     old "All right, time to change tactics. I'll tease her.{#ch21_s_175}"
     new "Ладно, пора сменить тактику. Подразню её."
 
-    old "I don't want to see it at all~.{#ch21_s_176}"
-    new "Я совсем не хочу её видеть~."
+    old "I don't even want to see it…{#ch21_s_176}"
+    new "Да я и сам не хочу смотреть…"
 
     old "…{#ch21_t_057}"
     new "…"
@@ -14079,14 +14079,14 @@ translate russian strings:
     old "Sniff sniff…"
     new "Хлюп-хлюп…"
 
-    old "If that's how it is, I'll go with force. I'll make her show me!{#ch21_s_180}"
-    new "Раз так, пойду напролом. Заставлю её показать!"
+    old "Time for a frontal assault. I'll get a look at it one way or another!{#ch21_s_180}"
+    new "Тогда пойду напролом! Всё равно загляну в книгу!"
 
     old "Hiyah!{#ch21_s_181}"
     new "Хия!"
 
-    old "Whoops."
-    new "Ой."
+    old "Missed."
+    new "Мимо."
 
     old "You little—!!{#ch21_s_182}"
     new "Ах ты!.."
@@ -14097,7 +14097,7 @@ translate russian strings:
     new "Хмф, я и правда ни на что не годен…"
 
     old "Sulk, sulk, sulk…"
-    new "Обида-обида-обида…"
+    new "Ну и обидно же…"
 
     old "…{#ch21_t_062}"
     new "…"
@@ -14120,32 +14120,32 @@ translate russian strings:
     old "Please.{#ch21_t_066}"
     new "Прошу."
 
-    old "I'm being dragged into the hallway—!{#ch21_s_190}"
-    new "Меня вытаскивают в коридор—!"
+    old "I'm floating out into the hall!{#ch21_s_190}"
+    new "Меня выносит в коридор!"
 
     old "What on earth could be so secret that she'd go this far?{#ch21_s_191}"
-    new "Что же это такое, что требует таких мер?"
+    new "Что же она там такое скрывает, раз готова пойти на такие меры?"
 
     old "Oh, it's Kirche. What are you doing?{#ch21_s_192}"
-    new "О, это Кирке. Что ты делаешь?"
+    new "О, это Кирхе. Что ты делаешь?"
 
-    old "A~h, it's Saito. Heh heh, curious?{#ch21_k_029}"
+    old "Well, hello, Saito. Hehe, curious?{#ch21_k_029}"
     new "А-а, это Сайто. Хи-хи, интересно?"
 
     old "Well, a little. What were you looking at so intently?{#ch21_s_193}"
     new "Ну, немного. Что ты так пристально рассматривала?"
 
-    old "No, Saito, seriously—stop peeking!{#ch21_k_030}"
-    new "Нет, Сайто, правда — не подглядывай!"
+    old "Oh, Saito! Just where do you think you're looking?!{#ch21_k_030}"
+    new "Ну и ну, Сайто! Куда это ты заглядываешь?!"
 
     old "What's this, just grass. Why is the shelf full of grass?{#ch21_s_194}"
     new "Что это, просто трава. Почему полка заставлена травой?"
 
-    old "It's not just grass. These are medicinal herbs Mr. Colbert is growing.{#ch21_k_031}"
-    new "Это не просто трава. Это лекарственные травы, которые выращивает Кольбер-сэн."
+    old "It's not just grass. These are medicinal herbs Professor Colbert is growing.{#ch21_k_031}"
+    new "Это не просто трава. Это лекарственные травы, их выращивает профессор Кольбер."
 
-    old "Huh~. So what are you going to do with them?{#ch21_s_195}"
-    new "Ага~. И что ты с ними собираешься делать?"
+    old "Huh. So what are you going to do with them?{#ch21_s_195}"
+    new "Вот как. И что ты с ними собираешься делать?"
 
     old "It's a secret."
     new "Секрет."
@@ -14154,7 +14154,7 @@ translate russian strings:
     new "Аа. Понятно."
 
     old "…Hey, darling? If I come first in the cooking contest, will you go on a date with me?{#ch21_k_033}"
-    new "…Эй, дорогой? Если я займу первое место в кулинарном бою, ты пойдёшь со мной на свидание?"
+    new "…Слушай, дорогой, если я выиграю кулинарный поединок, ты пойдёшь со мной на свидание?"
 
     old "A date!?{#ch21_s_197}"
     new "На свидание!?"
@@ -14169,7 +14169,7 @@ translate russian strings:
     new "Правда!? Хи-хи! Я так рада!"
 
     old "Guh! Kirche, it's fine to hug me, but I can't—can't breathe!{#ch21_s_199}"
-    new "Гух! Кирке, обнимать меня можно, но я не—не могу дышать!"
+    new "Ох! К-Кирхе, я не против объятий, но я же так задохнусь!"
 
     old "Oh, sorry.{#ch21_k_036}"
     new "О, прости."
@@ -14177,14 +14177,14 @@ translate russian strings:
     old "Heh heh, but now that it's decided, I'll do my best!{#ch21_k_037}"
     new "Хи-хи, а раз решили, я постараюсь!"
 
-    old "T-That's a little…{#ch21_s_200}"
-    new "Т-Это немного…"
+    old "W-Well, I don't know…{#ch21_s_200}"
+    new "Н-Ну, я не знаю…"
 
     old "Is it no good?{#ch21_k_038}"
     new "Тебе не нравится?"
 
     old "W-Well, Louise could be watching from anywhere, you know!{#ch21_s_201}"
-    new "Н-Ну, Луиза может смотреть откуда угодно!"
+    new "Н-Ну, вдруг Луиза откуда-нибудь за нами наблюдает!"
 
     old "It's fine. If I come first, even Louise won't have anything to say. So—a date.{#ch21_k_039}"
     new "Всё хорошо. Если я буду первой, даже Луиза не сможет возразить. Так что — свидание."
@@ -14199,7 +14199,7 @@ translate russian strings:
     new "Хи-хи! Я так рада!"
 
     old "That aside, Kirche—what dish are you planning to make?{#ch21_s_203}"
-    new "Это всё, конечно, но, Кирке, какое блюдо ты собираешься готовить?"
+    new "А всё-таки, Кирхе, что ты собираешься приготовить?"
 
     old "Oh? Trying to change the subject, are we?{#ch21_k_042}"
     new "О? Пытаешься сменить тему?"
@@ -14217,35 +14217,35 @@ translate russian strings:
     old "I see.{#ch21_s_206}"
     new "Понятно."
 
-    old "Well then, look forward to it on the day. I'll make something special for darling!{#ch21_k_045}"
-    new "Ну что ж, жди с нетерпением в тот день. Я приготовлю что-то особенное для дорогого!"
+    old "Just wait till the big day, darling! I'm going to make you something really special!{#ch21_k_045}"
+    new "Потерпи до состязания, дорогой! Я приготовлю для тебя кое-что особенное!"
 
     old "A-Ah. Well then.{#ch21_s_207}"
     new "А-А. Ну что ж."
 
-    old "Growing anticipation and anxiety… Will I be all right…{#ch21_s_208}"
-    new "Растущее ожидание и тревога… Всё ли будет хорошо…"
+    old "I'm excited and nervous all at once… Am I going to be okay…?{#ch21_s_208}"
+    new "И хочется попробовать, и страшно… Надеюсь, обойдётся…"
 
     old "Wait—I never found out about the herbs!{#ch21_s_209}"
     new "Погоди — я же так и не узнал про травы!"
 
-    old "Muu.{#ch21_l_064}"
-    new "Му."
+    old "Hmph.{#ch21_l_064}"
+    new "Хм."
 
     old "Whoa… Louise is in a bad mood.{#ch21_s_210}"
     new "Ого… Луиза не в духе."
 
-    old "Saito!! I'll hear your request. Right now, name the dish you want!{#ch21_l_065}"
-    new "Сайто!! Я выслушаю твою просьбу. Немедленно назови блюдо, которое хочешь!"
+    old "Saito! I'll take requests. Tell me your favorite dish, right now!{#ch21_l_065}"
+    new "Сайто! Так уж и быть, учту твои пожелания. Быстро говори, какое у тебя любимое блюдо!"
 
-    old "Even if you ask what my favorite food is…{#ch21_s_211}"
-    new "Даже если спросишь, какая моя любимая еда…"
+    old "My favorite dish? That's a tough one…{#ch21_s_211}"
+    new "Любимое блюдо? Вот так сразу и не скажешь…"
 
-    old "Come on, don't dawdle. We'll run out of time for practice, won't we?{#ch21_l_066}"
-    new "Ну же, не тяни. Время на тренировку кончится, да?"
+    old "Come on, hurry up! I won't have time to practice!{#ch21_l_066}"
+    new "Ну не тяни! А то у меня на пробу времени не останется!"
 
     old "Easy for you to say… A Japanese dish wouldn't make sense to you…{#ch21_s_212}"
-    new "Легко сказать… Японское блюдо тебе и не понять…"
+    new "Легко сказать… Назову что-нибудь японское, ты ведь даже не поймёшь, что это…"
 
     old "S-Stew, I guess… Mom used to make it a lot.{#ch21_s_213}"
     new "С-Суп… наверное. Мама часто его готовила."
@@ -14253,14 +14253,14 @@ translate russian strings:
     old "Stew, huh… Hmm…{#ch21_l_067}"
     new "Суп, значит… Хм…"
 
-    old "T-That reaction…{#ch21_s_214}"
-    new "Т-Такая реакция…"
+    old "Th-That look on your face…{#ch21_s_214}"
+    new "С-Судя по твоему лицу…"
 
-    old "Could it be you're really confident in it!? Like, 'I'm particular about the cream!' or something!?{#ch21_s_215}"
-    new "Неужто ты очень уверена в нём!? Вроде «я особенно требовательна к сливкам!» или того хуже!?"
+    old "Is that your specialty?! Are you going to tell me you're picky even about the cream you use?!{#ch21_s_215}"
+    new "Неужели это твоё коронное блюдо?! Сейчас ещё скажешь, что даже сливки для него годятся не всякие?!"
 
-    old "N-Not that much! B-But, well, yes, it is one of my, um, specialties!{#ch21_l_068}"
-    new "Н-Не настолько! Н-Но, ну, да, это одно из моих, э-э, фирменных блюд!"
+    old "N-Not quite! B-But, well, it is one of the dishes I know how to make!{#ch21_l_068}"
+    new "Н-Не до такой степени! Н-Но вообще-то я, м-м, умею его готовить!"
 
     old "That's a lie…{#ch21_s_216}"
     new "Она лжёт…"
@@ -14268,8 +14268,8 @@ translate russian strings:
     old "You've never made stew before?{#ch21_s_217}"
     new "Ты никогда не готовила суп?"
 
-    old "O-Of course I have! I'm practically a chef! You'd be surprised, and I don't care!{#ch21_l_069}"
-    new "К-Конечно готовила! Я чуть не шеф-повар! Удивишься — и мне всё равно!"
+    old "O-Of course I have! I'm practically a chef! Just wait till you taste it!{#ch21_l_069}"
+    new "К-Конечно готовила! Да я почти что шеф-повар! Вот попробуешь — закачаешься!"
 
     old "That's definitely a lie…{#ch21_s_218}"
     new "Точно лжёт…"
@@ -14280,8 +14280,8 @@ translate russian strings:
     old "I know! How rude!{#ch21_l_070}"
     new "Знаю! Какая дерзость!"
 
-    old "If we're talking stew, I'm the one. If you mention me, you mention stew—that's how well I know it!{#ch21_l_071}"
-    new "Когда речь о супе, это я. Скажи «я» — и сразу «суп», так я его знаю!"
+    old "When people think of stew, they think of me! And when they think of me, they think of stew! That's how well I know it!{#ch21_l_071}"
+    new "Да у меня с супом всё просто! Скажешь «суп» — все сразу вспоминают меня. Скажешь «Луиза» — все сразу вспоминают суп!"
 
     old "That's impossible…{#ch21_s_220}"
     new "Это невозможно…"
@@ -14293,7 +14293,7 @@ translate russian strings:
     new "Что? Разрешаю тебе спросить, только на этот раз."
 
     old "Before we talk about stew—have you ever cooked anything?{#ch21_s_222}"
-    new "Прежде чем говорить о супе — ты когда-нибудь готовила?"
+    new "Да ладно суп. Ты вообще хоть раз что-нибудь готовила?"
 
     old "…{#ch21_l_073}"
     new "…"
@@ -14301,29 +14301,29 @@ translate russian strings:
     old "…{#ch21_s_223}"
     new "…"
 
-    old "I-It's easy. You just follow the book—put the cut ingredients and seasonings in a pot, right?{#ch21_l_074}"
-    new "Э-Это легко. Просто следуй книге — положи нарезанные ингредиенты и специи в кастрюлю, да?"
+    old "I-It's easy! Just chop everything up, put it in a pot and season it like the recipe says, right?{#ch21_l_074}"
+    new "Д-Да что там сложного! Нарезаешь всё, кладёшь в кастрюлю и добавляешь специи, как в рецепте написано, верно?"
 
-    old "Hang in there, me. I can do it if I try. I will definitely survive this.{#ch21_s_224}"
-    new "Держись, я. Если постараюсь, у меня получится. Я обязательно выживу."
+    old "Come on, Saito. You can do this. You're going to survive!{#ch21_s_224}"
+    new "Держись, Сайто. Ты же можешь, когда хочешь. Ты выживешь, обязательно выживешь!"
 
-    old "What! Simply being able to eat the food your mistress makes should be thanks enough!{#ch21_l_075}"
-    new "Что! Одного того, что ты можешь есть еду, приготовленную госпожой, должно быть достаточно!"
+    old "What?! You should be grateful you even get to taste your mistress's cooking!{#ch21_l_075}"
+    new "Что?! Да ты уже за то должен быть благодарен, что тебе дадут отведать стряпни твоей госпожи!"
 
     old "Whoa, she left the room… What's going to become of me…{#ch21_s_225}"
     new "Ого, она вышла из комнаты… Что со мной будет…"
 
-    old "Huh, Haruna and Montmorency? An unusual pair.{#ch21_s_226}"
-    new "А, Харуна и Монморанси? Необычная пара."
+    old "Huh, Haruna and Montmon? That's an unusual pair.{#ch21_s_226}"
+    new "Ого, Харуна и Монмон? Редко их вместе увидишь."
 
     old "Oh, it's Saito. Louise isn't here, you know.{#ch21_m_011}"
     new "О, это Сайто. Луизы здесь нет."
 
-    old "Just a walk, a walk. By the way, what were you two talking about?{#ch21_s_227}"
-    new "Просто гуляю, гуляю. Кстати, о чём вы двое говорили?"
+    old "I'm just out for a walk. What were you two talking about, anyway?{#ch21_s_227}"
+    new "Да я просто гуляю. Кстати, о чём вы тут беседовали?"
 
     old "I was asking her for advice about the cooking contest. I was thinking of trying a local dish from this world. {#ch21_ha_014}"
-    new "Я просила у неё совета насчёт кулинарного боя. Я подумываю приготовить какое-нибудь блюдо этого мира."
+    new "Я советовалась с ней насчёт кулинарного поединка. Хочу попробовать приготовить какое-нибудь традиционное местное блюдо."
 
     old "Local cuisine, huh…{#ch21_s_228}"
     new "Местная кухня, значит…"
@@ -14334,14 +14334,14 @@ translate russian strings:
     old "We don't eat such things!{#ch21_m_012}"
     new "Мы такое не едим!"
 
-    old "R-Right I thought so.{#ch21_s_230}"
+    old "R-Right, that's what I thought.{#ch21_s_230}"
     new "Т-Точно, я так и думал."
 
     old "Salamander tongue… perhaps?{#ch21_s_231}"
     new "Язык саламандры… может?"
 
     old "Salamander—that's Kirche's familiar, isn't it? Hiraga-kun, stop joking.{#ch21_ha_015}"
-    new "Саламандра — это же фамильяр Кирке, да? Хирага-кун, не шути."
+    new "Саламандра — это же фамильяр Кирхе, да? Хирага-кун, не шути."
 
     old "Ha ha, sorry, sorry. Of course nobody would eat that.{#ch21_s_232}"
     new "Ха-ха, прости, прости. Конечно, это никто не ест."
@@ -14352,11 +14352,11 @@ translate russian strings:
     old "Eh?{#ch21_s_233}"
     new "А?"
 
-    old "It's prized among gourmets. Since only a small amount can be harvested, it's traded at a high price.{#ch21_m_014}"
-    new "Это ценят гурманы. Поскольку добывают немного, продаётся оно по высокой цене."
+    old "It's a delicacy. Salamander tongues are hard to come by, so they fetch quite a price.{#ch21_m_014}"
+    new "Гурманы очень ценят язык саламандры. Достать его нелегко, вот и стоит он немалых денег."
 
-    old "I see… I'll look at Kirche's Flame differently from now on. {#ch21_s_234}"
-    new "Понятно… Теперь я буду смотреть на Флейм по-другому."
+    old "I see… I don't think I'll ever look at Flame the same way again.{#ch21_s_234}"
+    new "Вот как… Боюсь, теперь я иначе взгляну на Пламя, фамильяра Кирхе."
 
     old "Hiraga-kun, don't! It's cruel.{#ch21_ha_016}"
     new "Хирага-кун, не надо! Это жестоко."
@@ -14365,10 +14365,10 @@ translate russian strings:
     new "Я-Я знаю, знаю."
 
     old "I've never heard of it. There's no such thing, is there?{#ch21_s_236}"
-    new "Я не слышал. Такого же не бывает, да?"
+    new "Никогда не слышал. Разве у вас есть такие блюда?"
 
     old "Oh, it exists. How rude.{#ch21_m_015}"
-    new "О, существует. Какая дерзость."
+    new "Разумеется, есть! Как невежливо."
 
     old "For example, what kind?{#ch21_ha_017}"
     new "Например, какое?"
@@ -14379,38 +14379,38 @@ translate russian strings:
     old "Oh, this sounds promising!{#ch21_s_237}"
     new "О, это звучит многообещающе!"
 
-    old "You melt cheese in a pot and eat it by dipping skewers of bread into it. Rare, isn't it?{#ch21_m_017}"
-    new "Ты плавишь сыр в кастрюле и макаешь в него хлеб на шампурах. Редкое блюдо, правда?"
+    old "You melt cheese in a pot, put pieces of bread on skewers and dip them into the cheese. Unusual, isn't it?{#ch21_m_017}"
+    new "В котелке растапливают сыр, а потом макают в него кусочки хлеба, наколотые на шпажки. Необычно, правда?"
 
-    old "Fondue?{#ch21_s_238}"
-    new "Фондю?"
+    old "Cheese fondue?{#ch21_s_238}"
+    new "Сырное фондю?"
 
-    old "So it existed in this world, too…{#ch21_ha_018}"
-    new "Значит, и в этом мире оно было…"
+    old "So they have that here, too…{#ch21_ha_018}"
+    new "Значит, и в этом мире оно есть…"
 
-    old "But in my house, all the servants handle everything. Even if you call it commoners' local food, it means nothing to me.{#ch21_m_018}"
-    new "Но у меня дома всеми делами занимаются слуги. Даже если ты называешь это простонародной едой, мне это ничего не говорит."
+    old "But at home the servants take care of everything. I wouldn't know much about the local dishes commoners eat.{#ch21_m_018}"
+    new "Только у нас дома всем заправляют слуги. Я и не знаю толком, какие местные блюда готовят простолюдины."
 
-    old "That's no good.{#ch21_s_239}"
-    new "Это не годится."
+    old "Well, that's no help.{#ch21_s_239}"
+    new "Ну и советчица."
 
-    old "What! How rude! If you say that, I'll teach Haruna an amazing dish instead!{#ch21_m_019}"
-    new "Что! Как дерзко! Раз ты так говоришь, я лучше научу Харуну дивному блюду!"
+    old "Well, excuse me! Just for that, I'm going to teach Haruna a recipe you'll never forget!{#ch21_m_019}"
+    new "Ах, простите великодушно! Раз ты так, я Харуну научу готовить такое, что ты вовек не забудешь!"
 
-    old "W-What was that?{#ch21_s_240}"
-    new "Ч-Что это было?"
+    old "W-What's that supposed to mean?{#ch21_s_240}"
+    new "Т-Ты это о чём?"
 
     old "Heh heh, well then, Haruna, let's go.{#ch21_m_020}"
     new "Хи-хи, что ж, Харуна, идём."
 
-    old "Well then, Hiraga-kun. Please look forward to my cooking, too!{#ch21_ha_019}"
-    new "Ну что ж, Хирага-кун. Жди с нетерпением и моей стряпни!"
+    old "See you, Hiraga-kun! I'll make you something to look forward to, too!{#ch21_ha_019}"
+    new "До встречи, Хирага-кун! Я тебя тоже кое-чем порадую!"
 
-    old "Ah, I'm looking forward to it.{#ch21_s_241}"
-    new "Ах, жду с нетерпением."
+    old "Yeah, I can't wait.{#ch21_s_241}"
+    new "Ага, жду не дождусь."
 
-    old "Haruna… What are they going to teach you…{#ch21_s_242}"
-    new "Харуна… Что тебе туда вбивают…"
+    old "Haruna… What on earth is she going to teach you…?{#ch21_s_242}"
+    new "Харуна… Чему же она тебя научит?.."
 
     old "Saito-san…{#ch22_si_001}"
     new "Сайто-сан…"
@@ -14424,17 +14424,17 @@ translate russian strings:
     old "Good morning, Saito-san.{#ch22_si_003}"
     new "Доброе утро, Сайто-сан."
 
-    old "Waaah… Morning, Siesta. And good night.{#ch22_s_002}"
-    new "Вааах… Утро, Сиэста. И спокойной ночи."
+    old "Yaaawn… Morning, Siesta. And good night…{#ch22_s_002}"
+    new "Уа-а-ах… С добрым утром, Сиеста. И спокойной ночи…"
 
     old "Hey, Saito-san!! Get up!{#ch22_si_004}"
     new "Эй, Сайто-сан!! Вставайте!"
 
-    old "It's time to wake Miss Valliere.{#ch22_si_005}"
-    new "Пора будить мисс Вальер."
+    old "It's time to wake Miss Vallière.{#ch22_si_005}"
+    new "Пора будить мадемуазель Вальер."
 
-    old "Ah, so it's that time… Thanks, Siesta.{#ch22_s_003}"
-    new "А, так вот же время… Спасибо, Сиэста."
+    old "Oh, is it that late already…? Thanks, Siesta.{#ch22_s_003}"
+    new "А, уже пора… Спасибо, Сиеста."
 
     old "Not at all, Saito-san. I'm glad I could be of help.{#ch22_si_006}"
     new "Не за что, Сайто-сан. Я рада, что могла помочь."
@@ -14442,14 +14442,14 @@ translate russian strings:
     old "But it's been a while since someone woke me up like this… Kind of nice.{#ch22_s_004}"
     new "Но давно уже никто меня не будил так… Вроде бы даже приятно."
 
-    old "Well then, Saito-san. Next is Miss Valliere, isn't it?{#ch22_si_007}"
-    new "Ну что ж, Сайто-сан. Дальше мисс Вальер, да?"
+    old "Well then, Saito-san, shall we wake Miss Vallière now?{#ch22_si_007}"
+    new "Ну что, Сайто-сан, теперь разбудим мадемуазель Вальер?"
 
     old "All right.{#ch22_s_005}"
     new "Ладно."
 
     old "I'll just yank the blanket off like usual. Louise won't wake up otherwise.{#ch22_s_006}"
-    new "Сдерну одеяло, как обычно. Луиза иначе не просыпается."
+    new "Сдёрну с неё одеяло, как обычно. Луизу иначе не разбудишь."
 
     old "Take this!{#ch22_s_007}"
     new "Ну-ка!"
@@ -14457,35 +14457,35 @@ translate russian strings:
     old "Nyah!?{#ch22_l_001}"
     new "Ня!?"
 
-    old "Good morning, mistress! It's another lovely morning! Please open your eyes!{#ch22_s_008}"
-    new "Доброе утро, госпожа! Ещё одно прекрасное утро! Прошу открыть глаза!"
+    old "Good morning, Mistress! What a delightful morning it is! Would you be so kind as to wake up?{#ch22_s_008}"
+    new "Доброго утречка, госпожа! Какое сегодня чудесное утро! Не соблаговолите ли вы проснуться?"
 
-    old "You… Could you at least think about how you wake someone up…{#ch22_l_002}"
-    new "Ты… Мог бы хоть подумать, как будишь человека…"
+    old "You know… You could find a gentler way to wake me up…{#ch22_l_002}"
+    new "Ты бы хоть придумал, как меня по-человечески разбудить…"
 
-    old "Wha— Wait a second!! It's not like I did anything different from usual…{#ch22_s_009}"
-    new "Что— Погоди!! Я же ничего не сделал необычного…"
+    old "Wha… Hold on! I woke you up the same way I always do…{#ch22_s_009}"
+    new "Чего… Погоди! Я же разбудил тебя как обычно…"
 
-    old "Siesta. I'll leave this to you.{#ch22_s_010}"
-    new "Сиэста. Предоставляю это тебе."
+    old "Siesta, she's all yours.{#ch22_s_010}"
+    new "Сиеста, теперь твоя очередь."
 
     old "Eh? Are you sure?{#ch22_si_008}"
     new "А? Вы уверены?"
 
-    old "Yeah. Your technique… let's see it! Waking Louise—that's the trial!{#ch22_s_011}"
-    new "Ага. Твоё мастерство… покажи его! Разбудить Луизу — вот испытание!"
+    old "Yeah! Show me what you've got! Your challenge… is to wake Louise!{#ch22_s_011}"
+    new "Ага! Покажи, на что способна! Вот твоё испытание — разбудить Луизу!"
 
     old "I-I'll do my best!{#ch22_si_009}"
     new "Я-Я постараюсь!"
 
-    old "Good morning, Miss Valliere. It's about time you woke up?{#ch22_si_010}"
-    new "Доброе утро, мисс Вальер. Пора просыпаться?"
+    old "Good morning, Miss Vallière. Isn't it time to wake up?{#ch22_si_010}"
+    new "Доброе утро, мадемуазель Вальер. Не пора ли просыпаться?"
 
-    old "…Mm, nyah… Si…esta… Mornin…{#ch22_l_003}"
-    new "…Мм, ня… Си…эста… Утра…"
+    old "…Mmm… Si…esta… Mornin'…{#ch22_l_003}"
+    new "…М-м-м… Си… Сиеста… С добрым утречком…"
 
-    old "Magnificent, Siesta! You managed to wake Louise, who's always low-blood-pressure and slow to rise!{#ch22_s_012}"
-    new "Великолепно, Сиэста! Тебе удалось разбудить Луизу, которая с низким давлением и тяжело просыпается по утрам!"
+    old "Bravo, Siesta! You actually woke Louise up! With her low blood pressure, it's a miracle she ever gets out of bed!{#ch22_s_012}"
+    new "Браво, Сиеста! Ты сумела разбудить саму Луизу! С её низким давлением её по утрам и пушкой не поднимешь!"
 
     old "Ehehe, thank you.{#ch22_si_011}"
     new "Хи-хи, спасибо."
@@ -14493,35 +14493,35 @@ translate russian strings:
     old "Hey, Saito? It's fine to praise her, but where's the water for washing my face?{#ch22_l_004}"
     new "Эй, Сайто? Хвалить можно, но где вода для умывания?"
 
-    old "O-Oh no!{#ch22_s_013}"
-    new "О-Ой, облажался!"
+    old "I-I forgot!{#ch22_s_013}"
+    new "О-Ой, забыл!"
 
-    old "Today I'll try a new method.{#ch22_s_014}"
-    new "Сегодня я попробую новый метод."
+    old "Let's try something new today.{#ch22_s_014}"
+    new "А сегодня попробую разбудить её по-новому."
 
-    old "Saito-san, that is…?{#ch22_si_012}"
-    new "Сайто-сан, это…?"
+    old "Saito-san, what are you…?{#ch22_si_012}"
+    new "Сайто-сан, что вы…?"
 
     old "Heh heh, just watch.{#ch22_s_015}"
     new "Хи-хи, просто смотри."
 
-    old "Mistress… Phew. It's morning… Phew. Time to wake… Phew phew phew.{#ch22_s_016}"
-    new "Госпожа… Фух. Утро… Фух. Пора просыпаться… Фу-фу-фу."
+    old "Mistress… Fff… Morning's here… Fff… Time to wake up… Fffff…{#ch22_s_016}"
+    new "Госпожа… Ф-ф-ф… Уже утро… Ф-ф-ф… Пора просыпаться… Ф-ф-ф-ф-ф…"
 
-    old "Kyaaa! What are you doing, blowing into my ear!?{#ch22_l_005}"
-    new "Кья-а! Что ты делаешь, дуешь мне в ухо!?"
+    old "Aaaah! Wh-Why are you blowing in my ear?!{#ch22_l_005}"
+    new "А-а-а! Т-Ты зачем мне в ухо дуешь?!"
 
     old "Good morning, Louise.{#ch22_s_017}"
     new "Доброе утро, Луиза."
 
-    old "That's not 'good morning, Louise'! Why can't you wake me up normally!?{#ch22_l_006}"
-    new "Это не «доброе утро, Луиза»! Почему ты не можешь будить нормально!?"
+    old "Don't you 'good morning' me! Why can't you wake me up like a normal person?!{#ch22_l_006}"
+    new "Какое ещё «доброе утро»?! Почему ты не можешь разбудить меня по-человечески?!"
 
     old "W-Wait, calm down.{#ch22_s_018}"
     new "П-Погоди, успокойся."
 
-    old "Punishment first thing in the morning!?{#ch22_l_007}"
-    new "Наказание с самого утра!?"
+    old "Looks like you're getting punished bright and early!{#ch22_l_007}"
+    new "Вот я тебя сейчас с утра пораньше накажу!"
 
     old "Gyaaaaaah!{#ch22_s_019}"
     new "Гя-а-а-а!"
@@ -14532,8 +14532,8 @@ translate russian strings:
     old "There, that's everything.{#ch22_si_013}"
     new "Вот, это всё."
 
-    old "Amazing~~.{#ch22_s_021}"
-    new "Потрясающе~~."
+    old "Whoaaa…{#ch22_s_021}"
+    new "Вот это да-а-а…"
 
     old "Well then, let's eat.{#ch22_l_008}"
     new "Ну что ж, приступим."
@@ -14541,38 +14541,38 @@ translate russian strings:
     old "Heh heh.{#ch22_ha_001}"
     new "Хи-хи."
 
-    old "Please enjoy it slowly.{#ch22_si_014}"
+    old "Take your time and enjoy your breakfast.{#ch22_si_014}"
     new "Ешьте не спеша."
 
     old "O great Founder Brimir and Her Majesty the Queen.{#ch22_l_009}"
     new "Великий Основатель Бримир и Её Величество Королева."
 
-    old "We deeply thank You for granting us this modest meal this morning, too.{#ch22_l_010}"
-    new "Мы глубоко благодарим Вас за то, что и сегодня утром даровали нам эту скромную трапезу."
+    old "We give you our heartfelt thanks for this humble meal you have granted us again today.{#ch22_l_010}"
+    new "От всего сердца благодарим вас за то, что и этим утром вы даровали нам хлеб насущный."
 
-    old "All right!! The cooking contest!!{#ch22_k_001}"
-    new "Ну всё!! Кулинарный бой!!"
+    old "All right! It's time for our cooking showdown!{#ch22_k_001}"
+    new "Ну что, пора начинать кулинарный поединок!"
 
     old "Gng gng… Hmm? This salad is actually pretty good, isn't it?{#ch22_l_011}"
     new "Мгм-мгм… Хм? Этот салат и правда неплох, да?"
 
-    old "A, thank you! There's plenty more, so please help yourself!{#ch22_si_015}"
-    new "А, спасибо! Ещё много, так что угощайтесь без стеснения!"
+    old "Th-Thank you! There's plenty more, so please help yourself!{#ch22_si_015}"
+    new "С-Спасибо! Добавки хватит на всех, так что не стесняйтесь!"
 
     old "Wow, these rolls are so fluffy!{#ch22_ha_002}"
     new "Ох, эти булочки такие пышные!"
 
-    old "That's because head chef Marto got up early and carefully kneaded the dough before baking—it's a special recipe!{#ch22_si_016}"
-    new "Это потому, что шеф-повар Марто встал рано, тщательно вымесил тесто и испёк его — особый рецепт!"
+    old "They're Chef Marteau's specialty! He got up early to knead the dough just right and bake them himself!{#ch22_si_016}"
+    new "Это фирменные булочки нашего шеф-повара Марто! Он специально встал пораньше, сам как следует вымесил тесто и испёк их!"
 
     old "Hey, are you even listening to me?{#ch22_k_002}"
-    new "Эй, ты меня слушаешь?"
+    new "Эй, вы меня вообще слушаете?"
 
     old "We're eating right now!{#ch22_l_012}"
     new "Мы же едим!"
 
-    old "Oh, how relaxed. I hope you're this relaxed during the match, too.{#ch22_k_003}"
-    new "О, какая невозмутимость. Хоть бы ты была такой же невозмутимой в бою."
+    old "My, aren't you confident! Let's see if you're still so calm when the contest starts.{#ch22_k_003}"
+    new "Какая ты спокойная! Посмотрим, удастся ли тебе сохранить это спокойствие во время поединка."
 
     old "That goes without saying.{#ch22_l_013}"
     new "Это само собой."
@@ -14580,23 +14580,23 @@ translate russian strings:
     old "I've set the battlefield in the dining hall. Once you finish breakfast, come on in. Understood?{#ch22_k_004}"
     new "Я подготовила поле боя в столовой. Как закончите завтрак, приходите. Понятно?"
 
-    old "I understand. I'll make you eat your words, absolutely!{#ch22_l_014}"
-    new "Понятно. Я заставлю тебя взять свои слова обратно, честно!"
+    old "Fine! Just you wait, I'll make you eat your words!{#ch22_l_014}"
+    new "Хорошо! Вот увидишь, я тебе ещё утру нос!"
 
     old "I'll look forward to it. See you then.{#ch22_k_005}"
     new "Буду ждать. До встречи."
 
-    old "It's gotten kind of big, hasn't it.{#ch22_si_017}"
-    new "Всё это как-то разрослось, да."
+    old "This has turned into quite an event, hasn't it?{#ch22_si_017}"
+    new "Надо же, какой ажиотаж поднялся."
 
-    old "For a cooking contest between a few people, so many have gathered… This academy has a lot of idle students.{#ch22_s_022}"
-    new "Ради кулинарного боя между несколькими людьми собралось столько народу… В этой академии полно праздных учеников."
+    old "All these people just to watch a handful of us cook… The students here sure have a lot of time on their hands.{#ch22_s_022}"
+    new "Столько народу собралось посмотреть, как горстка девчонок будет состязаться в готовке… До чего же ученикам в этой академии нечем заняться."
 
-    old "Yo yo, everyone, good morning. I hear our cute students have prepared a feast today?{#ch22_o_001}"
-    new "Йо-йо, всем привет. Слышал, наши милые ученики сегодня подготовили пиршество?"
+    old "Well, well! Good morning, everyone. I hear my dear pupils are going to treat us to a feast today!{#ch22_o_001}"
+    new "А вот и вы! Доброе утро, друзья мои. Слышал, мои милые ученики сегодня собираются угостить нас чем-то вкусненьким!"
 
-    old "Old Osmond!? And Mr. Colbert, too!?{#ch22_l_015}"
-    new "Старик Осман!? И мистер Кольбер тоже!?"
+    old "Old Osmond?! And Professor Colbert, too?!{#ch22_l_015}"
+    new "Старый Осман?! И даже профессор Кольбер?!"
 
     old "The weather's lovely today, isn't it. Show off your skills and make something wonderful.{#ch22_c_001}"
     new "Сегодня прекрасная погода, правда? Покажите своё мастерство и приготовьте что-то чудесное."
@@ -14610,8 +14610,8 @@ translate russian strings:
     old "Kirche!?{#ch22_l_017}"
     new "Кирхе!?"
 
-    old "Heh heh, all tired of waiting? Today I'll give you the final push!{#ch22_k_007}"
-    new "Хи-хи, устала ждать? Сегодня я добью тебя!"
+    old "Hehe, you've kept me waiting! Today's the day I finally put you in your place!{#ch22_k_007}"
+    new "Хи-хи, я уже заждалась! Сегодня-то я тебя наконец поставлю на место!"
 
     old "Oh, that's too bad for you. I have a trump card, too!{#ch22_l_018}"
     new "О, жаль. У меня тоже есть козырь в рукаве!"
@@ -14619,7 +14619,7 @@ translate russian strings:
     old "Oh, really? Well, I'm looking forward to it.{#ch22_k_008}"
     new "О, правда? Ну, я с нетерпением жду."
 
-    old "Hey, Tabitha. What are you planning to make? Do you have confidence in winning?{#ch22_k_009}"
+    old "Say, Tabitha, what are you going to make? Think you can win?{#ch22_k_009}"
     new "Эй, Табита. Что ты собираешься готовить? Ты уверена в победе?"
 
     old "First strike wins.{#ch22_t_001}"
@@ -14632,10 +14632,10 @@ translate russian strings:
     new "Ну что ж, объясню правила."
 
     old "Three judges will decide. Whoever gets the most points wins. Easy to understand, right?{#ch22_k_011}"
-    new "Решат трое судей. Победит набравший больше всего очков. Просто, да?"
+    new "Судей трое. Кто наберёт больше всех очков, тот и победил. Всё просто, да?"
 
-    old "No cheating, a serious fight. Let's all do our best… Heh heh heh.{#ch22_k_012}"
-    new "Без читов, честный бой. Давайте все постараемся… Хи-хи-хи."
+    old "No cheating. This is a fair fight. May the best cook win… Hehe.{#ch22_k_012}"
+    new "Только чур без жульничества. Состязаемся по-честному! Всем удачи… Хи-хи-хи."
 
     old "Gladly!{#ch22_l_019}"
     new "С удовольствием!"
@@ -14643,41 +14643,41 @@ translate russian strings:
     old "I'll do my best today, too!{#ch22_ha_003}"
     new "И я сегодня постараюсь!"
 
-    old "Please take care of us, everyone.{#ch22_si_018}"
-    new "Прошу о нас заботиться, все."
+    old "Good luck, everyone!{#ch22_si_018}"
+    new "Всем удачи!"
 
-    old "Fight.{#ch22_t_002}"
-    new "Бой."
+    old "Game on.{#ch22_t_002}"
+    new "Начнём."
 
     old "Ahem, then… Let the cooking begin.{#ch22_o_002}"
     new "Кхм, тогда… Начинаем готовить."
 
-    old "Here we go. Will Siesta be all right?{#ch22_s_024}"
-    new "Ну, поехали. Сиэста справится?"
+    old "Here we go. You ready, Siesta?{#ch22_s_024}"
+    new "Ну вот, началось. Сиеста, ты справишься?"
 
     old "Yes, of course.{#ch22_si_019}"
     new "Да, конечно."
 
-    old "I'll serve a secret family recipe from my great-great-grandfather, so look forward to it!{#ch22_si_020}"
-    new "Я приготвлю секретный рецепт моего прапрадедушки, так что ждите с нетерпением!"
+    old "I'm going to make a dish using my great-grandfather's secret recipe. You're in for a treat!{#ch22_si_020}"
+    new "Приготовлю кое-что по секретному рецепту моего прадедушки. Вам понравится!"
 
-    old "A secret recipe… I can't wait to eat it. It's Siesta's home cooking, after all!{#ch22_s_025}"
-    new "Секретный рецепт… Не могу дождаться, когда попробую. Всё-таки это стряпня Сиэсты!"
+    old "A secret recipe… I can't wait to taste it! Especially since you're the one making it, Siesta!{#ch22_s_025}"
+    new "Секретный рецепт… Скорей бы попробовать! Тем более что готовишь ты, Сиеста!"
 
-    old "I'll do my best! More than anything, I want Saito-san to say it's delicious!{#ch22_si_021}"
-    new "Я постараюсь! Больше всего я хочу, чтобы Сайто-сан сказал, что вкусно!"
+    old "I'll do my best! More than anything, I want to hear you say it's delicious, Saito-san!{#ch22_si_021}"
+    new "Я очень постараюсь! Мне больше всего хочется, чтобы вы сказали, что вам вкусно, Сайто-сан!"
 
     old "Ah, Siesta, you're so cute…{#ch22_s_026}"
-    new "Ах, Сиэста, ты такая милая…"
+    new "Ах, Сиеста, ты такая милая…"
 
     old "Ouch! Who threw that ladle at me!?"
     new "Ай! Кто швырнул в меня половник!?"
 
-    old "You're my familiar, so pin your hopes on MY cooking! You're a useless familiar, truly!{#ch22_l_020}"
-    new "Ты мой фамильяр, так что возлагай надежды на МОЮ стряпню! Ты и правда никудышный фамильяр!"
+    old "You're my familiar! It's MY cooking you're supposed to be excited about! You're hopeless!{#ch22_l_020}"
+    new "Ты же мой фамильяр! Вот и жди с нетерпением МОЕГО блюда! Ну и бестолочь же ты!"
 
-    old "Siesta's fine, but… the others' cooking… Did I bring stomach medicine?{#ch22_s_028}"
-    new "Сиэста — ладно, но… стряпня остальных… Я взял лекарство для желудка?"
+    old "I'm not worried about Siesta… It's the others' cooking that scares me. Do we have anything for an upset stomach?{#ch22_s_028}"
+    new "За Сиесту я спокоен, а вот за остальных… У нас есть что-нибудь от боли в животе?"
 
     old "Ah, yes. I have some stomach medicine from my grandmother in my room, so don't worry.{#ch22_si_022}"
     new "А, да. В моей комнате есть лекарство для желудка от бабушки, так что не волнуйтесь."
@@ -14688,17 +14688,17 @@ translate russian strings:
     old "But it's a very bitter medicine, you know?{#ch22_si_023}"
     new "Но это очень горькое лекарство, знаете?"
 
-    old "Ugh. Is there nothing sweet?{#ch22_s_030}"
-    new "Ой, не нравится. Нет ничего сладкого?"
+    old "Ugh, I hate bitter medicine. Haven't you got anything sweet?{#ch22_s_030}"
+    new "Терпеть не могу горькое. А сладкого нет?"
 
-    old "Hmm, I don't think so. Please drink it bravely, okay?{#ch22_si_024}"
-    new "Хм, вроде нет. Выпейте его храбро, ладно?"
+    old "Hmm, I'm afraid not. You'll just have to be brave and swallow it.{#ch22_si_024}"
+    new "Боюсь, что нет. Придётся собрать всю волю в кулак и выпить."
 
     old "Doing your best is fine, but don't overdo it, okay?{#ch22_s_031}"
     new "Стараться — хорошо, но не перестарайся, ладно?"
 
-    old "It's fine! For Saito-san's sake, I can… do anything.{#ch22_si_025}"
-    new "Всё хорошо! Ради Сайто-сан я… постараюсь в чём угодно."
+    old "Don't worry! For you, Saito-san… I'll give it my all, no matter what!{#ch22_si_025}"
+    new "Не волнуйтесь! Ради вас, Сайто-сан… я готова выложиться на все сто!"
 
     old "Well, when you put it that way, I get embarrassed.{#ch22_s_032}"
     new "Ну, когда ты так говоришь, мне неловко."
@@ -14713,26 +14713,26 @@ translate russian strings:
     old "Well, you'd better not expect too much—especially from some people's cooking.{#ch22_m_001}"
     new "Ну, лучше не ждать слишком многого — особенно от стряпни некоторых."
 
-    old "Heh, heh, heh. A noble cooking for herself—is this Saito-kun's influence, too?{#ch22_o_003}"
-    new "Хи-хи-хи. Дворянка готовит сама — это тоже влияние Сайто-куна?"
+    old "Ho ho ho! Nobles doing their own cooking… Is that your influence too, Saito-kun?{#ch22_o_003}"
+    new "Хо-хо-хо! Дворянки сами встали за плиту… Уж не Сайто-кун ли и тут постарался?"
 
     old "Yes, I think it's a good influence.{#ch22_c_002}"
     new "Да, я думаю, это хорошее влияние."
 
-    old "If the food turns out decent after all, this will be a nice story… I wonder how it'll turn out…{#ch22_s_034}"
-    new "Если еда и правда выйдет приличной, это будет хорошая история… Интересно, чем всё кончится…"
+    old "If the food turns out decent, we'll have a happy ending… I wonder how this is going to go…{#ch22_s_034}"
+    new "Вот если бы всё ещё и съедобным оказалось, цены бы этому влиянию не было… Чем-то всё кончится?.."
 
-    old "A while has passed since cooking began, but everyone's serious. Let me go take a look.{#ch22_s_035}"
-    new "Прошло немало времени с начала готовки, но все серьёзно. Схожу посмотрю."
+    old "They've been at it for a while now, and they're all really focused. I think I'll go see how they're doing.{#ch22_s_035}"
+    new "Уже вовсю готовят, все такие сосредоточенные. Пойду-ка погляжу, что у кого получается."
 
     old "Kirche first. Gah! What's that!?{#ch22_s_036}"
     new "Сначала Кирхе. Фу! Что это!?"
 
-    old "Kirche is squeezing the meat out of some glossy black creature, extracting a purple, thick liquid.{#ch22_s_037}"
-    new "Кирхе выжимает мясо из какой-то блестящей чёрной твари и добывает пурпурную густую жидкость."
+    old "Kirche took the flesh out of some shiny black creature and now she's squeezing a thick purple liquid out of it.{#ch22_s_037}"
+    new "Кирхе достала из какой-то лоснящейся чёрной твари мякоть и теперь выжимает из неё густую фиолетовую жижу."
 
     old "It looks awful… Can you even eat that? Wait—am I the one eating it?{#ch22_s_038}"
-    new "На вид жутко… Это вообще съедобно? Погоди — это мне придётся это есть?"
+    new "Выглядит жутко… Это вообще съедобно? Погодите, да это же мне есть?!"
 
     old "Hum hum hum…{#ch22_k_013}"
     new "Хм-хм-хм…"
@@ -14749,8 +14749,8 @@ translate russian strings:
     old "N-No, I'm looking forward to it, but… that purple liquid… what is it?{#ch22_s_040}"
     new "Н-Нет, я жду с нетерпением, но… эта пурпурная жидкость… что это?"
 
-    old "It's a secret. More secrets make things more fun, don't they? Both cooking and… men and women, right?{#ch22_k_016}"
-    new "Это секрет. Чем больше секретов, тем веселее, правда? И готовка, и… мужчины с женщинами, да?"
+    old "It's a secret. A little mystery makes everything more exciting, doesn't it? In cooking… and in love.{#ch22_k_016}"
+    new "Секрет. Чем больше тайн, тем интереснее, правда? И на кухне… и в отношениях мужчины и женщины."
 
     old "Whoa, I'm getting worried now…{#ch22_s_041}"
     new "Ого, я начинаю волноваться…"
@@ -14764,8 +14764,8 @@ translate russian strings:
     old "Whoa!{#ch22_s_043}"
     new "Ой!"
 
-    old "Huh? I seems I sent the knife flying somewhere.{#ch22_l_023}"
-    new "А? Кажется, я запустила нож."
+    old "Oh? Looks like I sent my knife flying.{#ch22_l_023}"
+    new "Ой, а куда это у меня нож улетел?"
 
     old "T-That knife grazed my neck and is stuck in the pillar over there…!{#ch22_s_044}"
     new "Т-Тот нож задел мою шею и воткнулся в колонну напротив…!"
@@ -14773,17 +14773,17 @@ translate russian strings:
     old "Oh, Saito. What's wrong?{#ch22_l_024}"
     new "О, Сайто. Что случилось?"
 
-    old "What do you mean 'what's wrong'!? Swinging a knife around is dangerous! I nearly got stabbed!{#ch22_s_045}"
-    new "Это что значит «что случилось»!? Размахивать ножом опасно! Я чуть не был заколот!"
+    old "What do you mean, 'what's wrong'?! You can't just swing a knife around like that! You nearly skewered me!{#ch22_s_045}"
+    new "Как это «что случилось»?! Ты зачем ножом размахиваешь? Чуть меня не зарезала!"
 
     old "S-Shut up. As long as the ingredients are cut properly, it's fine. See?{#ch22_l_025}"
     new "З-Замолчи. Лишь бы ингредиенты были нарезаны как надо. Смотри?"
 
-    old "Ah, you're right. The julienne's nice.{#ch22_s_046}"
-    new "А, верно. Нарезка тонкая, красиво."
+    old "Hey, you're right. Those are some nice, even strips.{#ch22_s_046}"
+    new "А ведь и правда. Ловко ты соломкой нарезала."
 
-    old "Heh heh~. Right?{#ch22_l_026}"
-    new "Хи-хи~. Да?"
+    old "Hehe. See?{#ch22_l_026}"
+    new "Хи-хи. Вот видишь?"
 
     old "Now that you've seen, go away! You're in the way! I-I get nervous when people watch!{#ch22_l_027}"
     new "Раз увидел, уходи! Ты мешаешь! Я-Я волнуюсь, когда на меня смотрят!"
@@ -14792,13 +14792,13 @@ translate russian strings:
     new "Да-да."
 
     old "Next is Siesta.{#ch22_s_048}"
-    new "Дальше Сиэста."
+    new "Дальше Сиеста."
 
     old "…{#ch22_si_026}"
     new "……"
 
     old "Siesta… She looks so serious…{#ch22_s_049}"
-    new "Сиэста… У неё такое серьёзное лицо…"
+    new "Сиеста… У неё такое серьёзное лицо…"
 
     old "Ah, that looks good. Just a tiny bite.{#ch22_s_050}"
     new "А, это выглядит вкусно. Совсем чуть-чуть."
@@ -14810,13 +14810,13 @@ translate russian strings:
     new "Ой."
 
     old "Sneaking bites is bad manners, you know.{#ch22_si_028}"
-    new "Красть куски — дурной тон, знаете."
+    new "Нехорошо кусочничать, знаете ли."
 
     old "Ha ha… It just looked so tasty, I couldn't help it.{#ch22_s_052}"
     new "Ха-ха… Выглядело так вкусно, я не удержался."
 
     old "It'll be ready soon, so please wait over there. …Wait.{#ch22_si_029}"
-    new "Скоро всё будет готово, так что подождите там. …Погоди."
+    new "Уже почти готово, подождите вон там, пожалуйста… Ой."
 
     old "Hmm? What's wrong? Your face is bright red.{#ch22_s_053}"
     new "Хм? Что случилось? У тебя лицо всё красное."
@@ -14827,8 +14827,8 @@ translate russian strings:
     old "Like what?{#ch22_s_054}"
     new "Как будто — что?"
 
-    old "L-Like a newlywed couple! I'm the wife and Saito-san is… the husband… or something!{#ch22_si_031}"
-    new "Будто молодожёны! Я — жена, а Сайто-сан —… муж… или что-то в этом роде!"
+    old "L-Like we're newlyweds! I'm the wife, and you're… my h-husband, Saito-san!{#ch22_si_031}"
+    new "Б-Будто мы молодожёны! Я жена, а вы, Сайто-сан… м-мой муж!"
 
     old "W-What was that!?{#ch22_s_055}"
     new "Ч-Что ты сказала!?"
@@ -14836,8 +14836,8 @@ translate russian strings:
     old "I-I said it… S-Sorry. I said something strange…{#ch22_si_032}"
     new "Я-Я сказала… П-Простите. Я сказала глупость…"
 
-    old "I-It's fine! It's fine! I-It's really fine!{#ch22_s_056}"
-    new "Н-Нормально! Всё нормально! Я-Я так, ничего особенного!"
+    old "N-No, no, it's f-fine! I d-don't mind at all!{#ch22_s_056}"
+    new "Д-Да нет, в-всё хорошо! Я н-ничуть не против!"
 
     old "…{#ch22_si_033}"
     new "…"
@@ -14851,11 +14851,11 @@ translate russian strings:
     old "…{#ch22_s_059}"
     new "…"
 
-    old "Kyaa! Why did the knife fly at me!? Saito-san, are you all right!?{#ch22_si_034}"
-    new "Кья! Почему нож полетел в меня!? Сайто-сан, вы в порядке!?"
+    old "Eek! Where did that knife come from?! Saito-san, are you all right?!{#ch22_si_034}"
+    new "А-а! Откуда тут нож прилетел?! Сайто-сан, вы не ранены?!"
 
-    old "Somehow… It only grazed my neck, it seems… This knife is…{#ch22_s_060}"
-    new "Как-то… Кажется, только задела шею… Этот нож…"
+    old "Just about… Looks like it only grazed my neck… Wait, this knife…{#ch22_s_060}"
+    new "Вроде жив… Кажется, только шею задело… Погоди, этот нож…"
 
     old "Oh my, I sent the knife flying again.{#ch22_l_028}"
     new "Ох, я опять запустила нож."
@@ -14863,14 +14863,14 @@ translate russian strings:
     old "So it was you! You did it on purpose, didn't you!{#ch22_s_061}"
     new "Так это ты! Ты специально, да!"
 
-    old "Surely not? My hand just slipped.{#ch22_l_029}"
-    new "Конечно нет? Рука просто сорвалась."
+    old "Of course not! My hand slipped.{#ch22_l_029}"
+    new "Да ты что! Просто нож выскользнул из руки."
 
-    old "I-Is that so.{#ch22_s_062}"
-    new "Т-Так ли."
+    old "O-Oh, I see.{#ch22_s_062}"
+    new "А-А, вот как."
 
-    old "…What a shame.{#ch22_l_030}"
-    new "…Жаль."
+    old "…So close.{#ch22_l_030}"
+    new "…Чуть-чуть не попала."
 
     old "D-Did you say something!?{#ch22_s_063}"
     new "Т-Ты что-то сказала!?"
@@ -14878,11 +14878,11 @@ translate russian strings:
     old "Nothing. Ah, I'm busy, busy.{#ch22_l_031}"
     new "Ничего. Ах, я занята, занята."
 
-    old "W-Well, I'll be going, then. I feel my life is in danger.{#ch22_s_064}"
-    new "Н-Ну, я пойду. Я чувствую угрозу жизни."
+    old "W-Well, I'd better go while I'm still alive.{#ch22_s_064}"
+    new "Н-Ну, я, пожалуй, пойду, пока жив."
 
-    old "Y-Yes, that's right. Saito-san, please look forward to it.{#ch22_si_035}"
-    new "Д-Да, верно. Сайто-сан, ждите с нетерпением."
+    old "Y-Yes, you'd better. I hope you're looking forward to my dish, Saito-san!{#ch22_si_035}"
+    new "Д-Да, так будет лучше. Надеюсь, вам понравится моё блюдо, Сайто-сан!"
 
     old "Ah, of course!{#ch22_s_065}"
     new "Ах, конечно!"
@@ -14899,8 +14899,8 @@ translate russian strings:
     old "Eeeh!! Ugh… How am I supposed to cut an exploding tomato… mmph.{#ch22_ha_005}"
     new "И-ик!! Ох… Как резать взрывающийся помидор… м-м-м."
 
-    old "Burdock like konjac… cabbage like plastic… How do they eat these in this world…?{#ch22_ha_006}"
-    new "Лопух как конняку… капуста как пластик… Как это едят в этом мире…?"
+    old "Burdock root as rubbery as jelly… Cabbage like plastic… How do people here even eat this stuff…?{#ch22_ha_006}"
+    new "Корень лопуха упругий, как желе… Капуста как пластмассовая… Как они тут всё это едят?.."
 
     old "She's struggling with unfamiliar ingredients, after all.{#ch22_s_068}"
     new "Она и правда мучается с незнакомыми ингредиентами."
@@ -14920,14 +14920,14 @@ translate russian strings:
     old "She seems to be reading the whole time… Is she really all right?{#ch22_s_071}"
     new "Похоже, она всё время читает… Она точно в порядке?"
 
-    old "Everyone, your technique is quite impressive, isn't it?{#ch22_c_003}"
-    new "Все вы работаете довольно искусно, правда?"
+    old "My, you're all quite deft in the kitchen, aren't you?{#ch22_c_003}"
+    new "Как вы все ловко управляетесь на кухне!"
 
-    old "Hmm hmm. Bridal training is going well, too, I see.{#ch22_o_004}"
-    new "Хм-хм. И подготовка к свадьбе идёт хорошо, да?"
+    old "Ho ho! I see you're all well on your way to becoming fine brides!{#ch22_o_004}"
+    new "Хо-хо! Смотрю, из вас выйдут завидные невесты!"
 
-    old "All that's left is to wait patiently for the food to be done… Gaku gaku buru buru…{#ch22_s_072}"
-    new "Осталось только спокойно дождаться готовки… Дрожь-дрожь…"
+    old "Now all I have to do is wait calmly for the food to be ready… So why am I shaking…?{#ch22_s_072}"
+    new "Теперь осталось спокойно дождаться, пока всё приготовят… А меня уже трясёт…"
 
     old "Well then, it'll be time to finish soon.{#ch22_c_004}"
     new "Ну что ж, скоро время выйдет."
@@ -14947,17 +14947,17 @@ translate russian strings:
     old "Haaah… It seems I managed to make something presentable.{#ch22_ha_007}"
     new "Ааах… Кажется, у меня что-то вышло."
 
-    old "Everyone, it looks like we managed to finish in time, didn't we?{#ch22_si_036}"
-    new "Все, похоже, мы успели закончить вовремя, да?"
+    old "Looks like we all managed to finish on time!{#ch22_si_036}"
+    new "Похоже, все успели вовремя!"
 
-    old "Ah, as expected—I can feel Siesta's composure as a servant. Well, naturally.{#ch22_s_073}"
-    new "Ах, как и ожидалось — в Сиэсте чувствуется выдержка прислуги. Ну, само собой."
+    old "Siesta's taking it all in stride. I guess that's no surprise, given her job.{#ch22_s_073}"
+    new "Сиеста вон как спокойна. Хотя чего удивляться, ей по работе к такому не привыкать."
 
     old "Hmm. Then let's start eating right away, shall we?{#ch22_o_005}"
     new "Хм. Тогда начнём пробовать прямо сейчас, да?"
 
     old "To ensure fair judging, let's have the cooks draw lots for the tasting order.{#ch22_c_005}"
-    new "Чтобы судить честно, пусть повара вытянут жребий с порядком дегустации."
+    new "Чтобы никому не было обидно, пусть участницы по жребию определят, в каком порядке мы будем пробовать их блюда."
 
     old "All right, then. Please.{#ch22_c_006}"
     new "Ну что ж. Пожалуйста."
@@ -14977,44 +14977,44 @@ translate russian strings:
     old "Five.{#ch22_t_006}"
     new "Пять."
 
-    old "Looking at the tidy counters…{#ch22_s_074}"
-    new "Глядя на аккуратные столы…"
+    old "Let's see what's left on those spotless counters…{#ch22_s_074}"
+    new "Посмотрим, что осталось на чисто убранных столах…"
 
     old "Huh? On Kirche's counter there's only an empty glass. Did she fail?{#ch22_s_075}"
-    new "А? На столе Кирхе только пустой бокал. Она провалилась?"
+    new "А? У Кирхе на столе один пустой бокал. Неужели у неё ничего не вышло?"
 
     old "On Haruna's counter there's a big bowl. The lid's closed, so I can't see inside.{#ch22_s_076}"
     new "На столе Харуны большая миска. Крышка закрыта, так что содержимого не видно."
 
-    old "Louise and Siesta… something stewed. Big pots with ladles stuck in them.{#ch22_s_077}"
-    new "У Луизы и Сиэсты… что-то тушёное. Большие кастрюли с воткнутыми половниками."
+    old "Louise and Siesta seem to have made some kind of stew. They've each got a big pot with a ladle sticking out of it.{#ch22_s_077}"
+    new "Луиза и Сиеста… Похоже, обе что-то тушили. У каждой по большой кастрюле, и из обеих торчат половники."
 
     old "Tabitha… a cloth over a big plate. What's under it is a complete mystery.{#ch22_s_078}"
     new "У Табиты… ткань на большом блюде. Что там — совершенная загадка."
 
     old "Well then, let's start with Miss Zerbst's dish.{#ch22_c_007}"
-    new "Ну что ж, начнём с блюда Фройляйн Цербст."
+    new "Итак, первым попробуем блюдо мадемуазель Цербст."
 
-    old "Understood, Mr. Colbert.{#ch22_k_020}"
-    new "Понятно, Кольбер-сэн."
+    old "Of course, Professor Colbert.{#ch22_k_020}"
+    new "Хорошо, профессор Кольбер."
 
     old "Well, here we go…{#ch22_s_079}"
     new "Ну, поехали…"
 
-    old "Everyone, please take a glass. I've prepared a special drink, ordered for this very day!{#ch22_k_021}"
-    new "Все, возьмите бокалы. Я приготовила особое питьё, заказанное специально для этого дня!"
+    old "Glasses at the ready, everyone! I've made you a very special drink with ingredients I sent away for just for today!{#ch22_k_021}"
+    new "Приготовьте бокалы, господа! Я угощу вас особым напитком. Всё для него я заказала специально к сегодняшнему дню!"
 
     old "My, my. A drink, is it?{#ch22_o_006}"
-    new "Ого. Питьё, значит?"
+    new "Ого, напиток, значит?"
 
-    old "This is perfect as an aperitif, isn't it.{#ch22_c_008}"
-    new "Это как раз подойдёт в качестве аперитива, да?"
+    old "Just the thing for an aperitif!{#ch22_c_008}"
+    new "Как раз подойдёт на аперитив!"
 
-    old "Whoa, it looks dangerously viscous…{#ch22_s_080}"
-    new "Ого, опасно густая на вид…"
+    old "Whoa… That looks alarmingly slimy.{#ch22_s_080}"
+    new "Ух… До чего же подозрительно тягучая жижа."
 
-    old "I made this drink for darling… So drink plenty, okay?{#ch22_k_022}"
-    new "Я сделала это питьё для дорогого… Так выпей побольше, ладно?"
+    old "I made this especially for you, darling… So drink up, won't you?{#ch22_k_022}"
+    new "Этот напиток я приготовила для тебя, дорогой… Пей, не стесняйся, ладно?"
 
     old "Hey, Kirche. Just what is this? This horrible-colored liquid…{#ch22_l_034}"
     new "Эй, Кирхе. Что это вообще? Эта жидкость ужасного цвета…"
@@ -15023,7 +15023,7 @@ translate russian strings:
     new "Ну же, не стесняйтесь. Угощайтесь."
 
     old "Why don't you try it too, Siesta? Here's a glass.{#ch22_s_081}"
-    new "Попробуй и ты, Сиэста. Вот бокал."
+    new "Попробуй и ты, Сиеста. Вот бокал."
 
     old "Eh? Um… Well… Just a little! …Gulp.{#ch22_si_038}"
     new "А? Э-Э… Ну… Совсем чуть-чуть! …Глоток."
@@ -15034,8 +15034,8 @@ translate russian strings:
     old "Eh, seriously?"
     new "А, правда?"
 
-    old "W-Well, how about tasting it myself first?{#ch22_s_083}"
-    new "Н-Ну, что если я сперва попробую сам?"
+    old "W-Why don't you try it yourself first?{#ch22_s_083}"
+    new "М-Может, ты сначала сама попробуешь?"
 
     old "Eh?{#ch22_k_024}"
     new "А?"
@@ -15043,13 +15043,13 @@ translate russian strings:
     old "Did you taste it?{#ch22_s_084}"
     new "Ты пробовала?"
 
-    old "I-Understood!! …Gulp.{#ch22_k_025}"
-    new "П-Понятно!! …Глоток."
+    old "F-Fine! …Gulp.{#ch22_k_025}"
+    new "Л-Ладно! …Глоть."
 
     old "…Ugh.{#ch22_k_026}"
     new "…Ох."
 
-    old "H-Hey, Kirche, you're crouching over—are you all right?{#ch22_s_085}"
+    old "H-Hey, Kirche! You're doubled over! Are you okay?{#ch22_s_085}"
     new "Э-Эй, Кирхе, ты скорчилась — ты в порядке?"
 
     old "Self-destruction.{#ch22_t_007}"
@@ -15058,23 +15058,23 @@ translate russian strings:
     old "Damn… I'm a man too!!{#ch22_s_086}"
     new "Чёрт… Я тоже мужчина!!"
 
-    old "Itadakimasu!! Mom, Dad, I'm sorry! Gulping it down!{#ch22_s_087}"
-    new "Приятного аппетита!! Мама, папа, простите! Глоток, глоток!"
+    old "Bottoms up! Mom, Dad, forgive me! Glug, glug, glug!{#ch22_s_087}"
+    new "Ну, поехали! Мама, папа, простите! Буль-буль-буль!"
 
     old "…{#ch22_s_088}"
     new "…"
 
-    old "…I can die now{#ch22_s_089}"
-    new "…Я могу умереть."
+    old "…This stuff could kill me.{#ch22_s_089}"
+    new "…Да от этого помереть можно."
 
     old "How is it, darling? Feeling energized?{#ch22_k_027}"
     new "Как оно, дорогой? Чувствуешь прилив сил?"
 
-    old "Impossible.{#ch22_s_090}"
-    new "Невозможно."
+    old "Not a chance.{#ch22_s_090}"
+    new "Куда там."
 
-    old "Wait—there's no way anyone could drink this!{#ch22_s_091}"
-    new "Погоди — это же нельзя пить!"
+    old "How's anyone supposed to drink this stuff?!{#ch22_s_091}"
+    new "Да такое пить невозможно!"
 
     old "Hmm… This taste…{#ch22_c_009}"
     new "Хм… Этот вкус…"
@@ -15097,14 +15097,14 @@ translate russian strings:
     old "R-Really?{#ch22_s_093}"
     new "П-Правда?"
 
-    old "Oh, Saito, you're so sloppy. If you drink this, you'll be full of energy… Especially for a man…{#ch22_k_031}"
-    new "Ох, Сайто, какой же ты неаккуратный. Выпей это — и будешь полон сил… Особенно мужчина…"
+    old "Oh, Saito, what a lightweight! Just one drink and you'll be full of vigor… It works especially well on gentlemen…{#ch22_k_031}"
+    new "Ну и слабак же ты, Сайто. А ведь стоит выпить — и сразу такой прилив сил… Особенно у мужчин…"
 
-    old "Th-That's not cooking at all.{#ch22_s_094}"
-    new "Э-Это же не стряпня, а что-то другое."
+    old "Th-That hardly counts as cooking!{#ch22_s_094}"
+    new "Д-Да это же вообще не блюдо!"
 
-    old "Well then, now that everyone's recovered. Let's move on to the next tasting.{#ch22_c_010}"
-    new "Ну что ж, теперь, когда все пришли в себя. Переходим к следующему блюду."
+    old "Now that everyone's recovered, let's move on to the next dish.{#ch22_c_010}"
+    new "Что ж, раз все пришли в себя, перейдём к следующему блюду."
 
     old "Yes, it's me.{#ch22_ha_009}"
     new "Да, это я."
@@ -15116,7 +15116,7 @@ translate russian strings:
     new "Ого, на этот раз закуска? Попробуем… Хм!?"
 
     old "Oh, is something the matter, Old Osmond?{#ch22_c_011}"
-    new "Ох, что-то не так, старик Осман?"
+    new "Что-то не так, Старый Осман?"
 
     old "Hmm, is it my imagination? The vegetables on the plate seem to be moving.{#ch22_o_009}"
     new "Хм, может, мне показалось? Овощи на тарелке будто движутся."
@@ -15133,8 +15133,8 @@ translate russian strings:
     old "Seeing it cooked like this is a little… no, quite eerie.{#ch22_k_032}"
     new "Видеть его приготовленным вот так — немного… нет, довольно жутко."
 
-    old "O-Ornamental plant? What is it, what is that…{#ch22_ha_011}"
-    new "Д-Декоративное растение? Что это, что это…"
+    old "O-Ornamental? What does that mean…?{#ch22_ha_011}"
+    new "Д-Декоративное растение? Это ещё что такое?.."
 
     old "This is truly a fantasy world.{#ch22_s_096}"
     new "Это и правда мир фэнтези."
@@ -15151,26 +15151,26 @@ translate russian strings:
     old "O-Okay. Let's try eating it, then.{#ch22_s_097}"
     new "Л-Ладно. Тогда попробуем."
 
-    old "Ah, make sure you put the special dressing on it?{#ch22_ha_013}"
-    new "А, ты не забудь особенную заправку?"
+    old "Oh, don't forget the special dressing!{#ch22_ha_013}"
+    new "А ты не забудь полить салат моей фирменной заправкой!"
 
     old "Ah, the dressing's ordinary, then.{#ch22_s_098}"
     new "А, заправка обычная, значит."
 
-    old "But blue onions, white peppers, wriggling burdock, and cabbage shreds hard as needles…*gulp*.{#ch22_s_099}"
-    new "Но синие луковицы, белые перцы, извивающийся лопух и нарезанная капуста твёрже иголок… …*глоток*."
+    old "Still… blue onions, white peppers, wriggling burdock and strips of cabbage as hard as needles… Gulp.{#ch22_s_099}"
+    new "И всё-таки… Синий лук, белый перец, извивающийся лопух и капустная соломка, жёсткая, как иголки… Глоть."
 
     old "I'm going to eat it!?{#ch22_s_100}"
     new "Я сейчас съем это!?"
 
-    old "Mmgh… Hanhahohewa!?{#ch22_s_101}"
-    new "Ммгх… Ха-ха-хо-хэ-ва!?"
+    old "Mmph… Wha' ish thish?!{#ch22_s_101}"
+    new "М-мф… Што это такое?!"
 
     old "Ugh, what is this?{#ch22_s_102}"
     new "Ох, что это?"
 
-    old "Whoa… That's an amazing sound, isn't it…{#ch22_si_041}"
-    new "Ого… Звук просто потрясающий, да…"
+    old "Oh my… What a noise…{#ch22_si_041}"
+    new "Ого… Ну и хруст…"
 
     old "All right, why don't we eat it together, then, Haruna?{#ch22_s_103}"
     new "Ладно, давай тогда есть вместе, Харуна?"
@@ -15178,20 +15178,20 @@ translate russian strings:
     old "Mm, of course.{#ch22_ha_014}"
     new "Мм, конечно."
 
-    old "Phew. Ready, set! *gulp*!{#ch22_ha_015}"
-    new "Фух. Раз, два! *глоток*!"
+    old "Whew. Here goes! Chomp!{#ch22_ha_015}"
+    new "Фух. Раз, два… Хрум!"
 
-    old "Th-That's an incredible sound!{#ch22_k_034}"
-    new "Т-Этот звук просто невероятный!"
+    old "Wh-What a crunch!{#ch22_k_034}"
+    new "Н-Ну и хруст!"
 
-    old "That's mine cabbage.{#ch22_si_042}"
-    new "Это рудокопная капуста."
+    old "That's mineshaft cabbage.{#ch22_si_042}"
+    new "Это шахтёрская капуста."
 
-    old "Mng mng… Mnguuu~~!!{#ch22_ha_016}"
-    new "Мнг-мнг… Мнгууу~~!!"
+    old "Mmph, mmph… Mmmph!!{#ch22_ha_016}"
+    new "М-м-м… М-м-м-м!!"
 
-    old "Haruna, are you all right!?{#ch22_si_043}"
-    new "Харуна, ты в порядке!?"
+    old "Haruna-san, are you all right?!{#ch22_si_043}"
+    new "Харуна-сан, вы в порядке?!"
 
     old "C-Can you even eat this?{#ch22_s_104}"
     new "М-Можно ли это есть?"
@@ -15220,14 +15220,14 @@ translate russian strings:
     old "It's highly nutritious and very healthy, isn't it. And the appearance is unusual, too.{#ch22_c_013}"
     new "Очень питательное и полезное блюдо, правда? И на вид необычное."
 
-    old "Colbert-sen and Headmaster Osmond are eating it properly. Fearsome, this fantasy world.{#ch22_s_109}"
-    new "Кольбер-сэн и директор Осман едят это как ни в чём не бывало. Страшный мир, этот фэнтези."
+    old "Professor Colbert and Headmaster Osmond are eating it like it's nothing… This fantasy world is terrifying.{#ch22_s_109}"
+    new "А профессор Кольбер с директором Османом едят как ни в чём не бывало… Страшное место этот сказочный мир."
 
     old "Well then, shall we move on to the next tasting?{#ch22_o_010}"
     new "Ну что ж, перейдём к следующему блюду?"
 
-    old "Next is Miss Valliere's dish.{#ch22_c_014}"
-    new "Следующее — блюдо мисс Вальер."
+    old "Next up is Miss Vallière's dish.{#ch22_c_014}"
+    new "Теперь попробуем блюдо мадемуазель Вальер."
 
     old "Oh, stew, is it?{#ch22_o_011}"
     new "О, суп, значит?"
@@ -15238,11 +15238,11 @@ translate russian strings:
     old "It looks pretty decent, doesn't it?{#ch22_s_110}"
     new "На вид довольно прилично, да?"
 
-    old "It's not just the look! Hurry up and eat it, why don't you?{#ch22_l_037}"
-    new "Дело не только в виде! Ну же, поскорее пробуй!"
+    old "It tastes good, too! Go on, try it!{#ch22_l_037}"
+    new "На вкус тоже! Ну же, пробуй скорее!"
 
-    old "Let's see… *gulp*… Mng mng…{#ch22_s_111}"
-    new "Посмотрим… *глоток*… Мнг-мнг…"
+    old "Let's see… Mmph… Mm, mm…{#ch22_s_111}"
+    new "Ну-ка… М-м… М-м-м…"
 
     old "Oh! Th-This is!?{#ch22_s_112}"
     new "О! Т-Это что!?"
@@ -15263,16 +15263,16 @@ translate russian strings:
     new "Это само собой, дурак!!"
 
     old "But why is it so sweet?{#ch22_s_115}"
-    new "Но почему оно такое сладкое?"
+    new "Только почему суп такой сладкий?"
 
     old "Eh… Sweet?"
-    new "А… Сладкое?"
+    new "А… Сладкий?"
 
-    old "For Kirche this is her sworn enemy's cooking. Why don't you check it with your own tongue?{#ch22_s_116}"
-    new "Для Кирхе это стряпня заклятого врага. Почему бы тебе не проверить своим языком?"
+    old "Kirche, your archrival made this. Why not taste it for yourself?{#ch22_s_116}"
+    new "Кирхе, это же блюдо твоей заклятой соперницы. Не хочешь сама попробовать?"
 
-    old "True enough… Well then, I'll have some. *gulp*… Mm mm…{#ch22_k_035}"
-    new "И верно… Ну что ж, попробую. *Глоток*… Мм-мм…"
+    old "Good point… Well, here goes. Mmph… Mmm…{#ch22_k_035}"
+    new "А ведь верно… Ну-ка, попробую. М-м… М-м-м…"
 
     old "Kirche, are you all right? You're not going to scream suddenly, are you?{#ch22_s_117}"
     new "Кирхе, ты в порядке? Ты не закричишь вдруг, да?"
@@ -15280,8 +15280,8 @@ translate russian strings:
     old "What's that supposed to mean!?{#ch22_l_042}"
     new "Что это значит!?"
 
-    old "Mm hmm… A very Valliere-like taste. How old are you this year? Making a stew like this… heh heh!{#ch22_k_036}"
-    new "Мм-хм… Очень вальерийский вкус. Сколько тебе лет? Готовить такой суп… хи-хи!"
+    old "Hehe… This has Vallière written all over it. How old are you, making stew like this? Hehehe!{#ch22_k_036}"
+    new "Хи-хи… Сразу видно, что готовила Вальер. Тебе сколько годиков, раз ты варишь такой суп? Хи-хи!"
 
     old "What was that!?{#ch22_l_043}"
     new "Что ты сказала!?"
@@ -15296,8 +15296,8 @@ translate russian strings:
     old "What is it?{#ch22_l_045}"
     new "Что?"
 
-    old "Did you taste it properly?{#ch22_s_119}"
-    new "Ты как следует пробовала?"
+    old "Did you even taste it?{#ch22_s_119}"
+    new "А ты сама-то пробовала?"
 
     old "Hah!? Why should I have to taste my own cooking!?{#ch22_l_046}"
     new "А!? Почему я должна пробовать свою стряпню!?"
@@ -15305,8 +15305,8 @@ translate russian strings:
     old "Tasting what I cook is your job as my familiar, isn't it?{#ch22_l_047}"
     new "Пробовать то, что я готовлю, — твоя обязанность как фамильяра, да?"
 
-    old "Because you were playing judge, I couldn't tell how it tasted!{#ch22_l_048}"
-    new "Пока ты играл судью, я не могла понять вкус!"
+    old "You were too busy playing judge to tell me if I'd seasoned it right!{#ch22_l_048}"
+    new "Ты же у нас в судьи подался! Откуда мне было знать, чего сколько класть?!"
 
     old "Just as I thought.{#ch22_s_120}"
     new "Так и думал."
@@ -15315,10 +15315,10 @@ translate russian strings:
     new "Ну что ж, я тоже попробую. Посмотрим… А?"
 
     old "W-What's wrong, Siesta?{#ch22_l_049}"
-    new "Ч-Что случилось, Сиэста?"
+    new "Ч-Что случилось, Сиеста?"
 
-    old "Miss Valliere… Um, does this have honey in it? It's often used as a secret ingredient…{#ch22_si_045}"
-    new "Мисс Вальер… Э-Э, в нём есть мёд? Его часто добавляют как секретный ингредиент…"
+    old "Miss Vallière… Um, did you put honey in this? People often add a little to bring out the flavor…{#ch22_si_045}"
+    new "Мадемуазель Вальер… А вы случайно не добавляли сюда мёд? Его часто кладут понемногу для вкуса…"
 
     old "Yes… It was in the book. So that's why…{#ch22_l_050}"
     new "Да… В книге было написано. Так что…"
@@ -15333,28 +15333,28 @@ translate russian strings:
     new "Ммгх… Кхм, кхм…"
 
     old "For a pot this size, one whole jar is far too much!{#ch22_si_046}"
-    new "Для кастрюли такого размера целая банка слишком много!"
+    new "Для такой кастрюли целая банка — это слишком много!"
 
     old "Honestly… You should taste it first.{#ch22_s_122}"
-    new "Честно… Сначала попробуй!"
+    new "Ну ты даёшь… Сначала сама пробуй."
 
-    old "Shut up, honestly. Don't you men nag me! Eat what your mistress gives you without complaint!?{#ch22_l_052}"
-    new "Замолчи, правда. Не пилите меня, мужчины! Ешьте, что даёт госпожа, без жалоб!?"
+    old "Oh, quit nagging! Be a man and eat what your mistress serves you without complaining!{#ch22_l_052}"
+    new "Ну хватит уже ворчать! Мужчина ты или кто? Ешь молча, что госпожа дала!"
 
     old "Heh heh. With this seasoning, I'd say a small child would enjoy it more than us.{#ch22_o_012}"
-    new "Хе-хе. С такой приправой её больше оценил бы ребёнок, чем мы."
+    new "Хо-хо! Сдаётся мне, такой сладкий суп больше пришёлся бы по вкусу малышам, чем нам."
 
     old "It is a bit sweet, certainly, but there's a certain warmth to this stew.{#ch22_c_015}"
-    new "Она и правда немного сладковата, но в этом супе есть особое тепло."
+    new "Суп, конечно, сладковат, но есть в нём что-то по-домашнему тёплое."
 
     old "Well, judging by Louise's standards, that was better than expected. Still, she looks dissatisfied…{#ch22_s_123}"
     new "Ну, по меркам Луизы вышло лучше, чем можно было ждать. Но она всё равно недовольна…"
 
     old "Well then, Siesta's dish is next.{#ch22_c_016}"
-    new "Ну что ж, дальше блюдо Сиэсты."
+    new "Ну что ж, дальше блюдо Сиесты."
 
-    old "Judging by what's been served so far, none of you know anything at all!!{#ch22_si_047}"
-    new "Судя по тому, что вы здесь пробовали, вы ничего не понимаете!!"
+    old "Having tasted the dishes so far, I can tell you one thing. None of you understand the first thing about cooking!{#ch22_si_047}"
+    new "Я попробовала ваши блюда и вот что скажу. Вы ничего не смыслите в готовке!"
 
     old "Oh!?{#ch22_s_124}"
     new "О!?"
@@ -15362,11 +15362,11 @@ translate russian strings:
     old "When you cook, you must think about the person who'll eat it!{#ch22_si_048}"
     new "Когда готовишь, нужно думать о том, кто будет это есть!"
 
-    old "From the moment a cook enters the kitchen, they must never forget their love for the one eating their food!{#ch22_si_049}"
-    new "С того момента, как повар встаёт у плиты, он не должен забывать о любви к тому, кто будет есть его еду!"
+    old "The moment you step into the kitchen, you have to remember how much you care about the person you're cooking for!{#ch22_si_049}"
+    new "С той минуты, как встаёшь к плите, ни на миг нельзя забывать о любви к тому, для кого готовишь!"
 
-    old "As expected of Siesta. Well said.{#ch22_s_125}"
-    new "Как и подобает Сиэсте. Хорошо сказано."
+    old "That's Siesta for you. Well said!{#ch22_s_125}"
+    new "Вот это я понимаю, Сиеста! Хорошо сказано!"
 
     old "Actually, Marto-san said that.{#ch22_si_050}"
     new "На самом деле это сказал Марто-сан."
@@ -15374,11 +15374,11 @@ translate russian strings:
     old "Just repeating him, were you?{#ch22_s_126}"
     new "Просто повторяешь его слова?"
 
-    old "Now, everyone, please eat. This is a special stew passed down from my great-great-grandfather!{#ch22_si_051}"
-    new "Ну же, все, угощайтесь. Это особый суп, переданный мне прадедушкой!"
+    old "Please help yourselves, everyone! It's a special stew my great-grandfather taught me to make!{#ch22_si_051}"
+    new "Угощайтесь, пожалуйста! Это особый суп, который меня научил готовить прадедушка!"
 
-    old "Even though Louise made stew, you two serve the same thing… She must be pretty confident, that girl, don't you think?{#ch22_m_002}"
-    new "Хотя Луиза готовила суп, вы двое подаёте то же самое… Должно быть, она очень уверена в себе, да?"
+    old "Louise just served us stew, and now this girl brings out the same thing… She must be awfully confident, don't you think?{#ch22_m_002}"
+    new "Луиза только что подала суп, и эта девушка тоже приготовила суп… Это же как надо быть уверенной в себе, а?"
 
     old "Well. Let's enjoy it thoroughly, Montmorency.{#ch22_g_002}"
     new "Ну что ж. Насладимся сполна, Монморанси."
@@ -15387,7 +15387,7 @@ translate russian strings:
     new "Вот, Сайто-сан. Угощайтесь."
 
     old "Thanks, Siesta… Wait.{#ch22_s_127}"
-    new "Спасибо, Сиэста… Погоди."
+    new "Спасибо, Сиеста… Погоди."
 
     old "Aaaaah!! This dish is… No way!?{#ch22_s_128}"
     new "А-а-а-а!! Это блюдо… Не может быть!?"
@@ -15395,41 +15395,41 @@ translate russian strings:
     old "This is! Could it be…{#ch22_ha_021}"
     new "Это! Неужто…"
 
-    old "Both you and Haruna-san know this dish, don't you?{#ch22_si_053}"
-    new "И вы, и Харуна-сан знаете это блюдо, да?"
+    old "Saito-san, Haruna-san, you both know this dish, don't you?{#ch22_si_053}"
+    new "Сайто-сан, Харуна-сан, вы ведь оба знаете это блюдо?"
 
     old "This is curry!! It's a dish from the world we lived in!!{#ch22_s_129}"
     new "Это карри!! Блюдо из мира, где мы жили!!"
 
     old "Hehe… Eat plenty, okay!{#ch22_si_054}"
-    new "Хи-хи… Ешь побольше, ладно!"
+    new "Хи-хи… Ешьте сколько хотите!"
 
-    old "Ah, I'm eating! *gulp*, *chew chew*…{#ch22_s_130}"
-    new "Ах, я ем! *Глоток*, *жую-жую*…"
+    old "All right, here goes! Mmph… Mmm…{#ch22_s_130}"
+    new "Спасибо, угощусь! М-м… М-м-м…"
 
     old "To think curry would show up here of all places…{#ch22_s_131}"
     new "Кто бы мог подумать, что карри появится именно здесь…"
 
     old "A dish unique to our world showing up in a place like this—it's kind of amazing, isn't it?{#ch22_s_132}"
-    new "Блюдо, присущее нашему миру, появляется в таком месте — это просто поразительно, да?"
+    new "Вот это да! Кто бы мог подумать, что здесь нас угостят блюдом, которое готовят только в нашем мире?"
 
-    old "Truly, isn't it. I'm a little grateful to my great-great-grandfather.{#ch22_si_055}"
-    new "И правда. Я немного благодарна прадедушке."
+    old "It really is. I suppose I owe my great-grandfather a little thank-you.{#ch22_si_055}"
+    new "И правда. Надо будет сказать спасибо прадедушке."
 
-    old "Thanks to him, Saito-san was so happy…{#ch22_si_056}"
-    new "Благодаря ему Сайто-сан так обрадовался…"
+    old "He's the reason I got to see you so happy, Saito-san…{#ch22_si_056}"
+    new "Ведь благодаря ему мне удалось так вас порадовать, Сайто-сан…"
 
-    old "If I'd known such a wonderful dish was waiting, Louise's cooking wouldn't have stood a chance!!{#ch22_s_133}"
-    new "Если бы я знал, что ждёт такое радостное блюдо, стряпня Луизы не имела бы шансов!!"
+    old "With a treat like this waiting for me, Louise never stood a chance, no matter how good her cooking was!{#ch22_s_133}"
+    new "После такого сюрприза у Луизы не было ни шанса, как бы вкусно она ни приготовила!"
 
-    old "Oh, you certainly do talk. I suppose my stew was just sweet, childish stew, was it!?{#ch22_l_053}"
-    new "О, как же ты красноречив. Значит, мой суп был просто сладким детским супом, да!?"
+    old "Oh, thanks a lot! I know, my stew's so sweet it's only fit for little kids!{#ch22_l_053}"
+    new "Ну спасибо! Да, у меня получился сладенький супчик для малышей!"
 
-    old "Honestly! I'm never cooking for Saito again!{#ch22_l_054}"
-    new "Честно! Больше я Сайто готовить не буду!"
+    old "That's it! I'm never cooking for you again, Saito!{#ch22_l_054}"
+    new "Всё, Сайто! Больше я тебе в жизни ничего не приготовлю!"
 
     old "Hey, Siesta. Teach Louise how to make curry later, would you?{#ch22_s_134}"
-    new "Эй, Сиэста. Потом научи Луизу готовить карри, ладно?"
+    new "Эй, Сиеста. Потом научи Луизу готовить карри, ладно?"
 
     old "Me!?{#ch22_l_055}"
     new "Меня!?"
@@ -15440,17 +15440,17 @@ translate russian strings:
     old "See, curry and stew are cooked the same way up to a point, right? So I thought maybe Louise could make it, too.{#ch22_s_135}"
     new "Видишь, карри и суп готовятся одинаково до определённого этапа, да? Я и подумал, может, Луиза тоже сможет."
 
-    old "Besides, I want everyone to know the food of my country.{#ch22_s_136}"
-    new "И ещё я хочу, чтобы все узнали блюда моей страны."
+    old "Besides, I'd love everyone to try the food we make back home.{#ch22_s_136}"
+    new "Да и хочется, чтобы все попробовали, что у нас дома едят."
 
     old "Yes! That's right.{#ch22_si_058}"
     new "Да! Верно."
 
     old "Thanks, Siesta. If I feel like eating it again, you'll treat us, right?{#ch22_s_137}"
-    new "Спасибо, Сиэста. Если вдруг захочется ещё — ты нас угостишь, да?"
+    new "Спасибо, Сиеста. Если вдруг захочется ещё — ты нас угостишь, да?"
 
-    old "Eh? Of course! Just say the word anytime.{#ch22_si_059}"
-    new "А? Конечно! Скажи только слово в любой момент."
+    old "Of course! Just let me know whenever you like!{#ch22_si_059}"
+    new "Конечно! Вы только скажите!"
 
     old "Got it.{#ch22_s_138}"
     new "Понял."
@@ -15458,23 +15458,23 @@ translate russian strings:
     old "Muuuu… Something just doesn't sit right with me.{#ch22_l_056}"
     new "Мууу… Что-то мне не даёт покоя."
 
-    old "Hmm, a truly wonderful dish that puts itself in the eater's place, isn't it.{#ch22_c_017}"
-    new "Хм, поистине прекрасное блюдо, словно вставшее на место того, кто его ест, да?"
+    old "Now that's a wonderful dish. You can tell she had the person she was cooking for in mind.{#ch22_c_017}"
+    new "Вот это я понимаю, замечательное блюдо! Сразу видно, что Сиеста думала о том, для кого готовит."
 
-    old "I'll never forget the impression this curry made, I think… Not until I die.{#ch22_s_139}"
-    new "Впечатление от этого карри я не забуду никогда… Пока не умру."
+    old "I don't think I'll ever forget how I felt tasting that curry…{#ch22_s_139}"
+    new "Кажется, я на всю жизнь запомню, как обрадовался этому карри…"
 
-    old "Well then, last is Miss Tabitha's dish.{#ch22_c_018}"
-    new "Ну что ж, последнее — блюдо мисс Табиты."
+    old "And finally, Miss Tabitha's dish.{#ch22_c_018}"
+    new "И наконец, блюдо мадемуазель Табиты."
 
     old "Hey hey, Tabitha. Just what did you make?{#ch22_k_038}"
     new "Эй, Табита. Что ты всё-таки сделала?"
 
-    old "Second fermentation.{#ch22_t_008}"
-    new "Вторая ферментация."
+    old "Second proof.{#ch22_t_008}"
+    new "Вторая расстойка."
 
-    old "Second fermentation? What's that? What kind of dish?{#ch22_l_057}"
-    new "Вторая ферментация? Что это? Какое блюдо?"
+    old "Second proof? What's that? What kind of dish is it?{#ch22_l_057}"
+    new "Вторая расстойка? Это ещё что за блюдо?"
 
     old "Could it be…!{#ch22_ha_022}"
     new "Неужто…!"
@@ -15485,123 +15485,123 @@ translate russian strings:
     old "My, my, it's bread!{#ch22_o_013}"
     new "Ого, это же хлеб!"
 
-    old "Mm, the smell of fresh-baked bread! Let me have one right away!{#ch22_k_039}"
-    new "Мм, запах свежей выпечки! Сейчас же возьму один!"
+    old "Mmm, I love the smell of freshly baked bread! Mind if I try one?{#ch22_k_039}"
+    new "М-м, как пахнет свежей выпечкой! Можно я сразу одну попробую?"
 
     old "This is… This bread is…!{#ch22_s_140}"
     new "Это… Этот хлеб…!"
 
-    old "I knew it! This is a copy bread, isn't it!!{#ch22_ha_023}"
-    new "Так и есть! Это же булочка, да!!"
+    old "I knew it! Aren't these koppepan rolls?!{#ch22_ha_023}"
+    new "Я так и знала! Это же булочки коппэпан!"
 
-    old "Copy bread?{#ch22_g_003}"
-    new "Булочка?"
+    old "Koppepan?{#ch22_g_003}"
+    new "Коппэпан?"
 
-    old "If she knows this strange bread, then that must be it—this is bread from another world, right?{#ch22_g_004}"
-    new "Если она знает этот странный хлеб, значит, это оно — этот хлеб из другого мира, да?"
+    old "If she recognizes this curious bread, does that mean it comes from another world?{#ch22_g_004}"
+    new "Раз она узнала эти диковинные булочки, выходит, они из другого мира?"
 
-    old "Ah, that's right!! I never paid attention to the name, but I always ate it. Come to think of it, it's called a copy bread, this is!{#ch22_s_141}"
-    new "Ах, верно!! Я никогда не обращал внимания на название, но всё время его ел. Если вспомнить, её зовут булочка, это!"
+    old "That's right! I ate them all the time without thinking about the name. Now I remember. Koppepan!{#ch22_s_141}"
+    new "Точно! Я их постоянно ел и даже не задумывался, как они называются. А ведь и правда, коппэпан!"
 
-    old "In our world, it's an everyday bread you can get anywhere.{#ch22_ha_024}"
-    new "В нашем мире это обычный хлеб, который можно достать где угодно."
+    old "You can get these rolls anywhere in our world.{#ch22_ha_024}"
+    new "У нас в мире такие булочки на каждом шагу продают."
 
-    old "Amazing, aren't you, Tabitha! How did you find out about this bread?{#ch22_k_040}"
-    new "Невероятно, Табита! Как ты узнала об этом хлебе?"
+    old "That's amazing, Tabitha! How did you find out about these rolls?{#ch22_k_040}"
+    new "Здорово, Табита! Как ты узнала об этих булочках?"
 
 
-    old "Let's leave the details for later and all eat already!{#ch22_s_142}"
-    new "Оставим подробности на потом и уже начнём есть!"
+    old "We can talk about that later. Come on, everyone, dig in!{#ch22_s_142}"
+    new "Подробности потом! Давайте уже пробовать!"
 
-    old "Look, Siesta, you eat some, too!!{#ch22_s_143}"
-    new "Смотри, Сиэста, ты тоже поешь!!"
+    old "Here, Siesta, try one too!{#ch22_s_143}"
+    new "Сиеста, ты тоже попробуй!"
 
     old "Ah… Yes! Then I'll have one.{#ch22_si_060}"
     new "Ах… Да! Тогда возьму одну."
 
-    old "My, my. It's baked all over yet isn't crispy at all, is it?{#ch22_c_019}"
-    new "Ого. Оно пропеклось со всех сторон, но совсем не хрустит, да?"
+    old "How interesting. It's baked all the way through, yet there's no hard crust at all.{#ch22_c_019}"
+    new "Любопытно. Булочка полностью пропеклась, а корочка совсем не хрустит."
 
     old "And it smells of milk… And it's soft.{#ch22_l_058}"
-    new "И пахнет молоком… И мягкое."
+    new "И молоком пахнет… А какая мягкая!"
 
-    old "Contrary to its appearance, it's so juicy, with a faint sweetness spreading in the mouth… Ah, what a sinful bread!{#ch22_g_005}"
-    new "Вопреки внешнему виду оно такое сочное, и лёгкая сладость растекается во рту… Ах, какой греховный хлеб!"
+    old "You'd never guess how moist it is just by looking at it. And that delicate sweetness that fills your mouth… Ah, what a sinful temptation!{#ch22_g_005}"
+    new "На вид и не скажешь, какой нежный мякиш. А эта тонкая сладость, что разливается во рту… Ах, какое грешное искушение!"
 
     old "This is the bread Saito-san eats in his world…{#ch22_si_061}"
     new "Это хлеб, который Сайто-сан ест в своём мире…"
 
-    old "Munch munch… Ah, yeah. It's so nostalgic I could cry.{#ch22_s_144}"
-    new "Жую-жую… Ах, да. Так ностальгично, что хочется плакать."
+    old "Mmm… Yeah. Tastes just like home. I could cry…{#ch22_s_144}"
+    new "М-м… Ага. Прямо как дома. Аж слёзы наворачиваются…"
 
     old "How is it, Siesta? Tasty, right?{#ch22_s_145}"
-    new "Как оно, Сиэста? Вкусно, да?"
+    new "Ну как, Сиеста, вкусно?"
 
-    old "Munch munch. It really is delicious!{#ch22_si_062}"
-    new "Мм-мм. Оно и правда вкусное!"
+    old "Mmm… It really is delicious!{#ch22_si_062}"
+    new "М-м… И правда очень вкусная!"
 
-    old "Just chewing it like this is so sweet, I can't help smiling…{#ch22_si_063}"
-    new "От одного жевания становится так сладко, что невольно улыбаешься…"
+    old "The longer I chew, the sweeter it gets. I can't help smiling!{#ch22_si_063}"
+    new "Чем дольше жуёшь, тем слаще становится. Улыбка сама собой на губах появляется!"
 
     old "Ha ha, well, that's good.{#ch22_s_146}"
     new "Ха-ха, ну, это хорошо."
 
-    old "I've eaten it since I was a kid.{#ch22_s_147}"
-    new "Я ел его с детства."
+    old "I used to eat these all the time as a kid.{#ch22_s_147}"
+    new "Я в детстве часто ел такие булочки."
 
-    old "It's good just like this, and if you make a slit and put jam in it, it's delicious again.{#ch22_s_148}"
-    new "Оно хорошо и просто так, а если сделать надрез и положить туда варенье — снова вкусно."
+    old "They're good plain, but try splitting one open and putting some jam inside. That's delicious, too.{#ch22_s_148}"
+    new "Они и сами по себе вкусные. А если разрезать и намазать внутри вареньем, тоже объедение."
 
     old "That sounds delicious!{#ch22_si_064}"
     new "Звучит вкусно!"
 
-    old "Back then it came with school lunches, and I often left it uneaten. Now I think about it, what a waste.{#ch22_s_149}"
-    new "Раньше его давали в школьных обедах, и я часто оставлял его нетронутым. Сейчас думаю — какая же это была расточительность."
+    old "We used to get them with our school lunches. Half the time I didn't even touch mine. What a waste…{#ch22_s_149}"
+    new "Нам их в школе давали на обед, а я часто даже не притрагивался к своей. Эх, зря я так…"
 
     old "School lunch?{#ch22_si_065}"
     new "Школьный обед?"
 
-    old "Um, it's like a meal they serve at school.{#ch22_s_150}"
-    new "Э-Э, это как еда, которую дают в школе."
+    old "It's the meal they serve you at school.{#ch22_s_150}"
+    new "Ну, это когда нас в школе кормят."
 
-    old "To think it tastes this good now… I suppose it's the taste of memories, after all…{#ch22_s_151}"
-    new "Кто бы подумал, что сейчас оно так вкусно… Наверное, это всё же вкус воспоминаний…"
+    old "I never knew they could taste this good… Maybe it's all the memories they bring back…{#ch22_s_151}"
+    new "Даже не думал, что они такие вкусные… Может, потому, что столько всего сразу вспоминается…"
 
     old "Saito-san…{#ch22_si_066}"
     new "Сайто-сан…"
 
     old "Hmm, this bread really leaves you wanting more. Could I have one more, Miss Tabitha?{#ch22_o_014}"
-    new "Хм, этот хлеб и правда оставляет желать ещё. Можно ещё один, мадемуазель Табита?"
+    new "Хм, от этих булочек прямо не оторваться. Можно мне ещё одну, мадемуазель Табита?"
 
     old "Here.{#ch22_t_011}"
     new "Вот."
 
     old "The winner is… What shall we do, Old Osmond?{#ch22_c_020}"
-    new "Победитель… Что решим, старик Осман?"
+    new "А как же победитель? Что скажете, Старый Осман?"
 
     old "Hmm, yes…{#ch22_o_015}"
     new "Хм, да…"
 
-    old "Today was a good opportunity to learn the importance of 'sincerity' through home cooking.{#ch22_o_016}"
-    new "Сегодня был хороший случай узнать важность «искренности» через домашнюю стряпню."
+    old "Today we've learned just how much it matters to put your heart into your cooking.{#ch22_o_016}"
+    new "Сегодня мы с вами убедились, как важно готовить от души."
 
     old "Whatever the purpose, it was wonderful that you all cooked wholeheartedly for Saito-kun, our guest of honor.{#ch22_o_017}"
-    new "Какой бы ни была цель, то, что вы все готовили от души для Сайто-куна, нашего почётного гостя, — прекрасно."
+    new "Что бы ни побудило вас взяться за готовку, вы все очень старались ради нашего почётного гостя, Сайто-куна. И это прекрасно."
 
-    old "The five young people who competed today are all winners—no, I wouldn't be overstating it.{#ch22_o_018}"
-    new "Все пятеро молодых людей, что сегодня соперничали, — победители. Впрочем, я бы не преувеличил."
+    old "I think it's fair to say that all five of today's contestants are winners.{#ch22_o_018}"
+    new "Думаю, я не погрешу против истины, если назову победительницами всех пятерых."
 
-    old "Begging your pardon, Old Osmond. Such an ambiguous result doesn't satisfy me. I think it's important to make things clear-cut.{#ch22_k_041}"
-    new "Простите, старик Осман. Такой неопределённый результат меня не устраивает. Я думаю, важно всё выяснить до конца."
+    old "With all due respect, Old Osmond, that won't do. We need a clear winner.{#ch22_k_041}"
+    new "При всём уважении, Старый Осман, такой ответ меня не устраивает. Надо же решить, кто победил!"
 
     old "Hmm.{#ch22_o_019}"
     new "Хм."
 
-    old "Then how about this: let the judges vote for the dish they found delicious, and decide the winner by that?{#ch22_c_021}"
-    new "Тогда как насчёт этого: пусть судьи проголосуют за блюдо, которое им понравилось, и определим победителя по итогам?"
+    old "Then why don't we have each judge vote for their favorite dish and let the votes decide?{#ch22_c_021}"
+    new "А что, если каждый судья проголосует за понравившееся блюдо? Так и определим победительницу."
 
-    old "Yes. Deciding a winner is fine.{#ch22_o_020}"
-    new "Да. Определить победителя можно."
+    old "Very well. We can at least award first place.{#ch22_o_020}"
+    new "Что ж, первое место можно и присудить."
 
     old "The count is complete. I'll announce the results.{#ch22_c_022}"
     new "Подсчёт завершён. Объявляю результаты."
@@ -49115,3 +49115,30 @@ translate russian strings:
 
     old "S-Scouted for what?{#p1n_10408}"
     new "Р-Работу? Какую?"
+
+    old "Yes, ma'am…{#p1o_11761}"
+    new "Да-а-а…"
+
+    old "Yeees…{#p1o_11878}"
+    new "Да-а-а…"
+
+    old "Well, by that logic… I've been living off the academy one way or another ever since Louise summoned me.{#p1o_11816}"
+    new "Если на то пошло, я ведь тоже живу за счёт академии с тех пор, как Луиза меня призвала."
+
+    old "And we're not exactly strangers… So maybe you could find work at the academy or something…{#p1o_11819}"
+    new "Да и не чужие мы друг другу… Может, ты бы устроилась на работу в академию…"
+
+    old "The thing is, Hiraga-kun… I've been scouted.{#p1o_11820}"
+    new "Знаешь, Хирага-кун… Мне предложили работу."
+
+    old "S-Scouted for what?{#p1o_11821}"
+    new "Р-Работу? Какую?"
+
+    old "With a troupe. A theater troupe!{#p1o_11822}"
+    new "В труппе. Театральной!"
+
+    old "But if you join them, you might end up performing in other towns too, right?{#p1o_11826}"
+    new "Но тогда тебе, наверное, и в другие города придётся ездить на гастроли?"
+
+    old "Yeah. I probably won't get to see you as often, Hiraga-kun.{#p1o_11827}"
+    new "Да. Похоже, мы с тобой будем реже видеться, Хирага-кун."

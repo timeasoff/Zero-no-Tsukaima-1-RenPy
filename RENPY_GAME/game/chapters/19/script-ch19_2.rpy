@@ -396,11 +396,11 @@ label ch19_2_scene_756:
 
     # ルイズ：わたしの気持ちを無視してばっかりだからっ！  [voice 6503]
     voice "ch19_l_242"
-    l "You always ignore my feelings!{#ch19_l_242}"
+    l "You never give a thought to how I feel!{#ch19_l_242}"
 
     # ルイズ：ちゃんとわたしの言うこと聞くように、
     voice "ch19_l_243"
-    l "I just renewed the contract so that you'd listen to me properly! That's it—a contract, a contract!!{#ch19_l_243}"
+    l "I just renewed our contract so you'd finally do as I say! That's all it was! A contract!{#ch19_l_243}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
@@ -427,7 +427,7 @@ label ch19_2_scene_756:
     # ルイズ：召喚の契約じゃないわよ。
     $ show_sprites(("l 3 shy", "k 4 shy"))
     voice "ch19_l_244"
-    l "Not a summoning contract. It's a contract that you'll come back properly!{#ch19_l_244}"
+    l "It's not a summoning contract! It's a contract that says you have to come back to me!{#ch19_l_244}"
 
     # キュルケ：ま、そういうことにしておきましょ。
     voice "ch19_k_055"
@@ -441,7 +441,7 @@ label ch19_2_scene_756:
     s "…{#ch19_s_303}"
 
     # サイト：（いかん、今頃になって胸がバクバクしてきた。
-    th "No good. My heart started pounding now of all times. A kiss, huh…{#ch19_s_304}"
+    th "Oh man, now my heart's racing. She actually kissed me…{#ch19_s_304}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=155, dir=1A]
@@ -456,14 +456,14 @@ label ch19_2_scene_756:
     # デルフリンガー：おぅおぅ、若いねぇ相棒。
     $ show_sprites(("t 1", "d 1 shy", "s 4 shy"))
     voice "ch19_d_033"
-    d "Ooh, you're young, partner. But the rest comes after the operation.{#ch19_d_033}"
+    d "Ah, to be young again, partner! Save the rest for after the mission, though.{#ch19_d_033}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+407, level=157, dir=1B]
     # サイト：あ、あぁ。
     $ show_sprites(("t 1", "s 2 sad"))
     voice "ch19_s_305"
-    s "A-Ah. I know.{#ch19_s_305}"
+    s "Y-Yeah, I know.{#ch19_s_305}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+335, level=156, dir=2A]
@@ -501,23 +501,23 @@ label ch19_2_scene_757:
     # ルイズ：あんたは生意気でご主人様の言うことを
     $ show_sprites(("l 3 angry", "s 2 sad"))
     voice "ch19_l_246"
-    l "You're a cocky familiar who doesn't listen to your mistress!{#ch19_l_246}"
+    l "You're an insolent, disobedient excuse for a familiar!{#ch19_l_246}"
 
     # ルイズ：だから、学院が元に戻って王都も助かったら！
     voice "ch19_l_247"
-    l "So once the academy is back to normal and the capital is saved, I'm going to re-educate you, absolutely!{#ch19_l_247}"
+    l "So once we've set things right at the academy and saved the capital, I'm going to teach you some manners!{#ch19_l_247}"
 
     # [SPRITE   lay1     image=+310, level=156, dir=1A]
     # ルイズ：だからそれまで、やられんじゃないわよ！  [voice 6509]
     $ show_sprites(("l 1 shy", "s 2 sad"))
     voice "ch19_l_248"
-    l "So until then, don't get yourself hurt!{#ch19_l_248}"
+    l "So you'd better stay alive until then!{#ch19_l_248}"
 
     # [SPRITE   lay1     image=+306, level=156, dir=1A]
     # ルイズ：いい？
     $ show_sprites(("l 1 angry", "s 2 sad"))
     voice "ch19_l_249"
-    l "Got it? If you break even one of my orders, it's punishment!{#ch19_l_249}"
+    l "Understand? Disobey me and you'll be punished!{#ch19_l_249}"
 
     # [SPRITE   lay5     image=+438, level=157, dir=2B]
     # サイト：お、おぅ……。
@@ -529,14 +529,14 @@ label ch19_2_scene_757:
     # ルイズ：分かればいいのよ。
     $ show_sprites(("l 3", "s 4 angry"))
     voice "ch19_l_250"
-    l "As long as you understand. Don't ever forget those words. Let's go, Kirche.{#ch19_l_250}"
+    l "Good. Don't you forget what I just told you. Come on, Kirche.{#ch19_l_250}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+715, level=154, dir=2A]
     # キュルケ：はいはい。
     $ show_sprites(("l 3", "k 4 sad"))
     voice "ch19_k_057"
-    k "Yes, yes. Well… thanks for the meal.{#ch19_k_057}"
+    k "Yes, yes. Well… aren't you two sweet enough to give me a toothache?{#ch19_k_057}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -560,7 +560,7 @@ label ch19_2_scene_757:
 
     # タバサ：（こくっ）  [voice 15617]
     voice "ch19_t_041"
-    th "Gulp{#ch19_t_041}"
+    t "{i}(Nods.){/i}{#ch19_t_041}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     hide]
@@ -664,11 +664,11 @@ label ch19_2_scene_760:
     # キュルケ：まさか貴族の、しかもヴァリエールの
     $ show_sprites(("l 3 sad", "k 1 happy"))
     voice "ch19_k_062"
-    k "I can't believe a noble—and the daughter of a Valliere, no less—doing that to a commoner…{#ch19_k_062}"
+    k "To think a noblewoman, a daughter of House La Vallière no less, would kiss a commoner…{#ch19_k_062}"
 
     # キュルケ：まさかとは思うけど、
     voice "ch19_k_063"
-    k "I hate to say it, but were you serious about it?{#ch19_k_063}"
+    k "Surely you didn't mean that kiss… or did you?{#ch19_k_063}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そ、そんなこと、あんたには関係ないでしょう！  [voice 6515]
@@ -686,7 +686,7 @@ label ch19_2_scene_760:
     # ルイズ：か、勝手に決めないでよっ！  [voice 6516]
     $ show_sprites(("l 1 shy", "k 1"))
     voice "ch19_l_255"
-    l "D-Don't decide that on your own!{#ch19_l_255}"
+    l "Y-You don't get to decide that all by yourself!{#ch19_l_255}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：んー、でもあなたが本気っていうなら、
@@ -715,17 +715,17 @@ label ch19_2_scene_761:
     # キュルケ：あら、あたしはばっちり聞いてたわよ。
     $ show_sprites(("l 1", "k 4 happy"))
     voice "ch19_k_066"
-    k "Oh, I heard you perfectly. You declared you'd re-educate darling.{#ch19_k_066}"
+    k "Oh, I heard every word. You just said you were going to teach my darling some manners.{#ch19_k_066}"
 
     # [SPRITE   lay6     image=+715, level=160, dir=2A]
     # キュルケ：ダーリンも哀れよねぇ、ルイズみたいな
     $ show_sprites(("l 1", "k 4 sad"))
     voice "ch19_k_067"
-    k "Poor darling, stuck with a brutal mistress like Louise.{#ch19_k_067}"
+    k "Poor darling, saddled with such a fierce mistress as you, Louise.{#ch19_k_067}"
 
     # キュルケ：どうせルイズのことだから、
     voice "ch19_k_068"
-    k "You know what Louise is like. She'll throw darling out of her room, skip his meals, and mistreat him.{#ch19_k_068}"
+    k "Knowing you, you'll make my darling's life miserable, kicking him out of your room and sending him to bed hungry.{#ch19_k_068}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：あぁ、かわいそうなダーリン……。  [voice 3362]
@@ -749,7 +749,7 @@ label ch19_2_scene_761:
     # キュルケ：あなたがダーリンを虐待すればするほど、
     $ show_sprites(("l 3 angry", "k 1 shy"))
     voice "ch19_k_071"
-    k "The more you mistreat darling, the more likely he'll become only mine.{#ch19_k_071}"
+    k "The worse you treat my darling, the better my chances of having him all to myself.{#ch19_k_071}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：な、なっ……！
@@ -760,13 +760,13 @@ label ch19_2_scene_761:
     # [SPRITE   lay6     image=+684, level=160, dir=1A]
     # キュルケ：別に愛に身分なんて、関係ないわ。
     voice "ch19_k_072"
-    k "Love knows no rank. If anything, I'd even take a noble title for darling.{#ch19_k_072}"
+    k "Rank has nothing to do with love. If it comes to that, I could even get my darling a title of his own.{#ch19_k_072}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そ、そんなのだめ！
     $ show_sprites(("l 3 shy", "k 1 shy"))
     voice "ch19_l_259"
-    l "T-That's no good! Saito is only my familiar; you can't take him!{#ch19_l_259}"
+    l "N-No, you can't! Saito's my familiar, mine alone! You can't take him away from me!{#ch19_l_259}"
 
     # → next scene 762
     jump ch19_2_scene_762
@@ -796,19 +796,19 @@ label ch19_2_scene_762:
     # キュルケ：あーあー。
     $ show_sprites(("l 1 sad", "k 4 sad"))
     voice "ch19_k_073"
-    k "Oh dear. You made such a fuss that the enemy gathered.{#ch19_k_073}"
+    k "Oh, look. All that shouting of yours has brought the enemy running.{#ch19_k_073}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：な、なに言ってるのよ！
     $ show_sprites(("l 3 shy", "k 4 sad"))
     voice "ch19_l_260"
-    l "What are you talking about! It's because Kirche said something strange!{#ch19_l_260}"
+    l "Wh-What?! You're the one who started spouting nonsense, Kirche!{#ch19_l_260}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：もういい！
     $ show_sprites(("l 3 angry", "k 4 sad"))
     voice "ch19_l_261"
-    l "Enough! Everyone, finish them off!{#ch19_l_261}"
+    l "I've had enough! I'll take them all down!{#ch19_l_261}"
 
     # [SPRITE   lay6     image=+711, level=160, dir=2A]
     # キュルケ：おお、怖い怖い。  [voice 3367]
@@ -837,7 +837,7 @@ label ch19_2_scene_763:
     # ルイズ：なんとか、やっつけたわね。  [voice 6523]
     $ show_sprites(("l 3 angry", "k 1 angry"))
     voice "ch19_l_262"
-    l "We managed to beat them, didn't we.{#ch19_l_262}"
+    l "We got them in the end, didn't we?{#ch19_l_262}"
 
     # キュルケ：時間が無いみたい。
     voice "ch19_k_075"
@@ -845,7 +845,7 @@ label ch19_2_scene_763:
 
     # ルイズ：分かったわ。  [voice 6524]
     voice "ch19_l_263"
-    l "I know.{#ch19_l_263}"
+    l "All right.{#ch19_l_263}"
 
     # [LAYER    white    image=+2, level=0]
 
@@ -859,7 +859,7 @@ label ch19_2_scene_763:
 
     # ルイズ：今詠唱が完了したところよ。
     voice "ch19_l_264"
-    l "I've just finished the incantation. Come forth, that which is not here… Be as though you were here.{#ch19_l_264}"
+    l "I've just finished the incantation. Let that which is absent… appear as though it were here.{#ch19_l_264}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -877,7 +877,7 @@ label ch19_2_scene_763:
 
     # キュルケ：な……。
     voice "ch19_k_077"
-    k "Wha… Such a thing!{#ch19_k_077}"
+    k "Wh… H-How is this possible?!{#ch19_k_077}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -905,7 +905,7 @@ label ch19_2_scene_763:
     # [TRANS trans("crossfade", 1000)]
     # サイト：（その時俺は、我が目を疑った。
 
-    th "At that moment, I doubted my own eyes. Dozens of aerial ships bearing Tristain's crest appeared in the sky in an instant.{#ch19_s_311}"
+    th "I couldn't believe my eyes. In the blink of an eye, a fleet of dozens of airships bearing the crest of Tristain appeared overhead.{#ch19_s_311}"
 
     # サイト：（ルイズの虚無の魔法は、見事に成功したのだ）
     th "Louise's Void magic had succeeded perfectly.{#ch19_s_312}"
@@ -916,7 +916,7 @@ label ch19_2_scene_763:
 
     # サイト：さすがはルイズだよ、うん。
     voice "ch19_s_314"
-    s "As expected of Louise. She really is my mistress!{#ch19_s_314}"
+    s "Way to go, Louise! That's my mistress for you!{#ch19_s_314}"
 
     # タバサ：わたし達も急がないと。  [voice 15620]
     voice "ch19_t_044"
@@ -924,7 +924,7 @@ label ch19_2_scene_763:
 
     # サイト：うん、学院長室はもう目の前だ。
     voice "ch19_s_315"
-    s "Right. The headmaster's office is right in front of us. Shall we go in one rush?{#ch19_s_315}"
+    s "Yeah. The headmaster's office is right there. Let's make a dash for it!{#ch19_s_315}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
@@ -942,15 +942,15 @@ label ch19_2_scene_763:
 
     # アキナ：そんな、情報にありません。  [voice 91]
     voice "ch19_ak_001"
-    ak "That's not in the data.{#ch19_ak_001}"
+    ak "Impossible! Our intelligence said nothing about this!{#ch19_ak_001}"
 
     # アキナ：ウェザリー様、兵士達が浮き足立ってます！
     voice "ch19_ak_002"
-    ak "Weatherly-sama, the soldiers are panicking! They're leaving their posts and running around!{#ch19_ak_002}"
+    ak "Weatherby-sama, the soldiers are panicking! They're leaving their posts and running around!{#ch19_ak_002}"
 
     # ウェザリー：ここで混乱しては敵の思うツボよ。
     voice "ch19_w_002"
-    w "Panicking here plays right into the enemy's hands. Tell them to restore formation at once.{#ch19_w_002}"
+    w "If we panic now, we'll play right into their hands. Tell the troops to regroup at once.{#ch19_w_002}"
 
     # アキナ：はい！  [voice 93]
     voice "ch19_ak_003"
@@ -958,7 +958,7 @@ label ch19_2_scene_763:
 
     # ウェザリー：一体誰が、こんなことを。
     voice "ch19_w_003"
-    w "Who could have done this… Don't tell me Tristain has been retaken?{#ch19_w_003}"
+    w "Who's behind this? Don't tell me they've taken back Tristania?!{#ch19_w_003}"
 
     # [SPRITE   lay20    hide]
     # [SPRITE   lay21    hide]
@@ -967,7 +967,7 @@ label ch19_2_scene_763:
     # ウェザリー：お、おまえ達はっ……！  [voice 16026]
     $ show_sprites(("t 7 angry", "s 8 angry"))
     voice "ch19_w_004"
-    w "Y-You people…!{#ch19_w_004}"
+    w "Y-You…!{#ch19_w_004}"
 
     # アキナ：サ、サイトっ……！？  [voice 94]
     voice "ch19_ak_004"
@@ -975,7 +975,7 @@ label ch19_2_scene_763:
 
     # サイト：ウェザリー、それにアキナ。
     voice "ch19_s_316"
-    s "Weatherly. And Akina. We've come to demand you return our academy and Haruna.{#ch19_s_316}"
+    s "Weatherby! Akina! We've come to take back our academy and get Haruna back, too.{#ch19_s_316}"
 
     # → next scene 764
     jump ch19_3

@@ -18,18 +18,18 @@ label ch19_3_scene_764:
     # ウェザリー：驚いたな。
     $ show_sprites(("w 1 angry",))
     voice "ch19_w_005"
-    w "I'm surprised. That you made it this far…{#ch19_w_005}"
+    w "Well, well. I never thought you'd get this far…{#ch19_w_005}"
 
     # [SPRITE   lay20    x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：驚いたってことなら、俺のほうが驚いたよ。
     $ show_sprites(("w 1 angry", "s 2 angry"))
     voice "ch19_s_317"
-    s "If you're surprised, I'm more surprised. That you were the enemy, Weatherly.{#ch19_s_317}"
+    s "You think you're surprised? Imagine how I felt when I found out you were the enemy, Weatherby.{#ch19_s_317}"
 
     # ウェザリー：まぁ、ここまでは上手く行ってたんだけどね。
     voice "ch19_w_006"
-    w "Well, things were going well up to here. Everything was going according to script…{#ch19_w_006}"
+    w "Well, it was going so well until now. Everything was unfolding just as I'd scripted it…{#ch19_w_006}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -40,31 +40,31 @@ label ch19_3_scene_764:
     # ウェザリー：タバサ……。
     $ show_sprites(("w 1 sad", "t 1"))
     voice "ch19_w_007"
-    w "Tabitha… The spell seems to have worn off. Was it too shallow, I wonder?{#ch19_w_007}"
+    w "Tabitha… It seems you've broken free of my spell. Perhaps it didn't take hold properly?{#ch19_w_007}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：ウェザリー、ここで投降してくれないか。
     $ show_sprites(("w 1 sad", "s 2 angry"))
     voice "ch19_s_318"
-    s "Weatherly, won't you surrender here? I don't want to hurt you—or Haruna.{#ch19_s_318}"
+    s "Weatherby, please surrender. I don't want to hurt you or Haruna.{#ch19_s_318}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：こいつ、ウェザリー様を愚弄するか！  [voice 95]
     $ show_sprites(("w 1 sad", "ak 1 angry"))
     voice "ch19_ak_005"
-    ak "This one dares to mock Weatherly-sama!{#ch19_ak_005}"
+    ak "How dare you mock Weatherby-sama?!{#ch19_ak_005}"
 
     # [SPRITE   lay20    image=+1063, level=160, dir=1A]
     # ウェザリー：なるほどね。
     $ show_sprites(("w 1 happy", "ak 1 angry"))
     voice "ch19_w_008"
-    w "I see. That fleet seems to be the work of Louise and Saito. We underestimated your strength.{#ch19_w_008}"
+    w "I see. So it looks like you and Louise are behind that fleet, Saito. We seem to have underestimated you.{#ch19_w_008}"
 
     # アキナ：ウェザリー様。
     voice "ch19_ak_006"
-    ak "Weatherly-sama, we still have hostages and bombs. We could even detonate them…{#ch19_ak_006}"
+    ak "Weatherby-sama, we still have the hostages and the bombs. If need be, we could set the bombs off…{#ch19_ak_006}"
 
     # [SPRITE   lay20    image=+1061, level=160, dir=1A]
     # ウェザリー：やめなさいアキナ、ここでは我々や友軍も
@@ -76,7 +76,7 @@ label ch19_3_scene_764:
     # アキナ：ウェザリー様……。  [voice 97]
     $ show_sprites(("w 1", "ak 1 sad"))
     voice "ch19_ak_007"
-    ak "Weatherly-sama…"
+    ak "Weatherby-sama…"
 
     # ウェザリー：わたしが魔法を使えばいいだけの話よ。
     voice "ch19_w_010"
@@ -99,7 +99,7 @@ label ch19_3_scene_764:
     # サイト：その魔法はすでに対応ずみだよ。
     $ show_sprites(("w 1 angry", "s 4"))
     voice "ch19_s_319"
-    s "We've already countered that magic. Look—these.{#ch19_s_319}"
+    s "We came prepared for that spell. See these?{#ch19_s_319}"
 
     # ウェザリー：な、な、なっ……み、耳栓だとっ！？
     voice "ch19_w_012"
@@ -109,7 +109,7 @@ label ch19_3_scene_764:
     # サイト：ウェザリー。
     $ show_sprites(("w 1 angry", "s 2"))
     voice "ch19_s_320"
-    s "Weatherly. Your magic controls people through sound they can't hear, doesn't it?{#ch19_s_320}"
+    s "Weatherby. Your magic controls people through sound they can't hear, doesn't it?{#ch19_s_320}"
 
     # サイト：でも、この耳栓には魔法を打ち消す
     voice "ch19_s_321"
@@ -117,18 +117,18 @@ label ch19_3_scene_764:
 
     # ウェザリー：う、嘘だ……嘘だ！
     voice "ch19_w_013"
-    w "Ugh, lies… Lies! This magic is special—only my family can use it.{#ch19_w_013}"
+    w "Y-You're lying… You're lying! This is a special spell only my family can cast!{#ch19_w_013}"
 
     # ウェザリー：仕組みなぞ、そうそう知られてるはずがない！！  [voice 16036]
     voice "ch19_w_014"
-    w "There's no way its mechanism could be known so easily!!{#ch19_w_014}"
+    w "There's no way you could have figured out how it works so easily!{#ch19_w_014}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：ああ、それを解読したのはわしじゃよ。  [voice 4458]
     $ show_sprites(("w 1 angry", "o 1"))
     voice "ch19_o_001"
-    o "Ah, it was I who deciphered it.{#ch19_o_001}"
+    o "Ah, I'm the one who worked that out.{#ch19_o_001}"
 
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
     # ウェザリー：い、いや……。
@@ -140,21 +140,21 @@ label ch19_3_scene_764:
     # オスマン：わしのモートソグニルを
     $ show_sprites(("w 1 sad", "o 1 happy"))
     voice "ch19_o_002"
-    o "You shouldn't underestimate my Mortosgnir.{#ch19_o_002}"
+    o "You shouldn't underestimate my Mótsognir.{#ch19_o_002}"
 
     # オスマン：こやつが本調子なら学院どころか、
     voice "ch19_o_003"
-    o "At full strength, he could round-trip to the capital in a day—not just the academy.{#ch19_o_003}"
+    o "When he's in top form, he can do more than run around the academy. He can make it all the way to the capital and back in a day!{#ch19_o_003}"
 
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：ちょうどいいことに、
     $ show_sprites(("w 1 sad", "o 1"))
     voice "ch19_o_004"
-    o "Conveniently, this academy has people studying all sorts of magic.{#ch19_o_004}"
+    o "As luck would have it, there's a fellow at this academy who studies all sorts of magic.{#ch19_o_004}"
 
     # オスマン：彼につなぎをつけたら、
     voice "ch19_o_005"
-    o "I put him in touch with one, and he worked out a countermeasure in one go.{#ch19_o_005}"
+    o "Once I got in touch with him, he came up with a way to counter your spell in no time.{#ch19_o_005}"
 
     # オスマン：まぁ、おまえさんの失敗は、
     voice "ch19_o_006"
@@ -164,7 +164,7 @@ label ch19_3_scene_764:
     # オスマン：いやいや、まだまだ若い、若いのぅ。
     $ show_sprites(("w 1 sad", "o 1 happy"))
     voice "ch19_o_007"
-    o "No, no, you're still young—still young. Ho ho ho ho.{#ch19_o_007}"
+    o "Ah, you've still got a lot to learn, young lady. Ho ho ho!{#ch19_o_007}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
@@ -177,18 +177,18 @@ label ch19_3_scene_764:
     # ウェザリー：アキナ、わたしのそばから離れないで！
     $ show_sprites(("w 2 angry",))
     voice "ch19_w_017"
-    w "Akina, don't leave my side! If it comes to it, I'll take down Old Osmond and Gandalfr!{#ch19_w_017}"
+    w "Akina, stay close to me! If it comes to this, I'll at least take Old Osmond and Gandálfr down with me!{#ch19_w_017}"
 
     # ウェザリー：ゆくぞ、ガンダールヴ！
     voice "ch19_w_018"
-    w "Here I come, Gandalfr! Receive the fangs and claws of my resentment and rage!{#ch19_w_018}"
+    w "Here I come, Gandálfr! Feel the bite of my fury, the claws of my despair!{#ch19_w_018}"
 
     # [SPRITE   lay20    x=-160, y=0]
     # [SPRITE   lay21    image=+1043, level=160, dir=2A]
     # アキナ：どこまでもあなたにお供します、ウェザリー様！  [voice 98]
     $ show_sprites(("w 2 angry", "ak 2 angry"))
     voice "ch19_ak_008"
-    ak "I'll follow you anywhere, Weatherly-sama!{#ch19_ak_008}"
+    ak "I'll follow you anywhere, Weatherby-sama!{#ch19_ak_008}"
 
     # [SPRITE   lay20    hide]
     # [SPRITE   lay21    hide]
@@ -197,7 +197,7 @@ label ch19_3_scene_764:
     # サイト：やっぱり戦うしかないのか。  [voice 11984]
     $ show_sprites(("t 7", "s 8 angry"))
     voice "ch19_s_322"
-    s "So we have to fight after all, huh.{#ch19_s_322}"
+    s "So we have to fight after all, huh?{#ch19_s_322}"
 
     # タバサ：くる。  [voice 15621]
     voice "ch19_t_046"
@@ -228,7 +228,7 @@ label ch19_3_scene_765:
 
     # アキナ：だめですウェザリー様！
     voice "ch19_ak_009"
-    ak "No, Weatherly-sama! What about the village's restoration? Your honor?{#ch19_ak_009}"
+    ak "No, Weatherby-sama! What about the village's restoration? Your honor?{#ch19_ak_009}"
 
     # [SPRITE   lay21    hide]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
@@ -246,7 +246,7 @@ label ch19_3_scene_765:
     # アキナ：いやだ！
     $ show_sprites(("w 1 angry", "ak 1 angry"))
     voice "ch19_ak_010"
-    ak "No! I may be a fleeting life, but you created me, Weatherly-sama.{#ch19_ak_010}"
+    ak "No! My life may be fleeting, but you're the one who gave it to me, Weatherby-sama!{#ch19_ak_010}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：だからウェザリー様の命が助かるなら
@@ -264,7 +264,7 @@ label ch19_3_scene_765:
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様は、別にレコン・キスタの
     voice "ch19_ak_012"
-    ak "Weatherly-sama never cared about Reconquista's ideals or reforming the world.{#ch19_ak_012}"
+    ak "Weatherby-sama never cared about Reconquista's ideals or reforming the world.{#ch19_ak_012}"
 
     # アキナ：ただ、故郷の村で、村の人達と静かに
     voice "ch19_ak_013"
@@ -272,7 +272,7 @@ label ch19_3_scene_765:
 
     # アキナ：それを……。  [voice 104]
     voice "ch19_ak_014"
-    ak "And that…{#ch19_ak_014}"
+    ak "But then…{#ch19_ak_014}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：ある時、トリステインによって、
@@ -284,7 +284,7 @@ label ch19_3_scene_765:
     # アキナ：落ち込んでいたウェザリー様に
     $ show_sprites(("o 1", "ak 1 sad"))
     voice "ch19_ak_016"
-    ak "Reconquista promised to restore her status and her village to the depressed Weatherly. So she had no choice but to…{#ch19_ak_016}"
+    ak "When Weatherby-sama was at her lowest, the Reconquista promised to restore her title and give her village back. So she had no choice but to…{#ch19_ak_016}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
@@ -299,7 +299,7 @@ label ch19_3_scene_765:
 
     # ウェザリー：わたしの父は貴族、母は獣人。
     voice "ch19_w_022"
-    w "My father was a noble, my mother a beast-person. Father lost his noble status for marrying her, and we were driven from our manor and lands.{#ch19_w_022}"
+    w "My father was a nobleman. My mother was one of the beastfolk. For marrying her, my father was stripped of his rank and driven from his home and lands.{#ch19_w_022}"
 
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]
     # ウェザリー：トリステインのこの行為をわたしは、
@@ -323,13 +323,13 @@ label ch19_3_scene_765:
     # オスマン：おぬしの考え違いだろうと、言っているのじゃ。  [voice 4467]
     $ show_sprites(("o 1", "w 1 angry"))
     voice "ch19_o_010"
-    o "I'm saying you're mistaken.{#ch19_o_010}"
+    o "She means you may have misunderstood what happened.{#ch19_o_010}"
 
     # [SPRITE   lay10    image=+924, level=160, dir=1A]
     # オスマン：確かに、獣人は忌むべきものとされており、
     $ show_sprites(("o 1 sad", "w 1 angry"))
     voice "ch19_o_011"
-    o "It's true that beast-people are reviled and suffer unjust discrimination. That much is fact.{#ch19_o_011}"
+    o "It's true that people shun the beastfolk and treat them unfairly through no fault of their own.{#ch19_o_011}"
 
     # オスマン：しかしのう……。
     voice "ch19_o_012"
@@ -347,26 +347,26 @@ label ch19_3_scene_765:
     # オスマン：そう……。
     $ show_sprites(("o 1 sad", "w 1 angry"))
     voice "ch19_o_013"
-    o "Yes… Touching forbidden magic is a grave sin in itself.{#ch19_o_013}"
+    o "Indeed… To dabble in forbidden magic is a grave offense in itself.{#ch19_o_013}"
 
     # [SPRITE   lay10    image=+918, level=160, dir=1A]
     # オスマン：たぶん、じゃが。
     $ show_sprites(("o 1", "w 1 angry"))
     voice "ch19_o_014"
-    o "Probably, though. Your parents didn't tell you the truth because they wanted you to forget the forbidden magic.{#ch19_o_014}"
+    o "My guess is that your parents kept the truth from you because they wanted you to forget that spell.{#ch19_o_014}"
 
     # [SPRITE   lay20    image=+1067, level=160, dir=1A]
     # ウェザリー：なるほど、わたしが覚えたその魔法。
     $ show_sprites(("o 1", "w 1 sad"))
     voice "ch19_w_025"
-    w "I see. The magic I learned—it is indeed forbidden magic that controls the heart.{#ch19_w_025}"
+    w "I see. The spell I learned does let me control people's minds. And that is forbidden.{#ch19_w_025}"
 
     # [SPRITE   lay10    hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ウェザリー様……。  [voice 107]
     $ show_sprites(("ak 1 sad", "w 1 sad"))
     voice "ch19_ak_017"
-    ak "Weatherly-sama…"
+    ak "Weatherby-sama…"
 
     # ウェザリー：今更命乞いなどしようとは思わない。
     voice "ch19_w_026"
@@ -377,7 +377,7 @@ label ch19_3_scene_765:
     # サイト：俺はこの世界の人間じゃないから、
     $ show_sprites(("s 2 angry", "w 1 sad"))
     voice "ch19_s_323"
-    s "I'm not from this world, so I don't know about honor. I just protected everyone.{#ch19_s_323}"
+    s "I'm not from this world, so what do I know about honor? I was just protecting everyone.{#ch19_s_323}"
 
     # [SPRITE   lay20    hide]
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
@@ -402,14 +402,14 @@ label ch19_3_scene_765:
     # オスマン：どうやら、兵隊も軍艦も引き上げたようじゃ。
     $ show_sprites(("o 1",))
     voice "ch19_o_015"
-    o "Looks like the soldiers and ships have withdrawn. Well, the academy's crisis is over.{#ch19_o_015}"
+    o "Looks like the troops and the warships have withdrawn. The academy's safe for now, then.{#ch19_o_015}"
 
     # [SPRITE   lay10    x=-96, y=0]
     # [SPRITE   lay19    image=+942, level=160, dir=1A]
     # デルフリンガー：いろいろあったが……これにて一件落着って
     $ show_sprites(("o 1", "d 1 happy"))
     voice "ch19_d_034"
-    d "A lot happened, but that's the end of this affair, isn't it, partner?{#ch19_d_034}"
+    d "It's been quite a ride… but I guess that wraps it up, eh, partner?{#ch19_d_034}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -429,21 +429,21 @@ label ch19_3_scene_765:
     # サイト：よ、よぉ……、ルイズ。  [voice 11987]
     $ show_sprites(("s 4 shy",))
     voice "ch19_s_325"
-    s "Y-Yeah… Louise.{#ch19_s_325}"
+    s "H-Hey… Louise.{#ch19_s_325}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：ダーリン、タバサ。
     $ show_sprites(("k 1",))
     voice "ch19_k_078"
-    k "Darling, Tabitha, I'm glad you're unhurt. Well, I believed in you, though.{#ch19_k_078}"
+    k "Darling, Tabitha! I'm so glad you're both safe. Not that I ever doubted you.{#ch19_k_078}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay9     image=+929, level=160, dir=1A]
     # コルベール：みなさん、無事でしたか。
     $ show_sprites(("c 1",))
     voice "ch19_c_106"
-    c "Everyone safe? Then everything worked out. Good.{#ch19_c_106}"
+    c "Is everyone all right? I'm so glad things worked out.{#ch19_c_106}"
 
     # [SPRITE   lay9     hide]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
@@ -463,13 +463,13 @@ label ch19_3_scene_765:
     # シエスタ：聞いてくださいよ、サイトさん。
     $ show_sprites(("si 4 angry", "s 2 happy"))
     voice "ch19_si_002"
-    si "Listen, Saito-san. When I came to, I was tied up with rope inside Miss Valliere's chest of drawers.{#ch19_si_002}"
+    si "Listen to this, Saito-san! When I came to, I was tied up inside the wardrobe in Miss Vallière's room!{#ch19_si_002}"
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # シエスタ：わたし、怖くて、怖くて……。
     $ show_sprites(("si 4 sad", "s 2 happy"))
     voice "ch19_si_003"
-    si "I was so scared, so scared… But somehow the rope loosened, and I could run to you.{#ch19_si_003}"
+    si "I was so scared, Saito-san… But somehow the ropes came loose, and I managed to run to you.{#ch19_si_003}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
@@ -493,11 +493,11 @@ label ch19_3_scene_765:
 
     # キュルケ：トリスタニアに向かっていたレコン・キスタの
     voice "ch19_k_080"
-    k "The Reconquista fleet heading for Tristania panicked at the sudden appearance of a mysterious huge fleet and withdrew.{#ch19_k_080}"
+    k "Apparently the Reconquista fleet was on its way to Tristania when a vast, mysterious armada appeared out of nowhere. They panicked and turned back.{#ch19_k_080}"
 
     # キュルケ：あと、市街戦の状況についても同じ。
     voice "ch19_k_081"
-    k "Same for the street fighting. The sudden fleet threw the enemy units occupying the battery posts into disarray, and…{#ch19_k_081}"
+    k "It was much the same in the streets. When word of the fleet reached the enemy troops holding the batteries, they fell into disarray, and…{#ch19_k_081}"
 
     # キュルケ：多少の犠牲は出したけど、
     voice "ch19_k_082"
@@ -541,20 +541,20 @@ label ch19_3_scene_766:
     # シエスタ：なんか変ですね２人とも。
     $ show_sprites(("si 1 sad", "s 2 happy"))
     voice "ch19_si_004"
-    si "Something's odd about you two. I sense a strange atmosphere.{#ch19_si_004}"
+    si "You two are acting a little strange. I can feel it. Something's going on between you.{#ch19_si_004}"
 
     # [SPRITE   lay5     image=+436, level=160, dir=2B]
     # サイト：そ、そんなことはないって！
     $ show_sprites(("si 1 sad", "s 4 happy"))
     voice "ch19_s_329"
-    s "N-No, there's nothing! Right, everyone?{#ch19_s_329}"
+    s "N-No, we're not! Right, everyone?{#ch19_s_329}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：さぁねぇ、どうかしら～。  [voice 3376]
     $ show_sprites(("k 4", "s 4 happy"))
     voice "ch19_k_083"
-    k "Well now, who can say~.{#ch19_k_083}"
+    k "Oh, I wonder…{#ch19_k_083}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     image=+621, level=160, dir=2A]
@@ -566,7 +566,7 @@ label ch19_3_scene_766:
     # シエスタ：まさか、ミス・ヴァリエール……。
     $ show_sprites(("si 1 angry", "t 4"))
     voice "ch19_si_005"
-    si "Don't tell me—Miss Valliere, you kissed Saito-san!?{#ch19_si_005}"
+    si "Wait a minute… Miss Vallière, did you kiss Saito-san?!{#ch19_si_005}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
@@ -584,20 +584,20 @@ label ch19_3_scene_766:
 
     # シエスタ：いいえ、わたしの女のカンが、
     voice "ch19_si_006"
-    si "No. My woman's intuition tells me Saito-san kissed Miss Valliere.{#ch19_si_006}"
+    si "Oh, yes, you did. Call it a woman's intuition, but I know you kissed Miss Vallière, Saito-san.{#ch19_si_006}"
 
     # [SPRITE   lay5     image=+442, level=160, dir=2B]
     # サイト：そ、そんなこと……。  [voice 11993]
     $ show_sprites(("si 1 angry", "s 4 shy"))
     voice "ch19_s_331"
-    s "T-That's…{#ch19_s_331}"
+    s "Th-There's no way…{#ch19_s_331}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：あるはずないでしょ？  [voice 6531]
     $ show_sprites(("si 1 angry", "l 1 shy"))
     voice "ch19_l_270"
-    l "It's impossible, right?{#ch19_l_270}"
+    l "…we'd ever do that, right?{#ch19_l_270}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+494, level=140, dir=1A]
@@ -631,7 +631,7 @@ label ch19_3_scene_766:
     # シエスタ：ミス・ヴァリエール！
     $ show_sprites(("si 1 angry",))
     voice "ch19_si_009"
-    si "Miss Valliere! We formed an alliance, didn't we? No going off on your own!{#ch19_si_009}"
+    si "Miss Vallière! We made a pact, remember? Neither of us was to make a move behind the other's back!{#ch19_si_009}"
 
     # [SPRITE   lay2     image=+527, level=140, dir=2A]
     # シエスタ：裏切ったんですね！
@@ -681,7 +681,7 @@ label ch19_3_scene_767:
     # ルイズ：ちょっと、シエスタ！
     $ show_sprites(("si 1 shy", "l 3 angry"))
     voice "ch19_l_273"
-    l "Just a moment, Siesta! Why are you clinging to Saito?{#ch19_l_273}"
+    l "Hey, Siesta! Why are you snuggling up to Saito?!{#ch19_l_273}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：わ、わたしは心配してくれた
@@ -691,17 +691,17 @@ label ch19_3_scene_767:
 
     # ルイズ：感謝の意を表すると、なんで寄り添うのよ。  [voice 6535]
     voice "ch19_l_274"
-    l "Expressing gratitude means clinging to him?{#ch19_l_274}"
+    l "And you have to snuggle up to him to thank him?{#ch19_l_274}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：なら、言わせていただきますけど、
     $ show_sprites(("si 1 angry", "l 3 angry"))
     voice "ch19_si_013"
-    si "Then let me say this: Miss Valliere is too hard on Saito-san.{#ch19_si_013}"
+    si "Well, if I may say so, Miss Vallière, you're far too hard on Saito-san.{#ch19_si_013}"
 
     # シエスタ：こんな大仕事をしたんです。
     voice "ch19_si_014"
-    si "He did such a big job. You could praise him, couldn't you?{#ch19_si_014}"
+    si "After everything he's done, you could at least give him a little praise!{#ch19_si_014}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：……。  [voice 6536]
@@ -725,7 +725,7 @@ label ch19_3_scene_768:
     # キュルケ：あら、タバサ。
     $ show_sprites(("t 1", "k 1"))
     voice "ch19_k_084"
-    k "Oh, Tabitha. Let's clear out.{#ch19_k_084}"
+    k "Come on, Tabitha. Let's make ourselves scarce.{#ch19_k_084}"
 
     # タバサ：うん。  [voice 15625]
     voice "ch19_t_051"
@@ -738,7 +738,7 @@ label ch19_3_scene_768:
     # オスマン：ミスタ・コルベール。
     $ show_sprites(("o 1", "c 1"))
     voice "ch19_o_016"
-    o "Mr. Colbert. Let's take the prisoners and go outside as well.{#ch19_o_016}"
+    o "Professor Colbert, let's take the prisoners and be on our way as well.{#ch19_o_016}"
 
     # コルベール：はい。  [voice 1166]
     voice "ch19_c_107"
@@ -763,14 +763,14 @@ label ch19_3_scene_768:
     # サイト：ちょ、ちょっと待てよ。
     $ show_sprites(("l 3 angry", "s 4 angry"))
     voice "ch19_s_335"
-    s "W-Wait! Siesta, run away quickly. If you stay here any longer, your life will be in danger!{#ch19_s_335}"
+    s "W-Wait a minute! Siesta, run! Stay here any longer and you might not make it out alive!{#ch19_s_335}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     image=+530, level=160, dir=2A]
     # シエスタ：いいんです。
     $ show_sprites(("l 3 angry", "si 4 shy"))
     voice "ch19_si_015"
-    si "It's fine. I don't know what will happen if I'm with Saito-san, but it's what I wish for!{#ch19_si_015}"
+    si "I don't mind! I don't know what's going to happen, but as long as I'm with you, Saito-san, I couldn't ask for more!{#ch19_si_015}"
 
     # [SPRITE   lay1     image=+372, level=160, dir=3A]
     # ルイズ：分かったわ。
@@ -857,7 +857,7 @@ label ch19_3_scene_768:
     # [LAYER    lay0     hide, reset]
     # サイト：ぎゃー！！！  [voice 11998]
     voice "ch19_s_336"
-    s "Gyaaah!!!{#ch19_s_336}"
+    s "Aaaagh!!!{#ch19_s_336}"
 
     stop se1
     # [BGM      bgm      stop=4000]

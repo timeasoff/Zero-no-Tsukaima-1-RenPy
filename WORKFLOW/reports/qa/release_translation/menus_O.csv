@@ -1,0 +1,59 @@
+﻿file,line,source,event_line,target,source_JA,key,text_RU,tl_JA,EN,RU
+RENPY_GAME\game\chapters\21\script-ch21_1.rpy,514,22,275,772,キュルケのメイドってのは？,How about becoming Kirche's maid?{#ch21_1_c_771_1},"Может, станешь горничной Кирхе?",キュルケのメイドってのは？,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_1.rpy,516,22,276,773,タバサのメイドってのは？,How about becoming Tabitha's maid?{#ch21_1_c_771_2},"Может, станешь горничной Табиты?",タバサのメイドってのは？,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_1.rpy,518,22,277,774,ギーシュのメイドってのは？,How about becoming Guiche's maid?{#ch21_1_c_771_3},"Может, станешь горничной Гиша?",ギーシュのメイドってのは？,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_1.rpy,992,22,508,777,俺が来る前は自分で洗ってたのか？,Did you do it yourself before I came?{#ch21_1_c_776_1},"До того, как я пришёл, ты стирала сама?",俺が来る前は自分で洗ってたのか？,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_1.rpy,994,22,509,778,ルイズって実は洗濯好き？,Does Louise actually like doing laundry?{#ch21_1_c_776_2},Луиза и правда любит стирать?,ルイズって実は洗濯好き？,FIXED,PASS
+RENPY_GAME\game\chapters\21\script-ch21_1.rpy,996,22,510,779,また俺が洗ってもいいのに,I don't mind doing it again{#ch21_1_c_776_3},Я не против снова стирать,また俺が洗ってもいいのに,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,407,22,778,782,何をするつもりなんだよ、キュルケ,"What are you planning, Kirche?{#ch21_2_c_781_1}","Что ты задумала, Кирхе?",何をするつもりなんだよ、キュルケ,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,409,22,779,783,落ち着いてくれよ、ルイズ,"Calm down, Louise{#ch21_2_c_781_2}","Успокойся, Луиза",落ち着いてくれよ、ルイズ,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,411,22,780,784,助けて、タバサ,"Help me, Tabitha{#ch21_2_c_781_3}","Помоги мне, Табита",助けて、タバサ,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,758,22,952,787,胃腸薬ってのは存在するのか？,Do you have anything for an upset stomach here?{#ch21_2_c_786_1},Здесь есть средство от несварения?,胃腸薬ってのは存在するのか？,FIXED,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,760,22,953,788,シエスタの得意分野だな,It's Siesta's specialty{#ch21_2_c_786_2},Это стихия Сиесты,シエスタの得意分野だな,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_2.rpy,762,22,954,789,俺は水着審査がいい,I'd rather judge a swimsuit contest{#ch21_2_c_786_3},Я бы лучше судил конкурс купальников,俺は水着審査がいい,FIXED,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,131,22,1105,792,本命シエスタ,"Siesta, the favorite{#ch21_3_c_791_1}",Сиеста — фаворитка,本命シエスタ,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,133,22,1106,793,大穴ルイズ,"Louise, the dark horse{#ch21_3_c_791_2}",Луиза — тёмная лошадка,大穴ルイズ,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,135,22,1107,794,俺,Me{#ch21_3_c_791_3},Я,俺,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,526,22,1339,801,料理対決について,About the cooking contest{#ch21_3_c_800_1},О кулинарном поединке,料理対決について,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,528,22,1340,802,ルイズの強さについて,About Louise's strength{#ch21_3_c_800_2},О силе Луизы,ルイズの強さについて,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,530,22,1341,803,ワラの柔らかさについて,About how soft the straw is{#ch21_3_c_800_3},О мягкости соломы,ワラの柔らかさについて,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,989,22,1574,1205,姫を国に戻す,Send the princess home{#ch21_3_c_1204_1},Отправить принцессу домой,姫を国に戻す,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,991,22,1575,1206,どこかに逃げる,Run away together{#ch21_3_c_1204_2},Убежать вместе,どこかに逃げる,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,993,22,1576,1207,どっちの国も滅ぼしちゃう,Destroy both countries{#ch21_3_c_1204_3},Уничтожить обе страны,どっちの国も滅ぼしちゃう,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,87,22,1725,1494,じらす,Tease her{#ch21_4_c_1493_1},Подразнить её,じらす,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,89,22,1726,1495,覗き見る,Peek{#ch21_4_c_1493_2},Подсмотреть,覗き見る,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,91,22,1727,1496,すねる,Sulk{#ch21_4_c_1493_3},Обидеться,すねる,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,383,22,1870,1499,よ、喜んで！,Gladly!{#ch21_4_c_1498_1},С удовольствием!,よ、喜んで！,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,385,22,1871,1500,それはちょっと……,"Well, I don't know…{#ch21_4_c_1498_2}","Ну, я не знаю…",それはちょっと……,FIXED,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,387,22,1872,1501,それはそれとして……,That aside…{#ch21_4_c_1498_3},А всё-таки…,それはそれとして……,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,667,22,2034,1504,とても自信あり？,Is it your specialty?{#ch21_4_c_1503_1},Твоё коронное блюдо?,とても自信あり？,FIXED,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,669,22,2035,1505,作ったことないとか？,Never made it?{#ch21_4_c_1503_2},Никогда не готовила?,作ったことないとか？,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,671,22,2036,1506,シチュー知らないとか？,You don't know what stew is?{#ch21_4_c_1503_3},"Не знаешь, что такое суп?",シチュー知らないとか？,FIXED,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,867,22,2141,1509,カエルの黒焼きとか？,Charcoal-grilled frog?{#ch21_4_c_1508_1},Лягушка на углях?,カエルの黒焼きとか？,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,869,22,2142,1510,サラマンダーのタンとか？,Salamander tongue?{#ch21_4_c_1508_2},Язык саламандры?,サラマンダーのタンとか？,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_4.rpy,871,22,2143,1511,聞いたことないな,Never heard of it{#ch21_4_c_1508_3},Не слышал,聞いたことないな,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22.rpy,93,23,83,807,いつものように起こすか,Wake her up as usual{#ch22_1_c_806_1},Разбудить как обычно,いつものように起こすか,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22.rpy,95,23,84,808,ここはシエスタに任せた,Leave it to Siesta{#ch22_1_c_806_2},Поручить Сиесте,ここはシエスタに任せた,PASS,FIXED
+RENPY_GAME\game\chapters\22\script-ch22.rpy,97,23,85,809,新しい方法を試してみよう,Try something new{#ch22_1_c_806_3},Попробовать по-новому,新しい方法を試してみよう,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22.rpy,656,23,362,813,早く食べてみたいなぁ,I can't wait to taste it{#ch22_1_c_812_1},Хочу скорее попробовать,早く食べてみたいなぁ,FIXED,PASS
+RENPY_GAME\game\chapters\22\script-ch22.rpy,658,23,363,814,胃薬ってあったっけ,Do we have anything for an upset stomach?{#ch22_1_c_812_2},У нас есть лекарство для желудка?,胃薬ってあったっけ,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22.rpy,660,23,364,815,あんまり無理しないように,Don't overdo it{#ch22_1_c_812_3},Не перестарайся,あんまり無理しないように,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_2.rpy,721,23,915,820,シエスタも飲んでみなよ,"Why don't you try it too, Siesta?{#ch22_2_c_819_1}","Сиеста, попробуй и ты",シエスタも飲んでみなよ,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22_2.rpy,723,23,916,821,自分で味見ってどうかな？,Why don't you taste it yourself?{#ch22_2_c_819_2},"Может, сама попробуешь?",自分で味見ってどうかな？,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22_2.rpy,725,23,917,822,俺が飲んでやる！,I'll drink it!{#ch22_2_c_819_3},Я выпью!,俺が飲んでやる！,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,120,23,1132,825,うごめく野菜を食べてみる,Try the wriggling vegetables{#ch22_3_c_824_1},Попробовать шевелящиеся овощи,うごめく野菜を食べてみる,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,122,23,1133,826,ハルナに試食をすすめる,Offer it to Haruna{#ch22_3_c_824_2},Предложить Харуне,ハルナに試食をすすめる,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,124,23,1134,827,こわごわつまんでみる,Gingerly pick up a piece{#ch22_3_c_824_3},Осторожно взять кусочек,こわごわつまんでみる,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,385,23,1267,830,ルイズのシチューを食べる,Eat Louise's stew{#ch22_3_c_829_1},Съесть суп Луизы,ルイズのシチューを食べる,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,387,23,1268,831,キュルケに試食をすすめる,Offer it to Kirche{#ch22_3_c_829_2},Предложить Кирхе,キュルケに試食をすすめる,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,389,23,1269,832,味見したか？,Did you taste it?{#ch22_3_c_829_3},Ты пробовала?,味見したか？,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,808,23,1459,835,カレーが食べられるなんて！,I can't believe I get to eat curry!{#ch22_3_c_834_1},Неужели я снова поем карри?!,カレーが食べられるなんて！,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,810,23,1460,836,こんなにうれしい料理が！,What a treat!{#ch22_3_c_834_2},Вот так сюрприз!,こんなにうれしい料理が！,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22_3.rpy,812,23,1461,837,ルイズにも教えてやってくれよ,"Teach Louise, too{#ch22_3_c_834_3}",Научи и Луизу,ルイズにも教えてやってくれよ,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_4.rpy,238,23,1634,840,うまいだろ？,"It's tasty, right?{#ch22_4_c_839_1}","Вкусно, да?",うまいだろ？,PASS,PASS
+RENPY_GAME\game\chapters\22\script-ch22_4.rpy,240,23,1635,841,ガキの頃食ってたよ,I ate these as a kid{#ch22_4_c_839_2},Я ел их в детстве,ガキの頃食ってたよ,FIXED,FIXED
+RENPY_GAME\game\chapters\22\script-ch22_4.rpy,242,23,1636,842,昔は残したりしてたのにな,I used to leave mine untouched{#ch22_4_c_839_3},А раньше я их даже не трогал,昔は残したりしてたのにな,FIXED,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,287,22,1183,1493,タバサの部屋,Tabitha's room{#ch21_3_c_795_1},Комната Табиты,タバサの部屋,PASS,FIXED
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,288,22,1184,1498,中庭,Courtyard,Двор,中庭,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,289,22,1185,1503,ルイズの部屋,Louise's room,Комната Луизы,ルイズの部屋,PASS,PASS
+RENPY_GAME\game\chapters\21\script-ch21_3.rpy,290,22,1186,1508,中庭,Courtyard,Двор,中庭,PASS,PASS

@@ -409,7 +409,7 @@ testsuite qa_routes:
         $ renpy.store.zero_tundele = 127
         $ renpy.store.zero_dele_event = [2, 0, 0, 0, 0, 0]
         run Jump("ch21_3_scene_1204")
-        advance until "Even at night, it's deserted and a little eerie, isn't it?" timeout 60.0
+        advance until "This place is deserted at night. Kind of eerie…" timeout 60.0
         assert eval (renpy.store.zero_tundele_count == 0)
         assert eval (renpy.store.zero_dele_event[0] == 2)
 

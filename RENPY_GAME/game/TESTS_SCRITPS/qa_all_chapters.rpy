@@ -63,7 +63,7 @@ testsuite qa_all_chapters:
         description "Вход в главу 20: реальный run Jump + первая реплика"
         run Language(None)
         run Jump("ch20")
-        advance until "Ah, perfect! Good, great, perfect, Siesta!" timeout 30.0
+        advance until "Oh, that's perfect! Good, great, absolutely perfect, Siesta!" timeout 30.0
 
     testcase ch21_entry:
         description "Вход в главу 21: реальный run Jump + первая реплика"

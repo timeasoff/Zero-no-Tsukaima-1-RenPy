@@ -8,7 +8,7 @@
 
 - нет
 
-## WARNING (304)
+## WARNING (306)
 
 - W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
@@ -137,6 +137,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:437: Wind Break
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:426: Wind Moon Slash
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:431: Wing
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12449: Yeees.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13687: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13693: [Move] Courtyard{#ch21_th_004}
@@ -288,6 +289,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:441: Wind Break
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:430: Wind Moon Slash
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:435: Wing
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12445: Yeees.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13683: [Move] Courtyard{#ch21_th_002}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13689: [Move] Courtyard{#ch21_th_004}
@@ -313,7 +315,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:98: ……… …… …{#dupmerge_0022}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:33179: ………………
 - W2 29 ogg not referenced by any script
-- I1 ch19: 388 script strings > 378 source talk
+- I1 ch22: 540 script strings > 512 source talk
 
 ## INFO (5)
 
@@ -321,5 +323,5 @@
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15812 ogg=15835 missing=0
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1603 rpy=269 strings(strict=17764) tl_old=japanese:18289,russian:18316
+- labels=1603 rpy=269 strings(strict=17772) tl_old=japanese:18298,russian:18325
 

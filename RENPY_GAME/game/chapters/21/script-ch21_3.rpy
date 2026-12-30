@@ -19,14 +19,14 @@ label ch21_3_scene_790:
     # キュルケ：それじゃあ、勝負の段取りはあたしが
     $ show_sprites(("k 1",))
     voice "ch21_k_027"
-    k "Well, I'll handle the arrangements for the contest. Look forward to it.{#ch21_k_027}"
+    k "All right, I'll take care of the arrangements. You've got something to look forward to!{#ch21_k_027}"
 
     # [SPRITE   lay6     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：分かったわ。  [voice 6595]
     $ show_sprites(("l 1", "k 1"))
     voice "ch21_l_056"
-    l "I know.{#ch21_l_056}"
+    l "All right.{#ch21_l_056}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：それじゃあ、シエスタ。
@@ -81,11 +81,11 @@ label ch21_3_scene_791:
     # サイト：なんだよデルフ……。
     $ show_sprites(("d 1 happy", "s 1 sad"))
     voice "ch21_s_098"
-    s "What's that supposed to mean, Derf? Don't act like it's someone else's problem.{#ch21_s_098}"
+    s "Easy for you to say, Derf… You're not the one in trouble.{#ch21_s_098}"
 
     # デルフリンガー：どうしたよ、お手並み拝見と行こうじゃねーか？
     voice "ch21_d_002"
-    d "What's wrong? Let's just watch the show. Still, being popular is a pain, huh.{#ch21_d_002}"
+    d "Oh, come on. Let's see what they can do! It's tough being a ladies' man, eh?{#ch21_d_002}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：俺のせいじゃないだろ？  [voice 12085]
@@ -97,7 +97,7 @@ label ch21_3_scene_791:
     # デルフリンガー：そうかぁ？
     $ show_sprites(("d 1 sad", "s 1"))
     voice "ch21_d_003"
-    d "Is that so? I'd say your wishy-washy attitude is the cause, though…{#ch21_d_003}"
+    d "You sure? Seems to me it's all because you won't make up your mind, partner…{#ch21_d_003}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：しょうがないだろ？
@@ -151,13 +151,13 @@ label ch21_3_scene_792:
 
     # デルフリンガー：ま、順当ってとこだぁな。
     voice "ch21_d_006"
-    d "Yeah, that's the obvious pick. Not much fun in it, though.{#ch21_d_006}"
+    d "Yeah, that's the obvious choice. Not very interesting, though.{#ch21_d_006}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：おいおい、面白みで話すのやめてくれよ。
     $ show_sprites(("d 1", "s 1 sad"))
     voice "ch21_s_104"
-    s "Hey, quit talking about 'fun.' I'm the one who has to eat it, you know. I'd be in trouble if they made something 'interesting.'{#ch21_s_104}"
+    s "Hey, forget about 'interesting'! I'm the one who has to eat it. The last thing I need is an 'interesting' dish!{#ch21_s_104}"
 
     # → next scene 795
     jump ch21_3_scene_795
@@ -205,7 +205,7 @@ label ch21_3_scene_793:
     # デルフリンガー：貴族の娘っ子が優勝するような料理を
     $ show_sprites(("d 1 sad", "s 1"))
     voice "ch21_d_009"
-    d "If a noble girl cooks something good, fine—but if not… What do you think she'll come up with?{#ch21_d_009}"
+    d "If that noble girl cooks something worthy of first prize, great. But if she doesn't… Can you imagine what she might serve you?{#ch21_d_009}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：そ、そうだった……。
@@ -239,7 +239,7 @@ label ch21_3_scene_794:
     # サイト：考えてもみろよ。
     $ show_sprites(("d 1", "s 1 sad"))
     voice "ch21_s_110"
-    s "Think about it. I'm the one eating what they make, right? Siesta's reassuring, sure, but…{#ch21_s_110}"
+    s "Think about it. I'm the one who has to eat all that food! I can trust Siesta's cooking, sure, but…{#ch21_s_110}"
     $ tndl(-30)
 
     # [SPRITE   lay19    image=+946, level=160, dir=1A]
@@ -364,7 +364,7 @@ label ch21_3_scene_800:
     $ play_bgm("t19", fadein=1.0)
     # サイト：ああ、何だか疲れたなぁ。
     voice "ch21_s_112"
-    s "Ah, I'm exhausted. I think I'll sleep great on a straw bed tonight, too.{#ch21_s_112}"
+    s "Man, I'm beat. I could sleep like a log tonight, even on straw.{#ch21_s_112}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -380,7 +380,7 @@ label ch21_3_scene_800:
 
     # サイト：ああ、シエスタの方こそお疲れ。
     voice "ch21_s_113"
-    s "Ah, Siesta, you too. Cleaning and laundry from morning, and on top of that preparing for the cooking contest…{#ch21_s_113}"
+    s "You're the one who's been working hard, Siesta. Cleaning and doing laundry since morning, and getting ready for the cook-off on top of that…{#ch21_s_113}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ホント、平気かい？  [voice 12100]
@@ -398,13 +398,13 @@ label ch21_3_scene_800:
     # サイト：まったく……。
     $ show_sprites(("si 1", "s 1 sad"))
     voice "ch21_s_115"
-    s "Honestly… What are those two thinking?{#ch21_s_115}"
+    s "Honestly… What were they thinking?{#ch21_s_115}"
 
     # [SPRITE   lay2     image=+524, level=160, dir=2A]
     # シエスタ：でも、ちょっと楽しそう。
     $ show_sprites(("si 4 happy", "s 1 sad"))
     voice "ch21_si_054"
-    si "But it's a little fun, isn't it? Perhaps they're worried because I was down?{#ch21_si_054}"
+    si "Still, it does sound like fun. Maybe they noticed how down I was and wanted to cheer me up?{#ch21_si_054}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：強いんだな、シエスタは。  [voice 12102]
@@ -416,7 +416,7 @@ label ch21_3_scene_800:
     # シエスタ：うふふ、わたしだけじゃありません。
     $ show_sprites(("si 1", "s 1"))
     voice "ch21_si_055"
-    si "Heh heh, I'm not the only one. Girls are much stronger than Saito-san thinks, you know?{#ch21_si_055}"
+    si "Hehe, it's not just me, Saito-san. Girls are much stronger than you think, you know.{#ch21_si_055}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：うーん、よく分かんねーよ。  [voice 12103]
@@ -496,7 +496,7 @@ label ch21_3_scene_800:
 
     # シエスタ：……あっ！！
     voice "ch21_si_060"
-    si "…Ah! W-Welcome back, Miss Valliere. Haruna-san…{#ch21_si_060}"
+    si "…Ah! W-Welcome back, Miss Vallière. Haruna-san…{#ch21_si_060}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay2     hide]
@@ -509,7 +509,7 @@ label ch21_3_scene_800:
 
     # ハルナ：シエスタさんひどいです。
     voice "ch21_ha_012"
-    ha "Siesta, that was awful. Sneaking up on Hiraga-kun like that…{#ch21_ha_012}"
+    ha "That's not fair, Siesta. Getting close to Hiraga-kun behind our backs…{#ch21_ha_012}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -542,13 +542,13 @@ label ch21_3_scene_801:
     # サイト：ほ、ほら、料理対決があるだろ！？
     $ show_sprites(("l 1 angry", "s 3"))
     voice "ch21_s_124"
-    s "L-Look, the cooking contest is coming up, right? So we were talking about all sorts—{#ch21_s_124}"
+    s "W-Well, there's that cook-off coming up, right?! That's what we were talking about!{#ch21_s_124}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：ほほー……。
     $ show_sprites(("l 3 angry", "s 3"))
     voice "ch21_l_060"
-    l "Heh heh… You really think that excuse will work?{#ch21_l_060}"
+    l "Oh, really…? You think I'm going to buy that excuse?{#ch21_l_060}"
     $ tndl(30)
 
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -572,7 +572,7 @@ label ch21_3_scene_802:
     # サイト：ほ、ほら、女の子は強いなって話をさ！
     $ show_sprites(("l 1 angry", "s 3"))
     voice "ch21_s_126"
-    s "L-Look, we were talking about how strong girls are! Like Louise and…{#ch21_s_126}"
+    s "W-We were talking about how strong girls are! You, for instance, Louise…{#ch21_s_126}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：わたしが強いですって？
@@ -636,7 +636,7 @@ label ch21_3_scene_804:
     # ルイズ：問答無用よ！  [voice 6602]
 
     voice "ch21_l_063"
-    l "No questions asked!{#ch21_l_063}"
+    l "No excuses!{#ch21_l_063}"
 
     # ハルナ：ルイズさん、懲らしめてください！  [voice 2397]
     voice "ch21_ha_013"
@@ -745,7 +745,7 @@ label ch21_3_scene_805:
     # デルフリンガー：ああ、相棒の巻き添えを食って、
     $ show_sprites(("d 1 sad", "s 1 sad"))
     voice "ch21_d_014"
-    d "Yeah. I got dragged into it as your partner and got kicked out, too.{#ch21_d_014}"
+    d "Yeah. And thanks to you, partner, I got thrown out too.{#ch21_d_014}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：すまん。  [voice 12123]
@@ -798,7 +798,7 @@ label ch21_3_scene_1204:
     # サイト：さすがに夜ともなると、
     $ show_sprites(("s 1",))
     voice "ch21_s_140"
-    s "Even at night, it's deserted and a little eerie, isn't it?{#ch21_s_140}"
+    s "This place is deserted at night. Kind of eerie…{#ch21_s_140}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay19    image=+940, level=160, dir=1A]
@@ -809,7 +809,7 @@ label ch21_3_scene_1204:
 
     # シエスタ：……わたしが敵の陣を説きましょう。
     voice "ch21_si_061"
-    si "…Allow me to dissuade the enemy. If I return to the Empire, everything will be settled.{#ch21_si_061}"
+    si "…I will reason with the enemy. If I return to the Empire, everything will be settled.{#ch21_si_061}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：……あれ？
@@ -823,7 +823,7 @@ label ch21_3_scene_1204:
 
     # シエスタ：……ですが、このままでは王子は王国とお命を
     voice "ch21_si_062"
-    si "…But if we go on like this, the prince will lose both his kingdom and his life!{#ch21_si_062}"
+    si "…But if this goes on, my prince, you will lose both your kingdom and your life!{#ch21_si_062}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay2     hide]
@@ -836,13 +836,13 @@ label ch21_3_scene_1204:
     # シエスタ：王子、いつぞやの求婚をいただいた
     $ show_sprites(("si 1 angry",))
     voice "ch21_si_063"
-    si "Prince, do you remember the night I received your proposal?{#ch21_si_063}"
+    si "Prince, do you remember the night you proposed to me?{#ch21_si_063}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：今宵のように双月の美しい夜でございました。
     $ show_sprites(("si 1",))
     voice "ch21_si_064"
-    si "It was a beautiful twin-moon night, just like tonight. Let me give you my answer now.{#ch21_si_064}"
+    si "The Twin Moons shone as beautifully that night as they do tonight. Now I shall give you my answer.{#ch21_si_064}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -875,7 +875,7 @@ label ch21_3_scene_1204:
     # シエスタ：あは、サイトさんならすぐに分かりますよね。
     $ show_sprites(("si 1 shy", "s 1"))
     voice "ch21_si_067"
-    si "Ah, Saito-san figured it out right away, didn't you. You saw something embarrassing, didn't you~?{#ch21_si_067}"
+    si "Of course you'd recognize those lines right away, Saito-san. How embarrassing, getting caught like that!{#ch21_si_067}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：俺はあんな舞台で芝居するなんて、
@@ -887,7 +887,7 @@ label ch21_3_scene_1204:
     # シエスタ：そうですよねっ！
     $ show_sprites(("si 1 happy", "s 3"))
     voice "ch21_si_068"
-    si "Isn't it! Especially the fear before the curtain rises—{#ch21_si_068}"
+    si "I know! And waiting for the curtain to go up was just terrifying…{#ch21_si_068}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：それは俺だって同じさ。
@@ -899,7 +899,7 @@ label ch21_3_scene_1204:
     # サイト：しかも俺、王子様なんて柄じゃないし。
     $ show_sprites(("si 1 happy", "s 3"))
     voice "ch21_s_146"
-    s "And I'm not exactly prince material. But Siesta's princess suited you perfectly?{#ch21_s_146}"
+    s "Besides, I'm hardly prince material. You made a perfect princess, though, Siesta!{#ch21_s_146}"
 
     # [SPRITE   lay2     image=+497, level=160, dir=1A]
     # シエスタ：そうですか？
@@ -917,7 +917,7 @@ label ch21_3_scene_1204:
     # サイト：あれで全然ダメでした……なんて言ったら、
     $ show_sprites(("si 1 shy", "s 1"))
     voice "ch21_s_148"
-    s "If I'd said it was terrible, Haruna's bag wouldn't have been returned, either.{#ch21_s_148}"
+    s "If the play had been a flop, we probably wouldn't have gotten Haruna's bag back, either.{#ch21_s_148}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：そうですね。
@@ -1107,7 +1107,7 @@ label ch21_3_scene_1207:
     # シエスタ：サイトさんならできます。
     $ show_sprites(("si 1", "s 3 happy"))
     voice "ch21_si_083"
-    si "You could, Saito-san. You can do anything, Saito-san.{#ch21_si_083}"
+    si "You could do it, Saito-san. You're amazing. You can do anything.{#ch21_si_083}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、そうかな……。  [voice 8958]
@@ -1148,7 +1148,7 @@ label ch21_3_scene_1208:
     # シエスタ：今の優しいサイトさんのまま、
     $ show_sprites(("si 1 shy", "s 3 sad"))
     voice "ch21_si_086"
-    si "Stay as kind as you are now, and just grow even stronger, okay? I'll be cheering you on from the shadows, too.{#ch21_si_086}"
+    si "Grow stronger and stronger, Saito-san, but stay as kind as you are now. I'll be rooting for you, even if you don't see me.{#ch21_si_086}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：うん。
@@ -1169,7 +1169,7 @@ label ch21_3_scene_1208:
     # デルフリンガー：へっ……。
     $ show_sprites(("si 1 shy", "d 1 angry", "s 3"))
     voice "ch21_d_018"
-    d "Hah… Just one village girl — handle her with that one arm of yours, I'm telling you. Figure it out yourself.{#ch21_d_018}"
+    d "Hah… Surely you can protect one village girl on your own without my help!{#ch21_d_018}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay5     image=+396, level=157, dir=1A]
@@ -1188,7 +1188,7 @@ label ch21_3_scene_1208:
     # サイト：ははっ、カッコつかないなぁ……。  [voice 8963]
     $ show_sprites(("si 4 happy", "s 3 sad"))
     voice "ch21_s_166"
-    s "Ha ha, I can't keep a cool act, can't I…{#ch21_s_166}"
+    s "Haha… So much for looking cool…{#ch21_s_166}"
 
     # [SPRITE   lay2     image=+489, level=156, dir=1A]
     # シエスタ：それじゃあ、サイトさん。
@@ -1206,7 +1206,7 @@ label ch21_3_scene_1208:
     # シエスタ：はい、王子様。  [voice 14329]
     $ show_sprites(("si 1 happy", "s 1"))
     voice "ch21_si_089"
-    si "Yes, prince.{#ch21_si_089}"
+    si "Yes, my prince.{#ch21_si_089}"
 
     stop se1
     # [BGM      bgm      stop=1000]

@@ -22,7 +22,7 @@ label ch20_scene_769:
     # サイト：いやぁ、完璧！
     $ show_sprites(("si 5 happy", "s 3 happy"))
     voice "ch20_s_001"
-    s "Ah, perfect! Good, great, perfect, Siesta!{#ch20_s_001}"
+    s "Oh, that's perfect! Good, great, absolutely perfect, Siesta!{#ch20_s_001}"
 
     # シエスタ：そ、そうですか……。
     voice "ch20_si_001"
@@ -32,13 +32,13 @@ label ch20_scene_769:
     # サイト：何を言うかっ！
     $ show_sprites(("si 5 happy", "s 1 angry"))
     voice "ch20_s_002"
-    s "Don't say that! This was the most popular uniform in the world I came from!{#ch20_s_002}"
+    s "What are you talking about?! That's the most popular school uniform back in my world!{#ch20_s_002}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：その名も『ブレザー』！！  [voice 7955]
     $ show_sprites(("si 5 happy", "s 1 shy"))
     voice "ch20_s_003"
-    s "And its name is 'Blazer'!!{#ch20_s_003}"
+    s "It's called a blazer!{#ch20_s_003}"
 
     # [SPRITE   lay2     image=+539, level=160, dir=2B]
     # シエスタ：ぶ、ぶれぃざぁ、ですか……。
@@ -64,7 +64,7 @@ label ch20_scene_769:
 
     # サイト：でもシエスタ、その格好よく似合ってるよ。  [voice 7958]
     voice "ch20_s_006"
-    s "But Siesta, it really suits you.{#ch20_s_006}"
+    s "It really suits you, Siesta.{#ch20_s_006}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：いつものメイド服と似ていながらも、
@@ -76,12 +76,12 @@ label ch20_scene_769:
     # シエスタ：ほ、ほんとですかっ？
     $ show_sprites(("si 5 shy", "s 1 happy"))
     voice "ch20_si_004"
-    si "R-Really? Saito-san… I'm happy. Ehehe.{#ch20_si_004}"
+    si "R-Really? Saito-san… I'm so happy. Oh, I'm blushing…{#ch20_si_004}"
 
     # [SPRITE   lay5     image=+398, level=160, dir=1A]
     # サイト：（うわ、ブレザー姿で頬を赤らめてるって……。
     $ show_sprites(("si 5 shy", "s 1 shy"))
-    th "Whoa, blushing in a blazer… That's way too moe.{#ch20_s_008}"
+    th "Whoa, she's blushing in that blazer… That's just too cute!{#ch20_s_008}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -101,7 +101,7 @@ label ch20_scene_769:
 
     # ルイズ：わたしがちょおっと目を離したスキに、
     voice "ch20_l_002"
-    l "While I looked away for just a moment, you dress the maid up in strange clothes and grin like an idiot. You've got some nerve, Saito.{#ch20_l_002}"
+    l "I take my eyes off you for one second and here you are, dressing the maid up in some bizarre outfit and grinning like a fool. You've got nerve, Saito…{#ch20_l_002}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+533, level=160, dir=2B]
@@ -116,7 +116,7 @@ label ch20_scene_769:
     # サイト：あぁっ、シエスタ！
     $ show_sprites(("s 1 sad",))
     voice "ch20_s_010"
-    s "Ah, Siesta! Where are you going in that blazer!{#ch20_s_010}"
+    s "Wait, Siesta! Where are you going with that blazer still on?!{#ch20_s_010}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -142,11 +142,11 @@ label ch20_scene_769:
 
     # ルイズ：まったくあんたって使い魔は、
     voice "ch20_l_005"
-    l "You really are a familiar who ogles maids and Zerbst's daughter and so on…{#ch20_l_005}"
+    l "Honestly, what kind of familiar are you? Why are you always making eyes at the maid or that Zerbst girl?{#ch20_l_005}"
 
     # ルイズ：犬だって３日飼えばご主人様への忠誠を身に
     voice "ch20_l_006"
-    l "Even a dog, if you keep it three days, learns loyalty to its master. You're not even a dog.{#ch20_l_006}"
+    l "Even a dog learns to be loyal to its master in three days. You're worse than a dog!{#ch20_l_006}"
 
     # ルイズ：どうやら、今回は徹底的にしつけを
     voice "ch20_l_007"
@@ -154,11 +154,11 @@ label ch20_scene_769:
 
     # サイト：ひ、ひぃっ！？
     voice "ch20_s_013"
-    s "E-Eep! Mistress is scary! Your beautiful face is ruined!{#ch20_s_013}"
+    s "E-Eek! Mistress, you're scaring me! That look doesn't do your lovely face justice!{#ch20_s_013}"
 
     # ルイズ：おだまり！
     voice "ch20_l_008"
-    l "Silence! It's all Saito's fault to begin with.{#ch20_l_008}"
+    l "Quiet! This is all your fault, Saito!{#ch20_l_008}"
 
     # ルイズ：こうなったら徹底的にお仕置きしてやるわ！
     voice "ch20_l_009"
@@ -170,7 +170,7 @@ label ch20_scene_769:
 
     # ルイズ：そ、そうね。
     voice "ch20_l_010"
-    l "W-Well. How about you wash mistress's back in the bath?{#ch20_l_010}"
+    l "W-Well… How about washing your mistress's back in the bath?{#ch20_l_010}"
 
     # サイト：へっ？  [voice 7966]
     voice "ch20_s_015"
@@ -178,7 +178,7 @@ label ch20_scene_769:
 
     # ルイズ：ど、どう？
     voice "ch20_l_011"
-    l "H-How about it? It's humiliating, isn't it? It's punishment, isn't it?{#ch20_l_011}"
+    l "W-Well? Humiliating, isn't it? Now that's a punishment, right?{#ch20_l_011}"
 
     # サイト：い、いや、少しうれしいかも。  [voice 7967]
     voice "ch20_s_016"
@@ -186,11 +186,11 @@ label ch20_scene_769:
 
     # ルイズ：な、な、なんですって！
     voice "ch20_l_012"
-    l "W-What was that! Treat it as punishment! Be afraid!{#ch20_l_012}"
+    l "Wh-What?! You're supposed to say it's a punishment! You're supposed to be scared!{#ch20_l_012}"
 
     # サイト：は、はい、お仕置きです。
     voice "ch20_s_017"
-    s "Y-Yes, it's punishment. I'm trembling, trembling, trembling.{#ch20_s_017}"
+    s "Y-Yes, it's a punishment. Look, I'm shaking in my boots.{#ch20_s_017}"
 
     # ルイズ：わ、分かったのなら、一緒にお風呂に行くわよ。
     voice "ch20_l_013"
@@ -228,11 +228,11 @@ label ch20_scene_769:
     # ルイズ：ほら、何ブツブツ言っているの？
     $ show_sprites(("l 1 shy", "s 1 sad"))
     voice "ch20_l_014"
-    l "Hey, what are you muttering about? Hurry up, I'll punish you. {#ch20_l_014}"
+    l "Well? What are you muttering about? Come on, it's time for your punishment!{#ch20_l_014}"
 
     # サイト：はーい。  [voice 7970]
     voice "ch20_s_023"
-    s "Yeees."
+    s "Yes, ma'am…{#p1o_11761}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -251,7 +251,7 @@ label ch20_scene_769:
 
     # サイト：しかも、どう見てもスクール水着にしか
     voice "ch20_s_025"
-    s "And no matter how I look at it, it looks like a school swimsuit…{#ch20_s_025}"
+    s "I mean, it looks just like a school swimsuit…{#ch20_s_025}"
 
     # ルイズ：この水着は、ハルナからセンベツで
     voice "ch20_l_015"
@@ -271,7 +271,7 @@ label ch20_scene_769:
 
     # サイト：でも、お風呂に水着で入るのは
     voice "ch20_s_028"
-    s "But I think going into the bath in a swimsuit is a mistake.{#ch20_s_028}"
+    s "Still, I don't think you're supposed to wear a swimsuit in the bath.{#ch20_s_028}"
 
     # [EVENT_CG event    image=+280, level=80]
     $ dissolve_fx("l_swimsuit_sit", type="cg")
@@ -291,17 +291,17 @@ label ch20_scene_769:
 
     # サイト：え？
     voice "ch20_s_030"
-    s "Eh? Here, with this towel, what are you going to…{#ch20_s_030}"
+    s "Huh? What am I supposed to do with this towel…?{#ch20_s_030}"
 
     # [EVENT_CG event    image=+280, level=80]
     $ dissolve_fx("l_swimsuit_sit", type="cg")
     # ルイズ：あぁもうじれったいわね！  [voice 4534]
     voice "ch20_l_019"
-    l "Oh, how slow you are!{#ch20_l_019}"
+    l "Oh, for goodness' sake, do I have to spell it out?!{#ch20_l_019}"
 
     # ルイズ：それでわたしの背中を流しなさいって
     voice "ch20_l_020"
-    l "I'm telling you to wash my back. Ah, but before that…{#ch20_l_020}"
+    l "Wash my back with it, obviously! Oh, but first…{#ch20_l_020}"
 
     # ルイズ：もう一枚タオルがあるでしょ？
     voice "ch20_l_021"
@@ -309,7 +309,7 @@ label ch20_scene_769:
 
     # ルイズ：背中を洗うとき、少し背中を見せるけど、
     voice "ch20_l_022"
-    l "When I wash my back, I'll show a little of it. If you even loosen the blindfold a bit… I'll kill you.{#ch20_l_022}"
+    l "I'll have to uncover my back a little for you to wash it. If you tie that blindfold even a little too loosely… I'll kill you.{#ch20_l_022}"
 
     # サイト：わ、分かったよ……。  [voice 7978]
     voice "ch20_s_031"
@@ -333,17 +333,17 @@ label ch20_scene_769:
 
     # サイト：ふぇーい……。  [voice 7980]
     voice "ch20_s_033"
-    s "Yehehe…{#ch20_s_033}"
+    s "Okaaay…{#ch20_s_033}"
 
     # サイト：（あぁ、前にもさわったことがあるけど、
     th "Ah, I've touched it before, but Louise's back is so smooth…{#ch20_s_034}"
 
     # サイト：（これで目隠しさえされてなけりゃ……。
-    th "If only I weren't blindfolded… No, what am I thinking, me…{#ch20_s_035}"
+    th "If only I didn't have this blindfold on… Wait, what am I thinking?!{#ch20_s_035}"
 
     # サイト：どうっすかご主人様、お背中の方は気持ち
     voice "ch20_s_036"
-    s "How's it going, mistress? Does your back feel good?{#ch20_s_036}"
+    s "How's that, mistress? Does that feel good?{#ch20_s_036}"
 
     # ルイズ：そうねぇ、もうちょっと強くしてもいいわよ。  [voice 4540]
     voice "ch20_l_025"
@@ -351,15 +351,15 @@ label ch20_scene_769:
 
     # サイト：ういー……。  [voice 7982]
     voice "ch20_s_037"
-    s "Ouii…{#ch20_s_037}"
+    s "Sure…{#ch20_s_037}"
 
     # ルイズ：あー、そこそこ……。
     voice "ch20_l_026"
-    l "Ah, there, there… Mm, right there. More, focus on that spot.{#ch20_l_026}"
+    l "Ah, right there… Yes, that's the spot. A little more there.{#ch20_l_026}"
 
     # サイト：うーい。  [voice 7983]
     voice "ch20_s_038"
-    s "Oooi.{#ch20_s_038}"
+    s "Got it.{#ch20_s_038}"
 
     # ルイズ：ふんふんふーん。
     voice "ch20_l_027"
@@ -370,15 +370,15 @@ label ch20_scene_769:
     s "Eh? I'm thinking about nothing in particular… Just a little lightheaded.{#ch20_s_039}"
 
     # サイト：（やばい、蒸気がこもりすぎて、
-    th "Bad. The steam is building up, the temperature is rising. It's like a sauna.{#ch20_s_040}"
+    th "Uh-oh. All this steam's making it hotter and hotter in here. It's like a sauna.{#ch20_s_040}"
 
     # ルイズ：ふふん、負け惜しみは言わなくていいわよ。
     voice "ch20_l_028"
-    l "Hmph, no need for sore-loser talk. Alone with me in the bath, washing my back and all…{#ch20_l_028}"
+    l "Heh, you don't have to put on a brave face. Here you are, alone with me in the bath, washing my back…{#ch20_l_028}"
 
     # ルイズ：なんにも見えないってのはつらいでしょ？
     voice "ch20_l_029"
-    l "Not being able to see a thing is painful, isn't it? Frustrating, isn't it? Honestly, it's torture.{#ch20_l_029}"
+    l "…and you can't see a thing. It's driving you mad, isn't it? So frustrating… Sheer torture, really.{#ch20_l_029}"
 
     # ルイズ：まぁ、それこそが今回のお仕置きの
     voice "ch20_l_030"
@@ -393,7 +393,7 @@ label ch20_scene_769:
 
     # ルイズ：ちょっとサイト、わたしの話聞いてるの？
     voice "ch20_l_032"
-    l "Hey, Saito, are you listening to me? Your hands have been stopped for a while now!{#ch20_l_032}"
+    l "Hey, Saito, are you listening? You stopped scrubbing ages ago!{#ch20_l_032}"
 
     # サイト：あ……ご、ごめん。  [voice 7985]
     voice "ch20_s_042"
@@ -401,7 +401,7 @@ label ch20_scene_769:
 
     # ルイズ：まったく、ちょっとほめたらすぐいい気に
     voice "ch20_l_033"
-    l "Honestly, praise you a little and you get cocky right away. That's Saito for you.{#ch20_l_033}"
+    l "Honestly, Saito… A little praise and it goes straight to your head. Just like you.{#ch20_l_033}"
 
     # null：………。
     th "……… …… …{#ch20_th_001}"
@@ -415,19 +415,19 @@ label ch20_scene_769:
     # ルイズ：あー、気持ちいい。
     $ show_sprites(None)
     voice "ch20_l_034"
-    l "Aah, that feels good. Saito, you're good at washing bodies.{#ch20_l_034}"
+    l "Ah, that feels good. Saito, you're really good at scrubbing my back.{#ch20_l_034}"
 
     # ルイズ：んー、それにしても……。
     voice "ch20_l_035"
-    l "Mm, even so… Haa… It doesn't get big, does it.{#ch20_l_035}"
+    l "Hmm, still… Oh, why am I not growing…?{#ch20_l_035}"
 
     # サイト：な、何がですか！  [voice 7986]
     voice "ch20_s_043"
-    s "W-What is?{#ch20_s_043}"
+    s "Wh-What's not growing?!{#ch20_s_043}"
 
     # ルイズ：な、なんだっていいでしょ。
     voice "ch20_l_036"
-    l "A-Any… No, anything's fine. Your hands stopped!{#ch20_l_036}"
+    l "N-Never mind! You've stopped scrubbing!{#ch20_l_036}"
 
     # サイト：は、はい！  [voice 7987]
     voice "ch20_s_044"
@@ -435,7 +435,7 @@ label ch20_scene_769:
 
     # ルイズ：ちょっとサイト、あんたさっきから様子が
     voice "ch20_l_037"
-    l "Hey, Saito, you've been acting strange for a while now. Did you get heatstroke or something?{#ch20_l_037}"
+    l "Saito, you've been acting strange for a while now. Is the heat getting to you?{#ch20_l_037}"
 
     # サイト：い、いや……そんなことはないです……。  [voice 7988]
     voice "ch20_s_045"
@@ -443,10 +443,10 @@ label ch20_scene_769:
 
     # ルイズ：もうちょっといろんなところが大きくなれば
     voice "ch20_l_038"
-    l "If only more parts of you would get bigger… Saito, your hands stopped again?{#ch20_l_038}"
+    l "If only I could fill out a little more here and there… Saito, have you stopped scrubbing again?{#ch20_l_038}"
 
     # サイト：（もう限界です。
-    th "I'm at my limit. Mommy. I tried my best.{#ch20_s_046}"
+    th "I can't take any more… Mom, I did my best.{#ch20_s_046}"
 
     # [BG       stage    vibrate=14]
     # [EVENT_CG event    vibrate=14]
@@ -462,11 +462,11 @@ label ch20_scene_769:
     # [SPRITE   lay5     hide, reset]
     # サイト：ばた……。  [voice 7989]
     voice "ch20_s_047"
-    s "Bata…{#ch20_s_047}"
+    s "Thud…{#ch20_s_047}"
 
     # ルイズ：きゃ、きゃあぁっ！
     voice "ch20_l_039"
-    l "Kyaa! Saito? What happened to you, you collapsed!{#ch20_l_039}"
+    l "Aah! Saito?! What's wrong?! You just collapsed!{#ch20_l_039}"
 
     # ルイズ：ちょ……サイト！
     voice "ch20_l_040"
@@ -504,19 +504,19 @@ label ch20_scene_770:
     # ハルナ：うん、いつまでもこの学院で……。
     $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch20_ha_001"
-    ha "Yeah. I can't stay at this academy forever… I've been wondering whether it's right to keep relying on Louise and the others.{#ch20_ha_001}"
+    ha "Well, I can't stay here at the academy and rely on Louise-san and the others forever…{#ch20_ha_001}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこといったら、俺なんかルイズに
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch20_s_049"
-    s "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
+    s "Well, by that logic… I've been living off the academy one way or another ever since Louise summoned me.{#p1o_11816}"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
     $ show_sprites(("ha 1 sad", "s 3 sad"))
     voice "ch20_ha_002"
-    ha "Hiraga-kun is Louise's familiar. Of course you're taken care of. But I'm not one, so…{#ch20_ha_002}"
+    ha "But you're Louise-san's familiar, Hiraga-kun. Of course they'd look after you. I'm not, though…{#ch20_ha_002}"
 
     # サイト：そりゃそうなんだけどさ……。
     voice "ch20_s_050"
@@ -524,49 +524,49 @@ label ch20_scene_770:
 
     # サイト：それに、お互いのことを知らない
     voice "ch20_s_051"
-    s "And we're not exactly strangers to each other… So if we worked at the academy, maybe…"
+    s "And we're not exactly strangers… So maybe you could find work at the academy or something…{#p1o_11819}"
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
     $ show_sprites(("ha 1 shy", "s 3 sad"))
     voice "ch20_ha_003"
-    ha "The thing is, Hiraga-kun… I've been scouted."
+    ha "The thing is, Hiraga-kun… I've been scouted.{#p1o_11820}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ス、スカウトって、なんの？  [voice 9193]
     $ show_sprites(("ha 1 shy", "s 3 angry"))
     voice "ch20_s_052"
-    s "S-Scouted for what?"
+    s "S-Scouted for what?{#p1o_11821}"
 
     # ハルナ：劇団よ、劇団。  [voice 1772]
     voice "ch20_ha_004"
-    ha "A theater troupe, a theater troupe."
+    ha "With a troupe. A theater troupe!{#p1o_11822}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：劇団って、あのウェザリーの劇団のこと？  [voice 9194]
     $ show_sprites(("ha 1 shy", "s 3 sad"))
     voice "ch20_s_053"
-    s "A theater troupe? You mean Weatherly's troupe?{#ch20_s_053}"
+    s "A theater troupe? You mean Weatherby's troupe?{#ch20_s_053}"
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：違うの。
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch20_ha_005"
-    ha "No. Someone from another troupe who saw that play liked me and scouted me.{#ch20_ha_005}"
+    ha "No, someone from another troupe saw the play, liked my performance and asked me to join them.{#ch20_ha_005}"
 
     # ハルナ：この際、いい機会だから、その劇団のお世話に
     voice "ch20_ha_006"
-    ha "Now's a good chance, so I was thinking of going along with that troupe.{#ch20_ha_006}"
+    ha "It seemed like a good opportunity, so I thought I'd take them up on it.{#ch20_ha_006}"
 
     # サイト：でもさ、劇団の世話になるってことは、
     voice "ch20_s_054"
-    s "But if you join a troupe, you'll have to go on tours to other towns, won't you?"
+    s "But if you join them, you might end up performing in other towns too, right?{#p1o_11826}"
 
     # [SPRITE   lay7     image=+957, level=160, dir=1A]
     # ハルナ：うん、そうだね。
     $ show_sprites(("ha 1 sad", "s 3 sad"))
     voice "ch20_ha_007"
-    ha "Yeah. I probably won't get to see Hiraga-kun very often anymore."
+    ha "Yeah. I probably won't get to see you as often, Hiraga-kun.{#p1o_11827}"
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
@@ -576,7 +576,7 @@ label ch20_scene_770:
 
     # ハルナ：ひょっとすると、日本へ戻るためのきっかけ
     voice "ch20_ha_009"
-    ha "Maybe I'll even find a clue to get back to Japan.{#ch20_ha_009}"
+    ha "I might even find a clue that'll help us get back to Japan.{#ch20_ha_009}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9196]
@@ -606,19 +606,19 @@ label ch20_scene_770:
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーの協力もあり、
 
-    th "With Weatherly's help, Haruna was completely back to her old self.{#ch20_s_057}"
+    th "With Weatherby's help, Haruna was completely back to her old self.{#ch20_s_057}"
 
     # サイト：（アキナのことはほとんど覚えていないようだ。
-    th "She hardly remembers being Akina at all. I wonder if that's Weatherly's magic too…{#ch20_s_058}"
+    th "She hardly remembers being Akina at all. I wonder if that's Weatherby's magic too…{#ch20_s_058}"
 
     # サイト：（ウェザリーは、レコン・キスタに与したことを
-    th "Weatherly was charged with siding with Reconquista, but…{#ch20_s_059}"
+    th "Weatherby was charged with siding with Reconquista, but…{#ch20_s_059}"
 
     # サイト：（レコン・キスタの情報提供を行うことと、
-    th "For providing information on Reconquista, and through the princess's consideration, she seems to have avoided punishment with just a few months of house arrest.{#ch20_s_060}"
+    th "Between the intelligence she's giving us on the Reconquista and the princess's intervention, it looks like she'll get off with just a few months of house arrest.{#ch20_s_060}"
 
     # サイト：（そんなわけで、学院から春奈が去ったあとは、
-    th "And so, after Haruna left the academy, life at the academy resumed pretty much as before… But…{#ch20_s_061}"
+    th "So after Haruna left, life at the academy went pretty much back to normal. Except…{#ch20_s_061}"
 
     # [BGM      bgm      stop=1000]
 
@@ -656,7 +656,7 @@ label ch20_scene_770:
 
     # ルイズ：使い魔であるからには、
     voice "ch20_l_044"
-    l "As a familiar, the orders of the mistress who summoned you are absolute. So far, so good?{#ch20_l_044}"
+    l "As my familiar, you have to obey the mistress who summoned you. Understood so far?{#ch20_l_044}"
 
     # サイト：まぁ……。  [voice 9201]
     voice "ch20_s_065"
@@ -668,19 +668,19 @@ label ch20_scene_770:
 
     # ルイズ：挙げ句の果てにはシエスタやキュルケと、
     voice "ch20_l_046"
-    l "And on top of that, you flirt with Siesta and Kirche behind my back! You have far too little awareness as a familiar!{#ch20_l_046}"
+    l "To top it all off, you flirt with Siesta and Kirche behind my back! Have you forgotten what it means to be a familiar?!{#ch20_l_046}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：と、いうわけで。
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch20_l_047"
-    l "So, I've decided to re-educate you thoroughly.{#ch20_l_047}"
+    l "So I've decided it's time I taught you some manners. Properly this time.{#ch20_l_047}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：げっ。  [voice 9202]
     $ show_sprites(("l 1", "s 3 angry"))
     voice "ch20_s_066"
-    s "Gulp.{#ch20_s_066}"
+    s "Yikes.{#ch20_s_066}"
 
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：まずは、鎖ね。
@@ -692,7 +692,7 @@ label ch20_scene_770:
     # ルイズ：あと、言っておくけど、返事は『はい』か
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch20_l_049"
-    l "And let me tell you, I only accept 'yes', 'understood', or 'roger' as a reply.{#ch20_l_049}"
+    l "And from now on, the only answers I'll accept are 'yes', 'understood' and 'roger that'.{#ch20_l_049}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：あ、いや……。  [voice 9203]
@@ -722,7 +722,7 @@ label ch20_scene_770:
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：返事は『はい』と『分かりました』と
     voice "ch20_l_050"
-    l "I told you I only accept 'yes', 'understood', or 'roger'. The re-education has already begun!{#ch20_l_050}"
+    l "What did I just say? 'Yes', 'understood' or 'roger that'! Your training's already begun!{#ch20_l_050}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：とほほ……。  [voice 9205]
@@ -757,7 +757,7 @@ label ch20_scene_770:
     # サイト：けれども、男として、ルイズを絶対守って
     $ show_sprites(("l 1", "s 1 angry"))
     voice "ch20_s_072"
-    s "But as a man, I've decided I'll absolutely protect Louise.{#ch20_s_072}"
+    s "But as a man, I want to protect you no matter what, Louise.{#ch20_s_072}"
 
     # [SPRITE   lay1     image=+310, level=160, dir=1A]
     # ルイズ：……！  [voice 4830]
@@ -769,7 +769,7 @@ label ch20_scene_770:
     # サイト：服も洗ってやる、部屋の掃除もしてやる。
     $ show_sprites(("l 1 shy", "s 1 sad"))
     voice "ch20_s_073"
-    s "I'll wash your clothes, clean your room. I don't mind moderate food either. But could you spare me the ropes and chains?{#ch20_s_073}"
+    s "I'll do your laundry and clean your room. I don't even mind plain meals. But can't we skip the ropes and chains?{#ch20_s_073}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……。  [voice 4831]
@@ -821,7 +821,7 @@ label ch20_scene_770:
     # ルイズ：ほら、何ぐずぐずしてるの！
 
     voice "ch20_l_057"
-    l "Come on, stop dawdling! Change your clothes—help me quickly!{#ch20_l_057}"
+    l "What are you waiting for?! I need to change, so hurry up and help me!{#ch20_l_057}"
 
     # サイト：なんだよ、この前まで着替えなんか
     voice "ch20_s_076"
@@ -839,7 +839,7 @@ label ch20_scene_770:
 
     # ルイズ：そうよ、あんたはずーっと、
     voice "ch20_l_060"
-    l "That's right. You're always my familiar.{#ch20_l_060}"
+    l "That's right. You'll always be my familiar.{#ch20_l_060}"
 
     # ルイズ：他の誰がなんて言おうが、わたしだけの……。  [voice 4838]
     voice "ch20_l_061"
@@ -853,11 +853,11 @@ label ch20_scene_770:
     $ dissolve_fx("l_hug", type="cg")
     # ルイズ：なにも言ってない！
     voice "ch20_l_062"
-    l "I said nothing! Now that you've changed, let's go to class at once. Follow me!{#ch20_l_062}"
+    l "I didn't say anything! Now that I'm dressed, we're going straight to class. Come on!{#ch20_l_062}"
 
     # サイト：へいへい、お嬢様。  [voice 9214]
     voice "ch20_s_078"
-    s "Yes, yes, milady.{#ch20_s_078}"
+    s "Yeah, yeah, milady.{#ch20_s_078}"
 
     # ルイズ：ご主人様には『はい』でしょうがっ！  [voice 4840]
     voice "ch20_l_063"
@@ -865,7 +865,7 @@ label ch20_scene_770:
 
     # サイト：はーい。  [voice 9215]
     voice "ch20_s_079"
-    s "Yeees."
+    s "Yeees…{#p1o_11878}"
 
     # [LAYER    white    image=+2, level=0]
 
@@ -880,13 +880,13 @@ label ch20_scene_770:
     # [LAYER    white    hide]
     # サイト：（……こんな感じで、
 
-    th "…And so, our daily life continued like this.{#ch20_s_080}"
+    th "…And that's how life goes on for Louise and me.{#ch20_s_080}"
 
     # サイト：（小さな事件も起きるけど、俺がルイズの
-    th "Small incidents happen, but the hard fact that I'm Louise's familiar doesn't change at all.{#ch20_s_081}"
+    th "Little things happen here and there, but one fact remains beyond dispute. I'm Louise's familiar.{#ch20_s_081}"
 
     # サイト：（結局、今日も俺はルイズの使い魔なのです）
-    th "After all, today too I am Louise's familiar.{#ch20_s_082}"
+    th "And here I am, still Louise's familiar, just like every other day.{#ch20_s_082}"
 
     stop se1
     # [BGM      bgm      stop=1000]
