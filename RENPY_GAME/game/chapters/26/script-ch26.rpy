@@ -40,7 +40,7 @@ label ch26_1_scene_934:
 
     # シエスタ：もう、寝ぼけないでください！
     voice "ch26_si_003"
-    si "Honestly, don't sleep-talk! It's serious!{#ch26_si_003}"
+    si "Oh, snap out of it! Something's wrong!{#ch26_si_003}"
 
     # [LAYER    white    image=+2, level=0]
 
@@ -61,7 +61,7 @@ label ch26_1_scene_934:
 
     # シエスタ：ミス・ヴァリエールがっ！
     voice "ch26_si_004"
-    si "Miss Valliere! Miss Valliere and Miss Tabitha are having a fight…!{#ch26_si_004}"
+    si "Miss Vallière! Miss Vallière and Miss Tabitha are arguing…{#ch26_si_004}"
 
     # サイト：ルイズがタバサと、どうして？  [voice 12518]
     voice "ch26_s_005"
@@ -86,7 +86,7 @@ label ch26_1_scene_934:
     # サイト：まさか、ルイズが……。
     $ show_sprites(("si 2 angry", "s 6 angry"))
     voice "ch26_s_007"
-    s "I can't believe Louise would… Wait, they'll find out we all peeked at the letter!{#ch26_s_007}"
+    s "I can't believe Louise would… Wait, now it's obvious we all peeked at the letter!{#ch26_s_007}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -137,22 +137,22 @@ label ch26_1_scene_934:
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：はぁー、なにやってんだよ。  [voice 12522]
     voice "ch26_s_009"
-    s "Sigh… What is she doing…{#ch26_s_009}"
+    s "Oh, man… What's she doing?{#ch26_s_009}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（でも、ルイズが春奈をかばうようなことを
     $ show_sprites(("k 1 sad", "s 3 sad"))
-    th "But for Louise to say something that sounds like she's protecting Haruna…{#ch26_s_010}"
+    th "But to hear Louise actually stick up for Haruna…{#ch26_s_010}"
 
     # キュルケ：でもタバサは、連れて行くって
     voice "ch26_k_004"
-    k "But Tabitha said she'd take her, didn't she? Well, for Tabitha it is a mission.{#ch26_k_004}"
+    k "But Tabitha said she'd take her anyway… It is her mission, after all.{#ch26_k_004}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：で、それから、ルイズが一方的に
     $ show_sprites(("k 1", "s 3 sad"))
     voice "ch26_k_005"
-    k "And now Louise is shouting one-sidedly, while Tabitha just stays silent.{#ch26_k_005}"
+    k "Ever since, Louise has been yelling at her and Tabitha hasn't said a word.{#ch26_k_005}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：な、なるほどね……。  [voice 12523]
@@ -174,7 +174,7 @@ label ch26_1_scene_934:
 
     # ルイズ：だいたい、任務だかなんだか知らないけれど、
     voice "ch26_l_003"
-    l "Honestly, I don't know what about this 'mission'—but selling a commoner… a friend, is shameful for a noble!{#ch26_l_003}"
+    l "I don't care what your mission is! For a noble to sell out a commoner… a friend… That's disgraceful!{#ch26_l_003}"
 
     # タバサ：……。
     t "…{#ch26_t_003}"
@@ -206,7 +206,7 @@ label ch26_1_scene_934:
     # ルイズ：ちょっと、サイト！
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch26_l_005"
-    l "Hey, Saito! You too—say something to this stubborn Tabitha!{#ch26_l_005}"
+    l "Hey, Saito! Help me talk some sense into Tabitha, will you!?{#ch26_l_005}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：えーっ、俺がー？  [voice 12525]
@@ -245,7 +245,7 @@ label ch26_1_scene_934:
             jump ch26_1_scene_935
         "Calm Louise down{#ch26_1_c_934_2}":
             jump ch26_1_scene_936
-        "Settle both down{#ch26_1_c_934_3}":
+        "Tell them they're both at fault{#ch26_1_c_934_3}":
             jump ch26_1_scene_937
 
 label ch26_1_scene_935:
@@ -336,7 +336,7 @@ label ch26_1_scene_936:
 
     # サイト：ルイズが口にしてる気持ちは、
     voice "ch26_s_024"
-    s "The feelings Louise is expressing are the feelings of all of us…"
+    s "Louise is just saying what we all feel…"
 
     # タバサ：……。
     t "…{#ch26_t_009}"
@@ -375,7 +375,7 @@ label ch26_1_scene_937:
     # サイト：ルイズは一方的に責めすぎだし、
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch26_s_026"
-    s "Louise blames too much, and Tabitha doesn't say what she should. Both are at fault.{#ch26_s_026}"
+    s "Louise, you're too quick to blame her. And Tabitha, you keep quiet when you should speak up. You're both at fault.{#ch26_s_026}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：ぶー。  [voice 6832]
@@ -387,11 +387,11 @@ label ch26_1_scene_937:
     # サイト：でも、タバサ。
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch26_s_027"
-    s "But, Tabitha. Try to understand Louise's feelings, too.{#ch26_s_027}"
+    s "But Tabitha, try to see how Louise feels, too.{#ch26_s_027}"
 
     # サイト：ルイズが口にしてる気持ちは、
     voice "ch26_s_028"
-    s "The feelings Louise is expressing are the feelings of all of us…"
+    s "Louise is just saying what we all feel…"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -573,7 +573,7 @@ label ch26_1_scene_939:
     # サイト：なっ、なんだ！？
     $ show_sprites(("si 2 sad", "s 3 angry"))
     voice "ch26_s_036"
-    s "What!? Is it the bomber at a time like this!?{#ch26_s_036}"
+    s "Wh-What!? The bomber, now of all times!?{#ch26_s_036}"
 
     play sound sfx_0064
     # [BG       stage    vibrate=14]
@@ -638,11 +638,11 @@ label ch26_1_scene_939:
     # ルイズ：な、なにごとなの！？  [voice 6836]
     $ show_sprites(("soldier 1", "l 1 angry"))
     voice "ch26_l_014"
-    l "What's happening!?{#ch26_l_014}"
+    l "Wh-What's happening!?{#ch26_l_014}"
 
     # 味方Ａ：おいっ、お前達！
     voice "ch26_soldier_001"
-    soldier "Hey, you! This place could be caught in fighting any moment!{#ch26_soldier_001}"
+    soldier "Hey, you! You could get caught in the fighting any second now!{#ch26_soldier_001}"
 
     # 味方Ａ：急いで宿の外へ避難するんだ！！  [voice 4247]
     voice "ch26_soldier_002"
@@ -732,7 +732,7 @@ label ch26_1_scene_939:
 
     # シエスタ：はいっ、ミス・ヴァリエール！  [voice 15061]
     voice "ch26_si_014"
-    si "Yes, Miss Valliere!{#ch26_si_014}"
+    si "Yes, Miss Vallière!{#ch26_si_014}"
 
     play sound sfx_0063
     # [BG       stage    vibrate=14]
@@ -768,7 +768,7 @@ label ch26_1_scene_939:
     # サイト：急にどうしたんだよ？  [voice 12554]
     $ show_sprites(("t 1", "s 2 angry"))
     voice "ch26_s_042"
-    s "Why suddenly?{#ch26_s_042}"
+    s "What's wrong all of a sudden?{#ch26_s_042}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
@@ -799,7 +799,7 @@ label ch26_1_scene_939:
 
     # デルフリンガー：了解したぜ、相棒。
     voice "ch26_th_002"
-    th "Understood, partner. I thought I'd end up unable to speak at this rate.{#ch26_th_002}"
+    th "You got it, partner! I was starting to think it'd all be over before I got a word in.{#ch26_th_002}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -842,7 +842,7 @@ label ch26_1_scene_940:
     # サイト：一体何者なのか、どんな組織かもさっぱりだよ。  [voice 12558]
     $ show_sprites(("k 1", "s 2 sad"))
     voice "ch26_s_046"
-    s "Who they are—what organization—I have no idea at all.{#ch26_s_046}"
+    s "I haven't got a clue who they are or what kind of group we're dealing with.{#ch26_s_046}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
@@ -896,7 +896,7 @@ label ch26_1_scene_940:
 
     # ルイズ：許可できないって、わたし達は……。
     voice "ch26_l_021"
-    l "You can't permit us—we're… Oh, there's no time to dawdle here!{#ch26_l_021}"
+    l "What do you mean, you can't let us in? We're… Oh, we don't have time for this!{#ch26_l_021}"
 
     # サイト：よし、ここはひとつ……。  [voice 12561]
     voice "ch26_s_049"
@@ -905,9 +905,9 @@ label ch26_1_scene_940:
     menu:
         "Use force!{#ch26_1_c_940_1}":
             jump ch26_1_scene_941
-        "Leave it to Louise{#ch26_1_c_940_2}":
+        "Louise, you're up!{#ch26_1_c_940_2}":
             jump ch26_1_scene_942
-        "…That's a bribe, isn't it{#ch26_1_c_940_3}":
+        "…Time for a bribe{#ch26_1_c_940_3}":
             jump ch26_1_scene_943
 
 label ch26_1_scene_941:
@@ -964,7 +964,7 @@ label ch26_1_scene_942:
     # サイト：ルイズ、任せた！  [voice 12565]
     $ show_sprites(("l 1 angry", "s 2"))
     voice "ch26_s_053"
-    s "Louise, I'll leave it to you.{#ch26_s_053}"
+    s "Louise, you're up!{#ch26_s_053}"
 
     # [SPRITE   lay1     image=+308, level=155, dir=1A]
     # ルイズ：な、なによ。
@@ -1007,11 +1007,11 @@ label ch26_1_scene_943:
     # サイト：へへへ、まあまあ兵士さん、
     $ show_sprites(("l 1 angry", "s 2 happy"))
     voice "ch26_s_056"
-    s "Heh heh, come now, soldier—have something warm to eat with this.{#ch26_s_056}"
+    s "Heh heh… Here, my good man. Buy yourself a hot meal.{#ch26_s_056}"
 
     # ルイズ：サイトっ！
     voice "ch26_l_026"
-    l "Saito! What are you doing!? They'd never forgive you for that!{#ch26_l_026}"
+    l "Saito! What are you doing!? They won't let us in for that!{#ch26_l_026}"
 
     # [SPRITE   lay5     image=+436, level=156, dir=2B]
     # サイト：えー、だってさぁ。  [voice 12569]
@@ -1025,7 +1025,7 @@ label ch26_1_scene_943:
     # 味方Ａ：貴様達。
     $ show_sprites(("soldier 1 angry",))
     voice "ch26_soldier_007"
-    soldier "You there. What's your purpose? Depending on your answer, I'll arrest you.{#ch26_soldier_007}"
+    soldier "You there! What are you after? Watch what you say or I'll have you arrested.{#ch26_soldier_007}"
 
     # [SPRITE   lay15    hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]

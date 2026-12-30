@@ -31,14 +31,14 @@ testsuite qa_ps2_access:
         assert eval (renpy.get_filename_line()[0].endswith("script-ch20.rpy"))
         run Jump("ch24")
         skip fast until screen "choice" timeout 45.0
-        click "Let Louise wear it"
+        click "Louise, you wear it"
         advance until "Eh? What do you mean, becoming independent?" timeout 45.0
         assert eval (renpy.get_filename_line()[0].endswith("script-ch24.rpy"))
         run Jump("ch28")
         skip fast until screen "choice" timeout 45.0
         click "You don't want to tell me?"
         skip fast until screen "choice" timeout 45.0
-        click "A baking hobby?"
+        click "Have you taken up baking cakes?"
         advance until "Eh? What do you mean, becoming independent?" timeout 45.0
         assert eval (renpy.get_filename_line()[0].endswith("script-ch28_1.rpy"))
         skip fast until "Return to the main menu" timeout 30.0

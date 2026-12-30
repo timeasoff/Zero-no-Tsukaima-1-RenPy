@@ -114,7 +114,7 @@ label ch27_1_scene_972:
     # キュルケ：だって、寝てられないわよ。
     $ show_sprites(("k 1 sad", "l 1"))
     voice "ch27_k_002"
-    k "Well, I can't sleep with this tension continuing…{#ch27_k_002}"
+    k "How can I sleep when we're constantly on edge like this…?{#ch27_k_002}"
 
     # キュルケ：それに、市街戦も続いてるみたいだし……。  [voice 3571]
     voice "ch27_k_003"
@@ -145,15 +145,15 @@ label ch27_1_scene_972:
     # ルイズ：爆弾使いの正体がハルナだったから、
     $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch27_l_002"
-    l "It's complicated—the bomber turned out to be Haruna.{#ch27_l_002}"
+    l "He's torn. The bomber turned out to be Haruna.{#ch27_l_002}"
 
     # サイト：いや、爆弾使いなのは、ウェザリーが植えつけた
     voice "ch27_s_002"
-    s "No. The bomber is the separate personality Akina, planted by Weatherly. Haruna has nothing to do with it.{#ch27_s_002}"
+    s "No. The bomber's Akina, the other personality Weatherby planted in her. Haruna has nothing to do with it.{#ch27_s_002}"
 
     # ルイズ：でも、つかまるのはハルナなのよ。
     voice "ch27_l_003"
-    l "But it's Haruna who'll be captured. Personality doesn't matter.{#ch27_l_003}"
+    l "But Haruna's the one they'll arrest, whichever personality was in control.{#ch27_l_003}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：じゃあ、捕まえないほうが幸せって言うのかよ！  [voice 12716]
@@ -165,11 +165,11 @@ label ch27_1_scene_972:
     # ルイズ：そんなこと言ってない。
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch27_l_004"
-    l "I'm not saying that. At this rate, the Tristain kingdom will be taken by storm.{#ch27_l_004}"
+    l "That's not what I said. At this rate, the Kingdom of Tristain will fall.{#ch27_l_004}"
 
     # ルイズ：絶対、黒幕が絡んでるはずよ。
     voice "ch27_l_005"
-    l "There has to be a mastermind. Weatherly alone couldn't do something this audacious.{#ch27_l_005}"
+    l "There has to be a mastermind. Weatherby alone couldn't do something this audacious.{#ch27_l_005}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：せめて、その黒幕が分かれば……。  [voice 6905]
@@ -190,7 +190,7 @@ label ch27_1_scene_972:
     # ギーシュ：大変だよ、きみ達。  [voice 1532]
     $ show_sprites(("g 1 angry",))
     voice "ch27_g_001"
-    g "It's terrible, you guys.{#ch27_g_001}"
+    g "Everyone, I've got terrible news!{#ch27_g_001}"
 
     # [SPRITE   lay4     x=-96, y=0]
     # [SPRITE   lay3     image=+858, level=160, dir=1A]
@@ -225,21 +225,21 @@ label ch27_1_scene_972:
     # ギーシュ：分からない。
     $ show_sprites(("g 1 sad", "l 1 angry"))
     voice "ch27_g_003"
-    g "I don't know. It's not certain information, but there's also a report that a fleet in the Tristain army defected.{#ch27_g_003}"
+    g "I don't know. There's also an unconfirmed report that one of Tristain's fleets has changed sides.{#ch27_g_003}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：このタイミングで来るってことは……。  [voice 12718]
     $ show_sprites(("g 1 sad", "s 3 angry"))
     voice "ch27_s_005"
-    s "Coming at this timing means…{#ch27_s_005}"
+    s "If they're coming now, that means…{#ch27_s_005}"
 
     menu:
-        "Support for Tristain?{#ch27_1_c_972_1}":
+        "Are they coming to help Tristain?{#ch27_1_c_972_1}":
             jump ch27_1_scene_973
-        "Taking advantage of chaos?{#ch27_1_c_972_2}":
+        "Taking advantage of the chaos in Tristain?{#ch27_1_c_972_2}":
             jump ch27_1_scene_974
-        "Is Reconquista the mastermind?{#ch27_1_c_972_3}":
+        "Is Reconquista behind it all?{#ch27_1_c_972_3}":
             jump ch27_1_scene_975
 
 label ch27_1_scene_973:
@@ -258,7 +258,7 @@ label ch27_1_scene_973:
 
     # サイト：ほら、前に戦争した一件を反省して、
     voice "ch27_s_007"
-    s "Like, regretting the last war and helping us this time… or something?{#ch27_s_007}"
+    s "Maybe they regret going to war with us and want to help this time… or something.{#ch27_s_007}"
 
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -282,7 +282,7 @@ label ch27_1_scene_974:
     # サイト：トリステインの混乱に乗じて攻める気か。  [voice 12721]
     $ show_sprites(("g 1 sad", "s 3 sad"))
     voice "ch27_s_008"
-    s "So they intend to take advantage of Tristain's chaos.{#ch27_s_008}"
+    s "So they're planning to attack while Tristain's in chaos.{#ch27_s_008}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
@@ -300,7 +300,7 @@ label ch27_1_scene_974:
 
     # キュルケ：前に攻めてきたときは、派手に負けて
     voice "ch27_k_006"
-    k "When they attacked before, they lost spectacularly and made fools of themselves in front of neighboring countries. I'm sure they haven't forgotten that grudge.{#ch27_k_006}"
+    k "Last time they attacked, they lost so badly they made fools of themselves in front of all their neighbors. I'm sure they're still bitter about it.{#ch27_k_006}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -326,7 +326,7 @@ label ch27_1_scene_974:
     # ルイズ：えっ、なんのことかしら？
     $ show_sprites(("l 1 happy", "si 2 sad"))
     voice "ch27_l_011"
-    l "Eh? What do you mean? It's nothing, nothing…{#ch27_l_011}"
+    l "Huh? What do you mean? Just a coincidence, that's all…{#ch27_l_011}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -360,7 +360,7 @@ label ch27_1_scene_975:
     # キュルケ：でも、市街戦を行っている敵とレコン・キスタと
     $ show_sprites(("g 1 sad", "k 1"))
     voice "ch27_k_007"
-    k "But at this point, can we really prove that the street-fighting enemy is connected to Reconquista?{#ch27_k_007}"
+    k "But can we prove the forces we're fighting in the city have ties to Reconquista just yet?{#ch27_k_007}"
 
     # [SPRITE   lay4     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -375,11 +375,11 @@ label ch27_1_scene_975:
 
     # サイト：はっきりしてることは？  [voice 12725]
     voice "ch27_s_013"
-    s "Clear what?{#ch27_s_013}"
+    s "What's that?{#ch27_s_013}"
 
     # キュルケ：レコン・キスタが以前、トリステインを
     voice "ch27_k_009"
-    k "Reconquista hasn't forgotten the grudge from when they tried to attack Tristain and failed.{#ch27_k_009}"
+    k "Reconquista must still be bitter about their failed invasion of Tristain.{#ch27_k_009}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -496,7 +496,7 @@ label ch27_1_scene_976:
     # ルイズ：なによ、サイト。
     $ show_sprites(("l 1 angry", "s 3 angry"))
     voice "ch27_l_016"
-    l "What's that, Saito? Don't tell me you think that, because the bomber is using Haruna's body, she can't be fought!?{#ch27_l_016}"
+    l "What's the matter, Saito? Don't tell me you can't fight the bomber just because she's using Haruna's body!{#ch27_l_016}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……。  [voice 12731]
@@ -507,7 +507,7 @@ label ch27_1_scene_976:
     menu:
         "Better to leave it to Tabitha{#ch27_1_c_976_1}":
             jump ch27_1_scene_977
-        "Worried about after the fight{#ch27_1_c_976_2}":
+        "I'm worried about what happens if we win{#ch27_1_c_976_2}":
             jump ch27_1_scene_978
         "Worried about everyone{#ch27_1_c_976_3}":
             jump ch27_1_scene_979
@@ -559,13 +559,13 @@ label ch27_1_scene_977:
     # サイト：さすが、キュルケ。
     $ show_sprites(("k 1", "s 3 happy"))
     voice "ch27_s_023"
-    s "As expected of Kirche. Quite the confidence…{#ch27_s_023}"
+    s "That's Kirche for you. You sure are confident…{#ch27_s_023}"
 
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：ンフフ、そんなに誉めないでよ、ダーリン。  [voice 3583]
     $ show_sprites(("k 1 happy", "s 3 happy"))
     voice "ch27_k_015"
-    k "Nn fu fu, don't praise me so much, darling.{#ch27_k_015}"
+    k "Hehe, you're too kind, darling.{#ch27_k_015}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -645,7 +645,7 @@ label ch27_1_scene_979:
     # キュルケ：ルイズのことならいざ知らず、
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch27_k_018"
-    k "If it were Louise, I'd understand—but I'm not so immature that darling needs to worry about me.{#ch27_k_018}"
+    k "I can see why you'd worry about Louise, darling, but I can take care of myself.{#ch27_k_018}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……。  [voice 6920]
@@ -659,7 +659,7 @@ label ch27_1_scene_979:
 
     # ルイズ：事実と違うことで中傷されても、
     voice "ch27_l_022"
-    l "Not getting angry at slander that isn't true—that's what makes a true lady.{#ch27_l_022}"
+    l "A true lady doesn't lose her temper over baseless accusations.{#ch27_l_022}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ルイズ……。
@@ -682,7 +682,7 @@ label ch27_1_scene_979:
 
     # ルイズ：じゃあ、あんたに何かあったときは、
     voice "ch27_l_024"
-    l "Then, if something happens to you, I suppose I'll just let you die and watch.{#ch27_l_024}"
+    l "Then if anything happens to you, I guess I'll just stand by and watch you die.{#ch27_l_024}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -814,7 +814,7 @@ label ch27_1_scene_981:
     # サイト：何って……。
     $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch27_s_040"
-    s "What do you mean, what—you'll use Void on the air fleet, like last time, right?{#ch27_s_040}"
+    s "What do you mean? You're going to use Void magic against the air fleet like last time, right?{#ch27_s_040}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：んー……。
@@ -844,10 +844,10 @@ label ch27_1_scene_981:
 
     # ルイズ：生返事しない。  [voice 6931]
     voice "ch27_l_032"
-    l "Don't answer absentmindedly.{#ch27_l_032}"
+    l "Pay attention when I'm talking to you.{#ch27_l_032}"
 
     # サイト：（そうは言っても、ここで虚無の魔法を
-    th "Even so—if I used Void magic here, the damage would be incredible…{#ch27_s_043}"
+    th "Still… If she uses Void magic here, who knows how much damage she'll do…{#ch27_s_043}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -862,11 +862,11 @@ label ch27_1_scene_981:
 
     # アンリエッタ：いいのよ、ルイズ・フランソワーズ。
     voice "ch27_h_001"
-    h "It's fine, Louise Francoise. Don't be so formal.{#ch27_h_001}"
+    h "It's fine, Louise Françoise. Don't be so formal.{#ch27_h_001}"
 
     # アンリエッタ：この様な状況。
     voice "ch27_h_002"
-    h "In a situation like this, sticking to etiquette only makes the damage grow.{#ch27_h_002}"
+    h "At a time like this, standing on ceremony will only make things worse.{#ch27_h_002}"
 
     # [EVENT_CG event    image=+207, level=80]
     $ dissolve_fx("h_l_audience_2", type="cg")
@@ -895,7 +895,7 @@ label ch27_1_scene_981:
     h "…{#ch27_h_004}"
 
     # サイト：（お姫さま、ダメだって言ってくれ。
-    s "Princess, tell me it's no. Using Void on the capital is madness…{#ch27_s_045}"
+    th "Please say no, Princess. Using Void magic on the capital is madness…{#ch27_s_045}"
 
     # アンリエッタ：そうですね……。  [voice 677]
     voice "ch27_h_005"
@@ -924,7 +924,7 @@ label ch27_1_scene_981:
 
     # サイト：そんなこと言ったってだなっ！！  [voice 12755]
     voice "ch27_s_047"
-    s "Even if you say that—!!{#ch27_s_047}"
+    s "But I can't just—!!{#ch27_s_047}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -932,7 +932,7 @@ label ch27_1_scene_981:
     # アンリエッタ：まあ……。
     $ show_sprites(("h 4 sad",))
     voice "ch27_h_006"
-    h "Well… Darling familiar, are you against using Void magic?{#ch27_h_006}"
+    h "Oh… Are you against using Void magic, familiar?{#ch27_h_006}"
 
     # [SPRITE   lay8     x=-96, y=0]
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
@@ -942,11 +942,11 @@ label ch27_1_scene_981:
     s "T-That is…{#ch27_s_048}"
 
     menu:
-        "I'm against it!{#ch27_1_c_981_1}":
+        "I'm absolutely against it!{#ch27_1_c_981_1}":
             jump ch27_1_scene_982
         "If the princess allows…{#ch27_1_c_981_2}":
             jump ch27_1_scene_983
-        "The place is the problem{#ch27_1_c_981_3}":
+        "It's where she'll use it that worries me{#ch27_1_c_981_3}":
             jump ch27_1_scene_984
 
 label ch27_1_scene_982:
@@ -972,11 +972,11 @@ label ch27_1_scene_982:
 
     # サイト：そんなの当たり前だろっ！！
     voice "ch27_s_050"
-    s "Of course it's obvious! Do you have any idea how powerful your Void magic is!?{#ch27_s_050}"
+    s "Isn't it obvious!? Do you have any idea how powerful your Void magic is!?{#ch27_s_050}"
 
     # サイト：目的の戦艦１隻落とすつもりで放ったのに、
     voice "ch27_s_051"
-    s "I aimed at a single battleship, but it burned the whole fleet!!{#ch27_s_051}"
+    s "You were only trying to bring down one battleship, and you set the whole fleet on fire!!{#ch27_s_051}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：分かってるわよ……。
@@ -1023,7 +1023,7 @@ label ch27_1_scene_983:
     # ルイズ：でも、本当は文句ありますって感じの
     $ show_sprites(("l 1 sad", "s 1 sad"))
     voice "ch27_l_040"
-    l "But you're really against it, aren't you? You're making that face.{#ch27_l_040}"
+    l "You've still got objections written all over your face, though, haven't you?{#ch27_l_040}"
 
     # サイト：そりゃ、あるに決まってんだろ？
     voice "ch27_s_055"
@@ -1078,17 +1078,17 @@ label ch27_1_scene_984:
 
     # サイト：本気で言ってんのか？
     voice "ch27_s_058"
-    s "Are you serious? Using it in the capital is problematic any way you look at it!{#ch27_s_058}"
+    s "Are you serious? How can using it in the capital possibly be a good idea!?{#ch27_s_058}"
 
     # サイト：お前、トリスタニアの都を消し去る
     voice "ch27_s_059"
-    s "Do you intend to erase the Tristain capital?{#ch27_s_059}"
+    s "Are you trying to wipe Tristania off the map?{#ch27_s_059}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：サイトこそ、なに言ってんのよ？
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "ch27_l_043"
-    l "What are you talking about, Saito? I have no intention of erasing the princess's capital!{#ch27_l_043}"
+    l "What are you talking about, Saito? Why would I want to wipe out the princess's capital?{#ch27_l_043}"
 
     # サイト：だとしたら、虚無の魔法の威力を
     voice "ch27_s_060"

@@ -30,11 +30,11 @@ label ch26_5_scene_1219:
 
     # サイト：でも、どうしたんだろ？
     voice "ch26_s_199"
-    s "But what's wrong? She keeps looking down… Now I'm curious…{#ch26_s_199}"
+    s "But what's wrong? She's been hanging her head the whole time… I'm starting to worry…{#ch26_s_199}"
 
     # サイト：おーい、タバサー。  [voice 9019]
     voice "ch26_s_200"
-    s "Hey there, Tabitha~."
+    s "Hey, Tabitha!{#p1p_14485}"
 
     # [LAYER    lay0     x=-96, y=0]
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
@@ -60,7 +60,7 @@ label ch26_5_scene_1219:
     # サイト：ずっとうつむいたりなんかして？  [voice 9021]
     $ show_sprites(("s 1 sad",))
     voice "ch26_s_202"
-    s "You keep looking down like that?{#ch26_s_202}"
+    s "Why the long face?{#ch26_s_202}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [LAYER    lay0     image=+627, level=160, dir=2A]
@@ -78,7 +78,7 @@ label ch26_5_scene_1219:
     menu:
         "About me?{#ch26_5_c_1219_1}":
             jump ch26_5_scene_1220
-        "About shielding you?{#ch26_5_c_1219_2}":
+        "About you shielding me?{#ch26_5_c_1219_2}":
             jump ch26_5_scene_1221
         "About Haruna?{#ch26_5_c_1219_3}":
             jump ch26_5_scene_1222
@@ -126,7 +126,7 @@ label ch26_5_scene_1221:
     # サイト：俺をかばっちゃったこと？  [voice 9025]
     $ show_sprites(("t 4 sad", "s 3 sad"))
     voice "ch26_s_206"
-    s "About how I shielded you?{#ch26_s_206}"
+    s "About how you shielded me?{#ch26_s_206}"
 
     # [LAYER    lay0     image=+629, level=160, dir=2A]
     # タバサ：うん。  [voice 15389]
@@ -155,7 +155,7 @@ label ch26_5_scene_1221:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちょっと複雑な気分……）
     $ show_sprites(("t 4", "s 1 sad"))
-    th "A complicated feeling…{#ch26_s_209}"
+    th "I'm not sure how I feel about that…{#ch26_s_209}"
 
     # タバサ：でも……。  [voice 15391]
     voice "ch26_t_065"
@@ -224,11 +224,11 @@ label ch26_5_scene_1223:
 
     # タバサ：失敗。  [voice 15395]
     voice "ch26_t_069"
-    t "Failure.{#ch26_t_069}"
+    t "My mistake.{#ch26_t_069}"
 
     # サイト：んー、要は冷静になる前に
     voice "ch26_s_214"
-    s "Hmm—so you mean your body moved before you could calm down, basically?{#ch26_s_214}"
+    s "So you acted on instinct before you had a chance to think it through?{#ch26_s_214}"
 
     # タバサ：そうみたい。
     voice "ch26_t_070"
@@ -238,7 +238,7 @@ label ch26_5_scene_1223:
     # サイト：ハハハ……。
     $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch26_s_215"
-    s "Ha ha ha… Well then, if something like that happens again, you can just let me get hit, okay?{#ch26_s_215}"
+    s "Haha… Well, next time that happens, you can just leave me to die, okay?{#ch26_s_215}"
 
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：駄目。
@@ -258,7 +258,7 @@ label ch26_5_scene_1223:
     # サイト：あ、信用してないだろ？
     $ show_sprites(("t 1", "s 3 angry"))
     voice "ch26_s_217"
-    s "Ah—you don't believe me, do you? I'm tougher than Tabitha thinks!{#ch26_s_217}"
+    s "Oh, you don't believe me? I'm tougher than you think, Tabitha!{#ch26_s_217}"
 
     # サイト：（いつもルイズにおしおきされてるしな……）
     th "I do get punished by Louise all the time, after all…{#ch26_s_218}"
@@ -277,7 +277,7 @@ label ch26_5_scene_1223:
     # サイト：そんな顔しないでくれよー。
     $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch26_s_220"
-    s "Don't make that face. I was more upset that you got burned than that I was safe.{#ch26_s_220}"
+    s "Don't look at me like that. I couldn't even be glad I'd made it out in one piece, knowing how badly you'd been burned.{#ch26_s_220}"
 
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：……うん。  [voice 15398]
@@ -299,7 +299,7 @@ label ch26_5_scene_1223:
     # サイト：あっ、さては守る自信がないな？  [voice 9039]
     $ show_sprites(("t 1 sad", "s 1 happy"))
     voice "ch26_s_222"
-    s "Oh—so you're not sure you can protect me, are you?{#ch26_s_222}"
+    s "Oh, I get it. You're not sure you can keep that promise, are you?{#ch26_s_222}"
 
     # タバサ：……。
     t "…{#ch26_t_076}"
@@ -333,14 +333,14 @@ label ch26_5_scene_1223:
 
     # サイト：お互いの小指と小指を絡めて……。  [voice 9042]
     voice "ch26_s_225"
-    s "Hooking little fingers together…{#ch26_s_225}"
+    s "We hook our little fingers together…{#ch26_s_225}"
 
     # タバサ：……。
     t "…{#ch26_t_079}"
 
     # サイト：唄の節に合わせて約束を交わすんだ。  [voice 9043]
     voice "ch26_s_226"
-    s "…and sealing the promise to the rhyme.{#ch26_s_226}"
+    s "…and make a promise as we sing a little rhyme.{#ch26_s_226}"
 
     # タバサ：つまり……契約？  [voice 15401]
     voice "ch26_t_080"
@@ -352,7 +352,7 @@ label ch26_5_scene_1223:
 
     # サイト：ゆーびりきげんまん。
     voice "ch26_s_228"
-    s "Yubi-piki, genman. If you lie—too bad! And I'll cut your finger off!{#ch26_s_228}"
+    s "Pinky swear, pinky swear, tell a lie? Don't you dare! There, it's a promise!{#ch26_s_228}"
 
     # [EVENT_CG event    image=+239, level=80]
     $ dissolve_fx("t_promise_2", type="cg")

@@ -8,11 +8,12 @@
 
 - нет
 
-## WARNING (306)
+## WARNING (320)
 
 - W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12630: A theater troupe, a theater troupe.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:344: Accuracy
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:162: Advance dialogue and activate interface.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:168: Advance dialogue without making choices.
@@ -30,6 +31,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:297: Battle Preparation
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:474: Bread
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17199: But I'm looking forward to it. I get to see all sorts of towns in this
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:252: Calibration
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:105: Chapter Eight: 'Haruna's Secret'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:129: Chapter Eight: 'Magic Potion'
@@ -74,7 +76,9 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:401: Heal
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:483: Herb
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:409: Heroism
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17679: Hey there, Tabitha~.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:207: Hide user interface.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17178: Hiraga-kun is Louise-san's familiar. Of course you're taken care of. B
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:386: Increases accuracy of 1 ally
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:398: Increases attack power of 1 ally
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:395: Increases defense of 1 ally
@@ -88,6 +92,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:349: Magic
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:406: Magic Arrow
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:562: Magic type
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17202: Maybe I'll even find a clue to get back to Japan.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:412: Meteor
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:270: Music
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
@@ -105,6 +110,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:240: Right Bumper
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:198: Roll back to earlier story point.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:204: Roll forward to later story point.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:8430: S-Scouted for what?
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:321: Select a character to view information
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:120: Side Story: 'Charmed Princess'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:144: Side Story: 'Genuine Feelings'
@@ -123,6 +129,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:42: The Familiar of Zero
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:51: The Pentagon that governs the five powers
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:358: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12626: The thing is, Hiraga-kun… I've been scouted.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:192: Toggle skip mode.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:66: Tristain Royal Palace
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:283: Tsun
@@ -165,6 +172,7 @@
 - W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12626: A theater troupe, a theater troupe.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:346: Accuracy
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:155: Advance dialogue and activate interface.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:161: Advance dialogue without making choices.
@@ -182,6 +190,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:299: Battle Preparation
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:478: Bread
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17195: But I'm looking forward to it. I get to see all sorts of towns in this
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:245: Calibration
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:105: Chapter Eight: 'Haruna's Secret'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:129: Chapter Eight: 'Magic Potion'
@@ -226,7 +235,9 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:405: Heal
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:487: Herb
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:410: Heroism
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17675: Hey there, Tabitha~.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:200: Hide user interface.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17174: Hiraga-kun is Louise-san's familiar. Of course you're taken care of. B
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:390: Increases accuracy of 1 ally
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:396: Increases attack power of 1 ally
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:402: Increases defense of 1 ally
@@ -240,6 +251,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:351: Magic
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:419: Magic Arrow
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:566: Magic type
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17198: Maybe I'll even find a clue to get back to Japan.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:413: Meteor
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:263: Music
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière
@@ -257,6 +269,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:233: Right Bumper
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:191: Roll back to earlier story point.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:197: Roll forward to later story point.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:8426: S-Scouted for what?
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:323: Select a character to view information
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:120: Side Story: 'Charmed Princess'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:144: Side Story: 'Genuine Feelings'
@@ -275,6 +288,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:42: The Familiar of Zero
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:51: The Pentagon that governs the five powers
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:361: The magician who summoned Saito.\nAlthough she can use Void magic,\nit
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12622: The thing is, Hiraga-kun… I've been scouted.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:185: Toggle skip mode.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:66: Tristain Royal Palace
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:285: Tsun
@@ -315,7 +329,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:98: ……… …… …{#dupmerge_0022}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:33179: ………………
 - W2 29 ogg not referenced by any script
-- I1 ch22: 540 script strings > 512 source talk
+- I1 ch28: 213 script strings > 206 source talk
 
 ## INFO (5)
 
@@ -323,5 +337,5 @@
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15812 ogg=15835 missing=0
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1603 rpy=269 strings(strict=17772) tl_old=japanese:18298,russian:18325
+- labels=1603 rpy=269 strings(strict=17787) tl_old=japanese:18320,russian:18347
 

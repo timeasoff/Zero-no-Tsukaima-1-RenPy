@@ -63,5 +63,5 @@ testsuite qa_ps2_limits:
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)
         $ store.ch25_2_map922_seen = set(['ch25_4_scene_1513', 'ch25_4_scene_1518', 'ch25_4_scene_1523', 'ch25_4_scene_1528'])
         run Jump("ch25_2_map922")
-        advance until "Heh heh. You both seem to be enjoying yourselves, darling and Tabitha." timeout 20.0
+        advance until "Hehe. My darling and Tabitha seem to be having quite a time together." timeout 20.0
         assert eval (renpy.call_stack_depth() == store.qa_limit_depth)

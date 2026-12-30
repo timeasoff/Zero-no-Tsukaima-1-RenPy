@@ -211,11 +211,11 @@ testsuite qa_i18n_dialog_russian_ch26:
         advance until "Ммм…" timeout 60.0
         assert "Ммм…"
     testcase d_0034:
-        description "chapters/26/script-ch26_3.rpy:29 Простите."
+        description "chapters/26/script-ch26_3.rpy:29 Прости."
         $ qa_reset_state()
         run Jump("ch26_3_scene_955")
-        advance until "Простите." timeout 60.0
-        assert "Простите."
+        advance until "Прости." timeout 60.0
+        assert "Прости."
     testcase d_0035:
         description "chapters/26/script-ch26_3.rpy:46 …"
         $ qa_reset_state()

@@ -38,7 +38,7 @@ label ch24_1_scene_894:
     # サイト：今日はシエスタにプレゼントを
     $ show_sprites(("si 1", "s 3 happy"))
     voice "ch24_s_003"
-    s "Today I brought a present for Siesta!{#ch24_s_003}"
+    s "I brought you a present today, Siesta!{#ch24_s_003}"
 
     # [SPRITE   lay2     image=+530, level=160, dir=2A]
     # シエスタ：えっ、わたしにですか？  [voice 14151]
@@ -75,7 +75,7 @@ label ch24_1_scene_894:
     # シエスタ：これは……水兵さんの……服？  [voice 14154]
     $ show_sprites(("si 1", "s 3 happy"))
     voice "ch24_si_005"
-    si "This is… a sailor's… clothes?{#ch24_si_005}"
+    si "Is this… a sailor's uniform?{#ch24_si_005}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：正解！  [voice 7995]
@@ -87,7 +87,7 @@ label ch24_1_scene_894:
     # サイト：これはセーラー服といって、日本ではシエスタ
     $ show_sprites(("si 1", "s 1 happy"))
     voice "ch24_s_007"
-    s "It's called a sailor uniform. In Japan, cute girls like Siesta wear it to study!{#ch24_s_007}"
+    s "It's called a sailor uniform. In Japan, cute girls like you wear this to school, Siesta!{#ch24_s_007}"
 
     # シエスタ：お勉強……つまり、学生さんが
     voice "ch24_si_006"
@@ -97,7 +97,7 @@ label ch24_1_scene_894:
     # サイト：そうさっ！
     $ show_sprites(("si 1", "s 3 happy"))
     voice "ch24_s_008"
-    s "That's right! So I want Siesta to wear it, too!{#ch24_s_008}"
+    s "That's right! And I'd love to see you in it, too!{#ch24_s_008}"
 
     # [SPRITE   lay2     image=+522, level=160, dir=2A]
     # シエスタ：いいんですか？  [voice 14156]
@@ -109,7 +109,7 @@ label ch24_1_scene_894:
     # サイト：いいのいいの。
     $ show_sprites(("si 4", "s 1"))
     voice "ch24_s_009"
-    s "Of course it is. More importantly, will you put it on right now?{#ch24_s_009}"
+    s "Of course! Could you try it on right now?{#ch24_s_009}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：ええっ！？
@@ -127,7 +127,7 @@ label ch24_1_scene_894:
     # シエスタ：き、期待されちゃいましたね。
     $ show_sprites(("si 1 sad", "s 1 happy"))
     voice "ch24_si_009"
-    si "W-Well, you've made me curious. Wait a moment, I'll change right away…{#ch24_si_009}"
+    si "Y-You're really looking forward to this, aren't you? Wait just a moment. I'll go and change…{#ch24_si_009}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     x=64, y=0]
@@ -159,7 +159,7 @@ label ch24_1_scene_894:
 
     # シエスタ：さ、サイトさんったら、声が大きいですよぉ。  [voice 14161]
     voice "ch24_si_012"
-    si "My, Saito-san, your voice is so loud.{#ch24_si_012}"
+    si "S-Saito-san, keep your voice down!{#ch24_si_012}"
 
     # サイト：ううっ……ぐすっ……。
     voice "ch24_s_013"
@@ -173,11 +173,11 @@ label ch24_1_scene_894:
 
     # サイト：いやあ、シエスタの姿があまりにも眩しくてっ！
     voice "ch24_s_014"
-    s "No, it's just—seeing you like this is so dazzling! Japan came rushing back to me.{#ch24_s_014}"
+    s "It's just… you look so dazzling! It brought back all these memories of Japan.{#ch24_s_014}"
 
     # サイト：ああっ、ハルケギニアを照らす日の光が
     voice "ch24_s_015"
-    s "Ah! I've never felt the light of Halkeginia shine this brightly before!!{#ch24_s_015}"
+    s "Ah! The sun over Halkeginia has never seemed so bright!!{#ch24_s_015}"
 
     # [EVENT_CG event    image=+283, level=80]
     $ dissolve_fx("si_sailor", type="cg")
@@ -191,7 +191,7 @@ label ch24_1_scene_894:
 
     # シエスタ：ほ、ほんとですか？
     voice "ch24_si_015"
-    si "R-Really? It's the first time I've worn something so… revealing, and I'm a bit embarrassed…{#ch24_si_015}"
+    si "R-Really? I've never worn anything that shows my tummy before. It's a little embarrassing…{#ch24_si_015}"
 
     # サイト：い、いやいや、それがまたいいんだよぉ……。  [voice 8005]
     voice "ch24_s_017"
@@ -232,7 +232,7 @@ label ch24_1_scene_894:
 
     # ルイズ：シエスタになんて格好させてるのよっ！！
     voice "ch24_l_002"
-    l "What are you making Siesta wear!? Honestly, have you no shame as a person!?{#ch24_l_002}"
+    l "What on earth did you make Siesta put on!? Have you no shame!?{#ch24_l_002}"
 
     # サイト：ぐふっ……。
     voice "ch24_s_019"
@@ -247,11 +247,11 @@ label ch24_1_scene_894:
     # シエスタ：サ、サイトさんっ！！
 
     voice "ch24_si_016"
-    si "S-Saito-san!! Pull yourself together!!{#ch24_si_016}"
+    si "S-Saito-san!! Stay with me!!{#ch24_si_016}"
 
     # ルイズ：ほっときなさいよっ、こんなバカっ！！
     voice "ch24_l_003"
-    l "Leave him be, he's an idiot!! Siesta, take that off at once, too!!{#ch24_l_003}"
+    l "Forget that idiot! And you, Siesta, take that off at once!!{#ch24_l_003}"
 
     # シエスタ：ええっ、でもこれはサイトさんがせっかく
     voice "ch24_si_017"
@@ -259,12 +259,12 @@ label ch24_1_scene_894:
 
     # ルイズ：当然、この服も没収！  [voice 4560]
     voice "ch24_l_004"
-    l "Then that, too, is confiscated!{#ch24_l_004}"
+    l "Naturally, I'm confiscating this, too!{#ch24_l_004}"
 
     menu:
-        "Let Louise wear it{#ch24_1_c_894_1}":
+        "Louise, you wear it{#ch24_1_c_894_1}":
             jump ch24_1_scene_895
-        "Stay silent{#ch24_1_c_894_2}":
+        "Keep quiet to save my manhood{#ch24_1_c_894_2}":
             jump ch24_1_scene_896
         "I'll wear it myself!{#ch24_1_c_894_3}":
             jump ch24_1_scene_897
@@ -277,7 +277,7 @@ label ch24_1_scene_895:
     $ dissolve_fx("si_sailor_2", type="cg", new_music="t29")
     # サイト：ううっ……シエスタがダメなら……。
     voice "ch24_s_020"
-    s "Ugh… If Siesta's no good… Maybe Louise would wear it…{#ch24_s_020}"
+    s "Ugh… If Siesta can't wear it… Maybe you could, Louise…{#ch24_s_020}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     hide]
@@ -297,7 +297,7 @@ label ch24_1_scene_895:
 
     # ルイズ：やっぱり、今すぐ罪を償わせてあげる！！
     voice "ch24_l_006"
-    l "Yes, now you must atone at once! Brace yourself!!{#ch24_l_006}"
+    l "On second thought, you'll pay for that right now! Brace yourself!!{#ch24_l_006}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -357,7 +357,7 @@ label ch24_1_scene_896:
     $ dissolve_fx("si_sailor_2", type="cg", new_music="t29")
     # サイト：なんでもないでしゅ……。  [voice 8011]
     voice "ch24_s_023"
-    s "It's nothing, really…{#ch24_s_023}"
+    s "Nuffin' at all…{#ch24_s_023}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     hide]
@@ -373,7 +373,7 @@ label ch24_1_scene_896:
 
     # サイト：ふぁい……。
     voice "ch24_s_024"
-    s "Yaah… Once I recover, I'll come at once.{#ch24_s_024}"
+    s "Yesh… I'll be right there as soon as I can stand.{#ch24_s_024}"
 
     # [BGM      bgm      stop=1000]
 
@@ -409,11 +409,11 @@ label ch24_1_scene_897:
     # ルイズ：は？
 
     voice "ch24_l_008"
-    l "Huh? What are you talking about? Or have you finally awakened something?{#ch24_l_008}"
+    l "Huh? What are you talking about? Or have you finally discovered a taste for it?{#ch24_l_008}"
 
     # サイト：何にだ！  [voice 8014]
     voice "ch24_s_026"
-    s "Awakened what!?{#ch24_s_026}"
+    s "A taste for what!?{#ch24_s_026}"
 
     # ルイズ：まあ、いいわ。
     voice "ch24_l_009"
@@ -450,7 +450,7 @@ label ch24_1_scene_898:
     # サイト：あは……ははっ。
     $ show_sprites(("si 1 sad", "s 3 happy"))
     voice "ch24_s_027"
-    s "Ah ha… Ha ha. I'm fine, this much…{#ch24_s_027}"
+    s "Ha… Ha ha. I'm fine. Th-This is nothing…{#ch24_s_027}"
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # シエスタ：せっかくのプレゼントでしたのに、残念です。  [voice 14168]
@@ -462,7 +462,7 @@ label ch24_1_scene_898:
     # シエスタ：でも、今度はわたしがセーラー服作りに
     $ show_sprites(("si 1 happy", "s 3 happy"))
     voice "ch24_si_020"
-    si "But next time I'll try making a sailor uniform myself. So look forward to it!{#ch24_si_020}"
+    si "Next time, I'll try sewing a sailor uniform myself. Just you wait!{#ch24_si_020}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：そ、それは本当ですかっ！！  [voice 8016]
@@ -474,7 +474,7 @@ label ch24_1_scene_898:
     # シエスタ：はいっ、サイトさんのために頑張っちゃいます！
     $ show_sprites(("si 4 happy", "s 1 happy"))
     voice "ch24_si_021"
-    si "Yes! I'll do my best for Saito-san! Let's go on a date in matching outfits!{#ch24_si_021}"
+    si "Yes! I'll do my best for you, Saito-san! Let's wear matching outfits on our next date!{#ch24_si_021}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：……え？  [voice 8017]
@@ -512,17 +512,17 @@ label ch24_1_scene_899:
     # ハルナ：うん、いつまでもこの学院で……。
     $ show_sprites(("ha 1", "s 1 angry"))
     voice "ch24_ha_001"
-    ha "Yeah. I can't stay at this academy forever… It'd be wrong to keep relying on Louise and the others.{#ch24_ha_001}"
+    ha "Well, I can't stay here at the academy forever… I'm starting to wonder if it's right to keep relying on Louise-san and the others.{#ch24_ha_001}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そんなこといったら、俺なんかルイズに
     $ show_sprites(("ha 1", "s 3 sad"))
     voice "ch24_s_032"
-    s "If you say that, then I've been taken care of by this academy ever since Louise summoned me."
+    s "Well, if you put it that way, I've been living off the academy ever since Louise summoned me."
 
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
     voice "ch24_ha_002"
-    ha "Hiraga-kun is Louise-san's familiar. Of course you're taken care of. But I'm not one, so…"
+    ha "But you're Louise-san's familiar, Hiraga-kun. Of course they'd look after you. I'm not, though…{#p1p_13352}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そりゃそうなんだけどさ……。
@@ -532,31 +532,31 @@ label ch24_1_scene_899:
 
     # サイト：それに、お互いのことを知らない
     voice "ch24_s_034"
-    s "And we're not exactly strangers to each other… So if we worked at the academy, maybe…"
+    s "And it's not like we're strangers… So maybe you could get a job at the academy or something…"
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
     $ show_sprites(("ha 1 shy", "s 1"))
     voice "ch24_ha_003"
-    ha "The thing is, Hiraga-kun… I've been scouted."
+    ha "The thing is, Hiraga-kun… I've been scouted.{#p1p_13355}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：ス、スカウトって、なんの？  [voice 9220]
     $ show_sprites(("ha 1 shy", "s 1 sad"))
     voice "ch24_s_035"
-    s "S-Scouted for what?"
+    s "S-Scouted for what?{#p1p_13356}"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：劇団よ、劇団。  [voice 1783]
     $ show_sprites(("ha 1 happy", "s 1 sad"))
     voice "ch24_ha_004"
-    ha "A theater troupe, a theater troupe."
+    ha "A theater troupe wants me!{#p1p_13357}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：劇団って、あのウェザリーの劇団は
     $ show_sprites(("ha 1 happy", "s 3 sad"))
     voice "ch24_s_036"
-    s "A theater troupe? I thought Weatherly's troupe was gone?{#ch24_s_036}"
+    s "A theater troupe? I thought Weatherby's troupe was gone?{#ch24_s_036}"
 
     # ハルナ：違うの。
     voice "ch24_ha_005"
@@ -578,17 +578,17 @@ label ch24_1_scene_899:
     # ハルナ：うん、そうだね。
     $ show_sprites(("ha 1 sad", "s 1 sad"))
     voice "ch24_ha_007"
-    ha "Yeah. I probably won't get to see Hiraga-kun very often anymore.{#ch24_ha_007}"
+    ha "Yeah. I'm afraid we won't get to see each other as often, Hiraga-kun.{#ch24_ha_007}"
 
     # [SPRITE   lay7     image=+951, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
     $ show_sprites(("ha 1", "s 1 sad"))
     voice "ch24_ha_008"
-    ha "But I'm looking forward to it. I get to see all sorts of towns in this world."
+    ha "But I'm looking forward to it. I get to see all sorts of towns in this world.{#p1p_13363}"
 
     # ハルナ：ひょっとすると、日本へ戻るためのきっかけ
     voice "ch24_ha_009"
-    ha "Maybe I'll even find a clue to get back to Japan."
+    ha "Maybe I'll even find a clue about how to get back to Japan.{#p1p_13364}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9223]
@@ -620,13 +620,13 @@ label ch24_1_scene_899:
     # [TRANS trans("crossfade", 1000)]
     # サイト：（ウェザリーは逃げ惑う兵隊達の中に
 
-    th "I hear Weatherly was caught while trying to blend in with the panicked soldiers.{#ch24_s_040}"
+    th "I hear Weatherby was caught while trying to blend in with the panicked soldiers.{#ch24_s_040}"
 
     # サイト：（ウェザリーの背後には
-    th "Behind Weatherly, apparently, was Reconquista. A military meeting was held at once.{#ch24_s_041}"
+    th "Behind Weatherby, apparently, was Reconquista. A military meeting was held at once.{#ch24_s_041}"
 
     # サイト：（春奈を操っていた催眠魔法は、
-    th "The hypnosis magic controlling Haruna was undone by Weatherly.{#ch24_s_042}"
+    th "We got Weatherby to lift the hypnotic spell that had kept Haruna under her control.{#ch24_s_042}"
 
     # サイト：（これで、一連の爆弾使いにまつわる
     th "With that, the whole bomber affair has come to an end.{#ch24_s_043}"
@@ -651,7 +651,7 @@ label ch24_1_scene_899:
     # ルイズ：でも、ウェザリーのこととか、
     $ show_sprites(("l 1 sad", "s 2"))
     voice "ch24_l_011"
-    l "But we ended up staying so long because of Weatherly and Haruna, didn't we?{#ch24_l_011}"
+    l "But we ended up staying so long because of Weatherby and Haruna, didn't we?{#ch24_l_011}"
 
     # サイト：そうだな。
     voice "ch24_s_044"
@@ -694,7 +694,7 @@ label ch24_1_scene_899:
 
     # シエスタ：わたし、なかなかサイトさん達が
     voice "ch24_si_024"
-    si "You two weren't coming back for so long, I got worried and came to check on you!!{#ch24_si_024}"
+    si "You two were gone so long that I got worried and came to check on you!!{#ch24_si_024}"
 
     # サイト：俺なら、ほらこのとおり。
     voice "ch24_s_047"
@@ -706,11 +706,11 @@ label ch24_1_scene_899:
 
     # サイト：ああ、そうだシエスタっ。
     voice "ch24_s_048"
-    s "Ah, that's right, Siesta. I'll return the charm I borrowed, just as I promised.{#ch24_s_048}"
+    s "Oh, right, Siesta. Here's your charm back, just like I promised.{#ch24_s_048}"
 
     # サイト：爆弾使いと戦ったときも、
     voice "ch24_s_049"
-    s "When I fought the bomber, thanks to it I got through without injury.{#ch24_s_049}"
+    s "Thanks to it, I got through the fight with the bomber without a scratch.{#ch24_s_049}"
 
     # シエスタ：ホントですかぁ？
     voice "ch24_si_026"
@@ -718,7 +718,7 @@ label ch24_1_scene_899:
 
     # サイト：ああ、きっとそうに違いないさ。  [voice 9231]
     voice "ch24_s_050"
-    s "Ah, I'm sure he did.{#ch24_s_050}"
+    s "Yeah, I'm sure he did.{#ch24_s_050}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -731,20 +731,20 @@ label ch24_1_scene_899:
     # ルイズ：お守りかぁ～。
     $ show_sprites(("l 1",))
     voice "ch24_l_014"
-    l "A charm, huh… Nice, isn't it… a charm.{#ch24_l_014}"
+    l "A charm, huh… Must be nice to have a charm…{#ch24_l_014}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：なんだよぉ、別にいいだろう？
     $ show_sprites(("l 1", "s 4 sad"))
     voice "ch24_s_051"
-    s "What's that? It's fine, isn't it? Besides, Louise is my charm, right?{#ch24_s_051}"
+    s "Hey, what's wrong with that? Besides, I'm your charm, aren't I, Louise?{#ch24_s_051}"
 
     # [SPRITE   lay1     image=+343, level=160, dir=2A]
     # ルイズ：そ、そうよっ！！
     $ show_sprites(("l 3 shy", "s 4 sad"))
     voice "ch24_l_015"
-    l "T-That's right!! My charm is only Saito!{#ch24_l_015}"
+    l "Th-That's right!! Saito's my one and only charm!{#ch24_l_015}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
@@ -783,7 +783,7 @@ label ch24_1_scene_900:
     # シエスタ：サイトさんの無事を願うためなら……。
     $ show_sprites(("si 1 happy", "s 2 angry"))
     voice "ch24_si_028"
-    si "If it's for praying for your safety… I'll kiss you again, like before!!{#ch24_si_028}"
+    si "If a kiss will help keep you safe… I'll kiss you again, just like last time!!{#ch24_si_028}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -805,7 +805,7 @@ label ch24_1_scene_900:
     # シエスタ：わあっ、わたしったら一体なんてコトをっ！
     $ show_sprites(("si 1 shy", "s 4 sad"))
     voice "ch24_si_029"
-    si "Oh, what have I done! To think I said I'd kissed… I'm so embarrassed!{#ch24_si_029}"
+    si "Oh, what am I saying!? I can't believe I told you about the kiss… I'm so embarrassed!{#ch24_si_029}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay5     hide]
@@ -873,7 +873,7 @@ label ch24_1_scene_900:
     # サイト：そ、そんなぁ！！
     $ show_sprites(("l 3 angry", "s 4 sad"))
     voice "ch24_s_057"
-    s "T-That's too much!!{#ch24_s_057}"
+    s "N-No way!! That's too much!!{#ch24_s_057}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -924,7 +924,7 @@ label ch24_1_scene_901:
     # ルイズ：もぉ、あんた達ちょっと離れなさいってばっ！  [voice 4853]
     $ show_sprites(("l 1 angry",))
     voice "ch24_l_022"
-    l "Honestly, you two—separate yourselves already!{#ch24_l_022}"
+    l "Oh, for goodness' sake, give each other some space!{#ch24_l_022}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
@@ -969,7 +969,7 @@ label ch24_1_scene_901:
     # シエスタ：それならサイトさん、わたしの部屋で
     $ show_sprites(("si 1 shy", "s 2 sad"))
     voice "ch24_si_032"
-    si "Then, Saito-san, won't you live in my room with me?{#ch24_si_032}"
+    si "In that case, Saito-san, why don't you come live with me in my room?{#ch24_si_032}"
 
     # [SPRITE   lay2     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
@@ -1029,10 +1029,10 @@ label ch24_1_scene_902:
     # シエスタ：ああ、始祖ブリミルよ。
     $ show_sprites(("si 4 sad",))
     voice "ch24_si_033"
-    si "O great Founder Brimir. Grant a moment's peace to poor Saito.{#ch24_si_033}"
+    si "O Founder Brimir, grant poor Saito-san a moment's peace.{#ch24_si_033}"
 
     # サイト：（ブルドンネ街の昼下がりに、
-    th "On a summer afternoon in Buldone, my screams, Louise's shouts and Siesta's prayers echoed up to the sky.{#ch24_s_063}"
+    th "That afternoon, my screams, Louise's angry shouts and Siesta's prayers echoed high above Bourdonné Street.{#ch24_s_063}"
 
     stop se1
     # [BGM      bgm      stop=1000]

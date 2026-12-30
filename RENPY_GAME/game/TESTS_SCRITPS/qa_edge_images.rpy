@@ -98,7 +98,7 @@ testsuite qa_edge_images:
         advance until "Levitation." timeout 20.0
         assert eval (store._fx_bg_name == "room_empty")
         run Jump("ch28_1_scene_1000")
-        advance until "You don't want to tell me that badly?" timeout 20.0
+        advance until "Do you really not want to tell me?" timeout 20.0
         assert eval (store._fx_bg_name == "room_empty_night")
         pause 0.3
         $ qa_art_capture("edge_1000")

@@ -44,7 +44,7 @@ label ch26_4_scene_965:
 
     # サイト：今の人格はアキナだろうけど、
     voice "ch26_s_143"
-    s "The personality is Akina now, but the body is Haruna's!{#ch26_s_143}"
+    s "Akina may be in control now, but it's still Haruna's body!{#ch26_s_143}"
 
     # タバサ：……。
     t "…{#ch26_t_049}"
@@ -59,7 +59,7 @@ label ch26_4_scene_965:
     # アキナ：おいおい、仲間割れかい？
     $ show_sprites(("ak 1 happy",))
     voice "ch26_ak_017"
-    ak "Hey now, infighting? You're still too soft…{#ch26_ak_017}"
+    ak "Oh, fighting among yourselves? You're as soft as ever…{#ch26_ak_017}"
 
     # アキナ：コイツを食らいなっ！！  [voice 145]
     voice "ch26_ak_018"
@@ -102,7 +102,7 @@ label ch26_4_scene_965:
     # アキナ：ははははははははっ。
     $ show_sprites(("ak 1 happy",))
     voice "ch26_ak_019"
-    ak "Ha ha ha ha ha! This is comedy! That Tabitha shielding Saito!{#ch26_ak_019}"
+    ak "Hahahaha! How priceless! Tabitha of all people, shielding Saito!{#ch26_ak_019}"
 
     # [SPRITE   lay21    x=-96, y=0]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
@@ -161,7 +161,7 @@ label ch26_4_scene_965:
     # アキナ：ああそうだよ、そのとおりさ。
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch26_ak_022"
-    ak "Oh yes, exactly. And sure enough—willing to risk your life to shield him. What a gallant girl.{#ch26_ak_022}"
+    ak "That's right. And sure enough, she put herself right in harm's way for you. What a brave little thing!{#ch26_ak_022}"
 
     # アキナ：それじゃ、あたしはバイバイさせて
     voice "ch26_ak_023"
@@ -173,7 +173,7 @@ label ch26_4_scene_965:
 
     # アキナ：だったら、追いかけて来ればいいじゃない？
     voice "ch26_ak_024"
-    ak "Then just chase me. Leaving that girl burning for your sake behind—right?~{#ch26_ak_024}"
+    ak "Then why don't you come after me? You'll just have to leave behind the girl who went up in flames to save you!{#ch26_ak_024}"
 
     # サイト：クッ、ちくしょうっ！  [voice 12661]
     voice "ch26_s_152"
@@ -183,14 +183,14 @@ label ch26_4_scene_965:
     # アキナ：言ったろ？
     $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch26_ak_025"
-    ak "I told you, didn't I? That kindness of yours hurts everyone. Ah ha ha, see you~!{#ch26_ak_025}"
+    ak "Didn't I tell you? Your kindness only gets people hurt. Hahaha! Bye now!{#ch26_ak_025}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay5     x=64, y=0]
     # サイト：春奈の体を使ってるクセに……。
     $ show_sprites(("s 2 angry",))
     voice "ch26_s_153"
-    s "Using Haruna's body like that… What a horrible thing to do!{#ch26_s_153}"
+    s "How could she do something so awful… using Haruna's body, of all things!{#ch26_s_153}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -210,7 +210,7 @@ label ch26_4_scene_966:
     # [BGM      bgm      play=+20]
     $ play_bgm("t19", fadein=1.0)
     # サイト：（あれから俺達は、駆けつけてきたルイズと
-    th "After that, we were taken in by Louise and Kirche, who'd rushed to the scene.{#ch26_s_154}"
+    th "Then Louise and Kirche rushed over and got us to safety.{#ch26_s_154}"
 
     # サイト：（タバサの火傷を治療するには
     th "It took a lot of medicine and magic to treat Tabitha's burns…{#ch26_s_155}"
@@ -219,7 +219,7 @@ label ch26_4_scene_966:
     th "But fortunately—if one can call it that—Montmorency and Guiche, having heard the commotion, came to our lodgings.{#ch26_s_156}"
 
     # サイト：（事情を聞きたがる２人をなんとか
-    th "I managed to calm the two down, who wanted to hear the story, and had Montmorency treat Tabitha's injuries right away.{#ch26_s_157}"
+    th "They both wanted to know what had happened, but I managed to put them off and got Montmorency to treat Tabitha right away.{#ch26_s_157}"
 
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
@@ -245,7 +245,7 @@ label ch26_4_scene_966:
 
     # モンモランシー：あとは体力の回復が必要なの。
     voice "ch26_m_005"
-    m "What she needs now is rest. She should stay quiet for a few days.{#ch26_m_005}"
+    m "Now she needs to regain her strength. She should stay in bed for a few days.{#ch26_m_005}"
 
     # モンモランシー：それと、熱には注意してね。
     voice "ch26_m_006"
@@ -255,7 +255,7 @@ label ch26_4_scene_966:
     # サイト：分かった。
     $ show_sprites(("m 1", "s 1"))
     voice "ch26_s_159"
-    s "Got it. I'll nurse her with all my care.{#ch26_s_159}"
+    s "Got it. I'll take good care of her.{#ch26_s_159}"
 
     # モンモランシー：それじゃ、わたしも休ませてもらうわね。  [voice 4118]
     voice "ch26_m_007"
@@ -265,13 +265,13 @@ label ch26_4_scene_966:
     # サイト：ありがとな、モンモン。  [voice 12665]
     $ show_sprites(("m 1", "s 3 happy"))
     voice "ch26_s_160"
-    s "Thanks, Montmorency.{#ch26_s_160}"
+    s "Thanks, Montmon.{#ch26_s_160}"
 
     # [SPRITE   lay3     image=+854, level=160, dir=1A]
     # モンモランシー：良かったわよ。
     $ show_sprites(("m 1 happy", "s 3 happy"))
     voice "ch26_m_008"
-    m "Good—that we're still in the capital.{#ch26_m_008}"
+    m "It's a good thing we were still in the capital.{#ch26_m_008}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そうだな。  [voice 12666]
@@ -283,7 +283,7 @@ label ch26_4_scene_966:
     # モンモランシー：この戦争みたいな騒ぎでしょ？
     $ show_sprites(("m 1", "s 1"))
     voice "ch26_m_009"
-    m "With all this war-like commotion, we couldn't leave the capital—it was a real problem.{#ch26_m_009}"
+    m "It's practically a war out there. We were stuck in the capital and didn't know what to do.{#ch26_m_009}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：まぁ、幸運ってやつか……。  [voice 12667]
@@ -347,7 +347,7 @@ label ch26_4_scene_966:
     # ルイズ：で、タバサの看病なんだけど、
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch26_l_068"
-    l "Well—about nursing Tabitha. I'll help you, too.{#ch26_l_068}"
+    l "Anyway, I'll help you look after Tabitha.{#ch26_l_068}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、なんで？  [voice 12672]
@@ -369,7 +369,7 @@ label ch26_4_scene_966:
 
     # ルイズ：なによ……。
     voice "ch26_l_070"
-    l "What's that…? Talk back to me like usual. It throws me off…{#ch26_l_070}"
+    l "What…? You're supposed to talk back like you always do. You're throwing me off…{#ch26_l_070}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：タバサがこうなったのって、俺のせいだし……。  [voice 12674]
@@ -381,7 +381,7 @@ label ch26_4_scene_966:
     # ルイズ：あんたが落ち込んだって、
     $ show_sprites(("l 1 angry", "s 3 sad"))
     voice "ch26_l_071"
-    l "You being down won't make Tabitha heal any faster, you know?{#ch26_l_071}"
+    l "Moping around won't make Tabitha get better any faster, will it…?{#ch26_l_071}"
 
     # サイト：ま、そうだけどさ……。  [voice 12675]
     voice "ch26_s_172"
@@ -412,13 +412,13 @@ label ch26_4_scene_966:
     th "Tabitha's hands are so small…{#ch26_s_174}"
 
     # サイト：（こうして手を握って寝顔を見てると、
-    th "Holding her hand and watching her sleep—even I, nursing her, can relax a little…{#ch26_s_175}"
+    th "Just holding her hand and watching her sleep makes me feel a little better, too… And I'm supposed to be looking after her…{#ch26_s_175}"
 
     # サイト：（そういえば……）
     th "Come to think of it…{#ch26_s_176}"
 
     # サイト：（俺がギーシュと決闘した後、
-    th "I remember—after my duel with Guiche, Louise nursed me…{#ch26_s_177}"
+    th "They told me Louise looked after me after my duel with Guiche…{#ch26_s_177}"
 
     # サイト：（あのときのルイズも、こんな感じの
     th "Was Louise feeling the same way back then…?{#ch26_s_178}"
@@ -446,7 +446,7 @@ label ch26_4_scene_966:
     # ルイズ：なっ、なによ？
     $ show_sprites(("l 1 shy", "s 1 sad"))
     voice "ch26_l_074"
-    l "Wh-What? Staring at my face like that.{#ch26_l_074}"
+    l "Wh-What? Why are you staring at me like that?{#ch26_l_074}"
 
     # サイト：いや、なんでもない。  [voice 12678]
     voice "ch26_s_180"
@@ -481,7 +481,7 @@ label ch26_4_scene_966:
 
     # タバサ：……さま。  [voice 15721]
     voice "ch26_t_055"
-    t "…Sama.{#ch26_t_055}"
+    t "…ther…{#ch26_t_055}"
 
     # サイト：え？
     voice "ch26_s_183"
@@ -544,7 +544,7 @@ label ch26_4_scene_966:
 
     # サイト：ガリア王国は春奈のことを知っていたぐらい、
     voice "ch26_s_188"
-    s "Gallia knew about Haruna—it's suspicious. What exactly is Tabitha carrying?{#ch26_s_188}"
+    s "Gallia knew about Haruna. Something's fishy about all this. What kind of burden is Tabitha carrying?{#ch26_s_188}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：それはね……。
@@ -568,7 +568,7 @@ label ch26_4_scene_966:
 
     # サイト：だった、ってことは……？
     voice "ch26_s_190"
-    s "Were, meaning…? Don't tell me…?{#ch26_s_190}"
+    s "'Were'…? Wait, does that mean…?{#ch26_s_190}"
 
     # キュルケ：そう、タバサってお姫様なの。  [voice 3534]
     voice "ch26_k_038"
@@ -608,7 +608,7 @@ label ch26_4_scene_966:
     # キュルケ：でね、母親の方もタバサをかばって、
     $ show_sprites(("k 1 sad", "s 1 sad"))
     voice "ch26_k_041"
-    k "And her mother, protecting Tabitha, drank poison as well.{#ch26_k_041}"
+    k "And her mother drank poison to protect Tabitha.{#ch26_k_041}"
 
     # キュルケ：そのために精神を犯されちゃって……。
     voice "ch26_k_042"
@@ -648,13 +648,13 @@ label ch26_4_scene_966:
 
     # キュルケ：でも、それだけでガリア王国の攻撃の
     voice "ch26_k_045"
-    k "But that alone didn't stop Gallia's attacks.{#ch26_k_045}"
+    k "But Gallia didn't stop there.{#ch26_k_045}"
 
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
     # キュルケ：依頼という形で、タバサに過酷な任務を
     $ show_sprites(("k 1", "s 1 sad"))
     voice "ch26_k_046"
-    k "They kept dumping brutal missions on Tabitha, in the form of 'requests.' And all of them were life-threatening.{#ch26_k_046}"
+    k "They forced one grueling mission after another on Tabitha, calling them 'requests.' Every single one put her life at risk.{#ch26_k_046}"
 
     # サイト：タバサが……。  [voice 12693]
     voice "ch26_s_195"
@@ -675,7 +675,7 @@ label ch26_4_scene_966:
     s "I see… That's how it was…{#ch26_s_196}"
 
     # サイト：（これじゃあ、春奈をガリア王国へ
-    th "Then I can't tell her to stop taking Haruna to Gallia…{#ch26_s_197}"
+    th "How can I ask her not to take Haruna to Gallia now?{#ch26_s_197}"
 
     stop se1
     # [BGM      bgm      stop=1000]

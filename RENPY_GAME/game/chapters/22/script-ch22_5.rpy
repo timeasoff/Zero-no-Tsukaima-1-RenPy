@@ -27,7 +27,7 @@ label ch22_5_scene_1209:
     # デルフリンガー：相棒、ずいぶん寂しい表情してるじゃねーか。  [voice 1218]
     $ show_sprites(("d 1", "s 1 sad"))
     voice "ch22_d_001"
-    d "Partner, you're looking pretty lonely there, aren't you?{#ch22_d_001}"
+    d "You look like you're missing someone already, partner.{#ch22_d_001}"
 
     # サイト：あ、分かる？  [voice 8965]
     voice "ch22_s_171"
@@ -35,13 +35,13 @@ label ch22_5_scene_1209:
 
     # デルフリンガー：相棒って、すぐ顔に出るからなぁ。  [voice 1219]
     voice "ch22_d_002"
-    d "You always wear your heart on your face, partner.{#ch22_d_002}"
+    d "It's written all over your face, partner. Always is.{#ch22_d_002}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ちょっと寂しいよなぁって思って。
     $ show_sprites(("d 1", "s 3 sad"))
     voice "ch22_s_172"
-    s "I was just thinking—it's a little lonely. Starting tomorrow, when I go back to my room, Siesta's smile won't be there anymore…{#ch22_s_172}"
+    s "I guess I am a little lonely. Starting tomorrow, Siesta won't be there to greet me with a smile when I get back to my room…{#ch22_s_172}"
 
     # [SPRITE   lay19    hide]
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
@@ -72,19 +72,19 @@ label ch22_5_scene_1209:
     # シエスタ：今、マルトーさんの所にごあいさつに行って
     $ show_sprites(("si 4 happy", "s 1"))
     voice "ch22_si_090"
-    si "I just went to greet Marto-san. Starting tomorrow, I get to work in the dining hall!{#ch22_si_090}"
+    si "I just stopped by to see Marto-san. I get to start work in the dining hall tomorrow!{#ch22_si_090}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：これも、全部サイトさんのおかげです。  [voice 14333]
     $ show_sprites(("si 1", "s 1"))
     voice "ch22_si_091"
-    si "That's all thanks to you, Saito-san, too.{#ch22_si_091}"
+    si "And it's all thanks to you, Saito-san.{#ch22_si_091}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：いや、俺のおかげって言われると、
     $ show_sprites(("si 1", "s 3"))
     voice "ch22_s_175"
-    s "No, being told it's thanks to me makes me itch a bit… Still, I'm glad it worked out.{#ch22_s_175}"
+    s "You're making me blush… I'm glad it all worked out, though.{#ch22_s_175}"
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：はいっ。
@@ -122,7 +122,7 @@ label ch22_5_scene_1209:
     # シエスタ：あの、よろしければ厨房でお茶でもどうですか？  [voice 14337]
     $ show_sprites(("si 4", "s 3"))
     voice "ch22_si_095"
-    si "Um… If it's all right, would you like some tea in the kitchen?{#ch22_si_095}"
+    si "Um… Would you like to join me for tea in the kitchen?{#ch22_si_095}"
 
     # サイト：（ど、どうしよう？）
     th "W-What should I do?{#ch22_s_179}"
@@ -153,7 +153,7 @@ label ch22_5_scene_1210:
     # シエスタ：そうですか！
     $ show_sprites(("si 1 happy", "s 1"))
     voice "ch22_si_096"
-    si "Is that so! Thank you very much."
+    si "Really? Thank you!"
 
     # → next scene 1213
     jump ch22_5_scene_1213
@@ -194,13 +194,13 @@ label ch22_5_scene_1211:
     # サイト：わ、分かったよ。
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch22_s_183"
-    s "O-Okay, I get it. Don't make that sad face. I'll go."
+    s "A-All right, all right. Don't look so sad. I'll come."
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：そうですか！
     $ show_sprites(("si 1 happy", "s 3 sad"))
     voice "ch22_si_099"
-    si "Is that so! Thank you very much."
+    si "Really? Thank you!"
 
     # → next scene 1213
     jump ch22_5_scene_1213
@@ -241,13 +241,13 @@ label ch22_5_scene_1212:
     # サイト：わ、分かったよ。
     $ show_sprites(("si 1 sad", "s 3 sad"))
     voice "ch22_s_186"
-    s "O-Okay, I get it. Don't make that sad face. I'll go."
+    s "A-All right, all right. Don't look so sad. I'll come."
 
     # [SPRITE   lay2     image=+491, level=160, dir=1A]
     # シエスタ：そうですか！
     $ show_sprites(("si 1 happy", "s 3 sad"))
     voice "ch22_si_102"
-    si "Is that so! Thank you very much."
+    si "Really? Thank you!"
 
     # → next scene 1213
     jump ch22_5_scene_1213
@@ -314,7 +314,7 @@ label ch22_5_scene_1213:
     # シエスタ：……うーん。
     $ show_sprites(("si 4", "s 3 sad"))
     voice "ch22_si_106"
-    si "…Mm. If Saito-san insists, I'll be indulgent and have some tea.{#ch22_si_106}"
+    si "…Well, if you insist, Saito-san, I think I'll take you up on that.{#ch22_si_106}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：あ、もちろん。
@@ -331,7 +331,7 @@ label ch22_5_scene_1213:
     # サイト：シエスタって、なんかすごく家庭的だよね？  [voice 8983]
 
     voice "ch22_s_190"
-    s "You're so domestic, Siesta, aren't you?{#ch22_s_190}"
+    s "You're really good at running a household, aren't you, Siesta?{#ch22_s_190}"
 
     # シエスタ：そうでしょうか？  [voice 14350]
     voice "ch22_si_108"
@@ -339,7 +339,7 @@ label ch22_5_scene_1213:
 
     # サイト：だって、炊事、洗濯、掃除だろ？
     voice "ch22_s_191"
-    s "Well—cooking, laundry, cleaning, right? And you even look after a noble.{#ch22_s_191}"
+    s "Well, you cook, do the laundry, clean… And you wait on the nobles, too.{#ch22_s_191}"
 
     # シエスタ：それぐらいのことでしたら、わたしと同い年の
     voice "ch22_si_109"
@@ -351,15 +351,15 @@ label ch22_5_scene_1213:
 
     # シエスタ：父親が出稼ぎで家にいないと、
     voice "ch22_si_111"
-    si "When my father was away working, my mother protected our home and fields with my grandparents.{#ch22_si_111}"
+    si "When Father was away earning a living, Mother and my grandparents tended the family fields.{#ch22_si_111}"
 
     # シエスタ：糸をつむいで服の生地を織ったり
     voice "ch22_si_112"
-    si "She spun thread and wove cloth for clothes, too.{#ch22_si_112}"
+    si "She'd spin yarn and weave cloth for our clothes, too.{#ch22_si_112}"
 
     # シエスタ：それに、わたしってお節介を焼くのが
     voice "ch22_si_113"
-    si "Besides, I might just like being a busybody, you know?{#ch22_si_113}"
+    si "Besides, maybe I just like fussing over people.{#ch22_si_113}"
 
     # サイト：ふーん。  [voice 8985]
     voice "ch22_s_192"
@@ -381,7 +381,7 @@ label ch22_5_scene_1213:
     $ dissolve_fx("si_watch_2", type="cg")
     # シエスタ：わたし、いつかサイトさんのことだけを
     voice "ch22_si_115"
-    si "I want to be a busybody only for you, Saito-san, someday.{#ch22_si_115}"
+    si "Someday, Saito-san, I'd like you to be the only one I fuss over.{#ch22_si_115}"
 
     # サイト：ええ？
     voice "ch22_s_195"

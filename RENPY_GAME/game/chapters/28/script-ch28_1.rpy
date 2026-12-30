@@ -30,13 +30,13 @@ label ch28_2_scene_1008:
 
     # サイト：そんなこといったら、俺なんかルイズに
     voice "ch28_s_071"
-    s "If you say that, I've been taken care of by this academy ever since Louise summoned me.{#ch28_s_071}"
+    s "Well, in that case, I've been living off the academy ever since Louise summoned me.{#ch28_s_071}"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：平賀くんはルイズさんの使い魔じゃない。
     $ show_sprites(("ha 1 happy", "s 3 sad"))
     voice "ch28_ha_002"
-    ha "Hiraga-kun is Louise-san's familiar. Of course you're taken care of. But I'm not one, so…"
+    ha "But you're Louise-san's familiar, Hiraga-kun. Of course they look after you. I'm not, though…{#p1p_15021}"
 
     # サイト：そりゃそうなんだけどさ……。
     voice "ch28_s_072"
@@ -44,27 +44,27 @@ label ch28_2_scene_1008:
 
     # サイト：それに、お互いのことを知らない
     voice "ch28_s_073"
-    s "And we're not exactly strangers to each other… So if we worked at the academy, maybe…{#ch28_s_073}"
+    s "And we're hardly strangers… So maybe you could find work here at the academy…{#ch28_s_073}"
 
     # [SPRITE   lay7     image=+959, level=160, dir=1A]
     # ハルナ：あのね、平賀くん……。
     $ show_sprites(("ha 1 shy", "s 3 sad"))
     voice "ch28_ha_003"
-    ha "The thing is, Hiraga-kun… I've been scouted."
+    ha "The thing is, Hiraga-kun… I've been scouted.{#p1p_15024}"
 
     # [SPRITE   lay5     image=+427, level=160, dir=2A]
     # サイト：ス、スカウトって、なんの？  [voice 9248]
     $ show_sprites(("ha 1 shy", "s 3 angry"))
     voice "ch28_s_074"
-    s "S-Scouted for what?"
+    s "S-Scouted for what?{#p1p_15025}"
 
     # ハルナ：劇団よ、劇団。  [voice 1794]
     voice "ch28_ha_004"
-    ha "A theater troupe, a theater troupe."
+    ha "A theater troupe! They want me to join their troupe.{#p1p_15026}"
 
     # サイト：劇団って、あのウェザリーの劇団のこと？  [voice 9249]
     voice "ch28_s_075"
-    s "A theater troupe? You mean Weatherly's?{#ch28_s_075}"
+    s "A theater troupe? You mean Weatherby's?{#ch28_s_075}"
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：違うの。
@@ -86,17 +86,17 @@ label ch28_2_scene_1008:
     # ハルナ：うん、そうだね。
     $ show_sprites(("ha 1 sad", "s 1"))
     voice "ch28_ha_007"
-    ha "Yeah. I probably won't get to see Hiraga-kun very often anymore."
+    ha "Yeah. I probably won't get to see you as often, Hiraga-kun."
 
     # [SPRITE   lay7     image=+953, level=160, dir=1A]
     # ハルナ：でもね、私は楽しみにしてるんだ。
     $ show_sprites(("ha 1 happy", "s 1"))
     voice "ch28_ha_008"
-    ha "But I'm looking forward to it. I get to see all sorts of towns in this world."
+    ha "But I'm looking forward to it. I get to see all sorts of towns in this world.{#p1p_15032}"
 
     # ハルナ：ひょっとすると、日本へ戻るためのきっかけ
     voice "ch28_ha_009"
-    ha "Maybe I'll even find a clue to get back to Japan."
+    ha "Maybe I'll even find a clue about how to get back to Japan.{#p1p_15033}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：そっか、そうだよな。  [voice 9251]
@@ -152,13 +152,13 @@ label ch28_2_scene_1008:
 
     # サイト：タバサには、シュヴァリエとしての面子を
     voice "ch28_s_081"
-    s "And I felt awful asking Tabitha—as a Chevalier, she might have lost face…{#ch28_s_081}"
+    s "And I couldn't bring myself to ask Tabitha, either. What if I'd made her lose face as a chevalier…?{#ch28_s_081}"
 
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：どっちにだって、普通に聞けば教えてくれた
     $ show_sprites(("l 1 sad", "s 3 sad"))
     voice "ch28_l_011"
-    l "Either way, you could have just asked normally and they'd have told you…{#ch28_l_011}"
+    l "I'm sure either of them would've told you if you'd just asked…{#ch28_l_011}"
 
     # サイト：じゃあ、ルイズは事の顛末を知ってるのか？  [voice 9256]
     voice "ch28_s_082"
@@ -215,11 +215,11 @@ label ch28_2_scene_1008:
     # ルイズ：ああ、それね。
     $ show_sprites(("l 3", "s 1"))
     voice "ch28_l_015"
-    l "Ah, that. Tabitha reported to Gallia like this.{#ch28_l_015}"
+    l "Oh, that. Here's what Tabitha told Gallia.{#ch28_l_015}"
 
     # ルイズ：突然のトリスタニアでの戦闘で、
     voice "ch28_l_016"
-    l "Amid the sudden fighting in Tristain, Haruna went missing.{#ch28_l_016}"
+    l "Haruna went missing when fighting broke out unexpectedly in Tristania.{#ch28_l_016}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、そんな報告で向こうは納得したのか？
@@ -247,17 +247,17 @@ label ch28_2_scene_1008:
 
     # ルイズ：たぶん、人相とか、容姿とかを聞いて、
     voice "ch28_l_019"
-    l "Probably—they asked for a description, and by coincidence, it matched Haruna.{#ch28_l_019}"
+    l "They probably asked what she looked like, and the description just happened to match Haruna.{#ch28_l_019}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：なんだ、そうだったんだ。
     $ show_sprites(("l 3", "s 1"))
     voice "ch28_s_091"
-    s "I see. So that's how it was. I thought they knew the whole mechanism…{#ch28_s_091}"
+    s "Oh, so that's it. I was sure they knew the whole story…{#ch28_s_091}"
 
     # ルイズ：あとはいつもの通り、タバサに面倒ごとを
     voice "ch28_l_020"
-    l "Besides, their main aim was probably to dump troublesome jobs on Tabitha, so they didn't care much about the result.{#ch28_l_020}"
+    l "Or maybe, as usual, they just wanted to saddle Tabitha with a difficult job and didn't much care about the outcome.{#ch28_l_020}"
 
     # サイト：そっか……。
     voice "ch28_s_092"
@@ -277,10 +277,10 @@ label ch28_2_scene_1008:
     th "In the end, Akina—Haruna's other personality—still seems to linger a little.{#ch28_s_093}"
 
     # サイト：（春奈には内緒だが、魔法の薬を飲むよう、
-    th "It's a secret from Haruna, but the Queen ordered her to take a magic potion.{#ch28_s_094}"
+    th "Haruna doesn't know this, but I heard the queen ordered her to take a magic potion.{#ch28_s_094}"
 
     # サイト：（ウェザリーはその後、行方不明のままだ。
-    th "Weatherly has been missing since then. Probably returned to Reconquista.{#ch28_s_095}"
+    th "Weatherby has been missing since then. Probably returned to Reconquista.{#ch28_s_095}"
 
     # [BGM      bgm      stop=1000]
 
@@ -309,7 +309,7 @@ label ch28_2_scene_1008:
     # ルイズ：もうっ！
     $ show_sprites(("l 3 angry",))
     voice "ch28_l_021"
-    l "Honestly! Why does Tabitha sit next to Saito every single day!?{#ch28_l_021}"
+    l "Honestly, Tabitha! Why do you sit next to Saito every single day!?{#ch28_l_021}"
 
     # [LAYER    white    image=+2, level=0]
 
@@ -333,7 +333,7 @@ label ch28_2_scene_1008:
 
     # タバサ：隣であってもいいはず。  [voice 15404]
     voice "ch28_t_041"
-    t "It should be fine even next to him.{#ch28_t_041}"
+    t "I can still sit next to him.{#ch28_t_041}"
 
     # ルイズ：う～っ、サイト！！
     voice "ch28_l_023"
@@ -345,7 +345,7 @@ label ch28_2_scene_1008:
 
     # ルイズ：よくないのっ！
     voice "ch28_l_024"
-    l "It is! It makes me irritable—so it's bad!{#ch28_l_024}"
+    l "It is! It gets on my nerves, that's why!{#ch28_l_024}"
 
     # キュルケ：ルイズったら、馬鹿ねぇ。
     voice "ch28_k_015"
@@ -393,7 +393,7 @@ label ch28_2_scene_1008:
 
     # キュルケ：別にさぁ……。
     voice "ch28_k_016"
-    k "Look—it's fine for Tabitha to sit next to you. She's just reading a book anyway.{#ch28_k_016}"
+    k "Come on, what's wrong with Tabitha sitting next to him? She's just reading a book anyway.{#ch28_k_016}"
 
     # ルイズ：で、でも……。  [voice 4875]
     voice "ch28_l_027"

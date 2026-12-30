@@ -40,19 +40,19 @@ label sp90_scene_1535:
     # あっちにほいほい、こっちにほいほい、だらしなくしっぽを振って回ってるんじゃないわよっ！
 
     voice "sp90_s1535_020"
-    l "Don't trot this way and that, wagging your tail all over the place in such a shameless way!{#sp90_s1535_020}"
+    l "Stop wagging your tail at every girl who comes along! Have you no shame?!{#sp90_s1535_020}"
 
     # べ、別にしっぽなんか振ってねぇっ！第一俺は、犬なんかじゃなくて……。
     voice "sp90_s1535_021"
-    s "I-I'm not wagging my tail or anything! And besides, I'm not a dog or any……{#sp90_s1535_021}"
+    s "I-I'm not wagging my tail! I'm not even a dog, I'm…{#sp90_s1535_021}"
 
     # ……じゃあ、なあに？
     voice "sp90_s1535_022"
-    l "……Then what are you?{#sp90_s1535_022}"
+    l "…Then what are you?{#sp90_s1535_022}"
 
     # あ、い、いえ、その……。
     voice "sp90_s1535_023"
-    s "Ah, n-no, that is……{#sp90_s1535_023}"
+    s "Ah, n-no, that is…{#sp90_s1535_023}"
 
     # なんなのよ。言ってみなさいよ。
     voice "sp90_s1535_024"
@@ -60,15 +60,15 @@ label sp90_scene_1535:
 
     # イエ、イヌデゴザイマス。
     voice "sp90_s1535_025"
-    s "Y-yes, I'm a dog!{#sp90_s1535_025}"
+    s "N-No, ma'am. I'm a dog.{#sp90_s1535_025}"
 
     # っていうかご主人様。そんな怖い顔してたら美人が台無し……。
     voice "sp90_s1535_026"
-    s "I mean, master. If you keep making that scary face, your beauty goes to waste……{#sp90_s1535_026}"
+    s "It's just… Mistress, you're too pretty to be scowling like that…{#sp90_s1535_026}"
 
     # し、しつけのなってない犬は、体に教え込むしかないわよね。
     voice "sp90_s1535_027"
-    l "A dog that hasn't been trained has to be taught with the body, you know.{#sp90_s1535_027}"
+    l "I-If a dog won't learn his manners, I'll just have to beat them into his body, won't I?{#sp90_s1535_027}"
 
     # か、からだっ！？
     voice "sp90_s1535_028"
@@ -84,11 +84,11 @@ label sp90_scene_1535:
 
 
     menu:
-        "If you'd just talk, I'd understand!{#sp90_c_1535_1553}":
+        "Let me explain!{#sp90_c_1535_1553}":
             jump sp90_scene_1553
         "That's tyranny!{#sp90_c_1535_1554}":
             jump sp90_scene_1554
-        "Let's be nonviolent here……{#sp90_c_1535_1555}":
+        "Better not put up a fight…{#sp90_c_1535_1555}":
             jump sp90_scene_1555
     return
 
@@ -128,11 +128,11 @@ label sp90_scene_1536:
     # なにニヤニヤニヤニヤしてるのよ！だらしない顔してるんじゃないわよっ！！
 
     voice "sp90_s1536_020"
-    l "What are you grinning away at! Don't make such a shameless face!!{#sp90_s1536_020}"
+    l "What are you grinning at?! Wipe that sleazy look off your face!{#sp90_s1536_020}"
 
     # べ、別にだらしない顔なんてしてねぇっ！
     voice "sp90_s1536_021"
-    s "I-I'm not making any slovenly face!{#sp90_s1536_021}"
+    s "I-I'm not making a face!{#sp90_s1536_021}"
 
     # 鼻の下伸ばしていやらしい！！
     voice "sp90_s1536_022"
@@ -140,19 +140,19 @@ label sp90_scene_1536:
 
     # や……やらしいって……。この顔は生まれつきだ！！
     voice "sp90_s1536_023"
-    s "L-Lecherous……? This face is the way I was born!!{#sp90_s1536_023}"
+    s "A-A pervert…? I was born with this face!{#sp90_s1536_023}"
 
     # そう……生まれつき。分かったわ。
     voice "sp90_s1536_024"
-    l "I see…… Born with it. Got it.{#sp90_s1536_024}"
+    l "I see… Born with it. Got it.{#sp90_s1536_024}"
 
     # ふぅ……。
     voice "sp90_s1536_025"
-    s "Phew……{#sp90_s1536_025}"
+    s "Phew…{#sp90_s1536_025}"
 
     # それじゃあ、わたし好みに作り直してあげる。
     voice "sp90_s1536_026"
-    l "Then I'll just remake you to my liking.{#sp90_s1536_026}"
+    l "Then I'll give that face of yours a little makeover.{#sp90_s1536_026}"
 
     # へっ！？ちょ、ちょまっっ！！
     voice "sp90_s1536_027"
@@ -186,7 +186,7 @@ label sp90_scene_1537:
 
     # ほんっとうにっ！！何度言っても分からないバカ犬ねっっ！！
     voice "sp90_s1537_003"
-    l "Really now!! You're a stupid dog who never listens, no matter how many times I tell you!!{#sp90_s1537_003}"
+    l "Honestly! How many times do I have to tell you, you stupid dog?!{#sp90_s1537_003}"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -212,19 +212,19 @@ label sp90_scene_1537:
     # あ・れ・ほ・ど！しっぽ振って回るな、って言ってるのに、まだ分からないのかしら！
 
     voice "sp90_s1537_020"
-    l "How many times have I told you not to go wagging your tail and spinning around? Still don't get it?!{#sp90_s1537_020}"
+    l "How many times have I told you to stop wagging your tail at every girl you see?! Has it still not sunk in?!{#sp90_s1537_020}"
 
     # ひ、ひぃっ！ご、誤解です！間違いです！
     voice "sp90_s1537_021"
-    s "H-Hii! It's a m-misunderstanding! A mistake!{#sp90_s1537_021}"
+    s "E-Eek! You've got it all wrong! It's a mistake!{#sp90_s1537_021}"
 
     # 却下！却下却下却下！！言い訳なんか聞きたくないわっ！
     voice "sp90_s1537_022"
-    l "Rejected! Rejected rejected rejected!! I don't want to hear any excuses!{#sp90_s1537_022}"
+    l "No! No, no, no! I don't want to hear your excuses!{#sp90_s1537_022}"
 
     # き、今日という今日はっ！
     voice "sp90_s1537_023"
-    l "T-Today, of all days——!{#sp90_s1537_023}"
+    l "Th-This time, I swear…!{#sp90_s1537_023}"
 
     play sound sfx_0061
     # [BG       stage    vibrate=14]
@@ -243,7 +243,7 @@ label sp90_scene_1537:
 
     # ……二度とそのしっぽを振れないようにしてあげるわ！
     voice "sp90_s1537_035"
-    l "……I'll make sure you can never wag that tail again!{#sp90_s1537_035}"
+    l "…I'll make sure you can never wag that tail again!{#sp90_s1537_035}"
 
     play sound sfx_0061
     # [BG       stage    vibrate=14]
@@ -261,7 +261,7 @@ label sp90_scene_1537:
     s "Ow-ow-ow-ow-ow!!{#sp90_s1537_046}"
 
     # （や、ヤバイっ！殺られるっっ！！）
-    th "N-No, this is bad! I'm gonna be killed!!{#sp90_s1537_047}"
+    th "I-I'm done for! She's gonna kill me!{#sp90_s1537_047}"
 
 
     menu:
@@ -283,7 +283,7 @@ label sp90_scene_1538:
 
     # ホントにうちのバカ犬ときたら、節操がないんだから……。
     voice "sp90_s1538_003"
-    l "Honestly, my stupid dog has no shame at all……{#sp90_s1538_003}"
+    l "Honestly, my stupid dog has no shame at all…{#sp90_s1538_003}"
 
     # そ、そうか？
     voice "sp90_s1538_004"
@@ -291,15 +291,15 @@ label sp90_scene_1538:
 
     # そうよ。ご主人様が見てないところで何をしているのか、分からないとでも思っているの？
     voice "sp90_s1538_005"
-    l "That's right. Do you think I don't know what you get up to when master isn't looking?{#sp90_s1538_005}"
+    l "Do you really think your mistress doesn't know what you get up to behind her back?{#sp90_s1538_005}"
 
     # だから、誤解だってば……。
     voice "sp90_s1538_006"
-    s "I keep telling you, it's a misunderstanding……{#sp90_s1538_006}"
+    s "I keep telling you, it's a misunderstanding…{#sp90_s1538_006}"
 
     # 決めたわっ！バカ犬には……。ホントの犬の気分を味あわせてあげるっ！
     voice "sp90_s1538_007"
-    l "I've decided! For this stupid dog…… I'll let you taste what it's really like to be a dog!{#sp90_s1538_007}"
+    l "I've made up my mind! You stupid dog… I'll show you what it's like to be a real dog!{#sp90_s1538_007}"
 
     # な、何する気だよーーっ！
     voice "sp90_s1538_008"
@@ -309,7 +309,7 @@ label sp90_scene_1538:
     menu:
         "O-Of course I'll run away!{#sp90_c_1538_1577}":
             jump sp90_scene_1577
-        "I'll wash my neck and brace for it.{#sp90_c_1538_1578}":
+        "Brace myself for the worst{#sp90_c_1538_1578}":
             jump sp90_scene_1578
         "Aren't I already living like a dog?!{#sp90_c_1538_1579}":
             jump sp90_scene_1579
@@ -325,7 +325,7 @@ label sp90_scene_1539:
 
     # やっぱり、バカ犬に首輪をつけるのは飼い主としての義務のようね。
     voice "sp90_s1539_003"
-    l "After all, putting a collar on a stupid dog seems to be a pet owner's duty.{#sp90_s1539_003}"
+    l "I suppose it's my duty as your owner to put a collar on you.{#sp90_s1539_003}"
 
     # く、首輪ぁ！？
     voice "sp90_s1539_004"
@@ -333,15 +333,15 @@ label sp90_scene_1539:
 
     # ……バカ犬はわたしの足下にだけひざまずいてればいいのよっ！
     voice "sp90_s1539_005"
-    l "……A stupid dog only needs to kneel at my feet!{#sp90_s1539_005}"
+    l "The only person you should be kneeling before is me, you stupid dog!{#sp90_s1539_005}"
 
     # ううっ……。
     voice "sp90_s1539_006"
-    s "Ugh……{#sp90_s1539_006}"
+    s "Ugh…{#sp90_s1539_006}"
 
     # ……うふふっ。
     voice "sp90_s1539_007"
-    l "……Ufufu.{#sp90_s1539_007}"
+    l "…Hehe.{#sp90_s1539_007}"
 
     # さあ、首をお出しなさい？特別にわたしがつけてあげるんだからね。
     voice "sp90_s1539_008"
@@ -356,13 +356,13 @@ label sp90_scene_1539:
     # うふふふふふ……。新しい首輪、よく似合うわよ。……選ぶの苦労したんだからね？
 
     voice "sp90_s1539_014"
-    l "Ufufufufu…… The new collar suits you.…… I had a hard time picking it out, you know?{#sp90_s1539_014}"
+    l "Hehe… That new collar suits you. You know how long it took me to pick it out?{#sp90_s1539_014}"
 
 
     menu:
         "W-Woof!{#sp90_c_1539_1585}":
             jump sp90_scene_1585
-        "……Ah, thank you.{#sp90_c_1539_1586}":
+        "…Ah, thank you.{#sp90_c_1539_1586}":
             jump sp90_scene_1586
         "Please don't go to so much trouble.{#sp90_c_1539_1587}":
             jump sp90_scene_1587
@@ -378,7 +378,7 @@ label sp90_scene_1540:
 
     # ……くっ、首輪よ！やっぱりバカ犬には首輪が必要なようね！
     voice "sp90_s1540_003"
-    l "……Kuh, a collar! It seems a stupid dog really does need a collar!{#sp90_s1540_003}"
+    l "A-A collar! That's just what a stupid dog like you needs!{#sp90_s1540_003}"
 
     # く、首輪っ！？
     voice "sp90_s1540_004"
@@ -386,7 +386,7 @@ label sp90_scene_1540:
 
     # バカ犬がこのわたしのモノだってことを思い知らせてあげるんだからっ！
     voice "sp90_s1540_005"
-    l "I'm going to make you realize that this stupid dog belongs to me!{#sp90_s1540_005}"
+    l "I'll make sure you never forget who you belong to, you stupid dog!{#sp90_s1540_005}"
 
     # やっ、やめろぉーーーっ！！
     voice "sp90_s1540_006"
@@ -394,7 +394,7 @@ label sp90_scene_1540:
 
     # 返事は『わん』でしょっ！
     voice "sp90_s1540_007"
-    l "The answer is 'woof', right?!{#sp90_s1540_007}"
+    l "You're supposed to say 'woof'!{#sp90_s1540_007}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -405,7 +405,7 @@ label sp90_scene_1540:
     # ……うううっ。なんでこんなことに。
 
     voice "sp90_s1540_013"
-    s "……Ugh. How did it come to this.{#sp90_s1540_013}"
+    s "…Ugh. How did it come to this.{#sp90_s1540_013}"
 
     # あら、なにか文句あるの？
     voice "sp90_s1540_014"
@@ -415,9 +415,9 @@ label sp90_scene_1540:
     menu:
         "I-I'm not a dog!{#sp90_c_1540_1593}":
             jump sp90_scene_1593
-        "No complaints…… Woof!{#sp90_c_1540_1594}":
+        "No complaints… Woof!{#sp90_c_1540_1594}":
             jump sp90_scene_1594
-        "O-One of these days, Louise……{#sp90_c_1540_1595}":
+        "O-One of these days, Louise…{#sp90_c_1540_1595}":
             jump sp90_scene_1595
     return
 
@@ -431,7 +431,7 @@ label sp90_scene_1541:
 
     # 魔法の特訓をするわ！
     voice "sp90_s1541_003"
-    l "We're going to do some special magic training!{#sp90_s1541_003}"
+    l "Time for some intensive magic practice!{#sp90_s1541_003}"
 
     # え、ルイズ。一体どうしたの？
     voice "sp90_s1541_004"
@@ -450,11 +450,11 @@ label sp90_scene_1541:
 
 
     menu:
-        "W-Well, you've improved a bit, haven't you?……{#sp90_c_1541_1601}":
+        "W-Well, you've made some progress…{#sp90_c_1541_1601}":
             jump sp90_scene_1601
         "No, you're doing great!{#sp90_c_1541_1602}":
             jump sp90_scene_1602
-        "Really, it's a waste of effort……{#sp90_c_1541_1603}":
+        "All that effort for nothing…{#sp90_c_1541_1603}":
             jump sp90_scene_1603
     return
 
@@ -468,7 +468,7 @@ label sp90_scene_1542:
 
     # 今日はいいお天気だし、すこし外に出ない？
     voice "sp90_s1542_003"
-    l "It's nice weather today, so how about we go outside a bit?{#sp90_s1542_003}"
+    l "It's lovely out today. Want to go outside for a bit?{#sp90_s1542_003}"
 
     # へっ？もしかして魔法の特訓ですか？
     voice "sp90_s1542_004"
@@ -476,15 +476,15 @@ label sp90_scene_1542:
 
     # ……あれ、なんで分かったの？これから魔法の訓練をしようと思ってたの。当然、手伝ってくれるわよね？
     voice "sp90_s1542_005"
-    l "……Huh, how did you know? I was just about to do magic training. Of course you'll help me, right?{#sp90_s1542_005}"
+    l "…Huh, how did you know? I was just about to do magic training. Of course you'll help me, right?{#sp90_s1542_005}"
 
 
     menu:
         "L-Let me help you!{#sp90_c_1542_1609}":
             jump sp90_scene_1609
-        "B-But I'm busy with a date……{#sp90_c_1542_1610}":
+        "I-I've got a date…{#sp90_c_1542_1610}":
             jump sp90_scene_1610
-        "Training is such a waste of effort……{#sp90_c_1542_1611}":
+        "Training is such a waste of effort…{#sp90_c_1542_1611}":
             jump sp90_scene_1611
     return
 
@@ -498,7 +498,7 @@ label sp90_scene_1543:
 
     # ……そういえば、今日はいいお天気ね。
     voice "sp90_s1543_003"
-    l "……Come to think of it, it's nice weather today.{#sp90_s1543_003}"
+    l "…Come to think of it, it's nice weather today.{#sp90_s1543_003}"
 
     # へっ？
     voice "sp90_s1543_004"
@@ -506,23 +506,23 @@ label sp90_scene_1543:
 
     # なんだか、急に魔法の特訓をしたくなってきちゃった。
     voice "sp90_s1543_005"
-    l "Suddenly I've gotten the urge to do some magic training.{#sp90_s1543_005}"
+    l "I suddenly feel like practicing my magic.{#sp90_s1543_005}"
 
     # ま、まさか……。
     voice "sp90_s1543_006"
-    s "N-No way……{#sp90_s1543_006}"
+    s "N-No way…{#sp90_s1543_006}"
 
     # ……ねえ、バカ犬。手伝ってくれるわよね？
     voice "sp90_s1543_007"
-    l "……Hey, stupid dog. You'll help me, right?{#sp90_s1543_007}"
+    l "…Hey, stupid dog. You'll help me, right?{#sp90_s1543_007}"
 
     # ち、ちなみに拒否権なんかは……。
     voice "sp90_s1543_008"
-    s "B-By the way, do I have the right to refuse……?{#sp90_s1543_008}"
+    s "B-By the way, do I have the right to refuse…?{#sp90_s1543_008}"
 
     # もちろん……。……あるわけないでしょ！
     voice "sp90_s1543_009"
-    l "Of course…… ……As if I'd have one!{#sp90_s1543_009}"
+    l "Of course… you can't!{#sp90_s1543_009}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -537,7 +537,7 @@ label sp90_scene_1543:
 
     # ……どうして、ボクは縛られてるのでありますか？
     voice "sp90_s1543_016"
-    s "……Why am I tied up?{#sp90_s1543_016}"
+    s "…Why am I tied up?{#sp90_s1543_016}"
 
     # はい、このリンゴを持っててね。今日のリンゴは３個よ。
     voice "sp90_s1543_017"
@@ -545,27 +545,27 @@ label sp90_scene_1543:
 
     # まず、頭の上にひとつ乗せて、と。……ん、両手にもひとつずつ持ってるのよ。
     voice "sp90_s1543_018"
-    l "First, put one on top of your head, and…… Mm, you're holding one in each hand too.{#sp90_s1543_018}"
+    l "First, one on your head… There. Now hold one in each hand.{#sp90_s1543_018}"
 
     # な、なんでそんな曲芸じみた設定を！
     voice "sp90_s1543_019"
-    s "W-Why such acrobatic conditions!?{#sp90_s1543_019}"
+    s "W-What is this, a circus act?!{#sp90_s1543_019}"
 
     # うふふ、安心しなさい。見事にリンゴだけを撃ち落してあげる。
     voice "sp90_s1543_020"
-    l "Ufufu, don't worry. I'll shoot down only the apples, beautifully.{#sp90_s1543_020}"
+    l "Hehe, relax. I'll knock those apples right off without hitting anything else.{#sp90_s1543_020}"
 
     # ……もう、誰もゼロのルイズなんて馬鹿にできないようになるんだから！
     voice "sp90_s1543_021"
-    l "……Soon, no one will be able to make fun of Zero Louise again!{#sp90_s1543_021}"
+    l "Soon no one will dare call me Louise the Zero again!{#sp90_s1543_021}"
 
 
     menu:
-        "D-Do you think it'll really succeed……?{#sp90_c_1543_1617}":
+        "D-Do you think it'll really succeed…?{#sp90_c_1543_1617}":
             jump sp90_scene_1617
         "What happens if you fail?{#sp90_c_1543_1618}":
             jump sp90_scene_1618
-        "……I have a bad feeling about this.{#sp90_c_1543_1619}":
+        "…I have a bad feeling about this.{#sp90_c_1543_1619}":
             jump sp90_scene_1619
     return
 
@@ -585,9 +585,9 @@ label sp90_scene_1544:
     menu:
         "I'm being framed!{#sp90_c_1544_1625}":
             jump sp90_scene_1625
-        "Dash away!{#sp90_c_1544_1626}":
+        "Make a run for it!{#sp90_c_1544_1626}":
             jump sp90_scene_1626
-        "Call her a cute master!{#sp90_c_1544_1627}":
+        "Tell her she's a cute mistress!{#sp90_c_1544_1627}":
             jump sp90_scene_1627
     return
 
@@ -609,11 +609,11 @@ label sp90_scene_1545:
 
     # ルイズぅ？ご主人様でしょ！
     voice "sp90_s1545_005"
-    l "Louise? It's 'master', isn't it!{#sp90_s1545_005}"
+    l "Louise? That's 'Mistress' to you!{#sp90_s1545_005}"
 
     # まったく少し甘い顔をしたら……。すぐにこれなんだから！
     voice "sp90_s1545_006"
-    l "Honestly, the moment I show the slightest kindness…… this is what happens!{#sp90_s1545_006}"
+    l "Honestly, the moment I show the slightest kindness… this is what happens!{#sp90_s1545_006}"
 
     # ほらっ、グズグズしてるんじゃないっ！毛布ぐらいは貸してあげるっ。
     voice "sp90_s1545_007"
@@ -625,7 +625,7 @@ label sp90_scene_1545:
 
     # ル、ルイズ横暴ぅぅっ！
     voice "sp90_s1545_009"
-    s "L-Louise, you're so high-handed!{#sp90_s1545_009}"
+    s "L-Louise, you tyrant!{#sp90_s1545_009}"
 
     play sound sfx_0056
     # [SPRITE   lay1     hide]
@@ -633,11 +633,11 @@ label sp90_scene_1545:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+170, level=80][TRANS
     $ dissolve_fx("l_door", type="cg")
-    th "………。……。…。"
+    th "……… …… …{#p1p_15178}"
 
     # ちくしょう、なんで俺がこんな目に……。
     voice "sp90_s1545_015"
-    s "Damn, why does this have to happen to me……{#sp90_s1545_015}"
+    s "Damn, why does this have to happen to me…{#sp90_s1545_015}"
 
     # [SPRITE   lay5     hide]
     # [EVENT_CG event    hide]
@@ -649,7 +649,7 @@ label sp90_scene_1545:
     # ……あら、どうしたのダーリン？ひょっとして、部屋を追い出されたとか？
     $ show_sprites(("k 1", "s 1 sad"))
     voice "sp90_s1545_022"
-    k "……My, what's wrong, darling? Don't tell me you were kicked out of your room?{#sp90_s1545_022}"
+    k "…My, what's wrong, darling? Don't tell me you were kicked out of your room?{#sp90_s1545_022}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # ああ、よしよし。かわいそうに。
@@ -661,7 +661,7 @@ label sp90_scene_1545:
     # もうっ、暗い顔しないの！泣くならあたしの胸で泣きなさい。
     $ show_sprites(("k 4 happy", "s 1 sad"))
     voice "sp90_s1545_026"
-    k "Come on, don't make such a gloomy face! If you're going to cry, cry on my breast.{#sp90_s1545_026}"
+    k "Oh, cheer up! If you need a good cry, you can cry on my shoulder.{#sp90_s1545_026}"
 
 
     menu:
@@ -683,11 +683,11 @@ label sp90_scene_1546:
 
     # ……。
     voice "sp90_s1546_003"
-    l "……"
+    l "…{#ch10_h_007}"
 
     # どうして、このバカ犬はご主人様のありがたみが分からないのかしらね。
     voice "sp90_s1546_004"
-    l "Why can't this stupid dog appreciate the honor of serving a master?{#sp90_s1546_004}"
+    l "Why can't this stupid dog appreciate everything his mistress does for him?{#sp90_s1546_004}"
 
     # え、ええっ！
     voice "sp90_s1546_005"
@@ -695,27 +695,27 @@ label sp90_scene_1546:
 
     # ……出て行きなさい。
     voice "sp90_s1546_006"
-    l "……Get out.{#sp90_s1546_006}"
+    l "…Get out.{#sp90_s1546_006}"
 
     # ま、また、廊下で寝ろとのおおせで……。
     voice "sp90_s1546_007"
-    s "S-So I'm to sleep in the hallway again……{#sp90_s1546_007}"
+    s "S-So I'm to sleep in the hallway again…{#sp90_s1546_007}"
 
     # ……別に廊下からも追い出してあげてもいいのよ？
     voice "sp90_s1546_008"
-    l "……I don't mind kicking you out of the hallway too, you know?{#sp90_s1546_008}"
+    l "…I don't mind kicking you out of the hallway too, you know?{#sp90_s1546_008}"
 
     # バカ犬からノラ犬になってみる？……廊下ぐらいじゃ懲りないんでしょ。
     voice "sp90_s1546_009"
-    l "Want to go from stupid dog to stray dog?…… A hallway won't teach you a lesson, will it.{#sp90_s1546_009}"
+    l "How about going from stupid dog to stray? Sleeping in the hall clearly hasn't taught you a thing.{#sp90_s1546_009}"
 
     # い、いや。そ、それは……。
     voice "sp90_s1546_010"
-    s "N-No. T-That's……{#sp90_s1546_010}"
+    s "N-No. T-That's…{#sp90_s1546_010}"
 
     # ……さあ、出て行きなさい！
     voice "sp90_s1546_011"
-    l "……Now, get out!{#sp90_s1546_011}"
+    l "…Now, get out!{#sp90_s1546_011}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -730,15 +730,15 @@ label sp90_scene_1546:
 
     # 俺だっていつまでもバカ犬じゃないんだ！立派な牙を持った狼だってことを見せてやるさ。もう謝ったからって知らないか
     voice "sp90_s1546_018"
-    s "I'm not going to be a stupid dog forever! I'll show you I'm a wolf with real fangs! And don't think you can get away with it just because you apologized!{#sp90_s1546_018}"
+    s "I won't be your stupid dog forever! I'll show you what a wolf's fangs look like! And then it'll be too late to apologize!{#sp90_s1546_018}"
 
     # そのときになって吠え顔をかくなよ！ルイズっ！はっはっはっ……はははっ……。
     voice "sp90_s1546_019"
-    s "Don't give me that snarl when that time comes! Louise! Hahahaha…… hahaha……{#sp90_s1546_019}"
+    s "Don't come howling to me then, Louise! Hahaha… Ha ha…{#sp90_s1546_019}"
 
     # ……はぁ、どうしよう？
     voice "sp90_s1546_020"
-    s "……Hah, now what?{#sp90_s1546_020}"
+    s "…Hah, now what?{#sp90_s1546_020}"
 
 
     menu:
@@ -746,7 +746,7 @@ label sp90_scene_1546:
             jump sp90_scene_1641
         "Life in the hallway{#sp90_c_1546_1642}":
             jump sp90_scene_1642
-        "To a girl's place……{#sp90_c_1546_1643}":
+        "To a girl's place…{#sp90_c_1546_1643}":
             jump sp90_scene_1643
     return
 
@@ -760,7 +760,7 @@ label sp90_scene_1547:
 
     # うふふ……。……いいことを思いついたわ。
     voice "sp90_s1547_003"
-    l "Ufufu…… ……I've thought of a good idea.{#sp90_s1547_003}"
+    l "Hehe… I've just had a wonderful idea.{#sp90_s1547_003}"
 
     # まてっ、なんだよっ！その笑いはっ！
     voice "sp90_s1547_004"
@@ -776,15 +776,15 @@ label sp90_scene_1547:
 
     # ……フフンフンフン。
     voice "sp90_s1547_007"
-    l "……Fufun fufun fun.{#sp90_s1547_007}"
+    l "…Hmm-hmm-hmm.{#sp90_s1547_007}"
 
     # いや、あのご主人様？な、何を？
     voice "sp90_s1547_008"
-    s "U-Um, master? W-What are you doing?{#sp90_s1547_008}"
+    s "U-Um, mistress? W-What are you doing?{#sp90_s1547_008}"
 
     # 下着は……。うふふ、これなんてどうかしら？
     voice "sp90_s1547_009"
-    l "As for underwear…… Ufufu, how about this?{#sp90_s1547_009}"
+    l "As for underwear… Hehe, how about this?{#sp90_s1547_009}"
 
     # な、なに考えてやがるっ！ルイズっ！
     voice "sp90_s1547_010"
@@ -792,11 +792,11 @@ label sp90_scene_1547:
 
     # ……そんなに女の子が好きなんだったら、女の子になればいいのよっ！
     voice "sp90_s1547_011"
-    l "……If you like girls so much, then just become a girl!{#sp90_s1547_011}"
+    l "…If you like girls so much, then just become a girl!{#sp90_s1547_011}"
 
     # や、やめろっ！早まるなっ！故郷でおかあさんが泣いちゃうぞ！
     voice "sp90_s1547_012"
-    s "S-Stop! Don't rush it! Your mom back home will cry!{#sp90_s1547_012}"
+    s "S-Stop! Don't do anything rash! Think how Mom would cry back home!{#sp90_s1547_012}"
 
     # うるさいっ！バカ犬っ！
     voice "sp90_s1547_013"
@@ -804,7 +804,7 @@ label sp90_scene_1547:
 
     # 一度、女の子の姿になって、乙女の気持ちを分かりなさいっ！
     voice "sp90_s1547_014"
-    l "Become a girl once and understand a maiden's feelings!{#sp90_s1547_014}"
+    l "Try dressing up as a girl for once. Then you'll understand how we feel!{#sp90_s1547_014}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -849,7 +849,7 @@ label sp90_scene_1548:
 
     # うふふ、今日は特別にお化粧も教えてあげるんだからっ！
     voice "sp90_s1548_006"
-    l "Ufufu. As a special treat today, I'll even teach you how to put on makeup!{#sp90_s1548_006}"
+    l "Hehe, today I'll even teach you how to put on makeup!{#sp90_s1548_006}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -897,11 +897,11 @@ label sp90_scene_1549:
 
     # 女の子の気持ちが理解できるようになるまで、ちゃんと教育してあげるんだから！
     voice "sp90_s1549_007"
-    l "I'll give you a proper education until you can understand a girl's feelings!{#sp90_s1549_007}"
+    l "I'll keep teaching you until you understand how girls feel!{#sp90_s1549_007}"
 
     # ご、ご主人様にそんなお手をわずらわせていただかなくても……。
     voice "sp90_s1549_008"
-    s "Y-You don't need to trouble yourself like that, Master…{#sp90_s1549_008}"
+    s "Y-You don't need to trouble yourself like that, Mistress…{#sp90_s1549_008}"
 
     # 遠慮なんてしなくていいわよ……ほらっ！
     voice "sp90_s1549_009"
@@ -913,7 +913,7 @@ label sp90_scene_1549:
 
     # うふふ、いい声で鳴きなさいっ！
     voice "sp90_s1549_011"
-    l "Ufufu. Bark in a nice voice!{#sp90_s1549_011}"
+    l "Hehe, let's hear a nice loud bark!{#sp90_s1549_011}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -924,11 +924,11 @@ label sp90_scene_1549:
     # ……ひ、ひどいです、ご主人様。イ、イヤだっていったのに。
 
     voice "sp90_s1549_017"
-    s "…Y-You're terrible, Master. I told you I didn't want to.{#sp90_s1549_017}"
+    s "…Y-You're terrible, Mistress. I told you I didn't want to.{#sp90_s1549_017}"
 
     # うふふ、今日はそのままおでかけよ。
     voice "sp90_s1549_018"
-    l "Ufufu. We're going out just like this today.{#sp90_s1549_018}"
+    l "Hehe. We're going out just like this today.{#sp90_s1549_018}"
 
     # ……みんなにも紹介してあげるんだから！
     voice "sp90_s1549_019"
@@ -936,11 +936,11 @@ label sp90_scene_1549:
 
     # か、勘弁してください。ご主人様……。
     voice "sp90_s1549_020"
-    s "S-Spare me, Master…{#sp90_s1549_020}"
+    s "S-Spare me, Mistress…{#sp90_s1549_020}"
 
     # ホントに往生際が悪いんだから。……いっそ、首輪もつけちゃおうかしら？
     voice "sp90_s1549_021"
-    l "You really are a sore loser. …Maybe I should put a collar on you, too?{#sp90_s1549_021}"
+    l "You really don't know when to give up… Maybe I should put a collar on you, too?{#sp90_s1549_021}"
 
     # それはいろんな意味でまずいと思います。
     voice "sp90_s1549_022"
@@ -960,7 +960,7 @@ label sp90_scene_1549:
     # うふふ、みんな驚くわよっ！あら、ギーシュにモンモランシー……。
     $ show_sprites(("l 1 happy",))
     voice "sp90_s1549_031"
-    l "Ufufu, everyone will be surprised! Oh my, Guiche and Montmorency…{#sp90_s1549_031}"
+    l "Hehe, everyone will be surprised! Oh my, Guiche and Montmorency…{#sp90_s1549_031}"
 
     # ごきげんよう、モンモランシー、ギーシュ。
     voice "sp90_s1549_032"
@@ -996,7 +996,7 @@ label sp90_scene_1549:
     # そ、そういえばこちらの美しい女性について是非……！
     $ show_sprites(("g 1 shy", "m 4"))
     voice "sp90_s1549_045"
-    th "S-Speaking of which, about this beautiful lady here, I simply must…!{#sp90_s1549_045}"
+    th "B-By the way, won't you introduce me to this lovely lady…?{#sp90_s1549_045}"
 
     # [SPRITE   lay3     image=+856, level=160, dir=1A]
     # ギ、ギーシュ！
@@ -1005,7 +1005,7 @@ label sp90_scene_1549:
     th "G-Guiche!{#sp90_s1549_047}"
 
     # （ひっ、手をとるな！ギーシュ！）[SPRITE   lay4     hide][SPRITE   lay1 
-    th "Eep! Don't take her hand, Guiche!{#sp90_s1549_048}"
+    th "H-Hey! Hands off, Guiche!{#sp90_s1549_048}"
 
     # え、ええとね。こちらは……。
     $ show_sprites(("l 1 sad", "m 1 angry"))
@@ -1054,7 +1054,7 @@ label sp90_scene_1549:
     # 香水のモンモランシーをなめないことね。……けど、まあよく作ったものね。男の子だなんて分からないわよ。
     $ show_sprites(("l 1", "m 1"))
     voice "sp90_s1549_064"
-    th "Don't underestimate Montmorency the Fragrance. …But, well, you did a good job. No one would guess you're a boy.{#sp90_s1549_064}"
+    th "Never underestimate Montmorency the Fragrance. Still, you've done a wonderful job. You'd never guess he was a boy.{#sp90_s1549_064}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay4     image=+572, level=160, dir=2A]
@@ -1067,13 +1067,13 @@ label sp90_scene_1549:
     # まったく、今日ばかりはあきれたわ。男を口説くなんて……。
     $ show_sprites(("g 2 sad", "m 4 sad"))
     voice "sp90_s1549_069"
-    th "Really, you never cease to amaze me — trying to pick up a man like that…{#sp90_s1549_069}"
+    th "You've really outdone yourself today. Flirting with a boy, of all things…{#sp90_s1549_069}"
 
     # [SPRITE   lay4     image=+561, level=160, dir=1A]
     # こ、こんなに清楚で可憐なのに……。
     $ show_sprites(("g 1 sad", "m 4 sad"))
     voice "sp90_s1549_071"
-    th "S-So neat and lovely, too…{#sp90_s1549_071}"
+    th "B-But she looks so sweet and innocent…{#sp90_s1549_071}"
 
 
     menu:
@@ -1081,7 +1081,7 @@ label sp90_scene_1549:
             jump sp90_scene_1665
         "How do you like it, Guiche-sama?{#sp90_c_1549_1666}":
             jump sp90_scene_1666
-        "…W-What's with this atmosphere!{#sp90_c_1549_1667}":
+        "…W-Why's everyone acting so weird?!{#sp90_c_1549_1667}":
             jump sp90_scene_1667
     return
 
@@ -1103,7 +1103,7 @@ label sp90_scene_1550:
 
     # ルイズぅ？ご主人様でしょっ！
     voice "sp90_s1550_005"
-    l "Louise~? It's 'Master', isn't it!{#sp90_s1550_005}"
+    l "Louise? That's 'Mistress' to you!{#sp90_s1550_005}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -1130,13 +1130,13 @@ label sp90_scene_1550:
 
     # バカ犬のその口を開くときは『わん』と『ご主人様』ってつけなさい！
     voice "sp90_s1550_015"
-    l "When that stupid dog opens its mouth, it should say 'woof' and 'Master'!{#sp90_s1550_015}"
+    l "Every time you open that mouth of yours, I want to hear 'woof' and 'Mistress'!{#sp90_s1550_015}"
 
 
     menu:
         "T-That's tyrannical!{#sp90_c_1550_1673}":
             jump sp90_scene_1673
-        "Woof! Master!{#sp90_c_1550_1674}":
+        "Woof! Mistress!{#sp90_c_1550_1674}":
             jump sp90_scene_1674
         "I didn't do anything wrong!{#sp90_c_1550_1675}":
             jump sp90_scene_1675
@@ -1160,19 +1160,19 @@ label sp90_scene_1551:
 
     # ふぅーん。それじゃあ、新しい魔法の実験台にでもなってもらおうかしら？
     voice "sp90_s1551_005"
-    l "Huuuh. In that case, how would you like to be the test subject for my new spell?{#sp90_s1551_005}"
+    l "Oh, really? Then maybe I'll try my new spell on you.{#sp90_s1551_005}"
 
     # はい、反省させていただきます。
     voice "sp90_s1551_006"
-    s "Yes, I'll be sure to repent.{#sp90_s1551_006}"
+    s "Yes, ma'am! I'm sorry!{#sp90_s1551_006}"
 
     # うふふ。それでよしっ！じゃあ、復唱しなさい！
     voice "sp90_s1551_007"
-    l "Ufufu. Good! Now then, repeat after me!{#sp90_s1551_007}"
+    l "Hehe. Good! Now then, repeat after me!{#sp90_s1551_007}"
 
     # これまでのご主人様への数々の失礼な態度、まことに申し訳ありませんでした。
     voice "sp90_s1551_008"
-    l "For all the rude behavior I've shown my Master until now, I'm truly sorry.{#sp90_s1551_008}"
+    l "For all the times I've been rude to my mistress, I sincerely apologize.{#sp90_s1551_008}"
 
     # さあ、復唱よっ。
     voice "sp90_s1551_009"
@@ -1184,11 +1184,11 @@ label sp90_scene_1551:
 
 
     menu:
-        "All my rude behavior toward my Master…{#sp90_c_1551_1681}":
+        "All the times I've been rude to my mistress…{#sp90_c_1551_1681}":
             jump sp90_scene_1681
-        "My Master's various rude behaviors…{#sp90_c_1551_1682}":
+        "All the times my mistress has been rude to me…{#sp90_c_1551_1682}":
             jump sp90_scene_1682
-        "The various attitudes of a rude Master…{#sp90_c_1551_1683}":
+        "All the things my rude mistress has done…{#sp90_c_1551_1683}":
             jump sp90_scene_1683
     return
 
@@ -1202,7 +1202,7 @@ label sp90_scene_1552:
 
     # 聞きなさい。あなた、このまえの洗濯のときの模様をみちゃったの。
     voice "sp90_s1552_003"
-    l "Listen. I saw the way you looked while doing the laundry the other day.{#sp90_s1552_003}"
+    l "Listen. I happened to see you doing the laundry the other day.{#sp90_s1552_003}"
 
     # ……は？
     voice "sp90_s1552_004"
@@ -1227,7 +1227,7 @@ label sp90_scene_1552:
 
     # と思っただけ。言うまい、言うまいと思っていたけど、このまま胸にしまっておくのも無理なようね。
     voice "sp90_s1552_010"
-    l "I just thought that. I was trying not to say it, but I can't exactly keep it to myself.{#sp90_s1552_010}"
+    l "That's all I wanted to ask. I kept telling myself not to bring it up, but I just can't keep it to myself.{#sp90_s1552_010}"
 
     # （ま、まじかよ。俺、そんなことしてたっけ？）
     th "N-No way. Did I really do something like that?{#sp90_s1552_011}"
@@ -1251,7 +1251,7 @@ label sp90_scene_1553:
     $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # 話せば分かる！
     voice "sp90_s1553_002"
-    s "If you'd just talk to me, you'd understand!{#sp90_s1553_002}"
+    s "Let me explain!{#sp90_s1553_002}"
 
     # 問答無用！
     voice "sp90_s1553_003"
@@ -1330,7 +1330,7 @@ label sp90_scene_1555:
 
     # そう……。いい心がけだわ。
     voice "sp90_s1555_005"
-    l "I see… That's a good attitude.{#sp90_s1555_005}"
+    l "Good… That's the spirit.{#sp90_s1555_005}"
 
     # まあ、だからといって手加減なんてしないけど。
     voice "sp90_s1555_006"
@@ -1387,7 +1387,7 @@ label sp90_scene_1556:
 
     # 大馬鹿っ！！
     voice "sp90_s1556_014"
-    l "Great big idiot!!{#sp90_s1556_014}"
+    l "You absolute idiot!{#sp90_s1556_014}"
 
     play sound sfx_0061
     # [BG       stage    vibrate=21]
@@ -1425,7 +1425,7 @@ label sp90_scene_1556:
 
     # したっ！反省した！しましたっっ！！
     voice "sp90_s1556_038"
-    s "I did! I repented! I repented, I tell you!!{#sp90_s1556_038}"
+    s "I am! I'm sorry! I'm really sorry!{#sp90_s1556_038}"
 
     # ……はぁ……はぁ……はぁ……。
     voice "sp90_s1556_039"
@@ -1441,7 +1441,7 @@ label sp90_scene_1556:
 
     # 覚えの悪い犬に、もう一度だけ質問するわ。
     voice "sp90_s1556_042"
-    l "I'll ask this slow dog just one more question.{#sp90_s1556_042}"
+    l "One last time, since you're such a slow learner…{#sp90_s1556_042}"
 
     # はいっ！なんなりとっっ！！
     voice "sp90_s1556_043"
@@ -1451,7 +1451,7 @@ label sp90_scene_1556:
     $ dissolve_fx("l_stepon_s_3", type="cg")
     # あなたのご主人は誰だったかしら？
     voice "sp90_s1556_045"
-    l "Who was your master, again?{#sp90_s1556_045}"
+    l "Remind me, who's your mistress?{#sp90_s1556_045}"
 
     # そ、それはもちろん……。
     voice "sp90_s1556_046"
@@ -1498,7 +1498,7 @@ label sp90_scene_1557:
 
     # ま、まあ、でも、今日はこんなところでいいかしらね。
     voice "sp90_s1557_008"
-    l "W-Well, but… I suppose today can end here.{#sp90_s1557_008}"
+    l "W-Well… I suppose that's enough for today.{#sp90_s1557_008}"
 
     # （ほっ……。助かった……）→ next scene 1560
     th "Phew… I made it…{#sp90_s1557_009}"
@@ -1525,7 +1525,7 @@ label sp90_scene_1558:
 
     # 慈悲深きご主人様、どうかこの哀れな犬っころをお許しください。
     voice "sp90_s1558_005"
-    s "O merciful Master, please forgive this pitiful little dog.{#sp90_s1558_005}"
+    s "O merciful Mistress, please forgive this poor little pup!{#sp90_s1558_005}"
 
     # いいわ。許してあげる。でも、今回だけよ。
     voice "sp90_s1558_006"
@@ -1552,11 +1552,11 @@ label sp90_scene_1559:
 
     # ええっと……。ご主人様……顔が、怖いです……よ？
     voice "sp90_s1559_004"
-    s "Um… Master… your face is scary… I think?{#sp90_s1559_004}"
+    s "Um… Mistress? You're giving me a rather frightening look…{#sp90_s1559_004}"
 
     # ……そう。分かったわ。あくまでそういう態度なのね。
     voice "sp90_s1559_005"
-    l "…I see. I understand. So that's the attitude you're sticking with.{#sp90_s1559_005}"
+    l "…I see. So that's how you want to play it.{#sp90_s1559_005}"
 
     # あ、い、いや、やっぱ今のナシ！
     voice "sp90_s1559_006"
@@ -1622,7 +1622,7 @@ label sp90_scene_1561:
     $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # す、隙あり！
     voice "sp90_s1561_002"
-    s "An opening!{#sp90_s1561_002}"
+    s "N-Now's my chance!{#sp90_s1561_002}"
 
     # 逃がさないわよ！
     voice "sp90_s1561_003"
@@ -1690,7 +1690,7 @@ label sp90_scene_1563:
     $ dissolve_fx("l_stepon_s", type="cg", new_music="t29")
     # キャインキャイン！
     voice "sp90_s1563_002"
-    s "Kyah! Kyah!{#sp90_s1563_002}"
+    s "Yip! Yip!{#sp90_s1563_002}"
 
     # ……な、なんのつもり？
     voice "sp90_s1563_003"
@@ -1756,7 +1756,7 @@ label sp90_scene_1564:
 
     # 誠意が感じられないのよっ！！
     voice "sp90_s1564_004"
-    l "I don't feel any sincerity!!{#sp90_s1564_004}"
+    l "You don't sound sorry at all!{#sp90_s1564_004}"
 
     # りっ、理不尽なぁっ！
     voice "sp90_s1564_005"
@@ -1804,7 +1804,7 @@ label sp90_scene_1564:
 
     # さあ、サイト！あなたのご主人様はどんなご主人様？
     voice "sp90_s1564_026"
-    l "Now, Saito! What kind of mistress is your mistress?{#sp90_s1564_026}"
+    l "Tell me, Saito! What sort of mistress am I?{#sp90_s1564_026}"
 
     # ルイズ様は……、
     voice "sp90_s1564_027"
@@ -1847,7 +1847,7 @@ label sp90_scene_1565:
 
     # でも、全部本当のことだろ！
     voice "sp90_s1565_007"
-    s "But it's all true, isn't it!{#sp90_s1565_007}"
+    s "But it's all true!{#sp90_s1565_007}"
 
     # ええ、そうよっ！
     voice "sp90_s1565_008"
@@ -1855,7 +1855,7 @@ label sp90_scene_1565:
 
     # サ、サイトが分かればいいのよ！
     voice "sp90_s1565_009"
-    l "I-it's fine as long as Saito understands!{#sp90_s1565_009}"
+    l "A-As long as you understand, Saito!{#sp90_s1565_009}"
 
     # けどっ！
     voice "sp90_s1565_010"
@@ -1886,7 +1886,7 @@ label sp90_scene_1566:
 
     # わんわん！どうぞ、犬めとお呼びください。
     voice "sp90_s1566_004"
-    s "Woof woof! Please, call me 'dog'.{#sp90_s1566_004}"
+    s "Woof woof! Please, call me your dog!{#sp90_s1566_004}"
 
     # はあっ、もういいわよ。許してあげる。でも、本当に今回だけよ。
     voice "sp90_s1566_005"
@@ -1921,7 +1921,7 @@ label sp90_scene_1567:
 
     # ……リフジン？聞き間違いかしら。な、なにか変な声が聞こえた気がしたけど。
     voice "sp90_s1567_003"
-    l "…Rifujin? Did I mishear? I thought I heard something odd just now.{#sp90_s1567_003}"
+    l "…Unreasonable? Did I hear that right? I thought you said something strange…{#sp90_s1567_003}"
 
     # 念のために聞いてあげるから、もう一度、言ってみなさい！
     voice "sp90_s1567_004"
@@ -1947,7 +1947,7 @@ label sp90_scene_1567:
 
     # お顔が、なんだか……、スゴイコトニナッテマスヨ……？
     voice "sp90_s1567_010"
-    s "Your face is, like… getting all scary…?{#sp90_s1567_010}"
+    s "M-Mistress… You're making a really scary face…{#sp90_s1567_010}"
 
     # ……ご、ごっ、ごめん。や、やっぱ今の間違いっ！
     voice "sp90_s1567_011"
@@ -1959,7 +1959,7 @@ label sp90_scene_1567:
 
     # 今日という今日は！徹底的にしつけてあげるっっ！！
     voice "sp90_s1567_013"
-    l "Today of all days—I'll train you thoroughly!!{#sp90_s1567_013}"
+    l "This time I'll teach you a lesson you won't forget!{#sp90_s1567_013}"
 
     play sound sfx_0061
     # [BG       stage    vibrate=21]
@@ -2152,11 +2152,11 @@ label sp90_scene_1572:
     # [SPRITE   lay5     hide, reset]
     # ぐぎゃぁぁぁぁぁっっっ！！そこはしっぽじゃなくてぇぇぇぇぇっっっ！！
     voice "sp90_s1572_014"
-    s "Guhyaaaa!! That's not my tail!!{#sp90_s1572_014}"
+    s "Aaaagh! That's not my tail!{#sp90_s1572_014}"
 
     # ……嫌い！嫌い！バカ犬なんて大嫌いなんだから！
     voice "sp90_s1572_015"
-    l "I hate it! I hate it! I hate stupid dogs!{#sp90_s1572_015}"
+    l "I hate you! I hate you! I can't stand you, you stupid dog!{#sp90_s1572_015}"
 
     play sound sfx_0061
     # [BG       stage    vibrate=14]
@@ -2179,11 +2179,11 @@ label sp90_scene_1572:
 
     # こ、こ、こ、これ以上は……男の尊厳が……。
     voice "sp90_s1572_028"
-    s "T-this is… a man's dignity…{#sp90_s1572_028}"
+    s "A-Any more of this and my manhood…{#sp90_s1572_028}"
 
     # あんたのご主人様がだれなのかっ！たっぷり体に教え込んであげるんだからーーーっっ！！
     voice "sp90_s1572_029"
-    l "Who your mistress is—I'll teach it to your body thoroughly!!{#sp90_s1572_029}"
+    l "I'll make sure you never forget who your mistress is!{#sp90_s1572_029}"
 
     play sound sfx_0061
     # [BG       stage    vibrate=14]
@@ -2214,7 +2214,7 @@ label sp90_scene_1572:
 
     # ひ……ひい……。た、助かった……。
     voice "sp90_s1572_044"
-    s "Hee… hee… I-I survived…{#sp90_s1572_044}"
+    s "P-Phew… I'm alive…{#sp90_s1572_044}"
 
     # [EVENT_CG event    image=+163, level=80]
     $ dissolve_fx("l_stepon_s_3", type="cg")
@@ -2224,7 +2224,7 @@ label sp90_scene_1572:
 
     # バカ犬のご主人様はだれ？……わたしは、サイトのなに？
     voice "sp90_s1572_047"
-    l "Who's the stupid dog's mistress? …And what am I to you, Saito?{#sp90_s1572_047}"
+    l "Who's your mistress, you stupid dog? …What am I to you, Saito?{#sp90_s1572_047}"
 
     # う、うっ……。
     voice "sp90_s1572_048"
@@ -2249,11 +2249,11 @@ label sp90_scene_1573:
     $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # ……お、俺のご主人様は、
     voice "sp90_s1573_002"
-    s "…M-my mistress is,"
+    s "…M-My mistress is…"
 
     # う、麗しのルイズ様です！
     voice "sp90_s1573_003"
-    s "u—lovely Louise-sama!{#sp90_s1573_003}"
+    s "L-Lovely Louise-sama!{#sp90_s1573_003}"
 
     # [EVENT_CG event    image=+162, level=80]
     $ dissolve_fx("l_stepon_s_2", type="cg")
@@ -2263,7 +2263,7 @@ label sp90_scene_1573:
 
     # バ、バカ犬のご主人様は、世界でたった一人。このわたししかいないんだからね！
     voice "sp90_s1573_006"
-    l "The stupid dog's mistress is the only one in the world. There's no one but me, got it!{#sp90_s1573_006}"
+    l "Y-You've only got one mistress in the whole world, you stupid dog! And that's me!{#sp90_s1573_006}"
 
     # → next scene 1576
     jump sp90_scene_1576
@@ -2294,7 +2294,7 @@ label sp90_scene_1574:
 
     # ……それとも。まさか、変なクセとかついたんじゃないでしょうね？
     voice "sp90_s1574_006"
-    l "…Or maybe. You didn't pick up some weird habit, did you?{#sp90_s1574_006}"
+    l "…Or… Don't tell me you're starting to enjoy this?{#sp90_s1574_006}"
 
     # 滅相もないっ！！俺は最初からご主人様にメロメロです！
     voice "sp90_s1574_007"
@@ -2308,7 +2308,7 @@ label sp90_scene_1574:
 
     # とにかくっ！バカ犬は、ご主人様だけ見ていればいいのっ！分かった？
     voice "sp90_s1574_010"
-    l "Anyway! The stupid dog only needs to look at his mistress! Got it?{#sp90_s1574_010}"
+    l "Anyway, you should only have eyes for your mistress! Got it?{#sp90_s1574_010}"
 
     # わ、わんわんっ！！
     voice "sp90_s1574_011"
@@ -2327,15 +2327,15 @@ label sp90_scene_1575:
     $ dissolve_fx("l_stepon_s_3", type="cg", new_music="t29")
     # ……お、俺のご主人様は、
     voice "sp90_s1575_002"
-    s "…M-my mistress is,"
+    s "…M-My mistress is…"
 
     # 麗しの女王様です！
     voice "sp90_s1575_003"
-    s "Lovely queen!{#sp90_s1575_003}"
+    s "my beautiful queen!{#sp90_s1575_003}"
 
     # なんですって！まさかあんた、女王様にまで色目を！
     voice "sp90_s1575_004"
-    l "What was that?! Don't tell me you're making eyes at a queen too!{#sp90_s1575_004}"
+    l "What was that?! Don't tell me you're making eyes at the queen too!{#sp90_s1575_004}"
 
     # え？いや、そういう意味じゃなくて……。
     voice "sp90_s1575_005"
@@ -2343,7 +2343,7 @@ label sp90_scene_1575:
 
     # ……よ、よくもまぁ……。学院の女の子だけでは飽き足らず、アンリエッタ様まで毒牙にかける気なのね！
     voice "sp90_s1575_006"
-    l "…How dare you… Not content with the girls at the academy, now you want to sink your fangs into Henrietta-sama too!{#sp90_s1575_006}"
+    l "…H-How dare you… The girls at the academy aren't enough for you? Now you're after Henrietta-sama too?!{#sp90_s1575_006}"
 
     # い、いや。あの、その……。
     voice "sp90_s1575_007"
@@ -2409,7 +2409,7 @@ label sp90_scene_1577:
 
     # ……逃げられるはずないでしょ？少しは学習しなさいっ！
     voice "sp90_s1577_003"
-    l "…As if you could ever escape? Do a little learning for once!{#sp90_s1577_003}"
+    l "You really thought you could escape? Don't you ever learn?{#sp90_s1577_003}"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -2439,7 +2439,7 @@ label sp90_scene_1578:
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # く、首を洗って覚悟を決めるか……。
     voice "sp90_s1578_002"
-    s "K-Kuh… wash your neck and brace yourself…{#sp90_s1578_002}"
+    s "G-Guess I'd better brace myself for the worst…{#sp90_s1578_002}"
 
     # あら？ずいぶんおとなしいのね？
     voice "sp90_s1578_003"
@@ -2474,7 +2474,7 @@ label sp90_scene_1579:
 
     # ……な、なんですって！
     voice "sp90_s1579_003"
-    l "……W-What did you say?!{#sp90_s1579_003}"
+    l "…W-What did you say?!{#sp90_s1579_003}"
 
     # ふんっ！だったらホントの犬の生活になっても文句はないわよねっ！
     voice "sp90_s1579_004"
@@ -2503,7 +2503,7 @@ label sp90_scene_1580:
 
     # うふふ、なかなか似合うじゃない。
     voice "sp90_s1580_008"
-    l "Ufufu, it actually suits you, doesn't it?{#sp90_s1580_008}"
+    l "Hehe, it actually suits you, doesn't it?{#sp90_s1580_008}"
 
     # く、首輪なんて、今すぐはずせ！
     voice "sp90_s1580_009"
@@ -2530,7 +2530,7 @@ label sp90_scene_1580:
 
     # ご、ご主人様。く、鎖をゆるめてっ！首……吊ってる……。
     voice "sp90_s1580_022"
-    s "M-Master! Kuh, loosen the chain! My neck… it's choking me…{#sp90_s1580_022}"
+    s "M-Mistress, loosen the chain! I… can't breathe…{#sp90_s1580_022}"
 
     # 男の子でしょっ！我慢しなさいっ！
     voice "sp90_s1580_023"
@@ -2542,11 +2542,11 @@ label sp90_scene_1580:
 
     # うふふ、なにか楽しいわね。コレ？
     voice "sp90_s1580_025"
-    l "Ufufu, this is kind of fun, isn't it? This?{#sp90_s1580_025}"
+    l "Hehe, this is kind of fun!{#sp90_s1580_025}"
 
     # ルイズっ、いやご主人様っ！その目やばい！目がイってるって！
     voice "sp90_s1580_026"
-    s "Louise! I mean, Master! Those eyes are bad news! Your eyes are totally frenzied!{#sp90_s1580_026}"
+    s "Louise! I mean, Mistress! That look in your eyes… You're scaring me!{#sp90_s1580_026}"
 
     # 犬はワンでしょっ！バカ犬っ！やっぱりおしおきしかないのかしら？
     voice "sp90_s1580_027"
@@ -2574,7 +2574,7 @@ label sp90_scene_1580:
     l "Come on, stupid dog. You can only say 'woof', right?{#sp90_s1580_040}"
 
     # （……ほ、本気の目だよ）
-    th "Hm, those are serious eyes…{#sp90_s1580_041}"
+    th "S-She means it…{#sp90_s1580_041}"
 
     # さあ、バカ犬？お返事は？
     voice "sp90_s1580_042"
@@ -2582,11 +2582,11 @@ label sp90_scene_1580:
 
 
     menu:
-        "Don't mess with me, Louise!{#sp90_c_1580_1581}":
+        "Knock it off, Louise!{#sp90_c_1580_1581}":
             jump sp90_scene_1581
         "Woof woof woof!{#sp90_c_1580_1582}":
             jump sp90_scene_1582
-        "Master! I need the bathroom!{#sp90_c_1580_1583}":
+        "Mistress! I need the bathroom!{#sp90_c_1580_1583}":
             jump sp90_scene_1583
     return
 
@@ -2599,7 +2599,7 @@ label sp90_scene_1581:
     $ dissolve_fx("s_dog_3", type="cg", new_music="t29")
     # ふざけるな、ルイズ！これ以上、付き合うほどお人よしじゃねーぞ。
     voice "sp90_s1581_002"
-    s "Don't mess with me, Louise! I'm not good-natured enough to put up with this any longer!{#sp90_s1581_002}"
+    s "Knock it off, Louise! I'm done playing along!{#sp90_s1581_002}"
 
     # バカ犬っ！しゃべるんじゃない！
     voice "sp90_s1581_003"
@@ -2632,7 +2632,7 @@ label sp90_scene_1582:
     $ dissolve_fx("s_dog", type="cg")
     # ……あ～ら、よくできたわね。バカ犬にしては上出来よ？
     voice "sp90_s1582_004"
-    l "……Oh my, well done. Not bad for a stupid dog, hmm?{#sp90_s1582_004}"
+    l "…Oh my, well done. Not bad for a stupid dog, hmm?{#sp90_s1582_004}"
 
     # わんっ！
     voice "sp90_s1582_005"
@@ -2644,7 +2644,7 @@ label sp90_scene_1582:
     # なによその目はっ！歯向かうなら、即お仕置きよ！
     $ dissolve_fx("s_dog_3", duration=1.0, type="cg", hide=True, window_hide=True)
     voice "sp90_s1582_007"
-    l "What's with that look?! If you're going to defy me, that's an instant punishment!{#sp90_s1582_007}"
+    l "What's that look for?! Defy me and I'll punish you on the spot!{#sp90_s1582_007}"
 
     # → next scene 1584
     jump sp90_scene_1584
@@ -2659,7 +2659,7 @@ label sp90_scene_1583:
     $ dissolve_fx("s_dog_3", type="cg", new_music="t29")
     # ご主人様っ、トイレっ！
     voice "sp90_s1583_002"
-    s "Master! I need the bathroom!{#sp90_s1583_002}"
+    s "Mistress! I need the bathroom!{#sp90_s1583_002}"
 
     # ま、まじめに言ってるの？
     voice "sp90_s1583_003"
@@ -2667,11 +2667,11 @@ label sp90_scene_1583:
 
     # ……しょうがねーだろ？トイレはトイレなんだ。
     voice "sp90_s1583_004"
-    s "……Can't be helped, right? When you gotta go, you gotta go.{#sp90_s1583_004}"
+    s "…What am I supposed to do? When you gotta go, you gotta go.{#sp90_s1583_004}"
 
     # ごごご、ご主人様にっ！なんて口を聞いてるの？お、おしおきなんだからっ！
     voice "sp90_s1583_005"
-    l "M-M-Master! How dare you talk to me like that?! I-I'm punishing you, you know!{#sp90_s1583_005}"
+    l "H-How dare you talk to your mistress like that?! Y-You're in for a spanking!{#sp90_s1583_005}"
 
     play sound sfx_0071
     # [BG       stage    vibrate=14]
@@ -2689,7 +2689,7 @@ label sp90_scene_1583:
 
     # きゃぃーん！
     voice "sp90_s1583_017"
-    s "Kyaain!{#sp90_s1583_017}"
+    s "Yelp!{#sp90_s1583_017}"
 
     # → next scene 1584
     jump sp90_scene_1584
@@ -2704,7 +2704,7 @@ label sp90_scene_1584:
     $ dissolve_fx("s_dog_3", type="cg", new_music="t29")
     # えいっ！えいっ！えいっ！
     voice "sp90_s1584_002"
-    l "Ei! Ei! Ei!{#sp90_s1584_002}"
+    l "Take that! And that! And that!{#sp90_s1584_002}"
 
     play sound sfx_0071
     # [BG       stage    vibrate=14]
@@ -2730,7 +2730,7 @@ label sp90_scene_1584:
 
     # ぎにゃあ！
     voice "sp90_s1584_016"
-    s "Ginyaa!{#sp90_s1584_016}"
+    s "Yaaagh!{#sp90_s1584_016}"
 
     # [EVENT_CG event    image=+166, level=80]
     $ dissolve_fx("s_dog_2", type="cg")
@@ -2760,7 +2760,7 @@ label sp90_scene_1585:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……わ、わん！
     voice "sp90_s1585_002"
-    s "……W-Woof!{#sp90_s1585_002}"
+    s "…W-Woof!{#sp90_s1585_002}"
 
     # あらあら、物分かりがいいわね……。
     voice "sp90_s1585_003"
@@ -2778,17 +2778,17 @@ label sp90_scene_1585:
 
     # ……えっ？
     voice "sp90_s1585_007"
-    s "……Huh?{#sp90_s1585_007}"
+    s "…Huh?{#sp90_s1585_007}"
 
     # [EVENT_CG event    image=+165, level=80]
     $ dissolve_fx("s_dog", type="cg")
     # 返事は『わん』でしょ！
     voice "sp90_s1585_009"
-    l "Your answer is 'woof', isn't it!{#sp90_s1585_009}"
+    l "You're supposed to say 'woof'!{#sp90_s1585_009}"
 
     # きゃっ、キャイン！
     voice "sp90_s1585_010"
-    s "Kyah! Kyaain!{#sp90_s1585_010}"
+    s "Y-Yelp!{#sp90_s1585_010}"
 
     # → next scene 1588
     jump sp90_scene_1588
@@ -2803,7 +2803,7 @@ label sp90_scene_1586:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……あ、ありがとうございます。
     voice "sp90_s1586_002"
-    s "……Ah, thank you.{#sp90_s1586_002}"
+    s "…Ah, thank you.{#sp90_s1586_002}"
 
     # 返事は『わん』よっ！
     voice "sp90_s1586_003"
@@ -2811,7 +2811,7 @@ label sp90_scene_1586:
 
     # ……わ、わんっ！わんわん！
     voice "sp90_s1586_004"
-    s "……W-Woof! Woof woof!{#sp90_s1586_004}"
+    s "…W-Woof! Woof woof!{#sp90_s1586_004}"
 
     # → next scene 1588
     jump sp90_scene_1588
@@ -2834,15 +2834,15 @@ label sp90_scene_1587:
 
     # いや、だって。首輪なんて……。
     voice "sp90_s1587_004"
-    s "No, it's just… a collar is…{#sp90_s1587_004}"
+    s "No, it's just… a collar…{#sp90_s1587_004}"
 
     # ばっ、バカ犬のくせに生意気に人間の言葉を話してるんじゃないわよっ！
     voice "sp90_s1587_005"
-    l "D-Don't you get cheeky with me, you stupid dog, talking like a human!{#sp90_s1587_005}"
+    l "D-Don't you dare talk like a human, you stupid dog!{#sp90_s1587_005}"
 
     # バカ犬なんて『わん』だけ言ってれば十分なんだからねっ！
     voice "sp90_s1587_006"
-    l "A stupid dog only needs to say 'woof', and that's more than enough!{#sp90_s1587_006}"
+    l "All a stupid dog needs to say is 'woof'!{#sp90_s1587_006}"
 
     # ううっ、分かりました……わんっ！
     voice "sp90_s1587_007"
@@ -2873,7 +2873,7 @@ label sp90_scene_1588:
 
     # 『わん』でしょ？『わん』！
     voice "sp90_s1588_005"
-    l "It's 'woof', right? 'Woof'!{#sp90_s1588_005}"
+    l "What did I say? 'Woof'!{#sp90_s1588_005}"
 
     # あら、できないっていうの？やっぱりバカ犬はバカ犬ね……。
     voice "sp90_s1588_006"
@@ -2905,7 +2905,7 @@ label sp90_scene_1589:
 
     # ……い、１回……２回……３回っ！
     voice "sp90_s1589_004"
-    s "……O-One… two… three!{#sp90_s1589_004}"
+    s "…O-One… two… three!{#sp90_s1589_004}"
 
     # わ、わん！
     voice "sp90_s1589_005"
@@ -2923,7 +2923,7 @@ label sp90_scene_1589:
     # [SPRITE   lay5     hide, reset]
     # き、きゃあっ！
     voice "sp90_s1589_015"
-    l "K-Kyah!{#sp90_s1589_015}"
+    l "E-Eek!{#sp90_s1589_015}"
 
     # な、何で飛びついてきてるのよ！
     voice "sp90_s1589_016"
@@ -2937,7 +2937,7 @@ label sp90_scene_1589:
     $ dissolve_fx("s_dog_2", type="cg")
     # ち、ちょっと！どこ触ってるのっ！ち、ちちち、調子にのるんじゃなぁ～いっ！
     voice "sp90_s1589_019"
-    l "H-Hey! Where are you touching?! D-Don't, don't, don't get carried away now!{#sp90_s1589_019}"
+    l "H-Hey! Watch those hands! D-Don't get carried away!{#sp90_s1589_019}"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -2952,7 +2952,7 @@ label sp90_scene_1589:
     # [SPRITE   lay5     hide, reset]
     # きゃっ、キャイ～ン！
     voice "sp90_s1589_030"
-    s "Kyah! Kya~in!{#sp90_s1589_030}"
+    s "Y-Yelp!{#sp90_s1589_030}"
 
     # → next scene 1592
     jump sp90_scene_1592
@@ -2971,11 +2971,11 @@ label sp90_scene_1590:
 
     # ふーん。バカ犬のクセに生意気ね。
     voice "sp90_s1590_003"
-    l "Huuuh. Cheeky for a stupid dog, aren't you?{#sp90_s1590_003}"
+    l "Oh? Awfully cheeky for a stupid dog.{#sp90_s1590_003}"
 
     # 美しい令嬢にひざまずくこと以上の名誉はこの世には存在しないとか思わないの？
     voice "sp90_s1590_004"
-    l "Don't you think there's no greater honor in this world than kneeling before a beautiful young lady?{#sp90_s1590_004}"
+    l "What greater honor could there be than kneeling before a beautiful young lady?{#sp90_s1590_004}"
 
     # そ、そんな名誉はいらねーっ！第一、ホントの令嬢は『３回まわってワン！』なんて要求しないっ！
     voice "sp90_s1590_005"
@@ -3003,7 +3003,7 @@ label sp90_scene_1590:
 
     # き、きゃいーん！
     voice "sp90_s1590_019"
-    s "K-Kyaiin!"
+    s "Y-Yelp!"
 
     # → next scene 1592
     jump sp90_scene_1592
@@ -3018,11 +3018,11 @@ label sp90_scene_1591:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……３回まわってワン！
     voice "sp90_s1591_002"
-    s "……Spin three times and woof!{#sp90_s1591_002}"
+    s "…Spin three times and woof!{#sp90_s1591_002}"
 
     # ？？？……なによ、それ？
     voice "sp90_s1591_003"
-    l "???……What's that supposed to be?{#sp90_s1591_003}"
+    l "…What's that supposed to mean?{#sp90_s1591_003}"
 
     # ちゃんと『３回まわってワン！』って言いなさいっ！
     voice "sp90_s1591_004"
@@ -3034,7 +3034,7 @@ label sp90_scene_1591:
 
     # ……ほら、ちゃんとご主人様の命令どおりに言ってるだろ？
     voice "sp90_s1591_006"
-    s "……See? I said it exactly as you ordered, Master, didn't I?{#sp90_s1591_006}"
+    s "…See, Mistress? I said it just like you told me to.{#sp90_s1591_006}"
 
     # [EVENT_CG event    image=+167, level=80]
     $ dissolve_fx("s_dog_3", type="cg")
@@ -3062,11 +3062,11 @@ label sp90_scene_1591:
 
     # き、きゃいーん！
     voice "sp90_s1591_021"
-    s "K-Kyaiin!"
+    s "Y-Yelp!"
 
     # バカ犬には反省ってものを教えてあげるわっ！
     voice "sp90_s1591_022"
-    l "I'll teach this stupid dog what remorse is!{#sp90_s1591_022}"
+    l "I'll teach you to be sorry, you stupid dog!{#sp90_s1591_022}"
 
     # → next scene 1592
     jump sp90_scene_1592
@@ -3097,29 +3097,29 @@ label sp90_scene_1593:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # お、俺は犬じゃないっ！
     voice "sp90_s1593_002"
-    s "Oh, I'm not a dog!{#sp90_s1593_002}"
+    s "I-I'm not a dog!{#sp90_s1593_002}"
 
     # [EVENT_CG event    image=+166, level=80]
     $ dissolve_fx("s_dog_2", type="cg")
     # ……だ、だから困ってるのよっ！
     voice "sp90_s1593_004"
-    l "……T-That's why I'm at my wit's end!{#sp90_s1593_004}"
+    l "…T-That's why I'm at my wit's end!{#sp90_s1593_004}"
 
     # まったく、ご主人様をほったらかして、よその子のところに行ってばかり。
     voice "sp90_s1593_005"
-    l "Honestly, leaving your master all alone and always running off to other girls.{#sp90_s1593_005}"
+    l "Honestly! You're always leaving your mistress all alone and running off to other girls.{#sp90_s1593_005}"
 
     # （ぎ、ぎくっ！）[EVENT_CG event    image=+165, level=80]
     $ dissolve_fx("s_dog", type="cg")
-    th "G-Gasp!{#sp90_s1593_006}"
+    th "Uh-oh!{#sp90_s1593_006}"
 
     # ほ、ホントにだらしないんだからっ！
     voice "sp90_s1593_007"
-    l "Y-You're so sloppy!{#sp90_s1593_007}"
+    l "Y-You just can't resist a pretty face!{#sp90_s1593_007}"
 
     # ……わ、わん！どうぞ犬と呼んでくださいワン！
     voice "sp90_s1593_008"
-    s "……W-Woof! Please call me a dog, woof!{#sp90_s1593_008}"
+    s "…W-Woof! Please call me a dog, woof!{#sp90_s1593_008}"
 
     # → next scene 1596
     jump sp90_scene_1596
@@ -3134,11 +3134,11 @@ label sp90_scene_1594:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # も、文句はないです……ワン！
     voice "sp90_s1594_002"
-    s "N-No complaints…… Woof!{#sp90_s1594_002}"
+    s "N-No complaints… Woof!{#sp90_s1594_002}"
 
     # ……ふん。いつもそれぐらい素直でいることね。
     voice "sp90_s1594_003"
-    l "……Hmph. Always stay that obedient, all right?{#sp90_s1594_003}"
+    l "…Hmph. You should be this obedient all the time.{#sp90_s1594_003}"
 
     # → next scene 1596
     jump sp90_scene_1596
@@ -3153,20 +3153,20 @@ label sp90_scene_1595:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ち、ちくしょう！い、いつかはルイズに……逆に……。
     voice "sp90_s1595_002"
-    s "D-Damn it! S-Someday I'll turn the tables on Louise……{#sp90_s1595_002}"
+    s "D-Damn it! O-One day I'll make Louise… I'll turn the tables on her…{#sp90_s1595_002}"
 
     # （逆に……）
-    th "The other way around……{#sp90_s1595_003}"
+    th "Turn the tables…{#sp90_s1595_003}"
 
     # ふふっ……ふふふふふ……。
     voice "sp90_s1595_004"
-    s "Fufu…… Fufufufufu……{#sp90_s1595_004}"
+    s "Heh… Heh heh heh…{#sp90_s1595_004}"
 
     # [EVENT_CG event    image=+166, level=80]
     $ dissolve_fx("s_dog_2", type="cg")
     # ななな、何を笑いだすのよっ！気持ち悪いっ！
     voice "sp90_s1595_006"
-    l "W-What are you laughing at! It's gross!{#sp90_s1595_006}"
+    l "W-What's so funny?! You're creeping me out!{#sp90_s1595_006}"
 
     # な、なんでもありませんですっ！
     voice "sp90_s1595_007"
@@ -3176,7 +3176,7 @@ label sp90_scene_1595:
     $ dissolve_fx("s_dog_3", type="cg")
     # う、嘘おっしゃいっ！何を考えてたのよっ！
     voice "sp90_s1595_009"
-    l "D-Don't lie to me! What were you thinking about!{#sp90_s1595_009}"
+    l "D-Don't lie to me! What were you thinking about?!{#sp90_s1595_009}"
 
     play sound sfx_0061
     # [BG       stage    vibrate=14]
@@ -3195,7 +3195,7 @@ label sp90_scene_1595:
     # [SPRITE   lay5     hide, reset]
     # きゃいんきゃいん！
     voice "sp90_s1595_024"
-    s "Kya-in, kya-in!{#sp90_s1595_024}"
+    s "Yip! Yip!{#sp90_s1595_024}"
 
     # [EVENT_CG event    image=+165, level=80]
     # → next scene 1596
@@ -3211,39 +3211,39 @@ label sp90_scene_1596:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # そう、ね……。
     voice "sp90_s1596_002"
-    l "Yes……{#sp90_s1596_002}"
+    l "Yes…{#sp90_s1596_002}"
 
     # サイトが誰の使い魔か、もう一度はっきりさせる必要があるかしらね。
     voice "sp90_s1596_003"
-    l "I wonder if I should make it clear once again whose familiar Saito is.{#sp90_s1596_003}"
+    l "Maybe I should remind you whose familiar you are, Saito.{#sp90_s1596_003}"
 
     # ……へっ？
     voice "sp90_s1596_004"
-    s "……Huh?"
+    s "…Huh?{#p1p_15543}"
 
     # 犬といったらもちろん散歩、よね？
     voice "sp90_s1596_005"
-    l "Dogs mean walks, of course, right?{#sp90_s1596_005}"
+    l "Dogs need walks, don't they?{#sp90_s1596_005}"
 
     # さ、散歩ですか……ってまさかこのまま！？
     voice "sp90_s1596_006"
-    s "S-So, a walk?…… No way, not like this!?{#sp90_s1596_006}"
+    s "A-A walk… Wait, like this?!{#sp90_s1596_006}"
 
     # うふふ、そうよっ！
     voice "sp90_s1596_007"
-    l "Ufufu, that's right!{#sp90_s1596_007}"
+    l "Hehe, that's right!{#sp90_s1596_007}"
 
     # さあ、ご主人様とのお散歩なんだからねっ！
     voice "sp90_s1596_008"
-    l "Come on, it's a walk with your master, you know!{#sp90_s1596_008}"
+    l "Come on! You're going for a walk with your mistress!{#sp90_s1596_008}"
 
 
     menu:
-        "……I-I'm happy, woof!{#sp90_c_1596_1597}":
+        "…I-I'm happy, woof!{#sp90_c_1596_1597}":
             jump sp90_scene_1597
-        "M-My stomach suddenly started hurting……{#sp90_c_1596_1598}":
+        "M-My stomach suddenly started hurting…{#sp90_c_1596_1598}":
             jump sp90_scene_1598
-        "I-If my friends hear about this……{#sp90_c_1596_1599}":
+        "I-If my friends start talking…{#sp90_c_1596_1599}":
             jump sp90_scene_1599
     return
 
@@ -3256,18 +3256,18 @@ label sp90_scene_1597:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # ……う、うれしいですワン！
     voice "sp90_s1597_002"
-    s "……I-I'm happy, woof!{#sp90_s1597_002}"
+    s "…I-I'm happy, woof!{#sp90_s1597_002}"
 
     # （ち、ちくしょう～～っ！）
-    th "D-Damn it~~~!{#sp90_s1597_003}"
+    th "D-Damn it!{#sp90_s1597_003}"
 
     # うふふっ。
     voice "sp90_s1597_004"
-    l "Ufufu.{#sp90_s1597_004}"
+    l "Hehe.{#sp90_s1597_004}"
 
     # いつもそれぐらいでいなさい。バカ犬！
     voice "sp90_s1597_005"
-    l "Always stay like this. Stupid dog!{#sp90_s1597_005}"
+    l "Keep it up, you stupid dog!{#sp90_s1597_005}"
 
     # → next scene 1600
     jump sp90_scene_1600
@@ -3286,11 +3286,11 @@ label sp90_scene_1598:
 
     # きゅ、急におなかが痛く……なったワン。
     voice "sp90_s1598_003"
-    s "S-Suddenly my stomach started hurting…… woof.{#sp90_s1598_003}"
+    s "M-My stomach… It suddenly hurts, woof.{#sp90_s1598_003}"
 
     # ……仮病ね。
     voice "sp90_s1598_004"
-    l "……Faking it, I see.{#sp90_s1598_004}"
+    l "…Faking it, I see.{#sp90_s1598_004}"
 
     # そ、そんなことねえっ！
     voice "sp90_s1598_005"
@@ -3300,20 +3300,20 @@ label sp90_scene_1598:
     $ dissolve_fx("s_dog_3", type="cg")
     # だったらトイレに連れて行ってあげるわよ？……もちろん、犬用のだけど。
     voice "sp90_s1598_007"
-    l "Then I'll take you to the toilet, shall I?…… The dog one, of course.{#sp90_s1598_007}"
+    l "Shall I take you to the bathroom, then? …The one for dogs, of course.{#sp90_s1598_007}"
 
     # （……げっ。目が本気だ）
-    th "……Gah. She means it.{#sp90_s1598_008}"
+    th "…Uh-oh. I can tell by her eyes she means it.{#sp90_s1598_008}"
 
     # あ、あれ？急に治った気が……ワン。
     voice "sp90_s1598_009"
-    s "H-Huh? It suddenly feels better…… woof.{#sp90_s1598_009}"
+    s "H-Huh? It suddenly feels better… woof.{#sp90_s1598_009}"
 
     # [EVENT_CG event    image=+165, level=80]
     $ dissolve_fx("s_dog", type="cg")
     # そう？……それでいいのよ。
     voice "sp90_s1598_011"
-    l "Oh?…… That's fine, then.{#sp90_s1598_011}"
+    l "Oh?… That's fine, then.{#sp90_s1598_011}"
 
     # → next scene 1600
     jump sp90_scene_1600
@@ -3328,11 +3328,11 @@ label sp90_scene_1599:
     $ dissolve_fx("s_dog", type="cg", new_music="t29")
     # と、友達に噂されると恥ずかしいし……。
     voice "sp90_s1599_002"
-    s "B-Besides, it'd be embarrassing if my friends heard about it……{#sp90_s1599_002}"
+    s "I-I'd be so embarrassed if my friends started talking…{#sp90_s1599_002}"
 
     # いまさら恥ずかしがっても無駄でしょ？い、行くわよっ！バカ犬っ！
     voice "sp90_s1599_003"
-    l "It's no use being embarrassed now, is it? I-I'm going! Stupid dog!{#sp90_s1599_003}"
+    l "It's a little late to get embarrassed now! L-Let's go, you stupid dog!{#sp90_s1599_003}"
 
     # → next scene 1600
     jump sp90_scene_1600
@@ -3362,7 +3362,7 @@ label sp90_scene_1600:
     # ……さあ、お散歩はどこがいいかしら？
     $ show_sprites(("l 1 happy", "s 1 sad"))
     voice "sp90_s1600_012"
-    l "……Now, where would be a good place to walk?{#sp90_s1600_012}"
+    l "…Now, where would be a good place to walk?{#sp90_s1600_012}"
 
     # わ、わんわん！
     voice "sp90_s1600_013"
@@ -3379,7 +3379,7 @@ label sp90_scene_1600:
     # こんにちは、モンモランシー。……ついでにギーシュも。
     $ show_sprites(("l 1 happy",))
     voice "sp90_s1600_018"
-    l "Hello, Montmorency.…… And Guiche too.{#sp90_s1600_018}"
+    l "Hello, Montmorency. And hello to you too, I suppose, Guiche.{#sp90_s1600_018}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay3     image=+852, level=160, dir=1A]
@@ -3396,7 +3396,7 @@ label sp90_scene_1600:
     # ……そ、そういうプレイ？
     $ show_sprites(("m 4 sad", "g 1"))
     voice "sp90_s1600_025"
-    th "……S-So that's the kind of 'play' you're into?{#sp90_s1600_025}"
+    th "…S-So that's what you two are into?{#sp90_s1600_025}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay4     hide]
@@ -3411,31 +3411,31 @@ label sp90_scene_1600:
     # そ、そう。倒錯してるのね。
     $ show_sprites(("m 1 sad", "l 1 angry"))
     voice "sp90_s1600_032"
-    th "I-I see. You're quite perverted, aren't you?{#sp90_s1600_032}"
+    th "I-I see. How perverse.{#sp90_s1600_032}"
 
     # ど、どういう意味よっ！
     voice "sp90_s1600_033"
-    l "W-What do you mean!{#sp90_s1600_033}"
+    l "W-What's that supposed to mean?!{#sp90_s1600_033}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay4     image=+563, level=160, dir=1A]
     # くっ！な、なんだかしらんが……、ドキドキする光景だな！
     $ show_sprites(("g 1 shy", "l 1 angry"))
     voice "sp90_s1600_036"
-    th "Tch! I don't know what it is, but…… what a heart-pounding sight!{#sp90_s1600_036}"
+    th "I-I don't know why, but… the very sight of you two sets my heart racing!{#sp90_s1600_036}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # ま、まて！妙な誤解をするんじゃない！ギーシュ！
     $ show_sprites(("g 1 shy", "s 1 angry"))
     voice "sp90_s1600_039"
-    s "W-Wait! Don't get the wrong idea! Guiche!{#sp90_s1600_039}"
+    s "W-Wait, Guiche! Don't get the wrong idea!{#sp90_s1600_039}"
 
     # [SPRITE   lay4     image=+559, level=160, dir=1A]
     # 貴様、ルイズに……。いや、羨ましくなんかないぞ！ぜんぜん羨ましくないんだからなっ！
     $ show_sprites(("g 1 angry", "s 1 angry"))
     voice "sp90_s1600_041"
-    th "You and Louise…… No, I'm not jealous! I'm not jealous at all, you hear!{#sp90_s1600_041}"
+    th "You and Louise… No, I'm not jealous! I'm not jealous at all, you hear!{#sp90_s1600_041}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay3     image=+889, level=160, dir=2A]
@@ -3448,7 +3448,7 @@ label sp90_scene_1600:
     # いやっ、そ、それは……。ち、違うんだモンモランシー……。
     $ show_sprites(("g 1 sad", "m 4 angry"))
     voice "sp90_s1600_046"
-    th "N-No, that was…… Th-That's not it, Montmorency……{#sp90_s1600_046}"
+    th "N-No, that was… Th-That's not it, Montmorency…{#sp90_s1600_046}"
 
     # [SPRITE   lay3     hide]
     # [SPRITE   lay4     hide]
@@ -3456,14 +3456,14 @@ label sp90_scene_1600:
     # な、なに勝手に話を進めてるのよ！
     $ show_sprites(("l 1 angry",))
     voice "sp90_s1600_050"
-    l "W-What are you talking about on your own!{#sp90_s1600_050}"
+    l "H-Hey! Don't go jumping to conclusions!{#sp90_s1600_050}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # そ、そうだぞ！お、俺達は……。
     $ show_sprites(("l 1 angry", "s 1 angry"))
     voice "sp90_s1600_053"
-    s "T-That's right! W-We're……{#sp90_s1600_053}"
+    s "T-That's right! W-We're…{#sp90_s1600_053}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     hide]
@@ -3471,14 +3471,14 @@ label sp90_scene_1600:
     # ……え、ええ。そうね。お邪魔しちゃったみたいで。
     $ show_sprites(("m 4 sad",))
     voice "sp90_s1600_057"
-    th "……Y-Yes. That's right. Looks like we interrupted.{#sp90_s1600_057}"
+    th "…Y-Yes. That's right. Looks like we interrupted.{#sp90_s1600_057}"
 
     # [SPRITE   lay3     x=-96, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # な、なによっ！そ、その生暖かい目をやめなさいっ！
     $ show_sprites(("m 4 sad", "l 1 angry"))
     voice "sp90_s1600_060"
-    l "W-What! S-Stop looking at me with those lukewarm eyes!{#sp90_s1600_060}"
+    l "W-What?! S-Stop giving me that knowing look!{#sp90_s1600_060}"
 
     # ほ、本当にバカ犬にお散歩させてただけなんだからねっ！
     voice "sp90_s1600_061"
@@ -3502,15 +3502,15 @@ label sp90_scene_1601:
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # ま、まあ少しは進歩したんでは……。
     voice "sp90_s1601_002"
-    s "W-Well, you have improved a little, haven't you……{#sp90_s1601_002}"
+    s "W-Well, you've made some progress, haven't you…?{#sp90_s1601_002}"
 
     # 確かに進歩はしたわ。でも、それは昔のわたしからの進歩であって、人並みとは言えないわ。
     voice "sp90_s1601_003"
-    l "It's true I improved. But that's progress from my past self——I wouldn't call it normal.{#sp90_s1601_003}"
+    l "I have. But I'm only doing better than I used to. I'm still nowhere near average.{#sp90_s1601_003}"
 
     # い、いや、まぁ、そうなんだけどさ……。
     voice "sp90_s1601_004"
-    s "N-No, well, that's true, but……{#sp90_s1601_004}"
+    s "N-No, well, that's true, but…{#sp90_s1601_004}"
 
     # → next scene 1604
     jump sp90_scene_1604
@@ -3525,7 +3525,7 @@ label sp90_scene_1602:
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # いや、立派だと思うぜっ！
     voice "sp90_s1602_002"
-    s "No, I think you're magnificent!{#sp90_s1602_002}"
+    s "No, I think you're doing great!{#sp90_s1602_002}"
 
     # えっ？
     voice "sp90_s1602_003"
@@ -3533,23 +3533,23 @@ label sp90_scene_1602:
 
     # たとえ落ちこぼれでも、諦めずに前に進もうって気持ちは大切だって！努力しなかったら、そこで終わりだしな。
     voice "sp90_s1602_004"
-    s "Even if you're a failure, that feeling of moving forward without giving up is important! If you don't try, it ends right there.{#sp90_s1602_004}"
+    s "Even if you're a failure, what matters is that you keep trying! Give up and it's all over.{#sp90_s1602_004}"
 
     # ねえ、バカ犬……。その落ちこぼれっていったい誰のこと？
     voice "sp90_s1602_005"
-    l "Hey, stupid dog…… Who exactly is that 'failure'?{#sp90_s1602_005}"
+    l "Hey, stupid dog… Who exactly are you calling a failure?{#sp90_s1602_005}"
 
     # へっ？そりゃ、もちろんルイズ……。
     voice "sp90_s1602_006"
-    s "Huh? Why, Louise, of course……{#sp90_s1602_006}"
+    s "Huh? Why, Louise, of course…{#sp90_s1602_006}"
 
     # ごごご、ご主人様を落ちこぼれ呼ばわりとはたいした度胸ねっ！
     voice "sp90_s1602_007"
-    l "H-H-How dare you call your master a failure! That's some nerve!{#sp90_s1602_007}"
+    l "Y-You've got some nerve calling your mistress a failure!{#sp90_s1602_007}"
 
     # し、しまったー。
     voice "sp90_s1602_008"
-    s "S-Shit……{#sp90_s1602_008}"
+    s "I-I blew it…{#sp90_s1602_008}"
 
     # → next scene 1604
     jump sp90_scene_1604
@@ -3564,18 +3564,18 @@ label sp90_scene_1603:
     $ dissolve_fx("ready_to_blow", type="cg", new_music="t29")
     # まあ、本当に無駄な努力だよな……。
     voice "sp90_s1603_002"
-    s "Well, it really is a waste of effort, isn't it……{#sp90_s1603_002}"
+    s "Well, it really is a waste of effort, isn't it…{#sp90_s1603_002}"
 
     # 普通、そこまで言うっ？
     voice "sp90_s1603_003"
-    l "Is that something you'd normally say?!{#sp90_s1603_003}"
+    l "Did you really have to say that?!{#sp90_s1603_003}"
 
     # （げっ、聞こえてたっ！？）
-    th "Gah, she heard me!?{#sp90_s1603_004}"
+    th "Uh-oh, she heard me?!{#sp90_s1603_004}"
 
     # ご主人様にそんな口をきくなんて……。覚悟はいいわねっ！
     voice "sp90_s1603_005"
-    l "Talking to your master like that…… Are you ready for this?!{#sp90_s1603_005}"
+    l "That's how you talk to your mistress…? You know what's coming, don't you?!{#sp90_s1603_005}"
 
     play sound sfx_0062
     # [BG       stage    vibrate=14]
@@ -3613,33 +3613,33 @@ label sp90_scene_1604:
     # な、なんだよ。これっ！なんで俺が縛られないとっ！
 
     voice "sp90_s1604_007"
-    s "W-What's this! Why do I have to be tied up!{#sp90_s1604_007}"
+    s "W-What's going on?! Why'd you tie me up?!{#sp90_s1604_007}"
 
     # おだまりっ！バカ犬はそこでじっとしてればいいのよっ！
     voice "sp90_s1604_008"
-    l "Silence! The stupid dog just needs to stay put right there!{#sp90_s1604_008}"
+    l "Quiet! Sit still, you stupid dog!{#sp90_s1604_008}"
 
     # ……って！なんだよっ、そのリンゴっ！
     voice "sp90_s1604_009"
-    s "……Hey! What's with that apple!{#sp90_s1604_009}"
+    s "…Hey! What's the apple for?!{#sp90_s1604_009}"
 
     # な、なんで俺の頭の上に置こうとすんだよっ！
     voice "sp90_s1604_010"
-    s "W-Why are you putting it on my head!{#sp90_s1604_010}"
+    s "W-Why are you putting it on my head?!{#sp90_s1604_010}"
 
     # 旅芸人達がやってるのを見て思いついたのよ。ほら、よくあるじゃない？頭の上のリンゴにナイフを投げるヤツ。
     voice "sp90_s1604_011"
-    l "I got the idea from the traveling performers. You know the one——throwing knives at an apple on someone's head?{#sp90_s1604_011}"
+    l "I got the idea from some traveling performers. You know that trick where they throw knives at an apple on someone's head?{#sp90_s1604_011}"
 
     # [EVENT_CG event    image=+168, level=80]
     $ dissolve_fx("s_tied", type="cg")
     # や、やっぱりぃーーーーっっ！！
     voice "sp90_s1604_013"
-    s "N-Noo waaay——!!{#sp90_s1604_013}"
+    s "I-I knew it!{#sp90_s1604_013}"
 
     # ややや、やめろーーっ！おまえはウイリアム・テルじゃないぞーーっ！
     voice "sp90_s1604_014"
-    s "H-Hey, stopp——! You're not William Teeeell——!{#sp90_s1604_014}"
+    s "S-Stop! You're no William Tell!{#sp90_s1604_014}"
 
     # 誰よ、それ？
     voice "sp90_s1604_015"
@@ -3647,7 +3647,7 @@ label sp90_scene_1604:
 
     # ……ええと、確か俺の世界の昔話で、自分の息子の頭だか頭の上のリンゴだかを射ち落とした弓の名人だよっ！
     voice "sp90_s1604_016"
-    s "……Um, I think it's from an old tale in my world——a master archer who shot down his own son's head, or the apple on top of it!{#sp90_s1604_016}"
+    s "…Uh, he's from an old story back home. A great archer who shot his son's head off… or was it the apple on his head?!{#sp90_s1604_016}"
 
     # バカ犬の地元の有名人なんて知ってるわけないじゃない。
     voice "sp90_s1604_017"
@@ -3655,23 +3655,23 @@ label sp90_scene_1604:
 
     # ……まあ、バカ犬が励ましてくれたのだけは分かったわ。
     voice "sp90_s1604_018"
-    l "……Well, at least I get that the stupid dog was trying to cheer me on.{#sp90_s1604_018}"
+    l "…Well, at least I get that the stupid dog was trying to cheer me on.{#sp90_s1604_018}"
 
     # ご主人様の特訓にその身を捧げようという意志も。
     voice "sp90_s1604_019"
-    l "And the will to devote himself to his master's special training.{#sp90_s1604_019}"
+    l "And that you're willing to put your body on the line to help your mistress train.{#sp90_s1604_019}"
 
     # そんな意志はねーーっ！いや励ましはしたけど、どんな解釈だよっ！
     voice "sp90_s1604_020"
-    s "No such will——! I did cheer you on, but what kind of interpretation is that?!{#sp90_s1604_020}"
+    s "No, I'm not! Sure, I was cheering you on, but how did you get that idea?!{#sp90_s1604_020}"
 
     # さあ、特訓開始よっ！
     voice "sp90_s1604_021"
-    l "Now, special training begins!{#sp90_s1604_021}"
+    l "All right, let the training begin!{#sp90_s1604_021}"
 
     # や、やめろーーっ！ルイズーーーっ！
     voice "sp90_s1604_022"
-    s "S-Stop——! Louiiise!{#sp90_s1604_022}"
+    s "S-Stop, Louiiise!{#sp90_s1604_022}"
 
     # ……っ！
     voice "sp90_s1604_023"
@@ -3700,11 +3700,11 @@ label sp90_scene_1605:
     $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # ……あ、諦めたらおしまいなんだぁっ！
     voice "sp90_s1605_002"
-    s "……Ah, if you give up, it's all over!{#sp90_s1605_002}"
+    s "…I-If you give up, it's all over!{#sp90_s1605_002}"
 
     # 少しは信用したらどうなのっ！
     voice "sp90_s1605_003"
-    l "Why don't you trust me a little?!{#sp90_s1605_003}"
+    l "Have a little faith in me, will you?!{#sp90_s1605_003}"
 
     play sound sfx_0095
     # [BG       stage    vibrate=14]
@@ -3718,7 +3718,7 @@ label sp90_scene_1605:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
     # ドゴォォーーーン！
-    th "Dogo-o-o-oon!"
+    th "KABOOM!{#p1p_15616}"
 
     # ど、どわーーーっ！
     voice "sp90_s1605_015"
@@ -3737,7 +3737,7 @@ label sp90_scene_1606:
     $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # も、もうダメだーーーっ！
     voice "sp90_s1606_002"
-    s "I-I'm done for——!{#sp90_s1606_002}"
+    s "I-I'm done for!{#sp90_s1606_002}"
 
     # な、なによ！バカにして！
     voice "sp90_s1606_003"
@@ -3755,7 +3755,7 @@ label sp90_scene_1606:
     # [SPRITE   lay5     hide, reset]
     # [SPRITE   lay1     hide, reset]
     # ドゴォォーーーン！
-    th "Dogo-o-o-oon!"
+    th "KABOOM!{#p1p_15620}"
 
     # ど、どわーーーっ！
     voice "sp90_s1606_015"
@@ -3774,7 +3774,7 @@ label sp90_scene_1607:
     $ dissolve_fx("s_tied", type="cg", new_music="t29")
     # ルイズっ！し、信じたからなーーーっ！
     voice "sp90_s1607_002"
-    s "Louise! I trusted you, you know——!{#sp90_s1607_002}"
+    s "Louise! I-I trusted you!{#sp90_s1607_002}"
 
     # と、当然よぉっ！！
     voice "sp90_s1607_003"

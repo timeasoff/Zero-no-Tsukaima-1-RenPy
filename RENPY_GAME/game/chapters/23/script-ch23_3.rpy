@@ -22,14 +22,14 @@ label ch23_3_scene_879:
     # サイト：え、まじかよ！  [voice 12341]
     $ show_sprites(("l 1", "s 2 angry"))
     voice "ch23_s_085"
-    s "Eh, seriously!?{#ch23_s_085}"
+    s "Wait, are you serious!?{#ch23_s_085}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
     # アンリエッタ：この都で虚無の魔法を、ですか？  [voice 644]
     $ show_sprites(("l 1", "h 1"))
     voice "ch23_h_030"
-    h "Void magic, in this capital?{#ch23_h_030}"
+    h "Void magic? Here in the capital?{#ch23_h_030}"
 
     # ルイズ：はい。
     voice "ch23_l_061"
@@ -52,7 +52,7 @@ label ch23_3_scene_879:
     # ルイズ：姫さまお願いです。
     $ show_sprites(("l 1", "s 2 angry"))
     voice "ch23_l_063"
-    l "Princess, please! Let me use the magic!{#ch23_l_063}"
+    l "Princess, please! Let me cast the spell!{#ch23_l_063}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay8     image=+764, level=160, dir=1A]
@@ -70,7 +70,7 @@ label ch23_3_scene_879:
             jump ch23_3_scene_880
         "Is there a chance of winning?{#ch23_3_c_879_2}":
             jump ch23_3_scene_881
-        "If we die, we die together{#ch23_3_c_879_3}":
+        "If we go down, we're taking them with us{#ch23_3_c_879_3}":
             jump ch23_3_scene_882
 
 label ch23_3_scene_880:
@@ -92,7 +92,7 @@ label ch23_3_scene_880:
     # ルイズ：うん……。
     $ show_sprites(("l 1 happy", "s 2"))
     voice "ch23_l_065"
-    l "Mm… I'll do my best, too.{#ch23_l_065}"
+    l "Mm… I'll do my best.{#ch23_l_065}"
 
     # → next scene 883
     jump ch23_3_scene_883
@@ -110,7 +110,7 @@ label ch23_3_scene_881:
     # サイト：それで、勝算はあるのか？  [voice 12344]
     $ show_sprites(("l 1", "s 2"))
     voice "ch23_s_088"
-    s "So, do you have a chance of winning?{#ch23_s_088}"
+    s "So, what are our chances?{#ch23_s_088}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：うーんと、そうねぇ。
@@ -145,7 +145,7 @@ label ch23_3_scene_882:
     # サイト：なるほど、死なばもろともって奴だな。  [voice 12346]
     $ show_sprites(("l 1", "s 2"))
     voice "ch23_s_090"
-    s "I see. So it's a 'if we die, we die together' kind of thing, is it?{#ch23_s_090}"
+    s "I get it. If we go down, we're taking them with us, huh?{#ch23_s_090}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：何よ、それ。  [voice 6732]
@@ -218,7 +218,7 @@ label ch23_3_scene_884:
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：今回の魔法のためには、とにかく一番見晴らしの
     voice "ch23_l_072"
-    l "For this spell, I need the spot with the best view, more than anything!{#ch23_l_072}"
+    l "For this spell, I need the best view I can get!{#ch23_l_072}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -231,7 +231,7 @@ label ch23_3_scene_884:
     # ルイズ：しっかり詠唱場所を確保するのよ！
     $ show_sprites(("l 1", "s 2"))
     voice "ch23_l_073"
-    l "I need to secure a place to cast! Got it!{#ch23_l_073}"
+    l "Make sure I have a safe place to cast the spell! Got it?{#ch23_l_073}"
 
     # サイト：分かった。  [voice 12350]
     voice "ch23_s_094"
@@ -301,7 +301,7 @@ label ch23_3_scene_884:
     # ルイズ：今の、爆発……？
     $ show_sprites(("l 1", "s 2 sad"))
     voice "ch23_l_075"
-    l "That explosion just now… The bomber is here, isn't she!{#ch23_l_075}"
+    l "Was that an explosion…? The bomber's here!{#ch23_l_075}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
@@ -314,7 +314,7 @@ label ch23_3_scene_884:
     # アキナ：やはり、ウェザリー様の言う通り、
     $ show_sprites(("ak 1",))
     voice "ch23_ak_002"
-    ak "Just as Weatherly-sama said, we've been interrupted, haven't we.{#ch23_ak_002}"
+    ak "So someone did come to interfere, just as Weatherby-sama predicted.{#ch23_ak_002}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+308, level=155, dir=1A]
@@ -349,7 +349,7 @@ label ch23_3_scene_884:
     # アキナ：そっちこそ。
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch23_ak_004"
-    ak "I should ask you that. Leaving me behind, why are you in a place like this?{#ch23_ak_004}"
+    ak "I could ask you the same thing. Why'd you leave me behind and come all the way out here?{#ch23_ak_004}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+306, level=155, dir=1A]
@@ -366,14 +366,14 @@ label ch23_3_scene_884:
     # アキナ：ウェザリー様につけていただいた、
     $ show_sprites(("ak 1 happy", "l 1 angry"))
     voice "ch23_ak_006"
-    ak "I have a name given to me by Weatherly-sama—Akina.{#ch23_ak_006}"
+    ak "Weatherby-sama gave me a name of my own. Akina.{#ch23_ak_006}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：アキナだと？
     $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch23_s_100"
-    s "Akina? And Weatherly… That Weatherly?{#ch23_s_100}"
+    s "Akina? And Weatherby… That Weatherby?{#ch23_s_100}"
 
     # [SPRITE   lay21    image=+1017, level=154, dir=1A]
     # アキナ：そう……。  [voice 114]
@@ -383,35 +383,35 @@ label ch23_3_scene_884:
 
     # アキナ：あたしはウェザリー様によって、
     voice "ch23_ak_008"
-    ak "I'm a persona—the bomber—created by Weatherly-sama separately from Haruna's consciousness.{#ch23_ak_008}"
+    ak "I'm the bomber. Weatherby-sama created me as a separate personality, independent of Haruna.{#ch23_ak_008}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
     # ルイズ：ウェザリーって、あの劇団の！？  [voice 6742]
     $ show_sprites(("ak 1", "l 1"))
     voice "ch23_l_078"
-    l "Weatherly—the one from that theater troupe!?{#ch23_l_078}"
+    l "Weatherby—the one from that theater troupe!?{#ch23_l_078}"
 
     # [SPRITE   lay21    image=+1021, level=154, dir=1A]
     # アキナ：気安く呼ぶことは万死に値するわね。
     $ show_sprites(("ak 1 angry", "l 1"))
     voice "ch23_ak_009"
-    ak "Speaking of her so casually is worthy of ten thousand deaths. Weatherly-sama is my boss.{#ch23_ak_009}"
+    ak "You deserve to die a thousand deaths for speaking of her so casually. Weatherby-sama is my boss.{#ch23_ak_009}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：なるほど……春奈がこの世界にやって来たときに
     $ show_sprites(("ak 1 angry", "s 2 angry"))
     voice "ch23_s_101"
-    s "So… the woman who took care of Haruna when she first came to this world was Weatherly!?{#ch23_s_101}"
+    s "So… the woman who took care of Haruna when she first came to this world was Weatherby!?{#ch23_s_101}"
 
     # アキナ：サイト、何度も同じことを言わせないで。
     voice "ch23_ak_010"
-    ak "Saito, don't make me say the same thing twice. It hurts.{#ch23_ak_010}"
+    ak "Saito, don't make me repeat myself. You'll get hurt.{#ch23_ak_010}"
 
     # サイト：つまり、俺達はウェザリーに用意された
     voice "ch23_s_102"
-    s "So we were dancing neatly on a stage prepared for us by Weatherly, were we?{#ch23_s_102}"
+    s "So Weatherby set the stage, and we played our parts to perfection, huh?{#ch23_s_102}"
 
     # [SPRITE   lay21    image=+1019, level=154, dir=1A]
     # アキナ：ふふっ！！
@@ -423,18 +423,18 @@ label ch23_3_scene_884:
     # アキナ：舞台を用意したウェザリー様の手から
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch23_ak_012"
-    ak "Not one of us could escape from the hand of Weatherly-sama, who prepared the stage.{#ch23_ak_012}"
+    ak "Weatherby-sama set the stage, and no one could escape her grasp.{#ch23_ak_012}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+335, level=155, dir=2A]
     # ルイズ：まるで、始めからこうなるのを知ってた
     $ show_sprites(("ak 1", "l 3"))
     voice "ch23_l_079"
-    l "You sound as if you knew this would happen from the start, don't you?{#ch23_l_079}"
+    l "You sound like you knew all along how this would end.{#ch23_l_079}"
 
     # アキナ：ハルナはたぶん自分の意思で行動していたと
     voice "ch23_ak_013"
-    ak "Haruna probably thinks she was acting of her own will, but it was all my will. Not knowing must be pitiful.{#ch23_ak_013}"
+    ak "Haruna probably thinks she made her own choices, but I was in control the whole time. Poor thing, she has no idea.{#ch23_ak_013}"
 
     # アキナ：みんな、かわいそうなハルナに同情して、
     voice "ch23_ak_014"
@@ -451,13 +451,13 @@ label ch23_3_scene_884:
     # サイト：春奈の心を操りやがって。  [voice 12359]
     $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch23_s_103"
-    s "Manipulating Haruna's heart like that…{#ch23_s_103}"
+    s "How dare you mess with Haruna's mind…{#ch23_s_103}"
 
     # [SPRITE   lay21    image=+1017, level=154, dir=1A]
     # アキナ：でも、もうそれもお終い。
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch23_ak_016"
-    ak "But that's over, too. Weatherly-sama is calling for my curtain call.{#ch23_ak_016}"
+    ak "But the show's over now. Weatherby-sama wants me to take my final bow.{#ch23_ak_016}"
 
     # サイト：くっ……。  [voice 12360]
     voice "ch23_s_104"
@@ -465,12 +465,12 @@ label ch23_3_scene_884:
 
     # アキナ：あら、やる気？
     voice "ch23_ak_017"
-    ak "Oh? You're motivated? Can you hurt Haruna's body? Well, I won't hold back, either.{#ch23_ak_017}"
+    ak "Oh, you want to fight? Could you really bring yourself to hurt Haruna? I won't be holding back, you know.{#ch23_ak_017}"
 
     menu:
         "Yes, I can do it{#ch23_3_c_884_1}":
             jump ch23_3_scene_885
-        "That's cowardly!{#ch23_3_c_884_2}":
+        "That's a dirty trick!{#ch23_3_c_884_2}":
             jump ch23_3_scene_886
         "There's no way I can!{#ch23_3_c_884_3}":
             jump ch23_3_scene_887
@@ -516,7 +516,7 @@ label ch23_3_scene_886:
     # サイト：卑怯だぞ！  [voice 12363]
     $ show_sprites(("ak 1", "s 2 angry"))
     voice "ch23_s_107"
-    s "Coward!{#ch23_s_107}"
+    s "That's a dirty trick!{#ch23_s_107}"
 
     # [SPRITE   lay21    image=+1019, level=154, dir=1A]
     # アキナ：あーっはっはっは！
@@ -558,7 +558,7 @@ label ch23_3_scene_887:
     # アキナ：あーっはっはっは！
     $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch23_ak_020"
-    ak "A-ha-ha-ha! If you're going to be killed by the woman you loved, that's a fine end for you, isn't it!?{#ch23_ak_020}"
+    ak "A-ha-ha-ha! Dying at the hands of a girl who's in love with you… What more could you ask for!?{#ch23_ak_020}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     image=+302, level=155, dir=1A]
@@ -653,13 +653,13 @@ label ch23_3_scene_889:
     # サイト：へへっ。
     $ show_sprites(("l 1 sad", "s 4"))
     voice "ch23_s_114"
-    s "Heh. Praising me here won't get you anything. More importantly, is Haruna all right…!?{#ch23_s_114}"
+    s "Heh. Flattery won't get you anywhere. Wait, is Haruna okay…!?{#ch23_s_114}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+407, level=156, dir=1B]
     # サイト：（特にひどい外傷は無さそうだが……）
     $ show_sprites(("s 2 sad",))
-    th "No serious external injuries, it seems…{#ch23_s_115}"
+    th "I can't see any serious injuries…{#ch23_s_115}"
 
     # [SPRITE   lay5     image=+405, level=156, dir=1B]
     # サイト：大丈夫かぁ、春奈っ？  [voice 12370]
@@ -711,7 +711,7 @@ label ch23_3_scene_889:
     # サイト：それより、ルイズ。
     $ show_sprites(("l 1", "s 2 happy"))
     voice "ch23_s_120"
-    s "More importantly, Louise. Use Void magic, please!{#ch23_s_120}"
+    s "Louise, I'm counting on you and your Void magic!{#ch23_s_120}"
 
     # ルイズ：うん。  [voice 6752]
     voice "ch23_l_088"
@@ -727,11 +727,11 @@ label ch23_3_scene_889:
     # ルイズ：必ず成功させるから。
 
     voice "ch23_l_089"
-    l "I'll make it succeed, for sure. Watch closely!{#ch23_l_089}"
+    l "I'll make this work. Just watch me!{#ch23_l_089}"
 
     # サイト：ああ……見せてくれ。  [voice 12375]
     voice "ch23_s_121"
-    s "Ah… Show me.{#ch23_s_121}"
+    s "Yeah… Show me.{#ch23_s_121}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -756,11 +756,11 @@ label ch23_3_scene_889:
     s "…This is incredible.{#ch23_s_122}"
 
     # サイト：（空一面を埋め尽くすかのような大艦隊が、
-    th "A huge fleet, enough to fill the whole sky, covered Tristain above in darkness.{#ch23_s_123}"
+    th "A vast fleet darkened the sky over Tristania, stretching almost as far as the eye could see.{#ch23_s_123}"
 
     # サイト：ルイズが使おうとしていた魔法ってのは、
     voice "ch23_s_124"
-    s "The spell Louise was about to use was an incredible one, wasn't it.{#ch23_s_124}"
+    s "So this is the spell Louise had in mind. It's incredible!{#ch23_s_124}"
 
     # ルイズ：だけど、これは虚無の産物だから。
     voice "ch23_l_092"
@@ -777,7 +777,7 @@ label ch23_3_scene_889:
     # サイト：あっ……すげぇ！！
     $ show_sprites(("s 2 happy",))
     voice "ch23_s_125"
-    s "Ah… Amazing!! The enemy is running from the batteries!{#ch23_s_125}"
+    s "Whoa… Look at that! They're abandoning the batteries and running for it!{#ch23_s_125}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+337, level=155, dir=2A]
@@ -789,9 +789,9 @@ label ch23_3_scene_889:
     menu:
         "Good work, Louise{#ch23_3_c_889_1}":
             jump ch23_3_scene_890
-        "I can return the charm{#ch23_3_c_889_2}":
+        "I can give Siesta her charm back{#ch23_3_c_889_2}":
             jump ch23_3_scene_891
-        "The fight will go on{#ch23_3_c_889_3}":
+        "I guess the fighting will go on{#ch23_3_c_889_3}":
             jump ch23_3_scene_892
 
 label ch23_3_scene_890:
@@ -806,7 +806,7 @@ label ch23_3_scene_890:
     # サイト：ひとまずお疲れさま、ルイズ。  [voice 12379]
     $ show_sprites(("l 3 happy", "s 4"))
     voice "ch23_s_126"
-    s "Well done for now, Louise.{#ch23_s_126}"
+    s "Good work out there, Louise.{#ch23_s_126}"
 
     # [SPRITE   lay1     image=+304, level=155, dir=1A]
     # ルイズ：うん……。
@@ -818,7 +818,7 @@ label ch23_3_scene_890:
     # ルイズ：サイトも、お疲れさま。
     $ show_sprites(("l 3 happy", "s 4"))
     voice "ch23_l_095"
-    l "You've worked hard too, Saito. I'm grateful to you today.{#ch23_l_095}"
+    l "You did well too, Saito. I owe you one today.{#ch23_l_095}"
 
     # → next scene 893
     jump ch23_3_scene_893
@@ -847,7 +847,7 @@ label ch23_3_scene_891:
     # サイト：シエスタから、お守りを預かってきたから。
     $ show_sprites(("l 1", "s 2"))
     voice "ch23_s_128"
-    s "I borrowed a charm from Siesta. Now I can return it to her.{#ch23_s_128}"
+    s "Siesta entrusted me with a charm. Now I can give it back to her.{#ch23_s_128}"
 
     # ルイズ：ふぅ～～～ん、お守りかぁ。  [voice 6761]
     voice "ch23_l_097"
@@ -871,7 +871,7 @@ label ch23_3_scene_891:
     # ルイズ：……なんか頭にきちゃう。  [voice 6763]
     $ show_sprites(("l 3", "s 4"))
     voice "ch23_l_099"
-    l "…It makes me angry, somehow.{#ch23_l_099}"
+    l "…For some reason, that really bugs me.{#ch23_l_099}"
 
     # [SPRITE   lay5     image=+440, level=156, dir=2B]
     # サイト：な、なんでだよ！  [voice 12384]
@@ -906,7 +906,7 @@ label ch23_3_scene_892:
     # ルイズ：とりあえず今日は都を守ることができた。
     $ show_sprites(("l 3 happy", "s 4 sad"))
     voice "ch23_l_101"
-    l "For now we saved the capital. Isn't that enough? We'll think about the rest when the time comes.{#ch23_l_101}"
+    l "We saved the capital today. Isn't that enough? We'll worry about the rest when the time comes.{#ch23_l_101}"
 
     # [SPRITE   lay5     image=+401, level=156, dir=1B]
     # サイト：ん……。

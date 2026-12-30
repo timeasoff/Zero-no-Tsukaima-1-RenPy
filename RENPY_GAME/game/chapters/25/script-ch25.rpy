@@ -17,7 +17,7 @@ label ch25_1_scene_903:
     th "Several days have passed since the play ended. We still have no clue about the bomber.{#ch25_s_001}"
 
     # サイト：（調査は続けてるんだけど、
-    th "I keep investigating, but I can't get any solid information. Louise is getting irritable, too…{#ch25_s_002}"
+    th "I'm still investigating, but I haven't found a single solid lead. Louise is getting cranky, too…{#ch25_s_002}"
 
     # サイト：（ギーシュとモンモランシーには
     th "I was right to send Guiche and Montmorency home.{#ch25_s_003}"
@@ -41,18 +41,18 @@ label ch25_1_scene_903:
     # サイト：なぁ、ルイズ。
     $ show_sprites(("s 1 sad",))
     voice "ch25_s_005"
-    s "Hey, Louise. We've been in Tristain for days now—is this really okay?{#ch25_s_005}"
+    s "Hey, Louise. We've been in Tristania for days now. Is that really okay?{#ch25_s_005}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：そんなのしょうがないじゃない。
     $ show_sprites(("l 1 angry", "s 1 sad"))
     voice "ch25_l_001"
-    l "What do you expect? We can't find any solid clue about the bomber.{#ch25_l_001}"
+    l "What else can we do? We still don't have a solid lead on the bomber.{#ch25_l_001}"
 
     # サイト：いや、ないならないでさ、
     voice "ch25_s_006"
-    s "No, I mean—if there's no clue, we should at least search more seriously…{#ch25_s_006}"
+    s "Well, if we don't have any leads, shouldn't we at least look a little harder…?{#ch25_s_006}"
 
     # ルイズ：じゃあ、探してきて。  [voice 6768]
     voice "ch25_l_002"
@@ -106,14 +106,14 @@ label ch25_1_scene_903:
 
     # サイト：春奈まで……。
     voice "ch25_s_011"
-    s "Even Haruna… How lucky I am to have such kind classmates.{#ch25_s_011}"
+    s "You too, Haruna? Thanks! It sure pays to have a kindhearted classmate!{#ch25_s_011}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay6     image=+678, level=160, dir=1A]
     # キュルケ：ダーリンが行くなら、どこでもついていくわ。  [voice 3449]
     $ show_sprites(("k 1 happy", "s 1 happy"))
     voice "ch25_k_001"
-    k "If darling is going, I'll follow him anywhere.{#ch25_k_001}"
+    k "I'll follow you anywhere, darling.{#ch25_k_001}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -134,7 +134,7 @@ label ch25_1_scene_903:
     # ハルナ：ルイズさんは平賀くんを酷使しすぎなんです！  [voice 2430]
     $ show_sprites(("l 1 angry", "ha 2 angry"))
     voice "ch25_ha_002"
-    ha "Louise-san overworks Hiraga-kun!{#ch25_ha_002}"
+    ha "Louise-san, you work Hiraga-kun too hard!{#ch25_ha_002}"
 
     # [SPRITE   lay7     hide]
     # [SPRITE   lay2     image=+504, level=160, dir=1B]
@@ -150,7 +150,7 @@ label ch25_1_scene_903:
     l "Because a familiar is a familiar! Nothing more, nothing less!{#ch25_l_006}"
 
     # サイト：（なんだかんだ言ったって、みんな手がかりが
-    th "Whatever you say, they're all just frustrated about having no clues…{#ch25_s_012}"
+    th "I guess we're all on edge because we still don't have any leads…{#ch25_s_012}"
 
     play sound sfx_0082
     $ ps2_wait_se0()
@@ -173,11 +173,11 @@ label ch25_1_scene_903:
     # サイト：さあ？
     $ show_sprites(("l 1", "s 1 sad"))
     voice "ch25_s_014"
-    s "Beats me… I can't read this script. It's probably not addressed to you, Louise?{#ch25_s_014}"
+    s "How should I know? I can't read the writing here… It's probably for you, Louise, isn't it?{#ch25_s_014}"
 
     # ルイズ：早く見せて。
     voice "ch25_l_008"
-    l "Show it here. Honestly, learn to read at least writing, would you?{#ch25_l_008}"
+    l "Let me see it. Honestly, the least you could do is learn to read.{#ch25_l_008}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：はいはい、ご主人様。  [voice 12397]
@@ -198,7 +198,7 @@ label ch25_1_scene_903:
     # サイト：それにしても、わざわざ出先の宿屋に
     $ show_sprites(("t 1", "s 3"))
     voice "ch25_s_016"
-    s "Even so, having a letter delivered to our lodgings while we're away from home… It must be urgent.{#ch25_s_016}"
+    s "They went to the trouble of tracking us down at this inn just to deliver a letter… It must be urgent.{#ch25_s_016}"
 
     # タバサ：……。
     t "…{#ch25_t_003}"
@@ -239,7 +239,7 @@ label ch25_1_scene_903:
     # キュルケ：実はね……。
     $ show_sprites(("t 1 sad", "k 1"))
     voice "ch25_k_003"
-    k "Actually… Tabitha is highly skilled—skilled enough to hold the title of Chevalier.{#ch25_k_003}"
+    k "Well… Tabitha's such an accomplished mage that she's earned the title of Chevalier.{#ch25_k_003}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -315,14 +315,14 @@ label ch25_1_scene_905:
     # サイト：実は……料理人だったのか？  [voice 12404]
     $ show_sprites(("t 1 sad", "s 3 happy"))
     voice "ch25_s_023"
-    s "Actually… She was a cook, perhaps?{#ch25_s_023}"
+    s "Wait… Is she actually a chef?{#ch25_s_023}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay1     image=+308, level=160, dir=1A]
     # ルイズ：……何言ってんの、あんた？  [voice 6778]
     $ show_sprites(("l 1 sad", "s 3 happy"))
     voice "ch25_l_012"
-    l "…What are you talking about, you?{#ch25_l_012}"
+    l "…What are you talking about?{#ch25_l_012}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、違うの？
@@ -433,7 +433,7 @@ label ch25_1_scene_907:
 
     # キュルケ：実はタバサって、毎回ある国から任務を
     voice "ch25_k_008"
-    k "Actually, Tabitha gets requests for missions from a certain country from time to time…{#ch25_k_008}"
+    k "Tabitha regularly takes on missions for a certain country, but…{#ch25_k_008}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay5     image=+390, level=157, dir=1A]
@@ -517,7 +517,7 @@ label ch25_1_scene_908:
     # ルイズ：やっぱり、あの手紙のことを聞いたのが
     $ show_sprites(("l 1 sad",))
     voice "ch25_l_018"
-    l "Maybe asking about that letter was a mistake, wasn't it?{#ch25_l_018}"
+    l "Maybe we shouldn't have asked her about the letter…?{#ch25_l_018}"
 
     # [SPRITE   lay1     x=-96, y=0]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
@@ -534,11 +534,11 @@ label ch25_1_scene_908:
 
     # キュルケ：べ、べつにあたしは暗くなってなんか……。  [voice 3460]
     voice "ch25_k_012"
-    k "I-I'm not gloomy or anything…{#ch25_k_012}"
+    k "I-I'm not upset or anything…{#ch25_k_012}"
 
     # ルイズ：どうやら、フクザツな事情があるみたいね。
     voice "ch25_l_020"
-    l "Looks like there's a complicated story there. Doesn't it interest you, Saito?{#ch25_l_020}"
+    l "Sounds complicated. Aren't you curious, Saito?{#ch25_l_020}"
 
     menu:
         "I am a little curious{#ch25_1_c_908_1}":
@@ -566,7 +566,7 @@ label ch25_1_scene_909:
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：でしょう？
     voice "ch25_l_021"
-    l "Right? Saito's curious, too, isn't he?{#ch25_l_021}"
+    l "See? You're curious too, aren't you, Saito?{#ch25_l_021}"
     $ tndl(30)
 
     # → next scene 912
@@ -585,7 +585,7 @@ label ch25_1_scene_910:
     # サイト：でも、人には人の事情があるわけなんだし。  [voice 12416]
     $ show_sprites(("l 1", "s 3 sad"))
     voice "ch25_s_035"
-    s "But, people have their own circumstances…{#ch25_s_035}"
+    s "But everyone has their reasons…{#ch25_s_035}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：なに言ってんのよ。
@@ -650,7 +650,7 @@ label ch25_1_scene_912:
     # サイト：無理なことでなければ……。  [voice 12419]
     $ show_sprites(("k 1", "s 3"))
     voice "ch25_s_038"
-    s "If it's not something impossible…{#ch25_s_038}"
+    s "As long as it's something I can do…{#ch25_s_038}"
 
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
     # キュルケ：ダーリンから手紙のことについてタバサに
@@ -694,7 +694,7 @@ label ch25_1_scene_912:
     # キュルケ：あの娘、黙ってるから分からないと
     $ show_sprites(("k 1", "s 3 angry"))
     voice "ch25_k_018"
-    k "She may be quiet and you may think I can't tell, but I can see it perfectly well.{#ch25_k_018}"
+    k "She may think I can't tell because she never says a word, but I know her too well.{#ch25_k_018}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     hide]
@@ -702,7 +702,7 @@ label ch25_1_scene_912:
     # ルイズ：な、なんですって？
     $ show_sprites(("l 1 angry",))
     voice "ch25_l_025"
-    l "Wh-What was that!? You like small ones, don't you!{#ch25_l_025}"
+    l "Wh-What?! So you like petite girls, do you?!{#ch25_l_025}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+505, level=140, dir=1B]
@@ -730,13 +730,13 @@ label ch25_1_scene_912:
     # ルイズ：わ、分かったわ。
     $ show_sprites(("l 1 sad", "k 1"))
     voice "ch25_l_026"
-    l "I-Understood. There's one thing I can't accept, but you're right—Saito is the right person for this.{#ch25_l_026}"
+    l "F-Fine. I'm still not happy about all of this, but I suppose Saito is the best one to ask her.{#ch25_l_026}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：サイト、タバサの様子を見てきなさい。
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch25_l_027"
-    l "Saito, go check on Tabitha. Understand? That's an order. Don't come back empty-handed.{#ch25_l_027}"
+    l "Saito, go see how Tabitha's doing. That's an order, got it? If you come back empty-handed, you'll be sorry!{#ch25_l_027}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -772,7 +772,7 @@ label ch25_1_scene_913:
     # サイト：……って、あっさり見つかったよ。  [voice 12425]
     $ show_sprites(("t 1",))
     voice "ch25_s_044"
-    s "…Oh, I found her easily.{#ch25_s_044}"
+    s "…Oh. Well, that was easy.{#ch25_s_044}"
 
     # タバサ：……。
     t "…{#ch25_t_011}"
@@ -799,7 +799,7 @@ label ch25_1_scene_914:
 
     # サイト：おーい、タバサー。  [voice 12427]
     voice "ch25_s_046"
-    s "Hey there, Tabitha~."
+    s "Hey, Tabitha!{#p1p_13529}"
 
     # → next scene 917
     jump ch25_1_scene_917
@@ -822,7 +822,7 @@ label ch25_1_scene_915:
 
     # サイト：おーい、タバサー。  [voice 12430]
     voice "ch25_s_049"
-    s "Hey there, Tabitha~."
+    s "Hey, Tabitha!{#p1p_13532}"
 
     # → next scene 917
     jump ch25_1_scene_917
@@ -853,11 +853,11 @@ label ch25_1_scene_916:
 
     # サイト：まぁ、考えても答えがでるはずもないし、
     voice "ch25_s_054"
-    s "Well, thinking won't give me an answer. Let me just ask her directly.{#ch25_s_054}"
+    s "Well, I'll never figure it out on my own. Might as well ask her.{#ch25_s_054}"
 
     # サイト：おーい、タバサー。  [voice 12436]
     voice "ch25_s_055"
-    s "Hey there, Tabitha~."
+    s "Hey, Tabitha!{#p1p_13538}"
 
     # → next scene 917
     jump ch25_1_scene_917
@@ -887,7 +887,7 @@ label ch25_1_scene_917:
 
     # サイト：あの、手紙のことでちょっとお話を聞ければ
     voice "ch25_s_057"
-    s "Um, I wouldn't mind hearing about that letter…{#ch25_s_057}"
+    s "Um, I was hoping you could tell me a little about that letter…{#ch25_s_057}"
 
     # [LAYER    lay0     image=+592, level=160, dir=1A]
     # タバサ：……。
@@ -906,7 +906,7 @@ label ch25_1_scene_917:
     # サイト：あのぉ、せめて一言だけで結構ですから、
     $ show_sprites(("t 1 angry", "s 3 sad"))
     voice "ch25_s_059"
-    s "Um, even just one word would be fine—please just react somehow…{#ch25_s_059}"
+    s "Um, could you please say something? Even one word would do…{#ch25_s_059}"
 
     # タバサ：……。
     t "…{#ch25_t_016}"
@@ -951,14 +951,14 @@ label ch25_1_scene_917:
 
     # タバサ：じゃあ。  [voice 15660]
     voice "ch25_t_020"
-    t "Then.{#ch25_t_020}"
+    t "See you.{#ch25_t_020}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：って、どこかに行っちゃったんですけど！！  [voice 12445]
     $ show_sprites(("s 1 angry",))
     voice "ch25_s_064"
-    s "Wait—and she walked off somewhere!!{#ch25_s_064}"
+    s "Wait, she just walked off?!{#ch25_s_064}"
 
     stop se1
     # [BGM      bgm      stop=1000]

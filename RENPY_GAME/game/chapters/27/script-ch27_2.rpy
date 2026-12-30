@@ -27,13 +27,13 @@ label ch27_2_scene_985:
 
     # サイト：見解の相違ってなんのことだよ？
     voice "ch27_s_063"
-    s "A difference of opinion? You're going to blow Tristain and the infiltrators away together, aren't you?{#ch27_s_063}"
+    s "A difference of opinion? You're planning to blow up all of Tristania along with the enemy troops who sneaked in, aren't you?{#ch27_s_063}"
 
     # [SPRITE   lay1     image=+341, level=160, dir=2A]
     # ルイズ：だーかーらぁ、そうじゃないって。
     $ show_sprites(("l 3 sad", "s 3 sad"))
     voice "ch27_l_046"
-    l "Nooo—I said we'll use a different spell. Don't worry.{#ch27_l_046}"
+    l "I keep telling you, that's not it! I'm going to use a different spell, so don't worry.{#ch27_l_046}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：別の魔法？  [voice 12772]
@@ -81,7 +81,7 @@ label ch27_2_scene_986:
 
     # サイト：そんなこといったって、心配だろ？
     voice "ch27_s_067"
-    s "Even if you say that—I'm worried! At this rate, the whole capital could be blown away!{#ch27_s_067}"
+    s "How can I not worry? One wrong move and the whole capital could go up in smoke!{#ch27_s_067}"
 
     # ルイズ：そんなことするわけないでしょ。
     voice "ch27_l_049"
@@ -135,14 +135,14 @@ label ch27_2_scene_986:
 
     # キュルケ：ふーん……。
     voice "ch27_k_024"
-    k "Hmm… Louise has quite the influence, doesn't she?{#ch27_k_024}"
+    k "Hmm… Louise is surprisingly well connected, isn't she?{#ch27_k_024}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：意外と、ってなによっ！
     $ show_sprites(("l 1 angry", "s 1"))
     voice "ch27_l_052"
-    l "What do you mean, 'quite'!? I'm…!!{#ch27_l_052}"
+    l "What do you mean, 'surprisingly'!? I'll have you know I'm…!!{#ch27_l_052}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：まあ、いいわ。
@@ -159,7 +159,7 @@ label ch27_2_scene_986:
     # ルイズ：決まってるでしょ？
     $ show_sprites(("l 3", "s 1"))
     voice "ch27_l_054"
-    l "It's obvious. We decide who fights what.{#ch27_l_054}"
+    l "Isn't it obvious? We need to decide who fights whom.{#ch27_l_054}"
 
     # ルイズ：トリステインの外からは、
     voice "ch27_l_055"
@@ -173,11 +173,11 @@ label ch27_2_scene_986:
 
     # ルイズ：そんなことしてたら、わたしの呪文の準備が
     voice "ch27_l_056"
-    l "If we do that, my spell's preparation might not be ready in time. And how would we even find Akina?{#ch27_l_056}"
+    l "If we do that, I might not have time to prepare my spell. And how would we even find Akina?{#ch27_l_056}"
 
     # ルイズ：それよりは、少し考え方を変えて、
     voice "ch27_l_057"
-    l "Better to shift our thinking a little—deal with the air fleet while knocking down Akina when she interferes.{#ch27_l_057}"
+    l "Let's try a different approach. We'll take on the air fleet, and when Akina comes to stop us, we'll take her down.{#ch27_l_057}"
 
     # [SPRITE   lay5     image=+423, level=160, dir=2A]
     # サイト：そう言われてみればそうだな。
@@ -198,7 +198,7 @@ label ch27_2_scene_986:
 
     # キュルケ：空中艦隊の相手は全員がかりでも無理よ。
     voice "ch27_k_026"
-    k "The air fleet won't be handled even with everyone. And yet you want to split our forces…{#ch27_k_026}"
+    k "Even all of us together wouldn't stand a chance against that fleet. And you want to split up…{#ch27_k_026}"
 
     # [SPRITE   lay1     image=+304, level=160, dir=1A]
     # ルイズ：まあ、その辺はわたしに任せてよ。
@@ -225,14 +225,14 @@ label ch27_2_scene_986:
     # ルイズ：サイトとキュルケはどうするの？  [voice 6960]
     $ show_sprites(("l 1", "t 1"))
     voice "ch27_l_061"
-    l "What about Saito and Kirche?{#ch27_l_061}"
+    l "What about you two, Saito and Kirche?{#ch27_l_061}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：えーっ！？
     $ show_sprites(("l 1", "k 4 angry"))
     voice "ch27_k_028"
-    k "Ehh!? I can't team up with darling!? What's the reason?{#ch27_k_028}"
+    k "What!? I can't team up with my darling? Why not?{#ch27_k_028}"
 
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
     # ルイズ：理由なんてないわよ。
@@ -248,13 +248,13 @@ label ch27_2_scene_986:
 
     # ルイズ：で、サイトはわたしとタバサ、
     voice "ch27_l_063"
-    l "So, Saito—which do you want to team with, Louise or Tabitha?{#ch27_l_063}"
+    l "So, Saito, who do you want to team up with, me or Tabitha?{#ch27_l_063}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：（どっちと組みたいって……。
     $ show_sprites(("l 3", "s 3 sad"))
-    s "Which I want… Shouldn't it be decided by the enemy we're facing?{#ch27_s_075}"
+    th "Who do I want to team up with…? Shouldn't we be choosing based on who we'll be fighting?{#ch27_s_075}"
 
     # [SPRITE   lay1     hide]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
@@ -315,7 +315,7 @@ label ch27_2_scene_987:
 
     # キュルケ：ダーリンはタバサと組んで。
     voice "ch27_k_031"
-    k "Darling will team with Tabitha. I'll team with Louise.{#ch27_k_031}"
+    k "You team up with Tabitha, darling. I'll go with Louise.{#ch27_k_031}"
 
     # サイト：えっ、でも俺がタバサと組んだら……。
     voice "ch27_s_083"
@@ -424,14 +424,14 @@ label ch27_2_scene_989:
     # サイト：ごめん、キュルケが先に決めて。  [voice 12788]
     $ show_sprites(("t 1 sad", "s 1 sad"))
     voice "ch27_s_090"
-    s "Sorry—let Kirche decide first.{#ch27_s_090}"
+    s "Sorry, Kirche. You pick first.{#ch27_s_090}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+713, level=160, dir=2A]
     # キュルケ：えーっ！？
     $ show_sprites(("k 4 angry", "s 1 sad"))
     voice "ch27_k_036"
-    k "Ehh!? In a case like this, a boy needs to decide firmly, darling!{#ch27_k_036}"
+    k "What!? This is when a man has to make up his mind, darling!{#ch27_k_036}"
 
     # サイト：そうは言うけど……。
     voice "ch27_s_091"
@@ -441,7 +441,7 @@ label ch27_2_scene_989:
     # キュルケ：じゃあ、ダーリンはタバサと組むべきね。  [voice 3605]
     $ show_sprites(("k 1", "s 1 sad"))
     voice "ch27_k_037"
-    k "Then darling should team with Tabitha.{#ch27_k_037}"
+    k "Then you should go with Tabitha, darling.{#ch27_k_037}"
 
     # サイト：えっ、なんで？  [voice 12790]
     voice "ch27_s_092"
@@ -449,7 +449,7 @@ label ch27_2_scene_989:
 
     # キュルケ：ああ見えて、タバサはダーリンと
     voice "ch27_k_038"
-    k "Even if she looks like that, Tabitha wants to team with darling.{#ch27_k_038}"
+    k "You'd never guess it, darling, but Tabitha wants to team up with you.{#ch27_k_038}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+596, level=160, dir=1A]
@@ -460,7 +460,7 @@ label ch27_2_scene_989:
     # サイト：分かった。
     $ show_sprites(("t 1 shy", "s 3"))
     voice "ch27_s_093"
-    s "Got it. Tabitha, please.{#ch27_s_093}"
+    s "Got it. We're a team, then, Tabitha.{#ch27_s_093}"
 
     # [LAYER    lay0     image=+590, level=160, dir=1A]
     # タバサ：うん……。  [voice 15743]
@@ -490,7 +490,7 @@ label ch27_2_scene_990:
     # サイト：ああ、分かった。
     $ show_sprites(("k 1", "s 1"))
     voice "ch27_s_094"
-    s "Ah, I understand. Louise, Kirche—please.{#ch27_s_094}"
+    s "Yeah, got it. Louise, Kirche, I'm counting on you.{#ch27_s_094}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay1     image=+335, level=160, dir=2A]
@@ -534,7 +534,7 @@ label ch27_2_scene_990:
 
     # サイト：でも、タバサの体は大丈夫なのか？
     voice "ch27_s_098"
-    s "Is Tabitha's body really all right? Her burns are healed, but she's not at full strength, is she…{#ch27_s_098}"
+    s "But are you really up to it, Tabitha? Your burns may have healed, but you're still getting your strength back, right?{#ch27_s_098}"
 
     # [LAYER    lay0     image=+594, level=160, dir=1A]
     # タバサ：……。
@@ -552,7 +552,7 @@ label ch27_2_scene_990:
     # サイト：俺としては、タバサに無理はして
     $ show_sprites(("t 1 sad", "s 3 sad"))
     voice "ch27_s_100"
-    s "I don't want Tabitha to overdo it…{#ch27_s_100}"
+    s "I don't want you to push yourself too hard, Tabitha…{#ch27_s_100}"
 
     # タバサ：……。
     t "…{#ch27_t_020}"
@@ -644,7 +644,7 @@ label ch27_2_scene_991:
     # [TRANS trans("crossfade", 1000)]
     # タバサ：（……チュッ）  [voice 15751]
     voice "ch27_t_028"
-    th "…Chu.{#ch27_t_028}"
+    th "…Mwah.{#ch27_t_028}"
 
     # サイト：えっ、ええーっ？
     voice "ch27_s_108"
@@ -668,7 +668,7 @@ label ch27_2_scene_991:
     # サイト：あ、あの……。
     $ show_sprites(("t 1 shy", "s 3 sad"))
     voice "ch27_s_109"
-    s "U-Um… There was something incredibly soft…{#ch27_s_109}"
+    s "U-Um… I just felt something really soft…{#ch27_s_109}"
 
     # タバサ：……。
     t "…{#ch27_t_030}"
@@ -677,7 +677,7 @@ label ch27_2_scene_991:
     # サイト：こっ、これはひょっとして……。
     $ show_sprites(("t 1 shy", "s 3 shy"))
     voice "ch27_s_110"
-    s "Th-This couldn't be… I-It's a k-k-k…{#ch27_s_110}"
+    s "W-Wait, was that…? A k-k-k…{#ch27_s_110}"
 
     # タバサ：……い、言わないで。
     voice "ch27_t_031"
@@ -752,7 +752,7 @@ label ch27_2_scene_993:
     # サイト：街に出たのはいいけれど……。
     $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_s_115"
-    s "We made it to the town—but will Akina really show up before us?{#ch27_s_115}"
+    s "Well, we're out in the city now… But will Akina really come looking for us?{#ch27_s_115}"
 
     # タバサ：来る。  [voice 15755]
     voice "ch27_t_034"
@@ -776,11 +776,11 @@ label ch27_2_scene_993:
     # サイト：自らエサになるって作戦か……。
     $ show_sprites(("t 1", "s 4 sad"))
     voice "ch27_s_117"
-    s "A plan to become bait yourself…? Say—is a request always this painful?{#ch27_s_117}"
+    s "So you're using yourself as bait…? Tell me, are your missions always this hard?{#ch27_s_117}"
 
     # タバサ：つらい。
     voice "ch27_t_037"
-    t "Painful. But now, just a little less painful.{#ch27_t_037}"
+    t "Yes. But it's a little easier this time.{#ch27_t_037}"
 
     # [SPRITE   lay5     image=+401, level=160, dir=1B]
     # サイト：なんで？  [voice 12815]
@@ -792,7 +792,7 @@ label ch27_2_scene_993:
     # タバサ：サイトがいるから。  [voice 15759]
     $ show_sprites(("t 1 shy", "s 2"))
     voice "ch27_t_038"
-    t "Because Saito is here.{#ch27_t_038}"
+    t "Because you're here, Saito.{#ch27_t_038}"
 
     # [SPRITE   lay5     image=+409, level=160, dir=1B]
     # サイト：……。  [voice 12816]
@@ -854,7 +854,7 @@ label ch27_2_scene_993:
 
     # アキナ：タバサがあたしの命を狙ってるんだって？
     voice "ch27_ak_006"
-    ak "Tabitha's after my life? That's a million years too early.{#ch27_ak_006}"
+    ak "So Tabitha wants to kill me? She'd need another million years to stand a chance!{#ch27_ak_006}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：おいおい、春奈はまだ１０代だって。  [voice 12820]
@@ -873,14 +873,14 @@ label ch27_2_scene_993:
     # アキナ：へぇーっ、そりゃあ楽しみだね。  [voice 159]
     $ show_sprites(("ak 1 happy", "t 7 angry"))
     voice "ch27_ak_007"
-    ak "Ehh—that sounds fun.{#ch27_ak_007}"
+    ak "Oh, I can't wait.{#ch27_ak_007}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay5     image=+405, level=160, dir=1B]
     # サイト：デルフッ、抜くぞっ！  [voice 12821]
     $ show_sprites(("ak 1 happy", "s 2 angry"))
     voice "ch27_s_124"
-    s "Derf—draw!{#ch27_s_124}"
+    s "Derf, I'm drawing you!{#ch27_s_124}"
 
     stop se1
     # [BGM      bgm      stop=1000]

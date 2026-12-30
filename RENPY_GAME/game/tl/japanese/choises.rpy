@@ -917,7 +917,7 @@ translate japanese strings:
     old "Of course, curry{#ch22_4_c_844_1}"
     new "もちろんカレー"
 
-    old "The copy bread{#ch22_4_c_844_2}"
+    old "The koppepan rolls{#ch22_4_c_844_2}"
     new "コッペパン"
 
     old "Everything was tasty{#ch22_4_c_844_3}"
@@ -953,7 +953,7 @@ translate japanese strings:
     old "I'll return it first thing{#ch23_1_c_859_1}"
     new "真っ先にこれを返しに行くよ"
 
-    old "With this, I'm fine{#ch23_1_c_859_2}"
+    old "With this, I'll be fine!{#ch23_1_c_859_2}"
     new "これさえあれば大丈夫！"
 
     old "I feel stronger{#ch23_1_c_859_3}"
@@ -962,7 +962,7 @@ translate japanese strings:
     old "I'll do the talking{#ch23_2_c_868_1}"
     new "俺が話をつける"
 
-    old "Leave it to Louise{#ch23_2_c_868_2}"
+    old "Louise, you're up{#ch23_2_c_868_2}"
     new "ルイズ、任せた"
 
     old "Princess~!{#ch23_2_c_868_3}"
@@ -983,13 +983,13 @@ translate japanese strings:
     old "Is there a chance of winning?{#ch23_3_c_879_2}"
     new "勝算はあるのか？"
 
-    old "If we die, we die together{#ch23_3_c_879_3}"
+    old "If we go down, we're taking them with us{#ch23_3_c_879_3}"
     new "死なばもろともって奴だな"
 
     old "Yes, I can do it{#ch23_3_c_884_1}"
     new "ああ、やれるね"
 
-    old "That's cowardly!{#ch23_3_c_884_2}"
+    old "That's a dirty trick!{#ch23_3_c_884_2}"
     new "卑怯だぞ！"
 
     old "There's no way I can!{#ch23_3_c_884_3}"
@@ -998,16 +998,16 @@ translate japanese strings:
     old "Good work, Louise{#ch23_3_c_889_1}"
     new "お疲れさま、ルイズ"
 
-    old "I can return the charm{#ch23_3_c_889_2}"
+    old "I can give Siesta her charm back{#ch23_3_c_889_2}"
     new "シエスタにお守りを返せる"
 
-    old "The fight will go on{#ch23_3_c_889_3}"
+    old "I guess the fighting will go on{#ch23_3_c_889_3}"
     new "まだ戦いは続くんだろうな"
 
-    old "Let Louise wear it{#ch24_1_c_894_1}"
+    old "Louise, you wear it{#ch24_1_c_894_1}"
     new "ルイズが着てくれ"
 
-    old "Stay silent{#ch24_1_c_894_2}"
+    old "Keep quiet to save my manhood{#ch24_1_c_894_2}"
     new "男としての危機を感じて黙り込む"
 
     old "I'll wear it myself!{#ch24_1_c_894_3}"
@@ -1040,13 +1040,13 @@ translate japanese strings:
     old "What was that letter?{#ch25_1_c_913_3}"
     new "あの手紙ってなんだったんだろう"
 
-    old "Did you change clothes?{#ch25_2_c_918_1}"
+    old "Anyway, did you change?{#ch25_2_c_918_1}"
     new "そんなことより、着替えてきたんだ？"
 
     old "You don't need to know!{#ch25_2_c_918_2}"
     new "知る必要はありませんっ！"
 
-    old "A 'neglect play' is…{#ch25_2_c_918_3}"
+    old "Well, playing hard to get is…{#ch25_2_c_918_3}"
     new "放置プレイというのは……"
 
 
@@ -1057,16 +1057,16 @@ translate japanese strings:
     old "Highway{#ch25_2_c_922_4}"
     new "街道"
 
-    old "They're after Haruna{#ch25_2_c_927_1}"
+    old "You're the ones who went after Haruna{#ch25_2_c_927_1}"
     new "春奈を狙った連中だな"
 
-    old "They're after Tabitha{#ch25_2_c_927_2}"
+    old "Are you after Tabitha?{#ch25_2_c_927_2}"
     new "タバサを狙ってるのか？"
 
-    old "Jealous of us?{#ch25_2_c_927_3}"
+    old "Are you jealous of us?{#ch25_2_c_927_3}"
     new "俺達２人に嫉妬してるな？"
 
-    old "As landmarks for travel{#ch25_3_c_1214_1}"
+    old "Maybe travelers used them to find their way{#ch25_3_c_1214_1}"
     new "旅の目印に使ってたのかな"
 
     old "For fortune-telling{#ch25_3_c_1214_2}"
@@ -1078,7 +1078,7 @@ translate japanese strings:
     old "It was a good break{#ch25_4_c_1513_1}"
     new "いい骨休めになったな"
 
-    old "A rare experience{#ch25_4_c_1513_2}"
+    old "We don't get to do that every day{#ch25_4_c_1513_2}"
     new "珍しい経験ができたな"
 
     old "We found Haruna's bag{#ch25_4_c_1513_3}"
@@ -1096,16 +1096,16 @@ translate japanese strings:
     old "I'm underage{#ch25_4_c_1523_1}"
     new "俺、未成年だから……"
 
-    old "Drinking in the morning?{#ch25_4_c_1523_2}"
+    old "Drinking in broad daylight?{#ch25_4_c_1523_2}"
     new "ひょっとして、昼間からお酒を？"
 
     old "I'd rather have a normal drink{#ch25_4_c_1523_3}"
     new "普通のものが飲みたいなぁ"
 
-    old "As expected of Kirche{#ch25_4_c_1528_1}"
+    old "That's Kirche for you{#ch25_4_c_1528_1}"
     new "さすがキュルケだな"
 
-    old "Clothes Tabitha picked{#ch25_4_c_1528_2}"
+    old "I'd love to see what you'd pick{#ch25_4_c_1528_2}"
     new "タバサが選んだ私服姿も見たい"
 
     old "Kirche worries too much{#ch25_4_c_1528_3}"
@@ -1117,16 +1117,16 @@ translate japanese strings:
     old "Calm Louise down{#ch26_1_c_934_2}"
     new "ルイズを落ち着かせる"
 
-    old "Settle both down{#ch26_1_c_934_3}"
+    old "Tell them they're both at fault{#ch26_1_c_934_3}"
     new "どちらも悪いと収める"
 
     old "Use force!{#ch26_1_c_940_1}"
     new "実力行使だっ！"
 
-    old "Leave it to Louise{#ch26_1_c_940_2}"
+    old "Louise, you're up!{#ch26_1_c_940_2}"
     new "ルイズ、任せた！"
 
-    old "…That's a bribe, isn't it{#ch26_1_c_940_3}"
+    old "…Time for a bribe{#ch26_1_c_940_3}"
     new "……賄賂ってやつだな"
 
     old "Cheer up{#ch26_2_c_946_1}"
@@ -1144,19 +1144,19 @@ translate japanese strings:
     old "You could have told us{#ch26_2_c_951_2}"
     new "でも、話してくれても良かっただろ？"
 
-    old "It's too late now{#ch26_2_c_951_3}"
+    old "No point saying that now{#ch26_2_c_951_3}"
     new "それを今言っても始まらないって"
 
-    old "I can't just stare{#ch26_3_c_956_1}"
+    old "I can't just stand by{#ch26_3_c_956_1}"
     new "ボーっと見てるわけにはいかない"
 
-    old "Leaving Haruna like this?{#ch26_3_c_956_2}"
+    old "How can I leave Haruna like this?{#ch26_3_c_956_2}"
     new "こんな春奈を放っておけるかよ"
 
-    old "Letting you fight alone?{#ch26_3_c_956_3}"
+    old "How can I let you fight alone?{#ch26_3_c_956_3}"
     new "お前だけが戦うのを見過ごせるかよ"
 
-    old "Weatherly…{#ch26_3_c_961_1}"
+    old "Weatherby…{#ch26_3_c_961_1}"
     new "ウェザリーって……"
 
     old "Separate personality…{#ch26_3_c_961_2}"
@@ -1168,49 +1168,49 @@ translate japanese strings:
     old "[[ch26_4 has no choices]]"
     new "[[ch26_4 has no choices]]"
 
-    old "Let's stay quiet just like this.{#ch26_4b_c_967_1}"
+    old "Let's just stay like this in silence.{#ch26_4b_c_967_1}"
     new "黙ってこのままでいよう"
 
-    old "Could this be……?{#ch26_4b_c_967_2}"
+    old "Could this be…?{#ch26_4b_c_967_2}"
     new "ひょっとして、これは……"
 
-    old "I have to properly continue the conversation……{#ch26_4b_c_967_3}"
+    old "I need to finish what I was saying…{#ch26_4b_c_967_3}"
     new "ちゃんと話の続きをしなくちゃ……"
 
     old "About me?{#ch26_5_c_1219_1}"
     new "俺のこととか？"
 
-    old "About shielding you?{#ch26_5_c_1219_2}"
+    old "About you shielding me?{#ch26_5_c_1219_2}"
     new "俺をかばっちゃったこと？"
 
     old "About Haruna?{#ch26_5_c_1219_3}"
     new "春奈のこととか？"
 
-    old "Support for Tristain?{#ch27_1_c_972_1}"
+    old "Are they coming to help Tristain?{#ch27_1_c_972_1}"
     new "トリステインへの支援ってことは？"
 
-    old "Taking advantage of chaos?{#ch27_1_c_972_2}"
+    old "Taking advantage of the chaos in Tristain?{#ch27_1_c_972_2}"
     new "トリステインの混乱に乗じて？"
 
-    old "Is Reconquista the mastermind?{#ch27_1_c_972_3}"
+    old "Is Reconquista behind it all?{#ch27_1_c_972_3}"
     new "実は黒幕がレコン・キスタだった？"
 
     old "Better to leave it to Tabitha{#ch27_1_c_976_1}"
     new "タバサに任せた方がいいって"
 
-    old "Worried about after the fight{#ch27_1_c_976_2}"
+    old "I'm worried about what happens if we win{#ch27_1_c_976_2}"
     new "勝ったあとのことが心配なんだ"
 
     old "Worried about everyone{#ch27_1_c_976_3}"
     new "みんなのことが心配なんだ"
 
-    old "I'm against it!{#ch27_1_c_981_1}"
+    old "I'm absolutely against it!{#ch27_1_c_981_1}"
     new "反対ですよ、絶対反対っ！！"
 
     old "If the princess allows…{#ch27_1_c_981_2}"
     new "お姫さまが許可を出すのなら……"
 
-    old "The place is the problem{#ch27_1_c_981_3}"
+    old "It's where she'll use it that worries me{#ch27_1_c_981_3}"
     new "使う場所が問題だ"
 
     old "I guess Louise, after all…{#ch27_2_c_986_1}"
@@ -1222,10 +1222,10 @@ translate japanese strings:
     old "Sorry, Kirche, you decide first{#ch27_2_c_986_3}"
     new "ごめん、キュルケが先に決めて"
 
-    old "Don't hand her to Gallia{#ch27_3_c_994_1}"
+    old "Don't hand her over to Gallia{#ch27_3_c_994_1}"
     new "ガリア王国には引き渡さないでくれ"
 
-    old "Leave it to Tabitha{#ch27_3_c_994_2}"
+    old "I'll let Tabitha decide{#ch27_3_c_994_2}"
     new "タバサの判断に任せるよ"
 
     old "Haruna is innocent, but…{#ch27_3_c_994_3}"
@@ -1237,10 +1237,10 @@ translate japanese strings:
     old "Something you can't tell anyone?{#ch28_1_c_999_2}"
     new "人に言えないことやってるの？"
 
-    old "Do you hate me?{#ch28_1_c_999_3}"
+    old "Do you dislike me?{#ch28_1_c_999_3}"
     new "ひょっとして、俺のこと嫌い？"
 
-    old "A baking hobby?{#ch28_1_c_1003_1}"
+    old "Have you taken up baking cakes?{#ch28_1_c_1003_1}"
     new "ケーキ作りを趣味にしたんだ？"
 
     old "You made it for me?{#ch28_1_c_1003_2}"
@@ -2627,13 +2627,13 @@ translate japanese strings:
     old "Live it up while I'm young!{#ch8_c009}"
     new "全力で青春する"
 
-    old "If you'd just talk, I'd understand!{#sp90_c_1535_1553}"
+    old "Let me explain!{#sp90_c_1535_1553}"
     new "話せば分かる！"
 
     old "That's tyranny!{#sp90_c_1535_1554}"
     new "横暴だぞっ！"
 
-    old "Let's be nonviolent here……{#sp90_c_1535_1555}"
+    old "Better not put up a fight…{#sp90_c_1535_1555}"
     new "ここは無抵抗主義で……"
 
     old "Run away!{#sp90_c_1536_1561}"
@@ -2657,7 +2657,7 @@ translate japanese strings:
     old "O-Of course I'll run away!{#sp90_c_1538_1577}"
     new "に、逃げるに決まってるだろっ！"
 
-    old "I'll wash my neck and brace for it.{#sp90_c_1538_1578}"
+    old "Brace myself for the worst{#sp90_c_1538_1578}"
     new "く、首を洗って覚悟を決める"
 
     old "Aren't I already living like a dog?!{#sp90_c_1538_1579}"
@@ -2666,7 +2666,7 @@ translate japanese strings:
     old "W-Woof!{#sp90_c_1539_1585}"
     new "わ、わん！"
 
-    old "……Ah, thank you.{#sp90_c_1539_1586}"
+    old "…Ah, thank you.{#sp90_c_1539_1586}"
     new "……あ、ありがとうございます"
 
     old "Please don't go to so much trouble.{#sp90_c_1539_1587}"
@@ -2675,46 +2675,46 @@ translate japanese strings:
     old "I-I'm not a dog!{#sp90_c_1540_1593}"
     new "お、俺は犬じゃないっ！"
 
-    old "No complaints…… Woof!{#sp90_c_1540_1594}"
+    old "No complaints… Woof!{#sp90_c_1540_1594}"
     new "文句はないです……ワン！"
 
-    old "O-One of these days, Louise……{#sp90_c_1540_1595}"
+    old "O-One of these days, Louise…{#sp90_c_1540_1595}"
     new "い、いつかはルイズに……"
 
-    old "W-Well, you've improved a bit, haven't you?……{#sp90_c_1541_1601}"
+    old "W-Well, you've made some progress…{#sp90_c_1541_1601}"
     new "ま、まあ少しは進歩したんでは……"
 
     old "No, you're doing great!{#sp90_c_1541_1602}"
     new "いや、立派立派！"
 
-    old "Really, it's a waste of effort……{#sp90_c_1541_1603}"
+    old "All that effort for nothing…{#sp90_c_1541_1603}"
     new "本当に無駄な努力を……"
 
     old "L-Let me help you!{#sp90_c_1542_1609}"
     new "て、手伝わせていただきますっ！"
 
-    old "B-But I'm busy with a date……{#sp90_c_1542_1610}"
+    old "I-I've got a date…{#sp90_c_1542_1610}"
     new "で、デートで忙しいので……"
 
-    old "Training is such a waste of effort……{#sp90_c_1542_1611}"
+    old "Training is such a waste of effort…{#sp90_c_1542_1611}"
     new "訓練なんて無駄な努力を……"
 
-    old "D-Do you think it'll really succeed……?{#sp90_c_1543_1617}"
+    old "D-Do you think it'll really succeed…?{#sp90_c_1543_1617}"
     new "ほ、ホントに成功……するかも？"
 
     old "What happens if you fail?{#sp90_c_1543_1618}"
     new "失敗したらどうなるの？"
 
-    old "……I have a bad feeling about this.{#sp90_c_1543_1619}"
+    old "…I have a bad feeling about this.{#sp90_c_1543_1619}"
     new "……い、嫌な予感がする"
 
     old "I'm being framed!{#sp90_c_1544_1625}"
     new "冤罪であります！"
 
-    old "Dash away!{#sp90_c_1544_1626}"
+    old "Make a run for it!{#sp90_c_1544_1626}"
     new "ダッシュ逃亡！"
 
-    old "Call her a cute master!{#sp90_c_1544_1627}"
+    old "Tell her she's a cute mistress!{#sp90_c_1544_1627}"
     new "可愛いご主人様と褒める！"
 
     old "Cling to her and cry{#sp90_c_1545_1633}"
@@ -2732,7 +2732,7 @@ translate japanese strings:
     old "Life in the hallway{#sp90_c_1546_1642}"
     new "廊下生活"
 
-    old "To a girl's place……{#sp90_c_1546_1643}"
+    old "To a girl's place…{#sp90_c_1546_1643}"
     new "女の子のところに……"
 
     old "Escape!{#sp90_c_1547_1649}"
@@ -2759,25 +2759,25 @@ translate japanese strings:
     old "How do you like it, Guiche-sama?{#sp90_c_1549_1666}"
     new "いかがです。ギーシュさま？"
 
-    old "…W-What's with this atmosphere!{#sp90_c_1549_1667}"
+    old "…W-Why's everyone acting so weird?!{#sp90_c_1549_1667}"
     new "……な、なんだよ。この空気は！"
 
     old "T-That's tyrannical!{#sp90_c_1550_1673}"
     new "お、横暴だ！"
 
-    old "Woof! Master!{#sp90_c_1550_1674}"
+    old "Woof! Mistress!{#sp90_c_1550_1674}"
     new "わん！　ご主人様っ！"
 
     old "I didn't do anything wrong!{#sp90_c_1550_1675}"
     new "俺は何も悪いことはしてないっ！"
 
-    old "All my rude behavior toward my Master…{#sp90_c_1551_1681}"
+    old "All the times I've been rude to my mistress…{#sp90_c_1551_1681}"
     new "ご主人様への数々の失礼な態度……"
 
-    old "My Master's various rude behaviors…{#sp90_c_1551_1682}"
+    old "All the times my mistress has been rude to me…{#sp90_c_1551_1682}"
     new "ご主人様の数々の失礼な態度……"
 
-    old "The various attitudes of a rude Master…{#sp90_c_1551_1683}"
+    old "All the things my rude mistress has done…{#sp90_c_1551_1683}"
     new "失礼なご主人様の数々の態度……"
 
     old "Let's run. To the ends of the earth.{#sp90_c_1552_1689}"
@@ -2816,13 +2816,13 @@ translate japanese strings:
     old "Lovely queen!{#sp90_c_1572_1575}"
     new "麗しの女王様です！"
 
-    old "Don't mess with me, Louise!{#sp90_c_1580_1581}"
+    old "Knock it off, Louise!{#sp90_c_1580_1581}"
     new "ふざけるな、ルイズ！"
 
     old "Woof woof woof!{#sp90_c_1580_1582}"
     new "わんわんわん！"
 
-    old "Master! I need the bathroom!{#sp90_c_1580_1583}"
+    old "Mistress! I need the bathroom!{#sp90_c_1580_1583}"
     new "ご主人様っ、トイレっ！"
 
     old "F-Fine. I'll do it!{#sp90_c_1588_1589}"
@@ -2834,13 +2834,13 @@ translate japanese strings:
     old "'Spin three times and woof!'{#sp90_c_1588_1591}"
     new "『３回まわってワン！』"
 
-    old "……I-I'm happy, woof!{#sp90_c_1596_1597}"
+    old "…I-I'm happy, woof!{#sp90_c_1596_1597}"
     new "……う、うれしいですワン"
 
-    old "M-My stomach suddenly started hurting……{#sp90_c_1596_1598}"
+    old "M-My stomach suddenly started hurting…{#sp90_c_1596_1598}"
     new "き、急におなかが痛く……"
 
-    old "I-If my friends hear about this……{#sp90_c_1596_1599}"
+    old "I-If my friends start talking…{#sp90_c_1596_1599}"
     new "と、友達に噂されると……"
 
     old "Run until the very last moment!{#sp90_c_1604_1605}"

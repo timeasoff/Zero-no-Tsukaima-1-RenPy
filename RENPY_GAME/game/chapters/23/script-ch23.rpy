@@ -53,10 +53,10 @@ label ch23_1_scene_849:
     l "There's no time for dawdling!!{#ch23_l_003}"
 
     # サイト：（つまり今、こうしてルイズが俺のことを
-    th "Which means… right now, Louise is waking me up…!?{#ch23_s_004}"
+    th "Wait… If Louise is the one waking me up, does that mean…!?{#ch23_s_004}"
 
     # サイト：（盛大なるお仕置きの予感！？
-    th "A grand punishment awaits!? Bad!{#ch23_s_005}"
+    th "I'm in for the punishment of a lifetime! I'm dead!{#ch23_s_005}"
 
     menu:
         "Sorry, Louise{#ch23_1_c_849_1}":
@@ -78,11 +78,11 @@ label ch23_1_scene_850:
     # サイト：ご、ごめんルイズ！！
     $ show_sprites(("l 1 angry", "s 5 sad"))
     voice "ch23_s_006"
-    s "S-Sorry, Louise! I apologize for oversleeping, so please, just this once, let it go!!{#ch23_s_006}"
+    s "S-Sorry I overslept, Louise! I'm begging you, please let me off just this once!{#ch23_s_006}"
 
     # サイト：わたくしめにお仕置きしてる暇があったら、
     voice "ch23_s_007"
-    s "If you have time to punish me, you should be at class right now…{#ch23_s_007}"
+    s "Rather than waste your time punishing your humble servant, shouldn't you be heading straight to class…?{#ch23_s_007}"
 
     # [SPRITE   lay1     image=+339, level=160, dir=2A]
     # ルイズ：お仕置きなんて後っ！
@@ -121,7 +121,7 @@ label ch23_1_scene_851:
 
     # ルイズ：ん……熱はないみたいだけど。
     voice "ch23_l_006"
-    l "Hmm… No fever. What terrible timing… What should we do…{#ch23_l_006}"
+    l "Hmm… You don't seem to have a fever. What awful timing… What am I going to do…?{#ch23_l_006}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：しっかりしてよ、もぉ……。  [voice 6671]
@@ -185,13 +185,13 @@ label ch23_1_scene_853:
     # サイト：オーケー、１分１秒を争う事態なら、
     $ show_sprites(("l 3 angry", "s 5"))
     voice "ch23_s_012"
-    s "All right—if every second counts, let's take the Zero Fighter and fly there in a flash!{#ch23_s_012}"
+    s "Okay, if every second counts, why don't we jump in the Zero and fly straight there?{#ch23_s_012}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：それが、ダメなのっ！  [voice 6675]
     $ show_sprites(("l 1", "s 5"))
     voice "ch23_l_011"
-    l "That's the problem!{#ch23_l_011}"
+    l "We can't!{#ch23_l_011}"
 
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：なんでさっ！？  [voice 12271]
@@ -203,7 +203,7 @@ label ch23_1_scene_853:
     # ルイズ：爆弾使いの攻撃で、ゼロ戦も餌食に……。
     $ show_sprites(("l 3 sad", "s 5 angry"))
     voice "ch23_l_012"
-    l "The bomber's attack made the Zero Fighter prey too… It looks like it was destroyed this morning.{#ch23_l_012}"
+    l "The bomber got to the Zero, too… Apparently it was wrecked this morning.{#ch23_l_012}"
 
     # [SPRITE   lay5     image=+416, level=160, dir=1C]
     # サイト：……くそぉ！！  [voice 12272]
@@ -252,15 +252,15 @@ label ch23_1_scene_854:
 
     # シエスタ：ひいおじいちゃんの形見がっ……。
     voice "ch23_si_002"
-    si "My great-grandfather's keepsake… To think a single bomb could tear metal wings this strong…{#ch23_si_002}"
+    si "The plane my great-grandfather left behind… How could one bomb tear through such a sturdy metal wing…?{#ch23_si_002}"
 
     # サイト：ああ、確かに。
     voice "ch23_s_016"
-    s "Ah, indeed. That's more destructive than I thought.{#ch23_s_016}"
+    s "Yeah… That blast was even stronger than I thought.{#ch23_s_016}"
 
     # サイト：急がないと。
     voice "ch23_s_017"
-    s "We have to hurry. Tristain's castle and the princess are in danger.{#ch23_s_017}"
+    s "We have to hurry. The castle in Tristania and the princess are in danger.{#ch23_s_017}"
 
     # シエスタ：えっ……、サイトさんっ！？
     voice "ch23_si_003"
@@ -272,7 +272,7 @@ label ch23_1_scene_854:
 
     # シエスタ：ダメですサイトさんっ！！
     voice "ch23_si_004"
-    si "No, Saito-san!! You must not go to Tristain's castle!!{#ch23_si_004}"
+    si "No, Saito-san! You mustn't go to the castle in Tristania!{#ch23_si_004}"
 
     # サイト：そうはいかないよ、シエスタ。
     voice "ch23_s_019"
@@ -288,7 +288,7 @@ label ch23_1_scene_854:
 
     # シエスタ：いくらサイトさんが、ミス・ヴァリエールの
     voice "ch23_si_006"
-    si "Even if you are Miss Valliere's familiar…{#ch23_si_006}"
+    si "Even if you are Miss Vallière's familiar, Saito-san…{#ch23_si_006}"
 
     # シエスタ：こんなに恐ろしい爆弾を使う人達を
     voice "ch23_si_007"
@@ -296,11 +296,11 @@ label ch23_1_scene_854:
 
     # シエスタ：もし、この爆弾に巻き込まれてしまったら、
     voice "ch23_si_008"
-    si "If you get caught up in that blast, Saito-san, you too…{#ch23_si_008}"
+    si "If a bomb like that went off near you, Saito-san, even you…{#ch23_si_008}"
 
     # シエスタ：そんなのイヤですっ！！
     voice "ch23_si_009"
-    si "No! I hate it! The thought of losing you… Just thinking about it…{#ch23_si_009}"
+    si "No, I couldn't bear it! Just the thought of losing you, Saito-san… I can't…{#ch23_si_009}"
 
     # シエスタ：だから……。
     voice "ch23_si_010"
@@ -317,7 +317,7 @@ label ch23_1_scene_854:
 
     # シエスタ：なのに、どうして、貴族でもなんでもない
     voice "ch23_si_012"
-    si "So why must you—who are neither noble nor anything—fight? The world is full of strange things.{#ch23_si_012}"
+    si "So why do you have to fight, Saito-san? You're not even a noble! Nothing in this world makes any sense!{#ch23_si_012}"
 
     # シエスタ：サイトさん、お願い……。
     voice "ch23_si_013"
@@ -325,7 +325,7 @@ label ch23_1_scene_854:
 
     # サイト：ありがとう、シエスタ。
     voice "ch23_s_022"
-    s "Thank you, Siesta. Worrying about me this much… I'm really happy.{#ch23_s_022}"
+    s "Thank you, Siesta. It means so much to me that you care this much…{#ch23_s_022}"
 
     # シエスタ：じゃあ……。  [voice 15006]
     voice "ch23_si_014"
@@ -401,11 +401,11 @@ label ch23_1_scene_857:
 
     # サイト：でも、さ。
     voice "ch23_s_029"
-    s "But, see—I can't run away here. If I run away here…{#ch23_s_029}"
+    s "But I can't run away now. If I do…{#ch23_s_029}"
 
     # サイト：俺、ずっと逃げを選ぶ人生になっちゃう。
     voice "ch23_s_030"
-    s "…I'll spend the rest of my life running. That's… No, that's why. That's why I'm going.{#ch23_s_030}"
+    s "…I'll spend the rest of my life running. I don't want that. So… I'm going.{#ch23_s_030}"
 
     # → next scene 858
     jump ch23_1_scene_858
@@ -455,12 +455,12 @@ label ch23_1_scene_859:
 
     # シエスタ：だから、わたしの祈りをこめたこの
     voice "ch23_si_021"
-    si "So please, at least wear this charm with my prayers in it…{#ch23_si_021}"
+    si "So please wear it for me, at least. I've put all my prayers for you into it…{#ch23_si_021}"
 
     menu:
         "I'll return it first thing{#ch23_1_c_859_1}":
             jump ch23_1_scene_860
-        "With this, I'm fine{#ch23_1_c_859_2}":
+        "With this, I'll be fine!{#ch23_1_c_859_2}":
             jump ch23_1_scene_861
         "I feel stronger{#ch23_1_c_859_3}":
             jump ch23_1_scene_862
@@ -575,7 +575,7 @@ label ch23_1_scene_864:
     # シエスタ：あとひとつだけ……。
     $ show_sprites(("si 4 happy", "s 1"))
     voice "ch23_si_026"
-    si "Just one more thing… Um, could you… let me do a little charm? A special one.{#ch23_si_026}"
+    si "Just one more thing… May I give you a little good-luck charm? A very special one.{#ch23_si_026}"
 
     # [SPRITE   lay5     image=+392, level=160, dir=1A]
     # サイト：とっておきかぁ。
@@ -599,7 +599,7 @@ label ch23_1_scene_864:
     # シエスタ：ど、どうして……って、その、ええと……。
     $ show_sprites(("si 4 shy", "s 1"))
     voice "ch23_si_028"
-    si "W-Why… Well, um… It's embarrassing, that's…{#ch23_si_028}"
+    si "W-Why? Well, um… Because I'm… embarrassed…{#ch23_si_028}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：恥ずかしい？
@@ -644,7 +644,7 @@ label ch23_1_scene_864:
 
     # シエスタ：あ、あの、ごめんなさい……。
     voice "ch23_si_033"
-    si "U-Um, I'm sorry… Doing something like this suddenly…{#ch23_si_033}"
+    si "I-I'm sorry… I shouldn't have done that without warning…{#ch23_si_033}"
 
     # シエスタ：で、でも、あの、おまじない……、
     voice "ch23_si_034"
@@ -688,7 +688,7 @@ label ch23_1_scene_866:
     # サイト：この声は、シルフィード！？  [voice 12305]
     $ show_sprites(("s 1 angry",))
     voice "ch23_s_046"
-    s "That voice is Sylphid!?{#ch23_s_046}"
+    s "Was that Sylphid!?{#ch23_s_046}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
@@ -705,7 +705,7 @@ label ch23_1_scene_866:
     # ルイズ：ここにいたのねっ！
     $ show_sprites(("l 3",))
     voice "ch23_l_014"
-    l "There you are! We're taking Tabitha's Sylphid to the castle!{#ch23_l_014}"
+    l "There you are! We're flying to the castle on Tabitha's dragon, Sylphid!{#ch23_l_014}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -742,7 +742,7 @@ label ch23_1_scene_867:
     # サイト：ルイズ、キュルケと、モンモンも
     $ show_sprites(("s 1",))
     voice "ch23_s_047"
-    s "Louise—are Kirche and Montmorency coming, too?{#ch23_s_047}"
+    s "Louise, are Kirche and Montmon coming too?{#ch23_s_047}"
 
     # [SPRITE   lay5     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -799,13 +799,13 @@ label ch23_1_scene_867:
     # サイト：とにかく、今は緊急事態だ。
     $ show_sprites(("s 1 angry",))
     voice "ch23_s_049"
-    s "Anyway, this is an emergency. Let's hurry to Tristain.{#ch23_s_049}"
+    s "Anyway, there's no time to lose. We'd better hurry to Tristania.{#ch23_s_049}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：キュルケ、モンモン。
     $ show_sprites(("s 1",))
     voice "ch23_s_050"
-    s "Kirche, Montmorency—can I leave Haruna to you?{#ch23_s_050}"
+    s "Kirche, Montmon, can I count on you to find Haruna?{#ch23_s_050}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -813,7 +813,7 @@ label ch23_1_scene_867:
     # キュルケ：あたしがダーリンの頼みを断れると思う？
     $ show_sprites(("k 1", "m 1"))
     voice "ch23_k_002"
-    k "You think I'd refuse darling's request? We're in too deep to back out now. Right, Montmorency?{#ch23_k_002}"
+    k "How could I ever say no to you, darling? We've come this far, we might as well see it through. Right, Montmorency?{#ch23_k_002}"
 
     # [SPRITE   lay3     image=+885, level=160, dir=2A]
     # モンモランシー：仕方ありませんわね。
@@ -863,7 +863,7 @@ label ch23_1_scene_867:
 
     # タバサ：トリスタニア。
     voice "ch23_t_003"
-    t "Tristain. Hurry.{#ch23_t_003}"
+    t "To Tristania. Hurry.{#ch23_t_003}"
 
     play sound sfx_0066
     $ ps2_wait_se0()
@@ -877,7 +877,7 @@ label ch23_1_scene_867:
     $ ps2_wait_se0()
     # サイト：（俺達を乗せたシルフィードが、
     $ show_sprites(None)
-    th "Sylphid, carrying us, flapped her wings wider.{#ch23_s_054}"
+    th "With us on her back, Sylphid beat her wings even harder.{#ch23_s_054}"
 
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]

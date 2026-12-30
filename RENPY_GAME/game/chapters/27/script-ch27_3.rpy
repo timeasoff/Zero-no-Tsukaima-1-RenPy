@@ -20,7 +20,7 @@ label ch27_3_scene_994:
 
     # デルフリンガー：かなり効いてるみたいだぜ、相棒。
     voice "ch27_d_001"
-    d "It seems to be working well, partner. She's reeling now.{#ch27_d_001}"
+    d "Looks like you hit her pretty hard, partner. She's staggering.{#ch27_d_001}"
 
     # [SPRITE   lay5     image=+473, level=160, dir=3B]
     # サイト：そうか……。  [voice 12824]
@@ -52,7 +52,7 @@ label ch27_3_scene_994:
 
     # キュルケ：……って、詠唱中には答えられないわよね。
     voice "ch27_k_041"
-    k "…I can't answer while chanting, can I? But something's coming into view at the edge of the sky…{#ch27_k_041}"
+    k "…Right, you can't answer while you're casting a spell. But I can see something on the horizon…{#ch27_k_041}"
 
     # キュルケ：きっと、あれがレコン・キスタの空中艦隊
     voice "ch27_k_042"
@@ -60,7 +60,7 @@ label ch27_3_scene_994:
 
     # キュルケ：でもってあの中から、搭載されてる
     voice "ch27_k_043"
-    k "And from it, countless dragon riders will pour out—and cover this Tristain sky completely.{#ch27_k_043}"
+    k "And then countless dragoons will take off from those ships and fill the skies over Tristania.{#ch27_k_043}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay6     hide]
@@ -80,7 +80,7 @@ label ch27_3_scene_994:
     # アキナ：でも、待ってな。
     $ show_sprites(("ak 1 angry", "s 2 sad"))
     voice "ch27_ak_009"
-    ak "But wait. Right now, this city will be surrounded by Reconquista's forces!{#ch27_ak_009}"
+    ak "Just you wait! Reconquista's forces will have this city surrounded any minute now!{#ch27_ak_009}"
 
     # [SPRITE   lay21    hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -147,19 +147,19 @@ label ch27_3_scene_994:
 
     # サイト：何って……。
     voice "ch27_s_129"
-    s "What do you mean, what? Don't you see? It's as you see.{#ch27_s_129}"
+    s "What did we do? Isn't it obvious? See for yourself.{#ch27_s_129}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：見ての通りだって？
     $ show_sprites(("ak 1 sad", "s 2"))
     voice "ch27_ak_011"
-    ak "As I see it… Surely not—that many reinforcements…{#ch27_ak_011}"
+    ak "See for myself? D-Don't tell me all those reinforcements…{#ch27_ak_011}"
 
     # [SPRITE   lay21    image=+1021, level=160, dir=1A]
     # アキナ：あのルイズが召喚したっていうのかっ！？  [voice 164]
     $ show_sprites(("ak 1 angry", "s 2"))
     voice "ch27_ak_012"
-    ak "You mean that Louise summoned them!?{#ch27_ak_012}"
+    ak "You're saying Louise summoned them all!?{#ch27_ak_012}"
 
     # [SPRITE   lay5     image=+403, level=160, dir=1B]
     # サイト：どうだ？
@@ -208,9 +208,9 @@ label ch27_3_scene_994:
     s "Tabitha…{#ch27_s_133}"
 
     menu:
-        "Don't hand her to Gallia{#ch27_3_c_994_1}":
+        "Don't hand her over to Gallia{#ch27_3_c_994_1}":
             jump ch27_3_scene_995
-        "Leave it to Tabitha{#ch27_3_c_994_2}":
+        "I'll let Tabitha decide{#ch27_3_c_994_2}":
             jump ch27_3_scene_996
         "Haruna is innocent, but…{#ch27_3_c_994_3}":
             jump ch27_3_scene_997
@@ -270,7 +270,7 @@ label ch27_3_scene_996:
     # サイト：……タバサの判断に任せるよ。  [voice 12836]
     $ show_sprites(("t 1 sad", "s 2"))
     voice "ch27_s_138"
-    s "…I'll leave it to Tabitha's judgment.{#ch27_s_138}"
+    s "…It's your call, Tabitha.{#ch27_s_138}"
 
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：いいの？  [voice 15766]
@@ -280,7 +280,7 @@ label ch27_3_scene_996:
 
     # サイト：タバサにはタバサの事情があるんだろ？  [voice 12835]
     voice "ch27_s_139"
-    s "Tabitha has her own circumstances, doesn't she?{#ch27_s_139}"
+    s "You've got your own reasons, right, Tabitha?{#ch27_s_139}"
 
     # [LAYER    lay0     image=+594, level=155, dir=1A]
     # タバサ：うん……。  [voice 15767]
@@ -292,7 +292,7 @@ label ch27_3_scene_996:
     # サイト：それにしても、春奈も気の毒だよな。
     $ show_sprites(("t 1 sad", "s 4 sad"))
     voice "ch27_s_140"
-    s "Even so—poor Haruna. To end up like this because of a separate personality…{#ch27_s_140}"
+    s "Still, poor Haruna. All this because of her other personality, Akina…{#ch27_s_140}"
 
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：別人格……。
@@ -319,7 +319,7 @@ label ch27_3_scene_997:
 
     # サイト：うーん……。
     voice "ch27_s_142"
-    s "Hmm… I suppose she has the guilt of being the bomber, doesn't she?{#ch27_s_142}"
+    s "Hmm… I guess she's the one responsible for the bombings.{#ch27_s_142}"
 
     # [LAYER    lay0     image=+588, level=155, dir=1A]
     # タバサ：そう、アキナには……。
@@ -370,7 +370,7 @@ label ch27_3_scene_998:
     t "Mm. Now.{#ch27_t_054}"
 
     # サイト：（春奈のこと……。
-    th "Haruna… What are you planning to do…?{#ch27_s_146}"
+    th "What on earth is she planning to do about Haruna…?{#ch27_s_146}"
 
     stop se1
     # [BGM      bgm      stop=4000]

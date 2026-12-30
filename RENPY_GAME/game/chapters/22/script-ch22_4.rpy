@@ -476,14 +476,14 @@ label ch22_4_scene_844:
     # コルベール：優勝者はっ！  [voice 1190]
     $ show_sprites(("c 1 angry",))
     voice "ch22_c_025"
-    c "The winner is!{#ch22_c_025}"
+    c "And the winner is…!{#ch22_c_025}"
 
     # [SPRITE   lay9     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：ミスタ・コルベール！
     $ show_sprites(("l 1", "c 1 angry"))
     voice "ch22_l_059"
-    l "Mr. Colbert! Begging your pardon, but that pause is far too long!{#ch22_l_059}"
+    l "Professor Colbert! Forgive me, but you're keeping us in suspense for far too long!{#ch22_l_059}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay9     image=+931, level=160, dir=1A]
@@ -496,7 +496,7 @@ label ch22_4_scene_844:
     # コルベール：優勝は、カレーシチューを作った、
     $ show_sprites(("c 1",))
     voice "ch22_c_027"
-    c "The winner is Siesta, who made the curry stew!!{#ch22_c_027}"
+    c "First prize goes to Siesta for her curry stew!{#ch22_c_027}"
 
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
@@ -515,7 +515,7 @@ label ch22_4_scene_844:
     # サイト：やったね、シエスタ。
     $ show_sprites(("si 4 sad", "s 3 happy"))
     voice "ch22_s_153"
-    s "Yay, Siesta. Congratulations!!{#ch22_s_153}"
+    s "You did it, Siesta! Congratulations!{#ch22_s_153}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：あ、はい……！  [voice 14939]
@@ -533,7 +533,7 @@ label ch22_4_scene_844:
     # サイト：どうしたの、シエスタ。
     $ show_sprites(("si 1 sad", "s 1 happy"))
     voice "ch22_s_154"
-    s "What's wrong, Siesta? You won—you should be happier.{#ch22_s_154}"
+    s "What's the matter, Siesta? You won! Cheer up!{#ch22_s_154}"
 
     # [SPRITE   lay2     image=+493, level=160, dir=1A]
     # シエスタ：あのっ！  [voice 14941]
@@ -556,7 +556,7 @@ label ch22_4_scene_844:
     # シエスタ：サイトさんは……。
     $ show_sprites(("si 1 sad", "s 3"))
     voice "ch22_si_071"
-    si "Saito-san… Which dish did you think was the most delicious…?{#ch22_si_071}"
+    si "Saito-san… Which dish did you like best…?{#ch22_si_071}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：え？  [voice 12250]
@@ -567,7 +567,7 @@ label ch22_4_scene_844:
     menu:
         "Of course, curry{#ch22_4_c_844_1}":
             jump ch22_4_scene_845
-        "The copy bread{#ch22_4_c_844_2}":
+        "The koppepan rolls{#ch22_4_c_844_2}":
             jump ch22_4_scene_846
         "Everything was tasty{#ch22_4_c_844_3}":
             jump ch22_4_scene_847
@@ -584,7 +584,7 @@ label ch22_4_scene_845:
     # サイト：もちろん、カレーが一番美味かったよ。
     $ show_sprites(("si 1 sad", "s 1 happy"))
     voice "ch22_s_157"
-    s "Of course, the curry was the best. Siesta's curry.{#ch22_s_157}"
+    s "The curry, of course. Your curry, Siesta.{#ch22_s_157}"
     $ tndl(-30)
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
@@ -613,12 +613,12 @@ label ch22_4_scene_846:
     # サイト：ううーん、
     $ show_sprites(("si 1 sad", "s 3"))
     voice "ch22_s_159"
-    s "Uggh… I'm torn between it and the curry… but I'd go with the copy bread here.{#ch22_s_159}"
+    s "Hmm… It's a tough call between the curry and the koppepan rolls, but I think the rolls win.{#ch22_s_159}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：……やっぱり、そうですか。  [voice 14944]
     voice "ch22_si_073"
-    si "…I thought so, didn't I.{#ch22_si_073}"
+    si "…I thought as much.{#ch22_si_073}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：シエスタ？
@@ -641,13 +641,13 @@ label ch22_4_scene_847:
     # サイト：いやいや、はじめはびくびくしていたけど、
     $ show_sprites(("si 1 sad", "s 3"))
     voice "ch22_s_161"
-    s "No no, I was nervous at first, but everyone's cooking was great.{#ch22_s_161}"
+    s "I was a little nervous at first, but you're all great cooks!{#ch22_s_161}"
     $ tndl(30)
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（キュルケのは料理なのか微妙だけど……。
     $ show_sprites(("si 1 sad", "s 1"))
-    th "Kirche's was questionable as cooking, but… I can't say that out loud.{#ch22_s_162}"
+    th "Though I'm not sure what Kirche did counts as cooking… Better keep that to myself.{#ch22_s_162}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：……。  [voice 14945]
@@ -683,7 +683,7 @@ label ch22_4_scene_848:
     # シエスタ：ゴメンなさいっ！！
     $ show_sprites(("si 1 angry", "s 3 sad"))
     voice "ch22_si_076"
-    si "I'm sorry!! I can't be your servant, Saito-san!!{#ch22_si_076}"
+    si "I'm sorry, Saito-san! I can't be your maid!{#ch22_si_076}"
 
     # サイト：え？  [voice 12258]
     voice "ch22_s_165"
@@ -710,7 +710,7 @@ label ch22_4_scene_848:
     # シエスタ：ミス・タバサが作った、コッペパンを
     $ show_sprites(("si 1 sad",))
     voice "ch22_si_078"
-    si "I realized it when I saw you eating the copy bread Miss Tabitha made.{#ch22_si_078}"
+    si "I realized it when I saw you eating Miss Tabitha's koppepan rolls, Saito-san.{#ch22_si_078}"
 
     # [SPRITE   lay2     x=224, y=0]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -728,7 +728,7 @@ label ch22_4_scene_848:
 
     # シエスタ：でも、サイトさんの事をもっと深く理解して
     voice "ch22_si_080"
-    si "But if I understood you more deeply, I'd surely have prepared a dish even more familiar than the copy bread!{#ch22_si_080}"
+    si "But if I'd known you better, Saito-san, I'm sure I could've made something that reminded you of home even more than those rolls did!{#ch22_si_080}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：確かに、料理大会では優勝しました。
@@ -767,13 +767,13 @@ label ch22_4_scene_848:
     # シエスタ：この世界……いえ、サイトさんの世界にいても、
     $ show_sprites(("si 1 angry",))
     voice "ch22_si_083"
-    si "In this world—no, even in your world, I'm the one who knows Saito-san best!{#ch22_si_083}"
+    si "No one in this world… no, not even in your world, knows you better than I do, Saito-san!{#ch22_si_083}"
 
     # [SPRITE   lay2     image=+495, level=160, dir=1A]
     # シエスタ：そう思えるようになるまで、
     $ show_sprites(("si 1 sad",))
     voice "ch22_si_084"
-    si "I realized I need to train until I can say that confidently.{#ch22_si_084}"
+    si "I realized I still have a lot to learn before I can honestly say that.{#ch22_si_084}"
 
     # [SPRITE   lay2     image=+528, level=160, dir=2A]
     # シエスタ：ですから、わたし。
@@ -792,7 +792,7 @@ label ch22_4_scene_848:
     # シエスタ：それに、これ以上、ミス・ヴァリエールに
     $ show_sprites(("si 1 sad", "s 1 sad"))
     voice "ch22_si_086"
-    si "Besides, I can't keep causing Miss Valliere trouble any longer.{#ch22_si_086}"
+    si "Besides, I can't keep causing Miss Vallière trouble any longer.{#ch22_si_086}"
 
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
@@ -803,7 +803,7 @@ label ch22_4_scene_848:
 
     # ルイズ：理由はどうあれ、シエスタがそうしたいと
     voice "ch22_l_062"
-    l "Whatever the reason, if Siesta wants it, I can't stop her.{#ch22_l_062}"
+    l "Whatever your reasons, Siesta, if that's what you want, I can't stop you.{#ch22_l_062}"
 
     # [SPRITE   lay2     image=+489, level=160, dir=1A]
     # シエスタ：……はい。

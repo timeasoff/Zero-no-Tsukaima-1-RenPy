@@ -70,7 +70,7 @@ label ch26_4b_scene_967:
 
     # キュルケ：そりゃ、分かるけど……。
     voice "ch26_4b_k_007"
-    k "Well, I understand, but…… But it's better that you think about it yourself.{#ch26_4b_k_007}"
+    k "Of course I do… But you'd better figure it out for yourself.{#ch26_4b_k_007}"
 
     # タバサ：……。
     t "……{#dupmerge_0017}"
@@ -85,7 +85,7 @@ label ch26_4b_scene_967:
 
     # キュルケ：大事なお目覚めの瞬間に、あたしなんかが
     voice "ch26_4b_k_009"
-    k "At the very moment you woke up, it was me who was nursing you.{#ch26_4b_k_009}"
+    k "Of all people, I was the one at your bedside when you finally opened your eyes.{#ch26_4b_k_009}"
 
     # キュルケ：せっかく、今までダーリンがずっと
     voice "ch26_4b_k_010"
@@ -130,7 +130,7 @@ label ch26_4b_scene_967:
     # サイト：良かったぁ……。
     $ show_sprites(("t 3 shy", "s 1"))
     voice "ch26_4b_s_002"
-    s "I'm so glad…… You woke up properly. Does anything hurt?{#ch26_4b_s_002}"
+    s "I'm so glad you're awake… Does it hurt anywhere?{#ch26_4b_s_002}"
 
     # タバサ：……ない。  [voice 15732]
     voice "ch26_4b_t_013"
@@ -170,7 +170,7 @@ label ch26_4b_scene_967:
     # サイト：でも、タバサ。
     $ show_sprites(("t 3 sad", "s 1 sad"))
     voice "ch26_4b_s_007"
-    s "But, Tabitha. Even if we catch Haruna…… that…… are you going to send her to that Gallia kingdom or whatever?{#ch26_4b_s_007}"
+    s "But Tabitha… Say we catch Haruna. Are you really going to ship her off to this Kingdom of Gallia?{#ch26_4b_s_007}"
 
     # [LAYER    lay0     image=+614, level=160, dir=1C]
     # タバサ：……。
@@ -180,7 +180,7 @@ label ch26_4b_scene_967:
     # サイト：あっ……。
     $ show_sprites(("t 3 angry", "s 1 shy"))
     voice "ch26_4b_s_008"
-    s "Ah…… Hey, what's wrong? Suddenly grabbing my hand and……{#ch26_4b_s_008}"
+    s "Oh… Hey, what's the matter? Why are you holding my hand all of a sudden…?{#ch26_4b_s_008}"
 
     # タバサ：……。
     t "……"
@@ -189,11 +189,11 @@ label ch26_4b_scene_967:
     th "Um, what should I do……?{#ch26_4b_s_009}"
 
     menu:
-        "Let's stay quiet just like this.{#ch26_4b_c_967_1}":
+        "Let's just stay like this in silence.{#ch26_4b_c_967_1}":
             jump ch26_4b_scene_968
-        "Could this be……?{#ch26_4b_c_967_2}":
+        "Could this be…?{#ch26_4b_c_967_2}":
             jump ch26_4b_scene_969
-        "I have to properly continue the conversation……{#ch26_4b_c_967_3}":
+        "I need to finish what I was saying…{#ch26_4b_c_967_3}":
             jump ch26_4b_scene_970
 
 label ch26_4b_scene_968:
@@ -207,7 +207,7 @@ label ch26_4b_scene_968:
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：（まあいいや、黙ってこのままでいよう）
     $ show_sprites(("t 3 angry", "s 1"))
-    th "Well, fine. Let's just stay quiet like this.{#ch26_4b_s_010}"
+    th "Oh, well. I'll just keep quiet and stay like this.{#ch26_4b_s_010}"
 
     # [LAYER    lay0     image=+616, level=160, dir=1C]
     # タバサ：……。
@@ -235,7 +235,7 @@ label ch26_4b_scene_969:
     th "Could this be……?{#ch26_4b_s_011}"
 
     # サイト：（タバサからのある種のメッセージ！？
-    th "Some kind of message from Tabitha!? And what's more, it's like…… between a man and a woman…!!{#ch26_4b_s_012}"
+    th "Is Tabitha trying to tell me something?! Something… romantic?!{#ch26_4b_s_012}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     image=+682, level=160, dir=1A]
@@ -250,7 +250,7 @@ label ch26_4b_scene_969:
 
     # キュルケ：今、だらしのないこと考えてたんでしょ？  [voice 3558]
     voice "ch26_4b_k_014"
-    k "You were thinking something improper just now, weren't you?{#ch26_4b_k_014}"
+    k "You were just thinking something naughty, weren't you?{#ch26_4b_k_014}"
     $ tndl(-30)
 
     # [SPRITE   lay5     image=+431, level=160, dir=2A]
@@ -290,7 +290,7 @@ label ch26_4b_scene_970:
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # サイト：（ちゃんと話の続きをしなくちゃ……）
     $ show_sprites(("t 3 angry", "s 1 sad"))
-    th "I have to properly continue the conversation……{#ch26_4b_s_016}"
+    th "I need to get back to what we were talking about…{#ch26_4b_s_016}"
 
     # サイト：で、春奈のことなんだけど……。  [voice 12706]
     voice "ch26_4b_s_017"
@@ -305,7 +305,7 @@ label ch26_4b_scene_970:
     # キュルケ：ちょっと、ダーリン。
     $ show_sprites(("k 1 angry", "s 1 sad"))
     voice "ch26_4b_k_016"
-    k "Now, darling. Right now you should just stay quiet and go along with her.{#ch26_4b_k_016}"
+    k "Darling, this is where you just hold her hand and say nothing.{#ch26_4b_k_016}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：そ、そうか……。  [voice 12707]
@@ -357,7 +357,7 @@ label ch26_4b_scene_971:
 
     # キュルケ：きっとタバサが、安心して眠っていられる
     voice "ch26_4b_k_020"
-    k "Because I'm sure that way Tabitha can sleep in peace.{#ch26_4b_k_020}"
+    k "I'm sure she'll sleep more soundly that way.{#ch26_4b_k_020}"
 
     # サイト：そ、そうだな……。  [voice 12710]
     voice "ch26_4b_s_021"
@@ -369,7 +369,7 @@ label ch26_4b_scene_971:
 
     # サイト：ああ、どうしたもんかなぁ。
     voice "ch26_4b_s_022"
-    s "Ah, what to do…… Haruna's case…… and Gallia's case.{#ch26_4b_s_022}"
+    s "Yeah. What do we do about Haruna… and Gallia, for that matter?{#ch26_4b_s_022}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay6     hide]
@@ -391,7 +391,7 @@ label ch26_4b_scene_971:
 
     # キュルケ：ダーリンを想うのって大変ね。
     voice "ch26_4b_k_023"
-    k "Longing for darling is tough, isn't it? Maybe I shouldn't give you up to Tabitha — maybe I'll just steal you away?{#ch26_4b_k_023}"
+    k "It's hard work being in love with you, darling. Maybe I won't let Tabitha have you after all. Should I steal you away instead?{#ch26_4b_k_023}"
 
     # サイト：……？  [voice 12713]
     voice "ch26_4b_s_024"

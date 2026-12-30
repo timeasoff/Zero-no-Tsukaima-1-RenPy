@@ -37,11 +37,11 @@ testsuite qa_i18n_dialog_russian_ch25:
         advance until "Сайто…" timeout 60.0
         assert "Сайто…"
     testcase d_0005:
-        description "chapters/25/script-ch25.rpy:285 Понятно."
+        description "chapters/25/script-ch25.rpy:285 Как прикажете."
         $ qa_reset_state()
         run Jump("ch25_1_scene_904")
-        advance until "Понятно." timeout 60.0
-        assert "Понятно."
+        advance until "Как прикажете." timeout 60.0
+        assert "Как прикажете."
     testcase d_0006:
         description "chapters/25/script-ch25.rpy:364 Ого."
         $ qa_reset_state()
@@ -349,11 +349,11 @@ testsuite qa_i18n_dialog_russian_ch25:
         advance until "…" timeout 60.0
         assert "…"
     testcase d_0057:
-        description "chapters/25/script-ch25_3.rpy:703 Понятно."
+        description "chapters/25/script-ch25_3.rpy:703 Как прикажете."
         $ qa_reset_state()
         run Jump("ch25_3_scene_1218")
-        advance until "Понятно." timeout 60.0
-        assert "Понятно."
+        advance until "Как прикажете." timeout 60.0
+        assert "Как прикажете."
     testcase d_0058:
         description "chapters/25/script-ch25_4.rpy:24 Что?"
         $ qa_reset_state()
@@ -397,11 +397,11 @@ testsuite qa_i18n_dialog_russian_ch25:
         advance until "…" timeout 60.0
         assert "…"
     testcase d_0065:
-        description "chapters/25/script-ch25_4.rpy:258 Понятно."
+        description "chapters/25/script-ch25_4.rpy:258 Как прикажете."
         $ qa_reset_state()
         run Jump("ch25_4_scene_1518")
-        advance until "Понятно." timeout 60.0
-        assert "Понятно."
+        advance until "Как прикажете." timeout 60.0
+        assert "Как прикажете."
     testcase d_0066:
         description "chapters/25/script-ch25_4.rpy:353 …"
         $ qa_reset_state()
@@ -445,11 +445,11 @@ testsuite qa_i18n_dialog_russian_ch25:
         advance until "…?" timeout 60.0
         assert "…?"
     testcase d_0073:
-        description "chapters/25/script-ch25_4.rpy:601 Простите."
+        description "chapters/25/script-ch25_4.rpy:601 Прости."
         $ qa_reset_state()
         run Jump("ch25_4_scene_1527")
-        advance until "Простите." timeout 60.0
-        assert "Простите."
+        advance until "Прости." timeout 60.0
+        assert "Прости."
     testcase d_0074:
         description "chapters/25/script-ch25_4.rpy:658 …"
         $ qa_reset_state()

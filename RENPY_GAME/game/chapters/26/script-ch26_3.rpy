@@ -16,11 +16,11 @@ label ch26_3_scene_955:
     # サイト：はぁ……。
     $ show_sprites(("s 4 sad", "k 4 happy"))
     voice "ch26_s_088"
-    s "Sigh… Where on earth did Haruna go…{#ch26_s_088}"
+    s "Man… Where on earth could Haruna have gone…?{#ch26_s_088}"
 
     # サイト：もし、ガリア王国へ連れて行かれるのが
     voice "ch26_s_089"
-    s "Even if she fled because she was afraid of being taken to Gallia, disappearing without telling me anything…{#ch26_s_089}"
+    s "Even if she ran away because she was afraid they'd take her to Gallia, how could she just disappear without saying a word to me…?{#ch26_s_089}"
 
     # [SPRITE   lay6     hide]
     # [LAYER    lay0     image=+594, level=160, dir=1A]
@@ -74,7 +74,7 @@ label ch26_3_scene_955:
     # サイト：ばっ、爆発！？  [voice 12603]
     $ show_sprites(("s 2 angry", "t 1"))
     voice "ch26_s_093"
-    s "Ba—an explosion!?{#ch26_s_093}"
+    s "A-An explosion?!{#ch26_s_093}"
 
     # [LAYER    lay0     hide]
     # [SPRITE   lay2     image=+506, level=160, dir=1B]
@@ -260,11 +260,11 @@ label ch26_3_scene_956:
     # キュルケ：大丈夫みたい。
     $ show_sprites(("l 1 angry", "k 1"))
     voice "ch26_k_031"
-    k "Looks like he's fine. Darling's holding onto Sylphid safely.{#ch26_k_031}"
+    k "Looks like he's fine. My darling's got a good grip on Sylphid.{#ch26_k_031}"
 
     # ルイズ：もう、いつもいつもいつも勝手に
     voice "ch26_l_064"
-    l "Honestly—always acting on your own!{#ch26_l_064}"
+    l "Honestly! He always, always, always does whatever he wants!{#ch26_l_064}"
 
     # [SPRITE   lay21    hide]
     # [SPRITE   lay1     hide]
@@ -303,7 +303,7 @@ label ch26_3_scene_956:
     # タバサ：うん。
     $ show_sprites(("ak 1", "t 7"))
     voice "ch26_t_031"
-    t "Mm. Be still.{#ch26_t_031}"
+    t "Yes. Don't resist.{#ch26_t_031}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：はははははっ。  [voice 132]
@@ -353,7 +353,7 @@ label ch26_3_scene_956:
 
     # サイト：相手は春奈なんだぞ。  [voice 12613]
     voice "ch26_s_103"
-    s "The opponent is Haruna, you know.{#ch26_s_103}"
+    s "But that's Haruna you're up against!{#ch26_s_103}"
 
     # タバサ：これはわたしの任務だから。  [voice 15702]
     voice "ch26_t_034"
@@ -366,11 +366,11 @@ label ch26_3_scene_956:
     s "Even so…{#ch26_s_104}"
 
     menu:
-        "I can't just stare{#ch26_3_c_956_1}":
+        "I can't just stand by{#ch26_3_c_956_1}":
             jump ch26_3_scene_957
-        "Leaving Haruna like this?{#ch26_3_c_956_2}":
+        "How can I leave Haruna like this?{#ch26_3_c_956_2}":
             jump ch26_3_scene_958
-        "Letting you fight alone?{#ch26_3_c_956_3}":
+        "How can I let you fight alone?{#ch26_3_c_956_3}":
             jump ch26_3_scene_959
 
 label ch26_3_scene_957:
@@ -425,7 +425,7 @@ label ch26_3_scene_958:
     # サイト：ああ、分かってる。
     $ show_sprites(("t 7 sad", "s 2 sad"))
     voice "ch26_s_108"
-    s "Ah, I know. I can feel this much killing intent…{#ch26_s_108}"
+    s "Yeah, I know. I never thought I'd feel such a strong urge to kill coming from her…{#ch26_s_108}"
 
     # サイト：今、目の前にいるのは、
     voice "ch26_s_109"
@@ -486,13 +486,13 @@ label ch26_3_scene_960:
     $ fade_fx("town_night", new_music="t26")
     # サイト：（それにしても……。
     $ show_sprites(("t 7 sad", "s 2 angry"))
-    th "That aside… What on earth happened to Haruna?{#ch26_s_112}"
+    th "Still… What on earth happened to Haruna?{#ch26_s_112}"
 
     # [SPRITE   lay5     image=+440, level=160, dir=2B]
     # サイト：なあ、タバサ。
     $ show_sprites(("t 7 sad", "s 4 sad"))
     voice "ch26_s_113"
-    s "Say, Tabitha. I don't know why the Haruna in front of us became like this.{#ch26_s_113}"
+    s "Listen, Tabitha. I don't know what made Haruna turn out like this.{#ch26_s_113}"
 
     # サイト：タバサに引き渡せるかどうか、
     voice "ch26_s_114"
@@ -508,7 +508,7 @@ label ch26_3_scene_960:
     # サイト：よし、それじゃあ……。
     $ show_sprites(("t 7", "s 4 angry"))
     voice "ch26_s_115"
-    s "All right, then… Derf, draw!{#ch26_s_115}"
+    s "All right, then… Derf, I'm drawing you!{#ch26_s_115}"
 
     play sound sfx_0065
     # [SPRITE   lay5     image=+467, level=148, dir=3B]
@@ -521,7 +521,7 @@ label ch26_3_scene_960:
 
     # サイト：春奈のことだろ？
     voice "ch26_s_116"
-    s "It's about Haruna, right? Ah, don't worry. I'll hold back.{#ch26_s_116}"
+    s "You mean Haruna? Don't worry, I'll go easy on her!{#ch26_s_116}"
 
     # デルフリンガー：手加減？
     voice "ch26_d_002"
@@ -535,7 +535,7 @@ label ch26_3_scene_960:
 
     # デルフリンガー：すぐに分かるさ。
     voice "ch26_d_003"
-    d "You'll see soon. My intuition is buzzing. If you want to survive, fight for real.{#ch26_d_003}"
+    d "You'll see soon enough. My gut's screaming danger. If you want to live, you'd better fight for real.{#ch26_d_003}"
 
     # サイト：くそ……。  [voice 12627]
     voice "ch26_s_118"
@@ -547,7 +547,7 @@ label ch26_3_scene_960:
     # アキナ：どれ、相談は終わったかい？
     $ show_sprites(("ak 1 happy",))
     voice "ch26_ak_008"
-    ak "Well, has the chat finished? Then, I'm coming!{#ch26_ak_008}"
+    ak "Well, done talking it over? Here I come!{#ch26_ak_008}"
 
     stop se1
     # [BGM      bgm      stop=1000]
@@ -599,7 +599,7 @@ label ch26_3_scene_961:
     # サイト：違うって、何がだよ？  [voice 12630]
     $ show_sprites(("ak 1 sad", "s 2 angry"))
     voice "ch26_s_121"
-    s "Wrong—what's wrong?{#ch26_s_121}"
+    s "Wrong? About what?{#ch26_s_121}"
 
     # アキナ：あたしは……。
     voice "ch26_ak_010"
@@ -634,11 +634,11 @@ label ch26_3_scene_961:
     # アキナ：あたしの名はアキナ。
     $ show_sprites(("ak 1", "s 2 sad"))
     voice "ch26_ak_013"
-    ak "My name is Akina. I'm a separate personality created by Weatherly-sama…{#ch26_ak_013}"
+    ak "My name is Akina. I'm a separate personality created by Weatherby-sama…{#ch26_ak_013}"
 
     # サイト：ウェザリー？
     voice "ch26_s_124"
-    s "Weatherly? A separate personality? Where did Haruna go?{#ch26_s_124}"
+    s "Weatherby? A separate personality? Where did Haruna go?{#ch26_s_124}"
 
     # アキナ：あたしの中で眠ってるよ。
     voice "ch26_ak_014"
@@ -652,7 +652,7 @@ label ch26_3_scene_961:
 
     # アキナ：嘘じゃないさ。
     voice "ch26_ak_015"
-    ak "It's not a lie. You've noticed by now, haven't you? The bomber's identity.{#ch26_ak_015}"
+    ak "I'm not lying. Surely you've figured out who the bomber is by now?{#ch26_ak_015}"
 
     # [SPRITE   lay21    image=+1019, level=160, dir=1A]
     # アキナ：それはあたしさ。  [voice 143]
@@ -667,7 +667,7 @@ label ch26_3_scene_961:
     s "The bomber? No way…{#ch26_s_126}"
 
     menu:
-        "Weatherly…{#ch26_3_c_961_1}":
+        "Weatherby…{#ch26_3_c_961_1}":
             jump ch26_3_scene_962
         "Separate personality…{#ch26_3_c_961_2}":
             jump ch26_3_scene_963
@@ -686,7 +686,7 @@ label ch26_3_scene_962:
     # サイト：ウェザリーって……。  [voice 12636]
     $ show_sprites(("ak 1 happy", "s 4 sad"))
     voice "ch26_s_127"
-    s "Weatherly, you say…{#ch26_s_127}"
+    s "Weatherby, you say…{#ch26_s_127}"
 
     # [SPRITE   lay21    hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]
@@ -697,13 +697,13 @@ label ch26_3_scene_962:
 
     # サイト：そう、劇を主催していた
     voice "ch26_s_128"
-    s "Right—that Weatherly who put on the play, isn't it?{#ch26_s_128}"
+    s "Right—that Weatherby who put on the play, isn't it?{#ch26_s_128}"
 
     # [SPRITE   lay5     image=+407, level=160, dir=1B]
     # サイト：あっ、そういえば春奈が……。
     $ show_sprites(("t 1", "s 2 sad"))
     voice "ch26_s_129"
-    s "Ah, now that I think of it—Haruna said she'd met Weatherly somewhere…{#ch26_s_129}"
+    s "Ah, now that I think of it—Haruna said she'd met Weatherby somewhere…{#ch26_s_129}"
 
     # サイト：あれは記憶が混乱していたからなのか？  [voice 12639]
     voice "ch26_s_130"
@@ -732,7 +732,7 @@ label ch26_3_scene_963:
 
     # サイト：あのアキナって奴、どう見たって
     voice "ch26_s_133"
-    s "This 'Akina' doesn't resemble Haruna's personality at all, does she?{#ch26_s_133}"
+    s "This Akina girl's nothing like Haruna, is she?{#ch26_s_133}"
 
     # [SPRITE   lay21    hide]
     # [LAYER    lay0     image=+588, level=160, dir=1A]

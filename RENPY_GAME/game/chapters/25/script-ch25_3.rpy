@@ -19,7 +19,7 @@ label ch25_3_scene_933:
 
     # サイト：なんで不機嫌になってるんだよ？
     voice "ch25_s_114"
-    s "Why are you sulking? Right, Siesta?{#ch25_s_114}"
+    s "Why's she so upset? Any idea, Siesta?{#ch25_s_114}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay2     image=+506, level=160, dir=1B]
@@ -37,7 +37,7 @@ label ch25_3_scene_933:
     # ハルナ：今日の平賀くんって、最低……。  [voice 2436]
     $ show_sprites(("ha 2 sad",))
     voice "ch25_ha_008"
-    ha "Hiraga-kun today was the worst…{#ch25_ha_008}"
+    ha "You've been awful today, Hiraga-kun…{#ch25_ha_008}"
 
     # [SPRITE   lay7     x=-96, y=0]
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
@@ -63,7 +63,7 @@ label ch25_3_scene_933:
     # キュルケ：だって、好きな男がモテてるのを見てると、
     $ show_sprites(("k 1 shy", "s 3 happy"))
     voice "ch25_k_027"
-    k "Well, when you watch the man you like being popular, it makes you proud—or makes you burn with jealousy.{#ch25_k_027}"
+    k "Seeing how popular the man I like is makes me proud. And a little competition only fires me up!{#ch25_k_027}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：んー？
@@ -98,7 +98,7 @@ label ch25_3_scene_933:
     # サイト：……い、いや。
     $ show_sprites(("s 3 sad",))
     voice "ch25_s_119"
-    s "…N-No. More importantly, let's eat, eat…{#ch25_s_119}"
+    s "…W-Well, anyway, who's hungry? Let's eat…{#ch25_s_119}"
 
     # サイト：そういや、タバサはさっきから静かだけど……。  [voice 12500]
     voice "ch25_s_120"
@@ -138,7 +138,7 @@ label ch25_3_scene_933:
 
     # キュルケ：でも、こんなところで寝ていたら、
     voice "ch25_k_030"
-    k "Still, sleeping here will give her a cold. I'll take her to the inn once.{#ch25_k_030}"
+    k "She'll catch cold if she sleeps here. I'll take her back to the inn.{#ch25_k_030}"
 
     # サイト：ああ、頼むよ。  [voice 12501]
     voice "ch25_s_121"
@@ -185,7 +185,7 @@ label ch25_3_scene_933:
 
     # ルイズ：あの手紙じゃない。  [voice 6811]
     voice "ch25_l_045"
-    l "That letter, I bet.{#ch25_l_045}"
+    l "That's the letter!{#ch25_l_045}"
 
     # [SPRITE   lay1     hide]
     # [SPRITE   lay7     hide]
@@ -253,7 +253,7 @@ label ch25_3_scene_933:
 
     # キュルケ：さすが、ダーリン。
     voice "ch25_k_038"
-    k "As expected of darling. So understanding. Then I'll read it on everyone's behalf.{#ch25_k_038}"
+    k "That's my darling! I knew you'd understand. All right, I'll read it out for everyone.{#ch25_k_038}"
 
     play sound sfx_0072
     # [SPRITE   lay6     image=+676, level=160, dir=1A]
@@ -280,15 +280,15 @@ label ch25_3_scene_933:
 
     # キュルケ：たぶん、任務絡みのことだろうから、
     voice "ch25_k_041"
-    k "I figured it was something to do with a mission, and therefore serious… but…{#ch25_k_041}"
+    k "I figured it was probably about a mission, so I knew it'd be serious, but…{#ch25_k_041}"
 
     # ルイズ：任務？
     voice "ch25_l_048"
-    l "A mission? You thought?{#ch25_l_048}"
+    l "A mission? But what?{#ch25_l_048}"
 
     # キュルケ：これは面倒なことになりそうね。  [voice 3489]
     voice "ch25_k_042"
-    k "This is going to be troublesome.{#ch25_k_042}"
+    k "Looks like we're in for some trouble.{#ch25_k_042}"
 
     # [SPRITE   lay1     image=+306, level=160, dir=1A]
     # ルイズ：だから、なんなのよ？  [voice 6815]
@@ -335,13 +335,13 @@ label ch25_3_scene_933:
     # ルイズ：簡単に捕まる相手もいるわよね。
     $ show_sprites(("s 3", "l 1 angry"))
     voice "ch25_l_052"
-    l "There are people who are easy to catch, you know. If you prepared a girl with a big chest, a dog would come wagging its tail right away.{#ch25_l_052}"
+    l "Some are easy enough to catch. I know a dog who'd come running, tail wagging, at the sight of a busty girl.{#ch25_l_052}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：ご、ご主人様。
     $ show_sprites(("s 3 sad", "l 1 angry"))
     voice "ch25_s_125"
-    s "M-Mistress… I sense something hurtful in that…{#ch25_s_125}"
+    s "M-Mistress, was that a little dig at me…?{#ch25_s_125}"
 
     # [SPRITE   lay1     image=+302, level=160, dir=1A]
     # ルイズ：そう？
@@ -429,7 +429,7 @@ label ch25_3_scene_933:
     # シエスタ：そうですね……。
     $ show_sprites(("ha 2 sad", "si 2 sad"))
     voice "ch25_si_014"
-    si "Yes… It's not something we could ask others about, is it…?{#ch25_si_014}"
+    si "Yes… It's hardly something she could discuss with anyone around her…{#ch25_si_014}"
 
     # ハルナ：私、どうなるんだろう……。  [voice 2443]
     voice "ch25_ha_015"
@@ -465,7 +465,7 @@ label ch25_3_scene_933:
 
     # サイト：春奈も不安だろうけど、
     voice "ch25_s_133"
-    s "Haruna must be worried, too. Don't worry too much, okay?{#ch25_s_133}"
+    s "I know you're scared, Haruna, but try not to worry too much.{#ch25_s_133}"
 
     # [SPRITE   lay6     hide]
     # [SPRITE   lay7     image=+968, level=160, dir=1B]
@@ -478,7 +478,7 @@ label ch25_3_scene_933:
     # サイト：大丈夫だって。
     $ show_sprites(("ha 2 sad", "s 3"))
     voice "ch25_s_134"
-    s "It'll be fine. No matter that it's a mission—Tabitha would never capture Haruna, would she?{#ch25_s_134}"
+    s "It'll be fine. Orders or not, Tabitha would never take you prisoner, would she?{#ch25_s_134}"
 
     # ハルナ：う、うん……。  [voice 2445]
     voice "ch25_ha_017"
@@ -553,7 +553,7 @@ label ch25_3_scene_1214:
     # サイト：実は疲れてたんだってな。
     $ show_sprites(("t 1", "s 1 sad"))
     voice "ch25_s_140"
-    s "They say you were tired. Sorry I couldn't notice sooner…{#ch25_s_140}"
+    s "I heard you were exhausted. Sorry I wasn't more considerate…{#ch25_s_140}"
 
     # [LAYER    lay0     image=+596, level=160, dir=1A]
     # タバサ：……。
@@ -611,7 +611,7 @@ label ch25_3_scene_1214:
     s "What for… Well, let me see…{#ch25_s_145}"
 
     menu:
-        "As landmarks for travel{#ch25_3_c_1214_1}":
+        "Maybe travelers used them to find their way{#ch25_3_c_1214_1}":
             jump ch25_3_scene_1215
         "For fortune-telling{#ch25_3_c_1214_2}":
             jump ch25_3_scene_1216
@@ -668,7 +668,7 @@ label ch25_3_scene_1216:
 
     # タバサ：星で何を占うの？  [voice 15374]
     voice "ch25_t_067"
-    t "What do they tell with stars?{#ch25_t_067}"
+    t "What can the stars predict?{#ch25_t_067}"
 
     # サイト：そりゃもう色々なこと。
     voice "ch25_s_151"
@@ -676,7 +676,7 @@ label ch25_3_scene_1216:
 
     # タバサ：頼りすぎ。  [voice 15375]
     voice "ch25_t_068"
-    t "Too much reliance.{#ch25_t_068}"
+    t "They rely on them too much.{#ch25_t_068}"
 
     # サイト：はは、そうかもな。  [voice 9006]
     voice "ch25_s_152"
@@ -801,7 +801,7 @@ label ch25_3_scene_1218:
 
     # サイト：ああいいよ。
     voice "ch25_s_163"
-    s "Ah, sure. If you want my stories, I can tell you as many as you like.{#ch25_s_163}"
+    s "Sure. I can tell you all the stories you want, if you don't mind hearing mine.{#ch25_s_163}"
 
     # タバサ：うん。  [voice 15384]
     voice "ch25_t_077"

@@ -26,11 +26,11 @@ label ch25_4_scene_1513:
 
     # サイト：演劇を始める前と終わった後じゃ、
     voice "ch25_s_165"
-    s "I was saying how different the impression is before the play starts and after it ends.{#ch25_s_165}"
+    s "I was just thinking how different this place looks now that the play's over.{#ch25_s_165}"
 
     # サイト：こうやって劇場の前に来てみるとさ、
     voice "ch25_s_166"
-    s "Standing in front of the theater like this, I get a little… well, nostalgic.{#ch25_s_166}"
+    s "Standing here in front of the theater… well, it brings back a lot of memories.{#ch25_s_166}"
 
     # タバサ：……？  [voice 15483]
     voice "ch25_t_079"
@@ -45,7 +45,7 @@ label ch25_4_scene_1513:
     menu:
         "It was a good break{#ch25_4_c_1513_1}":
             jump ch25_4_scene_1514
-        "A rare experience{#ch25_4_c_1513_2}":
+        "We don't get to do that every day{#ch25_4_c_1513_2}":
             jump ch25_4_scene_1515
         "We found Haruna's bag{#ch25_4_c_1513_3}":
             jump ch25_4_scene_1516
@@ -62,13 +62,13 @@ label ch25_4_scene_1514:
     # サイト：いい骨休めになったなぁ、って。  [voice 10045]
     $ show_sprites(("t 2", "s 3 happy"))
     voice "ch25_s_168"
-    s "It was a nice break, I was saying.{#ch25_s_168}"
+    s "I mean, it was a nice break.{#ch25_s_168}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そりゃまあ、練習や手伝いで大変だったけど、
     $ show_sprites(("t 2", "s 1"))
     voice "ch25_s_169"
-    s "Sure, the practice and helping out were hard, but I felt a real sense of fulfillment afterwards.{#ch25_s_169}"
+    s "Sure, rehearsing and helping out was hard work, but it felt great when we pulled it off.{#ch25_s_169}"
 
     # タバサ：うん。  [voice 15484]
     voice "ch25_t_080"
@@ -89,7 +89,7 @@ label ch25_4_scene_1515:
     # サイト：珍しい経験ができたなぁ、って。  [voice 10047]
     $ show_sprites(("t 2", "s 3 happy"))
     voice "ch25_s_170"
-    s "We had a rare experience, I was saying.{#ch25_s_170}"
+    s "I mean, how often do you get to do something like that?{#ch25_s_170}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：貴族や王族が演劇に参加することなんて、
@@ -103,7 +103,7 @@ label ch25_4_scene_1515:
 
     # サイト：だったら、きっと一生の思い出に
     voice "ch25_s_172"
-    s "Then it's sure to become a memory for life, I think.{#ch25_s_172}"
+    s "Then I bet we'll remember this for the rest of our lives.{#ch25_s_172}"
 
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。
@@ -132,7 +132,7 @@ label ch25_4_scene_1516:
     # サイト：しかも、演劇を手伝ったことで、
     $ show_sprites(("t 2", "s 1"))
     voice "ch25_s_174"
-    s "What's more, by helping with the play, we not only got the bag back—we even got paid.{#ch25_s_174}"
+    s "And for helping out with the play, we got the bag back and even got paid…{#ch25_s_174}"
 
     # [LAYER    lay0     image=+603, level=160, dir=1B]
     # タバサ：……。
@@ -187,7 +187,7 @@ label ch25_4_scene_1517:
     # サイト：で、タバサはどうなの？
     $ show_sprites(("t 2", "s 3 happy"))
     voice "ch25_s_178"
-    s "So, Tabitha—do you have any memories that'll turn out nice, too?{#ch25_s_178}"
+    s "What about you, Tabitha? Anything you'll look back on fondly?{#ch25_s_178}"
 
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。  [voice 15490]
@@ -205,13 +205,13 @@ label ch25_4_scene_1517:
     # タバサ：き、気のせい。  [voice 15491]
     $ show_sprites(("t 2 sad", "s 3 angry"))
     voice "ch25_t_089"
-    t "I-It's nothing.{#ch25_t_089}"
+    t "Y-You're imagining it.{#ch25_t_089}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：そ、そう？
     $ show_sprites(("t 2 sad", "s 3 happy"))
     voice "ch25_s_180"
-    s "R-Really? Still, I enjoyed it—having you as the heroine.{#ch25_s_180}"
+    s "R-Really? Anyway, it was fun having you play the lead, Tabitha.{#ch25_s_180}"
 
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。  [voice 15492]
@@ -274,7 +274,7 @@ label ch25_4_scene_1518:
 
     # タバサ：有名な料理の食材。  [voice 15495]
     voice "ch25_t_093"
-    t "It's a famous ingredient.{#ch25_t_093}"
+    t "They use it in a famous dish.{#ch25_t_093}"
 
     # [SPRITE   lay5     image=+390, level=160, dir=1A]
     # サイト：そうなんだ。  [voice 10063]
@@ -333,7 +333,7 @@ label ch25_4_scene_1519:
     t "I can't eat that dish anymore. I'd think of it.{#ch25_t_096}"
 
     # サイト：（そんなにがっかりするほど美味いの！？）
-    th "It's that delicious!? {#ch25_s_190}"
+    th "Is it really so good that she's this upset about giving it up!?{#ch25_s_190}"
 
     # → next scene 1522
     jump ch25_4_scene_1522
@@ -361,7 +361,7 @@ label ch25_4_scene_1520:
 
     # サイト：うん。
     voice "ch25_s_192"
-    s "Yeah. But once you taste it, you might stop thinking it's cute at all.{#ch25_s_192}"
+    s "Yeah. Though if I tried it, I might stop calling it cute.{#ch25_s_192}"
 
     # → next scene 1522
     jump ch25_4_scene_1522
@@ -393,7 +393,7 @@ label ch25_4_scene_1521:
 
     # タバサ：大丈夫。
     voice "ch25_t_099"
-    t "It's fine. It's home cooking.{#ch25_t_099}"
+    t "Don't worry. People make it at home.{#ch25_t_099}"
 
     # サイト：そっかー。
     voice "ch25_s_195"
@@ -421,7 +421,7 @@ label ch25_4_scene_1522:
     # タバサ：長くなるけど？  [voice 15501]
     $ show_sprites(("t 2", "s 1"))
     voice "ch25_t_100"
-    t "It'll take a while.{#ch25_t_100}"
+    t "It's a long story. Sure?{#ch25_t_100}"
 
     # サイト：できれば簡潔にお願いします。  [voice 10073]
     voice "ch25_s_197"
@@ -463,7 +463,7 @@ label ch25_4_scene_1523:
     # サイト：裏街道といっても、そんなに裏って
     $ show_sprites(("t 2", "s 1"))
     voice "ch25_s_199"
-    s "They call it a back street, but it doesn't feel very back-alleyish, does it?{#ch25_s_199}"
+    s "For a back street, this place sure doesn't feel out of the way.{#ch25_s_199}"
 
     # サイト：人通りも店もそれなりにあるし。
     voice "ch25_s_200"
@@ -518,12 +518,12 @@ label ch25_4_scene_1523:
     # サイト：いや、確かに目の前にバーがあるけどね……。  [voice 10081]
     $ show_sprites(("t 2", "s 3 sad"))
     voice "ch25_s_205"
-    s "No, I mean—there is a bar right in front of us, though…{#ch25_s_205}"
+    s "Well, sure, there's a bar right in front of us, but…{#ch25_s_205}"
 
     menu:
         "I'm underage{#ch25_4_c_1523_1}":
             jump ch25_4_scene_1524
-        "Drinking in the morning?{#ch25_4_c_1523_2}":
+        "Drinking in broad daylight?{#ch25_4_c_1523_2}":
             jump ch25_4_scene_1525
         "I'd rather have a normal drink{#ch25_4_c_1523_3}":
             jump ch25_4_scene_1526
@@ -539,7 +539,7 @@ label ch25_4_scene_1524:
     # サイト：俺、未成年だから……。  [voice 10082]
     $ show_sprites(("t 2", "s 3 sad"))
     voice "ch25_s_206"
-    s "I'm underage back home…{#ch25_s_206}"
+    s "I'm underage…{#ch25_s_206}"
 
     # [LAYER    lay0     image=+599, level=160, dir=1B]
     # タバサ：未成年？  [voice 15508]
@@ -579,7 +579,7 @@ label ch25_4_scene_1525:
     # サイト：ひょっとして、昼間からお酒を？  [voice 10085]
     $ show_sprites(("t 2", "s 3 sad"))
     voice "ch25_s_209"
-    s "Could it be you're drinking from morning?{#ch25_s_209}"
+    s "Wait, are you suggesting we drink in broad daylight?{#ch25_s_209}"
 
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。
@@ -611,7 +611,7 @@ label ch25_4_scene_1526:
     # サイト：お酒よりも普通のものが飲みたいなぁ。  [voice 10087]
     $ show_sprites(("t 2", "s 1"))
     voice "ch25_s_211"
-    s "I'd rather have a normal drink than alcohol.{#ch25_s_211}"
+    s "I'd rather have something normal to drink. Nothing alcoholic.{#ch25_s_211}"
 
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # タバサ：普通？  [voice 15511]
@@ -680,7 +680,7 @@ label ch25_4_scene_1527:
     # サイト：ぶはっ！
     $ show_sprites(("t 2", "s 1 angry"))
     voice "ch25_s_217"
-    s "Whoa! Why do they sell it in such huge quantities!{#ch25_s_217}"
+    s "Pfft! Why do they sell so much of it at once!?{#ch25_s_217}"
 
     # [SPRITE   lay5     image=+396, level=160, dir=1A]
     # タバサ：ごめん。  [voice 15516]
@@ -725,7 +725,7 @@ label ch25_4_scene_1528:
     t "…{#ch25_t_120}"
 
     # サイト：（うーむ、タバサの私服姿に、
-    th "Who would have thought Tabitha's casual clothes had this much destructive power…{#ch25_s_220}"
+    th "Who knew the sight of Tabitha in casual clothes could knock me flat…{#ch25_s_220}"
 
     # タバサ：どうしたの？  [voice 15518]
     voice "ch25_t_121"
@@ -735,7 +735,7 @@ label ch25_4_scene_1528:
     # サイト：いや、その……！？
     $ show_sprites(("t 2", "s 3 shy"))
     voice "ch25_s_221"
-    s "No, it's just…!? I was thinking these casual clothes suit you really well.{#ch25_s_221}"
+    s "N-No, it's just…! I was thinking how good you look in that outfit.{#ch25_s_221}"
 
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。
@@ -770,9 +770,9 @@ label ch25_4_scene_1528:
     s "I see…{#dupmerge_0003}"
 
     menu:
-        "As expected of Kirche{#ch25_4_c_1528_1}":
+        "That's Kirche for you{#ch25_4_c_1528_1}":
             jump ch25_4_scene_1529
-        "Clothes Tabitha picked{#ch25_4_c_1528_2}":
+        "I'd love to see what you'd pick{#ch25_4_c_1528_2}":
             jump ch25_4_scene_1530
         "Kirche worries too much{#ch25_4_c_1528_3}":
             jump ch25_4_scene_1531
@@ -788,7 +788,7 @@ label ch25_4_scene_1529:
     # サイト：さすがキュルケだな。
     $ show_sprites(("t 2 happy", "s 1"))
     voice "ch25_s_225"
-    s "As expected of Kirche. It really suits you, Tabitha.{#ch25_s_225}"
+    s "That's Kirche for you. It really suits you, Tabitha.{#ch25_s_225}"
 
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：……。
@@ -798,7 +798,7 @@ label ch25_4_scene_1529:
     # サイト：できれば露出度もキュルケくらいに……。  [voice 10101]
     $ show_sprites(("t 2 shy", "s 3 shy"))
     voice "ch25_s_226"
-    s "If only the amount of skin shown were more like Kirche's…{#ch25_s_226}"
+    s "If only it showed as much skin as Kirche's outfits…{#ch25_s_226}"
 
     # [LAYER    lay0     image=+603, level=160, dir=1B]
     # タバサ：……。
@@ -825,7 +825,7 @@ label ch25_4_scene_1530:
     # サイト：今度は、タバサが選んだ服も見たいな。  [voice 10103]
     $ show_sprites(("t 2 happy", "s 3 shy"))
     voice "ch25_s_228"
-    s "Next time, I want to see clothes Tabitha picked herself.{#ch25_s_228}"
+    s "Next time, I'd love to see you in something you picked out yourself.{#ch25_s_228}"
 
     # [LAYER    lay0     image=+607, level=160, dir=1B]
     # タバサ：そのうち。  [voice 15520]
@@ -849,7 +849,7 @@ label ch25_4_scene_1531:
     # サイト：キュルケも心配性だな。  [voice 10104]
     $ show_sprites(("t 2 happy", "s 3 sad"))
     voice "ch25_s_229"
-    s "Kirche worries too much, doesn't she.{#ch25_s_229}"
+    s "Kirche sure worries a lot, doesn't she?{#ch25_s_229}"
 
     # [LAYER    lay0     image=+605, level=160, dir=1B]
     # タバサ：……？  [voice 15521]
@@ -872,7 +872,7 @@ label ch25_4_scene_1531:
 
     # サイト：そうかなぁ？
     voice "ch25_s_231"
-    s "Isn't it? I don't think so, though.{#ch25_s_231}"
+    s "Really? I still think you'd look good in anything.{#ch25_s_231}"
 
     # タバサ：本気？  [voice 15523]
     voice "ch25_t_130"
@@ -903,7 +903,7 @@ label ch25_4_scene_1532:
     # タバサ：でも……。
     $ show_sprites(("t 2 shy", "s 3 sad"))
     voice "ch25_t_132"
-    t "But… I don't look at it much.{#ch25_t_132}"
+    t "But… don't stare too much.{#ch25_t_132}"
 
     # [SPRITE   lay5     image=+429, level=160, dir=2A]
     # サイト：えっ、なんで？  [voice 10108]
@@ -912,7 +912,7 @@ label ch25_4_scene_1532:
 
     # タバサ：やっぱり恥ずかしい。  [voice 15525]
     voice "ch25_t_133"
-    t "It's embarrassing, after all.{#ch25_t_133}"
+    t "I'm still embarrassed.{#ch25_t_133}"
 
     # [SPRITE   lay5     image=+425, level=160, dir=2A]
     # サイト：そ、そりゃそうだよね。

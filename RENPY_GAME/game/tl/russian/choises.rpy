@@ -917,8 +917,8 @@ translate russian strings:
     old "Of course, curry{#ch22_4_c_844_1}"
     new "Конечно, карри"
 
-    old "The copy bread{#ch22_4_c_844_2}"
-    new "Булочка"
+    old "The koppepan rolls{#ch22_4_c_844_2}"
+    new "Булочки коппэпан"
 
     old "Everything was tasty{#ch22_4_c_844_3}"
     new "Всё было вкусно"
@@ -936,7 +936,7 @@ translate russian strings:
     new "Прости, Луиза"
 
     old "I feel a bit sluggish{#ch23_1_c_849_2}"
-    new "Я сегодня вялый"
+    new "Что-то я без сил"
 
     old "Hiraga Saito is out{#ch23_1_c_849_3}"
     new "Хирага Сайто отсутствует"
@@ -945,7 +945,7 @@ translate russian strings:
     new "Я обязательно вернусь"
 
     old "Fight to protect what matters{#ch23_1_c_854_2}"
-    new "Сражаться ради важного"
+    new "Сражаться за то, что мне дорого"
 
     old "I can't run away{#ch23_1_c_854_3}"
     new "Я не могу убежать"
@@ -953,8 +953,8 @@ translate russian strings:
     old "I'll return it first thing{#ch23_1_c_859_1}"
     new "Я сразу верну его"
 
-    old "With this, I'm fine{#ch23_1_c_859_2}"
-    new "С этим я в порядке"
+    old "With this, I'll be fine!{#ch23_1_c_859_2}"
+    new "С ним мне ничего не страшно!"
 
     old "I feel stronger{#ch23_1_c_859_3}"
     new "Я чувствую себя сильнее"
@@ -962,8 +962,8 @@ translate russian strings:
     old "I'll do the talking{#ch23_2_c_868_1}"
     new "Я поведу переговоры"
 
-    old "Leave it to Louise{#ch23_2_c_868_2}"
-    new "Поручить Луизе"
+    old "Louise, you're up{#ch23_2_c_868_2}"
+    new "Луиза, я на тебя рассчитываю"
 
     old "Princess~!{#ch23_2_c_868_3}"
     new "Принцесса~!"
@@ -983,32 +983,32 @@ translate russian strings:
     old "Is there a chance of winning?{#ch23_3_c_879_2}"
     new "Есть ли шанс победить?"
 
-    old "If we die, we die together{#ch23_3_c_879_3}"
-    new "Если умрём, то вместе"
+    old "If we go down, we're taking them with us{#ch23_3_c_879_3}"
+    new "Погибнем, но и их с собой прихватим"
 
     old "Yes, I can do it{#ch23_3_c_884_1}"
     new "Да, я смогу"
 
-    old "That's cowardly!{#ch23_3_c_884_2}"
-    new "Это трусость!"
+    old "That's a dirty trick!{#ch23_3_c_884_2}"
+    new "Это подло!"
 
     old "There's no way I can!{#ch23_3_c_884_3}"
-    new "Я никак не смогу!"
+    new "Да как я могу?!"
 
     old "Good work, Louise{#ch23_3_c_889_1}"
     new "Отличная работа, Луиза"
 
-    old "I can return the charm{#ch23_3_c_889_2}"
-    new "Я смогу вернуть оберег"
+    old "I can give Siesta her charm back{#ch23_3_c_889_2}"
+    new "Я смогу вернуть Сиесте оберег"
 
-    old "The fight will go on{#ch23_3_c_889_3}"
-    new "Наверное, бой ещё продолжится, да?"
+    old "I guess the fighting will go on{#ch23_3_c_889_3}"
+    new "Бои, наверное, ещё продолжатся"
 
-    old "Let Louise wear it{#ch24_1_c_894_1}"
-    new "Пусть наденет Луиза"
+    old "Louise, you wear it{#ch24_1_c_894_1}"
+    new "Луиза, надень ты"
 
-    old "Stay silent{#ch24_1_c_894_2}"
-    new "Промолчать (мужской кризис)"
+    old "Keep quiet to save my manhood{#ch24_1_c_894_2}"
+    new "Промолчать, пока не пострадало мужское достоинство"
 
     old "I'll wear it myself!{#ch24_1_c_894_3}"
     new "Я сам её надену!"
@@ -1029,7 +1029,7 @@ translate russian strings:
     new "У всех свои причины"
 
     old "Not really{#ch25_1_c_908_3}"
-    new "Мне всё равно"
+    new "Не особо"
 
     old "Call out to her{#ch25_1_c_913_1}"
     new "Окликнуть её"
@@ -1040,14 +1040,14 @@ translate russian strings:
     old "What was that letter?{#ch25_1_c_913_3}"
     new "Что это было за письмо?"
 
-    old "Did you change clothes?{#ch25_2_c_918_1}"
-    new "Ты переоделась?"
+    old "Anyway, did you change?{#ch25_2_c_918_1}"
+    new "Кстати, ты переоделась?"
 
     old "You don't need to know!{#ch25_2_c_918_2}"
     new "Тебе не нужно знать!"
 
-    old "A 'neglect play' is…{#ch25_2_c_918_3}"
-    new "«Игра в пренебрежение» — это…"
+    old "Well, playing hard to get is…{#ch25_2_c_918_3}"
+    new "Игра в игнор — это…"
 
 
 
@@ -1057,17 +1057,17 @@ translate russian strings:
     old "Highway{#ch25_2_c_922_4}"
     new "Большая дорога"
 
-    old "They're after Haruna{#ch25_2_c_927_1}"
-    new "Они охотятся за Харуной"
+    old "You're the ones who went after Haruna{#ch25_2_c_927_1}"
+    new "Это вы охотились за Харуной"
 
-    old "They're after Tabitha{#ch25_2_c_927_2}"
-    new "Они охотятся за Табитой"
+    old "Are you after Tabitha?{#ch25_2_c_927_2}"
+    new "Вам нужна Табита?"
 
-    old "Jealous of us?{#ch25_2_c_927_3}"
-    new "Завидуют нам?"
+    old "Are you jealous of us?{#ch25_2_c_927_3}"
+    new "Завидуете нам?"
 
-    old "As landmarks for travel{#ch25_3_c_1214_1}"
-    new "Как ориентиры в пути"
+    old "Maybe travelers used them to find their way{#ch25_3_c_1214_1}"
+    new "Может, по ним ориентировались в пути"
 
     old "For fortune-telling{#ch25_3_c_1214_2}"
     new "Для гадания"
@@ -1076,10 +1076,10 @@ translate russian strings:
     new "Чтобы узнать время"
 
     old "It was a good break{#ch25_4_c_1513_1}"
-    new "Это был хороший отдых"
+    new "Здорово мы отдохнули"
 
-    old "A rare experience{#ch25_4_c_1513_2}"
-    new "Редкий опыт"
+    old "We don't get to do that every day{#ch25_4_c_1513_2}"
+    new "Такое не каждый день бывает"
 
     old "We found Haruna's bag{#ch25_4_c_1513_3}"
     new "Мы нашли сумку Харуны"
@@ -1088,7 +1088,7 @@ translate russian strings:
     new "Мне жаль её"
 
     old "A cross-cultural experience{#ch25_4_c_1518_2}"
-    new "Опыт другой культуры"
+    new "Вот это я приобщился к чужой культуре"
 
     old "I'd like to try it{#ch25_4_c_1518_3}"
     new "Хочу попробовать"
@@ -1096,17 +1096,17 @@ translate russian strings:
     old "I'm underage{#ch25_4_c_1523_1}"
     new "Я несовершеннолетний"
 
-    old "Drinking in the morning?{#ch25_4_c_1523_2}"
-    new "Пьёшь с утра?"
+    old "Drinking in broad daylight?{#ch25_4_c_1523_2}"
+    new "Выпить средь бела дня?"
 
     old "I'd rather have a normal drink{#ch25_4_c_1523_3}"
-    new "Я лучше обычное питьё"
+    new "Я бы лучше чего-нибудь обычного выпил"
 
-    old "As expected of Kirche{#ch25_4_c_1528_1}"
-    new "Как и подобает Кирхе"
+    old "That's Kirche for you{#ch25_4_c_1528_1}"
+    new "Вот что значит Кирхе"
 
-    old "Clothes Tabitha picked{#ch25_4_c_1528_2}"
-    new "Одежда, выбранная Табитой"
+    old "I'd love to see what you'd pick{#ch25_4_c_1528_2}"
+    new "Хочу увидеть, что ты выберешь сама"
 
     old "Kirche worries too much{#ch25_4_c_1528_3}"
     new "Кирхе слишком волнуется"
@@ -1117,17 +1117,17 @@ translate russian strings:
     old "Calm Louise down{#ch26_1_c_934_2}"
     new "Успокоить Луизу"
 
-    old "Settle both down{#ch26_1_c_934_3}"
-    new "Примирить обеих"
+    old "Tell them they're both at fault{#ch26_1_c_934_3}"
+    new "Сказать, что виноваты обе"
 
     old "Use force!{#ch26_1_c_940_1}"
     new "Применить силу!"
 
-    old "Leave it to Louise{#ch26_1_c_940_2}"
-    new "Поручить Луизе"
+    old "Louise, you're up!{#ch26_1_c_940_2}"
+    new "Луиза, теперь твой выход!"
 
-    old "…That's a bribe, isn't it{#ch26_1_c_940_3}"
-    new "…Это же взятка, да?"
+    old "…Time for a bribe{#ch26_1_c_940_3}"
+    new "…Дать взятку"
 
     old "Cheer up{#ch26_2_c_946_1}"
     new "Не падайте духом"
@@ -1144,19 +1144,19 @@ translate russian strings:
     old "You could have told us{#ch26_2_c_951_2}"
     new "Вы могли бы сказать нам"
 
-    old "It's too late now{#ch26_2_c_951_3}"
-    new "Сейчас уже поздно"
+    old "No point saying that now{#ch26_2_c_951_3}"
+    new "Сейчас уже нет смысла об этом говорить"
 
-    old "I can't just stare{#ch26_3_c_956_1}"
-    new "Я не могу просто смотреть"
+    old "I can't just stand by{#ch26_3_c_956_1}"
+    new "Я не могу просто стоять и смотреть"
 
-    old "Leaving Haruna like this?{#ch26_3_c_956_2}"
-    new "Оставить Харуну так?"
+    old "How can I leave Haruna like this?{#ch26_3_c_956_2}"
+    new "Как я могу бросить Харуну в таком состоянии?"
 
-    old "Letting you fight alone?{#ch26_3_c_956_3}"
-    new "Позволить тебе сражаться одной?"
+    old "How can I let you fight alone?{#ch26_3_c_956_3}"
+    new "Как я могу позволить тебе сражаться одной?"
 
-    old "Weatherly…{#ch26_3_c_961_1}"
+    old "Weatherby…{#ch26_3_c_961_1}"
     new "Уэзерби…"
 
     old "Separate personality…{#ch26_3_c_961_2}"
@@ -1168,65 +1168,65 @@ translate russian strings:
     old "[[ch26_4 has no choices]]"
     new "[[ch26_4 has no choices]]"
 
-    old "Let's stay quiet just like this.{#ch26_4b_c_967_1}"
-    new "Помолчим и останемся так."
+    old "Let's just stay like this in silence.{#ch26_4b_c_967_1}"
+    new "Просто помолчим."
 
-    old "Could this be……?{#ch26_4b_c_967_2}"
-    new "Неужели это……?"
+    old "Could this be…?{#ch26_4b_c_967_2}"
+    new "Неужели это…?"
 
-    old "I have to properly continue the conversation……{#ch26_4b_c_967_3}"
-    new "Нужно продолжить разговор как следует……"
+    old "I need to finish what I was saying…{#ch26_4b_c_967_3}"
+    new "Нужно договорить…"
 
     old "About me?{#ch26_5_c_1219_1}"
     new "Обо мне?"
 
-    old "About shielding you?{#ch26_5_c_1219_2}"
+    old "About you shielding me?{#ch26_5_c_1219_2}"
     new "О том, что ты меня прикрыла?"
 
     old "About Haruna?{#ch26_5_c_1219_3}"
     new "О Харуне?"
 
-    old "Support for Tristain?{#ch27_1_c_972_1}"
-    new "Помощь Тристании?"
+    old "Are they coming to help Tristain?{#ch27_1_c_972_1}"
+    new "Они летят на помощь Тристейну?"
 
-    old "Taking advantage of chaos?{#ch27_1_c_972_2}"
-    new "Использование хаоса?"
+    old "Taking advantage of the chaos in Tristain?{#ch27_1_c_972_2}"
+    new "Хотят воспользоваться хаосом в Тристейне?"
 
-    old "Is Reconquista the mastermind?{#ch27_1_c_972_3}"
-    new "Заказчик — Реконкиста?"
+    old "Is Reconquista behind it all?{#ch27_1_c_972_3}"
+    new "За всем стоит Реконкиста?"
 
     old "Better to leave it to Tabitha{#ch27_1_c_976_1}"
     new "Лучше поручить Табите"
 
-    old "Worried about after the fight{#ch27_1_c_976_2}"
-    new "Я волнуюсь о том, что будет после"
+    old "I'm worried about what happens if we win{#ch27_1_c_976_2}"
+    new "Я волнуюсь о том, что будет после победы"
 
     old "Worried about everyone{#ch27_1_c_976_3}"
     new "Я волнуюсь за всех"
 
-    old "I'm against it!{#ch27_1_c_981_1}"
+    old "I'm absolutely against it!{#ch27_1_c_981_1}"
     new "Я категорически против!"
 
     old "If the princess allows…{#ch27_1_c_981_2}"
     new "Если принцесса разрешит…"
 
-    old "The place is the problem{#ch27_1_c_981_3}"
-    new "Проблема в месте"
+    old "It's where she'll use it that worries me{#ch27_1_c_981_3}"
+    new "Меня волнует, где она применит магию"
 
     old "I guess Louise, after all…{#ch27_2_c_986_1}"
-    new "Наверное, всё-таки Луиза…"
+    new "Наверное, всё-таки с Луизой…"
 
     old "I guess Tabitha, after all…{#ch27_2_c_986_2}"
-    new "Наверное, всё-таки Табита…"
+    new "Наверное, всё-таки с Табитой…"
 
     old "Sorry, Kirche, you decide first{#ch27_2_c_986_3}"
     new "Прости, Кирхе, решай первой"
 
-    old "Don't hand her to Gallia{#ch27_3_c_994_1}"
-    new "Не отдавать Галлии"
+    old "Don't hand her over to Gallia{#ch27_3_c_994_1}"
+    new "Не отдавай её Галлии"
 
-    old "Leave it to Tabitha{#ch27_3_c_994_2}"
-    new "Поручить Табите"
+    old "I'll let Tabitha decide{#ch27_3_c_994_2}"
+    new "Пусть Табита сама решит"
 
     old "Haruna is innocent, but…{#ch27_3_c_994_3}"
     new "Харуна невиновна, но…"
@@ -1235,16 +1235,16 @@ translate russian strings:
     new "Ты не хочешь мне говорить?"
 
     old "Something you can't tell anyone?{#ch28_1_c_999_2}"
-    new "Что-то, о чём нельзя никому?"
+    new "Делаешь что-то, о чём нельзя говорить?"
 
-    old "Do you hate me?{#ch28_1_c_999_3}"
-    new "Ты меня ненавидишь?"
+    old "Do you dislike me?{#ch28_1_c_999_3}"
+    new "Я тебе не нравлюсь?"
 
-    old "A baking hobby?{#ch28_1_c_1003_1}"
-    new "Хобби — печь торты?"
+    old "Have you taken up baking cakes?{#ch28_1_c_1003_1}"
+    new "Увлеклась выпечкой тортов?"
 
     old "You made it for me?{#ch28_1_c_1003_2}"
-    new "Ты сделала для меня?"
+    new "Испекла для меня?"
 
     old "A human experiment?{#ch28_1_c_1003_3}"
     new "Эксперимент над людьми?"
@@ -2627,14 +2627,14 @@ translate russian strings:
     old "Live it up while I'm young!{#ch8_c009}"
     new "Гуляй, пока молодой!"
 
-    old "If you'd just talk, I'd understand!{#sp90_c_1535_1553}"
-    new "Поговорим — и всё станет ясно!"
+    old "Let me explain!{#sp90_c_1535_1553}"
+    new "Дай мне объяснить!"
 
     old "That's tyranny!{#sp90_c_1535_1554}"
     new "Это тирания!"
 
-    old "Let's be nonviolent here……{#sp90_c_1535_1555}"
-    new "Здесь я за ненасилие……"
+    old "Better not put up a fight…{#sp90_c_1535_1555}"
+    new "Лучше не сопротивляться…"
 
     old "Run away!{#sp90_c_1536_1561}"
     new "Убежать!"
@@ -2649,7 +2649,7 @@ translate russian strings:
     new "Убежать!"
 
     old "Tackle!{#sp90_c_1537_1570}"
-    new "Толкнуть!"
+    new "Пойти на таран!"
 
     old "…Faint!{#sp90_c_1537_1571}"
     new "…Лишиться чувств!"
@@ -2657,8 +2657,8 @@ translate russian strings:
     old "O-Of course I'll run away!{#sp90_c_1538_1577}"
     new "К-Конечно, я убегу!"
 
-    old "I'll wash my neck and brace for it.{#sp90_c_1538_1578}"
-    new "Помою шею и наберусь решимости."
+    old "Brace myself for the worst{#sp90_c_1538_1578}"
+    new "Приготовиться к худшему"
 
     old "Aren't I already living like a dog?!{#sp90_c_1538_1579}"
     new "Разве я сейчас не живу как собака?!"
@@ -2666,55 +2666,55 @@ translate russian strings:
     old "W-Woof!{#sp90_c_1539_1585}"
     new "Г-Гав!"
 
-    old "……Ah, thank you.{#sp90_c_1539_1586}"
-    new "……А, спасибо."
+    old "…Ah, thank you.{#sp90_c_1539_1586}"
+    new "…А, спасибо."
 
     old "Please don't go to so much trouble.{#sp90_c_1539_1587}"
-    new "Не стоит таких усилий."
+    new "Не стоит так утруждаться."
 
     old "I-I'm not a dog!{#sp90_c_1540_1593}"
     new "Я-Я не собака!"
 
-    old "No complaints…… Woof!{#sp90_c_1540_1594}"
-    new "Никаких жалоб…… Гав!"
+    old "No complaints… Woof!{#sp90_c_1540_1594}"
+    new "Никаких жалоб… Гав!"
 
-    old "O-One of these days, Louise……{#sp90_c_1540_1595}"
-    new "К-Когда-нибудь Луизе……"
+    old "O-One of these days, Louise…{#sp90_c_1540_1595}"
+    new "К-Когда-нибудь я Луизе…"
 
-    old "W-Well, you've improved a bit, haven't you?……{#sp90_c_1541_1601}"
-    new "Н-Ну, ты и вправду немного улучшилась……"
+    old "W-Well, you've made some progress…{#sp90_c_1541_1601}"
+    new "Н-Ну, кое-какие успехи уже есть…"
 
     old "No, you're doing great!{#sp90_c_1541_1602}"
     new "Нет, ты молодец!"
 
-    old "Really, it's a waste of effort……{#sp90_c_1541_1603}"
-    new "Правда, напрасный труд……"
+    old "All that effort for nothing…{#sp90_c_1541_1603}"
+    new "Зря ты так стараешься…"
 
     old "L-Let me help you!{#sp90_c_1542_1609}"
     new "П-Позвольте мне помочь!"
 
-    old "B-But I'm busy with a date……{#sp90_c_1542_1610}"
-    new "Н-Но я занят свиданием……"
+    old "I-I've got a date…{#sp90_c_1542_1610}"
+    new "У-У меня свидание…"
 
-    old "Training is such a waste of effort……{#sp90_c_1542_1611}"
-    new "Тренировки — напрасная трата сил……"
+    old "Training is such a waste of effort…{#sp90_c_1542_1611}"
+    new "Тренировки — напрасная трата сил…"
 
-    old "D-Do you think it'll really succeed……?{#sp90_c_1543_1617}"
-    new "П-Правда может получиться……?"
+    old "D-Do you think it'll really succeed…?{#sp90_c_1543_1617}"
+    new "П-Правда может получиться…?"
 
     old "What happens if you fail?{#sp90_c_1543_1618}"
     new "А что будет, если вы промахнётесь?"
 
-    old "……I have a bad feeling about this.{#sp90_c_1543_1619}"
-    new "……У меня дурное предчувствие."
+    old "…I have a bad feeling about this.{#sp90_c_1543_1619}"
+    new "…У меня дурное предчувствие."
 
     old "I'm being framed!{#sp90_c_1544_1625}"
     new "Меня оклеветали!"
 
-    old "Dash away!{#sp90_c_1544_1626}"
+    old "Make a run for it!{#sp90_c_1544_1626}"
     new "Драпать!"
 
-    old "Call her a cute master!{#sp90_c_1544_1627}"
+    old "Tell her she's a cute mistress!{#sp90_c_1544_1627}"
     new "Назвать её «милой госпожой»!"
 
     old "Cling to her and cry{#sp90_c_1545_1633}"
@@ -2732,8 +2732,8 @@ translate russian strings:
     old "Life in the hallway{#sp90_c_1546_1642}"
     new "Жизнь в коридоре"
 
-    old "To a girl's place……{#sp90_c_1546_1643}"
-    new "К девушке……"
+    old "To a girl's place…{#sp90_c_1546_1643}"
+    new "К девушке…"
 
     old "Escape!{#sp90_c_1547_1649}"
     new "Сбежать!"
@@ -2742,7 +2742,7 @@ translate russian strings:
     new "Терпеть!"
 
     old "H-Huh, is this me?{#sp90_c_1547_1651}"
-    new "Т-Это я?"
+    new "Э-Это я?"
 
     old "Th-This is… me?{#sp90_c_1548_1657}"
     new "Э-Это… я?"
@@ -2759,25 +2759,25 @@ translate russian strings:
     old "How do you like it, Guiche-sama?{#sp90_c_1549_1666}"
     new "Как вам, Гиш-сама?"
 
-    old "…W-What's with this atmosphere!{#sp90_c_1549_1667}"
-    new "…Ч-Что это за атмосфера!"
+    old "…W-Why's everyone acting so weird?!{#sp90_c_1549_1667}"
+    new "…Ч-Что это со всеми?!"
 
     old "T-That's tyrannical!{#sp90_c_1550_1673}"
     new "Э-Это тирания!"
 
-    old "Woof! Master!{#sp90_c_1550_1674}"
+    old "Woof! Mistress!{#sp90_c_1550_1674}"
     new "Гав! Госпожа!"
 
     old "I didn't do anything wrong!{#sp90_c_1550_1675}"
     new "Я ничего не сделал!"
 
-    old "All my rude behavior toward my Master…{#sp90_c_1551_1681}"
-    new "Грубое поведение по отношению к госпоже…"
+    old "All the times I've been rude to my mistress…{#sp90_c_1551_1681}"
+    new "Сколько раз я грубил госпоже…"
 
-    old "My Master's various rude behaviors…{#sp90_c_1551_1682}"
-    new "Множество грубых выходок госпожи…"
+    old "All the times my mistress has been rude to me…{#sp90_c_1551_1682}"
+    new "Сколько раз госпожа грубила мне…"
 
-    old "The various attitudes of a rude Master…{#sp90_c_1551_1683}"
+    old "All the things my rude mistress has done…{#sp90_c_1551_1683}"
     new "Многочисленные выходки грубой госпожи…"
 
     old "Let's run. To the ends of the earth.{#sp90_c_1552_1689}"
@@ -2816,13 +2816,13 @@ translate russian strings:
     old "Lovely queen!{#sp90_c_1572_1575}"
     new "Прекрасная королева!"
 
-    old "Don't mess with me, Louise!{#sp90_c_1580_1581}"
-    new "Не валяй дурака, Луиз!"
+    old "Knock it off, Louise!{#sp90_c_1580_1581}"
+    new "Хватит, Луиза!"
 
     old "Woof woof woof!{#sp90_c_1580_1582}"
     new "Гав-гав-гав!"
 
-    old "Master! I need the bathroom!{#sp90_c_1580_1583}"
+    old "Mistress! I need the bathroom!{#sp90_c_1580_1583}"
     new "Госпожа! Мне в туалет!"
 
     old "F-Fine. I'll do it!{#sp90_c_1588_1589}"
@@ -2834,14 +2834,14 @@ translate russian strings:
     old "'Spin three times and woof!'{#sp90_c_1588_1591}"
     new "«Покрутись три раза и гав!»"
 
-    old "……I-I'm happy, woof!{#sp90_c_1596_1597}"
-    new "……Я-Я рад, гав!"
+    old "…I-I'm happy, woof!{#sp90_c_1596_1597}"
+    new "…Я-Я рад, гав!"
 
-    old "M-My stomach suddenly started hurting……{#sp90_c_1596_1598}"
-    new "В-Вдруг живот заболел……"
+    old "M-My stomach suddenly started hurting…{#sp90_c_1596_1598}"
+    new "В-Вдруг живот заболел…"
 
-    old "I-If my friends hear about this……{#sp90_c_1596_1599}"
-    new "Е-Если друзья прослышат……"
+    old "I-If my friends start talking…{#sp90_c_1596_1599}"
+    new "А-А если друзья начнут сплетничать…"
 
     old "Run until the very last moment!{#sp90_c_1604_1605}"
     new "Бежать до последней секунды!"
