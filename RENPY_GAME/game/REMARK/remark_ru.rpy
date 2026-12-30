@@ -300,9 +300,6 @@ translate russian strings:
     old "I even discussed this with the admin of the largest Russian-speaking ZnT community.{#r}"
     new "На эту тему я даже дискутировал с админом крупнейшего русскоязычного паблика по ZnT."
 
-    old "Our very own elephantine Russian fandom ambassador, so to speak.{#r}"
-    new "Так сказать, нашим слонярским ру-фендомным амбассадором."
-
     old "Konstantin.{#r}"
     new "Константином."
 
@@ -362,9 +359,6 @@ translate russian strings:
 
     old "Days went by like that.{#r}"
     new "Так шли дни."
-
-    old "And one day our elephant sends me his test version of a visual novel.{#r}"
-    new "И однажды наш слоняра скидывает свой тестовый вариант визуальной новеллы."
 
     old "It was made as an adaptation of the fanfic {i}\"MNIMOST\"{/i}.{#r}"
     new "Он был реализован под фанфик {i}«МНИМОСТЬ»{/i}."
@@ -591,9 +585,6 @@ translate russian strings:
     old "I fixed some of them by hand.{#r}"
     new "Часть из них поправил руками."
 
-    old "Next in line was the audio.{#r}"
-    new "Следующим в очереди было аудио."
-
     old "And that's where the biggest problems began.{#r}"
     new "И вот тут начались главные проблемы."
 
@@ -646,15 +637,6 @@ translate russian strings:
     old "But then I found out something else.{#r}"
     new "Но тут выяснилось кое-что ещё."
 
-    old "If there are thirty music tracks...{#r}"
-    new "Если музыки тридцать треков..."
-
-    old "A couple dozen sound effects...{#r}"
-    new "Звуков пару десятков..."
-
-    old "Then the number of dialogue files turned out to be...{#r}"
-    new "То файлов реплик получилось..."
-
     old "{size=+14}{color=#ff0000}A LOT.{/color}{/size}{#r}"
     new "{size=+14}{color=#ff0000}МНОГО.{/color}{/size}"
 
@@ -685,26 +667,11 @@ translate russian strings:
     old "It ran MFAudio on every STV file in the folder.{#r}"
     new "Он запускал MFAudio для каждого файла STV в папке."
 
-    old "STV is a PlayStation audio codec.{#r}"
-    new "STV это аудиокодек PlayStation"
-
     old "And converted everything to WAV.{#r}"
     new "И конвертировал всё в WAV."
 
     old "It worked.{#r}"
     new "Получилось."
-
-    old "Some audio files turned out to be corrupted.{#r}"
-    new "Некоторые аудиофайлы оказались битыми."
-
-    old "Oh well.{#r}"
-    new "Ну да ладно."
-
-    old "A couple dozen of them — no big deal.{#r}"
-    new "Пара десятков штук — не проблема."
-
-    old "The main problem was something else now.{#r}"
-    new "Главная проблема была теперь другая."
 
     old "How do I match the audio to the dialogue?{#r}"
     new "Как сопоставить аудио и диалоги?"
@@ -721,20 +688,11 @@ translate russian strings:
     old "I'm breaking out the neural network again.{#r}"
     new "Снова расчехляю нейронку."
 
-    old "I have a finished script.{#r}"
-    new "На руках у меня готовый скрипт."
-
     old "Whisper for transcription.{#r}"
     new "Whisper для транскрипции."
 
     old "A neural network that listens to audio and turns human speech into text.{#r}"
     new "Нейронка, которая слушает аудио и превращает человеческую речь в текст."
-
-    old "Google Translator API for automatic translation.{#r}"
-    new "Google Translator API для автоматического перевода."
-
-    old "Basically, something that lets a program send text to Google Translate by itself and get the translation back.{#r}"
-    new "Короче, штука, которая позволяет программе самой отправлять текст в Google Переводчик и получать перевод."
 
     old "I tested it.{#r}"
     new "Проверил."
@@ -753,9 +711,6 @@ translate russian strings:
 
     old "A text file in table format.{#r}"
     new "Текстовый файл в формате таблицы."
-
-    old "All the dialogue is saved.{#r}"
-    new "Все диалоги сохранены."
 
     old "Excellent.{#r}"
     new "Отлично."
@@ -841,12 +796,6 @@ translate russian strings:
     old "And you're handling the voice acting on top of that.{#r}"
     new "И ещё и озвучку дёргаешь."
 
-    old "AI is used for the translation.{#r}"
-    new "Для перевода используется ИИ."
-
-    old "But everything is carefully checked manually.{#r}"
-    new "Но это все тщательно проверяется вручную."
-
     old "{size=+14}{color=#ff0000}{i}And that's where I miscalculated.{/i}{/color}{/size}{#r}"
     new "{size=+14}{color=#ff0000}{i}И тут я просчитался.{/i}{/color}{/size}"
 
@@ -883,9 +832,6 @@ translate russian strings:
     old "This is a thankless job.{#r}"
     new "Это ведь неблагодарное дело."
 
-    old "But.{#r}"
-    new "Но."
-
     old "This is something I do for the soul.{#r}"
     new "Это для души."
 
@@ -898,26 +844,11 @@ translate russian strings:
     old "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a} for helping with the translation!{#r}"
     new "За помощь с переводом спасибо {a=https://t.me/Alex_Hrst}Александру{/a}!"
 
-    old "Thanks to our {a=https://t.me/Infected_Dreamer}elephant-Konstantin{/a} and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for staying active even after all these years!{#r}"
-    new "Спасибо {a=https://t.me/Infected_Dreamer}слоняре-Константину{/a} и {a=https://vk.ru/zeronotsukaima}ру-фендому{/a} за активность даже спустя много лет!"
-
     old "And of course, thanks to Noboru Yamaguchi for creating Louise and the whole Zero no Tsukaima universe!{#r}"
     new "И за создание Луизки и всея зерцукамы конечно же спасибо Нобору Ямагути!"
 
     old "And yet, the Japanese really went all out with this game.{#r}"
     new "И всё-таки японцы довольно-таки заморочились над этой игрой."
-
-    old "They voiced every single line.{#r}"
-    new "Озвучили каждую реплику."
-
-    old "And if a line is repeated in a different dialogue variation...{#r}"
-    new "Причём, если реплика повторяется в другом варианте диалога..."
-
-    old "It's still voiced again.{#r}"
-    new "Она всё равно переозвучена."
-
-    old "With a different intonation.{#r}"
-    new "С другой интонацией."
 
     old "{size=+14}WITH A DIFFERENT INTONATION.{/size}{#r}"
     new "{size=+14}С ДРУГОЙ ИНТОНАЦИЕЙ.{/size}"
@@ -971,35 +902,11 @@ translate russian strings:
     old "Thanks, Japan.{#r}"
     new "Спасибо, японцы."
 
-    old "But honestly.{#r}"
-    new "А так, если честно."
-
-    old "I've played several modern visual novels.{#r}"
-    new "Я играл в несколько современных новелл."
-
-    old "And not Japanese ones, by the way.{#r}"
-    new "И не японских, кстати."
-
-    old "In terms of size, they barely even compare to a single chapter of this game.{#r}"
-    new "По размеру они едва ли тягаются даже с одной главой этой игры."
-
-    old "And that's awesome!{#r}"
-    new "И это круто же!"
-
     old "But it would be even cooler if the Japanese themselves had made a port.{#r}"
     new "Но было бы круче, если бы японцы сами сделали портирование."
 
     old "And if they had added at least English...{#r}"
     new "А если бы еще добавили хотя бы английский язык..."
-
-    old "There are things like that on Steam right now. Clannad is a good example.{#r}"
-    new "В стиме сейчас есть подобное ведь. Clannad тому пример."
-
-    old "And everyone wins. The publisher can make money too.{#r}"
-    new "И людям хорошо. И издатель деньгу может заработать."
-
-    old "{size=+14}But apparently, this is not the story of this franchise.{/size}{#r}"
-    new "{size=+14}Но видимо это история не про данную франшизу{/size}"
 
     old "And, I guess, a little about me.{#r}"
     new "Ну и, наверное, немного обо мне."
@@ -1079,17 +986,11 @@ translate russian strings:
     old "How the remaster came to be{#r}"
     new "Как появилась идея ремастера"
 
-    old "How I extracted the resources from the PS2{#r}"
-    new "Как я добывал ресурсы из PS2"
-
     old "The Japanese really went all out{#r}"
     new "Японцы реально заморочились"
 
     old "A little about me{#r}"
     new "Немного обо мне"
-
-    old "✨ Thanks{#r}"
-    new "✨ Благодарности"
 
     old "Return to the game{#r}"
     new "Вернуться в игру"
@@ -1139,35 +1040,20 @@ translate russian strings:
     old "{size=+14}Four months.{/size}{#r}"
     new "{size=+14}Четыре месяца.{/size}"
 
-    old "Four months of doing everything by hand. And that got me through the prologue and ONE chapter.{#r}"
-    new "Четыре месяца возился со всем вручную. И осилил пролог и ОДНУ главу."
-
     old "I made the mistake of counting how many chapters I had left.{#r}"
     new "И тут я зачем-то посчитал, сколько глав осталось."
 
     old "That's when I found out about AI agents.{#r}"
     new "Тут-то я и узнал про ИИ-агентов."
 
-    old "I tried a few Chinese ones. A week later, I had a rough draft of the rest of the game.{#r}"
-    new "Попробовал китайских. За неделю они мне настрогали черновик всей оставшейся игры."
-
     old "I was about to celebrate. Then I tried playing it.{#r}"
     new "Я уже было обрадовался. А потом попробовал в это поиграть."
-
-    old "Let's just say the word “rough” was doing a lot of work there.{#r}"
-    new "В общем, ключевое слово тут «черновик»."
 
     old "Then Astra 6.3 came out, just in time for the 2027 New Year holidays.{#r}"
     new "А тут как раз вышла Astra 6.3 и подоспели новогодние праздники. На носу 2027-й."
 
     old "And they reset the usage limits five times over the holidays.{#r}"
     new "И за праздники лимиты сбросили целых пять раз."
-
-    old "Guess how I spent my holidays.{#r}"
-    new "Угадайте, как я провёл праздники."
-
-    old "With Astra's help, I went back through the Japanese script, fixed the translation and got the scenes and voices back in sync.{#r}"
-    new "С помощью Астры я заново сверил перевод с японским, поправил реплики и разобрался, где какая сцена и чей голос."
 
     old "And eventually… I could actually play all six routes from start to finish.{#r}"
     new "И в какой-то момент оказалось, что все шесть маршрутов можно пройти от начала до конца."
@@ -1189,12 +1075,6 @@ translate russian strings:
 
     old "One a day. There goes another year.{#r}"
     new "По одному в день. Вот и ещё год прошёл."
-
-    old "So I tried everything from running them through an upscaler to having AI redraw the whole thing.{#r}"
-    new "В общем, я перепробовал всё. И обычные ИИ-апскейлеры, и полную перерисовку нейросетью."
-
-    old "Some went through Real-ESRGAN. I did another batch with Grok while it still let me work on images for free.{#r}"
-    new "Часть прогнал через Real-ESRGAN. Ещё часть сделал в Grok, пока там не прикрыли лавочку с бесплатной обработкой картинок."
 
     old "Yes, I'm broke.{#r}"
     new "Да, я бедный."
@@ -1237,3 +1117,228 @@ translate russian strings:
 
     old "And 365 sprites in the remaster, counting different poses and expressions.{#r}"
     new "А в ремастере 365 спрайтов, если считать разные позы и выражения лиц."
+
+    old "Getting the art out of the PS2 game{#r}"
+    new "Как я вытаскивал графику из игры"
+
+    old "Sixteen thousand voice clips{#r}"
+    new "Шестнадцать тысяч голосовых файлов"
+
+    old "A rough draft in a week{#r}"
+    new "Китайские агенты и черновик за неделю"
+
+    old "Astra and five resets{#r}"
+    new "Астра и пять сбросов лимитов"
+
+    old "Thanks and support{#r}"
+    new "Благодарности и поддержка"
+
+    old "A living legend in the Russian fandom.{#r}"
+    new "Наш слоняра, так сказать."
+
+    old "Then one day Konstantin sent me a test build of his visual novel.{#r}"
+    new "И вот однажды наш слоняра прислал мне тестовую сборку своей визуальной новеллы."
+
+    old "Next up, the audio.{#r}"
+    new "Следующим на очереди был звук."
+
+    old "There were 32 music tracks.{#r}"
+    new "Музыкальных треков оказалось 32."
+
+    old "A hundred sound effects.{#r}"
+    new "Звуковых эффектов — ровно сто."
+
+    old "Want to guess how many voice files there were?{#r}"
+    new "А голосовых файлов знаете сколько?"
+
+    old "That was the extension on the audio files I had extracted.{#r}"
+    new "Такое расширение было у звуковых файлов, которые я вытащил из игры."
+
+    old "Then somebody in the game goes “Huh?”{#r}"
+    new "А потом кто-то в игре говорит «А?»"
+
+    old "And out of my speakers comes the death rattle of a dial-up modem.{#r}"
+    new "А из колонок доносится предсмертный хрип модема."
+
+    old "Short lines were the worst. A whole speech could come out fine, and then one little “Huh?” would turn to static.{#r}"
+    new "Особенно не везло коротким репликам. Целый монолог звучит нормально, а на одном «А?» — сплошной треск."
+
+    old "Much later, the agents helped me decode those clips again with FFmpeg.{#r}"
+    new "Уже гораздо позже с помощью агентов я заново декодировал эти записи через FFmpeg."
+
+    old "At last, “Huh?” sounded like “Huh?”{#r}"
+    new "Наконец-то «А?» зазвучало как «А?»."
+
+    old "Back then I had a more pressing problem.{#r}"
+    new "А тогда у меня была проблема понасущнее."
+
+    old "For my first experiment, I put together a little script.{#r}"
+    new "Для первого эксперимента я написал небольшой скрипт."
+
+    old "Then I fed the transcripts to Google Translate through its API.{#r}"
+    new "А распознанный текст отправлял через API в Google Переводчик."
+
+    old "Now I could search the spreadsheet for a line and find the recording.{#r}"
+    new "Теперь я мог найти реплику в таблице и по ней отыскать запись."
+
+    old "The machine translation gave me a rough idea of what to look for. I still had to write the lines that went into the game.{#r}"
+    new "Машинный перевод помогал понять, что искать. До текста, который вы видите в игре, было ещё далеко."
+
+    old "Back then I was working without AI agents. I did use neural networks to translate the lines.{#r}"
+    new "Тогда я ещё работал без агентов. Сами реплики переводили нейросети."
+
+    old "I'd read through each version, check it against the scene and rewrite it. Then I'd do it all over again.{#r}"
+    new "А я вычитывал варианты, прикидывал, какой смысл подходит к сцене, правил. Потом перечитывал и опять правил."
+
+    old "Alexander helped me with the translation, too.{#r}"
+    new "С переводом мне ещё помогал Александр."
+
+    old "Then I put the English and Russian lines into the game by hand and checked how they fit in the text box.{#r}"
+    new "Потом я вручную вставлял английский и русский текст в игру и смотрел, как всё это помещается в диалоговом окне."
+
+    old "You finally get the wording just right… and the last word ends up on a line of its own.{#r}"
+    new "И вот вроде идеально сформулировал… А последнее слово сиротливо торчит на отдельной строчке."
+
+    old "And then I'd sit down the next evening and do it again.{#r}"
+    new "А на следующий вечер опять садился за перевод."
+
+    old "A huge thank you to {a=https://t.me/Infected_Dreamer}Konstantin, an absolute legend{/a}, and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for keeping this place alive all these years!{#r}"
+    new "Спасибо нашему {a=https://t.me/Infected_Dreamer}слоняре Константину{/a} и всему {a=https://vk.ru/zeronotsukaima}ру-фендому{/a} за то, что спустя столько лет вы всё ещё здесь!"
+
+    old "Almost every line has a voice recording.{#r}"
+    new "Озвучили почти каждую реплику."
+
+    old "And sometimes the same line comes up in several branches.{#r}"
+    new "А бывает, что одна и та же реплика встречается в нескольких ветках."
+
+    old "You'd think they'd just reuse the clip.{#r}"
+    new "Казалось бы, подставь везде одну запись."
+
+    old "They actually recorded different takes with different intonations.{#r}"
+    new "А они записали несколько дублей с разной интонацией."
+
+    old "Pick a different answer and you might hear a whole new take on a line you thought you knew by heart.{#r}"
+    new "Выбираешь другой ответ и вдруг слышишь, как знакомую до последнего слова фразу произносят совсем иначе."
+
+    old "As a player, I love that. As the guy looking for the right file… well.{#r}"
+    new "Как игрок я в восторге. А вот как человек, который искал нужный файл…"
+
+    old "Mind you, if they announce an official remaster a week after I release mine…{#r}"
+    new "Хотя если через неделю после выхода моего ремастера они анонсируют официальный…"
+
+    old "I'll be very happy for them.{#r}"
+    new "Я, конечно, буду за них очень рад."
+
+    old "Very.{#r}"
+    new "Очень."
+
+    old "In four months I got through the prologue and ONE chapter.{#r}"
+    new "За четыре месяца я осилил пролог и ОДНУ главу."
+
+    old "I couldn't read the game's scripts yet. I had the PS2 game running in an emulator alongside my editor.{#r}"
+    new "Тогда я ещё не мог прочитать скрипты игры. У меня рядом с редактором был открыт эмулятор PS2."
+
+    old "I'd play a bit, pause it and try to recreate what I'd just seen in Ren'Py. All by eye.{#r}"
+    new "Проходил кусочек, ставил на паузу и писал в Ren’Py то, что только что увидел. Всё на глаз."
+
+    old "Wait. Was Louise already on the left when the background changed?{#r}"
+    new "Так, стоп. Когда фон сменился, Луиза уже стояла слева?"
+
+    old "Back we go.{#r}"
+    new "Отматываем."
+
+    old "I did a lot of the image work by hand, too. And then there was all that fun with the audio.{#r}"
+    new "Кучу картинок я тоже обрабатывал вручную. Ну и со звуком повозился от души."
+
+    old "A few seconds of a scene could take me hours to put together.{#r}"
+    new "На крохотный кусочек сцены могло уйти несколько часов."
+
+    old "The agents finally decoded the binary files. For the first time I could actually see the original scripts.{#r}"
+    new "Вот уже потом агенты расшифровали бинарники, и я наконец увидел исходные скрипты игры."
+
+    old "That would've come in handy about four months earlier.{#r}"
+    new "Вот бы мне их месяца четыре назад."
+
+    old "I put Chinese AI agents to work on chapter two. A week later, they'd drafted everything from there to the very last chapter.{#r}"
+    new "Я подключил китайских агентов. За неделю они настрогали черновик со второй главы до самой последней."
+
+    old "It was unplayable.{#r}"
+    new "Играть в это было невозможно."
+
+    old "{size=+14}Five.{/size}{#r}"
+    new "{size=+14}Пять.{/size}"
+
+    old "While everyone else was getting ready for New Year's Eve, I was lining up more jobs for Astra.{#r}"
+    new "Пока люди готовились встречать Новый год, я заряжал Астру очередными заданиями."
+
+    old "Astra 6.3 went through the whole project. She reworked the entire translation, right back to the prologue and chapter one.{#r}"
+    new "Астра 6.3 перелопатила весь проект. Заново прошлась по всему переводу и поправила даже пролог и первую главу."
+
+    old "She checked both translations against the Japanese, sorted out who was speaking and matched the voices to the right lines.{#r}"
+    new "Сверила оба перевода с японским, разобралась, кто где говорит и какая озвучка к какой реплике относится."
+
+    old "Then came the branches, the maps, the dates, the endings…{#r}"
+    new "Потом пошли развилки, карты, свидания, концовки…"
+
+    old "Fix one bug, run another check and find three more.{#r}"
+    new "Исправляешь одну ошибку. Запускаешь проверку. Находишь ещё три."
+
+    old "Look a little closer and two of them turn out to be perfectly fine.{#r}"
+    new "Разбираешься. Две из них вообще не ошибки."
+
+    old "Programming.{#r}"
+    new "Программирование."
+
+    old "Fitting, really. But I'd quite like to finish this remaster while I'm still alive.{#r}"
+    new "Символично, конечно. Но я всё-таки хотел закончить ремастер при жизни."
+
+    old "So I tried everything from upscaling to having AI redraw the whole thing.{#r}"
+    new "В общем, я перепробовал всё, от обычного апскейла до полной перерисовки нейросетью."
+
+    old "On the left is the PS2 original. On the right is my attempt at drawing Saito by hand.{#r}"
+    new "Слева оригинал с PS2. Справа моя попытка нарисовать Сайто вручную."
+
+    old "Here's what Real-ESRGAN did with Akina.{#r}"
+    new "А вот что Real-ESRGAN сделал с Акиной."
+
+    old "And here's Louise after a trip through Grok.{#r}"
+    new "А вот Луиза после знакомства с Grok."
+
+    old "I even tried Nano Banana 3 on Tabitha.{#r}"
+    new "На Табите я даже опробовал Nano Banana 3."
+
+    old "The remaster has 201 CG illustrations and 94 backgrounds.{#r}"
+    new "В ремастере 201 CG-иллюстрация и 94 фона."
+
+    old "The PS2 game gave us 32 music tracks and 100 sound effects.{#r}"
+    new "А от игры для PS2 нам достались 32 музыкальных трека и 100 звуковых эффектов."
+
+    old "And now for the one statistic that really matters.{#r}"
+    new "А теперь самая важная статистика."
+
+    old "How many times did Louise smack Saito?{#r}"
+    new "Сколько раз Луиза давала Сайто леща?"
+
+    old "{size=+32}42.{/size}{#r}"
+    new "{size=+32}42.{/size}"
+
+    old "Yes, the agents counted.{#r}"
+    new "Да, агенты посчитали."
+
+    old "They went through every branch, including the extras. If there was a whack on the soundtrack, it counted.{#r}"
+    new "По всем веткам, включая дополнительные сцены. Считали по звукам ударов."
+
+    old "Yes, the whip counts.{#r}"
+    new "Да, кнут считается."
+
+    old "So does the ladle. Twice.{#r}"
+    new "Половник тоже. Дважды."
+
+    old "How many times did he get it off screen? Science has yet to find out.{#r}"
+    new "Сколько раз ему прилетело за кадром, науке неизвестно."
+
+    old "Poor Saito.{#r}"
+    new "Бедный Сайто."
+
+    old "I got 140 sprites done in Grok before they stopped letting me process images for free.{#r}"
+    new "Через Grok успел прогнать 140 спрайтов, пока там не прикрыли лавочку с бесплатной обработкой картинок."

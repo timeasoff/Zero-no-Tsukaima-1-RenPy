@@ -11,6 +11,20 @@ screen choice(items):
     style_prefix "choice"
     zorder 150 
 
+    if len(items) == 14 and all("{#r}" in i.caption for i in items):
+        hbox:
+            align (0.5, 0.5)
+            spacing 32
+            for column in (items[:7], items[7:]):
+                vbox:
+                    spacing 18
+                    for i in column:
+                        textbutton i.caption action i.action xsize 860 ysize 112 text_size 33
+    else:
+        use standard_choice_list(items)
+
+screen standard_choice_list(items):
+    style_prefix "choice"
     viewport:
         xalign 0.5
         ypos 1040

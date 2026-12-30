@@ -24,3 +24,9 @@ A guide to all Zero no Tsukaima channels and projects can be found on the {a=htt
 
     old "Start the interactive story?\n\nUnsaved progress will be lost."
     new "インタラクティブストーリーを開始しますか？\n\n現在のゲームの未保存の進行状況は失われます。"
+
+    old "Want to know how many brain cells it cost me to get this game off the PS2?{#r}"
+    new "このゲームをPS2から移植するのに、僕がどれだけ神経をすり減らしたか、聞いてみる？"
+
+    old "How I made the remaster{#r}"
+    new "リマスター制作裏話"

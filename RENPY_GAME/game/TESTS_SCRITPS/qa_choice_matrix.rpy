@@ -6628,11 +6628,11 @@ testsuite qa_choice_matrix:
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0766:
-        description "chapters/attention.rpy:15 -> An interactive story about the remaster ⬅️⬅️⬅️"
+        description "chapters/attention.rpy:15 -> How I made the remaster"
         $ qa_reset_state()
         run Jump("attention")
         advance until screen "choice" or screen "sprite_choice_screen" or screen "portrait_choice_screen" timeout 30.0
-        click "An interactive story about the remaster ⬅️⬅️⬅️"
+        click "How I made the remaster"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0767:

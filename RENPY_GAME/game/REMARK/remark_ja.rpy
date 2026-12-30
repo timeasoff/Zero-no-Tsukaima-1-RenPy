@@ -300,9 +300,6 @@ translate japanese strings:
     old "I even discussed this with the admin of the largest Russian-speaking ZnT community.{#r}"
     new "このことについては、最大規模のロシア語圏ZnTコミュニティの管理人とも話し合った。"
 
-    old "Our very own elephantine Russian fandom ambassador, so to speak.{#r}"
-    new "いわば、我らが象のように巨大なロシア語圏ファンダムの大使だ。"
-
     old "Konstantin.{#r}"
     new "コンスタンティン。"
 
@@ -363,9 +360,6 @@ translate japanese strings:
 
     old "Days went by like that.{#r}"
     new "そんな日々が過ぎていった。"
-
-    old "And one day our elephant sends me his test version of a visual novel.{#r}"
-    new "そしてある日、あの象さんがビジュアルノベルの試作版を送ってきた。"
 
     old "It was made as an adaptation of the fanfic {i}\"MNIMOST\"{/i}.{#r}"
     new "それはファンフィクション{i}「MNIMOST」{/i}の翻案として作られたものだった。"
@@ -593,9 +587,6 @@ translate japanese strings:
     old "I fixed some of them by hand.{#r}"
     new "いくつかは手作業で修正した。"
 
-    old "Next in line was the audio.{#r}"
-    new "次は音声だった。"
-
     old "And that's where the biggest problems began.{#r}"
     new "そして、ここから最大の問題が始まった。"
 
@@ -647,15 +638,6 @@ translate japanese strings:
     old "But then I found out something else.{#r}"
     new "でも、ここで別のことが分かった。"
 
-    old "If there are thirty music tracks...{#r}"
-    new "音楽が30曲あって…"
-
-    old "A couple dozen sound effects...{#r}"
-    new "効果音が数十個あって…"
-
-    old "Then the number of dialogue files turned out to be...{#r}"
-    new "それなら会話ファイルの数はというと…"
-
     old "{size=+14}{color=#ff0000}A LOT.{/color}{/size}{#r}"
     new "{size=+14}{color=#ff0000}大量。{/color}{/size}"
 
@@ -686,26 +668,11 @@ translate japanese strings:
     old "It ran MFAudio on every STV file in the folder.{#r}"
     new "フォルダ内のすべてのSTVファイルに対してMFAudioを実行するものだ。"
 
-    old "STV is a PlayStation audio codec.{#r}"
-    new "STVはPlayStationのオーディオコーデックだ。"
-
     old "And converted everything to WAV.{#r}"
     new "そしてすべてをWAVに変換した。"
 
     old "It worked.{#r}"
     new "うまくいった。"
-
-    old "Some audio files turned out to be corrupted.{#r}"
-    new "一部の音声ファイルは破損していた。"
-
-    old "Oh well.{#r}"
-    new "まあ、いいか。"
-
-    old "A couple dozen of them — no big deal.{#r}"
-    new "数十個程度なら、大した問題じゃない。"
-
-    old "The main problem was something else now.{#r}"
-    new "ここで別の大きな問題が出てきた。"
 
     old "How do I match the audio to the dialogue?{#r}"
     new "音声と会話をどうやって対応させればいい？"
@@ -722,20 +689,11 @@ translate japanese strings:
     old "I'm breaking out the neural network again.{#r}"
     new "またニューラルネットワークの出番だ。"
 
-    old "I have a finished script.{#r}"
-    new "すでに完成したスクリプトがある。"
-
     old "Whisper for transcription.{#r}"
     new "文字起こしにはWhisper。"
 
     old "A neural network that listens to audio and turns human speech into text.{#r}"
     new "音声を聞いて、人間の話し声をテキストに変換するニューラルネットワークだ。"
-
-    old "Google Translator API for automatic translation.{#r}"
-    new "自動翻訳にはGoogle Translator API。"
-
-    old "Basically, something that lets a program send text to Google Translate by itself and get the translation back.{#r}"
-    new "要するに、プログラムが自動でGoogle翻訳にテキストを送り、翻訳結果を受け取れるようにするものだ。"
 
     old "I tested it.{#r}"
     new "試してみた。"
@@ -754,9 +712,6 @@ translate japanese strings:
 
     old "A text file in table format.{#r}"
     new "表形式のテキストファイルだ。"
-
-    old "All the dialogue is saved.{#r}"
-    new "すべてのセリフが保存されている。"
 
     old "Excellent.{#r}"
     new "最高だ。"
@@ -842,12 +797,6 @@ translate japanese strings:
     old "And you're handling the voice acting on top of that.{#r}"
     new "そのうえ、ボイスまで扱っている。"
 
-    old "AI is used for the translation.{#r}"
-    new "翻訳にはAIを使っている。"
-
-    old "But everything is carefully checked manually.{#r}"
-    new "でも、すべて手作業で念入りに確認している。"
-
     old "{size=+14}{color=#ff0000}{i}And that's where I miscalculated.{/i}{/color}{/size}{#r}"
     new "{size=+14}{color=#ff0000}{i}そして、ここで俺は見誤った。{/i}{/color}{/size}"
 
@@ -884,9 +833,6 @@ translate japanese strings:
     old "This is a thankless job.{#r}"
     new "これは本当に報われない仕事だ。"
 
-    old "But.{#r}"
-    new "でも。"
-
     old "This is something I do for the soul.{#r}"
     new "これは自分のためにやっていることだ。"
 
@@ -899,26 +845,11 @@ translate japanese strings:
     old "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a} for helping with the translation!{#r}"
     new "翻訳を手伝ってくれた{a=https://t.me/Alex_Hrst}Alexander{/a}に感謝！"
 
-    old "Thanks to our {a=https://t.me/Infected_Dreamer}elephant-Konstantin{/a} and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for staying active even after all these years!{#r}"
-    new "こんなに長い年月が経っても活動を続けてくれている、我らが{a=https://t.me/Infected_Dreamer}象さんことコンスタンティン{/a}と{a=https://vk.ru/zeronotsukaima}ロシア語圏のファンダム{/a}に感謝！"
-
     old "And of course, thanks to Noboru Yamaguchi for creating Louise and the whole Zero no Tsukaima universe!{#r}"
     new "そしてもちろん、ルイズと『ゼロの使い魔』という世界そのものを生み出してくれたヤマグチノボル先生にも感謝！"
 
     old "And yet, the Japanese really went all out with this game.{#r}"
     new "それにしても、日本人はこのゲームに本当に力を入れていた。"
-
-    old "They voiced every single line.{#r}"
-    new "すべてのセリフにボイスが付いている。"
-
-    old "And if a line is repeated in a different dialogue variation...{#r}"
-    new "しかも、別の会話パターンで同じセリフが繰り返されると…"
-
-    old "It's still voiced again.{#r}"
-    new "それでもちゃんともう一度収録されている。"
-
-    old "With a different intonation.{#r}"
-    new "違うイントネーションで。"
 
     old "{size=+14}WITH A DIFFERENT INTONATION.{/size}{#r}"
     new "{size=+14}違うイントネーションで。{/size}"
@@ -971,35 +902,11 @@ translate japanese strings:
     old "Thanks, Japan.{#r}"
     new "ありがとう、日本。"
 
-    old "But honestly.{#r}"
-    new "でも、正直なところ。"
-
-    old "I've played several modern visual novels.{#r}"
-    new "最近のビジュアルノベルをいくつかプレイした。"
-
-    old "And not Japanese ones, by the way.{#r}"
-    new "ちなみに、日本の作品じゃない。"
-
-    old "In terms of size, they barely even compare to a single chapter of this game.{#r}"
-    new "規模で言えば、このゲームの一章にすら遠く及ばない。"
-
-    old "And that's awesome!{#r}"
-    new "それってすごいことだ！"
-
     old "But it would be even cooler if the Japanese themselves had made a port.{#r}"
     new "でも、日本側が自分たちで移植してくれていたら、もっと最高だった。"
 
     old "And if they had added at least English...{#r}"
     new "それに、せめて英語だけでも追加してくれていたら…"
-
-    old "There are things like that on Steam right now. Clannad is a good example.{#r}"
-    new "今のSteamには、そういう作品もある。Clannadがいい例だ。"
-
-    old "And everyone wins. The publisher can make money too.{#r}"
-    new "それならみんなが得をする。出版社だってお金を稼げる。"
-
-    old "{size=+14}But apparently, this is not the story of this franchise.{/size}{#r}"
-    new "{size=+14}でもどうやら、このフランチャイズはそういう話ではないらしい。{/size}"
 
     old "And, I guess, a little about me.{#r}"
     new "それと、たぶん少しだけ俺自身について。"
@@ -1079,17 +986,11 @@ translate japanese strings:
     old "How the remaster came to be{#r}"
     new "リマスターが生まれた経緯"
 
-    old "How I extracted the resources from the PS2{#r}"
-    new "PS2から素材を取り出した方法"
-
     old "The Japanese really went all out{#r}"
     new "日本人は本当にこだわっていた"
 
     old "A little about me{#r}"
     new "少しだけ自分について"
-
-    old "✨ Thanks{#r}"
-    new "✨ 感謝"
 
     old "Return to the game{#r}"
     new "ゲームに戻る"
@@ -1139,35 +1040,20 @@ translate japanese strings:
     old "{size=+14}Four months.{/size}{#r}"
     new "{size=+14}四か月。{/size}"
 
-    old "Four months of doing everything by hand. And that got me through the prologue and ONE chapter.{#r}"
-    new "四か月、何もかも手作業でやって、終わったのはプロローグと、たったの一章。"
-
     old "I made the mistake of counting how many chapters I had left.{#r}"
     new "そこで、やめときゃいいのに、残りが何章あるか数えてしまった。"
 
     old "That's when I found out about AI agents.{#r}"
     new "そんなときに知ったのが、AIエージェントだった。"
 
-    old "I tried a few Chinese ones. A week later, I had a rough draft of the rest of the game.{#r}"
-    new "中国のエージェントに任せてみたら、一週間で残り全部の下訳ができた。"
-
     old "I was about to celebrate. Then I tried playing it.{#r}"
     new "喜んだのもつかの間。実際に遊んでみた。"
-
-    old "Let's just say the word “rough” was doing a lot of work there.{#r}"
-    new "うん。あくまで「下訳」だった。"
 
     old "Then Astra 6.3 came out, just in time for the 2027 New Year holidays.{#r}"
     new "ちょうどAstra 6.3が出て、気づけばもうすぐ2027年。年末年始の休みに入った。"
 
     old "And they reset the usage limits five times over the holidays.{#r}"
     new "しかも休みの間に、利用上限のリセットがなんと5回もあった。"
-
-    old "Guess how I spent my holidays.{#r}"
-    new "さて、僕は休みをどう過ごしたでしょう。"
-
-    old "With Astra's help, I went back through the Japanese script, fixed the translation and got the scenes and voices back in sync.{#r}"
-    new "Astraに手伝ってもらって、訳を日本語の原文と照らし合わせ、台詞を直し、場面やボイスのずれも直していった。"
 
     old "And eventually… I could actually play all six routes from start to finish.{#r}"
     new "そしてとうとう、6つのルートを全部、最後まで遊べるようになった。"
@@ -1189,12 +1075,6 @@ translate japanese strings:
 
     old "One a day. There goes another year.{#r}"
     new "一日一枚。はい、これでまた一年。"
-
-    old "So I tried everything from running them through an upscaler to having AI redraw the whole thing.{#r}"
-    new "それでAIによる高解像度化から、絵を丸ごと生成し直す方法まで、片っ端から試した。"
-
-    old "Some went through Real-ESRGAN. I did another batch with Grok while it still let me work on images for free.{#r}"
-    new "一部はReal-ESRGANで拡大した。Grokで無料で画像を加工できた頃に、そっちで仕上げた絵もある。"
 
     old "Yes, I'm broke.{#r}"
     new "そうです。お金がないんです。"
@@ -1237,3 +1117,228 @@ translate japanese strings:
 
     old "And 365 sprites in the remaster, counting different poses and expressions.{#r}"
     new "リマスター版の立ち絵は、ポーズや表情の違いも含めて365枚。"
+
+    old "Getting the art out of the PS2 game{#r}"
+    new "PS2版から画像を取り出すまで"
+
+    old "Sixteen thousand voice clips{#r}"
+    new "1万6千本のボイス"
+
+    old "A rough draft in a week{#r}"
+    new "中国のAIが一週間で作った下訳"
+
+    old "Astra and five resets{#r}"
+    new "Astraと5回のリセット"
+
+    old "Thanks and support{#r}"
+    new "お礼と応援"
+
+    old "A living legend in the Russian fandom.{#r}"
+    new "ロシアのファンの間では伝説の男。"
+
+    old "Then one day Konstantin sent me a test build of his visual novel.{#r}"
+    new "そんなある日、コンスタンチンが自作ノベルゲームのテスト版を送ってくれた。"
+
+    old "Next up, the audio.{#r}"
+    new "次は音声だ。"
+
+    old "There were 32 music tracks.{#r}"
+    new "BGMは32曲。"
+
+    old "A hundred sound effects.{#r}"
+    new "効果音はちょうど100個。"
+
+    old "Want to guess how many voice files there were?{#r}"
+    new "じゃあ、ボイスのファイルは何本あったと思う？"
+
+    old "That was the extension on the audio files I had extracted.{#r}"
+    new "取り出した音声ファイルの拡張子がSTVだった。"
+
+    old "Then somebody in the game goes “Huh?”{#r}"
+    new "ところが、登場人物が「えっ？」って言う場面でさ。"
+
+    old "And out of my speakers comes the death rattle of a dial-up modem.{#r}"
+    new "スピーカーから聞こえてきたのは、断末魔のモデムの音。"
+
+    old "Short lines were the worst. A whole speech could come out fine, and then one little “Huh?” would turn to static.{#r}"
+    new "特にひどかったのが短い台詞。長台詞はきれいに聞こえるのに、一言「えっ？」で雑音だらけ。"
+
+    old "Much later, the agents helped me decode those clips again with FFmpeg.{#r}"
+    new "ずっと後になって、AIエージェントの力を借りて、問題の音声をFFmpegでデコードし直した。"
+
+    old "At last, “Huh?” sounded like “Huh?”{#r}"
+    new "やっと「えっ？」が「えっ？」に聞こえた。"
+
+    old "Back then I had a more pressing problem.{#r}"
+    new "でも当時は、その前にどうにかしたいことがあった。"
+
+    old "For my first experiment, I put together a little script.{#r}"
+    new "手始めに、短いスクリプトを書いて試してみた。"
+
+    old "Then I fed the transcripts to Google Translate through its API.{#r}"
+    new "文字起こしした結果をAPI経由でGoogle翻訳に送った。"
+
+    old "Now I could search the spreadsheet for a line and find the recording.{#r}"
+    new "これで表から台詞を検索して、対応する音声を探せる。"
+
+    old "The machine translation gave me a rough idea of what to look for. I still had to write the lines that went into the game.{#r}"
+    new "機械翻訳は、どの台詞か見当をつけるための手がかり。ゲームに載せる訳はまだまだこれからだ。"
+
+    old "Back then I was working without AI agents. I did use neural networks to translate the lines.{#r}"
+    new "当時はまだAIエージェントを使ってなかった。台詞の翻訳にはニューラルネットを使ってたけどね。"
+
+    old "I'd read through each version, check it against the scene and rewrite it. Then I'd do it all over again.{#r}"
+    new "訳を一つずつ読み比べて、場面に合う意味を考えて、直す。読み返して、また直す。"
+
+    old "Alexander helped me with the translation, too.{#r}"
+    new "翻訳はアレクサンドルも手伝ってくれた。"
+
+    old "Then I put the English and Russian lines into the game by hand and checked how they fit in the text box.{#r}"
+    new "それから英語とロシア語の台詞を手でゲームに入れて、台詞枠に収まるか確かめた。"
+
+    old "You finally get the wording just right… and the last word ends up on a line of its own.{#r}"
+    new "やっと納得のいく訳になったと思ったら……最後の一語だけ次の行にぽつん。"
+
+    old "And then I'd sit down the next evening and do it again.{#r}"
+    new "そう言いながら、次の晩にはまた翻訳してた。"
+
+    old "A huge thank you to {a=https://t.me/Infected_Dreamer}Konstantin, an absolute legend{/a}, and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for keeping this place alive all these years!{#r}"
+    new "長年ファンの輪を支えてくれた{a=https://t.me/Infected_Dreamer}頼れる男、コンスタンチン{/a}と{a=https://vk.ru/zeronotsukaima}ロシアのファンのみんな{/a}に感謝！"
+
+    old "Almost every line has a voice recording.{#r}"
+    new "ほとんどの台詞にボイスが付いてるんだ。"
+
+    old "And sometimes the same line comes up in several branches.{#r}"
+    new "同じ台詞がいくつもの分岐に出てくることがある。"
+
+    old "You'd think they'd just reuse the clip.{#r}"
+    new "一つの音声を使い回せばいいと思うでしょ？"
+
+    old "They actually recorded different takes with different intonations.{#r}"
+    new "それが、言い方を変えて何パターンも収録してるんだ。"
+
+    old "Pick a different answer and you might hear a whole new take on a line you thought you knew by heart.{#r}"
+    new "別の選択肢を選ぶと、もう覚えたはずの台詞が、まるで違う言い方で聞こえてくる。"
+
+    old "As a player, I love that. As the guy looking for the right file… well.{#r}"
+    new "遊ぶ側としては最高。ファイルを探す側としては……ね。"
+
+    old "Mind you, if they announce an official remaster a week after I release mine…{#r}"
+    new "まあ、僕のリマスターを公開した一週間後に公式リマスターが発表されたら……。"
+
+    old "I'll be very happy for them.{#r}"
+    new "もちろん、心から喜ぶよ。"
+
+    old "Very.{#r}"
+    new "心からね。"
+
+    old "In four months I got through the prologue and ONE chapter.{#r}"
+    new "四か月かけて、プロローグと、たったの一章。"
+
+    old "I couldn't read the game's scripts yet. I had the PS2 game running in an emulator alongside my editor.{#r}"
+    new "当時はゲームのスクリプトをまだ読めなかった。エディタの横でPS2のエミュレーターを動かしてたんだ。"
+
+    old "I'd play a bit, pause it and try to recreate what I'd just seen in Ren'Py. All by eye.{#r}"
+    new "少し進めては一時停止。今見たばかりの場面を、目分量でRen’Pyのスクリプトに書き起こした。"
+
+    old "Wait. Was Louise already on the left when the background changed?{#r}"
+    new "あれ、背景が変わったとき、ルイズはもう左にいたっけ？"
+
+    old "Back we go.{#r}"
+    new "もう一回見よう。"
+
+    old "I did a lot of the image work by hand, too. And then there was all that fun with the audio.{#r}"
+    new "画像もかなりの枚数を手作業で加工した。音声でも散々苦労したしね。"
+
+    old "A few seconds of a scene could take me hours to put together.{#r}"
+    new "ほんの数秒の場面を作るのに、何時間もかかることもあった。"
+
+    old "The agents finally decoded the binary files. For the first time I could actually see the original scripts.{#r}"
+    new "その後、エージェントがバイナリを解析してくれて、ようやく元のスクリプトを読めるようになった。"
+
+    old "That would've come in handy about four months earlier.{#r}"
+    new "四か月前に欲しかったなあ。"
+
+    old "I put Chinese AI agents to work on chapter two. A week later, they'd drafted everything from there to the very last chapter.{#r}"
+    new "中国のAIエージェントに第2章から任せたら、一週間で最終章までの下書きができた。"
+
+    old "It was unplayable.{#r}"
+    new "とても遊べる状態じゃなかった。"
+
+    old "{size=+14}Five.{/size}{#r}"
+    new "{size=+14}5回も。{/size}"
+
+    old "While everyone else was getting ready for New Year's Eve, I was lining up more jobs for Astra.{#r}"
+    new "みんなが年越しの準備をしてる間、僕はせっせとAstraに次の作業を頼んでた。"
+
+    old "Astra 6.3 went through the whole project. She reworked the entire translation, right back to the prologue and chapter one.{#r}"
+    new "Astra 6.3がプロジェクト全体を見直してくれた。翻訳もプロローグと第1章にまでさかのぼって、全部手を入れ直した。"
+
+    old "She checked both translations against the Japanese, sorted out who was speaking and matched the voices to the right lines.{#r}"
+    new "英訳もロシア語訳も日本語の原文と照らし合わせて、話者やボイスの取り違えを直してくれた。"
+
+    old "Then came the branches, the maps, the dates, the endings…{#r}"
+    new "それから分岐、マップ、デート、エンディング……。"
+
+    old "Fix one bug, run another check and find three more.{#r}"
+    new "一つ直して、もう一度チェックすると、さらに三つ見つかる。"
+
+    old "Look a little closer and two of them turn out to be perfectly fine.{#r}"
+    new "よく調べたら、そのうち二つは何も間違ってない。"
+
+    old "Programming.{#r}"
+    new "これがプログラミングか。"
+
+    old "Fitting, really. But I'd quite like to finish this remaster while I'm still alive.{#r}"
+    new "きりのいい数字だけど、できれば生きてるうちに完成させたい。"
+
+    old "So I tried everything from upscaling to having AI redraw the whole thing.{#r}"
+    new "それで高解像度化からAIで丸ごと描き直す方法まで、片っ端から試した。"
+
+    old "On the left is the PS2 original. On the right is my attempt at drawing Saito by hand.{#r}"
+    new "左がPS2版の原画。右が僕の手描きの才人。"
+
+    old "Here's what Real-ESRGAN did with Akina.{#r}"
+    new "こっちはアキナをReal-ESRGANで拡大したもの。"
+
+    old "And here's Louise after a trip through Grok.{#r}"
+    new "こっちはGrokにお任せしたルイズ。"
+
+    old "I even tried Nano Banana 3 on Tabitha.{#r}"
+    new "タバサではNano Banana 3も試してみた。"
+
+    old "The remaster has 201 CG illustrations and 94 backgrounds.{#r}"
+    new "リマスター版のイベントCGは201枚、背景は94枚。"
+
+    old "The PS2 game gave us 32 music tracks and 100 sound effects.{#r}"
+    new "PS2版から引き継いだBGMは32曲、効果音は100個。"
+
+    old "And now for the one statistic that really matters.{#r}"
+    new "では、いよいよ一番大事な数字を発表します。"
+
+    old "How many times did Louise smack Saito?{#r}"
+    new "ルイズは何回才人をひっぱたいたでしょう？"
+
+    old "{size=+32}42.{/size}{#r}"
+    new "{size=+32}42回。{/size}"
+
+    old "Yes, the agents counted.{#r}"
+    new "ええ、エージェントに数えてもらいました。"
+
+    old "They went through every branch, including the extras. If there was a whack on the soundtrack, it counted.{#r}"
+    new "エクストラも含めて全分岐を調べて、打撃音が鳴った回数を数えたんだ。"
+
+    old "Yes, the whip counts.{#r}"
+    new "もちろん、ムチも込み。"
+
+    old "So does the ladle. Twice.{#r}"
+    new "おたまもね。しかも2回。"
+
+    old "How many times did he get it off screen? Science has yet to find out.{#r}"
+    new "画面の外で何回やられたかは、科学の力をもってしても謎のままだ。"
+
+    old "Poor Saito.{#r}"
+    new "才人、かわいそうに。"
+
+    old "I got 140 sprites done in Grok before they stopped letting me process images for free.{#r}"
+    new "Grokで無料の画像加工ができなくなるまでに、140枚仕上げた。"

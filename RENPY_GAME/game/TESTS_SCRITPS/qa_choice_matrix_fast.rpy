@@ -7394,12 +7394,12 @@ testsuite qa_choice_matrix_fast:
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0766:
-        description "chapters/attention.rpy:15 -> An interactive story about the remaster ⬅️⬅️⬅️"
+        description "chapters/attention.rpy:15 -> How I made the remaster"
         $ qa_reset_state()
         run Jump("attention")
         advance
         skip fast until screen "choice" timeout 120.0
-        click "An interactive story about the remaster ⬅️⬅️⬅️"
+        click "How I made the remaster"
         assert eval (not renpy.get_screen("choice"))
 
     testcase cv_0767:

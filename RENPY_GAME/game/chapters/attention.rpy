@@ -22,12 +22,15 @@ label attention:
 
     $ fade_fx("black", new_music="t32")
 
-    centered "{size=+14}Thank you for playing!{/size}"
+    remark_card "{size=+14}Thank you for playing!{/size}"
+
+    if remark_available:
+        remark_card "Want to know how many brain cells it cost me to get this game off the PS2?{#r}"
 
     menu:
         "Return to the main menu":
             return
 
-        "An interactive story about the remaster ⬅️⬅️⬅️" if remark_available:
+        "How I made the remaster{#r}" if remark_available:
             call remark from _call_remark
     return

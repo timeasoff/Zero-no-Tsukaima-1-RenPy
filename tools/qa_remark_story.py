@@ -31,9 +31,20 @@ testsuite remarkqa:
         $ _preferences.skip_unseen = True
         $ _preferences.text_cps = 0
         assert eval (remark_available and not remark_missing_images)
-        run Start("attention")
+        run Start("ch12_4")
+        skip fast until screen "choice" timeout 160.0
+        assert eval (len(renpy.get_screen("choice").scope["items"]) == 3)
+        $ renpy.rem_qa_request=0
+        $ renpy.restart_interaction()
+        pause 0.35
+        skip until screen "remark_title_card" timeout 20.0
+        pause 0.5
+        $ qa_art_capture("end")
+        keysym "K_SPACE"
+        pause 0.6
+        $ qa_art_capture("invite")
 """%repr(None if lang=='english' else lang)
- for j,(n,i) in enumerate([(2,1),(11,0)]+[(2,0)]*7+[(2,0),(11,8),(2,0),(11,9),(2,0),(11,10)]):
+ for j,(n,i) in enumerate([(2,1),(14,0)]+[(2,0)]*13+[(14,13)]):
   t+='        skip fast until screen "choice" timeout 70.0\n        pause 0.3\n        assert eval (len(renpy.get_screen("choice").scope["items"]) == %s)\n'%n
   if j in [0,1,7,9,11]:t+='        $ qa_art_capture("menu%s")\n'%j
   t+='        $ renpy.rem_qa_request=%s\n        $ renpy.restart_interaction()\n        pause 0.35\n'%i
@@ -41,6 +52,10 @@ testsuite remarkqa:
  t+='        run Start("remark_numbers")\n'
  for pattern,shot in [('15,730' if lang!='russian' else '15 730','voices'),('1,031' if lang!='russian' else '1 031','branches')]:
   t+='        skip until "'+pattern+'" timeout 15.0\n        pause 0.6\n        $ qa_art_capture("'+shot+'")\n'
+ t+='        skip until "201" timeout 12.0\n        pause 0.6\n        $ qa_art_capture("art")\n        skip until "42" timeout 15.0\n        pause 0.6\n        $ qa_art_capture("hits")\n'
+ t+='        run Jump("remark_sprites")\n        skip until screen "remark_pair" timeout 20.0\n'
+ for method in ["manual","Real-ESRGAN","Grok","Nano Banana 3"]:
+  t+='        pause 0.6\n        assert screen "remark_pair"\n        $ qa_art_capture("'+method+'")\n        keysym "K_SPACE"\n'
  t+='        run Jump("remark_future")\n        skip until "Telegram" timeout 12.0\n        pause 0.6\n        $ qa_art_capture("support")\n        exit\n'
  if packed:
   t=(root/'RENPY_GAME/game/TESTS_SCRITPS/qa_artwork.rpy').read_text('utf8').split('testsuite')[0]+t

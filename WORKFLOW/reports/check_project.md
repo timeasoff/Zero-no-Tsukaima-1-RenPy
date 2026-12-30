@@ -8,9 +8,9 @@
 
 - нет
 
-## WARNING (383)
+## WARNING (381)
 
-- W5 401 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12630: A theater troupe, a theater troupe.
@@ -155,7 +155,6 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13684: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1168: [[ch26_4 has no choices]]
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:165: {size=+14}Congratulations!!!{/size}
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:162: {size=+14}Thank you for playing!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:171: {size=+14}The translation is not yet complete.{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
@@ -187,7 +186,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45803: ………{#sp91_s1705_015}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:33184: ………………
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42904: ………。……。…。
-- W5 401 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W5 463 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12626: A theater troupe, a theater troupe.
@@ -332,7 +331,6 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13680: [Move] Tabitha's room{#ch21_th_001}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1168: [[ch26_4 has no choices]]
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:165: {size=+14}Congratulations!!!{/size}
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:162: {size=+14}Thank you for playing!{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:171: {size=+14}The translation is not yet complete.{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:177: {size=+14}You can find the contact information in the "About the Game"
@@ -396,10 +394,10 @@
 
 ## INFO (6)
 
-- speakers defined: 41
+- speakers defined: 42
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15812 ogg=15835 missing=0
 - I1 ch11: strings=451 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1605 rpy=269 strings(strict=17791) tl_old=japanese:18343,russian:18370
+- labels=1607 rpy=269 strings(strict=17793) tl_old=japanese:18345,russian:18372
 

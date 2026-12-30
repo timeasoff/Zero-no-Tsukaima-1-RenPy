@@ -174,13 +174,18 @@ screen japanese_film_overlay():
 # ВХОД В БОНУСНУЮ ГЛАВУ
 # ============================================================
 
+define remark_card = Character(None, screen="remark_title_card", statement_name="say-centered")
+
+screen remark_title_card(who, what):
+    text what id "what" align (0.5, 0.5) text_align 0.5 xmaximum 1580 size 52 color "#fff5df" outlines [(3, "#160f0c", 0, 0)]
+
 label remark:
     if not remark_available:
         return
     stop music fadeout 1.0
     play sound keyboard loop
     scene black
-    centered "{size=+14}{color=#ffffff}...{/color}{/size}"
+    remark_card "{size=+14}{color=#ffffff}...{/color}{/size}"
     pause(1)
     
 
@@ -268,73 +273,66 @@ label remark:
     scene black
     play sound dramatik
 
-    centered "{size=+14}{color=#ff0000}It was a very bad idea.{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ff0000}It was a very bad idea.{/color}{/size}{#r}"
 
     jump remark_menu
 
 label remark_thanks_menu:
     call remark_thanks from _call_remark_thanks
-    jump remark_return
+    jump remark_future
 
 # ============================================================
 # ГЛАВНОЕ МЕНЮ
 # ============================================================
+
+screen remark_pair(number, variant, method):
+    zorder -1
+    add Solid("#15111ef0")
+    for x, caption, path in [(0.30, "PS2", "images/original/chara/SCENEDAT.BIN_" + number + ".TM2_0000.PNG"), (0.70, method, "images/chara/" + variant + ".webp")]:
+        text caption xcenter x ypos 28 size 40 color "#ffe2b7"
+        add path xcenter x yanchor 1.0 ypos 790 xysize (680, 680) fit "contain"
 
 label remark_menu:
 
     scene black
     with dissolve
 
-    centered "{size=+14}A REMARK from TIMEASOFF{/size}"
+    remark_card "{size=+14}A REMARK from TIMEASOFF{/size}"
 
     pause(0.7)
 
-    centered "{size=-2}A short bonus chapter about how all of this was created{/size}{#r}"
+    remark_card "{size=-2}A short bonus chapter about how all of this was created{/size}{#r}"
 
     pause(0.5)
 
     menu:
-
         "How it all started{#r}":
-
             jump remark_beginning
-
         "How the remaster came to be{#r}":
-
             jump remark_remaster
-
-        "How I extracted the resources from the PS2{#r}":
-
+        "Getting the art out of the PS2 game{#r}":
             jump remark_resources
-
+        "Sixteen thousand voice clips{#r}":
+            jump remark_audio
         "Translation and sleepless nights{#r}":
-
             jump remark_translation
-
         "The Japanese really went all out{#r}":
-
             jump remark_japanese
-
-        "A little about me{#r}":
-
-            jump remark_about
-
         "Four months for one chapter{#r}":
-
             jump remark_translation_status
-
+        "A rough draft in a week{#r}":
+            jump remark_continuation
+        "Astra and five resets{#r}":
+            jump remark_astra
         "Drawing 365 sprites by hand?{#r}":
-
             jump remark_sprites
-
         "The game in numbers{#r}":
             jump remark_numbers
-
-        "✨ Thanks{#r}":
+        "A little about me{#r}":
+            jump remark_about
+        "Thanks and support{#r}":
             jump remark_thanks_menu
-
         "Return to the game{#r}":
-
             jump remark_exit
 
 
@@ -501,7 +499,7 @@ label remark_beginning:
     scene black
     with dissolve
 
-    centered "{size=+14}But not the one I expected.{/size}{#r}"
+    remark_card "{size=+14}But not the one I expected.{/size}{#r}"
 
     pause(0.7)
 
@@ -546,7 +544,7 @@ label remark_beginning:
     scene black
     with dissolve
 
-    centered "{size=+14}What came of it in the end?{/size}{#r}"
+    remark_card "{size=+14}What came of it in the end?{/size}{#r}"
 
     pause(0.7)
 
@@ -568,8 +566,8 @@ label remark_beginning:
 
     scene black
     play sound glass
-    centered "{size=+14}{color=#ff0000}A wasted New Year's holiday.{/color}{/size}{#r}"
-    centered "{size=+14}{color=#ff0000}☠️{/color}{/size}"
+    remark_card "{size=+14}{color=#ff0000}A wasted New Year's holiday.{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ff0000}☠️{/color}{/size}"
 
     pause(0.7)
 
@@ -604,7 +602,7 @@ label remark_remaster:
     tms "Multiplayer or single-player?{#r}"
 
     scene black
-    centered "{size=+14}Or maybe I shouldn't invent anything at all?{/size}{#r}"
+    remark_card "{size=+14}Or maybe I shouldn't invent anything at all?{/size}{#r}"
     pause(0.7)
     $ fade_fx("cr3", bg_position="default")
 
@@ -612,7 +610,7 @@ label remark_remaster:
     tms "I even discussed this with the admin of the largest Russian-speaking ZnT community.{#r}"
 
     show slonyara at Position(xpos=500, ypos=500)
-    tms "Our very own elephantine Russian fandom ambassador, so to speak.{#r}"
+    tms "A living legend in the Russian fandom.{#r}"
     tms "Konstantin.{#r}"
 
     hide sobranie
@@ -661,7 +659,7 @@ label remark_remaster:
     hide rainbow
 
     scene black
-    centered "{size=+14}The idea remained in its infancy for a couple of months.{/size}{#r}"
+    remark_card "{size=+14}The idea remained in its infancy for a couple of months.{/size}{#r}"
     pause(0.7)
     $ fade_fx("cr1", bg_position="default")
 
@@ -679,7 +677,7 @@ label remark_remaster:
     hide bund
 
     tms "Days went by like that.{#r}"
-    tms "And one day our elephant sends me his test version of a visual novel.{#r}"
+    tms "Then one day Konstantin sent me a test build of his visual novel.{#r}"
 
     show mnimost at Position(xpos=1500, ypos=700)  with dissolve 
     show mnimost2 at Position(xpos=600, ypos=1000)  with dissolve 
@@ -836,7 +834,7 @@ label remark_remaster:
     tms "I thought.{#r}"
 
     scene black
-    centered "{size=+14}{i}Why not give it a try?{/i}{/size}{#r}"
+    remark_card "{size=+14}{i}Why not give it a try?{/i}{/size}{#r}"
     pause(0.7)
 
     menu:
@@ -949,7 +947,15 @@ label remark_resources:
     hide drawing2
     hide pending
 
-    tms "Next in line was the audio.{#r}"
+    menu:
+        "Continue{#r}":
+            jump remark_audio
+        "Return to chapter selection{#r}":
+            jump remark_menu
+
+label remark_audio:
+    $ fade_fx("cr2", bg_position="default")
+    tms "Next up, the audio.{#r}"
     tms "And that's where the biggest problems began.{#r}"
 
     $ dissolve_fx("cr1", bg_position="default")
@@ -1005,21 +1011,21 @@ label remark_resources:
 
     tms "But then I found out something else.{#r}"
 
-    tms "If there are thirty music tracks...{#r}"
+    tms "There were 32 music tracks.{#r}"
 
-    tms "A couple dozen sound effects...{#r}"
+    tms "A hundred sound effects.{#r}"
 
-    tms "Then the number of dialogue files turned out to be...{#r}"
+    tms "Want to guess how many voice files there were?{#r}"
 
     pause(1.0)
 
     scene black
     play sound dramatik
-    centered "{size=+14}{color=#ff0000}16 000.{/color}{/size}"
+    remark_card "{size=+14}{color=#ff0000}16 000.{/color}{/size}"
     pause(1.0)
     play sound blyat
-    centered "{size=+14}{color=#ff0000}A LOT.{/color}{/size}{#r}"
-    centered "{size=+14}{color=#ff0000}A WHOLE LOT.{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ff0000}A LOT.{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ff0000}A WHOLE LOT.{/color}{/size}{#r}"
     pause(1.0)
 
     $ dissolve_fx("cr1", bg_position="default")
@@ -1046,7 +1052,7 @@ label remark_resources:
 
     tms "It ran MFAudio on every STV file in the folder.{#r}"
 
-    th_tms "STV is a PlayStation audio codec.{#r}"
+    th_tms "That was the extension on the audio files I had extracted.{#r}"
 
     tms "And converted everything to WAV.{#r}"
 
@@ -1055,14 +1061,14 @@ label remark_resources:
     show bonk at Position(xpos=1500, ypos=700)
     play sound bonk
 
-    tms "Some audio files turned out to be corrupted.{#r}"
-
-    tms "Oh well.{#r}"
-
+    tms "Then somebody in the game goes “Huh?”{#r}"
+    th_tms "And out of my speakers comes the death rattle of a dial-up modem.{#r}"
     hide bonk
+    tms "Short lines were the worst. A whole speech could come out fine, and then one little “Huh?” would turn to static.{#r}"
+    tms "Much later, the agents helped me decode those clips again with FFmpeg.{#r}"
+    th_tms "At last, “Huh?” sounded like “Huh?”{#r}"
+    tms "Back then I had a more pressing problem.{#r}"
 
-    tms "A couple dozen of them — no big deal.{#r}"
-    tms "The main problem was something else now.{#r}"
 
     play sound huh
     show think at Position(xpos=1000, ypos=500)
@@ -1096,13 +1102,13 @@ label remark_translation:
 
     tms "I'm breaking out the neural network again.{#r}"
 
-    tms "I have a finished script.{#r}"
+    tms "For my first experiment, I put together a little script.{#r}"
 
     tms "Whisper for transcription.{#r}"
     th_tms "A neural network that listens to audio and turns human speech into text.{#r}"
 
-    tms "Google Translator API for automatic translation.{#r}"
-    th_tms "Basically, something that lets a program send text to Google Translate by itself and get the translation back.{#r}"
+    tms "Then I fed the transcripts to Google Translate through its API.{#r}"
+
 
     tms "I tested it.{#r}"
 
@@ -1118,14 +1124,15 @@ label remark_translation:
     # ИЗОБРАЖЕНИЕ: компьютер ночью
 
     scene black
-    centered "{size=+14}In the morning...{/size}{#r}"
+    remark_card "{size=+14}In the morning...{/size}{#r}"
 
     $ fade_fx("cr4", bg_position="default")
 
     tms "I get a CSV.{#r}"
     th_tms "A text file in table format.{#r}"
 
-    tms "All the dialogue is saved.{#r}"
+    tms "Now I could search the spreadsheet for a line and find the recording.{#r}"
+    th_tms "The machine translation gave me a rough idea of what to look for. I still had to write the lines that went into the game.{#r}"
 
     tms "Excellent.{#r}"
 
@@ -1148,7 +1155,7 @@ label remark_translation:
     tms "So a significant part of the project was made according to the principle:{#r}"
 
     scene black with dissolve
-    centered "{size=+14}{i}\"We'll figure it out on the spot.\"{/i}{/size}{#r}"
+    remark_card "{size=+14}{i}\"We'll figure it out on the spot.\"{/i}{/size}{#r}"
 
     $ dissolve_fx("cr1", bg_position="default")
 
@@ -1181,8 +1188,12 @@ label remark_translation:
     tms "And it's not a quick job.{#r}"
     tms "Especially when you're doing it in three languages at once.{#r}"
     tms "And you're handling the voice acting on top of that.{#r}"
-    th_tms "AI is used for the translation.{#r}"
-    th_tms "But everything is carefully checked manually.{#r}"
+    tms "Back then I was working without AI agents. I did use neural networks to translate the lines.{#r}"
+    tms "I'd read through each version, check it against the scene and rewrite it. Then I'd do it all over again.{#r}"
+    tms "Alexander helped me with the translation, too.{#r}"
+    tms "Then I put the English and Russian lines into the game by hand and checked how they fit in the text box.{#r}"
+    th_tms "You finally get the wording just right… and the last word ends up on a line of its own.{#r}"
+
 
     scene black with dissolve
 
@@ -1248,12 +1259,11 @@ label remark_translation:
 
     tms "This is a thankless job.{#r}"
 
-    tms "But.{#r}"
+    th_tms "And then I'd sit down the next evening and do it again.{#r}"
 
     stop music fadeout 1.0
     pause(1)
 
-    call remark_thanks from _call_remark_thanks_1
 
     menu:
         "Continue{#r}":
@@ -1289,7 +1299,7 @@ label remark_thanks:
 
     show slonyara at Position(xpos=500, ypos=500) with dissolve
 
-    tms "Thanks to our {a=https://t.me/Infected_Dreamer}elephant-Konstantin{/a} and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for staying active even after all these years!{#r}"
+    tms "A huge thank you to {a=https://t.me/Infected_Dreamer}Konstantin, an absolute legend{/a}, and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for keeping this place alive all these years!{#r}"
 
     hide slonyara with dissolve
 
@@ -1318,15 +1328,14 @@ label remark_japanese:
 
     tms "And yet, the Japanese really went all out with this game.{#r}"
 
-    tms "They voiced every single line.{#r}"
+    tms "Almost every line has a voice recording.{#r}"
 
-    tms "And if a line is repeated in a different dialogue variation...{#r}"
+    tms "And sometimes the same line comes up in several branches.{#r}"
+    tms "You'd think they'd just reuse the clip.{#r}"
+    tms "They actually recorded different takes with different intonations.{#r}"
 
-    tms "It's still voiced again.{#r}"
 
-    tms "With a different intonation.{#r}"
-
-    centered "{size=+14}WITH A DIFFERENT INTONATION.{/size}{#r}"
+    remark_card "{size=+14}WITH A DIFFERENT INTONATION.{/size}{#r}"
     pause(0.5)
 
     tms "There were cases where a single line had three different voice versions.{#r}"
@@ -1337,20 +1346,20 @@ label remark_japanese:
 
     tms "For example, like with Montmorency's hoho.{#r}"
 
-    centered "{size=+14}{color=#ffffff}Version one{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ffffff}Version one{/color}{/size}{#r}"
 
     voice "ch1.6_m_002"
     m "…Hohoho."
 
     $ show_sprites(("l 3 angry", "m 4 happy"))
-    centered "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
 
     voice "ch1.6_m_002-2"
     m "…Hohoho."
 
     $ show_sprites(("k 1", "m 4 happy", "l 3 angry"), center_front=True)
 
-    centered "{size=+14}{color=#ffffff}Version three{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ffffff}Version three{/color}{/size}{#r}"
 
     voice "ch1.6_m_002-3"
     m "…Ohohoho."
@@ -1363,17 +1372,17 @@ label remark_japanese:
 
     tms "Even the headmaster's bleating was recorded in three versions here.{#r}"
 
-    centered "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
 
     voice "ch1.7_o_016"
     o "Think of it as a little extra homework until the repairs are done."
 
-    centered "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
 
     voice "ch1.7_o_016-2"
     o "Think of it as a little extra homework until the repairs are done."
 
-    centered "{size=+14}{color=#ffffff}Version three{/color}{/size}{#r}"
+    remark_card "{size=+14}{color=#ffffff}Version three{/color}{/size}{#r}"
 
     voice "ch1.7_o_016-3"
     o "Think of it as a little extra homework until the repairs are done."
@@ -1393,19 +1402,22 @@ label remark_japanese:
     th_tms "Thanks, Japan.{#r}"
     "(×_×)"
 
-    tms "But honestly.{#r}"
-    tms "I've played several modern visual novels.{#r}"
-    tms "And not Japanese ones, by the way.{#r}"
-    tms "In terms of size, they barely even compare to a single chapter of this game.{#r}"
-    tms "And that's awesome!{#r}"
+    tms "Pick a different answer and you might hear a whole new take on a line you thought you knew by heart.{#r}"
+    th_tms "As a player, I love that. As the guy looking for the right file… well.{#r}"
+
+
     tms "But it would be even cooler if the Japanese themselves had made a port.{#r}"
     tms "And if they had added at least English...{#r}"
     "(｡-ω-｡)"
-    tms "There are things like that on Steam right now. Clannad is a good example.{#r}"
-    tms "And everyone wins. The publisher can make money too.{#r}"
-    
+
+
+    tms "Mind you, if they announce an official remaster a week after I release mine…{#r}"
+    tms "I'll be very happy for them.{#r}"
+    pause 0.5
+    play sound glass
+    th_tms "Very.{#r}"
     scene black with dissolve
-    centered "{size=+14}But apparently, this is not the story of this franchise.{/size}{#r}"
+
 
     stop sound fadeout 2.0
     pause(2)
@@ -1414,7 +1426,7 @@ label remark_japanese:
 
     menu:
         "Continue{#r}":
-            jump remark_about
+            jump remark_translation_status
         "Return to chapter selection{#r}":
             jump remark_menu
 
@@ -1465,7 +1477,7 @@ label remark_about:
 
     menu:
         "Continue{#r}":
-            jump remark_translation_status
+            jump remark_thanks_menu
         "Return to chapter selection{#r}":
             jump remark_menu
 
@@ -1482,27 +1494,55 @@ label remark_translation_status:
     th_tms "Hang on. How long did that take me?{#r}"
     scene black
     play sound glass
-    centered "{size=+14}Four months.{/size}{#r}"
+    remark_card "{size=+14}Four months.{/size}{#r}"
     $ fade_fx("cr4", bg_position="default")
-    tms "Four months of doing everything by hand. And that got me through the prologue and ONE chapter.{#r}"
+    tms "In four months I got through the prologue and ONE chapter.{#r}"
+    tms "I couldn't read the game's scripts yet. I had the PS2 game running in an emulator alongside my editor.{#r}"
+    tms "I'd play a bit, pause it and try to recreate what I'd just seen in Ren'Py. All by eye.{#r}"
+    th_tms "Wait. Was Louise already on the left when the background changed?{#r}"
+    pause 0.4
+    th_tms "Back we go.{#r}"
+    tms "I did a lot of the image work by hand, too. And then there was all that fun with the audio.{#r}"
+    tms "A few seconds of a scene could take me hours to put together.{#r}"
     th_tms "I made the mistake of counting how many chapters I had left.{#r}"
     pause 0.5
-    jump remark_continuation
+    menu:
+        "Continue{#r}":
+            jump remark_continuation
+        "Return to chapter selection{#r}":
+            jump remark_menu
 
 label remark_continuation:
     $ fade_fx("cr5", bg_position="default")
     tms "That's when I found out about AI agents.{#r}"
-    tms "I tried a few Chinese ones. A week later, I had a rough draft of the rest of the game.{#r}"
+    tms "The agents finally decoded the binary files. For the first time I could actually see the original scripts.{#r}"
+    th_tms "That would've come in handy about four months earlier.{#r}"
+    tms "I put Chinese AI agents to work on chapter two. A week later, they'd drafted everything from there to the very last chapter.{#r}"
     play sound win2
     th_tms "I was about to celebrate. Then I tried playing it.{#r}"
     pause 0.5
-    tms "Let's just say the word “rough” was doing a lot of work there.{#r}"
+    tms "It was unplayable.{#r}"
+    menu:
+        "Continue{#r}":
+            jump remark_astra
+        "Return to chapter selection{#r}":
+            jump remark_menu
+
+label remark_astra:
     $ fade_fx("cr2", bg_position="default")
     tms "Then Astra 6.3 came out, just in time for the 2027 New Year holidays.{#r}"
     tms "And they reset the usage limits five times over the holidays.{#r}"
-    th_tms "Guess how I spent my holidays.{#r}"
+    play sound win2
+    remark_card "{size=+14}Five.{/size}{#r}"
+    th_tms "While everyone else was getting ready for New Year's Eve, I was lining up more jobs for Astra.{#r}"
     $ fade_fx("cr1", bg_position="default")
-    tms "With Astra's help, I went back through the Japanese script, fixed the translation and got the scenes and voices back in sync.{#r}"
+    tms "Astra 6.3 went through the whole project. She reworked the entire translation, right back to the prologue and chapter one.{#r}"
+    tms "She checked both translations against the Japanese, sorted out who was speaking and matched the voices to the right lines.{#r}"
+    tms "Then came the branches, the maps, the dates, the endings…{#r}"
+    th_tms "Fix one bug, run another check and find three more.{#r}"
+    th_tms "Look a little closer and two of them turn out to be perfectly fine.{#r}"
+    pause 0.4
+    th_tms "Programming.{#r}"
     tms "And eventually… I could actually play all six routes from start to finish.{#r}"
     th_tms "So much for getting it all done in a week.{#r}"
     menu:
@@ -1518,16 +1558,30 @@ label remark_sprites:
     tms "Then I counted how many I'd need.{#r}"
     scene black
     play sound dramatik
-    centered "{size=+14}365 sprites.{/size}{#r}"
+    remark_card "{size=+14}365 sprites.{/size}{#r}"
     $ fade_fx("cr2", bg_position="default")
     th_tms "One a day. There goes another year.{#r}"
-    tms "So I tried everything from running them through an upscaler to having AI redraw the whole thing.{#r}"
-    tms "Some went through Real-ESRGAN. I did another batch with Grok while it still let me work on images for free.{#r}"
+    th_tms "Fitting, really. But I'd quite like to finish this remaster while I'm still alive.{#r}"
+    tms "So I tried everything from upscaling to having AI redraw the whole thing.{#r}"
+    show screen remark_pair("00000390", "manual/s 1", "Remaster")
+    tms "On the left is the PS2 original. On the right is my attempt at drawing Saito by hand.{#r}"
+    show screen remark_pair("00001017", "RealESRGAN_x4plus/ak 1", "Real-ESRGAN")
+    tms "Here's what Real-ESRGAN did with Akina.{#r}"
+    show screen remark_pair("00000302", "grok/l 1", "Grok")
+    tms "And here's Louise after a trip through Grok.{#r}"
+    show screen remark_pair("00000629", "nano_banana_3/t 4 shy", "Nano Banana 3")
+    tms "I even tried Nano Banana 3 on Tabitha.{#r}"
+    hide screen remark_pair
+    tms "I got 140 sprites done in Grok before they stopped letting me process images for free.{#r}"
     th_tms "Yes, I'm broke.{#r}"
     $ fade_fx("cr5", bg_position="default")
     tms "I still haven't found an upscaler that gets every sprite right. I did the best I could.{#r}"
     tms "If you'd rather see the original PS2 art, you can switch to it in Preferences.{#r}"
-    jump remark_future
+    menu:
+        "Continue{#r}":
+            jump remark_numbers
+        "Return to chapter selection{#r}":
+            jump remark_menu
 
 label remark_future:
     $ fade_fx("cr1", bg_position="default")
@@ -1540,21 +1594,41 @@ label remark_future:
 
 label remark_numbers:
     scene black
-    centered "{size=+10}The game in numbers{/size}{#r}"
+    remark_card "{size=+10}The game in numbers{/size}{#r}"
     $ fade_fx("cr5", bg_position="default")
     tms "Counting the prologue, that's 29 chapters, plus the extra scenes. Six story routes.{#r}"
     tms "The PS2 script has 17,282 lines of dialogue and narration. 15,730 of them are voiced.{#r}"
     tms "There are 346 story decisions with 1,031 options between them.{#r}"
     tms "That's before you count the 80 map destinations and 40 date options across the game.{#r}"
     tms "And 365 sprites in the remaster, counting different poses and expressions.{#r}"
-    jump remark_return
+    tms "The remaster has 201 CG illustrations and 94 backgrounds.{#r}"
+    tms "The PS2 game gave us 32 music tracks and 100 sound effects.{#r}"
+    $ fade_fx("cr2", bg_position="default")
+    tms "And now for the one statistic that really matters.{#r}"
+    tms "How many times did Louise smack Saito?{#r}"
+    scene black
+    pause 0.6
+    play sound bonk
+    remark_card "{size=+32}42.{/size}{#r}"
+    $ fade_fx("cr4", bg_position="default")
+    tms "Yes, the agents counted.{#r}"
+    tms "They went through every branch, including the extras. If there was a whack on the soundtrack, it counted.{#r}"
+    th_tms "Yes, the whip counts.{#r}"
+    th_tms "So does the ladle. Twice.{#r}"
+    tms "How many times did he get it off screen? Science has yet to find out.{#r}"
+    th_tms "Poor Saito.{#r}"
+    menu:
+        "Continue{#r}":
+            jump remark_about
+        "Return to chapter selection{#r}":
+            jump remark_menu
 
 label remark_return:
 
     scene black
     with dissolve
 
-    centered "{size=+8}Well, anything else you'd like to see?{/size}{#r}"
+    remark_card "{size=+8}Well, anything else you'd like to see?{/size}{#r}"
 
     pause(0.5)
 
@@ -1580,11 +1654,11 @@ label remark_exit:
     scene black
     with fade
 
-    centered "{size=+10}Thanks for stopping by.{/size}{#r}"
+    remark_card "{size=+10}Thanks for stopping by.{/size}{#r}"
 
     pause(1.5)
 
-    centered "{size=-2}And now — back to Halkeginia.{/size}{#r}"
+    remark_card "{size=-2}And now — back to Halkeginia.{/size}{#r}"
 
     pause(1.5)
 

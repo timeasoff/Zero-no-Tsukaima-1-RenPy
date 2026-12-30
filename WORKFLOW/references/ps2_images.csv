@@ -267,7 +267,7 @@ cg,269,SCENEDAT.BIN_00000269.TM2_0000.PNG,s_ha_book,cg/s_ha_book.webp,pixel
 cg,270,SCENEDAT.BIN_00000270.TM2_0000.PNG,ha_zero,cg/ha_zero.webp,pixel
 cg,271,SCENEDAT.BIN_00000271.TM2_0000.PNG,ha_naked,cg/ha_naked.webp,pixel
 cg,272,SCENEDAT.BIN_00000272.TM2_0000.PNG,ha_crying,cg/ha_crying.webp,pixel
-cg,273,SCENEDAT.BIN_00000273.TM2_0000.PNG,h_moon,cg/h_moon.webp,pixel
+cg,273,SCENEDAT.BIN_00000273.TM2_0000.PNG,ha_moon,cg/ha_moon.webp,pixel
 cg,274,SCENEDAT.BIN_00000274.TM2_0000.PNG,ha_writing,cg/ha_writing.webp,pixel
 cg,275,SCENEDAT.BIN_00000275.TM2_0000.PNG,ha_writing_2,cg/ha_writing_2.webp,pixel
 cg,276,SCENEDAT.BIN_00000276.TM2_0000.PNG,ha_kiss,cg/ha_kiss.webp,pixel
@@ -294,7 +294,6 @@ cg,296,SCENEDAT.BIN_00000296.TM2_0000.PNG,h_seat_3,cg/h_seat_3.webp,pixel
 cg,297,SCENEDAT.BIN_00000297.TM2_0000.PNG,ha_hug_s,cg/ha_hug_s.webp,pixel
 cg,298,SCENEDAT.BIN_00000298.TM2_0000.PNG,ha_hug_s_2,cg/ha_hug_s_2.webp,pixel
 cg,299,SCENEDAT.BIN_00000299.TM2_0000.PNG,ha_hug_s_3,cg/ha_hug_s_3.webp,pixel
-cg,273,SCENEDAT.BIN_00000273.TM2_0000.PNG,ha_moon,cg/ha_moon.webp,alias
 chara,302,SCENEDAT.BIN_00000302.TM2_0000.PNG,l 1,chara/grok/l 1.webp,pose+expression
 chara,304,SCENEDAT.BIN_00000304.TM2_0000.PNG,l 1 happy,chara/grok/l 1 happy.webp,pose+expression
 chara,306,SCENEDAT.BIN_00000306.TM2_0000.PNG,l 1 angry,chara/grok/l 1 angry.webp,pose+expression
