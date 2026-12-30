@@ -95,9 +95,9 @@ label ch5_8_kirche_play:
     t "And so the two of them threw themselves from the tower…{#ch5_8_v15341}"
     voice "ch5.8_t_002"
     t "They say that where the two fell, white flowers soon bloomed, leaning toward each other…{#ch5_8_v15342}"
-    $ fade_fx("theatre_inside", new_music="t18", restart_music=True)
+    $ dissolve_fx("black", duration=2.0, stop_music=True)
     th "……… …… …{#dupmerge_0023}"
-
+    $ dissolve_fx("theatre_inside", new_music="t18", restart_music=True)
     $ show_sprites(("k 6 happy",))
     voice "ch5.8_k_011"
     k "That was quite a passionate performance, wasn't it?{#ch5_8_v2828}"
@@ -234,9 +234,9 @@ label ch5_8_tabitha_play:
     t "And so the two of them threw themselves from the tower.{#ch5_8_v15351}"
     voice "ch5.8_t_013"
     t "They say that where the two fell, white flowers soon bloomed, leaning toward each other…{#ch5_8_v15352}"
-    $ fade_fx("theatre_inside", new_music="t18", restart_music=True)
+    $ dissolve_fx("black", duration=2.0, stop_music=True)
     th "……… …… …{#dupmerge_0023}"
-
+    $ dissolve_fx("theatre_inside", new_music="t18", restart_music=True)
     $ show_sprites(("t 6"))
     voice "ch5.8_s_039"
     s "You looked like a real princess. I could hardly recognize you, Tabitha.{#ch5_8_v8826}"

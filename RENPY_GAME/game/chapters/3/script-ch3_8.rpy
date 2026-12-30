@@ -57,7 +57,7 @@ label ch3_8:
     # [BGM stop=1000][lay1 hide][lay5 hide][BG hide][EVENT_CG +272][TRANS]
     # [BGM play=+17] → t16 (fade покрывает удаление спрайтов и фона; во время
     # CG спрайты не показываются — реплики 2228–2232/6007–6008/3231–3232/14720
- # звучат поверх CG; CG без имени → ha_crying)
+    # звучат поверх CG; CG без имени → ha_crying)
     stop music fadeout 1.0
     $ fade_fx("ha_crying", type="cg", new_music="t16")
 

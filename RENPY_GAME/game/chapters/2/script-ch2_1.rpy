@@ -5,7 +5,7 @@ label ch2:
     call overlay_screen("overlay",  "Chapter Two: 'The Black-Haired Visitor'", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_7
 
 
-     # звук птиц
+    # звук птиц
 
     # ==== SCENE 68 ====
     $ fade_fx("sky", new_music="t4", type="cg")

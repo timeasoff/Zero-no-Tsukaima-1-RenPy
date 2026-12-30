@@ -1,0 +1,34 @@
+label qa_end8:
+    call date_louise_ch3_8
+    "After the date."
+    return
+testsuite focus8:
+    testcase testmix:
+        run Language(None)
+        skip until screen "main_menu" timeout 30.0
+        $ _preferences.skip_unseen = True
+        run Start("qa_end8")
+        skip until "How's that, Louise?" timeout 30.0
+        pause 1.8
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t11)
+        skip until screen "choice" timeout 30.0
+        click pos (0.50, 0.74)
+        skip until "After the date." timeout 35.0
+        pause 1.0
+        assert eval (renpy.music.get_playing(channel="music") is None)
+        assert eval (renpy.music.get_playing(channel="se1") is None)
+        run Jump("ch5_3_sc309")
+        pause 1.65
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t29)
+        run Jump("sp91_scene_1703")
+        pause 2.2
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t3)
+        run Jump("sp91_scene_1704")
+        pause 2.2
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t3)
+        run Jump("sp91_scene_1706")
+        pause 2.2
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t3)
+        run Jump("sp91_scene_1714")
+        pause 2.2
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t3)

@@ -1170,7 +1170,7 @@ label ch5_4_e:
     # PS2 1407: keep the stage and both visible layers.
     $ shake_fx(duration=0.8, strength=14)
     $ ps2_wait_se0()
-    play music t29
+    play music t29 fadein 1.0
     # [lay5 hide]
     voice "ch5.4_g_012"
     g "Gah!"

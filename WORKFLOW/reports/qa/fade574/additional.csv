@@ -1,0 +1,25 @@
+﻿file,line,prior,remaster
+RENPY_GAME/game/chapters/1/script-ch1_10.rpy,3,"$ fade_fx(""sky"", new_music=""t18"", music_fadein=0.0, type=""cg"")","$ fade_fx(""sky"", new_music=""t18"", music_fadein=1.0, type=""cg"")"
+RENPY_GAME/game/chapters/1/script-ch1_8.rpy,756,"$ fade_fx(""hallway_down"", new_music=""t28"", music_fadein=0.0)","$ fade_fx(""hallway_down"", new_music=""t28"", music_fadein=1.0)"
+RENPY_GAME/game/chapters/15/script-ch15_1.rpy,506,"$ play_bgm(""t26"", fadein=0.0)","$ play_bgm(""t26"", fadein=1.0)"
+RENPY_GAME/game/chapters/16/script-ch16_1.rpy,499,"$ dissolve_fx(""sky_evening"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=0.0)","$ dissolve_fx(""sky_evening"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=1.0)"
+RENPY_GAME/game/chapters/2/script-ch2_6.rpy,219,"$ play_bgm(""t4"", fadein=0.0)","$ play_bgm(""t4"", fadein=1.0)"
+RENPY_GAME/game/chapters/20/script-ch20.rpy,490,"$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=0.0)","$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=1.0)"
+RENPY_GAME/game/chapters/23/script-ch23.rpy,900,"$ play_bgm(""t26"", fadein=0.0)","$ play_bgm(""t26"", fadein=1.0)"
+RENPY_GAME/game/chapters/24/script-ch24.rpy,499,"$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=0.0)","$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=1.0)"
+RENPY_GAME/game/chapters/28/script-ch28_1.rpy,13,"$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=0.0)","$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=1.0)"
+RENPY_GAME/game/chapters/28/script-ch28_1.rpy,131,"$ play_bgm(""t18"", fadein=0.0)","$ play_bgm(""t18"", fadein=1.0)"
+RENPY_GAME/game/chapters/28/script-ch28_1.rpy,290,"$ fade_fx(""sky"", type=""cg"", new_music=""t21"", restart_music=True, music_fadein=0.0)","$ fade_fx(""sky"", type=""cg"", new_music=""t21"", restart_music=True, music_fadein=1.0)"
+RENPY_GAME/game/chapters/3/script-ch3_3.rpy,231,"$ dissolve_fx(""si_bag_2"", type=""cg"", new_music=""t29"", music_fadein=0.0, restart_music=True)","$ dissolve_fx(""si_bag_2"", type=""cg"", new_music=""t29"", music_fadein=1.0, restart_music=True)"
+RENPY_GAME/game/chapters/5/script-ch5_4.rpy,1173,play music t29,play music t29 fadein 1.0
+RENPY_GAME/game/chapters/5/script-ch5_6.rpy,64,"$ fade_fx(""town_square"", new_music=""t30"", music_fadein=0.0)","$ fade_fx(""town_square"", new_music=""t30"", music_fadein=1.0)"
+RENPY_GAME/game/chapters/8/script-ch8_3.rpy,313,"$ play_bgm(""t27"", fadein=0.0)","$ play_bgm(""t27"", fadein=1.0)"
+RENPY_GAME/game/chapters/9/script-ch9_1.rpy,438,"$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=0.0)","$ dissolve_fx(""sky"", duration=1.0, type=""cg"", new_music=""t3"", music_fadein=1.0)"
+RENPY_GAME/game/REMARK/remark.rpy,633,play music ou_eee loop,play music ou_eee loop fadein 1.0
+RENPY_GAME/game/REMARK/remark.rpy,1032,play music ou_eee loop,play music ou_eee loop fadein 1.0
+RENPY_GAME/game/REMARK/remark.rpy,1221,play music danger loop,play music danger loop fadein 1.0
+RENPY_GAME/game/REMARK/remark.rpy,1271,play music epic_sax loop,play music epic_sax loop fadein 1.0
+RENPY_GAME/game/script.rpy,26,"renpy.music.play(track, channel=""music"", loop=False, fadeout=0)","renpy.music.play(track, channel=""music"", loop=False, fadeout=0, fadein=1.0)"
+RENPY_GAME/game/options.rpy,193,define config.main_menu_music = audio.t2,"define config.main_menu_music = audio.t2
+define config.main_menu_music_fadein = 1.0"
+RENPY_GAME/game/scripts/features/bgm_helper.rpy,25,"def play_bgm(track, fadein=0.0, restart=False):","def play_bgm(track, fadein=1.0, restart=False):"

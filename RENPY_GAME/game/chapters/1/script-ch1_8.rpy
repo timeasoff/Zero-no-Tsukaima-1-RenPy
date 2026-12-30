@@ -753,7 +753,7 @@ label l_room_ch1_8:
 
 
 label hallway_ch1_8:
-    $ fade_fx("hallway_down", new_music="t28", music_fadein=0.0)
+    $ fade_fx("hallway_down", new_music="t28", music_fadein=1.0)
     
     $ show_sprites(("s 1"))
     voice "ch1.8_s_073"

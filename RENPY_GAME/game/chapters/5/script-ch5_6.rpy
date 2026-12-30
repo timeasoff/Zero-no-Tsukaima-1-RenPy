@@ -61,7 +61,7 @@ label ch5_6:
     # [RESET      reset()] — сброс сцены: спрайты скрываются
     $ show_sprites(None)
     # [BG +58 → town_square]
-    $ fade_fx("town_square", new_music="t30", music_fadein=0.0)
+    $ fade_fx("town_square", new_music="t30", music_fadein=1.0)
     # [TRANS   trans("crossfade", 1000)] — переход выполняется fade_fx
     # [lay5 +390 → s 1]
     $ show_sprites(("s 1"))

@@ -1,0 +1,44 @@
+label qa_loop8:
+    call ch2_8_tabitha_1047
+    "After 1048."
+    call ch2_8_kirche_1053
+    "After 1053."
+    call kitchen_ch2_4
+    jump ch2_4_map
+testsuite focus8:
+    testcase testmix:
+        run Language(None)
+        skip until screen "main_menu" timeout 30.0
+        $ _preferences.skip_unseen = True
+        run Start("qa_loop8")
+        pause 2.7
+        assert eval (renpy.music.get_playing(channel="se1") == store.audio.sfx_0037)
+        skip until "After 1048." timeout 20.0
+        pause 1.0
+        assert eval (renpy.music.get_playing(channel="se1") is None)
+        skip until "Here I go!" timeout 20.0
+        pause 1.5
+        assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0045.ogg")
+        advance until "Come on, D" timeout 10.0
+        pause 1.4
+        skip until "After 1053." timeout 25.0
+        pause 1.0
+        assert eval (renpy.music.get_playing(channel="se1") is None)
+        advance until "Everything seems quiet" timeout 20.0
+        pause 1.8
+        assert eval (renpy.music.get_playing(channel="se1") == store.audio.sfx_0044)
+        skip until screen "choice" timeout 25.0
+        click "Someone broke in."
+        skip until screen "sprite_choice_screen" timeout 25.0
+        pause 1.4
+        assert eval (renpy.music.get_playing(channel="se1") is None)
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t3)
+        run Jump("hallway_ch2_4")
+        pause 2.0
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t5)
+        run Jump("ch1_3")
+        pause 2.5
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t19)
+        run Jump("ch1_4")
+        pause 2.0
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t19)

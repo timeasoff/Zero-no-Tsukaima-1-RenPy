@@ -21,7 +21,8 @@ screen choice(items):
         draggable True
         mousewheel True
         vbox:
-            spacing 16
+            # Keep long chapter menus inside the 960px viewport.
+            spacing (2 if len(items) >= 11 else 16)
             for i in items:
                 textbutton i.caption action i.action
 

@@ -1,6 +1,6 @@
 # утро. с кем его провести
 label ch1_10:
-    $ fade_fx("sky", new_music="t18", music_fadein=0.0, type="cg")
+    $ fade_fx("sky", new_music="t18", music_fadein=1.0, type="cg")
     play sound sfx_0069
     
     th "Ahhh… Hmm, what a nice morning."

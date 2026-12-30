@@ -10,7 +10,7 @@ label ch28_2_scene_1008:
     # [BGM      bgm      play=+4]
 
     # [BG       stage    image=+88, level=200]
-    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=1.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9244]
     voice "ch28_s_070"
@@ -128,7 +128,7 @@ label ch28_2_scene_1008:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+19]
-    $ play_bgm("t18", fadein=0.0)
+    $ play_bgm("t18", fadein=1.0)
     # サイト：なあ、ルイズ……。
     $ show_sprites(None)
     voice "ch28_s_079"
@@ -287,7 +287,7 @@ label ch28_2_scene_1008:
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # [BG       stage    image=+88, level=200]
-    $ fade_fx("sky", type="cg", new_music="t21", restart_music=True, music_fadein=0.0)
+    $ fade_fx("sky", type="cg", new_music="t21", restart_music=True, music_fadein=1.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+22]
 

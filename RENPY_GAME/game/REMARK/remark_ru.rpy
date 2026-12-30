@@ -84,10 +84,6 @@ translate russian strings:
     old "{size=+14}A REMARK from TIMEASOFF{/size}"
     new "{size=+14}РЕМАРКА от TIMEASOFF{/size}"
 
-    old "{size=-2}A small bonus chapter about how it was all created{/size}"
-    new "{size=-2}Небольшая бонусная глава о том, как это всё создавалось{/size}"
-
-
     old "It all started pretty ordinarily.{#r}"
     new "Началось всё довольно банально."
 
@@ -595,9 +591,6 @@ translate russian strings:
     old "I fixed some of them by hand.{#r}"
     new "Часть из них поправил руками."
 
-    old "I simply redrew the sprites {a=https://www.youtube.com/watch?v=GluUKYiwFTs}from scratch{/a}.{#r}"
-    new "Просто перерисовал спрайты {a=https://www.youtube.com/watch?v=GluUKYiwFTs}с нуля{/a}."
-
     old "Next in line was the audio.{#r}"
     new "Следующим в очереди было аудио."
 
@@ -902,7 +895,7 @@ translate russian strings:
     old "Especially since I had help.{#r}"
     new "Тем более мне помогали."
 
-    old "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a}for helping with the translation!{#r}"
+    old "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a} for helping with the translation!{#r}"
     new "За помощь с переводом спасибо {a=https://t.me/Alex_Hrst}Александру{/a}!"
 
     old "Thanks to our {a=https://t.me/Infected_Dreamer}elephant-Konstantin{/a} and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for staying active even after all these years!{#r}"
@@ -1077,171 +1070,6 @@ translate russian strings:
     old "And because someone had to do it.{#r}"
     new "И потому что кто-то должен был это сделать."
 
-    old "{size=+14}TRANSLATION STATUS{/size}{#r}"
-    new "{size=+14}ПРОГРЕСС ПЕРЕВОДА{/size}"
-
-    old "Well, we can't forget about this.{#r}"
-    new "Ну и куда же без этого."
-
-    old "Let's see how far I've actually managed to get.{#r}"
-    new "Давайте посмотрим, насколько далеко я вообще успел зайти."
-
-    old "Just a warning.{#r}"
-    new "Сразу предупреждаю."
-
-    old "Not very far.{#r}"
-    new "Не очень далеко."
-
-    old "Back{#r}"
-    new "Назад"
-
-    old "{size=+8}Done{/size}{#r}"
-    new "{size=+8}Сделано{/size}"
-
-    old "The rest are waiting their turn.{#r}"
-    new "Остальные ждут своей очереди."
-
-    old "And when I say 'the first chapter'...{#r}"
-    new "И когда я говорю «первая глава»..."
-
-    old "Don't picture five minutes of text.{#r}"
-    new "Не представляйте себе пять минут текста."
-
-    old "There are over a thousand voiced lines in there.{#r}"
-    new "Там больше тысячи озвученных реплик."
-
-    old "And four months of work.{#r}"
-    new "И четыре месяца работы."
-
-    old "{size=+14}{color=#ff0000}Four.{/color}{/size}{#r}"
-    new "{size=+14}{color=#ff0000}Четыре.{/color}{/size}"
-
-    old "{size=+14}{color=#ff0000}Months.{/color}{/size}"
-    new "{size=+14}{color=#ff0000}Месяца.{/color}{/size}"
-
-    old "For one chapter.{#r}"
-    new "На одну главу."
-
-    old "And now let's take a look at the rest.{#r}"
-    new "А теперь посмотрим на остальные."
-
-    old "Well, the big question.{#r}"
-    new "Ну и главный вопрос."
-
-    old "What's next?{#r}"
-    new "Что дальше?"
-
-    old "Well...{#r}"
-    new "А дальше..."
-
-    old "Right now, only a small part of the whole game is ready.{#r}"
-    new "Сейчас готов только небольшой кусок всей игры."
-
-    old "But it's a start.{#r}"
-    new "Но начало положено."
-
-    old "As they say, the most important thing is to start...{#r}"
-    new "Как говорится, самое главное — начать..."
-
-    old "There's still the main story ahead.{#r}"
-    new "Впереди ещё основная история."
-
-    old "Many routes.{#r}"
-    new "Много маршрутов."
-
-    old "And separate stories.{#r}"
-    new "И отдельные истории."
-
-    old "So this won't be over quickly.{#r}"
-    new "Так что быстро это не закончится."
-
-    old "But after this much work...{#r}"
-    new "Но после такого объёма работы..."
-
-    old "{size=+14}{color=#ff0000}I decided to take a break.{/color}{/size}{#r}"
-    new "{size=+14}{color=#ff0000}Я решил сделать перерыв.{/color}{/size}"
-
-    old "Four months for a single chapter is, to put it mildly, a fucking lot.{#r}"
-    new "Всё-таки четыре месяца на одну главу — это, мягко говоря, дофига."
-
-    old "I want to take a little break from translating.{#r}"
-    new "Хочется немного отдохнуть от перевода."
-
-    old "And generally take care of some other things in life.{#r}"
-    new "И вообще заняться другими делами в жизни."
-
-    old "I can't promise that I'll come back to the translation.{#r}"
-    new "Не могу обещать, что вернусь к переводу."
-
-    old "Again, this project has always been driven purely by enthusiasm.{#r}"
-    new "Опять же, этот проект всегда держался исключительно на энтузиазме."
-
-    old "I don't know how long this break will last.{#r}"
-    new "Не знаю, сколько продлится этот перерыв."
-
-    old "And I don't know if I'll ever have enough time and motivation to continue.{#r}"
-    new "И не знаю, найдутся ли у меня когда-нибудь время и мотивация, чтобы продолжить."
-
-    old "Of course, I'd still love to see how the whole story ends.{#r}"
-    new "Конечно, мне всё ещё хочется увидеть, чем закончится вся эта история."
-
-    old "And I'd love for fans from all over the world to be able to properly play this game.{#r}"
-    new "И хочется, чтобы фанаты со всего мира могли нормально поиграть в эту игру."
-
-    old "So...{#r}"
-    new "Так что..."
-
-    old "We'll see.{#r}"
-    new "Посмотрим."
-
-    old "For now, I'm taking a break from the translation.{#r}"
-    new "А пока я беру перерыв в переводе."
-
-    old "I'm leaving the progress here anyway.{#r}"
-    new "Но прогресс я всё равно оставлю здесь."
-
-    old "Not as a promise of future updates.{#r}"
-    new "Не как обещание будущих обновлений."
-
-    old "Just so you can see how far I actually got.{#r}"
-    new "Просто чтобы вы могли увидеть, насколько далеко мне действительно удалось продвинуться."
-
-    old "But for now...{#r}"
-    new "А пока..."
-
-    old "If you find a bug — {a=https://t.me/timeasoff}let me know{/a}.{#r}"
-    new "Если вы нашли ошибку — {a=https://t.me/timeasoff}сообщите{/a}."
-
-    old "If you spot a crappy translation — {a=https://t.me/timeasoff}let me know{/a}.{#r}"
-    new "Если увидели кривой перевод — {a=https://t.me/timeasoff}сообщите{/a}."
-
-    old "If you want to help — even better.{#r}"
-    new "Если хотите помочь — вообще отлично."
-
-    old "{a=https://t.me/timeasoff}Write here{/a}{#r}"
-    new "{a=https://t.me/timeasoff}Писать сюда{/a}"
-
-    old "You don't need any particular skills to help.{#r}"
-    new "Для помощи не обязательно иметь каких-либо навыков."
-
-    old "In any case, if something is unclear, I'll explain and help.{#r}"
-    new "В любом случае, если что-то будет непонятно, я помогу-расскажу."
-
-    old "If you just played the game and enjoyed it...{#r}"
-    new "Если просто поиграли и вам понравилось..."
-
-    old "Thank you too.{#r}"
-    new "Тоже спасибо."
-
-    old "And now...{#r}"
-    new "А теперь..."
-
-    old "Get back to the game.{#r}"
-    new "Возвращайтесь в игру."
-
-    old "I've already gotten ahead of myself here.{#r}"
-    new "А то я тут уже наперёд наговорил."
-
     old "{size=-2}A short bonus chapter about how all of this was created{/size}{#r}"
     new "{size=-2}Небольшая бонусная глава о том, как это всё создавалось{/size}"
 
@@ -1254,17 +1082,11 @@ translate russian strings:
     old "How I extracted the resources from the PS2{#r}"
     new "Как я добывал ресурсы из PS2"
 
-    old "Translation and sleppless nights{#r}"
-    new "Перевод и бессонные ночи"
-
     old "The Japanese really went all out{#r}"
     new "Японцы реально заморочились"
 
     old "A little about me{#r}"
     new "Немного обо мне"
-
-    old "Translation progress{#r}"
-    new "Прогресс перевода"
 
     old "✨ Thanks{#r}"
     new "✨ Благодарности"
@@ -1289,165 +1111,129 @@ translate russian strings:
 
 translate russian strings:
 
-    old "So, where was I?{#r}"
-    new "Так, на чём я остановился?"
 
-    old "Oh, right. Two chapters. Four months. By hand.{#r}"
-    new "А, точно. Две главы. Четыре месяца. Вручную."
+    old "Translation and sleepless nights{#r}"
+    new "Перевод и бессонные ночи"
 
-    old "And then I thought — what if I don't do the rest myself?{#r}"
-    new "А потом я подумал — а что, если остальное делать не самому?"
+    old "Four months for one chapter{#r}"
+    new "Четыре месяца на одну главу"
 
-    old "I called in the agents.{#r}"
-    new "Я позвал агентов."
+    old "Drawing 365 sprites by hand?{#r}"
+    new "Нарисовать 365 спрайтов вручную?"
 
-    old "One reads the original Japanese.{#r}"
-    new "Один читает оригинал на японском."
+    old "The game in numbers{#r}"
+    new "Игра в цифрах"
 
-    old "Another writes English.{#r}"
-    new "Другой пишет по-английски."
+    old "I even tried {a=https://www.youtube.com/watch?v=GluUKYiwFTs}redrawing them from scratch{/a}.{#r}"
+    new "Я даже пробовал {a=https://www.youtube.com/watch?v=GluUKYiwFTs}рисовать их с нуля{/a}."
 
-    old "A third makes Russian.{#r}"
-    new "Третий делает русский."
+    old "I finally put out the first chapter.{#r}"
+    new "Наконец-то я выпустил первую главу."
 
-    old "And a fourth just sits there and argues with the others.{#r}"
-    new "А четвёртый просто сидит и спорит с остальными."
+    old "I sat back and thought…{#r}"
+    new "Откинулся в кресле и думаю…"
 
-    old "They argued. A lot.{#r}"
-    new "Они спорили. Много."
+    old "Hang on. How long did that take me?{#r}"
+    new "Так. А сколько я над ней просидел?"
 
-    old "One says 'she smiled', another says 'she forced a smile'.{#r}"
-    new "Один говорит «она улыбнулась», другой — «она выдавила улыбку»."
+    old "{size=+14}Four months.{/size}{#r}"
+    new "{size=+14}Четыре месяца.{/size}"
 
-    old "For a normal person it's the same thing.{#r}"
-    new "Для нормального человека это одно и то же."
+    old "Four months of doing everything by hand. And that got me through the prologue and ONE chapter.{#r}"
+    new "Четыре месяца возился со всем вручную. И осилил пролог и ОДНУ главу."
 
-    old "For an agent it's a whole investigation.{#r}"
-    new "Для агента — целое расследование."
+    old "I made the mistake of counting how many chapters I had left.{#r}"
+    new "И тут я зачем-то посчитал, сколько глав осталось."
 
-    old "I didn't sleep. Well, they didn't sleep.{#r}"
-    new "Я не спал. Ну, они не спали."
+    old "That's when I found out about AI agents.{#r}"
+    new "Тут-то я и узнал про ИИ-агентов."
 
-    old "I just watched the logs scroll by.{#r}"
-    new "Я просто смотрел, как бегут логи."
+    old "I tried a few Chinese ones. A week later, I had a rough draft of the rest of the game.{#r}"
+    new "Попробовал китайских. За неделю они мне настрогали черновик всей оставшейся игры."
 
-    old "Twenty-nine chapters.{#r}"
-    new "Двадцать девять глав."
+    old "I was about to celebrate. Then I tried playing it.{#r}"
+    new "Я уже было обрадовался. А потом попробовал в это поиграть."
 
-    old "All of them. Translated, checked, re-checked and checked again.{#r}"
-    new "Все. Переведено, проверено, перепроверено и ещё раз проверено."
+    old "Let's just say the word “rough” was doing a lot of work there.{#r}"
+    new "В общем, ключевое слово тут «черновик»."
 
-    old "Seventeen thousand five hundred lines.{#r}"
-    new "Семнадцать с половиной тысяч строк."
+    old "Then Astra 6.3 came out, just in time for the 2027 New Year holidays.{#r}"
+    new "А тут как раз вышла Astra 6.3 и подоспели новогодние праздники. На носу 2027-й."
 
-    old "A person would need years.{#r}"
-    new "Человеку нужны были бы годы."
+    old "And they reset the usage limits five times over the holidays.{#r}"
+    new "И за праздники лимиты сбросили целых пять раз."
 
-    old "The agents needed a week.{#r}"
-    new "Агентам понадобилась неделя."
+    old "Guess how I spent my holidays.{#r}"
+    new "Угадайте, как я провёл праздники."
 
-    old "But that's not even the funniest part.{#r}"
-    new "Но это ещё не самое смешное."
+    old "With Astra's help, I went back through the Japanese script, fixed the translation and got the scenes and voices back in sync.{#r}"
+    new "С помощью Астры я заново сверил перевод с японским, поправил реплики и разобрался, где какая сцена и чей голос."
 
-    old "The audio.{#r}"
-    new "Аудио."
+    old "And eventually… I could actually play all six routes from start to finish.{#r}"
+    new "И в какой-то момент оказалось, что все шесть маршрутов можно пройти от начала до конца."
 
-    old "Sixteen thousand voice clips pulled out of the PS2 archive.{#r}"
-    new "Шестнадцать тысяч голосовых файлов, вытащенных из архива PS2."
+    old "So much for getting it all done in a week.{#r}"
+    new "Вот тебе и «за неделю управимся»."
 
-    old "I decoded them with an old utility from two thousand two.{#r}"
-    new "Я декодировал их старой утилитой двухтысяч второго года."
+    old "Remember how I said I tried drawing the sprites myself?{#r}"
+    new "Помните, я рассказывал, как взялся рисовать спрайты вручную?"
 
-    old "And most of it worked.{#r}"
-    new "И большинство завелось."
+    old "I got through a dozen or so. Saito, Louise, Derflinger…{#r}"
+    new "Нарисовал с десяток. Сайто, Луизу, Дерфлингера…"
 
-    old "But the short lines...{#r}"
-    new "Но короткие реплики..."
+    old "Then I counted how many I'd need.{#r}"
+    new "А потом посчитал, сколько их вообще надо."
 
-    old "'Eh?' 'Hmm?' 'Ah?'{#r}"
-    new "«Э?», «Хм?», «А?»"
+    old "{size=+14}365 sprites.{/size}{#r}"
+    new "{size=+14}365 спрайтов.{/size}"
 
-    old "They came out sounding like a bag of gravel.{#r}"
-    new "Получилось как мешок щебёнки."
+    old "One a day. There goes another year.{#r}"
+    new "По одному в день. Вот и ещё год прошёл."
 
-    old "I spent evenings on it.{#r}"
-    new "Я убил на это вечера."
+    old "So I tried everything from running them through an upscaler to having AI redraw the whole thing.{#r}"
+    new "В общем, я перепробовал всё. И обычные ИИ-апскейлеры, и полную перерисовку нейросетью."
 
-    old "Tried one decoder. Tried another.{#r}"
-    new "Пробовал один декодер. Потом другой."
+    old "Some went through Real-ESRGAN. I did another batch with Grok while it still let me work on images for free.{#r}"
+    new "Часть прогнал через Real-ESRGAN. Ещё часть сделал в Grok, пока там не прикрыли лавочку с бесплатной обработкой картинок."
 
-    old "Then the agents found a different one — straight from ffmpeg.{#r}"
-    new "Потом агенты нашли другой — прямо в ffmpeg."
+    old "Yes, I'm broke.{#r}"
+    new "Да, я бедный."
 
-    old "Two hundred and twenty-five broken clips.{#r}"
-    new "Двести двадцать пять битых файлов."
+    old "I still haven't found an upscaler that gets every sprite right. I did the best I could.{#r}"
+    new "Так и не нашёл апскейлер, который бы справился со всеми спрайтами. Сделал как смог."
 
-    old "Fixed. All of them.{#r}"
-    new "Починено. Все."
+    old "If you'd rather see the original PS2 art, you can switch to it in Preferences.{#r}"
+    new "Если вам больше по душе оригинальная графика PS2, её можно включить в настройках."
 
-    old "'Eh?' now actually sounds like 'eh?'.{#r}"
-    new "«Э?» теперь звучит как «Э?»."
+    old "It took a hell of a long time to get here.{#r}"
+    new "Долго же я с этим ремастером провозился."
 
-    old "Machines are weird.{#r}"
-    new "Машины — странные штуки."
+    old "I hope you enjoyed playing it.{#r}"
+    new "Надеюсь, вам понравилось играть."
 
-    old "But they work.{#r}"
-    new "Но они работают."
+    old "If you spot a bug or a line that sounds off, please {a=https://t.me/timeasoff}let me know{/a}.{#r}"
+    new "Если найдёте баг или корявую реплику, {a=https://t.me/timeasoff}напишите мне{/a}."
 
-    old "So here we are.{#r}"
-    new "И вот мы здесь."
+    old "And if you'd like to {a=https://t.me/timeasoff_support}support me on Telegram{/a}, I'd really appreciate it.{#r}"
+    new "А если захотите {a=https://t.me/timeasoff_support}поддержать меня в Telegram{/a}, буду очень рад."
 
-    old "The whole game. In three languages. With working voices.{#r}"
-    new "Вся игра. На трёх языках. С работающими голосами."
+    old "Thanks for sticking with me all the way to the end.{#r}"
+    new "Спасибо, что досидели со мной до конца."
 
-    old "And a story about how four months of work turned into one week.{#r}"
-    new "И история о том, как четыре месяца работы превратились в неделю."
+    old "{size=+10}The game in numbers{/size}{#r}"
+    new "{size=+10}Игра в цифрах{/size}"
 
-    old "Thanks, agents.{#r}"
-    new "Спасибо, агенты."
+    old "Counting the prologue, that's 29 chapters, plus the extra scenes. Six story routes.{#r}"
+    new "Вместе с прологом получилось 29 глав, плюс дополнительные сцены. Всего шесть сюжетных маршрутов."
 
-    old "The agents finished the job{#r}"
-    new "Агенты довели дело до конца"
+    old "The PS2 script has 17,282 lines of dialogue and narration. 15,730 of them are voiced.{#r}"
+    new "В сценарии PS2 насчитал 17 282 реплики, включая мысли и авторский текст. Из них озвучено 15 730."
 
-    old "A week later...{#r}"
-    new "Неделю спустя..."
+    old "There are 346 story decisions with 1,031 options between them.{#r}"
+    new "В игре 346 сюжетных развилок. В сумме это 1 031 вариант ответа."
 
-translate russian strings:
+    old "That's before you count the 80 map destinations and 40 date options across the game.{#r}"
+    new "А ещё 80 пунктов перемещения по карте и 40 вариантов свиданий. Это если считать и повторы."
 
-    old "A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}"
-    new "Число, которое показывает, как часто колебания меняют направление. Слишком высокое — это шум, а не речь."
-
-    old "A stuttering, hissing mess instead of a human voice.{#r}"
-    new "Заикающаяся шипящая каша вместо человеческого голоса."
-
-    old "An auditor. Its job is to say 'no, that's not what was said'.{#r}"
-    new "Аудитор. Его работа — говорить «нет, было сказано не это»."
-
-    old "Can't hear the difference? Lucky you. The agents can.{#r}"
-    new "Не слышите разницы? Вам повезло. Агенты слышат."
-
-    old "Dialogue, choices, thoughts, menus. Everything the player can read.{#r}"
-    new "Реплики, выборы, мысли, меню. Всё, что игрок может прочесть."
-
-    old "It knows the old PlayStation audio format. The very same one the game used.{#r}"
-    new "Он знает старый аудиоформат PlayStation. Тот самый, что использовала игра."
-
-    old "Not bad for a bunch of text-hungry programs.{#r}"
-    new "Неплохо для кучки программ, жадных до текста."
-
-
-    old "Programs that can read, write and check text. A whole crowd of them.{#r}"
-    new "Программы, которые умеют читать, писать и проверять текст. Целая толпа."
-
-    old "The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}"
-    new "Первые две. Пролог и первая глава. Автор сделал их сам, медленно, строку за строкой."
-
-    old "They check every line against the Japanese source. Every single one.{#r}"
-    new "Они сверяют каждую строку с японским оригиналом. Абсолютно каждую."
-
-    old "They measured it. Something called zero crossings.{#r}"
-    new "Они это измерили. Что-то под названием «переходы через ноль»."
-
-    old "{size=+14}A week later...{/size}{#r}"
-    new "{size=+14}Неделю спустя...{/size}"
-
+    old "And 365 sprites in the remaster, counting different poses and expressions.{#r}"
+    new "А в ремастере 365 спрайтов, если считать разные позы и выражения лиц."

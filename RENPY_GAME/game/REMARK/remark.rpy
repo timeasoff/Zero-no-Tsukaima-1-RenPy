@@ -116,38 +116,38 @@ label hide_hacker:
     stop sound fadeout 0.5
     return
 
-define audio.keyboard = "remark/sfx/keyboard.mp3"
-define audio.dramatik = "remark/sfx/dramatik.mp3"
-define audio.oh_my = "remark/sfx/oh_my.mp3"
-define audio.wink = "remark/sfx/wink.ogg"
-define audio.glass = "remark/sfx/glass.mp3"
-define audio.blyat = "remark/sfx/blyat.mp3"
-define audio.nu_naher = "remark/sfx/nu_naher.ogg"
-define audio.thats_me = "remark/sfx/thats_me.ogg"
-define audio.win = "remark/sfx/win.mp3"
-define audio.win2 = "remark/sfx/win2.mp3"
-define audio.teeth = "remark/sfx/teeth.mp3"
-define audio.bonk = "remark/sfx/bonk.mp3"
-define audio.nux = "remark/sfx/nux.mp3"
-define audio.oh_shit = "remark/sfx/oh_shit.mp3"
-define audio.suspence = "remark/sfx/suspence.mp3"
-define audio.suspence2 = "remark/sfx/suspence2.mp3"
-define audio.bruh = "remark/sfx/bruh.mp3"
-define audio.ou_eee = "remark/sfx/ou_eee.mp3"
-define audio.danger = "remark/sfx/danger.mp3"
-define audio.huh = "remark/sfx/huh.mp3"
-define audio.epic_sax = "remark/sfx/epic_sax.mp3"
-define audio.wasted = "remark/sfx/wasted.mp3"
-define audio.think = "remark/sfx/think.mp3"
-define audio.hacker = "remark/sfx/hacker.mp3"
-define audio.nostalgy = "remark/sfx/nostalgy.ogg"
-define audio.cheer = "remark/sfx/cheer.mp3"
-define audio.cheer3 = "remark/sfx/cheer3.mp3"
-define audio.cheer0 = "remark/sfx/cheer0.mp3"
-define audio.error = "remark/sfx/error.mp3"
+define audio.keyboard = "REMARK/sfx/keyboard.mp3"
+define audio.dramatik = "REMARK/sfx/dramatik.mp3"
+define audio.oh_my = "REMARK/sfx/oh_my.mp3"
+define audio.wink = "REMARK/sfx/wink.ogg"
+define audio.glass = "REMARK/sfx/glass.mp3"
+define audio.blyat = "REMARK/sfx/blyat.mp3"
+define audio.nu_naher = "REMARK/sfx/nu_naher.ogg"
+define audio.thats_me = "REMARK/sfx/thats_me.ogg"
+define audio.win = "REMARK/sfx/win.mp3"
+define audio.win2 = "REMARK/sfx/win2.mp3"
+define audio.teeth = "REMARK/sfx/teeth.mp3"
+define audio.bonk = "REMARK/sfx/bonk.mp3"
+define audio.nux = "REMARK/sfx/nux.mp3"
+define audio.oh_shit = "REMARK/sfx/oh_shit.mp3"
+define audio.suspence = "REMARK/sfx/suspence.mp3"
+define audio.suspence2 = "REMARK/sfx/suspence2.mp3"
+define audio.bruh = "REMARK/sfx/bruh.mp3"
+define audio.ou_eee = "REMARK/sfx/ou_eee.mp3"
+define audio.danger = "REMARK/sfx/danger.mp3"
+define audio.huh = "REMARK/sfx/huh.mp3"
+define audio.epic_sax = "REMARK/sfx/epic_sax.mp3"
+define audio.wasted = "REMARK/sfx/wasted.mp3"
+define audio.think = "REMARK/sfx/think.mp3"
+define audio.hacker = "REMARK/sfx/hacker.mp3"
+define audio.nostalgy = "REMARK/sfx/nostalgy.ogg"
+define audio.cheer = "REMARK/sfx/cheer.mp3"
+define audio.cheer3 = "REMARK/sfx/cheer3.mp3"
+define audio.cheer0 = "REMARK/sfx/cheer0.mp3"
+define audio.error = "REMARK/sfx/error.mp3"
 
 # free cheers!!!
-define audio.cheer2 = "remark/sfx/cheer2.mp3"
+define audio.cheer2 = "REMARK/sfx/cheer2.mp3"
 
 # ------------------------------------------------------------
 # ПЕРСОНАЖИ
@@ -307,7 +307,7 @@ label remark_menu:
 
             jump remark_resources
 
-        "Translation and sleppless nights{#r}":
+        "Translation and sleepless nights{#r}":
 
             jump remark_translation
 
@@ -319,16 +319,16 @@ label remark_menu:
 
             jump remark_about
 
-        "Translation progress{#r}":
+        "Four months for one chapter{#r}":
 
             jump remark_translation_status
 
-        "What's next?{#r}":
+        "Drawing 365 sprites by hand?{#r}":
 
-            jump remark_future
+            jump remark_sprites
 
-        "The agents finished the job{#r}":
-            jump remark_continuation
+        "The game in numbers{#r}":
+            jump remark_numbers
 
         "✨ Thanks{#r}":
             jump remark_thanks_menu
@@ -630,7 +630,7 @@ label remark_remaster:
 
     tms "After all, there's no need to come up with anything of my own.{#r}"
 
-    play music ou_eee loop
+    play music ou_eee loop fadein 1.0
     show oh_my at Position(xpos=1000, ypos=500)
 
     tms "Everything is already there.{#r}"
@@ -940,7 +940,7 @@ label remark_resources:
     show drawing at Position(xpos=1500, ypos=700)
     show drawing2 at Position(xpos=500, ypos=700)
     play sound thats_me
-    tms "I simply redrew the sprites {a=https://www.youtube.com/watch?v=GluUKYiwFTs}from scratch{/a}.{#r}"
+    tms "I even tried {a=https://www.youtube.com/watch?v=GluUKYiwFTs}redrawing them from scratch{/a}.{#r}"
     
     pause(0.7)
 
@@ -1029,7 +1029,7 @@ label remark_resources:
     play sound oh_shit
     th_tms "And that's when I started to realize the full scale of this...{#r}"
 
-    play music ou_eee loop
+    play music ou_eee loop fadein 1.0
     th_tms "By the way, I only started playing through the game itself as I translated it.{#r}"
     th_tms "I could have just learned Japanese...{#r}"
     th_tms "Fly to Japan...{#r}"
@@ -1218,7 +1218,7 @@ label remark_translation:
 
     tms "I had no idea how huge this game was when I took it on.{#r}"
 
-    play music danger loop
+    play music danger loop fadein 1.0
 
     tms "I spent sleepless nights sitting there.{#r}"
 
@@ -1268,7 +1268,7 @@ label remark_translation:
 # ============================================================
 
 label remark_thanks:
-    play music epic_sax loop
+    play music epic_sax loop fadein 1.0
     $ dissolve_fx("cr5", bg_position="default")
 
     tms "This is something I do for the soul.{#r}"
@@ -1281,7 +1281,7 @@ label remark_thanks:
 
     show alex at Position(xpos=500, ypos=500)  with dissolve
 
-    tms "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a}for helping with the translation!{#r}"
+    tms "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a} for helping with the translation!{#r}"
 
     hide alex with dissolve  
 
@@ -1476,270 +1476,78 @@ label remark_about:
 # ============================================================
 
 label remark_translation_status:
-
+    $ fade_fx("cr1", bg_position="default")
+    tms "I finally put out the first chapter.{#r}"
+    tms "I sat back and thought…{#r}"
+    th_tms "Hang on. How long did that take me?{#r}"
     scene black
-    with dissolve
-
-    centered "{size=+14}TRANSLATION STATUS{/size}{#r}"
-
-    pause(0.5)
-
-    tms "Well, we can't forget about this.{#r}"
-    tms "Let's see how far I've actually managed to get.{#r}"
-    tms "Just a warning.{#r}"
-    tms "Not very far.{#r}"
-
-    pause(0.5)
-
-    centered "{size=+8}Done{/size}{#r}"
-    tms "Prologue"
-    tms "Chapter One: \"Louise of Zero\""
-
-    pause(0.8)
-
-    tms "The rest are waiting their turn.{#r}"
-
-    tms "And when I say 'the first chapter'...{#r}"
-
-    tms "Don't picture five minutes of text.{#r}"
-
-    tms "There are over a thousand voiced lines in there.{#r}"
-
-    tms "And four months of work.{#r}"
-
     play sound glass
-    centered "{size=+14}{color=#ff0000}Four.{/color}{/size}{#r}"
-    centered "{size=+14}{color=#ff0000}Months.{/color}{/size}"
+    centered "{size=+14}Four months.{/size}{#r}"
+    $ fade_fx("cr4", bg_position="default")
+    tms "Four months of doing everything by hand. And that got me through the prologue and ONE chapter.{#r}"
+    th_tms "I made the mistake of counting how many chapters I had left.{#r}"
+    pause 0.5
+    jump remark_continuation
 
-    pause(0.7)
-
-    tms "For one chapter.{#r}"
-
+label remark_continuation:
+    $ fade_fx("cr5", bg_position="default")
+    tms "That's when I found out about AI agents.{#r}"
+    tms "I tried a few Chinese ones. A week later, I had a rough draft of the rest of the game.{#r}"
+    play sound win2
+    th_tms "I was about to celebrate. Then I tried playing it.{#r}"
+    pause 0.5
+    tms "Let's just say the word “rough” was doing a lot of work there.{#r}"
+    $ fade_fx("cr2", bg_position="default")
+    tms "Then Astra 6.3 came out, just in time for the 2027 New Year holidays.{#r}"
+    tms "And they reset the usage limits five times over the holidays.{#r}"
+    th_tms "Guess how I spent my holidays.{#r}"
+    $ fade_fx("cr1", bg_position="default")
+    tms "With Astra's help, I went back through the Japanese script, fixed the translation and got the scenes and voices back in sync.{#r}"
+    tms "And eventually… I could actually play all six routes from start to finish.{#r}"
+    th_tms "So much for getting it all done in a week.{#r}"
     menu:
         "Continue{#r}":
-            jump remark_future
-
+            jump remark_sprites
         "Return to chapter selection{#r}":
             jump remark_menu
 
-# ============================================================
-# ЧТО ДАЛЬШЕ
-# ============================================================
-
-label remark_future:
-
-    $ fade_fx("cr5", bg_position="default")
-
-    tms "Well, the big question.{#r}"
-    tms "What's next?{#r}"
-    tms "Well...{#r}"
-
-    tms "Right now, only a small part of the whole game is ready.{#r}"
-    tms "But it's a start.{#r}"
-    th_tms "As they say, the most important thing is to start...{#r}"
-    tms "There's still the main story ahead.{#r}"
-    tms "Many routes.{#r}"
-    tms "And separate stories.{#r}"
-
-    tms "So this won't be over quickly.{#r}"
-    tms "But after this much work...{#r}"
-
-    pause(0.5)
-
+label remark_sprites:
+    $ fade_fx("cr4", bg_position="default")
+    tms "Remember how I said I tried drawing the sprites myself?{#r}"
+    tms "I got through a dozen or so. Saito, Louise, Derflinger…{#r}"
+    tms "Then I counted how many I'd need.{#r}"
     scene black
     play sound dramatik
-    centered "{size=+14}{color=#ff0000}I decided to take a break.{/color}{/size}{#r}"
-
-    $ fade_fx("cr1", bg_position="default")
-
-    th_tms "Four months for a single chapter is, to put it mildly, a fucking lot.{#r}"
-    tms "I want to take a little break from translating.{#r}"
-    th_tms "And generally take care of some other things in life.{#r}"
-
-    pause(0.5)
-
-    tms "I can't promise that I'll come back to the translation.{#r}"
-    tms "Again, this project has always been driven purely by enthusiasm.{#r}"
-    tms "I don't know how long this break will last.{#r}"
-    tms "And I don't know if I'll ever have enough time and motivation to continue.{#r}"
-
-    $ fade_fx("cr4", bg_position="default")
-
-    tms "Of course, I'd still love to see how the whole story ends.{#r}"
-    tms "And I'd love for fans from all over the world to be able to properly play this game.{#r}"
-
-    pause(0.5)
-
-    tms "So...{#r}"
-    th_tms "We'll see.{#r}"
-    $ fade_fx("cr5", bg_position="default")
-    tms "For now, I'm taking a break from the translation.{#r}"
-
-    tms "I'm leaving the progress here anyway.{#r}"
-    tms "Not as a promise of future updates.{#r}"
-    tms "Just so you can see how far I actually got.{#r}"
-
-    tms "But for now...{#r}"
-    tms "If you find a bug — {a=https://t.me/timeasoff}let me know{/a}.{#r}"
-    tms "If you spot a crappy translation — {a=https://t.me/timeasoff}let me know{/a}.{#r}"
-    tms "If you want to help — even better.{#r}"
-    th_tms "You don't need any particular skills to help.{#r}"
-
-    th_tms "In any case, if something is unclear, I'll explain and help.{#r}"
-    th_tms "{a=https://t.me/timeasoff}Write here{/a}{#r}"
-
-    tms "If you just played the game and enjoyed it...{#r}"
-
-    tms "Thank you too.{#r}"
-
-    pause(0.7)
-
-    tms "And now...{#r}"
-
-    tms "Get back to the game.{#r}"
-
-    tms "I've already gotten ahead of myself here.{#r}"
-
-    jump remark_return
-
-
-# ============================================================
-# ПРОДОЛЖЕНИЕ — КАК АГЕНТЫ ДОЖАЛИ ПЕРЕВОД
-# ============================================================
-
-label remark_continuation:
-
-    $ fade_fx("cr1", bg_position="default")
-
-    tms "So, where was I?{#r}"
-
-    tms "Oh, right. Two chapters. Four months. By hand.{#r}"
-
-    th_tms "The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}"
-
-    tms "And then I thought — what if I don't do the rest myself?{#r}"
-
-    call show_hacker from _call_show_hacker_cont
-
-    tms "I called in the agents.{#r}"
-
-    th_tms "Programs that can read, write and check text. A whole crowd of them.{#r}"
-
-    tms "One reads the original Japanese.{#r}"
-
-    tms "Another writes English.{#r}"
-
-    tms "A third makes Russian.{#r}"
-
-    tms "And a fourth just sits there and argues with the others.{#r}"
-
-    th_tms "An auditor. Its job is to say 'no, that's not what was said'.{#r}"
-
-    tms "They argued. A lot.{#r}"
-
-    tms "One says 'she smiled', another says 'she forced a smile'.{#r}"
-
-    tms "For a normal person it's the same thing.{#r}"
-
-    tms "For an agent it's a whole investigation.{#r}"
-
-    th_tms "They check every line against the Japanese source. Every single one.{#r}"
-
-    tms "I didn't sleep. Well, they didn't sleep.{#r}"
-
-    tms "I just watched the logs scroll by.{#r}"
-
-    scene black
-    centered "{size=+14}A week later...{/size}{#r}"
-
-    $ fade_fx("cr4", bg_position="default")
-
-    tms "Twenty-nine chapters.{#r}"
-
-    tms "All of them. Translated, checked, re-checked and checked again.{#r}"
-
-    tms "Seventeen thousand five hundred lines.{#r}"
-
-    th_tms "Dialogue, choices, thoughts, menus. Everything the player can read.{#r}"
-
-    tms "A person would need years.{#r}"
-
-    tms "The agents needed a week.{#r}"
-
-    "＼(＾▽＾)／"
-
-    play sound win2
-
-    pause(0.6)
-
-    tms "But that's not even the funniest part.{#r}"
-
+    centered "{size=+14}365 sprites.{/size}{#r}"
     $ fade_fx("cr2", bg_position="default")
-
-    tms "The audio.{#r}"
-
-    th_tms "Sixteen thousand voice clips pulled out of the PS2 archive.{#r}"
-
-    tms "I decoded them with an old utility from two thousand two.{#r}"
-
-    tms "And most of it worked.{#r}"
-
-    tms "But the short lines...{#r}"
-
-    tms "'Eh?' 'Hmm?' 'Ah?'{#r}"
-
-    tms "They came out sounding like a bag of gravel.{#r}"
-
-    th_tms "A stuttering, hissing mess instead of a human voice.{#r}"
-
-    call show_hacker from _call_show_hacker_cont2
-
-    tms "I spent evenings on it.{#r}"
-
-    tms "Tried one decoder. Tried another.{#r}"
-
-    tms "Then the agents found a different one — straight from ffmpeg.{#r}"
-
-    th_tms "It knows the old PlayStation audio format. The very same one the game used.{#r}"
-
-    tms "Two hundred and twenty-five broken clips.{#r}"
-
-    tms "Fixed. All of them.{#r}"
-
-    tms "'Eh?' now actually sounds like 'eh?'.{#r}"
-
-    th_tms "Can't hear the difference? Lucky you. The agents can.{#r}"
-
-    tms "They measured it. Something called zero crossings.{#r}"
-
-    th_tms "A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}"
-
-    tms "Machines are weird.{#r}"
-
-    tms "But they work.{#r}"
-
-    call hide_hacker from _call_hide_hacker_cont
-
+    th_tms "One a day. There goes another year.{#r}"
+    tms "So I tried everything from running them through an upscaler to having AI redraw the whole thing.{#r}"
+    tms "Some went through Real-ESRGAN. I did another batch with Grok while it still let me work on images for free.{#r}"
+    th_tms "Yes, I'm broke.{#r}"
     $ fade_fx("cr5", bg_position="default")
+    tms "I still haven't found an upscaler that gets every sprite right. I did the best I could.{#r}"
+    tms "If you'd rather see the original PS2 art, you can switch to it in Preferences.{#r}"
+    jump remark_future
 
-    tms "So here we are.{#r}"
-
-    tms "The whole game. In three languages. With working voices.{#r}"
-
-    tms "And a story about how four months of work turned into one week.{#r}"
-
-    th_tms "Not bad for a bunch of text-hungry programs.{#r}"
-
-    tms "Thanks, agents.{#r}"
-
-    pause(0.7)
-
+label remark_future:
+    $ fade_fx("cr1", bg_position="default")
+    tms "It took a hell of a long time to get here.{#r}"
+    tms "I hope you enjoyed playing it.{#r}"
+    tms "If you spot a bug or a line that sounds off, please {a=https://t.me/timeasoff}let me know{/a}.{#r}"
+    tms "And if you'd like to {a=https://t.me/timeasoff_support}support me on Telegram{/a}, I'd really appreciate it.{#r}"
+    tms "Thanks for sticking with me all the way to the end.{#r}"
     jump remark_return
 
-
-# ============================================================
-# ВОЗВРАТ К МЕНЮ
-# ============================================================
+label remark_numbers:
+    scene black
+    centered "{size=+10}The game in numbers{/size}{#r}"
+    $ fade_fx("cr5", bg_position="default")
+    tms "Counting the prologue, that's 29 chapters, plus the extra scenes. Six story routes.{#r}"
+    tms "The PS2 script has 17,282 lines of dialogue and narration. 15,730 of them are voiced.{#r}"
+    tms "There are 346 story decisions with 1,031 options between them.{#r}"
+    tms "That's before you count the 80 map destinations and 40 date options across the game.{#r}"
+    tms "And 365 sprites in the remaster, counting different poses and expressions.{#r}"
+    jump remark_return
 
 label remark_return:
 

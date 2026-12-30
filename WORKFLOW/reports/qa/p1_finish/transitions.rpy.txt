@@ -1,0 +1,48 @@
+label qa_kitchen8:
+    call ch10_1463
+    "After kitchen."
+    return
+testsuite focus8:
+    testcase testmix:
+        run Language(None)
+        skip until screen "main_menu" timeout 30.0
+        $ _preferences.skip_unseen = True
+        run Start("ch1_8")
+        skip until screen "sprite_choice_screen" timeout 45.0
+        pause 1.4
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t3)
+        run Jump("l_room_ch1_8")
+        pause 2.5
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t10)
+        run Jump("sp91_scene_1703")
+        skip until "Hey, Saito?" timeout 20.0
+        pause 1.5
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t3)
+        run Jump("qa_kitchen8")
+        pause 2.5
+        assert eval (renpy.music.get_playing(channel="se1") == store.audio.sfx_0044)
+        skip until "After kitchen." timeout 35.0
+        pause 1.3
+        assert eval (renpy.music.get_playing(channel="se1") is None)
+        run Jump("ch5_8_kirche_play")
+        skip until "……… …… …" timeout 40.0
+        pause 1.1
+        assert eval (renpy.music.get_playing(channel="music") is None)
+        assert eval (store._fx_bg_name == "black" or renpy.showing("black"))
+        advance until "That was quite a passionate performance" timeout 10.0
+        pause 1.1
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t18)
+        run Jump("ch5_8_tabitha_play")
+        skip until "……… …… …" timeout 40.0
+        pause 1.1
+        assert eval (renpy.music.get_playing(channel="music") is None)
+        advance until "You looked like a real princess" timeout 10.0
+        pause 1.1
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t18)
+        run Jump("ch16_1_scene_660")
+        skip until "……… …… …" timeout 40.0
+        pause 1.1
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t12)
+        advance until "Hehe. Time to take matters" timeout 10.0
+        pause 1.1
+        assert eval (renpy.music.get_playing(channel="music") == store.audio.t12)

@@ -576,6 +576,24 @@
           "note": "DEFERRED by user: 53 missing assets",
           "evidence": [],
           "manual": "REMARK"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "P1 audio and REMARK",
+          "status": "done",
+          "created": "2026-12-30 17:38:29",
+          "started": null,
+          "finished": "2026-12-30 17:38:34",
+          "session": null,
+          "note": "P1 audio and recovered REMARK passed",
+          "evidence": [
+            "WORKFLOW/reports/qa/p1_finish/README.md"
+          ],
+          "manual": "P1 audio and restored REMARK"
         }
       ]
     }

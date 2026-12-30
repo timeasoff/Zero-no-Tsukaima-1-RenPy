@@ -496,7 +496,7 @@ label ch24_1_scene_899:
     call ps2_movie_1 from _call_movie_1_899
     # [BGM      bgm      play=+4]
     # [BG       stage    image=+88, level=200]
-    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=1.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9216]
     voice "ch24_s_031"

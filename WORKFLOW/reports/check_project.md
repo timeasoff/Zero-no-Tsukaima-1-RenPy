@@ -8,9 +8,9 @@
 
 - нет
 
-## WARNING (381)
+## WARNING (383)
 
-- W5 464 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 401 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12630: A theater troupe, a theater troupe.
@@ -102,6 +102,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:289: No characters unlocked yet
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:216: Open accessibility menu.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:370: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:69: Prologue
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:471: Quantity
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:78: Quick saves
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:389: Recovers HP of 1 ally
@@ -186,7 +187,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45803: ………{#sp91_s1705_015}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:33184: ………………
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42904: ………。……。…。
-- W5 464 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W5 401 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12626: A theater troupe, a theater troupe.
@@ -278,6 +279,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:291: No characters unlocked yet
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:209: Open accessibility menu.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:373: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:69: Prologue
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:475: Quantity
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:71: Quick saves
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:399: Recovers HP of 1 ally
@@ -399,5 +401,5 @@
 - voices: refs=15812 ogg=15835 missing=0
 - I1 ch11: strings=451 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1603 rpy=269 strings(strict=17791) tl_old=japanese:18343,russian:18370
+- labels=1605 rpy=269 strings(strict=17791) tl_old=japanese:18343,russian:18370
 

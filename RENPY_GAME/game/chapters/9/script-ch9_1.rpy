@@ -435,7 +435,7 @@ label ch9_scene_430:
     call ps2_movie_1 from _call_movie_1_430
 
     # [BG stage image=+88 → sky] [TRANS trans("crossfade", 1000)]
-    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
+    $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t3", music_fadein=1.0)
     # サイト：えっ、自立するってどういうことだよ？  [voice 9304]
     voice "ch9_s_035"
     s "Huh? What do you mean by 'become independent'? {#ch9_s_040}"

@@ -123,7 +123,7 @@ label ch16_1_scene_660:
     # [SPRITE   lay5     hide]
     # [SPRITE   lay6     hide]
     # [BG       stage    image=+90, level=200]
-    $ fade_fx("sky_night", type="cg", stop_music=True)
+    $ fade_fx("sky_night", type="cg", stop_music=True, new_music="t12")
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+13]
@@ -132,7 +132,7 @@ label ch16_1_scene_660:
     th "……… …… …{#dupmerge_0023}"
     # [BG       stage    hide]
     # [BG       stage    image=+16, level=200]
-    $ fade_fx("hallway_night", new_music="t12")
+    $ fade_fx("hallway_night")
     # [TRANS trans("crossfade", 1000)]
     # [SPRITE   lay6     image=+698, level=160, dir=1C]
     # キュルケ：（うふふ。
@@ -496,7 +496,7 @@ label ch16_1_scene_665:
     # [BGM      bgm      play=+4]
 
     # [BG       stage    image=+89, level=200]
-    $ dissolve_fx("sky_evening", duration=1.0, type="cg", new_music="t3", music_fadein=0.0)
+    $ dissolve_fx("sky_evening", duration=1.0, type="cg", new_music="t3", music_fadein=1.0)
     # [TRANS trans("crossfade", 1000)]
     # サイト：えっ、自立するってどういうことだよ？  [voice 9272]
     voice "ch16_s_017"

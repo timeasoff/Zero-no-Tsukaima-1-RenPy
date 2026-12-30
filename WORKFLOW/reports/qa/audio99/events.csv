@@ -1,0 +1,100 @@
+﻿chapter,scene,line,channel,target,isJump,renpy,investigation,classification,disposition
+02,52,2324,bgm,stop,False,script-ch1_8.rpy:115; script-ch1_8.rpy:505,"Map exit stop. moveInit 49 (t3), moveItem directly to 1250 (t10). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+03,101,1675,bgm,t18,True,script-ch2_4.rpy:142; script-ch2_4b.rpy:8,"isJump-only track, no incoming direct edge. moveInit 100 (t3), moveItem directly to 1256 (t5). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+03,102,1694,bgm,t18,True,script-ch2_4.rpy:142; script-ch2_4b.rpy:186,"isJump-only track, no incoming direct edge. moveInit 100 (t3), moveItem directly to 1261 (t6). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+03,103,1713,bgm,t18,True,script-ch2_4.rpy:142; script-ch2_4c.rpy:9,"isJump-only track, no incoming direct edge. moveInit 100 (t3), moveItem directly to 1266 (t7). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+03,104,1732,bgm,t18,True,script-ch2_4.rpy:142; script-ch2_4c.rpy:171,"isJump-only track, no incoming direct edge. moveInit 100 (t3), moveItem directly to 1271 (t8). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+03,105,1751,bgm,t18,True,script-ch2_4.rpy:142; script-ch2_4c.rpy:354,"isJump-only track, no incoming direct edge. moveInit 100 (t3), moveItem directly to 1276 (t10). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,158,777,bgm,t18,True,script-ch3_2.rpy:549; script-ch3_3.rpy:15,"isJump-only track, no incoming direct edge. moveInit 157 (t3), moveItem directly to 1297 (t5). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,159,796,bgm,t18,True,script-ch3_2.rpy:549; script-ch3_3.rpy:168,"isJump-only track, no incoming direct edge. moveInit 157 (t3), moveItem directly to 1302 (t6). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,160,815,bgm,t18,True,script-ch3_2.rpy:549; script-ch3_3.rpy:336,"isJump-only track, no incoming direct edge. moveInit 157 (t3), moveItem directly to 1307 (t7). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,161,834,bgm,t18,True,script-ch3_2.rpy:549; script-ch3_3.rpy:593,"isJump-only track, no incoming direct edge. moveInit 157 (t3), moveItem directly to 1312 (t8). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,162,853,bgm,t18,True,script-ch3_2.rpy:549; script-ch3_3.rpy:737,"isJump-only track, no incoming direct edge. moveInit 157 (t3), moveItem directly to 1317 (t10). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,179,1580,bgm,t18,True,script-ch3_5.rpy:516; script-ch3_5.rpy:527,"isJump-only track, no incoming direct edge. moveInit 178 (t3), moveItem directly to 1322 (t10). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,180,1599,bgm,t18,True,script-ch3_5.rpy:516; script-ch3_5.rpy:720,"isJump-only track, no incoming direct edge. moveInit 178 (t3), moveItem directly to 1327 (t18). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,181,1618,bgm,t18,True,script-ch3_5.rpy:516; script-ch3_5.rpy:848,"isJump-only track, no incoming direct edge. moveInit 178 (t3), moveItem directly to 1332 (t18). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+04,182,1637,bgm,t18,True,script-ch3_5.rpy:516; script-ch3_5.rpy:1004,"isJump-only track, no incoming direct edge. moveInit 178 (t3), moveItem directly to 1337 (t18). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,226,561,bgm,t18,True,script-ch4_2.rpy:316; script-ch4_2.rpy:331,"isJump-only track, no incoming direct edge. moveInit 225 (t3), moveItem directly to 1342 (t5). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,227,580,bgm,t18,True,script-ch4_2.rpy:316; script-ch4_2b.rpy:28,"isJump-only track, no incoming direct edge. moveInit 225 (t3), moveItem directly to 1347 (t6). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,228,599,bgm,t18,True,script-ch4_2.rpy:316; script-ch4_2b.rpy:222,"isJump-only track, no incoming direct edge. moveInit 225 (t3), moveItem directly to 1352 (t7). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,229,618,bgm,t18,True,script-ch4_2.rpy:316; script-ch4_2b.rpy:405,"isJump-only track, no incoming direct edge. moveInit 225 (t3), moveItem directly to 1357 (t8). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,230,637,bgm,t18,True,script-ch4_2.rpy:316; script-ch4_2b.rpy:630,"isJump-only track, no incoming direct edge. moveInit 225 (t3), moveItem directly to 1362 (t10). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,252,1544,bgm,t30,True,script-ch4_4.rpy:364; script-ch4_4.rpy:377,"isJump-only track, no incoming direct edge. moveInit 251 (t3), moveItem directly to 1367 (t10). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,253,1563,bgm,t30,True,script-ch4_4.rpy:364; script-ch4_4.rpy:682,"isJump-only track, no incoming direct edge. moveInit 251 (t3), moveItem directly to 1372 (t5). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,254,1582,bgm,t30,True,script-ch4_4.rpy:364; script-ch4_4.rpy:911,"isJump-only track, no incoming direct edge. moveInit 251 (t3), moveItem directly to 1377 (t6). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,255,1601,bgm,t30,True,script-ch4_4.rpy:364; script-ch4_4.rpy:1142,"isJump-only track, no incoming direct edge. moveInit 251 (t3), moveItem directly to 1382 (t30). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+05,1063,2538,bgm,t11,True,"script-ch3_8.rpy:564,645,687,723",No incoming PS2 reference. 1059 plays t11. 1060/61/62 already stop SE1 and BGM before 219.,PASS,PRESERVED - FUNCTIONAL
+06,309,1493,bgm,t29,True,"script-ch5_3.rpy:640,670,703,1000,1009",isJump t29. All three direct branches bypass 309 to 310. Standalone 309 also plays t29 and stops it.,PASS,PRESERVED - FUNCTIONAL
+06,315,1670,bgm,t27,True,script-ch5_4.rpy:23; script-ch5_4.rpy:60,"isJump-only track, no incoming direct edge. moveInit 314 (t3), moveItem directly to 1383 (t6). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,316,1689,bgm,t27,True,script-ch5_4.rpy:23; script-ch5_4.rpy:279,"isJump-only track, no incoming direct edge. moveInit 314 (t3), moveItem directly to 1388 (t8). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,317,1708,bgm,t27,True,script-ch5_4.rpy:23; script-ch5_4.rpy:457,"isJump-only track, no incoming direct edge. moveInit 314 (t3), moveItem directly to 1393 (t9). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,318,1727,bgm,t27,True,script-ch5_4.rpy:23; script-ch5_4.rpy:736,"isJump-only track, no incoming direct edge. moveInit 314 (t3), moveItem directly to 1398 (t7). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,319,1746,bgm,t27,True,script-ch5_4.rpy:23; script-ch5_4.rpy:935,"isJump-only track, no incoming direct edge. moveInit 314 (t3), moveItem directly to 1403 (t18). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,336,2270,bgm,t30,True,script-ch5_6.rpy:94; script-ch5_6.rpy:116,"isJump-only track, no incoming direct edge. moveInit 335 (t3), moveItem directly to 1408 (t7). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,337,2289,bgm,t30,True,script-ch5_6.rpy:94; script-ch5_6.rpy:348,"isJump-only track, no incoming direct edge. moveInit 335 (t3), moveItem directly to 1413 (t5). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,338,2308,bgm,t30,True,script-ch5_6.rpy:94; script-ch5_6.rpy:600,"isJump-only track, no incoming direct edge. moveInit 335 (t3), moveItem directly to 1418 (t6). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,339,2327,bgm,t30,True,script-ch5_6.rpy:94; script-ch5_6.rpy:806,"isJump-only track, no incoming direct edge. moveInit 335 (t3), moveItem directly to 1423 (t9). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+06,340,2346,bgm,t30,True,script-ch5_6.rpy:94; script-ch5_6.rpy:1129,"isJump-only track, no incoming direct edge. moveInit 335 (t3), moveItem directly to 1428 (t30). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+07,356,572,bgm,t18,True,script-ch6_1.rpy:639; script-ch6_1.rpy:649,"isJump-only track, no incoming direct edge. moveInit 355 (t3), moveItem directly to 1429 (t9). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+07,357,591,bgm,t18,True,script-ch6_1.rpy:639; script-ch6_1.rpy:799,"isJump-only track, no incoming direct edge. moveInit 355 (t3), moveItem directly to 1434 (t9). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+07,358,610,bgm,t18,True,script-ch6_1.rpy:639; script-ch6_1.rpy:924,"isJump-only track, no incoming direct edge. moveInit 355 (t3), moveItem directly to 1439 (t9). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+07,359,629,bgm,t18,True,script-ch6_1.rpy:639; script-ch6_1.rpy:1060,"isJump-only track, no incoming direct edge. moveInit 355 (t3), moveItem directly to 1444 (t9). _prepare_bgm stops t3.",PASS,PRESERVED - FUNCTIONAL
+91,1703,84,bgm,stop,False,sp91.rpy:117,1000 ms stop and t3 play. restart_music=True forces _prepare_bgm stop even if t3 already plays.,PASS,PRESERVED - FUNCTIONAL
+91,1704,105,bgm,stop,False,sp91.rpy:159,1000 ms stop and t3 play. restart_music=True forces _prepare_bgm stop even if t3 already plays.,PASS,PRESERVED - FUNCTIONAL
+91,1706,161,bgm,stop,False,sp91.rpy:273,1000 ms stop and t3 play. restart_music=True forces _prepare_bgm stop even if t3 already plays.,PASS,PRESERVED - FUNCTIONAL
+91,1714,406,bgm,stop,False,sp91.rpy:713,1000 ms stop and t3 play. restart_music=True forces _prepare_bgm stop even if t3 already plays.,PASS,PRESERVED - FUNCTIONAL
+02,10,242,se1,stop,False,script-ch1_1.rpy:250,Unconditional reset at 6. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,28,1062,se1,stop,False,script-ch1_4.rpy:90,Unconditional reset at 28. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,60,2625,se1,stop,False,script-ch1_9.rpy:365,Unconditional reset at 54. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1013,2943,se1,stop,False,script-ch1_10.rpy:187,Unconditional reset at 1009. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1018,3066,se1,stop,False,script-ch1_10.rpy:349,Unconditional reset at 1014. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1023,3277,se1,stop,False,script-ch1_10.rpy:454,Unconditional reset at 1019. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1028,3462,se1,stop,False,script-ch1_10.rpy:812,Unconditional reset at 1024. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1033,3623,se1,stop,False,script-ch1_10.rpy:966,Unconditional reset at 1029. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1233,3886,se1,stop,False,script-ch1_3.rpy:329,Unconditional reset at 1229. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1238,4009,se1,stop,False,script-ch1_3.rpy:471,Unconditional reset at 1234. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1244,4158,se1,stop,False,script-ch1_8.rpy:296,Unconditional reset at 1240. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1249,4331,se1,stop,False,script-ch1_8.rpy:498,Unconditional reset at 1245. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+02,1254,4537,se1,stop,False,script-ch1_8.rpy:749,Unconditional reset at 1250. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,114,2237,se1,stop,False,script-ch2_4.rpy:625,Unconditional reset at 106. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,129,2833,se1,stop,False,script-ch2_6.rpy:105,Unconditional reset at 125. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1038,3240,se1,stop,False,script-ch2_7.rpy:20,Unconditional reset at 1034. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1043,3427,se1,stop,False,script-ch2_7.rpy:214,Unconditional reset at 1039. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1058,3983,se1,stop,False,script-ch2_8.rpy:379,Unconditional reset at 1054. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1260,4120,se1,stop,False,script-ch2_4b.rpy:178,Unconditional reset at 1256. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1270,4398,se1,stop,False,script-ch2_4c.rpy:163,Unconditional reset at 1266. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1275,4531,se1,stop,False,script-ch2_4c.rpy:346,Unconditional reset at 1271. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1280,4637,se1,stop,False,script-ch2_4c.rpy:489,Unconditional reset at 1276. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1285,4735,se1,stop,False,script-ch2_5b.rpy:131,Unconditional reset at 1281. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1290,4884,se1,stop,False,script-ch2_5b.rpy:329,Unconditional reset at 1286. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1295,5031,se1,stop,False,script-ch2_5b.rpy:524,Unconditional reset at 1291. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+03,1296,5053,se1,stop,False,script-ch2_5b.rpy:545,Unconditional reset at 1296. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,163,956,se1,stop,False,script-ch3_4.rpy:142,Unconditional reset at 163. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,1301,3532,se1,stop,False,script-ch3_3.rpy:157,Unconditional reset at 1297. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,1306,3653,se1,stop,False,script-ch3_3.rpy:325,Unconditional reset at 1302. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,1311,3787,se1,stop,False,script-ch3_3.rpy:580,Unconditional reset at 1307. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,1316,3887,se1,stop,False,script-ch3_3.rpy:721,Unconditional reset at 1312. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,1321,4006,se1,stop,False,script-ch3_3.rpy:920,Unconditional reset at 1317. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,1331,4224,se1,stop,False,script-ch3_5.rpy:836,Unconditional reset at 1327. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+04,1336,4329,se1,stop,False,script-ch3_5.rpy:992,Unconditional reset at 1332. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+05,1063,2541,se1,stop,False,"script-ch3_8.rpy:564,642,684,720",No incoming PS2 reference. 1059 plays t11. 1060/61/62 already stop SE1 and BGM before 219.,PASS,PRESERVED - FUNCTIONAL
+05,1088,2690,se1,stop,False,script-ch4_6.rpy:897,Unconditional reset at 1084. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+05,1093,2842,se1,stop,False,script-ch4_6.rpy:1176,Unconditional reset at 1089. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+05,1098,2992,se1,stop,False,script-ch4_6.rpy:1457,Unconditional reset at 1094. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+06,1108,2596,se1,stop,False,script-ch5_11.rpy:475,Unconditional reset at 1104. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+06,1113,2718,se1,stop,False,script-ch5_11.rpy:528,Unconditional reset at 1109. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+06,1118,2850,se1,stop,False,script-ch5_11.rpy:581,Unconditional reset at 1114. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+06,1123,2995,se1,stop,False,script-ch5_11.rpy:167,Unconditional reset at 1119. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+06,1128,3137,se1,stop,False,script-ch5_11.rpy:289,Unconditional reset at 1124. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+06,1133,3286,se1,stop,False,script-ch5_11.rpy:410,Unconditional reset at 1129. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+07,1438,1507,se1,stop,False,script-ch6_1.rpy:915,Unconditional reset at 1434. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+07,1443,1616,se1,stop,False,script-ch6_1.rpy:1051,Unconditional reset at 1439. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+11,455,854,se1,stop,False,script-ch10_2.rpy:281,Unconditional reset at 451. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+11,1178,1346,se1,stop,False,script-ch10_3.rpy:1039,Unconditional reset at 1174. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+11,1453,1454,se1,stop,False,script-ch10_3.rpy:222,Unconditional reset at 1449. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+11,1458,1592,se1,stop,False,script-ch10_3.rpy:314,Unconditional reset at 1454. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+11,1468,1857,se1,stop,False,script-ch10_3.rpy:806,Unconditional reset at 1464. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+12,1901,2284,se1,stop,False,script-ch11_extra.rpy:604,Unconditional reset at 1900. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+12,1902,2302,se1,stop,False,script-ch11_extra.rpy:615,Unconditional reset at 1900. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+90,1608,2104,se1,stop,False,sp90.rpy:3851,Unconditional reset at 1541. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL
+91,1860,3599,se1,stop,False,sp91.rpy:6537,Unconditional reset at 1716. No intervening SE1 play. Port voice anchor outside all active loops.,PASS,PRESERVED - FUNCTIONAL

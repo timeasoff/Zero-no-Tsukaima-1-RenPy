@@ -83,9 +83,6 @@ translate japanese strings:
     old "{size=+14}A REMARK from TIMEASOFF{/size}"
     new "{size=+14}TIMEASOFFからのリマーク{/size}"
 
-    old "{size=-2}A small bonus chapter about how it was all created{/size}"
-    new "{size=-2}これがどのように作られたのかを語る小さなボーナス章{/size}"
-
     old "It all started pretty ordinarily.{#r}"
     new "すべては、ごくありふれたところから始まった。"
 
@@ -596,9 +593,6 @@ translate japanese strings:
     old "I fixed some of them by hand.{#r}"
     new "いくつかは手作業で修正した。"
 
-    old "I simply redrew the sprites {a=https://www.youtube.com/watch?v=GluUKYiwFTs}from scratch{/a}.{#r}"
-    new "スプライトを{a=https://www.youtube.com/watch?v=GluUKYiwFTs}一から{/a}描き直しただけだ。"
-
     old "Next in line was the audio.{#r}"
     new "次は音声だった。"
 
@@ -902,7 +896,7 @@ translate japanese strings:
     old "Especially since I had help.{#r}"
     new "何より、手伝ってくれた人たちもいた。"
 
-    old "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a}for helping with the translation!{#r}"
+    old "Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a} for helping with the translation!{#r}"
     new "翻訳を手伝ってくれた{a=https://t.me/Alex_Hrst}Alexander{/a}に感謝！"
 
     old "Thanks to our {a=https://t.me/Infected_Dreamer}elephant-Konstantin{/a} and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for staying active even after all these years!{#r}"
@@ -1076,171 +1070,6 @@ translate japanese strings:
     old "And because someone had to do it.{#r}"
     new "そして、誰かがやらなければならなかったから。"
 
-    old "{size=+14}TRANSLATION STATUS{/size}{#r}"
-    new "{size=+14}翻訳進捗状況{/size}"
-
-    old "Well, we can't forget about this.{#r}"
-    new "さて、これも忘れるわけにはいかない。"
-
-    old "Let's see how far I've actually managed to get.{#r}"
-    new "実際にどこまで進んだのか、見てみよう。"
-
-    old "Just a warning.{#r}"
-    new "先に言っておくと。"
-
-    old "Not very far.{#r}"
-    new "あまり進んでいない。"
-
-    old "Back{#r}"
-    new "戻る"
-
-    old "{size=+8}Done{/size}{#r}"
-    new "{size=+8}完了{/size}"
-
-    old "The rest are waiting their turn.{#r}"
-    new "残りは順番待ちだ。"
-
-    old "And when I say 'the first chapter'...{#r}"
-    new "それに「第一章」と言っても……"
-
-    old "Don't picture five minutes of text.{#r}"
-    new "5分くらいのテキストを想像しないでほしい。"
-
-    old "There are over a thousand voiced lines in there.{#r}"
-    new "そこには1000以上のボイス付きのセリフがある。"
-
-    old "And four months of work.{#r}"
-    new "そして4か月分の作業だ。"
-
-    old "{size=+14}{color=#ff0000}Four.{/color}{/size}{#r}"
-    new "{size=+14}{color=#ff0000}4か月。{/color}{/size}"
-
-    old "{size=+14}{color=#ff0000}Months.{/color}{/size}"
-    new "{size=+14}{color=#ff0000}4か月。{/color}{/size}"
-
-    old "For one chapter.{#r}"
-    new "たった一章のために。"
-
-    old "And now let's take a look at the rest.{#r}"
-    new "さて、残りも見てみよう。"
-
-    old "Well, the big question.{#r}"
-    new "さて、ここで大きな問題だ。"
-
-    old "What's next?{#r}"
-    new "これからどうする？"
-
-    old "Well...{#r}"
-    new "それで……"
-
-    old "Right now, only a small part of the whole game is ready.{#r}"
-    new "今のところ、ゲーム全体のほんの一部しか完成していない。"
-
-    old "But it's a start.{#r}"
-    new "でも、始まりはできた。"
-
-    old "As they say, the most important thing is to start...{#r}"
-    new "よく言うように、一番大事なのは始めることだ……"
-
-    old "There's still the main story ahead.{#r}"
-    new "この先にはまだ本編が待っている。"
-
-    old "Many routes.{#r}"
-    new "たくさんのルート。"
-
-    old "And separate stories.{#r}"
-    new "そして個別のストーリー。"
-
-    old "So this won't be over quickly.{#r}"
-    new "だから、そう簡単には終わらない。"
-
-    old "But after this much work...{#r}"
-    new "でも、これだけの作業をしたあと……"
-
-    old "{size=+14}{color=#ff0000}I decided to take a break.{/color}{/size}{#r}"
-    new "{size=+14}{color=#ff0000}少し休むことにした。{/color}{/size}"
-
-    old "Four months for a single chapter is, to put it mildly, a fucking lot.{#r}"
-    new "一章に4か月というのは、控えめに言っても、クソほど長い。"
-
-    old "I want to take a little break from translating.{#r}"
-    new "少し翻訳から離れて休みたい。"
-
-    old "And generally take care of some other things in life.{#r}"
-    new "それに、人生のほかのことにも少し時間を使いたい。"
-
-    old "I can't promise that I'll come back to the translation.{#r}"
-    new "翻訳に戻るとは約束できない。"
-
-    old "Again, this project has always been driven purely by enthusiasm.{#r}"
-    new "繰り返しになるけど、このプロジェクトはずっと純粋な情熱だけで続けてきた。"
-
-    old "I don't know how long this break will last.{#r}"
-    new "この休みがどれくらい続くのかは分からない。"
-
-    old "And I don't know if I'll ever have enough time and motivation to continue.{#r}"
-    new "そして、いつか続けるための時間とモチベーションが十分に持てるかも分からない。"
-
-    old "Of course, I'd still love to see how the whole story ends.{#r}"
-    new "もちろん、最後までこの物語を見届けたいとは思っている。"
-
-    old "And I'd love for fans from all over the world to be able to properly play this game.{#r}"
-    new "そして世界中のファンに、このゲームをちゃんと遊んでもらえたら嬉しい。"
-
-    old "So...{#r}"
-    new "だから……"
-
-    old "We'll see.{#r}"
-    new "まあ、どうなるかは分からない。"
-
-    old "For now, I'm taking a break from the translation.{#r}"
-    new "とりあえず、今は翻訳を休む。"
-
-    old "I'm leaving the progress here anyway.{#r}"
-    new "それでも、進捗はここに残しておく。"
-
-    old "Not as a promise of future updates.{#r}"
-    new "今後の更新を約束するためじゃない。"
-
-    old "Just so you can see how far I actually got.{#r}"
-    new "自分が実際にどこまで進めたのか、みんなに見てもらうためだ。"
-
-    old "But for now...{#r}"
-    new "でも今は……"
-
-    old "If you find a bug — {a=https://t.me/timeasoff}let me know{/a}.{#r}"
-    new "バグを見つけたら――{a=https://t.me/timeasoff}教えて{/a}ほしい。"
-
-    old "If you spot a crappy translation — {a=https://t.me/timeasoff}let me know{/a}.{#r}"
-    new "ひどい翻訳を見つけたら――{a=https://t.me/timeasoff}教えて{/a}ほしい。"
-
-    old "If you want to help — even better.{#r}"
-    new "手伝いたいという人がいれば――それならなおさら嬉しい。"
-
-    old "{a=https://t.me/timeasoff}Write here{/a}{#r}"
-    new "{a=https://t.me/timeasoff}ここに書いて{/a}"
-
-    old "You don't need any particular skills to help.{#r}"
-    new "手伝うのに特別なスキルは必要ない。"
-
-    old "In any case, if something is unclear, I'll explain and help.{#r}"
-    new "とにかく、分からないことがあれば、説明して手伝う。"
-
-    old "If you just played the game and enjoyed it...{#r}"
-    new "ただゲームを遊んで、楽しんでくれたのなら……"
-
-    old "Thank you too.{#r}"
-    new "それだけでもありがとう。"
-
-    old "And now...{#r}"
-    new "そして今……"
-
-    old "Get back to the game.{#r}"
-    new "ゲームに戻ろう。"
-
-    old "I've already gotten ahead of myself here.{#r}"
-    new "ここでちょっと先の話までしすぎた。"
-
     old "{size=-2}A short bonus chapter about how all of this was created{/size}{#r}"
     new "{size=-2}これがどのように作られたのかを語る短いおまけの章{/size}"
 
@@ -1253,17 +1082,11 @@ translate japanese strings:
     old "How I extracted the resources from the PS2{#r}"
     new "PS2から素材を取り出した方法"
 
-    old "Translation and sleppless nights{#r}"
-    new "翻訳と眠れない夜"
-
     old "The Japanese really went all out{#r}"
     new "日本人は本当にこだわっていた"
 
     old "A little about me{#r}"
     new "少しだけ自分について"
-
-    old "Translation progress{#r}"
-    new "翻訳の進捗"
 
     old "✨ Thanks{#r}"
     new "✨ 感謝"
@@ -1288,165 +1111,129 @@ translate japanese strings:
 
 translate japanese strings:
 
-    old "So, where was I?{#r}"
-    new "えーと、どこまで話したっけ？"
 
-    old "Oh, right. Two chapters. Four months. By hand.{#r}"
-    new "あ、そうだ。二章。四ヶ月。手作業でね。"
+    old "Translation and sleepless nights{#r}"
+    new "翻訳と眠れない夜"
 
-    old "And then I thought — what if I don't do the rest myself?{#r}"
-    new "で、思ったんだ。残りを自分でやらなくてもいいんじゃないか？って。"
+    old "Four months for one chapter{#r}"
+    new "一章に四か月"
 
-    old "I called in the agents.{#r}"
-    new "エージェントを呼んだよ。"
+    old "Drawing 365 sprites by hand?{#r}"
+    new "立ち絵を365枚、手描きで？"
 
-    old "One reads the original Japanese.{#r}"
-    new "一人は日本語の原典を読む。"
+    old "The game in numbers{#r}"
+    new "数字で見るゲーム"
 
-    old "Another writes English.{#r}"
-    new "もう一人は英語を書く。"
+    old "I even tried {a=https://www.youtube.com/watch?v=GluUKYiwFTs}redrawing them from scratch{/a}.{#r}"
+    new "{a=https://www.youtube.com/watch?v=GluUKYiwFTs}一から描き直す{/a}ことまでやってみた。"
 
-    old "A third makes Russian.{#r}"
-    new "三人目はロシア語を作る。"
+    old "I finally put out the first chapter.{#r}"
+    new "やっと第1章を公開した。"
 
-    old "And a fourth just sits there and argues with the others.{#r}"
-    new "四人目はただ座って、みんなと喧嘩してる。"
+    old "I sat back and thought…{#r}"
+    new "椅子にもたれて、ふと思った。"
 
-    old "They argued. A lot.{#r}"
-    new "喧嘩したよ。かなり。"
+    old "Hang on. How long did that take me?{#r}"
+    new "待てよ。これ、どれだけかかった？"
 
-    old "One says 'she smiled', another says 'she forced a smile'.{#r}"
-    new "「彼女は笑った」と言う子と、「笑おうとした」と言う子がいて。"
+    old "{size=+14}Four months.{/size}{#r}"
+    new "{size=+14}四か月。{/size}"
 
-    old "For a normal person it's the same thing.{#r}"
-    new "普通の人には同じに見える。"
+    old "Four months of doing everything by hand. And that got me through the prologue and ONE chapter.{#r}"
+    new "四か月、何もかも手作業でやって、終わったのはプロローグと、たったの一章。"
 
-    old "For an agent it's a whole investigation.{#r}"
-    new "エージェントにとっては大規模な調査だ。"
+    old "I made the mistake of counting how many chapters I had left.{#r}"
+    new "そこで、やめときゃいいのに、残りが何章あるか数えてしまった。"
 
-    old "I didn't sleep. Well, they didn't sleep.{#r}"
-    new "寝てないよ。まあ、彼らが寝てないだけだけど。"
+    old "That's when I found out about AI agents.{#r}"
+    new "そんなときに知ったのが、AIエージェントだった。"
 
-    old "I just watched the logs scroll by.{#r}"
-    new "ログが流れるのを眺めてただけさ。"
+    old "I tried a few Chinese ones. A week later, I had a rough draft of the rest of the game.{#r}"
+    new "中国のエージェントに任せてみたら、一週間で残り全部の下訳ができた。"
 
-    old "Twenty-nine chapters.{#r}"
-    new "二十九章。"
+    old "I was about to celebrate. Then I tried playing it.{#r}"
+    new "喜んだのもつかの間。実際に遊んでみた。"
 
-    old "All of them. Translated, checked, re-checked and checked again.{#r}"
-    new "全部だ。翻訳して、確認して、再確認して、また確認。"
+    old "Let's just say the word “rough” was doing a lot of work there.{#r}"
+    new "うん。あくまで「下訳」だった。"
 
-    old "Seventeen thousand five hundred lines.{#r}"
-    new "一万七千五百行。"
+    old "Then Astra 6.3 came out, just in time for the 2027 New Year holidays.{#r}"
+    new "ちょうどAstra 6.3が出て、気づけばもうすぐ2027年。年末年始の休みに入った。"
 
-    old "A person would need years.{#r}"
-    new "人間なら何年もかかる。"
+    old "And they reset the usage limits five times over the holidays.{#r}"
+    new "しかも休みの間に、利用上限のリセットがなんと5回もあった。"
 
-    old "The agents needed a week.{#r}"
-    new "エージェントは一週間で終わらせた。"
+    old "Guess how I spent my holidays.{#r}"
+    new "さて、僕は休みをどう過ごしたでしょう。"
 
-    old "But that's not even the funniest part.{#r}"
-    new "でも、一番面白いのはまだ先だ。"
+    old "With Astra's help, I went back through the Japanese script, fixed the translation and got the scenes and voices back in sync.{#r}"
+    new "Astraに手伝ってもらって、訳を日本語の原文と照らし合わせ、台詞を直し、場面やボイスのずれも直していった。"
 
-    old "The audio.{#r}"
-    new "音声だ。"
+    old "And eventually… I could actually play all six routes from start to finish.{#r}"
+    new "そしてとうとう、6つのルートを全部、最後まで遊べるようになった。"
 
-    old "Sixteen thousand voice clips pulled out of the PS2 archive.{#r}"
-    new "PS2のアーカイブから取り出した一万六千のボイス。"
+    old "So much for getting it all done in a week.{#r}"
+    new "何が「一週間で終わる」だか。"
 
-    old "I decoded them with an old utility from two thousand two.{#r}"
-    new "二千二年の古いツールでデコードしたんだ。"
+    old "Remember how I said I tried drawing the sprites myself?{#r}"
+    new "立ち絵を自分で描き直そうとした話、覚えてる？"
 
-    old "And most of it worked.{#r}"
-    new "だいたいは上手くいった。"
+    old "I got through a dozen or so. Saito, Louise, Derflinger…{#r}"
+    new "十数枚は描いたんだ。才人、ルイズ、デルフリンガー……。"
 
-    old "But the short lines...{#r}"
-    new "でも短いセリフは……"
+    old "Then I counted how many I'd need.{#r}"
+    new "そこで、全部で何枚必要なのか数えてみた。"
 
-    old "'Eh?' 'Hmm?' 'Ah?'{#r}"
-    new "「え？」「ん？」「あ？」"
+    old "{size=+14}365 sprites.{/size}{#r}"
+    new "{size=+14}立ち絵、365枚。{/size}"
 
-    old "They came out sounding like a bag of gravel.{#r}"
-    new "砂利の袋みたいな音になったよ。"
+    old "One a day. There goes another year.{#r}"
+    new "一日一枚。はい、これでまた一年。"
 
-    old "I spent evenings on it.{#r}"
-    new "夜を何晩も潰した。"
+    old "So I tried everything from running them through an upscaler to having AI redraw the whole thing.{#r}"
+    new "それでAIによる高解像度化から、絵を丸ごと生成し直す方法まで、片っ端から試した。"
 
-    old "Tried one decoder. Tried another.{#r}"
-    new "デコーダを替えてみたり、別のにしてみたり。"
+    old "Some went through Real-ESRGAN. I did another batch with Grok while it still let me work on images for free.{#r}"
+    new "一部はReal-ESRGANで拡大した。Grokで無料で画像を加工できた頃に、そっちで仕上げた絵もある。"
 
-    old "Then the agents found a different one — straight from ffmpeg.{#r}"
-    new "そこでエージェントが見つけたんだ。ffmpegの中に直接あるやつを。"
+    old "Yes, I'm broke.{#r}"
+    new "そうです。お金がないんです。"
 
-    old "Two hundred and twenty-five broken clips.{#r}"
-    new "二百二十五個の壊れたファイル。"
+    old "I still haven't found an upscaler that gets every sprite right. I did the best I could.{#r}"
+    new "どの絵もきれいに仕上げてくれるツールは、まだ見つかってない。今の僕にできるのはここまでだった。"
 
-    old "Fixed. All of them.{#r}"
-    new "直った。全部ね。"
+    old "If you'd rather see the original PS2 art, you can switch to it in Preferences.{#r}"
+    new "PS2版の絵のほうが好きなら、設定で切り替えられるよ。"
 
-    old "'Eh?' now actually sounds like 'eh?'.{#r}"
-    new "「え？」がちゃんと「え？」って聞こえるようになった。"
+    old "It took a hell of a long time to get here.{#r}"
+    new "ここまで来るのに、ずいぶんかかったなあ。"
 
-    old "Machines are weird.{#r}"
-    new "機械って変だよね。"
+    old "I hope you enjoyed playing it.{#r}"
+    new "楽しんでもらえたなら、うれしい。"
 
-    old "But they work.{#r}"
-    new "でも働くんだよな。"
+    old "If you spot a bug or a line that sounds off, please {a=https://t.me/timeasoff}let me know{/a}.{#r}"
+    new "バグや訳のおかしなところを見つけたら、{a=https://t.me/timeasoff}教えてね{/a}。"
 
-    old "So here we are.{#r}"
-    new "で、今ここにいる。"
+    old "And if you'd like to {a=https://t.me/timeasoff_support}support me on Telegram{/a}, I'd really appreciate it.{#r}"
+    new "それから、{a=https://t.me/timeasoff_support}Telegramで応援{/a}してもらえたら、すごくありがたいです。"
 
-    old "The whole game. In three languages. With working voices.{#r}"
-    new "ゲーム全部。三言語で。音声もちゃんと動いて。"
+    old "Thanks for sticking with me all the way to the end.{#r}"
+    new "最後まで付き合ってくれて、ありがとう。"
 
-    old "And a story about how four months of work turned into one week.{#r}"
-    new "四ヶ月の作業が一週間になった、っていう話もね。"
+    old "{size=+10}The game in numbers{/size}{#r}"
+    new "{size=+10}数字で見るゲーム{/size}"
 
-    old "Thanks, agents.{#r}"
-    new "ありがとな、エージェントたち。"
+    old "Counting the prologue, that's 29 chapters, plus the extra scenes. Six story routes.{#r}"
+    new "プロローグを含めて全29章。それに加えてエクストラシーン。ルートは全部で6本。"
 
-    old "The agents finished the job{#r}"
-    new "エージェントが仕上げた話"
+    old "The PS2 script has 17,282 lines of dialogue and narration. 15,730 of them are voiced.{#r}"
+    new "PS2版の台詞と地の文は合わせて17,282件。そのうち15,730件にボイスが付いてる。"
 
-    old "A week later...{#r}"
-    new "一週間後……"
+    old "There are 346 story decisions with 1,031 options between them.{#r}"
+    new "物語の分岐は346か所。選択肢は合計1,031個。"
 
-translate japanese strings:
+    old "That's before you count the 80 map destinations and 40 date options across the game.{#r}"
+    new "さらに、重複も含めるとマップの移動先が延べ80件、デートの選択肢が延べ40件。"
 
-    old "A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}"
-    new "音の波がどれくらい頻繁に反転するかを示す数値。高すぎると音声じゃなくてノイズだ。"
-
-    old "A stuttering, hissing mess instead of a human voice.{#r}"
-    new "人間の声の代わりに、吃ってシューシュー言うグチャグチャな音。"
-
-    old "An auditor. Its job is to say 'no, that's not what was said'.{#r}"
-    new "監査役だ。仕事は「いや、そうは言ってない」と言うこと。"
-
-    old "Can't hear the difference? Lucky you. The agents can.{#r}"
-    new "違いが聞こえない？　ラッキーだな。エージェントには聞こえてるよ。"
-
-    old "Dialogue, choices, thoughts, menus. Everything the player can read.{#r}"
-    new "セリフ、選択肢、思考、メニュー。プレイヤーが読めるものは全部だ。"
-
-    old "It knows the old PlayStation audio format. The very same one the game used.{#r}"
-    new "古いPlayStationの音声形式を知ってる。ゲームが使ってたのと同じやつね。"
-
-    old "Not bad for a bunch of text-hungry programs.{#r}"
-    new "文字を食いがるプログラムの集まりにしては上出来だ。"
-
-
-    old "Programs that can read, write and check text. A whole crowd of them.{#r}"
-    new "読んで、書いて、確認できるプログラム。一大勢力だよ。"
-
-    old "The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}"
-    new "最初の二つ。プロローグと一章だ。作者が自分で、ゆっくり一行ずつやった。"
-
-    old "They check every line against the Japanese source. Every single one.{#r}"
-    new "すべての行を日本語の原典と照合する。一行残らずね。"
-
-    old "They measured it. Something called zero crossings.{#r}"
-    new "測定したんだ。「ゼロ交差」っていうやつで。"
-
-    old "{size=+14}A week later...{/size}{#r}"
-    new "{size=+14}一週間後……{/size}"
-
+    old "And 365 sprites in the remaster, counting different poses and expressions.{#r}"
+    new "リマスター版の立ち絵は、ポーズや表情の違いも含めて365枚。"

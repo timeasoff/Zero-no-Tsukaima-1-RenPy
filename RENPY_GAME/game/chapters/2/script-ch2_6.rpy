@@ -216,7 +216,7 @@ label ch2_6_morning:
     # ==== SCENE 131 ====
     $ fade_fx("sky", type="cg")
     play sound sfx_0069
-    $ play_bgm("t4", fadein=0.0)
+    $ play_bgm("t4", fadein=1.0)
     th "Ugh… Morning already?"
     th "I'm tired all the time lately…"
     th "Now what…? Maybe I could ask someone out."

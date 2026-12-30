@@ -22,6 +22,6 @@ init python:
             renpy.music.stop(channel="music", fadeout=fadeout)
         return track
 
-    def play_bgm(track, fadein=0.0, restart=False):
+    def play_bgm(track, fadein=1.0, restart=False):
         """Воспроизвести BGM; если трек уже играет -- не перезапускать его."""
         renpy.music.play(_bgm_filename(track), channel="music", fadein=fadein, if_changed=not restart)

@@ -23,7 +23,7 @@ init python:
         renpy.music.stop(channel="voice", fadeout=0)
         renpy.show_screen("ps2_film_frame", duration=end - start)
         try:
-            renpy.music.play(track, channel="music", loop=False, fadeout=0)
+            renpy.music.play(track, channel="music", loop=False, fadeout=0, fadein=1.0)
             clip = "<from %.3f to %.3f>%s" % (start, end, filename)
             renpy.movie_cutscene(clip, stop_music=False)
         finally:
