@@ -16461,7 +16461,7 @@ translate russian strings:
     new "Спасибо, Луиза. Я благодарна за твою дружбу."
 
     old "Henrietta-sama…{#ch23_l_044}"
-    new "Анриетта-сама…"
+    new "Генриетта-сама…"
 
     old "That aside, why is the castle in such an uproar? That soldier earlier was unusually tense, too.{#ch23_s_071}"
     new "А почему в замке такой переполох? Вон и тот солдат был весь на взводе."
@@ -43618,7 +43618,7 @@ translate russian strings:
     new "А? Нет, я не в том смысле…"
 
     old "…H-How dare you… The girls at the academy aren't enough for you? Now you're after Henrietta-sama too?!{#sp90_s1575_006}"
-    new "…Н-Ну и наглость… Мало тебе девушек в академии, так ты ещё и на королеву Анриетту нацелился?!"
+    new "…Н-Ну и наглость… Мало тебе девушек в академии, так ты ещё и на королеву Генриетту нацелился?!"
 
     old "N-no. I mean, that…{#sp90_s1575_007}"
     new "Н-нет. Я… точнее…"
@@ -49241,3 +49241,36 @@ translate russian strings:
 
     old "Is this poisoned or something?{#p1q_sp_l1_184}"
     new "Там что, отрава?"
+
+    old "Eh?{#ps2_02_771}"
+    new "Э?"
+
+    old "Mmm…{#ps2_02_1260}"
+    new "М-м-м…"
+
+    old "That's right. I told Miss Montmorency, but I didn't say a word to anyone else…{#ps2_02_1482}"
+    new "Да. Я сообщила мадемуазель Монморанси, но больше никому ничего не говорила…"
+
+    old "Ah… I see.{#ps2_02_3097}"
+    new "А-а… Понятно."
+
+    old "What is it?{#ps2_02_3800}"
+    new "Что такое?"
+
+    old "…No.{#ps2_03_2668}"
+    new "…Нет."
+
+    old "Mmm…{#ps2_04_722}"
+    new "М-м-м…"
+
+    old "…Understood.{#ps2_06_1267}"
+    new "…Поняла."
+
+    old "…Huh?{#ps2_13_1446}"
+    new "…А?"
+
+    old "Princess…{#dupmerge_0009}{#ps2_27_767}"
+    new "Принцесса…"
+
+    old "Guh!{#ps2_90_953}"
+    new "Гух!"

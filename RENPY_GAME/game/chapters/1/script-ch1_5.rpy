@@ -221,7 +221,7 @@ label ch1_5:
             s "Hey! You could've left that part out!"
 
             voice "ch1.5_l_001-2"
-            l "Mmm…"
+            l "Mmm…{#ps2_02_1260}"
 
             voice "ch1.5_s_028"
             s "Oh, Louise, are you awake?"

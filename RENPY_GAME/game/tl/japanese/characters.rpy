@@ -1,4 +1,7 @@
 translate japanese strings:
+
+    old "Sewer Rat"
+    new "どぶねずみ"
     old "Saito"
     new "平賀才人"
 

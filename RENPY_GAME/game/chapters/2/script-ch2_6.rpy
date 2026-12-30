@@ -15,7 +15,7 @@ label ch2_6:
     voice "ch2.6_ha_001"
     ha "Hiraga-kun… Louise-san still isn't back, is she?"
     voice "ch2.6_s_002"
-    s "…No."
+    s "…No.{#ps2_03_2668}"
     voice "ch2.6_ha_002"
     ha "Worried?"
     voice "ch2.6_s_003"

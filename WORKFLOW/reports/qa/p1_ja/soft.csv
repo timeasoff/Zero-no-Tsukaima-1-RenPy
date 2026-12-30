@@ -1,0 +1,983 @@
+﻿lang,file,line,key,check
+japanese,RENPY_GAME/game/REMARK/remark.rpy,181,Tired...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,183,How long have I been sitting here already?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,185,Good question.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,192,You know...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,194,I never actually planned to do this.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,196,I wasn't planning to translate an old Japanese game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,198,I wasn't planning to dig through PlayStation 2 files.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,200,I wasn't planning to unpack thousands of audio files.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,202,And I certainly wasn't planning to spend sleepless nights doing a tedious line-by-line translation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,204,"Hello, four hours of sleep{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,205,(；´д｀)ゞ,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,209,...,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,217,"But somehow, that's how it turned out.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,221,So I decided to leave a little remark here.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,223,From me.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,225,The creator of the remaster.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,227,The translator.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,229,{i}Timeasoff{/i},inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,231,"As they say, time is like being switched off.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,232,Or even like switching off the time of your ass...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,234,About how this project came to be in the first place.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,236,Why I initially wanted to make a completely different game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,238,How I came up with the idea for the remaster.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,240,How I extracted resources from the original PS2 game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,242,How I tried to find the right lines among sixteen thousand audio files.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,244,How all of this gradually turned into what you're playing right now.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,246,"And, of course...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,248,"Just how bad an idea {i}""I'll quickly translate one Japanese game""{/i} really was.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,250,Spoiler.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,286,How it all started{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,290,How the remaster came to be{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,294,How I extracted the resources from the PS2{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,298,Translation and sleppless nights{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,302,The Japanese really went all out{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,306,A little about me{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,310,Translation progress{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,314,What's next?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,318,The agents finished the job{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,321,✨ Thanks{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,324,Return to the game{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,337,It all started pretty ordinarily.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,339,"We had two bags of grass, 75 mescaline tablets, five sheets of powerful blotter acid...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,340,"Okay, stop! I'm remembering the wrong thing...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,342,"Anyway, one day I was sitting around and thought:{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,344,'I should make a ZnT game.'{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,346,"Spread Zero no Tsukaima to the masses, so to speak.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,350,(≡^∇^≡),inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,354,The original idea was nothing like this.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,355,There wasn't even any talk of translations or visual novels.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,357,"I wanted to make {i}""Halkeginia Online""{/i}.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,362,Yeah.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,364,A full-fledged online game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,366,"At first, it was more of a joke.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,371,But then I thought...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,375,Why not?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,377,And I started working on it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,381,The first thing I started with was character models.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,383,"Since I had never really worked with 3D before, I obviously wasn't going to model Louise from scratch.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,387,A quick search turned up a low-poly Louise model for Garry's Mod.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,391,There it is.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,393,This is where I should start.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,399,A couple of YouTube videos with some guy vomiting in the background{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,403,Mmm...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,409,And I managed to convert the model from Garry's Mod format to a format for Blender.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,411,"Oh yeah, I'm a hacker{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,412,(■_■),inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,414,It was my first time working in Blender.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,418,Louise's model came with textures and a skeleton.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,420,There weren't any particular problems.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,422,I added the animations through Mixamo.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,424,The model was ready.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,426,How about trying to make a game?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,430,I ended up with a character running around an empty space.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,432,Not bad.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,434,That's what I thought.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,438,But one low-poly Louise model wasn't enough.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,442,I went looking for more models.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,444,And that's where things got really fun.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,448,I searched the entire internet.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,451,I went deep into all sorts of Japanese rabbit holes.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,453,...,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,459,"Eventually, I found some absolutely pathetic MMD models.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,463,And also some Koikatsu cards for ZnT.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,465,The characters in Koikatsu already looked more or less decent.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,473,And a new idea came to me.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,475,Convert the models from Koikatsu into a proper format for Blender.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,477,Then use Blender to bring them into the form required for the game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,481,That's how I spent many hours.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,485,I started with Tiffania.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,487,There was a result.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,498,The model came with textures and bones.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,500,But in MMD format.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,502,"When converting it to a human-readable format, there was no UV map.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,504,"A UV map is, roughly speaking, a layout of the model's surface that tells Blender where to place the texture.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,506,The textures had to be applied all over again.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,508,The skeleton didn't survive properly either.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,510,...,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,512,Okay. I somehow managed to figure out the skeleton.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,517,But putting the textures onto the map seemed like way too much 'fun' to me.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,525,So I abandoned the idea.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,530,The idea of a 3D game died out.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,545,A meme video of Tifa dancing to Pepit Poney.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,549,An MMD model of Tifa.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,553,A collected set of Koikatsu cards for ZnT.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,555,And...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,565,Continue{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,568,Return to chapter selection{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,582,"After that, I started thinking.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,586,What do I actually need?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,590,3D or 2D?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,592,Multiplayer or single-player?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,600,I even discussed this with the admin of the largest Russian-speaking ZnT community.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,603,"Our very own elephantine Russian fandom ambassador, so to speak.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,604,Konstantin.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,613,"And gradually, the idea of a visual novel emerged.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,615,"After all, that's much easier than making a full-fledged 3D game.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,617,Maybe it would be enough to just port the games that already exist?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,619,"After all, there's no need to come up with anything of my own.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,624,Everything is already there.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,625,The story.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,626,The characters.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,627,"Sprites, CGs.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,628,Music.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,629,And even voice acting.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,631,All that's left is to make a proper port.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,635,So that a single button press would let a Zero no Tsukaima fan launch the game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,636,With a translation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,637,Without a Japanese interface.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,642,Without all the unnecessary ass pain.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,660,"Meanwhile, I was working my ass off at my JOB like a fucking demon.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,664,And I really didn't have time for it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,669,Days went by like that.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,670,And one day our elephant sends me his test version of a visual novel.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,675,"It was made as an adaptation of the fanfic {i}""MNIMOST""{/i}.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,679,"Oh, free advertising.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,680,Read it {a=https://author.today/work/587313}here{/a}{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,688,"Quietly, so to speak...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,689,Dumped it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,693,"By that point, the workload at my JOB had eased up a little.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,697,And I remembered.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,709,Porting!{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,713,I downloaded a PS2 image of a Zero no Tsukaima game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,715,The first of the trilogy. Its title is Shouakuma to Harukaze no Concerto.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,716,Commonly known as:{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,719,"It was released in 2007, by the way.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,721,Then I installed an emulator.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,723,Set it up.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,725,I opened it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,727,The game starts.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,729,Everything is in Japanese.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,733,Expected.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,735,"I don't know Japanese, after all.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,739,I started looking for ways to add a translation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,741,That's how I found Luna Translator.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,743,{a=https://docs.lunatranslator.org/}A program{/a} that can translate text directly over a running game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,744,And it isn't limited to games either — it can translate text from practically any window.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,750,It's actually a pretty damn cool piece of software — my respect to the author{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,751,(｀・ω・´)ゞ,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,757,I launched the emulator with it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,759,And...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,761,It works.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,763,The dialogues really are translated on the fly.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,765,"But the interface, choices, menus...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,766,"I mean, the entire UI...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,769,They remained in the original.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,771,And that's when I realized.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,773,This wouldn't do.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,775,Advice like {i}'just learn Japanese and play — what's the problem'{/i} wouldn't help.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,777,An average Zero no Tsukaima fan would look at all this...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,779,And say:{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,798,And that's how the idea for the remaster was born.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,800,Rewrite the entire game on a new engine.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,802,I didn't spend long thinking about it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,804,I chose Ren'Py.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,806,"Even though I'm a web developer, and a front-end developer at that...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,810,I wanted to strangle a boa.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,811,"Ren'Py uses Python, aka Python, just so you know.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,813,And...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,819,God forbid I have to deal with this layout in Ren'Py.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,824,I thought.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,831,Continue{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,833,Return to chapter selection{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,847,So.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,849,"To make the remaster, I need the resources from the original game.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,851,I can extract the dialogue through Luna Translator.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,853,All that's left is to extract the audio files and images.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,857,I'll find out how to decode PS2 files.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,859,I find the right software.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,861,I try it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,863,I decoded the binaries.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,865,I got files in PS2 format.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,867,They still need to be decoded separately.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,871,There were no problems unpacking the images.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,873,But the images are small.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,878,Very small.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,884,So I spent an evening setting up an automatic upscale of all the files in the folder through ComfyUI.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,889,While preserving the alpha channel.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,893,There were no problems with the backgrounds and CGs.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,897,Everything's good.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,901,But the images that had an alpha channel...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,902,"In other words, a transparent background, simply put.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,904,Sprites.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,906,UI elements.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,908,That's where things got more interesting.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,910,The upscale works.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,914,But the edges of the image turn into some kind of mess.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,916,I tried online tools.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,918,Same problem.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,922,Alright.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,923,At least I have something.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,925,I fixed some of them by hand.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,931,I simply redrew the sprites {a=https://www.youtube.com/watch?v=GluUKYiwFTs}from scratch{/a}.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,940,Next in line was the audio.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,941,And that's where the biggest problems began.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,947,The audio decoded incorrectly.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,949,I tried vgmstream.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,950,It's a {a=https://github.com/vgmstream/vgmstream}tool{/a} for extracting and converting audio from game formats.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,952,I also tried foobar2000.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,953,That's a universal {a=https://www.foobar2000.org}audio player{/a} that can open all sorts of non-standard audio formats.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,955,It seemed like something did decode...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,961,But with stuttering.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,963,I struggled with it for a long time.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,965,Several evenings.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,971,And finally I found a way to properly decode the audio.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,973,MFAudio.,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,975,An old {a=https://www.zophar.net/utilities/ps2util/mfaudio-1-1.html}utility{/a} for working with game audio formats.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,977,Everything worked properly through it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,979,For music — 22050 Hz.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,980,"For sounds and voice acting — mono, 22050 Hz.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,987,That's it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,988,It works.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,994,But then I found out something else.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,996,If there are thirty music tracks...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,998,A couple dozen sound effects...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1000,Then the number of dialogue files turned out to be...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1018,And that's when I started to realize the full scale of this...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1021,"By the way, I only started playing through the game itself as I translated it.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1022,I could have just learned Japanese...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1023,Fly to Japan...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1024,Buy a PS2 and the original game there...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1025,And play through it...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1028,...,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1033,"Anyway, I wrote a script.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1035,It ran MFAudio on every STV file in the folder.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1037,STV is a PlayStation audio codec.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1039,And converted everything to WAV.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1041,It worked.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1046,Some audio files turned out to be corrupted.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1048,Oh well.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1052,A couple dozen of them — no big deal.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1053,The main problem was something else now.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1058,How do I match the audio to the dialogue?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1059,How do I find the right line among {color=#ff0000}sixteen thousand{/color} files?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1064,Continue{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1066,Return to chapter selection{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1080,I need to transcribe the audio into text.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1081,And automatically.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1085,I'm breaking out the neural network again.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1087,I have a finished script.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1089,Whisper for transcription.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1090,A neural network that listens to audio and turns human speech into text.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1092,Google Translator API for automatic translation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1093,"Basically, something that lets a program send text to Google Translate by itself and get the translation back.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1095,I tested it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1097,It works.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1099,I left it running overnight.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1101,Because that's exactly how long it needed.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1113,I get a CSV.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1114,A text file in table format.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1116,All the dialogue is saved.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1118,Excellent.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1120,I can make the remaster.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1124,＼(＾▽＾)／,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1130,And that's where development began.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1132,"Before that, I had only studied Python at a basic level.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1134,And Ren'Py has its own quirks when it comes to syntax.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1136,So a significant part of the project was made according to the principle:{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1145,I was kind of too lazy to dig through the documentation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1147,I mostly looked at finished games written in Ren'Py.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1149,"For the logic, I usually brought out the neural network.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1151,But the neural network and Ren'Py don't exactly get along.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1154,So I often had to use the scientific method of trial and error to figure out why some bullshit wasn't working.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1156,Dialogue is dialogue no matter where you are.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1157,Simple.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1158,But tedious.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1159,And when there are thousands of dialogues like that...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1160,That's when it gets fun.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1161,Especially when you don't just have to translate the text.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1162,You also need to figure out which voice recording belongs to it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1163,Check the translation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1164,Check how it is displayed.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1165,Check the choices.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1166,And make sure the game still works after all these manipulations.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1167,Sounds like real routine work.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1168,And that's exactly what it is.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1169,And it's not a quick job.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1170,Especially when you're doing it in three languages at once.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1171,And you're handling the voice acting on top of that.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1172,AI is used for the translation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1173,But everything is carefully checked manually.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1207,I had no idea how huge this game was when I took it on.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1211,I spent sleepless nights sitting there.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1213,Translated.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1215,...,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1217,Checked.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1219,...,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1221,Translated again.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1223,And that's how all my free time went into this.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1224,And all the time that wasn't free...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1226,( ╥ω╥ ),inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1231,Oh no.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1233,I chose the hard way.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1235,。゜゜(´Ｏ`) ゜゜。,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1237,This is a thankless job.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1239,But.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1247,Continue{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1249,Return to chapter selection{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1262,This is something I do for the soul.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1264,And I believe I've still made a good contribution to the fandom.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1266,Especially since I had help.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1272,Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a}for helping with the translation!{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1280,Thanks to our {a=https://t.me/Infected_Dreamer}elephant-Konstantin{/a} and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for staying active even after all these years!{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1288,"And of course, thanks to Noboru Yamaguchi for creating Louise and the whole Zero no Tsukaima universe!{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1307,"And yet, the Japanese really went all out with this game.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1309,They voiced every single line.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1311,And if a line is repeated in a different dialogue variation...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1313,It's still voiced again.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1315,With a different intonation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1320,There were cases where a single line had three different voice versions.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1321,That's when it was repeated across different choice branches.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1326,"For example, like with Montmorency's hoho.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1346,So the duration and joy of Montmorency's hoho directly depends on your choice.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1352,Even the headmaster's bleating was recorded in three versions here.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1369,Can you picture the seiyuu's faces as they hoho and bleat into the microphone?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1370,"Still, they really put in the effort.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1371,You'd think...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1372,Why?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1373,But they did it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1375,"Three times, no less.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1376,(⊙_⊙),inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1379,And now I had to find all of them.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1381,"Thanks, Japan.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1382,(×_×),inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1384,But honestly.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1385,I've played several modern visual novels.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1386,"And not Japanese ones, by the way.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1387,"In terms of size, they barely even compare to a single chapter of this game.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1388,And that's awesome!{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1389,But it would be even cooler if the Japanese themselves had made a port.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1390,And if they had added at least English...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1391,(｡-ω-｡),inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1392,There are things like that on Steam right now. Clannad is a good example.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1393,And everyone wins. The publisher can make money too.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1404,Continue{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1406,Return to chapter selection{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1420,"And, I guess, a little about me.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1421,If you've somehow made it all the way to this chapter...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1422,👉👈,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1424,Then you've already figured out that I'm not a professional translator.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1425,And I'm not a professional visual novel developer either.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1427,"I'm a web developer, actually.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1431,JavaScript.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1432,and Java.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1433,Kek.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1437,Web.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1438,Websites.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1439,That's more or less what brought me here.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1441,But I had plenty of motivation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1442,Zero no Tsukaima isn't just a franchise to me.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1443,Louise has been my first and only waifu ever since we met.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1444,"As far as I remember, that was back in 2013.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1445,"So, quite a long time ago.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1446,That's why I'm happy to contribute to the development of this universe.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1447,And if thanks to this project even a few people can properly play one of the ZnT games...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1448,Then none of this was for nothing.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1449,This is a fan project.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1450,No commercial stuff.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1451,Simply out of love.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1452,And because someone had to do it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1455,Continue{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1457,Return to chapter selection{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1475,"Well, we can't forget about this.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1476,Let's see how far I've actually managed to get.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1477,Just a warning.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1478,Not very far.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1488,The rest are waiting their turn.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1490,And when I say 'the first chapter'...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1492,Don't picture five minutes of text.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1494,There are over a thousand voiced lines in there.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1496,And four months of work.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1504,For one chapter.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1507,Continue{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1510,Return to chapter selection{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1521,"Well, the big question.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1522,What's next?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1523,Well...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1525,"Right now, only a small part of the whole game is ready.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1526,But it's a start.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1527,"As they say, the most important thing is to start...{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1528,There's still the main story ahead.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1529,Many routes.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1530,And separate stories.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1532,So this won't be over quickly.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1533,But after this much work...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1543,"Four months for a single chapter is, to put it mildly, a fucking lot.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1544,I want to take a little break from translating.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1545,And generally take care of some other things in life.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1549,I can't promise that I'll come back to the translation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1550,"Again, this project has always been driven purely by enthusiasm.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1551,I don't know how long this break will last.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1552,And I don't know if I'll ever have enough time and motivation to continue.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1556,"Of course, I'd still love to see how the whole story ends.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1557,And I'd love for fans from all over the world to be able to properly play this game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1561,So...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1562,We'll see.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1564,"For now, I'm taking a break from the translation.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1566,I'm leaving the progress here anyway.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1567,Not as a promise of future updates.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1568,Just so you can see how far I actually got.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1570,But for now...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1571,If you find a bug — {a=https://t.me/timeasoff}let me know{/a}.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1572,If you spot a crappy translation — {a=https://t.me/timeasoff}let me know{/a}.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1573,If you want to help — even better.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1574,You don't need any particular skills to help.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1576,"In any case, if something is unclear, I'll explain and help.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1577,{a=https://t.me/timeasoff}Write here{/a}{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1579,If you just played the game and enjoyed it...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1581,Thank you too.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1585,And now...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1587,Get back to the game.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1589,I've already gotten ahead of myself here.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1602,"So, where was I?{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1604,"Oh, right. Two chapters. Four months. By hand.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1606,"The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1608,And then I thought — what if I don't do the rest myself?{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1612,I called in the agents.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1614,"Programs that can read, write and check text. A whole crowd of them.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1616,One reads the original Japanese.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1618,Another writes English.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1620,A third makes Russian.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1622,And a fourth just sits there and argues with the others.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1624,"An auditor. Its job is to say 'no, that's not what was said'.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1626,They argued. A lot.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1628,"One says 'she smiled', another says 'she forced a smile'.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1630,For a normal person it's the same thing.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1632,For an agent it's a whole investigation.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1634,They check every line against the Japanese source. Every single one.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1636,"I didn't sleep. Well, they didn't sleep.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1638,I just watched the logs scroll by.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1645,Twenty-nine chapters.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1647,"All of them. Translated, checked, re-checked and checked again.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1649,Seventeen thousand five hundred lines.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1651,"Dialogue, choices, thoughts, menus. Everything the player can read.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1653,A person would need years.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1655,The agents needed a week.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1657,＼(＾▽＾)／,inspect
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1663,But that's not even the funniest part.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1667,The audio.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1669,Sixteen thousand voice clips pulled out of the PS2 archive.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1671,I decoded them with an old utility from two thousand two.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1673,And most of it worked.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1675,But the short lines...{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1677,'Eh?' 'Hmm?' 'Ah?'{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1679,They came out sounding like a bag of gravel.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1681,"A stuttering, hissing mess instead of a human voice.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1685,I spent evenings on it.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1687,Tried one decoder. Tried another.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1689,Then the agents found a different one — straight from ffmpeg.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1691,It knows the old PlayStation audio format. The very same one the game used.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1693,Two hundred and twenty-five broken clips.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1695,Fixed. All of them.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1697,'Eh?' now actually sounds like 'eh?'.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1699,Can't hear the difference? Lucky you. The agents can.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1701,They measured it. Something called zero crossings.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1703,"A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1705,Machines are weird.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1707,But they work.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1713,So here we are.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1715,The whole game. In three languages. With working voices.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1717,And a story about how four months of work turned into one week.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1719,Not bad for a bunch of text-hungry programs.{#r},local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1721,"Thanks, agents.{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1743,"Yes, back to the stories{#r}",local old
+japanese,RENPY_GAME/game/REMARK/remark.rpy,1747,"No, back to the game{#r}",local old
+japanese,RENPY_GAME/game/TESTS_SCRITPS/qa_edge_images.rpy,121,time,test
+japanese,RENPY_GAME/game/TESTS_SCRITPS/qa_intro_six.rpy,20,time,test
+japanese,RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy,133,time,test
+japanese,RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy,135,time,test
+japanese,RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy,137,Wait complete,test
+japanese,RENPY_GAME/game/TESTS_SCRITPS/qa_shake.rpy,22,Shake test complete,test
+japanese,RENPY_GAME/game/TESTS_SCRITPS/qa_stage_routes.rpy,126,time,test
+russian,RENPY_GAME/game/REMARK/remark.rpy,181,Tired...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,183,How long have I been sitting here already?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,185,Good question.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,192,You know...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,194,I never actually planned to do this.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,196,I wasn't planning to translate an old Japanese game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,198,I wasn't planning to dig through PlayStation 2 files.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,200,I wasn't planning to unpack thousands of audio files.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,202,And I certainly wasn't planning to spend sleepless nights doing a tedious line-by-line translation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,204,"Hello, four hours of sleep{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,205,(；´д｀)ゞ,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,209,...,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,217,"But somehow, that's how it turned out.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,221,So I decided to leave a little remark here.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,223,From me.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,225,The creator of the remaster.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,227,The translator.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,229,{i}Timeasoff{/i},inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,231,"As they say, time is like being switched off.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,232,Or even like switching off the time of your ass...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,234,About how this project came to be in the first place.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,236,Why I initially wanted to make a completely different game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,238,How I came up with the idea for the remaster.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,240,How I extracted resources from the original PS2 game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,242,How I tried to find the right lines among sixteen thousand audio files.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,244,How all of this gradually turned into what you're playing right now.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,246,"And, of course...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,248,"Just how bad an idea {i}""I'll quickly translate one Japanese game""{/i} really was.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,250,Spoiler.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,286,How it all started{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,290,How the remaster came to be{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,294,How I extracted the resources from the PS2{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,298,Translation and sleppless nights{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,302,The Japanese really went all out{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,306,A little about me{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,310,Translation progress{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,314,What's next?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,318,The agents finished the job{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,321,✨ Thanks{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,324,Return to the game{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,337,It all started pretty ordinarily.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,339,"We had two bags of grass, 75 mescaline tablets, five sheets of powerful blotter acid...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,340,"Okay, stop! I'm remembering the wrong thing...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,342,"Anyway, one day I was sitting around and thought:{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,344,'I should make a ZnT game.'{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,346,"Spread Zero no Tsukaima to the masses, so to speak.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,350,(≡^∇^≡),inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,354,The original idea was nothing like this.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,355,There wasn't even any talk of translations or visual novels.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,357,"I wanted to make {i}""Halkeginia Online""{/i}.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,362,Yeah.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,364,A full-fledged online game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,366,"At first, it was more of a joke.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,371,But then I thought...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,375,Why not?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,377,And I started working on it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,381,The first thing I started with was character models.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,383,"Since I had never really worked with 3D before, I obviously wasn't going to model Louise from scratch.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,387,A quick search turned up a low-poly Louise model for Garry's Mod.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,391,There it is.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,393,This is where I should start.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,399,A couple of YouTube videos with some guy vomiting in the background{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,403,Mmm...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,409,And I managed to convert the model from Garry's Mod format to a format for Blender.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,411,"Oh yeah, I'm a hacker{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,412,(■_■),inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,414,It was my first time working in Blender.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,418,Louise's model came with textures and a skeleton.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,420,There weren't any particular problems.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,422,I added the animations through Mixamo.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,424,The model was ready.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,426,How about trying to make a game?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,430,I ended up with a character running around an empty space.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,432,Not bad.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,434,That's what I thought.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,438,But one low-poly Louise model wasn't enough.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,442,I went looking for more models.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,444,And that's where things got really fun.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,448,I searched the entire internet.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,451,I went deep into all sorts of Japanese rabbit holes.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,453,...,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,459,"Eventually, I found some absolutely pathetic MMD models.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,463,And also some Koikatsu cards for ZnT.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,465,The characters in Koikatsu already looked more or less decent.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,473,And a new idea came to me.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,475,Convert the models from Koikatsu into a proper format for Blender.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,477,Then use Blender to bring them into the form required for the game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,481,That's how I spent many hours.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,485,I started with Tiffania.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,487,There was a result.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,498,The model came with textures and bones.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,500,But in MMD format.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,502,"When converting it to a human-readable format, there was no UV map.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,504,"A UV map is, roughly speaking, a layout of the model's surface that tells Blender where to place the texture.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,506,The textures had to be applied all over again.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,508,The skeleton didn't survive properly either.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,510,...,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,512,Okay. I somehow managed to figure out the skeleton.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,517,But putting the textures onto the map seemed like way too much 'fun' to me.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,525,So I abandoned the idea.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,530,The idea of a 3D game died out.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,545,A meme video of Tifa dancing to Pepit Poney.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,549,An MMD model of Tifa.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,553,A collected set of Koikatsu cards for ZnT.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,555,And...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,565,Continue{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,568,Return to chapter selection{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,582,"After that, I started thinking.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,586,What do I actually need?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,590,3D or 2D?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,592,Multiplayer or single-player?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,600,I even discussed this with the admin of the largest Russian-speaking ZnT community.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,603,"Our very own elephantine Russian fandom ambassador, so to speak.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,604,Konstantin.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,613,"And gradually, the idea of a visual novel emerged.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,615,"After all, that's much easier than making a full-fledged 3D game.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,617,Maybe it would be enough to just port the games that already exist?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,619,"After all, there's no need to come up with anything of my own.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,624,Everything is already there.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,625,The story.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,626,The characters.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,627,"Sprites, CGs.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,628,Music.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,629,And even voice acting.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,631,All that's left is to make a proper port.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,635,So that a single button press would let a Zero no Tsukaima fan launch the game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,636,With a translation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,637,Without a Japanese interface.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,642,Without all the unnecessary ass pain.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,660,"Meanwhile, I was working my ass off at my JOB like a fucking demon.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,664,And I really didn't have time for it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,669,Days went by like that.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,670,And one day our elephant sends me his test version of a visual novel.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,675,"It was made as an adaptation of the fanfic {i}""MNIMOST""{/i}.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,679,"Oh, free advertising.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,680,Read it {a=https://author.today/work/587313}here{/a}{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,688,"Quietly, so to speak...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,689,Dumped it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,693,"By that point, the workload at my JOB had eased up a little.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,697,And I remembered.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,709,Porting!{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,713,I downloaded a PS2 image of a Zero no Tsukaima game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,715,The first of the trilogy. Its title is Shouakuma to Harukaze no Concerto.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,716,Commonly known as:{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,719,"It was released in 2007, by the way.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,721,Then I installed an emulator.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,723,Set it up.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,725,I opened it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,727,The game starts.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,729,Everything is in Japanese.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,733,Expected.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,735,"I don't know Japanese, after all.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,739,I started looking for ways to add a translation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,741,That's how I found Luna Translator.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,743,{a=https://docs.lunatranslator.org/}A program{/a} that can translate text directly over a running game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,744,And it isn't limited to games either — it can translate text from practically any window.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,750,It's actually a pretty damn cool piece of software — my respect to the author{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,751,(｀・ω・´)ゞ,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,757,I launched the emulator with it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,759,And...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,761,It works.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,763,The dialogues really are translated on the fly.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,765,"But the interface, choices, menus...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,766,"I mean, the entire UI...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,769,They remained in the original.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,771,And that's when I realized.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,773,This wouldn't do.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,775,Advice like {i}'just learn Japanese and play — what's the problem'{/i} wouldn't help.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,777,An average Zero no Tsukaima fan would look at all this...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,779,And say:{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,798,And that's how the idea for the remaster was born.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,800,Rewrite the entire game on a new engine.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,802,I didn't spend long thinking about it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,804,I chose Ren'Py.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,806,"Even though I'm a web developer, and a front-end developer at that...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,810,I wanted to strangle a boa.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,811,"Ren'Py uses Python, aka Python, just so you know.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,813,And...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,819,God forbid I have to deal with this layout in Ren'Py.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,824,I thought.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,831,Continue{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,833,Return to chapter selection{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,847,So.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,849,"To make the remaster, I need the resources from the original game.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,851,I can extract the dialogue through Luna Translator.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,853,All that's left is to extract the audio files and images.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,857,I'll find out how to decode PS2 files.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,859,I find the right software.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,861,I try it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,863,I decoded the binaries.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,865,I got files in PS2 format.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,867,They still need to be decoded separately.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,871,There were no problems unpacking the images.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,873,But the images are small.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,878,Very small.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,884,So I spent an evening setting up an automatic upscale of all the files in the folder through ComfyUI.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,889,While preserving the alpha channel.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,893,There were no problems with the backgrounds and CGs.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,897,Everything's good.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,901,But the images that had an alpha channel...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,902,"In other words, a transparent background, simply put.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,904,Sprites.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,906,UI elements.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,908,That's where things got more interesting.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,910,The upscale works.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,914,But the edges of the image turn into some kind of mess.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,916,I tried online tools.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,918,Same problem.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,922,Alright.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,923,At least I have something.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,925,I fixed some of them by hand.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,931,I simply redrew the sprites {a=https://www.youtube.com/watch?v=GluUKYiwFTs}from scratch{/a}.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,940,Next in line was the audio.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,941,And that's where the biggest problems began.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,947,The audio decoded incorrectly.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,949,I tried vgmstream.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,950,It's a {a=https://github.com/vgmstream/vgmstream}tool{/a} for extracting and converting audio from game formats.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,952,I also tried foobar2000.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,953,That's a universal {a=https://www.foobar2000.org}audio player{/a} that can open all sorts of non-standard audio formats.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,955,It seemed like something did decode...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,961,But with stuttering.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,963,I struggled with it for a long time.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,965,Several evenings.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,971,And finally I found a way to properly decode the audio.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,973,MFAudio.,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,975,An old {a=https://www.zophar.net/utilities/ps2util/mfaudio-1-1.html}utility{/a} for working with game audio formats.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,977,Everything worked properly through it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,979,For music — 22050 Hz.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,980,"For sounds and voice acting — mono, 22050 Hz.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,987,That's it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,988,It works.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,994,But then I found out something else.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,996,If there are thirty music tracks...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,998,A couple dozen sound effects...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1000,Then the number of dialogue files turned out to be...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1018,And that's when I started to realize the full scale of this...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1021,"By the way, I only started playing through the game itself as I translated it.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1022,I could have just learned Japanese...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1023,Fly to Japan...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1024,Buy a PS2 and the original game there...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1025,And play through it...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1028,...,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1033,"Anyway, I wrote a script.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1035,It ran MFAudio on every STV file in the folder.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1037,STV is a PlayStation audio codec.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1039,And converted everything to WAV.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1041,It worked.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1046,Some audio files turned out to be corrupted.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1048,Oh well.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1052,A couple dozen of them — no big deal.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1053,The main problem was something else now.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1058,How do I match the audio to the dialogue?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1059,How do I find the right line among {color=#ff0000}sixteen thousand{/color} files?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1064,Continue{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1066,Return to chapter selection{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1080,I need to transcribe the audio into text.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1081,And automatically.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1085,I'm breaking out the neural network again.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1087,I have a finished script.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1089,Whisper for transcription.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1090,A neural network that listens to audio and turns human speech into text.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1092,Google Translator API for automatic translation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1093,"Basically, something that lets a program send text to Google Translate by itself and get the translation back.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1095,I tested it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1097,It works.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1099,I left it running overnight.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1101,Because that's exactly how long it needed.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1113,I get a CSV.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1114,A text file in table format.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1116,All the dialogue is saved.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1118,Excellent.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1120,I can make the remaster.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1124,＼(＾▽＾)／,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1130,And that's where development began.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1132,"Before that, I had only studied Python at a basic level.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1134,And Ren'Py has its own quirks when it comes to syntax.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1136,So a significant part of the project was made according to the principle:{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1145,I was kind of too lazy to dig through the documentation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1147,I mostly looked at finished games written in Ren'Py.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1149,"For the logic, I usually brought out the neural network.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1151,But the neural network and Ren'Py don't exactly get along.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1154,So I often had to use the scientific method of trial and error to figure out why some bullshit wasn't working.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1156,Dialogue is dialogue no matter where you are.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1157,Simple.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1158,But tedious.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1159,And when there are thousands of dialogues like that...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1160,That's when it gets fun.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1161,Especially when you don't just have to translate the text.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1162,You also need to figure out which voice recording belongs to it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1163,Check the translation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1164,Check how it is displayed.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1165,Check the choices.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1166,And make sure the game still works after all these manipulations.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1167,Sounds like real routine work.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1168,And that's exactly what it is.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1169,And it's not a quick job.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1170,Especially when you're doing it in three languages at once.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1171,And you're handling the voice acting on top of that.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1172,AI is used for the translation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1173,But everything is carefully checked manually.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1207,I had no idea how huge this game was when I took it on.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1211,I spent sleepless nights sitting there.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1213,Translated.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1215,...,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1217,Checked.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1219,...,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1221,Translated again.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1223,And that's how all my free time went into this.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1224,And all the time that wasn't free...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1226,( ╥ω╥ ),inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1231,Oh no.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1233,I chose the hard way.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1235,。゜゜(´Ｏ`) ゜゜。,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1237,This is a thankless job.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1239,But.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1247,Continue{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1249,Return to chapter selection{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1262,This is something I do for the soul.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1264,And I believe I've still made a good contribution to the fandom.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1266,Especially since I had help.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1272,Thanks to {a=https://t.me/Alex_Hrst}Alexander{/a}for helping with the translation!{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1280,Thanks to our {a=https://t.me/Infected_Dreamer}elephant-Konstantin{/a} and the {a=https://vk.ru/zeronotsukaima}Russian fandom{/a} for staying active even after all these years!{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1288,"And of course, thanks to Noboru Yamaguchi for creating Louise and the whole Zero no Tsukaima universe!{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1307,"And yet, the Japanese really went all out with this game.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1309,They voiced every single line.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1311,And if a line is repeated in a different dialogue variation...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1313,It's still voiced again.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1315,With a different intonation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1320,There were cases where a single line had three different voice versions.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1321,That's when it was repeated across different choice branches.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1326,"For example, like with Montmorency's hoho.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1346,So the duration and joy of Montmorency's hoho directly depends on your choice.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1352,Even the headmaster's bleating was recorded in three versions here.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1369,Can you picture the seiyuu's faces as they hoho and bleat into the microphone?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1370,"Still, they really put in the effort.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1371,You'd think...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1372,Why?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1373,But they did it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1375,"Three times, no less.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1376,(⊙_⊙),inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1379,And now I had to find all of them.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1381,"Thanks, Japan.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1382,(×_×),inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1384,But honestly.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1385,I've played several modern visual novels.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1386,"And not Japanese ones, by the way.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1387,"In terms of size, they barely even compare to a single chapter of this game.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1388,And that's awesome!{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1389,But it would be even cooler if the Japanese themselves had made a port.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1390,And if they had added at least English...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1391,(｡-ω-｡),inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1392,There are things like that on Steam right now. Clannad is a good example.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1393,And everyone wins. The publisher can make money too.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1404,Continue{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1406,Return to chapter selection{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1420,"And, I guess, a little about me.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1421,If you've somehow made it all the way to this chapter...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1422,👉👈,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1424,Then you've already figured out that I'm not a professional translator.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1425,And I'm not a professional visual novel developer either.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1427,"I'm a web developer, actually.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1431,JavaScript.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1432,and Java.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1433,Kek.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1437,Web.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1438,Websites.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1439,That's more or less what brought me here.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1441,But I had plenty of motivation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1442,Zero no Tsukaima isn't just a franchise to me.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1443,Louise has been my first and only waifu ever since we met.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1444,"As far as I remember, that was back in 2013.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1445,"So, quite a long time ago.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1446,That's why I'm happy to contribute to the development of this universe.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1447,And if thanks to this project even a few people can properly play one of the ZnT games...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1448,Then none of this was for nothing.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1449,This is a fan project.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1450,No commercial stuff.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1451,Simply out of love.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1452,And because someone had to do it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1455,Continue{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1457,Return to chapter selection{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1475,"Well, we can't forget about this.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1476,Let's see how far I've actually managed to get.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1477,Just a warning.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1478,Not very far.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1488,The rest are waiting their turn.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1490,And when I say 'the first chapter'...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1492,Don't picture five minutes of text.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1494,There are over a thousand voiced lines in there.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1496,And four months of work.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1504,For one chapter.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1507,Continue{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1510,Return to chapter selection{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1521,"Well, the big question.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1522,What's next?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1523,Well...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1525,"Right now, only a small part of the whole game is ready.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1526,But it's a start.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1527,"As they say, the most important thing is to start...{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1528,There's still the main story ahead.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1529,Many routes.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1530,And separate stories.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1532,So this won't be over quickly.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1533,But after this much work...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1543,"Four months for a single chapter is, to put it mildly, a fucking lot.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1544,I want to take a little break from translating.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1545,And generally take care of some other things in life.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1549,I can't promise that I'll come back to the translation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1550,"Again, this project has always been driven purely by enthusiasm.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1551,I don't know how long this break will last.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1552,And I don't know if I'll ever have enough time and motivation to continue.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1556,"Of course, I'd still love to see how the whole story ends.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1557,And I'd love for fans from all over the world to be able to properly play this game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1561,So...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1562,We'll see.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1564,"For now, I'm taking a break from the translation.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1566,I'm leaving the progress here anyway.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1567,Not as a promise of future updates.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1568,Just so you can see how far I actually got.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1570,But for now...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1571,If you find a bug — {a=https://t.me/timeasoff}let me know{/a}.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1572,If you spot a crappy translation — {a=https://t.me/timeasoff}let me know{/a}.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1573,If you want to help — even better.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1574,You don't need any particular skills to help.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1576,"In any case, if something is unclear, I'll explain and help.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1577,{a=https://t.me/timeasoff}Write here{/a}{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1579,If you just played the game and enjoyed it...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1581,Thank you too.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1585,And now...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1587,Get back to the game.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1589,I've already gotten ahead of myself here.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1602,"So, where was I?{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1604,"Oh, right. Two chapters. Four months. By hand.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1606,"The first two. Prologue and chapter one. The author did those himself, slowly, line by line.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1608,And then I thought — what if I don't do the rest myself?{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1612,I called in the agents.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1614,"Programs that can read, write and check text. A whole crowd of them.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1616,One reads the original Japanese.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1618,Another writes English.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1620,A third makes Russian.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1622,And a fourth just sits there and argues with the others.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1624,"An auditor. Its job is to say 'no, that's not what was said'.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1626,They argued. A lot.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1628,"One says 'she smiled', another says 'she forced a smile'.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1630,For a normal person it's the same thing.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1632,For an agent it's a whole investigation.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1634,They check every line against the Japanese source. Every single one.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1636,"I didn't sleep. Well, they didn't sleep.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1638,I just watched the logs scroll by.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1645,Twenty-nine chapters.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1647,"All of them. Translated, checked, re-checked and checked again.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1649,Seventeen thousand five hundred lines.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1651,"Dialogue, choices, thoughts, menus. Everything the player can read.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1653,A person would need years.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1655,The agents needed a week.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1657,＼(＾▽＾)／,inspect
+russian,RENPY_GAME/game/REMARK/remark.rpy,1663,But that's not even the funniest part.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1667,The audio.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1669,Sixteen thousand voice clips pulled out of the PS2 archive.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1671,I decoded them with an old utility from two thousand two.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1673,And most of it worked.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1675,But the short lines...{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1677,'Eh?' 'Hmm?' 'Ah?'{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1679,They came out sounding like a bag of gravel.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1681,"A stuttering, hissing mess instead of a human voice.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1685,I spent evenings on it.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1687,Tried one decoder. Tried another.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1689,Then the agents found a different one — straight from ffmpeg.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1691,It knows the old PlayStation audio format. The very same one the game used.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1693,Two hundred and twenty-five broken clips.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1695,Fixed. All of them.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1697,'Eh?' now actually sounds like 'eh?'.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1699,Can't hear the difference? Lucky you. The agents can.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1701,They measured it. Something called zero crossings.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1703,"A number that says how often the sound wave flips. Too high — it's noise, not speech.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1705,Machines are weird.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1707,But they work.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1713,So here we are.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1715,The whole game. In three languages. With working voices.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1717,And a story about how four months of work turned into one week.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1719,Not bad for a bunch of text-hungry programs.{#r},local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1721,"Thanks, agents.{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1743,"Yes, back to the stories{#r}",local old
+russian,RENPY_GAME/game/REMARK/remark.rpy,1747,"No, back to the game{#r}",local old
+russian,RENPY_GAME/game/TESTS_SCRITPS/qa_edge_images.rpy,121,time,test
+russian,RENPY_GAME/game/TESTS_SCRITPS/qa_intro_six.rpy,20,time,test
+russian,RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy,133,time,test
+russian,RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy,135,time,test
+russian,RENPY_GAME/game/TESTS_SCRITPS/qa_ps2_audio.rpy,137,Wait complete,test
+russian,RENPY_GAME/game/TESTS_SCRITPS/qa_shake.rpy,22,Shake test complete,test
+russian,RENPY_GAME/game/TESTS_SCRITPS/qa_stage_routes.rpy,126,time,test

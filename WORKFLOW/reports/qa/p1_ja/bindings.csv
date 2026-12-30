@@ -1,0 +1,76 @@
+﻿source,line,JA,entry,target,file,EN,RU
+2,139,いいと思うぜ,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:127,menu,menu,I think it's great!,"По-моему, здорово!"
+2,140,悪い！,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:129,menu,menu,Plenty!,"А то, что я мучаюсь!"
+2,141,どっちでもいい,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:132,menu,menu,I don't care.,Мне всё равно.
+2,344,そんなことできるか,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:377,menu,menu,Like hell I'd do that!,Как бы не так!
+2,345,分かった、渡そう,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:379,menu,menu,"All right, I'll hand her over.","Ладно, отдам её."
+2,346,ちょっと考えさせてくれ,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:382,menu,menu,Let me think for a moment.,Дай мне немного подумать.
+2,575,なにもしていない！,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:586,menu,menu,I didn't do anything!,Я ничего не делал!
+2,576,記憶にありません,RENPY_GAME\game\chapters\1\script-ch1_1.rpy:589,menu,menu,I don't recall.,Не припоминаю.
+2,945,シエスタの部屋,RENPY_GAME\game\chapters\1\script-ch1_3.rpy:11,si_room_ch1_3,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,Siesta's Room,Комната Сиесты
+2,946,ルイズの部屋,RENPY_GAME\game\chapters\1\script-ch1_3.rpy:12,l_room_ch1_3,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,Louise's Room,Комната Луизы
+2,947,廊下,RENPY_GAME\game\chapters\1\script-ch1_3.rpy:13,hallway_ch1_3,RENPY_GAME\game\chapters\1\script-ch1_3.rpy,Hallway,Коридор
+2,2270,図書館,RENPY_GAME\game\chapters\1\script-ch1_8.rpy:116,library_ch1_8,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,Library,Библиотека
+2,2271,キュルケの部屋,RENPY_GAME\game\chapters\1\script-ch1_8.rpy:117,k_room_ch1_8,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,Kirche's Room,Комната Кирхе
+2,2272,ルイズの部屋,RENPY_GAME\game\chapters\1\script-ch1_8.rpy:118,l_room_ch1_8,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,Louise's Room,Комната Луизы
+2,2273,廊下,RENPY_GAME\game\chapters\1\script-ch1_8.rpy:119,hallway_ch1_8,RENPY_GAME\game\chapters\1\script-ch1_8.rpy,Hallway,Коридор
+2,2674,ルイズ,RENPY_GAME\game\chapters\1\script-ch1_10.rpy:37,date_louise_1,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,Go on a date with Louise,Пойти на свидание с Луизой
+2,2675,シエスタ,RENPY_GAME\game\chapters\1\script-ch1_10.rpy:38,date_siesta_1,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,Go on a date with Siesta,Пойти на свидание с Сиестой
+2,2676,タバサ,RENPY_GAME\game\chapters\1\script-ch1_10.rpy:39,date_tabitha_1,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,Go on a date with Tabitha,Пойти на свидание с Табитой
+2,2677,キュルケ,RENPY_GAME\game\chapters\1\script-ch1_10.rpy:40,date_kirche_1,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,Go on a date with Kirche,Пойти на свидание с Кирхе
+2,2678,ハルナ,RENPY_GAME\game\chapters\1\script-ch1_10.rpy:41,date_haruna_1,RENPY_GAME\game\chapters\1\script-ch1_10.rpy,Go on a date with Haruna,Пойти на свидание с Харуной
+3,1661,廊下,RENPY_GAME\game\chapters\2\script-ch2_4.rpy:130,hallway_ch2_4,RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,Hallway,Коридор
+3,1662,厨房,RENPY_GAME\game\chapters\2\script-ch2_4.rpy:132,kitchen_ch2_4,RENPY_GAME\game\chapters\2\script-ch2_4b.rpy,Kitchen,Кухня
+3,1663,中庭,RENPY_GAME\game\chapters\2\script-ch2_4.rpy:134,yard_ch2_4,RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,Courtyard,Двор
+3,1664,教室,RENPY_GAME\game\chapters\2\script-ch2_4.rpy:136,classroom_ch2_4,RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,Classroom,Класс
+3,1665,ルイズの部屋,RENPY_GAME\game\chapters\2\script-ch2_4.rpy:138,l_room_ch2_4,RENPY_GAME\game\chapters\2\script-ch2_4c.rpy,Louise's Room,Комната Луизы
+3,2576,ルイズの部屋,RENPY_GAME\game\chapters\2\script-ch2_5.rpy:446,l_room_ch2_5,RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,Louise's Room,Комната Луизы
+3,2577,キュルケの部屋,RENPY_GAME\game\chapters\2\script-ch2_5.rpy:448,kirche_room_ch2_5,RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,Kirche's Room{#ch2.5_kroom},Комната Кирхе
+3,2578,タバサの部屋,RENPY_GAME\game\chapters\2\script-ch2_5.rpy:450,tabitha_room_ch2_5,RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,Tabitha's Room,Комната Табиты
+3,2579,廊下,RENPY_GAME\game\chapters\2\script-ch2_5.rpy:452,corridor_ch2_5,RENPY_GAME\game\chapters\2\script-ch2_5b.rpy,Hallway,Коридор
+3,2918,ルイズ,RENPY_GAME\game\chapters\2\script-ch2_6.rpy:246,date_louise_ch2_6,RENPY_GAME\game\chapters\2\script-ch2_6.rpy,Go on a date with Louise,Пойти на свидание с Луизой
+3,2919,シエスタ,RENPY_GAME\game\chapters\2\script-ch2_6.rpy:247,date_siesta_ch2_7,RENPY_GAME\game\chapters\2\script-ch2_7.rpy,Go on a date with Siesta,Пойти на свидание с Сиестой
+3,2920,タバサ,RENPY_GAME\game\chapters\2\script-ch2_6.rpy:248,date_tabitha_ch2_7,RENPY_GAME\game\chapters\2\script-ch2_7.rpy,Go on a date with Tabitha,Пойти на свидание с Табитой
+3,2921,キュルケ,RENPY_GAME\game\chapters\2\script-ch2_6.rpy:249,date_kirche_ch2_8,RENPY_GAME\game\chapters\2\script-ch2_8.rpy,Go on a date with Kirche,Пойти на свидание с Кирхе
+3,2922,ハルナ,RENPY_GAME\game\chapters\2\script-ch2_6.rpy:250,date_haruna_ch2_8,RENPY_GAME\game\chapters\2\script-ch2_8.rpy,Go on a date with Haruna,Пойти на свидание с Харуной
+4,763,廊下,RENPY_GAME\game\chapters\3\script-ch3_2.rpy:539,hallway_ch3_3,RENPY_GAME\game\chapters\3\script-ch3_3.rpy,Hallway,Коридор
+4,764,廊下,RENPY_GAME\game\chapters\3\script-ch3_2.rpy:541,siesta_hallway_ch3_3,RENPY_GAME\game\chapters\3\script-ch3_3.rpy,Hallway,Коридор
+4,765,教室,RENPY_GAME\game\chapters\3\script-ch3_2.rpy:543,classroom_ch3_3,RENPY_GAME\game\chapters\3\script-ch3_3.rpy,Classroom,Класс
+4,766,中庭,RENPY_GAME\game\chapters\3\script-ch3_2.rpy:545,courtyard_ch3_3,RENPY_GAME\game\chapters\3\script-ch3_3.rpy,Courtyard,Двор
+4,767,ルイズの部屋,RENPY_GAME\game\chapters\3\script-ch3_2.rpy:547,l_room_ch3_3,RENPY_GAME\game\chapters\3\script-ch3_3.rpy,Louise's Room,Комната Луизы
+6,5733,ルイズ,route,ch5_10_date_louise,RENPY_GAME\game\chapters\5\script-ch5_10.rpy,,
+6,5740,キュルケ,route,ch5_10_date_kirche,RENPY_GAME\game\chapters\5\script-ch5_10.rpy,,
+6,5747,タバサ,route,ch5_11_date_tabitha,RENPY_GAME\game\chapters\5\script-ch5_11.rpy,,
+6,5754,シエスタ,route,ch5_10_date_siesta,RENPY_GAME\game\chapters\5\script-ch5_10.rpy,,
+6,5761,アンリエッタ,route,ch5_11_date_henrietta,RENPY_GAME\game\chapters\5\script-ch5_11.rpy,,
+6,5768,ハルナ,route,ch5_11_date_haruna,RENPY_GAME\game\chapters\5\script-ch5_11.rpy,,
+7,1105,アンリエッタ,route,ch6_3_s1164,RENPY_GAME\game\chapters\6\script-ch6_3.rpy,,
+8,1238,アンリエッタ,route,ch7_3_s1169,RENPY_GAME\game\chapters\7\script-ch7_3.rpy,,
+11,641,図書館,RENPY_GAME\game\chapters\10\script-ch10_3.rpy:28,ch10_1449,RENPY_GAME\game\chapters\10\script-ch10_3.rpy,Library,Библиотека
+11,642,学院長室,RENPY_GAME\game\chapters\10\script-ch10_3.rpy:29,ch10_1454,RENPY_GAME\game\chapters\10\script-ch10_3.rpy,Headmaster's Office,Кабинет директора
+11,643,厨房,RENPY_GAME\game\chapters\10\script-ch10_3.rpy:30,ch10_1459,RENPY_GAME\game\chapters\10\script-ch10_3.rpy,Kitchen,Кухня
+11,644,廊下,RENPY_GAME\game\chapters\10\script-ch10_3.rpy:31,ch10_1464,RENPY_GAME\game\chapters\10\script-ch10_3.rpy,Corridor,Коридор
+11,1218,ハルナ,RENPY_GAME\game\chapters\10\script-ch10_2.rpy:886,date_haruna_ch10,RENPY_GAME\game\chapters\10\script-ch10_3.rpy,Go on a date with Haruna,Пойти на свидание с Харуной
+12,167,廊下,RENPY_GAME\game\chapters\11\script-ch11_1.rpy:273,ch11_x_1876,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Corridor,Коридор
+12,168,教室,RENPY_GAME\game\chapters\11\script-ch11_1.rpy:274,ch11_x_1881,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Classroom{#ch11_map_471_2},Класс
+12,169,中庭,RENPY_GAME\game\chapters\11\script-ch11_1.rpy:275,ch11_x_1886,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Courtyard,Двор
+12,170,食堂,RENPY_GAME\game\chapters\11\script-ch11_1.rpy:276,ch11_x_1890,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Dining hall{#ch11_map_471_4},Столовая
+12,708,表通り,RENPY_GAME\game\chapters\11\script-ch11_3.rpy:466,ch11_x_1895,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Main street,Главная улица
+12,709,裏通り,RENPY_GAME\game\chapters\11\script-ch11_3.rpy:467,ch11_x_1900,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Back alley{#ch11_map_483_2},Переулок
+12,710,街道,RENPY_GAME\game\chapters\11\script-ch11_3.rpy:468,ch11_x_1905,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Highway{#ch11_map_483_3},Дорога
+12,711,劇場,RENPY_GAME\game\chapters\11\script-ch11_3.rpy:469,ch11_x_1910,RENPY_GAME\game\chapters\extra\script-ch11_extra.rpy,Theater,Театр
+12,1390,ハルナ,route,date_haruna_ch11,RENPY_GAME\game\chapters\11\script-ch11_5.rpy,,
+12,1414,ハルナ,route,date_haruna_ch11,RENPY_GAME\game\chapters\11\script-ch11_5.rpy,,
+12,1439,ハルナ,route,date_haruna_ch11,RENPY_GAME\game\chapters\11\script-ch11_5.rpy,,
+12,1457,ハルナ,route,date_haruna_ch11,RENPY_GAME\game\chapters\11\script-ch11_5.rpy,,
+14,552,城前,RENPY_GAME\game\chapters\13\script-ch13_1.rpy:1057,ch13_2_scene_1469,RENPY_GAME\game\chapters\13\script-ch13_2.rpy,In front of the castle,Перед замком
+14,553,街道,RENPY_GAME\game\chapters\13\script-ch13_1.rpy:1058,ch13_2_scene_1470,RENPY_GAME\game\chapters\13\script-ch13_2.rpy,The street{#ch13_1_c_563_2},Улица
+14,554,裏通り,RENPY_GAME\game\chapters\13\script-ch13_1.rpy:1059,ch13_2_scene_1475,RENPY_GAME\game\chapters\13\script-ch13_2.rpy,The back alley,Задний переулок
+14,555,表通り,RENPY_GAME\game\chapters\13\script-ch13_1.rpy:1060,ch13_2_scene_1480,RENPY_GAME\game\chapters\13\script-ch13_2.rpy,The main street,Главная улица
+14,902,キュルケ,route,ch13_4_scene_1184,RENPY_GAME\game\chapters\13\script-ch13_4.rpy,,
+15,1492,キュルケ,route,ch14_4_scene_1189,RENPY_GAME\game\chapters\14\script-ch14_4.rpy,,
+19,2044,ルイズ,RENPY_GAME\game\chapters\18\script-ch18_4.rpy:1257,date_louise_ch18_4,RENPY_GAME\game\chapters\18\script-ch18_4.rpy,Go on a date with Louise,Пойти на свидание с Луизой
+22,1491,シエスタ,route,ch21_3_scene_1204,RENPY_GAME\game\chapters\21\script-ch21_3.rpy,,
+23,1924,シエスタ,route,ch22_5_scene_1209,RENPY_GAME\game\chapters\22\script-ch22_5.rpy,,
+26,1179,タバサ,route,ch25_3_scene_1214,RENPY_GAME\game\chapters\25\script-ch25_3.rpy,,
+27,2006,タバサ,route,ch26_5_scene_1219,RENPY_GAME\game\chapters\26\script-ch26_5.rpy,,

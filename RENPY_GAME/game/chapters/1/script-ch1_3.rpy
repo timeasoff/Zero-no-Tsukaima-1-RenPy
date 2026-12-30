@@ -233,7 +233,7 @@ label l_room_ch1_3:
 
     $ show_sprites(("l 1 sad", "s 1"))
     voice "ch1.3_s_044"
-    s "What is it?"
+    s "What is it?{#ps2_02_3800}"
 
     voice "ch1.3_l_008"
     l "Saito… Do you… want to go back home? To your world?"

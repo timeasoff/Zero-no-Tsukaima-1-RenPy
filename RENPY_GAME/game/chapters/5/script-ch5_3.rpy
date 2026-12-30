@@ -318,7 +318,7 @@ label ch5_3:
     # [lay0 +588 → t 1]
     $ show_sprites(("t 1", "k 1"))
     voice "ch5.3_t_001"
-    t "…Understood."
+    t "…Understood.{#ps2_06_1267}"
     # JA[15577]: ……了解。
     # [lay6 hide]
     $ show_sprites(("t 1"))

@@ -691,7 +691,7 @@ label ch12_3_scene_540:
     # サイト：……は？  [voice 8116]
     $ show_sprites(("ak 1 angry", "s 3 sad"))
     voice "ch12_s_123"
-    s "…Huh?"
+    s "…Huh?{#ps2_13_1446}"
 
     # [SPRITE   lay21    image=+1023, level=160, dir=1A]
     # アキナ：ち、違うんだ。

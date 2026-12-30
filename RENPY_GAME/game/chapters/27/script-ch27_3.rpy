@@ -26,7 +26,7 @@ label ch27_3_scene_994:
     # サイト：そうか……。  [voice 12824]
     $ show_sprites(("ak 1 sad", "s 8 sad"))
     voice "ch27_s_126"
-    s "I see…"
+    s "I see…{#ch2.5_s9570}"
 
     # サイト：（あとは、春奈の体を確保できれば……）
     th "Now, if we can just secure Haruna's body…{#ch27_s_127}"

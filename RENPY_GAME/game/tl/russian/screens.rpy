@@ -90,10 +90,10 @@ translate russian strings:
     new ">"
 
     old "Upload Sync"
-    new "Синхронизация загрузки"
+    new "Отправить сохранения на сервер"
 
     old "Download Sync"
-    new "Синхронизация скачивания"
+    new "Скачать сохранения с сервера"
 
     old "Display Mode"
     new "Режим экрана"

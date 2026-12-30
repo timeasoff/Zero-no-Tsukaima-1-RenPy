@@ -68,7 +68,7 @@ label ch1_2:
 
     $ show_sprites(("l 1", "m 1 sad"))
     voice "ch1.2_l_003"
-    l "Eh?"
+    l "Eh?{#ps2_02_771}"
     
     $ show_sprites(("l 1", "m 1 angry"))
     voice "ch1.2_m_006"

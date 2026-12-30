@@ -12,6 +12,7 @@ define o = Character(_("Osmond"), color="#ddd7d4")
 define m = Character(_("Montmorency"), color="#e2d79d")
 
 define villager = Character(_("Villager"), color="#797979")
+define sewer_rat = Character(_("Sewer Rat"), color="#797979")
 
 define commander = Character(_("Commander"), color="#797979")
 define soldier = Character(_("Soldier"), color="#797979")

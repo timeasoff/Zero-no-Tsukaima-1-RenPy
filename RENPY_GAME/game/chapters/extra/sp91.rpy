@@ -241,7 +241,7 @@ label sp91_scene_1705:
     pause(2.0)
     # [TRANS trans("crossfade", 1000)]
     # ………。……。…。
-    th "………{#sp91_s1705_015}"
+    th "……… …… …{#ch20_th_001}"
 
     # はぁ～～～～っ！
     voice "sp91_s1705_016"
@@ -299,7 +299,7 @@ label sp91_scene_1706:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
     $ dissolve_fx("l_s_sleep", type="cg")
-    th "…{#sp91_s1706_012}"
+    th "……… …… …{#ch20_th_001}"
 
     # （……はぁ。結局、ルイズは一日べったりだったし）
     th "…Whew. Louise really did stick to me all day.{#sp91_s1706_013}"
@@ -355,7 +355,7 @@ label sp91_scene_1707:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
     $ dissolve_fx("l_s_sleep", type="cg")
-    th "…{#sp91_s1707_009}"
+    th "……… …… …{#ch20_th_001}"
 
     # な、なあ。ルイズ。
     voice "sp91_s1707_010"
@@ -471,7 +471,7 @@ label sp91_scene_1709:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "…{#sp91_s1709_008}"
+    th "……… …… …{#ch20_th_001}"
 
     # さぁ、洗ってあげるわよ。早く背中向けなさい！
     voice "sp91_s1709_009"
@@ -2656,7 +2656,7 @@ label sp91_scene_1769:
 
     # ………。……。…。[EVENT_CG event    image=+185, level=80][TRANS
     $ dissolve_fx("l_s_sleep", type="cg")
-    th "…{#sp91_s1769_010}"
+    th "……… …… …{#ch20_th_001}"
 
     # ……むにゃむにゃ……。
     voice "sp91_s1769_011"
@@ -2961,7 +2961,7 @@ label sp91_scene_1776:
     # ………。……。…。[BG       stage    image=+90, level=200][TRANS
     $ fade_fx("sky_night", type="cg")
     pause(2.0)
-    th "……… …… …"
+    th "……… …… …{#ch20_th_001}"
 
     # ……スゥスゥ。
     voice "sp91_s1776_022"
@@ -3566,7 +3566,7 @@ label sp91_scene_1792:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "……… …… …"
+    th "……… …… …{#ch20_th_001}"
 
     # ……ま、まったく、無駄に広い背中ね。
     voice "sp91_s1792_009"
@@ -4338,7 +4338,7 @@ label sp91_scene_1808:
     # [EVENT_CG event    hide]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "……… …… …{#sp91_s1808_013}"
+    th "……… …… …{#ch20_th_001}"
 
     # （はあ、なんでこんなことに？）
     th "Man, how did I end up like this?{#sp91_s1808_014}"
@@ -4562,7 +4562,7 @@ label sp91_scene_1812:
     # [TRANS trans("crossfade", 1000)]
     # ………。……。…。[EVENT_CG event    image=+187, level=80][TRANS
     $ dissolve_fx("l_swimsuit", type="cg")
-    th "……… …… …{#p1q_17028}"
+    th "……… …… …{#ch20_th_001}"
 
     # ……はいっ、おしまいっ！
     voice "sp91_s1812_006"

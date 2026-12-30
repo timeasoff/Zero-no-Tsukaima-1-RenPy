@@ -36,7 +36,7 @@ translate russian strings:
     old "The Familiar Zero: The Little Devil and Spring Breeze Concerto"
     new "Фамильяр бездарной Луизы: Концерт маленькой чертовки и весеннего бриза"
 
-    old "The Familiar Zero: The Little Devil and Spring Breeze Concerto (Unnoficial remaster)"
+    old "The Familiar Zero: The Little Devil and Spring Breeze Concerto (Unofficial remaster)"
     new "Фамильяр бездарной Луизы: Концерт маленькой чертовки и весеннего бриза (Неофициальный ремастер)"
 
     old "The Familiar of Zero"

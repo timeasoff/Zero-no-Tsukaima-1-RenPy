@@ -8,9 +8,9 @@
 
 - нет
 
-## WARNING (320)
+## WARNING (381)
 
-- W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
+- W5 464 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens)
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12630: A theater troupe, a theater troupe.
@@ -53,6 +53,7 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:135: Chapter Six: 'Unexpected Scout'
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:303: Characters
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:292: Close
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:27490: Come on! Say 'ahhh'!
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:375: Consume
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:547: DOWN
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:338: Defense
@@ -77,14 +78,15 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:483: Herb
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:409: Heroism
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17679: Hey there, Tabitha~.
-- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:207: Hide user interface.
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17178: Hiraga-kun is Louise-san's familiar. Of course you're taken care of. B
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:386: Increases accuracy of 1 ally
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:398: Increases attack power of 1 ally
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:395: Increases defense of 1 ally
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:392: Increases speed of 1 ally
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:327: Info
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1518: Is this some kind of punishment game?
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:300: Items
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45369: K-kyaaaiin!!
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:237: Left Trigger\nLeft Bumper
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:367: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:364: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
@@ -161,15 +163,30 @@
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36445: …{#dupmerge_0017}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42919: …{#dupmerge_0018}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44208: …{#dupmerge_0019}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45830: …{#sp91_s1706_012}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45857: …{#sp91_s1707_009}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45915: …{#sp91_s1709_008}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:46910: …{#sp91_s1769_010}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:824: …… {#dupmerge_0020}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:907: …… {#dupmerge_0021}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:130: …….{#ch5_8_th_008}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:43969: ……Huh?
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:40747: ……{#ch6_t_004}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:1060: ……… / …… / …
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:47075: ……… …… …
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:815: ……… …… …{#ch10_s_119}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:30: ……… …… …{#ch5_11_th_009}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:98: ……… …… …{#dupmerge_0022}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49193: ……… …… …{#p1p_15178}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49205: ……… …… …{#p1q_15729}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49208: ……… …… …{#p1q_15758}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49211: ……… …… …{#p1q_15833}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49214: ……… …… …{#p1q_17028}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:47746: ……… …… …{#sp91_s1808_013}
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45803: ………{#sp91_s1705_015}
 - W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:33184: ………………
-- W5 468 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42904: ………。……。…。
+- W5 464 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens)
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12626: A theater troupe, a theater troupe.
@@ -212,6 +229,7 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:135: Chapter Six: 'Unexpected Scout'
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:305: Characters
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:294: Close
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:27493: Come on! Say 'ahhh'!
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:378: Consume
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:551: DOWN
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:340: Defense
@@ -236,14 +254,15 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:487: Herb
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:410: Heroism
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17675: Hey there, Tabitha~.
-- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:200: Hide user interface.
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17174: Hiraga-kun is Louise-san's familiar. Of course you're taken care of. B
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:390: Increases accuracy of 1 ally
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:396: Increases attack power of 1 ally
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:402: Increases defense of 1 ally
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:393: Increases speed of 1 ally
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:329: Info
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1518: Is this some kind of punishment game?
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:302: Items
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45360: K-kyaaaiin!!
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:230: Left Trigger\nLeft Bumper
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:370: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is "Kirc
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:367: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is "Tabi
@@ -320,22 +339,65 @@
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36440: …{#dupmerge_0017}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0018}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49087: …{#dupmerge_0019}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45821: …{#sp91_s1706_012}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45848: …{#sp91_s1707_009}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45906: …{#sp91_s1709_008}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:46901: …{#sp91_s1769_010}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:905: …… {#dupmerge_0020}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49083: …… {#dupmerge_0021}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:130: …….{#ch5_8_th_008}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:43962: ……Huh?
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:40744: ……{#ch6_t_004}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:1058: ……… / …… / …
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:47066: ……… …… …
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:815: ……… …… …{#ch10_s_119}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:30: ……… …… …{#ch5_11_th_009}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:98: ……… …… …{#dupmerge_0022}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49200: ……… …… …{#p1p_15178}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49212: ……… …… …{#p1q_15729}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49215: ……… …… …{#p1q_15758}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49218: ……… …… …{#p1q_15833}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49221: ……… …… …{#p1q_17028}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:47737: ……… …… …{#sp91_s1808_013}
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45794: ………{#sp91_s1705_015}
 - W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:33179: ………………
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:42901: ………。……。…。
 - W2 29 ogg not referenced by any script
+- I1 ch0: 16 script strings > 15 source talk
+- I1 ch1: 1319 script strings > 1244 source talk
+- I1 ch2: 1468 script strings > 1382 source talk
+- I1 ch3: 1175 script strings > 1078 source talk
+- I1 ch4: 1143 script strings > 1072 source talk
+- I1 ch5: 1580 script strings > 1470 source talk
+- I1 ch6: 466 script strings > 431 source talk
+- I1 ch7: 358 script strings > 336 source talk
+- I1 ch8: 387 script strings > 378 source talk
+- I1 ch9: 121 script strings > 120 source talk
+- I1 ch10: 531 script strings > 492 source talk
+- I1 ch12: 469 script strings > 450 source talk
+- I1 ch13: 428 script strings > 396 source talk
+- I1 ch14: 473 script strings > 444 source talk
+- I1 ch15: 429 script strings > 407 source talk
+- I1 ch16: 145 script strings > 138 source talk
+- I1 ch17: 303 script strings > 282 source talk
+- I1 ch18: 618 script strings > 589 source talk
+- I1 ch19: 388 script strings > 378 source talk
+- I1 ch20: 163 script strings > 162 source talk
+- I1 ch21: 579 script strings > 541 source talk
+- I1 ch22: 540 script strings > 512 source talk
+- I1 ch23: 379 script strings > 354 source talk
+- I1 ch24: 137 script strings > 133 source talk
+- I1 ch25: 542 script strings > 507 source talk
+- I1 ch26: 637 script strings > 612 source talk
+- I1 ch27: 362 script strings > 346 source talk
 - I1 ch28: 213 script strings > 206 source talk
 
-## INFO (5)
+## INFO (6)
 
-- speakers defined: 40
+- speakers defined: 41
 - overlay K: max=36 used=34 next_free=37
 - voices: refs=15812 ogg=15835 missing=0
+- I1 ch11: strings=451 source_talk=618 (gap expected)
 - image map: ids=313 named=311 open=2 | placeholders=0 in 0 file(s)
-- labels=1603 rpy=269 strings(strict=17787) tl_old=japanese:18320,russian:18347
+- labels=1603 rpy=269 strings(strict=17791) tl_old=japanese:18343,russian:18370
 

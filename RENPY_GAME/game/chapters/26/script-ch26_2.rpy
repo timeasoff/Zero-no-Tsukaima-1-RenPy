@@ -329,7 +329,7 @@ label ch26_2_scene_946:
 
     # ルイズ：姫さま……。  [voice 6864]
     voice "ch26_l_042"
-    l "Princess…{#dupmerge_0009}"
+    l "Princess…{#dupmerge_0009}{#ps2_27_767}"
 
     # サイト：……。  [voice 12575]
     voice "ch26_s_065"
@@ -681,7 +681,7 @@ label ch26_2_scene_951:
 
     # サイト：そうか……。  [voice 12589]
     voice "ch26_s_079"
-    s "I see…"
+    s "I see…{#ch2.5_s9570}"
 
     # [SPRITE   lay6     image=+709, level=160, dir=2A]
     # キュルケ：元気出して、ダーリン。

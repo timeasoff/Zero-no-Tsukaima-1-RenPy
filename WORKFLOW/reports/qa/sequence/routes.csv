@@ -1,0 +1,7 @@
+route,id,epilogue,score1,score2,score3,score4,score5,score6,state,likes,menus,maps,restart,result
+louise,1,ch20_scene_770,230,40,90,-20,80,10,3,71,94,20,same,PASS
+kirche,2,ch16_1_scene_665,50,170,60,10,80,10,2,71,99,31,same,PASS
+tabitha,3,ch28_2_scene_1008,50,40,300,10,80,10,3,71,99,22,same,PASS
+siesta,4,ch24_1_scene_899,20,40,90,140,80,10,2,72,102,24,same,PASS
+henrietta,5,ch9_scene_430,90,40,90,10,160,10,2,68,91,23,same,PASS
+haruna,6,ch12_4_scene_544,20,40,60,10,80,200,2,73,108,33,same,PASS

@@ -4,34 +4,34 @@ translate japanese strings:
     new "（今夜……誰に会おう……）"
 
     old "What kind of photo could it be?{#ch5_11_th_001}"
-    new "どんな写真なんだろう？"
+    new "（え、それって、どんな写真だろ？）"
 
     old "…That would make me really jealous.{#ch5_11_th_002}"
-    new "……恋人の写真だったら、嫉妬するな。"
+    new "（……だったらスゴく悔しいなあ）"
 
     old "…As if that could be it!{#ch5_11_th_003}"
-    new "……そんなわけないだろ！"
+    new "（……んな、わきゃないって！）"
 
     old "S-she really does carry a picture of me in her bag…{#ch5_11_th_004}"
-    new "本当だ……。春奈は俺の写真をバッグに入れていた。"
+    new "（……ほ、本当かよ。　バッグに俺の写真を入れてるなんて）"
 
     old "Man, I was fine a minute ago, but now that it's sunk in… I'm starting to feel embarrassed.{#ch5_11_th_005}"
-    new "うわ……。前は気にならなかったけど、気づいてみると……恥ずかしくなってきた。"
+    new "（うわっ、今までなんともなかったのに　意識しちまったら……。　なんだか恥ずかしくなってきちまったな）"
 
     old "…Wait a minute. Why's the princess in full royal regalia in here?!{#ch5_11_th_006}"
-    new "……っていうか、なんでこんな部屋でお姫さまが女王の正装を着てるんだ！？"
+    new "（……おいおい。　なんでこんな部屋の中でお姫さまが　女王の正装をしてるんだよ！）"
 
     old "…Right. Now that the play's over, the princess has to go back to the castle.{#ch5_11_th_007}"
-    new "……そうだ。劇が終われば、お姫さまは城へ帰らなきゃならない。"
+    new "（……そうだよな。　舞台が終わってしまえば　お姫さまは城に戻らなきゃならない）"
 
     old "Maybe the time she spent onstage was what she treasured most.{#ch5_11_th_008}"
-    new "舞台に立っていた時間が、姫にとって一番大切だったのかもしれない。"
+    new "（もしかしたら、お姫さまはこの舞台の上での　時間を一番尊んでいたのかもしれないな）"
 
     old "……… …… …{#ch5_11_th_009}"
     new "……… …… …"
 
     old "Was I supposed to say yes after all?{#ch5_11_th_010}"
-    new "ここは断っちゃいけなかったんだよな？"
+    new "（やっぱりここは断っては　駄目なところだったのか？）"
 
     old "Oh, right. No rehearsal today.{#ch5.6_th_001}"
     new "（はあ、今日は練習が休みか）"
@@ -162,10 +162,10 @@ translate japanese strings:
 
 
     old "W-what do I do? What am I supposed to do when a girl starts crying?{#ch8_th_409a}"
-    new "（ど、どうしよう。 / 女の子が泣いちゃったら、 / 一体どうすればいいんだ？）"
+    new "（ど、どうしよう。女の子が泣いちゃったら、一体どうすればいいんだ？）"
 
     old "What's gotten into the princess? She's blushing like crazy…{#ch8_th_412a}"
-    new "（お姫さま、どうしたんだ？ / あんなに顔を真っ赤にして……）"
+    new "（お姫さま、どうしたんだ？あんなに顔を真っ赤にして……）"
 
     old "One moment she was leaning in, and then I felt something warm and soft… Was that… the princess's lips?!"
     new "（今、詰め寄られたかと思ったら、暖かくて柔らかい感触が……。お姫さまの唇が……っ！）"
@@ -174,19 +174,19 @@ translate japanese strings:
     new "（虚無のことは誰にも言えないからな……）"
 
     old "Looks like Weatherby still doesn't know much about the power of the Void. We've still got a chance…{#ch8_3_thought_5}"
-    new "（ウェザリーは、まだ虚無の力について / あまりよく分かっていないみたいだ。 / まだ、隙はある……）"
+    new "（ウェザリーは、まだ虚無の力についてあまりよく分かっていないみたいだ。まだ、隙はある……）"
 
     old "A village? So this art was passed down in Weatherby's home village?{#ch8_3_thought_6}"
-    new "（村？ / ウェザリーの生まれた村が、 / この技を伝えていたのか？）"
+    new "（村？ウェザリーの生まれた村が、この技を伝えていたのか？）"
 
     old "Oh, right. Void magic takes a huge toll on your willpower…{#ch8_3_thought_7}"
-    new "（そっか、虚無の魔法は、 / 精神力をめちゃくちゃ消費するんだっけ……）"
+    new "（そっか、虚無の魔法は、精神力をめちゃくちゃ消費するんだっけ……）"
 
     old "Wait! Is Louise setting me up?!{#ch9_s_008}"
     new "（はっ！ /　これはルイズの罠か！）"
 
     old "Did she use that spell to conjure up a fake princess so she can punish me the second I throw myself at her?!{#ch9_s_009}"
-    new "（例の魔法で、お姫さまの幻を俺に見せて、 /　ここで俺が飛びついたところで / お仕置きって罠！！？）"
+    new "（例の魔法で、お姫さまの幻を俺に見せて、ここで俺が飛びついたところでお仕置きって罠！？）"
 
     old "Oh no! What's Guiche of all people doing here?!{#ch9_s_022}"
     new "（うわー！？ /　なんでよりによってギーシュが /　こんなところにー！）"
@@ -198,7 +198,7 @@ translate japanese strings:
     new "（それでもお姫さまは、楽しかったらしく、 /　俺にまた会いに来ると言って、帰っていった）"
 
     old "After all that, Weatherby lifted the spell on Haruna… the one that had put her under Akina's control.{#ch9_s_049}"
-    new "（春奈……正確にはアキナに支配された / 状態の春奈は、あの後ウェザリーに / 魔法を解いてもらった）"
+    new "（春奈……正確にはアキナに支配された状態の春奈は、あの後ウェザリーに魔法を解いてもらった）"
 
     old "And Akina never appeared again…{#ch9_s_050}"
     new "（それから、アキナが再び現れることも /　なくなり……）"
@@ -1405,17 +1405,17 @@ translate japanese strings:
     new "（お姫さま……真面目なだけに、　こういうときは辛いんだろうな……）"
 
     old "My master'll only complain if I ignore her. Maybe I'll go see what she's up to."
-    new "（そうだな、放っとくとなにかとうるさいし、 / ここはご主人様に声かけてみるか）"
+    new "（そうだな、放っとくとなにかとうるさいし、ここはご主人様に声かけてみるか）"
 
     old "If Siesta's got the day off, maybe I'll ask her along."
-    new "（そうだな、仕事が休みのようなら、 / シエスタを誘ってみるか）"
+    new "（そうだな、仕事が休みのようなら、シエスタを誘ってみるか）"
 
     old "It's such a nice day. Maybe I'll ask Tabitha to come out for a walk with me for a change."
-    new "（そうだな、こんないい天気だし、 / たまにはタバサも誘って外に出てみようかな）"
+    new "（そうだな、こんないい天気だし、たまにはタバサも誘って外に出てみようかな）"
 
     old "Right, since I've got the chance, maybe I'll invite Kirche."
-    new "（そうだな、せっかくだからここは / キュルケを誘ってみるか）"
+    new "（そうだな、せっかくだからここはキュルケを誘ってみるか）"
 
     old "Right, she must be bored all by herself — maybe I'll invite Haruna."
-    new "（そうだな、１人じゃ退屈してるだろうし、 / 春奈を誘ってみるか）"
+    new "（そうだな、１人じゃ退屈してるだろうし、春奈を誘ってみるか）"
 

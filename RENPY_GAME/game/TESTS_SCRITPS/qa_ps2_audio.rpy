@@ -33,9 +33,9 @@ testsuite qa_ps2_audio:
         $ qa_art_capture("se1_1199")
         $ renpy.music.stop(channel="se1", fadeout=0)
         run Jump("ch8_3_425")
-        advance until "It can be broken" timeout 60.0
+        advance until "And yet I have. I know you give orders" timeout 60.0
         assert eval (store._last_voice_play == "audio/voices/ch8_h_077_full.ogg")
-        advance until "I simply used magic" timeout 15.0
+        advance until "I simply use magic to block that sound." timeout 15.0
         assert eval (store._last_voice_play == "audio/voices/ch8_h_078_full.ogg")
         run Jump("ch17_1_scene_675")
         advance until "A map of the capital" timeout 30.0
@@ -61,7 +61,7 @@ testsuite qa_ps2_audio:
         pause 2.0
         assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0043.ogg")
         run Jump("ch6_2_s369")
-        advance until "This was supposed to be a morning walk" timeout 30.0
+        advance until "We set out for a morning walk" timeout 30.0
         assert eval (renpy.music.get_playing(channel="se1") is None)
         $ renpy.music.stop(channel="se1", fadeout=0)
         run Jump("ch6_s1429")
@@ -117,7 +117,7 @@ testsuite qa_ps2_audio:
         assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
         $ renpy.music.stop(channel="se1", fadeout=0)
         run Jump("ch12_3_scene_539")
-        advance until "being inside a castle" timeout 30.0
+        advance until "I can never relax in a castle." timeout 30.0
         assert eval (renpy.music.get_playing(channel="se1") == "audio/sfx/sfx_0037.ogg")
         advance until "a ponytail" timeout 30.0
         assert eval (renpy.music.get_playing(channel="se1") is None)

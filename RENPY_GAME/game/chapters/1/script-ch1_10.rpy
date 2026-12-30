@@ -372,7 +372,7 @@ label date_tabitha_1:
     t "…I'd rather read a book."
 
     voice "ch1.10_s_041"
-    s "Ah… I see."
+    s "Ah… I see.{#ps2_02_3097}"
 
     th "Books, huh… I still can't read the writing here."
 

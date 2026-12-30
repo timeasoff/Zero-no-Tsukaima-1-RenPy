@@ -7,65 +7,79 @@
 # ИЗОБРАЖЕНИЯ
 # ------------------------------------------------------------
 
-image cr1 = "../remark/cr1.webp"
-image cr2 = "../remark/cr2.webp"
-image cr3 = "../remark/cr3.webp"
-image cr4 = "../remark/cr4.webp"
-image cr5 = "../remark/cr5.webp"
+init -1 python:
+    remark_missing_images = []
 
-image dead_face = "../remark/pics/dead_face.webp"
-image oh_my = "../remark/pics/oh_my.webp"
-image press_button = "../remark/pics/press_button.webp"
-image rage = "../remark/pics/rage.webp"
-image rainbow = "../remark/pics/rainbow.webp"
+    def remark_image(path):
+        # Prefer packaged artwork, then the original external WebP directory.
+        for candidate in ("REMARK/" + path, "../remark/" + path.rsplit(".", 1)[0] + ".webp"):
+            if renpy.loadable(candidate):
+                return Image(candidate)
+        remark_missing_images.append(path)
+        return Image("REMARK/" + path)
 
-image halkeginia_online = "../remark/pics/halkeginia_online.webp"
-image halkeginia_online_mini = "../remark/pics/halkeginia_online_mini.webp"
+init 999 python:
+    remark_available = not remark_missing_images
 
-image think = "../remark/pics/think.webp"
+image cr1 = remark_image("cr1.png")
+image cr2 = remark_image("cr2.png")
+image cr3 = remark_image("cr3.png")
+image cr4 = remark_image("cr4.png")
+image cr5 = remark_image("cr5.png")
 
-image louise_gm = "../remark/pics/louise_gm.webp"
-image enjoy = "../remark/pics/enjoy.webp"
-image hacker = "../remark/pics/hacker.webp"
-image zaputalsa = "../remark/pics/zaputalsa.webp"
-image models = "../remark/pics/models.webp"
-image models_koikatsu = "../remark/pics/models_koikatsu.webp"
-image tiff = "../remark/pics/tiff.webp"
-image durka = "../remark/pics/durka.webp"
-image slonyara = "../remark/pics/slonyara.webp"
-image sobranie = "../remark/pics/sobranie.webp"
-image mnimost = "../remark/pics/mnimost.webp"
-image mnimost2 = "../remark/pics/mnimost2.webp"
-image nu_naher = "../remark/pics/nu_naher.webp"
-image patrik = "../remark/pics/patrik.webp"
-image epic = "../remark/pics/epic.webp"
-image respect = "../remark/pics/respect.webp"
-image gorin = "../remark/pics/gorin.webp"
-image python = "../remark/pics/python.webp"
-image yyy = "../remark/pics/yyy.webp"
-image bund = "../remark/pics/bund.webp"
-image small = "../remark/pics/small.webp"
-image okak = "../remark/pics/okak.webp"
-image dich = "../remark/pics/dich.webp"
-image drawing = "../remark/pics/drawing.webp"
-image drawing2 = "../remark/pics/drawing2.webp"
-image pending = "../remark/pics/pending.webp"
-image dog = "../remark/pics/dog.webp"
-image pizdech = "../remark/pics/pizdech.webp"
-image tinkoff = "../remark/pics/tinkoff.webp"
-image bonk = "../remark/pics/bonk.webp"
-image js = "../remark/pics/js.webp"
-image monkey = "../remark/pics/monkey.webp"
+image dead_face = remark_image("pics/dead_face.webp")
+image oh_my = remark_image("pics/oh_my.webp")
+image press_button = remark_image("pics/press_button.webp")
+image rage = remark_image("pics/rage.webp")
+image rainbow = remark_image("pics/rainbow.webp")
+
+image halkeginia_online = remark_image("pics/halkeginia_online.webp")
+image halkeginia_online_mini = remark_image("pics/halkeginia_online_mini.webp")
+
+image think = remark_image("pics/think.webp")
+
+image louise_gm = remark_image("pics/louise_gm.webp")
+image enjoy = remark_image("pics/enjoy.webp")
+image hacker = remark_image("pics/hacker.webp")
+image zaputalsa = remark_image("pics/zaputalsa.webp")
+image models = remark_image("pics/models.webp")
+image models_koikatsu = remark_image("pics/models_koikatsu.webp")
+image tiff = remark_image("pics/tiff.webp")
+image durka = remark_image("pics/durka.webp")
+image slonyara = remark_image("pics/slonyara.webp")
+image sobranie = remark_image("pics/sobranie.webp")
+image mnimost = remark_image("pics/mnimost.webp")
+image mnimost2 = remark_image("pics/mnimost2.webp")
+image nu_naher = remark_image("pics/nu_naher.webp")
+image patrik = remark_image("pics/patrik.webp")
+image epic = remark_image("pics/epic.webp")
+image respect = remark_image("pics/respect.webp")
+image gorin = remark_image("pics/gorin.webp")
+image python = remark_image("pics/python.webp")
+image yyy = remark_image("pics/yyy.webp")
+image bund = remark_image("pics/bund.webp")
+image small = remark_image("pics/small.webp")
+image okak = remark_image("pics/okak.webp")
+image dich = remark_image("pics/dich.webp")
+image drawing = remark_image("pics/drawing.webp")
+image drawing2 = remark_image("pics/drawing2.webp")
+image pending = remark_image("pics/pending.webp")
+image dog = remark_image("pics/dog.webp")
+image pizdech = remark_image("pics/pizdech.webp")
+image tinkoff = remark_image("pics/tinkoff.webp")
+image bonk = remark_image("pics/bonk.webp")
+image js = remark_image("pics/js.webp")
+image monkey = remark_image("pics/monkey.webp")
 
 
-image alex = "../remark/pics/alex.webp"
-image nobory = "../remark/pics/nobory.webp"
+image alex = remark_image("pics/alex.webp")
+image nobory = remark_image("pics/nobory.webp")
 
-image l_run00 = "../remark/pics/l_run00.webp"
-image l_run01 = "../remark/pics/l_run01.webp"
-image l_run02 = "../remark/pics/l_run02.webp"
-image l_run03 = "../remark/pics/l_run03.webp"
-image l_run04 = "../remark/pics/l_run04.webp"
+image l_run00 = remark_image("pics/l_run00.webp")
+image l_run01 = remark_image("pics/l_run01.webp")
+image l_run02 = remark_image("pics/l_run02.webp")
+image l_run03 = remark_image("pics/l_run03.webp")
+image l_run04 = remark_image("pics/l_run04.webp")
 image l_run = Animation(
     "l_run00", 0.2,
     "l_run01", 0.2,
@@ -74,12 +88,12 @@ image l_run = Animation(
     "l_run04", 0.2,
 )
 
-image pepit0 = "../remark/pics/pepit0.webp"
-image pepit1 = "../remark/pics/pepit1.webp"
-image pepit2 = "../remark/pics/pepit2.webp"
-image pepit3 = "../remark/pics/pepit3.webp"
-image pepit4 = "../remark/pics/pepit4.webp"
-image pepit5 = "../remark/pics/pepit5.webp"
+image pepit0 = remark_image("pics/pepit0.webp")
+image pepit1 = remark_image("pics/pepit1.webp")
+image pepit2 = remark_image("pics/pepit2.webp")
+image pepit3 = remark_image("pics/pepit3.webp")
+image pepit4 = remark_image("pics/pepit4.webp")
+image pepit5 = remark_image("pics/pepit5.webp")
 image pepit = Animation(
     "pepit0", 0.2,
     "pepit1", 0.2,
@@ -161,6 +175,8 @@ screen japanese_film_overlay():
 # ============================================================
 
 label remark:
+    if not remark_available:
+        return
     stop music fadeout 1.0
     play sound keyboard loop
     scene black
@@ -1324,20 +1340,20 @@ label remark_japanese:
     centered "{size=+14}{color=#ffffff}Version one{/color}{/size}{#r}"
 
     voice "ch1.6_m_002"
-    m "...Hohoho."
+    m "…Hohoho."
 
     $ show_sprites(("l 3 angry", "m 4 happy"))
     centered "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
 
     voice "ch1.6_m_002-2"
-    m "...Hohoho."
+    m "…Hohoho."
 
     $ show_sprites(("k 1", "m 4 happy", "l 3 angry"), center_front=True)
 
     centered "{size=+14}{color=#ffffff}Version three{/color}{/size}{#r}"
 
     voice "ch1.6_m_002-3"
-    m "...Ohohoho."
+    m "…Ohohoho."
 
     tms "So the duration and joy of Montmorency's hoho directly depends on your choice.{#r}"
 
@@ -1350,17 +1366,17 @@ label remark_japanese:
     centered "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
 
     voice "ch1.7_o_016"
-    o "Now, now, just consider it extra lessons while the repairs are underway."
+    o "Think of it as a little extra homework until the repairs are done."
 
     centered "{size=+14}{color=#ffffff}Version two{/color}{/size}{#r}"
 
     voice "ch1.7_o_016-2"
-    o "Now, now, just consider it extra lessons while the repairs are underway."
+    o "Think of it as a little extra homework until the repairs are done."
 
     centered "{size=+14}{color=#ffffff}Version three{/color}{/size}{#r}"
 
     voice "ch1.7_o_016-3"
-    o "Now, now, just consider it extra lessons while the repairs are underway."
+    o "Think of it as a little extra homework until the repairs are done."
 
     th_tms "Can you picture the seiyuu's faces as they hoho and bleat into the microphone?{#r}"
     tms "Still, they really put in the effort.{#r}"

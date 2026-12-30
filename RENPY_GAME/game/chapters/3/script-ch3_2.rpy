@@ -473,7 +473,7 @@ label ch3_153:
             $ show_sprites(("l 1 angry", "s 1"))
 
             voice "ch3.2_l_033"
-            l "Mmm…"
+            l "Mmm…{#ps2_04_722}"
 
             $ show_sprites(("l 1 angry", "s 3"))
 

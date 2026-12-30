@@ -1462,13 +1462,13 @@ translate japanese strings:
     new "よく分からない"
 
     old "Louise is just half-asleep!"
-    new "ルイスが寝ぼけたんだ！"
+    new "ルイズが寝ぼけたんだ！"
 
     old "We need a witness's testimony here!"
     new "ここは第三者の証言を！"
 
     old "I'll wake up Louise and let her explain it herself."
-    new "ルイスを起こして説明させよう"
+    new "ルイズを起こして説明させよう"
 
     old "Ask Tabitha"
     new "タバサに訊ねる"

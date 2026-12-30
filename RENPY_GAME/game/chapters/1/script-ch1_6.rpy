@@ -186,7 +186,7 @@ label ch1_6:
 
             $ show_sprites(("l 3 sad", "si 1 sad"))
             voice "ch1.6_si_002-2"
-            si "That's right. I told Miss Montmorency, but I didn't say a word to anyone else…"
+            si "That's right. I told Miss Montmorency, but I didn't say a word to anyone else…{#ps2_02_1482}"
 
             $ show_sprites(("l 3 angry", "si 1 sad"))
             voice "ch1.6_l_006-2"

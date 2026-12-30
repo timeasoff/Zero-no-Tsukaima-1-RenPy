@@ -224,7 +224,7 @@ label library_ch1_8:
             t "…A survey of recent theories and debates in various countries on the unusual effects of layering Fire magic over Wind magic."
             
             voice "ch1.8_s_012-2"
-            s "Eh?"
+            s "Eh?{#e?}"
 
             voice "ch1.8_t_003-2"
             t "…You don't need to understand it."
@@ -270,7 +270,7 @@ label library_ch1_8:
             t "…A survey of recent theories and debates in various countries on the unusual effects of layering Fire magic over Wind magic."
             
             voice "ch1.8_s_012-3"
-            s "Eh?"
+            s "Eh?{#e?}"
 
             voice "ch1.8_t_003-3"
             t "…So there's no point in you reading it."

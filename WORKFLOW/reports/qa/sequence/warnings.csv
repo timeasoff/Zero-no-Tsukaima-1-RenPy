@@ -1,0 +1,382 @@
+﻿item,in_prior,decision,evidence
+- W5 464 string(s) outside RENPY_GAME/game/chapters/ missing in tl/japanese (UI/screens),False,WARNING / PRESERVED — FUNCTIONAL,"REMARK own locale files, tests, emoticons. See soft.csv."
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:361: A Japanese boy who was summoned to this world by Louise.\nHe is treate,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:355: A maid working at Tristain Academy of Magic.\nSince she is a commoner,",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12630: A theater troupe, a theater troupe.",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:344: Accuracy,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:162: Advance dialogue and activate interface.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:168: Advance dialogue without making choices.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:341: Agility,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:440: Air Force,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:434: Air Needle,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:1514: As I thought, Haruna was worrying. / When I find Haruna, / what should",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:352: Attack,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_logic.rpy | RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:335: Attack Power,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:565: Attack type,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:378: Attacks a single enemy,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:381: Attacks all enemies,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:75: Automatic saves,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\mobile_screen.rpy | RENPY_GAME\game\scripts\system\load_save_screen.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:309: Battle Participants,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:297: Battle Preparation,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\0\script-ch0.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:474: Bread,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy | RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17199: But I'm looking forward to it. I get to see all sorts of towns in this,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:252: Calibration,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:105: Chapter Eight: 'Haruna's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:129: Chapter Eight: 'Magic Potion',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:141: Chapter Eight: 'One More Haruna',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:117: Chapter Eight: 'Princess's Decision',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:153: Chapter Eight: 'Silent Support',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:93: Chapter Eight: 'The Little Devil and Spring Breeze Concerto',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:138: Chapter Seven: 'Haruna's Decision',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:150: Chapter Seven: 'Iron Man of Cooking',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:126: Chapter Seven: 'My Older Brother',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:90: Chapter Seven: 'Noble's Pride',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:114: Chapter Seven: 'Princess's Despair',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:102: Chapter Seven: 'Tabitha's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:123: Chapter Six: 'Flame Premonition',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:111: Chapter Six: 'Princess Who Left a Home',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:147: Chapter Six: 'Saito's Maid',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:99: Chapter Six: 'The Letter's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:87: Chapter Six: 'The Queen's Decision',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:135: Chapter Six: 'Unexpected Scout',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:303: Characters,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:292: Close,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy | RENPY_GAME\game\scripts\features\inventory.rpy | RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:27490: Come on! Say 'ahhh'!,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:375: Consume,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:547: DOWN,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:338: Defense,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:280: Dere,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:276: Dialog box transparency,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:415: Dispel Magic,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:105: Display Mode,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:423: Double Slash,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:477: Elixir,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy | RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:213: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:559: Enemy - ,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:180: Enter game menu.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:177: Esc,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:444: Fire,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:450: Fire Arrow,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:447: Fire Needle,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:453: Fire Shield,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:550: GUARD,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:267: Gallery,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\navigation_screen.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:553: HP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:401: Heal,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:483: Herb,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy | RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:409: Heroism,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17679: Hey there, Tabitha~.",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17178: Hiraga-kun is Louise-san's familiar. Of course you're taken care of. B,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:386: Increases accuracy of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:398: Increases attack power of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:395: Increases defense of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:392: Increases speed of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:327: Info,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1518: Is this some kind of punishment game?,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:300: Items,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy | RENPY_GAME\game\scripts\menus\quick_menu.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45369: K-kyaaaiin!!,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:237: Left Trigger\nLeft Bumper,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:367: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is ""Kirc",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:364: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is ""Tabi",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:556: MP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:349: Magic,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_logic.rpy | RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:406: Magic Arrow,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:562: Magic type,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:17202: Maybe I'll even find a clue to get back to Japan.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:412: Meteor,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:270: Music,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\navigation_screen.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:48: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\0\script-ch0.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:289: No characters unlocked yet,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:216: Open accessibility menu.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:370: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:471: Quantity,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:78: Quick saves,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\mobile_screen.rpy | RENPY_GAME\game\scripts\system\load_save_screen.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:389: Recovers HP of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:480: Restore HP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:489: Restore HP and MP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:486: Restore MP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:306: Return to Title,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:240: Right Bumper,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:198: Roll back to earlier story point.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:204: Roll forward to later story point.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:8430: S-Scouted for what?,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:321: Select a character to view information,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:120: Side Story: 'Charmed Princess',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:144: Side Story: 'Genuine Feelings',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:132: Side Story: 'Master of a Slight Fever',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:108: Side Story: 'Night's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:96: Side Story: 'Punishment of the Little Devil',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:156: Side Story: 'School Uniform's Appears',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:186: Skip dialogue while held down.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:420: Slash,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:318: Squad selection,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:45: Start,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:312: Start Battle,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:324: Start battle?,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:286: Sympathy level,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:210: Take screenshot.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:42: The Familiar of Zero,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\overlay\overlay_screen.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:51: The Pentagon that governs the five powers,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\0\script-ch0.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:358: The magician who summoned Saito.\nAlthough she can use Void magic,\nit",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12626: The thing is, Hiraga-kun… I've been scouted.",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:192: Toggle skip mode.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:66: Tristain Royal Palace,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:283: Tsun,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:332: Turns Wait,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:315: Unknown,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:457: Water,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:466: Water Blade,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:463: Water Hazard,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:460: Water Needle,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:231: Wheel Down,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:228: Wheel Up,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:437: Wind Break,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:426: Wind Moon Slash,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/screens.rpy:431: Wing,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:12449: Yeees.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\system\about_screen.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13687: [Move] Courtyard{#ch21_th_002},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13693: [Move] Courtyard{#ch21_th_004},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13690: [Move] Louise's room{#ch21_th_003},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:13684: [Move] Tabitha's room{#ch21_th_001},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/choises.rpy:1168: [[ch26_4 has no choices]],True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:165: {size=+14}Congratulations!!!{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:162: {size=+14}Thank you for playing!{/size},True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\attention.rpy
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:171: {size=+14}The translation is not yet complete.{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:177: {size=+14}You can find the contact information in the ""About the Game""",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+"- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:1625: … / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_0",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:36445: …{#dupmerge_0017},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42919: …{#dupmerge_0018},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:44208: …{#dupmerge_0019},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45830: …{#sp91_s1706_012},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45857: …{#sp91_s1707_009},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45915: …{#sp91_s1709_008},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:46910: …{#sp91_s1769_010},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:824: …… {#dupmerge_0020},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:907: …… {#dupmerge_0021},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:130: …….{#ch5_8_th_008},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:43969: ……Huh?,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:40747: ……{#ch6_t_004},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:1060: ……… / …… / …,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:47075: ……… …… …,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:815: ……… …… …{#ch10_s_119},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:30: ……… …… …{#ch5_11_th_009},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/thoughs.rpy:98: ……… …… …{#dupmerge_0022},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49193: ……… …… …{#p1p_15178},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49205: ……… …… …{#p1q_15729},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49208: ……… …… …{#p1q_15758},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49211: ……… …… …{#p1q_15833},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:49214: ……… …… …{#p1q_17028},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:47746: ……… …… …{#sp91_s1808_013},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:45803: ………{#sp91_s1705_015},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:33184: ………………,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/japanese at RENPY_GAME/game/tl/japanese/dialogs.rpy:42904: ………。……。…。,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W5 464 string(s) outside RENPY_GAME/game/chapters/ missing in tl/russian (UI/screens),False,WARNING / PRESERVED — FUNCTIONAL,"REMARK own locale files, tests, emoticons. See soft.csv."
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:364: A Japanese boy who was summoned to this world by Louise.\nHe is treate,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:358: A maid working at Tristain Academy of Magic.\nSince she is a commoner,",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12626: A theater troupe, a theater troupe.",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:346: Accuracy,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:155: Advance dialogue and activate interface.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:161: Advance dialogue without making choices.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:343: Agility,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:444: Air Force,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:438: Air Needle,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:1512: As I thought, Haruna was worrying. / When I find Haruna, / what should",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:354: Attack,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_logic.rpy | RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:337: Attack Power,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:569: Attack type,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:382: Attacks a single enemy,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:385: Attacks all enemies,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:68: Automatic saves,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\mobile_screen.rpy | RENPY_GAME\game\scripts\system\load_save_screen.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:311: Battle Participants,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:299: Battle Preparation,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:54: Bestow blessings upon this one, and make them my familiar",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\0\script-ch0.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:478: Bread,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy | RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17195: But I'm looking forward to it. I get to see all sorts of towns in this,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:245: Calibration,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:105: Chapter Eight: 'Haruna's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:129: Chapter Eight: 'Magic Potion',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:141: Chapter Eight: 'One More Haruna',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:117: Chapter Eight: 'Princess's Decision',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:153: Chapter Eight: 'Silent Support',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:93: Chapter Eight: 'The Little Devil and Spring Breeze Concerto',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:138: Chapter Seven: 'Haruna's Decision',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:150: Chapter Seven: 'Iron Man of Cooking',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:126: Chapter Seven: 'My Older Brother',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:90: Chapter Seven: 'Noble's Pride',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:114: Chapter Seven: 'Princess's Despair',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:102: Chapter Seven: 'Tabitha's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:123: Chapter Six: 'Flame Premonition',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:111: Chapter Six: 'Princess Who Left a Home',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:147: Chapter Six: 'Saito's Maid',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:99: Chapter Six: 'The Letter's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:87: Chapter Six: 'The Queen's Decision',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:135: Chapter Six: 'Unexpected Scout',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:305: Characters,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:294: Close,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy | RENPY_GAME\game\scripts\features\inventory.rpy | RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:27493: Come on! Say 'ahhh'!,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:378: Consume,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:551: DOWN,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:340: Defense,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:282: Dere,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:278: Dialog box transparency,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:416: Dispel Magic,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:98: Display Mode,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:427: Double Slash,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:481: Elixir,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy | RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:206: Enable supported {a=https://www.renpy.org/l/voicing}text-to-speech{/a},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:563: Enemy - ,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:173: Enter game menu.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:170: Esc,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:449: Fire,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:455: Fire Arrow,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:452: Fire Needle,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:458: Fire Shield,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:554: GUARD,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:260: Gallery,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\navigation_screen.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:557: HP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:405: Heal,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:487: Herb,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy | RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:410: Heroism,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17675: Hey there, Tabitha~.",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17174: Hiraga-kun is Louise-san's familiar. Of course you're taken care of. B,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:390: Increases accuracy of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:396: Increases attack power of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:402: Increases defense of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:393: Increases speed of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:329: Info,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1518: Is this some kind of punishment game?,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:302: Items,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy | RENPY_GAME\game\scripts\menus\quick_menu.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45360: K-kyaaaiin!!,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:230: Left Trigger\nLeft Bumper,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:370: Louise's classmate.\nSpecializes in fire magic.\nHer nickname is ""Kirc",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:367: Louise's classmate.\nSpecializes in wind magic.\nHer nickname is ""Tabi",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:560: MP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:351: Magic,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_logic.rpy | RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:419: Magic Arrow,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:566: Magic type,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_screens.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:17198: Maybe I'll even find a clue to get back to Japan.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:413: Meteor,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:263: Music,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\navigation_screen.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:45: My name is Louise Françoise Le Blanc de La Vallière,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:48: My name is Louise Françoise Le\u00A0Blanc\u00A0de\u00A0La\u00A0Vallièr,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\0\script-ch0.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:291: No characters unlocked yet,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:209: Open accessibility menu.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:373: Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecia,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:475: Quantity,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:71: Quick saves,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\menus\mobile_screen.rpy | RENPY_GAME\game\scripts\system\load_save_screen.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:399: Recovers HP of 1 ally,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:484: Restore HP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:493: Restore HP and MP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:490: Restore MP,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\inventory.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:308: Return to Title,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:233: Right Bumper,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:191: Roll back to earlier story point.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:197: Roll forward to later story point.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:8426: S-Scouted for what?,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:323: Select a character to view information,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:120: Side Story: 'Charmed Princess',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:144: Side Story: 'Genuine Feelings',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:132: Side Story: 'Master of a Slight Fever',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:108: Side Story: 'Night's Secret',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:96: Side Story: 'Punishment of the Little Devil',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:156: Side Story: 'School Uniform's Appears',True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:179: Skip dialogue while held down.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:424: Slash,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:320: Squad selection,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:38: Start,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:314: Start Battle,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:326: Start battle?,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:288: Sympathy level,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:203: Take screenshot.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:42: The Familiar of Zero,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\overlay\overlay_screen.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:51: The Pentagon that governs the five powers,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\0\script-ch0.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:361: The magician who summoned Saito.\nAlthough she can use Void magic,\nit",True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\characters.rpy
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12622: The thing is, Hiraga-kun… I've been scouted.",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:185: Toggle skip mode.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:66: Tristain Royal Palace,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:285: Tsun,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\features\sympathy.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:334: Turns Wait,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:317: Unknown,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:462: Water,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:471: Water Blade,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:468: Water Hazard,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:465: Water Needle,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:224: Wheel Down,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:221: Wheel Up,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:441: Wind Break,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:430: Wind Moon Slash,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/screens.rpy:435: Wing,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\battle\battle_data.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:12445: Yeees.,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/options.rpy:19: You can leave your thanks {a=https://t.me/timeasoff_support}here{/a} ☕,True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\scripts\system\about_screen.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13683: [Move] Courtyard{#ch21_th_002},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13689: [Move] Courtyard{#ch21_th_004},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13686: [Move] Louise's room{#ch21_th_003},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:13680: [Move] Tabitha's room{#ch21_th_001},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/choises.rpy:1168: [[ch26_4 has no choices]],True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:165: {size=+14}Congratulations!!!{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:162: {size=+14}Thank you for playing!{/size},True,CANDIDATE / PRESERVED — FUNCTIONAL,RENPY_GAME\game\chapters\attention.rpy
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:171: {size=+14}The translation is not yet complete.{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:174: {size=+14}You can actively participate in the translation!{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:177: {size=+14}You can find the contact information in the ""About the Game""",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/overlays.rpy:168: {size=+14}You've reached the end of the available content!{/size},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+"- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:1623: … / Wait! / Everyone's worried, right? / I have to go back!{#ch11_ha_0",True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:36440: …{#dupmerge_0017},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49085: …{#dupmerge_0018},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49087: …{#dupmerge_0019},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45821: …{#sp91_s1706_012},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45848: …{#sp91_s1707_009},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45906: …{#sp91_s1709_008},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:46901: …{#sp91_s1769_010},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:905: …… {#dupmerge_0020},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49083: …… {#dupmerge_0021},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:130: …….{#ch5_8_th_008},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:43962: ……Huh?,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:40744: ……{#ch6_t_004},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:1058: ……… / …… / …,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:47066: ……… …… …,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:815: ……… …… …{#ch10_s_119},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:30: ……… …… …{#ch5_11_th_009},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/thoughs.rpy:98: ……… …… …{#dupmerge_0022},True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49200: ……… …… …{#p1p_15178},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49212: ……… …… …{#p1q_15729},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49215: ……… …… …{#p1q_15758},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49218: ……… …… …{#p1q_15833},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:49221: ……… …… …{#p1q_17028},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:47737: ……… …… …{#sp91_s1808_013},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:45794: ………{#sp91_s1705_015},False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:33179: ………………,True,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W1 stale old in tl/russian at RENPY_GAME/game/tl/russian/dialogs.rpy:42901: ………。……。…。,False,WARNING / PRESERVED — FUNCTIONAL,No exact production literal. Keep legacy key.
+- W2 29 ogg not referenced by any script,True,WARNING / PRESERVED — FUNCTIONAL,References via overlay excluded from voice scanner. No missing files.
+- I1 ch0: 16 script strings > 15 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch1: 1319 script strings > 1244 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch2: 1468 script strings > 1382 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch3: 1175 script strings > 1078 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch4: 1143 script strings > 1072 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch5: 1580 script strings > 1470 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch6: 466 script strings > 431 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch7: 358 script strings > 336 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch8: 387 script strings > 378 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch9: 121 script strings > 120 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch10: 531 script strings > 492 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch12: 469 script strings > 450 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch13: 428 script strings > 396 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch14: 473 script strings > 444 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch15: 429 script strings > 407 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch16: 145 script strings > 138 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch17: 303 script strings > 282 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch18: 618 script strings > 589 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch19: 388 script strings > 378 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch20: 163 script strings > 162 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch21: 579 script strings > 541 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch22: 540 script strings > 512 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch23: 379 script strings > 354 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch24: 137 script strings > 133 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch25: 542 script strings > 507 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch26: 637 script strings > 612 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch27: 362 script strings > 346 source talk,False,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.
+- I1 ch28: 213 script strings > 206 source talk,True,PASS / FALSE POSITIVE,Source talk count excludes choices and overlay strings. See voices.csv for separate dialogue coverage.

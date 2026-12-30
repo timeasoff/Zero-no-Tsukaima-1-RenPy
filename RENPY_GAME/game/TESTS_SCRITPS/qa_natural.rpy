@@ -75,6 +75,10 @@ init 999 python:
                     original = ast.literal_eval(expected)
                     if os.getenv("ZNT_LEGACY_SLOT"):
                         assert len(original) == len(snapshot) - 1
+                        # The third caption changed in translation QA. Its index and branch are unchanged.
+                        if original[:3] == (("game/chapters/6/script-ch6_1.rpy", 135), "choice",
+                                ["The princess!?", "The innkeeper's voice changed!?", "Who is Miss ‘It-is-I’!?"]):
+                            original[2][2] = "Who's Miss 'It Is I'?!"
                         assert snapshot[:-1] == original, (snapshot[:-1], original)
                         assert type(zero_extra_rng) is type(renpy.random.Random()) and snapshot[-1] is not None
                     else:

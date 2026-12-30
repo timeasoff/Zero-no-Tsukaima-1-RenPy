@@ -472,6 +472,112 @@
         }
       ],
       "closed": "2026-12-29 03:38:38"
+    },
+    {
+      "id": "T20261230-052830-15f0",
+      "created": "2026-12-30 05:28:30",
+      "request": "P1-release-UI-localization",
+      "target": "",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "UI-matrix",
+          "status": "done",
+          "created": "2026-12-30 05:28:35",
+          "started": "2026-12-30 05:28:52",
+          "finished": "2026-12-30 09:59:22",
+          "session": null,
+          "note": "matrix54",
+          "evidence": [
+            "WORKFLOW/reports/qa/p1_ja/README.md"
+          ],
+          "manual": "UI-matrix"
+        },
+        {
+          "id": "S2",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "choices",
+          "status": "done",
+          "created": "2026-12-30 05:28:52",
+          "started": null,
+          "finished": "2026-12-30 10:57:33",
+          "session": null,
+          "note": "bindings",
+          "evidence": [
+            "WORKFLOW/reports/qa/p1_ja/bindings.csv"
+          ],
+          "manual": "choices"
+        },
+        {
+          "id": "S3",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "ja",
+          "status": "done",
+          "created": "2026-12-30 05:28:52",
+          "started": null,
+          "finished": "2026-12-30 10:57:33",
+          "session": null,
+          "note": "triage",
+          "evidence": [
+            "WORKFLOW/reports/qa/p1_ja/decisions.csv"
+          ],
+          "manual": "ja"
+        },
+        {
+          "id": "S4",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "debt",
+          "status": "done",
+          "created": "2026-12-30 05:28:52",
+          "started": null,
+          "finished": "2026-12-30 10:57:34",
+          "session": null,
+          "note": "register",
+          "evidence": [
+            "WORKFLOW/reports/qa/p1_ja/debt194.csv"
+          ],
+          "manual": "debt"
+        }
+      ]
+    },
+    {
+      "id": "T20261230-110440-4b63",
+      "created": "2026-12-30 11:04:40",
+      "request": "release-checklist-sequential",
+      "target": "",
+      "status": "open",
+      "subtasks": [
+        {
+          "id": "S1",
+          "kind": "manual",
+          "prompt": "",
+          "target": "",
+          "scope": "part",
+          "title": "REMARK",
+          "status": "skipped",
+          "created": "2026-12-30 11:04:46",
+          "started": null,
+          "finished": "2026-12-30 15:07:55",
+          "session": null,
+          "note": "DEFERRED by user: 53 missing assets",
+          "evidence": [],
+          "manual": "REMARK"
+        }
+      ]
     }
   ]
 }

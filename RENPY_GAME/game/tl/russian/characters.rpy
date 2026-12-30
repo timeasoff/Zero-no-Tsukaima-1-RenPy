@@ -1,4 +1,7 @@
 translate russian strings:
+
+    old "Sewer Rat"
+    new "Крыса"
     old "Saito"
     new "Сайто"
 

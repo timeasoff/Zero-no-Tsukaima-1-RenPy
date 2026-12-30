@@ -1,0 +1,67 @@
+﻿source,old_key,key,previous,current,decision
+02:771,Eh?,Eh?{#ps2_02_771},へ?,え。,ERROR / FIXED
+02:1260,Mmm…,Mmm…{#ps2_02_1260},ううーん......。,んん……。,ERROR / FIXED
+02:1482,"That's right. I told Miss Montmorency, but I didn't say a word to anyone else…","That's right. I told Miss Montmorency, but I didn't say a word to anyone else…{#ps2_02_1482}",はい。ミス・モンモランシーにはお知らせしましたけど、他の方々は全然......。,はい。ミス・モンモランシーにはお知らせしましたけど、他の方々には全然……。,ERROR / FIXED
+02:3097,Ah… I see.,Ah… I see.{#ps2_02_3097},ああ......、そうなのか。,ああ……そう。,ERROR / FIXED
+02:3800,What is it?,What is it?{#ps2_02_3800},なあに?,なんだよ。,ERROR / FIXED
+02:3922,Eh!?,Eh!?,えっ!?,へっ！？,ERROR / FIXED
+02:4236,"Ugh—!? No good, I can't hold back anymore!","Ugh—!? No good, I can't hold back anymore!",う ゙ぉー!?駄目だ、我慢の限界だー!,う゛ぉー！？駄目だ、我慢の限界だー！,ERROR / FIXED
+03:2668,…No.,…No.{#ps2_03_2668},......いい。,……うん。,ERROR / FIXED
+03:4698,S-scared? Well… maybe a little.,S-scared? Well… maybe a little.,こっ、怖いって言いたら……、ちょっと怖いけど。,こっ、怖いって言ったら……、ちょっと怖いけど。,ERROR / FIXED
+04:722,Mmm…,Mmm…{#ps2_04_722},ううーん......。,む～……。,ERROR / FIXED
+04:1736,"Don't tell me you came to see me? Nah, no way.","Don't tell me you came to see me? Nah, no way.",まさか、オレに会いに来たとか…まあ、そんなわけないか。,まさか、俺に会いに来たとか？まぁ、そんなわけないか。,ERROR / FIXED
+06:1267,…Understood.,…Understood.{#ps2_06_1267},......分かりました。,……了解。,ERROR / FIXED
+06:2834,Was I supposed to say yes after all?{#ch5_11_th_010},Was I supposed to say yes after all?{#ch5_11_th_010},ここは断っちゃいけなかったんだよな？,（やっぱりここは断っては　駄目なところだったのか？）,ERROR / FIXED
+06:3041,What kind of photo could it be?{#ch5_11_th_001},What kind of photo could it be?{#ch5_11_th_001},どんな写真なんだろう？,（え、それって、どんな写真だろ？）,ERROR / FIXED
+06:3072,…That would make me really jealous.{#ch5_11_th_002},…That would make me really jealous.{#ch5_11_th_002},……恋人の写真だったら、嫉妬するな。,（……だったらスゴく悔しいなあ）,ERROR / FIXED
+06:3089,…As if that could be it!{#ch5_11_th_003},…As if that could be it!{#ch5_11_th_003},……そんなわけないだろ！,（……んな、わきゃないって！）,ERROR / FIXED
+06:3120,S-she really does carry a picture of me in her bag…{#ch5_11_th_004},S-she really does carry a picture of me in her bag…{#ch5_11_th_004},本当だ……。春奈は俺の写真をバッグに入れていた。,（……ほ、本当かよ。　バッグに俺の写真を入れてるなんて）,ERROR / FIXED
+06:3121,"Man, I was fine a minute ago, but now that it's sunk in… I'm starting to feel embarrassed.{#ch5_11_th_005}","Man, I was fine a minute ago, but now that it's sunk in… I'm starting to feel embarrassed.{#ch5_11_th_005}",うわ……。前は気にならなかったけど、気づいてみると……恥ずかしくなってきた。,（うわっ、今までなんともなかったのに　意識しちまったら……。　なんだか恥ずかしくなってきちまったな）,ERROR / FIXED
+06:3176,…Wait a minute. Why's the princess in full royal regalia in here?!{#ch5_11_th_006},…Wait a minute. Why's the princess in full royal regalia in here?!{#ch5_11_th_006},……っていうか、なんでこんな部屋でお姫さまが女王の正装を着てるんだ！？,（……おいおい。　なんでこんな部屋の中でお姫さまが　女王の正装をしてるんだよ！）,ERROR / FIXED
+06:3182,"…Right. Now that the play's over, the princess has to go back to the castle.{#ch5_11_th_007}","…Right. Now that the play's over, the princess has to go back to the castle.{#ch5_11_th_007}",……そうだ。劇が終われば、お姫さまは城へ帰らなきゃならない。,（……そうだよな。　舞台が終わってしまえば　お姫さまは城に戻らなきゃならない）,ERROR / FIXED
+06:3183,Maybe the time she spent onstage was what she treasured most.{#ch5_11_th_008},Maybe the time she spent onstage was what she treasured most.{#ch5_11_th_008},舞台に立っていた時間が、姫にとって一番大切だったのかもしれない。,（もしかしたら、お姫さまはこの舞台の上での　時間を一番尊んでいたのかもしれないな）,ERROR / FIXED
+09:232,Kyaa!{#ch8_l_004},Kyaa!{#ch8_l_004},キャあっ！,きゃあっ！,ERROR / FIXED
+09:393,"Oh, no, I swear I didn't do anything to you while you were asleep! What kind of guard would do that?{#ch8_s_041}","Oh, no, I swear I didn't do anything to you while you were asleep! What kind of guard would do that?{#ch8_s_041}",あ、いや、寝てる間に何かしたとか / 絶対ないですよ。 / そんなことは護衛じゃないし。,あ、いや、寝てる間に何かしたとか絶対ないですよ。そんなの護衛じゃないし。,ERROR / FIXED
+09:395,"I mean, sure, I thought you looked cute asleep, but, well… that's all.{#ch8_s_042}","I mean, sure, I thought you looked cute asleep, but, well… that's all.{#ch8_s_042}",もちろん、寝顔が可愛いなぁ。 / とか思ったりはしましたけど、 / まあ、そういう感じで。,もちろん、寝顔が可愛いなぁ。とか思ったりはしましたけど、まぁ、そういう感じで。,ERROR / FIXED
+09:837,"All right, this is what being young is all about! Follow me!{#ch8_s_082}","All right, this is what being young is all about! Follow me!{#ch8_s_082}",よーし、これが青春なんだな！,よーし、これが青春なんだな！俺についてこい！,ERROR / FIXED
+09:843,"Don't worry. I'll straighten him out. Saito, come here a minute.{#ch8_l_051}","Don't worry. I'll straighten him out. Saito, come here a minute.{#ch8_l_051}",大丈夫、わたしが直してあげるわ。,大丈夫、わたしが直してあげるわ。サイト、ちょっと来なさい。,ERROR / FIXED
+09:1140,Let's split into two groups.{#ch8_l_059},Let's split into two groups.{#ch8_l_059},では、二手に分かれましょう。 / わたしにサイト、姫さまとキュルケは、 / このまま王宮をめざすことにするわ。,では、二手に分かれましょう。,ERROR / FIXED
+09:1181,That's royalty for ya. Part of her job is to make folks feel like everything'll be fine as long as she's around.{#ch8_d_001},That's royalty for ya. Part of her job is to make folks feel like everything'll be fine as long as she's around.{#ch8_d_001},王様ってなあそんなもんだよ。 / この人がいれば大丈夫って思させられるのも / 仕事ってもんだ。,王様ってなあそんなもんよ。この人がいれば大丈夫って思わせるのも仕事ってもんだ。,ERROR / FIXED
+09:1257,"You can thank Haruna for the information. Of course, she didn't even realize she was gathering it for me.{#ch8_w_003}","You can thank Haruna for the information. Of course, she didn't even realize she was gathering it for me.{#ch8_w_003}",ハルナが集めてくれた情報のおかげだよ。 / 最も、ハルナは無意識に情報を / 集めていただけだけどね。,ハルナが集めてくれた情報のおかげだよ。もっとも、ハルナは無意識に情報を集めていただけだけどね。,ERROR / FIXED
+09:1325,And yet I have. I know you give orders using a sound no human ear can hear.{#ch8_h_077},And yet I have. I know you give orders using a sound no human ear can hear.{#ch8_h_077},それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。,それが、破れるのですよ。あなたが人には聞くことのできない音で、指示を出しているのは分かっています。,ERROR / FIXED
+09:1326,And yet I have. I know you give orders using a sound no human ear can hear.{#ch8_h_077},And yet I have. I know you give orders using a sound no human ear can hear.{#ch8_h_077},それが、破れるのですよ。 / あなたが人には聞くことのできない音で、 / 指示を出しているのは分かっています。,それが、破れるのですよ。あなたが人には聞くことのできない音で、指示を出しているのは分かっています。,ERROR / FIXED
+09:1396,Weatherby… {#ch8_s_116},Weatherby… {#ch8_s_116},ウェザラー。,ウェザリー……。,ERROR / FIXED
+10:43,"Come to think of it, what's the Princess up to now? Is she working hard?{#ch9_s_003}","Come to think of it, what's the Princess up to now? Is she working hard?{#ch9_s_003}",そういえば、お姫さまは今頃どうしてるかな。 / 頑張って仕事をしてるのかな？,そういや、お姫さまは今頃どうしてるかな。頑張って仕事をしてるのかな？,ERROR / FIXED
+10:78,"No, it won't! Anyway, what brings you here? Did you need to see Louise?{#ch9_s_013}","No, it won't! Anyway, what brings you here? Did you need to see Louise?{#ch9_s_013}",いや、大丈夫じゃないですよ。 / それでも、またどうしてこんなところへ？ / ひょっとして、ルイズになにか用事ですか？,いや、大丈夫じゃないですよ。それにしても、またどうしてこんなところへ？ひょっとして、ルイズになにか用事ですか？,ERROR / FIXED
+11:911,What's with the big sigh? Something wrong?{#ch10_s_085},What's with the big sigh? Something wrong?{#ch10_s_085},サイト：どうしたのだよ、ため息なんてついて。,どうしたんだよ、ため息なんてついて。,ERROR / FIXED
+12:255,I had such a good time here at the Academy that I could forget all about it.{#ch11_ha_010},I had such a good time here at the Academy that I could forget all about it.{#ch11_ha_010},ハルナ：この学院にいる時間は、そんなことは忘れられるくらい、楽しかったわ。,この学院にいる時間は、そんなこと忘れられるくらい、楽しかったわ。,ERROR / FIXED
+13:1446,…Huh?,…Huh?{#ps2_13_1446},サイト：……へ？,……は？,ERROR / FIXED
+14:1122,Guh!{#dupmerge_0002},Guh!{#dupmerge_0002},サイト：ぐはっっ！,ぐはっ！,ERROR / FIXED
+19:2185,"B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}","B-Bwahahahahahaha! What's that, what's that, what's thaaaat!? Ahahahahaha—hee, hee…{#ch18_l_209}",ルイズ：ぶ、ぶはははははははははっ！なよそれなよそれなよそれ～っ！！あははははははっ、ひーっ、ひーっ……。,ぶ、ぶはははははははははっ！なによそれなによそれなによそれ～っ！！あははははははっ、ひーっ、ひーっ……。,ERROR / FIXED
+26:1684,I see…{#dupmerge_0003},I see…{#dupmerge_0003},サイト：そうか……。,なるほど……。,ERROR / FIXED
+27:767,Princess…{#dupmerge_0009},Princess…{#dupmerge_0009}{#ps2_27_767},お姫さま……。,姫さま……。,ERROR / FIXED
+90:659,…Huh?,…Huh?{#ps2_13_1446},サイト：……へ？,……は？,ERROR / FIXED
+90:953,Guh!,Guh!{#ps2_90_953},サイト：ぐはっ！,ぐはっっ！,ERROR / FIXED
+90:1154,Guh!,Guh!{#ps2_90_953},サイト：ぐはっ！,ぐはっっ！,ERROR / FIXED
+90:1360,Jingle… jingle-jingle-jingle…{#sp90_s1580_007},Jingle… jingle-jingle-jingle…{#sp90_s1580_007},null：ジャラ……ジャラララ……。,ジャラ……ジャラララ……。,ERROR / FIXED
+90:1416,Smack!!!,Smack!!!,null：パシィィィンっっ！,パシィィィンっっ！,ERROR / FIXED
+90:1470,Smack!!!,Smack!!!,null：パシィィィンっっ！,パシィィィンっっ！,ERROR / FIXED
+90:1492,Smack!!{#sp90_s1584_013},Smack!!{#sp90_s1584_013},null：パシィィィンっっ！,パシィィィンっっ！,ERROR / FIXED
+90:1505,Smack!!{#sp90_s1584_014},Smack!!{#sp90_s1584_014},null：パシィィィィィィンっっ！,パシィィィィィィンっっ！,ERROR / FIXED
+90:1518,Smack!!{#sp90_s1584_015},Smack!!{#sp90_s1584_015},null：パシィィィィィィィィィンっっ！,パシィィィィィィィィィンっっ！,ERROR / FIXED
+90:1661,Smack!!!,Smack!!!,null：パシィィィンっっ！,パシィィィンっっ！,ERROR / FIXED
+90:1692,Smack!!!,Smack!!!,null：パシィィィンっっ！,パシィィィンっっ！,ERROR / FIXED
+90:2026,KABOOM!{#p1p_15616},KABOOM!{#p1p_15616},null：ドゴォォーーーン！,ドゴォォーーーン！,ERROR / FIXED
+90:2049,KABOOM!{#p1p_15620},KABOOM!{#p1p_15620},null：ドゴォォーーーン！,ドゴォォーーーン！,ERROR / FIXED
+90:2072,KABOOM!,KABOOM!,null：ドゴォォーーーン！,ドゴォォーーーン！,ERROR / FIXED
+90:2243,BOOM!{#sp90_s1616_013},BOOM!{#sp90_s1616_013},null：ドドォォーン！,ドドォォーン！,ERROR / FIXED
+90:3298,…………{#sp90_s1668_007},…………{#sp90_s1668_007},null：………………,………………,ERROR / FIXED
+91:1490,…Squish… squish-squish…{#sp91_s1766_005},…Squish… squish-squish…{#sp91_s1766_005},null：……ふにっ、ふにふにっ。,……ふにっ、ふにふにっ。,ERROR / FIXED
+91:3065,────Snap.,────Snap.,null：────ポッキン。,────ポッキン。,ERROR / FIXED
+91:3089,────Snap.{#dupmerge_0025},────Snap.{#dupmerge_0025},null：────ポッキン。,────ポッキン。,ERROR / FIXED
+91:3114,────Snap.,────Snap.,null：────ポッキン。,────ポッキン。,ERROR / FIXED
+91:3220,────Snap.,────Snap.,null：────ポッキン。,────ポッキン。,ERROR / FIXED
+91:3252,────Snap.,────Snap.,null：────ポッキン。,────ポッキン。,ERROR / FIXED
+91:3301,────Snap.,────Snap.,null：────ポッキン。,────ポッキン。,ERROR / FIXED
+02:1130,selectItem,selectItem,ルイスが寝ぼけたんだ！,ルイズが寝ぼけたんだ！,ERROR / FIXED
+02:1131,selectItem,selectItem,ルイスを起こして説明させよう,ルイズを起こして説明させよう,ERROR / FIXED

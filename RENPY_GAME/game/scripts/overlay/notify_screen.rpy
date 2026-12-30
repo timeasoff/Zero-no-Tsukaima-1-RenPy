@@ -11,6 +11,9 @@ screen notify(message):
     style_prefix "notify"
 
     frame at notify_appear:
+        if renpy.variant("touch"):
+            xalign 0.5
+            xmaximum config.screen_width - 320
         text "[message!tq]"
 
     timer 3.25 action Hide('notify')

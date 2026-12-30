@@ -791,7 +791,7 @@ label ch26_1_scene_939:
 
     # デルフリンガー：おっ、出番か相棒！  [voice 1353]
     voice "ch26_th_001"
-    th "Oh, my turn, partner!{#ch26_th_001}"
+    d "Oh, my turn, partner!{#ch26_th_001}"
 
     # サイト：ああ、思いっきりぶっとばしてやろうぜ！！  [voice 12556]
     voice "ch26_s_044"
@@ -799,7 +799,7 @@ label ch26_1_scene_939:
 
     # デルフリンガー：了解したぜ、相棒。
     voice "ch26_th_002"
-    th "You got it, partner! I was starting to think it'd all be over before I got a word in.{#ch26_th_002}"
+    d "You got it, partner! I was starting to think it'd all be over before I got a word in.{#ch26_th_002}"
 
     stop se1
     # [BGM      bgm      stop=1000]

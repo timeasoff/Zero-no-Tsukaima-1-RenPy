@@ -28,6 +28,6 @@ label attention:
         "Return to the main menu":
             return
 
-        "An interactive story about the remaster ⬅️⬅️⬅️":
+        "An interactive story about the remaster ⬅️⬅️⬅️" if remark_available:
             call remark from _call_remark
     return
