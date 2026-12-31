@@ -51,6 +51,47 @@ init python:
                 return None
         return journal_last_chapter
 
+    # Reuse the exact translation keys from the chapter title cards.
+    journal_titles = (None,
+        "Chapter One: \"Louise of Zero\"",
+        "Chapter Two: 'The Black-Haired Visitor'",
+        "Chapter Three: 'A Woman's Battle'",
+        "Chapter Four: 'Crisis in Tristania'",
+        "Chapter Five: 'True Feelings'",
+        "Chapter Six: 'Princess Who Left a Home'{#ch6_title}",
+        "Chapter Seven: 'The Disappointed Princess'{#ch7_title}",
+        "Chapter Eight: 'The Determined Princess'{#ch8_title}",
+        "Chapter Nine: 'The Enchanting Princess'{#ch9_title}",
+        "Chapter Ten: 'The Sudden Scout'{#ch10_title}",
+        "Chapter Eleven: 'Haruna's Decision'{#ch11_title}",
+        "Chapter Twelve: 'Another Haruna'{#ch12_title}",
+        "Chapter Thirteen: 'Flame Premonition'{#ch13_title}",
+        "Chapter Fourteen: 'My Older Brother'{#ch14_title}",
+        "Chapter Fifteen: 'Magic Potion'{#ch15_title}",
+        "Chapter Sixteen: 'Master of a Slight Fever'{#ch16_title}",
+        "Chapter Seventeen: 'The Queen's Decision'{#ch17_title}",
+        "Chapter Eighteen: 'Noble's Pride'{#ch18_title}",
+        "Chapter Nineteen: 'The Little Devil and Spring Breeze Concerto'{#ch19_title}",
+        "Chapter Twenty: 'Punishment of the Little Devil'{#ch20_title}",
+        "Chapter Twenty-One: 'Saito's Maid'{#ch21_title}",
+        "Chapter Twenty-Two: 'Iron Man of Cooking'{#ch22_title}",
+        "Chapter Twenty-Three: 'Silent Support'{#ch23_title}",
+        "Chapter Twenty-Four: 'Uniform's Appeal'{#ch24_title}",
+        "Chapter Twenty-Five: 'Secret of the Letter'{#ch25_title}",
+        "Chapter Twenty-Six: 'Tabitha's Secret'{#ch26_title}",
+        "Chapter Twenty-Seven: 'Haruna's Secret'{#ch27_title}",
+        "Chapter Twenty-Eight: 'Night's Secret'{#ch28_title}",
+    )
+
+    def journal_title(n):
+        if not n:
+            return journal_text("Prologue", "Пролог", "序章")
+        title = __(journal_titles[n]).split("{#")[0]
+        for left, right in (("«", "»"), ("「", "」")):
+            if left in title:
+                return title.split(left, 1)[1].split(right, 1)[0]
+        return title.partition(": ")[2].strip("\"'")
+
     def journal_progress(current):
         # A later chapter implies its linear predecessors, including for old saves.
         completed = journal_completed()
@@ -369,34 +410,36 @@ screen journal_phone(expanded):
 
 screen journal_node(n, current):
     $ active = n == current
-    add JournalCard(106, 68, "#ffe4a0" if active else walnut, "#cc9130" if active else "#cbb790")
-    text (str(n) if n else journal_text("Start", "Пролог", "序章")) style "journal_text" size (23 if not n else 28) color (ink if active else "#fff6df") anchor (0.5, 0.5) pos (53, 33)
+    $ caption = journal_title(n)
+    add JournalCard(182, 86, "#ffe4a0" if active else walnut, "#cc9130" if active else "#cbb790")
+    $ title_size = 16 if len(caption) > 32 else (18 if len(caption) > 19 else 20)
+    text caption style "journal_text" size title_size line_spacing -2 color (ink if active else "#fff6df") xmaximum 168 text_align 0.5 layout "subtitle" align (0.5, 0.5)
 
 screen journal_map(origin=(62, 61)):
     $ current = journal_chapter()
     $ common, rows = journal_progress(current)
-    $ w = 1258 if rows else max(700, 248 + 202 * common)
+    $ w = min(1258, max(700, 366 + 202 * common))
     $ h = 343 + 103 * len(rows)
     fixed:
         pos (origin[0] + (1258-w)//2, origin[1] + (961-h)//2)
         xysize (w, h)
         add parchment_frame xysize (w, h)
         add AlphaMask(menu_paper, JournalInset(w-48, h-170)) pos (24, 96) xysize (w-48, h-170)
-        text journal_text("Route map", "Карта прохождения", "攻略マップ") style "journal_text" size 40 color title_ink xpos 50 ycenter 49
+        text journal_text("Route map", "Карта прохождения", "攻略マップ") style "journal_text" size 38 color title_ink xcenter (w//2) ycenter 53
         text journal_text("Chapters", "Главы", "章") style "journal_text" xpos 50 ycenter 146
         text (journal_text("Endings unlocked", "Открыто концовок", "クリア済み") + "  %d" % len(journal_completed())) style "journal_text" size 26 color walnut xalign 1.0 xoffset -48 ycenter 146
         if common:
-            add Solid(brass) pos (103, 212) xysize (202*common, 4)
+            add Solid(brass) pos (141, 212) xysize (195*common, 4)
         for n in range(common+1):
             fixed:
-                pos (50 + 202*n, 180) xysize (106, 68)
+                pos (50 + 195*n, 171) xysize (182, 86)
                 use journal_node(n, current)
         if rows:
-            add Solid(brass) pos (1111, 248) xysize (4, 20)
+            add Solid(brass) pos (1111, 257) xysize (4, 11)
             add Solid(brass) pos (354, 264) xysize (761, 4)
             add Solid(brass) pos (354, 264) xysize (4, 61 + 103*(len(rows)-1))
         elif common < 5:
-            text "·  ·  ·" style "journal_text" xpos (180 + 202*common) ycenter 214 color brass
+            text "·  ·  ·" style "journal_text" xpos (250 + 195*common) ycenter 214 color brass
         for idx, (k, first, reached, cleared) in enumerate(rows):
             fixed:
                 pos (48, 278 + idx*103) xysize (1162, 90)
@@ -407,13 +450,13 @@ screen journal_map(origin=(62, 61)):
                     pos (12, 9) xysize (72, 72)
                     use journal_face(k, 72)
                 text __(sympathy_characters[k]["name"]) style "journal_text" xpos 110
-                add Solid(brass) pos (306, 43) xysize (101 + (reached-first)*181, 4)
+                add Solid(brass) pos (306, 43) xysize (101 + (reached-first)*195, 4)
                 for n in range(first, reached+1):
                     fixed:
-                        pos (354 + (n-first)*181, 11) xysize (106, 68)
+                        pos (326 + (n-first)*195, 2) xysize (182, 86)
                         use journal_node(n, current)
                 if cleared:
-                    text "✓" style "journal_text" xpos (480 + (reached-first)*181) color "#185936" size 38
+                    text "✓" style "journal_text" xpos (520 + (reached-first)*195) color "#185936" size 38
         add Solid("#ba976c") pos (48, h-74) xysize (w-96, 2)
         $ legend = journal_text("Gold · current chapter", "Золотой цвет — текущая глава", "金色 · 現在の章")
         if journal_completed():
