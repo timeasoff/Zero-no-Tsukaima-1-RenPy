@@ -140,7 +140,7 @@ init python:
 
     class JournalHighlight(renpy.Displayable):
         def render(self, width, height, st, at):
-            w, h, radius = 1162, 90, 24
+            w, h, radius = width, 90, 24
             result = renpy.Render(w, h)
             canvas = result.canvas()
             color = "#f7e8c6"
@@ -377,18 +377,7 @@ screen journal_phone(expanded):
     $ route_title = journal_text("Route map", "Карта прохождения", "攻略マップ")
     add Solid("#2e1e14e6")
     if expanded:
-        fixed:
-            pos (76, 158) xysize (1258, 961)
-            at Transform(zoom=0.93)
-            use journal_map(origin=(0, 0))
-        vbox:
-            pos (1300, 212) spacing 28
-            for k in journal_visible():
-                fixed:
-                    xysize (530, 94)
-                    use journal_face(k, 94)
-                    text __(sympathy_characters[k]["name"]) style "journal_text" size 40 color "#fff5db" xpos 116
-                    text journal_score(get_sympathy(k)) style "journal_text" size 42 color "#ffe2a0" bold True xalign 1.0
+        use journal_map(origin=(40, 160), phone=True)
     else:
         fixed at journal_enter:
             pos (120, 166) xysize (1680, 854)
@@ -464,57 +453,64 @@ screen journal_ending_choice(items):
                     hover_background menu_button_hover
                     action item.action
 
-screen journal_node(n, current):
+screen journal_node(n, current, node_w):
     $ active = n == current
     $ caption = journal_title(n)
-    add JournalCard(182, 86, "#ffe4a0" if active else walnut, "#cc9130" if active else "#cbb790")
+    add JournalCard(node_w, 86, "#ffe4a0" if active else walnut, "#cc9130" if active else "#cbb790")
     $ title_size = 16 if len(caption) > 32 else (18 if len(caption) > 19 else 20)
-    text caption style "journal_text" size title_size line_spacing -2 color (ink if active else "#fff6df") xmaximum 168 text_align 0.5 layout "subtitle" align (0.5, 0.5)
+    if node_w > 182:
+        $ title_size = 19 if len(caption) > 32 else title_size + 6
+    text caption style "journal_text" size title_size line_spacing -2 color (ink if active else "#fff6df") xmaximum (node_w-14) text_align 0.5 layout "subtitle" align (0.5, 0.5)
 
-screen journal_map(origin=(62, 61)):
+screen journal_map(origin=(62, 61), phone=False):
     $ current = journal_chapter()
     $ common, rows = journal_progress(current)
-    $ w = min(1258, max(700, 366 + 202 * common))
-    $ h = 343 if not rows else 462 + 100 * (len(rows)-1)
+    $ w = 1840 if phone else min(1258, max(700, 366 + 202 * common))
+    $ node_w, step, branch, start = (268, 294, 432, 456) if phone else (182, 195, 306, 326)
+    $ center = 50 + node_w//2
+    $ shift = 70 if phone else 0
+    $ h = 892 if phone else 343 if not rows else 462 + 100 * (len(rows)-1)
     fixed:
-        pos (origin[0] + (1258-w)//2, origin[1] + (961-h)//2)
+        pos (origin if phone else (origin[0] + (1258-w)//2, origin[1] + (961-h)//2))
         xysize (w, h)
         add parchment_frame xysize (w, h)
-        add AlphaMask(menu_paper, JournalInset(w-48, h-170)) pos (24, 96) xysize (w-48, h-170)
-        text journal_text("Route map", "Карта прохождения", "攻略マップ") style "journal_text" size 38 color title_ink xcenter (w//2) ycenter 53
-        text journal_text("Chapters", "Главы", "章") style "journal_text" xpos 50 ycenter 146
-        text (journal_text("Endings unlocked", "Открыто концовок", "クリア済み") + "  %d" % len(journal_completed())) style "journal_text" size 26 color walnut xalign 1.0 xoffset -48 ycenter 146
+        $ paper_top = 82 if phone else 96
+        add AlphaMask(menu_paper, JournalInset(w-48, h-paper_top-74)) pos (24, paper_top) xysize (w-48, h-paper_top-74)
+        if not phone:
+            text journal_text("Route map", "Карта прохождения", "攻略マップ") style "journal_text" size 38 color title_ink xcenter (w//2) ycenter 53
+        text journal_text("Chapters", "Главы", "章") style "journal_text" xpos (84 if phone else 50) ycenter (46 if phone else 146)
+        text (journal_text("Endings unlocked", "Открыто концовок", "クリア済み") + "  %d" % len(journal_completed())) style "journal_text" size (32 if phone else 26) color walnut xalign 1.0 xoffset (-84 if phone else -48) ycenter (46 if phone else 146)
         if common:
-            add Solid(brass) pos (141, 212) xysize (195*common, 4)
+            add Solid(brass) pos (center, 212-shift) xysize (step*common, 4)
         for n in range(common+1):
             fixed:
-                pos (50 + 195*n, 171) xysize (182, 86)
-                use journal_node(n, current)
+                pos (50 + step*n, 171-shift) xysize (node_w, 86)
+                use journal_node(n, current, node_w)
         if rows:
-            add Solid(brass) pos (1111, 257) xysize (4, 11)
-            add Solid(brass) pos (354, 264) xysize (761, 4)
-            add Solid(brass) pos (354, 264) xysize (4, 61 + 100*(len(rows)-1))
+            add Solid(brass) pos (center+5*step-2, 257-shift) xysize (4, 11)
+            add Solid(brass) pos (48+branch, 264-shift) xysize (center+5*step+2-48-branch, 4)
+            add Solid(brass) pos (48+branch, 264-shift) xysize (4, 61 + 100*(len(rows)-1))
         elif common < 5:
-            text "·  ·  ·" style "journal_text" xpos (250 + 195*common) ycenter 214 color brass
+            text "·  ·  ·" style "journal_text" xpos (68 + node_w + step*common) ycenter (214-shift) color brass
         for idx, (k, first, reached, cleared) in enumerate(rows):
             fixed:
-                pos (48, 278 + idx*100) xysize (1162, 90)
+                pos (48, 278-shift + idx*100) xysize (w-96, 90)
                 if current is not None and first <= current <= reached:
                     add JournalHighlight()
-                    add Solid(brass) xpos 306 xysize (4, 45 if idx == len(rows)-1 else 90)
+                    add Solid(brass) xpos branch xysize (4, 45 if idx == len(rows)-1 else 90)
                 fixed:
                     pos (12, 9) xysize (72, 72)
                     use journal_face(k, 72)
-                text __(sympathy_characters[k]["name"]) style "journal_text" xpos 110
-                add Solid(brass) pos (306, 43) xysize (101 + (reached-first)*195, 4)
+                text __(sympathy_characters[k]["name"]) style "journal_text" xpos 110 size (38 if phone else 30)
+                add Solid(brass) pos (branch, 43) xysize (start-branch+node_w//2 + (reached-first)*step, 4)
                 for n in range(first, reached+1):
                     fixed:
-                        pos (326 + (n-first)*195, 2) xysize (182, 86)
-                        use journal_node(n, current)
+                        pos (start + (n-first)*step, 2) xysize (node_w, 86)
+                        use journal_node(n, current, node_w)
                 if cleared:
-                    text "✓" style "journal_text" xpos (520 + (reached-first)*195) color "#185936" size 38
+                    text "✓" style "journal_text" xpos (start + node_w + 12 + (reached-first)*step) color "#185936" size 38
         add Solid("#ba976c") pos (48, h-74) xysize (w-96, 2)
         $ legend = journal_text("Gold · current chapter", "Золотой цвет — текущая глава", "金色 · 現在の章")
         if journal_completed():
             $ legend += journal_text("       ✓ · ending reached", "       ✓ · концовка открыта", "       ✓ · クリア済み")
-        text legend style "journal_text" size 25 anchor (0.5, 0.5) pos (w//2, h-48)
+        text legend style "journal_text" size (30 if phone else 25) anchor (0.5, 0.5) pos (w//2, h-48)

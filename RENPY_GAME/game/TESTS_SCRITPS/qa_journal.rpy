@@ -92,10 +92,16 @@ testsuite qa_journal:
         pause 0.5
         $ qa_art_capture("journal_partial")
         $ store.journal_test_routes = set(range(1, 7))
+        $ [set_sympathy(k, v) for k, v in zip(journal_faces, (30, 5, 15, 20, -5, 10))]
+        assert eval (len(journal_visible()) == 6)
         assert eval (len(journal_progress(18)[1]) == 6)
         run Function(renpy.restart_interaction)
         pause 0.5
         $ qa_art_capture("journal_all")
+        if eval (renpy.variant("touch")):
+            click "Симпатии"
+            pause 0.5
+            $ qa_art_capture("journal_scores")
         click "Закрыть"
 
     testcase panel:
