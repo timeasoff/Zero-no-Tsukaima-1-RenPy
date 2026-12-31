@@ -52,9 +52,9 @@ label attention:
         journal_unlock_card "[unlock_message]{fast}"
 
     if first_game_clear and remark_available:
-        remark_card "Want to know how many brain cells it cost me to get this game off the PS2?{#r}"
+        journal_invite_card "Want to know how many brain cells it cost me to get this game off the PS2?{#r}"
 
-    menu:
+    menu (screen="journal_ending_choice"):
         "Return to the main menu":
             return
 

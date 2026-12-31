@@ -55,9 +55,12 @@ testsuite qa_journal:
             click
             pause 0.4
             if eval (remark_available):
+                $ qa_art_capture("journal_invite")
                 click
                 pause 0.4
                 assert "Как я делал ремастер"
+                assert screen "journal_ending_choice"
+                $ qa_art_capture("journal_choice")
             click "Вернуться в главное меню"
             skip until screen "main_menu" timeout 15.0
             run Start("qa_journal_finish")
