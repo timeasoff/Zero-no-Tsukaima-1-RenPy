@@ -20,7 +20,7 @@
 #   s ×112, l ×49, h ×34, si ×29, ha ×28, d ×14, ak ×4 — всего 270.
 #   Мысли (th, без голоса) — 19, пункты меню — 12.
 #
-# Не портируются: battle() (система боя не реализована), SE (se0 +63/+65/+72,
+# Не портируются: SE (se0 +63/+65/+72,
 #   se1 stop), vibrate, msgon/msgoff, waitAction, sync, point x=/y=,
 #   CREATE. COFFEE → pause(1.0).
 # Фоны/CG: royal_reception_room_night, royal_hallway_night, royal_room_night — имена пусты в image_id_map ();
@@ -181,12 +181,7 @@ label ch4_6:
     # [lay21 hide]
     # [BG hide]
     $ fade_fx("black", stop_music=True)
-    # [BATTLE battleInit battleInit((0x02000000 +59))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("サイト")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("ルイズ")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("左", "マントアキナ", (0x02000000 +1054))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("右", "魔道士", (0x02000000 +1108))] — система боя не реализована, вызов не переносится
-    # [BATTLE battle     battle()] — система боя не реализована, вызов не переносится
+    call story_battle(261) from story_battle_261
 
     # ==== SCENE 262 ====
     # [BG +59 → town_square_evening]
@@ -649,7 +644,7 @@ label ch4_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("", "black", hide=True, window_hide=True)
     # [DATE       dateItem("ルイズ", (0x01000000 +1084))] — не портируется
     # [DATE       dateItem("シエスタ", (0x01000000 +1089))] — не портируется
     # [DATE       dateItem("ハルナ", (0x01000000 +1094))] — не портируется

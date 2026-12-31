@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_15_私のお兄ちゃん.txt (SCENE 578-598).
 
 label ch14:
+    $ duel_grant(2)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=28)
     $ show_sprites(None)
@@ -871,6 +872,7 @@ label ch14_1_scene_593:
     stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    call story_battle(593) from story_battle_593
     # [SPRITE   lay20    hide]
     # [SPRITE   lay12    hide]
     # [SPRITE   lay11    hide]

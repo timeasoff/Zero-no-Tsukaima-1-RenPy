@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_18_女王の決断.txt (SCENE 670-683).
 
 label ch17:
+    $ duel_grant(1)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=31)
     $ show_sprites(None)

@@ -11,23 +11,24 @@
 ##
 ## https://www.renpy.org/doc/html/screen_special.html#say
 
+screen touch_story_controls():
+    use touch_dialogue_icon("menu", _("Menu"), ShowMenu("save"), (1772, 28))
+    use touch_dialogue_icon("hide", _("Hide user interface."), HideInterface(), (1772, 164))
+    use touch_dialogue_icon("back", _("Back"), Rollback(), (1772, 300))
+
+    use touch_dialogue_icon("auto", _("Auto"), Preference("auto-forward", "toggle"), (28, 28))
+
+    button:
+        id "touch_skip"
+        style "touch_dialogue_icon_button"
+        pos (28, 164)
+        alt _("Skip")
+        action Skip()
+        alternate Skip(fast=True, confirm=True)
+        add "gui/phone/button/dialogue_skip.png" align (0.5, 0.5)
+
 screen say(who, what):
     if not renpy.get_screen("choice"):
-        if renpy.variant("touch"):
-            use touch_dialogue_icon("menu", _("Menu"), ShowMenu("save"), (1772, 28))
-            use touch_dialogue_icon("hide", _("Hide user interface."), HideInterface(), (1772, 164))
-            use touch_dialogue_icon("back", _("Back"), Rollback(), (1772, 300))
-
-            use touch_dialogue_icon("auto", _("Auto"), Preference("auto-forward", "toggle"), (28, 28))
-
-            button:
-                style "touch_dialogue_icon_button"
-                pos (28, 164)
-                alt _("Skip")
-                action Skip()
-                alternate Skip(fast=True, confirm=True)
-                add "gui/phone/button/dialogue_skip.png" align (0.5, 0.5)
-
         window:
             id "window"
             style "academy_window"

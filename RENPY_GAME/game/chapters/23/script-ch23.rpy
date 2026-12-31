@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_24_沈黙の応援.txt (SCENE 849-867).
 
 label ch23:
+    $ duel_grant(3)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=20)
     $ show_sprites(None)

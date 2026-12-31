@@ -11,8 +11,6 @@
 #         ch3.7_si_001…009, ch3.7_t_001…009, ch3.7_k_001…002 (112).
 # Без голоса (только текст): t×2 (теги ch3.7_t_v01/v02), мысль сайта ×1.
 # Голосованные многоточия: ha×1 + si×1 (теги …_vNN).
-# Сцена 206 заканчивается battleInit/battleAdd/battleEnemy("敵キュルケ")/
-# battle — система боя не реализована, вызовы не портируются (сводка в отчёте).
 
 label ch3_7_193:
     # ==== SCENE 193 ==== (RESET: [BGM +27]/[BG +10]/[lay5 +429] = текущее состояние)
@@ -745,8 +743,7 @@ label ch3_7_206:
     k "Sure. I'll even give you an advantage. Come at me with everything you've got!"
 
     stop se1
-    # battleEnemy("中", "敵キュルケ", image +746)/battle() — система боя не реализована,
-    # вызовы не портируются (сводка в отчёте части); сцена 207 — часть 8.
     stop music fadeout 1.0
+    call story_battle(206) from story_battle_206
 
     jump ch3_8

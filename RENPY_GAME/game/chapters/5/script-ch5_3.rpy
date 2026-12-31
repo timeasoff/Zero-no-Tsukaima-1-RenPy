@@ -976,7 +976,7 @@ label ch5_3_sc310:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("", "black", hide=True, window_hide=True)
     # [MOVEINIT   moveInit((0x01000000 +320),(0x02000000 +53),3,(0x03000000 +4))] — см. ch5_4
     # [MAPDEST    moveItem("舞台", (0x02000000 +500), (0x01000000 +1383))] — см. ch5_4
     # [MAPDEST    moveItem("劇場", (0x02000000 +632), (0x01000000 +1388))] — см. ch5_4

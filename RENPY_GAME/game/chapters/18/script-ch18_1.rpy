@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_19_貴族の意地.txt (SCENE 696-705).
 
 label ch18:
+    $ duel_grant(2)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=32)
     $ show_sprites(None)

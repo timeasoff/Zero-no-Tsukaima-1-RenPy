@@ -255,6 +255,7 @@ label ch8_3_425:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
     $ fade_fx("black", stop_music=True)
+    call story_battle(425) from story_battle_425
     $ fade_fx("room_bed_night", new_music="t24")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
     # サイト：みんな、無事か！  [voice 13649]
@@ -747,6 +748,7 @@ label ch8_3_425:
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
     $ fade_fx("black", stop_music=True)
+    call story_battle(427) from story_battle_427
     $ fade_fx("tower", new_music="t24")
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]  # ウェザリー
     # ウェザリー：くはっ！  [voice 16187]

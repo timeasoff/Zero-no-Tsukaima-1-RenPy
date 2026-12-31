@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_16_魔法の薬.txt (SCENE 619-632).
 
 label ch15:
+    $ duel_grant(3)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=29)
     $ show_sprites(None)

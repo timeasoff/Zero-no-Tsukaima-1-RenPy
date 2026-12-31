@@ -23,6 +23,7 @@
 #   «сан/кун» для сверстников, «сэнсэй» для учителей.
 
 label ch10:
+    $ duel_grant(1)
     $ tndl(None)
     # Титульный монтаж → overlay_screen (образ «overlay»).
 

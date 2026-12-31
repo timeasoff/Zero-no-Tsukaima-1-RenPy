@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_22_サイトのメイド.txt (SCENE 771-779).
 
 label ch21:
+    $ duel_grant(1)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=35)
     $ show_sprites(None)

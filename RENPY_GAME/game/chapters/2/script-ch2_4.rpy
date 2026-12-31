@@ -116,7 +116,7 @@ label ch2_4:
     # «Leave» → сцена 106 (ch2_4_room).
     window auto hide None
     stop se1
-    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+    $ scene_fx("", "black", hide=True, stop_music=True)
     $ ch2_4_visited = set()
     jump ch2_4_map
     return

@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_23_料理の鉄人.txt (SCENE 806-816).
 
 label ch22:
+    $ duel_grant(2)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=36)
     $ show_sprites(None)

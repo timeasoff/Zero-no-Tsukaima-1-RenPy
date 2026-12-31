@@ -1,0 +1,148 @@
+# Only use with a dedicated --savedir.
+label qa_journal_scene:
+    scene expression Transform("images/bg/yard.webp", xysize=(1920,1080))
+    $ show_sprites("l 1")
+    $ qa_prior_routes = set(persistent.completed_routes)
+    $ journal_test_routes = set()
+    $ journal_last_chapter = 3
+    $ update_sympathy(0, "haruna")
+    $ assert not journal_visible()
+    $ update_sympathy(10, "louise")
+    l "Where have you been?"
+    menu:
+        "Answer":
+            $ update_sympathy(-5, "kirche")
+            $ update_sympathy(10, "siesta")
+            $ update_sympathy(-10, "tabitha")
+            $ update_sympathy(15, "louise")
+        "Stay silent":
+            pass
+    l "Well?"
+    menu:
+        "Yes":
+            pass
+        "No":
+            $ update_sympathy(-5, "tabitha")
+            l "Oh."
+            $ [update_sympathy(10 if i % 2 else -15, k) for i, k in enumerate(journal_faces)]
+            l "All six."
+            window hide None
+            $ _overlay_screens = False
+            pause
+            $ _overlay_screens = None
+    return
+
+testsuite qa_journal:
+    testcase panel:
+        skip until screen "main_menu" timeout 30.0
+        run Language(None)
+        run Start("qa_journal_scene")
+        pause 0.9
+        assert eval (journal_last_chapter == 3 and renpy.get_screen("say"))
+        assert eval (not journal_unlocked() and not renpy.get_screen("journal_notice"))
+        assert eval (bool(renpy.get_widget("journal_access", "touch_skip")) == renpy.variant("touch"))
+        keysym "shift_K_j"
+        pause 0.3
+        assert eval (journal_unlocked() and not journal_completed())
+        assert eval (journal_visible() == ("louise",))
+        keysym "shift_K_j"
+        pause 0.3
+        assert eval (not journal_unlocked())
+        $ store.journal_test_routes = {2}
+        run Language("russian")
+        pause 0.5
+        click pos (0.50, 0.90)
+        pause 0.25
+        $ qa_art_capture("journal_answer")
+        assert eval (renpy.get_screen("choice"))
+        click "Answer"
+        pause 0.6
+        $ qa_art_capture("journal_notice")
+        assert eval (renpy.get_screen("journal_notice").scope["changes"] == {"kirche": -5, "siesta": 10, "tabitha": -10, "louise": 15})
+        assert eval (renpy.music.get_playing(channel="journal_fx") == "audio/sfx/sfx_0048.ogg")
+        pause 2.4
+        $ qa_art_capture("journal_fade")
+        pause 0.6
+        assert eval (not renpy.get_screen("journal_notice"))
+        if eval (renpy.variant("touch")):
+            click pos (0.046, 0.333)
+        else:
+            click "♥"
+        pause 0.5
+        $ qa_art_capture("journal_panel")
+        assert eval (journal_visible() == ("kirche", "louise", "siesta", "tabitha"))
+        click pos (0.82, 0.32)
+        click pos (0.01, 0.50)
+        keysym "K_ESCAPE"
+        assert eval (renpy.get_screen("journal_panel") and not renpy.get_screen("journal_panel").scope["expanded"])
+        click "Карта прохождения"
+        pause 0.5
+        $ qa_art_capture("journal_map")
+        click pos (0.35, 0.55)
+        click pos (0.01, 0.50)
+        keysym "K_ESCAPE"
+        assert eval (renpy.get_screen("journal_panel").scope["expanded"])
+        $ store.journal_last_chapter = 18
+        run Language("japanese")
+        pause 0.5
+        $ qa_art_capture("journal_ja")
+        run Language(None)
+        pause 0.5
+        $ qa_art_capture("journal_en")
+        if eval (renpy.variant("touch")):
+            click "Affection"
+        click "Alerts"
+        assert eval (not persistent.journal_alerts)
+        $ update_sympathy(5, "siesta")
+        assert eval (not renpy.get_screen("journal_notice"))
+        click "Alerts"
+        click "Close"
+        click
+        skip until screen "choice" timeout 5.0
+        if eval (renpy.variant("touch")):
+            click pos (0.046, 0.333)
+        else:
+            click "♥"
+        pause 0.5
+        $ qa_art_capture("journal_choice")
+        keysym "K_ESCAPE"
+        assert eval (renpy.get_screen("journal_panel"))
+        click "Close"
+        assert eval (renpy.get_screen("choice") and not renpy.get_screen("journal_panel"))
+        click "No"
+        pause 0.35
+        assert eval (renpy.music.get_playing(channel="journal_fx") == "audio/sfx/sfx_0049.ogg")
+        $ qa_art_capture("journal_single")
+        pause 3.2
+        click
+        pause 0.5
+        assert eval (len(renpy.get_screen("journal_notice").scope["changes"]) == 6)
+        $ qa_art_capture("journal_six")
+        assert eval (journal_visible() == ("henrietta", "haruna", "kirche", "louise", "siesta", "tabitha"))
+        $ set_sympathy("henrietta", 0)
+        assert eval ("henrietta" in journal_visible())
+        pause 3.0
+        click pos (0.50, 0.90)
+        pause 0.4
+        assert eval (not renpy.get_screen("say") and _overlay_screens is False)
+        $ qa_art_capture("journal_no_dialogue")
+        assert eval (bool(renpy.get_widget("journal_access", "touch_skip")) == renpy.variant("touch"))
+        if eval (renpy.variant("touch")):
+            click pos (0.955, 0.207)
+            pause 0.3
+            assert eval (_windows_hidden and not renpy.get_widget("journal_access", "touch_skip"))
+            click pos (0.5, 0.5)
+            pause 0.3
+            assert eval (not _windows_hidden and renpy.get_widget("journal_access", "touch_skip"))
+            click pos (0.046, 0.333)
+        else:
+            click pos (0.96, 0.055)
+        assert eval (renpy.get_screen("journal_panel"))
+        pause 0.4
+        $ qa_art_capture("journal_full_panel")
+        click "Route map"
+        pause 0.4
+        $ qa_art_capture("journal_full_map")
+        click "Close"
+        assert eval (persistent.completed_routes == qa_prior_routes)
+

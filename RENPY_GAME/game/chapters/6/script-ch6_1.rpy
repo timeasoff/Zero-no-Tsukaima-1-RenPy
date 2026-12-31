@@ -4,6 +4,7 @@
 # Scene 360 is intentionally outside this part.
 
 label ch6:
+    $ duel_grant(1)
     $ tndl(None)  # TNDL events_full L6 (null, старт главы)
     $ dissolve_fx("sky", duration=1.0, type="cg", new_music="t4")
     # Source scene 344
@@ -626,7 +627,7 @@ label ch6_s355:
     s "W-wait… All right, all right, just don't pull so hard!{#ch6_s_039}"
     # JA[13416]: あ、ちょっと……分かりました。 分かりましたから、そんなに 引っぱらないでください！
     # [BGM stop=1000][SPRITE hide][BG hide] → 【移動】
-    $ fade_fx("black")
+    $ scene_fx("", "black", hide=True, window_hide=True)
     stop music fadeout 1.0
     $ ch6_map_seen = set()
 
@@ -1193,5 +1194,5 @@ label ch6_s1448:
     # [BGM stop=1000][SPRITE hide][BG hide]
 
     stop se1
-    $ fade_fx("black", stop_music=True)
+    $ scene_fx("fade" if len(ch6_map_seen) >= 4 else "", "black", stop_music=True, hide=True, window_hide=True)
     jump ch6_map355

@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_20_小悪魔と春風の協奏曲.txt (SCENE 739-749).
 
 label ch19:
+    $ duel_grant(3)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=33)
     $ show_sprites(None)
@@ -650,6 +651,7 @@ label ch19_1_scene_748:
     stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    call story_battle(748) from story_battle_748
     # [SPRITE   lay5     hide]
     # [SPRITE   lay1     hide]
     # [SPRITE   lay19    hide]

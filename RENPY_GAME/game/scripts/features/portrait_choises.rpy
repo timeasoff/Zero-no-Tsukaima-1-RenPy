@@ -296,7 +296,8 @@ screen portrait_choice_screen(choices, background, bg_position="center"):
                 at _pc_portrait_focus
 
                 # Портрет вписан в карточку - не растягивается на весь экран
-                add data.get("portrait_choise", "gui/system/portraits/choises/placeholder.webp"):
+                add choice_art(data["portrait_choise"]):
+                    nearest persistent.ps2_art
                     fit "cover"
                     xysize (PORTRAIT_W, PORTRAIT_H)
 

@@ -1,27 +1,12 @@
 # Лес
 
 label forest_battle:
-    call screen battle_menu
-    
-    if _return == "start_battle":
-        # Initialize battle state
-        $ init_battle(["mage", "mage"])
-        
-        # Show battle screen and get result
-        call screen battle_screen
-        
-        if _return == "victory":
-            return 
-        elif _return == "defeat":
-            "Game Over…"
-            
-    elif _return == "cancel":
-        "test"
-        # action Rollback()
+    call story_battle(15) from legacy_forest_battle
     return
 
 # forest
 label ch1:
+    $ duel_grant(0)
     $ tndl(None)
     call overlay_screen("overlay",  "Chapter One: \"Louise of Zero\"", isUseBlur=False, text_mode="black") from _call_overlay_screen_4
     pause(2)
@@ -465,13 +450,9 @@ label ch1:
     voice "ch1_d_008"
     d "Looks like they're about to make their move, partner."
 
-    # call screen battle_menu
-
-    # ==== BATTLE ==== 
+    # ==== BATTLE ====
     $ fade_fx("black")
-    call overlay_screen(None, "") from _call_overlay_screen_battle_0
-    
-    #call forest_battle from _call_forest_battle
+    call story_battle(15) from story_battle_15
 
     # ==== SUBCHAPTER 4 ====
     $ fade_fx("forest", new_music="t24", sprites=("mage", "s 1 angry"))

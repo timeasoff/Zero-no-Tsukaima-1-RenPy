@@ -1,5 +1,5 @@
 # Глава 7, часть 2 (сцены 389-399): «失望のお姫さま» — бегство Уэзерби (бой с
-# магами — система боя не реализована), встреча с Кирхе/Табитой/Анриеттой и Гишом
+# магами), встреча с Кирхе/Табитой/Анриеттой и Гишом
 # с Монморанси (подвал с взрывчаткой), взрывы снаружи; CG-обнаружение бомбистки
 # (terrorist/terrorist3) и снятие маски: Харуна = Акина, вторая личность,
 # созданная Уэзерби; уловка с «пушками» Реконкисты; отряд противников.
@@ -23,8 +23,8 @@
 #   зарегистрирован здесь (PROVISIONAL — цвет нейтральный #797979, DR «兵士»).
 #
 # Не портируются: SE (+63/+64/+65 — взрывы, и se1 stop), MSGON/MSGOFF, BACK,
-#   WAIT (waitTime/waitAction/waitLoad), VIBRATE → shake_fx, battle* (система
-#   боя не реализована), RESET/TRANS (переход через fade_fx), point x=/y=.
+#   WAIT (waitTime/waitAction/waitLoad), VIBRATE → shake_fx,
+#   RESET/TRANS (переход через fade_fx), point x=/y=.
 #
 # Фоны/CG: bg 54, 52 — имена пусты в image_id_map.csv (заглушки id(K));
 #   CG 97 = terrorist, 98 = terrorist3 (кроссфейд через dissolve_fx type="cg").
@@ -119,13 +119,8 @@ label ch7_2:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
+    call story_battle(389) from story_battle_389
     # [WAIT       waitTime(1000, true)] — не портируется
-    # [BATTLE battleInit battleInit((0x02000000 +54))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("サイト")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("ルイズ")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("左", "魔道士", (0x02000000 +1108))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("右", "魔道士", (0x02000000 +1108))] — система боя не реализована, вызов не переносится
-    # [BATTLE battle     battle()] — система боя не реализована, вызов не переносится
 
     # ==== SCENE 390 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются
@@ -794,13 +789,8 @@ label ch7_2:
     # [lay1 hide]
     # [BG hide]
     $ fade_fx("black", stop_music=True)
+    call story_battle(399) from story_battle_399
     # [WAIT       waitTime(1000, true)] — не портируется
-    # [BATTLE battleInit battleInit((0x02000000 +52))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("サイト")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("ルイズ")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("左", "兵士", (0x02000000 +1111))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("右", "兵士", (0x02000000 +1111))] — система боя не реализована, вызов не переносится
-    # [BATTLE battle     battle()] — система боя не реализована, вызов не переносится
     # [移動] → next(400)
 
     # конец части 2: сцена 400 — в script-ch7_3.rpy (часть 3)

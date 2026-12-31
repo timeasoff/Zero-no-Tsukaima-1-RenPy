@@ -310,15 +310,8 @@ label ch2_3_battle:
     voice "ch2.3_mage_004"
     mage "Things will be different this time. Men, attack!"
 
-    # ==== BATTLE (PS2 scene 94) ====
-    # PS2: battleInit(26) / battleAdd("サイト","ルイズ","キュルケ") /
-    #      battleEnemy("左","魔道士",1108) / battleEnemy("右","魔道士",1108) / battle().
-    # Ремастер: API battle() есть (game/scripts/battle/*), но шаблоны бойцов в
-    # game/characters.rpy закомментированы (char_data без блока "battle"), а
-    # init_battle не определён → бой не подключён. Как в главе 1
-    # (script-ch1_1.rpy: "call forest_battle" закомментирован) — бой не портируется.
-    # $ battle(["saito", "louise", "kirche"], ["mage", "mage"])
     $ fade_fx("black", stop_music=True)
+    call story_battle(94) from story_battle_94
     pause(1.5)
 
     jump ch2_3_after

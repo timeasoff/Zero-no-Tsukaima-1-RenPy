@@ -325,6 +325,7 @@ label ch12_2_scene_526:
     stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    call story_battle(526) from story_battle_526
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # → next scene 527

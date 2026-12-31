@@ -14,6 +14,7 @@
 # Спрайты: 13 кодов; +2 регистрации — 920 = o 1 happy, 926 = o 1 shy.
 
 label ch4:
+    $ duel_grant(0)
     $ tndl(None)
     call overlay_screen("overlay", "Chapter Four: 'Crisis in Tristania'", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_9
 

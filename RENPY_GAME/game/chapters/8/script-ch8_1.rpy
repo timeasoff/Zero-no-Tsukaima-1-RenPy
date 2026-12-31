@@ -27,6 +27,7 @@
 #   закроется частью 2.
 
 label ch8:
+    $ duel_grant(3)
     $ tndl(None)
     # Титульный монтаж → overlay_screen (образ «overlay»).
     call overlay_screen("overlay", "Chapter Eight: 'The Determined Princess'{#ch8_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_13

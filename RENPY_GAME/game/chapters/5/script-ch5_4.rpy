@@ -8,7 +8,7 @@ label ch5_4_map:
     if len(ch5_4_seen) >= 3:
         jump ch5_5
     $ show_sprites(None)
-    $ fade_fx("theatre_inside_2", new_music="t3", window_hide=True)
+    $ scene_fx("", "theatre_inside_2", new_music="t3", window_hide=True, hide=True)
     $ choices = []
     if "a" not in ch5_4_seen:
         $ choices.append({"sprite": "si 2", "text": "Stage{#map314}", "target": "ch5_4_visit_a", "jump": True})
@@ -267,7 +267,7 @@ label ch5_4_a:
     $ show_sprites(None)
     # [lay5 hide]
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_4_seen) >= 3 else "", "black", hide=True, window_hide=True)
     # [MOVE       move()] — не портируется
     return
 
@@ -445,7 +445,7 @@ label ch5_4_b:
     # [lay19 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_4_seen) >= 3 else "", "black", hide=True, window_hide=True)
     # [MOVE       move()] — не портируется
     return
 
@@ -724,7 +724,7 @@ label ch5_4_c:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_4_seen) >= 3 else "", "black", hide=True, window_hide=True)
     # [MOVE       move()] — не портируется
     return
 
@@ -923,7 +923,7 @@ label ch5_4_d:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_4_seen) >= 3 else "", "black", hide=True, window_hide=True)
     # [MOVE       move()] — не портируется
     return
 
@@ -1221,6 +1221,6 @@ label ch5_4_e:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_4_seen) >= 3 else "", "black", hide=True, window_hide=True)
     # [MOVE       move()] — не портируется
     return

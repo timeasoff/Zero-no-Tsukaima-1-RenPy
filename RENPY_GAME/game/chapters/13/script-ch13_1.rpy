@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_14_炎の予感.txt (SCENE 549-563).
 
 label ch13:
+    $ duel_grant(1)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=27)
     $ show_sprites(None)

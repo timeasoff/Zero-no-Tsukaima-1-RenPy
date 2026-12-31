@@ -19,6 +19,7 @@
 #   «сан/кун» для сверстников, «сэнсэй» для учителей.
 
 label ch11:
+    $ duel_grant(2)
     $ tndl(None)
     # Титульный монтаж → overlay_screen (образ «overlay»).
     call overlay_screen("overlay", "Chapter Eleven: 'Haruna's Decision'{#ch11_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_18
@@ -262,7 +263,7 @@ label ch11_1_scene_471:
     #  ( sprite_choice вызывает лейбл через renpy.call; лейблы extra заканчиваются return )
     window auto hide None
     stop se1
-    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+    $ scene_fx("", "black", hide=True, stop_music=True)
     $ ch11_map_seen = set()
 
 label ch11_map471:

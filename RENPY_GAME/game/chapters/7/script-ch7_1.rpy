@@ -37,6 +37,7 @@
 #   и в tools/ch7_1_en.py, затем перегенерировать.
 
 label ch7:
+    $ duel_grant(2)
     $ tndl(None)
     # Титульный монтаж (BG 2/1145/1167/1145/2) → overlay_screen (образ «overlay»).
     call overlay_screen("overlay", "Chapter Seven: 'The Disappointed Princess'{#ch7_title}", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_12

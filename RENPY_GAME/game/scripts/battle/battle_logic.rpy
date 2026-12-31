@@ -101,12 +101,12 @@ init python:
         atk = attacker.get("attack", 20)
         dfe = defender.get("defense", 10) + defender.get("def_bonus", 0)
         dmg = (base + atk * 0.5) * (100.0 / (100.0 + dfe))
-        dmg = int(dmg * random.uniform(0.9, 1.1))
+        dmg = int(dmg * renpy.random.uniform(0.9, 1.1))
         return max(1, dmg)
 
     def roll_hit(attacker, skill):
         acc = (skill.get("accuracy", 90) + attacker.get("accuracy", 85)) / 2.0
-        return random.randint(1, 100) <= acc
+        return renpy.random.randint(1, 100) <= acc
 
     def spend_mp(unit, skill):
         unit["mp"] = max(0, unit["mp"] - skill.get("consume", 0))

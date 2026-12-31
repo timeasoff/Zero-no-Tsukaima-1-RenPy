@@ -188,6 +188,7 @@ label ch12_3_scene_537:
     stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    call story_battle(537) from story_battle_537
     # [SPRITE   lay20    hide]
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]

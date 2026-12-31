@@ -17,8 +17,7 @@
 #   s ×32, l ×28, ha ×28, si ×6, w ×9, d ×3, k ×7, g ×2, t ×2, m ×1 —
 #   всего 118. Мысли (th, без голоса) — 16, пункты меню — 9.
 #
-# Не портируются: battle() (система боя не подключена — прецедент ch2_3,
-#   ch3_7, ch4_6), item() (инвентарь не реализован), TNDL, SE (se0 +67/+69,
+# Не портируются: item() (инвентарь не реализован), TNDL, SE (se0 +67/+69,
 #   se1 stop), waitAction/waitTime/waitSEStop, msgon/msgoff, back(), beginSkip.
 #   COFFEE → pause(1.0).
 # Фоны/CG: room_bed, theatre_entrance, l_s_sylphid, l_s_sylphid_2 — имена заполнены
@@ -38,6 +37,7 @@
 
 
 label ch5:
+    $ duel_grant(0)
     $ tndl(None)
     # Титульный монтаж (BG 2/1145/1132/1145/2) → overlay_screen (образ «overlay»).
     call overlay_screen("overlay", "Chapter Five: 'True Feelings'", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_11
@@ -665,14 +665,7 @@ label ch5:
     $ show_sprites(None)
     # [BG hide]
     $ fade_fx("black")
-    # [BATTLE battleInit battleInit((0x02000000 +47))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("サイト")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("ルイズ")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("キュルケ")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleAdd  battleAdd("タバサ")] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("左", "魔道士", (0x02000000 +1108))] — система боя не реализована, вызов не переносится
-    # [BATTLE battleEnemy battleEnemy("右", "魔道士", (0x02000000 +1108))] — система боя не реализована, вызов не переносится
-    # [BATTLE battle     battle()] — система боя не реализована, вызов не переносится
+    call story_battle(279) from story_battle_279
 
     # ==== SCENE 280 ====
     # [RESET      reset()] — сброс сцены: спрайты скрываются

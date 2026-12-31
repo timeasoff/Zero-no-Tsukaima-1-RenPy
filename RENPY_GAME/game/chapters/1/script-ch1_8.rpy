@@ -110,7 +110,7 @@ label ch1_8:
     th "Classes… They’re useless to me. It’s just lessons on this world’s magic and history, after all."
     th "Sorry, Louise, but I think I'll slip out for a bit."
 
-    $ fade_fx("hallway", new_music="t3")
+    $ scene_fx("", "hallway", new_music="t3", hide=True, window_hide=True)
 
     $ sprite_choice([
         {"char": "tabitha",      "text": "Library", "target": "library_ch1_8"},

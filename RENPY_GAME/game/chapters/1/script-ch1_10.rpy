@@ -8,7 +8,6 @@ label ch1_10:
     th "Well then… what should I do next?"
     stop se1
     stop music fadeout 1.0
-    pause 1.0
 
     # Дэре/тундэре-событие вместо даты — как date() в SCENE_0003.txt:2551-2585:
     # zero_tundele >= 211 → getDeleScene() (chapter_91, дэре), < 40 → getTunScene()

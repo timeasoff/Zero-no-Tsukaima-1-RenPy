@@ -430,7 +430,7 @@ label ch2_5_after:
 
     window auto hide None
     stop se1
-    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+    $ scene_fx("", "black", hide=True, stop_music=True)
     $ ch2_5_visited = set()
     jump ch2_5_map
 

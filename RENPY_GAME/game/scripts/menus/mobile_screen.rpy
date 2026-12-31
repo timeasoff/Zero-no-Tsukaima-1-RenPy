@@ -202,7 +202,10 @@ screen choice(items):
     variant "touch"
     zorder 150
     viewport:
-        align (0.5, 0.5)
+        id "touch_choices"
+        xalign 0.5
+        ypos 1050
+        yanchor 1.0
         xsize 1392
         ymaximum 932
         yfill False

@@ -3,6 +3,7 @@
 # Голоса: ch12_<spk>_<NNN>, сквозная нумерация части.
 
 label ch12:
+    $ duel_grant(3)
     $ tndl(None)
     $ show_sprites(None)
 
@@ -317,6 +318,7 @@ label ch12_1_scene_515:
     stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    call story_battle(515) from story_battle_515
     # [SPRITE   lay5     hide]
     # [BG       stage    hide]
     # → next scene 516

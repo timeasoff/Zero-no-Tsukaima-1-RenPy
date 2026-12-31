@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_26_手紙の秘密.txt (SCENE 903-917).
 
 label ch25:
+    $ duel_grant(1)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=22)
     $ show_sprites(None)

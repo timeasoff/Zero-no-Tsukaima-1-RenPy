@@ -82,7 +82,7 @@ label ch5_6:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("", "black", hide=True, window_hide=True)
 
     # ---- 【選択肢】 — выбор локации (【移動】) ----
     $ ch5_6_seen = set()
@@ -91,7 +91,7 @@ label ch5_6_map:
     if len(ch5_6_seen) >= 2:
         jump ch5_7
     $ show_sprites(None)
-    $ fade_fx("town_square", new_music="t3", window_hide=True)
+    $ scene_fx("", "town_square", new_music="t3", window_hide=True, hide=True)
     $ choices = []
     if 1408 not in ch5_6_seen:
         $ choices.append({"sprite": "k 2", "text": "To the theater (stage){#ch5_6_c1408}", "target": "ch5_6_visit_1408", "jump": True})
@@ -334,7 +334,7 @@ label ch5_6_visit_1408:
     # [lay6 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_6_seen) >= 2 else "", "black", hide=True, window_hide=True)
     jump ch5_6_map
 
 label ch5_6_visit_1413:
@@ -586,7 +586,7 @@ label ch5_6_visit_1413:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_6_seen) >= 2 else "", "black", hide=True, window_hide=True)
     jump ch5_6_map
 
 label ch5_6_visit_1418:
@@ -792,7 +792,7 @@ label ch5_6_visit_1418:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_6_seen) >= 2 else "", "black", hide=True, window_hide=True)
     jump ch5_6_map
 
 label ch5_6_visit_1423:
@@ -1115,7 +1115,7 @@ label ch5_6_visit_1423:
     # [lay0 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_6_seen) >= 2 else "", "black", hide=True, window_hide=True)
     jump ch5_6_map
 
 label ch5_6_visit_1428:
@@ -1222,7 +1222,7 @@ label ch5_6_visit_1428:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
+    $ scene_fx("fade" if len(ch5_6_seen) >= 2 else "", "black", hide=True, window_hide=True)
 
     # [移動] → next(341): сцена 341 (core) — часть 7 главы 5
     jump ch5_6_map

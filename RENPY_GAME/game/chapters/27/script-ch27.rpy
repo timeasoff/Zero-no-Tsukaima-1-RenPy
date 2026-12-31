@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_28_ハルナの秘密.txt (SCENE 972-984).
 
 label ch27:
+    $ duel_grant(3)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=24)
     $ show_sprites(None)

@@ -2,6 +2,7 @@
 # Источник: ps2_source/chapters/chapter_27_タバサの秘密.txt (SCENE 934-943).
 
 label ch26:
+    $ duel_grant(2)
     $ tndl(None)
     # [TITLE] титульная карточка → overlay_screen (K=23)
     $ show_sprites(None)
@@ -804,6 +805,7 @@ label ch26_1_scene_939:
     stop se1
     # [BGM      bgm      stop=1000]
     stop music fadeout 1.0
+    call story_battle(939) from story_battle_939
     # [SPRITE   lay5     hide]
     # [LAYER    lay0     hide]
     # [SPRITE   lay19    hide]

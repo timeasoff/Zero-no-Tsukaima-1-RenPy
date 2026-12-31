@@ -449,7 +449,7 @@ label ch11_3_scene_483:
     window auto hide None
     stop se1
     # [BGM      bgm      stop=1000]
-    $ dissolve_fx("black", duration=1.0, hide=True, stop_music=True)
+    $ scene_fx("", "black", hide=True, stop_music=True)
     # [SPRITE   lay7     hide]
     # [BG       stage    hide]
     # 【移動】表通り → 1895; 裏通り → 1900; 街道 → 1905; 劇場 → 1910

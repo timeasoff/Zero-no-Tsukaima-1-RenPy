@@ -2,6 +2,7 @@
 # коридор — разговор с Гишем. Титульная карточка: K=8.
 
 label ch3:
+    $ duel_grant(0)
     $ tndl(None)
     call overlay_screen("overlay",  "Chapter Three: 'A Woman's Battle'", isUseBlur=False, text_mode="black", delay=1.2, ps2_title=True) from _call_overlay_screen_8
 
