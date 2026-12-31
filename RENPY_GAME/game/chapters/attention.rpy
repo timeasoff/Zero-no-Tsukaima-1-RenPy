@@ -36,9 +36,9 @@ init python:
 
     def journal_unlock_message():
         return journal_text(
-            "Route map and affection scores unlocked!\n\nDuring the story, select ♥ to see how the heroines feel about you and explore the paths you’ve discovered.",
-            "Открыты карта прохождения и счётчик симпатий!\n\nВо время игры нажмите ♥, чтобы посмотреть симпатии героинь и открытые маршруты.",
-            "攻略マップと好感度表示が解放されました！\n\nプレイ中に♥を押すと、ヒロインの好感度やこれまでに進んだルートを確認できます。")
+            "Route map and affection scores unlocked!\n\nDuring the story, select ♥ to see how the heroines feel about you and explore the paths you’ve discovered.\n\nYou can now rewind dialogue, too.",
+            "Открыты карта прохождения и счётчик симпатий!\n\nВо время игры нажмите ♥, чтобы посмотреть симпатии героинь и открытые маршруты.\n\nТеперь также можно перематывать диалоги назад.",
+            "攻略マップと好感度表示が解放されました！\n\nプレイ中に♥を押すと、ヒロインの好感度やこれまでに進んだルートを確認できます。\n\n会話を巻き戻せるようになりました。")
 
 label game_end:
     $ first_game_clear = _complete_route(zero_route)

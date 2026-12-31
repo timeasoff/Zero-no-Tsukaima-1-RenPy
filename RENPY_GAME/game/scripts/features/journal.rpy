@@ -428,7 +428,7 @@ screen journal_ending_paper(w, h, heading=None, footer=84):
         add Transform(Solid(title_ink, xysize=(16, 16)), rotate=45) xcenter (w//2) ycenter 40
 
 screen journal_unlock_notice(who, what, invite=False):
-    $ w, h, top = (1260, 422, 108) if who else ((1160, 400, 72) if invite else (960, 354, 72))
+    $ w, h, top = (1260, 528, 108) if who else ((1160, 400, 72) if invite else (960, 354, 72))
     fixed:
         align (0.5, 0.5)
         xysize (w, h)
