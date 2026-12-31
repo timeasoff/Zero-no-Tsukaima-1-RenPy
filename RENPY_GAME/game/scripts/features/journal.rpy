@@ -51,6 +51,20 @@ init python:
                 return None
         return journal_last_chapter
 
+    def journal_progress(current):
+        # A later chapter implies its linear predecessors, including for old saves.
+        completed = journal_completed()
+        seen = {n for n in range(29) if renpy.seen_label("ch%d" % n)}
+        if current is not None:
+            seen.add(current)
+        rows = []
+        for route, key, first, last in journal_routes:
+            cleared = route in completed
+            reached = last if cleared else max((n for n in seen if first <= n <= last), default=None)
+            if reached is not None:
+                rows.append((key, first, reached, cleared))
+        return (5 if rows else max(seen | {0})), rows
+
     def journal_score(n):
         return ("%+d" % n) if n else "0"
 
@@ -353,52 +367,55 @@ screen journal_phone(expanded):
         use journal_action(route_title, SetScreenVariable("expanded", True), 690, 116, expanded)
         use journal_action(journal_text("Close", "Закрыть", "閉じる"), Hide("journal_panel"), 390, 116)
 
-screen journal_node(n, current, revealed):
+screen journal_node(n, current):
     $ active = n == current
-    $ node_ink = ink if active else ("#fff6df" if revealed else walnut)
-    add JournalCard(106, 68, "#ffe4a0" if active else (walnut if revealed else "#ede6d7"), "#cc9130" if active else "#cbb790")
-    text ((str(n) if n else journal_text("Start", "Пролог", "序章")) if revealed else "?") style "journal_text" size (23 if not n else 28) color node_ink anchor (0.5, 0.5) pos (53, 33)
+    add JournalCard(106, 68, "#ffe4a0" if active else walnut, "#cc9130" if active else "#cbb790")
+    text (str(n) if n else journal_text("Start", "Пролог", "序章")) style "journal_text" size (23 if not n else 28) color (ink if active else "#fff6df") anchor (0.5, 0.5) pos (53, 33)
 
 screen journal_map(origin=(62, 61)):
     $ current = journal_chapter()
+    $ common, rows = journal_progress(current)
+    $ w = 1258 if rows else max(700, 248 + 202 * common)
+    $ h = 343 + 103 * len(rows)
     fixed:
-        pos origin
-        xysize (1258, 961)
-        add parchment_frame xysize (1258, 961)
-        add AlphaMask(menu_paper, JournalInset(1210, 791)) pos (24, 96) xysize (1210, 791)
+        pos (origin[0] + (1258-w)//2, origin[1] + (961-h)//2)
+        xysize (w, h)
+        add parchment_frame xysize (w, h)
+        add AlphaMask(menu_paper, JournalInset(w-48, h-170)) pos (24, 96) xysize (w-48, h-170)
         text journal_text("Route map", "Карта прохождения", "攻略マップ") style "journal_text" size 40 color title_ink xpos 50 ycenter 49
-        text (journal_text("Endings", "Концовки", "エンディング") + "   %d / 6" % len(journal_completed())) style "journal_text" color walnut xalign 1.0 xoffset -48 ycenter 49
-        text journal_text("Common chapters", "Общие главы", "共通章") style "journal_text" xpos 50 ycenter 146
-        add Solid(brass) pos (98, 212) xysize (1020, 4)
-        for n in range(6):
+        text journal_text("Chapters", "Главы", "章") style "journal_text" xpos 50 ycenter 146
+        text (journal_text("Endings unlocked", "Открыто концовок", "クリア済み") + "  %d" % len(journal_completed())) style "journal_text" size 26 color walnut xalign 1.0 xoffset -48 ycenter 146
+        if common:
+            add Solid(brass) pos (103, 212) xysize (202*common, 4)
+        for n in range(common+1):
             fixed:
                 pos (50 + 202*n, 180) xysize (106, 68)
-                use journal_node(n, current, True)
-        add Solid(brass) pos (1111, 248) xysize (4, 20)
-        add Solid(brass) pos (354, 264) xysize (761, 4)
-        add Solid(brass) pos (354, 264) xysize (4, 576)
-        for idx, (route, k, first, last) in enumerate(journal_routes, 1):
-            $ cleared = route in journal_completed()
-            $ here = current is not None and first <= current <= last
-            $ known = k in journal_visible()
+                use journal_node(n, current)
+        if rows:
+            add Solid(brass) pos (1111, 248) xysize (4, 20)
+            add Solid(brass) pos (354, 264) xysize (761, 4)
+            add Solid(brass) pos (354, 264) xysize (4, 61 + 103*(len(rows)-1))
+        elif common < 5:
+            text "·  ·  ·" style "journal_text" xpos (180 + 202*common) ycenter 214 color brass
+        for idx, (k, first, reached, cleared) in enumerate(rows):
             fixed:
-                pos (48, 278 + (idx-1)*103) xysize (1162, 90)
-                if here:
+                pos (48, 278 + idx*103) xysize (1162, 90)
+                if current is not None and first <= current <= reached:
                     add Solid("#f7e8c6") xysize (1162, 90)
-                    add Solid(brass) xpos 306 xysize (4, 45 if idx == 6 else 90)
-                if known:
+                    add Solid(brass) xpos 306 xysize (4, 45 if idx == len(rows)-1 else 90)
+                fixed:
+                    pos (12, 9) xysize (72, 72)
+                    use journal_face(k, 72)
+                text __(sympathy_characters[k]["name"]) style "journal_text" xpos 110
+                add Solid(brass) pos (306, 43) xysize (101 + (reached-first)*181, 4)
+                for n in range(first, reached+1):
                     fixed:
-                        pos (12, 9) xysize (72, 72)
-                        use journal_face(k, 72)
-                    text __(sympathy_characters[k]["name"]) style "journal_text" xpos 110
-                else:
-                    text "·  ·  ·" style "journal_text" xpos 110 color "#948b7c"
-                add Solid(brass) pos (306, 43) xysize (101 + (last-first)*181, 4)
-                for j, n in enumerate(range(first, last+1)):
-                    fixed:
-                        pos (354 + j*181, 11) xysize (106, 68)
-                        use journal_node(n, current, cleared or (here and n <= current) or renpy.seen_label("ch%d" % n))
+                        pos (354 + (n-first)*181, 11) xysize (106, 68)
+                        use journal_node(n, current)
                 if cleared:
-                    text "✓" style "journal_text" xpos 1120 color "#185936" size 38
-        add Solid("#ba976c") pos (48, 887) xysize (1162, 2)
-        text journal_text("Gold · current chapter       ✓ · ending reached", "Золотой цвет — текущая глава       ✓ — концовка открыта", "金色 · 現在の章       ✓ · クリア済み") style "journal_text" size 25 anchor (0.5, 0.5) pos (629, 913)
+                    text "✓" style "journal_text" xpos (480 + (reached-first)*181) color "#185936" size 38
+        add Solid("#ba976c") pos (48, h-74) xysize (w-96, 2)
+        $ legend = journal_text("Gold · current chapter", "Золотой цвет — текущая глава", "金色 · 現在の章")
+        if journal_completed():
+            $ legend += journal_text("       ✓ · ending reached", "       ✓ · концовка открыта", "       ✓ · クリア済み")
+        text legend style "journal_text" size 25 anchor (0.5, 0.5) pos (w//2, h-48)

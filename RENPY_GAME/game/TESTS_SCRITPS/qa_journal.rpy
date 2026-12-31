@@ -33,6 +33,30 @@ label qa_journal_scene:
     return
 
 testsuite qa_journal:
+    testcase discovery:
+        skip until screen "main_menu" timeout 30.0
+        run Language("russian")
+        run Start("qa_journal_scene")
+        pause 0.6
+        $ store.journal_last_chapter = 1
+        assert eval (journal_progress(1) == (1, []))
+        run Show("journal_panel")
+        pause 0.5
+        click "Карта прохождения"
+        pause 0.5
+        $ qa_art_capture("journal_first")
+        $ store.journal_last_chapter = 18
+        assert eval (journal_progress(18) == (5, [("louise", 17, 18, False)]))
+        run Function(renpy.restart_interaction)
+        pause 0.5
+        $ qa_art_capture("journal_partial")
+        $ store.journal_test_routes = set(range(1, 7))
+        assert eval (len(journal_progress(18)[1]) == 6)
+        run Function(renpy.restart_interaction)
+        pause 0.5
+        $ qa_art_capture("journal_all")
+        click "Закрыть"
+
     testcase panel:
         skip until screen "main_menu" timeout 30.0
         run Language(None)

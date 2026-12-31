@@ -2,7 +2,7 @@
 """
 Форматтер WAV -> OGG для звуков PS2 (tools/media).
 
-Без аргументов: берёт все sfx_<ID>.wav из SOURCE/original_resources/soundss/decoded и
+Без аргументов: берёт sfx_<ID>.wav из SOURCE/converted_resourses/sounds_wav, кроме музыки (2–32), и
 пишет sfx_<ID>.ogg в game/audio/sfx рабочей игры. Уже существующие .ogg
 НЕ перезаписываются (рабочие звуки menu.ogg, blow.ogg и т.д. не трогаются).
 
@@ -72,6 +72,8 @@ def main():
         if not m:
             continue
         sid = int(m.group(1))
+        if 2 <= sid <= 32:  # Already shipped as bgm/t1.ogg through t31.ogg.
+            continue
         if ids is not None and sid not in ids:
             continue
         files.append((sid, p))

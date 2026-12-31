@@ -144,6 +144,8 @@ def main():
         if not m:
             continue
         sid = int(m.group(1), 16)
+        if 2 <= sid <= 32:  # Music is handled separately from SFX.
+            continue
         if ids is not None and sid not in ids:
             continue
         files.append((sid, p))
