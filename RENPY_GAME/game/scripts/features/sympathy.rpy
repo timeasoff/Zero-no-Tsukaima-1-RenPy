@@ -47,7 +47,7 @@ init python:
         },
         "haruna": {
             "name": "Haruna",
-            "icon": "gui/system/icons/haruna_icon.png",
+            "icon": "gui/system/icons/haruna_icon.webp",
             "var": "haruna_sympathy",
             "color": "#4b4d51",
             "has_tsun_dere": False
@@ -193,7 +193,9 @@ init python:
             renpy.store.zero_tundele = max(0, min(255, cur + add))
             delta = renpy.store.zero_tundele - cur
             if delta and journal_unlocked():
-                journal_notify("tundele", delta, "audio/sfx/sfx_0048.ogg", "audio/sfx/sfx_0049.ogg")
+                UP_SOUND = "audio/sfx/sfx_0048.ogg" ## 51
+                DOWN_SOUND = "audio/sfx/sfx_0049.ogg" ## 52
+                journal_notify("tundele", delta, UP_SOUND, DOWN_SOUND)
 
     def tndl_pick(events):
         """Выбор слота extra-сцены (реплика getTunDeleScene():2485-2529 при

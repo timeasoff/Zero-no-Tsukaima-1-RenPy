@@ -25799,7 +25799,7 @@ translate russian strings:
     new "Кто вы такие? Вы знакомы с этой девушкой?"
 
     old "That's none of your concern. Leave quietly and we'll spare your lives."
-    new "Вам-то что за дело? Убирайтесь по-хорошему, и мы оставим вас в живых."
+    new "Вам какое дело? Убирайтесь по-хорошему, и мы оставим вас в живых."
 
     old "What did you just say?!{#ver1}"
     new "Что ты сказал?"

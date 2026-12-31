@@ -4,10 +4,7 @@
   "source": {
     "file": "thoughs.rpy",
     "base_language": "russian",
-    "languages": [
-      "japanese",
-      "russian"
-    ]
+    "languages": ["japanese", "russian"]
   },
   "range": {
     "start": 0,
@@ -73,7 +70,7 @@
     },
     {
       "index": 9,
-      "english": "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…",
+      "english": "Well, things will work out somehow… It's always been like that up to now, anyway…",
       "japanese": "（まぁ、なるようになるか……。　今までもずっとそうだったし……）",
       "russian": "Ну что ж, как-нибудь всё уладится… В конце концов, так было всегда…"
     },

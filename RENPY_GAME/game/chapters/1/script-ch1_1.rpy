@@ -91,7 +91,7 @@ label ch1:
     th "Reconquista suffered such heavy losses that there won't be another invasion."
     th "Well, I guess this is what they call a fleeting moment of peace…"
     th "But when will I ever be able to return to Japan…"
-    th "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…"
+    th "Well, things will work out somehow… It's always been like that up to now, anyway…"
     th "Man, my back aches… I'm still not used to riding a horse…"
 
     $ fade_fx("l_s_forest", type="cg")
@@ -436,7 +436,7 @@ label ch1:
     mage "Hmph… Fool. A mere commoner dares to stand in our way? Very well. You'll pay for your insolence."
 
     play sound sfx_0065
-    $ ps2_wait_se0()
+    ## $ ps2_wait_se0()
     $ show_sprites(("mage", "s 7 angry"))    
     voice "ch1_s_035"
     s "Louise! I'm counting on you!"
@@ -462,12 +462,12 @@ label ch1:
     voice "ch1_s_039"
     s "Hey, wait! Don't run away!"
 
-    $ flash_fx(sprites=("l 3 angry", "s 1 angry"))
+    $ flash_fx(sprites=(None, None, "s 1 angry"))
 
     voice "ch1_s_063"
     s "Ah!?"
 
-    $ show_sprites(("l 3 angry", "d 1 angry", "s 1 angry"))
+    $ show_sprites((None, "d 1 angry", "s 1 angry"))
     voice "ch1_d_009"
     d "Hey now. They've escaped."
 
@@ -686,6 +686,9 @@ label ch1:
     voice "ch1_l_052"
     l "Honestly… why am I the one stuck doing this…?"
 
+    window hide
+    $ show_sprites(None)
+    pause(1)
     $ dissolve_fx("yard_night", duration=0.5, stop_music=True, window_hide=True)
 
     jump ch1_2

@@ -237,11 +237,11 @@ translate russian strings:
     old "But when will I ever be able to return to Japan…"
     new "Но когда же я смогу вернуться в Японию…"
 
-    old "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…"
-    new "Ну что ж, как-нибудь всё уладится… В конце концов, так было всегда…"
+    old "Well, things will work out somehow… It's always been like that up to now, anyway…"
+    new "Эх, как-нибудь всё уладится… В конце концов, так было всегда…"
 
     old "Man, my back aches… I'm still not used to riding a horse…"
-    new "Ну и ноет же поясница… Так я и не привык ездить верхом…"
+    new "Блин, вот ноет же поясница… Так я и не привык ездить верхом…"
 
     old "Louise, all dressed up, huh…"
     new "Луиза, значит, решила принарядиться…"
@@ -268,7 +268,7 @@ translate russian strings:
     new "Это он рассказал мне, что я Гандальв, легендарный фамильяр. А вот подробностей из него не вытянешь…"
 
     old "The man himself… er, the sword himself says he just forgot. I wonder when he'll remember…"
-    new "Сам господин… тьфу, сам меч говорит, что просто забыл. И когда же он вспомнит…"
+    new "Этот человек… тьфу, этот меч говорит, что просто забыл. И когда же он вспомнит…"
 
     old "My master, Louise… she's stubborn, fiercely proud, and quick to anger…"
     new "Моя хозяйка Луиза… она упрямая, гордая до невозможности и вспыльчивая…"

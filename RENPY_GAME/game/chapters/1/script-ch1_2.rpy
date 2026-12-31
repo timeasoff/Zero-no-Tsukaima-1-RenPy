@@ -183,9 +183,13 @@ label ch1_2:
     voice "ch1.2_m_013"
     m "…Well, fine. I'll keep your secret. Now then, I'm heading back to my room."
 
+    $ show_sprites((None, "l 3 sad"))
+    window hide
     play sound sfx_0057
+    pause(1)
     $ ps2_wait_se0()
     play sound sfx_0056
+    pause(1)
     $ show_sprites(("si 1", "l 3 sad"))
     voice "ch1.2_si_05"
     si "What a relief, Saito-san, Miss Vallière!"

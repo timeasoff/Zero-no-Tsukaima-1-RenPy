@@ -243,14 +243,23 @@ init -1 python:
         chars = list(chars)
         n = len(chars)
 
-        if n == 1:
-            layout = {(side or "center"): chars[0]}
+        if n == 0:
+            return
+        elif n == 1:
+            slots_order = [side or "center"]
         elif n == 2:
-            layout = {"left": chars[0], "right": chars[1]}
+            slots_order = ["left", "right"]
         elif n == 3:
-            layout = {"left": chars[0], "center": chars[1], "right": chars[2]}
+            slots_order = ["left", "center", "right"]
         else:
             raise Exception("scene_fx: поддерживается от 1 до 3 персонажей")
+
+        # None обозначает пустую позицию, не сдвигая остальные спрайты.
+        layout = {
+            slots_order[i]: img
+            for i, img in enumerate(chars)
+            if img is not None
+        }
 
         # уникализация тегов при коллизии (как в show_sprites)
         base_tags = {s: _tag_of(img) for s, img in layout.items()}

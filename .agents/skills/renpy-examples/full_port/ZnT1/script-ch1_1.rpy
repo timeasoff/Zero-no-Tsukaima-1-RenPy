@@ -105,7 +105,7 @@ label ch1:
     th "Having suffered devastating losses, Reconquista won't be launching another invasion anytime soon."
     th "Well, I guess this is what they call a fleeting moment of peace…"
     th "But when will I ever be able to return to Japan..."
-    th "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…"
+    th "Well, things will work out somehow… It's always been like that up to now, anyway…"
     th "Then again, my lower back really aches… I still haven't gotten used to riding a horse…"
 
     $ fade_fx("l_s_forest", type="cg")

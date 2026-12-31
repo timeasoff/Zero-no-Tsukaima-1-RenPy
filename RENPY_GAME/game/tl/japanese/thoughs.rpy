@@ -239,7 +239,7 @@ translate japanese strings:
     old "But when will I ever be able to return to Japan…"
     new "（しかし、いつになったら、　俺は日本に帰ることができるんだろう……）"
 
-    old "Well, I guess it'll all work out somehow… It's always been like that up to now, anyway…"
+    old "Well, things will work out somehow… It's always been like that up to now, anyway…"
     new "（まぁ、なるようになるか……。　今までもずっとそうだったし……）"
 
     old "Man, my back aches… I'm still not used to riding a horse…"

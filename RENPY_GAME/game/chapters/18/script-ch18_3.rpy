@@ -302,7 +302,7 @@ label ch18_3_scene_722:
 
     # [SPRITE   lay14    hide]
     play sound sfx_0065
-    $ ps2_wait_se0()
+    ## $ ps2_wait_se0()
     # [SPRITE   lay5     image=+471, level=160, dir=3B]
     # サイト：行くぞ！
     $ show_sprites(("s 8 angry",))
