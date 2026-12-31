@@ -409,20 +409,24 @@ screen journal_phone(expanded):
         use journal_action(route_title, SetScreenVariable("expanded", True), 690, 116, expanded)
         use journal_action(journal_text("Close", "Закрыть", "閉じる"), Hide("journal_panel"), 390, 116)
 
+define journal_thanks_card = Character(None, screen="journal_unlock_notice", statement_name="say-centered")
 define journal_unlock_card = Character("unlock_heading", dynamic=True, screen="journal_unlock_notice", statement_name="say-centered")
 
 screen journal_unlock_notice(who, what):
+    $ w, h, top = (1260, 422, 108) if who else (960, 354, 72)
     fixed:
         align (0.5, 0.5)
-        xysize (1260, 478)
-        add parchment_frame xysize (1260, 478)
-        add AlphaMask(menu_paper, JournalInset(1212, 286)) pos (24, 108) xysize (1212, 286)
-        text who style "journal_text" size 42 color title_ink xcenter 630 ycenter 57
-        for x in (350, 688):
-            add Solid(brass) pos (x, 184) xysize (222, 2)
-        text "♥" style "journal_text" size 68 color "#b82239" xcenter 630 ycenter 184
-        text what id "what" style "journal_text" size 40 xmaximum 1080 layout "subtitle" text_align 0.5 line_spacing 6 xcenter 630 ycenter 297
-        text journal_text("Continue", "Продолжить", "次へ") style "journal_text" size 30 color title_ink xcenter 630 ycenter 430
+        xysize (w, h)
+        add parchment_frame xysize (w, h)
+        add AlphaMask(menu_paper, JournalInset(w-48, h-top-84)) pos (24, top) xysize (w-48, h-top-84)
+        if who:
+            text who style "journal_text" size 42 color title_ink xcenter (w//2) ycenter 57
+        else:
+            for x in (278, 506):
+                add Solid(title_ink) pos (x, 39) xysize (176, 2)
+            add Transform(Solid(title_ink, xysize=(16, 16)), rotate=45) xcenter 480 ycenter 40
+        text what id "what" style "journal_text" size (40 if who else 50) xmaximum (w-180) layout "subtitle" text_align 0.5 line_spacing 6 xcenter (w//2) ycenter ((top+h-84)//2)
+        text journal_text("Continue", "Продолжить", "次へ") style "journal_text" size 30 color title_ink xcenter (w//2) ycenter (h-46)
 
 screen journal_node(n, current):
     $ active = n == current

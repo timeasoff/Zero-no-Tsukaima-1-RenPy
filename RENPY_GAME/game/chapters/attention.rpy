@@ -44,7 +44,7 @@ label attention:
 
     $ fade_fx("black", new_music="t32")
 
-    remark_card "{size=+14}Thank you for playing!{/size}"
+    journal_thanks_card "{size=+14}Thank you for playing!{/size}"
 
     if first_game_clear:
         $ renpy.config.skipping = None

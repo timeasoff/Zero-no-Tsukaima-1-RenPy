@@ -46,6 +46,7 @@ testsuite qa_journal:
             run Start("qa_journal_finish")
             pause 2.0
             assert "Спасибо за игру!"
+            $ qa_art_capture("journal_thanks")
             click
             pause 0.5
             assert eval (first_game_clear and persistent.route_clear_order == (1,))
