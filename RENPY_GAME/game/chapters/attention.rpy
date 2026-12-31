@@ -1,4 +1,6 @@
 default persistent.completed_routes = set()
+default persistent.route_clear_order = ()
+default first_game_clear = False
 
 init python:
     def _merge_completed_routes(old, new, current):
@@ -6,15 +8,34 @@ init python:
 
     renpy.register_persistent("completed_routes", _merge_completed_routes)
 
+    def _merge_clear_order(old, new, current):
+        return tuple(dict.fromkeys(tuple(current or ()) + tuple(new or ())))
+
+    renpy.register_persistent("route_clear_order", _merge_clear_order)
+
+    def ordered_clears(completed):
+        # Legacy profiles have only a set. Keep their previous map order.
+        known = [r for r in persistent.route_clear_order if r in completed]
+        known.extend(r for r, _, _, _ in journal_routes if r in completed and r not in known)
+        return tuple(known)
+
     def _complete_route(route):
-        if _in_replay or route not in (1, 2, 3, 4, 5, 6):
-            return
-        if route not in persistent.completed_routes:
-            persistent.completed_routes = persistent.completed_routes | {route}
-            renpy.save_persistent()
+        if _in_replay or route not in (1, 2, 3, 4, 5, 6) or route in persistent.completed_routes:
+            return False
+        first = not persistent.completed_routes
+        persistent.route_clear_order = ordered_clears(persistent.completed_routes) + (route,)
+        persistent.completed_routes = persistent.completed_routes | {route}
+        renpy.save_persistent()
+        return first
+
+    def journal_unlock_message():
+        return journal_text(
+            "Route map and affection scores unlocked!\n\nDuring the story, select ♥ to see how the heroines feel about you and explore the paths you’ve discovered.",
+            "Открыты карта прохождения и счётчик симпатий!\n\nВо время игры нажмите ♥, чтобы посмотреть симпатии героинь и открытые маршруты.",
+            "攻略マップと好感度表示が解放されました！\n\nプレイ中に♥を押すと、ヒロインの好感度やこれまでに進んだルートを確認できます。")
 
 label game_end:
-    $ _complete_route(zero_route)
+    $ first_game_clear = _complete_route(zero_route)
     # Единственная точка входа в финальный экран: все руты сходятся сюда.
     jump attention
 
@@ -24,13 +45,18 @@ label attention:
 
     remark_card "{size=+14}Thank you for playing!{/size}"
 
-    if remark_available:
+    if first_game_clear:
+        $ renpy.config.skipping = None
+        $ unlock_message = journal_unlock_message()
+        remark_card "[unlock_message]"
+
+    if first_game_clear and remark_available:
         remark_card "Want to know how many brain cells it cost me to get this game off the PS2?{#r}"
 
     menu:
         "Return to the main menu":
             return
 
-        "How I made the remaster{#r}" if remark_available:
+        "How I made the remaster{#r}" if first_game_clear and remark_available:
             call remark from _call_remark
     return

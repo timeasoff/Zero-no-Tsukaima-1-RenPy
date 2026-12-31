@@ -98,8 +98,9 @@ init python:
         seen = {n for n in range(29) if renpy.seen_label("ch%d" % n)}
         if current is not None:
             seen.add(current)
+        order = ordered_clears(completed)
         rows = []
-        for route, key, first, last in journal_routes:
+        for route, key, first, last in sorted(journal_routes, key=lambda row: order.index(row[0]) if row[0] in order else len(order)):
             cleared = route in completed
             reached = last if cleared else max((n for n in seen if first <= n <= last), default=None)
             if reached is not None:

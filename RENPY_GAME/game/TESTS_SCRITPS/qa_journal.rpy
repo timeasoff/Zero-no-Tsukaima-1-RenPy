@@ -32,7 +32,44 @@ label qa_journal_scene:
             $ _overlay_screens = None
     return
 
+label qa_journal_finish:
+    $ zero_route = 1 if not persistent.completed_routes else 5
+    jump game_end
+
 testsuite qa_journal:
+    testcase endings:
+        if eval (os.getenv("ZNT_TEST_ENDINGS") == "1"):
+            skip until screen "main_menu" timeout 30.0
+            assert eval (not persistent.completed_routes)
+            run Language(None)
+            run Preference("text speed", 0)
+            run Start("qa_journal_finish")
+            pause 2.0
+            assert "Thank you for playing!"
+            click
+            pause 0.5
+            assert eval (first_game_clear and persistent.route_clear_order == (1,))
+            assert screen "remark_title_card"
+            $ qa_art_capture("journal_unlock")
+            click
+            pause 0.4
+            if eval (remark_available):
+                click
+                pause 0.4
+                assert "How I made the remaster"
+            click "Return to the main menu"
+            skip until screen "main_menu" timeout 15.0
+            run Start("qa_journal_finish")
+            pause 2.0
+            assert "Thank you for playing!"
+            click
+            pause 0.5
+            assert screen "choice"
+            assert eval (not first_game_clear and persistent.route_clear_order == (1, 5))
+            assert eval ([row[0] for row in journal_progress(13)[1]] == ["louise", "henrietta", "kirche"])
+            assert eval (not _complete_route(1) and persistent.route_clear_order == (1, 5))
+            click "Return to the main menu"
+
     testcase discovery:
         skip until screen "main_menu" timeout 30.0
         run Language("russian")
