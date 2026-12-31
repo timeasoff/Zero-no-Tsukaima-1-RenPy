@@ -36,7 +36,8 @@ init python:
 
 label game_end:
     $ first_game_clear = _complete_route(zero_route)
-    # Единственная точка входа в финальный экран: все руты сходятся сюда.
+    if not first_game_clear:
+        return
     jump attention
 
 label attention:

@@ -41,11 +41,11 @@ testsuite qa_journal:
         if eval (os.getenv("ZNT_TEST_ENDINGS") == "1"):
             skip until screen "main_menu" timeout 30.0
             assert eval (not persistent.completed_routes)
-            run Language(None)
+            run Language("russian")
             run Preference("text speed", 0)
             run Start("qa_journal_finish")
             pause 2.0
-            assert "Thank you for playing!"
+            assert "Спасибо за игру!"
             click
             pause 0.5
             assert eval (first_game_clear and persistent.route_clear_order == (1,))
@@ -56,19 +56,19 @@ testsuite qa_journal:
             if eval (remark_available):
                 click
                 pause 0.4
-                assert "How I made the remaster"
-            click "Return to the main menu"
+                assert "Как я делал ремастер"
+            click "Вернуться в главное меню"
             skip until screen "main_menu" timeout 15.0
             run Start("qa_journal_finish")
             pause 2.0
-            assert "Thank you for playing!"
-            click
-            pause 0.5
-            assert screen "choice"
+            assert screen "main_menu"
             assert eval (not first_game_clear and persistent.route_clear_order == (1, 5))
             assert eval ([row[0] for row in journal_progress(13)[1]] == ["louise", "henrietta", "kirche"])
             assert eval (not _complete_route(1) and persistent.route_clear_order == (1, 5))
-            click "Return to the main menu"
+            run Start("qa_journal_finish")
+            pause 2.0
+            assert screen "main_menu"
+            assert eval (persistent.route_clear_order == (1, 5))
 
     testcase discovery:
         skip until screen "main_menu" timeout 30.0

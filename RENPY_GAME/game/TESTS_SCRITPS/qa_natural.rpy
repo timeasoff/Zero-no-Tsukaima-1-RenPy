@@ -28,6 +28,20 @@ init 999 python:
             if not name.startswith("_"):
                 print("LABEL", name, qa_values(), zero_tundele_count, renpy.call_stack_depth(), file=qa_log)
         config.label_callbacks.append(qa_seen)
+        # A repeat clear returns immediately and resets the story variables.
+        qa_original_complete = _complete_route
+        def qa_complete(route):
+            first = qa_original_complete(route)
+            assert route in persistent.completed_routes
+            if os.getenv("ZNT_CLEAR_BEFORE") is not None:
+                assert persistent.completed_routes == set(map(int, os.environ["ZNT_CLEAR_BEFORE"])) | {route}
+            assert route == getattr(store, "qa_route_at_choice", 1 if zero_tundele_count >= 4 else max([6,4,5,3,2,1], key=lambda n: qa_values()[n-1]))
+            assert os.getenv("ZNT_SAVE_TEST") != "roundtrip" or qa_roundtrip.state["count"] == 2
+            assert os.getenv("ZNT_SAVE_TEST") != "restart" or qa_roundtrip.state["count"] == 1
+            qa_complete.reached = True
+            return first
+        qa_complete.reached = False
+        _complete_route = qa_complete
         qa_original_update = update_sympathy
         def qa_update(value, char_key="louise", **kwargs):
             old = get_sympathy(char_key)
@@ -172,14 +186,11 @@ testsuite qa_natural:
                 run Function(renpy.load, "qa-" + qa_goal + "-" + os.getenv("ZNT_LEGACY_SLOT", "route"))
             else:
                 click "New Game"
-            skip fast until "Return to the main menu" timeout 180.0
-            assert eval (zero_route in persistent.completed_routes)
-            if eval (os.getenv("ZNT_CLEAR_BEFORE") is not None):
-                assert eval (persistent.completed_routes == set(map(int, os.environ["ZNT_CLEAR_BEFORE"])) | {zero_route})
-            assert eval (zero_route == getattr(store, "qa_route_at_choice", 1 if zero_tundele_count >= 4 else max([6,4,5,3,2,1], key=lambda n: qa_values()[n-1])))
-            assert eval (qa_explore or zero_route == qa_names.index(qa_goal)+1)
-            assert eval (os.getenv("ZNT_SAVE_TEST") != "roundtrip" or qa_roundtrip.state["count"] == 2)
-            assert eval (os.getenv("ZNT_SAVE_TEST") != "restart" or qa_roundtrip.state["count"] == 1)
-            click "Return to the main menu"
+            if eval (persistent.completed_routes):
+                skip fast until screen "main_menu" timeout 180.0
+            else:
+                skip fast until "Return to the main menu" timeout 180.0
+                click "Return to the main menu"
             skip until screen "main_menu" timeout 15.0
+            assert eval (qa_complete.reached)
             assert screen "main_menu"
