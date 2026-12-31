@@ -47,6 +47,11 @@ style duel_utility is duel_button:
 style duel_utility_text is duel_button_text:
     color "#ffe3b5"
 
+transform duel_vanish:
+    alpha 1.0
+    pause .24
+    easeout .52 alpha 0.0
+
 screen story_combat(b, phase):
     modal True
     default move = None
@@ -62,14 +67,24 @@ screen story_combat(b, phase):
     for enemy in b.enemies:
         $ cx = (615,960,1305)[enemy["pos"]]
         if enemy["hp"] or any(e[0] is enemy for e in events):
-            add combat_sprite(enemy) xcenter cx yanchor 1.0 ypos 823 xysize (810,709) fit "contain" nearest persistent.ps2_art
-            frame:
+            if enemy["hp"]:
+                add combat_sprite(enemy) xcenter cx yanchor 1.0 ypos 823 xysize (810,709) fit "contain" nearest persistent.ps2_art
+            else:
+                add combat_sprite(enemy) at duel_vanish xcenter cx yanchor 1.0 ypos 823 xysize (810,709) fit "contain" nearest persistent.ps2_art
+            button:
                 xcenter cx ypos 92
                 background Solid("#30201bed")
+                hover_background Solid("#704638")
+                action Show("duel_profile",unit=enemy,b=b)
+                sensitive bool(enemy["hp"])
+                if not enemy["hp"]:
+                    at duel_vanish
                 padding (26,9)
                 vbox:
-                    text (combat_name(enemy["code"])+("  · %d"%enemy["charge"][1] if enemy["charge"] else "")) size 30 xalign .5 color "#fff2dc"
+                    text combat_name(enemy["code"]) size 30 xalign .5 color "#fff2dc"
                     use duel_meter(enemy["hp"],enemy["max_hp"],"#b63e60")
+                    if enemy["charge"] and enemy["hp"]:
+                        text duel_countdown(enemy) size 22 xalign .5 color "#ffda88"
             if move and move!="heal" and move not in items:
                 textbutton combat_text("Target","Цель","対象") style "duel_button" xcenter cx ypos 491 xsize 265 action Return((move,enemy))
     add Solid("#30201b") ysize 66
@@ -82,8 +97,6 @@ screen story_combat(b, phase):
         text (prefix + combat_move(events[0][1])) xalign .5 ypos 9 size 31 color "#fff2dc"
     elif phase=="choose":
         text (combat_text("Choose a target","Выберите цель","対象を選択") if move else combat_name(b.allies[active]["code"])) xalign .5 ypos 9 size 31 color "#fff2dc"
-    if b.auto and phase=="effect":
-        textbutton combat_text("Manual","Вручную","手動") style "duel_button" xalign .97 action Return("manual")
     for victim, used, amount, span in events:
         if span and "pos" in victim:
             $ fx_x = (615,960,1305)[victim["pos"]]
@@ -95,18 +108,23 @@ screen story_combat(b, phase):
     add Solid("#d9ac69") ypos 777 ysize 3
 
     hbox:
-        xalign .5 ypos 797 spacing 12
+        xalign .5 ypos 790 spacing 12
         for ix, member in enumerate(b.allies):
             button:
-                xysize (408,145)
+                xysize (408,168)
                 padding (10,9)
                 background Solid("#884134" if ix==active else "#49332a")
                 hover_background Solid("#356353")
-                action (Return((move,member)) if duel_target(move,member) else NullAction())
-                sensitive duel_target(move,member)
+                if move=="heal" or move in items:
+                    action Return((move,member))
+                    sensitive duel_target(move,member)
+                else:
+                    action Show("duel_profile",unit=member,b=b)
                 hbox:
+                    yalign .5
                     spacing 18
                     fixed:
+                        yalign .5
                         xysize (126,126)
                         add combat_face(member,won) xysize (126,126) nearest persistent.ps2_art
                         for recipient, skill_used, delta, frames in events:
@@ -117,14 +135,22 @@ screen story_combat(b, phase):
                                 $ change = getattr(b,"recovery",None) or ("%+d"%delta if delta else combat_text("Miss","Промах","ミス"))
                                 text change xalign .5 yalign 1.0 size (23 if len(change)>6 else 38) color ("#aaffca" if delta>=0 else "#fff2c4") outlines [(3,"#351710",0,0)] text_align .5
                     vbox:
-                        spacing 6
-                        text (combat_name(member["code"])+("   ⋯ %d"%member["charge"][1] if member["charge"] else "")) size 28 color "#fff2dc"
+                        yalign .5
+                        spacing (3 if member["charge"] else 6)
+                        text combat_name(member["code"]) size 28 color "#fff2dc"
                         use duel_meter(member["hp"],member["max_hp"],"#28866f")
                         use duel_meter(member["mp"],120,"#466bc2")
+                        if member["charge"] and member["hp"]:
+                            text duel_countdown(member) color "#ffda88" size 22 xsize 208 text_align .5
     hbox:
         xalign .5 ypos 975 spacing 10
         style_prefix "duel"
-        if phase=="ready":
+        if phase=="rewind":
+            textbutton combat_text("Restart battle","Начать бой заново","戦闘をやり直す") action Return("start")
+            textbutton combat_text("Return to before battle","Вернуться до боя","戦闘前に戻る") action Rollback()
+        elif b.auto and phase=="effect":
+            textbutton combat_text("Manual","Вручную","手動") action Return("manual")
+        elif phase=="ready":
             textbutton combat_text("Begin battle","Начать бой","戦闘開始") action Return("start")
             textbutton combat_text("Auto","Автобой","自動戦闘") action Return("auto")
             textbutton combat_text("Save","Сохранить","セーブ") action ShowMenu("save")
@@ -179,7 +205,9 @@ screen story_combat(b, phase):
     if phase=="choose" and move=="heal":
         text combat_text("Select a wounded ally","Выберите раненого союзника","負傷した仲間を選択") xalign .5 ypos 705 color "#fff" outlines [(3,"#171530",0,0)]
     if phase=="effect":
-        timer (.52 if b.auto else .85) action Return("next")
+        $ fallen = any("pos" in u and not u["hp"] for u,_,_,_ in events)
+        timer .12 action Function(duel_pain,b,_update_screens=False)
+        timer (.86 if fallen else .52 if b.auto else .85) modal True action Return("next")
     if phase=="end":
         frame:
             align (.5,.43)
@@ -188,11 +216,12 @@ screen story_combat(b, phase):
             text (combat_text("Victory","Победа","勝利") if won else combat_text("Defeat","Поражение","敗北")) size 58 color "#fff2dc"
 
 
-screen duel_cinematic(n, battle):
+screen duel_cinematic(n, actor, move):
     modal True
-    $ duration = {1:6.15,3:5.10,7:3.20,8:3.20,13:4.35}.get(n,4.15)
-    timer .08 action Function(duel_clip_audio,battle,_update_screens=False)
-    timer (duration*.54) action Function(duel_clip_audio,battle,True,_update_screens=False)
+    # 30 fps. Skip the black lead-in and stop at the last moving frame.
+    $ last_frame = {1:162,2:134,3:134,7:73,8:73,13:110}.get(n,103)
+    $ duration = (last_frame + 1 - 24) / 30.0
+    timer .08 action Function(duel_clip_audio,actor,move,_update_screens=False)
     add Solid("#20140e")
     add Movie(play=duel_movie(n),loop=False,channel="movie",size=(640,448)) align (.5,.5) xysize (1543,1080)
     button:

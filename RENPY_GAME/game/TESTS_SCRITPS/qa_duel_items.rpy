@@ -86,16 +86,54 @@ testsuite qa_duel_items:
         assert eval (not renpy.is_skipping())
         click "Wind Moon Slash"
         pause 1.2
+        assert eval (not renpy.can_rollback())
+        keysym "K_PAGEUP"
+        assert eval (fight.allies[0]["charge"]==("wind_moon_slash",2))
         click "Guard"
         pause 4.0
         click "Guard"
-        pause 3.25
+        pause 3.0
         assert eval (renpy.get_screen("duel_cinematic") is not None)
+        assert eval (fight.allies[0]["charge"]==("wind_moon_slash",1) and all(foe["hp"]==foe["max_hp"] for foe in fight.enemies))
         assert eval (renpy.music.get_playing(channel="duel_voice") is not None)
         assert eval (renpy.music.get_playing(channel="duel_cast_fx") is not None)
         $ qa_art_capture("release")
         pause 6.0
         assert eval (not renpy.get_screen("duel_cinematic"))
+        run MainMenu(confirm=False)
+
+label qa_duel_rewind_start:
+    "Before battle."
+    call story_battle(15)
+    "After battle."
+    return
+
+testsuite qa_duel_rewind:
+    testcase rewind:
+        skip until screen "main_menu" timeout 30.0
+        run Language(None)
+        run Start("qa_duel_rewind_start")
+        advance until "Begin battle" timeout 10.0
+        click "Auto"
+        pause 0.25
+        $ qa_art_capture("manual")
+        advance until "Continue" timeout 45.0
+        click "Continue"
+        pause 0.4
+        keysym "K_PAGEUP"
+        pause 0.5
+        $ qa_art_capture("rewind")
+        click "Restart battle"
+        assert eval (not renpy.can_rollback() and fight.round==1)
+        click "Auto"
+        advance until "Continue" timeout 45.0
+        click "Continue"
+        pause 0.4
+        keysym "K_PAGEUP"
+        pause 0.5
+        click "Return to before battle"
+        pause 0.4
+        assert "Before battle."
         run MainMenu(confirm=False)
 
 label qa_duel_targets_start:
@@ -109,7 +147,14 @@ label qa_duel_targets_start:
         assert [event[0] for event in fight.events]==fight.allies
     call screen story_combat(fight,"effect")
     $ fight.turn = 1
+    $ fight.allies[1]["charge"]=("meteor",2)
     call screen story_combat(fight,"choose")
+    python:
+        fight.actor=fight.allies[0]
+        fight.enemies[0]["hp"]=0
+        fight.events=[(fight.enemies[0],"strike",-40,(2,8))]
+    call screen story_combat(fight,"effect")
+    call screen story_combat(fight,"ready")
     return
 
 testsuite qa_duel_targets:
@@ -119,7 +164,23 @@ testsuite qa_duel_targets:
         run Start("qa_duel_targets_start")
         skip until screen "story_combat" timeout 20.0
         pause 0.22
+        assert eval (renpy.music.get_playing(channel="duel_hurt") is not None)
         $ qa_art_capture("aoe")
         pause 1.0
         $ qa_art_capture("louise")
+        click pos (0.39,0.8)
+        pause 0.3
+        assert eval (renpy.get_screen("duel_profile") is not None)
+        $ qa_art_capture("profile")
+        click "Закрыть"
+        click pos (0.32,0.12)
+        pause 0.3
+        $ qa_art_capture("foe")
+        click "Закрыть"
+        click "Защита"
+        pause 0.40
+        assert eval (renpy.music.get_playing(channel="duel_hurt") is not None)
+        $ qa_art_capture("fade")
+        pause 0.7
+        $ qa_art_capture("gone")
         run MainMenu(confirm=False)

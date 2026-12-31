@@ -359,7 +359,7 @@ translate russian strings:
     new "Горничная, работающая в Академии магии Тристейна.\nНе может использовать магию, так как простолюдинка.\nИспытывает чувства к Сайто."
 
     old "The magician who summoned Saito.\nAlthough she can use Void magic,\nits true nature remains unknown."
-    new "Маг, призвавший Сайта.\nХотя она способна использовать магию пустоты,\nистинная природа магии пустоты до сих пор неизвестна."
+    new "Волшебница, призвавшая Сайто.\nВладеет магией Пустоты, истинная природа которой пока неизвестна."
 
     old "A Japanese boy who was summoned to this world by Louise.\nHe is treated as a familiar by Louise."
     new "Японский юноша, который был призван в этот мир Луизой.\nЛуиза обращается с ним как с фамильяром."
@@ -371,7 +371,7 @@ translate russian strings:
     new "Одноклассница Луизы.\nСпециалист по магии огня.\nЕё прозвище — «Кирхе Обжигающая»."
 
     old "Princess of the Tristain Kingdom.\nChildhood friend of Louise.\nSpecializes in water magic."
-    new "Принцесса Тристейна.\nДруг детства Луизы.\nСпециалист по магии воды."
+    new "Принцесса Тристейна.\nПодруга детства Луизы.\nСпециализируется на магии воды."
 
     # ==== SPELS ====
 

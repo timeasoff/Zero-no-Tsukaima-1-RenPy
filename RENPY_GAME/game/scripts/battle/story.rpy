@@ -66,7 +66,7 @@ init python:
                         "k":("fire_arrow",5), "t":("wind_break",9)}
 
     def duel_movie(n):
-        return "video/BTLMOV%02d.webm" % n
+        return "video/battle/BTLMOV%02d.webm" % n
 
     def duel_sound(fight):
         victim, move, amount, span = fight.events[0]
@@ -116,8 +116,8 @@ init python:
             return dict(uid=len(self.allies)+len(self.enemies), code=code, hp=hp, max_hp=hp, mp=120, max_mp=120, name=code, attack=atk,
                 accuracy=98, defense=defense, def_bonus=0, state="normal", charge=None)
 
-        def moves(self):
-            code = self.allies[self.turn]["code"]
+        def moves(self, unit=None):
+            code = (unit if unit is not None else self.allies[self.turn])["code"]
             return ("strike", dict(s="d_slash",l="heroism",k="fire_needle",t="air_needle",h="water_needle")[code],
                 dict(s="wind_moon_slash",l="meteor",k="fire_arrow",t="wind_break",h="water_hazard")[code],
                 ) + (("guard",) if code=="s" else ("heal","guard"))
@@ -138,6 +138,14 @@ init python:
             if len(alive(self.enemies))>1 and self.turn==0 and len(alive(self.allies))>1 and actor["mp"]>=70:
                 return (self.moves()[2],None)
             return ("strike",target)
+
+        def pending_cast(self):
+            actor = (self.allies+self.enemies)[self.turn]
+            if not actor["charge"] or actor["charge"][1]!=1:
+                return None
+            move = actor["charge"][0]
+            clip = duel_enemy_casts[actor["code"]][1] if "pos" in actor else duel_casts[move]
+            return (clip, actor, move)
 
         def act(self, move=None, target=None):
             self.actor = (self.allies+self.enemies)[self.turn]
@@ -231,18 +239,23 @@ init python:
             self.events.append((victim,move, value if move=="heal" else -value,span))
 
 label story_battle(number):
-    $ renpy.dynamic("fight", "quick_menu", "duel_stock", "_skipping")
+    $ renpy.dynamic("fight", "quick_menu", "duel_stock", "_skipping", "_rollback")
     $ duel_stock = inventory.copy()
     $ quick_menu = False
 label story_battle_retry:
     $ fight = StoryFight(number)
-    call screen story_combat(fight, "ready")
+    call screen story_combat(fight, "rewind" if _rollback and renpy.roll_forward_info() in ("auto","start") else "ready")
     if _return == "skip":
         return False
+    $ _rollback = False
     $ _skipping = False
     $ renpy.config.skipping = None
     $ fight.auto = _return == "auto"
     while alive(fight.allies) and alive(fight.enemies):
+        if fight.pending_cast():
+            $ renpy.sound.stop(fadeout=.08)
+            call screen duel_cinematic(*fight.pending_cast())
+            $ renpy.music.stop(channel="duel_cast_fx", fadeout=.08)
         if fight.turn >= len(fight.allies) or fight.allies[fight.turn]["charge"]:
             $ fight.act()
         elif fight.auto:
@@ -255,10 +268,6 @@ label story_battle_retry:
                 $ fight.act(*fight.automatic())
             else:
                 $ fight.act(*_return)
-        if fight.clip:
-            $ renpy.sound.stop(fadeout=.08)
-            call screen duel_cinematic(fight.clip, fight)
-            $ renpy.music.stop(channel="duel_cast_fx", fadeout=.08)
         $ duel_action_voice(fight)
         $ renpy.sound.play("audio/sfx/" + duel_sound(fight) + ".ogg")
         call screen story_combat(fight, "effect")
@@ -267,6 +276,7 @@ label story_battle_retry:
     $ duel_say((alive(fight.allies) or fight.allies)[0],"win" if alive(fight.allies) else "loss",True)
     call screen story_combat(fight, "end")
     $ renpy.music.stop(channel="duel_voice",fadeout=.12)
+    $ renpy.music.stop(channel="duel_hurt",fadeout=.12)
     $ renpy.sound.stop(fadeout=.12)
     if _return == "retry":
         $ inventory = duel_stock.copy()
