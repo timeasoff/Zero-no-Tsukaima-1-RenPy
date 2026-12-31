@@ -138,6 +138,19 @@ init python:
             r.canvas().circle("#ffffff", (radius, radius), radius)
             return r
 
+    class JournalHighlight(renpy.Displayable):
+        def render(self, width, height, st, at):
+            w, h, radius = 1162, 90, 24
+            result = renpy.Render(w, h)
+            canvas = result.canvas()
+            color = "#f7e8c6"
+            canvas.rect(color, (radius, 0, w-2*radius, h))
+            canvas.rect(color, (0, radius, w, h-2*radius))
+            for x in (radius, w-radius):
+                for y in (radius, h-radius):
+                    canvas.circle(color, (x, y), radius)
+            return result
+
     class JournalInset(renpy.Displayable):
         """Quarter-circle cutouts matching the parchment frame."""
         def __init__(self, w, h, radius=28):
@@ -462,7 +475,7 @@ screen journal_map(origin=(62, 61)):
     $ current = journal_chapter()
     $ common, rows = journal_progress(current)
     $ w = min(1258, max(700, 366 + 202 * common))
-    $ h = 343 + 103 * len(rows)
+    $ h = 343 if not rows else 462 + 100 * (len(rows)-1)
     fixed:
         pos (origin[0] + (1258-w)//2, origin[1] + (961-h)//2)
         xysize (w, h)
@@ -480,14 +493,14 @@ screen journal_map(origin=(62, 61)):
         if rows:
             add Solid(brass) pos (1111, 257) xysize (4, 11)
             add Solid(brass) pos (354, 264) xysize (761, 4)
-            add Solid(brass) pos (354, 264) xysize (4, 61 + 103*(len(rows)-1))
+            add Solid(brass) pos (354, 264) xysize (4, 61 + 100*(len(rows)-1))
         elif common < 5:
             text "·  ·  ·" style "journal_text" xpos (250 + 195*common) ycenter 214 color brass
         for idx, (k, first, reached, cleared) in enumerate(rows):
             fixed:
-                pos (48, 278 + idx*103) xysize (1162, 90)
+                pos (48, 278 + idx*100) xysize (1162, 90)
                 if current is not None and first <= current <= reached:
-                    add Solid("#f7e8c6") xysize (1162, 90)
+                    add JournalHighlight()
                     add Solid(brass) xpos 306 xysize (4, 45 if idx == len(rows)-1 else 90)
                 fixed:
                     pos (12, 9) xysize (72, 72)
