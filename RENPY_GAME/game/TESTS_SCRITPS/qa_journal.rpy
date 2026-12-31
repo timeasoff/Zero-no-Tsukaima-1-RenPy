@@ -49,7 +49,7 @@ testsuite qa_journal:
             click
             pause 0.5
             assert eval (first_game_clear and persistent.route_clear_order == (1,))
-            assert screen "remark_title_card"
+            assert screen "journal_unlock_notice"
             $ qa_art_capture("journal_unlock")
             click
             pause 0.4

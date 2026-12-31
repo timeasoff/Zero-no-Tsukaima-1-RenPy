@@ -48,8 +48,8 @@ label attention:
 
     if first_game_clear:
         $ renpy.config.skipping = None
-        $ unlock_message = journal_unlock_message()
-        remark_card "[unlock_message]"
+        $ unlock_heading, unlock_message = journal_unlock_message().split("\n\n", 1)
+        journal_unlock_card "[unlock_message]{fast}"
 
     if first_game_clear and remark_available:
         remark_card "Want to know how many brain cells it cost me to get this game off the PS2?{#r}"
