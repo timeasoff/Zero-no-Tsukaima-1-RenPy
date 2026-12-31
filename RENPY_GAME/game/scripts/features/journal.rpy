@@ -6,6 +6,7 @@ default journal_last_chapter = None
 default journal_changes = {}
 default journal_test_routes = None
 default persistent.journal_alerts = True
+default persistent.journal_sound = True
 
 init python:
     # Display order follows chapter entry points. The first field is the PS2 clear flag.
@@ -141,8 +142,8 @@ screen journal_face(k, side):
     if renpy.loadable(path):
         add path xysize (side, side) yalign 0.5
     else:
-        # Temporary portrait crop until gui/system/icons/<key>_icon.png is supplied.
-        $ top = dict(louise=205, henrietta=118, siesta=135, tabitha=170, haruna=150)[k]
+        # Temporary portrait crop for missing icons.
+        $ top = dict(louise=205, henrietta=118, siesta=135, tabitha=170, haruna=150).get(k, 150)
         $ face = Transform("gui/system/portraits/choises/" + journal_faces[k] + "_full.webp", crop=(16, top, 320, 320), xysize=(side-4, side-4))
         fixed:
             xysize (side, side) yalign 0.5
@@ -192,12 +193,14 @@ transform journal_popup:
 
 screen journal_notice(changes, cue):
     zorder 174
-    if cue and renpy.loadable(cue):
+    if persistent.journal_sound and cue and renpy.loadable(cue):
         on "show" action Play("journal_fx", cue)
     timer 3.2 action Hide("journal_notice")
     if journal_unlocked() and not renpy.context()._menu and not renpy.get_screen("journal_panel"):
         $ phone = renpy.variant("touch")
-        $ card_w = 24 + 184 * len(changes)
+        $ paired = "louise" in changes and "tundele" in changes
+        $ entries = [(key, value) for key, value in changes.items() if key != "tundele"] if paired else list(changes.items())
+        $ card_w = 24 + 184 * len(entries) + (56 if paired else 0)
         fixed at journal_popup:
             xalign (0.5 if phone else 1.0) xoffset (0 if phone else -24) ypos (28 if phone else 112)
             xysize (int(card_w * 1.28) if phone else card_w, 118 if phone else 92)
@@ -205,24 +208,33 @@ screen journal_notice(changes, cue):
                 xysize (card_w, 92)
                 at Transform(zoom=1.28 if phone else 1.0)
                 add menu_button_idle xysize (card_w, 92)
-                for i, (k, delta) in enumerate(changes.items()):
-                    fixed:
-                        xpos 12 + i * 184
-                        xysize (184, 92)
-                        if i:
-                            add Solid("#ba976c") ypos 16 xysize (2, 60)
-                        fixed:
-                            xpos 17 yalign 0.5 xysize (68, 68)
-                            use journal_face("louise" if k == "tundele" else k, 68)
-                        if k == "tundele":
-                            $ pole = journal_text("Tsun", "Цун", "ツン") if delta < 0 else journal_text("Dere", "Дэре", "デレ")
-                            $ tint = "#235ba0" if delta < 0 else "#b34251"
-                            vbox:
-                                xcenter 131 yalign 0.5
-                                text pole style "journal_text" size 23 xalign 0.5 bold True color tint
-                                text str(abs(delta)) style "journal_text" size 26 xalign 0.5 bold True color tint
-                        else:
-                            text journal_score(delta) style "journal_text" xpos 99 bold True color ("#155431" if delta > 0 else "#922332")
+                hbox:
+                    xpos 12
+                    for i, (k, delta) in enumerate(entries):
+                        use journal_change(i, k, delta, changes["tundele"] if paired and k == "louise" else None)
+
+screen journal_change(i, k, delta, mood):
+    fixed:
+        xysize (240 if mood else 184, 92)
+        if i:
+            add Solid("#ba976c") ypos 16 xysize (2, 60)
+        fixed:
+            xpos 17 yalign 0.5 xysize (68, 68)
+            use journal_face("louise" if k == "tundele" else k, 68)
+        if k == "tundele" or mood:
+            $ shift = mood or delta
+            $ pole = journal_text("Tsun", "Цун", "ツン") if shift < 0 else journal_text("Dere", "Дэре", "デレ")
+            $ tint = "#235ba0" if shift < 0 else "#b34251"
+            vbox:
+                xcenter (160 if mood else 131) yalign 0.5
+                if mood:
+                    text journal_score(delta) style "journal_text" size 28 xalign 0.5 bold True color ("#155431" if delta > 0 else "#922332")
+                    text (pole + " " + str(abs(shift))) style "journal_text" size 23 xalign 0.5 bold True color tint
+                else:
+                    text pole style "journal_text" size 23 xalign 0.5 bold True color tint
+                    text str(abs(delta)) style "journal_text" size 26 xalign 0.5 bold True color tint
+        else:
+            text journal_score(delta) style "journal_text" xpos 99 bold True color ("#155431" if delta > 0 else "#922332")
 
 screen journal_empty():
     if not journal_visible():
@@ -255,6 +267,17 @@ screen journal_scores():
             add Solid("#b34251") pos (254, 680) xysize (134, 6)
             add JournalCard(22, 26, "#fff1bd") anchor (0.5, 0.5) pos (120 + int(268*zero_tundele/255), 683)
 
+screen journal_alert_controls(w, h):
+    $ on = journal_text("On", "Вкл.", "オン")
+    $ off = journal_text("Off", "Выкл.", "オフ")
+    $ alerts = journal_text("Alerts", "Уведомления", "通知")
+    $ sound = journal_text("Sound", "Звук", "音")
+    $ left = int(w * 0.59)
+    hbox:
+        spacing 8
+        use journal_action(alerts + " · " + (on if persistent.journal_alerts else off), ToggleField(persistent, "journal_alerts"), left, h)
+        use journal_action(sound + " · " + (on if persistent.journal_sound else off), ToggleField(persistent, "journal_sound"), w-left-8, h)
+
 screen journal_panel():
     modal True
     zorder 190
@@ -272,9 +295,7 @@ screen journal_panel():
             use journal_scores
             fixed:
                 ypos 751 xysize (508, 64)
-                $ alerts = journal_text("Alerts", "Уведомления", "通知")
-                $ state = journal_text("On", "Вкл.", "オン") if persistent.journal_alerts else journal_text("Off", "Выкл.", "オフ")
-                use journal_action(alerts + "   ·   " + state, ToggleField(persistent, "journal_alerts"), 508, 64)
+                use journal_alert_controls(508, 64)
             fixed:
                 ypos 826 xysize (508, 64)
                 use journal_action(journal_text("Back", "Назад", "戻る") if expanded else journal_text("Route map", "Карта прохождения", "攻略マップ"), SetScreenVariable("expanded", not expanded), 508, 64)
@@ -285,8 +306,6 @@ screen journal_panel():
 screen journal_phone(expanded):
     $ title = journal_text("Affection", "Симпатии", "好感度")
     $ route_title = journal_text("Route map", "Карта прохождения", "攻略マップ")
-    $ alerts = journal_text("Alerts", "Уведомления", "通知")
-    $ state = journal_text("On", "Вкл.", "オン") if persistent.journal_alerts else journal_text("Off", "Выкл.", "オフ")
     add Solid("#2e1e14e6")
     if expanded:
         fixed:
@@ -327,7 +346,7 @@ screen journal_phone(expanded):
                 add JournalCard(34, 42, "#fff1bd") anchor (0.5, 0.5) pos (200 + int(424*zero_tundele/255), 770)
             fixed:
                 pos (878, 680) xysize (740, 124)
-                use journal_action(alerts + "   ·   " + state, ToggleField(persistent, "journal_alerts"), 740, 124)
+                use journal_alert_controls(740, 124)
     hbox:
         pos (120, 26) spacing 30
         use journal_action(title, SetScreenVariable("expanded", False), 540, 116, not expanded)

@@ -40,7 +40,7 @@ init python:
     sympathy_characters = {
         "louise": {
             "name": "Louise",
-            "icon": "gui/system/icons/louise_icon.png",
+            "icon": "gui/system/icons/louise_icon.webp",
             "var": "louise_sympathy",
             "color": "#e9acb3",
             "has_tsun_dere": True  # Только у Louise есть tsun/dere
@@ -54,28 +54,28 @@ init python:
         },
         "henrietta": {
             "name": "Henrietta",
-            "icon": "gui/system/icons/henrietta_icon.png",
+            "icon": "gui/system/icons/henrietta_icon.webp",
             "var": "henrietta_sympathy",
             "color": "#782163",
             "has_tsun_dere": False
         },
         "siesta": {
             "name": "Siesta",
-            "icon": "gui/system/icons/siesta_icon.png",
+            "icon": "gui/system/icons/siesta_icon.webp",
             "var": "siesta_sympathy",
             "color": "#535a6a",
             "has_tsun_dere": False
         },
         "tabitha": {
             "name": "Tabitha",
-            "icon": "gui/system/icons/tabitha_icon.png",
+            "icon": "gui/system/icons/tabitha_icon.webp",
             "var": "tabitha_sympathy",
             "color": "#b4dfec",
             "has_tsun_dere": False
         },
         "kirche": {
             "name": "Kirche",
-            "icon": "gui/system/icons/kirche_icon.png",
+            "icon": "gui/system/icons/kirche_icon.webp",
             "var": "kirche_sympathy",
             "color": "#e36566",
             "has_tsun_dere": False
