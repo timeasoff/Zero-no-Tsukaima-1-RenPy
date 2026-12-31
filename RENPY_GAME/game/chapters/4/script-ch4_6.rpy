@@ -180,7 +180,7 @@ label ch4_6:
 
     # [lay21 hide]
     # [BG hide]
-    $ fade_fx("black", stop_music=True)
+    stop music fadeout 1.0
     call story_battle(261) from story_battle_261
 
     # ==== SCENE 262 ====

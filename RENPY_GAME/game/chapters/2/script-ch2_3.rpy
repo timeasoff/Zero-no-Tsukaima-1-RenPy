@@ -310,7 +310,7 @@ label ch2_3_battle:
     voice "ch2.3_mage_004"
     mage "Things will be different this time. Men, attack!"
 
-    $ fade_fx("black", stop_music=True)
+    stop music fadeout 1.0
     call story_battle(94) from story_battle_94
     pause(1.5)
 

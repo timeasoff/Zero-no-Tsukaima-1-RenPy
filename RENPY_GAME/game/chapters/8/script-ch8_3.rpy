@@ -254,7 +254,7 @@ label ch8_3_425:
     # [BG       stage    image=+43, level=200 → room_bed_night]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
-    $ fade_fx("black", stop_music=True)
+    stop music fadeout 1.0
     call story_battle(425) from story_battle_425
     $ fade_fx("room_bed_night", new_music="t24")
     # [SPRITE   lay5     image=+394, level=160, dir=1A]
@@ -747,7 +747,7 @@ label ch8_3_425:
     # [BG       stage    image=+71, level=200 → tower]
     # [TRANS trans("crossfade", 1000)]
     # [BGM      bgm      play=+25 → t24]
-    $ fade_fx("black", stop_music=True)
+    stop music fadeout 1.0
     call story_battle(427) from story_battle_427
     $ fade_fx("tower", new_music="t24")
     # [SPRITE   lay20    image=+1065, level=160, dir=1A]  # ウェザリー

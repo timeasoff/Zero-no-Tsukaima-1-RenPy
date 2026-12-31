@@ -154,7 +154,6 @@ screen story_combat(b, phase):
             textbutton combat_text("Begin battle","Начать бой","戦闘開始") action Return("start")
             textbutton combat_text("Auto","Автобой","自動戦闘") action Return("auto")
             textbutton combat_text("Save","Сохранить","セーブ") action ShowMenu("save")
-            textbutton combat_text("Skip battle","Пропустить бой","戦闘スキップ") action Return("skip")
         elif phase=="choose":
             if bag:
                 textbutton combat_text("Back","Назад","戻る") action SetScreenVariable("bag",False)

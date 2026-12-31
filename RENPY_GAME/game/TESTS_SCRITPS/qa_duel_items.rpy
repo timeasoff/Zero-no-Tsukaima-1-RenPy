@@ -103,10 +103,32 @@ testsuite qa_duel_items:
         run MainMenu(confirm=False)
 
 label qa_duel_rewind_start:
+    $ scene_fx("", "forest", sprites=("l 2 angry", "s 7 angry"))
     "Before battle."
     call story_battle(15)
+    $ assert not _sprite_slots
+    $ fade_fx("forest", sprites=("mage", "s 1 angry"))
     "After battle."
     return
+
+testsuite qa_duel_entry:
+    testcase transition:
+        skip until screen "main_menu" timeout 30.0
+        run Language(None)
+        run SetField(persistent, "ps2_art", True)
+        run Start("qa_duel_rewind_start")
+        skip until "Before battle." timeout 10.0
+        pause 0.6
+        $ qa_art_capture("entry_before")
+        click
+        pause 0.48
+        $ qa_art_capture("entry_cover")
+        pause 0.24
+        $ qa_art_capture("entry_reveal")
+        pause 0.5
+        $ qa_art_capture("entry_ready")
+        assert "Begin battle"
+        run MainMenu(confirm=False)
 
 testsuite qa_duel_rewind:
     testcase rewind:
@@ -119,7 +141,12 @@ testsuite qa_duel_rewind:
         $ qa_art_capture("manual")
         advance until "Continue" timeout 45.0
         click "Continue"
-        pause 0.4
+        pause 0.18
+        $ qa_art_capture("exit_start")
+        pause 0.32
+        $ qa_art_capture("exit_black")
+        pause 0.7
+        $ qa_art_capture("exit_after")
         keysym "K_PAGEUP"
         pause 0.5
         $ qa_art_capture("rewind")
@@ -128,7 +155,7 @@ testsuite qa_duel_rewind:
         click "Auto"
         advance until "Continue" timeout 45.0
         click "Continue"
-        pause 0.4
+        pause 1.2
         keysym "K_PAGEUP"
         pause 0.5
         click "Return to before battle"

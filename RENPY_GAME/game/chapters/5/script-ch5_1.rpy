@@ -664,7 +664,6 @@ label ch5:
     # [lay0 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
     call story_battle(279) from story_battle_279
 
     # ==== SCENE 280 ====

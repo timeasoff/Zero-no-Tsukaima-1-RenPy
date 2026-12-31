@@ -170,8 +170,8 @@ init python:
 # ============================================
 
 define build.name = "ZnT1"
-define config.version = "0.1.2"
-define config.name = _("The Familiar Zero: The Little Devil and Spring Breeze Concerto (Unofficial remaster)")
+define config.version = "1.0.0"
+define config.name = _("The Familiar Zero: The Little Devil and Spring Breeze Concerto")
 
 define config.voice_filename_format = "audio/voices/{filename}.ogg"
 

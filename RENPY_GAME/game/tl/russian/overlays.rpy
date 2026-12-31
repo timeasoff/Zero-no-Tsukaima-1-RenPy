@@ -34,13 +34,13 @@ translate russian strings:
     new "Девятая глава: «Очаровательная принцесса»"
 
     old "The Familiar Zero: The Little Devil and Spring Breeze Concerto"
-    new "Фамильяр бездарной Луизы: Концерт маленькой чертовки и весеннего бриза"
+    new "Нулизин фамильяр: Концерт маленькой чертовки и весеннего бриза"
 
     old "The Familiar Zero: The Little Devil and Spring Breeze Concerto (Unofficial remaster)"
-    new "Фамильяр бездарной Луизы: Концерт маленькой чертовки и весеннего бриза (Неофициальный ремастер)"
+    new "Нулизин фамильяр: Концерт маленькой чертовки и весеннего бриза (Неофициальный ремастер)"
 
     old "The Familiar of Zero"
-    new "Фамильяр бездарной Луизы"
+    new "Нулизин фамильяр"
 
     old "My name is Louise Françoise Le Blanc de La Vallière"
     new "Моё имя — Луиза Франсуаза Ле Блан де ла Вальер"

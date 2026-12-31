@@ -141,12 +141,27 @@ style page_label_text:
     color title_ink
     hover_color walnut
 
+init python:
+    class SavePageBackground(renpy.Displayable):
+        def __init__(self, fill, **kwargs):
+            super().__init__(**kwargs)
+            self.fill = fill
+
+        def render(self, width, height, st, at):
+            # Paint one continuous surface, without scaling the long menu texture.
+            result = renpy.Render(width, height)
+            canvas = result.canvas()
+            canvas.rect("#3c1e13", (0, 0, width, height))
+            if width > 10 and height > 10:
+                canvas.rect(self.fill, (5, 5, width - 10, height - 10))
+            return result
+
 style page_button:
     properties gui.button_properties("page_button")
-    background nav_button_idle
-    hover_background nav_button_hover
-    selected_background nav_button_selected
-    selected_hover_background nav_button_selected_hover
+    background SavePageBackground("#d5b18b")
+    hover_background Transform(SavePageBackground("#d5b18b"), matrixcolor=BrightnessMatrix(.08))
+    selected_background Transform(SavePageBackground("#8a7440"), matrixcolor=BrightnessMatrix(-.07))
+    selected_hover_background Transform(SavePageBackground("#8a7440"), matrixcolor=BrightnessMatrix(-.13))
 
 style page_button_text:
     properties gui.text_properties("page_button")

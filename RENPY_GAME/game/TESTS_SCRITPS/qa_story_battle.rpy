@@ -86,7 +86,10 @@ testsuite qa_story_battle:
         run Language("japanese")
         pause 0.5
         $ qa_art_capture("duel5")
-        click "戦闘スキップ"
+        assert not "戦闘スキップ"
+        click "自動戦闘"
+        advance until "次へ" timeout 60.0
+        click "次へ"
         pause 0.3
         assert eval (not renpy.get_screen("story_combat"))
         run MainMenu(confirm=False)

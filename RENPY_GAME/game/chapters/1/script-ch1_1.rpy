@@ -451,7 +451,6 @@ label ch1:
     d "Looks like they're about to make their move, partner."
 
     # ==== BATTLE ====
-    $ fade_fx("black")
     call story_battle(15) from story_battle_15
 
     # ==== SUBCHAPTER 4 ====

@@ -118,7 +118,6 @@ label ch7_2:
     # [lay5 hide]
     $ show_sprites(None)
     # [BG hide]
-    $ fade_fx("black")
     call story_battle(389) from story_battle_389
     # [WAIT       waitTime(1000, true)] — не портируется
 
@@ -788,7 +787,7 @@ label ch7_2:
     # [lay5 hide]
     # [lay1 hide]
     # [BG hide]
-    $ fade_fx("black", stop_music=True)
+    stop music fadeout 1.0
     call story_battle(399) from story_battle_399
     # [WAIT       waitTime(1000, true)] — не портируется
     # [移動] → next(400)

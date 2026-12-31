@@ -239,14 +239,16 @@ init python:
             self.events.append((victim,move, value if move=="heal" else -value,span))
 
 label story_battle(number):
+    window auto hide None
     $ renpy.dynamic("fight", "quick_menu", "duel_stock", "_skipping", "_rollback")
     $ duel_stock = inventory.copy()
     $ quick_menu = False
+    # Fade the entire outgoing scene into the first composed combat screen.
+    # A black master-layer background would still carry the PS2 borders.
+    $ renpy.transition(_fx_transition("fade", 1.0, None))
 label story_battle_retry:
     $ fight = StoryFight(number)
     call screen story_combat(fight, "rewind" if _rollback and renpy.roll_forward_info() in ("auto","start") else "ready")
-    if _return == "skip":
-        return False
     $ _rollback = False
     $ _skipping = False
     $ renpy.config.skipping = None
@@ -274,7 +276,12 @@ label story_battle_retry:
         if _return == "manual":
             $ fight.auto = False
     $ duel_say((alive(fight.allies) or fight.allies)[0],"win" if alive(fight.allies) else "loss",True)
-    call screen story_combat(fight, "end")
+    # Clear the pre-battle cast under the opaque result screen. Keep the
+    # result as the outgoing frame for the next story transition.
+    $ _hide_all(None)
+    $ _sprite_full_replace_pending = False
+    call screen story_combat(fight, "end", _with_none=False)
+    hide screen story_combat
     $ renpy.music.stop(channel="duel_voice",fadeout=.12)
     $ renpy.music.stop(channel="duel_hurt",fadeout=.12)
     $ renpy.sound.stop(fadeout=.12)
