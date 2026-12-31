@@ -3,6 +3,12 @@ default persistent.route_clear_order = ()
 default first_game_clear = False
 
 init python:
+    def sync_story_rollback():
+        # Profile progress survives loading an earlier save. Battle locks still use _rollback.
+        config.rollback_enabled = bool(persistent.completed_routes)
+
+    config.interact_callbacks.append(sync_story_rollback)
+
     def _merge_completed_routes(old, new, current):
         return set(old or ()) | set(new or ()) | set(current or ())
 

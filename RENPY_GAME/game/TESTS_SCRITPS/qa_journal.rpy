@@ -32,6 +32,12 @@ label qa_journal_scene:
             $ _overlay_screens = None
     return
 
+label qa_journal_rollback:
+    $ journal_last_chapter = 1
+    l "First line."
+    l "Second line."
+    jump qa_journal_finish
+
 label qa_journal_finish:
     $ zero_route = 1 if not persistent.completed_routes else 5
     jump game_end
@@ -43,7 +49,17 @@ testsuite qa_journal:
             assert eval (not persistent.completed_routes)
             run Language("russian")
             run Preference("text speed", 0)
-            run Start("qa_journal_finish")
+            run Start("qa_journal_rollback")
+            pause 0.8
+            click
+            pause 0.4
+            assert "Second line."
+            assert eval (not config.rollback_enabled and not renpy.can_rollback())
+            keysym "K_PAGEUP"
+            pause 0.4
+            assert "Second line."
+            $ qa_art_capture("journal_locked")
+            click
             pause 2.0
             assert "Спасибо за игру!"
             $ qa_art_capture("journal_thanks")
@@ -63,7 +79,23 @@ testsuite qa_journal:
                 $ qa_art_capture("journal_choice")
             click "Вернуться в главное меню"
             skip until screen "main_menu" timeout 15.0
-            run Start("qa_journal_finish")
+            run Start("qa_journal_rollback")
+            pause 0.8
+            click
+            pause 0.4
+            assert "Second line."
+            assert eval (config.rollback_enabled and renpy.can_rollback())
+            $ qa_art_capture("journal_unlocked")
+            if eval (renpy.variant("touch")):
+                click pos (0.954, 0.333)
+            else:
+                keysym "K_PAGEUP"
+            pause 0.4
+            assert "First line."
+            click pos (0.50, 0.85)
+            pause 0.4
+            assert "Second line."
+            click pos (0.50, 0.85)
             pause 2.0
             assert screen "main_menu"
             assert eval (not first_game_clear and persistent.route_clear_order == (1, 5))

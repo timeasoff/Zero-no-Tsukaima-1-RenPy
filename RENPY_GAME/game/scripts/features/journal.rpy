@@ -508,7 +508,7 @@ screen journal_map(origin=(62, 61), phone=False):
                         pos (start + (n-first)*step, 2) xysize (node_w, 86)
                         use journal_node(n, current, node_w)
                 if cleared:
-                    text "✓" style "journal_text" xpos (start + node_w + 12 + (reached-first)*step) color "#185936" size 38
+                    text "✓" style "journal_text" xalign 1.0 xoffset -14 color "#185936" size 38
         add Solid("#ba976c") pos (48, h-74) xysize (w-96, 2)
         $ legend = journal_text("Gold · current chapter", "Золотой цвет — текущая глава", "金色 · 現在の章")
         if journal_completed():
